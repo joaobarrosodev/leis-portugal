@@ -16,4 +16,6 @@ e) Quando aplicável, declaração das entidades competentes do Ministério da S
 
 3 - A impossibilidade de apuramento dos rendimentos nos termos previstos nesta portaria, por motivos imputáveis ao requerente, determina a impossibilidade de acesso ao Passe Social+.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 322-A/2024/1 - Diário da República n.º 239/2024, Suplemento, Série I de 2024-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/322-a-2024-899558357), em vigor a partir de 2024-12-11, produz efeitos a partir de 2025-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 36/2012 - Diário da República n.º 28/2012, Série I de 2012-02-08](https://diariodarepublica.pt/dr/detalhe/portaria/36-2012-543722), em vigor a partir de 2012-02-13, produz efeitos a partir de 2011-02-01
