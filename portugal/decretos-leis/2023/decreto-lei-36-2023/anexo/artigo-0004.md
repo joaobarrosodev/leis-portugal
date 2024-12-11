@@ -10,35 +10,37 @@ c) Proceder ao licenciamento dos estabelecimentos industriais e de zonas empresa
 
 d) Intervir na gestão de áreas e parques empresariais vocacionados para instalação de empresas, nomeadamente para promoção de dinâmicas de inovação, de agregação empresarial e de sinergia logística;
 
-e) Dinamizar e promover a mobilização de fundos nacionais e europeus, bem como as necessárias políticas públicas com o objetivo de contribuir para a competitividade económica, social e para a coesão territorial, assegurando, nomeadamente, as responsabilidades de gestão que lhe sejam confiadas no âmbito da política de coesão e da política agrícola comum da União Europeia;
+e) Dinamizar e promover a mobilização de fundos nacionais e europeus, bem como as necessárias políticas públicas com o objetivo de contribuir para a competitividade económica, social e para a coesão territorial;
 
-f) Assegurar a coerência do sistema de gestão territorial, garantindo a articulação dos instrumentos de gestão territorial, elaborando, monitorizando e avaliando os de âmbito regional, bem como acompanhar a elaboração dos instrumentos de gestão territorial de âmbito intermunicipal e municipal;
+f) Assegurar as responsabilidades de gestão que lhe sejam confiadas no âmbito da política de coesão e de outras políticas da União Europeia;
 
-g) Executar, avaliar e fiscalizar as políticas públicas nos domínios do ordenamento do território, urbanismo, ambiente, da conservação da natureza e do bem-estar animal, bem como desenvolver os necessários processos de avaliação ambiental;
+g) Assegurar a coerência do sistema de gestão territorial, garantindo a articulação dos instrumentos de gestão territorial, elaborando, monitorizando e avaliando os de âmbito regional, bem como acompanhar a elaboração dos instrumentos de gestão territorial de âmbito intermunicipal e municipal;
 
-h) Assegurar o apoio às iniciativas culturais de caráter não profissional, bem como a salvaguarda, a valorização e a divulgação do património cultural nas zonas de proteção de imóveis classificados, ou em vias de classificação;
+h) Executar, avaliar e fiscalizar as políticas públicas nos domínios do ordenamento do território, urbanismo, ambiente, da conservação da natureza e do bem-estar animal, bem como desenvolver os necessários processos de avaliação ambiental;
 
-i) Participar e dinamizar iniciativas culturais, designadamente no quadro de eventos como a Capital Europeia de Cultura, a Capital Portuguesa da Cultura, redes regionais de cultura e de valorização do património cultural e dos museus;
+i) Assegurar o apoio às iniciativas culturais de caráter não profissional, bem como a salvaguarda, a valorização e a divulgação do património cultural nas zonas de proteção de imóveis classificados, ou em vias de classificação;
 
-j) Assegurar a articulação com as autarquias locais nos domínios da rede de equipamentos escolares;
+j) Participar e dinamizar iniciativas culturais, designadamente no quadro de eventos como a Capital Europeia de Cultura, a Capital Portuguesa da Cultura, redes regionais de cultura e de valorização do património cultural e dos museus;
 
-k) Participar no planeamento regional dos recursos necessários à prestação de cuidados de saúde, em articulação com a Direção Executiva do Serviço Nacional de Saúde, I. P. (DE-SNS, I. P.);
+k) Assegurar a articulação com as autarquias locais nos domínios da rede de equipamentos escolares;
 
-l) Colaborar com a DE-SNS, I. P., a nível regional, no âmbito do apoio técnico a prestar às instituições e serviços prestadores de cuidados de saúde, bem como da respetiva avaliação;
+l) Participar no planeamento regional dos recursos necessários à prestação de cuidados de saúde, em articulação com a Direção Executiva do Serviço Nacional de Saúde, I. P. (DE-SNS, I. P.);
 
-m) Executar as políticas agrícola e de pescas, agroalimentar e de desenvolvimento rural, bem como assegurar o planeamento e a coordenação na aplicação dos respetivos financiamentos, nacionais e europeus, reforçando lógicas de proximidade territorial na interação com os diferentes agentes e operadores sectoriais;
+m) Colaborar com a DE-SNS, I. P., a nível regional, no âmbito do apoio técnico a prestar às instituições e serviços prestadores de cuidados de saúde, bem como da respetiva avaliação;
 
-n) Executar as medidas respeitantes à aplicação dos regimes de incentivos do Estado à comunicação social, bem como assegurar a fiscalização do respetivo cumprimento, nos termos da lei;
+n) Executar as políticas agrícola e de pescas, agroalimentar e de desenvolvimento rural, bem como assegurar o planeamento e a coordenação na aplicação dos respetivos financiamentos, nacionais e europeus, reforçando lógicas de proximidade territorial na interação com os diferentes agentes e operadores sectoriais;
 
-o) Dinamizar a cooperação transfronteiriça, inter-regional e transnacional, contribuindo para a integração europeia das diferentes regiões e do espaço regional, nomeadamente no contexto da cooperação territorial europeia, para o desenvolvimento de processos de concertação estratégica e de planeamento;
+o) Realizar o levantamento das caraterísticas e das necessidades dos subsetores agrícola, agroindustrial e pescas, no quadro do sistema estatístico nacional;
 
-p) Apoiar tecnicamente as autarquias locais e as suas associações e assegurar a sua articulação com outras entidades públicas e privadas na dinamização de estratégias de desenvolvimento sustentável locais e sub-regionais;
+p) Dinamizar a cooperação transfronteiriça, inter-regional e transnacional, contribuindo para a integração europeia das diferentes regiões e do espaço regional, nomeadamente no contexto da cooperação territorial europeia, para o desenvolvimento de processos de concertação estratégica e de planeamento;
 
-q) Assegurar a articulação entre instituições da administração direta do Estado, autarquias locais e entidades intermunicipais, entidades do sistema científico e tecnológico e entidades do terceiro sector;
+q) Apoiar tecnicamente as autarquias locais e as suas associações e assegurar a sua articulação com outras entidades públicas e privadas na dinamização de estratégias de desenvolvimento sustentável locais e sub-regionais;
 
-r) Desenvolver políticas de captação de mecenato;
+r) Assegurar a articulação entre instituições da administração direta do Estado, autarquias locais e entidades intermunicipais, entidades do sistema científico e tecnológico e entidades do terceiro sector;
 
-s) Exercer a ação fiscalizadora nos termos do previsto no presente decreto-lei.
+s) Desenvolver políticas de captação de mecenato;
+
+t) Exercer a ação fiscalizadora nos termos do previsto no presente decreto-lei.
 
 2 - As CCDR, I. P., são o balcão único dos pedidos de licenciamento ou de parecer cuja decisão seja da sua competência ou da competência de outras entidades do Estado, devendo articular com as entidades envolvidas, através de um sistema de interoperabilidade, assegurando, a conferência de serviços, nos termos da lei, sem prejuízo das competências legalmente atribuídas a entidades coordenadoras nos respetivos regimes de licenciamento.
 
@@ -49,3 +51,5 @@ a) Zelar pela manutenção dos atributos que conferem integridade e autenticidad
 b) Participar no estudo e no desenvolvimento de políticas públicas para o Alto Douro Vinhateiro consonantes com as exigências da Convenção para a Proteção do Património Mundial, Cultural e Natural, adotada pela Conferência Geral da Organização das Nações Unidas para a Educação, Ciência e Cultura (UNESCO) e aprovada, para adesão, pelo Decreto n.º 49/79, de 6 de junho;
 
 c) Promover a articulação e coordenação entre as entidades das administrações central e local com competências na Região do Douro, estimular a participação e a iniciativa da sociedade civil e dinamizar ações para o seu desenvolvimento integrado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 103/2024 - Diário da República n.º 237/2024, Série I de 2024-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), em vigor a partir de 2024-12-11

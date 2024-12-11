@@ -14,7 +14,9 @@ d) Por extinção da CCDR, I. P.;
 
 e) Por deliberação do Governo, devidamente fundamentada, após audiência prévia do respetivo titular e ouvido o conselho regional da respetiva área geográfica, mediante resolução do Conselho de Ministros, nos casos previstos no número seguinte;
 
-f) Por caducidade, nos termos do n.º 5 do artigo 12.º
+f) Por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela coesão territorial ou, no caso do vice-presidente responsável pela agricultura e pescas, sob proposta do membro do Governo responsável pela agricultura e pescas;
+
+g) Por caducidade, nos termos do n.º 5 do artigo 12.º
 
 3 - Determinam a cessação do mandato do presidente e dos vice-presidentes nos termos da alínea e) do número anterior a verificação das seguintes circunstâncias:
 
@@ -29,3 +31,5 @@ c) A grave violação dos princípios de gestão fixados nos diplomas legais e r
 5 - Em caso de vacatura do cargo de vice-presidente previsto no n.º 3 do artigo 13.º, a designação do novo titular é feita nos termos previstos na referida norma, nos três meses seguintes à data da verificação da vacatura.
 
 6 - Nos casos previstos nos números anteriores, o novo titular desempenha funções apenas até ao termo do mandato do titular anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 103/2024 - Diário da República n.º 237/2024, Série I de 2024-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), em vigor a partir de 2024-12-11
