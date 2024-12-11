@@ -108,7 +108,7 @@ e) Sala de estar com copa: 12 m2.
 
 6.3.4 - Deve prever-se entre camas um sistema amovível que garanta a privacidade dos residentes. As camas devem ser, preferencialmente, articuladas, tendo em conta situações de residentes com elevado grau de dependência.
 
-6.3.5 - Nos quartos individuais e/ou nos quartos duplos, podem ser autorizadas camas extra, desde que cumprida a área mínima de alojamento definida por utente, só podendo estas camas ser destinadas ao acolhimento de pessoas adultas com alta clínica e social, nos termos da legislação aplicável às altas hospitalares, devendo nestes casos, por razões excecionais e de força maior, ser atualizada a capacidade máxima do equipamento.
+6.3.5 - Nos quartos individuais e/ou nos quartos duplos, podem ser autorizadas camas extra, desde que cumprida a área mínima de alojamento definida por utente nos termos previstos no n.º 2 do anexo ii, só podendo estas camas ser destinadas ao acolhimento de pessoas adultas com alta clínica e social, nos termos da legislação aplicável às altas hospitalares, devendo nestes casos, por razões excecionais e de força maior, ser atualizada a capacidade máxima do equipamento.
 
 6.3.6 - Caso a ERPI disponha de quarto ou quartos de isolamento, podem os mesmos ser utilizados para acolhimento de pessoas adultas com alta clínica e social, nos termos da legislação aplicável às altas hospitalares, devendo nestes casos, por razões excecionais e de força maior, ser atualizada a capacidade máxima do equipamento.
 
@@ -177,5 +177,7 @@ c) Arrecadações de equipamentos e produtos de higiene do ambiente.
 9.3 - Caso a ERPI recorra à confeção de alimentos no exterior não é necessário existir o espaço identificado na alínea b) do número anterior.
 
 9.4 - Nas ERPI com capacidade até 20 residentes, inclusive, não é necessário existirem áreas com a função exclusiva de apoio, desde que se encontrem asseguradas as necessidades de arrecadação e armazenamento de géneros alimentícios e de produtos de higiene.
+
+> Retificado pelo/a [Declaração de Retificação n.º 1/2024 - Diário da República n.º 9/2024, Série I de 2024-01-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-2024-836495390), produz efeitos a partir de 2023-11-14
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 349/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/349-2023-224139049), em vigor a partir de 2023-11-14

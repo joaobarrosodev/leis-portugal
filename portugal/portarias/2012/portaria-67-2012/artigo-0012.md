@@ -40,4 +40,8 @@ c) Um(a) empregado(a) auxiliar por cada 15 residentes.
 
 9 - O número e as qualificações dos trabalhadores da ERPI devem ser adequados ao cumprimento das funções previstas no artigo 4.º
 
+10 - As ERPI podem dispor de médico, através de qualquer modalidade de contrato, com vista à realização das prescrições referidas na alínea h) do n.º 1 do artigo 8.º
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 322-B/2024/1 - Diário da República n.º 239/2024, Suplemento, Série I de 2024-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/322-b-2024-899757460), em vigor a partir de 2024-12-11
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2023 - Diário da República n.º 219/2023, Série I de 2023-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/349-2023-224139049), em vigor a partir de 2023-11-14
