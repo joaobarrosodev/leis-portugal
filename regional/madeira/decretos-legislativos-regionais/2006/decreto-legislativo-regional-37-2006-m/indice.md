@@ -34,6 +34,8 @@
 
 [Artigo 10.º-A — Participação, acção administrativa especial e declaração de nulidade](artigo-0010-a.md)
 
+[Artigo 10.º-B — Destaque de parcela de prédio](artigo-0010-b.md)
+
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
 [Assinatura](assinatura.md)
