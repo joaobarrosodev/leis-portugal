@@ -1,17 +1,19 @@
 ## Anexo I — (a que se referem o n.º 1 do artigo 4.º, o n.º 1 do artigo 10.º e o n.º 1 do artigo 12.º)
 
-Tabela de preços aplicáveis às unidades de internamento da RNCCI UCP-RNCCI
+Tabela de preços aplicáveis às unidades de internamento e de ambulatório da RNCCI e às UCP-RNCCI
 
 Unidades
 
-| Tipologia | Encargos com cuidados de saúde (utente/dia) | Valor global para suportar encargos com medicamentos, realização de exames auxiliares de diagnóstico, apósitos e material de penso para tratamento de úlceras de pressão, encargos com cuidados de saúde (utente/dia). | Encargos com cuidados de apoio social (utente/dia) | Encargos com utilização de fraldas (utente/dia) | Total (utente/dia) |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
-| I - Unidades de internamento: |  |  |  |  |  |
-| I.1 - Unidade de Convalescença... | 101,25 (euro) | 16,79 (euro) | - | - | 118,04 (euro) |
-| I.2 - Unidade de Média Duração e Reabilitação... | 65,84 (euro) | 13,52 (euro) | 23,39 (euro) | - | 102,75 (euro) |
-| I.3 - Unidade de Longa Duração e Manutenção... | 26,79 (euro) | 11,61 (euro) | 43,64 (euro) | 1,44 (euro) | 83,47 (euro) |
-| II - Unidade de Cuidados Paliativos... | 101,25 (euro) | 16,79 (euro) | - | - | 118,04 (euro) |
+| Tipologia | Encargos com cuidados<br>de saúde (utente/dia) | Encargos com cuidados<br>de apoio social (utente/dia) | Total (utente/dia) |
+| --- | --- | --- | --- |
+| Diárias de internamento por utente |  |  |  |
+| I - Unidades de internamento: |  |  |  |
+| I.1 - Unidade de Convalescença | 118,04 € | - | 118,04 € |
+| I.2 - Unidade de Média Duração e Reabilitação | 79,36 € | 23,39 € | 102,75 € |
+| I.3 - Unidade de Longa Duração e Manutenção | 38,40 € | 43,64 € | 82,04 € |
+| II - Unidade de Cuidados Paliativos | 118,04 € | - | 118,04 € |
+
+> Alterado pelo/a Anexo II do/a [Portaria n.º 322-C/2024/1 - Diário da República n.º 239/2024, Suplemento, Série I de 2024-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/322-c-2024-899757461), em vigor a partir de 2024-12-12
 
 > Alterado pelo/a Anexo I do/a [Portaria n.º 74/2024 - Diário da República n.º 43/2024, Série I de 2024-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/74-2024-853918464), em vigor a partir de 2024-03-01, produz efeitos a partir de 2024-01-01
 
