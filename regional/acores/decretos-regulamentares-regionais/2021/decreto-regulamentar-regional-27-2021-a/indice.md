@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTOS E QUADRO DO PESSOAL DIRIGENTE E DE CHEFIA DO INSTITUTO DE ALIMENTAÇÃO E MERCADOS AGRÍCOLAS, IPRA](anexo-i/anexo.md)
 
 ### Capítulo I — Natureza e atribuições
@@ -46,6 +48,10 @@
 
 #### Secção II — Serviços e competências
 
+[Artigo 12.º — Serviços](anexo-i/artigo-0012.md)
+
+[Artigo 13.º — Cooperação funcional](anexo-i/artigo-0013.md)
+
 ##### Subsecção I — Serviços Centrais
 
 [Artigo 14.º — Direção de Serviços de Assuntos Jurídicos e Recursos Humanos](anexo-i/artigo-0014.md)
@@ -66,6 +72,8 @@
 
 [Artigo 22.º — Divisão de Informática e Tecnologia](anexo-i/artigo-0022.md)
 
+[Artigo 22.º-A — Coordenação de Stocks e Património](anexo-i/artigo-0022-a.md)
+
 [Artigo 23.º — Direção de Serviços de Qualidade, Mercados e Controlos](anexo-i/artigo-0023.md)
 
 [Artigo 24.º — Divisão de Produtos Qualificados e Mercados Agrícolas](anexo-i/artigo-0024.md)
@@ -74,21 +82,29 @@
 
 [Artigo 26.º — Coordenação Regional de Classificação de Carcaças](anexo-i/artigo-0026.md)
 
+[Artigo 26.º-A — Coordenação de Higiene e Segurança no Trabalho](anexo-i/artigo-0026-a.md)
+
 ##### Subsecção II — Serviços periféricos
 
 [Artigo 27.º — Matadouro de São Miguel](anexo-i/artigo-0027.md)
 
 [Artigo 28.º — Matadouro da Ilha de São Miguel](anexo-i/artigo-0028.md)
 
-[Artigo 29.º — Coordenação de Ambiente, Qualidade e Segurança](anexo-i/artigo-0029.md)
+[Artigo 29.º — Coordenação de Ambiente](anexo-i/artigo-0029.md)
+
+[Artigo 29.º-A — Coordenação de Qualidade e Segurança](anexo-i/artigo-0029-a.md)
 
 [Artigo 30.º — Coordenação de Manutenção](anexo-i/artigo-0030.md)
 
+[Artigo 30.º-A — Secção Administrativa e Financeira](anexo-i/artigo-0030-a.md)
+
 [Artigo 31.º — Matadouro de Santa Maria](anexo-i/artigo-0031.md)
 
-[Artigo 32.º — Serviço de Classificação de Leite de São Miguel](anexo-i/artigo-0032.md)
+[Artigo 32.º — Direção de Serviços de Classificação de Leite](anexo-i/artigo-0032.md)
 
-[Artigo 33.º — Coordenação de Laboratório](anexo-i/artigo-0033.md)
+[Artigo 32.º-A — Serviços de Classificação de Leite de São Miguel e da Terceira](anexo-i/artigo-0032-a.md)
+
+[Artigo 33.º — Coordenações de Laboratório](anexo-i/artigo-0033.md)
 
 [Artigo 34.º — Serviço de Classificação de Leite da Terceira](anexo-i/artigo-0034.md)
 

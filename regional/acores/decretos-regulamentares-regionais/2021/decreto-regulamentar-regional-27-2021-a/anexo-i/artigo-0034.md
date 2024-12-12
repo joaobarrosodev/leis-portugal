@@ -9,3 +9,5 @@
 4 - A área de atuação da CL corresponde às áreas de competência do SERCLAT.
 
 5 - A CL é coordenada por trabalhador designado para o efeito, por deliberação do Conselho Diretivo do IAMA, IPRA, sendo-lhe aplicável o disposto no artigo 7.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 23/2024/A - Diário da República n.º 240/2024, Série I de 2024-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2024-899721505), em vigor a partir de 2024-12-12

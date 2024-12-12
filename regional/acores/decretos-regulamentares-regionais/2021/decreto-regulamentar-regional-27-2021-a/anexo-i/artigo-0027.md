@@ -6,11 +6,15 @@
 
 a) Matadouro da Ilha de São Miguel;
 
-b) Coordenação de Ambiente, Qualidade e Segurança;
+b) Coordenação de Ambiente;
 
-c) Coordenação de Manutenção;
+c) Coordenação de Qualidade e Segurança;
 
-d) Matadouro de Santa Maria.
+d) Coordenação de Manutenção;
+
+e) Secção Administrativa e Financeira;
+
+f) Matadouro de Santa Maria.
 
 3 - Ao MSM compete:
 
@@ -31,3 +35,5 @@ g) Supervisionar a execução das ações necessárias a garantir o cumprimento 
 h) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 4 - O MSM é dirigido por um diretor, equiparado, para todos os efeitos legais, a subdiretor regional, cargo de direção superior de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 23/2024/A - Diário da República n.º 240/2024, Série I de 2024-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2024-899721505), em vigor a partir de 2024-12-12
