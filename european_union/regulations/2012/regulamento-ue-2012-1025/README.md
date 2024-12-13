@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-14 | Regulamento (UE) n. ° 1025/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012 |
 | 2015-10-07 | DIRETIVA (UE) 2015/1535 |
 | 2023-07-09 | DIRETIVA 2014/28/UE e mais 6 atos |
+| 2024-12-13 | REGULAMENTO (UE) 2023/988 |

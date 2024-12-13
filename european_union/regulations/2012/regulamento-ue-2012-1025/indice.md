@@ -106,4 +106,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7cf4f97d-1a96-11ee-806b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 88 de 4.4.2011, p. 5.
+> ([^1^](http://publications.europa.eu/resource/cellar/f5b6aa62-ac68-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 88 de 4.4.2011, p. 5.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/f5b6aa62-ac68-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2023/988 do Parlamento Europeu e do Conselho, de 10 de maio de 2023, relativo à segurança geral dos produtos, que altera o Regulamento (UE) n.º 1025/2012 do Parlamento Europeu e do Conselho e a Diretiva (UE) 2020/1828 do Parlamento Europeu e do Conselho e que revoga a Diretiva 2001/95/CE do Parlamento Europeu e do Conselho e a Diretiva 87/357/CEE do Conselho (JO L 135 23.5.2023, p. 1).

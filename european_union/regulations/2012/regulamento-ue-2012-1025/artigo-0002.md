@@ -24,7 +24,7 @@ b) Os métodos e processos de produção relativos aos produtos agrícolas, na a
 
 c) As características requeridas de um serviço, nomeadamente os níveis de qualidade, de desempenho, de interoperabilidade, de proteção do ambiente, de saúde ou de segurança, incluindo os requisitos aplicáveis aos prestadores no que se refere às informações a disponibilizar ao destinatário, tal como especificado no artigo 22.º, n.^os^ 1, 2 e 3, da Diretiva 2006/123/CE;
 
-d) Os métodos e critérios de avaliação do desempenho dos produtos de construção, na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção ([^1^](http://publications.europa.eu/resource/cellar/7cf4f97d-1a96-11ee-806b-01aa75ed71a1.0020.02/DOC_1#E0001)), relativamente às suas características essenciais.
+d) Os métodos e critérios de avaliação do desempenho dos produtos de construção, na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção ([^1^](http://publications.europa.eu/resource/cellar/f5b6aa62-ac68-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0001)), relativamente às suas características essenciais.
 
 5) «Especificação técnica no domínio das TIC», uma especificação técnica no domínio das tecnologias da informação e da comunicação;
 
