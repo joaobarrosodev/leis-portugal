@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-12-29 | Resolução do Conselho de Ministros n.º 149/2022 |
 | 2023-09-23 | Resolução do Conselho de Ministros n.º 114/2023 |
 | 2023-12-27 | Resolução do Conselho de Ministros n.º 194/2023 |
+| 2024-12-13 | Resolução do Conselho de Ministros n.º 184/2024 |
