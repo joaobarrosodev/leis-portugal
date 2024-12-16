@@ -28,14 +28,13 @@
 | E 331 | Citratos de sódio |
 | E 332 | Citratos de potássio |
 | E 333 | Citratos de cálcio |
-| E 334 | Ácido L(+)-tartárico |
-| E 335 | Tartaratos de sódio |
-| E 336 | Tartaratos de potássio |
-| E 337 | Tartarato de sódio e potássio |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |
 | E 350 | Malatos de sódio |
 | E 351 | Malato de potássio |
 | E 352 | Malatos de cálcio |
-| E 354 | Tartarato de cálcio |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |
 | E 380 | Citrato triamónico |
 | E 400 | Ácido algínico |
 | E 401 | Alginato de sódio |
@@ -193,3 +192,15 @@ E 452 Polifosfatos
 | E 403 | Alginato de amónio |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |
 | E 404 | Alginato de cálcio |
+
+Número E Designação
+
+E 334 Ácido L(+)-tartárico
+
+E 335 Tartaratos de sódio
+
+E 336 Tartaratos de potássio
+
+E 337 Tartarato de sódio e potássio
+
+E 354 Tartarato de cálcio

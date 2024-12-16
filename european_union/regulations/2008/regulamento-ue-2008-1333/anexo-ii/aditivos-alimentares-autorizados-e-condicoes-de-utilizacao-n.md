@@ -36,6 +36,8 @@
 | Grupo I | Aditivos |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente coalhada |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 750 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -376,7 +378,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) | Unicamente produtos não curados |  |
-| [▼M116](http://publications.europa.eu/resource/celex/32024R2608) |  |  |  |  |  |
+| [▼M117](http://publications.europa.eu/resource/celex/32024R2608) |  |  |  |  |  |
 | E 460(ii) | Celulose em pó | *quantum satis* |  | Unicamente produtos curados e não curados ralados ou em fatias; produtos à base de queijo de pasta mole não curados para barrar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 504 | Carbonatos de magnésio | *quantum satis* |  | Unicamente produtos curados |  |
@@ -384,7 +386,7 @@
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício, silicato de cálcio, silicato de magnésio, talco | 10 000 | (1) | Unicamente produtos de pasta dura e semidura em fatias ou ralados Período de aplicação: até 31 de janeiro de 2014 |  |
 | E 551-553 | Dióxido de silício – silicatos | 10 000 | (1) | Unicamente produtos de pasta dura e semidura em fatias ou ralados Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
-| [▼M116](http://publications.europa.eu/resource/celex/32024R2608) |  |  |  |  |  |
+| [▼M117](http://publications.europa.eu/resource/celex/32024R2608) |  |  |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  | Unicamente produtos curados; produtos à base de queijo de pasta mole não curados para barrar |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -407,6 +409,9 @@
 | E 251-252 | Nitratos | 75 | (30) (XA) (XB) | Unicamente sucedâneos de queijo à base de produtos lácteos Período de aplicação: a partir de 9 de outubro de 2025 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente sucedâneos de queijo (apenas tratamento da superfície) |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 240 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente sucedâneos de natas batidas |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente sucedâneos de queijo fundido |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 30 000 | (1) (4) | Unicamente branqueadores para bebidas |  |
@@ -503,6 +508,9 @@
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (2) | Unicamente gorduras para fritura |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 321 | Butil-hidroxitolueno (BHT) | 100 |  | Unicamente gorduras para fritura |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 1 300 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente matérias gordas para barrar |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 100 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 115.º e no anexo XV do Regulamento (CE) n.º 1234/2007, com um teor de matéria gorda igual ou inferior a 41 % |  |
 | [▼M59](http://publications.europa.eu/resource/celex/32016R0056) |  |  |  |  |  |
@@ -513,7 +521,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -818,10 +826,12 @@
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
 | E 332 | Citratos de potássio | *quantum satis* |  |  |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  |  |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |  |  |  |
-| E 335 | Tartaratos de sódio | *quantum satis* |  |  |  |
-| E 336 | Tartaratos de potássio | *quantum satis* |  |  |  |
-| E 337 | Tartarato de sódio e potássio | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334 | Ácido L(+)-tartárico | *quantum satis* | 9 000 | (98) |  |
+| E 335 | Tartaratos de sódio | *quantum satis* | 9 000 | (51) (98) |  |
+| E 336 | Tartaratos de potássio | *quantum satis* | 9 000 | (51) (98) |  |
+| E 337 | Tartarato de sódio e potássio | *quantum satis* | 9 000 | (51) (98) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 250 |  | Unicamente leguminosas, cogumelos e alcachofras |  |
 | E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | *quantum satis* |  | Unicamente castanhas conservadas em líquido |  |
 | E 412 | Goma de guar | *quantum satis* |  | Unicamente castanhas conservadas em líquido |  |
@@ -856,6 +866,9 @@
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | (55): Expresso em Sn |  |  |  |  |  |
 | (56): Expresso em Fe |  |  |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| (98): Teores máximos individualmente ou para a combinação de E 334-337 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.4** | **Preparações de frutas e produtos hortícolas, excepto produtos abrangidos pela categoria 5.4** |  |  |  |  |
 | **04.2.4.1** | **Preparações de frutas e produtos hortícolas, excepto compotas** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -921,6 +934,9 @@
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente preparações à base de azeitona |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos hortícolas de cor branca e cogumelos, transformados |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 3 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente frutas secas reidratadas, líchias e *mostarda di frutta* |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 300 | (3) | Unicamente polpa de cebola, de alho e de chalota |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 800 | (3) | Unicamente polpa de rábano |  |
@@ -999,8 +1015,8 @@
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  |  |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |  |  |  |
-| E 335 | Tartaratos de sódio | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 350 | Malatos de sódio | *quantum satis* |  |  |  |
 | E 440 | Pectinas | *quantum satis* |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
@@ -1067,8 +1083,8 @@
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  |  |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |  |  |  |
-| E 335 | Tartaratos de sódio | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 350 | Malatos de sódio | *quantum satis* |  |  |  |
 | E 400-404 | Ácido algínico – alginatos | 10 000 | (32) |  |  |
 | E 406 | Ágar-ágar | 10 000 | (32) |  |  |
@@ -1149,8 +1165,8 @@
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  |  |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |  |  |  |
-| E 335 | Tartaratos de sódio | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 350 | Malatos de sódio | *quantum satis* |  |  |  |
 | E 400-404 | Ácido algínico – alginatos | 10 000 | (32) |  |  |
 | E 406 | Ágar-ágar | 10 000 | (32) |  |  |
@@ -1227,6 +1243,8 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) |  |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 25 | (1) | Unicamente batata desidratada |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 240 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Incluindo batata pré-frita congelada e ultracongelada**◄** |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) | Unicamente produtos à base de batata desidratados |  |
@@ -1337,6 +1355,9 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente fruta e produtos hortícolas, angélicas e cascas de citrinos confitados, cristalizados ou glaceados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos de confeitaria à base de xarope de glucose (transferência apenas a partir do xarope de glucose) |  |
 | E 297 | Ácido fumárico | 1 000 |  | Unicamente produtos de confeitaria à base de açúcar |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 25 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente produtos de confeitaria à base de açúcar, excepto fruta confitada |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 800 | (1) (4) | Unicamente fruta confitada |  |
 | E 405 | Alginato de propilenoglicol | 1 500 |  | Unicamente produtos de confeitaria à base de açúcar |  |
@@ -1500,6 +1521,8 @@
 | E 297 | Ácido fumárico | 2 000 |  |  |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 400 | (1) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 25 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* | (1) (4) |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) |  |  |
@@ -1610,6 +1633,9 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente recheios de fruta para produtos de pastelaria |  |
 | E 297 | Ácido fumárico | 1 000 |  |  |  |
 | E 297 | Ácido fumárico | 2 500 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios e coberturas para padaria e pastelaria fina**◄** |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 11 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) | Unicamente coberturas (xaropes para panquecas, xaropes aromatizados para batidos de leite e gelados; produtos semelhantes) |  |
 | E 355-357 | Ácido adípico – adipatos | 2 000 | (1) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios e coberturas para padaria e pastelaria fina**◄** |  |
@@ -1799,7 +1825,8 @@
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
 | E 322 | Lecitinas | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | **06.4.2** | **Massas alimentícias secas** |  |  |  |  |
@@ -1813,7 +1840,8 @@
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
 | E 322 | Lecitinas | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | **06.4.4** | ***Gnocchi* de batata** |  |  |  |  |
@@ -1827,7 +1855,8 @@
 | E 270 | Ácido láctico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
 | E 304 | Ésteres de ácidos gordos do ácido ascórbico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
 | E 330 | Ácido cítrico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
-| E 334 | Ácido tartárico (L(+)-) | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.4.5** | **Recheios para massas alimentícias (raviole e produtos semelhantes)** |  |  |  |  |
@@ -1901,6 +1930,8 @@
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente *Semmelknödelteig* |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente cereais pré-cozinhados |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 740 | (1) (2) |  |  |
 | [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
@@ -1918,6 +1949,8 @@
 | E 280-283 | Ácido propiónico — propionatos | 3 000 | (1) (6) | Unicamente pão pré-embalado em fatias e pão de centeio |  |
 | E 280-283 | Ácido propiónico — propionatos | 2 000 | (1) (6) | Unicamente pão com valor energético reduzido; pão parcialmente cozido pré-embalado; pãezinhos, «tortillas» e pão pita pré-embalados; *pølsebrød*, *boller* e *dansk flutes* pré-embalados |  |
 | E 280-283 | Ácido propiónico — propionatos | 1 000 | (1) (6) | Unicamente pão pré-embalado |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 15 000 | (1) (2) | Exceto produtos das categorias 7.1.1 e 7.1.2 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente *soda bread* |  |
 | [▼M47](http://publications.europa.eu/resource/celex/32014R1084) |  |  |  |  |  |
@@ -1996,6 +2029,8 @@
 | E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente padaria e pastelaria fina pré-embalada (incluindo produtos de confeitaria à base de farinha) com uma atividade da água superior a 0,65**◄** |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente misturas para bolos |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 18 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
@@ -2273,6 +2308,8 @@
 | E 316 | Eritorbato de sódio | 500 | (9) | [**►C9**](http://publications.europa.eu/resource/celex/32011R1129R%2809%29) Unicamente produtos de salga e charcutaria e conservas de carne**◄** |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 3 000 | (1) (2) | Exceto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 250 |  | Unicamente *libamáj, libamáj egészben, libamáj tömbben* |  |
@@ -2654,6 +2691,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 315 | Ácido eritórbico | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
 | E 316 | Eritorbato de sódio | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 2 300 | (1) (2) |  |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32013R0723) |  |  |  |  |  |
 | E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 15 | (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura não superior a 10 % |  |
 | E 392 | Extratos de [**►C5**](http://publications.europa.eu/resource/celex/32013R0723R%2801%29) alecrim**◄** | 150 | (41) (46) | Unicamente peixe e produtos da pesca, incluindo moluscos e crustáceos, com um teor de gordura superior a 10 % |  |
@@ -2874,7 +2913,8 @@
 | E 327 | Lactato de cálcio | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
-| E 336 | Tartaratos de potássio | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 341 | Fosfatos de cálcio | *quantum satis* |  |  |  |
 | E 407 | Carragenina | *quantum satis* |  |  |  |
 | E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | *quantum satis* |  |  |  |
@@ -2930,8 +2970,10 @@
 | E 296 | Ácido málico | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |  |  |  |
-| E 336 | Tartaratos de potássio | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334 | Ácido L(+)-tartárico | *quantum satis* | 270 000 | (99) |  |
+| E 336 | Tartaratos de potássio | *quantum satis* | 270 000 | (51) (99) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 414 | Goma arábica (goma de acácia) | *quantum satis* |  |  |  |
 | E 440 | Pectinas | *quantum satis* |  |  |  |
 | E 460 | Celulose | *quantum satis* |  |  |  |
@@ -2970,8 +3012,12 @@
 | E 1201 | Polivinilpirrolidona | *quantum satis* |  |  |  |
 | E 1202 | Polivinilpolipirrolidona | *quantum satis* |  |  |  |
 | E 1521 | Polietilenoglicol | *quantum satis* |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| (99): Teores máximos individualmente ou para a combinação de E 334 e E 336 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12** | **Sais, especiarias, sopas, molhos, saladas e produtos proteicos** |  |  |  |  |
 | **12.1** | **Sal e sucedâneos de sal** |  |  |  |  |
@@ -3040,6 +3086,8 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente temperos à base de sumos de citrinos |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 200 | (1) (13) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 17 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
@@ -3079,6 +3127,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Excepto mostarda de Dijon |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 500 | (3) | Unicamente mostarda de Dijon |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 12 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (41) (46) |  |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
 | E 951 | Aspartame | 350 |  |  |  |
@@ -3120,6 +3171,8 @@
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 500 | (1) (2) | Unicamente sopas líquidas e caldos (não enlatados) |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) | Unicamente sopas e caldos desidratados |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 240 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) |  |  |
 | E 363 | Ácido succínico | 5 000 |  |  |  |
@@ -3181,6 +3234,8 @@
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 4 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 75 |  | Unicamente molhos emulsionados |  |
@@ -3240,6 +3295,8 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 1 800 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 350 |  | Unicamente *Feinkostsalat* |  |
 | E 951 | Aspartame | 350 |  | Unicamente *Feinkostsalat* |  |
@@ -3275,6 +3332,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente sucedâneos de carne, peixe, crustáceos e cefalópodes |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente gelatina |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 240 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente bebidas à base de proteínas vegetais |  |
 | E 959 | Neo-hesperidina DC | 5 |  | Unicamente produtos proteicos vegetais, unicamente como intensificador de sabor |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -3371,15 +3431,18 @@
 | E 331 | Citratos de sódio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 332 | Citratos de potássio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
-| E 334 | Ácido L(+)-tartárico | 5 000 | (42) | Unicamente a forma L(+); unicamente bolachas, biscoitos e tostas e alimentos para bebés |  |
-| E 335 | Tartaratos de sódio | 5 000 | (42) | Unicamente a forma L(+); unicamente bolachas, biscoitos e tostas e alimentos para bebés |  |
-| E 336 | Tartaratos de potássio | 5 000 | (42) | Unicamente a forma L(+); unicamente bolachas, biscoitos e tostas e alimentos para bebés |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334 | Ácido L(+)-tartárico | 5 000 | (100) | Unicamente a forma L(+); unicamente bolachas, biscoitos e tostas e alimentos para bebés |  |
+| E 335 | Tartaratos de sódio | 5 000 | (51) (100) | Unicamente a forma L(+); unicamente bolachas, biscoitos e tostas e alimentos para bebés |  |
+| E 336 | Tartaratos de potássio | 5 000 | (51) (100) | Unicamente a forma L(+); unicamente bolachas, biscoitos e tostas e alimentos para bebés |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338 | Ácido fosfórico | 1 000 | (4) | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 339 | Fosfatos de sódio | 1 000 | (4) (20) | Unicamente cereais |  |
 | E 340 | Fosfatos de potássio | 1 000 | (4) (20) | Unicamente cereais |  |
 | E 341 | Fosfatos de cálcio | 1 000 | (4) (20) | Unicamente cereais |  |
 | E 341 | Fosfatos de cálcio | 1 000 | (4) | Unicamente sobremesas à base de fruta |  |
-| E 354 | Tartarato de cálcio | 5 000 | (42) | Unicamente a forma L(+); unicamente bolachas, biscoitos e tostas |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 400 | Ácido algínico | 500 | (23) | Unicamente sobremesas e pudins |  |
 | E 401 | Alginato de sódio | 500 | (23) | Unicamente sobremesas e pudins |  |
 | E 402 | Alginato de potássio | 500 | (23) | Unicamente sobremesas e pudins |  |
@@ -3431,6 +3494,10 @@
 | (22): Os aditivos E 471, E 472a, E 472b e E 472c são autorizados estremes ou em combinação |  |  |  |  |  |
 | (23): Os aditivos E 400, E 401, E 402 e E 404 são autorizados estremes ou em combinação |  |  |  |  |  |
 | (42): Como resíduo |  |  |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
+| (100): Teores máximos individualmente ou para a combinação de E 334, E 335 e E 336 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **13.1.4** | **Outros alimentos destinados a crianças jovens** |  |  |  |  |
 |  | Nota: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |  |
@@ -3672,7 +3739,8 @@
 | E 296 | Ácido málico | 3 000 |  | Unicamente sumo de ananás |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | 3 000 |  |  |  |
-| E 336 | Tartaratos de potássio | *quantum satis* |  | Unicamente sumo de uva |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 440 | Pectinas | 3 000 |  | Unicamente sumos de ananás e maracujá |  |
 | E 900 | Dimetilpolissiloxano | 10 |  | Unicamente sumo de ananás e *sød … saft* e *sødet … saft* |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -3745,6 +3813,9 @@
 | E 246 | Glicolípidos | 50 |  | Exceto bebidas de base láctea |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 297 | Ácido fumárico | 1 000 |  | Unicamente pós instantâneos para bebidas à base de frutos |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 4 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 700 | (1) (4) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 500 | (1) (4) | Unicamente bebidas para desportistas |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 4 000 | (1) (4) | Unicamente bebidas para desportistas com proteína de soro de leite |  |
@@ -3879,7 +3950,7 @@
 | E 961 | Neotame | 20 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
-| E 969 | Advantame | 6 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; « Bière de table/Tafelbier/Table Beer »(com um teor original do mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
+| E 969 | Advantame | 6 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; « Bière de table/Tafelbier/Table Beer» (com um teor original do mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 25 | (52) | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 951 | Aspartame | 25 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
@@ -3905,7 +3976,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013** |  |  |  |  |
-| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0039) e das respetivas medidas de execução |  |  |  |  |  |
+| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0039) e das respetivas medidas de execução |  |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
@@ -4033,6 +4104,8 @@
 | E 174 | Prata | *quantum satis* |  | Unicamente licores |  |
 | E 175 | Ouro | *quantum satis* |  | Unicamente licores |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente bebidas alcoólicas destiladas que contêm peras inteiras |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 1 000 | (1) (2) |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) | Exceto: anexo I, categoria 2, do Regulamento (UE) 2019/787 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -4045,6 +4118,9 @@
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  | Unicamente licores emulsionados |  |
 | E 481-482 | Estearoíl-2-lactilatos | 8 000 | (1) | Unicamente licores emulsionados |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
@@ -4089,6 +4165,9 @@
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 8 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -4133,6 +4212,9 @@
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 8 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -4165,6 +4247,9 @@
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 8 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -4198,6 +4283,8 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente *napój winny owocowy, napój winny miodowy, aromatyzowany napój winny owocowy, aromatyzowany napój winny miodowy* |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) | Unicamente em bebidas à base de mosto de uvas fermentado |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 8 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) ————— |  |  |  |  |  |
@@ -4274,6 +4361,8 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente aperitivos à base de cereais ou de batata |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente aperitivos à base de cereais |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 60 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (41) (46) |  |  |
@@ -4392,7 +4481,7 @@
 | E 160b ii) | Norbixina de anato | 7,5 | (94) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| [▼M115](http://publications.europa.eu/resource/celex/32024R2597) |  |  |  |  |  |
+| [▼M116](http://publications.europa.eu/resource/celex/32024R2597) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico — sorbato de potássio | 1 000 | (1) (2) | Unicamente *Frugtgrød*, *Rote Grütze* e *Pasha*; sobremesas aquosas gelificadas com aromas de frutos |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente *Ostkaka* |  |
@@ -4402,6 +4491,9 @@
 | E 234 | Nisina | 3 |  | Unicamente pudins de semolina e tapioca e produtos semelhantes |  |
 | E 280-283 | Ácido propiónico – propionatos | 1 000 | (1) (6) | Unicamente *Christmas pudding* |  |
 | E 297 | Ácido fumárico | 4 000 |  | Unicamente sobremesas tipo gelatina, sobremesas com aroma de fruta, misturas em pó para sobremesas |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 3 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 7 000 | (1) (4) | Unicamente misturas em pó para sobremesas |  |
 | E 355-357 | Ácido adípico – adipatos | 1 000 | (1) | Unicamente misturas em pó para sobremesas |  |
@@ -4455,7 +4547,7 @@
 | [▼M89](http://publications.europa.eu/resource/celex/32020R0279) |  |  |  |  |  |
 | **17** | **Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE** |  |  |  |  |
 |  | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |
-|  | Os teores máximos de utilização que são indicados para os corantes, polióis, adoçantes e E 200-213, E 338-452, E 405, E 416, E 432-436, E 459, E 468, E 473-475, E 491-495, E 551-553, E 901-904, E 961, E 1201-1204, E 1505 e E 1521 referem-se aos suplementos alimentares prontos a consumir preparados de acordo com as instruções de utilização fornecidas pelo fabricante. O fator de diluição para os suplementos alimentares que têm de ser diluídos ou dissolvidos tem de ser comunicado, juntamente com as instruções de utilização. |  |  |  |  |
+|  | [**►M115**](http://publications.europa.eu/resource/celex/32024R1451) Os teores máximos de utilização que são indicados para os corantes, polióis, edulcorantes, E 200-213, E 334-337 e E 354, E 338-452, E 405, E 416, E 432-436, E 459, E 468, E 473-475, E 491-495, E 551-553, E 901-904, E 961, E 1201-1204, E 1505 e E 1521 referem-se aos suplementos alimentares prontos a consumir preparados de acordo com as instruções de utilização fornecidas pelo fabricante. O fator de diluição para os suplementos alimentares que têm de ser diluídos ou dissolvidos tem de ser comunicado, juntamente com as instruções de utilização. **◄** |  |  |  |  |
 | [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | **17.1** | **Suplementos alimentares que se apresentam em forma sólida, exceto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  | E 410, E 412, E 415, E 417 e E 425 não podem ser utilizados para produzir suplementos alimentares desidratados que se destinem a ser reidratados após ingestão |  |
@@ -4477,6 +4569,10 @@
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-213 | Ácido sórbico — sorbatos; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente suplementos alimentares em forma seca e que contenham preparações de vitamina A e de combinações de vitaminas A e D, exceto suplementos alimentares para mastigar |  |
 | E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 400 | (1) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 100 000 | (1) (2) | Exceto suplementos alimentares para mastigar |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 130 000 | (1) (2) | Unicamente suplementos alimentares para mastigar |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | *quantum satis* |  |  |  |
 | E 392 | Extratos de alecrim | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
@@ -4574,6 +4670,9 @@
 | E 160d | Licopeno | 30 |  |  |  |
 | E 200-213 | Ácido sórbico — sorbatos; ácido benzoico — benzoatos | 2 000 | (1) (2) | Exceto suplementos alimentares em xarope |  |
 | E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 400 | (1) |  |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos | 6 000 | (1) (2) |  |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | *quantum satis* |  |  |  |
 | E 392 | Extratos de alecrim | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |

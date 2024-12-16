@@ -43,10 +43,8 @@
 | E 331 | Citratos de sódio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 332 | Citratos de potássio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 333 | Citratos de cálcio | *quantum satis* | *quantum satis* | *quantum satis* |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* | *quantum satis* | *quantum satis* |  |
-| E 335 | Tartaratos de sódio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
-| E 336 | Tartaratos de potássio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
-| E 337 | Tartarato de sódio e potássio | *quantum satis* | *quantum satis* | *quantum satis* |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |  |
 | E 350 | Malatos de sódio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 338 | Ácido fosfórico | 10 000 mg/kg (expresso em P2O5) | *quantum satis* | *quantum satis* |  |
 | E 339 | Fosfatos de sódio | 50 000 mg/kg (estremes ou em combinação, expresso em P2O5) | *quantum satis* | *quantum satis* | Sim |
@@ -55,7 +53,8 @@
 | E 343 | Fosfatos de magnésio |  |  |  |  |
 | E 351 | Malato de potássio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 352 | Malatos de cálcio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
-| E 354 | Tartarato de cálcio | *quantum satis* | *quantum satis* | *quantum satis* |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |  |
 | E 380 | Citrato triamónico | *quantum satis* | *quantum satis* | *quantum satis* |  |
 | E 400 | Ácido algínico | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 401 | Alginato de sódio | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
@@ -149,7 +148,7 @@
 | E 1442 | Fosfato de hidroxipropildiamido | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | *quantum satis* | *quantum satis* | Sim |
-| E 1520 | Propano-1,2-diol (propilenoglicol) | 500 g/kg | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0044) | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0044) | Sim, unicamente como agente de transporte |
+| E 1520 | Propano-1,2-diol (propilenoglicol) | 500 g/kg | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0044) | (ver nota de rodapé) [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0044) | Sim, unicamente como agente de transporte |
 | (^1^) Incluindo enzimas autorizadas como aditivos alimentares (^2^) Teor máximo a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505, E 1517 e E 1518). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |  |
 
 (1) Os aditivos alimentares constantes da parte 6, quadro 1, do presente anexo, geralmente autorizados em géneros alimentícios ao abrigo do princípio geral *quantum satis*, inscritos no anexo II, parte C, ponto 1, grupo I, foram incluídos como aditivos alimentares nas enzimas alimentares ao abrigo do princípio geral *quantum satis*, salvo indicação em contrário.

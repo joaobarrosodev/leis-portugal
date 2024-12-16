@@ -30,15 +30,16 @@
 | E 331 | Citratos de sódio | *quantum satis* | Todos os nutrientes |  |
 | E 332 | Citratos de potássio | *quantum satis* | Todos os nutrientes |  |
 | E 333 | Citratos de cálcio | *quantum satis* | Todos os nutrientes |  |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* | Todos os nutrientes |  |
-| E 335 | Tartaratos de sódio | *quantum satis* | Todos os nutrientes |  |
-| E 336 | Tartaratos de potássio | *quantum satis* | Todos os nutrientes |  |
-| E 337 | Tartarato de sódio e potássio | *quantum satis* | Todos os nutrientes |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |
+| E 334-337 e E 354 | Ácido tartárico — tartaratos (quadro 8 da parte 6) | 1 000 mg/kg, estremes ou em combinação, na preparação de nutrientes | Todos os nutrientes |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |
 | E 338 – E 452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos (quadro 6 da parte 6) | 40 000 mg/kg, expresso em P2O5, na preparação de nutrientes | Todos os nutrientes |  |
 | E 350 | Malatos de sódio | *quantum satis* | Todos os nutrientes |  |
 | E 351 | Malato de potássio | *quantum satis* | Todos os nutrientes |  |
 | E 352 | Malatos de cálcio | *quantum satis* | Todos os nutrientes |  |
-| E 354 | Tartarato de cálcio | *quantum satis* | Todos os nutrientes |  |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |
 | E 380 | Citrato triamónico | *quantum satis* | Todos os nutrientes |  |
 | E 392 | Extractos de [**►C3**](http://publications.europa.eu/resource/celex/32011R1130R%2802%29) alecrim**◄** | 1 000 mg/kg na preparação de beta-caroteno e licopeno; 5 mg/kg no produto final (expresso como a soma de carnosol e de ácido carnósico) | Em preparações de beta-caroteno e licopeno |  |
 | E 400 – E 404 | Ácido algínico – alginatos (quadro 7 da parte 6) | *quantum satis* | Todos os nutrientes | Sim |
@@ -139,8 +140,8 @@
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | Todos os nutrientes | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | Todos os nutrientes | Sim |
 | E 1452 | Octenilsuccinato de amido alumínico | 35 000 mg/kg no género alimentício final | Em suplementos alimentares, tal como definidos na Directiva 2002/46/CE, em virtude da sua utilização em preparações de vitaminas, unicamente para fins de encapsulação | Sim |
-| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0047) | Todos os nutrientes | Sim, unicamente como agente de transporte |
-| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0047) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0047) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0047) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
 | (^1^) Teor máximo de E 1518 e E 1520 a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505 e E 1517). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |
 
 — Aditivos alimentares adicionados aos nutrientes para uso em alimentos destinados a lactentes e crianças jovens, constantes do anexo II, parte E, ponto 13.1

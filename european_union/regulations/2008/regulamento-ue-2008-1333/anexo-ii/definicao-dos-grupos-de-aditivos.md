@@ -5,7 +5,7 @@
 | E 170 | Carbonato de cálcio | *quantum satis* |
 | E 260 | Ácido acético | *quantum satis* |
 | [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |  |
-| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0029) | *quantum satis* |
+| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0029) | *quantum satis* |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |
 | E 262 | Acetatos de sódio | *quantum satis* |
 | E 263 | Acetato de cálcio | *quantum satis* |
@@ -31,37 +31,36 @@
 | E 331 | Citratos de sódio | *quantum satis* |
 | E 332 | Citratos de potássio | *quantum satis* |
 | E 333 | Citratos de cálcio | *quantum satis* |
-| E 334 | Ácido L(+)-tartárico | *quantum satis* |
-| E 335 | Tartaratos de sódio | *quantum satis* |
-| E 336 | Tartaratos de potássio | *quantum satis* |
-| E 337 | Tartarato de sódio e potássio | *quantum satis* |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |
 | E 350 | Malatos de sódio | *quantum satis* |
 | E 351 | Malato de potássio | *quantum satis* |
 | E 352 | Malatos de cálcio | *quantum satis* |
-| E 354 | Tartarato de cálcio | *quantum satis* |
+| [▼M115](http://publications.europa.eu/resource/celex/32024R1451) ————— |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |
 | E 380 | Citrato triamónico | *quantum satis* |
-| E 400 | Ácido algínico | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 401 | Alginato de sódio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 402 | Alginato de potássio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 403 | Alginato de amónio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 404 | Alginato de cálcio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 406 | Ágar-ágar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 407 | Carragenina | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 407a | Algas *Eucheuma* transformadas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0027) |
-| E 412 | Goma de guar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0027) |
-| E 413 | Goma adragante | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 414 | Goma arábica (goma de acácia) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
-| E 415 | Goma xantana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0027) |
-| E 417 | Goma de tara | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0027) |
-| E 418 | Goma gelana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 400 | Ácido algínico | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 401 | Alginato de sódio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 402 | Alginato de potássio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 403 | Alginato de amónio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 404 | Alginato de cálcio | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 406 | Ágar-ágar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 407 | Carragenina | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 407a | Algas *Eucheuma* transformadas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0027) |
+| E 412 | Goma de guar | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0027) |
+| E 413 | Goma adragante | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 414 | Goma arábica (goma de acácia) | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 415 | Goma xantana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0027) |
+| E 417 | Goma de tara | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0027) |
+| E 418 | Goma gelana | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
 | E 422 | Glicerol | *quantum satis* |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |
-| E 425 | Konjac i) Goma de *konjac* ii) Glucomanano de *konjac* | 10 g/kg, estreme ou em combinação [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0027) [(^3^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0028) |
+| E 425 | Konjac i) Goma de *konjac* ii) Glucomanano de *konjac* | 10 g/kg, estreme ou em combinação [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0027) [(^3^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0028) |
 | [▼M89](http://publications.europa.eu/resource/celex/32020R0279) |  |  |
 | E 426 | Hemicelulose de soja | *quantum satis* |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |
-| E 440 | Pectinas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |
+| E 440 | Pectinas | *quantum satis* [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0026) |
 | E 460 | Celulose | *quantum satis* |
 | E 461 | Metilcelulose | *quantum satis* |
 | E 462 | Etilcelulose | *quantum satis* |
@@ -346,6 +345,20 @@ E 319 *terc*-Butil-hidroquinona (TBHQ)
 
 E 320 Butil-hidroxianisole (BHA)
 
+k.2) E 334-337 e E 354: Ácido tartárico — tartaratos
+
+Número E Designação
+
+E 334 Ácido L(+)-tartárico
+
+E 335 Tartaratos de sódio
+
+E 336 Tartaratos de potássio
+
+E 337 Tartarato de sódio e potássio
+
+E 354 Tartarato de cálcio
+
 l) E 338-341, E 343 e E 450-452: Ácido fosfórico – fosfatos – di, tri e polifosfatos
 
 | Número E | Designação |
@@ -355,7 +368,7 @@ l) E 338-341, E 343 e E 450-452: Ácido fosfórico – fosfatos – di, tri e po
 | E 340 | Fosfatos de potássio |
 | E 341 | Fosfatos de cálcio |
 | E 343 | Fosfatos de magnésio |
-| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0030) |
+| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0030) |
 | E 451 | Trifosfatos |
 | E 452 | Polifosfatos |
 | (^1^) Não se inclui o E 450 (ix) |  |
@@ -426,7 +439,7 @@ E 522 Sulfato de alumínio e potássio
 
 E 523 Sulfato de alumínio e amónio
 
-s.1) E 551 – 559: Dióxido de silício – silicatos ([^7^](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0031))
+s.1) E 551 – 559: Dióxido de silício – silicatos ([^7^](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0031))
 
 Número E Designação
 
@@ -446,7 +459,7 @@ E 556 Silicato de alumínio e cálcio
 
 E 559 Silicato de alumínio (caulino)
 
-s.2) E 551 – 553: Dióxido de silício – silicatos ([^8^](http://publications.europa.eu/resource/cellar/3e3de0ce-920c-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0032))
+s.2) E 551 – 553: Dióxido de silício – silicatos ([^8^](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0032))
 
 Número E Designação
 
