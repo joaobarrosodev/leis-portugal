@@ -64,15 +64,15 @@ b) Assegure que a pessoa singular ou coletiva, entidade ou organismo constante d
 
 Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 270 na rubrica “Entidades” do anexo I, nas condições que considerem adequadas e após terem determinado que:
 
-a) Tal é necessário para permitir o pagamento devido pela entidade constante da entrada 270 na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e3952f74-7a97-11ef-bbbe-01aa75ed71a1.0020.03/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
+a) Tal é necessário para permitir o pagamento devido pela entidade constante da entrada 270 na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/546d03d7-d24d-11ef-be2a-01aa75ed71a1.0020.03/DOC_2#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
 
 b) Esse pagamento constitui a indemnização ou prestação concedida na sequência da ocorrência de um risco e não viola o artigo 2.º, n.º 2, do presente regulamento.
 
 5-F.
 
-Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos ou recursos económicos congelados, ou a disponibilização de determinados fundos ou recursos económicos, às pessoas constantes das entradas 92, 674, 675, 694, 880, 882, 909 e 920 na rubrica “Pessoas” do anexo I e às entidades constantes das entradas 38 e 39 na rubrica “Entidades” do anexo I, após terem determinado que:
+Em derrogação do artigo 2.º do presente regulamento, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos ou recursos económicos congelados, ou a disponibilização de determinados fundos ou recursos económicos, às pessoas constantes das entradas 92, 694 e 920 na rubrica «Pessoas» do anexo I, após terem determinado que:
 
-a) Os fundos ou recursos económicos são necessários para a venda e transferência, até 30 de junho de 2024, de direitos de propriedade direta ou indiretamente detidos por uma dessas pessoas ou entidades sobre uma pessoa coletiva, entidade ou organismo estabelecido na União; e
+a) Os fundos ou recursos económicos são necessários para a venda e transferência, até 30 de junho de 2025, de direitos de propriedade direta ou indiretamente detidos por uma dessas pessoas sobre uma pessoa singular ou coletiva, entidade ou organismo estabelecido na União; e
 
 b) O produto dessa venda e transferência é congelado.
 
@@ -105,5 +105,19 @@ Só podem ser beneficiários da transferência referida no primeiro parágrafo d
 Pode ser concedida uma autorização por requerente ao abrigo do presente número.
 
 O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente número no prazo de uma semana a contar da mesma.
+
+5-J.
+
+Em derrogação do artigo 2.º do presente regulamento, as autoridades competentes de um Estado-Membro podem, nas condições que considerem adequadas, autorizar o desbloqueamento de saldos de caixa congelados por uma central de valores mobiliários na aceção do Regulamento (UE) n.º 909/2014 e atribuíveis à entidade que figura na entrada 101 do título «Entidades» do anexo I do presente regulamento ou a qualquer outra entidade que figure nesse título do anexo I, após terem determinado que:
+
+(a) A central de valores mobiliários em questão mantém uma conta ou contas junto da entidade que figura na entrada 101 do título «Entidades» do anexo I do presente regulamento;
+
+(b) A entidade que figura na entrada 101 do título «Entidades» do anexo I do presente regulamento ou qualquer outra entidade que figure nesse título mantém uma conta ou contas junto da central de valores mobiliários que detém o saldo de caixa a ser desbloqueado;
+
+(c) A entidade que figura na entrada 101 do título «Entidades» do anexo I do presente regulamento debitou um montante da conta ou das contas a que se refere a alínea a) do presente número, por força de lei, decreto, regulamento, decisão judicial ou administrativa ou qualquer outra medida, direta ou indiretamente atribuível à Federação da Rússia, sem o consentimento prévio da central de valores mobiliários em questão;
+
+(d) O saldo de caixa desbloqueado é utilizado pela central de valores mobiliários em questão para cumprir as suas obrigações legais para com os seus participantes e não excede o montante debitado a que se refere a alínea c) do presente número; e
+
+(e) O saldo de caixa desbloqueado não é disponibilizado em violação do disposto no artigo 2.º, n.º 2.
 
 6. O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente artigo no prazo de duas semanas a contar da mesma.
