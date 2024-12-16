@@ -10,7 +10,7 @@
 
 Os pedidos de contribuições são enviados quando:
 
-a) O Comité tiver adotado um orçamento para um dado exercício. O primeiro pedido de contribuições cobre as necessidades de pagamento para os primeiros oito meses. O segundo pedido de contribuições cobre o saldo remanescente das contribuições, tendo em conta o saldo do exercício anterior caso o Comité tenha decidido afetar esse saldo ao orçamento em curso;
+a) O Comité tiver adotado um orçamento para um dado exercício. O primeiro pedido de contribuições cobre, no máximo, as necessidades de pagamento para os primeiros oito meses, tendo em conta as necessidades dos Estados-Membros. Os pedidos de contribuições subsequentes cobrem o saldo remanescente das contribuições, tendo em conta o saldo do exercício anterior caso o Comité tenha decidido afetar esse saldo ao orçamento em curso. Os pedidos de contribuições têm em conta o calendário indicativo dos pedidos de contribuições a que se refere o artigo 25.º, n.º 3, alínea a);
 
 b) For adotado um orçamento retificativo, tal como previsto no artigo 19.º e os pedidos de contribuições previstos para o exercício não satisfaçam atempadamente as necessidades de pagamento;
 
@@ -36,4 +36,4 @@ c) Forem necessárias contribuições para os depósitos mínimos e para a sua r
 
 14. Quando houver reembolsos pendentes e se estes não puderem ser efetuados integralmente através de uma dedução das contribuições devidas ao Mecanismo, é efetuado o pagamento aos Estados-Membros em causa no prazo de 30 dias.
 
-15. Para além dos pagamentos efetuados na sequência de um pedido de contribuições enviado nos termos do presente artigo, um Estado-Membro pode, a título voluntário e em coordenação com o administrador responsável, pagar contribuições antecipadas num determinado exercício. Nesse caso, o Estado-Membro que pagou a contribuição antecipada indica, em coordenação com o administrador responsável, os exercícios relativamente aos quais esse montante deve ser deduzido das suas contribuições futuras.
+15. Para além dos pagamentos efetuados na sequência de um pedido de contribuições enviado nos termos do presente artigo, um Estado-Membro pode, a título voluntário e em coordenação com o administrador responsável, pagar contribuições antecipadas num determinado exercício. Nesse caso, o Estado-Membro que pagou a contribuição antecipada indica, em coordenação com o administrador responsável, os exercícios, que podem incluir o ano em que a contribuição antecipada foi paga, relativamente aos quais esse montante deve ser deduzido das suas contribuições futuras.

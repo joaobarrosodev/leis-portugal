@@ -8,11 +8,11 @@
 
 4.
 
-O destino final dos equipamentos e infraestruturas financiados em comum é aprovado pelo Comité, tendo em conta as necessidades operacionais e os critérios financeiros. O destino final pode ser o seguinte:
+O destino final dos equipamentos e infraestruturas financiados em comum é aprovado pelo Comité, tendo em conta as necessidades operacionais e os critérios financeiros. O destino final pode ser, nomeadamente, o seguinte:
 
-a) As infraestruturas podem ser vendidas ou cedidas, através do Mecanismo, ao país anfitrião, a um Estado-Membro ou a terceiros;
+a) As infraestruturas podem ser vendidas, cedidas ou doadas, através do Mecanismo, ao país anfitrião, a um Estado-Membro, a outras operações, a instituições, órgãos ou organismos da União ou a terceiros;
 
-b) Os equipamentos podem ser vendidos, através do Mecanismo, a um Estado-Membro, ao país anfitrião ou a um terceiro, ou armazenados e mantidos pelo Mecanismo, por um Estado-Membro ou por esse terceiro, para serem utilizados numa operação posterior.
+b) Os equipamentos podem ser vendidos, cedidos ou doados, através do Mecanismo, a um Estado-Membro, a outra operação, a instituições, órgãos ou organismos da União, ao país anfitrião, a um país terceiro ou a um terceiro, ou armazenados e mantidos pelo Mecanismo, por um Estado-Membro ou por esse terceiro, para serem utilizados numa operação posterior.
 
 5. Em caso de venda, os equipamentos e infraestruturas são vendidos pelo valor de mercado ou, se este não puder ser determinado, por um preço justo e razoável que tenha em conta as condições locais específicas.
 

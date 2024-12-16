@@ -10,7 +10,7 @@ c) «Medida de assistência», uma ação da União na aceção do artigo 1.º, 
 
 d) «Estados-Membros contribuintes», os Estados-Membros que contribuem para o financiamento de uma operação ou medida de assistência a financiar ao abrigo do Mecanismo;
 
-e) «Responsável pela execução», um interveniente a quem tenha sido confiada a execução de uma medida de assistência, ou de partes da mesma, e que celebra um acordo com o Mecanismo para esse efeito;
+e) «Responsável pela execução», um interveniente a quem tenha sido confiada, no âmbito da gestão indireta, a execução de uma medida de assistência, ou de partes da mesma, e que celebra um acordo com o Mecanismo para esse efeito;
 
 f) «Beneficiário», um Estado terceiro ou uma organização regional ou internacional que recebe o apoio de uma medida de assistência;
 

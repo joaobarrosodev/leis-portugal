@@ -2,7 +2,7 @@
 
 1. As dotações que não tiverem sido utilizadas até ao final do exercício para o qual foram inscritas e que não tenham transitado para o exercício seguinte são canceladas, salvo disposição em contrário do presente artigo.
 
-2. O Comité pode decidir, até 31 de março de cada ano, mediante proposta apresentada por cada um dos respetivos administradores, que se proceda à transição das dotações de autorização que não tenham sido autorizadas até ao termo do exercício anterior e, se necessário, das dotações de pagamento correspondentes, podendo neste caso ser autorizadas e pagas até 31 de dezembro.
+2. O Comité pode decidir, até 31 de março de cada ano, mediante proposta apresentada por cada um dos respetivos administradores, que se proceda à transição das dotações de autorização que não tenham sido autorizadas até ao termo do exercício anterior e, se necessário, das dotações de pagamento correspondentes, podendo neste caso ser autorizadas e pagas até 31 de dezembro. Se não forem autorizadas ou pagas até essa data, o Comité pode decidir que essas dotações transitem até ao final do exercício seguinte, em casos devidamente justificados e a título excecional.
 
 3. Os administradores apresentam as suas propostas ao Comité até 1 de março de cada ano.
 

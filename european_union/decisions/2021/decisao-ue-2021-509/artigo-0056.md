@@ -22,7 +22,7 @@ b) Respeito do direito da União e das políticas e estratégias da União, nome
 
 c) Respeito das obrigações da União e dos seus Estados-Membros decorrentes do direito internacional, nomeadamente o direito internacional em matéria de direitos humanos e do direito internacional humanitário;
 
-d) Não devem prejudicar o caráter específico da política de segurança e defesa dos Estados-Membros nem devem lesar os interesses de segurança e de defesa da UE e dos seus Estados-Membros.
+d) Não devem prejudicar o caráter específico da política de segurança e defesa dos Estados-Membros nem devem lesar os interesses de segurança e de defesa da UE e dos seus Estados-Membros. Para o efeito, é assegurada a transparência e a rastreabilidade do apoio prestado pelo Mecanismo.
 
 3. Quaisquer medidas de assistência que envolvam a exportação ou transferência de artigos constantes da Lista Militar Comum da União devem respeitar os princípios estabelecidos na Posição Comum 2008/944/PESC e não devem prejudicar o procedimento a seguir pelos Estados-Membros no que diz respeito a essa exportação ou transferência, de acordo com a referida posição comum, inclusive em termos de avaliação. Além disso, tais medidas de assistência não devem afetar a discricionariedade dos Estados-Membros em matéria de política de transferências no interior da União e de exportação de equipamentos militares.
 

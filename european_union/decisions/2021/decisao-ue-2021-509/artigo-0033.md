@@ -4,7 +4,7 @@
 
 2.
 
-Uma medida de assistência pode ser executada em regime de gestão direta ou indireta. Quando uma medida de assistência for executada em regime de gestão indireta, os responsáveis pela execução podem ser designados pelo Conselho de entre uma das seguintes categorias:
+As medidas de assistência podem ser executadas em regime de gestão direta ou indireta. Quando uma medida de assistência for executada em regime de gestão direta, são aplicáveis os artigos 35.º, 36.º e 37.º, consoante o caso. Quando uma medida de assistência for executada em regime de gestão indireta, os responsáveis pela execução podem ser designados pelo Conselho de entre uma das seguintes categorias:
 
 a) Ministérios ou serviços da administração pública dos Estados-Membros, ou os seus demais órgãos e organismos de direito público, ou organismos regidos pelo direito privado com uma missão de serviço público, na medida em que estes últimos disponham de garantias financeiras adequadas;
 
@@ -12,7 +12,11 @@ b) Uma organização internacional, uma organização regional ou os seus órgã
 
 c) Um Estado terceiro ou os seus órgãos e organismos de direito público, desde que esse Estado terceiro não lese os interesses de segurança e de defesa da União e dos seus Estados-Membros e respeite o direito internacional e, se for caso disso, o princípio das relações de boa vizinhança com os Estados-Membros;
 
-d) Órgãos e organismos da União dotados de personalidade jurídica.
+d) Órgãos e organismos da União dotados de personalidade jurídica;
+
+e) Organismos ou pessoas encarregados da execução de ações específicas no quadro da PESC por força do título V do Tratado da União Europeia, identificados no ato de base pertinente;
+
+f) Organismos estabelecidos num Estado-Membro, regidos pelo direito privado de um Estado-Membro ou pelo direito da União e elegíveis para serem incumbidos, de acordo com as regras setoriais, da execução de fundos da União ou de garantias orçamentais, contanto que estejam sob a tutela de organismos como os referidos na alínea a) e que disponham das garantias financeiras adequadas, na forma de responsabilidade solidária dos organismos tutelares ou de garantias financeiras equivalentes, as quais podem estar limitadas, para cada ação, ao montante máximo do apoio da União.
 
 3. Em circunstâncias excecionais, podem ser designadas responsáveis pela execução entidades não abrangidas pelas categorias acima enumeradas, após confirmação do administrador nos termos do n.º 5, desde que a medida de assistência seja executada em conformidade com o n.º 2, alínea c).
 

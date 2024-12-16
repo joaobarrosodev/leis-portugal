@@ -16,7 +16,9 @@ Na medida do possível, as dotações relacionadas com os seguintes custos dever
 
 7. Despesas com pessoal contratado para trabalhar no Mecanismo e apoio administrativo nos quartéis-generais e nas delegações;
 
-8. Acompanhamento e avaliação;
+7-A. Consoante os casos e sob reserva de aprovação pelo Comité, missões exploratórias e preparativos efetuados pelo pessoal do SEAE (nomeadamente missões de averiguação e reconhecimento) para apoiar o alto representante na proposta de medidas de assistência incluídas na orientação estratégica fornecida nos termos do artigo 9.º, n.º 2;
+
+8. Acompanhamento e avaliação, nomeadamente a que se refere o artigo 9.º, n.º 3, no que respeita às medidas de assistência;
 
 9. Custos de auditoria;
 

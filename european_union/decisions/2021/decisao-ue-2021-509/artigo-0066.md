@@ -16,13 +16,19 @@
 
 8.
 
-O administrador não efetua uma avaliação dos ministérios ou serviços da administração pública dos Estados-Membros quando esses tenham sido designados responsáveis pela execução. O administrador pode decidir não realizar uma avaliação de:
+Quando agir como responsável pela execução, o administrador não efetua avaliações das seguintes entidades enunciadas no artigo 33.º, n.º 2:
 
-a) Órgãos e organismos da União;
+a) Ministérios ou serviços da administração pública dos Estados-Membros quando estes tenham sido designados responsáveis pela execução;
 
-b) Outros órgãos e organismos de direito público dos Estados-Membros;
+b) Órgãos e organismos da União;
 
-c) Estados terceiros ou os órgãos e organismos de direito público que os primeiros tenham designado.
+c) Organismos ou pessoas encarregados da execução de ações específicas no quadro da PESC por força do título V do Tratado da União Europeia, identificados no ato de base pertinente.
+
+O administrador pode decidir não realizar avaliações de:
+
+a) Outros órgãos e organismos de direito público dos Estados-Membros;
+
+b) Estados terceiros ou os órgãos e organismos de direito público que aqueles tenham designado.
 
 9. Sempre que, nos termos do n.º 8, não seja realizada uma avaliação, o administrador toma todas as medidas necessárias para assegurar a boa gestão financeira do Mecanismo, incluindo a proteção suficiente dos seus interesses financeiros. O administrador pode aplicar controlos adequados relativamente aos responsáveis pela execução e assegurar o cumprimento de regras e procedimentos financeiros e contabilísticos equivalentes aos do Mecanismo.
 

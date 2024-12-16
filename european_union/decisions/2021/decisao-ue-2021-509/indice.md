@@ -32,7 +32,7 @@
 
 ### Estrutura organizativa do Mecanismo
 
-[Artigo 10.º — Órgãos de gestão e quadro de pessoal](artigo-0010.md)
+[Artigo 10.º — Gestão do Mecanismo](artigo-0010.md)
 
 [Artigo 11.º — Comité do Mecanismo](artigo-0011.md)
 
@@ -64,11 +64,15 @@
 
 [Artigo 21.º — Transição de dotações](artigo-0021.md)
 
+[Artigo 21.º-A — Reutilização de dotações](artigo-0021-a.md)
+
 [Artigo 22.º — Autorizações fracionadas](artigo-0022.md)
 
 [Artigo 23.º — Recuperação de fundos](artigo-0023.md)
 
 [Artigo 24.º — Execução antecipada](artigo-0024.md)
+
+[Artigo 24.º-A — Tipos de contribuições](artigo-0024-a.md)
 
 ## CAPÍTULO 4
 
@@ -80,7 +84,7 @@
 
 [Artigo 27.º — Contribuições após uma abstenção](artigo-0027.md)
 
-[Artigo 28. — Financiamento prévio](artigo-0028.md)
+[Artigo 28.º — Financiamento prévio](artigo-0028.md)
 
 [Artigo 29.º — Cobrança de contribuições](artigo-0029.md)
 
@@ -108,7 +112,7 @@
 
 ### Relatórios financeiros, contabilidade e auditoria
 
-[Artigo 38.º — Relatórios financeiros periódicos ao Comité](artigo-0038.md)
+[Artigo 38.º — Relatórios financeiros periódicos](artigo-0038.md)
 
 [Artigo 39.º — Contabilidade](artigo-0039.md)
 
@@ -168,7 +172,7 @@
 
 [Artigo 57.º — Fase preparatória](artigo-0057.md)
 
-[Artigo 58.º — Medidas urgentes](artigo-0058.md)
+[Artigo 58.º — Processo acelerado para dar início a uma medida de assistência](artigo-0058.md)
 
 [Artigo 59.º — Medidas de assistência](artigo-0059.md)
 
@@ -178,7 +182,7 @@
 
 [Artigo 62.º — Acordos com os beneficiários](artigo-0062.md)
 
-[Artigo 63.º — Relatórios e seguimento](artigo-0063.md)
+[Artigo 63.º — Comunicação e acompanhamento](artigo-0063.md)
 
 [Artigo 64.º — Suspensão e cessação das medidas de assistência](artigo-0064.md)
 
@@ -264,22 +268,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa (JO L 201 de 3.8.2010, p. 30).
+> ([^1^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Decisão 2010/427/UE do Conselho, de 26 de julho de 2010, que estabelece a organização e o funcionamento do Serviço Europeu para a Ação Externa (JO L 201 de 3.8.2010, p. 30, ELI: http://data.europa.eu/eli/dec/2010/427/oj).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, UE n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193, de 30.7.2018, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE, Euratom) 2024/2509 do Parlamento Europeu e do Conselho, de 23 de setembro de 2024, relativo às regras financeiras aplicáveis ao orçamento geral da União (JO L, 2024/2509, 26.9.2024. ELI: http://data.europa.eu/eli/reg/2024/2509/oj)
 
-> ([^3^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 56 de 4.3.1968, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 56 de 4.3.1968, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Acordo entre os Estados-Membros da União Europeia relativo ao estatuto do pessoal militar e civil destacado nas Instituições da União Europeia, dos quartéis-generais e das forças que poderão ser postos à disposição da União Europeia no âmbito da preparação e da execução das operações referidas no n.° 2 do artigo 17.° do Tratado da União Europeia, incluindo exercícios, bem como do pessoal militar e civil dos Estados-Membros da União Europeia destacado para exercer funções neste contexto (UE-SOFA) (JO C 321 de 31.12.2003, p. 6).
+> ([^4^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Acordo entre os Estados-Membros da União Europeia relativo ao estatuto do pessoal militar e civil destacado nas Instituições da União Europeia, dos quartéis-generais e das forças que poderão ser postos à disposição da União Europeia no âmbito da preparação e da execução das operações referidas no n.° 2 do artigo 17.° do Tratado da União Europeia, incluindo exercícios, bem como do pessoal militar e civil dos Estados-Membros da União Europeia destacado para exercer funções neste contexto (UE-SOFA) (JO C 321 de 31.12.2003, p. 6).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Decisão 2014/335/UE, Euratom do Conselho, de 26 de maio de 2014, relativa ao sistema de recursos próprios da União Europeia (JO L 168 de 7.6.2014, p. 105).
+> ([^5^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Decisão 2014/335/UE, Euratom do Conselho, de 26 de maio de 2014, relativa ao sistema de recursos próprios da União Europeia (JO L 168 de 7.6.2014, p. 105).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
+> ([^7^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.° 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
+> ([^8^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.° 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2015/322 do Conselho, de 2 de março de 2015, relativo à execução do 11.° Fundo Europeu de Desenvolvimento (JO L 58 de 3.3.2015, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2015/322 do Conselho, de 2 de março de 2015, relativo à execução do 11.° Fundo Europeu de Desenvolvimento (JO L 58 de 3.3.2015, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/60df9f49-ac6f-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Decisão (UE) 2020/1422 do Conselho, de 5 de outubro de 2020, relativa à afetação de fundos liberados pela anulação de autorizações relativas a projetos ao abrigo do 10.° Fundo Europeu de Desenvolvimento a fim de aprovisionar a Facilidade de Apoio à Paz em África (JO L 329 de 9.10.2020, p. 4).
+> ([^10^](http://publications.europa.eu/resource/cellar/c99eb0d9-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Decisão (UE) 2020/1422 do Conselho, de 5 de outubro de 2020, relativa à afetação de fundos liberados pela anulação de autorizações relativas a projetos ao abrigo do 10.° Fundo Europeu de Desenvolvimento a fim de aprovisionar a Facilidade de Apoio à Paz em África (JO L 329 de 9.10.2020, p. 4).

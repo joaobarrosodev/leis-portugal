@@ -12,7 +12,7 @@ a) As dotações consideradas necessárias para cobrir:
 
 — os custos comuns das operações em curso ou previstas,
 
-— os custos das medidas de assistência estabelecidas ou a aprovar pelo Conselho;
+— os custos das medidas de assistência estabelecidas ou a aprovar pelo Conselho no primeiro trimestre do exercício seguinte, de acordo com as informações fornecidas na proposta do alto representante nos termos do artigo 9.º, n.º 2, e com a orientação estratégica fornecida pelo CPS;
 
 b) Uma parte geral não associada a uma operação específica para cobrir as despesas de apoio e de preparação de operações, tal como referido nos anexos II e III;
 
@@ -30,9 +30,9 @@ d) Uma previsão das receitas necessárias para cobrir as despesas.
 
 As receitas, repartidas por título, consistem em:
 
-a) Contribuições a pagar pelos Estados-Membros contribuintes e, eventualmente, pelos Estados terceiros contribuintes;
+a) Contribuições a pagar pelos Estados-Membros contribuintes e, eventualmente, por terceiros contribuintes;
 
-b) Receitas diversas, que incluem:
+b) Receitas diversas, que incluem, entre outras:
 
 — o resultado da execução orçamental do exercício anterior, conforme decidido pelo Comité,
 
@@ -40,4 +40,4 @@ b) Receitas diversas, que incluem:
 
 — a recuperação de fundos não gastos durante a execução.
 
-8. Os administradores propõem o projeto de orçamento anual ao Comité até 30 de setembro, o mais tardar. Até 30 de novembro, o Comité adota o orçamento. Os administradores comunicam o orçamento aos Estados-Membros e aos Estados terceiros contribuintes, assim que ele for adotado.
+8. Os administradores propõem o projeto de orçamento anual ao Comité até 15 de outubro, o mais tardar. Até 30 de novembro, o Comité adota o orçamento. Os administradores comunicam o orçamento aos Estados-Membros e aos terceiros contribuintes, assim que for adotado.

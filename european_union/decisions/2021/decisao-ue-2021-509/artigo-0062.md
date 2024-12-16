@@ -10,9 +10,11 @@ a) A utilização correta e eficaz dos ativos para os fins para os quais foram f
 
 b) A manutenção suficiente dos ativos para assegurar a sua funcionalidade e disponibilidade operacional ao longo do seu ciclo de vida;
 
-c) Que os ativos não sejam perdidos nem cedidos, sem o consentimento do Comité, a pessoas ou entidades que não as identificadas nos acordos, no termo do seu ciclo de vida ou no termo ou cessação da medida de assistência;
+c) Que os ativos não sejam perdidos nem cedidos, sem o consentimento prévio do alto representante, a pessoas ou entidades que não sejam as identificadas nos acordos. O alto representante obtém o consentimento prévio do CPS para a cedência de artigos constantes da Lista Militar Comum da União e em caso de reexportação de artigos disponibilizados no âmbito de uma medida de assistência. Para as cedências de outros artigos disponibilizados no âmbito de uma medida de assistência, o alto representante obtém o consentimento prévio do Comité;
 
-d) O cumprimento de quaisquer outros requisitos estabelecidos pelo Conselho.
+d) O cumprimento de quaisquer outros requisitos estabelecidos pelo Conselho;
+
+e) Que o beneficiário conceda acesso e a assistência necessária ao alto representante e às pessoas por ele indicadas, incluindo auditores do MEAP, para a realização de controlos e auditorias no local, mediante apresentação de pedido.
 
 3. O alto representante informa atempadamente o Conselho dos acordos referidos no n.º 1.
 
