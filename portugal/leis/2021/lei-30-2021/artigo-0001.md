@@ -9,3 +9,13 @@ b) Alteração ao Código dos Contratos Públicos, aprovado em anexo ao Decreto-
 c) Alteração ao Código de Processo nos Tribunais Administrativos, aprovado em anexo à Lei n.º 15/2002, de 22 de fevereiro;
 
 d) Alteração ao Decreto-Lei n.º 200/2008, de 9 de outubro, que aprova o regime jurídico aplicável à constituição, estrutura orgânica e funcionamento das centrais de compras.
+
+e) Aprovação de um regime de fiscalização prévia especial pelo Tribunal de Contas dos atos e contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus;
+
+f) Aprovação de um regime excecional aplicável às ações administrativas urgentes de contencioso pré-contratual que tenham por objeto a impugnação de atos de adjudicação relativos a procedimentos de formação de contratos que se destinem à execução de projetos financiados ou cofinanciados por fundos europeus;
+
+g) Aprovação de um regime de recurso à arbitragem nos contratos de empreitada de obra pública ou de fornecimento de bens ou serviços públicos que sejam financiados ou cofinanciados por fundos europeus;
+
+h) Aprovação de um regime especial de formação de contratos no âmbito da concentração de serviços no edifício Campus XXI.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 43/2024 - Diário da República n.º 233/2024, Série I de 2024-12-02](https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932), em vigor a partir de 2924-12-16

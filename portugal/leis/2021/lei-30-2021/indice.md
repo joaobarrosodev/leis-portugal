@@ -48,6 +48,8 @@
 
 [Artigo 17.º — Tribunal de Contas](artigo-0017.md)
 
+[Artigo 17.º-A — Fiscalização pelo Tribunal de Contas dos atos e contratos financiados por fundos europeus](artigo-0017-a.md)
+
 [Artigo 18.º — Composição e estatuto dos membros da comissão independente](artigo-0018.md)
 
 [Artigo 19.º — Missão e competências da comissão independente](artigo-0019.md)
@@ -65,6 +67,12 @@
 [Artigo 24.º — Alteração ao Código de Processo nos Tribunais Administrativos](artigo-0024.md)
 
 [Artigo 25.º — Alteração ao Decreto-Lei n.º 200/2008, de 9 de outubro](artigo-0025.md)
+
+[Artigo 25.º-A — Regime excecional da ação administrativa urgente de contencioso pré-contratual](artigo-0025-a.md)
+
+[Artigo 25.º-B — Recurso à arbitragem](artigo-0025-b.md)
+
+[Artigo 25.º-C — Formação de contratos no âmbito da concentração de serviços no Campus XXI](artigo-0025-c.md)
 
 ### Capítulo IV — Disposições finais e transitórias
 
