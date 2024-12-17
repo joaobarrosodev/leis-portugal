@@ -56,3 +56,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-06-08 | REGULAMENTO DE EXECUÇÃO (UE) 2023/1111 |
 | 2023-12-01 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2691 |
 | 2024-06-01 | REGULAMENTO DE EXECUÇÃO (UE) 2024/1601 |
+| 2024-12-17 | REGULAMENTO DE EXECUÇÃO (UE) 2024/3137 |
