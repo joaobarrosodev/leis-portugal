@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Delegação de poderes e constituição de comissões
 
-1 - O conselho de administração pode delegar, dentro dos limites da lei, poderes de administração, incluindo os relativos à gestão corrente do BPF numa comissão executiva, composta por um mínimo de três e um máximo de cinco administradores, a qual deve preferencialmente ser presidida pelo vice-presidente do conselho de administração, sem prejuízo do disposto no número seguinte.
+1 - O conselho de administração pode delegar, dentro dos limites da lei, poderes de administração, incluindo os relativos à gestão corrente do BPF, numa comissão executiva, composta por um mínimo de três e um máximo de seis administradores, a qual deve preferencialmente ser presidida pelo vice-presidente do conselho de administração, sem prejuízo do disposto no número seguinte.
 
 2 - Caso exista comissão executiva, o respetivo presidente é formalmente designado pelo conselho de administração e dispõe de voto de qualidade.
 
@@ -13,3 +13,5 @@
 a) Substituição do presidente da comissão executiva ou da maioria dos seus membros;
 
 b) Termo do mandato do conselho de administração que tenha efetuado a delegação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106/2024 - Diário da República n.º 242/2024, Série I de 2024-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2024-900021773), em vigor a partir de 2024-12-18
