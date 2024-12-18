@@ -26,7 +26,7 @@ a) Em produtos fitofarmacêuticos, abrangidos pelo âmbito de aplicação da Dir
 
 b) Em produtos biocidas, abrangidos pelo âmbito de aplicação da Directiva 98/8/CE;
 
-c) Como combustíveis para motores, abrangidos pela Directiva 98/70/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 1998, relativa à qualidade da gasolina e do combustível para motores diesel ([^22^](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0022));
+c) Como combustíveis para motores, abrangidos pela Directiva 98/70/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 1998, relativa à qualidade da gasolina e do combustível para motores diesel ([^22^](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0022));
 
 d) Como combustíveis em instalações de combustão móveis ou fixas de produtos derivados dos óleos minerais e utilização como combustíveis em sistemas fechados.
 

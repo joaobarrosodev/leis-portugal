@@ -9,45 +9,45 @@ Entrada 75 — lista de substâncias com limites de concentração específicos:
 | Estanho organometálico | 231-141-8 | 7440-31-5 | 0,00005% |
 | Antimónio | 231-146-5 | 7440-36-0 | 0,00005% |
 | Arsénio | 231-148-6 | 7440-38-2 | 0,00005% |
-| Bário [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 231-149-1 | 7440-39-3 | 0,05% |
+| Bário [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 231-149-1 | 7440-39-3 | 0,05% |
 | Cádmio | 231-152-8 | 7440-43-9 | 0,00005% |
 | Crómio‡ | 231-157-5 | 7440-47-3 | 0,00005% |
 | Cobalto | 231-158-0 | 7440-48-4 | 0,00005% |
-| Cobre [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 231-159-6 | 7440-50-8 | 0,025% |
-| Zinco [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 231-175-3 | 7440-66-6 | 0,2% |
+| Cobre [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 231-159-6 | 7440-50-8 | 0,025% |
+| Zinco [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 231-175-3 | 7440-66-6 | 0,2% |
 | Chumbo | 231-100-4 | 7439-92-1 | 0,00007% |
 | Selénio | 231-957-4 | 7782-49-2 | 0,0002% |
 | Benzo[a]pireno | 200-028-5 | 50-32-8, 63466-71-7 | 0,0000005% |
 | Hidrocarbonetos aromáticos policíclicos (HAP), classificados na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 como cancerígenos ou mutagénicos em células germinativas de categoria 1A, 1B ou 2 |  |  | 0,00005% (concentrações individuais) |
 | Metanol | 200-659-6 | 67-56-1 | 11% |
-| o-anisidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 201-963-1 | 90-04-0 | 0,0005% |
-| o-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-429-0 | 95-53-4 | 0,0005% |
-| 3,3’-diclorobenzidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-109-0 | 91-94-1 | 0,0005% |
-| 4-metil-m-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-453-1 | 95-80-7 | 0,0005% |
-| 4-cloroanilina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 203-401-0 | 106-47-8 | 0,0005% |
-| 5-nitro-o-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-765-8 | 99-55-8 | 0,0005% |
-| 3,3’-dimetoxibenzidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-355-4 | 119-90-4 | 0,0005% |
-| 4,4’-bi-o-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-358-0 | 119-93-7 | 0,0005% |
-| 4,4’-tiodianilina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 205-370-9 | 139-65-1 | 0,0005% |
-| 4-cloro-o-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-441-6 | 95-69-2 | 0,0005% |
-| 2-naftilamina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-080-4 | 91-59-8 | 0,0005% |
-| Anilina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 200-539-3 | 62-53-3 | 0,0005% |
-| Benzidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-199-1 | 92-87-5 | 0,0005% |
-| p-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 203-403-1 | 106-49-0 | 0,0005% |
-| 2-metil-p-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-442-1 | 95-70-5 | 0,0005% |
-| Bifenil-4-ilamina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-177-1 | 92-67-1 | 0,0005% |
-| 4-o-tolilazo-o-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-591-2 | 97-56-3 | 0,0005% |
-| 4-metoxi-m-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 210-406-1 | 615-05-4 | 0,0005% |
-| 4,4’-metilenodianilina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-974-4 | 101-77-9 | 0,0005% |
-| 4,4’-metilenodi-o-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 212-658-8 | 838-88-0 | 0,0005% |
-| 6-metoxi-m-toluidina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-419-1 | 120-71-8 | 0,0005% |
-| 4,4’-metileno-bis-(2-cloro-anilina) [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-918-9 | 101-14-4 | 0,0005% |
-| 4,4’-oxidianilina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-977-0 | 101-80-4 | 0,0005% |
-| 2,4,5-trimetilanilina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 205-282-0 | 137-17-7 | 0,0005% |
-| 4-aminoazobenzeno [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 200-453-6 | 60-09-3 | 0,0005% |
-| p-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 203-404-7 | 106-50-3 | 0,0005% |
-| Ácido sulfanílico [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-482-5 | 121-57-3 | 0,0005% |
-| 4-amino-3-fluorofenol [()](http://publications.europa.eu/resource/cellar/b8817066-9087-11ef-a130-01aa75ed71a1.0019.02/DOC_1#E0106) | 402-230-0 | 399-95-1 | 0,0005% |
+| o-anisidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 201-963-1 | 90-04-0 | 0,0005% |
+| o-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-429-0 | 95-53-4 | 0,0005% |
+| 3,3’-diclorobenzidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-109-0 | 91-94-1 | 0,0005% |
+| 4-metil-m-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-453-1 | 95-80-7 | 0,0005% |
+| 4-cloroanilina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 203-401-0 | 106-47-8 | 0,0005% |
+| 5-nitro-o-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-765-8 | 99-55-8 | 0,0005% |
+| 3,3’-dimetoxibenzidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-355-4 | 119-90-4 | 0,0005% |
+| 4,4’-bi-o-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-358-0 | 119-93-7 | 0,0005% |
+| 4,4’-tiodianilina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 205-370-9 | 139-65-1 | 0,0005% |
+| 4-cloro-o-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-441-6 | 95-69-2 | 0,0005% |
+| 2-naftilamina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-080-4 | 91-59-8 | 0,0005% |
+| Anilina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 200-539-3 | 62-53-3 | 0,0005% |
+| Benzidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-199-1 | 92-87-5 | 0,0005% |
+| p-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 203-403-1 | 106-49-0 | 0,0005% |
+| 2-metil-p-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-442-1 | 95-70-5 | 0,0005% |
+| Bifenil-4-ilamina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-177-1 | 92-67-1 | 0,0005% |
+| 4-o-tolilazo-o-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-591-2 | 97-56-3 | 0,0005% |
+| 4-metoxi-m-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 210-406-1 | 615-05-4 | 0,0005% |
+| 4,4’-metilenodianilina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-974-4 | 101-77-9 | 0,0005% |
+| 4,4’-metilenodi-o-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 212-658-8 | 838-88-0 | 0,0005% |
+| 6-metoxi-m-toluidina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-419-1 | 120-71-8 | 0,0005% |
+| 4,4’-metileno-bis-(2-cloro-anilina) [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-918-9 | 101-14-4 | 0,0005% |
+| 4,4’-oxidianilina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 202-977-0 | 101-80-4 | 0,0005% |
+| 2,4,5-trimetilanilina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 205-282-0 | 137-17-7 | 0,0005% |
+| 4-aminoazobenzeno [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 200-453-6 | 60-09-3 | 0,0005% |
+| p-fenilenodiamina [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 203-404-7 | 106-50-3 | 0,0005% |
+| Ácido sulfanílico [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 204-482-5 | 121-57-3 | 0,0005% |
+| 4-amino-3-fluorofenol [()](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0106) | 402-230-0 | 399-95-1 | 0,0005% |
 | 2,6-xilidina | 201-758-7 | 87-62-7 | 0,0005% |
 | 6-amino-2-etoxinaftaleno |  | 293733-21-8 | 0,0005% |
 | 2,4-xilidina | 202-440-0 | 95-68-1 | 0,0005% |

@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-12-01 | REGULAMENTO (UE) 2023/2055 e mais 1 ato |
 | 2024-06-06 | REGULAMENTO (UE) 2024/1328 DA COMISSÃO de 16 de maio de 2024 |
 | 2024-10-10 | REGULAMENTO (UE) 2024/2462 |
+| 2024-12-18 | M79 |
