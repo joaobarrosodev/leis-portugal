@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Definição do âmbito do EIA
 
-1 - O proponente pode apresentar à autoridade de AIA, previamente ao início do procedimento de AIA, uma PDA do EIA.
+1 - O proponente pode apresentar à autoridade de AIA, previamente ao início do procedimento de AIA, uma PDA do EIA, exceto no caso de centros eletroprodutores de energia renovável e infraestruturas conexas, para os quais a apresentação da PDA é obrigatória.
 
 2 - A PDA do EIA, acompanhada de uma declaração de intenção de realizar o projeto, contém uma descrição sumária do tipo, características e localização do mesmo, devendo observar as normas técnicas fixadas em portaria do membro do Governo responsável pela área do ambiente, ouvidos os responsáveis pelas áreas de tutela dos projetos abrangidos pelo presente decreto-lei.
 
@@ -23,3 +23,5 @@ b) Se necessário, solicita parecer a entidades externas cujas competências o j
 9 - A ausência de decisão sobre os aspetos que devem ser integrados no EIA no prazo de 45 ou 35 dias contados da receção da PDA do EIA, consoante haja ou não consulta pública, determina a definição do âmbito do EIA nos termos da proposta apresentada pelo proponente.
 
 10 - A definição do âmbito do EIA vincula o proponente, a autoridade de AIA e as entidades externas consultadas quanto ao conteúdo do EIA, pelo período de dois anos, salvo quando se verifiquem, durante este período, alterações circunstanciais de facto e direito que manifesta e substancialmente contrariem a decisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2024 - Diário da República n.º 234/2024, Série I de 2024-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893), em vigor a partir de 2024-12-18
