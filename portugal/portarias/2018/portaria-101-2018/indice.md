@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo ÚNICO — Curso de Comando e Direção Policial](anexo-unico/anexo.md)
