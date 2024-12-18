@@ -70,31 +70,15 @@
 
 [4. Azeite](anexo-i/4-azeite.md)
 
-[Preços de compra](anexo-i/precos-de-compra.md)
-
-### 5. Frutos e produtos hortícolas; bananas
-
-[a) Preços dos produtos destinados ao mercado dos produtos frescos](anexo-i/a-precos-dos-produtos-destinados-ao-mercado-dos-produtos-fre.md)
-
-[b) Preços das bananas](anexo-i/b-precos-das-bananas.md)
-
-[c) Preços no produtor](anexo-i/c-precos-no-produtor.md)
-
-[d) Preços de compra](anexo-i/d-precos-de-compra.md)
+[5. Frutas e produtos hortícolas, bananas e batata](anexo-i/5-frutas-e-produtos-horticolas-bananas-e-batata.md)
 
 [6. Carne](anexo-i/6-carne.md)
 
-[Preços de compra](anexo-i/precos-de-compra-2.md)
-
 [7. Leite e produtos lácteos](anexo-i/7-leite-e-produtos-lacteos.md)
-
-[Preços de compra](anexo-i/precos-de-compra-3.md)
 
 [8. Ovos](anexo-i/8-ovos.md)
 
 [9. Carne de aves de capoeira](anexo-i/9-carne-de-aves-de-capoeira.md)
-
-[Preços de compra](anexo-i/precos-de-compra-4.md)
 
 [10. Outros](anexo-i/10-outros.md)
 
@@ -116,9 +100,9 @@
 
 [Preços de compra](anexo-ii/precos-de-compra.md)
 
-[4. Fibras de cânhamo](anexo-ii/4-fibras-de-canhamo.md)
-
 [5. Azeite e azeitona de mesa](anexo-ii/5-azeite-e-azeitona-de-mesa.md)
+
+[Preços de compra](anexo-ii/precos-de-compra-2.md)
 
 [6. Vinho](anexo-ii/6-vinho.md)
 
@@ -128,17 +112,15 @@
 
 [b) Produtos lácteos](anexo-ii/b-produtos-lacteos.md)
 
-### 8. Frutos e produtos hortícolas; banana
-
-[a) Preços dos frutos e produtos hortícolas biológicos frescos](anexo-ii/a-precos-dos-frutos-e-produtos-horticolas-biologicos-frescos.md)
-
-[b) Preços da banana verde](anexo-ii/b-precos-da-banana-verde.md)
-
-[c) Preços no produtor](anexo-ii/c-precos-no-produtor.md)
+[8. Frutas e produtos hortícolas, bananas e batata](anexo-ii/8-frutas-e-produtos-horticolas-bananas-e-batata.md)
 
 [9. Carnes](anexo-ii/9-carnes.md)
 
+[Preços de compra](anexo-ii/precos-de-compra-3.md)
+
 [10. Aves de capoeira](anexo-ii/10-aves-de-capoeira.md)
+
+[Preços de compra](anexo-ii/precos-de-compra-4.md)
 
 ## ANEXO III
 
@@ -186,4 +168,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/942f412d-9b6d-11ef-a130-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2017/891 da Comissão, de 13 de março de 2017, que complementa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no respeitante aos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados, complementa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no respeitante às sanções a aplicar nesses setores, e altera o Regulamento de Execução (UE) n.º 543/2011 da Comissão (JO L 138 de 25.5.2017, p. 4).
+> ([^1^](http://publications.europa.eu/resource/cellar/c36286e9-f397-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2017/891 da Comissão, de 13 de março de 2017, que complementa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no respeitante aos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados, complementa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no respeitante às sanções a aplicar nesses setores, e altera o Regulamento de Execução (UE) n.º 543/2011 da Comissão (JO L 138 de 25.5.2017, p. 4, ELI: [http://data.europa.eu/eli/reg_del/2017/891/oj](http://data.europa.eu/eli/reg_del/2017/891/oj)).

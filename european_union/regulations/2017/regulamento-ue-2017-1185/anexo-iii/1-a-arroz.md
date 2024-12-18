@@ -6,9 +6,9 @@ a) Superfície plantada, rendimento agronómico, produção de arroz com casca (
 
 b) Consumo interno de arroz (inclusive pela indústria de transformação), expresso em equivalente branqueado;
 
-c) Existências mensais de arroz (expressas em equivalente branqueado) detidas pelos produtores e pelas fábricas de descasque, discriminadas por arroz produzido na União e arroz importado.
+c) Existências mensais combinadas de arroz (expressas em equivalente branqueado) detidas pelos produtores e pelas fábricas de descasque, discriminadas por «Japonica» [anexo II, parte I, ponto 2, alínea a), alínea b), e alínea c), subalínea i), do Regulamento (UE) n.º 1308/2013] e «Indica» [anexo II, parte I, ponto 2, alínea c), subalínea ii), do mesmo regulamento].
 
-*Prazo de notificação:* até 15 de janeiro de cada ano, em relação ao ano anterior, no que respeita à superfície plantada e ao consumo interno; até ao fim de cada mês, em relação ao mês anterior, no que respeita às existências mensais.
+*Prazo de notificação:* até 15 de janeiro de cada ano, em relação ao ano anterior, no que respeita à superfície plantada e ao consumo interno; até ao fim de cada mês, em relação ao mês anterior, no que respeita às existências mensais totais de «Japonica» e de «Indica».
 
 *Estados-Membros abrangidos:*
 

@@ -1,10 +1,10 @@
-### D. Existências de açúcar e de isoglicose
+#### D. Existências de açúcar e de isoglicose
 
-*Teor da notificação*:
+*Teor da notificação:*
 
-a) Quantidades da produção de açúcar armazenadas no fim de cada mês pelas empresas açucareiras e refinarias;
+a) Volume da produção de açúcar, incluindo as importações, armazenado no fim de cada mês pelas empresas açucareiras e refinarias;
 
-b) Quantidades da produção de isoglicose armazenadas pelos produtores de isoglicose no termo da campanha de comercialização anterior.
+b) Volume da produção de isoglicose, incluindo as importações, armazenado pelos produtores de isoglicose no termo da campanha de comercialização anterior.
 
 *Prazo de notificação:* até ao fim de cada mês, relativamente ao mês anterior em questão, tratando-se de açúcar, e até 30 de novembro, tratando-se de isoglicose.
 
