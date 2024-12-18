@@ -26,8 +26,6 @@
 
 ### Capítulo II — Produção e armazenamento de eletricidade
 
-[Artigo 62.º — Procedimento de controlo prévio](artigo-0062.md)
-
 #### Secção I — Controlo prévio
 
 [Artigo 11.º — Âmbito dos procedimentos de controlo prévio](artigo-0011.md)
@@ -152,6 +150,8 @@
 
 #### Secção XI — Sobre-equipamento, reequipamento, híbridos e hibridização
 
+[Artigo 62.º — Procedimento de controlo prévio](artigo-0062.md)
+
 ##### Subsecção I — Sobre-equipamento
 
 [Artigo 63.º — Energia adicional](artigo-0063.md)
@@ -199,6 +199,8 @@
 #### Secção XIII — Produção para autoconsumo
 
 [Artigo 81.º — Procedimento de controlo prévio da produção para autoconsumo](artigo-0081.md)
+
+[Artigo 81.º-A — Certificado de Exploração para UPAC](artigo-0081-a.md)
 
 [Artigo 82.º — Alterações ao procedimento de controlo prévio da produção para autoconsumo](artigo-0082.md)
 
@@ -418,7 +420,25 @@
 
 [Artigo 163.º — Operadores de mercado](artigo-0163.md)
 
-#### Secção II — Mercado de serviços de sistema
+#### Secção II — Atividade de registo e contratação bilateral de energia
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 99/2024 - Diário da República n.º 234/2024, Série I de 2024-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893), em vigor a partir de 2024-12-18
+
+[Artigo 163.º-A — Âmbito da atividade de registo e contratação bilateral de energia](artigo-0163-a.md)
+
+[Artigo 163.º-B — Entidade gestora](artigo-0163-b.md)
+
+[Artigo 163.º-C — Regulação](artigo-0163-c.md)
+
+[Artigo 163.º-D — Princípios a que deve obedecer a atividade de registo e contratação bilateral de energia](artigo-0163-d.md)
+
+[Artigo 163.º-E — Regime de exercício da atividade de registo e contratação bilateral de energia](artigo-0163-e.md)
+
+[Artigo 163.º-F — Integração da gestão da atividade de registo e contratação bilateral de energia](artigo-0163-f.md)
+
+#### Secção III — Mercado de serviços de sistema
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 99/2024 - Diário da República n.º 234/2024, Série I de 2024-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893), em vigor a partir de 2024-12-18
 
 [Artigo 164.º — Atividade de mercados de serviços de sistema](artigo-0164.md)
 

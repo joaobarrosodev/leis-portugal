@@ -8,9 +8,9 @@ a) A produção de eletricidade a partir de fontes de energia não renováveis;
 
 b) A produção de eletricidade a partir de fontes de energia renováveis para injeção total na RESP ou para autoconsumo com potência instalada superior a 1 MW;
 
-c) O armazenamento autónomo de eletricidade com potência instalada superior a 1 MW;
+c) O armazenamento de eletricidade com potência instalada superior a 1 MW;
 
-d) A produção ou o armazenamento autónomo quando sujeitos ao procedimento de avaliação de impacte ambiental (AIA) ou de avaliação de incidências ambientais, nos termos da legislação aplicável;
+d) A produção ou o armazenamento quando sujeitos ao procedimento de avaliação de impacte ambiental (AIA) ou de avaliação de incidências ambientais, nos termos da legislação aplicável;
 
 e) As atividades de produção e armazenamento de eletricidade não referidas nos n.os 3, 4 e 5.
 
@@ -20,7 +20,7 @@ a) A produção de eletricidade a partir de fontes de energia renováveis para i
 
 b) A produção de eletricidade para autoconsumo com potência instalada superior a 30 kW e igual ou inferior a 1 MW;
 
-c) O armazenamento autónomo de eletricidade com potência instalada igual ou inferior a 1 MW;
+c) O armazenamento de eletricidade com potência instalada igual ou inferior a 1 MW;
 
 d) Projetos de investigação e desenvolvimento, demonstração e teste, em ambiente real, de tecnologias, produtos, serviços, processos e modelos inovadores, no âmbito das atividades de produção, armazenamento e autoconsumo com capacidade instalada superior a 30 kW.
 
@@ -57,3 +57,5 @@ e) Comprovativo da apresentação da comunicação prévia que habilita a instal
 9 - Está sujeita a novo procedimento de controlo prévio a alteração substancial do centro eletroprodutor, da UPAC ou da instalação de armazenamento.
 
 10 - Nos casos do número anterior, o título de reserva de capacidade de injeção na RESP já atribuído mantém-se, contando-se os prazos estabelecidos para a obtenção da nova licença de produção e da licença de exploração da data de apresentação do pedido de nova licença de produção.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2024 - Diário da República n.º 234/2024, Série I de 2024-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893), em vigor a partir de 2024-12-18

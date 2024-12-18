@@ -32,8 +32,12 @@ e) Outros apoios, designadamente os encargos com a remuneração dos terrenos do
 
 8 - Para garantir a estabilidade tarifária no cálculo das tarifas anuais, a ERSE pode repercutir os CIEG nos proveitos a recuperar pelas empresas reguladas num período máximo de cinco anos.
 
-9 - A parcela de proveitos permitidos, resultantes da diferença entre os proveitos permitidos em cada ano e os resultantes da repercussão em anos seguintes dos CIEG referidos no número anterior, deve ser identificada como ajustamento tarifário e suscetível de ser transmitida nos termos previstos no artigo seguinte.
+9 - A isenção dos CIEG prevista no artigo 195.º não inclui os montantes decorrentes dos mecanismos de capacidade, nos termos do artigo 100.º
 
-10 - A transferência intertemporal de proveitos referida nos números anteriores deve ser compensada pela aplicação de uma taxa de remuneração, a definir por portaria do membro do Governo responsável pela área da energia, ouvida a ERSE.
+10 -  A parcela de proveitos permitidos, resultantes da diferença entre os proveitos permitidos em cada ano e os resultantes da repercussão em anos seguintes dos CIEG referidos no número anterior, deve ser identificada como ajustamento tarifário e suscetível de ser transmitida nos termos previstos no artigo seguinte.
 
-11 - A taxa de remuneração referida no número anterior considera o equilíbrio económico e financeiro das atividades reguladas e o prazo associado à recuperação integral dos proveitos permitidos que são objeto de alisamento.
+11 - A transferência intertemporal de proveitos referida nos números anteriores deve ser compensada pela aplicação de uma taxa de remuneração, a definir por portaria do membro do Governo responsável pela área da energia, ouvida a ERSE.
+
+12 - A taxa de remuneração referida no número anterior considera o equilíbrio económico e financeiro das atividades reguladas e o prazo associado à recuperação integral dos proveitos permitidos que são objeto de alisamento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2024 - Diário da República n.º 234/2024, Série I de 2024-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893), em vigor a partir de 2024-12-18

@@ -14,7 +14,7 @@ c) Depósito bancário, em conta titulada pela entidade licenciadora, destinada 
 
 a) Na modalidade de acesso geral, ao valor de (euro) 10 000,00 por megavolt-ampere (MVA) de reserva de capacidade a atribuir, com o limite máximo de (euro) 10 000 000,00 pelo prazo mínimo de 30 meses, sendo prorrogada, até à entrada em funcionamento do centro eletroprodutor, da UPAC ou da instalação de armazenamento, sob pena de caducidade do procedimento;
 
-b) Na modalidade de acordo entre o interessado e o operador da RESP, ao valor de (euro) 15 000,00 por MVA de reserva de capacidade a atribuir, com o limite máximo de (euro) 10 000 000,00, pelo prazo de 24 meses;
+b) Na modalidade de acordo entre o interessado e o operador da RESP, ao valor de € 10 000,00 por MVA de reserva de capacidade a atribuir, com o limite máximo de € 10 000 000,00, pelo prazo mínimo de 30 meses, sendo prorrogada, até à entrada em funcionamento do centro eletroprodutor, instalação de armazenamento ou UPAC, sob pena de caducidade do procedimento;
 
 c) Na modalidade de procedimento concorrencial, o valor da caução, o prazo, o modo de prestação e a entidade a quem é prestada são estabelecidos nas peças do procedimento.
 
@@ -50,6 +50,8 @@ e) Com a recusa, pelo interessado e após mediação da DGEG, do orçamento refe
 
 f) Com a celebração do acordo entre o interessado e o operador de RESP, sem prejuízo da possibilidade de prestação das garantias estipuladas no acordo ao operador da RESP.
 
+g) Quando não ocorra a celebração do acordo entre o interessado e o operador da RESP, por motivo imputável a este último.
+
 9 - Com a emissão do título de reserva de capacidade de injeção na RESP no caso referido na alínea a) do n.º 3, a caução prestada mantém-se para assegurar a emissão dos títulos de controlo prévio previstos no presente decreto-lei necessários à entrada em funcionamento do centro eletroprodutor, da instalação de armazenamento ou da UPAC, nos casos aplicáveis.
 
 10 - No caso referido na alínea b) do n.º 3, o pedido de atribuição de licença de produção é, sob pena de rejeição liminar, acompanhado de caução prestada à entidade licenciadora no valor de (euro) 10 000,00 por MVA de reserva de capacidade atribuída, com o limite máximo de (euro) 10 000 000,00 pelo prazo mínimo de dois anos, sendo prorrogada, até à entrada em funcionamento do centro eletroprodutor, da UPAC ou da instalação de armazenamento, sob pena de caducidade do título de reserva de capacidade de injeção na RESP.
@@ -73,3 +75,5 @@ b) Falta de apresentação de nova caução após decurso do prazo da caução a
 17 - A reversão da caução nos termos previstos no número anterior implica a caducidade do título de atribuição de reserva de capacidade de injeção na RESP.
 
 18 - As cauções prestadas à entidade licenciadora nos termos dos números anteriores são integralmente liberadas com a emissão da licença de exploração ou do certificado de exploração, se aplicável.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99/2024 - Diário da República n.º 234/2024, Série I de 2024-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893), em vigor a partir de 2024-12-18
