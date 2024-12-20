@@ -18,7 +18,7 @@ a) Identificação do tipo de curso, cronograma, incluindo a identificação dos
 
 b) Identificação da entidade formadora, do coordenador pedagógico e dos formadores, com indicação das matérias que ministram no curso;
 
-c) Indicação do local da formação e descrição dos recursos pedagógicos disponíveis;
+c) Indicação do local da formação e descrição dos recursos pedagógicos disponíveis, incluindo identificação dos veículos afetos à formação;
 
 d) Identificação dos formandos, contendo o nome completo, número de identificação civil e fiscal.
 
@@ -28,8 +28,10 @@ d) Identificação dos formandos, contendo o nome completo, número de identific
 
 7 - A entidade formadora deve elaborar manual de apoio para todos os módulos de formação, o qual deve ser disponibilizado aos formandos.
 
-8 - Cada curso de formação tem o limite de frequência de 30 formandos.
+8 - Cada curso de formação tem o limite de frequência de 20 formandos.
 
 9 - A entidade formadora deve assegurar o controlo de presenças dos formandos durante a ministração do curso de formação, registá-las em documento próprio, que deve ser arquivado no dossier técnico pedagógico.
 
 10 - Os formadores devem possuir competências que o Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), considere adequadas às matérias que ministram e ser possuidores do certificado de aptidão pedagógica ou de certificado de competências pedagógicas de formador.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 344/2024/1 - Diário da República n.º 246/2024, Série I de 2024-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/344-2024-900706907), em vigor a partir de 2024-12-20
