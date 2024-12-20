@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-08-18 | Decreto Legislativo Regional n.º 39/2016/M |
+| 2024-12-20 | Decreto Legislativo Regional n.º 18/2024/M |
