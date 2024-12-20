@@ -4,7 +4,7 @@
 
 2 - Se o utente recusar, ou, por qualquer outra razão, não seja possível o encaminhamento através do SNS24, deve ser assegurada a sua inscrição no SU e posterior triagem de acordo com o sistema de Triagem de Manchester (TM) ou o sistema adaptado para uso em idades pediátricas.
 
-3 - Quando, nos termos do número anterior, o utente seja triado com a cor «azul» ou «verde» não é observado no SU desde que, de acordo com a sua condição clínica, seja garantido o seu encaminhamento para os CSP ou para consulta/hospital de dia na instituição em que se integra o SU, através de efetivo agendamento de consulta para o próprio dia ou para o dia seguinte.
+3 - Quando, nos termos do número anterior, o utente seja triado com a cor ‘azul’ ou ‘verde’ não é observado no SU desde que, de acordo com a sua condição clínica, seja garantido o seu encaminhamento preferencial para os CSP ou para consulta/hospital de dia na instituição em que se integra o SU, através de efetivo agendamento de consulta para o próprio dia ou para o dia seguinte, sem prejuízo da possibilidade de adoção de outras alternativas de atendimento clínico para situações agudas de menor complexidade e urgência clínica, destinadas ao atendimento a doentes não urgentes ou pouco urgentes.
 
 4 - Excecionam-se do disposto nos números anteriores as seguintes situações em que é obrigatória a avaliação do utente no SU, apesar de triado com a cor «azul» ou «verde» da TM:
 
@@ -69,3 +69,5 @@ xviii) Antecedentes de:
 3) Doença renal crónica;
 
 4) Doença arterial periférica.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 343/2024/1 - Diário da República n.º 246/2024, Série I de 2024-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/343-2024-900706906), em vigor a partir de 2024-12-20
