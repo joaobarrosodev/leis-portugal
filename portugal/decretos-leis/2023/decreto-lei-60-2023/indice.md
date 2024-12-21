@@ -28,7 +28,7 @@
 
 [Artigo 10.º — Remuneração de gestão](artigo-0010.md)
 
-[Artigo 11.º — Receitas da gestão do património imobiliário público](artigo-0011.md)
+[Artigo 11.º — Receitas e despesas da gestão do património imobiliário público](artigo-0011.md)
 
 [Artigo 12.º — Informação e reporte](artigo-0012.md)
 

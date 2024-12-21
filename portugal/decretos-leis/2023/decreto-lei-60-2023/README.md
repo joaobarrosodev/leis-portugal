@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2023-07-24 | Decreto-Lei n.º 60/2023 |
 | 2023-12-23 | Decreto-Lei n.º 120-A/2023 |
+| 2024-12-21 | Decreto-Lei n.º 113/2024 |
