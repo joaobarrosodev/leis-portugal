@@ -466,7 +466,9 @@
 
 ### Capítulo I — Taxas
 
-[Artigo 167.º — Taxa anual](anexo/artigo-0167.md)
+[Artigo 167.º — Contribuição financeira](anexo/artigo-0167.md)
+
+[Artigo 167.º-A — Pagamento da contribuição financeira](anexo/artigo-0167-a.md)
 
 [Artigo 168.º — Taxas devidas pela utilização do espectro de radiofrequências e dos recursos de numeração](anexo/artigo-0168.md)
 
@@ -523,3 +525,7 @@
 [Anexo II — Parâmetros de qualidade do serviço, definições e métodos de medição](anexo-ii/anexo.md)
 
 [Anexo III — Requisitos de informação a disponibilizar](anexo-iii/anexo.md)
+
+[Anexo IV — Escalões de rendimentos relevantes](anexo-iv/anexo.md)
+
+[Anexo V](anexo-v/anexo.md)

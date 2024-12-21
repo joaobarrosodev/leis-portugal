@@ -16,7 +16,7 @@ v) À instalação, a expensas próprias, e à disponibilização de sistemas de
 
 vi) A condições de utilização para as comunicações das autoridades públicas com o público em geral para avisos de ameaças iminentes e para atenuação das consequências de emergências ou de acidentes graves ou catástrofes, bem como a condições de utilização durante emergências ou acidentes graves ou catástrofes, para garantir as comunicações entre os serviços de emergência, as autoridades competentes e os agentes de proteção civil;
 
-vii) Ao pagamento de taxas, em conformidade com o disposto no artigo 167.º;
+vii) Ao pagamento da contribuição financeira, em conformidade com o disposto no artigo 167.º;
 
 viii) À prestação de informações, designadamente em cumprimento dos deveres de comunicação previstos nos artigos 17.º, 170.º e 171.º;
 
@@ -53,3 +53,5 @@ b) A oferta de acesso a uma rede pública de comunicações eletrónicas atravé
 3 - A ARN pode regulamentar a aplicação das condições referidas no n.º 1, podendo para o efeito identificar tipos de redes ou serviços a que aquelas se aplicam.
 
 4 - As regras a definir pela ARN nos termos do número anterior devem ser objetivamente justificadas em relação à rede ou serviço em causa, nomeadamente quanto à sua acessibilidade ao público, devendo ser proporcionais, transparentes e não discriminatórias, salvaguardando todos os requisitos de acessibilidade para os utilizadores finais com deficiência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2024 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2024-900840740), em vigor a partir de 2024-12-21

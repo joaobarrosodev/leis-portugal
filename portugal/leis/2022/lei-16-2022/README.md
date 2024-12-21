@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2022-08-16 | Lei n.º 16/2022 |
 | 2022-11-14 | Declaração de Retificação n.º 25/2022 |
+| 2024-12-21 | Decreto-Lei n.º 114/2024 |

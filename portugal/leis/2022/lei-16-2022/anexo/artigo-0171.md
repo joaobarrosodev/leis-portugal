@@ -4,7 +4,7 @@
 
 a) Verificação, sistemática ou caso a caso, do cumprimento:
 
-i) Da obrigação de pagamento das taxas administrativas que tenham sido determinadas nos termos do disposto no artigo 167.º;
+i) Da obrigação de pagamento da contribuição financeira que tenha sido determinada nos termos do disposto no artigo 167.º;
 
 ii) Da obrigação de utilização eficiente do espectro de radiofrequências;
 
@@ -39,3 +39,5 @@ j) Resposta a pedidos de informação fundamentados por parte do ORECE.
 4 - Ao solicitar as informações referidas no n.º 1, a ARN e as outras autoridades competentes devem informar as empresas do fim específico a que se destinam.
 
 5 - A ARN e as outras autoridades competentes não podem duplicar os pedidos de informação que tenham sido efetuados pelo ORECE nos termos do artigo 40.º do Regulamento (UE) 2018/1971 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, nos casos em que o ORECE já lhes tenha disponibilizado a informação recebida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2024 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2024-900840740), em vigor a partir de 2024-12-21
