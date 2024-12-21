@@ -26,6 +26,8 @@ c) Da prestação dos serviços para os quais está prevista, nos termos das bas
 
 7 - O disposto no número anterior também se aplica nos casos em que a cessação da atividade de comunicações eletrónicas ocorra depois de 30 de junho e não tenha sido ainda publicada a percentagem contributiva das entidades do escalão 2 para o ano em curso.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2024 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2024-900840740), em vigor a partir de 2024-12-21
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296-A/2013 - Diário da República n.º 190/2013, 1º Suplemento, Série I de 2013-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2013-244541), em vigor a partir de 2013-10-03
 
 > Retificado pelo/a [Declaração de Rectificação n.º 16-A/2009 - Diário da República n.º 31/2009, 2º Suplemento, Série I de 2009-02-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-a-2009-181853), em vigor a partir de 2009-01-01
