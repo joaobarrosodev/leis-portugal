@@ -24,6 +24,8 @@ j) «Produtos apícolas», o mel natural, a geleia real e o pólen, comestíveis
 
 k) «Programa sanitário apícola», o programa anual elaborado pelos serviços competentes, que estabelece as medidas de sanidade veterinária para defesa no território nacional das doenças das abelhas, bem como os requisitos a que devem obedecer as zonas controladas;
 
-l) «Unidades de Produção Primária (UPP)», os locais de extração e processamento de mel ou de outros produtos apícolas provenientes da exploração do próprio apicultor com destino a estabelecimento de extração e de processamento de mel, ou a venda ou cedência, a qualquer título, ao consumidor final ou ao comércio a retalho local, nos limites do concelho e concelhos limítrofes de implantação da unidade, ou em representações temporárias de produtos regionais, até 650 kg/ano, conforme a alínea b) do artigo 4.º da Portaria n.º 74/2014, de 20 de março;
+l) ‘Unidades de Produção Primária (UPP)’, os locais de extração e processamento de mel ou de outros produtos apícolas provenientes da exploração do próprio apicultor, com destino a estabelecimento de extração e de processamento de mel, ou a venda ou cedência, a qualquer título, ao consumidor final ou ao comércio a retalho local, nos limites do distrito de implantação da unidade, ou em representações temporárias de produtos regionais, até à quantidade máxima definida na Portaria n.º 74/2014, de 20 de março;
 
 m) «Zona controlada», a área geográfica reconhecida pela DGAV, que cumpre os requisitos previstos no Decreto-Lei n.º 203/2005, de 25 de novembro, ou na legislação regional aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2024/1 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/349-2024-900840744), em vigor a partir de 2024-12-21

@@ -8,6 +8,8 @@
 
 4 - A despesa elegível é estabelecida com base no tempo de trabalho dedicado pelo técnico previsto no contrato referido na alínea a) do n.º 1 no artigo 10.º, até ao valor máximo necessário para garantir a assistência ao número de colmeias inseridas na candidatura do beneficiário, conforme previsto na tabela constante do anexo II da presente portaria, da qual faz parte integrante.
 
-5 - O limite máximo anual de despesa elegível para efeitos de apoio relativo a um técnico a tempo completo é de (euro) 37.358.
+5 - O limite máximo anual de despesa elegível para efeitos de apoio relativo a um técnico a tempo completo é de € 40 013,38.
 
 6 - Não são elegíveis as despesas relativas a prémios, multas, coimas, sanções financeiras ou juros, encargos não obrigatórios com os técnicos afetos à intervenção, compensações pela caducidade do contrato de trabalho ou indemnizações por cessação do contrato de trabalho de pessoal afeto à intervenção, bem como as entregas relativas ao Fundo de Compensação do Trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2024/1 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/349-2024-900840744), em vigor a partir de 2024-12-21

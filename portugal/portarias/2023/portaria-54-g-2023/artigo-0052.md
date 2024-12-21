@@ -6,4 +6,6 @@
 
 3 - Os projetos devem ser instruídos a memória descritiva, cronograma e mapa de programação anualizado com definição de investimento e despesa prevista anualmente.
 
-4 - Os candidatos devem deter estabelecimentos de extração e processamento de produtos apícolas, aprovados nos termos do Decreto-Lei n.º 1/2007, de 2 de janeiro, ou na legislação regional aplicável, ou apresentar comprovativo do licenciamento dos novos estabelecimentos de extração e processamento de produtos apícolas.
+4 - Os candidatos devem deter estabelecimentos de extração e processamento de produtos apícolas, aprovados nos termos do Decreto-Lei n.º 1/2007, de 2 de janeiro, ou da legislação regional aplicável, ou apresentar comprovativo da submissão do pedido de licenciamento dos novos estabelecimentos de extração e processamento de produtos apícolas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2024/1 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/349-2024-900840744), em vigor a partir de 2024-12-21

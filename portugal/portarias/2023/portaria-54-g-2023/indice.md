@@ -114,7 +114,7 @@
 
 [Artigo 47.º — Obrigações específicas dos beneficiários](artigo-0047.md)
 
-[Artigo 48.º — Hierarquização das candidaturas](artigo-0048.md)
+[Artigo 48.º — Hierarquização dos projetos](artigo-0048.md)
 
 [Artigo 49.º — Forma, montante, nível e limites do apoio](artigo-0049.md)
 

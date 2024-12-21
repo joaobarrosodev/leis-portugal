@@ -14,8 +14,6 @@ c) As uniões, federações ou confederações das entidades referidas na alíne
 
 4 - Caso o apiário esteja localizado em zona controlada por uma EGZC, o apicultor pode indicar essa entidade, mesmo não sendo seu associado.
 
-5 - Para efeitos dos n.os 3 e 4, apenas se consideram as colmeias afetas a apiários inscritos que constem da declaração de existências do Sistema Nacional de Identificação, Registo e Movimentação Animal (SNIRA), no período anual de declaração de existências que precede o período de apresentação das candidaturas.
+5 - Para efeitos dos n.os 3 e 4, apenas se consideram as colmeias afetas a apiários inscritos que constem da declaração de existências do Sistema Nacional de Identificação, Registo e Movimentação Animal (SNIRA), no período anual de declaração de existências que precede o período de apresentação das candidaturas e respetivas alterações registadas até ao dia anterior ao início do período das candidaturas.
 
-> Nota: [Artigo 3.º, Portaria n.º 139/2025/1 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/139-2025-912820668) A alteração ao presente artigo, produz efeitos a partir do ano apícola de 2025, inclusive.
-
-> Nota: [Artigo 4.º, Portaria n.º 36-A/2025/1 - Diário da República n.º 31/2025, Suplemento, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/36-a-2025-907406886) A alteração introduzida ao n.º 5 do presente artigo produz efeitos a partir do ano apícola 2026, inclusive.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2024/1 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/349-2024-900840744), em vigor a partir de 2024-12-21

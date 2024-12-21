@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-03-29 | leis-portugal (ato por identificar) |
 | 2023-10-24 | Portaria n.º 317/2023 |
+| 2024-12-21 | Portaria n.º 349/2024/1 |
