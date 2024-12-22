@@ -6,6 +6,16 @@ a) extintores de incêndio incorporados em cada recipiente de resíduos sanitár
 
 b) extintores portáteis em grandes helicópteros cujo certificado individual de aeronavegabilidade tenha primeiro sido emitido em ou após 18 de maio de 2019.
 
+a) No caso tanto de pequenos como de grandes helicópteros equipados com, pelo menos, um compartimento de carga separado da cabina de pilotagem e cujo primeiro certificado de aeronavegabilidade tenha sido emitido em ou após 1 de janeiro de 2025, os titulares de:
+
+— TC ou TC restrito; ou de
+
+— STC ou de aprovações de alteração do projeto, se a alteração disser respeito às capacidades de proteção contra incêndios do compartimento de carga do helicóptero,
+
+b) As informações disponibilizadas em conformidade com a alínea a) devem ser suficientemente pormenorizadas para apoiar os operadores na realização de uma avaliação dos riscos para o transporte de mercadorias no compartimento de carga.
+
+c) O titular da aprovação de projeto, que é obrigado a disponibilizar as informações em conformidade com a alínea a), deve também disponibilizar alterações a essas informações a todos os operadores conhecidos dos helicópteros afetados pela alteração.
+
 Os operadores de pequenos helicópteros e de grandes helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, sejam concebidos para amarar ou certificados para amaragem, devem assegurar que todos os comandos de emergência para operação subaquática se encontram marcados com o método de operação, bem como com faixas amarelas e pretas.
 
 a) Os operadores de pequenos helicópteros e de grandes helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, sejam concebidos para amarar ou certificados para amaragem, devem assegurar que:
@@ -61,3 +71,25 @@ c) A pessoa referida na alínea b) deve:
 3) Fornecer uma avaliação ao operador.
 
 a) Os operadores de pequenos helicópteros que, em conformidade com a secção CAT.IDE.H.320, alínea a), do anexo IV do Regulamento (UE) n.º 965/2012, sejam concebidos para amarar ou certificados para amaragem, devem assegurar que, em caso de se encontrar instalado e estivado durante o voo um sistema de flutuação de emergência, este deve ser automaticamente acionado ao contacto com a água.
+
+Os operadores de pequenos helicópteros e de grandes helicópteros devem assegurar que a probabilidade de um incêndio pós-colisão seja, tanto quanto possível, minimizada na conceção do sistema de combustível quando:
+
+a) o certificado-tipo para helicóptero foi emitido em 2 de outubro de 1994 ou após essa data, e:
+
+1) o primeiro certificado de aeronavegabilidade individual do helicóptero foi emitido em ou após 22 de dezembro de 2026, ou
+
+2) o primeiro certificado de aeronavegabilidade individual do helicóptero foi emitido antes de 22 de dezembro de 2026, e:
+
+i) caso qualquer certificado de aeronavegabilidade individual seja emitido por um Estado-Membro em ou após 22 de dezembro de 2024 após uma importação do helicóptero de um Estado terceiro, ou
+
+ii) se:
+
+A) o helicóptero foi projetado para seis ou mais ocupantes e é operado em ou após 22 de dezembro de 2031; ou
+
+B) o helicóptero foi projetado para cinco ou menos ocupantes e é operado em ou após 22 de dezembro de 2039.
+
+b) o certificado-tipo para helicóptero foi emitido antes de 2 de outubro de 1994 e:
+
+(1) o primeiro certificado de aeronavegabilidade individual do helicóptero foi emitido em ou após 22 de dezembro de 2026, ou
+
+(2) o primeiro certificado de aeronavegabilidade individual do helicóptero foi emitido antes de 22 de dezembro de 2026, e caso qualquer certificado de aeronavegabilidade individual seja emitido por um Estado-Membro em ou após 22 de dezembro de 2024 após uma importação do helicóptero de um Estado terceiro.
