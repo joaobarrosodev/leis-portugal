@@ -34,6 +34,16 @@
 
 [Artigo 6.º — Elegibilidade das despesas incorridas no âmbito do Regulamento (UE) n.º 1305/2013, e de determinados tipos de despesas incorridas no âmbito dos Regulamentos (CE) n.º 1698/2005 e (CE) n.º 1257/1999](artigo-0006.md)
 
+[Artigo 6.º-A — Apoio temporário excecional aos agricultores, proprietários florestais e PME particularmente afetados por catástrofes naturais](artigo-0006-a.md)
+
+[Artigo 6.º-B — Disposições aplicáveis ao apoio temporário excecional aos agricultores, proprietários florestais e PME particularmente afetados por catástrofes naturais](artigo-0006-b.md)
+
+[Artigo 6.º-C — Casos de força maior](artigo-0006-c.md)
+
+[Artigo 6.º-D — Poderes de execução da Comissão](artigo-0006-d.md)
+
+[Artigo 6.º-E — Procedimento de comité](artigo-0006-e.md)
+
 ## TÍTULO II
 
 ### ALTERAÇÕES
@@ -52,34 +62,44 @@
 
 [Artigo 11.º — Entrada em vigor e aplicação](artigo-0011.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+## «ANEXO Ia
+
+[REPARTIÇÃO DOS RECURSOS ADICIONAIS POR ESTADO-MEMBRO, COMO REFERIDO NO ARTIGO 58.º-A](anexo-ii/reparticao-dos-recursos-adicionais-por-estado-membro-como-re.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
+## «ANEXO VI
+
+[LIMITES ORÇAMENTAIS PARA OS PROGRAMAS DE APOIO A QUE SE REFERE O Artigo 44.º, N.º 1](anexo-iv/limites-orcamentais-para-os-programas-de-apoio-a-que-se-refe.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2020437PT.01000101-E0001) [JO C 232 de 14.7.2020, p. 29](http://publications.europa.eu/resource/oj/JOC_2020_232_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) (JO L 277 de 21.10.2005, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2020437PT.01000101-E0002) [JO C 109 de 1.4.2020, p. 1](http://publications.europa.eu/resource/oj/JOC_2020_109_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1257/1999 do Conselho, de 17 de maio de 1999, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural e que altera e revoga determinados regulamentos (JO L 160 de 26.6.1999, p. 80).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2020437PT.01000101-E0003) Posição do Parlamento Europeu de 16 de dezembro de 2020 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 22 de dezembro de 2020.
+> ([^3^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e que altera os Regulamentos (UE) n.º 228/2013, (UE) n.º 652/2014 e (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho e revoga as Diretivas 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE do Conselho (JO L 317 de 23.11.2016, p. 4, ELI: http://data.europa.eu/eli/reg/2016/2031/oj).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2020437PT.01000101-E0004) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho ([JO L 347 de 20.12.2013, p. 320](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE, Euratom) 2024/2509 do Parlamento Europeu e do Conselho, de 23 de setembro de 2024, relativo às regras financeiras aplicáveis ao orçamento geral da União, (reformulação) (JO L, 2024/2509, 26.9.2024, ELI: http://data.europa.eu/eli/reg/2024/2509/oj).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2020437PT.01000101-E0005) Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento (CE) n.º 1698/2005 do Conselho ([JO L 347 de 20.12.2013, p. 487](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13, ELI: http://data.europa.eu/eli/reg/2011/182/oj).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2020437PT.01000101-E0006) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e ao acompanhamento da política agrícola comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho ([JO L 347 de 20.12.2013, p. 549](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021, relativo ao financiamento, à gestão e ao acompanhamento da política agrícola comum e que revoga o Regulamento (UE) n.º 1306/2013 (JO L 435 de 6.12.2021, p. 187, ELI: http://data.europa.eu/eli/reg/2021/2116/oj).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2020437PT.01000101-E0007) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho ([JO L 347 de 20.12.2013, p. 608](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2020/2220 do Parlamento Europeu e do Conselho, de 23 de dezembro de 2020, que estabelece determinadas disposições transitórias para o apoio do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e do Fundo Europeu Agrícola de Garantia (FEAGA) em 2021 e 2022 e que altera os Regulamentos (UE) n.º 1305/2013, (UE) n.º 1306/2013 e (UE) n.º 1307/2013 no respeitante aos recursos e à aplicação em 2021 e 2022, bem como o Regulamento (UE) n.º 1308/2013 no respeitante aos recursos e à sua distribuição em relação a 2021 e 2022 (JO L 437 de 28.12.2020, p. 1).»;
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2020437PT.01000101-E0008) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho ([JO L 347 de 20.12.2013, p. 671](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) 2020/2094 do Conselho, de 14 de dezembro de 2020, que cria um Instrumento de Recuperação da União Europeia para apoiar a recuperação na sequência da crise de COVID-19 (JO L 433 de 22.12.2020, p. 23).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2020437PT.01000101-E0009) Regulamento (UE) n.º 1310/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece certas disposições transitórias relativas ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), que altera o Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho no que se refere aos recursos e à sua distribuição em relação ao exercício de 2014, bem como o Regulamento (CE) n.º 73/2009 do Conselho e os Regulamentos (UE) n.º 1307/2013, (UE) n.º 1306/2013 e (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à sua aplicação em 2014 ([JO L 347 de 20.12.2013, p. 865](http://publications.europa.eu/resource/oj/JOL_2013_347_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).»;
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc10-L_2020437PT.01000101-E0010) Regulamento Delegado (UE) n.º 807/2014 da Comissão, de 11 de março de 2014, que complementa o Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), e que estabelece disposições transitórias ([JO L 227 de 31.7.2014, p. 1](http://publications.europa.eu/resource/oj/JOL_2014_227_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2020/2093 do Conselho, de 17 dezembro de 2020, que estabelece o quadro financeiro plurianual para o período de 2021 a 2027 (JO L 433 de 22.12.2020, p. 11).»;
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc11-L_2020437PT.01000101-E0011) Regulamento (UE) 2017/2393 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2017, que altera os Regulamentos (UE) n.º 1305/2013 relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), (UE) n.º 1306/2013 relativo ao financiamento, à gestão e ao acompanhamento da Política Agrícola Comum, (UE) n.º 1307/2013 que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum, (UE) n.º 1308/2013 que estabelece uma organização comum dos mercados dos produtos agrícolas e (UE) n.º 652/2014 que estabelece disposições para a gestão das despesas relacionadas com a cadeia alimentar, a saúde e o bem-estar animal, a fitossanidade e o material de reprodução vegetal ([JO L 350 de 29.12.2017, p. 15](http://publications.europa.eu/resource/oj/JOL_2017_350_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) 2020/2220 do Parlamento Europeu e do Conselho, de 23 de dezembro de 2020, que estabelece determinadas disposições transitórias para o apoio do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e do Fundo Europeu Agrícola de Garantia (FEAGA) em 2021 e 2022 e que altera os Regulamentos (UE) n.º 1305/2013, (UE) n.º 1306/2013 e (UE) n.º 1307/2013 no respeitante aos recursos e à aplicação em 2021 e 2022, bem como o Regulamento (UE) n.º 1308/2013 no respeitante aos recursos e à distribuição desse apoio em relação a 2021 e 2022 (JO L 437 de 28.12.2020, p. 1).»;
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc12-L_2020437PT.01000101-E0012) Regulamento (UE) 2020/2094 do Conselho, de 14 de dezembro de 2020, que cria um Instrumento de Recuperação da União Europeia («IRUE») para apoiar a recuperação na sequência da crise de COVID-19 ([JO L 433 de 22.12.2020, p. 23](http://publications.europa.eu/resource/oj/JOL_2020_433_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc13-L_2020437PT.01000101-E0013) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 ([JO L 193 de 30.7.2018, p. 1](http://publications.europa.eu/resource/oj/JOL_2018_193_R_TOC)).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc14-L_2020437PT.01000101-E0014) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ([JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC)).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/52687a0d-48ae-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#ntc15-L_2020437PT.01000101-E0015) Regulamento (CE) n.º 1257/1999 do Conselho, de 17 de maio de 1999, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural e que altera e revoga determinados regulamentos ([JO L 160 de 26.6.1999, p. 80](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/2074e00f-148d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) 2020/2093 do Conselho, de 17 de dezembro de 2020, que estabelece o quadro financeiro plurianual para o período de 2021 a 2027 (JO L 433 de 22.12.2020, p. 11).»;

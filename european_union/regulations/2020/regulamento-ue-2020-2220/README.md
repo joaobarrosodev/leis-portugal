@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-12-28 | Regulamento (UE) 2020/2220 do Parlamento Europeu e do Conselho de 23 de dezembro de 2020 |
+| 2024-12-23 | REGULAMENTO (UE) 2024/3242 |
