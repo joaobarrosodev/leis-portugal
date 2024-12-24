@@ -26,7 +26,7 @@ a) São emitidos ou garantidos pela União, por uma autoridade central ou pelo b
 
 b) São emitidos ou garantidos por uma autoridade central ou pelo banco central de um país terceiro, desde que tenha sido recebida uma avaliação favorável nos termos dos artigos 19.º a 22.º.
 
-Os ativos recebidos no âmbito de um acordo de revenda, nos termos do primeiro parágrafo do presente número, são divulgados aos investidores do FMM, nos termos do artigo 13.º do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004)).
+Os ativos recebidos no âmbito de um acordo de revenda, nos termos do primeiro parágrafo do presente número, são divulgados aos investidores do FMM, nos termos do artigo 13.º do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/418f2f71-cd08-11ef-be2a-01aa75ed71a1.0020.02/DOC_2#E0005)).
 
 Os ativos recebidos no âmbito de um acordo de revenda nos termos do primeiro parágrafo do presente número preenchem os requisitos previstos no artigo 17.º, n.º 7.
 

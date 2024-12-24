@@ -1,6 +1,6 @@
 ###### Artigo 27.º — Política de «conhecimento do cliente»
 
-1. Sem prejuízo dos requisitos mais rigorosos previstos na Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006)), o gestor do FMM estabelece, executa e aplica procedimentos e exerce todas as diligências devidas com vista a antecipar o efeito de resgates simultâneos por vários investidores, tendo em conta pelo menos o tipo de investidor, o número de unidades de participação ou de ações do fundo detidas por um único investidor e a evolução das entradas e saídas.
+1. Sem prejuízo dos requisitos mais rigorosos previstos na Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/418f2f71-cd08-11ef-be2a-01aa75ed71a1.0020.02/DOC_2#E0007)), o gestor do FMM estabelece, executa e aplica procedimentos e exerce todas as diligências devidas com vista a antecipar o efeito de resgates simultâneos por vários investidores, tendo em conta pelo menos o tipo de investidor, o número de unidades de participação ou de ações do fundo detidas por um único investidor e a evolução das entradas e saídas.
 
 2.
 

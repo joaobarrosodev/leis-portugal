@@ -12,6 +12,8 @@ i) aplicado em depósitos nos termos do artigo 50.º, n.º 1, alínea f), da Dir
 
 ii) investido nos ativos referidos no artigo 15.º, n.º 6, mas não pode ser investido de qualquer outra forma nos ativos elegíveis a que se refere o artigo 9.º, nem transferido ou reutilizado de qualquer outra forma;
 
-d) O dinheiro recebido pelo FMM no âmbito do acordo de recompra não excede 10 % dos seus ativos;
+d) O dinheiro recebido pelo FMM no âmbito do acordo de recompra que não é compensado centralmente através de uma CCP autorizada nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012 ou reconhecida nos termos do artigo 25.º do mesmo regulamento não pode exceder 10 % dos ativos do FMM;
+
+d-A) O dinheiro recebido pelo FMM no âmbito do acordo de recompra que é compensado centralmente através de uma CCP autorizada nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012 ou reconhecida nos termos do artigo 25.º do mesmo regulamento não pode exceder 15 % dos ativos do FMM;
 
 e) O FMM tem o direito de resolução do acordo a qualquer momento, mediante pré-aviso não superior a dois dias úteis.

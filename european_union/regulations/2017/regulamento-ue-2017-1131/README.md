@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-06-30 | Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho, de 14 de junho de 2017 |
 | 2019-01-01 | REGULAMENTO DELEGADO (UE) 2018/990 |
 | 2024-01-09 | REGULAMENTO (UE) 2023/2869 |
+| 2024-12-24 | REGULAMENTO (UE) 2024/2987 |

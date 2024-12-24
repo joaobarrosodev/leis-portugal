@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Ativos de curto prazo», ativos financeiros cuja maturidade residual não exceda dois anos;
 
-2) «Instrumentos do mercado monetário», instrumentos do mercado monetário na aceção do artigo 2.º, n.º 1, alínea o), da Diretiva 2009/65/CE e os instrumentos a que se refere o artigo 3.º da Diretiva 2007/16/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/37da602e-b46c-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
+2) «Instrumentos do mercado monetário», instrumentos do mercado monetário na aceção do artigo 2.º, n.º 1, alínea o), da Diretiva 2009/65/CE e os instrumentos a que se refere o artigo 3.º da Diretiva 2007/16/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/418f2f71-cd08-11ef-be2a-01aa75ed71a1.0020.02/DOC_2#E0001));
 
 3) «Valores mobiliários», valores mobiliários na aceção do artigo 2.º, n.º 1, alínea n), da Diretiva 2009/65/CE e os instrumentos a que se refere o artigo 2.º, n.º 1, da Diretiva 2007/16/CE;
 
@@ -70,4 +70,6 @@ a) Vendas efetuadas pelas partes num acordo de recompra em que uma parte tenha a
 
 b) A celebração de um contrato de futuros ou outro contrato de derivados no qual se acorde a venda de valores mobiliários a um preço determinado numa data futura;
 
-23) «Gestor de um FMM», no caso de um FMM que seja um OICVM, a sociedade gestora do OICVM ou o OICVM sob a forma de sociedade de investimento, no caso de um OICVM autogerido, e, no caso de um FMM que seja um FIA, um GFIA ou um FIA autogerido.
+23) «Gestor de um FMM», no caso de um FMM que seja um OICVM, a sociedade gestora do OICVM ou o OICVM sob a forma de sociedade de investimento, no caso de um OICVM autogerido, e, no caso de um FMM que seja um FIA, um GFIA ou um FIA autogerido;
+
+24) «CCP», uma CCP, na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/418f2f71-cd08-11ef-be2a-01aa75ed71a1.0020.02/DOC_2#E0002)).
