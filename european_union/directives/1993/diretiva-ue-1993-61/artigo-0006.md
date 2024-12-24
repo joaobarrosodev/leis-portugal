@@ -1,6 +1,8 @@
 ###### Artigo 6.º
 
-1. O documento emitido pelo fornecedor referido no artigo 11.º.º da Directiva 92/33/CEE deve ser de material adequado, que não tenha sido previamente utilizado, e impresso, pelo menos, numa das línguas oficiais da Comunidade. Do documento devem constar as seguintes informações:
+1.
+
+O documento emitido pelo fornecedor referido no artigo 11.º.º da Directiva 92/33/CEE deve ser de material adequado, que não tenha sido previamente utilizado, e impresso, pelo menos, numa das línguas oficiais da Comunidade. Do documento devem constar as seguintes informações:
 
 i) Indicação «Qualidade CEE»;
 
@@ -16,9 +18,9 @@ vi) Número de série, semana ou lote;
 
 vii) Data de emissão do documento do fornecedor;
 
-viii) Número de referência do lote de sementes, no caso de plantas jovens produzidas directamente a partir de sementes comercializadas nos termos da Directiva 70/458/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e82a6d4c-a66a-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0003)). Em alternativa, este número de referência deve ser posto à disposição do organismo oficial responsável, mediante pedido deste;
+viii) Número de referência do lote de sementes, no caso de plantas jovens produzidas directamente a partir de sementes comercializadas nos termos da Directiva 70/458/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/03760846-d248-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0003)). Em alternativa, este número de referência deve ser posto à disposição do organismo oficial responsável, mediante pedido deste;
 
-ix) Nome comum ou, no caso de os materiais serem acompanhados de um passaporte fitossanitário, nos termos da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/e82a6d4c-a66a-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0004)), nome botânico;
+ix) Nome comum ou, no caso de os materiais serem acompanhados de um passaporte fitossanitário, nos termos da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/03760846-d248-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0004)), nome botânico;
 
 x) Denominação da variedade. No caso de porta-enxertos, denominação da variedade ou sua designação;
 
