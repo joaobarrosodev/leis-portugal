@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE UNIFORMES DA AUTORIDADE TRIBUTÁRIA E ADUANEIRA
 
 ### Capítulo I — Disposições gerais

@@ -2,7 +2,7 @@
 
 1 - O uniforme feminino é constituído pelas seguintes peças:
 
-a) Casaco confecionado em sarja de lã azul-escuro, mínimo de 140 g/m2, segue o modelo masculino, sendo mais cintado (fig. 9);
+a) Casaco confecionado em tecido igual ao referido na alínea a) do n.º 1 do artigo 5.º, segue o modelo masculino, sendo mais cintado (fig. 9);
 
 b) Saia do mesmo tecido e cor do casaco, forrada, cós com passadeiras, corte direito, com abertura na traseira sobreposta, com fecho de correr e pinças de ajustamento; a altura será pelo joelho (fig. 10);
 
@@ -28,6 +28,8 @@ a) Túnica pré-natal, confecionada em algodão, mínimo de 140 g/m2, de cor bra
 
 b) Calças idênticas às referidas na alínea c) do n.º 1, com as devidas adaptações;
 
-c) Vestido pré-natal, confecionado em tecido igual à saia de sarja de lã/poliéster, na cor azul-escuro, com decote e cavas debruadas e encaixe à frente donde nasce um macho e com platinas nos ombros para passadeiras (fig. 18).
+c) Vestido pré-natal, confecionado em tecido igual ao referido na alínea a) do n.º 1 do artigo 5.º, na cor azul-escuro, com decote e cavas debruadas e encaixe à frente donde nasce um macho e com platinas nos ombros para passadeiras (fig. 18).
 
 3 - Com o uniforme feminino só podem ser usados collants lisos, de cor bege, de feitio corrente e sem enfeites.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 351/2024/1 - Diário da República n.º 248/2024, Série I de 2024-12-23](https://diariodarepublica.pt/dr/detalhe/portaria/351-2024-901014290), em vigor a partir de 2024-12-24
