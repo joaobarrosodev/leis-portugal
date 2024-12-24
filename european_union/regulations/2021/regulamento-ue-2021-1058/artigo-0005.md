@@ -28,7 +28,7 @@ a) Quando envolvam a cooperação com PME em atividades de investigação e inov
 
 b) Quando apoiem principalmente medidas de eficiência energética e energias renováveis ao abrigo do artigo 3.º, n.º 1, primeiro parágrafo, alínea b), subalíneas i) e ii);
 
-c) Caso incidam sobre pequenas empresas de média capitalização e empresas de média capitalização, na aceção do artigo 2.º, pontos 6 e 7, do Regulamento (UE) 2015/1017 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9871182b-eb7a-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0003)), através de instrumentos financeiros; ou
+c) Caso incidam sobre pequenas empresas de média capitalização e empresas de média capitalização, na aceção do artigo 2.º, pontos 6 e 7, do Regulamento (UE) 2015/1017 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/1d2f4254-e306-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0004)), através de instrumentos financeiros; ou
 
 d) Caso incidam sobre pequenas empresas de média capitalização no âmbito de atividades de investigação e inovação apoiadas ao abrigo do artigo 3.º, n.º 1, primeiro parágrafo, alínea a), subalínea i);
 
