@@ -1,10 +1,8 @@
 ###### Artigo 19.º — Parecer do colégio
 
-1. No prazo de quatro meses a contar da apresentação de um pedido de autorização completo nos termos do artigo 17.º, a autoridade competente da CCP efetua uma avaliação dos riscos da CCP e apresenta um relatório ao colégio.
+1. Se for solicitado ao colégio a que se refere o artigo 18.º um parecer nos termos do presente regulamento, deve emitir um parecer conjunto que determine se a CCP cumpre os requisitos estabelecidos no presente regulamento.
 
-No prazo de 30 dias a contar da data da sua receção do relatório e com base nas respetivas conclusões, o colégio emite um parecer conjunto determinando se a CCP requerente cumpre todos os requisitos estabelecidos no presente regulamento.
-
-Sem prejuízo do artigo 17.º, n.º 4, quarto parágrafo, e na falta de parecer conjunto nos termos do segundo parágrafo, o colégio adota, no mesmo prazo, um parecer por maioria.
+Sem prejuízo do artigo 17.º, n.º 4, terceiro parágrafo, alínea b), na falta de parecer conjunto nos termos do primeiro parágrafo do presente número, o colégio a que se refere o artigo 18.º adota, no mesmo prazo, um parecer por maioria.
 
 1-A. Nos casos em que o colégio emite um parecer nos termos do presente regulamento, a pedido de qualquer um dos seus membros e uma vez adotado pela maioria do colégio nos termos do n.º 3 do presente artigo, esse parecer, para além de determinar se a CCP cumpre o disposto no presente regulamento, pode incluir recomendações destinadas a colmatar as lacunas na gestão de riscos da CCP e a reforçar a sua resiliência.
 
@@ -19,5 +17,3 @@ Para os colégios até 12 membros, inclusive, o direito de voto é atribuído no
 Caso seja membro do colégio nos termos do artigo 18.º, n.º 2, alíneas c) e h), o BCE dispõe de dois votos.
 
 Os membros do colégio a que se refere o artigo 18.º, n.º 2, alíneas a), c-A) e i), não têm direito de voto sobre os pareceres do colégio.
-
-4. Sem prejuízo do procedimento previsto no artigo 17.º, a autoridade competente tem devidamente em conta o parecer do colégio, obtido nos termos do n.º 1 do presente artigo, incluindo as eventuais recomendações destinadas a colmatar as lacunas na gestão de riscos da CCP e a reforçar a sua resiliência. Caso a autoridade competente da CCP não concorde com um parecer do colégio, incluindo as eventuais recomendações nele contidas destinadas a colmatar as lacunas nos procedimentos de gestão de riscos da CCP e a reforçar a sua resiliência, a sua decisão deve ser exaustivamente fundamentada e incluir a explicação de qualquer desvio significativo em relação ao referido parecer ou às recomendações.

@@ -20,19 +20,19 @@ e) As autoridades competentes que supervisionam as CCP com acesso aos repositór
 
 f) As autoridades competentes que supervisionam as plataformas de negociação dos contratos comunicados;
 
-g) Os membros relevantes do SEBC, incluindo o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013 do Conselho ([^20^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0020));
+g) Os membros relevantes do SEBC, incluindo o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0024));
 
 h) As autoridades competentes de países terceiros que tenham celebrado acordos internacionais com a União nos termos do artigo 75.º;
 
-i) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0021));
+i) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0025));
 
 j) As autoridades relevantes dos valores mobiliários e dos mercados da União com responsabilidades e mandatos no domínio da supervisão dos contratos, dos mercados, dos participantes e dos subjacentes abrangidos pelo âmbito de aplicação do presente regulamento;
 
 k) As autoridades competentes de países terceiros que tenham celebrado acordos de cooperação com a ESMA nos termos do artigo 76.º;
 
-l) A Agência de Cooperação dos Reguladores da Energia, criada pelo Regulamento (UE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0022))
+l) A Agência de Cooperação dos Reguladores da Energia, criada pelo Regulamento (UE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0026))
 
-m) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0023));
+m) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0027));
 
 n) O Conselho Único de Resolução criado pelo Regulamento (UE) n.º 806/2014;
 
@@ -42,9 +42,11 @@ p) As autoridades competentes designadas nos termos do artigo 10.º, n.º 5, do 
 
 q) As autoridades relevantes de um país terceiro em relação ao qual tenha sido adotado um ato de execução nos termos do artigo 76.º-A;
 
-r) As autoridades de resolução designadas nos termos do artigo 3.º do Regulamento (UE) 2021/23.
+r) As autoridades de resolução designadas nos termos do artigo 3.º do Regulamento (UE) 2021/23;
 
-Os repositórios de transações transmitem dados às autoridades competentes de acordo com os requisitos estabelecidos no artigo 26.º do Regulamento (UE) n.º 600/2014 ([^24^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0024)).
+t) As autoridades nacionais responsáveis pela execução da política macroprudencial.
+
+Os repositórios de transações transmitem dados às autoridades competentes de acordo com os requisitos estabelecidos no artigo 26.º do Regulamento (UE) n.º 600/2014 ([^28^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0028)).
 
 4. A ESMA partilha com outras autoridades relevantes da União as informações necessárias ao exercício das competências dessas autoridades.
 

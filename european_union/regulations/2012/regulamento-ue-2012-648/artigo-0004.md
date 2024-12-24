@@ -18,6 +18,8 @@ v) entre duas entidades estabelecidas em um ou mais países terceiros e que esta
 
 b) Terem sido celebrados ou objeto de novação na data a partir da qual a obrigação de compensação produz efeitos, ou após essa data, desde que, na data em que foram celebrados ou objeto de novação, ambas as contrapartes reúnam as condições estabelecidas na alínea a).
 
+A obrigação de compensação de todos os contratos de derivados OTC não é aplicável aos contratos celebrados nas situações a que se refere o primeiro parágrafo, alínea a), subalínea iv), entre, por um lado, uma contraparte financeira que reúna as condições estabelecidas no artigo 4.º-A, n.º 1, segundo parágrafo, ou uma contraparte não financeira que reúna as condições estabelecidas no artigo 10.º, n.º 1, segundo parágrafo, e, por outro, um regime relativo a planos de pensões estabelecido num país terceiro e que exerça atividades unicamente a nível nacional, desde que seja autorizado, supervisionado e reconhecido nos termos do direito nacional e tenha como objetivo primordial a concessão de prestações de reforma e esteja isento da obrigação de compensação nos termos desse direito nacional.
+
 2. Sem prejuízo das técnicas de atenuação de riscos a que se refere o artigo 11.º, os contratos de derivados OTC que são transações intragrupo na aceção do artigo 3.º não estão sujeitos à obrigação de compensação.
 
 A isenção estabelecida no primeiro parágrafo só se aplica:
@@ -52,7 +54,7 @@ A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comis
 
 5.
 
-O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0010)), desde que:
+O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0013)), desde que:
 
 a) No caso das entidades com objeto específico de titularização, a entidade com objeto específico de titularização emita exclusivamente titularizações que preencham os requisitos do artigo 18.º e dos artigos 19.º a 22.º ou dos artigos 23.º a 26.º do Regulamento (UE) 2017/2402 [Regulamento Titularização];
 

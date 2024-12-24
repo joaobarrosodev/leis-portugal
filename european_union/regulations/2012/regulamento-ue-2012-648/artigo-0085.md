@@ -1,40 +1,18 @@
 ###### Artigo 85.º — Relatórios e revisão
 
-1. Até 18 de junho de 2024, a Comissão avalia a aplicação do presente regulamento e elabora um relatório geral. A Comissão apresenta esse relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
+1. Até 25 de dezembro de 2029, a Comissão avalia a aplicação do presente regulamento e elabora um relatório geral. A Comissão apresenta esse relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
 
 1-A.
 
 Até 17 de junho de 2023 a ESMA apresenta à Comissão um relatório em que avalie o seguinte:
 
-a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0025)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
+a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0029)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
 
 b) O impacto do Regulamento (UE) 2019/834 na qualidade e acessibilidade dos dados comunicados aos repositórios de transações, bem como na qualidade das informações disponibilizadas pelos repositórios de transações;
 
 c) As alterações ao regime de comunicação, incluindo o recurso e a aplicação da comunicação de informações por delegação, conforme previsto no artigo 9.º, n.º 1-A e, em particular, o seu impacto nos encargos que a comunicação de informações representa para as contrapartes não financeiras não sujeitas à obrigação de compensação;
 
 d) A acessibilidade dos serviços de compensação, em especial a questão de saber se o requisito de prestar serviços de compensação, direta ou indiretamente, nas condições justas, razoáveis, não discriminatórias e transparentes a que se refere o artigo 4.º, n.º 3-A foi eficaz para facilitar o acesso à compensação.
-
-2. Até 18 de junho de 2020 e de 12 em 12 meses a partir dessa data até à última prorrogação a que se refere o terceiro parágrafo, a Comissão elabora um relatório no qual avalia se foram desenvolvidas soluções técnicas viáveis para a transferência, pelos regimes relativos a planos de pensões, de garantias monetárias e não monetárias a título de margem de variação, bem como a necessidade de medidas que facilitem essas mesmas soluções.
-
-Até 18 de dezembro de 2019 e de 12 em 12 meses a partir dessa data até à última prorrogação a que se refere o terceiro parágrafo, a ESMA, em cooperação com a EIOPA, a EBA e o ESRB, apresenta à Comissão um relatório no qual avalia o seguinte:
-
-a) Se as CCPs, os membros compensadores e os regimes relativos a planos de pensões empreenderam esforços adequados e desenvolveram soluções técnicas viáveis que facilitem a participação desses regimes na compensação centralizada através da constituição de garantias monetárias e não monetárias a título de margem de variação, incluindo as consequências dessas soluções para a liquidez do mercado e a pró-ciclicidade e as suas potenciais implicações jurídicas ou de outra natureza;
-
-b) O volume e a natureza da atividade dos regimes relativos a planos de pensões em mercados de derivados OTC compensados e não compensados, por classe de ativos, bem como eventuais riscos sistémicos conexos para o sistema financeiro;
-
-c) As consequências, para as estratégias de investimento dos regimes relativos a planos de pensões, supervenientes do cumprimento do requisito de compensação, nomeadamente eventuais alterações na afetação dos seus ativos monetários e não monetários;
-
-d) As implicações dos limiares de compensação especificados nos termos do artigo 10.º, n.º 4, para os regimes relativos a planos de pensões;
-
-e) O impacto de outros requisitos legais no diferencial de custos entre os contratos de derivados OTC compensados e não compensados, nomeadamente os requisitos de margem para os derivados não compensados e o cálculo do rácio de alavancagem nos termos do Regulamento (UE) n.º 575/2013;
-
-f) Se são necessárias medidas adicionais para facilitar uma solução de compensação para os regimes relativos a planos de pensões.
-
-A Comissão pode adotar um ato delegado nos termos do artigo 82.º para prorrogar duas vezes, cada vez por um ano, o período de dois anos a que se refere o artigo 89.º, n.º 1, se concluir que não foi desenvolvida nenhuma solução técnica viável e que o efeito adverso de proceder à compensação centralizada de contratos de derivados relativamente às prestações de reforma de futuros pensionistas se mantém inalterado.
-
-As CCPs, os membros compensadores e os regimes relativos a planos de pensões devem envidar todos os esforços para contribuir para o desenvolvimento de soluções técnicas viáveis que facilitem a compensação de tais contratos de derivados OTC por esses regimes.
-
-A Comissão deve criar um grupo de peritos composto por representantes de CCPs, membros compensadores, regimes relativos a planos de pensões e outras partes relevantes no que respeita a tais soluções técnicas, para que acompanhe os esforços envidados e avalie os progressos realizados no desenvolvimento de soluções técnicas viáveis que facilitem a compensação de tais contratos de derivados OTC pelos regimes relativos a planos de pensões, incluindo a transferência, por esses regimes, de garantias monetárias e não monetárias a título de margem de variação. Este grupo de peritos deve reunir-se, no mínimo, de seis em seis meses. Ao elaborar os relatórios previstos no primeiro parágrafo, a Comissão deve ter em conta os esforços desenvolvidos pelas CCP, pelos membros compensadores e pelos regimes relativos a planos de pensões.
 
 3.
 
@@ -66,13 +44,7 @@ ii) explicar os objetivos e o funcionamento de tais serviços de redução dos r
 
 iii) avaliar em que medida uma eventual isenção da obrigação de compensação para estes serviços desincentiva a compensação centralizada e pode conduzir as contrapartes a iludirem a obrigação de compensação;
 
-e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0026)).
-
-4. A Comissão elabora, em cooperação com os Estados-Membros e com a ESMA e depois de solicitar a avaliação do ESRB, um relatório anual de avaliação dos eventuais riscos sistémicos e das implicações dos acordos de interoperabilidade em termos de custos.
-
-Esse relatório deve incidir, pelo menos, na quantidade e complexidade desses acordos, bem como na adequação dos respetivos sistemas e modelos de gestão de riscos. A Comissão apresenta esse relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
-
-O ESRB fornece à Comissão a sua avaliação dos eventuais riscos sistémicos dos acordos de interoperabilidade.
+e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0030)).
 
 5. A ESMA apresenta anualmente ao Parlamento Europeu, ao Conselho e à Comissão um relatório sobre as sanções aplicadas pelas autoridades competentes, incluindo medidas de supervisão, coimas e sanções pecuniárias.
 
@@ -80,16 +52,60 @@ O ESRB fornece à Comissão a sua avaliação dos eventuais riscos sistémicos d
 
 No prazo de 12 meses a contar da transmissão do relatório a que se refere o primeiro parágrafo, a Comissão elabora um relatório sobre a aplicação das disposições desse ato de execução. A Comissão apresenta o seu relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
 
-7.
+7. Até 25 de dezembro de 2026, a ESMA apresenta à Comissão um relatório sobre a possibilidade e viabilidade de exigir a segregação das contas ao longo da cadeia de compensação das contrapartes não financeiras e financeiras. O relatório deve ser acompanhado de uma análise custo-benefício.
 
-Até 2 de janeiro de 2023, a Comissão elabora um relatório no qual avalia a eficácia:
+8. Até 25 de dezembro de 2026, a ESMA apresenta um relatório ao Parlamento Europeu, ao Conselho e à Comissão sobre a adequação e as implicações do alargamento da definição de CCP a que se refere o artigo 2.º, ponto 1, do presente regulamento a outros mercados para além dos mercados financeiros, como os mercados de mercadorias, incluindo os mercados grossistas de energia, ou os mercados de criptoativos, nos termos do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0031)).
 
-a) Das atribuições da ESMA, em especial do Comité de Supervisão das CCPs, no fomento da convergência e coerência da aplicação do presente regulamento entre as autoridades competentes a que se refere o artigo 22.º e os colégios a que se refere o artigo 18.º;
+9. Até 25 de dezembro de 2026, a Comissão, apresenta ao Parlamento Europeu e ao Conselho um relatório no qual tenha em conta considerações relacionadas com as condições de concorrência e a estabilidade financeira, no que diz respeito ao acesso generalizado aos bancos centrais por parte de CCP da União, sem serem obrigadas a deter uma licença bancária. Nesse contexto, a Comissão deve ter igualmente em conta a situação em jurisdições de países terceiros.
 
-b) Do regime de reconhecimento e de supervisão das CCPs dos países terceiros;
+10.
 
-c) Do regime para garantir igualdade de condições entre CCPs autorizadas, em conformidade com o artigo 14.º, e entre CCPs autorizadas e CCPs de países terceiros reconhecidas, em conformidade com o artigo 25.º;
+Até 25 de dezembro de 2027, a ESMA apresenta ao Parlamento Europeu, ao Conselho e à Comissão um relatório sobre a atividade global em transações de derivados das contrapartes financeiras e não financeiras abrangidas pelo presente regulamento, fornecendo, designadamente, as seguintes informações sobre essas contrapartes financeiras e não financeiras, diferenciando entre a sua natureza financeira ou não financeira:
 
-d) Da repartição de responsabilidades entre a ESMA, as autoridades competentes e os bancos centrais emissores.
+a) Os riscos que este tipo de atividade é suscetível de acarretar para a estabilidade financeira da União;
 
-A Comissão apresenta esse relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
+b) As posições superiores a mil milhões de EUR em derivados de mercadorias OTC, indicando o montante exato das posições em questão;
+
+c) O volume total de contratos de derivados de energia negociados, discriminando, se for caso disso, entre os contratos de derivados de energia que são utilizados para efeitos de cobertura de riscos e os contratos de derivados de energia que não são utilizados para efeitos de cobertura de riscos;
+
+d) O volume total de contratos de derivados agrícolas negociados, distinguindo, se for caso disso, entre os contratos de derivados agrícolas negociados que são utilizados para efeitos de cobertura de riscos e os contratos de derivados agrícolas negociados que não são utilizados para efeitos de cobertura de riscos;
+
+e) A percentagem de contratos de derivados de energia ou agrícolas OTC e negociados em mercado que são fisicamente entregues em relação ao volume total de contratos de derivados de energia ou contratos de derivados agrícolas negociados.
+
+11.
+
+Até 25 de dezembro de 2026, a ESMA, em cooperação com o ESRB, apresenta um relatório à Comissão. O relatório deve:
+
+a) Definir em pormenor a noção de prociclicidade no contexto do artigo 41.º para as margens exigidas por uma CCP e do artigo 46.º para os fatores de desconto aplicados às garantias detidas por uma CCP;
+
+b) Avaliar a forma como as disposições antiprocíclicas do presente regulamento e do Regulamento Delegado da Comissão (UE) n.º 153/2013 ([^32^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0032)) têm sido aplicadas ao longo dos anos e se são necessárias novas medidas para melhorar a utilização dos instrumentos antiprociclicidade;
+
+c) Informar sobre a forma como os instrumentos antiprociclicidade podem ou não resultar em aumentos das margens que seriam maiores do que sem a aplicação dos referidos instrumentos, tendo em conta os potenciais acréscimos ou compensações que uma CCP pode aplicar ao abrigo do presente regulamento.
+
+Ao elaborar o relatório, a ESMA deve igualmente avaliar as regras aplicáveis e as práticas das CCP de países terceiros, bem como a evolução internacional em matéria de prociclicidade.
+
+12. Até 25 de dezembro de 2027, a ESMA avalia, em estreita cooperação com o ESRB e o mecanismo de acompanhamento conjunto, a forma como foram aplicadas as disposições dos artigos 15.º-A, 17.º, 17.º-A, 17.º-B, 49.º e 49.º-A.
+
+Em particular, essa avaliação deve determinar:
+
+a) Se as modificações introduzidas pelo Regulamento (UE) 2024/2987 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0033)) produziram os efeitos pretendidos no que respeita ao aumento da competitividade das CCP da União e à redução da carga regulamentar que lhes é imposta;
+
+b) Se as modificações introduzidas pelo Regulamento (UE) 2024/2987 reduziram o tempo de colocação no mercado de novos serviços e produtos de compensação, sem afetar negativamente o risco para as CCP, os seus membros compensadores ou os seus clientes;
+
+c) Se a introdução da possibilidade de as CCP aplicarem diretamente as alterações a que se refere o artigo 15.º-A afetou negativamente o perfil de risco dessas CCP ou aumentou os riscos globais de estabilidade financeira para a União, e se essa possibilidade deve ser alterada.
+
+A ESMA apresenta um relatório sobre o resultado dessa avaliação ao Parlamento Europeu, ao Conselho e à Comissão.
+
+13. Até 25 de dezembro de 2026, a ESMA apresenta um relatório à Comissão sobre a questão de saber se as alterações ao artigo 9.º introduzidas pelo Regulamento (UE) 2024/2987 resultaram numa melhoria suficientemente clara no desempenho das funções da ESMA e se tiveram um impacto negativo excessivo nos participantes no mercado. O relatório deve ser acompanhado de uma análise custo-benefício.
+
+14.
+
+Até 25 de dezembro de 2028, a ESMA apresenta um relatório à Comissão. Esse relatório deve avaliar, em cooperação com o ESRB, se:
+
+a) Os serviços PTRR devem ser considerados sistemicamente importantes;
+
+b) A prestação de serviços PTRR por prestadores de serviços PTRR resultou num risco acrescido para o ecossistema financeiro da União; e
+
+c) A isenção resultou em qualquer evasão à obrigação de compensação referida no artigo 4.º.
+
+No prazo de 18 meses a contar da transmissão do relatório a que se refere o primeiro parágrafo, a Comissão elabora um relatório sobre os aspetos apresentados pela ESMA no seu relatório. A Comissão apresenta o seu relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.

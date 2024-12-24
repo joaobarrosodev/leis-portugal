@@ -2,6 +2,10 @@
 
 1. As contrapartes e as CCPs devem assegurar que os elementos de todos os contratos de derivados que tenham celebrado, bem como qualquer eventual alteração ou cessação dos mesmos, sejam comunicados, nos termos dos n.º 1-A a 1-F, a um repositório de transações registado nos termos do artigo 55.º ou reconhecido nos termos do artigo 77.º. Os elementos devem ser comunicados o mais tardar no dia útil seguinte ao da celebração, alteração ou cessação do contrato.
 
+As contrapartes financeiras, as contrapartes não financeiras e as CCP sujeitas à obrigação de comunicação de informações devem estabelecer procedimentos e mecanismos adequados para assegurar a qualidade dos dados que comunicam nos termos do presente artigo.
+
+Caso uma contraparte não financeira que faça parte de um grupo preencha as condições estabelecidas no artigo 10.º, n.º 1, segundo parágrafo, e beneficie da isenção prevista no quinto parágrafo do presente número, a empresa-mãe na União dessa contraparte não financeira deve comunicar semanalmente à sua autoridade competente as posições líquidas agregadas por categoria de derivados dessa contraparte não financeira. No caso de uma contraparte estabelecida na União, a autoridade competente da empresa-mãe partilha as informações com a ESMA e com a autoridade competente dessa contraparte.
+
 A obrigação de comunicação de informações aplica-se aos contratos de derivados:
 
 a) Celebrados antes de 12 de fevereiro de 2014 e ainda em vigor nessa data;
@@ -26,9 +30,7 @@ Não obstante o primeiro parágrafo, as contrapartes não financeiras que já te
 
 Uma contraparte não financeira que não reúna as condições referidas no artigo 10.º, n.º 1, segundo parágrafo e que celebre um contrato de derivados OTC com uma entidade estabelecida num país terceiro não é obrigada a comunicar as informações nos termos do presente artigo nem é juridicamente responsável pela comunicação nem pela garantia da exatidão dos elementos de tais contratos de derivados OTC, desde que:
 
-a) Essa entidade estabelecida num país terceiro fosse qualificada de contraparte financeira se estivesse estabelecida na União;
-
-b) O regime jurídico de comunicação a que está sujeita essa entidade de um país terceiro tenha sido declarado equivalente nos termos do artigo 13.º; e
+a) Essa entidade estabelecida num país terceiro fosse qualificada de contraparte financeira se estivesse estabelecida na União; e
 
 c) A contraparte financeira do país terceiro tenha comunicado tais informações nos termos do regime jurídico de comunicação de informações desse país terceiro a um repositório de transações que esteja sujeito a uma obrigação juridicamente vinculativa e executória no sentido de facultar o acesso direto e imediato aos dados por parte das entidades a que se refere o artigo 81.º, n.º 3.
 
@@ -38,7 +40,7 @@ c) A contraparte financeira do país terceiro tenha comunicado tais informaçõe
 
 1-D. A comunicação dos elementos dos contratos de derivados OTC nos quais seja contraparte uma IRPPP que, nos termos do direito nacional, não tenha personalidade jurídica, bem como a garantia da exatidão dos elementos comunicados são da responsabilidade da entidade autorizada responsável pela gestão e atuação em nome dessa IRPPP;
 
-1-E. As contrapartes e as CCPs obrigadas a comunicar os elementos dos contratos de derivados devem assegurar que esses elementos são comunicados sem duplicações.
+1-E. As contrapartes e as CCP obrigadas a comunicar os elementos dos contratos de derivados devem assegurar que esses elementos são comunicados corretamente e sem duplicações, incluindo nos casos em que a obrigação de comunicação de informações tenha sido delegada nos termos do n.º 1-F.
 
 1-F. As contrapartes e as CCPs sujeitas à obrigação de comunicação de informações a que se refere o n.º 1 podem delegar essa obrigação.
 
@@ -51,6 +53,8 @@ Nesse caso, a ESMA deve assegurar que todas as entidades relevantes a que se ref
 4. As contrapartes e CCPs que comuniquem os elementos de um contrato de derivados a um repositório de transações ou à ESMA, ou uma entidade que comunique esses elementos por conta de uma contraparte ou de uma CCP não incorrem em infração a qualquer restrição à divulgação de informações imposta por esse contrato ou por qualquer disposição legal, regulamentar ou administrativa.
 
 As entidades que procedam à referida comunicação e os respetivos administradores e empregados não incorrem em qualquer responsabilidade por esse facto.
+
+4-A. Até 25 de dezembro de 2025, a ESMA, em cooperação com a EBA e a EIOPA, elabora projetos de orientações em conformidade com o artigo 16.º do Regulamento (UE) n.º 1095/2010 para especificar mais pormenorizadamente os procedimentos e mecanismos a que se refere o n.º 1, segundo parágrafo.
 
 5. A fim de assegurar uma aplicação coerente do presente artigo, a ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar os dados e tipos de relatórios referidos nos n.^os^ 1 e 3 para as diferentes classes de derivados.
 
@@ -82,7 +86,7 @@ c) A periodicidade das comunicações;
 
 d) A data até à qual os contratos de derivados devem ser comunicados.
 
-Ao elaborar esses projetos de normas técnicas de execução, a ESMA deve tomar em consideração a evolução verificada a nível internacional e as normas acordadas a nível ou mundial ou da União, bem como a sua coerência com os requisitos de notificação/reporte estabelecidos no artigo 4.º do Regulamento (UE) 2015/2365 ([^14^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0014)) e no artigo 26.º do Regulamento (UE) n.º 600/2014.
+Ao elaborar esses projetos de normas técnicas de execução, a ESMA deve tomar em consideração a evolução verificada a nível internacional e as normas acordadas a nível ou mundial ou da União, bem como a sua coerência com os requisitos de notificação/reporte estabelecidos no artigo 4.º do Regulamento (UE) 2015/2365 ([^17^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0017)) e no artigo 26.º do Regulamento (UE) n.º 600/2014.
 
 A ESMA apresenta esses projetos de normas técnicas de execução à Comissão até 18 de junho de 2020.
 

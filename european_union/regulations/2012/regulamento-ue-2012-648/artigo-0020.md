@@ -1,23 +1,27 @@
 ###### Artigo 20.º — Revogação da autorização
 
-1. Sem prejuízo do artigo 22.º, n.º 3, a autoridade competente da CCP revoga a autorização se a CCP:
+1.
 
-a) Não utilizar a autorização durante 12 meses, renunciar expressamente à autorização ou não tiver prestado quaisquer serviços ou exercido quaisquer atividades durante os seis meses anteriores;
+Sem prejuízo do artigo 22.º, n.º 3, a autoridade competente da CCP revoga a autorização, total ou parcialmente, se a CCP:
 
-b) Tiver obtido a autorização recorrendo a falsas declarações ou qualquer outro meio irregular;
+a) Não tiver utilizado a autorização no prazo de 12 meses;
 
-c) Deixar de cumprir as condições com base nas quais a autorização foi concedida e não tomar as medidas corretivas exigidas pela autoridade competente da CCP dentro do prazo fixado;
+b) Não tiver utilizado uma autorização para um serviço ou atividade de compensação numa classe de derivados, valores mobiliários, outros instrumentos financeiros ou instrumentos não financeiros, no prazo de 12 meses a contar da data em que a autorização foi concedida ou da data em que a CCP disponibilizou pela última vez esse serviço ou atividade de compensação;
 
-d) Infringir de forma grave e sistemática qualquer dos requisitos estabelecidos no presente regulamento.
+c) Renunciar expressamente à autorização;
 
-2. Se a autoridade competente da CCP considerar verificada qualquer das circunstâncias a que se refere o n.º 1, notifica do facto no prazo de cinco dias úteis a ESMA e os membros do colégio.
+d) Não tiver prestado serviços ou não tiver exercido nenhuma atividade nos últimos 12 meses numa classe de derivados, valores mobiliários, outros instrumentos financeiros ou instrumentos não financeiros abrangidos por uma autorização;
 
-3. A autoridade competente da CCP deve consultar os membros do colégio sobre a necessidade de revogar a autorização da CCP, salvo se tal decisão tiver caráter de urgência.
+e) Tiver obtido a autorização recorrendo a falsas declarações ou a qualquer outro meio irregular;
 
-4. Qualquer membro do colégio pode, em qualquer momento, solicitar que a autoridade competente da CCP averigue se a mesma continua a cumprir as condições que serviram de base à concessão da autorização.
+f) Deixar de cumprir as condições com base nas quais a autorização foi concedida e não tomar as medidas corretivas exigidas pela ESMA dentro do prazo fixado; ou
 
-5. A autoridade competente da CCP pode limitar a revogação da autorização a um determinado serviço, atividade ou classe de instrumento financeiro.
+g) Infringir de forma grave e sistemática qualquer um dos requisitos estabelecidos no presente regulamento.
 
-6. A autoridade competente da CCP transmite à ESMA e aos membros do colégio a sua decisão devidamente fundamentada, a qual toma tendo em consideração as reservas expressas pelos membros do colégio.
+2. Caso a autoridade competente da CCP revogue a autorização da CCP ao abrigo do n.º 1, pode limitar essa revogação a um determinado serviço ou atividade de compensação numa ou mais classes de derivados, valores mobiliários, outros instrumentos financeiros ou instrumentos não financeiros.
 
-7. A decisão de revogação da autorização produz efeitos em todo o território da União.
+3. Antes de a autoridade competente da CCP tomar a decisão de revogar, total ou parcialmente, a autorização da CCP, incluindo para um ou mais serviços ou atividades de compensação numa ou mais classes de derivados, valores mobiliários, outros instrumentos financeiros ou instrumentos não financeiros nos termos do n.º 1, deve, nos termos do artigo 17.º-B, solicitar o parecer da ESMA e do colégio a que se refere o artigo 18.º sobre a necessidade de revogar a autorização, total ou parcialmente, da CCP, com exceção dos casos em que a decisão é urgentemente exigida.
+
+4. A ESMA e qualquer membro do colégio a que se refere o artigo 18.º pode, em qualquer momento, solicitar que a autoridade competente da CCP averigue se a mesma continua a cumprir as condições que serviram de base à concessão da autorização.
+
+5. Caso a autoridade competente da CCP tome a decisão de revogar a autorização da CCP, total ou parcialmente, incluindo no que respeita a um ou mais serviços de compensação ou atividades em uma ou mais classes de derivados, valores mobiliários, outros instrumentos financeiros ou instrumentos não financeiros, essa decisão produz efeitos em toda a União e a autoridade competente da CCP informa a CCP, através da base de dados central, sem demora injustificada.

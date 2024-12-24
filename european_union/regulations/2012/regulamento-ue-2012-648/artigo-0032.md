@@ -1,6 +1,8 @@
 ###### Artigo 32.º — Avaliação
 
-1. Ao avaliar a comunicação prevista no artigo 31.º, n.º 2, e as informações referidas no artigo 31.º, n.º 3, a autoridade competente deve, a fim de garantir uma gestão correta e prudente da CCP objeto do projeto de aquisição e tendo em conta a influência provável do adquirente potencial na referida CCP, avaliar a adequação do adquirente potencial e a solidez financeira do projeto de aquisição em função do seguinte:
+1.
+
+Ao avaliar a comunicação prevista no artigo 31.º, n.º 2, e as informações referidas no artigo 31.º, n.º 3, a autoridade competente deve, a fim de garantir uma gestão correta e prudente da CCP objeto do projeto de aquisição e tendo em conta a influência provável do adquirente potencial na referida CCP, avaliar a adequação do adquirente potencial e a solidez financeira do projeto de aquisição em função do seguinte:
 
 a) Reputação e solidez financeira do adquirente potencial;
 
@@ -14,7 +16,7 @@ Para a avaliação da solidez financeira do adquirente potencial, a autoridade c
 
 Para a avaliação da capacidade da CCP para cumprir o presente regulamento, a autoridade competente deve ter particularmente em conta se o grupo em que irá integrar-se tem uma estrutura que permita exercer uma supervisão efetiva, proceder a um intercâmbio de informações eficaz entre as autoridades competentes e determinar a repartição de responsabilidades entre as autoridades competentes.
 
-A avaliação da autoridade competente no que diz respeito à notificação prevista no artigo 31.º, n.º 2, e as informações a que se refere o artigo 31.º, n.º 3, ficam sujeitas a um parecer do colégio por força do artigo 19.º.
+A avaliação da autoridade competente no que respeita à notificação prevista no artigo 31.º, n.º 2, bem como às informações referidas no artigo 31.º, n.º 3, está sujeita a um parecer do colégio a que se refere o artigo 18.º nos termos do artigo 19.º e a um parecer da ESMA nos termos do artigo 24.º-A, n.º 7, primeiro parágrafo, alínea b-C), emitidos nos termos do artigo 17.º-B.
 
 2. As autoridades competentes só podem opor-se ao projeto de aquisição se para tanto existirem motivos razoáveis, com base nos critérios enunciados no n.º 1, ou se as informações prestadas pelo adquirente potencial forem incompletas.
 
@@ -24,7 +26,9 @@ A avaliação da autoridade competente no que diz respeito à notificação prev
 
 5. Não obstante o disposto no artigo 31.º, n.^os^ 2, 3 e 4, caso lhe sejam notificadas duas ou mais propostas de aquisição ou aumento de participações qualificadas numa mesma CCP, a autoridade competente deve tratar os adquirentes potenciais de maneira não discriminatória.
 
-6. As autoridades competentes responsáveis devem cooperar estreitamente ao procederem à avaliação caso o adquirente potencial seja um dos seguintes tipos de entidades:
+6.
+
+As autoridades competentes responsáveis devem cooperar estreitamente ao procederem à avaliação caso o adquirente potencial seja um dos seguintes tipos de entidades:
 
 a) Outra CCP ou uma instituição de crédito, empresa de seguros de vida, empresa de seguros não vida, empresa de resseguros, empresa de investimento, operador do mercado, operador de um sistema de liquidação de valores mobiliários, sociedade gestora de OICVM ou GFIA autorizados noutro Estado-Membro;
 

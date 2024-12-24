@@ -16,11 +16,11 @@ d) Pelos seguintes bancos centrais emissores:
 
 i) caso as reuniões do Comité de Supervisão das CCPs digam respeito às CCPs de países terceiros, no que se refere à elaboração de todas as decisões relacionadas com os artigos referidos no n.º 10 do presente artigo, respeitantes às CCPs de nível 2 e com o artigo 25.º, n.º 2-A, pelos bancos centrais emissores a que se refere o artigo 25.º, n.º 3, alínea f), que tenham solicitado o estatuto de membro do Comité de Supervisão das CCPs, sem direito de voto;
 
-ii) caso as reuniões do Comité de Supervisão das CCPs digam respeito às CCPs autorizadas nos termos do artigo 14.º, no contexto dos debates relativos ao n.º 7, alínea b) e alínea c), subalínea iv), do presente artigo, pelos bancos centrais emissores das moedas da União em que sejam denominados os instrumentos financeiros compensados pelas CCP autorizadas que tenham solicitado o estatuto de membro do Comité de Supervisão das CCPs, sem direito de voto.
+ii) caso as reuniões do Comité de Supervisão das CCP digam respeito às CCP autorizadas nos termos do artigo 14.º, no contexto dos debates relativos ao n.º 7 do presente artigo, pelos bancos centrais emissores das moedas da União em que sejam denominados os instrumentos financeiros compensados pelas CCP autorizadas que tenham solicitado o estatuto de membro do Comité de Supervisão das CCP, sem direito de voto.
 
 O estatuto de membro para efeitos das subalíneas i) e ii) é concedido automaticamente mediante um único pedido por escrito dirigido ao presidente.
 
-3. Se adequado e necessário, o presidente pode convidar a participar nas reuniões do Comité de Supervisão das CCPs, na qualidade de observadores, os membros dos colégios a que se refere o artigo 18.º.
+3. Se adequado, o presidente pode convidar a participar nas reuniões do Comité de Supervisão das CCP, na qualidade de observadores, os membros dos colégios a que se refere o artigo 18.º, representantes das autoridades pertinentes dos clientes, caso sejam conhecidos, e das instituições e organismos competentes da União.
 
 4. O presidente convoca as reuniões do Comité de Supervisão das CCPs por sua própria iniciativa ou a pedido de um dos seus membros com direito de voto. O Comité de Supervisão das CCPs reúne-se pelo menos cinco vezes por ano.
 
@@ -42,11 +42,21 @@ Nos termos do Estatuto a que se refere o artigo 68.º do Regulamento (UE) n.º 1
 
 7.
 
-Em relação às CCPs autorizadas ou que tenham apresentado um pedido de autorização nos termos do artigo 14.º do presente regulamento, o Comité de Supervisão das CCPs elabora, para efeitos do artigo 23.º-A, n.º 1, do presente regulamento, as decisões e desempenha as funções atribuídas à ESMA no artigo 23.º-A, n.º 2, do presente regulamento, e nas seguintes alíneas:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R2987) Em relação às CCP autorizadas ou que tenham apresentado um pedido de autorização nos termos do artigo 14.º, o Comité de Supervisão das CCP elabora, para efeitos do artigo 23.º-A, as decisões e desempenha as funções atribuídas à ESMA constantes do artigo 23.º-A e das seguintes alíneas:**◄**
 
 a) Pelo menos anualmente, efetua uma avaliação entre pares das atividades de supervisão de todas as autoridades competentes em relação à autorização e à supervisão de CCPs, nos termos do artigo 30.º do Regulamento (UE) n.º 1095/2010;
 
 b) Pelo menos anualmente, organiza e coordena avaliações, à escala da União, da resiliência das CCP a uma evolução desfavorável dos mercados, nos termos do artigo 32.º, n.º 2, do Regulamento (UE) n.º 1095/2010, tendo em conta, se possível, o efeito agregado dos mecanismos de recuperação e resolução das CCP na estabilidade financeira da União;
+
+b-A) Pelo menos anualmente, debate e identifica as prioridades de supervisão das CCP autorizadas em conformidade com o artigo 14.º do presente regulamento, a fim de contribuir para a elaboração pela ESMA das prioridades estratégicas em matéria de supervisão à escala da União, em conformidade com o artigo 29.º-A do Regulamento (UE) n.º 1095/2010;
+
+b-B) Considera, em cooperação com a EBA, a EIOPA e o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013, quaisquer riscos transfronteiriços decorrentes das atividades das CCP, nomeadamente devido à interconexão, interligações e riscos de concentração das CCP decorrentes dessas ligações transfronteiriças;
+
+b-C) Elabora projetos de parecer para adoção pelo Conselho de Supervisores nos termos dos artigos 17.º e 17.º-B, projetos de validações para adoção pelo Conselho de Supervisores nos termos do artigo 49.º e projetos de decisões para adoção pelo Conselho de Supervisores nos termos do artigo 49.º-A;
+
+b-D) Fornece contributos às autoridades competentes nos termos do artigo 17.º-A;
+
+b-E) Informa o Conselho de Supervisores caso uma autoridade competente não cumpra ou não tencione cumprir os pareceres da ESMA ou quaisquer condições ou recomendações neles contidas, incluindo a fundamentação da autoridade competente, nos termos do artigo 17.º, n.º 3-C, e do artigo 17.º-B, n.º 4.;
 
 c) Promove o intercâmbio e o debate regulares entre as autoridades competentes designadas nos termos do artigo 22.º, n.º 1, do presente regulamento, relacionados com:
 
@@ -61,6 +71,8 @@ iv) uma evolução relevante dos mercados, incluindo situações ou aconteciment
 d) Mantém-se informada de todos os pareceres e recomendações adotados pelos colégios nos termos do artigo 19.º do presente regulamento e analisa-os, a fim de contribuir para o funcionamento uniforme e coerente dos colégios e promover a coerência da aplicação do presente regulamento entre eles.
 
 Para efeitos do primeiro parágrafo, alíneas a) a d), as autoridades competentes facultam à ESMA todas as informações e documentação relevantes sem demora injustificada.
+
+A ESMA apresenta anualmente à Comissão um relatório sobre os riscos transfronteiriços decorrentes das atividades das CCP a que se refere o primeiro parágrafo, alínea b-B).
 
 8. Se as atividades ou o intercâmbio a que se refere o n.º 7, alíneas a) a d), evidenciarem uma falta de convergência e de coerência na aplicação do presente regulamento, a ESMA emite as orientações ou recomendações necessárias nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010, ou emite pareceres nos termos do artigo 29.º do Regulamento (UE) n.º 1095/2010. Caso as avaliações a que se refere o n.º 7, alínea b), evidenciem lacunas a nível da resiliência de uma ou mais CCPs, a ESMA emite as recomendações necessárias, nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010.
 

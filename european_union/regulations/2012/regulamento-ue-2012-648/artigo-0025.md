@@ -12,7 +12,7 @@ b) A CCP esteja autorizada no país terceiro em causa e sujeita a uma supervisã
 
 c) Tenham sido celebrados acordos de cooperação nos termos do n.º 7;
 
-d) A CCP esteja estabelecida ou autorizada num país terceiro cujo regime nacional anti-branqueamento de capitais e de combate ao financiamento do terrorismo não seja considerado pela Comissão, nos termos da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0016)), como tendo deficiências estratégicas que constituam uma séria ameaça para o sistema financeiro da União Europeia;
+d) A CCP esteja estabelecida ou autorizada num país terceiro cujo regime nacional anti-branqueamento de capitais e de combate ao financiamento do terrorismo não seja considerado pela Comissão, nos termos da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0020)), como tendo deficiências estratégicas que constituam uma séria ameaça para o sistema financeiro da União Europeia;
 
 e) Não tenha sido determinado, nos termos do n.º 2-A, que a CCP seja sistemicamente importante ou suscetível de se tornar sistemicamente importante, sendo, por conseguinte, uma CCP de nível 1.
 
@@ -134,7 +134,7 @@ f) Os bancos centrais emissores de todas as moedas da União em que sejam denomi
 
 A CCP requerente presta à ESMA todas as informações necessárias para o seu reconhecimento. A ESMA verifica se o pedido está completo no prazo de 30 dias úteis a contar da sua receção. Se o pedido estiver incompleto, a ESMA fixa um prazo para a CCP requerente prestar informações adicionais. A ESMA transmite de imediato todas as informações recebidas da CCP requerente ao colégio de CCPs de países terceiros.
 
-A decisão de reconhecimento baseia-se nas condições estabelecidas no n.º 2 para as CCPs de nível 1 e no n.º 2, alíneas a) a d), e no n.º 2-B para as CCPs de nível 2. É independente de qualquer avaliação na base da decisão de equivalência a que se refere o artigo 13.º, n.º 3. No prazo de 180 dias úteis a contar do momento em que se determinou que o pedido estava completo nos termos do segundo parágrafo, a ESMA informa a CCP requerente, por escrito e de forma plenamente fundamentada, da concessão ou recusa do reconhecimento.
+A decisão de reconhecimento baseia-se nas condições estabelecidas no n.º 2 para as CCP de nível 1 e no n.º 2, alíneas a) a d), e no n.º 2-B para as CCP de nível 2. No prazo de 180 dias úteis a contar do momento em que foi determinado que o pedido estava completo nos termos do segundo parágrafo, a ESMA informa a CCP requerente, por escrito e de forma plenamente fundamentada, da concessão ou recusa do reconhecimento.
 
 A ESMA publica no seu sítio Web uma lista das CCPs reconhecidas nos termos do presente regulamento, indicando a sua classificação como CCPs de nível 1 ou CCPs de nível 2.
 
@@ -147,6 +147,8 @@ a) Caso essa CCP tencione alargar ou reduzir a gama das suas atividades e servi�
 b) Em todo o caso, pelo menos de cinco em cinco anos.
 
 Esta revisão é efetuada nos termos dos n.^os^ 2 a 4.
+
+Se a revisão for efetuada em conformidade com o primeiro parágrafo, alínea b), do presente número, a CCP não é obrigada a apresentar um novo pedido de reconhecimento, embora deva fornecer à ESMA todas as informações necessárias para a revisão do seu reconhecimento. Caso a ESMA proceda a uma avaliação do reconhecimento de uma CCP estabelecida num país terceiro nos termos da alínea b) do primeiro parágrafo do presente número, a ESMA não trata essa avaliação como um pedido de reconhecimento para a CCP reconhecida pertinente.
 
 Se, na sequência da revisão a que se refere o primeiro parágrafo, a ESMA concluir que uma CCP de um país terceiro que tenha sido classificada como CCP de nível 1 deve ser classificada como CCP de nível 2, fixa um período de adaptação adequado, não superior a 18 meses, durante o qual a CCP tem de cumprir os requisitos a que se refere o n.º 2-B. A ESMA pode prorrogar esse período de adaptação até um máximo de seis meses adicionais mediante pedido fundamentado da CCP ou da autoridade competente responsável pela supervisão dos membros compensadores, caso essa prorrogação se justifique por circunstâncias e implicações excecionais para os membros compensadores estabelecidos na União.
 
@@ -162,6 +164,8 @@ c) O ordenamento jurídico desse país terceiro prevê um sistema equivalente ef
 
 A Comissão pode subordinar a aplicação do ato de execução a que se refere o primeiro parágrafo ao cumprimento efetivo, de forma contínua, por parte de um país terceiro de qualquer um dos requisitos nele estabelecidos, e à capacidade da ESMA para exercer eficazmente as suas responsabilidades em relação às CCPs de países terceiros reconhecidas nos termos dos n.^os^ 2 e 2-B ou em relação ao acompanhamento a que se refere o n.º 6-B, inclusive estabelecendo e aplicando os acordos de cooperação a que se refere o n.º 7.
 
+Se for no interesse da União e tendo em conta os potenciais riscos para a estabilidade financeira da União decorrentes da participação prevista de membros compensadores e plataformas de negociação estabelecidos na União em CCP estabelecidas num país terceiro, a Comissão pode adotar o ato de execução a que se refere o primeiro parágrafo, independentemente do cumprimento ou não da alínea c) do mesmo parágrafo.
+
 6-A. A Comissão pode adotar um ato delegado nos termos do artigo 82.º a fim de especificar mais pormenorizadamente os critérios a que se refere o n.º 6, alíneas a), b) e c).
 
 6-B.
@@ -172,27 +176,55 @@ Caso a ESMA constate uma evolução em matéria de regulação ou de supervisão
 
 A ESMA apresenta anualmente à Comissão e aos membros do colégio de CCPs de países terceiros a que se refere o artigo 25.º-C um relatório confidencial sobre a evolução em matéria de regulação e supervisão nos países terceiros a que se refere o primeiro parágrafo.
 
-7.
+7. A ESMA celebra acordos de cooperação efetiva com as autoridades competentes relevantes dos países terceiros cujos enquadramentos legais e de supervisão tenham sido considerados equivalentes ao presente regulamento nos termos do n.º 6.
 
-A ESMA celebra acordos de cooperação efetivos com as autoridades competentes relevantes dos países terceiros cujos enquadramentos legais e de supervisão tenham sido considerados equivalentes ao presente regulamento nos termos do n.º 6. Esses acordos devem especificar pelo menos:
+7-A.
 
-a) O mecanismo de troca de informações entre a ESMA, os bancos centrais emissores a que se refere o n.º 3, alínea f), e as autoridades competentes dos países terceiros em causa, incluindo o acesso a todas as informações que a ESMA solicite respeitantes a CCPs autorizadas em países terceiros, tais como alterações significativas dos modelos e parâmetros de risco, extensão das atividades e serviços da CCP e mudanças na estrutura da conta do cliente e na utilização de sistemas de pagamento que afetem substancialmente a União;
+Se a ESMA ainda não tiver determinado o nível de uma CCP ou se tiver determinado que todas ou algumas CCP de um país terceiro pertinente são CCP de nível 1, os acordos de cooperação a que se refere o n.º 7 devem ter em conta o risco que a prestação de serviços de compensação por essas CCP implica e especificar:
 
-b) O mecanismo de notificação imediata à ESMA se a autoridade competente do país terceiro considerar que uma CCP que supervisiona infringe as condições da sua autorização ou da lei a que está sujeita;
+a) O mecanismo de troca anual de informações entre a ESMA, os bancos centrais emissores a que se refere o n.º 3, alínea f), e as autoridades competentes dos países terceiros em causa, de modo que a ESMA possa:
 
-c) O mecanismo de notificação imediata à ESMA pela autoridade competente do país terceiro caso seja concedido a uma CCP que supervisiona o direito de prestar serviços de compensação a membros compensadores ou clientes estabelecidos na União;
+i) assegurar que a CCP cumpre as condições de reconhecimento nos termos do n.º 2,
 
-d) Os procedimentos relativos à coordenação das atividades de supervisão, incluindo o acordo das autoridades dos países terceiros para autorizar investigações e inspeções *in loco* nos termos dos artigos 25.º-G e 25.º-H, respetivamente;
+ii) identificar qualquer potencial impacto significativo na liquidez do mercado ou na estabilidade financeira da União ou de um ou mais dos seus Estados-Membros, e
 
-e) Os procedimentos necessários para assegurar um acompanhamento eficaz da evolução em matéria de regulação e supervisão num país terceiro;
+iii) acompanhar as atividades de compensação numa ou mais CCP estabelecidas nesse país terceiro por membros compensadores estabelecidos na União, ou que são parte de um grupo sujeito a supervisão em base consolidada na União;
 
-f) Os procedimentos para que as autoridades de países terceiros assegurem a execução efetiva das decisões adotadas pela ESMA nos termos dos artigos 25.º-B, 25.º-F a 25.º-M, 25.º-P e 25.º-Q;
+b) Excecionalmente, o mecanismo de troca trimestral de informações que exige informações pormenorizadas sobre os aspetos referidos no n.º 2-A, e, em especial, informações sobre alterações significativas dos modelos e parâmetros de risco, extensão das atividades e serviços da CCP e mudanças na estrutura das contas dos clientes, com o objetivo de detetar se uma CCP está potencialmente próxima de se tornar ou se poderá tornar sistemicamente importante para a estabilidade financeira da União ou de um ou mais dos seus Estados-Membros, bem como o mecanismo de troca de informações sobre a evolução do mercado suscetível de ter consequências para a estabilidade financeira da União;
 
-g) Os procedimentos para que as autoridades de países terceiros informem sem demora injustificada a ESMA, o colégio de CCPs de países terceiros a que se refere o artigo 25.º-C e os bancos centrais emissores a que se refere o n.º 3, alínea f), de quaisquer situações de emergência relativas à CCP reconhecida, incluindo a evolução dos mercados financeiros, que possam ter efeitos adversos na liquidez do mercado e na estabilidade do sistema financeiro na União ou num dos seus Estados-Membros, e os procedimentos e planos de contingência para fazer face a essas situações;
+c) O mecanismo de notificação imediata à ESMA se a autoridade competente do país terceiro considerar que uma CCP que supervisiona infringe as condições da sua autorização ou de outra legislação a que está sujeita;
 
-h) O consentimento das autoridades do país terceiro para a partilha ulterior de toda e qualquer informação que tenham prestado à ESMA no âmbito dos acordos de cooperação com as autoridades a que se refere o n.º 3 e com os membros do colégio de CCPs do país terceiro, sob reserva dos requisitos de sigilo profissional estabelecidos no artigo 83.º.
+d) O mecanismo de notificação imediata à ESMA pela autoridade competente de um país terceiro se uma CCP do país terceiro que seja supervisionada por essa autoridade competente pretenda alargar ou reduzir os seus serviços ou atividades de compensação;
 
-Caso a ESMA considere que uma autoridade competente de um país terceiro não aplica alguma das disposições previstas num acordo de cooperação celebrado nos termos do presente número, informa a Comissão desse facto de forma confidencial e sem demora. Nesse caso, a Comissão pode decidir rever o ato de execução adotado nos termos do n.º 6.
+e) Os procedimentos necessários para assegurar um acompanhamento eficaz da evolução regulamentar e de supervisão num país terceiro;
+
+f) Os procedimentos para que as autoridades de países terceiros informem sem demora injustificada a ESMA, o colégio das CCP de países terceiros a que se refere o artigo 25.º-C e os bancos centrais emissores a que se refere o n.º 3, alínea f), de quaisquer situações de emergência relativas à CCP reconhecida, incluindo a evolução dos mercados financeiros, que possam ter efeitos adversos na liquidez do mercado e na estabilidade do sistema financeiro na União ou num dos seus Estados-Membros, e os procedimentos e planos de contingência para fazer face a essas situações;
+
+g) Os procedimentos para que as autoridades de países terceiros assegurem a aplicação efetiva das decisões adotadas pela ESMA nos termos do artigo 25.º-F, do artigo 25.º-J, do artigo 25.º-K, n.º 1, alínea b), e dos artigos 25.º-L, 25.º-M e 25.º-P;
+
+h) O consentimento das autoridades do país terceiro para a partilha ulterior de toda e qualquer informação que tenha prestado à ESMA no âmbito dos acordos de cooperação com as autoridades a que se refere o n.º 3 e com os membros do colégio de CCP do país terceiro, sob reserva dos requisitos de sigilo profissional estabelecidos no artigo 83.º.
+
+7-B.
+
+Caso a ESMA determine que pelo menos uma CCP de um país terceiro pertinente é uma CCP de nível 2, os acordos de cooperação a que se refere o n.º 7 devem especificar, em relação a essas CCP de nível 2, pelo menos:
+
+a) Os elementos referidos no n.º 7-A, alíneas a), c), e), f) e h), caso não estejam já estabelecidos acordos de cooperação com o país terceiro relevante nos termos desse parágrafo;
+
+b) O mecanismo de troca de informações, pelo menos mensal, conforme adequado, entre a ESMA, os bancos centrais emissores a que se refere o n.º 3, alínea f), e as autoridades competentes dos países terceiros em causa, incluindo o acesso a todas as informações solicitadas pela ESMA para assegurar o cumprimento pela CCP dos requisitos a que se refere o n.º 2-B;
+
+c) Os procedimentos relativos à coordenação das atividades de supervisão, incluindo o acordo das autoridades dos países terceiros para autorizar investigações e inspeções in loco nos termos dos artigos 25.º-G e 25.º-H, respetivamente;
+
+d) Os procedimentos para que as autoridades de países terceiros assegurem a execução efetiva das decisões adotadas pela ESMA nos termos dos artigos 25.º-B, 25.º-F a 25.º-M, 25.º-P e 25.º-Q;
+
+e) Os procedimentos para que as autoridades de países terceiros:
+
+i) consultem a ESMA no que toca à preparação e avaliação de planos de recuperação e à preparação de planos de resolução, no que se refere a aspetos pertinentes para a União ou para um ou mais dos seus Estados-Membros,
+
+ii) informem prontamente a ESMA da elaboração de planos de recuperação e de planos de resolução e de quaisquer alterações substanciais subsequentes a esses planos, no que se refere a aspetos pertinentes para a União ou para um ou mais dos seus Estados-Membros,
+
+iii) informem prontamente a ESMA se uma CCP de nível 2 pretender ativar o seu plano de recuperação ou se as autoridades do país terceiro tiverem determinado que existem indícios de uma situação de crise emergente que possa afetar a atividade dessa CCP de nível 2, em especial para prestar serviços de compensação, ou se as autoridades do país terceiro tencionarem tomar medidas de resolução num futuro próximo.
+
+7-C. Caso a ESMA considere que uma autoridade competente de um país terceiro não aplica alguma das disposições previstas num acordo de cooperação celebrado nos termos dos n.^os^ 7, 7-A e 7-B, informa a Comissão desse facto de forma confidencial e sem demora. Nesse caso, a Comissão pode decidir rever o ato de execução adotado nos termos do n.º 6.
 
 8. A fim de assegurar uma aplicação coerente do presente artigo, a ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar a informação a prestar pelas CCPs nos seus pedidos de reconhecimento.
 

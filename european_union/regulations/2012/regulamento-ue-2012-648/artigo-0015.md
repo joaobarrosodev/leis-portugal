@@ -1,13 +1,19 @@
 ###### Artigo 15.º — Extensão das atividades e serviços
 
-1. As CCPs que desejem alargar a sua atividade a serviços ou atividades adicionais não cobertos pela autorização inicial devem apresentar um pedido de extensão da atividade à sua autoridade competente. A oferta de serviços de compensação para os quais a CCP ainda não tenha sido autorizada é considerada como extensão da autorização inicial.
+1. As CCP que pretendam alargar a sua atividade a serviços ou atividades adicionais, incluindo a instrumentos não financeiros suscetíveis de serem compensados centralmente numa CCP autorizada, não cobertos pela autorização existente devem apresentar um pedido de extensão dessa autorização a serviços ou atividades de compensação adicionais em uma ou mais classes de derivados, valores mobiliários, outros instrumentos financeiros ou instrumentos não financeiros, à autoridade competente da CCP, a menos que tal extensão de atividades ou serviços esteja isenta de autorização nos termos do artigo 15.º-A.
 
-A extensão da autorização processa-se nos termos do artigo 17.º.
+A extensão da autorização deve ser efetuada em conformidade com o procedimento previsto no artigo 17.º ou com o procedimento previsto no artigo 17.º-A, consoante o caso.
 
 2. Caso uma CCP pretenda alargar as suas atividades a um Estado-Membro diferente daquele em que se encontra estabelecida, a autoridade competente da CCP notifica imediatamente a autoridade competente daquele Estado-Membro.
 
-3. A fim de assegurar a aplicação uniforme do presente artigo, a ESMA elabora, em cooperação com o SEBC projetos de normas técnicas de regulamentação que especifiquem as condições em que os serviços ou atividades adicionais a que uma CCP pretenda alargar a sua atividade não estão cobertos pela autorização inicial e exigem, portanto, uma extensão da autorização nos termos do n.º 1 do presente artigo e que especifiquem igualmente o procedimento de consulta do colégio estabelecido nos termos do artigo 18.º sobre a questão de saber se essas condições estão ou não reunidas.
+3. A ESMA elabora, em estreita cooperação com o SEBC, projetos de normas técnicas de regulamentação que especifiquem as listas de documentos exigidos que devem acompanhar um pedido de extensão da autorização nos termos do n.º 1 e especifiquem as informações que esses documentos devem conter. As listas dos documentos e informações exigidos devem ser relevantes e proporcionais à natureza dos procedimentos de extensão da autorização a que se refere o n.º 1, para demonstrar que a CCP cumpre todos os requisitos pertinentes do presente regulamento.
 
-A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 2 de janeiro de 2021.
+A ESMA apresenta à Comissão os projetos de normas técnicas de regulamentação a que se refere o primeiro parágrafo até 25 de dezembro de 2025.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+A Comissão fica habilitada a completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+4. A ESMA elabora projetos de normas técnicas de execução que especifiquem o formato eletrónico do pedido para uma extensão da autorização a que se refere o n.º 1 do presente artigo, a apresentar através da base de dados central.
+
+A ESMA apresenta à Comissão os referidos projetos de normas técnicas de execução a que se refere o primeiro parágrafo até 25 de dezembro de 2025.
+
+A Comissão fica habilitada a adotar as normas técnicas de execução a que se refere o primeiro parágrafo do presente número, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

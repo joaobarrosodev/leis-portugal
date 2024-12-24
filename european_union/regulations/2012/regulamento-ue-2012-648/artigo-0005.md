@@ -12,7 +12,7 @@ b) A data ou as datas a partir das quais a obrigação de compensação produz e
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-Na elaboração dos projetos de normas técnicas de regulamentação nos termos do presente número, a ESMA não prejudica a aplicação da disposição transitória relativa aos contratos de derivados de energia C6 tal como prevista no artigo 95.º da Diretiva 2014/65/UE ([^11^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0011)).
+Na elaboração dos projetos de normas técnicas de regulamentação nos termos do presente número, a ESMA não prejudica a aplicação da disposição transitória relativa aos contratos de derivados de energia C6 tal como prevista no artigo 95.º da Diretiva 2014/65/UE ([^14^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0014)).
 
 3. Por sua própria iniciativa, e após consulta pública e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, a ESMA identifica, segundo os critérios estabelecidos no n.º 4, alíneas a), b) e c), e comunica à Comissão as classes de derivados que deverão ser sujeitas à obrigação de compensação prevista no artigo 4.º, mas em relação às quais nenhuma CCP tenha ainda obtido autorização.
 

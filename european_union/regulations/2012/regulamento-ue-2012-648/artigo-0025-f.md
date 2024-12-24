@@ -1,8 +1,12 @@
 ###### Artigo 25.º-F — Pedidos de informações
 
-1. A ESMA pode, mediante simples pedido ou mediante decisão, solicitar às CCPs reconhecidas ou a terceiros aos quais essas CCPs tenham subcontratado funções ou atividades operacionais todas as informações de que necessite para exercer eficazmente as suas funções nos termos do presente regulamento.
+1. A ESMA pode, mediante simples pedido ou mediante decisão, solicitar às CCP reconhecidas ou a terceiros aos quais essas CCP tenham subcontratado funções ou atividades operacionais todas as informações de que necessite para controlar a prestação de serviços e atividades de compensação dessas CCP e para exercer as suas funções nos termos do presente regulamento.
 
-2. Quando enviar um simples pedido de informações ao abrigo do n.º 1, a ESMA deve indicar o seguinte:
+As informações a que se refere o primeiro parágrafo e solicitadas mediante simples pedido podem ser de caráter periódico ou pontual.
+
+2.
+
+Quando enviar um simples pedido de informações ao abrigo do n.º 1, a ESMA deve indicar o seguinte:
 
 a) A remissão para o presente artigo como base jurídica do pedido;
 
@@ -16,7 +20,9 @@ e) Informação, dirigida à pessoa a quem são solicitadas as informações, de
 
 f) A coima prevista no artigo 25.º-J, em conjugação com o anexo III, secção V, alínea a), caso as respostas às perguntas feitas sejam incorretas ou enganosas.
 
-3. Quando solicitar a prestação de informações nos termos do n.º 1 mediante decisão, a ESMA deve indicar o seguinte:
+3.
+
+Quando solicitar a prestação de informações nos termos do n.º 1 mediante decisão, a ESMA deve indicar o seguinte:
 
 a) A remissão para o presente artigo como base jurídica do pedido;
 

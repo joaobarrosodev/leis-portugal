@@ -4,8 +4,6 @@
 
 2. O presente regulamento aplica-se às CCPs e aos seus membros compensadores, às contrapartes financeiras e aos repositórios de transações. O presente regulamento aplica-se igualmente às contrapartes não financeiras e às plataformas de negociação, nos casos em que tal esteja previsto.
 
-3. O título V do presente regulamento aplica-se unicamente a valores mobiliários transferíveis e instrumentos do mercado monetário na aceção do artigo 4.º, n.º 1, ponto 18, alíneas a) e b), e ponto 19, da Diretiva 2004/39/CE.
-
 4.
 
 O presente regulamento não se aplica:

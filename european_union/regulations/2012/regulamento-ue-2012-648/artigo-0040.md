@@ -1,3 +1,5 @@
 ###### Artigo 40.º — Gestão das exposições
 
 As CCPs devem medir e avaliar as suas exposições em termos de liquidez e de crédito perante cada membro compensador e, se for caso disso, perante outras CCPs com quem tenham celebrado acordos de interoperabilidade, numa base próxima do tempo real. As CCPs devem ter acesso atempado e de forma não discriminatória às fontes relevantes de determinação de preços que lhes permitam medir eficazmente as suas exposições. Tal deve ser feito a custos razoáveis.
+
+Sem prejuízo do disposto no artigo 1.º, n.^os^ 4 e 5, e com o objetivo de facilitar a compensação centralizada por entidades do setor público, a ESMA deve, até 25 de junho de 2026, emitir orientações nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010 que especifiquem o método a utilizar pelas CCP autorizadas nos termos do artigo 14.º do presente regulamento para o cálculo das posições em risco e das eventuais contribuições para os recursos financeiros das CCP pelas entidades do setor público que participam nessas CCP, tendo devidamente em conta o mandato das entidades do setor público.

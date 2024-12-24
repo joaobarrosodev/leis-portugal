@@ -6,4 +6,6 @@
 
 Os membros do Conselho de Administração das CCPs, nomeadamente os membros independentes, devem ser pessoas idóneas e com experiência adequada no domínio dos serviços financeiros, da gestão de riscos e dos serviços de compensação.
 
+2-A. A composição do conselho de administração das CCP deve ter em devida conta o princípio do equilíbrio de género.
+
 3. As CCPs devem definir claramente as competências e responsabilidades do Conselho de Administração e pôr à disposição da autoridade competente e dos auditores as atas das suas reuniões.

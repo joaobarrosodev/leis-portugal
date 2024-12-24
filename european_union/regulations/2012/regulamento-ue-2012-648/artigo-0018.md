@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Colégio
 
-1. No prazo de 30 dias a contar da apresentação de um pedido de autorização completo nos termos do artigo 17.º, a autoridade competente da CCP constitui, gere e preside a um colégio com vista a facilitar o exercício das competências referidas nos artigos 15.º, 17.º, 30.º, 31.º, 32.º, 35.º, 49.º, 51.º e 54.º.
+1. No prazo de 30 dias a contar do envio da notificação a que se refere o artigo 17.º, n.º 2, segundo parágrafo, alínea a), a autoridade competente da CCP cria um colégio com vista a facilitar o exercício das competências referidas nos artigos 15.º, 17.º, 17.º-A, 20.º, 21.º, 30.º, 31.º, 32.º, 35.º, 37.º, 41.º, 49.º, 51.º e 54.º. Esse colégio é copresidido e gerido pela autoridade competente e por qualquer um dos membros independentes do Comité de Supervisão das CCP a que se refere o artigo 24.º-A, n.º 2, alínea b), («copresidentes»).
 
 2.
 
@@ -10,7 +10,7 @@ a) O presidente ou qualquer um dos membros independentes do Comité de Supervis�
 
 b) A autoridade competente da CCP;
 
-c) As autoridades competentes responsáveis pela supervisão dos membros compensadores da CCP estabelecidos nos três Estados-Membros com as maiores contribuições, em valor agregado ao longo do período de um ano, para o fundo de proteção da CCP referido no artigo 42.º do presente regulamento, incluindo, se relevante, o BCE, no quadro das atribuições que lhe são conferidas em matéria de supervisão prudencial das instituições de crédito no âmbito do mecanismo único de supervisão nos termos do Regulamento (UE) n.º 1024/2013 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0015));
+c) As autoridades competentes responsáveis pela supervisão dos membros compensadores da CCP estabelecidos nos três Estados-Membros com as maiores contribuições, em valor agregado ao longo do período de um ano, para o fundo de proteção da CCP referido no artigo 42.º do presente regulamento, incluindo, se relevante, o BCE, no quadro das atribuições que lhe são conferidas em matéria de supervisão prudencial das instituições de crédito no âmbito do mecanismo único de supervisão nos termos do Regulamento (UE) n.º 1024/2013 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0018));
 
 c-A) As autoridades competentes responsáveis pela supervisão dos membros compensadores da CCP, que não as referidas na alínea c), sob reserva da aprovação da autoridade competente da CCP. Essas autoridades competentes solicitam o consentimento da autoridade competente da CCP para participarem no colégio, fundamentando o pedido com base na sua avaliação do impacto que as dificuldades financeiras CCP possam ter na estabilidade financeira do respetivo Estado-Membro. Se indeferir o pedido, a autoridade competente da CCP apresenta por escrito, de forma cabal e circunstanciada, os motivos para tal;
 
@@ -44,7 +44,9 @@ d) A coordenação de programas de análise para fins de supervisão baseados na
 
 e) A determinação de procedimentos e planos de recurso para fazer face a situações de emergência, nos termos do artigo 24.º.
 
-A fim de facilitar o exercício das competências atribuídas aos colégios nos termos do primeiro parágrafo, os membros do colégio a que se refere o n.º 2 são autorizados a contribuir para a elaboração da ordem do dia das reuniões do colégio, em especial acrescentando pontos à ordem do dia de uma reunião.
+Os copresidentes decidem as datas das reuniões do colégio e estabelecem a ordem de trabalhos de tais reuniões.
+
+A fim de facilitar o desempenho das funções atribuídas aos colégios nos termos do primeiro parágrafo do presente número, os membros do colégio a que se refere o n.º 2 têm o direito de contribuir para a fixação da ordem de trabalhos das reuniões do colégio, nomeadamente acrescentando pontos à ordem de trabalhos de uma reunião que tenha em consideração o resultado do trabalho realizado pelo mecanismo de acompanhamento conjunto.
 
 5. O estabelecimento e funcionamento do colégio deve basear-se num acordo escrito a celebrar entre todos os seus membros.
 
@@ -62,7 +64,7 @@ v) aos prazos mínimos adequados para a avaliação da documentação relevante 
 
 vi) às modalidades de comunicação entre os membros do colégio.
 
-O acordo pode também determinar as competências a atribuir à autoridade competente da CCP ou a outro membro do colégio.
+O acordo pode também determinar as atribuições a confiar à autoridade competente da CCP, à ESMA ou a outro membro do colégio. Em caso de desacordo entre os copresidentes, a decisão final é tomada pela autoridade competente, que apresenta à ESMA uma explicação fundamentada da sua decisão.
 
 6. A fim de assegurar um funcionamento uniforme e coerente dos colégios em toda a União, a ESMA elabora, em cooperação com o SEBC, projetos de normas técnicas de regulamentação destinadas a especificar as condições em que as moedas da União a que se refere o n.º 2, alínea h), devem ser consideradas as mais relevantes, e os pormenores das disposições práticas a que se refere o n.º 5.
 

@@ -1,13 +1,19 @@
-###### Artigo 23.º-A — Cooperação em matéria de supervisão entre as autoridades competentes e a ESMA no que diz respeito às CCPs autorizadas
+###### Artigo 23.º-A — Cooperação de supervisão entre as autoridades competentes e a ESMA relativamente às CCP autorizadas
 
-1. A ESMA desempenha um papel de coordenação entre as autoridades competentes e a nível dos colégios a fim de instituir uma cultura de supervisão comum e práticas de supervisão uniformes, assegurar procedimentos uniformes e abordagens uniformes e reforçar a coerência dos resultados da supervisão, especialmente no que diz respeito aos domínios de supervisão com dimensão ou possível impacto transfronteiriço.
+1.
 
-2. As autoridades competentes apresentam os seus projetos de decisões à ESMA antes de adotarem qualquer ato ou medida nos termos dos artigos 7.º, 8.º, 14.º, 15.º, 29.º a 33.º, 35.º, 36.º e 54.º.
+A ESMA desempenha um papel de coordenação entre as autoridades competentes e entre os colégios, a fim de:
 
-As autoridades competentes podem também apresentar projetos de decisões à ESMA antes de adotarem qualquer outro ato ou medida em conformidade com as suas competências nos termos do artigo 22.º, n.º 1.
+a) Construir uma cultura comum e práticas coerentes de supervisão;
 
-3. No prazo de 20 dias úteis a contar da receção de um projeto de decisão apresentado nos termos do n.º 2 em relação a um determinado artigo, a ESMA dá parecer sobre esse projeto de decisão à autoridade competente sempre que necessário para promover uma aplicação uniforme e coerente do referido artigo.
+b) Assegurar procedimentos uniformes e abordagens coerentes;
 
-Caso o projeto de decisão apresentado à ESMA nos termos do n.º 2 evidencie uma falta de convergência ou de coerência na aplicação do presente regulamento, a ESMA emite orientações ou recomendações para promover a necessária uniformidade ou coerência na aplicação do presente regulamento, em conformidade com o artigo 16.º do Regulamento (UE) n.º 1095/2010.
+c) Reforçar a coerência dos resultados da supervisão, em especial no que respeita aos domínios de supervisão que têm uma dimensão transfronteiriça ou um possível impacto transfronteiriço;
 
-4. Se a ESMA adotar um parecer nos termos do n.º 3, a autoridade competente deve tê-lo devidamente em conta e informar a ESMA de qualquer ação ou omissão subsequente a respeito do mesmo. Caso a autoridade competente não concorde com um parecer da ESMA, deve apresentar-lhe observações sobre qualquer desvio significativo em relação a esse parecer.
+d) Reforçar a coordenação em situações de emergência, em conformidade com o artigo 24.º;
+
+e) Avaliar os riscos ao fornecer pareceres às autoridades competentes nos termos do n.º 2 sobre o cumprimento, por parte das CCP, dos requisitos do presente regulamento, no que respeita aos riscos identificados com implicações transfronteiriças ou para a estabilidade financeira da União, e formular recomendações sobre a forma como uma CCP deve atenuar esses riscos.
+
+2. As autoridades competentes apresentam os seus projetos de decisão, relatórios ou outras medidas à ESMA para obterem o respetivo parecer antes de adotarem qualquer ato ou medida nos termos dos artigos 7.º, 8.º e 14.º, do artigo 15.º, n.º 1, segundo parágrafo, alínea a), do artigo 21.º, dos artigos 29.º a 33.º, dos artigos 35.º, 36.º, 37.º, 41.º, 54.º e, com exceção dos casos em que uma decisão é urgentemente exigida, do artigo 20.º.
+
+As autoridades competentes podem também apresentar projetos de decisão à ESMA para obterem o respetivo parecer antes de adotarem qualquer outro ato ou medida em conformidade com as suas competências nos termos do artigo 22.º, n.º 1.

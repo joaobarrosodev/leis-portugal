@@ -8,7 +8,7 @@ b) Uma CCP de nível 2 infringe o artigo 16.º, n.º 2, se não dispuser de capi
 
 II. Infrações relacionadas com requisitos em matéria de organização ou com conflitos de interesses:
 
-a) Uma CCP de nível 2 infringe o artigo 26.º, n.º 1, se não tiver mecanismos de governação sólidos, o que inclui uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e uniformes, processos eficazes de identificação, gestão, controlo e comunicação dos riscos a que esteja ou possa vir a estar exposta e mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos;
+a) Uma CCP de nível 2 infringe o artigo 26.º, n.º 1, se não dispuser de mecanismos de governação sólidos, que incluam uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes, processos eficazes para identificar, gerir, acompanhar e comunicar os riscos a que esteja ou possa vir a estar exposta e mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos, ou se se tornar membro compensador ou cliente, ou estabelecer acordos de compensação indireta com um membro compensador com o objetivo de exercer atividades de compensação noutra CCP, a menos que essas atividades de compensação sejam realizadas ao abrigo de um acordo de interoperabilidade nos termos do título V ou ao realizar as suas políticas de investimento nos termos do artigo 47.º;
 
 b) Uma CCP de nível 2 infringe o artigo 26.º, n.º 2, se não adotar políticas e procedimentos adequados que sejam suficientemente eficazes para garantir o cumprimento do presente regulamento, incluindo pela respetiva direção e pessoal;
 
@@ -62,7 +62,9 @@ z) Uma CCP de nível 2 infringe o artigo 36.º, n.º 1, se não agir de forma eq
 
 a-A) Uma CCP de nível 2 infringe o artigo 36.º, n.º 2, se não tiver regras acessíveis, transparentes e justas para o rápido tratamento das queixas recebidas;
 
-a-B) Uma CCP de nível 2 infringe o artigo 37.º, n.^os^ 1 ou 2, se utilizar, de forma contínua, critérios de admissão discriminatórios, opacos ou subjetivos ou se, de outra forma, não garantir um acesso aberto e equitativo à CCP de forma contínua ou não garantir de forma contínua que os seus membros compensadores possuem recursos financeiros e capacidade operacional suficientes para cumprir as obrigações decorrentes da participação nessa CCP, ou se não efetuar anualmente uma análise aprofundada do cumprimento das suas obrigações pelos membros compensadores;
+a-B) Uma CCP de nível 2 infringe o artigo 37.º, n.º 1 ou 2, se utilizar, de forma contínua, critérios de admissão discriminatórios, opacos ou subjetivos ou se, de outra forma, não garantir um acesso aberto e equitativo à CCP de forma contínua ou não garantir de forma contínua que os seus membros compensadores possuem recursos financeiros e capacidade operacional suficientes para cumprir as obrigações decorrentes da participação nessa CCP, ou se não tiver critérios de admissão que assegurem que as CCP ou as câmaras de compensação não possam ser membros compensadores, direta ou indiretamente, da CCP ou se não efetuar anualmente uma análise aprofundada do cumprimento das suas obrigações pelos membros compensadores;
+
+a-B-A) Uma CCP de nível 2 infringe o artigo 37.º, n.º 1-A, se aceitar contrapartes não financeiras como membros compensadores se essas contrapartes não tiverem demonstrado de que forma tencionam cumprir os requisitos de margens e as contribuições para o fundo de proteção, ou se não rever os mecanismos estabelecidos para verificar se está preenchida a condição para que essas contrapartes não financeiras atuem como membros compensadores;
 
 a-C) Uma CCP de nível 2 infringe o artigo 37.º, n.º 4, se não aplicar procedimentos objetivos e transparentes para a suspensão e saída em condições ordeiras dos membros compensadores que deixem de cumprir os critérios a que se refere o artigo 37.º, n.º 1;
 
@@ -88,11 +90,11 @@ f) Uma CCP de nível 2 infringe o artigo 39.º, n.º 3, se não propuser manter 
 
 g) Uma CCP de nível 2 infringe o artigo 40.º se não medir e avaliar as suas exposições em termos de liquidez e de crédito a cada membro compensador e, se for caso disso, a outras CCPs com as quais tenha celebrado acordos de interoperabilidade, numa base próxima do tempo real ou se não tiver acesso às fontes relevantes de determinação de preços que lhe permitam medir eficazmente as suas exposições a custos razoáveis;
 
-h) Uma CCP de nível 2 infringe o artigo 41.º, n.º 1, se não fixar, exigir e cobrar margens, que lhe permitam limitar as exposições em termos de crédito, aos seus membros compensadores e, se for caso disso, a outras CCPs com as quais tenha celebrado acordos de interoperabilidade ou se fixar, exigir e cobrar margens que não sejam suficientes para cobrir as exposições que a CCP estime vir a ter até à liquidação das posições em causa ou para cobrir as perdas resultantes de pelo menos 99 % dos movimentos respeitantes a todas as exposições num horizonte temporal adequado ou suficiente para assegurar que a CCP garanta integralmente as suas exposições a todos os seus membros compensadores e, se for caso disso, às CCPs com as quais tenha celebrado acordos de interoperabilidade, pelo menos diariamente ou, se necessário, para ter em conta quaisquer efeitos potencialmente pró-cíclicos;
+h) Uma CCP de nível 2 infringe o artigo 41.º, n.º 1, se não fixar, exigir ou cobrar margens, que lhe permitam limitar as exposições em termos de crédito, aos seus membros compensadores e, se for caso disso, a outras CCP com as quais tenha celebrado acordos de interoperabilidade ou se fixar, exigir e cobrar margens que não sejam suficientes para cobrir as exposições que a CCP estime vir a ter até à liquidação das posições em causa ou para cobrir as perdas resultantes de pelo menos 99 % dos movimentos respeitantes a todas as exposições num horizonte temporal adequado ou suficiente para assegurar que a CCP garanta integralmente as suas exposições a todos os seus membros compensadores e, se for caso disso, às CCP com as quais tenha celebrado acordos de interoperabilidade, pelo menos diariamente; ou se não acompanhar e rever continuamente o nível das margens de forma a refletir as condições atuais do mercado, tendo em conta qualquer efeitos potencialmente procíclicos;
 
 i) Uma CCP de nível 2 infringe o artigo 41.º, n.º 2, se não adotar modelos e parâmetros para determinar os seus requisitos de margens que reflitam as características de risco dos produtos compensados e tenham em conta o diferimento da cobrança das margens, a liquidez dos mercados e a possibilidade de alterações no decurso da transação em causa;
 
-j) Uma CCP de nível 2 infringe o artigo 41.º, n.º 3, se não exigir e cobrar margens intradiárias, no mínimo quando forem excedidos certos limiares previamente fixados;
+j) Uma CCP de nível 2 infringe o artigo 41.º, n.º 3, se não exigir e cobrar margens intradiárias, pelo menos quando forem excedidos limiares predefinidos, ou se detiver pagamentos de margens de variação intradiárias após ter cobrado todos os pagamentos devidos, em vez de os repercutir, se possível;
 
 k) Uma CCP de nível 2 infringe o artigo 42.º, n.º 3, se não mantiver um fundo de proteção que lhe permita pelo menos resistir, em condições de mercado extremas mas realistas, ao incumprimento do membro compensador em relação ao qual tenha as maiores exposições ou do segundo e terceiro membros compensadores em relação aos quais tenha as maiores exposições, se o total destas exposições for mais elevado, ou se desenvolver cenários que não incluam os períodos mais voláteis atravessados pelos mercados a que a CCP presta os seus serviços, bem como uma série de potenciais cenários futuros, e que tenham em conta vendas súbitas de recursos financeiros e reduções rápidas da liquidez dos mercados;
 
@@ -104,7 +106,11 @@ n) Uma CCP de nível 2 infringe o artigo 45.º, n.^os^ 1, 2 e 3, se não utiliza
 
 o) Uma CCP de nível 2 infringe o artigo 45.º, n.º 4, se não utilizar recursos próprios consignados antes de utilizar as contribuições para o fundo de proteção dos membros compensadores que não estejam em situação de incumprimento;
 
+o-A) Uma CCP de nível 2 infringe o artigo 45.º-A, n.º 1, se tomar qualquer das medidas enumeradas nas alíneas a), b) e c) desse número se a ESMA tiver exigido à CCP que se abstenha de tomar tais medidas por um período especificado pela ESMA;
+
 p) Uma CCP de nível 2 infringe o artigo 46.º, n.º 1, se não aceitar unicamente garantias de elevada liquidez, com riscos de crédito e de mercado mínimos, para cobrir as suas exposições iniciais e contínuas aos seus membros compensadores, quando não forem autorizadas outras garantias ao abrigo do ato delegado adotado pela Comissão ao abrigo do artigo 46.º, n.º 3;
+
+p-A) Uma CCP de nível 2 infringe o artigo 46.º, n.º 1, se aceitar garantias públicas, garantias bancárias públicas ou comerciais, se essas garantias não estiverem incondicionalmente disponíveis, mediante pedido, durante o período de liquidação a que se refere o artigo 41.º, ou se não fixar, nas suas regras de funcionamento, o nível mínimo aceitável de garantia para as garantias que aceita, ou ao aceitar garantias públicas, garantias bancárias públicas ou comerciais para cobrir exposições que não sejam exposições iniciais e contínuas perante os seus membros compensadores que sejam contrapartes não financeiras ou perante clientes de membros compensadores, desde que esses clientes dos membros compensadores sejam contrapartes não financeiras ou, caso sejam prestadas garantias públicas, garantias bancárias públicas ou garantias bancárias comerciais à CCP, que não cumpram os requisitos estabelecidos no terceiro parágrafo, alíneas a) a e), desse número;
 
 q) Uma CCP de nível 2 infringe o artigo 47.º, n.º 1, se investir os seus recursos financeiros que não em numerário ou instrumentos financeiros de elevada liquidez, com riscos de mercado e de crédito mínimos, e que possam ser rapidamente liquidados com consequências adversas mínimas sobre o respetivo valor;
 
@@ -142,7 +148,7 @@ a-G) Uma CCP de nível 2 infringe o artigo 52.º, n.º 1, se celebrar um acordo 
 
 a-H) Uma CCP de nível 2 infringe o artigo 53.º, n.º 1, se não distinguir nas contas os ativos e as posições detidos por conta de outra CCP com a qual tenha celebrado um acordo de interoperabilidade;
 
-a-I) Uma CCP de nível 2 infringe o artigo 54.º, n.º 1, se celebrar um acordo de interoperabilidade sem a aprovação prévia da ESMA;
+a-I) Uma CCP de nível 2 infringe o artigo 54.º, n.º 1, se celebrar um acordo de interoperabilidade, ou se efetuar uma alteração significativa de um acordo de interoperabilidade aprovado ao abrigo do título V, sem a aprovação prévia da ESMA.
 
 IV. Infrações relacionadas com a transparência e a disponibilização de informações:
 
@@ -158,15 +164,17 @@ e) Uma CCP de nível 2 infringe o artigo 38.º, n.º 4, se não divulgar publica
 
 f) Uma CCP de nível 2 infringe o artigo 38.º, n.º 5, se não divulgar publicamente todas as infrações aos critérios a que se refere o artigo 37.º, n.º 1, ou aos requisitos estabelecidos no artigo 38.º, n.º 1, cometidas por membros compensadores, salvo se a ESMA considerar que essa divulgação constitui uma ameaça à estabilidade financeira ou à confiança dos mercados e que afetaria gravemente os mercados financeiros ou causaria danos desproporcionados aos interessados;
 
-g) Uma CCP de nível 2 infringe o artigo 38.º, n.º 6, se não facultar aos seus membros compensadores um instrumento de simulação que lhes permita determinar o montante, em termos brutos, da margem inicial adicional que a CCP pode exigir aquando da compensação de uma nova transação, ou se disponibilizar esse instrumento através de acesso não seguro;
+g) Uma CCP de nível 2 infringe o artigo 38.º, n.º 6, se não facultar aos seus membros compensadores um instrumento de simulação que lhes permita determinar o montante da margem inicial adicional a nível da carteira que a CCP pode exigir quando da compensação de uma nova transação, incluindo uma simulação dos requisitos de margens a que poderão estar sujeitos em diferentes cenários; ou se não disponibilizar esse instrumento através de um acesso seguro;
 
-h) Uma CCP de nível 2 infringe o artigo 38.º, n.º 7, se não prestar aos seus membros compensadores informações sobre os modelos de margem inicial que ela utiliza, tal como pormenorizados na segunda frase, alíneas a), b) e c), desse número.
+h) Uma CCP de nível 2 infringe o artigo 38.º, n.º 7, se não prestar aos seus membros compensadores informações sobre os modelos de margem inicial que utiliza, tal como pormenorizados nas alíneas a), b) e c), desse número, de forma clara e transparente;
+
+h-A) Uma CCP de nível 2 infringe o artigo 38.º, n.º 8, se não fornecer, ou fornecer com um atraso significativo, em resposta a um pedido de um membro compensador, as informações solicitadas para permitir que esse membro compensador cumpra o primeiro parágrafo desse número, caso essas informações ainda não tenham sido prestadas;
 
 i) Uma CCP de nível 2 infringe o artigo 39.º, n.º 7, se não divulgar publicamente os níveis de proteção e os custos associados aos diferentes níveis de segregação por ela assegurados;
 
 j) Uma CCP de nível 2 infringe o artigo 49.º, n.º 3, se não divulgar publicamente os elementos fundamentais respeitantes ao seu modelo de gestão de riscos ou aos pressupostos adotados para a realização dos testes de esforço a que se refere o artigo 49.º, n.º 1;
 
-k) Uma CCP de nível 2 infringe o artigo 50.º, n.º 2, se não declarar claramente as suas obrigações no que se refere à entrega de instrumentos financeiros, incluindo se estiver obrigada a entregar ou a receber um instrumento financeiro ou se estiver prevista a compensação de perdas suportadas pelos participantes no processo de entrega desses instrumentos.
+k) Uma CCP de nível 2 infringe o artigo 50.º, n.º 2, se não declarar claramente as suas obrigações no que se refere à entrega de instrumentos financeiros, incluindo se estiver obrigada a entregar ou a receber um instrumento financeiro ou se estiver prevista a compensação de perdas suportadas pelos participantes no processo de entrega desses instrumentos;
 
 l) Uma CCP de nível 2 infringe o artigo 50.º-C, n.º 1, se não reportar as informações referidas no artigo 50.º-C, n.º 1, alíneas a) a e), aos seus membros compensadores que sejam instituições ou às respetivas autoridades competentes;
 
@@ -176,9 +184,9 @@ V. Infrações relacionadas com obstáculos às atividades de supervisão:
 
 a) Uma CCP infringe o artigo 25.º-F se não prestar informações em resposta a uma decisão que solicite informações nos termos do artigo 25.º-F, n.º 3, ou se prestar informações incorretas ou enganosas em resposta a um simples pedido de informações da ESMA nos termos do artigo 25.º-F, n.º 2, ou em resposta a uma decisão da ESMA que solicite informações nos termos do artigo 25.º-F, n.º 3;
 
-b) Uma CCP ou os seus representantes dão respostas incorretas ou enganosas às perguntas feitas por força do artigo 25.º-G, n.º 1, alínea c);
+b) Uma CCP de nível 2 ou os seus representantes dão respostas incorretas ou enganosas às perguntas feitas por força do artigo 25.º-G, n.º 1, alínea c);
 
-c) Uma CCP infringe o artigo 25.º-G, n.º 1, alínea e), se não der resposta ao pedido da ESMA de apresentação de registos telefónicos e de tráfego de dados;
+c) Uma CCP de nível 2 infringe o artigo 25.º-G, n.º 1, alínea e), se não der resposta ao pedido da ESMA de apresentação de registos telefónicos e de tráfego de dados;
 
 d) Uma CCP de nível 2 não cumpre atempadamente uma medida de supervisão exigida por uma decisão adotada pela ESMA por força do artigo 25.º-Q;
 

@@ -1,6 +1,8 @@
 ###### Artigo 35.º — Subcontratação
 
-1. As CCPs que subcontratem funções operacionais, serviços ou atividades operacionais continuam a ser inteiramente responsáveis pelo cumprimento de todas as suas obrigações decorrentes do presente regulamento, devendo assegurar permanentemente que:
+1.
+
+As CCPs que subcontratem funções operacionais, serviços ou atividades operacionais continuam a ser inteiramente responsáveis pelo cumprimento de todas as suas obrigações decorrentes do presente regulamento, devendo assegurar permanentemente que:
 
 a) A subcontratação não resulte na delegação das suas responsabilidades;
 
@@ -22,8 +24,8 @@ i) O prestador de serviços coopere com a autoridade competente no que respeita 
 
 j) O prestador de serviços proteja todas as informações confidenciais relativas à CCP e aos seus membros compensadores e clientes ou, caso esteja estabelecido num país terceiro, garanta que as normas de proteção de dados desse país terceiro, ou as previstas no contrato entre as partes interessadas, são comparáveis às normas de proteção de dados em vigor na União.
 
-As CCPs não podem subcontratar as principais atividades associadas à gestão de riscos, salvo se tal subcontratação for aprovada pela autoridade competente. A decisão da autoridade competente fica sujeita a um parecer do colégio por força do artigo 19.º.
+As CCP não podem subcontratar as principais atividades associadas à gestão de riscos, salvo se tal subcontratação for aprovada pela autoridade competente. A decisão da autoridade competente fica sujeita a um parecer do colégio a que se refere o artigo 18.º ao abrigo do artigo 19.º e a um parecer da ESMA ao abrigo do artigo 24.º-A, n.º 7, primeiro parágrafo, alínea b-C), emitidos nos termos do procedimento previsto no artigo 17.º-B.
 
 2. A autoridade competente deve exigir que as CCPs atribuam e definam claramente os direitos e obrigações que lhes competem e os que competem ao fornecedor de serviços através de contrato escrito.
 
-3. As CCPs devem disponibilizar, a pedido, todas as informações necessárias para que a autoridade competente possa avaliar a conformidade das atividades subcontratadas com o disposto no presente regulamento.
+3. As CCP devem disponibilizar, a pedido, todas as informações necessárias para que a autoridade competente, a ESMA e o colégio a que se refere o artigo 18.º possam avaliar a conformidade das atividades subcontratadas com o disposto no presente regulamento.
