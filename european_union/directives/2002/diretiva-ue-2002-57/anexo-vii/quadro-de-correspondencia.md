@@ -85,8 +85,8 @@
 | Artigo 21.ºA, n.º 2, i) | Artigo 27.º, n.º 2 a) |
 | Artigo 21.ºA, n.º 2, ii) | Artigo 27.º, n.º 2 b) |
 | Artigo 22.º | Artigo 28.º |
-| — | Artigo 29.º [(^1^)](http://publications.europa.eu/resource/cellar/703cf059-22ff-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) |
-| — | Artigo 30.º [(^2^)](http://publications.europa.eu/resource/cellar/703cf059-22ff-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) |
+| — | Artigo 29.º [(^1^)](http://publications.europa.eu/resource/cellar/ef1fcc55-c7ae-11ef-91ed-01aa75ed71a1.0018.02/DOC_1#E0010) |
+| — | Artigo 30.º [(^2^)](http://publications.europa.eu/resource/cellar/ef1fcc55-c7ae-11ef-91ed-01aa75ed71a1.0018.02/DOC_1#E0011) |
 | — | Artigo 31.º |
 | — | Artigo 32.º |
 | — | Artigo 33.º |
