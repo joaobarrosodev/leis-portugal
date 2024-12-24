@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-02-16 | DIRETIVA DE EXECUÇÃO (UE) 2020/177 |
 | 2020-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2019/990 e mais 1 ato |
 | 2022-09-01 | DIRETIVA DE EXECUÇÃO (UE) 2021/971 |
+| 2024-12-24 | DIRETIVA DE EXECUÇÃO (UE) 2024/3010 |
