@@ -40,6 +40,8 @@
 
 [Artigo 12.º-A — Apoio aos objetivos da STEP](artigo-0012-a.md)
 
+[Artigo 12.º-B — Apoio à atenuação das consequências socioeconómicas negativas das catástrofes naturais](artigo-0012-b.md)
+
 ## CAPÍTULO II
 
 ### Apoio geral da vertente do FSE+ em regime de gestão partilhada
@@ -146,30 +148,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2024/795 do Parlamento Europeu e do Conselho, de 29 de fevereiro de 2024, que cria a Plataforma de Tecnologias Estratégicas para a Europa (STEP), e que altera a Diretiva 2003/87/CE e os Regulamentos (UE) 2021/1058, (UE) 2021/1056, (UE) 2021/1057, (UE) n.º 1303/2013, (UE) n.º 223/2014, (UE) 2021/1060, (UE) 2021/523, (UE) 2021/695, (UE) 2021/697 e (UE) 2021/241 (JO L, 2024/795, 29.2.2024, ELI: http://data.europa.eu/eli/reg/2024/795/oj).
+> ([^1^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2024/795 do Parlamento Europeu e do Conselho, de 29 de fevereiro de 2024, que cria a Plataforma de Tecnologias Estratégicas para a Europa (STEP), e que altera a Diretiva 2003/87/CE e os Regulamentos (UE) 2021/1058, (UE) 2021/1056, (UE) 2021/1057, (UE) n.º 1303/2013, (UE) n.º 223/2014, (UE) 2021/1060, (UE) 2021/523, (UE) 2021/695, (UE) 2021/697 e (UE) 2021/241 (JO L, 2024/795, 29.2.2024, ELI: http://data.europa.eu/eli/reg/2024/795/oj).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
+> ([^2^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 2012/2002 do Conselho, de 11 de novembro de 2002, que institui o Fundo de Solidariedade da União Europeia (JO L 311 de 14.11.2002, p. 3, ELI: http://data.europa.eu/eli/reg/2002/2012/oj).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Em conformidade com o direito nacional.
+> ([^3^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Os dados comunicados são dados pessoais nos termos do artigo 4.º, n.º 1, do Regulamento (UE) 2016/679.
+> ([^4^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Em conformidade com o direito nacional.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Este indicador é calculado automaticamente com base nos indicadores comuns de realizações relativos à situação perante o trabalho, exceto no que toca ao apoio do FSE+ que contribui para o objetivo específico previsto no artigo 4.º, n.º 1, alínea l); nesse caso, deve comunicar-se o número total de participantes.
+> ([^*1^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Os dados comunicados são dados pessoais nos termos do artigo 4.º, n.º 1, do Regulamento (UE) 2016/679.
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Os dados comunicados incluem uma categoria especial de dados conforme referido no artigo 9.º do Regulamento (UE) 2016/679.
+> ([^5^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Este indicador é calculado automaticamente com base nos indicadores comuns de realizações relativos à situação perante o trabalho, exceto no que toca ao apoio do FSE+ que contribui para o objetivo específico previsto no artigo 4.º, n.º 1, alínea l); nesse caso, deve comunicar-se o número total de participantes.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Este indicador não se aplica ao apoio do FSE+ que contribui para o objetivo específico previsto no artigo 4.º, n.º 1, alínea l).
+> ([^*2^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Os dados comunicados incluem uma categoria especial de dados conforme referido no artigo 9.º do Regulamento (UE) 2016/679.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Em conformidade com o direito nacional.
+> ([^6^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Este indicador não se aplica ao apoio do FSE+ que contribui para o objetivo específico previsto no artigo 4.º, n.º 1, alínea l).
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Os dados comunicados são dados pessoais nos termos do artigo 4.º, n.º 1, do Regulamento (UE) 2016/679.
+> ([^7^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Em conformidade com o direito nacional.
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Os dados comunicados incluem uma categoria especial de dados nos termos do artigo 9.º do Regulamento (UE) 2016/679.
+> ([^*3^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Os dados comunicados são dados pessoais nos termos do artigo 4.º, n.º 1, do Regulamento (UE) 2016/679.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Estes indicadores não se aplicam à assistência alimentar fornecida indiretamente através de vales ou cartões.
+> ([^*4^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Os dados comunicados incluem uma categoria especial de dados nos termos do artigo 9.º do Regulamento (UE) 2016/679.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Estes indicadores não se aplicam aos bens fornecidos indiretamente através de vales ou cartões.
+> ([^8^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Estes indicadores não se aplicam à assistência alimentar fornecida indiretamente através de vales ou cartões.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Estes indicadores não se aplicam à assistência alimentar fornecida indiretamente através de vales ou cartões.
+> ([^9^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Estes indicadores não se aplicam aos bens fornecidos indiretamente através de vales ou cartões.
 
-> ([^*5^](http://publications.europa.eu/resource/cellar/caca4959-ebb0-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Podem ser utilizadas definições nacionais.
+> ([^10^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Estes indicadores não se aplicam à assistência alimentar fornecida indiretamente através de vales ou cartões.
+
+> ([^*5^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Podem ser utilizadas definições nacionais.

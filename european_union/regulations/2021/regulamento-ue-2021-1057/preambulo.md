@@ -20,6 +20,7 @@ que cria o Fundo Social Europeu Mais (FSE+) e que revoga o Regulamento (UE) n.º
 | Artigo 11.º | Apoio ao emprego dos jovens |
 | Artigo 12.º | Apoio à aplicação das recomendações específicas por país pertinentes |
 | Artigo 12.º-A | Apoio aos objetivos da STEP |
+| Artigo 12.º-B | Apoio à atenuação das consequências socioeconómicas negativas das catástrofes naturais |
 | Capítulo II | Apoio geral da vertente do FSE+ em regime de gestão partilhada |
 | Artigo 13.º | Âmbito de aplicação |
 | Artigo 14.º | Ações sociais inovadoras |
