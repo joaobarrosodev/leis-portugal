@@ -7,3 +7,5 @@
 3 - As bolsas de criação artística são concedidas por um período de doze meses, a contar a partir da data de assinatura do contrato.
 
 4 - Para orientação dos interessados em participar da seleção prevista no presente diploma os respetivos campos temáticos para cada uma das categorias constam do Anexo VII ao presente diploma que dele faz parte integrante.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25

@@ -39,3 +39,5 @@ q) Custos de edição, distribuição, divulgação e promoção das obras a edi
 r) Projeção do preço de venda ao público das obras a editar;
 
 s) No caso de obras de autores do domínio público sujeitas a direitos conexos, o contrato de cedência de direitos correspondentes.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25

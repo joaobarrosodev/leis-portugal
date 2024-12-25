@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
 ### Capítulo II — Apoios
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
 
 [Artigo 3.º — Apoios para projetos culturais](artigo-0003.md)
 
@@ -18,11 +22,15 @@
 
 ### Capítulo III — Contratos de cooperação técnica e financeira, contratos de financiamento, protocolos e subsídios
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
+
 [Artigo 6.º — Forma](artigo-0006.md)
 
 [Artigo 7.º — Cláusulas](artigo-0007.md)
 
 ### Capítulo IV — Concessão dos apoios
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
 
 [Artigo 8.º — Pedido de apoio](artigo-0008.md)
 
@@ -38,7 +46,11 @@
 
 ### Capítulo V — Bolsas de estudo, de formação e de criação
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
+
 #### Secção I — Bolsas de estudo e de formação
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
 
 [Artigo 14.º — Número de bolsas de estudo e de formação e data para entrega de candidaturas](artigo-0014.md)
 
@@ -51,6 +63,8 @@
 [Artigo 18.º — Direitos e obrigações dos bolseiros de estudo e de formação](artigo-0018.md)
 
 #### Secção II — Bolsas de criação artística
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
 
 [Artigo 19.º — Categorias e conteúdos](artigo-0019.md)
 
@@ -65,6 +79,8 @@
 [Artigo 24.º — Obrigações dos bolseiros de criação artística](artigo-0024.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
 
 [Artigo 25.º — Norma transitória](artigo-0025.md)
 

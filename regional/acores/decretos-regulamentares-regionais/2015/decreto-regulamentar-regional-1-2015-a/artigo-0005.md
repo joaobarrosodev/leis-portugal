@@ -38,4 +38,6 @@ b) Se refiram a obras a publicar antes do final da conclusão do processo de can
 
 c) Apresentem edições de autores que estão no domínio público, que não estejam incluídos no aviso de abertura, publicitado anualmente, na sequência do despacho do membro do Governo Regional com competência em matéria de cultura, até ao dia 31 de janeiro.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2019/A - Diário da República n.º 215/2019, Série I de 2019-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2019-125902660), em vigor a partir de 2019-11-09

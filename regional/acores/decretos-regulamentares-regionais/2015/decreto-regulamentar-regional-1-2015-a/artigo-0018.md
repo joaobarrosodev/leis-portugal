@@ -7,3 +7,5 @@
 3 - No início de cada ano letivo os alunos bolseiros abrangidos pelo disposto no número anterior devem dar conhecimento da repetição e razões que a determinaram, à direção regional com competência em matéria de cultura.
 
 4 - No início de cada ano e até à sua conclusão, os bolseiros devem apresentar o certificado de inscrição no curso.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25

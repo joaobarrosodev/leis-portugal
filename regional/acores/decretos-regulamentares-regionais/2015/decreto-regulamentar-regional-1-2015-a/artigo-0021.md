@@ -21,3 +21,5 @@ c) Três cópias encadernadas do projeto, incluindo: objetivo justificativo da n
 7 - O conjunto de documentos constantes do processo de candidatura não será devolvido.
 
 8 - Sem prejuízo do disposto no n.º 7 do artigo 14.º do RJAAC, a relação oficial dos candidatos admitidos, por categoria, está sujeita a publicação e divulgação no Portal do Governo Regional dos Açores e no Portal Cultura Açores.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25

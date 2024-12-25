@@ -19,3 +19,5 @@ e) Comprovativo do número de identificação bancária.
 4 - São da responsabilidade dos bolseiros todos os contactos, custos e encargos para o desenvolvimento do projeto proposto.
 
 5 - Em toda a publicação, edição, montagem, exposição ou divulgação do produto resultante e dos resultados do projeto, os selecionados devem incluir a menção "Projeto cofinanciado pelo Governo dos Açores", devendo ainda ser dado conhecimento à direção regional com competência em matéria de cultura das datas concretas de todas as atividades a decorrer, resultantes do projeto apoiado no âmbito do presente Regulamento.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25

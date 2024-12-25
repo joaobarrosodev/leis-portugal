@@ -15,3 +15,5 @@ b) A atribuição, por ano, de duas passagens de ida e volta, pela tarifa e moda
 a) O processamento efetua-se no próprio mês se o despacho for da primeira quinzena;
 
 b) O processamento efetua-se no mês seguinte se o despacho for da segunda quinzena.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 24/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2024-901147129), em vigor a partir de 2024-12-25
