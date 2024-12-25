@@ -28,9 +28,9 @@ l) Direção de Serviços Técnicos, Análises e Laboratório;
 
 m) Direção de Serviços de Registo de Contribuintes;
 
-n) Direção de Serviços de Cobrança;
+n) Direção de Serviços de Cobrança e de Gestão de Fluxos Financeiros;
 
-o) Direção de Serviços de Reembolsos;
+o) (Revogada.)
 
 p) Direção de Serviços de Contabilidade e Controlo;
 
@@ -73,6 +73,8 @@ hh) Direção de Serviços de Contratação Pública e Logística.
 ii) Direção de Serviços de Apoio e Defesa do Contribuinte.
 
 2 - Aos dirigentes dos serviços centrais cumpre gerir, a nível nacional, as áreas de resultado cuja responsabilidade lhes esteja cometida, incluindo a tomada de medidas e o prosseguimento das ações tendentes à uniformização de procedimentos nos serviços desconcentrados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 353/2024/1 - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/353-2024-901147127), em vigor a partir de 2024-12-25, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 98/2020 - Diário da República n.º 77/2020, Série I de 2020-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/98-2020-131987144), em vigor a partir de 2020-04-21
 

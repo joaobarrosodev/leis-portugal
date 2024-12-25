@@ -32,4 +32,12 @@ m) Proceder ao cálculo dos juros compensatórios, quando devidos;
 
 n) Coordenar a matéria relativa às garantias respeitante ao tributo que administra, elaborando e difundindo as respetivas instruções.
 
+o) Assegurar os procedimentos relativos aos reembolsos e restituições do IVA, incluindo o pagamento de juros indemnizatórios e outras compensações;
+
+p) Promover os reembolsos do IVA aos contribuintes não estabelecidos em Portugal;
+
+q) Analisar os pedidos de reembolsos do IVA e propor às unidades orgânicas com competências de inspeção a realização das ações de controlo inspetivo que se mostrem necessárias.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 353/2024/1 - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/353-2024-901147127), em vigor a partir de 2024-12-25, produz efeitos a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01

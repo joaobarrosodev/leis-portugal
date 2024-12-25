@@ -32,7 +32,7 @@
 
 [Artigo 15.º — Direção de Serviços de Registo de Contribuintes](artigo-0015.md)
 
-[Artigo 16.º — Direção de Serviços de Cobrança](artigo-0016.md)
+[Artigo 16.º — Direção de Serviços de Cobrança e de Gestão de Fluxos Financeiros](artigo-0016.md)
 
 [Artigo 17.º — Direção de Serviços de Reembolsos](artigo-0017.md)
 

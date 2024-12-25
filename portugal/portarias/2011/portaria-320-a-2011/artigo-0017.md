@@ -28,4 +28,6 @@ k) Efetuar a compensação das dívidas tributárias e aduaneiras com os crédit
 
 l) Apreciar reclamações e recursos hierárquicos sobre os procedimentos de reembolsos.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 353/2024/1 - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/353-2024-901147127), em vigor a partir de 2024-12-25, produz efeitos a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01
