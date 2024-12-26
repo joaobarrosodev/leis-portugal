@@ -1,0 +1,5 @@
+###### Artigo 17.º-A — Formação e apoio operacional
+
+1. A Comissão, com a assistência da Agência e em cooperação com os Estados-Membros, facilita o desenvolvimento de capacidades no seio das autoridades de investigação de segurança, bem como a partilha de conhecimentos entre as mesmas, através da prestação de formação regular sobre novos desenvolvimentos jurídicos e tecnológicos, técnicas e ferramentas específicas e tecnologias relacionadas com os navios, os seus equipamentos e as suas operações, dependendo das necessidades das autoridades de investigação de segurança.
+
+2. A pedido das autoridades de investigação de segurança, e partindo do princípio de que não se verifica qualquer conflito de interesses, a Comissão presta apoio operacional aos Estados-Membros na realização das suas investigações de segurança, podendo nomeadamente disponibilizar equipamento ou ferramentas analíticas especializadas, bem como conhecimentos especializados específicos, desde que a prestação de apoio não comprometa a independência das autoridades de investigação de segurança em causa.

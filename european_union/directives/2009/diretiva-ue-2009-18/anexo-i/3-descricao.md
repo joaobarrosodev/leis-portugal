@@ -1,0 +1,3 @@
+#### 3. DESCRIÇÃO
+
+Nesta parte reconstituir-se-á o acidente ou incidente marítimo, na sequência cronológica das ocorrências que se passaram antes, durante e após o acidente ou incidente, e o envolvimento de cada elemento interveniente (isto é, pessoa, material, envolvente, equipamento, agente externo). O período abrangido pelo relato dependerá do intervalo de tempo em que se tiverem verificado as ocorrências acidentais que contribuíram directamente para o acidente ou incidente marítimo. Esta parte compreende todos os dados pertinentes da investigação de segurança, incluindo os resultados de exames ou testes.
