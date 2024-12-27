@@ -50,6 +50,8 @@
 
 [Artigo 16.º — Norma subsidiária](artigo-0016.md)
 
+[Artigo 16.º-A — Norma transitória quanto à reafetação de trabalhadores](artigo-0016-a.md)
+
 [Artigo 17.º — Regime aplicável às comissões de serviço da Secretaria-Geral do Governo e da Agência para a Modernização Administrativa, I. P.](artigo-0017.md)
 
 [Artigo 18.º — Referências legais](artigo-0018.md)
@@ -57,3 +59,5 @@
 [Artigo 19.º — Norma revogatória](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor e produção de efeitos](artigo-0020.md)
+
+[Assinatura](assinatura.md)
