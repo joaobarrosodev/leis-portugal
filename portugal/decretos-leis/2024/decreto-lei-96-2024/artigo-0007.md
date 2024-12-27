@@ -6,7 +6,7 @@ a) Na Direção de Serviços Jurídicos, Auditoria e Inspeção, predominantemen
 
 i) Apoio técnico-jurídico aos membros do Governo;
 
-ii) Apoio técnico-jurídico no âmbito dos serviços, entidades e outras estruturas que integram a PCM, bem como daqueles a que a SGPCM presta apoio, nas matérias não abrangidas pela subalínea vi) da alínea d) do artigo 5.º;
+ii) Apoio técnico-jurídico, designadamente consultoria e contencioso, no âmbito dos serviços, entidades e outras estruturas que integram a PCM, bem como daqueles a que a SGPCM presta apoio;
 
 iii) Acompanhamento, no plano instrutório e informativo, dos processos de reconhecimento de fundações e concessão e cancelamento do estatuto de utilidade pública, de outros processos na área das fundações e do estatuto de utilidade pública que estejam previstos na lei, bem como exercer funções de controlo sobre o cumprimento regular das respetivas obrigações legais;
 
@@ -17,3 +17,5 @@ v) Realização de inquéritos, sindicâncias, inspeções e auditorias às fund
 vi) Realização de inquéritos, sindicâncias, inspeções e auditorias às pessoas coletivas às quais tenha sido atribuído o estatuto de utilidade pública, de modo a comprovar a subsistência dos pressupostos da concessão desse estatuto, nos termos das disposições legais aplicáveis;
 
 b) Na Equipa Multidisciplinar de Assessoria, Gestão da Informação, Identidade de Redes, predominantemente em matéria de prestação do apoio técnico ao Conselho Consultivo das Fundações.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 114-B/2024 - Diário da República n.º 250/2024, Suplemento, Série I de 2024-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2024-901403813), em vigor a partir de 2024-12-27, produz efeitos a partir de 2025-01-01

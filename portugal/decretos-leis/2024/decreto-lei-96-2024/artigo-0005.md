@@ -14,7 +14,7 @@ i) Coordenação do processo de acolhimento de novos membros do Governo ou membr
 
 ii) Instrução ou informação dos processos administrativos que devam ser submetidos ao Conselho de Ministros ou a despacho do Primeiro-Ministro, e dos demais membros do Governo integrados na PCM e nos Ministérios apoiados, cuja tramitação não esteja cometida a outro serviço ou organismo, com exceção do que respeita ao reconhecimento de utilidade pública e de fundações;
 
-iii) Apoio técnico-jurídico no âmbito dos serviços, entidades e estruturas da PCM, bem como daqueles a que a SGPCM presta apoio, em matérias específicas e setoriais dos respetivos ministérios;
+iii) (Revogado.)
 
 e) No Núcleo Técnico-Jurídico da Transparência;
 
@@ -81,3 +81,5 @@ r) No serviço de apoio privativo, a que se refere o artigo 6.º do Decreto-Lei 
 s) De secretariado;
 
 t) De condução de viaturas.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 114-B/2024 - Diário da República n.º 250/2024, Suplemento, Série I de 2024-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2024-901403813), em vigor a partir de 2024-12-27, produz efeitos a partir de 2025-01-01

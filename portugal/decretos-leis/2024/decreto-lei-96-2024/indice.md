@@ -74,8 +74,12 @@
 
 [Artigo 27.º — Norma subsidiária](artigo-0027.md)
 
+[Artigo 27.º-A — Norma transitória quanto à reafetação de trabalhadores](artigo-0027-a.md)
+
 [Artigo 28.º — Referências legais](artigo-0028.md)
 
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor e produção de efeitos](artigo-0030.md)
+
+[Assinatura](assinatura.md)
