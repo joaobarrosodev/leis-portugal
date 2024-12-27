@@ -35,3 +35,11 @@ n) Coordenar, propor e desenvolver atividades no âmbito da cooperação interna
 o) Assegurar o planeamento do aprovisionamento e gestão das matérias-primas e dos recursos industriais em situação de crise e de guerra e apoiar o Governo em matéria de planeamento civil de emergência, no quadro definido pelo Decreto-Lei n.º 73/2012, de 26 de março;
 
 p) Assegurar, a nível externo, a representação nacional nos grupos de trabalho correspondentes do Comité de Planeamento Civil de Emergência da Organização do Tratado do Atlântico Norte (OTAN), em articulação com os serviços competentes do Ministério da Defesa Nacional.
+
+q) Colaborar no funcionamento do serviço de receção e atendimento ao público, prestando informações relacionadas com as áreas de competência dos serviços, entidades e outras estruturas do Ministério, bem como encaminhar as sugestões recebidas;
+
+r) Proceder à apreciação preliminar de questões técnico-jurídicas de natureza substantiva ou processual, e consequente remessa para o Centro Jurídico do Estado acompanhado de todas as informações e documentação que se revelem necessárias para o efeito, bem como aquelas que sejam solicitadas por este serviço;
+
+s) Prestar apoio nas áreas da comunicação e das relações-públicas aos serviços, entidades e outras estruturas do Ministério que não disponham de estruturas para esse efeito.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 114-B/2024 - Diário da República n.º 250/2024, Suplemento, Série I de 2024-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2024-901403813), em vigor a partir de 2024-12-27, produz efeitos a partir de 2025-01-01
