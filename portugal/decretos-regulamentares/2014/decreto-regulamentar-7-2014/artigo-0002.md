@@ -23,3 +23,9 @@ h) Assessorar o ME relativamente a questões de natureza ambiental, designadamen
 i) Elaborar, difundir e apoiar a criação de instrumentos de planeamento, de programação financeira e de avaliação das políticas e programas do ME, designadamente as orientadas para o acompanhamento dos projetos em regime das parcerias público-privadas que envolvam o ME;
 
 j) Assegurar o desenvolvimento dos sistemas de avaliação de serviços no âmbito do ME, coordenar e controlar a sua aplicação e exercer as demais competências que lhe sejam atribuídas na lei sobre esta matéria.
+
+k) Assegurar as funções de entidade coordenadora do programa orçamental, bem como a informação financeira e orçamental requerida e de reporte obrigatório, a ser prestada por todos os serviços, entidades e outras entidades do ME;
+
+l) Elaborar estudos e pareceres, emitir orientações e prestar apoio técnico, procedendo igualmente à sistematização da respetiva informação, no que respeita à gestão e organização de recursos humanos, ao Sistema de Avaliação de Desempenho da Administração Pública, criação ou alteração e gestão de mapas de pessoal, relativamente aos serviços, entidades e outras estruturas do ME.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 114-B/2024 - Diário da República n.º 250/2024, Suplemento, Série I de 2024-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2024-901403813), em vigor a partir de 2024-12-27, produz efeitos a partir de 2025-01-01
