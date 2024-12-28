@@ -1,4 +1,4 @@
-### DECLARAÇÃO UE DE CONFORMIDADE (N.º XXX) ([^5^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0005))
+### DECLARAÇÃO UE DE CONFORMIDADE (N.º XXX) ([^5^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0005))
 
 1. Equipamento de rádio (número do produto, do tipo, do lote ou de série):
 

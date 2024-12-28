@@ -1,6 +1,6 @@
 ###### Artigo 47.º — Revisão e informação
 
-1. Os Estados-Membros devem apresentar à Comissão relatórios periódicos sobre a aplicação da presente diretiva até 12 de junho de 2017, e, subsequentemente, pelo menos de dois em dois anos. Os relatórios devem incluir uma exposição das atividades de fiscalização do mercado realizadas pelos Estados-Membros e fornecer informação sobre se, e em que medida, foi alcançada a conformidade com os requisitos da presente diretiva, incluindo, em especial, requisitos em matéria de identificação dos operadores económicos.
+1. Os Estados-Membros devem apresentar à Comissão relatórios sobre a aplicação da presente diretiva até 12 de dezembro de 2027, abrangendo o período desde 13 de junho de 2023 e, subsequentemente, de cinco em cinco anos. Os relatórios devem conter uma apresentação das atividades de fiscalização do mercado realizadas pelos Estados-Membros e prestar informações sobre se, e em que medida, foi alcançada a conformidade com os requisitos da presente diretiva incluindo, em especial, os requisitos relativos à identificação dos operadores económicos.
 
 2.
 

@@ -206,12 +206,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
+> ([^1^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 123 de 12.5.2016, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#src.E0002)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 96/98/CE do Conselho, de 20 de dezembro de 1996, relativa aos equipamentos marítimos (JO L 46 de 17.2.1997, p. 25).
+> ([^3^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Diretiva 96/98/CE do Conselho, de 20 de dezembro de 1996, relativa aos equipamentos marítimos (JO L 46 de 17.2.1997, p. 25).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#src.E0005)) É facultativo para o fabricante atribuir um número à declaração UE de conformidade.
+> ([^5^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#src.E0005)) É facultativo para o fabricante atribuir um número à declaração UE de conformidade.

@@ -8,9 +8,9 @@ b) Equipamentos de rádio alterados por radioamadores para sua própria utiliza�
 
 c) Equipamentos construídos por radioamadores a título individual, no âmbito da sua atividade de radioamadorismo, para fins científicos e experimentais.
 
-2. Equipamentos marítimos abrangidos pela Diretiva 96/98/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0003));
+2. Equipamentos marítimos abrangidos pela Diretiva 96/98/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0003));
 
-3. Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0004)) e se destine exclusivamente a uma utilização aeronáutica:
+3. Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0004)) e se destine exclusivamente a uma utilização aeronáutica:
 
 a) Aeronaves que não sejam aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado;
 

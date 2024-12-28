@@ -16,7 +16,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 6) «Classe de equipamento de rádio», uma classe que identifica categorias especiais de equipamentos de rádio consideradas equivalentes ao abrigo da presente diretiva e as interfaces de rádio para as quais o equipamento de rádio foi concebido;
 
-7) «Interferência prejudicial», uma interferência prejudicial na aceção artigo 2.º, alínea r), da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cb7648d9-5ecc-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0001));
+7) «Interferência prejudicial», uma interferência prejudicial na aceção artigo 2.º, alínea r), da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0001));
 
 8) «Interferências eletromagnéticas», interferências eletromagnéticas na aceção do artigo 3.º, n.º 1, ponto 5), da Diretiva 2014/30/UE;
 
