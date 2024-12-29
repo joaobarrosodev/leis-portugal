@@ -6,7 +6,7 @@
 
 Σάμος (Samos), Μοσχάτος Πατρών (Moscatel de Patras), Μοσχάτος Ρίου Πατρών (Moscatel de Rio de Patras), Μοσχάτος Κεφαλληνίας (Moscatel de Cefalónia), Μοσχάτος Ρόδου (Moscatel de Rodes), Μοσχάτος Λήμνου (Moscatel de Lemnos), Σητεία (Siteía), Σαντορίνη (Santorini), Δαφνές (Dafnes), Μαυροδάφνη Πατρών (Mavrodafne de Patras), Μαυροδάφνη Κεφαλληνίας (Mavrodafne de Cefalónia).
 
-Condado de Huelva, Jerez-Xérès-Sherry, Manzanilla-Sanlúcar de Barrameda, Malaga, Montilla-Moriles, Rueda, Terra Alta.
+Condado de Huelva, Jerez-Xérès-Sherry, Lebrija, Manzanilla-Sanlúcar de Barrameda, Málaga, Montilla-Moriles, Rueda, Terra Alta.
 
 Κουμανδαρία (Commandaria).
 
@@ -24,15 +24,7 @@ Pineau des Charentes ou Pineau charentais, Floc de Gascogne, Macvin du Jura.
 
 *[Anexo VII, parte II, ponto 3, alínea f), subalínea iii), primeiro travessão, do Regulamento (UE) n.º 1308/2013]*
 
-**Vinhos licorosos com denominação de origem protegida** **Designação do produto estabelecida pela legislação da União ou do Estado-Membro**
-
-**Condado de Huelva**
-
-**Jerez-Xérès-Sherry** Vino generoso de licor
-
-**Málaga** Vino dulce
-
-**Montilla-Moriles** Vino generoso de licor
+Condado de Huelva, Jerez-Xérès-Sherry, Málaga, Montilla Moriles.
 
 Aleatico di Gradoli, Giró di Cagliari, Malvasia delle Lipari, passito di Pantelleria.
 
@@ -40,11 +32,7 @@ Aleatico di Gradoli, Giró di Cagliari, Malvasia delle Lipari, passito di Pantel
 
 *[Anexo VII, parte II, ponto 3, alínea f), subalínea iii), segundo travessão, do Regulamento (UE) n.º 1308/2013]*
 
-Vinhos licorosos com denominação de origem protegida Designação do produto estabelecida pela legislação da União ou do Estado-Membro
-
-Alicante
-
-Condado de Huelva Empordà Jerez-Xérès-Sherry Malaga Montilla-Moriles Navarra Vino generoso de licor Garnacha/Garnatxa Vino generoso de licor Vino dulce Vino generoso de licor Moscatel
+Alicante, Condado de Huelva, Empordà, Jerez-Xérès-Sherry, Málaga, Montilla-Moriles, Navarra.
 
 Marsala.
 
@@ -52,17 +40,7 @@ Marsala.
 
 *[Anexo VII, parte II, ponto 3, alínea f), subalínea iii), terceiro travessão, do Regulamento (UE) n.º 1308/2013]*
 
-Vinhos licorosos com denominação de origem protegida Designação do produto estabelecida pela legislação da União ou do Estado-Membro
-
-Malaga Vino dulce
-
-Montilla-Moriles Vino dulce Vino generoso de licor
-
-Tarragona Vino dulce
-
-Jerez-Xerès-Sherry Vino generoso de licor
-
-Condado de Huelva Vino generoso de licor
+Condado de Huelva, Jerez-Xérès-Sherry, Málaga, Montilla-Moriles, Tarragona.
 
 Oltrepó Pavese Moscato, Marsala, Moscato di Trani.
 

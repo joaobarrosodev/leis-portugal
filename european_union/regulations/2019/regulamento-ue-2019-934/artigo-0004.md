@@ -20,4 +20,4 @@ Entende-se por «experimentação» a operação ou operações efetuadas no âm
 
 4. O Estado-Membro em causa pode, se for caso disso, e em função desses resultados, solicitar à Comissão que autorize o prosseguimento da referida experimentação, desta vez, eventualmente, para um maior quantidade de produtos, por um período máximo de três anos. O Estado-Membro deve apresentar um dossiê com informação pertinente em apoio do seu pedido. A Comissão deve adotar uma decisão em conformidade com o procedimento previsto no artigo 229.º, n.º 2, do Regulamento (UE) n.º 1308/2013.
 
-5. A comunicação de informações ou documentos à Comissão, prevista no n.º 1, alínea c), e nos n.^os^ 3 e 4 deve efetuar-se conforme o Regulamento Delegado (UE) 2017/1183 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e73a3bc2-9971-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0001)).
+5. A comunicação de informações ou documentos à Comissão, prevista no n.º 1, alínea c), e nos n.^os^ 3 e 4 deve efetuar-se conforme o Regulamento Delegado (UE) 2017/1183 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/71b1158b-d7e8-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0001)).

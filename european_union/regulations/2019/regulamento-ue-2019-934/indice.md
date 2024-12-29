@@ -108,10 +108,6 @@
 
 [Requisitos aplicáveis ao tratamento de redução do teor de açúcar de mostos pelo método da associação de membranas](anexo-i/requisitos-aplicaveis-ao-tratamento-de-reducao-do-teor-de-ac.md)
 
-## Apêndice 10
-
-[Requisitos aplicáveis ao tratamento de vinhos por tecnologia de membranas acopladas a carvão ativado para reduzir o excesso de 4-etilfenol e 4-etilguaiacol](anexo-i/requisitos-aplicaveis-ao-tratamento-de-vinhos-por-tecnologia.md)
-
 ### PARTE B
 
 ### TEOR MÁXIMO DE DIÓXIDO DE ENXOFRE DOS VINHOS
@@ -160,6 +156,8 @@
 
 [B. LISTA DOS VINHOS LICOROSOS COM DENOMINAÇÃO DE ORIGEM PROTEGIDA CUJA ELABORAÇÃO INCLUI A ADIÇÃO DOS PRODUTOS REFERIDOS NO ANEXO VII, PARTE II, PONTO 3, ALÍNEA f), DO REGULAMENTO (UE) N.º 1308/2013](anexo-iii/b-lista-dos-vinhos-licorosos-com-denominacao-de-origem-prote.md)
 
+[C. LISTA DE VINHOS LICOROSOS COM DENOMINAÇÃO DE ORIGEM PROTEGIDA, CUJO TÍTULO ALCOOMÉTRICO VOLÚMICO ADQUIRIDO DE VINHO ENVELHECIDO SEJA IGUAL OU SUPERIOR A 14 % VOL. E INFERIOR A 15 % VOL.](anexo-iii/c-lista-de-vinhos-licorosos-com-denominacao-de-origem-proteg.md)
+
 ## Apêndice 2
 
 ### A. Listas referidas no anexo III, secção B, ponto 5, alínea a)
@@ -174,7 +172,7 @@
 
 ### B. Listas referidas no anexo III, secção B, ponto 5, alínea b)
 
-[Lista dos vinhos licorosos com denominação de origem protegida com título alcoométrico volúmico total inferior a 17,5 % vol, mas não inferior a 15 % vol, conforme expressamente previsto na legislação nacional que lhes era aplicável antes de 1 de janeiro de 1985](anexo-iii/lista-dos-vinhos-licorosos-com-denominacao-de-origem-protegi.md)
+[Lista dos vinhos licorosos com denominação de origem protegida com título alcoométrico volúmico total inferior a 17,5 % vol., mas não inferior a 15 % vol](anexo-iii/lista-dos-vinhos-licorosos-com-denominacao-de-origem-protegi.md)
 
 ## Apêndice 3
 
@@ -182,12 +180,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e73a3bc2-9971-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2017/1183 da Comissão, de 20 de abril de 2017, que complementa os Regulamentos (UE) n.º 1307/2013 e (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à notificação de informações e documentos à Comissão (JO L 171 de 4.7.2017, p. 100).
+> ([^1^](http://publications.europa.eu/resource/cellar/71b1158b-d7e8-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2017/1183 da Comissão, de 20 de abril de 2017, que complementa os Regulamentos (UE) n.º 1307/2013 e (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à notificação de informações e documentos à Comissão (JO L 171 de 4.7.2017, p. 100).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e73a3bc2-9971-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 231/2012 da Comissão, de 9 de março de 2012, que estabelece especificações para os aditivos alimentares enumerados nos anexos II e III do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho (JO L 83 de 22.3.2012, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/71b1158b-d7e8-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 231/2012 da Comissão, de 9 de março de 2012, que estabelece especificações para os aditivos alimentares enumerados nos anexos II e III do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho (JO L 83 de 22.3.2012, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e73a3bc2-9971-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo às enzimas alimentares e que altera a Diretiva 83/417/CEE do Conselho, o Regulamento (CE) n.º 1493/1999 do Conselho, a Diretiva 2000/13/CE, a Diretiva 2001/112/CE do Conselho e o Regulamento (CE) n.º 258/97 (JO L 354 de 31.12.2008, p. 7).
+> ([^3^](http://publications.europa.eu/resource/cellar/71b1158b-d7e8-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo às enzimas alimentares e que altera a Diretiva 83/417/CEE do Conselho, o Regulamento (CE) n.º 1493/1999 do Conselho, a Diretiva 2000/13/CE, a Diretiva 2001/112/CE do Conselho e o Regulamento (CE) n.º 258/97 (JO L 354 de 31.12.2008, p. 7).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e73a3bc2-9971-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2018/273 da Comissão, de 11 de dezembro de 2017, que completa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, no respeitante ao regime de autorizações para plantações de vinhas, ao cadastro vitícola, aos documentos de acompanhamento e à certificação, ao registo de entradas e de saídas, às declarações obrigatórias, às comunicações e notificações e à publicação das informações recebidas nesse âmbito, bem como o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, no respeitante à fiscalização e às sanções em causa, que altera os Regulamentos (CE) n.º 555/2008, (CE) n.º 606/2009 e (CE) n.º 607/2009 da Comissão e que revoga o Regulamento (CE) n.º 436/2009 da Comissão e o Regulamento Delegado (UE) 2015/560 da Comissão (JO L 58 de 28.2.2018, p. 1)
+> ([^4^](http://publications.europa.eu/resource/cellar/71b1158b-d7e8-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2018/273 da Comissão, de 11 de dezembro de 2017, que completa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, no respeitante ao regime de autorizações para plantações de vinhas, ao cadastro vitícola, aos documentos de acompanhamento e à certificação, ao registo de entradas e de saídas, às declarações obrigatórias, às comunicações e notificações e à publicação das informações recebidas nesse âmbito, bem como o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, no respeitante à fiscalização e às sanções em causa, que altera os Regulamentos (CE) n.º 555/2008, (CE) n.º 606/2009 e (CE) n.º 607/2009 da Comissão e que revoga o Regulamento (CE) n.º 436/2009 da Comissão e o Regulamento Delegado (UE) 2015/560 da Comissão (JO L 58 de 28.2.2018, p. 1)
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e73a3bc2-9971-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento de Execução (UE) 2018/274 da Comissão, de 11 de dezembro de 2017, que estabelece normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no respeitante ao regime de autorizações para plantações de vinhas, à certificação, ao registo de entradas e de saídas e às declarações e notificações obrigatórias, bem como do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no respeitante aos controlos pertinentes, e que revoga o Regulamento de Execução (UE) 2015/561 da Comissão (JO L 58 de 28.2.2018, p. 60).
+> ([^5^](http://publications.europa.eu/resource/cellar/71b1158b-d7e8-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento de Execução (UE) 2018/274 da Comissão, de 11 de dezembro de 2017, que estabelece normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no respeitante ao regime de autorizações para plantações de vinhas, à certificação, ao registo de entradas e de saídas e às declarações e notificações obrigatórias, bem como do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no respeitante aos controlos pertinentes, e que revoga o Regulamento de Execução (UE) 2015/561 da Comissão (JO L 58 de 28.2.2018, p. 60).

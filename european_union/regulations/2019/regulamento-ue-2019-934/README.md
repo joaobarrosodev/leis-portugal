@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-06-27 | REGULAMENTO DELEGADO (UE) 2020/565 |
 | 2022-01-30 | M2 |
 | 2022-02-08 | REGULAMENTO DELEGADO (UE) 2022/68 |
+| 2024-12-29 | REGULAMENTO DELEGADO (UE) 2024/3085 |

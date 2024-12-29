@@ -16,7 +16,7 @@ c) 300 mg/l nos seguintes casos:
 
 — vinhos com direito à menção «Spätlese», em conformidade com as disposições da União;
 
-— vinhos brancos com direito às seguintes denominações de origem protegidas: Bordeaux supérieur, Graves de Vayres, Côtes de Bordeaux-Saint-Macaire para os vinhos designados «moelleux», Premières Côtes de Bordeaux, Côtes de Bergerac, Côtes de Montravel, Gaillac, seguidas das menções «doux» ou «vendanges tardives», Rosette e Savennières,
+— vinhos brancos com direito a uma das seguintes denominações de origem protegidas: Bordeaux supérieur, Graves de Vayres, Côtes de Bordeaux-Saint-Macaire para os vinhos designados «moelleux», Premières Côtes de Bordeaux, Côtes de Bergerac, Côtes de Montravel, Gaillac seguidas das menções «doux» ou «vendanges tardives», Rosette, Savennières e Corrèze seguidas da menção «Vin de paille»,
 
 — vinhos brancos com direito às denominações de origem protegidas Allela, Navarra, Penedès, Tarragona ou Valencia e vinhos com direito a denominação de origem protegida originários da Comunidad Autónoma del País Vasco e à menção «vendimia tardia»,
 

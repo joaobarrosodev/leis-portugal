@@ -1,8 +1,10 @@
-### B. Vinhos licorosos com denominação de origem protegida (disposições não previstas na secção A do presente anexo, relativas a estes vinhos licorosos, em concreto)
+#### B. Vinhos licorosos com denominação de origem protegida (disposições não previstas na secção A do presente anexo, relativas a estes vinhos licorosos, em concreto)
 
 1. A lista dos vinhos licorosos com denominação de origem protegida, cuja produção inclui a utilização de mosto de uvas ou uma mistura de mosto de uvas e vinho, referidos no anexo VII, parte II, ponto 3, alínea c), quarto travessão, do Regulamento (UE) n.º 1308/2013, figura no apêndice 1, secção A, do presente anexo.
 
 2. A lista dos vinhos licorosos com denominação de origem protegida aos quais podem ser adicionados os produtos referidos no anexo VII, parte II, ponto 3, alínea f), do Regulamento (UE) n.º 1308/2013 figura no apêndice 1, secção A, do presente anexo.
+
+2-A. A lista dos vinhos licorosos com denominação de origem protegida referidos no anexo VII, parte II, ponto 3, alínea a), segunda frase, do Regulamento (UE) n.º 1308/2013 figura no apêndice 1, secção C, do presente anexo.
 
 3. Os produtos referidos no anexo VII, parte II, ponto 3, alínea c), do Regulamento (UE) n.º 1308/2013, assim como o mosto de uvas concentrado e o mosto de uvas parcialmente fermentado proveniente de uvas passas referidos no anexo VII, parte II, ponto 3, alínea f), subalínea iii), que sejam utilizados na produção de vinhos licorosos com denominação de origem protegida devem ser originários da região que dá o nome ao vinho licoroso com denominação de origem protegida em questão.
 
@@ -22,7 +24,9 @@ ii) Mosto de uvas parcialmente fermentado — ou, no que respeita ao segundo tra
 
 — 9 % vol, no caso do vinho licoroso português com denominação de origem protegida «Madeira», cuja produção é tradicional e usual, conforme expressamente previsto na legislação nacional;
 
-b) A lista dos vinhos licorosos com denominação de origem protegida cujo título alcoométrico volúmico total, em derrogação do disposto no anexo VII, parte II, ponto 3, alínea b), do Regulamento (UE) n.º 1308/2013 e conforme expressamente previsto na legislação nacional que lhes era aplicável antes de 1 de janeiro de 1985, é inferior a 17,5 % vol, mas não inferior a 15 % vol, consta do apêndice 2, secção B.
+b) A lista dos vinhos licorosos com denominação de origem protegida cujo título alcoométrico volúmico total, em derrogação do disposto no anexo VII, parte II, ponto 3, alínea b), do Regulamento (UE) n.º 1308/2013 é inferior a 17,5 % vol., mas não inferior a 15 % vol., consta do apêndice 2, secção B do presente anexo.
+
+5-A. Sempre que uma derrogação referida no apêndice 1 ou no apêndice 2 do presente anexo se destine a ser utilizada apenas para determinados produtos abrangidos pela mesma denominação de origem protegida, a lista dos produtos autorizados a utilizar a derrogação em causa faz parte do caderno de especificações dessa denominação de origem protegida.
 
 6. As menções tradicionais específicas «οίνος γλυκύς φυσικός», «vino dulce natural», «vino dolce naturale» e «vinho doce natural» são reservadas aos vinhos licorosos com denominação de origem protegida:
 
@@ -45,17 +49,3 @@ b) A lista dos vinhos licorosos com denominação de origem protegida cujo títu
 — 10 % do volume utilizado do referido mosto de uvas ou,
 
 — 40 % do título alcoométrico volúmico total do produto acabado, representado pela soma do título alcoométrico volúmico adquirido e do equivalente ao título alcoométrico volúmico potencial, calculado na base de 1 % vol de álcool puro para 17,5 g de açúcares residuais por litro.
-
-8. A menção tradicional específica «vino generoso» é, no caso dos vinhos licorosos, reservada aos vinhos licorosos secos com denominação de origem protegida elaborados total ou parcialmente sob a flor e:
-
-— obtidos a partir de uvas brancas das castas palomino de Jerez, palomino fino, pedro-ximénez, verdejo, zalema ou garrido fino,
-
-— colocados no mercado depois de uma média de dois anos de envelhecimento em casco de carvalho.
-
-9. A menção tradicional específica «vinho generoso» é reservada aos vinhos licorosos com denominação de origem protegida «Porto», «Madeira», «Moscatel de Setúbal» e «Carcavelos», associada à denominação de origem respetiva.
-
-10. A menção tradicional específica «vino generoso de licor» é reservada aos vinhos licorosos com denominação de origem protegida:
-
-— obtidos a partir do «vino generoso» referido no ponto 8, ou de vinho sob flor apto a dar esse «vino generoso», a que tenha sido adicionado quer mosto de uvas passas ao qual tenha se acrescentou álcool neutro de origem vitícola para impedir a fermentação, quer mosto de uvas concentrado retificado, quer «vino dulce natural»,
-
-— colocados no mercado depois de uma média de dois anos de envelhecimento em casco de carvalho.
