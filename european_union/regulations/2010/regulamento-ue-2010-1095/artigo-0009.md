@@ -16,7 +16,7 @@ c) Desenvolver normas de formação para o sector; e
 
 d) Contribuir para o desenvolvimento de normas comuns de divulgação;
 
-e) Contribuir para assegurar condições equitativas no mercado interno, para que os consumidores e outros utilizadores de serviços financeiros tenham um acesso equitativo a serviços e produtos financeiros; e
+e) Contribuir para assegurar condições equitativas no mercado interno, para que os consumidores e outros utilizadores de serviços financeiros tenham um acesso equitativo a serviços e produtos financeiros;
 
 f) Coordenar atividades de tipo «cliente-mistério» das autoridades competentes, se aplicável.
 
@@ -24,7 +24,7 @@ f) Coordenar atividades de tipo «cliente-mistério» das autoridades competente
 
 3. A Autoridade pode igualmente emitir alertas no caso de uma actividade financeira constituir uma séria ameaça para os objectivos referidos no n.º 5 do artigo 1.º.
 
-4. A Autoridade cria, como parte integrante da Autoridade, um Comité para a proteção dos consumidores e a inovação financeira que reúne todas as autoridades competentes e autoridades responsáveis pela proteção dos consumidores interessadas com vista a reforçar a proteção dos consumidores, a obter uma abordagem coordenada do tratamento regulamentar e de supervisão das atividades financeiras novas ou inovadoras e a prestar aconselhamento, que a Autoridade faculta ao Parlamento Europeu, ao Conselho e à Comissão. A Autoridade coopera estreitamente com o Comité Europeu para a Proteção de Dados criado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0010)) para evitar duplicações, incoerências e incerteza jurídica em matéria de proteção de dados. A Autoridade pode também convidar autoridades nacionais responsáveis pela proteção de dados a participarem como observadores no Comité.
+4. A Autoridade cria, como parte integrante da Autoridade, um Comité para a proteção dos consumidores e a inovação financeira que reúne todas as autoridades competentes e autoridades responsáveis pela proteção dos consumidores interessadas com vista a reforçar a proteção dos consumidores, a obter uma abordagem coordenada do tratamento regulamentar e de supervisão das atividades financeiras novas ou inovadoras e a prestar aconselhamento, que a Autoridade faculta ao Parlamento Europeu, ao Conselho e à Comissão. A Autoridade coopera estreitamente com o Comité Europeu para a Proteção de Dados criado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/11bc3428-385f-11ef-b441-01aa75ed71a1.0020.02/DOC_2#E0012)) para evitar duplicações, incoerências e incerteza jurídica em matéria de proteção de dados. A Autoridade pode também convidar autoridades nacionais responsáveis pela proteção de dados a participarem como observadores no Comité.
 
 5. A Autoridade pode proibir ou restringir temporariamente a comercialização, a distribuição ou a venda de determinados produtos, instrumentos ou atividades financeiras suscetíveis de acarretar sérios prejuízos financeiros para os clientes ou consumidores, ou que ameacem o funcionamento ordenado e a integridade dos mercados financeiros ou a estabilidade da totalidade ou de parte do sistema financeiro da União nos casos especificados e nas condições estabelecidas nos atos legislativos referidos no artigo 1.º, n.º 2, ou, se necessário, no caso de uma situação de emergência, nos termos e condições estabelecidos no artigo 18.º.
 

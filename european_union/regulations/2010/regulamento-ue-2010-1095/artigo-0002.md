@@ -6,13 +6,13 @@
 
 O SESF compreende:
 
-a) O Comité Europeu do Risco Sistémico (ESRB), para o exercício das atribuições especificadas no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0006)) e no presente regulamento;
+a) O Comité Europeu do Risco Sistémico (ESRB), para o exercício das atribuições especificadas no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/11bc3428-385f-11ef-b441-01aa75ed71a1.0020.02/DOC_2#E0008)) e no presente regulamento;
 
 b) A Autoridade;
 
-c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0007));
+c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/11bc3428-385f-11ef-b441-01aa75ed71a1.0020.02/DOC_2#E0009));
 
-d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0008));
+d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/11bc3428-385f-11ef-b441-01aa75ed71a1.0020.02/DOC_2#E0010));
 
 e) O Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto), para o exercício das atribuições especificadas nos artigos 54.º a 57.º do presente regulamento, do Regulamento (UE) n.º 1093/2010 e do Regulamento (UE) n.º 1094/2010;
 

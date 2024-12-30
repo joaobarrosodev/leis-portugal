@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-05-23 | Diretiva 2014/51/UE |
 | 2020-01-01 | REGULAMENTO (EU) 2019/2175 |
 | 2022-08-12 | REGULAMENTO (UE) 2021/23 |
+| 2024-12-30 | M5 e mais 1 ato |
