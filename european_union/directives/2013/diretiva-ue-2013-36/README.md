@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-01-01 | leis-portugal (ato por identificar) |
 | 2024-01-09 | DIRETIVA (UE) 2023/2864 |
 | 2024-07-29 | DIRETIVA (UE) 2024/1619 |
+| 2024-12-30 | REGULAMENTO (UE) 2023/1114 e mais 1 ato |

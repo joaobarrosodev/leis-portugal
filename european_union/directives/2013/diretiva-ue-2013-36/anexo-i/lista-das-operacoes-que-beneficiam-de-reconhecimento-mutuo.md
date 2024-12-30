@@ -6,7 +6,7 @@
 
 3. Locação financeira.
 
-4. Serviços de pagamento, na aceção do artigo 4.º, ponto 3, da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/2b877efe-3894-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0024)).
+4. Serviços de pagamento, na aceção do artigo 4.º, ponto 3, da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/66b072e6-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0024)).
 
 5. Emissão e gestão de outros meios de pagamento (por exemplo, cheques de viagem e cartas de crédito) na medida em que a atividade não esteja abrangida pelo ponto 4.
 
@@ -38,6 +38,10 @@ e) Valores mobiliários.
 
 14. Aluguer de cofres.
 
-15. Emissão de moeda eletrónica.
+15. «Emissão de moeda eletrónica», incluindo criptofichas de moeda eletrónica na aceção do artigo 3.º, n.º 1, ponto 7, do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/66b072e6-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0025)).
+
+16. «Emissão de criptofichas referenciadas a ativos» na aceção do artigo 3.º, n.º 1, ponto 6, do Regulamento (UE) 2023/1114.
+
+17. «Serviços de criptoativos» na aceção do artigo 3.º, n.º 1, ponto 16, do Regulamento (UE) 2023/1114.
 
 Quando os serviços e atividades previstos no Anexo I, Secções A e B, da Diretiva 2004/39/CE se refiram a instrumentos financeiros previstos no Anexo I, Secção C, dessa diretiva, ficam sujeitos a reconhecimento mútuo nos termos da presente diretiva.

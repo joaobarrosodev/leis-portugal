@@ -120,7 +120,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 59) "Métodos internos": o método das notações internas, a que se refere o artigo 143.º, n.º 1, o método dos modelos internos, a que se refere o artigo 221.º, o método das estimativas próprias, a que se refere o artigo 225.º, o método de medição avançada, a que se refere o artigo 312.º, n.º 2, o método do modelo interno, a que se referem os artigos 283.º e 363.º, e o método da avaliação interna, a que se refere o artigo 259.º, n.º 3, do Regulamento (UE) n.º 575/2013;
 
-60) «Autoridade de resolução»: uma autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2b877efe-3894-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0002));
+60) «Autoridade de resolução»: uma autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/66b072e6-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0002));
 
 61) «Instituição de importância sistémica global» ou «G-SII»: uma G-SII na aceção do artigo 4.º, n.º 1, ponto 133, do Regulamento (UE) n.º 575/2013;
 

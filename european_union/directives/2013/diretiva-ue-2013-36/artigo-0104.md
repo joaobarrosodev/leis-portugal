@@ -26,7 +26,9 @@ j) Impor requisitos de reporte de informação adicional ou mais frequente, incl
 
 k) Impor requisitos específicos de liquidez, incluindo restrições aos desfasamentos dos prazos de vencimento entre ativos e passivos;
 
-l) Exigir divulgações adicionais.
+l) Exigir divulgações adicionais;
+
+o) Exigir que, sempre que a autoridade competente considere que existe um risco de concentração excessivo decorrente de exposições a uma contraparte central, as instituições reduzam as exposições a essa contraparte central ou realinhem as exposições nas suas contas de compensação nos termos do artigo 7.º-A do Regulamento (UE) n.º 648/2012.
 
 2. Para efeitos do n.º 1, alínea j), as autoridades competentes só podem impor requisitos de reporte de informação adicional ou mais frequente às instituições quando os requisitos em questão forem apropriados e proporcionados em relação aos fins para os quais são exigidas as informações e as informações solicitadas não forem redundantes.
 
