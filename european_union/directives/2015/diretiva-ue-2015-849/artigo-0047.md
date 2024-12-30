@@ -1,6 +1,6 @@
 ###### Artigo 47.º
 
-1. Os Estados-Membros asseguram que os prestadores de serviços de câmbio entre moedas virtuais e moedas fiduciárias e os prestadores de serviços de custódia de carteiras digitais estão registados, que as agências de câmbio e de desconto de cheques e os prestadores de serviços a sociedades ou fundos fiduciários estão sujeitos a licenciamento ou inscrição num registo e que os prestadores de serviços de jogo estão sujeitos a regulamentação.
+1. Os Estados-Membros asseguram que as agências de câmbio e de desconto de cheques e os prestadores de serviços a sociedades ou fundos fiduciários estão licenciados ou registados e que os prestadores de serviços de jogo são regulamentados.
 
 2. Os Estados-Membros exigem que as autoridades competentes se certifiquem da competência e idoneidade das pessoas que ocupem funções de direção nas entidades a que se refere o n.º 1 ou que delas sejam beneficiários efetivos.
 

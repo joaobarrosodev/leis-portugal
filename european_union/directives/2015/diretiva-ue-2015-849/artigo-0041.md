@@ -1,6 +1,6 @@
 ###### Artigo 41.º
 
-1. O tratamento de dados pessoais ao abrigo da presente diretiva está subordinado ao disposto no Regulamento (UE) 2016/679 ([^20^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0020)) e no Regulamento (UE) 2018/1725 ([^21^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0021)) do Parlamento Europeu e do Conselho.
+1. O tratamento de dados pessoais ao abrigo da presente diretiva está subordinado ao disposto no Regulamento (UE) 2016/679 ([^22^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0022)) e no Regulamento (UE) 2018/1725 ([^23^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0023)) do Parlamento Europeu e do Conselho.
 
 2. Os dados pessoais são tratados pelas entidades obrigadas com base na presente diretiva apenas para efeitos da prevenção do branqueamento de capitais e do financiamento do terrorismo conforme referido no artigo 1.º e não podem ser posteriormente tratados de forma incompatível com essas finalidades. É proibido o tratamento posterior de dados pessoais com base na presente diretiva para quaisquer outros fins como os fins comerciais.
 

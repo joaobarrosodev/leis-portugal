@@ -2,33 +2,35 @@
 
 Para efeitos da presente diretiva, são aplicáveis as seguintes definições:
 
-1) «Instituição de crédito»: uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0003)), incluindo as sucursais, na aceção na aceção do artigo 4.º, n.º 1, ponto 17, desse regulamento, situadas na União, quer a respetiva sede esteja situada na União Europeia ou num país terceiro;
+1) «Instituição de crédito»: uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0003)), incluindo as sucursais, na aceção na aceção do artigo 4.º, n.º 1, ponto 17, desse regulamento, situadas na União, quer a respetiva sede esteja situada na União Europeia ou num país terceiro;
 
 2) «Instituição financeira»:
 
-a) Uma empresa que, não sendo uma instituição de crédito, realiza uma ou mais das operações enumeradas nos pontos 2 a 12, 14 e 15 do Anexo I da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0004)), incluindo as atividades das agências de câmbio;
+a) Uma empresa que, não sendo uma instituição de crédito, realiza uma ou mais das operações enumeradas nos pontos 2 a 12, 14 e 15 do Anexo I da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0004)), incluindo as atividades das agências de câmbio;
 
-b) Uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0005)), na medida em que exerça atividades de seguro de vida abrangidas por essa diretiva;
+b) Uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0005)), na medida em que exerça atividades de seguro de vida abrangidas por essa diretiva;
 
-c) Uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0006));
+c) Uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 d) Um organismo de investimento coletivo que comercialize as suas ações ou unidades de participação;
 
-e) Um mediador de seguros na aceção do artigo 2.º, ponto 5, da Diretiva 2002/92/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0007)), quando atue no âmbito do seguro de vida e de outros seguros relacionados com investimentos, com exceção do mediador de seguros ligado, definido no ponto 7 desse artigo;
+e) Um mediador de seguros na aceção do artigo 2.º, ponto 5, da Diretiva 2002/92/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0007)), quando atue no âmbito do seguro de vida e de outros seguros relacionados com investimentos, com exceção do mediador de seguros ligado, definido no ponto 7 desse artigo;
 
 f) As sucursais, situadas na União, das instituições financeiras a que se referem as alíneas a) a e), quer a respetiva sede esteja situada num Estado-Membro ou num país terceiro;
+
+g) Os prestadores de serviços de criptoativos;
 
 3) «Bens»: quaisquer bens, corpóreos ou incorpóreos, móveis ou imóveis, tangíveis ou intangíveis, e os documentos ou instrumentos jurídicos sob qualquer forma, incluindo a eletrónica ou digital, que comprovem o direito de propriedade ou outros direitos sobre esses bens;
 
 4) «Atividade criminosa»: qualquer tipo de participação criminosa na prática de um dos seguintes crimes graves:
 
-a) Infrações terroristas, infrações relacionadas com um grupo terrorista e infrações relacionadas com atividades terroristas, tal como estabelecido nos títulos II e III da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0008));
+a) Infrações terroristas, infrações relacionadas com um grupo terrorista e infrações relacionadas com atividades terroristas, tal como estabelecido nos títulos II e III da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 b) Qualquer das infrações a que se refere o artigo 3.º, n.º 1, alínea a), da Convenção das Nações Unidas contra o Tráfico Ilícito de Estupefacientes e Substâncias Psicotrópicas, de 1988;
 
-c) As atividades de organizações criminosas, tal como definidas no artigo 1.º, ponto 1), da Decisão-Quadro 2008/841/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0009));
+c) As atividades de organizações criminosas, tal como definidas no artigo 1.º, ponto 1), da Decisão-Quadro 2008/841/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0009));
 
-d) A fraude lesiva dos interesses financeiros da União, pelo menos a fraude grave, na aceção do artigo 1.º, n.º 1, e do artigo 2.º, n.º 1, da Convenção relativa à proteção dos interesses financeiros das Comunidades ([^10^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0010));
+d) A fraude lesiva dos interesses financeiros da União, pelo menos a fraude grave, na aceção do artigo 1.º, n.º 1, e do artigo 2.º, n.º 1, da Convenção relativa à proteção dos interesses financeiros das Comunidades ([^10^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0010));
 
 e) A corrupção;
 
@@ -72,9 +74,9 @@ e) Intervenção como acionista fiduciário por conta de outra pessoa (*nominee 
 
 8) «Relação de correspondência»:
 
-a) A prestação de serviços bancários por um banco, como correspondente, a outro banco, como cliente, que incluam a disponibilização de uma conta corrente ou outra conta que gere uma obrigação e serviços conexos, tais como gestão de numerário, transferências internacionais de fundos, compensação de cheques, contas correspondentes de transferência (*payable-through accounts*) e serviços de câmbio;
+a) A prestação de serviços bancários por um banco, na qualidade de correspondente, a outro banco, como cliente, que incluam a disponibilização de uma conta corrente ou outra conta que gere uma obrigação e serviços conexos, tais como gestão de numerário, transferências internacionais de fundos, compensação de cheques, contas correspondentes de transferência («*payable-through accounts*») e serviços de câmbio;
 
-b) As relações de correspondência entre instituições de crédito, entre instituições financeiras e entre instituições de crédito e instituições financeiras, caso sejam prestados serviços similares por uma instituição correspondente a uma instituição cliente, e que incluam as relações estabelecidas para operações com valores mobiliários ou transferências de fundos;
+b) As relações entre instituições de crédito, entre instituições financeiras e entre instituições de crédito e instituições financeiras, inclusive caso sejam prestados serviços similares por uma instituição correspondente a uma instituição cliente, e que incluam as relações estabelecidas para operações com valores mobiliários ou transferências de fundos, ou as relações estabelecidas para operações que envolvam criptoativos ou transferências de criptoativos;
 
 9) «Pessoas politicamente expostas»: pessoas singulares a quem estão ou foram cometidas funções públicas proeminentes, a saber:
 
@@ -120,6 +122,8 @@ b) Qualquer pessoa singular que tenha a propriedade efetiva de uma pessoa coleti
 
 17) «Banco de fachada»: uma instituição de crédito, uma instituição financeira ou uma instituição que exerce atividades equivalentes às da instituição de crédito ou instituição financeira, constituída numa jurisdição em que não dispõe de qualquer presença física que envolva uma verdadeira direção e gestão, e que não se integra num grupo financeiro regulado;
 
-18) «Moeda virtual»: uma representação digital de valor que não seja emitida ou garantida por um banco central ou uma autoridade pública, que não esteja necessariamente ligada a uma moeda legalmente estabelecida e não possua o estatuto jurídico de moeda ou dinheiro, mas que é aceite por pessoas singulares ou coletivas como meio de troca e que pode possa ser transferida, armazenada e comercializada por via eletrónica;
+18) «Criptoativo», um criptoativo na aceção do artigo 3.º, n.º 1, ponto 5, do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0012)), exceto se for abrangido pelas categorias enumeradas no artigo 2.º, n.^os^ 2, 3 e 4, do referido regulamento ou se for considerado como fundos;
 
-19) «Prestador de serviços de custódia de carteiras»: uma entidade que presta serviços de salvaguarda de chaves criptográficas privadas em nome dos seus clientes, com vista a deter, armazenar e transferir moedas virtuais.
+19) «Prestador de serviços de criptoativos», um prestador de serviços de criptoativos na aceção do artigo 3.º, n.º 1, ponto 15, do Regulamento (UE) 2023/1114, quando presta um ou mais serviços de criptoativos na aceção do artigo 3.º, n.º 1, ponto 16, do referido regulamento, com exceção da prestação de aconselhamento sobre criptoativos a que se refere o artigo 3.º, n.º 1, ponto 16, alínea h), do referido regulamento;
+
+20) «Endereço autoalojado», um endereço autoalojado na aceção do artigo 3.º, ponto 20, do Regulamento (UE) 2023/1113 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0013)).

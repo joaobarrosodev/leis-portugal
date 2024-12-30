@@ -32,10 +32,6 @@ e) Outras pessoas que comercializam bens, na medida em que sejam efetuados ou re
 
 f) Prestadores de serviços de jogo;
 
-g) Prestadores cuja atividade consista em serviços de câmbio entre moedas virtuais e moedas fiduciárias;
-
-h) Prestadores de serviços de custódia de carteiras;
-
 i) Pessoas que negoceiem ou ajam como intermediários no comércio de obras de arte, inclusivamente quando exercido por galerias de arte e leiloeiras, se o valor da transação ou de uma série de transações associadas for igual ou superior a 10 000 EUR;
 
 j) Pessoas que armazenem, negoceiem ou ajam como intermediários no comércio de obras de arte quando praticado por zonas francas, se o valor da transação ou de uma série de transações associadas for igual ou superior a 10 000 EUR.
@@ -64,7 +60,7 @@ e) A atividade principal das pessoas em causa não é uma das atividades a que s
 
 f) A atividade financeira é exclusivamente prestada aos clientes da atividade principal das pessoas em causa, não sendo geralmente proposta ao público.
 
-O primeiro parágrafo não é aplicável às pessoas que exerçam a atividade de envio de fundos, na aceção do artigo 4.º, ponto 13, da Diretiva 2007/64/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0002)).
+O primeiro parágrafo não é aplicável às pessoas que exerçam a atividade de envio de fundos, na aceção do artigo 4.º, ponto 13, da Diretiva 2007/64/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0002)).
 
 4. Para efeitos do n.º 3, alínea a), os Estados-Membros exigem que o volume de negócios total correspondente à atividade financeira não exceda um limiar que tem de ser suficientemente baixo. Esse limiar é estabelecido a nível nacional e varia em função do tipo de atividade financeira.
 

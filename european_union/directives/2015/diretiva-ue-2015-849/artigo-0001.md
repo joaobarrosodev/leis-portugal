@@ -18,6 +18,6 @@ d) A participação num dos atos a que se referem as alíneas a), b) e c), a ass
 
 4. Existe branqueamento de capitais independentemente de as atividades que estão na origem dos bens a branquear terem sido realizadas no território de outro Estado-Membro ou de um país terceiro.
 
-5. Para efeitos da presente diretiva, entende-se por «financiamento do terrorismo» o fornecimento ou a recolha de fundos, por qualquer meio, direta ou indiretamente, com a intenção de os utilizar, ou com conhecimento de que serão utilizados, no todo ou em parte, para praticar uma das infrações previstas nos artigos 1.º a 4.º da Decisão-Quadro 2002/475/JAI do Conselho ([^1^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0001)).
+5. Para efeitos da presente diretiva, entende-se por «financiamento do terrorismo» o fornecimento ou a recolha de fundos, por qualquer meio, direta ou indiretamente, com a intenção de os utilizar, ou com conhecimento de que serão utilizados, no todo ou em parte, para praticar uma das infrações previstas nos artigos 1.º a 4.º da Decisão-Quadro 2002/475/JAI do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 6. O conhecimento, a intenção ou o motivo exigidos como elemento das atividades a que se referem os n.^os^ 3 e 5 podem ser deduzidos a partir de circunstâncias factuais objetivas.

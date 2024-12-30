@@ -14,7 +14,7 @@ d) O instrumento de pagamento não pode ser carregado com recurso a moeda eletr�
 
 e) O emitente efetua um acompanhamento suficiente das operações ou da relação de negócio, de modo a permitir a deteção de operações não habituais ou suspeitas.
 
-2. Os Estados-Membros asseguram que a derrogação prevista no n.º 1 do presente artigo não seja aplicável em caso de resgate ou de levantamento em numerário do valor monetário da moeda eletrónica se o montante resgatado exceder 50 EUR ou, no caso de uma operação de pagamento remota, como definida no artigo 4.º, ponto 6), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/79d08e6d-542c-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0014)), se o montante pago for superior a 50 EUR por transação.
+2. Os Estados-Membros asseguram que a derrogação prevista no n.º 1 do presente artigo não seja aplicável em caso de resgate ou de levantamento em numerário do valor monetário da moeda eletrónica se o montante resgatado exceder 50 EUR ou, no caso de uma operação de pagamento remota, como definida no artigo 4.º, ponto 6), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/8825da22-bc8c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0016)), se o montante pago for superior a 50 EUR por transação.
 
 3. Os Estados-Membros asseguram que as instituições de crédito e as instituições financeiras na qualidade de adquirentes apenas aceitam pagamentos efetuados com cartões pré-pagos anónimos emitidos em países terceiros se esses cartões respeitarem requisitos equivalentes aos estabelecidos nos n.^os^ 1 e 2.
 
