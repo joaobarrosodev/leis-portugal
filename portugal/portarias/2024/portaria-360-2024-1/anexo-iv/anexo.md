@@ -1,0 +1,34 @@
+## Anexo IV — Níveis de apoio anuais para produção integrada - Culturas agrícolas
+
+(a que se refere o n.º 1 do artigo 15.º)
+
+| Grupos de pagamento | Montantes de apoio por escalão de área (€/ha) | Escalões de área (ha) para efeito de modulação do apoio |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.º esc. | 2.º esc. | 3.º esc. | 4.º esc. | 1.º esc. | 2.º esc. | 3.º esc. | 4.º esc. |  |  |
+| Culturas permanentes (1) | Frutos frescos de regadio | 552 | 442 | 276 | 110 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |
+| Frutos frescos de sequeiro | 396 | 317 | 198 | 79 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |  |
+| Olival e frutos secos | Regadio | 246 | 197 | 123 | 49 | ≤ 10 | ≤ 20 | ≤ 50 | >50 |
+| Sequeiro | 172 | 138 | 86 | 34 | ≤ 20 | ≤ 40 | ≤ 100 | >100 |  |
+| Vinha | 236 | 189 | 118 | 47 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |  |
+| Arroz | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
+| Culturas temporárias de regadio (2) | 184 | 147 | 92 | 37 | ≤ 50 | ≤ 100 | ≤ 200 | >200 |  |
+| Culturas temporárias de sequeiro | 42 | 34 | 21 | 8 | ≤ 70 | ≤ 140 | ≤ 320 | >320 |  |
+| Horticultura (3) | 536 | 428 | 268 | 107 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |  |
+
+Notas
+(
+
+1
+
+) As superfícies declaradas com cabeceiras e áreas envolventes de culturas permanentes serão consideradas nos grupos de pagamentos das culturas permanentes, na proporção da cultura permanente elegível por parcela, calculada de acordo com a seguinte fórmula:
+Proporção de cabeceiras e áreas envolventes da parcela = área da cabeceira e áreas envolventes × (área do grupo de pagamento da parcela / somatório das áreas dos grupos de pagamento culturas permanentes da parcela)
+(
+
+2
+
+) Culturas de regadio, com exceção do arroz e das culturas que se inserem na classificação «horticultura».
+(
+
+3
+
+) Para além das culturas hortícolas e hortoindustriais realizadas ao ar livre e em estufa, inclui ainda as culturas aromáticas, condimentares e medicinais.
