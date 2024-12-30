@@ -16,4 +16,4 @@ Os mesmos requisitos de sigilo profissional são igualmente aplicáveis aos obse
 
 Essas informações estão sujeitas ao sigilo profissional previsto nos n.^os^ 1 e 2. A Autoridade estabelece no seu regulamento interno os mecanismos práticos de aplicação das regras de confidencialidade referidas nos n.^os^ 1 e 2.
 
-4. A Autoridade aplica a Decisão (UE, Euratom) 2015/444 da Comissão ([^29^](http://publications.europa.eu/resource/cellar/d3539b8f-cdf7-11eb-ac72-01aa75ed71a1.0020.02/DOC_1#E0029)).
+4. A Autoridade aplica a Decisão (UE, Euratom) 2015/444 da Comissão ([^30^](http://publications.europa.eu/resource/cellar/d185c982-c221-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0030)).
