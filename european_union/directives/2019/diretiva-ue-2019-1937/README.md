@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-03-11 | REGULAMENTO (UE) 2024/573 |
 | 2024-07-09 | DIRETIVA (UE) 2024/1640 |
 | 2024-07-25 | DIRETIVA (UE) 2024/1760 |
+| 2024-12-30 | REGULAMENTO (UE) 2023/1114 |

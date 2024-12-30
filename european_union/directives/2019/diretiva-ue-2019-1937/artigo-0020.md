@@ -8,7 +8,7 @@ a) Informações e aconselhamento abrangentes e independentes, de acesso fácil 
 
 b) Auxílio efetivo das autoridades competentes perante outras autoridades envolvidas na sua proteção contra atos de retaliação, inclusivamente, se previsto pelo direito nacional, à certificação de que beneficiam de proteção ao abrigo da presente diretiva; e
 
-c) Apoio judiciário no âmbito de processos penais e de processos cíveis transfronteiriços, de acordo com a Diretiva (UE) 2016/1919 e a Diretiva 2008/52/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/445a446c-6467-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0001)), e, de acordo com o direito nacional, apoio judiciário em fases processuais posteriores e aconselhamento jurídico ou outras formas de assistência jurídica.
+c) Apoio judiciário no âmbito de processos penais e de processos cíveis transfronteiriços, de acordo com a Diretiva (UE) 2016/1919 e a Diretiva 2008/52/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b5b0ad29-bc8d-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0001)), e, de acordo com o direito nacional, apoio judiciário em fases processuais posteriores e aconselhamento jurídico ou outras formas de assistência jurídica.
 
 2. Os Estados-Membros podem disponibilizar assistência financeira e medidas de apoio, nomeadamente apoio psicológico, aos denunciantes no âmbito de processos judiciais.
 
