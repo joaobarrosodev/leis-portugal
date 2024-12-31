@@ -28,4 +28,6 @@
 
 [Artigo 9.º — Entrada em vigor e produção de efeitos](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Cumulações dos apoios](anexo/anexo.md)

@@ -12,11 +12,7 @@ c) É permitida a cumulação parcial, com redução de apoio nas intervenções
 
 d) Quando aplicável, é permitida a cumulação total nas restantes intervenções.
 
-2) Na intervenção «Agricultura biológica (conversão e manutenção)», ao nível do animal:
-
-a) Não é permitida a cumulação de apoios com a intervenção «Bem-estar animal e uso racional de antimicrobianos»;
-
-b) Quando aplicável, é permitida a cumulação total nas restantes intervenções.
+2) (Revogado.)
 
 3) Na intervenção «PRODI - culturas agrícolas», ao nível da subparcela:
 
@@ -40,11 +36,11 @@ b) Quando aplicável, é permitida a cumulação total nas restantes intervenç�
 
 6) Na intervenção «Melhorar a eficiência alimentar animal para redução das emissões de gases com efeitos de estufa», ao nível do animal, quando aplicável, é permitida a cumulação total com restantes intervenções.
 
-7) Na intervenção «Bem-estar animal e uso racional de Antimicrobianos», ao nível do animal:
+7) Na intervenção ‘Bem-estar animal e uso racional de antimicrobianos’, ao nível do animal, quando aplicável, é permitida a cumulação total com restantes intervenções.
 
-a) Não é permitida a cumulação de apoios com a intervenção «Agricultura biológica (conversão e manutenção)»;
+a) (Revogada.)
 
-b) Quando aplicável, é permitida a cumulação total nas restantes intervenções.
+b (Revogada.)
 
 8) Na intervenção «Práticas promotoras de biodiversidade», ao nível da subparcela:
 
@@ -138,4 +134,10 @@ a) No caso da tipologia «Proteção das aves dos arrozais e de outras zonas hú
 
 b) Quando aplicável, é permitida a cumulação total nas restantes intervenções.
 
+21) Na intervenção ‘Apoio às zonas com condicionantes naturais’, ao nível da subparcela, quando aplicável, é permitida a cumulação total com restantes intervenções.
+
+22) Na intervenção ‘Pagamento Rede Natura’, ao nível da subparcela, quando aplicável, é permitida a cumulação total com restantes intervenções.
+
 116207358
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 364/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/364-2024-901536096), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
