@@ -36,6 +36,8 @@ c) A alteração de uso do solo, com exceção das situações autorizadas pela 
 
 2 - Não estão abrangidas pelo disposto na alínea b) e c) da norma «Manutenção e preservação de zonas húmidas e turfeiras» as subparcelas sistematizadas e exploradas para a orizicultura.
 
+3 - Para efeitos da alínea c) da norma ‘Manutenção e preservação de zonas húmidas e turfeiras’, não estão abrangidas as subparcelas cuja alteração de ocupação do solo seja efetuada para ‘prados e pastagens permanentes’.
+
 BCAA 3 - Proibição de queima de restolho, exceto por motivos fitossanitários
 
 «Queimadas para eliminação de restolho» - É proibido o uso do fogo para a eliminação de restolho, exceto por razões fitossanitárias devidamente comprovadas pela Direção Regional de Agricultura e Pescas (DRAP).
@@ -92,7 +94,7 @@ BCAA 7 - Rotação das culturas em terras aráveis, excluindo culturas sob água
 
 2 - O cumprimento da norma «Rotação de culturas» é ainda assegurado por:
 
-a) Culturas secundárias, sendo que no caso de a cultura principal ser de primavera-verão, a cultura secundária deve permanecer na subparcela, entre 15 de novembro do ano anterior e 31 de maio do ano a que diz respeito o PU, durante um período mínimo de três meses, incluindo os períodos de preparação para instalação das culturas secundárias, de acordo com o ciclo normal das culturas e sua finalidade;
+a) Culturas secundárias, sendo que no caso de a cultura principal ser de primavera-verão, a cultura secundária deve permanecer na subparcela, entre 1 de outubro do ano anterior e 31 de maio do ano a que diz respeito o PU, durante um período mínimo de dois meses, incluindo os períodos de preparação para instalação das culturas secundárias, de acordo com o ciclo normal das culturas e sua finalidade;
 
 b) Nas subparcelas de terra arável exploradas em regime de sequeiro, ser permitido na mesma subparcela fazer a mesma cultura principal em dois anos consecutivos desde que na exploração esteja implementado um ciclo de rotação de culturas igual ou superior a três anos;
 
@@ -132,7 +134,15 @@ c) As explorações em que mais de 75 % da superfície agrícola elegível sejam
 
 d) As superfícies de terra arável certificadas em modo de produção biológico de acordo com o Regulamento (UE) 2018/848.
 
+e) As superfícies de terra arável identificadas no Sistema de Identificação do Parcelário que são abrangidas pela cartografia de áreas inundáveis e áreas associadas aos perímetros hidroagrícolas expostas a inundações no âmbito da Diretiva 2007/60/CE do Parlamento Europeu e do Conselho, relativa à avaliação e gestão dos riscos de inundações áreas.
+
 8 - Para efeitos do n.º 2, as opções previstas nas alíneas a) e b) aplicam-se em pelo menos 75 % da terra arável da exploração, com exceção das subparcelas de prados temporários, semeados ou espontâneos, e pousios.
+
+9 - As subparcelas que beneficiam da isenção prevista na alínea e) do n.º 7 são contabilizadas para efeitos da determinação da terra arável da exploração.
+
+10 - O disposto na alínea e) do n.º 7 não é aplicável às explorações que cumpram a prática prevista na alínea c) do n.º 2.
+
+11 - A isenção prevista na alínea e) do n.º 7, não dispensa as restantes subparcelas da exploração de cumprir as práticas de ‘Rotação de culturas’ ou de ‘Culturas secundárias’.
 
 BCAA 8 - Proteção e qualidade da biodiversidade e da paisagem
 
@@ -181,6 +191,8 @@ BCAA 9 - Proibição de conversão ou lavoura de prados permanentes designados c
 1 - «Manutenção de prados permanentes em Rede Natura 2000» - As subparcelas de prados permanentes, localizadas em zonas abrangidas pelas Diretivas Aves e Habitats, e que estejam classificados e identificados no iSIP como ambientalmente sensíveis, não podem ser convertidas para outros usos ou culturas, nem lavradas.
 
 2 - Sempre que se verifique que foram convertidas ou lavradas subparcelas de prados ambientalmente sensíveis o beneficiário é notificado da obrigação de reconversão das mesmas e do respetivo prazo, o qual não deve ser posterior à data prevista para apresentação do PU para o ano seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 359/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/359-2024-901536091), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
 
