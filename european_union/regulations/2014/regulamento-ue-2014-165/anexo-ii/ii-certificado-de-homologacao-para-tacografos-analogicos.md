@@ -4,7 +4,7 @@ O Estado-Membro que tenha procedido a uma homologação concede ao requerente um
 
 Nome da autoridade competente …
 
-Comunicação referente a ([^14^](http://publications.europa.eu/resource/cellar/fb0f22d4-2807-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0015)):
+Comunicação referente a ([^14^](http://publications.europa.eu/resource/cellar/c6a8bd2b-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0015)):
 
 — homologação de um modelo de aparelho de controlo
 

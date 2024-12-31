@@ -4,13 +4,13 @@ O Estado-Membro que tenha procedido a uma homologação concede ao requerente um
 
 Nome da autoridade competente …
 
-Comunicação referente a ([^15^](http://publications.europa.eu/resource/cellar/fb0f22d4-2807-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0016)):
+Comunicação referente a ([^15^](http://publications.europa.eu/resource/cellar/c6a8bd2b-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0016)):
 
 □ homologação de: □ revogação da homologação de
 
 □ modelo de aparelho de controlo
 
-□ componente de aparelho de controlo ([^16^](http://publications.europa.eu/resource/cellar/fb0f22d4-2807-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0017))
+□ componente de aparelho de controlo ([^16^](http://publications.europa.eu/resource/cellar/c6a8bd2b-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0017))
 
 □ cartão de condutor
 

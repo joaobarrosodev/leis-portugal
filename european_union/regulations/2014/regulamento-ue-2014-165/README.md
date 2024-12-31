@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-02-28 | Regulamento (UE) n. ° 165/2014 do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014 |
 | 2020-08-20 | REGULAMENTO (UE) 2020/1054 |
 | 2024-05-19 | REGULAMENTO (UE) 2024/1230 |
+| 2024-12-31 | leis-portugal (ato por identificar) |

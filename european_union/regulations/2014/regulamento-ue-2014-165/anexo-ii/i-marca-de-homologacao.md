@@ -64,4 +64,4 @@ b) pelo número de homologação correspondente ao número do certificado de hom
 
 2. A marca de homologação é aposta na chapa sinalética de cada aparelho, em cada folha de registo e em cada cartão tacográfico. Deve ser indelével e conservar-se sempre bem legível.
 
-3. As dimensões da marca de homologação a seguir desenhada ([^13^](http://publications.europa.eu/resource/cellar/fb0f22d4-2807-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0014)) são expressas em milímetros, constituindo dimensões mínimas. A relação de proporcionalidade entre essas dimensões deve ser respeitada.
+3. As dimensões da marca de homologação a seguir desenhada ([^13^](http://publications.europa.eu/resource/cellar/c6a8bd2b-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0014)) são expressas em milímetros, constituindo dimensões mínimas. A relação de proporcionalidade entre essas dimensões deve ser respeitada.
