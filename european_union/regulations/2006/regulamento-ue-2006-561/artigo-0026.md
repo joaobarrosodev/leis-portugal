@@ -4,7 +4,7 @@ O Regulamento (CEE) n.º 3821/85 é alterado do seguinte modo:
 
 1. O artigo 2.º passa a ter a seguinte redacção:
 
-Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 4.º do Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários e que altera os Regulamentos (CEE) n.º 3821/85 e (CE) n.º 2135/98 do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#E0011)).
+Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 4.º do Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários e que altera os Regulamentos (CEE) n.º 3821/85 e (CE) n.º 2135/98 do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/8c19a9e9-bcb1-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0011)).
 
 2. Os n.^os^ 1, 2 e 3 do artigo 3.º passam a ter a seguinte redacção:
 
@@ -44,7 +44,7 @@ Quando houver mais do que um condutor a bordo de um veículo equipado com um apa
 
 — As alíneas b) e c) do n.º 3 passam a ter a seguinte redacção:
 
-«b) Qualquer “outro trabalho”, entendido como qualquer actividade distinta da condução, tal como definida na alínea a) do artigo 3.º da Directiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de Março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem actividades móveis de transporte rodoviário ([^*2^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#E0012)), bem como qualquer trabalho prestado ao mesmo ou a outro empregador dentro ou fora do sector dos transportes, deve ser registado sob o símbolo.
+«b) Qualquer “outro trabalho”, entendido como qualquer actividade distinta da condução, tal como definida na alínea a) do artigo 3.º da Directiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de Março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem actividades móveis de transporte rodoviário ([^*2^](http://publications.europa.eu/resource/cellar/8c19a9e9-bcb1-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0012)), bem como qualquer trabalho prestado ao mesmo ou a outro empregador dentro ou fora do sector dos transportes, deve ser registado sob o símbolo.
 
 c) A “disponibilidade”, definida na alínea b) do artigo 3.º da Directiva 2002/15/CE, deve ser registada sob o símbolo.
 

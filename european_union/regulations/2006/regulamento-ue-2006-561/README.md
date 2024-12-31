@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-04-11 | Regulamento (CE) n. o 561/2006 do Parlamento Europeu e do Conselho, de 15 de Março de 2006 |
 | 2020-08-20 | REGULAMENTO (CE) N. o 1073/2009 e mais 2 atos |
 | 2024-05-22 | REGULAMENTO (UE) 2024/1258 |
+| 2024-12-31 | leis-portugal (ato por identificar) |

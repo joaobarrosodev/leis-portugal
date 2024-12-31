@@ -48,7 +48,7 @@ l) «Tempo semanal de condução»: total acumulado dos períodos de condução 
 
 m) «Massa máxima autorizada»: massa máxima admissível do veículo carregado, em ordem de marcha;
 
-n) «Serviços regulares de passageiros», os «serviços regulares» e os «serviços regulares especializados» na aceção do artigo 2.º, pontos 2 e 3, respetivamente, do Regulamento (CE) n.º 1073/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#E0001)), quer sejam nacionais ou internacionais;
+n) «Serviços regulares de passageiros», os «serviços regulares» e os «serviços regulares especializados» na aceção do artigo 2.º, pontos 2 e 3, respetivamente, do Regulamento (CE) n.º 1073/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8c19a9e9-bcb1-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0001)), quer sejam nacionais ou internacionais;
 
 n-A) «Serviços ocasionais de passageiros», os «serviços ocasionais» na aceção do artigo 2.º, ponto 4, do Regulamento (CE) n.º 1073/2009, quer sejam nacionais ou internacionais;
 

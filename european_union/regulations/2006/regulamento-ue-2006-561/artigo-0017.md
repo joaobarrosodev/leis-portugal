@@ -1,6 +1,6 @@
 ###### Artigo 17.º
 
-1. Utilizando o modelo de resumo-tipo estabelecido na Decisão 93/173/CEE ([^7^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#E0007)), os Estados-Membros devem fornecer à Comissão as informações necessárias à elaboração, de dois em dois anos, de um relatório sobre a aplicação do presente regulamento e do Regulamento (CEE) n.º 3821/85 e a evolução registada nos domínios em questão.
+1. Utilizando o modelo de resumo-tipo estabelecido na Decisão 93/173/CEE ([^7^](http://publications.europa.eu/resource/cellar/8c19a9e9-bcb1-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0007)), os Estados-Membros devem fornecer à Comissão as informações necessárias à elaboração, de dois em dois anos, de um relatório sobre a aplicação do presente regulamento e do Regulamento (CEE) n.º 3821/85 e a evolução registada nos domínios em questão.
 
 2. Estas informações devem ser comunicadas à Comissão até 30 de Setembro do ano seguinte ao termo do período de dois anos em questão.
 

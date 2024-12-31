@@ -10,7 +10,7 @@ b) Veículos utilizados ou alugados sem condutor por empresas agrícolas, hortí
 
 c) Tractores agrícolas e florestais utilizados em actividades agrícolas e florestais, num raio máximo de 100 quilómetros a partir da base da empresa que detém o veículo em regime de propriedade, aluguer ou locação;
 
-d) Veículos ou conjuntos de veículos com massa máxima autorizada não superior a 7,5 toneladas, utilizados por prestadores de serviços universais na aceção do artigo 2.º, n.º 13, da Diretiva 97/67/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 1997, relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço ([^4^](http://publications.europa.eu/resource/cellar/941ede41-665c-11ef-a8ba-01aa75ed71a1.0020.03/DOC_1#E0004)), para distribuir bens como parte do serviço universal.
+d) Veículos ou conjuntos de veículos com massa máxima autorizada não superior a 7,5 toneladas, utilizados por prestadores de serviços universais na aceção do artigo 2.º, n.º 13, da Diretiva 97/67/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 1997, relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço ([^4^](http://publications.europa.eu/resource/cellar/8c19a9e9-bcb1-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0004)), para distribuir bens como parte do serviço universal.
 
 e) Veículos que operem exclusivamente em ilhas ou regiões isoladas do restante território nacional com uma superfície não superior a 2 300 quilómetros quadrados e que não comuniquem com o restante território nacional por ponte, vau ou túnel abertos à circulação automóvel, nem confinem com nenhum outro Estado-Membro;
 
