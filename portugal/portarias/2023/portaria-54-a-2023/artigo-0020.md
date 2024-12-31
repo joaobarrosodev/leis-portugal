@@ -28,7 +28,7 @@ l) Nas subparcelas sujeitas a monda química, deixar faixas não mondadas cuja s
 
 m) Nas explorações com superfície sujeita a compromisso superior a 50 hectares, semear, no mínimo, 2 % dessa superfície e manter até ao fim do seu ciclo, efetuando as necessárias práticas culturais, sem corte mecânico nem debulha, mas com possibilidade de pastoreio a partir de 1 de agosto, as culturas de feijão-frade, grão-de-bico, ervilhaca, chícharo, gramicha, cizirão, tremoço doce ou outras culturas indicadas pela ELA, podendo a superfície ser inferior, de acordo com orientações da ELA ou estrutura equivalente a designar pelo ICNF, I. P.;
 
-n) Não instalar cercas, ou outros elementos de contenção de gado ou para delimitação de propriedade equivalentes, com caráter permanente, sem parecer prévio vinculativo da ELA ou estrutura equivalente a designar pelo ICNF, I. P.;
+n) Não instalar cercas ou outros elementos de contenção de gado ou para delimitação de propriedade equivalentes, sem parecer prévio vinculativo da ELA ou estrutura equivalente a designar pelo ICNF, I. P.;
 
 o) Não instalar bosquetes ou sebes arbóreas, nem proceder a qualquer densificação do coberto arbóreo, sem parecer prévio vinculativo da ELA ou estrutura equivalente a designar pelo ICNF, I. P.;
 
@@ -37,5 +37,7 @@ p) Manter pontos de água acessíveis à fauna, na proporção de um ponto por c
 2 - Os registos referidos nas alíneas b) e h) do número anterior, são efetuados de acordo com conteúdo normalizado em formato eletrónico, disponível no portal da PEPAContinente.
 
 3 - Em derrogação do disposto na alínea f) do n.º 1, quando se verifiquem situações de seca extrema ou severa, reconhecidas pelas autoridades nacionais competentes, não é obrigatório cumprir a representatividade mínima dos cereais praganosos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 363/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/363-2024-901536095), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 83-A/2024/1 - Diário da República n.º 46/2024, Suplemento, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2024-854483071), em vigor a partir de 2024-03-06, produz efeitos a partir de 2024-01-01

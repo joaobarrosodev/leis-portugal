@@ -36,4 +36,6 @@ b) Manter atualizadas as listagens de compartes ou equiparadas;
 
 c) Elaborar um relatório anual de atividades de acordo com minuta disponibilizada pela PEPAContinente;
 
-d) Manter durante o período de retenção um nível de encabeçamento de bovinos, ovinos, caprinos e equídeos, do próprio ou de outrem, em pastoreio, igual ou inferior a 0,60 CN/ha de superfície forrageira, tendo em conta o efetivo pecuário dos compartes que utilizam a superfície sujeita a compromisso.
+d) Manter durante o período de retenção um nível de encabeçamento de bovinos, ovinos, caprinos e equídeos, do próprio ou de outrem, em pastoreio, igual ou inferior a 0,60 CN/ha de superfície forrageira, tendo em conta o efetivo pecuário dos compartes que utilizam o baldio;
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 363/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/363-2024-901536095), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
