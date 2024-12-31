@@ -36,4 +36,8 @@ p) «Superfície agrícola», qualquer superfície de terras aráveis, prados e 
 
 q) «Superfície forrageira», as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes sem predominância de vegetação arbustiva e superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio.
 
+r) ‘Biorresíduo de origem agrícola’, a definir em orientação técnica específica pela Autoridade de Gestão Nacional.
+
 2 - Para efeitos da alínea e) do número anterior, o equipamento de irrigação deve estar dimensionado para a superfície a regar, sendo a tecnologia de rega adequada à cultura e ao seu correto desenvolvimento vegetativo, de forma a possibilitar uma distribuição regular de água em toda a superfície em tempo oportuno, ou seja, para que a cultura instalada não apresente carência hídrica.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01

@@ -4,9 +4,9 @@
 
 2 - No ano de 2023, os critérios referidos nas alíneas d) e e) do artigo 12.º, nas alíneas c) e d) do artigo 18.º, na alínea b) do n.º 1 do artigo 36.º e na alínea c) do n.º 1 do artigo 42.º, verificam-se a partir do dia 9 de outubro.
 
-3 - No ano de 2023, a formação específica prevista como critério de elegibilidade nas intervenções 'Agricultura biológica (Conversão e manutenção)' e 'Produção Integrada (PRODI) - Culturas Agrícolas', pode, em alternativa, ser substituída por contrato de assistência técnica prestada por técnico inscrito em lista de técnicos detentores de formação regulamentada para apoio técnico, de acordo com o artigo 13.º-A do Decreto-Lei n.º 256/2009, de 24 de setembro, na sua redação atual, disponível no sítio na Internet da DGADR, em www.dgadr.pt, a vigorar durante o período de compromisso anual, a apresentar até ao dia 9 de outubro, não havendo, neste caso, lugar a qualquer majoração.
+3 - Nos anos de 2023 e 2024, a formação específica prevista como critério de elegibilidade nas intervenções ‘Agricultura biológica (Conversão e manutenção)’ e ‘Produção Integrada (PRODI) - Culturas Agrícolas’, pode, em alternativa, ser substituída por contrato de assistência técnica prestada por técnico inscrito em lista de técnicos detentores de formação regulamentada para apoio técnico, de acordo com o artigo 13.º-A do Decreto-Lei n.º 256/2009, de 24 de setembro, na sua redação atual, disponível no sítio na Internet da DGADR, em www.dgadr.pt, a vigorar durante o período de compromisso anual, a apresentar até ao dia 9 de outubro, não havendo, neste caso, lugar a qualquer majoração.
 
-4 - Para efeitos do ano de 2023, o compromisso de partilha de dados, previsto na alínea d) do n.º 1 dos artigos 13.º, 19.º, 25.º, e alínea f) do n.º 1 do artigo 31.º, é cumprido através da detenção dos dados em formato eletrónico.
+4 - Para efeitos dos anos de 2023 e 2024, o compromisso de partilha de dados, previsto na alínea d) do n.º 1 dos artigos 13.º, 19.º e 25.º, e na alínea f) do n.º 1 do artigo 31.º, é cumprido através da detenção dos dados em formato eletrónico.
 
 5 - (Revogado.)
 
@@ -25,6 +25,8 @@
 12 - No PU do ano de 2024, a aprovação do plano previsto na alínea b) do artigo 30.º e a validação do plano previsto na alínea b) do n.º 1 do artigo 36.º podem ser efetuadas até à data limite de submissão do PU.
 
 13 - Para o ano 2024, no caso de explorações com terra arável elegível superior a 10 hectares, a subalínea i) da alínea b) do n.º 1 do artigo 48.º é cumprida através de uma superfície equivalente de interesse ecológico e ambiental igual ou superior a 4 % da área total de terra arável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
 

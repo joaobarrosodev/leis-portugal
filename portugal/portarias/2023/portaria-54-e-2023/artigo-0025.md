@@ -15,3 +15,7 @@ d) Partilhar com a administração os dados não pessoais relativos à atividade
 3 - Quando se verifiquem situações de seca extrema ou severa reconhecidas pelas autoridades nacionais competentes, o nível de encabeçamento mínimo referido no número anterior é estabelecido em 0,100 CN por hectare de superfície forrageira.
 
 4 - Os beneficiários do apoio previsto na presente seção, em operações de ressementeira da pastagem permanente devem recorrer a métodos de sementeira direta.
+
+5 - Os beneficiários, durante todo o período do compromisso, podem ainda assumir o compromisso opcional de reservar 10 % da área de pastagem permanente sob compromisso, não pastoreando a área reservada durante o período entre 1 de março e 30 de junho, para salvaguarda do período de nidificação da avifauna.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01

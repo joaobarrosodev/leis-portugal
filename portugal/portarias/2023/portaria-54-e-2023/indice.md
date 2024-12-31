@@ -26,6 +26,8 @@
 
 ### Capítulo II — Agricultura biológica - Conversão e Manutenção
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
+
 [Artigo 10.º — Objetivos](artigo-0010.md)
 
 [Artigo 11.º — Âmbito geográfico de aplicação](artigo-0011.md)
@@ -39,6 +41,8 @@
 [Artigo 15.º — Montantes e limites do apoio](artigo-0015.md)
 
 ### Capítulo III — Produção integrada (PRODI) - Culturas agrícolas
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
 [Artigo 16.º — Objetivos](artigo-0016.md)
 

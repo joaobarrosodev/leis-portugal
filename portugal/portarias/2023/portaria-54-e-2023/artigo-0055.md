@@ -6,7 +6,7 @@
 
 a) Quando um animal presente na exploração tenha perdido um dos meios de identificação é considerado determinado se estiver clara e individualmente identificado pelos restantes elementos do sistema de identificação e registo;
 
-b) Quando apenas um animal presente na exploração tiver perdido dois meios de identificação, o animal é considerado determinado se puder ainda ser identificado pelo registo, pelo passaporte do animal, pela base de dados ou por outros meios estabelecidos no Decreto-Lei n.º 142/2006, de 27 de julho, desde que o detentor de animais possa produzir prova de que já tomara medidas para corrigir a situação antes do anúncio da verificação no local.
+b) Se a diferença entre a superfície declarada e a superfície determinada for superior a 50 %, o apoio não é concedido e o beneficiário é sujeito a uma sanção no montante correspondente à diferença entre a superfície declarada ajustada e a superfície determinada, sendo o saldo anulado se o montante não puder ser totalmente deduzido nos três anos seguintes ao ano em que a diferença seja detetada;
 
 3 - Quando o número de animais por espécie declarados exceder o número de animais determinados:
 
@@ -29,5 +29,7 @@ c) Se a diferença entre a superfície declarada e a superfície determinada for
 6 - O incumprimento dos requisitos mínimos previstos no artigo 6.º determina a redução do montante do apoio, nos termos definidos em diploma próprio.
 
 7 - O incumprimento dos compromissos dos beneficiários e respetivas reduções ou exclusões dos apoios são estabelecidos nos termos do diploma referido no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Portaria n.º 175/2023 - Diário da República n.º 121/2023, Série I de 2023-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/175-2023-214724645), em vigor a partir de 2022-06-26, produz efeitos a partir de 2023-02-28

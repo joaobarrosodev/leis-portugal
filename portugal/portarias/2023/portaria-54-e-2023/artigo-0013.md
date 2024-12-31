@@ -17,3 +17,5 @@ a) 3,000 CN/ha de superfície agrícola, no caso de explorações com dimensão 
 b) 2,000 CN/ha de superfície agrícola, no caso de explorações em zona de montanha e com dimensão superior a 2 hectares de superfície agrícola;
 
 c) 2,000 CN/ha de superfície forrageira, no caso de explorações nas restantes zonas e com dimensão superior a 2 hectares de superfície agrícola.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01

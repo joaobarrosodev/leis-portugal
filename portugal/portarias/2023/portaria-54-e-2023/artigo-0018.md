@@ -25,3 +25,5 @@ viii) 200 palmas por hectare no caso de Figueira-da-índia;
 c) Submeter as subparcelas agrícolas candidatas ao regime de controlo efetuado por um OC reconhecido e acreditado em «Produção Integrada», tendo a área identificada no iSIP;
 
 d) Deter formação específica homologada em produção integrada.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01

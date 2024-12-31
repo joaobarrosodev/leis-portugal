@@ -6,4 +6,6 @@
 
 3 - Os dados a partilhar são estabelecidos em orientação técnica transversal da Autoridade de Gestão Nacional e os mecanismos de interoperabilidade entre as aplicações informáticas dos agricultores e o SI do IFAP, I. P. necessários a essa partilha são assegurados pelo IFAP, I. P.
 
-4 - Os dados a partilhar e os respetivos procedimentos para essa partilha e sua disponibilização pública estão sujeitos a parecer vinculativo do Conselho Consultivo para a promoção da Digitalização da Agricultura (CCDA), a criar por despacho do membro do Governo responsável pela área da agricultura e alimentação.
+4 - Os dados a partilhar e a sua disponibilização pública estão sujeitos a parecer vinculativo do Conselho Consultivo para a promoção da Digitalização da Agricultura (CCDA), a criar por despacho do membro do governo responsável pela área da agricultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01

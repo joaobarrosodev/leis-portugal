@@ -2,7 +2,21 @@
 
 (a que se referem os artigos 43.º e 45.º)
 
-(ver documento original)
+Procedimento para classificação em escalões, por anos de implementação, espécies e categorias elegíveis
+
+| Espécies e categorias elegíveis |  |  |  |
+| --- | --- | --- | --- |
+|  | 1.º ano de implementação (ano 2023) | 2.º ano de implementação e seguintes (ano 2024 e seguintes) |  |
+| Vacas leiteiras | • 1.º escalãoA exploração deve apresentar uma utilização de consumo de antimicrobianos intramamários correspondente, no mínimo, a 90% de 3,86 dose unitária por teto. Nota: Valor da média nacional de utilização de consumo de antimicrobianos intramamários para o período 2018-2021 = DDD 3,86 dose unitária por teto. | • 1.º escalãoA exploração, deve apresentar uma redução de utilização de consumo de antimicrobianos intramamários, com valor igual ou superior a 5% relativamente à utilização de consumo de antimicrobianos intramamários do ano anterior. Nota: A partir do 2.º ano de implementação, os novos produtores pecuários cujas explorações não tenham informação na base de dados, o valor mínimo de base para o cálculo da redução de utilização de consumo de antimicrobianos intramamários é o correspondente a 90% do valor da média nacional de utilização de consumo de antimicrobianos intramamários para o período relativo aos valores do quadriénio mais recente. |  |
+| • 2.º escalãoA exploração deve apresentar uma utilização de consumo de antimicrobianos intramamários classificados como críticos (categoria B – uso restrito), segundo a categorização AMEG) correspondente, no mínimo, a 90% de 1,07 dose unitária por teto. Nota: Valor da média nacional de utilização de consumo de antimicrobianos intramamários classificados como críticos para o período 2018-2021 = DDD 1,07 dose unitária por teto. | • 2.º escalãoA exploração, deve apresentar uma redução de utilização de consumo de antimicrobianos intramamários, classificados como críticos (categoria B – uso restrito), com valor igual ou superior a 5% relativamente à utilização de consumo de antimicrobianos intramamários classificados como críticos do ano anterior.Nota: A partir do 2.º ano de implementação, os novos produtores pecuários que desejem beneficiar da intervenção, o valor mínimo de base para o cálculo da redução de utilização de consumo de antimicrobianos intramamários classificados como críticos (categoria B – uso restrito) é o correspondente a 90% do valor da média nacional de utilização de consumo de antimicrobianos intramamários classificados como críticos (categoria B – uso restrito) para o período relativo aos valores do quadriénio mais recente. |  |  |
+|  | 1.º ano de implementação (ano 2023) | 2.º ano de implementação (ano 2024) | 3.º ano de implementação e seguintes (ano 2025 e seguintes) |
+| Suínos em regime intensivo | A exploração deve apresentar uma utilização de consumo de medicamentos veterinários contendo colistina correspondente, no mínimo, a 90 % de 5mg/PCU; | A exploração, deve apresentar uma redução de utilização de consumo de medicamentos veterinários contendo colistina, com valor igual ou superior a 5 % relativamente à utilização de consumo de de medicamentos | A exploração, deve apresentar uma redução de utilização de consumo de medicamentos veterinários contendo colistina, de valor igual ou superior a 5 %, relativamente à utilização de consumo de medicamentos veterinários contendo colistina do ano anterior (*). |
+|  |  |  | A redução acima referida não é exigida se se verificar uma utilização de consumo de medicamentos veterinários contendo colistina correspondente a 70 % de 2 mg/PCU. |
+|  |  |  | No caso das novas explorações pecuárias que não tenham informação na base de dados, o valor mínimo de base para efeitos do cálculo da redução de utilização de consumo de medicamentos veterinários contendo colistina é o correspondente a 90 % de 2 mg/PCU no ano 2025 e seguintes. |
+
+(*) Nas situações em que a exploração pecuária tenha cumprido os limiares aplicáveis no ano anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 80-C/2024/1 - Diário da República n.º 45/2024, Suplemento, Série I de 2024-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987), em vigor a partir de 2024-03-05, produz efeitos a partir de 2024-01-01
 
