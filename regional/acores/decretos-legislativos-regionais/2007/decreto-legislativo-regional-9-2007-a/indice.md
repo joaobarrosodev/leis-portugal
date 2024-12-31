@@ -102,4 +102,6 @@
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — (ver documento original)
