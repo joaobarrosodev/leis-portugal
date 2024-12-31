@@ -22,22 +22,24 @@ Nos termos do n.º 10 do artigo 16.º e do artigo 17.º do Regulamento (CE) n.º
 
 2 - Estabelecer que os encargos previstos no número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 
-a) 2026 - € 9 577 244,00;
+a) 2025 - € 9 375 000,00;
 
-b) 2027 - € 12 316 289,50;
+b) 2026 - € 12 500 000,00;
 
-c) 2028 - € 12 263 495,00;
+c) 2027 - € 12 500 000,00;
 
-d) 2029 - € 12 373 922,50;
+d) 2028 - € 12 500 000,00;
 
-e) 2030 - € 12 751 775,50;
+e) 2029 - € 12 500 000,00;
 
-f) 2031 - € 3 217 273,50.
+f) 2030 - € 3 125 000,00.
 
-3 - Estabelecer que o montante máximo da despesa fixado no número anterior para cada ano económico pode ser acrescido do saldo apurado no ano que lhe antecede, podendo o processamento do último pagamento ser concretizado após certificação pela Inspeção-Geral de Finanças - Autoridade de Auditoria.
+3 - Estabelecer que o montante máximo da despesa fixado no número anterior para cada ano económico pode ser acrescido do saldo apurado no ano que lhe antecede.
 
 4 - Determinar que os encargos financeiros decorrentes da presente resolução são satisfeitos por verbas adequadas inscritas ou a inscrever no capítulo 60 do Ministério das Finanças.
 
 5 - Delegar, com faculdade de subdelegação, no membro do Governo responsável pela área da aviação civil, a competência para a prática de todos os atos subsequentes a realizar no âmbito da presente resolução.
 
 6 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 205/2024 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/205-2024-901536079), em vigor a partir de 2024-12-31
