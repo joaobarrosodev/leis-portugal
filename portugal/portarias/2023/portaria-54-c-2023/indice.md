@@ -64,6 +64,8 @@
 
 ### Capítulo III — Uso eficiente da água
 
+[Artigo 23.º-A — Compromisso opcional](artigo-0023-a.md)
+
 [Artigo 24.º — Objetivos](artigo-0024.md)
 
 [Artigo 25.º — Âmbito geográfico de aplicação](artigo-0025.md)

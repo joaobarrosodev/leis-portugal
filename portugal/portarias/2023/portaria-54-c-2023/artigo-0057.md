@@ -40,4 +40,8 @@ d) 6 e 24 meses registados no livro genealógico ou registo fundador, no caso do
 
 8 - Para efeitos de verificação do previsto nas alíneas c) e d) do n.º 2, considera­-se o disposto no artigo 16.º da Portaria n.º 54­-L/2023, de 27 de fevereiro.
 
+9 - Em situação de epizootia reconhecida pela autoridade nacional competente, os intervalos previstos no n.º 3 são definidos por despacho do membro do governo responsável pela área da agricultura e pescas.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 363/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/363-2024-901536095), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 83-A/2024/1 - Diário da República n.º 46/2024, Suplemento, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2024-854483071), em vigor a partir de 2024-01-06, produz efeitos a partir de 2024-01-01

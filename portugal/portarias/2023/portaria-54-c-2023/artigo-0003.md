@@ -75,3 +75,7 @@ ii) «Superfície agrícola», qualquer superfície de terras aráveis, prados e
 jj) «Superfície forrageira», as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes e as superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio;
 
 kk) «Terra arável», a terra cultivada ou disponível para a produção vegetal, incluindo a terra em pousio, desde que se encontre num estado adequado para o pastoreio ou o cultivo, sem intervenção preparatória especial para além do uso dos métodos e máquinas agrícolas habituais.
+
+ll) ‘Autonomia forrageira’ capacidade da exploração agrícola em assegurar, através da sua superfície forrageira, a alimentação do efetivo pecuário, sem necessidade de aprovisionamento forrageiro exterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 363/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/363-2024-901536095), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01

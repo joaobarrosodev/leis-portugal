@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-10-09 | Portaria n.º 303-A/2023 |
 | 2023-10-20 | Portaria n.º 314/2023 |
 | 2024-10-29 | Portaria n.º 278/2024/1 |
+| 2024-12-31 | Portaria n.º 363/2024/1 |
