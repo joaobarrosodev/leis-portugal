@@ -12,7 +12,7 @@ d) Garantir e controlar a qualidade da informação disponibilizada através da 
 
 e) Emitir documentos comprovativos dos resultados das pesquisas efectuadas quando solicitados pelos serviços utilizadores;
 
-f) Facultar o acesso à BEP - Açores aos serviços e entidades referidas no artigo 3.º e ao pessoal que, para os efeitos do n.º 1 do artigo 8.º, a ela pretenda aceder;
+f) Facultar o acesso à BEP-Açores aos serviços e entidades referidas no artigo 3.º e ao pessoal que, para os efeitos dos n.os 1 e 3 do artigo 8.º, a ela pretenda aceder;
 
 g) Recusar o acesso à BEP - Açores a pessoas ou entidades que a ela não devam ter acesso ou que dela façam uso inadequado;
 
@@ -25,3 +25,5 @@ j) Disponibilizar um serviço de apoio aos utilizadores;
 l) Acompanhar o funcionamento da BEP - Açores e elaborar relatórios periódicos da sua actividade e resultados.
 
 2 - Os relatórios a que se refere a alínea l) do número anterior são de acesso não condicionado e divulgados no site da BEP - Açores.
+
+> Alterado pelo/a Artigo 73.º do/a [Decreto Legislativo Regional n.º 15/2024/A - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2024-901536098), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
