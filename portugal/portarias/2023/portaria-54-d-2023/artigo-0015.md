@@ -29,3 +29,7 @@ b) Nas áreas de baldio, exploradas por compartes titulares do baldio, ao númer
 9 - Para efeitos de atribuição dos direitos ao pagamento provenientes da reserva nacional nas áreas de baldio, apenas se consideram as categorias referidas alíneas a) e b) do n.º 1 do artigo 13.º e no artigo anterior, sendo necessário que se verifique prática local de atividade efetiva de pastoreio que cumpra um encabeçamento mínimo, constituído por espécies de ruminantes ou de equídeos do próprio, de 0,2 Cabeças Normais (CN) por hectare de área de baldio, detido na exploração durante o período de retenção, de acordo com a tabela de conversão constante do anexo I à presente portaria, da qual faz parte integrante.
 
 10 - Quando os montantes disponíveis na reserva nacional não sejam integralmente utilizados nas categorias de atribuição previstas no artigo 13.º e no artigo anterior, o montante dos direitos ao pagamento pode ser aumentado linearmente por decisão da AGN.
+
+11 - No ano de 2025, caso os montantes disponíveis na reserva nacional não sejam integralmente utilizados nas categorias de atribuição previstas no artigo 13.º e no artigo anterior, o montante disponível é redistribuído pelos montantes a receber a título do apoio ao rendimento base.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 365/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/365-2024-901536097), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
