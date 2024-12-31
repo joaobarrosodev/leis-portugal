@@ -14,7 +14,7 @@ e) Ambiente e salubridade;
 
 f) Aquisição, construção, reconstrução, reabilitação, requalificação ou reparação de edifícios sede de juntas de freguesia ou de associações de freguesias;
 
-g) Aquisição, construção, reconstrução, reabilitação, requalificação ou reparação de outros edifícios de juntas de freguesia ou de associações de freguesias;
+g) Aquisição, construção, reconstrução, requalificação ou reparação de outros imóveis de juntas de freguesia ou de associações de freguesia;
 
 h) Mobiliário e equipamento destinado às sedes;
 
@@ -27,3 +27,5 @@ k) Despesas com consultoria e apoio técnico;
 l) Transição digital.
 
 2 - O disposto na alínea f) do número anterior não prejudica o regime previsto na alínea f) do n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 32/2002/A, de 8 de agosto, na sua redação atual.
+
+> Alterado pelo/a Artigo 77.º do/a [Decreto Legislativo Regional n.º 15/2024/A - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2024-901536098), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
