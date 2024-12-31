@@ -24,12 +24,8 @@ b) Uma conferência procedimental em que todos os órgãos, serviços e pessoas 
 
 8 - O prazo referido no número anterior pode ser prorrogado por igual período, por uma única vez, mediante deliberação da assembleia municipal, sendo obrigatoriamente prorrogado se as operações urbanísticas possuírem o título necessário à sua realização.
 
-9 - O procedimento previsto no presente artigo aplica-se, com as devidas adaptações, à reclassificação de solo rústico para solo urbano destinado a habitação a custos controlados ou uso habitacional, desde que previsto em:
+9 - (Revogado).
 
-a) Estratégia local de habitação;
-
-b) Carta municipal de habitação; ou
-
-c) Bolsa de habitação.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 117/2024 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2024-901535572)
 
 > Aditado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04

@@ -178,7 +178,7 @@
 
 [Artigo 72.º-A — Procedimento simplificado de reclassificação dos solos](artigo-0072-a.md)
 
-[Artigo 72.º-B — Reclassificação do solo rústico para solo urbano com uso habitacional](artigo-0072-b.md)
+[Artigo 72.º-B — Regime especial de reclassificação para solo urbano com finalidade habitacional e usos complementares](artigo-0072-b.md)
 
 [Artigo 73.º — Reclassificação para solo rústico](artigo-0073.md)
 
