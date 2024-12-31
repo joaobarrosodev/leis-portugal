@@ -11,3 +11,5 @@
 [Artigo 4.º — Produção de efeitos](artigo-0004.md)
 
 [Artigo 5.º — Entrada em vigor e vigência](artigo-0005.md)
+
+[Assinatura](assinatura.md)
