@@ -182,7 +182,7 @@
 
 ## ANEXO VI
 
-[Notificações de preços a que se refere o artigo 55.º, n.º 1](anexo-vi/notificacoes-de-precos-a-que-se-refere-o-artigo-55-o-n-o-1.md)
+[Notificações de preços a que se refere o artigo 55.º, N.º 1](anexo-vi/notificacoes-de-precos-a-que-se-refere-o-artigo-55-o-n-o-1.md)
 
 ## ANEXO VII
 
@@ -194,14 +194,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/91566482-8605-11ed-9887-01aa75ed71a1.0019.02/DOC_3#src.E0001)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (JO L 347 de 20.12.2013, p. 608).
+> ([^1^](http://publications.europa.eu/resource/cellar/e255e0e9-c217-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (JO L 347 de 20.12.2013, p. 608).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/91566482-8605-11ed-9887-01aa75ed71a1.0019.02/DOC_3#src.E0002)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/e255e0e9-c217-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/91566482-8605-11ed-9887-01aa75ed71a1.0019.02/DOC_3#src.E0008)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/e255e0e9-c217-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/91566482-8605-11ed-9887-01aa75ed71a1.0019.02/DOC_3#src.E0009)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
+> ([^4^](http://publications.europa.eu/resource/cellar/e255e0e9-c217-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/91566482-8605-11ed-9887-01aa75ed71a1.0019.02/DOC_3#src.E0010)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/e255e0e9-c217-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/91566482-8605-11ed-9887-01aa75ed71a1.0019.02/DOC_3#src.E0011)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
+> ([^6^](http://publications.europa.eu/resource/cellar/e255e0e9-c217-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
