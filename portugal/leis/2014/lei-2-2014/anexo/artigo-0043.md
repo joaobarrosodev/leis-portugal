@@ -58,6 +58,10 @@ c) Das normas internacionais de contabilidade adotadas pela União Europeia ou d
 
 15 - Consideram-se incluídos no n.º 1 os gastos suportados com a aquisição de passes sociais em benefício do pessoal do sujeito passivo, verificados os requisitos aí exigidos, os quais são considerados, para efeitos da determinação do lucro tributável, em valor correspondente a 150 %.
 
+16 - Os gastos suportados com contratos de seguros de saúde ou doença previstos no n.º 2 são considerados, para efeitos da determinação do lucro tributável, em valor correspondente a 120 %.
+
+> Alterado pelo/a Artigo 90.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 335.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
