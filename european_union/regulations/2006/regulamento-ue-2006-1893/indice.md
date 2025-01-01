@@ -58,7 +58,7 @@
 
 ## ANEXO I
 
-[NACE REV. 2](anexo-i/nace-rev-2.md)
+[NACE REV. 2, ATUALIZAÇÃO 1 (NACE REV. 2.1)](anexo-i/nace-rev-2-atualizacao-1-nace-rev-2-1.md)
 
 [ANEXO III](anexo-iii/anexo.md)
 
@@ -80,6 +80,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a20e9884-e623-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/49f04313-dd96-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a20e9884-e623-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#src.E0002)) JO L 86 de 27.3.2001, p. 11.»
+> ([^2^](http://publications.europa.eu/resource/cellar/49f04313-dd96-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 86 de 27.3.2001, p. 11.»

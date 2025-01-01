@@ -30,7 +30,7 @@
 
 1.6. No Anexo A, alínea f) («Nível de pormenor»), os números 4, 5, 6 e 7 passam a ter a seguinte redacção:
 
-«4. Além disso, todas as variáveis, à excepção das variáveis “volume de negócios” e “novas encomendas” (n.ºs 120, 121, 122, 130, 131, 132), devem ser transmitidas para o conjunto da indústria, definido como as secções B a E da NACE Rev. 2, e para os Grandes Agrupamentos Industriais (GAI), como definido no Regulamento (CE) n.º 586/2001 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/a20e9884-e623-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#E0002)).
+«4. Além disso, todas as variáveis, à excepção das variáveis “volume de negócios” e “novas encomendas” (n.ºs 120, 121, 122, 130, 131, 132), devem ser transmitidas para o conjunto da indústria, definido como as secções B a E da NACE Rev. 2, e para os Grandes Agrupamentos Industriais (GAI), como definido no Regulamento (CE) n.º 586/2001 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/49f04313-dd96-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 5. As variáveis do volume de negócios (n.ºs 120, 121, 122) devem ser transmitidas para o total da indústria, definida como as secções B e C da NACE Rev. 2, e para os GAI, com excepção do grande agrupamento industrial definido para as actividades relacionadas com a energia.
 
