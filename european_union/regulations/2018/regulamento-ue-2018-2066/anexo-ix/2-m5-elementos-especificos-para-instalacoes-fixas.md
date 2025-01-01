@@ -36,7 +36,7 @@ h) Se aplicável, o modelo de balanço energético ou de massas utilizado para d
 
 5) Caso seja aplicada uma metodologia de recurso a que se refere o artigo 22.º, todos os dados necessários para determinar as emissões provenientes de fontes de emissões e fluxos-fonte a que essa metodologia é aplicada, bem como os valores de substituição dos dados da atividade, os fatores de cálculo e outros parâmetros que seriam comunicados no âmbito de uma metodologia de níveis;
 
-6) Para a produção de alumínio primário, os seguintes elementos adicionais:
+6) [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) Para a produção de alumínio primário ou alumina, os seguintes elementos adicionais:**◄**
 
 a) Documentação dos resultados das campanhas de medição para a determinação dos fatores de emissão específicos da instalação no que respeita ao CF4 e ao C2F6;
 
@@ -48,7 +48,7 @@ c) Todos os dados pertinentes sobre a produção de alumínio primário, frequê
 
 a) Documentação da quantidade de CO2 injetada no complexo de armazenamento por instalações que procedem a armazenamento geológico de CO2;
 
-b) Dados sobre a pressão e a temperatura na rede de transporte, agregados de forma representativa;
+b) Dados sobre a pressão e a temperatura na infraestrutura de transporte, agregados de forma representativa;
 
 c) Uma cópia da licença de armazenamento, incluindo o plano de monitorização aprovado, de acordo com o estabelecido no artigo 9.º da Diretiva 2009/31/CE;
 
@@ -57,3 +57,9 @@ d) Os relatórios apresentados em conformidade com o artigo 14.º da Diretiva 20
 e) Relatórios sobre os resultados das inspeções efetuadas em cumprimento do artigo 15.º da Diretiva 2009/31/CE;
 
 f) Documentação sobre as medidas corretivas adotadas em conformidade com o artigo 16.º da Diretiva 2009/31/CE.
+
+8. Para o CO2 quimicamente ligado de forma permanente, quando aplicável, os seguintes elementos adicionais:
+
+a) Documentação relativa à quantidade de CO2 quimicamente ligado de forma permanente;
+
+b) Os tipos de produtos a que o CO2 foi quimicamente ligado, as quantidades produzidas dos mesmos e as respetivas utilizações.

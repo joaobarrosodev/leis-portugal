@@ -9,3 +9,7 @@ Contudo, as autoridades competentes podem exigir aos operadores de instalações
 4. Os Estados-Membros devem apresentar à Comissão, até 30 de abril de cada ano, o relatório anual sobre as emissões verificado de cada instalação de incineração de resíduos urbanos a que se refere o anexo I da Diretiva 2003/87/CE.
 
 Se, após 30 de abril de um dado ano, a autoridade competente corrigir as emissões verificadas, os Estados-Membros devem notificar a Comissão dessa correção sem demora injustificada.
+
+5. O operador de aeronave deve apresentar à autoridade competente, nas condições referidas no n.º 1, um relatório separado, em anexo ao relatório anual sobre as emissões, que abranja os efeitos da aviação não ligados ao CO2 registados em cada ano.
+
+6. O relatório separado a que se refere o n.º 5 deve conter, pelo menos, as informações enumeradas no ponto 2-A do anexo X.

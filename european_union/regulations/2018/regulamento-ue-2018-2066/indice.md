@@ -20,7 +20,7 @@
 
 ### Princípios gerais
 
-[Artigo 4.º — Obrigação geral](artigo-0004.md)
+[Artigo 4.º](artigo-0004.md)
 
 [Artigo 5.º — Exaustividade](artigo-0005.md)
 
@@ -28,7 +28,7 @@
 
 [Artigo 7.º — Exatidão](artigo-0007.md)
 
-[Artigo 8.º — Integridade da metodologia e do relatório sobre as emissões](artigo-0008.md)
+[Artigo 8.º](artigo-0008.md)
 
 [Artigo 9.º — Melhoria contínua](artigo-0009.md)
 
@@ -166,11 +166,13 @@
 
 [Artigo 49.º — CO2 transferido](artigo-0049.md)
 
+[Artigo 49.º-A — Emissões quimicamente ligadas a um produto de forma permanente](artigo-0049-a.md)
+
 [Artigo 50.º — Utilização ou transferência de N2O](artigo-0050.md)
 
 ## CAPÍTULO IV
 
-### MONITORIZAÇÃO DAS EMISSÕES DA AVIAÇÃO
+### MONITORIZAÇÃO DAS EMISSÕES DA AVIAÇÃO E DOS EFEITOS DA AVIAÇÃO NÃO LIGADOS AO CO2
 
 [Artigo 51.º — Disposições gerais](artigo-0051.md)
 
@@ -191,6 +193,10 @@
 [Artigo 55.º — Pequenos emissores](artigo-0055.md)
 
 [Artigo 56.º — Fontes de incerteza](artigo-0056.md)
+
+[Artigo 56.º-A — Cálculo do equivalente CO2 para os efeitos da aviação não ligados ao CO2](artigo-0056-a.md)
+
+[Artigo 56.º -B — Monitorização de dados](artigo-0056-b.md)
 
 ## CAPÍTULO V
 
@@ -386,6 +392,44 @@
 
 [3. CÁLCULO DA DISTÂNCIA ORTODRÓMICA](anexo-iii/3-calculo-da-distancia-ortodromica.md)
 
+## ANEXO III-A
+
+### Metodologias de monitorização para os efeitos da aviação não ligados ao CO2 (artigo 56.º-A)
+
+[1. DEFINIÇÕES RELACIONADAS COM OS EFEITOS DA AVIAÇÃO NÃO LIGADOS AO CO2](anexo-iii-a/1-definicoes-relacionadas-com-os-efeitos-da-aviacao-nao-liga.md)
+
+[2. SISTEMA DE ACOMPANHAMENTO DOS EFEITOS DA AVIAÇÃO NÃO LIGADOS AO CO2 (NEATS)](anexo-iii-a/2-sistema-de-acompanhamento-dos-efeitos-da-aviacao-nao-ligad.md)
+
+[Monitorização](anexo-iii-a/monitorizacao.md)
+
+[Comunicação de informações](anexo-iii-a/comunicacao-de-informacoes.md)
+
+[Verificação](anexo-iii-a/verificacao.md)
+
+[Armazenamento de dados](anexo-iii-a/armazenamento-de-dados.md)
+
+[Transparência](anexo-iii-a/transparencia.md)
+
+### 3. MÓDULOS DE CONSUMO DE COMBUSTÍVEL E DE ESTIMAÇÃO DAS EMISSÕES PARA OS EFEITOS DA AVIAÇÃO NÃO LIGADOS AO CO2
+
+[Módulo de consumo de combustível](anexo-iii-a/modulo-de-consumo-de-combustivel.md)
+
+[Módulo de estimação das emissões](anexo-iii-a/modulo-de-estimacao-das-emissoes.md)
+
+### 4. MODELOS DE CÁLCULO DO CO2(e) PARA OS EFEITOS DA AVIAÇÃO NÃO LIGADOS AO CO2
+
+[Critérios gerais](anexo-iii-a/criterios-gerais.md)
+
+[Método C](anexo-iii-a/metodo-c.md)
+
+[Método D](anexo-iii-a/metodo-d.md)
+
+[5. UTILIZAÇÃO DE VALORES POR DEFEITO PARA OS EFEITOS DA AVIAÇÃO NÃO LIGADOS AO CO2](anexo-iii-a/5-utilizacao-de-valores-por-defeito-para-os-efeitos-da-aviac.md)
+
+## ANEXO III-B
+
+[Identificadores do motor prudentes a usar por defeito para cada tipo de aeronave](anexo-iii-b/identificadores-do-motor-prudentes-a-usar-por-defeito-para-c.md)
+
 ## ANEXO IV
 
 ### Metodologias de monitorização para atividades específicas realizadas em instalações (artigo 20.º, n.º 2)
@@ -402,7 +446,7 @@
 
 [6. PRODUÇÃO OU TRANSFORMAÇÃO DE METAIS FERROSOS E NÃO FERROSOS ENUMERADA NO ANEXO I DA DIRETIVA 2003/87/CE](anexo-iv/6-producao-ou-transformacao-de-metais-ferrosos-e-nao-ferroso.md)
 
-[7. EMISSÕES DE CO2 RESULTANTES DA PRODUÇÃO OU TRANSFORMAÇÃO DE ALUMÍNIO PRIMÁRIO ENUMERADAS NO ANEXO I DA DIRETIVA 2003/87/CE](anexo-iv/7-emissoes-de-co2-resultantes-da-producao-ou-transformacao-d.md)
+[7. ►M5 EMISSÕES DE CO2 RESULTANTES DA PRODUÇÃO OU TRANSFORMAÇÃO DE ALUMÍNIO PRIMÁRIO OU ALUMINA ENUMERADAS NO ANEXO I DA DIRETIVA 2003/87/CE◄](anexo-iv/7-m5-emissoes-de-co2-resultantes-da-producao-ou-transformaca.md)
 
 [8. EMISSÕES DE PFC RESULTANTES DA PRODUÇÃO OU TRANSFORMAÇÃO DE ALUMÍNIO PRIMÁRIO ENUMERADAS NO ANEXO I DA DIRETIVA 2003/87/CE](anexo-iv/8-emissoes-de-pfc-resultantes-da-producao-ou-transformacao-d.md)
 
@@ -432,7 +476,7 @@
 
 [21. DETERMINAÇÃO DAS EMISSÕES DE GASES COM EFEITO DE ESTUFA PROVENIENTES DE ATIVIDADES DE CAPTURA DE CO2 PARA EFEITOS DE TRANSPORTE E ARMAZENAMENTO GEOLÓGICO NUM LOCAL DE ARMAZENAMENTO AUTORIZADO AO ABRIGO DA DIRETIVA 2009/31/CE](anexo-iv/21-determinacao-das-emissoes-de-gases-com-efeito-de-estufa-p.md)
 
-[22. DETERMINAÇÃO DAS EMISSÕES DE GASES COM EFEITO DE ESTUFA RESULTANTES DO TRANSPORTE DE CO2 POR CONDUTA PARA ARMAZENAMENTO GEOLÓGICO NUM LOCAL DE ARMAZENAMENTO AUTORIZADO AO ABRIGO DA DIRETIVA 2009/31/CE](anexo-iv/22-determinacao-das-emissoes-de-gases-com-efeito-de-estufa-r.md)
+[22. DETERMINAÇÃO DAS EMISSÕES DE GASES COM EFEITO DE ESTUFA RESULTANTES DO TRANSPORTE DE CO2 PARA ARMAZENAMENTO GEOLÓGICO NUM LOCAL DE ARMAZENAMENTO AUTORIZADO AO ABRIGO DA DIRETIVA 2009/31/CE](anexo-iv/22-determinacao-das-emissoes-de-gases-com-efeito-de-estufa-r.md)
 
 [23. ARMAZENAMENTO GEOLÓGICO DE CO2 NUM LOCAL DE ARMAZENAMENTO AUTORIZADO AO ABRIGO DA DIRETIVA 2009/31/CE](anexo-iv/23-armazenamento-geologico-de-co2-num-local-de-armazenamento.md)
 
@@ -484,9 +528,11 @@
 
 ### Conteúdo mínimo dos relatórios anuais (artigo 68.º, n.º 3)
 
-[1. ►M5 Relatórios anuais sobre as emissões das instalações fixasV◄](anexo-x/1-m5-relatorios-anuais-sobre-as-emissoes-das-instalacoes-fix.md)
+[1. ►M5 RELATÓRIOS ANUAIS SOBRE AS EMISSÕES DAS INSTALAÇÕES FIXAS◄](anexo-x/1-m5-relatorios-anuais-sobre-as-emissoes-das-instalacoes-fix.md)
 
 [2. RELATÓRIOS ANUAIS SOBRE AS EMISSÕES DOS OPERADORES DE AERONAVE](anexo-x/2-relatorios-anuais-sobre-as-emissoes-dos-operadores-de-aero.md)
+
+[2-A. RELATÓRIOS ANUAIS DOS OPERADORES DE AERONAVE SOBRE OS EFEITOS DA AVIAÇÃO NÃO LIGADOS AO CO2](anexo-x/2-a-relatorios-anuais-dos-operadores-de-aeronave-sobre-os-ef.md)
 
 [4. RELATÓRIOS ANUAIS SOBRE AS EMISSÕES DAS ENTIDADES REGULAMENTADAS](anexo-x/4-relatorios-anuais-sobre-as-emissoes-das-entidades-regulame.md)
 
@@ -504,38 +550,38 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Diretiva 2014/32/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização no mercado de instrumentos de medição (JO L 96 de 29.3.2014, p. 149).
+> ([^1^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2014/32/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização no mercado de instrumentos de medição (JO L 96 de 29.3.2014, p. 149).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Regulamento (UE) n.º 965/2012 da Comissão que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 965/2012 da Comissão que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0003)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4).
+> ([^3^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0004)) Diretiva 2003/96/CE do Conselho, de 27 de outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51).
+> ([^4^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2003/96/CE do Conselho, de 27 de outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0005)) Regulamento de Execução (UE) 2018/2067, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (ver página 94 do presente Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento de Execução (UE) 2018/2067 da Comissão, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 334 de 31.12.2018, p. 94, ELI: [http://data.europa.eu/eli/reg_impl/2018/2067/oj](http://data.europa.eu/eli/reg_impl/2018/2067/oj)).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0006)) Diretiva 2014/31/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização de instrumentos de pesagem não automáticos no mercado (JO L 96 de 29.3.2014, p. 107).
+> ([^6^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2014/31/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização de instrumentos de pesagem não automáticos no mercado (JO L 96 de 29.3.2014, p. 107).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0007)) Regulamento Delegado (UE) 2019/1603 da Comissão, de 18 de julho de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no que diz respeito às medidas adotadas pela Organização da Aviação Civil Internacional para a monitorização, a comunicação e a verificação das emissões da aviação para efeitos da aplicação de uma medida baseada no mercado global (JO L 250 de 30.9.2019, p. 10, ELI: [http://data.europa.eu/eli/reg_del/2019/1603/oj](http://data.europa.eu/eli/reg_del/2019/1603/oj)).
+> ([^7^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento Delegado (UE) 2019/1603 da Comissão, de 18 de julho de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no que diz respeito às medidas adotadas pela Organização da Aviação Civil Internacional para a monitorização, a comunicação e a verificação das emissões da aviação para efeitos da aplicação de uma medida baseada no mercado global (JO L 250 de 30.9.2019, p. 10, ELI: [http://data.europa.eu/eli/reg_del/2019/1603/oj](http://data.europa.eu/eli/reg_del/2019/1603/oj)).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0008)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
+> ([^8^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0009)) Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho, de 18 de janeiro de 2006, relativo à criação do Registo Europeu das Emissões e Transferências de Poluentes e que altera as Diretivas 91/689/CEE e 96/61/CE do Conselho (JO L 33 de 4.2.2006, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho, de 18 de janeiro de 2006, relativo à criação do Registo Europeu das Emissões e Transferências de Poluentes e que altera as Diretivas 91/689/CEE e 96/61/CE do Conselho (JO L 33 de 4.2.2006, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0010)) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos (JO L 393 de 30.12.2006, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos (JO L 393 de 30.12.2006, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0011)) Diretiva 2014/31/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização de instrumentos de pesagem não automáticos no mercado (JO L 96 de 29.3.2014, p. 107).
+> ([^11^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva 2014/31/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização da legislação dos Estados-Membros respeitante à disponibilização de instrumentos de pesagem não automáticos no mercado (JO L 96 de 29.3.2014, p. 107).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0012)) Diretiva 95/60/CE do Conselho, de 27 de novembro de 1995, relativa à marcação para efeitos fiscais do gasóleo e do querosene (JO L 291 de 6.12.1995, p. 46).
+> ([^12^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Diretiva 95/60/CE do Conselho, de 27 de novembro de 1995, relativa à marcação para efeitos fiscais do gasóleo e do querosene (JO L 291 de 6.12.1995, p. 46).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0013)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0014)) Regulamento (UE) n.º 389/2012, de 2 de maio de 2012, relativo à cooperação administrativa no domínio dos impostos especiais de consumo e que revoga o Regulamento (CE) n.º 2073/2004 (JO L 121 de 8.5.2012, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) n.º 389/2012, de 2 de maio de 2012, relativo à cooperação administrativa no domínio dos impostos especiais de consumo e que revoga o Regulamento (CE) n.º 2073/2004 (JO L 121 de 8.5.2012, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0015)) JO L 342 de 22.12.2009, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0015)) JO L 342 de 22.12.2009, p. 1.
 
-> [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) ([^16^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0016)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3).**◄**
+> [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) ([^16^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3).**◄**
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0019)) Instituto Internacional do Alumínio; *The Aluminium Setor Greenhouse Gas Protocol*; outubro de 2006; Agência de Proteção do Ambiente dos EUA e Instituto Internacional do Alumínio; *Protocol for Measurement of Tetrafluoromethane (CF4) and Hexafluoroethane (C2F6) Emissions from Primary Aluminum Production*; abril de 2008.
+> ([^17^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Instituto Internacional do Alumínio; *The Aluminium Setor Greenhouse Gas Protocol*; outubro de 2006; Agência de Proteção do Ambiente dos EUA e Instituto Internacional do Alumínio; *Protocol for Measurement of Tetrafluoromethane (CF4) and Hexafluoroethane (C2F6) Emissions from Primary Aluminum Production*; abril de 2008.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#src.E0027)) Decisão 2014/955/UE da Comissão, de 18 de dezembro de 2014, que altera a Decisão 2000/532/CE relativa à lista de resíduos em conformidade com a Diretiva 2008/98/CE do Parlamento Europeu e do Conselho (JO L 370 de 30.12.2014, p. 44).
+> ([^18^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0027)) Decisão 2014/955/UE da Comissão, de 18 de dezembro de 2014, que altera a Decisão 2000/532/CE relativa à lista de resíduos em conformidade com a Diretiva 2008/98/CE do Parlamento Europeu e do Conselho (JO L 370 de 30.12.2014, p. 44).

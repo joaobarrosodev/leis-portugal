@@ -2,7 +2,7 @@
 
 O operador deve incluir, pelo menos, as seguintes fontes potenciais de emissões de CO2: calcinação de calcário, dolomite ou magnesite presente nas matérias-primas, carbono em formas não carbonatadas presente nas matérias-primas, combustíveis fósseis convencionais para forno, matérias-primas e combustíveis fósseis alternativos para forno, combustíveis de biomassa para forno (resíduos de biomassa) e outros combustíveis.
 
-Caso a cal viva e o CO2 resultante do calcário sejam utilizados para processos de purificação, levando a que aproximadamente a mesma quantidade de CO2 seja novamente ligada, não é necessário incluir separadamente a decomposição dos carbonatos nem o dito processo de purificação no plano de monitorização da instalação.
+Se a cal viva e o CO2 resultante do calcário forem utilizados para processos de purificação, deve considerar-se que o CO2 foi emitido, a menos que esteja ligado a um produto que satisfaça as condições estabelecidas no artigo 49.º-A, n.º 1, do presente regulamento.
 
 As emissões de combustão devem ser monitorizadas em conformidade com o ponto 1 do presente anexo. As emissões de processo provenientes de carbonatos presentes nas matérias-primas devem ser monitorizadas em conformidade com o anexo II, ponto 4. Os carbonatos de cálcio e de magnésio devem ser sempre tomados em consideração. Outros carbonatos e o carbono em formas não carbonatadas presentes nas matérias-primas devem ser tidos em conta, sempre que sejam pertinentes para efeitos do cálculo das emissões.
 

@@ -1,8 +1,8 @@
-#### 7. EMISSÕES DE CO2 RESULTANTES DA PRODUÇÃO OU TRANSFORMAÇÃO DE ALUMÍNIO PRIMÁRIO ENUMERADAS NO ANEXO I DA DIRETIVA 2003/87/CE
+#### 7. [►M5](http://publications.europa.eu/resource/celex/32024R2493) EMISSÕES DE CO2 RESULTANTES DA PRODUÇÃO OU TRANSFORMAÇÃO DE ALUMÍNIO PRIMÁRIO OU ALUMINA ENUMERADAS NO ANEXO I DA DIRETIVA 2003/87/CE◄
 
-O operador deve aplicar o disposto no presente ponto à monitorização e à comunicação das emissões de CO2 resultantes da produção de elétrodos para a fusão de alumínio primário, incluindo instalações autónomas de produção desses elétrodos, e do consumo de elétrodos na eletrólise.
+O operador deve aplicar o disposto no presente ponto à monitorização e comunicação das emissões de CO2 resultantes da produção de alumina (Al2O3), da produção de elétrodos para a fusão de alumínio primário, incluindo instalações autónomas de produção desses elétrodos, e do consumo de elétrodos na eletrólise.
 
-O operador deve ter em conta, pelo menos, as seguintes fontes potenciais de emissões de CO2: combustíveis utilizados na produção de calor ou vapor, produção de elétrodos, redução de Al2O3 durante a eletrólise relacionada com o consumo de elétrodos e utilização de carbonato de sódio ou de outros carbonatos para a depuração de efluentes gasosos.
+O operador deve ter em conta, pelo menos, as seguintes fontes potenciais de emissões de CO2: combustíveis utilizados na produção de calor ou vapor, produção de Al2O3, produção de elétrodos, redução de Al2O3 durante a eletrólise relacionada com o consumo de elétrodos e utilização de carbonato de sódio ou de outros carbonatos para a depuração de efluentes gasosos.
 
 As emissões associadas de perfluorocarbonetos (PFC) resultantes dos efeitos anódicos, incluindo emissões fugitivas, devem ser monitorizadas em conformidade com o presente anexo, ponto 8.
 

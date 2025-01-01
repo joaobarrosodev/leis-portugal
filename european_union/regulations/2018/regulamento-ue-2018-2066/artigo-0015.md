@@ -45,3 +45,9 @@ ii) uma mudança entre métodos de cálculo estabelecidos no anexo III, ou a pas
 iii) a introdução de novos fluxos-fonte,
 
 iv) alterações do estatuto do operador de aeronave enquanto pequeno emissor na aceção do artigo 55.º, n.º 1, do presente regulamento e a eventual intenção do operador de aeronave de aplicar um procedimento simplificado nos termos do artigo 28.º-A, n.º 4, da Diretiva 2003/87/CE.
+
+b) No que respeita aos efeitos da aviação não ligados ao CO2:
+
+i) uma alteração do método de cálculo do CO2(e) selecionado, como previsto no artigo 56.º-A, n.º 4, do presente regulamento, designadamente em termos das ferramentas informáticas usadas para aplicar os modelos de cálculo do CO2(e),
+
+ii) alterações do estatuto do operador de aeronave enquanto pequeno emissor na aceção do artigo 55.º, n.º 1, do presente regulamento.

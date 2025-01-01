@@ -18,8 +18,10 @@ No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incl
 | Depuração: carbonatos (método A) | Quantidade de carbonatos consumidos [t] | ± 7,5 % |  |  |  |
 | Depuração: gesso (método B) | Quantidade de gesso produzido [t] | ± 7,5 % |  |  |  |
 | Depuração: ureia | Quantidade de ureia consumida | ± 7,5 % |  |  |  |
-| **Refinação de óleos minerais** |  |  |  |  |  |
-| Regeneração por craqueamento catalítico [(^*1^)](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0017) | Os requisitos de incerteza aplicam-se separadamente a cada fonte de emissões | ± 10 % | ± 7,5 % | ± 5 % | ± 2,5 % |
+| [▼M5](http://publications.europa.eu/resource/celex/32024R2493) |  |  |  |  |  |
+| **Refinação de óleo** |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32018R2066) |  |  |  |  |  |
+| Regeneração por craqueamento catalítico [(^*1^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0017) | Os requisitos de incerteza aplicam-se separadamente a cada fonte de emissões | ± 10 % | ± 7,5 % | ± 5 % | ± 2,5 % |
 | **Produção de coque** |  |  |  |  |  |
 | Metodologia de balanço de massas | Cada matéria entrada ou saída [t] | ± 7,5 % | ± 5 % | ± 2,5 % | ± 1,5 % |
 | **Ustulação e sinterização de minério metálico** |  |  |  |  |  |
@@ -31,12 +33,12 @@ No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incl
 | **Produção de clínquer** |  |  |  |  |  |
 | Com base na entrada no forno (método A) | Cada entrada pertinente no forno [t] | ± 7,5 % | ± 5 % | ± 2,5 % |  |
 | Produção de clínquer (método B) | Clínquer produzido [t] | ± 5 % | ± 2,5 % |  |  |
-| Poeiras de forno de cimento | Poeiras de forno de cimento ou poeiras de derivação [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0018) | ± 7,5 % |  |  |
+| Poeiras de forno de cimento | Poeiras de forno de cimento ou poeiras de derivação [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0018) | ± 7,5 % |  |  |
 | Carbono em formas não carbonatadas | Cada matéria-prima [t] | ± 15 % | ± 7,5 % |  |  |
 | **Produção de cal e calcinação de dolomite e de magnesite** |  |  |  |  |  |
 | Carbonatos e outras matérias utilizadas no processo (método A) | Cada entrada pertinente no forno [t] | ± 7,5 % | ± 5 % | ± 2,5 % |  |
 | Óxidos alcalino-terrosos (método B) | Cal produzida [t] | ± 5 % | ± 2,5 % |  |  |
-| Poeiras de forno de cimento (método B) | Poeiras de forno de cimento [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0018) | ± 7,5 % |  |  |
+| Poeiras de forno de cimento (método B) | Poeiras de forno de cimento [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0018) | ± 7,5 % |  |  |
 | **Fabrico de vidro e de lã mineral** |  |  |  |  |  |
 | Carbonatos e outras matérias utilizadas no processo (entradas) | Cada matéria-prima carbonatada ou aditivos associados a emissões de CO2 [t] | ± 2,5 % | ± 1,5 % |  |  |
 | **Fabrico de produtos cerâmicos** |  |  |  |  |  |
@@ -57,8 +59,15 @@ No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incl
 | **Produção ou transformação de metais ferrosos e não ferrosos, incluindo alumínio secundário** |  |  |  |  |  |
 | Emissões de processo | Cada entrada de matérias ou resíduo de processo reintroduzido no processo [t] | ± 5 % | ± 2,5 % |  |  |
 | Metodologia de balanço de massas | Cada matéria entrada ou saída [t] | ± 7,5 % | ± 5 % | ± 2,5 % | ± 1,5 % |
-| **Produção de alumínio primário** |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32024R2493) |  |  |  |  |  |
+| **Produção de alumínio primário ou alumina** |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32018R2066) |  |  |  |  |  |
 | Metodologia de balanço de massas | Cada matéria entrada ou saída [t] | ± 7,5 % | ± 5 % | ± 2,5 % | ± 1,5 % |
 | Emissões de PFC (método do gradiente) | Produção de alumínio primário em [t], minutos de efeitos anódicos em [número de efeitos anódicos por célula.dia] e [minutos de efeitos anódicos por ocorrência] | ± 2,5 % | ± 1,5 % |  |  |
 | Emissões de PFC (método da sobretensão) | Produção de alumínio primário em [t], sobretensão de efeitos anódicos [mV] e eficiência da corrente [-] | ± 2,5 % | ± 1,5 % |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32024R2493) |  |  |  |  |  |
+| **Captura, transferência e armazenamento geológico de CO2 em local de armazenamento autorizado ao abrigo da Diretiva 2009/31/CE** |  |  |  |  |  |
+| Balanço de massas do CO2 transferido | CO2 transferido para ou a partir de uma instalação, uma infraestrutura de transporte ou um local de armazenamento, bem como emissões de desgasagem, emissões resultantes de fugas ou emissões fugitivas [t] | ±7,5 % | ±5 % | ±2,5 % | ±1,5 % |
+| Desgasagem, fugas e emissões fugitivas de CO2 | CO2 proveniente de desgasagem, fugas ou emissões fugitivas [t] | ±17,5 % | ±12,5 % | ±7,5 % |  |
+| [▼B](http://publications.europa.eu/resource/celex/32018R2066) |  |  |  |  |  |
 | (^*1^) Para monitorizar as emissões resultantes da regeneração por craqueamento catalítico (outras formas de regeneração catalítica e unidades de flexicoquefação) nas refinarias de óleos minerais, a incerteza exigida está relacionada com a incerteza total de todas as emissões desta fonte. (^*2^) Quantidade [t] de poeiras de forno de cimento ou de poeiras de derivação (quando pertinente) libertada do sistema de fornos durante um período de informação, estimada de acordo com as orientações das melhores práticas da indústria. |  |  |  |  |  |

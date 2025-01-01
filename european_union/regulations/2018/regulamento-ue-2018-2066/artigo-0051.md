@@ -1,6 +1,6 @@
 ###### Artigo 51.º — Disposições gerais
 
-1. Cada operador de aeronave deve monitorizar e comunicar as emissões resultantes das atividades da aviação relativas a todos os voos incluídos no anexo I da Diretiva 2003/87/CE que sejam efetuados por esse operador de aeronave durante o período de informação e pelos quais o operador de aeronave seja responsável.
+1. Cada operador de aeronave deve monitorizar e comunicar as emissões e os efeitos da aviação não ligados ao CO2 resultantes de atividades de aviação relativamente a todos os voos incluídos no anexo I da Diretiva 2003/87/CE que sejam efetuados por esse operador de aeronave durante o período de informação e pelos quais o operador de aeronave seja responsável.
 
 Para tal, todos os voos devem ser atribuídos pelo operador de aeronave ao ano civil de acordo com a hora da partida medida em termos de Tempo Universal Coordenado.
 

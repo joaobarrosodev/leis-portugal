@@ -1,0 +1,3 @@
+#### Módulo de estimação das emissões
+
+O módulo de estimação das emissões permite calcular as emissões de NOx, HC e CO dos motores de aeronaves por meio de equações de correlação, sem recorrer a modelos proprietários de desempenho do avião e do motor nem a caracterizações proprietárias das emissões dos motores. Este módulo aplica índices de emissões de gases de escape da certificação de tipo de motor da OACI sob condições de referência predefinidas no solo e estima os índices de emissões correspondentes em condições de voo, assumindo as condições da atmosfera padrão internacional e utilizando fatores de correção para diferenças nas condições de temperatura, pressão e humidade em relação à atmosfera padrão internacional.

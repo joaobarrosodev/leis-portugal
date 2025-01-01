@@ -8,6 +8,6 @@ b) Matérias-primas, incluindo gás de ventilação da calcinação de calcário
 
 c) Gases residuais provenientes das fases de lavagem ou filtração após carbonatação.
 
-Para a monitorização das emissões da produção de carbonato de sódio e de bicarbonato de sódio, o operador deve utilizar um balanço de massas em conformidade com o artigo 25.º. No caso das emissões resultantes de processos de combustão, o operador pode optar por incluí-las no balanço de massas ou por utilizar a metodologia normalizada, em conformidade com o artigo 24.º, pelo menos para uma parte dos fluxos-fonte, evitando lacunas de dados ou a dupla contagem de emissões.
+As emissões resultantes de processos de combustão, incluindo as resultantes da depuração de gases de combustão, devem ser monitorizadas em conformidade com o ponto 1 do presente anexo. As emissões de processo provenientes de componentes de matérias-primas e aditivos devem ser monitorizadas em conformidade com o ponto 4 do anexo II do presente regulamento.
 
-Caso o CO2 resultante da produção de carbonato de sódio seja utilizado na produção de bicarbonato de sódio, deve considerar-se que a quantidade de CO2 utilizada para produzir bicarbonato de sódio a partir do carbonato de sódio foi emitida pela instalação que produz o CO2.
+Deve considerar-se que o CO2 intermédio para a produção de carbonato de sódio foi emitido pela instalação que produz o CO2, a menos que este esteja ligado a um produto que satisfaça as condições estabelecidas no artigo 49.º-A, n.º 1, do presente regulamento.

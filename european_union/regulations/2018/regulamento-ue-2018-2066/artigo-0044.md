@@ -1,6 +1,6 @@
 ###### Artigo 44.º — Agregação de dados
 
-1. O operador deve calcular as médias horárias para cada parâmetro, incluindo as concentrações e o fluxo dos gases de combustão, pertinente para determinar as emissões com uma metodologia baseada na medição, utilizando todos os pontos de medição disponíveis para essa hora específica.
+1. O operador deve calcular médias horárias para cada parâmetro, incluindo as concentrações e o fluxo, pertinente para determinar emissões ou quantidades de CO2 transferido, aplicando uma metodologia baseada na medição que utilize todos os pontos de medição disponíveis para cada hora específica.
 
 Se o operador conseguir gerar, sem custos adicionais, dados para períodos de referência mais curtos, deve utilizar esses períodos para a determinação das emissões anuais em conformidade com o artigo 43.º, n.º 1.
 

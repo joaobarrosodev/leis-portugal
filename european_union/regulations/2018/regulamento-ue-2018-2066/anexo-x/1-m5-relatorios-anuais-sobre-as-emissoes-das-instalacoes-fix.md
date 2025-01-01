@@ -1,4 +1,4 @@
-#### 1. [►M5](http://publications.europa.eu/resource/celex/32024R2493) Relatórios anuais sobre as emissões das instalações fixasV◄
+#### 1. [►M5](http://publications.europa.eu/resource/celex/32024R2493) RELATÓRIOS ANUAIS SOBRE AS EMISSÕES DAS INSTALAÇÕES FIXAS◄
 
 O relatório anual sobre as emissões de uma instalação deve incluir, pelo menos, as seguintes informações:
 
@@ -32,7 +32,7 @@ f) Fatores de emissão, expressos em conformidade com os requisitos previstos no
 
 g) Caso os fatores de emissão relativos aos combustíveis estejam relacionados com a massa e não com a energia, valores determinados de acordo com o artigo 26.º, n.º 5, relativos ao poder calorífico inferior do respetivo fluxo-fonte;
 
-h) Se um fluxo-fonte for um tipo de resíduo, os códigos de resíduos pertinentes em conformidade com a Decisão 2014/955/UE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/ed79c17f-3885-11ef-b441-01aa75ed71a1.0019.02/DOC_2#E0027));
+h) Se um fluxo-fonte for um tipo de resíduo, os códigos de resíduos pertinentes em conformidade com a Decisão 2014/955/UE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0027));
 
 7) Sempre que seja aplicada uma metodologia de balanço de massas, o fluxo de massa e o teor de carbono de cada fluxo-fonte que entra e sai da instalação, a fração de biomassa, a fração de biomassa com fator de emissão zero, a fração de CRONB ou CCR, a fração de CRONB ou CCR com fator de emissão zero, a fração sintética hipocarbónica, a fração sintética hipocarbónica com fator de emissão zero e o poder calorífico inferior, quando pertinente;
 
@@ -57,6 +57,10 @@ i) de instalações para as quais o CO2 ou o N2O são transferidos em conformida
 ii) de instalações das quais o CO2 ou o N2O são recebidos em conformidade com o presente ponto, alíneas e) e f).
 
 h) O CO2 transferido proveniente de biomassa, expresso em t CO2;
+
+i) Quantidade de CO2 quimicamente ligado a um produto em conformidade com o artigo 49.º-A, n.º 1, do presente regulamento, expressa em t CO2;
+
+j) Os tipos e quantidades de produtos fabricados aos quais o CO2 foi quimicamente ligado em conformidade com o artigo 49.º-A, n.º 1, do presente regulamento, expressos em t de produto;
 
 9) Caso seja aplicada uma metodologia de medição:
 

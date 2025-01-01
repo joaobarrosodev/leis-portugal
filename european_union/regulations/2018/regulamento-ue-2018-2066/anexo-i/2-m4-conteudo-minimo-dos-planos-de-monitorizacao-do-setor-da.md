@@ -6,7 +6,7 @@ a) A identificação do operador de aeronave, o indicativo de chamada ou outro c
 
 b) Uma lista inicial dos tipos de aeronaves que fazem parte da frota operada no momento da apresentação do plano de monitorização, e número de aeronaves por tipo, bem como uma lista indicativa de outros tipos de aeronaves cuja utilização se encontra prevista, incluindo, se disponível, uma estimativa do número de aeronaves por tipo e dos fluxos-fonte (tipos de combustível) associados a cada tipo de aeronave;
 
-c) Uma descrição dos procedimentos, sistemas e responsabilidades em vigor para atualizar exaustivamente a lista de fontes de emissões durante o ano de monitorização, com o objetivo de garantir a monitorização e a comunicação das emissões de todas as aeronaves próprias e fretadas;
+c) Uma descrição dos procedimentos, sistemas e responsabilidades em vigor para atualizar a exaustividade da lista de fontes de emissões durante o ano de monitorização, com o objetivo de garantir a exaustividade da monitorização e da comunicação das emissões e dos efeitos da aviação não ligados ao CO2 de todas as aeronaves próprias e fretadas;
 
 d) Uma descrição dos procedimentos utilizados para monitorizar a exaustividade da lista de voos operados sob o código de identificação único, por par de aeródromos, e dos procedimentos adotados para determinar se os voos são abrangidos pelo anexo I da Diretiva 2003/87/CE, tendo em vista garantir a exaustividade da lista e evitar a dupla contagem;
 
@@ -32,7 +32,11 @@ n) Quando aplicável, uma descrição do procedimento seguido para avaliar se o 
 
 o) Quando aplicável, uma descrição do procedimento utilizado para determinar as quantidades de combustíveis de aviação elegíveis em conformidade com o artigo 54.º-A, n.º 3, e para assegurar que os combustíveis comunicados cumprem as condições estabelecidas no artigo 54.º-A, n.^os^ 4 e 5, do presente regulamento;
 
-2. Para efeitos de monitorização das emissões, o plano de monitorização deve conter as seguintes informações relativas aos operadores de aeronave que não sejam pequenos emissores na aceção do artigo 55.º, n.º 1, ou que não tencionem utilizar um instrumento para pequenos emissores nos termos do artigo 55.º, n.º 2:
+p) Confirmação de que o operador de aeronave efetua, ou não, voos nos termos do artigo 56.º-A, n.º 1;
+
+q) Confirmação da intenção do operador de aeronave de utilizar apenas o NEATS para determinar os efeitos da aviação não ligados ao CO2 ou de utilizar, para a totalidade ou parte dos dados monitorizados, ferramentas informáticas próprias ou de terceiros, como descrito no artigo 56.º-A, n.º 7.
+
+2. Para efeitos de monitorização das emissões, o plano de monitorização deve conter as seguintes informações relativas aos operadores de aeronave que não sejam pequenos emissores na aceção do artigo 55.º, n.º 1, ou que não tencionem utilizar um instrumento para pequenos emissores nos termos do artigo 55.º, n.º 2: [▼B](http://publications.europa.eu/resource/celex/32018R2066)
 
 a) Descrição do procedimento escrito a utilizar para definir a metodologia de monitorização para outros tipos de aeronaves que um operador de aeronave preveja utilizar;
 
@@ -51,3 +55,13 @@ c) Uma lista de desvios da metodologia de monitorização geral descrita na alí
 d) Os fatores de emissão utilizados para cada tipo de combustível, ou, em caso de combustíveis alternativos, as metodologias utilizadas para determinar os fatores de emissão, incluindo a metodologia aplicada à amostragem, métodos de análise, uma descrição dos laboratórios usados e da sua acreditação e/ou dos respetivos procedimentos de garantia da qualidade;
 
 e) Uma descrição dos procedimentos e sistemas utilizados para identificar, avaliar e lidar com as lacunas de dados, em conformidade com o artigo 66.º, n.º 2.
+
+3. Para efeitos de monitorização dos efeitos da aviação não ligados ao CO2, o plano de monitorização deve conter, se for caso disso, as seguintes informações relativamente aos operadores de aeronave que não utilizem apenas o NEATS para determinar os efeitos da aviação não ligados ao CO2:
+
+a) Descrição dos módulos de consumo de combustível e de estimação das emissões, do modelo de cálculo do CO2(e) e das ferramentas informáticas associadas que os operadores de aeronave tencionam utilizar;
+
+b) Descrição e fluxograma do processo de monitorização dos dados relativos ao modelo de cálculo do CO2 (e) descrito no ponto 4 do anexo III-A do presente regulamento;
+
+c) Descrição do procedimento escrito destinado a assegurar que são utilizados dados de entrada adequados nos modelos de cálculo do CO2(e) em conformidade com o anexo III-A do presente regulamento e que são tidos em conta os efeitos climáticos por voo de todos os agentes que não o CO2;
+
+d) Descrição do procedimento escrito de identificação e avaliação de lacunas de dados e aplicação dos valores por defeito descritos no ponto 5 do anexo III-A e no anexo III-B do presente regulamento, a fim de colmatar as lacunas de dados.

@@ -4,4 +4,4 @@ O operador deve incluir, pelo menos, as seguintes fontes potenciais de emissões
 
 Para monitorizar as emissões resultantes de processos de combustão e dos combustíveis utilizados como entradas no processo, deve ser aplicada a metodologia normalizada, em conformidade com o artigo 24.º e o ponto 1 do presente anexo.
 
-Sempre que o CO2 resultante da produção de amoníaco é utilizado como matéria-prima para a produção de ureia ou de outros produtos químicos, ou transferido para fora da instalação para uma utilização não abrangida pelo artigo 49.º, n.º 1, deve considerar-se que a quantidade correspondente de CO2 foi emitida pela instalação que produz o CO2.
+Se o CO2 resultante da produção de amoníaco for utilizado como matéria-prima para a produção de ureia ou de outros produtos químicos, ou transferido para fora da instalação com vista a uma utilização não abrangida pelo artigo 49.º, n.º 1, do presente regulamento, deve considerar-se que a quantidade correspondente de CO2 foi emitida pela instalação que produz o CO2, a menos que este esteja ligado a um produto que satisfaça as condições estabelecidas no artigo 49.º-A, n.º 1, do presente regulamento.

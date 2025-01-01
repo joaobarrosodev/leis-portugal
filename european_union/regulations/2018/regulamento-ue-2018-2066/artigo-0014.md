@@ -8,6 +8,8 @@ O operador de instalação ou de aeronave deve alterar o plano de monitorizaçã
 
 a) Ocorrência de novas emissões em resultado de novas atividades ou da utilização de novos combustíveis ou matérias que ainda não constavam do plano de monitorização;
 
+a-A) Ocorrência de efeitos da aviação não ligados ao CO2 em resultado de novas atividades;
+
 b) Uma alteração da disponibilidade de dados, devido à utilização de novos tipos de instrumentos de medição, métodos de amostragem ou métodos de análise, ou por outras razões, que conduza a uma maior exatidão na determinação de emissões;
 
 c) Os dados resultantes da metodologia de monitorização anteriormente aplicada terem sido considerados incorretos;

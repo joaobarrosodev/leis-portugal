@@ -1,10 +1,10 @@
 #### 23. ARMAZENAMENTO GEOLÓGICO DE CO2 NUM LOCAL DE ARMAZENAMENTO AUTORIZADO AO ABRIGO DA DIRETIVA 2009/31/CE
 
-A autoridade competente deve definir as fronteiras para a monitorização e comunicação de informações relativas às emissões resultantes do armazenamento geológico de CO2 com base na delimitação do local de armazenamento e do complexo de armazenamento especificada no título de emissão concedido nos termos da Diretiva 2009/31/CE. Se forem identificadas fugas do complexo de armazenamento que originem emissões ou a libertação de CO2 para a coluna de água, o operador deve imediatamente:
+A autoridade competente deve definir as fronteiras de monitorização e comunicação das emissões resultantes do armazenamento geológico de CO2 com base na delimitação do local de armazenamento e do complexo de armazenamento especificada no título de emissão concedido nos termos da Diretiva 2009/31/CE, assim como de todas as instalações auxiliares funcionalmente ligadas ao complexo de armazenamento, como estações de armazenamento intermédio, incremento de pressão, liquefação, gaseificação ou purificação de CO2 ou aquecedores. Se forem identificadas fugas do complexo de armazenamento que originem emissões ou a libertação de CO2 para a coluna de água, o operador deve imediatamente:
 
-a) Notificar a autoridade competente:
+a) Notificar a autoridade competente;
 
-b) Incluir as fugas como fonte de emissões da respetiva instalação;
+b) Incluir as fugas como um fluxo-fonte ou uma fonte de emissões da respetiva instalação;
 
 c) Monitorizar e comunicar as emissões.
 
@@ -12,7 +12,7 @@ Só quando tiverem sido adotadas medidas corretivas em conformidade com o artigo
 
 Os operadores de atividades de armazenamento geológico devem ter em conta, pelo menos, as seguintes fontes potenciais de emissões gerais de CO2: utilização de combustível nas estações de bombagem e noutras atividades de combustão, nomeadamente centrais elétricas no local; desgasagem resultante de operações de injeção ou de recuperação melhorada de hidrocarbonetos; emissões fugitivas resultantes da injeção; CO2 libertado em operações de recuperação melhorada de hidrocarboneto; fugas.
 
-O operador de uma atividade de armazenamento geológico não deve adicionar ao nível calculado das suas emissões CO2 recebido de outra instalação, nem subtrair desse nível o CO2 que é objeto de armazenamento geológico no local de armazenamento ou que é transferido para outra instalação.
+O operador de uma atividade de armazenamento geológico não pode adicionar ao seu nível calculado de emissões CO2 recebido de outra instalação, nem subtrair do seu nível calculado de emissões o CO2 que é objeto de armazenamento geológico no local de armazenamento ou que é transferido para outra instalação. O operador deve monitorizar as emissões provenientes de quaisquer instalações auxiliares funcionalmente ligadas ao complexo de armazenamento em conformidade com o disposto no ponto 22 do anexo IV do presente regulamento.
 
 O operador deve determinar as emissões de desgasagem e fugitivas do seguinte modo:
 
@@ -24,11 +24,11 @@ V CO2 = Quantidade de CO2 de desgasagem;
 
 F CO2 = Quantidade de CO2 de emissões fugitivas.
 
-Cada operador deve determinar o valor V CO2 utilizando metodologias baseadas na medição, em conformidade com os artigos 41.º a 46.º do presente regulamento. Em derrogação do primeiro período e após aprovação da autoridade competente, o operador pode incluir no plano de monitorização uma metodologia adequada para determinar o valor V CO2 com base nas melhores práticas da indústria, se a aplicação de metodologias baseadas na medição implicar custos excessivos.
+Cada operador deve determinar o valor V CO2 com base num ou vários fluxos-fonte como numa metodologia de balanço de massas em conformidade com o artigo 25.º ou utilizando uma metodologia baseada na medição em conformidade com os artigos 41.º a 46.º do presente regulamento. Em derrogação da primeira frase e mediante aprovação da autoridade competente, o operador pode incluir no plano de monitorização uma metodologia adequada para determinar o valor V CO2 com base em boas práticas do setor, se a aplicação das metodologias de monitorização referidas na primeira frase implicarem custos excessivos ou o operador puder demonstrar que a metodologia baseada nas boas práticas do setor permite determinar as quantidades, no mínimo, com a mesma exatidão que as metodologias baseadas na medição.
 
 O operador deve considerar o F CO2 como uma fonte, ou seja, que os requisitos de incerteza associados aos níveis, em conformidade com o anexo XIX, ponto 1, são aplicados ao valor total e não aos pontos de emissão individuais. Cada operador deve fornecer no plano de monitorização uma análise das potenciais fontes de emissões fugitivas e apresentar uma metodologia documentada e adequada para o cálculo ou medição da quantidade de F CO2, com base em orientações de melhores práticas da indústria. Para a determinação do valor de F CO2, o operador pode utilizar dados recolhidos em conformidade com os artigos 32.º a 35.º e o anexo II, ponto 1.1, alíneas e) a h), da Diretiva 2009/31/CE para a instalação de injeção, desde que cumpram os requisitos do presente regulamento.
 
-Cada operador deve ter em conta as seguintes fontes potenciais de emissões adicionais, resultantes da recuperação melhorada de hidrocarbonetos:
+Cada operador deve ter em conta, pelo menos, as seguintes fontes potenciais de emissões adicionais, resultantes da recuperação melhorada de hidrocarbonetos:
 
 a) As unidades de separação de petróleo-gás e a instalação de reciclagem de gás, quando é possível a ocorrência de emissões fugitivas de CO2;
 
