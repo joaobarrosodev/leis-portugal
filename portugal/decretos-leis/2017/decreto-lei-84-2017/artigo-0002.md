@@ -2,9 +2,9 @@
 
 1 - Beneficiam da restituição total ou parcial do montante equivalente ao IVA suportado as seguintes entidades:
 
-a) As Forças Armadas, a Guarda Nacional Republicana, a Polícia de Segurança Pública, o Serviço de Estrangeiros e Fronteiras, o Serviço de Informações de Segurança, o Serviço de Informações Estratégicas de Defesa, a Polícia Judiciária, a Direção-Geral de Reinserção e Serviços Prisionais e a Autoridade Nacional de Proteção Civil quanto ao material de guerra e outros bens móveis destinados exclusivamente à prossecução de fins de defesa, segurança ou socorro, incluindo os serviços necessários à conservação, reparação e manutenção desse equipamento;
+a) As Forças Armadas, a Guarda Nacional Republicana, a Polícia de Segurança Pública, o Serviço de Estrangeiros e Fronteiras, o Serviço de Informações de Segurança, o Serviço de Informações Estratégicas de Defesa, a Polícia Judiciária, a Direção-Geral de Reinserção e Serviços Prisionais, a Autoridade Nacional de Proteção Civil, o Serviço Regional de Proteção Civil, IP-RAM, e o Serviço Regional de Proteção Civil e Bombeiros dos Açores, quanto ao material de guerra e outros bens móveis destinados exclusivamente à prossecução de fins de defesa, segurança ou socorro, incluindo os serviços necessários à conservação, reparação e manutenção desse equipamento;
 
-b) O ICNF, I. P., as associações humanitárias de bombeiros e os municípios, relativamente a corpos de bombeiros, quanto aos bens móveis de equipamento diretamente destinados à prossecução dos respetivos fins, incluindo os serviços necessários à conservação, reparação e manutenção desse equipamento;
+b) O ICNF, I. P., as associações humanitárias de bombeiros, os municípios, relativamente a corpos de bombeiros, e as entidades titulares de sapadores florestais integradas no Sistema de Gestão Integrada de Fogos Rurais, quando não possam exercer o direito à dedução do IVA, quanto aos bens móveis de equipamento diretamente destinados à prossecução dos respetivos fins, incluindo os serviços necessários à conservação, reparação e manutenção desse equipamento;
 
 c) A Santa Casa da Misericórdia de Lisboa e as instituições particulares de solidariedade social, quanto a:
 
@@ -31,6 +31,8 @@ iii) Despesas de receção, incluindo as relativas ao acolhimento de pessoas est
 iv) Despesas relativas a imóveis ou parte de imóveis e seu equipamento, destinados principalmente a tais receções.
 
 2 - Beneficiam ainda da restituição total ou parcial do montante equivalente ao IVA suportado as entidades públicas com competência para aquisições de bens ou serviços destinados exclusivamente às entidades previstas no número anterior que integrem a estrutura orgânica dos respetivos Ministérios, nos termos e com os limites aplicáveis àquelas entidades.
+
+> Alterado pelo/a Artigo 326.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 248.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
