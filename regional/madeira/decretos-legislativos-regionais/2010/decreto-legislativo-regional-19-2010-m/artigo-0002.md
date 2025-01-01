@@ -12,15 +12,19 @@ d) Inspecção Regional de Finanças;
 
 e) Inspecção Regional da Saúde e Assuntos Sociais;
 
-f) Instituto do Vinho, Bordado e do Artesanato da Madeira, I. P., relativamente às unidades orgânicas com funções inspectivas.
+f) Instituto do Vinho, Bordado e do Artesanato da Madeira, I. P., relativamente às unidades orgânicas com funções inspectivas;
 
 g) Inspeção Regional de Pescas, unidade orgânica da Direção Regional de Pescas;
 
-h) Inspeção Regional de Agricultura, unidade orgânica da Direção Regional de Agricultura.
+h) Inspeção Regional de Agricultura, unidade orgânica da Direção Regional de Agricultura;
 
-i) Direção Regional do Turismo, relativamente às unidades orgânicas com funções inspetivas.
+i) Direção Regional do Turismo, relativamente às unidades orgânicas com funções inspetivas;
+
+j) Instituto de Mobilidade e Transportes, IP-RAM, relativamente às unidades orgânicas com funções inspetivas na área dos transportes terrestres e marítimos.
 
 2 - As carreiras de inspecção de serviços diferentes dos elencados no número anterior são regulamentadas por diploma próprio, mantendo-se os actuais regimes até à sua revisão, a qual deve obedecer, com as necessárias adaptações, aos princípios constantes do Decreto-Lei n.º 170/2009, de 3 de Agosto, e do presente diploma.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto Legislativo Regional n.º 13/2024/M - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2024-898867724), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 4/2022/M - Diário da República n.º 11/2022, Série I de 2022-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2022-177634374), em vigor a partir de 2022-01-18
 
