@@ -16,14 +16,16 @@ b) Aquando da aprovação em curso de formação específico ou da aquisição d
 
 6 - Sem prejuízo do disposto no número seguinte, a falta de acordo com um candidato determina a negociação com o que se lhe siga na ordenação final dos candidatos, não podendo ser proposto ao candidato subsequente na ordenação posicionamento remuneratório superior ao máximo proposto e não aceite por qualquer dos candidatos que o antecedam naquela ordenação.
 
-7 - O empregador público não pode propor a primeira posição remuneratória ao candidato que seja titular de licenciatura ou de grau académico superior quando esteja em causa o recrutamento de trabalhador para posto de trabalho com conteúdo funcional correspondente ao da carreira geral de técnico superior.
+7 - (Revogado.)
 
-8 - O empregador público não pode propor posição inferior à 4.ª posição remuneratória ao candidato que seja titular de grau académico de doutor quando esteja em causa o recrutamento de trabalhador para posto de trabalho com conteúdo funcional correspondente ao da carreira geral de técnico superior.
+8 -O empregador público não pode propor posição inferior à 3.ª posição remuneratória ao candidato que seja titular de grau académico de doutor quando esteja em causa o recrutamento de trabalhador para posto de trabalho com conteúdo funcional correspondente ao da carreira geral de técnico superior.
 
 9 - Após o encerramento do procedimento concursal, a documentação relativa ao respetivo processo negocial é pública e de livre acesso.
 
 10 - O disposto nos números anteriores pode ser aplicável, mediante lei especial, quando esteja em causa posto de trabalho relativamente ao qual a modalidade do vínculo de emprego público seja a nomeação.
 
 11 - Não dispondo da faculdade prevista no número anterior, o posicionamento do trabalhador nomeado tem lugar na ou numa das posições remuneratórias da categoria que tenham sido publicitadas.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 13/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685), produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2022 - Diário da República n.º 143/2022, Série I de 2022-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2022-186663181), produz efeitos a partir de 2022-01-01

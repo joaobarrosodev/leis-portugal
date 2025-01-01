@@ -6,4 +6,6 @@
 
 3 - O disposto no número anterior tem como limite a posição remuneratória máxima para a qual tenham alterado o seu posicionamento os trabalhadores que, no âmbito do mesmo universo, se encontrem ordenados superiormente.
 
-4 - As alterações do posicionamento remuneratório previstas no presente artigo são fundamentadas e tornadas públicas, com o teor integral da respetiva fundamentação e do parecer do Conselho Coordenador da Avaliação ou do órgão com competência equiparada, por publicação na 2.ª série do Diário da República, por afixação no órgão ou serviço e por divulgação em página eletrónica, sendo ainda aplicável o disposto no n.º 8 do artigo anterior.
+4 - As alterações do posicionamento remuneratório previstas no presente artigo são fundamentadas e tornadas públicas, com o teor integral da respetiva fundamentação e do parecer do Conselho Coordenador da Avaliação ou do órgão com competência equiparada, por publicação na 2.ª série do Diário da República, por afixação no órgão ou serviço e por divulgação em página eletrónica, sendo ainda aplicável o disposto no n.º 9 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
