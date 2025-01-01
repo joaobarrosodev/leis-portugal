@@ -186,6 +186,8 @@
 
 [Artigo 63.º-A — Levantamento de valores](anexo-i/artigo-0063-a.md)
 
+[Artigo 63.º-B — Transmissão de dados entre o Instituto dos Registos e do Notariado, I. P., a Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., e a Autoridade Tributária e Aduaneira](anexo-i/artigo-0063-b.md)
+
 [Artigo 64.º — Cheques](anexo-i/artigo-0064.md)
 
 [Artigo 65.º — Letras e livranças](anexo-i/artigo-0065.md)
