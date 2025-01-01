@@ -2,7 +2,7 @@
 
 1 - O direito à componente base da prestação suspende-se quando se verifique uma das seguintes situações:
 
-a) No termo da validade do atestado médico de incapacidade multiúso, salvo se o titular apresentar comprovativo de que requereu a reavaliação até 180 dias antes daquela data ou se se encontrava impossibilitado por motivos de doença de requerer a reavaliação durante aquele período ou em período posterior;
+a) No termo da validade do atestado médico de incapacidade multiúso, salvo se o titular apresentar comprovativo de que requereu a reavaliação até 90 dias antes daquela data ou se se encontrava impossibilitado por motivos de doença de requerer a reavaliação durante aquele período ou em período posterior;
 
 b) O titular da prestação deixe de ter residência habitual em Portugal se for cidadão nacional ou deixe de ter residência legal em Portugal se for cidadão estrangeiro ou apátrida;
 
@@ -27,5 +27,7 @@ d) Institucionalização em equipamento social financiado pelo Estado ou em fam�
 3 - A suspensão do direito à prestação, nos termos dos números anteriores, não prejudica a sua retoma, oficiosamente ou por solicitação do interessado, quando se voltem a verificar os condicionalismos de atribuição.
 
 4 - A suspensão e a retoma da prestação têm lugar no mês seguinte àquele em que a entidade gestora competente da segurança social tem conhecimento dos factos que determinaram aquelas situações, ou do pedido de retoma apresentado pelo interessado.
+
+> Alterado pelo/a Artigo 327.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 39/2017 - Diário da República n.º 224/2017, Série I de 2017-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2017-114223835), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
