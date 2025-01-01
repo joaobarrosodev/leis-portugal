@@ -7,3 +7,5 @@
 3 - Com excepção do avaliado, todos os intervenientes no processo de avaliação bem como os que, em virtude do exercício das suas funções, tenham conhecimento do mesmo ficam sujeitos ao dever de sigilo.
 
 4 - O acesso à documentação relativa ao SIADAP-RAM 3 subordina-se ao disposto no Código do Procedimento Administrativo e à legislação relativa ao acesso a documentos administrativos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2024/M - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099), em vigor a partir de 2025-01-01

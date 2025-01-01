@@ -12,4 +12,6 @@ c) «Objectivo não atingido», a que corresponde uma pontuação de 1.
 
 3 - Embora com desempenho efectivo, sempre que se verifique a impossibilidade de prosseguir alguns objectivos previamente fixados, devido a condicionantes estranhas ao controlo dos intervenientes, e não tenha sido possível renegociar novos objectivos, a avaliação deve decorrer relativamente a outros objectivos que não tenham sido prejudicados por aqueles condicionantes, sendo a respectiva ponderação distribuída pelos restantes.
 
-4 - A avaliação dos resultados obtidos em objectivos de responsabilidade partilhada previstos no n.º 3 do artigo anterior é, em regra, idêntica para todos os trabalhadores neles envolvidos, podendo, mediante opção fundamentada do avaliador, ser feita avaliação diferenciada consoante o contributo de cada trabalhador.
+4 - A avaliação dos resultados obtidos em objetivos de responsabilidade partilhada previstos no n.º 4 do artigo anterior é, em regra, idêntica para todos os trabalhadores neles envolvidos, podendo, mediante opção fundamentada do avaliador, ser feita avaliação diferenciada consoante o contributo de cada trabalhador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 23/2024/M - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099), em vigor a partir de 2025-01-01

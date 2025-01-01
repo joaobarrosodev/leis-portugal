@@ -4,18 +4,20 @@
 
 a) A que lhe sejam garantidos os meios e condições necessários ao seu desempenho em harmonia com os objectivos e resultados que tenha contratualizado;
 
-b) À avaliação do seu desempenho;
+b) À avaliação do seu desempenho, no prazo legalmente fixado;
 
 c) Ao acesso ao material utilizado no seu processo de avaliação, designadamente o referido no n.º 2 do artigo anterior e os indicadores de medida utilizados.
 
 2 - Constituem deveres do avaliado:
 
-a) Proceder à respectiva auto-avaliação, como garantia de envolvimento activo e responsabilização no processo de avaliação;
+a) Contratualizar com o avaliador os objetivos e as competências que constituem parâmetros de avaliação e respetivos indicadores de medida;
 
-b) Negociar com o avaliador a fixação dos objectivos e das competências que constituem parâmetros de avaliação e respectivos indicadores de medida.
+b) Proceder à respetiva autoavaliação com garantia de envolvimento ativo e responsabilização no processo avaliativo.
 
-3 - Os dirigentes dos serviços são responsáveis pela aplicação e divulgação aos avaliados, em tempo útil, do sistema de avaliação, garantindo o cumprimento dos seus princípios e a diferenciação do mérito.
+3 - Os dirigentes dos serviços são responsáveis pela aplicação e divulgação do sistema de avaliação aos avaliados, nos prazos legalmente fixados, garantindo o cumprimento dos seus princípios e diferenciação do mérito.
 
 4 - É garantido aos avaliados o conhecimento dos objectivos, fundamentos, conteúdo e funcionamento do sistema de avaliação.
 
 5 - É garantido ao avaliado o direito de reclamação, de recurso e de impugnação jurisdicional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 23/2024/M - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099), em vigor a partir de 2025-01-01

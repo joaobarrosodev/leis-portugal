@@ -7,3 +7,5 @@ a) Os objectivos a atingir por cada trabalhador devem ser acordados entre avalia
 b) A identificação de resultados de aperfeiçoamento e desenvolvimento individual do trabalhador é obrigatória num dos objectivos, quando resulte de diagnóstico efectuado no âmbito de avaliação do desempenho classificado como Desempenho inadequado;
 
 c) Os objectivos de aperfeiçoamento e desenvolvimento do trabalhador podem ser de âmbito relacional, de atitudes ou de aquisição de competências técnicas e de métodos de trabalho.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2024/M - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099), em vigor a partir de 2025-01-01

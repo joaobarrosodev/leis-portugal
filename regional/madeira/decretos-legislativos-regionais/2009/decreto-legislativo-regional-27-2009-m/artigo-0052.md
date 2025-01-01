@@ -12,8 +12,14 @@ d)  Avaliar os trabalhadores diretamente subordinados, assegurando a correta apl
 
 e) Ponderar as expectativas dos trabalhadores no processo de identificação das respectivas necessidades de desenvolvimento;
 
-f) Fundamentar as avaliações de Desempenho relevante e Desempenho inadequado, para os efeitos previstos na presente lei.
+f) Fundamentar as avaliações de desempenho de muito bom, bom e inadequado, para os efeitos previstos no presente diploma;
+
+g) Remeter os contributos escritos adequados a uma efetiva e justa avaliação do dirigente máximo ou ao novo avaliador, nos termos previstos no artigo 39.º-B.
 
 2 - O superior hierárquico imediato deve recolher e registar os contributos que reputar adequados e necessários a uma justa avaliação, designadamente quando existam trabalhadores com responsabilidade efectiva de acompanhamento e orientação sobre o trabalho desenvolvido pelos avaliados.
+
+3 - A ausência ou impedimento de avaliador direto não constitui fundamento para não avaliar o trabalhador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 23/2024/M - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2015/M - Diário da República n.º 248/2015, Série I de 2015-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2015-72942084), em vigor a partir de 2015-12-22

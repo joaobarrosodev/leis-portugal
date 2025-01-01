@@ -13,3 +13,5 @@ b) A análise do impacto do desempenho, designadamente para efeitos de reconheci
 4 - No caso de o avaliador decidir manter a proposta anteriormente formulada, deve apresentar fundamentação adequada perante o conselho coordenador da avaliação.
 
 5 - No caso de o conselho coordenador da avaliação não acolher a proposta apresentada nos termos do número anterior, estabelece a proposta final de avaliação, que transmite ao avaliador, para que este dela dê conhecimento ao avaliado e remeta, por via hierárquica, para homologação.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 23/2024/M - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099), em vigor a partir de 2025-01-01

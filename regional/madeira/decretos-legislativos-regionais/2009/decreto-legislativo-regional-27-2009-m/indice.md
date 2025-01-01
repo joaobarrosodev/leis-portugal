@@ -48,6 +48,8 @@
 
 [Artigo 17.º — Expressão qualitativa da avaliação](artigo-0017.md)
 
+[Artigo 17.º-A — Reconhecimento da distinção de excelente](artigo-0017-a.md)
+
 [Artigo 18.º — Distinção de mérito](artigo-0018.md)
 
 [Artigo 19.º — Hetero-avaliação](artigo-0019.md)
@@ -62,6 +64,8 @@
 
 [Artigo 23.º — Efeitos da avaliação](artigo-0023.md)
 
+[Artigo 23.º-A — Efeitos da distinção de excelência](artigo-0023-a.md)
+
 [Artigo 24.º — Efeitos da distinção de mérito](artigo-0024.md)
 
 ## Título III — Subsistema de avaliação do desempenho dos dirigentes da administração regional autónoma da Madeira (SIADAP-RAM 2)
@@ -70,9 +74,11 @@
 
 [Artigo 25.º — Periodicidade](artigo-0025.md)
 
+[Artigo 25.º-A — Intervenientes](artigo-0025-a.md)
+
 ### Capítulo II — Avaliação do desempenho dos dirigentes superiores e dirigentes máximos
 
-[Artigo 26.º — Parâmetros de avaliação](artigo-0026.md)
+[Artigo 26.º — Avaliação global](artigo-0026.md)
 
 [Artigo 27.º — Monitorização intercalar](artigo-0027.md)
 
@@ -80,7 +86,7 @@
 
 [Artigo 29.º — Avaliadores](artigo-0029.md)
 
-[Artigo 30.º — Efeitos](artigo-0030.md)
+[Artigo 30.º — Avaliação e efeitos](artigo-0030.md)
 
 ### Capítulo III — Avaliação do desempenho dos dirigentes intermédios
 
@@ -110,6 +116,10 @@
 
 [Artigo 39.º — Requisitos funcionais para avaliação](artigo-0039.md)
 
+[Artigo 39.º-A — Requisitos funcionais para avaliação no ano de ingresso na Administração Pública ou integração em carreira diferente](artigo-0039-a.md)
+
+[Artigo 39.º-B — Sucessão de avaliadores](artigo-0039-b.md)
+
 [Artigo 40.º — Ponderação curricular](artigo-0040.md)
 
 [Artigo 41.º — Publicidade](artigo-0041.md)
@@ -117,6 +127,10 @@
 #### Secção II — Metodologia de avaliação
 
 [Artigo 42.º — Parâmetros de avaliação](artigo-0042.md)
+
+[Artigo 42.º-A — Avaliação por competências](artigo-0042-a.md)
+
+[Artigo 42.º-B — Contratualização dos parâmetros](artigo-0042-b.md)
 
 [Artigo 43.º — Resultados](artigo-0043.md)
 
@@ -127,6 +141,8 @@
 [Artigo 46.º — Avaliação das competências](artigo-0046.md)
 
 [Artigo 47.º — Avaliação final](artigo-0047.md)
+
+[Artigo 47.º-A — Critérios de desempate](artigo-0047-a.md)
 
 [Artigo 48.º — Reconhecimento de excelência](artigo-0048.md)
 
@@ -140,7 +156,7 @@
 
 ### Capítulo II — Intervenientes no processo de avaliação
 
-[Artigo 51.º — Sujeitos](artigo-0051.md)
+[Artigo 51.º — Intervenientes](artigo-0051.md)
 
 [Artigo 52.º — Avaliador](artigo-0052.md)
 
@@ -160,9 +176,11 @@
 
 [Artigo 59.º — Auto-avaliação e avaliação](artigo-0059.md)
 
-[Artigo 60.º — Harmonização de propostas de avaliação](artigo-0060.md)
+[Artigo 60.º — Reunião do conselho coordenador da avaliação](artigo-0060.md)
 
 [Artigo 61.º — Reunião de avaliação](artigo-0061.md)
+
+[Artigo 61.º-A — Controlo do cumprimento da contratualização dos parâmetros de avaliação](artigo-0061-a.md)
 
 [Artigo 62.º — Contratualização dos parâmetros](artigo-0062.md)
 
