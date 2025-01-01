@@ -4,7 +4,7 @@ No que respeita a medicamentos derivados do sangue ou plasma humanos e em derrog
 
 Para efeitos do presente anexo:
 
-— O dossier matéria-prima do plasmática constitui uma documentação individual, separada do dossier de pedido de introdução no mercado, que fornece todas as informações relevantes e detalhadas sobre as características do plasma humano integral utilizado como substância de base e/ou matéria-prima para o fabrico das subfracções ou fracções intermediárias, dos componentes do excipiente e das substância(s) activa(s) que fazem parte dos medicamentos ou dispositivos médicos referidos na Directiva 2000/70/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2000, que altera a Directiva 93/42/CEE do Conselho em relação aos dispositivos que integram derivados estáveis do sangue ou do plasma humanos ([^27^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0027)).
+— O dossier matéria-prima do plasmática constitui uma documentação individual, separada do dossier de pedido de introdução no mercado, que fornece todas as informações relevantes e detalhadas sobre as características do plasma humano integral utilizado como substância de base e/ou matéria-prima para o fabrico das subfracções ou fracções intermediárias, dos componentes do excipiente e das substância(s) activa(s) que fazem parte dos medicamentos ou dispositivos médicos referidos na Directiva 2000/70/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2000, que altera a Directiva 93/42/CEE do Conselho em relação aos dispositivos que integram derivados estáveis do sangue ou do plasma humanos ([^27^](http://publications.europa.eu/resource/cellar/d105edf6-c200-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0027)).
 
 — Todos os centros ou instalações de fraccionamento/tratamento do plasma humano prepararão e conservarão actualizado o conjunto de informações pormenorizadas relevantes referidas no dossier da matéria-prima do plasmática.
 
@@ -14,7 +14,7 @@ Para efeitos do presente anexo:
 
 — Todos os dossiers de autorização de introdução no mercado relativos a um componente derivado do plasma humano devem referir-se ao dossier damatéria-prima plasmática que corresponde ao plasma utilizado como substância de base/matéria prima.
 
-De acordo com o disposto no artigo 109.º, com a última redacção que lhe foi dada pela Directiva 2002/98/CE ([^28^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0028)), que se refere aos requisitos respeitantes aos dadores e à análise das dádivas, o dossier da matéria-prima plasmática deve incluir informações sobre o plasma utilizado como substância de base/matéria-prima, nomeadamente:
+De acordo com o disposto no artigo 109.º, com a última redacção que lhe foi dada pela Directiva 2002/98/CE ([^28^](http://publications.europa.eu/resource/cellar/d105edf6-c200-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0028)), que se refere aos requisitos respeitantes aos dadores e à análise das dádivas, o dossier da matéria-prima plasmática deve incluir informações sobre o plasma utilizado como substância de base/matéria-prima, nomeadamente:
 
 (1) Origem do plasma
 
@@ -48,7 +48,7 @@ De acordo com o disposto no artigo 109.º, com a última redacção que lhe foi 
 
 — O dossier da matéria-prima plasmática será actualizado e sujeito a nova certificação anualmente.
 
-— Quaisquer alterações introduzidas posteriormente aos termos do dossier damatéria-prima plasmática devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º 542/95 da Comissão, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CEE) n.º 2309/93 de 22 de Julho de 1993 do Conselho, que estabelece procedimentos comunitários de autorização e fiscalização de medicamentos de uso humano e veterinário e institui uma Agência Europeia de Avaliação dos Medicamentos ([^29^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0029)). As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º 1085/2003.
+— Quaisquer alterações introduzidas posteriormente aos termos do dossier damatéria-prima plasmática devem seguir o procedimento de avaliação previsto no Regulamento (CE) n.º 542/95 da Comissão, relativo à análise da alteração dos termos das autorizações de introdução no mercado de medicamentos abrangidas pelo Regulamento (CEE) n.º 2309/93 de 22 de Julho de 1993 do Conselho, que estabelece procedimentos comunitários de autorização e fiscalização de medicamentos de uso humano e veterinário e institui uma Agência Europeia de Avaliação dos Medicamentos ([^29^](http://publications.europa.eu/resource/cellar/d105edf6-c200-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0029)). As condições para a avaliação dessas alterações estão dispostas no Regulamento (CE) n.º 1085/2003.
 
 — Numa segunda fase, no seguimento das disposições dos primeiro, segundo, terceiro e quarto travessões, a autoridade competente que concederá ou concedeu a autorização de introdução no mercado terá em conta a certificação, a nova certificação ou a alteração do dossier da matéria-prima do plasmática relativas ao(s) medicamento(s) em causa.
 

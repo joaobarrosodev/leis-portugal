@@ -2,7 +2,7 @@
 
 Deve apresentar-se uma descrição do sistema de rastreabilidade que o titular da autorização de introdução no mercado deve criar e manter para assegurar a rastreabilidade do medicamento em causa e dos respectivos materiais de base e matérias-primas, incluindo todas as substâncias que entram em contacto com as células ou tecidos que possa conter, ao longo do seu percurso desde a origem, passando pelo fabrico, embalagem, armazenagem e transporte, até à entrega ao hospital, à instituição ou ao consultório particular onde o medicamento é utilizado.
 
-O sistema de rastreabilidade deve caracterizar-se pela complementaridade e pela compatibilidade com os requisitos estabelecidos na Directiva 2004/23/CE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0030)), no que respeita às células e aos tecidos de origem humana com excepção de células sanguíneas, e na Directiva 2002/98/CE, no que respeita às células sanguíneas humanas.
+O sistema de rastreabilidade deve caracterizar-se pela complementaridade e pela compatibilidade com os requisitos estabelecidos na Directiva 2004/23/CE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/d105edf6-c200-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0030)), no que respeita às células e aos tecidos de origem humana com excepção de células sanguíneas, e na Directiva 2002/98/CE, no que respeita às células sanguíneas humanas.
 
 O medicamento acabado consiste numa ou mais sequências do ácido nucleico ou microrganismo(s) ou vírus geneticamente modificado(s) formulados no seu recipiente primário final para a utilização médica prevista. O medicamento acabado pode ser combinado com um dispositivo médico ou dispositivo médico implantável activo.
 
@@ -90,9 +90,9 @@ Deve apresentar-se informação relativa ao dispositivo médico ou dispositivo m
 
 a) Informação sobre a escolha do dispositivo médico ou do dispositivo médico implantável activo e a função a que se destina, bem como uma demonstração da compatibilidade do dispositivo com outros componentes do medicamento.
 
-b) Demonstração da conformidade do dispositivo médico com os requisitos essenciais estabelecidos no anexo I da Directiva 93/42/CEE do Conselho ([^31^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0031)), ou da conformidade do dispositivo médico implantável activo com os requisitos essenciais estabelecidos no anexo 1 da Directiva 90/385/CEE do Conselho ([^32^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0032)).
+b) Demonstração da conformidade do dispositivo médico com os requisitos essenciais estabelecidos no anexo I da Directiva 93/42/CEE do Conselho ([^31^](http://publications.europa.eu/resource/cellar/d105edf6-c200-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0031)), ou da conformidade do dispositivo médico implantável activo com os requisitos essenciais estabelecidos no anexo 1 da Directiva 90/385/CEE do Conselho ([^32^](http://publications.europa.eu/resource/cellar/d105edf6-c200-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0032)).
 
-c) Se for caso disso, a demonstração da conformidade do dispositivo médico ou do dispositivo médico implantável com os requisitos em matéria de EEB/EET estabelecidos na Directiva 2003/32/CE da Comissão ([^33^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0033)).
+c) Se for caso disso, a demonstração da conformidade do dispositivo médico ou do dispositivo médico implantável com os requisitos em matéria de EEB/EET estabelecidos na Directiva 2003/32/CE da Comissão ([^33^](http://publications.europa.eu/resource/cellar/d105edf6-c200-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0033)).
 
 d) Se for caso disso, os resultados de qualquer avaliação do dispositivo médico ou do dispositivo médico implantável activo por um organismo notificado em conformidade com a Directiva 93/42/CEE ou a Directiva 90/385/CEE.
 
