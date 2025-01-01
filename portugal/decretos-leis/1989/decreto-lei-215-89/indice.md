@@ -68,7 +68,7 @@
 
 [Artigo 15.º — Transmissão dos benefícios fiscais](anexo/artigo-0015.md)
 
-[Artigo 15.º-A — Divulgação da utilização de benefícios fiscais](anexo/artigo-0015-a.md)
+[Artigo 15.º-A — Divulgação da despesa fiscal](anexo/artigo-0015-a.md)
 
 ## Parte II — Benefícios fiscais com carácter estrutural
 
