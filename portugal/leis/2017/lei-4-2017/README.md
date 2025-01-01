@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-01-16 | Lei n.º 4/2017 |
+| 2025-01-01 | Lei n.º 45-A/2024 |
