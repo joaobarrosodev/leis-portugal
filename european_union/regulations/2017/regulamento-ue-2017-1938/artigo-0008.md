@@ -1,7 +1,5 @@
 ###### Artigo 8.º — Elaboração dos planos preventivos de ação e dos planos de emergência
 
-1. As medidas destinadas a garantir a segurança do aprovisionamento de gás constantes dos planos preventivos de ação e dos planos de emergência são claramente definidas, transparentes, proporcionadas, não discriminatórias e verificáveis, não distorcem indevidamente a concorrência, não obstam ao funcionamento eficaz do mercado interno do gás nem põem em perigo a segurança do aprovisionamento de gás dos outros Estados-Membros ou da União.
-
 2.
 
 Após consulta às empresas de gás natural, às organizações relevantes representativas dos interesses dos clientes domésticos e industriais de gás, incluindo os produtores de eletricidade, aos operadores de redes de transporte de eletricidade e à entidade reguladora nacional, caso esta não seja a autoridade competente, a autoridade competente de cada Estado-Membro estabelece:
@@ -14,7 +12,7 @@ b) Um plano de emergência que inclua as medidas a tomar para eliminar ou atenua
 
 Os capítulos regionais são elaborados conjuntamente por todos os Estados-Membros do grupo de risco antes de serem integrados nos respetivos planos nacionais. A Comissão age como facilitadora de modo a permitir que os capítulos regionais reforcem coletivamente a segurança do aprovisionamento de gás da União, que não deem origem a qualquer tipo de contradição e a que superem eventuais obstáculos à cooperação.
 
-Os capítulos regionais incluem medidas regionais transfronteiriças adequadas e eficazes, nomeadamente em relação ao GNL, sob reserva do acordo entre os Estados-Membros que executam as medidas de um mesmo grupo de risco ou de grupos de risco diferentes afetados pela medida, com base na simulação a que se refere o artigo 7.º, n.º 1, e na avaliação comum dos riscos.
+Os capítulos regionais incluem medidas regionais transfronteiriças adequadas e eficazes, nomeadamente em relação ao armazenamento de gás e ao GNL, sob reserva do acordo entre os Estados-Membros que executam as medidas de um mesmo grupo de risco ou de grupos de risco diferentes afetados pela medida, com base na simulação a que se refere o artigo 7.º, n.º 1, e na avaliação comum dos riscos.
 
 4. As autoridades competentes informam periodicamente o GCG sobre os progressos realizados na elaboração e adoção dos planos preventivos de ação e dos planos de emergência, e especialmente dos capítulos regionais. Em especial, as autoridades competentes acordam num mecanismo de cooperação para a elaboração dos planos preventivos de ação e dos planos de emergência, incluindo a troca de projetos de planos. As autoridades competentes comunicam informações ao GCG sobre esse mecanismo de cooperação acordado, 16 meses antes do final do prazo para o acordo relativo a esses planos e às atualizações desses planos.
 

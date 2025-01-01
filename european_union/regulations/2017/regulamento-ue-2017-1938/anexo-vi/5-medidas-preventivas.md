@@ -14,6 +14,8 @@ iii) o seu impacto nos clientes.
 
 — Medidas para diversificar as vias e fontes de aprovisionamento de gás,
 
+— Medidas para prevenir o açambarcamento de capacidade,
+
 — Medidas para proteger as infraestruturas essenciais relevantes para fins de segurança do aprovisionamento no que se refere ao controlo por entidades de países terceiros (incluindo, quando relevante, legislação geral ou setorial de exame de investimentos, direitos especiais para determinados acionistas, etc.);
 
 b) Descreva outras medidas adotadas por outros motivos que não sejam a avaliação dos riscos, mas com um impacto positivo na segurança do aprovisionamento do Estado-Membro do(s) grupo(s) de risco pertinente;

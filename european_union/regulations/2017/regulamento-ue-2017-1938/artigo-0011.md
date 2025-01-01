@@ -42,6 +42,22 @@ O Estados-Membros tomam essas medidas tendo por base a avaliação de risco.
 
 As centrais elétricas a gás a que se refere o primeiro parágrafo são claramente identificadas, juntamente com os eventuais volumes de gás que ficariam sujeitos a essa medida, e incluídas nas secções regionais dos planos preventivos de ação e dos planos de emergência. A sua identificação é realizada em estreita colaboração com os operadores de redes de transporte da rede elétrica e da rede de gás do Estado-Membro em causa.
 
+7-A.
+
+Em derrogação do artigo 6.º, n.^os^ 1, 2 e 3, do artigo 6.º-B, n.º 1, terceiro parágrafo, alínea a), do artigo 6.º-C, n.º 2, segundo parágrafo, alínea b), e do artigo 10.º, n.º 1, alínea l), os Estados-Membros podem, a título excecional, decidir tomar medidas temporárias para reduzir o consumo não essencial de gás dos clientes protegidos, em particular quando for declarado um dos níveis de crise previstos no n.º 1 do presente artigo ou for declarada uma emergência a nível regional ou da União nos termos do artigo 12.º. Essas medidas temporárias devem limitar-se ao consumo não essencial de gás e ter em conta os seguintes elementos:
+
+a) O impacto de uma perturbação em cadeias de abastecimento essenciais para a sociedade;
+
+b) Os possíveis impactos negativos noutros Estados-Membros, em especial em cadeias de abastecimento de setores a jusante essenciais para a sociedade;
+
+c) Os potenciais danos duradouros causados a instalações industriais;
+
+d) As possibilidades de reduzir o consumo e substituir produtos na União.
+
+Essas medidas excecionais só podem ser tomadas após as autoridades competentes terem procedido a uma avaliação das condições para determinar essas quantidades não essenciais de gás.
+
+Em resultado das medidas referidas no primeiro parágrafo do presente número, deve ser evitada a redução do consumo não essencial de gás dos clientes vulneráveis, como definidos pelos Estados-Membros em conformidade com o artigo 26.º da Diretiva (UE) 2024/1788.
+
 8. A Comissão verifica, o mais rapidamente possível, mas em qualquer caso no prazo de cinco dias após a receção das informações referidas no n.º 2 por parte da autoridade competente, se a declaração de emergência se justifica nos termos do n.º 1, alínea c), e se as medidas tomadas seguem tanto quanto possível as ações previstas no plano de emergência, e não impõem um ónus indevido às empresas de gás natural e cumprem o disposto no n.º 6. A Comissão, a pedido de uma outra autoridade competente, de empresas de gás natural ou por sua própria iniciativa, pode solicitar à autoridade competente que altere as medidas se forem contrárias às condições referidas na primeira frase do presente número. A Comissão pode igualmente solicitar à autoridade competente que revogue a declaração de emergência, caso conclua que a declaração de emergência não se justifica ou deixou de se justificar nos termos do n.º 1, alínea c).
 
 No prazo de três dias a contar da notificação do pedido da Comissão, a autoridade competente altera as medidas e notifica a Comissão desse facto ou informa-a das razões por que não está de acordo com o pedido. Nesse caso, a Comissão pode, no prazo de três dias a contar da receção da informação, alterar ou retirar o seu pedido ou, a fim de examinar a questão, convocar a autoridade competente ou, quando adequado, as autoridades competentes em causa e, se entender necessário, o GCG. A Comissão expõe pormenorizadamente os motivos que a levaram a solicitar a alteração da ação. A autoridade competente tem plenamente em conta a posição da Comissão. Caso a decisão definitiva da autoridade competente divirja da posição da Comissão, a autoridade competente expõe os motivos da sua decisão.

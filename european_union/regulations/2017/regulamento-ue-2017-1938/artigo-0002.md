@@ -2,8 +2,6 @@
 
 Para efeitos do presente regulamento, são aplicáveis as seguintes definições:
 
-1) «Segurança» significa segurança, na aceção do artigo 2.º, ponto 32, da Diretiva 2009/73/CE;
-
 2) «Cliente» significa cliente, na aceção do artigo 2.º, ponto 24, da Diretiva 2009/73/CE;
 
 3) «Cliente doméstico» significa cliente doméstico, na aceção do artigo 2.º, ponto 25, da Diretiva 2009/73/CE;
@@ -82,4 +80,6 @@ a) Adquirido, gerido e armazenado no subsolo por operadores de rede de transport
 
 b) Despachado apenas caso tal seja necessário para manter a rede em funcionamento em condições seguras e fiáveis, em conformidade com o artigo 13.º da Diretiva 2009/73/CE e com os artigos 8.º e 9.º do Regulamento (UE) 312/2014;
 
-31) «Instalação de armazenamento subterrâneo de gás», uma instalação de armazenamento, na aceção do artigo 2.º, ponto 9, da Diretiva 2009/73/CE, que é utilizada para o armazenamento de gás natural e incluindo de reservas de compensação e que está ligada a uma rede de transporte ou de distribuição, excluindo as instalações de armazenamento esféricas ou de armazenamento na rede (linepack) à superfície.
+31) «Instalação de armazenamento subterrâneo de gás», uma instalação de armazenamento, na aceção do artigo 2.º, ponto 9, da Diretiva 2009/73/CE, que é utilizada para o armazenamento de gás natural e incluindo de reservas de compensação e que está ligada a uma rede de transporte ou de distribuição, excluindo as instalações de armazenamento esféricas ou de armazenamento na rede (linepack) à superfície;
+
+32) «Gás» significa gás natural na aceção do artigo 2.º, ponto 1), da Diretiva (UE) 2024/1788 ([^1^](http://publications.europa.eu/resource/cellar/b4163f2a-c225-11ef-91ed-01aa75ed71a1.0021.02/DOC_1#E0001)).

@@ -12,7 +12,7 @@ c) As medidas, os volumes e as capacidades necessários para satisfazer as norma
 
 d) As obrigações impostas às empresas de gás natural, às empresas de eletricidade, quando adequado, e a outros organismos relevantes suscetíveis de terem um impacto na segurança do aprovisionamento de gás, tais como as obrigações relativas à segurança do funcionamento da rede de gás;
 
-e) As outras medidas preventivas destinadas a enfrentar os riscos identificados na avaliação dos riscos, como as relacionadas com a necessidade de reforçar as interligações entre Estados-Membros vizinhos, de melhorar a eficiência energética, de reduzir a procura de gás e a possibilidade de diversificar as vias e fontes de aprovisionamento de gás, bem como a utilização regional das capacidades existentes de armazenamento e de GNL, quando adequado, de modo a manter o aprovisionamento de gás a todos os clientes na medida do possível;
+e) As outras medidas preventivas destinadas a enfrentar os riscos identificados na avaliação dos riscos, como as relacionadas com a necessidade de reforçar as interligações entre Estados-Membros vizinhos, de melhorar a eficiência energética, de prevenir o açambarcamento de capacidade, de reduzir a procura de gás e a possibilidade de diversificar as vias e fontes de aprovisionamento de gás, bem como a utilização regional das capacidades existentes de armazenamento e de GNL, quando adequado, de modo a manter o aprovisionamento de gás a todos os clientes na medida do possível;
 
 f) As informações sobre o impacto económico, a eficácia e a eficiência das medidas constantes do plano, incluindo as obrigações referidas na alínea k);
 
@@ -24,7 +24,9 @@ i) Os mecanismos a aplicar na cooperação com outros Estados-Membros, incluindo
 
 j) As informações sobre interligações e infraestruturas existentes e futuras, incluindo as que proporcionam acesso ao mercado interno, aos fluxos transfronteiriços, ao acesso transfronteiriço a instalações de armazenamento e a instalações de GNL e a capacidade bidirecional, em especial numa situação de emergência;
 
-k) As informações sobre todas as obrigações de serviço público relacionadas com a segurança do aprovisionamento de gás.
+k) As informações sobre todas as obrigações de serviço público relacionadas com a segurança do aprovisionamento de gás;
+
+l) Informações sobre medidas relacionadas com a cibersegurança, a que se refere o artigo 8.º-A.
 
 Do plano preventivo de ação, podem excluir-se as informações críticas a que se referem as alíneas a), c) e d) do primeiro parágrafo, cuja revelação seja suscetível de pôr em risco a segurança do aprovisionamento de gás;
 

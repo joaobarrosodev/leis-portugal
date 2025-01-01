@@ -20,7 +20,7 @@ Para efeitos do procedimento destinado a disponibilizar ou reforçar a capacidad
 
 5.
 
-Uma proposta para disponibilizar ou melhorar a capacidade bidirecional ou o pedido de concessão ou de prorrogação de uma isenção devem incluir uma análise dos custos-benefícios preparada com base na metodologia prevista no artigo 11.º do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#E0001)) e nos seguintes elementos:
+Uma proposta para disponibilizar ou melhorar a capacidade bidirecional ou o pedido de concessão ou de prorrogação de uma isenção devem incluir uma análise dos custos-benefícios preparada com base na metodologia prevista no artigo 11.º do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b4163f2a-c225-11ef-91ed-01aa75ed71a1.0021.02/DOC_1#E0002)) e nos seguintes elementos:
 
 a) Numa avaliação da procura do mercado;
 
