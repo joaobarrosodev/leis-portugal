@@ -24,9 +24,9 @@ f) As autoridades competentes a que se refere o artigo 67.º da Diretiva (UE) n.
 
 g) As autoridades competentes a que se refere o artigo 22.º do Regulamento (UE) n.º 596/2014;
 
-h) A Autoridade Europeia dos Valores Mobiliários e dos Mercados criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/4ef59348-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_2#E0010));
+h) A Autoridade Europeia dos Valores Mobiliários e dos Mercados criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0010));
 
-i) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4ef59348-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_2#E0011));
+i) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0011));
 
 j) As autoridades de supervisão nacionais competentes;
 
@@ -50,7 +50,7 @@ O presente artigo não impede o administrador central e os administradores nacio
 
 6. As entidades que tenham recebido dados nas condições acima descritas partilham com o administrador central, se considerarem necessário, as suas conclusões gerais sobre as implicações jurídicas ou técnicas das transações que envolvam licenças de emissão, incluindo considerações gerais que permitam compreender melhor as implicações jurídicas dos processos analisados e contribuir para a evolução das políticas, sem fazer referência a dados de contas ou transações individuais.
 
-7. A Europol obtém acesso permanente, só de leitura, aos dados armazenados no Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄** para efeitos do artigo 18.º do Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4ef59348-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_2#E0012)). A Europol mantém a Comissão informada da utilização que fizer dos dados.
+7. A Europol obtém acesso permanente, só de leitura, aos dados armazenados no Registo da União [**►M2**](http://publications.europa.eu/resource/celex/32023R1642) —————**◄** para efeitos do artigo 18.º do Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0012)). A Europol mantém a Comissão informada da utilização que fizer dos dados.
 
 8. Os administradores nacionais disponibilizam, por meios protegidos, a todos os outros administradores nacionais e ao administrador central, o nome, a nacionalidade e a data e local de nascimento das pessoas a quem tenham recusado a abertura de uma conta em conformidade com o artigo 19.º, n.º 2, alíneas a), b) e c), ou cuja nomeação como representante autorizado tenham recusado em conformidade com o artigo 21.º, n.º 5, alíneas a) e b), bem como o nome, a nacionalidade e a data de nascimento dos titulares e dos representantes autorizados das contas às quais tenha sido suspenso o acesso em conformidade com o artigo 30.º, n.º 1, alínea c), n.º 2, alínea a), n.º 3, alíneas a) e b), e n.º 4, ou das contas que tenham sido encerradas em conformidade com o artigo 28.º. Os administradores nacionais asseguram que as informações são atualizadas e deixam de ser partilhadas quando os motivos que dão origem à partilha deixarem de se verificar. As informações não podem ser partilhadas durante mais de cinco anos.
 
