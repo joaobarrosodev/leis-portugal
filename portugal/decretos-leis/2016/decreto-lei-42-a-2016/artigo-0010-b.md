@@ -32,4 +32,6 @@ m) Manter por um período nunca inferior a seis anos após o termo dos programas
 
 3 - Sempre que seja suscitada qualquer questão de conformidade dos apoios com as normas de direito europeu e nacional da concorrência, o acompanhamento da decisão e do procedimento de atribuição de financiamento é efetuado pela Direção-Geral dos Assuntos Europeus.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 122/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), em vigor a partir de 2025-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 114/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959), em vigor a partir de 2021-12-16, produz efeitos a partir de 2022-01-01

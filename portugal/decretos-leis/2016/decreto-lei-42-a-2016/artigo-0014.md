@@ -3,3 +3,5 @@
 1 - A direção do Fundo é responsável pela implementação de um sistema de controlo interno para prevenir e detetar irregularidades, que seja apto a tomar as medidas corretivas adequadas, bem como por um sistema adequado de verificação da realização dos projetos e das intervenções e de validação das despesas, de modo a contribuir para a concretização dos objetivos de auditoria.
 
 2 - O sistema mencionado no número anterior deve definir as regras de avaliação formal e final de cada projeto, e de qualificação e quantificação dos impactos positivos e negativos do mesmo, quando aplicável.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 122/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), em vigor a partir de 2025-01-01
