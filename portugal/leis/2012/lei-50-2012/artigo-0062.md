@@ -42,13 +42,15 @@ c) Previsão das disponibilidades orçamentais necessárias, nos termos da Lei n
 
 14 - O disposto na alínea a) do n.º 1 não é aplicável às empresas locais que exercem, a título principal, as atividades de ensino e formação profissional.
 
-15 - O disposto no n.º 1 não é aplicável às empresas locais que exercem, a título principal, as atividades de gestão de equipamentos e prestação de serviços na área da cultura, da educação, da ação social, do desporto e da ciência, inovação e tecnologia, nem às empresas que exercem atividades nas áreas da silvicultura e cinegética.
+15 - O disposto no n.º 1 não é aplicável às empresas locais que exercem, a título principal, as atividades de gestão de equipamentos e prestação de serviços na área da cultura, da educação, da habitação social, da ação social, do desporto e da ciência, inovação e tecnologia, nem às empresas que exercem atividades nas áreas da silvicultura e cinegética.
 
 16 - Relativamente às entidades a que se refere o n.º 3 do artigo 58.º, a contagem do decurso dos três anos a que se referem as alíneas a) a d) do n.º 1 só se inicia com a entrada em vigor da Lei n.º 69/2015, de 16 de julho, para todos os efeitos constantes da presente lei.
 
 17 - Numa circunstância de dissolução obrigatória determinada pela presente lei, a transmissão de bens do ativo imobilizado da empresa local para o município, durante o decurso do respetivo período de regularização, não determina a obrigação de efetuar, por parte de qualquer destes intervenientes, regularizações no âmbito do imposto sobre o valor acrescentado, salvo se for comprovado que o direito à dedução foi exercido de forma fraudulenta ou abusiva.
 
 18 - Os trabalhadores que foram ou venham a ser integrados no mapa de pessoal do município na base da carreira, na sequência de procedimento concursal, têm direito à contagem do tempo de serviço prestado por tempo indeterminado ao serviço da empresa local, para efeitos de antiguidade e de alteração do posicionamento remuneratório, aplicando-se, com as devidas adaptações, a conversão estabelecida no artigo 113.º da Lei n.º 12-A/2008, de 27 de fevereiro.
+
+> Alterado pelo/a Artigo 324.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 297.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
