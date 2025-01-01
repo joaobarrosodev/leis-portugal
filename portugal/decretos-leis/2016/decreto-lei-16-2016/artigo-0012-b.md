@@ -40,4 +40,6 @@ r) Submeter ao membro do Governo responsável pela área do mar os relatórios e
 
 2 - O diretor do Fundo pode delegar no subdiretor as competências previstas no número anterior, competindo ainda a este substituir o diretor nas suas ausências, faltas ou impedimentos.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 122/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), em vigor a partir de 2025-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31

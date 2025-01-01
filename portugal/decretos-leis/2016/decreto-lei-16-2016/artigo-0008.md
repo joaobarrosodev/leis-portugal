@@ -10,7 +10,7 @@ c) Percentagem das receitas resultantes da cobrança da taxa de utilização do 
 
 d) Percentagem dos dividendos dos portos integrados em administrações portuárias, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças, das infraestruturas e do mar;
 
-e) Percentagem das receitas destinadas aos cofres do Estado e de taxas cobradas por serviços prestados pelas Capitanias dos Portos destinadas a despesas de funcionamento e investimento, excetuando-se as receitas próprias do Instituto de Socorros a Náufragos identificadas no Decreto-Lei n.º 68/2001, de 23 de fevereiro, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças, da defesa nacional e do mar;
+e) Percentagem das receitas destinadas aos cofres do Estado e de taxas cobradas por serviços prestados pelas capitanias dos portos destinadas a despesas de funcionamento e investimento, excetuando-se as receitas próprias do Instituto de Socorros a Náufragos identificadas no Decreto-Lei n.º 68/2001, de 23 de fevereiro, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças, da defesa nacional e do mar;
 
 f) Percentagem das receitas destinadas aos cofres do Estado e de taxas cobradas por serviços prestados pela Direção-Geral dos Recursos Naturais, Segurança e Serviços Marítimos, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar;
 
@@ -43,5 +43,7 @@ n) Parcela do produto das coimas que lhe seja afeta nos termos da lei.
 3 - Os resultados líquidos do Fundo são, com a aprovação anual das respetivas contas, automaticamente transferidos para resultados transitados.
 
 4 - Os saldos que venham a ser apurados no fim de cada ano económico transitam para o ano seguinte nos termos do decreto de execução orçamental em vigor.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 122/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31

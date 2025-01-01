@@ -14,4 +14,6 @@ c) Propor medidas que possam melhorar a adequação do Fundo aos seus objetivos 
 
 4 - Os membros do conselho consultivo do Fundo não são remunerados e não têm direito a qualquer ajuda de custo, senha de presença ou despesa de representação.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 122/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), em vigor a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2023 - Diário da República n.º 162/2023, Série I de 2023-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2023-220172308), em vigor a partir de 2023-08-23
