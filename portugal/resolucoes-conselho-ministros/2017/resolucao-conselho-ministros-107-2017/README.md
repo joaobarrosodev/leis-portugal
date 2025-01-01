@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-07-25 | pt:dre:107745746:por |
+| 2025-01-01 | Resolução do Conselho de Ministros n.º 61/2024 |

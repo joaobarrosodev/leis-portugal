@@ -281,3 +281,5 @@ Ao nível da Intervenção:
 . Contribuir para assegurar a implementação e monitorização da ENIPSSA 2017-2023, centralizando toda a informação a nível local;
 
 . Articulação permanente com o Núcleo Executivo do GIMAE.
+
+> Revogado pelo/a 25 do/a [Resolução do Conselho de Ministros n.º 61/2024 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/61-2024-858576211), em vigor a partir de 2025-01-01
