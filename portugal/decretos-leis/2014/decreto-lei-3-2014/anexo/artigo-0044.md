@@ -5,3 +5,5 @@
 2 - A avaliação final é expressa em menções qualitativas, em função das pontuações finais de cada parâmetro de avaliação, a definir no diploma referido no número anterior.
 
 3 - Sem prejuízo do disposto na alínea a) do artigo 27.º da Lei n.º 66-B/2007, de 28 de dezembro, alterada pelas Leis n.os 64-A/2008, de 31 de dezembro, 55-A/2010, de 31 de dezembro, e 66-B/2012, de 31 de dezembro, a diferenciação de desempenhos é garantida pela fixação da percentagem máxima de 25 % para as menções imediatamente inferiores à máxima e, de entre estas, 5 % do respetivo universo de trabalhadores para as menções máximas.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 120/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2024-901661919), produz efeitos a partir de 2025-01-01
