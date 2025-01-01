@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 a) «Emissões de gases com efeito de estufa», a libertação, por navios, dos gases com efeito de estufa abrangidos pelo presente regulamento nos termos do artigo 2.º, n.º 1-C, primeiro parágrafo;
 
-b) Porto de escala, um porto de escala na aceção do artigo 3.º, alínea z), da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001));
+b) Porto de escala, um porto de escala na aceção do artigo 3.º, alínea z), da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 c) «Viagem», qualquer circulação de um navio com origem ou destino num porto de escala;
 

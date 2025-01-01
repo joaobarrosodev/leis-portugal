@@ -2,4 +2,4 @@
 
 À lista constante do anexo IV da Diretiva 2009/16/CE é aditado o seguinte ponto:
 
-«50. Documento de conformidade emitido ao abrigo do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo e que altera a Diretiva 2009/16/CE ([^*1^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005)).
+«50. Documento de conformidade emitido ao abrigo do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo e que altera a Diretiva 2009/16/CE ([^*1^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0005)).

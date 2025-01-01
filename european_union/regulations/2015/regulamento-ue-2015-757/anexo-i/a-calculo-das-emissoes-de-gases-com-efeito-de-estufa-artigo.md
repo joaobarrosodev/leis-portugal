@@ -16,7 +16,7 @@ O consumo de combustível é calculado separadamente para as emissões provenien
 |  | Total das emissões de CO2 agregadas |
 |  | Total das emissões de CH4 agregadas |
 |  | Total das emissões de N2O agregadas |
-|  | Potencial de aquecimento global do CH4 num período de 100 anos, como indicado no anexo do Regulamento Delegado (UE) 2020/1044 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006) |
+|  | Potencial de aquecimento global do CH4 num período de 100 anos, como indicado no anexo do Regulamento Delegado (UE) 2020/1044 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0006) |
 |  | Potencial de aquecimento global do N2O num período de 100 anos, como indicado no anexo do Regulamento Delegado (UE) 2020/1044 |
 | i | Índice correspondente aos combustíveis utilizados a bordo do navio durante o período de informação |
 | j | Índice correspondente às fontes de emissão a bordo do navio. Para efeitos do presente regulamento, as fontes consideradas incluem, pelo menos, máquinas principais, máquinas auxiliares, turbinas a gás, caldeiras e geradores de gás inerte |

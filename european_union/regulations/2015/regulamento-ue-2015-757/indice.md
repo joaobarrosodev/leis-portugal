@@ -106,6 +106,8 @@
 
 [A. CÁLCULO DAS EMISSÕES DE GASES COM EFEITO DE ESTUFA (Artigo 9.º)](anexo-i/a-calculo-das-emissoes-de-gases-com-efeito-de-estufa-artigo.md)
 
+[AA EMISSÕES DE GASES COM EFEITO DE ESTUFA DOS NAVIOS OFFSHORE](anexo-i/aa-emissoes-de-gases-com-efeito-de-estufa-dos-navios-offshor.md)
+
 [B. MÉTODOS DE DETERMINAÇÃO DAS EMISSÕES DE GASES COM EFEITO DE ESTUFA](anexo-i/b-metodos-de-determinacao-das-emissoes-de-gases-com-efeito-d.md)
 
 [C. GESTÃO E CONTROLO DOS DADOS](anexo-i/c-gestao-e-controlo-dos-dados.md)
@@ -130,14 +132,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um sistema de comércio de licenças de emissão de gases com efeito de estufa na União e que altera a Diretiva 96/61/CE do Conselho (JO L 275 de 25.10.2003, p. 32).
+> ([^1^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um sistema de comércio de licenças de emissão de gases com efeito de estufa na União e que altera a Diretiva 96/61/CE do Conselho (JO L 275 de 25.10.2003, p. 32).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, participação do público no processo de tomada de decisão e acesso à justiça em matéria de ambiente às instituições e órgãos comunitários (JO L 264 de 25.9.2006, p. 13).
+> ([^2^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, participação do público no processo de tomada de decisão e acesso à justiça em matéria de ambiente às instituições e órgãos comunitários (JO L 264 de 25.9.2006, p. 13).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
+> ([^4^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 123 de 19.5.2015, p. 55 ».
+> ([^*1^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 123 de 19.5.2015, p. 55 ».
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ad074695-b609-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
+> ([^5^](http://publications.europa.eu/resource/cellar/78b2d4f6-ee43-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
