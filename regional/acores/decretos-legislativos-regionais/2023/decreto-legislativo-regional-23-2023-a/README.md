@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-06-26 | Decreto Legislativo Regional n.º 23/2023/A |
+| 2025-01-01 | Decreto Legislativo Regional n.º 9/2024/A |

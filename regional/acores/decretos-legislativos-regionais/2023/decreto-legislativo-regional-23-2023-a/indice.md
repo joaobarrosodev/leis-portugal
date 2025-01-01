@@ -8,11 +8,15 @@
 
 [Artigo 3.º — Recuperação do tempo de serviço](artigo-0003.md)
 
+[Artigo 3.º-A — Recuperação de outro tempo de serviço](artigo-0003-a.md)
+
 [Artigo 4.º — Norma transitória](artigo-0004.md)
 
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor e produção de efeitos](artigo-0006.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — ESTATUTO DO PESSOAL DOCENTE DA EDUCAÇÃO PRÉ-ESCOLAR E DOS ENSINOS BÁSICO E SECUNDÁRIO DA REGIÃO AUTÓNOMA DOS AÇORES](anexo/anexo.md)
 
@@ -313,8 +317,6 @@
 [Artigo 127.º — Tempo parcial](anexo/artigo-0127.md)
 
 ### Capítulo XV — Férias, faltas e licenças
-
-[Artigo 128.º — Regime geral](anexo/artigo-0128.md)
 
 #### Secção I — Férias
 
