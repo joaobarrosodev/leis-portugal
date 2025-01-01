@@ -28,7 +28,7 @@ d) Os incrementos patrimoniais previstos nas alíneas b) e c) do n.º 1 do artig
 
 6 - Para efeitos do número anterior, o titular dos rendimentos deve comunicar à entidade devedora, através de declaração escrita, que não auferiu ou aufere o mesmo tipo de rendimentos de outras entidades residentes em território português ou de estabelecimentos estáveis de entidades não residentes neste território.
 
-7 - Quando os rendimentos a que se refere o n.º 5 forem auferidos a título de trabalho suplementar, o limite previsto no n.º 5 é aplicável autonomamente em relação aos rendimentos auferidos nas primeiras 50 horas de trabalho ou serviços prestados a esse título, aplicando-se a taxa prevista no n.º 4 à parte que exceda aquele limite ou número de horas.
+7 - Quando os rendimentos a que se refere o n.º 5 forem auferidos a título de trabalho suplementar, o limite aí previsto é aplicável autonomamente em relação aos rendimentos auferidos nas primeiras 100 horas de trabalho ou serviços prestados a esse título, aplicando-se a taxa prevista no n.º 4 à parte que exceda aquele limite ou número de horas.
 
 8 - As taxas previstas nos números anteriores incidem sobre os rendimentos ilíquidos, exceto no que se refere às pensões, as quais beneficiam da dedução prevista no artigo 53.º, sem prejuízo do que se disponha na lei, designadamente no Estatuto dos Benefícios Fiscais.
 
@@ -55,6 +55,8 @@ a) Todos os rendimentos referidos nos números anteriores sempre que sejam pagos
 b) Os rendimentos mencionados na alínea a) do n.º 1, obtidos por entidades não residentes sem estabelecimento estável em território português, que sejam domiciliadas em país, território ou região sujeitos a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças;
 
 c) Os rendimentos mencionados na alínea b) do n.º 1, pagos ou colocados à disposição dos respetivos titulares, residentes em território português, devidos por entidades não residentes sem estabelecimento estável em território português e que sejam domiciliadas em país, território ou região sujeitos a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças, por intermédio de entidades que estejam mandatadas por devedores ou titulares ou ajam por conta de uns ou outros.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

@@ -2,9 +2,11 @@
 
 1 - A titularidade de rendimentos da categoria B determina, para os respetivos sujeitos passivos, a obrigatoriedade de efetuarem três pagamentos por conta do imposto devido a final, até ao dia 20 de cada um dos meses de julho, setembro e dezembro.
 
-2 - A totalidade dos pagamentos por conta é igual a 76,5 % do montante calculado com base na seguinte fórmula:
+2 - A totalidade dos pagamentos por conta é igual a 65 % do montante calculado com base na seguinte fórmula:
 
-(ver documento original)
+C × ( RLB ) – R
+
+RLT
 
 em que as siglas utilizadas têm o seguinte significado:
 
@@ -31,5 +33,7 @@ b) Deixem de ser auferidos rendimentos da categoria B.
 7 - Os juros compensatórios referidos no número anterior são calculados nos termos e à taxa previstos no artigo 35.º da lei geral tributária, contando-se dia a dia desde o termo do prazo fixado para cada pagamento até à data em que, por lei, a liquidação deva ser feita.
 
 8 - Os titulares de rendimentos, cujas entidades devedoras dos rendimentos não se encontrem abrangidas pela obrigação de retenção na fonte prevista neste código, podem, querendo, efetuar pagamentos por conta do imposto devido a final, desde que o montante de cada entrega seja igual ou superior a 50 (euro).
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01

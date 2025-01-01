@@ -110,7 +110,7 @@ iv) Produto Individual de Poupança Pan-Europeu.
 
 b) O sujeito passivo ou o respetivo cônjuge ou unido de facto, na data da transmissão do imóvel, se encontre, comprovadamente, em situação de reforma ou tenha, pelo menos, 65 anos de idade;
 
-c) A aquisição do contrato de seguro financeiro do ramo vida, a adesão individual a um fundo de pensões aberto ou a contribuição para o regime público de capitalização seja efetuada nos seis meses posteriores contados da data de realização;
+c) A aquisição dos produtos referidos na alínea a) seja efetuada nos seis meses posteriores contados da data de realização;
 
 d) Sendo o investimento realizado por aquisição de contrato de seguro financeiro do ramo vida ou da adesão individual a um fundo de pensões aberto, estes visem, exclusivamente, proporcionar ao adquirente ou ao respetivo cônjuge ou unido de facto uma prestação regular periódica durante um período igual ou superior a 10 anos, de montante máximo anual igual a 7,5 % do valor investido;
 
@@ -155,6 +155,8 @@ b) A exigência dos elementos de prova previstos nos n.os 5 e 6 do artigo 78.º 
 22 - Para efeitos do disposto na alínea k) do n.º 1, a perda da qualidade de residente em território português é equiparada a uma alienação onerosa.
 
 23 - Para efeitos da alínea e) do n.º 5 consideram-se circunstâncias excecionais, nomeadamente, as alterações da composição do respetivo agregado familiar por motivo de casamento ou união de facto, dissolução do casamento ou união de facto, ou aumento do número de dependentes.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57/2024 - Diário da República n.º 175/2024, Série I de 2024-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2024-887319191), em vigor a partir de 2024-09-11, produz efeitos a partir de 2024-12-31
 

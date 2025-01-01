@@ -1,6 +1,6 @@
 ###### Artigo 53.º — Pensões
 
-1 - Aos rendimentos brutos da categoria H de valor anual igual ou inferior a (euro) 4 104 deduz-se, até à sua concorrência, a totalidade do seu quantitativo por cada titular que os tenha auferido.
+1 - Aos rendimentos brutos da categoria H de valor anual igual ou inferior ao previsto na alínea a) do n.º 1 do artigo 25.º deduz-se, até à sua concorrência, a totalidade do seu quantitativo por cada titular que os tenha auferido.
 
 2 - Se o rendimento anual, por titular, for superior ao valor referido no número anterior, a dedução é igual ao montante nele fixado.
 
@@ -18,7 +18,9 @@ b) As contribuições obrigatórias para regimes de proteção social e para sub
 
 7 - Excluem-se do disposto no n.º 1 as rendas temporárias e vitalícias que não se destinem ao pagamento de pensões enquadráveis nas alíneas a), b) ou c) do n.º 1 do artigo 11.º.
 
-8 - O valor referido no n.º 1 é atualizado anualmente à taxa de atualização do IAS.
+8 - (Revogado.)
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2024 - Diário da República n.º 152/2024, Série I de 2024-08-07](https://diariodarepublica.pt/dr/detalhe/lei/32-2024-875716576), em vigor a partir de 2024-08-08
 

@@ -20,7 +20,7 @@ b) As remunerações acessórias, nelas se compreendendo todos os direitos, bene
 
 1) Os abonos de família e respetivas prestações complementares, exceto na parte em que não excedam os limites legais estabelecidos;
 
-2) O subsídio de refeição na parte em que exceder o limite legal estabelecido ou em que o exceda em 60 % sempre que o respetivo subsídio seja atribuído através de vales de refeição;
+2) O subsídio de refeição na parte em que exceder o limite legal estabelecido ou em que o exceda em 70 % sempre que o respetivo subsídio seja atribuído através de vales de refeição;
 
 3) As importâncias despendidas, obrigatória ou facultativamente, pela entidade patronal:
 
@@ -83,3 +83,5 @@ b) Na parte que exceda o valor correspondente ao valor médio das remunerações
 14 - Os limites legais previstos neste artigo serão os anualmente fixados para os servidores do Estado.
 
 15 - Consideram-se incluídas na alínea c) do n.º 1 as remunerações auferidas na qualidade de deputado ao Parlamento Europeu.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
