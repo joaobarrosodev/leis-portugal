@@ -34,4 +34,6 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa de cargos dirigentes](anexo/anexo.md)
