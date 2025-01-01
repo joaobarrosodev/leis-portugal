@@ -70,7 +70,7 @@ f) Derivados relacionados com o armazenamento de eletricidade ou de gás natural
 
 9) «Autoridades financeiras competentes», as autoridades competentes designadas pelo procedimento estabelecido no [**►M1**](http://publications.europa.eu/resource/celex/32024R1106) artigo 22.º do Regulamento (UE) n.º 596/2014**◄**;
 
-10) «Entidades reguladoras nacionais», as entidades reguladoras nacionais designadas nos termos do artigo 35.º, n.º 1, da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade ([^6^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#E0006)), ou do artigo 39.º, n.º 1, da Directiva 2009/73/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno do gás natural ([^7^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#E0007));
+10) «Entidades reguladoras nacionais», as entidades reguladoras nacionais designadas nos termos do artigo 35.º, n.º 1, da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade ([^6^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0006)), ou do artigo 39.º, n.º 1, da Directiva 2009/73/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno do gás natural ([^7^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 11) «Operador da rede de transporte», operador da rede de transporte na acepção do artigo 2.º, ponto 4, da Directiva 2009/72/CE e do artigo 2.º, ponto 4, da Directiva 2009/73/CE;
 
@@ -80,7 +80,7 @@ f) Derivados relacionados com o armazenamento de eletricidade ou de gás natural
 
 11-C) «Operador da rede de GNL», operador da rede de GNL na aceção do artigo 2.º, ponto 12, da Diretiva 2009/73/CE;
 
-12) «Empresa-mãe», empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^8^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#E0008));
+12) «Empresa-mãe», empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^8^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 13) «Empresa ligada», uma filial ou outra empresa em que se detenha uma participação, ou uma empresa que esteja relacionada com outra empresa por uma relação na acepção do artigo 12.º, n.º 1, da Directiva 83/349/CEE;
 
@@ -100,7 +100,7 @@ f) Derivados relacionados com o armazenamento de eletricidade ou de gás natural
 
 21) «Carteira de ordens», todos os pormenores dos produtos energéticos grossistas executados num MO, incluindo as ordens emparelhadas e não emparelhadas, bem como as ordens geradas pelo sistema e os acontecimentos do ciclo de vida;
 
-22) «Índice de referência», um índice de referência na aceção do artigo 3.º, n.º 1, ponto 3, do Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/69f39ea9-a100-11ef-85f0-01aa75ed71a1.0001.02/DOC_1#E0009)), com base no qual é determinado o montante a pagar a título de um produto energético grossista, um contrato relativo a um produto energético grossista ou o valor de um produto energético grossista;
+22) «Índice de referência», um índice de referência na aceção do artigo 3.º, n.º 1, ponto 3, do Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0009)), com base no qual é determinado o montante a pagar a título de um produto energético grossista, um contrato relativo a um produto energético grossista ou o valor de um produto energético grossista;
 
 23) «Negociação de GNL», propostas, ofertas ou transações, incluindo, mas não exclusivamente, as que ocorrem no mercado de balcão ou num MO, para efeitos de compra ou venda de GNL:
 
