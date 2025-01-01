@@ -8,7 +8,7 @@ a) As entregas de bens efectuadas a título oneroso no território de um Estado-
 
 b) As aquisições intracomunitárias de bens efectuadas a título oneroso no território de um Estado-Membro:
 
-i) Por um sujeito passivo agindo nessa qualidade ou por uma pessoa colectiva que não seja sujeito passivo, quando o vendedor seja um sujeito passivo agindo nessa qualidade que não beneficie da isenção para as pequenas empresas prevista nos artigos 282.º a 292.º e que não esteja abrangido pelo disposto nos artigos 33.º ou 36.º;
+i) Por um sujeito passivo agindo nessa qualidade ou por uma pessoa coletiva que não seja sujeito passivo, quando o vendedor seja um sujeito passivo agindo nessa qualidade que não beneficie da isenção para as pequenas empresas prevista no artigo 284.º e que não esteja abrangido pelo disposto nos artigos 33.º ou 36.º;
 
 ii) Quando se trate de meios de transporte novos, por um sujeito passivo ou por uma pessoa colectiva que não seja sujeito passivo, cujas outras aquisições não estejam sujeitas ao IVA por força do disposto no n.º 1 do artigo 3.º, ou por qualquer outra pessoa que não seja sujeito passivo;
 

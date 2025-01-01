@@ -6,6 +6,6 @@ a) Uma pessoa que não seja sujeito passivo;
 
 b) Outro sujeito passivo, na medida em que a entrega do bem por esse outro sujeito passivo esteja isenta em conformidade com o artigo 136.º;
 
-c) Outro sujeito passivo, na medida em que a entrega do bem por esse outro sujeito passivo beneficie da isenção para as pequenas empresas prevista nos artigos 282.º a 292.º e incida sobre um bem de investimento;
+c) Outro sujeito passivo, na medida em que a entrega do bem por esse outro sujeito passivo beneficie da isenção para as pequenas empresas prevista no artigo 284.º e incida sobre um bem de investimento;
 
 d) Outro sujeito passivo revendedor, na medida em que a entrega do bem por esse outro sujeito passivo revendedor tenha sido sujeita ao IVA em conformidade com o presente regime especial.

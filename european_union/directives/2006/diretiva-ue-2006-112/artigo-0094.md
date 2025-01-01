@@ -2,4 +2,6 @@
 
 1. A taxa aplicável à aquisição intracomunitária de bens é a aplicada no território do Estado-Membro à entrega do mesmo bem.
 
-2. Sob reserva da faculdade, prevista no n.º 1 do artigo 103.º, de aplicar uma taxa reduzida à importação de objectos de arte e de colecção ou de antiguidades, a taxa aplicável à importação de bens é a taxa aplicada no território do Estado-Membro à entrega do mesmo bem.
+2. A taxa aplicável à importação de bens é a aplicada no território do Estado-Membro à entrega do mesmo bem.
+
+3. Em derrogação do n.º 2 do presente artigo, os Estados-Membros que apliquem uma taxa normal às entregas de objetos de arte e de coleção ou de antiguidades enumerados no Anexo IX, partes A, B e C, podem aplicar uma taxa reduzida, como previsto no artigo 98.º, n.º 1, primeiro parágrafo, à importação desses bens no território do Estado-Membro.

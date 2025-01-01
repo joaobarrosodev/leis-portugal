@@ -408,6 +408,8 @@
 
 [Artigo 98.º](artigo-0098.md)
 
+[Artigo 98.º-A](artigo-0098-a.md)
+
 [Artigo 100.º](artigo-0100.md)
 
 ## Secção 2-A
@@ -419,8 +421,6 @@
 ## Secção 3
 
 ### Disposições específicas
-
-[Artigo 103.º](artigo-0103.md)
 
 [Artigo 104.º](artigo-0104.md)
 
@@ -956,6 +956,12 @@
 
 ### Regime especial das pequenas empresas
 
+## Secção -1
+
+### Definições
+
+[Artigo 280.º ‐A](artigo-0280-a.md)
+
 ## Secção 1
 
 ### Regras simplificadas de tributação e de cobrança
@@ -964,7 +970,7 @@
 
 ## Secção 2
 
-### Isenções ou reduções degressivas
+### Isenções
 
 [Artigo 282.º](artigo-0282.md)
 
@@ -972,29 +978,35 @@
 
 [Artigo 284.º](artigo-0284.md)
 
-[Artigo 285.º](artigo-0285.md)
+[Artigo 284.º ‐A](artigo-0284-a.md)
 
-[Artigo 286.º](artigo-0286.md)
+[Artigo 284.º ‐B](artigo-0284-b.md)
 
-[Artigo 287.º](artigo-0287.md)
+[Artigo 284.º ‐C](artigo-0284-c.md)
+
+[Artigo 284.º ‐D](artigo-0284-d.md)
+
+[Artigo 284.º ‐E](artigo-0284-e.md)
 
 [Artigo 288.º](artigo-0288.md)
+
+[Artigo 288.º ‐A](artigo-0288-a.md)
 
 [Artigo 289.º](artigo-0289.md)
 
 [Artigo 290.º](artigo-0290.md)
 
-[Artigo 291.º](artigo-0291.md)
+## Secção 2‐A
 
-[Artigo 292.º](artigo-0292.md)
+### Simplificação das obrigações das pequenas empresas isentas
 
-## Secção 3
+[Artigo 292.º ‐A](artigo-0292-a.md)
 
-### Apresentação de relatórios e reexame
+[Artigo 292.º ‐B](artigo-0292-b.md)
 
-[Artigo 293.º](artigo-0293.md)
+[Artigo 292.º ‐C](artigo-0292-c.md)
 
-[Artigo 294.º](artigo-0294.md)
+[Artigo 292.º ‐D](artigo-0292-d.md)
 
 ## CAPÍTULO 2
 
@@ -1534,54 +1546,52 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2009/132/CE do Conselho, de 19 de outubro de 2009, que determina o âmbito de aplicação das alíneas b) e c) do artigo 143.º da Diretiva 2006/112/CE, no que diz respeito à isenção do imposto sobre o valor acrescentado de certas importações definitivas de bens (JO L 292 de 10.11.2009, p. 5).
+> ([^1^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2009/132/CE do Conselho, de 19 de outubro de 2009, que determina o âmbito de aplicação das alíneas b) e c) do artigo 143.º da Diretiva 2006/112/CE, no que diz respeito à isenção do imposto sobre o valor acrescentado de certas importações definitivas de bens (JO L 292 de 10.11.2009, p. 5).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 98/79/CE do Parlamento Europeu e do Conselho, de 27 de outubro de 1998, relativa aos dispositivos médicos de diagnóstico in vitro (JO L 331 de 7.12.1998, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 98/79/CE do Parlamento Europeu e do Conselho, de 27 de outubro de 1998, relativa aos dispositivos médicos de diagnóstico in vitro (JO L 331 de 7.12.1998, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2017/746 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos para diagnóstico in vitro e que revoga a Diretiva 98/79/CE e a Decisão 2010/227/UE (JO L 117 de 5.5.2017, p. 176).
+> ([^3^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2017/746 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos para diagnóstico in vitro e que revoga a Diretiva 98/79/CE e a Decisão 2010/227/UE (JO L 117 de 5.5.2017, p. 176).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Directiva 69/169/CEE do Conselho, de 28 de Maio de 1969, relativa à harmonização das disposições legislativas, regulamentares e administrativas respeitantes às franquias dos impostos sobre consumos específicos cobrados na importação no tráfego internacional de viajantes (JO L 133 de 4.6.1969, p. 6). Directiva com a última redacção que lhe foi dada pela Directiva 2005/93/CE (JO L 346 de 29.12.2005, p. 16).
+> ([^4^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Directiva 69/169/CEE do Conselho, de 28 de Maio de 1969, relativa à harmonização das disposições legislativas, regulamentares e administrativas respeitantes às franquias dos impostos sobre consumos específicos cobrados na importação no tráfego internacional de viajantes (JO L 133 de 4.6.1969, p. 6). Directiva com a última redacção que lhe foi dada pela Directiva 2005/93/CE (JO L 346 de 29.12.2005, p. 16).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Directiva 83/181/CEE do Conselho, de 28 de Março de 1983, que determina o âmbito de aplicação do n.º 1, alínea d), do artigo 14.º da Directiva 77/388/CEE, no que diz respeito à isenção do imposto sobre o valor acrescentado de certas importações definitivas de bens (JO L 105 de 23.4.1983, p. 38). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^5^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Directiva 83/181/CEE do Conselho, de 28 de Março de 1983, que determina o âmbito de aplicação do n.º 1, alínea d), do artigo 14.º da Directiva 77/388/CEE, no que diz respeito à isenção do imposto sobre o valor acrescentado de certas importações definitivas de bens (JO L 105 de 23.4.1983, p. 38). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Directiva 2006/79/CE do Conselho, de 5 de Outubro de 2006, relativa às isenções fiscais aplicáveis na importação de mercadorias objecto de pequenas remessas sem carácter comercial provenientes de países terceiros (versão codificada) (JO L 286 de 17.10.2006, p. 15).
+> ([^6^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Directiva 2006/79/CE do Conselho, de 5 de Outubro de 2006, relativa às isenções fiscais aplicáveis na importação de mercadorias objecto de pequenas remessas sem carácter comercial provenientes de países terceiros (versão codificada) (JO L 286 de 17.10.2006, p. 15).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Décima Terceira Directiva 86/560/CEE do Conselho, de 17 de Novembro de 1986, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — modalidades de reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território da Comunidade (JO L 326 de 21.11.1986, p. 40).
+> ([^7^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Décima Terceira Directiva 86/560/CEE do Conselho, de 17 de Novembro de 1986, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — modalidades de reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território da Comunidade (JO L 326 de 21.11.1986, p. 40).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Directiva 2008/9/CE do Conselho, de 12 de Fevereiro de 2008, que define as modalidades de reembolso do imposto sobre o valor acrescentado previsto na Directiva 2006/112/CE a sujeitos passivos não estabelecidos no Estado-Membro de reembolso, mas estabelecidos noutro Estado-Membro (JO L 44 de 20.2.2008, p. 23).
+> ([^8^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Directiva 2008/9/CE do Conselho, de 12 de Fevereiro de 2008, que define as modalidades de reembolso do imposto sobre o valor acrescentado previsto na Directiva 2006/112/CE a sujeitos passivos não estabelecidos no Estado-Membro de reembolso, mas estabelecidos noutro Estado-Membro (JO L 44 de 20.2.2008, p. 23).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 275 de 25.10.2003, p. 32.
+> ([^9^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 275 de 25.10.2003, p. 32.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^10^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (UE) n.º 904/2010 do Conselho, de 7 de outubro de 2010, relativo à cooperação administrativa e à luta contra a fraude no domínio do imposto sobre o valor acrescentado (JO L 268 de 12.10.2010, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (UE) n.º 904/2010 do Conselho, de 7 de outubro de 2010, relativo à cooperação administrativa e à luta contra a fraude no domínio do imposto sobre o valor acrescentado (JO L 268 de 12.10.2010, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Directiva 76/308/CEE do Conselho, de 15 de Março de 1976, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas (JO L 73 de 19.3.1976, p. 18). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^12^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Directiva 76/308/CEE do Conselho, de 15 de Março de 1976, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas (JO L 73 de 19.3.1976, p. 18). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado (JO L 264 de 15.10.2003, p. 1). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 885/2004 (JO L 168 de 1.5.2004, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado (JO L 264 de 15.10.2003, p. 1). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 885/2004 (JO L 168 de 1.5.2004, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Directiva 2010/24/UE do Conselho de 16 de Março de 2010 relativa à assistência mútua em matéria de cobrança de créditos respeitantes a impostos, direitos e outras medidas (JO L 84 de 31.3.2010, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Directiva 2010/24/UE do Conselho de 16 de Março de 2010 relativa à assistência mútua em matéria de cobrança de créditos respeitantes a impostos, direitos e outras medidas (JO L 84 de 31.3.2010, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado (JO L 264 de 15.10.2003, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado (JO L 264 de 15.10.2003, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0017)) JO L 13 de 19.1.2000, p. 12.
+> ([^16^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0017)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0018)) JO L 338 de 28.12.1994, p. 98.
+> ([^17^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0018)) JO L 338 de 28.12.1994, p. 98.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
+> ([^18^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0020)) Regulamento (UE) n.º 260/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012, que estabelece requisitos técnicos e de negócio para as transferências a crédito e os débitos diretos em euros e que altera o Regulamento (CE) n.º 924/2009 (JO L 94 de 30.3.2012, p. 22).
+> ([^19^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0020)) Regulamento (UE) n.º 260/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012, que estabelece requisitos técnicos e de negócio para as transferências a crédito e os débitos diretos em euros e que altera o Regulamento (CE) n.º 924/2009 (JO L 94 de 30.3.2012, p. 22).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0021)) JO 71 de 14.4.1967, p. 1303/67. Directiva revogada pela Directiva 77/388/CEE.
+> ([^20^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0021)) JO L 309 de 25.11.2005, p. 15.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 309 de 25.11.2005, p. 15.
+> ([^21^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Diretiva 2010/24/UE do Conselho, de 16 de março de 2010, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a impostos, direitos e outras medidas (JO L 84 de 31.3.2010, p. 1).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Diretiva 2010/24/UE do Conselho, de 16 de março de 2010, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a impostos, direitos e outras medidas (JO L 84 de 31.3.2010, p. 1).
+> ([^22^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
+> ([^23^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Regulamento (UE) 2015/1189 da Comissão, de 28 de abril de 2015, que dá execução à Diretiva 2009/125/CE do Parlamento Europeu e do Conselho no que respeita aos requisitos de conceção ecológica para as caldeiras a combustível sólido (JO L 193 de 21.7.2015, p. 100).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Regulamento (UE) 2015/1189 da Comissão, de 28 de abril de 2015, que dá execução à Diretiva 2009/125/CE do Parlamento Europeu e do Conselho no que respeita aos requisitos de conceção ecológica para as caldeiras a combustível sólido (JO L 193 de 21.7.2015, p. 100).
+> ([^24^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Regulamento (UE) 2015/1185 da Comissão, de 24 de abril de 2015, que dá execução à Diretiva 2009/125/CE do Parlamento Europeu e do Conselho no que respeita aos requisitos de conceção ecológica para os aquecedores de ambiente local a combustível sólido (JO L 193 de 21.7.2015, p. 1).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0026)) Regulamento (UE) 2015/1185 da Comissão, de 24 de abril de 2015, que dá execução à Diretiva 2009/125/CE do Parlamento Europeu e do Conselho no que respeita aos requisitos de conceção ecológica para os aquecedores de ambiente local a combustível sólido (JO L 193 de 21.7.2015, p. 1).
-
-> ([^26^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#src.E0027)) Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho, de 4 de julho de 2017, que estabelece um regime de etiquetagem energética e que revoga a Diretiva 2010/30/UE (JO L 198 de 28.7.2017, p. 1).
+> ([^25^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0026)) Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho, de 4 de julho de 2017, que estabelece um regime de etiquetagem energética e que revoga a Diretiva 2010/30/UE (JO L 198 de 28.7.2017, p. 1).

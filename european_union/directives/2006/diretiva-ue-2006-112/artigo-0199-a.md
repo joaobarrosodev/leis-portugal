@@ -2,9 +2,9 @@
 
 1.
 
-[**►M31**](http://publications.europa.eu/resource/celex/32022L0890) Até 31 de dezembro de 2026, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
+[**►M33**](http://publications.europa.eu/resource/celex/32022L0890) Até 31 de dezembro de 2026, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
 
-a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^9^](http://publications.europa.eu/resource/cellar/e19a41cf-937a-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#E0010)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
+a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^9^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0010)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
 
 b) Transferência de outras unidades que possam ser utilizadas pelos operadores para cumprimento da mesma directiva;
 

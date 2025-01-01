@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-04-06 | DIRETIVA (UE) 2022/542 DO CONSELHO de 5 de abril de 2022 |
 | 2022-07-01 | DIRETIVA (UE) 2019/2235 e mais 1 ato |
 | 2024-01-01 | DIRETIVA (UE) 2020/284 |
+| 2025-01-01 | DIRETIVA (UE) 2020/285 |

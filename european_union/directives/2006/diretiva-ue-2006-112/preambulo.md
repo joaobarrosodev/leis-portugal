@@ -104,9 +104,10 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Secção 2 - | Operações de exportação |
 | TÍTULO XII - | REGIMES ESPECIAIS |
 | Capítulo 1 - | Regime especial das pequenas empresas |
+| Secção - 1 | Definições |
 | Secção 1 - | Regras simplificadas de tributação e de cobrança |
-| Secção 2 - | Isenções ou reduções degressivas |
-| Secção 3 - | Apresentação de relatórios e reexame |
+| Secção 2 - | Isenções |
+| Secção 2‐A - | Simplificação das obrigações das pequenas empresas isentas |
 | Capítulo 2 - | Regime comum forfetário dos produtores agrícolas |
 | Capítulo 3 - | Regime especial das agências de viagens |
 | Capítulo 4 - | Regimes especiais aplicáveis aos bens em segunda mão, aos objectos de arte e de colecção e às antiguidades |
