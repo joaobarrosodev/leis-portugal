@@ -4,9 +4,9 @@
 
 2 - São atribuições da APA, I. P., no âmbito da implementação de uma política sustentável do ambiente:
 
-a) Propor, desenvolver e acompanhar a execução das políticas de ambiente, nomeadamente no âmbito do combate às alterações climáticas, da gestão de recursos hídricos, da gestão integrada da zona costeira, dos resíduos, da proteção da camada do ozono e qualidade do ar, da recuperação e da valorização dos solos e outros locais contaminados, da prevenção e do controlo integrados da poluição, da prevenção e controlo do ruído, da prevenção de riscos industriais graves, da segurança ambiental e das populações, da rotulagem ecológica, das compras ecológicas, dos sistemas voluntários de gestão ambiental, da avaliação de impacte ambiental e da avaliação ambiental de planos e programas, bem como do Licenciamento Único do Ambiente;
+a) Propor, desenvolver e acompanhar a execução das políticas de ambiente, nomeadamente no âmbito da gestão de recursos hídricos, da gestão integrada da zona costeira, dos resíduos, da proteção da camada do ozono e qualidade do ar, da recuperação e da valorização dos solos e outros locais contaminados, da prevenção e do controlo integrados da poluição, da prevenção e controlo do ruído, da prevenção de riscos industriais graves, da segurança ambiental e das populações, da rotulagem ecológica, das compras ecológicas, dos sistemas voluntários de gestão ambiental, da avaliação de impacte ambiental e da avaliação ambiental de planos e programas, bem como do Licenciamento Único do Ambiente;
 
-b) Elaborar estudos e análises prospectivas e de cenarização, modelos e instrumentos de simulação de suporte à formulação de políticas e para apoio à tomada de decisões em matéria de política de ambiente, designadamente às conducentes a uma economia «verde» e de baixo carbono;
+b) Elaborar estudos e análises prospetivas e de cenarização, modelos e instrumentos de simulação de suporte à formulação de políticas e para apoio à tomada de decisões em matéria de política de ambiente;
 
 c) Proceder à avaliação dos impactes económicos de políticas e medidas, designadamente através de análises custo-benefício, apoiando a acção do membro do Governo responsável pela área do ambiente nas suas áreas de intervenção;
 
@@ -66,17 +66,17 @@ f) Assegurar o inventário e cadastro do domínio público marítimo, com perman
 
 g) Assegurar a demarcação do leito e da margem das águas do mar para todo o território nacional e a respetiva divulgação.
 
-5 - No domínio das alterações climáticas e da proteção do ar, a APA, I. P., prossegue as seguintes atribuições:
+5 - No domínio da proteção do AR:
 
-a) Desenvolver e assegurar a aplicação das opções estratégicas e políticas e das medidas conducentes a uma economia de baixo carbono, em particular no âmbito da mitigação das emissões de gases com efeito de estufa e da adaptação aos impactos das alterações climáticas;
+a) (Revogada.)
 
-b) Exercer as funções de Autoridade Nacional competente no âmbito do Comércio Europeu de Licenças de Emissão (CELE), bem como de administrador e gestor do Registo Português de Licenças de Emissão (RPLE);
+b) (Revogada.)
 
-c) Exercer as funções de autoridade nacional designada para implementar os mecanismos de flexibilidade do Protocolo de Quioto e de entidade competente pelo Sistema Nacional de Inventário de Emissões por Fontes e Remoção por Sumidouros de Poluentes Atmosféricos (SNIERPA);
+c) (Revogada.)
 
 d) Promover uma política de gestão da qualidade do ar ambiente, visando a proteção da saúde pública e a qualidade de vida das populações, nomeadamente assegurando o acompanhamento das matérias relacionadas com a poluição atmosférica e a proteção da camada de ozono, com vista ao cumprimento das obrigações europeias e internacionais relevantes;
 
-e) Coordenar o Sistema Nacional de Políticas e Medidas e assegurar o respetivo funcionamento.
+e) (Revogada.)
 
 6 - No âmbito do combate à poluição, licenciamento e avaliação ambientais, a APA, I. P., prossegue as seguintes atribuições:
 
@@ -133,6 +133,8 @@ i) Propor a adoção de legislação e regulamentação no domínio da proteçã
 j) Assegurar as competências enquanto autoridade nacional para efeitos do disposto na Convenção sobre Proteção Física de Materiais Nucleares da Agência Internacional de Energia Atómica das Nações Unidas;
 
 k) Prosseguir as demais atribuições previstas no Decreto-Lei n.º 108/2018, de 3 de dezembro, e legislação complementar.
+
+> Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 122/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
