@@ -1,6 +1,8 @@
 ###### Artigo 27.º — (Limite de idade para o exercício de funções operacionais)
 
-O limite superior de idade para o exercício de funções operacionais é de 58 anos.
+O limite superior de idade para o exercício de funções operacionais é de 60 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2024 - Diário da República n.º 251/2024, Série I de 2024-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2024-901400366), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2017 - Diário da República n.º 100/2017, Série I de 2017-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2017-107061864), em vigor a partir de 2017-05-25
 
