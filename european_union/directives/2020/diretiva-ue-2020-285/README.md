@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-03-02 | Diretiva (UE) 2020/285 do Conselho de 18 de fevereiro de 2020 |
+| 2025-01-01 | DIRETIVA (UE) 2022/542 DO CONSELHO de 5 de abril de 2022 |
