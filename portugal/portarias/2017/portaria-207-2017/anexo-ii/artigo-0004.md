@@ -94,6 +94,10 @@ iv) O pagamento até 55 % do GDH às equipas por produção adicional interna, d
 
 19 - No caso da produção adicional interna, as deduções ao pagamento à equipa estão dependentes da determinação por parte do órgão máximo da instituição da responsabilidade direta desta, nas não conformidades subjacentes.
 
+20 - Nas situações em que os cuidados de saúde a prestar, nos termos da parte final do n.º 2 do artigo 2.º do presente anexo, envolvam técnicas cirúrgicas invasivas percutâneas endovasculares guiadas por imagem, o valor a atribuir a cada profissional, sem prejuízo do regime de prevenção, quando aplicável, é determinado em função do procedimento praticado, conforme previsto no anexo v da presente portaria e da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 355/2024/1 - Diário da República n.º 251/2024, Série I de 2024-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/355-2024-901400372), em vigor a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 212/2024/1 - Diário da República n.º 181/2024, Série I de 2024-09-18](https://diariodarepublica.pt/dr/detalhe/portaria/212-2024-888109592), em vigor a partir de 2024-09-19
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01

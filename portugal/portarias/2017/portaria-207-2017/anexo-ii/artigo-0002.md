@@ -2,7 +2,7 @@
 
 1 - São abrangidas pela presente portaria as entidades privadas ou sociais com convenções estabelecidas no âmbito do SIGIC e as entidades públicas prestadoras de cuidados de saúde, sem prejuízo das regras constantes dos respetivos contratos-programa.
 
-2 - Sem prejuízo do previsto no artigo anterior, e mediante autorização prévia do membro do Governo responsável pela área da saúde, é igualmente aplicável o disposto no artigo 5.º do presente regulamento, às equipas que intervêm em situações de comprovada necessidade para assegurar o acesso dos utentes do SNS, a cuidados de saúde prestados em tempo útil e de forma adequada, nomeadamente em situações de urgência médico-cirúrgica.
+2 - Sem prejuízo do previsto no artigo anterior, e mediante autorização prévia do membro do Governo responsável pela área da saúde, é igualmente aplicável o disposto nos artigos 4.º e 5.º do presente Regulamento às equipas que intervêm em situações de comprovada necessidade para assegurar o acesso dos utentes do SNS a cuidados de saúde prestados em tempo útil e de forma adequada, nomeadamente em situações de urgência médico-cirúrgica, incluindo técnicas cirúrgicas invasivas percutâneas endovasculares guiadas por imagem.
 
 3 - A autorização para que determinada instituição do SNS aplique o referido no número anterior é precedida de proposta fundamentada do seu órgão máximo de gestão, devendo para tal comprovar a necessidade de intervenção, bem como evidenciar que as soluções de gestão inviabilizam a constituição das equipas para intervir nas situações tipificadas e que foram esgotadas as possibilidades técnicas e clinicamente possíveis de articulação com outras instituições de saúde da mesma região.
 
@@ -29,6 +29,8 @@ c) A aprovação, sob proposta do diretor de serviço, das regras de distribuiç
 11 - A definição da produção base anual para cada serviço é estabelecida pelo Conselho de Administração da ULS, em sede de contratualização interna, devendo ter como referência o melhor resultado dos 3 anos anteriores ao ano de vigência.
 
 12 - Fica o Conselho de Administração da ULS obrigado a remeter à Direção Executiva do SNS fundamentação por autorização de produção adicional interna sempre que não se encontre cumprido o TMRG dos episódios em lista de inscritos para cirurgia classificados no tipo de cuidados "5.2 - Procedimentos hospitalares cirúrgicos programados na doença oncológica" da Portaria n.º 153/2017, de 4 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 355/2024/1 - Diário da República n.º 251/2024, Série I de 2024-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/355-2024-901400372), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 212/2024/1 - Diário da República n.º 181/2024, Série I de 2024-09-18](https://diariodarepublica.pt/dr/detalhe/portaria/212-2024-888109592), em vigor a partir de 2024-09-19
 
