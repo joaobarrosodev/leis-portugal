@@ -53,3 +53,5 @@
 [Artigo 20.º — Adaptação dos estatutos](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)

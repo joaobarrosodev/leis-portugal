@@ -27,3 +27,7 @@ k) Representar e promover os interesses dos associados e a divulgação das suas
 2 - A SPAPPE pode atuar em áreas relevantes para outras políticas setoriais, quando interligadas com a promoção do empreendedorismo, em articulação com os organismos públicos competentes.
 
 3 - A SPAPPE desenvolve a sua atividade junto dos diferentes setores económicos, recorrendo para o efeito ao apoio de entidades públicas ou privadas.
+
+4 - A SPAPPE fomenta e dinamiza o empreendedorismo jovem através de ações periódicas junto das escolas.
+
+> Alterado pelo/a Artigo 328.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
