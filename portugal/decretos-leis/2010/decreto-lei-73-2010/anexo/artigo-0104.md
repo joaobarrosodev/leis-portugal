@@ -16,7 +16,7 @@ e) Tabaco para cachimbo de água - 50 %.
 
 a) Charutos - 416,22 (euro) por milheiro;
 
-b) Cigarrilhas - 62,43 (euro) por milheiro.
+b) Cigarrilhas - 50 % do imposto mínimo sobre os cigarros, aplicável aos cigarros vendidos ao preço médio ponderado dos mesmos, conforme previsto no n.º 5 do artigo 103.º
 
 3 -  (Revogado.)
 
@@ -27,6 +27,8 @@ b) Cigarrilhas - 62,43 (euro) por milheiro.
 6 - (Revogado.)
 
 7 -  (Revogado.)
+
+> Alterado pelo/a Artigo 97.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 253.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
