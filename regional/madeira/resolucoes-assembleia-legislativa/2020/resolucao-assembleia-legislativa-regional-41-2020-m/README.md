@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-10-27 | Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 41/2020/M |
+| 2025-01-01 | Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 35/2024/M |

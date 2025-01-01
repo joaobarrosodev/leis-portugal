@@ -10,8 +10,10 @@ a) Garantir a seletividade da GEDALM através da fixação anual de critérios p
 
 b) Emitir parecer relativamente às avaliações iguais ou superiores a Desempenho muito bom e quanto às avaliações de Desempenho inadequado;
 
-c) Proceder à avaliação extraordinária, mediante ponderação curricular, na sequência de proposta do avaliador designado, nos termos do n.º 4 do artigo 9.º;
+c) (Revogada.)
 
 d) Dar parecer sobre as reclamações da avaliação dos dirigentes.
 
 4 - O Conselho Coordenador da Avaliação aprova o respetivo regulamento de funcionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 35/2024/M - Diário da República n.º 248/2024, Série I de 2024-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/35-2024-901014297), em vigor a partir de 2025-01-01

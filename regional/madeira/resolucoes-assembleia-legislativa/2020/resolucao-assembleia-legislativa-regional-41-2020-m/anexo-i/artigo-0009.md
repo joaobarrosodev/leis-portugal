@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Periodicidade e prazos
 
-1 - A avaliação ordinária reporta-se ao biénio anterior, devendo ocorrer no ano seguinte ao do período sob avaliação, nos termos seguintes:
+1 - A avaliação ordinária tem periodicidade anual e respeita ao desempenho no ano civil anterior, nos termos seguintes:
 
 a) Na primeira quinzena de janeiro, entrega pelos avaliados aos respetivos avaliadores, dos formulários de autoavaliação devidamente preenchidos e realização da avaliação;
 
@@ -16,6 +16,12 @@ f) Até ao dia 30 de abril, homologação das avaliações pelo secretário-gera
 
 2 - A avaliação extraordinária aplica-se nas situações em que o trabalhador não reúna as condições previstas no artigo 11.º e não possua uma última avaliação que nessa situação possa relevar ou que, possuindo-a, pretenda a sua substituição.
 
-3 - A avaliação extraordinária compreende a ponderação curricular, sendo-lhe aplicada a periodicidade e, com as devidas adaptações, os prazos previstos no n.º 1.
+3 - A avaliação extraordinária compreende a ponderação curricular, que se traduz na avaliação do currículo do trabalhador referente aos últimos três anos.
 
-4 - A avaliação extraordinária é feita pelo Conselho Coordenador da Avaliação, mediante proposta de avaliador especificamente nomeado pelo secretário-geral.
+4 - A ponderação curricular é solicitada pelo trabalhador até ao dia 31 de dezembro do ano civil que antecede a avaliação, mediante requerimento apresentado ao secretário-geral, acompanhado da documentação que o trabalhador considere relevante.
+
+5 - A avaliação é realizada pelo imediato superior hierárquico ou, na sua falta ou impedimento, por avaliador designado pelo secretário-geral.
+
+6 - A fim de garantir o cumprimento dos prazos previstos no presente regulamento, os serviços informam os trabalhadores abrangidos pelo n.º 2, na primeira quinzena de dezembro do ano que antecede a avaliação, de que devem requerer a avaliação por ponderação curricular.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 35/2024/M - Diário da República n.º 248/2024, Série I de 2024-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/35-2024-901014297), em vigor a partir de 2025-01-01

@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo I](anexo-i/anexo.md)
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objeto e Âmbito de aplicação](anexo-i/artigo-0001.md)

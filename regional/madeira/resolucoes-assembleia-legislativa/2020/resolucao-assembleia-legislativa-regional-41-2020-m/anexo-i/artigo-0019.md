@@ -12,6 +12,8 @@
 
 6 - Das competências contratualizadas, no mínimo de sete, devem constar, obrigatoriamente, três previamente determinadas para a carreira a que corresponde o trabalhador, sendo as outras negociadas de harmonia com a situação funcional do avaliado.
 
-7 - As competências previamente determinadas a que alude o número anterior são fixadas por deliberação do Conselho Coordenador da Avaliação, de harmonia com as necessidades orgânicas e funcionais verificadas.
+7 - As competências previamente determinadas a que aludem os números anteriores são fixadas pelo dirigente máximo do serviço, ouvido o Conselho Coordenador da Avaliação, por área de atividade e/ou grau de complexidade funcional.
 
 8 - As competências são selecionadas de entre as constantes do anexo vi, conjugado com o artigo 2.º, da Portaria n.º 359/2013, de 13 de dezembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 35/2024/M - Diário da República n.º 248/2024, Série I de 2024-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/35-2024-901014297), em vigor a partir de 2025-01-01
