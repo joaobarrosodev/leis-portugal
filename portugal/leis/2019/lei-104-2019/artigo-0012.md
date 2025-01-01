@@ -6,7 +6,7 @@ a) O nome, a nacionalidade, o mês e ano de nascimento e o sexo;
 
 b) O grau de incapacidade por motivo de deficiência ou doença crónica, quando aplicável;
 
-c) A indicação dos primeiros quatro dígitos do código postal e do município de residência;
+c) A indicação da freguesia de residência;
 
 d) Os números de identificação civil (NIC) e fiscal (NIF);
 
@@ -52,14 +52,18 @@ q) A data e o motivo de saída do empregador público.
 
 3 - Sem prejuízo de outras disposições legais, os dados pessoais registados no SIOE são os estritamente necessários e só podem ser utilizados para as finalidades previstas na presente lei.
 
-4 - A recolha, o registo e a atualização, bem como a exatidão dos dados de identificação e demais dados pessoais e profissionais dos trabalhadores é da responsabilidade dos respetivos empregadores públicos, diretamente ou através de entidades que prestem serviços partilhados.
+4 - A recolha, o registo e a atualização, bem como a exatidão dos dados de identificação e demais dados pessoais e profissionais dos trabalhadores, são da responsabilidade dos respetivos empregadores públicos, diretamente ou através de entidades ou serviços com atribuições e competências em matéria de serviços de apoio comuns ou partilhados no âmbito da gestão dos recursos humanos ou do processamento de remunerações.
 
-5 - Para além do registo e atualização da informação relativa aos seus próprios trabalhadores:
+5 - O registo e a atualização dos dados respeitantes aos trabalhadores dos empregadores públicos das Regiões Autónomas dos Açores e da Madeira podem ainda ser realizados através dos serviços regionais legalmente competentes pela gestão dos sistemas centralizados de gestão de recursos humanos no que respeita aos trabalhadores abrangidos, nos termos a definir por protocolo a celebrar com a entidade gestora do SIOE.
+
+6 - Para além do registo e atualização da informação relativa aos seus próprios trabalhadores:
 
 a) As secretarias-gerais ou os serviços setoriais competentes em matéria de recursos humanos procedem ao registo e atualização da informação relativa aos trabalhadores em exercício de funções nos gabinetes dos respetivos membros do Governo;
 
 b) A entidade gestora da valorização profissional procede ao registo e atualização da informação relativa aos trabalhadores em situação de valorização profissional.
 
-6 - O registo e atualização a que se refere o presente artigo pode ser efetuado de forma automática, através de ato de aceitação e ou validação do respetivo empregador público.
+7 - O registo e atualização a que se refere o presente artigo pode ser efetuado de forma automática, através de ato de aceitação e ou validação do respetivo empregador público.
 
-7 - É correspondentemente aplicável o disposto nos n.os 2 a 4 do artigo 9.º
+8 - É correspondentemente aplicável o disposto nos n.os 2 a 4 do artigo 9.º
+
+> Alterado pelo/a Artigo 330.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01

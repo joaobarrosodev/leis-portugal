@@ -36,6 +36,8 @@ d) De 1 a 15 de outubro, os dados reportados a 30 de setembro.
 
 4 - Para além do registo dos dados relativos aos seus próprios trabalhadores, as secretarias-gerais procedem ao registo dos dados relativos ao pessoal em funções nos gabinetes dos respetivos membros do Governo.
 
-5 - É aplicável, com as necessárias adaptações, o disposto nos n.os 2 a 4 do artigo 9.º, no n.º 5 do artigo 10.º e nos n.os 4 a 6 do artigo 12.º
+5 - É aplicável, com as necessárias adaptações, o disposto nos n.os 2 a 4 do artigo 9.º, no n.º 5 do artigo 10.º e nos n.os 4 a 7 do artigo 12.º
 
 6 - Cessa o dever de registo e atualização de informação agregada logo que se encontrem criadas as condições técnicas e operacionais, nos termos previstos no n.º 1 do artigo anterior.
+
+> Alterado pelo/a Artigo 330.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
