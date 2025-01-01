@@ -2,7 +2,7 @@
 
 Relativamente aos verificadores, são aplicáveis os requisitos constantes da norma harmonizada, na aceção do Regulamento (CE) n.º 765/2008, que estabelece requisitos para os organismos de validação e verificação de gases com efeito de estufa para utilização em acreditações ou outras formas de reconhecimento. São ainda aplicáveis os seguintes procedimentos, processos e disposições referidos no artigo 41.º, n.º 1:
 
-a) Um processo e uma estratégia para a comunicação com o operador de instalação ou de aeronave e outras partes pertinentes;
+a) Um processo e uma estratégia para a comunicação com o operador de instalação, o operador de aeronave ou a entidade regulamentada e outras partes pertinentes;
 
 b) Disposições adequadas para garantir a confidencialidade das informações obtidas;
 

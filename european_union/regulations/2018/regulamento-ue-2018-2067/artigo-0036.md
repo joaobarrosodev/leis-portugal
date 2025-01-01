@@ -40,6 +40,6 @@ c) Todos os requisitos do processo em matéria de competências são atualizados
 
 6. A competência e o desempenho do auditor CELE e do auditor-chefe CELE devem ser apreciados por um avaliador suficientemente competente.
 
-O avaliador competente deve acompanhar os auditores durante a verificação do relatório do operador de instalação ou de aeronave no local da instalação ou do operador de aeronave, consoante os casos, para determinar se satisfazem os critérios de competência.
+O avaliador competente deve acompanhar os auditores durante a verificação do relatório do operador de instalação ou de aeronave ou do relatório da entidade regulamentada no local da instalação, do operador de aeronave ou da entidade regulamentada, consoante o caso, para determinar se satisfazem os critérios de competência.
 
 7. Se um membro do pessoal não conseguir demonstrar que preenche os critérios de competência para uma tarefa específica que lhe tenha sido atribuída, o verificador deve identificar e providenciar formação adicional ou experiência de trabalho supervisionada. O verificador deve acompanhar esse membro do pessoal até que o mesmo demonstre preencher os critérios de competência.

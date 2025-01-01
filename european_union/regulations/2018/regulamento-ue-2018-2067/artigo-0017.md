@@ -47,3 +47,11 @@ d) A fração de biomassa do biocombustível ou do combustível de aviação ele
 e) A fração de biomassa agregada do biocombustível ou do combustível de aviação elegível não excede a quantidade de biomassa para a qual são fornecidos elementos comprovativos do cumprimento dos critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º, n.^os^ 2 a 7 e 10, da Diretiva (UE) 2018/2001;
 
 f) As mesmas quantidades de biocombustível ou combustível de aviação elegível não foram contabilizadas num relatório anterior, noutro sistema ou por qualquer outra entidade.
+
+7.
+
+Para efeitos de avaliação das informações constantes do relatório do operador de instalação ou de aeronave elaborado por força do anexo X-A do Regulamento de Execução (UE) 2018/2066, o verificador deve avaliar e confirmar:
+
+a) Caso os combustíveis não sejam utilizados no mesmo ano de referência, se foi corretamente aplicada a metodologia de afetação de quantidades de combustível aos diferentes fornecedores constante do plano de monitorização aprovado;
+
+b) Se as quantidades de combustível provenientes de um fornecedor utilizadas pelo operador de instalação ou de aeronave não excedem as quantidades adquiridas a esse fornecedor, tendo igualmente em conta as quantidades armazenadas, calculadas de acordo com a metodologia constante do plano de monitorização aprovado.

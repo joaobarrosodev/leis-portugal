@@ -16,7 +16,7 @@ iii) técnicas de amostragem referentes à amostragem de dados e à verificaçã
 
 iv) avaliação dos sistemas de dados e informação, sistemas informáticos, atividades de fluxo de dados, atividades de controlo, sistemas de controlo e procedimentos aplicáveis às atividades de controlo;
 
-c) Capacidade para desempenhar as atividades relacionadas com a verificação do relatório de um operador de instalação ou de aeronave tal como é exigido pelo capítulo II;
+c) Capacidade para desempenhar as atividades relacionadas com a verificação do relatório de um operador de instalação ou de aeronave ou do relatório de uma entidade regulamentada tal como é exigido pelo capítulo II;
 
 d) Conhecimento e experiência dos aspetos técnicos setoriais relativos à monitorização e comunicação de informações, que são pertinentes para o âmbito das atividades referidas no anexo I em relação às quais o auditor CELE está a realizar a verificação.
 

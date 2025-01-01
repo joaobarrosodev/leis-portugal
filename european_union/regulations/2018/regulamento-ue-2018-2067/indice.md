@@ -110,6 +110,64 @@
 
 [Artigo 43.º — Imparcialidade e independência](artigo-0043.md)
 
+## CAPÍTULO III-A
+
+### VERIFICAÇÃO DOS RELATÓRIOS DAS ENTIDADES REGULAMENTADAS
+
+[Artigo 43.º-A — Fiabilidade da verificação dos relatórios das entidades regulamentadas](artigo-0043-a.md)
+
+[Artigo 43.º-B — Obrigações gerais do verificador](artigo-0043-b.md)
+
+[Artigo 43.º-C — Obrigações pré-contratuais](artigo-0043-c.md)
+
+[Artigo 43.º-D — Tempo de trabalho](artigo-0043-d.md)
+
+[Artigo 43.º-E — Informações facultadas pela entidade regulamentada](artigo-0043-e.md)
+
+[Artigo 43.º-F — Análise estratégica](artigo-0043-f.md)
+
+[Artigo 43.º-G — Análise dos riscos](artigo-0043-g.md)
+
+[Artigo 43.º-H — Plano de verificação](artigo-0043-h.md)
+
+[Artigo 43.º-I — Atividades de verificação](artigo-0043-i.md)
+
+[Artigo 43.º-J — Procedimentos analíticos](artigo-0043-j.md)
+
+[Artigo 43.º-K — Verificação dos dados](artigo-0043-k.md)
+
+[Artigo 43.º-L — Verificação da correta aplicação da metodologia de monitorização](artigo-0043-l.md)
+
+[Artigo 43.º-M — Verificação dos métodos aplicados em caso de falta de dados](artigo-0043-m.md)
+
+[Artigo 43.º-N — Amostragem](artigo-0043-n.md)
+
+[Artigo 43.º-O — Tratamento de inexatidões, não conformidades e situações de incumprimento](artigo-0043-o.md)
+
+[Artigo 43.º-P — Nível de materialidade](artigo-0043-p.md)
+
+[Artigo 43.º-Q — Conclusões sobre a verificação, reexame independente e registos](artigo-0043-q.md)
+
+[Artigo 43.º-R — Relatório de verificação](artigo-0043-r.md)
+
+[Artigo 43.º-S — Limitação do âmbito](artigo-0043-s.md)
+
+[Artigo 43.º-T — Tratamento das não conformidades não materiais pendentes](artigo-0043-t.md)
+
+[Artigo 43.º-U — Melhoria do processo de monitorização e comunicação de informações](artigo-0043-u.md)
+
+[Artigo 43.º-V — Visitas aos locais e verificação simplificada](artigo-0043-v.md)
+
+[Artigo 43.º-W — Condições para a dispensa de visitas aos locais](artigo-0043-w.md)
+
+[Artigo 43.º-X — Plano de verificação simplificado e visitas virtuais aos locais](artigo-0043-x.md)
+
+[Artigo 43.º-Y — Âmbito da acreditação](artigo-0043-y.md)
+
+[Artigo 43.º-Z — Procedimentos e documentação do verificador](artigo-0043-z.md)
+
+[Artigo 43.º-ZA — Imparcialidade e independência](artigo-0043-za.md)
+
 ## CAPÍTULO IV
 
 ### ACREDITAÇÃO
@@ -216,8 +274,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Regulamento de Execução (UE) 2019/1842 da Comissão, de 31 de outubro de 2019, que estabelece normas de aplicação da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante a novas disposições relativas aos ajustamentos na atribuição de licenças de emissão a título gratuito devido a alterações do nível de atividade (JO L 282 de 4.11.2019, p. 20).
+> ([^1^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2019/1842 da Comissão, de 31 de outubro de 2019, que estabelece normas de aplicação da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante a novas disposições relativas aos ajustamentos na atribuição de licenças de emissão a título gratuito devido a alterações do nível de atividade (JO L 282 de 4.11.2019, p. 20).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8, ELI: [http://data.europa.eu/eli/reg_del/2019/331/oj](http://data.europa.eu/eli/reg_del/2019/331/oj)).
+> ([^2^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8, ELI: [http://data.europa.eu/eli/reg_del/2019/331/oj](http://data.europa.eu/eli/reg_del/2019/331/oj)).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#src.E0004)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3, ELI: [http://data.europa.eu/eli/reg_del/2019/1122/oj](http://data.europa.eu/eli/reg_del/2019/1122/oj)).
+> ([^3^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3, ELI: [http://data.europa.eu/eli/reg_del/2019/1122/oj](http://data.europa.eu/eli/reg_del/2019/1122/oj)).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2003/96/CE do Conselho, de 27 de Outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51, ELI: [http://data.europa.eu/eli/dir/2003/96/oj](http://data.europa.eu/eli/dir/2003/96/oj)).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4, ELI: [http://data.europa.eu/eli/dir/2020/262/oj](http://data.europa.eu/eli/dir/2020/262/oj)).

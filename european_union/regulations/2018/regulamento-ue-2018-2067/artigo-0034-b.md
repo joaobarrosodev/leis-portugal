@@ -14,6 +14,6 @@ b) Se o verificador não tiver efetuado uma visita física ao local em dois per�
 
 c) Se, durante o período de informação, tiverem sido introduzidas alterações significativas no plano de monitorização, nomeadamente as referidas no artigo 15.º, n.º 4, do Regulamento de Execução (UE) 2018/2066;
 
-d) Se, para o período de informação anterior, o valor de estado de conformidade no Registo da União a que se refere o quadro XIV-I do anexo XIII do Regulamento Delegado (UE) 2019/1122 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0004)) for diferente do símbolo A.
+d) Se, para o período de informação anterior, o valor de estado de conformidade no Registo da União a que se refere o quadro XIV-I do anexo XIII do Regulamento Delegado (UE) 2019/1122 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0004)) for diferente do símbolo A.
 
 4. O disposto no n.º 3, alínea d), não se aplica se o operador de aeronave for elegível para uma verificação simplificada nos termos do artigo 33.º, n.º 2.

@@ -8,6 +8,8 @@ a) A data e o local previstos das verificações que planeia realizar, incluindo
 
 b) O endereço e os contactos dos operadores de instalação ou operadores de aeronave cujos relatórios sobre as emissões, relatórios de dados de referência, relatórios de dados de novo operador ou relatórios anuais sobre o nível de atividade está incumbido de verificar;
 
-c) Os nomes dos membros da equipa de verificação e o âmbito da acreditação que abrange a atividade exercida pelo operador de instalação ou de aeronave.
+b-A) O endereço e os contactos das entidades regulamentadas cujos relatórios sobre as emissões está incumbido de verificar;
+
+c) Os nomes dos membros da equipa de verificação e o âmbito da acreditação que abrange a atividade exercida pelo operador de instalação, pelo operador de aeronave ou pela entidade regulamentada.
 
 2. Se as informações referidas no n.º 1 sofrerem alterações, o verificador deve notificá-las ao organismo nacional de acreditação no prazo acordado com esse organismo.

@@ -16,6 +16,8 @@ Para efeitos do primeiro parágrafo, alínea a), o relatório do operador de ins
 
 2. O operador de instalação ou de aeronave deve apresentar o relatório de verificação à autoridade competente juntamente com o relatório do operador de instalação ou de aeronave em causa.
 
+2-A. Se o operador de instalação ou de aeronave disponibilizar à entidade regulamentada as informações pertinentes enumeradas no anexo X-A do Regulamento de Execução (UE) 2018/2066 em conformidade com o artigo 75.º-V, n.º 2, do mesmo regulamento, deve também disponibilizar à entidade regulamentada as informações pertinentes a que se refere o n.º 3, alíneas l), o), r-E) e s), do presente artigo.
+
 3.
 
 O relatório de verificação deve conter, pelo menos, os seguintes elementos:
@@ -63,6 +65,8 @@ r-B) Quando aplicável, a confirmação de que foi verificada a data de início 
 r-C) Confirmação de que o verificador controlou a aplicação das recomendações no domínio da eficiência energética a que se refere o artigo 17.º-A do presente regulamento e de que a aplicação dessas recomendações foi concluída, incluindo, se for caso disso, uma descrição de quaisquer constatações e observações;
 
 r-D) Confirmação de que o verificador realizou as verificações a que se refere o artigo 17.º-B do presente regulamento e confirmação de que está preenchida uma das condições a que se refere o artigo 22.º-A, n.º 1, do Regulamento Delegado (UE) 2019/331, incluindo, se for caso disso, uma descrição de quaisquer constatações e observações;
+
+r-E) Confirmação de que o verificador realizou as verificações a que se refere o artigo 16.º, n.º 2, alínea h-A), e o artigo 17.º, n.º 7, do presente regulamento e de que as quantidades de combustíveis utilizados provenientes de um fornecedor não excedem a quantidade que o operador de instalação ou de aeronave adquiriu a esse fornecedor, tendo igualmente em conta as quantidades armazenadas, calculadas de acordo com a metodologia constante do plano de monitorização aprovado, incluindo uma descrição de quaisquer outras constatações ou observações;
 
 s) Recomendações de melhorias, se for caso disso;
 

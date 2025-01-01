@@ -24,6 +24,8 @@ g) A coerência entre os dados agregados contidos no relatório de um operador d
 
 h) Se o operador aplicar uma metodologia baseada na medição, na aceção do artigo 21.º, n.º 1, do Regulamento de Execução (UE) 2018/2066, os valores medidos utilizando os resultados dos cálculos realizados pelo operador em conformidade com o artigo 46.ºdo mesmo regulamento de execução;
 
+h-A) Para efeitos da avaliação das informações constantes do relatório do operador de instalação ou de aeronave elaborado por força do anexo X-A do Regulamento de Execução (UE) 2018/2066, a coerência entre essas informações e os elementos comprovativos apresentados pelo operador de instalação ou de aeronave, incluindo faturas de combustível, notas de entrega e contratos com fornecedores de combustível;
+
 i) A fiabilidade e a exatidão dos dados.
 
 3. Para verificar a exaustividade dos voos referida no n.º 2, alínea d), o verificador deve utilizar os dados de tráfego aéreo do operador de aeronave, incluindo dados obtidos junto do Eurocontrol ou de outras organizações relevantes que tratem informações de tráfego aéreo idênticas às que o Eurocontrol tem ao seu dispor.

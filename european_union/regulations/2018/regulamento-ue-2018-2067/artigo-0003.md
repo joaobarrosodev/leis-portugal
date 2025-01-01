@@ -14,11 +14,11 @@ Para efeitos do presente regulamento são aplicáveis, além das definições co
 
 6) «Inexatidão material»: uma inexatidão que, na opinião do verificador, individualmente ou em conjunto com outras inexatidões, excede o nível de materialidade ou pode afetar o tratamento do relatório do operador de instalação, do operador de aeronave ou da entidade regulamentada pela autoridade competente;
 
-6-A) «Relatório anual sobre o nível de atividade»: um relatório apresentado por um operador nos termos do artigo 3.º, n.º 3, do Regulamento de Execução (UE) 2019/1842 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0001));
+6-A) «Relatório anual sobre o nível de atividade»: um relatório apresentado por um operador nos termos do artigo 3.º, n.º 3, do Regulamento de Execução (UE) 2019/1842 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 6-B) «Relatório da entidade regulamentada»: o relatório anual sobre as emissões apresentado pela entidade regulamentada nos termos do artigo 75.º-P do Regulamento de Execução (UE) 2018/2066;
 
-7) «Relatório do operador de instalação ou de aeronave»: o relatório anual sobre as emissões a apresentar pelo operador de instalação ou pelo operador de aeronave nos termos do artigo 14.º, n.º 3, da Diretiva 2003/87/CE, o relatório de dados de referência apresentado pelo operador nos termos do artigo 4.º, n.º 2, do Regulamento Delegado (UE) 2019/331 ([^2^](http://publications.europa.eu/resource/cellar/c05d284f-22cf-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0002)) da Comissão, o relatório de dados de novo operador apresentado pelo operador nos termos do artigo 5.º, n.º 2, do mesmo regulamento ou o relatório anual sobre o nível de atividade;
+7) «Relatório do operador de instalação ou de aeronave»: o relatório anual sobre as emissões a apresentar pelo operador de instalação ou pelo operador de aeronave nos termos do artigo 14.º, n.º 3, da Diretiva 2003/87/CE, o relatório de dados de referência apresentado pelo operador nos termos do artigo 4.º, n.º 2, do Regulamento Delegado (UE) 2019/331 ([^2^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0002)) da Comissão, o relatório de dados de novo operador apresentado pelo operador nos termos do artigo 5.º, n.º 2, do mesmo regulamento ou o relatório anual sobre o nível de atividade;
 
 8) «Âmbito da acreditação»: as atividades referidas no anexo I para as quais é pedida ou foi concedida acreditação;
 

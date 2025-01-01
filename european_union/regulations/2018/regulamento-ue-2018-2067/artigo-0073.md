@@ -4,9 +4,9 @@
 
 A autoridade competente do Estado-Membro onde o verificador estiver a realizar a verificação deve transmitir anualmente ao organismo nacional de acreditação que o acreditou, pelo menos, as seguintes informações:
 
-a) Os resultados pertinentes da verificação do relatório do operador de instalação ou de aeronave, bem como dos relatórios de verificação, designadamente as não conformidades desse verificador com o presente regulamento;
+a) Os resultados pertinentes da verificação do relatório do operador de instalação, do operador de aeronave ou da entidade regulamentada, bem como dos relatórios de verificação correspondentes, designadamente as não conformidades desse verificador com o presente regulamento;
 
-b) Os resultados da inspeção do operador de instalação ou de aeronave, se esses resultados forem pertinentes para o organismo nacional de acreditação, no que respeita à acreditação e à supervisão do verificador, ou se incluírem casos identificados de não conformidade desse verificador com o presente regulamento;
+b) Os resultados da inspeção do operador de instalação, do operador de aeronave, ou da entidade regulamentada, se esses resultados forem pertinentes para o organismo nacional de acreditação, no que respeita à acreditação e à supervisão do verificador, ou se incluírem casos identificados de não conformidade desse verificador com o presente regulamento;
 
 c) Os resultados da avaliação da documentação de verificação interna desse verificador, se a autoridade competente a tiver avaliado nos termos do artigo 26.º, n.º 3;
 

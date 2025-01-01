@@ -12,6 +12,8 @@ No decurso da verificação, o verificador deve determinar se:
 
 a) O relatório do operador de instalação ou de aeronave está completo e cumpre os requisitos estabelecidos no anexo X do Regulamento de Execução (UE) 2018/2066, no anexo IV do Regulamento Delegado (UE) 2019/331 ou no artigo 3.º, n.º 2, do Regulamento de Execução (UE) 2019/1842, conforme adequado;
 
+a-A) As informações constantes do relatório do operador de instalação ou de aeronave elaborado por força do anexo X-A do Regulamento de Execução (UE) 2018/2066 estão completas e cumprem os requisitos estabelecidos nesse anexo;
+
 b) O operador de instalação ou de aeronave agiu em conformidade com os requisitos do título de emissão de gases com efeito de estufa e do plano de monitorização aprovado pela autoridade competente, se estiver em causa a verificação do relatório sobre as emissões de um operador de instalação, e com os requisitos do plano de monitorização aprovado pela autoridade competente, se estiver em causa a verificação de um relatório sobre as emissões de um operador de aeronave;
 
 c) Caso esteja em causa a verificação de um relatório de dados de referência, de um relatório de dados de novo operador ou de um relatório anual sobre o nível de atividade de um operador, o operador agiu em conformidade com os requisitos do plano metodológico de monitorização elaborado nos termos do artigo 8.º do Regulamento Delegado (UE) 2019/331 e aprovado pela autoridade competente;
