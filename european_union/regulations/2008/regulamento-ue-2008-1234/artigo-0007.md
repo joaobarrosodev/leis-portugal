@@ -2,9 +2,11 @@
 
 1. Caso se proceda à notificação ou ao pedido de várias alterações, deve apresentar-se uma notificação ou um pedido distintos, em conformidade com os capítulos II ou III ou com o artigo 19.º, conforme adequado, relativamente a cada uma das alterações pretendidas.
 
-2. Em derrogação ao n.º 1, aplica-se o seguinte:
+2.
 
-a) Quando a mesma autoridade competente for notificada, ao mesmo tempo, de alterações menores idênticas de tipo IA dos termos de uma ou mais autorizações de introdução no mercado de um mesmo titular, uma única notificação, feita nos termos dos artigos 8.º e 14.º, pode contemplar todas essas alterações;
+Em derrogação ao n.º 1, aplica-se o seguinte:
+
+a) Quando forem notificadas, ao mesmo tempo, uma ou mais alterações menores de tipo IA dos termos das mesmas autorizações de introdução no mercado, uma única notificação, feita nos termos do artigo 8.º ou 14.°, pode contemplar todas essas alterações;
 
 b) Quando se apresentarem, ao mesmo tempo, vários pedidos de alteração dos termos da mesma autorização de introdução no mercado, um pedido único pode contemplar todas essas alterações, desde que estas últimas sejam abrangidas por um dos casos enumerados no anexo III;
 

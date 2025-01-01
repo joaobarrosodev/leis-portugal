@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-02 | REGULAMENTO (UE) N. o 712/2012 |
 | 2013-08-04 | leis-portugal (ato por identificar) |
 | 2021-05-13 | REGULAMENTO DELEGADO (UE) 2021/756 |
+| 2025-01-01 | REGULAMENTO DELEGADO (UE) 2024/1701 |

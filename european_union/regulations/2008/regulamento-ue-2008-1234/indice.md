@@ -18,11 +18,15 @@
 
 [Artigo 6.º — Alterações que implicam a revisão da informação sobre o medicamento](artigo-0006.md)
 
+[Artigo 6.º-A — Instrumentos regulamentares adicionais](artigo-0006-a.md)
+
 [Artigo 7.º — Agrupamento de alterações](artigo-0007.md)
+
+[Artigo 7.º-A — Superagrupamento de variações](artigo-0007-a.md)
 
 ## CAPÍTULO II
 
-### ALTERAÇÕES DAS AUTORIZAÇÕES DE INTRODUÇÃO NO MERCADO CONCEDIDAS AO ABRIGO DA DIRECTIVA 87/22/CEE, DO CAPÍTULO 4 DA DIRECTIVA 2001/82/CE OU DO CAPÍTULO 4 DA DIRECTIVA 2001/83/CE
+### ALTERAÇÕES DAS AUTORIZAÇÕES DE INTRODUÇÃO NO MERCADO CONCEDIDAS EM CONFORMIDADE COM O CAPÍTULO 4 DA DIRETIVA 2001/83/CE
 
 [Artigo 8.º — Procedimento de notificação de alterações menores de tipo IA](artigo-0008.md)
 
@@ -64,7 +68,9 @@
 
 [Artigo 17.º — Medidas de conclusão dos procedimentos previstos nos artigos 14.º a 16.º](artigo-0017.md)
 
-[Artigo 18.º — Vacinas contra a gripe humana](artigo-0018.md)
+[Artigo 18.º](artigo-0018.md)
+
+[Vacinas contra a gripe humana e vacinas contra o coronavírus humano](vacinas-contra-a-gripe-humana-e-vacinas-contra-o-coronavirus.md)
 
 ## CAPÍTULO IV
 
@@ -76,7 +82,7 @@
 
 [Artigo 20.º — Procedimento de partilha de trabalho](artigo-0020.md)
 
-[Artigo 21.º — Situação de pandemia relacionada com a gripe humana e com o coronavírus humano](artigo-0021.md)
+[Artigo 21.º — Emergência de saúde pública](artigo-0021.md)
 
 [Artigo 22.º — Restrições urgentes de segurança](artigo-0022.md)
 
@@ -88,6 +94,8 @@
 
 [Artigo 23.º-A](artigo-0023-a.md)
 
+[Conformidade com o plano de investigação pediátrica](conformidade-com-o-plano-de-investigacao-pediatrica.md)
+
 [Artigo 24.º — Execução das alterações](artigo-0024.md)
 
 [Artigo 24.º-A — Aplicação de disposições nacionais relativas a alterações às autorizações de introdução no mercado exclusivamente nacionais](artigo-0024-a.md)
@@ -97,8 +105,6 @@
 ### DISPOSIÇÕES FINAIS
 
 [Artigo 25.º — Controlo permanente](artigo-0025.md)
-
-[Artigo 26.º — Revisão](artigo-0026.md)
 
 [Artigo 27.º — Revogação e disposição transitória](artigo-0027.md)
 
@@ -120,11 +126,7 @@
 
 [Elementos a apresentar](anexo-iv/elementos-a-apresentar.md)
 
-## ANEXO V
-
-[PARTE 1:](anexo-v/parte-1.md)
-
-[PARTE 2:](anexo-v/parte-2.md)
+[ANEXO V](anexo-v/anexo.md)
 
 ## ANEXO VI
 
@@ -132,10 +134,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 15 de 17.1.1987, p. 38.
+> ([^1^](http://publications.europa.eu/resource/cellar/60ad4dc7-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2022/2371 do Parlamento Europeu e do Conselho, de 23 de novembro de 2022, relativo às ameaças transfronteiriças graves para a saúde e que revoga a Decisão n.º 1082/2013/UE (JO L 314 de 6.12.2022, p. 26, ELI: [http://data.europa.eu/eli/reg/2022/2371/oj](http://data.europa.eu/eli/reg/2022/2371/oj)).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Decisão n.º 1082/2013/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2013, relativa às ameaças sanitárias transfronteiriças graves e que revoga a Decisão n.º 2119/98/CE (JO L 293 de 5.11.2013, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/60ad4dc7-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0002)) No que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, intravenosa, intramuscular, subcutânea e outras.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0003)) No que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, endovenosa, intramuscular, subcutânea e outras. No que respeita à administração a aves de capoeira, as vias respiratória, oral e ocular (nebulização) utilizadas na vacinação são consideradas vias de administração equivalentes.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 35 de 15.2.1995, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/60ad4dc7-f91e-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 35 de 15.2.1995, p. 1.

@@ -6,9 +6,7 @@ Se o pedido preencher os requisitos previstos no primeiro parágrafo, a autorida
 
 2. No prazo de 60 dias após a data do aviso de receção de um pedido válido, a autoridade competente deve concluir a avaliação.
 
-A autoridade competente pode reduzir o período referido no primeiro parágrafo, tendo em conta a urgência do caso, ou alargá-lo a 90 dias, caso se trate de alterações enumeradas no anexo V, parte 1, ou de um agrupamento de alterações em conformidade com o artigo 13.º-D, n.º 2, alínea c).
-
-O período referido no primeiro parágrafo é de 90 dias para as alterações enumeradas no anexo V, parte 2.
+A autoridade competente pode reduzir o prazo referido no primeiro parágrafo, tendo em conta a urgência do caso, ou alargá-lo a 90 dias, caso se trate de alterações enumeradas no anexo V ou de um agrupamento de alterações em conformidade com o artigo 13.º-D, n.º 2, primeiro parágrafo, alínea c).
 
 3. Nos períodos referidos no n.º 2, a autoridade competente pode solicitar ao titular que envie informações suplementares, num prazo por ela determinado. Nesse caso, o procedimento fica suspenso até à receção das informações suplementares solicitadas e a autoridade competente pode prorrogar o período referido no n.º 2.
 

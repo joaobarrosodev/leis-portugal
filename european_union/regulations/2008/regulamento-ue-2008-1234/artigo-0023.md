@@ -20,17 +20,13 @@ ii) alterações relativas à introdução de uma nova contraindicação,
 
 iii) alterações relativas à modificação da posologia,
 
-iv) alterações relativas à introdução de novas espécies-alvo não utilizadas na alimentação humana ou à modificação de uma já existente no caso de medicamentos veterinários,
-
-v) alterações relativas à substituição ou adição de um serótipo, estirpe, antigénio ou combinação de serótipos, estirpes ou antigénios no caso de uma vacina veterinária,
-
 vi) alterações relativas à modificação da substância ativa de uma vacina sazonal, pré-pandémica ou pandémica contra a gripe humana,
 
-vii) alterações relativas à modificação do intervalo de segurança de um medicamento veterinário,
+viii) outras alterações de tipo II destinadas a executar modificações na decisão que concede a autorização de introdução no mercado devido a uma preocupação significativa de saúde pública,
 
-viii) outras alterações de tipo II destinadas a executar modificações na decisão que concede a autorização de introdução no mercado devido a uma preocupação significativa de saúde pública ou a uma preocupação significativa de saúde animal ou relativa ao ambiente no caso de medicamentos veterinários;
+ix) alterações relativas à modificação da substância ativa de uma vacina contra o coronavírus humano, [**►C1**](http://publications.europa.eu/resource/celex/32021R0756R%2801%29) incluindo a substituição ou a adição de um serótipo, estirpe, antigénio ou sequência codificante ou combinação de serótipos, estirpes, antigénios ou sequências codificantes,**◄**
 
-ix) alterações relativas à modificação da substância ativa de uma vacina contra o coronavírus humano, [**►C1**](http://publications.europa.eu/resource/celex/32021R0756R%2801%29) incluindo a substituição ou a adição de um serótipo, estirpe, antigénio ou sequência codificante ou combinação de serótipos, estirpes, antigénios ou sequências codificantes;**◄**
+x) Alterações relativas à substituição ou adição de um serótipo, estirpe, antigénio ou sequência codificante ou combinação de serótipos, estirpes, antigénios ou sequências codificantes de uma vacina para uso humano com potencial para dar resposta a uma emergência de saúde pública;
 
 b) No prazo de doze meses após a receção da informação referida no artigo 17.º, n.º 1, alínea c), nos restantes casos.
 
