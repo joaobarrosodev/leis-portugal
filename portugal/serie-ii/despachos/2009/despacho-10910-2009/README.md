@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-04-29 | Despacho n.º 10910/2009 |
+| 2025-01-01 | Despacho n.º 13796/2012 e mais 3 atos |

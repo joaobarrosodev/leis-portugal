@@ -4,14 +4,20 @@ Os medicamentos abrangidos por este regime especial de comparticipação são aq
 
 Assim, nos termos da alínea b) do n.º 1 do artigo 2.º, dos n.os 3 a 5 do artigo 3.º e do artigo 6.º do [Decreto-Lei n.º 118/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-1992-302737), de 25 de Junho, na sua redacção actual, determino o seguinte:
 
-1 - Os medicamentos destinados ao tratamento da infertilidade, em especial os da procriação medicamente assistida, são comparticipados pelo escalão B (69 %) nos termos consagrados neste diploma.
+1 - (Revogado.)
 
-2 - Os medicamentos que beneficiam do regime especial de comparticipação previsto no n.º 1 são os constantes do anexo deste despacho, que dele faz parte integrante, sem prejuízo do disposto no número seguinte.
+> Revogado pelo/a [Portaria n.º 300/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/300-2024-897543551), publicado em 2024-11-25, com efeitos a partir de 2025-01-01.
 
-3 - Os medicamentos abrangidos pelo presente despacho apenas podem ser prescritos por médicos no contexto do tratamento da infertilidade, devendo o médico prescritor fazer, na receita, menção expressa do presente despacho.
+2 - (Revogado.)
 
-4 - A inclusão de outros medicamentos no presente regime especial de comparticipação depende de requerimentos dos seus titulares de autorização de introdução no mercado, nos termos definidos no [Decreto-Lei n.º 118/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-1992-302737), de 25 de Junho, na sua redacção actual, devendo em caso de deferimento, ser alterado o anexo do presente despacho.
+3 - (Revogado.)
 
-5 - O presente despacho entra em vigor no dia 1 de Junho.
+4 - (Revogado.)
 
-22 de Agosto de 2009. - O Secretário de Estado Adjunto e da Saúde, Francisco Ventura Ramos.
+> Alterado pelo/a [Despacho n.º 13796/2012](https://diariodarepublica.pt/dr/detalhe/despacho/13796-2012-3236812), publicado em 2012-10-24.
+
+5 - (Revogado.)
+
+22 de Abril de 2009. - O Secretário de Estado Adjunto e da Saúde, Francisco Ventura Ramos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1227/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1227-2009-3360450), publicado em 2009-05-07.
