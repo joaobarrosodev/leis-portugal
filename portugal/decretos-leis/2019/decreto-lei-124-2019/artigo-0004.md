@@ -1,7 +1,15 @@
 ###### Artigo 4.º — Prazo para adaptação da delimitação da Reserva Ecológica Nacional às orientações estratégicas de âmbito nacional e regional
 
-1 - As delimitações de Reserva Ecológica Nacional (REN) devem conformar-se com as orientações estratégicas de âmbito nacional e regional no prazo de cinco anos após a entrada em vigor da portaria referida no n.º 5 do artigo 8.º do Decreto-Lei n.º 166/2008, de 22 de agosto, na redação introduzida pelo presente decreto-lei.
+1 - (Revogado.)
 
-2 - O não cumprimento do prazo previsto no número anterior suspende o regime de usos e ações compatíveis previsto no artigo 20.º do Decreto-Lei n.º 166/2008, de 22 de agosto, na redação introduzida pelo presente decreto-lei, nas áreas integradas na REN dos planos municipal ou intermunicipal em causa.
+2 - (Revogado.)
 
-3 - No caso de procedimentos de revisão de planos territoriais de âmbito municipal ou intermunicipal em cumprimento do previsto no n.º 2 do artigo 199.º do Decreto-Lei n.º 80/2015, de 14 de maio, a adaptação da delimitação da REN pode ser concluída no prazo previsto no n.º 1.
+3 - (Revogado.)
+
+4 - As delimitações da REN devem conformar-se com as orientações estratégicas de âmbito nacional e regional estabelecidas na Portaria n.º 336/2019, de 26 de setembro.
+
+5 - Excetua-se do disposto no número anterior o aproveitamento da REN em vigor, com as necessárias adaptações, nos procedimentos de revisão ou alteração de planos diretores municipais em cumprimento do artigo 199.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual, desde que, até 31 de dezembro de 2024, tenha ocorrido a primeira reunião da comissão consultiva, nos termos da alínea a) do n.º 1 do artigo 13.º da Portaria n.º 277/2015, de 10 de setembro, ou a conferência procedimental a que se refere o n.º 3 do artigo 86.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual.
+
+6 - Para efeitos do disposto no número anterior, a realização da última reunião da comissão consultiva, em conferência procedimental, nos termos da alínea b) do n.º 1 do artigo 13.º da Portaria n.º 277/2015, de 10 de setembro, ou nos termos do n.º 3 do artigo 86.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual, com parecer favorável, tem de ocorrer até 31 de dezembro de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2024-901661922), em vigor a partir de 2025-01-01, produz efeitos a partir de 2024-09-27
