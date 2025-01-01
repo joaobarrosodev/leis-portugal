@@ -68,15 +68,41 @@ A1130 Soluções de ataque usadas que contenham cobre dissolvido
 
 A1140 Resíduos de catalisadores de cloreto cúprico e cianeto de cobre
 
-A1150 Cinzas de metais preciosos provenientes da incineração de placas de circuitos integrados não incluídas na lista B ([^39^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0040))
+A1150 Cinzas de metais preciosos provenientes da incineração de placas de circuitos integrados não incluídas na lista B ([^39^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0042))
 
 A1160 Baterias de chumbo/ácido usadas, intactas ou desmanteladas
 
 A1170 Resíduos de baterias não triados, à excepção das misturas de baterias incluídas exclusivamente na lista B. Resíduos de baterias não incluídos na lista B que contenham componentes abrangidos pelo anexo I num teor que os torne perigosos.
 
-A1180 Resíduos ou sucatas de circuitos eléctricos e electrónicos ([^40^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0041)) que contenham componentes tais como acumuladores e outras baterias incluídas na lista A, interruptores com mercúrio, vidros provenientes de tubos de raios catódicos e outros vidros activados, condensadores com PCB ou contaminados com substâncias incluídas no anexo I (por exemplo, cádmio, mercúrio, chumbo, bifenilos policlorados), num teor que lhes confira quaisquer das características abrangidas pelo anexo III (ver rubrica afim na lista B, B1110) ([^41^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0042))
+A1181 Resíduos elétricos e eletrónicos (ver rubrica afim Y49 na lista A da parte 3 do anexo V):
 
-A1190 Resíduos de cabos metálicos revestidos ou isolados com plástico que contêm ou estão contaminados por alcatrão de hulha, PCB ([^42^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0043)), chumbo, cádmio, outros compostos organo-halogenados ou outras substâncias incluídas no anexo I, em grau que lhes confira características abrangidas pelo anexo III.
+— Resíduos de equipamentos elétricos e eletrónicos
+
+— que contenham ou estejam contaminados com cádmio, chumbo, mercúrio, compostos organo-halogenados ou outros constituintes do anexo I de tal modo que os resíduos apresentem características do anexo III, ou
+
+— com um componente que contenha ou esteja contaminado com constituintes do anexo I de tal modo que o componente apresente características do anexo III, incluindo, mas não exclusivamente, qualquer dos seguintes componentes:
+
+— vidro de tubos de raios catódicos incluídos na lista A
+
+— uma bateria incluída na lista A
+
+— um interruptor, lâmpada, tubo fluorescente ou retroiluminação de um dispositivo de visualização que contenha mercúrio
+
+— um condensador que contenha PCB
+
+— um componente que contenha amianto
+
+— determinadas placas de circuito
+
+— determinados dispositivos de visualização
+
+— determinados componentes de plástico contendo um retardador de chama bromado
+
+— Componentes de resíduos de equipamentos elétricos e eletrónicos que contenham ou estejam contaminados com constituintes do anexo I de tal modo que os componentes dos resíduos apresentem características do anexo III, a menos que abrangidos por outra rubrica da lista A
+
+— Resíduos provenientes do tratamento de resíduos de equipamentos elétricos e eletrónicos ou componentes de resíduos de equipamentos elétricos e eletrónicos, que contenham ou estejam contaminados com constituintes do anexo I de tal modo que os resíduos apresentem características do anexo III (por exemplo, frações resultantes da trituração ou do desmantelamento), a menos que estejam abrangidos por outra rubrica da lista A
+
+A1190 Resíduos de cabos metálicos revestidos ou isolados com plástico que contêm ou estão contaminados por alcatrão de hulha, PCB ([^40^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0043)), chumbo, cádmio, outros compostos organo-halogenados ou outras substâncias incluídas no anexo I, em grau que lhes confira características abrangidas pelo anexo III.
 
 A2010 Resíduos de vidro proveniente de tubos catódicos e outros vidros activados
 
@@ -124,7 +150,7 @@ A3160 Resíduos de destilação não aquosos, halogenados ou não, provenientes 
 
 A3170 Resíduos da produção de hidrocarbonetos alifáticos halogenados (nomeadamente clorometano, dicloroetano, cloreto de vinilo, cloreto de vinilideno, cloreto de alilo e epicloridrina)
 
-A3180 Resíduos, substâncias e artigos que contenham, consistam em ou se encontrem contaminados com bifenilos policlorados (PCB), trifenilos policlorados (PCT), naftalenos policlorados (PCN), bifenilos polibromados (PBB) ou quaisquer análogos polibromados destes compostos, numa concentração igual ou superior a 50 mg/kg ([^43^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0044))
+A3180 Resíduos, substâncias e artigos que contenham, consistam em ou se encontrem contaminados com bifenilos policlorados (PCB), trifenilos policlorados (PCT), naftalenos policlorados (PCN), bifenilos polibromados (PBB) ou quaisquer análogos polibromados destes compostos, numa concentração igual ou superior a 50 mg/kg ([^41^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0044))
 
 A3190 Resíduos betuminosos (à excepção de betões betuminosos), provenientes da refinação, destilação e pirólise de matérias orgânicas
 
@@ -136,9 +162,9 @@ A4010 Resíduos da produção, preparação e utilização de produtos farmacêu
 
 A4020 Resíduos hospitalares e afins, isto é, resíduos provenientes de actividades médicas, de enfermagem, odontológicas, veterinárias ou conexas, bem como resíduos produzidos em hospitais e outras infra-estruturas, no decurso da observação ou do tratamento de pacientes, ou de projectos de investigação
 
-A4030 Resíduos da produção, formulação e utilização de biocidas e produtos fitofarmacêuticos, incluindo resíduos de pesticidas e herbicidas não especificados, fora do prazo de validade ([^44^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0045)) ou impróprios para a utilização inicialmente prevista
+A4030 Resíduos da produção, formulação e utilização de biocidas e produtos fitofarmacêuticos, incluindo resíduos de pesticidas e herbicidas não especificados, fora do prazo de validade ([^42^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0045)) ou impróprios para a utilização inicialmente prevista
 
-A4040 Resíduos da produção, formulação e utilização de produtos preservadores de madeiras ([^45^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0046))
+A4040 Resíduos da produção, formulação e utilização de produtos preservadores de madeiras ([^43^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0046))
 
 A4050 Resíduos que contenham, consistam em ou se encontrem contaminados com:
 
@@ -166,7 +192,7 @@ A4120 Resíduos que contenham, consistam em ou se encontrem contaminados com per
 
 A4130 Resíduos de embalagens e recipientes que contenham substâncias incluídas no anexo I em concentrações que lhes confiram características abrangidas pelo anexo III
 
-A4140 Resíduos que consistam em ou contenham produtos não especificados ou fora do prazo de validade [(44)](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0045) correspondentes às categorias incluídas no anexo I e que apresentem características abrangidas pelo anexo III
+A4140 Resíduos que consistam em ou contenham produtos não especificados ou fora do prazo de validade [(42)](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0045) correspondentes às categorias incluídas no anexo I e que apresentem características abrangidas pelo anexo III
 
 A4150 Resíduos não identificados e/ou novos de substâncias provenientes de actividades de investigação e desenvolvimento ou ensino, cujos efeitos na saúde humana e/ou no ambiente sejam desconhecidos
 

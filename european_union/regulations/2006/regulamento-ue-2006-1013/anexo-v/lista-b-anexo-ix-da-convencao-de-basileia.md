@@ -66,13 +66,13 @@ B1031 Resíduos de molibdénio, tungsténio, titânio, tântalo, nióbio e réni
 
 B1040 Sucatas de circuitos de centrais eléctricas não contaminadas com óleos lubrificantes, PCB ou PCT numa extensão que as torne perigosas
 
-B1050 Misturas de metais não ferrosos, sucatas de fracções pesadas que não contenham materiais do anexo I num teor que lhes confira quaisquer das características abrangidas pelo anexo III ([^46^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0047))
+B1050 Misturas de metais não ferrosos, sucatas de fracções pesadas que não contenham materiais do anexo I num teor que lhes confira quaisquer das características abrangidas pelo anexo III ([^44^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0047))
 
 B1060 Resíduos de selénio e telúrio na forma elementar, incluindo na forma pulvurulenta
 
 B1070 Resíduos de cobre e de ligas de cobre em formas dispersíveis, excepto no caso de conterem componentes incluídos no anexo I num teor que lhes confira características abrangidas pelo anexo III
 
-B1080 Cinzas e resíduos de zinco, incluindo resíduos de ligas de zinco, em formas dispersíveis, exceto no caso de conterem componentes incluídos no anexo I em teores que lhes confiram características abrangidas pelo anexo III ([^47^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0048))
+B1080 Cinzas e resíduos de zinco, incluindo resíduos de ligas de zinco, em formas dispersíveis, exceto no caso de conterem componentes incluídos no anexo I em teores que lhes confiram características abrangidas pelo anexo III ([^45^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0048))
 
 B1090 Resíduos de baterias conformes a especificações, à excepção das baterias com chumbo, cádmio ou mercúrio
 
@@ -101,14 +101,6 @@ B1100 Resíduos que contenham metais, provenientes da fusão, fundição ou refi
 — Escórias do processamento de metais preciosos para refinação
 
 — Escórias de estanho contendo tântalo com menos de 0,5 % de estanho
-
-B1110 Circuitos eléctricos e electrónicos:
-
-— Circuitos eléctricos e electrónicos constituídos unicamente por metais ou ligas
-
-— Resíduos ou sucata de circuitos eléctricos e electrónicos ([^48^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0049)) (incluindo placas de circuitos integrados) que não contenham componentes tais como acumuladores e outras baterias incluídos na lista A, interruptores com mercúrio, vidro de tubos de raios catódicos e outros vidros activados, condensadores com PCB, ou não contaminados com substâncias incluídas no anexo I (por exemplo, cádmio, mercúrio, chumbo, bifenilos policlorados) ou dos quais tenham sido removidas substâncias deste tipo, numa extensão que não lhes confira características abrangidas pelo anexo III (ver rubrica afim na lista A, A1180)
-
-— Circuitos eléctricos e electrónicos (incluindo placas de circuitos integrados, componentes electrónicos e fios) destinados a reutilização ([^49^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0050)) directa e não a reciclagem ou eliminação ([^50^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0051))
 
 B1115 Resíduos de cabos metálicos revestidos ou isolados com plástico, não incluídos na rubrica A1190 da lista A, excluindo os destinados às operações especificadas na secção A do anexo IV ou qualquer outra operação de eliminação que inclua, em qualquer das suas fases, processos térmicos não controlados, designadamente a combustão a céu aberto
 
@@ -206,13 +198,13 @@ B2110 Resíduos de bauxite («red mud») (pH — de moderado a inferior a 11,5 )
 
 B2120 Resíduos de soluções ácidas e básicas com pH superior a 2 e inferior a 11,5, que não possuam propriedades corrosivas ou outras características perigosas (ver entrada afim na lista A, A4090)
 
-B2130 Materiais betuminosos (resíduos de asfalto) provenientes da construção e manutenção rodoviárias que não contenham alcatrão ([^51^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0052)) (ver rubrica afim na lista A A3200)
+B2130 Materiais betuminosos (resíduos de asfalto) provenientes da construção e manutenção rodoviárias que não contenham alcatrão ([^46^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0052)) (ver rubrica afim na lista A A3200)
 
 B3011 Resíduos plásticos (ver as rubricas afins A3210 na lista A da presente parte e Y48 na lista A da parte 3)
 
-— Resíduos plásticos a seguir enumerados, desde que se destinem a ser reciclados ([^52^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0055)) de forma ambientalmente correta e estejam quase isentos de contaminação e de outros tipos de resíduos ([^53^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0056)):
+— Resíduos plásticos a seguir enumerados, desde que se destinem a ser reciclados ([^47^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0055)) de forma ambientalmente correta e estejam quase isentos de contaminação e de outros tipos de resíduos ([^48^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0056)):
 
-— Resíduos plásticos compostos quase exclusivamente ([^54^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0057)) por um polímero não halogenado, incluindo, numa lista não restritiva, os seguintes polímeros:
+— Resíduos plásticos compostos quase exclusivamente ([^49^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0057)) por um polímero não halogenado, incluindo, numa lista não restritiva, os seguintes polímeros:
 
 — Polietileno (PE)
 
@@ -228,7 +220,7 @@ B3011 Resíduos plásticos (ver as rubricas afins A3210 na lista A da presente p
 
 — Poliéteres
 
-— Resíduos plásticos compostos quase exclusivamente [(54)](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0057) por uma resina curada ou produto de condensação, incluindo, numa lista não restritiva, as seguintes resinas:
+— Resíduos plásticos compostos quase exclusivamente [(49)](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0057) por uma resina curada ou produto de condensação, incluindo, numa lista não restritiva, as seguintes resinas:
 
 — Resinas de ureia-formaldeído
 
@@ -240,7 +232,7 @@ B3011 Resíduos plásticos (ver as rubricas afins A3210 na lista A da presente p
 
 — Resinas alquídicas
 
-— Resíduos plásticos compostos quase exclusivamente [(54)](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0057) por um dos seguintes polímeros fluorados ([^55^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0058)):
+— Resíduos plásticos compostos quase exclusivamente [(49)](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0057) por um dos seguintes polímeros fluorados ([^50^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0058)):
 
 — Perfluoroetileno/propileno (FEP)
 
@@ -254,7 +246,7 @@ B3011 Resíduos plásticos (ver as rubricas afins A3210 na lista A da presente p
 
 — Polifluoreto de vinilideno (PVDF)
 
-— Misturas de resíduos de plástico, constituídas por polietileno (PE), polipropileno (PP) e/ou poli(tereftalato de etileno) (PET), desde que cada material se destine a ser reciclado separadamente ([^56^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0059)) de forma ambientalmente correta e estejam quase isentas de contaminação e de outros tipos de resíduos [(53)](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0056).
+— Misturas de resíduos de plástico, constituídas por polietileno (PE), polipropileno (PP) e/ou poli(tereftalato de etileno) (PET), desde que cada material se destine a ser reciclado separadamente ([^51^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0059)) de forma ambientalmente correta e estejam quase isentas de contaminação e de outros tipos de resíduos [(48)](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0056).
 
 B3020 Resíduos de papel, de painéis de cartão laminado e de produtos de papel
 
@@ -387,8 +379,6 @@ B3140 Resíduos de pneumáticos, excluindo os destinados às operações previst
 B4010 Resíduos constituídos principalmente por tintas e vernizes endurecidos à base de água ou de látex, que não contenham solventes orgânicos, metais pesados e biocidas numa extensão que os torne perigosos (ver rubrica afim na lista A, A4070)
 
 B4020 Resíduos da produção, formulação e utilização de resinas, látex, plastificantes, colas e adesivos, à excepção dos resíduos incluídos na lista A, isentos de solventes e outros contaminantes numa extensão que não lhes confira características abrangidas pelo anexo III, [**►C6**](http://publications.europa.eu/resource/celex/32006R1013R%2806%29) nomeadamente produtos de base aquosa e colas, à base de caseína, amido, dextrina, éteres de celulose,**◄** e álcoois polivinílicos (ver rubrica afim na lista A, A3050)
-
-B4030 Aparelhos fotográficos descartáveis usados, com pilhas não incluídas na lista A
 
 | 01 | RESÍDUOS DA PROSPEÇÃO E EXPLORAÇÃO DE MINAS E PEDREIRAS, BEM COMO DE TRATAMENTOS FÍSICOS E QUÍMICOS DAS MATÉRIAS EXTRAÍDAS |
 | --- | --- |
@@ -1084,7 +1074,7 @@ B4030 Aparelhos fotográficos descartáveis usados, com pilhas não incluídas n
 | 16 02 10 * | equipamento fora de uso contendo ou contaminado por PCB, não abrangido em 16 02 09 |
 | 16 02 11 * | equipamento fora de uso contendo clorofluorocarbonetos, HCFC, HFC |
 | 16 02 12 * | equipamento fora de uso contendo amianto livre |
-| 16 02 13 * | equipamento fora de uso, contendo componentes perigos [(^2^)](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0061) não abrangidos em 16 02 09 a 16 02 12 |
+| 16 02 13 * | equipamento fora de uso, contendo componentes perigos [(^2^)](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0061) não abrangidos em 16 02 09 a 16 02 12 |
 | 16 02 14 | equipamento fora de uso não abrangido em 16 02 09 a 16 02 13 |
 | 16 02 15 * | componentes perigosos retirados de equipamento fora de uso |
 | 16 02 16 | componentes retirados de equipamento fora de uso não abrangidos em 16 02 15 |
@@ -1344,7 +1334,7 @@ B4030 Aparelhos fotográficos descartáveis usados, com pilhas não incluídas n
 | 20 01 32 | medicamentos não abrangidos em 20 01 31 |
 | 20 01 33 * | pilhas e acumuladores abrangidos em 16 06 01, 16 06 02 ou 16 06 03 e pilhas e acumuladores, não triados, contendo desses acumuladores ou pilhas |
 | 20 01 34 | pilhas e acumuladores, não abrangidos em 20 01 33 |
-| 20 01 35 * | equipamento elétrico e eletrónico fora de uso, não abrangido em 20 01 21 ou 20 01 23, contendo componentes perigosos [(^3^)](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0062) |
+| 20 01 35 * | equipamento elétrico e eletrónico fora de uso, não abrangido em 20 01 21 ou 20 01 23, contendo componentes perigosos [(^3^)](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0062) |
 | 20 01 36 | equipamento elétrico e eletrónico fora de uso, não abrangido em 20 01 21, 20 01 23 ou 20 01 35 |
 | 20 01 37 * | madeira contendo substâncias perigosas |
 | 20 01 38 | madeira não abrangida em 20 01 37 |

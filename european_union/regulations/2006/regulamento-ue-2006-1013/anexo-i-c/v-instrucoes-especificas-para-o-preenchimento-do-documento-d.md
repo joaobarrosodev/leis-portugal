@@ -6,7 +6,7 @@
 
 34. **Casa 2** (ver o anexo II, parte 2, ponto 1): no caso de uma notificação geral que respeite a múltiplas transferências, preencher o número de série da transferência e o número total de transferências previstas, indicado na casa 4 do documento de notificação (por exemplo, preencher «4/11» se se tratar da quarta transferência de onze previstas pela notificação geral em causa). Caso se trate de uma notificação simples, preencher «1/1».
 
-35. **Casas 3 e 4**: reproduzir a mesma informação relativa ao notificador ([^29^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0029)) e ao destinatário que consta das casas 1 e 2 do documento de notificação.
+35. **Casas 3 e 4**: reproduzir a mesma informação relativa ao notificador ([^29^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0029)) e ao destinatário que consta das casas 1 e 2 do documento de notificação.
 
 36. **Casa 5** (ver o anexo II, parte 2, ponto 6): indicar o peso real dos resíduos em toneladas [1 tonelada equivale a 1 megagrama (Mg) ou 1 000 kg de resíduos]. Em certos países terceiros, poderá ser aceitável indicar o volume em metros cúbicos (1 metro cúbico equivale a 1 000 litros) ou noutra unidade do sistema métrico, como o quilograma ou o litro. Se for usada outra unidade do sistema métrico, indicar a mesma, riscando a unidade que consta do formulário impresso. Sempre que possível, anexar cópias dos talões das pesagens em báscula.
 

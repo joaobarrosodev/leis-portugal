@@ -14,7 +14,7 @@ i) existir legislação comunitária correspondente, nomeadamente relacionada co
 
 ii) a operação de valorização no país de destino se realizar em condições sensivelmente equivalentes às estabelecidas no direito nacional do país de expedição,
 
-iii) a legislação nacional do país de expedição, que não a abrangida pela subalínea i), não tiver sido notificada nos termos da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e às regras dos serviços da sociedade da informação ([^8^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0008)), se exigido nessa directiva; ou
+iii) a legislação nacional do país de expedição, que não a abrangida pela subalínea i), não tiver sido notificada nos termos da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e às regras dos serviços da sociedade da informação ([^8^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0008)), se exigido nessa directiva; ou
 
 d) O notificador ou o destinatário ter sido anteriormente condenado por transferência ilegal ou por qualquer outro acto ilegal relacionado com a protecção do ambiente. Nesse caso, as autoridades competentes de expedição e de destino podem indeferir todas as transferências que envolvam a pessoa em causa, de acordo com a legislação nacional; ou
 

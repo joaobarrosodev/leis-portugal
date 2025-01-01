@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-07-12 | Regulamento (CE) n. o 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006 |
 | 2021-01-11 | REGULAMENTO (CE) N. o 1379/2007 e mais 13 atos |
+| 2025-01-01 | REGULAMENTO DELEGADO (UE) 2024/3229 |

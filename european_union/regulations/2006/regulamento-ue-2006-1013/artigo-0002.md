@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1. «Resíduos», os resíduos definidos na alínea a) do n.º 1 do artigo 1.º da Directiva 2006/12/CE;
 
-2. «Resíduos perigosos», os resíduos definidos no n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho, de 12 de Dezembro de 1991, relativa aos resíduos perigosos ([^4^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0004));
+2. «Resíduos perigosos», os resíduos definidos no n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho, de 12 de Dezembro de 1991, relativa aos resíduos perigosos ([^4^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 3. «Mistura de resíduos», os resíduos que resultem de uma mistura deliberada ou não deliberada de dois ou mais tipos de resíduos diferentes e relativamente à qual não exista uma rubrica própria nos anexos III, III-B, IV e IV-A. Uma única transferência de resíduos composta por dois ou mais resíduos e em que cada resíduo se encontre separado não é considerada uma mistura de resíduos;
 
@@ -16,7 +16,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 7. «Valorização intermédia», as operações de valorização R12 e R13 definidas no anexo II-B da Directiva 2006/12/CE;
 
-7-A. «Reutilização», as operações definidas no artigo 3.º, ponto 13, da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0005));
+7-A. «Reutilização», as operações definidas no artigo 3.º, ponto 13, da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 8. «Gestão ambientalmente correcta», todos os passos viáveis a seguir com vista a assegurar uma gestão dos resíduos de maneira a proteger a saúde humana e o ambiente contra os efeitos nocivos que possam advir desses resíduos;
 
@@ -82,9 +82,9 @@ c) No caso de um país não abrangido pelas alíneas a) ou b), o órgão designa
 
 26. «Países e territórios ultramarinos», os países e territórios ultramarinos enumerados no anexo I-A da Decisão 2001/822/CE;
 
-27. «Estância aduaneira de exportação da Comunidade», a estância aduaneira definida no n.º 5 do artigo 161.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^6^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0006));
+27. «Estância aduaneira de exportação da Comunidade», a estância aduaneira definida no n.º 5 do artigo 161.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^6^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0006));
 
-28. «Estância aduaneira de saída da Comunidade», a estância aduaneira definida no n.º 2 do artigo 793.º do Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de Julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário ([^7^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0007));
+28. «Estância aduaneira de saída da Comunidade», a estância aduaneira definida no n.º 2 do artigo 793.º do Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de Julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário ([^7^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0007));
 
 29. «Estância aduaneira de entrada na Comunidade», a estância aduaneira para a qual serão dirigidos os resíduos que entram no território aduaneiro da Comunidade nos termos do n.º 1 do artigo 38.º do Regulamento (CEE) n.º 2913/92;
 

@@ -40,7 +40,7 @@ d) Durante a transferência no interior da União.
 
 4-A.
 
-Para verificar se uma substância ou objeto transportado por via rodoviária, ferroviária, aérea, marítima ou fluvial não é um resíduo, as autoridades que intervêm nas inspeções podem, sem prejuízo da Diretiva 2012/19/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0011)), exigir que a pessoa singular ou coletiva que tem a substância ou objeto em causa na sua posse, ou que trata do seu transporte, apresente provas documentais:
+Para verificar se uma substância ou objeto transportado por via rodoviária, ferroviária, aérea, marítima ou fluvial não é um resíduo, as autoridades que intervêm nas inspeções podem, sem prejuízo da Diretiva 2012/19/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0011)), exigir que a pessoa singular ou coletiva que tem a substância ou objeto em causa na sua posse, ou que trata do seu transporte, apresente provas documentais:
 
 a) Quanto à origem e ao destino da substância ou objeto em causa; e
 
@@ -64,7 +64,7 @@ Em especial, para verificar se uma transferência de resíduos abrangida pelos r
 
 4-D. Caso as provas a que se refere o n.º 4-C não tenham sido apresentadas às autoridades que intervêm nas inspeções no prazo por estas fixado, ou caso estas considerem que as provas e informações ao seu dispor são insuficientes para chegar a uma conclusão, as transferências em causa são consideradas transferências ilegais. Por conseguinte, as transferências em causa devem ser tratadas nos termos dos artigos 24.º e 25.º do presente regulamento e a autoridade que intervém nas inspeções deve, sem demora, informar em conformidade a autoridade competente do país em onde se realizou a inspeção em causa.
 
-4-E. Até 18 de julho de 2015, a Comissão adota, por meio de atos de execução, uma tabela de correspondência preliminar entre os códigos da nomenclatura combinada previstos no Regulamento (CEE) n.º 2658/87 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0012)) e as entradas de resíduos constantes dos Anexos III a V do presente regulamento. A Comissão mantém atualizada essa tabela de correspondência, a fim de refletir as alterações à referida nomenclatura e às entradas constantes desses anexos, bem como incluir novos códigos do Sistema Harmonizado relacionados com os resíduos que possam ser adotados pela Organização Mundial das Alfândegas.
+4-E. Até 18 de julho de 2015, a Comissão adota, por meio de atos de execução, uma tabela de correspondência preliminar entre os códigos da nomenclatura combinada previstos no Regulamento (CEE) n.º 2658/87 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4bc5cfee-ee3f-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0012)) e as entradas de resíduos constantes dos Anexos III a V do presente regulamento. A Comissão mantém atualizada essa tabela de correspondência, a fim de refletir as alterações à referida nomenclatura e às entradas constantes desses anexos, bem como incluir novos códigos do Sistema Harmonizado relacionados com os resíduos que possam ser adotados pela Organização Mundial das Alfândegas.
 
 Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 59.º-A, n.º 2.
 
