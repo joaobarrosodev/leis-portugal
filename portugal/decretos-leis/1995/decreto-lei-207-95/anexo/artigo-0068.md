@@ -6,7 +6,7 @@ a) Os que não estiverem no seu perfeito juízo;
 
 b) Os que não entenderem a língua portuguesa;
 
-c) Os menores não emancipados, os surdos, os mudos e os cegos;
+c) Os menores não emancipados;
 
 d) Os funcionários e o pessoal contratado em qualquer regime em exercício no cartório notarial;
 
@@ -23,3 +23,5 @@ h) Os que não saibam ou não possam assinar.
 3 - Ao notário compete verificar a idoneidade dos intervenientes acidentais.
 
 4 - O notário pode recusar a intervenção do abonador, intérprete, perito, tradutor, leitor ou testemunha que não considere digno de crédito, ainda que ele não esteja abrangido pelas proibições do n.º 1.
+
+> Alterado pelo/a Artigo 320.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
