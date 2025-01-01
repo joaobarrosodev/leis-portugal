@@ -14,7 +14,9 @@
 
 7. Só os ovos para incubação marcados em conformidade com o presente artigo podem ser transportados ou comercializados entre Estados-Membros.
 
-8. Os ovos para incubação provenientes de países terceiros só podem ser importados se ostentarem em letras de pelo menos 3 mm de altura, o nome do país de origem e a menção impressa «à couver», «broedei», «rugeaeg», «Bruteier», «προς εκκόλαψιν», «para incubar», «hatching», «cova», «para incubação», «haudottavaksi», «för kläckning», «líhnutí», «haue», «inkubācija», «perinimas», «keltetésre», «tifqis», «do wylęgu», «valjenje», «liahnutie»,«за люпене», «incubare». As embalagens devem conter exclusivamente ovos para incubação da mesma espécie, da mesma categoria e do mesmo tipo de aves, do mesmo país de origem e do mesmo expedidor e ostentar pelo menos as seguintes indicações:
+8.
+
+Os ovos para incubação provenientes de países terceiros só podem ser importados se ostentarem em letras de pelo menos 3 mm de altura, o nome do país de origem e a menção impressa «à couver», [**►M3**](http://publications.europa.eu/resource/celex/32013R0519) «valenje»,**◄** «broedei», «rugeaeg», «Bruteier», «προς εκκόλαψιν», «para incubar», «hatching», «cova», «para incubação», «haudottavaksi», «för kläckning», «líhnutí», «haue», «inkubācija», «perinimas», «keltetésre», «tifqis», «do wylęgu», «valjenje», «liahnutie»,«за люпене», «incubare». As embalagens devem conter exclusivamente ovos para incubação da mesma espécie, da mesma categoria e do mesmo tipo de aves, do mesmo país de origem e do mesmo expedidor e ostentar pelo menos as seguintes indicações:
 
 a) As indicações impressas nos ovos;
 

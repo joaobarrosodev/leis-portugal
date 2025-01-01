@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-28 | Regulamento (CE) n. o 617/2008 da Comissão, de 27 de Junho de 2008 |
+| 2025-01-01 | REGULAMENTO (UE) N. o 557/2010 e mais 3 atos |
