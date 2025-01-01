@@ -286,6 +286,8 @@ Grupo 8 - Hormonas e medicamentos usados no tratamento das doenças endócrinas
 
 8.5.1.2 - Anticoncecionais.
 
+8.5.1.3.1 - Medicamentos para o tratamento da endometriose.
+
 Grupo 9 - Aparelho locomotor
 
 9.2 - Modificadores da evolução da doença reumatismal;
@@ -633,3 +635,5 @@ Grupo 18 - Vacinas e imunoglobulinas
 18.1 - Vacinas (simples e conjugadas);
 
 18.3 - Imunoglobulinas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 301/2024/1 - Diário da República n.º 228/2024, Série I de 2024-11-25](https://diariodarepublica.pt/dr/detalhe/portaria/301-2024-897543552), em vigor a partir de 2025-01-01
