@@ -1,6 +1,6 @@
 #### 6.18. Locação financeira de aeronaves
 
-Aluguer e locação financeira de aeronaves e de peças e equipamentos de aeronaves ([^40^](http://publications.europa.eu/resource/cellar/3c911317-9e8a-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0322)).
+Aluguer e locação financeira de aeronaves e de peças e equipamentos de aeronaves ([^40^](http://publications.europa.eu/resource/cellar/2e3f7f40-d7f4-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0322)).
 
 As atividades económicas incluídas nesta categoria poderão estar associadas a um código, nomeadamente N77.35 da NACE — nomenclatura estatística das atividades económicas estabelecida pelo Regulamento (CE) n.º 1893/2006.
 

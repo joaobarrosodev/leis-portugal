@@ -256,7 +256,7 @@
 
 ## Apêndice E
 
-[ESPECIFICAÇÕES TÉCNICAS (^64^) PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA](anexo-i/especificacoes-tecnicas-64-para-dispositivos-de-distribuicao.md)
+[ESPECIFICAÇÕES TÉCNICAS (^65^) PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA](anexo-i/especificacoes-tecnicas-65-para-dispositivos-de-distribuicao.md)
 
 ## ANEXO II
 
@@ -506,7 +506,7 @@
 
 ## Apêndice A
 
-[CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA (^118^)](anexo-ii/classificacao-dos-perigos-relacionados-com-o-clima-118.md)
+[CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA (^119^)](anexo-ii/classificacao-dos-perigos-relacionados-com-o-clima-119.md)
 
 ## Apêndice B
 
