@@ -10,7 +10,7 @@ b) Os dados para estabelecer a taxa de remuneração do capital próprio para as
 
 c) As informações sobre os investimentos previstos nos cinco anos após a data do pedido, que demonstrem o perfil das despesas previstas para novos investimentos durante e após o período de referência e a forma como os investimentos de grande envergadura existentes e novos contribuem para o desempenho em cada domínio essencial de desempenho;
 
-d) Os respetivos planos de atividade a que se refere o ponto ATM/ANS.OR.D.005 do anexo III do Regulamento de Execução (UE) 2017/373 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/987f66b9-4183-11ec-89db-01aa75ed71a1.0019.02/DOC_1#E0002));
+d) Os respetivos planos de atividade a que se refere o ponto ATM/ANS.OR.D.005 do anexo III do Regulamento de Execução (UE) 2017/373 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4fbd29b7-d7ee-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 e) As informações exigidas para a aplicação do artigo 28.º, n.º 3;
 

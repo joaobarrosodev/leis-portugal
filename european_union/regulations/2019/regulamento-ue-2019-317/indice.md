@@ -124,17 +124,41 @@
 
 ### INDICADORES ESSENCIAIS DE DESEMPENHO (IED) APLICÁVEIS À FIXAÇÃO DE OBJETIVOS E INDICADORES DE MONITORIZAÇÃO
 
-#### SECÇÃO 1
+### SECÇÃO 1
 
-[Indicadores essenciais de desempenho aplicáveis à fixação dos objetivos a nível da União e indicadores de monitorização a nível da União](anexo-i/indicadores-essenciais-de-desempenho-aplicaveis-a-fixacao-do.md)
+### Indicadores essenciais de desempenho aplicáveis à fixação dos objetivos a nível da União e indicadores de monitorização a nível da União
 
-#### SECÇÃO 2
+[1. SEGURANÇA](anexo-i/1-seguranca.md)
 
-[Indicadores essenciais de desempenho aplicáveis à fixação de objetivos a nível local e indicadores de monitorização a nível local](anexo-i/indicadores-essenciais-de-desempenho-aplicaveis-a-fixacao-de.md)
+[2. AMBIENTE](anexo-i/2-ambiente.md)
 
-#### SECÇÃO 3
+[3. CAPACIDADE](anexo-i/3-capacidade.md)
 
-[Indicadores essenciais de desempenho aplicáveis à fixação de objetivos e indicadores de monitorização das funções da rede](anexo-i/indicadores-essenciais-de-desempenho-aplicaveis-a-fixacao-de-2.md)
+[4. RELAÇÃO CUSTO-EFICIÊNCIA](anexo-i/4-relacao-custo-eficiencia.md)
+
+### SECÇÃO 2
+
+### Indicadores essenciais de desempenho aplicáveis à fixação de objetivos a nível local e indicadores de monitorização a nível local
+
+[1. SEGURANÇA](anexo-i/1-seguranca-2.md)
+
+[2. AMBIENTE](anexo-i/2-ambiente-2.md)
+
+[3. CAPACIDADE](anexo-i/3-capacidade-2.md)
+
+[4. RELAÇÃO CUSTO-EFICIÊNCIA](anexo-i/4-relacao-custo-eficiencia-2.md)
+
+### SECÇÃO 3
+
+[Indicadores essenciais de desempenho aplicáveis à fixação de objetivos e indicadores de monitorização das funções de rede](anexo-i/indicadores-essenciais-de-desempenho-aplicaveis-a-fixacao-de.md)
+
+[2. SEGURANÇA](anexo-i/2-seguranca.md)
+
+[3. AMBIENTE](anexo-i/3-ambiente.md)
+
+[4. CAPACIDADE](anexo-i/4-capacidade.md)
+
+[5. RELAÇÃO CUSTO-EFICIÊNCIA](anexo-i/5-relacao-custo-eficiencia.md)
 
 ## ANEXO II
 
@@ -244,12 +268,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/987f66b9-4183-11ec-89db-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CEE) n.º 95/93 do Conselho, de 18 de janeiro de 1993, relativo às normas comuns aplicáveis à atribuição de faixas horárias nos aeroportos da Comunidade (JO L 14 de 22.1.1993, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/4fbd29b7-d7ee-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CEE) n.º 95/93 do Conselho, de 18 de janeiro de 1993, relativo às normas comuns aplicáveis à atribuição de faixas horárias nos aeroportos da Comunidade (JO L 14 de 22.1.1993, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/987f66b9-4183-11ec-89db-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2017/373 da Comissão, de 1 de março de 2017, que estabelece requisitos comuns para os prestadores de serviços de gestão do tráfego aéreo/de navegação aérea e de outras funções de rede da gestão do tráfego aéreo e respetiva supervisão, que revoga o Regulamento (CE) n.º 482/2008, os Regulamentos de Execução (UE) n.º 1034/2011, (UE) n.º 1035/2011 e (UE) 2016/1377 e que altera o Regulamento (UE) n.º 677/2011 (JO L 62 de 8.3.2017, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/4fbd29b7-d7ee-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2017/373 da Comissão, de 1 de março de 2017, que estabelece requisitos comuns para os prestadores de serviços de gestão do tráfego aéreo/de navegação aérea e de outras funções de rede da gestão do tráfego aéreo e respetiva supervisão, que revoga o Regulamento (CE) n.º 482/2008, os Regulamentos de Execução (UE) n.º 1034/2011, (UE) n.º 1035/2011 e (UE) 2016/1377 e que altera o Regulamento (UE) n.º 677/2011 (JO L 62 de 8.3.2017, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/987f66b9-4183-11ec-89db-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/4fbd29b7-d7ee-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/987f66b9-4183-11ec-89db-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho, de 20 de outubro de 2010, relativo à investigação e prevenção de acidentes e incidentes na aviação civil e que revoga a Diretiva 94/56/CE (JO L 295 de 12.11.2010, p. 35).
+> ([^4^](http://publications.europa.eu/resource/cellar/4fbd29b7-d7ee-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho, de 20 de outubro de 2010, relativo à investigação e prevenção de acidentes e incidentes na aviação civil e que revoga a Diretiva 94/56/CE (JO L 295 de 12.11.2010, p. 35).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/987f66b9-4183-11ec-89db-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
+> ([^5^](http://publications.europa.eu/resource/cellar/4fbd29b7-d7ee-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
