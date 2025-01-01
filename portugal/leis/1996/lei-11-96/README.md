@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-10-18 | Lei n.º 169/99 |
 | 2002-01-01 | Lei n.º 87/2001 |
 | 2004-08-18 | Lei n.º 36/2004 |
+| 2025-01-01 | Lei n.º 45-A/2024 |
