@@ -224,14 +224,16 @@ ii) cujas capturas acessórias de bacalhau não excedam 1,5 %, como avaliado pel
 
 Em derrogação da subalínea i), quando operem nas zonas especificadas no ponto 10, n.º 1, alínea c), os navios podem utilizar uma arte de pesca alternativa com uma seletividade idêntica ou superior à do saco de malhagem de, pelo menos, 100 mm para as pescarias demersais mistas, de acordo com uma avaliação efetuada pelo CCTEP. Tal arte deve cumprir os requisitos do artigo 15.º, n.º 4, e deve ser aprovada pela Comissão.
 
-10.2. As medidas previstas no ponto 10.1 são aplicáveis até 31 de dezembro de 2024.
+10.2. As medidas previstas no ponto 10.1 são aplicáveis até 31 de dezembro de 2025.
 
-11.1. De 1 de janeiro a 30 de junho de 2023, a pesca do goraz nas subzonas CIEM 6 e 7 é proibida aos navios que arvoram pavilhão francês.
+11.1. Zona de recuperação da unidade populacional de vieira nas águas da União da divisão CIEM 7d no canal da Mancha oriental a sul de 49°42′ N e até ao limite das águas territoriais francesas:
 
-11.1. De 1 de janeiro a 30 de junho de 2024, a pesca do goraz nas subzonas CIEM 6 e 7 é proibida aos navios que arvoram pavilhão francês.
+a) De 15 de maio a 15 de outubro de cada ano, é proibido exercer atividades de pesca de vieira com dragas.
 
 11.2. Período de defeso da pesca de vieira nas águas da União das divisões CIEM 7d, 7e:
 
 a) De 15 de maio a 30 de setembro de cada ano, é proibido exercer atividades de pesca de vieira com dragas nas águas da União da divisão CIEM 7d (correspondente ao canal da Mancha oriental), fora da zona de recuperação da unidade populacional referida no ponto 11.1;
 
 b) De 15 de maio a 30 de setembro de cada ano, é proibido exercer atividades de pesca de vieira com dragas dentro dos limites da zona Finistério Norte nas águas da União da divisão CIEM 7e (correspondente ao canal da Mancha ocidental) e no perímetro de uma milha marítima até ao limite norte, na zona delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, as quais são medidas em conformidade com o sistema de coordenadas WGS84:
+
+12.1. De 1 de janeiro a 30 de junho de 2025, a pesca do goraz nas subzonas CIEM 6 e 7 é proibida aos navios que arvoram pavilhão francês.

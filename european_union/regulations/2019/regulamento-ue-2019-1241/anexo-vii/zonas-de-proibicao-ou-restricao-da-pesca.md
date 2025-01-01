@@ -200,4 +200,4 @@ b) De 1 de maio a 31 de agosto:
 
 — 43°24'57'' N, 002°38'45'' W
 
-5.4. As medidas enumeradas nos pontos 5.1 a 5.3 são aplicáveis até 31 de dezembro de 2024.
+5.4. As medidas enumeradas nos pontos 5.1 a 5.3 são aplicáveis até 31 de dezembro de 2025.

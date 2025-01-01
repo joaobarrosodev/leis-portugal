@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-01-01 | REGULAMENTO DELEGADO (UE) 2024/491 e mais 1 ato |
 | 2024-04-09 | REGULAMENTO DELEGADO (UE) 2024/1060 |
 | 2024-10-11 | REGULAMENTO (UE) 2024/2594 |
+| 2025-01-01 | REGULAMENTO DELEGADO (UE) 2024/3000 e mais 3 atos |

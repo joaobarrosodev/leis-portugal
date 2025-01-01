@@ -72,13 +72,7 @@ d) navios cuja potência do motor seja superior a 221 kW que utilizem redes de c
 
 — o comprimento da vara ou o comprimento do conjunto de varas, constituído pela soma do comprimento de cada vara, não seja superior a 9 metros ou não possa ser aumentado para mais de 9 m, exceto se a pesca for dirigida ao camarão-negro (*Crangon crangon)* com redes de malhagem mínima inferior a 31 mm.
 
-É proibida a pesca com qualquer arte rebocada cujo saco tenha uma malhagem inferior a 32 mm ou com redes fixas de malhagem inferior a 30 mm nas zonas geográficas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84, durante os períodos indicados:
-
-— De 1 de janeiro a 31 de março e de 1 de outubro a 31 de dezembro, na divisão estatística CIEM 39E8. Para efeitos do presente regulamento, a referida divisão CIEM é delimitada pela linha traçada, para este, a partir da costa leste do Reino Unido e ao longo do paralelo 55°00′ N, até ao ponto situado a 01°00′ W, em seguida para norte até ao ponto situado a 55°30′ N e, por último, para oeste até à costa do Reino Unido,
-
-— De 1 de janeiro a 31 de março e de 1 de outubro a 31 de dezembro, nas águas interiores do Moray Firth a oeste de 03°30′ W, e nas águas interiores do Firth of Forth a oeste de 03°00′ W,
-
-— De 1 de julho a 31 de outubro, na zona geográfica delimitada pelas seguintes coordenadas:
+É proibida a pesca com qualquer arte rebocada cujo saco tenha uma malhagem inferior a 32 mm ou com redes fixas de malhagem inferior a 30 mm na zona geográfica delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84, de 1 de julho a 31 de outubro:
 
 — costa oeste da Dinamarca a 55°30′ de latitude norte,
 
@@ -88,15 +82,15 @@ d) navios cuja potência do motor seja superior a 221 kW que utilizem redes de c
 
 — costa oeste da Dinamarca a 57°00′ de latitude norte.
 
-Em derrogação do terceiro travessão do primeiro parágrafo, essa disposição não é aplicável até 31 de dezembro de 2023 à pesca com as seguintes artes:
+Em derrogação do primeiro parágrafo, esse parágrafo não é aplicável à pesca com as seguintes artes:
 
-a) Artes rebocadas de malhagem inferior a 32 mm;
+a) Artes rebocadas com malhagem inferior a 32 mm;
 
 b) Redes de cerco com retenida; ou
 
 c) Redes de emalhar, redes de enredar, tresmalhos e redes de emalhar de deriva de malhagem inferior a 30 mm.
 
-Os Estados-Membros com um interesse direto de gestão devem apresentar à Comissão, até 15 de dezembro de 2023, os dados de monitorização que apoiam a derrogação.
+Os Estados-Membros com um interesse direto de gestão devem apresentar à Comissão, até 30 de abril de cada ano, os dados de acompanhamento que justificam a derrogação no que respeita às capturas acessórias de arenque efetuadas pelas frotas que participam na pesca da espadilha. Esses dados podem basear-se nos dados recolhidos no âmbito de programas de amostragem para a pesca industrial.
 
 5.1. É proibido pescar com redes de arrasto de vara no Kattegat.
 
@@ -112,7 +106,7 @@ Os Estados-Membros com um interesse direto de gestão devem apresentar à Comiss
 
 — redes de enredar de malhagem mínima de 250 mm e não mais de 15 malhas de altura utilizadas na pesca dirigida ao tamboril, se o comprimento total do conjunto das redes utilizadas não exceder 100 km e o tempo de imersão não exceder 72 horas.
 
-6.2. É proibida a pesca dirigida aos tubarões de profundidade indicados no anexo I do Regulamento (UE) 2016/2336 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0022)) a uma profundidade indicada nas cartas inferior a 600 m. Quando capturados acidentalmente, os tubarões de profundidade cuja pesca é proibida por força do presente Regulamento e de outros atos legislativos da União devem ser registados e ser imediatamente soltos, na medida do possível, incólumes. Os tubarões de profundidade sujeitos a limites de captura devem ser mantidos a bordo.Essas capturas devem ser desembarcadas e imputadas a quotas. Nos casos em que o Estado-Membro em causa não disponha de uma quota ou esta seja insuficiente, a Comissão pode aplicar o artigo 105.º, n.º 5, do Regulamento (CE) n.º 1224/2009. Quando as capturas acidentais de tubarões de profundidade pelos navios de qualquer Estado-Membro excedam 10 toneladas, tais navios deixam de poder recorrer às derrogações estabelecidas no ponto 6.1.
+6.2. É proibida a pesca dirigida aos tubarões de profundidade indicados no anexo I do Regulamento (UE) 2016/2336 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0022)) a uma profundidade indicada nas cartas inferior a 600 m. Quando capturados acidentalmente, os tubarões de profundidade cuja pesca é proibida por força do presente Regulamento e de outros atos legislativos da União devem ser registados e ser imediatamente soltos, na medida do possível, incólumes. Os tubarões de profundidade sujeitos a limites de captura devem ser mantidos a bordo.Essas capturas devem ser desembarcadas e imputadas a quotas. Nos casos em que o Estado-Membro em causa não disponha de uma quota ou esta seja insuficiente, a Comissão pode aplicar o artigo 105.º, n.º 5, do Regulamento (CE) n.º 1224/2009. Quando as capturas acidentais de tubarões de profundidade pelos navios de qualquer Estado-Membro excedam 10 toneladas, tais navios deixam de poder recorrer às derrogações estabelecidas no ponto 6.1.
 
 7.1. Nas águas da zona económica exclusiva da Suécia na divisão CIEM 3a, o lavagante (*Homarus gammarus*) só pode ser pescado com nassas (FPO).
 

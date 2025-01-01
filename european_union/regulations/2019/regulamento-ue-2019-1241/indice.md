@@ -190,7 +190,7 @@
 
 ## ANEXO V
 
-### MAR DO NORTE ([^6^](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0011))
+### MAR DO NORTE ([^6^](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0011))
 
 #### PARTE A
 
@@ -299,6 +299,8 @@
 #### PARTE A
 
 [Cetáceos](anexo-xiii/cetaceos.md)
+
+[4. Medidas especiais no golfo da Biscaia (subzona CIEM 8)](anexo-xiii/4-medidas-especiais-no-golfo-da-biscaia-subzona-ciem-8.md)
 
 #### PARTE B
 

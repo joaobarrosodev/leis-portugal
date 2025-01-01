@@ -1,6 +1,6 @@
 #### Malhagem
 
-1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem de pelo menos 120 mm ([^14^](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0034)), ou de pelo menos 100 mm na subzona CIEM 7b-7k.
+1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem de pelo menos 120 mm ([^14^](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0038)), ou de pelo menos 100 mm na subzona CIEM 7b-7k.
 
 1.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 1.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para as águas ocidentais norte, desde que:
 
@@ -10,9 +10,9 @@ ii) sejam utilizadas outras modificações de seletividade que tenham sido avali
 
 | Malhagem | Zonas geográficas | Condições |
 | --- | --- | --- |
-| No mínimo, 80 mm [(^1^)](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0035) | Subzona CIEM 7 | Pesca dirigida à pescada, ao areeiro e ao tamboril ou dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas e que não se encontram classificadas noutra categoria no quadro, utilizando redes de arrasto pelo fundo. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 120 mm [(^4^)](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0038) [(^7^)](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0041). Pesca com redes de arrasto com portas dirigida ao linguado ou a espécies não cobertas por limites de captura. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm [(^4^)](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0038). |
-| No mínimo, 80 mm | Toda a zona | Pesca dirigida ao lagostim (*Nephrops Norvegicus*) [(^3^)](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0037). A arte deve estar equipada com um pano de malha quadrada de pelo menos 120 mm ou uma grelha separadora com uma distância máxima entre barras de 35 mm ou outro dispositivo de seletividade equivalente. |
-| No mínimo, 80 mm | Divisões CIEM 7a, 7b, 7d, 7e, 7f, 7g, 7h e 7j | Pesca dirigida ao linguado com redes de arrasto de vara. A arte deve estar equipada com um pano com uma malhagem mínima de pelo menos 180 mm [(^6^)](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0040) montada na metade superior da parte anterior da rede. |
+| No mínimo, 80 mm [(^1^)](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0039) | Subzona CIEM 7 | Pesca dirigida à pescada, ao areeiro e ao tamboril ou dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas e que não se encontram classificadas noutra categoria no quadro, utilizando redes de arrasto pelo fundo. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 120 mm [(^4^)](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0042) [(^7^)](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0045). Pesca com redes de arrasto com portas dirigida ao linguado ou a espécies não cobertas por limites de captura. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm [(^4^)](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0042). |
+| No mínimo, 80 mm | Toda a zona | Pesca dirigida ao lagostim (*Nephrops Norvegicus*) [(^3^)](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0041). A arte deve estar equipada com um pano de malha quadrada de pelo menos 120 mm ou uma grelha separadora com uma distância máxima entre barras de 35 mm ou outro dispositivo de seletividade equivalente. |
+| No mínimo, 80 mm | Divisões CIEM 7a, 7b, 7d, 7e, 7f, 7g, 7h e 7j | Pesca dirigida ao linguado com redes de arrasto de vara. A arte deve estar equipada com um pano com uma malhagem mínima de pelo menos 180 mm [(^6^)](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0044) montada na metade superior da parte anterior da rede. |
 | No mínimo, 80 mm | Divisões CIEM 7d, 7e | Pesca dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas e que não se encontram classificadas noutra categoria no quadro, utilizando redes de arrasto pelo fundo. |
 | No mínimo, 40 mm | Toda a zona | Pesca dirigida às lulas e potas (*Lolignidae*, *Ommastrephidae*) |
 | No mínimo, 16 mm | Toda a zona | Pesca dirigida a pequenos pelágicos que não estão abrangidos por outras partes do quadro. Pesca dirigida ao camarão-negro e ao camarão-boreal. A arte deve estar equipada com uma rede de arrasto seletiva ou uma grelha separadora, em conformidade com as regras estabelecidas a nível nacional. |
@@ -89,16 +89,16 @@ b) Os navios de comprimento de fora a fora igual ou superior a 12 metros que ope
 
 1.5. As percentagens de capturas referidas nos pontos 1.3 e 1.4 são calculadas como a proporção em peso vivo de todos os recursos biológicos marinhos desembarcados após cada viagem de pesca, em conformidade com o artigo 15.º do Regulamento (UE) n.º 1380/2013 e o artigo 27.º, n.º 2, do presente regulamento.
 
-1.6. As medidas previstas nos pontos 1.3 a 1.5 são aplicáveis até 31 de dezembro de 2024.
+1.6. As medidas previstas nos pontos 1.3 a 1.5 são aplicáveis até 31 de dezembro de 2025.
 
-2.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 120 mm ([^15^](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0042)).
+2.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 120 mm ([^15^](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0046)).
 
 2.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 2.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para o mar do Norte, o Skagerrak e o Kattegat, desde que sejam cumpridas as condições associadas previstas nesse quadro e que as capturas acessórias de bacalhau, arinca e escamudo não excedam 20 % das capturas totais em peso vivo de todos os recursos biológicos marinhos desembarcados após cada saída de pesca.
 
 | Malhagem | Zonas geográficas | Condições |
 | --- | --- | --- |
-| No mínimo, 100 mm [(^1^)](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0043) | Toda a zona | Pesca dirigida aos peixes-chatos ou a espécies não sujeitas a limites de captura e que não estão abrangidas por outras partes do quadro. Pesca dirigida ao badejo, à solha-escura-do-mar-do-Norte e ao robalo-legítimo |
+| No mínimo, 100 mm [(^1^)](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0047) | Toda a zona | Pesca dirigida aos peixes-chatos ou a espécies não sujeitas a limites de captura e que não estão abrangidas por outras partes do quadro. Pesca dirigida ao badejo, à solha-escura-do-mar-do-Norte e ao robalo-legítimo |
 | No mínimo, 50 mm | Toda a zona | Pesca dirigida a pequenos pelágicos que não estão abrangidos por outras partes do quadro. Pesca dirigida ao salmonete |
 | (^1^) Na divisão 7d, é aplicável pelo menos 90 mm. |  |  |
 
-3. Esta parte é sem prejuízo da aplicação do Regulamento Delegado (UE) 2018/2034 ([^16^](http://publications.europa.eu/resource/cellar/3228bf82-cd25-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0044)) da Comissão, para as pescarias abrangidas por esse regulamento delegado.
+3. Esta parte é sem prejuízo da aplicação do Regulamento Delegado (UE) 2018/2034 ([^16^](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0048)) da Comissão, para as pescarias abrangidas por esse regulamento delegado.
