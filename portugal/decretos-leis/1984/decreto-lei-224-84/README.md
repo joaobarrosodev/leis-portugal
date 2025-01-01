@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-31 | Lei n.º 30/2017 |
 | 2017-11-19 | Lei n.º 89/2017 |
 | 2023-11-01 | Decreto-Lei n.º 90/2023 |
+| 2025-01-01 | Lei n.º 45-A/2024 |

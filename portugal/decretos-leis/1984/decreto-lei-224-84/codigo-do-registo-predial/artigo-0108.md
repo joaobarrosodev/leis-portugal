@@ -18,7 +18,11 @@ a) Número do documento de identificação ou da cédula profissional;
 
 b) Número de identificação bancária, se disponibilizado pelo apresentante.
 
-3 - São ainda recolhidos quaisquer outros dados referentes à situação jurídica dos prédios.
+3 - São ainda recolhidos quaisquer outros dados referentes à situação jurídica dos prédios, bem como o preço de cada transação.
+
+4 - Os dados relativos ao preço de transação dos imóveis são disponibilizados no Portal da Justiça, de forma anonimizada e agregada por freguesia, município e distrito, com atualização mínima mensal.
+
+> Alterado pelo/a Artigo 319.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
