@@ -40,4 +40,6 @@ g) Assegurar a coordenação, preparar e submeter os registos, relatórios e com
 
 h) Assegurar o apoio técnico aos projetos do Fundo Ambiental.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 122/2024 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), em vigor a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170/2019 - Diário da República n.º 105/2019, Série I de 2019-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/170-2019-122465019), em vigor a partir de 2019-06-05, produz efeitos a partir de 2019-04-02
