@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-06-05 | Decreto-Lei n.º 29/2023 |
 | 2023-12-20 | Portaria n.º 380/2023 |
 | 2023-12-30 | Decreto-Lei n.º 139-E/2023 |
+| 2025-01-01 | Decreto-Lei n.º 121/2024 |
