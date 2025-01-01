@@ -12,9 +12,11 @@
 
 6 - A identificação dos níveis remuneratórios correspondentes às remunerações base dos cargos de direcção intermédia de 3.º grau ou inferior é efectuada no diploma orgânico ou estatutário que os preveja.
 
-7 - Aos titulares de cargos de direcção superior são atribuídos prémios de gestão em termos definidos em decreto regulamentar.
+7 - Aos titulares de cargos de direção, superior ou intermédia, são atribuídos prémios de desempenho nos termos previstos na Lei n.º 66-B/2007, de 28 de dezembro, na sua redação atual.
 
-8 - Aos titulares de cargos de direcção intermédia são atribuídos prémios de desempenho nos termos previstos, com as necessárias adaptações, para os trabalhadores que exercem funções públicas.
+8 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 12/2024 - Diário da República n.º 7/2024, Série I de 2024-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684), em vigor a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2011 - Diário da República n.º 244/2011, Série I de 2011-12-22](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), em vigor a partir de 2011-12-23
 
