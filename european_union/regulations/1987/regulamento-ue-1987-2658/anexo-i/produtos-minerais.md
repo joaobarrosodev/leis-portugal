@@ -34,9 +34,9 @@ k) Os gizes para escrever ou desenhar e os de alfaiate (posição 9609 ).
 | **2501 00** | **Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez; água do mar:** |  |  |
 | **2501 00 10** | – Água do mar e águas-mães de salinas | Isenção | — |
 |  | – Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez: |  |  |
-| **2501 00 31** | – – Destinados à transformação química (separação Na de Cl) para fabricação de outros produtos [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0133) | Isenção | — |
+| **2501 00 31** | – – Destinados à transformação química (separação Na de Cl) para fabricação de outros produtos [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0135) | Isenção | — |
 |  | – – Outros: |  |  |
-| **2501 00 51** | – – – Desnaturados [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0134) ou destinados a outros usos industriais (incluindo a refinação), exceto à conservação ou à preparação de produtos destinados à alimentação humana ou animal [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0133) | 1,7 €/1 000 kg/net | — |
+| **2501 00 51** | – – – Desnaturados [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0136) ou destinados a outros usos industriais (incluindo a refinação), exceto à conservação ou à preparação de produtos destinados à alimentação humana ou animal [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0135) | 1,7 €/1 000 kg/net | — |
 |  | – – – Outros: |  |  |
 | **2501 00 91** | – – – – Sal próprio para alimentação humana | 2,6 €/1 000 kg/net | — |
 | **2501 00 99** | – – – – Outros | 2,6 €/1 000 kg/net | — |
@@ -130,7 +130,7 @@ k) Os gizes para escrever ou desenhar e os de alfaiate (posição 9609 ).
 | **2526** | **Esteatite natural, mesmo desbastada ou simplesmente cortada à serra ou por outro meio, em blocos ou placas de forma quadrada ou retangular; talco:** |  |  |
 | **2526 10 00** | – **Não triturados nem em pó** | Isenção | — |
 | **2526 20 00** | – **Triturados ou em pó** | Isenção | — |
-| [**2527 ]** |  |  |  |
+| [**2527**] |  |  |  |
 | **2528 00 00** | **Boratos naturais e seus concentrados (calcinados ou não), exceto boratos extraídos de salmouras naturais; ácido bórico natural com teor máximo de 85 % de H3BO3, em produto seco** | Isenção | — |
 | **2529** | **Feldspato; leucite; nefelina e nefelina-sienite; espatoflúor:** |  |  |
 | **2529 10 00** | – **Feldspato** | Isenção | — |
@@ -318,9 +318,9 @@ a) *Destilação no vácuo;*
 
 b) *Redestilação por um processo de fracionamento muito “apertado”;*
 
-c) **Cracking*;*
+c) *Cracking;*
 
-d) **Reforming*;*
+d) *Reforming;*
 
 e) *Extração por meio de solventes seletivos;*
 
@@ -368,11 +368,11 @@ p) *Desoleificação por cristalização fracionada, exclusivamente para os prod
 | **2705 00 00** | **Gás de hulha, gás de água, gás pobre (gás de ar) e gases semelhantes, exceto gases de petróleo e outros hidrocarbonetos gasosos** | Isenção | 1 000 m^3^ |
 | **2706 00 00** | **Alcatrões de hulha, de linhite ou de turfa e outros alcatrões minerais, mesmo desidratados ou parcialmente destilados, incluindo os alcatrões reconstituídos** | Isenção | — |
 | **2707** | **Óleos e outros produtos provenientes da destilação dos alcatrões de hulha a alta temperatura; produtos análogos em que os constituintes aromáticos predominem, em peso, relativamente aos constituintes não aromáticos:** |  |  |
-| **2707 10 00** | – **Benzol (benzeno)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0136) | — |
-| **2707 20 00** | – **Toluol (tolueno)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0136) | — |
-| **2707 30 00** | – **Xilol (xilenos)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0136) | — |
+| **2707 10 00** | – **Benzol (benzeno)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0138) | — |
+| **2707 20 00** | – **Toluol (tolueno)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0138) | — |
+| **2707 30 00** | – **Xilol (xilenos)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0138) | — |
 | **2707 40 00** | – **Naftaleno** | Isenção | — |
-| **2707 50 00** | – **Outras misturas de hidrocarbonetos aromáticos que destilem (incluindo as perdas) uma fração igual ou superior a 65 %, em volume, a 250 °C, segundo o método ISO 3405 (equivalente ao método ASTM D 86)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0136) | — |
+| **2707 50 00** | – **Outras misturas de hidrocarbonetos aromáticos que destilem (incluindo as perdas) uma fração igual ou superior a 65 %, em volume, a 250 °C, segundo o método ISO 3405 (equivalente ao método ASTM D 86)** | 3 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0138) | — |
 |  | – **Outros:** |  |  |
 | **2707 91 00** | – – **Óleos de creosoto** | 1,7 | — |
 | **2707 99** | – – **Outros:** |  |  |
@@ -383,7 +383,7 @@ p) *Desoleificação por cristalização fracionada, exclusivamente para os prod
 | **2707 99 50** | – – – Produtos básicos | 1,7 | — |
 | **2707 99 80** | – – – Fenóis | 1,2 | — |
 |  | – – – Outros: |  |  |
-| **2707 99 91** | – – – – Destinados à fabricação e produtos da posição 2803 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | Isenção | — |
+| **2707 99 91** | – – – – Destinados à fabricação e produtos da posição 2803 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | Isenção | — |
 | **2707 99 99** | – – – – Outros | 1,7 | — |
 | **2708** | **Breu e coque de breu obtidos a partir do alcatrão de hulha ou de outros alcatrões minerais:** |  |  |
 | **2708 10 00** | – **Breu** | Isenção | — |
@@ -394,51 +394,53 @@ p) *Desoleificação por cristalização fracionada, exclusivamente para os prod
 | **2710** | **Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70 % ou mais, em peso, de óleos de petróleo ou de minerais betuminosos; resíduos de óleos:** |  |  |
 |  | – **Óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70 % ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, exceto os que contenham biodiesel e exceto os resíduos de óleos:** |  |  |
 | **2710 12** | – – **Óleos leves e preparações:** |  |  |
-| **2710 12 11** | – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2710 12 15** | – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 12 11 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2710 12 11** | – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2710 12 15** | – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 12 11 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 |  | – – – Destinados a outros usos: |  |  |
 |  | – – – – Essências especiais: |  |  |
-| **2710 12 21** | – – – – – *White spirit* | 4,7 | — |
+| **2710 12 21** | – – – – – White spirit | 4,7 | — |
 | **2710 12 25** | – – – – – Outras | 4,7 | — |
 |  | – – – – Outros: |  |  |
 |  | – – – – – Gasolinas para motor: |  |  |
 | **2710 12 31** | – – – – – – Gasolinas de aviação | 4,7 | — |
 |  | – – – – – – Outras, de teor de chumbo: |  |  |
 |  | – – – – – – – Não superior a 0,013 g por l: |  |  |
-| **2710 12 41** | – – – – – – – – Com índice de octanas (RON) inferior a 95 | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0140) |
-| **2710 12 45** | – – – – – – – – Com índice de octanas (RON) igual ou superior a 95, mas inferior a 98 | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0140) |
-| **2710 12 49** | – – – – – – – – Com índice de octanas (RON) igual ou superior a 98 | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0140) |
-| **2710 12 50** | – – – – – – – Superior a 0,013 g por l | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0140) |
+| **2710 12 41** | – – – – – – – – Com índice de octanas (RON) inferior a 95 | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0142) |
+| **2710 12 45** | – – – – – – – – Com índice de octanas (RON) igual ou superior a 95, mas inferior a 98 | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0142) |
+| **2710 12 49** | – – – – – – – – Com índice de octanas (RON) igual ou superior a 98 | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0142) |
+| **2710 12 50** | – – – – – – – Superior a 0,013 g por l | 4,7 | m^3^ [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0142) |
 | **2710 12 70** | – – – – – Carborreatores (*jet fuel*), tipo gasolina | 4,7 | — |
 | **2710 12 90** | – – – – – Outros óleos leves | 4,7 | — |
 | **2710 19** | – – **Outros:** |  |  |
 |  | – – – Óleos médios: |  |  |
-| **2710 19 11** | – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2710 19 15** | – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 11 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2710 19 11** | – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2710 19 15** | – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 11 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 |  | – – – – Destinados a outros usos: |  |  |
 |  | – – – – – Querosene: |  |  |
-| **2710 19 21** | – – – – – – Carborreatores (*jet fuel*) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
+| **2710 19 21** | – – – – – – Carborreatores (*jet fuel*) | 4,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
 | **2710 19 25** | – – – – – – Outro | 4,7 | — |
 | **2710 19 29** | – – – – – Outros | 4,7 | — |
 |  | – – – Óleos pesados: |  |  |
 |  | – – – – Gasóleo: |  |  |
-| **2710 19 31** | – – – – – Destinado a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2710 19 35** | – – – – – Destinado a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 31 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2710 19 31** | – – – – – Destinado a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2710 19 35** | – – – – – Destinado a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 31 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 |  | – – – – – Destinado a outros usos: |  |  |
-| **2710 19 43** | – – – – – – De teor de enxofre não superior a 0,001 %, em peso | 3,5 [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0141) | — |
-| **2710 19 46** | – – – – – – De teor de enxofre superior a 0,001 %, mas não superior a 0,002 %, em peso | 3,5 [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0141) | — |
-| **2710 19 47** | – – – – – – De teor de enxofre superior a 0,002 %, mas não superior a 0,1 %, em peso | 3,5 [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0141) | — |
-| **2710 19 48** | – – – – – – De teor de enxofre superior a 0,1 %, em peso | 3,5 [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0141) | — |
+|  | – – – – – – De teor de enxofre não superior a 0,001 %, em peso: |  |  |
+| **2710 19 42** | – – – – – – – Com um teor de carbono de origem biológica [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0143) de, pelo menos, 80 %, em peso | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
+| **2710 19 44** | – – – – – – – Outros | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
+| **2710 19 46** | – – – – – – De teor de enxofre superior a 0,001 %, mas não superior a 0,002 %, em peso | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
+| **2710 19 47** | – – – – – – De teor de enxofre superior a 0,002 %, mas não superior a 0,1 %, em peso | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
+| **2710 19 48** | – – – – – – De teor de enxofre superior a 0,1 %, em peso | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
 |  | – – – – Fuelóleos: |  |  |
-| **2710 19 51** | – – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2710 19 55** | – – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 51 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2710 19 51** | – – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2710 19 55** | – – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 51 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 3,5 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 |  | – – – – – Destinados a outros usos: |  |  |
 | **2710 19 62** | – – – – – – De teor de enxofre não superior a 0,1 %, em peso | 3,5 | — |
 | **2710 19 66** | – – – – – – De teor de enxofre superior a 0,1 %, mas não superior a 0,5 %, em peso | 3,5 | — |
 | **2710 19 67** | – – – – – – De teor de enxofre superior a 0,5 %, em peso | 3,5 | — |
 |  | – – – – Óleos lubrificantes e outros: |  |  |
-| **2710 19 71** | – – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 3,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2710 19 75** | – – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 71 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 3,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2710 19 71** | – – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 3,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2710 19 75** | – – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2710 19 71 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 3,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 |  | – – – – – Destinados a outros usos: |  |  |
 | **2710 19 81** | – – – – – – Óleos para motores, compressores, turbinas | 3,7 | — |
 | **2710 19 83** | – – – – – – Óleos hidráulicos | 3,7 | — |
@@ -449,43 +451,45 @@ p) *Desoleificação por cristalização fracionada, exclusivamente para os prod
 | **2710 19 99** | – – – – – – Outros óleos lubrificantes e outros | 3,7 | — |
 | **2710 20** | – **Óleos de petróleo ou de minerais betuminosos (exceto óleos brutos) e preparações não especificadas nem compreendidas noutras posições, que contenham, como constituintes básicos, 70 % ou mais, em peso, de óleos de petróleo ou de minerais betuminosos, que contenham biodiesel, exceto os resíduos de óleos:** |  |  |
 |  | – – Gasóleo: |  |  |
-| **2710 20 11** | – – – De teor de enxofre não superior a 0,001 %, em peso | 3,5 [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0141) | — |
-| **2710 20 16** | – – – De teor de enxofre superior a 0,001 %, mas não superior a 0,1 %, em peso | 3,5 [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0141) | — |
-| **2710 20 19** | – – – De teor de enxofre superior a 0,1 %, em peso | 3,5 [(^6^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0141) | — |
+| **2710 20 11** | – – – De teor de enxofre não superior a 0,001 %, em peso | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
+| **2710 20 16** | – – – De teor de enxofre superior a 0,001 %, mas não superior a 0,1 %, em peso | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
+| **2710 20 19** | – – – De teor de enxofre superior a 0,1 %, em peso | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0144) | — |
 |  | – – Fuelóleos: |  |  |
 | **2710 20 32** | – – – De teor de enxofre não superior a 0,5 %, em peso | 3,5 | — |
 | **2710 20 38** | – – – De teor de enxofre superior a 0,5 %, em peso | 3,5 | — |
 | **2710 20 90** | – – Outros óleos | 3,7 | — |
 |  | – **Resíduos de óleos:** |  |  |
-| **2710 91 00** | – – **Que contenham bifenilos policlorados (PCB), terfenilos policlorados (PCT) ou bifenilos polibromados (PBB)** | 3,5 | — |
-| **2710 99 00** | – – **Outros** | 3,5 [(^7^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0142) | — |
+| **2710 91** | – – **Que contenham bifenilos policlorados (PCB), terfenilos policlorados (PCT) ou bifenilos polibromados (PBB):** |  |  |
+| **2710 91 10** | – – – Que contenham bifenilos policlorados (PCB) numa concentração igual ou superior a 50 mg/kg | 3,5 | — |
+| **2710 91 90** | – – – Outros, que contenham terfenilos policlorados (PCT) ou bifenilos polibromados (PBB), mesmo que contenham bifenilos policlorados (PCB) numa concentração inferior a 50 mg/kg | 3,5 | — |
+| **2710 99 00** | – – **Outros** | 3,5 [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0145) | — |
 | **2711** | **Gás de petróleo e outros hidrocarbonetos gasosos:** |  |  |
 |  | – **Liquefeitos:** |  |  |
-| **2711 11 00** | – – **Gás natural** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | TJ |
+| **2711 11 00** | – – **Gás natural** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | TJ |
 | **2711 12** | – – **Propano:** |  |  |
 |  | – – – Propano de pureza igual ou superior a 99 %: |  |  |
 | **2711 12 11** | – – – – Destinado a ser utilizado como carburante ou como combustível | 8 | — |
-| **2711 12 19** | – – – – Destinado a outros usos [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | Isenção | — |
+| **2711 12 19** | – – – – Destinado a outros usos [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | Isenção | — |
 |  | – – – Outro: |  |  |
-| **2711 12 91** | – – – – Destinado a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2711 12 93** | – – – – Destinado a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2711 12 91 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2711 12 91** | – – – – Destinado a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2711 12 93** | – – – – Destinado a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2711 12 91 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 |  | – – – – Destinado a outros usos: |  |  |
 | **2711 12 94** | – – – – – De pureza superior a 90 %, mas inferior a 99 % | 0,7 | — |
 | **2711 12 97** | – – – – – Outros | 0,7 | — |
 | **2711 13** | – – **Butanos:** |  |  |
-| **2711 13 10** | – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2711 13 30** | – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2711 13 10 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2711 13 10** | – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2711 13 30** | – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2711 13 10 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 |  | – – – Destinados a outros usos: |  |  |
 | **2711 13 91** | – – – – De pureza superior a 90 %, mas inferior a 95 % | 0,7 | — |
 | **2711 13 97** | – – – – Outros | 0,7 | — |
-| **2711 14 00** | – – **Etileno, propileno, butileno e butadieno** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2711 19 00** | – – **Outros** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
+| **2711 14 00** | – – **Etileno, propileno, butileno e butadieno** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2711 19 00** | – – **Outros** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
 |  | – **No estado gasoso:** |  |  |
-| **2711 21 00** | – – **Gás natural** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | TJ |
-| **2711 29 00** | – – **Outros** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
+| **2711 21 00** | – – **Gás natural** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | TJ |
+| **2711 29 00** | – – **Outros** | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
 | **2712** | **Vaselina; parafina, cera de petróleo microcristalina, *slack wax*, ozocerite, cera de linhite, cera de turfa, outras ceras minerais e produtos semelhantes obtidos por síntese ou por outros processos, mesmo corados:** |  |  |
 | **2712 10** | – **Vaselina:** |  |  |
-| **2712 10 10** | – – Bruta | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
+| **2712 10 10** | – – Bruta | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
 | **2712 10 90** | – – Outra | 2,2 | — |
 | **2712 20** | – **Parafina que contenha, em peso, menos de 0,75 % de óleo:** |  |  |
 | **2712 20 10** | – – Parafina sintética de peso molecular igual ou superior a 460, mas não superior a 1 560 | Isenção | — |
@@ -496,8 +500,8 @@ p) *Desoleificação por cristalização fracionada, exclusivamente para os prod
 | **2712 90 19** | – – – Outras | 2,2 | — |
 |  | – – Outros: |  |  |
 |  | – – – Brutos: |  |  |
-| **2712 90 31** | – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
-| **2712 90 33** | – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2712 90 31 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) [(^4^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0139) | — |
+| **2712 90 31** | – – – – Destinados a sofrer um tratamento definido [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
+| **2712 90 33** | – – – – Destinados a sofrer uma transformação química por um tratamento diferente dos definidos para a subposição 2712 90 31 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0141) | — |
 | **2712 90 39** | – – – – Destinados a outros usos | 0,7 | — |
 |  | – – – Outros: |  |  |
 | **2712 90 91** | – – – – Mistura de 1-alcenos, que contenha, em peso, 80 % ou mais de 1-alcenos de comprimento de cadeia igual ou superior a 24 átomos de carbono, mas não superior a 28 átomos de carbono | Isenção | — |
@@ -508,11 +512,11 @@ p) *Desoleificação por cristalização fracionada, exclusivamente para os prod
 | **2713 12 00** | – – **Calcinado** | Isenção | — |
 | **2713 20 00** | – **Betume de petróleo** | Isenção | — |
 | **2713 90** | – **Outros resíduos dos óleos de petróleo ou de minerais betuminosos:** |  |  |
-| **2713 90 10** | – – Destinados à fabricação de produtos da posição 2803 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0137) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0138) | — |
+| **2713 90 10** | – – Destinados à fabricação de produtos da posição 2803 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0139) | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0140) | — |
 | **2713 90 90** | – – Outros | 0,7 | — |
 | **2714** | **Betumes e asfaltos, naturais; xistos e areias betuminosos; asfaltites e rochas asfálticas:** |  |  |
 | **2714 10 00** | – **Xistos e areias betuminosos** | Isenção | — |
 | **2714 90 00** | – **Outros** | Isenção | — |
 | **2715 00 00** | **Misturas betuminosas à base de asfalto ou de betume naturais, de betume de petróleo, de alcatrão mineral ou de breu de alcatrão mineral (por exemplo, mástiques betuminosas e *cut-backs*)** | Isenção | — |
 | **2716 00 00** | **Energia elétrica** | Isenção | 1 000 kWh |
-| (^1^) “Isenção” para outras utilizações que não a utilização como carburantes ou como combustíveis sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^3^) Taxa do direito autónomo: isenção. (^4^) Ver Nota complementar 6 (NC). (^5^) Medidos à temperatura de 15 °C. (^6^) A cobrança deste direito é suspensa, a título autónomo, por um período indeterminado para o gasóleo com um teor de enxofre não superior a 0,2 %, em peso. (^7^) A cobrança deste direito é suspensa, a título autónomo e por um período indeterminado, relativamente aos produtos destinados a ser submetidos a um tratamento definido (código TARIC 2710990010 ). O benefício desta suspensão está subordinado às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| (^1^) “Isenção” para outras utilizações que não a utilização como carburantes ou como combustíveis sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^3^) Taxa do direito autónomo: isenção. (^4^) Ver Nota complementar 6 (NC). (^5^) Medidos à temperatura de 15 °C. (^6^) Definição de acordo com a norma EN 16575. (^7^) A cobrança deste direito é suspensa, a título autónomo, por um período indeterminado para o gasóleo com um teor de enxofre não superior a 0,2 %, em peso. (^8^) A cobrança deste direito é suspensa, a título autónomo e por um período indeterminado, relativamente aos produtos destinados a ser submetidos a um tratamento definido (código TARIC 2710990010 ). O benefício desta suspensão está subordinado às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |

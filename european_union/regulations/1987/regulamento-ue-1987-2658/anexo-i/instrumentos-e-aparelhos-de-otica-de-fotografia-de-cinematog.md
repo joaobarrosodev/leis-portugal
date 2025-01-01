@@ -129,7 +129,7 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9008** | **Aparelhos de projeção fixa; aparelhos fotográficos, de ampliação ou de redução:** |  |  |
 | **9008 50 00** | – **Projetores e aparelhos de ampliação ou de redução** | 3,7 | p/st |
 | **9008 90 00** | – **Partes e acessórios** | 3,7 | — |
-| [**9009 ]** |  |  |  |
+| [**9009**] |  |  |  |
 | **9010** | **Aparelhos e equipamentos para laboratórios fotográficos ou cinematográficos, não especificados nem compreendidos noutras posições do presente Capítulo; negatoscópios; telas para projeção:** |  |  |
 | **9010 10 00** | – **Aparelhos e equipamentos para revelação automática de filmes fotográficos, de filmes cinematográficos ou de papel fotográfico, em rolos, ou para cópia automática de filmes revelados em rolos de papel fotográfico** | 2,7 | — |
 | **9010 50 00** | – **Outros aparelhos e equipamentos para laboratórios fotográficos ou cinematográficos; negatoscópios** | Isenção | — |
@@ -471,7 +471,7 @@ g) Os artigos do Capítulo 85, ainda não montados entre si ou com outros elemen
 | **9111 10 00** | – **Caixas de metais preciosos ou de metais folheados ou chapeados de metais preciosos (plaqué)** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
 | **9111 20 00** | – **Caixas de metais comuns, mesmo dourados ou prateados** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
 | **9111 80 00** | – **Outras caixas** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
-| **9111 90 00** | – **Partes** | 0,5 € p/st MIN 2,7 MAX 4,6 | — [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0204) |
+| **9111 90 00** | – **Partes** | 0,5 € p/st MIN 2,7 MAX 4,6 | — [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0207) |
 | **9112** | **Caixas e semelhantes de artigos de relojoaria, e suas partes:** |  |  |
 | **9112 20 00** | – **Caixas e semelhantes** | 2,7 | p/st |
 | **9112 90 00** | – **Partes** | 2,7 | — |
@@ -519,8 +519,8 @@ e) Os instrumentos e aparelhos com características de objetos de coleção ou d
 | **9202 90** | – **Outros:** |  |  |
 | **9202 90 30** | – – Guitarras | 3,2 | p/st |
 | **9202 90 80** | – – Outros | 3,2 | p/st |
-| [**9203 ]** |  |  |  |
-| [**9204 ]** |  |  |  |
+| [**9203**] |  |  |  |
+| [**9204**] |  |  |  |
 | **9205** | **Instrumentos musicais de sopro (por exemplo, órgãos de tubos e teclado, acordeões, clarinetes, trompetes, gaitas de foles), exceto os órgãos mecânicos de feira e os realejos:** |  |  |
 | **9205 10 00** | – **Instrumentos denominados “metais”** | 3,2 | p/st |
 | **9205 90** | – **Outros:** |  |  |

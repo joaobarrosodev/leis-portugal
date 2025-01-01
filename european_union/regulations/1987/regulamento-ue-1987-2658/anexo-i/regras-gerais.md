@@ -24,7 +24,7 @@ c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificaçã
 
 a) Os estojos para câmaras fotográficas, instrumentos musicais, armas, instrumentos de desenho, joias e artigos semelhantes, especialmente fabricados para conterem um artigo determinado ou um sortido, e suscetíveis de um uso prolongado, quando apresentados com os artigos a que se destinam, classificam-se com estes últimos, desde que sejam do tipo normalmente vendido com tais artigos. Esta Regra, todavia, não diz respeito aos artigos que confiram ao conjunto a sua característica essencial;
 
-b) Sem prejuízo do disposto na Regra 5 a), as embalagens ([^3^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0003)) que contêm mercadorias classificam-se com estas últimas quando sejam do tipo normalmente utilizado para o seu acondicionamento. Todavia, esta disposição não é obrigatória quando as embalagens sejam claramente suscetíveis de utilização repetida.
+b) Sem prejuízo do disposto na Regra 5 a), as embalagens ([^3^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0003)) que contêm mercadorias classificam-se com estas últimas quando sejam do tipo normalmente utilizado para o seu acondicionamento. Todavia, esta disposição não é obrigatória quando as embalagens sejam claramente suscetíveis de utilização repetida.
 
 6. A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respetivas, assim como, *mutatis mutandis*, pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Para os fins da presente Regra, as Notas de Secção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
@@ -46,7 +46,7 @@ b) Sem prejuízo do disposto na Regra 5 a), as embalagens ([^3^](http://publicat
 
 — 1 €/% vol/hl + 5 €/hl = 1 € × 40 + 5 €, o que equivale a um direito de 45 € por hectolitro.
 
-8. Quando, nos Capítulos 17 a 19 e 21, esta menção for seguida da indicação “MAX” (valor máximo), por exemplo “(9 + EA) MAX (24,2 + AD S/Z)”, significa que o direito calculado pela adição de 9 % e o “elemento agrícola” (EA) não podem exceder a soma de 24,2 % e do direito adicional sobre o açúcar (“AD S/Z” ).
+8. Quando, nos Capítulos 17 a 19 e 21, esta menção for seguida da indicação «MAX» (valor máximo), por exemplo «(9 + EA) MAX (24,2 + AD S/Z)», significa que o direito calculado pela adição de 9 % e o «elemento agrícola» (EA) não podem exceder a soma de 24,2 % e do direito adicional sobre o açúcar («AD S/Z» ).
 
 1. Salvo disposições especiais, as normas relativas ao valor aduaneiro aplicam-se para determinar, além do valor tributável para aplicação dos direitos aduaneiros *ad valorem*, o valor utilizado como critério de delimitação de determinadas posições ou subposições.
 
@@ -56,6 +56,6 @@ a) Quanto ao “peso bruto”, o peso da mercadoria adicionado do peso de todos 
 
 b) Quanto ao “peso líquido” ou “peso” simplesmente, o peso da mercadoria desprovida de todos os seus recetáculos e embalagens.
 
-3. O contravalor do euro em moedas nacionais, para os Estados-Membros não participantes tal como se encontra definido no Regulamento (CE) n.º 974/98 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0004)) (a seguir denominados “Estados-Membros não participantes” ) é fixado em conformidade com o artigo 53.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0005)).
+3. O contravalor do euro em moedas nacionais, para os Estados-Membros não participantes tal como se encontra definido no Regulamento (CE) n.º 974/98 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0004)) (a seguir denominados “Estados-Membros não participantes” ) é fixado em conformidade com o artigo 53.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0005)).
 
 4. Tratamento pautal favorável de que podem beneficiar determinadas mercadorias em função do seu destino especial:

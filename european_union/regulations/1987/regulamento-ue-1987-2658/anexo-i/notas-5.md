@@ -264,18 +264,18 @@ e) Aço siliciomanganês:
 | **7202 11 80** | – – – Outro | 2,7 | — |
 | **7202 19 00** | – – **Outra** | 2,7 | — |
 |  | – **Ferrossilício:** |  |  |
-| **7202 21 00** | – – **Que contenha, em peso, mais de 55 % de silício** | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0187) | — |
+| **7202 21 00** | – – **Que contenha, em peso, mais de 55 % de silício** | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0190) | — |
 | **7202 29** | – – **Outra:** |  |  |
-| **7202 29 10** | – – – Que contenham, em peso, 4 % ou mais, mas não mais de 10 % de magnésio | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0187) | — |
-| **7202 29 90** | – – – Outras | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0187) | — |
-| **7202 30 00** | – **Ferrossiliciomanganês** | 3,7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0187) | — |
+| **7202 29 10** | – – – Que contenham, em peso, 4 % ou mais, mas não mais de 10 % de magnésio | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0190) | — |
+| **7202 29 90** | – – – Outras | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0190) | — |
+| **7202 30 00** | – **Ferrossiliciomanganês** | 3,7 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0190) | — |
 |  | – **Ferrocrómio:** |  |  |
 | **7202 41** | – – **Que contenha, em peso, mais de 4 % de carbono:** |  |  |
 | **7202 41 10** | – – – Que contenham, em peso, mais de 4 %, mas não mais de 6 % de carbono | 4 | — |
 | **7202 41 90** | – – – Que contenham, em peso, mais de 6 % de carbono | 4 | — |
 | **7202 49** | – – **Outra:** |  |  |
-| **7202 49 10** | – – – Que contenham, em peso, 0,05 % ou menos de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0187) | — |
-| **7202 49 50** | – – – Que contenham, em peso, mais de 0,05 %, mas não mais de 0,5 % de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0187) | — |
+| **7202 49 10** | – – – Que contenham, em peso, 0,05 % ou menos de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0190) | — |
+| **7202 49 50** | – – – Que contenham, em peso, mais de 0,05 %, mas não mais de 0,5 % de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0190) | — |
 | **7202 49 90** | – – – Que contenham, em peso, mais de 0,5 %, mas não mais de 4 % de carbono | 7 | — |
 | **7202 50 00** | – **Ferrossiliciocrómio** | 2,7 | — |
 | **7202 60 00** | – **Ferroníquel** | Isenção | — |
@@ -958,7 +958,7 @@ e) Aço siliciomanganês:
 | **7308** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, comportas, torres, pórticos, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, portas de correr, balaustradas), de ferro fundido, ferro ou aço, exceto as construções pré-fabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de ferro fundido, ferro ou aço, próprios para construções:** |  |  |
 | **7308 10 00** | – **Pontes e elementos de pontes** | Isenção | — |
 | **7308 20 00** | – **Torres e pórticos** | Isenção | — |
-| **7308 30 00** | – **Portas e janelas, e seus caixilhos, alizares e soleiras** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0188) |
+| **7308 30 00** | – **Portas e janelas, e seus caixilhos, alizares e soleiras** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0191) |
 | **7308 40 00** | – **Material para andaimes, para cofragens ou para escoramentos** | Isenção | — |
 | **7308 90** | – **Outros:** |  |  |
 |  | – – Única ou principalmente em chapa: |  |  |
@@ -1197,7 +1197,7 @@ a) Cobre refinado (afinado):
 | Te | Telúrio | 0,8 |
 | Zn | Zinco | 1 |
 | Zr | Zircónio | 0,3 |
-| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0189), cada um | 0,3 |  |
+| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0192), cada um | 0,3 |  |
 | (^1^) Outros elementos, por exemplo, Al, Be, Co, Fe, Mn, Ni, Si. |  |  |
 
 b) Ligas de cobre:
@@ -1298,7 +1298,7 @@ d) Ligas à base de cobreníquel:
 | **7412 10 00** | – **De cobre refinado (afinado)** | 5,2 | — |
 | **7412 20 00** | – **De ligas de cobre** | 5,2 | — |
 | **7413 00 00** | **Cordas, cabos, entrançados (tranças) e artigos semelhantes, de cobre, não isolados para usos elétricos** | 5,2 | — |
-| [**7414 ]** |  |  |  |
+| [**7414**] |  |  |  |
 | **7415** | **Tachas, pregos, percevejos, escápulas (pregos para tacos) e artigos semelhantes, de cobre ou de ferro ou aço com cabeça de cobre; parafusos, pinos ou pernos, roscados, porcas, ganchos roscados, rebites, chavetas, cavilhas, contrapinos ou troços, anilhas (arruelas) (incluindo as de pressão), e artigos semelhantes, de cobre:** |  |  |
 | **7415 10 00** | – **Tachas, pregos, percevejos, escápulas (pregos para tacos) e artigos semelhantes** | 4 | — |
 |  | – **Outros artigos, não roscados:** |  |  |
@@ -1307,8 +1307,8 @@ d) Ligas à base de cobreníquel:
 |  | – **Outros artigos, roscados:** |  |  |
 | **7415 33 00** | – – **Parafusos; pinos ou pernos e porcas** | 3 | — |
 | **7415 39 00** | – – **Outros** | 3 | — |
-| [**7416 ]** |  |  |  |
-| [**7417 ]** |  |  |  |
+| [**7416**] |  |  |  |
+| [**7417**] |  |  |  |
 | **7418** | **Serviços de mesa, artigos de cozinha e outros artigos de uso doméstico, e suas partes, de cobre; esponjas, esfregões, luvas e artigos semelhantes, para limpeza, polimento ou usos semelhantes, de cobre; artigos de higiene ou de toucador, e suas partes, de cobre:** |  |  |
 | **7418 10** | – **Serviços de mesa, artigos de cozinha e outros artigos de uso doméstico, e suas partes; esponjas, esfregões, luvas e artigos semelhantes, para limpeza, polimento ou usos semelhantes:** |  |  |
 | **7418 10 10** | – – Aparelhos não elétricos, para cozinhar ou aquecer, do tipo utilizado para uso doméstico, e suas partes, de cobre | 4 | — |
@@ -1384,7 +1384,7 @@ a) Alumínio não ligado:
 | Elemento | Teor limite % em peso |
 | --- | --- |
 | Fe + Si (total de ferro e silício) | 1 |
-| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0190), cada um | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0191) |
+| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0193), cada um | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0194) |
 | (^1^) Outros elementos, por exemplo, Cr, Cu, Mg, Mn, Ni, Zn. (^2^) Admite-se um teor de cobre superior a 0,1 %, mas não superior a 0,2 % desde que o teor de crómio e o de manganês não exceda 0,05 %. |  |
 
 b) Ligas de alumínio:
@@ -1403,9 +1403,9 @@ b) Ligas de alumínio:
 
 *2.* *Na aceção das subposições 7606 12 11 e 7606 12 19, considera-se:*
 
-— *“Matéria-prima para corpos de latas para bebidas”: Chapas ou tiras em rolos, laminadas, tendo como principal elemento da liga o manganês, e uma resistência mínima à tração de 262 MPa. As chapas ou tiras têm uma secção transversal maciça e constante em todo o comprimento, com largura igual ou superior a 300 mm, mas não superior a 2 000 mm, de espessura superior a 0,2 mm, mas não superior a 0,4 mm, e comprimento sempre superior à largura e à espessura. A matéria-prima para corpos de latas para bebidas é pré-lubrificada, com uma superfície brilhante;*
+— *«Matéria-prima para corpos de latas para bebidas» Chapas ou tiras em rolos, laminadas, tendo como principais elementos da liga o manganês e o magnésio, e uma resistência mínima à tração de 262 MPa. As chapas ou tiras têm uma secção transversal maciça e constante em todo o comprimento, com largura igual ou superior a 300 mm, mas não superior a 2 000 mm, de espessura superior a 0,2 mm, mas não superior a 0,4 mm, e comprimento sempre superior à largura e à espessura. A matéria-prima para corpos de latas para bebidas é pré-lubrificada, com uma superfície brilhante;*
 
-— *“Matéria-prima para tampas, bases e anéis de latas para bebidas”: Chapas ou tiras em rolos, tendo como principal elemento da liga o magnésio, e uma resistência mínima à tração de 345 MPa. As chapas ou tiras têm uma secção transversal maciça e constante em todo o comprimento, com largura igual ou superior a 30 mm, mas não superior a 2 000 mm, de espessura superior a 0,2 mm, mas não superior a 0,35 mm, e comprimento sempre superior à largura e à espessura. A matéria-prima para tampas e bases de latas para bebidas é envernizada em ambos os lados. A matéria-prima para anéis de latas para bebidas é desengordurada e oleada.*
+— *«Matéria-prima para tampas, bases e anéis de latas para bebidas»: Chapas ou tiras em rolos, tendo como principal elemento da liga o magnésio, e uma resistência mínima à tração de 345 MPa. As chapas ou tiras têm uma secção transversal maciça e constante em todo o comprimento, com largura igual ou superior a 30 mm, mas não superior a 2 000 mm, de espessura superior a 0,2 mm, mas não superior a 0,35 mm, e comprimento sempre superior à largura e à espessura. A matéria-prima para tampas e bases de latas para bebidas é envernizada em ambos os lados. A matéria-prima para anéis de latas para bebidas é desengordurada e oleada.*
 
 *3.* *Na aceção das subposições 7606 11 30, 7606 12 30 e 7607 20 91, considera-se:*
 
@@ -1416,11 +1416,11 @@ b) Ligas de alumínio:
 | 1 | 2 | 3 | 4 |
 | **7601** | **Alumínio em formas brutas:** |  |  |
 | **7601 10** | – **Alumínio não ligado:** |  |  |
-| **7601 10 10** | – – Chapas | 6 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0192) | — |
-| **7601 10 90** | – – Outros | 6 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0192) | — |
+| **7601 10 10** | – – Chapas | 6 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0195) | — |
+| **7601 10 90** | – – Outros | 6 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0195) | — |
 | **7601 20** | – **Ligas de alumínio:** |  |  |
 | **7601 20 30** | – – Chapas | 6 | — |
-| **7601 20 40** | – – *Billets* | 6 | — |
+| **7601 20 40** | – – Billets | 6 | — |
 | **7601 20 80** | – – Outros | 6 | — |
 | **7602 00** | **Desperdícios e resíduos, e sucata, de alumínio:** |  |  |
 |  | – Desperdícios e resíduos: |  |  |
@@ -1494,7 +1494,7 @@ b) Ligas de alumínio:
 | **7608 20 89** | – – – Outros | 7,5 | — |
 | **7609 00 00** | **Acessórios para tubos (por exemplo, uniões, cotovelos, mangas (luvas)), de alumínio** | 5,9 | — |
 | **7610** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, torres, pórticos ou pilones, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, balaustradas), de alumínio, exceto as construções pré-fabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de alumínio, próprios para construções:** |  |  |
-| **7610 10 00** | – **Portas e janelas, e seus caixilhos, alizares e soleiras** | 6 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0193) |
+| **7610 10 00** | – **Portas e janelas, e seus caixilhos, alizares e soleiras** | 6 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0196) |
 | **7610 90** | – **Outros:** |  |  |
 | **7610 90 10** | – – Pontes e elementos de pontes, torres, pórticos ou pilones | 7 | — |
 | **7610 90 90** | – – Outros | 6 | — |
@@ -1547,18 +1547,18 @@ b) Ligas de alumínio:
 | **7801** | **Chumbo em formas brutas:** |  |  |
 | **7801 10 00** | – **Chumbo refinado (afinado)** | 2,5 | — |
 |  | – **Outro:** |  |  |
-| **7801 91 00** | – – **Que contenha antimónio como segundo elemento predominante em peso** | 2,5 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0194) | — |
+| **7801 91 00** | – – **Que contenha antimónio como segundo elemento predominante em peso** | 2,5 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0197) | — |
 | **7801 99** | – – **Outro:** |  |  |
-| **7801 99 10** | – – – Que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (refinado) (chumbo de obra) [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0195) | Isenção | — |
+| **7801 99 10** | – – – Que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (refinado) (chumbo de obra) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0198) | Isenção | — |
 | **7801 99 90** | – – – Outros | 2,5 | — |
 | **7802 00 00** | **Desperdícios e resíduos, e sucata, de chumbo** | Isenção | — |
-| [**7803 ]** |  |  |  |
+| [**7803**] |  |  |  |
 | **7804** | **Chapas, folhas e tiras, de chumbo; pós e escamas, de chumbo:** |  |  |
 |  | – **Chapas, folhas e tiras:** |  |  |
 | **7804 11 00** | – – **Folhas e tiras, de espessura não superior a 0,2 mm (excluindo o suporte)** | 5 | — |
 | **7804 19 00** | – – **Outras** | 5 | — |
 | **7804 20 00** | – **Pós e escamas** | Isenção | — |
-| [**7805 ]** |  |  |  |
+| [**7805**] |  |  |  |
 | **7806 00** | **Outras obras de chumbo:** |  |  |
 | **7806 00 10** | – Embalagens providas de blindagem de proteção, de chumbo, contra as radiações, para transporte ou armazenagem de matérias radioativas (*Euratom*) | Isenção | — |
 | **7806 00 80** | – Outras | 5 | — |
@@ -1589,7 +1589,7 @@ c) Poeiras de zinco:
 | **7903 90 00** | – **Outros** | 2,5 | — |
 | **7904 00 00** | **Barras, perfis e fios, de zinco** | 5 | — |
 | **7905 00 00** | **Chapas, folhas e tiras, de zinco** | 5 | — |
-| [**7906 ]** |  |  |  |
+| [**7906**] |  |  |  |
 | **7907 00 00** | **Outras obras de zinco** | 5 | — |
 
 1. Neste Capítulo consideram-se:
@@ -1615,9 +1615,9 @@ b) Ligas de estanho:
 | **8001 20 00** | – **Ligas de estanho** | Isenção | — |
 | **8002 00 00** | **Desperdícios e resíduos, e sucata, de estanho** | Isenção | — |
 | **8003 00 00** | **Barras, perfis e fios, de estanho** | Isenção | — |
-| [**8004 ]** |  |  |  |
-| [**8005 ]** |  |  |  |
-| [**8006 ]** |  |  |  |
+| [**8004**] |  |  |  |
+| [**8005**] |  |  |  |
+| [**8006**] |  |  |  |
 | **8007 00** | **Outras obras de estanho:** |  |  |
 | **8007 00 10** | – Chapas, folhas e tiras, de espessura superior a 0,2 mm | Isenção | — |
 | **8007 00 80** | – Outras | Isenção | — |
@@ -1668,7 +1668,7 @@ b) Ligas de estanho:
 | **8106 90** | – **Outros:** |  |  |
 | **8106 90 10** | – – Bismuto em formas brutas; desperdícios e resíduos, e sucata; pós | Isenção | — |
 | **8106 90 90** | – – Outros | 2 | — |
-| [**8107 ]** |  |  |  |
+| [**8107**] |  |  |  |
 | **8108** | **Titânio e suas obras, incluindo os desperdícios e resíduos, e sucata:** |  |  |
 | **8108 20 00** | – **Titânio em formas brutas; pós** | 5 | — |
 | **8108 30 00** | – **Desperdícios e resíduos, e sucata** | 5 | — |

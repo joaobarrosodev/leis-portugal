@@ -64,7 +64,7 @@ c) *Correspondam a um modelo ou a um tipo que tenha deixado de ser produzido.*
 | **9706 10 00** | – **Com mais de 250 anos** | Isenção | — |
 | **9706 90 00** | – **Outras** | Isenção | — |
 
-*O Regulamento de Execução (UE) 2020/1197* ([^26^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0209)) *da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um procedimento de declaração simplificada para registar as exportações extra-União e as importações ou exportações intra-União de conjuntos industriais nas estatísticas europeias sobre o comércio internacional de mercadorias. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
+*O Regulamento de Execução (UE) 2020/1197* ([^25^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0212)) *da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um procedimento de declaração simplificada para registar as exportações extra-União e as importações ou exportações intra-União de conjuntos industriais nas estatísticas europeias sobre o comércio internacional de mercadorias. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
 
 Estado-Membro Nome e endereço do serviço competente
 
@@ -74,7 +74,7 @@ Estado-Membro Nome e endereço do serviço competente
 
 *Chéquia* Český statistický úřad Na padesátém 3268/81 100 82 Praha 10 – Strašnice
 
-*Dinamarca* Toldstyrelsen Slet Parkvej 1-3 8310 Tranbjerg
+*Dinamarca* Toldstyrelsen Lyseng Alle 1 8270 Højbjerg
 
 *Alemanha* Statistisches Bundesamt Gruppe G3 – Außenhandel Zweigstelle Bonn Graurheindorfer Str. 198 53117 Bonn
 
@@ -120,11 +120,11 @@ Estado-Membro Nome e endereço do serviço competente
 
 *Finlândia* Tulli PL 512 FI-00101 Helsinki Tullen PB 512 FI-00101 Helsingfors
 
-*Suécia* Tullverket Box 27311 SE-102 54 Stockholm Statistiska centralbyrån Box 24300 SE-104 51 Stockholm
+*Suécia* Statistiska centralbyrån Box 24300 SE-104 51 Stockholm
 
 Código NC Designação das mercadorias
 
-Componentes de conjuntos industriais no quadro do comércio internacional (Regulamento de Execução (UE) 2020/1197 da Comissão, de 30 de julho de 2020):
+Componentes de conjuntos industriais no quadro do comércio internacional [Regulamento de Execução (UE) 2020/1197 de 30 de julho de 2020]:
 
 **9880 XX 00** A codificação das mercadorias é a seguinte: — os quatro primeiros algarismos são 9880, — o quinto e o sexto algarismos correspondem ao Capítulo da NC a que pertencem as mercadorias da componente, — o sétimo e o oitavo algarismos são 0.
 
@@ -138,17 +138,17 @@ Componentes de conjuntos industriais no quadro do comércio internacional (Regul
 | --- | --- | --- |
 | 1 | 2 | 3 |
 |  | **Mercadorias, previstas no Regulamento (CE) n.º 1186/2009 do Conselho (importação e exportação):** |  |
-| **9905 00 00** | – **Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual** | [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0210) |
+| **9905 00 00** | – **Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual** | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0213) |
 | **9919 00 00** | – **Mercadorias, com exceção das anteriormente mencionadas:** |  |
-|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0210) |
-|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0210) |
-|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0210) |
-|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0210) |
+|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0213) |
+|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0213) |
+|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0213) |
+|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0213) |
 | (^1^) Na importação, a admissão a esta subposição e a isenção dos direitos de importação estão sujeitas às condições estabelecidas no Regulamento (CE) n.º 1186/2009 do Conselho. |  |  |
 
-*1.* *O Regulamento de Execução (UE) 2020/1197 ([^27^](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0211)) da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um sistema de codificação simplificado para algumas mercadorias nas estatísticas europeias sobre o comércio internacional de mercadorias.*
+*1.* *O Regulamento de Execução (UE) 2020/1197 ([^26^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0214)) da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um sistema de codificação simplificado para algumas mercadorias nas estatísticas europeias sobre o comércio internacional de mercadorias.*
 
-*2.* *Os códigos estabelecidos neste Subcapítulo estão sujeitos às condições previstas no Regulamento de Execução (UE) 2020/1197 da Comissão.*
+*2.* *Os códigos estabelecidos neste Subcapítulo estão sujeitos às condições previstas no Regulamento de Execução (UE) 2020/1197.*
 
 Código NC Designação
 

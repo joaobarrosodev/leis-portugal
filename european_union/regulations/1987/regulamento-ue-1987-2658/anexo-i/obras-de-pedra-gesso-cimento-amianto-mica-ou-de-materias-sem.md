@@ -198,7 +198,7 @@ m) Os artigos do Capítulo 97 (objetos de arte, por exemplo).
 | **6907 23 00** | – – **Com um coeficiente de absorção de água, em peso, superior a 10 %** | 5 | m^2^ |
 | **6907 30 00** | – **Cubos, pastilhas e artigos semelhantes, para mosaicos, exceto os da subposição 6907 40** | 5 | m^2^ |
 | **6907 40 00** | – **Peças de acabamento** | 5 | m^2^ |
-| [**6908 ]** |  |  |  |
+| [**6908**] |  |  |  |
 | **6909** | **Aparelhos e artigos para usos químicos ou para outros usos técnicos, de cerâmica; alguidares, gamelas e outros recipientes semelhantes para usos rurais, de cerâmica; bilhas e outras vasilhas próprias para transporte ou embalagem, de cerâmica:** |  |  |
 |  | – **Aparelhos e artigos para usos químicos ou para outros usos técnicos:** |  |  |
 | **6909 11 00** | – – **De porcelana** | 5 | — |
@@ -390,7 +390,7 @@ b) As lãs minerais cujo teor de sílica (SiO2), em peso, seja inferior a 60 %, 
 | **7011 10 00** | – **Para iluminação elétrica** | 4 | — |
 | **7011 20 00** | – **Para tubos catódicos** | 4 | — |
 | **7011 90 00** | – **Outros** | 4 | — |
-| [**7012 ]** |  |  |  |
+| [**7012**] |  |  |  |
 | **7013** | **Objetos de vidro para serviço de mesa, cozinha, toucador, escritório, ornamentação de interiores ou usos semelhantes (exceto os das posições 7010 ou 7018 ):** |  |  |
 | **7013 10 00** | – **Objetos de vitrocerâmica** | 11 | p/st |
 |  | – **Copos com pé, exceto de vitrocerâmica:** |  |  |
@@ -455,7 +455,7 @@ b) As lãs minerais cujo teor de sílica (SiO2), em peso, seja inferior a 60 %, 
 |  | – – Imitações de pedras preciosas ou semipreciosas: |  |  |
 | **7018 10 51** | – – – Lapidadas e polidas mecanicamente | Isenção | — |
 | **7018 10 59** | – – – Outras | 3 | — |
-| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0186) | — |
+| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0189) | — |
 | **7018 20 00** | – **Microsferas de vidro, de diâmetro não superior a 1 mm** | 3 | — |
 | **7018 90** | – **Outros:** |  |  |
 | **7018 90 10** | – – Olhos de vidro; vidrilhos | 3 | — |

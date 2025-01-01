@@ -118,7 +118,7 @@ ij) Acessórios e guarnições, destinados a serem fixados permanentemente em po
 
 a) Quando existir uma subposição denominada “Outros” ou “Outras” na série de subposições em causa:
 
-1) O prefixo “poli” precedendo o nome de um polímero específico no texto de uma subposição (por exemplo, polietileno ou poliamida-6,6) significa que o ou os motivos monoméricos constitutivos do polímero designado, em conjunto, devem contribuir com 95 % ou mais, em peso, do teor total do polímero;
+1) O prefixo “poli” precedendo o nome de um polímero específico no texto de uma subposição (por exemplo, polietileno ou poliamida6,6 ) significa que o ou os motivos monoméricos constitutivos do polímero designado, em conjunto, devem contribuir com 95 % ou mais, em peso, do teor total do polímero;
 
 2) Os copolímeros referidos nas subposições 3901 30, 3901 40, 3903 20, 3903 30 e 3904 30 classificam-se nessas subposições, desde que os motivos comonoméricos dos copolímeros mencionados contribuam com 95 % ou mais, em peso, do teor total do polímero;
 
@@ -149,7 +149,7 @@ b) Quando não existir subposição denominada “Outros” ou “Outras” na m
 | **3901 10 10** | – – Polietileno linear | 6,5 | — |
 | **3901 10 90** | – – Outro | 6,5 | — |
 | **3901 20** | – **Polietileno de densidade igual ou superior a 0,94:** |  |  |
-| **3901 20 10** | – –Polietileno, em qualquer das formas referidas na Nota 6 b) do presente Capítulo, de densidade igual ou superior a 0,958 a 23 °C, e que contenha: — 50 mg/kg ou menos de alumínio, — 2 mg/kg ou menos de cálcio, — 2 mg/kg ou menos de crómio, — 2 mg/kg ou menos de ferro, — 2 mg/kg ou menos de níquel, — 2 mg/kg ou menos de titânio, e — 8 mg/kg ou menos de vanádio, destinado ao fabrico de polietileno clorossulfonado [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0170) | Isenção | — |
+| **3901 20 10** | – –Polietileno, em qualquer das formas referidas na Nota 6 b) do presente Capítulo, de densidade igual ou superior a 0,958 a 23 °C, e que contenha: — 50 mg/kg ou menos de alumínio, — 2 mg/kg ou menos de cálcio, — 2 mg/kg ou menos de crómio, — 2 mg/kg ou menos de ferro, — 2 mg/kg ou menos de níquel, — 2 mg/kg ou menos de titânio, e — 8 mg/kg ou menos de vanádio, destinado ao fabrico de polietileno clorossulfonado [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0173) | Isenção | — |
 | **3901 20 90** | – – Outros | 6,5 | — |
 | **3901 30 00** | – **Copolímeros de etileno e acetato de vinilo** | 6,5 | — |
 | **3901 40 00** | – **Copolímeros de etileno e alfa-olefina, de densidade inferior a 0,94** | 6,5 | — |
@@ -211,7 +211,7 @@ b) Quando não existir subposição denominada “Outros” ou “Outras” na m
 | **3906 90 20** | – – Copolímero de 2-diisopropilaminoetilmetacrilato e de metacrilato de decilo, em forma de solução em *N,N*-dimetilacetamida, que contenha, em peso, 55 % ou mais de copolímero | Isenção | — |
 | **3906 90 30** | – – Copolímero de ácido acrílico e de acrilato de 2-etilexilo, que contenha, em peso, 10 % ou mais, mas não mais de 11 % de acrilato de 2-etilexilo | Isenção | — |
 | **3906 90 40** | – – Copolímero de acrilonitrilo e de acrilato de metilo, modificado por meio de polibutadieno-acrilonitrilo (NBR) | Isenção | — |
-| **3906 90 50** | – – Produtos de polimerização do ácido acrílico, com metacrilato de alquilo e pequenas quantidades de outros monómeros, destinado a ser utilizado como espessante no fabrico de pastas para estampagem de têxteis [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0170) | Isenção | — |
+| **3906 90 50** | – – Produtos de polimerização do ácido acrílico, com metacrilato de alquilo e pequenas quantidades de outros monómeros, destinado a ser utilizado como espessante no fabrico de pastas para estampagem de têxteis [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0173) | Isenção | — |
 | **3906 90 60** | – – Copolímero de acrilato de metilo, de etileno e de um monómero que contém um grupo carboxilo não terminal, substituível, que contenha, em peso, 50 % ou mais de acrilato de metilo, em mistura ou não com sílica | 5 | — |
 | **3906 90 90** | – – Outros | 6,5 | — |
 | **3907** | **Poliacetais, outros poliéteres e resinas epóxidas, em formas primárias; policarbonatos, resinas alquídicas, poliésteres alílicos e outros poliésteres, em formas primárias:** |  |  |
@@ -345,7 +345,7 @@ b) Quando não existir subposição denominada “Outros” ou “Outras” na m
 |  | – – De espessura não superior a 0,125 mm: |  |  |
 |  | – – – De polietileno de densidade: |  |  |
 |  | – – – – Inferior a 0,94: |  |  |
-| **3920 10 23** | – – – – – Folha de polietileno, de espessura igual ou superior a 20 micrómetros, mas não superior a 40 micrómetros, destinada à fabricação de filme fotorresistente para os semicondutores ou circuitos impressos [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0170) | Isenção | — |
+| **3920 10 23** | – – – – – Folha de polietileno, de espessura igual ou superior a 20 micrómetros, mas não superior a 40 micrómetros, destinada à fabricação de filme fotorresistente para os semicondutores ou circuitos impressos [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0173) | Isenção | — |
 | **3920 10 24** | – – – – – Folhas estiráveis, não impressas | 6,5 | — |
 | **3920 10 25** | – – – – – Outros | 6,5 | — |
 | **3920 10 28** | – – – – Igual ou superior a 0,94 | 6,5 | — |
@@ -375,7 +375,7 @@ b) Quando não existir subposição denominada “Outros” ou “Outras” na m
 | **3920 61 00** | – – **De policarbonatos** | 6,5 | — |
 | **3920 62** | – – **De poli(tereftalato de etileno):** |  |  |
 |  | – – – De espessura não superior a 0,35 mm: |  |  |
-| **3920 62 12** | – – – – Películas de poli(tereftalato de etileno), de espessura igual ou superior a 72 micrómetros, mas não superior a 79 micrómetros, destinadas ao fabrico de discos magnéticos flexíveis [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0170); folhas de poli(tereftalato de etileno), de espessura igual ou superior a 100 micrómetros, mas não superior a 150 micrómetros, destinadas ao fabrico de placas de impressão de fotopolímeros [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0170) | Isenção | — |
+| **3920 62 12** | – – – – Películas de poli(tereftalato de etileno), de espessura igual ou superior a 72 micrómetros, mas não superior a 79 micrómetros, destinadas ao fabrico de discos magnéticos flexíveis [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0173); folhas de poli(tereftalato de etileno), de espessura igual ou superior a 100 micrómetros, mas não superior a 150 micrómetros, destinadas ao fabrico de placas de impressão de fotopolímeros [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0173) | Isenção | — |
 | **3920 62 19** | – – – – Outros | 6,5 | — |
 | **3920 62 90** | – – – De espessura superior a 0,35 mm | 6,5 | — |
 | **3920 63 00** | – – **De poliésteres não saturados** | 6,5 | — |
@@ -399,7 +399,7 @@ b) Quando não existir subposição denominada “Outros” ou “Outras” na m
 | **3920 99 28** | – – – – Outras | 6,5 | — |
 |  | – – – De produtos de polimerização de adição: |  |  |
 | **3920 99 52** | – – – – Folhas de poli(fluoreto de vinilo); folhas de poli(álcool vinílico), de orientação biaxial, não revestidas, de espessura não superior a 1 mm e que contenha, em peso, 97 % ou mais de poli(álcool vinílico) | Isenção | — |
-| **3920 99 53** | – – – – Membranas “permutadoras de iões”, de plástico fluorado, destinadas a serem utilizadas em células de eletrólise cloro-alcalina [(^1^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0170) | Isenção | — |
+| **3920 99 53** | – – – – Membranas “permutadoras de iões”, de plástico fluorado, destinadas a serem utilizadas em células de eletrólise cloro-alcalina [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0173) | Isenção | — |
 | **3920 99 59** | – – – – Outros | 6,5 | — |
 | **3920 99 90** | – – – Outras | 6,5 | — |
 | **3921** | **Outras chapas, folhas, películas, tiras e lâminas, de plástico:** |  |  |
@@ -451,7 +451,7 @@ b) Quando não existir subposição denominada “Outros” ou “Outras” na m
 | **3924 90 00** | – **Outros** | 6,5 | — |
 | **3925** | **Artigos para apetrechamento de construções, de plástico, não especificados nem compreendidos noutras posições:** |  |  |
 | **3925 10 00** | – **Reservatórios, cisternas, cubas e recipientes análogos, de capacidade superior a 300 l** | 6,5 | — |
-| **3925 20 00** | – **Portas, janelas e seus caixilhos, alizares e soleiras** | 6,5 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0171) |
+| **3925 20 00** | – **Portas, janelas e seus caixilhos, alizares e soleiras** | 6,5 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0174) |
 | **3925 30 00** | – **Postigos, estores (incluindo as venezianas) e artigos semelhantes, e suas partes** | 6,5 | — |
 | **3925 90** | – **Outros:** |  |  |
 | **3925 90 10** | – – Acessórios e guarnições destinados a fixação permanente nas portas, janelas, escadas, paredes ou outras partes de edifícios | 6,5 | — |
@@ -465,7 +465,7 @@ b) Quando não existir subposição denominada “Outros” ou “Outras” na m
 | **3926 90** | – **Outras:** |  |  |
 | **3926 90 50** | – – “Cestos” e artigos semelhantes para filtrar a água à entrada dos esgotos | 6,5 | — |
 | **3926 90 60** | – – Viseiras/escudos faciais de proteção | 6,5 | p/st |
-| **3926 90 97** | – – Outras | 6,5 [(^3^)](http://publications.europa.eu/resource/cellar/1c292fc3-a68f-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0172) | — |
+| **3926 90 97** | – – Outras | 6,5 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0175) | — |
 | (^1^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) Uma porta ou janela com ou sem os seus caixilhos, alizares ou soleiras é considerada uma peça. (^3^) Direito autónomo suspenso a título autónomo, por um período indeterminado, para os preservativos de poliuretano (código TARIC 3926909760 ). |  |  |  |
 
 1. Ressalvadas as disposições em contrário, a denominação “borracha” abrange, na Nomenclatura, os produtos seguintes, mesmo vulcanizados, endurecidos ou não, ainda que regenerados: borracha natural, balata, guta-percha, guaiúle, chicle e gomas naturais análogas, borracha sintética e borracha artificial derivada dos óleos
