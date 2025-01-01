@@ -24,7 +24,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0207 14 91 | Fígados, congelados, de galos ou de galinhas |  |  |  |
 | 0207 27 91 | Fígados, congelados, de perus ou de peruas |  |  |  |
 | 0207 45 95 0207 55 95 0207 60 91 | Fígados, congelados, de patos, de gansos ou de pintadas, exceto fígados gordos (*foie gras*) de patos ou de gansos |  |  |  |
-| ex 02 08 | Outras carnes e miudezas comestíveis, frescas, refrigeradas ou congeladas, exceto produtos da subposição 0208 40 20 |  |  |  |
+| ex 0208 | Outras carnes e miudezas comestíveis, frescas, refrigeradas ou congeladas, exceto produtos da subposição 0208 40 20 |  |  |  |
 | 0210 99 10 | Carnes de cavalo, salgadas, em salmoura ou secas |  |  |  |
 | 0210 99 59 | Miudezas de animais da espécie bovina, salgadas ou em salmoura, secas ou fumadas, exceto pilares de diafragma e diafragmas |  |  |  |
 | ex 0210 99 85 | Miudezas de animais das espécies ovina ou caprina, salgadas ou em salmoura, secas ou fumadas (defumadas) |  |  |  |
@@ -47,7 +47,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0409 00 00 | Mel natural |  |  |  |
 | 0410 00 00 | Produtos comestíveis de origem animal, não especificados nem compreendidos noutras posições |  |  |  |
 | 05 | 0511 99 39 | Esponjas naturais de origem animal, outras que não em bruto |  |  |
-| S-1b | 03 | Capítulo 3 [(^1^)](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0012) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
+| S-1b | 03 | Capítulo 3 [(^1^)](http://publications.europa.eu/resource/cellar/0c61fda6-bc87-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0012) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
 | S-2a | 06 | Capítulo 6 | Plantas vivas e produtos de floricultura; bolbos (bulbos), raízes e semelhantes; flores, cortadas para ramos ou para ornamentação |  |
 | S-2b | 07 | 0701 | Batatas, frescas ou refrigeradas |  |
 | 0703 10 | Cebolas e chalotas, frescas ou refrigeradas |  |  |  |
@@ -74,8 +74,8 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | ex 0709 91 00 | Alcachofras, frescas ou refrigeradas, de 1 de julho a 31 de outubro |  |  |  |
 | 0709 93 90 0709 99 90 | Outros produtos hortícolas, frescos ou refrigerados |  |  |  |
 | 0710 | Produtos hortícolas, não cozidos ou cozidos em água ou vapor, congelados |  |  |  |
-| ex 07 11 | Produtos hortícolas conservados transitoriamente (por exemplo, com gás sulfuroso ou água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação), mas impróprios para alimentação nesse estado, exceto os produtos da subposição 0711 20 90 |  |  |  |
-| ex 07 12 | Produtos hortícolas secos, inteiros, cortados em pedaços ou fatias, ou ainda triturados ou em pó, mas sem qualquer outro preparo, exceto azeitonas e os produtos das subposições 0712 90 19 |  |  |  |
+| ex 0711 | Produtos hortícolas conservados transitoriamente (por exemplo, com gás sulfuroso ou água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação), mas impróprios para alimentação nesse estado, exceto os produtos da subposição 0711 20 90 |  |  |  |
+| ex 0712 | Produtos hortícolas secos, inteiros, cortados em pedaços ou fatias, ou ainda triturados ou em pó, mas sem qualquer outro preparo, exceto azeitonas e os produtos das subposições 0712 90 19 |  |  |  |
 | 0713 | Legumes de vagem, secos, em grão, mesmo pelados ou partidos |  |  |  |
 | 0714 20 10 * | Batatas-doces, frescas, inteiras, destinadas à alimentação humana |  |  |  |
 | 0714 20 90 | Batatas-doces, frescas, refrigeradas, congeladas ou secas, mesmo cortadas em pedaços ou em *pellets*, exceto frescas e inteiras, destinadas à alimentação humana |  |  |  |
@@ -191,7 +191,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 1605 | Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas |  |  |  |
 | S-4b | 17 | 1702 50 00 | Frutose (levulose) quimicamente pura |  |
 | 1702 90 10 | Maltose quimicamente pura |  |  |  |
-| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/448735a6-a030-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0013) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
+| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/0c61fda6-bc87-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0013) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
 | 18 | Capítulo 18 | Cacau e suas preparações |  |  |
 | 19 | Capítulo 19 | Preparações à base de cereais, farinhas, amidos, féculas ou leite; produtos de pastelaria |  |  |
 | 20 | Capítulo 20 | Preparações de produtos hortícolas, de frutas ou de outras partes de plantas |  |  |
@@ -212,7 +212,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 27 | Capítulo 27 | Combustíveis minerais, óleos minerais e produtos da sua destilação; matérias betuminosas; ceras minerais |  |  |
 | S-6 a | 28 | 2801 | Flúor, cloro, bromo e iodo |  |
 | 2802 00 00 | Enxofre sublimado ou precipitado; enxofre coloidal |  |  |  |
-| ex 28 04 | Hidrogénio, gases raros e outros elementos não metálicos, exceto os produtos da subposição 2804 69 00 |  |  |  |
+| ex 2804 | Hidrogénio, gases raros e outros elementos não metálicos, exceto os produtos da subposição 2804 69 00 |  |  |  |
 | 2805 19 | Metais alcalinos ou alcalinoterrosos, exceto sódio e cálcio |  |  |  |
 | 2805 30 | Metais de terras raras, escândio e ítrio, mesmo misturados ou ligados entre si |  |  |  |
 | 2806 | Cloreto de hidrogénio (ácido clorídrico); ácido clorossulfúrico |  |  |  |
@@ -266,7 +266,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 2853 | Fosforetos, de constituição química definida ou não, exceto ferrofósforos; outros compostos inorgânicos (incluindo as águas destiladas ou de condutibilidade e águas de igual grau de pureza); ar líquido (incluindo o ar líquido cujos gases raros foram eliminados); ar comprimido; amálgamas, exceto de metais preciosos |  |  |  |
 | 29 | 2903 | Derivados halogenados dos hidrocarbonetos |  |  |
 | 2904 | Derivados sulfonados, nitrados ou nitrosados dos hidrocarbonetos, mesmo halogenados |  |  |  |
-| ex 29 05 | Álcoois acíclicos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições 2905 43 00 e 2905 44 |  |  |  |
+| ex 2905 | Álcoois acíclicos e seus derivados halogenados, sulfonados, nitrados ou nitrosados, exceto os produtos das subposições 2905 43 00 e 2905 44 |  |  |  |
 | 2906 | Álcoois cíclicos e seus derivados halogenados, sulfonados, nitrados ou nitrosados |  |  |  |
 | 2907 | Fenóis; fenóis-álcoois |  |  |  |
 | 2908 | Derivados halogenados, sulfonados, nitrados ou nitrosados dos fenóis ou dos fenóis-álcoois |  |  |  |
@@ -335,7 +335,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 38 | ex Capítulo 38 | Produtos diversos das indústrias químicas, exceto os produtos das subposições 3809 10 e 3824 60 |  |  |
 | S-7a | 39 | Capítulo 39 | Plásticos e suas obras |  |
 | S-7b | 40 | Capítulo 40 | Borracha e suas obras |  |
-| S-8a | 41 | ex 41 04 | Couros e peles curtidos ou *crust*, de bovinos (incluindo os búfalos) ou de equídeos, depilados, mesmo divididos, mas não preparados de outro modo, exceto os produtos das subposições 4104 41 19 e 4104 49 19 |  |
+| S-8a | 41 | ex 4104 | Couros e peles curtidos ou *crust*, de bovinos (incluindo os búfalos) ou de equídeos, depilados, mesmo divididos, mas não preparados de outro modo, exceto os produtos das subposições 4104 41 19 e 4104 49 19 |  |
 | ex 4106 31 00 | Couros e peles, depilados, de suínos, curtidos ou *crust*, no estado húmido (incluindo *wet-blue*), mesmo divididos, mas não preparados de outro modo |  |  |  |
 | 4106 32 00 |  |  |  |  |
 | 4107 | Couros preparados após curtimenta ou após secagem (*crusting*) e couros e peles apergaminhados, de bovinos (incluindo os búfalos) ou de equídeos, depilados, mesmo divididos, exceto os da posição 4114 |  |  |  |
