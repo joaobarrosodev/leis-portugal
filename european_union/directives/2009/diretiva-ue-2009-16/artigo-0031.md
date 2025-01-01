@@ -1,6 +1,6 @@
 ###### Artigo 31.º — Comité
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0006)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0006)). Este comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
 2. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 

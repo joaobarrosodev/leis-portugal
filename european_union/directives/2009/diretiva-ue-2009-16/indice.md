@@ -94,25 +94,7 @@
 
 [I. Perfil de risco do navio](anexo-i/i-perfil-de-risco-do-navio.md)
 
-[1. Parâmetros genéricos](anexo-i/1-parametros-genericos.md)
-
-[2. Parâmetros históricos](anexo-i/2-parametros-historicos.md)
-
-### II. Inspecção dos navios
-
-[1. Inspecções periódicas](anexo-i/1-inspeccoes-periodicas.md)
-
-[2. Inspecções adicionais](anexo-i/2-inspeccoes-adicionais.md)
-
-[2A. Factores prevalecentes](anexo-i/2a-factores-prevalecentes.md)
-
-[2B. Factores imprevistos](anexo-i/2b-factores-imprevistos.md)
-
-### 3. Método de selecção
-
-[3A. Os navios da Prioridade I serão inspeccionados do seguinte modo:](anexo-i/3a-os-navios-da-prioridade-i-serao-inspeccionados-do-seguint.md)
-
-[3B. Caso a autoridade competente decida inspeccionar um navio da Prioridade II, aplica-se o seguinte:](anexo-i/3b-caso-a-autoridade-competente-decida-inspeccionar-um-navio.md)
+[II. Inspecção dos navios](anexo-i/ii-inspeccao-dos-navios.md)
 
 [ANEXO II](anexo-ii/anexo.md)
 
@@ -130,7 +112,7 @@
 
 ## ANEXO V
 
-### EXEMPLOS DE «MOTIVOS INEQUÍVOCOS»
+### EXEMPLOS DE «MOTIVOS INEQUÍVOCOS »
 
 ### (a que se refere o n.º 3 do artigo 13.º)
 
@@ -204,11 +186,7 @@
 
 ### (a que se refere o artigo 29.º)
 
-### 1. Todos os anos, os Estados-Membros fornecerão à Comissão, até 1 de Abril, os seguintes dados relativos ao ano transacto:
-
-[1.1. Número de inspectores ao seu serviço no quadro da inspecção pelo Estado do porto](anexo-xiv/1-1-numero-de-inspectores-ao-seu-servico-no-quadro-da-inspec.md)
-
-### 1.2. Número total de navios distintos entrados nos respectivos portos, a nível nacional. Este número equivale ao número de navios abrangidos pela presente directiva que entraram nos respectivos portos a nível nacional, contados uma única vez.
+[1. Todos os anos, os Estados-Membros fornecerão à Comissão, até 1 de Abril, os seguintes dados relativos ao ano transacto:](anexo-xiv/1-todos-os-anos-os-estados-membros-fornecerao-a-comissao-ate.md)
 
 [2. Os Estados-Membros devem:](anexo-xiv/2-os-estados-membros-devem.md)
 
@@ -226,32 +204,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0001)) JO L 208 de 5.8.2002, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 208 de 5.8.2002, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0002)) JO L 129 de 29.4.2004, p. 6.
+> ([^2^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 129 de 29.4.2004, p. 6.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0003)) Ver página 11 do presente Jornal Oficial.
+> ([^3^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Ver página 11 do presente Jornal Oficial.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0004)) JO L 196 de 7.8.1996, p. 8.
+> ([^4^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 196 de 7.8.1996, p. 8.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0005)) JO L 332 de 28.12.2000, p. 81.
+> ([^5^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 332 de 28.12.2000, p. 81.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0006)) JO L 324 de 29.11.2002, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 324 de 29.11.2002, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0007)) Ver página 128 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Ver página 128 do presente Jornal Oficial.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0008)) Ver página 24 do presente Jornal Oficial.
+> ([^8^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Ver página 24 do presente Jornal Oficial.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0009)) Regulamento (UE) n.º 1257/2013 do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, relativo à reciclagem de navios e que altera o Regulamento (CE) n.º 1013/2006 e a Diretiva 2009/16/CE (JO L 330 de 10.12.2013, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1257/2013 do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, relativo à reciclagem de navios e que altera o Regulamento (CE) n.º 1013/2006 e a Diretiva 2009/16/CE (JO L 330 de 10.12.2013, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0010)) JO L 123 de 19.5.2015, p. 55.
+> ([^10^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 123 de 19.5.2015, p. 55.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0011)) JO L 323 de 3.12.2008, p. 33.
+> ([^11^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) 2023/1805 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, relativo à utilização de combustíveis renováveis e hipocarbónicos nos transportes marítimos e que altera a Diretiva 2009/16/CE (JO L 234 de 22.9.2023, p. 48).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0012)) As autoridades cujos inspectores trabalhem no domínio da inspecção pelo Estado do porto apenas a tempo parcial converterão o número total desses inspectores no número equivalente de inspectores a tempo inteiro. Quando o mesmo inspector trabalhar em mais de um porto ou área geográfica, o equivalente do tempo parcial aplicável deve ser contabilizado em cada porto.
+> ([^12^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 323 de 3.12.2008, p. 33.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0013)) Estas informações devem ser fornecidas a nível nacional e para cada um dos portos do Estado-Membro em questão. Para efeitos do presente anexo, deve entender-se por porto um porto específico, ou a área geográfica coberta por um inspector ou uma equipa de inspectores, área essa que pode incluir vários portos, se adequado.
+> ([^13^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0013)) As autoridades cujos inspectores trabalhem no domínio da inspecção pelo Estado do porto apenas a tempo parcial converterão o número total desses inspectores no número equivalente de inspectores a tempo inteiro. Quando o mesmo inspector trabalhar em mais de um porto ou área geográfica, o equivalente do tempo parcial aplicável deve ser contabilizado em cada porto.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0014)) Diretiva (UE) 2017/2110 do Parlamento Europeu e do Conselho, de 15 de novembro de 2017, relativa a um sistema de inspeções para a segurança da exploração de navios ro-ro de passageiros e de embarcações de passageiros de alta velocidade em serviços regulares, e que altera a Diretiva 2009/16/CE e revoga a Diretiva 1999/35/CE do Conselho (JO L 315 de 30.11.2017, p. 61).
+> ([^14^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Estas informações devem ser fornecidas a nível nacional e para cada um dos portos do Estado-Membro em questão. Para efeitos do presente anexo, deve entender-se por porto um porto específico, ou a área geográfica coberta por um inspector ou uma equipa de inspectores, área essa que pode incluir vários portos, se adequado.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#src.E0015)) Regulamento (UE) n.º 428/2010 da Comissão, de 20 de maio de 2010, que dá execução ao artigo 14.º da Diretiva 2009/16/CE do Parlamento Europeu e do Conselho no que respeita às inspeções alargadas (JO L 125 de 21.5.2010, p. 2).
+> ([^15^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Diretiva (UE) 2017/2110 do Parlamento Europeu e do Conselho, de 15 de novembro de 2017, relativa a um sistema de inspeções para a segurança da exploração de navios ro-ro de passageiros e de embarcações de passageiros de alta velocidade em serviços regulares, e que altera a Diretiva 2009/16/CE e revoga a Diretiva 1999/35/CE do Conselho (JO L 315 de 30.11.2017, p. 61).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (UE) n.º 428/2010 da Comissão, de 20 de maio de 2010, que dá execução ao artigo 14.º da Diretiva 2009/16/CE do Parlamento Europeu e do Conselho no que respeita às inspeções alargadas (JO L 125 de 21.5.2010, p. 2).

@@ -1,6 +1,8 @@
 ###### Artigo 16.º — Recusa de acesso para certos navios
 
-1. Os Estados-Membros recusam o acesso aos seus portos e ancoradouros aos navios que:
+1.
+
+Os Estados-Membros recusam o acesso aos seus portos e ancoradouros aos navios que:
 
 — arvorem a bandeira de um Estado cuja taxa de detenção justifique a sua inclusão na lista negra, aprovada em conformidade com o MA de Paris com base em informações registadas na base de dados das inspeções e publicada anualmente pela Comissão, e que tenham sido detidos mais de duas vezes durante os 36 meses anteriores num porto ou num ancoradouro de um Estado-Membro ou de um Estado signatário do MA de Paris, ou
 
@@ -14,11 +16,13 @@ A recusa de acesso é aplicável assim que o navio deixe o porto ou o ancoradour
 
 Se o navio for objecto de uma segunda recusa de acesso, esse período é de 12 meses.
 
-3. Qualquer detenção posterior num porto ou ancoradouro da Comunidade resulta na recusa de acesso do navio a todos os portos ou ancoradouros da Comunidade. Esta terceira recusa de acesso por tempo indeterminado pode ser revogada no termo de um período de 24 meses a contar da data da emissão da recusa e unicamente se:
+3.
+
+Qualquer detenção posterior num porto ou ancoradouro da Comunidade resulta na recusa de acesso do navio a todos os portos ou ancoradouros da Comunidade. Esta terceira recusa de acesso por tempo indeterminado pode ser revogada no termo de um período de 24 meses a contar da data da emissão da recusa e unicamente se:
 
 — o navio arvorar a bandeira de um Estado cuja taxa de detenção não justifique a sua inclusão nem na lista negra nem na lista cinzenta a que se refere o n.º 1,
 
-— os certificados oficiais e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas ao abrigo do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à regras comuns para as organizações de vistoria e inspecção dos navios (reformulação) ([^3^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0003)),
+— os certificados oficiais e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas ao abrigo do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à regras comuns para as organizações de vistoria e inspecção dos navios (reformulação) ([^3^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0003)),
 
 — o navio for gerido por uma companhia com um desempenho elevado em conformidade com a parte I.1 do anexo I, e
 

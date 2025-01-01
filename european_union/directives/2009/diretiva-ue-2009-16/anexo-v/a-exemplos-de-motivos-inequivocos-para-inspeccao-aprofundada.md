@@ -1,4 +1,4 @@
-### A. Exemplos de motivos inequívocos para inspecção aprofundada
+#### A. Exemplos de motivos inequívocos para inspecção aprofundada
 
 1. Navios identificados nas partes II.2A e II.2B do anexo I.
 
@@ -6,7 +6,7 @@
 
 3. Inexactidões apuradas quando da verificação dos certificados e outros documentos.
 
-4. Indicações de incapacidade dos membros da tripulação para respeitarem o disposto, relativamente à comunicação a bordo, no artigo 18.º da Directiva 2008/106/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa ao nível mínimo de formação dos marítimos ([^11^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0011)).
+4. Indicações de incapacidade dos membros da tripulação para respeitarem o disposto, relativamente à comunicação a bordo, no artigo 18.º da Directiva 2008/106/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa ao nível mínimo de formação dos marítimos ([^12^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0012)).
 
 5. Certificado obtido de forma fraudulenta ou cujo detentor não é a pessoa em nome da qual foi inicialmente emitido.
 

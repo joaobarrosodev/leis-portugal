@@ -4,7 +4,7 @@ Cada Estado-Membro assegura que as suas autoridades ou organismos portuários e 
 
 — informações notificadas em conformidade com o artigo 9.º e o anexo III,
 
-— informações relativas aos navios que não tenham comunicado qualquer informação segundo os requisitos previstos na presente directiva, na Directiva 2000/59/CE do Parlamento Europeu e do Conselho, de 27 de Novembro de 2000, relativa aos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga ([^5^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0005)), e na Directiva 2002/59/CE, bem como, se for o caso, no Regulamento (CE) n.º 725/2004,
+— informações relativas aos navios que não tenham comunicado qualquer informação segundo os requisitos previstos na presente directiva, na Directiva 2000/59/CE do Parlamento Europeu e do Conselho, de 27 de Novembro de 2000, relativa aos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga ([^5^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0005)), e na Directiva 2002/59/CE, bem como, se for o caso, no Regulamento (CE) n.º 725/2004,
 
 — informações relativas aos navios que tenham saído para o mar sem cumprir o disposto nos artigos 7.º ou 10.º da Directiva 2000/59/CE,
 

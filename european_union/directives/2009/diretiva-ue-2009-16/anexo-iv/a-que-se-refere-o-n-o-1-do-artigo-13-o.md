@@ -2,6 +2,8 @@
 
 1. Certificado internacional de arqueação (1969)
 
+2.
+
 — Certificado de segurança para navio de passageiros
 
 — Certificado de segurança de construção para navio de carga
@@ -96,9 +98,9 @@
 
 40. Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição por hidrocarbonetos (Convenção Internacional sobre a Responsabilidade Civil pelos Prejuízos devidos à Poluição por Hidrocarbonetos, 1992)
 
-41. Certificado exigido nos termos da Directiva 2009/20/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao seguro dos proprietários de navios para os sinistros marítimos ([^7^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0007))
+41. Certificado exigido nos termos da Directiva 2009/20/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao seguro dos proprietários de navios para os sinistros marítimos ([^7^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0007))
 
-42. Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à responsabilidade dos transportadores de passageiros por mar em caso de acidente ([^8^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0008))
+42. Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à responsabilidade dos transportadores de passageiros por mar em caso de acidente ([^8^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0008))
 
 43. Certificado Internacional de Prevenção da Poluição do Ar
 
@@ -112,6 +114,8 @@
 
 48. Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição causada por combustível de bancas
 
-49. Certificado de inventário de matérias perigosas ou declaração de conformidade, consoante aplicável, nos termos do Regulamento (UE) n.º 1257/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0009)).
+49. Certificado de inventário de matérias perigosas ou declaração de conformidade, consoante aplicável, nos termos do Regulamento (UE) n.º 1257/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0009)).
 
-50. Documento de conformidade emitido ao abrigo do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo e que altera a Diretiva 2009/16/CE ([^10^](http://publications.europa.eu/resource/cellar/5377d9ac-71d6-4148-af82-008ea25aa00a.0019.03/DOC_1#E0010)).
+50. Documento de conformidade emitido ao abrigo do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo e que altera a Diretiva 2009/16/CE ([^10^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0010)).
+
+51. Documento de conformidade FuelEU emitido ao abrigo do Regulamento (UE) 2023/1805 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0011)).
