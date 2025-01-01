@@ -1,31 +1,47 @@
-###### Artigo 455.º — Utilização de modelos internos de risco de mercado
+###### Artigo 455.º — Utilização de modelos internos para o risco de mercado
 
-As instituições que calculem os seus requisitos de fundos próprios nos termos do artigo 363.º divulgam as seguintes informações:
+1.
 
-a) Relativamente a cada subcarteira abrangida:
+Uma instituição que utilize os modelos internos a que se refere o artigo 325.º-AZ para o cálculo dos requisitos de fundos próprios para risco de mercado divulga:
 
-i) as características dos modelos utilizados,
+a) Os seus objetivos ao realizar atividades de negociação e os processos aplicados para identificar, medir, acompanhar e controlar o risco de mercado;
 
-ii) se aplicável, relativamente aos modelos internos para riscos adicionais de incumprimento e de migração e relativamente à carteira de negociação de correlação, as metodologias utilizadas e os riscos aferidos com base num modelo interno, incluindo uma descrição do método utilizado pela instituição para determinar os horizontes de liquidez, as metodologias utilizadas para obter uma avaliação dos fundos próprios que seja consentânea com o nível de solidez exigido e os métodos utilizados na validação do modelo;
+b) As políticas a que se refere o artigo 104.º, n.º 1, para determinar que posições devem ser incluídas na carteira de negociação;
 
-iii) uma descrição dos testes de esforço aplicados à subcarteira;
+c) Uma descrição geral da estrutura das mesas de negociação abrangidas pelos modelos internos, incluindo, para cada mesa, uma descrição geral da estratégia de negócio da mesa, dos instrumentos nela permitidos e dos principais tipos de risco relacionados com essa mesa;
 
-iv) uma descrição dos métodos utilizados para as verificações *a posteriori* e para validar a precisão e coerência dos modelos internos e dos processos de modelização;
+d) Uma panorâmica das posições da carteira de negociação não abrangidas pelos modelos internos, incluindo uma descrição geral da estrutura da mesa e dos tipos de instrumentos incluídos nas mesas ou nas categorias de mesa, em conformidade com o artigo 104.º-B;
 
-b) O âmbito da autorização concedida pela autoridade competente;
+e) A estrutura e a organização da função de gestão e governação do risco de mercado;
 
-c) Uma descrição dos graus e das metodologias de cumprimento dos requisitos estabelecidos nos artigos 104.º e 105.º;
+f) O âmbito, as principais características e as principais opções de modelização dos diferentes modelos internos utilizados para calcular os montantes das posições em risco para os principais modelos utilizados a nível consolidado, bem como uma descrição da medida em que esses modelos internos representam os modelos utilizados a nível consolidado, incluindo, se for caso disso, uma descrição geral dos seguintes elementos:
 
-d) O mais elevado, o mais baixo e a média dos seguintes valores:
+i) o método de modelização utilizado para calcular a perda esperada condicional a que se refere o artigo 325.º-BA, n.º 1, alínea a), incluindo a frequência da atualização dos dados,
 
-i) valores em risco diários, ao longo do período de reporte e no termo do período de reporte;
+ii) a metodologia utilizada para calcular a medida do risco em cenário de esforço a que se refere o artigo 325.º-BA, n.º 1, alínea b), distinta das especificações previstas no artigo 325.º-BK, n.º 3,
 
-ii) valores em risco em situação de esforço, ao longo do período de reporte e no termo do período de reporte;
+iii) o método de modelização utilizado para calcular o requisito de fundos próprios para risco de incumprimento a que se refere o artigo 325.º-BA, n.º 2, incluindo a frequência da atualização dos dados.
 
-iii) valores de risco para riscos adicionais de incumprimento e de migração e para risco específico da carteira de negociação de correlação ao longo do período de reporte e no termo do período de reporte;
+2.
 
-e) Os elementos dos requisitos de fundos próprios, tal como especificados no artigo 364.º;
+As instituições divulgam, numa base agregada para todas as mesas de negociação abrangidas pelos modelos internos a que se refere o artigo 325.º-AZ, as seguintes componentes, se aplicável:
 
-f) O horizonte de liquidez médio ponderado para cada subcarteira abrangida pelos modelos internos para riscos adicionais de incumprimento e de migração e para risco da carteira de negociação de correlação;
+a) O valor mais recente, bem como o valor mais elevado, o valor mais baixo e o valor médio, relativos aos 60 dias úteis anteriores:
 
-g) Uma comparação entre os valores em risco diários no final de cada dia e a variação diária no valor da carteira no final do dia útil seguinte, juntamente com uma análise de qualquer excesso importante que tenha sido verificado durante o período de reporte.
+i) da medida da perda esperada condicional sem restrições a que se refere o artigo 325.º-BB, n.º 1,
+
+ii) da medida da perda esperada condicional sem restrições a que se refere o artigo 325.º-BB, n.º 1, para cada categoria geral de fator de risco regulamentar;
+
+b) O valor mais recente e o valor médio, relativos aos 60 dias úteis anteriores:
+
+i) da medida do risco de perda esperada condicional a que se refere o artigo 325.º-BB, n.º 1,
+
+ii) da medida do risco em cenário de esforço a que se refere o artigo 325.º BA, n.º 1, alínea b),
+
+iii) do requisito de fundos próprios para risco de incumprimento a que se refere o artigo 325.º-BA, n.º 2,
+
+iv) da soma dos requisitos de fundos próprios a que se refere o artigo 325.º-BA, n.º 3, incluindo todas as componentes da fórmula e o fator de multiplicação aplicável;
+
+c) O número de excessos constatados nas verificações *a posteriori* nos últimos 250 dias úteis no percentil 99 a que se refere o artigo 325.º-BF, n.º 6.
+
+3. As instituições divulgam, numa base agregada para todas as mesas de negociação, os requisitos de fundos próprios para risco de mercado que seriam calculados nos termos da parte III, título IV, capítulo 1-A, se não tivesse sido concedida às instituições autorização para utilizarem os seus modelos internos para essas mesas de negociação.

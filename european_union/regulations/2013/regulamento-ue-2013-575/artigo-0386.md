@@ -2,20 +2,38 @@
 
 1.
 
-As coberturas apenas são elegíveis para efeitos de cálculo dos requisitos de fundos próprios para risco de CVA, nos termos dos artigos 383.º e 384.º, se forem utilizadas com a finalidade de reduzir o risco de CVA e de serem geridas como tal, bem como caso se enquadrarem num dos seguintes casos:
+As posições em instrumentos de cobertura são reconhecidas como coberturas elegíveis para efeitos do cálculo dos requisitos de fundos próprios para risco de CVA nos termos dos artigos 383.º e 384.º se forem cumpridos cumulativamente os seguintes requisitos:
 
-a) Swaps de risco de incumprimento com uma única entidade de referência ou outros instrumentos de cobertura equivalentes referentes diretamente à contraparte;
+a) As posições em causa são utilizadas para efeitos de redução do risco de CVA e são geridas como tal;
 
-b) Índice de swaps de risco de incumprimento (índex credit default swaps), desde que a base (basis) entre o spread de cada contraparte e os spreads das coberturas com índices de swaps de risco de incumprimento seja refletida, a contento da autoridade competente, no valor em risco e no valor em risco em situação de esforço.
+b) As posições em causa podem ser tomadas junto de terceiros ou com a carteira de negociação da instituição como uma cobertura interna, caso em que devem cumprir o artigo 106.º, n.º 7;
 
-[**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) O requisito constante da alínea b), que exige que a base entre o spread de cada contraparte e os spreads das coberturas com índices de swaps de risco de incumprimento seja refletida no valor em risco e no valor em risco em situação de esforço, é igualmente**◄** aplicável aos casos em que é utilizado um proxy em substituição do spread de uma contraparte.
+c) Só as posições em instrumentos de cobertura a que se referem os n.^os^ 2 e 3 do presente artigo podem ser reconhecidas como coberturas elegíveis para efeitos do cálculo dos requisitos de fundos próprios para risco de CVA nos termos dos artigos 383.º e 384.º, respetivamente.
 
-Para todas as contrapartes relativamente às quais é utilizado um proxy, a instituição utiliza séries históricas de base razoáveis, retiradas de um grupo representativo de entidades semelhantes para as quais esteja disponível um spread.
+Para efeitos do cálculo dos requisitos de fundos próprios para risco de CVA nos termos do artigo 383.º, as posições em instrumentos de cobertura são reconhecidas como coberturas elegíveis se, para além de estarem cumpridas as condições estabelecidas nas alíneas a) a c) do presente número, esses instrumentos de cobertura constituírem uma única posição numa cobertura elegível e não forem divididos em mais do que uma posição em mais do que uma cobertura elegível.
 
-Se a base entre os spreads de cada contraparte e os spreads das coberturas com índices de swaps de risco de incumprimento indexados não for refletida a contento da autoridade competente, então [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) a instituição reflete apenas 50 % do montante nocional das coberturas com índice no valor em risco e no valor em risco em situação de esforço.**◄**
+2.
 
-Não é autorizada a sobrecobertura (over-hedging) de posições em risco com swaps de risco de incumprimento de uma única entidade de referência no âmbito do método estabelecido no artigo 383.º.
+Para efeitos do cálculo dos requisitos de fundos próprios para risco de CVA nos termos do artigo 383.º, só são reconhecidas como coberturas elegíveis as posições nos seguintes instrumentos de cobertura:
 
-2. Uma instituição não pode refletir outros tipos de coberturas de risco de contraparte no cálculo dos requisitos de fundos próprios para risco de CVA. Em particular, os swaps de risco de incumprimento em tranches ou do tipo "n-ésimo incumprimento" (nth-to-default) e os títulos de dívida indexados a crédito (credit linked note) não constituem coberturas elegíveis para efeitos do cálculo dos requisitos de fundos próprios para risco de CVA.
+a) Instrumentos que cobrem a variabilidade do *spread* de crédito da contraparte, com exceção dos instrumentos a que se refere o artigo 325.º, n.º 5;
 
-3. As coberturas elegíveis incluídas no cálculo dos requisitos de fundos próprios para risco de CVA não são incluídas no cálculo dos requisitos de fundos próprios para risco específico, definido no Título IV, nem tratadas como redução do risco de crédito, sendo apenas utilizadas para efeitos do risco de crédito de contraparte da mesma carteira de transação.
+b) Instrumentos que cobrem a variabilidade da componente «exposição» do risco de CVA, com exceção dos instrumentos a que se refere o artigo 325.º, n.º 5.
+
+3.
+
+Para efeitos do cálculo dos requisitos de fundos próprios para risco de CVA nos termos do artigo 384.º, só são reconhecidas como coberturas elegíveis as posições nos seguintes instrumentos de cobertura:
+
+a) *Swaps* de risco de incumprimento com uma única entidade de referência e *swaps* de risco de incumprimento contingentes com uma única entidade de referência, referenciando:
+
+i) diretamente à contraparte,
+
+ii) a uma entidade juridicamente relacionada com a contraparte, entendendo-se que a expressão «juridicamente relacionada» se refere aos casos em que a entidade de referência e a contraparte são quer uma empresa-mãe e a sua filial, quer duas filiais de uma empresa-mãe comum,
+
+iii) a uma entidade pertencente ao mesmo setor e à mesma região que a contraparte;
+
+b) *Swaps* de risco de incumprimento indiciais.
+
+4. As posições em instrumentos de cobertura tomadas junto de terceiros que sejam reconhecidas como coberturas elegíveis nos termos dos n.^os^ 1, 2 e 3 e incluídas no cálculo dos requisitos de fundos próprios para risco de CVA não estão sujeitas aos requisitos de fundos próprios para risco de mercado estabelecidos no título IV.
+
+5. As posições em instrumentos de cobertura que não sejam reconhecidas como coberturas elegíveis nos termos do presente artigo estão sujeitas aos requisitos de fundos próprios para risco de mercado estabelecidos no título IV.

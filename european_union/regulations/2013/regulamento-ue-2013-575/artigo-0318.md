@@ -1,25 +1,55 @@
-###### Artigo 318.º — Princípios de mapeamento por segmentos de atividade
+###### Artigo 318.º — Cálculo da perda líquida e da perda bruta
 
-1. As instituições elaboram e documentam políticas e critérios específicos de mapeamento do indicador relevante pelos segmentos de atividade e atividades no âmbito do modelo normalizado previsto no artigo 317.º. Essas políticas e critérios são analisados e ajustados, sempre que necessário, no que se refere a atividades ou riscos novos ou em evolução.
+1.
 
-2. As instituições aplicam os seguintes princípios ao mapeamento por segmentos de atividade:
+Para efeitos do artigo 316.º, n.º 1, as instituições calculam, para cada evento de risco operacional, a perda líquida do seguinte modo:
 
-a) Todas as atividades são mapeadas a segmentos de atividade, de modo a que cada atividade corresponda a um só segmento e que nenhuma fique excluída;
+*Perda líquida = perda bruta – recuperação*
 
-b) Qualquer atividade que não possa ser diretamente mapeada no quadro de segmentos de atividade, mas que represente uma atividade auxiliar de uma atividade incluída no quadro, é enquadrada no segmento de atividade de que é auxiliar. Se essa atividade for auxiliar de mais de um segmento de atividade, as instituições utilizam um critério de mapeamento objetivo;
+em que:
 
-c) Caso uma atividade não possa ser mapeada a um segmento de atividade específico, é enquadrada pelas instituições no segmento de atividade com a percentagem mais elevada. Qualquer atividade auxiliar conexa é mapeada ao mesmo segmento de atividade;
+Perda bruta = perda associada a um evento de risco operacional antes de qualquer tipo de recuperação;
 
-d) As instituições podem utilizar métodos internos de fixação de preços para repartir o indicador relevante por diferentes segmentos de atividade. Os custos gerados num segmento de atividade imputáveis a um segmento de atividade diferente podem ser reafetados ao segmento de atividade a que pertencem;
+Recuperação = uma ou várias ocorrências independentes, relacionadas com o evento de risco operacional inicial, separadas no tempo, por ocasião das quais são recebidos fundos ou entradas de benefícios económicos de terceiros.
 
-e) O mapeamento de atividades a segmentos de atividade para efeitos de requisitos de fundos próprios para risco operacional é coerente com as categorias que as instituições utilizam para riscos de crédito e de mercado;
+As instituições mantêm, numa base contínua, um cálculo atualizado da perda líquida para cada evento de risco operacional específico. Para esse fim, as instituições atualizam o cálculo da perda líquida com base nas variações observadas ou estimadas da perda bruta e da recuperação para cada um dos 10 últimos exercícios. Caso sejam observadas perdas relacionadas com o mesmo evento de risco operacional, durante vários exercícios nesse período de 10 anos, a instituição calcula e mantém atualizadas:
 
-f) A direção de topo é responsável pela política de mapeamento, sob controlo do órgão de administração da instituição;
+a) A perda líquida, a perda bruta e a recuperação para cada um dos exercícios do período de 10 anos em que essa perda líquida, essa perda bruta e essa recuperação foram registadas;
 
-g) O processo de mapeamento por segmentos de atividade está sujeito a revisão independente.
+b) A perda líquida agregada, a perda bruta agregada e a recuperação agregada de todos os exercícios pertinentes do período de 10 anos.
 
-3. A EBA elabora projetos de normas técnicas de execução para determinar as condições de aplicação dos princípios de mapeamento das atividades aos segmentos de atividade previstos no presente artigo.
+2.
 
-A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 31 de dezembro de 2017.
+Para efeitos do n.º 1, devem ser incluídos no cálculo da perda bruta os seguintes elementos:
 
-São conferidas à Comissão competências para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
+a) Encargos diretos, tais como imparidades, liquidações, montantes pagos para remediar os danos, sanções, juros de mora e despesas jurídicas, registados nas demonstrações de resultados da instituição, bem como depreciações devidas ao evento de risco operacional, incluindo:
+
+i) caso o evento de risco operacional esteja relacionado com o risco de mercado, os custos de liquidação das posições de mercado no montante de perda registado nas rubricas relativas a risco operacional,
+
+ii) caso os pagamentos digam respeito a falhas ou a processos inadequados da instituição, as sanções, os encargos com juros, os encargos com penalizações por atrasos de pagamento, as despesas jurídicas e, com exclusão do montante do imposto inicialmente devido, os impostos, exceto se esse montante já estiver incluído ao abrigo da alínea e);
+
+b) Custos incorridos em consequência do evento de risco operacional, incluindo despesas externas diretamente relacionadas com o evento de risco operacional e custos de reparação ou substituição, incorridos para restabelecer a posição prevalecente antes da ocorrência do evento de risco operacional;
+
+c) Provisões ou reservas contabilizadas nas demonstrações de resultados para cobertura do potencial impacto das perdas operacionais, nomeadamente resultantes de eventos de conduta irregular;
+
+d) Perdas resultantes de eventos de risco operacional com impacto financeiro definitivo que sejam temporariamente contabilizadas em contas transitórias ou provisórias e que ainda não estejam refletidas nas demonstrações de resultados («perdas pendentes»);
+
+e) Impactos económicos negativos contabilizados num exercício e devidos a eventos de risco operacional com impacto nos fluxos de caixa ou nas demonstrações financeiras de exercícios anteriores («perdas temporárias»).
+
+Para efeitos do primeiro parágrafo, alínea d), as perdas pendentes significativas devem ser incluídas no conjunto de dados relativos a perdas dentro de um período de tempo consentâneo com a dimensão e a antiguidade do elemento pendente.
+
+Para efeitos do primeiro parágrafo, alínea e), a instituição deve incluir, no conjunto de dados relativos a perdas, as perdas temporárias significativas, se essas perdas forem devidas a eventos de risco operacional que abranjam mais do que um exercício. As instituições devem incluir, no montante de perda registado na rubrica relativa a risco operacional de um exercício, as perdas resultantes da correção de erros de contabilização ocorridos num qualquer exercício anterior, mesmo que essas perdas não afetem diretamente terceiros. Caso se verifiquem perdas temporárias significativas e o evento de risco operacional afete diretamente terceiros, incluindo clientes, fornecedores e trabalhadores da instituição, a instituição deve também incluir a reexpressão oficial dos relatórios financeiros anteriormente emitidos.
+
+3.
+
+Para efeitos do n.º 1, devem ser excluídos do cálculo da perda bruta os seguintes elementos:
+
+a) Custos dos contratos de manutenção geral de ativos fixos tangíveis;
+
+b) Despesa interna ou externa para promover a atividade na sequência de perdas por risco operacional, incluindo modernizações, melhorias, iniciativas de avaliação dos riscos e reforço dessas iniciativas;
+
+c) Prémios de seguros.
+
+4. Para efeitos do n.º 1, as recuperações só são utilizadas para reduzir as perdas brutas se a instituição tiver recebido o pagamento. Os montantes a receber não são considerados recuperações.
+
+Mediante pedido da autoridade competente, a instituição apresenta toda a documentação necessária para verificar os pagamentos recebidos e tidos em conta no cálculo da perda líquida de um evento de risco operacional.

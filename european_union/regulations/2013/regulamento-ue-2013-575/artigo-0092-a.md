@@ -4,7 +4,7 @@
 
 Sob reserva dos artigos 93.º e 94.º e das exceções previstas no n.º 2 do presente artigo, as instituições identificadas como entidades de resolução e que sejam entidades G-SII respeitam permanentemente os seguintes requisitos de fundos próprios e de passivos elegíveis:
 
-a) Um rácio baseado no risco de 18 %, representando os fundos próprios e os passivos elegíveis da instituição expressos em percentagem do montante total das posições em risco calculado nos termos do artigo 92.º, n.^os^ 3 e 4;
+a) Um rácio baseado no risco de 18 %, representando os fundos próprios e os passivos elegíveis da instituição expressos em percentagem do montante total das posições em risco calculado nos termos do artigo 92.º, n.º 3;
 
 b) Um rácio não baseado no risco de 6,75 %, representando os fundos próprios e os passivos elegíveis da instituição expressos em percentagem da medida de exposição total a que se refere o artigo 429.º, n.º 4.
 

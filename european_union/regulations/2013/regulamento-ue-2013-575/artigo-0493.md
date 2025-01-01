@@ -1,6 +1,6 @@
 ###### Artigo 493.º — Disposições transitórias em matéria de grandes riscos
 
-1. As disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º, do presente regulamento, não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5, 6, 7, 9, 10 e 11, da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^37^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0038)) não se aplicava em 31 de dezembro de 2006.
+1. As disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º, do presente regulamento, não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5, 6, 7, 9, 10 e 11, da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0043)) não se aplicava em 31 de dezembro de 2006.
 
 3.
 
@@ -22,7 +22,7 @@ g) Ativos representativos de créditos sobre bancos centrais sob a forma de rese
 
 h) Ativos representativos de créditos sobre as administrações centrais sob a forma de requisitos legais de liquidez detidos em títulos do Estado, expressos e financiados na moeda nacional do mutuário, desde que, por decisão da autoridade competente, a avaliação de crédito dessas administrações centrais atribuída por uma ECAI reconhecida seja considerada grau de investimento;
 
-i) 50 % dos créditos documentários extrapatrimoniais de risco médio/baixo e das linhas de crédito extrapatrimoniais não utilizadas de risco médio/baixo referidos no Anexo I e, sob reserva do acordo das autoridades competentes, 80 % das garantias com fundamento legal ou regulamentar, exceto garantias de empréstimo, dadas aos seus próprios clientes associados pelas sociedades de garantia mútua que tenham o estatuto de instituição de crédito;
+i) 50 % dos créditos documentários extrapatrimoniais do escalão 4 e das linhas de crédito extrapatrimoniais não utilizadas do escalão 3 referidos no anexo I com prazo de vencimento inicial igual ou superior a um ano, e, sob reserva do acordo das autoridades competentes, 80 % das garantias com fundamento legal ou regulamentar, exceto garantias de empréstimo, dadas aos seus próprios clientes associados pelas sociedades de garantia mútua que tenham o estatuto de instituição de crédito;
 
 j) Garantias legalmente exigidas e utilizadas quando um empréstimo hipotecário financiado pela emissão de títulos hipotecários é pago ao mutuário da hipoteca antes da inscrição definitiva desta última no registo predial, desde que tais garantias não sejam utilizadas para reduzir o risco no cálculo dos montantes das posições ponderadas pelo risco;
 

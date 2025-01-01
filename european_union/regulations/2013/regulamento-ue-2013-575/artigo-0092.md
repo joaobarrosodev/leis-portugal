@@ -32,38 +32,78 @@ c) O rácio de fundos próprios total corresponde aos fundos próprios da instit
 
 3.
 
-O montante total das posições em risco corresponde à soma das alíneas a) a f) do presente número, após consideração do disposto no n.º 4:
+As instituições calculam o montante total das posições em risco do seguinte modo:
 
-a) Os montantes das posições ponderadas pelo risco referente ao risco de crédito e ao risco de redução dos montantes a receber, calculados nos termos do Título II, e do artigo 379.º, relativamente a todas as atividades de uma instituição, excluindo os montantes das posições ponderadas pelo risco das atividades da carteira de negociação da instituição;
+*TREA = max {U-TREA; x·S-TREA}*
 
-b) Os requisitos de fundos próprios para as atividades da carteira de negociação de uma instituição, no que se refere ao seguinte:
+em que:
 
-i) risco de mercado determinado nos termos da presente parte, título IV, excluindo as abordagens previstas no capítulo 1-A e no capítulo 1-B desse título;
+TREA = montante total das posições em risco da entidade;
 
-ii) grandes riscos que excedam os limites especificados nos artigos 395.º a 401.º, na medida em que a instituição esteja autorizada a exceder esses limites, determinados nos termos da parte IV;
+U-TREA = montante total das posições em risco sem aplicação do limite mínimo da entidade, calculado nos termos do n.º 4;
 
-c) Os requisitos de fundos próprios para risco de mercado determinados no título IV da presente parte, excluindo as abordagens previstas no capítulo 1-A e no capítulo 1-B desse título, para todas as atividades que se encontram sujeitas a riscos cambiais ou de mercadorias;
+S-TREA = montante total das posições em risco da entidade pelo método padrão, calculado nos termos do n.º 5;
 
-c-A) Os requisitos de fundos próprios calculados nos termos do título V da presente parte, com exceção do artigo 379.º para risco de liquidação;
+x = 72,5 %.
 
-d) Os requisitos de fundos próprios calculados nos termos do Título VI no que se refere ao risco de ajustamento da avaliação de crédito dos instrumentos derivados OTC que não sejam derivados de crédito reconhecidos para efeitos de redução dos montantes das posições ponderadas pelo risco de crédito;
-
-e) Os requisitos de fundos próprios determinados nos termos do Título III, no que respeita ao risco operacional;
-
-f) Os montantes das posições ponderadas pelo risco determinados nos termos do Título II, no que se refere ao risco de contraparte decorrente das atividades da carteira de negociação da instituição relativamente aos seguintes tipos de operações e acordos:
-
-i) contratos enumerados no Anexo II e derivados de crédito;
-
-ii) operações de recompra, concessão ou contração de empréstimos de valores imobiliários ou de mercadorias;
-
-iii) operações de empréstimo com imposição de margem referentes a valores mobiliários ou a mercadorias;
-
-iv) operações de liquidação longa.
+Em derrogação da primeiro parágrafo do presente número, um Estado-Membro pode decidir que o montante total das posições em risco seja o montante total das posições em risco sem aplicação do limite mínimo, calculado nos termos do n.º 4, para as instituições que façam parte de um grupo com uma instituição-mãe no mesmo Estado-Membro, desde que essa instituição-mãe — ou, no caso de grupos compostos por um organismo central e por instituições a ele associadas de modo permanente, o conjunto constituído pelo organismo central e pelas instituições a ele associadas — calcule o seu montante total de posições em risco nos termos do primeiro parágrafo do presente número em base consolidada.
 
 4.
 
-São aplicáveis as seguintes disposições ao cálculo do montante total das posições em risco a que se refere o n.º 3:
+O montante total das posições em risco sem aplicação do limite mínimo é calculado como a soma das alíneas a) a g) do presente número, depois de se ter tido em conta o n.º 6 do presente artigo:
 
-a) Os requisitos de fundos próprios a que se referem as alíneas c), d) e e) desse número incluem os resultantes de todas as atividades de uma instituição;
+a) Os montantes das posições ponderadas pelo risco de crédito, incluindo risco de crédito da contraparte, e pelo risco de redução dos montantes a receber, calculados nos termos do título II da presente parte e do artigo 379.º, relativamente a todas as atividades de uma instituição, à exceção dos montantes das posições ponderadas pelo risco inscritas na carteira de negociação da instituição;
 
-b) As instituições multiplicam os requisitos de fundos próprios estabelecidos nas alíneas b) a e) desse número por 12,5.
+b) Os requisitos de fundos próprios para as atividades da carteira de negociação de uma instituição, no que se refere ao seguinte:
+
+i) risco de mercado, calculado nos termos do título IV da presente parte;
+
+ii) grandes riscos que excedam os limites especificados nos artigos 395.º a 401.º, na medida em que a instituição esteja autorizada a exceder esses limites, determinados nos termos da parte IV;
+
+c) Os requisitos de fundos próprios para o risco de mercado, calculados nos termos do título IV da presente parte para todas as atividades na extra carteira de negociação sujeitas a risco cambial ou a risco de mercadorias;
+
+d) Os requisitos de fundos próprios para o risco de liquidação, calculados nos termos dos artigos 378.º a 380.º;
+
+e) Os requisitos de fundos próprios para o risco de ajustamento da avaliação de crédito, calculados nos termos do título VI da presente parte;
+
+f) Os requisitos de fundos próprios para o risco operacional, calculados nos termos do título III da presente parte;
+
+g) Os montantes das posições ponderadas pelo risco de crédito de contraparte decorrentes das atividades da carteira de negociação da instituição para os seguintes tipos de operações e acordos, calculados nos termos do título II da presente parte:
+
+i) contratos enumerados no anexo II e derivados de crédito,
+
+ii) operações de recompra e operações de concessão ou contração de empréstimos de valores mobiliários ou mercadorias,
+
+iii) operações de empréstimo com imposição de margem referentes a valores mobiliários ou a mercadorias,
+
+iv) operações de liquidação longa.
+
+5.
+
+O montante total das posições em risco pelo método padrão é calculado como a soma do n.º 4, alíneas a) a g), depois de se ter tido em conta o n.º 6 e os seguintes requisitos:
+
+a) Os montantes das posições ponderadas pelo risco de crédito, incluindo risco de crédito da contraparte, e pelo risco de redução dos montantes a receber a que se refere o n.º 4, alínea a), e pelo risco de crédito de contraparte decorrentes das atividades da carteira de negociação a que se refere a alínea g) desse número são calculados sem utilizar qualquer dos seguintes métodos:
+
+i) o método dos modelos internos para os acordos-quadro de compensação estabelecido no artigo 221.º,
+
+ii) o método das notações internas estabelecido no título II, capítulo 3,
+
+iii) o método das notações internas para a titularização estabelecido nos artigos 258.º, 259.º e 260.º e o método de avaliação interna estabelecido no artigo 265.º,
+
+iv) o método do modelo interno estabelecido no título II, capítulo 6, secção 6;
+
+b) Os requisitos de fundos próprios para o risco de mercado para as atividades da carteira de negociação a que se refere o n.º 4, alínea b), subalínea i), são calculados sem utilizar:
+
+i) o método alternativo dos modelos internos estabelecido no título IV, capítulo 1-B, ou
+
+ii) qualquer método enumerado na alínea a) do presente número, caso aplicável;
+
+c) Os requisitos de fundos próprios para todas as atividades da instituição extra carteira de negociação que estejam sujeitas a risco cambial ou a risco de mercadorias a que se refere o n.º 4, alínea c), do presente artigo são calculados sem utilizar o método alternativo dos modelos internos estabelecido no título IV, capítulo 1-B.
+
+6.
+
+As disposições seguintes são aplicáveis ao cálculo do montante total das posições em risco sem aplicação do limite mínimo a que se refere o n.º 4 e do montante total das posições em risco pelo método padrão a que se refere o n.º 5:
+
+a) Os requisitos de fundos próprios a que se refere o n.º 4, alíneas d), e) e f), incluem os resultantes de todas as atividades de uma instituição;
+
+b) As instituições multiplicam os requisitos de fundos próprios estabelecidos no n.º 4, alíneas b) a f), por 12,5.

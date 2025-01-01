@@ -2,7 +2,7 @@
 
 1.
 
-Em derrogação do artigo 92.º, n.º 3, alínea b), as instituições podem calcular o requisito de fundos próprios para as atividades da sua carteira de negociação nos termos do n.º 2 do presente artigo, desde que o volume das atividades patrimoniais e extrapatrimoniais da sua carteira de negociação seja igual ou inferior a ambos os seguintes limiares, com base numa avaliação mensal que utilize os dados do último dia do mês:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Em derrogação do artigo 92.º, n.º 4, alínea b) e do artigo 92.º, n.º 5, alínea b), as instituições podem calcular o requisito de fundos próprios para as atividades da sua carteira de negociação nos termos do n.º 2 do presente artigo, desde que o volume das atividades patrimoniais e extrapatrimoniais da sua carteira de negociação seja igual ou inferior a ambos os seguintes limiares, com base numa avaliação mensal que utilize os dados do último dia do mês:**◄**
 
 a) 5 % do total dos ativos da instituição;
 
@@ -12,9 +12,9 @@ b) 50 milhões de euros.
 
 Caso estejam reunidas ambas as condições definidas no n.º 1, alíneas a) e b), as instituições podem calcular o requisito de fundos próprios para as atividades da sua carteira de negociação do seguinte modo:
 
-a) Para os contratos enumerados no anexo II, ponto 1, os contratos relativos a títulos de capital a que se refere o ponto 3 desse anexo, e os derivados de crédito, as instituições podem isentar tais posições do requisito de fundos próprios referido no artigo 92.º, n.º 3, alínea b);
+a) Para os contratos enumerados no anexo II, ponto 1, os contratos relativos a títulos de capital a que se refere o ponto 3 desse anexo, e os derivados de crédito, as instituições podem isentar tais posições do requisito de fundos próprios referido no artigo 92.º, n.º 4, alínea b) e no artigo 92.º, n.º 5, alínea b);
 
-b) Para as posições da carteira de negociação que não as referidas na alínea a) do presente número, as instituições podem substituir o requisito de fundos próprios a que se refere o artigo 92.º, n.º 3, alínea b), pelo requisito calculado nos termos do artigo 92.º, n.º 3, alínea a).
+b) Para as posições da carteira de negociação que não as referidas na alínea a) do presente número, as instituições podem substituir o requisito de fundos próprios referido no artigo 92.º, n.º 4, alínea b) e no artigo 92.º, n.º 5, alínea b) pelo requisito calculado nos termos do artigo 92.º, n.º 4, alínea a) e do artigo 92.º, n.º 5, alínea a).
 
 3.
 
@@ -28,7 +28,11 @@ ii) posições em derivados de crédito que sejam reconhecidos como coberturas i
 
 b) Todas as posições incluídas no cálculo nos termos da alínea a) são avaliadas pelo seu valor de mercado na data determinada; caso o valor de mercado de uma posição não esteja disponível numa determinada data, as instituições utilizam o justo valor da posição nessa data; caso o valor de mercado e o justo valor de uma posição não estejam disponíveis numa determinada data, as instituições utilizam o valor de mercado ou o justo valor mais recente daquela posição;
 
-c) O valor absoluto das posições longas é somado ao valor absoluto das posições curtas.
+c) O valor absoluto da posição longa agregada é somado ao valor absoluto da posição curta agregada.
+
+Para efeitos do primeiro parágrafo, entende-se por «posição longa» uma posição cujo valor de mercado aumenta quando o valor do seu principal fator de risco aumenta, e por «posição curta» uma posição cujo valor de mercado diminui quando o valor do seu principal fator de risco aumenta.
+
+Para efeitos do primeiro parágrafo, o valor da posição longa (curta) agregada é igual à soma dos valores das posições longas (curtas) individuais incluídas no cálculo efetuado nos termos da alínea a).
 
 4. Caso estejam reunidas ambas as condições definidas no n.º 1, alíneas a) e b), do presente artigo, independentemente das obrigações definidas nos artigos 74.º e 83.º da Diretiva 2013/36/UE, não se aplica o artigo 102.º, n.^os^ 3 e 4, e os artigos 103.º e 104.º-B do presente regulamento.
 

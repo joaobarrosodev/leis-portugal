@@ -22,4 +22,6 @@ b) Caso o efeito dessa reclassificação seja uma redução dos requisitos de fu
 
 4. A instituição calcula a variação líquida no montante dos seus requisitos de fundos próprios decorrente da reclassificação da posição como correspondendo à diferença entre os requisitos de fundos próprios imediatamente após a reclassificação e os requisitos de fundos próprios imediatamente antes da reclassificação, calculados nos termos do artigo 92.º. O cálculo não pode ter em conta os efeitos de quaisquer outros fatores que não sejam a reclassificação.
 
-5. A reclassificação de uma posição nos termos do presente artigo é irrevogável.
+5. A reclassificação de uma posição nos termos do presente artigo é irrevogável, exceto nas circunstâncias excecionais a que se refere o n.º 1.
+
+6. Em derrogação do n.º 1 do presente artigo, uma instituição pode reclassificar uma posição extra carteira de negociação como posição da carteira de negociação ao abrigo do artigo 104.º, n.º 2, alínea d), sem solicitar a autorização da sua autoridade competente. Nesse caso, os requisitos estabelecidos nos n.^os^ 3 e 4 do presente artigo continuam a ser aplicáveis à instituição. A instituição notifica imediatamente a sua autoridade competente caso tenha ocorrido uma reclassificação deste tipo.

@@ -1,20 +1,20 @@
 ###### Artigo 113.º — Cálculo dos montantes das posições ponderadas pelo risco
 
-1. Para calcular os montantes das posições ponderadas pelo risco são aplicados ponderadores de risco a todas as posições em risco, salvo se essas posições em risco forem deduzidas aos fundos próprios ou forem sujeitas ao tratamento previsto no artigo 72.º-E, n.º 5, primeiro parágrafo, nos termos do disposto na secção 2. A aplicação de ponderadores de risco baseia-se na classe de risco a que a posição em risco seja afetada e, na medida do especificado na secção 2, na sua qualidade de crédito. A qualidade de crédito pode ser determinada por referência às avaliações de crédito das ECAI ou às avaliações de crédito das Agências de Crédito à Exportação, nos termos da secção 3.
+1. Para calcular os montantes das posições ponderadas pelo risco, são aplicados ponderadores de risco a todas as posições em risco, salvo se essas posições em risco forem deduzidas aos fundos próprios ou forem sujeitas ao tratamento previsto no artigo 72.º-E, n.º 5, primeiro parágrafo, nos termos do disposto na secção 2 do presente regulamento. A aplicação de ponderadores de risco baseia-se na classe de risco a que a posição em risco seja afetada e, na medida do especificado na secção 2, na sua qualidade de crédito. A qualidade de crédito pode ser determinada por referência às avaliações de crédito das ECAI ou às avaliações de crédito das agências de crédito à exportação, nos termos da secção 3. Com exceção das posições em risco afetadas às classes de risco estabelecidas no artigo 112.º, alíneas a), b), c) e e), do presente regulamento caso a avaliação nos termos do artigo 79.º, alínea b), da Diretiva 2013/36/UE reflita características de risco mais elevadas do que as decorrentes do grau de qualidade de crédito ao qual a posição em risco seria afetada com base na avaliação de crédito aplicável da ECAI reconhecida ou da agência de crédito à exportação, a instituição aplica um ponderador de risco pelo menos um grau de qualidade de crédito superior ao ponderador de risco implícito na avaliação de crédito da ECAI reconhecida ou da agência de crédito à exportação.
 
 2. Para efeitos da aplicação dos ponderadores de risco a que se refere o n.º 1, o valor da posição em risco é multiplicado pelo ponderador de risco especificado ou determinado nos termos da Secção 2.
 
-3. Sempre que uma posição em risco esteja sujeita a proteção de crédito, o ponderador de risco aplicável a esse elemento pode ser alterado nos termos do Capítulo 4.
+3. Sempre que uma posição em risco esteja sujeita a proteção de crédito, o valor da posição em risco ou o ponderador de risco aplicável a essa posição em risco, consoante o caso, pode ser alterado nos termos do presente capítulo e do capítulo 4.
 
 4. Os montantes das posições ponderadas pelo risco para posições em risco titularizadas são calculados nos termos do Capítulo 5.
 
-5. As posições em risco para as quais não esteja previsto nenhum cálculo na Secção 2 são afetas a um ponderador de 100 %.
+5. É aplicado um ponderador de risco de 100 % ao valor da posição em risco de qualquer elemento para o qual não esteja previsto nenhum ponderador de risco nos termos do presente capítulo.
 
 6.
 
-Com exceção das posições em risco que deem origem a elementos de fundos próprios principais de níve1 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, a instituição pode, sob reserva da aprovação prévia das autoridades competentes, decidir não aplicar os requisitos do n.º 1 do presente artigo às posições em risco dessa instituição sobre uma contraparte que seja sua empresa-mãe, sua filial ou filial da sua empresa-mãe ou uma empresa com a qual exista uma relação na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE. As autoridades competentes estão habilitadas a conceder aprovação se estiverem satisfeitas as seguintes condições:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Com exceção das posições em risco que deem origem a elementos de fundos próprios principais de níve1 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, a instituição pode, sob reserva da aprovação prévia das autoridades competentes, decidir não aplicar os requisitos do n.º 1 do presente artigo às suas posições em risco sobre uma contraparte que seja a sua empresa-mãe, uma sua filial, uma filial da sua empresa-mãe ou uma empresa ligada à instituição por uma relação na aceção do artigo 22.º, n.º 7, da Diretiva 2013/34/UE. As autoridades competentes estão habilitadas a conceder a sua aprovação se estiverem satisfeitas as seguintes condições:**◄**
 
-a) A contraparte é uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares sujeita a requisitos prudenciais adequados;
+a) A contraparte é uma instituição ou uma instituição financeira sujeita a requisitos prudenciais adequados;
 
 b) A contraparte está integralmente incluída no mesmo perímetro de consolidação da instituição;
 

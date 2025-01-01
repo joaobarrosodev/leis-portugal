@@ -19,4 +19,10 @@ Para as moedas não incluídas na subcategoria das moedas mais líquidas a que s
 
 2. As instituições aplicam um ponderador de risco de 1,6% a todas as sensibilidades à inflação e aos fatores de risco associados à base cambial.
 
-3. Para as moedas incluídas na subcategoria das moedas mais líquidas a que se refere o artigo 325.º-BD, n.º 7, alínea b), e para a moeda nacional da instituição, os ponderadores de risco dos fatores de risco de taxas isentas de risco são os ponderadores de risco referidos no quadro 3, divididos por√2.
+3.
+
+Os ponderadores de risco dos fatores de risco baseados nas moedas incluídas na subcategoria de moedas mais líquidas a que se refere o artigo 325.º-BD, n.º 7, alínea b), e na moeda nacional da instituição são os seguintes:
+
+a) Para os fatores de risco correspondentes às taxas isentas de risco, os ponderadores de risco a que se refere o n.º 1, quadro 3, do presente artigo, divididos por;
+
+b) Para o fator de risco de inflação e os fatores de risco associados à base cambial, os ponderadores de risco a que se refere o n.º 2 do presente artigo, divididos por.

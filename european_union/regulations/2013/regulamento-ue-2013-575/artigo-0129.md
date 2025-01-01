@@ -2,7 +2,7 @@
 
 1.
 
-[**►M10**](http://publications.europa.eu/resource/celex/32019R2160) Para serem elegíveis para o tratamento preferencial previsto nos n.^os^ 4 e 5 do presente artigo, as obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0028)) devem preencher os requisitos constantes dos n.^os^ 3, 3-A e 3-B do presente artigo e ser garantidas por qualquer um dos seguintes ativos elegíveis:**◄**
+[**►M10**](http://publications.europa.eu/resource/celex/32019R2160) Para serem elegíveis para o tratamento preferencial previsto nos n.^os^ 4 e 5 do presente artigo, as obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0033)) devem preencher os requisitos constantes dos n.^os^ 3, 3-A e 3-B do presente artigo e ser garantidas por qualquer um dos seguintes ativos elegíveis:**◄**
 
 a) Posições em risco sobre – ou garantidas por – administrações centrais, bancos centrais do SEBC, entidades do setor público, administrações regionais ou autoridades locais da União;
 
@@ -23,6 +23,8 @@ f) Empréstimos garantidos por bens imóveis com fins comerciais até ao menor v
 g) Empréstimos garantidos por hipotecas sobre navios (maritime liens) até à diferença entre 60 % do valor do navio dado em garantia e o valor de eventuais hipotecas sobre navios anteriores.
 
 Para efeitos do n.º 1-A, as posições em risco decorrentes da transmissão e gestão dos pagamentos dos devedores relativamente a empréstimos garantidos por bens imóveis de títulos da dívida, ou relativamente à transmissão e gestão de ganhos de liquidação relativamente a tais empréstimos, não são abrangidas no cálculo dos limites estabelecidos no referido número.
+
+Sem prejuízo do primeiro parágrafo, alínea c), do presente número, até 1 de julho de 2027, as posições em risco indiretas sobre instituições de crédito sem notação externa que garantam empréstimos hipotecários até ao seu registo são tratadas, para efeitos dessa alínea, como posições em risco sobre instituições de crédito elegíveis para o grau de qualidade de crédito 1, desde que se trate de posições em risco de curto prazo afetadas ao grau A nos termos do artigo 121.º e que os empréstimos hipotecários garantidos sejam, uma vez registados, elegíveis para o tratamento preferencial nos termos do primeiro parágrafo, alíneas d), e) e f), do presente número.
 
 1-A.
 
@@ -46,6 +48,8 @@ d) O total das posições em risco sobre instituições de crédito que sejam el
 
 3. Em relação aos bens imóveis e aos navios que garantem obrigações cobertas que cumprem o presente regulamento, devem ser preenchidos os requisitos estabelecidos no artigo 208.º. A verificação do valor dos imóveis nos termos do artigo 208.º, n.º 3, alínea a), deve ser efetuada com frequência e, no mínimo, anualmente para todos os bens imóveis e navios.
 
+Para efeitos de avaliação de bens imóveis, as autoridades competentes designadas nos termos do artigo 18.º, n.º 2, da Diretiva (UE) 2019/2162 podem autorizar que os bens imóveis sejam avaliados ao valor de mercado ou a um valor inferior, ou, nos Estados-Membros que tenham estabelecido critérios rigorosos para a avaliação do valor do bem hipotecado em disposições legais ou regulamentares, ao valor do bem hipotecado desses bens imóveis, sem aplicar os limites estabelecidos no artigo 229.º, n.º 1, alínea e), do presente regulamento.
+
 3-A.
 
 Para além de serem garantidas pelos ativos elegíveis enumerados no n.º 1 do presente artigo, as obrigações cobertas estão sujeitas a um nível mínimo de 5 % de garantia excedentária na aceção do artigo 3.º, ponto 14, da Diretiva (UE) 2019/2162.
@@ -64,23 +68,29 @@ Os ativos que contribuem para um nível mínimo de garantia excedentária não e
 
 4.
 
-Às obrigações cobertas, em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco, de acordo com o Quadro 6-A, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º.
+Às obrigações cobertas em relação às quais exista uma avaliação de crédito diretamente aplicável estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco, em conformidade com o quadro 1, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º.
 
-| Grau da qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
+| Grau de qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ponderador de risco | 10 % | 20 % | 20 % | 50 % | 50 % | 100 % |
 
 5.
 
-Às obrigações cobertas, em relação às quais não exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco com base no ponderador de risco aplicado a posições em risco de melhor qualidade não garantidas sobre a instituição que as emite. É aplicável a seguinte correspondência entre os ponderadores:
+Às obrigações cobertas em relação às quais não exista uma avaliação de crédito diretamente aplicável estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco com base no ponderador de risco aplicado a posições em risco de melhor qualidade não garantidas sobre a instituição que as emite. É aplicável a seguinte correspondência entre os ponderadores de risco:
 
-a) Se for aplicado um ponderador de 20 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 10 % à obrigação coberta;
+a) Se for aplicado um ponderador de risco de 20 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 10 % à obrigação coberta;
 
-b) Se for aplicado um ponderador de 50 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 20 % à obrigação coberta;
+a-A) Se for aplicado um ponderador de risco de 30 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 15 % à obrigação coberta;
 
-c) Se for aplicado um ponderador de 100 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 50 % à obrigação coberta;
+a-B) Se for aplicado um ponderador de risco de 40 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 20 % à obrigação coberta;
 
-d) Se for aplicado um ponderador de 150 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 100 % à obrigação coberta.
+b) Se for aplicado um ponderador de risco de 50 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 25 % à obrigação coberta;
+
+b-A) Se for aplicado um ponderador de risco de 75 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 35 % à obrigação coberta;
+
+c) Se for aplicado um ponderador de risco de 100 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 50 % à obrigação coberta;
+
+d) Se for aplicado um ponderador de risco de 150 % às posições em risco sobre a instituição, é aplicado um ponderador de risco de 100 % à obrigação coberta.
 
 6. As obrigações cobertas emitidas antes de 31 de dezembro de 2007 não estão sujeitas aos requisitos previstos nos n.^os^ 1, 1-A, 3, 3-A e 3-B. São elegíveis para efeitos de tratamento preferencial nos termos dos n.^os^ 4 e 5 até ao seu vencimento.
 

@@ -1,6 +1,8 @@
 ###### Artigo 291.º — Risco de correlação desfavorável (wrong-way risk)
 
-1. Para efeitos do presente artigo, entende-se por:
+1.
+
+Para efeitos do presente artigo, entende-se por:
 
 a) "Risco geral de correlação desfavorável", o risco que ocorre quando a probabilidade de incumprimento das contrapartes se encontra positivamente correlacionada com fatores gerais de risco do mercado;
 
@@ -12,7 +14,9 @@ b) "Risco específico de correlação desfavorável", o risco que ocorre quando 
 
 4. As instituições devem dispor de procedimentos para identificar, acompanhar e controlar os casos de risco específico de correlação desfavorável para cada entidade jurídica, desde o início e ao longo de toda a vida de uma operação.
 
-5. As instituições calculam os requisitos de fundos próprios para CCR em relação às operações em que foi identificada a existência de risco específico de correlação desfavorável e em que existe um vínculo jurídico entre a contraparte e o emitente do subjacente ao derivado OTC ou do subjacente às operações a que se refere o artigo 273.º, n.º 2, alíneas b), c) e d), de acordo com os seguintes princípios:
+5.
+
+As instituições calculam os requisitos de fundos próprios para CCR em relação às operações em que foi identificada a existência de risco específico de correlação desfavorável e em que existe um vínculo jurídico entre a contraparte e o emitente do subjacente ao derivado OTC ou do subjacente às operações a que se refere o artigo 273.º, n.º 2, alíneas b), c) e d), de acordo com os seguintes princípios:
 
 a) Os instrumentos relativamente aos quais existe risco específico de correlação desfavorável não devem ser incluídos no mesmo conjunto de compensação que as outras operações com a contraparte, devendo cada um deles ser tratado como um conjunto de compensação separado;
 
@@ -24,6 +28,6 @@ d) Para uma instituição que utiliza o método definido no Capítulo 2, o ponde
 
 e) Para todas as outras operações com uma única entidade de referência num dos referidos conjuntos de compensação separados, o cálculo do valor da posição em risco deve ser consistente com o pressuposto da impossibilidade de cobrança das obrigações subjacentes em que o emitente está juridicamente ligado à contraparte. Para as operações com um cabaz de entidades de referência ou índices, é aplicado, se significativo, o pressuposto da impossibilidade de cobrança das respetivas obrigações subjacentes em que o emitente está juridicamente ligado à contraparte;
 
-f) Na medida em que este cálculo utiliza cálculos de risco existentes no mercado para os requisitos de fundos próprios relacionados com riscos adicionais de incumprimento e de migração, tal como estabelecido no Título IV, Capítulo 5, Secção 4, que já incluem um pressuposto para as LGD, as LGD na fórmula utilizada devem ser de 100 %.
+f) Na medida em que sejam utilizados cálculos de risco de mercado já existentes para o requisito de fundos próprios para risco de incumprimento, tal como estabelecido no título IV, capítulo 1-A, secção 4 ou secção 5, ou para o requisito de fundos próprios para risco de incumprimento calculado utilizando um modelo interno de risco de incumprimento, tal como estabelecido no título IV, capítulo 1-B, secção 3, que já incluam um pressuposto para a LGD, a LGD na fórmula utilizada deve ser de 100 %.
 
 6. As instituições devem assegurar que a direção de topo e o comité competente do órgão de administração recebem relatórios periódicos sobre os riscos específicos e gerais de correlação desfavorável e sobre as medidas que estão a ser tomadas para gerir esses riscos.

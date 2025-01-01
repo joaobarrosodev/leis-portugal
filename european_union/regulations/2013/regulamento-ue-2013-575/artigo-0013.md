@@ -2,7 +2,7 @@
 
 1. As instituições-mãe na UE cumprem o disposto na parte VIII com base na sua situação consolidada.
 
-As filiais de grande dimensão de instituições-mãe na UE divulgam as informações especificadas nos artigos 437.º, 438.º, 440.º, 442.º, 450.º, 451.º, 451.º-A e 453.º em base individual ou, se aplicável nos termos do presente regulamento e da Diretiva 2013/36/UE, em base subconsolidada.
+As filiais de grande dimensão de instituições-mãe na UE divulgam as informações especificadas nos artigos 437.º, 438.º, 440.º, 442.º, 449.º-A, 449.º-B, 450.º, 451.º, 451.º-A e 453.º em base individual ou, se aplicável nos termos do presente regulamento e da Diretiva 2013/36/UE, em base subconsolidada.
 
 2. As instituições identificadas como entidades de resolução que sejam entidades G-SII cumprem o disposto no artigo 437.º-A e no artigo 447.°, alínea h), com base na situação consolidada do respetivo grupo de resolução.
 

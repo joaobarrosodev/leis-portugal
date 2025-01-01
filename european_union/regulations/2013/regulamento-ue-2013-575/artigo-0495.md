@@ -1,17 +1,19 @@
-###### Artigo 495.º — Tratamento de posições em risco sobre ações de acordo com o Método IRB
+###### Artigo 495.º — Tratamento das posições em risco sobre ações de acordo com o Método IRB
 
-1. Em derrogação ao Capítulo 3 da Parte III, até 31 de dezembro de 2017, a autoridade competente pode isentar do Método IRB determinadas categorias de posições em risco sobre ações detidas por instituições e filiais da UE de instituições sedeadas nesse Estado-Membro à data de 31 de dezembro de 2007. A autoridade competente publica as categorias de posições em risco sobre ações que beneficiam desse tratamento, nos termos do artigo 143.º da Diretiva 2013/36/UE.
+1.
 
-A posição isenta é medida pelo número de ações à data de 31 de dezembro de 2007 e quaisquer ações adicionais resultantes diretamente em resultado da propriedade dessas participações, desde que não aumentem a parte proporcional de participação numa empresa da carteira.
+Em derrogação do artigo 107.º, n.º 1, as instituições que tenham sido autorizadas a aplicar o Método IRB para calcular o montante das posições ponderadas pelo risco relativamente às posições em risco sobre ações calculam, até 31 de dezembro de 2029, e sem prejuízo do artigo 495.º-A, n.º 3, o montante ponderado pelo risco de cada posição em risco sobre ações para a qual tenham sido autorizadas a aplicar o Método IRB como o mais elevado dos seguintes valores:
 
-Se uma aquisição aumentar a parte proporcional de propriedade numa participação específica, a parte participação que constitui o excedente não é objeto de isenção. A isenção não se aplica também a participações que beneficiavam inicialmente de isenção, mas que tenham sido vendidas e novamente adquiridas.
+a) O montante da posição ponderada pelo risco calculado em conformidade com o artigo 495.º-A, n.^os^ 1 e 2;
 
-As posições em risco sobre ações sujeitas à presente disposição ficam sujeitas aos requisitos de fundos próprios, calculados de acordo com o Método Padrão, nos termos da Parte III, Título 2, Capítulo 2, e aos requisitos estabelecidos na Parte III, Título IV, consoante aplicável.
+b) O montante da posição ponderada pelo risco calculado nos termos do presente regulamento, na versão aplicável em 8 de julho de 2024.
 
-As autoridades competentes notificam a Comissão e a EBA da execução do presente número.
+2. Em vez de aplicarem o tratamento previsto no n.º 1, as instituições que tenham sido autorizadas a aplicar o Método IRB para calcular o montante das posições ponderadas pelo risco relativamente às posições em risco sobre ações podem aplicar o tratamento previsto no artigo 133.º a todas as suas posições em risco sobre ações em qualquer momento até 31 de dezembro de 2029.
 
-3. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições em que as autoridades competentes concedem a isenção a que se refere o n.º 1.
+Caso as instituições apliquem o primeiro parágrafo do presente número, não se aplica o artigo 495.º-A, n.^os^ 1 e 2.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de junho de 2014.
+Para efeitos do presente número, não se aplicam as condições de retorno à utilização de métodos menos sofisticados estabelecidas no artigo 149.º.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+3. As instituições que apliquem o tratamento previsto no n.º 1 do presente artigo calculam o montante das perdas esperadas nos termos do artigo 158.º, n.^os^ 7, 8 ou 9, consoante o caso, na versão desses números aplicável em 8 de julho de 2024 e aplicam o artigo 36.º, n.º 1, alínea d), e o artigo 62.º, alínea d), consoante o caso, na versão desses números aplicável em 8 de julho de 2024, se o montante das posições ponderadas pelo risco calculado em conformidade com o n.º 1, alínea b), do presente artigo for superior ao montante das posições ponderadas pelo risco calculado em conformidade com o n.º 1, alínea a), do presente artigo.
+
+4. Caso as instituições solicitem autorização para aplicar o Método IRB para calcular o montante das posições ponderadas pelo risco relativamente às posições em risco sobre ações, as autoridades competentes não concedem essa autorização após 31 de dezembro de 2024.

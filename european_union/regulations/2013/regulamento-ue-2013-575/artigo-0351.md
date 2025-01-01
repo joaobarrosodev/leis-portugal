@@ -1,3 +1,3 @@
-###### Artigo 351.º — Critérios "de minimis" e ponderação para risco cambial
+###### Artigo 351.º — Critérios de minimis e ponderação para risco cambial
 
-Se a soma da posição líquida global em divisas de uma instituição com a posição líquida em ouro, calculada nos termos do artigo 352.º, incluindo posições em divisas e em ouro relativamente às quais os requisitos de fundos próprios são calculados utilizando um modelo interno, exceder 2 % dos fundos próprios totais, a instituição calcula requisitos de fundos próprios para risco cambial. O requisito de fundos próprios para risco cambial corresponde à soma da posição líquida global em divisas e da posição líquida em ouro, na moeda de reporte, multiplicada por 8 %.
+Se a soma da posição líquida global em divisas e da posição líquida em ouro de uma instituição, calculada nos termos do artigo 352.º, exceder 2 % dos seus fundos próprios totais, a instituição calcula um requisito de fundos próprios para risco cambial. O requisito de fundos próprios para risco cambial corresponde à soma da posição líquida global em divisas e da posição líquida em ouro da instituição, na moeda de reporte, multiplicada por 8 %.

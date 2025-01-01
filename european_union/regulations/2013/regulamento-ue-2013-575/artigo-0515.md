@@ -1,4 +1,4 @@
-###### Artigo 515 — Fiscalização e avaliação
+###### Artigo 515.º — Fiscalização e avaliação
 
 [**►C1**](http://publications.europa.eu/resource/celex/32013R0575R%2801%29) 1. Até 28 de junho de 2014, a EBA, juntamente com a ESMA, elabora um relatório sobre o funcionamento do presente regulamento com as obrigações conexas constantes do Regulamento (UE) n.º 648/2012,**◄** e designadamente no tocante às instituições que funcionam como contraparte central, a fim de evitar a duplicação dos requisitos aplicáveis às operações de derivados, evitando, assim, um aumento dos riscos de regulamentação e um acréscimo dos custos de acompanhamento por parte das autoridades competentes.
 

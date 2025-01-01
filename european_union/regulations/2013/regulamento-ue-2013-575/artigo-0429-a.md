@@ -10,7 +10,21 @@ b) Os ativos deduzidos no cálculo da medida de fundos próprios a que se refere
 
 c) As posições em risco às quais seja atribuído um ponderador de risco de 0 % nos termos do artigo 113.º, n.º 6 ou n.º 7;
 
+c-A) Caso a instituição seja membro da rede referida no artigo 113.º, n.º 7, as posições em risco às quais seja atribuído um ponderador de risco de 0 % nos termos do artigo 114.º e que resultem de ativos que sejam equivalentes aos depósitos na mesma moeda de outros membros dessa rede decorrentes de depósitos mínimos legais ou estatutários nos termos do artigo 422.º, n.º 3, alínea b); nesse caso, as posições em risco de outros membros dessa rede que sejam depósitos mínimos legais ou estatutários não estão sujeitas à alínea c) do presente número;
+
 d) Caso a instituição seja uma instituição de crédito pública de desenvolvimento, as posições em risco decorrentes de ativos que constituam créditos sobre administrações centrais, administrações regionais, autoridades locais ou entidades do setor público em relação a investimentos do setor público, e empréstimos de fomento;
+
+d-A) As posições em risco da instituição sobre os seus acionistas, desde que essas posições em risco estejam garantidas a um nível de, pelo menos, 125 % pelos ativos a que se refere o artigo 129.º, n.º 1, alíneas d) e e), e esses ativos sejam contabilizados no requisito relativo ao rácio de alavancagem dos acionistas, caso a instituição não seja uma instituição de crédito pública de desenvolvimento mas preencha as seguintes condições:
+
+i) os seus acionistas são instituições de crédito e não exercem controlo sobre a instituição,
+
+ii) cumpre o disposto no n.º 2, alíneas a), b), c) e e), do presente artigo,
+
+iii) as suas posições em risco estão situadas no mesmo Estado-Membro,
+
+iv) está sujeita a alguma forma de supervisão permanente por parte da administração central de um Estado-Membro,
+
+v) o seu modelo de negócio limita-se à transmissão aos seus acionistas, sob a forma de instrumentos de dívida, do montante correspondente aos rendimentos obtidos através da emissão de obrigações cobertas;
 
 e) Caso a instituição não seja uma instituição de crédito pública de desenvolvimento, as partes das posições em risco resultantes de empréstimos de fomento sub-rogados a outras instituições de crédito;
 
@@ -74,7 +88,7 @@ c) O seu objetivo não é maximizar o lucro ou a quota de mercado;
 
 d) Sob reserva das regras da União em matéria de auxílios estatais, a administração central, a administração regional ou a autoridade local têm a obrigação de proteger a viabilidade da instituição de crédito ou garantem, direta ou indiretamente, pelo menos 90 % dos seus requisitos de fundos próprios, requisitos de financiamento ou empréstimos de fomento concedidos;
 
-e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0031)).
+e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0036)).
 
 Para efeitos do primeiro parágrafo, alínea b), os objetivos das políticas públicas podem incluir a concessão de financiamento para fins de fomento ou de desenvolvimento a setores económicos ou áreas geográficas específicas do Estado-Membro em questão.
 

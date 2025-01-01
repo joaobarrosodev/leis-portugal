@@ -4,7 +4,7 @@
 
 As instituições calculam o delta de supervisão do seguinte modo:
 
-a) Nas opções de compra e venda que concedam ao comprador da opção o direito de comprar ou vender um instrumento subjacente a um preço positivo numa única ou em múltiplas datas futuras, salvo se essas opções forem afetadas à categoria de risco de taxa de juro, as instituições utilizam a seguinte fórmula:
+a) Nas opções de compra e venda que concedam ao comprador da opção o direito de comprar ou vender um instrumento subjacente a um preço positivo numa única ou em múltiplas datas futuras, salvo se essas opções forem afetadas à categoria de risco de taxa de juro ou de risco de mercadorias, as instituições utilizam a seguinte fórmula:
 
 | δ | = | o delta de supervisão; |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ c) Nas operações não referidas na alínea a) ou b), as instituições utiliza
 
 A EBA elabora projetos de normas técnicas de regulamentação para especificar:
 
-a) De acordo com a evolução regulamentar a nível internacional, a fórmula que as instituições utilizam para calcular o delta de supervisão das opções de compra e venda afetadas à categoria de risco de taxa de juro, compatível com condições de mercado em que as taxas de juro possam ser negativas, bem como a volatilidade regulamentar adequada a tal fórmula;
+a) De acordo com a evolução regulamentar a nível internacional, as fórmulas que as instituições devem utilizar para calcular o delta de supervisão das opções de compra e venda afetadas à categoria de risco de taxa de juro ou de risco de mercadorias de modo compatível com condições de mercado em que as taxas de juro ou os preços das mercadorias possam ser negativos, e a volatilidade regulamentar adequada a essas fórmulas;
 
 b) O método para determinar se uma operação constitui uma posição longa ou curta no fator de risco primário ou no fator de risco mais significativo nessa determinada categoria de risco relativamente às operações referidas no artigo 277.º, n.º 3.
 

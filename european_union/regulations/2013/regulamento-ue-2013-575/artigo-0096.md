@@ -20,7 +20,7 @@ iv) a execução e a liquidação das operações são efetuadas sob a responsab
 
 Relativamente às empresas de investimento a que se refere o n.º 1, o montante total das posições em risco corresponde à soma do seguinte:
 
-a) Artigo 92.º, n.º 3, alíneas a) a d) e f), após aplicação do artigo 92.º, n.º 4;
+a) Artigo 92.º, n.º 4, alíneas a) a e) e d), após aplicação do artigo 92.º, n.º 6;
 
 b) Montante a que se refere o artigo 97.º multiplicado por 12,5.
 

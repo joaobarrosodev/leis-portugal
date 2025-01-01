@@ -2,33 +2,37 @@
 
 1.
 
-A instituição calcula os requisitos de fundos próprios para risco de mercado de todas as posições da carteira de negociação e posições extra carteira de negociação que estão sujeitas a risco cambial ou a risco de mercadorias de acordo com os seguintes métodos:
-
-a) O método padrão referido no n.º 2;
-
-b) O método dos modelos internos definido no presente título, capítulo 5, para as categorias de risco relativamente às quais tenha sido concedida autorização à instituição, nos termos do artigo 363.º, para utilizar esse método.
-
-2.
-
-Os requisitos de fundos próprios para risco de mercado calculados de acordo com o método padrão referido no n.º 1, alínea a), correspondem à soma dos seguintes requisitos de fundos próprios, consoante aplicável:
-
-a) Os requisitos de fundos próprios para risco de posição a que se refere o capítulo 2;
-
-b) Os requisitos de fundos próprios para risco cambial a que se refere o capítulo 3;
-
-c) Os requisitos de fundos próprios para risco de mercadorias a que se refere o capítulo 4;
-
-3.
-
-As instituições que não estejam isentas dos requisitos de reporte estabelecidos no artigo 430.º-B nos termos do artigo 325.º-A reportam o cálculo nos termos do artigo 430.º-B para todas as posições da carteira de negociação e posições extra carteira de negociação que estão sujeitas a risco cambial ou a risco de mercadorias de acordo com os seguintes métodos:
+A instituição calcula os requisitos de fundos próprios para risco de mercado para todas as suas posições da carteira de negociação e todas as suas posições extra carteira de negociação que estão sujeitas a risco cambial ou a risco de mercadorias de acordo com os seguintes métodos:
 
 a) O método padrão alternativo definido no capítulo 1-A;
 
-b) O método alternativo dos modelos internos definido no capítulo 1-B.
+b) O método alternativo dos modelos internos estabelecido no capítulo 1-B para as posições atribuídas a mesas de negociação para as quais a instituição tenha sido autorizada pela sua autoridade competente a utilizar esse método alternativo, tal como estabelecido no artigo 325.º-AZ, n.º 1;
 
-4. As instituições podem utilizar uma combinação dos métodos definidos no n.º 1, alíneas a) e b), do presente artigo de forma permanente dentro de um determinado grupo nos termos do artigo 363.º
+c) O método padrão simplificado a que se refere o n.º 2 do presente artigo, desde que a instituição preencha as condições estabelecidas no artigo 325.º-A, n.º 1.
 
-5. As instituições não podem utilizar o método definido no n.º 3, alínea b, para instrumentos na sua carteira de negociação que consistam em posições de titularização ou posições incluídas na carteira de negociação de correlação alternativa (ACTP) definida nos n.^os^ 6, 7 e 8.
+Em derrogação do primeiro parágrafo, a instituição não calcula requisitos de fundos próprios para risco cambial relativamente às posições da carteira de negociação e posições extra carteira de negociação sujeitas a risco cambial se essas posições forem deduzidas aos fundos próprios da instituição. A instituição documenta a sua utilização da derrogação estabelecida no presente parágrafo, incluindo o seu impacto e a sua materialidade, e disponibiliza as informações à sua autoridade competente, mediante pedido.
+
+2.
+
+Os requisitos de fundos próprios para risco de mercado calculados de acordo com o método padrão simplificado correspondem à soma dos seguintes requisitos de fundos próprios, consoante aplicável:
+
+a) Os requisitos de fundos próprios para risco de posição a que se refere o capítulo 2, multiplicados por:
+
+i) 1,3, para o risco geral e o risco específico das posições em instrumentos de dívida, excluindo os instrumentos de titularização a que se refere o artigo 337.º,
+
+ii) 3,5, para o risco geral e o risco específico das posições em instrumentos de capital próprio;
+
+b) Os requisitos de fundos próprios para risco cambial a que se refere o capítulo 3, multiplicados por 1,2;
+
+c) Os requisitos de fundos próprios para risco de mercadorias a que se refere o capítulo 4, multiplicados por 1,9;
+
+d) Os requisitos de fundos próprios para instrumentos de titularização a que se refere o artigo 337.º.
+
+3. Uma instituição que utilize o método alternativo dos modelos internos a que se refere o n.º 1, alínea b), do presente artigo para calcular os requisitos de fundos próprios para risco de mercado das posições da carteira de negociação e das posições extra carteira de negociação sujeitas a risco cambial ou a risco de mercadorias comunica à sua autoridade competente o cálculo mensal dos requisitos de fundos próprios para risco de mercado utilizando o método padrão alternativo a que se refere o n.º 1, alínea a), do presente artigo para cada mesa de negociação a que essas posições tenham sido atribuídas nos termos do artigo 104.º-B.
+
+4. A instituição pode utilizar uma combinação do método padrão alternativo a que se refere o n.º 1, alínea a), do presente artigo e do método alternativo dos modelos internos a que se refere o n.º 1, alínea b), do presente artigo de forma permanente, desde que os requisitos de fundos próprios totais para risco de mercado calculados de acordo com o método alternativo dos modelos internos representem, pelo menos, 10 % dos requisitos de fundos próprios totais para risco de mercado. Em base individual, a instituição não pode utilizar nenhum destes métodos em combinação com o método padrão simplificado a que se refere o n.º 1, alínea c), do presente artigo. A nível consolidado, a instituição pode utilizar uma combinação desses três métodos para calcular os requisitos de fundos próprios para risco de mercado nos termos do artigo 325.º-B, n.º 4, alínea b), desde que o método padrão simplificado não seja utilizado em combinação com os outros dois métodos no âmbito de uma mesma entidade jurídica.
+
+5. A instituição não pode utilizar o método alternativo dos modelos internos a que se refere o n.º 1, alínea b), para instrumentos da sua carteira de negociação que consistam em posições de titularização ou posições incluídas na carteira de negociação de correlação alternativa (ACTP) definida nos n.^os^ 6, 7 e 8.
 
 6.
 

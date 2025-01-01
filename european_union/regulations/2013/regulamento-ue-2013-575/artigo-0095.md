@@ -6,7 +6,7 @@
 
 As empresas de investimento a que se refere o n.º 1 do presente artigo e as empresas a que se refere o artigo 4.º,n.º1, ponto 2, alínea c), que prestem os serviços e atividades de investimento a que se refere o Anexo I, Secção A, pontos 2 e 4, da Diretiva 2004/39/CE calculam o montante total de posições em risco utilizando o mais elevado dos seguintes montantes:
 
-a) A soma dos elementos a que se refere o artigo 92.º, n.º 3, alíneas a) a d) e (f), após aplicação do artigo 92.º, n.º 4;
+a) A soma dos elementos a que se refere o artigo 92.º, n.º 4, alíneas a) a e) e g), após aplicação do artigo 92.º, n.º 6;
 
 b) O montante especificado no artigo 97.º multiplicado por 12,5.
 

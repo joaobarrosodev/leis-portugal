@@ -4,7 +4,7 @@
 
 2. É aplicado um ponderador de risco de 100 % às contas de regularização em relação às quais uma instituição não identifique a contraparte nos termos da Diretiva 86/635/CEE.
 
-3. É aplicado um ponderador de risco de 20 % aos valores à cobrança. É aplicado um ponderador de risco de 0 % aos valores em caixa e elementos equivalentes.
+3. É aplicado um ponderador de risco de 20 % aos valores à cobrança. É aplicado um ponderador de risco de 0 % ao numerário detido pela instituição ou em trânsito e aos elementos equivalentes a numerário.
 
 4. É aplicado um ponderador de risco de 0 % às reservas de ouro detidas em cofres próprios ou em custódia nominativa, na medida em que sejam garantidas por passivos em ouro.
 

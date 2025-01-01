@@ -2,9 +2,11 @@
 
 As instituições divulgam os seguintes indicadores de base num formato tabular:
 
-a) A composição dos seus fundos próprios e os respetivos requisitos de fundos próprios calculados nos termos do artigo 92.º;
+a) A composição dos seus fundos próprios e os seus rácios de fundos próprios baseados no risco, calculados nos termos do artigo 92.º, n.º 2;
 
-b) O montante total das posições em risco calculado nos termos do artigo 92.º, n.º 3;
+a-A) Se aplicável, os rácios de fundos próprios baseados no risco calculados nos termos do artigo 92.º, n.º 2, utilizando o montante total das posições em risco sem aplicação do limite mínimo em vez do montante total das posições em risco;
+
+b) O montante total das posições em risco, calculado nos termos do artigo 92.º, n.º 3, e, se aplicável, o montante total das posições em risco sem aplicação do limite mínimo, calculado nos termos do artigo 92.º, n.º 4;
 
 c) Se aplicável, o montante e a composição dos fundos próprios adicionais que as instituições são obrigadas a deter nos termos do artigo 104.º, n.º 1, alínea a), da Diretiva 2013/36/UE;
 

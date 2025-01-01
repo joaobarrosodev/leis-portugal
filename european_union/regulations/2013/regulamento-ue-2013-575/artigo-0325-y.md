@@ -47,3 +47,5 @@ DRCb = max {(Σi ∈ long RWi · net JTDi) WtS · (Σi ∈ short RWi |net JTDi|)
 Para efeitos do cálculo do DRCb e do WtS as posições longas e as posições curtas são agregadas para todas as posições dentro de um escalão, independentemente do grau de qualidade de crédito ao qual essas posições são afetadas, obtendo-se assim os requisitos de fundos próprios para risco de incumprimento específico do escalão.
 
 5. O requisito final de fundos próprios para risco de incumprimento de não titularizações é obtido pela soma simples dos requisitos de fundos próprios a nível de cada escalão.
+
+6. Para efeitos do presente artigo, é atribuída a cada posição em risco a categoria de qualidade de crédito correspondente à categoria de qualidade de crédito que lhe seria atribuída de acordo com o método padrão para risco de crédito estabelecido no título II, capítulo 2.

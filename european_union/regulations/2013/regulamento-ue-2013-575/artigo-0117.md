@@ -1,6 +1,12 @@
 ###### Artigo 117.º — Posições em risco sobre bancos multilaterais de desenvolvimento
 
-1. As posições em risco sobre bancos multilaterais de desenvolvimento, com exceção dos referidos no n.º 2, são tratadas de forma idêntica às posições em risco sobre instituições. O tratamento preferencial para as posições em risco de curto prazo especificadas no artigo 119.º, n.º 2, e no artigo 120.º, n.º 2, e no artigo 121.º, n.º 3 não pode ser aplicado.
+1.
+
+Às posições em risco sobre bancos multilaterais de desenvolvimento que não sejam referidas no n.º 2 e em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida é aplicado um ponderador de risco em conformidade com o quadro 1. No caso das posições em risco sobre bancos multilaterais de desenvolvimento que não sejam referidas no n.º 2 e em relação às quais não exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco de 50 %.
+
+| Grau de qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ponderador de risco | 20 % | 30 % | 50 % | 100 % | 100 % | 150 % |
 
 A Sociedade Interamericana de Investimento, o Banco de Comércio e Desenvolvimento do Mar Negro, o Banco Centro-Americano de Integração Económica e o CAF-Banco de Fomento da América Latina são considerados bancos multilaterais de desenvolvimento.
 

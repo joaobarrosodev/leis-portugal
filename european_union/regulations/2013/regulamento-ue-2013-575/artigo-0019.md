@@ -2,7 +2,7 @@
 
 1.
 
-Uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares que seja uma filial ou uma empresa na qual seja detida uma participação não tem de ser incluída na consolidação se o montante total de ativos e elementos extrapatrimoniais da empresa em causa for inferior ao mais baixo dos dois montantes seguintes:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Uma instituição ou uma instituição financeira que seja uma filial ou uma empresa na qual seja detida uma participação não tem de ser incluída na consolidação se o montante total de ativos e elementos extrapatrimoniais da empresa em causa for inferior ao mais baixo dos dois montantes seguintes:**◄**
 
 a) 10 milhões de euros;
 
@@ -10,7 +10,7 @@ b) 1 % do montante total dos ativos e elementos extrapatrimoniais da empresa-mã
 
 2.
 
-As autoridades competentes responsáveis pelo exercício da supervisão em base consolidada nos termos do artigo 111.º da Diretiva 2013/36/UEpodem, numa base casuística, decidir que uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares que seja uma filial ou na qual seja detida uma participação não tem de ser incluída na consolidação nos seguintes casos:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) As autoridades competentes responsáveis pelo exercício da supervisão em base consolidada nos termos do artigo 111.º da Diretiva 2013/36/UE podem, numa base casuística, decidir que uma instituição ou uma instituição financeira que seja uma filial ou na qual seja detida uma participação não tem de ser incluída na consolidação nos seguintes casos:**◄**
 
 a) Quando a empresa em causa estiver situada num país terceiro em que existam obstáculos legais à transferência da informação necessária;
 

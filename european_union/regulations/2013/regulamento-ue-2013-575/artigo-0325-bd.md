@@ -33,6 +33,8 @@ em que:
 
 5. Os pares de moedas constituídos pelo euro e pela moeda de um Estado-Membro que participa no MTC II são incluídos na subcategoria dos pares de moedas mais líquidas da categoria geral de fator de risco cambial do quadro 2.
 
+5-A. As moedas dos Estados-Membros que participam no MTC II são incluídas na subcategoria «moedas mais líquidas e moeda nacional», dentro da categoria geral de fatores de risco «taxa de juro» do quadro 2.
+
 6. As instituições verificam a adequação da afetação a que se refere o n.º 1, pelo menos mensalmente.
 
 7.

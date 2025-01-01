@@ -8,7 +8,7 @@ a) O montante agregado das participações diretas, indiretas e sintéticas da i
 
 i) artigos 32.º a 35.º;
 
-ii) artigo 36.º, n.º 1, alíneas a) a g), alínea k), subalíneas ii) a v), e alínea l), excluindo o montante a deduzir dos ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias;
+ii) artigo 36.º, n.º 1, alíneas a) a g), alínea k), subalíneas ii) a vi), e alíneas l), m) e n), excluindo o montante a deduzir dos ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias;
 
 iii) artigos 44.º e 45.º;
 

@@ -18,7 +18,7 @@ As instituições reportam ainda os riscos de valor igual ou superior a 300 milh
 
 2.
 
-Além das informações a que se refere o n.º 1 do presente artigo, as instituições reportam as seguintes informações às respetivas autoridades competentes em relação aos seus 10 maiores riscos sobre instituições em base consolidada, bem como aos seus 10 maiores riscos sobre entidades do sistema bancário paralelo que exerçam atividades bancárias fora do quadro regulamentado em base consolidada, incluindo os grandes riscos isentos da aplicação do artigo 395.º, n.º 1:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Além das informações a que se refere o n.º 1 do presente artigo, as instituições reportam as seguintes informações às respetivas autoridades competentes em relação aos seus 10 maiores riscos sobre instituições em base consolidada, bem como aos seus 10 maiores riscos sobre entidades do sistema bancário paralelo em base consolidada, incluindo os grandes riscos isentos da aplicação do artigo 395.º, n.º 1:**◄**
 
 a) A identidade do cliente ou grupo de clientes ligados entre si sobre os quais a instituição tenha um grande risco;
 
@@ -27,6 +27,8 @@ b) O valor do risco antes de ter em conta o efeito da redução do risco de cré
 c) Se existir, o tipo de proteção de crédito real ou pessoal;
 
 d) O valor do risco depois de ter em conta o efeito da redução do risco de crédito calculado para efeitos do artigo 395.º, n.º 1, se aplicável.
+
+Além das informações a que se refere o primeiro parágrafo, as instituições reportam às respetivas autoridades competentes a sua posição em risco agregada sobre entidades do sistema bancário paralelo.
 
 3. As instituições comunicam as informações a que se referem os n.^os^ 1 e 2 às respetivas autoridades competentes pelo menos semestralmente.
 

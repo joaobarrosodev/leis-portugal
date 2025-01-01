@@ -4,7 +4,7 @@
 
 Os requisitos de fundos próprios para risco de crédito calculados nos termos da parte III, título II, são multiplicados por um fator de 0,75, desde que a posição em risco cumpra cumulativamente os seguintes critérios:
 
-a) A posição em risco é incluída na categoria de posições de risco «empresas» ou na categoria de risco «concessão de empréstimos especializados», com exclusão das posições em risco em situação de incumprimento;
+a) A posição em risco está incluída na classe de risco a que se refere o artigo 112.º, alínea g), ou em qualquer das classes de risco a que se refere o artigo 147.º, n.º 2, alínea c), subalíneas i), ii) ou iii), com exclusão das posições em risco em situação de incumprimento;
 
 b) Trata-se de uma posição em risco sobre uma entidade que foi criada especificamente para financiar ou explorar estruturas físicas ou equipamentos, sistemas e redes que fornecem ou prestam apoio a serviços públicos essenciais;
 
@@ -14,7 +14,7 @@ d) O devedor está apto a satisfazer as suas obrigações financeiras mesmo em c
 
 e) Os fluxos de caixa que o devedor gera são previsíveis e abrangem todos os reembolsos de empréstimos futuros durante a vigência do empréstimo;
 
-f) O risco de refinanciamento da posição em risco é baixo ou suficientemente reduzido, tendo em conta os subsídios, subvenções ou financiamentos concedidos por uma ou mais das entidades enumeradas no n.º 2, alínea b), subalíneas i) e ii);
+f) O risco de refinanciamento do devedor é baixo ou suficientemente reduzido, tendo em conta os eventuais subsídios, subvenções ou financiamentos concedidos por uma ou mais das entidades enumeradas no n.º 2, alínea b), subalíneas i) e ii);
 
 g) Os acordos contratuais fornecem aos mutuantes um nível elevado de proteção, incluindo o seguinte:
 
@@ -52,19 +52,7 @@ m) Foram obtidas todas as licenças e autorizações necessárias;
 
 n) O devedor utiliza derivados exclusivamente para efeitos de redução do risco;
 
-o) O devedor efetuou uma avaliação a fim de determinar se os ativos objeto de financiamento contribuem para os seguintes objetivos ambientais:
-
-i) atenuação das alterações climáticas;
-
-ii) adaptação às alterações climáticas;
-
-iii) utilização sustentável e proteção dos recursos hídricos e dos recursos marinhos;
-
-iv) transição para uma economia circular, prevenção e reciclagem dos resíduos;
-
-v) prevenção e controlo da poluição;
-
-vi) proteção de ecossistemas saudáveis.
+o) Para as posições em risco originadas após 1 de janeiro de 2025, o devedor efetuou uma avaliação que mostra que os ativos objeto de financiamento contribuem positivamente para um ou mais dos objetivos ambientais estabelecidos no artigo 9.º do Regulamento (UE) 2020/852 e não prejudicam significativamente os outros objetivos estabelecidos nesse artigo, ou que os ativos objeto de financiamento não prejudicam significativamente nenhum dos objetivos ambientais estabelecidos nesse artigo.
 
 2.
 

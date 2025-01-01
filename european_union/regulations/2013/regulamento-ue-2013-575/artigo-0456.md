@@ -10,7 +10,7 @@ b) Clarificação das definições constantes dos artigos 4.º, 5.º, 24.º, 142
 
 c) Alteração da lista de classes de risco, prevista nos artigos 112.º e 147.º, a fim de ter em conta a evolução dos mercados financeiros;
 
-d) Montante especificado no artigo 123.º, alínea c), no artigo 147.º, n.º 5, alínea a), no artigo 153.º, n.º 4, e no artigo 162.º, n.º 4, a fim de ter em conta os efeitos da inflação;
+d) Montante especificado no artigo 123.º, n.º 1, alínea b), no artigo 147.º, n.º 5, alínea a), no artigo 153.º, n.º 4, e no artigo 162.º, n.º 4, a fim de ter em conta os efeitos da inflação;
 
 e) A lista e a classificação dos elementos extrapatrimoniais constantes dos Anexos I e II, a fim de ter em conta a evolução dos mercados financeiros;
 

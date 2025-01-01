@@ -1,6 +1,8 @@
 ###### Artigo 170.º — Estrutura dos sistemas de notação
 
-1. A estrutura dos sistemas de notação das posições em risco sobre empresas, instituições e administrações centrais e bancos centrais deve satisfazer os seguintes requisitos:
+1.
+
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) A estrutura dos sistemas de notação das posições em risco sobre empresas, instituições e administrações centrais e bancos centrais deve satisfazer os seguintes requisitos:**◄**
 
 a) Um sistema de notação toma em consideração as características de riscos inerentes ao devedor e à operação;
 
@@ -16,7 +18,9 @@ f) As concentrações significativas num único grau devem ser fundamentadas por
 
 2. As instituições que utilizem os métodos estabelecidos no artigo 153.º, n.º 5, para a atribuição de ponderadores de risco às posições em risco relativas a empréstimos especializados ficam dispensadas da obrigação de dispor de uma escala de notação dos devedores que reflita exclusivamente a quantificação do risco de incumprimento do devedor em relação a essas posições em risco. Essas instituições devem dispor, em relação a tais posições em risco, de pelo menos 4 graus para os devedores que não se encontrem numa situação de incumprimento e de pelo menos 1 grau para os devedores em situação de incumprimento.
 
-3. A estrutura dos sistemas de notação para posições em risco sobre a carteira de retalho deve cumprir com os seguintes requisitos:
+3.
+
+A estrutura dos sistemas de notação para posições em risco sobre a carteira de retalho deve cumprir com os seguintes requisitos:
 
 a) Os sistemas de notação refletem tanto o risco associado ao devedor como o risco associado à operação, tendo em conta todas as características relevantes;
 
@@ -24,10 +28,12 @@ b) O nível de diferenciação dos riscos garante a afetação a um dado grau ou
 
 c) O processo de afetação das posições em risco a determinados graus ou categorias assegura uma diferenciação adequada dos riscos, num agrupamento de posições em risco suficientemente homogéneas, e uma estimativa precisa e consistente das características das perdas a nível de cada grau ou categoria. Em relação aos montantes a receber adquiridos, este agrupamento reflete as práticas de tomada firme dos vendedores e a heterogeneidade dos seus clientes.
 
-4. As instituições tomam em consideração os seguintes fatores de risco na afetação das suas posições por grau ou categoria.
+4.
+
+As instituições tomam em consideração os seguintes fatores de risco na afetação das suas posições por grau ou categoria.
 
 a) Características de risco do devedor;
 
-b) Características de risco da operação, incluindo o tipo de produto ou de caução, ou ambos. As instituições tratam de forma distinta os casos em que várias posições em risco são objeto da mesma garantia;
+b) Características de risco da operação, incluindo tipo de produto e tipo de proteção real de crédito, proteção pessoal de crédito reconhecida, medidas relativas ao rácio empréstimo/valor, variações sazonais e senioridade; as instituições tratam de forma explícita os casos em que várias posições em risco são objeto da mesma proteção real ou pessoal de crédito;
 
 c) Taxas históricas de incumprimento, exceto no caso de a instituição demonstrar, a contento da autoridade competente, que a mesma não constitui um fator significativo de risco para a posição em causa.

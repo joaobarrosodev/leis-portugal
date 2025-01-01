@@ -1,6 +1,8 @@
 ###### Artigo 352.º — Cálculo da posição líquida global em divisas
 
-1. A posição aberta líquida da instituição em cada divisa (incluindo a moeda de reporte) e em ouro é calculada como a soma dos seguintes elementos (positivos ou negativos):
+1.
+
+A posição aberta líquida da instituição em cada divisa (incluindo a moeda de reporte) e em ouro é calculada como a soma dos seguintes elementos (positivos ou negativos):
 
 a) A posição líquida à vista (i.e., todos os elementos do ativo deduzidos de todos os elementos do passivo, incluindo os juros corridos, na divisa em questão ou, em relação ao ouro, a posição líquida à vista em ouro);
 
@@ -17,8 +19,6 @@ O delta utilizado para efeitos da alínea d) será o da bolsa relevante. No que 
 A instituição pode incluir receitas/despesas futuras líquidas ainda não vencidas, mas integralmente cobertas, desde que o faça de forma consistente.
 
 As posições líquidas em divisas compósitas podem ser decompostas nas divisas integrantes, de acordo com as quotas em vigor.
-
-2. Mediante a autorização das autoridades competentes, as instituições podem excluir do cálculo das posições abertas líquidas em divisas quaisquer posições deliberadamente tomadas para se protegerem contra o efeito adverso das taxas de câmbio sobre os rácios, nos termos do artigo 92.º, n.º 1. Estas posições são de natureza estrutural ou não são posições de negociação e, qualquer variação nas condições subjacentes à exclusão, é sujeita a autorização separada por parte das autoridades competentes. Às posições respeitantes a elementos deduzidos no cálculo dos fundos próprios pode ser aplicado o mesmo tratamento, desde que estejam satisfeitas as condições acima referidas.
 
 3. Uma instituição pode utilizar o valor atual líquido no cálculo da posição aberta líquida, em cada divisa e em ouro, desde que o faça de forma consistente.
 

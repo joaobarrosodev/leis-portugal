@@ -308,7 +308,7 @@
 
 [Distribuições sobre instrumentos](distribuicoes-sobre-instrumentos.md)
 
-[Artigo 74.º — Instrumentos de fundos próprios emitidos por entidades reguladas do setor financeiro que não constituam capital regulamentar](artigo-0074.md)
+[Artigo 74.º — Detenções de instrumentos de capital emitidos por entidades reguladas do setor financeiro que não sejam elegíveis como capital regulamentar](artigo-0074.md)
 
 [Artigo 75.º — Requisitos em matéria de dedução e vencimento aplicáveis às posições curtas](artigo-0075.md)
 
@@ -351,6 +351,8 @@
 [Artigo 88.º — Instrumentos dos fundos próprios elegíveis incluídos nos fundos próprios de nível 2 consolidados](artigo-0088.md)
 
 [Artigo 88.º-A — Instrumentos de passivos elegíveis qualificados](artigo-0088-a.md)
+
+[Artigo 88.º-B — Empresas em países terceiros](artigo-0088-b.md)
 
 ## TÍTULO III
 
@@ -430,11 +432,13 @@
 
 [Artigo 107.º — Métodos de tratamento do risco de crédito](artigo-0107.md)
 
-[Artigo 108.º — Utilização de técnica de redução do risco de crédito no âmbito do Método-Padrão e do Método IRB](artigo-0108.md)
+[Artigo 108.º — Utilização de técnicas de redução do risco de crédito no âmbito do Método-Padrão e do Método IRB para o risco de crédito e para o risco de redução dos montantes a receber](artigo-0108.md)
 
 [Artigo 109.º — Tratamento das posições de titularização](artigo-0109.md)
 
 [Artigo 110.º — Tratamento dos ajustamentos para risco de crédito](artigo-0110.md)
+
+[Artigo 110.º-A — Acompanhamento dos acordos contratuais que não constituem compromissos](artigo-0110-a.md)
 
 ## CAPÍTULO 2
 
@@ -476,17 +480,19 @@
 
 [Artigo 123.º — Posições em risco sobre a carteira de retalho](artigo-0123.md)
 
+[Artigo 123.º-A — Posições em risco com desfasamento entre moedas](artigo-0123-a.md)
+
 [Artigo 124.º — Posições em risco garantidas por hipotecas sobre bens imóveis](artigo-0124.md)
 
-[Artigo 125.º — Posições em risco plena e integralmente garantidas por hipotecas sobre bens imóveis destinados à habitação](artigo-0125.md)
+[Artigo 125.º — Posições em risco garantidas por hipotecas sobre bens imóveis destinados a habitação](artigo-0125.md)
 
-[Artigo 126.º — Posições em risco plena e integralmente garantidas por hipotecas sobre bens imóveis com fins comerciais](artigo-0126.md)
+[Artigo 126.º — Posições em risco garantidas por hipotecas sobre bens imóveis com fins comerciais](artigo-0126.md)
 
 [Artigo 126.º-A — Posições em risco sobre a aquisição de terrenos, a remodelação e a construção](artigo-0126-a.md)
 
 [Artigo 127.º — Posições em risco em situação de incumprimento](artigo-0127.md)
 
-[Artigo 128.º — Elementos associados a riscos particularmente elevados](artigo-0128.md)
+[Artigo 128.º — Posições em risco sobre títulos de dívida subordinados](artigo-0128.md)
 
 [Artigo 129.º — Posições em risco sob a forma de obrigações cobertas](artigo-0129.md)
 
@@ -584,11 +590,11 @@
 
 ### Cálculo dos montantes das posições ponderadas pelo risco para efeitos do risco de crédito
 
-[Artigo 153.º — Montantes das posições ponderadas pelo risco para posições em risco sobre empresas, instituições, administrações centrais e bancos centrais](artigo-0153.md)
+[Artigo 153.º](artigo-0153.md)
+
+[Montantes das posições ponderadas pelo risco para as posições em risco sobre administrações centrais e bancos centrais, as posições em risco sobre administrações regionais, autoridades locais e entidades do setor público, as posições em risco sobre instituições e as posições em risco sobre empresas](montantes-das-posicoes-ponderadas-pelo-risco-para-as-posicoe.md)
 
 [Artigo 154.º — Montantes das posições ponderadas pelo risco sobre a carteira de retalho](artigo-0154.md)
-
-[Artigo 155.º — Montantes das posições ponderadas pelo risco sobre ações](artigo-0155.md)
 
 [Artigo 156.º — Montantes das posições ponderadas pelo risco sobre outros ativos que não sejam obrigações de crédito](artigo-0156.md)
 
@@ -604,15 +610,21 @@
 
 [Artigo 158.º — Tratamento por tipo de risco](artigo-0158.md)
 
-[Artigo 159.º — Tratamento dos montantes das perdas esperadas](artigo-0159.md)
+[Artigo 159.º — Tratamento dos montantes das perdas esperadas, do défice IRB e do excesso IRB](artigo-0159.md)
 
 ## Secção 4
 
 ### PD, LGD e prazo de Vencimento
 
+## Subsecção -1
+
+### Posições em risco cobertas por garantias prestadas por administrações centrais e por bancos centrais dos Estados-Membros ou pelo BCE
+
+[Artigo 159.º-A — Não aplicação dos limites mínimos dos parâmetros PD, LGD e CCF](artigo-0159-a.md)
+
 ## Subsecção 1
 
-### Posições em risco sobre empresas, instituições e administrações centrais e bancos centrais
+### Posições em risco sobre empresas, instituições, administrações centrais e bancos centrais, administrações regionais, autoridades locais e entidades do setor público
 
 [Artigo 160.º — Probabilidade de incumprimento (PD)](artigo-0160.md)
 
@@ -628,19 +640,13 @@
 
 [Artigo 164.º — Perda dado o incumprimento (LGD)](artigo-0164.md)
 
-## Subsecção 3
-
-### Posições em risco sobre ações sujeitas ao método PD/LGD
-
-[Artigo 165.º — Posições em risco sobre ações sujeitas ao método PD/LGD](artigo-0165.md)
-
 ## Secção 5
 
 ### Valor da posição em risco
 
-[Artigo 166.º — Posições em risco sobre empresas, instituições, administrações centrais e bancos centrais e posições em risco sobre a carteira de retalho](artigo-0166.md)
+[Artigo 166.º](artigo-0166.md)
 
-[Artigo 167.º — Posições em risco sobre ações](artigo-0167.md)
+[Posições em risco sobre empresas, instituições, administrações centrais e bancos centrais, governos regionais, autoridades locais e entidades do setor público e posições em risco sobre a carteira de retalho](posicoes-em-risco-sobre-empresas-instituicoes-administracoes.md)
 
 [Artigo 168.º — Outros ativos que não sejam obrigações de crédito](artigo-0168.md)
 
@@ -674,7 +680,9 @@
 
 ### Quantificação dos Riscos
 
-[Artigo 178.º — Incumprimento do devedor](artigo-0178.md)
+[Artigo 178.º](artigo-0178.md)
+
+[Incumprimento do devedor ou da linha de crédito](incumprimento-do-devedor-ou-da-linha-de-credito.md)
 
 [Artigo 179.º — Requisitos gerais em matéria de estimativas](artigo-0179.md)
 
@@ -684,7 +692,9 @@
 
 [Artigo 182.º — Requisitos específicos aplicáveis às estimativas próprias dos fatores de conversão](artigo-0182.md)
 
-[Artigo 183.º — Requisitos de avaliação do efeito das garantias e dos derivados de crédito aplicáveis às posições em risco sobre empresas, instituições e administrações centrais e bancos centrais quando sejam utilizadas estimativas próprias de LGD e às posições em risco sobre a carteira de retalho](artigo-0183.md)
+[Artigo 183.º](artigo-0183.md)
+
+[Requisitos de avaliação do efeito da proteção pessoal de crédito aplicáveis às posições em risco sobre administrações centrais e bancos centrais, às posições em risco sobre administrações regionais, autoridades locais e entidades do setor público, às posições em risco sobre empresas, quando sejam utilizadas estimativas próprias de LGD, e às posições em risco sobre a carteira de retalho](requisitos-de-avaliacao-do-efeito-da-protecao-pessoal-de-cre.md)
 
 [Artigo 184.º — Requisitos aplicáveis aos montantes a receber adquiridos](artigo-0184.md)
 
@@ -693,16 +703,6 @@
 ### Validação das estimativas internas
 
 [Artigo 185.º — Validação das estimativas internas](artigo-0185.md)
-
-## Subsecção 4
-
-### Requisitos para as posições em risco sobre ações no Âmbito do método de Modelos Internos
-
-[Artigo 186.º — Requisitos de fundos próprios e quantificação do risco](artigo-0186.md)
-
-[Artigo 187.º — Processo e controlos em matéria de gestão dos riscos](artigo-0187.md)
-
-[Artigo 188.º — Validação e documentação](artigo-0188.md)
 
 ## Subsecção 5
 
@@ -754,8 +754,6 @@
 
 [Artigo 201.º — Elegibilidade dos prestadores de proteção no âmbito de todos os métodos](artigo-0201.md)
 
-[Artigo 202.º — Elegibilidade dos prestadores de proteção no âmbito do Método IRB aos quais pode ser aplicado o tratamento estabelecido no artigo 153.º, n.º 3](artigo-0202.md)
-
 [Artigo 203.º — Elegibilidade das garantias como proteção pessoal de crédito](artigo-0203.md)
 
 ## Subsecção 3
@@ -802,8 +800,6 @@
 
 [Artigo 216.º — Requisitos adicionais para os derivados de crédito](artigo-0216.md)
 
-[Artigo 217.º — Requisitos para a aplicação do tratamento previsto no artigo 153.º, n.º 3](artigo-0217.md)
-
 ## Secção 4
 
 ### Cálculo dos efeitos da redução do risco de crédito
@@ -816,7 +812,9 @@
 
 [Artigo 219.º — Compensação entre elementos patrimoniais](artigo-0219.md)
 
-[Artigo 220.º — Utilização do Método dos Ajustamentos de Volatilidade Regulamentares ou do Método de Ajustamentos de Volatilidade baseado em Estimativas Próprias em acordos-quadro de compensação](artigo-0220.md)
+[Artigo 220.º](artigo-0220.md)
+
+[Utilização do Método dos Ajustamentos de Volatilidade Regulamentares em acordos-quadro de compensação](utilizacao-do-metodo-dos-ajustamentos-de-volatilidade-regula.md)
 
 [Artigo 221.º — Utilização do Método dos Modelos Internos em acordos-quadro de compensação](artigo-0221.md)
 
@@ -826,19 +824,19 @@
 
 [Artigo 224.º — Ajustamento de volatilidade regulamentar de acordo com o Método Integral sobre Cauções Financeiras](artigo-0224.md)
 
-[Artigo 225.º — Estimativas próprias dos ajustamentos de volatilidade no âmbito do Método Integral sobre Cauções Financeiras](artigo-0225.md)
-
 [Artigo 226.º — Majoração dos ajustamentos de volatilidade no âmbito do Método Integral sobre Cauções Financeiras](artigo-0226.md)
 
 [Artigo 227.º — Condições de aplicação de um ajustamento de volatilidade de 0 % no âmbito do Método Integral sobre Cauções Financeiras](artigo-0227.md)
 
-[Artigo 228.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas no âmbito do Método Integral sobre Cauções Financeiras](artigo-0228.md)
+[Artigo 228.º — Cálculo dos montantes das posições ponderadas pelo risco no âmbito do Método Integral sobre Cauções Financeiras para as posições em risco tratadas de acordo com o Método Padrão](artigo-0228.md)
 
-[Artigo 229.º — Princípios de avaliação de outras cauções elegíveis no âmbito do Método IRB](artigo-0229.md)
+[Artigo 229.º](artigo-0229.md)
 
-[Artigo 230.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas para outras cauções elegíveis no âmbito do Método IRB](artigo-0230.md)
+[Princípios de avaliação das cauções elegíveis que não sejam cauções financeiras](principios-de-avaliacao-das-caucoes-elegiveis-que-nao-sejam.md)
 
-[Artigo 231.º — Cálculo dos montantes das posições ponderadas pelo risco e das perdas esperadas no caso de conjuntos de cauções mistas](artigo-0231.md)
+[Artigo 230.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas para uma posição em risco com proteção real de crédito elegível no âmbito do Método IRB](artigo-0230.md)
+
+[Artigo 231.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas no caso de conjuntos de proteções reais de crédito elegíveis para uma posição em risco tratada de acordo com o Método IRB](artigo-0231.md)
 
 [Artigo 232.º — Outras formas de proteção real de crédito](artigo-0232.md)
 
@@ -850,9 +848,15 @@
 
 [Artigo 234.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas em caso de proteção parcial e divisão em tranches](artigo-0234.md)
 
-[Artigo 235.º — Cálculo dos montantes das posições ponderadas pelo risco no âmbito do Método Padrão](artigo-0235.md)
+[Artigo 235.º](artigo-0235.md)
 
-[Artigo 236.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas no âmbito do Método IRB](artigo-0236.md)
+[Cálculo dos montantes das posições ponderadas pelo risco no âmbito do método de substituição quando a posição em risco garantida é tratada pelo Método Padrão](calculo-dos-montantes-das-posicoes-ponderadas-pelo-risco-no.md)
+
+[Artigo 235.º-A — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas no âmbito do método de substituição quando a posição em risco garantida é tratada no âmbito do Método IRB e uma posição em risco direta comparável sobre o prestador da proteção é tratada de acordo com o Método Padrão](artigo-0235-a.md)
+
+[Artigo 236.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas no âmbito do método de substituição quando a posição em risco garantida é tratada no âmbito do Método IRB sem utilizar estimativas próprias de LGD e uma posição em risco direta comparável sobre o prestador da proteção é tratada de acordo com o Método IRB](artigo-0236.md)
+
+[Artigo 236.º-A — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas no âmbito do método de substituição quando a posição em risco garantida é tratada no âmbito do Método IRB utilizando estimativas próprias de LGD e uma posição em risco direta comparável sobre o prestador da proteção é tratada de acordo com o Método IRB](artigo-0236-a.md)
 
 ## Secção 5
 
@@ -863,14 +867,6 @@
 [Artigo 238.º — Prazo de vencimento da proteção de crédito](artigo-0238.md)
 
 [Artigo 239.º — Avaliação da proteção](artigo-0239.md)
-
-## Secção 6
-
-### Técnicas de redução do risco de crédito baseadas num cabaz de instrumentos
-
-[Artigo 240.º — Derivados de crédito do tipo "primeiro incumprimento" (first-to-default)](artigo-0240.md)
-
-[Artigo 241.º — Derivados de crédito do tipo 'n-ésimo incumprimento' (nth-to-default)](artigo-0241.md)
 
 ## CAPÍTULO 5
 
@@ -1002,7 +998,9 @@
 
 [Artigo 273.º-A — Condições para a utilização de métodos simplificados no cálculo do valor da posição em risco](artigo-0273-a.md)
 
-[Artigo 273.º-B — Incumprimento das condições de utilização de métodos simplificados no cálculo do valor da posição em risco dos derivados](artigo-0273-b.md)
+[Artigo 273.º-B](artigo-0273-b.md)
+
+[Incumprimento das condições de utilização de métodos simplificados no cálculo do valor da posição em risco dos derivados e do método simplificado no cálculo dos requisitos de fundos próprios para risco de CVA](incumprimento-das-condicoes-de-utilizacao-de-metodos-simplif.md)
 
 ## Secção 3
 
@@ -1130,51 +1128,41 @@
 
 ## TÍTULO III
 
-### REQUISITOS DE FUNDOS PRÓPRIOS PARA RISCO OPERACIONAL
+### REQUISITO DE FUNDOS PRÓPRIOS PARA RISCO OPERACIONAL
 
 ## CAPÍTULO 1
 
-### Princípios gerais que regem a utilização dos diferentes métodos
+### CÁLCULO DO REQUISITO DE FUNDOS PRÓPRIOS PARA RISCO OPERACIONAL
 
-[Artigo 312.º — Autorização e notificação](artigo-0312.md)
+[Artigo 311.º-A — Definições](artigo-0311-a.md)
 
-[Artigo 313.º — Retorno à utilização de métodos menos sofisticados](artigo-0313.md)
+[Artigo 312.º — Requisito de fundos próprios para risco operacional](artigo-0312.md)
 
-[Artigo 314.º — Utilização combinada de métodos](artigo-0314.md)
+[Artigo 313.º — Componente do indicador de atividade](artigo-0313.md)
+
+[Artigo 314.º — Indicador de atividade](artigo-0314.md)
+
+[Artigo 315.º — Ajustamentos do indicador de atividade](artigo-0315.md)
 
 ## CAPÍTULO 2
 
-### Método do Indicador Básico
+### RECOLHA DE DADOS E GOVERNAÇÃO
 
-[Artigo 315.º — Requisitos de fundos próprios](artigo-0315.md)
+[Artigo 316.º — Cálculo da perda anual por risco operacional](artigo-0316.md)
 
-[Artigo 316.º — Indicador relevante](artigo-0316.md)
+[Artigo 317.º — Conjunto de dados relativos a perdas](artigo-0317.md)
 
-[Quadro 1](quadro-1.md)
+[Artigo 318.º — Cálculo da perda líquida e da perda bruta](artigo-0318.md)
 
-## CAPÍTULO 3
-
-### Método Padrão
-
-[Artigo 317.º — Requisitos de fundos próprios](artigo-0317.md)
-
-[Artigo 318.º — Princípios de mapeamento por segmentos de atividade](artigo-0318.md)
-
-[Artigo 319.º — Método Padrão Alternativo](artigo-0319.md)
+[Artigo 319.º — Limiares aplicáveis aos dados relativos a perdas](artigo-0319.md)
 
 [Artigo 320.º — Exclusão de perdas](artigo-0320.md)
 
-## CAPÍTULO 4
+[Artigo 321.º — Inclusão das perdas decorrentes de entidades ou atividades resultantes de fusão ou aquisição](artigo-0321.md)
 
-### Métodos de Medição Avançada
+[Artigo 322.º — Exaustividade, exatidão e qualidade dos dados relativos a perdas](artigo-0322.md)
 
-[Artigo 321.º — Critérios qualitativos](artigo-0321.md)
-
-[Artigo 322.º — Critérios quantitativos](artigo-0322.md)
-
-[Artigo 323.º — Impacto dos seguros e de outros mecanismos de transferência de risco](artigo-0323.md)
-
-[Artigo 324.º — Classificação dos tipos de eventos de risco](artigo-0324.md)
+[Artigo 323.º — Quadro de gestão do risco operacional](artigo-0323.md)
 
 ## TÍTULO IV
 
@@ -1186,7 +1174,9 @@
 
 [Artigo 325.º — Métodos para calcular os requisitos de fundos próprios para risco de mercado](artigo-0325.md)
 
-[Artigo 325.º-A — Isenções dos requisitos de reporte específicos para risco de mercado](artigo-0325-a.md)
+[Artigo 325.º-A](artigo-0325-a.md)
+
+[Condições de utilização do método padrão simplificado](condicoes-de-utilizacao-do-metodo-padrao-simplificado.md)
 
 [Artigo 325.º-B — Autorização para requisitos consolidados](artigo-0325-b.md)
 
@@ -1198,7 +1188,9 @@
 
 ### Disposições gerais
 
-[Artigo 325.º-C — Âmbito e estrutura do método padrão alternativo](artigo-0325-c.md)
+[Artigo 325.º-C](artigo-0325-c.md)
+
+[Âmbito, estrutura e requisitos qualitativos do método padrão alternativo](ambito-estrutura-e-requisitos-qualitativos-do-metodo-padrao.md)
 
 ## Secção 2
 
@@ -1434,7 +1426,7 @@
 
 [Artigo 337.º — Requisitos de fundos próprios para instrumentos de titularização](artigo-0337.md)
 
-[Artigo 338.º — Requisitos de fundos próprios para a carteira de negociação de correlação](artigo-0338.md)
+[Artigo 338.º — Requisito de fundos próprios para a carteira de negociação de correlação](artigo-0338.md)
 
 ## Subsecção 2
 
@@ -1484,7 +1476,7 @@
 
 ### Requisitos de fundos próprios para risco cambial
 
-[Artigo 351.º — Critérios "de minimis" e ponderação para risco cambial](artigo-0351.md)
+[Artigo 351.º — Critérios de minimis e ponderação para risco cambial](artigo-0351.md)
 
 [Artigo 352.º — Cálculo da posição líquida global em divisas](artigo-0352.md)
 
@@ -1510,62 +1502,6 @@
 
 [Artigo 361.º — Método Alargado da Escala de Prazos de Vencimento](artigo-0361.md)
 
-## CAPÍTULO 5
-
-### Utilização de modelos internos para o cálculo dos requisitos de fundos próprios
-
-## Secção 1
-
-### Autorização e requisitos de fundos próprios
-
-[Artigo 362.º — Riscos gerais e específicos](artigo-0362.md)
-
-[Artigo 363.º — Autorização para a utilização de modelos internos](artigo-0363.md)
-
-[Artigo 364.º — Requisitos de fundos próprios para modelos internos](artigo-0364.md)
-
-## Secção 2
-
-### Requisitos gerais
-
-[Artigo 365.º — Cálculo do VaR e do VaR em situação de esforço](artigo-0365.md)
-
-[Artigo 366.º — Verificações regulamentares a posteriori e fatores de multiplicação](artigo-0366.md)
-
-[Artigo 367.º — Requisitos em matéria de medição de riscos](artigo-0367.md)
-
-[Artigo 368.º — Requisitos qualitativos](artigo-0368.md)
-
-[Artigo 369.º — Validação interna](artigo-0369.md)
-
-## Secção 3
-
-### Requisitos respeitantes à modelização do risco específico
-
-[Artigo 370.º — Requisitos aplicáveis à modelização do risco específico](artigo-0370.md)
-
-[Artigo 371.º — Exclusões para modelos de risco específico](artigo-0371.md)
-
-## Secção 4
-
-### Modelo interno para riscos adicionais de incumprimento e de migração
-
-[Artigo 372.º — Requisito de dispor de um modelo interno IRC](artigo-0372.md)
-
-[Artigo 373.º — Âmbito do modelo interno IRC](artigo-0373.md)
-
-[Artigo 374.º — Parâmetros do modelo interno IRC](artigo-0374.md)
-
-[Artigo 375.º — Reconhecimento de coberturas no modelo interno IRC](artigo-0375.md)
-
-[Artigo 376.º — Requisitos específicos aplicáveis ao modelo interno IRC](artigo-0376.md)
-
-## Secção 5
-
-### Modelo interno para negociação de correlação
-
-[Artigo 377.º — Requisitos aplicáveis a um modelo interno para negociação de correlação](artigo-0377.md)
-
 ## TÍTULO V
 
 ### REQUISITOS DE FUNDOS PRÓPRIOS PARA RISCO DE LIQUIDAÇÃO
@@ -1584,13 +1520,63 @@
 
 [Artigo 382.º — Âmbito de aplicação](artigo-0382.md)
 
-[Artigo 383.º — Método avançado](artigo-0383.md)
+[Artigo 382.º-A — Métodos para calcular os requisitos de fundos próprios para risco de CVA](artigo-0382-a.md)
+
+[Artigo 383.º — Método padrão](artigo-0383.md)
 
 [Artigo 383.º-A — Modelo de CVA regulamentar](artigo-0383-a.md)
 
-[Artigo 384.º — Método Padrão](artigo-0384.md)
+[Artigo 383.º-B — Requisitos de fundos próprios para riscos delta e vega](artigo-0383-b.md)
 
-[Artigo 385.º — Alternativa à utilização dos métodos CVA para o cálculo dos requisitos de fundos próprios](artigo-0385.md)
+[Artigo 383.º-C — Fatores de risco de taxa de juro](artigo-0383-c.md)
+
+[Artigo 383.º-D — Fatores de risco cambial](artigo-0383-d.md)
+
+[Artigo 383.º-E — Fatores de risco de spread de crédito de contraparte](artigo-0383-e.md)
+
+[Artigo 383.º-F — Fatores de risco de spread de crédito de referência](artigo-0383-f.md)
+
+[Artigo 383.º-G — Fatores de risco de títulos de capital](artigo-0383-g.md)
+
+[Artigo 383.º-H — Fatores de risco de mercadorias](artigo-0383-h.md)
+
+[Artigo 383.º-I — Sensibilidades ao risco delta](artigo-0383-i.md)
+
+[Artigo 383.º-J — Sensibilidades ao risco vega](artigo-0383-j.md)
+
+[Artigo 383.º-K — Ponderadores de risco para risco de taxa de juro](artigo-0383-k.md)
+
+[Artigo 383.º-L — Correlações intraescalão para risco de taxa de juro](artigo-0383-l.md)
+
+[Artigo 383.º-M — Correlações entre escalões para risco de taxa de juro](artigo-0383-m.md)
+
+[Artigo 383.º-N — Ponderadores de risco para risco cambial](artigo-0383-n.md)
+
+[Artigo 383.º-O — Correlações para risco cambial](artigo-0383-o.md)
+
+[Artigo 383.º-P — Ponderadores de risco para risco de spread de crédito de contraparte](artigo-0383-p.md)
+
+[Artigo 383.º-Q — Correlações intraescalão para risco de spread de crédito de contraparte](artigo-0383-q.md)
+
+[Artigo 383.º-R — Correlações entre escalões para risco de spread de crédito de contraparte](artigo-0383-r.md)
+
+[Artigo 383.º-S — Ponderadores de risco para risco de spread de crédito de referência](artigo-0383-s.md)
+
+[Artigo 383.º-T — Correlações intraescalão para risco de spread de crédito de referência](artigo-0383-t.md)
+
+[Artigo 383.º-U — Correlação entre escalões para risco de spread de crédito de referência](artigo-0383-u.md)
+
+[Artigo 383.º-V — Escalões de ponderadores de risco para risco de títulos de capital](artigo-0383-v.md)
+
+[Artigo 383.º-W — Correlações entre escalões para risco de títulos de capital](artigo-0383-w.md)
+
+[Artigo 383.º-X — Escalões de ponderadores de risco para risco de mercadorias](artigo-0383-x.md)
+
+[Artigo 383.º-Z — Correlações entre escalões para risco de mercadorias](artigo-0383-z.md)
+
+[Artigo 384.º — Método básico](artigo-0384.md)
+
+[Artigo 385.º — Método simplificado](artigo-0385.md)
 
 [Artigo 386.º — Coberturas elegíveis](artigo-0386.md)
 
@@ -1878,8 +1864,6 @@
 
 [Artigo 430.º-A — Obrigações específicas em matéria de reporte](artigo-0430-a.md)
 
-[Artigo 430.º-B — Requisitos de reporte específicos para risco de mercado](artigo-0430-b.md)
-
 [Artigo 430.º-C — Relatório de viabilidade sobre o sistema integrado de reporte](artigo-0430-c.md)
 
 ## PARTE VIII
@@ -1936,9 +1920,11 @@
 
 [Artigo 444.º — Divulgação da utilização do método padrão](artigo-0444.md)
 
-[Artigo 445.º — Divulgação da exposição a risco de mercado](artigo-0445.md)
+[Artigo 445.º — Divulgação das posições em risco de mercado de acordo com o método padrão](artigo-0445.md)
 
-[Artigo 446.º — Divulgação da gestão do risco operacional](artigo-0446.md)
+[Artigo 445.º-A — Divulgação do risco de CVA](artigo-0445-a.md)
+
+[Artigo 446.º — Divulgação do risco operacional](artigo-0446.md)
 
 [Artigo 447.º — Divulgação dos indicadores de base](artigo-0447.md)
 
@@ -1947,6 +1933,8 @@
 [Artigo 449.º — Divulgação das posições em risco sobre posições de titularização](artigo-0449.md)
 
 [Artigo 449.º-A — Divulgação dos riscos ambientais, sociais e de governação (riscos ASG)](artigo-0449-a.md)
+
+[Artigo 449.º-B — Divulgação da posição em risco agregada sobre entidades do sistema bancário paralelo](artigo-0449-b.md)
 
 [Artigo 450.º — Divulgação da política de remuneração](artigo-0450.md)
 
@@ -1966,7 +1954,7 @@
 
 [Artigo 454.º — Divulgação da utilização dos Métodos de Medição Avançada para risco operacional](artigo-0454.md)
 
-[Artigo 455.º — Utilização de modelos internos de risco de mercado](artigo-0455.md)
+[Artigo 455.º — Utilização de modelos internos para o risco de mercado](artigo-0455.md)
 
 ## PARTE IX
 
@@ -2008,7 +1996,7 @@
 
 ### Requisitos de fundos próprios
 
-[Artigo 465.º — Requisitos de fundos próprios](artigo-0465.md)
+[Artigo 465.º — Disposições transitórias relativas ao limite mínimo do montante total das posições em risco («output floor»)](artigo-0465.md)
 
 [Artigo 466.º — Aplicação pela primeira vez das normas internacionais de relato financeiro (IFRS)](artigo-0466.md)
 
@@ -2144,11 +2132,25 @@
 
 [Artigo 494.º-C — Salvaguarda de direitos adquiridos das posições de titularização de grau hierárquico mais elevado](artigo-0494-c.md)
 
-[Artigo 495.º — Tratamento de posições em risco sobre ações de acordo com o Método IRB](artigo-0495.md)
+[Artigo 494.º-D — Retorno a métodos menos sofisticados](artigo-0494-d.md)
+
+[Artigo 495.º — Tratamento das posições em risco sobre ações de acordo com o Método IRB](artigo-0495.md)
+
+[Artigo 495.º-A — Disposições transitórias aplicáveis às posições em risco sobre ações](artigo-0495-a.md)
 
 [Artigo 495.º-B — Disposições transitórias aplicáveis às posições em risco sobre empréstimos especializados](artigo-0495-b.md)
 
 [Artigo 495.º-C — Disposições transitórias aplicáveis às posições em risco sobre operações de locação como técnica de redução do risco de crédito](artigo-0495-c.md)
+
+[Artigo 495.º-D — Disposições transitórias aplicáveis aos compromissos incondicionalmente canceláveis](artigo-0495-d.md)
+
+[Artigo 495.º-E — Disposições transitórias aplicáveis às notações das instituições atribuídas por ECAI](artigo-0495-e.md)
+
+[Artigo 495.º-F — Disposições transitórias aplicáveis aos requisitos de reavaliação de bens imóveis](artigo-0495-f.md)
+
+[Artigo 495.º-G — Disposições transitórias aplicáveis a determinados regimes de garantia pública](artigo-0495-g.md)
+
+[Artigo 495.º-H — Disposições transitórias aplicáveis à utilização do método alternativo dos modelos internos para risco de mercado](artigo-0495-h.md)
 
 [Artigo 497.º — Requisitos de fundos próprios para posições em risco sobre contrapartes centrais](artigo-0497.md)
 
@@ -2162,7 +2164,7 @@
 
 [Artigo 500.º-B — Exclusão temporária de determinadas posições em risco sobre bancos centrais da medida de exposição total tendo em conta a pandemia COVID-19](artigo-0500-b.md)
 
-[Artigo 500.º-C — Exclusão dos excessos a partir do cálculo do fator adicional da verificação a posteriori tendo em conta a pandemia COVID-19](artigo-0500-c.md)
+[Artigo 500.º-C — Exclusão dos excessos a partir do cálculo do fator adicional da verificação a posteriori tendo em conta a pandemia de COVID-19](artigo-0500-c.md)
 
 [Artigo 500.º-D — Cálculo temporário do valor da posição em risco das compras e vendas normalizadas por liquidar tendo em conta a pandemia COVID-19](artigo-0500-d.md)
 
@@ -2188,13 +2190,17 @@
 
 [Artigo 504.º-A — Participações em instrumentos de passivos elegíveis](artigo-0504-a.md)
 
-[Artigo 505.º — Revisão do financiamento de longo prazo](artigo-0505.md)
+[Artigo 505.º — Revisão do financiamento agrícola](artigo-0505.md)
 
 [Artigo 506.º — Risco de crédito — seguros de crédito](artigo-0506.md)
 
 [Artigo 506.º-A — OIC com uma carteira subjacente de obrigações soberanas da área do euro](artigo-0506-a.md)
 
 [Artigo 506.º-B — Titularizações de NPE](artigo-0506-b.md)
+
+[Artigo 506.º-C — Risco de crédito — interação entre as reduções dos fundos próprios principais de nível 1 e os parâmetros de risco de crédito](artigo-0506-c.md)
+
+[Artigo 506.º-D — Tratamento prudencial da titularização](artigo-0506-d.md)
 
 [Artigo 506.º-E — Reconhecimento da proteção pessoal de crédito com limites máximos ou mínimos](artigo-0506-e.md)
 
@@ -2216,7 +2222,7 @@
 
 [Artigo 514.º — Método de cálculo do valor da posição em risco das operações sobre derivados](artigo-0514.md)
 
-[Artigo 515 — Fiscalização e avaliação](artigo-0515.md)
+[Artigo 515.º — Fiscalização e avaliação](artigo-0515.md)
 
 [Artigo 516.º — Financiamento de longo prazo](artigo-0516.md)
 
@@ -2258,6 +2264,8 @@
 
 [Cálculos e reporte para efeitos do Regulamento (UE) n.º 575/2013](calculos-e-reporte-para-efeitos-do-regulamento-ue-n-o-575-20.md)
 
+[Artigo 520.º-A — Aplicação dos requisitos de fundos próprios para o risco de mercado](artigo-0520-a.md)
+
 ## PARTE XI
 
 ### DISPOSIÇÕES FINAIS
@@ -2280,80 +2288,90 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
+> ([^1^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0001)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformes para a resolução de instituições de crédito e de certas empresas de investimento no quadro de um Mecanismo Único de Resolução e de um Fundo Único de Resolução bancária e que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0002)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformes para a resolução de instituições de crédito e de certas empresas de investimento no quadro de um Mecanismo Único de Resolução e de um Fundo Único de Resolução bancária e que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
+> ([^3^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0003)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013, (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0004)) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013, (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à supervisão prudencial das empresas de investimento e que altera as Diretivas 2002/878/CE, 2009/65/CE, 2013/36/UE, 2014/ 59/ UE e 2014/65/UE (JO L 314 de 5.12.2019, p. 64).
+> ([^5^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0005)) Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à supervisão prudencial das empresas de investimento e que altera as Diretivas 2002/878/CE, 2009/65/CE, 2013/36/UE, 2014/ 59/ UE e 2014/65/UE (JO L 314 de 5.12.2019, p. 64).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^6^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0006)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 335 de 17.12.2009, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0007)) JO L 335 de 17.12.2009, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^8^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0008)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0009)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada e que altera as Diretivas 2009/65/CE, 2009/138/CE, 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
+> ([^10^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0010)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada e que altera as Diretivas 2009/65/CE, 2009/138/CE, 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010 e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
+> ([^11^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0011)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0012)) JO L 302 de 17.11.2009, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0012)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^13^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0013)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
+> ([^14^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0014)) Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho, de 18 de junho de 2020, relativo ao estabelecimento de um regime para a promoção do investimento sustentável, e que altera o Regulamento (UE) 2019/2088 (JO L 198 de 22.6.2020, p. 13).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho, de 31 de maio de 2023, relativo aos mercados de criptoativos e que altera os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 1095/2010 e as Diretivas 2013/36/UE e (UE) 2019/1937 (JO L 150 de 9.6.2023, p. 40).
+> ([^15^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0015)) JO L 302 de 17.11.2009, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173 de 12.6.2014, p. 149).
+> ([^16^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0016)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
+> ([^17^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0017)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Regulamento (UE) 2019/1238 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo a um Produto Individual de Reforma Pan-Europeu (PEPP) (JO L 198 de 25.7.2019, p. 1).
+> ([^18^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0018)) Regulamento de Execução (UE) 2021/637 da Comissão, de 15 de março de 2021, que estabelece normas técnicas de execução no que diz respeito à divulgação pública, pelas instituições, das informações referidas na parte VIII, títulos II e III, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, e que revoga o Regulamento de Execução (UE) n.º 1423/2013 da Comissão, o Regulamento Delegado (UE) 2015/1555 da Comissão, o Regulamento de Execução (UE) 2016/200 da Comissão e o Regulamento Delegado (UE) 2017/2295 da Comissão (JO L 136 de 21.4.2021, p. 1).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Regulamento (CE) n.º 883/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à coordenação dos sistemas de segurança social (JO L 166 de 30.4.2004, p. 1).
+> ([^19^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0019)) Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 e que altera o Regulamento (CEE) n.º 3037/90 do Conselho, assim como certos regulamentos CE relativos a domínios estatísticos específicos (JO L 393 de 30.12.2006, p. 1).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0020)) Regulamento (CE) n.º 987/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, que estabelece as modalidades de aplicação do Regulamento (CE) n.º 883/2004 relativo à coordenação dos sistemas de segurança social (JO L 284 de 30.10.2009, p. 1).
+> ([^20^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0020)) Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho, de 31 de maio de 2023, relativo aos mercados de criptoativos e que altera os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 1095/2010 e as Diretivas 2013/36/UE e (UE) 2019/1937 (JO L 150 de 9.6.2023, p. 40).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0021)) Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à melhoria da liquidação de valores mobiliários na União Europeia e nas centrais de depósito de títulos e que altera as Diretivas 98/26/CE e 2014/65/UE e o Regulamento (UE) n.º 236/2012 (JO L 257 de 28.8.2014, p. 1).
+> ([^21^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0021)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173 de 12.6.2014, p. 149).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0022)) JO L 331 de 15.12.2010, p. 48.
+> ([^22^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0022)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0023)) JO L 331 de 15.12.2010, p. 84.
+> ([^23^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0023)) Regulamento (UE) 2019/1238 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo a um Produto Individual de Reforma Pan-Europeu (PEPP) (JO L 198 de 25.7.2019, p. 1).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0024)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173 de 12.6.2014, p. 149).
+> ([^24^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0024)) Regulamento (CE) n.º 883/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à coordenação dos sistemas de segurança social (JO L 166 de 30.4.2004, p. 1).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0025)) Diretiva 98/26/CE do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários (JO L 166 de 11.6.1998, p. 45).
+> ([^25^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0025)) Regulamento (CE) n.º 987/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, que estabelece as modalidades de aplicação do Regulamento (CE) n.º 883/2004 relativo à coordenação dos sistemas de segurança social (JO L 284 de 30.10.2009, p. 1).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0027)) JO L 250 de 2.10.2003, p.10.
+> ([^26^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0026)) Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à melhoria da liquidação de valores mobiliários na União Europeia e nas centrais de depósito de títulos e que altera as Diretivas 98/26/CE e 2014/65/UE e o Regulamento (UE) n.º 236/2012 (JO L 257 de 28.8.2014, p. 1).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0028)) Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à emissão de obrigações cobertas e à supervisão pública dessas obrigações e que altera as Diretivas 2009/65/CE e 2014/59/UE (JO L 328 de 18.12.2019, p. 29).
+> ([^27^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0027)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0029)) Regulamento de Execução (UE) 2021/451 da Comissão, de 17 de dezembro de 2020, que estabelece normas técnicas de execução para a aplicação do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho no que respeita ao relato para fins de supervisão das instituições e revoga o Regulamento de Execução (UE) n.º 680/2014 (JO L 97 de 19.3.2021, p. 1).;
+> ([^28^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0028)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0030)) JO L 135 de 31.5.1994, p. 5.
+> ([^29^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0029)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173 de 12.6.2014, p. 149).
 
-> ([^30^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0031)) Diretiva 2008/48/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2008, relativa a contratos de crédito aos consumidores e que revoga a Diretiva 87/102/CEE do Conselho (JO L 133 de 22.5.2008, p. 66).
+> ([^30^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0030)) Diretiva 98/26/CE do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários (JO L 166 de 11.6.1998, p. 45).
 
-> ([^31^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0032)) Regulamento de Execução (UE) n.º 680/2014 da Comissão, de 16 de abril de 2014, que estabelece normas técnicas de execução no que diz respeito ao relato para fins de supervisão das instituições de acordo com o Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho (JO L 191 de 28.6.2014, p. 1).
+> ([^31^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0032)) JO L 250 de 2.10.2003, p.10.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0033)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
+> ([^32^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0033)) Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à emissão de obrigações cobertas e à supervisão pública dessas obrigações e que altera as Diretivas 2009/65/CE e 2014/59/UE (JO L 328 de 18.12.2019, p. 29).
 
-> ([^33^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0034)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^33^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0034)) Regulamento de Execução (UE) 2021/451 da Comissão, de 17 de dezembro de 2020, que estabelece normas técnicas de execução para a aplicação do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho no que respeita ao relato para fins de supervisão das instituições e revoga o Regulamento de Execução (UE) n.º 680/2014 (JO L 97 de 19.3.2021, p. 1).
 
-> ([^34^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0035)) JO L 3 de 7.1.2004, p. 36.
+> ([^34^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0035)) JO L 135 de 31.5.1994, p. 5.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0036)) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de Novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p. 1).
+> ([^35^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0036)) Diretiva 2008/48/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2008, relativa a contratos de crédito aos consumidores e que revoga a Diretiva 87/102/CEE do Conselho (JO L 133 de 22.5.2008, p. 66).
 
-> ([^36^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0037)) Regulamento (UE) n.º 1205/2011 da Comissão, de 22 de novembro de 2011, que altera o Regulamento (CE) n.º 1126/2008 que adota certas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, no que diz respeito à Norma Internacional de Relato Financeiro (IFRS) (JO L 305 de 23.11.2011, p.16).
+> ([^36^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0037)) Regulamento de Execução (UE) n.º 680/2014 da Comissão, de 16 de abril de 2014, que estabelece normas técnicas de execução no que diz respeito ao relato para fins de supervisão das instituições de acordo com o Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho (JO L 191 de 28.6.2014, p. 1).
 
-> ([^37^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0038)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
+> ([^37^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0038)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
 
-> ([^38^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0039)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
+> ([^38^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0039)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0040)) JO L 176 de 27.6.2013, p. 1.";
+> ([^39^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0040)) JO L 3 de 7.1.2004, p. 36.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0041)) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de Novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p. 1).
+
+> ([^41^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0042)) Regulamento (UE) n.º 1205/2011 da Comissão, de 22 de novembro de 2011, que altera o Regulamento (CE) n.º 1126/2008 que adota certas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, no que diz respeito à Norma Internacional de Relato Financeiro (IFRS) (JO L 305 de 23.11.2011, p.16).
+
+> ([^42^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0043)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
+
+> ([^43^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0044)) Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CE) n.º 834/2007 do Conselho (JO L 150 de 14.6.2018, p. 1).
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#src.E0045)) JO L 176 de 27.6.2013, p. 1.

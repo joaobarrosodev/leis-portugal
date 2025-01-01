@@ -4,9 +4,7 @@ As instituições podem usar, em vez das taxas a que se refere o artigo 359.º, 
 
 a) Realizem um volume significativo de operações sobre mercadorias;
 
-b) Tenham uma carteira devidamente diversificada de mercadorias;
-
-c) Ainda não se encontrem em condições de utilizar modelos internos para efeitos do cálculo dos requisitos de fundos próprios para risco de mercadorias.
+b) Tenham uma carteira devidamente diversificada de mercadorias.
 
 |  | Metais preciosos (exceto ouro) | Metais de base | Produtos agrícolas (perecíveis) | Outros produtos, incluindo produtos energéticos |
 | --- | --- | --- | --- | --- |
@@ -14,4 +12,4 @@ c) Ainda não se encontrem em condições de utilizar modelos internos para efei
 | Carry rate (taxa de reporte) (%) | 0,3 | 0,5 | 0,6 | 0,6 |
 | Outright rate (taxa final) (%) | 8 | 10 | 12 | 15 |
 
-As instituições notificam as autoridades competentes a utilização que fazem do presente artigo, demonstrando simultaneamente os esforços desenvolvidos para implementar um modelo interno para efeitos de cálculo dos requisitos de fundos próprios para risco de mercadorias.
+As instituições notificam as suas autoridades competentes da utilização que fazem do presente artigo.

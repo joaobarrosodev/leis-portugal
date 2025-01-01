@@ -2,11 +2,21 @@
 
 1. Quando existir uma avaliação de crédito relativamente a uma determinada emissão ou linha de crédito, em que se insere a posição em risco, essa avaliação de crédito é utilizada para determinar o ponderador de risco aplicável.
 
-2. Quando não existir uma avaliação de crédito diretamente aplicável a uma determinada posição em risco, mas existir uma avaliação de crédito relativamente a uma determinada emissão ou linha de crédito, em que não se insere a posição em risco, ou uma avaliação de crédito geral sobre o emitente, essa avaliação de crédito é utilizada num dos seguintes casos:
+2.
 
-a) Se corresponder a um ponderador de risco mais elevado do que sucederia caso contrário, e a posição em causa for considerada como tendo o mesmo grau de subordinação ou inferior, em todos os seus aspetos, por comparação com aquela emissão ou linha de crédito, ou por comparação com todos os créditos menos subordinados e não garantidos desse emitente, consoante o caso;
+Quando não existir uma avaliação de crédito diretamente aplicável a uma determinada posição em risco, mas existir uma avaliação de crédito relativamente a uma determinada emissão ou linha de crédito, em que não se insere a posição em risco, ou uma avaliação de crédito geral sobre o emitente, essa avaliação de crédito é utilizada num dos seguintes casos:
 
-b) Se corresponder a um ponderador de risco menos elevado e a posição em causa for considerada como tendo o mesmo grau de subordinação ou superior, em todos os seus aspetos, por comparação com aquela emissão ou linha de crédito, ou por comparação com todos os créditos menos subordinados e não garantidos desse emitente, consoante o caso.
+a) A avaliação de crédito gera um ponderador de risco mais elevado do que seria o caso se a posição em risco fosse tratada como não sendo objeto de notação, e a posição em risco em causa:
+
+i) não é uma posição em risco sobre empréstimos especializados,
+
+ii) tem uma posição hierárquica idêntica ou inferior, em todos os aspetos, relativamente à linha de crédito ou ao programa de emissão específico ou às posições em risco não garantidas com um grau de prioridade superior desse emitente, consoante o caso;
+
+b) A avaliação de crédito gera um ponderador de risco mais baixo do que seria o caso se a posição em risco fosse tratada como não sendo objeto de notação, e a posição em risco em causa:
+
+i) não é uma posição em risco sobre empréstimos especializados,
+
+ii) tem uma posição hierárquica idêntica ou superior, em todos os aspetos, relativamente à linha de crédito ou ao programa de emissão específico ou às posições em risco não garantidas com um grau de prioridade superior desse emitente, consoante o caso.
 
 Em todos os outros casos, a posição em risco é tratada como não sendo objeto de notação.
 

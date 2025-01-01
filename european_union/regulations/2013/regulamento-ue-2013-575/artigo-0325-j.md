@@ -4,39 +4,53 @@
 
 As instituições calculam os requisitos de fundos próprios para risco de mercado de uma posição num OIC utilizando uma das seguintes metodologias:
 
-a) Caso as instituições possam obter informações suficientes sobre as exposições subjacentes individuais do OIC, calculam os requisitos de fundos próprios para risco de mercado dessa posição no OIC considerando todas as posições subjacentes do OIC como se essas posições fossem por elas detidas diretamente;
+a) Uma instituição que preencha a condição estabelecida no artigo 104.º, n.º 8, alínea a), calcula os requisitos de fundos próprios para risco de mercado dessa posição considerando mensalmente as posições subjacentes do OIC como se essas posições fossem diretamente detidas pela instituição;
 
-b) Caso as instituições não possam obter informações suficientes sobre as exposições subjacentes individuais do OIC, mas tenham conhecimento do conteúdo do mandato de investimento do OIC e possam obter cotações diárias de preços para o OIC, calculam os requisitos de fundos próprios para risco de mercado dessa posição no OIC utilizando uma das seguintes metodologias:
+b) Uma instituição que preencha a condição estabelecida no artigo 104.º, n.º 8, alínea b), calcula os requisitos de fundos próprios para risco de mercado dessa posição utilizando uma das seguintes metodologias:
 
-i) as instituições podem considerar a posição no OIC como uma posição de capital próprio única afetada ao escalão «outros setores» no quadro 8 do artigo 325.º-AP, n.º 1,
+i) considera a posição no OIC como uma posição de capital próprio única afetada ao escalão «outros setores» no artigo 325.º-AP, n.º 1, quadro 8,
 
-ii) mediante autorização da respetiva autoridade competente, as instituições podem calcular os requisitos de fundos próprios para risco de mercado do OIC em conformidade com os limites estabelecidos no mandato de investimento do OIC e na legislação que lhe é aplicável,
+ii) tem em conta os limites fixados no mandato do OIC e no direito aplicável;
 
-c) Caso não satisfaçam nem as condições previstas na alínea a) nem as previstas na alínea b), as instituições devem afetar o OIC à carteira bancária.
+Para efeitos do cálculo a que se refere o primeiro parágrafo, alínea b), subalínea ii), do presente número, a instituição pode calcular os requisitos de fundos próprios para risco de crédito de contraparte e os requisitos de fundos próprios para risco de ajustamento da avaliação de crédito das posições em derivados do OIC utilizando a metodologia simplificada prevista no artigo 132.º-A, n.º 3.
 
-As instituições que utilizam uma das metodologias previstas na alínea b) devem aplicar o requisito de fundos próprios para risco de incumprimento estabelecido na secção 5 do presente capítulo e o acréscimo correspondente ao risco residual estabelecido na secção 4 do presente capítulo sempre que o mandato de investimento do OIC implique que algumas exposições no OIC estão sujeitas a esses requisitos de fundos próprios.
+1-A.
 
-As instituições que utilizam a metodologia prevista na alínea b), ponto ii), podem calcular os requisitos de fundos próprios para risco de crédito de contraparte e os requisitos de fundos próprios para risco de ajustamento da avaliação de crédito das posições em derivados do OIC utilizando a metodologia simplificada prevista no artigo 132.º-A, n.º 3.
+Para efeitos das metodologias a que se refere o n.º 1, alínea b) do presente artigo, a instituição:
+
+a) Aplica os requisitos de fundos próprios para risco de incumprimento estabelecidos na secção 5 e o acréscimo correspondente ao risco residual estabelecido na secção 4 a uma posição num OIC, caso o mandato desse OIC lhe permita investir em posições em risco sujeitas a esses requisitos de fundos próprios; sempre que utilize a metodologia a que se refere o n.º 1, alínea b), subalínea i), do presente artigo, a instituição considera a posição no OIC como uma posição de capital próprio única não objeto de notação afetada ao escalão «Não notadas» constante do artigo 325.º-Y, n.º 1, quadro 2; e
+
+b) Para todas as posições no mesmo OIC, utiliza a mesma metodologia, de entre as estabelecidas no n.º 1, alínea b), do presente artigo para calcular os requisitos de fundos próprios numa base autónoma como carteira separada.
 
 2. Em derrogação do n.º 1, caso uma instituição tenha uma posição num OIC que reproduz um índice de referência de modo a que a diferença no retorno anualizado entre o OIC e o índice reproduzido, nos últimos 12 meses, seja inferior a 1% em termos absolutos, excluindo taxas e comissões, a instituição pode tratar essa posição como uma posição sobre o índice reproduzido. A instituição verifica o cumprimento dessa condição quando toma a posição e, depois disso, pelo menos uma vez por ano.
 
 No entanto, caso os dados relativos aos últimos 12 meses não estejam integralmente disponíveis, a instituição pode, mediante autorização da respetiva autoridade competente, utilizar uma diferença de retorno anualizado correspondente a um período inferior a 12 meses.
 
-3. As instituições podem utilizar uma combinação das metodologias referidas nas alíneas a), b) e c) do n.º 1 para as suas posições em OIC. Contudo, devem utilizar uma mesma metodologia para todas as posições no mesmo OIC.
+3. As instituições podem utilizar uma combinação das metodologias referidas no n.º 1, alíneas a) e b), para as suas posições em OIC. Contudo, devem utilizar uma mesma metodologia para todas as posições no mesmo OIC.
 
-4.
+4. Para efeitos do n.º 1, alínea b), subalínea ii), do presente artigo, as instituições calculam os requisitos de fundos próprios para risco de mercado determinando a carteira hipotética do OIC que atrairia os requisitos de fundos próprios mais elevados nos termos do artigo 325.º-C, n.º 2, alínea a), com base no mandato do OIC ou no direito aplicável, tendo em conta a alavancagem na máxima medida possível, se aplicável.
 
-Para efeitos da alínea b) do n.º 1, as instituições efetuam os cálculos de acordo com o estabelecido em seguida:
+A instituição utiliza a mesma carteira hipotética que a referida no primeiro parágrafo para calcular, se aplicável, os requisitos de fundos próprios para risco de incumprimento estabelecidos na secção 5 e o acréscimo correspondente ao risco residual estabelecido na secção 4 relativamente a uma posição num OIC.
 
-a) Para efeitos do cálculo do requisito de fundos próprios de acordo com o método baseado nas sensibilidades estabelecido na secção 2 do presente capítulo, o OIC deve começar por assumir posições, até ao limite máximo permitido nos termos do seu mandato ou da legislação aplicável, nas exposições que implicam os requisitos de fundos próprios mais elevados previstos nessa secção, continuando em seguida a assumir posições por ordem decrescente até ser atingido o limite máximo total de perdas;
+A metodologia desenvolvida pela instituição para determinar as carteiras hipotéticas de todas as posições em OIC para as quais são utilizados os cálculos a que se refere o primeiro parágrafo é aprovada pela sua autoridade competente.
 
-b) Para efeitos dos requisitos de fundos próprios para risco de incumprimento estabelecidos na secção 5 do presente capítulo, o OIC deve começar por assumir posições, até ao limite máximo permitido nos termos do seu mandato ou da legislação aplicável, nas exposições que implicam os requisitos de fundos próprios mais elevados previstos nessa secção, continuando em seguida a assumir posições por ordem decrescente até ser atingido o limite máximo total de perdas;
+5. As instituições só podem utilizar as metodologias referidas no n.º 1 se o OIC preencher todas as condições estabelecidas no artigo 132.º, n.º 3. Se o OIC não preencher as condições previstas no artigo 132.º, n.º 3, a instituição deve afetar as suas posições sobre o OIC extra carteira negociação.
 
-c) O OIC recorre à alavancagem até ao máximo permitido nos termos do seu mandato de investimento ou da legislação relevante, quando aplicável.
+6.
 
-Os requisitos de fundos próprios para todas as posições no mesmo OIC para o qual são utilizados os cálculos referidos no primeiro parágrafo devem ser calculados numa base individual, como uma carteira separada, segundo a metodologia estabelecida no presente capítulo.
+As instituições podem confiar a terceiros a tarefa de calcular os requisitos de fundos próprios para risco de mercado de uma posição num OIC de acordo com a metodologia estabelecida no n.º 1, alínea a), desde que estejam cumulativamente reunidas as seguintes condições:
 
-5. As instituições só podem utilizar as metodologias referidas no n.º 1, alíneas a) ou b), se o OIC preencher todas as condições estabelecidas no artigo 132.º, n.º 3, e no artigo 132.º, n.º 4, alínea a).
+a) O terceiro é uma das seguintes entidades:
+
+i) a instituição depositária ou a instituição financeira depositária do OIC, desde que o OIC invista exclusivamente em valores mobiliários e deposite todos os valores mobiliários nessa instituição depositária ou instituição financeira depositária,
+
+ii) em relação a OIC não abrangidos pela subalínea i) da presente alínea, do presente número, a empresa de gestão do OIC, desde que essa empresa preencha os critérios estabelecidos no artigo 132.º, n.º 3, alínea a),
+
+iii) um fornecedor terceiro, desde que os dados, as informações ou as métricas de risco sejam fornecidos ou calculados pelos terceiros referidos na subalínea i) ou ii) da presente alínea ou por outro fornecedor terceiro desse tipo;
+
+b) O terceiro fornece à instituição os dados, as informações ou as métricas de risco necessários para calcular o requisito de fundos próprios para risco de mercado da posição no OIC de acordo com a metodologia a que se refere o n.º 1, alínea a), do presente artigo;
+
+c) A adequação dos dados, informações ou métricas de risco do terceiro a que se refere a alínea b) do presente número foi confirmada por um auditor externo da instituição, e a autoridade competente da instituição tem acesso ilimitado, mediante pedido, a esses dados, informações ou métricas de risco.
 
 7. A EBA elabora projetos de normas técnicas de regulamentação para especificar mais pormenorizadamente os elementos técnicos da metodologia para determinar carteiras hipotéticas para efeitos do método estabelecido no n.º 4, incluindo a forma como as instituições devem ter em conta na metodologia, se aplicável, a alavancagem na máxima medida possível.
 

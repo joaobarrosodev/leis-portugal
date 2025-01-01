@@ -35,3 +35,13 @@ Um desfasamento entre a obrigação subjacente e a obrigação de referência qu
 a) A obrigação de referência ou a obrigação utilizada para determinar se ocorreu um evento de crédito, conforme o caso, tem um grau de prioridade igual ou inferior à obrigação subjacente;
 
 b) A obrigação subjacente e a obrigação de referência ou a obrigação utilizada para determinar se ocorreu um evento de crédito, consoante aplicável, têm o mesmo devedor e existem cláusulas de incumprimento cruzado ou de aceleração cruzada que têm força executiva.
+
+3.
+
+Em derrogação do n.º 1, no caso de uma posição em risco sobre empresas coberta por um derivado de crédito, o evento de crédito a que se refere a alínea a), subalínea iii), desse número não tem de ser especificado no contrato de derivados, desde que estejam cumulativamente reunidas as seguintes condições:
+
+a) É necessário um voto de 100 % para alterar o prazo de vencimento, o capital, o cupão, a moeda ou o estatuto de senioridade da posição em risco sobre empresas subjacente;
+
+b) O domicílio legal em que é regida a posição em risco sobre empresas tem um código de insolvências bem estabelecido que permite a uma empresa reorganizar-se e reestruturar-se e prevê uma liquidação ordenada dos créditos dos credores.
+
+Se as condições estabelecidas nas alíneas a) e b) do presente número não estiverem preenchidas, a proteção de crédito pode, não obstante, ser elegível sob reserva de uma redução do valor conforme especificado no artigo 233.º, n.º 2.

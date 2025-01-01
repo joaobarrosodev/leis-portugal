@@ -6,9 +6,9 @@ Para efeitos do artigo 66.º, alínea c), as instituições calculam o montante 
 
 a) O montante agregado das detenções diretas, indiretas e sintéticas da instituição em instrumentos de fundos próprios principais de nível 1, de fundos próprios adicionais de nível 1 e de fundos próprios de nível 2 de entidades do setor financeiro nas quais a instituição não tenha um investimento significativo que exceda 10 % dos elementos de fundos próprios principais de nível 1 da instituição, calculado após aplicação do seguinte:
 
-i) artigos 32.º a 35.º,
+i) artigos 32.º a 35.º;
 
-ii) artigo 36.º, n.º 1, alíneas a) a g), alínea k), subalíneas ii) a v), e alínea l), excluindo o montante a deduzir dos ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias,
+ii) artigo 36.º, n.º 1, alíneas a) a g), alínea k), subalíneas ii) a vi), e alíneas l), m) e n), excluindo o montante a deduzir dos ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias;
 
 iii) artigos 44.º e 45.º;
 

@@ -32,6 +32,12 @@ b) É elegível para compensação central nos termos do Regulamento (UE) n.º 6
 
 c) Compensa perfeitamente o risco de mercado de outra posição na carteira de negociação, ficando nesse caso isentas do requisito de fundos próprios para riscos residuais as duas posições da carteira de negociação perfeitamente correspondentes.
 
+4-A. Em derrogação do n.º 1, até 31 de dezembro de 2032, as instituições não aplicam o requisito de fundos próprios para riscos residuais aos instrumentos que visem exclusivamente cobrir o risco de mercado das posições da carteira de negociação que geram um requisito de fundos próprios para riscos residuais e que estejam sujeitos aos mesmos tipos de riscos residuais que as posições que cobrem.
+
+A autoridade competente autoriza a aplicação do tratamento a que se refere o primeiro parágrafo se a instituição puder demonstrar de forma contínua, a contento da autoridade competente, que os instrumentos preenchem os critérios para serem tratados como posições de cobertura.
+
+A instituição comunica à autoridade competente o resultado do cálculo dos requisitos de fundos próprios para riscos residuais para todos os instrumentos aos quais seja aplicada a derrogação referida no primeiro parágrafo.
+
 5. A EBA elabora projetos de normas técnicas de regulamentação para especificar em que consiste um subjacente exótico e quais os instrumentos que comportam riscos residuais para efeitos do n.º 2.
 
 Quando elaborar esses projetos de normas técnicas de regulamentação, a EBA examina se o risco de longevidade, as condições meteorológicas, as catástrofes naturais e a volatilidade futura realizada deverão ser considerados subjacentes exóticos.

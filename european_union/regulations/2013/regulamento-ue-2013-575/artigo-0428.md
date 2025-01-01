@@ -46,6 +46,6 @@ i) Derivados a receber;
 
 j) Todos os outros ativos;
 
-k) Facilidades de crédito autorizadas e não utilizadas que possam ser consideradas de "risco médio" ou "risco médio/baixo", nos termos do Anexo I.
+k) Linhas de crédito não utilizadas que possam ser consideradas elementos do escalão 4, do escalão 3 ou do escalão 2 nos termos do anexo I.
 
 2. Se for caso disso, todos os elementos são apresentados discriminados pelos cinco escalões a que se refere o artigo 427.º, n.º 2.

@@ -1,6 +1,6 @@
 ###### Artigo 325.º-AZ — Método alternativo dos modelos internos e autorização para utilizar modelos internos alternativos
 
-1. O método alternativo dos modelos internos definido no presente capítulo é exclusivamente utilizado para efeitos do requisito de reporte estabelecido no artigo 430.º-B, n.º 3.
+1. Desde que cumpram todos os requisitos previstos no presente capítulo, as instituições podem utilizar o método alternativo dos modelos internos para calcular os seus requisitos de fundos próprios para risco de mercado.
 
 2.
 
@@ -10,17 +10,19 @@ a) As mesas de negociação foram estabelecidas nos termos do artigo 104.º-B;
 
 b) A instituição forneceu à autoridade competente uma justificação para a inclusão das mesas de negociação no âmbito de aplicação do método alternativo dos modelos internos;
 
-c) A instituição reportou às respetivas autoridades competentes os resultados do requisito de atribuição de lucros e perdas aplicável às mesas de negociação definido no artigo 325.º-BG;
+c) As mesas de negociação cumpriram os requisitos de verificações *a posteriori* a que se refere o artigo 325.º-BF, n.º 3;
 
-d) As mesas de negociação cumpriram os requisitos de verificações *a posteriori* referidos no artigo 325.º-BF, n.º 3, em relação ao ano anterior;
+d) As mesas de negociação cumpriram os requisitos de atribuição de lucros e perdas («atribuição de lucros e perdas») a que se refere o artigo 325.º-BG;
 
 e) As mesas de negociação às quais tenha sido atribuída pelo menos uma das posições da carteira de negociação a que se refere o artigo 325.º-BL preenchem os requisitos definidos no artigo 325.º-BM para o modelo interno de risco de incumprimento;
 
-f) Não foram atribuídas posições de titularização ou retitularização às mesas de negociação.
+f) Não foram atribuídas posições de titularização ou retitularização às mesas de negociação;
+
+g) Não foram atribuídas às mesas de negociação posições em OIC que preencham a condição estabelecida no artigo 104.º, n.º 8, alínea b).
 
 Para efeitos do primeiro parágrafo, alínea b), do presente número, a não inclusão de uma mesa de negociação no âmbito de aplicação do método alternativo dos modelos internos não pode ter por justificação o facto de que o requisito de fundos próprios calculado nos termos do método padrão alternativo definido no artigo 325.º, n.º 3, alínea a), seria inferior ao requisito de fundos próprios calculado nos termos do método alternativo dos modelos internos;
 
-3. As instituições que tenham sido autorizadas a utilizar o método alternativo dos modelos internos efetuam o reporte às autoridades competentes nos termos do artigo 430.º-B, n.º 3.
+3. As instituições que tenham sido autorizadas a utilizar o método alternativo dos modelos internos devem também cumprir o requisito de reporte estabelecido no artigo 325.º, n.º 3.
 
 4. As instituições às quais tenha sido concedida a autorização a que se refere o n.º 2 notificam imediatamente as respetivas autoridades competentes se uma das suas mesas de negociação deixar de preencher pelo menos um dos requisitos definidos nesse número. As instituições em causa não podem continuar a aplicar o disposto no presente capítulo a nenhuma das posições atribuídas a essa mesa de negociação e calculam os requisitos de fundos próprios para risco de mercado de acordo com o método definido no capítulo 1-A em relação a todas as posições atribuídas a essa mesa de negociação desde a data de reporte mais próxima e até que demonstrem às autoridades competentes que a mesa de negociação preenche novamente todos os requisitos definidos no n.º 2.
 
@@ -38,7 +40,7 @@ A EBA elabora projetos de normas técnicas de regulamentação para especificar:
 
 a) As condições para avaliar o caráter significativo das extensões e alterações à utilização de modelos internos alternativos, bem como das alterações ao subconjunto dos fatores de risco modelizáveis a que se refere o artigo 325.º-BC;
 
-b) A metodologia de avaliação segundo a qual as autoridades competentes verificam o cumprimento por parte da instituição dos requisitos definidos nos artigos 325.º-BH, 325.º-BI, 325.º-BN, 325.º-BO e 325.º-BP.
+b) A metodologia de avaliação segundo a qual as autoridades competentes verificam o cumprimento, por parte da instituição, dos requisitos definidos no presente capítulo.
 
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de junho de 2024.
 

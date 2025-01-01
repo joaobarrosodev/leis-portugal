@@ -20,7 +20,7 @@ g) Ativos e outros riscos caucionados por depósitos em numerário junto da inst
 
 h) Ativos e outros riscos caucionados por certificados de depósito emitidos pela instituição mutuante ou por uma instituição que seja a empresa-mãe ou uma filial da instituição mutuante e depositados numa delas;
 
-i) Posições em risco decorrentes de linhas de crédito não utilizadas classificadas como elementos extrapatrimoniais de baixo risco no Anexo I e desde que tenha sido celebrado um acordo com o cliente ou grupo de clientes ligados entre si nos termos do qual a linha de crédito só pode ser utilizada na condição de ter sido confirmado que não implica a inobservância do limite aplicável ao abrigo do artigo 395.º, n.º 1;
+i) Posições em risco decorrentes de linhas de crédito não utilizadas classificadas como elementos extrapatrimoniais do escalão 5 no anexo I ou acordos contratuais que cumpram as condições para não serem tratados como compromissos, e desde que tenha sido celebrado um acordo com o cliente ou grupo de clientes ligados entre si nos termos do qual a linha de crédito só possa ser utilizada na condição de ter sido verificado que não implicará a ultrapassagem do limite aplicável ao abrigo do artigo 395.º, n.º 1;
 
 j) Riscos comerciais dos membros compensadores e contribuições para o fundo de proteção de contrapartes centrais qualificadas;
 
@@ -42,7 +42,7 @@ O numerário recebido no âmbito de um título de dívida indexado a crédito em
 
 As autoridades competentes podem isentar total ou parcialmente os seguintes elementos:
 
-a) Obrigações cobertas abrangidas pelo disposto no artigo 129.º, n.^os^ 1, 3 e 6;
+a) Obrigações cobertas a que se refere o artigo 129.º;
 
 b) Ativos representativos de créditos sobre administrações regionais ou autoridades locais dos Estados-Membros sempre que seja aplicado a esses créditos um ponderador de risco de 20 % nos termos da Parte III, Título II, Capítulo 2, e outras posições em risco sobre essas administrações regionais ou autoridades locais, ou garantidas pelas mesmas, às quais seja aplicado um ponderador de risco de 20 %, nos termos da Parte III, Título II, Capítulo 2;
 

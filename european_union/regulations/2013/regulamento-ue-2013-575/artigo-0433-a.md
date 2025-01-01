@@ -34,11 +34,15 @@ xii) artigo 452.º, alínea g);
 
 xiii) artigo 453.º, alíneas f) a j);
 
-xiv) artigo 455.º, alíneas d), e), e g);
+xiv) artigo 455.º, n.º 2, alíneas a), b) e c);
+
+xv) artigo 449.º-A;
+
+xvi) artigo 449.º-B;
 
 c) Trimestralmente, as informações a que se referem as seguintes disposições:
 
-i) artigo 438.º, alíneas d) e h);
+i) artigo 438.º, alíneas d), d-A) e h);
 
 ii) os indicadores de base a que se refere o artigo 447.º;
 

@@ -1,6 +1,6 @@
 ###### Artigo 227.º — Condições de aplicação de um ajustamento de volatilidade de 0 % no âmbito do Método Integral sobre Cauções Financeiras
 
-1. No que se refere às operações de recompra e às operações de contração ou concessão de empréstimos de valores mobiliários, se uma instituição utilizar o Método dos Ajustamentos de Volatilidade Regulamentares, nos termos do artigo 224.º, ou o Método das Estimativas Próprias, nos termos do artigo 225.º, e se as condições estabelecidas no n.º 2, alíneas a) a h), se encontrarem preenchidas, as instituições podem, em alternativa à aplicação dos ajustamentos de volatilidade calculados nos termos dos artigos 224.º a 226.º, aplicar um ajustamento de volatilidade de 0 %. As instituições que utilizem o Método dos Modelos Internos definido no artigo 221.º não aplicam o tratamento previsto no presente artigo.
+1. As instituições que utilizem o Método dos Ajustamentos de Volatilidade Regulamentares a que se refere o artigo 224.º podem, para operações de recompra e operações de concessão ou contração de empréstimos de valores mobiliários, aplicar um ajustamento de volatilidade de 0 % em vez dos ajustamentos de volatilidade calculados nos termos dos artigos 224.º e 226.º, desde que estejam preenchidas as condições estabelecidas no n.º 2, alíneas a) a h), do presente artigo. As instituições que utilizem o Método dos Modelos Internos definido no artigo 221.º não aplicam o tratamento previsto no presente artigo.
 
 2.
 

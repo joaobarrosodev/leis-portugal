@@ -8,23 +8,23 @@ Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
 a) Aceitar do público depósitos ou outros fundos reembolsáveis e conceder crédito por conta própria;
 
-b) Exercer qualquer das atividades referidas no anexo I, secção A, pontos 3) e 6), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0006)), caso se verifique uma das seguintes condições, não sendo a empresa um operador em mercadorias e licenças de emissão, nem um organismo de investimento coletivo ou uma empresa de seguros:
+b) Exercer qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0006)), caso se verifique uma das seguintes situações, não sendo a empresa um operador em mercadorias e licenças de emissão, um organismo de investimento coletivo, uma empresa de seguros ou uma empresa de investimento que tenha obtido uma dispensa de autorização como instituição de crédito nos termos do artigo 8.º-A da Diretiva 2013/36/UE:
 
-i) o valor total dos ativos consolidados da empresa é igual ou superior a 30 mil milhões de EUR;
+i) o valor total dos ativos consolidados da empresa estabelecida na União, incluindo qualquer das suas sucursais e filiais estabelecidas num país terceiro, é igual ou superior a 30 mil milhões de EUR,
 
-ii) o valor total dos ativos da empresa é inferior a 30 mil milhões de EUR e a empresa faz parte de um grupo cujo valor total dos ativos consolidados de todas as empresas do grupo que individualmente tenham um valor total de ativos inferior a 30 mil milhões de EUR e que exerçam qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE, é igual ou superior a 30 mil milhões de EUR, ou
+ii) o valor total dos ativos da empresa estabelecida na União, incluindo qualquer das suas sucursais e filiais estabelecidas num país terceiro, é inferior a 30 mil milhões de EUR, e a empresa faz parte de um grupo cujo valor total dos ativos consolidados de todas as empresas do grupo estabelecidas na União, incluindo qualquer das suas sucursais e filiais estabelecidas num país terceiro, que têm individualmente um total de ativos inferior a 30 mil milhões de EUR e exercem qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE é igual ou superior a 30 mil milhões de EUR,
 
-iii) o valor total dos ativos da empresa é inferior a 30 mil milhões de EUR e a empresa faz parte de um grupo cujo valor total dos ativos consolidados de todas as empresas do grupo que exerçam qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE é igual ou superior a 30 mil milhões de EUR caso a autoridade responsável pela supervisão em base consolidada, em consulta com o colégio de supervisão, assim o decida para acautelar potenciais riscos de contorno das regras e potenciais riscos para a estabilidade financeira da União.
+iii) o valor total dos ativos da empresa estabelecida na União, incluindo qualquer das suas sucursais e filiais estabelecidas num país terceiro, é inferior a 30 mil milhões de EUR, e a empresa faz parte de um grupo cujo valor total dos ativos consolidados de todas as empresas do grupo que exercem qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE é igual ou superior a 30 mil milhões de EUR, caso a autoridade responsável pela supervisão em base consolidada, em consulta com o colégio de supervisão, assim o decida para acautelar potenciais riscos de contorno das regras ou potenciais riscos para a estabilidade financeira da União;
 
 2) "Empresa de investimento": uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE, que esteja autorizada nos termos dessa diretiva, com exceção de uma instituição de crédito;
 
 3) "Instituição": uma instituição de crédito autorizada nos termos do artigo 8.º da Diretiva 2013/36/UE, ou uma empresa a que se refere o artigo 8.º‐A, n.º 3;
 
-5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^7^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0007));
+5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^7^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0007));
 
 6) "Empresa de resseguros": uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
-7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0008)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0009));
+7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0008)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0009));
 
 8) "Entidade do setor público: um organismo administrativo não comercial que responde perante as administrações centrais, as administrações regionais ou as autoridades locais ou as autoridades que exerçam as mesmas responsabilidades que as administrações regionais e as autoridades regionais e locais ou uma empresa não comercial detida, ou estabelecida e patrocinada, pelas administrações centrais, pelas administrações regionais ou pelas autoridades locais e que dispõe de acordos específicos de garantia e incluem organismos com autonomia administrativa que estejam sob supervisão pública;
 
@@ -34,25 +34,15 @@ iii) o valor total dos ativos da empresa é inferior a 30 mil milhões de EUR e 
 
 11) "Risco sistémico": o risco sistémico na aceção do artigo 3.º, n.º 1, ponto 10 da 2013/36/UE;
 
-12) "Risco do modelo": o risco do modelo na aceção do artigo 3.º, n.º 1, ponto 11 da 2013/36/UE;
-
-13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^10^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0010));
+13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^10^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0010));
 
 14) "Patrocinador": um patrocinador na aceção do artigo 2.º, ponto 5, do Regulamento (UE) 2017/2402;
 
 14-A) "Mutuante inicial": um mutuante inicial na aceção do artigo 2.º, ponto 20, do Regulamento (UE) 2017/2402;
 
-15) "Empresa-mãe":
+15) «Empresa-mãe»: uma empresa que controla, na aceção do ponto 37, uma ou mais empresas;
 
-a) Uma empresa-mãe na aceção dos artigos 1.º e 2.º da Diretiva 83/349/CEE;
-
-b) Para efeitos do Título VII, Capítulos 3 e 4, Secção II e do Título VIII da Diretiva 2013/36/UE e da Parte V do presente regulamento, uma empresa-mãe na aceção do artigo 1.º, n.º 1, da Diretiva 83/349/CEE e qualquer empresa que exerça efetivamente uma influência dominante sobre outra empresa;
-
-16) "Filial":
-
-a) Uma empresa filial na aceção dos artigos 1.º e 2.º da Diretiva 83/349/CEE;
-
-b) Uma empresa filial na aceção do artigo 1.º, n.º 1, da Diretiva 83/349/CEE e qualquer empresa sobre a qual uma empresa-mãe exerça efetivamente uma influência dominante;
+16) «Filial»: uma empresa que é controlada, na aceção do ponto 37, por outra empresa; as filiais das filiais são igualmente consideradas filiais da empresa-mãe de que umas e outras dependem;
 
 17) "Sucursal": um estabelecimento de uma instituição, desprovido de personalidade jurídica, e que efetue diretamente, no todo ou em parte, operações inerentes à atividade da instituição;
 
@@ -66,7 +56,27 @@ c) Qualquer outra atividade que a EBA considere similar às referidas nas alíne
 
 19) "Sociedade de gestão de ativos": uma sociedade de gestão de ativos na aceção do artigo 2.º, ponto 5), da Diretiva 2002/87/CE ou um GFIA na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE, incluindo, salvo disposição em contrário, entidades de países terceiros que desenvolvam atividades similares e que estejam sujeitas à legislação de um país terceiro que aplique requisitos de supervisão e regulamentação pelo menos equivalentes aos aplicados na União;
 
-20) "Companhia financeira": uma instituição financeira cujas filiais sejam exclusiva ou principalmente instituições ou instituições financeiras e que não seja uma companhia financeira mista; as filiais de uma instituição financeira são principalmente instituições ou instituições financeiras se pelo menos uma delas for uma instituição e se mais de 50 % do capital próprio, dos ativos consolidados, das receitas, do pessoal ou de outro indicador da instituição financeira considerado relevante pela autoridade competente estiverem associados a filiais que sejam instituições ou instituições financeiras;
+20) «Companhia financeira»: uma empresa que preencha cumulativamente as seguintes condições:
+
+a) É uma instituição financeira;
+
+b) Não é uma companhia financeira mista;
+
+c) Tem pelo menos uma filial que é uma instituição;
+
+d) Mais de 50 % de qualquer um dos seguintes indicadores estão associados, de forma constante, a filiais que são instituições ou instituições financeiras e a atividades realizadas pela própria empresa que não estão relacionadas com a aquisição ou a detenção de participações em filiais quando essas atividades são da mesma natureza que as realizadas por instituições ou instituições financeiras:
+
+i) o capital próprio da empresa com base na sua situação consolidada,
+
+ii) os ativos da empresa com base na sua situação consolidada,
+
+iii) as receitas da empresa com base na sua situação consolidada,
+
+iv) o pessoal da empresa com base na sua situação consolidada,
+
+v) outros indicadores considerados relevantes pela autoridade competente.
+
+20-A) «Companhia financeira de investimento»: uma companhia financeira de investimento na aceção do artigo 4.º, n.º 1, ponto 23, do Regulamento (UE) 2019/2033;
 
 21) "Companhia financeira mista": uma companhia financeira mista na aceção do artigo 2.º, ponto 15, da Diretiva 2002/87/CE;
 
@@ -84,15 +94,29 @@ b) Serem autorizadas num país terceiro;
 
 c) Estarem sujeitas a regras prudenciais consideradas pelas autoridades competentes como sendo pelo menos tão rigorosas como as estabelecidas no presente regulamento ou na Diretiva 2013/36/UE e cumprirem essas regras;
 
-26) "Instituição financeira": uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma empresa de investimento, uma companhia financeira, uma companhia financeira mista, uma companhia financeira de investimento, uma instituição de pagamento, na aceção da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0011)), e uma sociedade de gestão de ativos, mas com exclusão das sociedades gestoras de participações no setor dos seguros e das sociedades gestoras de participações de seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), da Diretiva 2009/138/CE;
+26) «Instituição financeira»: uma empresa que preencha ambas as seguintes condições:
+
+a) Não é uma instituição, uma sociedade gestora de participações no setor puramente industrial, uma entidade com objeto específico de titularização, uma sociedade gestora de participações no setor dos seguros na aceção do artigo 212.º, n.º 1, alínea f), da Diretiva 2009/138/CE, ou uma sociedade gestora de participações de seguros mista na aceção do artigo 212.º, n.º 1, alínea g), dessa diretiva, exceto se uma sociedade gestora de participações de seguros mista tiver uma filial que seja uma instituição;
+
+b) Preenche uma ou mais das condições seguintes:
+
+i) a atividade principal da empresa consiste na aquisição ou na detenção de participações, ou no exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e pontos 15, 16 e 17, da Diretiva 2013/36/UE, ou no exercício de um ou mais dos serviços ou das atividades enumerados no anexo I, secção A ou B, da Diretiva 2014/65/UE em relação aos instrumentos financeiros enumerados no anexo I, secção C, da Diretiva 2014/65/UE,
+
+ii) a empresa é uma empresa de investimento, uma companhia financeira mista, uma companhia financeira de investimento, um prestador de serviços de pagamento das categorias enunciadas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0011)), uma sociedade de gestão de ativos ou uma empresa de serviços auxiliares;
+
+26-A) «Sociedade gestora de participações no setor puramente industrial»: uma empresa que preencha cumulativamente as seguintes condições:
+
+a) A sua atividade principal é a aquisição ou a detenção de participações;
+
+b) Não é referida no ponto 27, alínea a), ou no ponto 27, alíneas d) a l), do presente número e não é uma empresa de investimento ou uma sociedade de gestão de ativos, nem um prestador de serviços de pagamento das categorias enunciadas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366;
+
+c) Não detém quaisquer participações numa entidade do setor financeiro;
 
 27) "Entidade do setor financeiro":
 
 a) Uma instituição;
 
 b) Uma instituição financeira;
-
-c) Uma empresa de serviços auxiliares incluída na situação financeira consolidada de uma instituição;
 
 d) Uma empresa de seguros;
 
@@ -108,7 +132,7 @@ k) Uma empresa excluída do âmbito de aplicação da Diretiva 2009/138/CE, nos 
 
 l) Uma empresa de um país terceiro com uma atividade de negócios principal comparável a qualquer das entidades a que se referem as alíneas a) a k);
 
-28) "Instituição-mãe num Estado-Membro": uma instituição num Estado-Membro que tenha como filial uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares, ou que detenha uma participação numa instituição, instituição financeira ou empresa de serviços auxiliares e que não seja, ela própria, filial de outra instituição autorizada no mesmo Estado-Membro, ou de uma companhia financeira ou companhia financeira mista estabelecida no mesmo Estado-Membro;
+28) «Instituição-mãe num Estado-Membro»: uma instituição num Estado-Membro que tenha como filial uma instituição ou uma instituição financeira, ou que detenha uma participação numa instituição ou instituição financeira e que não seja, ela própria, filial de outra instituição autorizada no mesmo Estado-Membro, ou de uma companhia financeira ou companhia financeira mista estabelecida no mesmo Estado-Membro;
 
 29) "Instituição-mãe na UE": uma instituição-mãe num Estado-Membro que não seja filial de outra instituição autorizada em qualquer Estado-Membro ou de uma companhia financeira ou companhia financeira mista estabelecida em qualquer Estado-Membro;
 
@@ -130,11 +154,11 @@ l) Uma empresa de um país terceiro com uma atividade de negócios principal com
 
 34) "Contraparte central" ou "CCP": uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012;
 
-35) "Participação": a participação na aceção do artigo 17.º, primeiro período, da Quarta Diretiva 78/660/CEE do Conselho, de 25 de julho de 1978, relativa às contas anuais de certas formas de sociedades, ou o facto de deter, direta ou indiretamente, 20 % ou mais dos direitos de voto ou do capital de uma empresa;
+35) «Participação»: uma participação na aceção do artigo 2.º, ponto 2, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0012)), ou a detenção, direta ou indireta, de 20 % ou mais dos direitos de voto ou do capital de uma empresa;
 
 36) "Participação qualificada": uma participação direta ou indireta numa empresa que represente percentagem não inferior a 10 % do capital ou dos direitos de voto ou que permita exercer uma influência significativa na gestão dessa empresa;
 
-37) "Controlo": a relação entre uma empresa-mãe e uma filial, na aceção do artigo 1.º da Diretiva 83/349/CEE ou as normas de contabilidade a que a instituição está sujeita por força do Regulamento (CE) n.º 1606/2002, ou uma relação da mesma natureza entre qualquer pessoa singular ou coletiva e uma empresa;
+37) «Controlo»: a relação entre uma empresa-mãe e uma filial, tal como descrita no artigo 22.º da Diretiva 2013/34/UE ou nas normas de contabilidade a que a instituição esteja sujeita por força do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0013)), ou uma relação da mesma natureza entre qualquer pessoa singular ou coletiva e uma empresa;
 
 38) "Relação estreita": uma situação em que duas ou mais pessoas singulares ou coletivas se encontram ligadas de uma das seguintes formas:
 
@@ -184,23 +208,69 @@ e) Um instrumento de caixa;
 
 51) "Capital inicial": o montante e os tipos de fundos próprios especificados no artigo 12.º da Diretiva 2013/36/UE;
 
-52) "Risco operacional": o risco de perdas resultantes da inadequação ou deficiência de procedimentos, do pessoal ou dos sistemas internos ou de eventos externos, incluindo os riscos jurídicos;
+52) «Risco operacional»: o risco de perdas resultantes da inadequação ou deficiência dos procedimentos, do pessoal ou dos sistemas internos ou de eventos externos, incluindo, mas não de forma exaustiva, o risco jurídico, o risco do modelo ou o risco associado às tecnologias da informação e comunicação (TIC), mas excluindo o risco estratégico e de reputação;
+
+52-A) «Risco jurídico»: o risco de perdas, incluindo despesas, multas, sanções ou indemnizações, em que uma instituição possa incorrer em consequência de eventos que resultem em processos judiciais, incluindo:
+
+a) Ações de supervisão e acordos privados;
+
+b) Omissão das medidas necessárias para garantir o cumprimento de uma obrigação jurídica;
+
+c) Medidas tomadas para evitar o cumprimento de uma obrigação jurídica;
+
+d) Eventos de conduta irregular, ou seja, eventos decorrentes de conduta dolosa ou negligente, incluindo a prestação inadequada de serviços financeiros ou a prestação de informações inadequadas ou enganosas sobre o risco financeiro dos produtos vendidos pela instituição;
+
+e) Incumprimento de qualquer requisito decorrente de disposições legais ou regulamentares nacionais ou internacionais;
+
+f) Incumprimento de qualquer requisito derivado de disposições contratuais, ou de regulamentos internos e códigos de conduta elaborados em conformidade com as regras e as práticas nacionais ou internacionais;
+
+g) Incumprimento das regras deontológicas;
+
+52-B) «Risco de modelo»: o risco de perdas resultantes de decisões que são tomadas principalmente com base nos resultados de modelos internos, devido à ocorrência de erros na conceção, desenvolvimento, estimação de parâmetros, aplicação, utilização ou acompanhamento desses modelos, incluindo:
+
+a) A conceção inadequada do modelo interno selecionado e das suas características;
+
+b) A verificação inadequada da adequação do modelo interno selecionado para o instrumento financeiro a avaliar ou para o produto ao qual atribuir um preço, ou da adequação do modelo interno selecionado para as condições do mercado aplicáveis;
+
+c) Erros na aplicação do modelo interno selecionado;
+
+d) Incorreções nas avaliações ao preço de mercado e na medição dos riscos decorrentes de erros na contabilização de uma transação através do sistema de negociação;
+
+e) A utilização do modelo interno selecionado ou dos seus resultados para um fim para o qual o modelo não foi previsto ou não foi concebido, incluindo a manipulação dos parâmetros de modelização;
+
+f) O acompanhamento ou a validação não tempestivos ou ineficazes do desempenho ou da capacidade de previsão do modelo para avaliar se o modelo interno selecionado continua a ser adequado à sua finalidade;
+
+52-C) «Risco associado às TIC»: o risco de perdas associadas a qualquer circunstância razoavelmente identificável relacionada com a utilização de sistemas de rede e informação que, caso se materialize, possa comprometer a segurança dos sistemas de rede e informação, de qualquer instrumento ou processo dependente de tecnologia, do funcionamento e da execução de processos ou da prestação de serviços, causando efeitos adversos no ambiente digital ou físico;
+
+52-D) «Risco ambiental, social e de governação» ou «risco ASG»: o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial de fatores ambientais, sociais ou de governação (ASG) nas contrapartes ou nos ativos investidos dessa instituição; os riscos ASG materializam-se através das categorias tradicionais de riscos financeiros;
+
+52-E) «Risco ambiental»: o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial de fatores ambientais nas contrapartes ou nos ativos investidos dessa instituição, incluindo fatores relacionados com a transição para os objetivos estabelecidos no artigo 9.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0014)); o risco ambiental inclui o risco físico e o risco de transição;
+
+52-F) «Risco físico»: como parte do risco ambiental, o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial dos efeitos físicos de fatores ambientais nas contrapartes ou nos ativos investidos dessa instituição;
+
+52-G) «Risco de transição»: como parte do risco ambiental, o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial da transição para uma economia ambientalmente sustentável nas contrapartes ou nos ativos investidos dessa instituição;
+
+52-H) «Risco social»: o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial de fatores sociais nas contrapartes ou nos ativos investidos dessa instituição;
+
+52-I) «Risco de governação»: o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial de fatores de governação nas contrapartes ou nos ativos investidos dessa instituição;
 
 53) "Risco de redução dos montantes a receber": o risco de um montante a receber ser reduzido por força da concessão de créditos monetários ou não monetários ao devedor;
 
-54) "Probabilidade de incumprimento" ou "PD": a probabilidade de incumprimento de uma contraparte durante o período de um ano;
+54) «Probabilidade de incumprimento» ou «PD»: a probabilidade de incumprimento de um devedor ou, se for o caso, de uma linha de crédito durante um período de um ano e, no contexto do risco de redução dos montantes a receber, a probabilidade de redução dos montantes a receber durante um período de um ano;
 
-55) "Perda dado o incumprimento" ou "LGD": o rácio entre a perda incorrida numa posição em risco decorrente do incumprimento da contraparte e o montante devido no momento do incumprimento;
+55) «Perda dado o incumprimento» ou «LGD»: o rácio entre, por um lado, a perda incorrida numa posição em risco relacionada com uma única linha de crédito decorrente do incumprimento de um devedor ou, se for o caso, de uma linha de crédito e, por outro, o montante devido no momento do incumprimento ou numa determinada data de referência posterior à data de incumprimento e, no contexto do risco de redução dos montantes a receber, a perda dada a redução do montante a receber, ou seja, o rácio entre a perda incorrida numa posição em risco relacionada com montantes a receber adquiridos decorrente da redução do montante a receber e o montante devido dos montantes a receber adquiridos;
 
-56) "Fator de conversão": o rácio entre o montante atualmente não utilizado de uma linha de crédito que poderá ser utilizado em caso de incumprimento e ficará por conseguinte exposto a risco, e o montante atualmente não utilizado da linha de crédito, sendo o montante da linha de crédito determinado pelo limite autorizado, a menos que o limite não autorizado seja superior;
+56) «Fator de conversão» ou «fator de conversão de crédito» ou «CCF»: o rácio entre, por um lado, o montante não utilizado de um compromisso de uma única linha de crédito que poderá ser utilizado a partir dessa linha de crédito a partir de um determinado momento antes do incumprimento e que, por conseguinte, ficará por liquidar em caso de incumprimento e, por outro, o montante não utilizado do compromisso dessa linha de crédito, sendo a extensão do compromisso determinada pelo limite autorizado, a menos que o limite não autorizado seja superior;
 
 57) "Redução do risco de crédito": uma técnica utilizada por uma instituição para reduzir o risco de crédito associado a uma ou mais posições em risco que a instituição detenha;
 
-58) "Proteção real de crédito": uma técnica de redução do risco de crédito em que a redução do risco de crédito sobre a posição em risco de uma instituição resulta do direito dessa instituição – em caso de incumprimento da contraparte ou de ocorrência de outros eventos de crédito especificados relacionados com a contraparte – a liquidar, obter transferência ou posse, reter determinados ativos ou montantes, reduzir o montante da posição em risco ao montante correspondente à diferença entre o montante da posição em risco e o montante de um crédito sobre a instituição, ou substituí-lo por esse montante;
+58) «Proteção real de crédito» ou «FCP»: uma técnica de redução do risco de crédito em que a redução do risco de crédito sobre a posição em risco de uma instituição resulta do direito dessa instituição — em caso de incumprimento do devedor ou da linha de crédito, ou de ocorrência de outros eventos de crédito especificados relacionados com o devedor — de liquidar, obter transferência ou posse, reter determinados ativos ou montantes, reduzir o montante da posição em risco ao montante correspondente à diferença entre o montante da posição em risco e o montante de um crédito sobre a instituição, ou substituí-lo por esse montante;
 
-59) "Proteção pessoal de crédito": uma técnica de redução do risco de crédito em que a redução do risco de crédito sobre a posição em risco de uma instituição resulta da obrigação assumida por um terceiro de pagar um determinado montante em caso de incumprimento do mutuário ou da ocorrência de outros eventos de crédito especificados;
+59) «Proteção pessoal de crédito» ou «UFCP»: uma técnica de redução do risco de crédito em que a redução do risco de crédito sobre a posição em risco de uma instituição resulta da obrigação assumida por um terceiro de pagar um determinado montante em caso de incumprimento do devedor ou da linha de crédito ou de ocorrência de outros eventos de crédito especificados;
 
-60) "Instrumento equiparado a numerário": um certificado de depósito, uma obrigação, incluindo uma obrigação coberta, ou qualquer outro instrumento não subordinado, que tenha sido emitido por uma instituição ou uma empresa de investimento, pelo qual a instituição ou a empresa de investimento já tenha recebido o pagamento integral, e que seja reembolsado incondicionalmente pela instituição pelo seu valor nominal;
+60) «Instrumento equiparado a numerário»: um certificado de depósito, uma obrigação, incluindo uma obrigação coberta, ou qualquer outro instrumento não subordinado, que tenha sido emitido por uma instituição mutuante, pelo qual essa instituição mutuante já tenha recebido o pagamento integral, e que seja reembolsado incondicionalmente pela instituição pelo seu valor nominal;
+
+60-A) «Reservas de ouro»: ouro sob a forma de uma mercadoria, incluindo barras, lingotes e moedas de ouro, geralmente aceite pelo mercado do ouro, onde existem mercados líquidos de ouro, e cujo valor é determinado pelo valor do teor de ouro, definido pela pureza e pela massa e não pelo seu interesse para os numismatas;
 
 61) "Titularização": uma titularização na aceção do artigo 2.º, ponto 1, do Regulamento (UE) 2017/2402;
 
@@ -248,15 +318,39 @@ b) Dispõe de um mecanismo de compensação segundo o qual os contratos enumerad
 
 74) "Valor do bem hipotecado": o valor comercial futuro do bem imóvel, determinado com base em critérios de prudência e considerando os aspetos sustentáveis de longo prazo do imóvel, as condições normais e do mercado local, a utilização corrente e as utilizações alternativas adequadas do imóvel;
 
-75) "Imóvel destinado a habitação": um imóvel ocupado pelo seu proprietário ou locatário, incluindo o direito de habitar um apartamento nas cooperativas de habitação localizadas na Suécia;
+74-A) «Valor do bem imóvel»: o valor de um bem imóvel destinado a habitação ou de um bem imóvel com fins comerciais, determinado nos termos do artigo 229.º, n.º 1;
+
+75) «Bem imóvel destinado a habitação»: um dos seguintes:
+
+a) Um bem imóvel que tem a natureza de habitação e cumpre toda a legislação e regulamentação aplicável que permitem a sua ocupação para fins de habitação;
+
+b) Um bem imóvel que tem a natureza de habitação e ainda se encontra em construção, desde que exista a expectativa de que o bem imóvel cumpra toda a legislação e regulamentação aplicável que permitem a sua ocupação para fins de habitação;
+
+c) O direito de habitar um apartamento nas cooperativas de habitação localizadas na Suécia;
+
+d) Um terreno acessório a um bem imóvel referido nas alíneas a), b) ou c);
+
+75-A) «Bens imóveis com fins comerciais»: quaisquer bens imóveis que não sejam bens imóveis destinados a habitação;
+
+75-B) «Posição em risco garantida por bens imóveis geradores de rendimentos» ou «posição em risco IPRE»: uma posição em risco garantida por um ou mais bens imóveis destinados a habitação ou com fins comerciais em que o cumprimento das obrigações de crédito relacionadas com a posição em risco depende substancialmente dos fluxos de caixa gerados por esses bens imóveis que garantem essa posição em risco, e não da capacidade do devedor para cumprir as obrigações de crédito de outras fontes; a fonte principal desses fluxos de caixa consiste nos pagamentos resultantes de operações de locação, ou no produto da venda dos bens imóveis destinados a habitação ou com fins comerciais;
+
+75-C) «Posição em risco garantida por bens imóveis não geradores de rendimentos» ou «posição em risco não IPRE»: qualquer posição em risco garantida por um ou mais bens imóveis destinados a habitação ou com fins comerciais que não seja uma posição em risco IPRE;
+
+75-D) «Posição em risco garantida por bens imóveis destinados a habitação», ou «posição em risco garantida por uma hipoteca sobre bens imóveis destinados a habitação»: uma posição em risco garantida por bens imóveis destinados a habitação ou uma posição em risco considerada como tal nos termos do artigo 108.º, n.º 4;
+
+75-E) «Posição em risco garantida por bens imóveis com fins comerciais» ou «posição em risco garantida por uma hipoteca sobre bens imóveis com fins comerciais»: uma posição em risco garantida por bens imóveis com fins comerciais;
+
+75-F) «Posição em risco garantida por bens imóveis» ou «posição em risco garantida por uma hipoteca sobre bens imóveis» ou «posição em risco garantida por uma caução imobiliária»: uma posição em risco garantida por bens imóveis destinados a habitação ou com fins comerciais, ou uma posição em risco considerada como tal nos termos do artigo 108.º, n.º 4;
 
 76) "Valor de mercado": para efeitos dos bens imóveis, o montante estimado pelo qual o imóvel seria transacionado à data da avaliação entre um comprador e um vendedor interessados, no quadro de uma transação em condições normais de mercado, após a devida comercialização, em que cada uma das partes atua com conhecimento de causa, de forma prudente e sem coação;
 
 77) "Quadro contabilístico aplicável": as normas de contabilidade a que a instituição está sujeita por força do Regulamento (CE) n.º 1606/2002^1^ ou da Diretiva 86/635/CEE;
 
-78) "Taxa de incumprimento anual": o rácio entre o número de incumprimentos ocorridos durante um período que tem início um ano antes de uma data T e o número de devedores afetados a esse grau ou categoria um ano antes dessa data;
+78) «Taxa de incumprimento anual»: o rácio entre, por um lado, o número de devedores — ou, caso a definição de incumprimento seja aplicada ao nível da linha de crédito nos termos do artigo 178.º, n.º 1, segundo parágrafo, de linhas de crédito — em relação aos quais se considera que ocorreu um incumprimento durante um período com início um ano antes de uma data de observação T e, por outro, o número de devedores — ou, caso a definição de incumprimento seja aplicada ao nível da linha de crédito nos termos do artigo 178.º, n.º 1, segundo parágrafo, de linhas de crédito — afetados a esse grau ou categoria um ano antes dessa data de observação T;
 
-79) "Financiamento especulativo de bem imobiliário": empréstimo para fins de aquisição, remodelação ou construção de bens imóveis, ou com eles relacionados, no intuito de revenda com fins lucrativos;
+78-A) «Posições em risco sobre a aquisição de terrenos, a remodelação e a construção» ou «posições em risco ADC»: posições em risco sobre empresas ou entidades com objeto específico que financiam qualquer aquisição de terrenos para fins de remodelação e construção ou que financiam a remodelação e a construção de quaisquer bens imóveis destinados a habitação ou com fins comerciais;
+
+78-B) «Posição em risco não ADC»: qualquer posição em risco garantida por um ou mais bens imóveis destinados a habitação ou com fins comerciais que não seja uma posição em risco ADC;
 
 80) "Financiamento do comércio": financiamento, incluindo garantias, ligado à comercialização de bens e serviços através de produtos financeiros com um prazo de vencimento fixo curto (em geral inferior a 1 ano) sem renovação automática;
 
@@ -300,7 +394,7 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 97) "Obrigação de referência": uma obrigação utilizada para determinar o valor de liquidação em numerário de um derivado de crédito;
 
-98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^12^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0012)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
+98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^15^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0015)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
 
 99) "ECAI reconhecida": uma ECAI designada por uma instituição;
 
@@ -332,7 +426,7 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 113) "Goodwill": goodwill na mesma aceção do quadro contabilístico aplicável;
 
-114) "Participação indireta": qualquer exposição sobre uma entidade intermédia que tenha exposições sobre instrumentos de capital emitidos por uma entidade do setor financeiro quando, em caso de abatimento ao ativo a título permanente dos instrumentos de capital emitidos pela entidade do setor financeiro, a perda que daí resultar para a instituição não for significativamente diferente da perda em que a instituição incorreria se detivesse uma participação direta nesses instrumentos de capital emitidos pela entidade do setor financeiro;
+114) «Participação indireta» ou «detenção indireta»: qualquer posição em risco sobre uma entidade intermédia que tenha posições em risco sobre instrumentos de capital emitidos por uma entidade do setor financeiro ou sobre passivos emitidos por uma instituição quando, em caso de abatimento a título permanente dos instrumentos de capital emitidos pela entidade do setor financeiro ou dos passivos emitidos pela instituição, a perda que daí resultar para a instituição não for significativamente diferente da perda em que a instituição incorreria se detivesse uma participação direta nesses instrumentos de capital emitidos pela entidade do setor financeiro ou nesses passivos emitidos pela instituição;
 
 115) "Ativos intangíveis": ativos intangíveis na aceção do quadro contabilístico aplicável, incluído o goodwill;
 
@@ -356,13 +450,13 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 125) "Diferenças temporárias": diferenças temporárias na aceção do quadro contabilístico aplicável;
 
-126) "Participação sintética": um investimento de uma instituição num instrumento financeiro cujo valor esteja diretamente ligado ao valor dos instrumentos de capital emitidos por uma entidade do setor financeiro;
+126) «Participação sintética» ou «detenção sintética»: um investimento de uma instituição num instrumento financeiro cujo valor esteja diretamente ligado ao valor dos instrumentos de capital emitidos por uma entidade do setor financeiro ou ao valor dos passivos emitidos por uma instituição;
 
 127) "Sistema de contragarantias": um sistema que reúna cumulativamente as seguintes condições:
 
 a) As instituições estão abrangidas pelo mesmo sistema de proteção institucional a que se refere o artigo 113.º, n.º 7, ou estão associadas de modo permanente a uma rede de um organismo central;
 
-b) As instituições estão totalmente consolidadas, de acordo com o artigo 1.º, n.º 1, alíneas b), c), d), ou n.º 2 da Diretiva 83/349/CEE e estão incluídas na supervisão em base consolidada de uma instituição que seja a instituição-mãe num Estado-Membro de acordo com a Parte I, Título II, Capítulo 2, do presente regulamento, e estão sujeitas a um requisito de fundos próprios;
+b) As instituições estão totalmente consolidadas nos termos do artigo 22.º da Diretiva 2013/34/UE e estão incluídas na supervisão em base consolidada de uma instituição que é a instituição-mãe num Estado-Membro nos termos da Parte I, Título II, Capítulo 2, do presente regulamento e está sujeita a requisitos de fundos próprios;
 
 c) A instituição-mãe num Estado-Membro e as filiais estão estabelecidas no mesmo Estado-Membro e estão sujeitas a autorização e supervisão pela mesma autoridade competente;
 
@@ -404,7 +498,7 @@ c) A medida da exposição total da filial, a que se refere o artigo 429.º, n.�
 
 137) "Instrumento de recapitalização interna" (*bail in*): um instrumento de recapitalização interna na aceção do artigo 2.º, n.º 1, ponto 57), da Diretiva 2014/59/UE;
 
-138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0013));
+138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0016));
 
 139) "Operação de financiamento através de valores mobiliários" ou "OFVM": uma operação de recompra, uma operação de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, ou uma operação de empréstimo com imposição de margem;
 
@@ -416,7 +510,7 @@ c) A medida da exposição total da filial, a que se refere o artigo 429.º, n.�
 
 143) "Risco de mercadorias": o risco de perdas decorrentes de movimentos dos preços de mercadorias;
 
-144) "Mesa de negociação": um grupo bem definido de operadores criado pela instituição para gerir conjuntamente uma carteira de posições da carteira de negociação de acordo com uma estratégia comercial bem definida e coerente e que opera ao abrigo da mesma estrutura de gestão dos riscos;
+144) «Mesa de negociação»: um grupo bem definido, criado pela instituição nos termos do artigo 104.º-B, n.º 1, de operadores que gerem conjuntamente uma carteira de posições da carteira de negociação, ou as posições extra carteira de negociação a que se referem os n.^os^ 5 e 6 do mesmo artigo, de acordo com uma estratégia de negócio bem definida e coerente, e que operam ao abrigo da mesma estrutura de gestão dos riscos;
 
 145) "Instituição de pequena dimensão e não complexa": uma instituição que reúna cumulativamente as seguintes condições:
 
@@ -430,7 +524,7 @@ d) O volume das suas atividades da carteira de negociação é classificado como
 
 e) O valor total das suas posições em derivados detidas para efeitos de negociação não excede 2 % do total dos seus ativos patrimoniais e extrapatrimoniais, e o valor total da globalidade das suas posições em derivados não excede 5 %, sendo ambos os valores calculados nos termos do artigo 273.º-A, n.º 3;
 
-f) Mais de 75 % do total dos ativos consolidados e do total de passivos consolidados da instituição, excluindo em ambos os casos as exposições intragrupo, dizem respeito a atividades com contrapartes localizadas no Espaço Económico Europeu;
+f) Os ativos ou passivos consolidados da instituição relacionados com atividades com contrapartes localizadas no Espaço Económico Europeu, excluindo as posições em risco intragrupo no Espaço Económico Europeu, excedem 75 % do total dos ativos consolidados e do total dos passivos consolidados da instituição, excluindo em ambos os casos as posições em risco intragrupo;
 
 g) Não utiliza modelos internos para cumprir os requisitos prudenciais nos termos do presente regulamento exceto no que diz respeito às filiais que utilizem modelos internos desenvolvidos a nível do grupo, desde que o grupo esteja sujeito aos requisitos de divulgação estabelecidos no artigo 433.º-A ou no artigo 433.º-C em base consolidada;
 
@@ -452,9 +546,31 @@ d) O valor total dos seus ativos em base individual ou, se aplicável, com base 
 
 148) "Instituição não cotada": uma instituição que não emitiu valores mobiliários que estejam admitidos à negociação num mercado regulamentado de qualquer Estado-Membro, na aceção do artigo 4.º, n.º 1, ponto 21), da Diretiva 2014/65/UE;
 
-149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0014));
+149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0017));
 
-150) "Operadores em mercadorias e licenças de emissão": as empresas cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento em relação a derivados de mercadorias ou contratos de derivados de mercadorias a que se refere o anexo I, secção C, pontos 5, 6, 7, 9 e 10, da Diretiva 2014/65/UE, derivados de licenças de emissão a que se refere o anexo I, secção C, ponto 4, dessa diretiva, ou licenças de emissão a que se refere o anexo I, secção C, ponto 11), da mesma diretiva.
+150) "Operadores em mercadorias e licenças de emissão": as empresas cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento em relação a derivados de mercadorias ou contratos de derivados de mercadorias a que se refere o anexo I, secção C, pontos 5, 6, 7, 9 e 10, da Diretiva 2014/65/UE, derivados de licenças de emissão a que se refere o anexo I, secção C, ponto 4, dessa diretiva, ou licenças de emissão a que se refere o anexo I, secção C, ponto 11), da mesma diretiva;
+
+151) «Posição em risco renovável»: qualquer posição em risco na qual são permitidas flutuações dos saldos pendentes dos mutuários, com base nas suas decisões quanto à utilização e reembolso dos empréstimos, até um limite autorizado,
+
+152) «Posição em risco sobre partes intervenientes na transação»: qualquer posição em risco renovável com um historial de reembolso de pelo menos 12 meses e que seja uma das seguintes:
+
+a) Uma posição em risco relativamente à qual, numa base regular de pelo menos 12 meses, o saldo a reembolsar na data de reembolso prevista seguinte seja determinado como o montante utilizado numa data de referência predefinida, com uma data de reembolso prevista não posterior a 12 meses, desde que o saldo tenha sido integralmente reembolsado em cada data de reembolso prevista nos 12 meses anteriores;
+
+b) Uma linha de crédito a descoberto em que não tenham ocorrido levantamentos nos 12 meses anteriores;
+
+153) «Entidade do setor dos combustíveis fósseis»: uma sociedade ou empresa classificada em termos estatísticos como tendo a sua atividade económica principal no setor do carvão, do petróleo ou do gás, tal como estabelecido no anexo XXXIX, modelo 3, do Regulamento de Execução (UE) 2021/637 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0018)), e identificada por referência aos códigos da nomenclatura estatística das atividades económicas (NACE Revisão 2) enumerados no anexo I, secções B, C, D e G, do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0019)); se a atividade económica principal de uma sociedade ou empresa não estiver classificada por meio dos códigos NACE Revisão 2 estabelecidos no Regulamento (CE) n.º 1893/2006, ou de uma classificação nacional deles derivada, as instituições determinam de forma prudente se essa sociedade ou empresa tem a sua atividade principal num desses setores;
+
+154) «Posições em risco sujeitas ao impacto de fatores ambientais ou sociais»: posições em risco que prejudicam a ambição da União de alcançar os seus objetivos regulamentares relacionados com fatores ASG de uma forma que possa ter um impacto financeiro negativo nas instituições da União;
+
+155) «Entidade do sistema bancário paralelo»: uma entidade que exerce atividades bancárias fora do quadro regulamentado.
+
+Para efeitos do primeiro parágrafo, ponto 1, alínea b), subalíneas ii) e iii), quando a empresa fizer parte de um grupo de um país terceiro, os ativos totais de cada sucursal do grupo do país terceiro autorizada na União são incluídos no valor total combinado dos ativos de todas as empresas do grupo.
+
+Para efeitos do primeiro parágrafo, ponto 1, alínea b), subalínea iii), a autoridade responsável pela supervisão em base consolidada pode solicitar à empresa todas as informações pertinentes para tomar a sua decisão.
+
+Para efeitos do primeiro parágrafo, ponto 52-A, o risco jurídico não inclui os reembolsos a terceiros ou empregados nem os pagamentos de goodwill que se deveram a oportunidades de negócio, caso não tenha ocorrido violação de quaisquer regras ou da conduta ética e caso a instituição tenha cumprido as suas obrigações atempadamente. O risco jurídico também não inclui as despesas judiciais externas quando o evento que dá origem a essas despesas externas não é um evento de risco operacional.
+
+Para efeitos do primeiro parágrafo, ponto 145, alínea e), uma instituição pode excluir as posições em derivados que tomou junto dos seus clientes não financeiros e as posições em derivados que utiliza para cobrir essas posições, desde que o valor combinado das posições excluídas calculado nos termos do artigo 273.º-A, n.º 3, não exceda 10 % do total dos ativos patrimoniais e extrapatrimoniais da instituição.
 
 [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 2. As referências no presente regulamento a bens imóveis, a imóveis destinados à habitação, a imóveis para fins comerciais ou a hipotecas sobre esses bens imóveis incluem as ações de empresas finlandesas de construção de imóveis destinados à habitação, que atuem de acordo com a Lei finlandesa da construção de habitações, de 1991, ou legislação posterior equivalente. Os Estados-Membros ou respetivas autoridades competentes podem permitir que as ações que constituam uma detenção indireta equivalente de bens imóveis sejam tratadas como uma detenção direta de bens imóveis, desde que**◄** essa detenção indireta esteja expressamente regulada no direito nacional do Estado-Membro em causa e que, quando dada em garantia, proporcione uma proteção equivalente aos credores.
 

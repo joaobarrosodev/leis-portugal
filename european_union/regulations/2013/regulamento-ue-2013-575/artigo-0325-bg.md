@@ -1,24 +1,22 @@
 ###### Artigo 325.º-BG — Requisito de atribuição de lucros e perdas
 
-1. A mesa de negociação de uma instituição satisfaz os requisitos de atribuição de lucros e perdas se cumprir os requisitos definidos no presente artigo.
+1. Uma mesa de negociação de uma instituição satisfaz os requisitos de atribuição de lucros e perdas se as variações teóricas do valor da carteira dessa mesa de negociação baseadas no modelo de medição dos riscos da instituição forem próximas, ou suficientemente próximas, das variações hipotéticas do valor da carteira dessa mesa de negociação baseadas no modelo de fixação de preços da instituição.
 
-2. O requisito de atribuição de lucros e perdas garante que as variações teóricas no valor da carteira de uma mesa de negociação, baseadas no modelo de medição dos riscos da instituição, são suficientemente próximas das variações hipotéticas no valor da carteira da mesa de negociação, baseadas no modelo de determinação de preços da instituição.
+2. Não obstante o n.º 1 do presente artigo, se as variações teóricas do valor da carteira de uma mesa de negociação baseadas no modelo de medição dos riscos da instituição forem suficientemente próximas das variações hipotéticas do valor da carteira dessa mesa de negociação baseadas no modelo de fixação de preços da instituição, a instituição calcula, para todas as posições atribuídas a essa mesa de negociação, um requisito adicional de fundos próprios que acresce aos requisitos de fundos próprios a que se refere o artigo 325.º-BA, n.^os^ 1 e 2.
 
-3. Para cada posição de uma determinada mesa de negociação, o cumprimento, por parte de uma instituição, do requisito de atribuição de lucros e perdas conduz à identificação de uma lista precisa de fatores de risco considerados adequados para verificar se a instituição cumpre o requisito de verificações *a posteriori* definido no artigo 325.º-BF.
+3. Com base nos resultados do requisito de atribuição de lucros e perdas a que se refere o n.º 1 do presente artigo, a instituição determina e documenta uma lista precisa dos fatores de risco incluídos no seu modelo de medição dos riscos que são considerados adequados para verificar se a instituição cumpre o requisito de verificações *a posteriori* definido no artigo 325.º-BF. A instituição acompanha qualquer alteração da lista desses fatores de risco.
 
 4.
 
 A EBA elabora projetos de normas técnicas de regulamentação para especificar:
 
-a) Os critérios necessários para garantir que as variações teóricas no valor da carteira de uma mesa de negociação são suficientemente próximas das variações hipotéticas no valor da carteira dessa mesa de negociação para efeitos do n.º 2, tendo em conta a evolução regulamentar a nível internacional;
+a) Os critérios que determinam se as variações teóricas do valor da carteira de uma mesa de negociação são próximas ou suficientemente próximas das variações hipotéticas do valor da carteira dessa mesa de negociação para efeitos do n.º 1, tendo em conta a evolução regulamentar a nível internacional;
 
-b) As consequências para a instituição, caso as variações teóricas no valor da carteira de uma mesa de negociação não sejam suficientemente próximas das variações hipotéticas no valor da carteira dessa mesa de negociação para efeitos do n.º 2;
+b) O requisito adicional de fundos próprios a que se refere o n.º 2;
 
 c) A frequência com que a atribuição de lucros e perdas deve ser efetuada pela instituição;
 
-d) Os elementos técnicos a ser incluídos nas variações teóricas e hipotéticas no valor da carteira de uma mesa de negociação para efeitos do presente artigo;
-
-e) A forma como as instituições que utilizem o modelo interno devem agregar o requisito total de fundos próprios para risco de mercado de todas as suas posições da carteira de negociação e posições extra carteira de negociação que estão sujeitas a risco cambial ou a risco de mercadorias, tendo em conta as consequências a que se refere a alínea b).
+d) Os elementos técnicos a ser incluídos nas variações teóricas e hipotéticas no valor da carteira de uma mesa de negociação para efeitos do presente artigo.
 
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de julho de 2025.
 

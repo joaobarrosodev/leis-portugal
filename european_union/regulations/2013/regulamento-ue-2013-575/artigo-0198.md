@@ -16,10 +16,16 @@ Se um OIC investir em ações ou unidades de participação de outro OIC, as con
 
 O facto de um OIC utilizar instrumentos derivados para cobrir investimentos autorizados não impede que as ações ou unidades de participação desse organismo sejam elegíveis como caução.
 
-2. Caso o OIC ou qualquer OIC o subjacente não esteja limitado, em matéria de investimentos, aos instrumentos elegíveis para reconhecimento nos termos do artigo 197.º, n.^os^ 1 e 4, nem aos elementos mencionados no n.º 1, alínea a), do presente artigo as instituições podem utilizar ações ou unidades de participação nesse OIC como caução, num montante igual ao valor dos ativos elegíveis detidos por esse OIC, no pressuposto de que o OIC, ou qualquer dos seus OIC subjacentes, investiu em ativos não elegíveis até ao limite máximo permitido no respetivo prospeto ou documento equivalente.
+2.
 
-Caso os ativos não elegíveis possam vir a assumir um valor negativo devido a passivos ou passivos contingentes resultantes da propriedade, as instituições efetuam as duas operações seguintes:
+Se o OIC, ou qualquer OIC subjacente, não estiver limitado, em matéria de investimentos, a instrumentos que sejam elegíveis para reconhecimento nos termos do artigo 197.º, n.^os^ 1 e 4, e aos elementos referidos no n.º 1, alínea a), do presente artigo, aplica-se o seguinte:
 
-a) Calculam o valor total dos ativos não elegíveis;
+a) Se as instituições aplicarem a metodologia baseada na composição, a que se referem o artigo 132.º-A, n.º 1, ou o artigo 152.º, n.º 2, no que diz respeito a posições em risco diretas sobre um OIC, podem utilizar como caução ações ou unidades de participação nesse OIC, até um montante igual ao valor dos instrumentos detidos pelo OIC que sejam elegíveis nos termos do artigo 197.º, n.^os^ 1 e 4, e os elementos referidos no n.º 1, alínea a), do presente artigo;
 
-b) Se o montante obtido nos termos da alínea a) for negativo, subtraem o valor absoluto desse montante ao valor total dos ativos elegíveis.
+b) Se as instituições aplicarem a metodologia baseada no mandato, a que se referem o artigo 132-A.º, n.º 2, ou o artigo 152, n.º 5, no que diz respeito a posições em risco diretas sobre um OIC, podem utilizar como caução ações ou unidades de participação nesse OIC, até um montante igual ao valor dos instrumentos detidos por esse OIC que sejam elegíveis nos termos do artigo 197.º, n.^os^ 1 e 4, e os elementos referidos no n.º 1, alínea a), do presente artigo, no pressuposto de que o OIC, ou qualquer dos seus OIC subjacentes, investiu em instrumentos não elegíveis até ao limite máximo permitido nos respetivos mandatos.
+
+Caso os instrumentos não elegíveis possam vir a assumir um valor negativo devido a passivos ou passivos contingentes resultantes da propriedade, as instituições efetuam as duas operações seguintes:
+
+a) Calculam o valor total dos instrumentos não elegíveis;
+
+b) Se o montante obtido nos termos da alínea a) for negativo, subtraem o valor absoluto desse montante ao valor total dos instrumentos elegíveis.

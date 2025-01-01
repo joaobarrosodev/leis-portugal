@@ -1,6 +1,8 @@
 ###### Artigo 179.º — Requisitos gerais em matéria de estimativas
 
-1. Na quantificação dos parâmetros de risco a associar aos graus ou categorias de notação, as instituições devem aplicar os seguintes requisitos:
+1.
+
+Na quantificação dos parâmetros de risco a associar aos graus ou categorias de notação, as instituições devem aplicar os seguintes requisitos:
 
 a) As estimativas próprias dos parâmetros de risco PD, LGD, fatores de conversão e EL da instituição devem incorporar todos os dados, informações e métodos relevantes. As estimativas devem ser elaboradas com base na experiência adquirida e em elementos empíricos, não devendo basear-se meramente em considerações subjetivas. As estimativas devem ser plausíveis e intuitivas e fundamentar-se nos principais fatores determinantes dos diferentes parâmetros de risco. Quanto menos dados a instituição tiver à sua disposição, tanto mais prudentes devem ser as suas estimativas;
 
@@ -12,11 +14,13 @@ d) As posições em risco incluídas na amostra utilizada para efeitos da estima
 
 e) No que respeita aos montantes a receber adquiridos, as estimativas devem refletir toda a informação relevante de que a instituição adquirente disponha acerca da qualidade dos montantes a receber subjacentes, incluindo dados sobre conjuntos semelhantes fornecidos pelo vendedor, pela instituição adquirente ou por fontes externas. A instituição adquirente verifica quaisquer dados utilizados fornecidos pelo vendedor;
 
-f) As instituições devem acrescentar às suas estimativas próprias uma margem de prudência de modo a acomodar os erros de estimação. Quanto menos satisfatórios forem considerados os métodos e os dados utilizados, maior é o erro esperado e mais elevada deve ser a margem de prudência.
+f) A fim de superar as distorções, as instituições devem incluir nas suas estimativas, na medida do possível, ajustamentos adequados; após a inclusão de ajustamentos adequados, as instituições devem acrescentar às suas estimativas uma margem de conservadorismo suficiente relacionada com o intervalo esperado de erros de estimação; quanto menos satisfatórios forem considerados os métodos e os dados utilizados, maior é o intervalo esperado de erro e maior deve ser a margem de conservadorismo.
 
 Quando as instituições utilizarem estimativas diferentes para o cálculo dos ponderadores de risco e para efeitos internos, essa utilização deve ser documentada e razoável. Se as instituições puderem demonstrar às respetivas autoridades competentes que, relativamente aos dados recolhidos antes de 1 de janeiro de 2007, procederam a ajustamentos adequados com vista a assegurar uma equivalência, em termos gerais, com a definição de incumprimento constante do artigo 178.º, ou de perda, as autoridades competentes podem permitir-lhes alguma flexibilidade na aplicação das normas prescritas em matéria de dados.
 
-2. A instituição que utilize dados partilhados com outras instituições deve cumprir os seguintes requisitos:
+2.
+
+A instituição que utilize dados partilhados com outras instituições deve cumprir os seguintes requisitos:
 
 a) Os sistemas e os critérios de notação utilizados pelas outras instituições são semelhantes aos que a instituição utiliza;
 

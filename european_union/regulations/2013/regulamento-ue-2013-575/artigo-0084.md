@@ -6,15 +6,17 @@ As instituições determinam o montante dos interesses minoritários de uma fili
 
 a) Os fundos próprios principais de nível 1 da filial deduzidos do menor dos seguintes montantes:
 
-i) o montante dos fundos próprios principais de nível 1 dessa filial necessário para perfazer, de acordo com o seguinte:
+i) o montante dos fundos próprios principais de nível 1 dessa filial necessário para satisfazer o seguinte:
 
-— a soma do requisito estabelecido no artigo 92.º, n.º 1, alínea a) do presente regulamento, dos requisitos a que se referem os artigos 458.º e 459.º do presente regulamento, dos requisitos específicos de fundos próprios a que se refere o artigo 104.º da Diretiva 2013/36/UE, do requisito combinado de reservas de fundos próprios, tal como definido no artigo 128.º, ponto 6, dessa diretiva, e de qualquer outra regulamentação local adicional em matéria de supervisão em países terceiros, na medida em que esses requisitos tenham de ser cumpridos através de fundos próprios principais de nível 1,
+1) se a filial for uma das enumeradas no artigo 81.º, n.º 1, alínea a), do presente regulamento, mas não uma empresa de investimento nem uma companhia financeira de investimento intermédia, a soma do requisito estabelecido no artigo 92.º, n.º 1, alínea a), do presente regulamento, dos requisitos a que se referem os artigos 458.º e 459.º do presente regulamento, dos requisitos específicos de fundos próprios a que se refere o artigo 104.º da Diretiva 2013/36/UE e do requisito combinado de reservas de fundos próprios definido no artigo 128.º, ponto 6, dessa diretiva, ou qualquer regulamentação local em matéria de supervisão em países terceiros, na medida em que esses requisitos tenham de ser cumpridos através de fundos próprios principais de nível 1;
 
-— se a filial for uma empresa de investimento, a soma do requisito estabelecido no artigo 11.º do Regulamento (UE) 2019/2033, dos requisitos específicos de fundos próprios a que se refere o artigo 39.º, n.º 2, alínea a), da Diretiva (UE) 2019/2034, e de qualquer outra regulamentação local adicional em matéria de supervisão em países terceiros, na medida em que esses requisitos tenham de ser cumpridos através de fundos próprios principais de nível 1,
+2) se a filial for uma empresa de investimento ou uma companhia financeira de investimento intermédia, a soma do requisito estabelecido no artigo 11.º do Regulamento (UE) 2019/2033 e dos requisitos específicos de fundos próprios a que se refere o artigo 39.º, n.º 2, alínea a), da Diretiva (UE) 2019/2034, ou qualquer regulamentação local em matéria de supervisão em países terceiros, na medida em que esses requisitos tenham de ser cumpridos através de fundos próprios principais de nível 1,
 
-ii) o montante dos fundos próprios principais de nível 1 consolidados relativo a essa filial que seja necessário em base consolidada para perfazer a soma do requisito estabelecido no artigo 92.º, n.º 1, alínea a) do presente regulamento, dos requisitos a que se referem os artigos 458.º e 459.º do presente regulamento, dos requisitos específicos de fundos próprios a que se refere o artigo 104.º da Diretiva 2013/36/UE, do requisito combinado de reservas de fundos próprios, tal como definido no artigo 128.º, ponto 6, dessa diretiva, e de qualquer outra regulamentação local adicional em matéria de supervisão em países terceiros, na medida em que esses requisitos tenham de ser cumpridos através de fundos próprios principais de nível 1;
+ii) o montante dos fundos próprios principais de nível 1 consolidados relativo a essa filial que seja necessário em base consolidada para satisfazer a soma do requisito estabelecido no artigo 92.º, n.º 1, alínea a) do presente regulamento, dos requisitos a que se referem os artigos 458.º e 459.º do presente regulamento, dos requisitos específicos de fundos próprios a que se refere o artigo 104.º da Diretiva 2013/36/UE e do requisito combinado de reservas de fundos próprios definido no artigo 128.º, ponto 6, dessa diretiva, ou qualquer regulamentação local em matéria de supervisão em países terceiros, na medida em que esses requisitos tenham de ser cumpridos através de fundos próprios principais de nível 1;
 
 b) Os interesses minoritários da filial expressos em percentagem da totalidade dos elementos de fundos próprios principais de nível 1 dessa empresa.
+
+Em derrogação do primeiro parágrafo, alínea a), a autoridade competente pode autorizar uma instituição a subtrair um dos montantes a que se refere a alínea a), subalíneas i) ou ii), assim que essa instituição tenha demonstrado, a contento da autoridade competente, que o montante adicional de interesses minoritários está disponível para absorver perdas a nível consolidado.
 
 2. O cálculo a que se refere o n.º 1 é efetuado em base subconsolidada para cada uma das filiais a que se refere o artigo 81.º, n.º 1.
 
@@ -36,7 +38,7 @@ a) A sua atividade principal é a aquisição de participações;
 
 b) Está sujeita a supervisão prudencial em base consolidada;
 
-c) Efetua a consolidação de uma instituição filial em que detenha apenas uma participação minoritária em virtude da relação de controlo definida no artigo 1.º da Diretiva 83/349/CEE;
+c) Efetua a consolidação de uma instituição filial em que detenha apenas uma participação minoritária em virtude da relação de controlo definida no artigo 4.º, n.º 1, ponto 37;
 
 d) Mais de 90 % dos fundos próprios principais de nível 1 consolidado exigido provém da instituição filial a que se refere a alínea c), calculado em base subconsolidada.
 

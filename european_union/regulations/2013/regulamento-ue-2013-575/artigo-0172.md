@@ -2,7 +2,7 @@
 
 1.
 
-Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, e para as posições em risco sobre ações quando a instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, a afetação das posições em risco é realizada de acordo com os seguintes critérios:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Para as posições em risco sobre administrações centrais e bancos centrais, as posições em risco sobre administrações regionais, autoridades locais e entidades do setor público, as posições em risco sobre instituições e as posições em risco sobre empresas, a afetação das posições em risco é realizada de acordo com os seguintes critérios:**◄**
 
 a) Cada devedor é afetado a um determinado grau no âmbito do processo da aprovação do crédito;
 
@@ -10,7 +10,7 @@ b) Para as posições em risco em relação às quais as instituições tenham s
 
 c) As instituições que utilizem os métodos estabelecidos no artigo 153.º, n.º 5, para a atribuição de ponderadores de risco a posições em risco decorrentes de empréstimos especializados afetam cada uma dessas posições em risco a um grau, nos termos do artigo 170.º, n.º 2;
 
-d) Cada entidade jurídica distinta que seja uma fonte de risco para a instituição é objeto de uma notação própria. A instituição deve dispor de políticas adequadas relativamente ao tratamento dos seus clientes e grupos de clientes interligados;
+d) Cada entidade jurídica distinta que seja uma fonte de risco para a instituição é objeto de uma notação própria;
 
 e) As diferentes posições em risco perante um mesmo devedor são afetas ao mesmo grau de devedores, independentemente de eventuais diferenças na natureza de cada operação específica. No entanto, quando diferentes posições puderem resultar em diferentes graus de notação de um mesmo devedor, é aplicável o seguinte:
 
@@ -19,6 +19,10 @@ i) risco de transferência a partir de outro país, consoante as posições em r
 ii) garantias associadas a uma posição em risco, que podem ter por efeito um ajustamento na afetação a um grau de devedores,
 
 iii) legislação em matéria de proteção dos consumidores, sigilo bancário ou outra legislação que proíba a transmissão de dados dos clientes.
+
+Para efeitos do primeiro parágrafo, alínea d), a instituição deve dispor de políticas adequadas para o tratamento dos clientes devedores individuais e dos grupos de clientes ligados entre si. Essas políticas devem incluir um processo de identificação do risco específico de correlação desfavorável para cada entidade jurídica à qual a instituição esteja exposta.
+
+Para efeitos do capítulo 6, as operações com contrapartes em que tenha sido identificado um risco específico de correlação desfavorável devem ser tratadas de forma diferente aquando do cálculo do valor da sua posição em risco.
 
 2. Em relação às posições em risco sobre a carteira de retalho, cada posição em risco é afetada a um grau ou a uma categoria no âmbito do processo de aprovação do crédito.
 

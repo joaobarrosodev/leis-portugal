@@ -58,7 +58,7 @@ Para efeitos do artigo 92.º-B, as referências à entidade de resolução nas a
 
 3.
 
-Para além dos passivos a que se refere o n.º 2, do presente artigo, a autoridade de resolução pode autorizar que os passivos sejam considerados instrumentos de passivos elegíveis até um montante agregado que não exceda 3,5 % do montante total das posições em risco calculado nos termos do artigo 92.º, n.^os^ 3 e 4, desde que:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Para além dos passivos a que se refere o n.º 2 do presente artigo, a autoridade de resolução pode autorizar que os passivos sejam considerados instrumentos de passivos elegíveis até um montante agregado que não exceda 3,5 % do montante total das posições em risco calculado nos termos do artigo 92.º, n.º 3, desde que:**◄**
 
 a) Estejam cumulativamente reunidas as condições definidas no n.º 2, com exceção da condição definida no primeiro parágrafo, alínea d), desse número;
 

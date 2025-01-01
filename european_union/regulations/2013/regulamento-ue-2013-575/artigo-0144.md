@@ -14,11 +14,11 @@ d) A instituição recolhe e armazena todos os dados relevantes a fim de apoiar 
 
 e) A instituição documenta os seus sistemas de notação e os fundamentos subjacentes à sua conceção e valida esses sistemas;
 
-f) A instituição validou cada sistema de notação e cada método dos modelos internos para posições em risco sobre ações durante um período de tempo adequado antes de ter obtido autorização para utilizar esse sistema de notação ou método dos modelos internos para posições em risco sobre ações, avaliou, durante esse período de tempo, se esse sistema de notação ou esse método dos modelos internos para posições em risco sobre ações é adequado ao âmbito de aplicação do sistema de notação ou do método dos modelos internos para posições em risco sobre ações, e efetuou as alterações necessárias aos referidos sistemas de notação ou métodos de modelos internos para posições em risco sobre ações na sequência da sua avaliação;
+f) A instituição validou cada sistema de notação durante um período adequado antes da autorização para utilizar esse sistema de notação, avaliou, durante esse período, se cada sistema de notação é adequado ao âmbito de aplicação desse sistema de notação e, na sequência da sua avaliação, introduziu as alterações necessárias em cada sistema de notação;
 
 g) A instituição calculou, de acordo com o Método IRB, os requisitos de fundos próprios resultantes das suas estimativas de parâmetros de risco e está em condições de comunicar as informações exigidas pelo artigo 430.º;
 
-h) A instituição afetou e continua a afetar cada posição em risco, no âmbito de aplicação de um sistema de notação, a um grau ou categoria de notação desse sistema de notação; a instituição afetou e continua a afetar cada posição em risco, no âmbito de aplicação de um método para posições em risco sobre ações, ao mesmo método dos modelos internos.
+h) A instituição afetou e continua a afetar cada posição em risco, no âmbito de aplicação de um sistema de notação, a um grau ou categoria de notação desse sistema de notação.
 
 O requisito de utilização do Método IRB, incluindo estimativas próprias de LGD e de fatores de conversão, é também aplicável se uma instituição tiver implementado um sistema de notação, ou um modelo utilizado no âmbito de um sistema de notação, que adquiriu com recurso a uma entidade terceira.
 

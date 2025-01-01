@@ -1,21 +1,35 @@
-###### Artigo 230.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas para outras cauções elegíveis no âmbito do Método IRB
+###### Artigo 230.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas para uma posição em risco com proteção real de crédito elegível no âmbito do Método IRB
 
-1. As instituições devem utilizar as LGD* calculadas nos termos do presente número e do n.º 2 como as LGD para efeitos do Capítulo 3.
+1.
 
-Se o rácio entre o valor da caução (C) e o valor da posição em risco (E) for inferior ao nível mínimo de garantia exigido para a posição em risco (C*), conforme estabelecido no Quadro 5, as LGD* devem ser as LGD previstas no Capítulo 3 para as posições em risco não garantidas sobre a contraparte. Para este efeito, as instituições devem calcular o montante da posição em risco dos elementos enumerados no artigo 166.º, n.^os^ 8 a 10, utilizando um fator de conversão ou uma percentagem de 100 %, em vez dos fatores de conversão ou das percentagens indicadas nesses números.
+No âmbito do Método IRB, com exceção das posições em risco abrangidas pelo âmbito de aplicação do artigo 220.º, as instituições utilizam a LGD efetiva (LGD*) como a LGD para efeitos do capítulo 3 para reconhecer a proteção real de crédito elegível nos termos do presente capítulo. As instituições calculam a LGD * do seguinte modo:
 
-Se o rácio entre o valor da caução e o valor da posição em risco exceder um segundo limiar mais elevado de C**, tal como previsto no Quadro 5, as LGD* devem ser as indicadas no Quadro 5.
+em que:
 
-Se o nível exigido de garantia C** não for alcançado no que se refere à posição em risco como um todo, as instituições devem considerar essa posição como duas posições em risco separadas — uma correspondente à parte em relação à qual o nível exigido de garantia C** se encontra satisfeito e a outra correspondente à parte remanescente da posição.
+E = valor da posição em risco antes de se ter em conta o efeito da proteção real de crédito; em relação a uma posição em risco garantida por cauções financeiras elegíveis nos termos do presente capítulo, esse montante é calculado nos termos do artigo 223.º, n.º 3; no caso de valores mobiliários emprestados ou entregues, esse montante é igual ao numerário emprestado ou aos valores mobiliários emprestados ou entregues; no caso de valores mobiliários emprestados ou entregues, o valor da posição em risco é aumentado mediante a aplicação do ajustamento de volatilidade (HE) nos termos dos artigos 223.º a 227.º;
+
+ES = valor atual da proteção real de crédito recebida, após aplicação do ajustamento de volatilidade aplicável a esse tipo de proteção real de crédito (HC) e aplicação do ajustamento de volatilidade para desfasamentos entre moedas (Hfx) entre a posição em risco e a proteção real de crédito nos termos dos n.^os^ 2 e 3; ES tem o limite máximo seguinte: E·(1+HE);
+
+EU = E·(1+HE) — ES;
+
+LGDU = LGD aplicável a uma posição em risco não garantida nos termos do artigo 161.º, n.º 1;
+
+LGDS = LGD aplicável às posições em risco garantidas pelo tipo de FCP elegível utilizado na operação, tal como especificado no n.º 2, quadro 1.
 
 2.
 
-As LGD* aplicáveis e os níveis de garantia exigidos relativamente às partes garantidas da posição em risco constam do Quadro 5 do presente número.
+O quadro 1 especifica os valores de LGDS e Hc aplicáveis na fórmula estabelecida no n.º 1.
 
-|  | LGD* para posições em risco não subordinadas | LGD* para posições em risco subordinadas | Nível mínimo de garantia exigido para a posição em risco (C*) | Nível mínimo de garantia exigido para a posição em risco (C**) |
-| --- | --- | --- | --- | --- |
-| Montantes a receber | 35 % | 65 % | 0 % | 125 % |
-| Imóveis destinados à habitação/Imóveis para fins comerciais | 35 % | 65 % | 30 % | 140 % |
-| Outras cauções | 40 % | 70 % | 30 % | 140 % |
+| Tipo de FCP | LGDS | Ajustamento de volatilidade (Hc) |
+| --- | --- | --- |
+| Cauções financeiras | 0 % | Ajustamento de volatilidade Hc nos termos dos artigos 224.º a 227.º |
+| Montantes a receber | 20 % | 40 % |
+| Bens imóveis destinados a habitação e bens imóveis com fins comerciais | 20 % | 40 % |
+| Outras cauções de natureza real | 25 % | 40 % |
+| FCP inelegível | Não aplicável | 100 % |
 
-3. Em alternativa ao tratamento previsto nos n.^os^ 1 e 2, e sob reserva do artigo 124.º, n.º 2, as instituições podem aplicar um ponderador de risco de 50 % à parte da posição em risco que, dentro dos limites estabelecidos, respetivamente, no artigo 125.º, n.º 2, alínea d), e no artigo 126.º, n.º 2, alínea d), [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) se encontra totalmente garantida por imóveis destinados à habitação ou por imóveis para fins comerciais situados no território de um Estado-Membro, caso estejam cumulativamente reunidas as condições previstas no artigo 199.º, n.ºs 3 ou 4.**◄**
+3. Quando uma proteção real de crédito elegível estiver denominada numa moeda diferente da moeda da posição em risco, o ajustamento de volatilidade para o desfasamento entre moedas (Hfx) deve ser o mesmo que o aplicável nos termos dos artigos 224.º a 227.º.
+
+4. Em alternativa ao tratamento previsto nos n.^os^ 1 e 2 do presente artigo, e sob reserva do artigo 124.º, n.º 9, as instituições podem aplicar um ponderador de risco de 50 % à parte da posição em risco que, dentro dos limites estabelecidos, respetivamente, no artigo 125.º, n.º 1, primeiro parágrafo, e no artigo 126.º, n.º 1, primeiro parágrafo, se encontra totalmente garantida por bens imóveis destinados a habitação ou por bens imóveis com fins comerciais situados no território de um Estado-Membro, caso estejam cumulativamente reunidas as condições previstas no artigo 199.º, n.º 3 ou n.º 4.
+
+5. Para calcular os montantes das posições ponderadas pelo risco e os montantes das perdas esperadas para as posições em risco IRB abrangidas pelo âmbito de aplicação do artigo 220.º, as instituições utilizam E * nos termos do artigo 220.º, n.º 4, e utilizam a LGD para as posições em risco não garantidas, tal como estabelecido no artigo 161.º, n.º 1, alíneas a), a-A) e b).

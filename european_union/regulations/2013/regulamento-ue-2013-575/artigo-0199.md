@@ -14,19 +14,21 @@ d) Locação nos termos do n.º 7.
 
 2.
 
-Salvo disposição em contrário a título do artigo 124.º, n.º 2, as instituições podem utilizar como cauções elegíveis bens imóveis destinados à habitação que estão ou serão ocupados ou arrendados pelo proprietário, ou pelo beneficiário no caso de sociedades de investimento pessoais, e bens imóveis para fins comerciais, incluindo escritórios e outras instalações comerciais, quando estiverem preenchidas as duas condições seguintes:
+Salvo disposição em contrário a título do artigo 124.º, n.º 9, as instituições podem utilizar como cauções elegíveis bens imóveis destinados a habitação que estão ou serão ocupados ou arrendados pelo proprietário, ou pelo beneficiário no caso de sociedades de investimento pessoais, e bens imóveis com fins comerciais, incluindo escritórios e outras instalações comerciais, quando estiverem preenchidas as duas condições seguintes:
 
-a) O valor do imóvel não depende substancialmente da qualidade de crédito do devedor. Ao determinarem o caráter substancial de tal dependência, as instituições podem excluir as situações em que tanto o valor do imóvel como o desempenho do mutuário sejam afetados por fatores puramente macroeconómicos;
+a) O valor do bem imóvel não depende substancialmente da qualidade de crédito do devedor;
 
-b) O risco do mutuário não depende substancialmente do rendimento do bem imóvel ou projeto subjacente, mas antes da capacidade subjacente do mutuário para reembolsar a dívida a partir de outras fontes, pelo que o reembolso da linha de crédito não depende substancialmente de qualquer fluxo de caixa gerado pelo bem imóvel subjacente que serve de caução.
+b) O risco do mutuário não depende substancialmente do rendimento do bem imóvel ou projeto subjacente, mas antes da capacidade subjacente do mutuário para reembolsar a dívida a partir de outras fontes, pelo que o reembolso da linha de crédito não depende substancialmente de nenhum fluxo de caixa gerado pelo bem imóvel subjacente que serve de caução.
+
+Para efeitos do primeiro parágrafo, alínea a), as instituições podem excluir as situações em que tanto o valor do bem imóvel como o desempenho do mutuário sejam afetados por fatores puramente macroeconómicos.
 
 3.
 
 As instituições podem derrogar o n.º 2, alínea b), relativamente a posições em risco garantidas por bens imóveis destinados à habitação situados no território de um Estado-Membro, se a autoridade competente desse Estado-Membro tiver publicado dados comprovativos da existência de um mercado imobiliário residencial bem desenvolvido e implantado há longa data nesse território, com taxas de perdas que não excedam nenhum dos seguintes limites:
 
-a) Perdas resultantes de empréstimos garantidos por bens imóveis destinados à habitação até 80 % do valor de mercado ou 80 % do valor de hipoteca do bem, salvo disposição em contrário a título do artigo 124.º, n.º 2, que não excedam 0,3 % dos empréstimos em dívida garantidos por bens imóveis destinados à habitação num determinado ano;
+a) O montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea a), dividido pelo montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea c), não excede 0,3 %;
 
-b) Perdas totais resultantes de empréstimos garantidos por bens imóveis destinados à habitação que não excedam 0,5 % dos empréstimos em dívida garantidos por bens imóveis destinados à habitação num determinado ano.
+b) O montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea b), dividido pelo montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea c), não excede 0,5 %.
 
 Quando uma das condições estabelecidas nas alíneas a) ou b) do primeiro parágrafo não for preenchida num determinado ano, as instituições não devem utilizar o tratamento previsto no referido parágrafo até que ambas as condições voltem a estar satisfeitas num ano posterior.
 
@@ -34,13 +36,17 @@ Quando uma das condições estabelecidas nas alíneas a) ou b) do primeiro pará
 
 As instituições podem derrogar o n.º 2, alínea b), relativamente a bens imóveis para fins comerciais situados no território de um Estado-Membro, se a autoridade competente desse Estado-Membro tiver publicado dados comprovativos da existência de um mercado de bens imóveis para fins comerciais bem desenvolvido e implantado há longa data nesse território,**◄** com taxas de perdas que não excedam nenhum dos seguintes limites:
 
-a) Perdas resultantes de empréstimos garantidos por bens imóveis para fins comerciais até 50 % do valor de mercado ou 60 % do valor de hipoteca do bem que não excedam 0,3 % dos empréstimos em dívida garantidos por bens imóveis para fins comerciais num determinado ano;
+a) O montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea d), dividido pelo montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea f), não excede 0,3 %;
 
-b) Perdas totais resultantes de empréstimos garantidos por bens imóveis para fins comerciais que não excedam 0,5 % dos empréstimos em dívida garantidos por bens imóveis para fins comerciais num determinado ano.
+b) O montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea e), dividido pelo montante agregado reportado pelas instituições nos termos do artigo 430.º-A, n.º 1, alínea f), não excede 0,5 %.
 
 Quando uma das condições estabelecidas nas alíneas a) ou b) do primeiro parágrafo não for preenchida num determinado ano, as instituições não utilizam o tratamento previsto nesse parágrafo até que ambas as condições voltem a estar satisfeitas num ano posterior.
 
+4-A. As instituições podem também aplicar as derrogações a que se referem os n.^os^ 3 e 4 do presente artigo nos casos em que a autoridade competente de um país terceiro que aplique disposições em matéria de supervisão e regulamentação pelo menos equivalentes às aplicadas na União, tal como determinado por decisão da Comissão adotada nos termos do artigo 107.º, n.º 4, publique as taxas de perda correspondentes para as posições em risco garantidas por bens imóveis destinados a habitação ou com fins comerciais situados no território desse país terceiro.
+
 5. As instituições podem utilizar como caução elegível montantes a receber relacionados com uma transação comercial ou com operações com um prazo de vencimento inicial igual ou inferior a um ano. Os montantes a receber elegíveis não incluem os relacionados com titularizações, subparticipações ou derivados de crédito nem montantes devidos por entidades associadas.
+
+Sempre que uma instituição de crédito pública de desenvolvimento, na aceção do artigo 429.º-A, n.º 2, do presente regulamento, emita um empréstimo de fomento na aceção do artigo 429.º-A, n.º 3, do presente regulamento a outra instituição, ou a uma instituição financeira autorizada a exercer as atividades referidas no anexo I, pontos 2 ou 3, da Diretiva 2013/36/UE e que preencha as condições previstas no artigo 119.º, n.º 5, do presente regulamento, e essa outra instituição ou instituição financeira transfira direta ou indiretamente esse empréstimo de fomento para um devedor final e ceda o montante a receber do empréstimo de fomento a título de caução à instituição de crédito pública de desenvolvimento, a instituição de crédito pública de desenvolvimento pode utilizar o montante a receber a título de caução elegível, independentemente do prazo de vencimento inicial do montante a receber cedido.
 
 6.
 
@@ -52,7 +58,7 @@ b) Existem preços de mercado bem estabelecidos e divulgados publicamente para a
 
 c) A instituição analisa os preços de mercado, o tempo e os custos necessários para ativar a caução e os rendimentos que pode obter a partir da mesma;
 
-d) A instituição deve demonstrar que os rendimentos obtidos a partir da caução não serão inferiores a 70 % do valor da mesma em mais de 10 % de todas as liquidações para um determinado tipo de caução. Em caso de volatilidade significativa nos preços de mercado, a instituição demonstra, a contento das suas autoridades competentes, que a sua avaliação da caução é suficientemente prudente.
+d) A instituição demonstra que, em pelo menos 90 % de todas as liquidações para um determinado tipo de caução, os rendimentos obtidos a partir da caução não são inferiores a 70 % do valor da mesma; em caso de volatilidade significativa nos preços de mercado, a instituição demonstra, a contento da sua autoridade competente, que a sua avaliação da caução é suficientemente conservadora.
 
 As instituições devem documentar o cumprimento das condições especificadas nas alíneas a) a d) do primeiro parágrafo, bem como das especificadas no artigo 210.º.
 

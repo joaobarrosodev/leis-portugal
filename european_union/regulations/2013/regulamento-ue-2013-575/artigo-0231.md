@@ -1,11 +1,9 @@
-###### Artigo 231.º — Cálculo dos montantes das posições ponderadas pelo risco e das perdas esperadas no caso de conjuntos de cauções mistas
+###### Artigo 231.º — Cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas no caso de conjuntos de proteções reais de crédito elegíveis para uma posição em risco tratada de acordo com o Método IRB
 
-1. As instituições devem calcular o valor das LGD* a utilizar como LGD para efeitos do Capítulo 3 nos termos dos n.^os^ 2 e 3 se estiverem preenchidas ambas as seguintes condições:
+As instituições que tenham obtido múltiplos tipos de proteção real de crédito podem, para as posições em risco tratadas de acordo com o Método IRB, aplicar a fórmula estabelecida no artigo 230.º, sequencialmente, para cada tipo de caução individual. Para esse efeito, após cada fase de reconhecimento de um tipo individual de FCP, essas instituições reduzem o valor remanescente da posição em risco não garantida (EU) pelo valor ajustado da caução (ES) reconhecido nessa fase. Nos termos do artigo 230.º, n.º 1, o total dos ES em todos os tipos de proteção real de crédito deve ter um limite máximo de E·(1+HE), resultante da seguinte fórmula:
 
-a) A instituição utiliza o Método IRB para calcular os montantes das posições ponderadas pelo risco e os montantes das perdas esperadas;
+em que:
 
-b) Uma posição em risco encontra-se garantida por cauções financeiras e por outras cauções elegíveis.
+LGDS,i = LGD aplicável à FCP i, conforme especificado no artigo 230.º, n.º 2;
 
-2. As instituições devem subdividir o valor da posição em risco ajustado pela volatilidade – obtido através da aplicação do ajustamento de volatilidade previsto no artigo 223.º, n.º 5, ao valor da posição em risco – em diferentes parcelas, de modo a obter uma parcela coberta pela caução financeira elegível, uma parcela coberta por montantes a receber, uma parcela coberta pela garantia constituída por imóveis para fins comerciais ou para fins de habitação, uma parcela coberta por outras cauções elegíveis e uma parcela não garantida, consoante aplicável.
-
-3. As instituições calculam as LGD* de cada parcela da posição em risco obtida no n.º 2 separadamente, nos termos das disposições relevantes do presente capítulo.
+ES,i = valor atual da FCP i recebida, após aplicação do ajustamento de volatilidade aplicável ao tipo de FCP (Hc) nos termos do artigo 230.º, n.º 2.

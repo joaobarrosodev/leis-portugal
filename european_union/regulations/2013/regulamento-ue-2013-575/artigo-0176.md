@@ -2,7 +2,9 @@
 
 1. As instituições recolhem e armazenam dados sobre os aspetos associados às suas notações internas, conforme exigido na Parte 8.
 
-2. Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, e para as posições em risco sobre ações quando uma instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, as instituições recolhem e armazenam os seguintes dados:
+2.
+
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Para as posições em risco sobre administrações centrais e bancos centrais, as posições em risco sobre administrações regionais, autoridades locais e entidades do setor público, as posições em risco sobre instituições e as posições em risco sobre empresas, as instituições recolhem e armazenam os seguintes dados:**◄**
 
 a) Registo completo das notações atribuídas aos devedores e aos garantes reconhecidos;
 
@@ -18,9 +20,11 @@ f) Datas e circunstâncias dos incumprimentos;
 
 g) Dados sobre a PD e taxas de incumprimento registadas associadas a cada grau de notação e sobre a migração das notações.
 
-3. As instituições que não utilizem estimativas próprias de LGD e de fatores de conversão recolhem e armazenam dados que permitam a comparação entre o valor observado de LGD e os valores estabelecidos no artigo 161.º, n.º 1, e a comparação entre o valor observado dos fatores de conversão e os valores estabelecidos no artigo 166.º, n.º 8.
+3. Para as posições em risco relativamente às quais o presente capítulo permite a utilização de estimativas próprias de LGD ou a utilização de IRB-CCF, mas em relação às quais as instituições não utilizem estimativas próprias de LGD ou IRB-CCF, as instituições recolhem e armazenam dados que permitam a comparação entre os valores observados da LGD e os valores estabelecidos no artigo 161.º, n.º 1, e entre o valor observado do CCF e a SA-CCF estabelecida no artigo 166.º, n.º 8-A.
 
-4. As instituições que utilizem estimativas próprias de LGD e de fatores de conversão recolhem e armazenam os seguintes dados:
+4.
+
+As instituições que utilizem estimativas próprias de LGD e de fatores de conversão recolhem e armazenam os seguintes dados:
 
 a) Registo completo das notações das facilidades de crédito e das estimativas de LGD e dos fatores de conversão associados a cada grau de notação;
 
@@ -36,7 +40,9 @@ f) Dados relativos à LGD da posição em risco, antes e após a avaliação dos
 
 g) Dados relativos às componentes de perda para cada posição em situação de incumprimento.
 
-5. Em relação a posições em risco sobre a carteira de retalho, as instituições recolhem e armazenam:
+5.
+
+Em relação a posições em risco sobre a carteira de retalho, as instituições recolhem e armazenam:
 
 a) Dados utilizados no processo de afetação das posições em risco a cada grau ou categoria;
 

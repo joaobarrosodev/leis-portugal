@@ -6,7 +6,7 @@
 
 3. As instituições estabelecem e mantêm sistemas e controlos para gerir a carteira de negociação, nos termos do artigo 103.º
 
-4. Para efeitos dos requisitos de reporte definidos no artigo 430.º-B, n.º 3, as posições da carteira de negociação são atribuídas às mesas de negociação estabelecidas, nos termos do artigo 104.º-B.
+4. Para efeitos do cálculo dos requisitos de fundos próprios para o risco de mercado de acordo com o método a que se refere o artigo 325.º, n.º 1, alínea b), as posições da carteira de negociação são afetadas às mesas de negociação.
 
 5. As posições da carteira de negociação estão sujeitas aos requisitos de avaliação prudente especificados no artigo 105.º
 

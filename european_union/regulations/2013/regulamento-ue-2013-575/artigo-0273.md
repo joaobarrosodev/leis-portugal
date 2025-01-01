@@ -1,6 +1,6 @@
 ###### Artigo 273.º — Método de cálculo do valor da posição em risco
 
-1. As instituições calculam o valor da posição em risco dos contratos enumerados no anexo II com base num dos métodos definidos nas secções 3 a 6, nos termos do presente artigo.
+1. [**►M17**](http://publications.europa.eu/resource/celex/32024R1623) As instituições calculam o valor da posição em risco para os contratos enumerados no anexo II e os derivados de crédito, com exceção dos derivados de crédito referidos nos n.^os^ 3 e 5 do presente artigo, com base num dos métodos definidos nas secções 3 a 6, nos termos do presente artigo.**◄**
 
 As instituições que não reúnam as condições definidas no artigo 273.º-A, n.º 1, não podem utilizar o método definido na secção 4. As instituições que não reúnam as condições definidas no artigo 273.º-A, n.º 2, não podem utilizar o método definido na secção 5.
 
@@ -26,7 +26,7 @@ Quando uma instituição adquire proteção através de um derivado de crédito 
 
 a) Os artigos 233.º a 236.º;
 
-b) O artigo 153.º, n.º 3, ou o artigo 183.º, se lhe tiver sido concedida autorização para tal nos termos do artigo 143.º.
+b) O artigo 183.º, caso tenha sido concedida autorização nos termos do artigo 143.º.
 
 O valor da posição em risco referente ao CCR para esses derivados de crédito é de zero, a menos que uma instituição aplique o método previsto no artigo 299.º, n.º 2, alínea h, subalínea ii).
 

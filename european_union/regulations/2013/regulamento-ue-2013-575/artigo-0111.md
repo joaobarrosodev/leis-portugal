@@ -1,24 +1,38 @@
 ###### Artigo 111.º — Valor da posição em risco
 
-1.
+1. O valor da posição em risco de um elemento do ativo corresponde ao seu valor contabilístico remanescente após aplicação dos ajustamentos para risco específico de crédito nos termos do artigo 110.º, aplicação dos ajustamentos de valor adicionais nos termos do artigo 34.º relacionados com a atividade extra carteira de negociação da instituição, dedução do montante previsto no artigo 36.º, n.º 1, alínea m), e outras reduções de fundos próprios relacionadas com o elemento do ativo.
 
-O valor da posição em risco de um elemento do ativo corresponde ao seu valor contabilístico remanescente após a aplicação dos ajustamentos para risco específico de crédito nos termos do artigo 110.º, dos ajustamentos de valor adicionais nos termos dos artigos 34.º e 105.º, dos montantes deduzidos nos termos do artigo 36.º, n.º 1, alínea m), e de outras reduções de fundos próprios, relacionadas com o elemento do ativo. O valor da posição em risco de um elemento extrapatrimonial enumerado no anexo I corresponde à seguinte percentagem do respetivo valor nominal, após redução dos ajustamentos para risco específico de crédito e dos montantes deduzidos nos termos do artigo 36.º, n.º 1, alínea m):
+2.
 
-a) 100 %, se se tratar de um elemento de risco elevado,
+O valor da posição em risco de um elemento extrapatrimonial enumerado no anexo I corresponde à seguinte percentagem do respetivo valor nominal, após dedução dos ajustamentos para risco específico de crédito nos termos do artigo 110.º e dedução do montante previsto no artigo 36.º, n.º 1, alínea m):
 
-b) 50 %, se se tratar de um elemento de risco médio,
+a) 100 % para os elementos do escalão 1;
 
-c) 20 %, se se tratar de um elemento de risco médio/baixo, e
+b) 50 % para os elementos do escalão 2;
 
-d) 0 %, se se tratar de um elemento de risco baixo.
+c) 40 % para os elementos do escalão 3;
 
-Os elementos extrapatrimoniais a que se refere o segundo período do primeiro parágrafo são afetados a categorias de risco conforme indicado no Anexo I.
+d) 20 % para os elementos do escalão 4;
 
-Quando uma instituição utiliza o Método Integral sobre Cauções Financeiras a título do artigo 223.º, o valor da posição em risco de valores mobiliários ou mercadorias vendidos, dados em garantia ou objeto de empréstimo a título de operações de recompra, de operações de contração ou concessão de empréstimo de valores mobiliários ou mercadorias ou de operações de empréstimo com imposição de margens é acrescido do ajustamento de volatilidade adequado a tais valores mobiliários ou mercadorias, tal como estabelecido nos artigos 223.º a 225.º.
+e) 10 % para os elementos do escalão 5.
 
-2. O valor da posição em risco de um instrumento derivado constante do Anexo II é determinado nos termos do Capítulo 6, considerando os efeitos dos contratos de novação e outros acordos de compensação para efeitos desses métodos, nos termos do Capítulo 6. O valor da posição em risco de operações de recompra, de operações de contração ou concessão de empréstimo de valores mobiliários ou mercadorias, de operações de liquidação longa e de operações de empréstimo com imposição de margens pode ser determinado nos termos do Capítulo 6 ou do Capítulo 4.
+3.
 
-3. Sempre que uma posição em risco esteja sujeita a proteção real de crédito, o valor da posição em risco aplicável a esse elemento pode ser alterado nos termos do Capítulo 4.
+O valor da posição em risco de um compromisso sobre um elemento extrapatrimonial conforme referido no n.º 2 do presente artigo corresponde à mais baixa das seguintes percentagens do valor nominal do compromisso, após dedução dos ajustamentos para risco específico de crédito e dedução do montante previsto no artigo 36.º, n.º 1, alínea m):
+
+a) A percentagem a que se refere o n.º 2 do presente artigo que é aplicável ao elemento que serve de base ao compromisso;
+
+b) A percentagem a que se refere o n.º 2 do presente artigo que é aplicável ao tipo de compromisso.
+
+4. Os acordos contratuais propostos por uma instituição, mas ainda não aceites pelo cliente, que se tornariam compromissos se fossem aceites pelo cliente, são tratados como compromissos e a percentagem aplicável é a prevista nos termos do n.º 2.
+
+Para os acordos contratuais que cumprem as condições estabelecidas no artigo 5.º, ponto 10, alíneas a) a e), a percentagem aplicável é de 0 %.
+
+5. Quando uma instituição utiliza o Método Integral sobre Cauções Financeiras a que se refere o artigo 223.º, o valor da posição em risco de valores mobiliários ou mercadorias vendidos, dados em garantia ou objeto de empréstimo no âmbito de operações de financiamento através de valores mobiliários é acrescido do ajustamento de volatilidade adequado a tais valores mobiliários ou mercadorias, nos termos dos artigos 223.º e 224.º.
+
+6. O valor da posição em risco de um instrumento derivado constante do anexo II é determinado nos termos do capítulo 6, tendo em conta os efeitos dos contratos de novação e outros acordos de compensação, conforme especificado nesse capítulo. O valor da posição em risco das operações de financiamento através de valores mobiliários e das operações de liquidação longa pode ser determinado nos termos dos capítulos 4 ou 6.
+
+7. Sempre que uma posição em risco esteja coberta por uma proteção real de crédito, o valor da posição em risco pode ser alterado nos termos do capítulo 4.
 
 8.
 

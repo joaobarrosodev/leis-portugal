@@ -8,7 +8,7 @@ As instituições efetuam os cálculos a que se refere o primeiro parágrafo par
 
 As instituições efetuam os cálculos a que se refere o primeiro parágrafo de acordo com os métodos definidos no presente capítulo, no capítulo 5 e no capítulo 6, secção 3, 4 ou 5, do presente título.
 
-3. Em derrogação do artigo 92.º, n.º 3, alínea d), as instituições que calculem o montante da posição ponderada pelo risco das posições em risco de um OIC nos termos do n.º 1 ou do n.º 2 do presente artigo podem calcular o requisito de fundos próprios para risco de ajustamento da avaliação de crédito das posições em risco sobre derivados desse OIC num montante igual a 50 % do requisito de fundos próprios dessas posições em risco sobre derivados calculado nos termos do presente título, capítulo 6, secção 3, 4 ou 5, consoante aplicável.
+3. [**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Em derrogação do artigo 92.º, n.º 4, alínea e), as instituições que calculem o montante da posição ponderada pelo risco das posições em risco de um OIC nos termos do n.º 1 ou do n.º 2 do presente artigo podem calcular o requisito de fundos próprios para risco de ajustamento da avaliação de crédito das posições em risco sobre derivados desse OIC como um montante igual a 50 % do requisito de fundos próprios dessas posições em risco sobre derivados calculado nos termos do capítulo 6, secção 3, 4 ou 5, do presente título, consoante aplicável.**◄**
 
 Em derrogação do primeiro parágrafo, a instituição pode excluir do cálculo do requisito de fundos próprios para risco de ajustamento da avaliação de crédito as posições em risco sobre derivados que não ficariam sujeitas a tal requisito se fossem diretamente incorridas pela instituição.
 

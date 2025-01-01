@@ -24,8 +24,10 @@ iv) frequência com que o valor pode ser prontamente obtido, nomeadamente por ap
 
 v) volatilidade ou proxy da volatilidade do valor da caução.
 
-g) Nas suas avaliações e reavaliações, as instituições têm plenamente em conta qualquer deterioração ou obsolescência da caução, dando especial atenção aos efeitos da passagem do tempo sobre cauções sensíveis a determinadas tendências ou momentos;
+g) Nas suas avaliações e reavaliações, as instituições têm plenamente em conta qualquer deterioração ou obsolescência da caução, dando especial atenção aos efeitos da passagem do tempo sobre cauções sensíveis a determinadas tendências ou momentos; no que diz respeito às cauções de natureza real, a obsolescência da caução inclui igualmente considerações de avaliação relacionadas com os riscos ASG relativas a proibições ou limitações impostas pelos objetivos regulamentares e atos jurídicos pertinentes da União e dos Estados-Membros, bem como, quando relevante para as instituições ativas a nível internacional, pelos objetivos jurídicos e regulamentares de países terceiros;
 
 h) As instituições devem ter o direito de inspecionar fisicamente a caução. Devem dispor igualmente de políticas e procedimentos para o exercício desse direito;
 
 i) As cauções aceites como proteção devem estar adequadamente seguradas contra o risco de danos e as instituições devem dispor de procedimentos para o respetivo acompanhamento.
+
+Caso os acordos de garantia geral, ou outras formas de garantia flutuante, confiram à instituição mutuante um crédito registado sobre os ativos de uma empresa e esse crédito inclua simultaneamente ativos não elegíveis como caução ao abrigo do Método IRB e ativos elegíveis como caução ao abrigo do Método IRB, a instituição pode reconhecer estes últimos ativos como proteção real de crédito elegível. Nesse caso, tal reconhecimento está subordinado à condição de os ativos cumprirem os requisitos de elegibilidade das cauções de acordo com o Método IRB, tal como estabelecido no presente capítulo.

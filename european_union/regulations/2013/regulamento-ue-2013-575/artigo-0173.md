@@ -2,7 +2,7 @@
 
 1.
 
-Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, e para as posições em risco sobre ações quando uma instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, o processo de afetação deve cumprir os seguintes requisitos de integridade:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Para as posições em risco sobre administrações centrais e bancos centrais, as posições em risco sobre administrações regionais, autoridades locais e entidades do setor público, as posições em risco sobre instituições e as posições em risco sobre empresas, o processo de afetação deve cumprir os seguintes requisitos:**◄**
 
 a) A afetação das posições e a revisão periódica da mesma são efetuados ou aprovados por uma unidade de estrutura independente que não beneficie diretamente das decisões de concessão de crédito;
 

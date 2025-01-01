@@ -18,11 +18,11 @@ g) Posições em risco sobre empresas;
 
 h) Posições em risco sobre a carteira de retalho;
 
-i) Posições em risco garantidas por hipotecas sobre bens imóveis;
+i) Posições em risco garantidas por hipotecas sobre bens imóveis e posições em risco ADC;
 
 j) Posições em risco em situação de incumprimento;
 
-k) Posições em risco associadas a riscos particularmente elevados;
+k) Posições em risco sobre títulos de dívida subordinados;
 
 l) Posições em risco sob a forma de obrigações cobertas;
 

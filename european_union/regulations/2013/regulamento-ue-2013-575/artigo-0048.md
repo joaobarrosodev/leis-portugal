@@ -8,13 +8,13 @@ a) Ativos por impostos diferidos que dependam de rendibilidade futura e decorram
 
 i) artigos 32.º a 35.º;
 
-ii) artigo 36.º, n.º 1, alíneas a) a h), alínea k), subalíneas ii) a v), e alínea l), excluindo os ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias.
+ii) artigo 36.º, n.º 1, alíneas a) a h), alínea k), subalíneas ii) a vi), e alíneas l), m) e n), excluindo os ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias;
 
 b) Sempre que uma instituição tenha um investimento significativo numa entidade do setor financeiro, as detenções diretas, indiretas e sintéticas dessa instituição de instrumentos de fundos próprios principais de nível 1 dessas entidades que, de forma agregada, sejam iguais ou inferiores a 10 % dos elementos de fundos próprios principais de nível 1 da instituição, calculados após aplicação do seguinte:
 
 i) artigos 32.º a 35.º;
 
-ii) artigo 36.º, n.º1, alíneas a) a h), alínea k), subalíneas ii) a v), e alínea l), excluindo os ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias.
+ii) artigo 36.º, n.º 1, alíneas a) a h), alínea k), subalíneas ii) a vi), e alíneas l), m) e n), excluindo os ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias.
 
 2.
 

@@ -6,17 +6,33 @@ As instituições podem utilizar os seguintes elementos como cauções elegívei
 
 a) Depósitos em numerário junto da instituição mutuante ou instrumentos equiparados a numerário detidos pela mesma;
 
-b) Títulos de dívida emitidos por administrações centrais ou bancos centrais, cujos valores mobiliários sejam objeto de uma avaliação de crédito por parte de uma ECAI ou agência de crédito à exportação reconhecidas como elegíveis para efeitos do Capítulo 2 que a EBA determinou estarem associadas ao grau 4 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre administrações centrais e bancos centrais nos termos do Capítulo 2;
+b) Títulos de dívida, emitidos por governos centrais ou bancos centrais, que tenham sido objeto de uma avaliação de crédito por parte de uma ECAI ou de uma agência de crédito à exportação, sempre que:
 
-c) Títulos de dívida emitidos por instituições e empresas de investimento cujos valores mobiliários sejam objeto de uma avaliação de crédito por parte de uma ECAI que a EBA determinou estar associada ao grau 3 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre instituições nos termos do capítulo 2;
+i) a ECAI ou agência de crédito à exportação tenha sido designada pela instituição para efeitos do capítulo 2, e
 
-d) Títulos de dívida emitidos por outras entidades cujos valores mobiliários sejam objeto de uma avaliação de crédito por parte de uma ECAI que a EBA determinou estar associada ao grau 3 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre empresas nos termos do Capítulo 2;
+ii) a EBA tenha determinado que a avaliação de crédito está associada ao grau 1, 2, 3 ou 4 da qualidade de crédito, segundo as regras relativas à ponderação da s posições em risco sobre administrações centrais e bancos centrais nos termos do capítulo 2;
 
-e) Títulos de dívida que sejam objeto de uma avaliação de crédito de curto prazo por parte de uma ECAI que a EBA determinou estar associada ao grau 3 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco de curto prazo nos termos do Capítulo 2;
+c) Títulos de dívida, emitidos por instituições, que tenham sido objeto de uma avaliação de crédito por parte de uma ECAI, sempre que:
+
+i) a ECAI tenha sido designada pela instituição para efeitos do capítulo 2, e
+
+ii) a EBA tenha determinado que a avaliação de crédito está associada ao grau 1, 2 ou 3 da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre instituições nos termos do capítulo 2;
+
+d) Títulos de dívida, emitidos por outras entidades, que tenham sido objeto de uma avaliação de crédito por parte de uma ECAI, sempre que:
+
+i) a ECAI tenha sido designada pela instituição para efeitos do capítulo 2, e
+
+ii) a EBA tenha determinado que a avaliação de crédito está associada ao grau 1, 2 ou 3 da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre empresas nos termos do capítulo 2;
+
+e) Títulos de dívida que foram objeto de uma avaliação de crédito de curto prazo por parte de uma ECAI, sempre que:
+
+i) a ECAI tenha sido designada pela instituição para efeitos do capítulo 2, e
+
+ii) a EBA tenha determinado que a avaliação de crédito está associada ao grau 1, 2 ou 3 da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco de curto prazo nos termos do capítulo 2;
 
 f) Títulos de capital ou obrigações convertíveis incluídos num índice principal;
 
-g) Ouro;
+g) Reservas de ouro;
 
 h) Posições de titularização que não sejam posições de retitularização e que sejam objeto de um ponderador de risco de 100 % ou inferior, nos termos dos artigos 261.º a 264.º.
 
@@ -70,7 +86,13 @@ Se um OIC investir em ações ou unidades de participação de outro OIC, as con
 
 O facto de OIC utilizar instrumentos derivados para cobrir investimentos autorizados não impede que as unidades de participação ou ações desse organismo sejam elegíveis como caução.
 
-6. Para efeitos do n.º 5, se um OIC ("o OIC inicial"), ou qualquer dos seus OCI subjacentes, não estiver limitado, em matéria de investimentos, a instrumentos elegíveis nos termos dos n.^os^ 1 e 4, as instituições podem utilizar como caução ações ou unidades de participação nesse OIC num montante igual ao valor dos ativos elegíveis detidos por esse OIC, no pressuposto de que o OIC, ou qualquer dos seus OCI subjacentes, investiu em ativos não elegíveis até ao limite máximo permitido no respetivo prospeto ou documento equivalente.
+6.
+
+Para efeitos do n.º 5 do presente artigo, se um OIC («o OIC inicial»), ou qualquer dos seus OIC subjacentes, não estiver limitado, em matéria de investimentos, a instrumentos elegíveis nos termos dos n.^os^ 1 e 4 do presente artigo, aplica-se o seguinte:
+
+a) Se as instituições aplicarem a metodologia baseada na composição, a que se referem o artigo 132.º-A, n.º 1, ou o artigo 152.º, n.º 2, no que diz respeito a posições em risco diretas sobre um OIC, podem utilizar como caução ações ou unidades de participação nesse OIC até um montante igual ao valor dos instrumentos detidos pelo OIC que sejam elegíveis nos termos dos n.^os^ 1 e 4 do presente artigo;
+
+b) Se as instituições aplicarem a metodologia baseada no mandato, a que se referem o artigo 132-A.º, n.º 2, ou o artigo 152, n.º 5, no que diz respeito a posições em risco diretas sobre um OIC, podem utilizar como caução ações ou unidades de participação nesse OIC até um montante igual ao valor dos instrumentos detidos por esse OIC que sejam elegíveis nos termos dos n.^os^ 1 e 4 do presente artigo, no pressuposto de que o OIC, ou qualquer dos seus OIC subjacentes, investiu em instrumentos não elegíveis até ao limite máximo permitido nos respetivos mandatos.
 
 Se qualquer OIC subjacente tiver ele próprio OIC subjacentes, as instituições podem utilizar ações ou unidades de participação no OIC inicial como cauções elegíveis desde que apliquem a metodologia estabelecida no primeiro parágrafo.
 

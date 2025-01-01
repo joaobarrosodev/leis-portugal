@@ -4,4 +4,6 @@
 
 2. As instituições realizam regularmente testes de esforço do risco de crédito para avaliar o efeito de determinadas condições específicas nos seus requisitos de fundos próprios globais para cobertura do risco de crédito. Os testes são escolhidos pela instituição, sob reserva da aprovação das autoridades de supervisão. Os testes devem ser adequados e prever as consequências de cenários de recessão severa mas plausível. As instituições avaliam igualmente a migração das suas notações no âmbito dos cenários dos testes de esforço. As carteiras objeto dos testes de esforço incluem a vasta maioria das posições em risco globais de uma instituição.
 
-3. As instituições que utilizam o tratamento previsto no artigo 153.º, n.º 3, têm em conta, no quadro dos seus testes de esforço, o impacto da deterioração da qualidade de crédito de prestadores de proteção, em especial o impacto dos prestadores de proteção não abrangidos pelos critérios de elegibilidade.
+2-A. Os cenários utilizados nos termos do n.º 2 devem também incluir os fatores de risco ASG, em especial os fatores de risco físico e de transição decorrentes das alterações climáticas.
+
+A EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, sobre a aplicação dos n.^os^ 2 e 2-A.

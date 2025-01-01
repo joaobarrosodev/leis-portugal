@@ -1,25 +1,13 @@
-###### Artigo 128.º — Elementos associados a riscos particularmente elevados
+###### Artigo 128.º — Posições em risco sobre títulos de dívida subordinados
 
-1. As instituições aplicam um ponderador de risco de 150 % às posições em risco que estejam associadas a riscos particularmente elevados.
+1.
 
-2.
+As seguintes posições em risco são tratadas como posições em risco sobre títulos de dívida subordinados:
 
-Para efeitos do presente artigo, as instituições tratam qualquer uma das seguintes posições em risco como posições em risco associadas a riscos particularmente elevados:
+a) Posições em risco sobre títulos de dívida subordinadas a créditos de credores comuns não garantidos;
 
-a) Investimentos em empresas de capital de risco, exceto se esses investimentos forem tratados nos termos do artigo 132.º;
+b) Instrumentos de fundos próprios, na medida em que esses instrumentos não sejam considerados posições em risco sobre ações nos termos do artigo 133.º, n.º 1; e
 
-b) Investimentos em private equity, exceto se esses investimentos forem tratados nos termos do artigo 132.º;
+c) Posições em risco decorrentes da detenção pela instituição de instrumentos de passivos elegíveis que cumpram as condições estabelecidas no artigo 72.º-B.
 
-c) Financiamento especulativo de bem imobiliário.
-
-3.
-
-Ao avaliar se uma posição em risco, que não seja uma das posições em risco a que se refere o n.º 2, está associada a riscos particularmente elevados, as instituições têm em conta as seguintes características de risco:
-
-a) Existência de um elevado risco de perda, em resultado de incumprimento do devedor;
-
-b) Impossibilidade de avaliar adequadamente se a posição em risco se insere na alínea a).
-
-A EBA emite orientações para especificar as circunstâncias e os tipos de posição em risco que estão associados a riscos particularmente elevados.
-
-As referidas orientações são adotadas nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010.
+2. Às posições em risco sobre títulos de dívida subordinados é aplicado um ponderador de 150 %, a menos que essas posições em risco sejam deduzidas dos fundos próprios ou estejam sujeitas ao tratamento previsto no artigo 72.º-E, n.º 5, primeiro parágrafo.

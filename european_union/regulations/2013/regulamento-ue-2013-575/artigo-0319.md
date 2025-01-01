@@ -1,15 +1,7 @@
-###### Artigo 319.º — Método Padrão Alternativo
+###### Artigo 319.º — Limiares aplicáveis aos dados relativos a perdas
 
-1. No âmbito do Método Padrão Alternativo, relativamente aos segmentos de atividade "banca de retalho" e "banca comercial", as instituições aplicam as seguintes regras:
+1. A fim de calcular a perda anual por risco operacional a que se refere o artigo 316.º, n.º 1, as instituições têm em conta, a partir do conjunto de dados relativos a perdas, os eventos de risco operacional com uma perda líquida, calculada nos termos do artigo 318.º, igual ou superior a 20 000 EUR.
 
-a) O indicador relevante consiste num indicador normalizado de receitas que é igual ao montante nominal dos empréstimos e adiantamentos multiplicado por 0,035;
+2. Sem prejuízo do n.º 1 do presente artigo, e para efeitos do artigo 446.º, as instituições calculam também a perda anual por risco operacional a que se refere o artigo 316.º, n.º 1, tendo em conta, a partir do conjunto de dados relativos a perdas, os eventos de risco operacional com uma perda líquida, calculada nos termos do artigo 318.º, igual ou superior a 100 000 EUR.
 
-b) Os empréstimos e os adiantamentos são constituídos pelos montantes utilizados totais das carteiras de crédito correspondentes. Para o segmento de atividade "banca comercial" são também incluídos, no valor nominal dos empréstimos e adiantamentos, os títulos detidos fora da carteira de negociação.
-
-2. Para ser autorizada a utilizar o Método Padrão Alternativo, a instituição preenche cumulativamente as seguintes condições:
-
-a) As atividades de "banca de retalho" ou "banca comercial" devem representar, pelo menos, 90 % das suas receitas;
-
-b) Uma proporção significativa das suas atividades de "banca de retalho" ou "banca comercial" deve incluir empréstimos com uma elevada PD;
-
-c) O Método Padrão Alternativo constitui uma base adequada para calcular requisitos de fundos próprios para risco operacional.
+3. No caso de um evento de risco operacional que resulte em perdas durante mais do que um exercício, tal como referido no artigo 318.º, n.º 1, segundo parágrafo, a perda líquida a ter em conta para os limiares a que se referem os n.^os^ 1 e 2 do presente artigo é a perda líquida agregada.

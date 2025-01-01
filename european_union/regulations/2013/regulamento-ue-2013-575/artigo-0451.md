@@ -12,7 +12,9 @@ c) Se aplicável, o montante das posições em risco calculado nos termos do art
 
 d) Uma descrição dos processos utilizados para gerir o risco de alavancagem excessiva;
 
-e) Uma descrição dos fatores que afetaram o rácio de alavancagem durante o período a que se refere o rácio de alavancagem divulgado.
+e) Uma descrição dos fatores que afetaram o rácio de alavancagem durante o período a que se refere o rácio de alavancagem divulgado;
+
+f) O montante dos requisitos de fundos próprios adicionais baseados no processo de revisão pelo supervisor a que se refere o artigo 104.º, n.º 1, alínea a), da Diretiva 2013/36/UE para fazer face ao risco de alavancagem excessiva, e a sua composição.
 
 2. As instituições de crédito públicas de desenvolvimento, na aceção do artigo 429.º-A, n.º 2, divulgam o rácio de alavancagem sem o ajustamento da medida da exposição total determinado nos termos do artigo 429.º-A, n.º 1, primeiro parágrafo, alínea d).
 

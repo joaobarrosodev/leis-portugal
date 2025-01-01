@@ -41,9 +41,9 @@ Para as operações de derivados OTC, as instituições que utilizem o método e
 
 Para efeitos do cálculo de E no n.º 3, é aplicável o seguinte:
 
-a) No caso das instituições que calculem os montantes das posições ponderadas pelo risco de acordo com o Método Padrão, o valor da posição em risco de um elemento extrapatrimonial enumerado no Anexo I deve ser igual a 100 % do valor desse elemento, em vez do valor da posição em risco indicado no artigo 111.º, n.º 1;
+a) No caso das instituições que calculem os montantes das posições ponderadas pelo risco de acordo com o Método Padrão, o valor da posição em risco de um elemento extrapatrimonial enumerado no anexo I é igual a 100 % do valor desse elemento e não ao valor da posição em risco indicado no artigo 111.º, n.º 2;
 
-b) As instituições que calculem os montantes das posições ponderadas pelo risco de acordo com o Método IRB devem calcular o valor da posição em risco dos elementos enumerados no artigo 166.º, n.^os^ 8 a 10, aplicando um fator de conversão de 100 % e não os fatores de conversão ou percentagens indicados nesses números.
+b) Relativamente aos elementos extrapatrimoniais que não sejam derivados tratados no âmbito do Método IRB, as instituições calculam os valores das suas posições em risco utilizando um CCF de 100 %, em vez da SA-CCF ou da IRB-CCF previstas no artigo 166.º, n.^os^ 8, 8-A e 8-B.
 
 5.
 
@@ -59,11 +59,7 @@ em que:
 
 Para as operações de derivados OTC, as instituições que utilizem os métodos estabelecidos no capítulo 6, secções 3, 4 e 5, têm em conta os efeitos de redução dos riscos da caução, nos termos do disposto no capítulo 6, secções 3, 4 e 5, consoante aplicável.
 
-6. As instituições podem calcular os ajustamentos de volatilidade utilizando o Método dos Ajustamentos de Volatilidade Regulamentares a que se refere o artigo 224.º ou o Método baseado em Estimativas Próprias a que se refere o artigo 225.º.
-
-Uma instituição pode optar por utilizar o Método dos Ajustamentos de Volatilidade Regulamentares ou o Método baseado em Estimativas Próprias independentemente de ter escolhido o Método Padrão ou o Método IRB para o cálculo dos montantes das posições ponderadas pelo risco.
-
-No entanto, se uma instituição utilizar o Método baseado em Estimativas Próprias, deve fazê-lo relativamente a todos tipos de instrumentos, com exceção das carteiras não significativas, relativamente às quais pode utilizar o Método dos Ajustamentos de Volatilidade Regulamentares.
+6. As instituições calculam os ajustamentos de volatilidade utilizando o Método dos Ajustamentos de Volatilidade Regulamentares a que se referem os artigos 224.º a 227.º.
 
 7.
 

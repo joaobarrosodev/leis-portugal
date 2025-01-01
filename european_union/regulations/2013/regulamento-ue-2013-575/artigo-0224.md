@@ -6,31 +6,33 @@ Os ajustamentos de volatilidade a aplicar pelas instituições de acordo com o M
 
 AJUSTAMENTOS DE VOLATILIDADE
 
-| Grau da qualidade de crédito ao qual está associada a avaliação de crédito do título de dívida | Prazo de vencimento residual | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades descritas no artigo 197.º, n.º 1, alínea b) | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades descritas no artigo 197.º, n.º 1, alíneas c) e d) | Ajustamentos de volatilidade para posições de titularização que satisfaçam os critérios do artigo 197.º, n.º 1, alínea h) |  |  |  |  |  |  |
+| Grau da qualidade de crédito ao qual está associada a avaliação de crédito do título de dívida | Prazo de vencimento residual (m), expresso em anos | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades referidas no artigo 197.º, n.º 1, alínea b) | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades referidas no artigo 197.º, n.º 1, alíneas c) e d) | Ajustamentos de volatilidade para posições de titularização que satisfaçam os critérios estabelecidos no artigo 197.º, n.º 1, alínea h) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) |
-| 1 | ≤ 1 ano | 0,707 | 0,5 | 0,354 | 1,414 | 1 | 0,707 | 2,829 | 2 | 1,414 |
-|  | > 1 ≤ 5 anos | 2,828 | 2 | 1,414 | 5,657 | 4 | 2,828 | 11,314 | 8 | 5,657 |
-|  | > 5 anos | 5,657 | 4 | 2,828 | 11,314 | 8 | 5,657 | 22,628 | 16 | 11,313 |
-| 2-3 | ≤ 1 ano | 1,414 | 1 | 0,707 | 2,828 | 2 | 1,414 | 5,657 | 4 | 2,828 |
-|  | > 1 ≤ 5 anos | 4,243 | 3 | 2,121 | 8,485 | 6 | 4,243 | 16,971 | 12 | 8,485 |
-|  | > 5 anos | 8,485 | 6 | 4,243 | 16,971 | 12 | 8,485 | 33,942 | 24 | 16,970 |
-| 4 | ≤ 1 ano | 21,213 | 15 | 10,607 | N/D | N/D | N/D | N/D | N/D | N/D |
-|  | > 1 ≤ 5 anos | 21,213 | 15 | 10,607 | N/D | N/D | N/D | N/D | N/D | N/D |
-|  | > 5 anos | 21,213 | 15 | 10,607 | N/D | N/D | N/D | N/D | N/D | N/D |
+| 1 | m ≤ 1 | 0,707 | 0,5 | 0,354 | 1,414 | 1 | 0,707 | 42,426 | 2 | 42,426 |
+|  | 1 < m ≤ 3 | 42,426 | 2 | 1,414 | 42,426 | 3 | 2,121 | 11,314 | 8 | 5,657 |
+|  | 3 < m ≤ 5 | 2,828 | 2 | 1,414 | 5,657 | 4 | 2,828 | 11,314 | 8 | 5,657 |
+|  | 5 < m ≤ 10 | 5,657 | 4 | 2,828 | 8,485 | 6 | 4,243 | 22,627 | 16 | 11,314 |
+|  | m > 10 | 5,657 | 4 | 2,828 | 16,971 | 12 | 8,485 | 22,627 | 16 | 11,314 |
+| 2 a 3 | m ≤ 1 | 1,414 | 1 | 0,707 | 2,828 | 2 | 1,414 | 5,657 | 4 | 2,828 |
+|  | 1 < m ≤ 3 | 4,243 | 3 | 2,121 | 5,657 | 4 | 2,828 | 16,971 | 12 | 8,485 |
+|  | 3 < m ≤ 5 | 4,243 | 3 | 2,121 | 8,485 | 6 | 4,243 | 16,971 | 12 | 8,485 |
+|  | 5 < m ≤ 10 | 8,485 | 6 | 4,243 | 16,971 | 12 | 8,485 | 33,941 | 24 | 16,971 |
+|  | m > 10 | 8,485 | 6 | 4,243 | 28,284 | 20 | 14,142 | 33,941 | 24 | 16,971 |
+| 4 | todas | 21,213 | 15 | 10,607 | N/A | N/A | N/A | N/A | N/A | N/A |
 
-| Grau da qualidade de crédito ao qual está associada a avaliação de crédito de um título de dívida a curto prazo | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades descritas no artigo 197.º, n.º 1, alínea b) com avaliações de crédito de curto prazo | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades descritas no artigo 197.º, n.º 1, alíneas c) e d), com avaliações de crédito de curto prazo | Ajustamentos de volatilidade para posições de titularização que satisfaçam os critérios do artigo 197.º, n.º 1, alínea h) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) |
-| 1 | 0,707 | 0,5 | 0,354 | 1,414 | 1 | 0,707 | 2,829 | 2 | 1,414 |
-| 2-3 | 1,414 | 1 | 0,707 | 2,828 | 2 | 1,414 | 5,657 | 4 | 2,828 |
+| Grau da qualidade de crédito ao qual está associada a avaliação de crédito de um título de dívida a curto prazo | Prazo de vencimento residual (m), expresso em anos | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades referidas no artigo 197.º, n.º 1, alínea b), com avaliações de crédito de curto prazo | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades referidas no artigo 197.º, n.º 1, alíneas c) e d), com avaliações de crédito de curto prazo | Ajustamentos de volatilidade para posições de titularização que satisfaçam os critérios estabelecidos no artigo 197.º, n.º 1, alínea h), com avaliações de crédito de curto prazo |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) |
+| 1 |  | 0,707 | 0,5 | 0,354 | 1,414 | 1 | 0,707 | 2,828 | 2 | 1,414 |
+| 2 a 3 |  | 1,414 | 1 | 0,707 | 2,828 | 2 | 1,414 | 5,657 | 4 | 2,828 |
 
 |  | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) |
 | --- | --- | --- | --- |
-| Títulos de capital e obrigações convertíveis de um índice principal | 21,213 | 15 | 10,607 |
-| Outros títulos ou obrigações convertíveis cotados numa bolsa reconhecida | 35,355 | 25 | 17,678 |
+| Títulos de capital e obrigações convertíveis de um índice principal | 28,284 | 20 | 14,142 |
+| Outros títulos de capital ou obrigações convertíveis cotados numa bolsa reconhecida | 42,426 | 30 | 21,213 |
 | Numerário | 0 | 0 | 0 |
-| Ouro | 21,213 | 15 | 10,607 |
+| Reservas de ouro | 28,284 | 20 | 14,142 |
 
 | Período de liquidação de 20 dias (%) | Período de liquidação de 10 dias (%) | Período de liquidação de 5 dias (%) |
 | --- | --- | --- |

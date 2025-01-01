@@ -32,7 +32,7 @@ Em derrogação do n.º 2, alínea g), as autoridades competentes podem autoriza
 
 a) Existem razões para prever um maior fluxo de entradas, mesmo numa combinação de esforço do mercado e idiossincrático do prestador;
 
-b) A contraparte é uma instituição-mãe ou uma filial da instituição ou outra filial da mesma instituição-mãe ou está ligada à instituição por uma relação na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE, ou um membro do mesmo regime de proteção institucional a que se refere o artigo 113.º, n.º 7, do presente regulamento ou a instituição central ou um membro de uma rede objeto da dispensa a que se refere o artigo 10.º do presente regulamento;
+b) A contraparte é uma instituição-mãe ou uma filial da instituição, ou outra filial da mesma instituição-mãe, ou está ligada à instituição por uma relação na aceção do artigo 22.º, n.º 7, da Diretiva 2013/34/UE, ou é um membro do mesmo regime de proteção institucional a que se refere o artigo 113.º, n.º 7, do presente regulamento, ou é a instituição central ou um membro de uma rede objeto da dispensa a que se refere o artigo 10.º do presente regulamento;
 
 c) A contraparte aplica uma saída simétrica correspondente ou mais prudente, em derrogação dos artigos 422.º, 423.º, e 424.º;
 

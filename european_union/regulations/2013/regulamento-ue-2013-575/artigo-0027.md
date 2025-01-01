@@ -14,8 +14,6 @@ iii) uma instituição de poupança;
 
 iv) uma instituição similar;
 
-v) uma instituição de crédito que seja totalmente detida por uma das instituições a que se referem as subalíneas i) a iiv), e que obtenha a aprovação da autoridade competente relevante para fazer uso das disposições do presente artigo, se e enquanto 100 % das ações ordinárias emitidas ou a emitir pela instituição de crédito forem detidas, direta ou indiretamente, por uma das instituições a que se referem essas subalíneas;
-
 b) Estão reunidas as condições estabelecidas no artigo 28.º ou, se aplicável, no artigo 29.º.
 
 As sociedades mútuas, sociedades cooperativas ou instituições de poupança reconhecidas como tal no direito nacional aplicável antes de 31 de dezembro de 2012 continuam a ser classificadas como tal para efeitos da presente Parte desde que continuem a satisfazer os critérios que determinaram esse reconhecimento.

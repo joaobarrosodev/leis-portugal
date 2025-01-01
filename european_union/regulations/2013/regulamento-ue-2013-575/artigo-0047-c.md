@@ -60,11 +60,13 @@ i) 1 para a parte de uma exposição não produtiva garantida por bens imóveis 
 
 4.
 
-Em derrogação do n.º 3 do presente artigo, são aplicáveis os seguintes fatores à parte da exposição não produtiva garantida ou segurada por uma agência oficial de crédito à exportação ou garantida ou contragarantida por um prestador de proteção elegível a que se refere o artigo 201.º, n.º 1, alíneas a) a e), às posições em risco não garantidas sobre os quais seria aplicado um ponderador de risco de 0 %, nos termos da parte III, título II, capítulo 2:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Em derrogação do n.º 3 do presente artigo, são aplicáveis os fatores a seguir indicados à parte da exposição não produtiva garantida ou contragarantida por um prestador de proteção elegível a que se refere o artigo 201.º, n.º 1, alíneas a) a e), sendo que às posições em risco não garantidas sobre esse prestador seria aplicado um ponderador de risco de 0 % nos termos da parte III, título II, capítulo 2:**◄**
 
 a) 0 para a parte garantida da exposição não produtiva, a aplicar durante o período entre um e sete anos após a sua classificação como exposição não produtiva; e
 
-b) 1 para a parte garantida de uma exposição não produtiva, a aplicar a partir do primeiro dia do oitavo ano subsequente ao da sua classificação como exposição não produtiva.
+b) 1 para a parte garantida da exposição não produtiva, a aplicar a partir do primeiro dia do oitavo ano subsequente ao da sua classificação como não produtiva, a menos que o prestador de proteção elegível tenha concordado em cumprir todas as obrigações de pagamento do devedor para com a instituição na íntegra e de acordo com o calendário de pagamentos contratual inicial, caso em que se aplica um fator de 0 para a parte garantida da exposição não produtiva.
+
+4-A. Em derrogação do n.º 3, a parte da exposição não produtiva garantida ou segurada por uma agência oficial de crédito à exportação não está sujeita aos requisitos estabelecidos no presente artigo.
 
 5. A EBA avalia o conjunto de práticas utilizadas para a avaliação das exposições não produtivas garantidas e pode elaborar orientações para a definição de uma metodologia comum, incluindo eventuais requisitos mínimos em termos de calendário de reavaliação e métodos *ad hoc*, para a avaliação prudencial das formas elegíveis de proteção real ou pessoal de crédito, em especial no que respeita aos pressupostos respeitantes à sua recuperabilidade e força executória. Essas orientações podem também compreender uma metodologia comum para a determinação da parte garantida de uma exposição não produtiva referida no n.º 1.
 

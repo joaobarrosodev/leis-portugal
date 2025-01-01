@@ -2,19 +2,19 @@
 
 1. Quando estiverem satisfeitas as condições estabelecidas no presente capítulo, a autoridade competente autoriza as instituições a calcularem os montantes das posições ponderadas pelo risco utilizando o Método IRB.
 
-2. A autorização prévia para utilizar o Método IRB, incluindo estimativas próprias de LGD e de fatores de conversão, é exigida para cada classe de risco e para cada sistema de notação e método dos modelos internos utilizado nas posições em risco sobre ações, bem como para cada modelo utilizado na estimação de LGD e de fatores de conversão.
+2. É obrigatória autorização prévia para a utilização do Método IRB, incluindo estimativas próprias de LGD e IRB-CCF, para cada classe de risco, para cada sistema de notação e para cada método de estimação da LGD e do CCF utilizado.
 
 3.
 
 As instituições devem obrigatoriamente obter a autorização prévia das autoridades competentes para o seguinte:
 
-a) Alterações significativas do âmbito de aplicação de um sistema de notação ou de um método dos modelos internos relativamente a posições em risco sobre ações que a instituição tenha sido autorizada a utilizar;
+a) Alterações significativas do âmbito de aplicação de um sistema de notação que a instituição tenha sido autorizada a utilizar;
 
-b) Alterações significativas de um sistema de notação ou de um método dos modelos internos relativamente a posições em risco sobre ações que a instituição tenha sido autorizada a utilizar.
+b) Alterações significativas de um sistema de notação que a instituição tenha sido autorizada a utilizar.
 
 O âmbito de aplicação de um sistema de notação é composto por todas as posições em risco relevantes para o qual o sistema de notação foi elaborado.
 
-4. As instituições notificam as autoridades competentes de todas as alterações aos sistemas de notação e aos métodos dos modelos internos utilizados para tratar posições em risco sobre ações.
+4. As instituições notificam as autoridades competentes de todas as alterações dos sistemas de notação.
 
 5. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições para avaliar a relevância da utilização de um sistema de notação existente para outras posições em risco adicionais que não estejam já cobertas por esse sistema de notação e as alterações dos sistemas de notação no âmbito do Método IRB.
 

@@ -4,9 +4,9 @@
 
 Os montantes líquidos por JTD são multiplicados:
 
-a) Para produtos com tranches, pelos ponderadores de risco de incumprimento correspondentes à respetiva qualidade de crédito, conforme especificado no artigo 325.º-Y, n.^os^ 1 e 2;
+a) Para produtos sem tranches, pelos ponderadores de risco de incumprimento correspondentes à respetiva qualidade de crédito, conforme especificado no artigo 325.º-Y, n.^os^ 1 e 2;
 
-b) Para produtos sem tranches, pelos ponderadores de risco de incumprimento referidos no artigo 325.º-AA, n.º 1.
+b) Para produtos com tranches, pelos ponderadores de risco de incumprimento referidos no artigo 325.º-AA, n.º 1.
 
 2. Os montantes líquidos por JTD ponderados pelo risco são atribuídos a escalões que correspondam a um índice.
 
@@ -14,7 +14,7 @@ b) Para produtos sem tranches, pelos ponderadores de risco de incumprimento refe
 
 Os montantes líquidos por JTD ponderados são agregados dentro de cada escalão de acordo com a seguinte fórmula:
 
-DRCb = max {(Σi ∈ long RWi · net JTDi) – WtSACTP · (Σi ∈ short RWi · |net JTDi|); 0} em que:
+em que:
 
 | DRCb | = | requisito de fundos próprios para risco de incumprimento para o escalão b; |
 | --- | --- | --- |

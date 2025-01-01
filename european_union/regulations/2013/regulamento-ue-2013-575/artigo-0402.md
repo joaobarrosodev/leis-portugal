@@ -2,9 +2,9 @@
 
 1.
 
-Para o cálculo do valor dos riscos para efeitos do artigo 395.º, as instituições podem, exceto se tal for proibido pelo direito nacional aplicável, deduzir ao valor da posição em risco ou a qualquer parte da mesma plenamente garantida por bens imóveis destinados a habitação nos termos do artigo 125.º, n.º 1, o montante dado em garantia do valor de mercado ou do valor do bem hipotecado em questão, mas não mais de 50 % do valor de mercado do imóvel ou 60 % do valor do bem hipotecado nos Estados-Membros que estabeleceram critérios rigorosos de avaliação do valor do bem hipotecado em disposições legais ou regulamentares, desde que estejam cumulativamente reunidas as seguintes condições:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Para o cálculo dos valores dos riscos para efeitos do artigo 395.º, as instituições podem, exceto quando proibido pelo direito nacional aplicável, deduzir ao valor de uma posição em risco, ou de qualquer parte de uma posição em risco, que seja garantida por bens imóveis destinados a habitação nos termos do artigo 125.º, n.º 1, o montante dado em garantia do valor do bem imóvel, mas não mais de 55 % do valor do bem imóvel, desde que estejam preenchidas cumulativamente todas as seguintes condições:**◄**
 
-a) As autoridades competentes dos Estados-Membros não estabeleceram um ponderador de risco superior a 35 % para as posições em risco ou partes destas garantidas por bens imóveis destinados a habitação nos termos do artigo 124.º, n.º 2;
+a) As autoridades competentes não estabeleceram um ponderador de risco superior a 20 % para as posições em risco ou partes de posições em risco garantidas por bens imóveis destinados a habitação nos termos do artigo 124.º, n.º 9;
 
 b) A posição em risco ou parte desta última está plenamente garantida por qualquer dos seguintes elementos:
 
@@ -16,9 +16,9 @@ c) Estão cumpridos os requisitos previstos no artigo 208.º e no artigo 229.º,
 
 2.
 
-Para o cálculo do valor dos riscos para efeitos do artigo 395.º, as instituições podem, exceto se tal for proibido pelo direito nacional aplicável, deduzir ao valor da posição em risco ou a qualquer parte da mesma plenamente garantida por bens imóveis com fins comerciais nos termos do artigo 126.º, n.º 1, o montante dado em garantia do valor de mercado ou do valor do bem hipotecado em questão, mas não mais de 50 % do valor de mercado do imóvel ou 60 % do valor do bem hipotecado nos Estados-Membros que estabeleceram critérios rigorosos de avaliação do valor do bem hipotecado em disposições legais ou regulamentares, desde que estejam cumulativamente reunidas as seguintes condições:
+[**►M17**](http://publications.europa.eu/resource/celex/32024R1623) Para o cálculo dos valores dos riscos para efeitos do artigo 395.º, as instituições podem, exceto quando proibido pelo direito nacional aplicável, deduzir ao valor de uma posição em risco, ou de qualquer parte de uma posição em risco, que seja garantida por bens imóveis com fins comerciais nos termos do artigo 126.º, n.º 1, o montante dado em garantia do valor do bem imóvel, mas não mais de 55 % do valor do bem imóvel, desde que estejam preenchidas cumulativamente todas as seguintes condições:**◄**
 
-a) As autoridades competentes dos Estados-Membros não estabeleceram um ponderador de risco superior a 50 % para as posições em risco ou partes destas garantidas por bens imóveis com fins comerciais nos termos do artigo 124.º, n.º 2;
+a) As autoridades competentes não estabeleceram um ponderador de risco superior a 60 % para as posições em risco ou partes de posições em risco garantidas por bens imóveis com fins comerciais nos termos do artigo 124.º, n.º 9;
 
 b) A posição em risco está plenamente garantida por qualquer dos seguintes elementos:
 
@@ -26,7 +26,7 @@ i) uma ou mais hipotecas sobre imóveis destinados a escritórios ou outras inst
 
 ii) um ou mais escritórios ou outras instalações comerciais e posições em risco relacionadas com operações de locação imobiliária;
 
-c) Estão cumpridos os requisitos previstos no artigo 126.º, n.º 2, alínea a), no artigo 208.º e no artigo 229.º, n.º 1;
+c) Estão cumpridos os requisitos previstos no artigo 124.º, n.º 3, alínea c), e no artigo 208.º e no artigo 229.º, n.º 1;
 
 d) Os bens imóveis com fins comerciais estão completamente construídos.
 

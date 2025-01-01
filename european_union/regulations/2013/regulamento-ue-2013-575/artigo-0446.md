@@ -1,9 +1,21 @@
-###### Artigo 446.º — Divulgação da gestão do risco operacional
+###### Artigo 446.º — Divulgação do risco operacional
 
-As instituições divulgam as seguintes informações sobre a sua gestão do risco operacional:
+1.
 
-a) Os métodos de análise dos requisitos de fundos próprios para risco operacional aplicáveis à instituição;
+As instituições divulgam as seguintes informações:
 
-b) Caso a instituição a utilize, uma descrição da metodologia definida no artigo 312.º, n.º 2, que inclua uma análise dos fatores internos e externos relevantes tidos em conta no método de medição avançada da instituição;
+a) As principais características e elementos do seu quadro de gestão do risco operacional;
 
-c) No caso de utilização parcial, o âmbito e a cobertura das diferentes metodologias utilizadas.
+b) O seu requisito de fundos próprios para risco operacional, que é igual à componente do indicador de atividade calculada nos termos do artigo 313.º;
+
+c) O indicador de atividade, calculado em conformidade com o artigo 314.º, n.º 1, e os montantes de cada uma das componentes e respetivas subcomponentes do indicador de atividade para cada um dos três anos relevantes para o cálculo do indicador de atividade;
+
+d) O montante da redução do indicador de atividade para cada exclusão do indicador de atividade em conformidade com o artigo 315.º, n.º 2, bem como as justificações correspondentes dessas exclusões.
+
+2.
+
+As instituições que calculam as suas perdas anuais por risco operacional nos termos do artigo 316.º, n.º 1, divulgam, para além das informações a que se refere o n.º 1 do presente artigo, as seguintes informações:
+
+a) As suas perdas anuais por risco operacional em cada um dos 10 últimos exercícios, calculadas nos termos do artigo 316.º, n.º 1;
+
+b) O número de eventos de risco operacional excecionais e os montantes das perdas líquidas agregadas por risco operacional correspondentes que, em cada um dos 10 últimos exercícios, foram excluídas do cálculo das perdas anuais por risco operacional em conformidade com o artigo 320.º, n.º 1, bem como as justificações correspondentes dessas exclusões.

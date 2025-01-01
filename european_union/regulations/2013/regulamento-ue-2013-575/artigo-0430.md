@@ -32,6 +32,10 @@ As instituições isentas nos termos do artigo 6.º, n.º 5, não estão sujeita
 
 2. Além do reporte do rácio de alavancagem a que se refere o n.º 1, primeiro parágrafo, alínea a), e de modo a que as autoridades competentes possam monitorizar a volatilidade do rácio de alavancagem, especialmente por volta das datas de referência do reporte, as instituições de grande dimensão reportam às respetivas autoridades competentes componentes específicas do rácio de alavancagem com base nas médias ao longo do período de reporte e os dados utilizados para o cálculo dessas médias.
 
+2-A. Ao reportarem os seus requisitos de fundos próprios para risco de mercado a que se refere o n.º 1, alínea a), do presente artigo, as instituições reportam separadamente os cálculos previstos no artigo 325.º-C, n.º 2, alíneas a), b) e c), para a carteira de todas as posições da carteira de negociação ou posições extra carteira de negociação que estejam sujeitas a risco cambial e a risco de mercadorias.
+
+2-B. Ao reportarem os seus requisitos de fundos próprios para risco de mercado a que se refere o n.º 1, alínea a), do presente artigo, as instituições reportam separadamente os cálculos previstos no artigo 325.º-BA, n.º 1, alínea a), subalíneas i) e ii), e alínea b), subalíneas i) e ii), para a carteira de todas as posições da carteira de negociação ou posições extra carteira de negociação que estejam sujeitas a risco cambial e a risco de mercadorias atribuídas a mesas de negociação relativamente às quais as instituições tenham recebido autorização das autoridades competentes para utilizar o método alternativo dos modelos internos nos termos do artigo 325.º-AZ, n.º 2.
+
 3.
 
 Além do reporte dos requisitos prudenciais a que se refere o n.º 1 do presente artigo, as instituições reportam informações financeiras às respetivas autoridades competentes caso sejam uma das seguintes entidades:
@@ -68,7 +72,7 @@ A Comissão fica habilitada a adotar as normas técnicas de execução a que se 
 
 8.
 
-A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^31^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0032)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
+A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^36^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0037)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
 
 a) Classificar as instituições em categorias, com base na sua dimensão, complexidade e natureza e nível de risco das suas atividades;
 

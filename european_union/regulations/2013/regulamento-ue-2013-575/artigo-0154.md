@@ -8,38 +8,21 @@ em que o ponderador de risco RW é definido do seguinte modo:
 
 i) se PD = 1, i.e., para as posições em risco em situação de incumprimento, RW é;
 
-ii) se 0 < PD < 1, i.e., relativamente a qualquer outro valor de PD que não seja o constante da subalínea i)
+ii) se PD < 1, então:
 
-| N(x) | = | função distribuição de uma variável aleatória Normal Padronizada (i.e., a probabilidade de uma variável aleatória que segue uma distribuição Normal com média zero e desvio padrão unitário ser inferior ou igual a x); |
-| --- | --- | --- |
+N = função de distribuição cumulativa de uma variável aleatória normal padronizada, ou seja, N(x) é igual à probabilidade de uma variável aleatória que segue uma distribuição Normal com média 0 e desvio padrão 1 ser inferior ou igual a x;
 
-| G(Z) | = | inversa da função distribuição de uma variável aleatória Normal Padronizada (i.e., o valor x tal que N(x) = z); |
-| --- | --- | --- |
+G = inversa da função de distribuição cumulativa de uma variável aleatória normal padronizada, ou seja, se x = G(z), x é o valor tal que N(x) = z;
 
-| R | = | coeficiente de correlação, definido da seguinte forma: |
-| --- | --- | --- |
+R = coeficiente de correlação, definido da seguinte forma:
 
-2. O montante da posição ponderada pelo risco de cada posição em risco sobre PME, a que se refere o artigo 147.º, n.º 5, que satisfaça os requisitos estabelecidos nos artigos 202.º e 217.º pode ser calculado nos termos do artigo 153.º, n.º 3.
+3. Relativamente às posições em risco sobre a carteira de retalho que não estejam em situação de incumprimento e sejam garantidas ou parcialmente garantidas por bens imóveis destinados a habitação, o valor resultante da fórmula do coeficiente de correlação prevista no n.º 1 é substituído por um coeficiente de correlação R de 0,15.
 
-3. Em relação às posições em risco sobre a carteira de retalho, garantidas por hipoteca sobre bens imóveis, o valor resultante da fórmula de correlação constante do n.º 1 é substituído por uma correlação R de 0,15.
+O ponderador de risco calculado para uma posição em risco parcialmente garantida por bens imóveis destinados a habitação nos termos do n.º 1, alínea ii), tendo em conta um coeficiente de correlação R conforme estabelecido no primeiro parágrafo do presente número, é aplicado tanto à parte garantida como à parte não garantida dessa posição em risco.
 
-4. Em relação às posições em risco renováveis elegíveis para a carteira de retalho, nos termos das alíneas a) a e), o valor resultante da fórmula de correlação constante no n.º 1 é substituído por um coeficiente de correlação R de 0,04.
+4. No caso das QRRE que não estejam em situação de incumprimento, o valor resultante da fórmula do coeficiente de correlação prevista no n.º 1 é substituído por um coeficiente de correlação R de 0,04.
 
-São consideradas posições em risco renováveis elegíveis sobre a carteira de retalho as posições em risco que satisfaçam as seguintes condições:
-
-a) São assumidas face a particulares;
-
-b) São renováveis, não garantidas e, no que diz respeito ao montante não utilizado, imediata e incondicionalmente anuláveis pela instituição. Neste contexto, por posições em risco renováveis entendem-se as posições em que os saldos dos clientes podem oscilar em função das suas decisões de contração de empréstimos e de reembolso, dentro de um limite fixado pela instituição. As autorizações não utilizadas podem ser consideradas como incondicionalmente anuláveis se as condições permitirem que a instituição as cancele na medida do permitido pela legislação de defesa do consumidor e legislação conexa;
-
-c) A posição em risco face a cada cliente no âmbito da subcarteira não exceder 100 mil EUR;
-
-d) A utilização da correlação indicada no presente número é limitada às carteiras cujas taxas de perda registam uma volatilidade reduzida, por comparação com o nível médio dessas taxas, em particular nos intervalos em que estão incluídas as PD reduzidas;
-
-e) O tratamento a título de posição em risco renovável elegível sobre a carteira de retalho é consistente com as características do risco subjacente à subcarteira.
-
-Em derrogação da alínea b), o requisito de ausência de garantia não se aplica às linhas de crédito cobertas por caução, desde que estejam ligadas a uma conta na qual seja depositado um vencimento. Neste caso, os montantes recuperados com base nessa caução não são tidos em conta na estimativa de LGD.
-
-As autoridades competentes acompanham a volatilidade relativa das taxas de perda das subcarteiras de retalho renováveis elegíveis, bem como das carteiras de retalho renováveis agregadas e elegíveis, e partilham todas as informações sobre as características dessas taxas de perda entre os Estados-Membros.
+As autoridades competentes analisam a volatilidade relativa das taxas de perda para as diferentes QRRE que pertencem ao mesmo tipo de posições em risco, bem como para toda a classe de risco QRRE agregada, e partilham informações sobre as características típicas dessas taxas de perda com os Estados-Membros e com a EBA.
 
 5.
 

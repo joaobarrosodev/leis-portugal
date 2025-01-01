@@ -2,15 +2,11 @@
 
 1. As posições em risco sobre instituições, em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, são ponderadas pelo risco nos termos do artigo 120.º. As posições em risco sobre instituições em relação às quais não exista uma avaliação de crédito estabelecida por uma ECAI reconhecida são ponderadas pelo risco nos termos do artigo 121.º.
 
-2. Às posições em risco sobre instituições com um prazo de vencimento residual não superior a três meses, expressas e financiadas na moeda nacional do mutuário, é aplicado um ponderador de risco que é um grau abaixo do ponderador preferencial, conforme descrito no artigo 114.º, n.^os^ 4 a 7, aplicado a posições em risco sobre a administração central da jurisdição em que a instituição está estabelecida.
-
-3. As posições em risco com um prazo de vencimento residual não superior a três meses, expressas e financiadas na moeda nacional do mutuário, devem ser objeto de uma ponderação não inferior a 20 %.
-
 4.
 
 As posições em risco sobre uma instituição que assumam a forma de reservas mínimas exigidas pelo BCE ou pelo banco central de um Estado-Membro a serem detidas por uma instituição podem ser ponderadas pelo risco como posições em risco sobre o banco central do Estado-Membro em causa, desde que:
 
-a) As reservas sejam constituídas nos termos do Regulamento (CE) n.º 1745/2003 do Banco Central Europeu, de 12 de setembro de 2003, relativo à aplicação do regime de reservas mínimas ([^26^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0027)) ou nos termos de requisitos nacionais equivalentes a esse regulamento;
+a) As reservas sejam constituídas nos termos do Regulamento (CE) n.º 1745/2003 do Banco Central Europeu, de 12 de setembro de 2003, relativo à aplicação do regime de reservas mínimas ([^31^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0032)) ou nos termos de requisitos nacionais equivalentes a esse regulamento;
 
 b) Em caso de falência ou insolvência da instituição em que estão constituídas as reservas, estas sejam reembolsadas sem demora e na totalidade à instituição e não possam ser utilizadas para fazer face a outros compromissos da instituição.
 

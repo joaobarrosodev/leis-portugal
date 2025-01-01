@@ -10,7 +10,7 @@ b) Caso um conjunto de compensação contenha pelo menos uma operação extra ca
 
 c) As cauções recebidas de uma contraparte são reconhecidas com um sinal positivo e as cauções dadas a uma contraparte são reconhecidas com um sinal negativo;
 
-d) O valor ajustado pela volatilidade de qualquer tipo de caução recebida ou dada é calculado nos termos do artigo 223.º. Para efeitos deste cálculo, as instituições não podem utilizar o método estabelecido no artigo 225.º;
+d) O valor ajustado pela volatilidade de qualquer tipo de caução recebida ou dada é calculado nos termos do artigo 223.º;
 
 e) O mesmo elemento de caução não pode ser incluído simultaneamente no VM e no NICA;
 

@@ -26,7 +26,7 @@ a) Para todas as posições em risco para as quais as instituições utilizem um
 
 b)
 
-2. As instituições calculam o valor em risco de um compromisso de valor mínimo que reúna as condições definidas no n.º 3 do presente artigo como o valor atualizado do montante garantido utilizando um fator de desconto sem risco de incumprimento. As instituições podem reduzir o valor da posição em risco de um compromisso de valor mínimo subtraindo as perdas reconhecidas no que respeita ao compromisso de valor mínimo nos termos da norma de contabilidade aplicável.
+2. [**►M17**](http://publications.europa.eu/resource/celex/32024R1623) As instituições calculam o valor da posição em risco de um compromisso de valor mínimo que reúna as condições definidas no n.º 3 do presente artigo como o valor atualizado do montante garantido utilizando um fator de desconto derivado de uma taxa isenta de risco nos termos do artigo 325.º-L, n.º 2 ou n.º 3, consoante aplicável. As instituições podem reduzir o valor da posição em risco de um compromisso de valor mínimo subtraindo as perdas reconhecidas no que respeita ao compromisso de valor mínimo nos termos da norma de contabilidade aplicável.**◄**
 
 As instituições calculam o montante da posição ponderada pelo risco das posições em risco extrapatrimoniais decorrentes de compromissos de valor mínimo que reúnam cumulativamente as condições definidas no n.º 3 do presente artigo multiplicando o valor em risco dessas posições em risco por um fator de conversão de 20 % e pelo ponderador de risco resultante do artigo 132.º ou do artigo 152.º
 

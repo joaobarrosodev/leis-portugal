@@ -36,9 +36,9 @@ b) Caso o cliente de uma instituição que atue como membro compensador particip
 
 O tratamento estabelecido na alínea b) do primeiro parágrafo é também aplicável a uma instituição que atue na qualidade de cliente de nível superior que garante o desempenho das posições em risco comercial do seu cliente.
 
-Para efeitos do primeiro parágrafo, alínea b), e do segundo parágrafo, do presente número, as instituições só podem considerar uma entidade a elas associada como cliente se essa entidade estiver fora do perímetro de consolidação regulamentar no nível em que é aplicado o requisito definido no artigo 92.º, n.º 3, alínea d).
+Para efeitos do primeiro parágrafo, alínea b), e do segundo parágrafo, do presente número, as instituições só podem considerar uma entidade a elas associada como cliente se essa entidade estiver fora do perímetro de consolidação regulamentar no nível em que é aplicado o requisito definido no artigo 92.º, n.º 4, alínea e).
 
-6. Para efeitos do n.º 4, alínea e), do presente artigo e do artigo 429.º-G, entende-se por «compra ou venda regular way» uma compra ou venda de valores mobiliários de acordo com um contrato cujos termos exigem a entrega do valor mobiliário dentro do prazo geralmente estabelecido por lei ou por convenção no mercado em causa.
+6. Para efeitos do n.º 4, alínea e), do presente artigo e do artigo 429.º-G, entende-se por compra ou venda normalizada (compra ou venda «regular way»), uma compra ou venda de um ativo financeiro ao abrigo de contratos cujos termos exigem a entrega do ativo financeiro dentro do prazo geralmente estabelecido por lei ou por convenção no mercado em causa.
 
 7.
 

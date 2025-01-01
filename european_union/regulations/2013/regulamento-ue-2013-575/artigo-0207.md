@@ -20,7 +20,7 @@ b) Utilizar procedimentos e processos sólidos para controlar os riscos decorren
 
 c) Ter instituídas políticas e práticas documentadas no que respeita aos tipos e montantes das cauções aceites;
 
-d) Calcular o valor de mercado das cauções e reavaliá-lo em conformidade, pelo menos semestralmente e sempre que tenham motivos para considerar que ocorreu uma diminuição significativa do respetivo valor de mercado;
+d) Calcular o valor de mercado das cauções e reavaliá-lo em conformidade, pelo menos semestralmente e sempre que tenham motivos para considerar que ocorreu uma diminuição significativa do respetivo valor de mercado; As considerações relacionadas com riscos ASG dão lugar a que se avalie se ocorreu uma diminuição significativa do valor de mercado da caução;
 
 e) Sempre que a caução seja detida por terceiros, tomar as medidas razoáveis para assegurar que esses terceiros isolem a caução em relação aos seus próprios ativos;
 

@@ -52,11 +52,13 @@ iv) o sistema de proteção institucional elabora o balanço consolidado a que s
 
 b) Caso a instituição de crédito regional detenha participações na sua instituição de crédito central ou noutra instituição de crédito regional e estejam preenchidas as condições estabelecidas na alínea a), subalíneas i) a v).
 
-4. As detenções que não sejam objeto de dedução nos termos dos n.^os^ 1, 2 ou 3 são consideradas posições em risco e são ponderadas pelo risco nos termos da Parte III, Título II, Capítulos 2 ou 3, consoante aplicável.
+4. As detenções que não sejam objeto de dedução nos termos do n.º 1 são consideradas posições em risco e são ponderadas pelo risco nos termos da parte III, título II, capítulo 2.
+
+As detenções que não sejam objeto de dedução nos termos dos n.^os^ 2 ou 3 são consideradas posições em risco e são ponderadas pelo risco a 100 %.
 
 [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 5. Caso uma instituição aplique os métodos 1, 2 ou 3 do Anexo I da Diretiva 2002/87/CE, a instituição divulga**◄** os requisitos complementares de fundos próprios e o rácio de adequação dos fundos próprios de um conglomerado financeiro calculados nos termos do artigo 6.º e do Anexo I da referida diretiva.
 
-6. A EBA, a EIOPA e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (ESMA), criada pelo Regulamento (UE) n.º1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2004 ([^23^](http://publications.europa.eu/resource/cellar/7ef3b689-4935-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0023)), através do Comité Misto, elaboram projetos de normas técnicas de regulamentação para especificar, para efeitos do presente artigo, as condições de aplicação dos métodos de cálculo constantes do Anexo I, Parte 2da Diretiva 2002/87/CE para efeitos das alternativas à dedução a que se refere o n.º 1 do presente artigo.
+6. A EBA, a EIOPA e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (ESMA), criada pelo Regulamento (UE) n.º1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2004 ([^28^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0028)), através do Comité Misto, elaboram projetos de normas técnicas de regulamentação para especificar, para efeitos do presente artigo, as condições de aplicação dos métodos de cálculo constantes do Anexo I, Parte 2da Diretiva 2002/87/CE para efeitos das alternativas à dedução a que se refere o n.º 1 do presente artigo.
 
 A EBA, a EIOPA e a ESMA apresentam esses projetos de normas técnicas de regulamentação à Comissão até 28 de julho de 2013.
 

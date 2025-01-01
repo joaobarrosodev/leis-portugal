@@ -1,12 +1,16 @@
 ###### Artigo 221.º — Utilização do Método dos Modelos Internos em acordos-quadro de compensação
 
-1. Sob reserva da autorização das autoridades competentes, as instituições podem, como alternativa à utilização do Método dos Ajustamentos de Volatilidade Regulamentares ou do Método baseado em Estimativas Próprias para o cálculo do valor em risco totalmente ajustado (E*) resultante da aplicação de um acordo-quadro de compensação elegível que abranja operações de recompra, operações de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, ou outras operações associadas ao mercado de capitais que não sejam operações sobre derivados, utilizar um método de modelos internos que tenha em conta os efeitos da correlação entre as posições em risco sobre valores mobiliários abrangidas pelo acordo-quadro de compensação, bem como a liquidez dos instrumentos em questão.
+1. Para efeitos do cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas para operações de financiamento através de valores mobiliários ou outras operações associadas ao mercado de capitais que não sejam operações de derivados abrangidas por um acordo-quadro de compensação elegível que cumpra os requisitos estabelecidos no capítulo 6, secção 7, uma instituição pode calcular o valor em risco totalmente ajustado (E*) do acordo utilizando o método dos modelos internos, desde que satisfaça as condições estabelecidas no n.º 2.
 
-2. Sob reserva da autorização das autoridades competentes, as instituições podem também utilizar os seus modelos internos para as operações de empréstimo com imposição de margem, se as operações forem cobertas por um acordo-quadro de compensação bilateral que satisfaça os requisitos estabelecidos no Capítulo 6, Secção 7.
+2.
 
-3. Uma instituição pode optar por utilizar um método de modelos internos, independentemente de ter escolhido o Método Padrão ou o Método IRB para o cálculo dos montantes das posições ponderadas pelo risco. No entanto, se pretender utilizar um método de modelos internos, deve fazê-lo relativamente a todas as contrapartes e valores mobiliários, com exceção das carteiras não significativas, relativamente às quais pode utilizar o Método dos Ajustamentos de Volatilidade Regulamentares ou o Método baseado em Estimativas Próprias, tal como estabelecido no artigo 220.º.
+Uma instituição pode utilizar o método dos modelos internos se estiverem cumulativamente reunidas as seguintes condições:
 
-[**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) As instituições que tenham sido autorizadas a utilizar um modelo interno de avaliação dos riscos nos termos do Título IV, Capítulo 5, podem**◄** usar o método dos modelos internos. Não tendo recebido tal autorização, uma instituição pode ainda solicitar autorização às autoridades competentes para utilizar o método dos modelos internos para efeitos do presente artigo.
+a) A instituição utiliza esse método apenas para as posições em risco cujos montantes ponderados pelo risco são calculados de acordo com o Método IRB estabelecido no capítulo 3;
+
+b) A instituição é autorizada pela respetiva autoridade competente a utilizar esse método.
+
+3. Uma instituição que utilize um método de modelos internos deve fazê-lo relativamente a todas as contrapartes e valores mobiliários, com exceção das carteiras não significativas, relativamente às quais pode utilizar o Método dos Ajustamentos de Volatilidade Regulamentares estabelecido no artigo 220.º.
 
 4.
 
@@ -71,8 +75,6 @@ d) Ter por base um período efetivo de observação de pelo menos um ano, salvo 
 e) Utilizar nos respetivos cálculos dados atualizados trimestralmente.
 
 Se uma instituição for parte numa operação de recompra, numa operação de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, num empréstimo com imposição de margens ou operação semelhante, ou num conjunto de compensação que satisfaça os critérios estabelecidos no artigo 285.º, n.^os^ 2, 3 e 4, o período mínimo de detenção deve ser harmonizado com o período de risco relativo à margem que seria aplicável ao abrigo desses números, em combinação com o artigo 285.º, n.º 5.
-
-8. Para efeitos do cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas com operações de recompra, operações de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, ou outras operações associadas ao mercado de capitais abrangidas por acordos-quadro de compensação, as instituições utilizam o valor de E* calculado nos termos do n.º 6 como valor da posição em risco sobre a contraparte, resultante das operações sujeitas ao acordo-quadro de compensação para efeitos do artigo 113.º, no Método Padrão, ou do Capítulo 3, no Método IRB.
 
 9.
 

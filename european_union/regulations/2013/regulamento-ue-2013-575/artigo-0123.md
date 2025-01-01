@@ -2,28 +2,44 @@
 
 1.
 
-Às posições em risco sobre a carteira de retalho é aplicado um ponderador de 75 %, desde que satisfaça os seguintes critérios:
+As posições em risco que cumpram cumulativamente os critérios a seguir indicados são consideradas posições em risco sobre a carteira de retalho:
 
-a) A posição em risco incida sobre uma pessoa ou pessoas singulares, ou sobre uma pequena ou média empresa (PME);
+a) A posição em risco incide sobre uma ou mais pessoas singulares ou sobre uma PME;
 
-b) A posição em risco é uma de entre um número significativo de posições em risco com características semelhantes, de tal forma que os riscos associados a essa posição são significativamente reduzidos;
+b) O montante total devido à instituição, às suas empresas-mãe e às suas filiais, pelo devedor ou pelo grupo de clientes ligados entre si, incluindo qualquer posição em risco em situação de incumprimento, mas excluindo as posições em risco garantidas por bens imóveis destinados a habitação até ao valor do bem imóvel, não excede, tanto quanto é do conhecimento da instituição, que efetua diligências razoáveis para confirmar a situação, um milhão de EUR;
 
-c) O montante total devido à instituição e às empresas-mãe e respetivas filiais, incluindo eventuais posições em risco em situação de incumprimento, pelo cliente devedor ou grupo de clientes ligados entre si, [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) mas excluindo posições em risco plena e integralmente garantidas por hipotecas sobre bens imóveis destinados à habitação**◄** que tenham sido incluídas na classe de risco estabelecida no artigo 112.º, alínea i), não pode, com o conhecimento da instituição, exceder um milhão de euros. A instituição deve efetuar todas as diligências razoáveis para obter essa informação.
+c) A posição em risco representa uma de entre um número significativo de posições em risco com características semelhantes, de tal forma que os riscos a ela associados são significativamente reduzidos;
 
-Os valores mobiliários não são elegíveis para a classe de risco sobre a carteira de retalho.
+d) A instituição em causa trata a posição em risco no âmbito do seu quadro de gestão dos riscos e gere-a internamente como uma posição em risco sobre uma carteira de retalho, de forma coerente ao longo do tempo e de um modo semelhante ao tratamento que dá a outras posições em risco sobre a carteira de retalho.
+
+O valor atual dos pagamentos mínimos de operações de locação de retalho é elegível para a classe de risco sobre a carteira de retalho.
 
 As posições em risco que não satisfaçam os critérios estabelecidos no primeiro parágrafo, alíneas a) a c) não são elegíveis para a classe risco sobre a carteira de retalho.
 
-O valor atual dos pagamentos mínimos de operações de locação é elegível para a classe de risco sobre a carteira de retalho.
+Até 10 de julho de 2025, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, para especificar métodos de diversificação proporcionais ao abrigo dos quais uma posição em risco deva ser considerada uma de entre um número significativo de posições em risco com caraterísticas semelhantes, tal como especificado no primeiro parágrafo, alínea c), do presente número.
 
-Às posições em risco devidas a empréstimos concedidos por uma instituição de crédito a pensionistas ou empregados com um contrato de trabalho sem termo em contrapartida da transferência incondicional de parte da pensão ou do salário do mutuário para essa instituição de crédito é aplicado um ponderador de risco de 35 %, desde que estejam cumulativamente reunidas as seguintes condições:
+2.
 
-a) A fim de reembolsar o empréstimo, o mutuário autoriza incondicionalmente o fundo de pensões ou o empregador a efetuar pagamentos diretos à instituição de crédito deduzindo os pagamentos mensais do empréstimo da pensão ou do salário mensal do mutuário;
+As posições em risco a seguir indicadas não são consideradas posições em risco sobre a carteira de retalho:
 
-b) Os riscos de morte, incapacidade de trabalho, desemprego ou redução da pensão líquida mensal ou do salário líquido mensal do mutuário estão devidamente cobertos por uma apólice de seguro subscrita pelo mutuário em benefício da instituição de crédito;
+a) Posições em risco que não sejam posições sobre títulos de dívida e que impliquem um crédito subordinado e residual sobre os ativos ou rendimentos do emitente;
+
+b) Posições em risco sobre títulos de dívida e outros valores mobiliários, parcerias, derivados ou outros veículos, cuja substância económica seja semelhante à das posições em risco especificadas na alínea a);
+
+c) Todas as outras posições em risco sob a forma de valores mobiliários.
+
+3. É aplicado um ponderador de risco de 75 % às posições em risco sobre a carteira de retalho a que se refere o n.º 1, com exceção das posições em risco sobre partes intervenientes na transação, às quais é aplicado um ponderador de risco de 45 %.
+
+4. Se algum dos critérios a que se refere o n.º 1 não for cumprido para uma posição em risco sobre uma ou mais pessoas singulares, essa posição é considerada uma posição em risco sobre uma carteira de retalho e é-lhe aplicado um ponderador de risco de 100 %.
+
+5.
+
+Em derrogação do n.º 3, às posições em risco devidas a empréstimos concedidos por uma instituição a pensionistas ou empregados com um contrato de trabalho sem termo em contrapartida da transferência incondicional de parte da pensão ou do salário do mutuário para essa instituição é aplicado um ponderador de risco de 35 %, desde que estejam cumulativamente reunidas as seguintes condições:
+
+a) A fim de reembolsar o empréstimo, o mutuário autoriza incondicionalmente o fundo de pensões ou o empregador a efetuar pagamentos diretos à instituição deduzindo os pagamentos mensais do empréstimo da pensão ou do salário mensal do mutuário;
+
+b) Os riscos de morte, incapacidade de trabalho, desemprego ou redução da pensão líquida mensal ou do salário líquido mensal do mutuário estão devidamente cobertos por uma apólice de seguro em benefício da instituição;
 
 c) Os pagamentos mensais a efetuar pelo mutuário relativos a todos os empréstimos que reúnam as condições definidas nas alíneas a) e b) não excedem, em termos agregados, 20 % da pensão líquida mensal ou do salário líquido mensal do mutuário;
 
 d) O prazo de vencimento inicial máximo do empréstimo é igual ou inferior a 10 anos.
-
-Até 10 de julho de 2025, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, para especificar métodos de diversificação proporcionais ao abrigo dos quais uma posição em risco deva ser considerada uma de entre um número significativo de posições em risco com caraterísticas semelhantes, tal como especificado no primeiro parágrafo, alínea c), do presente número.

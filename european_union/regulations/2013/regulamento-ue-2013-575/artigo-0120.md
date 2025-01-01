@@ -1,18 +1,24 @@
 ###### Artigo 120.º — Posições em risco sobre instituições objeto de notação
 
-1. Às posições em risco sobre instituições com um prazo de vencimento residual superior a três meses, em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco, de acordo com o Quadro 3, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º.
+1.
 
-| Grau da qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
+Às posições em risco sobre instituições em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida é aplicado um ponderador de risco, em conformidade com o quadro 1, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º.
+
+| Grau de qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ponderador de risco | 20 % | 50 % | 50 % | 100 % | 100 % | 150 % |
+| Ponderador de risco | 20 % | 30 % | 50 % | 100 % | 100 % | 150 % |
 
-2. Às posições em risco sobre uma instituição com prazo de vencimento residual até três meses, em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco, de acordo com o Quadro 4, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º:
+2.
 
-| Grau da qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
+Às posições em risco sobre instituições com prazo de vencimento inicial igual ou inferior a três meses e em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, bem como às posições em risco decorrentes da circulação de mercadorias através das fronteiras nacionais com prazo de vencimento inicial igual ou inferior a seis meses e em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco, em conformidade com o quadro 2, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º.
+
+| Grau de qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ponderador de risco | 20 % | 20 % | 20 % | 50 % | 50 % | 150 % |
 
-3. A interação entre o tratamento da avaliação de crédito de curto prazo a título do artigo 131.º e o tratamento preferencial geral para as posições em risco de curto prazo estabelecido no n.º 2 é a seguinte:
+3.
+
+A interação entre o tratamento da avaliação de crédito de curto prazo a título do artigo 131.º e o tratamento preferencial geral para as posições em risco de curto prazo estabelecido no n.º 2 é a seguinte:
 
 a) Se não existir uma avaliação da posição em risco de curto prazo, é aplicável, a todas as posições em risco sobre instituições com prazo de vencimento residual até 3 meses, o tratamento preferencial geral para posições em risco de curto prazo, conforme especificado no n.º 2;
 
