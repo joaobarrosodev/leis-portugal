@@ -2,9 +2,9 @@
 
 1 - Se o resultado da avaliação revelar a existência de riscos para a segurança e a saúde dos trabalhadores, o empregador deve conservar e manter disponíveis as informações sobre:
 
-a) As actividades e os processos industriais em causa, as razões por que são utilizados agentes cancerígenos ou mutagénicos e os eventuais casos de substituição;
+a) As atividades e os processos industriais em causa, as razões por que são utilizados agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução e os eventuais casos de substituição;
 
-b) A classificação das substâncias ou misturas, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, e respetivas quantidades, que contenham agentes cancerígenos ou mutagénicos;
+b) A classificação das substâncias ou misturas, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, e respetivas quantidades, que contenham agentes cancerígenos, mutagénicos, ou substâncias tóxicas para a reprodução;
 
 c) O número de trabalhadores expostos, bem como a natureza, o grau e o tempo de exposição;
 

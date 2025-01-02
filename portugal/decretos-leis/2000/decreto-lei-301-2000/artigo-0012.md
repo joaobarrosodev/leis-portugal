@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Vigilância da saúde
 
-1 - Sem prejuízo das obrigações gerais em matéria de exames de saúde no regime jurídico da promoção da segurança e saúde no trabalho, aprovado pela Lei n.º 102/2009, de 10 de setembro, na sua redação atual, o empregador deve assegurar a vigilância da saúde dos trabalhadores em relação aos quais o resultado da avaliação revele a existência de riscos, através de exames de saúde de admissão, periódicos ou ocasionais, devendo em qualquer caso os primeiros ser realizados antes da exposição profissional a agente cancerígeno ou mutagénico.
+1 - Sem prejuízo das obrigações gerais em matéria de exames de saúde previstas no regime jurídico da promoção da segurança e saúde no trabalho, aprovado pela Lei n.º 102/2009, de 10 de setembro, na sua redação atual, o empregador deve assegurar a vigilância da saúde dos trabalhadores em relação aos quais o resultado da avaliação revele a existência de riscos, através de exames de saúde de admissão, periódicos ou ocasionais, devendo em qualquer caso os primeiros ser realizados antes da exposição profissional a agente cancerígeno, mutagénico ou a substância tóxica para a reprodução.
 
 2 - A vigilância da saúde dos trabalhadores deve permitir a aplicação de medidas de saúde individuais, dos princípios e práticas da medicina do trabalho de acordo com os conhecimentos mais recentes, e incluir os seguintes procedimentos:
 
@@ -24,11 +24,11 @@ b) Patologia hematológica, das funções renal e hepática, assim como do siste
 
 c) Outros indícios de antecedentes de patologia oncológica.
 
-4 - O médico do trabalho responsável pela vigilância da saúde do trabalhador exposto a agente cancerígeno ou mutagénico deve conhecer as condições de trabalho e as circunstâncias de exposição de cada trabalhador, visando estabelecer uma adequada relação entre o contexto de trabalho e o estado de saúde do trabalhador.
+4 - O médico do trabalho responsável pela vigilância da saúde do trabalhador exposto a agente cancerígeno, mutagénico ou a substância tóxica para a reprodução deve conhecer as condições de trabalho e as circunstâncias de exposição de cada trabalhador, visando estabelecer uma adequada relação entre o contexto de trabalho e o estado de saúde do trabalhador.
 
 5 - O empregador deve tomar, em relação a cada trabalhador, as medidas preventivas ou de protecção propostas pelo médico do trabalho ou pela entidade responsável pela vigilância da saúde dos trabalhadores.
 
-6 - Se um trabalhador sofrer de uma doença identificável ou um efeito nocivo que possa ter sido provocado pela exposição a agentes cancerígenos ou mutagénicos, o médico de trabalho ou a entidade responsável pela vigilância da saúde dos trabalhadores pode exigir que se proceda à vigilância da saúde dos outros trabalhadores que tenham estado sujeitos a exposição idêntica, devendo nestes casos ser repetida a avaliação de risco.
+6 - Se um trabalhador sofrer de uma doença identificável ou um efeito nocivo que possa ter sido provocado pela exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução, ou se tiver sido excedido um valor-limite biológico, o médico de trabalho ou a entidade responsável pela vigilância da saúde dos trabalhadores pode exigir que se proceda à vigilância da saúde dos outros trabalhadores que tenham estado sujeitos a exposição idêntica, devendo nestes casos ser repetida a avaliação de risco.
 
 7 - Em resultado da vigilância da saúde dos trabalhadores, o médico do trabalho ou a entidade responsável pela mesma deve observar os seguintes procedimentos:
 
@@ -42,7 +42,7 @@ c) Comunicar ao empregador o resultado da vigilância da saúde, com interesse p
 
 9 - Devem ser prestados aos trabalhadores informações e conselhos sobre a vigilância de saúde a que devem ser submetidos depois de terminar a exposição ao risco.
 
-10 - Nas situações de cessação da exposição por término da atividade profissional na empresa, incluindo por reforma, sempre que o trabalhador tenha realizado atividade suscetível de envolver um risco de exposição a agentes cancerígenos ou mutagénicos, o serviço de saúde do trabalho deverá:
+10 - Nas situações de cessação da exposição por término da atividade profissional na empresa, incluindo por reforma, sempre que o trabalhador tenha realizado atividade suscetível de envolver um risco de exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução, o serviço de saúde do trabalho deve:
 
 a) Realizar um exame ocasional ao trabalhador;
 
@@ -52,9 +52,9 @@ c) Assegurar a transmissão da principal informação clínica, profissional e d
 
 d) Transferir os registos clínicos e outros elementos informativos do trabalhador, que permitam a continuidade da vigilância da saúde do trabalhador pelo serviço de saúde do trabalho, sempre que aplicável.
 
-11 - O empregador ou a entidade responsável pela vigilância da saúde dos trabalhadores deve assegurar que o médico do trabalho participa ao ISS, I. P., todos os casos suspeitos ou de agravamento de doença profissional identificados como resultantes de exposição profissional a um agente cancerígeno ou mutagénico durante o trabalho, incluindo os casos de cancro profissional.
+11 - O empregador ou a entidade responsável pela vigilância da saúde dos trabalhadores deve assegurar que o médico do trabalho participa ao ISS, I. P., todos os casos suspeitos ou de agravamento de doença profissional identificados como resultantes de exposição profissional a um agente cancerígeno, mutagénico ou a uma substância tóxica para a reprodução durante o trabalho, incluindo os casos de cancro profissional e os casos de efeitos adversos na função sexual e na fertilidade em homens e mulheres adultos ou de toxicidade para o desenvolvimento dos descendentes.
 
-12 - Sem prejuízo do disposto em matéria de comunicação obrigatória estabelecido no regime de reparação de acidentes de trabalho e de doenças profissionais, as situações de cancro profissional deverão ser consideradas pelo serviço com competências na área da proteção contra os riscos profissionais como prioritárias.
+12 - Sem prejuízo do disposto em matéria de comunicação obrigatória estabelecido no regime de reparação de acidentes de trabalho e de doenças profissionais, o serviço com competências na área da proteção contra os riscos profissionais deve considerar prioritária a tramitação dos casos referidos na última parte do número anterior.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03
 
