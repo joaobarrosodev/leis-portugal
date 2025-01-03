@@ -50,4 +50,6 @@
 
 [Artigo 24.º — Entrada em vigor e produção de efeitos](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se referem os artigos 12.º e 13.º)](anexo/anexo.md)
