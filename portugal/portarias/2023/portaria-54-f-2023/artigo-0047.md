@@ -4,8 +4,6 @@
 
 2 - Os programas operacionais aprovados para o ano 2023, são executados de acordo com o período definido no n.º 2 do artigo 35.º
 
-Artigo 51.º
+3 - Para os Programas Operacionais que terão o início da sua execução em 2024, o prazo previsto no n.º 1 do artigo 27.º é prorrogado até ao dia 13 de outubro de 2023.
 
-Entrada em vigor e produção de efeitos
-
-A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos a 1 de janeiro de 2023.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 291/2023 - Diário da República n.º 189/2023, Série I de 2023-09-28](https://diariodarepublica.pt/dr/detalhe/portaria/291-2023-222151282), em vigor a partir de 2023-09-22, produz efeitos a partir de 2023-02-28

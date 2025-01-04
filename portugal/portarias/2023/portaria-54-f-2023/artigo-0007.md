@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Período de referência e limite máximo da assistência financeira da UE
 
-1 - No âmbito da aprovação dos programas operacionais é definido, para cada OP, um período de referência de doze meses, de acordo com o seu período contabilístico, compreendido nos três anos anteriores àquele para o qual a ajuda é pedida.
+1 - No âmbito da aprovação dos programas operacionais é definido, para cada OP, um período de referência de doze meses, de acordo com o seu período contabilístico, com início a 1 de janeiro do terceiro ano que precede aquele para o qual a ajuda é pedida e com termo até 31 de dezembro do ano que precede aquele para o qual a ajuda é pedida.
 
 2 - No decurso da aplicação de um programa operacional, as OP não podem alterar o período de referência, exceto em condições devidamente justificadas e comprovadas, sendo admitido um único pedido de alteração.
 
@@ -17,3 +17,5 @@ a) Se a redução tiver ocorrido por motivos não imputáveis à OP, considera-s
 b) Se a redução tiver ocorrido devido à ocorrência de catástrofes naturais, acontecimentos climáticos, doenças de plantas ou pragas, não imputáveis à OP, considera-se que o VPC desse produto representa 85 % do valor médio nos três períodos de referência de 12 meses anteriores.
 
 7 - Nos casos previstos no número anterior, a OP deve apresentar os respetivos motivos justificativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 6/2025/1 - Diário da República n.º 2/2025, Série I de 2025-01-03](https://diariodarepublica.pt/dr/detalhe/portaria/6-2025-901998028), em vigor a partir de 2025-01-04

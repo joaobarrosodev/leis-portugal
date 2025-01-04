@@ -16,7 +16,7 @@ f) Prever nos respetivos estatutos disposições que assegurem a permanência do
 
 g) Assegurar a utilização dos investimentos em ativos físicos em conformidade com o fim a que se destinam tal como descrito no programa operacional aprovado, quando aplicável;
 
-h) Manter a posse e, quando aplicável, a propriedade, dos ativos físicos adquiridos, bem como garantir a sua manutenção, até ao final do período de amortização fiscal respetivo ou durante 10 anos, consoante o que for mais curto, sem prejuízo do disposto no n.º 2 do artigo 11.º do Regulamento Delegado (UE) 2022/126;
+h) Manter a posse e quando aplicável a propriedade, dos ativos corpóreos e incorpóreos adquiridos, bem como garantir a sua manutenção, até ao termo do período de amortização fiscal, ou por um período de, pelo menos, cinco anos, consoante o que for mais curto, sem prejuízo do previsto no artigo 11.º e no n.º 8 do anexo iii do Regulamento Delegado (UE) 2022/126;
 
 i) Adotar comportamentos que respeitem os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços ou clientes;
 
@@ -29,3 +29,5 @@ l) Apresentar relatório de avaliação do programa operacional, incluindo a an�
 m) Cumprir as demais obrigações em matéria de comunicações e notificações previstas na presente portaria.
 
 2 - Os beneficiários devem, ainda, cumprir os compromissos específicos previstos no anexo II à presente portaria e da qual faz parte integrante, relativamente às intervenções aprovadas no respetivo programa operacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 6/2025/1 - Diário da República n.º 2/2025, Série I de 2025-01-03](https://diariodarepublica.pt/dr/detalhe/portaria/6-2025-901998028), em vigor a partir de 2025-01-04

@@ -28,11 +28,17 @@ a) Uma modificação na identificação SIP da parcela;
 
 b) A modificação das características técnicas de um determinado investimento, se devidamente justificada por indisponibilidade ou descontinuidade, desde que não altere o objetivo desse investimento.
 
-5 - Todas as alterações devem ser previamente aprovadas em assembleia geral.
+5 - Todas as modificações a despesas previstas no anexo ii da presente portaria que não configurem uma alteração devem ser comunicadas pela OP à DGADR, antes da sua execução, fazendo-se acompanhar do respetivo Modelo C1 - Ficha financeira do programa operacional.
 
-6 - Os pedidos de alteração são objeto de análise e decisão pela DGADR.
+6 - Todas as alterações devem ser previamente aprovadas em assembleia geral.
 
-7 - Juntamente com a aprovação da alteração dos programas operacionais, a DGADR deve:
+7 - Sem prejuízo do número anterior, não é exigida a aprovação prévia da Assembleia Geral quando esteja prevista na ata da aprovação do programa operacional a possibilidade e as condições em que tal alteração se pode verificar, sendo aquela decisão da exclusiva responsabilidade da OP e dos seus sócios.
+
+8 - Para efeitos do número anterior, todas as alterações ao programa operacional são aprovadas por ratificação da Assembleia Geral, devendo a ata deliberativa ser apresentada em momento anterior à data do pedido de pagamento.
+
+9 - Os pedidos de alteração são objeto de análise e decisão pela DGADR.
+
+10 - Juntamente com a aprovação da alteração dos programas operacionais, a DGADR deve:
 
 a) Aprovar o valor do fundo operacional que a OP deve constituir para financiar o programa operacional modificado;
 
@@ -40,4 +46,4 @@ b) Determinar a ajuda financeira da UE correspondente ao referido fundo operacio
 
 c) Incluir um resumo do conteúdo do programa operacional alterado.
 
-> Nota: [Declaração de Retificação n.º 37/2025/1 - Diário da República n.º 171/2025, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-2025-934278890) As alterações introduzidas pela Portaria n.º 288/2025/1, de 19 de agosto, produzem efeitos no dia 13 de agosto de 2025.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 6/2025/1 - Diário da República n.º 2/2025, Série I de 2025-01-03](https://diariodarepublica.pt/dr/detalhe/portaria/6-2025-901998028), em vigor a partir de 2025-01-04
