@@ -14,8 +14,12 @@ e) Promover a certificação e acreditação dos serviços do INFARMED, I. P., s
 
 f) Garantir o controlo da gestão interna;
 
-g) Garantir a assessoria técnica especializada ao conselho diretivo, nomeadamente nas áreas de informação estratégica;
+g) Assegurar a área de gestão do risco organizacional e auditorias, garantindo cumprimento da legislação sobre a matéria designadamente na área do plano de prevenção de riscos;
 
-h) Assegurar a elaboração de normas e orientações destinadas aos utilizadores dos serviços do INFARMED, I. P., no âmbito das suas atribuições;
+h) Garantir a assessoria técnica especializada ao conselho diretivo, nomeadamente nas áreas de informação estratégica;
 
-i) Assegurar a representação a nível nacional e internacional do INFARMED, I. P., no âmbito das suas atribuições.
+i) Assegurar a elaboração de normas e orientações destinadas aos utilizadores dos serviços do INFARMED, I. P., no âmbito das suas atribuições;
+
+j) Assegurar a representação a nível nacional e internacional do INFARMED, I. P., no âmbito das suas atribuições.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 4/2025/1 - Diário da República n.º 2/2025, Série I de 2025-01-03](https://diariodarepublica.pt/dr/detalhe/portaria/4-2025-901998026), em vigor a partir de 2025-01-04
