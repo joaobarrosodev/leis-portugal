@@ -1,19 +1,19 @@
-###### Artigo 10.º — Medidas de acompanhamento
+###### Artigo 10.º — Intercâmbio de informações e de experiência
 
-1. Para efeitos da presente directiva, os Estados-Membros e a Comissão devem cooperar, sempre que adequado, em estreita colaboração com a Agência Europeia da Segurança Marítima, tendo em conta o programa de acção relativo à poluição marinha acidental ou deliberada previsto na Decisão n.º 2850/2000/CE ([^7^](http://publications.europa.eu/resource/cellar/cb650ed9-d5df-41e5-8949-70fd543f4323.0018.03/DOC_1#E0007)), e, se for caso disso, a aplicação da Directiva 2000/59/CE, para:
+1.
 
-a) Desenvolver os sistemas de informação necessários à aplicação efectiva da presente directiva;
+Para efeitos da presente diretiva, os Estados-Membros e a Comissão, assistidos pela Agência Europeia da Segurança Marítima (EMSA), devem cooperar em matéria de intercâmbio de informações, com base no Sistema de Intercâmbio de Informações Marítimas da União previsto no artigo 22.º-A, n.º 3, e no anexo III da Diretiva 2002/59/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e1aab6b8-098f-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0002)) (SafeSeaNet), a fim de:
 
-b) Estabelecer práticas e orientações comuns com base nas que estejam em vigor a nível internacional relativas, em especial:
+a) Reforçar as informações necessárias para a execução eficaz da presente diretiva, nomeadamente conforme previsto pelo serviço europeu de deteção da poluição por satélite criado pela presente diretiva (CleanSeaNet) e por outros mecanismos pertinentes de comunicação de informações, com vista a desenvolver métodos fiáveis de localização de substâncias poluentes no mar;
 
-— à monitorização e identificação atempada dos navios que efectuam descargas poluentes em violação da presente directiva, incluindo, quando apropriado, do equipamento de bordo monitor das descargas,
+b) Desenvolver e implementar um sistema adequado de controlo e monitorização, integrando as informações disponibilizadas em conformidade com a alínea a) com as informações disponibilizadas pela Comissão aos Estados-Membros no SafeSeaNet, no THETIS-EU e noutras bases de dados de informações e ferramentas da União, a fim de facilitar a identificação e monitorização precoces dos navios que descarregam substâncias poluentes no sentido de otimizar as medidas coercivas tomadas pelas autoridades nacionais;
 
-— a métodos fiáveis de relacionar substâncias poluentes presentes no mar com um navio específico, e
+c) Tirar o máximo partido das informações disponibilizadas em conformidade com as alíneas a) e b) do presente número, bem como das informações notificadas pelos Estados-Membros nos termos do artigo 10.º-A, com vista a facilitar o acesso e o intercâmbio dessas informações entre as autoridades competentes e com as autoridades de outros Estados-Membros e da Comissão; e
 
-— à aplicação efectiva da presente directiva.
+d) Até 6 de julho de 2030, garantir que as autoridades competentes analisam digitalmente todos os alertas de elevada confiança e indicam se procedem ou não à verificação anual desses alertas de elevada confiança enviados pelo CleanSeaNet, esforçando-se por verificar pelo menos 25 % desses alertas de elevada confiança, entendendo-se pelo termo «verificação» qualquer ação de seguimento de um alerta enviado pelo CleanSeaNet empreendidas pelas autoridades competentes para determinar se o alerta em questão corresponde a uma descarga ilegal. Se um Estado-Membro não verificar um alerta, deverá indicar as razões para tal.
 
-2. No âmbito das missões que lhe são confiadas nos termos do Regulamento (CE) n.º 1406/2002, a Agência Europeia para a Segurança Marítima deverá:
+2. Os Estados-Membros devem assegurar que as informações sobre incidentes graves de poluição por navios sejam divulgadas atempadamente às comunidades piscatórias e costeiras em causa.
 
-a) Cooperar com os Estados-Membros no desenvolvimento de soluções técnicas e na prestação de assistência técnica relacionada com a aplicação da presente directiva, em acções como a detecção de descargas através de controlo e vigilância por satélite;
+3. A Comissão encarrega-se da organização do intercâmbio de experiências entre as autoridades nacionais dos Estados-Membros e os peritos, incluindo os provenientes do setor privado, da sociedade civil e dos sindicatos, sobre a aplicação da presente diretiva a nível da União, com vista a estabelecer práticas e orientações comuns sobre a aplicação da presente diretiva.
 
-b) Assistir a Comissão na aplicação da presente directiva, incluindo, se for caso disso, através da realização de visitas aos Estados-Membros, nos termos do artigo 3.º do Regulamento (CE) n.º 1406/2002.
+4. Cabe à Comissão assegurar a organização do intercâmbio de experiências e de boas práticas entre as autoridades nacionais competentes dos Estados-Membros sobre a forma de garantir uma determinação e aplicação eficazes das sanções. Com base nesse intercâmbio de informações, a Comissão pode propor orientações, inclusive sobre os tipos de substâncias poluentes e as zonas sensíveis que suscitam preocupação.

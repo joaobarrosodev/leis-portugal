@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-09-30 | Directiva 2005/35/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005 |
 | 2005-10-01 | leis-portugal (ato por identificar) |
 | 2009-11-16 | DIRECTIVA 2009/123/CE |
+| 2025-01-05 | DIRETIVA (UE) 2024/3101 |

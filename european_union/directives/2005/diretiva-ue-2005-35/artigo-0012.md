@@ -1,3 +1,0 @@
-###### Artigo 12.º — Relatórios
-
-De três em três anos, os Estados-Membros devem transmitir à Comissão um relatório sobre a aplicação da presente directiva pelas autoridades competentes. Com base nesses relatórios, a Comissão deve apresentar um relatório comunitário ao Parlamento Europeu e ao Conselho. Neste relatório, a Comissão deve apreciar, nomeadamente, a conveniência de rever a presente directiva ou de alargar o seu âmbito de aplicação. Além disso, deve descrever a evolução da jurisprudência relevante nos Estados-Membros e considerar a possibilidade de criar uma base de dados pública que reúna essa jurisprudência.

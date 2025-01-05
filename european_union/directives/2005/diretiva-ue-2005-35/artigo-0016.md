@@ -1,5 +1,5 @@
-###### Artigo 16.º — Execução
+###### Artigo 16.º — Transposição
 
-Os Estados-Membros devem aprovar as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva, até 1 de Abril de 2007 e informar imediatamente a Comissão desse facto.
+1. Os Estados-Membros devem pôr em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente diretiva até 1 de abril de 2007 e informar imediatamente a Comissão desse facto.
 
-Quando os Estados-Membros aprovarem essas disposições, estas devem incluir uma referência à presente directiva ou ser dela acompanhadas aquando da sua publicação oficial. As modalidades dessa referência serão definidas pelos Estados-Membros.
+2. Os Estados-Membros sem acesso direto ao mar ou sem portos marítimos não são obrigados a transpor e executar o artigo 6.º e o artigo 7.º, n.º 2, da presente diretiva.

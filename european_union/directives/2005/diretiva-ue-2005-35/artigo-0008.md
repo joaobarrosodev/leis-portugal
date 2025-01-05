@@ -1,3 +1,7 @@
-###### Artigo 8.º — Sanções
+###### Artigo 8.º — Sanções administrativas
 
-Cada Estado-Membro toma as medidas necessárias para garantir que as infracções na acepção dos artigos 4.º e 5.º sejam puníveis com sanções efectivas, proporcionais e dissuasivas.
+1. Sem prejuízo das obrigações dos Estados-Membros ao abrigo da Diretiva (UE) 2024/1203 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e1aab6b8-098f-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0001)), os Estados-Membros devem instituir um sistema de sanções administrativas na aceção do respetivo sistema jurídico nacional por violações das disposições nacionais de execução do artigo 4.º da presente diretiva e devem assegurar a sua aplicação. As sanções administrativas previstas devem ser efetivas, proporcionadas e dissuasivas.
+
+2. Os Estados-Membros devem assegurar que as sanções administrativas introduzidas em transposição da presente diretiva incluem coimas aplicadas à companhia responsabilizada pela infração.
+
+3. Caso o sistema jurídico dos Estados-Membros não preveja sanções administrativas, poderá aplicar-se o presente artigo de modo a que as sanções, incluindo as coimas referidas no n.º 2, sejam propostas pela autoridade competente e impostas pelos tribunais nacionais competentes, garantindo ao mesmo tempo que tais medidas jurídicas corretivas são eficazes e têm um efeito equivalente às coimas administrativas impostas pelas autoridades competentes. Em qualquer caso, as sanções impostas nos termos do presente número devem ser efetivas, proporcionadas e dissuasivas e devem ser aplicadas em conformidade com o disposto na presente diretiva. Os Estados-Membros em causa comunicam à Comissão as disposições de direito interno que adotarem nos termos do presente número até 6 de julho de 2027 e, sem demora, qualquer alteração subsequente das mesmas.
