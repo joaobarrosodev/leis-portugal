@@ -1,0 +1,3 @@
+###### Artigo 58.º — Vegetais, produtos vegetais e outros objetos utilizados para análises oficiais, fins científicos ou educativos, ensaios, seleção de variedades ou melhoramento no que diz respeito às zonas protegidas
+
+Em derrogação das proibições e dos requisitos previstos no artigo 53.º, n.º 1, e no artigo 54.º, n.º 1, o artigo 48.º aplica-se, com as devidas adaptações,à introdução e circulação em zonas protegidas de vegetais, produtos vegetais e outros objetos enumerados nos atos de execução previstos no artigo 53.º, n.^os^ 2 e 3 e no artigo 54.º, n.^os^ 2 e 3 e utilizados para análises oficiais, fins científicos ou educativos, ensaios, seleção de variedades ou melhoramento.
