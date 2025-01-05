@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-04-16 | Decreto-Lei n.º 84/97 |
 | 1999-12-01 | Lei n.º 113/99 |
 | 2021-01-04 | Decreto-Lei n.º 102-A/2020 |
+| 2025-01-05 | Decreto-Lei n.º 118/2024 |
