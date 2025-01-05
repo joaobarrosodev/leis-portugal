@@ -8,8 +8,6 @@ a) Verifica os certificados e documentos enumerados no anexo IV que devem estar 
 
 b) Verifica, se for o caso, se foram corrigidas as anomalias pendentes detectadas durante a inspecção anterior efectuada por um Estado-Membro ou por um Estado membro do MA de Paris;
 
-c) Certifica-se das condições gerais e de higiene do navio, incluindo a casa das máquinas e as acomodações da tripulação.
-
-2. Sempre que, após uma inspecção a que se refere o ponto 1, as anomalias a corrigir no porto de escala seguinte tenham sido registadas na base de dados das inspecções, a autoridade competente desse porto pode decidir não levar a cabo as verificações a que se referem as alíneas a) e c) do ponto 1.
+c) Se certifica das condições gerais e de higiene do navio, incluindo a casa das máquinas e as acomodações da tripulação.
 
 3. É efectuada uma inspecção aprofundada, incluindo a verificação do cumprimento das exigências operacionais a bordo sempre que haja motivos inequívocos para crer, após ter sido realizada a inspecção referida no ponto 1, que as condições em que se encontra um navio, o seu equipamento ou a sua tripulação não respeitam substancialmente as disposições pertinentes de uma convenção.

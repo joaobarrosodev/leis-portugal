@@ -4,32 +4,42 @@
 
 Os Estados-Membros recusam o acesso aos seus portos e ancoradouros aos navios que:
 
-— arvorem a bandeira de um Estado cuja taxa de detenção justifique a sua inclusão na lista negra, aprovada em conformidade com o MA de Paris com base em informações registadas na base de dados das inspeções e publicada anualmente pela Comissão, e que tenham sido detidos mais de duas vezes durante os 36 meses anteriores num porto ou num ancoradouro de um Estado-Membro ou de um Estado signatário do MA de Paris, ou
+a) Arvorem a bandeira de um Estado que figure na lista de desempenho baixo, aprovada em conformidade com o MA de Paris com base em informações registadas na base de dados das inspeções e publicada anualmente pela Comissão, e que tenham sido detidos mais de duas vezes durante os 36 meses anteriores num porto ou num ancoradouro de um Estado-Membro ou de um Estado signatário do MA de Paris; ou
 
-— arvorem a bandeira de um Estado cuja taxa de detenção justifique a sua inclusão na lista cinzenta, aprovada em conformidade com o MA de Paris com base em informações registadas na base de dados das inspeções e publicada anualmente pela Comissão, e que tenham sido detidos mais de duas vezes durante os 24 meses anteriores num porto ou num ancoradouro de um Estado-Membro ou de um Estado signatário do MA de Paris.
+b) Arvorem a bandeira de um Estado que figure nas listas de desempenho elevado ou médio, aprovadas em conformidade com o MA de Paris com base em informações registadas na base de dados das inspeções e publicadas anualmente pela Comissão, e que tenham sido detidos mais de duas vezes durante os 24 meses anteriores num porto ou num ancoradouro de um Estado-Membro ou de um Estado signatário do MA de Paris.
 
-O primeiro parágrafo não se aplica nas situações descritas no artigo 21.º, n.º 6.
+O primeiro parágrafo do presente número não se aplica nas situações a que se refere o artigo 21.º, n.º 6.
 
-A recusa de acesso é aplicável assim que o navio deixe o porto ou o ancoradouro em que tenha sido objeto da terceira detenção, e que tenha sido tomada uma decisão de recusa de acesso.
+A recusa de acesso é aplicável assim que o navio zarpe do porto ou do ancoradouro em que tenha sido objeto da terceira detenção, e que tenha sido tomada uma decisão de recusa de acesso.
 
-2. A recusa de acesso só é revogada após um período de três meses a contar da data da sua emissão e quando se encontrarem preenchidas as condições previstas nos pontos 3 a 9 do anexo VIII.
+2. A recusa de acesso só é revogada após um período de três meses a contar da data da sua emissão e quando estiverem reunidas as condições estabelecidas nos pontos 3 a 6 do anexo VIII.
 
-Se o navio for objecto de uma segunda recusa de acesso, esse período é de 12 meses.
+Se o navio for objeto de uma segunda recusa de acesso, essa recusa de acesso só será revogada após um período de 12 meses.
 
 3.
 
-Qualquer detenção posterior num porto ou ancoradouro da Comunidade resulta na recusa de acesso do navio a todos os portos ou ancoradouros da Comunidade. Esta terceira recusa de acesso por tempo indeterminado pode ser revogada no termo de um período de 24 meses a contar da data da emissão da recusa e unicamente se:
+Qualquer detenção posterior num porto ou ancoradouro de um Estado-Membro ou de um Estado signatário do MA de Paris resulta na recusa de acesso do navio a todos os portos ou ancoradouros da União. Essa terceira recusa de acesso pode ser revogada no termo de um período de 24 meses a contar da data de emissão da recusa e unicamente se:
 
-— o navio arvorar a bandeira de um Estado cuja taxa de detenção não justifique a sua inclusão nem na lista negra nem na lista cinzenta a que se refere o n.º 1,
+a) O navio arvorar a bandeira de um Estado cuja taxa de detenção não figure na lista de desempenho baixo nem na lista de desempenho médio;
 
-— os certificados oficiais e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas ao abrigo do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à regras comuns para as organizações de vistoria e inspecção dos navios (reformulação) ([^3^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0003)),
+b) Os certificados oficiais e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas nos termos do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0003));
 
-— o navio for gerido por uma companhia com um desempenho elevado em conformidade com a parte I.1 do anexo I, e
+c) O navio for gerido por uma companhia com um desempenho elevado em conformidade com a parte I.1 do anexo I; e
 
-— estiverem reunidas as condições estabelecidas nos pontos 3 a 9 do anexo VIII.
+d) Estiverem reunidas as condições estabelecidas nos pontos 3 a 6 do anexo VIII.
 
-Aos navios que não satisfaçam os critérios estabelecidos no presente número no prazo de 24 meses a contar da emissão da ordem será permanentemente recusado o acesso a todos os portos e ancoradouros da Comunidade.
+Aos navios que não satisfaçam os critérios enumerados no primeiro parágrafo no prazo de 24 meses a contar da data de emissão da recusa de acesso será permanentemente recusado o acesso a todos os portos ou ancoradouros da União.
 
-4. Qualquer detenção subsequente num porto ou ancoradouro da Comunidade após a terceira recusa de acesso implica para o navio em causa a recusa permanente de acesso a todos os portos e ancoradouros da Comunidade.
+4. Qualquer detenção subsequente, após uma terceira recusa de acesso, num porto ou ancoradouro da União, de um navio que arvore a bandeira de um Estado que figure nas listas de desempenho médio ou baixo, implica a recusa permanente de acesso do navio a qualquer porto ou ancoradouro da União.
+
+4-A.
+
+Um navio que arvore a bandeira de um Estado que figure na lista de desempenho elevado, que tenha sido três ou mais vezes objeto de uma recusa de acesso e que esteja detido num porto ou ancoradouro da União no momento da sua primeira inspeção na União desde a terceira recusa de acesso ou desde outra subsequente recusa de acesso:
+
+a) Deve ser proibido de aceder a qualquer porto ou ancoradouro da União por um período de 24 meses, se os certificados oficiais e de classe do navio forem emitidos por uma organização ou organizações reconhecidas nos termos do Regulamento (CE) n.º 391/2009;
+
+b) Deve ser proibido de aceder a qualquer porto ou ancoradouro da União permanentemente, se os certificados oficiais ou de classe do navio não forem emitidos por uma organização ou organizações reconhecidas nos termos do Regulamento (CE) n.º 391/2009.
+
+4-B. Os períodos em que se aplica a recusa de acesso por detenções múltiplas são prorrogados por 12 meses, nos casos em que seja aplicável uma medida de recusa de acesso nos termos do artigo 21.º, n.º 4.
 
 5. Para efeitos do disposto no presente artigo, os Estados-Membros devem cumprir os procedimentos previstos no anexo VIII.

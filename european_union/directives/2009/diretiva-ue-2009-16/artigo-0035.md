@@ -1,5 +1,7 @@
-###### Artigo 35.º — Revisão
+###### Artigo 35.º
 
-Até 30 de Junho de 2012, a Comissão procede à revisão da presente directiva. A revisão examina, entre outros aspectos, o cumprimento da obrigação geral de inspecção comunitária estabelecida no artigo 5.º, o número de inspectores do Estado do porto em cada Estado-Membro, o número de inspecções efectuadas e o cumprimento da obrigação de inspecção anual por cada Estado-Membro e a aplicação dos artigos 6.º, 7.º e 8.º.
+Reexame da aplicação
 
-A Comissão comunica as conclusões da sua revisão ao Parlamento Europeu e ao Conselho e utiliza a revisão para determinar se é necessário propor uma directiva de alteração ou legislação adicional na matéria.
+Até 6 de julho de 2032 e, posteriormente, de cinco em cinco anos, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação e o cumprimento da presente diretiva. Com base no referido relatório, a Comissão determina se é necessário apresentar uma proposta legislativa para alterar a presente diretiva ou introduzir legislação adicional neste domínio.
+
+Após a OMI ter concluído a revisão do seu indicador de intensidade de carbono (CII), a Comissão avalia a adequação desse CII enquanto parâmetro ambiental utilizado para determinar o perfil de risco de um navio ao abrigo da presente diretiva. Com base nessa avaliação, a Comissão pondera apresentar uma proposta legislativa, se for caso disso.

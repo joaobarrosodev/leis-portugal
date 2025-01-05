@@ -12,13 +12,11 @@
 
 [Artigo 5.º — Regime de inspecções e obrigação de inspecção anual](artigo-0005.md)
 
-[Artigo 6.º — Modalidades do cumprimento da obrigação de inspecção](artigo-0006.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 7.º — Disposições que permitem o equilíbrio das quotas-partes de inspecção na Comunidade](artigo-0007.md)
+[Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º — Adiamento de inspecções e circunstâncias excepcionais](artigo-0008.md)
-
-[Artigo 9.º — Comunicação de chegada do navio](artigo-0009.md)
 
 [Artigo 10.º — Perfil de risco de um navio](artigo-0010.md)
 
@@ -54,7 +52,9 @@
 
 [Artigo 24.º — Base de dados das inspecções](artigo-0024.md)
 
-[Artigo 25.º — Intercâmbio de informações e cooperação](artigo-0025.md)
+[Artigo 24.º-A](artigo-0024-a.md)
+
+[Artigo 25.º](artigo-0025.md)
 
 [Artigo 26.º — Publicação da informação](artigo-0026.md)
 
@@ -64,19 +64,21 @@
 
 [Artigo 29.º — Dados para controlo da aplicação](artigo-0029.md)
 
-[Artigo 30.º — Controlo do cumprimento e do desempenho dos Estados-Membros](artigo-0030.md)
+[Artigo 30.º](artigo-0030.md)
 
-[Artigo 30.º-A — Atos delegados](artigo-0030-a.md)
+[Artigo 30.º-A](artigo-0030-a.md)
 
 [Artigo 30.º-B — Exercício da delegação](artigo-0030-b.md)
 
 [Artigo 31.º — Comité](artigo-0031.md)
 
-[Artigo 33.º — Regras de execução](artigo-0033.md)
+[Artigo 31.º-A](artigo-0031-a.md)
+
+[Artigo 33.º](artigo-0033.md)
 
 [Artigo 34.º — Sanções](artigo-0034.md)
 
-[Artigo 35.º — Revisão](artigo-0035.md)
+[Artigo 35.º](artigo-0035.md)
 
 [Artigo 36.º — Execução e notificação](artigo-0036.md)
 
@@ -88,27 +90,21 @@
 
 ## ANEXO I
 
-### ELEMENTOS DO REGIME COMUNITÁRIO DE INSPECÇÃO PELO ESTADO DO PORTO
+### ELEMENTOS DO REGIME DA UNIÃO DE INSPEÇÃO PELO ESTADO DO PORTO
 
 [(a que se refere o artigo 5.º)](anexo-i/a-que-se-refere-o-artigo-5-o.md)
 
-[I. Perfil de risco do navio](anexo-i/i-perfil-de-risco-do-navio.md)
+## ANEXO II
 
-[II. Inspecção dos navios](anexo-i/ii-inspeccao-dos-navios.md)
+### DETERMINAÇÃO DO PERFIL DE RISCO DO NAVIO
 
-[ANEXO II](anexo-ii/anexo.md)
-
-## ANEXO III
-
-### COMUNICAÇÃO
-
-[(a que se refere o n.º 1 do artigo 9.º)](anexo-iii/a-que-se-refere-o-n-o-1-do-artigo-9-o.md)
+[(a que se refere o artigo 10.º, n.º 2)](anexo-ii/a-que-se-refere-o-artigo-10-o-n-o-2.md)
 
 ## ANEXO IV
 
-### LISTA DE CERTIFICADOS E DOCUMENTOS)
+### LISTA DE CERTIFICADOS E DOCUMENTOS
 
-[(a que se refere o n.º 1 do artigo 13.º](anexo-iv/a-que-se-refere-o-n-o-1-do-artigo-13-o.md)
+[(a que se refere o artigo 13.º, n.º 1)](anexo-iv/a-que-se-refere-o-artigo-13-o-n-o-1.md)
 
 ## ANEXO V
 
@@ -122,9 +118,29 @@
 
 ## ANEXO VI
 
-### PROCEDIMENTOS PARA A INSPECÇÃO DOS NAVIOS
+### PROCEDIMENTOS PARA A INSPEÇÃO DOS NAVIOS
 
-[(a que se refere o n.º 1 do artigo 15.º)](anexo-vi/a-que-se-refere-o-n-o-1-do-artigo-15-o.md)
+[(a que se refere o artigo 15.º, n.º 1)](anexo-vi/a-que-se-refere-o-artigo-15-o-n-o-1.md)
+
+[Instruções técnicas do Comité de Inspeção de Navios pelo Estado do Porto (PSCC)](anexo-vi/instrucoes-tecnicas-do-comite-de-inspecao-de-navios-pelo-est.md)
+
+[MA de Paris – Generalidades](anexo-vi/ma-de-paris-generalidades.md)
+
+[Convenção SOLAS](anexo-vi/convencao-solas.md)
+
+[Convenção MARPOL](anexo-vi/convencao-marpol.md)
+
+[Convenção Internacional das Linhas de Carga](anexo-vi/convencao-internacional-das-linhas-de-carga.md)
+
+[Convenção AFS](anexo-vi/convencao-afs.md)
+
+[Convenção Bancas](anexo-vi/convencao-bancas.md)
+
+[Certificação de marítimos e lotação](anexo-vi/certificacao-de-maritimos-e-lotacao.md)
+
+[Convenção para a Gestão das Águas de Lastro](anexo-vi/convencao-para-a-gestao-das-aguas-de-lastro.md)
+
+[Convenções da OIT](anexo-vi/convencoes-da-oit.md)
 
 ## ANEXO VII
 
@@ -134,9 +150,9 @@
 
 ## ANEXO VIII
 
-### DISPOSIÇÕES RELATIVAS À RECUSA DE ACESSO AOS PORTOS E ANCORADOUROS DA COMUNIDADE
+### DISPOSIÇÕES RELATIVAS À RECUSA DE ACESSO AOS PORTOS E ANCORADOUROS DA UNIÃO
 
-[(a que se refere o artigo 16.º)](anexo-viii/a-que-se-refere-o-artigo-16-o.md)
+[(a que se refere o artigo 16.º e o artigo 21.º, n.º 4)](anexo-viii/a-que-se-refere-o-artigo-16-o-e-o-artigo-21-o-n-o-4.md)
 
 ## ANEXO IX
 
@@ -170,9 +186,9 @@
 
 ## ANEXO XII
 
-### FUNCIONALIDADES DA BASE DE DADOS DAS INSPECÇÕES
+### FUNCIONALIDADES DA BASE DE DADOS DAS INSPEÇÕES
 
-[(a que se refere o n.º 1 do artigo 24.º)](anexo-xii/a-que-se-refere-o-n-o-1-do-artigo-24-o.md)
+[(a que se refere o artigo 24.º, n.º 1)](anexo-xii/a-que-se-refere-o-artigo-24-o-n-o-1.md)
 
 ## ANEXO XIII
 
@@ -204,34 +220,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 208 de 5.8.2002, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 129 de 29.4.2004, p. 6.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 129 de 29.4.2004, p. 6.
+> ([^2^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo às regras comuns para as organizações de vistoria e inspeção de navios (JO L 131 de 28.5.2009, p. 11).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Ver página 11 do presente Jornal Oficial.
+> ([^3^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2002/59/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2002, relativa à instituição de um sistema comunitário de acompanhamento e de informação do tráfego de navios e que revoga a Diretiva 93/75/CEE do Conselho (JO L 208 de 5.8.2002, p. 10).;
 
-> ([^4^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 196 de 7.8.1996, p. 8.
+> ([^4^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 196 de 7.8.1996, p. 8.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 332 de 28.12.2000, p. 81.
+> ([^*1^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativa aos meios portuários de receção de resíduos provenientes dos navios (JO L 151 de 7.6.2019, p. 116).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 324 de 29.11.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 324 de 29.11.2002, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Ver página 128 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 2009/20/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa ao seguro dos proprietários de navios em matéria de créditos marítimos (JO L 131 de 28.5.2009, p. 128).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Ver página 24 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 392/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo à responsabilidade das transportadoras de passageiros por mar em caso de acidente (JO L 131 de 28.5.2009, p. 24).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1257/2013 do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, relativo à reciclagem de navios e que altera o Regulamento (CE) n.º 1013/2006 e a Diretiva 2009/16/CE (JO L 330 de 10.12.2013, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1257/2013 do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, relativo à reciclagem de navios e que altera o Regulamento (CE) n.º 1013/2006 e a Diretiva 2009/16/CE (JO L 330 de 10.12.2013, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 123 de 19.5.2015, p. 55.
+> ([^9^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo e que altera a Diretiva 2009/16/CE (JO L 123 de 19.5.2015, p. 55).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) 2023/1805 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, relativo à utilização de combustíveis renováveis e hipocarbónicos nos transportes marítimos e que altera a Diretiva 2009/16/CE (JO L 234 de 22.9.2023, p. 48).
+> ([^10^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 323 de 3.12.2008, p. 33.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 323 de 3.12.2008, p. 33.
+> ([^11^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0013)) As autoridades cujos inspectores trabalhem no domínio da inspecção pelo Estado do porto apenas a tempo parcial converterão o número total desses inspectores no número equivalente de inspectores a tempo inteiro. Quando o mesmo inspector trabalhar em mais de um porto ou área geográfica, o equivalente do tempo parcial aplicável deve ser contabilizado em cada porto.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0013)) As autoridades cujos inspectores trabalhem no domínio da inspecção pelo Estado do porto apenas a tempo parcial converterão o número total desses inspectores no número equivalente de inspectores a tempo inteiro. Quando o mesmo inspector trabalhar em mais de um porto ou área geográfica, o equivalente do tempo parcial aplicável deve ser contabilizado em cada porto.
+> ([^12^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Estas informações devem ser fornecidas a nível nacional e para cada um dos portos do Estado-Membro em questão. Para efeitos do presente anexo, deve entender-se por porto um porto específico, ou a área geográfica coberta por um inspector ou uma equipa de inspectores, área essa que pode incluir vários portos, se adequado.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Estas informações devem ser fornecidas a nível nacional e para cada um dos portos do Estado-Membro em questão. Para efeitos do presente anexo, deve entender-se por porto um porto específico, ou a área geográfica coberta por um inspector ou uma equipa de inspectores, área essa que pode incluir vários portos, se adequado.
+> ([^13^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Diretiva (UE) 2017/2110 do Parlamento Europeu e do Conselho, de 15 de novembro de 2017, relativa a um sistema de inspeções para a segurança da exploração de navios ro-ro de passageiros e de embarcações de passageiros de alta velocidade em serviços regulares, e que altera a Diretiva 2009/16/CE e revoga a Diretiva 1999/35/CE do Conselho (JO L 315 de 30.11.2017, p. 61).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Diretiva (UE) 2017/2110 do Parlamento Europeu e do Conselho, de 15 de novembro de 2017, relativa a um sistema de inspeções para a segurança da exploração de navios ro-ro de passageiros e de embarcações de passageiros de alta velocidade em serviços regulares, e que altera a Diretiva 2009/16/CE e revoga a Diretiva 1999/35/CE do Conselho (JO L 315 de 30.11.2017, p. 61).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (UE) n.º 428/2010 da Comissão, de 20 de maio de 2010, que dá execução ao artigo 14.º da Diretiva 2009/16/CE do Parlamento Europeu e do Conselho no que respeita às inspeções alargadas (JO L 125 de 21.5.2010, p. 2).
+> ([^14^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (UE) n.º 428/2010 da Comissão, de 20 de maio de 2010, que dá execução ao artigo 14.º da Diretiva 2009/16/CE do Parlamento Europeu e do Conselho no que respeita às inspeções alargadas (JO L 125 de 21.5.2010, p. 2).

@@ -10,7 +10,7 @@ A ordem de imobilização ou de interrupção da operação é mantida enquanto 
 
 3. A fim de decidir da detenção ou não de um navio, o inspector aplica os critérios que constam do anexo X.
 
-4. Se a inspecção revelar que o navio não está equipado com um aparelho de registo dos dados de viagem operacional, caso a utilização de tal aparelho seja obrigatória, em conformidade com a Directiva 2002/59/CE, a autoridade competente assegura que o navio é detido.
+4. Se a inspeção revelar que o navio não está equipado com um aparelho de registo dos dados de viagem operacional, e a utilização de tal aparelho for obrigatória em conformidade com a Diretiva 2002/59/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0004)), a autoridade competente assegura que o navio é detido.
 
 Se tal anomalia não puder ser rapidamente corrigida no porto de detenção, a autoridade competente pode permitir que o navio prossiga para o estaleiro de reparação apropriado mais próximo do porto de detenção onde possa ser corrigida a anomalia ou exigir que a anomalia seja corrigida dentro de um prazo máximo de 30 dias, como estabelecido nas directrizes do MA de Paris. Para esse efeito, aplicam-se os procedimentos previstos no artigo 21.º.
 

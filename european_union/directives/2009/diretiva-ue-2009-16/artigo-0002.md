@@ -10,7 +10,7 @@ b) A Convenção internacional para a salvaguarda da vida humana no mar de 1974 
 
 c) A Convenção internacional para a prevenção da poluição por navios de 1973, e o seu protocolo de 1978 (MARPOL 73/78);
 
-d) A Convenção internacional sobre normas de formação, de certificação e de serviço de quartos para os marítimos de 1978 (STCW 78/95);
+d) A Convenção internacional sobre normas de formação, de certificação e de serviço de quartos para os marítimos de 1978 («Convenção STCW»);
 
 e) A Convenção sobre o regulamento internacional para evitar abalroamentos no mar de 1972 (COLREG 72);
 
@@ -22,11 +22,15 @@ i) A Convenção do Trabalho Marítimo, 2006 (CTM 2006);
 
 j) A Convenção Internacional relativa ao controlo dos sistemas antivegetativos nocivos nos navios, 2001 (AFS 2001);
 
-k) A Convenção Internacional sobre a Responsabilidade Civil por Danos resultantes da Poluição causada por Combustível de Bancas, de 2001 (Convenção «Bancas», 2001).
+k) A Convenção Internacional sobre a Responsabilidade Civil por Danos resultantes da Poluição causada por Combustível de Bancas, de 2001 (Convenção «Bancas», 2001);
+
+l) A Convenção Internacional para o Controlo e Gestão das Águas de Lastro e Sedimentos dos Navios de 2004 («Convenção das Águas de Lastro»);
+
+m) A Convenção Internacional de Nairóbi sobre a Remoção dos Destroços de 2007 («Convenção de Nairóbi»);
+
+n) A Convenção Internacional de Hong Kong para a Reciclagem Segura e Ecológica dos Navios de 2009 («Convenção de Hong Kong»).
 
 2. «MA de Paris», o Memorando de Acordo de Paris para a inspecção de navios pelo Estado do porto, assinado em Paris em 26 de Janeiro de 1982, na versão actualizada;
-
-3. «Enquadramento e procedimento do sistema voluntário de auditoria dos Estados membros da OMI», a Resolução A.974(24) da Assembleia da OMI;
 
 4. «Região do MA de Paris», a área geográfica em que os signatários do MA de Paris efectuam inspecções no contexto do MA de Paris;
 
@@ -38,15 +42,17 @@ k) A Convenção Internacional sobre a Responsabilidade Civil por Danos resultan
 
 8. «Inspector», um agente administrativo do sector público ou outra pessoa, devidamente autorizado pela autoridade competente de um Estado-Membro para efectuar a inspecção pelo Estado do porto e responsável perante essa autoridade competente;
 
+8-A. «Inspeção», a verificação do estado do navio, do seu equipamento e da sua tripulação, baseada nas convenções aplicáveis e efetuada por um inspetor. A inspeção não é uma vistoria com vista à emissão, aprovação ou renovação de certificados oficiais, e o consequente relatório de inspeção fornecido ao comandante do navio não constitui um certificado;
+
 9. «Autoridade competente», uma autoridade marítima responsável pela inspecção pelo Estado do porto, em conformidade com a presente directiva;
 
 10. «Período nocturno», qualquer período de sete horas, no mínimo, conforme definido na legislação nacional e que deve incluir, em qualquer caso, o período entre a meia-noite e as 05h00;
 
-11. «Inspecção inicial», a visita de um inspector a um navio para controlar o cumprimento das convenções e regulamentos pertinentes e que inclua, pelo menos, as verificações impostas pelo n.º 1 do artigo 13.º;
+11. «Inspeção inicial» uma inspeção a bordo de um navio efetuada por um inspetor, que inclua, pelo menos, as verificações impostas ao abrigo do artigo 13.º, n.º 1.
 
-12. «Inspecção aprofundada», uma inspecção em que o navio, o seu equipamento e a sua tripulação são, no todo ou em parte, conforme apropriado, sujeitos a um exame aprofundado, nas circunstâncias especificadas no n.º 3 do artigo 13.º, no que se refere à construção, ao equipamento, à lotação, às condições de vida e de trabalho e à observância dos procedimentos operacionais a bordo;
+12. «Inspeção aprofundada», uma inspeção que inclui os elementos de uma inspeção inicial, em que o navio, o seu equipamento e a sua tripulação são, no todo ou em parte, conforme apropriado, sujeitos a um exame aprofundado, nas circunstâncias especificadas no artigo 13.º, n.º 3, no que se refere à construção, ao equipamento e à lotação do navio, às condições de vida e de trabalho no navio e à observância dos procedimentos operacionais a bordo;
 
-13. «Inspecção alargada», uma inspecção que incida, pelo menos, nos elementos enumerados no anexo VII. Uma inspecção alargada pode incluir uma inspecção aprofundada, sempre que existam motivos inequívocos em conformidade com o n.º 3 do artigo 13.º;
+13. «Inspeção alargada», uma inspeção que inclui, pelo menos, os elementos enumerados no anexo VII e os elementos de uma inspeção inicial. Uma inspeção alargada pode incluir uma inspeção aprofundada, sempre que existam motivos inequívocos em conformidade com o artigo 13.º, n.º 3;
 
 14. «Denúncia», qualquer informação ou relatório apresentados por uma pessoa ou organização com interesse legítimo na segurança do navio, nomeadamente com interesse no que respeita aos riscos para a segurança ou a saúde da tripulação, às condições de vida e de trabalho a bordo e à prevenção da poluição;
 
@@ -60,7 +66,7 @@ k) A Convenção Internacional sobre a Responsabilidade Civil por Danos resultan
 
 19. «Organização reconhecida», uma sociedade classificadora ou qualquer outra organização privada, que assuma tarefas regulamentares em nome da administração do Estado de bandeira;
 
-20. «Certificado oficial», a certificação emitida pelo Estado de bandeira ou em seu nome, em conformidade com as convenções;
+20. «Certificado oficial», a certificação emitida pelo Estado de bandeira ou em seu nome, em conformidade com as convenções aplicáveis;
 
 21. «Certificado de classe», um documento emitido para atestar a conformidade com a SOLAS 74, capítulo II-1, parte A-1, regra 3-1;
 

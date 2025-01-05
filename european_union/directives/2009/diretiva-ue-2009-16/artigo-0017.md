@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Relatório de inspecção para o comandante
 
-Uma vez concluída a inspecção inicial, a inspecção aprofundada ou a inspecção alargada, o inspector redige um relatório de inspecção nos termos do anexo IX. É fornecida ao comandante do navio uma cópia desse relatório.
+Uma vez concluída a inspeção, o inspetor redige um relatório de inspeção nos termos do anexo IX. É fornecida ao comandante do navio uma cópia desse relatório.
 
 Se, após uma inspeção aprofundada, se verificar que as condições de vida e de trabalho a bordo do navio não são conformes com as prescrições da CTM 2006, o inspetor deve chamar imediatamente a atenção do comandante do navio para as anomalias detetadas e estabelecer um prazo para a sua retificação.
 

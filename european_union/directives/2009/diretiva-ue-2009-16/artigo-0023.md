@@ -1,10 +1,12 @@
 ###### Artigo 23.º — Relatórios dos pilotos e das autoridades portuárias
 
-1. Os Estados-Membros tomam as medidas adequadas para assegurar que os pilotos encarregados da manobra de atracação ou desatracação de um navio ou que estejam em serviço a bordo de navios que se dirigem para um porto ou transitam num Estado-Membro informem imediatamente a autoridade competente do Estado do porto ou do Estado costeiro, consoante o caso, sempre que, no cumprimento das suas funções, tomem conhecimento de anomalias visíveis que possam comprometer a segurança da navegação do navio ou constituam uma ameaça de danos para o meio marinho.
+1. Os Estados-Membros tomam as medidas adequadas para assegurar que os pilotos encarregados da manobra de atracação ou desatracação de um navio ou que estejam em serviço a bordo de navios que se dirigem para um porto ou transitam num Estado-Membro informem imediatamente a autoridade competente do Estado do porto ou do Estado costeiro, consoante o caso, sempre que, no cumprimento das suas funções, tomem conhecimento de anomalias visíveis que possam comprometer a segurança, incluindo a navegação segura do navio ou a segurança dos marítimos a bordo, ou que possam constituir uma ameaça de danos para o meio marinho.
 
-2. As autoridades ou organismos portuários que, no exercício das suas funções, tomem conhecimento de que um navio que se encontra no porto apresenta anomalias visíveis que possam comprometer a segurança do navio ou constituam uma ameaça desproporcionada de danos para o meio marinho, informam imediatamente a autoridade ou organismo competente do Estado do porto em questão.
+2. As autoridades ou organismos portuários que, no exercício das suas funções, tomem conhecimento de que um navio que se encontra no porto apresenta anomalias visíveis que possam comprometer a segurança, incluindo a navegação segura do navio ou a segurança dos marítimos a bordo, ou que possam constituir uma ameaça de danos para o meio marinho, informam imediatamente a autoridade competente do Estado do porto.
 
-3. Os Estados-Membros exigem que os pilotos e as autoridades ou organismos portuários comuniquem pelo menos as informações seguintes, sempre que possível em formato electrónico:
+3.
+
+Os Estados-Membros exigem que os pilotos e as autoridades ou organismos portuários comuniquem pelo menos as informações seguintes, sempre que possível em formato electrónico:
 
 — informações relativas ao navio (nome, número de identificação OMI, indicativo de chamada, bandeira),
 

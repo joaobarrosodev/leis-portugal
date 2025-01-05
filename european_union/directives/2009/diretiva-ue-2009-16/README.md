@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-12-31 | REGULAMENTO (UE) N. o 1257/2013 |
 | 2019-12-21 | DIRETIVA (UE) 2017/2110 |
 | 2025-01-01 | REGULAMENTO (UE) 2023/1805 |
+| 2025-01-05 | DIRETIVA (UE) 2024/3099 |

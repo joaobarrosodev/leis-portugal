@@ -1,13 +1,13 @@
-###### Artigo 25.º — Intercâmbio de informações e cooperação
+###### Artigo 25.º
 
-Cada Estado-Membro assegura que as suas autoridades ou organismos portuários e outras autoridades ou organismos competentes forneçam à autoridade competente do Estado do porto os seguintes tipos de informações de que disponham:
+Intercâmbio de informações e cooperação
 
-— informações notificadas em conformidade com o artigo 9.º e o anexo III,
+Cada Estado-Membro assegura que as suas autoridades ou organismos portuários e outras autoridades ou organismos competentes forneçam à autoridade competente os seguintes tipos de informações de que disponham:
 
-— informações relativas aos navios que não tenham comunicado qualquer informação segundo os requisitos previstos na presente directiva, na Directiva 2000/59/CE do Parlamento Europeu e do Conselho, de 27 de Novembro de 2000, relativa aos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga ([^5^](http://publications.europa.eu/resource/cellar/80df249c-bcb3-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0005)), e na Directiva 2002/59/CE, bem como, se for o caso, no Regulamento (CE) n.º 725/2004,
+a) Informações relativas a navios que não tenham comunicado quaisquer informações em conformidade com os requisitos previstos na presente diretiva, na Diretiva 2002/59/CE e na Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/2341addb-0991-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0006)), bem como, se for caso disso, no Regulamento (CE) n.º 725/2004;
 
-— informações relativas aos navios que tenham saído para o mar sem cumprir o disposto nos artigos 7.º ou 10.º da Directiva 2000/59/CE,
+b) Informações relativas aos navios que tenham saído para o mar sem cumprir o disposto no artigo 7.º da Diretiva (UE) 2019/883;
 
-— informações relativas aos navios que não tenham sido autorizados a entrar num porto ou que tenham sido expulsos de um porto por motivos de segurança,
+c) Informações relativas aos navios que não tenham sido autorizados a entrar num porto ou que tenham sido expulsos de um porto por motivos de segurança;
 
-— informações sobre anomalias visíveis em conformidade com o artigo 23.º.
+d) Informações sobre anomalias visíveis comunicadas em conformidade com o artigo 23.º.
