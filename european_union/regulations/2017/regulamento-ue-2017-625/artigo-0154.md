@@ -8,7 +8,7 @@ O Regulamento (CE) n.º 1/2005 é alterado do seguinte modo:
 
 a) O ponto d) passa a ter a seguinte redação:
 
-«d) “Posto de controlo fronteiriço”, um posto de controlo fronteiriço na aceção do artigo 3.º, n.º 38.º, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0019)).
+«d) “Posto de controlo fronteiriço”, um posto de controlo fronteiriço na aceção do artigo 3.º, n.º 38.º, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0019)).
 
 b) O ponto f) passa a ter a seguinte redação:
 

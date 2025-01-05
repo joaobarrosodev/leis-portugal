@@ -6,11 +6,11 @@
 
 Para efeitos de estabelecimento da frequência dos controlos oficiais baseados no risco e referidos no n.º 1, as autoridades competentes têm também em conta os seguintes elementos:
 
-a) Resultados das atividades de monitorização pertinentes, inclusive no que se refere aos resíduos de pesticidas, levadas a cabo para efeitos do disposto no artigo 32.º, n.º 2, do Regulamento (CE) n.º 396/2005 e no artigo 8.º da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0010));
+a) Resultados das atividades de monitorização pertinentes, inclusive no que se refere aos resíduos de pesticidas, levadas a cabo para efeitos do disposto no artigo 32.º, n.º 2, do Regulamento (CE) n.º 396/2005 e no artigo 8.º da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0010));
 
-b) Informações sobre produtos fitofarmacêuticos não autorizados, nomeadamente sobre o comércio ilegal de produtos fitofarmacêuticos, e resultados dos controlos pertinentes efetuados pelas autoridades referidas no artigo 8.º do Regulamento (UE) n.º 649/2012 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0011)); e
+b) Informações sobre produtos fitofarmacêuticos não autorizados, nomeadamente sobre o comércio ilegal de produtos fitofarmacêuticos, e resultados dos controlos pertinentes efetuados pelas autoridades referidas no artigo 8.º do Regulamento (UE) n.º 649/2012 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0011)); e
 
-c) Informações sobre envenenamentos relacionados com produtos fitofarmacêuticos, inclusivamente informações disponíveis nos termos do artigo 56.º do Regulamento (CE) n.º 1107/2009, e informações sobre respostas de emergência na área da saúde disponibilizadas pelos centros referidos no artigo 45.º, n.º 1, do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0012)).
+c) Informações sobre envenenamentos relacionados com produtos fitofarmacêuticos, inclusivamente informações disponíveis nos termos do artigo 56.º do Regulamento (CE) n.º 1107/2009, e informações sobre respostas de emergência na área da saúde disponibilizadas pelos centros referidos no artigo 45.º, n.º 1, do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0012)).
 
 3.
 

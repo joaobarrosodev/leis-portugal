@@ -6,7 +6,7 @@
 
 Ao adotar atos delegados e atos de execução previstos na presente secção, a Comissão deve ter em conta o seguinte:
 
-a) A experiência adquirida pelas autoridades competentes e pelos operadores de empresas do setor alimentar e de alimentos para animais com a aplicação dos procedimentos referidos no artigo 5.º do Regulamento (CE) n.º 852/2004 do parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0007)) e no artigo 6.º do Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0008));
+a) A experiência adquirida pelas autoridades competentes e pelos operadores de empresas do setor alimentar e de alimentos para animais com a aplicação dos procedimentos referidos no artigo 5.º do Regulamento (CE) n.º 852/2004 do parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0007)) e no artigo 6.º do Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0008));
 
 b) A evolução científica e tecnológica;
 

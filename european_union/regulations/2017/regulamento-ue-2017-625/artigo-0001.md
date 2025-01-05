@@ -48,8 +48,8 @@ O presente regulamento não é aplicável aos controlos oficiais destinados a ve
 
 a) Do Regulamento (UE) n.º 1308/2013; no entanto, o presente regulamento é aplicável a controlos efetuados nos termos do artigo 89.º do Regulamento (UE) n.º 1306/2013 caso tais controlos identifiquem possíveis práticas fraudulentas ou enganosas no que respeita às normas de comercialização a que se referem os artigos 73.º a 91.º do Regulamento (UE) n.º 1308/2013;
 
-b) Da Diretiva 2010/63/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0001));
+b) Da Diretiva 2010/63/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0001));
 
-c) Do Regulamento (UE) 2019/6 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0002)); no entanto, o presente regulamento é aplicável a controlos oficiais destinados a verificar o cumprimento do artigo 118.º, n.º 1, desse regulamento.
+c) Do Regulamento (UE) 2019/6 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0002)); no entanto, o presente regulamento é aplicável a controlos oficiais destinados a verificar o cumprimento do artigo 118.º, n.º 1, desse regulamento.
 
 5. Os artigos 4.º, 5.º, 6.º e 8.º, o artigo 12.º, n.^os^ 2 e 3, o artigo 15.º, os artigos 18.º a 27.º, os artigos 31.º a 34.º, os artigos 37.º a 42.º, o artigo 78.º, os artigos 86.º a 108.º, o artigo 112.º, alínea b), o artigo 130.º, os artigos 131.º a 141.º são igualmente aplicáveis a outras atividades oficiais realizadas pelas autoridades competentes nos termos do presente regulamento ou das regras referidas no n.º 2 do presente artigo.

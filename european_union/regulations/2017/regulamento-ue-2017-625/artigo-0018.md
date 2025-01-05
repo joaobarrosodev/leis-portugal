@@ -20,7 +20,7 @@ ii) presença de resíduos de medicamentos veterinários e de contaminantes em p
 
 iii) auditorias das boas práticas de higiene e dos procedimentos baseados nos princípios da APPCC,
 
-iv) testes laboratoriais destinados a detetar a presença de agentes zoonóticos e de doenças animais e a verificar o cumprimento dos critérios microbiológicos na aceção do artigo 2.º, alínea b), do Regulamento (CE) n.º 2073/2005 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0009)),
+iv) testes laboratoriais destinados a detetar a presença de agentes zoonóticos e de doenças animais e a verificar o cumprimento dos critérios microbiológicos na aceção do artigo 2.º, alínea b), do Regulamento (CE) n.º 2073/2005 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/e88a4c8f-cd06-11ef-be2a-01aa75ed71a1.0016.02/DOC_1#E0009)),
 
 v) manuseamento e eliminação de subprodutos animais e de matérias de risco especificadas,
 
