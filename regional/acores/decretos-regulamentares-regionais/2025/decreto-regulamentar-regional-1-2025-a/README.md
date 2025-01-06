@@ -1,0 +1,16 @@
+# Decreto Regulamentar Regional n.º 1/2025/A
+
+Aprova a orgânica e o quadro do pessoal dirigente, de direção específica e de chefia da Secretaria Regional da Agricultura
+
+- Identificador: `pt:dre:902120311:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-903120201)
+- Registo no leis-portugal: `data/regional/acores/decretos-regulamentares-regionais/2025/decreto-regulamentar-regional-1-2025-a.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2025-01-06 | Decreto Regulamentar Regional n.º 1/2025/A |

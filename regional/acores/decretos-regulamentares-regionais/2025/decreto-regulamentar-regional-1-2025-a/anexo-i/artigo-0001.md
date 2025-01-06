@@ -1,0 +1,3 @@
+###### Artigo 1.º — Missão
+
+A Secretaria Regional da Agricultura e Alimentação, doravante designada por SRAA, é o departamento do Governo Regional que tem por missão definir e executar a política regional nos domínios da agricultura, pecuária, veterinária, ruralidade e alimentação, segurança e abastecimento alimentar, diversificação e sustentabilidade agrícola, pecuária e rural, desenvolvimento rural, valorização e promoção das produções agrorrurais regionais, gestão e promoção da Marca Açores, formação, investigação e vulgarização agrorrural, proteção, gestão e valorização dos recursos florestais e cinegéticos e ordenamento e gestão do território.

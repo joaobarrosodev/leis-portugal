@@ -1,0 +1,33 @@
+###### Artigo 10.º — Divisão de Estudos e Planeamento
+
+1 - À Divisão de Estudos e Planeamento, doravante designada por DEP, compete:
+
+a) Apoiar a coordenação, em estreita colaboração com os restantes serviços da SRAA e outros serviços competentes da administração regional, da preparação dos orçamentos de funcionamento, dos planos de investimento e das orientações de médio prazo da SRAA, bem como do controlo das respetivas execuções materiais e financeiras;
+
+b) Colaborar com os órgãos e serviços da SRAA na introdução e atualização de conteúdos no Portal do Governo Regional e na gestão das respetivas páginas, das redes sociais e outras, afetas aos serviços dependentes da SRAA, seguindo as regras e orientações estabelecidas de acordo com as políticas globais definidas pelo Governo Regional;
+
+c) Assegurar ou coordenar a elaboração e, ou, a avaliação de planos, programas, projetos e estudos sobre assuntos, no âmbito de atuação da SRAA, e, quando aplicável, coordenar o controlo das respetivas execuções materiais e financeiras, sem prejuízo das competências que assistem ao departamento do Governo Regional competente em matéria de obras públicas;
+
+d) Avaliar, técnica e economicamente, projetos de investimento e outras medidas de política da responsabilidade da SRAA e estabelecer os métodos e critérios de recolha da informação estatística que sejam de interesse para a sua análise;
+
+e) Estabelecer os métodos e critérios de recolha da informação estatística que seja de interesse para a SRAA;
+
+f) Apoiar a coordenação das ações relacionadas com a União Europeia em matérias de interesse transversal a diversos serviços da SRAA e outras matérias que, nesse âmbito, lhe sejam superiormente determinadas;
+
+g) Coordenar a elaboração das propostas de planos e relatórios de atividades do GP, bem como apoiar o acompanhamento daqueles instrumentos de gestão nos serviços da SRAA;
+
+h) Apoiar a coordenação da aplicação nos serviços da SRAA do sistema de planeamento no âmbito do subsistema de avaliação do desempenho dos serviços da Administração Pública;
+
+i) Propor, elaborar e aplicar normas e orientações que contribuam para a melhoria da qualidade, eficiência e eficácia dos serviços da SRAA, no âmbito das atribuições da unidade orgânica;
+
+j) Promover e coordenar o acompanhamento e a difusão interna e externa das atividades da SRAA, bem como de informação técnica e setorial relevante;
+
+k) Assegurar as ligações adequadas com os organismos internacionais, europeus, nacionais e regionais nas áreas de relevância para o correto desempenho das atribuições da SRAA;
+
+l) Assegurar o apoio de contabilidade ao gabinete do secretário regional e ao GP;
+
+m) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+2 - A DEP é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+3 - A DEP compreende a Secção de Contabilidade.
