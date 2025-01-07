@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Adesão aos atributos profissionais](artigo-0006.md)
 
-[Artigo 7.º — Adesão aos atributos empresariais](artigo-0007.md)
+[Artigo 7.º — Atribuição automática e adesão aos atributos empresariais](artigo-0007.md)
 
 [Artigo 8.º — Administrador, gerente e diretor](artigo-0008.md)
 
@@ -28,11 +28,11 @@
 
 [Artigo 13.º — Elementos da assinatura de atributos empresariais](artigo-0013.md)
 
-[Artigo 14.º — Distribuição dos processos relativos aos atributos empresariais](artigo-0014.md)
+[Artigo 14.º — Distribuição dos processos relativos à adesão aos atributos empresariais](artigo-0014.md)
 
 [Artigo 15.º — Recusa e cancelamento da adesão aos atributos empresariais](artigo-0015.md)
 
-[Artigo 16.º — Taxas relativas à certificação de atributos empresariais](artigo-0016.md)
+[Artigo 16.º — Custos relativos à certificação de atributos empresariais](artigo-0016.md)
 
 [Artigo 17.º — Período experimental](artigo-0017.md)
 

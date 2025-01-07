@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Administrador, gerente e diretor
 
-1 - A assinatura qualificada com certificação da qualidade de administrador, gerente e diretor, nos termos da alínea a) do n.º 2 do artigo anterior, pode ser utilizada nos seguintes casos:
+1 - A assinatura qualificada com certificação da qualidade de administrador, gerente ou diretor, nos termos do n.º 1 do artigo anterior, pode ser utilizada nos seguintes casos:
 
 a) Celebração de contratos com as entidades fornecedoras de eletricidade, água, gás e serviços de telecomunicações;
 
@@ -20,12 +20,18 @@ h) Assinatura de atas e deliberações dos órgãos sociais;
 
 i) Receção e levantamento de correspondência postal;
 
-j) Assinatura de faturas eletrónicas.
+j) Assinatura de faturas eletrónicas;
 
-2 - A qualidade de administrador, gerente e diretor são verificados pela consulta às bases de dados do IRN, que suportam o registo comercial através do sistema integrado do registo comercial (SIRCOM), consulta à certidão permanente do registo comercial ou a documentos que comprovem a legitimidade para a prática de determinados atos.
+k) Requerer atos de registo e o registo do beneficiário efetivo.
 
-3 - A certificação da qualidade de administrador, gerente e diretor, nos termos do n.º 1 presume a competência dos respetivos poderes para o ato, sendo da responsabilidade do aderente as competências declaradas.
+2 - A autenticação com certificação da qualidade de administrador, gerente ou diretor pode ser utilizada para receção de citações e notificações, por via eletrónica.
 
-4 - A adesão à assinatura qualificada com certificação da qualidade de administrador, gerente e diretor tem a validade máxima de 2 anos.
+3 - A qualidade de administrador, gerente ou diretor é aferida automaticamente através das bases de dados do IRN, I. P., que suportam o registo comercial.
+
+4 - (Revogado.)
+
+5 - Para efeitos da prática dos atos referidos nos n.os 1 e 2, presumem-se os poderes do administrador, gerente ou diretor cuja qualidade é certificada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 6-C/2025/1 - Diário da República n.º 3/2025, Suplemento, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/portaria/6-c-2025-902111933), em vigor a partir de 2025-01-07
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 305/2020 - Diário da República n.º 251/2020, Série I de 2020-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/305-2020-152422624), em vigor a partir de 2020-12-30
