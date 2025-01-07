@@ -23,3 +23,5 @@ ii) Serviços Florestais das Ilhas de Santa Maria, São Miguel, que integram os 
 2 - Os serviços florestais de ilha referidos na subalínea ii) da alínea c) do número anterior funcionam na direta dependência do diretor regional dos Recursos Florestais, sob a superintendência do secretario regional.
 
 3 - Sob a tutela do secretário regional funciona o Instituto de Alimentação e Mercados Agrícolas, I. P. R. A., cuja organização e funcionamento constam de diplomas próprios.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07

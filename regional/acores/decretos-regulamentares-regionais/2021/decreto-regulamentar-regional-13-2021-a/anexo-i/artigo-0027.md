@@ -41,3 +41,5 @@ f) Núcleo de Tecnologias de Informação e Comunicação;
 g) Delegação da DRDR na ilha de São Miguel.
 
 5 - No âmbito das suas competências, a DRDR é apoiada pelos serviços de desenvolvimento agrário de ilha.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07

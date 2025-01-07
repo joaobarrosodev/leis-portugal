@@ -20,7 +20,11 @@
 
 ## Anexo I — Orgânica da Secretaria Regional da Agricultura e do Desenvolvimento Rural
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 ### Capítulo I — Missão, atribuições e competências
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
 
 [Artigo 1.º — Missão e atribuições](anexo-i/artigo-0001.md)
 
@@ -28,21 +32,33 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 [Artigo 3.º — Estrutura](anexo-i/artigo-0003.md)
 
 [Artigo 4.º — Cooperação funcional](anexo-i/artigo-0004.md)
 
 ### Capítulo III — Órgãos, serviços e suas competências
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 #### Secção I — Órgãos consultivos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 ##### Subsecção I — Conselho Regional da Agricultura, Florestas e Desenvolvimento Rural
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
 
 [Artigo 5.º — Natureza e competências](anexo-i/artigo-0005.md)
 
 #### Secção II — Serviços executivos centrais
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 ##### Subsecção I — Gabinete de Planeamento
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
 
 [Artigo 6.º — Missão e competências](anexo-i/artigo-0006.md)
 
@@ -63,6 +79,8 @@
 [Artigo 14.º — Divisão de Tecnologias de Informação e Comunicação](anexo-i/artigo-0014.md)
 
 ##### Subsecção II — Direção Regional da Agricultura
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
 
 [Artigo 15.º — Missão, competências e estrutura](anexo-i/artigo-0015.md)
 
@@ -90,6 +108,8 @@
 
 ##### Subsecção III — Direção Regional do Desenvolvimento Rural
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 [Artigo 27.º — Missão, competências e estrutura](anexo-i/artigo-0027.md)
 
 [Artigo 28.º — Direção de Serviços de Apoio ao Investimento e à Competitividade](anexo-i/artigo-0028.md)
@@ -116,6 +136,8 @@
 
 ##### Subsecção IV — Direção Regional dos Recursos Florestais
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 [Artigo 39.º — Missão, competências e estrutura](anexo-i/artigo-0039.md)
 
 [Artigo 40.º — Direção de Serviços Técnicos e Desenvolvimento Florestal](anexo-i/artigo-0040.md)
@@ -134,7 +156,11 @@
 
 #### Secção III — Serviços executivos periféricos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 ##### Subsecção I — Serviços de Desenvolvimento Agrário de Ilha
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
 
 [Artigo 47.º — Competências e estrutura](anexo-i/artigo-0047.md)
 
@@ -152,9 +178,13 @@
 
 ##### Subsecção II — Serviços Florestais de Ilha
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 [Artigo 54.º — Competências e estrutura](anexo-i/artigo-0054.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
 
 [Artigo 55.º — Pessoal](anexo-i/artigo-0055.md)
 

@@ -64,6 +64,8 @@ i) Serviço Florestal das Flores e do Corvo.
 
 8 - Para além do diretor previsto no n.º 5, o Serviço Florestal das Flores e do Corvo é também coordenado, na ilha do Corvo, por um trabalhador equiparado, para todos os efeitos legais, a cargo de direção específica de 2.º grau, designado, para o efeito, através de despacho do secretário regional, nos termos do disposto na alínea b) do n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 16/2022/A - Diário da República n.º 173/2022, Série I de 2022-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2022-200734332), em vigor a partir de 2022-09-08
 
 > Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03

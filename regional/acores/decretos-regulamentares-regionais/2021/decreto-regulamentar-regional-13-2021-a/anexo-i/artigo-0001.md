@@ -21,3 +21,5 @@ g) Assegurar a proteção, a qualidade e a segurança da produção agrícola, d
 h) Assegurar a cooperação com entidades públicas e privadas, regionais, nacionais e internacionais nos domínios sob a sua tutela;
 
 i) Promover a inspeção, auditoria e fiscalização em matéria de agricultura e florestas.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 1/2025/A - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2025-902120311), em vigor a partir de 2025-01-07
