@@ -2,8 +2,6 @@
 
 1 - A composição das EIP deve promover a diversidade de género.
 
-2 - Para efeitos do disposto no número anterior, a constituição de EIP obedece aos seguintes limiares mínimos:
+2 - Para efeitos do disposto no número anterior, a proporção de elementos de cada sexo na constituição de EIP não pode ser inferior a 40 %.
 
-a) Quando seja a primeira EIP a constituir no corpo de bombeiros, a proporção de elementos de cada sexo não pode ser inferior a 20 %;
-
-b) Quando se constituam EIP subsequentes, a proporção de elementos de cada sexo no conjunto das EIP constituídas no corpo de bombeiros não pode ser inferior a 30 %.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 7/2025/1 - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/portaria/7-2025-902208902), em vigor a partir de 2025-01-08

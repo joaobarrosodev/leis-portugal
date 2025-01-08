@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Qualificações especiais](artigo-0011.md)
 
-[Artigo 12.º — Processo de seleção](artigo-0012.md)
+[Artigo 12.º — Processo de recrutamento e seleção](artigo-0012.md)
 
 [Artigo 13.º — Deveres](artigo-0013.md)
 
