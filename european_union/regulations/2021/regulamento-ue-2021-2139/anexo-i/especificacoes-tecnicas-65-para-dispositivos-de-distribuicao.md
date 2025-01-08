@@ -1,4 +1,4 @@
-### ESPECIFICAÇÕES TÉCNICAS ([^65^](http://publications.europa.eu/resource/cellar/2e3f7f40-d7f4-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0384)) PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA
+### ESPECIFICAÇÕES TÉCNICAS ([^65^](http://publications.europa.eu/resource/cellar/9d3a1808-35b8-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0384)) PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA
 
 1. O débito é registado à pressão de referência normalizada de 3 – 0/+ 0,2 bar ou 0,1 – 0/+ 0,02 bar para os produtos limitados à pressão baixa.
 

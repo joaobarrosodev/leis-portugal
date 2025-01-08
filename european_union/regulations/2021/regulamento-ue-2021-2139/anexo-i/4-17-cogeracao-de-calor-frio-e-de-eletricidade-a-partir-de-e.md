@@ -6,7 +6,7 @@ As atividades económicas incluídas nesta categoria poderão estar associadas a
 
 | Contribuir substancialmente para a mitigação das alterações climáticas |  |
 | --- | --- |
-| A atividade consiste na cogeração [(^1^)](http://publications.europa.eu/resource/cellar/2e3f7f40-d7f4-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0204) de eletricidade e de calor / frio a partir de energia solar. |  |
+| A atividade consiste na cogeração [(^1^)](http://publications.europa.eu/resource/cellar/9d3a1808-35b8-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0204) de eletricidade e de calor / frio a partir de energia solar. |  |
 | Não prejudicar significativamente («NPS») |  |
 | 2) Adaptação às alterações climáticas | A atividade satisfaz os critérios estabelecidos no apêndice A do presente anexo. |
 | 3) Utilização sustentável e proteção dos recursos hídricos e marinhos | N/A |
