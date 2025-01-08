@@ -24,4 +24,6 @@ d) Capacidade para assegurar os encargos sociais com os trabalhadores e cumprir 
 
 3 - Compete à Direcção Regional da Juventude, Emprego e Formação Profissional, a requerimento da entidade promotora e ouvida a Comissão do Mercado Social de Emprego, reconhecer a uma iniciativa de criação de emprego o estatuto de ILE.
 
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
+
 > Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 28/2006/A - Diário da República n.º 177/2006, Série I de 2006-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2006-540036), em vigor a partir de 2006-09-14

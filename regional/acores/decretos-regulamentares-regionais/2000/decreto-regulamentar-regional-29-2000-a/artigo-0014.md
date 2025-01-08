@@ -11,3 +11,5 @@ b) Profissionalização, através do exercício de uma actividade na empresa de 
 3 - O controlo do processo de inserção no mercado de trabalho é da competência do Instituto de Acção Social, das agências para a qualificação e emprego e da Inspecção Regional do Trabalho.
 
 4 - Por acordo entre o trabalhador em processo de inserção e a empresa de inserção, pode, sempre que tal se revele adequado, ser dispensada a fase de formação profissional.
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08

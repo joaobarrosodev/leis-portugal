@@ -49,3 +49,5 @@ h) Um representante da Câmara de Comércio e Indústria dos Açores.
 6 - A Comissão elabora o projecto de seu regulamento interno, a homologar pelo Secretário Regional competente em matéria de emprego.
 
 7 - O apoio técnico, administrativo e financeiro à Comissão é assegurado pela Direcção Regional da Juventude, Emprego e Formação Profissional.
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08

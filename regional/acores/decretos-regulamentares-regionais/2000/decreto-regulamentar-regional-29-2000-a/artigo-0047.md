@@ -14,4 +14,6 @@ c) Em cada projecto não poderão ser considerados, para efeitos de apoio, menos
 
 4 - As entidades beneficiárias constituem-se no dever de manter preenchidos os postos de trabalho criados para trabalhadores em processo de inserção até à integral satisfação da obrigação de reembolso.
 
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
+
 > Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 28/2006/A - Diário da República n.º 177/2006, Série I de 2006-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2006-540036), em vigor a partir de 2006-09-14

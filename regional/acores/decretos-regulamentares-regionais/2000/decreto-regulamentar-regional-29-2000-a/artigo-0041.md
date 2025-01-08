@@ -9,3 +9,5 @@
 4 - Podem candidatar-se à realização de cursos as entidades integradas no sistema de educação extra-escolar e aquelas que estejam acreditadas como entidades formadoras.
 
 5 - A certificação dos cursos é feita nos termos estabelecidos para o sistema de formação extra-escolar e compete ao estabelecimento oficial de ensino que, para o nível de escolaridade em causa, sirva a área onde se realize o curso.
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08

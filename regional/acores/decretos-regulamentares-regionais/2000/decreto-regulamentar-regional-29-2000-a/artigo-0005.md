@@ -19,3 +19,5 @@ f) Pessoas com perturbações psiquiátricas em processo de recuperação;
 g) Pessoas sem abrigo;
 
 h) Outros grupos sociais desfavorecidos, a definir por despacho do Secretário Regional competente em matéria de emprego, ouvida a Comissão Regional do Mercado Social de Emprego.
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Condições de funcionamento](artigo-0002.md)
@@ -23,6 +25,8 @@
 [Artigo 9.º — Incumprimento](artigo-0009.md)
 
 ### Capítulo II — Empresas de inserção
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
 
 [Artigo 10.º — Conceito](artigo-0010.md)
 
@@ -54,6 +58,8 @@
 
 ### Capítulo III — Integração no mercado de emprego de trabalhadores portadores de deficiência
 
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
+
 [Artigo 24.º — Trabalhadores portadores de deficiência](artigo-0024.md)
 
 [Artigo 25.º — Incentivos à empregabilidade de deficientes](artigo-0025.md)
@@ -80,6 +86,8 @@
 
 ### Capítulo IV — Programas ocupacionais
 
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
+
 [Artigo 36.º — Actividade ocupacional](artigo-0036.md)
 
 [Artigo 37.º — Desempregados elegíveis](artigo-0037.md)
@@ -92,6 +100,8 @@
 
 ### Capítulo V — Programas de formação sócio-profissional
 
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
+
 [Artigo 41.º — Cursos de formação sócio-profissional](artigo-0041.md)
 
 [Artigo 42.º — Candidatura e processo de concessão](artigo-0042.md)
@@ -101,6 +111,8 @@
 [Artigo 44.º — Apoios para realização e frequência dos cursos](artigo-0044.md)
 
 ### Capítulo VI — Iniciativas locais de emprego
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
 
 [Artigo 45.º — Iniciativas locais de emprego](artigo-0045.md)
 
@@ -113,6 +125,8 @@
 [Artigo 49.º — Prioridade](artigo-0049.md)
 
 ### Capítulo VII — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
 
 [Artigo 50.º — Projectos em tramitação e execução](artigo-0050.md)
 

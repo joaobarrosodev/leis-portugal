@@ -9,3 +9,5 @@
 a) Tenham celebrado acordo de inserção, nos termos do artigo 40.º do Decreto-Lei n.º 196/97, de 31 de Julho, prevendo o respectivo encaminhamento para o desenvolvimento de actividades nos domínios do emprego e da formação;
 
 b) Não estejam abrangidos por outros programas de inserção nos domínios do emprego ou formação.
+
+> Revogado pelo/a Artigo 126.º do/a [Decreto Regulamentar Regional n.º 2/2025/A - Diário da República n.º 4/2025, Série I de 2025-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2025-902208903), em vigor a partir de 2025-01-08
