@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-01-09 | leis-portugal (ato por identificar) |
+| 2025-01-09 | Decreto Legislativo Regional n.º 3/2025/A |
