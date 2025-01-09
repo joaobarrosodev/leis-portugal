@@ -1,0 +1,17 @@
+## Anexo II — Política de Privacidade - Recolha de Consentimento
+
+No âmbito da candidatura apresentada para acesso e atribuição de habitação municipal, conforme Regulamento Municipal designado por Regulamento de atribuição e gestão de habitação em regime de arrendamento apoiado do Município da Moita, o Município da Moita, através dos Serviços de Habitação, recolhe e trata dados pessoais dos cidadãos/ candidatos constantes quer dos formulários, quer dos documentos entregues, destinados à instrução do respetivo procedimento administrativo.
+
+Os dados aqui recolhidos são tratados única e exclusivamente para os fins a que se destinam, ou seja, para atribuição e acesso a habitação municipal em regime de arrendamento apoiado, sendo apenas transferidos internamente para os serviços envolvidos e externamente para o cumprimento de obrigações legais. Os dados tratados podem ser transmitidos a terceiros para cumprimento de obrigações legais ou contratuais, pelo que autorizo expressamente a Câmara Municipal da Moita a transmitir os meus dados pessoais aquando solicitados pelas autoridades judiciais ou entidades administrativas nos termos da legislação em vigor e bem assim aos subcontratantes que procederão ao tratamento dos dados por conta da Câmara Municipal, de acordo com as finalidades por esta determinadas. Os dados pessoais são conservados pela Câmara Municipal da Moita, pelos prazos previstos no Regulamento Arquivístico para as Autarquias Locais, relativos à conservação dos documentos administrativos ou durante o prazo necessário à prossecução da finalidade, se este for mais longo.
+
+A Câmara Municipal da Moita, com o NIPC 506.791.220, com sede na Praça da República, endereço eletrónico: cmmoita@mail.cm-moita.pt, é a responsável pelo tratamento dos dados e garante o exercício dos direitos do titular dos dados de obter informação relativa ao tratamento dos seus dados pessoais, de acesso, atualização, retificação, oposição e/ou limitação de tratamento, de portabilidade, de atualização, retificação ou eliminação e de revogação do consentimento, o que pode fazer a qualquer altura, bastando que para o efeito o contacto com o Município através do seu encarregado de proteção de dados.
+
+A Câmara Municipal da Moita, trata os dados nos termos do disposto no Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, bem como pela demais legislação nacional e europeia em vigor, pelo que, em caso de violação dos seus direitos poderá exercer o seu direito de queixa junto da Comissão Nacional de Proteção de Dados, pelo que,___ (nome), titular do documento civil (CC/BI/AR) n.º ___, válido até ___, contribuinte fiscal n.º ___, na qualidade de ___,(candidato/legal representante do menor/incapacitado nome, cc, nif…) autorizo o tratamento dos meus dados pessoais (dados pessoais do meu representado).
+
+Declaro permitir sem prejuízo do atrás disposto, ser contactado pela Câmara Municipal da Moita por carta, ofício, SMS, email, telefone ou qualquer plataforma eletrónica ou digital, a articulação para envio de comunicações e, ou informações /newsletters.
+
+Autorizo ainda expressa e inequivocamente, para efeitos de confirmação dos meus dados /do meu representado que o Município da Moita solicite à Autoridade Tributária e Aduaneira (AT) e ao Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), informação sobre a composição e os meus rendimentos e a titularidade de bens móveis ou imóveis.
+
+Moita, ___ /___ /___
+
+Assinatura: ___
