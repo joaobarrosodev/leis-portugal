@@ -19,3 +19,5 @@ f) Pronunciar-se sobre as normas gerais a que deve obedecer a regulamentação r
 g) Pronunciar-se acerca da delimitação geográfica da acção restrita dos corpos de bombeiros;
 
 h) Dar parecer relativamente a propostas de criação de novos corpos de bombeiros ou secções destacadas.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 2/2025/A - Diário da República n.º 5/2025, Série I de 2025-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-902264456), em vigor a partir de 2025-01-09.

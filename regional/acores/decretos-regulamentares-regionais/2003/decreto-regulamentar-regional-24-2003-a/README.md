@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-08-07 | Decreto Regulamentar Regional n.º 24/2003/A |
 | 2007-04-24 | Decreto Regulamentar Regional n.º 11/2007/A |
+| 2025-01-09 | Decreto Legislativo Regional n.º 2/2025/A |
