@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-05-24 | Regulamento (UE) 2016/792 do Parlamento Europeu e do Conselho, de 11 de maio de 2016 |
+| 2025-01-09 | REGULAMENTO DELEGADO (UE) 2024/3159 |
