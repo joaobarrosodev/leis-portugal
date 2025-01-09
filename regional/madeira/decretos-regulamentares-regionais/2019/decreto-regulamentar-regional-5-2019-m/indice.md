@@ -14,11 +14,15 @@
 
 ### Capítulo I — Natureza, atribuições e missão
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2025/M - Diário da República n.º 5/2025, Série I de 2025-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902264458), em vigor a partir de 2025-01-09
+
 [Artigo 1.º — Natureza e Missão](anexo/artigo-0001.md)
 
 [Artigo 2.º — Atribuições](anexo/artigo-0002.md)
 
 ### Capítulo II — Estrutura orgânica
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2025/M - Diário da República n.º 5/2025, Série I de 2025-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902264458), em vigor a partir de 2025-01-09
 
 [Artigo 3.º — Organização interna](anexo/artigo-0003.md)
 
@@ -93,6 +97,8 @@
 [Artigo 38.º — Regulamento interno](anexo/artigo-0038.md)
 
 ### Capítulo III — Regime de Pessoal
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2025/M - Diário da República n.º 5/2025, Série I de 2025-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902264458), em vigor a partir de 2025-01-09
 
 [Artigo 39.º — Carreiras subsistentes](anexo/artigo-0039.md)
 

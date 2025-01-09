@@ -19,3 +19,5 @@ g) Propor aos órgãos competentes e colaborar ativamente em atividades necessá
 h) Propor e colaborar ativamente em atividades de formação cívica e cultural dos seus representantes.
 
 2 - No desenvolvimento das suas competências, o CCE tem a faculdade de requerer aos restantes órgãos as informações necessárias para a realização eficaz do acompanhamento e a avaliação relativa a todo o funcionamento da instituição educativa, bem como de lhes dirigir recomendações, com vista ao desenvolvimento do projeto educativo e ao cumprimento do plano anual de escola.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2025/M - Diário da República n.º 5/2025, Série I de 2025-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902264458), em vigor a partir de 2025-01-09

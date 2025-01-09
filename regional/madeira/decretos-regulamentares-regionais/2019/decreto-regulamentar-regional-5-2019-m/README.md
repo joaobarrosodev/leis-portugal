@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2019-08-07 | Decreto Regulamentar Regional n.º 5/2019/M |
 | 2020-01-10 | Decreto Regulamentar Regional n.º 3/2020/M |
+| 2025-01-09 | Decreto Regulamentar Regional n.º 3/2025/M |

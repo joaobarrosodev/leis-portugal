@@ -9,3 +9,5 @@
 3 - Na direta dependência do presidente do CEPAM, do Diretor de Gestão de Recursos e das unidades nucleares e flexíveis podem funcionar gabinetes, de caráter predominantemente técnico.
 
 4 - Na direta dependência das unidades nucleares e flexíveis e dos gabinetes podem funcionar núcleos, de caráter predominantemente administrativo.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2025/M - Diário da República n.º 5/2025, Série I de 2025-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902264458), em vigor a partir de 2025-01-09
