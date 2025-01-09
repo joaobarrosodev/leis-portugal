@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-08-10 | Decreto Legislativo Regional n.º 25/2000/A |
 | 2002-05-01 | Decreto Legislativo Regional n.º 15/2002/A |
 | 2006-11-01 | Decreto Legislativo Regional n.º 39/2006/A |
+| 2025-01-09 | Decreto Legislativo Regional n.º 2/2025/A |
