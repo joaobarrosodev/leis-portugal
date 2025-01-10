@@ -81,3 +81,5 @@ f) Reclamar o auxílio de autoridades policiais e administrativas, quando o julg
 4 - Os trabalhadores que exercem funções públicas referidos nos n.os 2 e 3, podem levantar autos de notícia quanto a todas as infrações verificadas no âmbito das suas competências.
 
 5 - A DAPCSL é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10

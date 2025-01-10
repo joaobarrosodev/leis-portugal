@@ -25,3 +25,5 @@ j) Preparar, acompanhar e registar os processos de aquisição e alienação e, 
 k) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DIES é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10

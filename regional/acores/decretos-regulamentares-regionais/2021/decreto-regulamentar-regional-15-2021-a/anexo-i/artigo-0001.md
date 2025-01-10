@@ -13,3 +13,5 @@ c) Exercer funções de regulamentação, controlo, auditoria e fiscalização, 
 d) Elaborar, no quadro do plano de desenvolvimento regional e de acordo com as grandes linhas de orientação definidas pelo Governo Regional, os planos setoriais, nos domínios das suas atribuições;
 
 e) Conceber, coordenar e apoiar as atividades no âmbito do sistema desportivo da Região Autónoma dos Açores.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10

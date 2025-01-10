@@ -22,11 +22,15 @@
 
 ### Capítulo I — Missão, atribuições e competências
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
+
 [Artigo 1.º — Missão e atribuições](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Competências](anexo-i/artigo-0002.md)
 
 ### Capítulo II — Estrutura orgânica
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
 
 [Artigo 3.º — Estrutura](anexo-i/artigo-0003.md)
 
@@ -34,7 +38,11 @@
 
 ### Capítulo III — Órgãos, serviços e suas competências
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
+
 #### Secção I — Órgãos consultivos
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
 
 [Artigo 5.º — Conselho Regional da Saúde](anexo-i/artigo-0005.md)
 
@@ -42,7 +50,11 @@
 
 #### Secção II — Serviços Executivos Centrais
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
+
 ##### Subsecção I — Divisão Administrativa
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
 
 [Artigo 7.º — Missão e competências](anexo-i/artigo-0007.md)
 
@@ -53,6 +65,8 @@
 [Artigo 10.º — Núcleo de Informática e Comunicações](anexo-i/artigo-0010.md)
 
 ##### Subsecção II — Direção Regional da Saúde
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
 
 [Artigo 11.º — Missão e competências](anexo-i/artigo-0011.md)
 
@@ -86,6 +100,8 @@
 
 ##### Subsecção III — Direção Regional de Prevenção e Combate às Dependências
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
+
 [Artigo 26.º — Missão e competências](anexo-i/artigo-0026.md)
 
 [Artigo 27.º — Diretor regional](anexo-i/artigo-0027.md)
@@ -95,6 +111,8 @@
 [Artigo 29.º — Divisão de Planeamento, Prevenção, Tratamento e Reabilitação](anexo-i/artigo-0029.md)
 
 ##### Subsecção IV — Direção Regional do Desporto
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
 
 [Artigo 30.º — Missão competências](anexo-i/artigo-0030.md)
 
@@ -118,6 +136,8 @@
 
 #### Secção III — Serviços Executivos Periféricos
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
+
 [Artigo 39.º — Serviços de Desporto de Ilha](anexo-i/artigo-0039.md)
 
 [Artigo 40.º — Constituição e funcionamento dos serviços de desporto](anexo-i/artigo-0040.md)
@@ -127,6 +147,8 @@
 [Artigo 42.º — Competências do coordenador do Serviço de Desporto de Ilha](anexo-i/artigo-0042.md)
 
 #### Secção IV — Inspeção Regional da Saúde
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
 
 [Artigo 43.º — Natureza](anexo-i/artigo-0043.md)
 
@@ -151,6 +173,8 @@
 [Artigo 53.º — Poderes instrutórios](anexo-i/artigo-0053.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
 
 [Artigo 54.º — Pessoal afeto aos serviços](anexo-i/artigo-0054.md)
 

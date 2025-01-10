@@ -29,3 +29,5 @@ k) Propor o estabelecimento de parcerias com entidades com intervenção na áre
 l) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - O SADD é coordenado por um trabalhador com vínculo de emprego público por tempo indeterminado, designado, para o efeito, através de despacho do secretário regional, nos termos do disposto no artigo 7.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 3/2025/A - Diário da República n.º 6/2025, Série I de 2025-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2025-902786115), em vigor a partir de 2025-01-10
