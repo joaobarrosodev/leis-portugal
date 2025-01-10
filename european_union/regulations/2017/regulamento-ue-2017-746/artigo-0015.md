@@ -8,7 +8,7 @@ a) Diploma, certificado ou outro título comprovativo de um ciclo de formação 
 
 b) Quatro anos de experiência profissional no domínio dos assuntos regulamentares ou dos sistemas de gestão da qualidade relacionados com dispositivos médicos para diagnóstico *in vitro.*
 
-2. As micro e pequenas empresas na aceção da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0003)) não têm obrigação de ter no seio da sua organização a pessoa responsável pela observância da regulamentação mas dispõem em permanência e continuamente de tal pessoa.
+2. As micro e pequenas empresas na aceção da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0003)) não têm obrigação de ter no seio da sua organização a pessoa responsável pela observância da regulamentação mas dispõem em permanência e continuamente de tal pessoa.
 
 3.
 

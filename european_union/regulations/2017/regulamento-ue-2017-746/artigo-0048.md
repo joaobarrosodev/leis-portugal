@@ -8,7 +8,7 @@
 
 Além dos procedimentos referidos no primeiro parágrafo, para os dispositivos de autodiagnóstico e para diagnóstico junto do doente (*near-patient testing*), o fabricante segue o procedimento para a avaliação da documentação técnica estabelecido no anexo IX, secção 5.1.
 
-Além dos procedimentos referidos nos primeiro e segundo parágrafos, para os testes de seleção da terapêutica (*companion diagnostics*), o organismo notificado consulta uma autoridade competente designada pelos Estados-Membros nos termos da Diretiva 2001/83/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0004)) ou a EMA, consoante o caso, de acordo com o procedimento estabelecido no anexo IX, secção 5.2.
+Além dos procedimentos referidos nos primeiro e segundo parágrafos, para os testes de seleção da terapêutica (*companion diagnostics*), o organismo notificado consulta uma autoridade competente designada pelos Estados-Membros nos termos da Diretiva 2001/83/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0004)) ou a EMA, consoante o caso, de acordo com o procedimento estabelecido no anexo IX, secção 5.2.
 
 4. Os fabricantes de dispositivos da classe D, com exceção dos dispositivos para estudo do desempenho, podem optar por aplicar, em vez do procedimento de avaliação da conformidade aplicável nos termos do n.º 3, uma avaliação da conformidade como especificado no anexo X, conjugada com uma avaliação da conformidade como especificado no anexo XI.
 

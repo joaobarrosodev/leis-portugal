@@ -38,6 +38,8 @@
 
 [Artigo 10.º — Obrigações gerais dos fabricantes](artigo-0010.md)
 
+[Artigo 10.º-A](artigo-0010-a.md)
+
 [Artigo 11.º — Mandatário](artigo-0011.md)
 
 [Artigo 12.º — Alteração de mandatário](artigo-0012.md)
@@ -448,20 +450,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas (JO L 157 de 9.6.2006, p. 24).
+> ([^1^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas (JO L 157 de 9.6.2006, p. 24).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2011/24/UE do Parlamento Europeu e do Conselho, de 9 de março de 2011, relativa ao exercício dos direitos dos doentes em matéria de cuidados de saúde transfronteiriços (JO L 88 de 4.4.2011, p. 45).
+> ([^2^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2011/24/UE do Parlamento Europeu e do Conselho, de 9 de março de 2011, relativa ao exercício dos direitos dos doentes em matéria de cuidados de saúde transfronteiriços (JO L 88 de 4.4.2011, p. 45).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
+> ([^3^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano (JO L 311 de 28.11.2001, p. 67).
+> ([^4^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano (JO L 311 de 28.11.2001, p. 67).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos ensaios clínicos de medicamentos para uso humano e que revoga a Diretiva 2001/20/CE (JO L 158 de 27.5.2014, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos ensaios clínicos de medicamentos para uso humano e que revoga a Diretiva 2001/20/CE (JO L 158 de 27.5.2014, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH) (JO L 136 de 29.5.2007, p. 3).
+> ([^7^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH) (JO L 136 de 29.5.2007, p. 3).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
+> ([^8^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos (JO L 136 de 30.4.2004, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos (JO L 136 de 30.4.2004, p. 1).

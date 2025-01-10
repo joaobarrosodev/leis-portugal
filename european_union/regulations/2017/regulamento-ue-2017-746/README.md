@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-03-11 | REGULAMENTO DELEGADO (UE) 2023/503 |
 | 2023-03-20 | REGULAMENTO (UE) 2023/607 |
 | 2024-07-09 | REGULAMENTO (UE) 2024/1860 |
+| 2025-01-10 | leis-portugal (ato por identificar) |

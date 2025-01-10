@@ -20,7 +20,7 @@ d) Aos materiais utilizados em programas de avaliação externa da qualidade.
 
 5. O presente regulamento constitui legislação específica da União, na aceção do artigo 2.º, n.º 3, da Diretiva 2014/30/UE.
 
-6. Os dispositivos que sejam igualmente máquinas na aceção do artigo 2.º, segundo parágrafo, alínea a), da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6e607d0a-501f-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0001)), devem, caso exista um perigo relevante nos termos dessa diretiva, cumprir igualmente os requisitos essenciais em matéria de saúde e segurança enunciados no anexo I dessa diretiva, na medida em que esses requisitos sejam mais específicos do que os requisitos gerais em matéria de segurança e desempenho previstos no anexo I, capítulo II, do presente regulamento.
+6. Os dispositivos que sejam igualmente máquinas na aceção do artigo 2.º, segundo parágrafo, alínea a), da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bb7d3f94-cd06-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0001)), devem, caso exista um perigo relevante nos termos dessa diretiva, cumprir igualmente os requisitos essenciais em matéria de saúde e segurança enunciados no anexo I dessa diretiva, na medida em que esses requisitos sejam mais específicos do que os requisitos gerais em matéria de segurança e desempenho previstos no anexo I, capítulo II, do presente regulamento.
 
 7. O presente regulamento não afeta a aplicação da Diretiva 2013/59/Euratom.
 
