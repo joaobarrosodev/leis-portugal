@@ -14,7 +14,7 @@ b) Os artigos 101.º e 103.º são aplicáveis a partir de 26 de novembro de 201
 
 c) O artigo 102.º é aplicável a partir de 26 de maio de 2018;
 
-d) [**►M4**](http://publications.europa.eu/resource/celex/32024R1860) Sem prejuízo das obrigações da Comissão nos termos do artigo 34.º, as obrigações e os requisitos relativos a qualquer dos sistemas eletrónicos a que se refere o artigo 33.º, n.º 2, são aplicáveis a partir da data correspondente a seis meses a contar da data de publicação do aviso referido no artigo 34.º, n.º 3, informando que o sistema eletrónico pertinente está operacional e cumpre as especificações funcionais elaboradas nos termos do artigo 34.º, n.º 1. As disposições referidas no período que precede são:**◄**
+d) [**►M5**](http://publications.europa.eu/resource/celex/32024R1860) Sem prejuízo das obrigações da Comissão nos termos do artigo 34.º, as obrigações e os requisitos relativos a qualquer dos sistemas eletrónicos a que se refere o artigo 33.º, n.º 2, são aplicáveis a partir da data correspondente a seis meses a contar da data de publicação do aviso referido no artigo 34.º, n.º 3, informando que o sistema eletrónico pertinente está operacional e cumpre as especificações funcionais elaboradas nos termos do artigo 34.º, n.º 1. As disposições referidas no período que precede são:**◄**
 
 — artigo 29.º,
 

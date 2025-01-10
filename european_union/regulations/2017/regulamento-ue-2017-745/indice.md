@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Obrigações gerais dos fabricantes](artigo-0010.md)
 
+[Artigo 10.º-A — Obrigações em caso de interrupção ou descontinuação do fornecimento de determinados dispositivos](artigo-0010-a.md)
+
 [Artigo 11.º — Mandatário](artigo-0011.md)
 
 [Artigo 12.º — Alteração de mandatário](artigo-0012.md)
@@ -484,24 +486,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0001)) Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos (JO L 136 de 30.4.2004, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos (JO L 136 de 30.4.2004, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0002)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas e que altera a Diretiva 95/16/CE (JO L 157 de 9.6.2006, p. 24).
+> ([^2^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas e que altera a Diretiva 95/16/CE (JO L 157 de 9.6.2006, p. 24).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0003)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
+> ([^3^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0004)) Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos ensaios clínicos de medicamentos para uso humano e que revoga a Diretiva 2001/20/CE (JO L 158 de 27.5.2014, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos ensaios clínicos de medicamentos para uso humano e que revoga a Diretiva 2001/20/CE (JO L 158 de 27.5.2014, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0005)) Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos, que altera a Diretiva 2001/83/CE, o Regulamento (CE) n.º 178/2002 e o Regulamento (CE) n.º 1223/2009 e que revoga as Diretivas 90/385/CEE e 93/42/CEE do Conselho (JO L 117 de 5.5.2017, p. 1).».
+> ([^5^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2022/123 do Parlamento Europeu e do Conselho, de 25 de janeiro de 2022, relativo ao reforço do papel da Agência Europeia de Medicamentos em matéria de preparação e gestão de crises no que diz respeito a medicamentos e dispositivos médicos (JO L 20 de 31.1.2022, p. 1).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0006)) Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos, que altera a Diretiva 2001/83/CE, o Regulamento (CE) n.º 178/2002 e o Regulamento (CE) n.º 1223/2009 e que revoga as Diretivas 90/385/CEE e 93/42/CEE do Conselho (JO L 117 de 5.5.2017, p. 1).».
+> ([^*1^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos, que altera a Diretiva 2001/83/CE, o Regulamento (CE) n.º 178/2002 e o Regulamento (CE) n.º 1223/2009 e que revoga as Diretivas 90/385/CEE e 93/42/CEE do Conselho (JO L 117 de 5.5.2017, p. 1).».
 
-> ([^5^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
+> ([^*2^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos, que altera a Diretiva 2001/83/CE, o Regulamento (CE) n.º 178/2002 e o Regulamento (CE) n.º 1223/2009 e que revoga as Diretivas 90/385/CEE e 93/42/CEE do Conselho (JO L 117 de 5.5.2017, p. 1).».
 
-> ([^6^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH) (JO L 396 de 30.12.2006, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0009)) Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativo à disponibilização no mercado e a utilização de produtos biocidas (JO L 167 de 27.6.2012, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH) (JO L 396 de 30.12.2006, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0010)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
+> ([^8^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativo à disponibilização no mercado e a utilização de produtos biocidas (JO L 167 de 27.6.2012, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#src.E0011)) Diretiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas (JO L 50 de 20.2.2004, p. 44).
+> ([^9^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Diretiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Diretiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas (JO L 50 de 20.2.2004, p. 44).

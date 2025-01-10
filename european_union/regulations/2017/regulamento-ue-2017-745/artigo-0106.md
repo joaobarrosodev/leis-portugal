@@ -82,6 +82,10 @@ A Comissão publica o parecer e aconselhamento científicos emitidos nos termos 
 
 13. A Comissão pode exigir aos fabricantes e aos organismos notificados o pagamento de taxas pelo aconselhamento prestado pelos painéis de peritos e laboratórios especializados. A estrutura e o nível das taxas, bem como a dimensão e a estrutura das despesas recuperáveis, são adotados pela Comissão, por meio de atos de execução, tendo em conta os objetivos de uma aplicação adequada do presente regulamento, de proteção da saúde e da segurança, de apoio à inovação e de eficácia em termos de custos, bem como a necessidade de obter uma participação ativa nos painéis de peritos. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 114.º, n.º 3.
 
-14. As taxas a pagar à Comissão de acordo com o procedimento previsto no n.º 13 do presente artigo são fixadas de modo transparente e com base nos custos dos serviços prestados. As taxas a pagar são reduzidas em caso de procedimento de consulta relativo a uma avaliação clínica iniciado em conformidade com o anexo IX, secção 5.1, alínea c), e que envolva um fabricante que seja uma micro, pequena ou média empresa na aceção da Recomendação 2003/361/CE.
+14. As taxas determinadas de acordo com o procedimento previsto no n.º 13 do presente artigo são fixadas de modo transparente e com base nos custos dos serviços prestados. As taxas a pagar são reduzidas em caso de procedimento de consulta relativo a uma avaliação clínica iniciado em conformidade com o anexo IX, secção 5.1, alínea c), e que envolva um fabricante que seja uma micro, pequena ou média empresa na aceção da Recomendação 2003/361/CE.
+
+As taxas relacionadas com o aconselhamento prestado por painéis de peritos são pagas à EMA nos termos do artigo 30.º, alínea f), do Regulamento (UE) 2022/123 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0005)).
+
+As taxas relativas ao aconselhamento prestado pelos laboratórios especializados são pagas à Comissão.
 
 15. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 115.º a fim de alterar as funções atribuídas aos painéis de peritos e laboratórios especializados a que se refere o n.º 10 do presente artigo.

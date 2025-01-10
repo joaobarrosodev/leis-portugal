@@ -14,7 +14,7 @@ d) Para as informações a comunicar pelo promotor, em conformidade com o artigo
 
 e) Para a notificação de acontecimentos adversos graves, defeitos dos dispositivos e respetivas atualizações, conforme referido no artigo 80.º.
 
-2. Ao criar o sistema eletrónico referido no n.º 1 do presente artigo, a Comissão assegura a sua interoperabilidade com a base de dados da UE para os ensaios clínicos de medicamentos para uso humano criada em conformidade com o artigo 81.º do Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/81b29f1b-502a-11ef-acbc-01aa75ed71a1.0021.02/DOC_1#E0004)) no que respeita às investigações clínicas de dispositivos combinadas com ensaios clínicos realizados nos termos desse regulamento.
+2. Ao criar o sistema eletrónico referido no n.º 1 do presente artigo, a Comissão assegura a sua interoperabilidade com a base de dados da UE para os ensaios clínicos de medicamentos para uso humano criada em conformidade com o artigo 81.º do Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0004)) no que respeita às investigações clínicas de dispositivos combinadas com ensaios clínicos realizados nos termos desse regulamento.
 
 3.
 
