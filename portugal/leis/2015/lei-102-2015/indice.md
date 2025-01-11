@@ -78,9 +78,47 @@
 
 [Artigo 21.º-D — Regulamentação](artigo-0021-d.md)
 
-### Capítulo IV — Disposições finais e transitórias
+### Capítulo III-B — Regime sancionatório
 
-[Artigo 22.º — Regime sancionatório](artigo-0022.md)
+> Aditado pelo/a Artigo 28.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 28.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
+
+[Artigo 22.º — Âmbito](artigo-0022.md)
+
+#### Secção II — Financiamento colaborativo de donativo ou recompensa
+
+> Aditado pelo/a Artigo 28.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
+
+[Artigo 22.º-A — Contraordenações](artigo-0022-a.md)
+
+[Artigo 22.º-B — Sanções acessórias](artigo-0022-b.md)
+
+[Artigo 22.º-C — Competência](artigo-0022-c.md)
+
+[Artigo 22.º-D — Direito subsidiário](artigo-0022-d.md)
+
+#### Secção III — Financiamento colaborativo de capital ou por empréstimo
+
+> Aditado pelo/a Artigo 28.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
+
+[Artigo 22.º-E — Disposições comuns](artigo-0022-e.md)
+
+[Artigo 22.º-F — Contraordenações muito graves](artigo-0022-f.md)
+
+[Artigo 22.º-G — Contraordenações graves](artigo-0022-g.md)
+
+[Artigo 22.º-H — Contraordenações menos graves](artigo-0022-h.md)
+
+[Artigo 22.º-I — Sanções acessórias](artigo-0022-i.md)
+
+[Artigo 22.º-J — Competência](artigo-0022-j.md)
+
+[Artigo 22.º-K — Direito subsidiário](artigo-0022-k.md)
+
+### Capítulo IV — Disposições finais e transitórias
 
 [Artigo 23.º — Regulamentação](artigo-0023.md)
 
