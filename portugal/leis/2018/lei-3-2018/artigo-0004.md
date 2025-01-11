@@ -37,3 +37,5 @@ a) A violação das regras de publicidade relativas às ofertas;
 b) A violação de deveres não previstos nos números anteriores, que se encontrem consagrados no regime jurídico do financiamento colaborativo e sua regulamentação, ou noutras leis, quer nacionais, quer da União Europeia, e sua regulamentação, sobre a matéria.
 
 4 - Sem prejuízo do disposto na alínea a) do n.º 1 do artigo seguinte, se o triplo do benefício económico exceder o limite máximo da coima aplicável, este é elevado àquele valor.
+
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
