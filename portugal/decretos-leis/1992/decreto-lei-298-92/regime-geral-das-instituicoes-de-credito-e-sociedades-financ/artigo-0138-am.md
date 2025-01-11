@@ -20,7 +20,7 @@ b) A evolução da situação financeira da instituição de crédito e a probab
 
 c) A perspetiva de a instituição de crédito poder vir a assegurar o cumprimento do requisito combinado de reservas quando considerado adicionalmente ao requisito mínimo de fundos próprios e créditos elegíveis determinado nos termos do disposto na alínea a) do n.º 2 do artigo 138.º-AO num prazo razoável;
 
-d) Caso a instituição de crédito não seja capaz de substituir os créditos elegíveis que deixem de cumprir os requisitos de elegibilidade ou relativos ao prazo de vencimento referidos nos artigos 72.º-B e 72.º-C do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, no artigo 138.º-AQ, no n.º 1 do artigo 138.º-AR e nos artigos 138.º-AY a 138.º-BB, se essa incapacidade de substituição é idiossincrática ou se deve a perturbações nos mercados;
+d) Caso a instituição de crédito não seja capaz de substituir os créditos elegíveis que deixem de cumprir os requisitos de elegibilidade ou relativos ao prazo de vencimento referidos nos artigos 72.º-B e 72.º-C do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, no artigo 138.º-AQ, no n.º 1 do artigo 138.º-AR e nos artigos 138.º-AY a 138.º-BA, se essa incapacidade de substituição é idiossincrática ou se deve a perturbações nos mercados;
 
 e) Se o exercício do poder referido no n.º 1 respeita os princípios da adequação e proporcionalidade, tendo em conta o seu potencial impacto nas condições de financiamento e na resolubilidade da instituição de crédito.
 
@@ -39,5 +39,7 @@ d) A perturbação a que se refere a alínea a) impede a instituição de crédi
 e) O exercício do poder previsto no n.º 1 tem repercussões negativas para parte do setor bancário, comprometendo potencialmente a estabilidade financeira.
 
 7 - O Banco de Portugal procede a uma reavaliação mensal da decisão de não exercer o poder referido no n.º 1 nos termos do número anterior.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

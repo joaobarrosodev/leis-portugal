@@ -28,12 +28,14 @@ b) Aumenta ou reduz os requisitos adicionais de fundos próprios impostos nos te
 
 8 - O montante referido no número anterior é:
 
-a) Reduzido pelo Banco de Portugal se considerar exequível e credível que esse montante seja suficiente para assegurar que a entidade referida no artigo anterior consegue obter financiamento de forma autónoma e em condições sustentáveis junto dos mercados financeiros e sem recurso a apoio financeiro público extraordinário, para além do apoio prestado pelo Fundo de Resolução nos termos do disposto nos n.os 11 e 14 do artigo 145.º-U, e para garantir a continuidade da prestação das funções críticas pela entidade após o exercício dos poderes de redução ou de conversão previstos no artigo 145.º-I ou a resolução do grupo de resolução;
+a) Reduzido pelo Banco de Portugal se considerar exequível e credível que esse montante seja suficiente para assegurar que a entidade referida no artigo anterior consegue obter financiamento de forma autónoma e em condições sustentáveis junto dos mercados financeiros e sem recurso a apoio financeiro público extraordinário, para além do apoio prestado pelo Fundo de Resolução nos termos do disposto nos n.os 11 a 14 do artigo 145.º-U, e para garantir a continuidade da prestação das funções críticas pela entidade após o exercício dos poderes de redução ou de conversão previstos no artigo 145.º-I ou a resolução do grupo de resolução;
 
 b) Aumentado pelo Banco de Portugal se considerar que esse montante é necessário para assegurar que a entidade consegue obter financiamento nas condições referidas na alínea anterior, e para garantir a continuidade da prestação das funções críticas da entidade após a aplicação da estratégia de resolução durante um período não superior a um ano.
 
 9 - Para efeitos do disposto no n.º 3, o Banco de Portugal tem em conta os requisitos referidos nos n.os 11 a 14 do artigo 145.º-U e no n.º 1 do artigo 16.º-C da Lei n.º 63-A/2008, de 24 de novembro.
 
 10 - Caso os créditos das entidades referidas no artigo anterior perante a entidade de resolução que pertence ao mesmo grupo de resolução estejam abrangidos pela alínea i) do n.º 6 do artigo 145.º-U, o Banco de Portugal avalia se o montante de instrumentos e créditos referidos no artigo 138.º-AR é suficiente para a aplicação da estratégia de resolução preferencial.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

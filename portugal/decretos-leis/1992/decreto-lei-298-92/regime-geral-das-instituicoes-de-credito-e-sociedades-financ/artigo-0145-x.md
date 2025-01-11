@@ -10,7 +10,7 @@ a) Não estejam excluídos do âmbito de aplicação da medida de recapitalizaç
 
 b) Não constituam um depósito;
 
-c) Sejam regidos pela lei de um país terceiro; e
+c) Sejam regidos pela lei de um país terceiro;
 
 d) Sejam celebrados após 31 de março de 2015.
 
@@ -36,7 +36,7 @@ b) Instrumentos de fundos próprios de nível 2;
 
 c) Instrumentos de dívida dos quais não emerjam créditos que beneficiem de garantias reais;
 
-d) Instrumentos contratuais dos quais emerjam créditos cuja graduação em caso de insolvência seja igual ou inferior à graduação dos créditos referidos no artigo 8.º-B do Decreto-Lei n.º 199/2006, de 25 de outubro.
+d) Instrumentos contratuais dos quais emerjam créditos cuja graduação em caso de insolvência seja igual ou inferior à graduação dos créditos referidos no artigo 8.º-A do Decreto-Lei n.º 199/2006, de 25 de outubro.
 
 10 - Para efeitos da alínea c) do número anterior, são instrumentos de dívida as obrigações, outros valores mobiliários representativos de dívida e quaisquer instrumentos que criem ou reconheçam um direito de crédito.
 
@@ -57,6 +57,8 @@ d) Instrumentos contratuais dos quais emerjam créditos cuja graduação em caso
 18 - Os créditos emergentes de instrumentos ou contratos que não incluam a cláusula prevista no n.º 3 não relevam para efeitos do montante de fundos próprios e créditos elegíveis da instituição de crédito, exceto quando for aplicável o disposto no n.º 4.
 
 19 - A não inclusão do disposto no n.º 3 não impede o Banco de Portugal de exercer os poderes de redução ou de conversão previstos no artigo 145.º-I ou de aplicar a medida de recapitalização interna prevista no artigo 145.º-U aos créditos emergentes desses instrumentos ou contratos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 

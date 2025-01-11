@@ -214,11 +214,11 @@
 
 [Artigo 43.º-E — Limites à cooperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043-e.md)
 
-## Título IV — Actividade em Portugal de instituições de crédito com sede no estrangeiro
+## Título IV — Atividade em Portugal de instituições de crédito com sede no estrangeiro
 
 ### Capítulo I — Princípios gerais
 
-[Artigo 44.º — Observância da lei portuguesa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0044.md)
+[Artigo 44.º — Aplicação da lei portuguesa](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0044.md)
 
 [Artigo 45.º — Gerência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0045.md)
 
@@ -262,7 +262,7 @@
 
 [Artigo 58.º-A — Dever de prestação de informação ao Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0058-a.md)
 
-[Artigo 59.º — Capital afecto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0059.md)
+[Artigo 59.º — Capital afeto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0059.md)
 
 ### Capítulo III — Prestação de serviços
 
@@ -286,7 +286,7 @@
 
 [Artigo 62.º — Registo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0062.md)
 
-[Artigo 63.º — Âmbito de actividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0063.md)
+[Artigo 63.º — Âmbito de atividade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0063.md)
 
 [Artigo 64.º — Gerência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0064.md)
 
@@ -616,7 +616,7 @@
 
 [Artigo 118.º-A — Dever de abstenção e registo de operações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0118-a.md)
 
-[Artigo 119.º — Dever de accionista](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0119.md)
+[Artigo 119.º — Dever de acionista](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0119.md)
 
 [Artigo 120.º — Deveres de informação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0120.md)
 
@@ -694,9 +694,9 @@
 
 [Artigo 137.º-E — Consultas mútuas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-e.md)
 
-[Artigo 138.º — Colaboração com autoridades de supervisão de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138.md)
-
 [Artigo 137.º-F — Cooperação no contexto da prevenção do branqueamento de capitais e do financiamento do terrorismo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-f.md)
+
+[Artigo 138.º — Colaboração com autoridades de supervisão de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138.md)
 
 ## Título VII-A — Reservas de Fundos Próprios
 
@@ -970,7 +970,7 @@
 
 [Artigo 145.º-J — Procedimento geral](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-j.md)
 
-[Artigo 145.º-K — Procedimento de decisão em matéria de grupos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-k.md)
+[Artigo 145.º-K — Aplicação em base consolidada](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0145-k.md)
 
 #### Secção III — Medidas de resolução
 

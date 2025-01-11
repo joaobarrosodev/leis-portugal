@@ -10,10 +10,12 @@ b) Do requisito adicional de fundos próprios e créditos elegíveis determinado
 
 3 - Para efeitos do disposto na alínea a) do n.º 1, relevam os elementos referidos no artigo 72.º-L do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, não se aplicando o disposto nas alíneas a) e b) do n.º 1 do artigo 138.º-AR.
 
-4 - Para efeitos do disposto na alínea b) do n.º 1, o Banco de Portugal determina um requisito adicional de fundos próprios e créditos elegíveis quando os requisitos referidos na alínea a) daquele número não forem suficientes para observar o disposto no n.º 1 do artigo 138.º-AS e no artigo 138.º-BC, o qual é determinado no montante necessário para esse efeito.
+4 - Para efeitos do disposto na alínea b) do n.º 1, o Banco de Portugal determina um requisito adicional de fundos próprios e créditos elegíveis quando os requisitos referidos na alínea a) daquele número não forem suficientes para observar o disposto no n.º 1 do artigo 138.º-AS e no artigo 138.º-BD, o qual é determinado no montante necessário para esse efeito.
 
 5 - A decisão prevista no número anterior contém uma avaliação completa dos elementos referidos no número anterior, aplicando-se ainda o disposto no n.º 4 do artigo 138.º-AT.
 
 6 - Para o cumprimento do requisito adicional de fundos próprios e créditos elegíveis, relevam os instrumentos e créditos referidos no n.º 1 do artigo 138.º-AR e no n.º 9 do artigo 145.º-AH.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

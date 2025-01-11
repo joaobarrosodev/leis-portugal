@@ -58,7 +58,7 @@ s) Se aplicável, as opiniões expressas pela instituição de crédito quanto a
 
 a) Com uma periodicidade não superior a um ano;
 
-b) Após a verificação de qualquer evento relativo à organização jurídico-societária, à estrutura operacional, ao modelo de negócio ou à situação financeira da instituição de crédito que possa ter um impacto relevante na execução dos planos;;
+b) Após a verificação de qualquer evento relativo à organização jurídico-societária, à estrutura operacional, ao modelo de negócio ou à situação financeira da instituição de crédito que possa ter um impacto relevante na execução dos planos;
 
 c) Quando se verifique qualquer alteração nos pressupostos utilizados para a sua elaboração que possa ter um impacto relevante na execução do plano;
 

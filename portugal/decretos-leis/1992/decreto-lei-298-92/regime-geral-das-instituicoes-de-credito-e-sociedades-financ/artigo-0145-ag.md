@@ -2,17 +2,17 @@
 
 1 - Sem prejuízo do disposto no artigo 145.º-AH, o Banco de Portugal, como autoridade de resolução a nível do grupo, estabelece e preside a colégios de resolução compostos ainda pelas seguintes entidades:
 
-a) As autoridades de resolução dos Estados-Membros da União Europeia em que estejam estabelecidas filiais incluídas no âmbito da supervisão em base consolidada do grupo em causa;
+a) As autoridades de resolução dos Estados membros da União Europeia em que estejam estabelecidas filiais incluídas no âmbito da supervisão em base consolidada do grupo em causa;
 
-b) As autoridades de resolução dos Estados-Membros da União Europeia em que estejam estabelecidas empresas-mãe de instituições do grupo, nos casos em que as mesmas sejam companhias financeiras-mãe num Estado-Membro da União Europeia, companhias financeiras-mãe na União Europeia, companhias financeiras mistas-mãe num Estado-Membro da União Europeia, ou companhias financeiras mistas-mãe na União Europeia;
+b) As autoridades de resolução dos Estados membros da União Europeia em que estejam estabelecidas empresas-mãe de instituições do grupo, nos casos em que as mesmas sejam companhias financeiras-mãe num Estado membro da União Europeia, companhias financeiras-mãe na União Europeia, companhias financeiras mistas-mãe num Estado membro da União Europeia, ou companhias financeiras mistas-mãe na União Europeia;
 
-c) As autoridades de resolução dos Estados-Membros da União Europeia em que estejam estabelecidas sucursais significativas;
+c) As autoridades de resolução dos Estados membros da União Europeia em que estejam estabelecidas sucursais significativas;
 
-d) As autoridades de supervisão dos Estados-Membros da União Europeia em que a autoridade de resolução seja membro do colégio de resolução;
+d) As autoridades de supervisão dos Estados membros da União Europeia em que a autoridade de resolução seja membro do colégio de resolução;
 
 e) Os membros do governo competentes;
 
-f) O sistema de garantia de depósitos, ou respetiva autoridade responsável, do Estado-Membro da União Europeia em que a autoridade de resolução seja membro de um colégio de resolução;
+f) O sistema de garantia de depósitos, ou respetiva autoridade responsável, do Estado membro da União Europeia em que a autoridade de resolução seja membro de um colégio de resolução;
 
 g) A Autoridade Bancária Europeia, com o objetivo de contribuir para o funcionamento eficiente, efetivo e coerente dos colégios de resolução, tendo em conta as normas internacionais, não dispondo de direito de voto.
 
@@ -36,9 +36,9 @@ f) Obtenção de um acordo sobre um programa de resolução do grupo proposto no
 
 g) Coordenação da comunicação pública relativa à estratégia de resolução considerada adequada para determinado grupo;
 
-h) Coordenação da utilização do Fundo de Resolução ou outros mecanismos de financiamento equivalentes noutro Estado-Membro da União Europeia;
+h) Coordenação da utilização do Fundo de Resolução ou outros mecanismos de financiamento equivalentes noutro Estado membro da União Europeia;
 
-i) Definição dos requisitos mínimos de fundos próprios e créditos elegíveis a nível consolidado e a nível das filiais, nos termos dos artigos 138.º-AO a 138.º-BR;
+i) Definição dos requisitos mínimos de fundos próprios e créditos elegíveis a nível consolidado e a nível das filiais, nos termos dos artigos 138.º-AO a 138.º-BM;
 
 j) Cooperação e coordenação com as autoridades de resolução de países terceiros;
 
@@ -54,13 +54,15 @@ c) Convocar e presidir a todas as suas reuniões, bem como manter todos os membr
 
 d) Notificar os membros do colégio de resolução das reuniões agendadas para que possam requerer a sua participação;
 
-e) Convidar os membros e observadores a participar em determinadas reuniões do colégio de resolução, tendo em conta a relevância dos assuntos a debater para esses membros e observadores, em particular o impacto potencial dos mesmos sobre a estabilidade financeira dos Estados-Membros da União Europeia em causa;
+e) Convidar os membros e observadores a participar em determinadas reuniões do colégio de resolução, tendo em conta a relevância dos assuntos a debater para esses membros e observadores, em particular o impacto potencial dos mesmos sobre a estabilidade financeira dos Estados membros da União Europeia em causa;
 
 f) Manter todos os membros do colégio de resolução informados, tempestivamente, sobre as decisões e conclusões dessas reuniões.
 
-6 - Sem prejuízo do disposto na alínea e) do número anterior, as autoridades de resolução membros do colégio de resolução têm o direito de participar nas reuniões do mesmo sempre que a ordem de trabalhos preveja assuntos sujeitos à tomada de decisões conjuntas ou relacionadas com uma entidade do grupo situada no seu Estado-Membro da União Europeia.
+6 - Sem prejuízo do disposto na alínea e) do número anterior, as autoridades de resolução membros do colégio de resolução têm o direito de participar nas reuniões do mesmo sempre que a ordem de trabalhos preveja assuntos sujeitos à tomada de decisões conjuntas ou relacionadas com uma entidade do grupo situada no seu Estado membro da União Europeia.
 
-7 - Sempre que uma autoridade de resolução de outro Estado-Membro da União Europeia seja a autoridade de resolução a nível do grupo, o Banco de Portugal, no exercício de funções equivalentes às previstas nas alíneas a) a c) do n.º 1, participa nos colégios de resolução estabelecidos por essa autoridade.
+7 - Sempre que uma autoridade de resolução de outro Estado membro da União Europeia seja a autoridade de resolução a nível do grupo, o Banco de Portugal, no exercício de funções equivalentes às previstas nas alíneas a) a c) do n.º 1, participa nos colégios de resolução estabelecidos por essa autoridade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 

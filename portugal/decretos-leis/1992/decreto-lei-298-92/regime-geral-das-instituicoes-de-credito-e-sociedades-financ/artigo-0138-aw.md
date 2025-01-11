@@ -14,10 +14,12 @@ b) 5 % da medida da exposição total da entidade de resolução, calculada nos 
 
 a) A prevalência de depósitos e a falta de instrumentos de dívida no modelo de financiamento da entidade de resolução;
 
-b) As limitações da entidade de resolução no acesso aos mercados de capitais para obtenção de financiamento através de instrumentos dos quais emerjam créditos elegíveis;
+b) As limitações da entidade de resolução no acesso aos mercados de capitais para obtenção de financiamento através de instrumentos do quais emerjam créditos elegíveis;
 
 c) O grau de dependência de fundos próprios principais de nível 1 para cumprir o requisito mínimo de fundos próprios e créditos elegíveis.
 
 5 - A ausência de uma decisão nos termos do n.º 3 não prejudica a adoção de decisões ao abrigo do disposto no artigo 138.º-BA.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

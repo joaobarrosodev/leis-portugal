@@ -32,12 +32,14 @@ a) Reduzido pelo Banco de Portugal se considerar exequível e credível que esse
 
 b) Aumentado pelo Banco de Portugal se considerar que esse montante é necessário para assegurar que a entidade de resolução consegue obter financiamento nas condições referidas na alínea anterior e para garantir a continuidade da prestação das funções críticas pela entidade de resolução após a aplicação da estratégia de resolução durante um período inferior a um ano.
 
-9 - Para efeitos do disposto no n.º 6, o Banco de Portugal tem em conta os requisitos referidos nos n.os 11 a 14 do artigo 145.º-U e no n.º 1 do artigo 16.º-C da Lei n.º 63-A/2008, de 24 de novembro.
+9 - Para efeitos do disposto no n.º 3, o Banco de Portugal tem em conta os requisitos referidos nos n.os 11 a 14 do artigo 145.º-U e no n.º 1 do artigo 16.º-C da Lei n.º 63-A/2008, de 24 de novembro.
 
 10 - Se o Banco de Portugal previr, no plano de resolução, que existe uma probabilidade razoável de certos créditos ou classes de créditos elegíveis serem excluídos do âmbito de aplicação da medida de recapitalização interna, nos termos do disposto no n.º 6 do artigo 145.º-U ou transferidos no âmbito da aplicação das medidas de resolução previstas nas alíneas a) a c) do n.º 1 do artigo 145.º-E, o requisito mínimo de fundos próprios e créditos elegíveis da entidade de resolução é cumprido com fundos próprios ou outros créditos elegíveis num montante suficiente para:
 
 a) Cobrir o montante dos créditos a excluir do âmbito de aplicação da medida de recapitalização interna ou a transferir para um transmissário;
 
 b) Assegurar o cumprimento das condições referidas nos n.os 2 a 4 do artigo 138.º-AS.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

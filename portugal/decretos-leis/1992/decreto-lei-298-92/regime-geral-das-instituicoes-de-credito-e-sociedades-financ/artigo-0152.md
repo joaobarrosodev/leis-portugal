@@ -1,6 +1,6 @@
 ###### Artigo 152.º — Âmbito subjetivo
 
-1 - Para além das instituições de crédito, o disposto no título VII-B e no presente título é aplicável às empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia.
+1 - Para além das instituições de crédito, o disposto no título vii-B e no presente título é aplicável às empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia.
 
 2 - O disposto no número anterior é ainda aplicável, com as necessárias adaptações, às seguintes entidades:
 
@@ -8,7 +8,7 @@ a) Instituições financeiras que sejam filiais de uma instituição de crédito
 
 b) Companhias financeiras, companhias financeiras mistas e companhias mistas;
 
-c) Companhias financeiras-mãe em Portugal e companhias financeiras mistas-mãe em Portugal;
+c) Companhias financeiras-mãe em Portugal e companhias financeiras mistas-mãe em Portugal.
 
 d) Sucursais de instituições de crédito não compreendidas no artigo 48.º;
 
@@ -36,9 +36,11 @@ d) A aplicação de medidas de resolução à entidade de resolução seja neces
 
 9 - O disposto no número anterior é precedido de acordo com:
 
-a) A autoridade de resolução da filial que seja uma entidade que seja uma instituição de crédito ou uma empresa de que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia; ou
+«a) A autoridade de resolução da filial que seja uma instituição de crédito ou uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia; ou
 
 b) A autoridade de resolução das entidades previstas nas alíneas b) e c) do n.º 2.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2023 - Diário da República n.º 23/2023, Série I de 2023-02-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916), produz efeitos a partir de 2022-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 
