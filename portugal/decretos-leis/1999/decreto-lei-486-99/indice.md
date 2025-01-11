@@ -96,6 +96,8 @@
 
 [Artigo 15.º — Igualdade de tratamento](anexo/artigo-0015.md)
 
+[Artigo 15.º-A — Derrogações em caso de resolução](anexo/artigo-0015-a.md)
+
 #### Secção II — Participações qualificadas
 
 [Artigo 16.º — Deveres de comunicação](anexo/artigo-0016.md)

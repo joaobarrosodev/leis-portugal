@@ -36,9 +36,9 @@ p) (Revogada.)
 
 q) Consultores em matéria de votação;
 
-r) Outras pessoas que exerçam, a título principal ou acessório, actividades relacionadas com a emissão, a distribuição, a negociação, o registo ou o depósito de instrumentos financeiros ou, em geral, com a organização e o funcionamento dos mercados de instrumentos financeiros.
+r) Os prestadores de serviços de financiamento colaborativo de capital ou por empréstimo;
 
-s) Os prestadores de serviços de financiamento colaborativo de capital ou por empréstimo;
+s) Outras pessoas que exerçam, a título principal ou acessório, atividades relacionadas com a emissão, a distribuição, a negociação, o registo ou o depósito de instrumentos financeiros ou, em geral, com a organização e o funcionamento dos mercados de instrumentos financeiros;
 
 t) Membros de órgãos, trabalhadores ou agentes das entidades previstas nas alíneas anteriores, quando atuem no âmbito das respetivas funções.
 
@@ -49,6 +49,8 @@ t) Membros de órgãos, trabalhadores ou agentes das entidades previstas nas al�
 4 - O número anterior aplica-se, nomeadamente, em relação aos poderes de supervisão e aos deveres de informação à CMVM, salvo norma em contrário.
 
 5 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 66/2023 - Diário da República n.º 153/2023, Série I de 2023-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2023-216771968), em vigor a partir de 2023-08-09
 

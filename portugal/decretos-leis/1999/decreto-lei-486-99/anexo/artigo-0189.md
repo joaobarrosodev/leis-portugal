@@ -4,7 +4,7 @@
 
 a) Da aquisição de valores mobiliários por efeito de oferta pública de aquisição lançada sobre a totalidade dos valores mobiliários referidos no artigo 187.º emitidos pela sociedade visada, sem nenhuma restrição quanto à quantidade ou percentagem máximas de valores mobiliários a adquirir e com respeito dos requisitos estipulados no artigo anterior, aferidos por referência aos seis meses imediatamente anteriores à data da publicação do anúncio preliminar dessa oferta pública de aquisição;
 
-b) Da execução de medidas que tenham em vista a recuperação de sociedade em situação económica difícil, no âmbito de alguma das modalidades de recuperação ou saneamento previstas na lei, incluindo medidas de resolução e do exercício de poderes de resolução ou de redução ou de conversão de instrumentos de fundos próprios a instituições de crédito ou sociedades financeiras nos termos da lei;
+b) Da execução de medidas que tenham em vista a recuperação de sociedade em situação económica difícil, no âmbito de alguma das modalidades de recuperação ou saneamento previstas na lei, incluindo medidas de resolução e do exercício de poderes de resolução ou de redução ou de conversão de instrumentos de fundos próprios;
 
 c) Da fusão de sociedades, desde que da deliberação da assembleia geral conste expressamente que da fusão resultará uma nova posição de domínio;
 
@@ -15,6 +15,8 @@ d) Da aquisição de valores mobiliários por herança ou legado, desde que os e
 3 - O requerimento e a declaração da CMVM são imediatamente comunicados pelo interessado à sociedade visada, a qual informa o público.
 
 4 - A derrogação referida na alínea a) do n.º 1 é requerida pelo interessado no momento da submissão do pedido de registo da oferta pública de aquisição nela prevista e declarada pela CMVM até ao momento do respetivo registo.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
