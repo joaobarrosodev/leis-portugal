@@ -12,7 +12,7 @@ d) Publicação pela autoridade competente para a supervisão, a expensas do inf
 
 e) Revogação da autorização ou cancelamento do registo necessários para o exercício da atividade de terceiro autorizado nos termos do artigo 28.º do Regulamento (UE) 2017/2402;
 
-f) Proibição temporária de o cedente e o patrocinador notificarem a Autoridade Europeia dos Valores Mobiliários e dos Mercados que uma titularização cumpre os requisitos previstos nos artigos 19.º a 22.º ou 23.º a 26.º do Regulamento (UE) 2017/2402.
+f) Proibição temporária de o cedente e o patrocinador notificarem a Autoridade Europeia dos Valores Mobiliários e dos Mercados que uma titularização cumpre os requisitos previstos nos artigos 19.º a 26.º-E do Regulamento (UE) 2017/2402, na sua redação atual.
 
 2 - As sanções acessórias referidas nas alíneas b), c) e f) do número anterior não podem ter duração superior a cinco anos, contados a partir da decisão condenatória definitiva.
 
@@ -21,5 +21,7 @@ f) Proibição temporária de o cedente e o patrocinador notificarem a Autoridad
 4 - A publicação referida na alínea d) do n.º 1 pode ser feita na íntegra ou por extrato, conforme for decidido pela autoridade competente.
 
 5 - No caso de aplicação de sanção acessória prevista nas alíneas c) e e) do n.º 1, a autoridade competente comunica a condenação à entidade que concedeu a autorização ou averbou o registo para execução dos efeitos da sanção.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
