@@ -8,7 +8,9 @@ b) As contrapartes não financeiras, tal como definidas no ponto 9 do artigo 2.�
 
 c) As entidades gestoras caso estejam em causa organismos de investimento coletivo sob a forma contratual ou sob a forma societária heterogeridos;
 
-d) As pessoas singulares que sejam membros dos órgãos sociais das entidades referidas nas alíneas anteriores ou que nelas exerçam cargos de administração, gerência, direção ou chefia, ou atuem em sua representação, legal ou voluntária.
+d) As contrapartes centrais, tal como definidas no n.º 1 do artigo 2.º do Regulamento EMIR;
+
+e) As pessoas singulares que sejam membros dos órgãos sociais das entidades referidas nas alíneas anteriores ou que nelas exerçam cargos de administração, gerência, direção ou chefia, ou atuem em sua representação, legal ou voluntária.
 
 2 - As pessoas coletivas referidas no número anterior, independentemente da regularidade da sua constituição, são responsáveis pelas contraordenações previstas no presente capítulo quando os factos tenham sido praticados pelos titulares dos cargos de administração, gerência, direção ou chefia, no exercício das suas funções, bem como por mandatários, representantes ou trabalhadores em nome e no interesse da pessoa coletiva.
 
@@ -21,5 +23,7 @@ d) As pessoas singulares que sejam membros dos órgãos sociais das entidades re
 6 - A invalidade ou a ineficácia dos atos em que se funde a relação entre o agente individual e a pessoa coletiva não obstam à responsabilidade desta.
 
 7 - Se a contraordenação for aplicada a uma entidade sem personalidade jurídica responde por ela o património comum e, na sua falta ou insuficiência, solidariamente, o património de cada um dos associados.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

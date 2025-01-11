@@ -6,17 +6,33 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-### Capítulo II — Autoridades competentes
+### Capítulo II — Designações
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 
 [Artigo 2.º — Autoridades competentes para a supervisão de contrapartes financeiras e de contrapartes não financeiras](artigo-0002.md)
 
 [Artigo 3.º — Autoridade competente para a autorização e supervisão de contrapartes centrais](artigo-0003.md)
 
+[Artigo 3.º-A — Resolução de contrapartes centrais](artigo-0003-a.md)
+
 [Artigo 4.º — Verificação da autenticidade das decisões da Autoridade Europeia dos Valores Mobiliários e dos Mercados](artigo-0004.md)
 
 ### Capítulo III — Contrapartes centrais
 
+#### Secção I — Regime jurídico
+
+> Aditado pelo/a Artigo 27.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
+
 [Artigo 5.º — Regime jurídico das contrapartes centrais](artigo-0005.md)
+
+#### Secção II — Regime de resolução
+
+> Aditado pelo/a Artigo 27.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
+
+[Artigo 5.º-A — Privilégio creditório](artigo-0005-a.md)
+
+[Artigo 5.º-B — Contratos de garantia financeira, convenções de compensação e convenções de compensação e de novação (netting agreements)](artigo-0005-b.md)
 
 ### Capítulo IV — Regime sancionatório
 
@@ -26,7 +42,7 @@
 
 [Artigo 8.º — Responsabilidade pelas contraordenações](artigo-0008.md)
 
-[Artigo 9.º — Negligência](artigo-0009.md)
+[Artigo 9.º — Formas de infração](artigo-0009.md)
 
 [Artigo 10.º — Cumprimento do dever omitido](artigo-0010.md)
 

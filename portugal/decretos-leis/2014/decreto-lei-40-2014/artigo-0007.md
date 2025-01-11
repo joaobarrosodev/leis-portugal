@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Contraordenações muito graves
 
-Constituem contraordenação muito grave a violação dos seguintes deveres constantes dos regulamentos EMIR ou OFVM, bem como dos seus atos delegados e restante regulamentação europeia ou nacional:
+1 - Constituem contraordenação muito grave a violação dos seguintes deveres constantes dos regulamentos EMIR ou OFVM, bem como dos seus atos delegados e restante regulamentação europeia ou nacional:
 
 a) Pelas contrapartes financeiras e contrapartes não financeiras:
 
@@ -29,5 +29,19 @@ d) (Revogada.)
 e) (Revogada.)
 
 f) (Revogada.)
+
+2 - Constitui contraordenação muito grave a violação, pelas contrapartes centrais, dos seguintes deveres previstos no Regulamento (UE) 2021/23 e respetiva regulamentação:
+
+a) De elaborar, manter e atualizar o plano de recuperação;
+
+b) De prestar, à autoridade de resolução, a informação necessária à elaboração e execução do plano de resolução;
+
+c) De respeitar as medidas determinadas pela autoridade de resolução para efeitos de redução dos impedimentos à resolubilidade;
+
+d) De não praticar ou omitir atos suscetíveis de impedir ou dificultar a aplicação de medidas de intervenção corretiva ou de resolução;
+
+e) De notificar a CMVM, quando se encontre em situação ou em risco de insolvência.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 1/2025 - Diário da República n.º 3/2025, Série I de 2025-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308), em vigor a partir de 2025-01-11
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
