@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Relatórios
 
-1. Até 25 de Outubro de 2015 e, seguidamente, de três em três anos, a Comissão elabora um relatório sobre a aplicação da presente directiva e apresenta-o ao Parlamento Europeu e ao Conselho.
+1. Até 25 de outubro de 2027 e, seguidamente, de cinco em cinco anos, a Comissão elabora um relatório sobre a aplicação da presente diretiva e apresenta-o ao Parlamento Europeu e ao Conselho.
 
 2. O relatório deve incluir, nomeadamente, informações sobre os fluxos de doentes, sobre as dimensões financeiras da mobilidade dos doentes, sobre a aplicação do n.º 9 do artigo 7.º e do artigo 8.º e sobre o funcionamento das redes europeias de referência e dos pontos de contacto nacionais. Para o efeito, a Comissão procede a uma avaliação dos sistemas e das práticas aplicados nos Estados-Membros, tendo em conta as prescrições constantes da presente directiva e das outras disposições da legislação da União relativas à mobilidade dos doentes.
 

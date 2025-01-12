@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-04-04 | Directiva 2011/24/UE do Parlamento Europeu e do Conselho, de 9 de Março de 2011 |
 | 2014-01-01 | DIRETIVA 2013/64/UE DO CONSELHO de 17 de dezembro de 2013 |
+| 2025-01-12 | REGULAMENTO (UE) 2021/2282 e mais 1 ato |
