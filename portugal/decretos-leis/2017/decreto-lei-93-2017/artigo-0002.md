@@ -6,4 +6,6 @@
 
 3 - O presente decreto-lei aplica-se, com as necessárias adaptações, às citações não judiciais e comunicações.
 
-4 - O disposto no presente decreto-lei não é aplicável às citações, notificações ou outras comunicações remetidas pelos tribunais.
+4 - O regime aplicável à utilização do serviço público de notificações eletrónicas associado à morada única digital no âmbito do envio de citações, notificações ou outras comunicações remetidas pelo sistema judicial é regulado em diploma próprio.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 91/2024 - Diário da República n.º 227/2024, Série I de 2024-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2024-897548402), em vigor a partir de 2025-01-14

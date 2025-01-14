@@ -12,7 +12,7 @@ d) As autarquias locais;
 
 e) As entidades que legalmente possam processar contraordenações.
 
-2 - A adesão referida no número anterior ocorre mediante acordo celebrado com a AMA, I. P., com homologação dos membros do Governo responsáveis pela área da modernização administrativa e, quando aplicável, pela área em causa.
+2 - A adesão referida no número anterior ocorre mediante acordo celebrado com a AMA, I. P.
 
 3 - A lista das entidades que aderem ao serviço público de notificações eletrónicas e dos serviços disponíveis fica permanentemente disponível no Portal de Cidadão.
 
@@ -23,3 +23,5 @@ e) As entidades que legalmente possam processar contraordenações.
 6 - O serviço público de notificações eletrónicas apenas informa as entidades aderentes dos destinatários das notificações que aderiram ao serviço público de notificações eletrónicas, não fornecendo em caso algum as respetivas moradas únicas digitais.
 
 7 - A correspondência entre os dados da pessoa a notificar, do conhecimento da entidade aderente, e os dados necessários para a disponibilização das notificações é garantida através do mecanismo de federação de identidades, o qual salvaguarda a confidencialidade dos dados.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 91/2024 - Diário da República n.º 227/2024, Série I de 2024-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2024-897548402), em vigor a partir de 2025-01-14
