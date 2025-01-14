@@ -26,7 +26,9 @@
 
 13 - A título excecional e sempre que o interesse da eficácia da cobrança o imponha, a penhora pode ser efetuada presencialmente por funcionário da Autoridade Tributária e Aduaneira devidamente credenciado para o efeito.
 
-14 - Os órgãos de execução fiscal podem utilizar a Plataforma Eletrónica de Registo e Transmissão de Ofícios do Banco de Portugal, com mecanismo idóneo para a notificação de pedidos de informação bancária ou de outros atos e diligências, dirigidos a entidades bancárias, no âmbito dos processos de execução fiscal.
+14 - Os órgãos de execução fiscal podem utilizar a Plataforma Eletrónica de Registo e Transmissão de Ofícios do Banco de Portugal, como mecanismo idóneo para as notificações previstas no presente artigo, podendo as respostas dos notificandos ser enviadas pelo mesmo meio.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 91/2024 - Diário da República n.º 227/2024, Série I de 2024-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2024-897548402), em vigor a partir de 2025-01-14
 
 > Alterado pelo/a Artigo 267.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 

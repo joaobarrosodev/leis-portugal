@@ -26,7 +26,9 @@
 
 13 - As notificações por transmissão eletrónica de dados previstas no n.º 9 podem conter apenas um resumo da fundamentação dos atos notificados, desde que remetam expressamente para uma fundamentação completa disponível a cada sujeito passivo na área reservada do Portal das Finanças.
 
-14 - Sem prejuízo do disposto nos n.os 8 e 9, as notificações a entidades bancárias, relativas a pedidos de informação financeira ou outros atos e diligências no âmbito do processo de execução fiscal, podem ser realizadas através da plataforma informática de registos e transmissão de ofícios protocolada entre o Banco de Portugal e as autoridades públicas ou outras entidades requerentes.
+14 - Sem prejuízo do disposto nos n.os 8 e 9, as notificações a entidades bancárias, relativas a pedidos de informação financeira ou outros atos e diligências no âmbito do processo de execução fiscal, bem como as respetivas respostas dos notificandos, podem ser realizadas através da plataforma informática de registos e transmissão de ofícios protocolada entre o Banco de Portugal e as autoridades públicas ou outras entidades requerentes.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 91/2024 - Diário da República n.º 227/2024, Série I de 2024-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2024-897548402), em vigor a partir de 2025-01-14
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
