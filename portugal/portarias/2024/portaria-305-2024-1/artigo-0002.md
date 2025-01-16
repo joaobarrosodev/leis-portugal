@@ -1,14 +1,14 @@
 ###### Artigo 2.º — Transferência de doentes ao abrigo do PCPMACNO
 
-1 - Os utentes elegíveis para a lista extraordinária do PCPMACNO são classificados apenas uma vez, não existindo alterações com a entrada de novos utentes, permanecendo a lista estável, de modo a permitir uma monitorização eficaz do ponto de situação da lista.
+1 - Os utentes elegíveis para a lista extraordinária do PCPMACNO são classificados nos termos e para os efeitos das metas definidas na medida correspondente do PETS, de modo a permitir a atualização e monitorização eficaz da lista em causa.
 
 2 - Só integram esta lista os utentes que previamente confirmaram essa vontade através de um meio adequado colocado à sua disposição para esse efeito.
 
 3 - A partir do momento em que o utente integra esta lista nacional, ainda que permaneça na lista de espera da instituição de origem, deixa de estar disponível para a realização de atos cirúrgicos no âmbito do episódio transferido no SNS, até que seja considerado como não passível de cirurgia no âmbito deste programa.
 
-4 - Todos os utentes deverão ter uma data de agendamento de cirurgia registada até 31 de dezembro de 2024 e a cirurgia deverá ser realizada até 31 de agosto de 2025.
+4 - Todos os utentes deverão ter garantida e assegurada, pela instituição de destino, uma data de agendamento e a realização de cirurgia, no prazo máximo de 45 dias, contados desde a data da cativação do utente.
 
-5 - Findo o prazo de 31 dezembro de 2024 a (DE-SNS), avaliará a necessidade de medidas adicionais a adotar relativamente aos utentes que não confirmaram a sua vontade de integrar a lista, nos termos do n.º 2, ou que não obtiveram agendamento cirúrgico.
+5 - A DE-SNS avaliará, com periodicidade mensal, a necessidade de medidas adicionais a adotar relativamente aos utentes que não confirmaram a sua vontade de integrar a lista, nos termos do n.º 2, ou que não obtiveram agendamento cirúrgico, no prazo determinado no n.º 2.
 
 6 - A listagem com os utentes identificados como elegíveis deve ter uma classificação na Lista de Inscritos para Cirurgia (LIC) da Unidade Local de Saúde (ULS) de origem como PCPMACNO, com o objetivo de determinar os utentes abrangidos pelo plano.
 
@@ -33,3 +33,5 @@
 16 - Para o caso de não estar disponível a distribuição automática do processo clínico do doente referente a este episódio, aplica-se o prazo de cinco dias úteis vigente no Sistema Integrado de Gestão de Lista de Inscritos para Cirurgia (SIGLIC) para os episódios transferidos, para envio do processo clínico por parte do HO.
 
 17 - A DE-SNS através da Unidade de Gestão do Acesso procederá ao acompanhamento do processo de agendamento e da atividade cirúrgica dos utentes que integram a listagem nacional através do SIGLIC.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2025/1 - Diário da República n.º 10/2025, Série I de 2025-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/12-2025-903619168), em vigor a partir de 2025-01-16, produz efeitos a partir de 2025-01-02
