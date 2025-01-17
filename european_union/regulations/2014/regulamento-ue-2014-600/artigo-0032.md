@@ -36,7 +36,7 @@ Ao preparar os referidos projetos de normas técnicas de regulamentação, a ESM
 
 A ESMA determina se a categoria de derivados, ou subconjunto relevante da mesma, só é suficientemente líquido nas transações inferiores a um determinado volume.
 
-4. [**►M7**](http://publications.europa.eu/resource/celex/32024R0791) Por sua própria iniciativa, segundo os critérios estabelecidos no n.º 2 e após consulta pública, a ESMA identifica e comunica à Comissão as categorias de derivados ou de contratos de derivados que devem ser sujeitas à obrigação de negociação nas plataformas a que se refere o artigo 28.º, n.º 1, do presente regulamento, mas em relação às quais nenhuma CCP tenha ainda obtido autorização nos termos do artigo 14.º ou do artigo 15.º do Regulamento (UE) n.º 648/2012.**◄**
+4. [**►M8**](http://publications.europa.eu/resource/celex/32024R0791) Por sua própria iniciativa, segundo os critérios estabelecidos no n.º 2 e após consulta pública, a ESMA identifica e comunica à Comissão as categorias de derivados ou de contratos de derivados que devem ser sujeitas à obrigação de negociação nas plataformas a que se refere o artigo 28.º, n.º 1, do presente regulamento, mas em relação às quais nenhuma CCP tenha ainda obtido autorização nos termos do artigo 14.º ou do artigo 15.º do Regulamento (UE) n.º 648/2012.**◄**
 
 Após a notificação da ESMA a que se refere o primeiro parágrafo, a Comissão pode publicar um convite à apresentação de propostas para a negociação desses derivados nas plataformas a que se refere o artigo 28.º, n.º 1.
 

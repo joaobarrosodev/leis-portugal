@@ -70,7 +70,7 @@ Com base nessa avaliação e tendo em devida conta os objetivos da União dos Me
 
 15.
 
-[**►M7**](http://publications.europa.eu/resource/celex/32024R0791) A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º, para completar o presente regulamento, especificando as medidas para:**◄**
+[**►M8**](http://publications.europa.eu/resource/celex/32024R0791) A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º, para completar o presente regulamento, especificando as medidas para:**◄**
 
 e) Assegurar que os dados de base do mercado e os dados regulamentares sejam fornecidos em condições comerciais razoáveis e satisfaçam as necessidades dos utilizadores desses dados em toda a União;
 

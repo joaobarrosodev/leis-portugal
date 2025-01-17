@@ -2,7 +2,7 @@
 
 1.
 
-[**►M7**](http://publications.europa.eu/resource/celex/32024R0791) As autoridades competentes podem dispensar os operadores de mercado e as empresas de investimento que operam uma plataforma de negociação do cumprimento da obrigação de tornarem públicas as informações a que se referem o artigo 8.º, n.º 1, o artigo 8.º-A, n.^os^ 1 e 2, e o artigo 8.º-B, n.º 1, relativas a:**◄**
+[**►M8**](http://publications.europa.eu/resource/celex/32024R0791) As autoridades competentes podem dispensar os operadores de mercado e as empresas de investimento que operam uma plataforma de negociação do cumprimento da obrigação de tornarem públicas as informações a que se referem o artigo 8.º, n.º 1, o artigo 8.º-A, n.^os^ 1 e 2, e o artigo 8.º-B, n.º 1, relativas a:**◄**
 
 a) Ordens de volume elevado relativamente ao volume normal de mercado e às ordens incluídas num sistema de gestão de ordens da plataforma de negociação na pendência de divulgação;
 
@@ -20,11 +20,11 @@ ii) pelo menos uma das suas componentes tem um volume elevado relativamente ao v
 
 2.º-A. As autoridades competentes podem dispensar cada componente individual de uma ordem em pacote da obrigação a que se refere o artigo 8.º-B, n.º 1.
 
-3. [**►M7**](http://publications.europa.eu/resource/celex/32024R0791) As autoridades competentes podem, quer por iniciativa própria quer a pedido de outras autoridades competentes ou da ESMA, revogar uma dispensa concedida nos termos do n.º 1 se verificarem que a dispensa está a ser utilizada de uma forma que se afasta da sua finalidade inicial ou se considerarem que a dispensa está a ser utilizada para contornar os requisitos estabelecidos no presente artigo.**◄**
+3. [**►M8**](http://publications.europa.eu/resource/celex/32024R0791) As autoridades competentes podem, quer por iniciativa própria quer a pedido de outras autoridades competentes ou da ESMA, revogar uma dispensa concedida nos termos do n.º 1 se verificarem que a dispensa está a ser utilizada de uma forma que se afasta da sua finalidade inicial ou se considerarem que a dispensa está a ser utilizada para contornar os requisitos estabelecidos no presente artigo.**◄**
 
 As autoridades competentes notificam a ESMA e as outras autoridades competentes dessa revogação e dos fundamentos da sua decisão sem demora e antes da sua produção de efeitos.
 
-4. [**►M7**](http://publications.europa.eu/resource/celex/32024R0791) A autoridade competente responsável pela supervisão de uma ou mais plataformas de negociação em que é negociada determinada categoria de obrigações, produtos financeiros estruturados, licenças de emissão ou derivados pode, sempre que a liquidez dessa categoria de instrumentos financeiros diminua para valores inferiores a um limiar especificado, suspender temporariamente as obrigações a que se refere o artigo 8.º. O limiar especificado é definido com base em critérios objetivos específicos do mercado de instrumentos financeiros em causa. A notificação dessa suspensão temporária é publicada no sítio Web da autoridade competente em causa e é notificada à ESMA. A ESMA publica essa suspensão temporária no seu sítio Web.**◄**
+4. [**►M8**](http://publications.europa.eu/resource/celex/32024R0791) A autoridade competente responsável pela supervisão de uma ou mais plataformas de negociação em que é negociada determinada categoria de obrigações, produtos financeiros estruturados, licenças de emissão ou derivados pode, sempre que a liquidez dessa categoria de instrumentos financeiros diminua para valores inferiores a um limiar especificado, suspender temporariamente as obrigações a que se refere o artigo 8.º. O limiar especificado é definido com base em critérios objetivos específicos do mercado de instrumentos financeiros em causa. A notificação dessa suspensão temporária é publicada no sítio Web da autoridade competente em causa e é notificada à ESMA. A ESMA publica essa suspensão temporária no seu sítio Web.**◄**
 
 A suspensão temporária é válida por um prazo inicial que não pode exceder três meses a contar da data da sua publicação no sítio na Internet da autoridade competente em causa. Essa suspensão pode ser prorrogada por períodos adicionais não superiores a três meses de cada vez, se os motivos para a suspensão temporária continuarem a ser aplicáveis. Caso a suspensão temporária não seja prorrogada após esse período de três meses, caduca automaticamente.
 

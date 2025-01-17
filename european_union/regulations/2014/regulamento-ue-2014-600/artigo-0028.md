@@ -2,7 +2,7 @@
 
 1.
 
-[**►M7**](http://publications.europa.eu/resource/celex/32024R0791) As contrapartes financeiras e as contrapartes não financeiras sujeitas à obrigação de compensação nos termos do título II do Regulamento (UE) n.º 648/2012, realizam transações com outras das referidas contrapartes financeiras ou com outras das referidas contrapartes não financeiras em derivados pertencentes a qualquer categoria de derivados que tenha sido declarada sujeita à obrigação de negociação, nos termos do artigo 32.º, e inscrita no registo a que se refere o artigo 34.º:**◄**
+[**►M8**](http://publications.europa.eu/resource/celex/32024R0791) As contrapartes financeiras e as contrapartes não financeiras sujeitas à obrigação de compensação nos termos do título II do Regulamento (UE) n.º 648/2012, realizam transações com outras das referidas contrapartes financeiras ou com outras das referidas contrapartes não financeiras em derivados pertencentes a qualquer categoria de derivados que tenha sido declarada sujeita à obrigação de negociação, nos termos do artigo 32.º, e inscrita no registo a que se refere o artigo 34.º:**◄**
 
 a) Em mercados regulamentados;
 
@@ -12,7 +12,7 @@ c) Em OTF; ou
 
 d) Em plataformas de negociação de países terceiros, desde que a Comissão tenha adotado uma decisão nos termos do n.º 4, e que o país terceiro preveja um sistema efetivamente equivalente para o reconhecimento das plataformas de negociação autorizadas nos termos da Diretiva 2014/65/UE a admitir à negociação ou a negociar derivados declarados sujeitos à obrigação de negociação nesse país terceiro em regime de não exclusividade.
 
-2. [**►M7**](http://publications.europa.eu/resource/celex/32024R0791) —————**◄**
+2. [**►M8**](http://publications.europa.eu/resource/celex/32024R0791) —————**◄**
 
 A ESMA acompanha regularmente a atividade no domínio dos derivados que não tenham sido declarados sujeitos à obrigação de negociação a que se refere o n.º 1, a fim de identificar os casos em que uma determinada categoria de contratos pode acarretar riscos sistémicos e evitar a arbitragem regulamentar entre transações de derivados sujeitas à obrigação de negociação e transações de derivados não sujeitas à obrigação de negociação.
 

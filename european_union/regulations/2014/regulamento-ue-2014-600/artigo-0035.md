@@ -2,7 +2,7 @@
 
 1.
 
-[**►M7**](http://publications.europa.eu/resource/celex/32024R0791)
+[**►M8**](http://publications.europa.eu/resource/celex/32024R0791)
 
 Sem prejuízo do disposto no artigo 7.º do Regulamento (UE) n.º 648/2012, as CCP aceitam compensar instrumentos financeiros, de forma não discriminatória e transparente, inclusive no que se refere aos requisitos em matéria de garantias e às comissões de acesso, independentemente da plataforma de negociação em que a transação seja executada.
 
@@ -24,7 +24,7 @@ Uma CCP não fica vinculada pelo presente artigo se estiver ligada por relaçõe
 
 3. A CCP responde por escrito ao pedido da plataforma de negociação, no prazo de três meses a contar da receção do pedido a que se refere o n.º 2, concedendo o acesso, desde que a autoridade competente relevante tenha concedido o acesso por força do n.º 4, ou recusando-o. A CCP só pode recusar um pedido de acesso nas condições especificadas no n.º 6, alínea a). Se o acesso for recusado, a CCP fundamenta devidamente essa recusa na sua resposta e informa a sua autoridade competente dessa decisão por escrito. Se a plataforma de negociação estiver estabelecida num Estado-Membro diferente do da CCP, a CCP envia igualmente essa resposta escrita à autoridade competente dessa plataforma de negociação. A CCP concede o acesso no prazo de três meses após ter dado uma resposta positiva ao pedido de acesso.
 
-4. [**►M7**](http://publications.europa.eu/resource/celex/32024R0791) A autoridade competente da CCP ou da plataforma de negociação só concede à plataforma de negociação o acesso à CCP se esse acesso não ameaçar o funcionamento correto e ordenado dos mercados, em especial devido à fragmentação da liquidez, ou não afetar negativamente o risco sistémico.**◄**
+4. [**►M8**](http://publications.europa.eu/resource/celex/32024R0791) A autoridade competente da CCP ou da plataforma de negociação só concede à plataforma de negociação o acesso à CCP se esse acesso não ameaçar o funcionamento correto e ordenado dos mercados, em especial devido à fragmentação da liquidez, ou não afetar negativamente o risco sistémico.**◄**
 
 Se a autoridade competente recusar o acesso, emite a sua decisão no prazo de dois meses após receção do pedido a que se refere o n.º 2, e apresenta a sua fundamentação integral à outra autoridade competente, à CCP e à plataforma de negociação, inclusive apresentando as provas em que a decisão se baseou.
 

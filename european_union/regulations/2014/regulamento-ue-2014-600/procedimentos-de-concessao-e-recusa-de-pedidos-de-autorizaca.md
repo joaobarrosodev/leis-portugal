@@ -20,6 +20,6 @@ b) As informações a incluir nas notificações a que se refere o artigo 27.º-
 
 É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-5. [**►M7**](http://publications.europa.eu/resource/celex/32024R0791) A ESMA elabora projetos de normas técnicas de execução que determinem os formulários, modelos e procedimentos normalizados para as informações a prestar nos termos do no n.º 1 do presente artigo e as informações a incluir nas notificações a que se refere o artigo 27.º-F, n.º 2, no que diz respeito aos APA e ARM.**◄**
+5. [**►M8**](http://publications.europa.eu/resource/celex/32024R0791) A ESMA elabora projetos de normas técnicas de execução que determinem os formulários, modelos e procedimentos normalizados para as informações a prestar nos termos do no n.º 1 do presente artigo e as informações a incluir nas notificações a que se refere o artigo 27.º-F, n.º 2, no que diz respeito aos APA e ARM.**◄**
 
 É conferido à Comissão o poder de adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

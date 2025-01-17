@@ -2,7 +2,7 @@
 
 1.
 
-[**►M7**](http://publications.europa.eu/resource/celex/32024R0791) Se a ESMA concluir que uma pessoa referida no artigo 38.º-B, n.º 1, alínea a), não cumpriu qualquer um dos requisitos previstos nos artigos 20.º a 22.º-C ou no título IV-A, deve tomar uma das seguintes medidas:**◄**
+[**►M8**](http://publications.europa.eu/resource/celex/32024R0791) Se a ESMA concluir que uma pessoa referida no artigo 38.º-B, n.º 1, alínea a), não cumpriu qualquer um dos requisitos previstos nos artigos 20.º a 22.º-C ou no título IV-A, deve tomar uma das seguintes medidas:**◄**
 
 a) Adotar uma decisão que exija que a pessoa ponha termo à infração;
 

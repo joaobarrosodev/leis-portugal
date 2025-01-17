@@ -12,7 +12,7 @@
 
 5.
 
-[**►M7**](http://publications.europa.eu/resource/celex/32024R0791) A ESMA elabora projetos de normas técnicas de regulamentação de modo a permitir a publicação das informações exigidas por força do artigo 27.º-H do presente regulamento para especificar o seguinte:**◄**
+[**►M8**](http://publications.europa.eu/resource/celex/32024R0791) A ESMA elabora projetos de normas técnicas de regulamentação de modo a permitir a publicação das informações exigidas por força do artigo 27.º-H do presente regulamento para especificar o seguinte:**◄**
 
 a) Os identificadores dos diferentes tipos de transações publicados nos termos do presente artigo, distinguindo entre as determinadas por fatores associados principalmente à avaliação dos instrumentos financeiros e as determinadas por outros fatores;
 

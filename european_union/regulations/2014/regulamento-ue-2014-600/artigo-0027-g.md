@@ -24,7 +24,7 @@ h) Se aplicável, uma indicação de que a transação estava sujeita a condiç�
 
 3. Os APA operam e mantêm mecanismos administrativos eficazes, destinados a evitar conflitos de interesses com os seus clientes. Mais especificamente, um APA que seja também um operador de mercado ou uma empresa de investimento trata todas as informações recolhidas de forma não discriminatória e aplica e mantém modos de funcionamento adequados para separar as diferentes áreas de atividade.
 
-4. Os APA aplicam mecanismos de segurança sólidos destinados a garantir a segurança dos meios de transferência das informações, a minimizar o risco de corrupção de dados e de acesso não autorizado e a evitar fugas de informações antes da publicação. Os APA mantêm recursos suficientes e dispõem de mecanismos de salvaguarda para oferecer e assegurar os seus serviços em qualquer momento.
+4. Os APA cumprem os requisitos relativos à segurança dos sistemas de rede e informação estabelecidos no Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/36f87942-dd8f-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 4-A. Os APA devem estabelecer requisitos objetivos, não discriminatórios e publicamente divulgados para o acesso aos seus serviços por parte de empresas sujeitas às obrigações de transparência previstas no artigo 20.º, n.º 1, e no artigo 21.º, n.º 1.
 
@@ -46,6 +46,6 @@ a) Os meios pelos quais um APA pode cumprir a obrigação de apresentação de i
 
 b) O teor das informações publicadas em conformidade com o n.º 1, incluindo pelo menos as informações referidas no n.º 2, de modo a permitir a publicação das informações exigidas ao abrigo do presente artigo;
 
-c) Os requisitos concretos em matéria de organização estabelecidos nos n.^os^ 3, 4 e 5.
+c) Os requisitos concretos em matéria de organização estabelecidos nos n.^os^ 3 e 5.
 
 É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

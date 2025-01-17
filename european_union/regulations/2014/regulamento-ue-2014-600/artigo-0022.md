@@ -2,7 +2,7 @@
 
 1.
 
-[**►M7**](http://publications.europa.eu/resource/celex/32024R0791) A fim de efetuar os cálculos para determinar os requisitos de transparência pré-negociação e pós-negociação e os regimes relativos à obrigação de negociação referidos nos artigos 3.º a 11.º-A, 14.º a 21.º e 32.º que são aplicáveis aos instrumentos financeiros, e para preparar os relatórios anuais destinados à Comissão nos termos do artigo 4.º, n.º 4, o artigo 7.º, n.º 1, o artigo 9.º, n.º 2, o artigo 11.º, n.º 3, e o artigo 11.º-A, n.º 1, a ESMA e as autoridades competentes podem exigir informações às seguintes entidades:**◄**
+[**►M8**](http://publications.europa.eu/resource/celex/32024R0791) A fim de efetuar os cálculos para determinar os requisitos de transparência pré-negociação e pós-negociação e os regimes relativos à obrigação de negociação referidos nos artigos 3.º a 11.º-A, 14.º a 21.º e 32.º que são aplicáveis aos instrumentos financeiros, e para preparar os relatórios anuais destinados à Comissão nos termos do artigo 4.º, n.º 4, o artigo 7.º, n.º 1, o artigo 9.º, n.º 2, o artigo 11.º, n.º 3, e o artigo 11.º-A, n.º 1, a ESMA e as autoridades competentes podem exigir informações às seguintes entidades:**◄**
 
 a) Plataformas de negociação;
 
