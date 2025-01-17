@@ -6,9 +6,9 @@
 
 A presente diretiva não é aplicável:
 
-a) Às instituições que gerem regimes de segurança social abrangidos pelos Regulamentos (CE) n.º 883/2004 ([^1^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0001)) e (CE) n.º 987/2009 ([^2^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0002)) do Parlamento Europeu e do Conselho;
+a) Às instituições que gerem regimes de segurança social abrangidos pelos Regulamentos (CE) n.º 883/2004 ([^1^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0001)) e (CE) n.º 987/2009 ([^2^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0002)) do Parlamento Europeu e do Conselho;
 
-b) Às instituições abrangidas pelas Diretivas 2009/65/CE ([^3^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0003)), 2009/138/CE, 2011/61/UE ([^4^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0004)), 2013/36/UE ([^5^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0005)) e 2014/65/UE ([^6^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0006)) do Parlamento Europeu e do Conselho;
+b) Às instituições abrangidas pelas Diretivas 2009/65/CE ([^3^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0003)), 2009/138/CE, 2011/61/UE ([^4^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0004)), 2013/36/UE ([^5^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0005)) e 2014/65/UE ([^6^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0006)) do Parlamento Europeu e do Conselho;
 
 c) Às instituições que operam em regime de repartição;
 

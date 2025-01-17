@@ -10,7 +10,7 @@ a) A aceitação de riscos cedidos por uma empresa de seguros, por uma empresa d
 
 b) No caso da associação de subscritores designada por Lloyd's, a aceitação de riscos, cedidos por qualquer participante da Lloyd's, por uma empresa de seguros ou de resseguros distinta da associação de subscritores designada por Lloyd's; ou
 
-c) A prestação de cobertura, por uma empresa de resseguros, a uma instituição abrangida pelo âmbito da Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0010));
+c) A prestação de cobertura, por uma empresa de resseguros, a uma instituição abrangida pelo âmbito da Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0011));
 
 2) No artigo 308.º-B, o n.º 15 passa a ter a seguinte redação:
 

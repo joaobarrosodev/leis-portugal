@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2016-12-23 | Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016 |
 | 2024-01-09 | DIRETIVA (UE) 2023/2864 |
+| 2025-01-17 | DIRETIVA (UE) 2022/2556 |

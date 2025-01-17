@@ -1,6 +1,6 @@
 ###### Artigo 63.º-A — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que, sempre que as IRPPP tornem públicas quaisquer informações referidas no artigo 23.º, n.º 2, no artigo 29.º e no artigo 30.º da presente diretiva, as mesmas transmitam essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/203e89b0-c57c-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0011)).
+1. A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que, sempre que as IRPPP tornem públicas quaisquer informações referidas no artigo 23.º, n.º 2, no artigo 29.º e no artigo 30.º da presente diretiva, as mesmas transmitam essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/2d732271-e881-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 Os Estados-Membros devem garantir que as informações cumpram os seguintes requisitos:
 
