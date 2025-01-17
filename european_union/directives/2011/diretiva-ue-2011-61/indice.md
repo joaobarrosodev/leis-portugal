@@ -242,48 +242,50 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 193 de 18.7.1983, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 15 de 20.1.2009, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 15 de 20.1.2009, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 177 de 30.6.2006, p. 201.
+> ([^3^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 177 de 30.6.2006, p. 201.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013 (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013 (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 84 de 26.3.1997, p. 22.
+> ([^5^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 84 de 26.3.1997, p. 22.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 302 de 17.11.2009, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 302 de 17.11.2009, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
+> ([^7^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 157 de 9.6.2006, p. 87.
+> ([^8^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022, relativo à resiliência operacional digital do setor financeiro e que altera os Regulamentos (CE) n.º 1060/2009, (UE) n.º 648/2012, (UE) n.º 600/2014, (UE) n.º 909/2014 e (UE) 2016/1011 (JO L 333 de 27.12.2022, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 124 de 20.5.2003, p. 36.
+> ([^9^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 157 de 9.6.2006, p. 87.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 26 de 31.1.1977, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^11^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 26 de 31.1.1977, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^12^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento (UE) 2015/760 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, sobre os Fundos Europeus de Investimento a Longo Prazo (JO L 123 de 19.5.2015, p. 98).
+> ([^13^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (UE) 2019/1156 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que visa facilitar a distribuição transfronteiriça de organismos de investimento coletivo e que altera os Regulamentos (UE) n.º 345/2013, (UE) n.º 346/2013 e (UE) n.º 1286/2014 (JO L 188 de 12.7.2019, p. 55).
+> ([^14^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (UE) 2015/760 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, sobre os Fundos Europeus de Investimento a Longo Prazo (JO L 123 de 19.5.2015, p. 98).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0015)) JO L 331 de 15.12.2010, p. 48.
+> ([^15^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (UE) 2019/1156 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que visa facilitar a distribuição transfronteiriça de organismos de investimento coletivo e que altera os Regulamentos (UE) n.º 345/2013, (UE) n.º 346/2013 e (UE) n.º 1286/2014 (JO L 188 de 12.7.2019, p. 55).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 191 de 13.7.2001, p. 45.
+> ([^16^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0023)) JO L 228 de 16.8.1973, p. 3.
+> ([^17^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0017)) JO L 191 de 13.7.2001, p. 45.
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0024)) JO L 345 de 19.12.2002, p. 1.
+> ([^*1^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0024)) JO L 228 de 16.8.1973, p. 3.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0025)) JO L 323 de 9.12.2005, p. 1.
+> ([^*2^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0025)) JO L 345 de 19.12.2002, p. 1.
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0026)) JO L 302 de 17.11.2009, p. 32.
+> ([^*3^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0026)) JO L 323 de 9.12.2005, p. 1.
 
-> ([^*5^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0027)) JO L 174 de 1.7.2011, p. 1.».
+> ([^*4^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0027)) JO L 302 de 17.11.2009, p. 32.
 
-> ([^*6^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0028)) JO L 174, 1.7.2011, p. 1.».
+> ([^*5^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0028)) JO L 174 de 1.7.2011, p. 1.».
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#src.E0029)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
+> ([^*6^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0029)) JO L 174, 1.7.2011, p. 1.».
+
+> ([^18^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0030)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).

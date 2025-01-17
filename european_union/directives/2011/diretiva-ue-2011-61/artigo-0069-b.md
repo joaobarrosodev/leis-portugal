@@ -1,6 +1,6 @@
 ###### Artigo 69.º-B — Acessibilidade da informação no ponto de acesso único europeu
 
-A partir de 10 de janeiro de 2030, as informações referidas no artigo 7.º, n.º 5, segundo parágrafo, da presente diretiva devem ser tornadas acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0029)). Para esse efeito, o organismo de recolha, na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2023/2859, é a ESMA.
+A partir de 10 de janeiro de 2030, as informações referidas no artigo 7.º, n.º 5, segundo parágrafo, da presente diretiva devem ser tornadas acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0030)). Para esse efeito, o organismo de recolha, na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2023/2859, é a ESMA.
 
 Essas informações devem cumprir os seguintes requisitos:
 

@@ -24,6 +24,6 @@ Os GFIAs cuja autorização abranja igualmente o serviço de gestão discricion�
 
 a) Não podem investir a totalidade ou parte da carteira de um cliente em unidades de participação ou acções de FIAs por si geridos, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitos, no que se refere aos serviços previstos no n.º 4 do artigo 6.º, ao disposto na Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^5^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0005)).
+b) Ficam sujeitos, no que se refere aos serviços previstos no n.º 4 do artigo 6.º, ao disposto na Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^5^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 3. A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar os critérios a utilizar pelas autoridades competentes para avaliar se os GFIAs cumprem as obrigações decorrentes do n.º 1.

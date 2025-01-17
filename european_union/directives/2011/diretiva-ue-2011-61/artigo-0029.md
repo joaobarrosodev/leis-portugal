@@ -16,7 +16,7 @@ a) Os acontecimentos importantes ocorridos depois do encerramento do exercício;
 
 b) A evolução previsível da empresa;
 
-c) No que respeita à aquisição de acções próprias, as informações a que se refere o n.º 2 do artigo 22.º da Directiva 77/91/CEE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ee82e8be-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0010)).
+c) No que respeita à aquisição de acções próprias, as informações a que se refere o n.º 2 do artigo 22.º da Directiva 77/91/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0011)).
 
 3.
 
