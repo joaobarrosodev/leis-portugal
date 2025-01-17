@@ -1,6 +1,6 @@
 ###### Artigo 48.º-H — Divulgação, natureza, execução e afetação das coimas e sanções pecuniárias compulsórias
 
-1. A ESMA divulga ao público todas as coimas e sanções pecuniárias compulsórias que tenha aplicado ao abrigo dos artigos 48.º-F e 48.º-G, salvo se tal divulgação puder afetar gravemente os mercados financeiros ou causar danos desproporcionados aos interessados. A divulgação não deve conter dados pessoais na aceção do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/15c08885-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0018)).
+1. A ESMA divulga ao público todas as coimas e sanções pecuniárias compulsórias que tenha aplicado ao abrigo dos artigos 48.º-F e 48.º-G, salvo se tal divulgação puder afetar gravemente os mercados financeiros ou causar danos desproporcionados aos interessados. A divulgação não deve conter dados pessoais na aceção do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/bdbf03f9-d255-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0019)).
 
 2. As coimas e sanções pecuniárias periódicas aplicadas por força dos artigos 48.º-F e 48.º-G têm caráter administrativo.
 

@@ -1,6 +1,6 @@
 #### Metodologia inerente aos índices de referência da UE para a transição climática
 
-1. O administrador de um índice de referência da UE para a transição climática deve formalizar, documentar e divulgar publicamente todas as metodologias utilizadas para o cálculo do índice de referência, fornecendo as informações que seguidamente se enunciam e garantindo, simultaneamente, a confidencialidade e a proteção de *know-how* e de informações comerciais confidenciais (segredos comerciais), na aceção da Diretiva (UE) 2016/943 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/15c08885-b465-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0021)):
+1. O administrador de um índice de referência da UE para a transição climática deve formalizar, documentar e divulgar publicamente todas as metodologias utilizadas para o cálculo do índice de referência, fornecendo as informações que seguidamente se enunciam e garantindo, simultaneamente, a confidencialidade e a proteção de *know-how* e de informações comerciais confidenciais (segredos comerciais), na aceção da Diretiva (UE) 2016/943 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/bdbf03f9-d255-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0022)):
 
 a) A lista dos principais componentes do índice de referência;
 
