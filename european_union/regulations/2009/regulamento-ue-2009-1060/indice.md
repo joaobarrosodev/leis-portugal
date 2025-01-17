@@ -106,7 +106,7 @@
 
 [Artigo 25.º — Audição dos interessados](artigo-0025.md)
 
-[Artigo 25.º-A — Autoridades setoriais competentes responsáveis pela supervisão e aplicação do artigo 4.º, n.º 1, e dos artigos 5.º-A, ►M5 8.-B,◄ 8.º-C e 8.º-D.](artigo-0025-a.md)
+[Artigo 25.º-A — Autoridades setoriais competentes responsáveis pela supervisão e aplicação do artigo 4.º, n.º 1, e dos artigos 5.º-A, ►M5 —————◄ 8.º-C e 8.º-D.](artigo-0025-a.md)
 
 ## CAPÍTULO III
 
@@ -242,44 +242,46 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 193 de 18.7.1983, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0001)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 145 de 30.4.2004, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0002)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 335 de 17.12.2009, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0003)) JO L 335 de 17.12.2009, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 302 de 17.11.2009, p. 32.
+> ([^4^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0004)) JO L 302 de 17.11.2009, p. 32.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 174 de 1.7.2011, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0005)) JO L 174 de 1.7.2011, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 201 de 27.7.2012, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0006)) JO L 201 de 27.7.2012, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 339 de 24.12.2003, p. 73.
+> ([^7^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0007)) JO L 339 de 24.12.2003, p. 73.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Directiva 2006/73/CE da Comissão, de 10 de Agosto de 2006, que aplica a Directiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da actividade das empresas de investimento e aos conceitos definidos para efeitos da referida directiva (JO L 241 de 2.9.2006, p. 26).
+> ([^8^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0008)) Directiva 2006/73/CE da Comissão, de 10 de Agosto de 2006, que aplica a Directiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da actividade das empresas de investimento e aos conceitos definidos para efeitos da referida directiva (JO L 241 de 2.9.2006, p. 26).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO L 309 de 25.11.2005, p. 15.
+> ([^9^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0009)) JO L 309 de 25.11.2005, p. 15.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0010)) JO L 331 de 15.12.2010, p. 84.
+> ([^10^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0010)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 331 de 15.12.2010, p. 12.
+> ([^11^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0011)) JO L 331 de 15.12.2010, p. 12.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0012)) JO L 331 de 15.12.2010, p. 48.
+> ([^12^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0012)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0013)) JO L 331 de 15.12.2010, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0013)) JO L 331 de 15.12.2010, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
+> ([^14^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0014)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0015)) JO 17 de 6.10.1958, p. 385.
+> ([^15^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0015)) JO 17 de 6.10.1958, p. 385.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0016)) JO L 8 de 12.1.2001, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0016)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0017)) JO L 191 de 13.7.2001, p. 45.
+> ([^17^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0017)) JO L 191 de 13.7.2001, p. 45.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Directiva 2004/72/CE da Comissão, de 29 de Abril de 2004, relativa às modalidades de aplicação da Directiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efectuadas por pessoas com responsabilidades directivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
+> [**►M6**](http://publications.europa.eu/resource/celex/32022R2554) ([^18^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0018)) Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022, relativo à resiliência operacional digital do setor financeiro e que altera os Regulamentos (CE) n.º 1060/2009, (UE) n.º 648/2012, (UE) n.º 600/2014, (UE) n.º 909/2014 e (UE) 2016/1011 (JO L 333 de 27.12.2022, p. 1).**◄**
 
-> ([^19^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0019)) JO L 390 de 31.12.2004, p. 38.
+> ([^19^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0019)) Directiva 2004/72/CE da Comissão, de 29 de Abril de 2004, relativa às modalidades de aplicação da Directiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efectuadas por pessoas com responsabilidades directivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0020)) JO L 222 de 14.8.1978, p. 11.
+> ([^20^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0020)) JO L 390 de 31.12.2004, p. 38.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#src.E0021)) JO L 142 de 30.4.2004, p. 12.
+> ([^21^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0021)) JO L 222 de 14.8.1978, p. 11.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#src.E0022)) JO L 142 de 30.4.2004, p. 12.

@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Procedimento de Comité
 
-1. A Comissão é assistida pelo Comité Europeu dos Valores Mobiliários criado pela Decisão 2001/528/CE da Comissão ([^17^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0017)).
+1. A Comissão é assistida pelo Comité Europeu dos Valores Mobiliários criado pela Decisão 2001/528/CE da Comissão ([^17^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0017)).
 
 3.
 

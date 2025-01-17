@@ -1,4 +1,4 @@
-### I. Infracções relacionadas com conflitos de interesses e requisitos de organização ou funcionamento
+#### I. Infracções relacionadas com conflitos de interesses e requisitos de organização ou funcionamento
 
 1. As agências de notação de risco violam o n.º 3 do artigo 4.º se validarem uma notação de risco emitida num país terceiro sem que estejam preenchidas as condições previstas nesse número, salvo se o motivo da infracção não for do conhecimento, ou estiver fora do controlo, da própria agência.
 
@@ -22,7 +22,7 @@
 
 11. As agências de notação de risco violam o n.º 2 do artigo 6.º, em conjugação com o ponto 3 da secção A do anexo I, se não formularem políticas ou procedimentos adequados para assegurar o cumprimento das suas obrigações nos termos do presente regulamento.
 
-12. As agências de notação de risco violam o n.º 2 do artigo 6.º, em conjugação com o ponto 4 da secção A do anexo I, caso não possuam procedimentos administrativos e contabilísticos sólidos, mecanismos de controlo interno, processos eficazes de avaliação dos riscos ou mecanismos eficazes para o controlo e a salvaguarda dos sistemas de processamento de informação, ou não apliquem ou mantenham procedimentos de tomada de decisões ou estruturas organizativas conformes com o referido ponto.
+12. As agências de notação de risco violam o artigo 6.º, n.º 2, em conjugação com anexo I secção A, ponto 4, se não tiverem procedimentos administrativos e contabilísticos sólidos, mecanismos de controlo interno, processos eficazes de avaliação dos riscos ou mecanismos eficazes para o controlo e a salvaguarda para gerir os sistemas de TIC, de acordo com o Regulamento (UE) 2022/2554; ou não aplicarem ou mantiverem procedimentos de tomada de decisões ou estruturas organizativas requeridos nos termos do referido ponto.
 
 13. As agências de notação de risco violam o n.º 2 do artigo 6.º, em conjugação com o ponto 5 da secção A do anexo I, se não instituírem ou mantiverem um departamento permanente e eficaz com a função de verificação do cumprimento (função de verificação do cumprimento) que trabalhe de modo independente.
 

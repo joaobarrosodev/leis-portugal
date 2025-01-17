@@ -22,9 +22,9 @@ h) «Categoria de notação», um símbolo de notação, como uma letra ou um s�
 
 i) «Terceiro relacionado», o originador, intermediário, patrocinador, a entidade de gestão (*servicer*) ou qualquer outra parte que interage com uma agência de notação de risco em nome de uma entidade objecto de notação, incluindo qualquer pessoa directa ou indirectamente ligada a essa entidade por uma relação de controlo;
 
-j) «Controlo», a relação entre uma empresa-mãe e uma filial, descrita no artigo 1.º da Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0001)), ou uma relação estreita entre uma pessoa singular ou colectiva e uma empresa;
+j) «Controlo», a relação entre uma empresa-mãe e uma filial, descrita no artigo 1.º da Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0001)), ou uma relação estreita entre uma pessoa singular ou colectiva e uma empresa;
 
-k) «Instrumentos financeiros», os instrumentos referidos na secção C do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^2^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002));
+k) «Instrumentos financeiros», os instrumentos referidos na secção C do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^2^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0002));
 
 l) «Instrumento de titularização», um instrumento financeiro ou outro ativo resultante de uma operação ou mecanismo de titularização a que se refere o artigo 2.º, n.º 1, do Regulamento (UE) 2017/2402 [Regulamento Titularização];
 
@@ -40,19 +40,19 @@ p-A) «Instituição de crédito», uma instituição de crédito na aceção do
 
 p-B) «Empresa de investimento», uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2004/39/CE;
 
-p-C) «Empresa de seguros», uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e de resseguros e ao seu exercício (Solvência II) ([^3^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0003));
+p-C) «Empresa de seguros», uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e de resseguros e ao seu exercício (Solvência II) ([^3^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0003));
 
 p-D) «Empresa de resseguros», uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
 p-E) «Instituição de realização de planos de pensões profissionais», uma instituição de realização de planos de pensões profissionais na aceção do artigo 6.º, alínea a), da Diretiva 2003/41/CE;
 
-p-F) «Sociedade gestora», uma sociedade gestora na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) ([^4^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0004));
+p-F) «Sociedade gestora», uma sociedade gestora na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) ([^4^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0004));
 
 p-G) «Sociedade de investimento», uma sociedade de investimento autorizada nos termos da Diretiva 2009/65/CE;
 
-p-H) «Gestor de fundos de investimento alternativos», um GFIA na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos ([^5^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0005));
+p-H) «Gestor de fundos de investimento alternativos», um GFIA na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos ([^5^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0005));
 
-p-I) «Contraparte central», uma CCP na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados OTC, às contrapartes centrais e aos repositórios de transações ([^6^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0006)), autorizada nos termos do artigo 14.º do mesmo regulamento;
+p-I) «Contraparte central», uma CCP na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados OTC, às contrapartes centrais e aos repositórios de transações ([^6^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0006)), autorizada nos termos do artigo 14.º do mesmo regulamento;
 
 p-J) «Prospeto», um prospeto publicado nos termos da Diretiva 2003/71/CE e do Regulamento (CE) n.º 809/2004;
 
@@ -88,10 +88,10 @@ a-A) «Retitularização», uma retitularização na aceção do artigo 4.º, po
 
 Para efeitos da alínea a) do n.º 1, não se consideram notações de risco:
 
-a) As recomendações na acepção do ponto 3 do artigo 1.º da Directiva 2003/125/CE da Comissão ([^7^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0007));
+a) As recomendações na acepção do ponto 3 do artigo 1.º da Directiva 2003/125/CE da Comissão ([^7^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0007));
 
-b) Os estudos de investimento na acepção do n.º 1 do artigo 24.º da Directiva 2006/73/CE ([^8^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0008)), bem como outras formas de recomendações genéricas, como «comprar», «vender» ou «conservar», relacionadas com transacções em instrumentos financeiros ou obrigações financeiras;
+b) Os estudos de investimento na acepção do n.º 1 do artigo 24.º da Directiva 2006/73/CE ([^8^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0008)), bem como outras formas de recomendações genéricas, como «comprar», «vender» ou «conservar», relacionadas com transacções em instrumentos financeiros ou obrigações financeiras;
 
 c) Os pareceres relativos ao valor de um instrumento financeiro ou de uma obrigação financeira.
 
-3. Para efeitos do presente regulamento, o termo «acionista» abrange os beneficiários efetivos na aceção do artigo 3.º, ponto 6, da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo ([^9^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009)).
+3. Para efeitos do presente regulamento, o termo «acionista» abrange os beneficiários efetivos na aceção do artigo 3.º, ponto 6, da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo ([^9^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0009)).

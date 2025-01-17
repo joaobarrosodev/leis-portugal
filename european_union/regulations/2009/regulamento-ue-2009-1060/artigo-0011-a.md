@@ -6,6 +6,6 @@
 
 O repositório central a que se refere o artigo 11.º, n.º 2, será incorporado na plataforma de notação europeia.
 
-O ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/b3f5b6eb-b467-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0014)) pode desempenhar as funções da plataforma de notação europeia.
+O ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/c66360df-d7ec-11ef-be2a-01aa75ed71a1.0021.02/DOC_1#E0014)) pode desempenhar as funções da plataforma de notação europeia.
 
 3. O presente artigo não se aplica a notações de risco ou perspetivas de notação que sejam exclusivamente produzidas para investidores e a eles transmitidas contra pagamento.
