@@ -6,7 +6,9 @@ Tendo em conta os critérios técnicos definidos no artigo 98.º, as autoridades
 
 a) Os riscos a que as instituições estão ou podem vir a estar expostas;
 
-c) Os riscos revelados pelos testes de esforço, tendo em conta a natureza, escala e complexidade das atividades da instituição.
+c) Os riscos revelados pelos testes de esforço, tendo em conta a natureza, escala e complexidade das atividades da instituição;
+
+d) Os riscos revelados pelos testes de resiliência operacional digital realizados em conformidade com o capítulo IV do Regulamento (UE) 2022/2554
 
 2. O âmbito da revisão e avaliação a que se refere o n.º 1 abrange todos os requisitos da presente diretiva e do Regulamento (UE) n.º 575/2013.
 

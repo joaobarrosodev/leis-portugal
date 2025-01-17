@@ -24,7 +24,7 @@ a) O valor total de ativos na União do grupo de um país terceiro corresponde �
 
 i) o valor total de ativos de cada instituição na União do grupo de um país terceiro, tal como consta do respetivo balanço consolidado ou dos respetivos balanços individuais, caso o balanço de uma instituição não esteja consolidado; e
 
-ii) o valor total de ativos de cada sucursal do grupo de um país terceiro autorizada na União nos termos da presente diretiva, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/66b072e6-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0005)) ou da Diretiva 2014/65/UE;
+ii) o valor total de ativos de cada sucursal do grupo de um país terceiro autorizada na União nos termos da presente diretiva, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0005)) ou da Diretiva 2014/65/UE;
 
 b) O termo «instituição» inclui igualmente as empresas de investimento.
 

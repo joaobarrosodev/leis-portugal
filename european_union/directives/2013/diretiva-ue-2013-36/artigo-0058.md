@@ -10,7 +10,7 @@ b) Sistemas de proteção contratual ou institucional a que se refere o artigo 1
 
 c) Se for caso disso, outras autoridades públicas com competência para a supervisão de sistemas de pagamento;
 
-d) O ESRB, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) (EIOPA), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/66b072e6-b724-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0012)), e a ESMA, caso tais informações sejam relevantes para o exercício das respetivas atribuições nos termos do Regulamento (UE) n.º 1092/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
+d) O ESRB, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) (EIOPA), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0012)), e a ESMA, caso tais informações sejam relevantes para o exercício das respetivas atribuições nos termos do Regulamento (UE) n.º 1092/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010.
 
 Os Estados-Membros devem tomar as medidas adequadas para eliminar todos os obstáculos que impeçam as autoridades competentes de transmitir informações ao abrigo do primeiro parágrafo.
 
