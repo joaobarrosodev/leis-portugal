@@ -6,7 +6,7 @@ A Diretiva 2009/110/CE é alterada do seguinte modo:
 
 a) O n.º 1 passa a ter a seguinte redação:
 
-«1. Sem prejuízo da presente diretiva, os artigos 5.º e 11.º a 17.º, o artigo 19.º, n.^os^ 5 e 6, e os artigos 20.º a 31.º da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0012)), incluindo os atos delegados adotados nos termos do artigo 15.º, n.º 4, do artigo 28.º, n.º 5, e do artigo 29.º, n.º 7, aplicam-se, com as necessárias adaptações, às instituições de moeda eletrónica.
+«1. Sem prejuízo da presente diretiva, os artigos 5.º e 11.º a 17.º, o artigo 19.º, n.^os^ 5 e 6, e os artigos 20.º a 31.º da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0013)), incluindo os atos delegados adotados nos termos do artigo 15.º, n.º 4, do artigo 28.º, n.º 5, e do artigo 29.º, n.º 7, aplicam-se, com as necessárias adaptações, às instituições de moeda eletrónica.
 
 b) Os n.^os^ 4 e 5 passam a ter a seguinte redação:
 

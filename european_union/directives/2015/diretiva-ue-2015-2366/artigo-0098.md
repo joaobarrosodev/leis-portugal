@@ -1,6 +1,8 @@
 ###### Artigo 98.º — Normas técnicas de regulamentação sobre autenticação e comunicação
 
-1. A EBA elabora, em estreita cooperação com o BCE e após consultar todas as partes interessadas relevantes, inclusive no mercado dos serviços de pagamento, que reflitam todos os interesses envolvidos, projetos de normas técnicas de regulamentação destinados aos prestadores de serviços de pagamento definidos no artigo 1.º, n.º 1, da presente diretiva, nos termos do artigo 10.º do Regulamento (UE) n.º 1093/2010, que especifiquem:
+1.
+
+A EBA elabora, em estreita cooperação com o BCE e após consultar todas as partes interessadas relevantes, inclusive no mercado dos serviços de pagamento, que reflitam todos os interesses envolvidos, projetos de normas técnicas de regulamentação destinados aos prestadores de serviços de pagamento definidos no artigo 1.º, n.º 1, da presente diretiva, nos termos do artigo 10.º do Regulamento (UE) n.º 1093/2010, que especifiquem:
 
 a) Os requisitos de autenticação forte do cliente a que se refere o artigo 97.º, n.º s 1 e 2;
 
@@ -10,7 +12,9 @@ c) Os requisitos que as medidas de segurança têm de cumprir nos termos do arti
 
 d) Os requisitos aplicáveis às normas abertas de comunicação comuns e seguras para efeitos de identificação, autenticação, notificação e informação, bem como à aplicação de medidas de segurança, entre prestadores de serviços de pagamento que gerem as contas, prestadores do serviço de iniciação do pagamento, prestadores de serviços de informação sobre contas, ordenantes, beneficiários e outros prestadores de serviços de pagamento.
 
-2. Os projetos de normas técnicas de regulamentação a que se refere o n.º 1 são elaborados pela EBA a fim de:
+2.
+
+Os projetos de normas técnicas de regulamentação a que se refere o n.º 1 são elaborados pela EBA a fim de:
 
 a) Assegurar um nível de segurança adequado aos utilizadores e prestadores de serviços de pagamento, através da adoção de requisitos eficazes e baseados no risco;
 
@@ -22,7 +26,9 @@ d) Assegurar a neutralidade tecnológica e do modelo de negócio;
 
 e) Permitir o desenvolvimento de meios de pagamento de fácil utilização, acessíveis e inovadores.
 
-3. As isenções a que se refere o n.º 1, alínea b), baseiam-se nos seguintes critérios:
+3.
+
+As isenções a que se refere o n.º 1, alínea b), baseiam-se nos seguintes critérios:
 
 a) O nível de risco do serviço prestado;
 
@@ -34,4 +40,4 @@ c) O canal de pagamento utilizado para a execução da operação.
 
 A Comissão fica habilitada a adotar as normas técnicas de regulamentação nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
-5. Nos termos do artigo 10.º do Regulamento (UE) n.º 1093/2010, a EBA revê e, se necessário, atualiza periodicamente as normas técnicas de regulamentação a fim de ter em conta, nomeadamente, a inovação e a evolução tecnológica.
+5. Nos termos do artigo 10.º do Regulamento (UE) n.º 1093/2010, a EBA revê e, se necessário, atualiza periodicamente as normas técnicas de regulamentação a fim de ter em conta, nomeadamente, a inovação e a evolução tecnológica, bem como as disposições do capítulo II do Regulamento (UE) 2022/2554.

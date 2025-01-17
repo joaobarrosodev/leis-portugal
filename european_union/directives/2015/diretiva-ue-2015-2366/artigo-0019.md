@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Utilização de agentes, de sucursais ou de entidades aos quais sejam externalizadas atividades
 
-1. Caso uma instituição de pagamento pretenda prestar serviços de pagamento através de um agente, comunica às autoridades competentes do seu Estado-Membro de origem as seguintes informações:
+1.
+
+Caso uma instituição de pagamento pretenda prestar serviços de pagamento através de um agente, comunica às autoridades competentes do seu Estado-Membro de origem as seguintes informações:
 
 a) O nome e o endereço do agente;
 
@@ -22,7 +24,7 @@ e) Se for caso disso, o código ou o número de identificação único do agente
 
 6. Caso uma instituição de pagamento pretenda externalizar as funções operacionais dos serviços de pagamento, informa desse facto as autoridades competentes do Estado-Membro de origem.
 
-A externalização de funções operacionais importantes, incluindo sistemas informáticos, não pode ser efetuada de modo que prejudique significativamente a qualidade do controlo interno da instituição de pagamento nem a capacidade das autoridades competentes para verificarem e reconstituírem o cumprimento, por parte da instituição de pagamento, de todas as obrigações previstas na presente diretiva.
+A externalização de funções operacionais importantes, incluindo sistemas de TIC, não pode ser efetuada de um modo que prejudique significativamente a qualidade do controlo interno da instituição de pagamento nem a capacidade das autoridades competentes para verificarem e reconstituírem o cumprimento, por parte da instituição de pagamento, de todas as obrigações previstas na presente diretiva.
 
 Para efeitos do segundo parágrafo, uma função operacional é considerada importante se uma anomalia ou falha no seu desempenho prejudicar significativamente o cumprimento continuado, por parte de uma instituição de pagamento, dos requisitos para a sua autorização estabelecidos no presente título, ou as restantes obrigações previstas na presente diretiva, os seus resultados financeiros, a sua solidez ou a continuidade dos seus serviços de pagamento. Os Estados-Membros garantem que, aquando da externalização de funções operacionais importantes, as instituições de pagamento respeitam as seguintes condições:
 

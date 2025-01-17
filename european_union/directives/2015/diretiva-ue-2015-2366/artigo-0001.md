@@ -4,7 +4,7 @@
 
 A presente diretiva estabelece as regras nos termos das quais os Estados-Membros distinguem as seguintes categorias de prestadores de serviços de pagamento:
 
-a) Instituições de crédito, na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0001)), incluindo as suas sucursais, na aceção do ponto 17 do n.º 1 desse artigo, quer a sede dessas sucursais esteja situada na União, quer, nos termos do artigo 47.º da Diretiva 2013/36/UE e do direito nacional, fora da União;
+a) Instituições de crédito, na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0001)), incluindo as suas sucursais, na aceção do ponto 17 do n.º 1 desse artigo, quer a sede dessas sucursais esteja situada na União, quer, nos termos do artigo 47.º da Diretiva 2013/36/UE e do direito nacional, fora da União;
 
 b) Instituições de moeda eletrónica, na aceção do artigo 2.º, ponto 1, da Diretiva 2009/110/CE, incluindo, nos termos do artigo 8.º dessa diretiva e do direito nacional, as suas sucursais, caso essas sucursais estejam situadas na União e a sua sede esteja situada fora da União, na medida em que os serviços de pagamento prestados por essas sucursais estejam associados à emissão de moeda eletrónica;
 

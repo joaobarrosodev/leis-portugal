@@ -84,9 +84,9 @@ b) Se o prestador do serviço de pagamento não tiver, nos termos do direito nac
 
 39) «Sucursal», um estabelecimento distinto da sede que faz parte de uma instituição de pagamento, desprovido de personalidade jurídica e que executa diretamente algumas ou a totalidade das operações inerentes à atividade da instituição de pagamento. Os estabelecimentos de uma instituição de pagamento com sede num Estado-Membro, situados noutro Estado-Membro, são considerados como uma única sucursal;
 
-40) «Grupo», um grupo de empresas ligadas entre si por uma relação a que se refere o artigo 22.º, n.^os^ 1, 2 ou 7, da Diretiva 2013/34/UE, ou de empresas na aceção dos artigos 4.º, 5.º, 6.º e 7.º do Regulamento Delegado (UE) n.º 241/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0002)), ligadas entre si por uma relação a que se refere o artigo 10.º, n.º 1, ou o artigo 113.º, n.º 6 ou n.º 7, do Regulamento (UE) n.º 575/2013;
+40) «Grupo», um grupo de empresas ligadas entre si por uma relação a que se refere o artigo 22.º, n.^os^ 1, 2 ou 7, da Diretiva 2013/34/UE, ou de empresas na aceção dos artigos 4.º, 5.º, 6.º e 7.º do Regulamento Delegado (UE) n.º 241/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0002)), ligadas entre si por uma relação a que se refere o artigo 10.º, n.º 1, ou o artigo 113.º, n.º 6 ou n.º 7, do Regulamento (UE) n.º 575/2013;
 
-41) «Rede de comunicações eletrónicas», uma rede na aceção do artigo 2.º, alínea a), da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0003));
+41) «Rede de comunicações eletrónicas», uma rede na aceção do artigo 2.º, alínea a), da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 42) «Serviço de comunicações eletrónicas», um serviço na aceção do artigo 2.º, alínea c), da Diretiva 2002/21/CE;
 

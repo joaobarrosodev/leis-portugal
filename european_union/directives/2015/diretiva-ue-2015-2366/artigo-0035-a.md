@@ -6,7 +6,7 @@ A título de salvaguarda da estabilidade e integridade dos sistemas de pagamento
 
 a) Uma descrição das medidas tomadas para salvaguardar os fundos dos utilizadores de serviços de pagamentos;
 
-b) Uma descrição dos mecanismos de governação e dos mecanismos de controlo interno para os serviços de pagamentos ou os serviços de moeda eletrónica que tenciona prestar, incluindo os procedimentos administrativos, de gestão de riscos e contabilísticos, da instituição de pagamento ou instituição de moeda eletrónica, bem como uma descrição dos mecanismos para a utilização dos serviços de tecnologias da informação e comunicação da instituição de pagamento ou instituição de moeda eletrónica, relacionados com os artigos 6.º e 7.º do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/b912e736-fbff-11ee-a251-01aa75ed71a1.0019.02/DOC_1#E0009)); e
+b) Uma descrição dos mecanismos de governação e dos mecanismos de controlo interno para os serviços de pagamentos ou os serviços de moeda eletrónica que tenciona prestar, incluindo os procedimentos administrativos, de gestão de riscos e contabilísticos, da instituição de pagamento ou instituição de moeda eletrónica, bem como uma descrição dos mecanismos para a utilização dos serviços de tecnologias da informação e comunicação da instituição de pagamento ou instituição de moeda eletrónica, relacionados com os artigos 6.º e 7.º do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0010)); e
 
 c) Um plano de liquidação em caso de insolvência.
 
