@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-06-28 | REGULAMENTO (UE) 2019/876 |
 | 2022-08-12 | leis-portugal (ato por identificar) |
 | 2024-12-24 | REGULAMENTO (UE) 2024/2987 |
+| 2025-01-17 | REGULAMENTO (UE) 2022/2554 |

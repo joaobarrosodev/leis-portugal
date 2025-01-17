@@ -1,7 +1,5 @@
 ###### Artigo 80.º — Salvaguarda e registo
 
-1. Os repositórios de transações devem garantir a confidencialidade, a integridade e a proteção das informações recebidas nos termos do artigo 9.º.
-
 2. Os repositórios de transações só podem utilizar os dados que recebam nos termos do presente regulamento para fins comerciais se para tal obtiverem o consentimento das contrapartes relevantes.
 
 3. Os repositórios de transações devem registar prontamente as informações recebidas nos termos do artigo 9.º e conservá-las por um período mínimo de 10 anos a contar da cessação dos contratos correspondentes. Devem aplicar procedimentos de registo atempados e eficientes das alterações à informação registada.

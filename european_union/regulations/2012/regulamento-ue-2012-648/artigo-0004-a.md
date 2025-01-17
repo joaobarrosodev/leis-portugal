@@ -25,3 +25,13 @@ a) A uma subestimação sistemática das posições de nenhum dos fundos por ele
 b) A que seja iludida a obrigação de compensação.
 
 As autoridades competentes relevantes da contraparte financeira e das outras entidades do grupo devem estabelecer procedimentos de cooperação para garantir o cálculo efetivo das posições a nível do grupo.
+
+4. A ESMA elabora, após consulta do ESRB e de outras autoridades relevantes, projetos de normas técnicas de regulamentação para especificar o valor dos limiares de compensação aplicáveis às posições agregadas, se necessário, para assegurar a cobertura prudente das contrapartes financeiras sujeitas à obrigação de compensação.
+
+Caso a ESMA, em conformidade com o artigo 10.º, n.º 4-A, reveja os limiares de compensação especificados nos termos do artigo 10.º, n.º 4, primeiro parágrafo, alínea b), deve também rever o limiar de compensação previsto no primeiro parágrafo do presente número.
+
+A ESMA apresenta à Comissão os projetos de normas técnicas de regulamentação a que se refere o primeiro parágrafo até 25 de dezembro de 2025.
+
+A Comissão fica habilitada a completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+5. Para efeitos do presente artigo e do artigo 10.º, entende-se por «posição não compensada» a posição média agregada no final do mês em contratos de derivados OTC nos 12 meses anteriores que não sejam compensados por uma CCP autorizada nos termos do artigo 14.º ou reconhecida nos termos do artigo 25.º.

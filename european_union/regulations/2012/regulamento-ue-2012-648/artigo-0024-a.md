@@ -42,7 +42,7 @@ Nos termos do Estatuto a que se refere o artigo 68.º do Regulamento (UE) n.º 1
 
 7.
 
-[**►M17**](http://publications.europa.eu/resource/celex/32024R2987) Em relação às CCP autorizadas ou que tenham apresentado um pedido de autorização nos termos do artigo 14.º, o Comité de Supervisão das CCP elabora, para efeitos do artigo 23.º-A, as decisões e desempenha as funções atribuídas à ESMA constantes do artigo 23.º-A e das seguintes alíneas:**◄**
+[**►M18**](http://publications.europa.eu/resource/celex/32024R2987) Em relação às CCP autorizadas ou que tenham apresentado um pedido de autorização nos termos do artigo 14.º, o Comité de Supervisão das CCP elabora, para efeitos do artigo 23.º-A, as decisões e desempenha as funções atribuídas à ESMA constantes do artigo 23.º-A e das seguintes alíneas:**◄**
 
 a) Pelo menos anualmente, efetua uma avaliação entre pares das atividades de supervisão de todas as autoridades competentes em relação à autorização e à supervisão de CCPs, nos termos do artigo 30.º do Regulamento (UE) n.º 1095/2010;
 

@@ -1,6 +1,8 @@
 ###### Artigo 56.º — Pedido de registo
 
-1. Para efeitos do artigo 55.º, n.º 1, os repositórios de transações apresentam à ESMA um dos seguintes elementos:
+1.
+
+Para efeitos do artigo 55.º, n.º 1, os repositórios de transações apresentam à ESMA um dos seguintes elementos:
 
 a) Um pedido de registo,
 
@@ -12,7 +14,9 @@ Se o pedido não estiver completo, a ESMA fixa um prazo para a prestação de in
 
 Tendo verificado que o pedido está completo, a ESMA notifica desse facto o repositório de transações.
 
-3. A fim de assegurar uma aplicação coerente do presente artigo, a ESMA elabora projetos de normas técnicas de regulamentação destinadas a especificar o seguinte:
+3.
+
+A fim de assegurar uma aplicação coerente do presente artigo, a ESMA desenvolve projetos de normas técnicas de regulamentação destinadas a especificar os pormenores, que não sejam os relativos aos requisitos relacionados com a gestão do risco associado às TIC, do pedido de registo a que se refere o n.º 1.
 
 a) Os elementos do pedido de registo a que se refere o n.º 1, alínea a);
 
@@ -22,7 +26,9 @@ A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comis
 
 É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-4. A fim de assegurar condições uniformes de aplicação do n.º 1, a ESMA elabora projetos de normas técnicas de execução destinadas a especificar o seguinte:
+4.
+
+A fim de assegurar condições uniformes de aplicação do n.º 1, a ESMA elabora projetos de normas técnicas de execução destinadas a especificar o seguinte:
 
 a) O formato do pedido de registo a que se refere o n.º 1, alínea a),
 

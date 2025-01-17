@@ -6,7 +6,7 @@
 
 Até 17 de junho de 2023 a ESMA apresenta à Comissão um relatório em que avalie o seguinte:
 
-a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0029)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
+a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0030)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
 
 b) O impacto do Regulamento (UE) 2019/834 na qualidade e acessibilidade dos dados comunicados aos repositórios de transações, bem como na qualidade das informações disponibilizadas pelos repositórios de transações;
 
@@ -44,7 +44,7 @@ ii) explicar os objetivos e o funcionamento de tais serviços de redução dos r
 
 iii) avaliar em que medida uma eventual isenção da obrigação de compensação para estes serviços desincentiva a compensação centralizada e pode conduzir as contrapartes a iludirem a obrigação de compensação;
 
-e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0030)).
+e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0031)).
 
 5. A ESMA apresenta anualmente ao Parlamento Europeu, ao Conselho e à Comissão um relatório sobre as sanções aplicadas pelas autoridades competentes, incluindo medidas de supervisão, coimas e sanções pecuniárias.
 
@@ -54,7 +54,7 @@ No prazo de 12 meses a contar da transmissão do relatório a que se refere o pr
 
 7. Até 25 de dezembro de 2026, a ESMA apresenta à Comissão um relatório sobre a possibilidade e viabilidade de exigir a segregação das contas ao longo da cadeia de compensação das contrapartes não financeiras e financeiras. O relatório deve ser acompanhado de uma análise custo-benefício.
 
-8. Até 25 de dezembro de 2026, a ESMA apresenta um relatório ao Parlamento Europeu, ao Conselho e à Comissão sobre a adequação e as implicações do alargamento da definição de CCP a que se refere o artigo 2.º, ponto 1, do presente regulamento a outros mercados para além dos mercados financeiros, como os mercados de mercadorias, incluindo os mercados grossistas de energia, ou os mercados de criptoativos, nos termos do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0031)).
+8. Até 25 de dezembro de 2026, a ESMA apresenta um relatório ao Parlamento Europeu, ao Conselho e à Comissão sobre a adequação e as implicações do alargamento da definição de CCP a que se refere o artigo 2.º, ponto 1, do presente regulamento a outros mercados para além dos mercados financeiros, como os mercados de mercadorias, incluindo os mercados grossistas de energia, ou os mercados de criptoativos, nos termos do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0032)).
 
 9. Até 25 de dezembro de 2026, a Comissão, apresenta ao Parlamento Europeu e ao Conselho um relatório no qual tenha em conta considerações relacionadas com as condições de concorrência e a estabilidade financeira, no que diz respeito ao acesso generalizado aos bancos centrais por parte de CCP da União, sem serem obrigadas a deter uma licença bancária. Nesse contexto, a Comissão deve ter igualmente em conta a situação em jurisdições de países terceiros.
 
@@ -78,7 +78,7 @@ Até 25 de dezembro de 2026, a ESMA, em cooperação com o ESRB, apresenta um re
 
 a) Definir em pormenor a noção de prociclicidade no contexto do artigo 41.º para as margens exigidas por uma CCP e do artigo 46.º para os fatores de desconto aplicados às garantias detidas por uma CCP;
 
-b) Avaliar a forma como as disposições antiprocíclicas do presente regulamento e do Regulamento Delegado da Comissão (UE) n.º 153/2013 ([^32^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0032)) têm sido aplicadas ao longo dos anos e se são necessárias novas medidas para melhorar a utilização dos instrumentos antiprociclicidade;
+b) Avaliar a forma como as disposições antiprocíclicas do presente regulamento e do Regulamento Delegado da Comissão (UE) n.º 153/2013 ([^33^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0033)) têm sido aplicadas ao longo dos anos e se são necessárias novas medidas para melhorar a utilização dos instrumentos antiprociclicidade;
 
 c) Informar sobre a forma como os instrumentos antiprociclicidade podem ou não resultar em aumentos das margens que seriam maiores do que sem a aplicação dos referidos instrumentos, tendo em conta os potenciais acréscimos ou compensações que uma CCP pode aplicar ao abrigo do presente regulamento.
 
@@ -88,7 +88,7 @@ Ao elaborar o relatório, a ESMA deve igualmente avaliar as regras aplicáveis e
 
 Em particular, essa avaliação deve determinar:
 
-a) Se as modificações introduzidas pelo Regulamento (UE) 2024/2987 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0033)) produziram os efeitos pretendidos no que respeita ao aumento da competitividade das CCP da União e à redução da carga regulamentar que lhes é imposta;
+a) Se as modificações introduzidas pelo Regulamento (UE) 2024/2987 do Parlamento Europeu e do Conselho ([^34^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0034)) produziram os efeitos pretendidos no que respeita ao aumento da competitividade das CCP da União e à redução da carga regulamentar que lhes é imposta;
 
 b) Se as modificações introduzidas pelo Regulamento (UE) 2024/2987 reduziram o tempo de colocação no mercado de novos serviços e produtos de compensação, sem afetar negativamente o risco para as CCP, os seus membros compensadores ou os seus clientes;
 

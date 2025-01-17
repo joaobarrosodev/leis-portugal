@@ -6,13 +6,11 @@ Sem prejuízo dos acordos de interoperabilidade ao abrigo do título V ou da con
 
 2. As CCPs devem adotar políticas e procedimentos suficientemente eficazes para garantir o cumprimento do presente regulamento, incluindo o cumprimento pelos respetivos gestores e empregados de todas as respetivas disposições.
 
-3. As CCPs devem manter e utilizar uma estrutura organizativa que garanta a continuidade e o correto funcionamento dos seus serviços e atividades. Para esse efeito, devem pôr em prática sistemas, recursos e procedimentos adequados e proporcionados.
+3. As CCP devem manter e utilizar uma estrutura organizativa que garanta a continuidade e o correto funcionamento dos seus serviços e atividades. Para esse efeito, devem pôr em prática sistemas, recursos e procedimentos adequados e proporcionados, nomeadamente sistemas no domínio das TIC geridos nos termos do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0021)).
 
 4. As CCPs devem manter uma clara separação entre a cadeia hierárquica relativa à informação sobre a área de gestão de riscos e as relativas às outras áreas de atividade.
 
 5. As CCPs devem adotar, aplicar e manter uma política de remunerações que promova uma gestão de riscos sólida e eficaz e que não crie incentivos a padrões de risco menos rigorosos.
-
-6. As CCPs devem manter sistemas informáticos adequados para lidar com a complexidade, variedade e tipo de serviços e atividades desenvolvidos, a fim de assegurar elevados padrões de segurança e a integridade e confidencialidade das informações que detêm.
 
 7. As CCPs devem divulgar pública e gratuitamente os seus mecanismos de governação, as suas regras de funcionamento e os seus critérios de admissão de membros compensadores.
 

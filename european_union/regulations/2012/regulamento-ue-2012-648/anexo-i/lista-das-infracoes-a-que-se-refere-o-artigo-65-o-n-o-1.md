@@ -26,11 +26,9 @@ k) Os repositórios de transações infringem o artigo 78.º, n.º 9, alínea c)
 
 II. Infrações relacionadas com requisitos operacionais:
 
-a) Os repositórios de transações infringem o artigo 79.º, n.º 1, se não assegurarem a identificação das fontes de risco operacional e a limitação desse risco através do desenvolvimento de sistemas, controlos e procedimentos adequados;
+a) Os repositórios de transações infringem o artigo 79.º, n.º 1, se não assegurarem a identificação das fontes de risco operacional ou a limitação desse risco através do desenvolvimento de sistemas, controlos e procedimentos adequados, incluindo sistemas de TIC geridos nos termos do Regulamento (UE) 2022/2554;
 
-b) Os repositórios de transações infringem o artigo 79.º, n.º 2, se não estabelecerem, aplicarem e mantiverem uma política adequada de continuidade das atividades e planos de recuperação em caso de catástrofe destinados a garantir a preservação das suas funções, a recuperação atempada das operações e o cumprimento das suas obrigações;
-
-c) Os repositórios de transações infringem o artigo 80.º, n.º 1, se não assegurarem a confidencialidade, integridade e proteção das informações que recebam ao abrigo do artigo 9.º;
+b) Os repositórios de transações infringem o artigo 79.º, n.º 2, se não estabelecerem, aplicarem ou mantiverem uma política adequada de continuidade das atividades e planos de recuperação em caso de catástrofe estabelecidos nos termos do Regulamento (UE) 2022/2554, destinados a assegurar a manutenção das suas funções, a recuperação atempada das operações e o cumprimento das suas obrigações;
 
 d) Os repositórios de transações infringem o artigo 80.º, n.º 2, se utilizarem para fins comerciais os dados que recebam ao abrigo do presente regulamento sem que para tal tenham obtido o consentimento das contrapartes interessadas;
 

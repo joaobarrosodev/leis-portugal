@@ -54,7 +54,7 @@ A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comis
 
 5.
 
-O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0013)), desde que:
+O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0013)), desde que:
 
 a) No caso das entidades com objeto específico de titularização, a entidade com objeto específico de titularização emita exclusivamente titularizações que preencham os requisitos do artigo 18.º e dos artigos 19.º a 22.º ou dos artigos 23.º a 26.º do Regulamento (UE) 2017/2402 [Regulamento Titularização];
 

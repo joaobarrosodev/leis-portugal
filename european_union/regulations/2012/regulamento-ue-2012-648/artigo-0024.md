@@ -38,7 +38,7 @@ e) As autoridades de resolução pertinentes designadas nos termos do artigo 3.�
 
 f) Qualquer membro do colégio a que se refere o artigo 18.º que ainda não esteja abrangido pelas alíneas a) a d) do presente número.
 
-6. Quando se realize uma reunião ad hoc do Comité de Supervisão das CCP nos termos do n.º 4, o presidente deste comité informa desse facto a EBA, a EIOPA, o ESRB, o Conselho Único de Resolução criado ao abrigo do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0019)) e a Comissão, que são igualmente convidados a participar nessa reunião, a seu pedido.
+6. Quando se realize uma reunião ad hoc do Comité de Supervisão das CCP nos termos do n.º 4, o presidente deste comité informa desse facto a EBA, a EIOPA, o ESRB, o Conselho Único de Resolução criado ao abrigo do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0019)) e a Comissão, que são igualmente convidados a participar nessa reunião, a seu pedido.
 
 Quando se realize uma reunião na sequência de uma situação de emergência prevista no n.º 1, alínea c), o presidente do Comité de Supervisão das CCP convida os bancos centrais emissores pertinentes a participar nessa reunião.
 

@@ -12,13 +12,11 @@ a) Uma CCP de nível 2 infringe o artigo 26.º, n.º 1, se não dispuser de meca
 
 b) Uma CCP de nível 2 infringe o artigo 26.º, n.º 2, se não adotar políticas e procedimentos adequados que sejam suficientemente eficazes para garantir o cumprimento do presente regulamento, incluindo pela respetiva direção e pessoal;
 
-c) Uma CCP de nível 2 infringe o artigo 26.º, n.º 3, se não mantiver ou utilizar uma estrutura organizativa adequada que garanta a continuidade e o correto funcionamento dos seus serviços e das suas atividades ou se não empregar sistemas, recursos ou procedimentos adequados e proporcionados;
+c) Uma CCP de nível 2 infringe o artigo 26.º, n.º 3, se não mantiver ou utilizar uma estrutura organizativa que garanta a continuidade e o correto funcionamento dos seus serviços e das suas atividades ou se não empregar sistemas, recursos ou procedimentos adequados e proporcionados, incluindo sistemas de TIC geridos nos termos do Regulamento (UE) 2022/2554;
 
 d) Uma CCP de nível 2 infringe o artigo 26.º, n.º 4, se não mantiver uma clara separação entre a cadeia hierárquica da gestão de riscos e as relativas às outras áreas de atividade;
 
 e) Uma CCP de nível 2 infringe o artigo 26.º, n.º 5, se não adotar, aplicar ou mantiver uma política de remunerações que promova uma gestão de riscos sólida e eficaz e que não crie incentivos a normas menos rigorosas em matéria de risco;
-
-f) Uma CCP de nível 2 infringe o artigo 26.º, n.º 6, se não mantiver sistemas informáticos adequados para lidar com a complexidade, a diversidade e o tipo de serviços e atividades desenvolvidos, a fim de assegurar elevados padrões de segurança, bem como a integridade e a confidencialidade das informações que detém;
 
 g) Uma CCP de nível 2 infringe o artigo 26.º, n.º 7, se não divulgar pública e gratuitamente os seus mecanismos de governação, as suas regras de funcionamento ou os seus critérios de admissão de membros compensadores;
 
@@ -76,7 +74,7 @@ a-F) Uma CCP de nível 2 infringe o artigo 39.º, n.º 7, se não propuser os di
 
 III. Infrações relacionadas com requisitos operacionais:
 
-a) Uma CCP de nível 2 infringe o artigo 34.º, n.º 1, se não estabelecer, aplicar e mantiver uma política adequada de continuidade das atividades e planos de recuperação em caso de catástrofe destinados a garantir a preservação das suas funções, a recuperação atempada das operações e o cumprimento das suas obrigações, os quais devem prever, no mínimo, a recuperação de todas as transações em curso no momento da perturbação, para permitir que a CCP continue a funcionar de forma fiável e conclua as liquidações nas datas previstas;
+a) Uma CCP de nível 2 infringe o artigo 34.º, n.º 1, se não estabelecer, aplicar ou mantiver uma política adequada de continuidade das atividades e planos de resposta e recuperação estabelecidos nos termos do Regulamento (UE) 2022/2554, destinados a assegurar a preservação das suas funções, a recuperação atempada das operações e o cumprimento das suas obrigações, os quais devem prever, no mínimo, a recuperação de todas as transações em curso no momento da perturbação, para permitir que a CCP continue a funcionar de forma fiável e complete as liquidações nas datas previstas;
 
 b) Uma CCP de nível 2 infringe o artigo 34.º, n.º 2, se não estabelecer, aplicar e mantiver um procedimento adequado com vista a assegurar a liquidação atempada e ordenada ou a transferência dos ativos e das posições dos clientes e dos membros compensadores em caso de revogação da autorização por força de uma decisão tomada nos termos do artigo 25.º;
 

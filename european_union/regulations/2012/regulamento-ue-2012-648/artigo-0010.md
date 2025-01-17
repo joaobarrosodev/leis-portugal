@@ -18,18 +18,26 @@ A contraparte não financeira deve poder demonstrar à autoridade competente rel
 
 3. As contrapartes não financeiras devem incluir no cálculo das posições referidas no n.º 1 todos os contratos de derivados OTC celebrados por elas ou por outras entidades não financeiras do grupo a que pertençam e que não reduzam, de forma objetivamente mensurável, os riscos diretamente relacionados com a atividade comercial ou com a gestão de tesouraria da contraparte não financeira ou do grupo em causa.
 
-4. A fim de assegurar uma aplicação coerente do presente artigo, a ESMA, após consulta da ESRB e outras autoridades relevantes, redige projetos de normas técnicas de regulamentação destinadas a especificar:
+4.
 
-a) Critérios para determinar quais os contratos de derivados OTC que reduzem, de forma objetivamente mensurável, os riscos diretamente relacionados com a atividade comercial ou com a gestão de tesouraria a que se refere o n.º 3; e
+A ESMA elabora, após consulta do ESRB e de outras autoridades relevantes, projetos de normas técnicas de regulamentação que especifiquem:
 
-b) Os valores dos limiares de compensação, que devem ser determinados tendo em conta a relevância sistémica do somatório líquido das posições e exposições de cada contraparte e para cada classe de derivados OTC.
+a) Os critérios para determinar quais são os contratos de derivados OTC que reduzem, de forma objetivamente mensurável, os riscos diretamente relacionados com a atividade comercial ou com a gestão de tesouraria a que se refere o n.º 3;
 
-Após proceder a uma consulta pública, a ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de setembro de 2012.
+b) Os valores dos limiares de compensação para posições não compensadas, que devem ser determinados tendo em conta a metodologia de cálculo estabelecida no n.º 3 do presente artigo e no artigo 4.º-A, n.º 3, a relevância sistémica do somatório das posições e exposições líquidas para cada contraparte e para cada classe de derivados OTC; e
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+c) Os mecanismos que desencadeiam uma revisão dos valores dos limiares de compensação, na sequência de flutuações significativas dos preços na classe subjacente de derivados OTC ou de um aumento significativo dos riscos de estabilidade financeira.
 
-Após consulta do ESRB e de outras autoridades relevantes, a ESMA analisa periodicamente os limiares de compensação a que se refere o primeiro parágrafo, alínea b), e, se for caso disso, tendo nomeadamente em conta a interconexão das contrapartes financeiras, propõe normas técnicas de regulamentação em conformidade com o presente número.
+A ESMA apresenta à Comissão os projetos de normas técnicas de regulamentação a que se refere o primeiro parágrafo até 25 de dezembro de 2025.
 
-Essa análise periódica deve ser acompanhada de um relatório da ESMA nessa matéria.
+A Comissão fica habilitada a completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-5. Cada Estado-Membro designa uma autoridade responsável por garantir o cumprimento da obrigação estabelecida no n.º 1.
+4-A. A ESMA analisa, em consulta com o ESRB, os limiares de compensação a que se refere o n.º 4, primeiro parágrafo, alínea b), do presente artigo e o artigo 4.º-A, n.º 4, tendo em conta, em especial, a interligação das contrapartes financeiras e a necessidade de assegurar uma cobertura prudente das contrapartes financeiras sujeitas à obrigação de compensação. Essa análise deve efetuar-se pelo menos de dois em dois anos e mais cedo se tal se mostrar necessário ou exigido ao abrigo do mecanismo estabelecido nos termos do n.º 4, primeiro parágrafo, alínea c). Na sequência dessa análise, a ESMA pode, nas normas técnicas de regulamentação adotadas nos termos do n.º 4, propor alterações aos limiares especificados no primeiro parágrafo, alínea b), do mesmo número. Ao analisar os limiares de compensação, a ESMA pondera se as classes de derivados OTC relativamente às quais foi fixado um limiar de compensação continuam a ser as classes de derivados OTC pertinentes ou se é necessário introduzir novas classes.
+
+Essa análise periódica deve ser acompanhada de um relatório da ESMA sobre essa matéria.
+
+4-B. As autoridades competentes relevantes da contraparte não financeira e das outras entidades do grupo devem estabelecer procedimentos de cooperação para garantir o cálculo efetivo das posições e avaliar e aferir o nível de exposição nos contratos de derivados OTC a nível do grupo.
+
+5. Cabe ao Estado-Membro designar uma autoridade responsável por assegurar o cumprimento das obrigações das contrapartes não financeiras ao abrigo do presente regulamento. Essa autoridade, em cooperação com as autoridades responsáveis pelas outras entidades do grupo, deve informar a ESMA, pelo menos de dois em dois anos, e com maior frequência se for identificada uma situação de emergência nos termos do artigo 24.º, sobre o resultado da avaliação do nível de exposição em derivados OTC das contrapartes não financeiras pela qual é responsável. A autoridade responsável pela empresa-mãe na União do grupo a que pertence a contraparte não financeira deve comunicar à ESMA, pelo menos de dois em dois anos, o resultado da avaliação do nível de exposição aos derivados OTC do grupo.
+
+Pelo menos de dois em dois anos a partir de 24 de dezembro de 2024, a ESMA apresenta um relatório ao Parlamento Europeu, ao Conselho e à Comissão sobre as atividades das contrapartes não financeiras da União em derivados OTC, identificando domínios em que exista falta de convergência e coerência na aplicação do presente regulamento, bem como riscos potenciais para a estabilidade financeira da União.

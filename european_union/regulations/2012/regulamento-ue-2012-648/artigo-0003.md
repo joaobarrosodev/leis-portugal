@@ -36,7 +36,7 @@ ii) a contraparte não financeira está estabelecida na União ou, se estiver es
 
 Para efeitos do presente artigo, considera-se que as contrapartes estão incluídas no mesmo perímetro de consolidação se ambas as contrapartes preencherem um dos seguintes requisitos:
 
-a) Estiverem incluídas na consolidação de acordo com a Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0010)) ou com as normas internacionais de informação financeira (NIIF) adotadas nos termos do Regulamento (CE) n.º 1606/2002 ou, relativamente a um grupo cuja empresa-mãe tenha sede num país terceiro, de acordo com os princípios contabilísticos geralmente aceites de um país terceiro considerados equivalentes às NIIF nos termos do Regulamento (CE) n.º 1569/2007 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0011)) (ou com as normas contabilísticas de um país terceiro cuja utilização pode ser autorizada nos termos do artigo 4.º deste último regulamento); ou
+a) Estiverem incluídas na consolidação de acordo com a Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0010)) ou com as normas internacionais de informação financeira (NIIF) adotadas nos termos do Regulamento (CE) n.º 1606/2002 ou, relativamente a um grupo cuja empresa-mãe tenha sede num país terceiro, de acordo com os princípios contabilísticos geralmente aceites de um país terceiro considerados equivalentes às NIIF nos termos do Regulamento (CE) n.º 1569/2007 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0011)) (ou com as normas contabilísticas de um país terceiro cuja utilização pode ser autorizada nos termos do artigo 4.º deste último regulamento); ou
 
 b) Estiverem cobertas pela mesma supervisão em base consolidada nos termos da Diretiva 2013/36/UE ou, relativamente a um grupo cuja empresa-mãe tenha sede num país terceiro, pela mesma supervisão em base consolidada pela autoridade competente de um país terceiro verificada como equivalente à regida pelos princípios enunciados no artigo 127.º da referida Diretiva.
 
@@ -44,7 +44,7 @@ b) Estiverem cobertas pela mesma supervisão em base consolidada nos termos da D
 
 Para efeitos do presente artigo, as transações com contrapartes estabelecidas em qualquer dos seguintes países terceiros não podem beneficiar de nenhuma das isenções aplicáveis às transações intragrupo:
 
-a) Quando o país terceiro é um país terceiro de risco elevado, tal como referido no artigo 29.º do Regulamento (UE) 2024/1624 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a302e26a-f390-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0012));
+a) Quando o país terceiro é um país terceiro de risco elevado, tal como referido no artigo 9.º da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/7250100d-0992-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0012));
 
 b) Quando o país terceiro consta da lista do anexo I das conclusões do Conselho sobre a lista revista da UE de jurisdições não cooperantes para efeitos fiscais, na sua versão mais atualizada.
 
