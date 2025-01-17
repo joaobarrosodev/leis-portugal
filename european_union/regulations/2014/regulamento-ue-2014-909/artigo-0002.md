@@ -100,7 +100,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 48) «Relação estreita», uma relação estreita na aceção do artigo 4.º, n.º 1, ponto 35, da Diretiva 2014/65/UE;
 
-49) «Participação qualificada», uma participação direta ou indireta numa CSD que represente, pelo menos, 10 % do capital ou dos direitos de voto, nos termos dos artigos 9.º, 10.º e 11.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f4254a55-32f7-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0001)), ou que permita exercer uma influência significativa sobre a gestão da CSD;
+49) «Participação qualificada», uma participação direta ou indireta numa CSD que represente, pelo menos, 10 % do capital ou dos direitos de voto, nos termos dos artigos 9.º, 10.º e 11.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/5b2ba70c-e880-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0001)), ou que permita exercer uma influência significativa sobre a gestão da CSD;
 
 50) «Liquidação diferida pelo valor líquido», um mecanismo de liquidação ao abrigo do qual as ordens de transferência de fundos ou de valores mobiliários relativas a transações de valores mobiliários dos participantes no sistema de liquidação de valores mobiliários são sujeitas à compensação e, ao abrigo do qual a liquidação dos créditos e obrigações líquidos dos participantes tem lugar no termo de ciclos de liquidação predefinidos, ao longo ou no final do dia útil.
 

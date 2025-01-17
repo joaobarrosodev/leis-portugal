@@ -16,7 +16,7 @@ As CSDs podem cobrar uma comissão comercial razoável pela prestação dos seus
 
 3. As CSDs podem recusar-se a prestar serviços a um emitente. Essa recusa só pode basear-se numa avaliação exaustiva do risco ou no facto de a CSD em causa não prestar os serviços a que se refere o Anexo, Secção A, ponto 1), em relação a valores mobiliários constituídos ao abrigo do direito das sociedades ou de ramo de direito similar do Estado-Membro em causa.
 
-4. Sem prejuízo da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/f4254a55-32f7-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0009)) e da Diretiva 2006/70/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/f4254a55-32f7-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0010)), caso uma CSD recuse a prestação de serviços a um emitente, apresenta por escrito ao emitente requerente a fundamentação dessa recusa.
+4. Sem prejuízo da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/5b2ba70c-e880-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0010)) e da Diretiva 2006/70/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/5b2ba70c-e880-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0011)), caso uma CSD recuse a prestação de serviços a um emitente, apresenta por escrito ao emitente requerente a fundamentação dessa recusa.
 
 Em caso de recusa, o emitente requerente tem direito a apresentar queixa junto da autoridade competente da CSD que lhe recusou o acesso.
 

@@ -8,7 +8,7 @@ As autoridades competentes a que se refere o primeiro parágrafo avaliam periodi
 
 2.
 
-[**►M3**](http://publications.europa.eu/resource/celex/32023R2845) A autoridade competente da CSD, após consulta às autoridades competentes a que se refere o n.º 1 e às autoridades relevantes, analisa e avalia, pelo menos de dois em dois anos, o seguinte:**◄**
+[**►M4**](http://publications.europa.eu/resource/celex/32023R2845) A autoridade competente da CSD, após consulta às autoridades competentes a que se refere o n.º 1 e às autoridades relevantes, analisa e avalia, pelo menos de dois em dois anos, o seguinte:**◄**
 
 a) No caso a que se refere o artigo 54.º, n.º 2, alínea b), se todas as disposições necessárias entre as instituições de crédito designadas e a CSD lhes permitem cumprir as obrigações estabelecidas no presente regulamento;
 

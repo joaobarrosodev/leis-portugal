@@ -4,7 +4,7 @@ A Diretiva 2014/65/UE é alterada do seguinte modo:
 
 1) No artigo 2.º, n.º 1, a alínea o) passa a ter a seguinte redação:
 
-«o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/f4254a55-32f7-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0012));
+«o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/5b2ba70c-e880-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 2) Ao artigo 64.º, n.º 1, é aditado o seguinte número:
 

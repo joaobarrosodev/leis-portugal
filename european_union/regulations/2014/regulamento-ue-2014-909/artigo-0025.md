@@ -18,7 +18,7 @@ c) Foram estabelecidos acordos de cooperação entre a ESMA e as autoridades res
 
 d) Sempre que relevante, a CSD do país terceiro toma as medidas necessárias para que os seus utilizadores possam dar cumprimento ao direito nacional aplicável do Estado-Membro em que a CSD do país terceiro tenciona prestar serviços de CSD, incluindo o direito a que se refere o artigo 49.º, n.º 1, segundo parágrafo, e a adequação dessas medidas foi confirmada pelas autoridades competentes do Estado-Membro em que a CSD do país terceiro tenciona prestar serviços de CSD;
 
-e) A CSD do país terceiro está estabelecida ou autorizada num país terceiro não identificado como país terceiro de risco elevado nos atos delegados adotados nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/f4254a55-32f7-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0005)).
+e) A CSD do país terceiro está estabelecida ou autorizada num país terceiro não identificado como país terceiro de risco elevado nos atos delegados adotados nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/5b2ba70c-e880-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 5.
 

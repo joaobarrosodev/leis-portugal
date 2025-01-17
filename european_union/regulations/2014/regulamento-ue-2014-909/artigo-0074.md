@@ -2,7 +2,7 @@
 
 1.
 
-[**►M3**](http://publications.europa.eu/resource/celex/32023R2845) A ESMA apresenta à Comissão, em cooperação com a EBA, com as autoridades competentes e com as autoridades relevantes, relatórios com uma avaliação das tendências, dos riscos potenciais e das vulnerabilidades dos mercados de serviços abrangidos pelo presente regulamento, apresentando, sempre que necessário, recomendações de medidas preventivas ou corretivas. Esses relatórios incluem uma avaliação do seguinte:**◄**
+[**►M4**](http://publications.europa.eu/resource/celex/32023R2845) A ESMA apresenta à Comissão, em cooperação com a EBA, com as autoridades competentes e com as autoridades relevantes, relatórios com uma avaliação das tendências, dos riscos potenciais e das vulnerabilidades dos mercados de serviços abrangidos pelo presente regulamento, apresentando, sempre que necessário, recomendações de medidas preventivas ou corretivas. Esses relatórios incluem uma avaliação do seguinte:**◄**
 
 a) Eficiência da liquidação no que toca às operações nacionais e transfronteiriças relativamente a cada Estado-Membro, tendo em conta, pelo menos, os seguintes elementos:
 
