@@ -20,7 +20,7 @@ a) A aceitação de riscos cedidos por uma empresa de seguros, por uma empresa d
 
 b) No caso da associação de subscritores designada por Lloyd's, a aceitação de riscos, cedidos por qualquer participante da Lloyd's, por uma empresa de seguros ou de resseguros distinta da associação de subscritores designada por Lloyd's; ou
 
-c) A prestação de cobertura, por uma empresa de resseguros, a uma instituição abrangida pelo âmbito da Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0001));
+c) A prestação de cobertura, por uma empresa de resseguros, a uma instituição abrangida pelo âmbito da Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 8. Estado-Membro de origem:
 
@@ -108,7 +108,7 @@ c) Os riscos classificados nos ramos 3, 8, 9, 10, 13 e 16 da Parte A do anexo I,
 
 i) total do balanço: [**►M10**](http://publications.europa.eu/resource/celex/52021XC1019%2802%29) 6 600 000 EUR**◄**,
 
-ii) montante líquido do volume de negócios, na acepção da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no artigo 54.º, n.º 3, alínea g), do Tratado e relativa às contas anuais de certas formas de sociedades ([^2^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0002)): [**►M10**](http://publications.europa.eu/resource/celex/52021XC1019%2802%29) 13 600 000 EUR**◄**,
+ii) montante líquido do volume de negócios, na acepção da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no artigo 54.º, n.º 3, alínea g), do Tratado e relativa às contas anuais de certas formas de sociedades ([^2^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0002)): [**►M10**](http://publications.europa.eu/resource/celex/52021XC1019%2802%29) 13 600 000 EUR**◄**,
 
 iii) número médio de empregados durante o exercício: 250.
 
@@ -122,7 +122,7 @@ iii) número médio de empregados durante o exercício: 250.
 
 32. Risco de crédito, o risco de perda, ou de evolução desfavorável da situação financeira, decorrente de variações da qualidade de crédito dos emitentes de valores mobiliários, contrapartes e devedores, a que estão expostas as empresas de seguros e de resseguros, sob a forma de risco de incumprimento pela contraparte, risco de spread ou concentrações de risco de mercado;
 
-32-A. «Contraparte central qualificada», uma contraparte central autorizada nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003)) ou reconhecida nos termos do artigo 25.º desse regulamento;
+32-A. «Contraparte central qualificada», uma contraparte central autorizada nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0003)) ou reconhecida nos termos do artigo 25.º desse regulamento;
 
 33. Risco operacional, o risco de perdas resultantes de procedimentos internos inadequados ou deficientes, do pessoal ou dos sistemas, ou ainda de acontecimentos externos;
 
@@ -138,4 +138,4 @@ iii) número médio de empregados durante o exercício: 250.
 
 39. Medida do risco, uma função matemática que faz corresponder um montante pecuniário a determinada distribuição de probabilidades previsional, e que aumenta uniformemente com o nível de exposição ao risco em que assenta essa distribuição;
 
-40. «Agência de notação externa» ou «ECAI», uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0004)) ou um banco central que emita notações de risco isentas da aplicação desse regulamento.
+40. «Agência de notação externa» ou «ECAI», uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0004)) ou um banco central que emita notações de risco isentas da aplicação desse regulamento.

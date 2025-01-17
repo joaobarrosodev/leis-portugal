@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-06-30 | DIRECTIVA 2011/89/UE e mais 8 atos |
 | 2021-10-19 | Aviso relativo à adaptação, de acordo com a inflação, dos montantes estabelecidos na Diretiva 2009/138/CE |
 | 2024-01-09 | DIRETIVA (UE) 2023/2864 |
+| 2025-01-17 | DIRETIVA (UE) 2022/2556 |

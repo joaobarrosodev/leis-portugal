@@ -20,7 +20,7 @@ As autoridades de supervisão podem prolongar a interrupção a que se refere o 
 
 a) Se situar fora da Comunidade ou estiver sujeito a regulamentação não comunitária; ou
 
-b) For uma pessoa singular ou colectiva não sujeita a supervisão nos termos da presente directiva, da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^7^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0007)), ou das Directivas 2004/39/CE ou 2006/48/CE.
+b) For uma pessoa singular ou colectiva não sujeita a supervisão nos termos da presente directiva, da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^8^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0008)), ou das Directivas 2004/39/CE ou 2006/48/CE.
 
 4. Concluída a avaliação e caso decidam opor-se à proposta de aquisição, as autoridades de supervisão informam por escrito o adquirente potencial da sua decisão e das razões que a motivaram no prazo de dois dias úteis e sem ultrapassar o prazo de avaliação. Sem prejuízo da legislação nacional, pode ser facultada ao público, a pedido do adquirente potencial, uma exposição adequada das razões que motivaram a decisão. Tal não impede que um Estado-Membro autorize a autoridade de supervisão a divulgar essa informação sem que o adquirente potencial o solicite.
 

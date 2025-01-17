@@ -1,6 +1,6 @@
 ###### Artigo 304.º-B — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que, sempre que as empresas de seguros ou de resseguros divulguem publicamente quaisquer informações referidas no artigo 51.º, n.º 1, e no artigo 256.º, n.º 1, da presente diretiva, as mesmas transmitam essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0020)).
+1. A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que, sempre que as empresas de seguros ou de resseguros divulguem publicamente quaisquer informações referidas no artigo 51.º, n.º 1, e no artigo 256.º, n.º 1, da presente diretiva, as mesmas transmitam essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0021)).
 
 Os Estados-Membros devem garantir que as informações cumpram os seguintes requisitos:
 

@@ -1144,42 +1144,44 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
+> ([^1^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 222 de 14.8.1978, p. 11.
+> ([^2^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco (JO L 302 de 17.11.2009, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco (JO L 302 de 17.11.2009, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 38.
+> ([^5^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 38.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
+> ([^6^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 375 de 31.12.1985, p. 3.
+> ([^7^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022, relativo à resiliência operacional digital do setor financeiro e que altera os Regulamentos (CE) n.º 1060/2009, (UE) n.º 648/2012, (UE) n.º 600/2014, (UE) n.º 909/2014 e (UE) 2016/1011 (JO L 333 de 27.12.2022, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 309 de 25.11.2005, p. 15.
+> ([^8^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 375 de 31.12.1985, p. 3.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+> ([^9^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 309 de 25.11.2005, p. 15.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico (JO L 331 de 15.12.2010, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 126 de 12.5.1984, p. 20.
+> ([^11^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico (JO L 331 de 15.12.2010, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
+> ([^12^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 126 de 12.5.1984, p. 20.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0013)) JO L 78 de 26.3.1977, p. 17.
+> ([^13^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 331 de 15.12.2010, p. 12.
+> ([^14^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 78 de 26.3.1977, p. 17.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0015)) JO L 331 de 15.12.2010, p. 48.
+> ([^15^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0015)) JO L 331 de 15.12.2010, p. 12.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 331 de 15.12.2010, p. 84.
+> ([^16^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Decisão 2004/9/CE da Comissão, de 5 de novembro de 2003, que institui o Comité Europeu dos Seguros e Pensões Complementares de Reforma (JO L 3 de 7.1.2004, p. 34).
+> ([^17^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0017)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0020)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
+> ([^18^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Decisão 2004/9/CE da Comissão, de 5 de novembro de 2003, que institui o Comité Europeu dos Seguros e Pensões Complementares de Reforma (JO L 3 de 7.1.2004, p. 34).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0021)) JO L 294 de 10.11.2001, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0021)) Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que cria um ponto de acesso único europeu destinado a permitir um acesso centralizado a informações publicamente disponíveis com relevância para os serviços financeiros, os mercados de capitais e a sustentabilidade (JO L, 2023/2859, 20.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2859/oj).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Regulamento (CE) n.º 1435/2003 do Conselho, de 22 de julho de 2003, relativo ao estatuto da Sociedade Cooperativa Europeia (SCE) (JO L 207 de 18.8.2003, p. 1).
+> ([^20^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 294 de 10.11.2001, p. 1.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Regulamento (CE) n.º 1435/2003 do Conselho, de 22 de julho de 2003, relativo ao estatuto da Sociedade Cooperativa Europeia (SCE) (JO L 207 de 18.8.2003, p. 1).

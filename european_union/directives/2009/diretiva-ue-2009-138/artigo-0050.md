@@ -1,12 +1,16 @@
 ###### Artigo 50.º — Atos delegados e normas técnicas de regulamentação
 
-1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 301.º-A, que especifiquem mais pormenorizadamente:
+1.
 
-a) Os elementos dos sistemas referidos nos artigos 41.º, 44.º, 46.º e 47.º, em especial os domínios a abranger pelas políticas das empresas de seguros e de resseguros em matéria de gestão do ativo, do passivo e dos investimentos, conforme referido no artigo 44.º, n.º 2;
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 301.º-A, que especifiquem mais pormenorizadamente:
 
-b) As funções referidas nos artigos 44.º, 46.º, 47.º e 48.º.
+a) Os elementos dos sistemas referidos no artigo 41.º, no artigo 44.º, em particular os domínios enumerados no artigo 44.º, n.º 2, e nos artigos 46.º e 47.º, com exceção dos elementos relativos à gestão do risco associado às tecnologias da informação e da comunicação;
 
-2. A fim de garantir uma harmonização coerente relativamente à presente secção, a EIOPA elabora, sem prejuízo do artigo 301.º-B, projetos de normas técnicas de regulamentação para especificar mais pormenorizadamente:
+b) As funções referidas nos artigos 44.º, 46.º, 47.º e 48.º, com exceção das funções relacionadas com a gestão do risco associado às tecnologias da informação e da comunicação.
+
+2.
+
+A fim de garantir uma harmonização coerente relativamente à presente secção, a EIOPA elabora, sem prejuízo do artigo 301.º-B, projetos de normas técnicas de regulamentação para especificar mais pormenorizadamente:
 
 a) Os requisitos estabelecidos no artigo 42.º e as funções a que se aplicam;
 

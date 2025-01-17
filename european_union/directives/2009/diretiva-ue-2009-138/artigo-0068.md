@@ -14,7 +14,7 @@ ii) os organismos intervenientes na liquidação e em processos de insolvência 
 
 iii) as pessoas encarregadas da revisão legal das contas das empresas de seguros, das empresas de resseguros e de outras instituições financeiras,
 
-iv) autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/7edc8815-af15-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0009)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1) e 2), daquela diretiva;
+iv) autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/bece6669-cd06-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0010)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1) e 2), daquela diretiva;
 
 c) A transmissão, aos órgãos incumbidos da gestão de processos de liquidação forçada ou da gestão de fundos de garantia, das informações necessárias para o exercício das suas funções.
 
