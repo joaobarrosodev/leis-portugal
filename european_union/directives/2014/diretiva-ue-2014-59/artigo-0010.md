@@ -4,7 +4,9 @@
 
 2. Ao elaborar o plano de resolução, a autoridade de resolução identifica todos os impedimentos materiais à resolubilidade e, se necessário e proporcionado, descreve as medidas pertinentes para eliminar esses impedimentos, nos termos do capítulo II do presente título.
 
-3. Os planos de resolução devem ter em conta os cenários relevantes, incluindo a possibilidade de a situação de insolvência ser idiossincrática ou ocorrer em períodos de instabilidade financeira mais generalizada ou de eventos sistémicos. Os planos de resolução não devem pressupor nenhum dos seguintes elementos:
+3.
+
+Os planos de resolução devem ter em conta os cenários relevantes, incluindo a possibilidade de a situação de insolvência ser idiossincrática ou ocorrer em períodos de instabilidade financeira mais generalizada ou de eventos sistémicos. Os planos de resolução não devem pressupor nenhum dos seguintes elementos:
 
 a) Apoio financeiro público extraordinário para além da utilização dos mecanismos de financiamento estabelecidos nos termos do artigo 100.º;
 
@@ -24,13 +26,15 @@ A análise a que se refere o primeiro parágrafo do presente número é realizad
 
 Aquando da fixação dos prazos referidos no n.º 7, alíneas o) e p), do presente artigo, nas circunstâncias a que se refere o terceiro parágrafo do presente número, a autoridade de resolução tem em conta o prazo para o cumprimento do requisito a que se refere o artigo 104.º-B da Diretiva 2013/36/UE.
 
-7. Sem prejuízo do n.º 4, os planos de resolução devem prever opções para a aplicação dos instrumentos e dos poderes de resolução referidos no título IV à instituição. Os planos de resolução devem incluir, se adequado e possível, de forma quantificada:
+7.
+
+Sem prejuízo do n.º 4, os planos de resolução devem prever opções para a aplicação dos instrumentos e dos poderes de resolução referidos no título IV à instituição. Os planos de resolução devem incluir, se adequado e possível, de forma quantificada:
 
 a) Uma síntese dos principais elementos do plano;
 
 b) Uma síntese das alterações significativas na instituição desde a última vez que foram apresentadas informações;
 
-c) Uma demonstração da forma como as funções críticas e as linhas de negócio críticas podem ser jurídica e economicamente separadas, na medida do necessário, de outras funções, a fim de assegurar a sua continuidade após a situação de insolvência da instituição;
+c) Uma demonstração da forma como as funções críticas e as linhas de negócio críticas podem ser jurídica e economicamente separadas, na medida do necessário, de outras funções, a fim de assegurar a continuidade e a resiliência operacional digital em caso de insolvência da instituição;
 
 d) Uma estimativa do calendário para a execução de cada aspeto significativo do plano;
 
@@ -64,7 +68,7 @@ o) Os requisitos a que se referem os artigos 45.º-E e 45.º-F e o prazo para at
 
 p) Caso uma autoridade de resolução aplique o artigo 45.º-B, n.º 4, n.º 5 ou n.º 7, o calendário para a entidade de resolução assegurar o cumprimento em conformidade com o artigo 45.º-M;
 
-q) Uma descrição das operações e dos sistemas essenciais para manter os processos operacionais da instituição em funcionamento contínuo;
+q) Uma descrição das operações e dos sistemas essenciais para manter os processos operacionais da instituição em funcionamento contínuo, incluindo os sistemas de rede e informação a que se refere o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/68f5ccc0-c20c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0009));
 
 r) Se aplicável, as opiniões expressas pela instituição quanto ao plano de resolução.
 
@@ -75,3 +79,5 @@ r) Se aplicável, as opiniões expressas pela instituição quanto ao plano de r
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 3 de julho de 2015.
 
 A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+Nos termos do artigo 10.º do Regulamento (UE) n.º 1093/2010, a EBA revê e, se necessário, atualiza as normas técnicas de regulamentação a fim de ter em conta, nomeadamente, as disposições do capítulo II do Regulamento (UE) 2022/2554.

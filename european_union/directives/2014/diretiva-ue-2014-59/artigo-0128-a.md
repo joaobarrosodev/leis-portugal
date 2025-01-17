@@ -1,6 +1,6 @@
 ###### Artigo 128.º-A — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que, sempre que a entidade relevante torne públicas quaisquer informações referidas no artigo 26.º, n.º 1, e no artigo 45.º-I, n.º 3, da presente diretiva, a mesma transmita essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/06a8f16d-923d-11ef-a130-01aa75ed71a1.0001.02/DOC_1#E0029)).
+1. A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que, sempre que a entidade relevante torne públicas quaisquer informações referidas no artigo 26.º, n.º 1, e no artigo 45.º-I, n.º 3, da presente diretiva, a mesma transmita essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/68f5ccc0-c20c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0030)).
 
 Os Estados-Membros devem garantir que as informações cumpram os seguintes requisitos:
 

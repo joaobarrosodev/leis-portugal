@@ -10,7 +10,9 @@ Na avaliação da resolubilidade de um grupo, as referências a uma instituiçã
 
 3) A existência de mecanismos que disponibilizem o pessoal essencial, as infraestruturas, o financiamento, a liquidez e o capital necessários para apoiar e manter as linhas de negócio críticas e as operações críticas.
 
-4) Em que medida será possível garantir o cumprimento dos acordos de serviço mantidos pela instituição em caso de resolução da instituição.
+4) Em que medida será possível garantir a solidez e o cabal cumprimento dos acordos de serviço, incluindo acordos contratuais relativos à utilização de serviços de TIC, mantidos pela instituição em caso de resolução da mesma.
+
+4-A) A resiliência operacional digital dos sistemas de rede e informação que apoiam as funções críticas e as linhas de negócio críticas da instituição, tendo em conta a notificação de incidentes de caráter severo relacionados com as TIC e os resultados dos testes de resiliência operacional digital realizados ao abrigo do Regulamento (UE) 2022/2554
 
 5) Em que medida o caráter da estrutura de governação da instituição é adequado para gerir e assegurar a conformidade com as políticas internas da instituição no que respeita aos seus acordos de nível de serviço.
 

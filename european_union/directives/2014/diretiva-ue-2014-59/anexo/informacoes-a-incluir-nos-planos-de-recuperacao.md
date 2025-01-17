@@ -32,7 +32,7 @@ Os planos de recuperação devem incluir as seguintes informações:
 
 15) Mecanismos e medidas necessários para manter um acesso continuado às infraestruturas dos mercados financeiros;
 
-16) Mecanismos e medidas necessários para manter o funcionamento continuado dos processos operacionais da instituição, incluindo as infraestruturas e os serviços informáticos;
+16) Mecanismos e medidas necessários para manter o funcionamento continuado dos processos operacionais da instituição, incluindo os sistemas de rede e informação criados e geridos em conformidade com o Regulamento (UE) 2022/2554;
 
 17) Mecanismos preparatórios para facilitar a alienação de ativos ou de linhas de negócio num prazo adequado para o restabelecimento da solidez financeira;
 

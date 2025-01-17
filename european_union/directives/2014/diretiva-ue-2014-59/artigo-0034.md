@@ -26,7 +26,7 @@ i) A medida de resolução é tomada de acordo com as salvaguardas previstas na 
 
 3. Quando aplicarem os instrumentos e exercem os poderes de resolução, os Estados-Membros devem garantir o cumprimento do enquadramento da União para os auxílios estatais, se aplicável.
 
-4. Caso se aplique o instrumento de alienação da atividade, o instrumento de criação de uma instituição de transição ou o instrumento de segregação de ativos a uma instituição ou a uma entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d, considera-se que essa instituição ou essa entidade é objeto de um processo de falência ou de um processo análogo por insolvência para efeitos do artigo 5.º, n.º 1, da Diretiva 2001/23/CE do Conselho ([^9^](http://publications.europa.eu/resource/cellar/06a8f16d-923d-11ef-a130-01aa75ed71a1.0001.02/DOC_1#E0009)).
+4. Caso se aplique o instrumento de alienação da atividade, o instrumento de criação de uma instituição de transição ou o instrumento de segregação de ativos a uma instituição ou a uma entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d, considera-se que essa instituição ou essa entidade é objeto de um processo de falência ou de um processo análogo por insolvência para efeitos do artigo 5.º, n.º 1, da Diretiva 2001/23/CE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/68f5ccc0-c20c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0010)).
 
 5. Quando aplicarem os instrumentos de resolução e exercerem os poderes de resolução, as autoridades de resolução informam e consultam os representantes dos seus trabalhadores, se aplicável.
 

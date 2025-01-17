@@ -28,7 +28,9 @@ As autoridades de resolução podem exigir que as instituições apresentem, par
 
 13) Inventário pormenorizado e descrição dos principais sistemas de informação de gestão utilizados pela instituição, incluindo os destinados à gestão de risco, contabilidade e relatórios financeiros e regulamentares, com uma discriminação das pessoas coletivas, operações críticas e linhas de negócio críticas da instituição;
 
-14) Identificação dos proprietários dos sistemas identificados no ponto 13, acordos de nível de serviço associados e programas, sistemas ou licenças informáticos, incluindo uma discriminação das entidades jurídicas, das operações críticas e das linhas de negócio críticas;
+14) Identificação dos proprietários dos sistemas identificados no ponto 13, acordos de nível de serviço associados e programas, sistemas ou licenças informáticos, incluindo uma discriminação das respetivas entidades jurídicas, das operações críticas e das linhas de negócio críticas, bem como uma identificação dos terceiros prestadores de serviços de TIC críticos, tal como definido no artigo 3.º, ponto 23, do Regulamento (UE) 2022/2554;
+
+14-A) Resultados dos testes de resiliência operacional digital das instituições realizados ao abrigo do Regulamento (UE) 2022/2554;
 
 15) Identificação e discriminação das pessoas coletivas e das interligações e interdependências existentes entre as diferentes pessoas coletivas, tais como:
 
