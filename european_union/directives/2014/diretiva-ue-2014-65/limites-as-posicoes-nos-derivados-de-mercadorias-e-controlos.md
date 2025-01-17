@@ -74,7 +74,7 @@ As autoridades competentes das plataformas de negociação em que são negociado
 
 8.
 
-[**►M11**](http://publications.europa.eu/resource/celex/32024L0790) Os Estados-Membros asseguram que uma empresa de investimento ou um operador de mercado que opere numa plataforma de negociação que negoceie derivados de mercadorias ou derivados de licenças de emissão aplique controlos de gestão de posições, incluindo poderes para a plataforma de negociação:**◄**
+[**►M12**](http://publications.europa.eu/resource/celex/32024L0790) Os Estados-Membros asseguram que uma empresa de investimento ou um operador de mercado que opere numa plataforma de negociação que negoceie derivados de mercadorias ou derivados de licenças de emissão aplique controlos de gestão de posições, incluindo poderes para a plataforma de negociação:**◄**
 
 a) Acompanhar as posições abertas das pessoas;
 
