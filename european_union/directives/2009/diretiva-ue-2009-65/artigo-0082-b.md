@@ -1,6 +1,6 @@
 ###### Artigo 82.º-B
 
-1. A partir de 10 de janeiro de 2028, os Estados-Membros devem garantir que, sempre que as sociedades de investimento e as sociedades gestoras tornem públicas quaisquer informações referidas no artigo 68.º, n.º 1, e no artigo 78.º, n.º 1, da presente diretiva, as sociedades gestoras e as sociedade de investimento transmitam essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/09afe1f7-e09e-11ee-8b2b-01aa75ed71a1.0020.02/DOC_2#E0021)).
+1. A partir de 10 de janeiro de 2028, os Estados-Membros devem garantir que, sempre que as sociedades de investimento e as sociedades gestoras tornem públicas quaisquer informações referidas no artigo 68.º, n.º 1, e no artigo 78.º, n.º 1, da presente diretiva, as sociedades gestoras e as sociedade de investimento transmitam essas informações simultaneamente ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0023)).
 
 Os Estados-Membros devem garantir que as informações cumpram os seguintes requisitos:
 

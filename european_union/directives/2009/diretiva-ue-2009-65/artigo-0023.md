@@ -10,7 +10,7 @@ a) Um banco central nacional;
 
 b) Uma instituição de crédito autorizada nos termos da Diretiva 2013/36/UE; ou
 
-c) Outra entidade jurídica, autorizada pela autoridade competente nos termos do direito do Estado-Membro a exercer a atividade de depositário nos termos da presente diretiva, que esteja sujeita a requisitos de adequação dos fundos próprios não inferiores aos requisitos calculados em função do método escolhido nos termos dos artigos 315.º ou 317.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/09afe1f7-e09e-11ee-8b2b-01aa75ed71a1.0020.02/DOC_2#E0013)), e que possua fundos próprios de montante não inferior ao montante do capital inicial nos termos do artigo 28.º, n.º 2, da Diretiva 2013/36/UE.
+c) Outra entidade jurídica, autorizada pela autoridade competente nos termos do direito do Estado-Membro a exercer a atividade de depositário nos termos da presente diretiva, que esteja sujeita a requisitos de adequação dos fundos próprios não inferiores aos requisitos calculados em função do método escolhido nos termos dos artigos 315.º ou 317.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0015)), e que possua fundos próprios de montante não inferior ao montante do capital inicial nos termos do artigo 28.º, n.º 2, da Diretiva 2013/36/UE.
 
 Uma entidade jurídica referida no primeiro parágrafo alínea c), está sujeita a regulação prudencial e a supervisão contínua, e satisfaz os seguintes requisitos mínimos:
 

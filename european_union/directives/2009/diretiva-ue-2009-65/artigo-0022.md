@@ -26,7 +26,7 @@ O depositário assegura o devido controlo dos fluxos de caixa do OICVM e, nomead
 
 a) Abertas em nome do OICVM da sociedade gestora que atua por conta do OICVM ou do depositário que atua por conta do OICVM;
 
-b) Abertas junto de uma entidade a que se refere o artigo 18.º, n.º 1, alíneas a), b) e c), da Diretiva 2006/73/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/09afe1f7-e09e-11ee-8b2b-01aa75ed71a1.0020.02/DOC_2#E0011)); e
+b) Abertas junto de uma entidade a que se refere o artigo 18.º, n.º 1, alíneas a), b) e c), da Diretiva 2006/73/CE da Comissão ([^13^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0013)); e
 
 c) Mantidas de acordo com os princípios estabelecidos no artigo 16.º da Diretiva 2006/73/CE.
 

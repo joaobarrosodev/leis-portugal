@@ -6,7 +6,7 @@ O Estado-Membro de origem estabelece as normas prudenciais que as sociedades ges
 
 Em especial, e tendo em conta a natureza dos OICVM geridos pela sociedade gestora, as autoridades competentes do Estado-Membro de origem desta última exigem que a mesma:
 
-a) Possua uma boa organização administrativa e contabilística e disponha de mecanismos de controlo e segurança em matéria de tratamento electrónico de dados, bem como de procedimentos de controlo interno adequados, incluindo, em especial, regras relativas às transacções pessoais dos seus empregados ou à detenção ou gestão de investimentos em instrumentos financeiros, para investirem por conta própria e que garantam, pelo menos, que cada transacção em que o OICVM participe possa ser reconstituída quanto à sua origem, às partes nela envolvidas, à sua natureza e ao momento e local em que foi efectuada, e que os activos dos OICVM geridos pela sociedade gestora sejam investidos de acordo com o regulamento de gestão ou os documentos constitutivos e com a legislação em vigor;
+a) Aplique procedimentos administrativos e contabilísticos sólidos e disponha de mecanismos de controlo e segurança em matéria de tratamento eletrónico de dados, incluindo no que toca a sistemas de rede e informação criados e geridos em conformidade com o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0007)), bem como de procedimentos de controlo interno adequados, incluindo, em especial, regras relativas às transações pessoais dos seus empregados ou à detenção ou gestão de investimentos em instrumentos financeiros para investirem por conta própria e que garantam, pelo menos, que cada transação em que o OICVM participe possa ser reconstituída quanto à sua origem, às partes nela envolvidas, à sua natureza e ao momento e local em que foi efetuada, e que os ativos dos OICVM geridos pela sociedade gestora sejam investidos de acordo com o regulamento de gestão do fundo ou com os documentos constitutivos e com a legislação em vigor;
 
 b) Esteja estruturada e organizada por forma a minimizar os riscos de os interesses do OICVM ou dos clientes virem a ser prejudicados por conflitos de interesses entre a sociedade e os seus clientes, entre os seus clientes, entre um dos seus clientes e um OICVM ou entre dois OICVM.
 
@@ -16,11 +16,15 @@ As sociedades gestoras cuja autorização abranja igualmente o serviço de gest�
 
 a) Não podem investir a totalidade ou parte da carteira de um investidor em unidades de participação de um organismo de investimento colectivo sob a sua gestão, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^6^](http://publications.europa.eu/resource/cellar/09afe1f7-e09e-11ee-8b2b-01aa75ed71a1.0020.02/DOC_2#E0006)).
+b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^8^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0008)).
 
 3.
 
-Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas destinadas a especificar os procedimentos e as regras referidos na alínea a) do segundo parágrafo do n.º 1 e as estruturas e requisitos organizativos necessários para minimizar os conflitos de interesses referidos na alínea b) do segundo parágrafo do n.º 1.
+Sem prejuízo do disposto no artigo 116.º, a Comissão adota, através de atos delegados nos termos do artigo 112.º-A, medidas destinadas a especificar:
+
+a) Os procedimentos e mecanismos referidos no n.º 1, segundo parágrafo, alínea a), com exceção dos procedimentos e mecanismos relativos aos sistemas de rede e informação;
+
+b) As estruturas e requisitos organizativos necessários para minimizar os conflitos de interesses referidos no n.º 1, segundo parágrafo, alínea b).
 
 4.
 

@@ -16,7 +16,7 @@ ii) para efeitos do presente número, são consideradas carteiras da sociedade g
 
 — outros organismos de investimento colectivo geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação,
 
-iii) independentemente do montante desses requisitos, os fundos próprios da sociedade gestora nunca podem ser inferiores ao montante prescrito no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/09afe1f7-e09e-11ee-8b2b-01aa75ed71a1.0020.02/DOC_2#E0005));
+iii) independentemente do montante desses requisitos, os fundos próprios da sociedade gestora nunca podem ser inferiores ao montante prescrito no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0006));
 
 b) A direcção efectiva da sociedade gestora for assegurada por pessoas com idoneidade e experiência comprovadas, nomeadamente tendo em conta o tipo de OICVM gerido pela sociedade gestora; para o efeito, as autoridades competentes devem ser imediatamente informadas da identidade destas pessoas e de todas as que lhes vierem a suceder nas suas funções; a orientação da actividade da sociedade gestora deve ser definida por pelo menos duas pessoas que reúnam as condições acima referidas;
 
