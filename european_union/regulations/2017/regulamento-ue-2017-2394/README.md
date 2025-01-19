@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2017-12-27 | Regulamento (UE) 2017/2394 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017 |
 | 2022-01-01 | REGULAMENTO (UE) 2018/302 e mais 2 atos |
+| 2025-01-19 | REGULAMENTO (UE) 2024/3228 |

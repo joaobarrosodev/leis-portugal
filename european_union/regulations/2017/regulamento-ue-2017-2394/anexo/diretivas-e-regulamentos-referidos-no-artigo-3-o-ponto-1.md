@@ -42,8 +42,6 @@
 
 21. Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução alternativa de litígios de consumo, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (Diretiva RAL) (JO L 165 de 18.6.2013, p. 63): artigo 13.º.
 
-22. Regulamento (UE) n.º 524/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução de litígios de consumo em linha, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (Regulamento RLL) (JO L 165 de 18.6.2013, p. 1): artigo 14.º.
-
 23. Diretiva 2014/17/UE do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativa aos contratos de crédito aos consumidores para imóveis de habitação e que altera as Diretivas 2008/48/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010 (JO L 60 de 28.2.2014, p. 34): artigos 10.º, 11.º, 13.º a 18.º e 21.º a 23.º, capítulo 10 e anexos I e II.
 
 24. Diretiva 2014/92/UE do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativa à comparabilidade das comissões relacionadas com as contas de pagamento, à mudança de conta de pagamento e ao acesso a contas de pagamento com características básicas (JO L 257 de 28.8.2014, p. 214): artigos 3.º a 18.º e artigo 20.º, n.º 2.
