@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-03-13 | Diretiva (UE) 2015/413 do Parlamento Europeu e do Conselho, de 11 de março de 2015 |
+| 2025-01-19 | DIRETIVA (UE) 2024/3237 |

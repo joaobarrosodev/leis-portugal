@@ -1,9 +1,5 @@
-###### Artigo 7.º — Proteção de dados
+###### Artigo 7.º — Obrigações adicionais
 
-1. As disposições sobre a proteção de dados constantes da Diretiva 95/46/CE aplicam-se aos dados pessoais tratados ao abrigo da presente diretiva.
+As entidades jurídicas, na sua qualidade de detentoras, proprietários ou utilizadoras finais dos veículos que são objeto do intercâmbio de dados previsto na presente diretiva, têm o direito de obter informações sobre o tratamento dos seus dados.
 
-2. Cada Estado-Membro assegura, nomeadamente, que os dados pessoais tratados ao abrigo da presente diretiva sejam retificados, se forem incorretos, ou apagados ou bloqueados, se tiverem deixado de ser necessários, num prazo adequado e nos termos dos artigos 6.º e 12.º da Diretiva 95/46/CE, e que seja fixado um prazo máximo para a conservação desses dados, nos termos do artigo 6.º dessa diretiva.
-
-Os Estados-Membros asseguram que todos os dados pessoais tratados ao abrigo da presente diretiva sejam utilizados apenas para o objetivo previsto no artigo 1.º da presente diretiva, e que as pessoas em causa tenham os mesmos direitos de informação, de acesso, de retificação, de apagamento e de bloqueio dos dados, de reparação e de recurso judicial, que os consagrados no direito nacional que transpõe as disposições aplicáveis da Diretiva 95/46/CE.
-
-3. As pessoas interessadas têm o direito de ser informadas sobre os dados pessoais registados no Estado-Membro de registo transmitidos ao Estado-Membro da infração, incluindo a data do pedido e a autoridade competente do Estado-Membro da infração.
+Os Estados-Membros devem informar-se mutuamente sobre incidentes de cibersegurança, notificados nos termos do artigo 23.º da Diretiva (UE) 2022/2555 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/e4d47064-0f16-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0017)), sempre que digam respeito a dados armazenados em nuvens virtuais ou em serviços de armazenagem em nuvem virtuais ou físicos.

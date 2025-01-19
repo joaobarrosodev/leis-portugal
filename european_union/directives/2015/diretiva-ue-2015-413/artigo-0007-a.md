@@ -1,0 +1,3 @@
+###### Artigo 7.º-A — Apoio financeiro à cooperação transfronteiriça
+
+A Comissão presta apoio financeiro a iniciativas que contribuam para a cooperação transfronteiriça relativa à aplicação das regras de trânsito relacionadas com a segurança rodoviária na União, em especial o intercâmbio de boas práticas, e para a aplicação de metodologias e técnicas inteligentes de aplicação nos Estados-Membros, que reforçam as capacidades das autoridades de fiscalização. Pode também ser concedido apoio financeiro a campanhas de sensibilização relativas a medidas de aplicação transfronteiriça de regras de trânsito relacionadas com segurança rodoviária e campanhas de informação em toda a União sobre as diferenças entre as legislações nacionais.

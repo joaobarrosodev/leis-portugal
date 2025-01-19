@@ -1,0 +1,9 @@
+###### Artigo 5.º-A — Notificação da infração rodoviária e dos documentos processuais subsequentes
+
+1. A autoridade competente do Estado-Membro da infração envia a notificação da infração rodoviária e os documentos processuais subsequentes às pessoas visadas por correio, correio registado com aviso de receção, correio registado ou por meios eletrónicos de valor equivalente, em conformidade com o capítulo III, secção 7, do Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/e4d47064-0f16-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0015)), em conformidade com o direito do Estado-Membro da infração.
+
+2. A notificação da infração rodoviária endereçada ao detentor, proprietário ou utilizador final do veículo é emitida num prazo máximo de 11 meses após a infração às regras de trânsito relacionadas com a segurança rodoviária, caso as pesquisas automatizadas a que se refere o artigo 4.º, n.º 1, tenham sido bem-sucedidas e a autoridade competente do Estado-Membro da infração tenha determinado a identidade e o endereço do detentor, proprietário ou utilizador final do veículo, com o grau de certeza exigido pelo seu direito nacional.
+
+Caso as pesquisas automatizadas a que se refere o artigo 4.º, n.º 1, não tenham sido bem-sucedidas ou a autoridade competente do Estado-Membro da infração não tenha conseguido determinar a identidade e o endereço do detentor, proprietário ou utilizador final do veículo com o grau de certeza exigido pelo seu direito nacional, a notificação da infração rodoviária deve ser emitida o mais tardar 5 meses após a autoridade competente do Estado-Membro da infração ter obtido essas informações.
+
+3. Os Estados-Membros são incentivados a permitir que as pessoas visadas se liguem remotamente a processos judiciais através de uma ligação vídeo.
