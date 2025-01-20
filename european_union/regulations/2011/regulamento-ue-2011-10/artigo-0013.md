@@ -16,7 +16,7 @@ b) Ser fabricada com substâncias que não constem da lista da União nem da lis
 
 As substâncias que não constam da lista da União nem da lista provisória referidas na alínea b) do n.º 2 não devem pertencer a nenhuma das seguintes categorias:
 
-a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0004));
+a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 b) Substâncias em nanoformas.
 

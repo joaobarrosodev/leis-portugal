@@ -57,15 +57,15 @@ Mais de 30 dias Ver condições específicas
 | 20 °C < T ≤ 40 °C | 40 °C |
 | 40 °C < T ≤ 70 °C | 70 °C |
 | 70 °C < T ≤ 100 °C | 100 °C ou temperatura de refluxo |
-| 100 °C < T ≤ 121 °C | 121 °C [(^*1^)](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0018) |
-| 121 °C < T ≤ 130 °C | 130 °C [(^*1^)](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0018) |
-| 130 °C < T ≤ 150 °C | 150 °C [(^*1^)](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0018) |
-| 150 °C < T < 175 °C | 175 °C [(^*1^)](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0018) |
-| 175 °C < T ≤ 200 °C | 200 °C [(^*1^)](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0018) |
-| T > 200 °C | 225 °C [(^*1^)](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0018) |
+| 100 °C < T ≤ 121 °C | 121 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
+| 121 °C < T ≤ 130 °C | 130 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
+| 130 °C < T ≤ 150 °C | 150 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
+| 150 °C < T < 175 °C | 175 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
+| 175 °C < T ≤ 200 °C | 200 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
+| T > 200 °C | 225 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
 | (^*1^) Esta temperatura só deve ser utilizada para os simuladores alimentares D2 e E. Para aplicações em que o material é aquecido sob pressão, pode testar-se a migração sob pressão à temperatura relevante. No caso dos simuladores alimentares A, B, C e D1, o ensaio pode ser substituído por um ensaio a 100 °C ou à temperatura de refluxo durante um período quatro vezes superior ao selecionado de acordo com as condições constantes do quadro 1. |  |
 
-No caso de tempos de contacto superiores a 30 dias (longo prazo) a uma temperatura igual ou inferior à temperatura ambiente, a amostra deve ser submetida a um ensaio acelerado a temperatura elevada, durante um máximo de 10 dias a 60 °C ([^7^](http://publications.europa.eu/resource/cellar/9c1b843e-5716-11ee-9220-01aa75ed71a1.0009.02/DOC_1#E0019)).
+No caso de tempos de contacto superiores a 30 dias (longo prazo) a uma temperatura igual ou inferior à temperatura ambiente, a amostra deve ser submetida a um ensaio acelerado a temperatura elevada, durante um máximo de 10 dias a 60 °C ([^7^](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0019)).
 
 a) Um ensaio de 10 dias a 20 °C cobre todos os tempos de armazenagem em condições de congelação. Este ensaio pode incluir os processos de congelamento e descongelamento se a rotulagem ou outras instruções assegurarem que não é ultrapassada uma temperatura de 20 °C e que o período total a uma temperatura superior a – 15 °C não excede 1 dia, no total, durante a utilização pretendida previsível do material ou objeto.
 

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-09-23 | REGULAMENTO DE EXECUÇÃO (UE) N. o 321/2011 e mais 14 atos |
 | 2023-08-01 | REGULAMENTO (UE) 2023/1442 |
 | 2023-08-31 | REGULAMENTO (UE) 2023/1627 |
+| 2025-01-20 | REGULAMENTO (UE) 2024/3190 |
