@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-10-27 | Portaria n.º 324/2017 |
+| 2025-01-21 | leis-portugal (ato por identificar) |
