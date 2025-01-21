@@ -8,22 +8,28 @@
 
 4 - São representantes especialistas na área da vinha e do vinho:
 
-a) O Diretor Regional da Agricultura;
+a) O diretor regional com competência em matéria de agricultura;
 
-b) O Diretor Regional do Desenvolvimento Rural;
+b) O diretor regional com competência em matéria de comércio e indústria;
 
-c) O Diretor Regional do Comércio e Indústria;
+c) O diretor regional com competência em matéria de turismo;
 
-d) O Diretor Regional do Turismo;
+d) O diretor regional com competência em matéria de ambiente;
 
 e) Um representante da Federação Agrícola dos Açores;
 
-f) Um representante das cooperativas vitivinícolas da Região Autónoma dos Açores;
+f) Um representante da Adega e Cooperativa Agrícola da Ilha Graciosa;
 
-g) Um representante da Câmara do Comércio e Indústria dos Açores;
+g) Um representante da Adega Cooperativa dos Biscoitos;
 
-h) Um representante das associações de agricultores, ligados à cultura da vinha;
+h) Um representante da Cooperativa Vitivinícola da ilha do Pico;
 
-i) Um representante das associações empresariais não associadas à Câmara do Comércio e Indústria dos Açores.
+i) Um representante de cada uma das três Denominações de Origem;
+
+j) Um representante da Indicação Geográfica Açores;
+
+k) Um representante de produtores regionais de aguardentes e licores de vinhos não-certificados.
 
 5 - O exercício dos cargos do conselho consultivo não é remunerado, sem prejuízo do pagamento de despesas de deslocação e alojamento em termos idênticos aos previstos para os trabalhadores que exerçam funções públicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2025/A - Diário da República n.º 13/2025, Série I de 2025-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2025-904270777), em vigor a partir de 2025-01-21

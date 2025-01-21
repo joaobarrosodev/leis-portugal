@@ -74,7 +74,7 @@ r) Apoiar e assistir tecnicamente o cooperativismo e o associativismo na vitivin
 
 s) Assegurar a genuinidade e a qualidade dos vinhos e das bebidas espirituosas produzidos na Região Autónoma dos Açores, procedendo à colheita das amostras que se mostrem necessárias e à sua análise química e sensorial;
 
-t) Certificar as denominações de origem e indicação geográfica, emitindo certificados de origem, boletins e certificados de análise e selos de garantia, segundo modelos aprovados, de utilização obrigatória;
+t) Certificar as denominações de origem e indicação geográfica, emitindo certificados de origem, boletins e certificados de análise e selos de garantia, segundo modelos aprovados, de utilização obrigatória, bem como emitir certificados de origem para os restantes vinhos que não sejam de denominação de origem e indicação geográfica;
 
 u) Garantir a manutenção dos campos de seleção, com o objetivo de salvaguardar um património genético único e valioso e fornecer material vegetativo com garantia varietal e de melhor qualidade genética e sanitária;
 
@@ -107,3 +107,5 @@ hh) Colaborar com os núcleos museológicos do vinho;
 ii) Promover a recuperação do património genético vitícola regional e tradicional;
 
 jj) Assegurar outras tarefas que sejam cometidas à respetiva responsabilidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2025/A - Diário da República n.º 13/2025, Série I de 2025-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2025-904270777), em vigor a partir de 2025-01-21
