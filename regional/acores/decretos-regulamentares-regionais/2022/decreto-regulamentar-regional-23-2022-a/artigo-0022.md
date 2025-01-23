@@ -12,8 +12,10 @@
 
 6 - O último pedido de pagamento deve ser acompanhado de um relatório final de progresso físico e financeiro da operação, que confirme a execução da operação nos termos aprovados, devendo ser submetido no prazo estabelecido no termo de aceitação, sob pena do seu indeferimento.
 
-7 - A análise e decisão dos pedidos de pagamento são feitas pelo IAMA, IPRA, que, para o efeito, analisa os pedidos e emite parecer do qual resultam o apuramento da despesa elegível e do montante a pagar ao beneficiário, bem como a validação da despesa.
+7 - A análise dos pedidos de pagamento, designadamente as verificações a que se refere o artigo seguinte, é feita pela Direção Regional do Desenvolvimento Rural, que, para o efeito, analisa os pedidos e emite parecer, do qual resultam o apuramento da despesa elegível e do montante a pagar ao beneficiário, bem como a validação da despesa, o qual é enviado ao IAMA, IPRA, a quem compete a decisão dos mesmos.
 
 8 - Os pagamentos dos apoios são efetuados por transferência bancária, pelo IAMA, IPRA, para o IBAN a indicar pelo beneficiário.
 
 9 - Podem ser solicitados aos beneficiários elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta, fundamento para a não aprovação do pedido de pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2025/A - Diário da República n.º 15/2025, Série I de 2025-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2025-904232916), em vigor a partir de 2025-01-23
