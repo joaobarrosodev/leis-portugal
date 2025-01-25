@@ -40,7 +40,7 @@ e) Em 2024 - € 89 128 347;
 
 f) Em 2025 - € 98 258 854;
 
-g) Em 2026 - 124 958 030,04 €;
+g) Em 2026 - (euro) 81 051 000,00;
 
 h) Em 2027 - (euro) 81 089 409,00;
 
@@ -55,3 +55,9 @@ j) Em 2029 - (euro) 74 393 654,00.
 5 - Determinar que o apuramento da compensação anual a transferir pelo Estado para a CP, E. P. E., está sujeito à aplicação de acertos nos termos previstos no contrato de prestação de serviço público.
 
 6 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 13/2025 - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/13-2025-904742815), em vigor a partir de 2025-01-25.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 5/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/5-2024-836161876), com efeitos a partir de 2023-12-11.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 162/2021 - Diário da República n.º 238/2021, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/162-2021-175659855), com efeitos a partir de 2021-11-21.
