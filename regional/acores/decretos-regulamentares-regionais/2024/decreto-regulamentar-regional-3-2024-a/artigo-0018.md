@@ -8,7 +8,7 @@ a) Na ilha de São Miguel:
 
 i) Secretaria-Geral da Presidência;
 
-ii) Centro de Consulta e Estudos Jurídicos do Governo Regional.
+ii) Centro de Consulta e Estudos Técnico-Jurídicos do Governo Regional;
 
 b) Na ilha Terceira, a Direção Regional da Cooperação com o Poder Local.
 
@@ -164,8 +164,10 @@ i) Inspeção Regional do Ambiente;
 
 ii) Serviço Regional de Proteção Civil e Bombeiros dos Açores.
 
-12 - Para efeitos do disposto na subalínea ii) da alínea a) do n.º 1, o Centro de Consulta e Estudos Jurídicos do Governo Regional é dirigido por um diretor, equiparado, para todos os efeitos legais, a cargo de direção superior de 1.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
+12 - Para efeitos do disposto na subalínea ii) da alínea a) do n.º 1, o Centro de Consulta e Estudos Técnico-Jurídicos do Governo Regional é dirigido por um consultor-coordenador, equiparado, para todos os efeitos legais, a cargo de direção superior de 1.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
 
 13 - A Inspeção Administrativa Regional, prevista na subalínea iv) da alínea b) do n.º 3, a Inspeção Regional da Educação e a Inspeção Regional das Atividades Culturais, previstas nas alíneas d) e e) do n.º 5, respetivamente, a Inspeção Regional da Saúde, prevista na subalínea vi) da alínea a) do n.º 6, a Inspeção Regional das Pescas e de Usos Marítimos, prevista na alínea c) do n.º 8, a Inspeção Regional do Turismo, prevista na subalínea v) da alínea a) do n.º 9, a Inspeção Regional das Atividades Económicas e a Inspeção Regional do Trabalho, previstas nas alíneas d) e e) do n.º 10, respetivamente, e a Inspeção Regional do Ambiente prevista na subalínea i) da alínea b) do n.º 11, são dirigidas por inspetores regionais, cargos equiparados, para todos os efeitos legais, a cargo de direção superior de 2.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
 
 14 - Os diretores regionais, subdiretores regionais, secretáriogeral, inspetores regionais e demais cargos equiparados ao cargo de direção superior de 1.º ou 2.º graus referidos na subalínea i) da alínea a) do n.º 1 e nos n.<sup>os </sup>12 e 13 são nomeados nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
