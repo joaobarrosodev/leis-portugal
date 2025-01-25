@@ -39,3 +39,5 @@ q) Promover, coordenar e assegurar a execução de medidas e ações em matéria
 r) Promover, definir, coordenar e assegurar a elaboração de um plano para a execução de medidas e ações em matéria de preservação da segurança de pessoas e bens nos Palácios da PGR, nomeadamente quanto às condições de acesso público, funcional e das regras inerentes à visitação dos mesmos;
 
 s) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

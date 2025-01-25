@@ -31,3 +31,5 @@ m) Comunicações, transição digital e desenvolvimento e promoção da socieda
 n) Promoção do estudo, investigação e divulgação do adquirido autonómico, privilegiando a promoção da história dos Açores, da açorianidade e da construção autonómica, mediante disponibilização em plataforma digital;
 
 o) Coordenação dos assuntos relacionados com projetos e programas relativos ao Espaço.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

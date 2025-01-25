@@ -19,3 +19,5 @@ g) Exercer as demais competências que lhe sejam cometidas por lei e por outros 
 2 - Para a prossecução das competências genericamente referidas no número anterior, e quando o caráter multidisciplinar das atividades a desenvolver o justifique, podem ser criados grupos de trabalho constituídos por trabalhadores afetos à DRCPL.
 
 3 - O diretor regional a que se refere o n.º 3 do artigo anterior pode, nos termos da legislação aplicável, delegar competências nos dirigentes da DRCPL.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

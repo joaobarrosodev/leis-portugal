@@ -51,3 +51,5 @@ w) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 2 - A DSAAL é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
 3 - A DSAAL integra a Divisão de Projetos e Finanças Locais.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

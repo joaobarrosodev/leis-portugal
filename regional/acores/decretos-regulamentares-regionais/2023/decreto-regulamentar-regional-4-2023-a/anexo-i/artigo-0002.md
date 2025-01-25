@@ -27,3 +27,5 @@ k) Exercer as demais competências que lhe sejam cometidas por lei e por outros 
 2 - O Presidente do Governo pode delegar as competências que julgar convenientes, com faculdade de subdelegação, no chefe do respetivo gabinete, nos assessores do seu gabinete e, também, nos responsáveis pelos diversos serviços integrados na PGR, designadamente quanto à competência para a prática de atos correntes de administração ordinária ou outros que entenda por convenientes, com fundamento no princípio da boa administração.
 
 3 - Sem prejuízo do disposto no número anterior, o Presidente do Governo pode delegar no Subsecretário Regional da Presidência as competências que julgar convenientes.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

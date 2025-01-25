@@ -24,7 +24,7 @@ h) Emitir parecer sobre a remessa de informação e documentação dos serviços
 
 i) Emitir parecer e apoiar tecnicamente os departamentos do Governo Regional na elaboração das propostas de diplomas relativos aos prazos de conservação dos documentos administrativos e destino final da informação e documentação, bem como a sua integração nos respetivos serviços centralizados;
 
-j) Definir, promover e apoiar a formação dos recursos humanos afetos aos arquivos regionais, em colaboração com o departamento do Governo Regional com competências em matéria de formação;
+j) Definir, promover e apoiar a formação dos recursos humanos afetos aos arquivos na administração pública regional autónoma, em colaboração com o departamento do Governo Regional com competências em matéria de formação;
 
 k) Emitir parecer, sempre que solicitado, sobre a alteração de suporte, nomeadamente a microfilmagem e a digitalização;
 
@@ -47,3 +47,7 @@ d) Dirigir os recursos humanos afetos ao CCID-GR;
 e) Coordenar, por inerência do cargo, a Comissão Coordenadora para os Arquivos da Região Autónoma dos Açores, a que se refere o artigo 5.º do presente diploma;
 
 f) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
+> Alterado pelo/a [Declaração de Retificação n.º 1/2023/A - Diário da República n.º 54/2023, Série I de 2023-03-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-2023-210588088), produz efeitos a partir de 2023-02-15

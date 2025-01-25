@@ -37,3 +37,5 @@ e) Técnico de informática, a recrutar de entre detentores do 12.º ano de esco
 8 - Sem prejuízo da definição de períodos mínimos de permanência nos serviços a estabelecer pelo diretor, os consultores do CCEJ-GR estão isentos do cumprimento de horário de trabalho, não lhes correspondendo por isso qualquer remuneração por trabalho suplementar.
 
 9 - Aos técnicos de informática previstos na alínea e) do n.º 1 é aplicável, com as necessárias adaptações o disposto nos n.os 4 e seguintes.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

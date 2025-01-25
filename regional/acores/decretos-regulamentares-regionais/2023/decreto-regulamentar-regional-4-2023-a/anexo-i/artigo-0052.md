@@ -53,3 +53,5 @@ t) Assegurar as condições necessárias à participação da Região Autónoma 
 u) Promover, em articulação com o Presidente do Governo, a criação da Entidade Espacial Regional para gerir as atividades espaciais na Região Autónoma dos Açores;
 
 v) Exercer as demais competências que lhe sejam expressamente cometidas pelo Presidente do Governo ou pelo Conselho do Governo Regional.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

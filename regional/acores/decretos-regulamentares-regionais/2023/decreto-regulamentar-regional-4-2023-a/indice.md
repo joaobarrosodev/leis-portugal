@@ -18,9 +18,13 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Orgânica da Presidência do Governo Regional](anexo-i/anexo.md)
 
 ### Capítulo I — Missão, atribuições e competências
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 1.º — Missão e atribuições](anexo-i/artigo-0001.md)
 
@@ -28,7 +32,11 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
 #### Secção I — Serviços e organismos
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 3.º — Estrutura](anexo-i/artigo-0003.md)
 
@@ -36,11 +44,17 @@
 
 #### Secção II — Órgãos consultivos
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
 [Artigo 5.º — Comissão Coordenadora para os Arquivos da Região Autónoma dos Açores](anexo-i/artigo-0005.md)
 
 #### Secção III — Serviços Executivos
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
 ##### Subsecção I — Secretaria-Geral da Presidência
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 6.º — Missão](anexo-i/artigo-0006.md)
 
@@ -70,6 +84,8 @@
 
 ##### Subsecção II — Centro de Consulta e Estudos Jurídicos do Governo Regional
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
 [Artigo 19.º — Natureza, missão e estrutura](anexo-i/artigo-0019.md)
 
 [Artigo 20.º — Competências do Centro de Consulta e Estudos Jurídicos do Governo Regional](anexo-i/artigo-0020.md)
@@ -77,6 +93,8 @@
 [Artigo 21.º — Diretor do CCEJ-GR](anexo-i/artigo-0021.md)
 
 ##### Subsecção III — Direção Regional da Cooperação com o Poder Local
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 22.º — Natureza e missão](anexo-i/artigo-0022.md)
 
@@ -91,6 +109,8 @@
 [Artigo 27.º — Secção de Apoio Administrativo](anexo-i/artigo-0027.md)
 
 ##### Subsecção IV — Direção Regional das Comunidades
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 28.º — Natureza e missão](anexo-i/artigo-0028.md)
 
@@ -109,6 +129,8 @@
 [Artigo 35.º — Secção de Contabilidade e Património](anexo-i/artigo-0035.md)
 
 ##### Subsecção V — Direção Regional das Comunicações e da Transição Digital
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 36.º — Missão e competências](anexo-i/artigo-0036.md)
 
@@ -142,9 +164,13 @@
 
 #### Secção IV — Centro de Ciências da Informação e Documentação do Governo Regional
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
 [Artigo 51.º — Natureza, missão e competências](anexo-i/artigo-0051.md)
 
 #### Secção V — Subsecretário Regional da Presidência
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 52.º — Missão, atribuições e competências](anexo-i/artigo-0052.md)
 
@@ -156,11 +182,15 @@
 
 ### Capítulo III — Modelo de funcionamento
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
 [Artigo 56.º — Planeamento e articulação de atividades](anexo-i/artigo-0056.md)
 
 [Artigo 57.º — Atividades comuns](anexo-i/artigo-0057.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
 
 [Artigo 58.º — Consultores do CCEJ-GR](anexo-i/artigo-0058.md)
 

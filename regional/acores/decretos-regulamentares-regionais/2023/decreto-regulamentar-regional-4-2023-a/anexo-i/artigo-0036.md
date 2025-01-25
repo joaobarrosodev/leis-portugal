@@ -35,3 +35,5 @@ o) Promover a articulação e cooperação com a Autoridade Nacional das Comunic
 p) Emitir parecer e participar na regulamentação e no processo de licenciamento no sector das telecomunicações, dos serviços postais, da cibersegurança e da transição digital.
 
 2 - A DRCTD é dirigida por um diretor regional, cargo de direção superior de 1.º grau.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

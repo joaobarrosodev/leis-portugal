@@ -35,3 +35,5 @@ m) Exercer as demais competências que lhe sejam conferidas por lei ou por regul
 4 - As competências do diretor do CCEJ-GR são suscetíveis de delegação num consultor, com exceção do disposto nas alíneas b), c), d) e i) do número anterior.
 
 5 - Nos casos de ausência, falta ou impedimento do diretor do CCEJ-GR, cabe ao consultor mais antigo em funções, ou outro por aquele designado, agir no exercício da sua competência.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

@@ -6,4 +6,8 @@
 
 3 - Na dependência do CCEJ-GR funciona o Centro de Edição do Jornal Oficial, doravante designado por CEJO.
 
-4 - O CCEJ-GR funciona na direta dependência do Gabinete do Presidente do Governo.
+4 - O CCEJ-GR tem sede na ilha de São Miguel, funciona na direta dependência do Gabinete do Presidente do Governo, podendo ter serviços desconcentrados nas ilhas Terceira e Faial.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
+
+> Alterado pelo/a [Declaração de Retificação n.º 1/2023/A - Diário da República n.º 54/2023, Série I de 2023-03-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-2023-210588088), produz efeitos a partir de 2023-02-15

@@ -17,3 +17,5 @@ b) Considerar o tempo de serviço prestado no CCEJ-GR enquanto consultor, para t
 c) Retomar, ao cessar a comissão de serviço enquanto consultor do CCEJ-GR, automaticamente as funções que exercia à data da designação, sem prejuízo do disposto na lei quanto à reorganização de serviços, quando aplicável.
 
 6 - Para efeitos do disposto no número anterior, a avaliação do desempenho, com efeitos na carreira de origem, dos trabalhadores em funções públicas, designados em comissão de serviço consultores do CCEJ-GR, é efetuada nos mesmos moldes dos cargos dirigentes, também designados em comissão de serviço, sendo realizada nos termos do disposto nos n.os 5 a 7 do artigo 42.º e do artigo 43.º do Decreto Legislativo Regional n.º 17/2009/A, de 14 de outubro, na redação que lhe foi conferida pelo Decreto Legislativo Regional n.º 13/2019/A, de 7 de junho.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25

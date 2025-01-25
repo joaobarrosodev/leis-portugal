@@ -31,3 +31,5 @@ l) Apoiar técnica e administrativamente a coordenação de projetos e programas
 m) Apoiar a definição das principais opções políticas em matéria de relações externas, ao nível orçamental, bem como assegurar a articulação entre os instrumentos de planeamento, de previsão e de reporte.
 
 3 - A DSAEE é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 6/2025/A - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2025-904742818), em vigor a partir de 2025-01-25
