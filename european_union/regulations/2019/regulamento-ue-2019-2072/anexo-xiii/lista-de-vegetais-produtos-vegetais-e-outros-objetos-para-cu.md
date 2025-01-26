@@ -36,7 +36,7 @@ ex 4407 99 Madeira de não coníferas [com exceção de madeiras tropicais, de c
 
 — *Oryza sativa* L.
 
-6. Sementes, cuja circulação é efetuada no âmbito de aplicação da Diretiva 2002/55/CE e para as quais foram indicados RNQP específicos na lista do anexo IV, em conformidade com o disposto no artigo 37.º, n.º 2, do Regulamento (EU) 2016/2031, de:
+6. Sementes, cuja circulação é efetuada no âmbito de aplicação da Diretiva 2002/55/CE e para as quais foram indicados RNQP específicos na lista do anexo IV, em conformidade com o disposto no artigo 37.º, n.º 2, do Regulamento (UE) 2016/2031, de:
 
 — *Allium cepa* L.,
 
@@ -50,7 +50,7 @@ ex 4407 99 Madeira de não coníferas [com exceção de madeiras tropicais, de c
 
 — *Pisum sativum* L.,
 
-— *Solanum lycopersicum* L.,
+— *Solanum lycopersicum* L. e seus híbridos,
 
 — *Vicia faba* L.
 

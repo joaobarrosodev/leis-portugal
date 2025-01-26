@@ -22,5 +22,8 @@
 | *Leek yellow stripe virus* [LYSV00] | *Allium sativum* L. | 1 % |
 | *Onion yellow dwarf virus* [OYDV00] | *Allium cepa* L., *Allium sativum* L. | 1 % |
 | *Potato spindle tuber viroid* [PSTVD0] | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R2970) |  |  |
+| Vírus do fruto rugoso castanho do tomateiro (ToBRFV) | *Solanum lycopersicum* L. e seus híbridos *Capsicum annuum* L., com exceção dos vegetais para plantação pertencentes a uma variedade reconhecidamente resistente ao ToBRFV | 0 % |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | *Tomato spotted wilt tospovirus* [TSWV00] | *Capsicum annuum* L., *Lactuca sativa* L., *Solanum lycopersicum* L., *Solanum melongena* L. | 0 % |
 | *Tomato yellow leaf curl virus* [TYLCV0] | *Solanum lycopersicum* L. | 0 % |

@@ -51,6 +51,9 @@
 | *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley [DEUTTR] | Vegetais para plantação, com exceção de sementes *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. e seus híbridos | 0 % |
 | *Podosphaera aphanis* (Wallroth) Braun & Takamatsu [PODOAP] | *Fragaria* L. | 0 % |
 | *Podosphaera mors-uvae* (Schweinitz) Braun & Takamatsu [SPHRMU] | *Ribes* L. | 0 % |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R2004) |  |  |
+| *Pucciniastrum minimum* (Schweinitz) Arthur [THEKMI] | *Vaccinium* L., com exceção de pólen e de sementes | 0 % |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | *Rhizoctonia fragariae* Hussain & W.E.McKeen [RHIZFR] | *Fragaria* L. | 0 % |
 | *Rosellinia necatrix* Prillieux [ROSLNE] | *Pistacia vera* L. | 0 % |
 | *Sclerophora pallida* Yao & Spooner [SKLPPA] | *Cydonia oblonga* Mill., *Malus* Mill., *Pyrus* L. | 0 % |
@@ -139,7 +142,8 @@
 | *Clover phyllody phytoplasma* [PHYP03] | *Fragaria* L. | 0 % |
 | *Cranberry false blossom phytoplasma* [PHYPFB] | *Vaccinium* L. | 0 % |
 | *Cucumber mosaic virus* [CMV000] | *Ribes* L., *Rubus* L. | 0 % |
-| Doença do mosaico da figueira [FGM000] | *Ficus carica* L. | 0 % |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R2004) ————— |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | Alterações dos frutos: frutos atrofiados [APCF00], frutos enrugados [APGC00], frutos irregulares (Ben Davis), casca rugosa [APRSK0], rachaduras-estrela, anéis castanho-avermelhados [APLP00], verrugas castanho-avermelhadas | *Malus* Mill. | 0 % |
 | *Gooseberry vein banding associated virus* [GOVB00] | *Ribes* L. | 0 % |
 | *Hop stunt viroid* [HSVD00] | *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. | 0 % |
@@ -169,4 +173,10 @@
 | *Strawberry mottle virus* [SMOV00] | *Fragaria* L. | 0 % |
 | *Strawberry multiplier disease phytoplasma* [PHYP75] | *Fragaria* L. | 0 % |
 | *Strawberry vein banding virus* [SVBV00] | Vegetais para plantação, com exceção de sementes *Fragaria* L. | 0 % |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R2004) |  |  |
+| *Tobacco ringspot virus* [TRSV00] | Vegetais para plantação, com exceção de pólen e de sementes *Vaccinium* L. | 0 % |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | *Tomato black ring virus* [TBRV00] | Vegetais para plantação, com exceção de sementes *Fragaria* L., *Prunus avium* L., *Prunus cerasus* L., *Rubus* L. | 0 % |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R2004) |  |  |
+| *Tomato ringspot virus* [TORSV0] | Vegetais para plantação, com exceção de pólen e de sementes *Malus* Mill.; *Prunus* L. e *Vaccinium* L. Vegetais para plantação, com exceção de pólen *Rubus* L. | 0 % |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |

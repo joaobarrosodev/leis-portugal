@@ -24,3 +24,6 @@
 | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiares relativos a sementes de espécies hortícolas |
 | *Pepino mosaic virus* [PEPMV0] | *Solanum lycopersicum* L. | 0 % |
 | *Potato spindle tuber viroid* [PSTVD0] | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R2970) |  |  |
+| Vírus do fruto rugoso castanho do tomateiro (ToBRFV) | *Solanum lycopersicum* L. e seus híbridos *Capsicum annuum* L., com exceção das sementes pertencentes a uma variedade reconhecidamente resistente ao ToBRFV | 0 % |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |

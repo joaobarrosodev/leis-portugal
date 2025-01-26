@@ -69,6 +69,12 @@ a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Di
 
 b) A tolerância estabelecida para as sementes não é excedida com base em testes laboratoriais de uma amostra representativa.
 
+(4.1) Medidas relativas às sementes de *Glycine max* (L.) Merr. para impedir a presença de *Tobacco ringspot virus*:
+
+a) As sementes de *Glycine max* (L.) Merr. são originárias de áreas reconhecidas como indemnes de *Tobacco ringspot virus*;
+
+b) O sítio de produção foi sujeito a, pelo menos, duas inspeções de campo durante a estação vegetativa em alturas adequadas para a deteção de sintomas de infeção por *Tobacco ringspot virus*, e todos os vegetais sintomáticos foram removidos e destruídos imediatamente após a inspeção e, na inspeção final, não foram encontrados vegetais com sintomas de *Tobacco ringspot virus*.
+
 (5) Medidas relativas às sementes de *Linum usitatissimum* L. para impedir a presença de *Alternaria linicola*
 
 a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Alternaria linicola*;
