@@ -4,7 +4,7 @@ O Regulamento (UE) 2019/816 é alterado do seguinte modo:
 
 1) No artigo 1.º é inserida a seguinte alínea:
 
-«c) As condições em que o ECRIS-TCN contribui para facilitar e apoiar a identificação correta das pessoas registadas no ECRIS-TCN nas condições e para efeitos do artigo 20.º do Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/75844125-2da5-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0015)), através do armazenamento dados de identificação, documentos de viagem e dados biométricos no CIR.
+«c) As condições em que o ECRIS-TCN contribui para facilitar e apoiar a identificação correta das pessoas registadas no ECRIS-TCN nas condições e para efeitos do artigo 20.º do Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/b0504e20-ee4d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0016)), através do armazenamento dados de identificação, documentos de viagem e dados biométricos no CIR.
 
 2) O artigo 2.º passa a ter a seguinte redação:
 

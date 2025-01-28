@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto
 
-1. O presente regulamento, juntamente com o Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/75844125-2da5-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0001)), estabelece um regime destinado a assegurar a interoperabilidade entre o Sistema de Entrada/Saída (SES), o Sistema de Informação sobre Vistos (VIS), o Sistema Europeu de Informação e Autorização de Viagem (ETIAS), o Eurodac, o Sistema de Informação Schengen (SIS) e o Sistema Europeu de Informação sobre os Registos Criminais de nacionais de países terceiros (ECRIS-TCN).
+1. O presente regulamento, juntamente com o Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b0504e20-ee4d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0001)), estabelece um regime destinado a assegurar a interoperabilidade entre o Sistema de Entrada/Saída (SES), o Sistema de Informação sobre Vistos (VIS), o Sistema Europeu de Informação e Autorização de Viagem (ETIAS), o Eurodac, o Sistema de Informação Schengen (SIS) e o Sistema Europeu de Informação sobre os Registos Criminais de nacionais de países terceiros (ECRIS-TCN).
 
 2.
 

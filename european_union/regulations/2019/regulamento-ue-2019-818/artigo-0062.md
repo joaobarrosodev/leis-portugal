@@ -30,7 +30,7 @@ c) Período de tempo durante o qual uma ligação amarela e vermelha permaneceu 
 
 Os dados não podem permitir a identificação de pessoas.
 
-4. O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, deve ter acesso ao sistema para consultar os dados referidos nos n.^os^ 1, 2 e 3, do presente artigo, para efeitos de realização de análises de risco e avaliações da vulnerabilidade, tal como referido nos artigos 11.º e 13.º do Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/75844125-2da5-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0016)).
+4. O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, deve ter acesso ao sistema para consultar os dados referidos nos n.^os^ 1, 2 e 3, do presente artigo, para efeitos de realização de análises de risco e avaliações da vulnerabilidade, tal como referido nos artigos 11.º e 13.º do Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/b0504e20-ee4d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0017)).
 
 5. O pessoal devidamente autorizado da Europol tem acesso ao sistema para consultar os dados a que se referem os n.^os^ 2 e 3, do presente artigo, para efeitos de realização de análises estratégicas, temáticas e operacionais referidas no artigo 18.º, n.º 2, alíneas b) e c), do Regulamento (UE) 2016/794.
 

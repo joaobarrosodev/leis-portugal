@@ -12,6 +12,6 @@ b) Um canal de comunicação seguro entre o ESP, os Estados-Membros e as agênci
 
 c) Uma infraestrutura de comunicação segura entre o ESP e o SES, o VIS, o ETIAS, o Eurodac, o SIS Central, o ECRIS-TCN, os dados da Europol e as bases de dados da Interpol, bem como entre o ESP e as infraestruturas centrais do CIR e do MID;
 
-d) Uma infraestrutura de comunicação segura entre o ESP e o encaminhador criado pelo Regulamento (UE) 2024/982 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/75844125-2da5-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0007)).
+d) Uma infraestrutura de comunicação segura entre o ESP e o encaminhador criado pelo Regulamento (UE) 2024/982 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/b0504e20-ee4d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0007)).
 
 3. A eu-LISA deve desenvolver o ESP, ficando responsável pela sua gestão técnica.
