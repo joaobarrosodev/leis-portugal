@@ -1,4 +1,4 @@
-###### Artigo 102.º — Boletins de voto
+###### Artigo 102.º — Boletins de voto e matrizes em braille
 
 1 - Os boletins de voto são de forma rectangular, com as dimensões apropriadas para nele caber a indicação de todas as listas submetidas à votação e são impressos em papel branco, liso e não transparente.
 
@@ -6,10 +6,14 @@
 
 3 - Na linha correspondente a cada partido ou coligação figura um quadrado em branco, que o eleitor preencherá com uma cruz para assinalar a sua escolha.
 
-4 - A impressão dos boletins de voto é encargo do Estado, através do Representante da República na Região Autónoma da Madeira, competindo a sua execução à Imprensa Nacional-Casa da Moeda, S. A.
+4 - São elaboradas matrizes em braille dos boletins de voto, em tudo idênticas a estes e com os espaços correspondentes aos quadrados das listas concorrentes.
 
-5 - O Representante da República na Região Autónoma da Madeira remete a cada presidente da câmara os boletins de voto, para que este cumpra o preceituado no n.º 2 do artigo 56.º
+5 - A impressão dos boletins de voto e a elaboração das matrizes em braille constitui encargo do Estado, através do Representante da República na Região Autónoma da Madeira, competindo a execução dos primeiros à Imprensa Nacional-Casa da Moeda, S. A.
 
-6 - O número de boletins de voto remetidos, em sobrescrito lacrado e fechado, é igual ao número de eleitores inscritos na assembleia ou secção de voto mais 20%.
+6 - O Representante da República na Região Autónoma da Madeira remete a cada presidente da câmara municipal os boletins de voto e as matrizes em braille para que este cumpra o preceituado no n.º 2 do artigo 56.º
 
-7 - O presidente da câmara e os presidentes das assembleias ou secções de voto prestam contas ao Representante da República na Região Autónoma da Madeira dos boletins de voto que tiverem recebido, devendo os presidentes das assembleias ou secções de voto devolver-lhe, no dia seguinte ao da eleição, os boletins não utilizados e os boletins deteriorados ou inutilizados pelos eleitores.
+7 - Os boletins de voto, em número igual ao dos eleitores inscritos na assembleia ou secção de voto mais 10 %, bem como as respetivas matrizes em braille em número não inferior a duas por cada assembleia ou secção de voto, são remetidos em sobrescrito fechado e lacrado.
+
+8 - O presidente da câmara municipal e os presidentes das assembleias ou secções de voto prestam contas ao Representante da República na Região Autónoma da Madeira dos boletins de voto e das matrizes em braille que receberam, devendo os presidentes das assembleias ou secções de voto devolver-lhe, no dia seguinte ao da eleição, os boletins não utilizados e os boletins deteriorados ou inutilizados pelos eleitores, bem como as matrizes em braille.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-A/2025 - Diário da República n.º 18/2025, Suplemento, Série I de 2025-01-27](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2025-905120000), em vigor a partir de 2025-01-28

@@ -46,6 +46,10 @@
 
 [Artigo 15.º — Organização das listas](artigo-0015.md)
 
+[Artigo 15.º-A — Paridade](artigo-0015-a.md)
+
+[Artigo 15.º-B — Incumprimento da paridade](artigo-0015-b.md)
+
 [Artigo 16.º — Critério de eleição](artigo-0016.md)
 
 [Artigo 17.º — Distribuição dos lugares dentro das listas](artigo-0017.md)
@@ -123,6 +127,8 @@
 [Artigo 46.º — Editais sobre as assembleias de voto](artigo-0046.md)
 
 [Artigo 47.º — Mesas das assembleias e secções de voto](artigo-0047.md)
+
+[Artigo 47.º-A — Mesas de voto antecipado em mobilidade](artigo-0047-a.md)
 
 [Artigo 48.º — Delegados das listas](artigo-0048.md)
 
@@ -202,7 +208,7 @@
 
 #### Secção I — Exercício do direito de sufrágio
 
-[Artigo 80.º — Pessoalidade e presencialidade do voto](artigo-0080.md)
+[Artigo 80.º — Modo de exercício do direito de voto](artigo-0080.md)
 
 [Artigo 81.º — Unicidade do voto](artigo-0081.md)
 
@@ -210,7 +216,11 @@
 
 [Artigo 83.º — Segredo de voto](artigo-0083.md)
 
+[Artigo 83.º-A — Voto antecipado em mobilidade](artigo-0083-a.md)
+
 [Artigo 84.º — Voto antecipado](artigo-0084.md)
+
+[Artigo 84.º-A — Modo de exercício do direito de voto antecipado em mobilidade em território nacional](artigo-0084-a.md)
 
 [Artigo 85.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.](artigo-0085.md)
 
@@ -220,13 +230,13 @@
 
 [Artigo 87.º-A — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0087-a.md)
 
-[Artigo 88.º — Votos dos cegos e deficientes](artigo-0088.md)
+[Artigo 88.º — Votos dos eleitores com deficiência](artigo-0088.md)
 
 [Artigo 89.º — Requisitos do exercício do direito de voto](artigo-0089.md)
 
 [Artigo 90.º — Local do exercício de sufrágio](artigo-0090.md)
 
-[Artigo 91.º — Extravio do cartão de eleitor](artigo-0091.md)
+[Artigo 91.º — Informação sobre o local de exercício de sufrágio](artigo-0091.md)
 
 #### Secção II — Votação
 
@@ -250,7 +260,7 @@
 
 [Artigo 101.º — Proibição da presença de força armada e casos em que pode ser requisitada](artigo-0101.md)
 
-[Artigo 102.º — Boletins de voto](artigo-0102.md)
+[Artigo 102.º — Boletins de voto e matrizes em braille](artigo-0102.md)
 
 [Artigo 103.º — Modo como vota cada eleitor](artigo-0103.md)
 

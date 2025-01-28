@@ -4,7 +4,7 @@
 
 2 - Da acta devem constar:
 
-a) Os números de inscrição no recenseamento e os nomes dos membros da mesa e dos delegados das listas;
+a) Os números de identificação civil e os nomes dos membros da mesa e dos delegados das listas;
 
 b) A hora de abertura e de encerramento da votação e o local da assembleia ou secção de voto;
 
@@ -12,7 +12,7 @@ c) As deliberações tomadas pela mesa durante as operações;
 
 d) O número total de eleitores inscritos e de votantes;
 
-e) Os números de inscrição de recenseamento dos eleitores que votaram antecipadamente;
+e) O número de identificação civil dos eleitores que votaram antecipadamente;
 
 f) O número de votos obtidos por cada lista, o de votos em branco e o de votos nulos;
 
@@ -23,3 +23,5 @@ h) As divergências de contagem, se as houver, a que se refere o n.º 3 do artig
 i) O número de reclamações, protestos e contra protestos apensos à acta;
 
 j) Quaisquer outras ocorrências que a mesa julgar dignas de menção.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-A/2025 - Diário da República n.º 18/2025, Suplemento, Série I de 2025-01-27](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2025-905120000), em vigor a partir de 2025-01-28

@@ -2,7 +2,7 @@
 
 1 - A apresentação consiste na entrega da lista contendo os nomes e demais elementos de identificação dos candidatos e do mandatário da lista, bem como da declaração de candidatura, e ainda, no caso de lista apresentada por coligação, a indicação do partido que propõe cada um dos candidatos.
 
-2 - Para os efeitos do disposto no número anterior, devem entender-se por demais elementos de identificação os seguintes: idade, número, arquivo de identificação e data do bilhete de identidade, filiação, profissão, naturalidade e residência.
+2 - Para efeitos do disposto no número anterior, entendem-se por elementos de identificação os seguintes: idade, filiação, profissão, naturalidade e residência, bem como número de identificação civil.
 
 3 - A declaração de candidatura é assinada conjunta ou separadamente pelos candidatos, e dela deve constar que:
 
@@ -19,3 +19,5 @@ d) Concordam com o mandatário indicado na lista.
 a) Certidão, ou pública forma de certidão, do Tribunal Constitucional comprovativa do registo do partido político e da respectiva data e ainda, no caso de lista apresentada por coligação, documentos comprovativos dos requisitos exigidos no n.º 1 do artigo 22.º;
 
 b) Certidão de inscrição no recenseamento eleitoral de cada um dos candidatos, bem como do mandatário, identificando-os em função dos elementos referidos no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-A/2025 - Diário da República n.º 18/2025, Suplemento, Série I de 2025-01-27](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2025-905120000), em vigor a partir de 2025-01-28

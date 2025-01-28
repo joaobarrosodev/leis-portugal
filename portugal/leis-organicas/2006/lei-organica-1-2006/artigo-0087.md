@@ -17,3 +17,5 @@ b) Ao presidente da câmara do município onde se encontrem eleitores nas condi�
 6 - O presidente da câmara municipal envia, pelo seguro do correio, o sobrescrito azul à mesa da assembleia de voto em que o eleitor deveria exercer o direito de sufrágio, ao cuidado da respectiva junta de freguesia, até ao 7.º dia anterior ao da realização da eleição.
 
 7 - A junta de freguesia destinatária dos votos recebidos remete-os ao presidente da mesa da assembleia de voto até à hora prevista no artigo 44.º
+
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1-A/2025 - Diário da República n.º 18/2025, Suplemento, Série I de 2025-01-27](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2025-905120000), em vigor a partir de 2025-01-28
