@@ -1,6 +1,4 @@
-###### Artigo 27.º
-
-Grupos consultivos
+###### Artigo 27.º — Grupos consultivos
 
 1.
 
@@ -21,6 +19,8 @@ d-B) Grupo Consultivo da Interoperabilidade;
 d-C) Grupo Consultivo e-CODEX;
 
 d-D) Grupo Consultivo da plataforma de colaboração das equipas de investigação conjuntas;
+
+d-E) Grupo Consultivo API-PNR;
 
 e) Qualquer outro grupo consultivo respeitante a um sistema informático de grande escala, se previsto no ato jurídico da União aplicável que rege a criação, o desenvolvimento, o funcionamento e a utilização desse sistema informático de grande escala.
 

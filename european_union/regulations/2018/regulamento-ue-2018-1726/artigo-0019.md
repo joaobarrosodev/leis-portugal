@@ -1,6 +1,4 @@
-###### Artigo 19.º
-
-Funções do Conselho de Administração
+###### Artigo 19.º — Funções do Conselho de Administração
 
 1.
 
@@ -72,9 +70,11 @@ e-ea) Adota relatórios sobre o ponto da situação do desenvolvimento dos compo
 
 ee-b) Adota relatórios sobre o ponto da situação do desenvolvimento do encaminhador de Prüm II, nos termos do artigo 80.º, n.º 2, do Regulamento (UE) 2024/982;
 
+e-EC) Adota relatórios sobre o ponto da situação do desenvolvimento do encaminhador, nos termos do artigo 45.º, n.º 2, do Regulamento (UE) 2025/12;
+
 ff) Adota relatórios sobre o funcionamento técnico do seguinte:
 
-i) SIS, nos termos do artigo 60.º, n.º 7, do Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/d33771d1-0314-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0010)) e do artigo 74.º, n.º 8, do Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/d33771d1-0314-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0011)),
+i) SIS, nos termos do artigo 60.º, n.º 7, do Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a5a5dd82-e30f-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0012)) e do artigo 74.º, n.º 8, do Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/a5a5dd82-e30f-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0013)),
 
 ii) VIS, nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI,
 
@@ -84,7 +84,7 @@ iv) ETIAS, nos termos do artigo 92.º, n.º 4, do Regulamento (UE) 2018/1240,
 
 v) ECRIS-TCN e da aplicação de referência do ECRIS, nos termos do artigo 36.º, n.º 8, do Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho,
 
-vi) componentes de interoperabilidade, nos termos do artigo 78.º, n.º 3, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 3, do Regulamento (UE) 2019/818,
+vi) componentes de interoperabilidade nos termos do artigo 78.º, n.º 3, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 3, do Regulamento (UE) 2019/818, e do encaminhador nos termos do artigo 80.º, n.º 5, do Regulamento (UE) 2024/982 e do artigo 45.º, n.º 5, do Regulamento (UE) 2025/12,
 
 vii) sistema e-CODEX, nos termos do artigo 16.º, n.º 1, do Regulamento (UE) 2022/850,
 
@@ -94,7 +94,7 @@ ix) encaminhador de Prüm II, nos termos do artigo 80.º, n.º 5, do Regulamento
 
 gg) Adota o relatório anual sobre as atividades do Sistema Central do Eurodac, nos termos do artigo 40.º, n.º 1, do Regulamento (UE) n.º 603/2013;
 
-hh) Adota observações formais sobre os relatórios da Autoridade Europeia para a Proteção de Dados em matéria de auditoria, nos termos do artigo 56.º, n.º 2, do Regulamento (UE) 2018/1861, do artigo 42.º, n.º 2, do Regulamento (CE) n.º 767/2008, do artigo 31.º, n.º 2, do Regulamento (UE) n.º 603/2013, do artigo 56.º, n.º 2, do Regulamento (UE) 2017/2226, do artigo 67.º do Regulamento (UE) 2018/1240, do artigo 29.º, n.º 2, do Regulamento (UE) 2019/816, do artigo 52.º dos Regulamentos (UE) 2019/817 e (UE) 2019/818 e do artigo 58.º, n.º 1, do Regulamento (UE) 2024/982, e assegura que seja dado o adequado seguimento a essas auditorias;
+hh) Adota observações formais sobre os relatórios da Autoridade Europeia para a Proteção de Dados em matéria de auditoria, nos termos do artigo 56.º, n.º 2, do Regulamento (UE) 2018/1861, do artigo 42.º, n.º 2, do Regulamento (CE) n.º 767/2008, do artigo 31.º, n.º 2, do Regulamento (UE) n.º 603/2013, do artigo 56.º, n.º 2, do Regulamento (UE) 2017/2226, do artigo 67.º do Regulamento (UE) 2018/1240, do artigo 29.º, n.º 2, do Regulamento (UE) 2019/816, do artigo 52.º dos Regulamentos (UE) 2019/817 e (UE) 2019/818, do artigo 58.º, n.º 1, do Regulamento (UE) 2024/982 e do artigo 22.º, n.º 3, do Regulamento (UE) 2025/12 e assegura que seja dado o adequado seguimento a essas auditorias;
 
 ii) Publica estatísticas relacionadas com o SIS II, nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 1987/2006 e do artigo 66.º, n.º 3, da Decisão 2007/533/JAI, respetivamente;
 

@@ -1,8 +1,6 @@
-###### Artigo 33.º
+###### Artigo 33.º — Regime linguístico
 
-Regime linguístico
-
-1. O Regulamento n.º 1 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/d33771d1-0314-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0012)) aplica-se à Agência.
+1. O Regulamento n.º 1 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/a5a5dd82-e30f-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0014)) aplica-se à Agência.
 
 2. Sem prejuízo de decisões tomadas nos termos do artigo 342.º do TFUE, o documento único de programação a que se refere o artigo 19.º, n.º 1, alínea r), e o relatório anual de atividades a que se refere o artigo 19.º, n.º 1, alínea t), são elaborados em todas as línguas oficiais das instituições da União.
 

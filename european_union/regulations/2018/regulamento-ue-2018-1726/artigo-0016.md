@@ -1,6 +1,4 @@
-###### Artigo 16.º
-
-Apoio aos Estados Membros e à Comissão
+###### Artigo 16.º — Apoio aos Estados Membros e à Comissão
 
 1. Qualquer Estado-Membro pode pedir à Agência aconselhamento no que se refere à ligação do seu sistema nacional aos sistemas centrais dos sistemas informáticos de grande escala geridos pela Agência.
 
@@ -16,7 +14,7 @@ A Comissão deve verificar se a Agência forneceu uma resposta atempada ao pedid
 
 Um grupo de, pelo menos, cinco Estados-Membros pode confiar à Agência as atribuições de conceber, gerir ou alojar uma componente informática comum que os auxilie na execução das componentes técnicas dos deveres impostos pelo direito da União em matéria de sistemas descentralizados no domínio do espaço de liberdade, de segurança e de justiça. As soluções informáticas comuns não prejudicam as obrigações que incumbem aos Estados-Membros requerentes nos termos do direito da União aplicável, nomeadamente no que diz respeito à arquitetura dos sistemas.
 
-Em especial, os Estados-Membros requerentes podem cometer à Agência a atribuição de estabelecer uma componente ou um encaminhador comum para informações antecipadas sobre passageiros e os dados dos registos de identificação dos passageiros enquanto instrumento de apoio técnico para facilitar a conectividade com as transportadoras aéreas, a fim de auxiliar os Estados-Membros na aplicação da Diretiva 2004/82/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/d33771d1-0314-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0008)) e da Diretiva (UE) 2016/681 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/d33771d1-0314-11ef-a251-01aa75ed71a1.0020.02/DOC_1#E0009)). Nesse caso, a Agência recolhe a nível central os dados das transportadoras aéreas e transmite-os aos Estados-Membros através da componente comum ou do encaminhador. Os Estados-Membros adotam as medidas necessárias para assegurar que as transportadoras aéreas transferem os dados através da Agência.
+Em especial, os Estados-Membros requerentes podem cometer à Agência a atribuição de estabelecer uma componente ou um encaminhador comum para informações antecipadas sobre passageiros e os dados dos registos de identificação dos passageiros enquanto instrumento de apoio técnico para facilitar a conectividade com as transportadoras aéreas, a fim de auxiliar os Estados-Membros na aplicação da Diretiva 2004/82/CE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a5a5dd82-e30f-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0010)) e da Diretiva (UE) 2016/681 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a5a5dd82-e30f-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0011)). Nesse caso, a Agência recolhe a nível central os dados das transportadoras aéreas e transmite-os aos Estados-Membros através da componente comum ou do encaminhador. Os Estados-Membros adotam as medidas necessárias para assegurar que as transportadoras aéreas transferem os dados através da Agência.
 
 São confiadas à Agência as atribuições de desenvolver, gerir ou acolher uma componente informática comum unicamente após a aprovação prévia da Comissão e a decisão favorável do Conselho de Administração.
 
