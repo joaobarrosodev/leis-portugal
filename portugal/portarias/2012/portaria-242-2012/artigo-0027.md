@@ -1,10 +1,10 @@
 ###### Artigo 27.º — Classificação final de curso para efeitos de prosseguimento de estudos
 
-1 - Para os alunos abrangidos pelo disposto na alínea b) no n.º 2 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho, a classificação final de curso para efeitos de prosseguimento de estudos no ensino superior (CFCEPE) é o valor resultante do cálculo da expressão (7 x C + 3 x M)/10, arredondado às unidades, em que:
+1 - Para os alunos abrangidos pelo disposto na alínea b) no n.º 2 do artigo 29.º do Decreto-Lei n.º 139/2012, de 5 de julho, a classificação final de curso para efeitos de prosseguimento de estudos no ensino superior (CFCEPE) é o valor resultante do cálculo da expressão (7,5 × CFC + 2,5 × CE) / 10, arredondado às unidades, em que:
 
-C é o resultado da média aritmética simples da classificação final obtida pelo aluno em todas as disciplinas do respetivo curso, calculada até às décimas, sem arredondamento, subsequentemente convertida para a escala de 0 a 200;
+CFC representa a classificação final do curso calculado nos termos do artigo 26.º, calculada até às décimas, sem arredondamento, e posteriormente convertida para a escala de 0 a 200;
 
-M é a média aritmética simples, arredondada às unidades, das classificações, na escala de 0 a 200 pontos, dos exames a que se refere o n.º 2 do artigo 17.º da presente portaria.
+CE representa a média aritmética simples, arredondada às unidades, das classificações, na escala de 0 a 200 pontos, dos exames referidos no n.º 2 do artigo 17.º da presente portaria.
 
 2 - A classificação final de curso para efeitos de prosseguimento de estudos no ensino superior do aluno que, previamente, haja concluído um curso secundário profissional, artístico especializado ou científico-humanístico, ingressando, em ano letivo posterior, em curso científico-humanístico na modalidade de ensino recorrente, é a média aritmética simples, arredondada às unidades, das classificações, na escala de 0 a 200 pontos, dos exames finais nacionais mencionados n.º 2 do artigo 17.º da presente portaria, sem prejuízo do disposto no número seguinte.
 
@@ -15,3 +15,5 @@ M é a média aritmética simples, arredondada às unidades, das classificaçõe
 5 - Para efeitos do disposto nos n.os 1 e 2 do presente artigo, os alunos escolhem, de entre as disciplinas bienais que integram a componente de formação específica dos planos de estudo dos diferentes cursos científico-humanísticos para as quais exista exame nacional, as duas disciplinas, ou uma, quando optem por realizar o exame de Filosofia.
 
 > Nota: [Artigo 4.º, Portaria n.º 22/2025/1 - Diário da República n.º 20/2025, Série I de 2025-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/22-2025-905320613) As alterações ao presente artigo, aplicam-se a partir do ano letivo de 2024-2025, inclusive.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 22/2025/1 - Diário da República n.º 20/2025, Série I de 2025-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/22-2025-905320613), em vigor a partir de 2025-01-30

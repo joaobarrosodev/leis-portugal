@@ -76,6 +76,8 @@
 
 [Artigo 32.º — Revogação](artigo-0032.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Ensino secundário na modalidade de ensino recorrente](anexo-i/anexo.md)
 
 [Anexo II — Ensino secundário na modalidade de ensino recorrente](anexo-ii/anexo.md)
