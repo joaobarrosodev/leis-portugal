@@ -4,6 +4,8 @@
 
 ### Capítulo I — Generalidades
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Zona de aplicação](artigo-0002.md)
@@ -12,11 +14,17 @@
 
 ### Capítulo II — Pesca comercial
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
+
 #### Secção I — Artes de pesca
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
 
 [Artigo 4.º — Artes de pesca autorizadas](artigo-0004.md)
 
 #### Secção II — Exercício da pesca
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
 
 [Artigo 5.º — Quem pode exercer a pesca](artigo-0005.md)
 
@@ -32,11 +40,15 @@
 
 #### Secção III — Regimes especiais
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
+
 [Artigo 11.º — Exercício da pesca com arte de tarrafa](artigo-0011.md)
 
 [Artigo 12.º — Ccondicionamento ao exercício da pesca com a arte de tarrafa](artigo-0012.md)
 
 #### Secção IV — Sinalização e identificação de artes
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
 
 [Artigo 13.º — Sinalização das artes](artigo-0013.md)
 
@@ -44,11 +56,15 @@
 
 ### Capítulo III — Pesca desportiva
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
+
 [Artigo 15.º — Exercício da pesca](artigo-0015.md)
 
 [Artigo 16.º — Caça submarino](artigo-0016.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
 
 [Artigo 17.º — Regime contra-ordenacional](artigo-0017.md)
 

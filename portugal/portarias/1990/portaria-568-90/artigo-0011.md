@@ -13,3 +13,5 @@
 6 - A substituição, venda ou modificação da embarcação, identificada na licença, determina o seu cancelamento, salvo se se tratar de modificações impostas por legislação relativa à segurança das embarcações.
 
 7 - O contingente de licenças a fixar em cada ano não pode ser superior à diferença entre o contingente do ano anterior e as licenças canceladas nesse ano.
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30

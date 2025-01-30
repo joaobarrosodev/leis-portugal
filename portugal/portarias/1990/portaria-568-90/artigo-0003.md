@@ -6,4 +6,6 @@ a) Pesca comercial, quando as espécies capturadas se destinem a ser objecto de 
 
 b) Pesca desportiva, quando praticada apenas com fins lúdicos ou de desporto, não podendo o produto da pesca ser comercializado directa ou indirectamente.
 
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 369/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/369-2024-901661932), em vigor a partir de 2025-01-30
+
 > Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), produz efeitos a partir de 1990-09-17
