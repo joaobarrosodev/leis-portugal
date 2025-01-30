@@ -24,6 +24,8 @@ h) (Revogada.)
 
 4 - No período de defeso relativo à lampreia, sável ou savelha, é interdita qualquer utilização de redes de tresmalho de deriva, bem como a captura, retenção, transporte, armazenagem, exposição ou colocação à venda de exemplares dessas espécies.
 
+> Revogado pelo/a Artigo 15.º do/a [Portaria n.º 370/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/370-2024-901661933), em vigor a partir de 2025-01-30
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1/2019 - Diário da República n.º 1/2019, Série I de 2019-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/1-2019-117506444), em vigor a partir de 2019-01-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 82/2018 - Diário da República n.º 59/2018, Série I de 2018-03-23](https://diariodarepublica.pt/dr/detalhe/portaria/82-2018-114908240), em vigor a partir de 2018-03-24

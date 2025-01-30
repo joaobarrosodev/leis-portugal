@@ -6,4 +6,6 @@
 
 1 - A utilização de tresmalho de lampreia apenas é permitida a montante da linha que passa pela marina nova e é paralela à Ponte Velha.
 
+> Revogado pelo/a Artigo 15.º do/a [Portaria n.º 370/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/370-2024-901661933), em vigor a partir de 2025-01-30
+
 > Alterado pelo/a [Portaria n.º 80/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/80-2004-607078), em vigor a partir de 2004-01-22
