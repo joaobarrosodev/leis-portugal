@@ -31,3 +31,5 @@ j) Galheiro (para a captura da lampreia feita a partir do molhe norte da barra d
 l) Minhocada, resulho ou romilhão.
 
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 368/2024/1 - Diário da República n.º 253/2024, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/368-2024-901661931), em vigor a partir de 2025-01-30
