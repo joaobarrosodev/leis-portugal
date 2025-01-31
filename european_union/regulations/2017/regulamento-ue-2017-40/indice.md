@@ -46,4 +46,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/889ef90a-025c-11ed-acce-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2017/39 da Comissão, de 3 de novembro de 2016, que estabelece as normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à ajuda da União ao fornecimento de fruta e produtos hortícolas, bananas e leite nos estabelecimentos de ensino (ver página 1 do presente Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/0e67ef81-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2017/39 da Comissão, de 3 de novembro de 2016, que estabelece as normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à ajuda da União ao fornecimento de fruta e produtos hortícolas, bananas e leite nos estabelecimentos de ensino (ver página 1 do presente Jornal Oficial).
