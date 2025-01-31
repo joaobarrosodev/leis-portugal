@@ -1,6 +1,6 @@
 ###### Artigo 42.º — Organização das actividades formativas
 
-1 - As actividades formativas realizam-se na sede do CEJ, sob a orientação de docentes e de formadores incumbidos de ministrar as matérias das diversas componentes formativas, e compreendem ainda um estágio intercalar de duração não superior a quatro semanas, junto dos tribunais, sob a orientação de magistrados formadores.
+1 - As atividades formativas realizam-se na sede ou noutras instalações do CEJ, sob a orientação de docentes e de formadores incumbidos de ministrar as matérias das diversas componentes formativas, e compreendem ainda um estágio intercalar de duração não superior a quatro semanas, junto dos tribunais, sob a orientação de magistrados formadores.
 
 2 - As actividades formativas no CEJ incluem, nomeadamente:
 
@@ -19,3 +19,5 @@ b) Ateliês, cursos especializados, colóquios, conferências, palestras e semin
 7 - Na colocação do auditor junto de um tribunal é atendida a opção de magistratura feita pelo auditor.
 
 8 - Por cada período de estágio, o magistrado formador elabora uma informação sobre o desempenho do auditor, devendo as informações ser consideradas na avaliação do 1.º ciclo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7-A/2025 - Diário da República n.º 21/2025, Suplemento, Série I de 2025-01-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2025-905660198), em vigor a partir de 2025-01-31

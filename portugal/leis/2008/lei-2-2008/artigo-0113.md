@@ -5,3 +5,5 @@
 2 - Para efeito do disposto no número anterior, mantém-se em vigor a Lei n.º 16/98, de 8 de Abril, com as alterações introduzidas pela Lei n.º 3/2000, de 20 de Março, e pelo Decreto-Lei n.º 11/2002, de 24 de Janeiro, em tudo o que se refere ao regime e efeitos da formação inicial.
 
 3 - O disposto no n.º 1 não aproveita a candidatos aprovados no concurso de 2007 ou anterior a quem tiver sido autorizada a frequência de curso seguinte àquele para o qual estavam habilitados.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 7-A/2025 - Diário da República n.º 21/2025, Suplemento, Série I de 2025-01-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2025-905660198), em vigor a partir de 2025-01-31

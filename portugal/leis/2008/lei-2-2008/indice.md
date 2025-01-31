@@ -20,7 +20,7 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 5.º — Requisitos de ingresso](artigo-0005.md)
+[Artigo 5.º — Requisitos](artigo-0005.md)
 
 [Artigo 6.º — Concurso](artigo-0006.md)
 
@@ -157,6 +157,8 @@
 [Artigo 63.º — Medida cautelar de suspensão preventiva](artigo-0063.md)
 
 [Artigo 64.º — Competência para a aplicação das penas disciplinares](artigo-0064.md)
+
+[Artigo 64.º-A — Pendência de processo disciplinar](artigo-0064-a.md)
 
 [Artigo 65.º — Reclamação](artigo-0065.md)
 

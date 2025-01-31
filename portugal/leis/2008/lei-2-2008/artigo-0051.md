@@ -16,12 +16,14 @@ e) Assistir às deliberações dos órgãos jurisdicionais.
 
 3 - Os estágios e ações previstos no número anterior têm duração variável, ajustada ao cumprimento dos respetivos objetivos pedagógicos, não devendo a sua soma exceder dois meses.
 
-4 - Os auditores de justiça que ingressaram no curso ao abrigo do disposto na segunda parte da alínea c) do artigo 5.º podem ser dispensados da frequência dos estágios e ações previstos no n.º 2, por deliberação do conselho pedagógico, sob proposta do diretor.
+4 -  (Revogado.)
 
 5 - O 2.º ciclo pode compreender:
 
 a) Acções específicas dirigidas à magistratura a que os auditores de justiça se candidatam;
 
 b) Acções conjuntas destinadas aos auditores de justiça, advogados estagiários e formandos de outras profissões que intervêm na administração da justiça.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 7-A/2025 - Diário da República n.º 21/2025, Suplemento, Série I de 2025-01-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2025-905660198), em vigor a partir de 2025-01-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2013 - Diário da República n.º 126/2013, Série I de 2013-07-03](https://diariodarepublica.pt/dr/detalhe/lei/45-2013-497433), em vigor a partir de 2013-07-04

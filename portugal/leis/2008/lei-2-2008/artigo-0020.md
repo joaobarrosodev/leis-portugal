@@ -19,3 +19,5 @@ b) O conjunto dos factores relacionados com a concepção, estrutura e apresenta
 c) O conjunto dos factores relacionados com a qualidade da intervenção na discussão de temas de direito vale 20  %.
 
 5 - São admitidos a exame psicológico de selecção os candidatos que obtiverem classificação igual ou superior a 10 valores na avaliação curricular.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 7-A/2025 - Diário da República n.º 21/2025, Suplemento, Série I de 2025-01-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2025-905660198), em vigor a partir de 2025-01-31

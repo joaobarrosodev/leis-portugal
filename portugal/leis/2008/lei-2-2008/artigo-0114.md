@@ -5,3 +5,5 @@
 2 - O conselho geral inicia funções em 15 de Dezembro de 2007.
 
 3 - O conselho pedagógico e o conselho de disciplina, com a composição estabelecida pela presente lei, iniciam funções respectivamente em 30 de Junho de 2008 e na data do início do primeiro curso de formação teórico-prática.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 7-A/2025 - Diário da República n.º 21/2025, Suplemento, Série I de 2025-01-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2025-905660198), em vigor a partir de 2025-01-31

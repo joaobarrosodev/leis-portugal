@@ -4,7 +4,7 @@
 
 2 - É permitido faltar justificadamente uma vez:
 
-a) À prova de avaliação curricular;
+a) Às provas orais;
 
 b) Ao exame psicológico de selecção.
 
@@ -13,3 +13,5 @@ b) Ao exame psicológico de selecção.
 4 - Se a falta for considerada justificada, é designado novo dia para a aplicação do método de selecção.
 
 5 - As faltas que não se enquadrem no disposto nos números anteriores são injustificadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7-A/2025 - Diário da República n.º 21/2025, Suplemento, Série I de 2025-01-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2025-905660198), em vigor a partir de 2025-01-31
