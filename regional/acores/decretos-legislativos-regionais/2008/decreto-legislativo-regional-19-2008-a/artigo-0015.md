@@ -42,6 +42,10 @@ n) A imobilização de embarcações e barcos de recreio;
 
 o) A realização de quaisquer actividades que perturbem o equilíbrio da envolvente.
 
+p) Pesca lúdica apeada, na modalidade de pesca de lazer;
+
+q) Entrada e saída de embarcações de pesca.
+
 4 - Na área protegida para a gestão de habitats ou espécies do ilhéu de Vila Franca do Campo ficam condicionados e sujeitos a parecer prévio do serviço com competência em matéria de ambiente os actos e actividades seguintes:
 
 a) A alteração à morfologia do solo por escavações ou aterros, pela modificação do coberto vegetal, do corte de vegetação arbórea e arbustiva, com excepção das decorrentes da execução de acções de manutenção e limpeza da área protegida;
@@ -81,3 +85,5 @@ q) A realização de eventos culturais e desportivos.
 6 - A área protegida para a gestão de habitats ou espécies do ilhéu de Vila Franca do Campo integra no seu âmbito os objectivos e limites territoriais definidos para o SIC Caloura - ponta da Galera e observa, cumulativamente com o regime definido pelo presente diploma, o regime estabelecido pelo Plano Sectorial Rede Natura 2000 e, ainda, o regime decorrente do Plano de Ordenamento da Orla Costeira da Costa Sul da Ilha de São Miguel, aprovado pelo Decreto Regulamentar Regional n.º 29/2007/A, de 5 de Dezembro, adiante designado por POOC da Costa Sul da Ilha de São Miguel.
 
 7 - A área protegida para a gestão de habitats ou espécies do ilhéu de Vila Franca integra no seu âmbito as zonas de reserva integral de captura de lapas definida no n.º 3 do artigo 4.º do Decreto Regulamentar Regional n.º 14/93/A, de 31 de Julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2025/A - Diário da República n.º 22/2025, Série I de 2025-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676), em vigor a partir de 2025-02-01

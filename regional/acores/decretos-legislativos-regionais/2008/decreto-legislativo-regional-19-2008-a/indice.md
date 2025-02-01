@@ -16,6 +16,8 @@
 
 ### Capítulo II — Áreas protegidas do Parque Natural
 
+[Artigo 6.º — Categorias de áreas protegidas](artigo-0006.md)
+
 #### Secção I — Reserva natural
 
 [Artigo 7.º — Reserva natural](artigo-0007.md)
@@ -115,6 +117,8 @@
 [Artigo 47.º — Norma revogatória](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Limites do Parque Natural da Ilha de São Miguel](anexo-i/anexo.md)
 

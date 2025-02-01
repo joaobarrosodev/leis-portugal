@@ -4,4 +4,6 @@
 
 2 - Enquanto o director dos Serviços de Ambiente de São Miguel exercer as competências referidas no número anterior, beneficia do estatuto remuneratório atribuído aos cargos de direcção intermédia do 1.º grau - director de serviços, em conformidade com a regra constante do n.º 12 do artigo 38.º do presente diploma.
 
-3 - Até à data de entrada em vigor do plano de ordenamento de área protegida referido no artigo 43.º e quanto à tipologia de actos e actividades condicionados e interditos na área protegida de gestão de recursos da Caloura - ilhéu de Vila Franca do Campo, reguladas no artigo 30.º do presente diploma, mantém-se em vigor o regime decorrente dos artigos 10.º e 11.º do Decreto Legislativo Regional n.º 22/2004/A, de 3 de Junho, dentro dos limites marinhos delimitados nos anexos i e ii a que se refere o artigo 3.º
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2025/A - Diário da República n.º 22/2025, Série I de 2025-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676), em vigor a partir de 2025-02-01
