@@ -43,7 +43,7 @@ f) Divisão 1.6 Artigos extremamente insensíveis, não comportando perigo de ex
 | Categoria | Critérios |
 | --- | --- |
 | Explosivos instáveis ou explosivos das Divisões 1.1 a 1.6 | Em relação aos explosivos das Divisões 1.1 a 1.6, os ensaios essenciais que têm de ser realizados são os seguintes: |
-| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0017) não serão submetidos aos ensaios da série 2 da ONU. |  |
+| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/e2325a32-040a-11f0-9503-01aa75ed71a1.0019.02/DOC_2#E0017) não serão submetidos aos ensaios da série 2 da ONU. |  |
 | Sensibilidade: de acordo com a Série de Ensaios 3 da ONU (secção 13 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). |  |
 | Estabilidade térmica: de acordo com o ensaio 3.c) da série de Ensaios da ONU (subsecção 13.6.1 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). São necessários mais ensaios para a atribuição da divisão correcta |  |
 | (^1^) Incluem-se substâncias, misturas e artigos fabricados com vista a produzir um efeito prático explosivo ou pirotécnico. |  |

@@ -4,7 +4,7 @@ A identidade química e as concentrações dos componentes contidos na mistura d
 
 Em derrogação do primeiro parágrafo, no caso de uma submissão reduzida, tal como previsto na parte A, ponto 2.3, as informações a submeter sobre a composição de uma mistura para utilização industrial ou de uma mistura cuja utilização final não está sujeita a notificação podem limitar-se à informação contida na ficha de dados de segurança, em conformidade com o anexo II do Regulamento (CE) n.º 1907/2006, desde que as informações adicionais sobre a composição sejam rapidamente disponibilizadas mediante pedido, em situações de emergência, em conformidade com o ponto 1.3.
 
-Os componentes que não estejam presentes numa mistura não são notificados. No entanto, se esses componentes forem notificados como parte de um grupo de componentes intermutáveis em conformidade com o ponto 3.5 ou se a sua concentração tiver sido submetida sob a forma de um intervalo de percentagens em conformidade com o ponto 3.6 ou 3.7, podem ser notificados se houver a certeza de que estarão presentes na mistura num determinado momento. Além disso, no caso das misturas de composição conforme com uma fórmula-padrão especificada na parte D cuja composição seja notificada em conformidade com o ponto 3.6, primeiro travessão, os componentes enumerados na fórmula-padrão correspondente devem ser notificados mesmo que o componente possa não estar presente, ou permanentemente presente, se a gama de concentração indicada na parte D incluir 0 %.
+Os componentes que não estão presentes na mistura não devem ser notificados. No entanto, se forem notificados como parte de um grupo de componentes intermutáveis, em conformidade com o ponto 3.5, ou se a sua concentração tiver sido submetida sob a forma de uma gama de percentagens em conformidade com o ponto 3.6 ou 3.7, podem ser notificadas se estiverem presentes na mistura num determinado momento.
 
 Em derrogação do terceiro parágrafo, numa submissão agrupada, os perfumes contidos nas misturas devem estar presentes em pelo menos uma das misturas.
 
@@ -126,23 +126,34 @@ Em derrogação dos pontos 3.2., 3.3. e 3.4, para uma mistura com uma composiç�
 
 Em derrogação dos pontos 3.2, 3.3 e 3.4, para os combustíveis enumerados no quadro 3 podem ser submetidas a identidade e a concentração dos componentes da mistura enumerados na ficha de dados de segurança, em conformidade com o anexo II do Regulamento (CE) n.º 1907/2006. Devem também ser apresentadas a identidade e a concentração de qualquer outro componente conhecido.
 
-| [▼M34](http://publications.europa.eu/resource/celex/32024R2865) |  |
-| --- | --- |
-| Nome do combustível | Descrição do produto |
-| [▼M26](http://publications.europa.eu/resource/celex/32020R1677) |  |
-| Gasolina EN228 | Combustíveis para veículos automóveis — gasolina sem chumbo |
-| Gasolina E85 | Combustíveis para veículos automóveis — etanol (E85) |
-| Gasolina alquilada | Combustíveis para motores — gasolina especial para ferramentas motorizadas |
-| GPL | Gás de petróleo liquefeito utilizado como combustível |
-| GNL | Gás natural liquefeito utilizado como combustível |
-| Combustível para motores diesel | Combustíveis para veículos automóveis — combustíveis para motores diesel com/sem biocombustível |
-| Combustível parafínico para motores diesel (por exemplo, GTL, BTL ou HVO) | Combustíveis para veículos automóveis — gasóleo parafínico de síntese ou hidrotratamento para motores diesel |
-| Combustível para aquecimento | Combustíveis minerais líquidos com características de fuelóleo doméstico |
-| Gasóleo MK 1 | Combustíveis para motores diesel — dieselóleo de classe ambiental 1 e 2 para motores diesel de alta velocidade |
-| Combustíveis para aviação | Combustíveis para motores de turbina e motores de pistão para aviação |
-| Querosene — petróleo de iluminação | Petróleo iluminante de tipo B e C |
-| Fuelóleo pesado | Todas as qualidades de fuelóleo pesado |
-| Combustível naval | Combustíveis navais com ou sem biodiesel |
-| Ésteres metílicos de ácidos gordos (FAME) — gasóleo B100 | Ésteres metílicos de ácidos gordos (FAME) para utilização em motores diesel e aplicações de aquecimento |
+Combustível Designação do produto
+
+Gasolina EN228 Combustíveis para veículos automóveis — gasolina sem chumbo
+
+Gasolina E85 Combustíveis para veículos automóveis — etanol (E85)
+
+Gasolina alquilada Combustíveis para motores — gasolina especial para ferramentas motorizadas
+
+GPL Gás de petróleo liquefeito utilizado como combustível
+
+GNL Gás natural liquefeito utilizado como combustível
+
+Combustível para motores diesel Combustíveis para veículos automóveis — combustíveis para motores diesel com/sem biocombustível
+
+Combustível parafínico para motores diesel (por exemplo, GTL, BTL ou HVO) Combustíveis para veículos automóveis — gasóleo parafínico de síntese ou hidrotratamento para motores diesel
+
+Combustível para aquecimento Combustíveis minerais líquidos com características de fuelóleo doméstico
+
+Gasóleo MK 1 Combustíveis para motores diesel — dieselóleo de classe ambiental 1 e 2 para motores diesel de alta velocidade
+
+Combustíveis para aviação Combustíveis para motores de turbina e motores de pistão para aviação
+
+Querosene — petróleo de iluminação Petróleo iluminante de tipo B e C
+
+Fuelóleo pesado Todas as qualidades de fuelóleo pesado
+
+Combustível naval Combustíveis navais com ou sem biodiesel
+
+Ésteres metílicos de ácidos gordos (FAME) — gasóleo B100 Ésteres metílicos de ácidos gordos (FAME) para utilização em motores diesel e aplicações de aquecimento
 
 Deve ser apresentada a classificação em termos de perigos para a saúde e perigos físicos (classes de perigo, categorias de perigo e frases de perigo) das substâncias identificadas em conformidade com o ponto 3.3 e contidas na mistura. Tal inclui a classificação de, pelo menos, todas as substâncias indicadas nos termos do anexo II, ponto 3.2.1, do Regulamento (CE) n.º 1907/2006, na ficha de dados de segurança da mistura e na ficha de dados de segurança de qualquer MIM contida na mistura. No caso das MIM identificadas em conformidade com o ponto 3.3, sempre que o transmitente não tiver acesso à composição completa da MIM, a classificação em termos de perigos para a saúde e perigos físicos da MIM deve ser apresentada adicionalmente.

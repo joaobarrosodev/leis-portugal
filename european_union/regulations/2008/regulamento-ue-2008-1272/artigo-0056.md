@@ -4,7 +4,7 @@ Alterações à Directiva 1999/45/CE
 
 A Directiva 1999/45/CE é alterada do seguinte modo:
 
-1. No primeiro travessão do n.º 2 do artigo 3.º, os termos «anexo I da Directiva 67/548/CEE» são substituídos por «parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*2^](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0009)).
+1. No primeiro travessão do n.º 2 do artigo 3.º, os termos «anexo I da Directiva 67/548/CEE» são substituídos por «parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*2^](http://publications.europa.eu/resource/cellar/e2325a32-040a-11f0-9503-01aa75ed71a1.0019.02/DOC_2#E0010)).
 
 2. Os termos «anexo I da Directiva 67/548/CEE» são substituídos por «parte 3 do anexo VI do Regulamento (CE) n.º 1272/2208»:
 

@@ -16,13 +16,13 @@ Se a substância ou mistura classificada como perigosa for abrangida pelo âmbit
 
 Essa advertência deve ser redigida em conformidade com a parte 4 do anexo II e a parte 3 do anexo III do presente regulamento.
 
-3. O fornecedor pode incluir, na secção do rótulo dedicada às informações suplementares, informação suplementar para além da referida nos n.^os^ 1, 2 e 6 a 9, desde que essa informação não dificulte a identificação dos elementos do rótulo referidos no artigo 17.º, n.º 1, alíneas a) a g), e desde que forneça dados suplementares e não contradiga ou ponha em causa a validade da informação especificada por esses mesmos elementos.
+3. O fornecedor pode incluir, na secção do rótulo dedicada às informações suplementares, informação suplementar para além da referida nos n.^os^ 1 e 2, desde que essa informação não dificulte a identificação dos elementos do rótulo referidos nas alíneas a) a g) do n.º 1 do artigo 17.º, e desde que forneça dados suplementares e não contradiga ou ponha em causa a validade da informação especificada por esses mesmos elementos.
 
 4. Não devem figurar no rótulo ou na embalagem das substâncias ou misturas advertências tais como «não tóxico», «não nocivo», «não poluente», «ecológico», nem quaisquer outras advertências que indiquem que a substância ou mistura não é perigosa ou que sejam incoerentes com a classificação dessa substância ou mistura.
 
 6.
 
-[**►M34**](http://publications.europa.eu/resource/celex/32024R2865) As regras especiais de rotulagem previstas na parte 2 do anexo II são aplicáveis às misturas que contenham substâncias referidas na parte 2 desse anexo.**◄**
+[**►M35**](http://publications.europa.eu/resource/celex/32024R2865) As regras especiais de rotulagem previstas na parte 2 do anexo II são aplicáveis às misturas que contenham substâncias referidas na parte 2 desse anexo.**◄**
 
 As advertências e recomendações devem ser redigidas em conformidade com a parte 3 do anexo III e colocadas na secção do rótulo dedicada às informações suplementares.
 

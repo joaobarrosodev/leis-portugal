@@ -28,7 +28,7 @@ No caso de uma mistura, o identificador do produto deve incluir os dois elemento
 
 a) Nome comercial ou designação da mistura;
 
-b) Identidade de todas as substâncias contidas na mistura que contribuem para a classificação da mistura em termos de toxicidade aguda, corrosão cutânea ou lesões oculares graves, mutagenicidade em células germinativas, carcinogenicidade, toxicidade reprodutiva, sensibilização respiratória ou cutânea, toxicidade para órgãos-alvo específicos, perigos de aspiração, propriedades de persistente, bioacumulável e tóxica, muito persistente e muito bioacumulável, persistente, móvel e tóxica, muito persistente e muito móvel ou disrupção endócrina para a saúde humana ou para o ambiente.
+b) Identidade de todas as substâncias contidas na mistura que contribuem para a classificação da mistura em termos de toxicidade aguda, corrosão cutânea ou lesões oculares graves, mutagenicidade em células germinativas, carcinogenicidade, toxicidade reprodutiva, sensibilização respiratória ou cutânea, toxicidade para órgãos-alvo específicos (STOT) ou perigos de aspiração.
 
 Sempre que, nos casos referidos na alínea b), esses requisitos levem à atribuição de vários nomes químicos, bastam, no máximo, quatro nomes químicos, a não ser que sejam necessários mais do que quatro nomes para reflectir a natureza e a gravidade dos perigos.
 

@@ -14,7 +14,7 @@ As propostas para a classificação e rotulagem harmonizadas de uma substância 
 
 2.
 
-[**►M34**](http://publications.europa.eu/resource/celex/32024R2865) Os fabricantes, importadores e utilizadores a jusante podem apresentar à Agência uma proposta de classificação e rotulagem harmonizadas de substâncias e, se for caso disso, limites de concentração específicos, fatores-M ou estimativas de toxicidade aguda, desde que às substâncias em questão não corresponda nenhuma entrada constante da parte 3 do anexo VI relativamente à classe de perigo ou subdivisão abrangida pela proposta.**◄**
+Os fabricantes, importadores e utilizadores a jusante podem apresentar à Agência uma proposta de classificação e rotulagem harmonizadas de substâncias e, se for caso disso, limites de concentração específicos, fatores-M ou estimativas de toxicidade aguda, desde que às substâncias em questão não corresponda nenhuma entrada constante da parte 3 do anexo VI relativamente à classe de perigo ou subdivisão abrangida pela proposta.
 
 A proposta deve ser redigida em conformidade com as partes relevantes dos pontos 1, 2 e 3 do anexo I do Regulamento (CE) n.º 1907/2006, de acordo com o modelo da parte B do relatório de segurança química do ponto 7 desse anexo. Deve incluir as informações pertinentes previstas na parte 1 do anexo VI do presente regulamento. Aplica-se o artigo 111.º do Regulamento (CE) n.º 1907/2006.
 

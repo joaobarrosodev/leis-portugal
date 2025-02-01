@@ -1,6 +1,6 @@
 ### 3. PARTE 3: QUADRO DE CLASSIFICAÇÕES E ROTULAGENS HARMONIZADAS
 
-| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/cb1564d6-dd9f-11ef-be2a-01aa75ed71a1.0005.02/DOC_1#E0052) **◄** | Notas |  |  |  |
+| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/e2325a32-040a-11f0-9503-01aa75ed71a1.0019.02/DOC_2#E0052) **◄** | Notas |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Código(s) das classes e categorias de perigo | Código(s) das advertências de perigo | Código(s) dos pictogramas, palavras-sinal | Código(s) das advertências de perigo | Código(s) das advertências de perigo adicionais |  |  |  |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
@@ -21,14 +21,14 @@
 | 005-004-01-3 | trialquilboranos, líquidos | — | — | Pyr. Liq. 1 Skin Corr. 1B | H250 H314 | GHS02 GHS05 Dgr | H250 H314 |  |  | A |
 | 005-005-00-1 | borato de trimetilo | 204-468-9 | 121-43-7 | Flam. Liq. 3 Acute Tox. 4 * | H226 H312 | GHS02 GHS07 Wng | H226 H312 |  |  |  |
 | 005-006-00-7 | hidrogenoborato de dibutilestanho | 401-040-5 | 75113-37-0 | Repr. 1B Muta. 2 STOT RE 1 Acute Tox. 4 * Acute Tox. 4 * Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H360FD H341 H372** H312 H302 H318 H317 H400 H410 | GHS05 GHS08 GHS07 GHS09 Dgr | H360FD H341 H372** H312 H302 H318 H317 H410 |  |  |  |
-| [▼M29](http://publications.europa.eu/resource/celex/32021R0849) |  |  |  |  |  |  |  |  |  |  |
-| 005-007-00-2 | ácido bórico [1] ácido bórico [2] | 233-139-2 [1] 234-343-4 [2] | 10043-35-3 [1] 11113-50-1 [2] | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
-| 005-008-00-8 | trióxido de diboro | 215-125-8 | 1303-86-2 | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
+| [▼M34](http://publications.europa.eu/resource/celex/32023R1435) |  |  |  |  |  |  |  |  |  |  |
+| 005-007-00-2 | ácido bórico; [1] ácido bórico [2] | 233-139-2 [1] 234-343-4 [2] | 10043-35-3 [1] 11113-50-1 [2] | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  | 11 |
+| 005-008-00-8 | trióxido de diboro | 215-125-8 | 1303-86-2 | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  | 11 |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 005-009-00-3 | butiltrifenilborato de tetrabutilamónio | 418-080-4 | 120307-06-4 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
 | 005-010-00-9 | tetraquis(pentafluorofenil)borato de *N*,*N*-dimetilanilínio | 422-050-6 | 118612-00-3 | Carc. 2 Acute Tox. 4 * Skin Irrit. 2 Eye Dam. 1 | H351 H302 H315 H318 | GHS08 GHS05 GHS07 Dgr | H351 H302 H315 H318 |  |  |  |
-| [▼M29](http://publications.europa.eu/resource/celex/32021R0849) |  |  |  |  |  |  |  |  |  |  |
-| 005-011-00-4 | heptóxido de tetraboro e de dissódio, hidratado; [1] tetraborato de dissódio, anidro; [2] sal de sódio do ácido ortobórico; [3] tetraborato de dissódio, deca-hidratado; [4] tetraborato de dissódio, penta-hidratado [5] | 235-541-3 [1] 215-540-4 [2] 237-560-2 [3] 215-540-4 [4] 215-540-4 [5] | 12267-73-1 [1] 1330-43-4 [2] 13840-56-7 [3] 1303-96-4 [4] 12179-04-3 [5] | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  |  |
+| [▼M34](http://publications.europa.eu/resource/celex/32023R1435) |  |  |  |  |  |  |  |  |  |  |
+| 005-011-00-4 | heptóxido de tetraboro e de dissódio, hidratado; [1] tetraborato de dissódio, anidro; [2] sal de sódio do ácido ortobórico; [3] tetraborato de dissódio, deca-hidratado; [4] tetraborato de dissódio, penta-hidratado [5] | 235-541-3 [1] 215-540-4 [2] 237-560-2 [3] 215-540-4 [4] 215-540-4 [5] | 12267-73-1 [1] 1330-43-4 [2] 13840-56-7 [3] 1303-96-4 [4] 12179-04-3 [5] | Repr. 1B | H360FD | GHS08 Dgr | H360FD |  |  | 11 |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 005-012-00-X | trifenilborato de butilo e de dietil{4-[1,5,5-tris(4-dietilaminofenil)penta-2,4-dienilideno]ciclo-hexa-2,5-dienilideno}amónio | 418-070-1 | 141714-54-7 | Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H317 H400 H410 | GHS07 GHS09 Wng | H317 H410 |  |  |  |
 | 005-013-00-5 | dietilmetoxiborano | 425-380-9 | 7397-46-8 | Pyr. Liq. 1 Acute Tox. 4 * Acute Tox. 4 * Acute Tox. 4 * STOT RE 2 * Skin Corr. 1B Skin Sens. 1 Aquatic Chronic 4 | H250 H332 H312 H302 H373** H314 H317 H413 | GHS02 GHS05 GHS08 GHS07 Dgr | H250 H332 H312 H302 H373** H314 H317 H413 |  |  |  |
@@ -2039,8 +2039,8 @@
 | 607-227-00-X | 2-amino-2-metilpropionato de potássio, octa-hidratado | 405-560-3 | 120447-91-8 | Acute Tox. 4 * Skin Corr. 1A | H302 H314 | GHS05 GHS07 Dgr | H302 H314 |  |  |  |
 | 607-228-00-5 | ftalato de bis(2-metoxietilo) | 204-212-6 | 117-82-8 | Repr. 1B | H360Df | GHS08 Dgr | H360Df |  |  |  |
 | 607-229-00-0 | cloreto de dietilcarbamoílo | 201-798-5 | 88-10-8 | Carc. 2 Acute Tox. 4 * Acute Tox. 4 * Eye Irrit. 2 STOT SE 3 Skin Irrit. 2 | H351 H332 H302 H319 H335 H315 | GHS08 GHS07 Wng | H351 H332 H302 H319 H335 H315 |  |  |  |
-| [▼M31](http://publications.europa.eu/resource/celex/32022R0692) |  |  |  |  |  |  |  |  |  |  |
-| 607-230-00-6 | ácido 2-etil-hexanoico e seus sais, com exceção dos expressamente referidos no presente anexo | — | — | Repr. 1B | H360D | GHS08 Dgr | H360D |  |  |  |
+| [▼M34](http://publications.europa.eu/resource/celex/32023R1435) |  |  |  |  |  |  |  |  |  |  |
+| 607-230-00-6 | ácido 2-etil-hexanoico e seus sais, com exceção dos expressamente referidos no presente anexo | - | - | Repr. 1B | H360D | GHS08 Dgr | H360D |  |  | A, X, 12 |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 607-231-00-1 | clopiralide (ISO); ácido 3,6-dicloropiridina-2-carboxílico | 216-935-4 | 1702-17-6 | Eye Dam. 1 | H318 | GHS05 Dgr | H318 |  |  |  |
 | [▼M22](http://publications.europa.eu/resource/celex/32020R0217) |  |  |  |  |  |  |  |  |  |  |
