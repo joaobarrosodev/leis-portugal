@@ -4,4 +4,4 @@ Embarcações de recreio
 
 (Artigo 49.º do Código)
 
-Os controlos e formalidades aduaneiros aplicáveis às bagagens das pessoas a bordo de embarcações de recreio são efetuados em todos os portos de escala da União, seja qual for a origem ou o destino da embarcação. Uma embarcação de recreio é uma embarcação tal como definida pela Diretiva 94/25/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0008)).
+Os controlos e formalidades aduaneiros aplicáveis às bagagens das pessoas a bordo de embarcações de recreio são efetuados em todos os portos de escala da União, seja qual for a origem ou o destino da embarcação. Uma embarcação de recreio é uma embarcação tal como definida pela Diretiva 94/25/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008)).

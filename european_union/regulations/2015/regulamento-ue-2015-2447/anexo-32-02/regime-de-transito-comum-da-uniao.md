@@ -1,12 +1,12 @@
 #### REGIME DE TRÂNSITO COMUM/DA UNIÃO
 
-1. O(a) abaixo assinado(a) ([^59^](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0087)) …
+1. O(a) abaixo assinado(a) ([^59^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0087)) …
 
 2. O(a) abaixo assinado(a) obriga-se a efetuar, aquando do primeiro pedido por escrito das autoridades competentes dos países referidos no ponto 1, o pagamento das quantias pedidas, até ao montante máximo de 10 000 euros por título de garantia isolada, sem o poder diferir para além do prazo de 30 dias a contar da data do pedido, a menos que, antes de findo aquele prazo, o(a) mesmo(a) ou qualquer outra pessoa interessada apresente às autoridades competentes prova suficiente de que a operação foi apurada.
 
 3. O presente compromisso é válido a contar do dia em que for aprovado pela estância de garantia. O(a) abaixo assinado(a) continua responsável pelo pagamento de qualquer dívida que se constitua no decurso da operação de trânsito da União ou de trânsito comum coberta pelo presente compromisso, e que se tenha iniciado antes da data em que produz efeitos a revogação ou cancelamento do compromisso, mesmo que o pagamento seja exigido ulteriormente.
 
-4. Para efeitos do presente compromisso, o(a) abaixo assinado(a) elege o seu domicílio ([^63^](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0091)) em cada um dos países mencionados no ponto 1, em:
+4. Para efeitos do presente compromisso, o(a) abaixo assinado(a) elege o seu domicílio ([^63^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0091)) em cada um dos países mencionados no ponto 1, em:
 
 País Apelido e nome próprio, ou firma, e endereço completo
 
@@ -22,7 +22,7 @@ em …
 
 …
 
-(Assinatura) ([^64^](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0092))
+(Assinatura) ([^64^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0092))
 
 Estância de garantia …
 

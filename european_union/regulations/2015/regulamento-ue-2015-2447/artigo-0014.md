@@ -18,4 +18,4 @@ b) Quando o requerente efetuar ajustamentos a fim de assegurar o cumprimento das
 
 3. Se a autoridade aduaneira consultada não responder no prazo estabelecido para a consulta em conformidade com os n.ºs 1 e 2, as condições e os critérios que levaram à realização da consulta são considerados cumpridos.
 
-4. 4. O processo de consulta previsto nos n.ºs 1 e 2 pode também ser aplicado para efeitos de reavaliação e monitorização de uma decisão.
+4. O processo de consulta previsto nos n.ºs 1 e 2 pode também ser aplicado para efeitos de reavaliação e monitorização de uma decisão.

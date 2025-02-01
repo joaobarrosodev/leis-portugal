@@ -14,7 +14,7 @@ b) O intercâmbio de informações sobre os elementos da declaração sumária d
 
 c) O intercâmbio de informações para o acompanhamento e a avaliação da aplicação dos critérios e normas comuns de risco em matéria de segurança e proteção, bem como das medidas de controlo e dos domínios prioritários de controlo referidos no artigo 46.º, n.º 3, do Código.
 
-As datas de desenvolvimento e de lançamento da implementação sequenciada do sistema são estabelecidas no projeto Sistema de Controlo das Importações 2 (ICS2) no âmbito do CAU no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0018)).
+As datas de desenvolvimento e de lançamento da implementação sequenciada do sistema são estabelecidas no projeto Sistema de Controlo das Importações 2 (ICS2) no âmbito do CAU no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0018)).
 
 1-A. Os operadores económicos devem utilizar uma interface harmonizada do operador ao nível UE, concebida pela Comissão e pelos Estados-Membros de comum acordo, para apresentações, pedidos de alterações, pedidos de anulação, processamento e armazenamento dos elementos das declarações sumárias de entrada, bem como para o intercâmbio de informações conexas com as autoridades aduaneiras.
 

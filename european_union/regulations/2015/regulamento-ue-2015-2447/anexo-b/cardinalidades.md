@@ -336,7 +336,7 @@ Cardinalidades para classes de dados
 | 19 09 062 000 |  | Nacionalidade |  | 1x |  | 1x | 1x |  |  |
 | 19 09 067 000 |  | Tipo de meio de transporte |  | 1x |  | 1x | 1x |  |  |
 | 19 10 000 000 | Selo |  |  | 99x | 99x | 99x | 99x |  |  |
-| 19 10 068 000 |  | Número de selos |  | 1x [(^1^)](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0030) | 1x [(^1^)](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0030) | 1x [(^1^)](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0030) | 1x [(^1^)](http://publications.europa.eu/resource/cellar/0727f5c5-e14b-11ee-8b2b-01aa75ed71a1.0019.02/DOC_1#E0030) |  |  |
+| 19 10 068 000 |  | Número de selos |  | 1x [(^1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0030) | 1x [(^1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0030) | 1x [(^1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0030) | 1x [(^1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0030) |  |  |
 | 19 10 015 000 |  | Identificador |  | 1x | 1x | 1x | 1x |  |  |
 | 19 11 000 000 | Número de identificação do recetáculo |  |  | 9,999x |  | 9,999x |  |  |  |
 | 99 01 000 000 | Número de ordem do contingente |  |  |  |  |  |  |  | 1x |

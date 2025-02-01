@@ -76,11 +76,15 @@ Indicar as menções que figuram na casa 35 do DAU [ver anexo B do Regulamento D
 
 [**►(^3^) M9**](http://publications.europa.eu/resource/celex/32023R0403)
 
+[**►(^4^) M12**](http://publications.europa.eu/resource/celex/32025R0411)
+
 [**►(^1^) M3**](http://publications.europa.eu/resource/celex/32019R1394)
 
 [**►(^2^) M6**](http://publications.europa.eu/resource/celex/32020R2038)
 
 [**►(^3^) M9**](http://publications.europa.eu/resource/celex/32023R0403)
+
+[**►(^4^) M12**](http://publications.europa.eu/resource/celex/32025R0411)
 
 Após a emissão do certificado, não podem ser feitas alterações, aditamentos ou supressões das menções que figuram nas casas 1 a 8 do certificado de garantia global e nas casas 1 a 7 do certificado de dispensa de garantia.
 
