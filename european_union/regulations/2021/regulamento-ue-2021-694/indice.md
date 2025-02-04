@@ -40,6 +40,8 @@
 
 [Artigo 16.º — Polos Europeus de Inovação Digital](artigo-0016.md)
 
+[Artigo 16.º-A — Conflitos de regras](artigo-0016-a.md)
+
 ## CAPÍTULO II
 
 ### ELEGIBILIDADE
@@ -136,24 +138,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
+> ([^1^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva (UE) 2016/1148 do Parlamento Europeu e do Conselho, de 6 de julho de 2016, relativa a medidas destinadas a garantir um elevado nível comum de segurança das redes e da informação em toda a União (JO L 194 de 19.7.2016, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (UE) 2025/38 do Parlamento Europeu e do Conselho, de 19 de dezembro de 2024, que cria medidas destinadas a reforçar a solidariedade e as capacidades da União para detetar, preparar e dar resposta a ciberameaças e incidentes de cibersegurança e que altera o Regulamento (UE) 2021/694 (Regulamento de Cibersolidariedade) (JO L, 2025/38, 15.1.2025, ELI: http://data.europa.eu/eli/reg/2025/38/oj).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2023/1781 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, que estabelece um regime de medidas para reforçar o ecossistema europeu dos semicondutores e que altera o Regulamento (UE) 2021/694 (JO L 229 de 18.9.2023, p. 1.).
+> ([^3^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Diretiva (UE) 2016/1148 do Parlamento Europeu e do Conselho, de 6 de julho de 2016, relativa a medidas destinadas a garantir um elevado nível comum de segurança das redes e da informação em toda a União (JO L 194 de 19.7.2016, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 72 de 17.3.2015, p. 53).
+> ([^4^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Regulamento (UE) 2021/887 do Parlamento Europeu e do Conselho, de 20 de maio de 2021, que cria o Centro Europeu de Competências Industriais, Tecnológicas e de Investigação em Cibersegurança e a Rede de Centros Nacionais de Coordenação (JO L 202 de 8.6.2021, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE (JO L 94 de 28.3.2014, p. 65).
+> ([^5^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (UE) 2023/1781 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, que estabelece um regime de medidas para reforçar o ecossistema europeu dos semicondutores e que altera o Regulamento (UE) 2021/694 (JO L 229 de 18.9.2023, p. 1.).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos celebrados pelas entidades que operam nos setores da água, da energia, dos transportes e dos serviços postais e que revoga a Diretiva 2004/17/CE (JO L 94 de 28.3.2014, p. 243).
+> ([^6^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0006)) Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 72 de 17.3.2015, p. 53).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) n.º 283/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, relativo às orientações para as redes transeuropeias na área das infraestruturas de telecomunicações e que revoga a Decisão n.º 1336/97/CE (JO L 86 de 21.3.2014, p. 14).
+> ([^7^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0007)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos e que revoga a Diretiva 2004/18/CE (JO L 94 de 28.3.2014, p. 65).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 2011/24/UE do Parlamento Europeu e do Conselho, de 9 de março de 2011, relativa ao exercício dos direitos dos doentes em matéria de cuidados de saúde transfronteiriços (JO L 88 de 4.4.2011, p. 45).
+> ([^8^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0008)) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos celebrados pelas entidades que operam nos setores da água, da energia, dos transportes e dos serviços postais e que revoga a Diretiva 2004/17/CE (JO L 94 de 28.3.2014, p. 243).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#src.E0009)) «Infraestruturas» são normalmente infraestruturas de investigação ou ensaio como os bancos de ensaio, os centros virtuais de treino ou as instalações de computação/comunicação. Estas infraestruturas podem consistir apenas em dados e/ou programas informáticos ou incluir instalações físicas.
+> ([^9^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Regulamento (UE, Euratom) 2024/2509 do Parlamento Europeu e do Conselho, de 23 de setembro de 2024, relativo às regras financeiras aplicáveis ao orçamento geral da União (JO L, 2024/2509, 26.9.2024, ELI: http://data.europa.eu/eli/reg/2024/2509/oj).
 
-> «Ferramentas» são normalmente dispositivos físicos e/ou software/algoritmos utilizados para reforçar a segurança dos sistemas de TIC. Exemplos dessas ferramentas são os programas informáticos de deteção de intrusões ou os recursos de dados que permitem apreciar a situação das infraestruturas críticas.
+> ([^10^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Regulamento (UE) n.º 283/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, relativo às orientações para as redes transeuropeias na área das infraestruturas de telecomunicações e que revoga a Decisão n.º 1336/97/CE (JO L 86 de 21.3.2014, p. 14).
 
-> O Regulamento sobre o Centro Europeu de Competência em Cibersegurança permite todos os tipos de contratação, e não apenas a contratação conjunta, por parte do Centro Europeu de Competências Industriais, Tecnológicas e de Investigação em Cibersegurança como organismo da União; de outros com a ajuda de uma subvenção da União; ou de várias partes.
+> ([^11^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#src.E0011)) Diretiva 2011/24/UE do Parlamento Europeu e do Conselho, de 9 de março de 2011, relativa ao exercício dos direitos dos doentes em matéria de cuidados de saúde transfronteiriços (JO L 88 de 4.4.2011, p. 45).

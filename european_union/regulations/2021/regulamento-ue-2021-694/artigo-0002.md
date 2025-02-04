@@ -16,7 +16,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 7) «Parceria Europeia», uma parceria europeia na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2021/695;
 
-8) «Pequena e média empresa» ou «PME», uma micro, pequena ou média empresa na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0001));
+8) «Pequena e média empresa» ou «PME», uma micro, pequena ou média empresa na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0001));
 
 9) «Cibersegurança», as atividades necessárias para proteger de ciberameaças as redes e os sistemas de informação, os seus utilizadores e outras pessoas afetadas por essas ameaças;
 

@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Disposições transitórias
 
-1. O presente regulamento não afeta o prosseguimento nem a alteração das ações iniciadas ao abrigo do Regulamento (UE) n.º 283/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/756f32f3-88af-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0007)) e da Decisão (UE) 2015/2240, que continua a ser aplicável a essas ações até à sua conclusão.
+1. O presente regulamento não afeta o prosseguimento nem a alteração das ações iniciadas ao abrigo do Regulamento (UE) n.º 283/2014 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0010)) e da Decisão (UE) 2015/2240, que continua a ser aplicável a essas ações até à sua conclusão.
 
 2. O enquadramento financeiro para o Programa pode igualmente cobrir as despesas de assistência técnica e administrativa necessárias para assegurar a transição entre o Programa e as medidas adotadas ao abrigo do Regulamento (UE) n.º 283/2014 e da Decisão 2015/2240.
 
