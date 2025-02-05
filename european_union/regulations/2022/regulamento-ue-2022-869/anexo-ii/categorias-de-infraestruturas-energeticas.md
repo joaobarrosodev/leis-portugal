@@ -28,7 +28,7 @@ c) Instalações de receção, armazenamento e regaseificação ou descompressã
 
 d) Qualquer equipamento ou instalação essencial para o sistema de hidrogénio funcionar de modo seguro e eficiente ou para possibilitar uma capacidade bidirecional, incluindo as estações de compressão;
 
-e) Qualquer equipamento ou instalação que permita a utilização de hidrogénio ou de combustíveis derivados do hidrogénio no sector dos transportes na rede principal RTE-T, identificado em conformidade com o capítulo III do Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/b2b51b7e-5f15-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0010)).
+e) Qualquer equipamento ou instalação que permita a utilização de hidrogénio ou de combustíveis derivados do hidrogénio no sector dos transportes na rede principal RTE-T, identificado em conformidade com o capítulo III do Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0011)).
 
 4) Instalações de eletrolisadores:
 

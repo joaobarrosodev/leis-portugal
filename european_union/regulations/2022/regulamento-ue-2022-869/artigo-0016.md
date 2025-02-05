@@ -78,7 +78,7 @@ a) Do disposto nos artigos 32.º, 33.º, 34.º e no artigo 41.º, n.^os^ 6, 8 e 
 
 b) Do disposto no artigo 19.º, n.^os^ 2 e 3, do Regulamento (UE) 2019/943 ou do disposto no artigo 6.º, no artigo 59.º, n.º 7, e no artigo 60.º, n.º 1, da Diretiva (UE) 2019/944, nos termos do artigo 63.º do Regulamento (UE) 2019/943;
 
-c) Das regras de separação ou de acesso de terceiros nos termos do artigo 17.º do Regulamento (CE) n.º 714/2009 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b2b51b7e-5f15-11ef-a8ba-01aa75ed71a1.0020.02/DOC_1#E0004)) ou do artigo 64.º do Regulamento (UE) 2019/943 e do artigo 66.º da Diretiva (UE) 2019/944.
+c) Das regras de separação ou de acesso de terceiros nos termos do artigo 17.º do Regulamento (CE) n.º 714/2009 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0005)) ou do artigo 64.º do Regulamento (UE) 2019/943 e do artigo 66.º da Diretiva (UE) 2019/944.
 
 11. Até 24 de junho de 2023, a Agência adota uma recomendação com vista à identificação de boas práticas para o tratamento de pedidos de investimento para projetos de interesse comum. Essa recomendação é regularmente atualizada, na medida do necessário e, em especial, para assegurar a coerência com os princípios relativos às redes ao largo para a energia de fontes renováveis a que se refere o artigo 15.º, n.º 1. Ao aprovar ou alterar a recomendação, a Agência realiza um extenso processo de consulta, envolvendo todas as partes interessadas pertinentes.
 
