@@ -26,7 +26,7 @@ d) Pessoas que obtenham essa informação através de actividades criminosas;
 
 e) Pessoas que saibam, ou devam saber, que se trata de informação privilegiada.
 
-3. O n.º 1, alíneas a) e c), do presente artigo não se aplica aos operadores das redes de transporte ao adquirirem electricidade ou gás natural a fim de assegurar o funcionamento seguro da rede de acordo com as obrigações que sobre eles impendem por força do artigo 12.º, alíneas d) e e), da Directiva 2009/72/CE e do artigo 13.º, n.º 1, alíneas a) e c), da Directiva 2009/73/CE.
+3. O n.º 1, alíneas a) e c), do presente artigo não se aplica aos operadores das redes de transporte ao adquirirem [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) eletricidade, hidrogénio ou gás natural**◄** a fim de assegurar o funcionamento seguro da rede de acordo com as obrigações que sobre eles impendem por força do artigo 12.º, alíneas d) e e), da Directiva 2009/72/CE e do artigo 13.º, n.º 1, alíneas a) e c), da Directiva 2009/73/CE.
 
 4.
 
@@ -36,7 +36,7 @@ a) A transacções efectuadas para efeitos do cumprimento de uma obrigação ven
 
 b) A transacções realizadas por produtores de electricidade ou gás natural, operadores de instalações de armazenamento de gás natural ou operadores de instalações de importação de GNL com o único fim de cobrir a perda física imediata resultante de interrupções de produção não programadas, caso, se não o fizesse, o participante no mercado fosse incapaz de cumprir obrigações contratuais existentes, ou caso essa acção seja empreendida de comum acordo com o operador ou operadores da rede de transporte em questão a fim de assegurar o funcionamento seguro da rede. Nestes casos, a informação relevante relativa às transacções deve ser comunicada à Agência e à entidade reguladora nacional. A presente obrigação de comunicação não prejudica a obrigação prevista no artigo 4.º, n.º 1;
 
-c) Aos participantes no mercado que ajam de acordo com regras nacionais de emergência, quando as autoridades nacionais intervenham a fim de garantir o fornecimento de electricidade ou gás natural e os mecanismos de mercado sejam suspensos na totalidade ou em parte do território de um Estado-Membro. Neste caso, a autoridade competente em matéria de planeamento de emergência assegura a publicação nos termos do artigo 4.º.
+c) Aos participantes no mercado que ajam de acordo com regras nacionais de emergência, quando as autoridades nacionais intervenham a fim de garantir o fornecimento de [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) eletricidade, hidrogénio ou gás natural**◄** e os mecanismos de mercado sejam suspensos na totalidade ou em parte do território de um Estado-Membro. Neste caso, a autoridade competente em matéria de planeamento de emergência assegura a publicação nos termos do artigo 4.º.
 
 5. Caso a pessoa que detém informação privilegiada em relação a um produto energético grossista seja uma pessoa colectiva, as proibições impostas no n.º 1 aplicam-se igualmente às pessoas singulares que participem na decisão de efectuar a transacção por conta da pessoa colectiva em causa.
 

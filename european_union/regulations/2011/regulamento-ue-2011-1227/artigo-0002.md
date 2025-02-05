@@ -6,7 +6,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 a) As informações que devam ser tornadas públicas por força dos [**►M1**](http://publications.europa.eu/resource/celex/32024R1106) Regulamento (UE) 2019/943**◄** e (CE) n.º 715/2009, incluindo as orientações e os códigos de rede adoptados nos termos desses regulamentos;
 
-b) As informações relativas à capacidade e utilização de instalações de produção, armazenamento, consumo ou transporte de electricidade ou gás natural ou relativas à capacidade e utilização de instalações de GNL, incluindo a indisponibilidade programada ou não programada de tais instalações;
+b) As informações relativas à capacidade e utilização de instalações de produção, armazenamento, consumo ou transporte de [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) eletricidade, hidrogénio ou gás natural**◄** ou relativas à capacidade e utilização de instalações de GNL, incluindo a indisponibilidade programada ou não programada de tais instalações;
 
 c) As informações que devam ser divulgadas por força de disposições legais ou regulamentares a nível da União ou a nível nacional, das regras do mercado ou dos contratos ou usos existentes no mercado grossista de energia em causa, na medida em que estas informações sejam suscetíveis de ter um efeito significativo sobre os preços de produtos energéticos grossistas;
 
@@ -46,19 +46,19 @@ b) A divulgação de informações através dos meios de comunicação social, i
 
 4) «Produtos energéticos grossistas», os seguintes contratos e derivados, independentemente do local e da forma como são negociados:
 
-a) Contratos de fornecimento de eletricidade ou de gás natural, incluindo GNL, com entrega na União, ou contratos de fornecimento de eletricidade que possam resultar na entrega na União em resultado do acoplamento único para o dia seguinte e intradiário;
+a) Contratos de fornecimento [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) de eletricidade, de hidrogénio ou de gás natural**◄**, incluindo GNL, com entrega na União, ou contratos de fornecimento de eletricidade que possam resultar na entrega na União em resultado do acoplamento único para o dia seguinte e intradiário;
 
-b) Derivados relacionados com a eletricidade ou o gás natural produzidos, transacionados ou entregues na União, ou derivados relacionados com a eletricidade que possam conduzir a entregas na União em resultado de acoplamento único para o dia seguinte e intradiário;
+b) Derivados relacionados com [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) a eletricidade, o hidrogénio ou o gás natural**◄** produzidos, transacionados ou entregues na União, ou derivados relacionados com a eletricidade que possam conduzir a entregas na União em resultado de acoplamento único para o dia seguinte e intradiário;
 
-c) Contratos relativos ao transporte de electricidade ou de gás natural na União;
+c) Contratos relativos ao transporte [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) de eletricidade, de hidrogénio ou de gás natural**◄** na União;
 
-d) Derivados relacionados com o transporte de electricidade ou de gás natural na União;
+d) Derivados relacionados com o transporte [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) de eletricidade, de hidrogénio ou de gás natural**◄** na União;
 
-e) Contratos relativos ao armazenamento de eletricidade ou de gás natural na União;
+e) Contratos relativos ao armazenamento [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) de eletricidade, de hidrogénio ou de gás natural**◄** na União;
 
-f) Derivados relacionados com o armazenamento de eletricidade ou de gás natural na União;
+f) Derivados relacionados com o armazenamento [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) de eletricidade, de hidrogénio ou de gás natural**◄** na União;
 
-5) «Capacidade de consumo», o consumo de um cliente final de electricidade ou de gás natural com a utilização em pleno da sua capacidade de produção. Inclui a totalidade do consumo desse cliente como entidade económica única, na medida em que o consumo ocorra em mercados com preços grossistas inter-relacionados.
+5) «Capacidade de consumo», o consumo de um cliente final [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) de eletricidade, de hidrogénio ou de gás natural**◄** com a utilização em pleno da sua capacidade de produção. Inclui a totalidade do consumo desse cliente como entidade económica única, na medida em que o consumo ocorra em mercados com preços grossistas inter-relacionados.
 
 6) «Mercado grossista de energia», qualquer mercado da União em que sejam comercializados produtos energéticos grossistas;
 
@@ -70,7 +70,7 @@ f) Derivados relacionados com o armazenamento de eletricidade ou de gás natural
 
 9) «Autoridades financeiras competentes», as autoridades competentes designadas pelo procedimento estabelecido no [**►M1**](http://publications.europa.eu/resource/celex/32024R1106) artigo 22.º do Regulamento (UE) n.º 596/2014**◄**;
 
-10) «Entidades reguladoras nacionais», as entidades reguladoras nacionais designadas nos termos do artigo 35.º, n.º 1, da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade ([^6^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0006)), ou do artigo 39.º, n.º 1, da Directiva 2009/73/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno do gás natural ([^7^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0007));
+10) «Entidades reguladoras nacionais», as entidades reguladoras nacionais designadas nos termos do artigo 35.º, n.º 1, da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade ([^6^](http://publications.europa.eu/resource/cellar/2e3d9a00-147a-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0006)), ou do artigo 39.º, n.º 1, da Directiva 2009/73/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno do gás natural ([^7^](http://publications.europa.eu/resource/cellar/2e3d9a00-147a-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 11) «Operador da rede de transporte», operador da rede de transporte na acepção do artigo 2.º, ponto 4, da Directiva 2009/72/CE e do artigo 2.º, ponto 4, da Directiva 2009/73/CE;
 
@@ -80,7 +80,7 @@ f) Derivados relacionados com o armazenamento de eletricidade ou de gás natural
 
 11-C) «Operador da rede de GNL», operador da rede de GNL na aceção do artigo 2.º, ponto 12, da Diretiva 2009/73/CE;
 
-12) «Empresa-mãe», empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^8^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0008));
+12) «Empresa-mãe», empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^8^](http://publications.europa.eu/resource/cellar/2e3d9a00-147a-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 13) «Empresa ligada», uma filial ou outra empresa em que se detenha uma participação, ou uma empresa que esteja relacionada com outra empresa por uma relação na acepção do artigo 12.º, n.º 1, da Directiva 83/349/CEE;
 
@@ -100,7 +100,7 @@ f) Derivados relacionados com o armazenamento de eletricidade ou de gás natural
 
 21) «Carteira de ordens», todos os pormenores dos produtos energéticos grossistas executados num MO, incluindo as ordens emparelhadas e não emparelhadas, bem como as ordens geradas pelo sistema e os acontecimentos do ciclo de vida;
 
-22) «Índice de referência», um índice de referência na aceção do artigo 3.º, n.º 1, ponto 3, do Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/7f4ceaa9-c1f5-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0009)), com base no qual é determinado o montante a pagar a título de um produto energético grossista, um contrato relativo a um produto energético grossista ou o valor de um produto energético grossista;
+22) «Índice de referência», um índice de referência na aceção do artigo 3.º, n.º 1, ponto 3, do Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/2e3d9a00-147a-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0009)), com base no qual é determinado o montante a pagar a título de um produto energético grossista, um contrato relativo a um produto energético grossista ou o valor de um produto energético grossista;
 
 23) «Negociação de GNL», propostas, ofertas ou transações, incluindo, mas não exclusivamente, as que ocorrem no mercado de balcão ou num MO, para efeitos de compra ou venda de GNL:
 

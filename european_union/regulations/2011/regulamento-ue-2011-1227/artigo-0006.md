@@ -16,9 +16,9 @@ b) Completar o presente regulamento, estabelecendo, tendo em conta as especifici
 
 Os actos delegados a que se refere o n.º 1 devem ter em conta, pelo menos, os seguintes elementos:
 
-a) O funcionamento específico dos mercados grossistas de energia, incluindo as especificidades dos mercados da electricidade e do gás, e a interacção entre os mercados de produtos de base e os mercados de derivados;
+a) O funcionamento específico dos mercados grossistas de energia, incluindo as especificidades dos [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) mercados da eletricidade, do hidrogénio e do gás natural**◄**, e a interacção entre os mercados de produtos de base e os mercados de derivados;
 
-b) O potencial de manipulação transfronteiriça entre os mercados da electricidade e do gás e nos mercados de produtos de base e de derivados;
+b) O potencial de manipulação transfronteiriça entre os [**►M2**](http://publications.europa.eu/resource/celex/32024R1789) mercados da eletricidade, do hidrogénio e do gás natural**◄** e nos mercados de produtos de base e de derivados;
 
 c) O potencial impacto nos preços dos mercados grossistas de energia da produção, do consumo, da utilização do transporte e da utilização da capacidade de armazenamento, reais ou previstos; e
 
