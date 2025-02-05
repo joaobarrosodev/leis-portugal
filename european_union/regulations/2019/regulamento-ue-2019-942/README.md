@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-05-07 | REGULAMENTO (UE) 2024/1106 |
 | 2024-07-16 | REGULAMENTO (UE) 2024/1747 |
 | 2024-08-04 | REGULAMENTO (UE) 2024/1787 |
+| 2025-02-05 | REGULAMENTO (UE) 2024/1789 |
