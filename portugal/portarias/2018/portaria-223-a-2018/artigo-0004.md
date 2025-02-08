@@ -10,7 +10,7 @@
 
 5 - Do processo individual do aluno, que contém os seus dados de identificação, devem constar todos os elementos que assinalem o seu percurso e a sua evolução, designadamente:
 
-a) Fichas de registo de avaliação, resultantes da avaliação interna e externa, nomeadamente os relatórios individuais do aluno das provas de aferição (RIPA);
+a) Fichas de registo de avaliação, resultantes da avaliação interna e externa, nomeadamente os relatórios individuais do aluno das provas de Monitorização da Aprendizagem (provas ModA);
 
 b) Relatórios médicos e ou de avaliação psicológica, quando existam;
 
@@ -21,3 +21,5 @@ d) Registo da participação em representação dos pares em órgãos da escola 
 e) Outros que a escola considere adequados.
 
 6 - O disposto nos números anteriores está sujeito aos limites constitucionais e legais, designadamente ao previsto na legislação sobre proteção de dados pessoais, no que diz respeito ao acesso e tratamento desses dados e ao sigilo profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 29/2025/1 - Diário da República n.º 27/2025, Série I de 2025-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/29-2025-906519105), em vigor a partir de 2025-02-08

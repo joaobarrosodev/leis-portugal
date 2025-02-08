@@ -2,7 +2,7 @@
 
 1 - No desenvolvimento da autonomia e flexibilidade curricular conferida às escolas, e considerando, entre outras, as prioridades e opções curriculares previstas no artigo 19.º do Decreto-Lei n.º 55/2018, de 6 de julho, as escolas organizam as suas matrizes curriculares na unidade de tempo que considerem mais adequada.
 
-2 - Sempre que as componentes de currículo inscritas nas matrizes curriculares-base constantes nos anexos i a iii do aludido decreto-lei, bem como dos anexos i a vi da presente portaria apresentem um valor único de referência, as escolas distribuem a carga horária entre as disciplinas dessa componente.
+2 - Sempre que as componentes de currículo inscritas nas matrizes curriculares-base constantes nos anexos i a iii do Decreto-Lei n.º 55/2018, de 6 de julho, bem como dos anexos i a vi-B da presente portaria apresentem um valor único de referência, as escolas distribuem a carga horária entre as disciplinas dessa componente.
 
 3 - Com o objetivo de encontrar respostas pedagogicamente adequadas ao contexto da turma ou grupo de alunos, as escolas podem gerir, num intervalo entre 0 % e 25 %, o total da carga horária por componente do currículo, procedendo à sua redistribuição entre as disciplinas dessa componente.
 
@@ -23,5 +23,7 @@
 11 - A gestão prevista no número anterior é da responsabilidade da escola que oferece o ensino básico geral quando o curso é frequentado em regime articulado.
 
 12 - As decisões tomadas no âmbito da gestão da carga horária, bem como as previstas no artigo seguinte, devem ser divulgadas aos pais e encarregados de educação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 29/2025/1 - Diário da República n.º 27/2025, Série I de 2025-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/29-2025-906519105), em vigor a partir de 2025-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2022 - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/65-2022-178478635), em vigor a partir de 2022-02-06

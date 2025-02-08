@@ -62,13 +62,15 @@
 
 [Artigo 25.º — Provas de avaliação externa](artigo-0025.md)
 
-[Artigo 26.º — Provas de aferição](artigo-0026.md)
+[Artigo 26.º — Provas de Monitorização da Aprendizagem](artigo-0026.md)
 
-[Artigo 27.º — Relatórios das provas de aferição](artigo-0027.md)
+[Artigo 27.º — Relatórios das provas de Monitorização da Aprendizagem](artigo-0027.md)
 
 [Artigo 28.º — Provas finais do ensino básico](artigo-0028.md)
 
 [Artigo 29.º — Condições especiais de realização de provas](artigo-0029.md)
+
+[Artigo 29.º-A — Provas-ensaio](artigo-0029-a.md)
 
 [Artigo 30.º — Classificação final de disciplina](artigo-0030.md)
 
@@ -103,6 +105,8 @@
 [Artigo 43.º — Nível de qualificação](artigo-0043.md)
 
 ### Capítulo III — Regime de frequência e de matrícula dos cursos artísticos especializados
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 29/2025/1 - Diário da República n.º 27/2025, Série I de 2025-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/29-2025-906519105), em vigor a partir de 2025-02-08
 
 [Artigo 44.º — Regimes de frequência](artigo-0044.md)
 

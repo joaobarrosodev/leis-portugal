@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Intervenientes e competências no processo de avaliação
 
-1 - No processo de avaliação das aprendizagens são intervenientes, para além dos constantes no artigo 15.º, os serviços e organismos do Ministério da Educação.
+1 - No processo de avaliação das aprendizagens são intervenientes, para além dos referidos no artigo 15.º, os serviços e organismos do Ministério da Educação, Ciência e Inovação.
 
 2 - Aos professores e outros profissionais intervenientes no processo de avaliação compete, designadamente, através da modalidade de avaliação formativa, em harmonia com as orientações definidas pelos órgãos com competências no domínio pedagógico-didático:
 
@@ -18,4 +18,6 @@ c) Reajustar, quando necessário, as práticas educativas orientando-as para a p
 
 6 - O diretor deve ainda garantir o acesso à informação e assegurar as condições de participação dos alunos e dos encarregados de educação, dos professores, e de outros profissionais intervenientes no processo, nos termos definidos no regulamento interno.
 
-7 - Aos serviços e organismos do Ministério da Educação, especificamente no âmbito da avaliação externa, compete providenciar atempadamente informação de qualidade decorrente do processo de avaliação, de forma a contribuir para a melhoria das aprendizagens e para a promoção do sucesso educativo.
+7 - Aos serviços e organismos do Ministério da Educação, Ciência e Inovação, especificamente no âmbito da avaliação externa, compete providenciar atempadamente informação de qualidade decorrente do processo de avaliação, de forma a contribuir para a melhoria das aprendizagens e para a promoção do sucesso educativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 29/2025/1 - Diário da República n.º 27/2025, Série I de 2025-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/29-2025-906519105), em vigor a partir de 2025-02-08
