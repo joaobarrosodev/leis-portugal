@@ -52,7 +52,7 @@ II - No âmbito dos IQS relativos a tempos em fila de espera nos estabelecimento
 
 III - No âmbito dos IQS relativos a demoras de encaminhamento de envios postais e dos IQS relativos a tempos em fila de espera nos estabelecimentos postais, devem ser observados os seguintes procedimentos:
 
-1 - A entidade que efetua a medição dos valores dos IQS mantém, em arquivo, uma cópia da base de dados utilizada para o cálculo dos valores anuais dos IQS reportados à ANACOM, em condições que permitam a sua disponibilização e análise em sede de auditoria. Uma cópia da mesma é enviada à ANACOM juntamente com o reporte dos valores anuais dos IQS. No caso dos IQS cuja medição é efetuada com base em objetos de teste (IQS referentes aos envios de correspondência normal, envios de correspondência prioritária, envios de correspondência normal em quantidade e jornais e publicações periódicas), a base de dados não contém informação que permita identificar os painelistas e os pontos de indução e de receção dos objetos de teste.
+1 - A entidade que efetua a medição dos valores dos IQS mantém, em arquivo, uma cópia da base de dados utilizada para o cálculo dos valores anuais dos IQS reportados à ANACOM, em condições que permitam a sua disponibilização e análise em sede de auditoria. Uma cópia da mesma é enviada à ANACOM juntamente com o reporte dos valores anuais dos IQS. No caso dos IQS cuja medição é efetuada com base em objetos de teste (IQS referentes aos envios de correspondência normal, envios de correspondência prioritária, jornais e publicações periódicas), a base de dados não contém informação que permita identificar os painelistas e os pontos de indução e receção dos objetos de teste.
 
 2 - O sistema de informação utilizado para a medição dos valores dos IQS guarda registo das alterações efetuadas em cada momento, identificando qual o utilizador, quando e o que foi alterado.
 
@@ -64,7 +64,7 @@ i) Nos casos dos envios postais: a representatividade do correio real;
 
 ii) No caso das observações dos tempos em fila de espera: a frequência e distribuição dos atendimentos ao longo do dia e da semana, a distribuição geográfica e o tipo de estabelecimentos postais;
 
-b) Em conformidade com as metodologias de medição dos IQS referentes aos envios de correspondência normal (norma EN 14508), aos envios de correspondência prioritária (norma EN 13850), aos envios de correspondência normal em quantidade e a jornais e publicações periódicas (norma EN 14534), determinadas pela ANACOM, os estudos de correio real são realizados pelo menos a cada três anos, o mesmo se aplicando aos estudos para efeitos de medição dos IQS relativos ao tempo em fila de espera;
+b) Em conformidade com as metodologias de medição dos IQS referentes aos envios de correspondência normal (norma EN 14508), aos envios de correspondência prioritária (norma EN 13850) e a jornais e publicações periódicas (norma EN 14534), determinadas pela ANACOM, os estudos de correio real são realizados pelo menos a cada três anos, o mesmo se aplicando aos estudos para efeitos da medição dos IQS relativos ao tempo em fila de espera;
 
 c) A atualização das matrizes de envios de amostra é efetuada com base em informação de tráfego real recente, recolhida não antes do ano anterior ao da aplicação da nova matriz de envios (isto é, para efeitos de determinação da matriz de envios a aplicar no apuramento de IQS nos anos t a t+2, a informação de tráfego real a utilizar nos estudos de correio real não deverá ser anterior ao ano t-1). De igual modo, a atualização das observações nos estabelecimentos postais é também efetuada com base em dados recolhidos não antes do ano anterior;
 
@@ -84,10 +84,12 @@ IV - No âmbito da medição dos IQS, recomenda-se que sejam observados os segui
 
 3 - No âmbito da validação da informação subjacente ao apuramento dos valores dos IQS, designadamente de validação da informação reportada pelos expedidores e recetores e de registo da mesma na base de dados para cálculo dos valores desses IQS, bem como para posterior clarificação e controlo da mesma (designadamente no âmbito de auditorias ou outros mecanismos de controlo a efetuar pela ANACOM), a entidade que efetua a medição dos valores dos IQS elabore uma tabela com a descrição de erros associados à informação dos objetos de teste, criando um campo na base de dados para registo do erro aplicável, caso exista.
 
-(<sup>i</sup>) Aplicáveis à medição dos IQS referentes aos envios de correspondência normal, envios de correspondência prioritária, envios de correspondência não normal em quantidade e jornais e publicações periódicas.
+(<sup>i</sup>) (i) Aplicáveis à medição dos IQS referentes aos envios de correspondência normal, envios de correspondência prioritária e jornais e publicações periódicas;
 
 (<sup>ii</sup>) Os "pacotões" são envios remetidos pela entidade que efetua a medição aos painelistas, que contêm, nomeadamente, os objetos de teste a enviar pelos painelistas expedidores aos painelistas recetores.
 
 (<sup>iii</sup>) Em todo o caso, respeitando-se as regras de endereçamento que estejam definidas pelo(s) PSU, que visem a melhoria da leitura de endereços e o tratamento automático dos envios postais, contribuindo para a melhoria da qualidade do serviço prestado pelo(s) PSU e para a eficiência do processo operacional e, assim, da prestação do serviço postal.
 
 118130524
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 30/2025/1 - Diário da República n.º 27/2025, Série I de 2025-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/30-2025-906519106), em vigor a partir de 2025-02-08

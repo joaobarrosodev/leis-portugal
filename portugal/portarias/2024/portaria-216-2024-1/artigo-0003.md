@@ -18,7 +18,7 @@ a) A informação adicional sobre cada IQS constante da tabela seguinte e para c
 
 | IQS | Informação adicional a remeter pelos CTT à ANACOM |  |  |
 | --- | --- | --- | --- |
-| IQS1 | Demora de encaminhamento da correspondência prioritária - continente | Informação referida no ponto 9 da norma EN 14508:2016 |  |
+| IQS1 | Demora de encaminhamento da correspondência prioritária - continente | Informação referida no ponto 7.4 da norma EN 13850:2020 |  |
 | Demora de encaminhamento da correspondência registada - continente | Informação sobre a percentagem cumulativa de envios de correspondência registada distribuídos no prazo de D+1 a D+10 e do total de envios considerados |  |  |
 | IQS2 | Demora de encaminhamento dos JPP ≤ semanal - continente | Informação referida no ponto 7 da norma EN 14534:2016 |  |
 | IQS3 | Demora de encaminhamento da correspondência prioritária - CAM | Informação referida no ponto 7.4 da norma EN 13850:2020 |  |
@@ -51,3 +51,5 @@ os
 
 1 a 7, com exceção da recolhida no âmbito da alínea b) do n.º 6, pode ser divulgada pela ANACOM, ao abrigo do disposto no artigo 53.º, n.º 1, da Lei Postal.
 11 - Os CTT devem identificar, se aplicável, a informação considerada confidencial, acompanhada da respetiva fundamentação, em conformidade com o disposto no n.º 2 do artigo 45.º da Lei Postal e a deliberação do conselho de administração da ANACOM de 2 de fevereiro de 2012 sobre a confidencialidade da informação facultada pelas empresas prestadoras de serviços postais ao regulador.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 30/2025/1 - Diário da República n.º 27/2025, Série I de 2025-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/30-2025-906519106), em vigor a partir de 2025-02-08

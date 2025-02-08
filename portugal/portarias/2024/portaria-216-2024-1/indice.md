@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo N.º 1 — (a que se refere o n.º 2 do artigo 1.º)](anexo-n-o-1/anexo.md)
 
 [Anexo N.º 2 — Procedimentos de medição dos IQS](anexo-n-o-2/anexo.md)

@@ -24,4 +24,6 @@ d) Alterações ao contrato em vigor.
 
 8 - O período de referência para efeitos de cumprimento dos IQS corresponde ao ano civil.
 
-9 - Os CTT obrigam-se a introduzir alterações nos procedimentos de cálculo dos IQS, que sejam determinadas pela ANACOM na sequência de auditorias ao sistema de medição dos mesmos.
+9 - Os CTT obrigam-se a introduzir alterações ao sistema de medição dos IQS que sejam determinadas pelo Governo, sob proposta da ANACOM, na sequência de auditorias ao sistema de medição dos mesmos.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 30/2025/1 - Diário da República n.º 27/2025, Série I de 2025-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/30-2025-906519106), em vigor a partir de 2025-02-08
