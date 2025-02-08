@@ -1,12 +1,14 @@
 ###### Artigo 28.º-B
 
-1. Sem prejuízo do disposto nos artigos 12.º a 15.º da Diretiva 2000/31/CE, os Estados-Membros asseguram que os fornecedores de plataformas de partilha de vídeos sob a sua jurisdição tomem medidas adequadas para proteger:
+1.
+
+Sem prejuízo do disposto nos artigos 12.º a 15.º da Diretiva 2000/31/CE, os Estados-Membros asseguram que os fornecedores de plataformas de partilha de vídeos sob a sua jurisdição tomem medidas adequadas para proteger:
 
 a) Os menores contra programas, vídeos gerados pelos utilizadores e comunicações comerciais audiovisuais suscetíveis de prejudicar o seu desenvolvimento físico, mental ou moral, nos termos do artigo 6.º-A, n.º 1;
 
 b) O público em geral contra programas, vídeos gerados pelos utilizadores e comunicações comerciais audiovisuais que contenham incitamentos à violência ou ao ódio contra grupos de pessoas ou membros desses grupos com base num dos motivos referidos no artigo 21.º da Carta;
 
-c) O público em geral contra programas, vídeos gerados pelos utilizadores e comunicações comerciais audiovisuais com conteúdos cuja divulgação constitua uma atividade que seja uma infração penal nos termos do direito da União, a saber, o incitamento público à prática de infrações terroristas, tal como disposto no artigo 5.º da Diretiva (UE) 2017/541, as infrações relativas à pornografia infantil, tal como disposto no artigo 5.º, n.º 4, da Diretiva 2011/93/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/893467c5-0a13-11e9-81b4-01aa75ed71a1.0020.03/DOC_1#E0001)), e as infrações de caráter racista e xenófobo, tal como disposto no artigo 1.º da Decisão-Quadro 2008/913/JAI.
+c) O público em geral contra programas, vídeos gerados pelos utilizadores e comunicações comerciais audiovisuais com conteúdos cuja divulgação constitua uma atividade que seja uma infração penal nos termos do direito da União, a saber, o incitamento público à prática de infrações terroristas, tal como disposto no artigo 5.º da Diretiva (UE) 2017/541, as infrações relativas à pornografia infantil, tal como disposto no artigo 5.º, n.º 4, da Diretiva 2011/93/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0001)), e as infrações de caráter racista e xenófobo, tal como disposto no artigo 1.º da Decisão-Quadro 2008/913/JAI.
 
 2. Os Estados-Membros asseguram que os fornecedores de plataformas de partilha de vídeos sob a sua jurisdição cumpram os requisitos estabelecidos no artigo 9.º, n.º 1, no que respeita às comunicações comerciais audiovisuais por si comercializadas, vendidas ou organizadas.
 

@@ -114,8 +114,6 @@
 
 [Artigo 30.º-A](artigo-0030-a.md)
 
-[Artigo 30.º-B](artigo-0030-b.md)
-
 ## CAPÍTULO XII
 
 ### DISPOSIÇÕES FINAIS
@@ -152,4 +150,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/893467c5-0a13-11e9-81b4-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2011/93/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à luta contra o abuso sexual e a exploração sexual de crianças e a pornografia infantil, e que substitui a Decisão-Quadro 2004/68/JAI do Conselho (JO L 335 de 17.12.2011, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/f5e5072d-e2ff-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2011/93/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à luta contra o abuso sexual e a exploração sexual de crianças e a pornografia infantil, e que substitui a Decisão-Quadro 2004/68/JAI do Conselho (JO L 335 de 17.12.2011, p. 1).
