@@ -18,13 +18,15 @@
 
 [Artigo 5.º — Apoios aos agricultores para aquisição de bens imediatos](artigo-0005.md)
 
-[Artigo 6.º — Isenção e diferimento de pagamento de contribuições à segurança social](artigo-0006.md)
+[Artigo 6.º — Isenção de pagamento de contribuições à segurança social](artigo-0006.md)
 
 [Artigo 7.º — Apoios a instituição particular de solidariedade social e equiparadas](artigo-0007.md)
 
 [Artigo 8.º — Reforço de técnicos da ação social e do Instituto da Segurança Social, I. P., e constituição de equipas específicas](artigo-0008.md)
 
 [Artigo 9.º — Avisos para financiamento de equipamentos sociais](artigo-0009.md)
+
+[Artigo 9.º-A — Avisos para financiamento de infraestruturas e bens móveis sinistrados de pessoas coletivas de direito privado sem fins lucrativos](artigo-0009-a.md)
 
 [Artigo 10.º — Incentivo financeiro extraordinário à manutenção de postos de trabalho](artigo-0010.md)
 
@@ -36,7 +38,7 @@
 
 [Artigo 14.º — Regime simplificado de redução ou suspensão em situação de crise empresarial](artigo-0014.md)
 
-[Artigo 15.º — Cumprimento de obrigações declarativas e fiscais](artigo-0015.md)
+[Artigo 15.º — Cumprimento de obrigações contributivas e fiscais](artigo-0015.md)
 
 #### Secção II — HABITAÇÃO
 
@@ -60,7 +62,7 @@
 
 #### Secção VI — INFRAESTRUTURAS E EQUIPAMENTOS
 
-[Artigo 22.º — Apoios à reposição e reparação de infraestruturas e equipamentos públicos municipais](artigo-0022.md)
+[Artigo 22.º — Apoios à reposição e reparação de infraestruturas e equipamentos públicos das autarquias locais](artigo-0022.md)
 
 [Artigo 23.º — Resiliência do território e aquisição e substituição de meios operacionais](artigo-0023.md)
 
@@ -99,3 +101,5 @@
 [Artigo 37.º — Regulamentação](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor e produção de efeitos](artigo-0038.md)
+
+[Assinatura](assinatura.md)
