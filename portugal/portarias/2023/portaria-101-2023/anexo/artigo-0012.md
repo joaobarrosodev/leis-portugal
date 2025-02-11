@@ -6,7 +6,7 @@ a) Relevância para a projeção da imagem de Portugal ou da região, ponderada 
 
 b) Exposição mediática em meios de comunicação social, ponderados os meios de comunicação social assegurados para a cobertura do evento, bem como a qualidade da exposição a alcançar pelo evento;
 
-c) Dinamização das economias locais, ponderada pelo valor e impacto gerado nas economias locais, em particular nos territórios de baixa densidade, incluindo o contributo do evento para o aumento da estada média e das receitas por via da atração de públicos específicos ou da melhoria da experiência turística;
+c) Dinamização das economias locais, ponderada pelo valor e impacto gerado nas economias locais, em particular nos territórios de baixa densidade, incluindo o contributo do evento para o aumento da estada média e das receitas por via da atração de públicos específicos ou da melhoria da experiência turística, sendo que, no caso dos planos de eventos a que se refere a alínea c) do n.º 1 do artigo 6.º, é ainda ponderado o grau de dispersão dos eventos pela região e ao longo do ano;
 
 d) Inovação e sustentabilidade, ponderada pelo grau de novidade do evento, pela diferenciação que demonstra, assim como pelo grau de soluções e iniciativas associadas à sustentabilidade económica, ambiental e social que apresenta.
 
@@ -21,5 +21,9 @@ c) Grau de relevância 3: pontuação global entre 15 e 16;
 d) Grau de relevância 4: pontuação global entre 17 e 18;
 
 e) Grau de relevância 5: pontuação global de 19 e 20.
+
+3 - No caso dos planos anuais de eventos a que se refere a alínea c) do n.º 1 do artigo 6.º do presente Regulamento, os mesmo são avaliados em função dos critérios definidos no n.º 1 do presente artigo, sendo elegíveis os planos que demonstrem preencher todos os critérios aí definidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 34/2025/1 - Diário da República n.º 28/2025, Série I de 2025-02-10](https://diariodarepublica.pt/dr/detalhe/portaria/34-2025-906727861), em vigor a partir de 2025-02-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 429/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/429-2023-229915933), em vigor a partir de 2023-12-13

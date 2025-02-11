@@ -2,10 +2,14 @@
 
 1 - São enquadráveis no sistema de incentivos Portugal Events as operações de organização e realização dos seguintes tipos de eventos:
 
-a) Eventos associados ao desenvolvimento de produtos turísticos estratégicos, que sejam, pela sua escala, catalisadores da atração de turistas, contribuam para a dinamização das economias locais e sejam capazes de projetar a imagem de Portugal ou da região onde se realizam;
+a) Eventos associados ao desenvolvimento de produtos turísticos estratégicos, que sejam, pela sua escala, catalisadores da atração de turistas, e sejam capazes de projetar a imagem de Portugal;
 
-b) Eventos associativos ou corporativos.
+b) Eventos associativos ou corporativos;
 
-2 - Não são enquadráveis operações de organização e realização de eventos que correspondam a patrocínios individuais ou que não estejam direcionados para os mercados externos prioritários definidos na Estratégia Turismo 2027 e refletidos no Plano de Marketing Anual para a promoção turística do Turismo de Portugal, I. P.
+c) Eventos de natureza local ou regional, que sejam capazes de dinamizar as economias locais, potenciar a atração de turistas e de contribuir para a projeção da imagem da região onde se realizam.
+
+2 - Não são enquadráveis operações de organização e realização de eventos que correspondam a patrocínios individuais ou que não estejam direcionados para os mercados prioritários definidos no referencial estratégico nacional em vigor para o turismo e refletidos no Plano de Marketing Anual para a promoção turística do Turismo de Portugal, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 34/2025/1 - Diário da República n.º 28/2025, Série I de 2025-02-10](https://diariodarepublica.pt/dr/detalhe/portaria/34-2025-906727861), em vigor a partir de 2025-02-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 429/2023 - Diário da República n.º 238/2023, Série I de 2023-12-12](https://diariodarepublica.pt/dr/detalhe/portaria/429-2023-229915933), em vigor a partir de 2023-12-13
