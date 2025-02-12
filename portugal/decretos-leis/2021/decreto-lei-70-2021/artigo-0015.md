@@ -6,7 +6,7 @@ a) Apresentar na escola de matrícula o portefólio do seu educando, com a regul
 
 b) Inscrever o aluno, nos termos e prazos estabelecidos na legislação em vigor, para a realização de:
 
-i) Provas de aferição;
+i) Provas de Monitorização da Aprendizagem (ModA);
 
 ii) Provas finais do ensino básico;
 
@@ -19,3 +19,5 @@ c) Garantir a presença do aluno nas provas e exames a que se refere a alínea a
 d) Comparecer na escola de matrícula sempre que notificado para o efeito;
 
 e) Celebrar o protocolo de colaboração e cumprir as obrigações dele decorrentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2025 - Diário da República n.º 29/2025, Série I de 2025-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2025-906913019), em vigor a partir de 2025-02-12

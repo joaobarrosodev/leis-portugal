@@ -26,7 +26,7 @@ f) A possibilidade de a equipa multidisciplinar de apoio à educação inclusiva
 
 g) A realização das provas de equivalência à frequência, das provas finais do ensino básico e dos exames finais nacionais, nos termos da legislação em vigor;
 
-h) A realização das provas de aferição, nos termos dos normativos em vigor;
+h) A realização das provas de Monitorização da Aprendizagem (ModA), nos termos dos normativos em vigor;
 
 i) A obrigação de se manterem atualizados os dados relativos à identificação das partes, bem como outros elementos relevantes;
 
@@ -51,3 +51,5 @@ c) Demonstrar a existência de meios técnicos adequados para o efeito;
 d) Ser dirigido ao diretor da escola, a quem compete a decisão.
 
 8 - O protocolo de colaboração, bem como as respetivas alterações são remetidos, para depósito, à Direção-Geral dos Estabelecimentos Escolares (DGEstE), nos 10 dias úteis subsequentes à data da sua assinatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2025 - Diário da República n.º 29/2025, Série I de 2025-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2025-906913019), em vigor a partir de 2025-02-12

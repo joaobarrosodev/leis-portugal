@@ -12,7 +12,7 @@
 
 a) O protocolo de colaboração;
 
-b) Relatórios individuais das provas de aferição, quando aplicável;
+b) Relatórios individuais das provas de Monitorização da Aprendizagem (ModA), quando aplicável;
 
 c) Relatórios médicos e ou de avaliação psicológica, sempre que úteis ao percurso educativo e formativo do aluno;
 
@@ -21,3 +21,5 @@ d) Registo da participação em projetos no âmbito do voluntariado ou de nature
 e) Outros considerados relevantes.
 
 6 - O disposto nos números anteriores está sujeito aos limites constitucionais e legais, designadamente ao previsto na legislação sobre proteção de dados, no que diz respeito ao acesso e tratamento de dados e ao sigilo profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2025 - Diário da República n.º 29/2025, Série I de 2025-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2025-906913019), em vigor a partir de 2025-02-12
