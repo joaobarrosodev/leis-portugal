@@ -8,7 +8,7 @@ Para efeitos do relatório de inspeção:
 
 a) Considera-se que uma viagem de pesca está em curso se o navio inspecionado tiver a bordo capturas efetuadas na Área de Regulamentação durante a viagem;
 
-b) Na comparação entre os registos do diário de produção e os do diário de pesca, os inspetores devem converter em peso vivo o peso de produção, recorrendo a fatores de conversão enunciados nos anexos XIII, XIV e XV do Regulamento de Execução (UE) n.º 404/2011 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/5bd2add5-e090-11ee-8b2b-01aa75ed71a1.0020.02/DOC_1#E0005)); para os navios de pesca da União relativamente às espécies e às apresentações não abrangidas nesses anexos, aplicam-se os fatores de conversão utilizados pelo capitão do navio;
+b) Na comparação entre os registos do diário de produção e os do diário de pesca, os inspetores devem converter em peso vivo o peso de produção, recorrendo a fatores de conversão enunciados nos anexos XIII, XIV e XV do Regulamento de Execução (UE) n.º 404/2011 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/757888a9-0455-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0005)); para os navios de pesca da União relativamente às espécies e às apresentações não abrangidas nesses anexos, aplicam-se os fatores de conversão utilizados pelo capitão do navio;
 
 c) Os inspetores devem:
 
