@@ -16,7 +16,7 @@ a) A composição da tripulação de voo e o número de tripulantes de voo nos p
 
 b) Sempre que requerido pelo tipo de operação, a tripulação de voo deve incluir um número adicional de tripulantes, que não poderá ser inferior ao especificado no manual de operações;
 
-c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/8cb6b663-598d-11ef-acbc-01aa75ed71a1.0019.03/DOC_1#E0044)), adequadas às funções que lhes são atribuídas;
+c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0044)), adequadas às funções que lhes são atribuídas;
 
 d) Os tripulantes de voo podem ser substituídos durante o voo, nas suas funções aos comandos, por outros tripulantes devidamente qualificados para o efeito;
 

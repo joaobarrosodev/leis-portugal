@@ -1,6 +1,6 @@
 #### CERTIFICAÇÃO COMO OPERADOR AÉREO
 
-a) Sem prejuízo do disposto no Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/8cb6b663-598d-11ef-acbc-01aa75ed71a1.0019.03/DOC_1#E0041)), antes de começar a realizar [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) operações de transporte aéreo comercial**◄**, o operador deve requerer e obter um certificado de operador aéreo (COA) emitido pela autoridade competente;
+a) Sem prejuízo do disposto no Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0041)), antes de começar a realizar [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) operações de transporte aéreo comercial**◄**, o operador deve requerer e obter um certificado de operador aéreo (COA) emitido pela autoridade competente;
 
 b) Para tal, o operador deve fornecer à autoridade competente as seguintes informações:
 
@@ -20,7 +20,7 @@ b) Para tal, o operador deve fornecer à autoridade competente as seguintes info
 
 c) Os requerentes devem demonstrar à autoridade competente:
 
-1) Cumprem todos os requisitos do anexo IV do Regulamento (CE) n.º 216/2008, do presente anexo (Parte-ORO), do anexo IV (Parte-CAT) e do anexo V (Parte-SPA) do presente regulamento e do anexo I (Parte-26) do Regulamento (UE) 2015/640 ([^16^](http://publications.europa.eu/resource/cellar/8cb6b663-598d-11ef-acbc-01aa75ed71a1.0019.03/DOC_1#E0042));
+1) Cumprem todos os requisitos do anexo IV do Regulamento (CE) n.º 216/2008, do presente anexo (Parte-ORO), do anexo IV (Parte-CAT) e do anexo V (Parte-SPA) do presente regulamento e do anexo I (Parte-26) do Regulamento (UE) 2015/640 ([^16^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0042));
 
 2) Todas as aeronaves operadas dispõem de um certificado de aeronavegabilidade (CofA) em conformidade com o Regulamento (UE) n.º 748/2012 ou são tomadas em locação sem tripulação, em conformidade com a secção ORO.AOC.110, alínea d); e
 

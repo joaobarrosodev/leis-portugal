@@ -26,9 +26,9 @@ b) A aprovação de um acordo de tomada em locação com tripulação é suspens
 
 1) O COA do locador ou do locatário for suspenso ou cancelado;
 
-2) O locador for objeto de uma proibição de operação, nos termos do Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/8cb6b663-598d-11ef-acbc-01aa75ed71a1.0019.03/DOC_1#E0011));
+2) O locador for objeto de uma proibição de operação, nos termos do Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0011));
 
-3) A aprovação emitida em conformidade com o Regulamento (UE) n.º 452/2014 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/8cb6b663-598d-11ef-acbc-01aa75ed71a1.0019.03/DOC_1#E0012)) foi suspensa, revogada ou devolvida;
+3) A aprovação emitida em conformidade com o Regulamento (UE) n.º 452/2014 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0012)) foi suspensa, revogada ou devolvida;
 
 c) A aprovação de um acordo de tomada em locação sem tripulação deve ser suspensa ou cancelada se:
 
@@ -38,7 +38,7 @@ c) A aprovação de um acordo de tomada em locação sem tripulação deve ser s
 
 d) Em caso de pedido de aprovação prévia de um acordo de cedência de locação sem tripulação, em conformidade com a secção ORO.AOC.110, alínea e), a autoridade competente deve assegurar:
 
-1) A coordenação adequada com a autoridade competente responsável pela supervisão contínua da aeronave, em conformidade com o Regulamento (UE) n.º 1321/2014 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/8cb6b663-598d-11ef-acbc-01aa75ed71a1.0019.03/DOC_1#E0013)), ou pelas operações da aeronave, caso se trate de entidades diferentes;
+1) A coordenação adequada com a autoridade competente responsável pela supervisão contínua da aeronave, em conformidade com o Regulamento (UE) n.º 1321/2014 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0013)), ou pelas operações da aeronave, caso se trate de entidades diferentes;
 
 2) A aeronave é retirada em tempo útil do COA do operador, com exceção dos casos especificados na subsecção ORO.GEN.310 do anexo III;
 
