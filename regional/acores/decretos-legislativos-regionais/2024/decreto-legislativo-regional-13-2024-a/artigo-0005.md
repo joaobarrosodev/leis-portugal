@@ -20,4 +20,6 @@ b) O valor correspondente, no limite, a 25 % da retribuição mínima mensal gar
 
 8 - O acesso aos benefícios elencados no presente artigo é permitido a mais do que um descendente do bombeiro e pode ser usufruído em simultâneo com este.
 
-9 - Os bombeiros voluntários dos quadros de comando e ativo têm direito ao reembolso de 50 % das despesas suportadas com centros de atividades de tempos livres.
+9 - Os bombeiros voluntários dos quadros de comando e ativo têm direito ao reembolso de 50 % das despesas suportadas com centros de atividades de tempos livres, nos termos e condições a definir por decreto regulamentar regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2025/A - Diário da República n.º 30/2025, Série I de 2025-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2025-907097152), em vigor a partir de 2025-02-13

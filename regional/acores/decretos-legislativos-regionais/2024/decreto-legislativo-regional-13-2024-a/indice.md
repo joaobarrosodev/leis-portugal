@@ -58,6 +58,10 @@
 
 [Artigo 28.º — Plano de uniformes, insígnias e identificações dos bombeiros](artigo-0028.md)
 
+[Artigo 28.º-A — Regulamentação](artigo-0028-a.md)
+
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
