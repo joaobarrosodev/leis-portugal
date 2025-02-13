@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-12-29 | DIRETIVA DELEGADA (UE) 2022/2407 |
 | 2023-06-21 | DECISÃO DE EXECUÇÃO (UE) 2023/1198 |
 | 2024-06-28 | DECISÃO DE EXECUÇÃO (UE) 2024/1762 |
+| 2025-02-13 | DIRETIVA DELEGADA (UE) 2025/149 |
