@@ -46,6 +46,8 @@ Para efeitos do presente anexo (Parte MED), entende-se por:
 
 — «competência cromática», a aptidão de um requerente para distinguir facilmente as cores utilizadas na navegação aérea e identificar corretamente as luzes coloridas da aviação;
 
+— «operação de serviços de emergência médica com helicópteros (HEMS)», um «voo HEMS», na aceção do ponto 61) do anexo I do Regulamento (UE) n.º 965/2012;
+
 — «investigação», a avaliação de uma suspeita de patologia num requerente por meio de exames e testes destinados a verificar a presença ou a ausência de uma situação clínica;
 
 — «conclusão médica acreditada», a conclusão de um ou mais médicos especialistas, aceitável pela autoridade de licenciamento, fundamentada em critérios objetivos e não discriminatórios adequados ao caso em apreço, em consulta com responsáveis pelas operações de voo ou outros peritos considerados necessários, que pode justificar uma avaliação do risco operacional;
@@ -184,7 +186,7 @@ b) *Emissão inicial*
 
 c) *Revalidação e renovação*
 
-1. Os certificados médicos de classe 1 e de classe 2 devem ser revalidados e renovados por um CMA ou por um EMA.
+1) Os certificados médicos de classe 1 e de classe 2 devem ser revalidados e renovados por um AeMC ou por um AME. Especificamente, os certificados médicos de classe 1 para requerentes que tenham completado 60 anos e estejam envolvidos em operações HEMS monopiloto devem ser revalidados e renovados principalmente por um AeMC ou, ao critério da autoridade competente, por um AME experiente designado pela autoridade competente.
 
 2. Os certificados médicos para LAPL devem ser revalidados e renovados por um CMA ou por um EMA. Podem igualmente ser revalidados e renovados por um MG se tal for permitido pela legislação nacional do Estado-Membro da autoridade de licenciamento à qual foi efetuado o pedido de certificado médico.
 

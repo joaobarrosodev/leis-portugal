@@ -62,6 +62,12 @@ d) Completaram com êxito uma formação prática com uma duração de, pelo men
 
 a) Os cursos de formação em medicina aeronáutica referidos em MED.D.010, alínea b), e em MED.D.015, alínea c), só podem ser ministrados após a aprovação prévia do curso pela autoridade competente do Estado-Membro onde a organização de formação tem o seu local de atividade principal. Para a obtenção desta aprovação, a organização de formação deve demonstrar que o programa do curso estabelece os objetivos de aprendizagem fundamentais à aquisição das competências necessárias e que as pessoas responsáveis por ministrar a formação possuem o conhecimento e a experiência adequada.
 
+a-A) Para demonstração da conformidade com as secções MED.D.010, alínea b) e MED.D.015, alínea c), a autoridade competente pode aceitar um curso de formação de medicina aeronáutica realizado pelo requerente fora do território pelo qual os Estados-Membros são responsáveis ao abrigo da Convenção de Chicago, desde que estejam preenchidas as seguintes condições:
+
+i) a autoridade competente avaliou e verificou o programa de estudos em conformidade com a secção ARA.MED.200, alínea c), ponto 1), do anexo VI;
+
+ii) o requerente concluiu um módulo de formação específico sobre os requisitos médicos aeronáuticos especificados no presente anexo (parte MED), conforme previsto pela autoridade competente.
+
 b) Exceto no caso de formação de reciclagem, os cursos devem ser concluídos com um exame escrito sobre as matérias incluídas no conteúdo dos cursos.
 
 c) A organização de formação deve emitir um certificado de conclusão do curso com aproveitamento aos participantes depois de estes obterem aprovação no exame.

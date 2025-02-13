@@ -1,18 +1,42 @@
 #### REQUISITOS ESPECÍFICOS PARA A CERTIFICAÇÃO MÉDICA AERONÁUTICA
 
-A autoridade competente nomeia um ou mais avaliadores médicos para desempenharem as funções previstas na presente Secção. Os avaliadores médicos devem ser licenciados e qualificados em medicina e possuir:
+A autoridade competente nomeia um ou mais avaliadores médicos para desempenharem as funções de medicina aeronáutica previstas no presente regulamento. Os avaliadores médicos devem ser licenciados e qualificados em medicina e possuir:
 
-a) Uma experiência profissional mínima de cinco anos no domínio da medicina;
+a) Experiência profissional de pós-graduação de cinco anos no domínio da medicina clínica;
 
-b) Conhecimentos e experiência específicos no domínio da medicina aeronáutica; e
+b) Conhecimentos e experiência específicos no domínio da medicina aeronáutica e prática médica aeronáutica;
 
-c) Formação específica em certificação médica.
+c) Formação específica em certificação médica aeronáutica.
 
-Caso um AeMC ou um examinador médico aeronáutico (AME) remeta para a autoridade de licenciamento a decisão sobre a aptidão de um requerente:
+Quando um AeMC ou um examinador médico aeronáutico (AME) tiver remetido a decisão sobre a aptidão de um requerente para o avaliador médico da autoridade de licenciamento, devem ser tomadas as seguintes medidas:
 
-a) O avaliador médico ou a equipa médica da autoridade competente avalia a documentação médica relevante e, se necessário, solicita documentação, exames e testes clínicos adicionais; e
+a) O avaliador médico ou a equipa médica designada pelo avaliador médico avalia a documentação médica relevante e, se necessário, solicita documentação, exames e testes clínicos adicionais;
 
-b) O avaliador médico determina a aptidão do requerente para fins de emissão de certificado médico, se necessário com uma ou mais restrições.
+b) O avaliador médico determina a aptidão do requerente para fins de emissão de certificado médico, se necessário com uma ou mais restrições;
+
+c) O avaliador médico deve informar o AeMC ou o AME da decisão;
+
+d) Caso o requerente seja considerado apto, o avaliador médico deve emitir, se for caso disso, o certificado médico ou delegar a emissão no AeMC ou no AME que remeteu o respetivo requerente.
+
+a) A autoridade de licenciamento deve estabelecer um procedimento para restringir, suspender ou revogar um certificado médico.
+
+b) A autoridade de licenciamento deve restringir, suspender ou revogar um certificado médico se existirem provas de que:
+
+1) O certificado médico foi falsificado ou obtido por falsas declarações ou provas falsas;
+
+2) O certificado médico foi utilizado em violação do disposto na secção MED.A.020 do anexo IV;
+
+3) O titular do certificado médico deixou de estar em conformidade com o anexo IV (parte MED);
+
+c) A autoridade de licenciamento pode igualmente suspender ou revogar um certificado médico mediante pedido escrito do titular de um certificado médico.
+
+d) Em caso de restrição, suspensão ou revogação de um certificado médico, a autoridade de licenciamento deve informar o AME ou o AeMC emissor sobre o motivo da restrição, suspensão ou revogação.
+
+e) Em caso de suspensão ou revogação de um certificado médico, a autoridade de licenciamento deve assegurar o cumprimento das disposições da secção MED.A.046 do anexo IV (parte MED).
+
+f) A autoridade de licenciamento deve estabelecer um procedimento para restabelecer um certificado médico.
+
+A autoridade competente deve estabelecer um procedimento de consulta de CMA e de EMA em conformidade com o anexo IV (parte MED).
 
 O certificado médico deve ser conforme com as seguintes especificações:
 
@@ -20,15 +44,13 @@ a) Conteúdo
 
 1. Estado em que a licença de piloto foi emitida ou requerida (I),
 
-2. Classe do certificado médico (II),
-
-3. Número do certificado, começando pelo código ONU do Estado em que a licença de piloto foi emitida ou requerida, seguido de um código numérico e/ou alfabético, em numeração árabe e carateres latinos (III),
+3. Número do certificado médico, começando pelo código ONU do Estado em que a licença de piloto foi emitida ou requerida, seguido de um código numérico e/ou alfabético, em numeração árabe e carateres latinos (III),
 
 4. Nome do titular (IV),
 
 5. Nacionalidade do titular (VI),
 
-6. Data de nascimento do titular: (dd/mm/aaaa) (XIV),
+6. Data de nascimento do titular: (dd/mm/yyyy) (IV-A),
 
 7. Assinatura do titular (VII),
 
@@ -36,65 +58,75 @@ a) Conteúdo
 
 9. Prazo de validade do certificado médico (IX) para:
 
-i) Classe 1 – Operações comerciais monopiloto de transporte de passageiros,
+i) Classe 1,
 
-ii) Classe 1 – Outras operações comerciais,
+ii) Classe 1 — Operações comerciais monopiloto de transporte de passageiros,
 
 iii) Classe 2,
 
 iv) LAPL,
 
-10) Data do exame médico,
+10. Data do exame médico,
 
-11) Data do último eletrocardiograma,
+11. Data do último e do próximo eletrocardiograma,
 
-12) Data do último audiograma,
+12. Data do último e do próximo audiograma,
 
-13) Data de emissão e assinatura do AME ou do avaliador médico que emitiu o certificado. Este campo pode ser usado para acrescentar os GMP, caso tenham competência para emitir certificados médicos ao abrigo da legislação do Estado-Membro de emissão da licença.
+12-A. Data do último e do próximo exame oftalmológico,
 
-14) Selo ou carimbo (XI)
+13. Data de emissão e assinatura do AME ou do avaliador médico que emitiu o certificado. Este campo pode ser usado para acrescentar os GMP, caso tenham competência para emitir certificados médicos ao abrigo da legislação do Estado-Membro de emissão da licença,
 
-b) Material: exceto no caso das LAPL emitidas por um GMP, o papel ou outro material utilizado deve impedir ou revelar imediatamente eventuais alterações ou rasuras. A introdução ou eliminação de rubricas do formulário requer uma autorização expressa da autoridade responsável pelo licenciamento.
+14. Selo ou carimbo (XI),
 
-c) Língua: os certificados devem ser redigidos na(s) língua(s) nacional(is) e em inglês, bem como noutras línguas que a autoridade responsável pelo licenciamento considere pertinentes.
+15. Outras informações.
+
+b) O papel ou outro material utilizado deve impedir ou revelar facilmente eventuais alterações ou rasuras. A introdução ou eliminação de rubricas do formulário requer uma autorização expressa da autoridade responsável pelo licenciamento.
+
+c) Língua: Os certificados médicos são redigidos na(s) língua(s) nacional(is) e na língua inglesa, bem como noutras línguas consideradas pertinentes pela autoridade competente.
 
 d) As datas mencionadas no certificado médico devem obedecer ao formato dd/mm/aaaa.
 
-A autoridade competente utiliza os seguintes formulários:
+A autoridade competente deve fornecer aos EMA o formato dos seguintes documentos:
 
-a) Formulário de pedido de certificado médico;
+a) O formulário de pedido de certificado médico;
 
-b) Formulário de relatório de exame para os requerentes das classes 1 e 2; e
+b) O formulário de relatório de exame para os requerentes das classes 1 e 2;
 
-c) Formulário de relatório de exame para os requerentes de licenças de piloto de aeronaves ligeiras (LAPL).
+c) O formulário de relatório de exame para os requerentes de licenças de piloto de aeronaves ligeiras (LAPL).
 
-A autoridade competente estabelece, se for caso disso, um sistema de informação dos médicos de clínica geral (GMP), para assegurar que os mesmos conhecem os requisitos médicos definidos na Secção MED.B.095.
+A autoridade competente estabelece, se for caso disso, um sistema de informação dos médicos de clínica geral (GMP), para assegurar que os mesmos conhecem os requisitos aplicáveis definidos no presente regulamento.
 
-a) Além dos registos previstos na Secção ARA.GEN.220, a autoridade competente inclui no seu sistema de conservação de registos informações sobre as avaliações e os exames médicos aeronáuticos apresentados pelos AME, AeMC ou GMP.
+a) Além dos registos previstos na secção ARA.GEN.220, a autoridade competente inclui no seu sistema de conservação de registos informações sobre as avaliações e os exames médicos aeronáuticos apresentados pelos AME, AeMC ou GMP.
 
-b) Os registos médicos aeronáuticos relativos a titulares de licenças são conservados por um período mínimo de 10 anos a contar do termo da validade do último certificado médico.
+b) Os registos médicos aeronáuticos relativos a requerentes/titulares de licenças são conservados por um período mínimo de 10 anos a contar do termo da validade do último certificado médico.
 
-c) Para fins de avaliação e de normalização médica aeronáutica, os registos médicos aeronáuticos só são disponibilizados mediante consentimento escrito do requerente/titular da licença:
+c) Para fins de avaliação e de normalização médica aeronáutica, os registos médicos aeronáuticos só são disponibilizados mediante consentimento escrito do requerente/titular da licença às seguintes entidades:
 
-1. Ao AeMC, AME ou GMP, para fins de realização de uma avaliação médica aeronáutica;
+1) Ao AeMC, AME ou GMP, para fins de realização de uma avaliação médica aeronáutica;
 
-2. À junta médica suscetível de ser criada pela autoridade competente para segunda avaliação de casos limite;
+2) À junta médica suscetível de ser criada pela autoridade competente para segunda avaliação de casos limite;
 
-3. Aos avaliadores médicos com competência para realizarem uma avaliação médica aeronáutica;
+3) Aos avaliadores médicos com competência para realizarem uma avaliação médica aeronáutica;
 
-4. Ao avaliador médico da autoridade competente de outro Estado-Membro para fins de supervisão cooperativa;
+4) Ao avaliador médico da autoridade competente de outro Estado-Membro para fins de supervisão cooperativa;
 
-5. Ao requerente/titular da licença em causa, mediante pedido escrito do próprio; e
+5) Ao requerente/titular da licença em causa, mediante pedido escrito do próprio;
 
-6. À Agência, após a eliminação dos dados pessoais do requerente/titular da licença, para fins de normalização.
+6) À Agência para efeitos de normalização, de forma a garantir que o segredo médico é sempre respeitado.
 
-d) A autoridade competente pode disponibilizar os registos médicos aeronáuticos para outros fins que não os mencionados na alínea c), de acordo com o disposto na Diretiva 95/46/CE, conforme transposta para o direito nacional.
+d) A autoridade competente pode disponibilizar registos médicos aeronáuticos para outros fins que não os mencionados na alínea c), em conformidade com o Regulamento (UE) 2016/679.
 
 e) A autoridade competente mantém listas:
 
-1. De todos os AME titulares de certificados válidos por ela emitidos; e
+1) Dos AeMC e AME que certificou;
 
-2. Se for caso disso, de todos os GMP que exercem funções de AME no seu território.
+2) Dos AME certificados por outras autoridades competentes que exercem os seus privilégios no seu território e a quem prestou informações em conformidade com a secção MED.D.001, alínea f), ponto 3), do anexo IV (Parte MED);
+
+3) Aos GMP que exerçam os seus privilégios em conformidade com a secção MED.A.040 do anexo IV (Parte MED), se aplicável;
+
+4) Aos OHMP que tenham notificado a autoridade competente da sua intenção de realizar avaliações médicas aeronáuticas da tripulação de cabina em conformidade com as secções MED.C.005, alínea c), e MED.D.040 do anexo IV (parte MED), se aplicável.
+
+f) A autoridade competente deve analisar os dados de saúde dos pilotos com mais de 60 anos, especialmente dos que participam em operações HEMS monopiloto, e comunicar anualmente esses dados de saúde à AESA de forma anonimizada e agregada.
 
 a) A agência cria e gere um repositório central, o repositório europeu de medicina aeronáutica (EAMR).
 
@@ -114,7 +146,7 @@ c) Para os efeitos especificados na alínea b), as seguintes pessoas devem ter a
 
 d) As autoridades de licenciamento, os EMA e os CMA referidos na alínea c) devem, de cada vez e imediatamente após terem examinado um requerente ou um titular de um certificado médico de classe 1, introduzir os dados referidos na alínea b) no EAMR, ou atualizá-los, se necessário.
 
-e) Se os dados forem dados pessoais, tal como definido na alínea a) do artigo 2.o do Regulamento (CE) n.o 45/2001 ([^8^](http://publications.europa.eu/resource/cellar/ec4714b8-b161-11ef-acb1-01aa75ed71a1.0019.02/DOC_1#E0023)), as autoridades de licenciamento, os EMA e os CMA devem, sempre que introduzem ou atualizam os dados, informar previamente o requerente ou o titular do certificado de classe 1.
+e) Se os dados forem dados pessoais, tal como definido na alínea a) do artigo 2.o do Regulamento (CE) n.o 45/2001 ([^8^](http://publications.europa.eu/resource/cellar/ca1f805c-35da-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023)), as autoridades de licenciamento, os EMA e os CMA devem, sempre que introduzem ou atualizam os dados, informar previamente o requerente ou o titular do certificado de classe 1.
 
 f) A agência deve garantir a integridade e a segurança do EAMR e das informações aí contidas mediante infraestruturas informáticas adequadas. Deve estabelecer e aplicar, em consulta com as autoridades nacionais competentes, os protocolos e as medidas tecnológicas necessárias para assegurar que qualquer acesso ao EAMR e às informações aí contidas é legítimo e seguro.
 
@@ -122,17 +154,39 @@ g) A agência deve assegurar que as informações contidas no EAMR são suprimid
 
 h) A agência deve assegurar que os requerentes ou titulares de certificados médicos de classe 1 podem ter acesso a todas as informações que lhes digam respeito contidas no EAMR e que estejam informados de que podem solicitar que as informações sejam retificadas ou suprimidas. As autoridades de licenciamento devem avaliar esses pedidos e, se considerarem que as informações em causa são incorretas ou desnecessárias para os fins especificados na alínea b), assegurar que as informações são retificadas ou suprimidas.
 
-a) O procedimento de certificação para um AME deve cumprir o disposto na Secção ARA.GEN.315. Antes da emissão do certificado, a autoridade competente deve obter provas de que o consultório do AME dispõe de todos os equipamentos necessários para realizar os exames médicos aeronáuticos previstos para o certificado de AME requerido.
+Sem prejuízo do disposto na secção ARA.GEN.315, aplica-se o seguinte:
 
-b) Se considerar que o AME satisfaz os requisitos aplicáveis, a autoridade competente emite, revalida, renova ou altera o certificado do AME por um período não superior a três anos, utilizando o formulário previsto no apêndice VII da presente parte.
+a) A autoridade competente deve assegurar que, antes da emissão, revalidação, renovação ou extensão dos privilégios de um certificado de AME, os requerentes demonstram a sua competência médica aeronáutica em conformidade com o anexo IV, secção MED.D.030, alíneas a), ponto 6), e b), ponto 5);
+
+b) A autoridade competente deve dispor de um procedimento para assegurar que, antes de emitir o certificado de AME, dispõe de provas de que o consultório de AME está equipado e que existem processos adequados para realizar exames médicos aeronáuticos no âmbito do certificado de AME requerido. No caso de haver múltiplos consultórios de AME, todos devem ser especificados no certificado de AME;
+
+c) Para os requerentes referidos na secção MED.D.020, alínea a-A), do anexo IV, a autoridade competente pode aceitar um curso de formação em medicina aeronáutica concluído por um requerente fora dos territórios pelos quais os Estados-Membros são responsáveis ao abrigo da Convenção de Chicago, desde que a autoridade competente tenha efetuado todos os seguintes elementos:
+
+1) Avaliou e verificou que o programa do curso é equivalente aos cursos de formação em medicina aeronáutica disponíveis nos Estados-Membros;
+
+2) Forneceu ao requerente um módulo de formação específico sobre os requisitos médicos aeronáuticos especificados no anexo IV (Parte MED);
+
+d) Se considerar que o AME satisfaz os requisitos aplicáveis, a autoridade competente emite, revalida, renova ou altera o certificado do AME por um período não superior a três anos, utilizando o formulário previsto no apêndice VII.
 
 A autoridade competente de um Estado-Membro notifica a Agência e as autoridades competentes dos outros Estados-Membros caso os exames médicos aeronáuticos para LAPL possam ser realizados no seu território por GMP.
 
-Ao desenvolver o programa de supervisão contínua previsto na Secção ARA.GEN.305, a autoridade competente tem em conta o número de AME e de GMP que exercem os seus privilégios no território sob a sua supervisão.
+Ao elaborar o programa de supervisão contínua referido na secção ARA.GEN.305, a autoridade competente deve ter em conta:
 
-a) A autoridade competente restringe, suspende ou cancela um certificado de AME nos seguintes casos:
+1) O número de AME e GMP que exercem os seus privilégios no território onde a autoridade competente realiza a supervisão;
 
-1. Se o AME deixar de cumprir os requisitos aplicáveis;
+2) O número de AME certificados por autoridades competentes de outros Estados-Membros que exercem os seus privilégios no território onde a autoridade competente realiza a supervisão;
+
+3) Uma avaliação baseada no risco da atividade dos AME e dos GMP.
+
+Sem prejuízo do disposto na secção ARA.GEN.300, alínea e):
+
+a) Se um AME ou AeMC exercer a sua atividade em mais do que um Estado-Membro, a autoridade competente que certificou o AME ou o AeMC deve dispor de um procedimento para assegurar o intercâmbio de informações em conformidade com a secção ARA.GEN.200, alínea c), e a secção ARA.GEN.300, alíneas d) e e), com a autoridade competente do(s) outro(s) Estado(s)-Membro(s) onde o AME ou o AeMC exercem a sua atividade. O procedimento deve ser acordado pelas autoridades competentes envolvidas;
+
+b) No caso referido na alínea a), a autoridade competente do(s) outro(s) Estado(s)-Membro(s) onde o AME ou o AeMC exercem a sua atividade deve partilhar todas as informações relevantes para a supervisão do AME ou do AeMC com a autoridade competente que certifica o AME ou o AeMC.
+
+a) [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) A autoridade competente deve limitar, suspender ou revogar um certificado de AME nas seguintes circunstâncias:**◄**
+
+1. O AME não cumpre os requisitos aplicáveis;
 
 2. Não preenchimento dos critérios de certificação ou de certificação contínua;
 
@@ -142,58 +196,30 @@ a) A autoridade competente restringe, suspende ou cancela um certificado de AME 
 
 5. Ocultação de factos que devem constar do requerimento ou de dados relativos a um titular de um certificado médico ou apresentação à autoridade competente de declarações falsas ou fraudulentas ou de adulterações;
 
-6. Não correção das constatações de auditorias ao consultório do AME; e
+6. Não correção das constatações de auditorias ao consultório do AME; [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) —————**◄**
 
-7. A pedido do AME certificado.
+7. A pedido do AME certificado; e
 
-b) O certificado de um AME é automaticamente cancelado nas seguintes circunstâncias:
+8. Qualquer contexto operacional do AME que possa ter um impacto negativo direto ou indireto na segurança do voo.
+
+b) [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) O certificado de um AME é considerado inválido em qualquer das seguintes circunstâncias e a autoridade competente deve revogá-lo imediatamente:**◄**
 
 1. Cancelamento da licença médica para exercer a medicina; ou
 
 2. Eliminação do registo da Ordem dos Médicos.
 
-Se, durante a supervisão ou por quaisquer outros meios, forem encontradas provas da não conformidade de um AeMC, um AME ou um GMP, a autoridade responsável pela atribuição da licença deve prever um processo para reexaminar os certificados médicos emitidos por esse AeMC, AME ou GMP, podendo invalidá-los se necessário para garantir a segurança dos voos.
+c) A autoridade competente deve dispor de um processo para recuperar os certificados de AME revogados, atualizar a lista de AME e informar em conformidade as autoridades competentes dos outros Estados-Membros.
 
-A autoridade de licenciamento deve ter previsto um processo para:
+Se, durante a supervisão ou por quaisquer outros meios, forem encontradas provas da não conformidade de um AeMC, um AME ou um GMP, a autoridade competente deve prever um processo para reexaminar os certificados médicos emitidos por esse AeMC, AME ou GMP, podendo invalidá-los se necessário para garantir a segurança dos voos.
 
-a) Reapreciar os exames e os relatórios de avaliação recebidos dos AeMC, AME e GMP e para os informar de quaisquer incoerências, lacunas ou erros cometidos no processo de avaliação; e
+No caso dos certificados médicos emitidos a requerentes que tenham uma autoridade de licenciamento diferente da autoridade competente que emitiu o certificado de AME, essa autoridade competente deve informar e trocar informações pertinentes com o avaliador médico da autoridade de licenciamento do titular do certificado médico afetado.
 
-b) Prestar assistência aos AME e aos AeMC, a pedido dos mesmos, relativamente às suas decisões sobre aptidão médica aeronáutica em casos litigiosos.
+A autoridade de licenciamento deve dispor de um processo para que o avaliador médico tome as seguintes medidas:
 
-A autoridade competente estabelece um procedimento de reapreciação dos casos limite e contenciosos com conselheiros médicos independentes, experientes na prática de medicina aeronáutica, para ponderarem e aconselharem sobre a aptidão médica de um requerente para fins de emissão do correspondente certificado.
+a) Reapreciação dos exames e relatórios de avaliação recebidos dos AeMC, AME e GMP, com informação a estes últimos acerca de quaisquer incoerências, lacunas ou erros cometidos no processo de avaliação;
 
-a) Se forem identificadas novas tecnologias médicas, medicamentos ou procedimentos que possam justificar uma avaliação da aptidão de requerentes que, de outra forma, são considerados não conformes com os requisitos, pode ser realizada uma investigação para reunir provas sobre o exercício seguro dos privilégios da licença.
+a-A) Medidas corretivas adequadas em caso de incoerências, erros ou lacunas identificados;
 
-b) Para realizar a investigação, a autoridade competente, em cooperação com, pelo menos, uma outra autoridade competente, pode elaborar e avaliar um protocolo de avaliação médica com base no qual essas autoridades competentes podem emitir um número definido de certificados médicos para pilotos com limitações apropriadas.
+b) Prestação de assistência aos AME e aos AeMC, a pedido dos mesmos, relativamente às suas decisões sobre aptidão médica aeronáutica em casos limite e complexos.
 
-c) Os centros de medicina aeronáutica (CMA) e os examinadores médicos aeronáuticos (EMA) só podem emitir certificados médicos com base num protocolo de investigação se receberem instruções nesse sentido da parte da autoridade competente.
-
-d) O protocolo deve ser acordado entre as autoridades competentes em causa e incluir, no mínimo, o seguinte:
-
-(1) Uma avaliação dos riscos;
-
-(2) Uma análise e avaliação da literatura publicada para comprovar que a emissão de um certificado médico com base no protocolo de investigação não comprometerá o exercício seguro dos privilégios da licença;
-
-(3) Os critérios de seleção pormenorizados para a admissão dos pilotos no protocolo;
-
-(4) As limitações que serão averbadas no certificado médico;
-
-(5) Os procedimentos de monitorização a aplicar pelas autoridades competentes em causa;
-
-(6) A determinação dos parâmetros de avaliação final («end points») para pôr termo ao protocolo.
-
-e) O protocolo deve estar conforme com os princípios éticos pertinentes.
-
-f) O exercício dos privilégios das licenças pelos titulares das mesmas que disponham de um certificado médico emitido com base no protocolo será limitado aos voos em aeronaves registadas nos Estados-Membros que participam no protocolo de investigação. Esta restrição deve figurar no certificado médico.
-
-g) As autoridades competentes participantes devem:
-
-(1) Fornecer à Agência:
-
-i) o protocolo de investigação antes da implementação;
-
-ii) os pormenores e as qualificações do ponto focal nomeado de cada autoridade competente participante;
-
-iii) relatórios documentados das avaliações regulares da sua eficácia;
-
-(2) Fornecer aos CMA e aos EMA competentes os pormenores do protocolo antes da sua aplicação, para informação.
+A autoridade competente deve estabelecer um procedimento para a reapreciação dos casos limite e complexos e dos casos em que um requerente solicite uma reapreciação em conformidade com os requisitos médicos aplicáveis e as conclusões médicas acreditadas, tal como definido na secção MED.A.010 do anexo IV (parte MED).

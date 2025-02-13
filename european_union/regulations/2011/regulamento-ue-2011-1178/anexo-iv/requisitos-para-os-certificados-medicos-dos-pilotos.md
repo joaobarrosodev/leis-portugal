@@ -82,6 +82,8 @@ c) Ferida, lesão ou sequelas de uma operação;
 
 d) Efeito direto ou secundário de qualquer medicação, receitada ou não, de tipo terapêutico, diagnóstico ou preventivo.
 
+No seu exame, os AME devem ter devidamente em conta os efeitos degenerativos do envelhecimento no organismo.
+
 a) *Exame*
 
 1. Deve realizar-se um eletrocardiograma (ECG) normal, em repouso, com 12 derivações e o respetivo relatório quando clinicamente indicado e nos seguintes momentos:
@@ -92,9 +94,9 @@ ii) para um certificado médico de classe 2, no exame inicial, no primeiro exame
 
 2. Deve ser exigida uma avaliação cardiovascular extensa quando clinicamente indicada.
 
-3. Para um certificado médico de classe 1, deve ser realizada uma avaliação cardiovascular extensa no primeiro exame de revalidação ou renovação após os 65 anos e, subsequentemente, de quatro em quatro anos.
+3. Para um certificado médico de classe 1, deve ser realizada uma avaliação cardiovascular alargada no primeiro exame de revalidação ou renovação após os 65 anos e, subsequentemente, de quatro em quatro anos. Para os requerentes envolvidos em operações HEMS monopiloto, deve ser concluída uma avaliação cardiovascular alargada aquando do primeiro exame de revalidação ou renovação após os 60 anos de idade e, posteriormente, uma avaliação do fator de risco cardiovascular.
 
-4. Para um certificado médico de classe 1, deve ser exigida uma avaliação dos lípidos séricos, nomeadamente do colesterol, no exame inicial e no primeiro exame após os 40 anos.
+4. Para um certificado médico de classe 1, deve ser exigida uma avaliação dos lípidos séricos, nomeadamente as frações do colesterol, no exame inicial e no primeiro exame após os 40 anos.
 
 b) *Sistema cardiovascular – geral*
 
@@ -135,6 +137,8 @@ xi) afeção cardiovascular que exija terapia sistémica com anticoagulantes.
 3. Os requerentes de um certificado médico de classe 2 com um diagnóstico confirmado de uma das afeções especificadas nos pontos 1 e 2 devem ser avaliados por um cardiologista, em consulta com o avaliador médico da autoridade de licenciamento, antes de poderem ser considerados aptos.
 
 4. Os requerentes com cardiopatias, exceto as referidas nos pontos 1 e 2 podem ser considerados aptos, sob reserva de uma avaliação cardiológica satisfatória.
+
+5. Uma avaliação do fator de risco cardiovascular deve fazer parte dos exames para os certificados médicos de classe 1 e de classe 2 no primeiro exame após os 40 anos de idade e, posteriormente, a intervalos regulares.
 
 c) *Tensão arterial*
 
@@ -236,9 +240,11 @@ ii) implantação de estimulador cardíaco.
 
 a) Os requerentes com uma insuficiência significativa da função pulmonar devem ser considerados inaptos. No entanto, podem ser considerados aptos quando a função pulmonar tiver recuperado e for satisfatória.
 
-b) Os requerentes de um certificado médico de classe 1 devem efetuar testes pulmonares funcionais e morfológicos no exame inicial e quando clinicamente indicado.
+b) Os requerentes de um certificado médico de classe 1 devem efetuar testes pulmonares funcionais no exame inicial e quando clinicamente indicado.
 
-c) Os requerentes de um certificado médico de classe 2 devem efetuar testes pulmonares funcionais e morfológicos quando clinicamente indicado.
+b-A) Para os titulares de certificados médicos de classe 1 envolvidos em operações HEMS monopiloto, devem ser concluídos testes de funcionalidade pulmonar e rastreio da apneia obstrutiva do sono (OSA) aquando do primeiro exame de revalidação ou renovação após os 60 anos de idade.
+
+c) Os requerentes de um certificado médico de classe 2 devem efetuar testes pulmonares funcionais e morfológicos quando clínica ou epidemiologicamente indicado.
 
 d) Os requerentes com uma história clínica ou um diagnóstico de qualquer uma das situações clínicas seguintes devem efetuar uma avaliação respiratória e obter um resultado satisfatório antes de poderem ser considerados aptos:
 
@@ -418,7 +424,9 @@ a) *Exame*
 
 i) o exame inicial deve incluir um exame ocular exaustivo, que deve ser realizado quando clinicamente indicado e periodicamente consoante a refração e o desempenho funcional do olho;
 
-ii) todos os exames de revalidação e renovação devem incluir um exame ocular de rotina.
+ii) todos os exames de revalidação e renovação devem incluir um exame ocular de rotina;
+
+iii) Sempre que os requerentes estiverem envolvidos em operações HEMS monopiloto, deve ser concluída uma avaliação oftalmológica alargada aquando do primeiro exame de revalidação ou renovação após os 60 anos de idade e, posteriormente, de ano a ano.
 
 2. Para um certificado médico de classe 2:
 
@@ -492,7 +500,7 @@ a) Os requerentes devem ser considerados inaptos caso não consigam demonstrar a
 
 b) *Exame e avaliação*
 
-1. Os requerentes devem ser submetidos ao teste de Ishihara para a emissão inicial de um certificado médico. Os requerentes que passem este teste podem ser considerados aptos.
+1. Os requerentes devem ser submetidos ao teste de Ishihara para a emissão inicial de um certificado médico. Para os titulares de certificados médicos de classe 1 envolvidos em operações HEMS monopiloto, deve ser concluída uma avaliação da visão cromática aquando do primeiro exame de revalidação ou renovação após os 60 anos de idade, e em seguida de ano a ano. Os requerentes que passem este teste podem ser considerados aptos.
 
 2. Para um certificado médico de classe 1:
 
@@ -512,11 +520,13 @@ a) *Exame*
 
 1. A audição dos requerentes deve ser testada em todos os exames.
 
-i) Para um certificado médico de classe 1 e um certificado médico de classe 2, quando se tiver de acrescentar à licença uma qualificação de voo por instrumentos ou uma qualificação de voo por instrumentos em rota, a audição deve ser testada com audiometria de som puro no exame inicial, depois de cinco em cinco anos até o titular da licença completar 40 anos e, posteriormente, de dois em dois anos.
+i) Para um certificado médico de classe 1 e para um certificado médico de classe 2, quando for acrescentada à licença uma qualificação de voo por instrumentos ou uma qualificação de voo básico por instrumentos, a audição deve ser testada com audiometria de som puro no exame inicial e, em seguida, de cinco em cinco anos, até o titular da licença atingir a idade de 40 anos e, em seguida, de dois em dois anos, até o titular da licença atingir a idade de 60 anos e, posteriormente, todos os anos.
 
 ii) Quando testados num audiómetro de som puro, os requerentes de um certificado inicial não devem apresentar uma perda de audição superior a 35 dB em qualquer das frequências de 500, 1 000 ou 2 000 Hz, ou superior a 50 dB em 3 000 Hz, em cada um dos ouvidos separadamente. Os requerentes de revalidação ou renovação que apresentem maior perda de audição devem demonstrar uma aptidão auditiva funcional satisfatória.
 
 2. Deve realizar-se um exame exaustivo dos ouvidos, nariz e garganta para a emissão inicial de um certificado médico de classe 1 e, subsequentemente, um exame periódico, quando clinicamente indicado.
+
+3. Para os titulares de certificados médicos de classe 1 envolvidos em operações HEMS monopiloto, deve ser concluído um exame otorrinolaringológico alargado aquando do primeiro exame de revalidação ou renovação após os 60 anos de idade.
 
 b) Os requerentes com qualquer das seguintes situações clínicas devem ser submetidos a um exame suplementar para confirmar que a situação clínica não interfere com o exercício seguro dos privilégios da licença ou licenças aplicáveis:
 
