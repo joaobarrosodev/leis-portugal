@@ -8,7 +8,9 @@ Para determinar os montantes que podem ser excluídos do financiamento da União
 
 3. Se não for possível identificar os montantes indevidamente pagos em conformidade com o n.º 2, a Comissão pode determinar os valores a excluir mediante aplicação de correções extrapoladas. A fim de possibilitar à Comissão determinar esses montantes, os Estados-Membros podem, nos prazos estabelecidos pela Comissão no âmbito do procedimento de apuramento da conformidade, apresentar um cálculo do montante a excluir do financiamento da União, extrapolando, através de meios estatísticos, os resultados dos controlos efetuados sobre uma amostra representativa desses casos. A amostra deve ser extraída do universo para o qual a mesma não conformidade pode ser razoavelmente previsível.
 
-4. Para ter em conta os resultados apresentados pelos Estados-Membros, a que se referem os n.^os^ 2 e 3, a Comissão deve estar preparada para:
+4.
+
+Para ter em conta os resultados apresentados pelos Estados-Membros, a que se referem os n.^os^ 2 e 3, a Comissão deve estar preparada para:
 
 a) Avaliar os métodos utilizados para a identificação ou a extrapolação, que devem ser claramente descritos pelos Estados-Membros;
 
@@ -18,7 +20,9 @@ c) Verificar o conteúdo e os resultados da identificação ou da extrapolação
 
 d) Obter prova de auditoria suficiente e relevante no que diz respeito aos dados subjacentes.
 
-5. Na aplicação das correções extrapoladas previstas no n.º 3, os Estados-Membros podem utilizar as estatísticas de controlo dos organismos pagadores confirmadas pelo organismo de certificação, ou pela avaliação do nível de erro efetuada por este organismo no contexto dos seus trabalhos de auditoria a que se refere o artigo 12.º do Regulamento (UE) 2021/2116, desde que:
+5.
+
+Na aplicação das correções extrapoladas previstas no n.º 3, os Estados-Membros podem utilizar as estatísticas de controlo dos organismos pagadores confirmadas pelo organismo de certificação, ou pela avaliação do nível de erro efetuada por este organismo no contexto dos seus trabalhos de auditoria a que se refere o artigo 12.º do Regulamento (UE) 2021/2116, desde que:
 
 a) A Comissão esteja satisfeita com os trabalhos realizados pelos organismos de certificação, tanto em termos de estratégia de auditoria como relativamente ao conteúdo, à extensão e à qualidade do trabalho de auditoria real;
 
@@ -36,7 +40,9 @@ b) Os controlos ancilares correspondem a todas as outras operações administrat
 
 Se, no âmbito do mesmo procedimento de apuramento da conformidade, forem estabelecidos diferentes casos de não-conformidade que individualmente desencadeariam correções fixas diferentes, só é aplicável o nível mais elevado de correção fixa.
 
-7. Ao estabelecer o nível das correções fixas, a Comissão tem nomeadamente em conta uma ou mais das seguintes circunstâncias, que demonstram uma maior gravidade das deficiências e um risco mais elevado de prejuízos para o orçamento da União:
+7.
+
+Ao estabelecer o nível das correções fixas, a Comissão tem nomeadamente em conta uma ou mais das seguintes circunstâncias, que demonstram uma maior gravidade das deficiências e um risco mais elevado de prejuízos para o orçamento da União:
 
 a) Não realização de um ou mais controlos-chave ou sua realização de um modo tão deficiente ou tão pouco frequente que são considerados ineficazes para determinar a elegibilidade do pedido ou evitar irregularidades;
 
@@ -46,6 +52,6 @@ c) Ausência de um sistema de controlo ou aplicação de um sistema gravemente d
 
 d) Deteção de deficiências semelhantes no mesmo setor num Estado-Membro no âmbito de um inquérito realizado na sequência de um primeiro em que tenham sido detetadas e comunicadas ao Estado-Membro, tendo em conta, no entanto, as medidas corretivas ou compensatórias já tomadas pelo mesmo Estado-Membro.
 
-8. Se o Estado-Membro apresentar certos elementos objetivos que não satisfazem os requisitos definidos nos n.^os^ 2 e 3 do presente artigo, mas que demonstram que o risco máximo de prejuízos para o FEAGA e o FEADER é limitado a um montante inferior ao que resultaria da aplicação da taxa fixa proposta, a Comissão utiliza a taxa fixa mais baixa para decidir dos montantes a excluir do financiamento da União, em conformidade com o artigo 55.º do Regulamento (UE) 2021/2116.
+8. Se o Estado-Membro apresentar elementos objetivos que não satisfazem os requisitos definidos nos n.^os^ 2 e 3 do presente artigo, mas que demonstram que o risco máximo de prejuízos para os fundos é inferior ou igual ao prejuízo que resultaria da aplicação de uma taxa fixa mais baixa do que a proposta, a Comissão utiliza a taxa fixa mais baixa para determinar os montantes a excluir do financiamento da União, em conformidade com o artigo 55.º do Regulamento (UE) 2021/2116.
 
 9. Os montantes efetivamente recuperados junto dos beneficiários e creditados ao FEAGA e ao FEADER antes de determinada data, a fixar pela Comissão no âmbito do procedimento de apuramento da conformidade, são deduzidos do montante que a Comissão decida excluir do financiamento da União de acordo com o artigo 55.º do Regulamento (UE) 2021/2116.

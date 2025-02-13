@@ -8,7 +8,9 @@ O nível da correção fixa é estabelecido tendo em conta, nomeadamente, o tipo
 
 Se, no âmbito do mesmo procedimento de conformidade, forem constatadas diferentes deficiências graves que, individualmente, desencadeariam correções fixas diferentes, nesse caso, aplica-se apenas a correção fixa mais elevada.
 
-3. Ao estabelecer o nível das correções fixas, a Comissão tem especificamente em conta uma ou mais das seguintes circunstâncias, que demonstram uma maior gravidade das deficiências e um risco mais elevado de prejuízos para o orçamento da União:
+3.
+
+Ao estabelecer o nível das correções fixas, a Comissão tem especificamente em conta uma ou mais das seguintes circunstâncias, que demonstram uma maior gravidade das deficiências e um risco mais elevado de prejuízos para o orçamento da União:
 
 a) Deteção de deficiências graves num ou mais elementos dos sistemas de governação;
 
@@ -16,7 +18,7 @@ b) Falta de aplicação pelo Estado-Membro de um elemento do sistema de governa�
 
 c) Deteção de deficiências semelhantes no mesmo setor num Estado-Membro no âmbito de um inquérito realizado na sequência de um primeiro em que tenham sido detetadas e comunicadas ao Estado-Membro, tendo em conta, no entanto, as medidas corretivas ou compensatórias já tomadas pelo mesmo Estado-Membro.
 
-4. Se um Estado-Membro demonstrar que o prejuízo máximo para o FEAGA e para o FEADER se limita a um montante inferior ao que resultaria da aplicação da taxa fixa proposta, a Comissão pode aplicar essa taxa fixa ou utilizar a avaliação dos sistemas de governação do organismo de certificação realizada no contexto da sua auditoria prevista no artigo 12.º do Regulamento (UE) 2021/2116 para determinar os montantes a excluir do financiamento da União durante o procedimento de conformidade previsto no artigo 55.º do mesmo regulamento.
+4. Se um Estado-Membro demonstrar que o prejuízo máximo para o FEAGA e para o FEADER é inferior ou igual ao prejuízo que resultaria da aplicação de uma taxa fixa mais baixa do que a proposta, a Comissão pode utilizar essa taxa fixa mais baixa ou a avaliação dos sistemas de governação pelo organismo de certificação realizada no contexto da sua auditoria prevista no artigo 12.º do Regulamento (UE) 2021/2116 para determinar os montantes a excluir do financiamento da União durante o procedimento de conformidade previsto no artigo 55.º do mesmo regulamento.
 
 5. Se for caso disso, os Estados-Membros podem, nos prazos estabelecidos pela Comissão no decurso do procedimento de conformidade, apresentar dados relativos à verificação desses montantes com base num exame de todos os casos individuais potencialmente afetados pela deficiência. A verificação deve abranger a totalidade das despesas efetuadas em violação da legislação da União e imputadas ao orçamento da União. Os dados apresentados devem incluir todos os montantes inelegíveis devido à não conformidade com a legislação da União. Em alternativa, os Estados-Membros podem apresentar uma avaliação do risco, com base numa amostra estatisticamente válida e representativa do universo afetado pela deficiência, desde que esses Estados-Membros não possam calcular os montantes gastos indevidamente mediante um esforço proporcionado. O organismo de certificação deve confirmar que o Estado-Membro procedeu à avaliação da deficiência.
 

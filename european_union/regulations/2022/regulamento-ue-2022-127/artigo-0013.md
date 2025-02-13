@@ -4,6 +4,10 @@
 
 2. Se as despesas declaradas não se traduzirem nas realizações correspondentes no exercício financeiro em causa e se, no que respeita às realizações e aos montantes unitários realizados, esses desvios não tiverem sido previamente explicados pelo Estado-Membro em conformidade com o artigo 134.º, n.^os^ 5 a 9, do Regulamento (UE) 2021/2115 no âmbito do relatório anual de desempenho, ou se as justificações para esses desvios forem insuficientes, o Estado-Membro deve apresentar justificações adicionais nos prazos definidos pela Comissão. As justificações devem abranger as despesas declaradas que não se traduziram nas realizações que lhes correspondem no exercício orçamental em causa.
 
+Em derrogação do primeiro parágrafo, os Estados-Membros não são obrigados a apresentar justificações para efeitos do apuramento anual do desempenho para os desvios dos montantes unitários obtidos em relação aos montantes unitários previstos se as despesas totais correspondentes a esses desvios não excederem 2 % das despesas totais declaradas no relatório anual de desempenho, em conformidade com o artigo 134.º, n.º 5, alínea b), do Regulamento (UE) 2021/2115, para o exercício financeiro em causa. No cálculo deste limiar, apenas devem ser tidos em conta os desvios que resultem em despesas excedentárias.
+
+No entanto, os Estados-Membros devem apresentar justificações para efeitos do apuramento anual do desempenho para todos os excedentes dos montantes unitários obtidos em relação aos montantes unitários máximos previstos.
+
 3. As justificações a apresentar pelo Estado-Membro devem conter as informações pertinentes, que expliquem o desvio ao nível do montante unitário e do período em causa. Devem incluir informações quantitativas, bem como explicações qualitativas, se necessário.
 
 O Estado-Membro deve igualmente fornecer explicações sobre a extensão e o efeito das medidas corretivas já tomadas para corrigir o desvio e evitar novas ocorrências.
