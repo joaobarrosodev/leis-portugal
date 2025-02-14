@@ -18,15 +18,29 @@
 
 #### Secção I — Passagem na fronteira
 
+##### Subsecção I — Disposições gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 9/2025 - Diário da República n.º 31/2025, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/lei/9-2025-907260282), em vigor a partir de 2025-02-14
+
 [Artigo 6.º — Controlo fronteiriço](artigo-0006.md)
 
 [Artigo 7.º — Zona internacional dos portos](artigo-0007.md)
 
 [Artigo 8.º — Acesso à zona internacional dos portos e aeroportos](artigo-0008.md)
 
+##### Subsecção II — Introdução de dados no Sistema de Entrada/Saída
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 9/2025 - Diário da República n.º 31/2025, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/lei/9-2025-907260282), em vigor a partir de 2025-02-14
+
+[Artigo 8.º-A — Dados pessoais de nacionais de países terceiros sujeitos à obrigação de visto](artigo-0008-a.md)
+
+[Artigo 8.º-B — Dados pessoais de nacionais de países terceiros isentos de visto](artigo-0008-b.md)
+
 #### Secção II — Condições gerais de entrada
 
 [Artigo 9.º — Documentos de viagem e documentos que os substituem](artigo-0009.md)
+
+[Artigo 9.º-A — Processo individual no Sistema de Entrada/Saída](artigo-0009-a.md)
 
 [Artigo 10.º — Visto de entrada](artigo-0010.md)
 
@@ -94,7 +108,13 @@
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
-[Artigo 32.º — Recusa de entrada](artigo-0032.md)
+##### Subsecção I — Disposições gerais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 9/2025 - Diário da República n.º 31/2025, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/lei/9-2025-907260282), em vigor a partir de 2025-02-14
+
+[Artigo 32.º — Recusa de entrada e permanência](artigo-0032.md)
+
+[Artigo 32.º-A — Registo de dados pessoais no Sistema de Entrada/Saída](artigo-0032-a.md)
 
 [Artigo 33.º — Indicação para efeitos de recusa de entrada e de permanência](artigo-0033.md)
 
@@ -115,6 +135,14 @@
 [Artigo 39.º — Impugnação judicial](artigo-0039.md)
 
 [Artigo 40.º — Direitos do cidadão estrangeiro não admitido](artigo-0040.md)
+
+##### Subsecção II — Inexistência de processo individual no Sistema de Entrada/Saída
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 9/2025 - Diário da República n.º 31/2025, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/lei/9-2025-907260282), em vigor a partir de 2025-02-14
+
+[Artigo 40.º-A — Presunção de não preenchimento das condições de duração da estada autorizada](artigo-0040-a.md)
+
+[Artigo 40.º-B — Afastamento da presunção de não preenchimento das condições de duração da estada autorizada](artigo-0040-b.md)
 
 ### Capítulo III — Obrigações das transportadoras
 
@@ -220,6 +248,8 @@
 
 [Artigo 70.º — Cancelamento de vistos](artigo-0070.md)
 
+[Artigo 70.º-A — Revogação ou anulação de autorização de estada de curta duração ou visto](artigo-0070-a.md)
+
 ### Capítulo V — Prorrogação de permanência
 
 [Artigo 71.º — Prorrogação de permanência](artigo-0071.md)
@@ -229,6 +259,8 @@
 [Artigo 72.º — Limites da prorrogação de permanência](artigo-0072.md)
 
 [Artigo 73.º — Competência](artigo-0073.md)
+
+[Artigo 73.º-A — Prorrogação de autorização de estada de curta duração ou visto](artigo-0073-a.md)
 
 ### Capítulo VI — Residência em território nacional
 
@@ -651,6 +683,8 @@
 [Artigo 202.º — Inobservância de determinados deveres](artigo-0202.md)
 
 [Artigo 203.º — Falta de comunicação do alojamento](artigo-0203.md)
+
+[Artigo 203.º-A — Tramitação do processo contraordenacional](artigo-0203-a.md)
 
 [Artigo 204.º — Negligência e pagamento voluntário](artigo-0204.md)
 

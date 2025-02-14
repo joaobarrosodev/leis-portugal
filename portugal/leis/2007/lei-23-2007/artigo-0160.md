@@ -8,9 +8,9 @@
 
 a) De colocação em centro de instalação temporária ou espaço equiparado, por período não superior a 30 dias;
 
-b) De obrigação de permanência na habitação com utilização de meios de vigilância electrónica.
+b) De obrigação de permanência na habitação com utilização de meios de vigilância electrónica;
 
-c) De apresentação periódica no SEF ou às autoridades policiais.
+c) De apresentação periódica às autoridades policiais;
 
 d) De pagamento de uma caução.
 
@@ -19,6 +19,8 @@ d) De pagamento de uma caução.
 5 - Durante o prazo concedido para a partida voluntária, o estrangeiro tem direito à manutenção da unidade familiar com os membros da família presentes no território nacional, à prestação de cuidados de saúde urgentes e ao tratamento básico de doenças e, se for menor, ao acesso ao sistema de ensino público.
 
 6 - O prazo definido na alínea a) do n.º 3 pode ser superior, embora não possa nunca exceder os três meses, nos casos em que existam, relativamente ao cidadão estrangeiro, fortes indícios de ter praticado ou tencionar praticar factos puníveis graves, ou ter sido condenado por crime doloso, ou constituir uma ameaça para a ordem pública, para a segurança nacional ou para as relações internacionais de um Estado membro da União Europeia ou de Estados onde vigore a Convenção de Aplicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2025 - Diário da República n.º 31/2025, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/lei/9-2025-907260282), em vigor a partir de 2025-02-14
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
