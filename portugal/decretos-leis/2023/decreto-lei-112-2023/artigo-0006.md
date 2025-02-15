@@ -8,4 +8,6 @@
 
 4 - Até ao final do ano letivo de 2026-2027, aos ciclos de estudo conducentes ao grau de mestre cuja acreditação ainda não tenha sido renovada pela A3ES, ao abrigo da redação atual do Decreto-Lei n.º 79/2014, de 14 de maio, é aplicável o Decreto-Lei n.º 79/2014, de 14 de maio, na redação conferida pelo Decreto-Lei n.º 16/2018, de 7 de março.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 9-A/2025 - Diário da República n.º 32/2025, Suplemento, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-a-2025-907406911), em vigor a partir de 2025-02-15
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2024 - Diário da República n.º 56/2024, Série I de 2024-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2024-856211140), em vigor a partir de 2024-03-20
