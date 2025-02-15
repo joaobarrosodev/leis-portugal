@@ -88,6 +88,8 @@
 
 [Artigo 32.º — Reconhecimento de diplomas](artigo-0032.md)
 
+[Artigo 32.º-A — Reconhecimento de habilitações ao abrigo de convenções internacionais](artigo-0032-a.md)
+
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
 [Assinatura](assinatura.md)

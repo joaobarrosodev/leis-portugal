@@ -8,14 +8,18 @@ b) Proporciona aos formandos experiências de planificação, ensino e avaliaç�
 
 c) Realiza-se em grupos das creches ou dos jardins-de-infância, bem como nos diferentes níveis e ciclos de ensino abrangidos pelos grupos de recrutamento para os quais o ciclo de estudos prepara;
 
-d) É concebida numa perspetiva de desenvolvimento de competências para a articulação entre conhecimento teórico e prático, numa lógica de resolução adequada de problemas emergentes na prática profissional quotidiana, visando a aprendizagem;
+d) É concebida numa perspetiva de desenvolvimento de competências para a articulação entre conhecimento teórico e conhecimento prático, numa lógica de resolução de problemas emergentes da prática profissional quotidiana, visando a aprendizagem;
 
-e) É concebida numa perspetiva de desenvolvimento profissional dos formandos e promove nestes uma atitude orientada para a permanente melhoria da aprendizagem dos seus alunos.
+e) É concebida numa perspetiva de desenvolvimento profissional dos formandos e promove nestes uma atitude orientada para a permanente melhoria da aprendizagem dos seus alunos;
+
+f) É concebida numa perspetiva de desenvolvimento de competências de investigação e de análise sobre a atividade docente, com vista à sustentação e à melhoria da prática profissional do formando, com base em conhecimentos e em práticas comprovados.
 
 2 - A prática supervisionada a que se refere a alínea a) do número anterior é a componente central do estágio de natureza profissional objeto de relatório final referido na alínea b) do n.º 1 do artigo 20.º do Decreto-Lei n.º 74/2006, de 24 de março, na sua redação atual.
 
-3 - Os candidatos que, à data do ingresso no ciclo de estudos previsto no presente decreto-lei, possuam pelo menos 6 anos completos de serviço docente, com avaliação mínima de Bom, prestado nos últimos 10 anos no respetivo grupo de recrutamento podem optar, em alternativa à prática de ensino supervisionada, por apresentar e defender publicamente um relatório de natureza teórico-prática, sustentado cientificamente, que abranja esse período de docência.
+3 - Os candidatos que, na data do ingresso em ciclo de estudos previsto no presente decreto-lei, possuam pelo menos 6 anos completos de serviço docente, com avaliação mínima de Bom, prestado nos últimos 10 anos na respetiva área científica, podem optar, em alternativa à prática de ensino supervisionada, pela apresentação e defesa pública de um relatório de natureza teórico-prática, sustentado cientificamente, que abranja esse período de docência.
 
 4 - Os termos a que deve obedecer a elaboração do relatório a que se refere o número anterior e o respetivo processo avaliativo são fixados pelos estabelecimentos de ensino superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9-A/2025 - Diário da República n.º 32/2025, Suplemento, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-a-2025-907406911), em vigor a partir de 2025-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952), em vigor a partir de 2023-11-30

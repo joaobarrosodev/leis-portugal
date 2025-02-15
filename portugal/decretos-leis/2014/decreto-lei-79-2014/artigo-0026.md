@@ -1,8 +1,8 @@
 ###### Artigo 26.º — Acreditação
 
-1 - No processo de acreditação dos ciclos de estudos organizados nos termos e para os efeitos previstos no presente decreto-lei, a Agência de Avaliação e Acreditação do Ensino Superior articula-se com os serviços do Ministério da Educação e Ciência designadamente no que se refere à verificação da satisfação das condições referentes às escolas cooperantes e aos orientadores cooperantes.
+1 - No processo de acreditação dos ciclos de estudos organizados nos termos e para os efeitos previstos no presente decreto-lei, a Agência de Avaliação e Acreditação do Ensino Superior articula-se com os serviços e organismos do Ministério da Educação, Ciência e Inovação, designadamente no que se refere à verificação da satisfação das condições relativas às escolas cooperantes e aos orientadores cooperantes.
 
-2 - A acreditação dos ciclos de estudos referidos no número anterior considera, para além das condições gerais previstas no Decreto-Lei n.º 74/2006, de 24 de março, alterado pelos Decretos-Leis n.os 107/2008, de 25 de junho, 230/2009, de 14 de setembro, e 115/2013, de 7 de agosto, as condições especiais fixadas no presente decreto-lei, referentes:
+2 - A acreditação dos ciclos de estudos referidos no número anterior considera, para além das condições gerais previstas no Decreto-Lei n.º 74/2006, de 24 de março, na sua redação atual, as condições especiais fixadas no presente decreto-lei, relativas:
 
 a) Aos processos de verificação das condições de ingresso a que se referem os artigos 17.º, 18.º e 18.º-A;
 
@@ -15,5 +15,7 @@ d) À adequada qualificação avançada dos docentes nos domínios correspondent
 e) Ao cumprimento dos requisitos fixados pelos artigos 22.º, 23.º e 23.º-A, referentes às escolas cooperantes, aos protocolos com estas e aos orientadores cooperantes;
 
 f) Aos princípios orientadores da avaliação da prática de ensino supervisionada a que se refere o artigo 24.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9-A/2025 - Diário da República n.º 32/2025, Suplemento, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-a-2025-907406911), em vigor a partir de 2025-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952), em vigor a partir de 2023-11-30

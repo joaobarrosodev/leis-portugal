@@ -14,6 +14,8 @@ e) Bibliotecas;
 
 f) Bases de dados;
 
-g) Centros de recursos multimédia e salas de informática com acesso à Internet;
+g) Centros tecnológicos ou centros de recursos digitais e multimédia;
 
 h) Outros meios auxiliares de ensino.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9-A/2025 - Diário da República n.º 32/2025, Suplemento, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-a-2025-907406911), em vigor a partir de 2025-02-15

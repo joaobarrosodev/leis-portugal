@@ -18,4 +18,6 @@ b) Matemática: 30;
 
 c) Ciências Naturais e História e Geografia de Portugal: 30;
 
-d) Expressões: 30.
+d) Educação Artística e Educação Física: 30, dos quais um mínimo de 20 em Educação Artística e um mínimo de 8 em Educação Física.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9-A/2025 - Diário da República n.º 32/2025, Suplemento, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-a-2025-907406911), em vigor a partir de 2025-02-15

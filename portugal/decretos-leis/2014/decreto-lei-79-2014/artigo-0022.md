@@ -2,7 +2,7 @@
 
 1 - Os estabelecimentos de ensino superior que pretendam organizar e ministrar ciclos de estudos que visam a aquisição de habilitação profissional para a docência devem celebrar protocolos de cooperação com estabelecimentos de educação pré-escolar e de ensino básico e secundário, doravante designados escolas cooperantes, com vista ao desenvolvimento de atividades de iniciação à prática profissional, incluindo a prática de ensino supervisionada.
 
-2 - Os protocolos previstos no número anterior regulam a colaboração institucional com carácter plurianual e devem prever, sempre que possível, que cada escola cooperante acolha alunos das várias especialidades ministradas pelo estabelecimento de ensino superior.
+2 - Os protocolos previstos no número anterior regulam a colaboração institucional com caráter plurianual e devem prever, sempre que possível, que cada escola cooperante acolha estudantes das várias especialidades ministradas pelo estabelecimento de ensino superior.
 
 3 - Dos protocolos devem constar as seguintes indicações:
 
@@ -24,10 +24,12 @@ g) Contrapartidas disponibilizadas à escola pelo estabelecimento de ensino supe
 
 5 - Cabe aos estabelecimentos de ensino superior participar ativamente no desenvolvimento da qualidade de ensino nas escolas cooperantes, em articulação com os respetivos órgãos de gestão.
 
-6 - As escolas cooperantes que acolham mais do que um estudante dos ciclos de estudos da Educação Pré-Escolar e do 1.º Ciclo do Ensino Básico constituem um núcleo de estágio destinado a desenvolver atividades na escola e de cooperação entre estudantes.
+6 - As escolas cooperantes que acolham um ou mais estudantes podem constituir, no âmbito da sua autonomia, em articulação com as instituições de ensino superior, os núcleos de estágio que considerem pertinentes, destinados a desenvolver atividades na escola e de cooperação entre estudantes.
 
-7 - As escolas cooperantes que acolham estudantes dos ciclos de estudos dos 2.º e 3.º Ciclos do Ensino Básico e Ensino Secundário constituem, por grupo de recrutamento ou disciplina, núcleos de estágio incluindo todos os estudantes do respetivo grupo de recrutamento ou disciplina, com vista ao desenvolvimento de atividades na escola e de cooperação entre estudantes.
+7 - (Revogado.)
 
-8 - O regime de organização e funcionamento dos núcleos de estágio previstos nos n.os 6 e 7 é fixado por despacho dos membros do Governo responsáveis pelas áreas das finanças e da educação.
+8 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9-A/2025 - Diário da República n.º 32/2025, Suplemento, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-a-2025-907406911), em vigor a partir de 2025-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952), em vigor a partir de 2023-11-30
