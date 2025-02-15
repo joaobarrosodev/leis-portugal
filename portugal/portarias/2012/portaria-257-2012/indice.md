@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objeto, atribuição e renovação da prestação
 
+[Artigo 1.º — Objeto](artigo-0001.md)
+
 [Artigo 1.º — Objeto](artigo-0001-2.md)
 
 #### Secção I — Atribuição da prestação
