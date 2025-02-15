@@ -1,0 +1,1 @@
+A Ministra da Justiça, Rita Fragoso de Rhodes Alarcão Júdice de Abreu e Mota, em 7 de agosto de 2024. - A Secretária de Estado da Administração Pública, Marisa da Luz Bento Garrido Marques Oliveira, em 8 de agosto de 2024.

@@ -8,4 +8,6 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Declaração de Inexistência de Conflitos de Interesses](anexo/anexo.md)
