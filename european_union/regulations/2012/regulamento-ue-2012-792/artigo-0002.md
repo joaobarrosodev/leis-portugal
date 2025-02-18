@@ -8,7 +8,7 @@ Até 19 de janeiro de 2023, as comunicações de importação podem, em vez diss
 
 3. Os formulários em que são redigidos os certificados de exposição itinerante e os pedidos relativos aos referidos documentos devem ser conformes com o modelo apresentado no anexo III, exceto no que se refere aos espaços reservados às autoridades nacionais.
 
-4. Os formulários em que são redigidas as folhas complementares que acompanham os certificados de propriedade pessoal e os certificados de exposição itinerante devem ser conformes com o modelo apresentado no anexo IV.
+4. Os formulários em que são redigidas as folhas complementares que acompanham os certificados de propriedade pessoal, os certificados de exposição itinerante e os certificados de instrumento musical devem ser conformes com o modelo apresentado no anexo IV.
 
 5. Os formulários em que são redigidos os certificados previstos no artigo 5.º, n.º 2, alínea b), n.º 3 e n.º 4, no artigo 8.º, n.º 3, e no artigo 9.º, n.º 2, alínea b), do Regulamento (CE) n.º 338/97 e os pedidos relativos a esses certificados devem ser conformes com o modelo apresentado no anexo V do presente regulamento, exceto no que se refere aos espaços reservados às autoridades nacionais.
 

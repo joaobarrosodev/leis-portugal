@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-09-07 | Regulamento de Execução (UE) n. ° 792/2012 da Comissão, de 23 de agosto de 2012 |
 | 2015-02-05 | REGULAMENTO DE EXECUÇÃO (UE) 2015/57 |
 | 2022-01-19 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2281 |
+| 2025-02-18 | REGULAMENTO DE EXECUÇÃO (UE) 2025/132 |

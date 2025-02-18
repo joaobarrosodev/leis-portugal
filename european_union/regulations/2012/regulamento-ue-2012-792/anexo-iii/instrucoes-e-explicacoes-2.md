@@ -20,7 +20,7 @@ W Espécimes retirados do seu meio natural
 
 R Espécimes de animais criados em ambiente controlado, retirados do seu meio natural quando ovos ou animais jovens, que de outro modo teriam uma probabilidade muito reduzida de atingir a idade adulta
 
-A Plantas do anexo A reproduzidas artificialmente para fins não comerciais e plantas dos anexos B e C reproduzidas artificialmente em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+A Plantas reproduzidas artificialmente em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como partes e produtos delas derivados
 
 C Animais criados em cativeiro nos termos do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
 

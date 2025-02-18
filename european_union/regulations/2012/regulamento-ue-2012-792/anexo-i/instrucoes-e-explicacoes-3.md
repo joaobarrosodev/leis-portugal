@@ -24,17 +24,17 @@ W Espécimes retirados do seu meio natural
 
 R Espécimes de animais criados em ambiente controlado, retirados do seu meio natural quando ovos ou animais jovens, que de outro modo teriam uma probabilidade muito reduzida de atingir a idade adulta
 
-D Animais do anexo A criados em cativeiro para fins comerciais em operações incluídas no Registo do Secretariado da CITES, em conformidade com a Resolução Conf. 12.10 (Rev. CoP15), e plantas do anexo A reproduzidas artificialmente para fins comerciais nos termos do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+D Espécimes de espécies animais inscritas no apêndice I da convenção criados em cativeiro, para fins comerciais, em estabelecimentos inscritos no registo dos estabelecimentos que criam, para fins comerciais, espécies animais do apêndice I, mantido pelo Secretariado da convenção, bem como partes e produtos deles derivados, e espécimes de espécies vegetais inscritas no apêndice I da convenção reproduzidos artificialmente, para fins comerciais, em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como partes e produtos deles derivados
 
-A Plantas do anexo A reproduzidas artificialmente para fins não comerciais e plantas dos anexos B e C reproduzidas artificialmente em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+A Plantas reproduzidas artificialmente em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como partes e produtos delas derivados
 
 C Animais criados em cativeiro nos termos do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
 
 F Animais nascidos em cativeiro aos quais não se aplicam os critérios do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
 
-I Espécimes confiscados ou apreendidos ([^4^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#E0004))
+I Espécimes confiscados ou apreendidos ([^4^](http://publications.europa.eu/resource/cellar/e8f1fe6e-2aa1-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0004))
 
-O Pré-Convenção [(4)](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#E0004)
+O Pré-Convenção [(4)](http://publications.europa.eu/resource/cellar/e8f1fe6e-2aa1-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0004)
 
 U Proveniência desconhecida (justificar)
 
@@ -44,17 +44,17 @@ X Espécimes capturados no meio marinho fora da jurisdição de qualquer Estado
 
 B Criação em cativeiro ou reprodução artificial
 
-E Fins educativos
+E Fins educativos: se a transação tiver como finalidade a utilização em programas educativos e de formação ou a exibição numa instituição cuja função seja essencialmente pedagógica
 
 G Jardim botânico
 
 H Troféu de caça
 
-L Aplicação da lei/judicial/forense
+L Ação coerciva/judicial/forense: se a transação tiver como finalidade a transferência de espécimes entre, ou em apoio de, organismos do Estado com competências fiscalizadoras, judiciais ou forenses
 
-M Fins médicos (incluindo investigação biomédica)
+M Fins médicos (incluindo investigação biomédica): se a transação tiver como finalidade a análise médica ou veterinária, o diagnóstico, o tratamento ou a investigação, incluindo a investigação biomédica
 
-N Reintrodução ou introdução no meio natural
+N Reintrodução ou introdução no meio natural: se a transação tiver como finalidade o reforço e a reintrodução dentro da área de distribuição natural e histórica de uma espécie ou a introdução para fins de conservação (que inclui a colonização assistida e a substituição ecológica) fora da área de distribuição natural e histórica da espécie
 
 P Uso pessoal
 
@@ -66,7 +66,7 @@ T Fins comerciais
 
 Y Espécimes de plantas obtidos a partir de produção assistida, não considerados «reproduzidos artificialmente», na aceção do artigo 56.º do Regulamento (CE) n.º 865/2006, nem considerados retirados do seu meio natural, por serem reproduzidos ou plantados num ambiente com algum grau de intervenção humana para efeitos de produção vegetal
 
-Z Jardim zoológico
+Z Jardim zoológico: se a transação tiver como finalidade a deslocação de um espécime para um jardim zoológico e/ou aquário, ou por um jardim zoológico e/ou aquário, para exposição pública, cuidados, reprodução, educação e sensibilização do público, investigação científica, salvamento, reabilitação ou conservação
 
 15 a 17. O país de origem é o país onde os espécimes foram retirados do seu meio natural, ou onde nasceram e foram criados em cativeiro ou reproduzidos artificialmente. Se se tratar de um país terceiro, as casas 16 e 17 devem incluir os dados sobre a licença em causa. No caso de espécimes originários de um Estado-Membro da União serem exportados de outro, indicar na casa 15 apenas o nome do Estado-Membro de origem.
 

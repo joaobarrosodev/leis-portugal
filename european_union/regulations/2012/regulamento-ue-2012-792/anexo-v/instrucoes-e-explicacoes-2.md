@@ -18,17 +18,17 @@ W Espécimes retirados do seu meio natural
 
 R Espécimes de animais criados em ambiente controlado, retirados do seu meio natural quando ovos ou animais jovens, que de outro modo teriam uma probabilidade muito reduzida de atingir a idade adulta
 
-D Animais do anexo A criados em cativeiro para fins comerciais em operações incluídas no Registo do Secretariado da CITES, em conformidade com a Resolução Conf. 12.10 (Rev. CoP15), e plantas do anexo A reproduzidas artificialmente para fins comerciais nos termos do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+D Espécimes de espécies animais inscritas no apêndice I da convenção criados em cativeiro, para fins comerciais, em estabelecimentos inscritos no registo dos estabelecimentos que criam, para fins comerciais, espécies animais do apêndice I, mantido pelo Secretariado da convenção, bem como partes e produtos deles derivados, e espécimes de espécies vegetais inscritas no apêndice I da convenção reproduzidos artificialmente, para fins comerciais, em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como partes e produtos deles derivados
 
-A Plantas do anexo A reproduzidas artificialmente para fins não comerciais e plantas dos anexos B e C reproduzidas artificialmente em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
+A Plantas reproduzidas artificialmente em conformidade com o capítulo XIII do Regulamento (CE) n.º 865/2006, bem como partes e produtos delas derivados
 
 C Animais criados em cativeiro nos termos do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
 
 F Animais nascidos em cativeiro aos quais não se aplicam os critérios do capítulo XIII do Regulamento (CE) n.º 865/2006, bem como respetivas partes e derivados
 
-I Espécimes confiscados ou apreendidos ([^7^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#E0009))
+I Espécimes confiscados ou apreendidos ([^7^](http://publications.europa.eu/resource/cellar/e8f1fe6e-2aa1-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0009))
 
-O Pré-Convenção [(7)](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#E0009)
+O Pré-Convenção [(7)](http://publications.europa.eu/resource/cellar/e8f1fe6e-2aa1-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0009)
 
 U Proveniência desconhecida (justificar)
 
