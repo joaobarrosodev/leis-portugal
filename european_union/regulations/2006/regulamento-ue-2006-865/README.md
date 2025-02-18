@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-12-12 | M4 |
 | 2015-02-05 | M5 e mais 1 ato |
 | 2022-01-19 | REGULAMENTO (UE) 2019/220 e mais 1 ato |
+| 2025-02-18 | REGULAMENTO (UE) 2025/130 |

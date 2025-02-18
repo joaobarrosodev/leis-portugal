@@ -204,9 +204,11 @@
 
 ## CAPÍTULO XIII
 
-### ESPÉCIMES NASCIDOS E CRIADOS EM CATIVEIRO E ESPÉCIMES REPRODUZIDOS ARTIFICIALMENTE
+### ESPÉCIMES NASCIDOS E CRIADOS EM CATIVEIRO, ESPÉCIMES REPRODUZIDOS ARTIFICIALMENTE E REGISTO DE ESTABELECIMENTOS QUE CRIAM EM CATIVEIRO, PARA FINS COMERCIAIS, ESPÉCIMES DE ESPÉCIES ANIMAIS INSCRITAS NO APÊNDICE I DA CONVENÇÃO
 
 [Artigo 54.º](artigo-0054.md)
+
+[Artigo 54.º-A — Registo de estabelecimentos que criam em cativeiro, para fins comerciais, espécimes de espécies animais inscritas no apêndice I da convenção](artigo-0054-a.md)
 
 [Artigo 55.º](artigo-0055.md)
 
@@ -254,7 +256,7 @@
 
 ### RELATÓRIO E INFORMAÇÕES
 
-[Artigo 69.º](artigo-0069.md)
+[Artigo 69.º — Relatórios sobre as importações, exportações e reexportações e sobre a execução](artigo-0069.md)
 
 [Artigo 70.º](artigo-0070.md)
 
@@ -278,13 +280,15 @@
 
 ## ANEXO VIII
 
-### Referências-padrão da nomenclatura a utilizar nos termos do artigo 5.º, n.º 4, para a indicação dos nomes científicos das espécies nas licenças e nos certificados
+### Referências-padrão da nomenclatura a utilizar nos termos do artigo 5.º, ponto 4, para a indicação dos nomes científicos das espécies nas licenças e nos certificados
 
 [FAUNA](anexo-viii/fauna.md)
 
-[FLORA](anexo-viii/flora.md)
+## ANEXO IX
 
-[ANEXO IX](anexo-ix/anexo.md)
+[1. Códigos a utilizar nas licenças e nos certificados para indicar a finalidade da transação, nos termos referidos no artigo 5.º, ponto 5](anexo-ix/1-codigos-a-utilizar-nas-licencas-e-nos-certificados-para-in.md)
+
+[2. Códigos a utilizar nas licenças e nos certificados para indicar a proveniência dos espécimes, nos termos referidos no artigo 5.º, ponto 6](anexo-ix/2-codigos-a-utilizar-nas-licencas-e-nos-certificados-para-in.md)
 
 ## ANEXO X
 
@@ -312,14 +316,16 @@
 
 ## ANEXO XIII
 
-[ESPÉCIES E POPULAÇÕES A QUE SE REFERE O ARTIGO 57.º, N.º 3-A](anexo-xiii/especies-e-populacoes-a-que-se-refere-o-artigo-57-o-n-o-3-a.md)
+### ESPÉCIES E POPULAÇÕES A QUE SE REFERE O ARTIGO 57.º, N.º 3-A
+
+[ANEXO XIV](anexo-xiv/anexo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 242 de 7.9.2012, p. 13.
+> ([^1^](http://publications.europa.eu/resource/cellar/7e4e6722-fe79-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 242 de 7.9.2012, p. 13.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 344 de 7.12.1983, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/7e4e6722-fe79-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 344 de 7.12.1983, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2015/57 da Comissão, de 15 de janeiro de 2015, que altera o Regulamento de Execução (UE) n.º 792/2012 no que respeita às regras para a conceção de licenças, certificados e outros documentos previstos no Regulamento (CE) n.º 338/97 relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio e no Regulamento (CE) n.º 865/2006 da Comissão que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho (JO L 10 de 16.1.2015, p. 19)
+> ([^2^](http://publications.europa.eu/resource/cellar/7e4e6722-fe79-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2015/57 da Comissão, de 15 de janeiro de 2015, que altera o Regulamento de Execução (UE) n.º 792/2012 no que respeita às regras para a conceção de licenças, certificados e outros documentos previstos no Regulamento (CE) n.º 338/97 relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio e no Regulamento (CE) n.º 865/2006 da Comissão que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho (JO L 10 de 16.1.2015, p. 19)
 
-> ([^2^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Utilizar apenas em conjunto com outro código.
+> ([^3^](http://publications.europa.eu/resource/cellar/7e4e6722-fe79-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Utilizar apenas em conjunto com outro código.

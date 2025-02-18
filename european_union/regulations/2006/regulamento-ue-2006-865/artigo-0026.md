@@ -1,8 +1,12 @@
-###### Artigo 26.º — Pedidos
+###### Artigo 26.º
+
+Pedidos
 
 1. O requerente de uma licença de exportação ou de um certificado de reexportação deve preencher, quando aplicável, as casas 1, 3, 4 e 5 e 8 a 23 do formulário do pedido e as casas 1, 3, 4 e 5 e 8 a 22 do original e de todas as cópias. Os Estados‐Membros podem, no entanto, prever apenas o preenchimento de um formulário de pedido, podendo o pedido nesse caso referir-se a mais de uma remessa.
 
-2. O ou os formulários devidamente preenchidos devem ser apresentados à autoridade administrativa do Estado-Membro em cujo território se encontram os espécimes e incluirão as informações e serão acompanhados das provas documentais que a autoridade considere necessárias para poder determinar se, com base no artigo 5.º do Regulamento (CE) n.º 338/97, deve ser emitida a licença ou o certificado.
+2.
+
+O ou os formulários devidamente preenchidos devem ser apresentados à autoridade administrativa do Estado-Membro em cujo território se encontram os espécimes e incluirão as informações e serão acompanhados das provas documentais que a autoridade considere necessárias para poder determinar se, com base no artigo 5.º do Regulamento (CE) n.º 338/97, deve ser emitida a licença ou o certificado.
 
 Qualquer omissão de informações no pedido deve ser justificada.
 
@@ -10,7 +14,11 @@ Qualquer omissão de informações no pedido deve ser justificada.
 
 4. No caso das licenças de exportação e dos certificados de reexportação relativos aos espécimes referidos no artigo 65.º, o requerente deve demonstrar à autoridade administrativa que foram satisfeitas as exigências em matéria de marcação estabelecidas no artigo 66.º
 
-5. Sempre que, em apoio a um pedido de certificado de reexportação, for apresentada uma «cópia destinada ao titular» de uma licença de importação, uma «cópia destinada ao importador» de uma comunicação de importação ou um certificado emitido com base nestes, os documentos só serão devolvidos ao requerente depois de alterado o número de espécimes para que o documento ainda é válido.
+4-A. No que diz respeito aos pedidos de licenças e certificados de exportação e reexportação, para fins comerciais, de espécimes de espécies animais incluídas no apêndice I da convenção nascidos e criados em cativeiro, apresentados após 31 de dezembro de 2026, o requerente deve demonstrar à autoridade administrativa que o espécime provém de um estabelecimento registado pelo Secretariado da convenção para essa espécie como um estabelecimento que criam em cativeiro, para fins comerciais, espécimes de espécies animais inscritas no apêndice I da convenção.
+
+5.
+
+Sempre que, em apoio a um pedido de certificado de reexportação, for apresentada uma «cópia destinada ao titular» de uma licença de importação, uma «cópia destinada ao importador» de uma comunicação de importação ou um certificado emitido com base nestes, os documentos só serão devolvidos ao requerente depois de alterado o número de espécimes para que o documento ainda é válido.
 
 O documento não será devolvido ao requerente se o certificado de reexportação for concedido para o número total dos espécimes para que é válido ou se for substituído em conformidade com o disposto no artigo 51.º
 

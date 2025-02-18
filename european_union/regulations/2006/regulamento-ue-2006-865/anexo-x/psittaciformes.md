@@ -2,4 +2,4 @@
 
 *Cyanoramphus novaezelandiae*
 
-*Psephotus dissimilis*
+*Psephotellus dissimilis*

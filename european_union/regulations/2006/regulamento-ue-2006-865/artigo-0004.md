@@ -2,7 +2,7 @@
 
 Preenchimento dos formulários
 
-1. Os formulários referidos no Regulamento de Execução (UE) n.º 792/2012 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0001)), artigo 2.º, devem ser preenchidos à máquina.
+1. Os formulários referidos no Regulamento de Execução (UE) n.º 792/2012 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7e4e6722-fe79-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0001)), artigo 2.º, devem ser preenchidos à máquina.
 
 No entanto, os pedidos de licenças de importação ou de exportação, certificados de reexportação e certificados previstos no artigo 5.º, n.º 2, alínea b), no artigo 5.º, n.º 3, no artigo 5.º, n.º 4, no artigo 8.º, n.º 3, e no artigo 9.º, n.º 2, alínea b), do Regulamento (CE) n.º 338/97, de certificados de propriedade pessoal, certificados de coleção de amostras, certificados de instrumento musical e certificados de exposição itinerante, assim como as comunicações de importação, as folhas complementares e as etiquetas, podem ser preenchidos à mão, desde que de forma legível, a tinta e em maiúsculas.
 

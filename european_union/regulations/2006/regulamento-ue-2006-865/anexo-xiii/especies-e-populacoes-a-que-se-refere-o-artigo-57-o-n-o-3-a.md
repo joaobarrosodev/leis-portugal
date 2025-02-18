@@ -1,3 +1,0 @@
-### ESPÉCIES E POPULAÇÕES A QUE SE REFERE O ARTIGO 57.º, N.º 3-A
-
----

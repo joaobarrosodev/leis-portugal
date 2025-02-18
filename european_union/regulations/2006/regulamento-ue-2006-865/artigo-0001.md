@@ -8,7 +8,7 @@ Para efeitos do presente regulamento são aplicáveis, para além das definiçõ
 
 2) «Descendência de segunda geração (F2)» e «descendência de gerações seguintes (F3, F4 e seguintes)»: espécimes produzidos num ambiente controlado a partir de progenitores igualmente produzidos em ambiente controlado, não abrangendo os espécimes produzidos num ambiente controlado a partir de progenitores dos quais pelo menos um foi concebido ou recolhido no meio natural [descendência de primeira geração (F1)];
 
-3) «Núcleo reprodutor»: todos os animais numa operação de reprodução utilizados para reprodução;
+3) «Núcleo reprodutor»: todos os animais num estabelecimento de criação que foram ou são utilizados para reprodução;
 
 4) «Ambiente controlado»: ambiente manipulado com o objectivo de produzir animais de uma determinada espécie, dispondo de limites para evitar que animais, ovos ou gâmetas da espécie dele entrem ou saiam, cujas características gerais podem incluir, não de modo exaustivo, um *habitat* artificial, cuidados de limpeza e de saúde, protecção contra predadores e administração artificial de alimentos;
 

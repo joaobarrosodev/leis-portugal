@@ -6,9 +6,11 @@ Emissão de determinados documentos com efeitos retroactivos
 
 2. A derrogação prevista no n.º 1 é aplicável nos casos em que a autoridade administrativa competente do Estado-Membro, se necessário após consulta das autoridades competentes de um país terceiro, se tenha assegurado de que as irregularidades ocorridas não são da responsabilidade do importador nem do (re)exportador e que a importação ou (re)exportação dos espécimes em causa cumpre, no restante, o Regulamento (CE) n.º 338/97, a convenção e a legislação pertinente do país terceiro.
 
-No caso de espécimes importados ou (re)exportados enquanto objectos de uso pessoal e de uso doméstico, relativamente aos quais se aplicam as disposições do capítulo XIV, e de animais vivos que sejam propriedade pessoal, legalmente adquiridos e mantidos por motivos pessoais não comerciais, a derrogação prevista no n.º 1 é igualmente aplicável quando a autoridade administrativa competente do Estado-Membro, após consulta à autoridade de aplicação competente, se tiver certificado, mediante elementos de prova, de que foi cometido um erro sem dolo, de que não houve má fé e de que a importação ou (re)exportação dos espécimes em causa cumpre o estipulado no Regulamento (CE) n.º 338/97, na Convenção e na legislação pertinente de um país terceiro.
+No caso de espécimes importados ou (re)exportados enquanto objetos de uso pessoal e de uso doméstico, relativamente aos quais se aplicam as disposições do capítulo XIV, de animais vivos que sejam propriedade pessoal, legalmente adquiridos e mantidos por motivos pessoais não comerciais, e, em casos excecionais, de espécimes mortos importados que figuram no anexo B do Regulamento (CE) n.º 338/97, que sejam exportados legalmente, a derrogação prevista no n.º 1 é igualmente aplicável quando a autoridade administrativa competente do Estado-Membro, após consulta à autoridade de aplicação competente, se tiver certificado, mediante elementos de prova, de que foi cometido um erro sem dolo, de que não houve má fé e de que a importação ou (re)exportação dos espécimes em causa cumpre, no restante, o estipulado no Regulamento (CE) n.º 338/97, na convenção e na legislação aplicável do país de exportação. Esta derrogação não se aplica se o importador ou (re)exportador tiver cometido anteriormente um erro semelhante.
 
-3. Os documentos emitidos nos termos do n.º 1 indicarão claramente que foram emitidos com efeitos retroactivos e os motivos dessa emissão.
+3.
+
+Os documentos emitidos nos termos do n.º 1 indicarão claramente que foram emitidos com efeitos retroactivos e os motivos dessa emissão.
 
 No caso das licenças de importação comunitárias, licenças de exportação comunitárias e certificados de reexportação comunitários, esta indicação será feita na casa 23.
 
