@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria procede à nona alteração da Portaria n.º 207/2017, de 11 de julho, alterada pelas Portarias n.<sup>os </sup>245/2018, de 3 de setembro, 254/2018, de 7 de setembro, 132/2019, de 7 de maio, 176/2022, de 7 de julho, 24/2023, de 9 de janeiro, 173/2024/1, de 8 de julho, 212/2024/1, de 18 de setembro, e 355/2024/1, de 27 de dezembro, a qual aprova os Regulamentos e as Tabelas de Preços das Instituições e Serviços Integrados no Serviço Nacional de Saúde, procede à regulamentação do Sistema Integrado de Gestão de Inscritos para Cirurgia (SIGIC) que passa a integrar o Sistema Integrado de Gestão do Acesso (SIGA SNS) e define os preços e as condições em que se pode efetuar a remuneração da produção adicional realizada pelas equipas.
