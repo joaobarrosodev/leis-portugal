@@ -18,6 +18,18 @@
 
 [Artigo 8.º](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo 1](anexo-1/anexo.md)
+
+[Anexo 2](anexo-2/anexo.md)
+
+[Anexo 3](anexo-3/anexo.md)
+
+[Anexo 4](anexo-4/anexo.md)
+
+[Anexo 5](anexo-5/anexo.md)
+
 [Anexo 6 — (modelo geral)](anexo-6/anexo.md)
 
 [Anexo 7](anexo-7/anexo.md)
