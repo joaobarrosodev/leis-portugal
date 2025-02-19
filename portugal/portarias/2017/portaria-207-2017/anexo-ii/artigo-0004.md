@@ -10,9 +10,7 @@
 
 5 - No caso de tratamentos cirúrgicos, só concorrem para o apuramento dos GDH os procedimentos relativos à cirurgia relacionados com os diagnósticos previstos no número anterior, pelo que eventuais procedimentos acessórios destinados à resolução de complicações que ocorram na cirurgia, ou em data posterior, não são considerados para este efeito.
 
-6 - O valor a pagar às equipas por produção adicional interna pode variar entre 55 % e 80 % do valor definido no regulamento aprovado pelo Conselho de Administração, para primeiras consultas e subsequentes que delas resultem, sejam elas com origem no Sistema Integrado de Gestão do Acesso (SIGA SNS), ou nos programas específicos.
-
-7 - Para efeitos do disposto no número anterior cabe ao Conselho de Administração da ULS determinar o rácio primeiras consultas/consultas subsequentes a realizar em produção adicional interna, em função das listas existentes e dos serviços que a ela se candidatem.
+6 - O valor a pagar às equipas por produção adicional interna pode variar entre 55 % e 80 % do valor definido no regulamento aprovado pelo conselho de administração, para as primeiras consultas e para as subsequentes que delas resultem, com origem no Sistema Integrado de Gestão do Acesso (SIGA SNS), ou nos programas específicos, nos seguintes termos:
 
 a) O pagamento de 80 % do valor definido para primeiras consultas e subsequentes depende do cumprimento, cumulativo, dos seguintes requisitos pelo serviço hospitalar:
 
@@ -20,7 +18,7 @@ i) Realização de pelo menos 95 % das primeiras consultas não oncológicas den
 
 ii) Não existência de lista de espera para primeira consulta de utentes com patologia oncológica fora do TMRG;
 
-iii) Inexistência de pedidos em espera há mais de 9 meses para primeira consulta;
+iii) Inexistência de pedidos em espera há mais de nove meses para primeira consulta;
 
 b) O pagamento de 65 % do valor definido para primeiras consultas e subsequentes depende do cumprimento, cumulativo, dos seguintes requisitos pelo serviço hospitalar:
 
@@ -32,11 +30,35 @@ iii) Inexistência de pedidos em espera há mais de 12 meses para primeira consu
 
 c) O pagamento de 55 % do valor definido para primeiras consultas e subsequentes depende do cumprimento, cumulativo, dos seguintes requisitos pelo serviço hospitalar:
 
-i) 85 % das primeiras consultas não oncológicas realizadas dentro do TMRG;
+i) Realização de 85 % das primeiras consultas não oncológicas dentro do TMRG;
 
-ii) Não existência de lista de espera para primeira consulta de utentes com patologia oncológica fora do TMRG;
+ii) Não existência de lista de espera para primeira consulta de utentes com patologia oncológica fora do TMRG.
 
-8 - Para os serviços hospitalares que não cumpram os requisitos estabelecidos nas alíneas a), b) ou c) do número anterior, poderão efetuar o pagamento até 55 % às equipas por produção adicional de primeiras consultas e subsequentes que delas resultem.
+7 - Para efeitos do disposto no número anterior compete ao conselho de administração determinar o rácio primeiras consultas/consultas subsequentes, a realizar em produção adicional interna, em função das listas existentes e dos serviços que a ela se candidatem.
+
+a) (Revogada.)
+
+i) (Revogada.)
+
+ii) (Revogada.)
+
+iii) (Revogada.)
+
+b) (Revogada.)
+
+i) (Revogada.)
+
+ii) (Revogada.)
+
+iii) (Revogada.)
+
+c) (Revogada.)
+
+i) (Revogada.)
+
+ii) (Revogada.)
+
+8 - Podem efetuar o pagamento às equipas por produção adicional de primeiras consultas e subsequentes que delas resultem até 45 %, as instituições do SNS que não cumpram os requisitos estabelecidos nas alíneas a), b) ou c) do n.º 6.
 
 9 - O valor a pagar às equipas por produção adicional interna pode variar entre 55 % e 75 %, conforme estabelecido, para cada grupo de procedimentos cirúrgicos, no regulamento aprovado pelo Conselho de Administração, do valor definido para:
 
@@ -74,9 +96,19 @@ ii) Não existam episódios em lista de inscritos para cirurgia, com indicador o
 
 iii) O serviço cirúrgico, quando aplicável, apresente um resultado igual ou superior a 60 % no indicador percentagem de cirurgias de ambulatório para procedimentos ambulatorizáveis;
 
-iv) O pagamento até 55 % do GDH às equipas por produção adicional interna, dos serviços hospitalares que não cumpram os requisitos estabelecidos nas alíneas a), b) ou c).
+iv) [Revogada.]
 
-11 - O valor a pagar às equipas por produção adicional interna pode variar entre 35 % e 55 %, conforme estabelecido no regulamento aprovado pelo Conselho de Administração para os MCDT do anexo iv à presente portaria sem preço na coluna ‘preço de produção adicional interna’, sendo que, para estes, é aplicado 90 % do valor da coluna ‘Preço (euros)’;
+d) Sem prejuízo da aplicação das percentagens máximas referidas nas alíneas anteriores, os conselhos de administração podem autorizar o pagamento até 45 % do valor do GDH às equipas por produção adicional interna, dos serviços que não cumpram os requisitos estabelecidos nas alíneas a), b) e c);
+
+e) Podem ainda os conselhos de administração autorizar quaisquer outras percentagens que venham a ser propostas pelos diretores de serviço para procedimentos que, pela sua natureza ou número a realizar, sejam consideradas adequadas, desde que não ultrapassem o limite máximo referido no número anterior.
+
+11 - O valor a pagar às equipas por produção adicional interna de MCDT pode variar entre 35 % e 55 %, conforme estabelecido no regulamento aprovado pelo conselho de administração para:
+
+a) MCDT com preço na coluna «Preço de produção adicional interno»: aplica-se uma remuneração entre 35 % e 55 % do valor da coluna «Preço de produção adicional interno»;
+
+b) MCDT sem preço na coluna «Preço de produção adicional interno»: aplica-se uma remuneração entre 35 % e 55 % a 90 % do valor da coluna «Preço (euros)»;
+
+c) MCDT sem preço na coluna «Preço (euros)» que geram GDH de ambulatório: aplica-se a remuneração entre 35 % e 55 % do valor referente ao GDH apurado que consta da coluna P da tabela i do anexo iii da presente portaria.
 
 12 - O pagamento de produção adicional interna em outras linhas de atividade assistencial previstas na presente portaria carece de autorização do membro do Governo responsável pela área da saúde, cabendo a análise do pedido à Administração Central do Sistema de Saúde, I. P. (ACSS), devendo ser descrito o programa de atividade adicional em causa, a fundamentação que originou essa necessidade excecional, bem como a demonstração do respetivo custo-benefício.
 
@@ -94,7 +126,9 @@ iv) O pagamento até 55 % do GDH às equipas por produção adicional interna, d
 
 19 - No caso da produção adicional interna, as deduções ao pagamento à equipa estão dependentes da determinação por parte do órgão máximo da instituição da responsabilidade direta desta, nas não conformidades subjacentes.
 
-20 - Nas situações em que os cuidados de saúde a prestar, nos termos da parte final do n.º 2 do artigo 2.º do presente anexo, envolvam técnicas cirúrgicas invasivas percutâneas endovasculares guiadas por imagem, o valor a atribuir a cada profissional, sem prejuízo do regime de prevenção, quando aplicável, é determinado em função do procedimento praticado, conforme previsto no anexo v da presente portaria e da qual faz parte integrante.
+20 - Para efeitos de cirurgia oncológica realizada nos institutos portugueses de oncologia (IPO), as percentagens máximas referidas nos n.os 6, 7, 8, 10, 11 e 13 do presente artigo podem ser majoradas, pelo órgão máximo de gestão da instituição, até 10 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 44/2025/1 - Diário da República n.º 34/2025, Série I de 2025-02-18](https://diariodarepublica.pt/dr/detalhe/portaria/44-2025-907763813), em vigor a partir de 2025-02-19, produz efeitos a partir de 2024-09-19
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 355/2024/1 - Diário da República n.º 251/2024, Série I de 2024-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/355-2024-901400372), em vigor a partir de 2025-01-01
 

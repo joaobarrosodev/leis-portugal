@@ -12,11 +12,11 @@
 
 6 - Quando existam assimetrias na disponibilidade de recursos para a constituição das equipas, a produção adicional interna poderá ser efetuada com apenas alguns elementos afetos à equipa, fora dos seus horários de trabalho.
 
-7 - O número anterior depende da autorização do Conselho de Administração da ULS, mediante proposta fundamentada do diretor do serviço responsável, na qual se demonstre que a carência de tais profissionais inviabiliza a constituição de equipas afetas à atividade normal.
+7 - O número anterior depende da autorização do conselho de administração, mediante proposta fundamentada do diretor do serviço responsável, na qual se demonstre que a carência de tais profissionais inviabiliza a constituição de equipas afetas à atividade normal.
 
 8 - Cabe ao diretor do serviço responsável pela validação do plano terapêutico definir, no âmbito do enquadramento estabelecido pelo Conselho de Administração (CA), para cada episódio no momento do agendamento da atividade se se trata de produção base ou adicional interna.
 
-9 - Cabe ao Conselho de Administração da ULS estabelecer em regulamento, com uma periodicidade anual:
+9 - Cabe ao conselho de administração estabelecer em regulamento, com uma periodicidade anual:
 
 a) O nível de atividade passível de ser realizada em regime de produção adicional interna por cada serviço, não podendo exceder o número de cirurgias da produção base contratualizada para o ano em causa, ou, na inexistência de contratualização interna, o número de cirurgias realizadas no ano anterior;
 
@@ -24,11 +24,15 @@ b) As normas a observar para cada tipo de produção;
 
 c) A aprovação, sob proposta do diretor de serviço, das regras de distribuição das verbas apuradas a pagar às equipas pela produção adicional interna realizada, considerando as funções exercidas por cada elemento e a sua participação na produção realizada.
 
-10 - O número de cirurgias por serviço, resultante da aplicação do disposto no número anterior, pode ser aumentado, desde que se garanta que o custo global da instituição com a produção adicional interna não aumenta mais de 2 % face ao ano anterior.
+10 - (Revogado.)
 
-11 - A definição da produção base anual para cada serviço é estabelecida pelo Conselho de Administração da ULS, em sede de contratualização interna, devendo ter como referência o melhor resultado dos 3 anos anteriores ao ano de vigência.
+11 - A definição da produção base anual, para cada serviço, é estabelecida pelo conselho de administração em sede de contratualização interna, devendo ter como referência o melhor resultado dos três anos anteriores ao ano de vigência.
 
-12 - Fica o Conselho de Administração da ULS obrigado a remeter à Direção Executiva do SNS fundamentação por autorização de produção adicional interna sempre que não se encontre cumprido o TMRG dos episódios em lista de inscritos para cirurgia classificados no tipo de cuidados "5.2 - Procedimentos hospitalares cirúrgicos programados na doença oncológica" da Portaria n.º 153/2017, de 4 de maio.
+12 - Fica o conselho de administração obrigado a remeter à Direção Executiva do Serviço Nacional de Saúde, I. P., fundamentação por autorização de produção adicional interna, sempre que não se encontrem cumpridos os tempos máximos de resposta garantidos (TMRG) dos episódios em lista de inscritos para cirurgia classificados no tipo de cuidados «5.2 - Procedimentos hospitalares cirúrgicos programados na doença oncológica» da Portaria n.º 153/2017, de 4 de maio.
+
+13 - O disposto no número anterior não se aplica aos institutos portugueses de oncologia.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 44/2025/1 - Diário da República n.º 34/2025, Série I de 2025-02-18](https://diariodarepublica.pt/dr/detalhe/portaria/44-2025-907763813), em vigor a partir de 2025-02-19, produz efeitos a partir de 2024-09-19
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 355/2024/1 - Diário da República n.º 251/2024, Série I de 2024-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/355-2024-901400372), em vigor a partir de 2025-01-01
 
