@@ -138,6 +138,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/40a57d2c-ac16-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
+> ([^1^](http://publications.europa.eu/resource/cellar/ea244e61-f912-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/40a57d2c-ac16-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/ea244e61-f912-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;
