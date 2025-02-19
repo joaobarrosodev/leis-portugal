@@ -4,7 +4,7 @@
 
 ### Capítulo I — Enquadramento
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Natureza](artigo-0002.md)
 
@@ -14,9 +14,13 @@
 
 ### Capítulo II — Organização interna do consórcio
 
+[Artigo 5.º — Órgãos](artigo-0005.md)
+
+[Artigo 6.º — Funcionamento dos órgãos](artigo-0006.md)
+
 #### Secção I — Conselho de curadores
 
-[Artigo 7.º — Composição e funcionamento](artigo-0007.md)
+[Artigo 7.º — ‘Composição e funcionamento](artigo-0007.md)
 
 [Artigo 8.º — Designação](artigo-0008.md)
 
@@ -53,3 +57,5 @@
 ### Capítulo IV — Normas finais
 
 [Artigo 19.º — Início de vigência](artigo-0019.md)
+
+[Assinatura](assinatura.md)
