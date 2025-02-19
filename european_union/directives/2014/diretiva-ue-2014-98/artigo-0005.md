@@ -10,7 +10,7 @@ O organismo oficial responsável deve determinar a conformidade da planta-mãe p
 
 a) a descrição oficial, para as variedades registadas em qualquer um dos registos nacionais e para as variedades legalmente protegidas por um direito de obtenção;
 
-b) a descrição que acompanha o pedido, para as variedades objeto de um pedido de registo em qualquer Estado-Membro, como referido no artigo 5.º, n.º 1, da Diretiva de Execução 2014/97/UE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/dfa4d491-9c0e-11ed-b508-01aa75ed71a1.0019.02/DOC_2#E0001))
+b) a descrição que acompanha o pedido, para as variedades objeto de um pedido de registo em qualquer Estado-Membro, como referido no artigo 5.º, n.º 1, da Diretiva de Execução 2014/97/UE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/bb2d9e29-1fa1-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0001))
 
 c) a descrição que acompanha o pedido, para as variedades objeto de um pedido de direito de obtenção;
 

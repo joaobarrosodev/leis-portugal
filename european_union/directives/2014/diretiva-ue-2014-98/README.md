@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-02-16 | leis-portugal (ato por identificar) |
 | 2023-01-02 | DIRETIVA DE EXECUÇÃO (UE) 2022/2438 |
+| 2025-02-19 | DIRETIVA DE EXECUÇÃO (UE) 2025/145 |

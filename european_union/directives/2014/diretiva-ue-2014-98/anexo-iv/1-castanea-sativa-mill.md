@@ -6,7 +6,7 @@ A amostragem e a análise devem ser realizadas em caso de dúvidas quanto à pre
 
 *Requisitos aplicáveis ao sítio de produção, ao local de produção ou à área*
 
-Caso seja autorizada uma derrogação para produzir material pré-básico em campo em condições que não sejam à prova de insetos, nos termos da Decisão de Execução (UE) 2017/925 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/dfa4d491-9c0e-11ed-b508-01aa75ed71a1.0019.02/DOC_2#E0002)), aplicam-se os seguintes requisitos:
+Caso seja autorizada uma derrogação para produzir material pré-básico em campo em condições que não sejam à prova de insetos, nos termos da Decisão de Execução (UE) 2017/925 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/bb2d9e29-1fa1-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0002)), aplicam-se os seguintes requisitos:
 
 i) *Cryphonectria parasitica* (Murrill) Barr:
 
