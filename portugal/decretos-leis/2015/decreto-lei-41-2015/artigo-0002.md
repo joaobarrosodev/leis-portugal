@@ -10,19 +10,21 @@ c) «Entidade prestadora do serviço de pagamento», a entidade, ou as entidades
 
 d) «Estabelecimento de ensino», a escola, o colégio ou o estabelecimento de ensino superior que ministre cursos educacionais, vocacionais ou técnicos durante um ano escolar, excluindo-se os estabelecimentos comerciais, industriais, militares ou hospitalares, nos quais o estudante se encontre a realizar estágio, exceto se se tratar de um estágio curricular aprovado pelo estabelecimento de ensino no qual o estudante esteja matriculado;
 
-e) «Passageiros estudantes», os cidadãos que, à data da realização da viagem, tenham idade igual ou inferior a 26 anos, e se encontrem numa das seguintes situações:
+e) «Passageiros estudantes», os cidadãos que se encontrem numa das seguintes situações:
 
-i) Frequência efetiva de qualquer nível do ensino oficial ou equivalente na Região Autónoma dos Açores, incluindo cursos de pós-graduação, realização de mestrados ou doutoramentos, em instituições públicas, particulares ou cooperativas, com última residência no continente, na Região Autónoma da Madeira, noutro Estado membro da União Europeia ou em qualquer outro Estado com o qual Portugal ou a União Europeia tenham celebrado um acordo relativo à circulação de pessoas; ou
+i) Frequência efetiva de qualquer nível do ensino oficial ou equivalente na Região Autónoma dos Açores, incluindo cursos de pós-graduação, realização de mestrados ou doutoramentos, em instituições públicas, particulares ou cooperativas;
 
-ii) Frequência efetiva de qualquer nível do ensino oficial ou equivalente no continente, na Região Autónoma da Madeira, noutro Estado membro da União Europeia ou em qualquer outro Estado com o qual Portugal ou a União Europeia tenham celebrado um acordo relativo à circulação de pessoas, incluindo cursos de pós-graduação, realização de mestrados ou doutoramentos, em instituições públicas, particulares ou cooperativas, com última residência na Região Autónoma dos Açores;
+ii) Frequência efetiva de qualquer nível do ensino oficial ou equivalente fora da Região Autónoma dos Açores, incluindo cursos de pós-graduação, realização de mestrados ou doutoramentos, em instituições públicas, particulares ou cooperativas, com última residência na Região Autónoma dos Açores;
 
 f) «Passageiros residentes», os cidadãos com residência habitual e domicílio fiscal na Região Autónoma dos Açores que reúnam os seguintes requisitos à data da realização da viagem:
 
-i) Os cidadãos de nacionalidade portuguesa ou de outro Estado membro da União Europeia ou de qualquer outro Estado com o qual Portugal ou a União Europeia tenham celebrado um acordo relativo à livre circulação de pessoas e que residam, há pelo menos seis meses, na Região Autónoma do Açores;
+i) Os cidadãos, independentemente da sua nacionalidade ou apátridas, que residam, há pelo menos seis meses, na Região Autónoma dos Açores;
 
-ii) Os familiares de cidadãos da União Europeia, nos termos do artigo 2.º da Lei n.º 37/2006, de 9 de agosto, que tenham adquirido o direito de residência permanente em território português e que residam, há pelo menos seis meses, na Região Autónoma dos Açores;
+ii) (Revogada.)
 
-iii) Os cidadãos de nacionalidade de qualquer Estado com o qual Portugal tenha celebrado um acordo relativo ao estatuto geral de igualdade de direitos e deveres entre cidadãos portugueses e países terceiros e que residam, há pelo menos seis meses, na Região Autónoma dos Açores.
+iii) (Revogada.)
+
+iv) Os cidadãos que, nos termos do artigo 13.º do Código do Imposto sobre o Rendimento das Pessoas Singulares (IRS), aprovado pelo Decreto-Lei n.º 442-A/88, de 30 de novembro, façam parte do agregado familiar dos cidadãos referidos na alínea anterior;
 
 g) «Passageiros residentes equiparados»:
 
@@ -33,3 +35,5 @@ ii) Os trabalhadores da Administração Pública, civis ou militares, quando des
 iii) Os trabalhadores nacionais ou de qualquer outro Estado membro da União Europeia, do Espaço Económico Europeu, ou de qualquer outro país com o qual Portugal ou a União Europeia tenha celebrado um acordo relativo à livre circulação de pessoas, ou relativo ao estatuto geral de igualdade de direitos e deveres, que se encontrem vinculados por um contrato de trabalho, ainda que de duração inferior a um ano, celebrado com a entidade patronal com sede ou estabelecimento na Região Autónoma dos Açores e ao abrigo do qual o local de prestação de trabalho seja na Região Autónoma;
 
 h) «Residência habitual», o local onde uma pessoa singular reside, pelo menos, 185 dias em cada ano civil, em consequência de vínculos pessoais e profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2025-907934878), em vigor a partir de 2025-02-20, produz efeitos a partir de 2025-01-01
