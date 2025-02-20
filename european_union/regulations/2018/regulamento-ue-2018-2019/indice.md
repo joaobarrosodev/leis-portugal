@@ -9,3 +9,7 @@
 ## ANEXO
 
 [Lista de vegetais, produtos vegetais ou outros objetos de risco elevado, na aceção do artigo 42.º, n.º 1, do Regulamento (UE) 2016/2031](anexo/lista-de-vegetais-produtos-vegetais-ou-outros-objetos-de-ris.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/487d5408-0f18-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Quadro de Windsor [ver Declaração Comum n.º 1/2023 da União e do Reino Unido no Comité Misto criado pelo Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 102 de 17.4.2023, p. 87)], em conjugação com o anexo 2 desse quadro, para efeitos do presente regulamento, as referências ao Reino Unido não incluem a Irlanda do Norte.

@@ -1,6 +1,6 @@
 ### Lista de vegetais, produtos vegetais ou outros objetos de risco elevado, na aceção do artigo 42.º, n.º 1, do Regulamento (UE) 2016/2031
 
-1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros e pertencentes aos seguintes géneros ou espécies:
+1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros ([^1^](http://publications.europa.eu/resource/cellar/487d5408-0f18-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0001)) e pertencentes aos seguintes géneros ou espécies:
 
 Código NC Descrição
 
@@ -18,7 +18,7 @@ ex 06 02 *Bauhinia* L.
 
 ex 06 02 [**►M23**](http://publications.europa.eu/resource/celex/32024R1162) *Berberis* L., com exceção de vegetais para plantação em meio de cultura com um máximo de três anos, com uma altura máxima de 40 cm, de *Berberis thunbergii* originários da Turquia.**◄**
 
-ex 06 02 *Betula* L.
+ex 06 02 [**►M29**](http://publications.europa.eu/resource/celex/32025R0312) *Betula* L., com exceção dos vegetais para plantação de *Betula pendula* e *Betula pubescens*, originários do Reino Unido**◄**
 
 ex 06 02 *Caesalpinia* L.
 
@@ -85,3 +85,5 @@ ex 0601 10 90 ex 0601 20 90 ex 0604 20 90 ex 0714 90 20 ex 1209 91 80 ex 1404 90
 Código NC Descrição
 
 ex 0709 99 90 [**►M8**](http://publications.europa.eu/resource/celex/32022R0853) *Momordica* L., com exceção dos frutos de *Momordica charantia* L. originários das Honduras, do México, do Seri Lanca e da Tailândia**◄**
+
+---
