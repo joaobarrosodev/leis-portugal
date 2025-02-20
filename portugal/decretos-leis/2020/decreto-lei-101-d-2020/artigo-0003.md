@@ -48,4 +48,10 @@ v) «Potência nominal global», a potência correspondente ao somatório da pot
 
 w) «Proprietário», o titular do direito de propriedade, abrangendo-se ainda neste conceito o titular de outro direito de gozo sobre um edifício desde que este, no caso dos edifícios de comércio e serviços, detenha o controlo dos sistemas de climatização, e respetivos consumos, e seja o credor contratual do fornecimento de energia, salvo verificando-se nova venda, dação em cumprimento, locação ou trespasse pelo titular do direito de propriedade;
 
-x) «Sistema técnico», o equipamento técnico para a climatização de espaços, a ventilação, a água quente sanitária, a instalação fixa de iluminação, a automatização e o controlo do edifício, a produção de energia térmica ou elétrica no local e, quando aplicável, o seu armazenamento, as instalações de elevação, as infraestruturas de carregamento de veículos elétricos, ou a combinação destes, incluindo os que utilizem energia proveniente de fontes renováveis, de um edifício.
+x) «Sistema técnico», o equipamento técnico para a climatização de espaços, a ventilação, a água quente sanitária, a instalação fixa de iluminação, a automatização e o controlo do edifício, a produção de energia térmica ou elétrica no local e, quando aplicável, o seu armazenamento, as instalações de elevação, as infraestruturas de carregamento de veículos elétricos, ou a combinação destes, incluindo os que utilizem energia proveniente de fontes renováveis, de um edifício;
+
+y) ‘Caldeira autónoma’ é uma caldeira que não é combinada com outro gerador de calor que utilize energia renovável e que forneça uma parte considerável da produção global de energia do sistema combinado;
+
+z) ‘Combustíveis fósseis’ na aceção do artigo 2.º, ponto 62, do Regulamento (UE) 2018/1999, relativo à Governação da União da Energia e da Ação Climática.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 11/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2025-907934881), em vigor a partir de 2025-02-20, produz efeitos a partir de 2024-12-31

@@ -17,3 +17,7 @@ b) Desempenho energético das soluções construtivas ou equipamentos utilizados
 6 - Nas situações em que os critérios referidos no número anterior se mostrem desadequados à finalidade das medidas e incentivos pode ser utilizado outro método pertinente, transparente e proporcionado que evidencie a melhoria do desempenho energético.
 
 7 - As medidas financeiras destinadas à melhoria do desempenho energético dos edifícios ou dos seus componentes devem assegurar que as intervenções com vista à renovação dos edifícios sejam executadas por técnicos qualificados, designadamente nos casos previstos na alínea b) do n.º 5.
+
+8 - A partir de 1 de janeiro de 2025 deixam de ser concedidos incentivos financeiros à instalação de caldeiras autónomas a combustíveis fósseis, com exceção das selecionadas para investimento antes de 2025, ao abrigo do Regulamento (UE) 2021/241, com o artigo 7.º, n.º 1, alínea h), subalínea i), terceiro travessão, do Regulamento (UE) 2021/1058, e com o artigo 73.º do Regulamento (EU) 2021/2115 do Parlamento Europeu e do Conselho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 11/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2025-907934881), em vigor a partir de 2025-02-20, produz efeitos a partir de 2024-12-31
