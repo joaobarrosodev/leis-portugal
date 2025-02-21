@@ -14,4 +14,6 @@ c) Pedidos de apoio financeiro para alojamento urgente e temporário em situaç�
 
 4 - A receção da candidatura cabe ao município territorialmente competente, por via do respetivo balcão de apoio, devendo ser registadas e reportadas à CCDR territorialmente competente.
 
-5 - O prazo para a submissão de candidaturas termina a 31 de dezembro de 2024.
+5 - O prazo para a submissão de candidaturas termina a 31 de março de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 45/2025/1 - Diário da República n.º 36/2025, Série I de 2025-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/45-2025-908074081), em vigor a partir de 2025-02-21, produz efeitos a partir de 2025-01-01
