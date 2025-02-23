@@ -154,7 +154,7 @@
 
 ### PARTE II
 
-[Estados-Membros ou respetivas zonas com um programa de erradicação aprovado para a infeção pelo VFCO](anexo-viii/estados-membros-ou-respetivas-zonas-com-um-programa-de-errad.md)
+[ESTADOS-MEMBROS OU RESPETIVAS ZONAS COM UM PROGRAMA DE ERRADICAÇÃO APROVADO PARA A INFEÇÃO PELO VFCO](anexo-viii/estados-membros-ou-respetivas-zonas-com-um-programa-de-errad.md)
 
 ## ANEXO IX
 
@@ -316,4 +316,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/666fb7b3-9b6e-11ef-a130-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^1^](http://publications.europa.eu/resource/cellar/68a56885-098b-11f0-b1a3-01aa75ed71a1.0018.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
