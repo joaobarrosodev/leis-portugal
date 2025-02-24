@@ -64,13 +64,13 @@ b) Assegure que a pessoa singular ou coletiva, entidade ou organismo constante d
 
 Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 270 na rubrica “Entidades” do anexo I, nas condições que considerem adequadas e após terem determinado que:
 
-a) Tal é necessário para permitir o pagamento devido pela entidade constante da entrada 270 na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/546d03d7-d24d-11ef-be2a-01aa75ed71a1.0020.03/DOC_2#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
+a) Tal é necessário para permitir o pagamento devido pela entidade constante da entrada 270 na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/5f15747c-0433-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
 
 b) Esse pagamento constitui a indemnização ou prestação concedida na sequência da ocorrência de um risco e não viola o artigo 2.º, n.º 2, do presente regulamento.
 
 5-F.
 
-Em derrogação do artigo 2.º do presente regulamento, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos ou recursos económicos congelados, ou a disponibilização de determinados fundos ou recursos económicos, às pessoas constantes das entradas 92, 694 e 920 na rubrica «Pessoas» do anexo I, após terem determinado que:
+Em derrogação do artigo 2.º do presente regulamento, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos ou recursos económicos congelados, ou a disponibilização de determinados fundos ou recursos económicos, às pessoas constantes das entradas 92, 694, 719, 721 e 920 na rubrica “Pessoas” do anexo I, após terem determinado que:
 
 a) Os fundos ou recursos económicos são necessários para a venda e transferência, até 30 de junho de 2025, de direitos de propriedade direta ou indiretamente detidos por uma dessas pessoas sobre uma pessoa singular ou coletiva, entidade ou organismo estabelecido na União; e
 
@@ -80,7 +80,7 @@ b) O produto dessa venda e transferência é congelado.
 
 5-H.
 
-Em derrogação do artigo 2.º do presente regulamento e sob condição de os fundos em causa terem sido congelados em resultado de uma participação de uma pessoa coletiva, entidade ou organismo enumerado no anexo I do presente regulamento enquanto banco intermediário, durante uma transferência desses fundos da Federação da Rússia para a União, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos congelados, após terem determinado que a transferência desses fundos:
+Em derrogação do artigo 2.º do presente regulamento e sob condição de os fundos em causa terem sido congelados em resultado de uma participação de uma pessoa coletiva, entidade ou organismo enumerado no anexo I do presente regulamento, ou de uma pessoa coletiva detida ou controlada por uma pessoa coletiva, entidade ou organismo enumerado nesse anexo, enquanto banco intermediário, durante uma transferência desses fundos para a União a partir da Federação da Rússia, de um país terceiro ou da União, as autoridades competentes de um Estado-Membro podem autorizar, nas condições que considerem adequadas, o desbloqueamento de determinados fundos congelados, após terem determinado que a transferência desses fundos:
 
 a) É efetuada entre duas pessoas singulares ou coletivas, entidades ou organismos não enumerados no anexo I do presente regulamento;
 
@@ -92,7 +92,7 @@ O presente número não se aplica aos fundos ou recursos económicos congelados 
 
 5-I.
 
-Em derrogação do artigo 2.º do presente regulamento, desde que o pagamento em causa tenha sido congelado em resultado de uma transferência da Federação da Rússia para a União iniciada através ou a partir de uma pessoa coletiva, entidade ou organismo enumerado no anexo I do presente regulamento, as autoridades competentes de um Estado-Membro podem, nas condições que considerem adequadas, autorizar o desbloqueamento desse pagamento congelado após terem determinado que a transferência desse pagamento:
+Em derrogação do artigo 2.º do presente regulamento, desde que o pagamento em causa tenha sido congelado em resultado de uma transferência para a União a partir da Federação da Rússia, de um país terceiro ou da União, iniciada através ou a partir de uma pessoa coletiva, entidade ou organismo enumerado no anexo I do presente regulamento, ou através ou a partir de uma pessoa coletiva detida ou controlada por uma pessoa coletiva, entidade ou organismo enumerado nesse anexo, as autoridades competentes de um Estado-Membro podem, nas condições que considerem adequadas, autorizar o desbloqueamento desse pagamento congelado após terem determinado que a transferência desse pagamento:
 
 a) É efetuada entre duas pessoas singulares ou coletivas, entidades ou organismos não enumerados no anexo I do presente regulamento; e
 
