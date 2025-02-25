@@ -30,7 +30,7 @@ d) As mercadorias devem ser declaradas para o mesmo regime aduaneiro que as erra
 
 3.
 
-Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0017)), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
+Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0017)), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
 
 a) O pedido for apresentado no prazo de 90 dias a contar data de aceitação da declaração aduaneira;
 

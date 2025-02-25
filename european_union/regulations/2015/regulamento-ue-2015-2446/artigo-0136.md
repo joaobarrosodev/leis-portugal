@@ -24,7 +24,7 @@ g) Instrumentos e aparelhos necessários aos médicos para prestarem assistênci
 
 h) Materiais destinados a combater os efeitos de catástrofes utilizados no âmbito de medidas tomadas para combater os efeitos de catástrofes ou de situações similares que afetem o território aduaneiro da União;
 
-i) Instrumentos de música portáteis importados temporariamente pelos viajantes e destinados a ser utilizados como equipamento profissional;
+i) Instrumentos musicais portáteis, bem como os seus instrumentos, aparelhos ou equipamentos acessórios referidos no capítulo 92, nota 1, alínea b), da Nomenclatura Combinada constante do anexo I do Regulamento (CEE) n.º 2658/87, quando esses acessórios sejam transportados e utilizados juntamente com os instrumentos musicais portáteis e quando os instrumentos musicais portáteis e esses acessórios sejam importados temporariamente pelos viajantes e se destinem a ser utilizados como equipamento profissional;
 
 j) Embalagens que sejam importadas cheias ou vazias e se destinem à reexportação, cheias ou vazias, e ostentem marcas indeléveis e não amovíveis de identificação de uma pessoa estabelecida dentro ou fora do território aduaneiro da União;
 

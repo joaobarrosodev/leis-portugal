@@ -72,7 +72,7 @@ Se uma regra da lista prevê que para um determinado artigo têxtil, como um par
 
 a) Destilação no vácuo;
 
-b) Redestilação por um processo de fracionamento muito «apertado» ([^25^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0032));
+b) Redestilação por um processo de fracionamento muito «apertado» ([^25^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0032));
 
 c) Cracking;
 
@@ -92,7 +92,7 @@ i) Isomerização.
 
 a) Destilação no vácuo;
 
-b) Redestilação por um processo de fracionamento muito «apertado» ([^26^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0033));
+b) Redestilação por um processo de fracionamento muito «apertado» ([^26^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0033));
 
 c) Cracking;
 

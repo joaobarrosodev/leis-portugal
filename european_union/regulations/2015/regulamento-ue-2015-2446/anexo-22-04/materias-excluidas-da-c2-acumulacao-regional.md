@@ -1,6 +1,6 @@
-### Matérias excluídas da [►C2](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) acumulação◄ regional [()](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0046) [()](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0047)
+### Matérias excluídas da [►C2](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) acumulação◄ regional [()](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0046) [()](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0047)
 
-|  |  | Grupo I: Brunei, Camboja, Indonésia, Laos, Malásia, Mianmar (Birmânia), Filipinas, Tailândia e Vietname | Grupo III: Bangladeche, Butão, Índia, Nepal, Paquistão e Sri Lanca | Grupo IV [(^3^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0048) Argentina, Brasil, Paraguai e Uruguai |
+|  |  | Grupo I: Brunei, Camboja, Indonésia, Laos, Malásia, Mianmar (Birmânia), Filipinas, Tailândia e Vietname | Grupo III: Bangladeche, Butão, Índia, Nepal, Paquistão e Sri Lanca | Grupo IV [(^3^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0048) Argentina, Brasil, Paraguai e Uruguai |
 | --- | --- | --- | --- | --- |
 | [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022 ou da Nomenclatura Combinada**◄** | Designação das matérias |  |  |  |
 | 0207 | Carnes e miudezas comestíveis, frescas, refrigeradas ou congeladas, das aves da posição 0105 | X |  |  |

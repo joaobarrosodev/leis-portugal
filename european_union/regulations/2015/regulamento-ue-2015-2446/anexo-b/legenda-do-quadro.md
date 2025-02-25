@@ -3,7 +3,7 @@
 | Colunas | Declarações/notificações/prova do estatuto aduaneiro de mercadorias UE | Base jurídica |
 | --- | --- | --- |
 | E.D. n.º | Número de ordem atribuído ao elemento de dados em causa |  |
-| Antigo E.D. n.º | Número do elemento de dados no anexo B, com a redação que lhe foi dada pelo Regulamento Delegado (UE) 2019/1143 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0024) |  |
+| Antigo E.D. n.º | Número do elemento de dados no anexo B, com a redação que lhe foi dada pelo Regulamento Delegado (UE) 2019/1143 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0024) |  |
 | Dados elemento de classe Nome | Nome do elemento de dados/classe em causa |  |
 | Nome do subelemento/subclasse de dados | Nome do subelemento de dados/subclasse em causa |  |
 | Nome do subelemento de dados | Nome do subelemento de dados em causa |  |
@@ -128,4 +128,4 @@ Símbolo Descrição do símbolo
 
 °°°° É suprimido a partir de 1 de março de 2028
 
-Quando uma disposição do presente anexo for assinalada com *, ***, ****, o anexo B do Regulamento Delegado (UE) 2015/2446 da Comissão, alterado pelo Regulamento Delegado (UE) 2021/234 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0025)) é aplicável até à data fixada no presente quadro.
+Quando uma disposição do presente anexo for assinalada com *, ***, ****, o anexo B do Regulamento Delegado (UE) 2015/2446 da Comissão, alterado pelo Regulamento Delegado (UE) 2021/234 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0025)) é aplicável até à data fixada no presente quadro.

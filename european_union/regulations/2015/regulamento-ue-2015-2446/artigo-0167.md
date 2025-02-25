@@ -16,7 +16,7 @@ c) A transformação de mercadorias direta ou indiretamente colocadas à disposi
 
 d) A transformação de trigo duro em massas alimentícias;
 
-e) A sujeição de mercadorias ao regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base numa estimativa em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0018));
+e) A sujeição de mercadorias ao regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base numa estimativa em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0018));
 
 f) A transformação de mercadorias enumeradas no anexo 71-02, em qualquer das seguintes situações:
 
@@ -36,9 +36,9 @@ i) A transformação de mercadorias obtidas no âmbito de uma autorização ante
 
 j) A transformação de frações sólidas e líquidas de óleo de palma, óleo de coco, frações líquidas de óleo de coco, óleo de palmiste, frações líquidas de óleo de palmiste, óleo de babaçu ou óleo de rícino em produtos que não se destinem ao setor alimentar;
 
-k) A transformação em produtos destinados a ser incorporados ou utilizados nas aeronaves para as quais tenha sido emitido um certificado autorizado de aptidão para serviço, formulário 1 da AESA, ou um certificado equivalente a que se refere o artigo 2.º do Regulamento (UE) 2018/581 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0019));
+k) A transformação em produtos destinados a ser incorporados ou utilizados nas aeronaves para as quais tenha sido emitido um certificado autorizado de aptidão para serviço, formulário 1 da AESA, ou um certificado equivalente a que se refere o artigo 2.º do Regulamento (UE) 2018/581 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0019));
 
-l) A transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0020));
+l) A transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0020));
 
 m) A transformação de mercadorias em amostras;
 

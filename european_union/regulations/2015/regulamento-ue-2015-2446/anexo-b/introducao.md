@@ -678,7 +678,7 @@ Quando as mercadorias são declaradas para introdução em livre prática ao abr
 
 Para efeitos de impostos especiais de consumo:****
 
-Se os produtos sujeitos a impostos especiais de consumo forem expedidos em regime de suspensão do imposto após a importação, o declarante tem de indicar o número SEED (número único de imposto especial de consumo nos termos do artigo 19.º, n.º 2, alínea a), do Regulamento (UE) n.º 389/2012 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0028))) que identifica o expedidor registado para a circulação e o número SEED que identifica o destinatário para o qual os produtos são expedidos.****
+Se os produtos sujeitos a impostos especiais de consumo forem expedidos em regime de suspensão do imposto após a importação, o declarante tem de indicar o número SEED (número único de imposto especial de consumo nos termos do artigo 19.º, n.º 2, alínea a), do Regulamento (UE) n.º 389/2012 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0028))) que identifica o expedidor registado para a circulação e o número SEED que identifica o destinatário para o qual os produtos são expedidos.****
 
 Utilizando o código pertinente, indicar a função da parte.
 

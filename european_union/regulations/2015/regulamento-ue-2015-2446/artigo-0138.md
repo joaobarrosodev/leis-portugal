@@ -12,7 +12,7 @@ b) Mercadorias referidas no artigo 135.º, n.º 1, alíneas c) e d);
 
 c) As mercadorias referidas no artigo 136.º, n.º 1, alíneas a), j) e j-A), do presente regulamento que beneficiem da franquia de direitos de importação na qualidade de mercadorias de retorno em conformidade com o artigo 203.º do Código;
 
-d) Instrumentos musicais portáteis importados por viajantes e que beneficiem de franquia de direitos de importação na qualidade de mercadorias de retorno em conformidade com o artigo 203.º do Código;
+d) Instrumentos musicais portáteis, bem como os seus instrumentos, aparelhos ou equipamentos acessórios referidos no capítulo 92, nota 1, alínea b), da Nomenclatura Combinada constante do anexo I do Regulamento (CEE) n.º 2658/87, quando esses acessórios sejam transportados e utilizados juntamente com os instrumentos musicais portáteis e quando os instrumentos musicais portáteis e esses acessórios sejam reimportados pelos viajantes e beneficiem de franquia de direitos de importação na qualidade de mercadorias de retorno de acordo com o artigo 203.º do Código;
 
 e) Envios de correspondência;
 

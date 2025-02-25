@@ -6,13 +6,13 @@
 | 1 | 1 a 8 |
 |  | exceto subcasa do meio: |
 |  | 1 a 3 |
-| 2 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 2 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 3 | 1 a 8 |
 | 4 | 1 a 8 |
 | 5 | 1 a 8 |
 | 6 | 1 a 8 |
 | 7 | 1 a 3 |
-| 8 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 8 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 9 | 1 a 3 |
 | 10 | 1 a 3 |
 | 11 | 1 a 3 |
@@ -26,16 +26,16 @@
 | 17 | 1 a 8 |
 | 17a | 1 a 3 |
 | 17b | 1 a 3 |
-| 18 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
-| 19 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 18 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
+| 19 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 20 | 1 a 3 |
-| 21 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 21 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 22 | 1 a 3 |
 | 23 | 1 a 3 |
 | 24 | 1 a 3 |
-| 25 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 25 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 26 | 1 a 3 |
-| 27 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 27 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 28 | 1 a 3 |
 | 29 | 1 a 3 |
 | 30 | 1 a 3 |
@@ -50,11 +50,11 @@
 | 37 | 1 a 3 |
 | 38 | 1 a 8 |
 | 39 | 1 a 3 |
-| 40 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 40 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 41 | 1 a 3 |
 | 42 | — |
 | 43 | — |
-| 44 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0029) |
+| 44 | 1 a 5 [(^*1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0029) |
 | 45 | — |
 | 46 | 1 a 3 |
 | 47 | 1 a 3 |
@@ -68,8 +68,8 @@
 | 55 | — |
 | 56 | — |
 | II. CASAS ADMINISTRATIVAS |  |
-| A | 1 a 4 [(^*2^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0030) |
+| A | 1 a 4 [(^*2^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0030) |
 | B | 1 a 3 |
-| C | 1 a 8 [(^*2^)](http://publications.europa.eu/resource/cellar/04a61114-ac2e-11ef-acb1-01aa75ed71a1.0017.02/DOC_1#E0030) |
+| C | 1 a 8 [(^*2^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0030) |
 | D | 1 a 4 |
 | (^*1^) Em caso algum pode ser exigido aos utilizadores o preenchimento destas casas no exemplar n.º 5 para efeitos do trânsito. (^*2^) O Estado-Membro de expedição pode escolher se esses elementos figuram nos exemplares especificados. |  |
