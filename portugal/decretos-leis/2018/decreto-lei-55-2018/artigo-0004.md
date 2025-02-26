@@ -42,10 +42,12 @@ s) Valorização do trabalho colaborativo e interdisciplinar no planeamento, na 
 
 t) Afirmação da avaliação das aprendizagens como parte integrante da gestão do currículo enquanto instrumento ao serviço do ensino e das aprendizagens;
 
-u) Promoção da capacidade reguladora dos instrumentos de avaliação externa, valorizando uma intervenção atempada e rigorosa, sustentada pela informação decorrente do processo de aferição, no sentido de superar dificuldades nos diferentes domínios curriculares;
+u) Promoção da capacidade reguladora dos instrumentos de avaliação externa, valorizando uma intervenção atempada e rigorosa, sustentada na recolha sistemática e comparável de dados, no sentido de superar dificuldades nos diferentes domínios curriculares;
 
 v) Valorização da complementaridade entre os processos de avaliação interna e externa das aprendizagens;
 
 w) Reconhecimento da importância da avaliação interna e externa, bem como de outras modalidades específicas de avaliação que convoquem avaliadores externos, para efeitos de certificação dos ensinos básico e secundário.
 
 2 - A abordagem multinível e os seus níveis de intervenção são objeto do decreto-lei que estabelece o regime jurídico da educação inclusiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2025 - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2025-908290393), em vigor a partir de 2025-02-26

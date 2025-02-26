@@ -20,7 +20,7 @@ ii) Sumativos;
 
 b) Compreende, em função da natureza de cada uma das ofertas educativas e formativas:
 
-i) Provas de aferição;
+i) Provas de Monitorização da Aprendizagem (adiante designadas por provas ModA);
 
 ii) Provas finais do ensino básico;
 
@@ -31,3 +31,5 @@ iv) Provas de aptidão artística;
 v) Provas de aptidão profissional.
 
 3 - As provas e exames a que se referem as subalíneas i) a iii) da alínea b) do número anterior podem ser realizadas em suporte eletrónico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2025 - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2025-908290393), em vigor a partir de 2025-02-26
