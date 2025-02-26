@@ -9,3 +9,5 @@ b) A negligência é sancionável sendo, nestas situações, as entidades benefi
 2 - Em função da gravidade da infração e da culpa do agente, a prática das violações previstas no número anterior pode ainda dar lugar à sanção acessória de privação do direito de se candidatar ou beneficiar, direta e indiretamente, aos apoios previstos no presente diploma por um período não superior a quatro anos.
 
 3 - Compete ao membro do Governo Regional com competência em matéria de comunicação social, ouvida a comissão de análise e acompanhamento, instaurar ou mandar instruir os processos relativos às sanções previstas no n.º 1, após audiência prévia dos interessados nos termos gerais.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01

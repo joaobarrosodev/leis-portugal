@@ -15,3 +15,5 @@ b) 25 % após a conclusão do projeto e apresentação dos respetivos documentos
 5 - O pagamento dos apoios previstos nas alíneas b) e c) do n.º 1 do artigo 11.º são processados em nome das entidades beneficiárias.
 
 6 - Os comprovativos das despesas executadas e dos respetivos pagamentos no âmbito dos apoios previstos no presente diploma são remetidos à entidade concedente nos termos e prazos previstos no diploma regulamentar, sob pena de exclusão.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01

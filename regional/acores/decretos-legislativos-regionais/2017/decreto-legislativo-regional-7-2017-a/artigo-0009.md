@@ -10,4 +10,6 @@
 
 > Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 16/2020/A - Diário da República n.º 129/2020, Série I de 2020-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2020-137261495) A alteração introduzida pelo presente decreto legislativo regional aplica-se às candidaturas, na medida de apoio ao desenvolvimento digital, cujo prazo decorreu de 1 a 30 de novembro de 2019.
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 16/2020/A - Diário da República n.º 129/2020, Série I de 2020-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2020-137261495), em vigor a partir de 2020-07-07

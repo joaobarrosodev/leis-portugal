@@ -11,3 +11,5 @@
 5 - A prorrogação prevista no número anterior não pode ter duração superior a um terço do prazo previsto no n.º 2.
 
 6 - Sempre que o apoio, pela sua natureza, resulte na aquisição de componentes que integrem o imobilizado corpóreo ou de quaisquer equipamentos, programas, hardware e software, os beneficiários não os podem vender, locar, alienar ou onerar por qualquer forma, no todo ou em parte, durante um período mínimo de quatro anos, contados da data de atribuição do apoio.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01

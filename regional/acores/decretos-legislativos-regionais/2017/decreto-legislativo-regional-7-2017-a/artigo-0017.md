@@ -19,3 +19,5 @@ b) Até 50 %, limitado ao montante da dotação disponível, nos casos referidos
 4 - Podem os beneficiários dos apoios previstos neste artigo, aquando da respetiva candidatura, declarar não aceitar a obrigação prevista no n.º 7 do artigo 3.º do presente diploma.
 
 5 - No caso referido no número anterior os apoios aqui previstos serão reduzidos, quer percentualmente, quer no seu limite máximo global, em 50 %.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01

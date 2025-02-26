@@ -13,3 +13,5 @@ c) O contributo dos projetos propostos para a diversidade e pluralismo dos meios
 3 - Quando for registado que o valor global das candidaturas excede o montante definido de acordo com n.º 1 do artigo 6.º, compete à comissão de análise e acompanhamento determinar o necessário rateio, através da redução proporcional ao valor dos apoios a atribuir.
 
 4 - Constitui igualmente competência da comissão de análise e acompanhamento a recomendação, ao membro do Governo Regional com competência em matéria de comunicação social, de instauração ou instrução de processos relativos às sanções previstas no artigo 35.º
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01

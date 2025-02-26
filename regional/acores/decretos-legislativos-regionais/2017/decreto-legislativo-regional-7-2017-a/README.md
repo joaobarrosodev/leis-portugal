@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-10-10 | Decreto Legislativo Regional n.º 7/2017/A |
 | 2020-07-07 | Decreto Legislativo Regional n.º 16/2020/A |
 | 2021-03-04 | Decreto Legislativo Regional n.º 4/2021/A |
+| 2025-02-26 | Decreto Legislativo Regional n.º 12/2025/A |

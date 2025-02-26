@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Objetivos](artigo-0002.md)
@@ -20,7 +22,11 @@
 
 ### Capítulo II — Medidas de apoio
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 #### Secção I — Desenvolvimento digital
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
 
 [Artigo 8.º — Conteúdo](artigo-0008.md)
 
@@ -28,11 +34,15 @@
 
 #### Secção II — Difusão informativa
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 [Artigo 10.º — Conteúdo](artigo-0010.md)
 
 [Artigo 11.º — Apoio](artigo-0011.md)
 
 #### Secção III — Acessibilidade à informação
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
 
 [Artigo 12.º — Conteúdo](artigo-0012.md)
 
@@ -40,11 +50,15 @@
 
 #### Secção IV — Valorização dos profissionais da comunicação social
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 [Artigo 14.º — Conteúdo](artigo-0014.md)
 
 [Artigo 15.º — Apoio](artigo-0015.md)
 
 #### Secção V — Apoio especial à produção
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
 
 [Artigo 16.º — Conteúdo](artigo-0016.md)
 
@@ -52,11 +66,17 @@
 
 #### Secção VI — Desenvolvimento de iniciativas na área da comunicação social que contribuam para a formação dos agentes do setor e para a promoção externa da Região
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 [Artigo 18.º — Conteúdo](artigo-0018.md)
 
 ### Capítulo III — Procedimento
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 #### Secção I — Processo de candidatura
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
 
 [Artigo 19.º — Regulamentação](artigo-0019.md)
 
@@ -76,6 +96,8 @@
 
 #### Secção II — Comissão de análise e acompanhamento
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
+
 [Artigo 27.º — Parecer prévio](artigo-0027.md)
 
 [Artigo 28.º — Composição](artigo-0028.md)
@@ -85,6 +107,8 @@
 [Artigo 30.º — Funcionamento](artigo-0030.md)
 
 #### Secção III — Execução, fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
 
 [Artigo 31.º — Execução](artigo-0031.md)
 
@@ -97,6 +121,8 @@
 [Artigo 35.º — Regime sancionatório](artigo-0035.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
 
 [Artigo 36.º — Revogação](artigo-0036.md)
 

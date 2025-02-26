@@ -47,3 +47,5 @@ d) Terem, pelo menos, um ano de registo na ERC e de edição ininterrupta à dat
 6 - Consideram-se, igualmente, candidatáveis projetos de valorização profissional apresentados, em nome próprio, por profissionais da comunicação social, com título profissional válido, nos casos aplicáveis, demonstrada a relevância da ação de formação para a sua valorização profissional e para a entidade ou entidades a quem prestem serviços.
 
 7 - Só podem candidatar-se às medidas de apoio estabelecidas no presente diploma as entidades que se comprometam a não diminuir o mesmo nível líquido de emprego, pelo período de três anos após a perceção dos apoios.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01

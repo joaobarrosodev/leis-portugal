@@ -7,3 +7,5 @@
 3 - A não aprovação do relatório final de execução pode determinar a obrigação de restituição do montante do apoio concedido, bem como a impossibilidade de candidaturas a qualquer tipo de apoio do PROMÉDIA 2020 no ano subsequente.
 
 4 - A obrigação de restituição do apoio concedido existe sempre que a não aprovação do relatório final de execução seja imputável à entidade beneficiária.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto Legislativo Regional n.º 12/2025/A - Diário da República n.º 37/2025, Série I de 2025-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2025-908290398), em vigor a partir de 2025-02-26, produz efeitos a partir de 2025-01-01
