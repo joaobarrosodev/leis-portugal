@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 16 de dezembro de 2024. - O Ministro da Educação, Ciência e Inovação, Fernando Alexandre, em 17 de dezembro de 2024. - O Ministro da Economia, Pedro Reis, em 17 de dezembro de 2024.

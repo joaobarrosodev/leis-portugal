@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Regime transitório](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 1 do artigo 7.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 1 do artigo 8.º)](anexo-ii/anexo.md)
