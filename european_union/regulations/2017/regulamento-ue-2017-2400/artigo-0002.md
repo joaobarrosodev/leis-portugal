@@ -6,4 +6,4 @@
 
 No caso de autocarros pesados, o presente regulamento é aplicável aos veículos primários, veículos intermédios e veículos completos ou completados.
 
-3. O presente regulamento não se aplica a veículos todo-o-terreno, veículos para fins especiais e veículos todo-o-terreno para fins especiais, tal como definidos, respetivamente, no anexo I, parte A, pontos 2.1, 2.2 e 2.3, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0001)).
+3. O presente regulamento não se aplica a veículos todo-o-terreno, veículos para fins especiais e veículos todo-o-terreno para fins especiais, tal como definidos, respetivamente, no anexo I, parte A, pontos 2.1, 2.2 e 2.3, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0001)).

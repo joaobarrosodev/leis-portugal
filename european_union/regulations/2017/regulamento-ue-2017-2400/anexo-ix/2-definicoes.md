@@ -90,9 +90,9 @@ Para efeitos do presente anexo, entende-se por (o tipo de sistema auxiliar corre
 
 (41) «Sistema de compressão inteligente», um sistema pneumático em que o débito de ar é controlado eletronicamente com débito de ar privilegiado durante as condições de sobrerrotação (sistema pneumático);
 
-(42) «Luzes interiores», as luzes instaladas no interior do compartimento dos passageiros para cumprir os requisitos do anexo 3, ponto 7.8 (iluminação artificial do interior), do Regulamento n.º 107 ([^*1^](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0047)) da ONU (sistema elétrico);
+(42) «Luzes interiores», as luzes instaladas no interior do compartimento dos passageiros para cumprir os requisitos do anexo 3, ponto 7.8 (iluminação artificial do interior), do Regulamento n.º 107 ([^*1^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0047)) da ONU (sistema elétrico);
 
-(43) «Luzes de circulação diurna», a «luz de circulação diurna», na aceção do ponto 2.7.25 do Regulamento n.º 48 ([^*2^](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0048)) da ONU (sistema elétrico);
+(43) «Luzes de circulação diurna», a «luz de circulação diurna», na aceção do ponto 2.7.25 do Regulamento n.º 48 ([^*2^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0048)) da ONU (sistema elétrico);
 
 (44) «Luzes de posição», a «Luz de presença lateral», na aceção do ponto 2.7.24 do Regulamento n.º 48 da ONU (sistema elétrico);
 
@@ -126,7 +126,7 @@ Para efeitos do presente anexo, entende-se por (o tipo de sistema auxiliar corre
 
 (59) «Bomba de calor contínua», uma bomba de calor cujo acionamento gradual é variável de forma contínua ou em que o compressor de ar condicionado é acionado por um motor elétrico com velocidade variável de forma contínua (sistema AVAC);
 
-(60) «Potência do aquecedor auxiliar», a potência indicada no dístico definido no anexo 7, ponto 4, do Regulamento n.º 122 ([^*3^](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0049)) da ONU (sistema AVAC);
+(60) «Potência do aquecedor auxiliar», a potência indicada no dístico definido no anexo 7, ponto 4, do Regulamento n.º 122 ([^*3^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0049)) da ONU (sistema AVAC);
 
 (61) «Vidros duplos», janelas do compartimento de passageiros constituídas por duas vidraças separadas por um espaço cheio de gás ou em vácuo. No caso de vários tipos de janelas no compartimento de passageiros, deve selecionar-se o tipo predominante de janela em termos de área de superfície. Para a avaliação do tipo predominante de janela, o para-brisas, a janela traseira, a(s) janela(s) lateral (ou laterais) do condutor, as janelas nas portas, as janelas acima e à frente do eixo dianteiro (ver exemplos na figura 1), bem como as janelas basculáveis, não devem ser consideradas (sistema AVAC);
 

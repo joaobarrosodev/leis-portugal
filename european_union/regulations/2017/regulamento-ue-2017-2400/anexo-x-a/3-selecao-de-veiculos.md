@@ -14,10 +14,10 @@ O número de veículos novos a ensaiar por ano de produção assegura que as var
 
 (f) O número mínimo de veículos diferentes com combinações distintas de conjuntos de dados relevantes para o ensaio de verificação a ser testado por ano neste ensaio deve basear-se nos números de vendas do fabricante do veículo indicados no quadro 1:
 
-| Número de veículos a ensaiar | Frequência | Veículos produzidos / ano [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0058) aos quais o procedimento de ensaio de verificação é aplicável |
+| Número de veículos a ensaiar | Frequência | Veículos produzidos / ano [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0058) aos quais o procedimento de ensaio de verificação é aplicável |
 | --- | --- | --- |
 | 0 | — | ≤ 25 |
-| 1 | De 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0057) | 26 – 250 |
+| 1 | De 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0057) | 26 – 250 |
 | 1 | De 2 em 2 anos | 251 – 5 000 |
 | 1 | Anual | 5 001 – 25 000 |
 | 2 | Anual | 25 001 – 50 000 |

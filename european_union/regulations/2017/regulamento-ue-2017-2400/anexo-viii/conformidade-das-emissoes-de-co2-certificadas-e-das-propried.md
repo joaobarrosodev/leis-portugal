@@ -13,7 +13,7 @@ ii. O ensaio de alta velocidade deve ser realizado numa gama de velocidades do v
 | Número de veículos submetidos ao ensaio de CoP | Frequência | Número de veículos pertinentes para CoP produzidos no ano anterior |
 | --- | --- | --- |
 | 0 | — | ≤ 25 |
-| 1 | De 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0046) | 25 < X ≤ 500 |
+| 1 | De 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0046) | 25 < X ≤ 500 |
 | 1 | De 2 em 2 anos | 500 < X ≤ 5 000 |
 | 1 | Anual | 5 000 < X ≤ 15 000 |
 | 2 | Anual | ≤ 25 000 |

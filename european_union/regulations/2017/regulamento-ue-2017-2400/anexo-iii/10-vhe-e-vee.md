@@ -22,7 +22,7 @@ No caso de um VEE:
 
 Se a configuração do grupo motopropulsor do veículo em conformidade com o ponto 10.1.1 for «P», «S» ou «E», a posição da ME instalada no grupo motopropulsor do veículo deve ser determinada em conformidade com as definições constantes do quadro 14.
 
-| Índice de posição de ME | Configuração do grupo motopropulsor nos termos do ponto 10.1.1 | Tipo de transmissão nos termos do anexo VI, apêndice 12, quadro 1 | Definição/Requisitos [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0026) | Outras explicações |
+| Índice de posição de ME | Configuração do grupo motopropulsor nos termos do ponto 10.1.1 | Tipo de transmissão nos termos do anexo VI, apêndice 12, quadro 1 | Definição/Requisitos [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0026) | Outras explicações |
 | --- | --- | --- | --- | --- |
 | 1 | P | AMT, APT-S, APT-P | Ligada ao grupo motopropulsor a montante da embraiagem (no caso de AMT) ou a montante do veio de entrada do conversor de binário (no caso de APT-S ou APT-P). A ME está ligada à cambota do MCI diretamente ou através de um tipo de ligação mecânica (p. ex., correia). | Distinção de P0: As ME que, em princípio, não podem contribuir para a propulsão do veículo (ou seja, alternadores) são tratadas ao introduzir os dados relativos aos sistemas auxiliares (ver o quadro 3, relativo aos camiões, e o quadro 3-A, relativo aos autocarros, do presente anexo e o anexo IX). No entanto, as ME nesta posição, que podem, em princípio, contribuir para a propulsão do veículo, mas para as quais o binário máximo declarado em conformidade com o quadro 9 do presente anexo é fixado em zero, devem ser declaradas como «P1». |
 | 2 | P | AMT | A máquina elétrica está ligada ao grupo motopropulsor a jusante da embraiagem e a montante do veio de entrada da transmissão. |  |
@@ -49,16 +49,16 @@ No caso de a configuração do grupo motopropulsor em conformidade com o ponto 1
 | VEE | E | E2 | Não | Não | Não | Sim | Sim | Não | Sim | Não |  |
 | E3 | Não | Não | Não | Não | Não | Sim | Sim | Não |  |  |  |
 | E4 | Não | Não | Não | Não | Não | Não | Não | Sim |  |  |  |
-| IEPC | E-IEPC | Não | Não | Não | Não | Não | Não | [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0027) | Não |  |  |
+| IEPC | E-IEPC | Não | Não | Não | Não | Não | Não | [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0027) | Não |  |  |
 | VHE | P | P1 | Sim | Não | Sim | Não | Sim | Não | Sim | Não |  |
-| P2 | Sim | Não | Não | Sim | Sim | Não | Sim | Não | [(^2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0028) |  |  |
-| P2.5 | Sim | Não | Não | Sim | Sim | Não | Sim | Não | [(^3^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0029) |  |  |
-| P3 | Sim | Não | Não | Não | Sim | Sim | Sim | Não | [(^4^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0030) |  |  |
+| P2 | Sim | Não | Não | Sim | Sim | Não | Sim | Não | [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0028) |  |  |
+| P2.5 | Sim | Não | Não | Sim | Sim | Não | Sim | Não | [(^3^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0029) |  |  |
+| P3 | Sim | Não | Não | Não | Sim | Sim | Sim | Não | [(^4^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0030) |  |  |
 | P4 | Sim | Não | Não | Não | Sim | Não | Sim | Sim |  |  |  |
 | S | S2 | Sim | Sim | Não | Sim | Sim | Não | Sim | Não |  |  |
 | S3 | Sim | Sim | Não | Não | Não | Sim | Sim | Não |  |  |  |
 | S4 | Sim | Sim | Não | Não | Não | Não | Não | Sim |  |  |  |
-| S-IEPC | Sim | Sim | Não | Não | Não | Não | [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0027) | Não |  |  |  |
+| S-IEPC | Sim | Sim | Não | Não | Não | Não | [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0027) | Não |  |  |  |
 | (^1^) «Sim» (ou seja, componente do eixo presente) apenas no caso de ambos os parâmetros «DifferentialIncluded» e «DesignTypeWheelMotor» serem definidos como «falsos» (^2^) Não aplicável aos tipos de transmissão APT-S e APT-P (^3^) Quando o EM está ligado a um veio específico no interior da transmissão (por exemplo, o eixo secundário) em conformidade com a definição estabelecida no quadro 8 (^4^) Não aplicável aos veículos com tração dianteira. |  |  |  |  |  |  |  |  |  |  |  |
 
 O fabricante do veículo pode declarar limitações ao binário total de propulsão de todo o grupo motopropulsor relativamente ao veio de entrada da transmissão para um VHE paralelo, a fim de restringir as capacidades de aceleração do veículo.

@@ -14,8 +14,8 @@
 
 | Produção anual total de sistemas de máquina elétrica ou de IEPC | Número anual de ensaios | Em alternativa |
 | --- | --- | --- |
-| 0 – 1 000 | n.a. | 1 teste de 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0069) |
-| 1 001 – 2 000 | n.a. | 1 teste de 2 em 2 anos [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0069) |
+| 0 – 1 000 | n.a. | 1 teste de 3 em 3 anos [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0069) |
+| 1 001 – 2 000 | n.a. | 1 teste de 2 em 2 anos [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0069) |
 | 2 001 – 4 000 | 1 | n.a. |
 | 4 001 – 10 000 | 2 | n.a. |
 | 10 001 – 20 000 | 3 | n.a. |

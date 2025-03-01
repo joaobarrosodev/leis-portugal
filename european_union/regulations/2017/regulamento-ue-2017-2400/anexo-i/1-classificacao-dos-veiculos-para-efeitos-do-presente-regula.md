@@ -5,21 +5,21 @@
 | Descrição dos elementos relevantes para a classificação em grupos de veículos | Grupo de veículos | Perfil de utilização e configuração do veículo |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Configuração dos eixos | Configuração do quadro | Massa máxima em carga tecnicamente admissível (toneladas) | Longo curso | Longo curso (EMS) | Distribuição regional | Distribuição regional (EMS) | Distribuição urbana | Serviço municipal | Construção |  |
-| 4 × 2 | Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003) | > 7,4 – 7,5 | 1s |  |  | R |  | R |  |  |
-| Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003) | > 7,5 – 10 | 1 |  |  | R |  | R |  |  |  |
-| Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003) | > 10 – 12 | 2 | R + T1 |  | R |  | R |  |  |  |
-| Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003) | > 12 – 16 | 3 |  |  | R |  | R |  |  |  |
+| 4 × 2 | Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0003) | > 7,4 – 7,5 | 1s |  |  | R |  | R |  |  |
+| Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0003) | > 7,5 – 10 | 1 |  |  | R |  | R |  |  |  |
+| Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0003) | > 10 – 12 | 2 | R + T1 |  | R |  | R |  |  |  |
+| Camião rígido (ou trator) [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0003) | > 12 – 16 | 3 |  |  | R |  | R |  |  |  |
 | Camião rígido | > 16 | 4 | R + T2 |  | R |  | R | R |  |  |
 | Trator | > 16 | 5 | T + ST | T + ST + T2 | T + ST | T + ST + T2 | T + ST |  |  |  |
-| Camião rígido | > 16 | 4v [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  | R | R |  |
-| Trator | > 16 | 5v [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  |  | T + ST |  |
+| Camião rígido | > 16 | 4v [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  | R | R |  |
+| Trator | > 16 | 5v [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  |  | T + ST |  |
 | 4 × 4 | Camião rígido | > 7,5 – 16 | (6) |  |  |  |  |  |  |  |
 | Camião rígido | > 16 | (7) |  |  |  |  |  |  |  |  |
 | Trator | > 16 | (8) |  |  |  |  |  |  |  |  |
 | 6 × 2 | Camião rígido | todos os pesos | 9 | R + T2 | R + D + ST | R | R + D + ST |  | R |  |
 | Trator | todos os pesos | 10 | T + ST | T + ST + T2 | T + ST | T + ST + T2 |  |  |  |  |
-| Camião rígido | todos os pesos | 9v [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  | R | R |  |
-| Trator | todos os pesos | 10v [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  |  | T + ST |  |
+| Camião rígido | todos os pesos | 9v [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  | R | R |  |
+| Trator | todos os pesos | 10v [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |  |  |  | T + ST |  |
 | 6 × 4 | Camião rígido | todos os pesos | 11 | R + T2 | R + D + ST | R | R + D + ST |  | R | R |
 | Trator | todos os pesos | 12 | T + ST | T + ST + T2 | T + ST | T + ST + T2 |  |  | T + ST |  |
 | 6 × 6 | Camião rígido | todos os pesos | (13) |  |  |  |  |  |  |  |
@@ -33,7 +33,7 @@
 
 | Descrição dos elementos relevantes para a classificação em grupos de veículos | Perfil de utilização e configuração do veículo |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Configuração dos eixos | Configuração do quadro | Grupo de veículos | Longo curso | Longo curso EMS [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0005) | Distribuição regional | Distribuição regional EMS [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0005) | Distribuição urbana | Serviço municipal | Construção |
+| Configuração dos eixos | Configuração do quadro | Grupo de veículos | Longo curso | Longo curso EMS [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0005) | Distribuição regional | Distribuição regional EMS [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0005) | Distribuição urbana | Serviço municipal | Construção |
 | FWD / 4 × 2F | Camião rígido (ou trator) | (51) |  |  |  |  |  |  |  |
 | Furgão | (52) |  |  |  |  |  |  |  |  |
 | RWD / 4 × 2 | Camião rígido (ou trator) | 53 |  |  | R |  | R |  |  |
@@ -48,9 +48,9 @@
 
 1.2.2. Classificação dos veículos primários
 
-| Descrição dos elementos relevantes para a classificação em grupos de veículos | Grupo de veículos [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0006) | Carroçaria genérica | Subgrupo de veículos | Perfil de utilização |  |  |  |  |  |  |
+| Descrição dos elementos relevantes para a classificação em grupos de veículos | Grupo de veículos [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0006) | Carroçaria genérica | Subgrupo de veículos | Perfil de utilização |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Número de eixos | Articulado | Piso rebaixado (LF)/piso alto (HF) [(^2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0007) | Número de andares [(^3^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0008) | Urbano pesado | Urbano | Suburbano | Interurbano | Turismo |  |  |
+| Número de eixos | Articulado | Piso rebaixado (LF)/piso alto (HF) [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0007) | Número de andares [(^3^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0008) | Urbano pesado | Urbano | Suburbano | Interurbano | Turismo |  |  |
 | 2 | Não | P31/32 | LF | SD | P31 SD | x | x | x | x |  |
 | DD | P31 DD | x | x | x |  |  |  |  |  |  |
 | HF | SD | P32 SD |  |  |  | x | x |  |  |  |
@@ -79,17 +79,17 @@
 
 (b) Código do veículo, em conformidade com o anexo I, parte C, ponto 3, do Regulamento (UE) 2018/858;
 
-(c) Classe do veículo, em conformidade com o ponto 2 do Regulamento n.º 107 da ONU ([^3^](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0009));
+(c) Classe do veículo, em conformidade com o ponto 2 do Regulamento n.º 107 da ONU ([^3^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0009));
 
 (d) Veículo de entrada baixa (informação «sim/não» em função do código do veículo e do tipo de eixo) a determinar de acordo com o fluxo de decisão apresentado na figura 1;
 
-(e) Número de passageiros no andar inferior, indicado no certificado de conformidade nos termos do anexo VIII do Regulamento de Execução (UE) 2020/683 ([^4^](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0010)) da Comissão ou documentos equivalentes no caso de homologação de veículos individuais;
+(e) Número de passageiros no andar inferior, indicado no certificado de conformidade nos termos do anexo VIII do Regulamento de Execução (UE) 2020/683 ([^4^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0010)) da Comissão ou documentos equivalentes no caso de homologação de veículos individuais;
 
 (f) Altura da carroçaria integrada a determinar em conformidade com o anexo VIII.
 
 | Descrição dos elementos relevantes para a classificação em grupos de veículos | Grupo de veículos | Perfil de utilização |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Número de eixos | Configuração do quadro (apenas explicação) | Código do veículo [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0011) | Classe do veículo [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0012) | Entrada baixa (apenas códigos de veículo CE ou CG) | Assentos para passageiros no andar inferior (apenas códigos de veículo CB ou CD) | Altura da carroçaria integrada em [mm] (apenas veículos da classe «II + III») |  |  |  |  |  |  |  |  |  |  |  |  |
+| Número de eixos | Configuração do quadro (apenas explicação) | Código do veículo [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0011) | Classe do veículo [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0012) | Entrada baixa (apenas códigos de veículo CE ou CG) | Assentos para passageiros no andar inferior (apenas códigos de veículo CB ou CD) | Altura da carroçaria integrada em [mm] (apenas veículos da classe «II + III») |  |  |  |  |  |  |  |  |  |  |  |  |
 | I | I +II ou A | II | II +III | III ou B | Urbano pesado | Urbano | Suburbano | Interurbano | Turismo |  |  |  |  |  |  |  |  |  |
 | 2 | rígido | LF | SD | CE | x | x | x |  |  | Não | — | — | 31a | x | x | x |  |  |
 | x | x |  |  |  | Sim | — | — | 31b1 | x | x | x |  |  |  |  |  |  |  |
@@ -107,7 +107,7 @@
 
 | Descrição dos elementos relevantes para a classificação em grupos de veículos | Grupo de veículos | Perfil de utilização |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Número de eixos | Configuração do quadro (apenas explicação) | Código do veículo [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0013) | Classe do veículo [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0014) | Entrada baixa (apenas códigos de veículo CE ou CG) | Assentos para passageiros no andar inferior (apenas códigos de veículo CB ou CD) | Altura da carroçaria integrada em [mm] (apenas veículos da classe «II + III») |  |  |  |  |  |  |  |  |  |  |  |  |
+| Número de eixos | Configuração do quadro (apenas explicação) | Código do veículo [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0013) | Classe do veículo [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0014) | Entrada baixa (apenas códigos de veículo CE ou CG) | Assentos para passageiros no andar inferior (apenas códigos de veículo CB ou CD) | Altura da carroçaria integrada em [mm] (apenas veículos da classe «II + III») |  |  |  |  |  |  |  |  |  |  |  |  |
 | I | I +II ou A | II | II +III | III ou B | Urbano pesado | Urbano | Suburbano | Interurbano | Turismo |  |  |  |  |  |  |  |  |  |
 | 3 | rígido | LF | SD | CE | x | x | x |  |  | Não | — | — | 33a | x | x | x |  |  |
 | x | x |  |  |  | Sim | — | — | 33b1 | x | x | x |  |  |  |  |  |  |  |
@@ -135,7 +135,7 @@
 
 | Descrição dos elementos relevantes para a classificação em grupos de veículos | Grupo de veículos | Perfil de utilização |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Número de eixos | Configuração do quadro (apenas explicação) | Código do veículo [(^*1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0015) | Classe do veículo [(^*2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0016) | Entrada baixa (apenas códigos de veículo CE ou CG) | Assentos para passageiros no andar inferior (apenas códigos de veículo CB ou CD) | Altura da carroçaria integrada em [mm] (apenas veículos da classe «II + III») |  |  |  |  |  |  |  |  |  |  |  |  |
+| Número de eixos | Configuração do quadro (apenas explicação) | Código do veículo [(^*1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0015) | Classe do veículo [(^*2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0016) | Entrada baixa (apenas códigos de veículo CE ou CG) | Assentos para passageiros no andar inferior (apenas códigos de veículo CB ou CD) | Altura da carroçaria integrada em [mm] (apenas veículos da classe «II + III») |  |  |  |  |  |  |  |  |  |  |  |  |
 | I | I +II ou A | II | II +III | III ou B | Urbano pesado | Urbano | Suburbano | Interurbano | Turismo |  |  |  |  |  |  |  |  |  |
 | 4 | rígido | LF | SD | CE | x | x | x |  |  | Não | — | — | 37a | x | x | x |  |  |
 | x | x |  |  |  | Sim | — | — | 37b1 | x | x | x |  |  |  |  |  |  |  |

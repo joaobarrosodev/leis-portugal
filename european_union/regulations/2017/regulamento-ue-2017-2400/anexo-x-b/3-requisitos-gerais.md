@@ -4,12 +4,12 @@ As instalações do laboratório de calibração devem cumprir os requisitos da 
 
 O equipamento de medição cumpre os seguintes requisitos de exatidão:
 
-| Sistema de medição | Exatidão [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0066) |
+| Sistema de medição | Exatidão [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0066) |
 | --- | --- |
-| **Velocidade de rotação** | 0,5 % da leitura do analisador ou 0,1 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0067) da velocidade de rotação, consoante o que for maior |
-| **Binário** | 0,6 % da leitura do analisador ou 0,3 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0067) ou 0,5 Nm do binário, consoante o que for maior |
-| **Corrente** | 0,5 % da leitura do analisador ou 0,25 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0067) ou 0,5 A da corrente, consoante o que for maior |
-| **Tensão** | 0,5 % da leitura do analisador ou 0,25 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0067) da tensão, consoante o que for maior |
+| **Velocidade de rotação** | 0,5 % da leitura do analisador ou 0,1 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0067) da velocidade de rotação, consoante o que for maior |
+| **Binário** | 0,6 % da leitura do analisador ou 0,3 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0067) ou 0,5 Nm do binário, consoante o que for maior |
+| **Corrente** | 0,5 % da leitura do analisador ou 0,25 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0067) ou 0,5 A da corrente, consoante o que for maior |
+| **Tensão** | 0,5 % da leitura do analisador ou 0,25 % da calibração máxima [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0067) da tensão, consoante o que for maior |
 | **Temperatura** | 1,5 K |
 | (^1^) Por «exatidão» entende-se o valor absoluto de desvio da leitura do analisador em relação ao valor de referência estabelecido em conformidade com uma norma nacional ou internacional. (^2^) O valor de «calibração máxima» é o valor máximo previsto para o respetivo sistema de medição durante um ensaio específico realizado em conformidade com o presente anexo, multiplicado por um fator de 1.1. |  |
 

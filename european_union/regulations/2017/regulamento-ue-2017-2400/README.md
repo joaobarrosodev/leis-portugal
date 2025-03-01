@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-07-01 | REGULAMENTO (UE) 2022/1379 DA COMISSÃO de 5 de julho de 2022 |
 | 2023-01-01 | leis-portugal (ato por identificar) |
 | 2024-01-01 | leis-portugal (ato por identificar) |
+| 2025-03-01 | REGULAMENTO (UE) 2025/258 |

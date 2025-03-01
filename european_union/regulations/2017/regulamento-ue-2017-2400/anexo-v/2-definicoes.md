@@ -1,6 +1,6 @@
 #### 2. Definições
 
-Para efeitos do presente anexo, são aplicáveis as definições constantes do Regulamento n.º 49 ([^12^](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0031)) da ONU, bem como:
+Para efeitos do presente anexo, são aplicáveis as definições constantes do Regulamento n.º 49 ([^12^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0031)) da ONU, bem como:
 
 (1) «família de motores CO2», um grupo de motores, determinado pelo fabricante, conforme definido no ponto 1 do apêndice 3;
 

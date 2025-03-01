@@ -107,7 +107,7 @@ Se o veículo passar no ensaio de verificação em conformidade com o ponto 7.3,
 | N.º | Parâmetro | Mín. | Máx. |
 | --- | --- | --- | --- |
 | 1 | Aquecimento [minutos] | 60 |  |
-| 2 | Velocidade média no aquecimento [km/h] | 70 [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0063) | 100 |
+| 2 | Velocidade média no aquecimento [km/h] | 70 [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0063) | 100 |
 | 3 | Duração da medição do consumo de combustível [minutos] | 80 | 120 |
 | 8 | Temperatura ambiente média | 5 °C | 30 °C |
 | 9 | Estrada seca | 100 % |  |
@@ -149,7 +149,7 @@ Os dados registados devem ser comunicados em sinais constantes de 2 Hz, como ind
 | Velocidade de rotação da roda direita | [rpm] | <n_wh_right> |  |
 | Velocidade engrenada | [-] | <gear> | Obrigatório para as transmissões APT |
 | Conversor de binário ativo | [-] | <TC_active> | 0 = não ativo (bloqueado); 1 = ativo (desbloqueado); obrigatório para as transmissões AT, não aplicável a outros tipos de transmissão |
-| Caudal de combustível | [g/h] | <fc_*X*> | Caudal mássico do combustível em conformidade com o ponto 5.7 [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0064) O cabeçalho «X» deve apresentar o tipo de combustível em conformidade com o quadro 2 constante do anexo V, apêndice 7, do presente regulamento, por exemplo, «<fc_Diesel CI>». Para os motores com duplo combustível, deve ser apresentada uma coluna separada para cada combustível. |
+| Caudal de combustível | [g/h] | <fc_*X*> | Caudal mássico do combustível em conformidade com o ponto 5.7 [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0064) O cabeçalho «X» deve apresentar o tipo de combustível em conformidade com o quadro 2 constante do anexo V, apêndice 7, do presente regulamento, por exemplo, «<fc_Diesel CI>». Para os motores com duplo combustível, deve ser apresentada uma coluna separada para cada combustível. |
 | Binário do motor | [Nm] | <tq_eng> | Binário do motor em conformidade com o ponto 5.10. |
 | Caudal mássico de CH4 | [g/s] | <CH4> | Apenas se for necessário medir este componente em conformidade com o anexo II, apêndice 1, ponto 1, do Regulamento (UE) n.º 582/2011. |
 | Caudal mássico de CO | [g/s] | <CO> |  |
@@ -164,7 +164,7 @@ Além disso, devem ser comunicados os dados indicados no quadro 4-A. Estes dados
 
 | Quantidade | Unidade | Observações |
 | --- | --- | --- |
-| NCV medido | [kg] | Poder calorífico inferior (NCV) do combustível utilizado no ensaio de verificação determinado em conformidade com o anexo V, ponto 3.2. Este dado deve ser fornecido para todos os tipos de combustível, ou seja, também para motores Diesel [(^1^)](http://publications.europa.eu/resource/cellar/af994fd9-9e70-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0065). No caso de motores com duplo combustível, devem ser fornecidos valores para ambos os combustíveis. |
+| NCV medido | [kg] | Poder calorífico inferior (NCV) do combustível utilizado no ensaio de verificação determinado em conformidade com o anexo V, ponto 3.2. Este dado deve ser fornecido para todos os tipos de combustível, ou seja, também para motores Diesel [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0065). No caso de motores com duplo combustível, devem ser fornecidos valores para ambos os combustíveis. |
 | Distância de rodagem | [km] | Em conformidade com o ponto 6.1.2 Com base nesta entrada, a ferramenta de simulação corrige o consumo de combustível medido em conformidade com o apêndice 1. |
 | Diâmetro da ventoinha | [mm] | Diâmetro da ventoinha de arrefecimento do motor. Esta entrada não é relevante para as ventoinhas de arrefecimento do motor elétricas. |
 | Deriva do medidor de binário, roda esquerda | [Nm] | Leituras médias dos medidores de binário em conformidade com o ponto 6.1.5.6. |
