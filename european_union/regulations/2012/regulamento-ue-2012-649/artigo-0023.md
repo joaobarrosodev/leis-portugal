@@ -14,7 +14,7 @@ Para efeitos de adaptação ao progresso técnico do presente regulamento, Comis
 
 a) Inclusão de produtos químicos na parte 1 ou 2 do Anexo I, nos termos previstos no n.º 2 do presente artigo, na sequência de medidas regulamentares finais da União, e alterações do Anexo I, nomeadamente alterações de entradas existentes;
 
-b) Inclusão de produtos químicos abrangidos pelo Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo a poluentes orgânicos persistentes ([^14^](http://publications.europa.eu/resource/cellar/393edd90-77f8-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#E0014)), na parte 1 do Anexo V;
+b) Inclusão de produtos químicos abrangidos pelo Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo a poluentes orgânicos persistentes ([^14^](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0014)), na parte 1 do Anexo V;
 
 c) Inclusão na parte 2 do Anexo V de produtos químicos já abrangidos por uma proibição de exportação a nível da União;
 

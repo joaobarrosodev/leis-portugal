@@ -1,6 +1,6 @@
 #### PARTE 1
 
-Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes ([^15^](http://publications.europa.eu/resource/cellar/393edd90-77f8-11ee-99ba-01aa75ed71a1.0021.02/DOC_1#E0029)), nos termos da mesma Convenção
+Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes ([^15^](http://publications.europa.eu/resource/cellar/561dddfd-f391-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0029)), nos termos da mesma Convenção
 
 | Descrição do(s) produto(s) químico(s)/artigo(s) sujeito(s) a proibição de exportação | Dados adicionais, se relevantes (por exemplo, denominação química, n.º CE, n.º CAS, etc.) |  |
 | --- | --- | --- |
@@ -10,7 +10,9 @@ Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de E
 |  | Dicofol | N.º CE 204-082-0 N.º CAS 115-32-2 Código NC ex 2906 29 00 |
 |  | Dieldrina | N.º CE 200-484-5 N.º CAS 60-57-1 Código NC ex 2910 40 00 |
 |  | DDT (1,1,1-tricloro-2,2-bis(p-clorofenil)etano) | N.º CE 200-024-3 N.º CAS 50-29-3 Código NC ex 2903 92 00 |
-|  | Endossulfão | N.º CE 204-079-4 N.º CAS 115-29-7 Código NC 2920 30 00 |
+| [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |
+|  | Endossulfão | N.º CE 204-079-4 N.º CAS 115-29-7, 959-98-8, 33213-65-9 Código NC ex 2920 30 00 |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |
 |  | Endrina | N.º CE 200-775-7 N.º CAS 72-20-8 Código NC ex 2910 50 00 |
 |  | Éter heptabromodifenílico C12H3Br7O | N.º CE 273-031-2 N.º CAS 68928-80-3 e outros Código NC ex 2909 30 38 |
 |  | Heptacloro | N.º CE 200-962-3 N.º CAS 76-44-8 Código NC ex 2903 82 00 |
@@ -24,6 +26,9 @@ Poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de E
 |  | Éter pentabromodifenílico C12H5Br5O | N.º CE 251-084-2 e outros N.º CAS 32534-81-9 e outros Código NC ex 2909 30 31 |
 |  | Pentaclorobenzeno | N.º CE 210-172-0 N.º CAS 608-93-5 Código NC ex 2903 93 00 |
 |  | Pentaclorofenol e seus sais e ésteres | N.º CE 201-778-6 e outros N.º CAS 87-86-5 e outros Códigos NC ex 2908 11 00, ex 2908 19 00 e outros |
+| [▼M9](http://publications.europa.eu/resource/celex/32024R3199) |  |  |
+|  | Ácido perfluoro-hexanossulfónico (PFHxS) e sais e compostos afins deste ácido | N.º CE 206-587-1 e outros N.º CAS 355-46-4 e outros Código NC 2904 99 00 e outros |
+| [▼M7](http://publications.europa.eu/resource/celex/32022R0643) |  |  |
 | A proibição de exportação aplica-se apenas a espumas ignífugas que contenham ou possam conter PFOA e sais e compostos afins deste ácido. | Ácido perfluoro-octanoico (PFOA) e sais e compostos afins deste ácido | N.º CE 206-397-9 e outros N.º CAS 335-67-1 e outros Códigos NC ex 2915 90 70 e outros |
 | A proibição de exportação são se aplica aos PFOS e seus sais e ao fluoreto de perfluoro-octanossulfonilo utilizados como eliminadores de névoa em cromagem (VI) rígida não decorativa em sistemas fechados. | Ácido perfluoro-octanossulfónico (PFOS) e seus sais e fluoreto de perfluoro-octanossulfonilo | N.º CE 217-179-8, 220-527-1, 274-460-8, 260-375-3, 223-980-3, 260-837-4, 268-357-7 e outros N.º CAS 1763-23-1, 2795-39-3, 70225-14-8, 56773-42-3, 4151-50-2, 57589-85-2, 68081-83-4 e outros Códigos NC ex 2904 90 95, ex 2922 12 00, ex 2923 90 00, ex 2935 00 90, ex 2924 29 98, ex 3824 90 97 e outros |
 |  | Bifenilos policlorados (PCB) | N.º CE 215-648-1 e outros N.º CAS 1336-36-3 e outros Código NC ex 2903 99 80 |
