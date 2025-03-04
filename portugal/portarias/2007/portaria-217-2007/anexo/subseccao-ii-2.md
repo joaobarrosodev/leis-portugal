@@ -18,7 +18,7 @@
 
 80 - Ao entrar na partida, um jogador não pode ocupar o lugar ao qual pertença a mão nesse golpe. Se o fizer, só joga no golpe seguinte. A mão transfere-se para o lugar ocupado imediatamente à sua esquerda.
 
-81 - No início de cada jogada, o jogador que tem a mão efectuará uma aposta, designada por «pequena aposta», cabendo ao jogador situado imediatamente à sua esquerda efectuar a «grande aposta».
+81 - No início de cada jogada, o primeiro jogador sentado à esquerda daquele que tem a mão, efetuará uma aposta, designada por ‘pequena aposta’, cabendo ao jogador situado imediatamente à sua esquerda efetuar a ‘grande aposta’.
 
 82 - A «pequena aposta» será igual a metade do mínimo da mesa.
 
@@ -39,3 +39,5 @@
 90 - Se um jogador se ausentar da mesa e, por esse motivo, não fizer a pequena ou a grande aposta, deve, na mão em que regressar, repor o valor correspondente ao da aposta ou apostas que não fez. Esse valor não é contado para as apostas que o jogador fizer nessa mão.
 
 91 - Se um ou vários jogadores não efectuarem a primeira aposta quando da distribuição das cartas, o golpe é válido e devem fazê-lo se quiserem participar no golpe. Se não for possível determinar quais os jogadores que não fizeram a primeira aposta, o golpe mantém-se válido e joga-se com o pote reduzido.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 77/2025/1 - Diário da República n.º 43/2025, Série I de 2025-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/77-2025-909476475), em vigor a partir de 2025-03-04
