@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor e produção de efeitos](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Licenciamento e repartição de quotas por navio no Atlântico Norte - NAFO, Noruega e Svalbard](anexo-i/anexo.md)
 
 [Anexo II — Licenciamento e repartição de quotas por navio no Atlântico Norte - Pelágicos](anexo-ii/anexo.md)
