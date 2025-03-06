@@ -38,4 +38,6 @@ b) Descendentes de apanhadores que já tenham sido licenciados para a apanha de 
 
 10 - Tendo em vista assegurar a sustentabilidade da exploração do percebe, com base na informação disponível sobre o estado do recurso, podem ser revistas as medidas previstas no presente diploma, através de despacho dos membros do Governo responsáveis pelas áreas das pescas e do ambiente, nomeadamente no que se refere à alteração do número máximo de licenças e critérios para licenciamento, ao estabelecimento de locais de defeso ou à sua alteração e outras medidas de interdição da apanha de percebe total ou parcial nos sectores A ou B.
 
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 85/2025/1 - Diário da República n.º 45/2025, Série I de 2025-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/85-2025-909595555), em vigor a partir de 2025-03-06
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 232/2011 - Diário da República n.º 113/2011, Série I de 2011-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/232-2011-670052), em vigor a partir de 2011-06-15

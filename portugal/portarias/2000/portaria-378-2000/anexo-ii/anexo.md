@@ -45,3 +45,5 @@ O ilhéu da Estela Grande e o Broeiro;
 Nos Farelhões:
 
 Costa sul do Farelhão Grande entre o Farelhão de Nordeste (exclusive) e os Ferreiros de Sotavento (inclusive), incluindo o Farelhão da Cova, o Rabo d'Asno, o Filho do Ferreiro e o Farelhão dos Olhos.
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 85/2025/1 - Diário da República n.º 45/2025, Série I de 2025-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/85-2025-909595555), em vigor a partir de 2025-03-06
