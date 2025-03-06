@@ -2,6 +2,12 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO CONTROLO METROLÓGICO DOS INSTRUMENTOS DE MEDIÇÃO E REGISTO DE TEMPERATURA A UTILIZAR NOS MEIOS DE TRANSPORTE E NAS INSTALAÇÕES DE DEPÓSITO E ARMAZENAGEM DOS ALIMENTOS A TEMPERATURA CONTROLADA
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 84/2025/1 - Diário da República n.º 45/2025, Série I de 2025-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/84-2025-909595554), em vigor a partir de 2025-03-06
+
 [Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
 
 [Artigo 2.º — Definição](anexo/artigo-0002.md)

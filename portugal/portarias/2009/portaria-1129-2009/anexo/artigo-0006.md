@@ -13,3 +13,5 @@ c) Todas as diferentes versões dos programas informáticos utilizáveis no mode
 3 - Os programas informáticos utilizados pelos instrumentos devem garantir a integridade e confidencialidade dos dados obtidos.
 
 4 - A aprovação de modelo é válida por 10 anos, salvo disposição em contrário prevista no respectivo despacho de aprovação de modelo.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 84/2025/1 - Diário da República n.º 45/2025, Série I de 2025-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/84-2025-909595554), em vigor a partir de 2025-03-06
