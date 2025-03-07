@@ -32,6 +32,8 @@ h) Não tenham deduções relativas a ascendentes;
 
 i) Não tenham acréscimos ao rendimento por incumprimento de condições relativas a benefícios fiscais.
 
-2 - Às liquidações de IRS previstas no artigo 58.º-A do Código do IRS não são aplicadas as deduções à coleta previstas nas alíneas a), f), i), j), k), l) e m) do n.º 1 do artigo 78.º do Código do IRS, com exceção das relativas aos dependentes do agregado familiar e das relativas aos benefícios fiscais por dedução à coleta por valores aplicados em contas individuais geridas em regime público de capitalização, em planos de poupança-reforma e ao regime do mecenato, a que se referem os capítulos i, ii e x da Parte II do EBF.
+2 - Às liquidações de IRS previstas no artigo 58.º-A do Código do IRS não são aplicadas as deduções à coleta previstas nas alíneas a), f), i), j), k) e l) do n.º 1 do artigo 78.º do Código do IRS, com exceção das relativas aos dependentes do agregado familiar e das relativas aos benefícios fiscais por dedução à coleta por valores aplicados em contas individuais geridas em regime público de capitalização, em planos de poupança-reforma e ao regime do mecenato, a que se referem os capítulos i, ii e x da parte ii do EBF.
 
 > Nota: [Artigo 3.º, Decreto Regulamentar n.º 2/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2025-909816062) O Decreto Regulamentar n.º 2/2025, de 6 de março é aplicável às declarações automáticas de rendimentos relativas aos anos de 2024 e seguintes, a entregar após o dia 7 de março de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2025-909816062), em vigor a partir de 2025-03-07
