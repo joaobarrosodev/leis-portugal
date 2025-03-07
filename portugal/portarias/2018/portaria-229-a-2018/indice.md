@@ -136,6 +136,8 @@
 
 [Artigo 57.º — Entrada em vigor](artigo-0057.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Curso Secundário de Dança](anexo-i/anexo.md)
 
 [Anexo II — Curso Secundário de Música](anexo-ii/anexo.md)

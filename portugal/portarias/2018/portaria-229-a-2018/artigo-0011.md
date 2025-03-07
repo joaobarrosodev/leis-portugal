@@ -39,3 +39,5 @@ i) Interna;
 ii) Externa.
 
 9 - Na concretização do previsto na alínea a) e na subalínea i) da alínea b) do número anterior deve ser garantida a integração dos alunos na turma.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 86/2025/1 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/portaria/86-2025-909816063), em vigor a partir de 2025-03-07

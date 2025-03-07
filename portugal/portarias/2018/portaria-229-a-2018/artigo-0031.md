@@ -36,7 +36,7 @@ f) Tenham ficado excluídos por faltas no ano terminal da disciplina, pela aplic
 
 9 - Os alunos excluídos por faltas em qualquer disciplina só podem apresentar-se à respetiva prova de equivalência à frequência no mesmo ano letivo, na 2.ª fase.
 
-10 - Aos alunos do 11.º ano é autorizada a realização de quaisquer provas de equivalência à frequência de disciplinas terminais, nesse ano de escolaridade, não sujeitas a exame final nacional.
+10 - Aos alunos do 11.º ano é autorizada a realização de quaisquer provas de equivalência à frequência de disciplinas terminais nesse ano de escolaridade.
 
 11 - Aos alunos do 12.º ano, para efeitos de conclusão de curso, é facultada a apresentação a provas de equivalência à frequência em qualquer disciplina, independentemente do ano e do plano de estudos a que pertençam.
 
@@ -63,3 +63,5 @@ b) No ano escolar seguinte ao previsto na alínea anterior, na 1.ª e 2.ª fases
 20 - Compete ao conselho pedagógico definir as componentes e a duração das provas de equivalência à frequência realizadas nos anos terminais das disciplinas das componentes de formação científica e técnica artística.
 
 21 - Na FCT não há lugar à realização de prova de equivalência à frequência.
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2018 - Diário da República n.º 170/2018, Série I de 2018-09-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2018-116320539), em vigor a partir de 2018-08-15

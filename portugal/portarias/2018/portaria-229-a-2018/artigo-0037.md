@@ -20,7 +20,7 @@
 
 10 - Aos alunos titulares de habilitações estrangeiras a quem, por ingresso tardio no sistema de ensino português, apenas tenha sido possível a atribuição de classificação num só período letivo, aplica-se o disposto no número anterior.
 
-11 - Para efeitos do n.º 8 a classificação anual de frequência a atribuir a cada disciplina é a seguinte:
+11 - Para efeitos do n.º 9 a classificação anual de frequência a atribuir a cada disciplina é a seguinte:
 
 CAF = (CF + PEA)/2
 
@@ -48,4 +48,6 @@ b) No caso de disciplinas plurianuais, considera-se o aluno aprovado ou em condi
 
 c) Para efeitos de atribuição de classificação final de disciplina, no caso referido na alínea anterior, considera-se a classificação obtida ou a média aritmética simples, arredondada às unidades, das classificações obtidas no(s) ano(s) em que foi atribuída classificação, exceto se a classificação final for inferior a 10 valores, caso em que o aluno realiza prova de equivalência à frequência.
 
-15 - Se a classificação interna final, calculada nos termos do n.º 10 for inferior a 10 valores, esta não é considerada para efeitos da classificação final da disciplina.
+15 - A classificação anual de frequência, calculada nos termos do n.º 11, é considerada para efeitos de classificação final da disciplina.
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2018 - Diário da República n.º 170/2018, Série I de 2018-09-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2018-116320539), em vigor a partir de 2018-08-15
