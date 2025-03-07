@@ -32,4 +32,10 @@ b) No termo do prazo legal de entrega a que se refere o n.º 1 do artigo 60.º, 
 
 11 - Nos casos previstos no n.º 3 não há lugar à audição prévia do sujeito passivo, sendo disponibilizados na área reservada do Portal das Finanças, os elementos informativos que serviram de base à liquidação.
 
+12 - O disposto no presente artigo não abrange os sujeitos passivos que detenham ativos a que se refere o n.º 7 do artigo 57.º
+
+> Nota: [Artigo 3.º, Decreto-Lei n.º 13/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2025-909816057) A alteração introduzida no presente artigo é aplicável às declarações de rendimentos relativas aos anos de 2024 e seguintes, a entregar após dia 7 de março de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2025-909816057), em vigor a partir de 2025-03-07
+
 > Aditado pelo/a Artigo 191.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
