@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
@@ -38,6 +40,14 @@
 
 #### Secção II — Assembleia geral e facilitador
 
+[Artigo 9.º — Assembleia geral](anexo/artigo-0009.md)
+
+[Artigo 10.º — Constituição](anexo/artigo-0010.md)
+
+[Artigo 11.º — Competências da assembleia geral](anexo/artigo-0011.md)
+
+[Artigo 12.º — Facilitador](anexo/artigo-0012.md)
+
 ##### Subsecção I — Regulamento interno da assembleia geral
 
 [Artigo 13.º — Reuniões ordinárias e extraordinárias](anexo/artigo-0013.md)
@@ -47,6 +57,10 @@
 [Artigo 15.º — Deliberações](anexo/artigo-0015.md)
 
 #### Secção III — Comissão executiva
+
+[Artigo 16.º — Composição da comissão executiva](anexo/artigo-0016.md)
+
+[Artigo 17.º — Competências da comissão executiva](anexo/artigo-0017.md)
 
 ##### Subsecção I — Regulamento de funcionamento da comissão executiva
 
