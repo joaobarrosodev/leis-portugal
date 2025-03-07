@@ -124,6 +124,8 @@
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se refere a alínea a) do n.º 1 do artigo 6.º]](anexo-i/anexo.md)
 
 [Anexo II — [a que se refere a alínea b) do n.º 1 do artigo 6.º]](anexo-ii/anexo.md)
