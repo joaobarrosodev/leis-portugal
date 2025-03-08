@@ -1,5 +1,7 @@
 ## TABELA I-A
 
+2-metil-AP-237 (1-{2metil-4-[(2E)-3-fenilprop-2-en-1-il]piperazina-1-il}butan-1ona)
+
 Acetil-alfa-metilfentanil (N-[1-(alfa) metilfenetil-4-piperidil] acetanilida).
 
 Acetildiidrocodeína (3-metoxi-4,5-epoxi-6-acetoxi-17-metilmorfinano).
@@ -104,11 +106,15 @@ Dipipanona (4,4-difenil-6-piperidina-3-heptanona).
 
 Drotebanol (3,4-dimetoxi-17-metilmorfinano-6-beta, 14-diol).
 
+etazeno (2-[(4-etoxifenil)metil]-N,N-dietil-1H-benzimidazol-1-etanamina).
+
 Etilmetiltiambuteno (3-etilmetilamino-1,1-di-'2'-tienil)-1-buteno).
 
 Etilmorfina (3-etoxi-4,5-epoxi-6-hidroxi-17-metil-7-morfineno; 3-etilmorfina).
 
 Etonitazeno (1-dietilaminoetil-2-para-etoxibenzil-5-nitrobenzimidazol).
+
+etonitazepino (2-[(4-etoxifenil)metil]-5-nitro-1-(2-pirrolidin-1-iletil)-1H-benzoimidazol).
 
 Etorfina (tetra-hidro-7-(1-hidroxi-1-metilbutil)-6,14-endoetenooripavina).
 
@@ -246,6 +252,8 @@ Properidina (éster isopropílico do ácido 1-metil-4-fenilpiperidino-4-carboxí
 
 Propirano (N-(1-metil-2-piperidinoetil)-N-2-piridilpropionamida).
 
+Protonitazeno (N,N-dietil-5nitro-2-[(4-propoxifenil)metil]-1-H-benzimidazol-1-etanamina).
+
 Racemétorfano ((mais ou menos)-3-metoxi-N-metilmorfinano).
 
 Racemoramida ((mais ou menos)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil]-morfolina).
@@ -281,6 +289,8 @@ Os ésteres e os éteres das substâncias inscritas na presente tabela em todas 
 Os sais das substâncias inscritas na presente tabela, incluindo os sais dos ésteres e éteres e isómeros mencionados anteriormente sempre que as formas desses sais sejam possíveis.
 
 (*) O dextrometorfano (+)-3-metoxi-N-metilmorfinano e o dextrorfano (+)-3-hidroxi-N-metilmorfineno estão especificamente excluídos desta tabela.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2025 - Diário da República n.º 47/2025, Série I de 2025-03-07](https://diariodarepublica.pt/dr/detalhe/lei/23-2025-909953480), em vigor a partir de 2025-03-08
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 9/2023 - Diário da República n.º 45/2023, Série I de 2023-03-03](https://diariodarepublica.pt/dr/detalhe/lei/9-2023-208124551), em vigor a partir de 2023-03-04
 

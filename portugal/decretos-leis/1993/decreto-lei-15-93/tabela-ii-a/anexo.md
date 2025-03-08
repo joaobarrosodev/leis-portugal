@@ -54,11 +54,15 @@ AB-FUBINACA (N-(1-amino-3-metil-1-oxobutan-2-il)-1-(4-fluorobenzil)-1H-indazol-3
 
 AB-PINACA (N-[(2S)-1-Amino-3-metil-1-oxobutan-2-il]-1-pentil-1H-indazole-3-carboxamida).
 
+ADB-BUTINACA (N-[1-(aminocarbonil)-2,2-dimetilpropil]-1butil-1H-indazole-3-carboxamida).
+
 ADB-CHMINACA (N-(1-amino-3,3-dimetil-1-oxobutan-2-il)-1-(ciclo-hexilmetil)-1H-indazo-3-carboxamida).
 
 ADB-FUBINACA (N-(1-amino-3,3-dimetil-1-oxobutan-2-il)-1-(4-fluorobenzil)-1H-indazo-3-carboxamida).
 
 AH-7921 (3,4-dicloro-N-{[1-(dimetilamino)ciclo-hexil]metil}benzamida).
+
+Alfa-PiHP (α-PiHP) (4-metil-1-fenil-2-(pirrolidin-1-il)pentan-1-ona).
 
 AM-22015 ((2-aminopropil)índole).
 
@@ -165,6 +169,8 @@ XLR-11 ([1-(5-fluoropentil)-1H-indol-3-il](2,2,3,3-tetrametilciclopropil)metanon
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
 
 Os isómeros das substâncias inscritas nesta tabela em todos os casos em que estes isómeros possam existir com designação química específica, salvo se forem expressamente excluídos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 23/2025 - Diário da República n.º 47/2025, Série I de 2025-03-07](https://diariodarepublica.pt/dr/detalhe/lei/23-2025-909953480), em vigor a partir de 2025-03-08
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 9/2023 - Diário da República n.º 45/2023, Série I de 2023-03-03](https://diariodarepublica.pt/dr/detalhe/lei/9-2023-208124551), em vigor a partir de 2023-03-04
 
