@@ -22,4 +22,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/24e786f1-5bb1-4c4c-bb59-bdc4dcfd8aac.0015.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 20.
+> ([^1^](http://publications.europa.eu/resource/cellar/79ca2d4b-0446-11f0-9503-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 96 de 31.3.2004, p. 20.
