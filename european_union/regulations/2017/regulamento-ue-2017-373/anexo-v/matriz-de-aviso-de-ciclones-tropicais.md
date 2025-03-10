@@ -26,7 +26,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | Identificação do tipo de mensagem (M) | Tipo de mensagem | TC ADVISORY |  |
 | 2 | Linhas novas |  |  |  |
-| 3 | Indicador de estatuto (C) [(^1^)](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0048) | Indicador de teste ou exercício | ESTATUTO: | TEST *ou* EXER |
+| 3 | Indicador de estatuto (C) [(^1^)](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0048) | Indicador de teste ou exercício | ESTATUTO: | TEST *ou* EXER |
 | 4 | Linhas novas |  |  |  |
 | 5 | Hora de origem (M) | Ano, mês, dia e hora em UTC da emissão | DTG: | nnnnnnnn/nnnnZ |
 | 6 | Linhas novas |  |  |  |
@@ -38,7 +38,7 @@
 | 12 | Linhas novas |  |  |  |
 | 13 | Posição observada do centro (M) | Dia e hora (em UTC) e posição do centro do ciclone tropical (em graus e minutos) | OBS PSN: | nn/nnnnZ Nnn[nn] *ou* Snn[nn] Wnnn[nn] *ou* Ennn[nn] |
 | 14 | Linhas novas |  |  |  |
-| 15 | CB observados (O) [(^2^)](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0049) | Localização de CB (em termos de latitude e longitude (em graus e minutos)) e extensão vertical (nível de voo) | CB: | WI nnnKM (ou nnnNM) OF TC CENTRE *ou* WI [(^3^)](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0050) Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – [Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn]] TOP [ABV ou BLW] FLnnn NIL |
+| 15 | CB observados (O) [(^2^)](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0049) | Localização de CB (em termos de latitude e longitude (em graus e minutos)) e extensão vertical (nível de voo) | CB: | WI nnnKM (ou nnnNM) OF TC CENTRE *ou* WI [(^3^)](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0050) Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – [Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn] – Nnn[nn] ou Snn[nn] Wnnn[nn] ou Ennn[nn]] TOP [ABV ou BLW] FLnnn NIL |
 | 16 | Linhas novas |  |  |  |
 | 17 | Direção e velocidade de movimento (M) | Direção e velocidade de movimento indicadas em dezasseis pontos cardeais e km/h (*ou* kt), respetivamente, *ou* estacionário (< 2 km/h (1 kt)) | MOV: | N nnKMH (*ou* KT) *ou* NNE nnKMH (*ou* KT) *ou* NE nnKMH (*ou* KT) *ou* ENE nnKMH (*ou* KT) *ou* E nnKMH (*ou* KT) *ou* ESE nnKMH (*ou* KT) *ou* SE nnKMH (*ou* KT) *ou* SSE nnKMH (*ou* KT) *ou* S nnKMH (*ou* KT) *ou* SSW nnKMH (*ou* KT) *ou* SW nnKMH (*ou* KT) *ou* WSW nnKMH (*ou* KT) *ou* W nnKMH (*ou* KT) *ou* WNW nnKMH (*ou* KT) *ou* NW nnKMH (*ou* KT) *ou* NNW nnKMH (*ou* KT) *ou* STNR |
 | 18 | Linhas novas |  |  |  |

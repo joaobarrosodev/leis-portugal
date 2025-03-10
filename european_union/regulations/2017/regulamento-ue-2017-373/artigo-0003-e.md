@@ -14,7 +14,7 @@ b) tomar as medidas necessárias para coordenar a utilização dos códigos de i
 
 4. Os Estados-Membros devem notificar os prestadores de serviços de tráfego aéreo sob a sua jurisdição de interrogadores Modo S que operem sob a responsabilidade de um país terceiro para o qual a atribuição de códigos de interrogador Modo S não tenha sido coordenada.
 
-5. Os Estados-Membros devem verificar a validade dos pedidos de códigos de interrogador recebidos dos operadores de Modo S antes de disponibilizarem os códigos de interrogador, através do sistema de atribuição de códigos de interrogador, para coordenação, conforme estabelecido no anexo IV, ponto 15, do Regulamento de Execução (UE) 2019/123 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0001)).
+5. Os Estados-Membros devem verificar a validade dos pedidos de códigos de interrogador recebidos dos operadores de Modo S antes de disponibilizarem os códigos de interrogador, através do sistema de atribuição de códigos de interrogador, para coordenação, conforme estabelecido no anexo IV, ponto 15, do Regulamento de Execução (UE) 2019/123 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 6. Os Estados-Membros devem assegurar que os operadores de Modo S, com exceção dos prestadores de serviços de vigilância, cumprem o disposto na secção CNS.TR.205 do anexo VIII.
 

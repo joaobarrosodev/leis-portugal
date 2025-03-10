@@ -150,7 +150,7 @@ f) Os prestadores de serviços afetados pelos pressupostos e pelas medidas de re
 
 g) Antes de integrar o equipamento ATM/ANS no sistema funcional, o prestador ATM/ANS deve assegurar que:
 
-1) O equipamento ATM/ANS novo ou modificado foi certificado pela Agência em conformidade com o Regulamento Delegado (UE) 2023/1768 e fabricado por uma entidade de projeto ou produção certificada nos termos do Regulamento de Execução (UE) 2023/1769 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0010)); ou
+1) O equipamento ATM/ANS novo ou modificado foi certificado pela Agência em conformidade com o Regulamento Delegado (UE) 2023/1768 e fabricado por uma entidade de projeto ou produção certificada nos termos do Regulamento de Execução (UE) 2023/1769 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0010)); ou
 
 2) O equipamento ATM/ANS novo ou modificado foi declarado por uma entidade de projeto certificada nos termos do Regulamento Delegado (UE) 2023/1768 e fabricado por uma entidade de projeto ou produção certificada nos termos do Regulamento de Execução (UE) 2023/1769; ou
 

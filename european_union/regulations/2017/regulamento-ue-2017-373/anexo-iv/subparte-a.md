@@ -48,7 +48,7 @@ d) Os prestadores de serviços de tráfego aéreo devem respeitar as datas efeti
 
 Os prestadores de serviços de tráfego aéreo devem:
 
-a) fornecer, numa base não discriminatória, as informações de tráfego pertinentes relativas às aeronaves tripuladas que sejam necessárias no contexto dos serviços de informação comum referidos no Regulamento de Execução (UE) 2021/664 ([^7^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0012)) da Comissão para um espaço aéreo «U» estabelecido no espaço aéreo controlado em que o prestador de serviços de tráfego aéreo se encontra designado para prestar os seus serviços;
+a) fornecer, numa base não discriminatória, as informações de tráfego pertinentes relativas às aeronaves tripuladas que sejam necessárias no contexto dos serviços de informação comum referidos no Regulamento de Execução (UE) 2021/664 ([^7^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0012)) da Comissão para um espaço aéreo «U» estabelecido no espaço aéreo controlado em que o prestador de serviços de tráfego aéreo se encontra designado para prestar os seus serviços;
 
 b) estabelecer os procedimentos de coordenação e os meios de comunicação entre os órgãos dos serviços de tráfego aéreo adequados, os prestadores de serviços no «espaço U» e, se for caso disso, os prestadores únicos de serviços de informação comum que permitem o fornecimento desses dados.
 
@@ -166,7 +166,7 @@ c) Prevenir e atenuar os efeitos negativos da fadiga sobre os controladores de t
 
 a) O prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar uma política e procedimentos conexos, a fim de garantir que a utilização problemática de substâncias psicoativas não afeta a prestação do serviço de controlo de tráfego aéreo.
 
-b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0013)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
+b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0013)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
 
 c) O procedimento a que se refere a alínea b) deve ser aprovado pela autoridade competente.
 
@@ -250,7 +250,7 @@ Os prestadores de serviços de tráfego aéreo devem assegurar que:
 
 a) os meios de comunicação ar-terra permitem comunicações vocais bidirecionais entre os serviços de controlo de área que prestam serviços e as aeronaves com o equipamento adequado que efetuam voos em qualquer ponto da área ou das áreas de controlo. e
 
-b) os meios de comunicação ar-terra permitem comunicações de dados bidirecionais entre um órgão que presta serviços de controlo de área e as aeronaves devidamente equipadas que efetuam voos no espaço aéreo referido na secção AUR.COM.2001 do Regulamento de Execução (UE) 2023/1770 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/850bf46b-72c9-11ee-9220-01aa75ed71a1.0020.02/DOC_1#E0014)), para utilizar os serviços de ligações de dados a que se refere a secção AUR.COM.2005, ponto 1, alínea a), do referido regulamento de execução.
+b) os meios de comunicação ar-terra permitem comunicações de dados bidirecionais entre um órgão que presta serviços de controlo de área e as aeronaves devidamente equipadas que efetuam voos no espaço aéreo referido na secção AUR.COM.2001 do Regulamento de Execução (UE) 2023/1770 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0014)), para utilizar os serviços de ligações de dados a que se refere a secção AUR.COM.2005, ponto 1, alínea a), do referido regulamento de execução.
 
 a) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações bidirecionais diretas, rápidas, contínuas e livres de estática entre o serviço de controlo de aproximação e as aeronaves adequadamente equipadas sob o seu controlo.
 

@@ -8,7 +8,7 @@ b) Volume II — Procedimentos de comunicação, incluindo os que têm o estatut
 
 c) Volume III — Sistemas de comunicações, na sua 2.ª edição de julho de 2007, incluindo todas as emendas até ao n.º 89;
 
-d) Volume IV — Sistema de radar de vigilância e sistema anticolisão, na sua 4.ª edição de julho de 2007, incluindo todas as emendas até ao n.º 89;
+d) Volume IV — Sistema de radar de vigilância e sistema anticolisão, na sua 5.ª edição de julho de 2014, incluindo todas as emendas até ao n.º 91;
 
 e) Volume V — Utilização do espetro de radiofrequências aeronáuticas, na sua 3.ª edição de julho de 2013, incluindo todas as emendas até ao n.º 89.
 
