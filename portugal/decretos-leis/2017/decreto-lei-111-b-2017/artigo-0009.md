@@ -6,13 +6,15 @@
 
 3 - Até 31 de dezembro de 2020 os cocontratantes podem utilizar mecanismos de faturação diferentes dos previstos no artigo 299.º-B do Código dos Contratos Públicos, sem prejuízo do estabelecido no número seguinte.
 
-4 - O prazo referido no número anterior é alargado até 31 de dezembro de 2024 para as micro, pequenas e médias empresas, definidas nos termos da Recomendação 2003/361/CE da Comissão Europeia, de 6 de maio de 2003, e para as entidades públicas enquanto entidades cocontratantes.
+4 - O prazo referido no número anterior é alargado até 31 de dezembro de 2025 para as micro, pequenas e médias empresas, definidas nos termos da Recomendação 2003/361/CE da Comissão Europeia, de 6 de maio de 2003, e para as entidades públicas enquanto entidades cocontratantes.
 
 5 - As empresas e entidades referidas nos números anteriores, que utilizem mecanismos de faturação diferentes dos previstos no artigo 299.º-B do Código dos Contratos Públicos até ao termo dos prazos estabelecidos no presente artigo, não podem, em caso algum, ser objeto de discriminação por parte dos contraentes públicos no âmbito dos procedimentos previstos no referido Código.
 
 6 - Os processos contraordenacionais por infração ao Código dos Contratos Públicos que se encontrem pendentes em fase de instrução na Autoridade de Segurança Alimentar e Económica, à data da entrada em vigor do presente decreto-lei, são remetidos oficiosamente ao Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P.
 
 7 - Para assegurar o cumprimento dos prazos referidos nos números anteriores devem os cocontratantes desenvolver as atividades conducentes à implementação da fatura eletrónica nos contratos públicos, com vista a acelerar os prazos de conferência e pagamento pelos contraentes públicos.
+
+> Alterado pelo/a Artigo 163.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 305.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
