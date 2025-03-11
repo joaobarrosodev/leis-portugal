@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Comunicação de informações
 
-1. O AR fica autorizado a comunicar a Estados terceiros designados e ao Tribunal Penal Internacional, se adequado e em função das necessidades operacionais da operação EUNAVFOR MED IRINI, e na plena observância dos princípios da reciprocidade e da inclusão, documentos não classificados da UE relacionados com as deliberações do Conselho relativas à operação e abrangidos pela obrigação de sigilo profissional nos termos do artigo 6.º, n.º 1, do Regulamento Interno do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6a98e0e4-de4f-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0004)). Se estiverem preenchidas estas condições, o CPS designa caso a caso os Estados terceiros em causa.
+1. O AR fica autorizado a comunicar a Estados terceiros designados e ao Tribunal Penal Internacional, se adequado e em função das necessidades operacionais da operação EUNAVFOR MED IRINI, e na plena observância dos princípios da reciprocidade e da inclusão, documentos não classificados da UE relacionados com as deliberações do Conselho relativas à operação e abrangidos pela obrigação de sigilo profissional nos termos do artigo 6.º, n.º 1, do Regulamento Interno do Conselho ([^4^](http://publications.europa.eu/resource/cellar/01d206c8-1486-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0004)). Se estiverem preenchidas estas condições, o CPS designa caso a caso os Estados terceiros em causa.
 
 2.
 
