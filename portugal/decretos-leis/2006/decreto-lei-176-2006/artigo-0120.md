@@ -14,4 +14,10 @@ c) Prescrição de medicamento destinado a assegurar a continuidade de um tratam
 
 4 - A prescrição de medicamentos é feita por via eletrónica ou, em casos excecionais, por via manual, sendo definidas por portaria do membro do Governo responsável pela área da saúde as regras de prescrição e modelos de receita médica, a informação sobre os medicamentos de preço mais baixo disponíveis no mercado, bem como a indicação da opção por parte do doente, face a eventual alteração do medicamento a ser vendido na farmácia.
 
+5 - A prescrição de medicamentos comparticipados pelo SNS, nas unidades de saúde com gestão social, privada e por parte dos médicos no exercício da medicina privada, deve obedecer às condições e orientações aplicáveis à prescrição nas unidades de saúde do SNS.
+
+6 - O membro do Governo responsável pela área da saúde aprova, por portaria, a regulamentação necessária à concretização do disposto no número anterior.
+
+> Alterado pelo/a Artigo 155.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2012 - Diário da República n.º 49/2012, Série I de 2012-03-08](https://diariodarepublica.pt/dr/detalhe/lei/11-2012-542271)
