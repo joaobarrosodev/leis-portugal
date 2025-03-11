@@ -2,7 +2,7 @@
 
 1 - O pagamento das quantias a cobrar pelos serviços de registo é efetuado através dos meios eletrónicos disponíveis, designadamente, nos terminais de pagamento automático existentes nos referidos serviços ou através da emissão de uma referência para o efeito.
 
-2 - É ainda admitido o pagamento em numerário, através de notas de crédito sobre o IRN, I. P., por cheque visado ou bancário de entidade com representação em Portugal, bem como através de vale postal, em moeda em curso em Portugal.
+2 - É ainda admitido o pagamento em numerário, através de notas de crédito sobre o IRN, I. P., ou por cheque visado ou bancário de entidade com representação em Portugal, em moeda em curso em Portugal.
 
 3 - O pagamento de quantias superiores a (euro) 2000 é obrigatoriamente efetuado através dos meios eletrónicos disponíveis ou por cheque visado ou bancário.
 
@@ -17,3 +17,5 @@
 8 - Mediante protocolo com o IRN, I. P., podem ser estabelecidos outros meios de pagamento, nomeadamente o recurso à transferência bancária.
 
 9 - Enquanto não estiverem reunidas as condições técnicas para que todos os serviços online disponibilizem referência para pagamento eletrónico dos complementos de preparo, o conselho diretivo do IRN, I. P., pode deliberar a afetação de uma ou mais contas bancárias ao pagamento por transferência bancária.
+
+> Alterado pelo/a Artigo 162.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01

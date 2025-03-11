@@ -73,3 +73,5 @@
 [Artigo 31.º — Serviços regionalizados da Madeira](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)
