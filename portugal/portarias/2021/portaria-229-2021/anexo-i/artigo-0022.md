@@ -8,7 +8,7 @@ Estão isentos de taxas administrativas:
 
 a) Crianças até aos 6 anos de idade;
 
-b) Alunos dos ensinos básico e secundário, estudantes do ensino superior, inclusive de cursos de pós-graduação, e professores acompanhantes que realizem viagens para fins de estudo ou de formação;
+b) Alunos dos ensinos básico e secundário, estudantes do ensino superior, inclusive de cursos de pós-graduação, e professores acompanhantes que realizem viagens para fins de estudo ou de formação, por períodos inferiores a 90 dias;
 
 c) Investigadores nacionais de países terceiros, nos termos definidos no ponto 2 do artigo 3.º da Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que se desloquem para efeitos de investigação científica ou que participem num seminário científico ou conferência;
 
@@ -16,7 +16,7 @@ d) Representantes de organizações sem fins lucrativos, até aos 25 anos de ida
 
 e) Cidadãos estrangeiros que beneficiem de bolsas de estudo atribuídas pelo Estado Português;
 
-f) Nacionais de países terceiros que sejam familiares de cidadãos da União Europeia ou do espaço económico europeu que exerçam o seu direito à livre circulação, entendendo-se por familiares neste contexto:
+f) Nacionais de países terceiros que sejam familiares de cidadãos da União Europeia ou do espaço económico europeu que exerçam o seu direito à livre circulação, ou familiares de cidadãos nacionais que pretendam permanecer em território nacional por períodos superiores a 90 dias, entendendo-se por familiares neste contexto:
 
 i) O cônjuge de um cidadão da União Europeia;
 
@@ -53,3 +53,5 @@ c) Os participantes, até aos 25 anos de idade, em seminários, conferências e 
 4 - Qualquer diligência efetuada no âmbito de processos judiciais ou de procedimentos administrativos, a solicitação de autoridades judiciárias, de entidades do sector público, central, regional ou local.
 
 5 - As isenções previstas nos números anteriores devem ser declaradas no título de receita, com expressa menção do artigo ou disposição que as preveem.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 91/2025/1 - Diário da República n.º 48/2025, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/portaria/91-2025-910130846), em vigor a partir de 2025-03-11
