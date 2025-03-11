@@ -14,4 +14,6 @@ c) Identifica qual ou quais os beneficiários, em caso de morte.
 
 4 - O relatório do inquérito é homologado pelo dirigente máximo da respectiva força ou serviço, que o deverá remeter ao ministro da tutela.
 
-5 - A competência para a concessão da compensação a que se refere o artigo 1.º é exercida por despacho conjunto dos ministros com a tutela da área das finanças e da respectiva força ou serviço.
+5 - A competência para a concessão da compensação a que se refere o artigo 1.º é do membro do Governo com tutela da respetiva força ou serviço.
+
+> Alterado pelo/a Artigo 154.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
