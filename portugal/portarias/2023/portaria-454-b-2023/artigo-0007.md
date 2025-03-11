@@ -16,7 +16,7 @@ iv) Pragas e doenças devido à impossibilidade de realização de tratamentos s
 
 c) «Desavinho», entendendo-se como tal o aborto da flor que causa a perda da produção média normal da videira, calculada na fase de maturação do cacho, se a sua ocorrência durante a floração for comprovadamente ocasionada por acidente climático adverso;
 
-d) «Escaldão ou insolação», entendendo-se como tal a destruição de folhas e cachos provocada por condições de temperatura elevada e humidade relativa baixa, e por radiação solar direta, causando o dessecamento das folhas e dos bagos, conduzindo a perdas superiores a 20 % da produção de uvas efetivamente esperada na campanha vitivinícola;
+d) «Escaldão ou insolação», entendendo-se como tal a destruição de folhas e cachos provocada por condições de temperatura elevada e humidade relativa baixa, e por radiação solar direta, causando o dessecamento das folhas e dos bagos;
 
 e) «Geada», entendendo-se como tal a formação de cristais de gelo nos tecidos celulares em consequência da sublimação do vapor de água ou arrefecimento abaixo de 0ºC da superfície das plantas, quando o ar adjacente, não tendo humidade suficiente para a formação de cristais de gelo, provoca a necrose dos tecidos vegetais por dissecação;
 
@@ -24,7 +24,7 @@ f) «Granizo», entendendo-se como tal a precipitação de água em estado sóli
 
 g) «Incêndio», entendendo-se como tal a combustão acidental, com desenvolvimento de chamas, com origem em fenómeno climático, e que se pode propagar pelos próprios meios, provocando danos nos bens seguros;
 
-h) Pragas e doenças da vinha, desde que as condições climáticas sejam adversas à cultura e tecnicamente não seja possível controlar o seu aparecimento ou desenvolvimento, conduzindo a perdas médias, ao nível do concelho de implantação da parcela segura, superiores a 20 % da produção de uvas esperada na campanha vitivinícola, desde que devidamente atestados pelos serviços competentes do Ministério da Agricultura e Alimentação.
+h) Pragas e doenças da vinha, desde que as condições climáticas sejam adversas à cultura e tecnicamente não seja possível controlar o seu aparecimento ou desenvolvimento, conduzindo a perdas médias, ao nível do concelho de implantação da parcela segura, superiores a 20 % da produção de uvas esperada na campanha vitivinícola, desde que devidamente atestados pelos serviços competentes do Ministério da Agricultura e Alimentação;
 
 i) «Queda de neve», entendendo-se como tal a queda de finos cristais de gelo, por vezes aglomerados em flocos;
 
@@ -33,3 +33,5 @@ j) «Tornado», entendendo-se como tal a tempestade giratória muito violenta, s
 k) «Tromba d'água», entendendo-se como tal os efeitos mediata ou imediatamente resultantes de queda pluviométrica igual ou superior a 10 mm em dez minutos no pluviómetro, incluindo os prejuízos resultantes de inundação, desde que a mesma resulte de queda pluviométrica ocorrida no próprio local.
 
 2 - Para além do referido no número anterior, podem ser cobertos outros riscos comprovadamente climáticos, a definir no contrato de seguro, desde que previamente reconhecido como tal pelo IVV, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 92/2025/1 - Diário da República n.º 48/2025, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/portaria/92-2025-910130848), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
