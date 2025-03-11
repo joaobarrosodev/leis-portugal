@@ -10,7 +10,9 @@ da sua natureza.
 
 4 - A adesão das entidades voluntárias ao SNCP faz-se mediante a celebração de contrato com a ESPAP, I. P.
 
-5 - O Camões - Instituto da Cooperação e da Língua, I. P. (Camões, I. P.), na contratação de bens e serviços, destinados a serem entregues ou prestados fora do território nacional, no âmbito de projetos, programas e ações de cooperação para o desenvolvimento, fica dispensado das obrigações inerentes à qualidade de entidade compradora vinculada previstas no presente decreto-lei.
+5 - O Camões - Instituto da Cooperação e da Língua, I. P. (Camões, I. P.), na contratação de bens e serviços, destinados a serem entregues ou prestados fora do território nacional, no âmbito de projetos, programas e ações de cooperação para o desenvolvimento, bem como da promoção da língua e cultura portuguesas, fica dispensado das obrigações inerentes à qualidade de entidade compradora vinculada previstas no presente decreto-lei.
+
+> Alterado pelo/a Artigo 156.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 146.º do/a [Decreto-Lei n.º 17/2024 - Diário da República n.º 20/2024, Série I de 2024-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381), em vigor a partir de 2024-01-30, produz efeitos a partir de 2024-01-01
 
