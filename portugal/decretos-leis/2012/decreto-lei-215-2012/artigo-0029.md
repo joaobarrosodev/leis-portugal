@@ -40,10 +40,12 @@ q) As rendas das casas de função;
 
 r) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
 
-3 - As receitas referidas nas alíneas a) a c) do número anterior são consignadas à realização de despesas decorrentes do normal funcionamento da DGRSP durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte, nos termos do decreto-lei de execução orçamental anual.
+3 - As receitas referidas no número anterior são consignadas à realização de despesas decorrentes do normal funcionamento da DGRSP durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte, nos termos do decreto-lei de execução orçamental anual.
 
 4 - As receitas referidas nas alíneas b) e c) do n.º 2 são consignadas, prioritariamente, aos encargos com a exploração das atividades económicas da DGRSP, investimentos em equipamentos e instalações, formação profissional e indemnizações e encargos derivados de acidentes de trabalho dos reclusos e dos jovens internados em centro educativo.
 
-5 - As receitas referidas nas alíneas d) a r) do n.º 2 revertem para o IGFEJ, I. P.
+5 - (Revogado.)
 
 6 - As quantias cobradas pela DGRSP são fixadas e periodicamente atualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças e da justiça, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indiretos de funcionamento.
+
+> Alterado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
