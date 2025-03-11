@@ -20,4 +20,8 @@ c) As pessoas singulares ou coletivas quando no exercício do direito de acesso 
 
 d) As pessoas singulares ou coletivas que, previamente ao pedido de código de acesso ao registo criminal ou ao registo de contumazes, ou de emissão de certificado, demonstrem insuficiência económica para suportar a taxa devida, nos termos da lei sobre apoio judiciário, com as devidas adaptações.
 
+7 - Nos casos previstos na alínea a) do número anterior, o arguido fica obrigado ao pagamento da respetiva taxa, por cada emissão de certificado, a título de encargos imputados na conta, quando o pagamento das custas judiciais seja da sua responsabilidade.
+
+> Alterado pelo/a Artigo 161.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2019 - Diário da República n.º 158/2019, Série I de 2019-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2019-124044666), em vigor a partir de 2019-09-17
