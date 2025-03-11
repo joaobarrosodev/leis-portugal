@@ -58,6 +58,8 @@
 
 [Artigo 22.º — Ano económico](artigo-0022.md)
 
+[Artigo 22.º-A — Aquisição de bens ou serviços centralizada](artigo-0022-a.md)
+
 [Artigo 23.º — Estimativa do valor global de bens](artigo-0023.md)
 
 [Artigo 24.º — Estimativa do valor global de serviços](artigo-0024.md)

@@ -4,7 +4,7 @@
 
 a) Resultem de planos ou programas plurianuais legalmente aprovados;
 
-b) Os seus encargos não excedam o limite de 20000 contos em cada um dos anos económicos seguintes ao da sua contracção e o prazo de execução de três anos.
+b) Os seus encargos não excedam o limite de 500 000,00 euros em cada um dos anos económicos seguintes ao da sua contração e o prazo de execução de três anos.
 
 2 - Os contratos e as portarias a que se refere o número anterior devem fixar o limite máximo do encargo correspondente a cada ano económico.
 
@@ -23,6 +23,8 @@ c) Seja devidamente declarado que no projecto de orçamento aplicável foi inscr
 6 - No caso da entidade adjudicante ser uma das referidas nas alíneas d) ou e) do artigo 2.º, a portaria a que se refere o n.º 1 é substituída por autorização do respectivo órgão deliberativo.
 
 7 - Podem ser excepcionados do disposto no presente artigo determinado tipo de contratos que se revelem imprescindíveis ao funcionamento das entidades referidas no artigo 2.º e que sejam incompatíveis com as regras relativas às despesas plurianuais, mediante despacho conjunto do Ministro das Finanças e do ministro da tutela.
+
+> Alterado pelo/a Artigo 151.º do/a [Decreto-Lei n.º 13-A/2025 - Diário da República n.º 48/2025, Suplemento, Série I de 2025-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), em vigor a partir de 2025-03-11, produz efeitos a partir de 2025-01-01
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 86/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), em vigor a partir de 2011-04-16
 
