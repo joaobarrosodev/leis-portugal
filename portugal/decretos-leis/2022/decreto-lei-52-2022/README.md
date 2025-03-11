@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-02-01 | Decreto-Lei n.º 7-A/2023 |
 | 2023-11-08 | Decreto-Lei n.º 102/2023 |
 | 2024-01-01 | Lei n.º 82/2023 |
+| 2025-03-11 | Decreto-Lei n.º 13-A/2025 |
