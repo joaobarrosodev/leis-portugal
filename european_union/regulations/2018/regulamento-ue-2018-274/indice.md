@@ -190,4 +190,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativo às estatísticas europeias sobre culturas permanentes e que revoga o Regulamento (CEE) n.º 357/79 do Conselho e a Diretiva 2001/109/CE do Parlamento Europeu e do Conselho (JO L 347 de 30.12.2011, p. 7).
+> ([^1^](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativo às estatísticas europeias sobre culturas permanentes e que revoga o Regulamento (CEE) n.º 357/79 do Conselho e a Diretiva 2001/109/CE do Parlamento Europeu e do Conselho (JO L 347 de 30.12.2011, p. 7).

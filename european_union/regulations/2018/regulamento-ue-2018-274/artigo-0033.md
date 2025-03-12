@@ -30,4 +30,4 @@ Em derrogação do primeiro parágrafo, alínea c), os Estados-Membros devem not
 
 3. Se um Estado-Membro não cumprir o disposto no n.º 1 ou 2, ou se a informação estiver incorreta, a Comissão pode suspender a totalidade ou parte dos pagamentos mensais referidos no artigo 17.º do Regulamento (UE) n.º 1306/2013, respeitantes ao setor vitivinícola, até que a notificação em causa seja efetuada corretamente.
 
-4. O presente artigo não prejudica os deveres dos Estados-Membros estabelecidos no Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0001)).
+4. O presente artigo não prejudica os deveres dos Estados-Membros estabelecidos no Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0001)).

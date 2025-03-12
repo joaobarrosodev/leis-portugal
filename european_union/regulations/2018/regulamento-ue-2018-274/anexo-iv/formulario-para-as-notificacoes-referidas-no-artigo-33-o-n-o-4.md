@@ -5,7 +5,7 @@
 | Data da comunicação: |  |  |  |  |
 | Campanha vitivinícola: |  |  |  |  |
 | Zonas/regiões | Número de hectares efetivamente concedidos em zonas elegíveis para a produção de: |  |  |  |
-| Vinho DOP [(^*1^)](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0014) | Vinho IGP [(^*2^)](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0015) | Vinho sem DOP/IGP | Total |  |
+| Vinho DOP [(^*1^)](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0014) | Vinho IGP [(^*2^)](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0015) | Vinho sem DOP/IGP | Total |  |
 | (1) | (2) | (3) | (4) | (5) |
 | 1 |  |  |  |  |
 | 2 |  |  |  |  |

@@ -5,7 +5,7 @@
 | Data da comunicação: |  |  |  |  |
 | Ano: |  |  |  |  |
 | Zonas/regiões | Número de hectares pedidos para novas plantações situadas numa zona elegível para a produção de: |  |  |  |
-| Vinho DOP [(^*1^)](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0006) | Vinho IGP [(^*2^)](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0007) | unicamente vinho sem DOP/IGP | Total |  |
+| Vinho DOP [(^*1^)](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0006) | Vinho IGP [(^*2^)](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0007) | unicamente vinho sem DOP/IGP | Total |  |
 | (1) | (2) | (3) | (4) | (5) |
 | 1 |  |  |  |  |
 | 2 |  |  |  |  |
@@ -26,7 +26,7 @@ Prazo de notificação: 1 de novembro.
 | Data da comunicação: |  |  |  |  |  |
 | Ano em causa: |  |  |  |  |  |
 | Zonas/regiões | Número de hectares para os quais foram efetivamente concedidas autorizações para novas plantações situados numa zona elegível para a produção de: | Superfícies recusadas pelos requerentes [artigo 7.º, n.º 3] (ha) |  |  |  |
-| Vinho DOP [(^*1^)](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0008) | Vinho IGP [(^*2^)](http://publications.europa.eu/resource/cellar/d2d84d88-a180-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0009) | unicamente vinho sem DOP/IGP | Total |  |  |
+| Vinho DOP [(^*1^)](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0008) | Vinho IGP [(^*2^)](http://publications.europa.eu/resource/cellar/55f11393-0988-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0009) | unicamente vinho sem DOP/IGP | Total |  |  |
 | (1) | (2) | (3) | (4) | (5) | (6) |
 | 1 |  |  |  |  |  |
 | 2 |  |  |  |  |  |
