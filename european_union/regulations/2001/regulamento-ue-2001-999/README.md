@@ -60,3 +60,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-09-06 | M71 |
 | 2023-01-01 | REGULAMENTO (UE) 2022/2246 |
 | 2024-04-15 | REGULAMENTO DE EXECUÇÃO (UE) 2024/877 e mais 2 atos |
+| 2025-03-12 | REGULAMENTO DE EXECUÇÃO (UE) 2025/328 |

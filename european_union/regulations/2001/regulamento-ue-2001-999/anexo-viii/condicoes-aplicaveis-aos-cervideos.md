@@ -60,7 +60,7 @@ b) Circulação de cervídeos vivos para abate direto na Finlândia ou na Suéci
 
 c) Circulação de renas-da-floresta vivas das zonas da Suécia constantes da lista do ponto 1.2, alínea b), para a Finlândia, desde que a autoridade competente da Finlândia dê o seu consentimento escrito prévio para essa circulação;
 
-d) Circulação de cervídeos vivos a partir de um estabelecimento confinado, como definido no artigo 4.º, alínea 48), do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/87c5492b-0313-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0038)) e situado numa zona constante da lista do ponto 1.2, alínea b), do presente anexo, para um estabelecimento confinado, como definido no artigo 4.º, alínea 48), do Regulamento (UE) 2016/429, na Suécia, desde que a autoridade competente da Suécia dê o seu consentimento escrito prévio para essa circulação.
+d) Circulação de cervídeos vivos a partir de um estabelecimento confinado, como definido no artigo 4.º, alínea 48), do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/9f3b12d1-098e-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0038)) e situado numa zona constante da lista do ponto 1.2, alínea b), do presente anexo, para um estabelecimento confinado, como definido no artigo 4.º, alínea 48), do Regulamento (UE) 2016/429, na Suécia, desde que a autoridade competente da Suécia dê o seu consentimento escrito prévio para essa circulação.
 
 4. Circulação de cervídeos vivos para fora de um Estado-Membro em que a doença emaciante crónica foi confirmada
 

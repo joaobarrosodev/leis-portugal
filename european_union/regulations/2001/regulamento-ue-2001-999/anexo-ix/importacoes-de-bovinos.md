@@ -2,7 +2,7 @@
 
 As importações de bovinos a partir de um país ou região com um risco negligenciável de EEB devem ser sujeitas à apresentação de um certificado sanitário que ateste que:
 
-a) os animais nasceram e foram criados permanentemente num país ou região ou em países ou regiões classificados, em conformidade com a Decisão 2007/453/CE da Comissão ([^33^](http://publications.europa.eu/resource/cellar/87c5492b-0313-11ef-a251-01aa75ed71a1.0019.02/DOC_1#E0039)), como países ou regiões apresentando um risco negligenciável de EEB;
+a) os animais nasceram e foram criados permanentemente num país ou região ou em países ou regiões classificados, em conformidade com a Decisão 2007/453/CE da Comissão ([^33^](http://publications.europa.eu/resource/cellar/9f3b12d1-098e-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0039)), como países ou regiões apresentando um risco negligenciável de EEB;
 
 b) os animais estão identificados através de um sistema de identificação permanente que permite detetar a mãe e o efetivo de origem, e não são nenhum dos seguintes bovinos:
 
