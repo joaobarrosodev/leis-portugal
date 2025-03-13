@@ -1,0 +1,3 @@
+## Anexo — Protocolo de Criação do Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas - CICCOPN
+
+Ao abrigo do disposto na alínea b) do artigo 2.º e nos n.<sup>os </sup>2 e 3 do artigo 10.º do Decreto-Lei n.º 165/85, de 16 de maio, na sua atual redação, entre o Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.), adiante designado por primeiro outorgante, e a Associação das Indústrias de Construção Civil e Obras Públicas (AICCOPN) adiante designada por segundo outorgante, é nesta data celebrado o protocolo que cria o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas (CICCOPN), que se rege pelas cláusulas seguintes:
