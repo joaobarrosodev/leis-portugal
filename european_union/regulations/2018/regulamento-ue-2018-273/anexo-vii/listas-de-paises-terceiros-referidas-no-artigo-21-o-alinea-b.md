@@ -6,6 +6,8 @@ A. Lista de países terceiros referida no artigo 21.º, alínea b):
 
 — Chile
 
+— Nova Zelândia
+
 B. Lista de países terceiros referida no artigo 26.º:
 
 — Austrália

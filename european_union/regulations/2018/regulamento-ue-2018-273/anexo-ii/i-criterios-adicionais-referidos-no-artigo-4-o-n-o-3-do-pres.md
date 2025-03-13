@@ -14,6 +14,6 @@ Considera-se o critério adicional referido no artigo 4.º, n.º 3, do presente 
 
 1) O requerente é uma organização sem fins lucrativos cuja atividade tem objetivos meramente sociais;
 
-2) O requerente utiliza as terras confiscadas somente para os seus objetivos sociais, em conformidade com o artigo 10.º da Diretiva 2014/42/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/9781812d-8a44-11ee-99ba-01aa75ed71a1.0019.02/DOC_1#E0014)).
+2) O requerente utiliza as terras confiscadas somente para os seus objetivos sociais, em conformidade com o artigo 10.º da Diretiva 2014/42/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/d8777daf-0992-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0014)).
 
 Os Estados-Membros podem igualmente exigir que os requerentes que satisfaçam este critério se comprometam a, durante um período a determinar pelo Estado-Membro, não arrendar nem vender as superfícies plantadas de novo a outras pessoas singulares ou coletivas. O período fixado não pode ir além de [**►M2**](http://publications.europa.eu/resource/celex/32022R2566) 31 de dezembro de 2045 **◄**.
