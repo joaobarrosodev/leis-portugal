@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Orgânica da Secretaria Regional da Agricultura e Alimentação](anexo-i/anexo.md)
 
 ### Capítulo I — MISSÃO, ATRIBUIÇÕES E COMPETÊNCIAS

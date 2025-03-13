@@ -4,7 +4,7 @@
 
 | Número de lugares | Designação do cargo | Remuneração |
 | --- | --- | --- |
-|  | Serviços Executivos Centrais |  |
+|  | Serviços executivos centrais |  |
 |  | Gabinete de Planeamento |  |
 |  | Pessoal Dirigente |  |
 | 1 | Diretor - cargo de direção superior de 2.º grau | (a) |
@@ -26,7 +26,7 @@
 | 1 | Chefe de Divisão de Saúde Animal e Higiene Pública Veterinária - cargo de direção intermédia de 2.º grau | (a) |
 | 1 | Chefe de Divisão de Bem-Estar Animal e Melhoramento Genético - cargo de direção intermédia de 2.º grau | (a) |
 | 1 | Diretor do Laboratório Regional de Veterinária - cargo de direção intermédia de 2.º grau | (a) |
-| 1 | Diretor do Laboratório Regional de Enologia - cargo de direção intermédia de 2.º grau | (a) |
+| (Revogado.) | (Revogado.) | (Revogado.) |
 | 1 | Chefe de Divisão Administrativa, Financeira e de Planeamento - cargo de direção intermédia de 2.º grau | (a) |
 |  | Outro Pessoal de Chefia |  |
 | 1 | Coordenador do Serviço de Gestão da Qualidade | (c) |
@@ -72,7 +72,7 @@
 | 1 | Diretor de Serviços do Gabinete de Gestão e Promoção da Marca Açores - cargo de direção intermédia de 1.º grau | (a) |
 |  | Outro Pessoal de Chefia |  |
 | 1 | Coordenador do Núcleo de Acreditação da Marca Açores | (c) |
-|  | Serviços executivos Periféricos |  |
+|  | Serviços executivos periféricos |  |
 |  | Serviços de Desenvolvimento Agrário |  |
 |  | Serviço de Desenvolvimento Agrário de São Miguel |  |
 |  | Pessoal Dirigente |  |
@@ -106,11 +106,11 @@
 |  | Pessoal de Chefia |  |
 | 1 | Coordenador da Secção de Apoio Administrativo, da carreira de assistente técnico | (b) |
 |  | Serviço de Desenvolvimento Agrário de São Jorge |  |
-|  | Pessoal dirigente |  |
+|  | Pessoal Dirigente |  |
 | 1 | Diretor do Serviço de Desenvolvimento Agrário de São Jorge - cargo de direção intermédia de 1.º grau | (a) |
 | 1 | Chefe de Divisão de Agricultura e Desenvolvimento Rural/Veterinária - cargo de direção intermédia de 2.º grau | (a) |
 |  | Serviço de Desenvolvimento Agrário de Santa Maria |  |
-|  | Pessoal dirigente |  |
+|  | Pessoal Dirigente |  |
 | 1 | Diretor do Serviço de Desenvolvimento Agrário de Santa Maria - cargo de direção intermédia de 2.º grau | (a) |
 |  | Serviços de Desenvolvimento Agrário da Graciosa |  |
 |  | Pessoal Dirigente |  |
@@ -134,3 +134,5 @@
 (c) Remuneração de acordo com o disposto no artigo 7.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
 (d) Remuneração de acordo com o disposto no artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
 118511727
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2025/A - Diário da República n.º 50/2025, Série I de 2025-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2025-910517167), em vigor a partir de 2025-03-13

@@ -38,7 +38,7 @@ q) Assegurar as atividades de fiscalização e controlo na Região Autónoma dos
 
 r) Assegurar o Plano Nacional de Controlo Plurianual Integrado previsto na regulamentação europeia, através do controlo à importação de géneros alimentícios de origem não animal e com destino à alimentação humana e animal;
 
-s) Assegurar a gestão do potencial vitícola da Região Autónoma dos Açores;
+s) Apoiar a gestão do potencial vitícola da Região Autónoma dos Açores;
 
 t) Promover a comunicação entre agentes e a divulgação de informação relevante para o uso sustentável de produtos fitofarmacêuticos e possíveis impactos na saúde e no ambiente;
 
@@ -72,8 +72,6 @@ hh) Assegurar a realização de outras tarefas que, no âmbito da sua área de c
 
 2 - A DSADA é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
-3 - A DSADA integra os serviços seguintes:
+3 - A DSADA integra o Laboratório Regional de Sanidade Vegetal.
 
-a) Laboratório Regional de Sanidade Vegetal;
-
-b) Laboratório Regional de Enologia.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2025/A - Diário da República n.º 50/2025, Série I de 2025-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2025-910517167), em vigor a partir de 2025-03-13
