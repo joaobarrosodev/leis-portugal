@@ -8,6 +8,16 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO CONTROLO METROLÓGICO LEGAL DOS INSTRUMENTOS DE MEDIÇÃO
+
+[Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
+
+[Artigo 2.º — Colocação em serviço](anexo/artigo-0002.md)
+
+[Artigo 3.º — Avaliação da conformidade](anexo/artigo-0003.md)
+
 [Artigo 4.º — Controlo metrológico legal](anexo/artigo-0004.md)
 
 [Artigo 5.º — Verificações metrológicas](anexo/artigo-0005.md)
@@ -21,3 +31,9 @@
 [Artigo 9.º — Disposição transitória](anexo/artigo-0009.md)
 
 ## Anexo
+
+[QUADRO N.º 1.º](anexo-2/quadro-n-o-1.md)
+
+[QUADRO N.º 2.º](anexo-2/quadro-n-o-2.md)
+
+[QUADRO N.º 3.º](anexo-2/quadro-n-o-3.md)
