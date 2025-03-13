@@ -1,0 +1,51 @@
+# Portaria n.º 110/2025/1
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Objetivos](artigo-0002.md)
+
+[Artigo 3.º — Dotação orçamental](artigo-0003.md)
+
+[Artigo 4.º — Definições](artigo-0004.md)
+
+### Capítulo II — Medida 23, «Apoio temporário e excecional em resposta a catástrofes naturais reconhecidas»
+
+[Artigo 5.º — Beneficiários](artigo-0005.md)
+
+[Artigo 6.º — Critérios de elegibilidade dos beneficiários](artigo-0006.md)
+
+[Artigo 7.º — Critérios de elegibilidade das operações](artigo-0007.md)
+
+[Artigo 8.º — Forma e limites do apoio](artigo-0008.md)
+
+### Capítulo III — Procedimento
+
+[Artigo 9.º — Apresentação das candidaturas](artigo-0009.md)
+
+[Artigo 10.º — Análise e decisão das candidaturas](artigo-0010.md)
+
+[Artigo 11.º — Termo de aceitação](artigo-0011.md)
+
+[Artigo 12.º — Obrigações dos beneficiários](artigo-0012.md)
+
+[Artigo 13.º — Apresentação dos pedidos de pagamento](artigo-0013.md)
+
+[Artigo 14.º — Análise e decisão dos pedidos de pagamento](artigo-0014.md)
+
+[Artigo 15.º — Pagamentos](artigo-0015.md)
+
+[Artigo 16.º — Controlo](artigo-0016.md)
+
+[Artigo 17.º — Reduções e exclusões](artigo-0017.md)
+
+### Capítulo IV — Disposição final
+
+[Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Anexo I — (a que se referem os artigos 2.º, 5.º, 6.º e 7.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o artigo 8.º)](anexo-ii/anexo.md)
