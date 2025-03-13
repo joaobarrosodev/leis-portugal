@@ -8,6 +8,8 @@
 
 4 - Nas situações previstas no número anterior, deve o apresentante entregar ao responsável do centro um documento contendo a descrição pormenorizada dos elementos sobre os quais incidiram as alterações ou reparações efetuadas, designadamente cópia da fatura ou do relatório de peritagem.
 
-5 - A calendarização das inspeções periódicas aos motociclos, triciclos e quadriciclos, bem como reboques e semirreboques referidos no n.º 3.1 do anexo i do presente diploma, é aprovada por portaria do membro do Governo responsável pela área dos transportes.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2025 - Diário da República n.º 50/2025, Série I de 2025-03-12](https://diariodarepublica.pt/dr/detalhe/lei/25-2025-910517154), em vigor a partir de 2025-03-13
 
 > Rectificado pelo/a [Declaração de Retificação n.º 44/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2012-174866), em vigor a partir de 2012-08-10
