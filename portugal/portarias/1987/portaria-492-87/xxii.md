@@ -23,3 +23,5 @@ d) Outros indicadores significativos das actividades do Centro directamente rela
 3 - Os elementos de prestação de contas deverão ser enviados, para parecer, à CF até fins de Fevereiro do ano seguinte e enviados pelo CA do Centro à comissão executiva do IEFP até 31 de Março.
 
 4 - Os saldos apurados no fim do exercício transitarão para o ano seguinte.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 108/2025/1 - Diário da República n.º 51/2025, Série I de 2025-03-13](https://diariodarepublica.pt/dr/detalhe/portaria/108-2025-910702652), em vigor a partir de 2025-03-14
