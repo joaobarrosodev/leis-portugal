@@ -2,7 +2,7 @@
 
 1. Tendo em conta o parecer da Autoridade, as disposições pertinentes do direito da União e outros fatores legítimos relevantes para a questão em apreço, a Comissão deve ponderar se o processo de reciclagem individual cumpre as condições de utilização da tecnologia de reciclagem adequada que aplica e produz materiais e objetos de plástico reciclado que cumprem o disposto no artigo 3.º do Regulamento (CE) n.º 1935/2004 e são seguros do ponto de vista microbiológico.
 
-A Comissão elabora um projeto de decisão dirigido ao requerente concedendo ou recusando a autorização do processo de reciclagem. São aplicáveis o artigo 23.º, n.º 1, do Regulamento (CE) n.º 1935/2004 e o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0004)).
+A Comissão elabora um projeto de decisão dirigido ao requerente concedendo ou recusando a autorização do processo de reciclagem. São aplicáveis o artigo 23.º, n.º 1, do Regulamento (CE) n.º 1935/2004 e o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0004)).
 
 Caso o projeto de decisão não esteja de acordo com o parecer da Autoridade, a Comissão deve explicar as razões da sua decisão.
 

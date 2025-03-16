@@ -6,9 +6,9 @@
 
 Para efeitos do presente regulamento, são igualmente aplicáveis as seguintes definições:
 
-1) «Resíduos», «resíduos urbanos», «gestão de resíduos», «recolha», «reutilização», «reciclagem» e «resíduos não perigosos», na aceção do artigo 3.º da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0001));
+1) «Resíduos», «resíduos urbanos», «gestão de resíduos», «recolha», «reutilização», «reciclagem» e «resíduos não perigosos», na aceção do artigo 3.º da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0001));
 
-2) «Empresa do setor alimentar» e «operador de uma empresa do setor alimentar», na aceção do artigo 3.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0002));
+2) «Empresa do setor alimentar» e «operador de uma empresa do setor alimentar», na aceção do artigo 3.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0002));
 
 3) «Autoridades competentes» e «auditoria», na aceção do artigo 3.º do Regulamento (UE) 2017/625.
 

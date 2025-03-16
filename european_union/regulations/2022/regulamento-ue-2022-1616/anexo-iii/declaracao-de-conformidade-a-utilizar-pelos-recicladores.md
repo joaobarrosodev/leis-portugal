@@ -6,17 +6,17 @@
 | Secção 1: identificação |  |  |  |  |  |
 | 1.1 Reciclador | 1.2 Produto reciclado | 1.3 Autoridade competente |  |  |  |
 | 1.1.1 Nome |  | 1.2.1 Nome comercial/designação |  | 1.3.1 Nome |  |
-| 1.1.2 RON [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0008) do FCM |  | 1.2.2 N.º de lote |  | 1.3.2 Endereço |  |
-| 1.1.3 País |  | 1.2.3 RIN [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0008) do FCM |  | 1.3.3 País/região |  |
-| 1.1.4 RFN [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0008) do FCM |  | 1.2.4 Outras informações |  | 1.3.4 Número de registo atribuído |  |
+| 1.1.2 RON [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0008) do FCM |  | 1.2.2 N.º de lote |  | 1.3.2 Endereço |  |
+| 1.1.3 País |  | 1.2.3 RIN [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0008) do FCM |  | 1.3.3 País/região |  |
+| 1.1.4 RFN [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0008) do FCM |  | 1.2.4 Outras informações |  | 1.3.4 Número de registo atribuído |  |
 | Secção 2: conformidade |  |  |  |  |  |
 | 2.1 Base para a autorização ou licença de funcionamento (assinalar apenas uma casa) |  |  |  |  |  |
-| 2.1.1 | □ | Decisão de autorização | RAN [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0008) |  |  |
-| 2.1.2 | □ | Regime de reciclagem | RSN [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0008) |  |  |
+| 2.1.1 | □ | Decisão de autorização | RAN [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0008) |  |  |
+| 2.1.2 | □ | Regime de reciclagem | RSN [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0008) |  |  |
 | 2.1.3 | □ | Não requer autorização nem regime de reciclagem |  |  |  |
-| 2.1.4 | □ | Tecnologia nova | NTN [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0008) |  |  |
+| 2.1.4 | □ | Tecnologia nova | NTN [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0008) |  |  |
 | 2.2 Resultados da avaliação da conformidade efetuada nas fases obrigatórias de avaliação da qualidade enumeradas no quadro 3.1 do anexo II; obrigatório apenas se 2.1.1 for assinalado Importante: os campos 2.2.2 a 2.2.4 podem ficar em branco desde que o campo 2.2.5 esteja assinalado |  |  |  |  |  |
-| Fase [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0009) | Critérios de decisão e resultado(s) | Número(s) do(s) lote(s) |  |  |  |
+| Fase [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0009) | Critérios de decisão e resultado(s) | Número(s) do(s) lote(s) |  |  |  |
 | 2.2.1 De saída |  |  |  |  |  |
 | 2.2.2 De entrada |  |  |  |  |  |
 | 2.2.3 De partida |  |  |  |  |  |
@@ -26,10 +26,10 @@
 | 3.1 | Instruções para transformadores |  |  |  |  |
 | 3.1.1 | Teor máximo de material reciclado (% p/p) | % |  |  |  |
 | 3.1.2 | Teor atual de material reciclado (% p/p) | % |  |  |  |
-| 3.1.3 | Restrições de utilização [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0009) |  |  |  |  |
+| 3.1.3 | Restrições de utilização [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0009) |  |  |  |  |
 | 3.1.4 | Outras instruções |  |  |  |  |
 | 3.2 | Instruções para os utilizadores a jusante na cadeia de abastecimento, incluindo os utilizadores finais |  |  |  |  |
-| 3.2.1 | Restrições de utilização [()](http://publications.europa.eu/resource/cellar/2c822b65-441a-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0009) |  |  |  |  |
+| 3.2.1 | Restrições de utilização [()](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0009) |  |  |  |  |
 | 3.2.2 | Resumo da rotulagem |  |  |  |  |
 | 3.2.3 | Outras instruções |  |  |  |  |
 | Secção 4: assinatura |  |  |  |  |  |

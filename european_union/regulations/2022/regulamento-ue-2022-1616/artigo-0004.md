@@ -2,7 +2,7 @@
 
 1. Os materiais e objetos de plástico reciclado só podem ser colocados no mercado se os requisitos estabelecidos nos n.^os^ 2 a 7 forem cumpridos durante o seu fabrico.
 
-2. Os requisitos estabelecidos nos capítulos II, III e V do Regulamento (UE) n.º 10/2011 são aplicáveis aos materiais e objetos de plástico reciclado.
+2. Os requisitos estabelecidos nos capítulos II, III e V do Regulamento (UE) n.º 10/2011 são aplicáveis aos materiais e objetos de plástico reciclado. O seu artigo 8.º, n.º 1, não se aplica aos contaminantes presentes no material de partida e no material resultante de processos de descontaminação e a qualidade e pureza do material de partida e do material resultante devem estar em conformidade com o presente regulamento.
 
 3.
 
