@@ -1,6 +1,6 @@
-### B. Sistema de garantia da qualidade para processos de reciclagem de plástico abrangidos pelo Regulamento (CE) n.º 282/2008 relativo aos materiais e objectos de plástico reciclado destinados a entrar em contacto com os alimentos e que altera o Regulamento (CE) n.º 2023/2006
+#### B. Requisitos mínimos para um sistema de garantia da qualidade a utilizar em instalações de reciclagem onde o plástico reciclado é fabricado em conformidade com o Regulamento (UE) 2022/1616
 
-1. O sistema de garantia da qualidade implementado pelo reciclador deve dar garantias suficientes de que o processo de reciclagem assegura que o plástico reciclado respeita os requisitos constantes da autorização.
+1. O sistema de garantia da qualidade implementado pelo reciclador deve proporcionar uma confiança adequada na capacidade de todas as operações de reciclagem realizadas na instalação, a fim de assegurar que o plástico reciclado cumpre os requisitos estabelecidos no Regulamento (UE) 2022/1616.
 
 2. Todos os elementos, requisitos e disposições adoptados pelo reciclador para o seu sistema de garantia da qualidade devem ser documentados de modo sistemático e ordenado, sob a forma de declarações de princípios e de procedimentos escritos.
 
@@ -16,4 +16,8 @@ e) Os testes e protocolos de análises ou quaisquer outras provas científicas q
 
 f) Os documentos de registo adoptados..
 
----
+3. O sistema de garantia de qualidade implementado pelo reciclador deve incluir operações específicas no processo de reciclagem, «fases de avaliação da qualidade», nas quais o reciclador deve avaliar a qualidade de cada lote de material diretamente proveniente de uma fase de fabrico.
+
+— se os limites críticos aplicáveis referidos no ponto 2, alínea c), foram cumpridos em cada operação unitária que faça parte da fase de fabrico, e
+
+— se a qualidade do material resultante cumpre os critérios predefinidos, utilizando os ensaios, os protocolos e as provas referidos no ponto 2, alínea e), aplicáveis à fase de fabrico.

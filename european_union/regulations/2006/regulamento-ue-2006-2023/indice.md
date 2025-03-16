@@ -24,8 +24,6 @@
 
 [A. Tintas de impressão.](anexo/a-tintas-de-impressao.md)
 
-[B. Sistema de garantia da qualidade para processos de reciclagem de plástico abrangidos pelo Regulamento (CE) n.º 282/2008 relativo aos materiais e objectos de plástico reciclado destinados a entrar em contacto com os alimentos e que altera o Regulamento (CE) n.º 2023/2006](anexo/b-sistema-de-garantia-da-qualidade-para-processos-de-recicla.md)
+[B. Requisitos mínimos para um sistema de garantia da qualidade a utilizar em instalações de reciclagem onde o plástico reciclado é fabricado em conformidade com o Regulamento (UE) 2022/1616](anexo/b-requisitos-minimos-para-um-sistema-de-garantia-da-qualidad.md)
 
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/bd43ac2a-8525-46da-b789-9516e030a290.0018.03/DOC_1#src.E0001)) JO L 338 de 13.11.2004, p. 4.
+[C. Reprocessamento de plásticos abrangidos pelo âmbito de aplicação do Regulamento (UE) n.º 10/2011](anexo/c-reprocessamento-de-plasticos-abrangidos-pelo-ambito-de-apl.md)
