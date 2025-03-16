@@ -2,4 +2,4 @@
 
 1. A presente directiva refere-se a suplementos alimentares comercializados como géneros alimentícios e apresentados como tais. Estes produtos são postos à disposição do consumidor final unicamente sob forma pré-embalada.
 
-2. A presente directiva não se aplica aos medicamentos tal como definidos na Directiva 2001/83/CE do Conselho, de 6 de Novembro de 2001, relativa aos medicamentos para uso humano ([^1^](http://publications.europa.eu/resource/cellar/00a50b04-5439-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0001)).
+2. A presente directiva não se aplica aos medicamentos tal como definidos na Directiva 2001/83/CE do Conselho, de 6 de Novembro de 2001, relativa aos medicamentos para uso humano ([^1^](http://publications.europa.eu/resource/cellar/058693ec-146a-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0001)).
