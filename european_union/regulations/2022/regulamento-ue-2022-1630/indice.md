@@ -20,17 +20,21 @@
 
 ### Listas de áreas demarcadas para confinamento referidas no artigo 2.º
 
-[1. Croácia](anexo-i/1-croacia.md)
+[1. Áustria](anexo-i/1-austria.md)
 
-[2. Hungria](anexo-i/2-hungria.md)
+[2. Croácia](anexo-i/2-croacia.md)
 
-[3. Itália](anexo-i/3-italia.md)
+[3. França](anexo-i/3-franca.md)
 
-[4. Portugal](anexo-i/4-portugal.md)
+[4. Hungria](anexo-i/4-hungria.md)
 
-[5. Eslovénia](anexo-i/5-eslovenia.md)
+[5. Itália](anexo-i/5-italia.md)
 
-[6. Espanha](anexo-i/6-espanha.md)
+[6. Portugal](anexo-i/6-portugal.md)
+
+[7. Eslovénia](anexo-i/7-eslovenia.md)
+
+[8. Espanha](anexo-i/8-espanha.md)
 
 ## ANEXO II
 
@@ -50,4 +54,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8b74e9db-7021-11ed-9887-01aa75ed71a1.0001.02/DOC_1#src.E0001)) *Pest survey card on flavescence dorée phytoplasma and its vector* Scaphoideus titanus (não traduzido para português). Publicação de apoio da EFSA 2020:EN-1909. 36 pp. doi:10.2903/sp.efsa.2020.EN-1909.
+> ([^1^](http://publications.europa.eu/resource/cellar/7b109372-0f1c-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#src.E0001)) *Pest survey card on flavescence dorée phytoplasma and its vector* Scaphoideus titanus (não traduzido para português). Publicação de apoio da EFSA 2020:EN-1909. 36 pp. doi:10.2903/sp.efsa.2020.EN-1909.
