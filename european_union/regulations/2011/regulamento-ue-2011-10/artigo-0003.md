@@ -30,7 +30,7 @@ b) Uma substância macromolecular natural ou sintética utilizada no fabrico de 
 
 c) Uma substância utilizada para modificar macromoléculas existentes, naturais ou sintéticas;
 
-7. «Aditivo», uma substância que é intencionalmente adicionada aos plásticos para atingir um efeito físico ou químico durante a transformação do plástico ou no material ou objecto final; destina-se a estar presente no material ou objecto final;
+7. «Aditivo», uma substância que é intencionalmente adicionada ao plástico para obter um efeito físico ou químico durante a transformação do plástico ou no material ou objeto final e que se destina a estar presente no material ou objeto final, incluindo substâncias num estado sólido cuja superfície se ligue aos polímeros que constituem o plástico.
 
 8. «Adjuvante de polimerização», qualquer substância utilizada para proporcionar um meio adequado para o fabrico de polímeros ou de plásticos; pode estar presente no material ou objecto final mas não se destina nem a estar presente nem a exercer qualquer efeito físico ou químico nesse material ou objecto;
 
@@ -54,4 +54,8 @@ c) Uma substância utilizada para modificar macromoléculas existentes, naturais
 
 18. «Especificação», composição de uma substância, critérios de pureza que se lhe aplicam, características físico-químicas da substância, pormenores relativos ao seu processo de fabrico ou informações complementares sobre a expressão dos limites de migração;
 
-19. «Enchimento a quente», o enchimento de qualquer objeto com um alimento cuja temperatura não excede 100 °C no momento do enchimento, após o qual o alimento arrefece até atingir uma temperatura de 50 °C ou inferior num período de 60 minutos, ou até atingir uma temperatura de 30 °C ou inferior num período de 150 minutos.
+19. «Enchimento a quente», o enchimento de qualquer objeto com um alimento cuja temperatura não excede 100 °C no momento do enchimento, após o qual o alimento arrefece até atingir uma temperatura de 50 °C ou inferior num período de 60 minutos, ou até atingir uma temperatura de 30 °C ou inferior num período de 150 minutos;
+
+20. «Reprocessamento do plástico», a refusão, mistura, reação ou outra transformação de materiais plásticos que resultam como subprodutos de uma operação de fabrico intermédia ou final no fabrico de materiais e objetos de matéria plástica, isoladamente ou em combinação com material proveniente de outras operações de fabrico, aplicando, se necessário, transferências e operações para possibilitar novamente a utilização desses subprodutos;
+
+21. «Substância UVCB», uma substância de composição desconhecida ou variável, produtos de reação complexos ou materiais de origem biológica ou outra origem natural.

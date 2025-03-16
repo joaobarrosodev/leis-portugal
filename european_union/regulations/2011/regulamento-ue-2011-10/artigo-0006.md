@@ -1,8 +1,8 @@
 ###### Artigo 6.º — Derrogações para substâncias não incluídas na lista da União
 
-1. Em derrogação ao disposto no artigo 5.º, podem usar-se como adjuvantes de polimerização substâncias que não constem da lista da União no fabrico de camadas de plástico em materiais e objectos de matéria plástica, nos termos das legislações nacionais.
+1. Em derrogação ao disposto no artigo 5.º, podem usar-se como adjuvantes de polimerização substâncias que não constem da lista da União no fabrico de materiais e objetos de matéria plástica, nos termos das legislações nacionais.
 
-2. Em derrogação ao disposto no artigo 5.º, podem usar-se corantes e solventes no fabrico de camadas de plástico em materiais e objectos de matéria plástica, nos termos das legislações nacionais.
+2. Em derrogação ao disposto no artigo 5.º, podem usar-se corantes e solventes no fabrico de materiais e objetos de matéria plástica, nos termos das legislações nacionais.
 
 3.
 
@@ -18,12 +18,12 @@ d) Quando utilizados como monómeros ou outras substâncias iniciadoras, pré-po
 
 4.
 
-As substâncias indicadas a seguir, não incluídas na lista da União, podem estar presentes nas camadas de plástico dos materiais e objectos de matéria plástica:
+As substâncias indicadas a seguir, não incluídas na lista da União, podem estar presentes nos materiais e objetos de matéria plástica:
 
 a) Substâncias não intencionalmente adicionadas;
 
 b) Auxiliares de polimerização.
 
-5. Em derrogação ao disposto no artigo 5.º, os aditivos não incluídos na lista da União podem continuar a ser usados, nos termos das legislações nacionais, após 1 de Janeiro de 2010, até que seja tomada uma decisão para os incluir, ou não, na lista da União, desde que constem da lista provisória referida no artigo 7.º.
+5. Em derrogação do artigo 5.º, as substâncias com função biocida utilizadas em produtos biocidas que podem ser disponibilizados no mercado da União em conformidade com o Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0003)) para o tipo de produtos 4 para utilizações que abranjam a incorporação em materiais e objetos de matéria plástica que podem entrar em contacto com os alimentos podem ser utilizadas como aditivos no fabrico de materiais e objetos de matéria plástica.
 
 6. Em derrogação do disposto no artigo 5.º, o 2,2-bis(4-hidroxifenil)propano («bisfenol A» ou «BPA») (n.º CAS 80-05-7) e outros bisfenóis perigosos ou derivados perigosos de bisfenol, tal como definidos e abrangidos pelo âmbito de aplicação do Regulamento (UE) 2024/3190, só podem ser utilizados no fabrico de materiais e objetos de matéria plástica em conformidade com esse regulamento.

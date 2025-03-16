@@ -113,13 +113,16 @@ Para as categorias de alimentos em que, na subcoluna D2, a cruz é seguida de (*
 |  | B. Leite em pó, incluindo as fórmulas para lactentes (à base de leite em pó inteiro) |  |  |  |  |  | X |
 | 07.02 | Leite fermentado, tal como o iogurte, o leitelho e produtos similares |  | X(*) |  | X |  |  |
 | 07.03 | Natas e natas ácidas |  | X(*) |  | X |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32025R0351) |  |  |  |  |  |  |  |
 | 07.04 | Queijos: |  |  |  |  |  |  |
-|  | A. Inteiros, com crosta não comestível |  |  |  |  |  | X |
-|  | B. Queijo natural, sem crosta ou com crosta comestível (Gouda, Camembert e semelhantes) e queijo para fundir |  |  |  |  | X/3(**) |  |
-|  | C. Queijo transformado (queijo de pasta mole, queijo *cottage* e semelhantes) |  | X(*) |  | X |  |  |
-|  | D. Queijo em conserva: |  |  |  |  |  |  |
-|  | I. Em meio oleoso | X |  |  |  | X |  |
-|  | II. Em meio aquoso (feta, mozarela e semelhantes) |  | X(*) |  | X |  |  |
+|  | A. Queijos inteiros, com crosta não comestível |  |  |  |  |  | X |
+|  | B. Queijos de pasta mole não curados (queijo fresco), por exemplo, queijo *cottage*, *quark*, *ricotta*, queijo creme, *fromage frais* e queijos semelhantes |  | X (*) |  | X |  |  |
+|  | C. Queijos curados de pasta mole, firme ou dura, fatiados ou inteiros com crosta comestível, por exemplo, Gouda, Cheddar, Gruyère, parmesão, Stilton, Tallegio, Beaufort, Tomino, Brie, Camembert e queijos semelhantes |  |  |  |  | X/3 |  |
+|  | D. Queijo transformado, por exemplo, triângulos, cremes para barrar e fatias |  |  |  |  | X/3 |  |
+|  | E. Queijo salgado ou fresco em meio líquido, por exemplo, feta e mozarela: |  |  |  |  |  |  |
+|  | I. Em meio oleoso |  |  |  |  | X |  |
+|  | II. Em meio aquoso |  | X (*) |  | X |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |
 | 08 | **Produtos diversos** |  |  |  |  |  |  |
 | 08.01 | Vinagre |  | X |  |  |  |  |
 | 08.02 | Alimentos fritos ou assados: |  |  |  |  |  |  |

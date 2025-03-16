@@ -57,15 +57,15 @@ Mais de 30 dias Ver condições específicas
 | 20 °C < T ≤ 40 °C | 40 °C |
 | 40 °C < T ≤ 70 °C | 70 °C |
 | 70 °C < T ≤ 100 °C | 100 °C ou temperatura de refluxo |
-| 100 °C < T ≤ 121 °C | 121 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
-| 121 °C < T ≤ 130 °C | 130 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
-| 130 °C < T ≤ 150 °C | 150 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
-| 150 °C < T < 175 °C | 175 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
-| 175 °C < T ≤ 200 °C | 200 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
-| T > 200 °C | 225 °C [(^*1^)](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0018) |
+| 100 °C < T ≤ 121 °C | 121 °C [(^*1^)](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023) |
+| 121 °C < T ≤ 130 °C | 130 °C [(^*1^)](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023) |
+| 130 °C < T ≤ 150 °C | 150 °C [(^*1^)](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023) |
+| 150 °C < T < 175 °C | 175 °C [(^*1^)](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023) |
+| 175 °C < T ≤ 200 °C | 200 °C [(^*1^)](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023) |
+| T > 200 °C | 225 °C [(^*1^)](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023) |
 | (^*1^) Esta temperatura só deve ser utilizada para os simuladores alimentares D2 e E. Para aplicações em que o material é aquecido sob pressão, pode testar-se a migração sob pressão à temperatura relevante. No caso dos simuladores alimentares A, B, C e D1, o ensaio pode ser substituído por um ensaio a 100 °C ou à temperatura de refluxo durante um período quatro vezes superior ao selecionado de acordo com as condições constantes do quadro 1. |  |
 
-No caso de tempos de contacto superiores a 30 dias (longo prazo) a uma temperatura igual ou inferior à temperatura ambiente, a amostra deve ser submetida a um ensaio acelerado a temperatura elevada, durante um máximo de 10 dias a 60 °C ([^7^](http://publications.europa.eu/resource/cellar/45b37b62-ee41-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0019)).
+No caso de tempos de contacto superiores a 30 dias (longo prazo) a uma temperatura igual ou inferior à temperatura ambiente, a amostra deve ser submetida a um ensaio acelerado a temperatura elevada, durante um máximo de 10 dias a 60 °C ([^12^](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0024)).
 
 a) Um ensaio de 10 dias a 20 °C cobre todos os tempos de armazenagem em condições de congelação. Este ensaio pode incluir os processos de congelamento e descongelamento se a rotulagem ou outras instruções assegurarem que não é ultrapassada uma temperatura de 20 °C e que o período total a uma temperatura superior a – 15 °C não excede 1 dia, no total, durante a utilização pretendida previsível do material ou objeto.
 
@@ -83,14 +83,28 @@ Se um material ou objeto se destinar a diferentes aplicações que abranjam comb
 
 Se o material ou objecto se destinar a uma aplicação em contacto com alimentos em que é sucessivamente submetido a duas ou mais combinações tempo/temperatura, os ensaios de migração devem ser efectuados submetendo a amostra, sucessivamente, a todas as condições previsíveis mais desfavoráveis que lhe sejam aplicáveis, utilizando para o efeito a mesma porção do simulador alimentar.
 
-Se o material ou objeto se destinar a entrar em contacto com alimentos de forma repetida, os ensaios de migração devem realizar-se três vezes com a mesma amostra, utilizando, de cada vez, uma nova porção de simulador alimentar. A migração específica no segundo ensaio não deve exceder o nível observado no primeiro ensaio e a migração específica no terceiro ensaio não deve exceder o nível observado no segundo ensaio.
+Se o material ou objeto se destinar a entrar em contacto com alimentos de forma repetida, o ensaio de migração deve realizar-se três vezes com a mesma amostra, utilizando, de cada vez, uma nova porção de simulador alimentar. A conformidade do material ou objeto deve ser então verificada com base no nível de migração específica observado no terceiro ensaio de migração e com base na estabilidade do material ou objeto. A migração específica observada no segundo ensaio de migração não deve exceder o nível observado no primeiro ensaio, e a migração específica no terceiro ensaio não deve exceder o nível observado no segundo ensaio.
 
-A conformidade do material ou objeto deve ser verificada com base no nível de migração detetado no terceiro ensaio e na estabilidade do material ou objeto do primeiro ao terceiro ensaio de migração. A estabilidade do material deve ser considerada insuficiente se a migração observada estiver acima do nível de deteção em qualquer um dos três ensaios de migração e aumentar do primeiro ao terceiro ensaio de migração. Em caso de estabilidade insuficiente, a conformidade do material não deve ser determinada mesmo se o limite de migração específica não for excedido em nenhum dos três ensaios.
+Para efeitos do primeiro parágrafo, a amostra é considerada não conforme se:
 
-Todavia, se existirem provas científicas concludentes de que o nível de migração diminui no segundo e terceiro ensaios e se os limites de migração não forem excedidos no primeiro ensaio, não é necessário mais nenhum ensaio.
+em que *mc,* 1, *mc,* 2, e *mc,* 3 são, respetivamente, o *mc* do primeiro, segundo e terceiro ensaios de migração realizados em conformidade com o primeiro parágrafo.
 
-Independentemente das regras acima referidas, um material ou objeto nunca deve ser considerado conforme com o presente regulamento se no primeiro ensaio for detetada uma substância cuja migração ou libertação em quantidades detetáveis seja proibida nos termos do artigo 11.º, n.º 4.
+A conformidade com o LME e a regra de estabilidade devem ser avaliadas aplicando os seguintes critérios:
 
-No termo do tempo de contacto prescrito, analisa-se a migração específica para o alimento ou o simulador alimentar utilizando um método analítico conforme aos requisitos do artigo 11.º do Regulamento (CE) n.º 882/2004.
+— SE (*mc,* 3 – LME)/[(u(*mc,* 3)] > 1,64, então o valor da terceira migração ultrapassa o LME,
+
+— SE (*mc,* 2 – *mc,* 1)/[(u(*mc,* 2) + u(*mc,* 1)] > 1,64, então o valor da primeira migração é inferior ao da segunda,
+
+— SE (*mc,* 3 – *mc,* 2)/[(u(*mc,* 3) + u(*mc,* 2)] > 1,64, então o valor da segunda migração é inferior ao da terceira,
+
+— SE (*mc,* 3 – *mc,* 1)/[(u(*mc,* 3) + u(*mc,* 1)] > 1,64, então o valor da primeira migração é inferior ao da terceira.
+
+Caso o *mc* seja inferior a RL × LME, o *mc* deve ser considerado igual a RL × LME. Este *mc* deve ser utilizado na determinação da incerteza-padrão de medição correspondente ao *mc* e para a avaliação da conformidade com os critérios de desempenho estabelecidos no presente ponto.
+
+No entanto, se existirem provas científicas de que o nível de migração específica não está a aumentar, tal como descrito no segundo parágrafo *supra,* no decurso dos segundo e terceiro ensaios de migração e se o LME não for excedido durante o primeiro ensaio de migração, o material ou objeto é considerado conforme com o LME estabelecido no presente regulamento.
+
+Independentemente das regras acima referidas, um material ou objeto nunca deve ser considerado conforme com o presente regulamento se em qualquer dos ensaios de migração for detetada uma substância cuja migração ou libertação em quantidades detetáveis seja proibida nos termos do artigo 11.º, n.º 4, do presente regulamento.
+
+No termo do tempo de contacto prescrito, analisa-se a migração específica para o alimento ou o simulador alimentar utilizando um método analítico conforme aos critérios de desempenho aplicáveis estabelecidos no presente anexo.
 
 No caso das substâncias que são instáveis nos alimentos ou nos simuladores alimentares ou para as quais não está disponível qualquer método analítico adequado, indica-se no anexo I que a verificação da conformidade se deve efectuar mediante a verificação da quantidade residual por 6 dm^2^ de superfície de contacto. No caso dos materiais e objectos com capacidade entre 500 ml e 10 l aplica-se a superfície de contacto real. No caso dos materiais e objectos com capacidade inferior 500 ml ou superior a 10 l assim como dos objectos para os quais seja impraticável calcular a superfície de contacto real, assume-se que a superfície de contacto é de 6 dm^2^ por kg de alimento.
