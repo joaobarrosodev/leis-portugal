@@ -2,7 +2,7 @@ Resolução do Conselho de Ministros n.º 46-B/2021
 
 Sumário: Cria a Estrutura de Missão «Recuperar Portugal».
 
-1 - Criar a Estrutura de Missão «Recuperar Portugal», adiante designada por «Recuperar Portugal», enquanto entidade responsável pela coordenação técnica e pela coordenação de gestão da execução do Plano de Recuperação e Resiliência (PRR).
+1 - Criar a Estrutura de Missão ‘Recuperar Portugal’, adiante designada por ‘Recuperar Portugal’, enquanto entidade responsável pela coordenação técnica e pela coordenação de gestão da execução do Plano de Recuperação e Resiliência (PRR), bem como pela coordenação da execução e acompanhamento de investimentos cujo financiamento tenha tido origem no PRR e tenha sido objeto de reprogramação.
 
 2 - Determinar que a «Recuperar Portugal» fica na dependência do membro do Governo responsável pela área do planeamento, com possibilidade de delegação.
 
@@ -32,9 +32,9 @@ h) Implementar um sistema de gestão e controlo interno, suportado em modelos ad
 
 i) Adotar medidas antifraude eficazes e proporcionais, tendo em conta os riscos identificados;
 
-j) Praticar todos os atos necessários à prossecução da missão que lhe é conferida e à concretização dos objetivos fixados, bem como o exercício das competências que lhe venham a ser delegadas.
+j) Praticar todos os atos necessários à prossecução da missão que lhe é conferida e à concretização dos objetivos fixados, incluindo a coordenação da execução e acompanhamento de investimentos cujo financiamento tenha tido origem no PRR e tenha sido objeto de reprogramação, bem como o exercício das competências que lhe venham a ser delegadas.
 
-4 - Determinar que a ‘Recuperar Portugal’ é dirigida por um presidente, um vice-presidente e 4 coordenadores de equipas de projeto, podendo o presidente designar até 5 chefes de equipas das unidades de suporte e 13 chefes de núcleo.
+4 - Determinar que a ‘Recuperar Portugal’ é dirigida por 1 presidente, 1 vice-presidente e 4 coordenadores de equipas de projeto, podendo o presidente designar até 5 chefes de equipas das unidades de suporte e 14 chefes de núcleo.
 
 5 - Determinar que o presidente tem um estatuto remuneratório equivalente ao vencimento mensal de presidente de empresa do grupo B, de acordo com a tabela de remunerações dos gestores públicos aplicável, nos termos da Resolução do Conselho de Ministros n.º 16/2012, de 14 de fevereiro, acrescida das respetivas despesas de representação.
 
@@ -52,7 +52,7 @@ b) Um coordenador correspondente à equipa segregada de controlo interno.
 
 10 - Determinar que os coordenadores das equipas de projeto são equiparados, para efeitos remuneratórios e de competências, a cargo de direção superior de 2.º grau.
 
-11 - Estabelecer que a ‘Recuperar Portugal’ integra até 137 elementos, entre os quais os previstos no n.º 4, até 109 técnicos superiores e até 4 assistentes técnicos ou operacionais.
+11 - Estabelecer que a ‘Recuperar Portugal’ integra até 140 elementos, entre os quais os previstos no n.º 4, até 111 técnicos superiores e até 4 assistentes técnicos ou operacionais.
 
 12 - Determinar que, para além do disposto no número anterior, integram ainda a «Recuperar Portugal» os seguintes elementos com funções de apoio aos trabalhos da Comissão Nacional de Acompanhamento (CNA) prevista na alínea b) do artigo 3.º do Decreto-Lei n.º 29-B/2021, de 4 de maio:
 
@@ -100,16 +100,8 @@ b) Têm direito a ajudas de custo e de deslocação, nos termos previstos nas di
 
 26 - Determinar que a «Recuperar Portugal» apresenta um relatório final da atividade desenvolvida e dos resultados alcançados no término do seu mandato.
 
-27 - Estabelecer que o mandato da «Recuperar Portugal» tem duração até 31 de dezembro de 2026.
+27 - Estabelecer que o mandato da ‘Recuperar Portugal’ tem duração até 31 de dezembro de 2027, podendo ser prorrogado, mediante decisão fundamentada, por resolução do Conselho de Ministros, tendo em conta o grau de cumprimento dos objetivos da ‘Recuperar Portugal’, aferidos em função da apresentação do relatório final previsto no número anterior.
 
 28 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
 > Nota: [Resolução do Conselho de Ministros n.º 93/2022 - Diário da República n.º 201/2022, Série I de 2022-10-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718) produz efeitos a 1 de setembro de 2022, com exceção da alteração introduzida no n.º 25 da presente Resolução do conselho de Ministros, que produz efeitos a 28 de maio de 2022 e sem prejuízo dos atos praticados pela Agência para o Desenvolvimento e Coesão, I. P., no âmbito do apoio logístico à «Recuperar Portugal» até 19 de outubro de 2022.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 169/2021 - Diário da República n.º 239/2021, Série I de 2021-12-13](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2021-175780028), em vigor a partir de 2021-12-14
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 93/2022 - Diário da República n.º 201/2022, Série I de 2022-10-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718), em vigor a partir de 2022-10-19
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 183/2023 - Diário da República n.º 246/2023, Série I de 2023-12-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/183-2023-812826249), em vigor a partir de 2023-12-23
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 127/2024 - Diário da República n.º 184/2024, Série I de 2024-09-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/127-2024-888585881), em vigor a partir de 2024-09-24
