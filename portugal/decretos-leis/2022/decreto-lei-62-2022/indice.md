@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Área de intervenção](artigo-0003.md)
 
+[Artigo 3.º-A — Financiamento e regime de execução](artigo-0003-a.md)
+
 [Artigo 4.º — Gestão, exploração, manutenção e conservação das infraestruturas](artigo-0004.md)
 
 [Artigo 5.º — Expropriações por utilidade pública e constituição de servidões administrativas](artigo-0005.md)
@@ -30,6 +32,8 @@
 
 [Artigo 14.º — Medidas preventivas](artigo-0014.md)
 
-[Artigo 15.º — Entrada em vigor e vigência](artigo-0015.md)
+[Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 1 do artigo 3.º)](anexo/anexo.md)
