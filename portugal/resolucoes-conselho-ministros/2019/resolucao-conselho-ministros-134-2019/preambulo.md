@@ -18,7 +18,7 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012 de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, dos artigos 44.º a 46.º do Código do Procedimento Administrativo, dos artigos 36.º e 38.º e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, na sua redação atual, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a Administração Regional de Saúde do Alentejo, I. P. (ARS do Alentejo, I. P.), a realizar a despesa relativa à empreitada de obra pública para a construção do novo Hospital Central do Alentejo, até ao montante máximo de (euro) 204 790 586,10, a que acresce o IVA à taxa legal em vigor.
+1 - Autorizar a Administração Regional de Saúde do Alentejo, I. P. (ARS do Alentejo, I. P.), na entidade que lhe sucede após a sua extinção, a realizar a despesa relativa à empreitada de obra pública para a construção do novo hospital central do Alentejo, até ao montante máximo de € 236 890 001,65, a que acresce o IVA à taxa legal em vigor.
 
 2 - Determinar que os encargos com a despesa referida no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 
@@ -26,13 +26,15 @@ a) 2021: (euro) 120 543,66;
 
 b) 2022: (euro) 23 200 594,30;
 
-c) 2023: (euro) 157 011 126,07;
+c) 2023: € 29 422 684,98;
 
-d) 2024: (euro) 24 458 322,07.
+d) 2024: € 34 039 543,31;
+
+e) 2025: € 150 106 635,40.
 
 3 - Estabelecer que a importância fixada para cada ano económico pode ser acrescida do saldo apurado no ano que o antecede.
 
-4 - Determinar que os encargos financeiros decorrentes da presente resolução são suportados por verbas inscritas e a inscrever no orçamento da ARS do Alentejo, I. P.
+4 - Determinar que os encargos financeiros decorrentes da presente resolução são suportados por verbas do Programa Orçamental da Saúde.
 
 5 - Estabelecer que o montante fixado no n.º 1 é financiado em € 40 000 000,00 por fundos europeus.
 
@@ -45,5 +47,3 @@ d) 2024: (euro) 24 458 322,07.
 Presidência do Conselho de Ministros, 25 de julho de 2019. - Pelo Primeiro-Ministro, Augusto Ernesto Santos Silva, Ministro dos Negócios Estrangeiros.
 
 112510258
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 69/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/69-2023-215647914), em vigor a partir de 2023-07-15

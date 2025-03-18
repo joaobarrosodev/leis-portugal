@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2019-08-09 | Resolução do Conselho de Ministros n.º 134/2019 |
 | 2023-07-15 | Resolução do Conselho de Ministros n.º 69/2023 |
+| 2025-03-18 | Resolução do Conselho de Ministros n.º 48/2025 |
