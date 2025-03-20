@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-A garantia pessoal do Estado, referida no artigo anterior, pode ser concedida a instituições de crédito quando se encontrem reunidas, cumulativamente, as seguintes condições para a primeira transação de habitação própria e permanente:
+A garantia pessoal do Estado, referida no artigo anterior, pode ser concedida a instituições de crédito e a sociedades financeiras habilitadas a efetuar operações de crédito para aquisição de habitação em Portugal, quando se encontrem reunidas, cumulativamente, as seguintes condições para a primeira transação de habitação própria e permanente:
 
 a) O(s) mutuário(s) do contrato tenha(m) entre 18 e 35 anos de idade e domicílio fiscal em Portugal;
 
@@ -15,3 +15,5 @@ e) O valor da transação não exceda € 450 000,00;
 f) A garantia pessoal do Estado não ultrapasse 15 % do valor da transação do prédio urbano ou de fração autónoma de prédio urbano; e
 
 g) A garantia pessoal do Estado se destine a viabilizar que a instituição de crédito financie a totalidade do preço de transação do prédio urbano ou de fração autónoma de prédio urbano.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2025-911488701), em vigor a partir de 2025-03-20
