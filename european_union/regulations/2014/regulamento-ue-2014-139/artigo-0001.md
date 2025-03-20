@@ -18,7 +18,7 @@ f) As condições para a decisão de não autorizar as isenções referidas no a
 
 g) As condições em que as operações serão proibidas, limitadas ou sujeitas a determinadas condições por motivos de segurança operacional em conformidade com o anexo III;
 
-h) As condições e os procedimentos para a declaração a efetuar pelas organizações responsáveis pela prestação de serviços de gestão da placa de estacionamento dos aeródromos e para a respetiva supervisão, referidos no artigo 37.º, n.º 2, do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/16ffb240-cdee-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0001)), tal como definidos nos anexos II e III.
+h) As condições e os procedimentos para a declaração a efetuar pelas organizações responsáveis pela prestação de serviços de gestão da placa de estacionamento dos aeródromos e para a respetiva supervisão, referidos no artigo 37.º, n.º 2, do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0001)), tal como definidos nos anexos II e III.
 
 2. As autoridades competentes envolvidas na certificação e supervisão de aeródromos, operadores de aeródromos e prestadores de serviços de gestão da placa de estacionamento dos aeródromos devem cumprir os requisitos estabelecidos no anexo II.
 

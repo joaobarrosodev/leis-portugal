@@ -38,13 +38,13 @@ e) Se ela própria utilizar meios de conformidade alternativos para cumprir o di
 
 2) notificar imediatamente a Agência.
 
-a) Em caso de dificuldades significativas com a aplicação do Regulamento (CE) n.º 216/2008 e com as suas regras de execução, a autoridade competente deve notificar imediatamente a Agência.
+a) Se a autoridade competente tiver conhecimento de quaisquer problemas significativos com a aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0002)) e dos seus atos delegados e de execução, deve notificar a Agência sem demora injustificada e, em qualquer caso, no prazo de 30 dias a contar do momento em que tomou conhecimento desses problemas significativos.
 
-b) A autoridade competente deve fornecer à Agência as informações pertinentes do ponto de vista da segurança operacional que constam dos relatórios de ocorrências anteriores.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0003)) e nos atos delegados e de execução adotados com base nesses atos, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes de relatórios de ocorrências carregados na base de dados nacional por força do artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
-a) A autoridade competente implementa um sistema para recolher, analisar e divulgar adequadamente todas as informações de segurança, em conformidade com o Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/16ffb240-cdee-11ed-a05c-01aa75ed71a1.0019.02/DOC_1#E0002)).
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e dos seus atos delegados e de execução, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
-b) A Agência implementa um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança operacional e fornece sem demora aos Estados-Membros e à Comissão todas as informações, incluindo as recomendações formuladas ou as medidas corretivas a adotar, que se revelem necessárias para responder atempadamente a um problema de segurança operacional relacionado com aeródromos, operadores de aeródromos e prestadores de serviços de gestão da placa de estacionamento abrangidos pelo Regulamento (CE) n.º 216/2008 e pelas suas regras de execução.
+b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes em matéria de segurança que tenha recebido e fornecer sem demora à autoridade competente dos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, necessárias para dar resposta atempada a um problema de segurança relacionado com aeródromos, operadores de aeródromos e organizações responsáveis pela prestação de AMS abrangidos pelo Regulamento (UE) 2018/1139 e pelos atos delegados e de execução adotados com base nesses atos.
 
 c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma todas as medidas adequadas para resolver o problema de segurança, incluindo a emissão de diretivas de segurança operacional em conformidade com a secção ADR.AR.A.040.
 
