@@ -8,8 +8,16 @@ b) Provas de campeonatos nacionais de escalões etários inferiores ao do escal�
 
 2 - A comparticipação do Estado nos encargos com o policiamento de espetáculos desportivos é constituída pelas receitas previstas no diploma que regula a distribuição dos resultados líquidos dos jogos sociais explorados pela Santa Casa da Misericórdia de Lisboa.
 
-3 - As verbas referidas no número anterior são remetidas à Secretaria-Geral do Ministério da Administração Interna, que as transfere para as forças de segurança.
+3 - Em caso de insuficiência das receitas referidas no número anterior, a comparticipação do Estado nos encargos com o policiamento de espetáculos desportivos pode ainda ser constituída, na medida das disponibilidades financeiras da Secretaria-Geral do Ministério da Administração Interna, com recurso:
 
-4 - Os critérios de repartição das verbas referidas nos números anteriores são definidos por despacho dos membros do Governo responsáveis pelas áreas da administração interna e do desporto, ouvido o conselho técnico.
+a) Às verbas transferidas pela receita transferida para o Ministério da Administração Interna com origem no jogo online, nos termos do disposto na alínea e) do n.º 10 do artigo 90.º do Regime Jurídico de Jogos e Apostas Online, aprovado pelo Decreto-Lei n.º 66/2015, de 29 de abril;
+
+b) Às transferências da Autoridade de Supervisão de Seguros e Fundos de Pensões relativas aos certificados de responsabilidade civil automóvel, nos termos do artigo 5.º da Portaria n.º 403/86, de 26 de julho, alterada pela Portaria n.º 167/2013, de 30 de abril.
+
+4 - As verbas referidas nos n.os 2 e 3 são remetidas à Secretaria-Geral do Ministério da Administração Interna, que as transfere para as forças de segurança.
+
+5 - Os critérios de repartição das verbas referidas nos números anteriores são definidos por despacho dos membros do Governo responsáveis pelas áreas da administração interna e do desporto, ouvido o conselho técnico.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 25/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2025-911488702) O disposto no n.º 3 do presente artigo, com a redação conferida pelo Decreto-Lei n.º 25/2025, de 19 de março, produz efeitos no dia 1 de abril de 2025.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 25/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2025-911488702), em vigor a partir de 2025-03-20
