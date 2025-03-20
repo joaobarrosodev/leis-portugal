@@ -2,13 +2,13 @@
 
 1 - Os resultados líquidos da exploração dos jogos sociais previstos no artigo anterior são repartidos pelas entidades beneficiárias nos termos do presente artigo.
 
-2 - As verbas atribuídas ao Ministério da Administração Interna são repartidas do seguinte modo:
+2 - São atribuídos ao Ministério da Administração Interna 3,60 % do valor dos resultados líquidos de exploração de jogos sociais, sendo fixadas anualmente, nos termos da portaria emitida ao abrigo do disposto no artigo 6.º, as normas regulamentares necessárias à repartição anual das verbas, as percentagens afetas a cada área e a respetiva distribuição para áreas mais deficitárias ou estratégicas, desde que com observância das seguintes percentagens mínimas:
 
-a) 2,65 % para finalidades de proteção civil, emergência e socorro, nomeadamente apoio a associações de bombeiros voluntários;
+a) 2,50 % para finalidades de proteção civil, emergência e socorro, nomeadamente apoio a associações de bombeiros voluntários;
 
-b) 0,29 % para ações no domínio da sinistralidade rodoviária e da prevenção da criminalidade, designadamente em espaços turísticos, no interior do País e em zonas de risco, bem como para financiamento de iniciativas no domínio da prevenção dos riscos sociais, da vitimação e do sentimento de insegurança decorrentes da criminalidade;
+b) 0,20 % para ações no domínio da sinistralidade rodoviária e da prevenção da criminalidade, designadamente em espaços turísticos, no interior do País e em zonas de risco, bem como para financiamento de iniciativas no domínio da prevenção dos riscos sociais, da vitimação e do sentimento de insegurança decorrentes da criminalidade;
 
-c) 0,66 % para o policiamento de espetáculos desportivos.
+c) 0,60 % para o policiamento de espetáculos desportivos.
 
 3 - Constituem receitas do Estado 2,18 % dos resultados líquidos de exploração dos jogos sociais.
 
@@ -43,6 +43,8 @@ c) 8,87 % são transferidos para o Instituto Português do Desporto e Juventude,
 13 - As verbas afectas ao Ministério da Saúde são transferidas para a Administração Central do Sistema de Saúde, I. P.
 
 14 - A Santa Casa da Misericórdia de Lisboa envia às entidades beneficiárias um relatório trimestral referente aos resultados líquidos da exploração dos jogos sociais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 25/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2025-911488702), em vigor a partir de 2025-03-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2018 - Diário da República n.º 70/2018, Série I de 2018-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2018-115017488), em vigor a partir de 2018-04-15, produz efeitos a partir de 2018-01-01
 
