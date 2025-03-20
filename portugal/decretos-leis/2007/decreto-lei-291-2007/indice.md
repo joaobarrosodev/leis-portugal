@@ -2,11 +2,15 @@
 
 [Diploma](preambulo.md)
 
-## Título I — Objecto e alterações legislativas
+## Título I — Disposições gerais
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25
 
 ### Capítulo I — Objecto
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 1.º-A — Âmbito](artigo-0001-a.md)
 
 ### Capítulo II — Alterações legislativas
 
@@ -34,7 +38,7 @@
 
 [Artigo 11.º — Âmbito material](artigo-0011.md)
 
-[Artigo 12.º — Capital seguro para os contratos em geral](artigo-0012.md)
+[Artigo 12.º — Capital mínimo seguro](artigo-0012.md)
 
 [Artigo 13.º — Capital seguro para os contratos relativos a transportes colectivos e a provas desportivas](artigo-0013.md)
 
@@ -52,7 +56,11 @@
 
 [Artigo 19.º — Pagamento do prémio](artigo-0019.md)
 
-[Artigo 20.º — Certificado de tarifação](artigo-0020.md)
+[Artigo 20.º — Declaração de historial de sinistros](artigo-0020.md)
+
+[Artigo 20.º-A — Uso da declaração de historial de sinistros](artigo-0020-a.md)
+
+[Artigo 20.º-B — Regulamentação](artigo-0020-b.md)
 
 [Artigo 21.º — Alienação do veículo](artigo-0021.md)
 
@@ -65,6 +73,8 @@
 [Artigo 25.º — Indemnizações sob a forma de renda](artigo-0025.md)
 
 [Artigo 26.º — Acidentes de viação e de trabalho](artigo-0026.md)
+
+[Artigo 26.º-A — Acidentes com envolvimento de reboques](artigo-0026-a.md)
 
 [Artigo 27.º — Direito de regresso da empresa de seguros](artigo-0027.md)
 
@@ -108,7 +118,9 @@
 
 [Artigo 46.º — Comunicações e notificações](artigo-0046.md)
 
-### Capítulo IV — Garantia da reparação de danos na falta de seguro obrigatório
+### Capítulo IV — Garantia da reparação de danos
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25
 
 [Artigo 47.º — Fundo de Garantia Automóvel](artigo-0047.md)
 
@@ -124,6 +136,8 @@
 
 [Artigo 51.º — Limites especiais à responsabilidade do Fundo](artigo-0051.md)
 
+[Artigo 51.º-A — Limites especiais à responsabilidade do Fundo de Garantia Automóvel no caso de acidentes que envolvam reboques](artigo-0051-a.md)
+
 [Artigo 52.º — Exclusões](artigo-0052.md)
 
 [Artigo 53.º — Competências no âmbito do título ii](artigo-0053.md)
@@ -134,9 +148,43 @@
 
 [Artigo 55.º — Outros reembolsos](artigo-0055.md)
 
+[Artigo 55.º-A — Obrigação de reembolso do Fundo de Garantia Automóvel](artigo-0055-a.md)
+
 [Artigo 56.º — Dever de colaboração](artigo-0056.md)
 
 [Artigo 57.º — Sub-rogação e reembolsos do Fundo no âmbito do título ii](artigo-0057.md)
+
+##### Subsecção II-A — Proteção dos lesados relativamente a danos resultantes de acidentes que ocorreram no seu Estado-Membro de residência em caso de insolvência ou liquidação de empresa de seguros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-20
+
+##### Divisão I — Lesados em acidentes em que Portugal é o Estado-Membro de residência
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-20
+
+[Artigo 57.º-A — Acionamento do Fundo de Garantia Automóvel em caso de liquidação ou insolvência de empresa de seguros](artigo-0057-a.md)
+
+[Artigo 57.º-B — Publicidade e informação sobre o processo de insolvência ou de liquidação de uma empresa de seguros com sede em Portugal](artigo-0057-b.md)
+
+[Artigo 57.º-C — Processamento de pedidos de indemnização apresentados contra empresa de seguros com sede em Portugal](artigo-0057-c.md)
+
+[Artigo 57.º-D — Processamento de pedidos de indemnização apresentados contra empresa de seguros com sede noutro Estado-Membro](artigo-0057-d.md)
+
+##### Divisão II — Lesados em acidentes em que Portugal não é o Estado-Membro de residência
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-20
+
+[Artigo 57.º-E — Reembolso pelo Fundo de Garantia Automóvel em processo de insolvência ou de liquidação de uma empresa de seguros com sede em Portugal](artigo-0057-e.md)
+
+##### Divisão III — Disposições comuns
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-20
+
+[Artigo 57.º-F — Cooperação](artigo-0057-f.md)
+
+[Artigo 57.º-G — Sub-rogação](artigo-0057-g.md)
+
+[Artigo 57.º-H — Regulamentação](artigo-0057-h.md)
 
 #### Secção II — Gestão financeira
 
@@ -192,7 +240,19 @@
 
 [Artigo 75.º — Reembolso a organismo de indemnização de outro Estado membro](artigo-0075.md)
 
-## Título IV — Informação para a regularização de sinistros automóvel
+#### Secção III — Insolvência ou liquidação de empresa de seguros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-20
+
+[Artigo 75.º-A — Intervenção em caso de insolvência ou liquidação da empresa de seguros relativamente a acidentes que ocorram noutro Estado-Membro](artigo-0075-a.md)
+
+## Título IV — Informação sobre seguro automóvel
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25
+
+### Capítulo I — Informação para fiscalização do cumprimento da obrigação de seguro e para a regularização de sinistros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25
 
 [Artigo 76.º — Dados informativos de base](artigo-0076.md)
 
@@ -200,7 +260,15 @@
 
 [Artigo 78.º — Disponibilização dos dados informativos relativos à regularização de sinistros suscitadores de responsabilidade civil automóvel](artigo-0078.md)
 
+[Artigo 78.º-A — Colaboração internacional no domínio dos veículos objeto de exportação ou importação na União Europeia](artigo-0078-a.md)
+
 [Artigo 79.º — Tratamento de dados pessoais](artigo-0079.md)
+
+### Capítulo II — Informação para comparação na contratação de seguro
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25
+
+[Artigo 79.º-A — Ferramentas independentes de comparação](artigo-0079-a.md)
 
 ## Título V — Garantia e disposições finais
 
@@ -208,7 +276,7 @@
 
 [Artigo 80.º — Admissão à circulação](artigo-0080.md)
 
-[Artigo 81.º — Controlo da obrigação de seguro](artigo-0081.md)
+[Artigo 81.º — Fiscalização do cumprimento da obrigação de seguro](artigo-0081.md)
 
 [Artigo 82.º — Entidades fiscalizadoras](artigo-0082.md)
 

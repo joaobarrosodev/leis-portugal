@@ -12,4 +12,8 @@ d) A entrega às entidades fixadas para o efeito por despacho do Ministro da Adm
 
 e) Os valores despendidos por força dos contratos de resseguro celebrados nos termos do n.º 5 do artigo 47.º;
 
-f) Outros encargos relacionados com a gestão do Fundo, nomeadamente avisos e publicidade.
+f) Os valores despendidos por força de acordos internacionais ou decorrente da pertença a organizações internacionais no domínio da cooperação em matéria de sinistros;
+
+g) Outros encargos relacionados com a gestão do Fundo, nomeadamente avisos e publicidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25

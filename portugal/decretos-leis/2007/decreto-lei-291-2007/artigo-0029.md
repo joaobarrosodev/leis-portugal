@@ -34,6 +34,10 @@ d) (Revogada.)
 
 13 - A Autoridade de Supervisão de Seguros e Fundos de Pensões pode estabelecer, em norma regulamentar, as regras que sejam necessárias à operacionalização do disposto nos números anteriores.
 
+14 - O disposto no n.º 12 é aplicável aos documentos comprovativos do seguro referidos nas alíneas b) a d) do n.º 1 do artigo anterior, se emitidos nos termos do ordenamento jurídico respetivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2023 - Diário da República n.º 132/2023, Série I de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/lei/32-2023-215375650), em vigor a partir de 2023-07-11
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 96/2007 - Diário da República n.º 202/2007, Série I de 2007-10-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-2007-629136)

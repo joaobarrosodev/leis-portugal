@@ -15,3 +15,5 @@ O artigo 9.º-A do Decreto-Lei n.º 142/2000, de 15 de Julho, aditado pelo artig
 4 - ...
 
 5 - O disposto no presente artigo não se aplica aos seguros previstos nos n.os 3 e 4 do artigo 6.º do diploma do regime do sistema do seguro obrigatório de responsabilidade civil automóvel quando o veículo em causa não for propriedade das pessoas obrigadas aos tipos de seguro aí previstos.»
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 26/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872), em vigor a partir de 2025-03-25
