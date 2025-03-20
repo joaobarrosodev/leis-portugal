@@ -8,7 +8,7 @@ a) Os sujeitos passivos estabelecidos na Comunidade que efetuem vendas à distâ
 
 b) Os sujeitos passivos, independentemente de estarem ou não estabelecidos na Comunidade, que efetuem vendas à distância de bens importados de territórios terceiros ou de países terceiros e que sejam representados por um intermediário estabelecido na Comunidade;
 
-c) Os sujeitos passivos estabelecidos num país terceiro com o qual a União tenha celebrado um acordo de assistência mútua de alcance análogo ao da Diretiva 2010/24/UE do Conselho ([^21^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0022)) e do Regulamento (UE) n.º 904/2010 e que efetue vendas à distância de bens provenientes desse país terceiro.
+c) Os sujeitos passivos estabelecidos num país terceiro com o qual a União tenha celebrado um acordo de assistência mútua de alcance análogo ao da Diretiva 2010/24/UE do Conselho ([^24^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0025)) e do Regulamento (UE) n.º 904/2010 e que efetue vendas à distância de bens provenientes desse país terceiro.
 
 Esses sujeitos passivos aplicam o presente regime especial a todas as suas vendas à distância de bens importados de territórios terceiros ou de países terceiros.
 

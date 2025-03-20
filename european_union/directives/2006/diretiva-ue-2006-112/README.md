@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-07-01 | DIRETIVA (UE) 2019/2235 e mais 1 ato |
 | 2024-01-01 | DIRETIVA (UE) 2020/284 |
 | 2025-01-01 | DIRETIVA (UE) 2020/285 |
+| 2025-03-20 | DIRETIVA (UE) 2025/425 |

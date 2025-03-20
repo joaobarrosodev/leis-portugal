@@ -2,7 +2,7 @@
 
 Para efeitos da presente secção, entende-se por:
 
-1) «Prestador de serviços de pagamento», uma das categorias de prestadores de serviços de pagamento enumeradas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0019)) ou uma pessoa singular ou coletiva que beneficia de uma isenção nos termos do artigo 32.º da referida diretiva;
+1) «Prestador de serviços de pagamento», uma das categorias de prestadores de serviços de pagamento enumeradas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0022)) ou uma pessoa singular ou coletiva que beneficia de uma isenção nos termos do artigo 32.º da referida diretiva;
 
 2) «Serviço de pagamento», uma das atividades comerciais constantes do anexo I, pontos 3 a 6, da Diretiva (UE) 2015/2366;
 
@@ -18,6 +18,6 @@ Para efeitos da presente secção, entende-se por:
 
 8) «Conta de pagamento», uma «conta de pagamento» na aceção do artigo 4.º, ponto 12, da Diretiva (UE) 2015/2366;
 
-9) «IBAN», o «IBAN» na aceção do artigo 2.º, ponto 15, do Regulamento (UE) n.º 260/2012 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/9257fb07-bcb0-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0020));
+9) «IBAN», o «IBAN» na aceção do artigo 2.º, ponto 15, do Regulamento (UE) n.º 260/2012 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023));
 
 10) «BIC», o «BIC» na aceção do artigo 2.º, ponto 16, do Regulamento (UE) n.º 260/2012.
