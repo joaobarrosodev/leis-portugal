@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-08-06 | Despacho n.º 10109/2014 |
+| 2025-03-21 | Despacho n.º 3611/2025 e mais 1 ato |

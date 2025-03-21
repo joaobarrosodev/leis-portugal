@@ -28,25 +28,37 @@ c) Ambulâncias de Socorro (AS): cuja missão é assegurar a deslocação rápid
 
 d) Unidade Móvel de Intervenção Psicológica de Emergência (UMIPE), cuja missão é intervir no local da ocorrência com vítimas e familiares em situações potencialmente traumáticas, como acidentes de viação e outros, mortes inesperadas ou traumáticas, abuso ou violação física ou sexual, em emergências psicológicas e psiquiátricas com necessidade de negociar aceitação de ajuda, e ou situações que envolvam crianças ou outros dependentes, entre outras;
 
-e) Transporte regional do Doente Crítico (TrDC): cuja missão é assegurar o transporte secundário (inter-hospitalar) do doente crítico adulto agudo, apoiando as unidades do SNS que necessitem, em complementaridade e articulação com os meios decorrentes das unidades do SNS, nomeadamente dos Serviços de Urgência e Unidades de Cuidados Intensivos;
+e) (Revogada.)
 
-f) Serviço de Helitransporte de Emergência Médica (SHEM): cuja missão é o transporte rápido de uma equipa médica ao local da ocorrência, tendo por objetivo a estabilização pré-hospitalar e o respetivo acompanhamento e transporte à unidade hospitalar, bem como o suporte no tratamento e transporte secundário do doente crítico em complementaridade com o TrDC.
+> Revogado pelo/a [Despacho n.º 5058-D/2016](https://diariodarepublica.pt/dr/detalhe/despacho/5058-d-2016-74146383), publicado em 2016-04-13, com efeitos a partir de 2016-04-14.
+
+f) Serviço de Helitransporte de Emergência Médica (SHEM): cuja missão é o transporte rápido de uma equipa médica ao local da ocorrência, tendo por objetivo a estabilização pré-hospitalar e o respetivo acompanhamento e transporte à unidade hospitalar, bem como o suporte no tratamento e transporte secundário do doente crítico.
+
+g) Motociclos de Socorro (MS): cuja missão é a deslocação rápida ao local da ocorrência, com vista à avaliação e estabilização clínica inicial das vítimas de trauma ou de doença súbita e das grávidas e eventual preparação para o transporte, bem como o auxílio de outras equipas que se encontrem no local da ocorrência e à triagem primária em situações excecionais.
+
+> Aditado pelo/a [Despacho n.º 3611/2025](https://diariodarepublica.pt/dr/detalhe/despacho/3611-2025-911816958), publicado em 2025-03-21.
 
 2 - As ambulâncias de socorro estão fixadas em Postos de Emergência Médica (PEM) e Postos Reserva (PR) operados por entidades agentes de proteção civil e ou por elementos do SIEM, sendo tripuladas por elementos pertencentes às respetivas entidades, com formação específica em técnicas de emergência médica pré-hospitalar, definida e certificada pelo INEM.
 
-3 - Os Postos de Emergência Médica e Postos Reserva são regulados e financiados nos termos definidos por acordo entre o INEM, a Autoridade Nacional da Proteção Civil (ANPC) e representantes das entidades parceiros do SIEM, homologado pelos Ministérios das respetivas tutelas, constituindo-se através de protocolo de colaboração entre o INEM, e as referidas entidades operadoras.
+2-A - Os MS estão sedeados em Corpos de Bombeiros e Cruz Vermelha Portuguesa e são tripulados por um elemento pertencente à entidade operadora, com formação específica em técnicas de emergência médica pré-hospitalar, definida e certificada pelo INEM, I. P., que lhe atribui as competências necessárias para a prestação de cuidados de emergência médica sob supervisão do médico regulador do CODU.
+
+> Aditado pelo/a [Despacho n.º 3611/2025](https://diariodarepublica.pt/dr/detalhe/despacho/3611-2025-911816958), publicado em 2025-03-21.
+
+3 - Os protocolos a celebrar entre o INEM e as entidades parceiros do SIEM são regulados e financiados nos termos definidos por acordo entre o INEM e Liga dos Bombeiros Portugueses (LBP) e/ou Cruz Vermelha Portuguesa (CVP), homologados pelo ministério com a tutela da saúde, constituindo-se através de protocolo de colaboração com as entidades operadoras.
+
+> Alterado pelo/a [Despacho n.º 3611/2025](https://diariodarepublica.pt/dr/detalhe/despacho/3611-2025-911816958), publicado em 2025-03-21.
 
 4 - A AEM e o MEM são tripulados por Técnicos de Emergência, habilitados com formação adequada, devidamente homologada pelo INEM, que lhes atribui as competências necessárias para a prestação de cuidados de emergência médica pré-hospitalar sob supervisão do médico regulador do CODU.
 
 5 - A UMIPE é tripulada por um psicólogo com formação específica em intervenção psicológica em crise, com formação homologada pelo INEM, e por um Técnico de Emergência.
 
-6 - O TrDC, com modelo de funcionamento integrado nos CODU (Norte, Centro e Sul), é tripulado por um médico e um enfermeiro com formação específica e complementar em transporte do doente crítico, e um Técnico de Emergência.
+6 - (Revogado.)
 
 7 - O SHEM, com distribuição geográfica proposta pelo INEM e aprovada por despacho do membro do governo responsável pela área da saúde, integra uma equipa constituída por um médico e um enfermeiro com formação específica em doente crítico.
 
 8 - A constituição de Posto de Emergência Médica e Posto Reserva determina o cumprimento dos seguintes deveres para o INEM:
 
-a) Cedência de veículo e seu equipamento no caso dos Postos de Emergência Médica;
+> Alterado pelo/a [Despacho n.º 3611/2025](https://diariodarepublica.pt/dr/detalhe/despacho/3611-2025-911816958), publicado em 2025-03-21.
 
 b) Definição, certificação e garantia de formação específica;
 
@@ -80,7 +92,9 @@ f) Promoção da formação atualizada e a manutenção de competências dos seu
 
 a) As AEM são sediadas nas localidades com Serviços de Urgência Polivalente (SUP) e Serviços de Urgência Médico-Cirúrgica (SUMC);
 
-b) Os MEM são sediados nas localidades com SUP e SUMC, cuja demografia, acessibilidades e nível de ocorrências assim o justifiquem;
+b) Os MEM e os MS são sediados nas localidades com SUP e SUMC, cuja demografia, acessibilidades e nível de ocorrências assim o justifiquem;
+
+> Alterado pelo/a [Despacho n.º 3611/2025](https://diariodarepublica.pt/dr/detalhe/despacho/3611-2025-911816958), publicado em 2025-03-21.
 
 c) As ambulâncias de socorro constituídas como Postos de Emergência Médica são sediadas em todos os concelhos de Portugal continental.
 
