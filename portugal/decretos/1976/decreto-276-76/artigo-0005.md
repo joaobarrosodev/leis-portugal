@@ -9,3 +9,5 @@ b) Ordenar a demolição, remoção, abate ou inutilização dos obstáculos per
 c) Fiscalizar o cumprimento das disposições legais respeitantes à presente servidão;
 
 d) Aplicar, nos termos do artigo 24.º do Decreto-Lei n.º 597/73, as multas decorrentes das infracções verificadas.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 3/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2025-911089445), em vigor a partir de 2025-03-22

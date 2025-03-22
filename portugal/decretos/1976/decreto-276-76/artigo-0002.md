@@ -10,4 +10,6 @@ Joanne Henriette Dupuy Ollivier, residente na Avenida de João Crisóstomo, 7, 2
 
 b) A sul, nascente e poente: Jofrasa - Sociedade Imobiliária Joaquim Francisco dos Santos, S. A. R. L.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 3/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2025-911089445), em vigor a partir de 2025-03-22
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 9/79 - Diário da República n.º 75/1979, Série I de 1979-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-1979-382995), em vigor a partir de 1979-03-31

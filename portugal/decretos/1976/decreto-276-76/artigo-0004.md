@@ -23,3 +23,5 @@ a) As linhas aéreas de energia eléctrica só serão permitidas para tensão co
 b) Só poderá ser autorizada a implantação de qualquer obstáculo fixo ou móvel se o nível superior de tal obstáculo não ultrapassar a quota máxima de 170 m em relação ao nível do mar, adicionada de um décimo da distância entre o mesmo obstáculo e o limite exterior da zona primária.
 
 II) Na restante área da zona secundária até ao afastamento de 4000 m a contar dos limites do centro radioeléctrico só será permitida a montagem de linhas aéreas de energia eléctrica de tensão composta superior a 5 kV, desde que não prejudiquem o funcionamento do centro.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 3/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2025-911089445), em vigor a partir de 2025-03-22
