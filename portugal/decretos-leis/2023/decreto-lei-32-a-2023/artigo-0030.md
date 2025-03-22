@@ -4,7 +4,9 @@
 
 a) 1.ª prioridade: docentes de QZP e os docentes de quadro de AE/EnA com componente letiva inferior a oito horas;
 
-b) 2.ª prioridade: docentes de carreira vinculados a quadros de AE/EnA que pretendam exercer transitoriamente funções docentes noutro AE/EnA do continente.
+b) 2.ª prioridade: docentes de carreira vinculados a quadros de AE/EnA que pretendam exercer transitoriamente funções docentes noutro AE/EnA do continente;
+
+c) 3.ª prioridade: docentes a que se refere a alínea d) do n.º 1 do artigo 18.º
 
 2 - Para efeitos da alínea b) do número anterior, os docentes de carreira vinculados a AE/EnA das Regiões Autónomas são ordenados de acordo com a mesma prioridade aplicada aos docentes de carreira do continente nos respetivos regimes jurídicos de concurso, em condições de reciprocidade.
 
@@ -12,6 +14,12 @@ b) 2.ª prioridade: docentes de carreira vinculados a quadros de AE/EnA que pret
 
 4 - Os docentes referidos na alínea a) do n.º 1 que possuam qualificação profissional para grupo de recrutamento diferente daquele em que se encontram providos podem também manifestar preferências para esse grupo de recrutamento, desde que não existam, por colocar, outros docentes nele providos também candidatos à mobilidade interna na mesma prioridade que tenham manifestado a mesma preferência.
 
-5 - Os docentes referidos na alínea a) do n.º 1 que não se apresentem ao procedimento previsto na presente secção são sujeitos à aplicação do disposto no n.º 1 da alínea b) do artigo 18.º
+5 - Os docentes a que se referem as alíneas a) e c) do n.º 1 que não se apresentem ao procedimento previsto na presente secção são colocados administrativamente pela DGAE, consoante o caso:
+
+a) Em AE/EnA inserido na área geográfica do QZP em que o docente se encontra provido ou em AE/EnA inserido na área geográfica de um QZP limítrofe;
+
+b) Em AE/EnA diferente daquele em que o docente se encontra provido, inserido na área geográfica do respetivo QZP, ou em AE/EnA inserido na área geográfica de um QZP limítrofe.
 
 6 - As colocações de docentes de carreira referidos no n.º 1 caducam no final do ano escolar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

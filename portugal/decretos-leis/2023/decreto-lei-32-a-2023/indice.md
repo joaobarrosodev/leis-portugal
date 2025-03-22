@@ -78,6 +78,8 @@
 
 [Artigo 27.º — Conselho de Quadro de Zona Pedagógica](artigo-0027.md)
 
+[Artigo 27.º-A — Operacionalização da gestão local](artigo-0027-a.md)
+
 #### Secção III — Procedimentos de preenchimento de necessidades temporárias
 
 [Artigo 28.º — Procedimento de recolha de necessidades temporárias](artigo-0028.md)
@@ -113,6 +115,8 @@
 [Artigo 39.º — Objeto](artigo-0039.md)
 
 [Artigo 40.º — Abertura do procedimento e critérios de seleção](artigo-0040.md)
+
+[Artigo 40.º-A — Habilitação própria para a docência no procedimento de contratação de escola](artigo-0040-a.md)
 
 [Artigo 41.º — Documentos](artigo-0041.md)
 
@@ -163,6 +167,8 @@
 [Artigo 57.º — Norma revogatória](artigo-0057.md)
 
 [Artigo 58.º — Entrada em vigor](artigo-0058.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 8 do artigo 29.º)](anexo-i/anexo.md)
 

@@ -34,7 +34,7 @@ b) Para efeitos de desempate são utilizados os critérios previstos no n.º 2 d
 
 9 - Esgotada a possibilidade de colocação de docentes profissionalizados pode a escola, a título excecional, selecionar docentes com habilitação própria, seguindo os critérios de seleção identificados no n.º 7, substituindo a graduação profissional pela classificação académica, acrescida de 0,5 pontos por cada ano escolar completo, arredondada às milésimas, nos termos da subalínea iii) da alínea b) do n.º 1 do artigo 11.º
 
-10 - São critérios objetivos de seleção, a seguir obrigatoriamente, para os técnicos especializados para formação:
+10 - São critérios objetivos de seleção, a seguir obrigatoriamente, para os técnicos especializados para formação e para os técnicos especializados para o exercício de funções não docentes:
 
 a) A avaliação do portfólio com uma ponderação de 30 %;
 
@@ -54,6 +54,12 @@ c) Entrevista de avaliação de competências com uma ponderação de 35 %, apli
 
 16 - A apresentação é realizada nos AE/EnA até ao 2.º dia útil seguinte ao da comunicação da colocação.
 
-17 - O não cumprimento dos prazos referidos nos números anteriores determina a anulação da colocação e a aplicação do disposto na alínea c) do n.º 1 do artigo 18.º
+17 - A ausência de aceitação da colocação ou de apresentação do candidato, nos prazos previstos nos n.os 15 e 16, determina:
+
+a) Para os técnicos especializados para formação, a aplicação do disposto nas alíneas a) e c) do n.º 1 e no n.º 2 do artigo 18.º;
+
+b) Para os técnicos especializados para o exercício de funções não docentes, a anulação da colocação obtida.
 
 18 - Os candidatos colocados ao abrigo da contratação de escola que tenham sido opositores à reserva de recrutamento e cuja colocação caduque podem regressar ao concurso referido no artigo 37.º para efeitos de nova colocação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

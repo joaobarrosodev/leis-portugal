@@ -1,12 +1,14 @@
 ###### Artigo 9.º — Preferências
 
-1 - Sem prejuízo do disposto no artigo 31.º os candidatos manifestam as suas preferências, por ordem decrescente de prioridade, por códigos de AE/EnA e códigos de QZP.
+1 - Sem prejuízo do disposto no artigo 31.º os candidatos manifestam as suas preferências, por ordem decrescente de prioridade, por códigos de AE/EnA, de QZP e de concelho.
 
 2 - Na manifestação das suas preferências os candidatos devem indicar os códigos referidos nas alíneas seguintes, podendo alternar as preferências dessas alíneas ou conjugar as preferências contidas em cada uma delas:
 
 a) Códigos de AE/EnA;
 
-b) Códigos de QZP.
+b) Códigos de QZP;
+
+c) Códigos de concelho.
 
 3 - Considera-se que são opositores a todos os AE/EnA integrados no âmbito geográfico dos QZP quando os candidatos indicarem códigos de QZP, fazendo-se a colocação por ordem crescente do respetivo código de AE/EnA.
 
@@ -33,3 +35,5 @@ a) Contratos de trabalho em funções públicas com termo a 31 de agosto;
 b) Contratos de trabalho em funções públicas de duração temporária.
 
 10 - Para efeitos de contratação a termo resolutivo devem ainda os candidatos indicar a sua disponibilidade para colocação em horários compostos por serviço letivo a prestar em mais do que um AE/EnA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

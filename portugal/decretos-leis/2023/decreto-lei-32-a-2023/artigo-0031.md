@@ -4,4 +4,12 @@
 
 2 - Os docentes de carreira, a que se refere a alínea a) do n.º 1 do artigo anterior, manifestam as suas preferências para os AE/EnA da área geográfica do QZP a que se encontram vinculados ou onde se situa o AE/EnA a cujo quadro pertencem, consoante o caso.
 
-3 - Sem prejuízo das preferências manifestadas nos termos do n.º 1, considera-se que quando a candidatura não esgote a totalidade dos AE/EnA do âmbito geográfico dos QZP a que concorrem, determinadas em função do disposto no n.º 2, manifestam igual preferência por todos os restantes AE/EnA desses QZP, fazendo-se a colocação por ordem crescente de AE/EnA.
+3 - Sem prejuízo das preferências manifestadas nos termos dos números anteriores, considera-se que, no caso de a candidatura não esgotar a totalidade dos AE/EnA do âmbito geográfico dos QZP a que o docente concorre, este manifesta igual preferência por todos os restantes AE/EnA desses QZP, fazendo-se a colocação por ordem crescente de AE/EnA.
+
+4 - Sem prejuízo das preferências manifestadas nos termos dos números anteriores, os docentes de carreira a que se refere a alínea c) do n.º 1 do artigo anterior manifestam as suas preferências, consoante o caso:
+
+a) Para os AE/EnA inseridos na área geográfica do QZP em que o docente se encontra provido e para os AE/EnA inseridos na área geográfica de, pelo menos, um QZP limítrofe;
+
+b) Para os AE/EnA inseridos na área geográfica do QZP em que se encontra inserido o AE/EnA de provimento do docente e para os AE/EnA inseridos na área geográfica de, pelo menos, um QZP limítrofe.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

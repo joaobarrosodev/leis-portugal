@@ -10,6 +10,12 @@ b) As resultantes de uma não colocação na reserva de recrutamento, independen
 
 c) As resultantes de duas não aceitações, referentes ao mesmo horário, nas colocações da reserva de recrutamento.
 
-3 - Consideram-se ainda necessidades temporárias as necessidades de serviço a prestar por técnicos especializados para formação nas áreas de natureza profissional, tecnológica, vocacional ou artística dos ensinos básico e secundário que não se enquadrem nos grupos de recrutamento a que se refere o Decreto-Lei n.º 27/2006, de 10 de fevereiro, na sua redação atual.
+3 - Consideram-se, ainda, necessidades temporárias aquelas que tenham de ser satisfeitas por:
+
+a) Técnicos especializados para formação nas áreas de natureza profissional, tecnológica, vocacional ou artística dos ensinos básico e secundário que não se enquadrem nos grupos de recrutamento a que se refere o Decreto-Lei n.º 27/2006, de 10 de fevereiro, na sua redação atual;
+
+b) Técnicos especializados para o exercício de funções não docentes.
 
 4 - Aos docentes colocados ao abrigo da contratação de escola é aplicado o disposto no artigo 42.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

@@ -6,7 +6,7 @@
 
 3 - Na elaboração dos horários compostos, os diretores dos AE/EnA envolvidos devem ainda articular a distribuição de serviço com a componente não letiva de estabelecimento, designadamente o agendamento de reuniões.
 
-4 - Para efeitos de elaboração e completamento dos horários dos docentes a que se refere a alínea a) do n.º 1 do artigo 26.º, o estabelecimento de educação ou de ensino onde é prestado o serviço letivo complementar não pode distar mais de 30km do estabelecimento de educação e de ensino do AE/EnA onde o docente se encontra a exercer funções, salvo acordo expresso deste.
+4 - Para o efeito de elaboração e completamento dos horários dos docentes a que se refere a alínea a) do n.º 1 do artigo 26.º, a distância entre o estabelecimento de educação ou de ensino onde é prestado o serviço letivo complementar e o estabelecimento de educação ou de ensino em que o docente se encontra a exercer funções não pode ser superior a 15 km, contados por estrada, considerando o percurso mais próximo a utilizar, salvo acordo expresso do docente.
 
 5 - A atribuição de horário composto a docente de carreira determina a afetação de 150 minutos da componente não letiva de estabelecimento para trabalho individual, correspondendo a 75 minutos por cada AE/EnA onde o docente presta serviço.
 
@@ -14,6 +14,8 @@
 
 7 - O exercício de funções docentes nos termos dos números anteriores confere o direito a abono de ajudas de custo e transporte, nos termos legalmente previstos para os trabalhadores que exercem funções públicas.
 
-8 - Para efeitos de completamento de horários os Conselhos de QZP funcionam por secções compostas pelos diretores dos AE/EnA dos concelhos que constam do anexo i ao presente decreto-lei e do qual faz parte integrante.
+8 - (Revogado.)
 
 9 - Os docentes com contrato em funções públicas a termo resolutivo podem ser opositores a procedimento de contratação de escola para efeitos de completamento ou acumulação nos termos da legislação em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

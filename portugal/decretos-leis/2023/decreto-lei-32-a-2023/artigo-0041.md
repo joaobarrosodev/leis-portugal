@@ -10,6 +10,8 @@ c) Declaração do cumprimento das leis de vacinação obrigatória;
 
 d) Declaração de autorização de acesso ao registo criminal atualizado.
 
-2 - O candidato a técnico especializado para formação está dispensado da apresentação dos elementos referidos na alínea a) do número anterior, sendo obrigado a apresentar prova documental das habilitações aplicáveis ao seu domínio de especialização ou requisitos específicos que a entidade competente vier a definir.
+2 - Os candidatos a técnico especializado para formação e a técnico especializado para o exercício de funções não docentes estão dispensados da apresentação dos elementos referidos na alínea a) do número anterior, sendo obrigados a apresentar prova documental das habilitações aplicáveis ao seu domínio de especialização ou aos requisitos específicos que a entidade competente vier a definir.
 
 3 - Ao presente artigo é aplicável o disposto no n.º 4 do artigo 7.º, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

@@ -16,10 +16,14 @@
 
 8 - O regresso dos docentes contratados à reserva de recrutamento fica sujeito à indicação por parte do AE/EnA do fim da colocação e à manifestação de interesse dos candidatos em voltarem a ser contratados.
 
-9 - Os candidatos são informados da sua colocação através da publicitação de listas na página da Internet da DGAE.
+9 - Os docentes de carreira que regressem à reserva de recrutamento mantêm-se, até nova colocação, no AE/EnA da última colocação.
 
-10 - A aceitação da colocação pelo candidato faz-se por via de aplicação informática no prazo de 48 horas, correspondentes aos dois primeiros dias úteis após a publicitação da colocação.
+10 - Os candidatos são informados da sua colocação através da publicitação de listas na página da Internet da DGAE.
 
-11 - A apresentação do docente é feita até ao terceiro dia útil seguinte à data da publicitação da colocação.
+11 - A aceitação da colocação pelo candidato faz-se por via de aplicação informática no prazo de 48 horas, correspondentes aos dois primeiros dias úteis após a publicitação da colocação.
 
-12 - Na ausência de aceitação ou apresentação considera-se a colocação sem efeito, aplicando-se o disposto no artigo 18.º, com as necessárias adaptações.
+12 - A apresentação do docente é feita até ao terceiro dia útil seguinte à data da publicitação da colocação.
+
+13 - A ausência de aceitação da colocação ou de apresentação do docente, nos prazos previstos nos n.os 11 e 12, determina a aplicação do disposto nas alíneas a) e c) do n.º 1 e no n.º 2 do artigo 18.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22

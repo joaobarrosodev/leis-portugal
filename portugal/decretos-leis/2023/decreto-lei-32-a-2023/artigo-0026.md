@@ -14,4 +14,8 @@ b) Docentes com contrato de trabalho em funções públicas a termo resolutivo e
 
 5 - Os docentes de carreira com horário inferior a oito horas e os docentes contratados com horário incompleto podem manifestar disponibilidade para aceitação de serviço de outro AE/EnA pertencente ao mesmo QZP.
 
-6 - Os docentes referidos no n.º 1 que não se apresentem nos AE/EnA são sujeitos à aplicação do disposto nas alíneas a) e b) do n.º 1 do artigo 18.º
+6 - Aos docentes referidos na alínea a) do n.º 1 que não se apresentem nos AE/EnA é aplicável disposto nas alíneas a) e d) do n.º 1 e no n.º 4 do artigo 18.º.
+
+7 - Aos docentes referidos na alínea b) do n.º 1 que não se apresentem nos AE/EnA é aplicável o disposto nas alíneas a) e c) do n.º 1 e no n.º 2 do artigo 18.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430), em vigor a partir de 2025-03-22
