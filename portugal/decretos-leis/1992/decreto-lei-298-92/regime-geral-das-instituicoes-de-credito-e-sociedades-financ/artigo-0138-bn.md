@@ -2,11 +2,19 @@
 
 1 - As instituições de crédito comunicam ao Banco de Portugal as seguintes informações:
 
-a) O montante de fundos próprios que releva para o montante de fundos próprios e créditos elegíveis ao abrigo do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e, se aplicável, das alíneas c) e d) do n.º 1 do artigo 138.º-AR;
+a) O montante de fundos próprios que releva para o montante de fundos próprios e créditos
 
-b) O montante de créditos elegíveis que releva para o montante de fundos próprios e créditos elegíveis;
+elegíveis ao abrigo do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, e, se aplicável, das alíneas c) e d) do n.º 1 do artigo 138.º-AR;
 
-c) A expressão dos montantes referidos nas alíneas anteriores em conformidade com o n.º 2 do artigo 138.º-AO após as deduções previstas nos artigos 72.º-E a 72.º-J do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, se aplicável;
+b) O montante de créditos elegíveis que releva para o montante de fundos próprios e créditos
+
+elegíveis;
+
+c) A expressão dos montantes referidos nas alíneas anteriores em conformidade com o n.º 2 do
+
+artigo 138.º-AO após as deduções previstas nos artigos 72.º-E a 72.º-J do Regulamento (UE) n.º
+
+575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, se aplicável;
 
 d) O montante dos restantes créditos incluídos no âmbito da recapitalização interna;
 
@@ -26,8 +34,16 @@ b) Anualmente, no que respeita aos elementos referidos nas alíneas d) e e) do n
 
 3 - O Banco de Portugal pode definir uma periodicidade superior à prevista no número anterior para a comunicação dos elementos referidos no n.º 1.
 
-4 - O dever de comunicação dos elementos referidos na alínea d) do n.º 1 não é aplicável às instituições de crédito cujo montante de fundos próprios e créditos elegíveis seja equivalente, à data da comunicação, a 150 % do requisito mínimo de fundos próprios e créditos elegíveis que lhe tenha sido determinado, calculado nos termos das alíneas a) a c) do n.º 1.
+4 - O dever de comunicação dos elementos referidos na alínea d) do n.º 1 não é aplicável às
 
-5 - O disposto no presente artigo não é aplicável às instituições de crédito cujo plano de resolução preveja a sua entrada em liquidação.
+instituições de crédito cujo montante de fundos próprios e créditos elegíveis seja equivalente, à data da comunicação, a 150 % do requisito mínimo de fundos próprios e créditos elegíveis que lhe tenha sido determinado, calculado nos termos das alíneas a) a c) do n.º 1.
+
+5 - O disposto no presente artigo não é aplicável às entidades de liquidação, salvo se o Banco de Portugal tiver determinado, nos termos do n.º 4 do artigo 138.º-AO, o requisito referido no n.º 1 do artigo 138.º-AO38.
+
+6 - Para efeitos do número anterior, o Banco de Portugal determina e comunica à entidade de
+
+liquidação o conteúdo e a periodicidade dos deveres de comunicação, na medida do necessário para monitorizar o cumprimento do requisito determinado nos termos do n.º 4 do artigo 138.º-AO.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2025-911089429), em vigor a partir de 2025-03-22
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

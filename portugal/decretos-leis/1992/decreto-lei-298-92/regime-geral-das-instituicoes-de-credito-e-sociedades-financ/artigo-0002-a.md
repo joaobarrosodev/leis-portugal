@@ -76,17 +76,17 @@ iii) Caso nenhuma das instituições referidas no n.º 1 do artigo 132.º-D seja
 
 s) «Empresa de investimento», uma empresa que exerça e preste serviços e atividades de investimento, nos termos da legislação aplicável, e não seja uma instituição de crédito;
 
-t) «Entidade de resolução», as seguintes entidades:
+t) «Entidade de liquidação», uma pessoa coletiva estabelecida na União Europeia em relação à qual o plano de resolução de grupo ou, no caso de entidades que não fazem parte de um grupo, o plano de resolução prevê que a entidade seja liquidada ao abrigo de um processo normal de insolvência ou, no caso de uma entidade no seio de um grupo de resolução que não seja uma entidade de resolução, em relação à qual o plano de resolução de grupo não prevê o exercício dos poderes de redução ou de conversão;
+
+u) «Entidade de resolução», as seguintes entidades:
 
 i) Uma pessoa coletiva estabelecida em Portugal ou noutro Estado-Membro da União Europeia identificada no plano de resolução de grupo elaborado nos termos do disposto no artigo 138.º-AF como uma entidade à qual serão aplicadas medidas de resolução;
 
 ii) Uma instituição de crédito, uma empresa de investimento que exerça a atividade de negociação por conta própria ou a atividade de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia ou as entidades referidas nas alíneas a) a c) do n.º 2 do artigo 152.º, que não façam parte de um grupo sujeito a supervisão em base consolidada por parte de uma autoridade de supervisão de um Estado-Membro da União Europeia cujo plano de resolução elaborado nos termos do artigo 138.º-AE preveja a aplicação de medidas de resolução;
 
-u) «Estado-Membro de acolhimento» ou «país de acolhimento», o Estado-Membro da União Europeia no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham uma sucursal ou prestem serviços;
+v) «Estado-Membro de acolhimento» ou «país de acolhimento», o Estado-Membro da União Europeia no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham uma sucursal ou prestem serviços;
 
-v) «Estado-Membro de origem» ou «país de origem», o Estado-Membro da União Europeia no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenha sido autorizada;
-
-w) [Revogada.]
+w) «Estado-Membro de origem» ou «país de origem», o Estado-Membro da União Europeia no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenha sido autorizada;
 
 x) «Filial», a pessoa coletiva relativamente à qual outra pessoa coletiva, designada por empresa-mãe, se encontre numa relação de controlo ou sobre a qual o Banco de Portugal considere que a empresa-mãe exerça uma influência dominante, considerando-se ainda que a filial de uma filial é igualmente filial da empresa-mãe de que ambas dependem;
 
@@ -189,6 +189,8 @@ c) «Instituição de importância sistémica global estabelecida num país terc
 d) «Instrumentos de fundos próprios», os elementos de fundos próprios principais de nível 1, os instrumentos de fundos próprios adicionais de nível 1 e os instrumentos de fundos próprios de nível 2 da instituição de crédito.
 
 4 - As referências a filiais efetuadas nos títulos referidos no número anterior abrangem as instituições de crédito associadas de modo permanente a um organismo central, o próprio organismo central e as respetivas filiais, quando relevante para efeitos do cumprimento do requisito mínimo de fundos próprios e créditos elegíveis em base consolidada ao nível do grupo de resolução ao abrigo do disposto no artigo 138.º-AU com as devidas adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2025-911089429), em vigor a partir de 2025-03-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 

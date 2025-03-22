@@ -14,13 +14,21 @@ d) Ao Fundo de Garantia de Depósitos, ao Sistema de Indemnização aos Investid
 
 e) Às autoridades judiciárias, no âmbito de um processo penal;
 
-f) Às comissões parlamentares de inquérito da Assembleia da República, no estritamente necessário ao cumprimento do respetivo objeto, o qual inclua especificamente a investigação ou exame das ações das autoridades responsáveis pela supervisão das instituições de crédito ou pela legislação relativa a essa supervisão;
+f) Às comissões parlamentares de inquérito da Assembleia da República, no estritamente
+
+necessário ao cumprimento do respetivo objeto, o qual inclua especificamente a investigação ou
+
+exame das ações das autoridades responsáveis pela supervisão das instituições de crédito ou pela legislação relativa a essa supervisão;
 
 g) À administração tributária, no âmbito das suas atribuições;
 
-h) Quando exista outra disposição legal que expressamente limite o dever de segredo.
+h) Ao Organismo Europeu de Luta Antifraude, através da Inspeção-Geral de Finanças - Autoridade de Auditoria, na qualidade de serviço nacional de coordenação antifraude, nos termos e para os efeitos do disposto na alínea b) do primeiro parágrafo do n.º 3-A do artigo 7.º do Regulamento (UE, Euratom) n.º 883/2013, do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, na sua redação atual;
+
+i) Quando exista outra disposição legal que expressamente limite o dever de segredo.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2025-911089429), em vigor a partir de 2025-03-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/15-2019-119397717), em vigor a partir de 2019-02-13
 

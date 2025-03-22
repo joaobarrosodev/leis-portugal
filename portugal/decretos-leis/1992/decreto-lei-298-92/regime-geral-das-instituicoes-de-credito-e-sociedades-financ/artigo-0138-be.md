@@ -6,40 +6,76 @@ a) A entidade em causa e a entidade de resolução que pertence ao mesmo grupo d
 
 b) A entidade de resolução cumpre o seu requisito mínimo de fundos próprios e créditos elegíveis;
 
-c) Não existem, nem se prevê que existam, impedimentos significativos, de direito ou de facto, à célere transferência de fundos próprios ou ao reembolso de créditos pela entidade de resolução à entidade em causa após a determinação de que essa entidade preenche um dos requisitos referidos no n.º 2 do artigo 145.º-I, em especial quando tiverem sido aplicadas medidas de resolução à entidade de resolução;
+c) Não existem, nem se prevê que existam, impedimentos significativos, de direito ou de facto, à
 
-d) A entidade de resolução demonstra adequadamente ao Banco de Portugal que efetua uma gestão prudente da entidade em causa e declara, com a aprovação do Banco de Portugal, que garante os compromissos assumidos por aquela entidade, ou os riscos da entidade em causa não são significativos;
+célere transferência de fundos próprios ou ao reembolso de créditos pela entidade de resolução à entidade em causa após a determinação de que essa entidade preenche um dos requisitos referidos no n.º 2 do artigo 145.º-I, em especial quando tiverem sido aplicadas medidas de resolução à entidade de resolução;
 
-e) Os procedimentos de avaliação, de cálculo e de controlo de riscos da entidade de resolução abrangem a entidade em causa; e
+d) A entidade de resolução demonstra adequadamente ao Banco de Portugal que efetua uma
+
+gestão prudente da entidade em causa e declara, com a aprovação do Banco de Portugal, que garante os compromissos assumidos por aquela entidade, ou os riscos da entidade em causa não são significativos;
+
+e) Os procedimentos de avaliação, de cálculo e de controlo de riscos da entidade de resolução
+
+abrangem a entidade em causa; e
 
 f) A entidade de resolução é titular de mais de 50 % dos direitos de voto das ações representativas do capital social da entidade em causa ou tem o direito de nomear ou destituir a maioria dos membros do órgão de administração daquela entidade.
 
-2 - O Banco de Portugal pode ainda dispensar as entidades referidas no número anterior do cumprimento do requisito mínimo de fundos próprios e créditos elegíveis quando:
+2 - O Banco de Portugal pode ainda dispensar as entidades referidas no número anterior do
 
-a) A entidade em causa e a sua empresa-mãe estão estabelecidas em Portugal e pertencem ao mesmo grupo de resolução;
+cumprimento do requisito mínimo de fundos próprios e créditos elegíveis quando:
 
-b) A empresa-mãe cumpre o requisito mínimo de fundos próprios e créditos elegíveis em base consolidada;
+a) A entidade em causa e a sua empresa-mãe estão estabelecidas em Portugal e pertencem ao
 
-c) Não existem, nem se prevê que existam, impedimentos significativos, de direito ou de facto, à célere transferência de fundos próprios ou ao reembolso de créditos pela empresa-mãe à entidade em causa após a determinação de que essa entidade preenche um dos requisitos referidos no n.º 2 do artigo 145.º-I, em especial quando tiverem sido aplicadas medidas de resolução ou exercidos os poderes de redução ou de conversão previstos no artigo 145.º-I à empresa-mãe;
+mesmo grupo de resolução;
 
-d) A empresa-mãe demonstra adequadamente ao Banco de Portugal que efetua uma gestão prudente da entidade em causa e declara, com a aprovação do Banco de Portugal, que garante os compromissos assumidos por aquela entidade, ou os riscos da entidade em causa não são significativos;
+b) A empresa-mãe cumpre o requisito mínimo de fundos próprios e créditos elegíveis em base
+
+consolidada;
+
+c) Não existem, nem se prevê que existam, impedimentos significativos, de direito ou de facto, à
+
+célere transferência de fundos próprios ou ao reembolso de créditos pela empresa-mãe à entidade em causa após a determinação de que essa entidade preenche um dos requisitos referidos no n.º 2 do artigo 145.º-I, em especial quando tiverem sido aplicadas medidas de resolução ou exercidos os poderes de redução ou de conversão previstos no artigo 145.º-I à empresa-mãe;
+
+d) A empresa-mãe demonstra adequadamente ao Banco de Portugal que efetua uma gestão
+
+prudente da entidade em causa e declara, com a aprovação do Banco de Portugal, que garante os compromissos assumidos por aquela entidade, ou os riscos da entidade em causa não são
+
+significativos;
 
 e) Os procedimentos de avaliação, de cálculo e de controlo de riscos da empresa-mãe abrangem a entidade em causa;
 
 f) A empresa-mãe é titular de mais de 50 % dos direitos de voto das ações representativas do capital social da entidade em causa ou tem o direito de nomear ou destituir a maioria dos membros do órgão de administração daquela entidade.
 
-3 - O Banco de Portugal pode dispensar total ou parcialmente um organismo central ou uma instituição de crédito associada de modo permanente a um organismo central do cumprimento do requisito mínimo de fundos próprios e créditos elegíveis referido no n.º 4 do artigo 138.º-BC quando:
+3 - O Banco de Portugal pode dispensar total ou parcialmente um organismo central ou uma
 
-a) O organismo central e a instituição de crédito a ele associada de modo permanente estão estabelecidas em Portugal e fazem parte do mesmo grupo de resolução;
+instituição de crédito associada de modo permanente a um organismo central do cumprimento do requisito mínimo de fundos próprios e créditos elegíveis referido no n.º 5 do artigo 138.º-BC quando:
 
-b) O organismo central e as instituições de crédito a ele associadas de modo permanente respondem solidariamente pelas suas obrigações, ou as obrigações assumidas pelas instituições de crédito associadas de modo permanente ao organismo central são integralmente garantidas pelo organismo central;
+a) O organismo central e a instituição de crédito a ele associada de modo permanente estão
 
-c) Os requisitos mínimos de fundos próprios e créditos elegíveis, a solvabilidade e a liquidez do organismo central e das instituições de crédito a ele associadas de modo permanente são monitorizadas no seu conjunto em base consolidada;
+estabelecidas em Portugal e fazem parte do mesmo grupo de resolução;
 
-d) Para efeitos da dispensa do requisito mínimo de fundos próprios e créditos elegíveis de uma instituição de crédito associada de modo permanente a um organismo central, o organismo central pode emitir instruções às instituições de crédito a ele associadas de modo permanente;
+b) O organismo central e as instituições de crédito a ele associadas de modo permanente
 
-e) O grupo de resolução a que pertence o organismo central e as instituições de crédito a ele associadas de modo permanente cumpre globalmente o requisito mínimo de fundos próprios e créditos elegíveis em base consolidada nos termos do disposto no n.º 3 do artigo 138.º-AU;
+respondem solidariamente pelas suas obrigações, ou as obrigações assumidas pelas instituições de crédito associadas de modo permanente ao organismo central são integralmente garantidas pelo organismo central;
 
-f) Não existem, nem se prevê que existam, impedimentos significativos, de direito ou de facto, à célere transferência de fundos próprios ou ao reembolso de créditos entre o organismo central e as instituições de crédito a ele associadas de modo permanente em caso de resolução.
+c) Os requisitos mínimos de fundos próprios e créditos elegíveis, a solvabilidade e a liquidez do
+
+organismo central e das instituições de crédito a ele associadas de modo permanente são monitorizadas no seu conjunto em base consolidada;
+
+d) Para efeitos da dispensa do requisito mínimo de fundos próprios e créditos elegíveis de uma
+
+instituição de crédito associada de modo permanente a um organismo central, o organismo central pode emitir instruções às instituições de crédito a ele associadas de modo permanente;
+
+e) O grupo de resolução a que pertence o organismo central e as instituições de crédito a ele
+
+associadas de modo permanente cumpre globalmente o requisito mínimo de fundos próprios e
+
+créditos elegíveis em base consolidada nos termos do disposto no n.º 3 do artigo 138.º-AU;
+
+f) Não existem, nem se prevê que existam, impedimentos significativos, de direito ou de facto, à
+
+célere transferência de fundos próprios ou ao reembolso de créditos entre o organismo central e as instituições de crédito a ele associadas de modo permanente em caso de resolução.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2025 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2025-911089429), em vigor a partir de 2025-03-22
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
