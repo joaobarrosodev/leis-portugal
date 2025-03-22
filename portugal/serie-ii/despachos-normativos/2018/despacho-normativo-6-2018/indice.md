@@ -40,7 +40,7 @@
 
 [Artigo 15.º — Divulgação das listas de crianças e alunos que requereram ou a quem foi renovada a matrícula](artigo-0015.md)
 
-[Artigo 16.º — Distribuição das crianças e dos alunos pelos estabelecimentos de educação ou de ensino pretendidos](artigo-0016.md)
+[Artigo 16.º — Distribuição das crianças e dos alunos pelos estabelecimentos de educação e de ensino pretendidos](artigo-0016.md)
 
 [Artigo 17.º — Transferência e mudança de curso](artigo-0017.md)
 

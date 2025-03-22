@@ -1,23 +1,29 @@
 ###### Artigo 12.º — Prioridades na matrícula ou renovação de matrícula no ensino secundário
 
-1 - No ensino secundário, as vagas existentes em cada estabelecimento de educação e de ensino para matrícula ou renovação de matrícula são preenchidas dando-se prioridade, sucessivamente, aos alunos:
+1 - No ensino secundário, as vagas existentes em cada estabelecimento de educação e de ensino, para matrícula ou sua renovação, são preenchidas de acordo com as seguintes prioridades:
 
-1.ª Com necessidades educativas específicas de acordo com o previsto nos artigos 27.º e 36.º do Decreto-Lei n.º 54/2018, de 6 de julho, na redação conferida pela Lei n.º 116/2019, de 13 de setembro;
+a) 1.ª prioridade - alunos com necessidades educativas específicas, de acordo com o previsto nos artigos 27.º e 36.º do Decreto-Lei n.º 54/2018, de 6 de julho, na sua redação atual;
 
-2.ª Com irmãos ou outras crianças e jovens, que comprovadamente pertençam ao mesmo agregado familiar, nos termos previstos no n.º 4 do artigo 2.º, já matriculados no estabelecimento de educação e de ensino pretendido;
+b) 2.ª prioridade - alunos com irmãos ou outras crianças e jovens que, comprovadamente, pertençam ao mesmo agregado familiar e estejam a frequentar o estabelecimento de educação e de ensino pretendido no ano letivo a que respeita a matrícula, nos termos previstos no n.º 4 do artigo 2.º;
 
-3.ª Beneficiários de ASE, cujos encarregados de educação residam, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
+c) 3.ª prioridade - alunos beneficiários de ASE cujos encarregados de educação residam, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
 
-4.ª Beneficiários de ASE, cujos encarregados de educação desenvolvam a sua atividade profissional, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
+d) 4.ª prioridade - alunos beneficiários de ASE cujos encarregados de educação desenvolvam a sua atividade profissional, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
 
-5.ª Que frequentaram o mesmo estabelecimento de educação e de ensino no ano letivo anterior;
+e) 5.ª prioridade - alunos que, no ano letivo anterior, tenham frequentado o mesmo estabelecimento de educação e de ensino;
 
-6.ª Que comprovadamente residam ou cujos encarregados de educação comprovadamente residam na área de influência do estabelecimento de educação e de ensino;
+f) 6.ª prioridade - alunos que residam ou cujos encarregados de educação residam, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
 
-7.ª Que frequentaram um estabelecimento de educação e de ensino do mesmo agrupamento de escolas, no ano letivo anterior;
+g) 7.ª prioridade - alunos que, no ano letivo anterior, tenham frequentado um estabelecimento de educação e de ensino do mesmo agrupamento de escolas;
 
-8.ª Que desenvolvam ou cujos encarregados de educação desenvolvam a sua atividade profissional na área de influência do estabelecimento de educação e de ensino.
+h) 8.ª prioridade - alunos que desenvolvam ou cujos encarregados de educação desenvolvam a sua atividade profissional, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
 
-2 - Após aplicação do disposto no número anterior poderão ser consideradas outras prioridades e ou critérios de desempate definidos no regulamento interno do estabelecimento de educação e de ensino com vista ao preenchimento das vagas existentes.
+i) 9.ª prioridade - alunos mais novos, contando-se a idade, para o efeito, sucessivamente em anos, meses e dias.
+
+2 - (Revogado.)
+
+3 - Os alunos que, no ano letivo anterior, tenham frequentado um estabelecimento de educação e de ensino de um agrupamento de escolas sem oferta de ensino secundário ou cuja área de residência do agregado familiar não tenha oferta de ensino secundário, integram a prioridade prevista na alínea f) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 5/2020 - Diário da República n.º 78/2020, Série II de 2020-04-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2020-132136109), em vigor a partir de 2020-04-22.

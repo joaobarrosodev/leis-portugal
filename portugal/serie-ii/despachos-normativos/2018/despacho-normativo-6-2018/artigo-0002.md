@@ -30,12 +30,14 @@ f) «Matrícula» - ato formal a que se reportam as situações previstas no n.�
 
 g) «Renovação de matrícula» - ato formal a que se reportam as situações previstas nos artigos 8.º e 9.º;
 
-h) «Crianças/alunos beneficiários de Ação Social Escolar (ASE)» - todos aqueles que tenham direito a beneficiar dos apoios previstos no Despacho n.º 8452-A/2015, de 31 de julho de 2015, alterado pelos Despachos n.ºs 5296/2017, de 16 de junho de 2017, e 7255/2018, de 31 de julho.
+h) ‘Crianças/alunos beneficiários de ação social escolar (ASE)’ - todos aqueles que tenham direito a beneficiar dos apoios previstos no Despacho n.º 8452-A/2015, de 31 de julho, na sua redação atual.
 
 2 - O encarregado de educação não pode ser alterado no decurso do ano letivo, salvo casos excecionais devidamente justificados e comprovados.
 
-3 - No caso do disposto na subalínea iv) da alínea a) do n.º 1 do presente artigo, as prioridades estabelecidas em 4.ª, 5.ª, 6.ª e 8.ª do n.º 2 do artigo 10.º, em 4.ª, 5.ª, 6.ª, e 8.ª do n.º 1 do artigo 11.º e em 3.ª, 4.ª, 6.ª e 8.ª do n.º 1 do artigo 12.º só são operativas na condição do aluno efetivamente residir com o encarregado de educação, o que deverá ser comprovado mediante os últimos dados relativos à composição do agregado familiar validados pela Autoridade Tributária, a apresentar no ato de matrícula e nas renovações de matrícula que envolvam transição de ciclo ou transferência de estabelecimento.
+3 - No caso do disposto na subalínea iv) da alínea a) do n.º 1, as prioridades estabelecidas nas alíneas d), e), f) e g) do n.º 2 do artigo 10.º, d), e), f) e h) do n.º 1 do artigo 11.º e c), d), f) e h) do n.º 1 do artigo 12.º só são operativas na condição de o aluno efetivamente residir com o encarregado de educação, o que deverá ser comprovado mediante os últimos dados relativos à composição do agregado familiar validados pela Autoridade Tributária e Aduaneira, a apresentar no ato de matrícula e nas renovações de matrícula que envolvam transição de ciclo ou transferência de estabelecimento.
 
-4 - As prioridades estabelecidas em 3.ª do n.º 2 do artigo 10.º, em 3.ª do n.º 1 do artigo 11.º e em 2.ª do n.º 1 do artigo 12.º só são operativas se se demonstrar, nos termos do número anterior, que os irmãos e as outras crianças ou jovens pertencem ao mesmo agregado familiar.
+4 - As prioridades estabelecidas nas alíneas c) do n.º 2 do artigo 10.º, c) do n.º 1 do artigo 11.º e b) do n.º 1 do artigo 12.º só são operativas se se demonstrar, nos termos do número anterior, que os irmãos e as outras crianças ou jovens pertencem ao mesmo agregado familiar.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 5/2020 - Diário da República n.º 78/2020, Série II de 2020-04-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2020-132136109), em vigor a partir de 2020-04-22.
