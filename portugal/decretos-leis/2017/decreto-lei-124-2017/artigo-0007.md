@@ -6,14 +6,16 @@ a) A conformidade da ação ou projeto com os objetivos ou prioridades definidas
 
 b) A conformidade com as exigências previstas no artigo 5.º;
 
-c) A qualidade do projeto apresentado, bem como a sua relevância e interesse para a comunidade portuguesa local;
+c) A qualidade da ação ou projeto, bem como a sua relevância e interesse para as comunidades portuguesas;
 
 d) A capacidade de organização, de promoção e de divulgação de iniciativas demonstradas pela entidade candidata;
 
 e) O número e a caracterização dos potenciais destinatários do projeto;
 
-f) Previsão da ação ou projeto no plano de atividades anual, nos termos previstos no número seguinte;
+f) (Revogada.)
 
 g) A não atribuição de financiamento para a mesma ação ou projeto por outra entidade, nacional ou estrangeira.
 
-2 - Para a concessão do apoio, é obrigatório que as ações ou projetos estejam devidamente enquadrados no plano de atividades anual da entidade candidata, aprovado pelos órgãos estatutários competentes.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2025-911303061), em vigor a partir de 2025-03-23

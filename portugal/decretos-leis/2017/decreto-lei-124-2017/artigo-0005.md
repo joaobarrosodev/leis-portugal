@@ -1,18 +1,26 @@
 ###### Artigo 5.º — Apresentação de candidaturas
 
-1 - As candidaturas são apresentadas por via eletrónica, pela entidade credenciada, junto do posto consular ou secção consular da embaixada territorialmente competente, em razão da área de execução da ação ou projeto.
+1 - As candidaturas, não obstante a área da execução da ação ou projeto, são apresentadas, por via eletrónica, preferencialmente, através do Portal Único dos Serviços Digitais - o gov.pt, ou em suporte papel, pela entidade previamente credenciada junto:
 
-2 - O prazo para apresentação de candidaturas decorre, anualmente, entre 1 de outubro e 31 de dezembro.
+a) Do posto consular ou secção consular da embaixada territorialmente competente, no caso das entidades com sede no estrangeiro;
 
-3 - As candidaturas são acompanhadas pelos seguintes documentos:
+b) Da DGACCP, no caso das entidades com sede em território nacional.
 
-a) Formulário disponível no sítio na Internet do MNE;
+2 - O prazo para apresentação de candidaturas decorre, semestralmente, consoante a data da execução da ação ou projeto:
 
-b) Plano de atividades calendarizado e do orçamento do ano para o qual se solicita o apoio, aprovados e assinados pelos órgãos sociais;
+a) Entre 15 de setembro e 15 de outubro do ano civil anterior para as ações ou projetos que decorram no 1.º semestre do ano civil seguinte;
+
+b) Entre 15 de março e 15 de abril para as ações ou projetos que decorram no 2.º semestre de cada ano.
+
+3 - As candidaturas são acompanhadas dos seguintes documentos:
+
+a) Formulário acessível, designadamente, através do Portal Único dos Serviços Digitais - o gov.pt, aprovado por portaria do membro do Governo responsável pela área das comunidades portuguesas;
+
+b) Relatório de atividades e contas relativas ao ano anterior ao da apresentação da candidatura, aprovados e assinados pelos órgãos sociais;
 
 c) Certidões comprovativas de situação contributiva e tributária regularizadas, quando aplicável, ou de consentimento para consulta da situação tributária ou contributiva regularizada;
 
-d) Programa do projeto, com orçamento e cronograma.
+d) Programa do projeto, com orçamento e cronograma do qual conste a estimativa de custos e receitas, incluindo os apoios de outras entidades, nacionais ou estrangeiras, quando existam, de modo a permitir a avaliação da viabilidade do projeto.
 
 4 - (Revogado.)
 
@@ -21,5 +29,15 @@ d) Programa do projeto, com orçamento e cronograma.
 6 - (Revogado.)
 
 7 - (Revogado.)
+
+8 - A tramitação dos procedimentos administrativos deve observar as normas e boas práticas de desmaterialização, garantindo:
+
+a) A autenticação eletrónica segura dos utilizadores através do Cartão de Cidadão (CC) ou da Chave Móvel Digital (CMD);
+
+b) A utilização do princípio «Once Only», dispensando os requerentes da apresentação de documentos já disponíveis na Administração Pública, mediante autorização para consulta pela Plataforma de Interoperabilidade da Administração Pública (iAP);
+
+c) A realização de notificações por meios eletrónicos, preferencialmente através do Serviço Público de Notificações Eletrónicas (SPNE).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2025-911303061), em vigor a partir de 2025-03-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 122/2023 - Diário da República n.º 247/2023, Série I de 2023-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2023-835674287), em vigor a partir de 2023-12-27

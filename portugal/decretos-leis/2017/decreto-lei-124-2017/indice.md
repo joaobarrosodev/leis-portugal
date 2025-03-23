@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
-[Artigo 2.º — Natureza](artigo-0002.md)
+[Artigo 2.º — Natureza dos apoios](artigo-0002.md)
 
 [Artigo 3.º — Publicitação do apoio](artigo-0003.md)
 
@@ -32,7 +32,7 @@
 
 [Artigo 10.º — Entrega do apoio atribuído](artigo-0010.md)
 
-[Artigo 11.º — Circunstâncias imprevistas](artigo-0011.md)
+[Artigo 11.º — Ações ou projetos não executados](artigo-0011.md)
 
 [Artigo 11.º-A — Prorrogação excecional](artigo-0011-a.md)
 
