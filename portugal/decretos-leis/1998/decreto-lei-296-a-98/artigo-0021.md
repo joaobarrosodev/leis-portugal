@@ -4,7 +4,7 @@
 
 a) A fixação do elenco e subelencos de provas e dos cursos integrados em cada área de organização dos subelencos;
 
-b) A concessão da autorização a que se refere o n.º 5 do artigo 20.º;
+b) [Revogada.];
 
 c) As condições de utilização dos exames a que se refere o artigo 19.º;
 
@@ -17,6 +17,8 @@ f) O exercício das competências previstas no n.º 6 do artigo 20.º-A;
 g) A divulgação de toda a informação relevante.
 
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 17/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2025-911303059), em vigor a partir de 2025-03-23
 
 > Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 64-A/2023 - Diário da República n.º 147/2023, 2º Suplemento, Série I de 2023-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899), em vigor a partir de 2023-08-01
 

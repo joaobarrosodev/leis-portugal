@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-05-31 | Decreto-Lei n.º 90/2008 |
 | 2020-04-07 | Decreto-Lei n.º 11/2020 |
 | 2023-08-01 | Decreto-Lei n.º 64-A/2023 |
+| 2025-03-23 | Decreto-Lei n.º 17/2025 |
