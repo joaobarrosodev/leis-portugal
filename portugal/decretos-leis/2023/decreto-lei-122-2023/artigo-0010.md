@@ -1,7 +1,9 @@
 ###### Artigo 10.º — Admissão de candidaturas
 
-1 - As candidaturas apresentadas são objeto de registo no momento da sua submissão eletrónica, sendo permitidas, dentro do prazo fixado para a apresentação de candidaturas, por iniciativa do candidato ou a pedido do posto consular ou da secção consular da embaixada, alterações posteriores para suprir deficiências documentais.
+1 - (Revogado.)
 
-2 - A não apresentação das candidaturas dentro do prazo fixado para a sua apresentação e a falta de apresentação dos documentos previstos no n.º 3 do artigo anterior determina o indeferimento liminar da candidatura pelo posto consular ou secção consular da embaixada.
+2 - A não apresentação das candidaturas no prazo fixado e/ou a falta dos documentos previstos no n.º 3 do artigo anterior determinam o indeferimento liminar da candidatura pelo posto consular ou secção consular da embaixada.
 
-3 - Em casos excecionais de comprovada ausência de meios tecnológicos adequados, podem ser admitidas candidaturas e respetivos documentos em suporte papel.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 19/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2025-911303061), em vigor a partir de 2025-03-23

@@ -19,3 +19,7 @@ f) As consequências do incumprimento contratual, tendo em conta, nomeadamente, 
 3 - O contrato é assinado, em representação da República Portuguesa, pelo titular do posto ou secção consular da embaixada territorialmente competente.
 
 4 - O contrato é celebrado em triplicado, sendo um exemplar enviado à DGACCP no prazo de 30 dias a contar da sua assinatura.
+
+5 - No caso das entidades com sede em Portugal, a entrega do financiamento é feita mediante a assinatura, pela entidade apoiada, de declaração de compromisso de execução da ação ou projeto, nos termos da candidatura, e de aceitação das condições previstas no presente decreto-lei, bem como do correspondente recibo de pagamento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 19/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2025-911303061), em vigor a partir de 2025-03-23

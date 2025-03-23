@@ -1,19 +1,33 @@
 ###### Artigo 9.º — Apresentação de candidaturas
 
-1 - O prazo para apresentação de candidaturas decorre, anualmente, entre 1 de março e 15 de abril de cada ano para ação ou projeto a realizar no ano da candidatura, ou que tenha conclusão até 31 de julho do ano civil seguinte.
+1 - O prazo para apresentação de candidaturas decorre, anualmente, entre 1 e 28 de fevereiro para as ações ou projetos a realizar no ano da respetiva candidatura, ou que tenham conclusão até 28 de fevereiro do ano civil seguinte.
 
-2 - As candidaturas são apresentadas, por via eletrónica, junto do posto consular ou secção consular da embaixada territorialmente competente, em razão da área de execução da ação ou projeto.
+2 - As candidaturas são apresentadas, por via eletrónica, preferencialmente, através do Portal Único dos Serviços Digitais - o gov.pt ou em suporte papel, junto:
 
-3 - As candidaturas são apresentadas mediante entrega de formulário disponível no sítio na Internet do MNE e acessível através do portal único de serviços, devendo ser acompanhadas dos seguintes documentos:
+a) Do posto consular ou secção consular da embaixada territorialmente competente, no caso das entidades com sede no estrangeiro;
 
-a) Ato de constituição e estatutos, com menção expressa das entidades proprietárias dos órgãos de comunicação social candidatos;
+b) Da DGACCP, no caso das entidades com sede em território nacional.
 
-b) Registo de órgão de comunicação social junto das autoridades do país onde está sediado o candidato;
+3 - As candidaturas são apresentadas mediante entrega de formulário disponível no sítio na Internet do MNE, aprovado por portaria do membro do Governo responsável pela área das comunidades portuguesas, devendo ser acompanhadas dos seguintes documentos:
 
-c) Plano de atividades calendarizado e orçamento do ano para o qual se solicita o apoio, aprovados e assinados pelos órgãos sociais;
+a) (Revogada.)
+
+b) (Revogada.)
+
+c) (Revogada.)
 
 d) Relatório de atividades e contas relativas ao ano anterior ao da apresentação da candidatura, aprovados e assinado pelos órgãos sociais;
 
 e) Certidões comprovativas de situação contributiva e tributária regularizadas, quando aplicável, ou de consentimento para consulta da situação tributária ou contributiva regularizada;
 
 f) Programa do projeto com orçamento e cronograma do qual conste a estimativa de custos e receitas, incluindo os apoios de outras entidades, nacionais ou estrangeiras, quando existam, de modo a permitir a avaliação da viabilidade do projeto.
+
+4 - A tramitação das candidaturas deve observar as normas e boas práticas de desmaterialização, garantindo:
+
+a) A autenticação eletrónica segura dos utilizadores através do cartão de cidadão (CC) ou da chave móvel digital (CMD);
+
+b) A utilização do princípio «Once Only», dispensando os requerentes da apresentação de documentos já disponíveis na Administração Pública, mediante autorização para consulta pela Plataforma de Interoperabilidade da Administração Pública (iAP);
+
+c) A realização de notificações por meios eletrónicos, preferencialmente através do Serviço Público de Notificações Eletrónicas (SPNE).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 19/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2025-911303061), em vigor a partir de 2025-03-23

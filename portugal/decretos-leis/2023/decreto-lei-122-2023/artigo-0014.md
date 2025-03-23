@@ -6,10 +6,12 @@
 
 a) Encargos correntes e permanentes que digam respeito ao regular e normal funcionamento da entidade candidata ao apoio;
 
-b) Aquisição de instalações;
+b) Aquisição e arrendamento de instalações;
 
-c) Aquisição e aluguer de veículos automóveis.
+c) Aquisição e aluguer de veículos automóveis;
 
-d) Aquisição de instrumentos, equipamentos científicos, técnicos e de software;
+d) (Revogada.)
 
-e) Viagens, alojamento, alimentação e ajudas de custo de qualquer espécie de colaboradores permanentes da entidade candidata ao apoio.
+e) (Revogada.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 19/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2025-911303061), em vigor a partir de 2025-03-23

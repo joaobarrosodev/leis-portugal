@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Natureza dos apoios
 
-Os apoios têm a natureza de comparticipação, única e não reembolsável, e são concedidos através do financiamento de ações e projetos, enquadrados no plano de atividades e orçamento da entidade candidata, até ao limite máximo de 80 % ou de 50 % do valor considerado elegível do orçamento apresentado, consoante se trate de entidades cujos conteúdos publicados são exclusivamente ou maioritariamente em língua portuguesa.
+Os apoios têm a natureza de apoio financeiro não reembolsável e são concedidos através do financiamento de ações, projetos ou programas até ao limite máximo de 80 % do valor considerado elegível do orçamento apresentado, por verbas inscritas no orçamento do MNE.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 19/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2025-911303061), em vigor a partir de 2025-03-23

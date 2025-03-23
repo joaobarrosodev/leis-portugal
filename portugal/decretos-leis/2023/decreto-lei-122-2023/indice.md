@@ -26,7 +26,7 @@
 
 #### Secção II — Acesso aos apoios
 
-[Artigo 8.º — Candidaturas](artigo-0008.md)
+[Artigo 8.º — Credenciação e candidaturas](artigo-0008.md)
 
 [Artigo 9.º — Apresentação de candidaturas](artigo-0009.md)
 
@@ -48,13 +48,13 @@
 
 [Artigo 17.º — Entrega do apoio atribuído](artigo-0017.md)
 
-[Artigo 18.º — Circunstâncias imprevistas](artigo-0018.md)
+[Artigo 18.º — Ações, projetos ou programas não executados](artigo-0018.md)
 
 [Artigo 19.º — Incumprimento](artigo-0019.md)
 
 #### Secção IV — Fiscalização dos apoios
 
-[Artigo 20.º — Obrigação de reporte anual](artigo-0020.md)
+[Artigo 20.º — Controlo, acompanhamento e avaliação](artigo-0020.md)
 
 ### Capítulo IV — Disposições complementares e finais
 
@@ -67,6 +67,10 @@
 [Artigo 24.º — Republicação](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Republicação do Decreto-Lei n.º 124/2017, de 27 de setembro](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
 
