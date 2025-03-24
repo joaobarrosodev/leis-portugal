@@ -29,3 +29,5 @@ a) Seja detentor de indicadores distintos dos aplicados pelas entidades setoriai
 b) Sejam conexas com outras infraestruturas críticas nacionais, do mesmo ou de outro setor, nomeadamente por as poderem afetar em caso de perturbação do funcionamento ou destruição.
 
 6 - O CNPCE comunica a identificação de uma infraestrutura crítica nacional ao respetivo operador, notificando-o para, querendo, se pronunciar sobre a referida identificação, fixando um prazo não inferior a dez dias para o efeito.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 22/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2025-911488699), em vigor a partir de 2025-03-24

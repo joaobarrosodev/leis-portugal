@@ -4,9 +4,13 @@
 
 ### Capítulo I — Disposição geral
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 22/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2025-911488699), em vigor a partir de 2025-03-24
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 ### Capítulo II — Procedimentos para identificação, designação, proteção e aumento da resiliência das infraestruturas críticas nacionais e europeias
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 22/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2025-911488699), em vigor a partir de 2025-03-24
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -69,5 +73,7 @@
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — [a que se referem as alíneas a) e b) do artigo 3.º e o n.º 1 do artigo 7.º]](anexo/anexo.md)
