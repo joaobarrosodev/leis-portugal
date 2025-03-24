@@ -6,4 +6,6 @@
 
 3 - Estão dispensados do cumprimento do disposto no número anterior os produtos cosméticos fabricados num Estado membro.
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2009-608693), em vigor a partir de 2009-05-23

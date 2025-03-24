@@ -39,3 +39,5 @@ g) Uma declaração em que se indique se foi apresentado um pedido à autoridade
 4 - Após recepção de um pedido de confidencialidade, apresentado em conformidade com o disposto nos números anteriores, o INFARMED, I. P., decide no prazo de quatro meses.
 
 5 - O prazo previsto no número anterior pode ser prorrogado por um período máximo de dois meses, devendo o INFARMED, I. P., informar o requerente por escrito, por via electrónica ou postal, da decisão de prorrogação.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24

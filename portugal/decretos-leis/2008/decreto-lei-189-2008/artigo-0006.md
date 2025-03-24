@@ -16,4 +16,6 @@ c) Os métodos alternativos aos ensaios em animais que tenham sido validados e a
 
 5 - O INFARMED, I. P., transmite anualmente à Comissão das Comunidades e União Europeias, adiante designada por Comissão Europeia, os dados relativos ao número e tipo de experiências realizadas em animais e relacionadas com produtos cosméticos, tal como dispõe o artigo 9.º da Directiva n.º 76/768/CEE, na redacção conferida pela Directiva n.º 2003/15/CE, e após consulta da Direcção-Geral de Veterinária.
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2010-11-15

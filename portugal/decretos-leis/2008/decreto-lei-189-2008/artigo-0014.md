@@ -15,3 +15,5 @@
 7 - As modificações dos nomes dos produtos cosméticos nos quais o ingrediente está integrado devem ser comunicadas ao INFARMED, I. P., até 15 dias, consecutivos, antes da colocação no mercado dos produtos cosméticos com os novos nomes.
 
 8 - Em função das alterações referidas no número anterior, ou se novos elementos o impuserem, em especial por razões imperativas de saúde pública, o INFARMED, I. P., pode revogar a decisão de concessão da confidencialidade, aplicando-se o disposto nos n.os 1 e 2, com as devidas adaptações.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24

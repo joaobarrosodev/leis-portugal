@@ -19,3 +19,5 @@ c) Requerer a quaisquer outros serviços da Administração Pública, incluindo 
 6 - As informações e documentos solicitados ao abrigo do presente artigo devem ser fornecidos no prazo fixado pelo INFARMED, I. P.
 
 7 - Os autos levantados nos termos do presente artigo fazem fé em juízo.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24

@@ -48,4 +48,6 @@ h) No número de ordem 102 da primeira parte do anexo iii, na sua redacção act
 
 j) Nos números de ordem 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 16, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 36, 37, 38, 39, 44, 47, 48, 49, 50, 55, 56, 57, 58, 59 e 60 da coluna g da segunda parte do anexo iii, na sua redacção actual, a partir de 31 de Dezembro de 2009.
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 > Retificado pelo/a [Declaração de Rectificação n.º 69/2008 - Diário da República n.º 227/2008, Série I de 2008-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/69-2008-439811), produz efeitos a partir de 2008-09-25

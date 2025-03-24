@@ -2754,6 +2754,8 @@ e) 0,0002 % noutros produtos não destinados a serem removidos e em produtos de 
 
 (2) Para o ingrediente específico, v. o número de ordem 413.
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2012-553470), em vigor a partir de 2012-03-16
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2011-02-15

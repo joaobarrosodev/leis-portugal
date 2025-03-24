@@ -15,3 +15,5 @@ d) Directiva n.º 2008/14/CE, da Comissão, de 15 de Fevereiro;
 e) Directiva n.º 2008/42/CE, da Comissão, de 3 de Abril.
 
 3 - Estão sujeitos às disposições do presente decreto-lei os produtos cosméticos que integrem as categorias constantes do anexo i do presente decreto-lei, que dele faz parte integrante, e outros que se destinem aos mesmos fins.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24

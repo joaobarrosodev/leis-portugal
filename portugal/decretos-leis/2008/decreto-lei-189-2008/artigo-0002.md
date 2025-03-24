@@ -40,4 +40,6 @@ s) «Recipiente» o elemento que contém o produto cosmético e que com este est
 
 t) «Rotulagem» o conjunto de menções e indicações, incluindo imagens ou marcas de fabrico e de comércio, que se referem ao produto e figuram em rótulo, etiqueta, cinta, gargantilha ou em folheto informativo.
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2010 - Diário da República n.º 205/2010, Série I de 2010-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2010-308098), em vigor a partir de 2010-11-15

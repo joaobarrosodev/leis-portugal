@@ -17,3 +17,5 @@ c) Número de registo referido no n.º 3 do artigo 14.º
 5 - Para os efeitos previstos no número anterior, o INFARMED, I. P., pode solicitar uma cópia da decisão da autoridade competente do Estado membro que concedeu a confidencialidade ou a respectiva prorrogação e, caso considere injustificada a referida decisão, pode requerer uma decisão da Comissão Europeia, nos termos previstos no artigo 10.º da Directiva n.º 76/768/CEE.
 
 6 - O INFARMED, I. P., adopta as medidas necessárias para assegurar o respeito pela confidencialidade dos dados de que tenha conhecimento.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24

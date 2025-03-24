@@ -4,6 +4,8 @@
 
 ### Capítulo I — Generalidades
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Protecção da saúde pública](artigo-0003.md)
 
 ### Capítulo II — Requisitos relativos à composição e qualidade dos produtos cosméticos
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
 
 [Artigo 4.º — Substâncias](artigo-0004.md)
 
@@ -21,6 +25,8 @@
 [Artigo 7.º — Ensaios de produtos cosméticos acabados](artigo-0007.md)
 
 ### Capítulo III — Rotulagem e publicidade
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
 
 [Artigo 8.º — Rotulagem](artigo-0008.md)
 
@@ -34,6 +40,8 @@
 
 ### Capítulo IV — Confidencialidade
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 [Artigo 13.º — Pedido de confidencialidade de ingredientes](artigo-0013.md)
 
 [Artigo 14.º — Decisão do pedido](artigo-0014.md)
@@ -44,6 +52,8 @@
 
 ### Capítulo V — Comercialização
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 [Artigo 17.º — Notificação](artigo-0017.md)
 
 [Artigo 18.º — Conformidade](artigo-0018.md)
@@ -51,6 +61,8 @@
 [Artigo 19.º — Distribuição por grosso](artigo-0019.md)
 
 ### Capítulo VI — Actividade industrial
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
 
 [Artigo 20.º — Unidades industriais](artigo-0020.md)
 
@@ -70,6 +82,8 @@
 
 ### Capítulo VII — Avaliação, fiscalização e vigilância
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 [Artigo 28.º — Comissão de Cosmetologia](artigo-0028.md)
 
 [Artigo 29.º — Fiscalização](artigo-0029.md)
@@ -83,6 +97,8 @@
 [Artigo 33.º — Cláusula de salvaguarda](artigo-0033.md)
 
 ### Capítulo VIII — Infracções
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
 
 [Artigo 34.º — Retirada ou suspensão da comercialização](artigo-0034.md)
 
@@ -104,6 +120,8 @@
 
 ### Capítulo IX — Regimes excepcionais e derrogatório
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 [Artigo 41.º — Autorização excepcional](artigo-0041.md)
 
 [Artigo 42.º — Produtos desprovidos de carácter comercial](artigo-0042.md)
@@ -112,9 +130,13 @@
 
 ### Capítulo X — Disposições financeiras
 
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
+
 [Artigo 44.º — Taxas](artigo-0044.md)
 
 ### Capítulo XI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
 
 [Artigo 45.º — Regulamentação](artigo-0045.md)
 

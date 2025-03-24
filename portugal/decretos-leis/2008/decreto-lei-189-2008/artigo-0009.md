@@ -23,3 +23,5 @@ c) Indicação da localização da data na rotulagem, aplicando-se o disposto na
 8 - No caso de a dimensão ou a forma do produto cosmético, designadamente sabonetes ou pérolas de banho, não permitir a inserção das menções referidas na alínea g) do n.º 1 ou no n.º 2 do artigo anterior no rótulo, na cinta, no cartão ou no folheto informativo que acompanha o produto cosmético, estas devem figurar num letreiro junto do expositor onde o produto cosmético se encontre para venda.
 
 9 - Os ministros responsáveis pelas áreas da economia e da saúde podem estabelecer, por portaria, normas técnicas especiais relativas à marcação dos produtos cosméticos que não sejam previamente embalados ou que sejam embalados nos locais de venda a pedido do comprador ou previamente embalados com vista à sua venda imediata.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 23/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2025-911488700), em vigor a partir de 2025-03-24
