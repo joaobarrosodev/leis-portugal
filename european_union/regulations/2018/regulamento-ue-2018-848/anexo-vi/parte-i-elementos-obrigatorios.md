@@ -10,7 +10,7 @@
 | — Armazenagem |  |
 | — Importação |  |
 | — Exportação |  |
-| 6. Categoria ou categorias de produtos a que se refere o artigo 35.º, n.º 7, do Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0036) e métodos de produção (assinalar a menção adequada) |  |
+| 6. Categoria ou categorias de produtos a que se refere o artigo 35.º, n.º 7, do Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0036) e métodos de produção (assinalar a menção adequada) |  |
 | (a) Vegetais e produtos vegetais não transformados, incluindo sementes e outro material de reprodução vegetal Método de produção: □ Produção biológica, exceto durante o período de conversão □ Produção durante o período de conversão □ Produção biológica juntamente com produção não biológica |  |
 | (b) Animais e produtos animais não transformados Método de produção: □ Produção biológica, exceto durante o período de conversão □ Produção durante o período de conversão □ Produção biológica juntamente com produção não biológica |  |
 | (c) Algas e produtos da aquicultura não transformados Método de produção: □ Produção biológica, exceto durante o período de conversão □ Produção durante o período de conversão □ Produção biológica juntamente com produção não biológica |  |

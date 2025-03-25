@@ -10,7 +10,7 @@ a) O material de reprodução vegetal biológico e em conversão, tal como o mat
 
 b) Os animais de criação biológica para os quais pode ser concedida uma derrogação, em conformidade com o anexo II, parte II, ponto 1.3.4.4; o número de animais disponíveis, discriminados por sexo; se for relevante, informações relativas às diferentes espécies de animais no que diz respeito às raças e estirpes disponíveis; as raças dos animais; a idade dos animais; e quaisquer outras informações relevantes;
 
-c) Os juvenis de aquicultura biológica disponíveis na exploração, bem como o seu estatuto sanitário, em conformidade com a Diretiva 2006/88/CE do Conselho ([^21^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0021)), e a capacidade de produção para cada espécie de aquicultura.
+c) Os juvenis de aquicultura biológica disponíveis na exploração, bem como o seu estatuto sanitário, em conformidade com a Diretiva 2006/88/CE do Conselho ([^21^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0021)), e a capacidade de produção para cada espécie de aquicultura.
 
 3. Os Estados-Membros podem também criar sistemas que permitam aos operadores que comercializem raças e estirpes adaptadas à produção biológica, em conformidade com o anexo II, parte II, ponto 1.3.3, ou frangas biológicas, e que estejam em condições de fornecer esses animais em quantidades suficientes e num prazo razoável, publicar as informações relevantes numa base voluntária, a título gratuito, juntamente com os seus nomes e dados de contacto.
 

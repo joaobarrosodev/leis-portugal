@@ -42,7 +42,7 @@ a) Apresenta características fenotípicas comuns;
 
 b) É caracterizado por um elevado nível de diversidade genética e fenotípica entre as unidades reprodutivas individuais, de modo que esse conjunto vegetal é representado pelo material como um todo, e não por um pequeno número de unidades;
 
-c) Não constitui uma variedade na aceção do artigo 5.º, n.º 2, do Regulamento (CE) n.º 2100/94 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0002));
+c) Não constitui uma variedade na aceção do artigo 5.º, n.º 2, do Regulamento (CE) n.º 2100/94 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 d) Não é uma mistura de variedades; e
 
@@ -62,7 +62,7 @@ b) Resulta de atividades de reprodução biológica referidas no anexo II, parte
 
 23) «Produtos vegetais», os produtos vegetais na aceção do artigo 3.º, ponto 6, do Regulamento (CE) n.º 1107/2009;
 
-24) «Praga», uma praga na aceção do artigo 1.º, n.º 1, do Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0003));
+24) «Praga», uma praga na aceção do artigo 1.º, n.º 1, do Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 25) «Preparados biodinâmicos», misturas tradicionalmente utilizadas na agricultura biodinâmica;
 
@@ -76,9 +76,9 @@ b) Resulta de atividades de reprodução biológica referidas no anexo II, parte
 
 30) «Galinhas poedeiras», animais da espécie *Gallus gallus* destinados à produção de ovos para consumo e de idade não inferior a 18 semanas;
 
-31) «Superfície utilizável», uma superfície utilizável na aceção do artigo 2.º, n.º 2, alínea d), da Diretiva 1999/74/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0004));
+31) «Superfície utilizável», uma superfície utilizável na aceção do artigo 2.º, n.º 2, alínea d), da Diretiva 1999/74/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0004));
 
-32) «Aquicultura», a aquicultura na aceção do artigo 4.º, n.º 1, ponto 25, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0005));
+32) «Aquicultura», a aquicultura na aceção do artigo 4.º, n.º 1, ponto 25, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 33) «Produtos da aquicultura», os produtos da aquicultura na aceção do artigo 4.º, n.º 1, ponto 34, do Regulamento (UE) n.º 1380/2013;
 
@@ -90,25 +90,25 @@ b) Resulta de atividades de reprodução biológica referidas no anexo II, parte
 
 37) «Berçário», um local onde é aplicado um sistema intermédio de produção de aquicultura (pré-engorda), entre as fases da incubadora e da engorda. A fase de berçário fica concluída durante o primeiro terço do ciclo de produção, com exceção das espécies que passam por uma fase de smoltização;
 
-38) «Poluição da água», poluição na aceção do artigo 2.º, ponto 33, da Diretiva 2000/60/CE e do artigo 3.º, ponto 8, da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0006)), nas águas a que se aplica cada uma dessas diretivas;
+38) «Poluição da água», poluição na aceção do artigo 2.º, ponto 33, da Diretiva 2000/60/CE e do artigo 3.º, ponto 8, da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0006)), nas águas a que se aplica cada uma dessas diretivas;
 
 39) «Policultura», a criação em aquicultura de duas ou mais espécies, em geral de diferentes níveis tróficos, na mesma unidade de cultura;
 
 40) «Ciclo de produção», o tempo de vida de um animal de aquicultura ou alga, desde a primeira fase de vida (ovos fertilizados no caso dos animais de aquicultura) até à colheita;
 
-41) «Espécie local», uma espécie de aquicultura que não seja exótica nem ausente localmente na aceção do artigo 3.º, pontos 6 e 7, respetivamente, do Regulamento (CE) n.º 708/2007 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0007)), bem como as espécies enumeradas no anexo IV do mesmo regulamento;
+41) «Espécie local», uma espécie de aquicultura que não seja exótica nem ausente localmente na aceção do artigo 3.º, pontos 6 e 7, respetivamente, do Regulamento (CE) n.º 708/2007 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0007)), bem como as espécies enumeradas no anexo IV do mesmo regulamento;
 
 42) «Tratamento veterinário», qualquer tratamento curativo ou preventivo contra uma ocorrência de uma determinada doença;
 
-43) «Medicamento veterinário», um medicamento veterinário na aceção do artigo 1.º, ponto 2, da Diretiva 2001/82/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0008));
+43) «Medicamento veterinário», um medicamento veterinário na aceção do artigo 1.º, ponto 2, da Diretiva 2001/82/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 44) «Preparação», as operações de conservação ou transformação de produtos biológicos ou em conversão, ou qualquer outra operação que seja realizada num produto não transformado sem alterar o produto inicial, como o abate, o corte, a limpeza ou a trituração, bem como a embalagem, a rotulagem ou as alterações feitas à rotulagem relativas à produção biológica;
 
-45) «Género alimentício», um género alimentício na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0009));
+45) «Género alimentício», um género alimentício na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0009));
 
 46) «Alimento para animais», um alimento para animais na aceção do artigo 3.º, ponto 4, do Regulamento (CE) n.º 178/2002;
 
-47) «Matérias-primas para alimentação animal», as matérias-primas para alimentação animal na aceção do artigo 3.º, n.º 2, alínea g), do Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0010));
+47) «Matérias-primas para alimentação animal», as matérias-primas para alimentação animal na aceção do artigo 3.º, n.º 2, alínea g), do Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0010));
 
 48) «Colocação no mercado», a colocação no mercado na aceção do artigo 3.º, ponto 8, do Regulamento (CE) n.º 178/2002;
 
@@ -130,25 +130,25 @@ b) Resulta de atividades de reprodução biológica referidas no anexo II, parte
 
 57) «Incumprimento», o incumprimento do presente regulamento ou o incumprimento dos atos delegados ou de execução adotados em conformidade com o presente regulamento;
 
-58) «Organismo geneticamente modificado» ou «OGM», um organismo geneticamente modificado na aceção do artigo 2.º, ponto 2, da Diretiva 2001/18/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0011)), não obtido através das técnicas de modificação genética enumeradas no anexo I B da mesma diretiva;
+58) «Organismo geneticamente modificado» ou «OGM», um organismo geneticamente modificado na aceção do artigo 2.º, ponto 2, da Diretiva 2001/18/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0011)), não obtido através das técnicas de modificação genética enumeradas no anexo I B da mesma diretiva;
 
 59) «Obtido a partir de OGM», derivado, no todo ou em parte, de OGM, mas não contendo nem sendo constituído por OGM;
 
 60) «Obtido mediante OGM», obtido mediante processo de produção no qual o último organismo vivo utilizado é um OGM, mas não contendo nem sendo constituído por OGM nem obtido a partir de OGM;
 
-61) «Aditivo alimentar», um aditivo alimentar na aceção do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0012));
+61) «Aditivo alimentar», um aditivo alimentar na aceção do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0012));
 
-62) «Aditivos para a alimentação animal», aditivos para a alimentação animal na aceção do artigo 2.º, n.º 2, alínea a), do Regulamento (CE) n.º 1831/2003 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0013));
+62) «Aditivos para a alimentação animal», aditivos para a alimentação animal na aceção do artigo 2.º, n.º 2, alínea a), do Regulamento (CE) n.º 1831/2003 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0013));
 
-63) «Nanomaterial artificial», um nanomaterial artificial na aceção do artigo 3.º, n.º 2, alínea f), do Regulamento (UE) 2015/2283 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0014));
+63) «Nanomaterial artificial», um nanomaterial artificial na aceção do artigo 3.º, n.º 2, alínea f), do Regulamento (UE) 2015/2283 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0014));
 
 64) «Equivalência», que obedece aos mesmos objetivos e princípios, mediante a aplicação de regras que asseguram o mesmo nível de garantia da conformidade;
 
 65) «Auxiliar tecnológico», o auxiliar tecnológico na aceção do artigo 3.º, n.º 2, alínea b), do Regulamento (CE) n.º 1333/2008 para os géneros alimentícios e do artigo 2.º, n.º 2, alínea h), do Regulamento (CE) n.º 1831/2003 para os alimentos para animais;
 
-66) «Enzima alimentar», enzima alimentar na aceção do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0015));
+66) «Enzima alimentar», enzima alimentar na aceção do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0015));
 
-67) «Radiações ionizantes», radiações ionizantes na aceção do artigo 4.º, ponto 46, da Diretiva 2013/59/Euratom do Conselho ([^16^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0016));
+67) «Radiações ionizantes», radiações ionizantes na aceção do artigo 4.º, ponto 46, da Diretiva 2013/59/Euratom do Conselho ([^16^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0016));
 
 68) «Género alimentício pré-embalado», um género alimentício pré-embalado na aceção do artigo 2.º, n.º 2, alínea e), do Regulamento (CE) n.º 1169/2011;
 
@@ -156,7 +156,7 @@ b) Resulta de atividades de reprodução biológica referidas no anexo II, parte
 
 70) «Cultivo em solo», a produção em solo vivo ou em solo misturado ou fertilizado com materiais e produtos autorizados na produção biológica em ligação com o subsolo e o substrato rochoso;
 
-71) «Produtos não transformados», produtos não transformados na aceção do artigo 2.º, n.º 1, alínea n), do Regulamento (UE) n.º 852/2004 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0017)), independentemente das operações de embalagem ou rotulagem;
+71) «Produtos não transformados», produtos não transformados na aceção do artigo 2.º, n.º 1, alínea n), do Regulamento (UE) n.º 852/2004 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0017)), independentemente das operações de embalagem ou rotulagem;
 
 72) «Produtos transformados», produtos transformados na aceção do artigo 2.º, n.º 1, alínea o), do Regulamento (CE) n.º 852/2004, independentemente das operações de embalagem ou rotulagem;
 

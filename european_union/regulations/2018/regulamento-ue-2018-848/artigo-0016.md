@@ -12,7 +12,7 @@ b) O anexo II, parte IV, ponto 2.2.2, no que se refere ao tipo e à composição
 
 c) O anexo II, parte IV, ponto 2.2.4, no que se refere ao cálculo da percentagem dos ingredientes agrícolas referidos no artigo 30.º, n.º 5, alínea a), subalínea ii), e alínea b), subalínea i), incluindo os aditivos alimentares cuja utilização está autorizada nos termos do artigo 24.º na produção biológica, e que são considerados ingredientes agrícolas para efeitos desse cálculo.
 
-Esses atos delegados não incluem a possibilidade de utilizar substâncias ou preparações aromatizantes que não sejam nem naturais, na aceção do artigo 16.º, n.^os^ 2, 3 e 4, do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0020)), nem biológicas.
+Esses atos delegados não incluem a possibilidade de utilizar substâncias ou preparações aromatizantes que não sejam nem naturais, na aceção do artigo 16.º, n.^os^ 2, 3 e 4, do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0020)), nem biológicas.
 
 3. A Comissão pode adotar atos de execução que determinem as técnicas autorizadas na transformação de géneros alimentícios.
 

@@ -32,6 +32,8 @@ e) no caso dos alimentos compostos para animais que não possam ser rotulados em
 
 2.1.3. Sem prejuízo do disposto na Diretiva 66/401/CEE, os operadores devem assegurar que o rótulo das embalagens de misturas de sementes de plantas forrageiras que contenham sementes biológicas, em conversão ou não biológicas de diferentes espécies de plantas para as quais tenha sido concedida uma autorização ao abrigo das condições pertinentes estabelecidas no anexo II, parte I, ponto 1.8.5., do presente regulamento, inclui informações sobre os componentes exatos da mistura, em percentagem de peso de cada espécie de componentes e, quando aplicável, de variedades.
 
+2.1.4. As informações a que se referem os pontos 2.1.1. e 2.1.2. podem ser apresentadas unicamente num documento de acompanhamento, se este puder ser incontestavelmente relacionado com a embalagem, contentor ou veículo que transporta o produto. O referido documento deve conter também informações relativas ao fornecedor ou ao transportador.
+
 2.2. Não é necessário fechar as embalagens, contentores ou veículos, se:
 
 a) O transporte tiver lugar diretamente entre dois operadores, ambos submetidos ao sistema de controlo biológico;

@@ -2,7 +2,7 @@
 
 Um ou mais elementos a preencher, se assim o decidir a autoridade competente, ou, quando aplicável, a autoridade ou organismo de controlo, que emite o certificado ao operador ou grupo de operadores em conformidade com o artigo 35.º do Regulamento (UE) 2018/848.
 
-| Nome do produto e/ou código da Nomenclatura Combinada (NC) conforme consta do Regulamento (CEE) n.º 2658/87 do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/32eac199-ac58-11ef-acb1-01aa75ed71a1.0016.02/DOC_2#E0037) [produtos abrangidos pelo Regulamento (UE) 2018/848] | □ Produção biológica □ Produção em conversão |
+| Nome do produto e/ou código da Nomenclatura Combinada (NC) conforme consta do Regulamento (CEE) n.º 2658/87 do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/e53b4885-0f16-11f0-b1a3-01aa75ed71a1.0020.02/DOC_1#E0037) [produtos abrangidos pelo Regulamento (UE) 2018/848] | □ Produção biológica □ Produção em conversão |
 | --- | --- |
 | (^1^) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1). |  |
 
