@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Condições técnicas de SCIEA](artigo-0015.md)
 
-[Artigo 16.º — Projetos e planos de SCIEA](artigo-0016.md)
+[Artigo 16.º — Projetos de SCIEA e medidas de autoproteção](artigo-0016.md)
 
 [Artigo 17.º — Operações urbanísticas](artigo-0017.md)
 
@@ -52,7 +52,7 @@
 
 [Artigo 22.º — Medidas de autoproteção](artigo-0022.md)
 
-[Artigo 23.º — Comércio e instalação de equipamentos de SCIEA](artigo-0023.md)
+[Artigo 23.º — Comércio, instalação e manutenção de equipamentos e sistemas de SCIEA](artigo-0023.md)
 
 [Artigo 24.º — Implementação das medidas de autoproteção](artigo-0024.md)
 
@@ -83,3 +83,25 @@
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Classes de reação ao fogo para produtos de construção](anexo-i/anexo.md)
+
+[Anexo II — Classes de resistência ao fogo padrão para produtos de construção](anexo-ii/anexo.md)
+
+[Anexo III — (quadros referidos no n.º 1 do artigo 12.º)](anexo-iii/anexo.md)
+
+[Anexo IV — Elementos do projeto da especialidade de SCIE, exigido para os edifícios e recintos](anexo-iv/anexo.md)
+
+[Artigo 1.º — Projeto da especialidade de SCIEA](anexo-iv/artigo-0001.md)
+
+[Artigo 2.º — Conteúdo da memória descritiva e justificativa de SCIEA](anexo-iv/artigo-0002.md)
+
+[Artigo 3.º — Conteúdo das peças desenhadas de SCIEA](anexo-iv/artigo-0003.md)
+
+[Anexo V — Fichas de segurança](anexo-v/anexo.md)
+
+[Artigo 1.º — Elaboração das fichas de segurança](anexo-v/artigo-0001.md)
+
+[Artigo 2.º — Conteúdo das fichas de segurança](anexo-v/artigo-0002.md)
