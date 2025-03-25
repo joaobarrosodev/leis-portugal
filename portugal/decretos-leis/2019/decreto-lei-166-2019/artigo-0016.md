@@ -48,6 +48,8 @@ d) Técnico de hotelaria;
 
 e) Técnico especializado.
 
-4 - A permanência na categoria de marinheiro praticante é limitada a um período de três anos, no decurso do qual deve ser obtida qualificação para a transição para outra categoria.
+4 - A permanência na categoria de marinheiro praticante é limitada a um período de três anos, no decurso do qual deve ser obtida qualificação para a transição para outra categoria, exceto quando se destine exclusivamente ao exercício de funções a bordo de embarcações de pesca, caso em que o limite é de cinco anos.
 
 5 - O conteúdo funcional e os requisitos de acesso às categorias e funções dos marítimos são aprovados por portaria dos membros do Governo responsáveis pelas áreas da defesa nacional e do mar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 36/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2025-912066245), em vigor a partir de 2025-03-25

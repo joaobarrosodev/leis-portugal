@@ -12,7 +12,11 @@ b) Os certificados de qualificação emitidos pelas entidades competentes dos Es
 
 c) Os certificados de competência emitidos pelas entidades competentes dos Estados-Membros da União Europeia, ou de países terceiros, que sejam Estados Parte da Convenção STCW-F.
 
-4 - A administração marítima aceita os certificados de qualificação, os certificados médicos e as provas documentais emitidos pelas entidades competentes dos Estados-Membros da União Europeia, ou sob a sua autoridade, em cópia em papel ou em formato digital, para efeitos de autorização do exercício de funções dos marítimos a bordo de navios de mar que arvoram a bandeira nacional.
+4 - A administração marítima, relativamente aos certificados de qualificação, aos certificados médicos e às provas documentais, em cópia em papel ou em formato digital:
+
+a) Aceita os emitidos por entidades competentes dos Estados-Membros da União Europeia, ou sob a sua autoridade, para efeitos de autorização do exercício de funções dos marítimos a bordo de navios de mar que arvoram a bandeira nacional;
+
+b) Reconhece os emitidos por entidades competentes de países terceiros, para efeitos de autorização do exercício de funções, por marítimos nacionais de países não abrangidos pelo n.º 1 do artigo 68.º, a bordo de embarcações de pesca que arvoram a bandeira nacional.
 
 5 - Os documentos de autenticação emitidos são acompanhados pelos originais dos certificados de competência e qualificação que estiveram na base da sua emissão, ficando todos na posse do marítimo.
 
@@ -25,3 +29,5 @@ c) Os certificados de competência emitidos pelas entidades competentes dos Esta
 a) Comprovação da experiência profissional;
 
 b) Prestação de uma prova de aptidão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 36/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2025-912066245), em vigor a partir de 2025-03-25
