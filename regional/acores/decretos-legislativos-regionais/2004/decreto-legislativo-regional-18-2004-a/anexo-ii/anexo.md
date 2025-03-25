@@ -1,13 +1,73 @@
-## Anexo II — Pontos de controlo obrigatório aos veículos constantes do anexo I
+## Anexo II — Pontos de controlo obrigatório aos veículos constantes do anexo i
 
-(conforme o artigo 7.º)
+(a que se refere o artigo 7.º)
 
-Veículos dos tipos 1 e 2 (motociclos e ciclomotores):
+Tratores agrícolas e seus reboques
 
-(ver documento original)
+| Pontos a controlar | Razões da não aprovação |
+| --- | --- |
+| 1 - Dispositivos de travagem: |  |
+| 1.1 - Estado mecânico e funcionamento: |  |
+| 1.1.1 - Cabos dos travões e comandos | Cabos/comandos danificadosDesgaste ou corrosão excessivosLigações dos cabos ou dos tirantes insegurasQuaisquer entraves ao movimento livre do dispositivo de travagemCurso excessivo no pedal ou reserva insuficiente (trator)Folgas transversais no pedal do travão (trator) |
+| 1.1.2 - Comportamento funcional | Travagem não modulável/ocorrência de bloqueamento (trator)Inexistência de variação gradual do esforço de travagem - trepidação (trator)Recuperação insuficiente após atuação (trator)Pedal do travão com superfície antiescorregamento inexistente, mal fixa ou gasta (trator)Travão de estacionamento com mau desempenho, bloqueio insuficiente ou curso longo |
+| 1.1.3 - Eficiência | Relação de travagem relacionada com a massa máxima autorizada inferior a 50 % (trator ou desacelerógrafo)Translação excessiva do veículo em teste de estrada |
+| 1.1.4 - Unidades de assistência à travagem | Bomba central (se existir) com fugas ou má fixaçãoInsuficiência de fluido ou falta de tampa do reservatório |
+| 1.1.5 - Cintas, discos e calços dos travões | Desgaste excessivo das cintasTambores (se acessíveis) com desgaste excessivoAtacados por óleo, gorduras, etc.Riscos e fissuras nos discos |
+| 1.1.6 - Sistema de acoplamento de travões (trator/reboque) | Torneiras ou válvulas deficientes, estanquidade nos acoplamentos insuficiente e montagem deficiente |
+| 2 - Direção: |  |
+| 2.1 - Volante/coluna (trator) | Folga radial ou longitudinalEstado dos rolamentos da coluna ou interferências no movimento completo do guiadorCardans com folgasFixação deficiente do volante/coluna, deformações ou soldadurasFixação defeituosa do sistema de direção |
+| 2.2 - Caixa de direção (trator) | Fixação deficienteFugas, folgas e estado dos guarda-pós |
+| 2.3 - Limitadores de direção (trator) | Regulação deficiente, deformação ou ausência |
+| 2.4 - Barras de direção, tirantes, rótulas e articulações (trator) | Deformações, fissuras ou soldadurasLigações defeituosas e folgas |
+| 2.5 - Direção assistida (trator) (quando existir) | Fugas de fluido e tubagem não homologada |
+| 3 - Visibilidade: |  |
+| 3.1 - Campo de visibilidade | Reduzido por colocação de objetos estranhos no para-brisas (tratores cabinados)Reduzido por aplicação de autocolantes nos vidros da frente e retaguarda (tratores cabinados)Reduzido por existência de palas de sol deterioradas ou ausência (tratores cabinados)Reduzido por existência de vidros com fissuras, riscos e manchas (tratores cabinados) |
+| 3.1.2 - Limpa-vidros e lava-vidros | Limpa-vidros e lava-vidros inoperacionais (tratores cabinados) |
+| 3.1.3 - Retrovisores | Espelhos retrovisores - ausência, deterioração ou fixação/regulação deficiente |
+| 4 - Luzes, refletores e equipamento elétrico: |  |
+| 4.1 - Luzes de estrada (máximos) e luzes de cruzamento (médios): |  |
+| 4.1.1 - Estado e funcionamento | Não funcionamento ou ausência de faróisÓticas, vidros, lâmpadas com deficiência ou partidasMontagem não regulamentar ou colocação deficienteCor de óticas ou vidros irregulares |
+| 4.1.2 - Alinhamento e eficácia | Orientação assimétricaIntensidade reduzida dos feixes luminosos. |
+| 4.1.3 - Interruptores | Mau estado ou fixação deficiente |
+| 4.2 - Luzes de presença, delimitadoras, chapa de matrícula | Estado deteriorado e funcionamento incorretoCor incorreta e eficiência visual insuficienteInterruptores em mau estado ou mal fixos |
+| 4.3 - Luzes de travagem, indicadores de mudança de direção e luzes de chapa de matrícula | Estado deteriorado e funcionamento incorretoCor incorreta ou eficiência visual insuficienteInterruptores em mau estado ou mal fixo |
+| 4.4 - Luzes de perigo | Estado, funcionamento de comutadoresNão funcionamento ou falta de intermitência |
+| 4.5 - Luzes de nevoeiro à retaguarda (quando instaladas) | Fixação, cor e eficácia não regulamentar |
+| 4.6 - Luz rotativa | Cor não regulamentar, ausência ou não funcionamento |
+| 4.7 - Refletores à retaguarda (não reboques) | Ausência, mau estado ou colocação irregular |
+| 4.8 - Placas retrorrefletoras (reboques) | Ausência, mau estado ou colocação irregular |
+| 4.9 - Triângulo de marcha lenta | Ausência, mau estado ou irregular |
+| 4.10 - Ligações elétricas | Estado, fixação deficiente |
+| 4.11 - Luzes do painel de instrumentos | Iluminação do velocímetro inexistente ou deficienteAusência de luzes avisadoras ou ineficiência |
+| 4.12 - Triângulo de pré-sinalização | Ausência, estado ou não homologação |
+| 5 - Equipamento diverso: |  |
+| 5.1 - Banco do condutor | Estado, deficiente fixação |
+| 5.2 - Bateria | Fixação |
+| 5.3 - Avisador sonoro | Funcionamento ou inexistência |
+| 5.4 - Velocímetro | Inexistente |
+| 6 - Efeitos nocivos: |  |
+| 6.1 - Sistema de escape | Fugas, montagem deficiente |
+| 6.2 - Emissão de gases de escape | Teor superior ao regulamentar |
+| 6.3 - Ruído | Nível superior ao regulamentar |
+| 6.4 - Derrames | Derrames de óleo ou fluidos poluentes |
+| 7 - Eixos, rodas, suspensão e transmissão: |  |
+| 7.1 - Eixos | Fissuras, deformações e soldaduras |
+| 7.2 - Jantes | Deformações, fissuras ou soldadurasFixação deficiente ou corrosão excessiva |
+| 7.3 - Pneumáticos | Profundidade dos rastos não regulamentarCortes, fissuras |
+| 7.5 - Transmissão | Apoios, fixação e fugas |
+| 8 - Quadro e acessórios do quadro: |  |
+| 8.1 - Estado geral | Deformações, corrosão e fissuras |
+| 8.2 - Tubos de escape e silenciador | Deficiente fixação, fugas ou corrosão excessiva |
+| 8.3 - Reservatório e canalizações de combustível | Inexistência de tampãoCanalizações deterioradas, má fixação ou deformações |
+| 8.4 - Cabina (se existir): |  |
+| 8.4.1 - Estado geral | Deformações, corrosão excessiva |
+| 8.4.2 - Fixação | Deficiente fixação |
+| 8.4.3 - Portas e fechos | Funcionamento deficiente |
+| 8.5 - Dispositivo de engate para reboque | Deformação ou má fixação do dispositivo de engateInexistência do dispositivo de segurança de engate |
+| 9 - Identificação do veículo: |  |
+| 9.1 - Chapa de matrícula | Deficiente ou inexistente |
+| 9.2 - Número do quadro | Não legível, inexistente ou diferente do constante no livrete |
 
-Veículos do tipo 3 (tractores agrícolas e seus reboques):
-
-(ver documento original)
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2025/A - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250), em vigor a partir de 2025-03-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 40/2006/A - Diário da República n.º 210/2006, Série I de 2006-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2006-546001), em vigor a partir de 2006-11-01

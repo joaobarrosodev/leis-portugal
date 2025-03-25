@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo das contra-ordenações, coimas e sanções acessórias estabelecidas nos Decretos-Leis n.os 550/99, de 15 de Dezembro, e 554/99, de 16 de Dezembro, as infracções ao disposto no presente diploma constituem contra-ordenações sancionadas com as seguintes coimas:
 
-a) De (euro) 25 a (euro) 125, a infracção ao disposto no artigo 9.º;
+a) (Revogada.)
 
 b) De (euro) 60 a (euro) 300, a circulação do veículo sem se fazer acompanhar dos documentos a que se refere o n.º 1 do artigo 12.º, salvo se os mesmos forem apresentados no prazo de oito dias à autoridade indicada pelo agente de fiscalização, caso em que a infracção é sancionada com coima de (euro) 30 a (euro) 150;
 
@@ -19,3 +19,5 @@ d) De (euro) 1000 a (euro) 5000, a infracção ao disposto nos n.os 4, 5 e 6 do 
 5 - Nas contra-ordenações previstas no presente diploma a negligência é sempre punida.
 
 6 - O processamento das contra-ordenações por infracção ao disposto no presente diploma e nos diplomas por este adaptados compete à direcção regional competente em matéria de transportes terrestres, sendo as correspondentes sanções aplicadas pelo respectivo director regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2025/A - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250), em vigor a partir de 2025-03-25

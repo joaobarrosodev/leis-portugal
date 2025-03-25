@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-05-13 | Decreto Legislativo Regional n.º 18/2004/A |
 | 2006-11-01 | Decreto Legislativo Regional n.º 40/2006/A |
+| 2025-03-25 | Decreto Legislativo Regional n.º 13/2025/A |
