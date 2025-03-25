@@ -9,3 +9,7 @@
 [Artigo 3.º](artigo-0003.md)
 
 [Artigo 4.º](artigo-0004.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
