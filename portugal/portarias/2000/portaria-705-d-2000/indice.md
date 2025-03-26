@@ -2,6 +2,16 @@
 
 [Diploma](preambulo.md)
 
+[1.º — Autorização para a realização de concurso local](1.md)
+
+[2.º — Aprovação do Regulamento](2.md)
+
+[3.º — Alterações ao Regulamento](3.md)
+
+[4.º — Aplicação](4.md)
+
+[5.º — Entrada em vigor](5.md)
+
 [Assinatura](assinatura.md)
 
 ## Anexo — REGULAMENTO DO CONCURSO LOCAL PARA A MATRÍCULA E INSCRIÇÃO NO CURSO BIETÁPICO DE LICENCIATURA EM TEATRO E EDUCAÇÃO MINISTRADO PELA ESCOLA SUPERIOR DE EDUCAÇÃO DE COIMBRA

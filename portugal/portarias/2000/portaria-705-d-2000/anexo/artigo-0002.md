@@ -1,8 +1,8 @@
 ###### Artigo 2.º — Avaliação da capacidade para a frequência
 
-1 - A avaliação da capacidade para a frequência do curso é efectuada através da realização de uma prova de ingresso e de uma prova de aptidão vocacional específica.
+1 - A avaliação da capacidade para a frequência do curso é efetuada através da realização das provas de ingresso e de uma prova de aptidão vocacional específica.
 
-2 - A prova de ingresso é fixada nos termos do artigo 20.º do Decreto-Lei n.º 296-A/98, de 25 de setembro, alterado pelos Decretos-Leis n.os 99/99, de 30 de março, 26/2003, de 7 de fevereiro, 76/2004, de 27 de março, 158/2004, de 30 de junho, 147-A/2006, de 31 de julho, 40/2007, de 20 de fevereiro, 45/2007, de 23 de fevereiro, 90/2008, de 30 de maio, retificado pela Declaração de Retificação n.º 32-C/2008, de 16 de junho, e 11/2020, de 2 de abril.
+2 - As provas de ingresso são fixadas nos termos do artigo 20.º do Decreto-Lei n.º 296-A/98, de 25 de setembro, na sua redação atual.
 
 3 - A prova de aptidão vocacional específica compreende as seguintes componentes:
 
@@ -25,5 +25,9 @@ a) Não apto; ou
 b) Apto, com uma classificação inteira no intervalo 100-200 pontos.
 
 7 - O idioma falado na prova específica é o português.
+
+> Nota: [Artigo 4.º, Portaria n.º 129/2025/1 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/portaria/129-2025-912256343) As alterações introduzidas pela Portaria n.º 129/2025/1, de 25 de março ao presente artigo produzem efeitos a partir da candidatura à matrícula e inscrição no ano letivo de 2025-2026, inclusive.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 129/2025/1 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/portaria/129-2025-912256343), em vigor a partir de 2025-03-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2022 - Diário da República n.º 108/2022, Série I de 2022-06-03](https://diariodarepublica.pt/dr/detalhe/portaria/155-2022-184356509), em vigor a partir de 2022-06-04
