@@ -2,7 +2,7 @@
 
 1 - A seleção dos candidatos ao curso é realizada com base:
 
-a) Na prova de ingresso ao ensino superior, onde deve ser obtida uma classificação mínima (igual ou superior a 95 pontos);
+a) Nas provas de ingresso ao ensino superior, onde deve ser obtida uma classificação mínima (igual ou superior a 95 pontos);
 
 b) Na prova de aptidão vocacional específica, onde deve ser obtido o resultado de Apto, conforme o previsto nas alíneas a) e b) do n.º 8 do artigo 2.º do presente Regulamento;
 
@@ -23,5 +23,9 @@ c) Resultado da seleção:
 i) Selecionado;
 
 ii) Excluído.
+
+> Nota: [Artigo 4.º, Portaria n.º 130/2025/1 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/portaria/130-2025-912256344) As alterações introduzidas pela Portaria n.º 130/2025/1, de 25 de março ao presente artigo produzem efeitos a partir da candidatura à matrícula e inscrição no ano letivo de 2025-2026, inclusive.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2025/1 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/portaria/130-2025-912256344), em vigor a partir de 2025-03-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 95/2022 - Diário da República n.º 31/2022, Série I de 2022-02-14](https://diariodarepublica.pt/dr/detalhe/portaria/95-2022-179008336), em vigor a partir de 2022-02-15
