@@ -46,11 +46,13 @@
 
 [Artigo 18.º — Fiscalização](artigo-0018.md)
 
+[Artigo 18.º-A — Qualidade do serviço postal](artigo-0018-a.md)
+
 [Artigo 19.º — Reposição](artigo-0019.md)
 
 [Artigo 20.º — Cobertura de encargos](artigo-0020.md)
 
-[Artigo 20-A — Regiões Autónomas](artigo-0020-a.md)
+[Artigo 20.º-A — Regiões Autónomas](artigo-0020-a.md)
 
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
