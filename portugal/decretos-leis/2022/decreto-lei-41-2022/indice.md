@@ -10,11 +10,13 @@
 
 [Artigo 4.º — Requisitos da mobilidade](artigo-0004.md)
 
+[Artigo 4.º-A — Incapacidade para o exercício de funções docentes e letivas](artigo-0004-a.md)
+
 [Artigo 5.º — Condições da mobilidade](artigo-0005.md)
 
 [Artigo 6.º — Limites da mobilidade](artigo-0006.md)
 
-[Artigo 7.º — Intervenção das escolas de destino](artigo-0007.md)
+[Artigo 7.º — Determinação da capacidade de acolhimento e colocação dos docentes](artigo-0007.md)
 
 [Artigo 8.º — Critérios de colocação](artigo-0008.md)
 
@@ -31,3 +33,5 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)

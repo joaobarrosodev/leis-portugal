@@ -1,5 +1,7 @@
-###### Artigo 7.º — Intervenção das escolas de destino
+###### Artigo 7.º — Determinação da capacidade de acolhimento e colocação dos docentes
 
-1 - Para efeitos de determinação da capacidade de acolhimento dos docentes em mobilidade por motivo de doença, o diretor do agrupamento de escolas ou escola não agrupada, ouvido o conselho pedagógico, define e comunica à Direção-Geral da Administração Escolar (DGAE) o número de docentes a acolher por grupo de recrutamento, dando prioridade aos grupos de recrutamento em que seja possível atribuir, pelo menos seis horas de componente letiva, com turma ou grupo de alunos durante o período de lecionação de disciplina ou área curricular não disciplinar.
+1 - A determinação da capacidade de acolhimento dos agrupamentos de escolas e das escolas não agrupadas é realizada pela Direção-Geral da Administração Escolar, não podendo exceder 10 % da dotação global do quadro de pessoal docente do agrupamento de escolas ou da escola não agrupada de destino.
 
-2 - Quando da aplicação do disposto no número anterior resulte uma capacidade de acolhimento inferior a 10 % da dotação global do quadro de pessoal docente do agrupamento de escolas ou escola não agrupada de destino, o diretor, ouvido o conselho pedagógico, comunica à DGAE o número de docentes a acolher, por grupo de recrutamento, até perfazer essa percentagem.
+2 - A colocação dos docentes é realizada pela Direção-Geral da Administração Escolar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43/2025 - Diário da República n.º 60/2025, Série I de 2025-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2025-912444915), em vigor a partir de 2025-03-27
