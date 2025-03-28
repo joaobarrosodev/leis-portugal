@@ -1,3 +1,9 @@
 ###### Artigo 17.º — Estatuto remuneratório
 
-O regime remuneratório dos médicos internos é aprovado por decreto regulamentar.
+1 - A estrutura remuneratória aplicável aos médicos internos que frequentem a formação médica pós-graduada é regulada por diploma próprio.
+
+2 - Sem prejuízo do disposto no número anterior, o pagamento do trabalho suplementar em serviço de urgência, prestado pelo médico interno que se encontre a frequentar a formação especializada correspondente ao 4.º ano e seguintes, corresponde a 80 % do valor/hora da remuneração da primeira posição remuneratória da categoria de assistente da carreira especial médica.
+
+3 - A remuneração dos médicos internos, após conclusão, com aproveitamento, da respetiva formação especializada, é, desde a data da homologação da avaliação final, correspondente à da primeira posição remuneratória da categoria de assistente da carreira especial médica.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 46/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2025-912653923), em vigor a partir de 2025-03-28, produz efeitos a partir de 2025-01-01
