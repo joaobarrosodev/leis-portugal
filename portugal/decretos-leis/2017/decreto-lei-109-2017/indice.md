@@ -32,7 +32,7 @@
 
 [Artigo 12.º — Condições de admissão](artigo-0012.md)
 
-[Artigo 13.º — Recrutamento](artigo-0013.md)
+[Artigo 13.º — Recrutamento e promoção](artigo-0013.md)
 
 [Artigo 14.º — Remunerações](artigo-0014.md)
 
