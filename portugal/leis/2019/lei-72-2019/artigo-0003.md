@@ -6,4 +6,6 @@
 
 3 - O exercício do direito potestativo de aquisição é feito por via judicial, sem prejuízo do disposto no artigo 5.º
 
-4 - O prazo referido no n.º 1 do presente artigo está sujeito à condição suspensiva de aprovação dos planos de regularização urbanística referidos no artigo 6.º
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 20/2025 - Diário da República n.º 40/2025, Série I de 2025-02-26](https://diariodarepublica.pt/dr/detalhe/lei/20-2025-908906755), em vigor a partir de 2025-03-28
