@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-03-20 | Decreto-Lei n.º 94/90 |
 | 1990-04-30 | Declaração |
+| 2025-03-28 | Decreto-Lei n.º 23/2021 |

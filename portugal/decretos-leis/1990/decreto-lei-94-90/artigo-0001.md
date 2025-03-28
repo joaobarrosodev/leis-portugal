@@ -204,4 +204,6 @@ Art. 28.º - 1 - ...
 
 Art. 31.º O Conselho Superior de Obras Públicas e Transportes detém as competências para se pronunciar sobre os problemas técnicos e económicos do Ministério do Planeamento e da Administração do Território, do Ministério da Educação, do Ministério das Obras Públicas, Transportes e Comunicações, do Ministério da Saúde e do Ministério dodo Ambiente e Recursos Naturais, nos termos do disposto no Decreto-Lei n.º 488/71, de 9 de Novembro, que os respectivos ministros lhe submeterem.»
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2025-03-28
+
 > Retificado pelo/a [Declaração - Diário da República n.º 99/1990, 2º Suplemento, Série I de 1990-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-182449), em vigor a partir de 1990-04-30
