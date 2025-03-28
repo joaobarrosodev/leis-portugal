@@ -38,4 +38,8 @@
 
 [Artigo 18.º — Extinção](artigo-0018.md)
 
+[Artigo 18.º-A — Estatuto de utilidade pública](artigo-0018-a.md)
+
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
