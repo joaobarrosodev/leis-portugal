@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Legislação aplicável](artigo-0002.md)
 
-[Artigo 3.º — Corpos de bombeiros profissionais](artigo-0003.md)
+[Artigo 3.º — Bombeiros profissionais](artigo-0003.md)
 
 [Artigo 4.º — Dependência administrativa](artigo-0004.md)
 
@@ -68,7 +68,9 @@
 
 ### Capítulo IV — Estatuto remuneratório
 
-[Artigo 29.º — Escalas salariais](artigo-0029.md)
+[Artigo 29.º — Tabela remuneratória](artigo-0029.md)
+
+[Artigo 29.º-A — Suplemento de condição de bombeiro sapador](artigo-0029-a.md)
 
 [Artigo 30.º — Promoção](artigo-0030.md)
 
@@ -103,3 +105,5 @@
 [Anexo II — (a que se refere o n.º 1 do artigo 29.º)](anexo-ii/anexo.md)
 
 [Anexo III — Conteúdo funcional](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere o n.º 2 do artigo 29.º)](anexo-iv/anexo.md)

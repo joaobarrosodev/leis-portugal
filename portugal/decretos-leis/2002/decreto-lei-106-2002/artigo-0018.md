@@ -6,7 +6,7 @@
 
 3 - O recrutamento dos candidatos ao estágio faz-se mediante concurso de prestação de provas de conhecimentos gerais e provas práticas, precedidas de inspecção médica para avaliar a robustez física dos candidatos e o estado geral de saúde, tendo em vista determinar a aptidão para o exercício das funções a que se candidatam.
 
-4 - A frequência do estágio é feita como recruta, sendo a remuneração correspondente ao índices 75 e 89, respectivamente, quando se trate do estágio para a carreira de bombeiro sapador ou de bombeiro municipal.
+4 - A frequência do estágio de formação é feita como recruta, sendo a remuneração correspondente à primeira posição remuneratória da categoria de bombeiro sapador da tabela remuneratória de bombeiro profissional.
 
 5 - A frequência do estágio é feita em regime de contrato administrativo de provimento, nos casos de indivíduos não vinculados à função pública, e em regime de comissão de serviço extraordinária, nos restantes casos, nos termos da lei geral.
 
@@ -17,5 +17,7 @@
 8 - O regulamento geral do estágio, contendo, designadamente, o sistema de funcionamento e a avaliação, é aprovado por despacho dos membros do Governo responsáveis pelas áreas da administração interna, da administração local, da Administração Pública e das florestas, ouvidas a Associação Nacional de Municípios Portugueses e as organizações sindicais.
 
 9 - Através de regulamento interno, a aprovar pela câmara municipal, pode cada município concretizar as normas previstas no regulamento geral previsto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2025-912653928), em vigor a partir de 2025-03-28, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 86/2019 - Diário da República n.º 124/2019, Série I de 2019-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2019-122857879), em vigor a partir de 2019-07-03
