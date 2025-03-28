@@ -111,3 +111,9 @@
 [Artigo 43.º — Equivalência à residência farmacêutica](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o artigo 31.º) Tabela remuneratória dos farmacêuticos em residência farmacêutica](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o artigo 43.º) Procedimento conducente à obtenção de equiparação, total ou parcial, à residência farmacêutica](anexo-ii/anexo.md)
