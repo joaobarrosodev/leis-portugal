@@ -62,7 +62,7 @@ c) Para contribuintes que tenham um rendimento coletável superior ao valor mín
 
 10 - Sem prejuízo do disposto no número anterior, caso o acordo de regulação do exercício em comum das responsabilidades parentais estabeleça uma partilha de despesas que não seja igualitária e que fixe quantitativamente, para o dependente, a percentagem que respeita a cada sujeito passivo, o cálculo das deduções à coleta deverá considerar as devidas percentagens constantes do referido acordo, sem prejuízo do disposto nos dois números seguintes.
 
-11 - Para efeito do disposto no número anterior devem os sujeitos passivos indicar no Portal das Finanças, até 15 de fevereiro do ano seguinte àquele a que o imposto respeita, a percentagem que lhes corresponde na partilha de despesas.
+11 - Para efeito do disposto no número anterior devem os sujeitos passivos indicar no Portal das Finanças, até ao final do mês de fevereiro do ano seguinte àquele a que o imposto respeita, a percentagem que lhes corresponde na partilha de despesas.
 
 12 - Caso os sujeitos passivos não efetuem a comunicação prevista no número anterior ou, efetuando, a soma das percentagens comunicadas por ambos os sujeitos passivos não corresponda a 100 %, o valor das deduções à coleta é dividido em partes iguais.
 
@@ -73,6 +73,8 @@ c) Para contribuintes que tenham um rendimento coletável superior ao valor mín
 a) Os limites dessas deduções são reduzidos para metade;
 
 b) As percentagens de dedução à coleta são aplicadas à totalidade das despesas de que cada sujeito passivo seja titular acrescida de 50 % das despesas de que sejam titulares os dependentes que integram o agregado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 

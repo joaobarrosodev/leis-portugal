@@ -37,3 +37,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-11-15 | Lei n.º 42/2024 |
 | 2025-01-01 | Lei n.º 45-A/2024 e mais 1 ato |
 | 2025-03-07 | Decreto-Lei n.º 13/2025 |
+| 2025-03-29 | Decreto-Lei n.º 35/2025 |

@@ -10,7 +10,7 @@ c) Entregar à Autoridade Tributária e Aduaneira uma declaração de modelo ofi
 
 i) Até ao dia 10 do mês seguinte ao do pagamento ou colocação à disposição, caso se trate de rendimentos do trabalho dependente, ainda que isentos ou não sujeitos a tributação, sem prejuízo de poder ser estabelecido por portaria do Ministro das Finanças a sua entrega anual nos casos em que tal se justifique;
 
-ii) Até ao dia 10 de fevereiro de cada ano, relativamente aos restantes rendimentos do ano anterior.
+ii) Até ao final do mês de fevereiro de cada ano, relativamente aos restantes rendimentos do ano anterior;
 
 d) Apresentar a declaração a que se refere a alínea anterior nos 30 dias imediatos à ocorrência de qualquer facto que determine a alteração dos rendimentos já declarados ou que implique a obrigação de os declarar.
 
@@ -61,6 +61,8 @@ c) Emitir a declaração prevista na alínea b) do n.º 1 nas condições previs
 14 - As instituições de crédito e sociedades financeiras que intervenham nas operações previstas na alínea b) do n.º 1 do artigo 10.º relativas a valores mobiliários devem entregar aos sujeitos passivos, no prazo previsto na alínea b) do n.º 1, documento onde identifique, relativamente aos títulos transacionados, a quantidade, a data e o valor histórico de aquisição e o valor de realização.
 
 15 - Para efeitos do disposto no número anterior, nas situações em que a data e o valor histórico de aquisição sejam desconhecidos é aplicável o disposto na parte final da alínea a) do artigo 48.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 

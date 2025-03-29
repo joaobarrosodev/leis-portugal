@@ -20,7 +20,7 @@ b) No termo do prazo legal de entrega a que se refere o n.º 1 do artigo 60.º, 
 
 5 - Os sujeitos passivos consideram-se notificados da liquidação efetuada nos termos do n.º 2 no momento da confirmação quando não haja lugar a cobrança de imposto, sendo notificados nos termos gerais nos restantes casos, através de carta registada.
 
-6 - Para efeitos do disposto no n.º 1, os sujeitos passivos podem, até 15 de fevereiro, indicar no Portal das Finanças os elementos pessoais relevantes, nomeadamente a composição do seu agregado familiar no último dia do ano a que o imposto respeite, mediante autenticação de todos os membros do agregado familiar.
+6 - Para efeitos do disposto no n.º 1, os sujeitos passivos podem, até ao final do mês de fevereiro, indicar no Portal das Finanças os elementos pessoais relevantes, nomeadamente a composição do seu agregado familiar no último dia do ano a que o imposto respeite, mediante autenticação de todos os membros do agregado familiar.
 
 7 - Caso os sujeitos passivos não efetuem a comunicação prevista no número anterior, a declaração de rendimentos provisória disponibilizada pela Autoridade Tributária e Aduaneira tem por base os elementos pessoais declarados em relação ao período de tributação anterior e, na sua falta, considera-se que o sujeito passivo não é casado ou unido de facto e não tem dependentes.
 
@@ -35,6 +35,8 @@ b) No termo do prazo legal de entrega a que se refere o n.º 1 do artigo 60.º, 
 12 - O disposto no presente artigo não abrange os sujeitos passivos que detenham ativos a que se refere o n.º 7 do artigo 57.º
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 13/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2025-909816057) A alteração introduzida no presente artigo é aplicável às declarações de rendimentos relativas aos anos de 2024 e seguintes, a entregar após dia 7 de março de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2025-909816057), em vigor a partir de 2025-03-07
 

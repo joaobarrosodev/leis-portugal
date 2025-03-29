@@ -1,6 +1,6 @@
 ###### Artigo 127.º — Comunicação de encargos
 
-1 - As instituições de crédito, as cooperativas de habitação, as empresas de locação financeira, as empresas de seguros e as empresas gestoras dos fundos e de outros regimes complementares referidos nos artigos 16.º, 17.º e 21.º do Estatuto dos Benefícios Fiscais, incluindo as associações mutualistas e as instituições sem fins lucrativos que tenham por objeto a prestação de cuidados de saúde, e as demais entidades que possam comparticipar em despesas de saúde, comunicam à Autoridade Tributária e Aduaneira, até ao final do mês de janeiro de cada ano, em declaração de modelo oficial, relativamente ao ano anterior e a cada sujeito passivo:
+1 - As instituições de crédito, as cooperativas de habitação, as empresas de locação financeira, as empresas de seguros e as empresas gestoras dos fundos e de outros regimes complementares referidos nos artigos 16.º, 17.º e 21.º do Estatuto dos Benefícios Fiscais, incluindo as associações mutualistas e as instituições sem fins lucrativos que tenham por objeto a prestação de cuidados de saúde, e as demais entidades que possam comparticipar em despesas de saúde, comunicam à Autoridade Tributária e Aduaneira, até ao final do mês de fevereiro de cada ano, em declaração de modelo oficial, relativamente ao ano anterior e a cada sujeito passivo:
 
 a) Os juros suportados respeitantes a dívidas contraídas com a aquisição, construção ou beneficiação de imóveis para habitação própria e permanente ou arrendamento;
 
@@ -15,5 +15,7 @@ e) As importâncias pagas aos beneficiários com inobservância das condições 
 2 - (Revogado.)
 
 3 - As entidades que recebam ou paguem importâncias suscetíveis de dedução à coleta devem entregar, a solicitação dos sujeitos passivos, documento comprovativo das mesmas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02

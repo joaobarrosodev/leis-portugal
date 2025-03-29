@@ -18,7 +18,7 @@ c) Que tenham sido objeto de comunicação nos termos dos n.os 2 e 5.
 
 d) Que conste de faturas que titulem prestações de serviços e aquisições de bens, tributados à taxa normal do IVA, comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 198/2012, de 24 de agosto, ou emitidas no Portal das Finanças, nos termos da alínea a) do n.º 1 do artigo 115.º, pelos emitentes que estejam enquadrados nos setores de atividade referidos na alínea a), desde que devidamente justificados através de receita médica.
 
-2 - Os estabelecimentos públicos de saúde são obrigados a comunicar à Autoridade Tributária e Aduaneira, através de modelo a aprovar por portaria do membro do Governo responsável pela área das finanças, o valor das taxas moderadoras pagas pelos sujeitos passivos, cujos montantes são considerados para efeitos da dedução à coleta prevista no número anterior.
+2 - Os estabelecimentos públicos de saúde são obrigados a comunicar à Autoridade Tributária e Aduaneira, até ao final do mês de fevereiro do ano seguinte àquele em que ocorreu o respetivo pagamento, através de modelo a aprovar por portaria do membro do Governo responsável pela área das finanças, o valor das taxas moderadoras pagas pelos sujeitos passivos, cujos montantes são considerados para efeitos da dedução à coleta prevista no número anterior.
 
 3 - O disposto no número anterior é igualmente aplicável, com as necessárias adaptações, às prestações de serviços e transmissões de bens efetuadas pelas entidades a que se refere a subalínea ii) da alínea b) do n.º 6 do artigo 78.º, exceto quando emitam e comuniquem faturas.
 
@@ -31,6 +31,8 @@ d) Que conste de faturas que titulem prestações de serviços e aquisições de
 7 - Para efeitos do disposto na alínea d) do n.º 1 os sujeitos passivos estão obrigados a indicar no Portal das Finanças quais as faturas que titulam aquisições devidamente justificadas através de receita médica.
 
 8 - Nas atividades previstas na alínea a) do n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
