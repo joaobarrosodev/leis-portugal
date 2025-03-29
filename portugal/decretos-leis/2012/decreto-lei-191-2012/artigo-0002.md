@@ -38,4 +38,6 @@ p) Assegurar a definição e coordenação de um centro de competências para a 
 
 3 - A ação da DGO exerce-se no âmbito do sector público administrativo, sobre todas as entidades, independentemente do seu grau de autonomia ou estatuto especial, e ainda, no que se refere à recolha e tratamento de informação de natureza financeira, sobre as restantes entidades do sector empresarial do Estado.
 
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 53/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2025-912820661), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-04-01
+
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
