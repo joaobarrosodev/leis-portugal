@@ -74,7 +74,7 @@
 
 [Artigo 27.º — Norma subsidiária](artigo-0027.md)
 
-[Artigo 27.º-A — Norma transitória quanto à reafetação de trabalhadores](artigo-0027-a.md)
+[Artigo 27.º-A — Norma transitória](artigo-0027-a.md)
 
 [Artigo 28.º — Referências legais](artigo-0028.md)
 

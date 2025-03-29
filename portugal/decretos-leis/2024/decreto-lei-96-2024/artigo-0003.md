@@ -114,12 +114,16 @@ h) A DGLAB, nas seguintes matérias:
 
 i) Gerir o arquivo histórico;
 
-ii) Gestão e disponibilização do acervo de objetos e documentos relativos a factos históricos;
+ii) Gestão e disponibilização do acervo de documentos relativos a factos históricos;
 
 iii) Recolha, tratamento, conservação e comunicação dos arquivos que deixem de ser de uso corrente por parte dos organismos produtores;
 
-iv) Assegurar a gestão da biblioteca da SGPCM.
+iv) Assegurar a gestão da biblioteca da SGPCM;
+
+i) A MMP, E. P. E., em matéria de gestão e disponibilização do acervo de objetos relativos a factos históricos.
 
 2 - As competências transferidas para a SG-Gov em matéria de comunicação social previstas na alínea a) do n.º 2 do artigo 1.º e na subalínea xvi) da alínea a) do n.º 1 do presente artigo são, pelo presente decreto-lei, delegadas na Estrutura de Missão para a Comunicação Social, durante o prazo pelo qual foi constituída nos termos da Resolução do Conselho de Ministros n.º 105/2024, de 21 de agosto, com exceção das relativas à fiscalização, instrução e decisão de processos de contraordenação.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29, produz efeitos a partir de 2024-11-01
 
 > Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 114-B/2024 - Diário da República n.º 250/2024, Suplemento, Série I de 2024-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2024-901403813), em vigor a partir de 2024-12-27, produz efeitos a partir de 2025-01-01

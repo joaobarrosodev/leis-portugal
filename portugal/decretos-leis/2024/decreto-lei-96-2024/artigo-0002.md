@@ -18,8 +18,12 @@ f) O Centro de Planeamento e Avaliação de Políticas Públicas (PLANAPP);
 
 g) A DGLAB;
 
-h) A ESTAMO - Imobiliárias, S. A. (ESTAMO, S. A.).
+h) A ESTAMO - Imobiliárias, S. A. (ESTAMO, S. A.);
+
+i) A Museus e Monumentos de Portugal, E. P. E. (MMP, E. P. E.).
 
 3 - Os serviços e entidades referidos nas alíneas b) a g) do número anterior são objeto de reestruturação.
 
 4 - O presente decreto-lei não prejudica o disposto no n.º 3 do artigo 2.º do Decreto-Lei n.º 43-B/2024, de 2 de julho, relativo às áreas governativas dos negócios estrangeiros, da defesa nacional e da administração interna, cujos serviços são objeto de reestruturação, nos termos a definir em diploma próprio.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29, produz efeitos a partir de 2024-11-01
