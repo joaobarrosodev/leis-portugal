@@ -9,3 +9,7 @@
 4 - Os associados do CEJURE podem ser de nível 2, ao qual correspondem os níveis remuneratórios 47 e 39 da tabela remuneratória única dos trabalhadores que exercem funções públicas, consoante estejam ou não, respetivamente, em regime de exclusividade, de acordo com o despacho de nomeação.
 
 5 - Para a determinação do nível aplicável, nos termos do número anterior, releva a formação específica e experiência profissional, ao serviço da Administração Pública, docência universitária, advocacia ou outras profissões jurídicas, juntamente com outros fatores objetivamente significativos no respetivo currículo.
+
+6 - Excecionalmente, poderão ser nomeados associados doutores, mestres ou licenciados, de reconhecida idoneidade e mérito, noutras áreas científicas adequadas à condução de atividades ou projetos no âmbito das atribuições do CEJURE, designadamente nas áreas da administração pública, das ciências sociais, da comunicação, da economia, da gestão, das finanças, da informática ou das tecnologias de informação, sendo-lhes correspondentemente aplicáveis o disposto nos números anteriores, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29
