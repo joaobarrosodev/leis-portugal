@@ -4,10 +4,14 @@
 
 2 - O registo referido no número anterior deve ser efetuado, o mais tardar, no 1.º dia útil seguinte ao da realização das operações, com base em duplicados das faturas emitidas, em extratos diários produzidos pelos equipamentos eletrónicos relativos a todas as operações realizadas ou em folhas de caixa, que podem substituir o mesmo registo desde que contenham a indicação inequívoca de um único total diário.
 
-3 - Os registos diários a que se referem os números anteriores devem ser objecto de relevação contabilística ou de inscrição nos livros referidos no artigo 50.º, conforme os casos, no prazo previsto no artigo 45.º
+3 - Os registos diários a que se referem os números anteriores devem ser objeto de relevação contabilística ou de classificação nos termos do artigo 50.º, conforme os casos, no prazo previsto no artigo 45.º
 
 4 - (Revogado.)
 
 5 - A opção pela elaboração de folhas de caixa a que se refere o n.º 2 não dispensa a obrigatoriedade de conservação dos duplicados das faturas e dos demais documentos ali referidos nas condições e prazo previstos no artigo 52.º
+
+> Nota: [Artigo 18.º, Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926) A alteração ao presente artigo, é aplicável às operações, passivas e ativas, realizadas a partir de 1 de julho de 2025.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01

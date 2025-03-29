@@ -114,6 +114,8 @@
 
 [Artigo 29.º — Obrigações em geral](anexo-iv/artigo-0029.md)
 
+[Artigo 29.º-A — Declaração periódica automática](anexo-iv/artigo-0029-a.md)
+
 [Artigo 30.º — Representante fiscal](anexo-iv/artigo-0030.md)
 
 [Artigo 31.º — Declaração de início de actividade](anexo-iv/artigo-0031.md)
@@ -138,7 +140,7 @@
 
 [Artigo 40.º — Faturas simplificadas](anexo-iv/artigo-0040.md)
 
-[Artigo 41.º — Prazo de entrega das declarações periódicas](anexo-iv/artigo-0041.md)
+[Artigo 41.º — Prazo de entrega da declaração periódica](anexo-iv/artigo-0041.md)
 
 [Artigo 42.º — Conceito de volume de negócios](anexo-iv/artigo-0042.md)
 
@@ -156,29 +158,41 @@
 
 [Artigo 49.º — Apuramento da base tributável nas facturas com imposto incluído](anexo-iv/artigo-0049.md)
 
-[Artigo 50.º — Livros de registo](anexo-iv/artigo-0050.md)
+[Artigo 50.º — Registo das operações efetuadas por sujeitos passivos que não disponham de contabilidade organizada](anexo-iv/artigo-0050.md)
 
 [Artigo 51.º — Registo dos bens de investimento](anexo-iv/artigo-0051.md)
 
 [Artigo 51.º-A — Obrigação de conservação de registos pelas interfaces eletrónicas](anexo-iv/artigo-0051-a.md)
 
-[Artigo 52.º — Prazo de arquivo e conservação de livros, registos e documentos de suporte](anexo-iv/artigo-0052.md)
+[Artigo 52.º — Prazo de arquivo e conservação dos registos e documentos de suporte](anexo-iv/artigo-0052.md)
 
 #### Secção IV — Regimes especiais
 
 ##### Subsecção I — Regime de isenção
 
-[Artigo 53.º — Âmbito de aplicação](anexo-iv/artigo-0053.md)
+[Artigo 52.º-A — Definições](anexo-iv/artigo-0052-a.md)
+
+[Artigo 52.º-B — Volume de negócios](anexo-iv/artigo-0052-b.md)
+
+[Artigo 53.º — Âmbito de aplicação no território nacional](anexo-iv/artigo-0053.md)
 
 [Artigo 54.º — Passagem dos regimes de tributação ao regime especial de isenção](anexo-iv/artigo-0054.md)
 
-[Artigo 55.º — Renúncia](anexo-iv/artigo-0055.md)
+[Artigo 55.º — Opção pelo regime de tributação](anexo-iv/artigo-0055.md)
 
-[Artigo 56.º — Mudança de regime](anexo-iv/artigo-0056.md)
+[Artigo 56.º — Impedimentos](anexo-iv/artigo-0056.md)
 
-[Artigo 57.º — Facturação](anexo-iv/artigo-0057.md)
+[Artigo 57.º — Obrigações declarativas e de faturação](anexo-iv/artigo-0057.md)
 
-[Artigo 58.º — Obrigações de faturação, declarativas e período em que passa a ser devido o imposto](anexo-iv/artigo-0058.md)
+[Artigo 58.º — Cessação do regime de isenção e período em que passa a ser devido o imposto](anexo-iv/artigo-0058.md)
+
+[Artigo 58.º-A — Aplicação do regime de isenção em outros Estados-Membros](anexo-iv/artigo-0058-a.md)
+
+[Artigo 58.º-B — Declaração trimestral](anexo-iv/artigo-0058-b.md)
+
+[Artigo 58.º-C — Outras obrigações](anexo-iv/artigo-0058-c.md)
+
+[Artigo 58.º-D — Desativação do número individual de identificação ou atualização da informação associada](anexo-iv/artigo-0058-d.md)
 
 [Artigo 59.º — Dispensa de obrigações](anexo-iv/artigo-0059.md)
 
@@ -210,7 +224,7 @@
 
 [Artigo 64.º — Mudança de regime](anexo-iv/artigo-0064.md)
 
-[Artigo 65.º — Registo das operações e livros obrigatórios](anexo-iv/artigo-0065.md)
+[Artigo 65.º — Registo das operações](anexo-iv/artigo-0065.md)
 
 [Artigo 66.º — Passagem compulsiva ao regime normal de tributação](anexo-iv/artigo-0066.md)
 
@@ -260,7 +274,7 @@
 
 [Artigo 80.º-B — Devedor do imposto](anexo-iv/artigo-0080-b.md)
 
-[Artigo 81.º — Volume de negócios dos sujeitos passivos isentos com actividade acessória tributável](anexo-iv/artigo-0081.md)
+[Artigo 81.º — Volume de negócios dos sujeitos passivos que pratiquem operações isentas sem direito a dedução](anexo-iv/artigo-0081.md)
 
 [Artigo 82.º — Notificações](anexo-iv/artigo-0082.md)
 
