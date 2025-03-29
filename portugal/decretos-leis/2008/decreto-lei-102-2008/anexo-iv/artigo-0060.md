@@ -1,6 +1,6 @@
 ###### Artigo 60.º — Âmbito de aplicação
 
-1 - Sem prejuízo do disposto no n.º 2 do artigo 53.º, os retalhistas que sejam pessoas singulares, não possuam nem sejam obrigados a possuir contabilidade organizada para efeitos do IRS e não tenham tido no ano civil anterior um volume de compras superior a (euro) 50 000, para apurar o imposto devido ao Estado, aplicam um coeficiente de 25 % ao valor do imposto suportado nas aquisições de bens destinados a vendas sem transformação.
+1 - Sem prejuízo do disposto no n.º 1 do artigo 53.º, os retalhistas que sejam pessoas singulares, não possuam nem sejam obrigados a possuir contabilidade organizada para efeitos do IRS e não tenham tido no ano civil anterior um volume de compras superior a (euro) 50 000, para apurar o imposto devido ao Estado, aplicam um coeficiente de 25 % ao valor do imposto suportado nas aquisições de bens destinados a vendas sem transformação.
 
 2 - Ao imposto determinado nos termos do número anterior é deduzido o valor do imposto suportado na aquisição ou locação de bens de investimento e outros bens para uso da própria empresa, salvo tratando-se dos que estejam excluídos do direito à dedução nos termos do n.º 1 do artigo 21.º
 
@@ -17,3 +17,5 @@
 8 - Não podem beneficiar do regime especial previsto no n.º 1 os retalhistas que pratiquem operações de importação, exportação ou actividades com elas conexas, operações intracomunitárias referidas na alínea c) do n.º 1 do artigo 1.º ou prestações de serviços não isentas de valor anual superior a (euro) 250 nem aqueles cuja actividade consista na transmissão dos bens ou prestação dos serviços mencionados no anexo E do presente Código.
 
 9 - São excluídas do regime especial, ficando sujeitas à disciplina particular ou geral do IVA, consoante o caso, as transmissões de bens e as prestações de serviços mencionados no anexo E do presente Código efectuadas a título ocasional, bem como as transmissões de bens do activo imobilizado dos retalhistas sujeitos ao regime previsto no presente artigo, os quais devem adicionar, se for caso disso, o respectivo imposto ao apurado nos termos do n.º 1, para efeitos da sua entrega nos cofres do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2025-912066244), em vigor a partir de 2025-03-29

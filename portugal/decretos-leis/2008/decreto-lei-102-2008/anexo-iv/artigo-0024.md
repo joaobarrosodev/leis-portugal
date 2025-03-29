@@ -20,10 +20,12 @@ c) A diferença positiva ou negativa divide-se por 5 ou por 20, conforme o caso,
 
 a) O sujeito passivo, devido a alteração da actividade exercida ou por imposição legal, passe a realizar exclusivamente operações isentas sem direito à dedução;
 
-b) O sujeito passivo passe a realizar exclusivamente operações isentas sem direito à dedução, em virtude do disposto no n.º 3 do artigo 12.º ou nos n.os 3 e 4 do artigo 55.º;
+b) O sujeito passivo passe a realizar exclusivamente operações isentas sem direito à dedução, em virtude do disposto no n.º 3 do artigo 12.º ou nos n.os 3 e 5 do artigo 55.º;
 
 c) O imóvel passe a ser objecto de uma locação isenta nos termos do n.º 29) do artigo 9.º
 
 7 - As regularizações previstas nos n.os 3 e 4 não são aplicáveis aos bens do activo imobilizado de valor unitário inferior a (euro) 2500 nem aos que, nos termos do Decreto Regulamentar n.º 2/90, de 12 de Janeiro, tenham um período de vida útil inferior a cinco anos.
 
 8 - As regularizações previstas nos números anteriores deve constar da declaração do último período do ano a que respeita.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2025-912066244), em vigor a partir de 2025-03-29

@@ -6,6 +6,8 @@ a) Transmissões de bens efetuadas por retalhistas ou vendedores ambulantes a n�
 
 b) Outras transmissões de bens e prestações de serviços em que o montante da fatura não seja superior a (euro) 100.
 
+c) Transmissões de bens e prestações de serviços efetuadas por sujeitos passivos abrangidos pelo regime de isenção previsto no artigo 53.º
+
 2 - As faturas referidas no número anterior devem ser datadas, numeradas sequencialmente e conter os seguintes elementos:
 
 a) Nome ou denominação social e número de identificação fiscal do fornecedor dos bens ou prestador dos serviços;
@@ -31,6 +33,8 @@ b) Transmissões de bens efetuadas através de aparelhos de distribuição autom
 6 - A faculdade referida no número anterior pode ser declarada aplicável pelo Ministro das Finanças a outras categorias de sujeitos passivos que forneçam a consumidores finais serviços caracterizados pela sua uniformidade, frequência e valor limitado.
 
 7 - O Ministro das Finanças pode, nos casos em que julgue conveniente, e para os fins previstos neste Código, equiparar certos documentos de uso comercial a faturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2025-912066244), em vigor a partir de 2025-03-29
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
 

@@ -1,6 +1,6 @@
-###### Artigo 55.º — Renúncia
+###### Artigo 55.º — Opção pelo regime de tributação
 
-1 - Os sujeitos passivos susceptíveis de beneficiar da isenção do imposto nos termos do artigo 53.º podem a ela renunciar e optar pela aplicação normal do imposto às suas operações tributáveis ou, no caso de serem retalhistas, pelo regime especial previsto no artigo 60.º
+1 - Os sujeitos passivos suscetíveis de beneficiar da isenção do imposto nos termos do n.º 1 do artigo 53.º podem a ela renunciar e optar pela aplicação do imposto às suas operações tributáveis ou, no caso de serem retalhistas, pelo regime especial previsto no artigo 60.º
 
 2 - O direito de opção é exercido mediante a entrega da declaração de início ou de alterações, consoante os casos, produzindo efeitos a partir da data da sua apresentação.
 
@@ -9,3 +9,5 @@
 4 - A declaração referida no número anterior só pode ser apresentada durante o mês de Janeiro de um dos anos seguintes àquele em que se tiver completado o prazo do regime de opção, produzindo efeitos a partir de 1 de Janeiro do ano da sua apresentação.
 
 5 - No caso de modificação essencial das condições de exercício da actividade económica, pode o sujeito passivo, independentemente do prazo previsto no número anterior, solicitar, mediante requerimento a entregar no serviço de finanças competente, a passagem ao regime de isenção, com efeitos a partir da data para o efeito mencionada na notificação do deferimento do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2025-912066244), em vigor a partir de 2025-03-29

@@ -8,7 +8,7 @@ b) Transmissões de bens e prestações de serviços que consistam em:
 
 I) Exportações e operações isentas nos termos do artigo 14.º;
 
-II) Operações efectuadas no estrangeiro que seriam tributáveis se fossem efectuadas no território nacional;
+II) Operações efetuadas no estrangeiro que seriam tributadas se fossem efetuadas no território nacional, com exceção das operações isentas ao abrigo do regime de isenção das pequenas empresas;
 
 III) Prestações de serviços cujo valor esteja incluído na base tributável de bens importados, nos termos da alínea b) do n.º 2 do artigo 17.º;
 
@@ -19,3 +19,5 @@ V) Operações isentas nos termos dos n.os 27) e 28) do artigo 9.º, quando o de
 VI) Operações isentas nos termos do artigo 7.º do Decreto-Lei n.º 394-B/84, de 26 de Dezembro.
 
 2 - Não confere, porém, direito à dedução o imposto respeitante a operações que dêem lugar aos pagamentos referidos na alínea c) do n.º 6 do artigo 16.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2025-912066244), em vigor a partir de 2025-03-29
