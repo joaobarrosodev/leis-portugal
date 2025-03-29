@@ -28,4 +28,6 @@ k) Assegurar as funções de entidade coordenadora do programa orçamental, bem 
 
 l) Elaborar estudos e pareceres, emitir orientações e prestar apoio técnico, procedendo igualmente à sistematização da respetiva informação, no que respeita à gestão e organização de recursos humanos, ao Sistema de Avaliação de Desempenho da Administração Pública, criação ou alteração e gestão de mapas de pessoal, relativamente aos serviços, entidades e outras estruturas do ME.
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 52/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2025-912820660), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-04-01
+
 > Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 114-B/2024 - Diário da República n.º 250/2024, Suplemento, Série I de 2024-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2024-901403813), em vigor a partir de 2024-12-27, produz efeitos a partir de 2025-01-01
