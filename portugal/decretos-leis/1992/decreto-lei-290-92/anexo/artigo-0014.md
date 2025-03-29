@@ -20,6 +20,10 @@ d) As transmissões de bens sujeitos a impostos especiais de consumo, efetuadas 
 
 6 - O disposto nos n.os 3 a 5 não é aplicável nas situações previstas nos n.os 9 e 10 do artigo 3.º do Código do IVA.
 
+7 - As isenções previstas nas alíneas a) e d) do n.º 1 não se aplicam às transmissões de bens efetuadas por sujeitos passivos abrangidos pelo regime especial de isenção do artigo 53.º do Código do IVA.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 35/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2025-912066244), em vigor a partir de 2025-03-29
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
