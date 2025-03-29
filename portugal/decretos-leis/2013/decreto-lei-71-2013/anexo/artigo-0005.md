@@ -2,7 +2,7 @@
 
 1 - Os sujeitos passivos abrangidos pelas disposições do presente regime devem comunicar à AT, por via eletrónica, no Portal das Finanças, qualquer dos seguintes factos, logo que estes ocorram:
 
-a) Tenha sido atingido no ano civil um volume de negócios, para efeitos de IVA, superior a 500 000,00 EUR;
+a) Tenha sido atingido no ano civil um volume de negócios, para efeitos de IVA, superior a 2 000 000,00 EUR;
 
 b) Sempre que os sujeitos passivos passem a efetuar exclusivamente operações excluídas pelo n.º 2 do artigo 1.º.
 
@@ -25,3 +25,5 @@ b) A cessação oficiosa a que se refere o número anterior produz efeitos de fo
 5 - Nos casos de passagem do regime geral de exigibilidade ao regime de IVA de caixa, ou inversamente, a AT pode tomar as medidas que julgue necessárias a fim de evitar que o sujeito passivo usufrua de vantagens injustificadas ou sofra prejuízos igualmente injustificados.
 
 6 - A cessação oficiosa do regime efetuada de acordo com o disposto no n.º 2 é precedida de audição prévia do interessado, cabendo recurso hierárquico da decisão definitiva, a interpor nos termos definidos no Código do Procedimento e de Processo Tributário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 34/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2025-912066243), produz efeitos a partir de 2025-07-01
