@@ -22,8 +22,12 @@ h) O Instituto do Turismo de Portugal, I. P. (Turismo de Portugal, I. P.);
 
 i) A Agência para o Clima, I. P. (ApC, I. P.);
 
-j) A ESTAMO - Imobiliárias, S. A. (ESTAMO, S. A.).
+j) A ESTAMO - Imobiliárias, S. A. (ESTAMO, S. A.);
+
+k) A Museus e Monumentos de Portugal, E. P. E. (MMP, E. P. E.).
 
 3 - Os serviços e entidades referidos nas alíneas a) a h) do número anterior são objeto de reestruturação.
 
 4 - O presente decreto-lei não prejudica o disposto no n.º 3 do artigo 2.º do Decreto-Lei n.º 43-B/2024, de 2 de julho, na sua redação atual, relativo às áreas governativas dos negócios estrangeiros, da defesa nacional e da administração interna, cujos serviços são objeto de reestruturação, nos termos a definir em diploma próprio.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-01-01

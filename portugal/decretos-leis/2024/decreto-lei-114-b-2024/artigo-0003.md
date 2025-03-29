@@ -68,7 +68,7 @@ i) Gestão do arquivo histórico;
 
 ii) Gestão da biblioteca da SG;
 
-iii) Gestão e disponibilização do acervo de objetos e documentos relativos a factos históricos;
+iii) Gestão e disponibilização do acervo de documentos relativos a factos históricos;
 
 iv) Recolha, tratamento, conservação e comunicação dos arquivos que deixem de ser de uso corrente por parte dos organismos produtores;
 
@@ -82,4 +82,8 @@ h) O Turismo de Portugal, I. P., em matéria de gestão da rede informática e d
 
 i) A ApC, I. P., em matéria de gestão do Fundo Azul;
 
-j) A ESTAMO, S. A., em matéria de gestão do património imobiliário, através da Unidade de Gestão Patrimonial, competindo-lhe a administração de todos os edifícios afetos à atividade da SG, bem como dos serviços, entidades e estruturas a quem presta apoio.
+j) A ESTAMO, S. A., em matéria de gestão do património imobiliário, através da Unidade de Gestão Patrimonial, competindo-lhe a administração de todos os edifícios afetos à atividade da SG, bem como dos serviços, entidades e estruturas a quem presta apoio;
+
+k) A MMP, E. P. E., em matéria de gestão e disponibilização do acervo de objetos relativos a factos históricos.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-01-01
