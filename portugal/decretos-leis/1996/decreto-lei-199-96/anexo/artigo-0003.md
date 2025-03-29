@@ -10,13 +10,7 @@ c) A outro sujeito passivo, desde que a transmissão feita por este tenha tido p
 
 d) A outro sujeito passivo revendedor, desde que a transmissão dos bens por esse outro sujeito passivo revendedor tenha sido efectuada ao abrigo do disposto neste diploma, ou de regulamentação idêntica vigente no Estado membro onde a transmissão dos bens tiver sido efectuada.
 
-2 - Os sujeitos passivos revendedores poderão optar pela aplicação do regime especial de tributação da margem, previsto neste diploma, às seguintes transmissões:
-
-a) De objectos de arte, de colecção ou de antiguidades que eles próprios tenham importado;
-
-b) De objectos de arte que tenham sido adquiridos no interior da Comunidade ao seu autor, aos seus herdeiros ou legatários;
-
-c) De objectos de arte que tenham sido adquiridos a um outro sujeito passivo, não revendedor, desde que a transmissão por esse outro sujeito passivo ou a aquisição intracomunitária dos bens pelo sujeito passivo, revendedor, se for caso disso, tenha beneficiado da aplicação da taxa reduzida de imposto prevista nas alíneas c) e e) do artigo 15.º deste Regime Especial.
+2 -  Os sujeitos passivos revendedores podem optar pela aplicação do regime especial de tributação da margem, previsto neste diploma, à transmissão de objetos de coleção ou de antiguidades que eles próprios tenham importado.
 
 3 - O direito de opção será exercido relativamente ao conjunto das operações referidas no número anterior, mediante comunicação prévia à Direcção-Geral dos Impostos, produzindo efeitos imediatos.
 
@@ -25,3 +19,5 @@ c) De objectos de arte que tenham sido adquiridos a um outro sujeito passivo, n�
 5 - Decorrido o prazo a que se refere o número anterior, se o sujeito passivo pretender renunciar à opção efectuada relativamente aos bens adquiridos nas condições previstas no n.º 2 deste artigo, deverá comunicar esse facto à Direcção-Geral dos Impostos.
 
 6 - A comunicação referida no número anterior só poderá ser apresentada durante o mês de Janeiro de um dos anos seguintes àquele em que se tiver completado o prazo do regime de opção, produzindo efeitos a partir de 1 de Janeiro do ano da sua apresentação, podendo ser exercido o direito à dedução do imposto respeitante aos bens adquiridos durante o período da opção e que se encontrem em existência no final do ano.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 33/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2025-912066242), em vigor a partir de 2025-03-29
