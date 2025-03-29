@@ -32,6 +32,8 @@
 
 [Artigo 10.º — Critérios de seleção de pessoal para a Direção-Geral do Livro, dos Arquivos e das Bibliotecas](artigo-0010.md)
 
+[Artigo 10.º-A — Critérios de seleção para o Centro de Planeamento e Avaliação de Políticas Públicas](artigo-0010-a.md)
+
 [Artigo 11.º — Norma de salvaguarda no âmbito da aplicação dos critérios de seleção de pessoal](artigo-0011.md)
 
 [Artigo 12.º — Elaboração de lista nominativa](artigo-0012.md)
@@ -67,3 +69,5 @@
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor e produção de efeitos](artigo-0026.md)
+
+[Assinatura](assinatura.md)

@@ -16,4 +16,8 @@
 
 8 - Os coordenadores executivos do processo de fusão promovem a articulação necessária com a SG com vista à execução orçamental decorrente do presente artigo.
 
-9 - O regime previsto no presente artigo cessa em 28 de fevereiro de 2025 ou em data anterior desde que satisfeitas as condições operacionais necessárias para o efeito, mediante reconhecimento em despacho conjunto dos coordenadores executivos do processo de fusão.
+9 - O regime previsto no presente artigo cessa em 30 de abril de 2025 ou em data anterior desde que satisfeitas as condições operacionais necessárias para o efeito, mediante reconhecimento em despacho conjunto dos coordenadores executivos do processo de fusão.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-01-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 18-A/2025/1 - Diário da República n.º 62/2025, Suplemento, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-a-2025-913052605), produz efeitos a partir de 2025-03-29

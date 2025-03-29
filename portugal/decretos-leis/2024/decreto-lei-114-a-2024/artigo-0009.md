@@ -26,7 +26,7 @@ e) Na Equipa para a Execução Financeira dos Projetos do PRR;
 
 f) Na Divisão de Controlo e Auditoria;
 
-g) Nos Serviços de Prospetiva e Planeamento;
+g) Nos Serviços de Prospetiva e Planeamento, predominantemente nas matérias não abrangidas no critério de pessoal a que se refere o artigo 10.º-A do presente decreto-lei;
 
 h) No Gabinete de Sistemas de Informação, predominantemente em matéria de gestão do Fundo Ambiental;
 
@@ -54,7 +54,7 @@ ii) Coordenação e apoio no âmbito das relações internacionais;
 
 m) Na Divisão de Relações Internacionais;
 
-n) Na Divisão de Estratégia, Planeamento e Estatística;
+n) Na Divisão de Estratégia, Planeamento e Estatística, predominantemente nas matérias não abrangidas no critério de seleção a que se refere o artigo 10.º-A do presente decreto-lei;
 
 o) Na Divisão de Programação e Coordenação Orçamental;
 
@@ -65,3 +65,5 @@ i) Colaboração no funcionamento do serviço de receção e atendimento ao púb
 ii) Apoio das atividades dos serviços, entidades e estruturas existentes a que a SG presta apoio, nas áreas da comunicação e das relações-públicas;
 
 q) De assessoria ao dirigente superior de 1.º grau.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-01-01

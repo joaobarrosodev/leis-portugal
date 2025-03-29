@@ -68,7 +68,7 @@ v) Produção de informação adequada, designadamente estatística, no quadro d
 
 vi) Estudo, identificação e coordenação da aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização e a política de qualidade, bem como assegurar a articulação com os organismos com competências interministeriais nestas áreas;
 
-vii) Elaborar, difundir e apoiar a criação de instrumentos de planeamento, de programação e de avaliação das políticas e programas do Ministério;
+vii) (Revogada.)
 
 viii) Assegurar a elaboração dos contributos do Ministério para as Grandes Opções do Plano, em articulação com os demais serviços e organismos do Ministério;
 
@@ -96,8 +96,14 @@ i) Gestão do arquivo histórico;
 
 ii) Gestão da biblioteca da SG;
 
-iii) Gestão e disponibilização do acervo de objetos e documentos relativos a factos históricos;
+iii) Gestão e disponibilização do acervo de documentos relativos a factos históricos;
 
 iv) Recolha, tratamento, conservação e comunicação dos arquivos que deixem de ser de uso corrente por parte dos organismos produtores;
 
 g) A ESTAMO, S. A., em matéria de Unidade de Gestão Patrimonial, competindo-lhe a administração de todos os edifícios afetos à atividade do Ministério.
+
+h) O PLANAPP, em matérias de elaboração, difusão e apoio à criação de instrumentos de planeamento, de programação e de avaliação das políticas e programas do Ministério;
+
+i) A MMP, E. P. E., em matéria de gestão e disponibilização do acervo de objetos relativos a factos históricos.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-01-01
