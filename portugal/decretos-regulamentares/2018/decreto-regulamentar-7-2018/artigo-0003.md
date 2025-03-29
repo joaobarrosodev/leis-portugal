@@ -39,3 +39,15 @@ p) Assegurar o desenvolvimento dos sistemas de avaliação dos serviços no âmb
 q) Proceder ao levantamento de diplomas que incidam sobre matérias da competência do MF que careçam de regulamentação;
 
 r) Coordenar a preparação de projetos de diplomas legislativos que adequem o direito nacional a instrumentos normativos da União Europeia, em matérias enquadradas nas áreas de atuação do MF, e submetê-los ao membro do Governo competente.
+
+s) Exercer funções de entidade coordenadora orçamental;
+
+t) Promover a aplicação das medidas de política de organização e de recursos humanos definidas para a Administração Pública, coordenando e apoiando os serviços e organismos do Ministério na respetiva implementação, bem como emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal;
+
+u) Elaborar o relatório síntese da aplicação do sistema de avaliação ao nível do Ministério;
+
+v) Elaborar o balanço social consolidado do Ministério;
+
+w) Assegurar o funcionamento do serviço de sugestões, iniciativas e reclamações do público, prestando os necessários esclarecimentos ou promovendo o respetivo encaminhamento para os serviços e organismos responsáveis
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29
