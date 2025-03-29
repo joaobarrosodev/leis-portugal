@@ -11,3 +11,5 @@ c) Adotar todas as decisões necessárias ao cumprimento dos objetivos e calend�
 d) Criar e constituir, por sua iniciativa ou mediante proposta do Gabinete Técnico, as equipas encarregues de concretizar cada um dos projetos de implementação da Lei de Enquadramento Orçamental e designar os respetivos responsáveis;
 
 e) Apoiar o membro do Governo responsável pela área das finanças na tomada de decisões respeitantes à implementação da Lei de Enquadramento Orçamental e ao funcionamento da Unidade, nomeadamente nos procedimentos preparatórios da prática de atos administrativos, na preparação de projetos de atos normativos e nas decisões respeitantes à definição, atribuição de prioridade e coordenação dos projetos de implementação.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 53/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2025-912820661), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-04-01
