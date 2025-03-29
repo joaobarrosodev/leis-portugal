@@ -50,9 +50,11 @@
 
 [Artigo 16.º — Norma subsidiária](artigo-0016.md)
 
-[Artigo 16.º-A — Norma transitória quanto à reafetação de trabalhadores](artigo-0016-a.md)
+[Artigo 16.º-A — Norma transitória](artigo-0016-a.md)
 
 [Artigo 17.º — Regime aplicável às comissões de serviço da Secretaria-Geral do Governo e da Agência para a Modernização Administrativa, I. P.](artigo-0017.md)
+
+[Artigo 17.º-A — Norma interpretativa](artigo-0017-a.md)
 
 [Artigo 18.º — Referências legais](artigo-0018.md)
 

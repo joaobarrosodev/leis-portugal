@@ -35,3 +35,7 @@ b) A AMA, I. P., nas seguintes matérias:
 i) Emitir, no âmbito da atividade de certificação eletrónica, certificados digitais identificadores da qualidade de titular de alto cargo, ou outros de especial relevo, da Administração Pública, nos termos definidos pelo conselho gestor do SCEE;
 
 ii) Assegurar serviços de certificação temporal que permitam a validação cronológica de transações e documentos eletrónicos.
+
+iii) Gestão de certificados relacionados com a autenticação de sítios web e servidores, bem como de autenticação e cifra.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
