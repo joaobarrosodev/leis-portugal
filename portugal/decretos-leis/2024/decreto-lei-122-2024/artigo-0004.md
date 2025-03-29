@@ -18,7 +18,7 @@ g) Assegurar o acompanhamento dos desenvolvimentos, a preparação das posiçõe
 
 h) Proceder à coordenação e ao acompanhamento sistemático das prioridades estratégicas e das políticas públicas do Ministério, apoiando a concretização dos objetivos e formulação de medidas de políticas públicas;
 
-i) Elaborar, difundir e apoiar a criação de instrumentos de planeamento, de avaliação e programação das políticas e programas do Ministério, bem como dos apoios financeiros do Ministério, com vista à monitorização e execução conducentes à eficácia e eficiência das políticas e fundos, programas e projetos nacionais, europeus e internacionais;
+i) Elaborar, difundir e apoiar a criação dos apoios financeiros do Ministério, com vista à monitorização e execução conducentes à eficácia e eficiência das políticas e fundos, programas e projetos nacionais, europeus e internacionais;
 
 j) Assegurar a coordenação e o suporte técnico aos processos de programação e reprogramação dos fundos nacionais, europeus e internacionais, bem como a monitorização e a produção e sistematização dos indicadores físicos e financeiros;
 
@@ -50,7 +50,7 @@ w) Produção de informação adequada, designadamente estatística, no quadro d
 
 x) Assegurar o acesso e disponibilização de informação, mediante articulação e a interoperabilidade com os sistemas de informação dos serviços e organismos do Ministério, para apoiar a decisão política e estratégica;
 
-y) Apoiar a coordenação da atividade legislativa do Ministério, em articulação com o acompanhamento das respetivas políticas, identificar as necessidades de alteração e de regulamentação, bem como coordenar a transposição de diretivas comunitárias que incidam sobre matérias enquadradas nas áreas de atuação do Ministério;
+y) Apoiar a coordenação da atividade legislativa do Ministério, em articulação com o acompanhamento das respetivas políticas, identificar as necessidades de alteração e de regulamentação, bem como coordenar a transposição de diretivas europeias que incidam sobre matérias enquadradas nas áreas de atuação do Ministério;
 
 z) Promover, no âmbito das suas atribuições, a articulação do Ministério com outros serviços e organismos da Administração Pública, com as universidades e instituições de investigação, com as empresas e com os demais agentes da sociedade civil;
 
@@ -83,3 +83,7 @@ mm) Proceder à apreciação preliminar de questões técnico-jurídicas de natu
 2 - A ApC, I. P., pode assumir a função de beneficiário intermédio de fundos nacionais e europeus, mediante contratualização com as autoridades responsáveis pela execução desses fundos em Portugal, passando a ser globalmente responsável pela implementação física e financeira dos projetos inscritos nos contratos celebrados.
 
 3 - A ApC, I. P., pode estabelecer mecanismos de articulação com outras entidades públicas e privadas, designadamente com outros fundos públicos ou privados nacionais, europeus ou internacionais, relacionados com o desenvolvimento de políticas ambientais e de transição climática para a prossecução dos objetivos do desenvolvimento sustentável.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2025/1 - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2025-904742817), produz efeitos a partir de 2025-01-01

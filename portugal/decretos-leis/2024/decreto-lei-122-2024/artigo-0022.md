@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Outras disposições referentes a trabalhadores
 
-1 - As comissões de serviço dos titulares de cargos dirigentes do Departamento de Alterações Climáticas, da Divisão de Desenvolvimento Sustentável e Adaptação, da Divisão de Inventários e Comércio de Emissões e da Divisão de Políticas de Migração cessam automaticamente.
+1 - As comissões de serviço dos titulares de cargos dirigentes do Departamento de Alterações Climáticas, da Divisão de Financiamento Sustentável e Adaptação, da Divisão de Inventários e Comércio de Emissões e da Divisão de Políticas de Mitigação cessam automaticamente.
 
 2 - Sem prejuízo do disposto no número anterior, os titulares dos cargos dirigentes dos serviços integradores mantêm-se em funções até à conclusão do respetivo processo de reestruturação.
 
@@ -18,4 +18,6 @@ d) Que se encontrem em situação de licença sem remuneração à data da produ
 
 5 - Sem prejuízo do previsto na alínea d) do número anterior, excetuam-se do disposto no n.º 1 do artigo 8.º do anexo à Lei n.º 25/2017, de 30 de maio, os trabalhadores das unidades orgânicas identificadas no n.º 1 que se encontrem em situação de licença sem remuneração à data em que se inicia o processo de reestruturação da APA, I. P.
 
-6 - Aos trabalhadores abrangidos pelo número anterior é aplicável o disposto nos artigos 17.º e 18.º
+6 - Aos trabalhadores abrangidos pelo número anterior é aplicável o disposto nos artigos 20.º e 21.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2025/1 - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2025-904742817), produz efeitos a partir de 2025-01-01

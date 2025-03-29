@@ -6,4 +6,6 @@
 
 3 - Os trabalhadores são reafetos aos serviços e entidades integradores com efeitos à data do despacho do dirigente máximo desses serviços e entidades e do dirigente máximo do serviço e da entidade integrados.
 
-4 - Com exceção das situações previstas no n.º 3 do artigo 20.º do presente decreto-lei, o disposto no n.º 1 determina a integração dos trabalhadores em postos de trabalho a prever no mapa de pessoal da ApC, I. P.
+4 - O disposto no n.º 1 determina a integração dos trabalhadores em postos de trabalho a prever no mapa de pessoal da ApC, I. P.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2025/1 - Diário da República n.º 17/2025, Série I de 2025-01-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2025-904742817), produz efeitos a partir de 2025-01-01

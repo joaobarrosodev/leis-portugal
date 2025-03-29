@@ -78,6 +78,10 @@
 
 [Artigo 34.º — Entrada em vigor e produção de efeitos](artigo-0034.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo I — Republicação do Decreto-Lei n.º 42-A/2016, de 12 de agosto](anexo-i/anexo.md)
+
 ### Capítulo I — OBJETO
 
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)
@@ -147,6 +151,10 @@
 [Artigo 22.º — Norma revogatória](anexo-i/artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](anexo-i/artigo-0023.md)
+
+[Anexo — Tipologias e orientações para a atribuição de apoios](anexo/anexo.md)
+
+[Anexo II — Republicação do Decreto-Lei n.º 16/2016, de 9 de março](anexo-ii/anexo.md)
 
 [Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
 

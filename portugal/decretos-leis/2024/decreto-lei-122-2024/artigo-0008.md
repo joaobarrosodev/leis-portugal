@@ -6,7 +6,7 @@ a) Presidir às reuniões, orientar os seus trabalhos e assegurar o cumprimento 
 
 b) Assegurar as relações com os órgãos de tutela e com os demais organismos públicos;
 
-c) Solicitar pareceres ao conselho consultivo;
+c) [Revogada.]
 
 d) Exercer as competências que lhe sejam delegadas pelo conselho diretivo;
 
@@ -15,3 +15,5 @@ e) Atuar em nome da ApC, I. P., junto de entidades nacionais e internacionais, d
 f) Atuar, por inerência, como diretor do Fundo Ambiental.
 
 2 - O presidente pode delegar ou subdelegar, competências que lhe são cometidas, no vice-presidente, ou nos vogais, estabelecendo em cada caso, os respetivos limites e condições.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29
