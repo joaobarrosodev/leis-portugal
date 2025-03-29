@@ -42,4 +42,6 @@ r) Proceder à apreciação preliminar de questões técnico-jurídicas de natur
 
 s) Prestar apoio nas áreas da comunicação e das relações-públicas aos serviços, entidades e outras estruturas do Ministério que não disponham de estruturas para esse efeito.
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 52/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2025-912820660), em vigor a partir de 2025-03-29, produz efeitos a partir de 2025-04-01
+
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 114-B/2024 - Diário da República n.º 250/2024, Suplemento, Série I de 2024-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-b-2024-901403813), em vigor a partir de 2024-12-27, produz efeitos a partir de 2025-01-01

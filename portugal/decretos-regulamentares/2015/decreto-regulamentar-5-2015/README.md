@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-07-20 | Decreto Regulamentar n.º 5/2015 |
 | 2024-12-27 | Decreto-Lei n.º 114-B/2024 |
+| 2025-03-29 | Decreto-Lei n.º 52/2025 |
