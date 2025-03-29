@@ -30,7 +30,11 @@ l) Assegurar serviços de certificação temporal que permitam a validação cro
 
 m) Emitir, no âmbito da atividade de certificação eletrónica, certificados digitais identificadores da qualidade de titular de alto cargo, ou outros de especial relevo, da Administração Pública, nos termos definidos pelo conselho gestor do Sistema de Certificação Eletrónica do Estado - Infraestrutura de Chaves Públicas.
 
+Gestão de certificados relacionados com a autenticação de sítios web e servidores, bem como de autenticação e cifra.
+
 3 - A AMA, I. P., é equiparada a entidade pública empresarial, para efeitos de desenvolvimento e gestão de redes de lojas para os cidadãos e para empresas, bem como para o desenvolvimento e operação de serviços de tecnologias de informação e comunicação.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662), em vigor a partir de 2025-03-29
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
 
