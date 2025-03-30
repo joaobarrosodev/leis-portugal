@@ -31,3 +31,5 @@ d) Quatro representantes das organizações representativas do setor social e so
 9 - Os organismos competentes das áreas da justiça e da segurança social prestam toda a colaboração indispensável à Comissão, de acordo com o quadro de competências definido.
 
 10 - Os membros da Comissão são designados por despacho dos membros do Governo responsáveis pelas áreas da justiça e da segurança social.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 39/2025 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2025-912256341), em vigor a partir de 2025-03-30

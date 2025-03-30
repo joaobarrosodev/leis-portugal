@@ -24,7 +24,7 @@ j) Construção do seu projeto de vida, no tempo estritamente necessário à sua
 
 k) Acolhimento, sempre que possível, em casa de acolhimento próxima do seu contexto familiar e social de origem, exceto se o seu superior interesse o desaconselhar;
 
-l) Não separação de outros irmãos em acolhimento familiar, exceto se o seu superior interesse o desaconselhar;
+l) Não separação de outros irmãos em acolhimento residencial, exceto se o seu superior interesse o desaconselhar;
 
 m) Manutenção regular, e em condições de privacidade, de contactos pessoais com a família de origem e com as pessoas com quem tenha especial relação afetiva, salvo se o seu superior interesse o desaconselhar;
 
@@ -43,3 +43,5 @@ s) Participar na organização e dinâmica da casa de acolhimento.
 2 - Sempre que não for possível assegurar o disposto na alínea k) do número anterior, deve efetuar-se, com a brevidade possível, a transferência da criança ou do jovem para uma casa de acolhimento próxima do seu contexto familiar e social de origem, salvo se o contrário constar no acordo de promoção e proteção ou em decisão judicial.
 
 3 - Nas situações de diversidade de idioma, cultura, religião e usos sociais e culturais, é exigida uma especial ponderação na integração da criança ou do jovem e das necessidades de disponibilização de recursos necessários, tendo em vista a minimização de constrangimentos que daí podem decorrer.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2025 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2025-912256341), em vigor a partir de 2025-03-30

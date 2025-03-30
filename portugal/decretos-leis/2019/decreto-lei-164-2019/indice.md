@@ -78,6 +78,8 @@
 
 [Artigo 27.º — Garantias institucionais](artigo-0027.md)
 
+[Artigo 27.º-A — Diferenciação positiva](artigo-0027-a.md)
+
 [Artigo 28.º — Avaliação e fiscalização](artigo-0028.md)
 
 [Artigo 29.º — Relatório anual](artigo-0029.md)
@@ -97,3 +99,5 @@
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
