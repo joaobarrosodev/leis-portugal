@@ -8,6 +8,8 @@
 
 4 - Estão isentas do requisito da diferenciação da taxa de utilização da infraestrutura em função das classes de emissão EURO, prevista no n.º 1 do artigo anterior, as infraestruturas relativamente às quais estejam em vigor contratos de concessão, até que os mesmos sejam renovados.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 38/2025 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2025-912256340), em vigor a partir de 2025-03-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 147/2014 - Diário da República n.º 195/2014, Série I de 2014-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2014-58228087), em vigor a partir de 2014-10-10
 
 > Alterado pelo/a Artigo 171.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

@@ -28,4 +28,6 @@ e) A diferenciação seja concebida e aplicada de forma transparente e neutra do
 
 6 - A aplicação das diferenciações previstas no n.º 1 e no número anterior não pode destinar-se a gerar receitas adicionais provenientes das taxas de utilização da infraestrutura, devendo qualquer acréscimo involuntário de receitas ser compensado por alterações da estrutura de diferenciação, a aplicar no prazo de dois anos, a contar do final do ano em que as receitas adicionais tiverem sido geradas.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 38/2025 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2025-912256340), em vigor a partir de 2025-03-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 147/2014 - Diário da República n.º 195/2014, Série I de 2014-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2014-58228087), em vigor a partir de 2014-10-10

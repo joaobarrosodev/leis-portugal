@@ -16,4 +16,6 @@ a) Veículos isentos da obrigação de instalação e utilização de um aparelh
 
 b) Veículos afectos à defesa nacional, protecção civil, serviços de combate a incêndios e outros serviços de socorro e emergência, forças de segurança, veículos de manutenção das estradas e veículos afectos a demais entidades ou organismos cuja isenção se encontre legalmente prevista.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 38/2025 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2025-912256340), em vigor a partir de 2025-03-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 147/2014 - Diário da República n.º 195/2014, Série I de 2014-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2014-58228087), em vigor a partir de 2014-10-10
