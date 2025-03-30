@@ -180,11 +180,13 @@ Versão (se disponível);
 
 (V.6) Coeficiente de absorção corrigido no caso dos motores diesel (em min-1);
 
-(V.7) CO(índice 2) (em g/km);
+(V.7) CO2 (em g/km) ou emissões específicas de CO2, se indicadas no ponto 49.5 do certificado CE de conformidade de veículos pesados definido no apêndice do anexo viii do Regulamento de Execução (UE) 2020/683 da Comissão, de 15 de abril de 2020, na sua redação atual, ou na posição 49.5 do certificado de homologação de veículo individual definido no apêndice 1 do anexo iii desse Regulamento;
 
 (V.8) Consumo de combustível em ciclo combinado (em l/100 km);
 
 (V.9) Indicação da classe ambiental de homologação CE; referência da versão aplicável por força da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0220" title="Link para Directiva da Comunidade Europeia">70/220/CEE</a> ou da Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0077" title="Link para Directiva da Comunidade Europeia">88/77/CEE</a>;
+
+(V.10) Classe de emissões de CO2 de veículos pesados determinada no momento da primeira matrícula, nos termos do artigo 7.º-GA, n.º 2, da Diretiva 1999/62/CE, do Parlamento Europeu e do Conselho, relativa à aplicação de imposições aos veículos pesados de mercadorias pela utilização de certas infraestruturas.
 
 (W) Capacidade do(s) depósito(s) de combustível (em litros).
 
@@ -503,5 +505,7 @@ b) O valor a atribuir a AID é solicitado a um laboratório seleccionado pela Co
 3.12.3.1 - Para verificar a autenticidade dos dados de matrícula armazenados, deve ser verificada a assinatura electrónica correspondente. Isto significa que, além de permitir a leitura dos dados de matrícula, o cartão de matrícula deve ainda permitir a leitura da assinatura electrónica correspondente;
 
 3.12.3.2 - A chave pública para verificação da assinatura pode ser extraída do cartão, procedendo à leitura do certificado da autoridade emissora correspondente. Os certificados contêm a chave pública e a identificação da autoridade correspondente. A verificação da assinatura pode ser efectuada utilizando outro sistema que não o cartão de matrícula.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 38/2025 - Diário da República n.º 59/2025, Série I de 2025-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2025-912256340), em vigor a partir de 2025-03-30
 
 > Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 152-A/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-a-2017-114337012), em vigor a partir de 2018-01-10
