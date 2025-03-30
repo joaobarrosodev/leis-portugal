@@ -188,6 +188,10 @@
 
 [Artigo 63.º — Cessação das medidas](anexo/artigo-0063.md)
 
+[Artigo 63.º-A — Retoma das medidas](anexo/artigo-0063-a.md)
+
+[Artigo 63.º-B — Programa de autonomização](anexo/artigo-0063-b.md)
+
 ### Capítulo IV — Comunicações
 
 [Artigo 64.º — Comunicação das situações de perigo pelas autoridades policiais e judiciárias](anexo/artigo-0064.md)
