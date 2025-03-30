@@ -38,6 +38,8 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Código Civil
 
 ## Livro IV — Direito da família
@@ -120,6 +122,8 @@
 
 [Artigo 2002.º-D — Efeitos da revogação](anexo/artigo-2002-d.md)
 
+## Anexo — Decreto-Lei n.º 185/93, de 22 de Maio
+
 ### Capítulo III — Intervenção dos organismos de segurança social
 
 [Artigo 3.º — Comunicação ao Ministério Público, às comissões de protecção de menores e aos organismos de segurança social](anexo-2/artigo-0003.md)
@@ -183,6 +187,8 @@
 [Artigo 26.º-A — Revisão de decisão estrangeira](anexo-2/artigo-0026-a.md)
 
 [Artigo 27.º — Comunicação da decisão](anexo-2/artigo-0027.md)
+
+## Anexo — Decreto-Lei n.º 314/78, de 27 de Outubro - Organização Tutelar de Menores
 
 ## Título III — Dos processos tutelares cíveis
 
