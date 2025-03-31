@@ -250,6 +250,8 @@
 
 [Artigo 91.º — Prazo de prescrição](artigo-0091.md)
 
+[Artigo 91.º-A — Prova de vida](artigo-0091-a.md)
+
 ### Capítulo IX — Disposições complementares, transitórias e finais
 
 #### Secção I — Disposições complementares
