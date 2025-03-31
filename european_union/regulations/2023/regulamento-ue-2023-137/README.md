@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-01-20 | Regulamento Delegado (UE) 2023/137 da Comissão de 10 de outubro de 2022 |
+| 2025-03-31 | REGULAMENTO DELEGADO (UE) 2025/471 |

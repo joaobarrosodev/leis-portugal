@@ -2,60 +2,68 @@
 
 1. O presente regulamento é aplicável às transmissões de dados à Comissão (Eurostat) relativas a cada período de referência a partir de 1 de janeiro de 2025.
 
-2. Em derrogação do n.º 1, o presente regulamento é aplicável às transmissões de dados a partir das seguintes datas:
+2.
 
-a) no que se refere ao Regulamento (CE) n.º 530/1999 do Conselho [([^2])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr2-L_2023019PT.01000501-E0002), quanto às: — estatísticas sobre a estrutura e distribuição dos ganhos, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026, — estatísticas sobre o nível e a estrutura dos custos da mão de obra**,** é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028;
+Em derrogação do n.º 1, o presente regulamento deve ser aplicado do seguinte modo:
 
-— estatísticas sobre a estrutura e distribuição dos ganhos, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026,
+a) No que se refere ao Regulamento (CE) n.º 530/1999 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0001)), quanto às:
 
-— estatísticas sobre o nível e a estrutura dos custos da mão de obra**,** é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028;
+— estatísticas sobre a estrutura e a distribuição dos ganhos, a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-b) no que se refere ao Regulamento (CE) n.º 2150/2002 do Parlamento Europeu e do Conselho [([^3])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr3-L_2023019PT.01000501-E0003), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026;
+— estatísticas sobre o nível e a estrutura dos custos da mão-de-obra, a partir de 1 de janeiro de 2028, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-c) no que se refere ao Regulamento (CE) n.º 450/2003 do Parlamento Europeu e do Conselho [([^4])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr4-L_2023019PT.01000501-E0004), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2027;
+b) No que se refere ao Regulamento (CE) n.º 2150/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0002)), a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-d) no que se refere ao Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho [([^5])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr5-L_2023019PT.01000501-E0005), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028;
+c) No que se refere ao Regulamento (CE) n.º 450/2003 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0003)), a partir de 1 de janeiro de 2027, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-e) no que se refere ao Regulamento (CE) n.º 1552/2005 do Parlamento Europeu e do Conselho [([^6])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr6-L_2023019PT.01000501-E0006), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2030;
+d) No que se refere ao Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0004)), a partir de 1 de janeiro de 2028, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-f) no que se refere ao Regulamento (CE) n.º 453/2008 do Parlamento Europeu e do Conselho [([^7])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr7-L_2023019PT.01000501-E0007), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026;
+e) No que se refere ao Regulamento (CE) n.º 1552/2005 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0005)), a partir de 1 de janeiro de 2030, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-g) no que se refere ao Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho [([^8])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr8-L_2023019PT.01000501-E0008), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2027;
+f) No que se refere ao Regulamento (CE) n.º 453/2008 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0006)), a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-h) no que se refere ao Regulamento (CE) n.º 1338/2008 do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr9-L_2023019PT.01000501-E0009), quanto ao: — ANEXO II — Domínio: cuidados de saúde, tema: «despesas e financiamento dos cuidados de saúde», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2027, — ANEXO IV — Domínio: acidentes de trabalho, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2027;
+g) No que se refere ao Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0007)), a partir de 1 de janeiro de 2027, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-— ANEXO II — Domínio: cuidados de saúde, tema: «despesas e financiamento dos cuidados de saúde», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2027,
+h) No que se refere ao Regulamento (CE) n.º 1338/2008 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0008)), quanto ao:
 
-— ANEXO IV — Domínio: acidentes de trabalho, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2027;
+— ANEXO II — Domínio: cuidados de saúde, tema: “despesas e financiamento” dos cuidados de saúde, a partir de 1 de janeiro de 2027, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-i) No que se refere ao Regulamento (UE) n.º 691/2011 do Parlamento Europeu e do Conselho [([^10])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr10-L_2023019PT.01000501-E0010), quanto ao: — Anexo I — MÓDULO PARA AS CONTAS DAS EMISSÕES ATMOSFÉRICAS, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028, — Anexo II — MÓDULO PARA OS IMPOSTOS COM RELEVÂNCIA AMBIENTAL, POR ATIVIDADE ECONÓMICA, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028, — Anexo IV — MÓDULO PARA CONTAS DE DESPESAS EM PROTEÇÃO DO AMBIENTE, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028, — Anexo V — MÓDULO PARA AS CONTAS DO SETOR DOS BENS E SERVIÇOS AMBIENTAIS, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028, — Anexo VI — MÓDULO PARA AS CONTAS DE FLUXOS FÍSICOS DA ENERGIA, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028;
+— ANEXO IV — Domínio: acidentes de trabalho, a partir de 1 de janeiro de 2027, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-— Anexo I — MÓDULO PARA AS CONTAS DAS EMISSÕES ATMOSFÉRICAS, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028,
+i) No que se refere ao Regulamento (UE) n.º 691/2011 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0009)), quanto ao:
 
-— Anexo II — MÓDULO PARA OS IMPOSTOS COM RELEVÂNCIA AMBIENTAL, POR ATIVIDADE ECONÓMICA, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028,
+— Anexo I — MÓDULO PARA AS CONTAS DAS EMISSÕES ATMOSFÉRICAS, a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-— Anexo IV — MÓDULO PARA CONTAS DE DESPESAS EM PROTEÇÃO DO AMBIENTE, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028,
+— Anexo II — MÓDULO PARA OS IMPOSTOS COM RELEVÂNCIA AMBIENTAL, POR ATIVIDADE ECONÓMICA, a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-— Anexo V — MÓDULO PARA AS CONTAS DO SETOR DOS BENS E SERVIÇOS AMBIENTAIS, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028,
+— Anexo IV — MÓDULO PARA CONTAS DE DESPESAS EM PROTEÇÃO DO AMBIENTE, a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-— Anexo VI — MÓDULO PARA AS CONTAS DE FLUXOS FÍSICOS DA ENERGIA, é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2028;
+— Anexo V — MÓDULO PARA AS CONTAS DO SETOR DOS BENS E SERVIÇOS AMBIENTAIS, a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-j) no que se refere ao Regulamento (UE) n.º 70/2012 do Parlamento Europeu e do Conselho [([^11])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr11-L_2023019PT.01000501-E0011), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026;
+— Anexo VI — MÓDULO PARA AS CONTAS DE FLUXOS FÍSICOS DA ENERGIA, a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-k) no que se refere ao Regulamento (UE) n.º 549/2013 do Parlamento Europeu e do Conselho [([^12])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr12-L_2023019PT.01000501-E0012), relativamente ao anexo B, é aplicável às transmissões de dados a partir de setembro de 2029;
+j) No que se refere ao Regulamento (UE) n.º 70/2012 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0010)), a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-l) no que se refere ao Regulamento (UE) 2019/1700 do Parlamento Europeu e do Conselho [([^13])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr13-L_2023019PT.01000501-E0013), quanto ao(s): — domínios «população ativa» e «rendimento e condições de vida», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026, — domínio «educação e formação», é aplicável às transmissões de dados relativas a cada período de recolha de dados a partir de 1 de janeiro de 2028, — domínios «consumo» e «ocupação do tempo», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2030, — domínio «saúde», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2031;
+k) No que se refere ao Regulamento (UE) n.º 549/2013 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0011)), no que diz respeito ao anexo B, é aplicável às transmissões de dados a partir de 1 de setembro de 2029;
 
-— domínios «população ativa» e «rendimento e condições de vida», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026,
+l) No que se refere ao artigo 2.º do Regulamento (UE) 2018/1091 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0012)), a partir de 1 de janeiro de 2030, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-— domínio «educação e formação», é aplicável às transmissões de dados relativas a cada período de recolha de dados a partir de 1 de janeiro de 2028,
+m) No que se refere ao Regulamento (UE) 2019/1700 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0013)), quanto aos domínios:
 
-— domínios «consumo» e «ocupação do tempo», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2030,
+— «população ativa» e «rendimento e condições de vida», a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-— domínio «saúde», é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2031;
+— «educação e formação», a partir de 1 de janeiro de 2028, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-m) no que se refere ao Regulamento (UE) 2019/2152 do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/edbdf035-9865-11ed-b508-01aa75ed71a1.0019.03/DOC_1#ntr14-L_2023019PT.01000501-E0014), quanto ao: — artigo 6.º, n.º 1, alínea a), é aplicável às transmissões de dados com a nova base do ano de 2025, — artigo 6.º, n.º 2, alíneas c) e d), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026.
+— «consumo» e «ocupação do tempo», a partir de 1 de janeiro de 2030, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
 
-— artigo 6.º, n.º 1, alínea a), é aplicável às transmissões de dados com a nova base do ano de 2025,
+— «saúde», a partir de 1 de janeiro de 2031, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data;
 
-— artigo 6.º, n.º 2, alíneas c) e d), é aplicável às transmissões de dados relativas a cada período de referência a partir de 1 de janeiro de 2026.
+n) No que se refere ao Regulamento (UE) 2019/2152 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0014)), quanto ao:
+
+— artigo 6.º, n.º 1, alínea a), a partir de 1 de janeiro de 2025, no que diz respeito à transmissão de dados com a nova base do ano de 2025,
+
+— artigo 6.º, n.º 2, alínea c), a partir de 1 de janeiro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data,
+
+— artigo 6.º, n.º 2, alíneas b) e d), a partir de 31 de dezembro de 2026, no que diz respeito à transmissão de dados para cada período de referência que se termine nessa data ou após essa data;
+
+o) No que se refere ao artigo 2.º do Regulamento (UE) 2022/2379 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/28d9ecb5-0b13-11f0-b1a3-01aa75ed71a1.0020.03/DOC_2#E0015)), a partir de 1 de janeiro de 2030, no que diz respeito à transmissão de dados para cada período de referência que se inicie nessa data ou após essa data.
