@@ -164,6 +164,8 @@
 
 [Artigo 56.º — Prescrição](artigo-0056.md)
 
+[Artigo 56.º-A — Prova de vida](artigo-0056-a.md)
+
 ### Capítulo VI — Das disposições finais
 
 [Artigo 57.º — Legislação subsidiária](artigo-0057.md)
