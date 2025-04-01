@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-07-08 | Lei n.º 48/2019 |
+| 2025-04-01 | Lei n.º 35/2025 |
