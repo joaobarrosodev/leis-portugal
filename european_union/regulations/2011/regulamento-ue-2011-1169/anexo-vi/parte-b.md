@@ -2,7 +2,7 @@
 
 1. Critérios de composição controlados com base numa média diária:
 
-|  | Teor de matérias gordas | Relação colagénio/proteína da carne [(^1^)](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0021) |
+|  | Teor de matérias gordas | Relação colagénio/proteína da carne [(^1^)](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#E0021) |
 | --- | --- | --- |
 | — carne picada magra | ≤ 7 % | ≤ 12 % |
 | — carne pura de bovino, picada | ≤ 20 % | ≤ 15 % |

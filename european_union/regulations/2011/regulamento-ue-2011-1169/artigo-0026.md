@@ -1,6 +1,6 @@
 ###### Artigo 26.º — País de origem ou local de proveniência
 
-1. O presente artigo aplica-se sem prejuízo dos requisitos em matéria de rotulagem previstos em disposições específicas da União, em particular no Regulamento (CE) n.º 509/2006 do Conselho, de 20 de Março de 2006, relativo às especialidades tradicionais garantidas dos produtos agrícolas e dos géneros alimentícios ([^8^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0008)), e no Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0009)).
+1. O presente artigo aplica-se sem prejuízo dos requisitos em matéria de rotulagem previstos em disposições específicas da União, em particular no Regulamento (CE) n.º 509/2006 do Conselho, de 20 de Março de 2006, relativo às especialidades tradicionais garantidas dos produtos agrícolas e dos géneros alimentícios ([^8^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#E0008)), e no Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#E0009)).
 
 2.
 

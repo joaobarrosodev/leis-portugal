@@ -236,44 +236,44 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0001)) JO L 139 de 30.4.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0002)) JO L 354 de 31.12.2008, p. 7.
+> ([^2^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0002)) JO L 354 de 31.12.2008, p. 7.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0003)) JO L 354 de 31.12.2008, p. 16.
+> ([^3^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 16.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0004)) JO L 354 de 31.12.2008, p. 34.
+> ([^4^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0004)) JO L 354 de 31.12.2008, p. 34.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0005)) JO L 139 de 30.4.2004, p. 55.
+> ([^5^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 139 de 30.4.2004, p. 55.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0006)) JO L 376 de 27.12.2006, p. 21.
+> ([^6^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0006)) JO L 376 de 27.12.2006, p. 21.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0007)) Regulamento (UE) 2015/2283 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo a novos alimentos, que altera o Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho e que revoga o Regulamento (CE) n.º 258/97 do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1852/2001 da Comissão (JO L 327 de 11.12.2015, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (UE) 2015/2283 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo a novos alimentos, que altera o Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho e que revoga o Regulamento (CE) n.º 258/97 do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1852/2001 da Comissão (JO L 327 de 11.12.2015, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0008)) JO L 93 de 31.3.2006, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0008)) JO L 93 de 31.3.2006, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0009)) JO L 93 de 31.3.2006, p. 12.
+> ([^9^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0009)) JO L 93 de 31.3.2006, p. 12.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0010)) JO L 183 de 12.7.2002, p. 51.
+> ([^10^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0010)) JO L 183 de 12.7.2002, p. 51.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0011)) JO L 164 de 26.6.2009, p. 45.
+> ([^11^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0011)) JO L 164 de 26.6.2009, p. 45.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0012)) JO L 124 de 20.5.2009, p. 21.
+> ([^12^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0012)) JO L 124 de 20.5.2009, p. 21.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0013)) JO L 204 de 21.7.1998, p. 37.
+> ([^13^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0013)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0014)) JO L 304 de 22.11.2011, p. 18».
+> ([^14^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0014)) JO L 304 de 22.11.2011, p. 18 ».
 
-> ([^15^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0015)) JO L 304 de 22.11.2011, p. 18».
+> ([^15^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0015)) JO L 304 de 22.11.2011, p. 18 ».
 
-> ([^16^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0016)) JO L 314 de 1.12.2009, p. 10.
+> ([^16^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0016)) JO L 314 de 1.12.2009, p. 10.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0017)) E respectivos produtos derivados, desde que o processo a que tenham sido submetidos não seja susceptível de aumentar o nível de alergenicidade avaliado pela Autoridade relativamente ao produto a partir do qual foram produzidos.
+> ([^17^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0017)) E respectivos produtos derivados, desde que o processo a que tenham sido submetidos não seja susceptível de aumentar o nível de alergenicidade avaliado pela Autoridade relativamente ao produto a partir do qual foram produzidos.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0019)) JO L 66 de 13.3.1999, p. 26.
+> ([^18^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0019)) JO L 66 de 13.3.1999, p. 26.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0020)) JO L 66 de 13.3.1999, p. 16.
+> ([^19^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0020)) JO L 66 de 13.3.1999, p. 16.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0026)) Unicamente no caso dos queijos fundidos e dos produtos à base de queijo fundido.
+> ([^20^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0026)) Unicamente no caso dos queijos fundidos e dos produtos à base de queijo fundido.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0027)) Não é exigida a indicação do nome específico ou do número E.
+> ([^21^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#src.E0027)) Não é exigida a indicação do nome específico ou do número E.

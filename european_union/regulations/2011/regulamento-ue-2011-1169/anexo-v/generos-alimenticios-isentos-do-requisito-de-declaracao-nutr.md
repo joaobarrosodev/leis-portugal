@@ -12,7 +12,7 @@
 
 6. Edulcorantes de mesa;
 
-7. Produtos abrangidos pela Directiva 1999/4/CE do Parlamento Europeu e do Conselho, de 22 de Fevereiro de 1999, relativa aos extractos de café e aos extractos de chicória ([^18^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0019)), grãos de café inteiros ou moídos e grãos de café descafeinados inteiros ou moídos;
+7. Produtos abrangidos pela Directiva 1999/4/CE do Parlamento Europeu e do Conselho, de 22 de Fevereiro de 1999, relativa aos extractos de café e aos extractos de chicória ([^18^](http://publications.europa.eu/resource/cellar/0d97f4fa-212e-11f0-af23-01aa75ed71a1.0020.03/DOC_1#E0019)), grãos de café inteiros ou moídos e grãos de café descafeinados inteiros ou moídos;
 
 8. Infusões de ervas aromáticas e de frutos, chá, chá descafeinado, chá instantâneo ou solúvel, ou extracto de chá, chá instantâneo ou solúvel, ou extracto de chá descafeinados, que não contêm outros ingredientes adicionados a não ser aromas que não alteram o valor nutricional do chá;
 
