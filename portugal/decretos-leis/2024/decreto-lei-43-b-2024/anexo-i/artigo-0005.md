@@ -20,10 +20,10 @@ f) Promover, nos termos da lei e de acordo com as orientações do membro do Gov
 
 g) Assegurar o arquivo dos originais de atos legislativos e regulamentares do Governo que sejam enviados para publicação no Diário da República.
 
-4 - Os secretários-gerais adjuntos exercem as competências que lhes sejam delegadas ou subdelegadas pelo secretário-geral do Governo, sujeito à aprovação do Primeiro-Ministro ou do membro do Governo competente, nos termos do n.º 2 do artigo 1.º
+4 - Para o exercício das suas funções podem ser designados, pelo secretário-geral da SG-GOV, até dois assessores, com domínio de conhecimentos em áreas especializadas relacionadas com as atribuições da SG-GOV, titulares de licenciatura ou grau académico superior a estas, e um trabalhador com função de secretariado.
 
-5 - O secretário-geral do Governo designa quem o substitui nas suas ausências, faltas e impedimentos.
+5 - O exercício das funções pelos assessores e secretário é efetuado em regime de comissão de serviço, pelo período de dois anos, renovável por iguais períodos, sendo os assessores e secretários pessoais remunerados, respetivamente, pelos níveis remuneratórios 77 e 50 da tabela remuneratória única dos trabalhadores em funções públicas.
 
 6 - Sem prejuízo do disposto no n.º 2, podem ser delegadas a um dos secretários-gerais adjuntos as competências relativas à organização, funcionamento e gestão das unidades orgânicas afetas à prossecução das atribuições previstas nas alíneas p) e q) do artigo 3.º
 
-> Nota: [Artigo 9.º, Decreto-Lei n.º 130/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2025-992627242) O disposto no n.º 9 do presente artigo, com a redação dada pelo presente decreto-lei, produz efeitos a partir de 1 de janeiro de 2025, considerando-se ratificados os atos entretanto praticados.
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 56/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2025-913048489), em vigor a partir de 2025-04-01
