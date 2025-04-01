@@ -216,7 +216,9 @@
 
 [Artigo 82.º — Dotação orçamental](artigo-0082.md)
 
-[Artigo 83.º — Disposições especiais](artigo-0083.md)
+[Artigo 83.º — Regime especial de financiamento](artigo-0083.md)
+
+[Artigo 83.º-A — Conversão de candidaturas e contratos](artigo-0083-a.md)
 
 [Artigo 84.º — Regulamentação](artigo-0084.md)
 

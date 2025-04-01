@@ -10,6 +10,10 @@ c) Seja cidadão estrangeiro com autorização de residência temporária para o
 
 2 - O título relativo a uma outra habitação não constitui causa de exclusão quando a distância mais curta entre a mesma e o local de trabalho da pessoa ou dos titulares do agregado habitacional seja superior a 100 km, nem quando for comprovado que a habitação está ocupada por terceiros com título legítimo para sua utilização como residência permanente ou em situações de violência doméstica, cabendo, em qualquer dos casos, ao município competente avaliar a situação e decidir sobre a mesma.
 
-3 - O disposto nos números anteriores não prejudica a definição de outras causas de exclusão por parte do município competente, no exercício do seu poder regulamentar.
+3 - O título de propriedade relativo a outra habitação situada a uma distância inferior a 100 km medidos nos termos do número anterior, mas que não seja adequada, com fundamento nos motivos referidos nas alíneas c) e d) do artigo 5.º, não constitui causa de exclusão desde que, como contrapartida pelo apoio recebido ao abrigo do presente regime, o beneficiário celebre com o IHRU, I. P., ou com o município, contrato tendo em vista a disponibilização dessa habitação em regime de arrendamento acessível ou outro regime de renda reduzida.
+
+4 - O disposto nos números anteriores não prejudica a definição de outras causas de exclusão por parte do município competente, no exercício do seu poder regulamentar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

@@ -14,6 +14,10 @@ i) Tem barreiras no acesso ao piso em que se situa; e ou
 
 ii) As medidas dos vãos e áreas interiores impedem uma circulação e uma utilização ajustadas às características específicas das pessoas que nelas residem.
 
+e) Sobrecarga de custos com a renda ou a prestação mensal do crédito à habitação, quando esta implique uma taxa de esforço superior a 40 % do rendimento médio mensal a que se refere o artigo 9.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
