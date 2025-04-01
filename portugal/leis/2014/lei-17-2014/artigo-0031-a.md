@@ -14,4 +14,6 @@ c) A constituição de procedimentos de codecisão, no âmbito da gestão conjun
 
 d) A competência exclusiva das regiões autónomas para licenciar, no âmbito da utilização privativa de bens do domínio público marítimo do Estado, designadamente, atividades de extração de inertes, pesca e produção de energias renováveis, salvo quando esteja em causa a integridade e soberania do Estado.
 
+> Declarada Inconstitucionalidade pelo/a [Acórdão do Tribunal Constitucional n.º 484/2022 - Diário da República n.º 183/2022, Série I de 2022-09-21](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/484-2022-201275237), produz efeitos a partir de 2021-01-12
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 1/2021 - Diário da República n.º 6/2021, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/lei/1-2021-153519404), em vigor a partir de 2021-01-12

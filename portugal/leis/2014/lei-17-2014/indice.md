@@ -28,6 +28,8 @@
 
 [Artigo 11.º — Conflito de usos ou de atividades](artigo-0011.md)
 
+[Artigo 11.º-A — Moratória](artigo-0011-a.md)
+
 [Artigo 12.º — Direitos de informação e participação](artigo-0012.md)
 
 [Artigo 13.º — Acompanhamento do ordenamento](artigo-0013.md)

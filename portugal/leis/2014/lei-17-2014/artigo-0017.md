@@ -4,6 +4,10 @@
 
 2 - O direito de utilização privativa do espaço marítimo nacional só pode ser atribuído por concessão, licença ou autorização, qualquer que seja a natureza e a forma jurídica do seu titular.
 
-3 - Os títulos de utilização privativa caducam no termo do prazo neles fixado, e extinguem-se nas condições previstas em diploma próprio.
+3 - O direito de utilização privativa do espaço marítimo nacional é limitado aos usos, meios e recursos especificados no respetivo título, sem prejuízo da utilização comum do espaço marítimo, nos termos da presente lei, ou de outras atividades conciliáveis com o uso principal do espaço, salvo se previsto em contrário por razões de segurança, proteção ambiental ou incompatibilidade com a atividade objeto do título.
 
-4 - A atribuição de um título de utilização privativa obriga o seu titular a uma utilização efetiva e determina o dever de assegurar, a todo o tempo, a adoção das medidas necessárias para a obtenção e manutenção do bom estado ambiental do meio marinho e das zonas costeiras, estando obrigado, após a extinção do referido título, a executar as diligências necessárias para a reconstituição das condições físicas que tenham sido alteradas e que não se traduzam num benefício, nos termos a definir em diploma próprio.
+4 - Os títulos de utilização privativa caducam no termo do prazo neles fixado, e extinguem-se nas condições previstas em diploma próprio.
+
+5 - A atribuição de um título de utilização privativa obriga o seu titular a uma utilização efetiva e determina o dever de assegurar, a todo o tempo, a adoção das medidas necessárias para a obtenção e manutenção do bom estado ambiental do meio marinho e das zonas costeiras, estando obrigado, após a extinção do referido título, a executar as diligências necessárias para a reconstituição das condições físicas que tenham sido alteradas e que não se traduzam num benefício, nos termos a definir em diploma próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 36/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/36-2025-913048480), em vigor a partir de 2025-04-01
