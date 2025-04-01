@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-10-01 | Decreto-Lei n.º 134/2019 |
 | 2022-01-01 | Decreto-Lei n.º 118/2021 |
 | 2025-01-01 | Decreto-Lei n.º 120/2024 |
+| 2025-04-01 | Lei n.º 34/2025 |
