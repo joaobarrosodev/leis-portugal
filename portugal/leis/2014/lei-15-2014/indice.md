@@ -56,7 +56,7 @@
 
 [Artigo 15.º-D — Prestação de cuidados nos cursos de preparação para o parto e a parentalidade](artigo-0015-d.md)
 
-[Artigo 15.º-E — Prestação de cuidados para a elaboração do plano de nascimento](artigo-0015-e.md)
+[Artigo 15.º-E — Prestação de cuidados para a elaboração e implementação do plano de nascimento](artigo-0015-e.md)
 
 [Artigo 15.º-F — Prestação de cuidados durante o trabalho de parto](artigo-0015-f.md)
 
@@ -69,6 +69,8 @@
 [Artigo 17.º — Condições de exercício](artigo-0017.md)
 
 [Artigo 18.º — Cooperação entre serviços, o acompanhante e a mulher grávida ou puérpera](artigo-0018.md)
+
+[Artigo 18.º-A — Informação sobre direitos e prevenção da violência obstétrica](artigo-0018-a.md)
 
 #### Secção III — Acompanhamento em internamento hospitalar
 

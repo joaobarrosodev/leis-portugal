@@ -1,4 +1,4 @@
-###### Artigo 15.º-E — Prestação de cuidados para a elaboração do plano de nascimento
+###### Artigo 15.º-E — Prestação de cuidados para a elaboração e implementação do plano de nascimento
 
 1 - Os serviços de saúde que acompanhem mulheres grávidas ou casais garantem o seu direito a um plano de nascimento, salvo se os mesmos declararem expressamente que não pretendem ter um plano de nascimento.
 
@@ -13,5 +13,11 @@
 6 - A mulher grávida pode a todo o tempo, inclusive durante o trabalho de parto, modificar as preferências manifestadas previamente no plano de nascimento.
 
 7 - Para efeitos do disposto nos números anteriores, a DGS deve definir, através de orientações e normas técnicas, o conteúdo orientador do modelo do plano de nascimento, garantindo-se progressivamente a desmaterialização dos suportes nesta matéria.
+
+8 - Os desvios em relação ao plano de nascimento são obrigatoriamente registados e justificados pelos profissionais de saúde.
+
+> Nota: [Artigo 14.º, Lei n.º 33/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/33-2025-913048477) O regime previsto no n.º 8 do presente artigo produz efeitos com a entrada em vigor do Orçamento do Estado para 2026.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 33/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/33-2025-913048477), em vigor a partir de 2025-04-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 110/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/110-2019-124539905), em vigor a partir de 2019-10-01
