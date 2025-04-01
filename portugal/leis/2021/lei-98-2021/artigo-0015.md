@@ -14,6 +14,8 @@ e) A cooperação e a solidariedade internacional com os países do sul global, 
 
 f) O reconhecimento pela Organização das Nações Unidas do clima estável como Património Comum da Humanidade.
 
+g) O estabelecimento de uma moratória internacional à mineração em mar profundo, enquanto tal se justificar pelo princípio da precaução.
+
 2 - A política externa promove o combate à fuga de carbono e ao dumping climático, designadamente através da convergência internacional das normas ambientais em acordos comerciais e da abrangência dos preços de carbono, assegurando a sua repercussão nas importações.
 
 3 - O Estado promove a adoção e implementação de normas de sustentabilidade nos acordos internacionais, em particular nos acordos comerciais.
@@ -21,3 +23,5 @@ f) O reconhecimento pela Organização das Nações Unidas do clima estável com
 4 - O Estado tem em conta os riscos climáticos como fontes e multiplicadores de instabilidade global, designadamente na sua política de vizinhança.
 
 5 - O Estado colabora e participa, no quadro das relações internacionais, em mecanismos de auxílio a países e cidadãos assolados por fenómenos climáticos extremos e pelas suas consequências.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 36/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/36-2025-913048480), em vigor a partir de 2025-04-01
