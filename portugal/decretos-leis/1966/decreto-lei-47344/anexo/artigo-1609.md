@@ -10,7 +10,9 @@ c) (Revogada).
 
 2 - A dispensa compete ao conservador do registo civil, que a concederá quando haja motivos sérios que justifiquem a celebração do casamento.
 
-3 - Se algum dos nubentes for menor, o conservador ouvirá, sempre que possível, os pais ou o tutor.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247)
 

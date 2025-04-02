@@ -4,7 +4,7 @@ A tutela termina:
 
 a) Pela maioridade, salvo o disposto no artigo 131.º;
 
-b) Pela emancipação, salvo o disposto no artigo 1649.º;
+b) [Revogada.]
 
 c) Pela adopção;
 
@@ -15,6 +15,8 @@ e) Pela cessação do impedimento dos pais;
 f) Pelo estabelecimento da maternidade ou paternidade.
 
 g) Pela constituição do apadrinhamento civil.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02.
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 103/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737), em vigor a partir de 2009-09-16
 

@@ -2,7 +2,7 @@
 
 São impedimentos impedientes, além de outros designados em leis especiais:
 
-a) A falta de autorização dos pais ou do tutor para o casamento do nubente menor, quando não suprida pelo conservador do registo civil;
+a) (Revogada);
 
 b) (Revogada);
 
@@ -13,6 +13,8 @@ d) O vínculo de tutela, acompanhamento de maior ou administração legal de ben
 e) (Revogada);
 
 f) A pronúncia do nubente pelo crime de homicídio doloso, ainda que não consumado, contra o cônjuge do outro, enquanto não houver despronúncia ou absolvição por decisão passada em julgado.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 85/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/85-2019-124392057), em vigor a partir de 2019-10-01
 

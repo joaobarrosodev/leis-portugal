@@ -364,7 +364,9 @@
 
 [Artigo 129.º — (Termo da incapacidade dos menores)](anexo/artigo-0129.md)
 
-##### Subsecção II — Maioridade e emancipação
+##### Subsecção II — Maioridade
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02.
 
 [Artigo 130.º — (Efeitos da maioridade)](anexo/artigo-0130.md)
 
@@ -4872,7 +4874,7 @@
 
 [Artigo 1879.º — (Despesas com o sustento, segurança, saúde e educação dos filhos)](anexo/artigo-1879.md)
 
-[Artigo 1880.º — (Despesas com os filhos maiores ou emancipados)](anexo/artigo-1880.md)
+[Artigo 1880.º — Despesas com os filhos maiores](anexo/artigo-1880.md)
 
 [Artigo 1881.º — (Poder de representação)](anexo/artigo-1881.md)
 

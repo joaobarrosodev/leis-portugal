@@ -1,6 +1,8 @@
 ###### Artigo 1877.º — (Duração das responsabilidades parentais)
 
-Os filhos estão sujeitos às responsabilidades parentais até à maioridade ou emancipação.
+Os filhos estão sujeitos às responsabilidades parentais até à maioridade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 

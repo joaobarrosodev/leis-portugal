@@ -8,9 +8,11 @@ b) Os maiores acompanhados, apenas no casos em que a sentença de acompanhamento
 
 c) Os ausentes, desde a nomeação do curador provisório.
 
-2 - Os menores não emancipados consideram-se de pleno direito inibidos de representar o filho e administrar os seus bens.
+2 - Os menores consideram-se de pleno direito inibidos de representar o filho e administrar os seus bens.
 
 3. As decisões judiciais que importem inibição do exercício das responsabilidades parentais são comunicadas, logo que transitem em julgado, ao tribunal competente, a fim de serem tomadas as providências que no caso couberem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
