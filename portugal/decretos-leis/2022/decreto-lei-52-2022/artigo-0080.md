@@ -36,4 +36,6 @@ d) Verificar se os critérios valorimétricos adotados pelo hospital, E. P. E., 
 
 5 - Com base na proposta de plano de desenvolvimento organizacional apresentada pelo conselho de administração, o conselho fiscal e o revisor oficial de contas emitem um relatório e parecer, o qual é remetido aos membros do Governo responsáveis pelas áreas das finanças e da saúde.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 55/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2025-912820663), em vigor a partir de 2025-04-02
+
 > Alterado pelo/a Artigo 311.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01

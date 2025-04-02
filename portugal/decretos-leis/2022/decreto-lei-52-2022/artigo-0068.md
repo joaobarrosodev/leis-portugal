@@ -6,7 +6,7 @@
 
 a) O conselho de administração;
 
-b) O conselho fiscal, um revisor oficial de contas ou uma sociedade de revisores oficiais de contas; ou
+b) (Revogada.)
 
 c) O fiscal único; e
 
@@ -19,3 +19,5 @@ a) O conselho diretivo;
 b) O fiscal único; e
 
 c) O conselho consultivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2025-912820663), em vigor a partir de 2025-04-02

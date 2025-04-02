@@ -11,3 +11,5 @@
 5 - A remuneração do conselho fiscal é fixada no despacho a que se refere o n.º 3, atendendo ao grau de complexidade e de exigência inerente ao exercício do respetivo cargo e tendo em conta os critérios de classificação do estabelecimento de saúde, E. P. E., fixados na resolução do Conselho de Ministros a que se refere o n.º 4 do artigo 28.º do Estatuto do Gestor Público, aprovado pelo Decreto-Lei n.º 71/2007, de 27 de março, na sua redação atual.
 
 6 - Cessando o mandato do conselho fiscal e do revisor oficial de contas, mantêm-se os titulares em exercício de funções até à designação de novos órgãos ou à declaração ministerial de cessação de funções.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 55/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2025-912820663), em vigor a partir de 2025-04-02

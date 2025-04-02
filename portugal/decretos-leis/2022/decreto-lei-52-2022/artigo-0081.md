@@ -1,8 +1,8 @@
 ###### Artigo 81.º — Fiscal único
 
-1 - O fiscal único é o órgão responsável pelo controlo da legalidade, da regularidade e da boa gestão financeira e patrimonial do estabelecimento de saúde, E. P. E., nos termos do artigo 413.º do Código das Sociedades Comerciais, e dos estabelecimentos de saúde, S. P. A.
+1 - O fiscal único, que é revisor oficial de contas, é o órgão responsável pelo controlo da legalidade, da regularidade e da boa gestão financeira e patrimonial do estabelecimento de saúde, E. P. E., nos termos do artigo 413.º do Código das Sociedades Comerciais, e dos estabelecimentos de saúde, S. P. A.
 
-2 - O fiscal único é designado por despacho do membro do Governo responsável pela área das finanças, obrigatoriamente de entre os auditores e, no caso do estabelecimento de saúde, E. P. E., de entre os revisores oficiais de contas e sociedades revisoras oficiais de contas registados na Comissão do Mercado de Valores Mobiliários.
+2 - O fiscal único é designado por despacho dos membros do Governo responsáveis pelas áreas das finanças e da saúde, obrigatoriamente de entre os auditores e, no caso do estabelecimento de saúde, E. P. E., de entre os revisores oficiais de contas e sociedades revisoras oficiais de contas registados na Comissão do Mercado de Valores Mobiliários.
 
 3 - O fiscal único não pode:
 
@@ -21,3 +21,5 @@ b) Exercer atividades remuneradas no estabelecimento de saúde fiscalizado ou na
 a) No caso do estabelecimento de saúde, E. P. E., tendo em conta os critérios de classificação do estabelecimento, fixados na resolução do Conselho de Ministros a que se refere o n.º 4 do artigo 28.º do Estatuto do Gestor Público;
 
 b) No caso do estabelecimento de saúde, S. P. A., os critérios de avaliação do grau de complexidade e exigência são fixados e enquadrados por despacho do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2025-912820663), em vigor a partir de 2025-04-02
