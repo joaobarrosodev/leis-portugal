@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-06-26 | Decreto-Lei n.º 51/2018 |
 | 2019-02-10 | Lei n.º 49/2018 |
 | 2023-12-27 | Decreto-Lei n.º 126/2023 |
+| 2025-04-02 | Lei n.º 39/2025 |

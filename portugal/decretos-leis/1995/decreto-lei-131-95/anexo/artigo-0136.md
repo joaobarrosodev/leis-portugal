@@ -6,9 +6,9 @@
 
 a) O nome completo, idade, estado, naturalidade e residência habitual dos nubentes;
 
-b) O nome completo dos pais e a menção do falecimento de algum deles, se o nubente for menor;
+b) [Revogada.]
 
-c) O nome completo e residência habitual do tutor, se algum dos nubentes for menor e tiver tutela instituída;
+c) [Revogada.]
 
 d) No caso de novas núpcias de algum dos nubentes, a data do óbito ou da morte presumida do cônjuge anterior e a data da sentença que a declarou, ou a data do divórcio ou de anulação do casamento anterior, com a indicação da data do trânsito em julgado das sentenças, ou, tratando-se de casamento católico, a data do averbamento da declaração de nulidade ou da dissolução por dispensa;
 
@@ -27,5 +27,7 @@ j) No caso previsto no n.º 2 do artigo 166.º, a declaração expressa de que, 
 l) Revogada;
 
 m) (Revogada).
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

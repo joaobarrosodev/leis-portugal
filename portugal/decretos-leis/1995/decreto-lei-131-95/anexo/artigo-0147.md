@@ -4,11 +4,11 @@
 
 a) O nome completo, idade, estado, naturalidade, residência habitual e filiação dos nubentes;
 
-b) O nome completo e residência habitual do tutor do nubente menor;
+b) [Revogada.]
 
 c) A indicação de o casamento ser celebrado com ou sem convenção antenupcial, referindo o auto ou a escritura respectiva e o regime de bens adoptado, se já tiver sido apresentado documento comprovativo;
 
-d) As indicações referentes à existência de consentimento prévio dos pais ou do tutor dos nubentes menores ou a menção do nome das pessoas que o podem prestar no acto da celebração do casamento, bem como o respectivo suprimento, havendo-o;
+d) [Revogada.]
 
 e) O nome completo do procurador de algum dos nubentes, se o houver;
 
@@ -23,5 +23,7 @@ h) O número, ano e conservatória detentora dos assentos de nascimento dos nube
 3 - Se ocorrerem circunstâncias que, nos termos da lei civil, determinem a obrigatoriedade do regime de separação de bens, deve mencionar-se no certificado o regime de bens sob o qual o casamento é contraído.
 
 4 - Se os nubentes estiverem sujeitos às limitações estabelecidas no artigo 1699.º, n.º 2, do Código Civil, deve mencionar-se esta circunstância.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

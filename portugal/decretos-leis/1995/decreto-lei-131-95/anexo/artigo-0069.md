@@ -14,7 +14,7 @@ e) A regulação do exercício do poder paternal, sua cessação e a alteração
 
 f) A inibição e a suspensão do exercício do poder paternal, bem como as providências limitativas desse poder;
 
-g) O acompanhamento de maiores, incluindo as concretas medidas decretadas com relevância registal, a tutela e administração de bens, a curadoria provisória ou definitiva de ausente e a incapacidade de menor casado para administrar os bens, sua modificação e extinção;
+g) O acompanhamento de maiores, incluindo as concretas medidas decretadas com relevância registal, a tutela e administração de bens e a curadoria provisória ou definitiva de ausente, sua modificação e extinção;
 
 h) A constituição do apadrinhamento civil e a sua revogação;
 
@@ -53,6 +53,8 @@ a) Aos assentos de nascimento dos filhos maiores da pessoa que mudou de sexo, a 
 b) Ao assento de nascimento do outro cônjuge com consentimento deste prestado através de declaração perante oficial do registo civil ou de documento autêntico ou autenticado.
 
 5 - Após o averbamento do facto referido na alínea d) deverá ser feita a comunicação a que se reporta o n.º 3 do artigo 56.º do Regime Jurídico do Processo de Adoção, a efetuar com preservação dos elementos de identificação dos adotantes, designadamente identidade, filiação, residência, número de documentos de identificação e do tribunal por onde correu o processo de adoção.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 39/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399), em vigor a partir de 2025-04-02
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
