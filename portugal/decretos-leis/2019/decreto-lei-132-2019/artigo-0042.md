@@ -11,3 +11,7 @@ a) São posicionados no nível correspondente às funções de chefia tributári
 b) As atuais chefias tributárias que, pelo exercício da função, aufiram remuneração superior, mantêm essa remuneração até ao termo das respetivas funções.
 
 4 - O reposicionamento remuneratório dos trabalhadores integrados nas atuais carreiras de técnico jurista e de técnico economista obedece ao disposto no n.º 1, tendo como referência o montante pecuniário que auferem, enquanto em comissão de serviço, no grupo de pessoal de administração tributária.
+
+5 - Aos trabalhadores da AT que transitem ou que venham a ingressar nas carreiras especiais, aplica-se o disposto no artigo 5.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2025-913223418), em vigor a partir de 2025-04-02, produz efeitos a partir de 2025-04-01

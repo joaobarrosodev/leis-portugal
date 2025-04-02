@@ -6,9 +6,9 @@
 
 3 - O presente decreto-lei determina, ainda, nos termos do artigo 106.º da Lei n.º 12-A/2008, de 27 de fevereiro, na sua redação atual, a subsistência das seguintes carreiras:
 
-a) Investigador tributário economista;
+a) [Revogada.]
 
-b) Investigador tributário jurista;
+b) [Revogada.]
 
 c) Técnico de administração tributária adjunto do grupo de Administração Tributária;
 
@@ -19,3 +19,5 @@ e) Secretário aduaneiro:
 f) Analista aduaneiro auxiliar de laboratório.
 
 4 - O disposto nos capítulos III e IV e no n.º 2 do artigo 35.º aplica-se, com as necessárias adaptações, aos trabalhadores da AT integrados nas restantes carreiras, não reguladas no presente decreto-lei.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 59/2025 - Diário da República n.º 64/2025, Série I de 2025-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2025-913223418), em vigor a partir de 2025-04-02, produz efeitos a partir de 2025-04-01

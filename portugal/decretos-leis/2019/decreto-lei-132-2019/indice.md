@@ -134,8 +134,8 @@
 
 [Anexo IV — (a que se refere o artigo 9.º)](anexo-iv/anexo.md)
 
-[Anexo V — (a que se referem o n.º 1 do artigo 35.º e o n.º 4 do artigo 38.º)](anexo-v/anexo.md)
+[Anexo V — Posições remuneratórias/Níveis remuneratórios da carreira especial de Gestão e Inspeção Tributária e Aduaneira](anexo-v/anexo.md)
 
-[Anexo VI — (a que se referem o n.º 1 do artigo 35.º e o n.º 4 do artigo 38.º)](anexo-vi/anexo.md)
+[Anexo VI — Posições remuneratórias/Níveis remuneratórios da carreira especial de carreira especial de Inspeção e Auditoria Tributária e Aduaneira](anexo-vi/anexo.md)
 
-[Anexo VII — [a que se refere a alínea a) do n.º 3 do artigo 42.º]](anexo-vii/anexo.md)
+[Anexo VII — Posições remuneratórias/Níveis remuneratórios das chefias tributárias e aduaneiras](anexo-vii/anexo.md)
