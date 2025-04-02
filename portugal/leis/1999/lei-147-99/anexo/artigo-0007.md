@@ -18,4 +18,10 @@ d) Executar os atos materiais inerentes às medidas de promoção e proteção a
 
 5 - No exercício das competências conferidas no número anterior cabe às entidades com competência em matéria de infância e juventude elaborar e manter um registo atualizado, do qual conste a descrição sumária das diligências efetuadas e respetivos resultados.
 
+6 - Sempre que uma situação de perigo de uma criança ou jovem envolver várias entidades, a iniciativa inicial para a intervenção compete à que primeiro sinalizou o referido perigo.
+
+> Nota: [Artigo 6.º, Lei n.º 37/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/37-2025-913048481) A alteração ao presente artigo, entra em vigor com o Orçamento do Estado para 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 37/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/37-2025-913048481)
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01

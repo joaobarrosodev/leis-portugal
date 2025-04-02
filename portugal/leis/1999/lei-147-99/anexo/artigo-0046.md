@@ -6,12 +6,16 @@
 
 3 - O acolhimento familiar tem lugar quando seja previsível a posterior integração da criança ou jovem numa família ou, não sendo possível, para a preparação da criança ou jovem para a autonomia de vida.
 
-4 - Privilegia-se a aplicação da medida de acolhimento familiar sobre a de acolhimento residencial, em especial relativamente a crianças até aos seis anos de idade, salvo:
+4 - Deve ser sempre priorizada a aplicação da medida de acolhimento familiar sobre a de acolhimento residencial, salvo:
 
 a) Quando a consideração da excecional e específica situação da criança ou jovem carecidos de proteção imponha a aplicação da medida de acolhimento residencial;
 
 b) Quando se constate impossibilidade de facto.
 
-5 - A aplicação da medida de acolhimento residencial nos casos previstos nas alíneas a) e b) do número anterior é devidamente fundamentada.
+5 - A aplicação excecional da medida de acolhimento residencial tem de ser devidamente fundamentada.
+
+> Nota: [Artigo 6.º, Lei n.º 37/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/37-2025-913048481) A alteração ao presente artigo, entra em vigor com o Orçamento do Estado para 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 37/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/lei/37-2025-913048481)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01
