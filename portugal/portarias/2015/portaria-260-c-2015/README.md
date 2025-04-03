@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-08-24 | Portaria n.º 260-C/2015 |
 | 2015-10-29 | leis-portugal (ato por identificar) |
+| 2025-04-03 | Decreto-Lei n.º 37-A/2025 |
