@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Requisitos de ingresso na carreira](artigo-0004.md)
 
-[Artigo 5.º — Recrutamento para as categorias de coordenador geral e de coordenador operacional](artigo-0005.md)
+[Artigo 5.º — Recrutamento para as categorias de técnico de emergência pré-hospitalar avançado e de técnico de emergência pré-hospitalar principal](artigo-0005.md)
 
 [Artigo 6.º — Formação específica](artigo-0006.md)
 
@@ -38,6 +38,14 @@
 
 [Artigo 16.º — Avaliação de desempenho](artigo-0016.md)
 
+[Artigo 16.º-A — Coordenação nacional e regional dos TEPH](artigo-0016-a.md)
+
+[Artigo 16.º-B — Recrutamento para as funções de coordenador geral e operacional](artigo-0016-b.md)
+
+[Artigo 16.º-C — Renovação da comissão de serviço dos coordenadores geral e operacional](artigo-0016-c.md)
+
+[Artigo 16.º-D — Cessação da comissão de serviço](artigo-0016-d.md)
+
 ### Capítulo III — Disposições finais e transitórias
 
 [Artigo 17.º — Habilitações profissionais](artigo-0017.md)
@@ -59,3 +67,5 @@
 [Anexo I — (a que se refere o artigo 8.º)](anexo-i/anexo.md)
 
 [Anexo II — Tabela remuneratória](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o artigo 16.º-B)](anexo-iii/anexo.md)

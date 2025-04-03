@@ -1,5 +1,9 @@
 ###### Artigo 11.º — Condições de recrutamento e seleção
 
-1 - O recrutamento para os postos de trabalho no âmbito da carreira de TEPH, incluindo mudança de categoria, efetua-se mediante procedimento concursal, no âmbito do qual são aferidos os requisitos mínimos de aptidão física e psíquica inerentes à atividade profissional de TEPH, nos termos dos artigos 7.º, 15.º e 16.º da Portaria n.º 83-A/2009, de 22 de janeiro, alterada e republicada pela Portaria n.º 145-A/2011, de 6 de abril.
+1 - O recrutamento para os postos de trabalho no âmbito da carreira de TEPH, incluindo mudança de categoria, efetua-se mediante procedimento concursal, no âmbito do qual são aferidos os requisitos mínimos de aptidão física e psíquica inerentes à atividade profissional de TEPH, nos termos do artigo 18.º da Portaria n.º 233/2022, de 9 de setembro.
 
 2 - Os requisitos e a tramitação de candidatura ao procedimento concursal obedecem ao regime constante da portaria mencionada no número anterior.
+
+3 - A seleção para responsável de turno efetua-se mediante processo de seleção aprovado pelo conselho diretivo do INEM, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2025 - Diário da República n.º 65/2025, Série I de 2025-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2025-913224266), em vigor a partir de 2025-04-03
