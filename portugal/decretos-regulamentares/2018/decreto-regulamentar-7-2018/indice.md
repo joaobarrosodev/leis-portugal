@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Órgãos](artigo-0004.md)
 
+[Artigo 4.º-A — Estatuto remuneratório dos cargos dirigentes](artigo-0004-a.md)
+
 [Artigo 5.º — Diretor-geral](artigo-0005.md)
 
 [Artigo 6.º — Tipo de organização interna](artigo-0006.md)
@@ -26,4 +28,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — (a que se refere o artigo 9.º)](anexo/anexo.md)
+[Anexo — Estatuto remuneratório do pessoal dirigente e Mapa de pessoal dirigente](anexo/anexo.md)
