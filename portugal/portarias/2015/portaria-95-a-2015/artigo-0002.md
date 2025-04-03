@@ -20,4 +20,6 @@ d) Nas ligações entre as Regiões Autónomas dos Açores e da Madeira, o valor
 
 6 - A fatura e/ou documento referidos no n.º 4 deve ser entregue pelo passageiro à entidade prestadora do serviço de pagamento, juntamente com os documentos referidos no artigo 7.º do Decreto-Lei n.º 41/2015, de 24 de março.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 234/2024/1 - Diário da República n.º 187/2024, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/234-2024-888960217), em vigor a partir de 2024-09-27
