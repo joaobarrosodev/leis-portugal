@@ -7,3 +7,5 @@
 3 - Os pagamentos previstos nos números anteriores são efetuados nos termos e nos prazos estabelecidos entre a Direção-Geral do Tesouro e Finanças e a entidade prestadora do serviço de pagamento.
 
 4 - Os dados da execução orçamental da atribuição do subsídio social de mobilidade devem ser comunicados, nos 30 dias subsequentes a cada trimestre mês vencido, aos órgãos de governo próprio da Região Autónoma da Madeira.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03

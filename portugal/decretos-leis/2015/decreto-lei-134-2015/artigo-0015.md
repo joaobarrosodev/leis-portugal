@@ -7,3 +7,5 @@
 3 - Para efeitos da audição prevista no n.º 1, o membro do Governo responsável pela área dos transportes aéreo e marítimo deve facultar a avaliação nele referida aos órgãos de governo próprio da Região Autónoma da Madeira.
 
 4 - Sem prejuízo do disposto no n.º 1, o valor do subsídio social de mobilidade pode ser revisto, no primeiro ano da sua aplicação, decorridos seis meses sobre a entrada em vigor do presente decreto-lei.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03
