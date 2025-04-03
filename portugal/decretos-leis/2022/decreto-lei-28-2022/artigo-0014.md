@@ -9,3 +9,5 @@ b) A distribuição tarifária;
 c) Os encargos adicionais ao preço do bilhete, designadamente a taxa de emissão de bilhete e a sobretaxa de combustível, no que se refere aos pressupostos comerciais e económicos subjacentes à fixação do preço dos referidos encargos.
 
 2 - Sempre que se verifique uma alteração dos elementos referidos no número anterior, as transportadoras aéreas e marítimas devem notificar a ANAC e a AMT, respetivamente, com a antecedência de 24 horas, sobre a data de entrada em vigor da respetiva alteração.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03

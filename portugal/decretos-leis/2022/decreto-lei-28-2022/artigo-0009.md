@@ -25,3 +25,5 @@ i) No caso previsto na subalínea iv) da alínea h) do artigo 2.º, documento do
 3 - Os beneficiários referidos na alínea f) do artigo 2.º devem, para além da documentação exigida nos números anteriores, apresentar o original e entregar cópia do documento emitido e autenticado pelo estabelecimento de ensino, que comprove estarem devidamente matriculados no ano letivo em curso e a frequentar o curso ministrado pelo referido estabelecimento de ensino.
 
 4 - Os residentes equiparados referidos na alínea h) do artigo 2.º devem, para além da documentação exigida nos n.os 1 e 2, apresentar o original e entregar cópia da declaração emitida pela entidade pública ou privada onde exercem funções, comprovativa da sua situação profissional.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03

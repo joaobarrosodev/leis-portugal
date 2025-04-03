@@ -7,3 +7,5 @@
 3 - O regime transitório estabelecido pelo presente decreto-lei aplica-se ainda a qualquer ligação com o Porto Santo, ainda que os passageiros beneficiários residentes naquela ilha tenham que utilizar a ligação interilhas, aérea ou marítima, e tenham como destino final o continente ou a Região Autónoma dos Açores, bem como a todas as viagens cujo destino final ou escala seja um porto ou aeroporto localizado na Região Autónoma dos Açores ou no continente, desde que incluída num único número de bilhete, independentemente do número de escalas.
 
 4 - O disposto no número anterior aplica-se apenas nos casos em que as ligações se efetuem num período máximo de 24 horas.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03

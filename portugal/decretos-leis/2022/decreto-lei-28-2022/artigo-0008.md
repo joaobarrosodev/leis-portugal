@@ -17,3 +17,5 @@
 8 - Quando o beneficiário viajar ao serviço ou por conta de uma pessoa coletiva ou singular, o reembolso pode ser solicitado à entidade prestadora do serviço de pagamento, por essa pessoa coletiva ou singular, desde que a fatura e o recibo ou as faturas-recibo sejam emitidos em nome desta e deles conste o nome do beneficiário, bem como o respetivo número de contribuinte, devendo o pedido ser acompanhado dos cartões de embarque e dos restantes documentos exigidos no artigo seguinte.
 
 9 - O pagamento do subsídio social de mobilidade tem lugar no momento da apresentação do requerimento previsto no n.º 1, desde que verificadas as condições fixadas no presente decreto-lei.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03
