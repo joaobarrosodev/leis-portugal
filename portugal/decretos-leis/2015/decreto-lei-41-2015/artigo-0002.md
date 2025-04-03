@@ -36,4 +36,6 @@ iii) Os trabalhadores nacionais ou de qualquer outro Estado membro da União Eur
 
 h) «Residência habitual», o local onde uma pessoa singular reside, pelo menos, 185 dias em cada ano civil, em consequência de vínculos pessoais e profissionais.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2025-907934878), em vigor a partir de 2025-02-20, produz efeitos a partir de 2025-01-01

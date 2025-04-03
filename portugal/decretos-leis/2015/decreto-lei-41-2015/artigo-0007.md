@@ -28,4 +28,6 @@ j) Declaração da composição do agregado familiar, emitida pela Autoridade Tr
 
 4 - Os residentes equiparados referidos na alínea g) do artigo 2.º devem, para além da documentação exigida nos n.os 1 e 2, apresentar o original e entregar cópia da declaração emitida pela entidade pública ou privada onde exercem funções, comprovativa da sua situação profissional.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 37-A/2025 - Diário da República n.º 58/2025, Suplemento, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2025-912256331), em vigor a partir de 2025-04-03
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/lei/12-2025-907934878), em vigor a partir de 2025-02-20, produz efeitos a partir de 2025-01-01
