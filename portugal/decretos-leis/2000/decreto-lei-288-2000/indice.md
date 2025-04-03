@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo — Estatuto remuneratório do pessoal dirigente](anexo/anexo.md)
+
 ### Capítulo I — Natureza e atribuições
 
 [Artigo 1.º — Natureza e atribuições](anexo/artigo-0001.md)
@@ -29,6 +31,8 @@
 [Artigo 10.º-A — Direcção de Serviços de Informática](anexo/artigo-0010-a.md)
 
 [Artigo 11.º — Secção da Chancelaria das Ordens Honoríficas](anexo/artigo-0011.md)
+
+[Artigo 11.º-A — Estatuto remuneratório dos cargos dirigentes](anexo/artigo-0011-a.md)
 
 ### Capítulo III — Pessoal
 
