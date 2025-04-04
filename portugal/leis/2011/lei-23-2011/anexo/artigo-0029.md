@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Alteração do posicionamento remuneratório: Regra
 
-1 - Há lugar a alteração obrigatória para a posição remuneratória imediatamente seguinte àquela em que o funcionário parlamentar se encontrar quando, desde a última alteração do posicionamento remuneratório, tenha acumulado 8 pontos nas avaliações de desempenho relativas às funções que exerce.
+1 - Há lugar a alteração obrigatória para a posição remuneratória imediatamente seguinte àquela em que o funcionário parlamentar se encontrar quando, desde a última alteração do posicionamento remuneratório, tenha acumulado seis pontos nas avaliações de desempenho relativas às funções que exerce.
 
 2 - Os pontos referidos no número anterior são contados nos seguintes termos:
 
@@ -13,3 +13,5 @@ c) 1 ponto por cada menção de Suficiente;
 d) 1 ponto negativo por cada menção de Insuficiente.
 
 3 - A alteração do posicionamento remuneratório reporta-se a 1 de Janeiro do ano em que tem lugar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2025 - Diário da República n.º 66/2025, Série I de 2025-04-03](https://diariodarepublica.pt/dr/detalhe/lei/49-2025-913636014), em vigor a partir de 2025-04-04, produz efeitos a partir de 2025-01-01
