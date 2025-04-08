@@ -11,3 +11,5 @@
 5 - Não é permitido ao funcionário ou agente o exercício de actividades privadas quando esse exercício se revele incompatível com o cumprimento dos deveres estabelecidos na lei ou seja susceptível de comprometer a isenção exigida ao exercício das respectivas funções.
 
 6 - O funcionário ou agente que, por força do exercício das suas funções, se deva pronunciar sobre assunto ou matéria em que tenha interesse pessoal, que possa comprometer a sua independência, deverá dar disso informação ou requerer escusa.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 50/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/lei/50-2025-913947252), em vigor a partir de 2025-04-08

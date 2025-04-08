@@ -13,3 +13,5 @@ c) Celebrar contratos de trabalho a termo certo, de duração não superior a um
 3 - A contratação de pessoal a termo certo será feita a título excepcional, para a realização de tarefas que não possam ser asseguradas pelo pessoal permanente, não podendo ser celebrado novo contrato da mesma natureza e objecto com o mesmo trabalhador antes de decorrido o prazo de um ano após o termo do último contrato.
 
 4 - As despesas a que houver lugar nos termos deste artigo são suportadas por força de verba global a inscrever para tal fim no orçamento da Assembleia da República.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 50/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/lei/50-2025-913947252), em vigor a partir de 2025-04-08

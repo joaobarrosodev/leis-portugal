@@ -110,7 +110,7 @@
 
 [Artigo 30.º — Estatuto do pessoal da Assembleia da República](anexo/artigo-0030.md)
 
-[Artigo 31.º — Quadro de pessoal](anexo/artigo-0031.md)
+[Artigo 31.º — Mapa de pessoal](anexo/artigo-0031.md)
 
 [Artigo 32.º — Recrutamento e selecção de pessoal](anexo/artigo-0032.md)
 
@@ -138,9 +138,13 @@
 
 [Artigo 43.º — Chefes de divisão](anexo/artigo-0043.md)
 
-#### Secção III — Requisição, prestação de serviços e pessoal além do quadro
+[Artigo 43.º-A — Coordenadores](anexo/artigo-0043-a.md)
 
-[Artigo 44.º — Requisição](anexo/artigo-0044.md)
+#### Secção III — Cedências de interesse público e pessoal além do quadro
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/lei/50-2025-913947252), em vigor a partir de 2025-04-08
+
+[Artigo 44.º — Cedência de interesse público](anexo/artigo-0044.md)
 
 [Artigo 45.º — Contratos de trabalho e de prestação de serviços](anexo/artigo-0045.md)
 
