@@ -4,7 +4,7 @@
 
 2 - As Direções de Finanças que integram os serviços desconcentrados da AT a nível regional, são as seguintes:
 
-a) Direção de Finanças de Angra do Heroísmo (Ilhas de Graciosa, São Jorge e Terceira);
+a) (Revogada.)
 
 b) Direção de Finanças de Aveiro;
 
@@ -24,13 +24,13 @@ i) Direção de Finanças de Faro;
 
 j) Direção de Finanças da Guarda;
 
-k) Direção de Finanças da Horta (Ilhas do Corvo, Faial, Flores e Pico);
+k) (Revogada.)
 
 l) Direção de Finanças de Leiria;
 
 m) Direção de Finanças de Lisboa;
 
-n) Direção de Finanças de Ponta Delgada (Ilhas de Santa Maria e São Miguel);
+n) (Revogada.)
 
 o) Direção de Finanças de Portalegre;
 
@@ -44,7 +44,9 @@ s) Direção de Finanças de Viana do Castelo;
 
 t) Direção de Finanças de Vila Real;
 
-u) Direção de Finanças de Viseu.
+u) Direção de Finanças de Viseu;
+
+v) Direção de Finanças dos Açores (Ilhas de Graciosa, São Jorge, Terceira, Corvo, Faial, Flores, Pico, Santa Maria e São Miguel).
 
 3 - As Alfândegas que integram os serviços desconcentrados da AT, a nível regional são as seguintes:
 
@@ -81,3 +83,5 @@ o) Alfândega de Viana do Castelo.
 4 - A área de jurisdição das direções de finanças e das alfândegas é definida por despacho do diretor-geral da Autoridade Tributária e Aduaneira, publicado na 2.ª série do Diário da República.
 
 5 - Sem prejuízo do disposto no número anterior, pode o diretor-geral, com fundamento, designadamente, em critérios de economia de custos, proximidade geográfica, conveniência processual ou eficiência e eficácia dos serviços, ouvidos os diretores das alfândegas envolvidas, autorizar que o exercício da ação tributária e aduaneira sobre determinados operadores económicos, suas mercadorias e locais de armazenamento, se faça por estância aduaneira diferente da que, por força do número anterior, lhes competiria.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2025/1 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/portaria/155-2025-913947259), em vigor a partir de 2025-04-08, produz efeitos a partir de 2025-10-01

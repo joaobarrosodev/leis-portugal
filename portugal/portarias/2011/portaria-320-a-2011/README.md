@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-05-30 | Portaria n.º 155/2018 |
 | 2020-04-21 | Portaria n.º 98/2020 |
 | 2024-12-25 | Portaria n.º 353/2024/1 |
+| 2025-04-08 | Portaria n.º 155/2025/1 |

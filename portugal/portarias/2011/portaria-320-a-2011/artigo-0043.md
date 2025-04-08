@@ -6,7 +6,7 @@ a) Grupo I: Direções de Finanças de Lisboa e Porto;
 
 b) Grupo II: Direções de Finanças de Aveiro, Braga, Coimbra, Faro, Leiria, Santarém, Setúbal e Viseu;
 
-c) Grupo III: Direções de Finanças de Angra do Heroísmo, Beja, Bragança, Castelo Branco, Évora, Guarda, Horta, Ponta Delgada, Portalegre, Viana do Castelo e Vila Real.
+c) Grupo III: Direções de Finanças dos Açores, Beja, Bragança, Castelo Branco, Évora, Guarda, Portalegre, Viana do Castelo e Vila Real.
 
 2 - Até à publicação dos despachos a que se referem os n.os 4 do artigo 35.º e 8 do artigo 39.º, as direções de finanças, as alfândegas, as delegações aduaneiras e os postos aduaneiros mantêm a atual jurisdição.
 
@@ -17,3 +17,5 @@ c) Grupo III: Direções de Finanças de Angra do Heroísmo, Beja, Bragança, Ca
 5 - São ainda mantidas nos termos do número anterior as comissões de serviço dos titulares dos cargos de direção intermédia de 2.º grau das unidades orgânicas dos serviços centrais e dos serviços desconcentrados de âmbito regional, de acordo com o quadro que deve constar do despacho a que se refere o n.º 2 do artigo 41.º
 
 6 - São mantidas as comissões de serviço dos titulares dos cargos de diretor de finanças, de diretor de finanças adjunto e de diretor de alfândega.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2025/1 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/portaria/155-2025-913947259), em vigor a partir de 2025-04-08, produz efeitos a partir de 2025-10-01
