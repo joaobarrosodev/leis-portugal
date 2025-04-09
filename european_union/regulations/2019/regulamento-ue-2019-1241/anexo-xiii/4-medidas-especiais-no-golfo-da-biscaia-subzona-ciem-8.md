@@ -6,7 +6,7 @@
 
 4.2.1. As seguintes medidas de monitorização são aplicáveis até 31 de dezembro de 2025.
 
-4.2.2. Os capitães de todos os navios de pesca da União devem registar separadamente no diário de pesca as capturas acessórias de golfinhos-comuns e de outros pequenos cetáceos ([^21^](http://publications.europa.eu/resource/cellar/6d173f22-d9b6-11ef-be2a-01aa75ed71a1.0020.02/DOC_4#E0078)), independentemente das quantidades e do peso;
+4.2.2. Os capitães de todos os navios de pesca da União devem registar separadamente no diário de pesca as capturas acessórias de golfinhos-comuns e de outros pequenos cetáceos ([^22^](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0079)), independentemente das quantidades e do peso;
 
 4.2.3. Os Estados-Membros devem recolher dados sobre as capturas de golfinhos-comuns e de outros pequenos cetáceos através de observadores a bordo ou de sistemas de monitorização eletrónica que incorporem câmaras e devem cobrir:
 
