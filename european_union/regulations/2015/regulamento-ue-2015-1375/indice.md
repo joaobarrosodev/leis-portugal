@@ -96,4 +96,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/037eb463-7d68-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/7a862241-2a95-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).

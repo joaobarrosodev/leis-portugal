@@ -28,7 +28,7 @@ m) Um interruptor que acenda e apague de minuto a minuto.
 
 n) Um triquinoscópio provido de uma mesa horizontal ou um estereomicroscópio com uma fonte de luz subplatina de intensidade ajustável.
 
-o) Placas de Petri com cerca de 90 mm de diâmetro, com um fundo quadriculado cujas arestas meçam cerca de 1 cm, ou equipamento equivalente para a contagem de larvas, conforme previsto no ponto 6.14 da norma ISO 18743:2015.
+o) Placas de Petri com cerca de 90 mm de diâmetro, com um fundo quadriculado cujas arestas meçam cerca de 1 cm, ou equipamento equivalente para a contagem de larvas, conforme previsto no ponto 6.14 da norma [**►M5**](http://publications.europa.eu/resource/celex/32025R0506) ISO 18743:2015/Amd1:2023**◄**.
 
 p) Ácido clorídrico a 17,5 %.
 
@@ -42,7 +42,7 @@ r) Vários recipientes de 10 litros a utilizar para a descontaminação dos apar
 
 s) Uma balança de precisão para a pesagem de amostras e/ou pepsina (precisão de ±0,1 g).
 
-Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
+Tal como estabelecido no capítulo I e no ponto 4.2 da norma ISO 18743:2015/Amd1:2023 (para mais pormenores, ver também os anexos A e B).
 
 Triturar previamente as amostras de carne num triturador melhorará a qualidade da digestão. Caso se utilize um misturador elétrico, este deve ser posto em funcionamento três a quatro vezes durante, aproximadamente, um segundo.
 
@@ -108,7 +108,7 @@ Sempre que os fluidos de digestão não forem translúcidos, devem ser clarifica
 
 — lavar a proveta graduada com 10 ml de água da torneira e juntar o líquido obtido à amostra na placa de Petri ou no equipamento equivalente para a contagem de larvas e proceder ao exame ao triquinoscópio ou microscópio estereoscópico. IV. Resultados positivos ou duvidosos
 
-Sempre que o exame de uma amostra combinada produzir um resultado positivo ou duvidoso, deve ser colhida uma nova amostra de 20 g de cada suíno, em conformidade com o ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B). As amostras de 20 g provenientes de cinco suínos devem ser reunidas e examinadas segundo o método descrito no presente capítulo. Deste modo, serão examinadas amostras de 20 grupos de cinco suínos. Se forem detetadas triquinas numa amostra combinada proveniente de cinco suínos, devem ser colhidas novas amostras de 20 g de cada suíno no grupo amostrado a serem examinadas separadamente, segundo o método descrito no presente capítulo. As amostras de parasitas devem ser mantidas em álcool etílico a 70-90% (concentração final) para conservação e identificação ao nível da espécie no laboratório de referência nacional ou da UE. Para o procedimento de descontaminação, consultar o ponto 12 da norma ISO 18743:2015.
+Sempre que o exame de uma amostra combinada produzir um resultado positivo ou duvidoso, deve ser colhida uma nova amostra de 20 g de cada suíno, em conformidade com o ponto 4.2 da norma [**►M5**](http://publications.europa.eu/resource/celex/32025R0506) ISO 18743:2015/Amd1:2023**◄** (para mais pormenores, ver também os anexos A e B). As amostras de 20 g provenientes de cinco suínos devem ser reunidas e examinadas segundo o método descrito no presente capítulo. Deste modo, serão examinadas amostras de 20 grupos de cinco suínos. Se forem detetadas triquinas numa amostra combinada proveniente de cinco suínos, devem ser colhidas novas amostras de 20 g de cada suíno no grupo amostrado a serem examinadas separadamente, segundo o método descrito no presente capítulo. As amostras de parasitas devem ser mantidas em álcool etílico a 70-90% (concentração final) para conservação e identificação ao nível da espécie no laboratório de referência nacional ou da UE. Para o procedimento de descontaminação, consultar o ponto 12 da norma [**►M5**](http://publications.europa.eu/resource/celex/32025R0506) ISO 18743:2015/Amd1:2023**◄**.
 
 Tal como estabelecido no ponto A, n.º 1.
 
@@ -128,7 +128,7 @@ f) Equipamento para fechar sacos de plástico;
 
 g) Renilase em concentração 1:150 000 unidades Soxhlet por grama.
 
-Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
+Tal como estabelecido no capítulo I e no ponto 4.2 da norma ISO 18743:2015/Amd1:2023 (para mais pormenores, ver também os anexos A e B).
 
 Triturar previamente as amostras de carne num triturador melhorará a qualidade da digestão. Caso se utilize um misturador elétrico, este deve ser posto em funcionamento três a quatro vezes durante, aproximadamente, um segundo.
 
@@ -190,7 +190,7 @@ l) Vários recipientes de 10 litros a utilizar para a descontaminação dos apar
 
 m) Um termómetro com uma precisão de 0,5 °C na gama de 20 ° a 70 °C.
 
-Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
+Tal como estabelecido no capítulo I e no ponto 4.2 da norma ISO 18743:2015/Amd1:2023 (para mais pormenores, ver também os anexos A e B).
 
 a) Colocar o misturador com dispositivo de filtração, ligar o tubo de descarga e colocar o tubo no caixote para recolha de resíduos.
 
@@ -306,7 +306,7 @@ z) Tampão com partículas de poliestireno revestidas com anticorpos completado 
 
 aa) Bastões descartáveis.
 
-Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
+Tal como estabelecido no capítulo I e no ponto 4.2 da norma ISO 18743:2015/Amd1:2023 (para mais pormenores, ver também os anexos A e B).
 
 a) adicionar 16 ± 0,5 ml de ácido clorídrico a 25 % (0,2 % final) para dentro de um copo de 3 litros contendo 2,0 litros ± 200 ml de água da torneira, pré-aquecida a 46°-48°C; colocar uma vareta agitadora no copo, colocar o copo na placa pré-aquecida e iniciar o processo de agitação;
 
@@ -346,11 +346,11 @@ r) após o período estabelecido pelas instruções do fabricante, interrompe-se
 
 Se necessário, podem ser adicionados 15 g, no máximo, a um grupo total de 100 g e examinados juntamente com estas amostras, de acordo com o procedimento descrito no ponto I. Quando o peso for superior a 15 g, deve proceder-se a exame enquanto grupo completo. Para grupos não superiores a 50 g, o fluido de digestão e os ingredientes podem ser reduzidos para um litro de água, 8 ml de ácido clorídrico e 5 g de pepsina.
 
-Sempre que o exame de uma amostra combinada produzir um resultado positivo ou duvidoso, deve ser colhida uma nova amostra de 20 g de cada suíno, em conformidade com o ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B). As amostras de 20 gramas provenientes de cinco suínos devem ser reunidas e examinadas segundo o método descrito no ponto I. Deste modo, têm de ser examinadas amostras de 20 grupos de cinco suínos.
+Sempre que o exame de uma amostra combinada produzir um resultado positivo ou duvidoso, deve ser colhida uma nova amostra de 20 g de cada suíno, em conformidade com o ponto 4.2 da norma [**►M5**](http://publications.europa.eu/resource/celex/32025R0506) ISO 18743:2015/Amd1:2023**◄** (para mais pormenores, ver também os anexos A e B). As amostras de 20 gramas provenientes de cinco suínos devem ser reunidas e examinadas segundo o método descrito no ponto I. Deste modo, têm de ser examinadas amostras de 20 grupos de cinco suínos.
 
 Quando se obtiver uma aglutinação em látex positiva de um grupo de cinco suínos, devem ser colhidas novas amostras de 20 g de cada suíno que pertença a este grupo e examinadas separadamente com recurso ao método descrito no ponto I.
 
-Quando se obtiver um resultado positivo ou incerto no teste de aglutinação em látex, devem ser enviadas, pelo menos, 20 g de músculo de suíno para o laboratório nacional de referência para confirmação, recorrendo-se ao estabelecido na norma ISO 18743:2015 ou a um dos métodos equivalentes descritos acima.
+Quando se obtiver um resultado positivo ou incerto no teste de aglutinação em látex, devem ser enviadas, pelo menos, 20 g de músculo de suíno para o laboratório nacional de referência para confirmação, recorrendo-se ao estabelecido na norma [**►M5**](http://publications.europa.eu/resource/celex/32025R0506) ISO 18743:2015/Amd1:2023**◄** ou a um dos métodos equivalentes descritos acima.
 
 As amostras de parasitas devem ser mantidas em álcool etílico a 70-90% (concentração final) para conservação e identificação ao nível da espécie no laboratório de referência nacional ou da UE.
 
@@ -361,3 +361,15 @@ Sempre que o exame de uma amostra coletiva ou individual produzir um resultado p
 ***Este método só é considerado equivalente para o teste de carne de suínos domésticos.***
 
 O PrioCHECK^®^ *Trichinella* AAD Kit deve ser utilizado de acordo com o manual de instruções do kit, utilizando ampolas de decantação (Lenz NS 29/32) e um tubo de ensaio de vidro de 80 ml.
+
+A preparação e a análise das amostras devem ser efetuadas em conformidade com as instruções fornecidas pelo fabricante. Todos os aparelhos utilizados para este método devem ser calibrados e conservados em conformidade com as instruções fornecidas pelo(s) fabricante(s).
+
+Sempre que o exame de uma amostra combinada revele um resultado positivo ou duvidoso, deve ser colhida uma nova amostra de 20 g de um pilar do diafragma ou de outro tecido de cada suíno, de acordo com o capítulo I.
+
+As amostras de 20 g provenientes de cinco suínos devem ser reunidas e examinadas segundo o mesmo método.
+
+Quando se obtiver um resultado positivo de um grupo de cinco suínos, deve ser colhida uma nova amostra de 20 g de cada suíno que pertença a este grupo e cada uma deve ser examinada separadamente utilizando o mesmo método.
+
+Quando se obtiver um resultado positivo ou duvidoso, devem ser enviados, pelo menos, 20 g de tecido muscular de suíno para o laboratório nacional de referência para confirmação, recorrendo-se ao método de referência estabelecido no capítulo I.
+
+As amostras de parasitas devem ser mantidas em álcool etílico a 70-90 % para conservação e identificação a nível da espécie no laboratório de referência da UE ou nacional.

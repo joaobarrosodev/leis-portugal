@@ -6,7 +6,7 @@ a) o operador deve ter tomado todas as precauções de ordem prática no que se 
 
 b) o operador deve aplicar um programa de luta contra as pragas, em especial os roedores, que evite eficazmente a infestação dos suínos. Deve manter registos referentes ao programa que satisfaçam as exigências da autoridade competente;
 
-c) o operador deve garantir que todos os alimentos para animais foram obtidos de uma instalação que produz alimentos para animais em conformidade com os princípios descritos no Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/037eb463-7d68-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0001));
+c) o operador deve garantir que todos os alimentos para animais foram obtidos de uma instalação que produz alimentos para animais em conformidade com os princípios descritos no Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7a862241-2a95-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 d) o operador deve armazenar os alimentos para animais destinados a espécies suscetíveis às triquinas em silos fechados ou outros contentores que sejam impenetráveis para os roedores. Todos os restantes alimentos para animais devem ser tratados termicamente ou produzidos e armazenados segundo as exigências da autoridade competente;
 
