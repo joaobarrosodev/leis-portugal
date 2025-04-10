@@ -12,7 +12,7 @@
 
 6 - Os acabamentos utilizados devem permitir a manutenção de um grau de higienização compatível com a atividade desenvolvida nos locais a que se destinam.
 
-7 - Todos os compartimentos onde haja prestação de cuidados de saúde devem estar munidos de lavatório com torneira de comando não manual, sendo a parede junto dos mesmos revestida de material impermeável e de fácil higienização.
+7 - Todos os compartimentos que disponham de lavatório com torneira de comando não manual devem estar munidos de dispensador de sabão líquido, porta-toalhetes e recipientes de resíduos de abertura não manual, sendo que a parede junto dos lavatórios deve ser revestida de material impermeável e de fácil higienização. Os compartimentos onde haja prestação de cuidados de saúde devem prever a existência de dispensadores de SABA (solução antisséptica de base alcoólica).
 
 8 - As unidades de cirurgia de ambulatório devem garantir a localização de instalações técnicas, de armazenagem de fluidos inflamáveis ou perigosos e de gases medicinais, caso existam, nas condições de segurança legalmente exigidas.
 
@@ -33,3 +33,5 @@ b) Os corredores destinados a circulação de macas devem ter o mínimo de 1,40 
 14 - As unidades de cirurgia de ambulatório devem garantir as condições que permitam o respeito pela privacidade e dignidade dos utentes.
 
 15 - Os equipamentos de suporte vital e de emergência devem estar acessíveis e funcionais e devem ser objeto de ensaios regulares documentados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 165/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/165-2025-914375910), em vigor a partir de 2025-04-10

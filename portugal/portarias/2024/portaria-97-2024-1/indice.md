@@ -56,6 +56,8 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Consulta externa](anexo-i/anexo.md)
 
 [Anexo II — Serviço de Atendimento Permanente (se existir)](anexo-ii/anexo.md)

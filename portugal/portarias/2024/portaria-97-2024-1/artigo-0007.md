@@ -8,7 +8,7 @@ b) Cópia dos relatórios dos exames e dos tratamentos realizados.
 
 2 - As unidades de cirurgia de ambulatório devem conservar, durante um mínimo de cinco anos, salvo se prazo mais longo resultar da lei, os seguintes documentos:
 
-a) Os relatórios de classificação de sala limpa referentes às salas de operações, Unidade de Cuidados Intensivos (UCI), Unidade de Cuidados Pós Anestésicos (UCPA), salas de recuperação (recobro) e zonas limpas (URDMUM), devem ser realizados de acordo com o previsto nas Normas ISO 14644-1 e ISO 14644-2;
+a) Os relatórios de classificação de sala limpa referentes às salas de operações, unidade de cuidados pós anestésicos (UCPA), salas de recuperação (recobro - quando integrada no bloco operatório) e zonas limpas (URDMUM) devem ser realizados de acordo com o previsto nas Normas ISO 14644-1 e ISO 14644-2 ou ao abrigo de normativo que as venha a substituir;
 
 b) Dados referentes ao controlo da qualidade;
 
@@ -63,3 +63,5 @@ m) Resultados das análises efetuadas no âmbito do controlo sanitário da água
 n) Plano de prevenção e controlo ou programa de manutenção e limpeza, bem como toda a documentação associada no âmbito da legislação em vigor, no sentido de prevenir o risco de proliferação e disseminação da bactéria Legionella;
 
 o) Autorização para aquisição direta de medicamentos, emitida pelo INFARMED, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 165/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/165-2025-914375910), em vigor a partir de 2025-04-10

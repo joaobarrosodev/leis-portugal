@@ -4,53 +4,50 @@
 
 Compartimentos a considerar:
 
-| Designação | Função do compartimento | Área útil<br>mínima<br>(m2) | Largura<br>mínima<br>(m) | Observações |
+| Designação | Função do compartimento | Área útil mínima (m2) | Largura mínima (m) | Observações |
 | --- | --- | --- | --- | --- |
 | Área de acolhimento |  |  |  |  |
-| Receção/secretaria | Secretaria com zona de atendimento de público | - | - | Pode ser comum a um serviço adjacente. |
-| Vestiário de utentes | Para utentes da cirurgia de ambulatório, com instalação sanitária e cacifos | 10+4 | - | Mínimo duas cabines, sendo que, pelo menos uma deve ser acessível a pessoas de mobilidade condicionada. Pode ser organizado em boxes, em zona comum à recuperação final, desde que exista separação de circuitos e IS dedicada, sendo que neste caso a recuperação final se localizará fora do bloco operatório, mas em zona adjacente e no mesmo piso. |
-| Zona de espera | Para utentes e acompanhantes: - Para adultos - Para crianças (se houver pediatria) | - | - | Junto à receção/secretaria.Pode ser comum a um serviço adjacente. |
-| Instalação sanitária de público | - | - | - | Acessível a pessoas de mobilidade condicionada. |
-| Gabinete de consulta | Para avaliação pré-operatória de utentes | 10 | 2,6 | 1 por cada quatro salas de operações.Pode estar localizado na consulta externa. |
+| Receção/secretaria | Secretaria com zona de atendimento de público | – | – | Pode ser comum a um serviço adjacente. |
+| Vestiário de utentes | Para utentes da cirurgia de ambulatório, com instalação sanitária e cacifos | 10+4 | – | Mínimo duas cabines, sendo que, pelo menos uma deve ser acessível a pessoas de mobilidade condicionada. Pode ser organizado em boxes, em zona comum à recuperação final, desde que exista separação de circuitos e IS dedicada, sendo que neste caso a recuperação final se localizará fora do bloco operatório, mas em zona adjacente e no mesmo piso. |
+| Zona de espera | Para utentes e acompanhantes: - Para adultos - Para crianças (se houver pediatria) | – | – | Junto à receção/secretaria.Pode ser comum a um serviço adjacente. |
+| Instalação sanitária de público | - | – | – | Acessível a pessoas de mobilidade condicionada. |
+| Gabinete de consulta | Para avaliação pré-operatória de utentes | 12 | 2,6 | 1 por cada quatro salas de operações.Pode estar localizado na consulta externa. |
 | Sala de observação e tratamentos | Para observação e preparação de utentes e tratamentos no pós-operatório | 16 | 3,5 | Pode estar localizada na consulta externa. |
 | Área clínica/técnica de cirurgia |  |  |  |  |
-| Transfer | Transferência do doente da zona externa do bloco para a zona interna | - | - | - |
-| Zona de desinfeção de pessoal | Lavagem e desinfeção pré-operatória | - | - | De preferência em área aberta, contígua à sala de operações. |
-| Sala de anestesia | Indução anestésica | 14 | - | Facultativa. |
-| Sala de operações a) b) | Classe A- Cirurgia minor com anestesia local ou loco-regional | 16 | 3,5 | - |
-|  | Classe B- Cirurgia major com anestesia loco-regional | 24 | 4,5 | - |
-|  | Classe C- Cirurgia major com anestesia geral com suporte ventilatório | 36 | 5,5 | - |
+| Transfer | Transferência do doente da zona externa do bloco para a zona interna | – | – | - |
+| Zona de desinfeção de pessoal | Lavagem e desinfeção pré-operatória | – | – | De preferência em área aberta, contígua à sala de operações. |
+| Sala de anestesia | Indução anestésica | 14 | – | Facultativa. |
+| Sala de operações (a) (b) | Classe A - Cirurgia minor com anestesia local ou loco-regional | 16 | 3,5 | - |
+|  | Classe B - Cirurgia major com anestesia loco-regional | 24 | 4,5 | - |
+|  | Classe C - Cirurgia major com anestesia geral com suporte ventilatório | 36 | 5,5 | - |
 | Área clínica/técnica de recuperação |  |  |  |  |
-| Unidade de cuidados pós-anestésicos (UCPA) | Recuperação pós-operatória Classe A/B/C- 2 camas/sala de operações | 12/cama | 3/cama | Classe A- não exigida, exceto nos casos em que se realizem cirurgias com anestesia loco-regional. |
-| Sala de recuperação | Para recuperação final: | 10/cama 4/cadeirão | - | Em cama ou cadeirão com cortinas separativas ou biombos.A UCPA pode partilhar a mesma sala com a recuperação, desde que garantida a sua separação e a privacidade dos utentes, bem como as áreas mínimas previstas para os postos. |
-|  | Classe A- 3 postos/sala de operações |  |  |  |
-|  | Classe B/C- 3 camas/sala de operações |  |  |  |
-| Posto de controlo | Controlo dos utentes da UCPA e da sala de recuperação, com bancada de trabalho de enfermagem, no interior da sala. | 10 | - | Pode ser partilhada pela UCPA e sala de recuperação quando o compartimento seja comum, tenha visibilidade para ambas e assegure a visibilidade para todos os postos. |
-| Instalação sanitária de utentes | Para utentes em recuperação | - | - | Acessível a pessoas de mobilidade condicionada |
+| Unidade de cuidados pós-anestésicos (UCPA) | Recuperação pós-operatória Classe A/B/C - 2 camas/sala de operações | 12/cama | 3/cama | Classe A - não exigida, exceto nos casos em que se realizem cirurgias com anestesia loco-regional. |
+| Sala de recuperação | Para recuperação final: | 10/cama 4/cadeirão | – | Em cama ou cadeirão com cortinas separativas ou biombos.A UCPA pode partilhar a mesma sala com a recuperação, desde que garantida a sua separação e a privacidade dos utentes, bem como as áreas mínimas previstas para os postos. |
+|  | Classe A - 3 postos/sala de operações |  |  |  |
+|  | Classe B/C - 3 camas/sala de operações |  |  |  |
+| Posto de controlo | Controlo dos utentes da UCPA e da sala de recuperação, com bancada de trabalho de enfermagem, no interior da sala. | 10 | – | Pode ser partilhada pela UCPA e sala de recuperação quando o compartimento seja comum, tenha visibilidade para ambas e assegure a visibilidade para todos os postos. |
+| Instalação sanitária de utentes | Para utentes em recuperação | – | – | Acessível a pessoas de mobilidade condicionada |
 | Área de pessoal |  |  |  |  |
-| Vestiário de pessoal | Para higiene do pessoal do bloco e mudança para roupa própria à função. Organizado de forma a minimizar os cruzamentos entre a zona externa e a zona interna. | - | - | Com zona de cacifos, instalação sanitária e chuveiros para cada sexo, com acesso direto à zona operatória. |
-| Instalação sanitária de pessoal | - | - | - | De apoio à sala de recuperação |
-| Sala de pessoal | Pausa de pessoal | - | - | Facultativo |
-| Gabinete de trabalho | Trabalho de médico, enfermeiro e reuniões | - | - | Facultativo |
+| Vestiário de pessoal | Para higiene do pessoal do bloco e mudança para roupa própria à função. Organizado de forma a minimizar os cruzamentos entre a zona externa e a zona interna. | – | – | Com zona de cacifos, instalação sanitária e chuveiros para cada sexo, com acesso direto à zona operatória. |
+| Instalação sanitária de pessoal | - | – | – | De apoio à sala de recuperação. |
+| Sala de pessoal | Pausa de pessoal | – | – | Facultativo. |
+| Gabinete de trabalho | Trabalho de médico, enfermeiro e reuniões | – | – | Facultativo. |
 | Área logística |  |  |  |  |
-| Depósito de cadáveres (c) | Depósito temporário de cadáveres | 10 | - | Classe A- não exigida. Classe B/C- facultativo em unidades que só disponham de uma sala de operações. |
-| Copa | Receção e conferência de dietas. Preparação de refeições ligeiras. | - | - | Área mínima deve garantir a funcionalidade da sala e dos equipamentos. |
-| Transfer de material | Entrada de material vindo do exterior do bloco | - | - | Entrada de material vindo do exterior do bloco, por guichet ou armário de passagem. |
-| Sala de lavagem e desinfeção de arrastadeiras | - | - | - | Dispensável quando a unidade utilizar arrastadeiras descartáveis. |
-| Sala de sujos e despejos | Para arrumação temporária de sacos de roupa suja e de resíduos, de despejos e máquina de eliminação de arrastadeiras descartáveis quando existirem | - | - | Área mínima deve garantir a funcionalidade da sala considerando o volume de sujos e tempo de permanência. |
-| Sala de reprocessamentoSala de descontaminaçãod) | Para limpeza, desinfeção, triagem, montagem e embalamento de dispositivos médicos de uso múltiplo | - | - | Área mínima deve garantir a funcionalidade e segurança em todas as fases do reprocessamento dos dispositivos médicos. |
-| Sala de reprocessamentoZona limpad) | Com esterilizador de tipo adequado e ligação à zona de descontaminação por “guichet” ou por máquina de lavar com duas portas | - | - | e) f) |
-| Zona de roupa limpa | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Zona de material de consumo | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Zona de material de uso clínico | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Zona de medicamentos | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Zona de produtos esterilizados | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Sala de equipamento | Armazenagem | - | - |  |
-| Material de limpeza | Armazenagem | - | - | - |
+| Depósito de cadáveres (c) | Depósito temporário de cadáveres | 10 | – | Classe A - não exigida. Classe B/C - facultativo em unidades que só disponham de uma sala de operações. |
+| Copa | Receção e conferência de dietas. Preparação de refeições ligeiras. | – | – | Área mínima deve garantir a funcionalidade da sala e dos equipamentos. |
+| Transfer de material | Entrada de material vindo do exterior do bloco | – | – | Entrada de material vindo do exterior do bloco, por guichet ou armário de passagem. |
+| Sala de lavagem e desinfeção de arrastadeiras | - | – | – | Dispensável quando a unidade utilizar arrastadeiras descartáveis. |
+| Sala de sujos e despejos | Para arrumação temporária de sacos de roupa suja e de resíduos, de despejos e máquina de eliminação de arrastadeiras descartáveis quando existirem | – | – | Área mínima deve garantir a funcionalidade da sala considerando o volume de sujos e tempo de permanência. |
+| Área de reprocessamentoSala de descontaminação (d) | Para limpeza, e desinfeção de dispositivos médicos de uso múltiplo | – | – | Área mínima deve garantir a funcionalidade e segurança em todas as fases do reprocessamento dos dispositivos médicos. |
+| Área de reprocessamento sala limpa (d) | Com esterilizador de tipo adequado e ligação à zona de descontaminação por «guichet» ou por máquina de lavar com duas portas | – | – | (e) (f) |
+| Zona de roupa limpa | Armazenagem | – | – | Arrumação em armário/estante/carro- |
+| Zona de material de consumo | Armazenagem | – | – | Arrumação em armário/estante/carro- |
+| Zona de material de uso clínico | Armazenagem | – | – | Arrumação em armário/estante/carro- |
+| Zona de medicamentos | Armazenagem | – | – | Arrumação em armário/estante/carro- |
+| Zona de produtos esterilizados | Armazenagem | – | – | Arrumação em armário/estante/carro- |
+| Sala de equipamento | Armazenagem | – | – |  |
+| Material de limpeza | Armazenagem | – | – | - |
 
-a) As salas da classe B estão aptas a realizar cirurgias da classe A. As salas da classe C estão aptas a realizar cirurgias das classes A e B. 
-b) O pavimento, paredes e tetos devem ser laváveis e desinfetáveis e sem juntas. O pavimento deve ser anti-estático.
-c) Deve estar localizado em lugar recatado e que permita a saída de cadáveres do edifício, através de circuito separado do acesso de utentes e ou visitas. 
-d) Aplicam-se os comentários do anexo sobre reprocessamento de equipamentos médicos.
-e) A sala de reprocessamento (zona limpa) é exigível quando a unidade não utilize exclusivamente material descartável, não dispuser de serviços centralizados de esterilização ou recurso ao exterior.
-f) Deve estar separada da zona de desinfeção por divisória integral até ao teto (ou teto falso), sendo admissível a existência de uma porta de comunicação.
+(a) As salas da classe B estão aptas a realizar cirurgias da classe A. As salas da classe C estão aptas a realizar cirurgias das classes A e B.  (b) O pavimento, paredes e tetos devem ser laváveis e desinfetáveis e sem juntas. O pavimento deve ser antiestático.  (c) Deve estar localizado em lugar recatado e que permita a saída de cadáveres do edifício, através de circuito separado do acesso de utentes e ou visitas.  (d) Aplicam-se os comentários do anexo sobre reprocessamento de equipamentos médicos.  (e) A zona limpa é exigível quando a unidade não utilize exclusivamente material descartável, não dispuser de serviços centralizados de esterilização ou recurso ao exterior.  (f) Deve estar separada da zona de desinfeção por divisória integral até ao teto (ou teto falso), sendo admissível a existência de uma porta de comunicação.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 165/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/165-2025-914375910), em vigor a partir de 2025-04-10
