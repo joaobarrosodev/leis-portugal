@@ -22,9 +22,11 @@
 
 [Artigo 9.º — Atualização e revisão de preços](artigo-0009.md)
 
-### Capítulo II — Unidades de internamento da RNCCI e UCP-RNCCI
+### Capítulo II — Unidades de internamento e ambulatório da RNCCI e UCP-RNCCI
 
-[Artigo 10.º — Encargos globais com medicamentos, com realização de exames auxiliares de diagnóstico e com apósitos e material de penso para tratamento de úlceras de pressão](artigo-0010.md)
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 162/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/162-2025-914375907), em vigor a partir de 2025-04-10, produz efeitos a partir de 2025-01-01
+
+[Artigo 10.º — Encargos globais com medicamentos, com realização de exames auxiliares de diagnóstico e com apósitos e material de penso para tratamento de úlceras de pressão e/ou feridas cirúrgicas](artigo-0010.md)
 
 [Artigo 11.º — Subsistemas de saúde](artigo-0011.md)
 
@@ -44,6 +46,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — (a que se referem o n.º 1 do artigo 4.º, o n.º 1 do artigo 10.º e o n.º 1 do artigo 12.º)](anexo-i/anexo.md)
+[Anexo I — (a que se referem o n.º 1 do artigo 4.º, o n.º 1 do artigo 8.º, o n.º 1 do artigo 9.º, os n.ºs 1 e 2 do artigo 10.º e o n.º 1 do artigo 12.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se referem o n.º 3 do artigo 4.º e o artigo 13.º)](anexo-ii/anexo.md)

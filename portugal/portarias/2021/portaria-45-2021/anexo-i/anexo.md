@@ -1,17 +1,21 @@
-## Anexo I — (a que se referem o n.º 1 do artigo 4.º, o n.º 1 do artigo 10.º e o n.º 1 do artigo 12.º)
+## Anexo I — (a que se referem o n.º 1 do artigo 4.º, o n.º 1 do artigo 8.º, o n.º 1 do artigo 9.º, os n.ºs 1 e 2 do artigo 10.º e o n.º 1 do artigo 12.º)
 
 Tabela de preços aplicáveis às unidades de internamento e de ambulatório da RNCCI e às UCP-RNCCI
 
 Unidades
 
-| Tipologia | Encargos com cuidados<br>de saúde (utente/dia) | Encargos com cuidados<br>de apoio social (utente/dia) | Total (utente/dia) |
-| --- | --- | --- | --- |
-| Diárias de internamento por utente |  |  |  |
-| I - Unidades de internamento: |  |  |  |
-| I.1 - Unidade de Convalescença | 118,04 € | - | 118,04 € |
-| I.2 - Unidade de Média Duração e Reabilitação | 79,36 € | 23,39 € | 102,75 € |
-| I.3 - Unidade de Longa Duração e Manutenção | 38,40 € | 43,64 € | 82,04 € |
-| II - Unidade de Cuidados Paliativos | 118,04 € | - | 118,04 € |
+Aplicável nas situações de adesão e não adesão ao Regime PP-SNS para UCCI e UCP-RNCCI (Portaria n.º 322-C/2024/1, de 10 de dezembro)
+
+| Tipologia | Encargos com cuidados de saúde (utente/dia) | Encargos com cuidados de apoio social (utente/dia) | Encargos com utilização de fraldas (utente/dia) | Total (utente/dia) |  |
+| --- | --- | --- | --- | --- | --- |
+| I - Unidades de internamento: |  |  |  |  |  |
+| I.1 - Unidade de convalescença | 120,87 € | – | – | 120,87 € |  |
+| I.2 - Unidade de média duração e reabilitação | 81,26 € | 23,95 € | – | 105,21 € |  |
+| I.3 - Unidade de longa duração e manutenção | 39,32 € | 44,69 € | 1,47 € | 85,48 € |  |
+| II - Unidade de dia e de promoção da autonomia | 19,11 € | 16,18 € | - | 35,29 € |  |
+| III - Unidade de cuidados paliativos | 120,87 € | – | - | 120,87 € |  |
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 162/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/162-2025-914375907), em vigor a partir de 2025-04-10, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Anexo II do/a [Portaria n.º 322-C/2024/1 - Diário da República n.º 239/2024, Suplemento, Série I de 2024-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/322-c-2024-899757461), em vigor a partir de 2024-12-12
 
