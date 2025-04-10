@@ -60,11 +60,13 @@
 
 [Artigo 23.º — Livro de reclamações](artigo-0023.md)
 
-[Artigo 24.º — Prazo de adaptação](artigo-0024.md)
+[Artigo 24.º — Prazos de adaptação](artigo-0024.md)
 
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Unidades de medicina física e de reabilitação, fisioterapia, terapia da fala e terapia ocupacional](anexo-i/anexo.md)
 
