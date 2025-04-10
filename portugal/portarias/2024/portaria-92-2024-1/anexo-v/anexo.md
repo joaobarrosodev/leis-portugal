@@ -23,3 +23,5 @@ Requisitos mínimos a considerar:
 (a) Com acessórios para pessoas com mobilidade condicionada.
 (b) Com torneiras de comando não manual.
 (c) Com pontos de água e de esgoto.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 166/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/166-2025-914375911), em vigor a partir de 2025-04-10

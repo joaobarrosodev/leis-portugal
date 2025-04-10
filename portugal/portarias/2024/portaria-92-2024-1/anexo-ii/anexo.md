@@ -95,3 +95,5 @@ Observações:
 Outros requisitos:
 Para os compartimentos não indicados, relativamente às condições ambiente (temperatura e humidade), aplica-se a legislação em vigor.
 A admissão de ar exterior deve ser protegida com rede de aço inox de malha adequada e pré-filtro. Sempre que a admissão de ar seja direta na UTA(N) deve ser previsto um módulo de filtragem inicial complementar, associado à própria unidade.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 166/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/166-2025-914375911), em vigor a partir de 2025-04-10

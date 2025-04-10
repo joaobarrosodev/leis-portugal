@@ -58,6 +58,8 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Clínicas ou consultórios médicos](anexo-i/anexo.md)
 
 [Anexo II — Aquecimento, ventilação e ar condicionado (AVAC)](anexo-ii/anexo.md)

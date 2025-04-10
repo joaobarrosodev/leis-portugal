@@ -19,3 +19,5 @@ e) Sala de prova de esforço: carro de emergência, com monitor/desfibrilhador m
 3 - Nas salas de tratamento, exames e pequena cirurgia, devem existir recipientes para a triagem e recolha de resíduos hospitalares de acordo com a legislação em vigor.
 
 117429349
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 166/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/166-2025-914375911), em vigor a partir de 2025-04-10
