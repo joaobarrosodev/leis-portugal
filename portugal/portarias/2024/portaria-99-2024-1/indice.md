@@ -60,6 +60,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 18.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 18.º)](anexo-ii/anexo.md)
