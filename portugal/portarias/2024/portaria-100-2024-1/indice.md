@@ -64,7 +64,9 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
-[Anexo I — Unidades de radiologia](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — Unidades de Radiologia](anexo-i/anexo.md)
 
 [Anexo II — Aquecimento, ventilação e ar condicionado (AVAC)](anexo-ii/anexo.md)
 

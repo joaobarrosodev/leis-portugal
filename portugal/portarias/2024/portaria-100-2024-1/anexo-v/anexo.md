@@ -25,3 +25,5 @@ Requisitos mínimos a considerar:
 a) Com acessórios para pessoas com mobilidade condicionada.
 b) Com torneiras de comando não manual.
 c) Caso disponham de termoacumulador, deve possuir um termo de responsabilidade técnica de montagem dos termoacumuladores, de acordo com o anexo da Portaria n.º 1081/91, de 24 de outubro.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 169/2025/1 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/169-2025-914597190), em vigor a partir de 2025-04-11
