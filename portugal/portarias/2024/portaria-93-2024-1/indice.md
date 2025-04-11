@@ -60,6 +60,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Unidades de medicina nuclear](anexo-i/anexo.md)
 
 [Anexo II — Aquecimento, ventilação e ar condicionado (AVAC)](anexo-ii/anexo.md)

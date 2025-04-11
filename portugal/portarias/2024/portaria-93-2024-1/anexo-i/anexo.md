@@ -45,3 +45,5 @@ b) A sala de reprocessamento (zona limpa) é exigível quando a unidade não uti
 c) Deve estar separada da zona de descontaminação por divisória integral até ao teto (ou teto falso), sendo admissível a existência de uma porta de comunicação;
 d) De acordo com a legislação em vigor;
 e) A sala de descontaminação é exigível quando a unidade não utilizar exclusivamente material descartável.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 168/2025/1 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/168-2025-914597189), em vigor a partir de 2025-04-11

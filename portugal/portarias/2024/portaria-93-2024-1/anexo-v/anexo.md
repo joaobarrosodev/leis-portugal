@@ -21,3 +21,5 @@ Requisitos mínimos a considerar:
 (2) Com torneira de comando não manual.
 (3) O Lavatório deve localizar-se num local separado daquele onde se preparam os radiofármacos, em cumprimento com as Orientações da IAEA.
 (4) Não pode estar instalado em salas limpas.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 168/2025/1 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/168-2025-914597189), em vigor a partir de 2025-04-11

@@ -32,3 +32,5 @@ c) Sistema de sinalização de impedimento de entrada na sala durante a realiza�
 4 - Os equipamentos "câmara gama", "PEC-T" e "SPEC-CT" devem ser alimentados ininterruptamente via UPS (unidade de alimentação ininterrupta).
 Nota
 Alimentação de socorro ou de substituição: alimentação elétrica destinada a manter em funcionamento uma instalação ou partes desta em caso de falta da alimentação normal por razões que não sejam a segurança de pessoas. De acordo com as regras técnicas das instalações elétricas de Baixa Tensão, os equipamentos essenciais à segurança das pessoas deverão ser alimentados por uma fonte de segurança, que não deve ser usada para outros fins, caso seja única.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 168/2025/1 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/168-2025-914597189), em vigor a partir de 2025-04-11

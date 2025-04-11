@@ -66,7 +66,7 @@ k) Cópia do certificado energético, em conformidade com a legislação em vigo
 
 l) Cópia do relatório de ensaios que comprovem o funcionamento dos equipamentos geradores de ruído, como por exemplo sistemas de vácuo e/ou produção de ar comprimido, em conformidade com o Regulamento Geral do Ruído;
 
-m) Licença para a realização da atividade;
+m) Licença da prática no âmbito da proteção radiológica;
 
 n) Plano de prevenção e controlo ou programa de manutenção e limpeza, bem como toda a documentação associada no âmbito da legislação em vigor, no sentido de prevenir o risco de proliferação e disseminação da bactéria Legionella;
 
@@ -75,3 +75,5 @@ o) Cópia dos relatórios das auditorias à qualidade do ar interior, de acordo 
 p) Resultados das análises efetuadas no âmbito do controlo sanitário da água;
 
 q) Autorização para aquisição direta de medicamentos, emitida pelo INFARMED, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 168/2025/1 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/168-2025-914597189), em vigor a partir de 2025-04-11
