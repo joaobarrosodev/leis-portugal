@@ -4,6 +4,10 @@
 
 2 - Os parques e zonas de estacionamento podem ser afetos a veículos de certas categorias, podendo a sua utilização ser limitada no tempo ou sujeita ao pagamento de uma taxa, nos termos fixados em regulamento.
 
-3 - Nos parques e zonas de estacionamento podem, mediante sinalização, ser reservados lugares ao estacionamento de veículos afetos ao serviço de determinadas entidades ou utilizados no transporte de pessoas com deficiência.
+3 - Para efeitos do número anterior, os parques e zonas de estacionamento localizados em vias urbanas disponibilizam pelo menos 5 % da área de estacionamento, com o mínimo de um lugar, para afetação exclusiva a motociclos e triciclos motorizados.
 
-4 - Quem infringir o disposto no n.º 1 é sancionado com coima de (euro) 30 a (euro) 150.
+4 - Nos parques e zonas de estacionamento podem, mediante sinalização, ser reservados lugares ao estacionamento de veículos afetos ao serviço de determinadas entidades ou utilizados no transporte de pessoas com deficiência.
+
+5 - Quem infringir o disposto no n.º 1 é sancionado com coima de (euro) 30 a (euro) 150.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2025 - Diário da República n.º 50/2025, Série I de 2025-03-12](https://diariodarepublica.pt/dr/detalhe/lei/24-2025-910517153), em vigor a partir de 2025-04-11
