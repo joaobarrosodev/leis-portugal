@@ -12,10 +12,18 @@ c) No 3.º ciclo do ensino básico e no ensino secundário, docentes habilitados
 
 d) Técnicos de serviço social.
 
-3 - Podem ainda desempenhar funções nos serviços docentes com formação e experiência adequadas ao desenvolvimento das actividades específicas de cada serviço.
+3 - O número de psicólogos que compõem as equipas técnicas tem em conta o rácio de um psicólogo para cada 500 alunos, sem prejuízo do disposto nos números seguintes.
 
-4 - Os profissionais referidos no número anterior são designados pelo órgão de administração e gestão da área escolar ou escola onde o serviço se insere.
+4 - Nas escolas não agrupadas com número de alunos inferior a 500 alunos, é garantida a contratação de um psicólogo.
 
-5 - Durante o período de implantação dos serviços ou naquelas escolas ou áreas escolares que o justificarem podem os serviços ser assegurados por apenas um dos profissionais.
+5 - É permitido aos estabelecimentos públicos de ensino o reforço do número de psicólogos, atendendo ao número de alunos apoiados com medidas de suporte à aprendizagem, à inclusão ou outros critérios pedagógicos julgados pertinentes e às especificidades geográficas de cada agrupamento de escola, nos termos de regulamentação específica.
+
+6 - Podem ainda desempenhar funções nos serviços docentes com formação e experiência adequadas ao desenvolvimento das actividades específicas de cada serviço.
+
+7 - Os profissionais referidos no número anterior são designados pelo órgão de administração e gestão da área escolar ou escola onde o serviço se insere.
+
+8 - Durante o período de implantação dos serviços ou naquelas escolas ou áreas escolares que o justificarem podem os serviços ser assegurados por apenas um dos profissionais.
 
 > Nota: [Artigo 7.º, Lei n.º 54/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/lei/54-2025-914597184) A alteração ao presente artigo produz efeitos com o orçamento do Estado subsequente à sua publicação.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 54/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/lei/54-2025-914597184), em vigor a partir de 2025-04-11
