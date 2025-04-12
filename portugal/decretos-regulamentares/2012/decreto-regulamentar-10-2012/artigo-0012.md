@@ -25,3 +25,5 @@ j) Acompanhar questões contenciosas internacionais em que o Estado Português s
 l) Assegurar a tradução dos documentos que se revele necessária à prossecução das atribuições do serviço, designadamente tratados e acordos internacionais.
 
 2 - O DAJ é dirigido por um director, cargo de direcção superior de 1.º grau.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2025 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2025-914713263), em vigor a partir de 2025-04-12

@@ -9,3 +9,5 @@ b) A participação em comissões nacionais ou internacionais e em reuniões ou 
 c) A prestação de assistência nas questões contenciosas internacionais de que o Estado Português seja parte, nomeadamente exercer a função de agente do Estado junto do Tribunal Internacional de Justiça ou de outras instâncias judiciais internacionais quando superiormente determinado;
 
 d) A coordenação da colaboração com outros serviços, nomeadamente com o Instituto Diplomático, para a organização de cursos e de acções de formação, especialmente na área do direito internacional público.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2025 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2025-914713263), em vigor a partir de 2025-04-12

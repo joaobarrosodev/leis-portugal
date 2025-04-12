@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-19 | Decreto Regulamentar n.º 10/2012 |
 | 2018-01-26 | Decreto Regulamentar n.º 3/2018 |
 | 2021-05-12 | Decreto-Lei n.º 31/2021 |
+| 2025-04-12 | Decreto-Lei n.º 67/2025 |
