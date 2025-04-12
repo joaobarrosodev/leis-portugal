@@ -8,7 +8,7 @@ a) Assegurar o apoio ao exercício das funções de coordenação político-dipl
 
 b) Coordenar a participação portuguesa nas reuniões do Conselho Europeu, do Conselho dos Assuntos Gerais e nas sessões das diversas formações do Conselho da União Europeia;
 
-c) Assegurar a representação do Estado Português junto do Tribunal de Justiça da União Europeia e coordenar as acções para a definição da posição portuguesa em todos os casos de pré-contencioso e contencioso da União Europeia;
+c) [Revogada;]
 
 d) Preparar e assegurar a representação portuguesa no Comité da Política Comercial previsto no artigo 207.º do Tratado sobre o Funcionamento da União Europeia e articular a posição portuguesa no âmbito das relações comunitárias externas da União Europeia;
 
@@ -39,3 +39,5 @@ q) Assegurar a coordenação e articulação da delegação nacional da Comissã
 r) Prestar apoio técnico em matéria de definição e estruturação das políticas, prioridades e objectivos do Ministério dos Negócios Estrangeiros (MNE);
 
 s) Acompanhar e avaliar a execução das políticas e programas do MNE.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2025 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2025-914713263), em vigor a partir de 2025-04-12

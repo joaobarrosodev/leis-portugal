@@ -40,4 +40,6 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa de pessoal dirigente](anexo/anexo.md)
