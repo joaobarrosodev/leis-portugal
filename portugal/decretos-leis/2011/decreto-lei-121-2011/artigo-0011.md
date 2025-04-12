@@ -6,7 +6,7 @@
 
 a) Coordenar a participação portuguesa nas reuniões do Conselho Europeu, do Conselho dos Assuntos Gerais e nas sessões das diversas formações do Conselho da União Europeia;
 
-b) Assegurar a representação do Estado Português junto do Tribunal de Justiça da União Europeia e coordenar as acções para a definição da posição portuguesa em todos os casos de pré-contencioso e contencioso da União Europeia;
+b) (Revogada);
 
 c) Coordenar a definição da posição nacional nas questões relacionadas com o processo de decisão e o sistema institucional da União Europeia, incluindo os processos de revisão dos tratados e os processos de alargamento, bem como em matérias de justiça e assuntos internos e no que respeita às questões financeiras da União Europeia;
 
@@ -29,3 +29,5 @@ c) A Comissão Luso-Espanhola para a Cooperação Transfronteiriça.
 4 - A definição das orientações estratégicas e a fixação de objectivos para a Comissão Interministerial de Limites e Bacias Hidrográficas Luso-Espanholas, bem como o acompanhamento da sua execução, são articuladas entre os membros do Governo responsáveis pelas áreas dos negócios estrangeiros, do ambiente e do ordenamento do território.
 
 5 - A DGAE é dirigida por um director-geral, coadjuvado por dois subdirectores-gerais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2025 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2025-914713263), em vigor a partir de 2025-04-12

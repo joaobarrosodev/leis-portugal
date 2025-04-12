@@ -14,7 +14,7 @@ d) Gerir e zelar pela conservação dos recursos patrimoniais dos serviços inte
 
 e) Assegurar o exercício das funções desempenhadas pelo Protocolo do Estado, legalmente cometidas ao MNE;
 
-f) Assegurar o apoio técnico-jurídico e contencioso aos serviços internos e aos serviços periféricos externos do MNE, bem como acompanhar a negociação de tratados e acordos internacionais;
+f) (Revogada);
 
 g) Coligir e publicar os documentos relativos à política externa portuguesa, de acordo com as orientações do ministro, bem como coordenar a organização e preservação do património e do arquivo histórico, promovendo boas práticas de gestão de documentos nos serviços e organismos do MNE e procedendo à recolha, tratamento, conservação e comunicação dos arquivos que deixem de ser de uso corrente por parte dos organismos produtores;
 
@@ -44,9 +44,9 @@ v) Investigação e análise estratégica;
 
 vi) Formação em assuntos europeus e relações internacionais;
 
-vii) Direito internacional e negociação;
+vii) (Revogada);
 
-viii) Contencioso do Estado no estrangeiro e cooperação judiciária internacional;
+viii) (Revogada);
 
 ix) Organização, comunicação e diplomacia pública.
 
@@ -58,7 +58,7 @@ a) Protocolo do Estado;
 
 b) Departamento Geral de Administração;
 
-c) Departamento de Assuntos Jurídicos;
+c) (Revogada);
 
 d) Instituto Diplomático;
 
@@ -70,13 +70,15 @@ a) No Protocolo do Estado, por um chefe de protocolo, coadjuvado por um subchefe
 
 b) No Departamento Geral de Administração, por um director, coadjuvado por um director-adjunto, cargos de direcção superior de 1.º e 2.º graus, respectivamente;
 
-c) No Departamento de Assuntos Jurídicos, por um director, cargo de direcção superior de 1.º grau;
+c) (Revogada);
 
 d) No Instituto Diplomático, por um director, cargo de direcção superior de 2.º grau;
 
 e) No Centro de Competências de Apoio à Política Externa, pelo Secretário-Geral do Ministério dos Negócios Estrangeiros.
 
 6 - A SG é dirigida por um secretário-geral, coadjuvado por um secretário-geral-adjunto, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2025 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2025-914713263), em vigor a partir de 2025-04-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2021 - Diário da República n.º 89/2021, Série I de 2021-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2021-162940683), em vigor a partir de 2021-05-12
 
