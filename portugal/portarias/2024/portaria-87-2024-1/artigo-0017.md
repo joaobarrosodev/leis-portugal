@@ -8,15 +8,15 @@
 
 4 - A construção deve contemplar a existência de um percurso acessível até aos espaços fundamentais de funcionamento da unidade, nos termos do regime jurídico das acessibilidades em vigor.
 
-5 - Os laboratórios de anatomia patológica devem, preferencialmente, estar instalados em edifícios destinados à prestação de cuidados de saúde.
+5 - (Revogado.)
 
-6 - Excecionalmente, se a natureza das demais atividades exercidas nos edifícios não o desaconselhe, pode ser admitida a instalação de laboratórios de anatomia patológica em parte de edifício, desde que haja independência, designadamente das instalações técnicas especiais (independência operacional dos sistemas, podendo estas localizar-se em zonas comuns), em relação aos demais ocupantes do edifício e se observem as disposições técnicas expressas na presente portaria.
+6 - (Revogado.)
 
 7 - A sinalética deve ser concebida de forma a ser compreendida pelos utentes, obedecendo aos requisitos de legibilidade definidos no regime jurídico das acessibilidades em vigor.
 
 8 - Os acabamentos utilizados nos laboratórios de anatomia patológica devem permitir a manutenção de um grau de higienização compatível com a atividade desenvolvida nos locais a que se destinam.
 
-9 - Todos os compartimentos onde haja prestação de cuidados de saúde devem estar munidos de lavatório com torneira de comando não manual, devendo a parede junto dos mesmos ser revestida de material impermeável e de fácil higienização.
+9 - Todos os compartimentos que disponham de lavatório com torneira de comando não manual, devem ser munidos de dispensador de sabão líquido, porta-toalhetes e recipientes de resíduos de abertura não manual, sendo que a parede junto dos lavatórios deve ser revestida de material impermeável e de fácil higienização. Os compartimentos onde haja prestação de cuidados de saúde devem prever a existência de dispensadores de SABA (solução antisséptica de base alcoólica).
 
 10 - Os laboratórios de anatomia patológica devem garantir a localização de instalações técnicas, de armazenagem de fluidos inflamáveis ou perigosos e de gases medicinais, caso existam, nas condições de segurança legalmente exigidas.
 
@@ -27,3 +27,5 @@
 13 - Os laboratórios onde se manuseiem produtos tóxicos, irritantes ou corrosivos devem possuir meios de atuação rápida de lavagem na área clínica/técnica, designadamente duche de emergência e lava-olhos, em local próximo da zona de trabalho, nos termos das normas legais aplicáveis.
 
 14 - Os laboratórios de anatomia patológica devem garantir as condições que permitam o respeito pela privacidade e dignidade dos utentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 175/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/175-2025-914713269), em vigor a partir de 2025-04-12

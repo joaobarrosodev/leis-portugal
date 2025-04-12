@@ -14,7 +14,7 @@ e) Parecer favorável das medidas de autoproteção, ou comprovativo deste pedid
 
 f) Relatório da última inspeção regular dentro do prazo legal ou documento comprovativo do pedido, seguindo os critérios estabelecidos no Regime Jurídico de Segurança contra Incêndios em Edifícios;
 
-g) Autorização ministerial relativa a equipamentos pesados, nos casos em que haja lugar, nos termos da legislação em vigor;
+g) (Revogada.)
 
 h) Autorização de utilização para comércio ou serviços ou outra finalidade mais específica, emitida pela câmara municipal competente ou documento(s) equivalente(s), nos termos da legislação em vigor.
 
@@ -29,3 +29,5 @@ c) Indicação da qualificação do pessoal que irá trabalhar em cada valência
 d) Indicação do equipamento a instalar, caso aplicável;
 
 e) Projeto atualizado de arquitetura e das especialidades das instalações em que irá funcionar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 175/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/175-2025-914713269), em vigor a partir de 2025-04-12
