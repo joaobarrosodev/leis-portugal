@@ -13,8 +13,9 @@ Requisitos mínimos a considerar:
 | Banho assistido | Lavatório, bacia de retrete e base de duche (3) (9). |
 | Sala de gessos | Tina de bancada (4) (7). |
 | Desinfeção de pessoal | Tina de desinfeção (4). |
-| Quarto individual ou enfermaria (com instalação sanitária privativa) | Lavatório (4). |
+| Quarto individual ou enfermaria (sem instalação sanitária privativa) | Lavatório (4). |
 | Instalação sanitária privativa | Lavatório, bacia de retrete e duche (3) (8). |
+| Zona de inaloterapia | Tina de bancada (4) |
 | Instalação sanitária de pessoal | Lavatório. |
 | Antecâmara (se existir) | Lavatório (recomendável). |
 | Cabine de sanita | Bacia de retrete. |
@@ -26,8 +27,8 @@ Requisitos mínimos a considerar:
 | Refeitório | Lavatório. |
 | Sala de pessoal (se existir) | Tina de bancada. |
 | Adufa | Lavatório (4). |
-| Sala de lavagem, desinfeção e esterilização de arrastadeiras | Lavatório, pia hospitalar, máquina de lavagem, desinfeção e esterilização de arrastadeiras (5). |
-| Sala de sujos e despejos | Lavatório, pia hospitalar e máquina eliminação de arrastadeiras (6). |
+| Sala de lavagem e desinfeção de arrastadeiras | Lavatório, pia hospitalar, máquina de lavagem, desinfeção de arrastadeiras (5). |
+| Sala de sujos e despejos | Lavatório, pia hospitalar e máquina de eliminação de arrastadeiras (6). |
 | Sala de reprocessamento (2) | (9). |
 | Depósito de cadáveres | Lavatório. |
 
@@ -76,3 +77,5 @@ Requisitos mínimos a considerar:
 9
 
 ) Com pontos de água e de esgoto.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 174/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/174-2025-914713268)

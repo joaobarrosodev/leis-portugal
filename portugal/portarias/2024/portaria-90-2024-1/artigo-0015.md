@@ -12,7 +12,7 @@
 
 6 - Os acabamentos utilizados devem permitir a manutenção de um grau de higienização compatível com a atividade desenvolvida nos locais a que se destinam.
 
-7 - Todos os compartimentos onde haja prestação de cuidados de saúde devem estar munidos de lavatório com torneira de comando não manual, devendo a parede junto dos mesmos ser revestida de material impermeável e de fácil higienização.
+7 - Todos os compartimentos que disponham de lavatório com torneira de comando não manual, devem estar munidos de dispensador de sabão líquido, porta-toalhetes e recipientes de resíduos de abertura não manual, sendo que a parede junto dos lavatórios deve ser revestida de material impermeável e de fácil higienização. Os compartimentos onde haja prestação de cuidados de saúde devem prever a existência de dispensadores de SABA (solução antisséptica de base alcoólica).
 
 8 - As unidades com internamento devem garantir a localização de instalações técnicas, de armazenagem de fluidos inflamáveis ou perigosos e de gases medicinais, caso existam, nas condições de segurança legalmente exigidas.
 
@@ -51,3 +51,7 @@ b) A fácil circulação de macas e cadeiras de rodas;
 c) Lugares de estacionamento com acessibilidade para pessoas com mobilidade condicionada.
 
 18 - Todas as escadas onde, em situações de comprovada emergência, seja forçosa a circulação de macas, devem ter largura não inferior a 1,40 m e uma inclinação de acordo com a legislação em vigor.
+
+19 - A largura das portas dos quartos ou enfermarias devem respeitar as exigências previstas no regime de segurança contra incêndios, aprovado pela Portaria n.º 135/2020, de 2 de junho.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 174/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/174-2025-914713268), em vigor a partir de 2025-04-12

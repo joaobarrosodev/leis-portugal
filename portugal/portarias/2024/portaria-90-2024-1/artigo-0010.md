@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Direção clínica
 
-1 - As unidades com internamento são tecnicamente dirigidas por um diretor clínico.
+1 - As unidades com internamento são tecnicamente dirigidas por um diretor clínico, médico.
 
 2 - Sempre que a unidade se encontre integrada num estabelecimento de saúde onde sejam desenvolvidas outras tipologias de atividade, o estabelecimento é dirigido por um diretor clínico, sendo a responsabilidade técnica da unidade com internamento assumida por um diretor de serviço, também médico.
 
@@ -31,3 +31,5 @@ h) Assegurar o apoio de um médico em presença física, durante todo o período
 i) Garantir a idoneidade e a qualificação técnica dos profissionais adequadas para o desempenho da atividade;
 
 j) Aprovar o procedimento de emergência médica e assegurar a sua divulgação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 174/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/174-2025-914713268), em vigor a partir de 2025-04-12

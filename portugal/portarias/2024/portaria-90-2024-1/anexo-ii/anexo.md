@@ -1,39 +1,46 @@
 ## Anexo II — (a que se refere o artigo 19.º)
 
 Serviço de atendimento permanente
+
 (se existir)
+
 Compartimentos a considerar:
 
-| Designação | Função do compartimento | Área útilmínima(m2) | Larguramínima(m) | Observações |
+| Designação | Função do compartimento | Área útil mínima (m2) | Largura mínima (m) | Observações |
 | --- | --- | --- | --- | --- |
 | Área de acolhimento |  |  |  |  |
-| Receção/secretaria | Secretaria com zona de atendimento de público. | - | - | Pode ser partilhada com serviços adjacentes |
-| Zona de espera | Para doentes e acompanhantes junto à receção/secretaria: | - | - | Junto à receção/secretaria.Pode ser partilhada com serviços adjacentes. |
-| . Para adultos | - | - |  |  |
-| . Para crianças (caso exista pediatria) | - | - |  |  |
-| Instalação sanitária de público | - | - | - | Acessível a pessoas de mobilidade condicionada. Com fraldário, se houver pediatria. Pode ser partilhada com serviços adjacentes. |
+| Receção/secretaria | Secretaria com zona de atendimento de público. | – | – | Pode ser partilhada com serviços adjacentes |
+| Zona de espera | Para doentes e acompanhantes junto à receção/secretaria: | – | – | Junto à receção/secretaria.Pode ser partilhada com serviços adjacentes. |
+|  | Para adultos | – | – |  |
+|  | Para crianças (caso exista pediatria) | – | – |  |
+| Instalação sanitária de público | - | – | – | Acessível a pessoas de mobilidade condicionada. Com fraldário, se houver pediatria. Pode ser partilhada com serviços adjacentes. |
 | Área clínica/técnica |  |  |  |  |
 | Gabinete de consulta | Elaboração da história clínica do doente e observação | 12 | 2,6 | Pode ser substituído por boxes ou sala aberta com 10 m2por posto. |
-| Sala de trabalho de enfermagem | Realização de atividades de enfermagem | 12 | - | - |
-| Zona de inaloterapia | Para tratamentos com aerossóis | 2/posto | - | Pode ser constituída em boxes ou integrada na sala de recuperação. |
-| Sala de tratamentos | Para tratamentos | 16 | 3 | Facultativa |
+| Sala de trabalho de enfermagem | Realização de atividades de enfermagem | 12 | – | - |
+| Zona de inaloterapia | Para tratamentos com aerossóis | 2/posto | – | Pode ser constituída em boxes ou integrada na sala de recuperação. |
+| Sala de tratamentos | Para tratamentos | 16 | 3 | Facultativa. |
 | Sala de gessos | Para gessos e outros tratamentos | 16 | 3 | Exigível nos casos em que não é utilizado gesso sintético. |
-| Sala de observação/recuperação | Restabelecimento de doentes após tratamentos, em cadeirão separados por cortinas | 4/cadeirão 10/maca | - | - |
+| Sala de observação/recuperação | Restabelecimento de doentes após tratamentos, em cadeirão separados por cortinas | 4/cadeirão 10/maca | – | - |
 | Área de pessoal |  |  |  |  |
-| Instalação sanitária de pessoal | - |  | - | Pode ser partilhada com serviços adjacentes |
-| Sala de pessoal | Pausa de pessoal | - | - | Facultativo |
-| Vestiário de pessoal | - | - | - | Com zona de cacifos e chuveiros.Facultativo (caso seja centralizado para toda a unidade). |
+| Instalação sanitária de pessoal | - |  | – | Pode ser partilhada com serviços adjacentes |
+| Sala de pessoal | Pausa de pessoal | – | – | Facultativo |
+| Vestiário de pessoal | - | – | – | Com zona de cacifos e chuveiros.Facultativo (caso seja centralizado para toda a unidade). |
 | Área logística d) |  |  |  |  |
-| Sala de sujos e despejos | Para arrumação temporária de sacos de roupa suja e de resíduos, de despejos e máquina de eliminação de arrastadeiras descartáveis quando existir | - | - | A área mínima deve garantir a funcionalidade da sala considerando o volume de sujos e tempo de permanência. |
-| Sala de reprocessamento. Sala de descontaminaçãoa) | Para limpeza, desinfeção, triagem, montagem e embalamento de dispositivos médicos de uso múltiplo | - | - | Área mínima deve garantir a funcionalidade e segurança em todas as fases do reprocessamento dos dispositivos médicos. |
-| Sala de reprocessamento. Zona limpaa) | Com esterilizador de tipo adequado e ligação à zona de descontaminação por guichet ou por máquina de lavar com duas portas | - | - | b) c) |
-| Zona de roupa limpa | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Zona de material de consumo | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Zona de material de uso clínico | Armazenagem | - | - | Arrumação em armário/estante/carro |
-| Sala de equipamento | Armazenagem | - | - | - |
-| Material de limpeza | Armazenagem | - | - | - |
+| Sala de sujos e despejos | Para arrumação temporária de sacos de roupa suja e de resíduos, de despejos e máquina de eliminação de arrastadeiras descartáveis quando existir | – | – | A área mínima deve garantir a funcionalidade da sala considerando o volume de sujos e tempo de permanência. |
+| Área de reprocessamentoSala de descontaminaçãoa) | Para limpeza e desinfeção de dispositivos médicos de uso múltiplo | – | – | Área mínima deve garantir a funcionalidade e segurança em todas as fases do reprocessamento dos dispositivos médicos. |
+| Área de reprocessamentoZona limpaa) | Com esterilizador de tipo adequado e ligação à zona de descontaminação por guichet ou por máquina de lavar com duas portas | – | – | b) c) |
+| Zona de roupa limpa | Armazenagem | – | – | Arrumação em armário/estante/carro |
+| Zona de material de consumo | Armazenagem | – | – | Arrumação em armário/estante/carro |
+| Zona de material de uso clínico | Armazenagem | – | – | Arrumação em armário/estante/carro |
+| Sala de equipamento | Armazenagem | – | – | - |
+| Material de limpeza | Armazenagem | – | – | - |
 
 a) Aplicam-se os comentários do anexo sobre reprocessamento de equipamentos médicos.
-b) A sala de reprocessamento (zona limpa) é exigível quando a unidade não utilize exclusivamente material descartável, não dispuser de serviços centralizados de esterilização ou recurso ao exterior.
+
+b) A zona limpa é exigível quando a unidade não utilize exclusivamente material descartável, não dispuser de serviços centralizados de esterilização ou recurso ao exterior.
+
 c) Deve estar separada da zona de descontaminação por divisória integral até ao teto (ou teto falso), sendo admissível a existência de uma porta de comunicação.
+
 d) Pode ser partilhada com um serviço adjacente.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 174/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/174-2025-914713268), em vigor a partir de 2025-04-12
