@@ -26,7 +26,7 @@ a) A referência a uma nota de encomenda (campo 5.B do certificado) deve mencion
 
 b) A indicação do número de imposto espcial de consumo, conforme definido no artigo 2.º, ponto 12, do Regulamento (CE) n.º 389/2012 do Conselho, de 2 de maio de 2012, relativo à cooperação administrativa no domínio dos impostos especiais de consumo e que revoga o Regulamento (CE) n.º 2073/2004, é facultativa; a indicação do número de identificação IVA ou de identificação fiscal é obrigatória.
 
-c) As moedas devem ser indicadas através de um código de três letras em conformidade com a norma ISO 4217 da Organização Internacional de Normalização ([^7^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011)).
+c) As moedas devem ser indicadas através de um código de três letras em conformidade com a norma ISO 4217 da Organização Internacional de Normalização ([^7^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0011)).
 
 6. A declaração acima referida do organismo/indivíduo beneficiário é autenticada no campo 6, por meio de carimbo(s) da autoridade(s) competente(s) do Estado-Membro de acolhimento. Essas autoridades podem subordinar a sua aprovação ao acordo de outra autoridade do seu Estado-Membro. Compete à autoridade fiscal competente obter esse acordo.
 

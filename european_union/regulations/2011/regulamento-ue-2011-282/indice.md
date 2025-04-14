@@ -52,7 +52,7 @@
 
 ### Prestações de serviços
 
-### (Artigos 24.º a 29.º da Diretiva 2006/112/CE);
+### (Artigos 24.º a 29.º da Diretiva 2006/112/CE)
 
 [Artigo 6.º](artigo-0006.md)
 
@@ -516,16 +516,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 268 de 12.10.2010, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 268 de 12.10.2010, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 326 de 21.11.1986, p. 40.
+> ([^2^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 326 de 21.11.1986, p. 40.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2017/2459 do Conselho, de 5 de dezembro de 2017, que altera o Regulamento de Execução (UE) n.º 282/2011 que estabelece medidas de aplicação da Diretiva 2006/112/CE relativa ao sistema comum do imposto sobre o valor acrescentado (JO L 348 de 29.12.2017, p. 32).
+> ([^3^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2017/2459 do Conselho, de 5 de dezembro de 2017, que altera o Regulamento de Execução (UE) n.º 282/2011 que estabelece medidas de aplicação da Diretiva 2006/112/CE relativa ao sistema comum do imposto sobre o valor acrescentado (JO L 348 de 29.12.2017, p. 32).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 44 de 20.2.2008, p. 23.
+> ([^4^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 44 de 20.2.2008, p. 23.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 206 de 8.8.2009, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 206 de 8.8.2009, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1)
+> ([^6^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1)
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0011)) A título exemplificativo são indicados alguns códigos respeitantes a moedas atualmente utilizadas: EUR (euro), BGN (lev búlgaro), CZK (coroa checa), DKK (coroa dinamarquesa), GBP (libra esterlina), HUF (forinte húngaro), LTL (litas lituano), PLN (zlóti polaco), RON (leu romeno), SEK (coroa sueca), USD (dólar norte-americano).
+> ([^7^](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0011)) A título exemplificativo são indicados alguns códigos respeitantes a moedas atualmente utilizadas: EUR (euro), BGN (lev búlgaro), CZK (coroa checa), DKK (coroa dinamarquesa), GBP (libra esterlina), HUF (forinte húngaro), LTL (litas lituano), PLN (zlóti polaco), RON (leu romeno), SEK (coroa sueca), USD (dólar norte-americano).

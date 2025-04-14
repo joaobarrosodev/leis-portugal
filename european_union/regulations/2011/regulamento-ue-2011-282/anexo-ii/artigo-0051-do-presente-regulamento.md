@@ -10,7 +10,7 @@ UNIÃO EUROPEIA CERTIFICADO DE ISENÇÃO DE IVA E/OU DE IMPOSTOS ESPECIAIS DE CO
 | Código postal e localidade |  |  |  |  |  |
 | Estado-Membro (de acolhimento) |  |  |  |  |  |
 | 2. **AUTORIDADE COMPETENTE RESPONSÁVEL PELA CERTIFICAÇÃO (nome, endereço e telefone)** |  |  |  |  |  |
-| 3. **DECLARAÇÃO DO ORGANISMO/INDIVÍDUO BENEFICIÁRIO** O organismo ou indivíduo [(^1^)](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0007) beneficiário declara por este meio: a) Que os bens e/ou os serviços descritos no campo 5 se destinam [(^2^)](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0008) |  |  |  |  |  |
+| 3. **DECLARAÇÃO DO ORGANISMO/INDIVÍDUO BENEFICIÁRIO** O organismo ou indivíduo [(^1^)](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0007) beneficiário declara por este meio: a) Que os bens e/ou os serviços descritos no campo 5 se destinam [(^2^)](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008) |  |  |  |  |  |
 | □ à utilização oficial | □ à utilização pessoal |  |  |  |  |
 |  | □ de uma missão diplomática estrangeira |  | □ de um membro de uma missão diplomática estrangeira |  |  |
 |  | □ de uma representação consular estrangeira |  | □ de um membro de uma representação consular estrangeira |  |  |
@@ -33,12 +33,12 @@ UNIÃO EUROPEIA CERTIFICADO DE ISENÇÃO DE IVA E/OU DE IMPOSTOS ESPECIAIS DE CO
 | 2) Estado-Membro |  |  |  |  |  |
 | 3) Número de identificação IVA/número de identificação fiscal ou de impostos especiais de consumo |  |  |  |  |  |
 | B. Informações respeitantes aos bens e/ou serviços |  |  |  |  |  |
-| N.º | Descrição pormenorizada dos bens e/ou serviços [(^3^)](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0009) (ou referência à nota de encomenda apensa) | Quantidade ou número | Valor, líquido de IVA e de impostos especiais de consumo | Moeda |  |
+| N.º | Descrição pormenorizada dos bens e/ou serviços [(^3^)](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0009) (ou referência à nota de encomenda apensa) | Quantidade ou número | Valor, líquido de IVA e de impostos especiais de consumo | Moeda |  |
 |  |  |  | Valor unitário | Valor total |  |
 |  |  | Montante total |  |  |  |
 | 6. **CERTIFICAÇÃO PELAS AUTORIDADES COMPETENTES DO ESTADO-MEMBRO DE ACOLHIMENTO** |  |  |  |  |  |
 | A entrega dos bens e/ou a prestação dos serviços descritos no campo 5 cumpre: |  |  |  |  |  |
-| □ integralmente | □ até ao limite quantitativo de | (número) [(^4^)](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0010) |  |  |  |
+| □ integralmente | □ até ao limite quantitativo de | (número) [(^4^)](http://publications.europa.eu/resource/cellar/5bc93f0b-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0010) |  |  |  |
 | as condições para a concessão da isenção de IVA e/ou de impostos especiais de consumo. |  |  |  |  |  |
 | Local, data | Carimbo | Nome e função do signatário |  |  |  |
 | Assinatura |  |  |  |  |  |

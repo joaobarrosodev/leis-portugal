@@ -1,6 +1,6 @@
 ###### Artigo 24.º-F
 
-Para efeitos da aplicação das regras previstas no artigo 58.º da Diretiva 2006/112/CE e do cumprimento dos requisitos previstos no artigo 24.º-B, alínea d), ou no artigo 24.º-D, n.º 1, do presente regulamento, servem de prova, nomeadamente, os seguintes elementos:
+Para efeitos da aplicação das regras previstas no artigo 54.º, n.º 1, segundo parágrafo, ou no artigo 58.º da Diretiva 2006/112/CE e do cumprimento dos requisitos previstos no artigo 24.º-B, primeiro parágrafo, alínea d), ou no artigo 24.º-D, n.º 1, do presente regulamento, servem de prova, nomeadamente, os seguintes elementos:
 
 a) Endereço de faturação do destinatário;
 

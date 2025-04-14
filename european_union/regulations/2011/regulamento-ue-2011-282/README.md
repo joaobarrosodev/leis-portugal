@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-07-01 | M1 e mais 5 atos |
 | 2022-03-16 | REGULAMENTO DE EXECUÇÃO (UE) 2022/432 |
 | 2022-07-01 | leis-portugal (ato por identificar) |
+| 2025-04-14 | REGULAMENTO DE EXECUÇÃO (UE) 2025/518 |
