@@ -6,7 +6,7 @@ Os Estados-Membros isentam as seguintes operações:
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^4^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0005)), 83/181/CEE ([^5^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0006)) e 2006/79/CE ([^6^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0007)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^4^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0005)), 83/181/CEE ([^5^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0006)) e 2006/79/CE ([^6^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
@@ -35,6 +35,10 @@ j) As importações nos portos, efectuadas por empresas de pesca marítima, de p
 k) As importações de ouro efectuadas pelos bancos centrais;
 
 l) As importações de gás através de uma rede de gás natural ou de qualquer rede a ela ligada ou introduzidas por navio transportador de gás numa rede de gás natural ou numa rede de gasodutos a montante, de electricidade ou de calor ou frio através de redes de aquecimento ou de arrefecimento.
+
+1-A. Para efeitos da isenção prevista no n.º 1, alínea c-A), do presente artigo, a Comissão adota um ato de execução para introduzir medidas especiais destinadas a evitar certas fraudes ou evasões fiscais, estabelecendo, nomeadamente, uma ligação entre o número único de remessa e o número individual de identificação IVA correspondente referido no artigo 369.º-Q da presente diretiva. O referido ato de execução é adotado pelo procedimento de exame a que se refere o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0008)).
+
+A Comissão é assistida pelo Comité Permanente de Cooperação Administrativa criado pelo artigo 58.º do Regulamento (UE) n.º 904/2010 ([^8^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0009)). Esse comité é um comité na aceção do Regulamento (UE) n.º 182/2011.
 
 2.
 

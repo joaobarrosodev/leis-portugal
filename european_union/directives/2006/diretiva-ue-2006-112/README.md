@@ -40,3 +40,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-01-01 | DIRETIVA (UE) 2020/284 |
 | 2025-01-01 | DIRETIVA (UE) 2020/285 |
 | 2025-03-20 | DIRETIVA (UE) 2025/425 |
+| 2025-04-14 | DIRETIVA (UE) 2025/516 DO CONSELHO de 11 de março de 2025 |

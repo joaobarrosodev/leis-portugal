@@ -28,7 +28,7 @@ f) Informações relativas ao fornecedor ou prestador, incluindo nome e endereç
 
 Em derrogação dos n.^os^ 1 e 2 do presente artigo, e no que se refere a qualquer operação efetuada até 30 de junho de 2032, os Estados-Membros podem optar por utilizar:
 
-a) O certificado em papel constante do anexo II do Regulamento de Execução (UE) n.º 282/2011 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008)), ou
+a) O certificado em papel constante do anexo II do Regulamento de Execução (UE) n.º 282/2011 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0010)), ou
 
 b) Qualquer sistema eletrónico que um Estado-Membro tenha em vigor ou qualquer outra versão em papel do certificado que um Estado-Membro preveja, caso o IVA seja devido no Estado-Membro de acolhimento.
 
@@ -44,6 +44,6 @@ c) O registo e armazenamento dos certificados eletrónicos emitidos pelos organi
 
 d) A disponibilização dos certificados eletrónicos aos organismos e indivíduos beneficiários, aos fornecedores e prestadores que efetuem prestações ou entregas isentas, e às autoridades competentes dos Estados-Membros.
 
-Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0009)) e, para o efeito, o comité é o comité criado pelo artigo 58.º do Regulamento (UE) n.º 904/2010 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/183040e9-2a93-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0010)).
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0011)) e, para o efeito, o comité é o comité criado pelo artigo 58.º do Regulamento (UE) n.º 904/2010 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/03c42d77-512a-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0012)).
 
 8. A Comissão desenvolve, mantém, aloja e gere tecnicamente o sistema eletrónico central para o armazenamento e processamento dos certificados eletrónicos.
