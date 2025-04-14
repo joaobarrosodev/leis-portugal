@@ -40,7 +40,7 @@ q) «Rede CCN/CSI»: a plataforma comum baseada na Rede Comum de Comunicações 
 
 r) «Controlo simultâneo»: o controlo coordenado da situação fiscal de um ou mais sujeitos passivos ligados entre si, organizado por dois ou mais Estados-Membros participantes, com interesses comuns ou complementares;
 
-s) “Prestador de serviços de pagamento”: uma das categorias de prestadores de serviços de pagamento enumeradas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d07bac81-c221-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0001)) ou uma pessoa singular ou coletiva que beneficia de uma isenção nos termos do artigo 32.º da referida diretiva;
+s) “Prestador de serviços de pagamento”: uma das categorias de prestadores de serviços de pagamento enumeradas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/5c9e0d6d-4b89-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#E0001)) ou uma pessoa singular ou coletiva que beneficia de uma isenção nos termos do artigo 32.º da referida diretiva;
 
 t) “Pagamento”: uma “operação de pagamento” na aceção do artigo 4.º, ponto 5, da Diretiva (UE) 2015/2366, ou um “envio de fundos” na aceção do artigo 4.º, ponto 22, dessa diretiva, sob reserva das exclusões previstas no artigo 3.º da referida diretiva;
 

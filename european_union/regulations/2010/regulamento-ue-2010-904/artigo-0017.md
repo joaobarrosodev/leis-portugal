@@ -12,7 +12,7 @@ c) Dados relativos aos números de identificação IVA que tenha emitido que ten
 
 d) Informações que recolha por força dos artigos 360.º, 361.º, 364.º, 365.º, 369.º-C, 369.º-F, 369.º-G, 369.º-O, 369.º-P, 369.º-S e 369.º-T da Diretiva 2006/112/CE;
 
-e) Dados relativos aos números de identificação IVA a que se refere o artigo 369.º-Q da Diretiva 2006/112/CE que tenha emitido e, discriminado por número de identificação IVA emitido por qualquer Estado-Membro, o valor total das importações de bens isentos nos termos do artigo 143.º, n.º 1, alínea c-A, durante cada mês;
+e) Dados relativos aos números de identificação IVA a que se refere o artigo 369.º-Q da Diretiva 2006/112/CE que tenha emitido e, discriminado por número de identificação IVA emitido por qualquer Estado-Membro, o valor total das importações de bens isentos nos termos do artigo 143.º, n.º 1, alínea c-A), durante cada mês, por Estado-Membro de consumo na aceção do artigo 369.º-L, segundo parágrafo, ponto 4, dessa diretiva;
 
 f) Informações que recolha nos termos do artigo 143.º, n.º 2, alíneas a) e b), da Diretiva 2006/112/CE, assim como o país de origem, o país de destino, o código das mercadorias, a moeda, o montante total, a taxa de câmbio, o preço do artigo e o peso líquido;
 

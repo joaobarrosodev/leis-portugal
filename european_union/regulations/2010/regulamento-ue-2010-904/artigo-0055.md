@@ -4,7 +4,7 @@
 
 Essas informações podem ser utilizadas para determinar a base tributável, ou para a cobrança ou o controlo administrativo do imposto a fim de determinar a base tributável.
 
-As informações podem também ser utilizadas para a determinação de outras taxas, direitos e impostos abrangidos pelo artigo 2.º da Directiva 2008/55/CE do Conselho, de 26 de Maio de 2008, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas ([^5^](http://publications.europa.eu/resource/cellar/d07bac81-c221-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0005)).
+As informações podem também ser utilizadas para a determinação de outras taxas, direitos e impostos abrangidos pelo artigo 2.º da Directiva 2008/55/CE do Conselho, de 26 de Maio de 2008, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas ([^5^](http://publications.europa.eu/resource/cellar/5c9e0d6d-4b89-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 Além disso, podem ser utilizadas em processos judiciais que possam acarretar sanções, instaurados na sequência de infracções à legislação fiscal, sem prejuízo das regras gerais e das disposições legais que regem os direitos dos arguidos e das testemunhas em processos dessa natureza.
 
@@ -18,7 +18,7 @@ Além disso, podem ser utilizadas em processos judiciais que possam acarretar sa
 
 5.
 
-A conservação, o tratamento ou as trocas de informações abrangido pelo presente regulamento está sujeito aos Regulamentos (UE) 2016/679 ([^6^](http://publications.europa.eu/resource/cellar/d07bac81-c221-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0006)) e (CE) 45/2001 ([^7^](http://publications.europa.eu/resource/cellar/d07bac81-c221-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0007)) do Parlamento Europeu e do Conselho. No entanto, os Estados-Membros restringem, para efeitos da correta aplicação do presente regulamento, o âmbito das obrigações e dos direitos previstos nos artigos 12.º a 15.º, 17.º, 21.º e 22.º do Regulamento (UE) 2016/679. Essas restrições devem ser limitadas ao estritamente necessário para salvaguardar os interesses a que se refere artigo 23.º, n.º 1, alínea e), do referido regulamento, designadamente:
+A conservação, o tratamento ou as trocas de informações abrangido pelo presente regulamento está sujeito aos Regulamentos (UE) 2016/679 ([^6^](http://publications.europa.eu/resource/cellar/5c9e0d6d-4b89-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#E0006)) e (CE) 45/2001 ([^7^](http://publications.europa.eu/resource/cellar/5c9e0d6d-4b89-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#E0007)) do Parlamento Europeu e do Conselho. No entanto, os Estados-Membros restringem, para efeitos da correta aplicação do presente regulamento, o âmbito das obrigações e dos direitos previstos nos artigos 12.º a 15.º, 17.º, 21.º e 22.º do Regulamento (UE) 2016/679. Essas restrições devem ser limitadas ao estritamente necessário para salvaguardar os interesses a que se refere artigo 23.º, n.º 1, alínea e), do referido regulamento, designadamente:
 
 a) Permitir que as autoridades competentes dos Estados-Membros desempenhem cabalmente as funções que lhes são cometidas para os fins previstos no presente regulamento; ou
 

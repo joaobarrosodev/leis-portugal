@@ -16,6 +16,6 @@ f) As modalidades práticas para identificar o funcionário de ligação da rede
 
 g) Os procedimentos a seguir em permanência pela Comissão, para assegurar que as medidas de segurança técnicas e organizativas adequadas ao desenvolvimento e ao funcionamento do CESOP sejam aplicadas;
 
-h) Os papéis e as responsabilidades dos Estados-Membros e da Comissão no que se refere às funções de responsável pelo tratamento e de subcontratante nos termos do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/d07bac81-c221-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0002)) e do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d07bac81-c221-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0003)).
+h) Os papéis e as responsabilidades dos Estados-Membros e da Comissão no que se refere às funções de responsável pelo tratamento e de subcontratante nos termos do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/5c9e0d6d-4b89-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#E0002)) e do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/5c9e0d6d-4b89-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 Os referidos atos de execução são adotados nos termos do procedimento de exame a que se refere o artigo 58.º, n.º 2.
