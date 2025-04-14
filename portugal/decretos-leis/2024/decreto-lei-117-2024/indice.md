@@ -8,4 +8,8 @@
 
 [Artigo 3.º — Norma revogatória](artigo-0003.md)
 
+[Artigo 3.º-A — Vigência e produção de efeitos](artigo-0003-a.md)
+
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
+
+[Assinatura](assinatura.md)
