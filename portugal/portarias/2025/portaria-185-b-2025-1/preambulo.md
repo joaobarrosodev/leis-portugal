@@ -1,0 +1,27 @@
+O Programa do XXIV Governo Constitucional estabeleceu como objetivo a universalidade e a gratuitidade da educação pré-escolar, sendo mobilizáveis os setores público, privado, cooperativo e social, incluindo as instituições particulares de solidariedade social (IPSS). O acesso à educação pré-escolar é uma condição essencial para a promoção da igualdade de oportunidades no percurso escolar dos alunos, como resulta do disposto do artigo 74.º da Constituição.
+
+Não obstante os esforços do Ministério da Educação, Ciência e Inovação, as salas em funcionamento na rede pública revelam-se insuficientes para dar uma resposta adequada às necessidades no ano letivo de 2024/2025, devido à falta de planeamento prévio.
+
+Por outro lado, da análise dos serviços do Ministério da Educação, Ciência e Inovação e do Ministério do Trabalho, Solidariedade e Segurança Social à rede pré-escolar para o ano letivo de 2025/2026 resultou a identificação de áreas geográficas carenciadas de oferta pública e de rede solidária na educação pré-escolar, impossibilitando o acesso à educação a milhares de crianças.
+
+O direito de todos os cidadãos ao acesso à educação pré-escolar universal, em condições de igualdade, bem como a liberdade de aprender e de ensinar, são pilares constitucionalmente consagrados, nos termos previstos nos artigos 43.º e 74.º da Constituição. De referir ainda que, no mesmo sentido, incumbe ao Estado desenvolver o sistema geral de educação pré-escolar, de acordo com a alínea b) do n.º 2 do artigo 74.º da Constituição.
+
+A Lei n.º 22/2025, de 4 de março, vem estabelecer a universalidade da educação pré-escolar para as crianças a partir dos 3 anos, alterando a Lei n.º 85/2009, de 27 de agosto, e entrará em vigor com o Orçamento do Estado subsequente à sua publicação.
+
+Decorre do disposto nos artigos 4.º a 7.º da Lei n.º 5/97, de 10 de fevereiro, que estabelece a Lei Quadro da Educação Pré-Escolar, que, para além da necessária participação da família, do papel estratégico do Estado e da participação das autarquias locais neste âmbito, incumbe ao Estado apoiar as iniciativas da sociedade no domínio da educação pré-escolar, nomeadamente as dos estabelecimentos de ensino particular e cooperativo, das IPSS e de outras instituições sem fins lucrativos da rede social de educação pré-escolar que prossigam atividades nos domínios da educação e do ensino. No desenvolvimento da mencionada Lei n.º 5/97, de 10 de fevereiro, o Decreto-Lei n.º 147/97, de 11 de junho, estabelece o ordenamento jurídico do desenvolvimento e da expansão da rede nacional de educação pré-escolar e define o respetivo sistema de organização e financiamento.
+
+Em concretização da aposta do XXIV Governo Constitucional na educação pré-escolar, a Resolução do Conselho de Ministros n.º 68/2025, de 19 de março, vem autorizar a realização da despesa relativa aos apoios decorrentes da celebração de contratos com estabelecimentos particulares, cooperativos e sociais, no âmbito da educação pré-escolar, para os anos letivos de 2025/2026, de 2026/2027 e de 2027/2028, de modo a possibilitar a abertura de 200 novas salas, mediante a atribuição de um incentivo, no primeiro ano de funcionamento, e de apoio nos anos letivos referidos, garantindo o acesso a 5000 crianças à educação pré-escolar, nos termos a regulamentar, designadamente, o artigo 3.º do Decreto-Lei n.º 147/97 consagra a existência de uma rede nacional composta pela rede pública e pela rede privada, na qual se incluem as IPSS.
+
+Considerando a Lei n.º 5/97, de 10 de fevereiro, e o Decreto-Lei n.º 147/97, de 11 de junho, que estabelecem os princípios reguladores da cooperação entre o Estado e as IPSS com vista à promoção de respostas sociais adequadas às necessidades das famílias e das comunidades, incluindo a educação pré-escolar;
+
+Atendendo ao Compromisso de Cooperação para o Setor Social e Solidário, biénio 2025-2026, que enfatiza a necessidade de uma colaboração efetiva entre o Estado e as instituições do setor social e solidário, cujas diretrizes reforçam a importância de investir na capacitação e na expansão da oferta de educação pré-escolar em todo o território nacional, visando o aumento da cobertura educativa e a melhoria da qualidade das aprendizagens;
+
+Reconhecendo ainda que as IPSS desempenham um papel essencial na implementação das políticas de educação e bem-estar social, especialmente em áreas com menor densidade populacional ou maior vulnerabilidade socioeconómica, e que o reforço das capacidades destas instituições se revela fundamental para a promoção da inclusão e da coesão social:
+
+Cumpre, assim, proceder à regulamentação dos procedimentos destinados à celebração e ampliação de acordos de cooperação no âmbito da educação pré-escolar, de modo a promover o acesso à educação pré-escolar para crianças em áreas geográficas carenciadas de oferta da rede pública.
+
+Consequentemente, a emissão da presente portaria reveste carácter essencial e inadiável para assegurar, designadamente, a realização regular e atempada dos procedimentos concursais, bem como a tempestividade da celebração dos correspondentes contratos e do início da respetiva execução, assim salvaguardando o acesso das crianças abrangidas à educação pré-escolar no início do ano letivo de 2025/2026.
+
+Assim:
+
+Nos termos do disposto no artigo 3.º e no n.º 4 do artigo 5.º do Decreto-Lei n.º 147/97, de 11 de junho, na sua redação atual, manda o Governo, pelo Ministro da Educação, Ciência e Inovação e pela Ministra do Trabalho, Solidariedade e Segurança Social, o seguinte:
