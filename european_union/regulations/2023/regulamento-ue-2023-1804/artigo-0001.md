@@ -1,0 +1,7 @@
+###### Artigo 1.º — Objeto
+
+1. O presente regulamento estabelece metas nacionais obrigatórias que conduzam à implantação de uma infraestrutura suficiente para combustíveis alternativos na União para veículos rodoviários, comboios, navios e aeronaves estacionadas. Estabelece especificações técnicas e requisitos técnicos comuns em matéria de informação aos utilizadores, disponibilização de dados e requisitos de pagamento para a infraestrutura para combustíveis alternativos.
+
+2. O presente regulamento também estabelece regras para os quadros de ação nacionais referidos no artigo 14.º a adotar pelos Estados-Membros, incluindo regras para a criação de uma infraestrutura para combustíveis alternativos em áreas onde não estejam definidas metas obrigatórias a nível da União, bem como para a apresentação de relatórios sobre a implantação dessa infraestrutura.
+
+3. O presente regulamento estabelece um mecanismo de apresentação de relatórios para encorajar a cooperação e assegura um acompanhamento sólido dos progressos realizados. O referido mecanismo deve assumir a forma de um processo estruturado, transparente e iterativo entre a Comissão e os Estados-Membros, com vista à finalização dos quadros de ação nacionais, tendo em conta as estratégias locais e regionais de implantação de infraestruturas de combustíveis alternativos, e a sua subsequente execução, bem como a correspondente ação da Comissão destinada a apoiar uma implantação coerente e mais rápida de infraestruturas de combustíveis alternativos nos Estados-Membros.
