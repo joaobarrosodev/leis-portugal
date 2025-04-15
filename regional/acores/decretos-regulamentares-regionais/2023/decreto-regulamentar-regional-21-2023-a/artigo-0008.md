@@ -73,3 +73,7 @@ e) Aquisição de serviços para a realização de estudos ou relatórios no âm
 f) Aquisição de serviços para execução de vídeo de apresentação do investimento, em projetos com despesa elegível superior a 500 000,00 (euro) (quinhentos mil euros), com uma duração não inferior a 1 minuto, até um valor máximo de 1 500,00 (euro) (mil e quinhentos euros).
 
 4 - As despesas previstas nas alíneas a), b), c) e d) do número anterior, são elegíveis, cumulativamente, até um montante máximo de 150 000,00 (euro) (cento e cinquenta mil euros).
+
+5 - Os limites previstos em função do investimento elegível são definidos à data da aprovação da candidatura, mantendo-se o valor absoluto aprovado durante o período de execução do projeto.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15

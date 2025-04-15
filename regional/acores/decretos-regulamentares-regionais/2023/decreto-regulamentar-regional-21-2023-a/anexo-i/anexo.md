@@ -138,17 +138,17 @@ b) Sim - 5 pontos.
 
 B3 - Contributo do projeto para o emprego qualificado
 
-B3.1 - Volume do emprego qualificado criado relacionado com a atividade, apurado pela variação pela Taxa de Emprego Qualificado (TEQ) do ano pré-projeto comparativamente à TEQ do ano da conclusão do investimento.
+B3.1 - Volume do emprego qualificado criado relacionado com a atividade, apurado pela variação da Taxa de Emprego Qualificado (TEQ) do mês anterior à submissão da candidatura comparativamente à TEQ do mês de submissão do pedido de saldo final.
 
-A TEQ corresponde ao número de trabalhadores qualificados sobre o número total de trabalhadores, expressos em números de trabalho anuais, isto é, o número de colaboradores a tempo inteiro durante o ano, sendo os trabalhadores a tempo parcial considerados como frações de unidades de trabalho anuais.
+A TEQ corresponde ao número de trabalhadores qualificados sobre o número total de trabalhadores, considerando o número de colaboradores a tempo inteiro, bem como o número de trabalhadores a tempo parcial que serão considerados como frações de unidades de trabalho anuais.
 
-Considera-se emprego qualificado todos os trabalhadores com nível de qualificação IV ou superior, nos termos do Quadro Nacional de Qualificações.
+Considera-se emprego qualificado todos os trabalhadores com um nível de qualificação iv ou superior, nos termos do Quadro Nacional das Qualificações.
 
-A pontuação do critério Volume do emprego qualificado criado relacionado com a atividade é determinada da seguinte forma:
+A pontuação do critério volume do emprego qualificado criado, relacionado com a atividade, é determinada da seguinte forma:
 
-a) 5 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 10 %, ou se a empresa já apresentar uma TEQ no ano pré-projeto igual ou superior a 40 %;
+a) 5 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 10 %, ou se a empresa já apresentar uma TEQ pré-projeto igual ou superior a 40 %;
 
-b) 3 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 3 %, mas inferior a 10 %, ou se a empresa já apresentar uma TEQ no ano anterior ao da candidatura igual ou superior a 20 %;
+b) 3 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 3 %, mas inferior a 10 %, ou se a empresa já apresentar uma TEQ pré-projeto igual ou superior a 20 %;
 
 c) 1 ponto - se do projeto resultar uma variação da TEQ inferior a 3 %.
 
@@ -188,13 +188,13 @@ Para o cálculo de C1.1 são utilizados o balanço e a demonstração de resulta
 
 C1.2 - Avaliação da sustentabilidade financeira após período de financiamento, utiliza-se o indicador novos capitais próprios sobre o investimento elegível, nos seguintes termos:
 
-Percentagem de novos capitais próprios no investimento elegível:
+Percentagem de novos capitais próprios no investimento elegível
 
-a) 10 % (igual ou menor que) C1.2 (menor que) 15 % - 1 ponto;
+a) C1.2 < 15 % - 1 ponto;
 
-b) 15 % (igual ou menor que) C1.2 (menor que) 25 % - 3 pontos;
+b) 15 % ≤ C1.2 < 25 % - 3 pontos;
 
-c) C1.2 (igual ou maior que) 25 % - 5 pontos.
+c) C1.2 ≥ 25 % - 5 pontos.
 
 5 - A pontuação do critério de 1.º nível D - Qualidade é determinada pelos critérios de 3.º nível já identificados e calculada do seguinte modo:
 
@@ -235,3 +235,5 @@ D3.1 - Prevê a inovação do modelo de gestão, organizacional e marketing:
 a) Não - 0 pontos;
 
 b) Sim - 5 pontos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15
