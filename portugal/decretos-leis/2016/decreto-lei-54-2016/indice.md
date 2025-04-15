@@ -22,13 +22,19 @@
 
 ### Capítulo III — Indemnização por danos causados pelo lobo-ibérico
 
+[Artigo 7.º-A — Adoção de medidas de proteção](artigo-0007-a.md)
+
 [Artigo 8.º — Danos em animais](artigo-0008.md)
+
+[Artigo 8.º-A — Animais em sequestro](artigo-0008-a.md)
 
 [Artigo 9.º — Verificação dos danos em animais](artigo-0009.md)
 
 [Artigo 10.º — Indemnização](artigo-0010.md)
 
 [Artigo 11.º — Exclusão e suspensão da indemnização](artigo-0011.md)
+
+[Artigo 11.º-A — Competências para a indemnização](artigo-0011-a.md)
 
 ### Capítulo IV — Regime sancionatório
 

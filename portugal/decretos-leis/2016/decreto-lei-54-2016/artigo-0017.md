@@ -8,4 +8,6 @@
 
 4 - As despesas decorrentes de ferimentos em animais apenas são ressarcidas até ao valor de 80 % da despesa realizada, o qual é progressivamente reduzido, nos termos a definir pela portaria referida na subalínea i) da alínea a) do n.º 3 do artigo 10.º
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 64/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2025-914597186), em vigor a partir de 2025-04-15
+
 > Alterado pelo/a Artigo 154.º do/a [Decreto-Lei n.º 53/2022 - Diário da República n.º 156/2022, Série I de 2022-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2022-187413389), em vigor a partir de 2022-08-13, produz efeitos a partir de 2022-01-01

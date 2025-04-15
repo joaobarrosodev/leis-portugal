@@ -16,4 +16,6 @@ c) Os atos e atividades proibidos nas alíneas e) e f) do artigo 3.º, com exce�
 
 5 - A utilização dos meios e métodos de captura, permitida nos termos do número anterior, deve ser feita por forma a minimizar os eventuais efeitos negativos sobre os espécimes.
 
-6 - Compete ao ICNF, I. P., licenciar os atos e atividades previstos nos números anteriores, salvo os do n.º 2, cuja prática compete à Direção-Geral da Saúde (DGS) ou à Direção-Geral de Alimentação e Veterinária (DGAV).
+6 - Compete ao ICNF, I. P., licenciar os atos e atividades previstos nos números anteriores, salvo os do n.º 2, cuja prática compete à Direção-Geral da Saúde (DGS) ou à Direção-Geral de Alimentação e Veterinária (DGAV), após parecer, não vinculativo, do ICNF, I. P., a emitir no prazo de 20 dias úteis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2025-914597186), em vigor a partir de 2025-04-15

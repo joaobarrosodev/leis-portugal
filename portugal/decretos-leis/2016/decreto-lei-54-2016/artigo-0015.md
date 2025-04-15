@@ -1,5 +1,5 @@
 ###### Artigo 15.º — Instrução dos processos contraordenacionais e sua decisão
 
-1 - A instrução dos processos contraordenacionais previstos no artigo 13.º e respetivas decisões, incluindo a aplicação das coimas e sanções acessórias, compete ao ICNF, I. P., sem prejuízo do número seguinte.
+A instrução dos processos contraordenacionais previstos no artigo 12.º e respetivas decisões, incluindo a aplicação das coimas e sanções acessórias, compete ao ICNF, I. P.
 
-2 - Quando o ICNF, I. P., tiver procedido ao levantamento de auto de notícia por prática de contraordenação, o respetivo processo é instruído e decidido pela Inspeção-Geral da Agricultura, Mar, Ambiente e Ordenamento do Território.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2025-914597186), em vigor a partir de 2025-04-15

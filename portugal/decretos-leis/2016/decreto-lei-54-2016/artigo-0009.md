@@ -16,10 +16,12 @@ d) O número de identificação individual, constante dos registos oficiais, do 
 
 e) A descrição dos danos apurados;
 
-f) A referência relativa ao cumprimento dos requisitos mínimos de segurança exigidos de acordo com o disposto nos artigos 10.º e 19.º;
+f) A referência relativa ao cumprimento ou não dos requisitos de segurança referidos no n.º 5 do artigo seguinte;
 
 g) Outros elementos de interesse para a atribuição, ou não, do dano à ação do lobo, bem como para a determinação do valor a ter em conta no cálculo da indemnização;
 
 h) A data da vistoria e a assinatura dos intervenientes na mesma.
 
-4 - Findo o procedimento referido nos números anteriores e verificados os requisitos necessários para a obtenção da indemnização, nos termos do presente decreto-lei, o ICNF, I. P., determina se os danos sofridos são efetivamente passíveis de indemnização ou não.
+4 - Findo o procedimento referido nos números anteriores, o ICNF, I. P., determina se os danos sofridos são efetivamente passíveis de indemnização ou não.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2025-914597186), em vigor a partir de 2025-04-15
