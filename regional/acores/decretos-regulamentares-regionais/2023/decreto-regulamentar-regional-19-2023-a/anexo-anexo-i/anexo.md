@@ -1,4 +1,4 @@
-## ANEXO I — Metodologia para a determinação do mérito dos projetos
+## Anexo ANEXO I — Metodologia para a determinação do mérito dos projetos
 
 (a que se refere o n.º 1 do artigo 9.º)
 
@@ -185,3 +185,5 @@ b) O projeto contempla pelo menos um fator - 1 pontos;
 c) O projeto contempla pelo menos dois fatores - 3 pontos;
 
 d) O projeto contempla mais de dois fatores - 5 pontos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15

@@ -8,6 +8,10 @@
 
 a) Tipologia de Ação denominada de «Investimento empresarial produtivo», que inclui as seguintes tipologias de intervenção:
 
-i) «Inovação nas PME» que contempla as tipologias de operação «Investimento Empresarial Produtivo (SI)» e «Criação de novas empresas e negócios (SI)»;
+i) ‘Inovação Produtiva’ que contempla a tipologia de operação ‘Investimento Empresarial Produtivo (SI)’;
 
-ii) «Investimentos de base territorial» que contempla as tipologias de operação «Inovação e modernização para o aumento da produção (SI)» e «Criação de novas empresas e negócios (SI)».
+ii) ‘Inovação das Empresas’ que contempla a tipologia de operação ‘Criação de Novas Empresas e Negócios (SI) (RA)’;
+
+iii) ‘Investimento de Base Territorial’ que contempla a tipologia de operação ‘Criação, Expansão ou Modernização de Micro e Pequenas Empresas (SI)’.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15

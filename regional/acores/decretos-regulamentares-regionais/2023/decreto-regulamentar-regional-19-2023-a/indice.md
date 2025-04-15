@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
-[ANEXO I — Metodologia para a determinação do mérito dos projetos](anexo-anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo ANEXO I — Metodologia para a determinação do mérito dos projetos](anexo-anexo-i/anexo.md)
 
 [ANEXO II — Metodologia para a determinação da percentagem correspondente ao prémio de realização](anexo-ii/anexo.md)
