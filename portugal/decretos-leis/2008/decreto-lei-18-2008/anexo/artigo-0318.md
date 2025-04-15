@@ -18,10 +18,12 @@ a) Da prévia apresentação dos documentos de habilitação relativos ao potenc
 
 b) Do preenchimento, por parte do potencial subcontratado, de requisitos mínimos de capacidade técnica ou de capacidade financeira, quando o contrato subordinar expressamente a subcontratação à avaliação dessas capacidades ou de uma delas, ou do preenchimento, por parte do potencial subcontratado, dos requisitos mínimos de capacidade técnica relativos às prestações a subcontratar, sempre que o co-contratante recorra à capacidade de potenciais subcontratados, para efeitos de qualificação na fase de formação do contrato.
 
-4 - O contrato pode proibir a subcontratação de determinadas prestações contratuais ou de prestações cujo valor acumulado exceda uma percentagem do preço contratual.
+4 - O contrato pode exigir que determinadas prestações contratuais críticas, tendo em conta o objeto do contrato a celebrar, sejam executadas diretamente pelo cocontratante.
 
 5 - A estipulação contratual prevista no número anterior não pode ter por efeito restringir, limitar ou falsear a concorrência garantida pelo disposto no presente Código relativamente à formação do contrato, não podendo, designadamente, limitar a possibilidade de recurso à capacidade técnica de terceiras entidades que se afigure essencial para efeitos de qualificação do co-contratante.
 
 6 - A autorização estabelecida no contrato não dispensa a observância, no momento da cessão ou subcontratação, dos limites e requisitos previstos, respectivamente, no artigo anterior e nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2025 - Diário da República n.º 71/2025, Série I de 2025-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2025-914597188), em vigor a partir de 2025-04-15
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
