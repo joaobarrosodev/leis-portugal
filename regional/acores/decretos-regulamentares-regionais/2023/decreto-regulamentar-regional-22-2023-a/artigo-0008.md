@@ -96,4 +96,8 @@ f) Aquisição de serviços para execução de vídeo de apresentação do inves
 
 5 - As despesas previstas nas alíneas a), b), c) e d) do número anterior, são elegíveis, cumulativamente, até um montante máximo de 170 000,00 (euro) (cento e setenta mil euros).
 
-6 - As despesas elencadas nas alíneas h) a k) do n.º 1, alíneas a), c), e) e f) do n.º 2, alíneas a) a i), k) e l) do n.º 3 e alíneas a) a f) do n.º 4, no que respeita às grandes empresas, têm como limite cumulativo de elegibilidade 50 % do investimento elegível.
+6 - As despesas elencadas nas alíneas h) a k) do n.º 1, alíneas a), c), e) e f) do n.º 2, alíneas a) a i), k), l) e n) do n.º 3 e alíneas a) a f) do n.º 4, no que respeita às grandes empresas, têm como limite cumulativo de elegibilidade 50 % do investimento elegível.
+
+7 - Os limites previstos em função do investimento elegível são definidos à data da aprovação da candidatura, mantendo-se o valor absoluto aprovado durante o período de execução do projeto.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15

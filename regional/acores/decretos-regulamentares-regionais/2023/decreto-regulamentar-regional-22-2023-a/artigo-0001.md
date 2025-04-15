@@ -8,18 +8,20 @@
 
 a) Tipologia de ação denominada de «Investimento empresarial produtivo», que inclui as seguintes tipologias de intervenção:
 
-i) «Inovação nas PME» que contempla as tipologias de operação «Investimento Empresarial Produtivo (SI)» e «Criação de novas empresas e negócios (SI)»;
+i) ‘Inovação Produtiva’ que contempla a tipologia de operação ‘Investimento Empresarial Produtivo (SI)’;
 
-ii) «Inovação nas Grandes Empresas» que contempla as tipologias de operação «Investimento Empresarial Produtivo (SI)» e «Criação de novas empresas e negócios (SI)»;
+ii) ‘Inovação das Empresas (RA)’ que contempla a tipologia de operação ‘Criação de Novas Empresas e Negócios (SI)’.
 
-iii) «Investimentos de base territorial» que contempla as tipologias de operação «Inovação e modernização para o aumento da produção (SI)» e «Criação de novas empresas e negócios (SI)»;
+iii) (Revogada.)
 
-b) Tipologia de ação denominada de «Qualificação, digitalização e internacionalização das empresas», que inclui as seguintes tipologias de intervenção:
+b) Tipologia de ação denominada de ‘Qualificação e internacionalização das empresas’, que inclui as seguintes tipologias de intervenção:
 
-i) «Qualificação das Grandes Empresas (RAA)», que contempla a tipologia de operação «Projeto individual (SI)»;
+i) ‘Qualificação e Internacionalização das Empresas - Qualificação’, que contempla a tipologia de operação ‘Qualificação das Empresas (SI)’.
 
-ii) «Internacionalização das Grandes Empresas (RAA)», que contempla a tipologia de operação «Projeto individual (SI)»;
+ii) ‘Qualificação e Internacionalização das Empresas - Internacionalização’, que contempla a tipologia de operação ‘Projeto Individual (SI)’.
 
-iii) «Qualificação das PME», que contempla a tipologia de operação «Projeto individual (SI)»;
+iii) (Revogado.)
 
-iv) «Internacionalização das PME», que contempla a tipologia de operação «Projeto individual (SI)».
+iv) (Revogado.)
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15
