@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Elegibilidade das despesas
 
-Constituem despesas elegíveis as realizadas com:
+1 - Constituem despesas elegíveis as realizadas com:
 
 a) Construção e reabilitação de edifícios, e construções e reabilitações diversas, desde que diretamente relacionadas com a concretização do projeto, até ao limite de 60 % do investimento elegível;
 
@@ -43,3 +43,7 @@ m) Aquisição de serviços para a elaboração de projetos de arquitetura e de 
 n) Aquisição de serviços para a realização de estudos ou relatórios no âmbito do alinhamento da operação com o princípio «não prejudicar significativamente», até um valor máximo de 5000,00 (euro) (cinco mil euros);
 
 o) Aquisição de serviços relacionados com a preparação dos pedidos de pagamento, e com a intervenção de contabilistas certificados, no âmbito da apresentação dos pedidos de pagamento, até ao limite de 1,5 % do investimento elegível.
+
+2 - Os limites previstos em função do investimento elegível são definidos à data da aprovação da candidatura, mantendo-se o valor absoluto aprovado durante o período de execução do projeto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15

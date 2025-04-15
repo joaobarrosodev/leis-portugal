@@ -146,47 +146,45 @@ b) Sim - 5 pontos.
 
 B3 - Contributo do projeto para o emprego qualificado.
 
-B3.1 - Volume do emprego qualificado criado relacionado com a atividade, apurado pela variação pela Taxa de Emprego Qualificado (TEQ) do ano pré-projeto comparativamente à TEQ do ano da conclusão do investimento.
+B3.1 - Volume do emprego qualificado criado relacionado com a atividade, apurado pela variação da Taxa de Emprego Qualificado (TEQ) do mês anterior à submissão da candidatura comparativamente à TEQ do mês de submissão do pedido de saldo final.
 
-A TEQ corresponde ao número de trabalhadores qualificados sobre o número total de trabalhadores, expressos em números de trabalho anuais, isto é o número de colaboradores a tempo inteiro durante o ano, sendo os trabalhadores a tempo parcial considerados como frações de unidades de trabalho anuais.
+A TEQ corresponde ao número de trabalhadores qualificados sobre o número total de trabalhadores, considerando o número de colaboradores a tempo inteiro, bem como o número de trabalhadores a tempo parcial que serão considerados como frações de unidades de trabalho anuais.
 
-Considera-se emprego qualificado todos os trabalhadores com nível de qualificação iv ou superior, nos termos do Quadro Nacional de Qualificações.
+Considera-se emprego qualificado todos os trabalhadores com um nível de qualificação iv ou superior, nos termos do Quadro Nacional das Qualificações.
 
-A pontuação do critério Volume do emprego qualificado criado relacionado com a atividade é determinada da seguinte forma:
+A pontuação do critério volume do emprego qualificado criado relacionado com a atividade é determinada da seguinte forma:
 
-5 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 10 %, ou se a empresa já apresentar uma TEQ no ano pré-projeto igual ou superior a 40 %;
+a) 5 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 10 %, ou se a empresa já apresentar uma TEQ pré-projeto igual ou superior a 40 %;
 
-3 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 3 %, mas inferior a 10 %, ou se a empresa já apresentar uma TEQ no ano anterior ao da candidatura igual ou superior a 20 %;
+b) 3 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 3 %, mas inferior a 10 %, ou se a empresa já apresentar uma TEQ pré-projeto igual ou superior a 20 %;
 
-1 ponto - se do projeto resultar uma variação da TEQ inferior a 3 %.
+c) 1 ponto - se do projeto resultar uma variação da TEQ inferior a 3 %.
 
 4 - A pontuação do critério de 1.º nível C - Capacidade de Execução, é determinada pelos seguintes subcritérios:
 
 C1 - Capacidade administrativo-financeira da entidade beneficiária, calculada do seguinte modo:
 
-No caso de operações de empresas existentes:
-
 C = 0,3 C1.1 + 0,7 C1.2
 
-No caso de operações de empresas existentes:
+no caso de operações de empresas existentes.
 
 C = C1.2
 
-No caso de empresas criadas para o projeto, ou existentes sem contabilidade organizada à data de candidatura:
+no caso de empresas criadas para o projeto, ou existentes sem contabilidade organizada à data de candidatura.
 
 C1.1 - Capacidade financeira para fazer face à componente não financiada do projeto, é aferido pelo indicador meios libertos líquidos sobre vendas, nos seguintes termos:
 
 Percentagem dos meios libertos líquidos sobre vendas:
 
-a) C1.1 (igual ou menor que) 2,5 % - 1 ponto;
+a) C1.1 ≤ 2,5 % - 1 ponto;
 
-b) 2,5 % (menor que) C1.1 (igual ou menor que) 7,5 % - 2 pontos;
+b) 2,5 % < C1.1 ≤ 7,5 % - 2 pontos;
 
-c) 7,5 % (menor que) C1.1 (igual ou menor que) 15 % - 3 pontos;
+c) 7,5 % < C1.1 ≤ 15 % - 3 pontos;
 
-d) 15 % (menor que) C1.1 (igual ou menor que) 20 % - 4 pontos;
+d) 15 % < C1.1 ≤ 20 % - 4 pontos;
 
-e) C1.1 (maior que) 20 % - 5 pontos.
+e) C1.1 > 20 % - 5 pontos.
 
 sendo:
 
@@ -198,15 +196,15 @@ Para o cálculo de C1.1. são utilizados o balanço e a demonstração de result
 
 C1.2 - Avaliação da sustentabilidade financeira após período de financiamento, utiliza-se o indicador novos capitais próprios sobre o investimento elegível, nos seguintes termos:
 
-Percentagem de novos capitais próprios no investimento elegível:
+Percentagem de novos capitais próprios no investimento elegível
 
-a) 10 % (igual ou menor que) C1.2 (menor que) 15 % - 1 ponto;
+a) C1.2 < 15 % - 1 ponto;
 
-b) 15 % (igual ou menor que) C1.2 (menor que) 20 % - 3 pontos;
+b) 15 % ≤ C1.2 < 20 % - 3 pontos;
 
-c) C1.2 (igual ou maior que) 20 % - 5 pontos.
+c) C1.2 ≥ 20 % - 5 pontos.
 
-5 - A pontuação do critério de 1.º nível D - Qualidade, é determinada pelos seguintes subcritérios e calculada do seguinte modo:
+5 - A pontuação do critério de 1.º nível D - Qualidade é determinada pelos seguintes subcritérios e calculada do seguinte modo:
 
 D = 0,125 D1.1 + 0,5 D2 + 0,375 D3.1
 
@@ -247,3 +245,5 @@ Prevê a inovação do modelo de gestão, organizacional e marketing:
 a) Não - 0 pontos;
 
 b) Sim - 5 pontos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15

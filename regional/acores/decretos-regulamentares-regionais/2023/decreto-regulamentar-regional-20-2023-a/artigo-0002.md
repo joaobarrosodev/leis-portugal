@@ -20,10 +20,12 @@ v) Serviços, o que inclui as divisões 58, 62, 71, 72, 74, 75, 90, excluindo a 
 
 2 - No âmbito da atividade de alojamento a que se refere a subalínea ii) da alínea c) do número anterior, são apenas suscetíveis de apoio as tipologias de turismo no espaço rural, turismo de habitação e parques de campismo e caravanismo, desde que contribuam para a diferenciação, inovação ou qualificação da oferta, a apreciar mediante parecer prévio vinculativo do departamento do Governo Regional competente em matéria de turismo.
 
-3 - Podem também ser objeto de apoio os projetos de investimento relativos a atividades de animação turística incluídos no Decreto-Lei n.º 108/2009, de 15 de maio, na sua redação atual, à exceção das subclasses 93210, 93291 e 93292, desde que contribuam para o desenvolvimento e consolidação da oferta turística regional, validados por parecer de entidade regional competente em matéria de turismo.
+3 - Podem também ser objeto de apoio os projetos de investimento relativos a atividades de animação turística incluídos no Decreto-Lei n.º 108/2009, de 15 de maio, na sua redação atual, à exceção das subclasses 93210, 93291 e 93292, desde que contribuam para o desenvolvimento e consolidação da oferta turística regional, validados por parecer prévio vinculativo do departamento do Governo Regional competente em matéria de turismo.
 
 4 - No que se refere à divisão 72 prevista na subalínea v) da alínea c) do n.º 1 supra, são apenas suscetíveis de apoio os projetos de investimento que assentem na investigação aplicada.
 
 5 - A presente medida não abrange as operações relacionados com a produção primária de produtos agrícolas enumerados no anexo i do Tratado sobre o Funcionamento da União Europeia.
 
 6 - O presente diploma é aplicável aos projetos que sejam desenvolvidos na Região Autónoma dos Açores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15
