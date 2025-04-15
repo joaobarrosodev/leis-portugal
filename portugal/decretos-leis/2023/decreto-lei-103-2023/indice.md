@@ -58,6 +58,10 @@
 
 [Artigo 18.º — Regime](artigo-0018.md)
 
+[Artigo 18.º-A — Área de emergência pré-hospitalar](artigo-0018-a.md)
+
+[Artigo 18.º-B — Trabalhadores médicos da especialidade de medicina geral e familiar que prestem atividade assistencial em unidades orgânicas integradas no Serviço Nacional de Saúde](artigo-0018-b.md)
+
 ### Capítulo VI — Alterações legislativas
 
 [Artigo 19.º — Alteração ao Decreto-Lei n.º 50-A/2022, de 25 de julho](artigo-0019.md)

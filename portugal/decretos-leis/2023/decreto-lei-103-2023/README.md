@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-11-05 | Decreto-Lei n.º 81/2024 |
 | 2025-03-11 | Decreto-Lei n.º 13-A/2025 |
 | 2025-03-28 | Decreto-Lei n.º 46/2025 |
+| 2025-04-15 | Decreto-Lei n.º 65/2025 |
