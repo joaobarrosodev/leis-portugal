@@ -28,6 +28,40 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Minuta do Protocolo Relativo à Garantia Pessoal do Estado a Instituições de Crédito com Vista à Viabilização de Concessão de Crédito à Habitação Própria Permanente a Jovens até aos 35 Anos Prevista na Portaria n.º 236-A/2024/1, de 27 de setembro ("Protocolo")](anexo/anexo.md)
+
+[Cláusula 1.º — Objeto](anexo/clausula-1.md)
+
+[Cláusula 2.º — Requisitos de elegibilidade do regime](anexo/clausula-2.md)
+
+[Cláusula 3.º — Adesão pelas instituições de crédito](anexo/clausula-3.md)
+
+[Cláusula 4.º — Pedidos de acesso](anexo/clausula-4.md)
+
+[Cláusula 5.º — Operações incluídas na Garantia](anexo/clausula-5.md)
+
+[Cláusula 6.º — A Garantia](anexo/clausula-6.md)
+
+[Cláusula 7.º — Execução da Garantia](anexo/clausula-7.md)
+
+[Cláusula 8.º — Recuperação de créditos](anexo/clausula-8.md)
+
+[Cláusula 9.º — Auditoria pela Inspeção-Geral de Finanças](anexo/clausula-9.md)
+
+[Cláusula 10.º — Conservadoria](anexo/clausula-10.md)
+
+[Cláusula 11.º — Deveres gerais de colaboração entre as Partes](anexo/clausula-11.md)
+
+[Cláusula 12.º — Segredo bancário](anexo/clausula-12.md)
+
+[Cláusula 13.º — Prazo](anexo/clausula-13.md)
+
+[Cláusula 14.º — Contactos](anexo/clausula-14.md)
+
+[Anexo I — Garantia de Carteira](anexo-i/anexo.md)
+
 [Artigo 1.º — Objeto da garantia](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Obrigações do Garante](anexo-i/artigo-0002.md)

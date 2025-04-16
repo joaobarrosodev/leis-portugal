@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 26 de setembro de 2024. - O Ministro das Infraestruturas e Habitação, Miguel Martinez de Castro Pinto Luz, em 25 de setembro de 2024. - A Ministra da Juventude e Modernização, Margarida Balseiro Lopes, em 26 de setembro de 2024.
