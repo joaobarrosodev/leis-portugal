@@ -20,11 +20,11 @@ c) Um representante Autoridade Nacional do Medicamento e Produtos de Saúde, I. 
 
 d) Um representante da Direção-Geral da Saúde (DGS);
 
-e) Um representante de cada uma das Administrações Regionais de Saúde;
+e) Um representante da Direção Executiva do Serviço Nacional de Saúde (DE-SNS);
 
-f) Um representante de cada um de cinco Hospitais ou Unidades Locais de Saúde indicados anualmente, em sistema de rotatividade, pela SPMS, E. P. E.;
+f) Um representante de cada uma de cinco Unidades Locais de Saúde, indicados anualmente, em sistema de rotatividade, pela SPMS, E. P. E;
 
-g) Um representante da Secretária-Geral do Ministério da Saúde.
+g) Um representante da Administração Central do Sistema de Saúde, I. P. (ACSS).
 
 4 - Os representantes da CACS são nomeados por despacho do membro do Governo responsável pela área da saúde e publicitadas no Portal da SPMS, E. P. E..
 
@@ -33,3 +33,5 @@ g) Um representante da Secretária-Geral do Ministério da Saúde.
 6 - Todo o apoio de secretariado e logística das atividades da comissão constitui encargo da SPMS, E. P. E..
 
 7 - O funcionamento da CACS consta de regulamento elaborado pela comissão, no prazo de 20 dias após a nomeação dos seus representantes, e é homologado pelo membro do governo responsável pela área da Saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 176/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/176-2025-914713270), em vigor a partir de 2025-04-16
