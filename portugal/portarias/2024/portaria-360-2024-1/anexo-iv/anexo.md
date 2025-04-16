@@ -10,7 +10,7 @@
 | Olival e frutos secos | Regadio | 246 | 197 | 123 | 49 | ≤ 10 | ≤ 20 | ≤ 50 | >50 |
 | Sequeiro | 172 | 138 | 86 | 34 | ≤ 20 | ≤ 40 | ≤ 100 | >100 |  |
 | Vinha | 236 | 189 | 118 | 47 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |  |
-| Arroz | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
+| Arroz (4) | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
 | Culturas temporárias de regadio (2) | 184 | 147 | 92 | 37 | ≤ 50 | ≤ 100 | ≤ 200 | >200 |  |
 | Culturas temporárias de sequeiro | 42 | 34 | 21 | 8 | ≤ 70 | ≤ 140 | ≤ 320 | >320 |  |
 | Horticultura (3) | 536 | 428 | 268 | 107 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |  |
@@ -32,3 +32,11 @@ Proporção de cabeceiras e áreas envolventes da parcela = área da cabeceira e
 3
 
 ) Para além das culturas hortícolas e hortoindustriais realizadas ao ar livre e em estufa, inclui ainda as culturas aromáticas, condimentares e medicinais.
+
+(
+
+4
+
+) Inclui superfícies adjacentes a terra arável, declaradas como elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189-A/2025/1 - Diário da República n.º 74/2025, Suplemento, Série I de 2025-04-15](https://diariodarepublica.pt/dr/detalhe/portaria/189-a-2025-915234326), em vigor a partir de 2025-04-16, produz efeitos a partir de 2025-01-01

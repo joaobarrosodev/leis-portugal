@@ -76,6 +76,8 @@
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela de conversão em cabeças normais (CN)*](anexo-i/anexo.md)
 
 [Anexo II — Requisitos mínimos obrigatórios aplicáveis às tipologias da presente portaria](anexo-ii/anexo.md)

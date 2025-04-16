@@ -10,7 +10,7 @@
 | Olival e frutos secos | Regadio | 600 | 480 | 300 | 120 | ≤ 10 | ≤ 20 | ≤ 50 | > 50 |
 | Sequeiro (5) | 290 | 232 | 145 | 58 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
 | Vinha | 570 | 456 | 285 | 114 | ≤ 5 | ≤ 10 | ≤ 25 | > 25 |  |
-| Arroz | 649 | 519 | 325 | 130 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
+| Arroz (6) | 649 | 519 | 325 | 130 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
 | Culturas temporárias de regadio (2) | 430 | 344 | 215 | 86 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
 | Culturas temporárias de sequeiro | 89 | 71 | 45 | 18 | ≤ 30 | ≤ 60 | ≤ 150 | > 150 |  |
 | Horticultura (3) | 610 | 488 | 305 | 122 | ≤ 5 | ≤ 10 | ≤ 25 | > 25 |  |
@@ -43,3 +43,11 @@ Proporção de cabeceiras e áreas envolventes da parcela = área da cabeceira e
 5
 
 ) O pinhal manso explorado para pinhão só dá direito a pagamento se houver lugar à colheita da pinha devendo ser apresentado manifesto de colheita previsto na legislação nacional aplicável.
+
+(
+
+6
+
+) Inclui superfícies adjacentes a terra arável, declaradas como elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189-A/2025/1 - Diário da República n.º 74/2025, Suplemento, Série I de 2025-04-15](https://diariodarepublica.pt/dr/detalhe/portaria/189-a-2025-915234326), em vigor a partir de 2025-04-16, produz efeitos a partir de 2025-01-01
