@@ -72,19 +72,19 @@ b) As informações de que os participantes no mercado financeiro necessitam par
 
 c) Os critérios, indicadores e metodologias estabelecidos nos atos delegados adotados nos termos do Regulamento (UE) 2020/852, nomeadamente os critérios técnicos de análise estabelecidos nos termos do artigo 10.º, n.º 3, do artigo 11.º, n.º 3, do artigo 12.º, n.º 2, do artigo 13.º, n.º 2, do artigo 14.º, n.º 2, e do artigo 15.º, n.º 2, do referido regulamento e os requisitos de comunicação de informações estabelecidos no ato delegado adotado nos termos do artigo 8.º desse regulamento;
 
-d) Os requisitos de divulgação aplicáveis aos administradores de índices de referência na declaração relativa aos índices de referência e na metodologia inerente aos índices de referência e as normas mínimas para a construção dos índices de referência da UE para a transição climática e índices de referência da UE alinhados com o Acordo de Paris, em conformidade com os Regulamentos Delegados (UE) 2020/1816 ([^*13^](http://publications.europa.eu/resource/cellar/90d054d0-8899-11ee-99ba-01aa75ed71a1.0001.02/DOC_1#E0013)), (UE) 2020/1817 ([^*14^](http://publications.europa.eu/resource/cellar/90d054d0-8899-11ee-99ba-01aa75ed71a1.0001.02/DOC_1#E0014)) e (UE) 2020/1818 da Comissão ([^*15^](http://publications.europa.eu/resource/cellar/90d054d0-8899-11ee-99ba-01aa75ed71a1.0001.02/DOC_1#E0015));
+d) Os requisitos de divulgação aplicáveis aos administradores de índices de referência na declaração relativa aos índices de referência e na metodologia inerente aos índices de referência e as normas mínimas para a construção dos índices de referência da UE para a transição climática e índices de referência da UE alinhados com o Acordo de Paris, em conformidade com os Regulamentos Delegados (UE) 2020/1816 ([^*13^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0013)), (UE) 2020/1817 ([^*14^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0014)) e (UE) 2020/1818 da Comissão ([^*15^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0015));
 
 e) As divulgações especificadas nos atos de execução adotados nos termos do artigo 434.º-A do Regulamento (UE) n.º 575/2013;
 
-f) A Recomendação 2013/179/UE da Comissão ([^*16^](http://publications.europa.eu/resource/cellar/90d054d0-8899-11ee-99ba-01aa75ed71a1.0001.02/DOC_1#E0016));
+f) A Recomendação 2013/179/UE da Comissão ([^*16^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0016));
 
-g) A Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^*17^](http://publications.europa.eu/resource/cellar/90d054d0-8899-11ee-99ba-01aa75ed71a1.0001.02/DOC_1#E0017));
+g) A Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^*17^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0017));
 
 h) O Regulamento (UE) 2021/1119;
 
-i) O Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^*18^](http://publications.europa.eu/resource/cellar/90d054d0-8899-11ee-99ba-01aa75ed71a1.0001.02/DOC_1#E0018));
+i) O Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^*18^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0018));
 
-j) A Diretiva (UE) 2019/1937 do Parlamento Europeu e do Conselho ([^*19^](http://publications.europa.eu/resource/cellar/90d054d0-8899-11ee-99ba-01aa75ed71a1.0001.02/DOC_1#E0019)).
+j) A Diretiva (UE) 2019/1937 do Parlamento Europeu e do Conselho ([^*19^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0019)).
 
 1. Até 30 de junho de 2024, a Comissão adota, em conformidade com o artigo 49.º, atos delegados que complementem a presente diretiva, a fim de estabelecer normas de relato de sustentabilidade proporcionais às capacidades e características das pequenas e médias empresas, bem como à escala e complexidade das suas atividades. Essas normas de relato de sustentabilidade especificam, para as pequenas e médias empresas a que se refere o artigo 2.º, ponto 1), alínea a), as informações a comunicar em conformidade com o artigo 19.º-A, n.º 6.
 
