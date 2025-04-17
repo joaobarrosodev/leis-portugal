@@ -1,0 +1,3 @@
+###### Artigo 31.º — Apoio público, contratação pública e concessões públicas
+
+Os Estados-Membros asseguram que o cumprimento das obrigações decorrentes das disposições de direito nacional que transpõem a presente diretiva, ou a sua aplicação voluntária, seja considerado um aspeto ambiental ou social que as autoridades adjudicantes podem ter em conta, em conformidade com a Diretivas 2014/23/UE, 2014/24/UE e 2014/25/UE, como parte dos critérios de adjudicação dos contratos públicos e de concessão, bem como uma condição ambiental ou social que as autoridades adjudicantes podem estabelecer, em conformidade com as referidas diretivas, no que diz respeito à execução de contratos públicos e de concessão.

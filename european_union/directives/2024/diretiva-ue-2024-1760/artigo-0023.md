@@ -1,0 +1,11 @@
+###### Artigo 23.º — Representante autorizado
+
+1. Os Estados-Membros exigem que uma empresa a que se refere o artigo 2.º, n.º 2, que opere num Estado-Membro designe como seu representante autorizado uma pessoa coletiva ou singular estabelecida ou domiciliada num dos Estados-Membros em que opera. A designação é válida quando o representante autorizado confirmar que a aceitou.
+
+2. Os Estados-Membros exigem que o representante autorizado ou a empresa comuniquem o nome, o endereço postal, o endereço de correio eletrónico e o número de telefone do representante autorizado a uma autoridade de supervisão do Estado-Membro em que o representante autorizado está domiciliado ou estabelecido e, se não for a mesma, à autoridade de supervisão competente, conforme especificado no artigo 24.º, n.º 3. Os Estados-Membros asseguram que o representante autorizado seja obrigado a facultar, mediante pedido, uma cópia da designação numa língua oficial de um Estado-Membro a qualquer uma das autoridades de supervisão.
+
+3. Os Estados-Membros exigem que o representante autorizado ou a empresa informe uma autoridade de supervisão do Estado-Membro em que o representante autorizado está domiciliado ou estabelecido e, se não for a mesma, a autoridade de supervisão competente, conforme especificado no artigo 24.º, n.º 3, de que a empresa é uma empresa a que se refere o artigo 2.º, n.º 2.
+
+4. Os Estados-Membros exigem que cada empresa confira poderes ao seu representante autorizado para receber comunicações das autoridades de supervisão sobre todas as questões necessárias para o cumprimento e a execução das disposições de direito nacional que transpõem a presente diretiva. As empresas são obrigadas a dotar o seu representante autorizado dos poderes e recursos necessários para cooperar com as autoridades de supervisão.
+
+5. Se uma empresa a que se refere o artigo 2.º, n.º 2, não cumprir as obrigações estabelecidas no presente artigo, todos os Estados-Membros em que essa empresa opera são competentes para fazer cumprir essas obrigações nos termos do direito nacional. Um Estado-Membro que tencione fazer cumprir as obrigações estabelecidas no presente artigo notifica as autoridades de supervisão através da Rede Europeia de Autoridades de Supervisão criada nos termos do artigo 28.º, para evitar que outros Estados-Membros o façam.
