@@ -1,4 +1,4 @@
-###### Artigo 1.º — Objecto
+###### Artigo 1 — Objecto
 
 O presente decreto-lei aprova o Regulamento das Custas Processuais e procede à alteração dos seguintes diplomas:
 

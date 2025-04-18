@@ -24,7 +24,7 @@ j) Os arguidos detidos, sujeitos a prisão preventiva ou a cumprimento de pena d
 
 l) Os menores, maiores acompanhados, ausentes e incertos quando representados pelo Ministério Público ou por defensor oficioso, mesmo que os processos decorram nas conservatórias de registo civil;
 
-m) Os agentes das forças e serviços de segurança, em processo penal por ofensa sofrida no exercício das suas funções, ou por causa delas;
+m) Os agentes das forças ou dos serviços de segurança, os guardas prisionais, os profissionais na área da educação e da saúde, bem como os profissionais que desempenhem funções de inspeção e de interação com o público na Autoridade Tributária e Aduaneira e na Autoridade Tributária e Aduaneira da Região Autónoma da Madeira, e os agentes de fiscalização e fiscais de exploração das empresas concessionárias ou prestadoras de serviço de transporte coletivo de passageiros, em processo penal, por ofensa sofrida no exercício das suas funções ou por causa delas;
 
 n) O demandante e o arguido demandado, no pedido de indemnização civil apresentado em processo penal, quando o respectivo valor seja inferior a 20 UC;
 
@@ -83,6 +83,8 @@ h) Os maiores acompanhados ou respetivos acompanhantes nos processos de instaura
 > Nota: [Artigo 10.º, Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820) A alteração ao presente artigo, é aplicável aos processos iniciados a partir da 2 de outubro de 2014 e aos processos pendentes nessa data.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 26/2025 - Diário da República n.º 55/2025, Série I de 2025-03-19](https://diariodarepublica.pt/dr/detalhe/lei/26-2025-911488696), em vigor a partir de 2025-04-18.
 
 > Alterado pelo/a Artigo 51.º do/a [Lei n.º 35/2023 - Diário da República n.º 141/2023, Série I de 2023-07-21](https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339), em vigor a partir de 2023-08-20.
 

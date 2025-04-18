@@ -4,7 +4,7 @@
 
 ### Capítulo I — Objecto
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1 — Objecto](artigo-0001.md)
 
 ### Capítulo II — Alterações legislativas
 
