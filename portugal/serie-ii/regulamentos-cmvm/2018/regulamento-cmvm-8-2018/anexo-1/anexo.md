@@ -1,20 +1,25 @@
 ## Anexo 1 — Notificação prévia do DIF à CMVM
 
-É enviado à CMVM um ficheiro com extensão ".ZIP", agregando dois ficheiros, um com extensão ".XML" e o outro com extensão ".PDF".
+É enviado à CMVM um ficheiro com extensão “.ZIP”, agregando dois ficheiros, um com extensão “.XML” e o outro com extensão “.PDF”. O ficheiro com a extensão “.PDF” deve ser pesquisável.
 
-O ficheiro com extensão ".PDF" contém uma cópia do DIF notificado por meio deste Anexo. Caso exista mais do que uma versão linguística do mesmo DIF, nos termos admitidos pelo artigo 4.º do presente regulamento, o ficheiro com extensão ".PDF" inclui cada uma das versões.
+O ficheiro com extensão “.PDF” contém uma cópia do DIF notificado por meio deste Anexo. Caso exista mais do que uma versão linguística do mesmo DIF, nos termos admitidos pelo artigo 4.º do presente regulamento, o ficheiro com extensão “.PDF” inclui cada uma das versões.
 
 Quanto aos nomes dos ficheiros:
 
-(ver documento original)
+| Anexo | Conteúdo | Nomenclatura dos ficheiros |  |
+| --- | --- | --- | --- |
+| 1 | Notificação prévia do DIF | Ficheiro de dados | ZNPNNNNNNSSAAAAMMDD.XML |
+| Ficheiro de texto | ZNPNNNNNNSSAAAAMMDD.PDF |  |  |
+| Ficheiro | ZNPNNNNNNSSAAAAMMDD.ZIP |  |  |
+| ZNP identifica a informação notificada, ‘NNNNNN’ corresponde ao código de entidade notificante atribuído pela CMVM, ‘SS’ algarismo que corresponde a um número sequencial de notificações em cada dia e ‘AAAA’, ‘MM’, ‘DD’, correspondem, respetivamente, ao ano, mês e dia da notificação.Todos os caracteres do nome do ficheiro devem estar preenchidos. |  |  |  |
 
 Quanto à estrutura e conteúdo do ficheiro de dados:
 
-As especificações técnicas relativas ao ficheiro "ZNP" a enviar à CMVM constam do documento "2020_reporte_ZNP_schemas.zip" ou em versões atualizadas do mesmo, disponível no sítio da internet da CMVM.
+As especificações técnicas relativas ao ficheiro “ZNP” a enviar à CMVM constam do documento “2020_reporte_ZNP_schemas.zip” ou em versões atualizadas do mesmo, disponível no sítio da internet da CMVM.
 
-Opção de reporte com conteúdo
+Opção de reporte com conteúdo:
 
-No conteúdo a reportar o elemento ConteudoReporte do cabeçalho deve conter a indicação "REPO" e o elemento identificador de reporte nulo do corpo do ficheiro não deve ser preenchido, sendo preenchidos os restantes elementos do corpo do ficheiro de acordo com as instruções infra.
+No conteúdo a reportar o elemento ConteudoReporte do cabeçalho deve conter a indicação “REPO” e o elemento identificador de reporte nulo do corpo do ficheiro não deve ser preenchido, sendo preenchidos os restantes elementos do corpo do ficheiro de acordo com as instruções infra.
 
 Bloco de informação n.º 1: Informação que identifica a entidade notificante do DIF («Entidade Notificante»), com os seguintes campos:
 
@@ -74,13 +79,15 @@ VMD - valores mobiliários de estrutura derivada;
 
 OVD - outros valores mobiliários representativos de dívida com possibilidade de reembolso abaixo do valor nominal por efeito da sua associação a outro produto ou evento, nomeadamente Notes;
 
-DUA - produtos duais, produtos que compreendem a comercialização combinada de dois ou mais produtos financeiros, resultando, da combinação, um produto com a designação e com caraterísticas específicas e incindíveis em relação aos elementos que o compõem;
+DUA - produtos duais, produtos que compreendem a comercialização combinada de dois ou mais produtos financeiros, resultando, da combinação, um produto com a designação e com características específicas e incindíveis em relação aos elementos que o compõem;
 
 VOP - valores mobiliários comercializados através de oferta pública com prospeto aprovado pela CMVM;
 
 OUT - outros investimentos ou produtos.
 
-ISIN (Campo 3): Campo que indica, caso exista, o International Securities Identification Number (ISIN) do PRIIP.
+ISIN (Campo 3): Campo que indica, caso exista, o International Securities Identification Number
+
+(ISIN) do PRIIP.
 
 UPI (Campo 4): Campo que indica, caso exista, o Unique Product Identifier (UPI) do PRIIP.
 
@@ -122,7 +129,7 @@ PUB - oferta pública ou similar;
 
 PAR - oferta particular.
 
-Montante global da oferta (Campo 3): Campo de preenchimento obrigatório se o campo 1 for preenchido com o código «N», que indica o montante global da oferta; caso não exista montante global da oferta, preencher com '0'.
+Montante global da oferta (Campo 3): Campo de preenchimento obrigatório se o campo 1 for preenchido com o código «N», que indica o montante global da oferta; caso não exista montante global da oferta, preencher com ‘0’.
 
 Data de início da oferta (Campo 4): Campo de preenchimento obrigatório, que indica a data de início da oferta inerente à Comercialização.
 
@@ -154,7 +161,7 @@ Data estimada de divulgação do DIF notificado (Campo 3): Campo de preenchiment
 
 Bloco de informação n.º 10: Informação relativa ao risco do PRIIP a que se refere o DIF notificado («PRIIP»), com os seguintes campos. Se o campo 1 do bloco de informação n.º 5 for preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 for preenchido com o código «S», insere-se um registo por cada opção de investimento, devendo entender-se a referência a PRIIP constante dos campos 2 a 5 como uma referência a cada opção de investimento.
 
-Número da opção (Campo 1): Campo de preenchimento obrigatório. Se o campo 1 do bloco de informação n.º 5 for preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 for preenchido com o código «S», este campo é preenchido com o número de cada opção de investimento indicado no campo 1 do bloco de informação n.º 6; caso contrário, este campo é preenchido com '0'.
+Número da opção (Campo 1): Campo de preenchimento obrigatório. Se o campo 1 do bloco de informação n.º 5 for preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 for preenchido com o código «S», este campo é preenchido com o número de cada opção de investimento indicado no campo 1 do bloco de informação n.º 6; caso contrário, este campo é preenchido com ‘0’.
 
 Classe da medida de risco de mercado (Campo 2): Campo de preenchimento obrigatório, que indica a classe da medida de risco de mercado (MRM) do PRIIP, sendo preenchido com um número de 1 a 7.
 
@@ -166,7 +173,7 @@ Indicador sumário de risco (Campo 5): Campo de preenchimento obrigatório, que 
 
 Bloco de informação n.º 11: Informação relativa a outros dados relevantes do PRIIP a que se refere o DIF notificado («PRIIP»), com os seguintes campos. Se o campo 1 do bloco de informação n.º 5 for preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 for preenchido com o código «S», insere-se um registo por cada opção de investimento, devendo entender-se a referência a PRIIP constante dos campos 2 a 9 como uma referência a cada opção de investimento.
 
-Número da opção (Campo 1): Campo de preenchimento obrigatório. Se o campo 1 do bloco de informação n.º 5 for preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 for preenchido com o código «S», este campo é preenchido com o número de cada opção de investimento indicado no campo 1 do bloco de informação n.º 6; caso contrário, este campo é preenchido com '0'.
+Número da opção (Campo 1): Campo de preenchimento obrigatório. Se o campo 1 do bloco de informação n.º 5 for preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 for preenchido com o código «S», este campo é preenchido com o número de cada opção de investimento indicado no campo 1 do bloco de informação n.º 6; caso contrário, este campo é preenchido com ‘0’.
 
 Período de detenção recomendado (Campo 2): Campo de preenchimento obrigatório, que indica o horizonte temporal do período de detenção recomendado do PRIIP, sendo preenchido com o número de dias; caso o horizonte temporal seja apresentado no DIF com referência a uma data específica, este campo deverá ser preenchido com essa data.
 
@@ -174,23 +181,13 @@ Tipo de ativos subjacentes (Campo 3): Campo de preenchimento obrigatório que in
 
 STK - Ações;
 
-SVD - Dívida Pública;
+SVD - Dívida Pública; IDX - Índices;
 
-IDX - Índices;
+DBT - Entidades/Obrigações/Ativos de Referência; IRB - Taxas de juro de referência;
 
-DBT - Entidades/Obrigações/Ativos de Referência;
+CUR - Moeda/Taxas de câmbio; FTR - Contratos de Futuros; COM - Commodities;
 
-IRB - Taxas de juro de referência;
-
-CUR - Moeda/Taxas de câmbio;
-
-FTR - Contratos de Futuros;
-
-COM - Commodities;
-
-OIC - Organismos de investimento coletivo em valores mobiliários;
-
-OIA - Organismos de investimento alternativo;
+OIC - Organismos de investimento coletivo em valores mobiliários; OIA - Organismos de investimento alternativo;
 
 ETF - ETF;
 
@@ -220,52 +217,85 @@ Barreiras do PRIIP (Campo 9): Campo de preenchimento obrigatório, que indica as
 
 KN - O PRIIP prevê barreira de knock (inclui knock-out, knock-in ou knock-opt);
 
-BI - O PRIIP incorpora opção binária;
-
-NA - Nenhuma das anteriores.
+BI - O PRIIP incorpora opção binária; NA - Nenhuma das anteriores.
 
 Entidade notificante do DIF
 
-(ver documento original)
+| Campo | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Identificação | Denominação | LEI | País | Qualidade | Endereço de correio eletrónico |
+| Domínio e Dimensão | Dimensão máxima de 100 carateres | ISO 17442 | ISO 3166 | PN PE CM RC | Dimensão máxima de 100 carateres |
 
 Produtor do PRIIP
 
-(ver documento original)
+| Campo | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Identificação | Denominação | LEI | País | Autoridade | Website |
+| Domínio e Dimensão | Dimensão máxima de 100 carateres | ISO 17442 | ISO 3166 | Dimensão máxima de 100 carateres | Dimensão máxima de 100 carateres |
 
 Entidade(s) comercializadora(s)
 
-(ver documento original)
+| Campo | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Identificação | Denominação | LEI | País | Data de início da comercializ ação | Data de fim da comercialização |
+| Domínio e Dimensão | Dimensão máxima de 100 carateres | ISO 17442 | ISO 3166 | ISO 8601 | ISO 8601 |
 
 Identificação do PRIIP
 
-(ver documento original)
+| Campo | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Identificação | Designação | Tipo | ISIN | UPI | Código padrão de PLT |
+| Domínio e Dimensão | Dimensão máxima de 100 carateres | IFD PLT VMD OVD DUA VOP OUT | ISO 6166 | Dimensão máxima de 100 carateres | Dimensão máxima de 100 carateres |
 
 DIF Genérico e MOP
 
-(ver documento original)
+| Campo | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Identificação | Tipo de DIF | MOP | Código padrão |
+| Domínio e Dimensão | GEN ESP | S N | Dimensão máxima de 100 carateres |
 
 DIF genérico de um MOP
 
-(ver documento original)
+| Campo | 1 | 2 |
+| --- | --- | --- |
+| Identificação | Número da opção | Nome da opção |
+| Domínio e Dimensão | Dimensão máxima de 6 carateres numéricos | Dimensão máxima de 100 carateres |
 
 Comercialização do PRIIP
 
-(ver documento original)
+| Campo | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Identificação | Tipo de comercialização | Tipo de oferta | Montante global da oferta | Data de início da oferta | Data de fim da oferta |
+| Domínio e Dimensão | S N | PUB PAR | Dimensão máxima de 16 carateres numéricos, com 4 casas decimais | ISO 8601 | ISO 8601 |
 
 Datas relevantes do PRIIP
 
-(ver documento original)
+| Campo | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Identificação | Data de emissão ou produção | Maturidade | Data de maturidade |
+| Domínio e Dimensão | ISO 8601 | S N | ISO 8601 |
 
 DIF notificado
 
-(ver documento original)
+| Campo | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Identificação | Tradução | Data de divulgação do DIF original | Data de divulgação do DIF notificado |
+| Domínio e Dimensão | S N | ISO 8601 | ISO 8601 |
 
 Risco do PRIIP
 
-(ver documento original)
+| Campo | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| Identificação | Número da opção | Classe da medida de risco de mercado | Categoria do risco de mercado | Medida de risco de crédito | Indicador sumário de risco |
+| Domínio e Dimensão | Dimensão máxima de 6 carateres numéricos | 1234567 | 1234 | 123456 | 1234567 |
 
 Outros dados relevantes
 
-(ver documento original)
+| Campo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Identificação | Número da opção | Período de detenção recomendado | Tipo de ativos subjacentes | Proteção de capital | Rendibilidade garantida | Custo ao longo do tempo | Custo de entrada | Custo de saída | Barreiras do PRIIP |
+| Domínio e Dimensão | Dimensão máxima de 6 carateres numéricos | Dimensão máxima de 100 carateres numéri cos | STKSVDIDXDBTIRBCURFTRCOMOICOIAETFOUT | Total, Parcial, Nada | S, N | Dimensão máxima: 8 carateres numéricos, com 4 casas decimais | Dimensão máxima: 8 carateres numéricos, com 4 casas decimais | Dimensão máxima: 8 carateres numéricos, com 4 casas decimais | KN, BI, NA |
+
+> Alterado pelo/a Anexo 1 do/a [Regulamento da CMVM n.º 3/2025 - Diário da República n.º 76/2025, Série II de 2025-04-17](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2025-915280625), em vigor a partir de 2025-04-18
 
 > Alterado pelo/a Artigo 9.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01

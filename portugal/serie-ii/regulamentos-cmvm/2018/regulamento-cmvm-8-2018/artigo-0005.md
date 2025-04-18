@@ -14,8 +14,10 @@ b) Cesse a comercialização de um PRIIP após a notificação prévia referida 
 
 5 - No caso previsto nos números 3 e 4, pode ser feita uma única comunicação, que exonera as demais entidades do dever de comunicar na medida em que a comunicação se considere feita.
 
-6 - As comunicações à CMVM reguladas no presente artigo são efetuadas nos termos do Regulamento da CMVM n.º 3/2016.
+6 - (Revogada.)
 
 7 - O ficheiro informático elaborado em conformidade com o Anexo 1 ao presente regulamento, é enviado à CMVM no prazo de dois dias úteis após a aprovação do prospeto quando estejam em causa PRIIPs comercializados através de oferta pública com prospeto aprovado pela CMVM e, nos restantes casos, é enviado com antecedência mínima de 2 dias úteis relativamente à data indicada como data de divulgação do DIF no sítio da Internet do produtor.
+
+> Alterado pelo/a Artigo 2.º do/a [Regulamento da CMVM n.º 3/2025 - Diário da República n.º 76/2025, Série II de 2025-04-17](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2025-915280625), em vigor a partir de 2025-04-18
 
 > Alterado pelo/a Artigo 8.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
