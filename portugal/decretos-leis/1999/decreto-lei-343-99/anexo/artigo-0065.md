@@ -7,3 +7,5 @@
 3 - Quando a urgência da saída não permita informar previamente o superior hierárquico, deve o funcionário informá-lo logo que possível, apresentando a respectiva justificação.
 
 4 - Os secretários de tribunal superior e os secretários de justiça devem comunicar à Direcção-Geral dos Serviços Judiciários, até ao dia 5 de cada mês, as faltas de qualquer natureza dadas ao serviço no mês anterior pelos funcionários do respectivo tribunal.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 27/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2025-911648873), em vigor a partir de 2025-04-19

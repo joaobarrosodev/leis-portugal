@@ -19,3 +19,5 @@ b) Técnico de justiça-adjunto;
 c) Técnico de justiça auxiliar.
 
 4 - As categorias de secretário de tribunal superior, secretário de justiça, escrivão de direito e técnico de justiça principal correspondem a lugares de chefia.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 27/2025 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2025-911648873), em vigor a partir de 2025-04-19
