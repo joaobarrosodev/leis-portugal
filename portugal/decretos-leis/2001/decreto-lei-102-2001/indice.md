@@ -122,4 +122,6 @@
 
 [Artigo 50.º — Revogação](artigo-0050.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa a que se refere o n.º 1 do artigo 38.º](anexo/anexo.md)
