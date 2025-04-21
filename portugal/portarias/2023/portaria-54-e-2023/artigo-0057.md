@@ -26,6 +26,12 @@
 
 13 - Para o ano 2024, no caso de explorações com terra arável elegível superior a 10 hectares, a subalínea i) da alínea b) do n.º 1 do artigo 48.º é cumprida através de uma superfície equivalente de interesse ecológico e ambiental igual ou superior a 4 % da área total de terra arável.
 
+14 - No PU do ano de 2025, a apresentação do plano de fertilização, previsto na alínea b) do artigo 30.º deve ser entregue na CCDR, I. P. territorialmente competente ou OC, para efeitos de aprovação até ao final do período de candidaturas.
+
+15 - No PU do ano de 2025, a validação da existência de plano de fertilização aprovado será também assegurada através de listagem de todos os planos aprovados a remeter por cada uma das CCDR, I. P., ou da DGADR ao IFAP, em condições a definir por este, até ao dia 15 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 196/2025/1 - Diário da República n.º 76/2025, Série I de 2025-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/196-2025-915381302), em vigor a partir de 2025-04-21, produz efeitos a partir de 2025-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 361/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
