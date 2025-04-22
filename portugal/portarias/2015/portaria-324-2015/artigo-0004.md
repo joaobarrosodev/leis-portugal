@@ -1,10 +1,12 @@
 ###### Artigo 4.º — Apresentação de iniciativas
 
-1 - A Bolsa de Iniciativas funciona na plataforma eletrónica da RRN em www.rederural.pt.
+1 - A Bolsa de Iniciativas funciona na plataforma eletrónica da RNPAC em https://www.rederural.gov.pt.
 
-2 - Todos os parceiros de uma iniciativa têm de ser membros da RRN (https://www.rederural.gov.pt/membros-da-rede).
+2 - Todos os parceiros de uma iniciativa têm de ser membros da RNPAC:
 
-3 - A apresentação de iniciativas é efetuada através do preenchimento e submissão de formulário disponível na plataforma eletrónica da RRN, em www.rederural.pt, considerando-se a iniciativa apresentada na data em que este se encontre devidamente submetido.
+(https://www.rederural.gov.pt/membros-da-rede).
+
+3 - A apresentação de iniciativas é efetuada através do preenchimento e submissão de formulário disponível na plataforma eletrónica da RNPAC, em https://www.rederural.gov.pt, considerando-se a iniciativa apresentada na data em que este se encontre devidamente submetido.
 
 4 - A iniciativa deve incluir os seguintes elementos:
 
@@ -27,5 +29,7 @@ b) Descrição da iniciativa a desenvolver, com a indicação dos objetivos, mé
 c) Atividades a desenvolver e responsabilidades de cada parceiro.
 
 6 - A submissão da iniciativa implica a aceitação da sua publicitação na Bolsa de Iniciativas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 199-A/2025/1 - Diário da República n.º 77/2025, Suplemento, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/199-a-2025-915631929), em vigor a partir de 2025-04-22, produz efeitos a partir de 2025-04-17
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 190/2021 - Diário da República n.º 178/2021, Série I de 2021-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/190-2021-171183637), em vigor a partir de 2021-09-14, produz efeitos a partir de 2021-09-09

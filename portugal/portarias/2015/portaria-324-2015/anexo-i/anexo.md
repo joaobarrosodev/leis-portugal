@@ -1,6 +1,6 @@
-## Anexo I — Prioridades e domínios temáticos para a inovação no âmbito da Política de Desenvolvimento Rural
+## Anexo I — Prioridades e domínios temáticos para a inovação no âmbito da Política de Desenvolvimento Rural e da Agricultura
 
-[a que se referem a alínea c) do n.º 3 do artigo 4.º e a alínea a) do n.º 1 do artigo 5.º]
+[a que se referem a alínea d) do n.º 4 do artigo 4.º e a alínea a) do n.º 2 do artigo 5.º]
 
 1.ª Prioridade - Aumento da eficiência dos recursos na produção agrícola e florestal
 
@@ -51,3 +51,7 @@ Domínios Temáticos:
 4.ª Prioridade - Valorização dos territórios
 
 Melhoria da inserção dos bens e serviços agrícolas e florestais na valorização de territórios.
+
+5.ª Prioridade: Outros domínios temáticos previstos nas iniciativas emblemáticas da Agenda de Inovação 2030
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 199-A/2025/1 - Diário da República n.º 77/2025, Suplemento, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/199-a-2025-915631929), em vigor a partir de 2025-04-22, produz efeitos a partir de 2025-04-17
