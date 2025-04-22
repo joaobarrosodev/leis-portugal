@@ -14,4 +14,6 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [ANEXO — Normas técnicas de instalação de povoamentos florestais](anexo/anexo.md)
