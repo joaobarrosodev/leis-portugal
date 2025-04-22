@@ -1,7 +1,11 @@
 ###### Artigo 36.º — Comparticipação financeira do Estado
 
-1 - Para efeitos de concretização das disposições constantes do presente diploma, e de forma a harmonizar, organizar e qualificar o funcionamento de todas as casas de acolhimento, o ISS, I. P., deve estabelecer um novo valor de comparticipação mensal por criança ou jovem que tenha em conta os novos requisitos constantes da presente portaria, bem como a especificidade, complexidade e exigência técnica de cada unidade que constitui a casa de acolhimento.
+1 - A comparticipação financeira mensal do Estado tem em conta a tipologia das unidades residenciais.
 
-2 - Às casas de acolhimento é devida uma comparticipação mensal no valor correspondente às vagas protocoladas no acordo de cooperação independentemente da variabilidade da frequência na resposta, devendo as casas de acolhimento receber as crianças ou jovens indicados e nos termos definidos pela equipa de gestão de vagas.
+2 - Os valores e os termos da comparticipação financeira prevista no número anterior são fixados no compromisso de cooperação com o setor social e solidário e respetivas adendas, outorgado entre o Governo e as entidades do setor social e solidário.
 
-3 - O valor da comparticipação previsto no n.º 1 será majorado em função de critérios objetivos de qualidade que avaliem, nomeadamente, a capacidade técnica de reparação, de aquisição de novas competências, de concretização dos projetos de vida e dos planos de intervenção individuais, bem como de integração social das crianças e jovens que integram ou integraram as casas de acolhimento, tendo em consideração as particulares características das crianças e jovens que cada casa de acolhimento acolhe.
+3 - As condições e procedimentos necessários ao pagamento da comparticipação financeira são fixados no compromisso de cooperação e respetivas adendas.
+
+4 - Os valores previstos n.º 1 são objeto de atualização no compromisso de cooperação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

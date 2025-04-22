@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Apartamento de autonomização](artigo-0010.md)
 
+[Artigo 10.º-A — Unidades específicas para resposta a problemáticas que exigem intervenção terapêutica](artigo-0010-a.md)
+
 #### Secção III — Intervenção
 
 [Artigo 11.º — Modelo de intervenção de referência](artigo-0011.md)
@@ -69,6 +71,8 @@
 [Artigo 25.º — Plano de intervenção individual da criança ou jovem](artigo-0025.md)
 
 [Artigo 26.º — Pecúlio, objetos e valores pessoais](artigo-0026.md)
+
+[Artigo 26.º-A — Abono de família](artigo-0026-a.md)
 
 [Artigo 27.º — Seguro de acidentes pessoais](artigo-0027.md)
 

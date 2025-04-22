@@ -41,3 +41,5 @@ k) Suspensão da frequência de atividades extracurriculares, por período super
 l) Execução por parte da criança ou jovem de uma atividade que não se adeque à sua idade, maturidade e estado de saúde;
 
 m) Realização de tarefas domésticas, quando tal não constitua a realização de tarefas regulares e normais.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

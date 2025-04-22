@@ -1,27 +1,19 @@
 ###### Artigo 14.º — Equipa educativa
 
-No âmbito das casas de acolhimento, compete à equipa educativa, designadamente:
+Compete à equipa educativa, designadamente:
 
-a) Estabelecer uma relação securizante e empática com as crianças e jovens, que promova a capacitação, a transformação interna e a autonomia;
+a) Estabelecer uma relação afetiva e protetora com as crianças e jovens;
 
-b) Acompanhar a criança e o jovem no período diurno e noturno;
+b) Prestar os cuidados de higiene, alimentação e bem-estar à criança ou jovem, garantindo condições de conforto e segurança;
 
-c) Prestar os cuidados de higiene e alimentação, garantindo condições de conforto e segurança;
+c) Incentivar a integração da criança ou jovem, promovendo a participação deste nas diferentes tarefas da casa de acolhimento;
 
-d) Promover o desenvolvimento de vinculações seguras junto das crianças e jovens, favorecendo o sentimento de pertença e a sua participação na gestão da vida na casa de acolhimento;
+d) Organizar e desenvolver atividades formativas, lúdicas, pedagógicas, culturais e desportivas;
 
-e) Assegurar a existência de um ambiente relacional calmo, seguro, previsível e reparador, alinhado com o modelo de intervenção;
+e) Apoiar e acompanhar a criança ou o jovem nos cuidados de saúde, integração escolar e formativa;
 
-f) Adotar comportamentos positivos, bem como formas de comunicação adaptadas à idade e circunstâncias específicas de cada criança e jovem, tendo em conta o facto de se constituírem como modelos de referência;
+f) Acompanhar e supervisionar as visitas da família, sempre que a equipa técnica não possa fazê-lo e a situação assim o exija;
 
-g) Incentivar e integrar, no âmbito de uma ação pedagógica, as crianças e jovens para a participação nas diferentes tarefas da casa de acolhimento, quer no âmbito das atividades escolares e formativas quer nas tarefas de rotina diária, considerando o seu grau de desenvolvimento e idade;
+g) Comunicar ao diretor técnico qualquer situação de maus-tratos ou abuso de que tenha conhecimento, dentro ou fora da casa de acolhimento.
 
-h) Organizar e desenvolver, individualmente ou em grupo, atividades formativas, lúdicopedagógicas, culturais e desportivas;
-
-i) Apoiar e acompanhar a criança ou o jovem nos cuidados de saúde, integração escolar e formativa, promovendo a sua autoestima e integração social;
-
-j) Contribuir para o desenvolvimento das relações interpessoais, de modo a criar um ambiente acolhedor, de confiança e segurança baseado no respeito mútuo;
-
-k) Acompanhar e supervisionar as visitas da família, sempre que a situação assim o exija e que não possa ser assegurado por elemento da equipa técnica, respeitando a respetiva privacidade;
-
-l) Sinalizar ao diretor técnico qualquer situação de maus-tratos ou abuso de que tenha conhecimento, dentro ou fora da casa de acolhimento.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

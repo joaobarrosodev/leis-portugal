@@ -6,18 +6,16 @@
 
 3 - As casas de acolhimento devem garantir:
 
-a) Os quartos das crianças e jovens devem garantir espaço individualizado para estudo ou, nos casos em que tal não seja possível ou desejável, esse espaço deve ser garantido em local na unidade, adequado a esse efeito;
+a) Espaço individualizado para estudo, nos quartos das crianças e jovens ou, quando tal não seja possível ou desejável, em local na unidade adequado a esse efeito;
 
-b) Na proximidade dos quartos devem existir instalações sanitárias destinadas às crianças e jovens, equipadas com sanita, lavatório e base de duche ou banheira que garantam privacidade, na proporção de uma por cada quatro crianças ou jovens, podendo este critério, excecionalmente, ser flexibilizado, mas apenas caso a idade e a condição das crianças ou jovens permita uma adequada utilização;
+b) Instalações sanitárias destinadas às crianças e jovens, equipadas com sanita, lavatório e base de duche ou banheira, que garantam privacidade;
 
-c) Sala de refeição e sala de estar que garantam lugares para todas as crianças e jovens em simultâneo, podendo em casas de acolhimento em que a sala tiver amplitude suficiente, o espaço destinado a refeições e a zona de estar serem na mesma sala;
+c) Sala de refeições e sala de estar com capacidade e lugar para todas as crianças e jovens acolhidos em simultâneo, podendo os espaços destinados a refeições e a zona de estar ser na mesma divisão;
 
-d) A existência de um espaço destinado às equipas da casa de acolhimento;
+d) Espaço destinado às equipas técnica, educativa e de apoio da casa de acolhimento.
 
-e) Acessibilidade desde a porta de entrada ou estacionamento até aos compartimentos essenciais da habitação, designadamente cozinha, quarto, instalações sanitárias e sala;
+4 - Os espaços de apoio às equipas técnica, educativa e de apoio devem localizar-se na casa de acolhimento.
 
-f) Pelo menos um dos quartos e uma das instalações sanitárias destinadas às crianças e jovens deve garantir a acessibilidade a pessoas com mobilidade condicionada, podendo este número ser aumentado em função das crianças ou jovens em acolhimento.
+5 - (Revogado.)
 
-4 - Os espaços de apoio às equipas técnica, educativa e de apoio devem localizar-se dentro do edifício da casa de acolhimento.
-
-5 - Deve ser disponibilizado gabinete de trabalho às equipas técnica e educativa.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

@@ -21,3 +21,5 @@ b) Revisão dos modelos de intervenção, práticas e modelos de organização.
 8 - Caso se trate de casas de acolhimento onde se encontram crianças e jovens estrangeiros não acompanhados, o ISS, I. P., deve solicitar a intervenção da equipa prevista no n.º 3 do artigo 34.º
 
 9 - É criada linha de financiamento específica para efeitos de qualificação dos equipamentos, incluindo estabelecimentos integrados no ISS, I. P.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

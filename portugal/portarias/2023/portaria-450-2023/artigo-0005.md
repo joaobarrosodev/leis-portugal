@@ -1,23 +1,27 @@
 ###### Artigo 5.º — Casas de acolhimento
 
-1 - As casas de acolhimento asseguram uma resposta a situações que impliquem a retirada da criança ou jovem da situação do perigo em que se encontra, designadamente nas situações previstas no n.º 2 do artigo 3.º da LPCJP, devendo organizar-se por forma a assegurar o máximo de bem-estar, uma efetiva igualdade de oportunidades, a satisfação integral das necessidades específicas, incluindo o desenvolvimento de competências de autonomia e a efetiva promoção e o exercício dos direitos das crianças e jovens que acolhem, sem qualquer distinção de idade, raça, etnia, religião, língua, cultura, género, orientação sexual e identidade de género.
+1 - As casas de acolhimento asseguram uma resposta a situações que impliquem a retirada da criança ou jovem da situação do perigo em que se encontra, designadamente nas situações previstas no n.º 2 do artigo 3.º da LPCJP, devendo garantir a adequada satisfação de necessidades físicas, psíquicas, emocionais e sociais das crianças e jovens e o exercício dos seus direitos, favorecendo a sua integração em contexto sociofamiliar seguro e promovendo a sua educação, bem-estar e desenvolvimento integral, sem qualquer discriminação.
 
-2 - As casas de acolhimento são inclusivas em termos de identidade de género e organizam-se por unidades, podendo coexistir as unidades residenciais e/ou as unidades residenciais especializadas previstas no número seguinte.
+2 - As casas de acolhimento organizam-se por unidades, podendo coexistir unidades residenciais e unidades residenciais especializadas, previstas no número seguinte.
 
 3 - Constituem unidades residenciais especializadas:
 
-a) As unidades para resposta a situações de emergência;
+a) Unidades para resposta a situações de emergência;
 
-b) As unidades para resposta a problemáticas específicas e necessidades de intervenção educativa e/ou terapêutica evidenciadas pelas crianças e jovens que requeiram uma especial forma de intervenção e de recursos educativos e terapêuticos;
+b) Unidades de apoio e promoção de autonomia dos jovens, nomeadamente apartamentos de autonomização.
 
-c) Unidades de apoio e promoção de autonomia dos jovens, nomeadamente apartamentos de autonomização.
+4 - As casas de acolhimento, independentemente das unidades que as integrem, acolhem de forma planeada e urgente, de acordo com as vagas que possuem.
 
-4 - As casas de acolhimento, independentemente das unidades que a integrem, acolhem de forma planeada ou urgente, de acordo com as vagas que possuam.
+5 - Independentemente da existência de unidades especializadas para resposta a situações de emergência, todas as casas de acolhimento devem assegurar, pelo menos, uma vaga disponível para situações de emergência.
 
-5 - Em momento prévio à integração da criança ou jovem em casa de acolhimento, ou assim que esta seja exequível, deve ser garantida uma avaliação técnica da sua situação, sendo a criança ou jovem integrado em unidade residencial ou unidade residencial especializada que melhor corresponda ao diagnóstico efetuado, atendendo-se, sempre que possível, ao não afastamento geográfico da sua rotina e das pessoas com as quais detenha relações psicológicas profundas.
+6 - Em momento prévio à integração da criança ou jovem deve ser garantida uma avaliação técnica da sua situação, sendo a criança ou jovem integrado na unidade residencial ou unidade residencial especializada que melhor corresponda ao diagnóstico efetuado, atendendo-se, sempre que possível, à proximidade geográfica do seu contexto familiar.
 
-6 - Quando às crianças e jovens acolhidos for aplicada a medida de promoção e proteção de acolhimento residencial, estes devem permanecer na mesma unidade residencial, por forma a assegurar a não deslocalização da criança ou jovem e a continuidade de uma vinculação securizante, salvo decisão judicial em contrário ou demonstrado o interesse superior da criança ou jovem.
+7 - Durante o acolhimento, a criança ou o jovem deve permanecer na mesma unidade residencial, salvo quando o seu interesse superior o desaconselhe ou em caso de decisão judicial em contrário.
 
-7 - O ISS, I. P., faz o planeamento das vagas necessárias em cada momento, e gere-as de acordo com monitorização nacional permanente.
+8 - Para além das casas de acolhimento e das situações previstas no n.º 3 do artigo 50.º da LPCJP, podem ser instituídas unidades específicas para responder a problemáticas com necessidade de intervenção terapêutica, nos termos do artigo 10.º-A.
 
-8 - No distrito de Lisboa, o planeamento e gestão de vagas referido no número anterior é assegurado em conjunto pelo ISS, I. P., pela SCML e pela CPL, I. P.
+9 - O ISS, I. P., gere as vagas necessárias em cada momento e efetua o seu planeamento a nível nacional.
+
+10 - No distrito de Lisboa, o planeamento e gestão de vagas referido no número anterior é assegurado em conjunto pelo ISS, I. P., pela SCML e pela CPL, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

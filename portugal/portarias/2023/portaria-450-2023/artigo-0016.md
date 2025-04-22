@@ -1,23 +1,11 @@
 ###### Artigo 16.º — Perfil dos profissionais
 
-1 - O perfil dos profissionais a contratar para as casas de acolhimento deve ser adequado às funções a desempenhar, devendo-se ter em consideração, aquando da sua contratação, pelo menos, os seguintes aspetos:
+1 - O perfil dos profissionais a contratar para as casas de acolhimento deve ser adequado ao posto de trabalho que ocupam e atender às necessidades específicas da casa e das crianças e jovens acolhidos.
 
-a) Capacidades comunicativas e de estabelecimento de relações de confiança com as crianças, jovens e respetivas famílias;
+2 - Deve ser garantida a idoneidade dos profissionais, nomeadamente através da obtenção de certificado de registo criminal, nos termos do n.º 1 do artigo 2.º da Lei n.º 113/2009, de 17 de setembro, e da consulta ao sistema de registo de identificação criminal de condenados pela prática de crimes contra a autodeterminação sexual e a liberdade sexual de menor, previsto na Lei n.º 103/2015, de 24 de agosto.
 
-b) Resiliência emocional;
+3 - (Revogado.)
 
-c) Capacidade para lidar com conflitos de forma consciente e positiva;
+4 - (Revogado.)
 
-d) Capacidade para refletir sobre os seus sentimentos e comportamentos;
-
-e) Capacidade para ser um elemento ativo numa equipa de trabalho;
-
-f) Abertura e tolerância para valores, estilos de vida e culturas distintas;
-
-g) Gosto e motivação para o trabalho na promoção dos direitos das crianças e dos jovens e capacidade de intervenção protetiva.
-
-2 - Sempre que possível, devem ser obtidas e ponderadas referências de experiência profissional anterior dos candidatos a profissionais das casas de acolhimento.
-
-3 - A casa de acolhimento deve garantir a integração do profissional e que o mesmo mantém perfil adequado enquanto desempenhar funções na casa de acolhimento.
-
-4 - Devem ser prosseguidas as medidas adequadas a garantir a idoneidade dos profissionais, em particular no que respeita ao previsto na Lei n.º 103/2015, de 24 de agosto.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

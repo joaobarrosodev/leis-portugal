@@ -1,33 +1,19 @@
 ###### Artigo 11.º — Modelo de intervenção de referência
 
-1 - A intervenção nas casas de acolhimento deve centrar-se na definição e concretização, em tempo útil, do projeto de vida das crianças e jovens, atendendo à sua situação e especificidades, à promoção dos seus direitos e à satisfação das suas necessidades individuais.
+1 - A intervenção nas casas de acolhimento deve centrar-se na definição e concretização do projeto de vida da criança ou do jovem, atendendo à sua situação e especificidades, à promoção dos seus direitos e à satisfação das suas necessidades.
 
-2 - O modelo de intervenção deve garantir o desenvolvimento pleno da criança e do jovem, incluindo o acesso a educação, desporto, cultura, saúde e lazer, e considerar, nomeadamente:
+2 - (Revogado.)
 
-a) Identificação do modelo de funcionamento, nomeadamente a definição de papéis e tarefas, organização dos tempos de trabalho, comunicação interna e processo de tomada de decisão;
+3 - Cada unidade residencial, atenta a natureza e especificidades das crianças e jovens que acolhe, define o seu modelo de intervenção psicossocial, indicando os programas gerais e específicos que adota, assim como os instrumentos, procedimentos e práticas de avaliação e de acompanhamento técnico.
 
-b) Promoção de um ambiente familiar, de segurança, conforto e bem-estar e de entreajuda entre as crianças e jovens acolhidos;
+4 - Do modelo de intervenção psicossocial devem constar, designadamente:
 
-c) Técnicas de intervenção protetivas, socioeducativas e terapêuticas, individuais e de grupo;
+a) Práticas de admissão, vivência e integração no acolhimento;
 
-d) Práticas de intervenção na crise e no trauma;
+b) Estratégias de promoção e proteção das crianças e jovens que devem envolver outras entidades com competência em matéria de infância e juventude, vocacionadas para a prevenção de situações de risco psicossocial ou especializadas em problemáticas específicas, designadamente de saúde mental;
 
-e) Ações de intervenção comunitária e em rede;
+c) Programas de preparação da criança ou do jovem para a reunificação e integração familiar, ou para a adoção, ou para a autonomia de vida.
 
-f) Métodos de prevenção e de intervenção em relações abusivas entre pares e de adultos para com as crianças ou jovens, designadamente em matéria de violência física, emocional, abuso sexual e/ou maus-tratos;
+5 - O modelo de intervenção deve constar de documento escrito e ser disponibilizado para efeitos da supervisão prevista na presente portaria.
 
-g) Práticas de auscultação e participação das crianças e jovens nas dinâmicas quotidianas da casa de acolhimento;
-
-h) Instrumentos para acompanhamento, monitorização e avaliação da intervenção;
-
-i) Promoção de contactos regulares entre a criança ou jovem e a sua família, bem como com outras pessoas de referência.
-
-3 - Cada unidade residencial, atenta à natureza e especificidades das crianças e jovens que acolhe, deve preconizar, no âmbito do seu modelo de intervenção, programas gerais e/ou específicos, com os instrumentos, os procedimentos e práticas necessários à avaliação e acompanhamento técnico da situação das crianças e dos jovens, designadamente:
-
-a) Práticas de admissão, vivência e preparação da saída do acolhimento, considerando a situação e história de vida de cada criança e jovem, por forma a minorar o impacto emocional e retraumatização da admissão e proporcionar segurança e apoio na sua integração na casa e na comunidade;
-
-b) Estratégias de preparação das crianças e dos jovens para a concretização dos seus projetos de promoção e proteção, devendo envolver outras entidades com competência em matéria de infância e juventude, vocacionadas para a prevenção de situações de risco psicossocial ou especializadas em problemáticas específicas;
-
-c) Programas de preparação para a reunificação/integração familiar, de preparação da criança para a adoção e de preparação para a autonomia de vida.
-
-4 - O modelo de intervenção deve constar de documento escrito, evolutivo e deve estar disponível para consulta em sede de avaliação e acompanhamento do ISS, I. P., e para efeitos da supervisão prevista na presente portaria.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

@@ -21,3 +21,5 @@ c) A utilização de estratégias de promoção de competências de autorregula�
 d) A prevenção de situações de crise, bem como de gestão terapêutica de conflitos mediante a utilização de estratégias adequadas à intensidade e à frequência dos comportamentos auto e heterolesivos;
 
 e) A possibilidade excecional de a escolaridade ser desenvolvida no contexto da unidade, se tal for mais adequado às problemáticas específicas e perfis das crianças e dos jovens.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

@@ -1,37 +1,33 @@
 ###### Artigo 19.º — Regulamento interno
 
-1 - As casas de acolhimento funcionam em regime aberto e dispõem de regulamento interno que define as regras e os princípios específicos de funcionamento e contém, designadamente:
+1 - As casas de acolhimento devem dispor de um regulamento interno.
+
+2 - O regulamento interno deve abranger todas as matérias relacionadas com o funcionamento da instituição, assegurando a conformidade com as disposições legais e normativas aplicáveis.
+
+3 - O regulamento interno deve definir, nomeadamente:
 
 a) Procedimentos de acolhimento, integração e saída;
 
 b) Direitos e deveres das crianças e jovens e das respetivas famílias;
 
-c) Direitos e deveres das equipas;
+c) Horário de visitas, saídas e pernoitas;
 
 d) Modelo de intervenção;
 
 e) Serviços e atividades desenvolvidos;
 
-f) Código de conduta dos profissionais, que preveja a relação dos cuidadores com as crianças ou jovens, as famílias, a instituição, a comunidade e entre si;
+f) Código de conduta dos profissionais;
 
-g) Regras que garantam o respeito entre as crianças ou jovens e as equipas, bem como o desenvolvimento das atividades e a utilização adequada das instalações;
+g) Regras de relacionamento entre as crianças ou jovens e as equipas, bem como do desenvolvimento das atividades e de utilização adequada das instalações;
 
-h) Plano de atuação e normas de comportamento a adotar para a prevenção e controlo de situações de negligência, violência, maus-tratos, abusos físicos, sexuais ou psicológicos e consumos de substâncias ilícitas, bem como saídas não autorizadas e fuga;
+h) Plano de prevenção e controlo de situações de negligência, violência, maus-tratos, abusos físicos, sexuais ou psicológicos e consumos de substâncias ilícitas, bem como saídas não autorizadas e fuga;
 
-i) Procedimentos e protocolo de atuação em caso de suspeita ou denúncia de alguma forma de maus-tratos ou abuso que seja do conhecimento de algum membro da equipa, definindo expressamente o dever de denúncia obrigatória às autoridades;
+i) Protocolo de atuação em caso de suspeita ou denúncia de maus-tratos ou abusos definindo expressamente o dever de denúncia obrigatória às autoridades;
 
-j) Regime de visitas e saídas, tendo em consideração a idade e maturidade das crianças e jovens, designadamente regras de saídas noturnas e nos fins de semana;
+j) Protocolo de prevenção e controlo de surtos de infeção.
 
-k) Termos e condições de autorização de saída com pernoita das crianças e dos jovens;
+4 - O regulamento interno é disponibilizado e explicado à criança ou jovem.
 
-l) Formas de atuação em situações de emergência;
+5 - O regulamento interno deve ser disponibilizado ao ISS, I. P., sempre que solicitado.
 
-m) Formas de atuação para prevenção e controlo de surtos de infeção, de acordo com as recomendações da Direção-Geral da Saúde;
-
-n) Procedimentos de identificação e de gestão do pecúlio, dinheiro de bolso e confiança de objetos e valores pessoais;
-
-o) Identificação de regras de utilização de telemóveis e outros equipamentos tecnológicos, considerando a idade e maturidade das crianças e jovens.
-
-2 - O regulamento interno é disponibilizado e explicado à criança ou jovem, pelos meios adequados à sua compreensão, designadamente em função da sua idade, língua e maturidade, e à sua família, salvo se o superior interesse da criança ou jovem o desaconselhar.
-
-3 - O regulamento interno bem como as respetivas alterações são comunicados aos serviços competentes da segurança social nos termos da legislação aplicável.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 197/2025/1 - Diário da República n.º 77/2025, Série I de 2025-04-21](https://diariodarepublica.pt/dr/detalhe/portaria/197-2025-915525582), em vigor a partir de 2025-04-22

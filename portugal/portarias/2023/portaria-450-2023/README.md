@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2023-12-22 | Portaria n.º 450/2023 |
 | 2025-03-30 | Decreto-Lei n.º 39/2025 |
+| 2025-04-22 | Portaria n.º 197/2025/1 |
