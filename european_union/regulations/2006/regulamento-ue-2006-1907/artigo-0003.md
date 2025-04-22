@@ -88,7 +88,7 @@ c) Foi colocada no mercado da Comunidade, ou dos países que aderiram à União 
 
 35. Destinatário de um artigo: um utilizador industrial ou profissional ou um distribuidor, ao qual seja fornecido um artigo; esta definição não abrange os consumidores;
 
-36. PME: qualquer pequena ou média empresa, tal como definidas na Recomendação da Comissão de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^13^](http://publications.europa.eu/resource/cellar/c95ef254-fe7b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0013));
+36. PME: qualquer pequena ou média empresa, tal como definidas na Recomendação da Comissão de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^13^](http://publications.europa.eu/resource/cellar/6004954b-35ae-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0013));
 
 37. Cenário de exposição: conjunto das condições, incluindo condições operacionais e medidas de gestão do risco, que descrevem o modo como a substância é fabricada ou utilizada durante o seu ciclo de vida e como o fabricante ou importador controla, ou recomenda aos utilizadores a jusante que controlem, a exposição de pessoas e do ambiente. Os cenários de exposição podem abranger um processo ou utilização específicos ou vários processos ou utilizações, consoante adequado;
 
