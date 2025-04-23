@@ -8,12 +8,20 @@ b) A definição de objectivos e resultados a atingir pelas unidades orgânicas 
 
 c) A planificação em cascata, quando efectuada, deve evidenciar o contributo de cada unidade orgânica para os resultados finais pretendidos para o serviço;
 
-d) A definição de orientações que permitam assegurar o cumprimento das percentagens relativas à diferenciação de desempenhos.
+d) A definição de orientações que permitam assegurar a uniformização do reconhecimento do Desempenho excelente.
 
-2 - O planeamento dos objectivos e resultados a atingir pelo serviço é considerado pelo conselho coordenador da avaliação no estabelecimento de orientações para uma aplicação objectiva e harmónica do sistema de avaliação do desempenho, para a fixação de indicadores, em particular os relativos à superação de objectivos, e para validar as avaliações de Desempenho relevante e Desempenho inadequado, bem como o reconhecimento de Desempenho excelente.
+2 - O planeamento dos objetivos e resultados a atingir pelo serviço é considerado pelo conselho coordenador da avaliação na fixação de orientações para:
+
+a) Uma aplicação objetiva e harmónica do sistema de avaliação do desempenho;
+
+b) A fixação de indicadores, em particular os relativos à superação de objetivos;
+
+c) A validação das avaliações de Desempenho inadequado, bem como o reconhecimento de Desempenho excelente.
 
 3 - Na fase de planeamento estabelecem-se as articulações necessárias na aplicação dos vários subsistemas que constituem o SIADAPRA, nomeadamente visando o alinhamento dos objectivos do serviço, dos dirigentes e demais trabalhadores.
 
 4 - A fase de planeamento deve decorrer no último trimestre do ano anterior ao início do ciclo avaliativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 15/2025/A - Diário da República n.º 78/2025, Série I de 2025-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953), em vigor a partir de 2025-04-23, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01

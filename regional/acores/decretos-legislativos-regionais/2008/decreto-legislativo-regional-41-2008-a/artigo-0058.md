@@ -8,16 +8,22 @@ b) Estabelecer orientações gerais em matéria de fixação de objectivos, de e
 
 c) Estabelecer o número de objectivos e de competências a que se deve subordinar a avaliação de desempenho, podendo fazê-lo para os trabalhadores dos serviços dependentes ou, quando se justifique, por unidade orgânica ou por carreira;
 
-d) Garantir o rigor e a diferenciação de desempenhos do SIADAPRA 3, cabendo-lhe validar as avaliações de Desempenho relevante e Desempenho inadequado, bem como proceder ao reconhecimento do Desempenho excelente;
+d) Garantir o rigor e a diferenciação de desempenhos, cabendo-lhe validar as avaliações de Desempenho inadequado, bem como proceder ao reconhecimento de Desempenho excelente;
 
 e) Emitir parecer sobre os pedidos de apreciação das propostas de avaliação dos dirigentes intermédios avaliados;
 
-f) Exercer as demais competências que, por lei ou regulamento, lhe sejam cometidas.
+f) Exercer as demais competências que, por lei ou regulamento, lhe sejam cometidas;
+
+g) Garantir, no início de cada ciclo de avaliação, o cumprimento da contratualização dos parâmetros de avaliação e das orientações a que se refere a alínea b);
+
+h) Atribuir, nos casos de não validação das avaliações de desempenho de inadequado, classificação final quantitativa com a correspondente menção qualitativa, nos termos previstos no n.º 6 do artigo 50.º
 
 2 - O conselho é presidido pelo dirigente máximo designado para o efeito pelo respectivo membro do Governo Regional e integra o responsável pela gestão dos recursos humanos e demais dirigentes máximos do departamento, assim como o chefe de gabinete quando tenha competências delegadas em matéria de pessoal.
 
 3 - O regulamento de funcionamento do conselho deve ser elaborado por cada departamento.
 
 4 - O Conselho coordenador da avaliação tem composição restrita a dirigentes superiores e ao responsável pela gestão de recursos humanos, quando o exercício das suas competências incidir sobre o desempenho de dirigentes intermédios e, no caso de se tratar do exercício da competência referida na alínea e) do n.º 1, aplica-se, com as devidas adaptações, o disposto nos n.os 3 e seguintes do artigo 69.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 15/2025/A - Diário da República n.º 78/2025, Série I de 2025-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953), em vigor a partir de 2025-04-23, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01

@@ -10,7 +10,7 @@ b) «Competências» que visam avaliar os conhecimentos, capacidades técnicas e
 
 3 - A avaliação a efetuar nos termos do número anterior apenas é admissível no caso de estarem cumulativamente reunidas as seguintes condições:
 
-a) Se trate de trabalhadores a quem, no recrutamento para a respetiva carreira, é exigida habilitação literária ao nível da escolaridade obrigatória ou conferente de diploma do 12.º ano do ensino secundário;
+a) Se trate de trabalhadores inseridos em carreiras de grau de complexidade 1 e 2, nos termos definidos no artigo 86.º da LTFP;
 
 b) Se trate de trabalhadores a desenvolver atividades ou tarefas caracterizadas maioritariamente como de rotina, com carácter de permanência, padronizadas, previamente determinadas e executivas.
 
@@ -18,12 +18,16 @@ b) Se trate de trabalhadores a desenvolver atividades ou tarefas caracterizadas 
 
 5 - Na escolha das 'Competências' aplica-se o disposto nos n.os 6 e 7 do artigo 35.º, e no artigo 68.º, sendo, contudo, obrigatória uma competência que sublinhe a capacidade de realização e orientação para resultados.
 
-6 - À avaliação de cada competência ao abrigo do presente artigo aplica-se o disposto no n.º 1 do artigo 49.º
+6 - Sempre que para o exercício das suas funções o trabalhador estiver em contacto profissional regular com outros trabalhadores ou utilizadores, o avaliador deve ter em conta a informação através deles obtida sobre o desempenho, de forma escrita, como contributo para a avaliação, devendo registá-la no processo de avaliação e refleti-la na avaliação das competências.
 
-7 - A cada competência pode ser atribuída ponderação diversa por forma a destacar a respetiva importância no exercício de funções e assegurar a diferenciação de desempenhos.
+7 - À avaliação de cada competência ao abrigo do presente artigo aplica-se o disposto no n.º 1 do artigo 49.º
 
-8 - A avaliação final é a média aritmética simples ou ponderada das pontuações atribuídas às competências escolhidas para cada trabalhador.
+8 - A cada competência pode ser atribuída ponderação diversa por forma a destacar a respetiva importância no exercício de funções e assegurar a diferenciação de desempenhos.
 
-9 - É aplicável à avaliação realizada ao abrigo do presente artigo, com as necessárias adaptações, o disposto nos Títulos IV e V.
+9 - (Revogado.)
+
+10 - A avaliação final é a média aritmética simples ou ponderada das pontuações atribuídas às competências escolhidas para cada trabalhador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 15/2025/A - Diário da República n.º 78/2025, Série I de 2025-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953), em vigor a partir de 2025-04-23, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 26/2015/A - Diário da República n.º 250/2015, Série I de 2015-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281), em vigor a partir de 2015-12-24, produz efeitos a partir de 2015-01-01

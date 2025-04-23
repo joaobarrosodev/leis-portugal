@@ -23,3 +23,5 @@ b) Se trate de trabalhadores a desenvolver actividades ou tarefas caracterizadas
 9 - A avaliação final é a média aritmética simples ou ponderada das pontuações atribuídas às competências escolhidas para cada trabalhador.
 
 10 - No regime transitório aplica-se, com as necessárias adaptações, o disposto nos títulos iv e v.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 15/2025/A - Diário da República n.º 78/2025, Série I de 2025-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953), em vigor a partir de 2025-04-23, produz efeitos a partir de 2025-01-01

@@ -122,6 +122,10 @@
 
 [Artigo 42.º — Requisitos funcionais para avaliação](artigo-0042.md)
 
+[Artigo 42.º-A — Requisitos funcionais para avaliação no ano de ingresso na Administração Pública ou integração em carreira diferente](artigo-0042-a.md)
+
+[Artigo 42.º-B — Sucessão de avaliadores](artigo-0042-b.md)
+
 [Artigo 43.º — Ponderação curricular](artigo-0043.md)
 
 [Artigo 44.º — Publicidade](artigo-0044.md)
@@ -129,6 +133,8 @@
 #### Secção II — Metodologia de avaliação
 
 [Artigo 45.º — Parâmetros de avaliação](artigo-0045.md)
+
+[Artigo 45.º-A — Contratualização dos parâmetros](artigo-0045-a.md)
 
 [Artigo 46.º — Resultados](artigo-0046.md)
 
@@ -152,7 +158,7 @@
 
 ### Capítulo II — Intervenientes no processo de avaliação
 
-[Artigo 55.º — Sujeitos](artigo-0055.md)
+[Artigo 55.º — Intervenientes](artigo-0055.md)
 
 [Artigo 56.º — Avaliador](artigo-0056.md)
 
@@ -175,6 +181,8 @@
 [Artigo 64.º — Harmonização de propostas de avaliação](artigo-0064.md)
 
 [Artigo 65.º — Reunião de avaliação](artigo-0065.md)
+
+[Artigo 65.º-A — Controlo do cumprimento da contratualização dos parâmetros de avaliação](artigo-0065-a.md)
 
 [Artigo 66.º — Contratualização dos parâmetros](artigo-0066.md)
 
@@ -200,7 +208,7 @@
 
 [Artigo 76.º — Gestão e acompanhamento do SIADAPRA 3](artigo-0076.md)
 
-[Artigo 77.º — Publicitação de resultados](artigo-0077.md)
+[Artigo 77.º — Publicitação](artigo-0077.md)
 
 [Artigo 78.º — Acções de controlo](artigo-0078.md)
 

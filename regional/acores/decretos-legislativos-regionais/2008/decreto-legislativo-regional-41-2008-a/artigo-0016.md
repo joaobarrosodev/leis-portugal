@@ -11,3 +11,5 @@
 5 - O disposto nos números anteriores é igualmente aplicável a serviços centrais que desenvolvem o mesmo tipo de actividades, fornecem o mesmo tipo de bens ou prestam o mesmo tipo de serviços dos que são assegurados por unidades homogéneas.
 
 6 - No caso de as unidades homogéneas constituírem serviços periféricos de departamentos governamentais, compete ao serviço com atribuições em matéria de planeamento, estratégia e avaliação assegurar o cumprimento do disposto no presente artigo.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 15/2025/A - Diário da República n.º 78/2025, Série I de 2025-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953), em vigor a partir de 2025-04-23, produz efeitos a partir de 2025-01-01
