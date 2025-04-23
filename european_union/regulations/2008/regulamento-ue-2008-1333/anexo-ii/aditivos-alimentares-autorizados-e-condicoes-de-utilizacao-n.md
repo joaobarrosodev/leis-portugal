@@ -521,7 +521,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/7f5fa548-4639-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -623,16 +623,17 @@
 | E 445 | Ésteres de glicerol de colofónia | 50 |  | Unicamente no tratamento da superfície de citrinos |  |
 | [▼M25](http://publications.europa.eu/resource/celex/32013R0510) |  |  |  |  |  |
 | E 464 | Hidroxipropilmetilcelulose | 10 |  | Unicamente para citrinos, melões e romãs, a fim de: — repetir todos ou alguns elementos informativos obrigatórios exigidos pela legislação da União e/ou pelo direito nacional, — e/ou — indicar voluntariamente a marca comercial, método de produção, o código PLU, o código QR e/ou o código de barras Período de aplicação: A partir de 24 de junho de 2013. |  |
-| [▼M85](http://publications.europa.eu/resource/celex/32019R0801) |  |  |  |  |  |
-| E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, ananases, bananas, papaias, mangas, abacates e romãs |  |
+| [▼M118](http://publications.europa.eu/resource/celex/32025R0651) |  |  |  |  |  |
+| E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, ananases, bananas, papaias, mangas, abacates, romãs, maracujás, quivis e mandiocas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) | Unicamente no tratamento da superfície de frutos frescos |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, bananas, mangas, abacates e romãs e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às bananas, mangas, abacates e romãs: A partir de 25 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 902 | Cera de candelilha | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, maçãs, peras, pêssegos e ananases e como agente de revestimento em frutos de casca rija |  |
+| [▼M118](http://publications.europa.eu/resource/celex/32025R0651) |  |  |  |  |  |
+| E 903 | Cera de carnaúba | 200 |  | Unicamente no tratamento da superfície de citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates, papaias e mandiocas e como agente de revestimento em frutos de casca rija |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
-| E 903 | Cera de carnaúba | 200 |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
 | E 904 | Goma laca | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: citrinos, melões, maçãs, peras, pêssegos, ananases, romãs, mangas, abacates e papaias e como agente de revestimento em frutos de casca rija Período de aplicação no que respeita às romãs, mangas, abacates e papaias: A partir de 25 de dezembro de 2012 |  |
 | E 905 | Cera microcristalina | *quantum satis* |  | Unicamente no tratamento da superfície de frutos: melões, papaias, mangas, abacates e ananases Período de aplicação no que respeita a ananases: A partir de 25 de dezembro de 2012 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32014R0957) ————— |  |  |  |  |  |
@@ -3976,7 +3977,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013** |  |  |  |  |
-| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/641d2c89-b71e-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0039) e das respetivas medidas de execução |  |  |  |  |  |
+| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/7f5fa548-4639-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#E0039) e das respetivas medidas de execução |  |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
