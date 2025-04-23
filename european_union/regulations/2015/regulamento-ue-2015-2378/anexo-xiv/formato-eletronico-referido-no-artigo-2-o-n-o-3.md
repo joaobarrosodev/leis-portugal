@@ -1,6 +1,6 @@
 ### Formato eletrónico referido no artigo 2.º, n.º 3
 
-O formato eletrónico para a troca automática de informações obrigatória prevista no artigo 8.º-AC, n.º 2, da Diretiva 2011/16/UE é conforme à estrutura em árvore que se segue e contém os seguintes elementos e atributos ([^9^](http://publications.europa.eu/resource/cellar/6bd2be06-9139-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0009)):
+O formato eletrónico para a troca automática de informações obrigatória prevista no artigo 8.º-AC, n.º 2, da Diretiva 2011/16/UE é conforme à estrutura em árvore que se segue e contém os seguintes elementos e atributos ([^9^](http://publications.europa.eu/resource/cellar/2be2a4f3-2a96-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0009)):
 
 *<?xml version="1.0" encoding="UTF-8"?>*
 

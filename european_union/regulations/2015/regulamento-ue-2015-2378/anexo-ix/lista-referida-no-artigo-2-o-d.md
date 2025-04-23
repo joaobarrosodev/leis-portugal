@@ -46,7 +46,7 @@ Os dados estatísticos necessários para todas as formas de cooperação adminis
 
 — Número de trocas espontâneas recebidas,
 
-— Parte B: Estatísticas sobre outras formas de cooperação administrativa
+— Parte B: Estatísticas por Estado-Membro sobre outras formas de cooperação administrativa
 
 — sobre a presença nos serviços administrativos e a participação em inquéritos administrativos (artigo 11.º da Diretiva 2011/16/UE)
 
@@ -59,6 +59,12 @@ Os dados estatísticos necessários para todas as formas de cooperação adminis
 — Número de controlos simultâneos que o Estado-Membro tenha iniciado,
 
 — Número de controlos simultâneos em que o Estado-Membro tenha participado,
+
+— sobre auditorias conjuntas (artigo 12.º-A da Diretiva 2011/16/UE)
+
+— Número de auditorias conjuntas que o Estado-Membro tenha iniciado,
+
+— Número de auditorias conjuntas em que o Estado-Membro tenha participado,
 
 — sobre pedidos de notificação (artigo 13.º da Diretiva 2011/16/UE)
 

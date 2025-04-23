@@ -13,3 +13,5 @@ A lista dos dados estatísticos necessários para a troca automática de informa
 2. Antes de 1 de abril de cada ano, os Estados-Membros devem comunicar à Comissão, por via eletrónica, os dados estatísticos sobre todas as formas de cooperação administrativa, além da troca automática de informações obrigatória, em conformidade com a lista constante do anexo IX, no que respeita ao ano civil anterior.
 
 3. Antes de 1 de novembro de cada ano, os Estados-Membros devem comunicar à Comissão, por via eletrónica, os dados estatísticos sobre a troca automática de informações obrigatória em conformidade com a lista estabelecida nos anexo X, anexo XI e anexo XII.
+
+4. Antes de 1 de abril de cada ano, os Estados-Membros devem comunicar à Comissão, por via eletrónica, os dados estatísticos sobre a troca automática de informações obrigatória em conformidade com a lista estabelecida no anexo XV.
