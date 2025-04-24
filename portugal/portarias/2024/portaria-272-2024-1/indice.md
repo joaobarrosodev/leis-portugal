@@ -90,7 +90,11 @@
 
 [Artigo 37.º — Contributo para o desempenho do PEPAC Portugal](artigo-0037.md)
 
+[Artigo 37.º-A — Disposição transitória](artigo-0037-a.md)
+
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Raças autóctones e raças não autóctones](anexo-i/anexo.md)
 

@@ -49,7 +49,7 @@
 | Contraste lanar (T) | Ovina. | Por animal | 100 | 80 | 60 |
 | Contraste de postura (T) | Avícola | Por bando | 100 | 80 | – |
 | Recolha de informação e estudo sobre a carcaça, carne, leite e ovos (caract. físico-químicas e organoléticas) | Todas as espécies | Por raça e trienal | 100 | 100 | – |
-| Registos de paternidade provenientes das Inseminações artificiais | Bovina | Por animal | 100 | 100 | 100 |
+| Registos das inseminações artificiais | Bovina | Por animal | 100 | 100 | 100 |
 | Avaliação genética/genómica e divulgação dos resultados (T) | Todas as espécies excluindo avícola | Por raça e por ano | 100 | 100 | 70 |
 | Genotipagem para características de interesse e indesejáveis (T) | Todas as espécies | Por genotipagem | 100 | 80 | 70 |
 | Testes genómicos com chips de alta densidade (T) | Todas as espécies | Por teste (limitado a 96/raça ou 1.5 % fêmeas no LA) | 100 | 100 | 100 |
@@ -58,3 +58,5 @@
 (**) O objetivo é apoiar um núcleo de conservação por raça
 (a) Raças bovinas não autóctones elegíveis: Charolesa, Limousine, Salers, Aberdeen Angus, Simmental Fleckvieh e Wagyu.
 (T) Ações que podem ser financiadas em região diferente daquela onde está sedeado o livro genealógico ou registo fundador, pelo programa de desenvolvimento rural que abrange essa região.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 203/2025/1 - Diário da República n.º 79/2025, Série I de 2025-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/203-2025-915820788), em vigor a partir de 2025-04-24, produz efeitos a partir de 2025-01-01

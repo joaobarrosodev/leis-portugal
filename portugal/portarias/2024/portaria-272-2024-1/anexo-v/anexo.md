@@ -32,3 +32,5 @@ Ações de melhoramento genético que incluam variedades locais ou autóctones e
 | Inscrição de variedades nos Catálogos Nacionais de Variedades | HortícolasLeguminosas-grãoCereaisForrageiras e pratensesAromáticas e medicinais | 1 |
 |  | FruteirasOliveira | 1 |
 |  | Videira | 1 clone |
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 203/2025/1 - Diário da República n.º 79/2025, Série I de 2025-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/203-2025-915820788), em vigor a partir de 2025-04-24, produz efeitos a partir de 2025-01-01
