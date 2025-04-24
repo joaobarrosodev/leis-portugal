@@ -126,7 +126,7 @@ iv) (Revogada.)
 
 d) Sem prejuízo da aplicação das percentagens máximas referidas nas alíneas anteriores, os conselhos de administração podem autorizar o pagamento até 45 % do valor do GDH às equipas por produção adicional interna, dos serviços que não cumpram os requisitos estabelecidos nas alíneas a), b) e c);
 
-e) Podem ainda os conselhos de administração autorizar quaisquer outras percentagens que venham a ser propostas pelos diretores de serviço para procedimentos que, pela sua natureza ou número a realizar, sejam consideradas adequadas, desde que não ultrapassem o limite máximo referido no número anterior.
+e) Podem ainda os conselhos de administração autorizar quaisquer outras percentagens que venham a ser propostas pelos diretores de serviço para procedimentos que, pela sua natureza ou número a realizar, sejam consideradas adequadas, desde que não ultrapassem o limite máximo referido na alínea anterior.
 
 11 - O valor a pagar às equipas por produção adicional interna de MCDT pode variar entre 35 % e 55 %, conforme estabelecido no regulamento aprovado pelo conselho de administração para:
 
@@ -152,4 +152,8 @@ c) MCDT sem preço na coluna ‘Preço (euros)’ que geram GDH de ambulatório:
 
 19 - [...]
 
-20 - Para efeitos de cirurgia oncológica realizada nos institutos portugueses de oncologia (IPO), as percentagens máximas referidas nos n.<sup>os</sup> 6, 7, 8, 10, 11 e 13 do presente artigo podem ser majoradas, pelo órgão máximo de gestão da instituição, até 10 %.»
+20 - [...]
+
+21 - Para efeitos de cirurgia oncológica realizada nos institutos portugueses de oncologia (IPO), as percentagens máximas referidas nos n.os 6, 7, 8, 10, 11 e 13 do presente artigo podem ser majoradas, pelo órgão máximo de gestão da instituição, até 10 %.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 19/2025/1 - Diário da República n.º 72/2025, Série I de 2025-04-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2025-914713265), produz efeitos a partir de 2024-09-19

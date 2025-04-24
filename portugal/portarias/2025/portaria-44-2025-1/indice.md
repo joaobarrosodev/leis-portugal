@@ -7,3 +7,5 @@
 [Artigo 2.º — Alteração ao anexo ii da Portaria n.º 207/2017, de 11 de julho](artigo-0002.md)
 
 [Artigo 3.º — Entrada em vigor e produção de efeitos](artigo-0003.md)
+
+[Assinatura](assinatura.md)
