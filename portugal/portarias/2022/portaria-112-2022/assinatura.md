@@ -1,0 +1,1 @@
+O Ministro de Estado, da Economia e da Transição Digital, Pedro Gramaxo de Carvalho Siza Vieira, em 4 de março de 2022. - O Ministro do Ambiente e da Ação Climática, João Pedro Soeiro de Matos Fernandes, em 8 de março de 2022.

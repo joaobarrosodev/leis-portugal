@@ -6,6 +6,8 @@ a) Cumprir os termos técnicos a definir pelo GGS;
 
 b) Observar uma taxa de disponibilidade mínima de 90 % em cada ano.
 
-2 - Os clientes eletrointensivos devem instalar um relé de deslastre por frequência, cujos ajustes são determinados pelo GGS, constituindo um escalão de deslastre prévio ao estabelecido para o resto dos consumidores.
+2 - (Revogado.)
 
-3 - A instalação do relé de deslastre por frequência deve ser efetuada por forma a evitar a perda de geração para instalações consumidoras que tenham associada uma instalação de cogeração ou uma unidade de produção para autoconsumo.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 203-A/2025/1 - Diário da República n.º 80/2025, Suplemento, Série I de 2025-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/203-a-2025-916205897), em vigor a partir de 2025-04-25

@@ -24,6 +24,8 @@
 
 [Artigo 8.º — Gestão de energia](artigo-0008.md)
 
+[Artigo 8.º-A — Auditorias energéticas e sistemas de gestão de energia](artigo-0008-a.md)
+
 ### Capítulo IV — Medidas de apoio aos clientes eletrointensivos
 
 #### Secção I — Encargos
@@ -38,13 +40,13 @@
 
 [Artigo 12.º — Modalidade de cobertura](artigo-0012.md)
 
-[Artigo 13.º — Responsabilidades do Gestor](artigo-0013.md)
+[Artigo 13.º — Responsabilidades](artigo-0013.md)
 
 [Artigo 14.º — Exclusão geral de responsabilidade](artigo-0014.md)
 
 [Artigo 15.º — Obrigação de confidencialidade](artigo-0015.md)
 
-[Artigo 16.º — Indemnização e sub-rogação nos créditos indemnizados](artigo-0016.md)
+[Artigo 16.º — Pagamento](artigo-0016.md)
 
 [Artigo 17.º — Remuneração do Gestor](artigo-0017.md)
 
@@ -52,6 +54,10 @@
 
 [Artigo 18.º — Relatório de monitorização](artigo-0018.md)
 
+[Artigo 18.º-A — (Revisão dos requisitos de elegibilidade)](artigo-0018-a.md)
+
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 1 do artigo 3.º)](anexo/anexo.md)
