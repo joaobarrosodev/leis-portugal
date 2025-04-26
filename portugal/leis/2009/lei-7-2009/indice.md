@@ -716,6 +716,8 @@
 
 [Artigo 252.º-A — Falta para acompanhamento de grávida que se desloque a unidade hospitalar localizada fora da ilha de residência para realização de parto](anexo/artigo-0252-a.md)
 
+[Artigo 252.º-B — Falta por dores incapacitantes provocadas por endometriose ou por adenomiose](anexo/artigo-0252-b.md)
+
 [Artigo 253.º — Comunicação de ausência](anexo/artigo-0253.md)
 
 [Artigo 254.º — Prova de motivo justificativo de falta](anexo/artigo-0254.md)

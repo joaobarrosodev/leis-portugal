@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-01-01 | Lei n.º 83/2021 |
 | 2022-01-04 | Lei n.º 1/2022 |
 | 2023-04-04 | Lei n.º 13/2023 |
+| 2025-04-26 | Lei n.º 32/2025 |

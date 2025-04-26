@@ -8,12 +8,14 @@ b) Situação, estrutura e provável evolução do emprego na empresa ou no esta
 
 c) Decisão susceptível de desencadear mudança substancial na organização do trabalho ou nos contratos de trabalho;
 
-d) Parâmetros, os critérios, as regras e as instruções em que se baseiam os algoritmos ou outros sistemas de inteligência artificial que afetam a tomada de decisões sobre o acesso e a manutenção do emprego, assim como condições de trabalho, incluindo a elaboração de perfis e o controlo da atividade profissional.
+d) Parâmetros, critérios, regras e instruções em que se baseiam os algoritmos ou outros sistemas de inteligência artificial que afetam a tomada de decisões sobre o acesso e a manutenção do emprego, assim como condições de trabalho, incluindo a elaboração de perfis e o controlo da atividade profissional.
 
 2 - É aplicável à informação e consulta de delegados sindicais o disposto nos n.os 1, 2, 4, 5, 6 e 7 do artigo 427.º
 
 3 - O disposto no presente artigo não é aplicável a microempresa ou a pequena empresa.
 
 4 - Constitui contraordenação grave a violação do disposto no n.º 1.
+
+> Retificado pelo/a [Declaração de Retificação n.º 13/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2023-213650804), produz efeitos a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01

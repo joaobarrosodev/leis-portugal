@@ -26,13 +26,15 @@ b) 15 dias em caso de contrato a termo certo com duração inferior a seis meses
 
 5 - O período experimental previsto na subalínea iii) da alínea b) do n.º 1 é reduzido ou excluído consoante a duração de anterior contrato de trabalho a termo, celebrado com empregador diferente, tenha sido igual ou superior a 90 dias.
 
-6 - O período experimental é reduzido consoante a duração do estágio profissional com avaliação positiva, para a mesma atividade e empregador diferente, tenha sido igual ou superior a 90 dias, nos últimos 12 meses.
+6 - O período experimental é reduzido ou excluído consoante a duração do estágio profissional com avaliação positiva, para a mesma atividade e empregador diferente, tenha sido igual ou superior a 90 dias, nos últimos 12 meses.
 
 7 - A duração do período experimental pode ser reduzida por instrumento de regulamentação colectiva de trabalho ou por acordo escrito entre partes.
 
 8 - A antiguidade do trabalhador conta-se desde o início do período experimental.
 
 > Nota: [Decreto Legislativo Regional n.º 23/2021/A - Diário da República n.º 141/2021, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2021-168043800) Consulte o Decreto Legislativo Regional n.º 23/2021/A, de 22 de julho, que altera e republica o Decreto Legislativo Regional n.º 19/2006/A, de 2 de junho (adapta à Região Autónoma dos Açores o Código do Trabalho e a respetiva regulamentação)
+
+> Retificado pelo/a [Declaração de Retificação n.º 13/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2023-213650804), produz efeitos a partir de 2023-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2023 - Diário da República n.º 66/2023, Série I de 2023-04-03](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), em vigor a partir de 2023-05-01
 
