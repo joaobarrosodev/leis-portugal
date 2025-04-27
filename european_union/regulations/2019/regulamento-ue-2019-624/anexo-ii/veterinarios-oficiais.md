@@ -4,7 +4,7 @@
 
 2. As autoridades competentes devem tomar as disposições necessárias para a realização da prova destinada aos candidatos à nomeação como veterinário oficial.
 
-3. A prova deve demonstrar os conhecimentos sobre as seguintes matérias, especificamente relacionadas com as tarefas de veterinário oficial, na medida do necessário em função da experiência e das qualificações do veterinário, evitando a duplicação de provas sobre os conhecimentos e aptidões exigidos aos veterinários em conformidade com o artigo 38.º, n.º 3, da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c3f546d9-7b8d-11ed-9887-01aa75ed71a1.0010.02/DOC_1#E0008)):
+3. A prova deve demonstrar os conhecimentos sobre as seguintes matérias, especificamente relacionadas com as tarefas de veterinário oficial, na medida do necessário em função da experiência e das qualificações do veterinário, evitando a duplicação de provas sobre os conhecimentos e aptidões exigidos aos veterinários em conformidade com o artigo 38.º, n.º 3, da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/6e93b19d-35de-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0009)):
 
 a) Legislação nacional e da União sobre saúde humana, segurança dos alimentos, saúde e bem-estar dos animais e substâncias farmacêuticas;
 

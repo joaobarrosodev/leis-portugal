@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Matadouro», um matadouro na aceção do anexo I, ponto 1.16, do Regulamento (CE) n.º 853/2004;
 
-2) «Exploração de proveniência», a última exploração em que os animais foram criados. No caso dos cervídeos semidomesticados, tal como definidos no anexo I, ponto 2, alínea q), do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c3f546d9-7b8d-11ed-9887-01aa75ed71a1.0010.02/DOC_1#E0001)), inclui zonas de agrupamento destinadas à seleção de animais para abate;
+2) «Exploração de proveniência», a última exploração em que os animais foram criados. No caso dos cervídeos semidomesticados, tal como definidos no anexo I, ponto 2, alínea q), do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6e93b19d-35de-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0001)), inclui zonas de agrupamento destinadas à seleção de animais para abate;
 
 3) «Zona de produção», uma zona de produção na aceção do anexo I, ponto 2.5, do Regulamento (CE) n.º 853/2004;
 
@@ -12,7 +12,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 5) «Pessoal designado pelas autoridades competentes», as pessoas, que não o auxiliar oficial e o veterinário oficial, que estejam qualificadas nos termos do presente regulamento para assumir tais funções nas salas de desmancha e a quem as autoridades competentes atribuem a execução de ações específicas;
 
-6) «Análise dos riscos», a análise dos riscos na aceção do artigo 3.º, ponto 10, do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c3f546d9-7b8d-11ed-9887-01aa75ed71a1.0010.02/DOC_1#E0002));
+6) «Análise dos riscos», a análise dos riscos na aceção do artigo 3.º, ponto 10, do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6e93b19d-35de-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 7) «Sala de desmancha», uma sala de desmancha na aceção do anexo I, ponto 1.17, do Regulamento (CE) n.º 853/2004;
 

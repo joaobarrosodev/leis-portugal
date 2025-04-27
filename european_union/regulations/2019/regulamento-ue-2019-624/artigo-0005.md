@@ -42,4 +42,4 @@ Caso os animais não sejam abatidos no prazo de três dias, ou 28 dias nos casos
 
 a) Se os animais não tiverem sido expedidos da exploração de proveniência para o matadouro, deve ser efetuada uma inspeção *ante mortem* adicional e emitido um novo certificado sanitário;
 
-b) Se os animais já estiverem a caminho do matadouro ou já se encontrarem no matadouro, o abate pode ser autorizado assim que tiver sido apreciado o motivo do atraso, desde que os animais sejam submetidos a uma inspeção *ante mortem* adicional em conformidade com o artigo 11.º do Regulamento de Execução (UE) 2019/627 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/c3f546d9-7b8d-11ed-9887-01aa75ed71a1.0010.02/DOC_1#E0005)).
+b) Se os animais já estiverem a caminho do matadouro ou já se encontrarem no matadouro, o abate pode ser autorizado assim que tiver sido apreciado o motivo do atraso, desde que os animais sejam submetidos a uma inspeção *ante mortem* adicional em conformidade com o artigo 11.º do Regulamento de Execução (UE) 2019/627 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/6e93b19d-35de-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0006)).

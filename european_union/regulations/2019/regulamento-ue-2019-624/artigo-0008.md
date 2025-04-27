@@ -2,15 +2,15 @@
 
 A inspeção *post mortem* deve ser realizada pelo veterinário oficial nos seguintes casos:
 
-a) Animais que sejam objeto de um abate de emergência, tal como referido no anexo III, secção I, capítulo VI, do Regulamento (CE) n.º 853/2004;
+a) Animais que sejam submetidos ao abate de emergência referido no anexo III, secção I, capítulo VI, do Regulamento (CE) n.º 853/2004;
 
 b) Animais de que se suspeite sofrerem de uma doença ou afeção que possa ter consequências negativas para a saúde humana;
 
-c) Bovinos provenientes de efetivos que não tenham sido declarados oficialmente indemnes de tuberculose;
+c) Bovinos provenientes de estabelecimentos definidos no artigo 4.º, ponto 27), do Regulamento (UE) 2016/429, aos quais não foi concedido o estatuto de «indemne de infeção pelo complexo *Mycobacterium tuberculosis*» (*M. bovis*, *M. caprae* e *M. tuberculosis*), tal como estabelecido no anexo IV, parte II, capítulo 1, secções 1 e 2, do Regulamento Delegado(UE) 2020/689;
 
-d) Bovinos, ovinos e caprinos provenientes de efetivos que não tenham sido declarados oficialmente indemnes de brucelose;
+d) Bovinos, ovinos ou caprinos provenientes de estabelecimentos definidos no artigo 4.º, ponto 27), do Regulamento (UE) 2016/429, aos quais não foi concedido o estatuto de «indemne de infeção por *Brucella abortus*, *B. melitensis* e *B. suis* sem vacinação», tal como estabelecido no anexo IV, parte I, capítulo 1, secções 1 e 2, do Regulamento Delegado (UE) 2020/689;
 
-e) Surto de doenças dos animais para as quais foram estabelecidas normas de saúde animal na legislação da União. Esta disposição diz respeito aos animais sensíveis à doença em questão provenientes de uma região específica, na aceção do artigo 2.º, n.º 2, alínea p), da Diretiva 64/432/CEE;
+e) Animais provenientes de uma zona submetida a restrições referida no artigo 126.º, n.º 1, alínea b), subalínea iii), do Regulamento (UE) 2016/429 e sujeitos a restrições nessa zona;
 
 f) Sempre que sejam necessários controlos mais rigorosos para ter em conta doenças emergentes ou doenças específicas constantes das listas da Organização Mundial da Saúde Animal;
 
