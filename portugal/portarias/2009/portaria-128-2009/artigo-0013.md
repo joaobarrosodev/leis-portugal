@@ -22,6 +22,8 @@ b) 20% do IAS a cargo da entidade promotora e o restante pelo IEFP, I. P., no ca
 
 7 - A comparticipação financeira do IEFP, I. P., prevista nos números anteriores pode ser substituída, mediante despacho do membro do Governo responsável pela área do emprego, por uma forma de comparticipação baseada na modalidade de custos unitários, por mês e por beneficiário.
 
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 118/2025/1 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451), em vigor a partir de 2025-04-29
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 20-B/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-b-2014-398490), em vigor a partir de 2014-01-31
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 378-H/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/378-h-2013-164429), em vigor a partir de 2014-01-30

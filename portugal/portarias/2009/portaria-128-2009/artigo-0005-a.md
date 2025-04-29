@@ -26,6 +26,8 @@ a) Pela frequência de estágio profissional, formação profissional ou outra m
 
 b) Pela existência de registos de remunerações na segurança social por períodos não superiores a 15 dias, desde que no total não excedam 70 dias.
 
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 118/2025/1 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451), em vigor a partir de 2025-04-29
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 136/2022 - Diário da República n.º 66/2022, Série I de 2022-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/136-2022-181532140), em vigor a partir de 2022-04-05, produz efeitos a partir de 2022-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 20-B/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-b-2014-398490), em vigor a partir de 2014-01-31
