@@ -29,3 +29,7 @@
 14 - Sem prejuízo de impugnação administrativa ou judicial, as decisões do INAC, I. P., são juridicamente vinculativas e produzem efeitos imediatos.
 
 15 - A perda de receita pelo adiamento da entrada em vigor da taxa sob reclamação, ou o excesso cobrado decorrente de decisão do INAC, I. P., tomada nos termos do n.º 11, deve ser tido em conta nos ajustamentos tarifários que venham a ocorrer posteriormente à decisão definitiva do INAC, I. P., ou à decisão judicial transitada em julgado.
+
+16 - Sem prejuízo do disposto no número anterior, a perda de receita decorrente da entrada em vigor da taxa de segurança em momento posterior à decisão final sobre as taxas reguladas por motivos não imputáveis à concessionária, ou o excesso cobrado, deve ser tido em conta nos ajustamentos tarifários que venham a ocorrer posteriormente à entrada em vigor da taxa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2025-913048490), em vigor a partir de 2025-04-30

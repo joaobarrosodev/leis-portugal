@@ -16,8 +16,14 @@ f) À implantação de traçados, ocupação de terrenos e constituição de ser
 
 g) À elaboração e aplicação de normas regulamentares no âmbito da atividade concessionada, designadamente em matéria de segurança, ambiente e acesso e utilização dos serviços englobados nas atividades e serviços aeroportuários;
 
-h) À execução coerciva das suas decisões de autoridade.
+h) À execução coerciva das suas decisões de autoridade;
+
+i) À remoção de aeronaves estacionadas nos aeroportos concessionados, nos termos do artigo 7.º-D;
+
+j) À declaração de abandono e perda a favor do Estado de aeronaves estacionadas abusivamente nos aeroportos concessionados, nos termos do artigo 7.º-E.
 
 2 - A expropriação de bens e direitos necessários ao exercício das atividades concessionadas prevista na alínea d) do número anterior é de utilidade pública e tem caráter urgente.
 
 3 - São, igualmente, de utilidade pública a constituição de todas as servidões e áreas de proteção e demais medidas de restrição da ocupação e uso dos solos, previstas nas alíneas e) e f) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2025-913048490), em vigor a partir de 2025-04-30

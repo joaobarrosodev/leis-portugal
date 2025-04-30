@@ -20,6 +20,16 @@
 
 [Artigo 7.º — Poderes e prerrogativas de autoridade da concessionária](artigo-0007.md)
 
+[Artigo 7.º-A — Aeronaves estacionadas abusivamente em infraestruturas aeroportuárias](artigo-0007-a.md)
+
+[Artigo 7.º-B — Notificação do proprietário](artigo-0007-b.md)
+
+[Artigo 7.º-C — Hipoteca e penhora](artigo-0007-c.md)
+
+[Artigo 7.º-D — Remoção de aeronaves estacionadas nas infraestruturas aeroportuárias](artigo-0007-d.md)
+
+[Artigo 7.º-E — Declaração de abandono](artigo-0007-e.md)
+
 [Artigo 8.º — Utilização e acesso às Salas VIP dos aeroportos públicos nacionais](artigo-0008.md)
 
 [Artigo 9.º — Regime da concessão de serviço público](artigo-0009.md)

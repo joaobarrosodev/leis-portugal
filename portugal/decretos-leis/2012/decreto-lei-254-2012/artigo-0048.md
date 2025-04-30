@@ -12,8 +12,10 @@ a) As crianças com menos de 2 anos;
 
 b) Os passageiros em trânsito direto;
 
-c) Os passageiros em transferência nos aeroportos de Santa Maria, Ponta Delgada, Horta e Flores, que tenham como destino final uma das restantes ilhas do Arquipélago dos Açores;
+c) Os passageiros em transferência nos aeroportos ou aeródromos das Regiões Autónomas dos Açores e da Madeira sujeitos a taxa de segurança, que tenham como destino final uma outra ilha da respetiva Região Autónoma;
 
 d) Os passageiros que, incluídos em missões oficiais, embarquem em aeronaves ao serviço privativo do Estado Português ou de Estado estrangeiro, em regime de reciprocidade.
 
 5 - As entidades gestoras aeroportuárias podem exigir prova das condições justificativas do direito às reduções e isenções referidas no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2025-913048490), em vigor a partir de 2025-04-30

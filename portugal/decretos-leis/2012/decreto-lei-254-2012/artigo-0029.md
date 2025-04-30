@@ -10,7 +10,7 @@ a) As crianças com menos de 2 anos;
 
 b) Os passageiros em trânsito direto;
 
-c) Os passageiros em transferência nos aeroportos de Santa Maria, Ponta Delgada, Horta e Flores, que tenham como destino final uma das restantes ilhas do Arquipélago dos Açores;
+c) Os passageiros em transferência nos aeroportos ou aeródromos das Regiões Autónomas dos Açores e da Madeira sujeitos a taxa de serviço a passageiros, que tenham como destino final uma outra ilha da respetiva Região Autónoma;
 
 d) Os passageiros de aeronaves que, por motivo de ordem técnica, meteorológica ou contingência similar, sejam forçados a regressar ao aeroporto ou aeródromo;
 
@@ -21,3 +21,5 @@ e) Os passageiros que embarquem nas aeronaves a que se referem as alíneas a), b
 5 - Sem prejuízo do disposto no n.º 1, pode ser cobrada uma taxa diferente para os passageiros em transferência.
 
 6 - O transportador e o operador devem assegurar o correto preenchimento e entrega dos formulários de tráfego dos respetivos voos, podendo as entidades gestoras aeroportuárias solicitar documentação adicional que comprove o número efetivo de passageiros embarcados, com vista ao apuramento do montante da taxa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2025-913048490), em vigor a partir de 2025-04-30
