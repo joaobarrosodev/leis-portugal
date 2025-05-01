@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-06-26 | REGULAMENTO (UE) 2017/353 |
 | 2018-07-26 | REGULAMENTO (UE) 2018/946 |
 | 2022-01-09 | REGULAMENTO (UE) 2021/2260 |
+| 2025-05-01 | REGULAMENTO (UE) 2023/2844 |

@@ -4,7 +4,9 @@
 
 2. Ao cooperarem nos termos do n.º 1, os órgãos jurisdicionais, ou qualquer pessoa ou organismo designado que atue em seu nome, conforme referido no n.º 1, podem comunicar ou solicitar informações ou assistência diretamente uns aos outros, desde que essa comunicação respeite os direitos processuais das partes no processo e a confidencialidade das informações.
 
-3. A cooperação referida no n.º 1 pode ser assegurada por qualquer meio considerado adequado pelo órgão jurisdicional. Tal cooperação pode, nomeadamente, respeitar:
+3.
+
+[**►M4**](http://publications.europa.eu/resource/celex/32023R2844) A cooperação referida no n.º 1 do presente artigo é assegurada em conformidade com o artigo 3.º do Regulamento (UE) 2023/2844.**◄** Tal cooperação pode, nomeadamente, respeitar:
 
 a) À coordenação para a nomeação dos administradores da insolvência;
 

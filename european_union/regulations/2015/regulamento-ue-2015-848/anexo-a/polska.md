@@ -4,7 +4,7 @@
 
 — Postępowanie o zatwierdzenie układu,
 
-— Postępowanie o zatwierdzenie układu na zgromadzeniu wierzycieli przez osobę fizyczną nieprowadzącą działalności gospodarczej,
+— Postępowanie o zawarcie układu na zgromadzeniu wierzycieli przez osobę fizyczną nieprowadzącą działalności gospodarczej,
 
 — Przyspieszone postępowanie układowe,
 
