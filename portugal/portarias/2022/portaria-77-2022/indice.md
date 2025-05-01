@@ -64,4 +64,6 @@
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Áreas funcionais da Residência de Autonomização e Inclusão](anexo/anexo.md)

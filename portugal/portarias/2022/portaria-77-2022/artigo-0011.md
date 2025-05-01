@@ -13,3 +13,5 @@ d) O montante financeiro assumido no âmbito do protocolo, quando aplicável;
 e) A vigência do protocolo de parceria.
 
 2 - A entidade gestora deve, no prazo de 30 dias, após a celebração do protocolo de parceria, dar conhecimento do mesmo aos serviços competentes do ISS, I. P.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 205/2025/1 - Diário da República n.º 83/2025, Série I de 2025-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/205-2025-916383943), em vigor a partir de 2025-05-01

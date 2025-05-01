@@ -4,17 +4,17 @@ A - Áreas Funcionais
 
 1 - As áreas funcionais da RAI, correspondem aos espaços próprios de uma habitação familiar, de acordo com a legislação em vigor, e podem estar inseridas em apartamento, moradia ou outra tipologia de habitação similar.
 
-2 - A capacidade da RAI é no máximo de 5 pessoas.
+2 - (Revogado.)
 
-3 - As áreas funcionais da RAI devem integrar, pelo menos, os seguintes espaços e compartimentos:
+3 - As áreas funcionais da RAI devem integrar, de acordo com a respetiva tipologia de habitação e as exigências previstas no RGEU, pelo menos, os seguintes espaços e compartimentos:
 
-a) Quartos com uma capacidade para 1 e 2 pessoas, com a área útil mínima de 10m2 e de 16 m2, respetivamente;
+a) Quartos com uma capacidade para 1 e ou 2 pessoas, com a área útil mínima de 10 m2 e de 16 m2, respetivamente, com exceção da tipologia constituída por um espaço único;
 
-b) Duas instalações sanitárias sendo, pelo menos, uma delas completa;
+b) Uma ou mais instalações sanitárias, consoante a tipologia da RAI, de acordo com o definido no ponto C;
 
-c) Sala comum com a área útil mínima de 16,0 m2, constituída por zona de estar e zona de refeições;
+c) Sala comum com a área útil mínima de 16 m2, constituída por zona de estar e zona de refeições, às quais, na tipologia constituída por um espaço único, acresce a zona de dormir;
 
-d) Cozinha ou Kitchenette.
+d) Cozinha ou kitchenette.
 
 4 - Se a RAI se organizar em mais de um nível, deve existir, pelo menos, um percurso que satisfaça o especificado no Capítulo 4 das Normas técnicas para melhoria da acessibilidade das pessoas com mobilidade condicionada entre a porta de entrada/saída e todos os compartimentos que a integram.
 
@@ -24,7 +24,7 @@ d) Cozinha ou Kitchenette.
 
 B - Quartos
 
-1 - Pelo menos um dos quartos deve ser individual.
+1 - (Revogado.)
 
 2 - Nos quartos deve ficar garantida a acessibilidade aos equipamentos móveis.
 
@@ -38,13 +38,13 @@ B - Quartos
 
 C - Instalações sanitárias
 
-1 - Cada apartamento ou moradia deve possuir, pelo menos, duas instalações sanitárias.
+1 - Cada apartamento, moradia ou habitação de outra tipologia similar deve possuir, no mínimo, uma instalação sanitária completa e acessível, nomeadamente com sanita, lavatório e duche embutido ou nivelado com o pavimento.
 
-2 - Pelo menos uma das instalações sanitárias referidas no n.º 1 deve ser completa, equipada com, pelo menos, um lavatório, uma sanita e uma banheira ou base de duche.
+2 - Cada apartamento ou moradia com mais de três quartos deve possuir pelo menos duas instalações sanitárias completas, sendo uma delas acessível.
 
-3 - Pelo menos uma das instalações sanitárias referidas no n.º 1 deve ser acessível, equipada com aparelhos sanitários acessíveis, nomeadamente sanita, lavatório e duche embutido ou nivelado com o pavimento.
+3 - As instalações sanitárias completas são equipadas com, pelo menos, um lavatório, uma sanita e uma banheira ou base de duche.
 
-4 - A sanita acessível referida no número anterior, quando seja a única, deve possuir zonas livres, que satisfaçam ao especificado no n.º 4.1.1 das Normas técnicas para melhoria da acessibilidade das pessoas com mobilidade condicionada, de ambos os lados e na parte frontal.
+4 - A sanita acessível, quando seja única, deve possuir zonas livres, que satisfaçam o especificado no n.º 4.1.1 das normas técnicas para melhoria da acessibilidade das pessoas com mobilidade condicionada, de ambos os lados e na parte frontal.
 
 5 - Na instalação sanitária, as paredes onde se encostam a sanita e a banheira ou base de duche, devem ser reforçadas, de forma a permitir a montagem de barras de apoio em caso de necessidade.
 
@@ -60,13 +60,13 @@ E - Cozinha ou Kitchenette
 
 2 - Os autores dos projetos com o tipo de solução referida no n.º 1 devem demonstrar que são garantidos, no espaço único, adequados padrões de habitabilidade e conforto em matéria de iluminação e ventilação naturais.
 
-3 - Para um bom funcionamento da cozinha/Kitchenette será aconselhável que a mesma possua:
+3 - Para um bom funcionamento da cozinha/kitchenette pode a mesma ter:
 
 a) Ligação direta com a porta de entrada da habitação;
 
 b) Ligação direta com o espaço de refeições;
 
-c) Zona anexa para lavagens (lavar, secar e passar a ferro).
+c) Zona para lavagens (lavar, secar e passar a ferro).
 
 4 - Os eletrodomésticos, lava-loiça e banca de apoio devem permitir a sua utilização por uma pessoa sentada numa cadeira de rodas.
 
@@ -74,7 +74,7 @@ c) Zona anexa para lavagens (lavar, secar e passar a ferro).
 
 F - Outros espaços
 
-É aconselhável a existência de um compartimento para arrumos.
+(Revogado.)
 
 G - Revestimentos
 
@@ -82,7 +82,7 @@ Os pisos e os revestimentos das habitações devem satisfazer o especificado na 
 
 H - Sinalização
 
-Sem prejuízo do cumprimento das regras de segurança contra riscos de incêndio, nos termos do disposto no Decreto-Lei n.º 220/2008, de 12 de novembro, e do regulamento técnico constante da Portaria n.º 1532/2008, de 29 de dezembro, aplicáveis, a RAI deve possuir pelo menos o seguinte equipamento:
+Sem prejuízo do cumprimento das regras de segurança contra riscos de incêndio aplicáveis, a RAI deve possuir pelo menos o seguinte equipamento:
 
 a) Um extintor e manta de incêndio acessíveis aos utilizadores;
 
@@ -91,3 +91,5 @@ b) Equipamento de primeiros socorros acessível aos utilizadores;
 c) Indicação do número nacional de emergência (112) em local visível aos utilizadores.
 
 114972498
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 205/2025/1 - Diário da República n.º 83/2025, Série I de 2025-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/205-2025-916383943), em vigor a partir de 2025-05-01

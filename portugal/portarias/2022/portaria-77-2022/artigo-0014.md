@@ -26,6 +26,8 @@ i) A promoção de ações de formação dirigidas à equipa e voluntários;
 
 j) A avaliação da gestão e funcionamento da RAI, bem como a satisfação de todas as pessoas envolvidas, numa ótica de melhoria contínua.
 
-4 - Sempre que a entidade gestora disponha de três ou mais RAI, a direção técnica é assegurada a tempo inteiro, podendo a afetação ser a tempo parcial quando o número de RAI for inferior a três, sendo neste caso exercida por um dos técnicos superiores da equipa.
+4 - A afetação do diretor técnico da RAI é de 25 %, devendo ser aumentada de forma proporcional, conforme o número de residências que a entidade gere.
 
-5 - Para efeitos do número anterior, quando a entidade gestora disponha de uma RAI a direção técnica pode ser exercida com uma afetação de 25 %, quando a mesma entidade disponha de duas RAI essa afetação é de 50 %.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 205/2025/1 - Diário da República n.º 83/2025, Série I de 2025-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/205-2025-916383943), em vigor a partir de 2025-05-01

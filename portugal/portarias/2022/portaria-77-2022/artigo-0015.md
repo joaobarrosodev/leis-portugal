@@ -4,13 +4,13 @@
 
 2 - A RAI, com capacidade para cinco residentes, deve dispor de um mínimo, de:
 
-a) Um psicólogo/a, a tempo parcial com uma afetação de 25 %;
+a) Um psicólogo, a tempo parcial com uma afetação de 25 %;
 
-b) Um/a técnico/a superior de Serviço Social, a tempo parcial, com uma afetação de 25 %;
+b) Um técnico superior de serviço social, a tempo parcial, com uma afetação de 25 %;
 
-c) Um/a técnico/a de reabilitação física, social ou profissional, a tempo parcial, com uma afetação de 25 %;
+c) Um técnico superior de reabilitação ou equivalente, com uma afetação de 25 %;
 
-d) Um/a ajudante de ação direta a tempo inteiro e um/a ajudante de ação direta, a tempo parcial, com uma afetação de 50 %, para cada residência.
+d) Uma ajudante de ação direta a tempo inteiro e um ajudante de ação direta com uma afetação de 50 %.
 
 3 - Constituem atribuições e competências dos profissionais da equipa técnica:
 
@@ -39,3 +39,5 @@ i) Apoio no planeamento da saída e no acompanhamento do processo de transição
 6 - Compete ao técnico de referência de apoio ao processo de autonomização, apoiar e facilitar a mobilização dos recursos disponíveis, assegurando de forma global, coordenada e sistémica todos os apoios.
 
 7 - Sem prejuízo dos recursos humanos previstos no n.º 2, a RAI pode contar com a colaboração de voluntários, enquadrados nos termos da lei, não podendo ser considerados para efeito do disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 205/2025/1 - Diário da República n.º 83/2025, Série I de 2025-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/205-2025-916383943), em vigor a partir de 2025-05-01
