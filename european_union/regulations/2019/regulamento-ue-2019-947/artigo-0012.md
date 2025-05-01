@@ -4,13 +4,21 @@
 
 2.
 
-A autoridade competente deve conceder uma [**►C1**](http://publications.europa.eu/resource/celex/32019R0947R%2803%29) autorização operacional**◄** quando a avaliação concluir que:
+A autoridade competente deve conceder uma autorização operacional sempre que:
 
-a) Os objetivos de segurança operacional têm em conta os riscos da operação;
+a) A avaliação realizada nos termos do n.º 1 conclua que:
 
-b) A combinação de medidas de [**►C1**](http://publications.europa.eu/resource/celex/32019R0947R%2803%29) mitigação**◄** relativas às condições operacionais para a execução das operações, a competência do pessoal envolvido e as características técnicas das aeronaves não tripuladas são adequadas e suficientemente robustas para manter a operação em segurança tendo em conta os riscos no solo e no ar identificados;
+i) Os objetivos de segurança operacional têm em conta os riscos da operação;
 
-c) O operador do UAS providenciou uma declaração onde confirma que a operação pretendida cumpre todas as regras nacionais e da União que lhe são aplicáveis, em especial em matéria de privacidade, proteção de dados, responsabilidade civil, seguros, segurança contra atos ilícitos e proteção do ambiente.
+ii) A combinação de medidas de mitigação relativas às condições operacionais para a execução da operação, a competência do pessoal envolvido e as características técnicas das aeronaves não tripuladas são adequadas e suficientemente robustas para manter a operação em segurança tendo em conta os riscos no solo e no ar identificados;
+
+b) Para os UAS que são ou serão certificados nos termos do artigo 40.º, n.º 1, alínea d), do Regulamento Delegado (UE) 2019/945, os UAS têm:
+
+i) um certificado de aeronavegabilidade ou um certificado de aeronavegabilidade restrito válido e, caso o UA seja sujeito aos requisitos de proteção ambiental estabelecidos no ponto 21.B.85 do Regulamento (UE) n.º 748/2012, um certificado de ruído válido; ou
+
+ii) se o UA não cumprir, ou não se afigure que cumpra, os requisitos de aeronavegabilidade aplicáveis, as condições de voo aprovadas de acordo com a subparte P do anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
+
+c) O operador do UAS providenciou uma declaração à autoridade competente onde confirma que a operação pretendida cumpre todas as regras nacionais e da União que lhe são aplicáveis, em especial em matéria de privacidade, proteção de dados, responsabilidade civil, seguros, segurança contra atos ilícitos e proteção do ambiente.
 
 3. Sempre que a operação não for considerada suficientemente segura, a autoridade competente informa disso o requerente, facultando as razões da sua recusa em emitir a [**►C1**](http://publications.europa.eu/resource/celex/32019R0947R%2803%29) autorização operacional**◄**.
 
@@ -40,7 +48,11 @@ iv) medidas de [**►C1**](http://publications.europa.eu/resource/celex/32019R09
 
 v) locais em que a operação está autorizada a ter lugar e quaisquer outros locais de um Estado-Membro em conformidade com o artigo 13.º;
 
-vi) todos os documentos e registos relevantes para o tipo de operação e o tipo de eventos que devem ser comunicados além dos definidos no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0005)).
+vi) todos os documentos e registos relevantes para o tipo de operação e o tipo de eventos que devem ser comunicados além dos definidos no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/709b3112-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0006));
+
+vii) O certificado de aeronavegabilidade ou o certificado de aeronavegabilidade restrito e o certificado de ruído, sempre que tais certificados tenham sido emitidos;
+
+viii) As condições de voo aprovadas de acordo com o Regulamento (UE) n.º 748/2012 sempre que o UAS preencha as condições estabelecidas no artigo 40.º, n.º 1, alínea d), do Regulamento Delegado (UE) 2019/945 e o UA não preencha, ou não se afigure que preencha, os requisitos aplicáveis de aeronavegabilidade.
 
 5.
 

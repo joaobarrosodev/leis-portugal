@@ -54,6 +54,6 @@ O número de registo dos operadores de UAS deve ser estabelecido com base em nor
 
 A nacionalidade e a matrícula de uma aeronave não tripulada devem ser estabelecidas em conformidade com o anexo 7 da OACI. Uma aeronave não tripulada não pode estar registada em mais do que um Estado simultaneamente.
 
-8. Os operadores de UAS podem apor o seu número de registo em todas as aeronaves não tripuladas que satisfaçam as condições descritas no n.º 5.
+8. Os operadores de UAS devem apor o seu número de registo em todas as aeronaves não tripuladas que satisfaçam as condições descritas no n.º 5.
 
 9. Além dos dados definidos no ponto 2, os Estados-Membros podem recolher informações adicionais relativas à identidade dos operadores de UAS.

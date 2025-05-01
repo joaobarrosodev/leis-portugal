@@ -1,6 +1,6 @@
 ###### Artigo 22.º
 
-Sem prejuízo do disposto no artigo 20.º, é permitida a utilização de UAS na categoria “aberta” que não cumpram os requisitos das partes 1 a 5 do anexo do Regulamento Delegado (UE) 2019/945 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0007)) durante um período transitório que termina em 31 de dezembro de 2023, sob reserva das seguintes condições:
+Sem prejuízo do disposto no artigo 20.º, é permitida a utilização de UAS na categoria «aberta» que não cumpram os requisitos das partes 1 a 5 do anexo do Regulamento Delegado (UE) 2019/945 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/709b3112-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0008)) durante um período transitório que termina em 31 de dezembro de 2023, sob reserva das seguintes condições:
 
 a) As aeronaves não tripuladas com uma massa à descolagem inferior a 500 g são operadas de acordo com os requisitos operacionais estabelecidos na parte A, rubrica UAS.OPEN.020, ponto 1, do anexo, por um [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄** com um nível de competência definido pelo Estado-Membro em causa;
 

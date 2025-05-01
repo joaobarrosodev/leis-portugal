@@ -1,5 +1,13 @@
 #### UAS.SPEC.100 Utilização de equipamentos certificados e aeronaves não tripuladas certificadas
 
-1. Se a operação de UAS utilizar uma aeronave não tripulada para a qual tenha sido emitido um certificado de aeronavegabilidade ou um certificado de aeronavegabilidade restrito, ou se utilizar equipamento certificado, o operador de UAS deve registar a hora de funcionamento ou de serviço em conformidade quer com as instruções e procedimentos aplicáveis ao equipamento certificado, quer com a aprovação ou autorização da organização.
+1) Se o operador de UAS utilizar uma aeronave não tripulada para a qual tenha sido emitido um certificado de aeronavegabilidade ou um certificado de aeronavegabilidade restrito, o operador de UAS deve assegurar que o sistema de aeronaves não tripuladas cumpre o disposto no Regulamento Delegado (UE) 2024/1107;
 
-2. O operador de UAS deve seguir as instruções referidas no certificado da aeronave não tripulada ou do equipamento, e cumprir igualmente todas as [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) diretivas**◄** de aeronavegabilidade ou operacionais emitidas pela Agência.
+2) Se o operador de UAS utilizar equipamento certificado numa aeronave não tripulada para a qual não tenha sido emitido um certificado de aeronavegabilidade nem um certificado de aeronavegabilidade restrito, o operador de UAS deve executar todas as seguintes tarefas:
+
+i) registar o tempo de operação ou de serviço em conformidade com as instruções ou procedimentos aplicáveis ao equipamento certificado;
+
+ii) seguir as instruções referidas no certificado do equipamento e cumprir igualmente as eventuais diretivas de aeronavegabilidade aplicáveis emitidas pela Agência;
+
+iii) aplicar qualquer medida de segurança exigida pela autoridade competente em conformidade com o disposto no artigo 19.º, n.º 4;
+
+iv) utilizar qualquer informação de segurança obrigatória pertinente emitida pela Agência.

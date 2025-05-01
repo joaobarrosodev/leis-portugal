@@ -16,7 +16,7 @@ d) Operar uma única aeronave não tripulada de cada vez;
 
 e) Não operar uma aeronave não tripulada a partir de um veículo em marcha;
 
-f) Não transferir o controlo da aeronave não tripulada para outra unidade de comando;
+f) Não transferir o controlo da aeronave não tripulada para outra CMU;
 
 g) Respeitar os procedimentos de contingência definidos pelo operador do UAS para situações anormais, incluindo quando o [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄** tiver indicação de que a aeronave não tripulada pode ultrapassar os limites geográficos do voo; e
 

@@ -1,10 +1,8 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do disposto no presente regulamento, são aplicáveis as definições constantes do Regulamento (UE) 2018/1139.
+Para efeitos do presente regulamento, entende-se por:
 
-As seguintes definições são igualmente aplicáveis:
-
-1) «Sistema de aeronave não tripulada» («UAS»): uma aeronave não tripulada, acompanhada do equipamento para a controlar remotamente;
+1) «Sistema de aeronave não tripulada (UAS)»: uma aeronave não tripulada, na aceção do artigo 3.º, ponto 30, do Regulamento (UE) 2018/1139, e a sua unidade de controlo e de monitorização;
 
 2) «Operador de sistema de aeronave não tripulada» («operador de UAS»): qualquer pessoa singular ou coletiva que utilize ou tencione utilizar um ou mais UAS;
 
@@ -54,9 +52,9 @@ As seguintes definições são igualmente aplicáveis:
 
 25) «Observador do espaço aéreo»: uma pessoa que ajuda o [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄**, procedendo a um exame visual do espaço aéreo em que a aeronave não tripulada opera, não assistido por instrumentos, para detetar eventuais perigos no ar;
 
-26) «Unidade de comando» («CU»): um equipamento ou sistema de equipamentos de controlo remoto da aeronave não tripulada, tal como definido no artigo 3.º, ponto 32, do Regulamento (UE) 2018/1139, que permite controlar ou monitorizar a aeronave durante qualquer fase de voo, com exceção de quaisquer infraestruturas que apoiem o serviço de ligação ao comando e controlo (C2);
+26) «Unidade de controlo e de monitorização (CMU)»: o equipamento para controlar e monitorizar remotamente a aeronave não tripulada, tal como definido no artigo 3.º, ponto 32, do Regulamento (UE) 2018/1139;
 
-27) «Serviço de ligação C2»: um serviço de comunicação prestado por um terceiro, que assegura a ligação ao comando e controlo entre a aeronave não tripulada e a CU;
+27) «Ligação C2»: a ligação de dados entre o UA e a CMU com o objetivo de gerir o voo;
 
 28) «Geografia de voo»: o(s) volume(s) de espaço aéreo, definido(s) em termos de espaço e tempo, em que o operador de UAS planeia realizar a operação de acordo com os procedimentos normais descritos no ponto 6, alínea c), do apêndice 5 do anexo;
 
@@ -70,4 +68,6 @@ As seguintes definições são igualmente aplicáveis:
 
 33) «Perímetro de segurança em relação ao solo»: uma área sobre a superfície terrestre, em torno do volume operacional, que é especificada para minimizar o risco para terceiros na superfície terrestre, no caso de a aeronave não tripulada sair do volume operacional;
 
-34) «Noite»: as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino, como definido no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0001)).
+34) «Noite»: as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino, como definido no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/709b3112-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0001));
+
+35) «Componente de UAS»: qualquer motor, hélice ou peça de um UA, ou qualquer elemento da unidade de controlo e de monitorização (CMU).

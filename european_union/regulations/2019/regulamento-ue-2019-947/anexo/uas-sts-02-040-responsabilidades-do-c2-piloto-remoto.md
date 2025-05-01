@@ -18,7 +18,7 @@ c) Operar uma única aeronave não tripulada de cada vez;
 
 d) Não operar uma aeronave não tripulada a partir de um veículo em marcha;
 
-e) Não transferir o controlo da aeronave não tripulada para outra unidade de comando;
+e) Não transferir o controlo da aeronave não tripulada para outra CMU;
 
 f) Informar o(s) observador(es) do espaço aéreo, quando utilizado(s), em tempo útil, sobre quaisquer desvios da aeronave não tripulada em relação à trajetória e ao horário previstos;
 
