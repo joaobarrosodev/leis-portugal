@@ -2,17 +2,21 @@
 
 Requisitos aplicáveis aos UAS operados nas categorias «específica» e “certificada exceto quando operados ao abrigo de uma declaração
 
-1. A conceção, produção e manutenção do UAS devem ser certificadas caso o UAS cumpra qualquer uma das seguintes condições:
+1. Devem ser certificados o projeto, a produção e a manutenção de um UAS que cumpra qualquer uma das seguintes condições:
 
-a) Possua uma dimensão característica igual ou superior a 3 m e seja [**►C2**](http://publications.europa.eu/resource/celex/32020R1058R%2802%29) concebido para operar sobre concentrações de pessoas**◄**;
+a) Tenha uma dimensão característica igual ou superior a 3 m e seja projetado para ser operado sobre concentrações de pessoas, exceto se o UA for mais leve do que o ar;
 
 b) Seja concebido para o transporte de pessoas;
 
-c) Seja concebido para o transporte de mercadorias perigosas e requeira um elevado nível de robustez a fim de [**►C2**](http://publications.europa.eu/resource/celex/32020R1058R%2802%29) mitigar**◄** os riscos para terceiros em caso de acidente;
+c) Seja concebido para o transporte de mercadorias perigosas e requeira um elevado nível de robustez a fim de mitigar os riscos para terceiros em caso de acidente;
 
-d) Se destine a ser operado na categoria «específica» de operações definida no artigo 5.º do Regulamento de Execução (UE) 2019/947 e a autorização operacional emitida pela autoridade competente, na sequência de uma avaliação do risco prevista no artigo 11.º do Regulamento de Execução (UE) 2019/947, considere que o risco de operação não pode ser adequadamente mitigado sem certificação do UAS.
+d) Se destine a ser utilizado na categoria «específica» de operações tal como definida no artigo 5.º do Regulamento de Execução (UE) 2019/947 e a autoridade competente tenha concluído, em conformidade com o artigo 12.º, n.º 1, do Regulamento (UE) 2019/947, com base na avaliação do risco levada a cabo pelo operador do UAS em conformidade com o artigo 11.º desse regulamento, que o risco da operação não pode ser adequadamente mitigado sem a certificação do UAS.
 
-2. Um UAS sujeito a certificação deve cumprir os requisitos aplicáveis estabelecidos no Regulamento (UE) n.º 748/2012 da Comissão, no Regulamento (UE) 2015/640 da Comissão e no Regulamento (UE) n.º 1321/2014 da Comissão.
+1-A. O n.º 1 não se aplica a UAS que sejam especificamente projetados ou modificados para fins de investigação, experimentais ou científicos e que sejam suscetíveis de serem produzidos apenas num pequeno número de exemplares. A operação desses UAS é sujeita a uma licença de voo em conformidade com a subparte B do anexo I do Regulamento (UE) n.º 748/2012.
+
+2. Um UAS que cumpre as condições especificadas no n.º 1 deve cumprir os requisitos aplicáveis estabelecidos no Regulamento (UE) n.º 748/2012 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/0b241f97-4d29-11f0-a9d0-01aa75ed71a1.0021.02/DOC_1#E0005)), no Regulamento (UE) 2015/640 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/0b241f97-4d29-11f0-a9d0-01aa75ed71a1.0021.02/DOC_1#E0006)) e no Regulamento Delegado (UE) 2024/1107 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/0b241f97-4d29-11f0-a9d0-01aa75ed71a1.0021.02/DOC_1#E0007)).
+
+2-A. Os UAS certificados por motivos diferentes daqueles especificados no n.º 1 devem cumprir os requisitos aplicáveis especificados no Regulamento (UE) n.º 748/2012 e no Regulamento (UE) 2015/640 da Comissão.
 
 3. A não ser que deva ser certificado em conformidade com o n.º 1, um UAS operado na categoria «específica» deve ser dotado das capacidades técnicas descritas na autorização operacional emitida pela autoridade competente, ou tal como definido no Certificado de Operador de UAS Ligeiro (LUC), nos termos do anexo, parte C, do Regulamento de Execução (UE) 2019/947.
 

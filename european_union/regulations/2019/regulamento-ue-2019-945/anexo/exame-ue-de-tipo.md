@@ -8,13 +8,13 @@
 
 (1) O nome e o endereço do fabricante e, se for apresentado pelo mandatário, o nome e o endereço deste último;
 
-(2) Uma declaração escrita que ateste que o mesmo pedido não foi apresentado a outro organismo notificado;
+(2) Uma declaração escrita que ateste que nenhum pedido idêntico foi apresentado a outro organismo notificado;
 
 (3) A documentação técnica; a documentação técnica deve permitir a avaliação da conformidade do produto com os requisitos aplicáveis do presente regulamento e incluir uma análise e uma avaliação adequadas do(s) risco(s); a documentação técnica deve conter, sempre que tal for aplicável, os elementos indicados no artigo 17.º do presente regulamento;
 
 (4) Os exemplares representativos da produção prevista; o organismo notificado pode exigir exemplares suplementares, se isso for necessário para executar o programa de ensaio;
 
-(5) As provas de apoio relativas à adequação da solução de conceção técnica; esses elementos devem fazer menção aos documentos utilizados, designadamente nos casos em que as normas harmonizadas e/ou as especificações técnicas pertinentes não foram aplicadas, ou não foram integralmente aplicadas; as provas de apoio incluem, se necessário, os resultados dos ensaios realizados de acordo com outras especificações técnicas pertinentes pelo laboratório competente do fabricante ou por qualquer outro laboratório de ensaios em nome e sob a responsabilidade do fabricante.
+(5) As provas de apoio relativas à adequação da solução de conceção técnica; esses elementos devem fazer menção aos documentos utilizados, designadamente nos casos em que não foram integralmente aplicadas as normas harmonizadas e/ou as especificações técnicas pertinentes; as provas de apoio incluem, se necessário, os resultados dos ensaios realizados de acordo com outras especificações técnicas pertinentes pelo laboratório competente do fabricante ou por qualquer outro laboratório de ensaios em nome e sob a responsabilidade do fabricante.
 
 4. O organismo notificado deve:
 

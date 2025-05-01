@@ -64,7 +64,7 @@ c) Informações ao [**►C2**](http://publications.europa.eu/resource/celex/320
 
 (16) Se o UA tem uma função que limita o seu acesso a determinadas zonas ou volumes do espaço aéreo, esta função deve funcionar de modo a interagir eficazmente com o sistema de comando de voo do UA sem afetar negativamente a segurança do voo; Além disso, devem ser fornecidas informações claras ao [**►C2**](http://publications.europa.eu/resource/celex/32020R1058R%2802%29) piloto remoto**◄** sempre que esta função impeça o UA de entrar nestas zonas ou volumes do espaço aéreo;
 
-(17) Deve prestar ao [**►C2**](http://publications.europa.eu/resource/celex/32020R1058R%2802%29) piloto remoto**◄** um aviso claro do nível baixo da bateria do UA ou da sua unidade de comando, para que o [**►C2**](http://publications.europa.eu/resource/celex/32020R1058R%2802%29) piloto remoto**◄** disponha de tempo suficiente para aterrar em segurança o UA;
+17) Deve prestar ao piloto remoto um aviso claro do nível baixo da bateria do UA ou da sua CMU, para que o piloto remoto disponha de tempo suficiente para aterrar em segurança o UA;
 
 (18) Deve ser equipado:
 
