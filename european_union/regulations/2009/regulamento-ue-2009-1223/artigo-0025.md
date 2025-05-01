@@ -48,6 +48,6 @@ Em caso de risco grave para a saúde humana, a autoridade competente deve inform
 
 7.
 
-Para efeitos da aplicação dos n.^os^ 4 e 5 do presente artigo, é aplicável o sistema de troca rápida de informação previsto no n.º 1 do artigo 12.º da Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de Dezembro de 2001, relativa à segurança geral dos produtos ([^4^](http://publications.europa.eu/resource/cellar/9113aba6-2425-11ef-a195-01aa75ed71a1.0020.02/DOC_2#E0004)).
+Para efeitos da aplicação dos n.^os^ 4 e 5 do presente artigo, é aplicável o sistema de troca rápida de informação previsto no n.º 1 do artigo 12.º da Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de Dezembro de 2001, relativa à segurança geral dos produtos ([^4^](http://publications.europa.eu/resource/cellar/bb517d56-2a9c-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
-São igualmente aplicáveis os n.^os^ 2, 3 e 4 do artigo 12.º da Directiva 2001/95/CE e o artigo 23.º do Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([^5^](http://publications.europa.eu/resource/cellar/9113aba6-2425-11ef-a195-01aa75ed71a1.0020.02/DOC_2#E0005)).
+São igualmente aplicáveis os n.^os^ 2, 3 e 4 do artigo 12.º da Directiva 2001/95/CE e o artigo 23.º do Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([^5^](http://publications.europa.eu/resource/cellar/bb517d56-2a9c-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0005)).
