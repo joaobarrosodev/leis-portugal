@@ -62,7 +62,7 @@ Para efeitos dos anexos II a XIII, são aplicáveis as seguintes definições, e
 
 30) «Funções da rede ATM», as funções desempenhadas pelo gestor da rede, em conformidade com o Regulamento (UE) n.º 677/2011;
 
-30-A) «Equipamento ATM/ANS», componentes ATM/ANS na aceção do artigo 3.º, n.º 6, do Regulamento (UE) 2018/1139, e sistemas ATM/ANS na aceção do artigo 3.º, n.º 7, do mesmo regulamento, excluindo os componentes de bordo sujeitos ao Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0002));
+30-A) «Equipamento ATM/ANS», componentes ATM/ANS na aceção do artigo 3.º, n.º 6, do Regulamento (UE) 2018/1139, e sistemas ATM/ANS na aceção do artigo 3.º, n.º 7, do mesmo regulamento, excluindo os componentes de bordo sujeitos ao Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/7aec839c-569d-11f0-a9d0-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 31) «Auditoria», um processo sistemático, independente e documentado para obter provas e avaliá-las objetivamente, a fim de determinar em que medida os requisitos estão a ser cumpridos;
 
@@ -220,7 +220,7 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 1) Estabelece as ações a executar num sistema funcional ou impõe restrições à sua utilização operacional com vista a restabelecer a segurança sempre que existam elementos de prova de que a segurança da aviação pode, de outro modo, ficar comprometida; ou
 
-2) Estabelece as ações a executar em equipamento ATM/ANS sujeito à declaração de conformidade emitida em conformidade com o artigo 6.º do Regulamento Delegado (UE) 2023/1768 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0003)) para fazer face a uma situação insegura que tenha sido identificada e restabelecer o desempenho e a interoperabilidade desse equipamento ATM/ANS sempre que existam elementos de prova de que a segurança, o desempenho ou a interoperabilidade desse equipamento específico podem, de outro modo, ficar comprometidos;
+2) Estabelece as ações a executar em equipamento ATM/ANS sujeito à declaração de conformidade emitida em conformidade com o artigo 6.º do Regulamento Delegado (UE) 2023/1768 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/7aec839c-569d-11f0-a9d0-01aa75ed71a1.0020.02/DOC_1#E0003)) para fazer face a uma situação insegura que tenha sido identificada e restabelecer o desempenho e a interoperabilidade desse equipamento ATM/ANS sempre que existam elementos de prova de que a segurança, o desempenho ou a interoperabilidade desse equipamento específico podem, de outro modo, ficar comprometidos;
 
 89) «Sistema de gestão da segurança (SMS)», a abordagem sistemática da gestão da segurança incluindo as estruturas organizativas, as responsabilidades, as políticas e os procedimentos necessários;
 

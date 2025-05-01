@@ -38,7 +38,7 @@ e) Sempre que a própria autoridade competente utilizar AltMOC para garantir a c
 
 a) A autoridade competente deve notificar a Agência, sem demora injustificada, em caso de problemas importantes relacionados com a aplicação das disposições pertinentes do Regulamento (UE) 2018/1139 e respetivos atos delegados e de execução e dos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004 e (CE) n.º 551/2004 aplicáveis aos prestadores de serviços.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0004)) e nos respetivos atos delegados e de execução, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional em conformidade com o artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7aec839c-569d-11f0-a9d0-01aa75ed71a1.0020.02/DOC_1#E0004)) e nos respetivos atos delegados e de execução, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional em conformidade com o artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
 a) Sem prejuízo do Regulamento (UE) n.º 376/2014, a autoridade competente deve implementar um sistema para recolher, analisar e divulgar adequadamente a informação de segurança.
 

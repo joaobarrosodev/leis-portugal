@@ -488,7 +488,7 @@ A torre de controlo do aeródromo deve selecionar a pista em uso para a descolag
 
 (b) Os procedimentos aplicáveis no início e na continuação das operações de baixa visibilidade devem ser estabelecidos em conformidade com a secção ATS.OR.110 e aprovados pela autoridade competente.
 
-(a) A realização de voos VFR especiais no interior de uma zona de controlo está sujeita à autorização dos serviços ATC. Salvo autorização da autoridade competente, para os helicópteros em casos especiais tais como, mas não exclusivamente, operações policiais, médicas e de busca e salvamento, bem como voos de combate a incêndios, devem ser aplicadas as seguintes condições adicionais:
+(a) [**►M8**](http://publications.europa.eu/resource/celex/32024R0403) A operação de voos VFR especiais no interior de uma zona de controlo está sujeita a autorização ATC. Salvo autorização em contrário da autoridade competente para os helicópteros em casos especiais, tais como, mas não exclusivamente, as operações policiais, médicas, de busca e salvamento e os voos de combate a incêndios, aplicam-se as seguintes condições adicionais:**◄**
 
 (1) Esses voos VFR especiais só podem ser efetuados durante o dia, salvo autorização em contrário da autoridade competente;
 
@@ -500,7 +500,7 @@ ii) Manter visibilidade de voo não inferior a 1 500 metros ou, no caso dos heli
 
 iii) Voar a uma velocidade de 140 nós IAS, ou inferior, de modo a possibilitar a oportunidade adequada para observar outro tráfego ou quaisquer obstáculos, a tempo de evitar a colisão.
 
-(3) O órgão de controlo de tráfego aéreo não deve conceder uma autorização de voo VFR especial a uma aeronave para descolar ou aterrar num aeródromo situado numa zona de controlo, nem para entrar numa zona de tráfego de aeródromo ou circuito de tráfego de um aeródromo se as condições meteorológicas reportadas relativamente a esse aeródromo forem inferiores aos seguintes mínimos:
+3) O órgão de controlo de tráfego aéreo não deve conceder uma autorização de voo VFR especial a uma aeronave para descolar ou aterrar num aeródromo situado numa zona de controlo, nem para entrar num circuito de tráfego de um aeródromo no interior de uma zona de controlo se as condições meteorológicas reportadas relativamente a esse aeródromo forem inferiores aos seguintes mínimos:
 
 i) Visibilidade no solo inferior a 1 500 metros ou, no caso dos helicópteros, inferior a 800 metros;
 
@@ -537,6 +537,8 @@ ii) Teto de nuvens inferior a 180 m (600 pés).
 (6) Informações sobre balões livres não tripulados;
 
 (7) Informações sobre configurações ou condições anormais da aeronave;
+
+(7-A) Informações sobre aeronaves não tripuladas;
 
 (8) Quaisquer outras informações que possam afetar a segurança;
 

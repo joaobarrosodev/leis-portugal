@@ -244,7 +244,7 @@ d) O texto NOTAM deve ser composto dos significados/fraseologia abreviada unifor
 
 e) Todos os NOTAM são emitidos em língua inglesa. Caso seja necessário para os utilizadores nacionais, os NOTAM podem também ser emitidos na língua nacional.
 
-f) As informações relativas à neve, à neve fundida, ao gelo, à geada, à água parada ou à água associada à neve, neve fundida, gelo ou geada na área de movimento devem ser divulgadas por meio de um SNOWTAM e devem conter as informações na ordem indicada no formato SNOWTAM no apêndice 3-A.
+f) As informações relativas à neve, à neve fundida, ao gelo, à geada, às águas paradas ou à água associada à neve, à neve fundida, ao gelo ou à geada na área de movimento devem ser divulgadas por meio de um SNOWTAM e devem conter as informações na ordem indicada no formato SNOWTAM constante do apêndice 3.
 
 g) As informações relativas a mudanças operacionalmente significativas da atividade vulcânica, da erupção vulcânica e/ou da nuvem de cinzas vulcânicas devem, sempre que forem comunicadas através de um ASHTAM, incluir as informações na ordem indicada no formato ASHTAM constante do apêndice 4.
 

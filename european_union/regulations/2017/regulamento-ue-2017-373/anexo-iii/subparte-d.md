@@ -6,7 +6,7 @@ A presente subparte estabelece os requisitos a cumprir pelos prestadores de serv
 
 i) estabelecer os objetivos e metas globais dos serviços de navegação aérea e de gestão do fluxo de tráfego aéreo, bem como a sua estratégia para os atingir de forma coerente com qualquer eventual plano geral a mais longo prazo do prestador de serviços de navegação aérea ou de gestão do fluxo de tráfego aéreo e com as disposições aplicáveis do direito da União relativas ao desenvolvimento da infraestrutura ou de outra tecnologia;
 
-ii) incluir objetivos de desempenho em termos de segurança, capacidade, ambiente e custo-eficiência, conforme aplicável nos termos do Regulamento de Execução (UE) n.º 390/2013 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/70e450f1-0449-11f0-9503-01aa75ed71a1.0020.02/DOC_1#E0011)).
+ii) incluir objetivos de desempenho em termos de segurança, capacidade, ambiente e custo-eficiência, conforme aplicável nos termos do Regulamento de Execução (UE) n.º 390/2013 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/7aec839c-569d-11f0-a9d0-01aa75ed71a1.0020.02/DOC_1#E0011)).
 
 2) As informações enumeradas no ponto 1), subalíneas i) e ii), devem ser coerentes com o plano de desempenho a que se refere o artigo 11.º do Regulamento (CE) n.º 549/2004 e, no que diz respeito aos dados de segurança, deve ser coerente com o Programa de Segurança do Estado a que se refere a norma 3.1.1 do anexo 19 da Convenção de Chicago, na sua primeira edição de julho de 2013.
 
