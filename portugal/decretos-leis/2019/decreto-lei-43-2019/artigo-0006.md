@@ -18,21 +18,21 @@ d) Celebrar acordos de cooperação ou colaboração com outras entidades, públ
 
 e) Deliberar sobre a elaboração periódica de relatórios técnico-científicos sobre o estado das áreas protegidas, das florestas e dos seus recursos;
 
-f) Definir as orientações e coordenar programas e ações de interesse nacional em matéria de conservação da natureza e da biodiversidade, do bem-estar dos animais de companhia, das florestas e recursos florestais;
+f) Definir as orientações e coordenar programas e ações de interesse nacional em matéria de conservação da natureza e da biodiversidade, das florestas e recursos florestais;
 
 g) Propor os preços pelos bens produzidos e pelos serviços técnicos ou administrativos prestados pelo ICNF, I. P.;
 
-h) Determinar os termos dos incentivos para o investimento nos centros de recolha oficial e do apoio para a melhoria das instalações das associações zoófilas legalmente constituídas, bem como para as campanhas de identificação, esterilização e ações de sensibilização para os benefícios da esterilização de animais de companhia;
+h) (Revogada.)
 
-i) Definir as condições e normas técnicas a que devem obedecer os programas de controlo das populações errantes de animais de companhia, nomeadamente os programas de captura, esterilização e devolução de gatos e o funcionamento dos centros de recolha oficial;
+i) (Revogada.)
 
-j) Aprovar os planos de controlo previstos no Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual, ouvida a autoridade sanitária veterinária nacional;
+j) (Revogada.)
 
-k) Assegurar o funcionamento do Sistema de Informação de Animais de Companhia e as demais competências neste domínio previstas no Decreto-Lei n.º 82/2019, de 27 de junho, na sua redação atual;
+k) (Revogada.)
 
-l) Assegurar o licenciamento de parques zoológicos, nomeadamente jardins zoológicos, delfinários, aquários, oceanários, reptilários, parques ornitológicos e parques safari ou outras instalações similares, assim como dos centros de recolha, reservas e viveiros de fauna cinegética;
+l) (Revogada.)
 
-m) Garantir o registo nacional de licenças, alvarás ou outras autorizações de funcionamento, nomeadamente, relativas a alojamento para hospedagem de animais de companhia, conforme definido no Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual;
+m) (Revogada.)
 
 n) Coordenar, planear e avaliar a atividade de fiscalização e de vigilância da competência do ICNF, I. P., bem como assegurar a interligação com as restantes entidades com competência fiscalizadora no domínio da conservação da natureza e das florestas e recursos florestais;
 
@@ -102,24 +102,26 @@ z) Exercer o direito de queixa relativamente a crimes cometidos contra bens do p
 
 aa) Autorizar a realização de despesa com aquisição de bens e serviços até ao montante máximo de (euro) 100 000, IVA excluído, nos termos da lei.
 
-bb) Coordenar e promover os planos e programas de controlo relativos a animais de companhia em articulação com as autarquias locais no âmbito das suas competências;
+bb) (Revogada.)
 
-cc) Elaborar um relatório anual sobre a situação ao nível nacional, referente ao ano anterior de atividade, dos centros de recolha oficial de animais de companhia, com base nos dados relativos à sua gestão publicitados nos termos da lei;
+cc) (Revogada.)
 
-dd) Promover formação, através de especialistas de reconhecido mérito académico ou profissional, nas áreas de avaliação do bem-estar, proteção penal e contraordenacional e perícia médico-veterinária legal e forense relativamente a animais de companhia;
+dd) (Revogada.)
 
-ee) Cooperar com as autarquias locais, e demais entidades competentes, em matéria de bem-estar dos animais de companhia, nomeadamente em ações de inspeção, controlo e fiscalização;
+ee) (Revogada.)
 
-ff) Receber a mera comunicação prévia relativa a alojamento para hospedagem de animais de companhia, nos termos do artigo 3.º-A do Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual;
+ff) (Revogada.)
 
-gg) Autorizar os alojamentos para hospedagem com fins lucrativos destinados à reprodução e criação de animais potencialmente perigosos, nos termos do artigo 3.º-B do Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual;
+gg) (Revogada.)
 
-hh) Autorizar a realização de concursos e exposições, nos termos previstos no n.º 2 do artigo 4.º do Decreto-Lei n.º 314/2003, de 17 de dezembro;
+hh) (Revogada.)
 
-ii) Instruir os processos de contraordenação em matéria da detenção e do bem-estar dos animais de companhia previstos nos Decretos-Leis n.os 276/2001, de 17 outubro, na sua redação atual, e 314/2003, de 17 de dezembro;
+ii) (Revogada.)
 
-jj) Cobrar as taxas relativas aos atos e serviços prestados ao abrigo do Decreto-Lei n.º 276/2001, de 17 de outubro, na sua redação atual.
+jj) (Revogada.)
 
 8 - Os diretores regionais podem delegar poderes, com a faculdade de subdelegação.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 63/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2025-913947257), em vigor a partir de 2025-05-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12

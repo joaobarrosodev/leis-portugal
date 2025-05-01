@@ -58,7 +58,7 @@ aa) Zelar pelo cumprimento da regulamentação relativa ao acesso aos recursos g
 
 bb) Promover e desenvolver a informação e sensibilização das populações, dos agentes e das organizações na área da conservação da natureza e da biodiversidade e florestas, incrementando a consciencialização coletiva da importância dos valores naturais;
 
-cc) Acompanhar e apoiar a política internacional do Estado Português na área da conservação da natureza, da biodiversidade, das florestas e do bem-estar dos animais de companhia, assegurando a negociação de convenções, acordos e tratados internacionais, bem como participar em comissões, reuniões, conferências ou organizações similares, sem prejuízo das competências da Direção-Geral de Alimentação e Veterinária no que respeita à representação internacional em matéria de saúde animal;
+cc) Acompanhar e apoiar a política internacional do Estado Português na área da conservação da natureza, da biodiversidade, das florestas, assegurando a negociação de convenções, acordos e tratados internacionais, bem como participar em comissões, reuniões, conferências ou organizações similares;
 
 dd) Promover programas de formação nas áreas da conservação da natureza e das florestas;
 
@@ -70,18 +70,20 @@ gg) Assegurar e protocolar a gestão do Centro Nacional de Reprodução do Lince
 
 hh) Coordenar a Rede Nacional de Centros de Recuperação para a Fauna e assegurar a sua promoção;
 
-ii) Definir e aplicar as políticas de bem-estar, detenção, criação, comércio e controlo das populações de animais de companhia;
+ii) (Revogada.)
 
-jj) Definir estratégias adequadas à proteção dos animais de companhia em situações de acidentes graves e catástrofes;
+jj) (Revogada.)
 
-kk) Garantir o cumprimento em território nacional da Convenção Europeia para a Proteção dos Animais de Companhia e demais legislação aplicável em matéria de bem-estar dos animais de companhia;
+kk) (Revogada.)
 
-ll) Assegurar o cumprimento das regras aplicáveis à detenção, criação, comércio e exposição de animais de companhia;
+ll) (Revogada.)
 
-mm) Criar, organizar e manter atualizado o registo nacional das associações zoófilas;
+mm) (Revogada.)
 
-nn) Garantir o cumprimento da Diretiva n.º 1999/22/CE, do Conselho, de 29 de março de 1999, relativa à detenção de fauna selvagem em jardins zoológicos.
+nn) (Revogada.)
 
 2 - O Fundo Florestal Permanente e o Conselho Florestal Nacional funcionam junto do ICNF, I. P., regendo-se por legislação própria.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 63/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2025-913947257), em vigor a partir de 2025-05-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12

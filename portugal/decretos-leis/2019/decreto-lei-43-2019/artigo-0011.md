@@ -24,8 +24,10 @@ i) Quaisquer outras receitas que por lei, contrato ou outro título lhe sejam at
 
 3 - Os saldos das receitas referidas no número anterior, verificados no final de cada ano, transitam para o ano seguinte, nos termos previstos no decreto-lei de execução orçamental anual.
 
-4 - As quantias cobradas pelo ICNF, I. P., são fixadas e periodicamente atualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças, das florestas, da conservação da natureza e do bem-estar dos animais de companhia, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indiretos de funcionamento.
+4 - As quantias cobradas pelo ICNF, I. P., são fixadas e periodicamente atualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças, das florestas e da conservação da natureza e da biodiversidade, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indiretos de funcionamento.
 
-5 - As receitas das taxas referidas na alínea jj) do n.º 7 do artigo 6.º são consignadas ao Fundo Ambiental.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 63/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2025-913947257), em vigor a partir de 2025-05-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12
