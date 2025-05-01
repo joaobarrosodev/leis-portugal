@@ -1,0 +1,5 @@
+#### SECÇÃO J: Decisão de restituição de bens ou de indemnização da vítima
+
+1. Indique, consoante o caso, se: □ uma autoridade de emissão ou outra autoridade competente do Estado de emissão proferiu uma decisão de indemnização à vitima ou de restituição à vítima do seguinte montante em dinheiro: … □ uma autoridade de emissão ou outra autoridade competente do Estado de emissão proferiu uma decisão de restituição à vítima, não de dinheiro, mas dos seguintes bens: … □ existe um processo de restituição de bens ou de indemnização à vítima pendente no Estado de emissão, cuja decisão deverá ser comunicada à autoridade de execução
+
+2. Pormenores da decisão de restituição de bens ou de indemnização à vítima: Autoridade que proferiu a decisão (designação oficial): … Data da decisão: … Data em que a decisão transitou em julgado: … Número de referência da decisão (se disponível): … Descrição dos bens a restituir: … Nome da vítima: … Endereço da vítima: … A autoridade de emissão é notificada em caso de transferência direta para a vítima.

@@ -1,0 +1,5 @@
+#### SECÇÃO K: RESTITUIÇÃO DOS BENS APREENDIDOS
+
+1. Indique se foi emitida uma decisão de restituição à vítima dos bens apreendidos: □ Sim □ Não Na afirmativa, indique, relativamente à decisão de restituição à vítima dos bens apreendidos, os seguintes dados: Autoridade que emitiu a decisão (nome oficial): … … Data da decisão: … Número de referência da decisão (se disponível): … Descrição dos bens a restituir: … Nome da vítima: … Endereço da vítima: … Se o direito da vítima aos bens for objeto de impugnação, especifique pormenorizadamente (quem impugna o direito, os motivos, etc.): … … Se os direitos das pessoas afetadas puderem ser prejudicados devido à restituição, especifique pormenorizadamente (pessoas afetadas, direitos que podem ser prejudicados, motivos, etc.): … …
+
+2. Existe um pedido de restituição à vítima dos bens apreendidos pendente no Estado de emissão? □ Não □ Sim, o resultado será comunicado à autoridade de execução A autoridade de emissão é notificada no caso de transferência direta para a vítima.
