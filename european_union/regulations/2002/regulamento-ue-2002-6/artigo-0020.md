@@ -1,17 +1,23 @@
-###### Artigo 20.º — Limitação dos direitos conferidos por um desenho ou modelo comunitário
+###### Artigo 20.º — Limitação dos direitos conferidos por um desenho ou modelo da UE
 
-1. Os direitos conferidos por um desenho ou modelo comunitário não poderão ser exercidos em relação a:
+1.
 
-a) Actos do domínio privado e sem finalidade comercial;
+Os direitos conferidos por um desenho ou modelo da UE não podem ser exercidos em relação a:
 
-b) Actos para fins experimentais;
+a) Atos praticados a título privado e sem finalidade comercial;
 
-c) Actos de reprodução para efeitos de referência ou para fins didácticos, desde que esses actos sejam compatíveis com a lealdade das práticas comercias e não prejudiquem indevidamente a exploração normal do desenho ou modelo, e desde que seja mencionada a fonte.
+b) Atos praticados para fins experimentais;
 
-2. Os direitos conferidos por um desenho ou modelo comunitário tão-pouco poderão ser exercidos em relação:
+c) Atos de reprodução para efeitos de referência ou para fins didáticos;
 
-a) Ao equipamento a bordo de navios e aeronaves registados num país terceiro, quando estes transitarem temporariamente pelo território da Comunidade;
+d) Atos praticados para fins de identificação ou referência a um produto como sendo o produto do titular do direito sobre o desenho ou modelo;
 
-b) À importação na Comunidade de acessórios e peças sobresselentes para reparação desses navios e aeronaves;
+e) Atos praticados para fins de comentário, crítica ou paródia;
 
-c) À execução de reparações nesses navios e aeronaves.
+f) Equipamento a bordo de navios e aeronaves registados num país terceiro e que transitam temporariamente no território da União;
+
+g) Importação para a União de acessórios e peças sobresselentes para efeitos de reparação de navios e aeronaves a que se refere a alínea f);
+
+h) Execução de reparações em navios e aeronaves a que se refere a alínea f).
+
+2. O n.º 1, alíneas c), d) e e), só é aplicável quando os atos sejam compatíveis com práticas comerciais leais e não prejudiquem indevidamente a exploração normal do desenho ou modelo, e, no caso referido na alínea c), quando seja mencionada a fonte do produto em que o desenho ou modelo esteja incorporado, ou em que tenha sido aplicado.

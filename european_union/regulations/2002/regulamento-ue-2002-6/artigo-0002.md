@@ -1,3 +1,3 @@
-###### Artigo 2.º — Instituto
+###### Artigo 2.º — Instituto da Propriedade Intelectual da União Europeia
 
-O Instituto de Harmonização no Mercado Interno (Marcas, Desenhos e Modelos), a seguir designado por «Instituto», instituído pelo Regulamento (CE) n.º 40/94 do Conselho, de 20 de Dezembro de 1993, sobre a marca comunitária ([^6^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#E0006)), a seguir designado por «regulamento sobre a marca comunitária», desempenhará as funções que lhe são atribuídas pelo presente regulamento.
+O Instituto da Propriedade Intelectual da União Europeia («Instituto»), criado pelo Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/abccb71b-4655-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#E0001)), desempenha as funções que lhe são atribuídas pelo presente regulamento.

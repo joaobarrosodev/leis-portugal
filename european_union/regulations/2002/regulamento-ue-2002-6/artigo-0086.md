@@ -1,15 +1,13 @@
-###### Artigo 86.º — Sentenças sobre a validade
+###### Artigo 86.º — Decisões sobre a invalidade
 
-1. Sempre que, num processo perante um tribunal de desenhos e modelos comunitários, a validade de um desenho ou modelo comunitário tenha sido contestada por meio de um pedido reconvencional:
+1.
 
-a) Se se verificar que alguma das causas referidas no artigo 25.o se opõe à manutenção do desenho ou modelo comunitário, o tribunal declará-lo-á nulo;
+Sempre que, em processos perante um tribunal dos desenhos ou modelos da UE, a validade de um desenho ou modelo da UE tenha sido contestada por meio de um pedido reconvencional:
 
-b) Se se verificar que nenhuma das causas referidas no artigo 25.o se opõe à manutenção do desenho ou modelo comunitário, o tribunal rejeitará o pedido reconvencional.
+a) Se o tribunal considerar que alguma das causas referidas no artigo 25.º se opõe à manutenção do desenho ou modelo da UE, declara-o inválido;
 
-2. O tribunal de desenhos e modelos comunitários perante o qual foi apresentado um pedido reconvencional de declaração de nulidade de um desenho ou modelo comunitário registado informará o Instituto da data de apresentação desse pedido. O Instituto procederá à inscrição desse facto no registo.
+b) Se o tribunal considerar que nenhuma das causas referidas no artigo 25.º se opõe à manutenção do desenho ou modelo da UE, rejeita o pedido reconvencional.
 
-3. O tribunal de desenhos e modelos comunitários chamado a decidir sobre um pedido reconvencional de declaração de nulidade de um desenho ou modelo comunitário registado pode, a pedido do titular do desenho ou modelo comunitário registado e após audição das outras partes, suspender o processo e convidar o requerido a apresentar um pedido de declaração de nulidade no Instituto, num prazo que o tribunal determinará. Se o pedido não for apresentado nesse prazo, o processo será retomado; o pedido reconvencional será considerado retirado. É aplicável o disposto no n.o 3 do artigo 91.o
+2. O tribunal dos desenhos ou modelos da UE recusa o pedido reconvencional de declaração de invalidade se já tiver sido emitida pelo Instituto uma decisão definitiva sobre um pedido com o mesmo objeto e a mesma causa de pedir e que envolva as mesmas partes.
 
-4. Sempre que um tribunal de desenhos e modelos comunitários tenha proferido uma sentença transitada em julgado sobre um pedido reconvencional de declaração de nulidade de um desenho ou modelo comunitário registado, deve ser enviada ao Instituto uma cópia da sentença. Qualquer das partes pode pedir informações sobre esse envio. O Instituto inscreverá no registo uma menção da sentença, de acordo com o disposto no regulamento de execução.
-
-5. Não é admissível qualquer pedido reconvencional de declaração de nulidade de um desenho ou modelo comunitário registado se um pedido com o mesmo objecto e o mesmo fundamento, e envolvendo as mesmas partes, tiver já sido resolvido pelo Instituto por decisão transitada em julgado.
+3. Caso um tribunal dos desenhos ou modelos da UE tenha proferido um acórdão transitado em julgado sobre um pedido reconvencional de declaração de invalidade de um desenho ou modelo da UE registado, é enviada sem demora ao Instituto uma cópia da decisão judicial, quer pelo tribunal quer por qualquer das partes no processo nacional. O Instituto ou qualquer outra parte interessada pode solicitar informações sobre esse acórdão. O Instituto inscreve a decisão judicial no registo nos termos do artigo 72.º, n.º 3, alínea r).

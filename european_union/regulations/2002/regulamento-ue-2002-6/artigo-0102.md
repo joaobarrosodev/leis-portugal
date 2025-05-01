@@ -4,8 +4,8 @@ São competentes para tomar decisões no âmbito dos processos previstos no pres
 
 a) Os examinadores;
 
-b) A administração de Marcas, Desenhos e Modelos e Divisão Jurídica;
+b) O serviço responsável pelo registo;
 
-c) As divisões de anulação;
+c) As Divisões de Anulação;
 
-d) As câmaras de recurso.
+d) As Câmaras de Recurso.

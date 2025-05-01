@@ -1,31 +1,43 @@
 ###### Artigo 78.º — Representação profissional
 
-1. A representação de pessoas singulares ou colectivas em processos perante o Instituto, nos termos do presente regulamento, só pode ser assegurada por:
+1.
 
-a) Um advogado habilitado a exercer no território de um Estado-Membro e que tenha o seu domicílio profissional na Comunidade, na medida em que possa agir no referido Estado na qualidade de mandatário em matéria de propriedade industrial; ou,
+A representação de pessoas singulares ou coletivas em processos perante o Instituto, nos termos do presente regulamento, só pode ser assegurada por:
 
-b) Mandatários autorizados inscritos na lista mencionada na alínea b) do n.o 1 do artigo 89.o do regulamento sobre a marca comunitária.
+a) Um profissional de justiça habilitado a exercer no território de um dos Estados partes no Acordo EEE e que tenha o domicílio profissional no EEE, desde que o profissional de justiça possa agir nesse Estado na qualidade de mandatário em matéria de propriedade industrial;
 
-c) Pessoas cujos nomes estejam inscritos na lista especial de mandatários autorizados para o domínio dos desenhos ou modelos mencionada no n.o 4.
+b) Mandatários autorizados cujo nome conste da lista de mandatários autorizados a que se refere o artigo 120.º, n.º 1, alínea b), do Regulamento (UE) 2017/1001;
 
-2. As pessoas mencionadas na alínea c) do n.o 1 só estão habilitadas a representar terceiros no âmbito de processos relativos a desenhos ou modelos intentados perante o Instituto.
+c) Mandatários autorizados cujo nome conste da lista especial de mandatários autorizados para desenhos ou modelos a que se refere o n.º 4.
 
-3. O regulamento de execução definirá se, e em que condições, os mandatários deverão apresentar ao Instituto uma procuração assinada para inserção nos processos.
+2. Os mandatários autorizados mencionados no n.º 1, alínea c), só estão habilitados a representar terceiros no âmbito de processos relativos a desenhos ou modelos intentados perante o Instituto.
 
-4. Pode ser inscrita na lista especial de mandatários autorizados para o domínio dos desenhos ou modelos qualquer pessoa singular que preencha as seguintes condições:
+3. Os mandatários junto do Instituto fornecem ao Instituto, a pedido deste ou, se adequado, da outra parte no processo, uma procuração assinada para juntar ao processo.
 
-a) Seja nacional de um dos Estados-Membros;
+4.
 
-b) Tenha o seu domicílio profissional ou local de emprego na Comunidade;
+O Instituto deve estabelecer e manter uma lista especial de mandatários autorizados para desenhos ou modelos. Pode ser inscrita nessa lista qualquer pessoa singular que preencha cumulativamente as seguintes condições:
 
-c) Esteja habilitada a representar pessoas singulares ou colectivas em matéria de desenhos ou modelos junto dos institutos centrais da propriedade industrial de um Estado-Membro ou do Instituto do Benelux dos Desenhos e Modelos. Caso nesse Estado, a habilitação para actuar como representante em matéria de desenhos ou modelos não esteja subordinada à exigência de uma qualificação profissional especial, as pessoas que requeiram a inscrição na lista deverão actuar habitualmente como representantes em assuntos de propriedade industrial junto dos institutos centrais da propriedade industrial do referido Estado há, pelo menos, cinco anos. Todavia, as pessoas cuja qualificação profissional para representar pessoas singulares ou colectivas em matéria de propriedade industrial, incluindo desenhos ou modelos, perante os institutos centrais da propriedade industrial de um dos Estados-Membros seja oficialmente reconhecida, em conformidade com a regulamentação estabelecida por esse Estado, ficam dispensadas da condição de exercício da profissão.
+a) É nacional de um Estado parte no Acordo EEE;
 
-5. A inscrição na lista mencionada no n.o 4 será efectuada mediante requerimento, acompanhado de uma declaração fornecida pelo instituto central da propriedade industrial do Estado-Membro em causa, indicando que se encontram preenchidas as condições constantes do referido número.
+b) Tem o domicílio profissional ou o seu local de emprego no EEE;
 
-6. O presidente do Instituto pode conceder derrogações:
+c) Esteja habilitada a representar, em matéria de desenhos ou modelos, pessoas singulares ou coletivas junto do Instituto Benelux da Propriedade Intelectual ou do instituto central da propriedade industrial de um Estado parte no Acordo EEE.
 
-a) Ao requisito constante da alínea a) do n.o 4, em circunstâncias especiais;
+Caso a habilitação a que se refere o primeiro parágrafo, alínea c), não esteja condicionada à exigência de qualificação profissional especial, as pessoas que requeiram a sua inscrição na lista do Instituto e que ajam em matéria de desenhos ou modelos junto do Instituto Benelux da Propriedade Intelectual ou de um instituto central da propriedade industrial, devem ter exercido essa atividade regularmente durante, pelo menos, cinco anos.
 
-b) Ao requisito constante da alínea c) segundo período, do n.o 4 se o requerente fornecer prova de que adquiriu de outro modo a qualificação requerida.
+Todavia, não precisam de ter exercido essa profissão as pessoas cuja qualificação profissional para assegurar a representação de pessoas singulares ou coletivas, em matéria de desenhos ou modelos, junto do Instituto Benelux da Propriedade Intelectual ou de um instituto central da propriedade industrial, seja oficialmente reconhecida de acordo com a regulamentação estabelecida pelo Estado em causa.
+
+5. A inscrição na lista dos mandatários autorizados para efeitos de desenhos ou modelos é feita mediante pedido acompanhado de uma declaração fornecida pelo Instituto Benelux da Propriedade Intelectual ou pelo instituto central da propriedade industrial do Estado-Membro em causa indicando que se encontram preenchidas as condições constantes do n.º 4. As inscrições na lista de mandatários autorizados para desenhos ou modelos são publicadas no Jornal Oficial do Instituto.
+
+6.
+
+O diretor executivo pode isentar dos requisitos previstos:
+
+a) No n.º 4, primeiro parágrafo, alínea a), no caso de profissionais altamente qualificados, desde que os requisitos previstos no n.º 4, primeiro parágrafo, alíneas b) e c), sejam cumpridos;
+
+b) No n.º 4, segundo parágrafo, se a pessoa que requer a inscrição na lista fornecer prova de que adquiriu de outro modo a qualificação requerida.
 
 7. As condições em que uma pessoa pode ser retirada da lista serão definidas no regulamento de execução.
+
+8. Os mandatários junto do Instituto são inscritos na base de dados a que se refere o artigo 72.º-A e é-lhes atribuído um número de identificação. O Instituto pode exigir que o mandatário prove a natureza real e efetiva do seu estabelecimento ou emprego em qualquer dos endereços indicados. O diretor executivo pode determinar os requisitos formais para a obtenção de um número de identificação, nomeadamente para as associações de mandatários e para as inscrições dos mandatários na base de dados.

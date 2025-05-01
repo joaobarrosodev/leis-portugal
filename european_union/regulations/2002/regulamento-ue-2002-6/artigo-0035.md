@@ -1,15 +1,5 @@
-###### Artigo 35.º — Depósito e transmissão do pedido
+###### Artigo 35.º — Depósito de pedidos
 
-1. O pedido de registo de um desenho ou modelo comunitário pode ser depositado, à escolha do requerente:
+1. Os pedidos de registo de desenho ou modelo da UE são depositados no Instituto.
 
-a) No Instituto; ou,
-
-b) No instituto central da propriedade industrial de um Estado-Membro, ou
-
-c) No Instituto do Benelux dos Desenhos e Modelos, nos países do Benelux.
-
-2. Sempre que um pedido seja apresentado no instituto central da propriedade industrial de um Estado-Membro ou no Instituto do Benelux dos Desenhos e Modelos, estes devem tomar todas as medidas necessárias para transmitir o pedido ao Instituto no prazo de duas semanas a contar do seu depósito. Podem exigir ao requerente o pagamento de uma taxa, que não pode exceder os custos administrativos associados à recepção e transmissão do pedido.
-
-3. Logo que o Instituto receba um pedido transmitido por um instituto central da propriedade industrial de um Estado-Membro ou pelo Instituto do Benelux dos Desenhos e Modelos, informará o requerente em conformidade, indicando a data de recepção do pedido no Instituto.
-
-4. Dez anos após a entrada em vigor do presente regulamento, a Comissão elaborará um relatório sobre o funcionamento do sistema de depósito de pedidos de registo de desenhos ou modelos comunitários, acompanhado das propostas de revisão que considerar adequadas.
+2. O Instituto emite sem demora ao requerente um recibo que deve incluir pelo menos o número do processo, uma representação, descrição ou outra identificação do desenho ou modelo, a natureza e o número de documentos e a data da sua receção. No caso de pedido múltiplo, o recibo emitido pelo Instituto deve especificar o primeiro desenho ou modelo e o número de desenhos ou modelos depositados.

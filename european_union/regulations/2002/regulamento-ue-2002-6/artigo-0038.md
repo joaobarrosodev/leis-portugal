@@ -1,5 +1,3 @@
-###### Artigo 38.º — Data de depósito do pedido
+###### Artigo 38.º — Data de depósito
 
-1. A data de depósito do pedido de registo de um desenho ou modelo comunitário é a data em que os documentos contendo as informações referidas no n.o 1 do artigo 36.o forem apresentados pelo requerente no Instituto, ou, se o pedido tiver sido apresentado no instituto central da propriedade industrial de um Estado-Membro ou no Instituto do Benelux dos Desenhos e Modelos, num desses institutos.
-
-2. Em derrogação do n.o 1, a data de depósito de um pedido no instituto central da propriedade industrial de um Estado-Membro ou no Instituto do Benelux dos Desenhos e Modelos e transmitido ao Instituto mais de dois meses após a data de depósito dos documentos contendo as informações especificadas no n.o 1 do artigo 36.o será a data de recepção desses documentos pelo Instituto.
+A data de depósito de um pedido de registo de desenho ou modelo da UE é a data em que os documentos que contêm as informações especificadas no artigo 36.º, n.º 1, são depositados no Instituto pelo requerente, sob condição de pagamento das taxas de depósito referidas no artigo 36.º, n.º 4, e no artigo 37.º, n.º 2, no prazo de um mês a contar do depósito desses documentos.

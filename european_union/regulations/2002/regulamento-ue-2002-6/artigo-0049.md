@@ -1,3 +1,3 @@
 ###### Artigo 49.º — Publicação
 
-A partir do registo, o Instituto publicará o desenho ou modelo comunitário registado no Boletim dos Desenhos e Modelos Comunitários, nos termos do n.o 1 do artigo 73.o O conteúdo da publicação será definido no regulamento de execução.
+A partir do registo, o Instituto publicará o [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado no *Boletim dos [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄***, nos termos do n.º 1 do artigo 73.º O conteúdo da publicação será definido no regulamento de execução.

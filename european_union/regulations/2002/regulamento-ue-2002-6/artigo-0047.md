@@ -1,8 +1,10 @@
 ###### Artigo 47.º — Fundamentos para a recusa do pedido de registo
 
-1. Se, ao examinar o pedido nos termos do artigo 45.o, o Instituto verificar que o desenho ou modelo para o qual se requer protecção:
+1.
 
-a) Não corresponde à definição dada na alínea a) do artigo 3.o, ou
+Se, ao examinar o pedido nos termos do artigo 45.º, o Instituto verificar que o desenho ou modelo para o qual se requer protecção:
+
+a) Não corresponde à definição dada no [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) artigo 3.º, ponto 1**◄**, ou
 
 b) É contrário à ordem pública ou aos bons costumes,
 

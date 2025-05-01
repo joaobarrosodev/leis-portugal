@@ -1,3 +1,3 @@
-###### Artigo 43.º — Efeitos do direito de prioridade
+###### Artigo 43.º — Efeito do direito de prioridade
 
-Por força do direito de prioridade, a data de prioridade será considerada como a data de depósito do pedido de registo de desenho ou modelo comunitário registado para efeitos dos artigos 5.o, 6.o, 7.o e 22.o, na alínea d) do n.o 1 do artigo 25.o e no n.o 1 do artigo 50.o
+Por força do direito de prioridade, a data de prioridade é considerada como sendo a data de depósito do pedido de registo de desenho ou modelo da UE para efeitos dos artigos 5.º, 6.º, 7.º e 22.º, do artigo 25.º, n.º 1, alíneas d), e) e f), e do artigo 50.º, n.º 1.

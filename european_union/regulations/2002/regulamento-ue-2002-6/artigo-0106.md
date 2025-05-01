@@ -1,3 +1,3 @@
-###### Artigo 106.º — Câmaras de recurso
+###### Artigo 106.º — Câmaras de Recurso
 
-Além das competências que lhes são conferidas pelo artigo 131.o do Regulamento sobre a Marca Comunitária, as câmaras de recurso, instituídas por esse regulamento, são competentes para decidir sobre os recursos apresentados contra decisões dos examinadores, das divisões de anulação e da Administração de Marcas, Desenhos e Modelos e das Questões Jurídicas, no que toca a desenhos ou modelos comunitários.
+Para além das competências que lhe são conferidas pelo artigo 165.º do Regulamento (UE) 2017/1001, as Câmaras de Recurso são competentes para deliberar sobre os recursos apresentados contra as decisões tomadas pelas instâncias do Instituto referidas no artigo 102.º, alíneas a), b) e c), do presente regulamento, no âmbito dos procedimentos previstos no presente regulamento.

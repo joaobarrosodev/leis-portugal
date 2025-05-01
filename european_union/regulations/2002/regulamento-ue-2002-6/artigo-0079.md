@@ -1,15 +1,15 @@
-###### Artigo 79.º — Aplicação da Convenção de Execução
+###### Artigo 79.º — Aplicação das normas da União em matéria de jurisdição e de reconhecimento e execução das decisões em matéria civil e comercial
 
-1. Salvo disposição em contrário do presente regulamento, a Convenção relativa à Competência Judiciária e à Execução de Decisões em Matéria Civil e Comercial, assinada em Bruxelas em 27 de Setembro de 1968 ([^7^](http://publications.europa.eu/resource/cellar/06a939a1-29a7-4b42-93f5-5ed2d30fdb5d.0018.03/DOC_1#E0007)), a seguir designado por «Convenção de Execução», é aplicável aos processos relativos a desenhos ou modelos comunitários e a pedidos de registo de desenhos ou modelos comunitários, bem como aos processos relativos a acções com base em desenhos ou modelos comunitários e desenhos ou modelos nacionais que beneficiam de protecção simultânea.
+1. Salvo disposição em contrário do presente regulamento, são aplicáveis aos processos relativos a desenhos ou modelos da UE e a pedidos de registo de desenhos ou modelos da UE, assim como aos processos relativos a ações simultâneas ou sucessivas instauradas com base em desenhos ou modelos da UE e em desenhos ou modelos nacionais, as normas da União em matéria de jurisdição e de reconhecimento e execução de decisões em matéria civil e comercial.
 
-2. As disposições constantes da Convenção de Execução, aplicáveis por força do disposto no n.º 1, produzirão efeitos em relação a cada Estado-Membro somente na versão que no momento estiver em vigor em relação a esse Estado-Membro.
+2.
 
-3. No que respeita aos processos relativos às acções e pedidos referidos no artigo 81.º:
+No que respeita aos processos resultantes das ações e pedidos referidos no artigo 81.º do presente regulamento:
 
-a) Não são aplicáveis o artigo 2.º, o artigo 4.º, os pontos 1), 3), 4) e 5) do artigo 5.º, o ponto 4) do artigo 16.º e o artigo 24.º da Convenção de Execução;
+a) Não são aplicáveis os artigos 4.º e 6.º, o artigo 7.º, pontos 1, 2, 3 e 5, e o artigo 35.º do Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/abccb71b-4655-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#E0004));
 
-b) Os artigos 17.º e 18.º da referida convenção são aplicáveis dentro dos limites previstos no n.º 4 do artigo 82.º do presente regulamento;
+b) Os artigos 25.º e 26.º do Regulamento (UE) n.º 1215/2012 são aplicáveis dentro dos limites previstos no artigo 82.º, n.º 4, do presente regulamento;
 
-c) As disposições do Título II da referida convenção que são aplicáveis às pessoas domiciliadas num Estado-Membro são igualmente aplicáveis às pessoas que não estejam domiciliadas num Estado-Membro mas que aí tenham um estabelecimento.
+c) As disposições do capítulo II do Regulamento (UE) n.º 1215/2012 aplicáveis às pessoas domiciliadas num Estado-Membro aplicam-se igualmente às pessoas que não estejam domiciliadas num Estado-Membro, mas que aí tenham um estabelecimento.
 
-4. As disposições da Convenção da Execução não produzirão efeitos nos Estados-Membros em que a convenção não tenha ainda entrado em vigor. Até essa entrada em vigor, os processos referidos no n.º 1 serão regidos no Estado-Membro em questão por qualquer convenção bilateral ou multilateral que regulamente as suas relações com o outro Estado-Membro em causa, ou, caso não exista tal convenção, pela legislação nacional respeitante à competência dos tribunais, ao reconhecimento e à execução das decisões.
+3. As remissões feitas no presente regulamento para o Regulamento (UE) n.º 1215/2012 incluem, sempre que adequado, o Acordo entre a Comunidade Europeia e o Reino da Dinamarca relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial, assinado em 19 de outubro de 2005.

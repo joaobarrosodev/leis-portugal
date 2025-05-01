@@ -1,0 +1,3 @@
+###### Artigo 75.º-A — Atribuição de poderes de execução no que respeita à cooperação administrativa
+
+A Comissão adota atos de execução que estabeleçam as disposições pormenorizadas sobre o intercâmbio de informações entre o Instituto e as autoridades dos Estados-Membros e a abertura de processos para consulta a que se refere o artigo 75.º, tendo em conta as restrições às quais está sujeito a acesso a processos relativos a pedidos ou registos de desenhos ou modelos da UE, nos termos do artigo 74.º, quando abertos a terceiros. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 109.º, n.º 2.

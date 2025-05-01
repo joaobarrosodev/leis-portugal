@@ -1,9 +1,5 @@
-###### Artigo 109.º — Comité
+###### Artigo 109.º — Procedimento de comité
 
-1. A Comissão será assistida por um comité.
+1. A Comissão é assistida pelo comité para as questões relativas às regras de execução criado pelo Regulamento (UE) 2017/1001. Este comité é um comité na aceção do Regulamento (UE) n.º 182/2011.
 
-2. Sempre que se fizer referência ao presente número são aplicáveis os artigos 5.o e 7.o da Decisão 1999/468/CE.
-
-O período previsto no n.o 6 do artigo 5.o da Decisão 1999/468/CE é de três meses.
-
-3. O comité aprova o seu regulamento interno.
+2. Caso se remeta para o presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.

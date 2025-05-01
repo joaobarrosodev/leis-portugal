@@ -1,5 +1,5 @@
-###### Artigo 104.º — Administração de Marcas, Desenhos e Modelos e Divisão Jurídica
+###### Artigo 104.º — Serviço responsável pelo registo
 
-1. A Divisão Jurídica e de Administração de Marcas, prevista no artigo 128.o do Regulamento sobre a Marca Comunitária passará a denominar-se Administração de Marcas, Desenhos e Modelos e das Questões Jurídicas.
+1. Para além das competências que lhe são conferidas pelo Regulamento (UE) 2017/1001, compete ao serviço responsável pelo registo tomar decisões relativas às inscrições no Registo ao abrigo do presente regulamento e outras decisões decorrentes da execução do presente regulamento que não sejam da competência dos examinadores ou de uma Divisão de Anulação.
 
-2. Além das competências que lhe são conferidas pelo Regulamento sobre a Marca Comunitária, caberá a esta entidade adoptar as decisões decorrentes da aplicação do presente regulamento que não sejam da competência de um examinador ou de uma divisão de anulação. Em particular, serão da sua responsabilidade as decisões relativas às inscrições no registo.
+2. O serviço responsável pelo registo é igualmente responsável pela manutenção da lista de mandatários autorizados para desenhos ou modelos.

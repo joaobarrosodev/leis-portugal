@@ -1,3 +1,3 @@
 ###### Artigo 21.º — Esgotamento dos direitos
 
-Os direitos conferidos por um desenho ou modelo comunitário não abrangem os actos que incidam sobre um produto em que tenha sido incorporado ou aplicado um desenho ou modelo abrangido pela protecção conferida pelo desenho ou modelo comunitário, quando esse produto tenha sido colocado no mercado, no território da Comunidade, pelo titular do desenho ou modelo comunitário ou com o seu consentimento.
+Quando o produto tenha sido colocado no mercado do Espaço Económico Europeu (EEE) pelo titular do desenho ou modelo da UE ou com o seu consentimento, os direitos conferidos por um desenho ou modelo da UE não abrangem os atos relativos a produtos a se aplica ou em que tenha sido incorporado um desenho ou modelo abrangido pela proteção conferida pelo desenho ou modelo da UE.
