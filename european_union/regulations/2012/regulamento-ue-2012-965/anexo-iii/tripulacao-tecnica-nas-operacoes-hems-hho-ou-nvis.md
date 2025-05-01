@@ -1,16 +1,16 @@
 #### TRIPULAÇÃO TÉCNICA NAS OPERAÇÕES HEMS, HHO OU NVIS
 
-A presente subparte estabelece os requisitos a cumprir pelos operadores quando realizam operações de aeronaves com tripulação técnica no caso dos serviços de emergência médica com helicópteros de transporte aéreo comercial (HEMS), das operações com recurso a sistemas de visão noturna (NVIS) ou das operações com guincho (HHO).
+A presente parte estabelece os requisitos a cumprir pelo operador aéreo quando realiza operações de aeronaves com tripulação técnica no caso dos serviços de emergência médica com helicópteros de transporte aéreo comercial (HEMS), dos serviços de emergência médica com VCA (VEMS), das operações com recurso a sistemas de visão noturna (NVIS) ou das operações de helicóptero com guincho (HHO).
 
-a) Os membros da tripulação técnica envolvidos em operações de transporte aéreo comercial HEMS, HHO ou NVIS só devem ter atribuídas funções se:
+a) Os membros da tripulação técnica envolvidos em operações de transporte aéreo comercial HEMS, VEMS, HHO ou NVIS só devem ter atribuídas funções se:
 
-1) Tiverem no mínimo 18 anos de idade;
+1) tiverem no mínimo 18 anos de idade;
 
-2) Estiverem aptos, do ponto de vista físico e mental, a desempenhar em segurança as obrigações e responsabilidades que lhes foram atribuídas;
+2) estiverem aptos, do ponto de vista físico e mental, a desempenhar em segurança as obrigações e responsabilidades que lhes foram atribuídas;
 
-3) Tiverem concluído toda a formação prevista na presente subparte para o bom desempenho das funções que lhes foram atribuídas;
+3) tiverem concluído toda a formação prevista na presente parte para o bom desempenho das funções que lhes foram atribuídas;
 
-4) Tiverem um nível de proficiência adequado para o desempenho de todas as funções atribuídas em conformidade com os procedimentos especificados no manual de operações;
+4) na sequência de um controlo, lhes tiver sido reconhecido um nível de proficiência adequado para o desempenho de todas as funções atribuídas em conformidade com os procedimentos especificados no manual de operações.
 
 b) Antes de atribuir funções aos membros da tripulação técnica que prestam serviços por conta própria, como independentes e/ou a tempo parcial, o operador deve verificar o cumprimento de todos os requisitos aplicáveis da presente subparte, tendo em conta todos os serviços prestados pelo tripulante técnico a outros operadores, de modo a determinar, designadamente:
 
@@ -24,7 +24,7 @@ b) Após a conclusão da formação inicial, da conversão do operador e da form
 
 c) A formação e os controlos relativos a cada curso devem ser conduzidos por pessoal devidamente qualificado e com experiência das matérias a tratar. O operador deve comunicar à autoridade competente o pessoal responsável pela realização dos controlos;
 
-d) Os controlos que acompanham a formação de conversão do operador e quaisquer voos de familiarização necessários devem ter lugar antes de operarem como tripulantes técnicos necessários nas operações HEMS, HHO ou NVIS;
+d) Os controlos que acompanham a formação de conversão do operador e quaisquer voos de familiarização necessários devem ter lugar antes de operarem como tripulantes técnicos necessários nas operações HEMS, VEMS, HHO ou NVIS;
 
 e) A validade do controlo do membro da tripulação técnica para demonstrar a sua competência na execução dos procedimentos normais e de emergência é de 12 meses de calendário.
 
@@ -50,11 +50,11 @@ a) Uma formação de conversão do operador, incluindo os módulos de CRM pertin
 
 b) A formação de conversão do operador deve incluir:
 
-1) A localização e utilização do equipamento de segurança e de sobrevivência de bordo;
+1) a localização e utilização do equipamento de segurança e de sobrevivência de bordo;
 
-2) Todos os procedimentos normais e de emergência;
+2) todos os procedimentos normais e de emergência;
 
-3) O equipamento de bordo usado para, em voo ou no solo, prestar assistência ao piloto no âmbito de operações HEMS, HHO ou NVIS.
+3) o equipamento de bordo usado para, em voo ou no solo, prestar assistência ao piloto no âmbito de operações HEMS, VEMS, HHO ou NVIS.
 
 a) Caso o equipamento ou os procedimentos para os tipos ou variantes de aparelhos correntemente operados sejam alterados, a tripulação técnica deve completar uma formação em diferenças;
 

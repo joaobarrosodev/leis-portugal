@@ -1,6 +1,6 @@
 #### DOCUMENTAÇÃO DE VOO EM FORMATO ELETRÓNICO (EFB)
 
-a) O operador de transporte aéreo comercial só deve utilizar uma aplicação EFB de tipo B se lhe tiver sido concedida uma aprovação pela autoridade competente para essa utilização.
+a) Um operador de transporte aéreo comercial de aviões ou helicópteros ou um operador IAM só pode utilizar uma aplicação EFB de tipo B se o operador tiver obtido uma aprovação da autoridade competente para essa utilização.
 
 b) A fim de obter a aprovação de operações por parte da autoridade competente para a utilização da aplicação EFB de tipo B, o operador deve dar provas de que:
 

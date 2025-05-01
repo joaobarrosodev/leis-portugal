@@ -2,7 +2,7 @@
 
 a) O operador deve estabelecer um manual de operações (OM), conforme especificado no anexo IV, ponto 8.b., do Regulamento (CE) n.º 216/2008;
 
-b) O conteúdo do manual de operações deve refletir os requisitos estabelecidos no presente anexo, bem como nos anexos IV (parte CAT), V (parte SPA), VI (parte NCC) e VIII (parte SPO), conforme aplicável, não devendo colidir com as condições estabelecidas nas especificações operacionais constantes do certificado de operador aéreo (COA), com a autorização SPO ou com a declaração e a lista de aprovações específicas, conforme aplicável;
+b) O conteúdo do manual de operações deve refletir os requisitos estabelecidos no presente anexo, bem como nos anexos IV (parte CAT), V (parte SPA), VI (parte NCC), VIII (parte SPO) e IX (parte IAM), conforme aplicável, não devendo colidir com as condições estabelecidas nas especificações operacionais constantes do certificado de operador aéreo (COA), com a autorização SPO ou com a declaração e a lista de aprovações específicas, conforme aplicável.
 
 c) O OM pode ser editado em partes separadas;
 
@@ -34,7 +34,7 @@ a) Parte A: Disposições gerais/de base, incluindo todas as políticas operacio
 
 b) Parte B: Questões ligadas à operação de aeronaves, incluindo todas as instruções e procedimentos relacionados com o tipo de aeronave, tendo em conta as diferenças entre tipos/classes, variantes ou aeronaves específicas utilizadas pelo operador;
 
-c) Parte C: Operações de transporte aéreo comercial, incluindo as instruções e informações sobre rotas/objetivos/áreas e aeródromos/locais de operação;
+c) Parte C: Operações CAT com aviões e helicópteros, incluindo instruções e informações sobre rota/função/área e aeródromo/local de operação ou operações IAM com VCA, incluindo instruções e informações sobre rota/função/área e vertiporto/ponto de desvio/local de operação;
 
 d) Parte D: Formação, incluindo todas as instruções relacionadas com a formação do pessoal necessárias para a segurança das operações.
 
@@ -100,13 +100,13 @@ j) Sem prejuízo da concessão, caso a caso, de uma aprovação específica pela
 
 Os dados relativos à aeronave, à tripulação e à viagem devem ser registados relativamente a cada voo, ou série de voos, num diário de bordo da viagem, ou equivalente.
 
-a) Os registos enumerados a seguir devem ser conservados por um período mínimo de cinco anos.
+a) Os registos enumerados a seguir devem ser conservados por um período mínimo de 5 anos:
 
-1) No caso dos operadores CAT, os registos das atividades referidas na subsecção ORO.GEN.200;
+1) No caso dos operadores CAT de aviões e helicópteros e os operadores IAM de VCA, registos das atividades referidas na secção ORO.GEN.200;
 
 2) No caso dos operadores declarados, uma cópia da declaração do operador, os dados das aprovações e o manual de operações;
 
-3) No caso dos titulares de autorizações SPO, para além do disposto na alínea a), ponto 2), os registos relativos à avaliação dos riscos em conformidade com a subsecção SPO.OP.230 e os procedimentos operacionais normalizados associados.
+3) No caso dos titulares de autorizações SPO, para além do disposto na alínea a), ponto 2), os registos relativos à avaliação dos riscos em conformidade com a secção SPO.OP.230 e os procedimentos operacionais normalizados associados.
 
 b) As informações indicadas abaixo, utilizadas na preparação e realização de um voo, bem como os relatórios que lhes estão associados, devem ser conservados durante um período de três meses:
 

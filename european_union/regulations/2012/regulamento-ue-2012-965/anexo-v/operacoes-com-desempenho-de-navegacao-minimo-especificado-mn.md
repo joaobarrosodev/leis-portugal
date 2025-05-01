@@ -1,6 +1,6 @@
 #### OPERAÇÕES COM DESEMPENHO DE NAVEGAÇÃO MÍNIMO ESPECIFICADO (MNPS)
 
-Só é permitido operar aeronaves no espaço aéreo designado sujeito a especificações de desempenho de navegação mínimo (MNPS) em conformidade com procedimentos suplementares regionais, onde são estabelecidas as especificações de desempenho mínimo de navegação, se o operador for titular de uma autorização para realizar esse tipo de operações, emitida pela autoridade competente.
+Só é permitido operar aviões e helicópteros no espaço aéreo designado sujeito a especificações de desempenho de navegação mínimo (MNPS) em conformidade com procedimentos suplementares regionais, onde são estabelecidas as MNPS, se o operador for titular de uma autorização para realizar esse tipo de operações, emitida pela autoridade competente.
 
 Para obter uma aprovação para realizar operações MNPS, o operador deve comprovar à autoridade competente que:
 

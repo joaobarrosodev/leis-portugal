@@ -1,6 +1,6 @@
 #### TRANSPORTE DE MERCADORIAS PERIGOSAS
 
-Sem prejuízo do disposto nos anexos IV (parte CAT), VI (parte NCC), VII (parte NCO) e VIII (parte SPO), o operador só pode realizar transportes aéreos de mercadorias perigosas com a aprovação da autoridade competente.
+Sem prejuízo do disposto nos anexos IV (parte CAT), VI (parte NCC), VII (parte NCO), VIII (parte SPO) e IX (parte IAM) do presente regulamento, o operador só pode realizar transportes aéreos de mercadorias perigosas com a aprovação da autoridade competente.
 
 Para obter uma aprovação para realizar transportes de mercadorias perigosas, o operador deve, ao abrigo das instruções técnicas:
 

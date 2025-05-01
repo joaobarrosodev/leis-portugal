@@ -4,7 +4,9 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Avião», uma aeronave mais pesada do que o ar, com motor e asas fixas, cuja sustentação em voo se obtém devido a reações aerodinâmicas do ar contra as suas asas;
 
-1-A) «Helicóptero», uma aeronave mais pesada do que o ar, cuja sustentação em voo se obtém principalmente devido a reações aerodinâmicas sobre um ou mais rotores que giram impulsionados por um motor em torno de eixos aproximadamente verticais;
+1-A) «Aeronave de asas rotativas», uma aeronave movida a motor, mais pesada do que o ar, que depende principalmente, para a sua sustentação em voo, da elevação gerada por até dois rotores;
+
+1-AA) «Helicóptero», uma aeronave mais pesada do que o ar, cuja sustentação em voo se obtém principalmente devido a reações aerodinâmicas sobre um ou mais rotores que giram impulsionados por motor em torno de eixos aproximadamente verticais;
 
 1-B) «Balão», uma aeronave pilotada mais leve do que o ar, não propulsionada por motor, que se mantém em voo através da utilização de um gás mais leve do que o ar ou de um queimador de bordo, incluindo balões a gás, balões de ar quente, balões mistos e, embora propulsionados por motor, dirigíveis de ar quente;
 
@@ -28,10 +30,30 @@ Para efeitos do presente regulamento, entende-se por:
 
 8) «Operação comercial especializada de alto risco», qualquer operação comercial especializada de uma aeronave conduzida numa área em que a segurança de terceiros em terra possa ficar comprometida em caso de emergência ou, conforme determinado pela autoridade competente do local em que é realizada a operação, qualquer operação comercial especializada de uma aeronave que, devido à sua natureza específica e ao contexto local em que é realizada, representa um risco elevado, nomeadamente para terceiros em terra;
 
-9) «Voo de iniciação», qualquer operação realizada contra remuneração ou outro tipo de retribuição, que consista numa viagem aérea de curta duração, tendo em vista atrair novos formandos ou novos membros, proposta por uma organização de formação referida no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0001)) ou por uma organização criada com o objetivo de promover os desportos aeronáuticos ou a aviação de recreio;
+9) «Voo de iniciação», qualquer operação realizada contra remuneração ou outro tipo de retribuição, que consista numa viagem aérea de curta duração, tendo em vista atrair novos formandos ou novos membros, proposta por uma organização de formação referida no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0001)) ou por uma organização criada com o objetivo de promover os desportos aeronáuticos ou a aviação de recreio;
 
 10) «Voo de competição», qualquer atividade aérea em que a aeronave é utilizada em corridas ou competições aéreas, incluindo os casos em que aeronave é utilizada nos treinos de corridas ou competições aéreas e nas deslocações para e desde o local de realização dessas corridas ou competições;
 
-11) «Demonstração aérea», qualquer atividade aérea deliberadamente realizada com o objetivo de propor uma exibição ou espetáculo no quadro de um evento publicitado e aberto ao público, incluindo os casos em que a aeronave é utilizada nos treinos de uma demonstração aérea e nas deslocações para e desde o local de realização do evento publicitado.
+11) «Demonstração aérea», qualquer atividade aérea deliberadamente realizada com o objetivo de propor uma exibição ou espetáculo no quadro de um evento publicitado e aberto ao público, incluindo os casos em que a aeronave é utilizada nos treinos de uma demonstração aérea e nas deslocações para e desde o local de realização do evento publicitado;
+
+12) «Operações de mobilidade aérea inovadora (IAM)», qualquer operação com uma aeronave com capacidades de descolagem e aterragem vertical (VTOL) em zonas densamente povoadas e em zonas pouco povoadas;
+
+13) «Aeronave com capacidades de descolagem e aterragem vertical (VTOL) — VCA», uma aeronave mais pesada do que o ar, com motor, à exceção de um avião ou de uma aeronave de asas rotativas, capaz de descolagem e aterragem vertical mediante unidades de sustentação e tração utilizadas para proporcionar sustentação durante a descolagem e a aterragem;
+
+14) «Voo VEMS», um voo de VCA a operar com uma aprovação VEMS, onde o transporte imediato e célere é essencial e cujo propósito seja, quer:
+
+a) Facilitar a assistência médica de emergência através do transporte de:
+
+i) pessoal médico;
+
+ii) artigos médicos (equipamento, sangue, órgãos, medicamentos);
+
+iii) pessoas doentes ou feridas e outras pessoas diretamente envolvidas;
+
+b) Realizar qualquer operação em que uma pessoa se encontre em risco de saúde iminente ou antecipado devido ao ambiente e:
+
+i) necessite de ser socorrida ou abastecida; ou
+
+ii) as pessoas, os animais ou o equipamento têm de ser transportados de/para um local de operações VEMS.
 
 O anexo I inclui outras definições para efeitos dos anexos II a [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) VIII**◄**.

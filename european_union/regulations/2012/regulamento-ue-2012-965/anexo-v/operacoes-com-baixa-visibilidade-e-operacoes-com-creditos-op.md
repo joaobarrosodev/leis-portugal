@@ -1,10 +1,10 @@
 #### Operações com baixa visibilidade e operações com créditos operacionais
 
-O operador só deve realizar as seguintes operações se estas forem aprovadas pela autoridade competente:
+Um operador de aviões ou helicópteros só deve realizar as seguintes operações se estas forem aprovadas pela autoridade competente:
 
 a) Operações de descolagem com condições de visibilidade inferiores a um RVR de 400 m;
 
-b) Operações de aproximação por instrumentos em condições de baixa visibilidade; e ainda
+b) Operações de aproximação por instrumentos em condições de baixa visibilidade; e
 
 c) Operações com créditos operacionais, com exceção das operações EFVS 200, que não estejam sujeitas a aprovação específica.
 

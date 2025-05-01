@@ -1,30 +1,32 @@
 #### CERTIFICAÇÃO COMO OPERADOR AÉREO
 
-a) Sem prejuízo do disposto no Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0041)), antes de começar a realizar [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) operações de transporte aéreo comercial**◄**, o operador deve requerer e obter um certificado de operador aéreo (COA) emitido pela autoridade competente;
+a) Sem prejuízo do Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0080)), antes de iniciar operações CAT com aviões ou helicópteros ou operações IAM com VCA, o operador deve solicitar e obter um COA emitido pela autoridade competente.
 
 b) Para tal, o operador deve fornecer à autoridade competente as seguintes informações:
 
-1) Nome oficial e designação comercial, morada e endereço postal do requerente;
+1) nome oficial e designação comercial, morada e endereço postal do requerente;
 
-2) Descrição da operação pretendida, incluindo os tipos e os números das aeronaves a operar;
+2) descrição da operação pretendida, incluindo os tipos e o número de aeronaves a operar;
 
-3) Descrição do sistema de gestão, incluindo a estrutura organizacional;
+3) descrição do sistema de gestão, incluindo a estrutura organizacional;
 
-4) Nome do administrador responsável;
+4) nome do administrador responsável;
 
-5) Nomes das pessoas nomeadas nos termos da subsecção ORO.AOC.135, alínea a), incluindo as suas qualificações e experiência;
+5) nomes das pessoas nomeadas nos termos da secção ORO.AOC.135, alínea a), incluindo as suas qualificações e experiência;
 
-6) Cópia do manual de operações previsto na subsecção ORO.MLR.100;
+6) cópia do manual de operações previsto na secção ORO.MLR.100;
 
-7) Uma declaração de que o requerente verificou e considerou conforme com os requisitos aplicáveis toda a documentação enviada à autoridade competente;
+7) declaração atestando que toda a documentação enviada à autoridade competente foi verificada pelo requerente e considerada conforme com os requisitos aplicáveis.
 
-c) Os requerentes devem demonstrar à autoridade competente:
+c) Os requerentes devem demonstrar à autoridade competente que:
 
-1) Cumprem todos os requisitos do anexo IV do Regulamento (CE) n.º 216/2008, do presente anexo (Parte-ORO), do anexo IV (Parte-CAT) e do anexo V (Parte-SPA) do presente regulamento e do anexo I (Parte-26) do Regulamento (UE) 2015/640 ([^16^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0042));
+1) as operações CAT com aviões e helicópteros cumprem os requisitos essenciais do anexo V do Regulamento (UE) 2018/1139, do presente anexo (parte ORO), do anexo IV (parte CAT) e do anexo V (parte SPA) do presente regulamento, bem como do anexo I (parte 26) do Regulamento (UE) 2015/640 ([^17^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0081));
 
-2) Todas as aeronaves operadas dispõem de um certificado de aeronavegabilidade (CofA) em conformidade com o Regulamento (UE) n.º 748/2012 ou são tomadas em locação sem tripulação, em conformidade com a secção ORO.AOC.110, alínea d); e
+1-A) para as operações IAM com VCA, cumprem os requisitos essenciais do anexo V do Regulamento (UE) 2018/1139, do presente anexo III (parte ORO), do anexo V (parte SPA) e do anexo IX (parte IAM) do presente regulamento, bem como do anexo I (parte 26) do Regulamento (UE) 2015/640;
 
-3) Que a sua organização e gestão são adequadas e proporcionais à dimensão e âmbito das operações.
+2) todas as aeronaves operadas dispõem de um certificado de aeronavegabilidade (CofA) em conformidade com o Regulamento (UE) n.º 748/2012 ou são tomadas em locação sem tripulação, em conformidade com a secção ORO.AOC.110, alínea d); e
+
+3) a sua organização e gestão são adequadas e proporcionais à escala e ao âmbito das operações pretendidas.
 
 As prerrogativas dos operadores, incluindo as concedidas ao abrigo do anexo V (Parte-SPA), são as indicadas nas especificações operacionais, que constam do certificado.
 
@@ -94,19 +96,19 @@ iii) fornecimento à autoridade competente de toda a informação e documentaç�
 
 c) As aprovações referidas nas alíneas a) e b) são descritas nas especificações operacionais.
 
-a) Os titulares de COA podem realizar operações não comerciais em conformidade com o anexo VI (parte NCC) ou com o anexo VII (parte NCO) com aeronaves que constem das especificações de operação do respetivo COA ou do respetivo manual de operações, desde que descrevam detalhadamente as referidas operações no manual de operações, e incluam:
+a) Os titulares de COA podem realizar operações não comerciais em conformidade com o anexo VI (parte NCC) ou com o anexo VII (parte NCO) com aviões ou helicópteros que constem das especificações de operação do respetivo COA ou do respetivo manual de operações, desde que descrevam detalhadamente as referidas operações no manual de operações, e incluam:
 
-1) A definição dos requisitos aplicáveis;
+1) a definição dos requisitos aplicáveis;
 
-2) A identificação clara das eventuais diferenças entre os procedimentos operacionais utilizados nas operações CAT e nas operações não comerciais;
+2) a identificação clara das eventuais diferenças entre os procedimentos operacionais utilizados nas operações CAT e nas operações não comerciais;
 
-3) A forma de garantir que todo o pessoal envolvido nas operações está plenamente familiarizado com os procedimentos associados.
+3) a forma de garantir que todo o pessoal envolvido nas operações está plenamente familiarizado com os procedimentos associados.
 
 b) Os titulares de COA devem cumprir os seguintes requisitos:
 
-1) O anexo VIII (parte SPO) quando efetuam voos de verificação da manutenção com aeronaves a motor complexas;
+1) o anexo VIII (parte SPO) quando efetuam voos de verificação da manutenção com aeronaves a motor complexas;
 
-2) O anexo VII (parte NCO) quando efetuam voos de verificação da manutenção com aeronaves a motor complexas.
+2) o anexo VII (parte NCO) quando efetuam voos de verificação da manutenção com aeronaves a motor complexas.
 
 c) Os titulares de COA que realizam as operações a que se referem as alíneas a) e b) não são obrigados a apresentar uma declaração em conformidade com o disposto no presente anexo.
 

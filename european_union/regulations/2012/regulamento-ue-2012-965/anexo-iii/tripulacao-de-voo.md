@@ -1,22 +1,24 @@
 #### TRIPULAÇÃO DE VOO
 
-A presente subparte estabelece os requisitos a cumprir pelos operadores no que respeita à formação, à experiência e às qualificações da tripulação de voo, e inclui as secções seguintes:
+A presente parte estabelece os requisitos para a formação, experiência e qualificações da tripulação de voo a satisfazer pelo operador aéreo e inclui:
 
-a) SECÇÃO 1 estabelece os requisitos comuns aplicáveis às operações não comerciais de aeronaves a motor complexas e a todas as operações comerciais;
+a) A SECÇÃO 1, que especifica os requisitos comuns;
 
-b) SECÇÃO 2 estabelece os requisitos adicionais aplicáveis às operações de transporte aéreo comercial, à exceção das seguintes: Operações de transporte aéreo comercial de passageiros realizadas durante o dia e de acordo com as regras de voo visual (VFR), com início e fim no mesmo aeródromo ou local de operação e numa área local especificada pela autoridade competente, com:
+b) A SECÇÃO 2, que estabelece os requisitos adicionais aplicáveis às operações CAT com aviões e helicópteros, à exceção das operações CAT de passageiros realizadas durante o dia e de acordo com as regras de voo visual (VFR), com início e fim no mesmo aeródromo ou local de operação e numa área local especificada pela autoridade competente, com:
 
-1) Aviões monomotor a hélice com uma massa máxima certificada à descolagem de 5 700 kg ou inferior e uma MOPSC de cinco lugares ou inferior; ou
+1) aviões monomotor a hélice com uma massa máxima certificada à descolagem de 5 700 kg ou inferior e uma MOPSC de cinco lugares ou inferior; ou
 
-2) Helicópteros diferentes dos helicópteros a motor complexos, monomotor, com uma MOPSC de cinco lugares ou inferior;
+2) helicópteros diferentes dos helicópteros a motor complexos, monomotor, com uma MOPSC de cinco lugares ou inferior.
 
-c) SECÇÃO 3, estabelece os requisitos adicionais aplicáveis às operações comerciais especializadas e às operações referidas na alínea b), pontos 1) e 2).
+c) A SECÇÃO 3, que estabelece os requisitos adicionais aplicáveis às operações comerciais especializadas e às operações referidas na alínea b), pontos 1) e 2).
+
+d) A SECÇÃO 4, que especifica os requisitos adicionais aplicáveis às operações IAM com aeronaves com capacidades de VTOL (VCA) tripuladas.
 
 a) A composição da tripulação de voo e o número de tripulantes de voo nos postos previstos para o efeito não devem ser inferiores aos mínimos especificados no manual de voo da aeronave ou nas restrições operacionais prescritas para a aeronave;
 
 b) Sempre que requerido pelo tipo de operação, a tripulação de voo deve incluir um número adicional de tripulantes, que não poderá ser inferior ao especificado no manual de operações;
 
-c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0044)), adequadas às funções que lhes são atribuídas;
+c) Os tripulantes de voo devem ser titulares de uma licença e de qualificações emitidas ou reconhecidas em conformidade com o Regulamento (UE) n.º 1178/2011 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0083)), adequadas às funções que lhes são atribuídas;
 
 d) Os tripulantes de voo podem ser substituídos durante o voo, nas suas funções aos comandos, por outros tripulantes devidamente qualificados para o efeito;
 
@@ -32,23 +34,23 @@ f) No caso das operações de helicópteros devem ser cumpridos requisitos espec
 
 2) Ter pelo menos 500 horas de voo como piloto em operações multipiloto.
 
-a) Nos termos do anexo V, ponto 8.6, do Regulamento (UE) 2018/1139, o operador deve designar, de entre os membros da tripulação de voo, um piloto com a qualificação de piloto-comandante, de acordo com o anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011, como piloto-comandante ou, nas operações de transporte aéreo comercial, como comandante.
+a) Nos termos do anexo V, ponto 8.6, do Regulamento (UE) 2018/1139, o operador deve designar, de entre os membros da tripulação de voo, um piloto com a qualificação de piloto-comandante, de acordo com o anexo I (Parte-FCL) do Regulamento (UE) n.º 1178/2011, como piloto-comandante ou, nas operações de transporte aéreo comercial com aviões e helicópteros, como comandante.
 
-b) O operador só deverá designar um membro da tripulação de voo para desempenhar as funções de piloto-comandante/comandante se forem aplicáveis todas as seguintes condições:
+b) O operador só pode designar um tripulante de voo como piloto-comandante/comandante se forem aplicáveis todas as seguintes condições:
 
-1) O tripulante de voo tem o nível mínimo de experiência especificado no manual de operações;
+1) o tripulante de voo tem o nível mínimo de experiência especificado no manual de operações;
 
-2) O tripulante de voo tem conhecimentos adequados da rota ou área a sobrevoar e dos aeródromos, incluindo aeródromos alternativos, instalações e procedimentos a utilizar;
+2) o tripulante de voo tem um conhecimento adequado da rota ou área a sobrevoar e dos aeródromos a utilizar, incluindo os aeródromos alternantes, os vertiportos, bem como as instalações e os procedimentos a aplicar;
 
-3) No caso de operações com tripulação múltipla, o tripulante de voo concluiu um curso de comando ministrado pelo operador se for promovido de copiloto para piloto em comando/comandante.
+3) no caso de operações com tripulação múltipla, o tripulante de voo concluiu um curso de comando ministrado pelo operador se for promovido de copiloto para piloto-comandante/comandante.
 
-c) No caso das operações comerciais com aviões e helicópteros, o piloto-comandante/comandante ou piloto em quem possa ser delegada a condução do voo deve ter concluído uma formação inicial de familiarização com a rota ou área a sobrevoar, bem como com os aeródromos, as instalações e os procedimentos a aplicar e manterá atualizados os seus conhecimentos da seguinte forma:
+c) No caso das operações comerciais com aviões e helicópteros e das operações IAM com VCA, o piloto-comandante/comandante ou piloto em quem possa ser delegada a condução do voo deve ter concluído uma formação inicial de familiarização com a rota ou área a sobrevoar, bem como com os aeródromos, vertiportos, locais de desvio, instalações e procedimentos a aplicar e manterá atualizados os seus conhecimentos da seguinte forma:
 
-1) A validade dos conhecimentos do aeródromo deve ser mantida efetuando, pelo menos, uma operação no aeródromo no prazo de 12 meses de calendário.
+1) os conhecimentos dos aeródromos ou vertiportos devem ser mantidos operando pelo menos uma vez num aeródromo ou num vertiporto num período de 12 meses civis;
 
-2) Os conhecimentos sobre itinerários ou áreas devem ser mantidos efetuando pelo menos uma operação nessa rota ou área em cada período de 36 meses. Além disso, é exigida formação de reciclagem em matéria de conhecimentos sobre essas rotas ou áreas se não operar nas mesmas durante 12 meses no período de 36 meses.
+2) os conhecimentos das rotas ou áreas ou dos pontos de desvio devem ser mantidos operando pelo menos uma vez numa rota ou numa área ou num ponto de desvio num período de 36 meses civis; além disso, é exigida formação de refrescamento em matéria de conhecimentos sobre essas rotas ou áreas se não se operar nas mesmas durante 12 meses nesse período de 36 meses civis.
 
-d) Não obstante o disposto na alínea c), no caso de operações VFR diurnas com aviões e helicópteros das classes de desempenho B e C, a formação de familiarização com a rota e os aeródromos pode ser substituída por formação de familiarização com a área.
+d) Não obstante o disposto na alínea c), no caso de operações VFR diurnas com aviões e helicópteros das classes de desempenho B e C, a formação de familiarização com as rotas e os aeródromos pode ser substituída por formação de familiarização com a área.
 
 Sempre que, num projeto de avião, esteja previsto um posto de técnico de voo separado, a tripulação de voo deve incluir um tripulante devidamente qualificado nos termos da regulamentação nacional aplicável.
 
@@ -56,11 +58,11 @@ a) Antes de participar em operações, o tripulante de voo deve ter recebido for
 
 b) A formação sobre o tipo ou classe de aeronave e a formação periódica, bem como o curso de comando, devem incluir módulos de formação em CRM.
 
-a) No caso das operações com aviões ou helicópteros, os tripulantes de voo devem completar a formação de conversão do operador antes de começarem a efetuar voos de linha não supervisionados, nos seguintes casos:
+a) Os tripulantes de voo devem completar a formação de conversão do operador antes de começarem a efetuar voos de linha não supervisionados, nos seguintes casos:
 
-1) Mudança de aeronave, que exija uma nova qualificação de tipo ou classe;
+1) mudança de aeronave, que exija uma nova qualificação de tipo ou classe;
 
-2) Mudança de operador;
+2) cada vez que o membro da tripulação de voo adira a um operador.
 
 b) O curso de conversão do operador deve incluir formação sobre o equipamento da aeronave, conforme pertinente para as funções a desempenhar pelo tripulante de voo.
 
@@ -86,7 +88,7 @@ b) O operador pode definir grupos de tipos de helicópteros monomotor. Uma verif
 
 c) No caso de operações especializadas, os elementos da formação de aeronave/FSTD e o controlo de proficiência do operador que abranjam os aspetos relevantes associados à tarefa especializada e não estejam relacionados com o tipo ou grupo de tipos podem ser creditados aos outros grupos ou tipos, com base numa avaliação dos riscos efetuada pelo operador.
 
-d) Para operações em mais do que um tipo ou variante de helicóptero utilizadas para realizar operações suficientemente análogas, se as provas de voo de linha alternarem entre tipos ou variantes, cada uma deve revalidar a prova de voo de linha para os outros tipos ou variantes de helicópteros.
+d) Para operações em mais do que um tipo ou variante de helicóptero ou VCA utilizados para realizar operações suficientemente análogas, se as provas de voo de linha alternarem entre tipos ou variantes, cada uma deve revalidar a prova de voo de linha para os outros tipos ou variantes de helicópteros ou VCA.
 
 e) O manual de operações deve especificar os procedimentos adequados e as restrições operacionais no caso das operações realizadas em mais de um tipo ou variante de aeronave.
 
@@ -94,7 +96,7 @@ a) Toda a formação, controlos e avaliação requeridos nesta secção devem se
 
 b) Ao estabelecer os programas e planos de formação, o operador deve incluir os elementos pertinentes definidos na parte obrigatória dos dados de adequação operacional estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012.
 
-c) No caso das operações CAT, os programas de formação e verificação, incluindo os programas e a utilização dos meios para executar o programa, tais como dispositivos individuais de treino de simulação de voo (FSTD) e outras soluções de treino, devem ser aprovados pela autoridade competente.
+c) Tanto para as operações CAT com aviões e helicópteros como para as operações IAM com VCA, os programas de formação e de verificação, incluindo os conteúdos e meios para executar o programa, tais como dispositivos individuais de treino de simulação de voo (FSTD) e outras soluções de treino, devem ser aprovados pela autoridade competente.
 
 d) O FSTD utilizado para cumprir os requisitos da presente subparte deve ser qualificado em conformidade com o Regulamento (UE) n.º 1178/2011 e, na medida do possível, deve reproduzir a aeronave utilizada pelo operador. As diferenças entre os FSTD e as aeronaves devem ser descritas e tratadas numa sessão de informação ou ação de formação, conforme adequado.
 
@@ -116,13 +118,15 @@ c) No que respeita ao programa EBT, o pessoal encarregado da avaliação e forma
 
 d) Sem prejuízo do disposto na alínea b), a avaliação de competência de linha deve ser efetuada por um comandante devidamente qualificado nomeado pelo operador e estandardizado nos conceitos EBT e na avaliação de competências (avaliador de linha).
 
-e) Não obstante o disposto na alínea b), a formação em aeronave/FSTD e o controlo de proficiência do operador podem ser realizados por um comandante devidamente qualificado titular de um certificado FI/TRI/SFI e nomeado pelo operador para qualquer uma das seguintes operações:
+e) Não obstante o disposto na alínea b), a formação em aeronave/FSTD e o controlo de proficiência do operador podem ser realizados por um comandante devidamente qualificado, ou por um piloto-comandante no caso de operações IAM, titular de um certificado FI/TRI/SFI e nomeado pelo operador para qualquer uma das seguintes operações:
 
-1) Operações CAT de helicópteros que satisfaçam os critérios definidos na subsecção ORO.FC.005, alínea b), ponto 2;
+1) operações CAT de helicópteros que satisfaçam os critérios definidos na secção ORO.FC.005, alínea b), ponto 2);
 
-2) Operações CAT de helicópteros que não sejam helicópteros a motor complexos, diurnas e em rotas navegadas por referências visuais ao terreno;
+2) operações CAT de helicópteros que não sejam helicópteros a motor complexos, diurnas e em rotas navegadas por referências visuais ao terreno;
 
-3) Operações CAT de aviões da classe de desempenho B que não satisfaçam os critérios definidos na subsecção ORO.FC.005, alínea b), ponto 1.
+3) operações CAT de aviões da classe de desempenho B que não satisfaçam os critérios definidos na secção ORO.FC.005, alínea b), ponto 1);
+
+4) operações IAM com VCA diurnas e em rotas navegadas por referências visuais ao terreno.
 
 f) Não obstante o disposto na alínea b), a formação em aeronave/FSTD e a demonstração de competência/controlo de proficiência do operador podem ser realizados por um piloto-comandante/comandante devidamente qualificado nomeado pelo operador para qualquer das seguintes operações:
 
@@ -549,3 +553,57 @@ a) Cada tripulante de voo deve realizar formação de refrescamento e controlos 
 b) É conveniente ter em conta os casos em que as operações são realizadas de acordo com as IFR ou durante a noite.
 
 c) Os controlos de proficiência do operador têm uma validade de 12 meses.
+
+A composição mínima da tripulação de voo para operações IAM com aeronaves com capacidades de VTOL (VCA) tripuladas deve corresponder à especificada no manual de operações, tendo em conta o número mínimo especificado no manual de voo ou noutros documentos associados ao certificado de aeronavegabilidade (CofA) da aeronave em causa.
+
+a) Antes de começarem a efetuar voos de linha não supervisionados, os tripulantes de voo devem concluir uma formação inicial em CRM.
+
+b) A formação inicial em CRM deve ser conduzida, no mínimo, por um instrutor de CRM devidamente qualificado, que pode ser assistido por especialistas para abordarem questões de formação específicas.
+
+a) A formação em CRM deve ser integrada no curso de formação de conversão do operador.
+
+b) Após terem iniciado um curso de formação de conversão do operador IAM, os tripulantes de voo não devem ser destacados para desempenhar funções de voo noutros tipos ou classes de aeronaves até completarem ou terminarem o curso.
+
+c) A quantidade de formação requerida pelo tripulante de voo no âmbito do curso de conversão do operador IAM deve ser determinada de acordo com as normas aplicáveis em matéria de qualificação e experiência especificadas no manual de operações, tendo em conta a formação e a experiência prévia do tripulante.
+
+d) O tripulante de voo deve passar:
+
+1) no controlo de proficiência do operador IAM e efetuar a formação sobre equipamento de segurança e de emergência e os respetivos controlos, antes de começar a efetuar voos de linha sob supervisão (LIFUS); e
+
+2) a prova de voo de linha após a conclusão do LIFUS.
+
+e) Se as condições operacionais, como requerer um COA novo ou acrescentar um novo tipo ou uma nova classe de aeronave à frota, não permitirem que o operador IAM cumpra os requisitos especificados na alínea d), o operador pode estabelecer um curso de conversão específico, que se destine provisoriamente a um número restrito de tripulantes de voo.
+
+a) Cada tripulante de voo deve completar a formação contínua e os testes pertinentes para o tipo ou variante da VCA em que operam, bem como para o equipamento associado.
+
+b) Controlo de proficiência do operador IAM
+
+1) cada tripulante de voo deve concluir os controlos de proficiência do operador IAM como parte do complemento normal da tripulação, a fim de demonstrar a sua competência na aplicação de procedimentos normais, anormais e de emergência, abrangendo os aspetos relevantes associados às tarefas descritas no manual de operações.
+
+2) reservado.
+
+3) os controlos de proficiência do operador IAM têm uma validade de seis meses civis.
+
+c) Prova de voo de linha
+
+d) Formação sobre equipamento de segurança e de emergência e controlos
+
+e) Formação em CRM
+
+1) todas as fases adequadas da formação periódica devem incluir módulos de CRM.
+
+2) os tripulantes de voo devem efetuar uma formação em CRM composta por módulos específicos. Os temas mais importantes da formação em CRM devem constar de sessões de formação por módulos distribuídos tão uniformemente quanto possível por cada período de três anos.
+
+f) Os tripulantes de voo devem receber formação em terra e em voo num FSTD ou numa VCA, ou uma combinação da formação num FSTD e numa VCA, no mínimo de 12 em 12 meses civis.
+
+a) Os procedimentos ou restrições operacionais estabelecidos no manual de operações e aprovados pela autoridade competente, para realizar qualquer operação em mais do que um tipo ou variante de aparelho, devem abranger:
+
+1) a experiência mínima requerida dos tripulantes de voo;
+
+2) a experiência mínima requerida num tipo ou variante antes de iniciar a formação em e a realização de operações noutro tipo ou variante;
+
+3) o processo de formação e qualificação da tripulação de voo com qualificações de tipo ou variante noutro tipo ou variante; e
+
+4) todos os requisitos em termos de experiência recente aplicáveis a cada tipo ou variante.
+
+b) Os tripulantes de voo não devem operar mais de três tipos ou grupos de aeronaves, incluindo pelo menos uma VCA.

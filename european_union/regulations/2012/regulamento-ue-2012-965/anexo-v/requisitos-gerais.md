@@ -2,17 +2,19 @@
 
 a) A autoridade competente para a emissão de uma aprovação específica é:
 
-1) No caso dos operadores comerciais, a autoridade do Estado-Membro em que o operador tem o seu estabelecimento principal;
+1) para um operador comercial de aviões ou helicópteros, a autoridade do Estado-Membro em que o operador tem o seu estabelecimento principal;
 
-2) No caso dos operadores não comerciais, a autoridade do Estado em que o operador tem o seu estabelecimento principal, se encontra estabelecido ou reside.
+2) para um operador não comercial de aviões ou helicópteros, a autoridade do Estado-Membro em que o operador tem o seu estabelecimento principal, está estabelecido ou reside;
 
-b) Sem prejuízo do disposto na alínea a), ponto 2, no caso dos operadores não comerciais que utilizam aeronaves matriculadas num país terceiro, os requisitos definidos no presente anexo para a aprovação das operações a seguir enumeradas não são aplicáveis se essas aprovações forem emitidas por um país terceiro de matrícula:
+3) para um operador IAM de aeronaves com capacidades de VTOL (VCA), a autoridade do Estado-Membro em que o operador tem o seu estabelecimento principal ou reside.
 
-1) Navegação baseada no desempenho (PBN):
+b) Sem prejuízo do disposto na alínea a), ponto 2, no caso dos operadores não comerciais que utilizam aeronaves ou helicópteros matriculados num país terceiro, os requisitos definidos no presente anexo para a aprovação das operações a seguir enumeradas não são aplicáveis se essas aprovações forem emitidas por um país terceiro de matrícula:
 
-2) Especificações de desempenho de navegação mínimo (MNPS);
+1) navegação baseada no desempenho (PBN);
 
-3) Espaço aéreo com separação vertical mínima reduzida (RVSM);
+2) especificações de desempenho de navegação mínimo (MNPS);
+
+3) espaço aéreo com separação vertical mínima reduzida (RVSM);
 
 4) operações de baixa visibilidade (LVO).
 

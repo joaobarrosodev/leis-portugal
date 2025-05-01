@@ -68,7 +68,11 @@ a) Para efeitos do controlo do cumprimento dos requisitos pertinentes do Regulam
 
 2) Autoridade que age ao abrigo do disposto nas secções ARO.GEN.300, alíneas d) e e), ou na subparte RAMP do anexo II do presente regulamento.
 
-b) O acesso às aeronaves mencionado na alínea a) inclui [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) no caso das operações CAT**◄** a possibilidade de entrar e de permanecer na aeronave durante as operações de voo, salvo decisão em contrário do comandante para a cabina de pilotagem, em conformidade com a secção CAT.GEN.MPA.135, por razões de segurança.
+b) O acesso às aeronaves referido na alínea a) deve:
+
+i) para as operações CAT com aviões e helicópteros, incluir a possibilidade de entrar e de permanecer na aeronave durante as operações de voo, salvo decisão em contrário do comandante para a cabina de pilotagem, em conformidade com a secção CAT.GEN.MPA.135, por razões de segurança;
+
+ii) para as operações IAM com VCA, incluir a possibilidade de entrar e de permanecer na aeronave durante as operações de voo, salvo decisão em contrário do comandante, em conformidade com a secção IAM.GEN.MVCA.135, por razões de segurança.
 
 Após ter sido notificado de constatações, o operador deve:
 
@@ -84,7 +88,7 @@ a) Todas as medidas de segurança prescritas pela autoridade competente, nos ter
 
 b) Todas as instruções de segurança obrigatórias pertinentes emitidas pela Agência, incluindo as diretrizes sobre aeronavegabilidade.
 
-a) O operador comunica à autoridade competente e a qualquer outra organização que o Estado do operador considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0039)) e no Regulamento (UE) n.º 376/2014.
+a) O operador comunica à autoridade competente e a qualquer outra organização que o Estado do operador considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0078)) e no Regulamento (UE) n.º 376/2014.
 
 b) Sem prejuízo do disposto na alínea a), o operador comunica à autoridade competente e à organização responsável pela conceção da aeronave todos os incidentes, avarias, defeitos técnicos, ultrapassagens de limites técnicos ou ocorrências que assinalem a presença de informações imprecisas, incompletas ou ambíguas nos dados de adequação operacional estabelecidos de acordo com o Regulamento (UE) n.º 748/2012, ou outras situações irregulares que tenham ou possam ter colocado em risco a segurança das operações da aeronave e que não tenham dado origem a acidentes ou incidentes graves.
 
@@ -138,36 +142,36 @@ b) O formato dos registos deve ser especificado nos procedimentos do operador;
 
 c) Os registos devem ser armazenados de modo a garantir a sua proteção contra danos, alterações e furto.
 
-a) As aeronaves que figuram no COA de um operador podem continuar a constar do COA se forem operadas numa das seguintes situações:
+a) Um avião ou helicóptero enumerado no COA de um operador pode permanecer no COA se for operado em qualquer das seguintes situações:
 
-1) Pelo próprio titular do COA, para operações especializadas em conformidade com o anexo VIII (parte SPO);
+1) pelo próprio titular do COA, para operações especializadas em conformidade com o anexo VIII (parte SPO);
 
-2) Por outros operadores, para operações não comerciais com aeronaves a motor ou para operações especializadas realizadas em conformidade com o anexo VI (parte NCC), com o anexo VII (parte NCO) ou com o anexo VIII (parte SPO), desde que a aeronave seja utilizada por um período contínuo não superior a 30 dias.
+2) por outros operadores, para operações não comerciais com aeronaves a motor ou para operações especializadas realizadas em conformidade com o anexo VI (parte NCC), com o anexo VII (parte NCO) ou com o anexo VIII (parte SPO), desde que a aeronave seja utilizada por um período contínuo não superior a 30 dias.
 
-b) Quando a aeronave for utilizada em conformidade com a alínea a)2., o titular do COA que fornece a aeronave e o operador que a utiliza devem estabelecer um procedimento:
+b) Quando for utilizado um avião ou helicóptero em conformidade com a alínea a), ponto 2), o titular do COA que fornece o avião ou helicóptero e o operador que o utiliza devem estabelecer um procedimento:
 
-1) Que identifique claramente o operador responsável pelo controlo operacional de cada voo e que descreva a forma como o controlo operacional é transferido entre ambos;
+1) que identifique claramente o operador responsável pelo controlo operacional de cada voo e que descreva a forma como o controlo operacional é transferido entre ambos;
 
-2) Que descreva o processo de transferência da aeronave para o titular do COA.
+2) que descreva o procedimento de transferência do avião ou helicóptero aquando do seu regresso para o titular do COA.
 
-c) O titular do COA deve apresentar à autoridade competente o procedimento referido na alínea b) para aprovação prévia.
+c) O titular do COA deve apresentar à autoridade competente o procedimento referido na alínea b) para aprovação prévia. O titular do COA deve chegar a acordo com a autoridade competente sobre os meios e a frequência da prestação de informações sobre as transferências de controlo operacional nos termos da secção ORO.GEN.130, alínea c).
 
-d) A aeronavegabilidade permanente da aeronave utilizada em conformidade com a alínea a) deve ser gerida pela entidade responsável pela aeronavegabilidade permanente da aeronave incluída no COA, em conformidade com o Regulamento (UE) n.º 1321/2014.
+d) A aeronavegabilidade permanente do avião ou do helicóptero utilizado em conformidade com a alínea a) deve ser gerida pela entidade responsável pela aeronavegabilidade permanente do avião ou helicóptero incluído no COA, em conformidade com o Regulamento (UE) n.º 1321/2014.
 
-e) O titular do COA que fornece a aeronave em conformidade com a alínea a) deve:
+e) O titular do COA que fornece o avião ou o helicóptero em conformidade com a alínea a) deve:
 
-1) Indicar no seu manual de operações a matrícula da aeronave fornecida e o tipo de operações efetuadas com essa aeronave;
+1) indicar no seu manual de operações o número de matrícula do avião ou helicóptero fornecido e o tipo de operações realizadas com esse avião ou helicóptero;
 
-2) Manter-se informado em todas as circunstâncias e manter um registo de cada operador que detenha o controlo operacional da aeronave num determinado momento até que a aeronave seja devolvida ao titular do COA;
+2) permanecer sempre informado e manter registos de cada operador responsável pelo controlo operacional do avião ou helicóptero num dado momento até que o avião ou helicóptero seja devolvido ao titular do COA;
 
-3) Assegurar que as medidas de identificação e avaliação do perigo, bem como as medidas de atenuação dos riscos abrangem todas as operações conduzidas com essas aeronaves.
+3) assegurar que a identificação dos perigos, a avaliação dos riscos e as medidas de mitigação dos riscos que adotou abordam todas as operações realizadas com esse avião ou helicóptero.
 
-f) No que respeita às operações no âmbito do anexo VI (parte NCC) e do anexo VIII (parte SPO), o operador que utiliza a aeronave em conformidade com a alínea a) deve assegurar:
+f) Para as operações realizadas nos termos do anexo VI (parte NCC) e do anexo VIII (parte SPO), o operador que utiliza o avião ou o helicóptero em conformidade com a alínea a) deve assegurar todos os seguintes elementos:
 
-1) Que todos os voos efetuados sob o seu controlo operacional sejam registados na caderneta técnica da aeronave;
+1) todos os voos efetuados sob o seu controlo operacional estão registados na caderneta técnica do avião ou do helicóptero;
 
-2) Que não se efetuem quaisquer alterações nos sistemas ou na configuração da aeronave;
+2) não são introduzidas alterações nos sistemas do avião ou do helicóptero ou na sua configuração;
 
-3) Que qualquer anomalia ou avaria técnica que ocorra enquanto a aeronave estiver sob o seu controlo operacional seja notificada à organização referida na alínea d);
+3) qualquer anomalia ou avaria técnica que ocorra enquanto o avião ou o helicóptero estiver sob o seu controlo operacional seja notificada à organização referida na alínea d);
 
-4) Que o titular do COA recebe uma cópia de qualquer notificação de ocorrências relacionada com os voos efetuados pela aeronave em conformidade com o Regulamento (UE) n.º 376/2014 e com o Regulamento de Execução (UE) 2015/1018 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0040)).
+4) o titular do COA recebe uma cópia de qualquer notificação de ocorrências relacionada com os voos efetuados pelo avião ou helicóptero, redigida em conformidade com o Regulamento (UE) n.º 376/2014 e com o Regulamento de Execução (UE) 2015/1018 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0079)).

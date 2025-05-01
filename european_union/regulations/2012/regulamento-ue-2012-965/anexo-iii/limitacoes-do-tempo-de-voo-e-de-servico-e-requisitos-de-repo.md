@@ -1,6 +1,6 @@
 #### LIMITAÇÕES DO TEMPO DE VOO E DE SERVIÇO E REQUISITOS DE REPOUSO
 
-A presente subparte estabelece as regras a cumprir pelos operadores e pelas respetivas tripulações no que respeita às limitações dos tempos de voo e de serviço e aos requisitos de repouso aplicáveis aos tripulantes.
+A presente parte estabelece os requisitos a cumprir pelos operadores aéreos e pelos membros da sua tripulação de voo e de cabina (tripulação) no que diz respeito às limitações do tempo de voo e de serviço e aos requisitos de repouso para as tripulações de voo afetas a operações de transporte aéreo comercial (CAT) com aviões.
 
 Para efeitos da presente subparte, entende-se por:
 
@@ -66,7 +66,7 @@ ii) em caso de «largada de serviço tardia»: um período de serviço que termi
 
 22) «Rotação»: um serviço ou série de serviços, incluindo pelo menos um serviço de voo e períodos de repouso fora da base, que começa na base e termina com o regresso à base para um período de repouso, em que o operador deixa de ser responsável pelo alojamento do tripulante;
 
-23) «Dia de folga único»: para efeitos do cumprimento do disposto na Diretiva 2000/79/CE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0045)), um período em que o tripulante é libertado de todas as tarefas, incluindo o serviço de assistência, composto por um dia ou duas noites locais, e que é comunicado com antecedência. Pode incluir um período de repouso;
+23) «Dia de folga único»: para efeitos do cumprimento do disposto na Diretiva 2000/79/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0084)), um período em que o tripulante é libertado de todas as tarefas, incluindo o serviço de assistência, composto por um dia ou duas noites locais, e que é comunicado com antecedência. Pode incluir um período de repouso;
 
 24) «Setor»: o segmento de um período de serviço de voo compreendido entre o primeiro movimento de uma aeronave para efeitos de descolagem e a sua imobilização após a aterragem na posição de estacionamento designada;
 

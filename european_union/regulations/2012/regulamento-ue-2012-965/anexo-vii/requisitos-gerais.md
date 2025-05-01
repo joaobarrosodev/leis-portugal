@@ -178,6 +178,6 @@ a) Pode ser estabelecida uma lista de equipamento mínimo (MEL), tendo em conta 
 
 2) Deve ser elaborado um documento para cada aeronave, tendo em conta as condições operacionais e de manutenção pertinentes estabelecidas pelo operador; e
 
-3) A MEL deve basear-se na lista de equipamento mínimo de referência (MMEL), conforme definido nos dados estabelecidos em conformidade com o Regulamento (CE) n.º 748/2012 da Comissão ([^21^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0065)), e não deve ser menos restritiva do que a MMEL;
+3) A MEL deve basear-se na lista de equipamento mínimo de referência (MMEL), conforme definido nos dados estabelecidos em conformidade com o Regulamento (CE) n.º 748/2012 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0104)), e não deve ser menos restritiva do que a MMEL;
 
 b) A MEL e as suas alterações devem ser notificadas à autoridade competente.

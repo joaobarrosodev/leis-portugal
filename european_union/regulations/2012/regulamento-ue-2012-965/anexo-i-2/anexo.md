@@ -1,4 +1,4 @@
-### Definições dos termos usados nos anexos II a VIII
+### Anexo I — Definições dos termos utilizados nos anexos II a IX
 
 Para efeitos do presente regulamento, entende-se por:
 
@@ -62,7 +62,7 @@ d) «aeródromo alternativo de destino»: aeródromo alternativo no qual uma aer
 
 20-A. «Operação de aproximação em circuito», uma operação de aproximação por instrumentos de tipo A para colocar uma aeronave em posição de aterragem numa pista/área de aproximação final e descolagem (FATO) que não está adequadamente localizada para uma aproximação direta;
 
-►M1 21. ◄ «Zona livre de obstáculos», uma área retangular em terra ou na água, controlada pela autoridade competente, selecionada ou preparada como área adequada sobre a qual um avião pode realizar uma parte da sua subida inicial até determinada altitude;
+21. «Zona livre de obstáculos», uma área retangular em terra ou na água, controlada pela autoridade competente, selecionada ou preparada como área adequada sobre a qual uma aeronave pode realizar uma parte da sua subida inicial até determinada altitude;
 
 ►M1 22. ◄ «Teto de nuvens», a altura a que se encontra a base da camada de nuvens mais baixa observada ou prevista nas proximidades de um aeródromo ou local de operação ou numa determinada área de operação, normalmente medida acima da elevação do aeródromo ou, no caso de operações no mar, acima do nível do mar;
 
@@ -80,7 +80,7 @@ d) «aeródromo alternativo de destino»: aeródromo alternativo no qual uma aer
 
 25. «Pista contaminada», uma pista em que uma parte significativa da superfície (em zonas isoladas ou não), dentro do comprimento e da largura necessários, está coberta por uma ou mais das substâncias enumeradas nos descritores das condições da superfície da pista;
 
-26. «Combustível/energia de contingência», o combustível/a energia necessário/a para fazer face a fatores imprevistos que possam influenciar o consumo de combustível/energia até ao aeródromo de destino;
+26. «Combustível/energia de contingência», o combustível necessário para fazer face a fatores imprevistos que possam influenciar o consumo de combustível/energia até ao aeródromo ou vertiporto de destino;
 
 27. «Aproximação final em descida contínua (CDFA)», uma técnica, coerente com procedimentos de aproximação estabilizada, para voar no segmento de aproximação final (FAS) de um procedimento de aproximação de não precisão por instrumentos (NPA) em descida contínua, sem nivelamento, com uma altitude/altura equivalente ou superior à altitude/altura do ponto de aproximação final:
 
@@ -94,7 +94,11 @@ b) Para as operações de aproximação em circuito, até se atingir a altitude/
 
 ►M1 30. ◄ «Fases críticas de voo», no caso dos aviões, a corrida de descolagem, a trajetória de descolagem do voo, a aproximação final, a aproximação falhada, a aterragem, incluindo a corrida de aterragem, e quaisquer outras fases de um voo conforme determinado pelo piloto-comandante ou comandante;
 
-►M1 31. ◄ «Fases críticas de voo», no caso dos helicópteros, a rolagem, o voo estacionário, a descolagem, a aproximação final, a aproximação falhada, a aterragem e quaisquer outras fases de voo, conforme determinado pelo piloto-comandante ou comandante;
+31. «Fases críticas de voo»:
+
+a) no caso dos helicópteros, a rolagem, o voo estacionário, a descolagem, a aproximação final, a aproximação falhada, a aterragem e quaisquer outras fases de voo, conforme determinado pelo piloto-comandante ou comandante;
+
+b) para VCA, a rolagem em terra com passageiros para efeitos de voo ou após a aterragem, a rolagem aérea, o voo estacionário, a descolagem, a aproximação final, a aproximação falhada (borrego), a aterragem e qualquer outra fase de voo, conforme determinado pelo piloto-comandante;
 
 31-A. «Regime atual de combustível/energia», o regime de combustível/energia aprovado, atualmente utilizado pelo operador;
 
@@ -116,7 +120,7 @@ b) Uma ocorrência relacionada com o transporte de mercadorias perigosas, que co
 
 ►M1 38. ◄ «Ponto definido antes da aterragem (DPBL)», o ponto entre a aproximação e a fase de aterragem após o qual a capacidade de um helicóptero para continuar o voo em segurança, com o motor crítico inoperacional, não está garantida, podendo ser necessário efetuar uma aterragem forçada;
 
-►M1 39. ◄ «Distância DR», a distância horizontal percorrida por um helicóptero desde o final da distância disponível para descolagem;
+39. «Distância DR», a distância horizontal percorrida por um helicóptero ou uma VCA desde o final da distância disponível para descolagem;
 
 40. «Contrato de locação sem tripulação», um contrato entre empresas nos termos do qual uma aeronave é operada ao abrigo do certificado de operador aéreo (COA) do locatário ou, no caso das operações comerciais que não sejam CAT, sob a responsabilidade do locatário;
 
@@ -176,7 +180,7 @@ d) Um giroavião ultraleve com uma MTOM de 600 kg, ou inferior, de conceção si
 
 47-F. «Formação baseada em evidências (EBT)», a avaliação e a formação baseadas em dados operacionais e que se caracterizam pelo desenvolvimento e avaliação das capacidades globais de um piloto numa gama de competências (quadro de competências), em vez de pela medição do desempenho em eventos ou manobras individuais;
 
-►M1 48. ◄ «Área de aproximação final e descolagem (FATO)», uma área definida para operações de helicóptero, sobre a qual se completa a fase final da manobra de aproximação até ao voo estacionário ou à aterragem e a partir da qual se inicia a manobra de descolagem. No caso dos helicópteros que realizam operações da classe de desempenho 1, a área definida inclui a área disponível para a descolagem interrompida;
+48. «Área de aproximação final e descolagem (FATO)», uma área definida para operações com helicópteros ou VCA, na qual se completa a fase final da manobra de aproximação para voo estacionário ou aterragem e a partir da qual é iniciada a manobra de descolagem; no caso dos helicópteros que operam na classe de desempenho 1 e das VCA que operam na categoria Reforçada ou equivalente, a área definida inclui a área disponível para descolagem interrompida;
 
 48-A. «Tripulante de voo», tripulante titular de uma licença, encarregado de funções essenciais à operação de uma aeronave durante um período de serviço de voo;
 
@@ -208,9 +212,11 @@ b) No caso dos helicópteros, um simulador de voo completo (FFS), um dispositivo
 
 50-A. «Tempo de voo»:
 
-a) para os aviões, significa o tempo total desde o momento em que o avião se desloca pela primeira vez para descolar até ao momento em que o avião se imobiliza definitivamente no fim do voo;
+a) para os aviões, o tempo total desde o momento em que o avião se desloca pela primeira vez para descolar até ao momento em que o avião se imobiliza definitivamente no fim do voo;
 
-b) para os helicópteros, significa o tempo total desde que as pás do rotor começam a girar para descolar até ao momento em que o helicóptero se imobiliza no fim do voo e as pás do rotor param de girar;
+b) para os helicópteros, o tempo total desde que as pás do rotor começam a girar para descolar até ao momento em que o helicóptero se imobiliza no fim do voo e as pás do rotor param de girar;
+
+c) para as VCA, o tempo total desde que as unidades de sustentação e tração são acionadas para a descolagem até que a aeronave se imobiliza no final do voo e as unidades de sustentação e tração são desligadas;
 
 50-B. «Vigilância do voo» significa, para além de todos os elementos definidos para a «monitorização de voo», o seguimento ativo de um voo por pessoal de controlo operacional devidamente qualificado durante todas as fases do voo, a fim de assegurar que o voo segue a rota prescrita sem desvios ou atrasos inesperados;
 
@@ -218,7 +224,7 @@ b) para os helicópteros, significa o tempo total desde que as pás do rotor com
 
 52-A. «Borrego», a transição de uma operação de aproximação para uma subida estabilizada. Inclui manobras conduzidas em ou acima da MDA/H ou DA/H, ou abaixo da DA/H (aterragens interrompidas);
 
-►M1 53. ◄ «Pessoal dos serviços de emergência de terra», o pessoal dos serviços de emergência de terra (nomeadamente autoridades policiais, bombeiros, etc.) afeto a serviços de emergência médica com helicópteros (HEMS) e cujas tarefas estejam de algum modo relacionadas com operações de helicópteros;
+53. «Pessoal dos serviços de emergência de terra», o pessoal dos serviços de emergência de terra (nomeadamente autoridades policiais, bombeiros, etc.) afeto a serviços de emergência médica com helicópteros (HEMS) ou com VCA (VEMS) e cujas tarefas sejam de algum modo pertinentes para as operações;
 
 ►M1 54. ◄ «Imobilização», a proibição formal de descolagem de uma aeronave e a adoção das medidas necessárias para o efeito;
 
@@ -268,7 +274,7 @@ a) Uma área em que:
 
 i) não é possível efetuar com segurança uma aterragem forçada dado o terreno ser inadequado, ou
 
-ii) os ocupantes do helicóptero não podem ser adequadamente protegidos dos elementos naturais, ou
+ii) os ocupantes do helicóptero ou da VCA não podem ser adequadamente protegidos dos elementos naturais; ou
 
 iii) a intervenção/capacidade de busca e salvamento não é consistente com o tipo de exposição esperada, ou
 
@@ -308,11 +314,27 @@ b) Procedimento de aproximação com guiamento vertical (APV), ou seja, um IAP d
 
 c) Procedimento de aproximação de precisão (PA), ou seja, um IAP baseado em sistemas de navegação concebidos para operações de aproximação por instrumentos tridimensional (3D) de tipo A ou B;
 
-►M1 70. ◄ «Ponto de decisão de aterragem (LDP)», o ponto usado para determinar o desempenho à aterragem, a partir do qual, caso seja detetada uma falha de motor, se pode prosseguir uma aterragem em segurança ou iniciar uma aterragem interrompida;
+70. «Ponto de decisão de aterragem (LDP)»:
+
+a) de helicópteros, o ponto usado para determinar o desempenho à aterragem, a partir do qual, caso seja detetada uma falha de motor, se pode prosseguir uma aterragem em segurança ou iniciar uma aterragem interrompida;
+
+b) de VCA, o ponto usado para determinar o desempenho à aterragem, a partir do qual, na sequência de uma CFP, se pode prosseguir uma aterragem em segurança ou iniciar uma aterragem interrompida;
 
 70-A. «Distância para aterragem à chegada (LDTA)», uma distância para aterragem viável em operações normais com base em dados de desempenho à aterragem e nos procedimentos correlatos determinados para as condições existentes no momento da aterragem;
 
-►M1 71. ◄ «Distância disponível para aterragem (LDA)», o comprimento da pista declarado disponível pelo Estado do aeródromo e adequado para a corrida no solo de um avião quando da aterragem;
+71. «Distância disponível para aterragem»:
+
+a) de aviões (LDAA), o comprimento da pista declarado disponível pelo Estado do aeródromo e adequado para a corrida no solo de um avião quando da aterragem;
+
+b) de helicópteros (LDAH), o comprimento da FATO, acrescido de qualquer área adicional declarada disponível pelo Estado do aeródromo e adequada para que o helicóptero conclua a manobra de aterragem a partir de uma altura definida; e
+
+c) de VCA (LDAV), o comprimento da FATO, acrescido de qualquer área adicional declarada disponível e adequada para que a VCA conclua a manobra de aterragem a partir de uma altura definida;
+
+71-A. «Distância necessária para aterragem (LDR)»:
+
+a) de helicópteros (LDRH), a distância horizontal necessária para aterrar e imobilizar completamente a aeronave a partir de um ponto de 15 m (50 pés) acima da superfície de aterragem; e
+
+b) de VCA (LDRV), a distância horizontal necessária para aterrar e parar completamente a aeronave a partir de um ponto de 15 m (50 pés) acima da superfície de aterragem;
 
 ►M1 72. ◄ «Avião terrestre», uma aeronave de asa fixa concebida para descolar e aterrar em terra, incluindo os anfíbios operados como aviões terrestres;
 
@@ -342,7 +364,7 @@ d) com a finalidade de contribuir para a deteção ou a resolução de avarias;
 
 ►M1 77. ◄ «Configuração operacional máxima de lugares de passageiros (MOPSC)», a capacidade máxima de lugares de passageiros de uma aeronave específica, com exceção dos lugares da tripulação, estabelecida para fins operacionais e especificada no manual de operações. Tomando como base a configuração operacional máxima estabelecida durante o processo de certificação para emissão do certificado de tipo (TC) e do certificado de tipo suplementar (STC) ou para alteração do TC ou STC, conforme pertinente para a aeronave em causa, a MOPSC pode fixar um número igual ou inferior de lugares, dependendo das restrições operacionais;
 
-►M1 78. ◄ «Passageiro médico», uma pessoa com conhecimentos médicos transportada num helicóptero durante um voo HEMS, nomeadamente médicos, enfermeiros e paramédicos;
+78. «Passageiro médico», uma pessoa com conhecimentos médicos transportada num helicóptero durante um voo HEMS, ou numa VCA durante um voo VEMS, nomeadamente médicos, enfermeiros e paramédicos, mas não exclusivamente;
 
 78-A. «Condição de falha menor», uma condição de falha que não reduz significativamente a segurança da aeronave e que envolve ações da tripulação de voo plenamente dentro das suas capacidades;
 
@@ -364,7 +386,7 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 a) É possível efetuar uma aterragem forçada em segurança;
 
-b) Os ocupantes do helicóptero podem ser protegidos dos elementos naturais; e
+b) Os ocupantes do helicóptero ou da VCA podem ser protegidos dos elementos naturais; e
 
 c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de exposição previsto;
 
@@ -404,13 +426,13 @@ c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de 
 
 95-B. «Sistema de dispositivo simples de transporte de pessoal (“PCDS” simples)», um PCDS que cumpre as seguintes condições:
 
-a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0005));
+a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0005));
 
 b) Foi concebido para alojar uma única pessoa (por exemplo, um operador de guincho ou gancho, um técnico especializado ou um fotógrafo) no interior da cabina, ou duas pessoas, no máximo, no exterior da cabina;
 
 c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um cesto;
 
-►M1 96. ◄ «Piloto-comandante», o piloto designado para estar aos comandos e encarregue da condução segura do voo. Nas operações de transporte aéreo comercial, o «piloto-comandante» denomina-se «comandante»;
+96. «Piloto-comandante (PIC)», o piloto designado para o comando do voo e encarregado da condução segura do voo; para efeitos de operações de transporte aéreo comercial com aviões e helicópteros, o «piloto-comandante» deve ser designado «comandante»;
 
 96-A. «EFB portátil», uma plataforma de acolhimento EFB portátil, utilizada na cabina de pilotagem, que não faz parte da configuração da aeronave certificada;
 
@@ -430,19 +452,27 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 ►M1 101. ◄ «Intervalo para retificação», uma limitação da duração das operações com equipamento inoperacional;
 
-►M1 102. ◄ «Distância disponível para descolagem interrompida (RTODAH)», o comprimento da área de aproximação final e de descolagem declarada disponível e adequada para os helicópteros da classe de desempenho 1 completarem uma descolagem interrompida;
+102. «Distância disponível para descolagem interrompida (RTODA)»:
 
-►M1 103. ◄ «Distância necessária para descolagem interrompida (RTODRH)», a distância horizontal necessária desde o início da descolagem até ao ponto em que o helicóptero fica completamente imobilizado na sequência de uma falha de motor e da interrupção da descolagem no ponto de decisão de descolagem;
+a) de helicópteros (RTODAH), o comprimento da área de aproximação final e de descolagem declarada disponível e adequada para os helicópteros da classe de desempenho 1 completarem uma descolagem interrompida; ou
+
+b) de VCA (RTODAV), o comprimento da área de aproximação final e descolagem declarada disponível e adequada para uma VCA concluir uma descolagem rejeitada em conformidade com a categoria em que são operadas;
+
+103. «Distância necessária para a interrupção da manobra de descolagem (RTODR)»:
+
+a) de helicópteros (RTODRH), a distância horizontal necessária desde o início da descolagem até ao ponto em que o helicóptero fica completamente imobilizado na sequência de uma falha de motor e da interrupção da descolagem no ponto de decisão de descolagem;
+
+b) de VCA (RTODRV), a distância horizontal necessária desde o início da descolagem até ao ponto em que a VCA fica completamente imobilizada após uma descolagem interrompida na sequência da deteção de uma CFP no ponto de decisão de descolagem;
 
 103-A. «Especificação RNP (desempenho de navegação exigido)», especificação de navegação para operações PBN que inclui um requisito de vigilância e alerta a bordo do desempenho de navegação;
 
-103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0006));
+103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0006));
 
 103-C. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
 
 ►M1 104. ◄ «Alcance visual da pista (RVR)», a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
 
-104-A. «Aterragem segura», no contexto da política de combustível/energia ou dos regimes de combustível/energia, uma aterragem num aeródromo ou local de operação adequado com pelo menos a reserva final de combustível/energia e em conformidade com os procedimentos operacionais aplicáveis e os mínimos de operação do aeródromo;
+104-A. «aterragem segura», no contexto da política de combustível/energia ou dos regimes de combustível/energia, uma aterragem num aeródromo ou local de operação adequados, ou num ponto de desvio ou vertiporto adequados, com pelo menos a reserva final de combustível/energia remanescente e em conformidade com os procedimentos operacionais e os mínimos de operação de aeródromo aplicáveis;
 
 ►M1 105. ◄ «Aterragem forçada segura», uma aterragem ou amaragem inevitável com uma razoável expectativa de não causar ferimentos nas pessoas a bordo ou na superfície;
 
@@ -464,23 +494,39 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 ►M1 110. ◄ «Aeródromo alternativo ao de descolagem», um aeródromo alternativo no qual, se necessário imediatamente após a descolagem, uma aeronave pode efetuar uma manobra de aterragem caso não seja possível utilizar o aeródromo de partida;
 
-►M1 111. ◄ «Ponto de decisão de descolagem (TDP)», o ponto, usado para determinar o desempenho de descolagem, a partir do qual, em caso de falha de motor, é possível efetuar uma descolagem interrompida ou continuar uma descolagem em segurança;
+111. «Ponto de decisão de descolagem (TDP)»:
+
+a) de helicópteros, o ponto, usado para determinar o desempenho à descolagem, a partir do qual, em caso de falha de motor, é possível efetuar uma descolagem interrompida ou continuar uma descolagem em segurança;
+
+b) de VCA, o primeiro ponto definido pela combinação da velocidade e da altura a partir do qual pode ser efetuada uma descolagem continuada que cumpra o desempenho mínimo certificado (CMP) na sequência de uma CFP e que constitua o último ponto da trajetória de descolagem a partir do qual é assegurada uma descolagem interrompida;
 
 ►M1 112. ◄ «Distância disponível para a descolagem de aviões (TODA)», o comprimento disponível para a corrida de descolagem, acrescido do comprimento da área livre de obstáculos, se fornecido;
 
-►M1 113. ◄ «Distância disponível para a descolagem de helicópteros (TODAH)», o comprimento da área de aproximação final e de descolagem, se fornecido, acrescido do comprimento da área livre de obstáculos declarada disponível e adequada para os helicópteros completarem a descolagem;
+113. «Distância disponível para descolagem (TODA)»:
 
-►M1 114. ◄ «Distância necessária para a descolagem de helicópteros (TODRH)», a distância horizontal necessária desde o início da descolagem até ao ponto em que o aparelho atinge uma velocidade segura de descolagem (VTOSS), uma altura selecionada e um gradiente positivo de subida, após ter sido detetada uma falha do motor crítico no ponto TDP, com os restantes motores a trabalhar dentro dos limites operacionais aprovados;
+a) de helicópteros (TODAH), o comprimento da área de aproximação final e de descolagem, se fornecido, acrescido do comprimento da área livre de obstáculos declarada disponível e adequada para os helicópteros completarem a descolagem;
 
-►M1 115. ◄ «Trajetória de voo à descolagem», a trajetória vertical e horizontal, com o motor crítico inoperacional, a partir de um determinado ponto durante a descolagem até 1 500 pés acima da superfície, no caso dos aviões, e até 1 000 pés acima da superfície, no caso dos helicópteros;
+b) de VCA (TODAV), o comprimento da área de aproximação final e de descolagem, se fornecido, acrescido do comprimento da área livre de obstáculos declarada disponível e adequada para as VCA completarem a descolagem;
 
-►M1 116. ◄ «Massa à descolagem», a massa da aeronave, incluindo toda a carga e passageiros transportados, no início da descolagem, no caso dos helicópteros, e da corrida de descolagem, no caso dos aviões;
+114. «Distância necessária para descolagem (TODR)»:
+
+a) de helicópteros (TODRH), a distância horizontal necessária desde o início da descolagem até ao ponto em que o aparelho atinge uma velocidade segura de descolagem (VTOSS), uma altura selecionada e um gradiente positivo de subida, após ter sido detetada uma falha do motor crítico no ponto TDP, com os restantes motores a trabalhar dentro dos limites operacionais aprovados;
+
+b) de VCA (TODRV), a distância horizontal necessária desde o início da descolagem até ao ponto em que o aparelho atinge a zona segura livre de obstáculos e um gradiente positivo de subida, na sequência de uma falha crítica para o desempenho (CFP) reconhecida no ponto TDP;
+
+115. «Trajetória de voo à descolagem»:
+
+a) a trajetória vertical e horizontal, com o motor crítico inoperacional, a partir de um determinado ponto durante a descolagem até 1 500 pés acima da superfície, no caso dos aviões, e até 1 000 pés acima da superfície, no caso dos helicópteros;
+
+b) para as VCA, a trajetória vertical e horizontal com uma falha crítica para o desempenho (CFP), que vai do ponto de descolagem até um ponto em que a VCA se encontra a uma altura acima da elevação de descolagem compatível com o perfil em rota e não superior a 305 m (1 000 pés);
+
+116. «Massa à descolagem», a massa da aeronave, incluindo toda a carga e passageiros transportados a bordo, no início da descolagem, no caso dos helicópteros ou das VCA, e da corrida de descolagem, no caso dos aviões;
 
 ►M1 117. ◄ «Distância disponível para a corrida de descolagem (TORA)», o comprimento de pista declarado pelo Estado do aeródromo disponível e adequado para a corrida no solo de um avião em fase de descolagem;
 
 117-A. «Técnico especializado», uma pessoa nomeada pelo operador ou por terceiros, ou que atua como uma empresa, que realiza atividades em terra diretamente relacionadas com uma atividade especializada ou realiza atividades especializadas a bordo ou a partir da aeronave;
 
-118. «Membro da tripulação técnica», um membro da tripulação envolvido em operações HEMS, HEMS HEC, HHO ou NVIS de transporte aéreo comercial, que não um membro da tripulação de voo ou de cabina, designado pelo operador para exercer funções na aeronave ou em terra e para prestar assistência ao piloto nas operações HEMS, HEMS HEC, HHO ou NVIS, que podem exigir a utilização de equipamento de bordo especializado;
+118. «Membro da tripulação técnica», um membro da tripulação envolvido em operações HEMS, VEMS, HHO ou NVIS de transporte aéreo comercial, que não um membro da tripulação de voo ou de cabina, designado pelo operador para exercer funções na aeronave ou em terra e para prestar assistência ao piloto nas operações HEMS, VEMS, HHO ou NVIS, que podem exigir a utilização de equipamento de bordo especializado;
 
 ►M1 119. ◄ «Instruções Técnicas (TI)», a última edição em vigor das Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea, incluindo quaisquer suplementos e adendas, aprovada e publicada pela Organização da Aviação Civil Internacional;
 
@@ -552,4 +598,32 @@ ii) Para uma configuração máxima superior a nove lugares, ou
 
 iii) Para funcionar com uma tripulação mínima de dois pilotos, ou
 
-c) Uma aeronave de rotor orientável.
+c) Uma aeronave de rotor orientável;
+
+130. «Movimento em terra», o movimento de uma aeronave na área de movimento de um aeródromo ou de um vertiporto com o auxílio de equipamento externo ou acessório não movido pela aeronave;
+
+131. «Pessoal de terra», o pessoal, com exceção dos membros da tripulação de voo ou da tripulação técnica, afetado a tarefas relacionadas com o movimento em terra da VCA ou qualquer outra assistência em terra prestada às aeronaves, e que recebeu formação sobre os procedimentos operacionais e de segurança pertinentes;
+
+132. «Categoria Reforçada», uma categoria para certificação e operação de VCA de acordo com a qual a aeronave cumpre os requisitos para prosseguir um voo e uma aterragem seguros na sequência de uma falha crítica para o desempenho (CFP);
+
+133. «Desempenho mínimo certificado (CMP)», em relação às VCA, o conjunto de dados de desempenho obtidos tendo em conta o efeito de falhas únicas e de combinações de falhas que não sejam extremamente improváveis em parâmetros de desempenho nominais;
+
+134. «Prossecução de voo e aterragem seguros (CSFL)», em relação a uma VCA operada na categoria Reforçada, que a aeronave é capaz de prosseguir um voo controlado e aterrar num vertiporto, eventualmente utilizando procedimentos de emergência, sem exigir competências de pilotagem ou força excecionais;
+
+135. «Falha crítica para o desempenho (CFP)», em relação às VCA, uma falha ou uma combinação de falhas que resulte na degradação máxima de uma determinada fase de voo e de um parâmetro de desempenho; a definição das falhas críticas para o desempenho é empregue para estabelecer o desempenho mínimo certificado (CMP);
+
+136. «Operação limitada sobre a água», uma operação IAM com uma VCA realizada durante um tempo de voo limitado sobre a água;
+
+137. «Membro da tripulação técnica VEMS», um membro da tripulação técnica (TCM) afetado a um voo VEMS com o objetivo de prestar assistência ao piloto durante a operação de voo e de prestar assistência a qualquer pessoa que necessite de assistência médica;
+
+138. «Base operacional VEMS», um vertiporto em que a VCA, a sua tripulação de voo e os tripulantes VEMS se encontram de prevenção para operações VEMS;
+
+139. «Local de operação VEMS», um local de operação selecionado pelo piloto-comandante para operações, aterragens e descolagens VEMS;
+
+140. «Vertiporto», uma superfície terrestre, aquática, ou estrutura utilizada ou destinada a ser utilizada para a aterragem e descolagem de VCA e para o movimento de VCA;
+
+141. «Vertiporto adequado», um vertiporto em que podem ser operadas VCA, tendo em conta as dimensões, o peso, as trajetórias de aproximação e de partida da aeronave, e que dispõe dos serviços e meios necessários para a operação prevista e está disponível no momento de utilização previsto;
+
+142. «Velocidade segura de descolagem VTOL (VTOSS)», a velocidade mínima a que a subida deve ser alcançada com uma CFP reconhecida no ponto TDP no caso de VCA operadas na categoria Reforçada;
+
+143. «VCA tripulada», uma VCA pilotada por pelo menos um piloto a bordo.

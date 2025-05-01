@@ -26,9 +26,9 @@ b) A aprovação de um acordo de tomada em locação com tripulação é suspens
 
 1) O COA do locador ou do locatário for suspenso ou cancelado;
 
-2) O locador for objeto de uma proibição de operação, nos termos do Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0011));
+2) O locador for objeto de uma proibição de operação, nos termos do Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0011));
 
-3) A aprovação emitida em conformidade com o Regulamento (UE) n.º 452/2014 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0012)) foi suspensa, revogada ou devolvida;
+3) A aprovação emitida em conformidade com o Regulamento (UE) n.º 452/2014 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0012)) foi suspensa, revogada ou devolvida;
 
 c) A aprovação de um acordo de tomada em locação sem tripulação deve ser suspensa ou cancelada se:
 
@@ -38,7 +38,7 @@ c) A aprovação de um acordo de tomada em locação sem tripulação deve ser s
 
 d) Em caso de pedido de aprovação prévia de um acordo de cedência de locação sem tripulação, em conformidade com a secção ORO.AOC.110, alínea e), a autoridade competente deve assegurar:
 
-1) A coordenação adequada com a autoridade competente responsável pela supervisão contínua da aeronave, em conformidade com o Regulamento (UE) n.º 1321/2014 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/f5c9c460-dd8e-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0013)), ou pelas operações da aeronave, caso se trate de entidades diferentes;
+1) A coordenação adequada com a autoridade competente responsável pela supervisão contínua da aeronave, em conformidade com o Regulamento (UE) n.º 1321/2014 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0013)), ou pelas operações da aeronave, caso se trate de entidades diferentes;
 
 2) A aeronave é retirada em tempo útil do COA do operador, com exceção dos casos especificados na subsecção ORO.GEN.310 do anexo III;
 
@@ -64,7 +64,7 @@ a) Ao receber um pedido de emissão ou alteração de uma aprovação específic
 
 b) Ao verificar que o operador demonstrou o cumprimento dos requisitos aplicáveis, a autoridade competente emite ou altera a aprovação. A aprovação deve constar:
 
-1) das especificações operacionais, conforme estabelecido no apêndice II, para as operações de transporte aéreo comercial; ou
+1) das especificações operacionais, conforme estabelecido no apêndice II, para as operações de transporte aéreo comercial com aviões e helicópteros e para as operações de mobilidade aérea inovadora (IAM) com VCA; ou
 
 2) da lista de aprovações específicas, conforme estabelecido no apêndice III, para as operações não comerciais e para as operações especializadas.
 
@@ -95,6 +95,14 @@ d) Se forem notificadas ou identificadas alterações do ambiente de obstáculos
 3) Se os novos obstáculos forem removidos, os operadores podem solicitar ou solicitar novamente uma aprovação para uma operação de helicóptero nos termos da secção CAT.POL.H.225 do anexo IV para o local em causa.
 
 e) A autoridade competente não deve conceder uma aprovação nos termos da secção CAT.POL.H.225 do anexo IV a um sítio de interesse público anteriormente explorado na classe de desempenho 1 na sequência de uma alteração do ambiente de obstáculos.
+
+a) a autoridade competente deve aprovar o regime de combustível/energia proposto por um operador IAM se esse operador demonstrar a conformidade com os requisitos das secções UAM.OP.VCA.190, UAM.OP.VCA.191, [**►C7**](http://publications.europa.eu/resource/celex/32024R1111R%2804%29) UAM.OP.VCA.195 e UAM.OP.MVCA.192 do anexo IX**◄**.
+
+b) além disso, a autoridade competente deve:
+
+1) avaliar se o sistema de gestão e o processo de gestão dos riscos para a segurança do operador IAM podem permitir a aplicação do regime individual de combustível/energia proposto; e
+
+2) estabelecer um plano de supervisão para realizar avaliações periódicas do atual regime de combustível/energia do operador IAM, a fim de verificar a conformidade do regime com os requisitos aplicáveis ou decidir se o regime deve ser alterado ou revogado.
 
 a) A autoridade competente deve aprovar o regime de combustível/energia proposto por um operador de CAT que demonstre a conformidade com todos os requisitos aplicáveis estabelecidos no presente regulamento em matéria de combustível/energia para aviões ou helicópteros envolvidos em CAT.
 

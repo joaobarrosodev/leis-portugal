@@ -4,6 +4,8 @@
 
 1.-A Os operadores que realizam operações CAT com início e fim no mesmo aeródromo ou local de operação com aviões da classe de desempenho B ou com helicópteros não complexos devem cumprir o disposto nos anexos III e IV.
 
+1-B Os operadores só podem realizar operações com VCA no contexto de operações IAM nos termos dos anexos III e IX do presente regulamento.
+
 2.
 
 Os operadores [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) —————**◄** devem cumprir as disposições pertinentes do anexo V quando operam:
@@ -30,6 +32,12 @@ f) Helicópteros usados para realizar operações de transporte aéreo comercial
 
 g) Helicópteros utilizados para operações no mar (HOFO).
 
+h) VCA utilizadas para:
+
+i) transportes de mercadorias perigosas (DG);
+
+ii) VEMS.
+
 3. Os operadores de aviões e helicópteros a motor complexos que realizam operações de transporte aéreo não comercial devem declarar a sua capacidade e os meios de que dispõem para cumprirem as responsabilidades que lhes incumbem relacionadas com a operação da aeronave e para operarem a aeronave em conformidade com o disposto nos anexos III e VI. Em contrapartida, quando realizam operações não comerciais especializadas, esses operadores devem operar as aeronaves em conformidade com as disposições dos anexos III e VIII.
 
 4. Os operadores de aviões e helicópteros diferentes dos aviões e helicópteros a motor complexos, que efetuam operações de transporte não comercial, incluindo operações não comerciais especializadas, devem operar as aeronaves em conformidade com o disposto no anexo VII.
@@ -40,7 +48,11 @@ Em caso de realização de formação de voo dentro ou fora do território da Un
 
 a) Aviões e helicópteros a motor complexos, em conformidade com as disposições do anexo VI;
 
-b) Outros aviões e helicópteros, em conformidade com o disposto no anexo VII.
+b) Outros aviões e helicópteros, em conformidade com o disposto no anexo VII;
+
+c) VCA em conformidade com os requisitos nos termos do anexo IX.
+
+No caso das alíneas a), b) e c) do primeiro parágrafo, as organizações de formação devem cumprir os requisitos estabelecidos no anexo VII (parte ORA) do Regulamento (UE) n.º 1178/2011 e não do anexo III (parte ORO) do presente regulamento. A formação respeitante às VCA só será ministrada por organizações de formação certificadas.
 
 6. Os operadores só devem operar uma aeronave ou helicóptero para realizar operações comerciais especializadas de acordo com o disposto nos anexos III e VIII.
 

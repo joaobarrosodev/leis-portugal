@@ -1,6 +1,6 @@
 #### OPERAÇÕES NO ESPAÇO AÉREO COM MÍNIMOS DE SEPARAÇÃO VERTICAL REDUZIDA (RVSM)
 
-Só é permitido operar aeronaves em espaços aéreos designados onde é aplicada uma separação vertical mínima reduzida de 300 m (1 000 pés) entre o nível de voo (FL) 290 e 400, inclusive, se o operador for titular de uma aprovação para realizar esse tipo de operações, emitida pela autoridade competente.
+Só é permitido operar aviões e helicópteros em espaços aéreos designados onde é aplicada uma separação vertical mínima reduzida de 300 m (1 000 pés) entre o nível de voo (FL) 290 e 410, inclusive, se o operador for titular de uma aprovação para realizar esse tipo de operações, emitida pela autoridade competente.
 
 Para obter uma aprovação para realizar operações RVSM, o operador deve comprovar à autoridade competente que:
 
