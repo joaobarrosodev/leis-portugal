@@ -22,7 +22,7 @@ h) O produto resultante do exercício de direitos patrimoniais relativos ao acer
 
 i) As heranças, legados ou doações, bem como as dações, depósitos, incorporações, permutas ou reintegrações aceites;
 
-j) A percentagem do montante das coimas aplicadas resultantes dos processos de contraordenação instruídos pela DGLAB, enquanto entidade competente no âmbito da proteção legal do património arquivístico e fotográfico;
+j) A percentagem do montante das coimas aplicadas resultantes dos processos de contraordenação instruídos pela DGLAB, enquanto entidade competente no âmbito da proteção legal do património arquivístico, fotográfico e fonográfico;
 
 k) As contrapartidas financeiras decorrentes da concessão de exploração de livrarias, zonas de restauração e similares em instalações da DGLAB e seus serviços dependentes;
 
@@ -33,3 +33,5 @@ l) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outr
 4 - As receitas próprias referidas no n.º 2 são consignadas à realização de despesas da DGLAB durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte, nos termos previstos no decreto-lei de execução orçamental anual.
 
 5 - Os bens e serviços prestados pela DGLAB no âmbito da sua missão são remunerados segundo critérios e tabelas a aprovar por despacho dos membros do Governo responsáveis pelas áreas das finanças e da cultura, neles não se incluindo a venda de bens e produtos próprios das lojas dos serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2025 - Diário da República n.º 67/2025, Série I de 2025-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2025-913816379), em vigor a partir de 2025-05-01

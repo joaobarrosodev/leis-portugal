@@ -28,7 +28,7 @@ b) Promover a qualidade dos arquivos enquanto recurso fundamental ao exercício 
 
 c) Superintender técnica e normativamente e realizar ações de auditorias em todos os arquivos do Estado, autarquias locais e empresas públicas, bem como em todos os conjuntos documentais que, nos termos da lei, venham a integrar o património arquivístico e fotográfico protegido;
 
-d) Assegurar a aplicação das disposições integrantes da lei de bases da política cultura e do regime de proteção e valorização do património cultural, no âmbito do património arquivístico e fotográfico;
+d) Assegurar a aplicação das disposições integrantes da lei de bases da política cultural e do regime de proteção e valorização do património cultural, no âmbito do património arquivístico, fotográfico e fonográfico;
 
 e) Promover o desenvolvimento e a qualificação da rede nacional de arquivos e facilitar o acesso integrado à informação arquivística;
 
@@ -40,9 +40,33 @@ h) Exercer, em representação do Estado, os demais direitos patrimoniais relati
 
 i) Aceitar, em representação do Estado, doações, heranças e legados desde que previamente autorizados pelo membro do Governo responsável pela área da cultura, bem como aceitar dação, depósito, incorporação, permuta ou reintegração de documentos de arquivo;
 
-j) Efetuar a gestão integrada do arquivo histórico e gerir e disponibilizar o acervo de objetos e documentos relativos a factos históricos, nomeadamente da Secretaria-Geral do Governo;
+j) Efetuar a gestão integrada do arquivo histórico, nomeadamente da Secretaria-Geral do Governo e das entidades públicas localizadas no Campus XXI;
 
-k) Proceder à recolha, tratamento e conservação dos arquivos que deixem de ser de uso corrente por parte dos serviços produtores, designadamente da Secretaria-Geral do Governo, assegurando a otimização dos custos globais de ocupação e funcionamento e a sua preservação, sempre que esta atribuição não esteja acometida a outro serviço ou entidade.
+k) Proceder à recolha, tratamento e conservação dos arquivos que deixem de ser de uso corrente por parte dos serviços produtores, designadamente da Secretaria-Geral do Governo, assegurando a otimização dos custos globais de ocupação e funcionamento e a sua preservação, sempre que esta atribuição não esteja acometida a outro serviço ou entidade;
+
+l) Assegurar a gestão e o funcionamento do Arquivo Nacional do Som;
+
+m) Promover a salvaguarda e valorização do património documental sonoro, procedendo ao seu tratamento arquivístico, garantindo a aplicação de diretivas técnicas que assegurem a preservação e a proteção dos bens documentais sonoros;
+
+n) Assegurar os procedimentos e formalidades técnicas necessários à proteção legal do património sonoro, nomeadamente processos de classificação de bens fonográficos em articulação com a Museus e Monumentos de Portugal, E. P. E.;
+
+o) Participar com outras entidades, nacionais e internacionais, na conceção e execução de projetos, ações, e programas específicos, a nível local, nacional e internacional no domínio da arquivística do som e do património documental sonoro;
+
+p) Estabelecer protocolos e contratos de prestação de serviços, a título oneroso ou não, com entidades privadas, nacionais ou estrangeiras, no desempenho de qualquer atividade no domínio dos documentos sonoros;
+
+q) Elaborar, implementar, e coordenar uma estratégia nacional para a promoção do património sonoro e combate a iliteracia sonora;
+
+r) Planear e executar programas e ações de divulgação do património documental sonoro no estrangeiro, contribuindo para uma crescente difusão e reconhecimento da cultura e práticas musicais em Portugal no estrangeiro;
+
+s) Fazer-se representar junto de entidades e organismos internacionais no domínio da arquivística do som e do património sonoro em articulação com o Ministério dos Negócios Estrangeiros, com o Ministério da Educação, Ciência e Inovação e com o Ministério da Cultura;
+
+t) Promover e apoiar ações de salvaguarda do património documental sonoro em países de língua oficial portuguesa, através de apoio técnico e desenvolvimento de projetos de cooperação em articulação com o Ministério dos Negócios Estrangeiros;
+
+u) Dar apoio técnico, em articulação com a Museus e Monumentos de Portugal, E. P. E., com o Património Cultural, I. P., e com a Direção-Geral das Artes, na identificação, reunião e tratamento de fundos documentais sonoros;
+
+v) Preparar um plano de funcionamento adequado que garanta a salvaguarda do património documental sonoro identificado no prazo de uma década, em conformidade com o alerta da UNESCO e da International Association of Sound and Audiovisual Archives, sob o título «Magnetic Tape Alert Project Report», de 2020;
+
+w) Articular com entidades nacionais detentoras de património sonoro no sentido de planear a sua transferência (por depósito ou doação) para o Arquivo Nacional do Som com o propósito de assegurar as melhores condições físicas de preservação dos suportes de som, salvaguarda dos documentos sonoros e gestão do acesso, procurando uma administração eficaz deste património.
 
 4 - São atribuições da DGLAB na área das bibliotecas:
 
@@ -56,10 +80,16 @@ d) Promover a qualidade do serviço de biblioteca pública procedendo, regularme
 
 e) Promover, em conjunto com outras entidades, a formação dos técnicos de bibliotecas;
 
-f) Representar o setor do livro, dos arquivos e das bibliotecas em organismos e fóruns internacionais em articulação com o GEPAC.
+f) Representar o setor do livro, dos arquivos e das bibliotecas em organismos e fóruns internacionais em articulação com o GEPAC;
+
+g) Efetuar a gestão da biblioteca da Secretaria-Geral do Governo e das entidades públicas localizadas no Campus XXI.
 
 5 - A DGLAB possui capacidade editorial própria, bem como capacidade de promover a produção de réplicas e demais material de apoio ao público, assegurando os direitos editoriais ou de autor.
 
 6 - A DGLAB presta serviços de acesso, reprodução e apoio à pesquisa aos fundos documentais que possui.
+
+> Nota: [Artigo 6.º, Decreto-Lei n.º 62/2025 - Diário da República n.º 67/2025, Série I de 2025-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2025-913816379) A alteração às alíneas d) e l) a w) do n.º 3 do presente artigo, produzem efeitos a partir da extinção do mandato da equipa de instalação do Arquivo Nacional do Som, nos termos do n.º 11 da Resolução do Conselho de Ministros n.º 36/2019, de 18 de fevereiro. A alteração à alínea j) do n.º 3 e à alínea g) do n.º 4 do presente artigo, produz efeitos a partir de 1 de novembro de 2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2025 - Diário da República n.º 67/2025, Série I de 2025-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2025-913816379), em vigor a partir de 2025-05-01
 
 > Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 96/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2024-898201693), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
