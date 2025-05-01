@@ -2,29 +2,29 @@
 
 A presente subparte estabelece os direitos e as obrigações gerais dos requerentes e do titular de qualquer certificado emitido, ou a emitir, em conformidade com o presente anexo.
 
-As ações a realizar e as obrigações a assumir pelo titular ou requerente de um certificado para um produto, peça ou equipamento, ao abrigo da presente secção, podem ser realizadas ou assumidas, em seu nome, por toda e qualquer outra pessoa singular ou coletiva, desde que o titular ou requerente do referido certificado possa demonstrar que celebrou um acordo com outra pessoa, com vista a assegurar o cumprimento adequado das obrigações do titular.
+As ações a realizar e as obrigações a assumir pelo titular ou requerente de um certificado para um produto, peça, equipamento, ou unidade de controlo e de monitorização (CMU) ou respetivo componente ao abrigo do presente ponto, podem ser realizadas ou assumidas, em seu nome, por toda e qualquer outra pessoa singular ou coletiva, desde que o titular ou requerente do referido certificado possa demonstrar que celebrou um acordo com outra pessoa, com vista a assegurar o cumprimento adequado das obrigações do titular.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0004)) e nos seus atos delegados e de execução, todas as pessoas singulares ou coletivas que tenham solicitado ou sido titulares de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação pertinente considerada como tendo sido emitida nos termos do presente regulamento devem:
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0005)) e nos seus atos delegados e de execução, todas as pessoas singulares ou coletivas que tenham solicitado ou sido titulares de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação pertinente considerada como tendo sido emitida nos termos do presente regulamento devem:
 
-1. estabelecer e manter um sistema de recolha, investigação e análise dos relatórios de ocorrências, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com o ponto 3 e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. O sistema de comunicação deve incluir:
+1. Estabelecer e manter um sistema de recolha, investigação e análise dos relatórios de ocorrências, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com o ponto 3 e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. O sistema de comunicação deve incluir:
 
-i) relatórios e informações relativas a falhas, avarias, defeitos ou outras ocorrências que causem ou possam ter efeitos adversos na aeronavegabilidade permanente do produto, peça ou equipamento abrangido pelo certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação relevante considerada como tendo sido emitida nos termos do presente regulamento;
+i) relatórios e informações relativos a falhas, avarias, defeitos ou outras ocorrências que causem ou possam ter efeitos adversos na aeronavegabilidade permanente do produto, peça, equipamento, UAS, CMU ou seu componente abrangido pelo certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação relevante considerada como tendo sido emitida nos termos do presente regulamento;
 
 ii) erros, falhas evitadas e perigos não abrangidos pela subalínea i);
 
-2. disponibilizar aos operadores conhecidos do produto, peça ou equipamento e, a pedido, a qualquer pessoa autorizada ao abrigo de outros atos de execução ou delegados, as informações sobre o sistema estabelecido em conformidade com o ponto 1, bem como sobre a forma de apresentar relatórios e informações relacionadas com falhas, avarias, defeitos ou outras ocorrências referidas no ponto 1, alínea i);
+2. Disponibilizar aos operadores conhecidos do produto, peça, equipamento, UAS, CMU ou seu componente e, a pedido, a qualquer pessoa autorizada ao abrigo de outros atos de execução ou delegados, as informações sobre o sistema estabelecido em conformidade com o ponto 1, bem como sobre a forma de apresentar relatórios e informações relacionadas com falhas, avarias, defeitos ou outras ocorrências referidas no ponto 1, subalínea i);
 
-3. comunicar à Agência a deteção de quaisquer falhas, avarias, defeitos ou outras ocorrências relacionadas com um produto, peça ou equipamento abrangido pelo certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação relevante considerada como tendo sido emitida nos termos do presente regulamento, e que constitua, ou seja suscetível de constituir, risco para a segurança.
+3. Comunicar à Agência a deteção de quaisquer falhas, avarias, defeitos ou outras ocorrências relacionadas com um produto, peça, equipamento, UAS, CMU ou seu componente abrangidos pelo certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de projeto de grande reparação ou qualquer outra aprovação relevante considerada como tendo sido emitida nos termos do presente regulamento, e que constitua, ou seja suscetível de constituir, risco para a segurança.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e nos seus atos delegados e de execução, qualquer pessoa singular ou coletiva que possua ou tenha pedido um certificado de aprovação como entidade de produção ao abrigo da subparte G da presente secção, ou que produza um produto, peça ou equipamento ao abrigo da subparte F da presente secção, deve:
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e nos seus atos delegados e de execução, qualquer pessoa singular ou coletiva que seja titular ou tenha requerido um certificado de aprovação como entidade de produção ao abrigo da subparte G da presente secção, ou que produza um produto, peça, equipamento, UAS, CMU ou seu componente ao abrigo da subparte F da presente secção, deve:
 
-1. estabelecer e manter um sistema de recolha e análise dos relatórios de ocorrências, incluindo relatórios sobre erros, falhas evitadas e perigos, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com os pontos 2 e 3 e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
+1. Estabelecer e manter um sistema de recolha e análise dos relatórios de ocorrências, incluindo relatórios sobre erros, falhas evitadas e perigos, a fim de identificar tendências adversas ou corrigir deficiências e de extrair as ocorrências cuja comunicação é obrigatória em conformidade com os pontos 2 e 3 da presente alínea e as que são comunicadas voluntariamente. Para as entidades que tenham o seu estabelecimento principal num Estado-Membro, pode ser estabelecido um sistema único para cumprir os requisitos do Regulamento (UE) n.º 376/2014 e dos seus atos de execução, bem como do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
 
-2. comunicar ao titular da aprovação de projeto responsável todos os casos em que os produtos, peças ou equipamentos foram certificados pela entidade de produção e os eventuais desvios em relação aos dados de projeto aplicáveis foram posteriormente identificados, e investigar com o titular da aprovação de projeto para identificar os desvios suscetíveis de constituir risco para a segurança;
+2. Comunicar ao titular da aprovação de projeto responsável todos os casos em que os produtos, peças, equipamentos, UAS, CMU ou seus componentes foram certificados pela entidade de produção e os eventuais desvios em relação aos dados de projeto aplicáveis foram posteriormente identificados, e investigar com o titular da aprovação de projeto a fim de identificar os desvios suscetíveis de constituir risco para a segurança;
 
-3. comunicar à autoridade competente do Estado-Membro responsável, em conformidade com o ponto 21.1, e à Agência, os desvios que tenham sido identificados em conformidade com o ponto 21.A.3A, alínea b) 2, e suscetíveis de constituir risco para a segurança;
+3. Comunicar à autoridade competente do Estado-Membro responsável, em conformidade com o ponto 21.1, e à Agência, os desvios que tenham sido identificados em conformidade com o ponto 21.A.3A, alínea b), ponto 2, e suscetíveis de constituir risco para a segurança;
 
-4. no caso de a entidade de produção ser fornecedora de uma outra entidade de produção, comunicar igualmente a essa entidade todos os casos em que possua produtos, peças ou equipamentos «aptos para serviço» destinados à mesma e posteriormente identificados como apresentando eventuais desvios aos dados do projeto aplicáveis.
+4. No caso de a entidade de produção ser fornecedora de uma outra entidade de produção, comunicar igualmente a essa entidade todos os casos em que possua produtos, peças, equipamentos, UAS, CMU ou seus componentes «aptos para serviço» destinados à mesma e posteriormente identificados como apresentando eventuais desvios aos dados do projeto aplicáveis.
 
 c) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e nos seus atos delegados e de execução, qualquer pessoa singular ou coletiva, ao comunicar informações em conformidade com as alíneas a), subalínea 3), b) subalínea 2), b) subalínea 3) e b) subalínea 4), protege adequadamente a confidencialidade da pessoa que apresenta o relatório e da(s) pessoa(s) mencionada(s) no mesmo.
 
@@ -34,49 +34,49 @@ e) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Eur
 
 f) Caso a autoridade competente considere ser necessário aplicar medidas para corrigir a deficiência, o titular do certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, aprovação de projeto de grandes reparações, autorização ETSO, ou qualquer outra aprovação relevante considerada como tendo sido emitida em conformidade com o presente regulamento, ou a entidade de produção, conforme o caso, deve apresentar os dados pertinentes à autoridade competente, a pedido desta.
 
-a) Entende-se por «diretiva de aeronavegabilidade» um documento emitido ou adotado pela Agência que obriga à intervenção técnica numa aeronave com vista a repor um nível de segurança aceitável, nos casos em que a segurança da aeronave seja suscetível de ficar comprometida.
+a) Entende-se por «diretiva de aeronavegabilidade» um documento emitido ou adotado pela Agência que obriga à intervenção técnica numa aeronave ou numa CMU com vista a repor um nível de segurança aceitável, nos casos em que os dados periciais mostram que a segurança da aeronave, do UAS ou da CMU seja suscetível de ficar comprometida de outra forma.
 
 b) A emissão de uma diretiva de aeronavegabilidade pela Agência ocorre nos seguintes casos:
 
-1. quando a Agência considerar que a aeronave não apresenta condições de segurança, em virtude de um defeito na aeronave, num motor, hélice, peça ou equipamento instalado nessa aeronave; e
+1. quando a Agência considerar que a aeronave, o UAS ou a CMU não apresenta condições de segurança, em virtude de um defeito na aeronave, num motor, hélice, peça ou equipamento instalado nessa aeronave, ou em virtude de um defeito na CMU ou no respetivo componente; e
 
-2. quando a referida condição seja suscetível de existir ou ocorrer noutras aeronaves.
+2. quando a referida condição seja suscetível de existir ou ocorrer noutras aeronaves, UAS ou CMU.
 
 c) Sempre que a Agência emitir uma diretiva de aeronavegabilidade com vista à correção da condição de insegurança referida na alínea b), ou à solicitação da realização de uma inspeção, o titular do certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, aprovação de projeto de grandes reparações ou autorização ETSO, ou qualquer outra aprovação relevante considerada como tendo sido emitida em conformidade com o presente regulamento, deve:
 
-1. propor as medidas corretivas adequadas ou as inspeções solicitadas, ou ambas, e apresentar à Agência informações pormenorizadas sobre estas propostas com vista à sua aprovação;
+1. propor as medidas corretivas adequadas ou as inspeções solicitadas, ou ambas, e apresentar à Agência informações pormenorizadas sobre estas propostas com vista à sua aprovação; e
 
-2. logo que a Agência aprove as propostas referidas no n.º 1 acima, disponibilizar dados descritivos adequados e instruções de execução a todos os operadores conhecidos ou proprietários do produto, peça ou equipamento em questão e, mediante pedido, a toda e qualquer pessoa que deve satisfazer as disposições da diretiva de aeronavegabilidade.
+2. logo que a Agência aprove as propostas referidas no ponto 1 acima, disponibilizar dados descritivos adequados e instruções de execução a todos os operadores conhecidos ou proprietários do produto, peça, equipamento, UAS, CMU ou seu componente em questão e, mediante pedido, a toda e qualquer pessoa que deve satisfazer as disposições da diretiva de aeronavegabilidade.
 
 d) Uma diretiva de aeronavegabilidade deve conter as seguintes informações essenciais:
 
 1. uma identificação da condição de insegurança;
 
-2. uma identificação da aeronave afetada;
+2. uma identificação da aeronave ou da CMU afetadas;
 
 3. a(s) medida(s) a empreender;
 
 4. o período para a realização da(s) medida(s) acima;
 
-5. a data de entrada em vigor.
+5. a data de entrada em vigor da diretiva de aeronavegabilidade.
 
 O titular de um certificado-tipo, certificado-tipo restrito, certificado-tipo suplementar, autorização ETSO, aprovação de alteração do certificado-tipo ou aprovação de um projeto de reparações deve colaborar com a entidade de produção, na medida do necessário, de modo a garantir:
 
 a) a coordenação satisfatória entre o projeto e a produção, nos termos do disposto nos pontos 21.A.122, 21.A.130, alínea b), subalíneas 3 e 4, 21.A.133 e 21.A.165, alínea c), subalíneas 2) e 3), conforme adequado, e
 
-b) o apoio adequado à aeronavegabilidade permanente do produto, peça ou equipamento.
+b) o apoio adequado à aeronavegabilidade permanente do produto, peça, equipamento, UAS, CMU ou seu componente.
 
 Todas as pessoas singulares ou coletivas que sejam ou tenham requerido um certificado-tipo, um certificado-tipo restrito, um certificado-tipo suplementar, uma autorização ETSO, uma aprovação de projeto ou de reparação, uma licença de voo, um certificado de aprovação como entidade de produção ou uma carta de acordo nos termos do presente regulamento devem:
 
-a) quando projetarem um produto, peça ou equipamento, ou alterações ou reparações aos mesmos, estabelecer um sistema de arquivamento de registos e conservar as informações/dados de projeto pertinentes; essas informações/dados devem ser disponibilizados à Agência a fim de fornecer as informações/dados necessários para garantir a aeronavegabilidade permanente do produto, peça ou equipamento, a validade contínua dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis;
+a) Quando projetarem um produto, peça, equipamento, UAS, CMU ou seu componente, ou alterações ou reparações aos mesmos, estabelecer um sistema de arquivamento de registos e conservar as informações/dados de projeto pertinentes; essas informações/dados devem ser disponibilizados à Agência a fim de fornecer as informações/dados necessários para garantir a aeronavegabilidade permanente do produto, peça, equipamento, UAS, CMU ou seu componente, a validade contínua dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis;
 
-b) quando produzem um produto, peça ou equipamento, registam os pormenores do processo de produção relevantes para a conformidade do produto, peça ou equipamento com os dados de projeto aplicáveis, bem como os requisitos impostos aos seus parceiros e fornecedores, e disponibilizam esses dados à autoridade competente, a fim de fornecer as informações necessárias para garantir a aeronavegabilidade permanente do produto, peça ou equipamento;
+b) Quando produzem um produto, peça, equipamento, CMU ou seu componente, registar os pormenores do processo de produção relevantes para a conformidade do produto, peça, equipamento, CMU ou seu componente com os dados de projeto aplicáveis, bem como os requisitos impostos aos seus parceiros e fornecedores, e disponibilizar esses dados à autoridade competente, a fim de fornecer as informações necessárias para garantir a aeronavegabilidade permanente do produto, peça, equipamento, UAS, CMU ou seu componente;
 
-c) no que respeita às licenças de voo:
+c) No que respeita às licenças de voo:
 
-1. manter os documentos apresentados para estabelecer e justificar as condições de voo e disponibilizá-los à Agência e à respetiva autoridade competente do Estado-Membro, a fim de fornecer as informações necessárias para assegurar a aeronavegabilidade permanente da aeronave;
+1. manter os documentos apresentados para estabelecer e justificar as condições de voo e disponibilizá-los à Agência e à respetiva autoridade competente do Estado-Membro, a fim de fornecer as informações necessárias para assegurar a aeronavegabilidade permanente da aeronave, do UAS e da CMU;
 
-2. sempre que emitam uma licença de voo sob o privilégio das entidades certificadas, mantenham os documentos a ela associados, incluindo registos e documentos de inspeção que fundamentem a aprovação das condições de voo e a emissão da licença de voo, e os coloquem à disposição da Agência e da respetiva autoridade competente do Estado-Membro responsável pela supervisão da entidade, a fim de fornecer as informações necessárias para assegurar a aeronavegabilidade permanente da aeronave;
+2. Sempre que emitam uma licença de voo sob o privilégio das entidades certificadas, manter os documentos a ela associados, incluindo registos e documentos de inspeção que fundamentem a aprovação das condições de voo e a emissão da licença de voo, e colocá-los à disposição da Agência e da respetiva autoridade competente do Estado-Membro responsável pela supervisão da entidade, a fim de fornecer as informações necessárias para assegurar a aeronavegabilidade permanente da aeronave, do UAS e da CMU;
 
 d) conservar registos das competências e qualificações referidas nos pontos 21.A.139 alínea c), 21.A.145 alínea b), 21.A.145 alínea c), 21.A.239 alínea c), 21.A.245 alínea a) ou 21.A.245 alínea e) subalínea 1) do pessoal envolvido nas seguintes funções:
 
@@ -94,29 +94,33 @@ e) conservação de registos da autorização do pessoal, sempre que empregue pe
 
 3. desempenhar a função de verificação independente da demonstração da conformidade nos termos do ponto 21.A.239 alínea d) subalínea 2).
 
-O titular de um certificado-tipo, de um certificado-tipo restrito ou de um certificado-tipo suplementar deve elaborar, conservar e atualizar os originais de todos os manuais ou das variantes incluídas nos manuais exigidos pela fundamentação da certificação de tipo, pela fundamentação da certificação dos dados de adequação operacional e pelos requisitos de proteção ambiental aplicáveis referentes ao produto ou artigo, bem como facultar cópias à Agência, sempre que esta o solicite.
+O titular de um certificado-tipo, de um certificado-tipo restrito ou de um certificado-tipo suplementar deve:
 
-a) O titular de um certificado-tipo, de um certificado-tipo restrito, de um certificado-tipo suplementar, de uma alteração de projeto ou aprovação de projeto de reparação deve desenvolver ou referenciar as instruções necessárias para garantir que a norma de aeronavegabilidade relacionada com o tipo de aeronave e com qualquer peça associada se mantém durante ao longo de todo o ciclo de vida útil da aeronave, aquando da demonstração da conformidade com a fundamentação da certificação de tipo estabelecida e notificada pela Agência em conformidade com o ponto 21.B.80.
+a) Elaborar, conservar e atualizar os originais de todos os manuais ou das variantes incluídas nos manuais exigidos pela fundamentação da certificação de tipo, pela fundamentação da certificação dos dados de adequação operacional e pelos requisitos de proteção ambiental aplicáveis referentes ao produto, UAS, CMU ou artigo, bem como facultar cópias à Agência, sempre que esta o solicite;
+
+b) Para aeronaves não tripuladas, determinar se a instalação de uma CMU num ambiente físico é necessária e fornecer ao operador todas as instruções necessárias para a instalação da CMU e para que a sua instalação seja autorizada em conformidade com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 da Comissão [*relativo à aeronavegabilidade permanente dos sistemas de aeronaves não tripuladas certificados e dos seus componentes, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas.*«*C(2024)1569». Serviço das Publicações: adicionar o número de adoção*].
+
+a) O titular de um certificado-tipo, de um certificado-tipo restrito, de um certificado-tipo suplementar, de uma alteração de projeto ou aprovação de projeto de reparação deve desenvolver ou referenciar as instruções necessárias para garantir que a norma de aeronavegabilidade relacionada com o tipo de aeronave, o UAS e o tipo de CMU e com qualquer peça associada ou componente de CMU se mantém ao longo de todo o ciclo de vida útil da aeronave ou do UAS, aquando da demonstração da conformidade com a fundamentação da certificação de tipo estabelecida e notificada pela Agência em conformidade com o ponto 21.B.80.
 
 b) Pelo menos um conjunto de instruções completas de aeronavegabilidade permanente deverá ser fornecido pelo titular de:
 
-1. um certificado-tipo ou certificado-tipo restrito a cada proprietário conhecido de um ou mais produtos aquando da sua entrega ou da emissão do primeiro certificado de aeronavegabilidade ou do certificado de aeronavegabilidade restrito para as aeronaves afetadas, consoante o que ocorrer mais tarde;
+1. Um certificado-tipo ou certificado-tipo restrito para cada proprietário conhecido de um ou mais produtos, UAS ou CMU aquando da sua entrega ou da emissão do primeiro certificado de aeronavegabilidade ou do certificado de aeronavegabilidade restrito para as aeronaves afetadas, consoante o que ocorrer mais tarde;
 
-2. um certificado-tipo suplementar ou uma aprovação de projeto para todos os operadores conhecidos do produto afetado pela alteração aquando da autorização de colocação em serviço do produto modificado;
+2. Um certificado-tipo suplementar ou uma aprovação de projeto para todos os operadores conhecidos do produto, do UAS ou da CMU afetados pela alteração aquando da autorização de colocação em serviço do produto modificado ou da CMU modificada;
 
-3. uma aprovação de projeto de reparação a todos os operadores conhecidos do produto afetado pela reparação após a autorização de colocação em serviço do produto em que o projeto de reparação é incorporado. O produto, peça ou equipamento reparado pode ser certificado como apto para serviço antes de as instruções de aeronavegabilidade permanente serem concluídas, desde que o período de serviço seja limitado e mediante acordo prévio da Agência.
+3. Uma aprovação de projeto de reparação a todos os operadores conhecidos do produto ou da CMU afetados pela reparação assim que estes forem dados como aptos para o serviço incluindo o projeto de reparação em causa; o produto, peça, equipamento, CMU ou seu componente reparados podem ser considerados aptos para o serviço antes de as instruções relacionadas com a aeronavegabilidade permanente terem sido preenchidas, mas por um período de serviço limitado, e mediante acordo prévio da Agência.
 
-c) Em derrogação do disposto na alínea b), o titular do certificado-tipo ou do certificado-tipo restrito pode prorrogar disponibilidade de uma parte das instruções relativas à aeronavegabilidade permanente, de acordo com instruções de execução minuciosas de natureza programada, até depois da entrada em serviço do produto ou do produto modificado, devendo, porém, disponibilizar essas instruções antes de a utilização desses dados ser necessária para o produto ou produto modificado.
+c) Em derrogação do disposto na alínea b), o titular do certificado-tipo ou do certificado-tipo restrito pode prorrogar a disponibilidade de uma parte das instruções relativas à aeronavegabilidade permanente, de acordo com instruções de execução minuciosas de natureza programada, até depois da entrada em serviço do produto ou da CMU, ou do produto modificado ou da CMU modificada, devendo, porém, disponibilizar essas instruções antes de a utilização desses dados ser necessária para o produto ou produto modificado.
 
-d) O titular da certificação de projeto, vinculado à prestação de instruções para a aeronavegabilidade permanente em conformidade com a alínea b), deve também introduzir alterações nessas instruções a todos os operadores conhecidos do produto afetado pela alteração e, a pedido, a qualquer outra pessoa responsável pelo cumprimento dessas alterações. O titular da certificação de projeto deve demonstrar à Agência, a pedido, a adequação do processo de alteração das instruções de aeronavegabilidade permanente, disponível em conformidade com o presente ponto.
+d) O titular da aprovação de projeto, vinculado à prestação de instruções para a aeronavegabilidade permanente em conformidade com a alínea b), deve também disponibilizar as alterações a essas instruções a todos os operadores conhecidos do produto, do UAS ou da CMU afetados pela alteração e, a pedido, a qualquer outra pessoa responsável pelo cumprimento dessas alterações. O titular da aprovação de projeto deve demonstrar à Agência, a pedido, a adequação do processo de alteração das instruções de aeronavegabilidade permanente, disponível em conformidade com o presente ponto.
 
 Todas as pessoas singulares ou coletivas que sejam ou tenham requerido um certificado-tipo, um certificado-tipo restrito, um certificado-tipo suplementar, uma autorização ETSO, uma aprovação de alteração de projeto ou de reparação, um certificado de aeronavegabilidade, um certificado de ruído, uma licença de voo, um certificado de aprovação como entidade de projeto, um certificado de aprovação como entidade de produção ou uma carta de acordo nos termos do presente regulamento devem:
 
-a) Conceder à autoridade competente o acesso a qualquer instalação, produto, peça ou equipamento, documento, registo, dados, processo, procedimento ou qualquer outro material, a fim de analisar qualquer relatório, efetuar qualquer inspeção ou realizar ou testemunhar quaisquer voos e ensaios em terra, conforme necessário, a fim de verificar a conformidade inicial e contínua da organização com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
+a) Conceder à autoridade competente o acesso a qualquer instalação, produto, peça, equipamento, CMU, componente da CMU, documento, registo, dados, processo, procedimento ou qualquer outro material, a fim de analisar qualquer relatório, efetuar qualquer inspeção ou realizar ou testemunhar quaisquer voos e ensaios em terra, conforme necessário, a fim de verificar a conformidade inicial e contínua da organização com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução;
 
 b) Tomar medidas para assegurar que a autoridade competente tem acesso, tal como previsto na alínea a), também aos parceiros, fornecedores e subcontratantes da pessoa singular ou coletiva.
 
-A presente subparte estabelece os procedimentos para a emissão de certificados-tipo para produtos e certificados-tipo restritos para aeronaves, e define os direitos e obrigações dos requerentes e titulares desses certificados.
+A presente subparte estabelece os procedimentos para a emissão de certificados-tipo para produtos e CMU e certificados-tipo restritos para aeronaves, e define os direitos e obrigações dos requerentes e titulares desses certificados.
 
 Toda e qualquer pessoa singular ou coletiva que tenha demonstrado, ou venha a demonstrar, que reúne os requisitos previstos no ponto 21.A.14 pode requerer um certificado-tipo ou um certificado-tipo restrito, nos termos das condições estabelecidas na presente subparte.
 
@@ -140,27 +144,27 @@ c) Em derrogação ao disposto na alínea a), um requerente pode demonstrar a su
 
 a) O requerimento de um certificado-tipo ou de um certificado-tipo restrito deve ser apresentado de acordo com os critérios estipulados pela Agência.
 
-b) O requerimento de um certificado-tipo ou de um certificado-tipo restrito deve incluir, no mínimo, os dados descritivos preliminares do produto, a utilização a que se destina e o tipo de operações para as quais a certificação é requerida. Além disso, deve incluir um programa de certificação para efeitos de demonstração da conformidade de acordo com o disposto no ponto 21.A.20, ou ser completado por este após o requerimento inicial, que consiste no seguinte:
+b) O requerimento de um certificado-tipo ou de um certificado-tipo restrito deve incluir, no mínimo, os dados descritivos preliminares do produto, do UAS ou da CMU, e o tipo de operações para as quais a certificação é requerida. Além disso, deve incluir um programa de certificação para efeitos de demonstração da conformidade de acordo com o disposto no ponto 21.A.20, ou ser completado por este após o requerimento inicial, que consiste no seguinte:
 
-1. uma descrição pormenorizada do projeto de tipo, incluindo todas as configurações para as quais é requerida a certificação;
+1. Uma descrição pormenorizada do projeto de tipo, incluindo todas as configurações para as quais é requerida a certificação;
 
-2. as características e limitações operacionais propostas;
+2. As características e limitações operacionais propostas;
 
-3. a utilização a que o produto se destina e o tipo de operações para as quais é requerida a certificação;
+3. A utilização a que o produto, o UAS ou a CMU se destina e o tipo de operações para as quais é requerida a certificação;
 
-4. uma proposta relativa à fundamentação da certificação de tipo, à fundamentação da certificação dos dados de adequação operacional e aos requisitos de proteção ambiental iniciais, elaborada em conformidade com os requisitos e as opções especificados nos pontos 21.B.80, 21.B.82 e 21.B.85;
+4. Uma proposta relativa à fundamentação da certificação de tipo, à fundamentação da certificação dos dados de adequação operacional e aos requisitos de proteção ambiental iniciais, elaborada em conformidade com os requisitos e as opções especificados nos pontos 21.B.80, 21.B.82 e 21.B.85;
 
-5. uma proposta de programa de certificação que discrimine os grupos representativos de atividades e de dados de demonstração da conformidade, incluindo uma proposta relativa aos meios de conformidade e aos documentos de conformidade conexos;
+5. Uma proposta de programa de certificação que discrimine os grupos representativos de atividades e de dados de demonstração da conformidade, incluindo uma proposta relativa aos meios de conformidade e aos documentos de conformidade conexos;
 
-6. uma proposta de avaliação dos grupos representativos de atividades e de dados de demonstração da conformidade, incidindo sobre a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional ou os requisitos de proteção ambiental, bem como sobre o impacto potencial dessa não conformidade na segurança dos produtos ou na proteção ambiental. A avaliação proposta deve ter em conta, pelo menos, os elementos indicados nas subalíneas 1 a 4 do ponto 21.B.100, alínea a). Com base nesta avaliação, o requerimento deve incluir uma proposta para a participação da Agência na verificação das atividades e dos dados de demonstração da conformidade; e
+6. Uma proposta de avaliação dos grupos representativos de atividades e de dados de demonstração da conformidade, incidindo sobre a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional ou os requisitos de proteção ambiental, bem como sobre o impacto potencial dessa não conformidade na segurança ou na compatibilidade ambiental dos produtos ou UAS, ou na segurança da CMU. A avaliação proposta deve ter em conta, pelo menos, os elementos indicados no ponto 21.B.100, alínea a), subalíneas 1 a 4. Com base nessa avaliação, o requerimento deve incluir uma proposta para a participação da Agência na verificação das atividades e dos dados de demonstração da conformidade;
 
-7. um projeto de calendário incluindo as principais etapas.
+7. Um projeto de calendário incluindo as principais etapas.
 
 c) Após a sua apresentação inicial à Agência, o programa de certificação deve ser atualizado pelo requerente quando se verifiquem alterações ao projeto de certificação que afetem qualquer das subalíneas 1 a 7 da alínea b).
 
 d) O requerimento de um certificado-tipo ou de um certificado-tipo restrito para uma aeronave deve incluir um requerimento suplementar de aprovação dos dados de adequação operacional, ou ser completado por este após o requerimento inicial.
 
-e) O requerimento de um certificado-tipo ou de um certificado-tipo restrito para aviões ou autogiros de grande porte será válido por cinco anos e o requerimento de qualquer outro certificado-tipo ou certificado-tipo restrito será válido por três anos, salvo se o requerente demonstrar, no momento do requerimento, que o seu produto requer um prazo mais alargado para demonstrar e declarar a conformidade, e sob reserva de aprovação pela Agência da prorrogação do referido prazo.
+e) O requerimento de um certificado-tipo ou de um certificado-tipo restrito para aviões ou aeronaves de asas rotativas de grande porte será válido por cinco anos e o requerimento de qualquer outro certificado-tipo ou certificado-tipo restrito será válido por três anos, salvo se o requerente demonstrar, no momento do requerimento, que o seu produto, UAS ou CMU requer um prazo mais alargado para demonstrar e declarar a conformidade, e sob reserva de aprovação pela Agência da prorrogação do referido prazo.
 
 f) Nos casos em que não tiver sido emitido um certificado-tipo ou um certificado-tipo restrito, ou em que seja óbvio que o certificado-tipo não será emitido, dentro do prazo estipulado na alínea e), o requerente pode:
 
@@ -169,6 +173,8 @@ f) Nos casos em que não tiver sido emitido um certificado-tipo ou um certificad
 2. solicitar uma prorrogação do prazo previsto na alínea e) e propor uma nova data para a emissão do certificado-tipo ou do certificado-tipo restrito. Nesse caso, o requerente deve cumprir a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental, conforme estabelecidos e notificados pela Agência nos termos dos pontos 21.B.80, 21.B.82 e 21.B.85 numa data a determinar pelo requerente. No entanto, essa data não pode preceder a nova data proposta pelo requerente para a emissão do certificado-tipo ou do certificado-tipo restrito em mais de cinco anos para o requerimento de um certificado-tipo ou de um certificado-tipo restrito para aviões ou autogiros de grande porte, nem em mais de três anos para o requerimento de qualquer outro certificado-tipo ou certificado-tipo restrito.
 
 Toda e qualquer pessoa singular ou coletiva que proponha uma alteração a um produto deve requerer um novo certificado-tipo, caso a Agência considere que a alteração a nível de projeto, potência, impulso ou massa seja de molde a exigir uma investigação completa da conformidade com a fundamentação de certificação de tipo aplicável.
+
+Toda e qualquer pessoa singular ou coletiva que proponha uma alteração a um UAS ou a uma CMU deve requerer um novo certificado-tipo, caso a Agência considere que a alteração a nível de projeto seja de molde a exigir uma investigação completa da conformidade com a fundamentação de certificação de tipo aplicável.
 
 a) Na sequência da aceitação do programa de certificação pela Agência, o requerente deve demonstrar a conformidade com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis, conforme estabelecidos e notificados ao requerente pela Agência nos termos dos pontos 21.B.80, 21.B.82 e 21.B.85, devendo igualmente fornecer à Agência os meios de demonstração dessa conformidade.
 
@@ -180,33 +186,39 @@ d) Após a conclusão de todas as demonstrações de conformidade de acordo com 
 
 1. demonstrou a conformidade com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental, conforme estabelecidos e notificados pela Agência, de acordo com o programa de certificação aceite pela Agência; e
 
-2. não foi identificada qualquer particularidade ou característica que possa comprometer a segurança do produto para as utilizações relativamente às quais se requer a certificação.
+2. não tenha sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto, do UAS ou da CMU para as utilizações relativamente às quais se requer certificação.
 
 e) O requerente deve apresentar à Agência a declaração de conformidade prevista na alínea d). Se o requerente for titular de uma certificação de entidade de projeto adequada, a declaração de conformidade deve ser feita de acordo com as disposições da subparte J e apresentada à Agência.
 
-a) Para efeitos de emissão de um certificado-tipo de um produto ou, se a aeronave não cumprir os requisitos essenciais do anexo II do Regulamento (UE) 2018/1139, um certificado-tipo restrito de uma aeronave, o requerente deve:
+a) Para efeitos de emissão de um certificado-tipo de um produto ou de uma CMU ou, se o certificado-tipo restrito da aeronave não cumprir os requisitos essenciais do anexo II do Regulamento (UE) 2018/1139, o requerente deve:
 
 1. demonstrar a sua capacidade, em conformidade com o disposto no ponto 21.A.14;
 
-2. cumprir o disposto no ponto 21.A.20;
+2. demonstrar o cumprimento do disposto no ponto 21.A.20;
 
-3. demonstrar que o motor e a hélice, caso sejam instalados na aeronave:
+3. para um certificado-tipo de aeronave ou um certificado-tipo restrito, demonstrar que o motor ou hélice, ou ambos, caso sejam instalados na aeronave:
 
-A) dispõem de um certificado-tipo emitido ou determinado em conformidade com o presente regulamento; ou
+i) dispõem de um certificado-tipo emitido ou determinado em conformidade com o presente regulamento; ou
 
-B) demonstraram a sua conformidade com a fundamentação da certificação de tipo estipulada para as aeronaves e com os requisitos de proteção ambiental designados e notificados pela Agência como sendo necessários para assegurar o voo da aeronave em condições de segurança.
+ii) está (estão) conforme(s) com a fundamentação de certificação de tipo de aeronave estipulada para as aeronaves à exceção das aeronaves não tripuladas, ou com a fundamentação de certificação de tipo de UAS para aeronaves não tripuladas, e com os requisitos de proteção ambiental designados e notificados pela Agência como sendo necessários para assegurar o voo da aeronave em condições de segurança;
 
-b) Em derrogação ao disposto na alínea a), subalínea 2, e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), o requerente tem direito a que o certificado-tipo ou o certificado-tipo restrito da aeronave seja emitido antes de ter demonstrado a conformidade com a fundamentação da certificação dos dados de adequação operacional, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
+4. para um certificado-tipo de aeronave ou um certificado-tipo restrito:
+
+i) demonstrar conformidade com a fundamentação de certificação de tipo do UAS de acordo com o ponto 21.B.80;
+
+ii) demonstrar que a CMU possui um certificado-tipo emitido em conformidade com o presente regulamento, caso a CMU tenha sido certificada em separado da aeronave não tripulada.
+
+b) Em derrogação ao disposto na alínea a), subalínea 2), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), o requerente tem direito a que o certificado-tipo ou o certificado-tipo restrito da aeronave seja emitido antes de ter demonstrado a conformidade com a fundamentação da certificação dos dados de adequação operacional aplicáveis, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
 
 a) O projeto de tipo deve englobar:
 
-1. os desenhos e as especificações, bem como uma listagem desses desenhos e especificações, necessários para definir a configuração e as características de projeto do produto, demonstrando que as mesmas estão conformes com a fundamentação da certificação de tipo e os requisitos de proteção ambiental aplicáveis;
+1. os desenhos e as especificações, bem como uma listagem desses desenhos e especificações, necessários para definir a configuração e as características de projeto do produto, UAS ou CMU demonstrando que as mesmas estão conformes com a fundamentação da certificação de tipo e os requisitos de proteção ambiental aplicáveis;
 
-2. informações sobre os materiais, processos e métodos de fabrico e montagem do produto, necessárias para assegurar a conformidade do produto;
+2. informações sobre os materiais, processos e métodos de fabrico e montagem do produto e da CMU, necessárias para assegurar a conformidade do produto e da CMU;
 
 3. uma secção limitações de aeronavegabilidade aprovadas das instruções para a aeronavegabilidade permanente, conforme definido nas especificações de certificação aplicáveis; e
 
-4. quaisquer outros dados que permitam, por comparação, a determinação da aeronavegabilidade e, se for caso disso, das características ambientais de produtos posteriores do mesmo tipo.
+4. quaisquer outros dados que permitam, por comparação, a determinação da aeronavegabilidade e, se for caso disso, das características ambientais de produtos e CMU posteriores do mesmo tipo.
 
 b) Cada projeto de tipo deve ser devidamente identificado.
 
@@ -218,7 +230,7 @@ b) Antes da realização dos ensaios necessários durante as demonstrações da 
 
 i) que os materiais e processos estão em conformidade com as especificações que constam no projeto de tipo proposto;
 
-ii) que as peças dos produtos estão em conformidade com os desenhos do projeto de tipo proposto; e
+ii) que as peças dos produtos e dos componentes da CMU estão em conformidade com os desenhos do projeto de tipo proposto; e
 
 iii) que os processos de fabrico, construção e montagem estão em conformidade com as especificações que constam no projeto de tipo proposto; e
 
@@ -240,17 +252,17 @@ e) Em relação a todos os ensaios e inspeções presenciados ou efetuados pela 
 
 a) Os ensaios de voo para efeitos de obtenção de um certificado-tipo devem ser efetuados de acordo com as condições para os referidos ensaios especificadas pela Agência.
 
-b) O requerente deve efetuar todos os ensaios de voo que a Agência considerar necessários:
+b) O requerente deve desempenhar todos os ensaios de voo que a Agência considerar necessários para determinar:
 
 1. para determinar a conformidade com a fundamentação da certificação de tipo e os requisitos de proteção ambiental aplicáveis; e
 
-2. para determinar se existe garantia razoável de que a aeronave e as suas peças e equipamentos são fiáveis e funcionam devidamente, para a certificação de aeronaves ao abrigodo presente anexo (parte 21), com exceção dos:.
+2. se existe uma garantia razoável de que a aeronave, as suas peças, equipamentos, o UAS ou a CMU são fiáveis e funcionam devidamente, para a certificação de aeronaves, UAS e CMU ao abrigo do presente anexo, exceto no que respeita a:
 
-i) planadores com e sem motor,
+i) planadores, à exceção dos planadores não tripulados, e planadores com motor, à exceção dos planadores com motor não tripulados;
 
-ii) balões e dirigíveis na aceção de ELA1 ou ELA2, e
+ii) balões e dirigíveis na aceção de ELA1 ou ELA2;
 
-iii) aeronaves com uma massa máxima à descolagem (MTOM) de 2 722 kg, ou inferior.
+iii) aviões, à exceção dos aviões não tripulados, com uma massa máxima à descolagem (MTOM) igual ou inferior a 2 722 kg.
 
 c) (Reservado)
 
@@ -260,11 +272,15 @@ e) (Reservado)
 
 f) Os ensaios de voo referidos na alínea b), subalínea 2), devem incluir:
 
-1. para aeronaves com motores de turbina de um modelo que não tenha sido anteriormente empregue numa aeronave detentora de um certificado-tipo, um mínimo de 300 horas de serviço com um complemento global de motores conforme com um certificado-tipo; e
+1. para aeronaves à exceção das aeronaves não tripuladas:
 
-2. para todas as outras aeronaves, um mínimo de 150 horas de serviço.
+i) as horas de voo que a Agência considera necessárias para garantir que a sua operação segura é demonstrada antes de a aeronave entrar em serviço, devendo ser, no mínimo, de 150 horas,
 
-O certificado-tipo e o certificado-tipo restrito incluem o projeto de tipo, as limitações operacionais, as instruções de aeronavegabilidade permanente, a ficha técnica do certificado-tipo respeitante à aeronavegabilidade e às emissões, a fundamentação da certificação de tipo aplicável e os requisitos de proteção ambiental que servem de base à Agência para registar a conformidade, bem como quaisquer outras condições ou limitações previstas para o produto nas especificações de certificação e nos requisitos de proteção ambiental aplicáveis. Além disso, o certificado-tipo e o certificado-tipo restrito da aeronave incluem a fundamentação da certificação dos dados de adequação operacional aplicável, os dados de adequação operacional e a ficha técnica do certificado-tipo respeitante ao ruído. A ficha técnica do certificado-tipo e do certificado-tipo restrito da aeronave inclui o registo da conformidade das emissões de CO2 e a ficha técnica do certificado-tipo do motor inclui o registo da conformidade das emissões de gases de escape.
+ii) nomeadamente, para aeronaves com motores de turbina de um modelo que não tenha sido anteriormente empregue numa aeronave detentora de um certificado-tipo, um mínimo de 300 horas de serviço com um complemento global de motores conforme com um certificado-tipo;
+
+2. para os UAS e as CMU, as horas de voo que a Agência considera necessárias, tendo em conta o grau de complexidade do projeto da aeronave e da CMU e o seu risco para a segurança, para garantir que a sua operação segura é demonstrada antes da entrada em serviço da aeronave e da CMU.
+
+O certificado-tipo e o certificado-tipo restrito englobam ambos o projeto de tipo, as limitações operacionais, as instruções de aeronavegabilidade permanente, a ficha técnica do certificado-tipo respeitante à aeronavegabilidade e às emissões, a fundamentação da certificação de tipo aplicável e os requisitos de proteção ambiental que servem de base à Agência para registar a conformidade, bem como quaisquer outras condições ou limitações previstas para o produto, os UAS ou a CMU nas especificações de certificação e nos requisitos de proteção ambiental aplicáveis. Além disso, o certificado-tipo e o certificado-tipo restrito da aeronave incluem a fundamentação da certificação dos dados de adequação operacional aplicável, os dados de adequação operacional e a ficha técnica do certificado-tipo respeitante ao ruído. A ficha técnica do certificado-tipo e do certificado-tipo restrito da aeronave inclui o registo da conformidade das emissões de CO2 e a ficha técnica do certificado-tipo do motor inclui o registo da conformidade das emissões de gases de escape.
 
 Todo e qualquer titular de um certificado-tipo ou certificado-tipo restrito deve:
 
@@ -306,9 +322,11 @@ a) por alterações normalizadas entende-se as alterações de um certificado-ti
 
 i) aviões com uma massa máxima à descolagem (MTOM) de 5 700 kg, ou inferior;
 
-ii) autogiros com uma MTOM de 3 175 kg, ou inferior;
+ii) aeronaves com asas rotativas com uma MTOM de 3 175 kg, ou inferior,
 
 iii) planadores com e sem motor, balões e dirigíveis na aceção de ELA1 ou ELA2;
+
+iv) aeronave com capacidades de VTOL com uma MTOM de 5 700 kg, ou inferior;
 
 2. que obedecem aos dados de projeto constantes das especificações de certificação emitidas pela Agência, contendo os métodos, técnicas e práticas aceitáveis para a realização e identificação das alterações normalizadas, incluindo as instruções associadas relativas à aeronavegabilidade permanente; e
 
@@ -328,7 +346,7 @@ c) Os pontos 21.A.91 a 21.A.109 não se aplicam às alterações autónomas das 
 
 d) As alterações autónomas nas instruções relativas à aeronavegabilidade permanente referidas na alínea c) devem ser aprovadas pelo titular da certificação de projeto, de acordo com os procedimentos acordados com a Agência.
 
-As alterações do certificado-tipo classificam-se como pequenas e grandes. Uma «pequena alteração» é aquela que não tem um efeito significativo sobre a massa, a centragem, a resistência estrutural, a fiabilidade, as características operacionais, os dados de adequação operacional ou outras características que afetem a aeronavegabilidade do produto ou as suas características ambientais. Sem prejuízo do disposto no ponto 21.A.19, todas as restantes alterações são consideradas «grandes alterações» ao abrigo da presente subparte. As pequenas e grandes alterações são aprovadas em conformidade com o disposto nos pontos 21.A.95 ou 21.A.97, conforme aplicável, e devem ser devidamente identificadas.
+As alterações a um certificado-tipo classificam-se como «pequenas» e «grandes». Uma «pequena alteração» não tem um efeito significativo sobre a massa, a centragem, a resistência estrutural, a fiabilidade, as características operacionais, os níveis de ruído ou de emissões certificados, os dados de adequação operacional, ou outras características que afetem a aeronavegabilidade ou a compatibilidade ambiental do produto ou do UAS, ou não tem um efeito significativo sobre a fiabilidade, as características operacionais ou outras características que afetem a aeronavegabilidade da CMU. Sem prejuízo do disposto no ponto 21.A.19, todas as restantes alterações devem ser consideradas «grandes alterações» ao abrigo da presente subparte. As pequenas e grandes alterações são aprovadas em conformidade com o disposto nos pontos 21.A.95 ou 21.A.97, conforme aplicável, e devem ser devidamente identificadas.
 
 a) apenas o titular do certificado-tipo pode requerer a aprovação de uma grande alteração de um certificado-tipo ao abrigo da presente subparte; todos os restantes requerentes que pretendam solicitar uma aprovação desse tipo devem cumprir as disposições da subparte E;
 
@@ -340,21 +358,21 @@ b) O requerimento deve incluir um programa de certificação para a demonstraç�
 
 1. uma descrição da alteração que identifique:
 
-i) a(s) configuração(ões) do produto no certificado-tipo no qual a alteração deve ser introduzida;
+i) a(s) configuração(ões) do produto, do UAS ou da CMU no certificado-tipo no qual a alteração deve ser introduzida,
 
-ii) todas as áreas do produto no certificado-tipo, incluindo os manuais aprovados, que sejam alterados ou afetados pela alteração; e
+ii) todas as áreas do produto, do UAS ou da CMU no certificado-tipo, incluindo os manuais aprovados, que sejam alterados ou afetados pela alteração, e
 
 iii) se a alteração afetar os dados de adequação operacional, as alterações necessárias dos dados de adequação operacional;
 
-2. uma identificação de eventuais novas investigações necessárias para a demonstração da conformidade da alteração, bem como das áreas afetadas pela alteração, com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental; e
+2. uma identificação de eventuais novas investigações necessárias para a demonstração da conformidade da alteração, bem como das áreas afetadas pela alteração, com a fundamentação da certificação de tipo aplicável, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental; e
 
 3. para uma grande alteração de um certificado-tipo:
 
-i) uma proposta para a fundamentação da certificação, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental iniciais, elaborada em conformidade com os requisitos e as opções especificadas no ponto 21.A.101;
+i) uma proposta para a fundamentação da certificação, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental iniciais, elaborada em conformidade com os requisitos e as opções especificadas no ponto 21.A.101,
 
 ii) uma proposta de programa de certificação que discrimine os grupos representativos de atividades e de dados de demonstração da conformidade, incluindo uma proposta relativa aos meios de conformidade e aos documentos de conformidade conexos;
 
-iii) uma proposta de avaliação dos grupos representativos de atividades e de dados de demonstração da conformidade, incidindo sobre a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional ou os requisitos de proteção ambiental, bem como sobre o impacto potencial dessa não conformidade na segurança dos produtos ou na proteção ambiental. A avaliação proposta deve ter em conta, pelo menos, os elementos indicados nas subalíneas 1 a 4 do ponto 21.B.100, alínea a). Com base nesta avaliação, o requerimento deve incluir uma proposta para a participação da Agência na verificação das atividades e dos dados de demonstração da conformidade; e
+iii) uma proposta de avaliação dos grupos representativos de atividades e de dados de demonstração da conformidade, incidindo sobre a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional ou os requisitos de proteção ambiental aplicáveis, bem como sobre o impacto potencial dessa não conformidade na segurança ou na compatibilidade ambiental dos produtos ou UAS, ou na segurança da CMU; A avaliação proposta deve ter em conta, pelo menos, os elementos indicados no ponto 21.B.100, alínea a), subalíneas 1 a 4. Com base nessa avaliação, o requerimento deve incluir uma proposta para a participação da Agência na verificação das atividades e dos dados de demonstração da conformidade; e
 
 iv) um projeto de calendário incluindo as principais etapas.
 
@@ -376,13 +394,13 @@ b) Uma pequena alteração de um certificado-tipo só deve ser aprovada:
 
 2. no caso de uma alteração que afete os dados de adequação operacional, quando tiver sido demonstrado que as alterações necessárias dos dados de adequação operacional são conformes com a fundamentação da certificação dos dados de adequação operacional incorporada mediante referência no certificado-tipo;
 
-3. quando tiver sido declarada a conformidade com a fundamentação da certificação de tipo aplicável de acordo com a subalínea 1 e as justificações da conformidade tiverem sido registadas nos documentos de conformidade; e
+3. quando tiver sido declarada a conformidade com a fundamentação da certificação de tipo e com os requisitos de proteção ambiental aplicáveis de acordo com a subalínea 1, e as justificações da conformidade tiverem sido registadas nos documentos de conformidade; e
 
-4. quando não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto para as utilizações relativamente às quais se requer a certificação.
+4. quando não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto ou da CMU para as utilizações relativamente às quais se requer a certificação.
 
 c) Em derrogação ao disposto na subalínea 1 da alínea b), as especificações de certificação que passaram a ser aplicáveis após as incorporadas mediante referência no certificado-tipo podem ser utilizadas para a aprovação de uma alteração menor, desde que não afetem a demonstração da conformidade.
 
-d) Em derrogação ao disposto na alínea a), e na sequência do pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), pode ser aprovada uma pequena alteração do certificado-tipo de uma aeronave antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
+d) Em derrogação ao disposto na alínea a), e na sequência do pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), pode ser aprovada uma pequena alteração do certificado-tipo de uma aeronave antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional aplicável, desde que o requerente demonstre essa conformidade antes da data em que estes dados sejam efetivamente utilizados.
 
 e) O requerente deve apresentar à Agência todos os dados comprovativos necessários para a fundamentação da alteração e uma declaração de que a conformidade foi demonstrada de acordo com a alínea b).
 
@@ -402,25 +420,23 @@ b) Uma grande alteração de um certificado-tipo só deve ser aprovada:
 
 3. quando a conformidade com as subalíneas 1 e 2 tiver sido demonstrada de acordo com o ponto 21.A.20, conforme aplicável à alteração.
 
-c) Em derrogação ao disposto nas subalíneas 2 e 3 da alínea b), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), pode ser aprovada uma grande alteração do certificado-tipo de uma aeronave antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
+c) Em derrogação ao disposto na alínea b), subalíneas 2) e 3), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), pode ser aprovada uma grande alteração do certificado-tipo de uma aeronave antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional aplicável, desde que o requerente demonstre essa conformidade antes da data em que estes dados sejam efetivamente utilizados.
 
 d) A aprovação de uma grande alteração de um certificado-tipo limitar-se-á à(s) configuração(ões) específica(s) do certificado-tipo a que a alteração diz respeito.
 
-a) As grandes alterações de um certificado-tipo e as áreas afetadas pela alteração devem estar conformes com as especificações de certificação aplicáveis ao produto alterado na data do requerimento de alteração ou com as especificações de certificação que passaram a ser aplicáveis após essa data nos termos da alínea f) abaixo. A validade do pedido será determinada em conformidade com o ponto 21.A.93, alínea c). Além disso, o produto alterado deve respeitar os requisitos de proteção ambiental estabelecidos pela Agência em conformidade com o ponto 21.B.85.
+a) As grandes alterações de um certificado-tipo e as áreas afetadas pela alteração devem estar conformes com as especificações de certificação aplicáveis ao produto, ao UAS ou à CMU alterados na data do requerimento de alteração ou com as especificações de certificação que passaram a ser aplicáveis após essa data nos termos da alínea f). A validade do pedido será determinada em conformidade com o ponto 21.A.93, alínea c). Além disso, o produto alterado ou o UAS alterado deve respeitar os requisitos de proteção ambiental estabelecidos pela Agência em conformidade com o ponto 21.B.85.
 
-b) [▼M7](http://publications.europa.eu/resource/celex/32021R0699)
+b) Salvaguardando as disposições da alínea h), em derrogação ao disposto na alínea a), pode ser utilizada uma alteração anterior de uma especificação de certificação referida na alínea a) e de qualquer outra especificação de certificação diretamente relacionada em qualquer uma das seguintes situações, salvo se a alteração anterior se tiver tornado aplicável antes da data em que se tornaram aplicáveis as especificações de certificação correspondentes incorporadas mediante referência no certificado-tipo:
 
-Salvaguardando as disposições da alínea h), em derrogação ao disposto na alínea a), pode ser utilizada uma alteração anterior de uma especificação de certificação referida na alínea a) e de qualquer outra especificação de certificação diretamente relacionada em qualquer uma das seguintes situações, salvo se a alteração anterior se tiver tornado aplicável antes da data em que se tornaram aplicáveis as especificações de certificação correspondentes incorporadas mediante referência no certificado-tipo:
+1. uma alteração que a Agência não considere significativa; para determinar se uma alteração específica é significativa, a Agência aprecia-a no contexto e todas as anteriores alterações do projeto pertinentes, bem como de todas s revisões relacionadas das especificações de certificação aplicáveis incorporadas mediante referência no certificado-tipo do produto ou da CMU;
 
-1. uma alteração que a Agência não considere significativa. Para determinar se uma alteração específica é significativa, a Agência aprecia-a no contexto de todas as anteriores alterações do projeto pertinentes, bem como de todas as revisões relacionadas das especificações de certificação aplicáveis incorporadas mediante referência no certificado-tipo do produto. Serão automaticamente consideradas significativas as alterações que satisfaçam um dos critérios seguintes:
+i) a configuração geral ou os princípios de construção não são mantidos,
 
-i) a configuração geral ou os princípios de construção não são mantidos;
+ii) os pressupostos utilizados para a certificação do produto, dos UAS ou da CMU a alterar deixaram de ser válidos;
 
-ii) os pressupostos utilizados para a certificação do produto a alterar deixaram de ser válidos;
+2. cada área, sistema, peça, equipamento ou componente de CMU que a Agência considere não ser afetado pela alteração;
 
-2. cada área, sistema, peça ou equipamento que a Agência considere não ser afetado pela alteração;
-
-3. cada área, sistema, peça ou equipamento que seja afetado pela alteração, relativamente à qual a Agência considere que a conformidade com as especificações de certificação referidas na alínea a) não contribui materialmente para o nível de segurança do produto alterado ou é impraticável.
+3. cada área, sistema, peça, equipamento ou componente de CMU que seja afetado pela alteração, relativamente à qual a Agência considere que a conformidade com as especificações de certificação referidas na alínea a) não contribui materialmente para o nível de segurança do produto, UAS ou CMU alterados, ou é impraticável.
 
 c) Em derrogação ao disposto na alínea a), no caso de uma alteração de uma aeronave (que não um autogiro) com um peso máximo de 2 722 kg (6 000 libras) ou inferior, ou de um autogiro sem turbina com um peso máximo de 1 361 kg (3 000 libras) ou inferior, a alteração e as áreas afetadas pela alteração devem estar em conformidade com a fundamentação da certificação de tipo incorporada mediante referência no certificado-tipo. Contudo, se a Agência considerar que a alteração é significativa numa área, pode exigir que a alteração e as áreas afetadas pela alteração sejam conformes com uma alteração de uma especificação da certificação de tipo incorporada mediante referência no certificado-tipo ou com qualquer outra especificação de certificação diretamente relacionada, salvo se a Agência também considerar que a conformidade com essa alteração não contribui materialmente para o nível de segurança do produto alterado ou é impraticável.
 
@@ -440,11 +456,11 @@ f) Se o requerente optar por cumprir uma especificação de certificação defin
 
 g) Quando o requerimento de alteração de um certificado-tipo para uma aeronave incluir alterações dos dados de adequação operacional, ou for completado após o requerimento inicial de modo a incluí-las, a fundamentação da certificação dos dados de adequação operacional deve ser estabelecida em conformidade com as alíneas a) a f).
 
-h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0005)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
+h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0006)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
 
 Em caso de alteração que afete os dados de adequação operacional, o titular da aprovação da pequena alteração deve disponibilizar:
 
-a) no mínimo, um conjunto de alterações dos dados de adequação operacional elaborado em conformidade com a fundamentação da certificação da adequação operacional aplicável, a todos os operadores da aeronave alterada conhecidos da UE, antes de os dados de adequação operacional deverem ser utilizados por uma organização de formação ou um operador da UE; e
+a) no mínimo, um conjunto de alterações dos dados de adequação operacional elaborado em conformidade com a fundamentação da certificação dos dados da adequação operacional aplicável, a todos os operadores da aeronave alterada conhecidos da UE, antes de os dados de adequação operacional deverem ser utilizados por uma organização de formação ou um operador da UE; e
 
 b) qualquer outra alteração dos dados de adequação operacional em causa, a todos os operadores da aeronave alterada conhecidos da UE; e
 
@@ -500,19 +516,19 @@ b) Um certificado-tipo suplementar apenas poderá ser emitido quando:
 
 i) o titular do certificado-tipo tiver informado que não tem objeções técnicas relativamente às informações apresentadas em conformidade com o ponto 21.A.93; e
 
-ii) o titular do certificado-tipo tiver concordado em colaborar com o titular do certificado-tipo suplementar para garantir o cumprimento de todas as obrigações respeitantes à aeronavegabilidade permanente do produto alterado, através da conformidade com os pontos 21.A.44 e 21.A.118A.
+ii) o titular do certificado-tipo tiver concordado em colaborar com o titular o certificado-tipo suplementar para garantir o cumprimento de todas as brigações respeitantes à aeronavegabilidade permanente do produto alterado, do UAS alterado ou da CMU alterada, através da conformidade com os pontos 21.A.44 e 21.A.118A.
 
-c) Em derrogação ao disposto nas subalíneas 3 e 4 da alínea b), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), o requerente tem direito a que um certificado-tipo suplementar para uma aeronave seja emitido antes de ter demonstrado a conformidade com a fundamentação da certificação dos dados de adequação operacional, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
+c) Em derrogação ao disposto na alínea b), subalíneas 3) e 4), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), o requerente tem direito a que um certificado-tipo suplementar para uma aeronave seja emitido antes de ter demonstrado a conformidade com a fundamentação da certificação dos dados de adequação operacional aplicável, desde que o requerente demonstre essa conformidade antes da data em que estes dados sejam efetivamente utilizados.
 
 d) Um certificado-tipo suplementar limitar-se-á à(s) configuração(ões) específica(s) no certificado-tipo a que a grande alteração correspondente se refere.
 
 Um certificado-tipo suplementar apenas pode ser transferido para uma pessoa singular ou coletiva que esteja apta a assumir as obrigações previstas no ponto 21.A.118A e que, para tal efeito, tenha demonstrado que satisfaz os critérios enunciados no ponto 21.A.112B, exceto no caso das aeronaves ELA1 relativamente às quais a pessoa singular ou coletiva tenha requerido à Agência autorização para utilizar os procedimentos que definem as suas atividades para cumprir estas obrigações.
 
-a) As pequenas alterações numa peça de um produto abrangido por um certificado-tipo suplementar devem ser classificadas e aprovadas em conformidade com a subparte D.
+a) As pequenas alterações numa peça de um produto, de um UAS ou de uma CMU abrangidos por um certificado-tipo suplementar devem ser classificadas e aprovadas em conformidade com a subparte D.
 
-b) Toda e qualquer grande alteração numa peça de um produto abrangido por um certificado-tipo suplementar deve ser aprovada como um certificado-tipo suplementar individual, em conformidade com a presente subparte.
+b) Toda e qualquer grande alteração numa peça de um produto, UAS ou CMU abrangidos por um certificado-tipo suplementar deve ser aprovada como um certificado-tipo suplementar individual, em conformidade com a presente subparte.
 
-c) Em derrogação das disposições da alínea b), uma grande alteração numa peça de um produto abrangido por um certificado-tipo suplementar submetido pelo próprio titular do certificado-tipo suplementar pode ser aprovada como sendo uma alteração ao certificado-tipo suplementar já existente.
+c) Em derrogação das disposições da alínea b), uma grande alteração numa peça de um produto, de um UAS ou de uma CMU abrangidos por um certificado-tipo suplementar submetido pelo próprio titular do certificado-tipo suplementar pode ser aprovada como sendo uma alteração ao certificado-tipo suplementar já existente.
 
 Todo e qualquer titular de um certificado-tipo suplementar deve:
 
@@ -520,7 +536,7 @@ a) cumprir as obrigações:
 
 1. especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.6, 21.A.7, 21.A.9 e 21.A.120B;
 
-2. implícitas na colaboração com o titular do certificado-tipo, de acordo com o ponto 21.A.115, alínea d), subalínea 2);
+2. implícitas na colaboração com o titular do certificado-tipo, de acordo com o ponto 21.A.115, alínea b), subalínea 5), subalínea ii);
 
 b) especificar as marcas apostas, incluindo os carateres EPA, em conformidade com o ponto 21.A.804, alínea a).
 
@@ -534,7 +550,7 @@ b) Em caso de renúncia ou revogação, o certificado-tipo suplementar deve ser 
 
 Em caso de alteração que afete os dados de adequação operacional, o titular do certificado-tipo suplementar deve disponibilizar:
 
-a) no mínimo, um conjunto de alterações dos dados de adequação operacional elaborado em conformidade com a fundamentação da certificação da adequação operacional aplicável, a todos os operadores da aeronave alterada conhecidos da UE, antes de os dados de adequação operacional deverem ser utilizados por uma organização de formação ou um operador da UE; e
+a) no mínimo, um conjunto de alterações dos dados de adequação operacional elaborado em conformidade com a fundamentação da certificação dos dados da adequação operacional aplicável, a todos os operadores da aeronave alterada conhecidos da UE, antes de os dados de adequação operacional serem utilizados por uma organização de formação ou um operador da UE; e
 
 b) qualquer outra alteração dos dados de adequação operacional em causa, a todos os operadores da aeronave alterada conhecidos da UE; e
 
@@ -544,17 +560,17 @@ c) a pedido, as partes pertinentes das alterações referidas nas alíneas a) e 
 
 2. a qualquer pessoa obrigada a conformar-se com um ou mais elementos deste conjunto de dados de adequação operacional.
 
-a) A presente subparte estabelece o procedimento para demonstrar a conformidade com os dados do projeto aplicáveis a um produto, peça ou equipamento destinado a ser fabricado sem uma certificação de entidade de produção, nos termos da subparte G.
+a) A presente subparte estabelece o procedimento para demonstrar a conformidade com os dados do projeto aplicáveis a um produto, peça, equipamento, CMU ou seu componente, destinados a ser fabricados sem uma certificação de entidade de produção, nos termos da subparte G.
 
-b) A presente subparte estabelece as normas aplicáveis às obrigações do fabricante de um produto, peça ou equipamento que tenha sido fabricado em conformidade com a presente subparte.
+b) A presente subparte estabelece as normas aplicáveis às obrigações do fabricante de um produto, peça, equipamento, CMU e seu componente, que tenha sido fabricado em conformidade com a presente subparte.
 
-Toda e qualquer pessoa singular ou coletiva pode demonstrar a conformidade de um produto, peça ou equipamento, nos termos da presente subparte, se:
+Toda e qualquer pessoa singular ou coletiva pode demonstrar a conformidade de um produto, peça, equipamento, CMU e seus componentes, nos termos da presente subparte, se:
 
-a) for titular ou tiver requerido uma aprovação que contemple o projeto do referido produto, peça ou equipamento; ou
+a) for titular ou tiver requerido uma aprovação que contemple o projeto do referido produto, peça, equipamento, CMU e seus componentes; ou
 
 b) tiver assegurado, de modo satisfatório, a coordenação entre a produção e o projeto, através da celebração de um acordo apropriado com o requerente ou o titular da aprovação em causa.
 
-a) Cada requerimento apresentado para aval da demonstração da conformidade de produtos, peças e equipamentos individuais, nos termos da presente subparte, deve ser efetuado nos moldes estabelecidos pela autoridade competente.
+a) Cada requerimento apresentado para aval da demonstração da conformidade de produtos, peças, equipamentos, CMU e seus componentes individuais, nos termos da presente subparte, deve ser efetuado nos moldes estabelecidos pela autoridade competente.
 
 b) O referido requerimento deve conter:
 
@@ -562,7 +578,7 @@ b) O referido requerimento deve conter:
 
 i) a emissão de uma certificação de entidade de produção, nos termos da subparte G, seria inadequada, ou
 
-ii) a certificação ou aprovação de um produto, peça ou equipamento, nos termos da presente subparte, é necessária, na pendência da emissão de uma certificação de entidade de produção, nos termos da subparte G;
+ii) a certificação ou aprovação de um produto, peça, equipamento, UAS, CMU ou seu componente nos termos da presente subparte, é necessária, na pendência da emissão de uma certificação de entidade de produção, nos termos da subparte G;
 
 2. uma resenha das informações exigidas pelo ponto 21.A.125A, alínea b).
 
@@ -570,9 +586,9 @@ a) Uma entidade pode utilizar quaisquer meios alternativos de conformidade para 
 
 b) Se pretender utilizar um meio de conformidade alternativo, a entidade deve, antes de o fazer, fornecer à autoridade competente uma descrição completa. Essa descrição deve incluir eventuais revisões de manuais ou procedimentos que possam ser relevantes, bem como uma explicação que indique como é alcançada a conformidade com o presente regulamento.
 
-O requerente só pode ser titular de uma carta de acordo emitida pela autoridade competente que avaliza a demonstração da conformidade de produtos, peças e equipamentos, nos termos da presente subparte, após:
+O requerente só pode ser titular de uma carta de acordo emitida pela autoridade competente que avaliza a demonstração da conformidade de produtos, peças, equipamentos, CMU ou seus componentes nos termos da presente subparte, após:
 
-a) ter estabelecido um sistema de inspeção da produção para garantir que os produtos, peças ou equipamentos estão em conformidade com os dados de projeto aplicáveis e se apresentam em condições para funcionar em segurança;
+a) ter estabelecido um sistema de inspeção da produção para garantir que os produtos, peças, equipamentos, CMU ou seus componentes estão em conformidade com os dados de projeto aplicáveis e se apresentam em condições para funcionar em segurança;
 
 b) ter facultado um manual que contenha:
 
@@ -598,11 +614,11 @@ c) As observações recebidas em conformidade com o ponto 21.B.125, alínea e), 
 
 a) A carta de acordo é emitida com um prazo limitado que nunca pode exceder 1 ano. Permanece válida sob reserva do cumprimento, por parte da entidade, de todas as seguintes condições:
 
-1. A entidade de produção continua a satisfazer os requisitos aplicáveis do presente anexo.
+1. A entidade de produção continua a satisfazer os requisitos aplicáveis do presente anexo;
 
 2. A entidade de produção ou qualquer dos seus parceiros, fornecedores ou subcontratantes reconhece que a autoridade competente pode realizar investigações em conformidade com o ponto 21.A.9;
 
-3. A entidade de produção está em condições de fornecer à autoridade competente provas de que mantém um controlo satisfatório do fabrico de produtos, peças e equipamentos ao abrigo da carta de acordo;
+3. A entidade de produção está em condições de fornecer à autoridade competente provas de que mantém um controlo satisfatório do fabrico de produtos, peças, equipamentos, CMU ou seus componentes ao abrigo da carta de acordo;
 
 4. A carta de acordo não foi revogada pela autoridade competente nos termos do ponto 21.B.65, não foi devolvida pela entidade de produção e a sua duração não expirou.
 
@@ -610,13 +626,13 @@ b) Em caso de renúncia, revogação ou expiração, a carta de acordo deve ser 
 
 a) O sistema de inspeção da produção exigido pelo ponto 21.A.125A, alínea a), deve facultar os meios para determinar que:
 
-1. os materiais recebidos e as peças compradas ou obtidas por subcontratação, utilizados no produto final, estão em conformidade com o especificado nos dados do projeto aplicáveis;
+1. os materiais recebidos e as peças compradas ou obtidas por subcontratação estão em conformidade com o especificado nos dados do projeto aplicáveis;
 
 2. os materiais recebidos e as peças compradas ou obtidas por subcontratação estão devidamente identificados;
 
-3. os processos, as técnicas de fabrico e os métodos de montagem, que afetem a qualidade e a segurança do produto final, são efetuados de acordo com as especificações aceites pela autoridade competente;
+3. os processos, as técnicas de fabrico e os métodos de montagem, que afetem a qualidade e a segurança do produto, peça, equipamento, UAS, CMU ou seus componentes finais, são efetuados de acordo com as especificações aceites pela autoridade competente;
 
-4. as alterações ao projeto, incluindo a substituição de materiais, foram aprovadas, de acordo com as subpartes D ou E, e controladas antes da sua inclusão no produto final.
+4. as alterações ao projeto, incluindo a substituição de materiais, foram aprovadas de acordo com o presente anexo, e controladas antes da sua inclusão na peça, no equipamento, no UAS, na CMU ou no componente da CMU do produto final.
 
 b) O sistema de inspeção da produção, exigido pelo ponto 21.A.125A, alínea a), deve igualmente assegurar que:
 
@@ -626,9 +642,9 @@ b) O sistema de inspeção da produção, exigido pelo ponto 21.A.125A, alínea 
 
 3. os atuais desenhos do projeto estão permanentemente acessíveis ao pessoal da produção e da inspeção, e são utilizados sempre que necessário;
 
-4. os materiais e as peças rejeitados são separados e identificados de modo a não serem instalados no produto final;
+4. os materiais e as peças rejeitados são separados e identificados de modo a não serem instalados no produto final, nem na respetiva peça, equipamento, CMU ou seu componente;
 
-5. os materiais e as peças que ficam retidos devido a desvios relativamente ao projeto de tipo ou às especificações do projeto, e que devem ser considerados para instalação no produto final, são sujeitos a um procedimento de revisão de engenharia e de produção aprovado. Os materiais e peças que, nesse procedimento, tenham sido considerados operacionais devem ser devidamente identificados e reinspecionados, caso seja necessário serem retrabalhados ou reparados. Os materiais e as peças rejeitados por esse procedimento devem ser marcados e eliminados, de modo a garantir a sua não inclusão no produto final.
+5. os materiais e as peças que ficam retidos devido a desvios relativamente ao rojeto de tipo ou às especificações do projeto, e que devem ser considerados para instalação no produto, peça, equipamento, CMU ou seus componentes finais, são sujeitos a um procedimento de evisão de engenharia e de produção aprovado; esses materiais e peças que tenham sido considerados, no âmbito daquele procedimento, aptos para o serviço, devem ser corretamente identificados e reinspecionados caso se afigure necessário que sejam retrabalhados ou reparados; os materiais e as peças rejeitados nesse procedimento devem ser marcados e eliminados de modo a garantir que não são incorporados no produto final;
 
 a) Todo e qualquer fabricante de uma aeronave construída de acordo com a presente subparte deve estabelecer um procedimento aprovado de ensaios de receção, no solo e em voo, e os respetivos formulários e, de acordo com esses formulários, ensaiar cada aeronave construída, de modo a estabelecer os aspetos pertinentes da conformidade com o ponto 21.A.125A, alínea a).
 
@@ -646,49 +662,49 @@ b) Cada procedimento de ensaio de receção deve incluir, pelo menos, o seguinte
 
 6. a verificação de qualquer outro item próprio da aeronave submetida a ensaio.
 
-Todo e qualquer fabricante de motores ou de hélices, fabricados de acordo com a presente subparte, deve submeter cada motor ou hélice de passo variável a um ensaio funcional, tal como especificado na documentação do titular do certificado-tipo, com vista a determinar o seu funcionamento correto em toda a gama de serviço, para a qual são detentores de um certificado-tipo, de modo a estabelecer os aspetos pertinentes da conformidade com o ponto 21.A.125A, alínea a).
+Todo e qualquer fabricante de motores ou de hélices, fabricados de acordo com a presente subparte, deve submeter cada motor ou hélice de passo variável, ou CMU, a um ensaio funcional, tal como especificado na documentação do titular do certificado-tipo, com vista a determinar o seu funcionamento correto em toda a gama de serviço, para a qual são detentores de um certificado-tipo, de modo a estabelecer os aspetos pertinentes da conformidade com o ponto 21.A.125A, alínea a).
 
-Todo e qualquer fabricante de um produto, peça ou equipamento fabricado em conformidade com a presente subparte deve:
+Todo e qualquer fabricante de um produto, peça, equipamento, CMU ou seu componente fabricado em conformidade com a presente subparte deve:
 
-a) disponibilizar o produto, peça ou equipamento à autoridade competente para fins de inspeção;
+a) disponibilizar o produto, peça, equipamento, CMU ou seu componente à autoridade competente para fins de inspeção;
 
-b) conservar, no local de fabrico, a documentação técnica e os desenhos necessários para determinar a conformidade do produto com os dados do projeto aplicáveis;
+b) conservar, no local de fabrico, a documentação técnica e os desenhos necessários para determinar a conformidade do produto, peça, equipamento, CMU ou seu componente com os dados do projeto aplicáveis;
 
-c) manter o sistema de inspeção da produção que assegura que cada produto está conforme com os dados do projeto aplicáveis e em condições para funcionar em segurança;
+c) manter o sistema de inspeção da produção que assegura que cada produto, peça, equipamento, CMU ou seu componente está conforme com os dados do projeto aplicáveis e em condições para funcionar em segurança;
 
-d) prestar assistência ao titular do certificado-tipo, certificado-tipo restrito, ou aprovação de projeto, em quaisquer ações para a aeronavegabilidade permanente dos produtos, peças ou equipamentos fabricados;
+d) prestar assistência ao titular do certificado-tipo, certificado-tipo restrito, ou aprovação de projeto, em quaisquer ações para a aeronavegabilidade permanente dos produtos, peças, equipamentos, CMU ou seus componentes fabricados;
 
 e) cumprir o disposto na subparte A da presente secção.
 
-a) Todo e qualquer fabricante de um produto, peça ou equipamento fabricado de acordo com a presente subparte deve emitir uma declaração de conformidade: um formulário 52 da AESA, para uma aeronave completa (ver apêndice VIII), ou um formulário 1 da AESA para outros produtos, peças ou equipamentos (ver apêndice I). A referida declaração deve ser assinada por uma pessoa autorizada, que possua um cargo de responsabilidade junto da entidade de fabrico.
+a) Todo e qualquer fabricante de um produto, peça, equipamento, CMU ou seu componente fabricado de acordo com a presente subparte deve emitir uma declaração de conformidade: um formulário 52 da AESA (cf. apêndice VIII), para uma aeronave completa, ou um formulário 1 da AESA (cf. apêndice I), para outros produtos, peças, equipamentos, CMU ou seus componentes. A referida declaração deve ser assinada por uma pessoa autorizada, que possua um cargo de responsabilidade junto da entidade de fabrico.
 
 b) A declaração de conformidade deve conter todos os seguintes elementos:
 
-1. para cada produto, peça ou equipamento, uma declaração a atestar que o produto, peça ou equipamento obedece aos dados do projeto aprovados e está apto a funcionar em condições de segurança;
+1. para cada produto, peça, equipamento, CMU ou seu componente, uma declaração a atestar que o produto, peça, equipamento, CMU ou seu componente obedece aos dados do projeto aprovados e está apto a funcionar em condições de segurança;
 
 2. para cada aeronave, uma declaração a atestar que a aeronave foi sujeita a ensaios no solo e em voo, de acordo com o ponto 21.A.127, alínea a);
 
-3. para cada motor ou hélice de passo variável, uma declaração a atestar que o motor ou a hélice de passo variável foram sujeitos a um ensaio final de funcionamento, realizado pelo fabricante, em conformidade com o ponto 21.A.128;
+3. para cada motor, hélice de passo variável ou CMU, uma declaração a atestar que o motor, a hélice de passo variável ou a CMU foram sujeitos a um ensaio final de funcionamento, realizado pelo fabricante, em conformidade com o ponto 21.A.128;
 
-4. adicionalmente, no caso dos requisitos ambientais:
+4. adicionalmente, no caso dos requisitos de proteção ambiental:
 
 i) uma declaração de que o motor completo obedece aos requisitos aplicáveis em matéria de emissões de gases de escape do motor na data de fabrico do motor, e
 
 ii) uma declaração de que o avião completo obedece aos requisitos aplicáveis em matéria de emissões de CO2 na data da emissão do seu primeiro certificado de aeronavegabilidade.
 
-c) Todo e qualquer fabricante dos produtos, peças ou equipamentos atrás referidos deve:
+c) Cada fabricante de um produto, peça, equipamento, CMU ou seu componente referidos na alínea a) deve apresentar uma declaração de conformidade atualizada para validação pela autoridade competente em qualquer uma das seguintes situações:
 
-1. aquando da transferência inicial da propriedade de tais produtos, peças ou equipamentos; ou
+1. aquando da transferência inicial da propriedade de tais produtos, peças, equipamentos, CMU ou seus componentes;
 
-2. aquando do requerimento para a emissão de um certificado de aeronavegabilidade original para aeronaves; ou
+2. aquando do requerimento para a emissão de um certificado de aeronavegabilidade original para aeronaves;
 
-3. aquando do requerimento para a emissão do documento original de aptidão para serviço respeitante à aeronavegabilidade de um motor, hélice, peça ou equipamento;
+3. aquando do requerimento para a emissão do documento original de aptidão para serviço respeitante à aeronavegabilidade de um motor, hélice, peça, equipamento, CMU e seu componente.
 
-d) A autoridade competente deve validar a declaração de conformidade, mediante assinatura, se considerar, após inspeção, que o produto, peça ou equipamento obedece aos dados do projeto aplicáveis e está apto a funcionar em condições de segurança.
+d) A autoridade competente deve validar a declaração de conformidade, mediante assinatura, se considerar, após inspeção, que o produto, peça, equipamento, CMU ou seu componente obedece aos dados do projeto aplicáveis e está apto a funcionar em condições de segurança.
 
 A presente subparte estabelece:
 
-a) Os procedimentos para a emissão de títulos de certificação de entidades de produção destinados às entidades de produção que demonstrem a conformidade de produtos, peças e equipamentos com os dados do projeto aplicáveis;
+a) Os procedimentos para a emissão de títulos de certificação de entidades de produção destinados às entidades de produção que demonstrem a conformidade de produtos, peças, equipamentos, CMU ou seus componentes com os dados do projeto aplicáveis;
 
 b) As normas que regem os direitos e as obrigações dos requerentes e titulares dos referidos títulos de certificação.
 
@@ -748,7 +764,7 @@ ii) comunicação;
 
 d) No âmbito do elemento de gestão da qualidade do sistema de gestão da produção, a entidade de produção deve:
 
-1. assegurar a conformidade dos produtos, peças ou equipamentos, fabricados por si ou por qualquer um dos seus parceiros, ou fornecidos por terceiros ou subcontratantes, com os dados do projeto aplicáveis, e que os mesmos estão aptos a funcionar em condições de segurança e, desse modo, exercer as prerrogativas estipuladas no ponto 21.A.163.
+1. assegurar a conformidade dos produtos, peças, equipamentos, CMU ou seus componentes fabricados por si ou por qualquer um dos seus parceiros, ou fornecidos por terceiros ou subcontratantes, com os dados do projeto aplicáveis, e que os mesmos estão aptos a funcionar em condições de segurança e, desse modo, exercer as prerrogativas estipuladas no ponto 21.A.163;
 
 2. estabelecer, aplicar e manter, conforme adequado, no âmbito da certificação, procedimentos de controlo para:
 
@@ -756,7 +772,7 @@ i) a emissão, certificação ou alteração de documentos;
 
 ii) a auditoria e o controlo do vendedor e do subcontratante;
 
-iii) verificação de que os produtos, peças, materiais e equipamentos recebidos, incluindo artigos novos ou usados fornecidos por compradores de produtos, cumprem os requisitos especificados nos dados do projeto aplicáveis;
+iii) verificação de que os produtos, peças, materiais, equipamentos, CMU e/ou seus componentes recebidos, incluindo artigos novos ou usados fornecidos pelos compradores dos produtos, cumprem os requisitos especificados nos dados do projeto aplicáveis;
 
 iv) identificação e rastreabilidade;
 
@@ -866,13 +882,13 @@ d) No que diz respeito ao pessoal de certificação, autorizado pela entidade de
 
 2. possuem um documento comprovativo do âmbito das suas responsabilidades.
 
-Após a emissão de um certificado de entidade de produção, cada alteração do sistema de gestão da produção que seja significativa para a demonstração da conformidade ou das características de aeronavegabilidade e de proteção ambiental do produto, peça ou equipamento deve ser aprovada pela autoridade competente antes de ser aplicada. A entidade de produção deve apresentar um pedido de aprovação à autoridade competente demonstrando que continuará a cumprir o disposto no presente anexo.
+Após a emissão de um certificado de aprovação como entidade de produção, cada alteração do sistema de gestão da produção que seja significativa para a demonstração da conformidade ou das características de aeronavegabilidade e de compatibilidade ambiental do produto, peça, equipamento, UAS, CMU ou seu componente deve ser aprovada pela autoridade competente antes de ser aplicada. A entidade de produção deve apresentar um pedido de aprovação à autoridade competente demonstrando que continuará a cumprir o disposto no presente anexo.
 
 A mudança de local das instalações fabris da entidade de produção certificada é considerada uma alteração importante e, consequentemente, deve satisfazer o disposto no ponto 21.A.147.
 
 Com exceção das situações decorrentes de uma mudança de propriedade e relevantes para efeitos do disposto no ponto 21.A.147, a certificação de uma entidade de produção não é transmissível.
 
-Os termos de certificação identificam o âmbito dos trabalhos, os produtos ou as categorias das peças e dos equipamentos, ou ambos, que conferem ao titular o direito de exercer as prerrogativas previstas no ponto 21.A.163.
+Os termos de certificação identificam o âmbito dos trabalhos, os produtos ou as categorias das peças e dos equipamentos, ou ambos, as CMU ou seus componentes, ou ambos, que conferem ao titular o direito de exercer as prerrogativas previstas no ponto 21.A.163.
 
 Os termos de certificação são parte integrante da certificação da entidade de produção.
 
@@ -896,7 +912,7 @@ a) Os títulos de certificação das entidades de produção são emitidos com u
 
 2. a autoridade competente é autorizada, pela entidade de produção, ou qualquer um dos seus parceiros ou subcontratantes, a efetuar as investigações previstas no ponto 21.A.9;
 
-3. a entidade de produção está em condições de fornecer à autoridade competente provas de que mantém um controlo satisfatório do fabrico de produtos, peças e equipamentos ao abrigo da certificação;
+3. a entidade de produção está em condições de fornecer à autoridade competente provas de que mantém um controlo satisfatório do fabrico de produtos, peças, equipamentos, CMU ou seus componentes ao abrigo da certificação;
 
 4. a certificação da entidade de produção não foi revogada pela autoridade competente nos termos do ponto 21.B.65, nem devolvida pela entidade de produção.
 
@@ -906,9 +922,9 @@ No âmbito dos termos de certificação emitidos ao abrigo do ponto 21.A.135, o 
 
 a) exercer as atividades de produção previstas no presente anexo ou no anexo I-B (parte 21 - *Light*);
 
-b) no caso de uma aeronave completa com certificação de tipo e mediante a apresentação da declaração de conformidade (formulário 52 da AESA) emitida em conformidade com os pontos 21.A.174 e 21.A.204 do presente anexo ou com os pontos 21L.A.143, alínea c), e 21L.A.163 do anexo I-B (parte 21 - *Light*), obter um certificado de aeronavegabilidade e um certificado de ruído para uma aeronave sem necessitar de apresentar mais comprovativos;
+b) no caso de uma aeronave completa com certificação de tipo e mediante a apresentação, referente às aeronaves e aos UAS, da declaração de conformidade (formulário 52 da AESA) emitida em conformidade com os pontos 21.A.174 e 21.A.204 do presente anexo ou com os pontos 21L.A.143, alínea c), e 21.L.A163 do anexo I-B (parte 21 - Light), obter um certificado de aeronavegabilidade e um certificado de ruído para uma aeronave sem necessitar de apresentar mais comprovativos;
 
-c) no caso de outros produtos, peças ou equipamentos, emitir certificados de aptidão para voo (formulário 1 da AESA) em conformidade com o presente anexo (parte 21) ou com o anexo I-B (parte 21 - *Light*), sem necessitar de apresentar mais comprovativos;
+c) no caso de outros produtos, peças, equipamentos, CMU ou seus componentes, emitir certificados de aptidão para voo (formulário 1 da AESA) em conformidade com o presente anexo, subparte G, ou com o anexo I-B (parte 21 - Light), subparte G, sem necessitar de apresentar mais comprovativos;
 
 d) no caso de uma aeronave sujeita a uma declaração de conformidade do projeto nos termos do ponto 21L.A.43 do anexo I-B (parte 21 - *Light*) e mediante a apresentação de uma declaração de conformidade (formulário 52B da AESA), emitida nos termos dos pontos 21L.A.143, alínea d), e 21L.A.163 do anexo I-B (parte 21 - *Light*), obter um certificado de aeronavegabilidade restrito e um certificado de ruído restrito sem necessitar de apresentar mais comprovativos;
 
@@ -928,17 +944,17 @@ c)
 
 1. certificar-se de que cada aeronave completa respeita as especificações do projeto de tipo e está em condições de funcionar com segurança, antes de apresentar as declarações de conformidade à autoridade competente; ou
 
-2. certificar-se de que os outros produtos, peças ou equipamentos estão completos, são conformes com os dados de projeto aprovados ou declarados e estão em condições de funcionar com segurança, antes da emissão do formulário 1 da AESA para certificação da conformidade com os dados de projeto aprovados e da condição de funcionamento seguro;
+2. certificar-se de que os outros produtos, peças, equipamentos, CMU ou seus componentes estão completos, são conformes com os dados de projeto aprovados ou declarados e estão em condições de funcionar com segurança, antes da emissão do formulário 1 da AESA para certificação da sua conformidade com os dados de projeto aprovados e da sua condição de funcionamento seguro;
 
-3. adicionalmente, no caso dos requisitos ambientais, determinar que:
+3. [**►M17**](http://publications.europa.eu/resource/celex/32025R1065) adicionalmente, no caso da proteção ambiental, determinar que:**◄**
 
 i) o motor completo obedece aos requisitos aplicáveis em matéria de emissões de gases de escape do motor na data de fabrico do motor; e
 
 ii) o avião completo obedece aos requisitos aplicáveis em matéria de emissões de CO2 na data da emissão do seu primeiro certificado de aeronavegabilidade;
 
-4. determinar que os outros produtos, peças ou equipamentos estão em conformidade com os dados aplicáveis, antes da emissão do formulário 1 da AESA como certificado de conformidade;
+4. certificar-se de que os outros produtos, peças, equipamentos, CMU ou seus componentes estão em conformidade com os dados aplicáveis, antes da emissão do formulário 1 da AESA na qualidade de certificado de conformidade;
 
-d) prestar assistência ao titular do certificado-tipo ou de outra aprovação de projeto ou a uma pessoa singular ou coletiva que tenha feito uma declaração de conformidade do projeto nos termos da subparte C da secção A do anexo I-B (parte 21 - *Light*) no tratamento de quaisquer ações de aeronavegabilidade permanente relacionadas com os produtos, peças ou equipamentos produzidos;
+d) prestar assistência ao titular do certificado-tipo ou de outra aprovação de projeto ou a uma pessoa singular ou coletiva que tenha feito uma declaração de conformidade do projeto nos termos da subparte C da secção A do anexo I-B (parte 21 - Light) no tratamento de quaisquer ações de aeronavegabilidade permanente relacionadas com os produtos, peças, equipamentos, UAS, CMU ou seus componentes produzidos;
 
 e) no caso de emissão de um certificado de aptidão para o serviço, no âmbito dos termos de certificação, certificar-se de que cada aeronave completa foi sujeita às operações de manutenção necessárias e está em condições de funcionar com segurança, antes da emissão do referido certificado;
 
@@ -966,39 +982,39 @@ a) Nos termos do disposto no ponto 21.A.172, o requerimento para a emissão de u
 
 b) O requerimento para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito deve incluir os seguintes elementos:
 
-1. a classe do certificado de aeronavegabilidade solicitado;
+1. a classe do certificado de aeronavegabilidade para o qual foi apresentado um requerimento;
 
 2. no caso de uma aeronave nova:
 
 i) uma declaração de conformidade:
 
-— emitida ao abrigo do ponto 21.A.163, alínea b); ou
+— emitida ao abrigo do ponto 21.A.163, alínea b), ou
 
-— emitida ao abrigo do ponto 21.A.130 e validada pela autoridade competente; ou
+— emitida ao abrigo do ponto 21.A.130 e validada pela autoridade competente, ou
 
-— no caso de uma aeronave importada, uma declaração de conformidade emitida nos termos do ponto 21.A.163, alínea b), ou, no caso de uma aeronave importada em conformidade com o artigo 9.º, n.º 4, do presente regulamento, uma declaração assinada pela autoridade exportadora atestando que a aeronave está conforme com um projeto aprovado pela Agência;
+— no caso de uma aeronave importada, uma declaração de conformidade emitida nos termos do ponto 21.A.163, alínea b), ou, no caso de uma aeronave importada em conformidade com o artigo 9.º, n.º 2, do presente regulamento, uma declaração assinada pela autoridade exportadora atestando que a aeronave está conforme com um projeto aprovado pela Agência;
 
-ii) um relatório de massa e centragem, juntamente com uma tabela de carga, e
+ii) um relatório de massa e centragem, juntamente com uma tabela de carga, quando exigido pelas especificações de certificação aplicáveis à aeronave em causa; e
 
-iii) o manual de voo, sempre que seja exigido pelas especificações de certificação aplicáveis à aeronave em questão.
+iii) o manual de voo, sempre que seja exigido pelas especificações de certificação aplicáveis à aeronave em questão;
 
 3. no caso de uma aeronave usada, oriunda de:
 
-i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0006));
+i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do [Regulamento (UE) n.º 1321/2014](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014R1321&qid=1631608949075) da Comissão ([^6^](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0007)) ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107;
 
 ii) um país terceiro:
 
 — uma declaração emitida pela autoridade competente do Estado onde a aeronave está, ou esteve, registada, a especificar o estado de aeronavegabilidade da mesma à data da transferência;
 
-— um relatório de massa e centragem, juntamente com uma tabela de carga;
+— um relatório de massa e centragem, juntamente com uma tabela de carga, quando exigido pelas especificações de certificação aplicáveis à aeronave em causa;
 
-— o manual de voo, sempre que tal manual seja exigido pelo código de aeronavegabilidade para a aeronave;
+— o manual de voo, sempre que tal manual seja exigido pelos códigos de aeronavegabilidade para determinada aeronave;
 
-— registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas, incluindo todas as limitações associadas ao certificado de aeronavegabilidade emitido em conformidade com o ponto 21.B.327;
+— registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas, incluindo todas as limitações associadas ao certificado de aeronavegabilidade restrito emitido em conformidade com o ponto 21.B.327;
 
-— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) ou anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
+— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da aeronavegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 [(6)](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0007) ou um certificado de avaliação da aeronavegabilidade em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107;
 
-— a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção sobre a Aviação Civil Internacional, os dados do [**►C2**](http://publications.europa.eu/resource/celex/32022R1358R%2802%29) valor da métrica de CO2 **◄**.
+— a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção de Chicago, os dados do valor métrico de CO2.
 
 c) Salvo se especificado em contrário, as declarações referidas na alínea b), subalíneas 2) i) e3) ii) devem ser emitidas num prazo máximo de 60 dias antes da apresentação da aeronave à autoridade competente do Estado-Membro de registo.
 
@@ -1012,7 +1028,7 @@ a) Caso a aeronave tenha novo proprietário:
 
 2. se a aeronave estiver registada noutro Estado-Membro, o certificado de aeronavegabilidade, ou o certificado de aeronavegabilidade restrito que esteja exclusivamente conforme com um certificado-tipo restrito, deve ser emitido:
 
-i) mediante a apresentação do anterior certificado de aeronavegabilidade e de um certificado de avaliação da navegabilidade válido emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão*, e
+i) mediante a apresentação do anterior certificado de aeronavegabilidade e de um certificado de avaliação da aeronavegabilidade válido emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou com o anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, consoante for aplicável;
 
 ii) se forem cumpridas as disposições previstas no ponto 21.A.175;
 
@@ -1128,21 +1144,21 @@ ii) comunicação;
 
 d) No âmbito do elemento de garantia de projeto do sistema de gestão de projeto, a entidade de projeto deve:
 
-1. estabelecer, aplicar e manter um sistema de controlo e supervisão do projeto, bem como das alterações e reparações do projeto, dos produtos, peças e equipamentos abrangidos pelos termos de certificação; Este sistema deve:
+1. estabelecer, aplicar e manter um sistema de controlo e supervisão do projeto, bem como das alterações e reparações do projeto dos produtos, peças, equipamentos, UAS, CMU ou seus componentes abrangidos pelos termos de certificação; esse sistema deve:
 
-i) incluir uma função de aeronavegabilidade, responsável por gerir que o projeto de produtos, peças e equipamentos, ou as alterações e reparações do projeto, cumprem a fundamentação da certificação de tipo aplicável, as especificações técnicas relativas à apresentação de declarações, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis;
+i) incluir uma função de aeronavegabilidade, responsável por gerir que o projeto de produtos, peças, equipamentos, UAS, CMU ou seus componentes ou as alterações e reparações do projeto, cumprem a fundamentação da certificação de tipo aplicável, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis;
 
-ii) assegurar que cumpre devidamente as suas responsabilidades, em conformidade com o presente anexo e com os termos de certificação emitidos nos termos do ponto 21.A.251;
+ii) assegurar que a entidade de projeto cumpre devidamente as suas responsabilidades, em conformidade com o presente anexo e com os termos de certificação emitidos nos termos do ponto 21.A.251;
 
 2. estabelecer, implementar e manter uma função de verificação independente de demonstração da conformidade com base na qual a entidade de projeto demonstre a conformidade com os requisitos de aeronavegabilidade, os dados de adequação operacional e os requisitos de proteção ambiental aplicáveis; e
 
-3. especificar o modo como o sistema de garantia do projeto assegura a aceitação das peças ou dos equipamentos concebidos, ou das tarefas realizadas pelos parceiros ou subcontratantes, em conformidade com os métodos descritos nos procedimentos documentados.
+3. especificar o modo como o sistema de gestão do projeto assegura a aceitação das peças, dos equipamentos ou dos componentes da CMU concebidos, ou das tarefas realizadas pelos parceiros ou subcontratantes, em conformidade com os métodos descritos nos procedimentos documentados.
 
 e) A entidade de projeto deve estabelecer, como parte do sistema de gestão de projeto, uma função de monitorização independente para verificar a conformidade da entidade com os requisitos pertinentes do presente anexo, bem como a conformidade e a adequação do sistema de gestão de projeto. A referida monitorização deve incluir um sistema de feedback à pessoa ou ao grupo de pessoas especificados no ponto 21.A.245, alínea b) e ao diretor mencionado no ponto 21.A.245 alínea a), com vista a assegurar, conforme necessário, a execução de medidas corretivas.
 
 f) Sempre que a entidade de projeto seja titular de um ou vários certificados de entidade adicionais no âmbito do Regulamento (UE) 2018/1139, o sistema de gestão de projeto pode ser integrado no sistema exigido por esse(s) certificado(s).
 
-a) No âmbito do sistema de gestão de projeto, a entidade de projeto deve criar e fornecer à Agência um manual que descreva, diretamente ou por referência cruzada, a entidade, as suas políticas, processos e procedimentos pertinentes, o tipo de trabalho de projeto e as categorias de produtos, peças e equipamentos para as quais a entidade de projeto é titular de um certificado de aprovação como entidade de projeto, tal como identificadas nos termos da certificação emitida em conformidade com o ponto 21.A.251 e, se for caso disso, as interfaces com os seus parceiros ou subcontratantes e o controlo dos mesmos.
+a) No âmbito do sistema de gestão de projeto, a entidade de projeto deve criar e fornecer à Agência um manual que descreva, diretamente ou por referência cruzada, a entidade, as suas políticas, processos e procedimentos pertinentes, o tipo de trabalho de projeto e as categorias de produtos, peças, equipamentos, UAS, CMU ou seus componentes para as quais a entidade de projeto é titular de um certificado de aprovação como entidade de projeto, tal como identificadas nos termos da certificação emitida em conformidade com o ponto 21.A.251 e, se for caso disso, as interfaces com os seus parceiros ou subcontratantes e o controlo dos mesmos.
 
 1. uma descrição dos processos da organização para os voos de ensaio, incluindo o seu envolvimento no processo de emissão de licenças de voo;
 
@@ -1156,11 +1172,11 @@ a) No âmbito do sistema de gestão de projeto, a entidade de projeto deve criar
 
 6. uma lista dos documentos a apresentar para os voos de ensaio.
 
-b) Caso o projeto das peças ou dos equipamentos, ou quaisquer alterações aos produtos sejam da responsabilidade de entidades parceiras ou subcontratantes, o manual deve incluir uma declaração que explique o modo como a entidade de projeto assegura a conformidade de todas as peças e equipamentos, exigida pelo ponto 21.A.239, alínea d), subalínea 2), bem como, seja diretamente seja por referência cruzada, descrições e informações sobre as atividades do projeto e sobre a organização dos parceiros ou subcontratantes, na medida do necessário, com vista à elaboração da referida declaração.
+b) Caso o projeto das peças, dos equipamentos, ou dos componentes de CMU, ou quaisquer alterações aos produtos, aos UAS ou às CMU sejam da responsabilidade de entidades parceiras ou subcontratantes, o manual deve incluir uma declaração que explique o modo como a entidade assegura a conformidade de todas as peças, equipamentos, ou componentes de CMU, exigida pelo ponto 21.A.239, alínea d), subalínea 2), bem como, seja diretamente seja por referência cruzada, descrições e informações sobre as atividades do projeto e sobre a organização dos parceiros ou subcontratantes, na medida do necessário, com vista à elaboração da referida declaração.
 
 c) O manual deve ser alterado, na medida do necessário, de modo a manter atualizada a descrição da entidade, devendo a Agência receber uma cópia das alterações ao mesmo.
 
-d) A entidade de projeto deve elaborar e manter uma declaração das qualificações e da experiência do pessoal de gestão e de outras pessoas da entidade responsáveis pela tomada de decisões que afetem a aeronavegabilidade, os dados de adequação operacional e as questões de proteção ambiental. Deve apresentar essa declaração à autoridade competente.
+d) A entidade de projeto deve elaborar e manter uma declaração das qualificações e da experiência do pessoal de gestão e de outras pessoas da entidade responsáveis pela tomada de decisões que afetem a aeronavegabilidade, os dados de adequação operacional e a compatibilidade ambiental. Deve apresentar essa declaração à autoridade competente.
 
 a) A entidade deve nomear um administrador responsável pela entidade de projeto com a autoridade para assegurar que, dentro da entidade, todas as atividades de projeto são executadas de acordo com as normas exigidas e que a entidade de projeto cumpre continuamente os requisitos do sistema de gestão de projeto referido no ponto 21.A.239, bem como os procedimentos identificados no manual referido no ponto 21.A.243;
 
@@ -1186,15 +1202,15 @@ d) A pessoa ou grupo de pessoas nomeada nos termos da alínea b) deve:
 
 e) A entidade de projeto deve assegurar que:
 
-1. todos os departamentos técnicos dispõem de pessoal em número e com experiência suficientes, a quem foram delegados poderes adequados ao exercício das suas funções e que estes, juntamente com as infraestruturas, instalações e equipamentos, se revelam adequados à concretização, por parte do pessoal, dos objetivos definidos para o produto em matéria de aeronavegabilidade, adequação operacional e proteção ambiental;
+1. todos os departamentos técnicos dispõem de pessoal em número e com experiência suficientes, a quem foram delegados poderes adequados ao exercício das suas funções e que estes, juntamente com as infraestruturas, instalações e equipamentos, se revelam adequados à concretização, por parte do pessoal, dos objetivos definidos para o produto, os UAS ou CMU em matéria de aeronavegabilidade, adequação operacional e proteção ambiental;
 
-2. existe uma coordenação plena e eficiente, tanto a nível interdepartamental como no interior dos departamentos, em matéria de aeronavegabilidade, dados de adequação operacional e proteção ambiental.
+2. existe uma coordenação plena e eficiente, tanto a nível interdepartamental como no interior dos departamentos, em matéria de aeronavegabilidade, dados de adequação operacional e compatibilidade ambiental.
 
-Após a emissão de um certificado de aprovação como entidade de projeto, todas as alterações efetuadas no sistema de gestão do projeto, que sejam importantes para a demonstração da conformidade ou para a aeronavegabilidade, a adequação operacional e a proteção ambiental do produto, peça ou equipamento, devem ser aprovadas pela Agência. A entidade de projeto apresentará à Agência um pedido de aprovação demonstrando, com base nas alterações propostas ao manual, que continuará a cumprir o disposto no presente anexo.
+Após a emissão de um certificado de aprovação como entidade de projeto, todas as alterações efetuadas no sistema de gestão do projeto, que sejam importantes para a demonstração da conformidade ou para a aeronavegabilidade, os dados de adequação operacional e a compatibilidade ambiental do produto, peça, equipamento, UAS, CMU ou seu componente, devem ser aprovadas pela Agência antes da sua aplicação. A entidade de projeto apresentará à Agência um pedido de aprovação demonstrando, com base nas alterações propostas ao manual, que continuará a cumprir o disposto no presente anexo.
 
 Com exceção das situações decorrentes de uma mudança de propriedade e relevantes para efeitos do disposto no ponto 21.A.247, a certificação de entidade de projeto não é transmissível.
 
-Os termos da certificação devem identificar os tipos de atividades de projeto, as categorias de produtos, peças e equipamentos relativamente aos quais foi emitida a certificação da entidade de projeto, bem como as funções e as tarefas para as quais a entidade foi certificada no que se refere à aeronavegabilidade, à adequação operacional e às características ambientais dos produtos. No caso das certificações como entidade de projeto que abranjam a certificação de tipo ou autorização ETSO (Especificações técnicas normalizadas europeias) para unidades de potência auxiliares (APU), os termos de certificação devem ainda incluir a lista de produtos ou APU. Estes termos são parte integrante da certificação como entidade de projeto.
+Os termos de certificação devem identificar os tipos de atividades de projeto, as categorias de produtos, peças, equipamentos, UAS, CMU ou seus componentes, relativamente aos quais foi emitida a certificação da entidade de projeto, bem como as funções e as tarefas para as quais a entidade foi certificada no que se refere à aeronavegabilidade, aos dados de adequação operacional e às características de compatibilidade ambiental dos produtos, UAS ou CMU. No caso dos certificados de aprovação como entidade de projeto que abranjam a certificação de tipo ou a autorização ETSO (Especificações Técnicas Normalizadas Europeias) para unidades de potência auxiliares (APU), os termos de certificação devem ainda incluir a lista de produtos, as CMU ou as APU. Estes termos são parte integrante dos certificados de aprovação como entidade de projeto.
 
 As alterações aos termos de certificação devem ser aprovadas pela Agência. Os pedidos de alteração dos termos de certificação devem ser efetuados segundo a forma e o procedimento estabelecidos pela Agência. A entidade de projeto deve satisfazer os requisitos aplicáveis da presente subparte.
 
@@ -1216,7 +1232,7 @@ a) Os certificados de aprovação como entidade de projeto são emitidos com um 
 
 2. O titular do certificado de aprovação como entidade de projeto ou qualquer dos seus parceiros, fornecedores ou subcontratantes reconhece que a autoridade competente pode realizar investigações em conformidade com o ponto 21.A.9;
 
-3. A entidade de projeto está em condições de fornecer à Agência provas de que o sistema de gestão do projeto da entidade mantém um controlo e supervisão satisfatórios do projeto dos produtos, das reparações e das respetivas alterações ao abrigo da certificação;
+3. A entidade de projeto está em condições de fornecer à Agência provas de que o sistema de gestão do projeto da entidade mantém um controlo e supervisão satisfatórios do projeto dos produtos e CMU, das reparações e das respetivas alterações ao abrigo da certificação;
 
 4. A certificação não foi revogada pela Agência nos termos do ponto 21.B.65, nem devolvida pela entidade de projeto.
 
@@ -1236,13 +1252,13 @@ c) O titular de um certificado de aprovação como entidade de projeto pode, no 
 
 4. declarar a conformidade de um projeto de aeronave alterado, em conformidade com o ponto 21L.A.43 do anexo I-B (parte 21 - *Light*), caso a pessoa singular ou coletiva que apresentou originalmente uma declaração de conformidade do projeto relativamente a essa aeronave nos termos do ponto 21L.A.43 do anexo I-B (parte 21 - *Light*) já não esteja ativa ou não responda aos pedidos de declaração de conformidade das alterações do projeto;
 
-5. aprovar determinados projetos de grande reparação ao abrigo da subparte M do presente anexo em produtos ou unidades de potência auxiliares (APU);
+5. aprovar determinados projetos de grande reparação ao abrigo da subparte M do presente anexo em produtos, CMU ou unidades de potência auxiliares (APU);
 
 6. aprovar as condições de voo em que pode ser emitida uma licença de voo para determinada aeronave, em conformidade com o ponto 21.A.710, alínea a), subalínea 2, exceto no que se refere às licenças de voo a emitir para efeitos do disposto no ponto 21.A.701, alínea a), subalínea 15;
 
 7. emitir uma licença de voo, em conformidade com o ponto 21.A.711, alínea b), para uma aeronave que tenha projetado ou modificado, ou para a qual tenha aprovado, em conformidade com o ponto 21.A.263, alínea c), subalínea 6, as condições em que pode ser emitida uma licença de voo, desde que o titular de uma certificação de entidade de projeto:
 
-i) controle a configuração da aeronave, e
+i) controla a configuração da aeronave, o UAS ou a CMU, e
 
 ii) ateste a conformidade com as condições de projeto aprovadas para o voo;
 
@@ -1260,7 +1276,7 @@ a) manter o manual exigido ao abrigo do disposto no ponto 21.A.243 em conformida
 
 b) garantir que esse manual ou os procedimentos relevantes incluídos por referência cruzada sejam utilizados, no âmbito da entidade, como um documento de trabalho de base;
 
-c) determinar que o projeto dos produtos, ou das respetivas alterações ou reparações, cumpre a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental aplicáveis e não apresenta características de insegurança;
+c) Determinar que o projeto do produto, do UAS ou da CMU, ou das suas alterações ou reparações, cumpre a fundamentação da certificação de tipo aplicável, as especificações técnicas relativas à apresentação de declarações, a fundamentação da certificação dos dados de adequação operacional e os requisitos de proteção ambiental, e que os mesmos não apresentam características de insegurança;
 
 d) apresentar à Agência declarações e documentação conexa que atestem a conformidade com a alínea c), exceto para os procedimentos de aprovação efetuados em conformidade com o disposto no ponto 21.A.263, alínea c);
 
@@ -1274,17 +1290,17 @@ h) designar os dados e as informações emitidos sob a autoridade da entidade de
 
 i) cumprir o disposto na subparte A da presente secção.
 
-A presente subparte define o procedimento relativo à homologação de peças e equipamentos.
+A presente subparte define o procedimento relativo à homologação de peças, equipamentos e componentes de CMU.
 
-A demonstração de conformidade com os requisitos aplicáveis às peças e equipamentos a instalar num produto detentor de um certificado-tipo deve ser efetuada:
+A demonstração de conformidade com os requisitos aplicáveis às peças, equipamentos e componentes de CMU a instalar num produto detentor de um certificado-tipo, ou numa CMU, deve ser efetuada:
 
-a) juntamente com os procedimentos respeitantes à certificação de tipo, previstos nas subpartes B, D ou E, do produto onde irão ser instalados; ou
+a) Juntamente com os procedimentos respeitantes à certificação de tipo, previstos nas subpartes B, D ou E, do produto, UAS ou CMU onde irão ser instalados; ou
 
-b) sempre que aplicável, em conformidade com os procedimentos para a autorização ETSO constantes da subparte O; ou
+b) Sempre que aplicável, em conformidade com os procedimentos para a autorização ETSO constantes da subparte O; ou
 
-c) no caso de peças normalizadas, em conformidade com normas oficialmente reconhecidas.
+c) No caso de peças normalizadas, em conformidade com normas oficialmente reconhecidas.
 
-Sempre que a homologação de uma peça ou equipamento for expressamente exigida pela legislação da União ou por medidas da Agência, a peça ou equipamento em questão deve satisfazer os requisitos da autorização ETSO aplicável ou as especificações reconhecidas pela Agência como sendo equivalentes no caso específico em questão.
+Sempre que a homologação de uma peça, equipamento ou componente de CMU for expressamente exigida pela legislação da União ([^7^](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0008)) ou tendo em conta as medidas da Agência referidas no artigo 10.º do Regulamento (UE) n.º 748/2012, a peça, o equipamento ou o componente de CMU em questão devem satisfazer os requisitos da autorização ETSO aplicável ou as especificações reconhecidas pela Agência como sendo equivalentes no caso específico em questão.
 
 a) Uma peça ou equipamento é elegível para instalação num produto com certificação de tipo em condições de segurança operacional, marcado em conformidade com a subparte Q e acompanhado de um certificado de aptidão para serviço (formulário 1 da AESA), que certifique que o produto foi fabricado em conformidade com os dados do projeto aprovados.
 
@@ -1304,7 +1320,7 @@ iii) se destinem a instalação numa aeronave cujo proprietário tenha verificad
 
 4. em caso de incorporação de uma alteração normalizada nos termos do ponto 21.A.90B ou de uma reparação normalizada em conformidade com o ponto 21.A.431B, peças ou equipamentos, cujas consequências de não conformidade com os dados do projeto tenham um efeito de segurança negligenciável no produto, que estejam identificados como tal nas especificações de certificação para as alterações normalizadas e reparações normalizadas em conformidade com a alínea a), ponto 2, do ponto 21.A.90B e a alínea a), ponto 2, do ponto 21.A.431B. A fim de determinar os efeitos de peças ou equipamentos não conforme, as atividades de verificação específicas a realizar pela pessoa que instala a peça ou equipamento podem ser estabelecidas nas especificações de certificação acima referidas;
 
-5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0007)); e
+5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0009)); e
 
 6. peças ou equipamentos que constituam parte de um conjunto superior identificado na alínea b), pontos 1 a 5; e
 
@@ -1312,13 +1328,21 @@ iii) se destinem a instalação numa aeronave cujo proprietário tenha verificad
 
 c) As peças e equipamentos enumerados na alínea b) são elegíveis para instalação num produto com certificação de tipo sem serem acompanhados de um formulário 1 da AESA, desde que o instalador seja titular de um documento emitido pela pessoa ou organização que fabricou a peça ou equipamento declarando o nome da peça ou do equipamento, o número da peça e a conformidade da peça ou do equipamento com os seus dados de projeto e que ostente a data de emissão.
 
-a) A presente subparte define o procedimento relativo à aprovação de projetos de reparação de qualquer produto, peça ou equipamento e estabelece os direitos e as obrigações dos requerentes e titulares das certificações visadas.
+a) Um componente de CMU que se afigure crítico para as operações de UAS previstas, tal como determinado pelo titular da aprovação de projeto e acordado com a Agência, é elegível para instalação numa CMU, desde que se encontre em condições para funcionar em segurança, seja marcado em conformidade com a subparte Q e acompanhado de um certificado de aptidão para serviço (formulário 1 da AESA).
+
+b) Um componente de CMU que não seja considerado crítico para as operações de UAS previstas, conforme determinado pelo titular da aprovação de projeto e acordado com a Agência, é elegível para instalação numa CMU desde que:
+
+1) o componente de CMU se encontre em condições para funcionar em segurança; e
+
+2) o instalador possua um documento emitido pela pessoa ou pela entidade que fabricou o componente de CMU, que declara o nome e a identificação do componente, a conformidade do componente com os seus dados de projeto e contém a data de emissão.
+
+a) A presente subparte define o procedimento relativo à aprovação de projetos de reparação de qualquer produto, peça, equipamento, CMU ou seu componente, e estabelece os direitos e as obrigações do requerente e titular da certificação visada.
 
 b) A presente subparte define as reparações normalizadas, que não estão sujeitas, nos termos da mesma, a um processo de aprovação.
 
-c) Entende-se por «reparação», a recuperação de um elemento danificado e/ou a restituição de uma condição de aeronavegabilidade após a emissão da certificação inicial de aptidão para serviço pelo fabricante de qualquer produto, peça ou equipamento.
+c) Entende-se por «reparação» a recuperação de um elemento danificado e/ou a restituição de uma condição de aeronavegabilidade após a emissão da certificação inicial de aptidão para serviço pelo fabricante de qualquer produto, peça, equipamento, CMU ou seu componente.
 
-d) A eliminação de danos mediante a substituição de peças ou equipamentos sem necessidade de atividades de projeto será considerada uma operação de manutenção, não exigindo, por conseguinte, qualquer aprovação nos termos das disposições do presente anexo.
+d) A eliminação de danos mediante a substituição de peças, equipamentos ou componentes de CMU sem necessidade de atividades de projeto será considerada uma operação de manutenção, não exigindo, por conseguinte, qualquer aprovação nos termos das disposições do presente anexo.
 
 e) A reparação de um elemento abrangido por uma autorização ETSO que não seja uma unidade de potência auxiliar (APU) é considerada uma alteração ao projeto ETSO e deve ser tratada em conformidade com as disposições do ponto 21.A.611.
 
@@ -1326,13 +1350,15 @@ f) Na presente subparte, as referências a certificados-tipo incluem os certific
 
 a) Por reparações normalizadas entende-se as reparações:
 
-1) relativas a:
+1. relativas a:
 
 i) aviões com uma massa máxima à descolagem (MTOM) de 5 700 kg, ou inferior;
 
-ii) autogiros com uma massa máxima à descolagem (MTOM) de 3 175 kg ou inferior;
+ii) aeronaves com asas rotativas com uma MTOM de 3 175 kg, ou inferior,
 
-iii) planadores com e sem motor, os balões e os dirigíveis na aceção de ELA1 ou ELA2;
+iii) planadores com e sem motor, balões e dirigíveis na aceção de ELA1 ou ELA2;
+
+iv) aeronave com capacidades de VTOL com uma MTOM de 5 700 kg, ou inferior;
 
 2) que respeitam os dados de projeto constantes das especificações de certificação estabelecidas pela Agência, contendo os métodos, técnicas e práticas aceitáveis para a realização e identificação das reparações normalizadas, incluindo as instruções associadas à aeronavegabilidade permanente; e
 
@@ -1358,31 +1384,31 @@ O requerimento de uma aprovação de projeto de grande reparação deve incluir 
 
 1. uma descrição dos danos e do projeto de reparação, identificando a configuração do projeto de tipo em que é efetuada a reparação;
 
-2. uma identificação de todas as áreas do projeto de tipo e dos manuais aprovados que são alterados ou afetados pelo projeto de reparação;
+2. a identificação de todas as áreas do projeto de tipo e dos manuais aprovados que são alterados ou afetados pelo projeto de reparação;
 
-3. uma identificação de qualquer nova investigação necessária para demonstrar a conformidade do projeto de reparação e as áreas afetadas pelo projeto de reparação com a fundamentação da certificação de tipo incorporada por referência no certificado-tipo, no certificado-tipo suplementar ou na autorização ETSO para APU, conforme aplicável;
+3. a identificação de qualquer nova investigação necessária para demonstrar a conformidade do projeto de reparação e as áreas afetadas pelo projeto de reparação com a fundamentação da certificação de tipo e os requisitos de proteção ambiental aplicáveis incorporados por referência no certificado-tipo, no certificado-tipo suplementar ou na autorização ETSO para APU, conforme aplicável;
 
 4. qualquer proposta de alteração da fundamentação da certificação de tipo incorporada por referência no certificado-tipo, no certificado-tipo suplementar ou na autorização ETSO para APU, conforme aplicável;
 
 5. uma proposta de programa de certificação que discrimine os grupos representativos de atividades e de dados de demonstração da conformidade, incluindo os meios e processos propostos a aplicar para demonstrar a conformidade com o ponto 21.A.433, alínea a), subalínea 1, bem como referências aos documentos de conformidade conexos;
 
-6. uma proposta de avaliação dos grupos representativos de atividades e de dados de demonstração da conformidade, incidindo sobre a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo, bem como sobre o impacto potencial dessa não conformidade na segurança dos produtos. A avaliação proposta deve ter em conta, pelo menos, os elementos indicados nas subalíneas 1 a 4 do ponto 21.B.100, alínea a). Com base nesta avaliação, o requerimento deve incluir uma proposta para a participação da Agência na verificação das atividades e dos dados de demonstração da conformidade; e
+6. uma proposta de avaliação dos grupos representativos de atividades e de dados de demonstração da conformidade, incidindo sobre a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo ou com os requisitos de proteção ambiental aplicáveis, bem como sobre o impacto potencial dessa não conformidade na segurança ou na compatibilidade ambiental do produto, do UAS ou da CMU. A avaliação proposta deve ter em conta, pelo menos, os elementos indicados no ponto 21.B.100, alínea a), subalíneas 1 a 4. Com base nessa avaliação, o requerimento deve incluir uma proposta para a participação da Agência na verificação das atividades e dos dados de demonstração da conformidade; e
 
 7. a especificação de se os dados de certificação foram integralmente preparados pelo requerente ou com base num acordo com o proprietário dos dados da certificação de tipo.
 
 a) Um projeto de reparação só é aprovado:
 
-1. quando tiver sido demonstrado, de acordo com o programa de certificação a que se refere o ponto 21.A.432C, alínea b), que o projeto de reparação é conforme com a fundamentação da certificação de tipo incorporada por referência no certificado-tipo, no certificado-tipo suplementar ou na autorização ETSO para APU, conforme aplicável, bem como com quaisquer alterações estabelecidas e notificadas pela Agência em conformidade com o ponto 21.B.450;
+1. Quando tiver sido demonstrado, de acordo com o programa de certificação a que se refere o ponto 21.A.432C, alínea b), que o projeto de reparação é conforme com a fundamentação da certificação de tipo e com os requisitos de proteção ambiental incorporados por referência no certificado-tipo, no certificado-tipo suplementar ou na autorização ETSO para APU, conforme aplicável, bem como com quaisquer alterações estabelecidas e notificadas pela Agência em conformidade com o ponto 21.B.450;
 
-2. quando tiver sido declarada a conformidade com a fundamentação da certificação de tipo aplicável de acordo com a alínea a), subalínea 1, e as justificações da conformidade tiverem sido registadas nos documentos de conformidade;
+2. Quando tiver sido declarada a conformidade com a fundamentação da certificação de tipo e com os requisitos de proteção ambiental aplicáveis de acordo com a alínea a), subalínea 1, e as justificações da conformidade tiverem sido registadas nos documentos de conformidade;
 
-3. quando não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto para as utilizações relativamente às quais se requer a certificação;
+3. Quando não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto, do UAS ou da CMU para as utilizações relativamente às quais se requer a certificação;
 
-4. quando o requerente tiver especificado que forneceu dados de certificação com base num acordo com o proprietário dos dados de certificação de tipo, em conformidade com o ponto 21.A.432C, alínea b), subalínea 7:
+4. Quando o requerente tiver especificado que forneceu dados de certificação com base num acordo com o proprietário dos dados de certificação de tipo, em conformidade com o ponto 21.A.432C, alínea b), subalínea 7):
 
-i) no caso de o titular ter informado não ter objeções técnicas relativamente às informações apresentadas em conformidade com a alínea a), subalínea 2; e
+i) no caso de o titular ter informado não ter objeções técnicas relativamente às informações apresentadas em conformidade com a alínea a), subalínea 2); e
 
-ii) no caso de o titular ter concordado em colaborar com o titular de uma aprovação de projeto de reparação para garantir o cumprimento de todas as obrigações respeitantes à aeronavegabilidade permanente do produto alterado, através da conformidade com o ponto 21.A.451;
+ii) no caso de o titular ter concordado em colaborar com o titular de uma aprovação de projeto de reparação para garantir o cumprimento de todas as obrigações respeitantes à aeronavegabilidade permanente do produto alterado, UAS alterado ou CMU alterada através da conformidade com o ponto 21.A.451.
 
 5. quando, para uma reparação de um avião nos termos do disposto no ponto 26.302 do anexo I do Regulamento (UE) 2015/640, tiver sido demonstrado que a integridade estrutural da reparação e da estrutura afetada é, pelo menos, equivalente ao nível de integridade estrutural estabelecido para a estrutura de base pelo ponto 26.302 do anexo I do Regulamento (UE) 2015/640.
 
@@ -1396,7 +1422,7 @@ b) Os projetos de reparação devem ser classificados e aprovados:
 
 2. por uma entidade de projeto devidamente certificada no âmbito das suas prerrogativas previstas nas subalíneas 1, 2 e 5 do ponto 21.A.263, alínea c), tal como previsto nos termos de certificação.
 
-As peças e equipamentos a utilizar em reparações devem ser fabricados em conformidade com dados de produção baseados em todos os dados de projeto necessários, fornecidos pelo titular de uma aprovação de projeto de reparação:
+As peças, equipamentos e componentes de CMU a utilizar em reparações devem ser fabricados em conformidade com dados de produção baseados em todos os dados de projeto necessários, fornecidos pelo titular de uma aprovação de projeto de reparação:
 
 a) em conformidade com as disposições da subparte F; ou
 
@@ -1404,13 +1430,13 @@ b) por uma entidade devidamente certificada, em conformidade com a subparte G; o
 
 c) por uma entidade de manutenção devidamente certificada.
 
-a) A reparação deve ser efetuada em conformidade com o anexo I (parte M), o anexo II (parte 145), o anexo V-B (parte ML) ou o anexo V-D (parte CAO) do Regulamento (UE) n.º 1321/2014, ou por uma entidade de produção devidamente certificada, em conformidade com a subparte G do presente anexo, de acordo com a prerrogativa prevista no ponto 21.A.163, alínea d).
+a) A reparação deve ser efetuada em conformidade com a subparte C do anexo I (parte M), ou a subparte C do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou a subparte C do anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 ou por uma entidade de produção certificada nos termos da subparte G do presente anexo, em conformidade com a prerrogativa prevista na alínea d) do ponto 21.A.163.
 
-b) A entidade de projeto deve transmitir à entidade que efetuar a reparação todas as instruções necessárias em matéria de instalação.
+b) A entidade de projeto deve fornecer à entidade que efetuar a reparação todas as instruções necessárias em matéria de instalação.
 
 Os projetos de reparação podem ser aprovados com determinadas limitações. Neste caso, a aprovação deve incluir todas as instruções e limitações necessárias. Essas instruções e limitações devem ser transmitidas pelo titular da aprovação de projeto de reparação ao operador, em conformidade com um procedimento estabelecido pela Agência.
 
-a) Sempre que um produto, peça ou equipamento danificado não seja reparado, ou não seja coberto pelos dados previamente aprovados, a avaliação das consequências do dano em causa em termos de aeronavegabilidade só pode ser efetuada:
+a) [**►M15**](http://publications.europa.eu/resource/celex/32024R1108) Sempre que um produto, peça, equipamento, CMU ou seu componente danificado não seja reparado, ou não seja coberto pelos dados previamente aprovados, a avaliação das consequências do dano em causa em termos de aeronavegabilidade só pode ser efetuada:**◄**
 
 1. pela Agência; ou
 
@@ -1578,7 +1604,7 @@ a) São emitidas, em conformidade com a presente subparte, licenças de voo para
 
 13. estabelecimento de recordes, corridas aéreas ou competições afins;
 
-14. voo de aeronaves que satisfazem os requisitos de aeronavegabilidade aplicáveis antes de ser estabelecida a conformidade com os requisitos ambientais;
+14. voo de aeronaves que satisfazem os requisitos de aeronavegabilidade aplicáveis antes de ser demonstrada a conformidade com os requisitos de proteção ambiental aplicáveis;
 
 15. voos não comerciais em aeronaves particulares de configuração simples ou de um tipo que não exige a emissão de um certificado de aeronavegabilidade ou um certificado de aeronavegabilidade restrito;
 
@@ -1604,9 +1630,9 @@ c) No caso de não estarem aprovadas as condições de voo aquando do requerimen
 
 As condições de voo incluem:
 
-a) A configuração ou configurações para as quais é requerida a licença de voo;
+a) A configuração ou configurações para as quais é requerida a licença de voo, incluindo, para as aeronaves não tripuladas, a configuração da CMU que é utilizada para controlar a aeronave;
 
-b) As condições ou restrições consideradas necessárias para a operação da aeronave em condições de segurança, incluindo:
+b) [**►M15**](http://publications.europa.eu/resource/celex/32024R1108) As condições ou restrições consideradas necessárias para a operação da aeronave em condições de segurança, incluindo:**◄**
 
 1. as condições ou restrições impostas às rotas e/ou ao espaço aéreo utilizado para o(s) voo(s);
 
@@ -1620,9 +1646,11 @@ b) As condições ou restrições consideradas necessárias para a operação da
 
 6. as disposições específicas de aeronavegabilidade permanente, incluindo as instruções de manutenção e o regime em que serão executadas;
 
+7. no caso de aeronaves não tripuladas, disposições e instruções específicas para a operação e a aeronavegabilidade permanente do UAS ou da CMU;
+
 c) Os elementos que comprovam que a aeronave está apta a voar em segurança, com as condições ou restrições previstas na alínea b);
 
-d) O método utilizado para controlar a configuração da aeronave, a fim de manter a sua conformidade com as condições estabelecidas.
+d) O método utilizado para o controlo da configuração da aeronave, incluindo, no caso de aeronaves não tripuladas, a configuração da CMU que é utilizada para controlar a aeronave, a fim de manter a sua conformidade com as condições estabelecidas.
 
 a) Nos termos do disposto no ponto 21.A.707, alínea c), e nos casos em que o requerente não tenha a prerrogativa de aprovar as condições de voo, o requerimento para aprovação das condições de voo deve ser apresentado:
 
@@ -1654,7 +1682,7 @@ b) Uma entidade de projeto devidamente certificada pode emitir uma licença de v
 
 c) Uma entidade de produção devidamente certificada pode emitir uma licença de voo (formulário 20b da AESA, ver apêndice IV) no exercício da prerrogativa prevista no ponto 21.A.163, alínea e), se tiverem sido aprovadas as condições de voo mencionadas no ponto 21.A.708, em conformidade com o ponto 21.A.710.
 
-d) Uma entidade certificada pode emitir uma licença de voo (formulário 20b da AESA, ver apêndice IV) ao abrigo da prerrogativa concedida em conformidade com o ponto M.A.711 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ou com o ponto CAMO.A.125 do anexo V-C (parte CAMO) do Regulamento (UE) n.º 1321/2014 ou o ponto CAO.A.095 do anexo V-D (parte CAO) do Regulamento (UE) n.º 1321/2014, quando as condições de voo referidas no ponto 21.A.708 do presente anexo tiverem sido aprovadas em conformidade com o ponto 21.A.710 do presente anexo.
+d) Uma entidade certificada pode emitir uma licença de voo (formulário 20b da AESA, cf. apêndice IV) ao abrigo da prerrogativa concedida em conformidade com o ponto CAMO.A.125 do anexo V-C (parte CAMO) do Regulamento (UE) n.º 1321/2014 ou o ponto CAO.A.095 do anexo V-D (parte CAO) do Regulamento (UE) n.º 1321/2014, ou o ponto CAO.UAS.095 do anexo II (parte CAO.UAS) do Regulamento Delegado (UE) 2024/1107, conforme aplicável, quando as condições de voo referidas no ponto 21.A.708 do presente anexo tiverem sido aprovadas em conformidade com o ponto 21.A.710 do presente anexo.
 
 e) A licença de voo deve especificar os fins a que se destina, bem como as eventuais condições e restrições aprovadas nos termos do ponto 21.A.710.
 
@@ -1690,15 +1718,15 @@ A renovação de licenças de voo é equiparada a uma alteração e tratada em c
 
 O titular de uma licença de voo deve assegurar que são cumpridas e mantidas as condições e restrições associadas à licença de voo.
 
-a) Na identificação dos produtos, devem ser incluídos os seguintes dados:
+a) A identificação dos produtos e das CMU produzidos em conformidade com as disposições da subparte F ou subparte G deve incluir as seguintes informações:
 
-1. o nome do fabricante;
+1. º nome do fabricante;
 
-2. a designação do produto;
+2. o produto e a denominação da CMU;
 
-3. o número de série do fabricante;
+3. º número de série do fabricante;
 
-4. a aposição da marca «EXEMPT» («ISENTO»), no caso de um motor, se a autoridade competente tiver concedido uma isenção dos requisitos de proteção ambiental;
+4. a aposição da marca «EXEMPT» («ISENTO»), aos motores, se a autoridade competente tiver concedido uma isenção dos requisitos de proteção ambiental aplicáveis;
 
 5. quaisquer outros dados considerados apropriados pela Agência.
 
@@ -1708,27 +1736,33 @@ c) Toda e qualquer pessoa singular ou coletiva que fabrique hélices, pás ou cu
 
 d) No caso dos balões tripulados, a chapa de identificação mencionada na alínea b) deve ser fixada no invólucro do balão, se possível num local que permita a sua leitura pelo operador quando o balão é insuflado. Além disso, o cesto, a estrutura de sustentação e a unidade de aquecimento devem ostentar de forma indelével e legível o nome do fabricante, o número da peça (ou equivalente) e o número de série (ou equivalente).
 
-a) Nenhuma pessoa pode remover, alterar ou apor os dados de identificação a que se refere o ponto 21.A.801, alínea a) em qualquer aeronave, motor, hélice, pá de hélice ou cubo de hélice ou os dados a que se refere o ponto 21.A.807, alínea a) no caso de uma APU, sem a aprovação prévia da Agência.
+e) Toda e qualquer pessoa singular ou coletiva que fabrique uma CMU contemplada pelas disposições das subpartes G ou F deve identificá-la por meio de uma chapa, gravação, estampagem ou outro método à prova de fogo, com as informações especificadas na alínea a) anterior, de forma acessível e legível e que não possa ser deformada ou retirada durante o funcionamento normal ou perdida ou destruída num acidente.
+
+a) Nenhuma pessoa pode remover, alterar ou apor os dados de identificação a que se refere o ponto 21.A.801, alínea a) em qualquer aeronave, motor, hélice, pá de hélice ou cubo de hélice ou CMU, ou os dados de identificação a que se refere o ponto 21.A.807, alínea a) no caso de uma APU, sem a aprovação prévia da Agência.
 
 b) Nenhuma pessoa pode remover ou fixar chapas de identificação a que se refere o ponto 21.A.801 ou o ponto 21.A.807, no caso de uma APU, sem a aprovação prévia da Agência.
 
-c) Em derrogação das disposições das alíneas a) e b), toda e qualquer pessoa singular ou coletiva que execute trabalhos de manutenção nos termos das respetivas normas de execução aplicáveis pode, em conformidade com métodos, técnicas e práticas definidas pela Agência:
+c) Em derrogação das disposições das alíneas a) e b), toda e qualquer pessoa singular ou coletiva que execute trabalhos de manutenção nos termos das respetivas normas associadas aplicáveis pode, em conformidade com métodos, técnicas e práticas definidas pela Agência:
 
-1. remover, alterar ou apor os dados de identificação a que se refere o ponto 21.A.801, alínea a) em qualquer aeronave, motor, hélice, pá de hélice ou cubo de hélice ou os dados a que se refere o ponto 21.A.807, alínea a) no caso de uma APU; ou
+1. remover, alterar ou apor os dados de identificação a que se refere o ponto 21.A.801, alínea a) em qualquer aeronave, motor, hélice, pá de hélice, cubo de hélice ou CMU, ou os dados de identificação a que se refere o ponto 21.A.807, alínea a) no caso de uma APU; ou
 
 2. remover a chapa a que se refere o ponto 21.A.801 ou o ponto 21.A.807, no caso de uma APU, sempre que necessário no decurso das operações de manutenção.
 
-d) As chapas de identificação que tenham sido retiradas de qualquer aeronave, motor, hélice, pá de hélice ou cubo de hélice, nos termos do disposto na alínea c), subalínea 2), não podem ser substituídas por outras chapas.
+d) As chapas de identificação que tenham sido retiradas de qualquer aeronave, motor, hélice, pá de hélice, cubo de hélice, ou CMU nos termos do disposto na alínea c), subalínea 2), não podem ser substituídas por outras chapas.
 
-a) As peças ou equipamentos elegíveis para instalação num produto com certificação de tipo devem ostentar, de forma indelével e legível:
+a) As peças ou equipamentos elegíveis para instalação num produto com certificação de tipo, bem como os componentes de CMU elegíveis para instalação numa CMU certificada em conformidade com o anexo I, devem ostentar de forma indelével e legível:
 
 1. o nome, marca comercial ou símbolo que identifica o fabricante, conforme especificado nos dados de projeto aplicáveis;
 
 2. o número da peça, tal como definido nos dados de projeto aplicáveis; e
 
-3. as letras EPA para as peças ou equipamentos produzidos em conformidade com dados de projeto aprovados que não pertençam ao titular do certificado-tipo do respetivo produto, exceto no caso dos artigos ETSO e das peças e equipamentos abrangidos pelo ponto 21.A.307, alínea b).
+3. as letras «EPA»:
 
-b) Em derrogação das disposições da alínea a), se a Agência confirmar que a peça ou equipamento são demasiado pequenos ou que não é possível, por outro motivo, marcar a peça ou equipamento com os dados mencionados na alínea a), o documento de aptidão para serviço que acompanha a peça ou o equipamento em causa ou a sua embalagem devem incluir os dados que não puderam ser marcados na peça.
+i) para as peças ou equipamentos produzidos em conformidade com dados de projeto aprovados que não pertençam ao titular do certificado-tipo do respetivo produto, exceto no caso dos artigos ETSO e das peças e equipamentos abrangidos pela alínea b) do ponto 21.A.307,
+
+ii) para os componentes de CMU produzidos em conformidade com dados de projeto aprovados que não pertençam ao titular do certificado-tipo da respetiva CMU, ou ao titular do certificado-tipo do UA quando a CMU é certificada como peça do UA, com exceção dos componentes de CMU de ETSO e dos componentes de CMU abrangidos pela alínea b) do ponto 21.A.308.
+
+b) Em derrogação das disposições da alínea a), se a Agência confirmar que a peça, equipamento ou componente de CMU são demasiado pequenos ou que não é possível, por outro motivo, marcar a peça, equipamento ou componente de CMU com os dados mencionados na alínea a), o documento de aptidão para serviço que acompanha a peça, o equipamento, ou o componente de CMU em causa ou a sua embalagem devem incluir os dados que não puderam ser marcados na peça, equipamento ou componente de CMU.
 
 Além de cumprir os requisitos do ponto 21.A.804, os fabricantes de peças destinadas a ser instaladas num produto detentor de um certificado-tipo e que tenham sido identificadas como peças críticas devem apor nas mesmas uma marca indelével e legível que contenha o número da peça e o número de série.
 

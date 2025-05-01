@@ -1,53 +1,81 @@
-### Certificado de Avaliação da Aeronavegabilidade — Formulário 15a da AESA
+### Certificado de Avaliação da Aeronavegabilidade — Formulário 15c da AESA
 
-[ESTADO-MEMBRO]
+NOTA: as pessoas e entidades que realizam a avaliação da aeronavegabilidade em combinação com a inspeção das 100 horas/ano podem utilizar o verso do presente formulário para emitir o CRS referido no ponto ML.A.801 correspondente à inspeção das 100 horas/ano.
 
-Estado-Membro da União Europeia (*)
+**CERTIFICADO DE AVALIAÇÃO DA AERONAVEGABILIDADE (CAA) (para aeronaves conformes com a parte ML)**
 
-**CERTIFICADO DE AVALIAÇÃO DA AERONAVEGABILIDADE (CAA)**
+Referência do CAA: ………..
 
-Referência do CAA:.....................
+Nos termos do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho:
 
-Nos termos do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, a [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO] certifica que a aeronave a seguir especificada:
+[NOME DA AUTORIDADE COMPETENTE] (**)
 
-Fabricante da aeronave: …
+certifica pelo presente que
 
-Designação dada pelo fabricante: …
+□......efetuou uma avaliação da aeronavegabilidade, em conformidade com o Regulamento (UE) n.º 1321/2014, da seguinte aeronave:
 
-Matrícula da aeronave: …
+[ou]
 
-Número de série da aeronave: …
+□..........da seguinte aeronave nova:
 
-satisfaz os requisitos de aeronavegabilidade à data da avaliação.
+Fabricante da aeronave:........................................ Designação dada pelo fabricante:.................................
 
-Data de emissão: … Data de caducidade: …
+Matrícula da aeronave:.......................................... Número de série da aeronave:........................................
 
-Horas de voo da célula (FH) à data de emissão (**): …
+(e que a mesma aeronave) satisfaz os requisitos de aeronavegabilidade à data da avaliação.
 
-Assinatura: … Autorização n.º: …
+Data de emissão:..................................................................Data de caducidade: …………………………………………..
 
-1.ª renovação: No último ano, a aeronave permaneceu num ambiente controlado, em conformidade com o ponto M.A.901 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão. A aeronave satisfaz os requisitos de aeronavegabilidade à data de emissão do presente certificado.
+Horas de voo da célula (FH) à data da avaliação (*): ………………………………………………………………..
 
-Data de emissão: … Data de caducidade: …
+Assinatura:............................................................................Autorização n.º (se aplicável): ……………………….
 
-Horas de voo da célula (FH) à data de emissão (**): …
+[OU]
 
-Assinatura: … Autorização n.º: …
+[NOME DA ENTIDADE CERTIFICADA, ENDEREÇO e REFERÊNCIA DA CERTIFICAÇÃO] (**)
 
-Nome da companhia: … Referência da aprovação: …
+[ou]
 
-2.ª renovação: No último ano, a aeronave permaneceu num ambiente controlado, em conformidade com o ponto M.A.901 do anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão. A aeronave satisfaz os requisitos de aeronavegabilidade à data de emissão do presente certificado.
+[NOME COMPLETO DO MEMBRO DO PESSOAL DE CERTIFICAÇÃO E NÚMERO DE LICENÇA PARTE 66 (OU NACIONAL EQUIVALENTE)] (**)
 
-Data de emissão: … Data de caducidade: …
+certifica que efetuou uma avaliação da aeronavegabilidade, em conformidade com o Regulamento (UE) n.º 1321/2014, da seguinte aeronave:
 
-Horas de voo da célula (FH) à data de emissão (**): …
+Fabricante da aeronave:........................................ Designação dada pelo fabricante:.................................
 
-Assinatura: … Autorização n.º: …
+Matrícula da aeronave:.......................................... Número de série da aeronave:........................................
 
-Nome da companhia: … Referência da aprovação: …
+e que a mesma aeronave satisfaz os requisitos de aeronavegabilidade à data da avaliação.
 
-Formulário 15a da AESA — Versão 5
+Data de emissão:..................................................................Data de caducidade: …………………………………………..
 
-(*) Suprimir no caso de Estados não membro da UE.
+Horas de voo da célula (FH) à data da avaliação (*): ………………………………………………………………..
 
-(**) Exceto balões e dirigíveis.
+Assinatura:............................................................................Autorização n.º (se aplicável): ……………………….
+
+================================================================================
+
+1.ª renovação: A aeronave satisfaz as condições previstas no ponto ML.A.901, alínea c), do anexo V-B (parte ML).
+
+Data de emissão:..................................................................Data de caducidade: …………………………………………..
+
+Horas de voo da célula (FH) à data da emissão (*):..............................................................................................
+
+Assinatura:............................................................................Autorização n.º: ………………………
+
+Nome da companhia:.............................................................Referência da aprovação: ……………………………………...
+
+================================================================================
+
+2.ª renovação: A aeronave satisfaz as condições previstas no ponto ML.A.901, alínea c), do anexo V-B (parte ML).
+
+Data de emissão:..................................................................Data de caducidade: …………………………………………..
+
+Horas de voo da célula (FH) à data da emissão (*):..............................................................................................
+
+Assinatura:............................................................................Autorização n.º: ………………………
+
+Nome da companhia:.............................................................Referência da aprovação: ……………………………………...
+
+(*) Exceto balões e dirigíveis.
+
+(**) O emitente do formulário pode adaptá-lo como necessário, suprimindo o nome, a declaração de certificação, a referência ao avião em causa e os dados de emissão que não sejam relevantes.

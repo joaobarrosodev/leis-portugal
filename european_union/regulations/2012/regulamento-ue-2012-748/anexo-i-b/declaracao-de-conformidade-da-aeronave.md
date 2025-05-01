@@ -6,7 +6,7 @@
 | 4. Entidade |  |  |
 | 5. Tipo de aeronave | 6. Certificado-tipo/Ref.^as^ da declaração de conformidade do projeto: |  |
 | 7. Matrícula ou marca da aeronave | 8. N.º de identificação da entidade de produção |  |
-| 9. Dados do motor/hélice: [()](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0012) |  |  |
+| 9. Dados do motor/hélice: [()](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0028) |  |  |
 | 10. Alterações e/ou boletins de serviço^1^ |  |  |
 | 11. Diretivas de aeronavegabilidade |  |  |
 | 12. Concessões |  |  |

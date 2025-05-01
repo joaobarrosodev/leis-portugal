@@ -1,4 +1,4 @@
-### Certificação de aeronaves e respetivos produtos, peças e equipamentos, e certificação de entidades de projeto e de produção
+### Certificação de aeronaves e respetivos produtos, peças, equipamentos, unidades de controlo e de monitorização e seus componentes, e certificação de entidades de projeto e de produção
 
 | *Índice* |  |
 | --- | --- |
@@ -7,7 +7,9 @@
 | **SECÇÃO A — REQUISITOS TÉCNICOS** |  |
 | SUBPARTE A — DISPOSIÇÕES GERAIS |  |
 | 21.A.1 | Âmbito |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.2 | Ações a realizar por outra pessoa que não o requerente ou titular de um certificado |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.3A | Sistema de comunicação |
 | 21.A.3B | Diretivas de aeronavegabilidade |
 | 21.A.4 | Coordenação entre o projeto e a produção |
@@ -16,7 +18,7 @@
 | 21.A.7 | Instruções para a aeronavegabilidade permanente |
 | 21.A.9 | Acesso e investigação |
 | SUBPARTE B — CERTIFICADOS-TIPO E CERTIFICADOS-TIPO RESTRITOS |  |
-| 21.A.11 | Âmbito |
+| 21.A.11 | Âmbito de aplicação |
 | 21.A.13 | Elegibilidade |
 | 21.A.14 | Prova de capacidade |
 | 21.A.15 | Requerimento |
@@ -25,7 +27,7 @@
 | 21.A.21 | Requisitos para a emissão de um certificado-tipo ou de um certificado-tipo restrito |
 | 21.A.31 | Projeto de tipo |
 | 21.A.33 | Inspeções e ensaios |
-| 21.A.35 | Ensaios de voo |
+| 21.A.35 | [**►M15**](http://publications.europa.eu/resource/celex/32024R1108) Ensaios de voo**◄** |
 | 21.A.41 | Certificado-tipo |
 | 21.A.44 | Obrigações do titular |
 | 21.A.47 | Transmissibilidade |
@@ -37,7 +39,9 @@
 | 21.A.90A | Âmbito |
 | 21.A.90B | Alterações normalizadas |
 | 21.A.90C | Alterações autónomas às instruções de aeronavegabilidade permanente |
-| 21.A.91 | Classificação das alterações de um certificado-tipo |
+| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
+| 21.A.91 | Classificação das alterações a um certificado-tipo |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.92 | Elegibilidade |
 | 21.A.93 | Requerimento |
 | 21.A.95 | Requisitos para a aprovação de uma pequena alteração |
@@ -50,14 +54,16 @@
 | 21.A.112A | Elegibilidade |
 | 21.A.112B | Prova de capacidade |
 | 21.A.113 | Requerimento de certificado-tipo suplementar |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.115 | Requisitos para a aprovação de grandes alterações sob a forma de certificado-tipo suplementar |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.116 | Transmissibilidade |
 | 21.A.117 | Alterações numa peça de um produto abrangido por um certificado-tipo suplementar |
 | 21.A.118A | Obrigações e marcação EPA |
 | 21.A.118B | Prazo e continuidade da validade |
 | 21.A.120B | Disponibilidade de dados de adequação operacional |
 | SUBPARTE F — PRODUÇÃO SEM A CERTIFICAÇÃO DE ENTIDADE DE PRODUÇÃO |  |
-| 21.A.121 | Âmbito |
+| 21.A.121 | Âmbito de aplicação |
 | 21.A.122 | Elegibilidade |
 | 21.A.124 | Requerimento |
 | 21.A.124A | Meios de conformidade |
@@ -66,7 +72,9 @@
 | 21.A.125C | Prazo e continuidade da validade |
 | 21.A.126 | Sistema de inspeção da produção |
 | 21.A.127 | Ensaios: aeronaves |
-| 21.A.128 | Ensaios: motores e hélices |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| 21.A.115 | Ensaios: **motores, hélices e unidades de controlo e de monitorização (CMU)** |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.129 | Obrigações da entidade de produção |
 | 21.A.130 | Declaração de conformidade |
 | SUBPARTE G — CERTIFICAÇÃO DE ENTIDADE DE PRODUÇÃO |  |
@@ -120,11 +128,18 @@
 | 21.A.259 | Prazo e continuidade da validade |
 | 21.A.263 | Prerrogativas |
 | 21.A.265 | Obrigações do titular |
-| SUBPARTE K — PEÇAS E EQUIPAMENTOS |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| SUBPARTE K — PEÇAS, EQUIPAMENTOS E COMPONENTES DA UNIDADE DE CONTROLO E DE MONITORIZAÇÃO (CMU) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.301 | Âmbito |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.303 | Conformidade com os requisitos aplicáveis |
-| 21.A.305 | Homologação de peças e equipamentos |
+| 21.A.305 | Homologação de peças, equipamentos e componentes da unidade de controlo e de monitorização (CMU) |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.307 | A elegibilidade de peças e equipamentos para fins de instalação |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| 21.A.308 | Elegibilidade de um componente para instalação numa unidade de controlo e monitorização (CMU) |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | (SUBPARTE L — NÃO APLICÁVEL) |  |
 | SUBPARTE M — REPARAÇÕES |  |
 | 21.A.431A | Âmbito |
@@ -169,10 +184,14 @@
 | 21.A.723 | Prazo e continuidade da validade |
 | 21.A.725 | Renovação das licenças de voo |
 | 21.A.727 | Obrigações do titular de uma licença de voo |
-| SUBPARTE Q — IDENTIFICAÇÃO DE PRODUTOS, PEÇAS E EQUIPAMENTOS |  |
-| 21.A.801 | Identificação de produtos |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| SUBPARTE Q — IDENTIFICAÇÃO DE PRODUTOS, PEÇAS, EQUIPAMENTOS, UNIDADES DE CONTROLO E DE MONITORIZAÇÃO (CMU) E SEUS COMPONENTES |  |
+| 21.A.801 | Identificação de produtos e unidades de controlo e monitorização (CMU) |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.803 | Tratamento dos dados de identificação |
-| 21.A.804 | Identificação de peças e equipamentos |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| 21.A.804 | Identificação de peças, equipamentos e componentes da unidade de controlo e de monitorização (CMU) |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.805 | Identificação de peças críticas |
 | 21.A.807 | Identificação de artigos ETSO |
 | **SECÇÃO B — PROCEDIMENTOS DAS AUTORIDADES COMPETENTES** |  |
@@ -190,12 +209,16 @@
 | 21.B.75 | Condições especiais |
 | 21.B.80 | Fundamentação da certificação de tipo para a emissão de um certificado-tipo ou de um certificado-tipo restrito |
 | 21.B.82 | Fundamentação da certificação dos dados de adequação operacional para a emissão de um certificado-tipo ou de um certificado-tipo restrito para uma aeronave |
-| 21.B.85 | Designação dos requisitos de proteção ambiental e das especificações de certificação aplicáveis a um certificado-tipo ou a um certificado-tipo restrito |
+| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
+| 21.B.85 | Requisitos de proteção ambiental aplicáveis a um certificado-tipo ou a um certificado-tipo restrito |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.B.100 | Nível de participação |
 | 21.B.103 | Emissão de um certificado-tipo ou de um certificado-tipo restrito |
 | (SUBPARTE C — NÃO APLICÁVEL) |  |
 | SUBPARTE D — ALTERAÇÕES AOS CERTIFICADOS-TIPO E CERTIFICADOS-TIPO RESTRITOS |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
 | 21.B.105 | Fundamentação da certificação de tipo, requisitos de proteção ambiental e fundamentação da certificação dos dados de adequação operacional para uma grande alteração de um certificado-tipo |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.B.107 | Emissão de uma aprovação de alteração de um certificado-tipo |
 | SUBPARTE E — CERTIFICADOS-TIPO SUPLEMENTARES |  |
 | 21.B.109 | Fundamentação da certificação de tipo, requisitos de proteção ambiental e fundamentação da certificação dos dados de adequação operacional de um certificado-tipo suplementar |
@@ -227,10 +250,14 @@
 | 21.B.432 | Programa de supervisão |
 | 21.B.433 | Constatações e medidas corretivas; observações |
 | 21.B.435 | Alterações ao sistema de gestão de projeto |
-| SUBPARTE K — PEÇAS E EQUIPAMENTOS |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| SUBPARTE K — PEÇAS, EQUIPAMENTOS E COMPONENTES DA UNIDADE DE CONTROLO E DE MONITORIZAÇÃO (CMU) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | (SUBPARTE L — NÃO APLICÁVEL) |  |
 | SUBPARTE M — REPARAÇÕES |  |
-| 21.B.450 | Fundamentação da certificação de tipo e requisitos de proteção ambiental para a aprovação de um projeto de grande reparação |
+| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
+| 21.B.450 | Alterações à fundamentação da certificação-de tipo para a aprovação de um projeto de reparação |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.B.453 | Emissão de uma aprovação de projeto de reparação |
 | (SUBPARTE N — NÃO APLICÁVEL) |  |
 | SUBPARTE O — AUTORIZAÇÕES ETSO (ESPECIFICAÇÕES TÉCNICAS NORMALIZADAS EUROPEIAS) |  |
@@ -238,7 +265,9 @@
 | SUBPARTE P — LICENÇAS DE VOO |  |
 | 21.B.520 | Investigações |
 | 21.B.525 | Emissão de licenças de voo |
-| SUBPARTE Q — IDENTIFICAÇÃO DE PRODUTOS, PEÇAS E EQUIPAMENTOS |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| SUBPARTE Q — IDENTIFICAÇÃO DE PRODUTOS, PEÇAS, EQUIPAMENTOS, UNIDADES DE CONTROLO E DE MONITORIZAÇÃO (CMU) E SEUS COMPONENTES |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | Apêndices |  |
 |  | Apêndice I — Formulário 1 da AESA — Certificado de aptidão para o serviço |
 |  | Apêndice II — Formulários 15a e 15c da AESA — Certificado de Avaliação da Aeronavegabilidade |
@@ -246,7 +275,7 @@
 |  | Apêndice IV — Formulário 20b da AESA — Licença de Voo (emitida por entidades certificadas) |
 |  | Apêndice V — Formulário 24 da AESA — Certificado de aeronavegabilidade restrito |
 |  | Apêndice VI — Formulário 25 da AESA — Certificado de aeronavegabilidade |
-|  | Apêndice VII — Formulário 45 da AESA — Certificado de Ruído |
+|  | Apêndice VII— Formulário 45 da AESA — Certificado de Ruído |
 |  | Apêndice VIII — Formulário 52 da AESA — Declaração de Conformidade da Aeronave |
 |  | Apêndice IX — Formulário 53 da AESA — Certificado de Aptidão para Serviço |
 |  | Apêndice X — Formulário 55 da AESA — Certificado de aprovação como entidade de produção |

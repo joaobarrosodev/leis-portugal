@@ -1,6 +1,6 @@
 ### CERTIFICADO DE AERONAVEGABILIDADE RESTRITO (DECLARADO)
 
-| [()](http://publications.europa.eu/resource/cellar/4cea0100-4725-11ee-bbdc-01aa75ed71a1.0019.02/DOC_2#E0011) | [Estado-Membro de registo] [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO] | 4 |
+| [()](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0027) | [Estado-Membro de registo] [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO] | 4 |
 | --- | --- | --- |
 | 1. Nacionalidade e número de matrícula | 2. Fabricante e designação dada à aeronave pelo fabricante | 3. Número de série da aeronave |
 | 4. Categorias |  |  |

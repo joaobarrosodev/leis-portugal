@@ -1,8 +1,8 @@
 #### Instruções de utilização do formulário 1 da AESA
 
-Estas instruções apenas dizem respeito à utilização do formulário 1 da AESA para fins de produção. Chama-se a atenção para o apêndice II do anexo I (parte M) do Regulamento (UE) n.º 1321/2014, que diz respeito à utilização do formulário 1 da AESA para fins de manutenção.
+Estas instruções apenas dizem respeito à utilização do formulário 1 da AESA para fins de produção. Chama-se a atenção para o apêndice II do anexo I (parte M) do Regulamento Delegado (UE) n.º 1321/2014 e para o apêndice III do anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 que abrange a utilização do formulário 1 da AESA para fins de manutenção.
 
-1.1. O principal objetivo do certificado é declarar a aeronavegabilidade dos novos produtos, peças e equipamentos para aviação (a seguir denominados «elemento(s)»).
+1.1. O principal objetivo do certificado é declarar a aeronavegabilidade dos novos equipamentos, motores, hélices, peças, CMU e seus componentes para aviação (a seguir denominados «elemento(s)»).
 
 1.2. Deve ser estabelecida uma correlação entre o certificado e o(s) elemento(s). A entidade emissora deve conservar o certificado num formato que possibilite a verificação dos dados originais.
 
@@ -12,7 +12,7 @@ Estas instruções apenas dizem respeito à utilização do formulário 1 da AES
 
 1.5. As aeronaves não podem ser declaradas aptas para o serviço com base no certificado.
 
-1.6. O certificado não constitui uma autorização para instalar elementos numa aeronave, motor ou hélice específicos, mas ajuda o utilizador final a determinar o seu estado no âmbito do processo de aprovação da aeronavegabilidade.
+1.6. O certificado não constitui uma autorização para instalar elementos numa aeronave, motor, hélice, ou CMU específicos, em caso de componentes de CMU, mas ajuda o utilizador final a determinar o seu estado no âmbito do processo de aprovação da aeronavegabilidade.
 
 1.7. Não é permitido juntar no mesmo certificado elementos declarados aptos pela produção e elementos declarados aptos pela manutenção.
 

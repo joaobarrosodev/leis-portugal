@@ -8,7 +8,7 @@ b) sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Eur
 
 a) sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho e dos atos delegados e de execução com base nele adotados, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
-b) a Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora à autoridade competente dos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
+b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora à autoridade competente dos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, unidades de controlo e de monitorização (CMU), componentes de CMU e pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
 
 c) ao receber as informações referidas nas alíneas a) e b), a autoridade competente tomará as medidas adequadas para resolver o problema de segurança.
 
@@ -116,21 +116,21 @@ c) suspender ou revogar um certificado de aeronavegabilidade ou um certificado d
 
 d) suspender ou limitar, total ou parcialmente, um certificado, uma aprovação, uma licença de voo, uma autorização ou uma carta de acordo, se circunstâncias imprevisíveis alheias ao controlo da autoridade competente impedirem os seus inspetores de exercerem as suas responsabilidades de supervisão durante o ciclo de planeamento da supervisão.
 
-Em conformidade com o artigo 76.º, n.º 3, do Regulamento (UE) 2018/1139, a Agência deve elaborar especificações de certificação e outras especificações pormenorizadas, incluindo as especificações de certificação para a aeronavegabilidade, os dados de adequação operacional e a proteção ambiental, que as autoridades competentes, as entidades e o pessoal possam utilizar para demonstrar a conformidade dos produtos, peças ou equipamentos com os requisitos essenciais aplicáveis definidos nos anexos II, IV e V do referido regulamento, bem como com os de proteção ambiental previstos no artigo 9.º, n.º 2, e no anexo III do mesmo regulamento. Estas especificações devem ser suficientemente pormenorizadas e específicas para indicar aos requerentes as condições em que serão emitidos, alterados ou completados os certificados.
+Em conformidade com o artigo 76.º, n.º 3, do Regulamento (UE) 2018/1139, a Agência deve elaborar especificações de certificação e outras especificações pormenorizadas, incluindo especificações de certificação para a aeronavegabilidade e dados de adequação operacional, que as autoridades competentes, as entidades e o pessoal possam utilizar para demonstrar a conformidade dos produtos, peças, equipamentos, UAS, CMU ou seus componentes com os requisitos essenciais aplicáveis definidos nos anexos II, IV, V e IX do referido regulamento. Estas especificações devem ser suficientemente pormenorizadas e específicas para indicar aos requerentes as condições em que os certificados serão emitidos, alterados ou completados.
 
-a) A Agência deve prescrever especificações técnicas pormenorizadas especiais, designadas «condições especiais», para um produto, caso as especificações de certificação correspondentes não contenham normas de segurança adequadas ou apropriadas para o produto, em virtude de:
+a) A Agência deve prescrever especificações técnicas pormenorizadas especiais, designadas «condições especiais» para um produto, um UAS ou uma CMU, caso as especificações de certificação correspondentes não contenham normas de segurança adequadas ou apropriadas para o produto, o UAS ou a CMU, em virtude de:
 
-1. o produto possuir características de projeto novas ou inabituais em relação às práticas de projeto nas quais se baseiam as especificações de certificação aplicáveis;
+1. o produto, o UAS ou a CMU possuir características de projeto novas ou inabituais em relação às práticas de projeto nas quais se baseiam as especificações de certificação aplicáveis;
 
 2. a utilização a que o produto se destina não ser convencional; ou
 
-3. a experiência derivada de outros produtos similares em serviço ou que possuam características de projeto similares ou perigos recentemente identificados revelou a possibilidade da ocorrência de condições de insegurança.
+3. a experiência derivada de outros produtos similares, UAS ou CMU em serviço, ou que possuam características de projeto similares ou perigos recentemente identificados demonstrar a possibilidade da ocorrência de condições de insegurança.
 
 b) As condições especiais contêm as normas de segurança que a Agência considera necessárias para estabelecer um nível de segurança equivalente ao das especificações de certificação aplicáveis.
 
 A Agência deve estabelecer a fundamentação da certificação de tipo e notificá-la ao requerente de um certificado-tipo ou de um certificado-tipo restrito. A fundamentação da certificação de tipo deve consistir no seguinte:
 
-a) As especificações de certificação de aeronavegabilidade designadas pela Agência aplicáveis ao produto na data do pedido de certificado, salvo se:
+a) [**►M15**](http://publications.europa.eu/resource/celex/32024R1108) As especificações de certificação de aeronavegabilidade designadas pela Agência aplicáveis ao produto, ao UAS ou à CMU na data do pedido de certificado, conforme aplicável na data de pedido desse certificado e qualquer outra condição especial prevista pela Agência em conformidade com o ponto 21.B.75, alínea a), salvo se:**◄**
 
 1. o requerente optar por cumprir, ou for obrigado a cumprir em conformidade com o ponto 21.A.15, alínea f), especificações de certificação que só passaram a ser aplicáveis após a data do pedido; se o requerente optar por cumprir uma especificação de certificação que só passou a ser aplicável após a data do requerimento, a Agência deve incluir na fundamentação da certificação de tipo qualquer outra especificação de certificação diretamente relacionada; ou
 
@@ -138,11 +138,11 @@ a) As especificações de certificação de aeronavegabilidade designadas pela A
 
 3. A Agência aceitar ou prescrever outros meios que:
 
-i) no caso de um certificado-tipo, demonstrem a conformidade com os requisitos essenciais do anexo II do Regulamento (UE) 2018/1139; ou
+i) no caso de um certificado-tipo, demonstrem a conformidade com os requisitos essenciais do anexo II e, caso aplicável, do anexo IX do Regulamento (UE) 2018/1139; ou
 
 ii) no caso de um certificado-tipo restrito, proporcionem um nível de segurança adequado à utilização prevista; e
 
-b) Qualquer condição especial prescrita pela Agência em conformidade com o ponto 21.B.75, alínea a).
+b) Reservado.
 
 A Agência deve estabelecer a fundamentação da certificação dos dados de adequação operacional e notificá-la ao requerente de um certificado-tipo ou de um certificado-tipo restrito de uma aeronave. A fundamentação da certificação dos dados de adequação operacional deve consistir no seguinte:
 
@@ -150,85 +150,19 @@ a) As especificações de certificação para os dados de adequação operaciona
 
 1. o requerente optar por cumprir, ou for obrigado a cumprir em conformidade com o ponto 21.A.15, alínea f), especificações de certificação que só passaram a ser aplicáveis após a data do pedido; se o requerente optar por cumprir uma especificação de certificação que só passou a ser aplicável após a data do requerimento, a Agência deve incluir na fundamentação da certificação de tipo qualquer outra especificação de certificação diretamente relacionada; ou
 
-2. a Agência aceitar ou prescrever meios alternativos de demonstração da conformidade com os requisitos essenciais aplicáveis dos anexos II, IV e V do Regulamento (UE) 2018/1139.
+2. a Agência aceitar ou prescrever meios alternativos de demonstração da conformidade com os requisitos essenciais aplicáveis dos anexos II, IV, V e IX do Regulamento (UE) 2018/1139;
 
 b) Qualquer condição especial prevista pela Agência em conformidade com o ponto 21.B.75, alínea a).
 
-a) A Agência deve designar e notificar ao requerente os requisitos de proteção ambiental aplicáveis a um certificado-tipo ou a um certificado-tipo restrito para uma aeronave ou para um certificado-tipo para um motor. A designação e a notificação devem incluir:
-
-1. Os requisitos aplicáveis em matéria de ruído estabelecidos:
-
-i) no anexo 16 da Convenção de Chicago, volume I, parte II, capítulo 1, e:
-
-A) para os aviões a jato subsónicos, nos capítulos 2, 3, 4 e 14;
-
-B) para os aviões a hélice, nos capítulos 3, 4, 5, 6, 10 e 14;
-
-C) para os helicópteros, nos capítulos 8 e 11;
-
-D) para os aviões supersónicos, no capítulo 12; e
-
-E) para os rotores inclináveis, no capítulo 13.
-
-ii) no anexo 16 da Convenção de Chicago, volume I:
-
-A) no Apêndice 1 para aviões aos quais é aplicável o anexo 16, volume I, parte II, capítulos 2 e 12, da Convenção de Chicago;
-
-B) no Apêndice 2 para aviões aos quais é aplicável o anexo 16, volume I, parte II, capítulos 3, 4, 5, 8, 13 e 14, da Convenção de Chicago;
-
-C) no Apêndice 3 para aviões aos quais é aplicável o anexo 16, volume I, parte II, capítulo 6, da Convenção de Chicago;
-
-D) Apêndice 4 para aviões aos quais é aplicável o anexo 16, volume I, parte II, capítulo 11, da Convenção de Chicago; e
-
-E) Apêndice 6 para aviões aos quais é aplicável o anexo 16, volume I, parte II, capítulo 10, da Convenção de Chicago;
-
-2. Os requisitos aplicáveis em matéria de emissões para prevenir as descargas voluntárias de combustível das aeronaves, estabelecidos no anexo 16, volume II, parte II, capítulos 1 e 2, da Convenção de Chicago;
-
-3. Os requisitos aplicáveis em matéria de emissões de fumos, gases e partículas provenientes dos motores estabelecidos:
-
-i) no anexo 16, volume II, parte III, capítulo 1, da Convenção de Chicago e:
-
-A) para as emissões de fumo e de poluentes gasosos de motores turbojato e turbo-hélice destinados à propulsão exclusivamente a velocidades subsónicas, no capítulo 2;
-
-B) para as emissões de fumo e de poluentes gasosos de motores turbojato e turbo-hélice destinados exclusivamente à propulsão a velocidades supersónicas, no capítulo 3; e
-
-C) para as emissões de partículas provenientes de motores turbojato e turbo-hélice destinados à propulsão exclusivamente a velocidades subsónicas, no capítulo 4;
-
-ii) no anexo 16 da Convenção de Chicago, volume II:
-
-A) no Apêndice 1 para a medição do quociente da pressão de referência;
-
-B) no Apêndice 2 para a avaliação das emissões de fumo;
-
-C) no Apêndice 3 para a instrumentação e as técnicas de medição relativas às emissões gasosas;
-
-D) no Apêndice 4 para as especificações para o combustível a utilizar no ensaio das emissões dos motores de turbina de aeronaves;
-
-E) no Apêndice 5 para a instrumentação e as técnicas de medição relativas às emissões gasosas de motores de pós-combustão com turbinas a gás;
-
-F) no Apêndice 6 para o procedimento de conformidade relativo às emissões de gases, fumos e partículas; e
-
-G) no Apêndice 7 para a instrumentação e as técnicas de medição relativas à massa das partículas não voláteis
-
-4. Os requisitos aplicáveis às emissões CO2 de aviões estabelecidos:
-
-i) no anexo 16 da Convenção de Chicago, volume III, parte II, capítulo 1, e:
-
-A) para os aviões a jato subsónicos, no capítulo 2; e ainda
-
-B) para os aviões monomotor a hélice subsónicos, no capítulo 2;
-
-ii) no anexo 16 da Convenção de Chicago, volume III, apêndices 1 e 2, para aviões aos quais é aplicável o anexo 16 da Convenção de Chicago, volume III, parte II, capítulo 2;
-
-5. Para os motores, os requisitos aplicáveis constantes do anexo 16 da Convenção de Chicago, volume II, parte IV, e do apêndice 8, relativos à avaliação das partículas não voláteis para efeitos de inventário e modelismo.
+a) No que toca a um certificado-tipo ou um certificado-tipo restrito para uma aeronave ou a um certificado-tipo para um motor, a Agência deve designar e notificar ao requerente os requisitos de proteção ambiental aplicáveis decorrentes dos requisitos essenciais referidos no artigo 9.º, n.º 2, primeiro parágrafo, do Regulamento (UE) 2018/1139.
 
 b) (reservado).
 
 a) A Agência deve determinar a sua participação na verificação das atividades e dos dados de demonstração da conformidade ligados ao requerimento de um certificado-tipo, de um certificado-tipo restrito, de uma aprovação de grande alteração, de um certificado-tipo suplementar, de uma aprovação de um projeto de grande reparação ou de uma autorização ETSO para APU. Deve fazê-lo com base numa avaliação dos grupos representativos de atividades e de dados de demonstração da conformidade do programa de certificação. Essa avaliação deve incidir sobre:
 
-— a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional ou os requisitos de proteção ambiental; e
+— a probabilidade de uma não conformidade não identificada com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional ou os requisitos de proteção ambiental aplicáveis; e
 
-— o impacto potencial dessa não conformidade na segurança dos produtos ou na proteção ambiental,
+— o impacto potencial dessa não conformidade na segurança dos produtos, dos UAS e das CMU, ou na compatibilidade ambiental,
 
 1. as características novas ou inabituais do projeto de certificação, incluindo aspetos operacionais, organizacionais e de gestão dos conhecimentos;
 
@@ -242,17 +176,17 @@ b) Para a aprovação de um projeto de pequena reparação, de uma pequena alter
 
 c) A Agência deve notificar o seu nível de participação ao requerente e atualizar o seu nível de participação se tal for justificado à luz de informações recebidas com um efeito significativo sobre o risco anteriormente avaliado nos termos da alínea a) ou b). A Agência deve notificar ao requerente eventuais alterações no que se refere do seu nível de participação.
 
-a) A Agência deve emitir um certificado-tipo para uma aeronave, um motor ou uma hélice ou um certificado-tipo restrito para uma aeronave, desde que:
+a) A Agência deve emitir um certificado-tipo para uma aeronave, um motor, uma hélice ou uma CMU, ou um certificado-tipo restrito para uma aeronave, desde que sejam preenchidas todas as seguintes condições:
 
 1. o requerente cumpra os requisitos do ponto 21.A.21;
 
-2. a Agência, através das suas verificações da demonstração da conformidade de acordo com a sua participação determinada nos termos do ponto 21.B.100, não tenha detetado qualquer não conformidade com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional, se for caso disso, de acordo com o ponto 21.B.82, e os requisitos de proteção do ambiente; e
+2. a Agência, através da sua verificação da demonstração da conformidade de acordo com a sua participação determinada nos termos do ponto 21.B.100, não tenha detetado qualquer não conformidade com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional, se for caso disso, de acordo com o ponto 21.B.82, e os requisitos de proteção do ambiente aplicáveis;
 
-3. não tenha sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto para as utilizações relativamente às quais se requer a certificação.
+3. não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto, do UAS ou da CMU para as utilizações relativamente às quais se requer a certificação.
 
 b) Em derrogação ao disposto na alínea a), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), a Agência pode emitir um certificado-tipo de uma aeronave antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
 
-A Agência deve estabelecer a fundamentação da certificação de tipo, os requisitos de proteção ambiental e, no caso de uma alteração que afete os dados de adequação operacional, a fundamentação da certificação dos dados de adequação operacional estabelecidos em conformidade com o ponto 21.A.101 e notificá-los ao requerente de uma grande alteração de um certificado-tipo.
+A Agência deve estabelecer a fundamentação da certificação de tipo aplicável, os requisitos de proteção ambiental aplicáveis e, no caso de uma alteração que afete os dados de adequação operacional, a fundamentação da certificação dos dados de adequação operacional estabelecidos em conformidade com o ponto 21.A.101 e notificá-los ao requerente de uma grande alteração de um certificado-tipo.
 
 a) A Agência deve emitir uma aprovação de uma alteração de um certificado-tipo, desde que:
 
@@ -262,9 +196,9 @@ i) o disposto no ponto 21.A.95 no caso de uma pequena alteração; ou
 
 ii) o disposto no ponto 21.A.97 no caso de uma grande alteração;
 
-2. A Agência, através da sua verificação da demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do disposto na alínea a) ou b) do ponto 21.B.100, não tenha identificado qualquer não conformidade com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional, se for caso disso, nos termos do ponto 21.B.82, e os requisitos de proteção ambiental; e
+2. a Agência, através da sua verificação da demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do ponto 21.B.100, alíneas a) ou b), não tenha detetado qualquer não conformidade com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional, se for caso disso, de acordo com o ponto 21.B.82, e os requisitos de proteção do ambiente aplicáveis; e
 
-3. não tenha sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto para as utilizações relativamente às quais se requer a certificação.
+3. não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto, do UAS ou da CMU para as utilizações relativamente às quais se requer a certificação.
 
 b) No caso de uma alteração que afete os dados de adequação operacional, em derrogação às subalíneas 1 e 2 da alínea a), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), a Agência pode aprovar uma alteração a um certificado-tipo da aeronave antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
 
@@ -274,17 +208,17 @@ d) A aprovação de uma alteração de um certificado-tipo limitar-se-á à(s) c
 
 Na presente subparte, as referências aos certificados-tipo incluem os certificados-tipo e os certificados-tipo restritos.
 
-A Agência deve estabelecer a fundamentação da certificação de tipo, os requisitos de proteção ambiental e, no caso de uma alteração que afete os dados de adequação operacional, a fundamentação da certificação dos dados de adequação operacional estabelecidos em conformidade com o ponto 21.A.101 e notificá-los ao requerente de um certificado-tipo suplementar.
+A Agência deve estabelecer a fundamentação da certificação de tipo aplicável, os requisitos de proteção ambiental aplicáveis e, no caso de uma alteração que afete os dados de adequação operacional, a fundamentação da certificação dos dados de adequação operacional estabelecidos em conformidade com o ponto 21.A.101 e notificá-los ao requerente de um certificado-tipo suplementar.
 
-a) A Agência deve emitir um certificado-tipo suplementar, desde que:
+a) A Agência deve emitir um certificado-tipo suplementar, desde que todas as seguintes condições estejam preenchidas:
 
-1. o requerente cumpra o disposto no ponto 21.A.115, alínea b);
+1. O requerente cumpra o disposto no ponto 21.A.115, alínea b);
 
-2. A Agência, através da sua verificação da demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do disposto no ponto 21.B.100, alínea a), não tenha identificado qualquer não conformidade com a fundamentação da certificação de tipo, a fundamentação da certificação dos dados de adequação operacional, se for caso disso, nos termos do ponto 21.B.82, e os requisitos de proteção ambiental aplicáveis; e
+2. A Agência, através da verificação da demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do disposto no ponto 21.B.100, alínea a), não tenha identificado qualquer não conformidade com a fundamentação da certificação-tipo aplicável, a fundamentação da certificação dos dados de adequação operacional, se for caso disso, nos termos do ponto 21.B.82, e os requisitos de proteção ambiental aplicáveis;
 
-3. não tenha sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto para as utilizações relativamente às quais se requer a certificação.
+3. não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto, do UAS ou da CMU para as utilizações relativamente às quais se requer a certificação.
 
-b) No caso de um certificado-tipo suplementar que afete os dados de adequação operacional, em derrogação aos pontos 1 e 2 da alínea a), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), a Agência pode emitir um certificado-tipo suplementar antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
+b) No caso de um certificado-tipo suplementar que afete os dados de adequação operacional, em derrogação à alínea a), subalíneas 1) e 2), e a pedido do requerente incluído na declaração mencionada no ponto 21.A.20, alínea d), a Agência pode emitir um certificado-tipo suplementar antes de ter sido demonstrada a conformidade com a fundamentação da certificação dos dados de adequação operacional aplicável, desde que o requerente demonstre essa conformidade antes da data em que esses dados sejam efetivamente utilizados.
 
 c) A aprovação das alterações dos dados de adequação operacional deve ser incluída no certificado-tipo suplementar.
 
@@ -296,7 +230,7 @@ b) podem ser utilizados meios de conformidade alternativos para estabelecer a co
 
 c) as autoridades competentes informam a Agência de quaisquer meios de conformidade alternativos utilizados pelas organizações sob a sua supervisão, ou por elas próprias, a fim de estabelecer a conformidade com o presente regulamento.
 
-a) ao receber um pedido de emissão de uma carta de acordo com o objetivo de demonstrar a conformidade de cada um dos produtos, peças e equipamentos, a autoridade competente deve verificar se o requerente cumpre os requisitos aplicáveis.
+a) ao receber um pedido de emissão de uma carta de acordo com o objetivo de demonstrar a conformidade de cada um dos produtos, peças, equipamentos, unidades de controlo e de monitorização (CMU) e componentes de CMU, a autoridade competente deve verificar se o requerente cumpre os requisitos aplicáveis.
 
 b) a autoridade competente deve registar todas as constatações emitidas, as medidas de encerramento e as recomendações relacionadas com a emissão da carta de acordo.
 
@@ -320,7 +254,7 @@ b) nos casos de não conformidade significativa com os requisitos aplicáveis do
 
 c) nos casos de não conformidade com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, com os procedimentos e manuais da entidade ou com os termos da carta de acordo, que baixe o nível de segurança ou gere um risco grave para a segurança dos voos, que não seja classificada como uma constatação de nível 1, a autoridade competente deve emitir uma constatação de nível 2.
 
-d) se, durante a supervisão, ou por qualquer outro meio, for detetada uma constatação, a autoridade competente, sem prejuízo de qualquer medida adicional exigida pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução, deve comunicar essa constatação por escrito à entidade e exigir a tomada de medidas corretivas para resolver os casos de não conformidade identificados. Sempre que uma constatação de nível 1 estiver diretamente relacionada com uma aeronave, a autoridade competente deve informar o Estado em que a aeronave foi registada.
+d) Se, durante a supervisão ou por qualquer outro meio, for emitida uma constatação, a autoridade competente, sem prejuízo de qualquer medida adicional exigida pelo Regulamento (UE) 2018/1139 e pelas suas regras de execução, comunica essa constatação, por escrito, à organização e exige a tomada de medidas corretivas para resolver os casos de não conformidade detetados. Se uma constatação de nível 1 estiver diretamente relacionada com uma aeronave, ou com uma unidade de controlo e monitorização (CMU), a autoridade competente informa a autoridade competente do Estado-Membro em que a aeronave, ou a aeronave não tripulada (UA) controlada por essa CMU está registada.
 
 1. No caso das constatações de nível 1, a autoridade competente deve tomar medidas imediatas e adequadas para proibir ou limitar as atividades da entidade em causa e, se for caso disso, revogar, restringir ou suspender, total ou parcialmente, a carta de acordo, conforme o grau de gravidade da constatação de nível 1, até que a entidade aplique medidas corretivas adequadas.
 
@@ -342,11 +276,11 @@ e) a autoridade competente pode emitir observações relativamente a quaisquer d
 
 A autoridade competente mantém válida a carta de acordo desde que:
 
-a) o fabricante utilize devidamente o formulário 52 da AESA (ver apêndice VIII) como declaração de conformidade, no que se refere a uma aeronave completa, e o formulário 1 da AESA (ver apêndice I), no que se refere a produtos que não sejam aeronaves completas, peças e equipamentos; e
+a) o fabricante utilize devidamente o formulário 52 da AESA (ver apêndice VIII) como declaração de conformidade, no que se refere a uma aeronave completa, e o formulário 1 da AESA (ver apêndice I), no que se refere a produtos que não sejam aeronaves completas, peças e equipamentos, unidades de controlo e de monitorização (CMU) e componentes de CMU; e
 
 b) as inspeções efetuadas pela autoridade competente antes da validação do formulário 52 da AESA (ver apêndice VIII) ou do formulário 1 da AESA (ver apêndice I), previstas no ponto 21.A.130, alínea c) não revelem qualquer constatação de não conformidade com os requisitos ou os procedimentos especificados no manual do fabricante, ou com os requisitos aplicáveis aos respetivos produtos, peças ou equipamentos. Nestas inspeções deve ser verificado, no mínimo:
 
-1. se o acordo abrange o produto, peça ou equipamento objeto da validação e se continua válido;
+1. o acordo abrange o produto, peça, equipamento, unidade de controlo e monitorização (CMU) ou componente de CMU a validar e permanece válido;
 
 2. se o manual especificado no ponto 21.A.125A, alínea b), e o respetivo estado de alteração indicado na carta de acordo são utilizados como documento-base de trabalho pelo fabricante. Caso contrário, a inspeção deve ser interrompida e os certificados de aptidão para serviço não são validados;
 
@@ -418,11 +352,11 @@ b) o programa de supervisão deve ter em conta a natureza específica da entidad
 
 i) avaliações do sistema de gestão e auditorias dos processos,
 
-ii) auditorias de produtos a uma amostra relevante dos produtos, peças e equipamentos abrangidos pelo âmbito de aplicação da entidade,
+ii) auditorias de produtos a uma amostra relevante dos produtos, peças, equipamentos, unidades de controlo e de monitorização (CMU) e componentes de CMU abrangidos pelo âmbito de aplicação da entidade,
 
 iii) amostragem do trabalho realizado, e ainda
 
-iv) inspeções sem aviso prévio;
+iv) inspeções sem aviso prévio.
 
 2. Reuniões entre o administrador responsável e a autoridade competente para assegurar que ambos se mantêm informados sobre questões importantes.
 
@@ -500,7 +434,7 @@ b) A autoridade competente do Estado-Membro de registo deve elaborar procediment
 
 4. avaliação da validade da documentação fornecida com o requerimento;
 
-5. inspeção de aeronaves;
+5. inspeção de aeronaves e, no caso de aeronaves não tripuladas, da CMU;
 
 6. determinação das condições, restrições ou limitações a impor aos certificados de aeronavegabilidade.
 
@@ -508,13 +442,17 @@ a) Se considerar que foram cumpridos os requisitos do ponto 21.B.326 e os requis
 
 b) Se considerar que foram cumpridos os requisitos do ponto 21.B.327 e os requisitos aplicáveis da secção A, subparte H, do presente anexo, a autoridade competente do Estado-Membro de registo deve, num prazo razoável, emitir ou alterar o certificado de aeronavegabilidade restrito (formulário 24 da AESA, ver apêndice V).
 
-c) no caso das aeronaves novas e usadas provenientes de Estados não membros, além do certificado de aeronavegabilidade adequado, referido na alínea a) ou b), a autoridade competente do Estado-Membro de registo deve emitir:
+c) No caso das aeronaves novas e usadas provenientes de Estados não membros, além do certificado de aeronavegabilidade adequado, referido na alínea a) ou b), a autoridade competente do Estado-Membro de registo deve emitir:
 
-1. No caso das aeronaves abrangidas pelo anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15a da EASA, apêndice II);
+1. No caso das aeronaves abrangidas pelo anexo I (parte M) do [Regulamento (UE) n.º 1321/2014](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=celex:32014R1321) da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15a da AESA, cf. apêndice II);
 
-2. No caso das aeronaves novas abrangidas pelo anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II);
+2. No caso das aeronaves novas abrangidas pelo anexo V-B (parte ML) do [Regulamento (UE) n.º 1321/2014 da Comissão](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=celex:32014R1321), um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II);
 
-3. No caso das aeronaves usadas provenientes de Estados não membros, abrangidas pelo anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II), quando a autoridade competente tiver realizado a avaliação da aeronavegabilidade.
+3. No caso das aeronaves usadas provenientes de Estados não membros, abrangidas pelo anexo V-B (parte ML) do [Regulamento (UE) n.º 1321/2014 da Comissão](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=celex:32014R1321), um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II), quando a autoridade competente tiver realizado a avaliação da aeronavegabilidade;
+
+4. No caso das aeronaves não tripuladas novas abrangidas pelo anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15d da AESA, cf. apêndice II);
+
+5. No caso das aeronaves não tripuladas usadas originárias de Estados não membros abrangidas pelo anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15d da AESA, cf. apêndice II) quando a autoridade competente tiver realizado a avaliação da aeronavegabilidade.
 
 A autoridade competente do Estado-Membro de registo deve emitir um certificado de aeronavegabilidade para:
 
@@ -522,7 +460,7 @@ a) As aeronaves novas:
 
 1. mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 2;
 
-2. se a autoridade competente do Estado-Membro de registo considerar que a aeronave está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo; e
+2. se a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, conforme o caso, está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo; e
 
 3. se a autoridade competente do Estado-Membro de registo considerar que a aeronave está em conformidade com os requisitos aplicáveis em matéria de emissões de CO2 na data em que o certificado de aeronavegabilidade foi emitido pela primeira vez.
 
@@ -530,15 +468,15 @@ b) As aeronaves usadas:
 
 1. mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 3, para demonstrar que:
 
-i) a aeronave está conforme com um projeto de tipo aprovado ao abrigo de um certificado-tipo e qualquer certificado-tipo suplementar, alteração ou reparação aprovados em conformidade com o presente anexo I (parte 21), e
+i) a aeronave, ou o UAS, consoante for aplicável, está conforme com um projeto de tipo aprovado ao abrigo de um certificado-tipo e qualquer certificado-tipo suplementar, alteração ou reparação aprovados em conformidade com o presente anexo, e
 
 ii) foram cumpridas as diretrizes de aeronavegabilidade aplicáveis e
 
-iii) a aeronave foi inspecionada em conformidade com as disposições aplicáveis do anexo I (parte M) ou do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, como apropriado, e
+iii) a avaliação de aeronavegabilidade foi efetuada em conformidade com as disposições da subparte I do anexo I (parte M) ou da subparte I do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou da subparte I do anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 conforme adequado;
 
 iv) a aeronave estava em conformidade com os requisitos aplicáveis em matéria de emissões de CO2 na data em que o certificado de aeronavegabilidade foi emitido pela primeira vez;
 
-2. se a autoridade competente do Estado-Membro de registo considerar que a aeronave está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo; e
+2. se a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, conforme o caso, está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo; e
 
 3. se a autoridade competente do Estado-Membro de registo considerar que a aeronave está em conformidade com os requisitos aplicáveis em matéria de emissões de CO2 na data em que o certificado de aeronavegabilidade foi emitido pela primeira vez.
 
@@ -548,19 +486,19 @@ a) A autoridade competente do Estado-Membro de registo deve emitir um certificad
 
 i) mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 2);
 
-ii) se a autoridade competente do Estado-Membro de registo considerar que a aeronave está conforme com o projeto aprovado pela Agência ao abrigo de um certificado-tipo restrito ou de acordo com especificações de aeronavegabilidade especiais e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado-Membro de registo;
+ii) se a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, consoante o aplicável, estão conformes com o projeto aprovado pela Agência ao abrigo de um certificado-tipo restrito ou de acordo com especificações de aeronavegabilidade especiais e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo;
 
 2. As aeronaves usadas:
 
 i) mediante a apresentação da documentação exigida no ponto 21.A.174, alínea b), subalínea 3), para demonstrar:
 
-A) a conformidade da aeronave com um projeto aprovado pela Agência ao abrigo de um certificado-tipo restrito ou de acordo com especificações de aeronavegabilidade especiais e de qualquer certificado-tipo suplementar, com as alterações ou reparações aprovadas em conformidade com o presente anexo; e
+A) a conformidade da aeronave ou do UAS, consoante for aplicável, com um projeto aprovado pela Agência ao abrigo de um certificado-tipo restrito ou de acordo com especificações de aeronavegabilidade especiais e de qualquer certificado-tipo suplementar, com as alterações ou reparações aprovadas em conformidade com o presente anexo I (parte 21);
 
 B) o cumprimento das diretivas de aeronavegabilidade aplicáveis; e
 
-C) a realização de uma inspeção à aeronave, em conformidade com as disposições aplicáveis do anexo I (parte M) ou do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, como apropriado;
+C) a realização de uma inspeção à aeronave, em conformidade com as disposições do anexo I (parte M) ou do anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014, ou do anexo I (parte ML.UAS) do Regulamento Delegado (UE) 2024/1107 conforme adequado;
 
-ii) se a autoridade competente do Estado-Membro de registo considerar que a aeronave está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado-Membro de registo.
+ii) quando a autoridade competente do Estado-Membro de registo considerar que a aeronave ou o UAS, conforme o caso, está conforme com o projeto aprovado e em condições de efetuar operações seguras, o que pode incluir a realização de inspeções pela autoridade competente do Estado Membro de registo.
 
 b) No caso das aeronaves que não satisfazem os requisitos essenciais previstos no Regulamento (CE) n.º 216/2008, nem sejam elegíveis para efeitos de emissão de um certificado-tipo restrito, a Agência, de modo a ter em conta, na medida do necessário, os desvios aos requisitos essenciais:
 
@@ -620,7 +558,7 @@ b) O programa de supervisão deve ter em conta a natureza específica da entidad
 
 i) avaliações do sistema de gestão e auditorias dos processos;
 
-ii) auditorias de produtos a uma amostra relevante do projeto e da certificação dos produtos, peças e equipamentos abrangidos pelo âmbito de aplicação das atividades da entidade;
+ii) auditorias de produtos, de UAS e de CMU a uma amostra relevante do projeto e da certificação dos produtos, peças, equipamentos, UAS, CMU e seus componentes abrangidos pelo âmbito de aplicação das atividades da entidade;
 
 iii) amostragem do trabalho realizado;
 
@@ -706,11 +644,11 @@ a) A Agência deve emitir uma aprovação de um projeto de grande reparação, d
 
 2. o requerente cumpra os requisitos do ponto 21.A.433;
 
-3. A Agência, através da sua verificação da demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do disposto no ponto 21.B.100, alínea a), não tenha identificado qualquer não conformidade com a fundamentação da certificação de tipo e os requisitos de proteção ambiental; e
+3. a Agência, através da sua verificação da demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do disposto no ponto 21.B.100, alínea a), não tenha identificado qualquer não conformidade com a fundamentação da certificação de tipo e os requisitos de proteção ambiental aplicáveis; e
 
-4. não tenha sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto para as utilizações relativamente às quais se requer a certificação.
+4. não tiver sido identificada qualquer particularidade ou característica que possa comprometer a segurança do produto, do UAS ou da CMU para as utilizações relativamente às quais se requer a certificação.
 
-b) A Agência deve emitir a aprovação de um projeto de pequena reparação, desde que o requerente tenha respeitado as subalíneas 2 e 4 da alínea a) e que a Agência, através das suas verificações sobre a demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do disposto no ponto 21.B.100, alínea b), não tenha detetado qualquer não conformidade com a fundamentação da certificação de tipo e os requisitos de proteção ambiental.
+b) A Agência deve emitir a aprovação de um projeto de pequena reparação, desde que o requerente tenha respeitado as subalíneas 2 e 4 da alínea a) e que a Agência, através da sua verificação sobre a demonstração da conformidade de acordo com o seu nível de participação determinado nos termos do disposto no ponto 21.B.100, alínea b), não tenha detetado qualquer não conformidade com a fundamentação da certificação de tipo e os requisitos de proteção ambiental aplicáveis.
 
 A Agência pode emitir uma autorização ETSO, desde que:
 
@@ -730,7 +668,7 @@ b) A autoridade competente deve estabelecer procedimentos de avaliação que abr
 
 3. avaliação da documentação fornecida com o requerimento;
 
-4. inspeção da aeronave;
+4. a inspeção da aeronave e, no caso de aeronaves não tripuladas, da CMU;
 
 5. aprovação das condições de voo em conformidade com o ponto 21.A.710, alínea b).
 
