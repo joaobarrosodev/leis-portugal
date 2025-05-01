@@ -14,7 +14,7 @@ b) As regras de voo por instrumentos.
 
 Quer esteja, quer não aos comandos, o piloto-comandante de uma aeronave é responsável pelas operações da aeronave em conformidade com as disposições do presente regulamento, exceção feita quando, por força das circunstâncias, se tornar absolutamente necessário desviar-se dessas regras, no interesse da segurança.
 
-Antes de iniciar um voo, o piloto-comandante de uma aeronave deve tomar conhecimento de todas as informações disponíveis adequadas para a operação prevista. No caso dos voos realizados longe da vizinhança de um aeródromo e dos voos IFR, as medidas a tomar antes do voo incluem a análise criteriosa dos boletins e previsões meteorológicas atualizadas, tendo em conta as necessidades de combustível e soluções alternativas caso o voo não possa ser concluído de acordo com o plano inicial.
+Antes de iniciar um voo, o piloto-comandante de uma aeronave deve tomar conhecimento de todas as informações disponíveis adequadas para a operação prevista. No caso dos voos realizados longe da vizinhança de um aeródromo e dos voos IFR, as medidas a tomar antes do voo incluem a análise criteriosa dos boletins e previsões meteorológicas atualizadas, tendo em conta as necessidades de combustível/energia e soluções alternativas caso o voo não possa ser concluído de acordo com o plano inicial.
 
 Quando ao comando de uma aeronave, o piloto-comandante é a autoridade máxima no que respeita à condução da aeronave.
 

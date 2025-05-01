@@ -26,6 +26,8 @@ a) O serviço de informação de voo deve incluir informações pertinentes nos 
 
 7) Informações sobre configurações ou condições anormais da aeronave;
 
+7-A) Informações sobre aeronaves não tripuladas;
+
 8) Quaisquer outras informações que possam afetar a segurança.
 
 b) Para além do disposto na alínea a), o serviço de informação de voo prestado às aeronaves deve incluir informações sobre:
@@ -78,7 +80,7 @@ As mensagens ATIS que contenham informações sobre chegadas ou partidas de aero
 
 7) Pistas em serviço; estado da barreira de retenção que possa constituir um perigo potencial, caso exista;
 
-8) Condições significativas da superfície da(s) pista(s) e, se adequado, condições de travagem;
+8) Condições da superfície da pista;
 
 9) Atraso em espera, se adequado;
 
@@ -88,11 +90,11 @@ As mensagens ATIS que contenham informações sobre chegadas ou partidas de aero
 
 12) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Visibilidade e, quando aplicável, RVR ([^5^](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008)) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
+13) Visibilidade e, quando aplicável, RVR ([^5^](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008)) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
 
-14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008);
+14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008);
 
-15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008);
+15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008);
 
 16) Temperatura do ar;
 
@@ -122,7 +124,7 @@ As mensagens ATIS que apenas contenham informações de chegada devem incluir os
 
 7) Pistas de aterragem principais; estado da barreira de retenção que possa constituir um perigo potencial, caso exista;
 
-8) Condições significativas da superfície da(s) pista(s) e, se adequado, condições de travagem;
+8) Condições da superfície da pista;
 
 9) Atraso em espera, se adequado;
 
@@ -132,11 +134,11 @@ As mensagens ATIS que apenas contenham informações de chegada devem incluir os
 
 12) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
+13) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
 
-14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008);
+14) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008);
 
-15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, quando disponível [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008);
+15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, quando disponível [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008);
 
 16) Temperatura do ar;
 
@@ -164,7 +166,7 @@ As mensagens ATIS que contenham apenas informações de partida devem incluir os
 
 6) Pista(s) a utilizar na descolagem; estado da barreira de retenção que possa constituir um perigo potencial, caso exista;
 
-7) Condições significativas da superfície da(s) pista(s) a utilizar na descolagem e, se adequado, ação de travagem;
+7) Condições de superfície da(s) pista(s) a utilizar para descolagem;
 
 8) Atraso na partida, se adequado;
 
@@ -174,11 +176,11 @@ As mensagens ATIS que contenham apenas informações de partida devem incluir os
 
 11) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-12) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008) e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, indicação da pista e da secção de pista a que a informação diz respeito;
+12) Visibilidade e, quando aplicável, RVR [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008) e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008);
+13) Condições meteorológicas atuais [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008);
 
-14) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0008);
+14) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(5)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0008);
 
 15) Temperatura do ar;
 

@@ -90,13 +90,13 @@ Nas comunicações de voz, deve ser utilizado, em linguagem clara, o designador 
 
 a) Transmissão de números
 
-1) Todos os números utilizados na transmissão de indicativos de chamada das aeronaves, rumos, pistas, direção e velocidade do vento devem ser transmitidos pronunciando cada dígito separadamente.
+1) Todos os números utilizados na transmissão de indicativos de chamada das aeronaves, rumos, direção e velocidade do vento e pistas devem ser transmitidos pronunciando cada dígito separadamente.
 
 i) Os níveis de voo devem ser transmitidos pronunciando cada dígito separadamente, exceto no caso dos níveis de voo em centenas redondas.
 
 ii) O acerto do altímetro deve ser transmitido pronunciando cada dígito separadamente, exceto no caso de um valor de 1 000 hPa, que deve ser transmitido como «MIL» («ONE THOUSAND»).
 
-iii) Todos os números utilizados na transmissão de códigos do *transponder* devem ser transmitidos pronunciando cada dígito separadamente sendo que, quando esses códigos contêm unicamente milhares redondos, a informação deve ser transmitida pronunciando o dígito correspondente ao número de milhares, seguido da palavra «MIL» («THOUSAND»).
+iii) Todos os números utilizados na transmissão de códigos do transponder devem ser transmitidos pronunciando cada dígito separadamente sendo que, quando esses códigos contêm unicamente milhares redondos, a informação deve ser transmitida pronunciando o dígito correspondente ao número de milhares, seguido da palavra «MIL» («THOUSAND»).
 
 2) [**►C3**](http://publications.europa.eu/resource/celex/32016R1185R%2807%29) Todos os números utilizados na transmissão de outras informações, que não as descritas na alínea a), ponto 1), devem ser transmitidos pronunciando cada dígito separadamente, à exceção dos números que contenham centenas redondas e milhares redondos, os quais devem ser transmitidos da seguinte forma: pronunciando cada dígito correspondente ao número de centenas, seguido do sufixo «CENTOS» («HUNDRED»), exceto nos casos de uma, duas, três e cinco centenas, nos quais devem ser utilizadas as palavras «CEM», «DUZENTOS», «TREZENTOS» e «QUINHENTOS», respetivamente; pronunciando cada dígito correspondente ao número de milhares, seguido da palavra «MIL» («THOUSAND»), exceto no caso de um milhar, no qual deve ser utilizada apenas a palavra «MIL»; as combinações de milhares e centenas redondas devem ser transmitidas pronunciando cada dígito correspondente ao número de milhares, conforme descrito anteriormente, seguindo-se-lhe a conjunção «e» e o número de centenas, conforme descrito anteriormente.**◄**
 
@@ -212,6 +212,8 @@ ASSIM FAREI (WILCO) *(Abreviatura de «will comply»)* «Compreendi a sua mensag
 
 DIGA DUAS VEZES/AS PALAVRAS SERÃO DITAS DUAS VEZES (WORDS TWICE) a) *Caso se trate de um pedido:*«A comunicação está difícil. Repita cada palavra, ou grupo de palavras, duas vezes.» b) *Caso se trate de uma informação:*«Como a comunicação está difícil, vou transmitir repetindo cada palavra, ou grupo de palavras, duas vezes.»
 
+c) A expressão «TAKE-OFF» só deve ser utilizada em radiotelefonia quando uma aeronave se encontra autorizada para descolagem ou para cancelar uma autorização de descolagem.
+
 a) Indicativos de chamadas completos
 
 1) Tipo a) — os caracteres correspondentes à matrícula da aeronave; ou
@@ -248,11 +250,11 @@ a) A aeronave deve ser avisada pelo órgão ATS competente para passar de uma fr
 
 b) Ao estabelecer contacto inicial ou sair de uma frequência VHF, a aeronave deve transmitir as informações eventualmente prescritas pelo ANSP responsável pela prestação de serviços e aprovadas pela autoridade competente.
 
-a) Salvo disposição em contrário estabelecida pelo ANSP responsável pela prestação de serviços e aprovada pela autoridade competente, a chamada inicial para um órgão ATS após uma mudança de canal de comunicação de voz ar-solo deve conter os seguintes elementos:
+a) Salvo disposição em contrário estabelecida pelo ANSP responsável pela prestação de serviços e aprovada pela autoridade competente, a chamada inicial para um órgão dos serviços de tráfego aéreo após uma mudança de canal de comunicação de voz ar-solo deve conter os seguintes elementos:
 
 1) A designação do órgão ATS que está a ser contactado;
 
-2) O indicativo de chamada e, no caso das aeronaves incluídas na categoria «rasto de turbulência forte» a palavra «Forte» (*Heavy*) ou «Super» se a aeronave tiver sido identificada como tal pela autoridade competente;
+2) O indicativo de chamada, imediatamente seguido do termo «Heavy» ou «Super» correspondente, consoante o caso, à categoria de turbulência de rasto da aeronave;
 
 3) O nível, incluindo o nível a passar e o nível autorizado, se a aeronave não mantiver o nível autorizado;
 
@@ -266,7 +268,7 @@ c) Chamada inicial para a torre de controlo do aeródromo
 
 1) A designação do órgão ATS que está a ser contactado;
 
-2) O indicativo de chamada e, no caso das aeronaves incluídas na categoria «rasto de turbulência forte», a palavra «Forte» (*Heavy*) ou «Super» se a aeronave tiver sido identificada como tal pela autoridade competente;
+2) O indicativo de chamada, imediatamente seguido do termo «Heavy» ou «Super» correspondente, consoante o caso, à categoria de turbulência de rasto da aeronave;
 
 3) A posição; e
 
@@ -332,6 +334,70 @@ b) As estações aeronáuticas devem manter uma escuta contínua no canal VHF de
 
 c) Quando, por qualquer motivo, uma aeronave ou um órgão ATS tiver necessidade de suspender a operação deve, se possível, informar as outras estações em causa, indicando a hora prevista para retoma da operação. Quando a operação for retomada, as outras estações interessadas devem ser informadas do facto. Caso seja necessário suspender a operação para além da hora indicada no primeiro aviso, uma hora revista para a retoma das operações deve, se possível, ser transmitida à hora ou próximo da hora inicialmente indicada.
 
+a) Se uma aeronave não puder cumprir o disposto na secção SERA.8035, alínea a), a tripulação de voo deve tentar estabelecer contacto no canal utilizado anteriormente e, se não for bem sucedido, noutro canal adequado à rota. Se estas tentativas falharem, a tripulação de voo deve tentar estabelecer a comunicação com:
+
+1) O órgão dos serviços de tráfego aéreo competente;
+
+2) Outros órgãos de serviços de tráfego aéreo; ou
+
+3) Com outras aeronaves,
+
+b) Quando uma comunicação esperada de uma aeronave não tiver sido recebida num prazo que suponha a ocorrência de uma avaria das comunicações, ou quando solicitado por outros órgãos de serviços de tráfego aéreo, o controlador de tráfego aéreo deve comunicar com a aeronave através das frequências nas quais se considera que esta está à escuta, e:
+
+1) Ao prestar serviços de vigilância, o controlador de tráfego aéreo deve normalmente determinar se o recetor da aeronave está ou não a funcionar e, em caso de êxito, continuar a prestar serviços de controlo de tráfego aéreo utilizando alterações do código SSR/de transmissão ADS-B ou de transmissão IDENT para obter o reconhecimento das autorizações emitidas para a aeronave;
+
+2) Se não for bem sucedido, o órgão de controlo do tráfego aéreo deve:
+
+i) Pedir aos outros órgãos de serviços de tráfego aéreo que prestem assistência, contactando a aeronave e retransmitindo as mensagens, se necessário;
+
+ii) Pedir às outras aeronaves nessa rota que tentem estabelecer a comunicação com a aeronave e retransmitir as mensagens, se necessário;
+
+iii) Iniciar a notificação ao operador da aeronave, o mais rapidamente possível, de qualquer avaria nas comunicações ar-solo;
+
+3) Se as tentativas descritas no ponto 2), subalíneas i) e ii), falharem, a transmissão às cegas das autorizações de controlo de tráfego aéreo à aeronave não deve ser efetuada, exceto mediante pedido específico da entidade de origem. As outras mensagens devem ser transmitidas por transmissão às cegas nas frequências em que se considera que a aeronave está à escuta.
+
+c) Se uma aeronave não puder cumprir o disposto na secção SERA.8035, alínea a), e as tentativas descritas na alínea a) da secção SERA.14083 para estabelecer a comunicação não forem bem sucedidas, devem ser aplicados os procedimentos de avaria das radiocomunicações a seguir descritos:
+
+1) A aeronave, quando fizer parte do tráfego de aeródromo num aeródromo controlado, deve estar atenta a instruções que possam ser emitidas por sinais visuais.
+
+2) A aeronave deve regular o transponder no Modo A código 7600 e/ou regular o transmissor ADS-B para indicar a perda de comunicações ar-solo e cumprir os procedimentos descritos nos pontos 3), 4), 5) e 6), conforme adequado.
+
+3) Um voo VFR deve continuar a voar em condições meteorológicas de voo visual, aterrar no aeródromo adequado mais próximo e reportar a sua chegada pelos meios mais expeditos ao órgão competente de serviços de tráfego aéreo.
+
+4) Exceto nos casos previstos no ponto 5), os voos IFR devem:
+
+i) Manter a última velocidade e o nível atribuídos, ou a altitude mínima de voo, se superior, durante um período de 20 minutos:
+
+A) perante o insucesso do reporte exigido por parte da aeronave; ou
+
+B) a hora em que o transponder é regulado para 7 600 e/ou o modo de emergência e/ou de urgência ADS-B adequado é transmitido se for prestado o serviço de vigilância,
+
+ii) Ao ser vetorizado ou ter sido dirigido pelo ATC para prosseguir colateralmente utilizando navegação de área (RNAV):
+
+A) com um limite especificado, continuar até atingir esse limite, em seguida voltar a aderir à última rota recebida e confirmada, tendo em conta a altitude mínima de voo aplicável; ou
+
+B) sem um limite especificado, voltar a integrar a última rota recebida e confirmada o mais tardar no ponto significativo seguinte, tendo em conta a altitude mínima de voo aplicável;
+
+iii) Prosseguir, de acordo com a última autorização de rota recebida e confirmada, até à ajuda à navegação ou ponto de navegação designados adequados que servem o aeródromo de destino e, quando necessário para assegurar o cumprimento do disposto na subalínea iv) seguinte, manter-se sobre essa ajuda ou ponto até ao início da descida;
+
+iv) Iniciar a descida a partir da ajuda à navegação ou do ponto de navegação especificados na subalínea iii) na, ou tão próximo quanto possível da, última hora prevista de aproximação recebida e confirmada; ou, se não tiver sido recebida e confirmada uma hora de aproximação prevista, à hora prevista de chegada, ou tão próximo quanto possível desta;
+
+v) Concluir um procedimento de aproximação por instrumentos, tal como especificado para a ajuda à navegação ou ponto de navegação designados; e
+
+vi) Aterrar, se possível, no prazo de 30 minutos após a hora prevista de chegada especificada na subalínea iv), ou a última hora de aproximação prevista confirmada, consoante a que for posterior.
+
+5) Um voo IFR que siga uma rota-padrão de partida por instrumentos ou uma rota-padrão de chegada por instrumentos deve cumprir os procedimentos em caso de avaria das radiocomunicações especificados na carta de partida-padrão por instrumentos (SID) ou na carta de chegada-padrão por instrumentos (STAR), quando disponíveis.
+
+6) Se um voo IFR se deparar com condições meteorológicas de voo visual e o piloto-comandante decidir continuar a voar em condições meteorológicas de voo visual, o piloto deve programar o Modo A Código 7601, aterrar no aeródromo adequado mais próximo e reportar a sua chegada pelos meios mais expeditos possível ao órgão competente de serviços de tráfego aéreo.
+
+d) A prestação de serviços de controlo de tráfego aéreo a voos que operam no espaço aéreo em causa deve basear-se na premissa de que uma aeronave com avaria das radiocomunicações cumpre o disposto na alínea c).
+
+e) Logo que se saiba que uma aeronave que opera na sua área de responsabilidade enfrenta uma situação de aparente avaria das radiocomunicações, o órgão de controlo do tráfego aéreo deve transmitir informações sobre essa avaria a todos os serviços de tráfego aéreo implicados ao longo da rota de voo. O centro de controlo de área em cuja área se situa o aeródromo de destino deve tomar medidas para obter informações sobre o(s) aeródromo(s) alternativo(s) e outras informações pertinentes especificadas no plano de voo depositado, se essas informações não estiverem disponíveis.
+
+f) Sempre que um órgão de controlo do tráfego aéreo receba informações de que uma aeronave, após ter sofrido uma avaria das radiocomunicações, restabeleceu a comunicação ou aterrou, deve informar o órgão de controlo do tráfego aéreo em cuja área a aeronave operava no momento em que ocorreu a avaria, bem como os outros órgãos dos serviços de tráfego aéreo implicados ao longo da rota de voo, fornecendo as informações necessárias para a continuação do controlo caso a aeronave prossiga o seu voo.
+
+g) Os sinais usados em caso de avaria das radiocomunicações devem estar em conformidade com o apêndice 1.
+
 a) Quando uma aeronave não puder estabelecer contacto no canal designado, no canal utilizado anteriormente ou noutro canal adequado à rota, nem conseguir estabelecer comunicação com o órgão ATS competente, com outro órgão ATS ou com outra aeronave utilizando todos os meios disponíveis, deve transmitir a sua mensagem duas vezes no canal ou canais designados, precedida da frase «TRANSMITINDO ÀS CEGAS» (TRANSMITTING BLIND) e, se necessário, incluir o destinatário ou destinatários da mensagem.
 
 b) Quando uma aeronave não puder estabelecer comunicação devido a falha do recetor, deve transmitir reportes nas horas ou posições previstas, no canal em uso, precedidos da frase «TRANSMITINDO ÀS CEGAS DEVIDO A FALHA DO RECETOR» (TRANSMITTING BLIND DUE TO RECEIVER FAILURE). A aeronave deve:
@@ -342,29 +408,27 @@ b) Quando uma aeronave não puder estabelecer comunicação devido a falha do re
 
 3) Se lhe estiverem a ser prestados serviços ATS, transmitir informações relativas às intenções do piloto-comandante no que diz respeito à continuação do voo.
 
-a) Caso um órgão ATS não tenha sido capaz de estabelecer o contacto com uma aeronave após ter efetuado chamadas nas frequências em que se considera que a aeronave está a escutar, deve proceder do seguinte modo:
-
-1) Pedir aos outros órgãos ATS que prestem assistência, contactando a aeronave e retransmitindo as mensagens, se necessário; e
-
-2) Pedir às outras aeronaves nessa rota que tentem estabelecer a comunicação com a aeronave e retransmitir as mensagens, se necessário.
-
-b) As disposições da alínea a) devem igualmente aplicar-se:
-
-1) A pedido do órgão ATS interessado;
-
-2) Quando uma comunicação esperada de uma aeronave não tenha sido recebida dentro de um período de tempo tal que se suspeite da ocorrência de uma falha de comunicação.
-
 a) Movimento de veículos
 
 b) Serviço consultivo de tráfego aéreo
 
-c) Indicação da categoria de turbulência de rasto forte
-
-1) No caso das aeronaves na categoria de rasto de turbulência forte, quando do contacto radiotelefónico inicial entre essa aeronave e os órgãos ATS, deve ser incluída a palavra «Forte» (Heavy) imediatamente após o indicativo de chamada da aeronave.
-
-2) No caso de aeronaves específicas na categoria de rasto de turbulência forte, conforme identificadas pela autoridade competente, quando do contacto radiotelefónico inicial entre essas aeronaves e os órgãos ATS, deve ser incluída a palavra «Super» imediatamente após o indicativo de chamada das aeronaves.
+c) Indicação das categorias de turbulência de rasto pesada («Heavy») e «Super»
 
 d) Procedimentos de desvio devido a condições meteorológicas
+
+1) Quando for necessário efetuar um desvio devido a condições meteorológicas, o piloto deve iniciar comunicações com o ATC via voz ou CPDLC. Pode obter-se uma resposta rápida quer:
+
+i) Declarando «SOLICITO DESVIO DEVIDO A CONDIÇÕES METEOROLÓGICAS» («WEATHER DEVIATION REQUIRED») para indicar a prioridade na frequência e para resposta do órgão ATC; ou
+
+ii) Solicitando um desvio devido a condições meteorológicas utilizando uma mensagem de ligação descendente lateral CPDLC.
+
+2) Quando necessário, o piloto deve estabelecer as comunicações utilizando a chamada de urgência «PAN PAN» (preferencialmente repetida três vezes), ou utilizando uma mensagem de ligação descendente de urgência CPDLC.
+
+3) O piloto deve notificar o controlador de tráfego aéreo e solicitar autorização para se desviar da rota ou da rota ATS, informando, sempre que possível, a extensão do desvio solicitado. A tripulação de voo utilizará todos os meios adequados (ou seja, voz e/ou CPDLC) para comunicar em caso de desvio devido a condições meteorológicas.
+
+4) O piloto deve informar o controlador de tráfego aéreo quando deixar de ser necessário um desvio devido a condições meteorológicas ou quando tiver sido concluído tal desvio e a aeronave tiver regressado à sua rota autorizada.
+
+e) Autorizações de partida-padrão por instrumentos e de chegada-padrão por instrumentos
 
 a) Disposições gerais
 
@@ -519,3 +583,23 @@ d) Tal como previsto no artigo 4.º-A, a frequência de emergência VHF (121,500
 (5) Com o objetivo de assegurar um canal para o funcionamento dos transmissores de localização de emergência e para a comunicação entre embarcações de sobrevivência e aeronaves envolvidas em operações de busca e salvamento;
 
 (6) Com o objetivo de assegurar um canal VHF de comunicação entre as aeronaves civis e as aeronaves intercetoras ou entre os órgãos de controlo de interceção e as aeronaves civis ou de interceção e os órgãos dos serviços de tráfego aéreo na eventualidade de interceção da aeronave civil.
+
+a) A tripulação de voo de uma aeronave em rota deve, ao identificar um ou mais casos suspeitos de doença transmissível ou de outro risco para a saúde pública a bordo da aeronave, notificar imediatamente o órgão dos serviços de tráfego aéreo com o qual o piloto comunica, das seguintes informações:
+
+1) Identificação da aeronave;
+
+2) Aeródromo de partida;
+
+3) Aeródromo de destino;
+
+4) Hora prevista de chegada;
+
+5) Número de pessoas a bordo;
+
+6) Número de casos suspeitos a bordo; e
+
+7) Natureza do risco para a saúde pública, se conhecido.
+
+b) O órgão dos serviços de tráfego aéreo, após receção de informações por parte de um piloto sobre um ou mais casos suspeitos de doença transmissível ou de outro risco para a saúde pública a bordo da aeronave, deve transmitir a mensagem o mais rapidamente possível ao órgão dos serviços de tráfego aéreo que serve o destino/partida, a menos que existam procedimentos para notificar a autoridade competente designada pelo Estado e o operador da aeronave ou o seu representante designado.
+
+c) Quando um órgão dos serviços de tráfego aéreo que serve o destino/partida receber um reporte de um ou mais casos suspeitos de doença transmissível ou de outro risco de saúde pública a bordo de uma aeronave ou de um operador de aeronave, o órgão em causa deve enviar uma mensagem o mais rapidamente possível à autoridade de saúde pública ou à autoridade competente designada pelo Estado, bem como ao operador de aeronave ou ao seu representante designado, e ao operador do aeródromo.

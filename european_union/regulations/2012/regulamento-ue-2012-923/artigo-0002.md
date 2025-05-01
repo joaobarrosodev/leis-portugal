@@ -42,7 +42,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 20. «Observação de aeronave», avaliação de um ou mais elementos meteorológicos a partir de uma aeronave em voo;
 
-21. «Informação Airmet», informação publicada por um centro de observação meteorológica relativamente à ocorrência ou possibilidade de ocorrência de fenómenos meteorológicos específicos em rota que possam afetar a segurança das operações de aeronaves realizadas a baixa altitude e que não estava incluída nas previsões publicadas para os voos a altitude baixa na região de informação de voo ou subárea em questão;
+21. «AIRMET», a informação publicada por um centro de observação meteorológica relativamente à ocorrência ou possibilidade de ocorrência de fenómenos meteorológicos específicos em rota que possam afetar a segurança das operações de aeronaves realizadas a nível baixo e a evolução desses fenómenos no espaço e no tempo, e que não se encontrava já incluída nas previsões publicadas para os voos a nível baixo na região de informação de voo ou subárea em questão;
 
 22. «Comunicação ar-solo», comunicação bidirecional entre a aeronave e as estações ou equipamentos em terra;
 
@@ -194,7 +194,11 @@ b) «Serviço automático de informação terminal por voz (Voice-ATIS)», prest
 
 84. «Altura», distância vertical entre um nível, um ponto ou um objeto equiparado a um ponto e um dado especificado;
 
-85. «Helicóptero», aeronave mais pesada do que o ar, cuja sustentação em voo se obtém principalmente devido a reações aerodinâmicas sobre um ou mais rotores que giram impulsionados por um motor em torno de eixos aproximadamente verticais;
+85. «Aeronave de asas rotativas», uma aeronave movida a motor, mais pesada do que o ar, que depende principalmente, para a sua sustentação em voo, da elevação gerada por até dois rotores;
+
+85-A. «Helicóptero», um tipo de aeronave de asas rotativas cuja sustentação em voo se obtém principalmente devido a reações aerodinâmicas sobre até dois rotores que giram impulsionados por motor em torno de eixos aproximadamente verticais;
+
+85-B. «aeronave com capacidades de descolagem e aterragem vertical (VTOL) — VCA», uma aeronave mais pesada do que o ar, com motor, à exceção de um avião ou de uma aeronave de asas rotativas, capaz de descolagem e aterragem vertical mediante unidades de sustentação e tração utilizadas para proporcionar sustentação durante a descolagem e a aterragem;
 
 86. «Espaço aéreo sobre o alto mar», espaço aéreo para além do território terrestre e das águas territoriais, conforme especificado na Convenção das Nações Unidas sobre o Direito do Mar (Montego Bay, 1982);
 
@@ -206,9 +210,9 @@ b) «Serviço automático de informação terminal por voz (Voice-ATIS)», prest
 
 89-A. «Operação de aproximação por instrumentos», uma aproximação e aterragem que utiliza instrumentos para guiamento da navegação com base num procedimento de aproximação por instrumentos. Existem dois métodos para realizar operações de aproximação por instrumentos:
 
-a) uma operação de aproximação por instrumentos bidimensional (2D), que utiliza apenas o guiamento de navegação lateral; e
+a) Uma operação de aproximação por instrumentos bidimensional (2D), que utiliza apenas o guiamento de navegação lateral; e
 
-b) uma operação de aproximação por instrumentos tridimensional (3D), que utiliza o guiamento de navegação lateral e vertical;
+b) Uma operação de aproximação por instrumentos tridimensional (3D), que utiliza o guiamento de navegação lateral e vertical;
 
 89-B. «Sistema Integrado de Processamento do Plano de Voo Inicial (IFPS)», sistema integrado na rede europeia de gestão do tráfego aéreo através do qual é prestado um serviço centralizado de processamento e de distribuição de planos de voo, que procede à receção, validação e distribuição dos planos de voo, no espaço aéreo abrangido pelo presente regulamento;
 
@@ -228,7 +232,7 @@ c) *Procedimento de aproximação de precisão (PA)*. Um procedimento de aproxim
 
 94. «Área de manobra», parte de um aeródromo destinada à descolagem, à aterragem e à rolagem de aeronaves, excluindo as placas de estacionamento;
 
-94-A. «Combustível mínimo», expressão utilizada para descrever uma situação em que a quantidade de combustível atingiu um nível tal que a aeronave é obrigada a aterrar num aeródromo específico e o voo não admite qualquer atraso adicional;
+94-A. «Combustível mínimo», uma situação em que a quantidade de combustível/o fornecimento de energia da aeronave atingiu um nível tal que esta é obrigada a aterrar num aeródromo específico e o voo não admite qualquer atraso adicional;
 
 95. «Modo (SSR)», identificador convencional relacionado com funções específicas dos sinais de interrogação emitidos por um interrogador SSR. Existem quatro modos especificados no anexo 10 da OACI: A, C, S e intermodo;
 
@@ -300,7 +304,7 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 118. «Radar de vigilância secundário (SSR»), sistema de radar de vigilância que utiliza transmissores/recetores (interrogadores) e *transponders*;
 
-119. «Informação Sigmet», informação prestada por uma estação de observação meteorológica sobre a ocorrência ou possibilidade de ocorrência de fenómenos meteorológicos específicos em rota que possam afetar a segurança das operações de aeronaves;
+119. «SIGMET», a informação emitida por um centro de observação meteorológica sobre a ocorrência ou possibilidade de ocorrência de fenómenos meteorológicos específicos e outros fenómenos atmosféricos em rota que possam afetar a segurança operacional das aeronaves e a evolução desses fenómenos no espaço e no tempo;
 
 120. «Área de sinais», área num aeródromo utilizada para a exibição de sinais no solo;
 
@@ -372,4 +376,12 @@ b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas
 
 146. «Espaço aéreo «U»», uma zona geográfica dos UAS designada pelos Estados-Membros na qual as operações dos UAS só podem realizar-se com o apoio de serviços do «espaço U»;
 
-147. «Serviço do espaço «U»», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, eficiente e protegido ao espaço aéreo «U» para um grande número de UAS.
+147. «Serviço do espaço «U»», um serviço que assenta em serviços digitais e na automatização de funções concebidas para apoiar o acesso seguro, eficiente e protegido ao espaço aéreo «U» para um grande número de UAS;
+
+148. «Centro de observação meteorológica (MWO)», um centro de monitorização das condições meteorológicas que afetam as operações de voo, que presta informações relativas à ocorrência ou à previsão de ocorrência de meteorologia específica e outros fenómenos atmosféricos em rota que possam afetar a segurança das operações de aeronaves numa determinada área de responsabilidade;
+
+149. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
+
+150. «Doença transmissível», uma doença infecciosa provocada por um agente contagioso que pode ser transmitida de pessoa a pessoa por contacto direto com uma pessoa afetada ou por um meio indireto como a exposição a um vetor, animal, fómite, produto ou ambiente, ou troca de fluidos, contaminados com o agente contagioso;
+
+151. «Saúde pública», todos os elementos relacionados com a saúde, a saber, o estado de saúde, incluindo a morbilidade e a incapacidade, as determinantes desse estado de saúde, as necessidades de cuidados de saúde, os recursos atribuídos aos cuidados de saúde, a prestação de cuidados de saúde e o acesso universal aos mesmos, assim como as despesas e o financiamento dos cuidados de saúde, e as causas de mortalidade.

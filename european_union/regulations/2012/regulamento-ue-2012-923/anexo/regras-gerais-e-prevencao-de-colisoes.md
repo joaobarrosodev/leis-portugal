@@ -120,6 +120,28 @@ C) Os veículos devem ceder a passagem a outros veículos de acordo com as instr
 
 D) Não obstante o disposto nos pontos A), B) e C), os veículos e rebocadores de aeronaves devem cumprir as instruções da torre de controlo do aeródromo.
 
+a) Exceto nos casos previstos na alínea b), um piloto que tenha dúvidas quanto à posição da aeronave em relação à área de manobra deve imediatamente:
+
+1) Parar a aeronave; e
+
+2) Notificar simultaneamente o órgão dos serviços de tráfego aéreo pertinente das circunstâncias (incluindo a última posição conhecida).
+
+b) Quando um piloto tiver dúvidas quanto à posição da aeronave no que diz respeito à área de manobra, mas reconhecer que a aeronave se encontra numa pista, deve imediatamente:
+
+1) Notificar o órgão dos serviços de tráfego aéreo pertinente das circunstâncias (incluindo a última posição conhecida);
+
+2) Se for capaz de localizar um caminho de rolagem adequado nas proximidades, desocupar a pista o mais rapidamente possível, salvo instrução em contrário do órgão dos serviços de tráfego aéreo; e, em seguida,
+
+3) Parar a aeronave.
+
+c) Um condutor de um veículo que tenha dúvidas quanto à posição do veículo em relação à área de manobra deve imediatamente:
+
+1) Notificar o órgão dos serviços de tráfego aéreo pertinente das circunstâncias (incluindo a última posição conhecida);
+
+2) Simultaneamente, exceto se tendo recebido instruções em contrário do órgão dos serviços de tráfego aéreo, deve distanciar-se da área de aterragem, do caminho de rolagem, ou outra parte da área de manobra, até um ponto seguro o mais rapidamente possível; e, em seguida,
+
+3) Parar o veículo.
+
 a) Exceto nos casos previstos na alínea e), todas as aeronaves em voo durante a noite devem ostentar as seguintes luzes:
 
 1) Luzes anticolisão, cujo objetivo é chamar a atenção para a sua presença; e

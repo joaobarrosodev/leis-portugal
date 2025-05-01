@@ -1,4 +1,4 @@
-#### Transponder SSR
+#### Transponder SSR e transmissores ADS-B
 
 a) Quando uma aeronave tiver instalado um *transponder* SSR operacional, o piloto deve utilizá-lo durante todo o tempo do voo, independentemente de a aeronave se encontrar dentro ou fora do espaço aéreo em que é utilizado o SSR para efeitos de ATS.
 
@@ -32,17 +32,17 @@ a) Quando a aeronave tiver instalado equipamento operacional em modo C, o piloto
 
 b) Salvo disposição em contrário da autoridade competente, a informação sobre o nível derivado da altitude de pressão apresentada deve ser verificada pelo menos uma vez por cada órgão ATS devidamente equipado aquando do contacto inicial com a aeronave em causa ou, se tal não for exequível, no mais curto prazo possível.
 
-a) As aeronaves equipadas com o modo S que dispõem de uma funcionalidade de identificação de aeronave devem transmitir a identificação da aeronave conforme especificado na casa 7 do plano de voo da OACI ou, caso não tenha sido preenchido qualquer plano de voo, a matrícula da aeronave.
+a) As aeronaves equipadas com um transmissor de Modo S ou ADS-B com uma funcionalidade de identificação da aeronave devem transmitir a identificação da aeronave especificada no plano de voo ou, quando não tenha sido depositado nenhum plano de voo, a matrícula da aeronave, a menos que o operador da aeronave seja titular de uma aprovação da autoridade competente para utilizar outro elemento que não esta matrícula como identificação da aeronave para voos sem plano de voo.
 
-b) Sempre que no visor de situação se observar que a identificação transmitida por uma aeronave equipada com modo S é diferente da esperada, deve ser pedido ao piloto para confirmar e, se necessário, reintroduzir a identificação correta da aeronave.
+b) Sempre que no visor de situação se observar que a identificação da aeronave transmitida por uma aeronave equipada com um transmissor de modo S ou ADS-B é diferente da esperada, deve ser pedido ao piloto para confirmar e, se necessário, reintroduzir a identificação correta da aeronave.
 
-c) Se a discrepância persistir após o piloto ter confirmado que foi programada a identificação correta da aeronave na funcionalidade de identificação em modo S, o controlador deve tomar as medidas seguintes:
+c) Se a discrepância persistir após o piloto ter confirmado que foi programada a identificação correta da aeronave na funcionalidade de identificação em modo S ou ADS-B do transmissor, o órgão dos serviços de tráfego aéreo deve tomar as medidas seguintes:
 
 1) Informar o piloto de que a discrepância persiste;
 
 2) Se possível, corrigir a etiqueta que mostra a identificação da aeronave no visor de situação; e
 
-3) Informar a posição de controlo seguinte e qualquer outro órgão interessado que utilize o modo S para fins de identificação, de que a identificação transmitida pela aeronave é incorreta.
+3) Informar a posição de controlo seguinte e qualquer outro órgão interessado que utilize o modo S ou o modo ADS-B para fins de identificação, de que a identificação da aeronave transmitida pela aeronave é incorreta.
 
 a) Em caso de falha do *transponder* após a partida, os órgãos ATC devem tentar garantir a continuação do voo para o aeródromo de destino, de acordo com o plano de voo. É previsível, no entanto, que os pilotos tenham de cumprir restrições específicas.
 

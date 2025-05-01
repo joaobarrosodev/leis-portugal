@@ -5,11 +5,13 @@
 | Aeronave em voo | Aeronave no solo |  |  |
 | Orientada para a aeronave em causa (ver figura A1-1) | Luz verde fixa | Autorização de aterragem | Autorização de descolagem |
 | Luz vermelha fixa | Ceder passagem a outra aeronave e continuar em circuito | Parar |  |
-| Série de luzes verdes intermitentes | Executar uma volta para aterragem [(^*1^)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0012) | Autorização de rolagem |  |
+| Série de luzes verdes intermitentes | Executar uma volta para aterragem [(^*1^)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0012) | Autorização de rolagem |  |
 | Série de luzes vermelhas intermitentes | Aeródromo sem condições de segurança, não aterrar | Rolagem autorizada na área de aterragem de serviço |  |
-| Séries de luzes brancas intermitentes | Aterrar neste aeródromo e continuar até à placa de estacionamento [(^*1^)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0012) | Voltar ao ponto de partida no aeródromo |  |
+| Séries de luzes brancas intermitentes | Aterrar neste aeródromo e continuar até à placa de estacionamento [(^*1^)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0012) | Voltar ao ponto de partida no aeródromo |  |
 | Luz pirotécnica vermelha | Apesar das instruções anteriormente recebidas, não aterrar por enquanto |  |  |
 | (^*1^) As autorizações de aterragem e de rolagem devem ser concedidas em tempo útil |  |  |  |
+
+Figura A1-1
 
 a) Em voo:
 
@@ -30,6 +32,24 @@ b) No solo:
 2) De noite:
 
 — Acender e apagar os faróis de aterragem duas vezes ou, se a aeronave não dispuser do equipamento necessário, acender e apagar as luzes de navegação duas vezes.
+
+a) Quando as comunicações através de um sistema de sinais visuais forem consideradas adequadas, ou em caso de avaria das radiocomunicações, os sinais a seguir indicados devem ter o significado indicado no quadro seguinte.
+
+Sinal luminoso do serviço de controlo do aeródromo Significado
+
+Luz verde intermitente Autorização para atravessar a área de aterragem ou para circular para o caminho de rolagem
+
+Luz vermelha fixa Parar
+
+Luz vermelha intermitente Sair da área de aterragem ou do caminho de rolagem e prestar atenção às aeronaves
+
+Luz branca intermitente Desocupar a área de manobra em conformidade com as instruções locais
+
+b) Em condições de emergência ou se os sinais referidos na alínea a) não forem observados, o sinal a seguir indicado deve ser utilizado para pistas ou caminhos de rolagem equipados com um sistema de iluminação e deve ter o significado indicado no quadro seguinte.
+
+Sinal luminoso do serviço de controlo do aeródromo Significado
+
+Pista ou caminho de rolagem com luzes intermitentes Desocupar a pista e observar a torre para deteção de sinais luminosos
 
 3.2.1.1. Um painel horizontal quadrado vermelho, com diagonais a amarelo (figura A1-2), quando exibido numa área de sinais, indica que é proibido efetuar aterragens e que é provável que essa proibição seja prolongada.
 

@@ -22,7 +22,7 @@ a) Todas as aeronaves devem comunicar observações especiais sempre que registe
 
 7) Nuvens de cinzas vulcânicas; ou
 
-8) Atividade vulcânica pré-eruptiva ou erupção vulcânica; ou
+8. Atividade vulcânica pré-eruptiva ou erupção vulcânica; ou
 
 9) A ação de travagem na pista presenciada não é tão boa como a que foi comunicada nos relatórios.
 
@@ -40,12 +40,14 @@ a) As observações das aeronaves devem ser comunicadas durante o voo no momento
 
 b) As observações das aeronaves devem ser transmitidas sob a forma de reportes em voo e cumprir as especificações técnicas do apêndice 5.
 
-a) As unidades ATS devem transmitir, o mais rapidamente possível, os reportes em voo especiais e não de rotina transmitidos pelas aeronaves:
+a) Os órgãos dos serviços de tráfego aéreo devem transmitir, assim que possível, reportes aéreos especiais e não rotineiros:
 
 1) Às outras aeronaves interessadas;
 
-2) Ao centro de observação meteorológica aeronáutica (MWO) associado, em conformidade com o apêndice 5, ponto 3; e
+2) Ao centro de observação meteorológica (MWO) associado, em conformidade com o apêndice 5, parte A, ponto 3; e
 
-3) Aos outros órgãos dos serviços de tráfego aéreo interessados;
+3) Aos outros órgãos dos serviços de tráfego aéreo em causa.
 
-b) As transmissões para a aeronave devem ser repetidas numa frequência e manter-se durante um período de tempo que deve ser fixado pelo órgão dos serviços de tráfego aéreo competente.
+b) Ao receberem reportes aéreos especiais por comunicações voz sobre uma ação de travagem que não correspondam ao relatório sobre o estado da pista, os órgãos dos serviços de tráfego aéreo devem transmiti-los sem demora ao operador de aeródromo competente.
+
+c) As transmissões para a aeronave devem ser repetidas com uma frequência e mantidas durante um período a estipular pelo órgão competente dos serviços de tráfego aéreo.

@@ -68,7 +68,7 @@ a) Um plano de voo deve incluir todas as informações que sejam consideradas pe
 
 11) Aeródromo(s) ou local(is) de operação alternativo(s);
 
-12) Autonomia de combustível;
+12) Autonomia de combustível/energia;
 
 13) Número total de pessoas a bordo;
 
@@ -86,7 +86,7 @@ b) Os operadores de aeronaves, os originadores dos planos de voo e os órgãos d
 
 2) Quaisquer restrições identificadas nas publicações de informação aeronáutica (AIP) pertinentes.
 
-c) Os operadores de aeronaves, ou os agentes que atuam em seu nome, que pretendam operar no espaço aéreo do céu único europeu para uma parte ou a totalidade da rota segundo as IFR devem inserir o indicador adequado para o equipamento da aeronave disponível a bordo e as suas capacidades em conformidade com o Regulamento de Execução (UE) 2023/1770 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0003)) no item pertinente do plano de voo, conforme exigido na secção SERA.4005, alínea a), ponto 4).
+c) Os operadores de aeronaves, ou os agentes que atuam em seu nome, que pretendam operar no espaço aéreo do céu único europeu para uma parte ou a totalidade da rota segundo as IFR devem inserir o indicador adequado para o equipamento da aeronave disponível a bordo e as suas capacidades em conformidade com o Regulamento de Execução (UE) 2023/1770 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0003)) no item pertinente do plano de voo, conforme exigido na secção SERA.4005, alínea a), ponto 4).
 
 d) Os operadores de aeronaves não equipadas em conformidade com o Regulamento de Execução (UE) 2023/1770 que pretendam operar no espaço aéreo do céu único europeu devem inserir o indicador adequado para o equipamento de aeronaves disponível a bordo e as suas capacidades, bem como eventuais isenções, nos itens pertinentes do plano de voo, de acordo com as secções SERA.4005, alínea a), ponto 4), e SERA.4005, alínea a), ponto 15), respetivamente. A pedido da autoridade competente ou se for considerado necessário pela pessoa que apresenta o plano de voo, este deve ainda conter informações, conforme aplicável, sobre todos os outros itens.
 
@@ -122,7 +122,7 @@ a) Todas as alterações de um plano de voo apresentado para um voo IFR, ou para
 
 2) Durante o voo, sob reserva do disposto na secção SERA.8020, alínea b), ao órgão de serviços de tráfego aéreo competente.
 
-b) Em caso de atraso de 30 minutos para além da hora estimada de saída dos calços para um voo controlado ou de um atraso de uma hora para um voo não controlado para o qual tenha sido apresentado um plano de voo, o plano de voo deve ser alterado, ou será apresentado um novo plano de voo, e o plano de voo anterior será cancelado, consoante o que for aplicável. Para qualquer voo operado segundo as IFR, os atrasos superiores a 15 minutos devem ser comunicados ao gestor da rede.
+b) Se as informações fornecidas antes da partida sobre a autonomia de combustível ou de energia ou sobre o número total de pessoas transportadas a bordo estiverem incorretas no momento da partida, esse facto constitui uma alteração significativa ao plano de voo e, como tal, deve ser reportado.
 
 c) Em caso de alteração do equipamento da aeronave e do seu estado de capacidade para um voo, os operadores de aeronaves, ou os agentes que atuam em seu nome, devem enviar uma mensagem de modificação ao gestor da rede ou aos gabinetes de informação dos serviços de tráfego aéreo com o indicador adequado inserido no item pertinente do formulário de plano de voo.
 

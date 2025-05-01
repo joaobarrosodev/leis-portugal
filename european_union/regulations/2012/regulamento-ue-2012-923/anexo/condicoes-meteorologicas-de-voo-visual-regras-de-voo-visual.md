@@ -2,18 +2,18 @@
 
 Os mínimos VMC relativos à visibilidade e distância das nuvens constam do quadro S5-1.
 
-| *Quadro S5-1* [(^*1^)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0004) |  |  |  |
+| *Quadro S5-1* [(^*1^)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0004) |  |  |  |
 | --- | --- | --- | --- |
 | Banda de altitude | Classe de espaço aéreo | Visibilidade de voo | Distância das nuvens |
-| Igual ou acima de 3 050 m (10 000 pés) AMSL | A [(^*2^)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0005) B C D E F G | 8 km | 1 500 m na horizontal 300 m (1 000 pés) na vertical |
-| Abaixo de 3 050 m (10 000 pés) AMSL e acima de 900 m (3 000 pés) AMSL ou acima de 300 m (1 000 pés) acima do solo, conforme o valor que for superior | A [(^*2^)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0005) B C D E F G | 5 km | 1 500 m na horizontal 300 m (1 000 pés) na vertical |
-| Igual ou abaixo de 900 m (3 000 pés) AMSL ou 300 m (1 000 pés) acima do solo, conforme o valor que for superior | A [(^*2^)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0005) B C D E | 5 km | 1 500 m na horizontal 300 m (1 000 pés) na vertical |
-| F G | 5 km [(^*3^)](http://publications.europa.eu/resource/cellar/00489c56-087c-11ef-a251-01aa75ed71a1.0019.02/DOC_2#E0006) | Sem nuvens e com contacto visual com a superfície |  |
+| Igual ou acima de 3 050 m (10 000 pés) AMSL | A [(^*2^)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0005) B C D E F G | 8 km | 1 500 m na horizontal 300 m (1 000 pés) na vertical |
+| Abaixo de 3 050 m (10 000 pés) AMSL e acima de 900 m (3 000 pés) AMSL ou acima de 300 m (1 000 pés) acima do solo, conforme o valor que for superior | A [(^*2^)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0005) B C D E F G | 5 km | 1 500 m na horizontal 300 m (1 000 pés) na vertical |
+| Igual ou abaixo de 900 m (3 000 pés) AMSL ou 300 m (1 000 pés) acima do solo, conforme o valor que for superior | A [(^*2^)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0005) B C D E | 5 km | 1 500 m na horizontal 300 m (1 000 pés) na vertical |
+| F G | 5 km [(^*3^)](http://publications.europa.eu/resource/cellar/808ba627-3b55-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0006) | Sem nuvens e com contacto visual com a superfície |  |
 | (^*1^) Quando a altura da altitude de transição for inferior a 3 050 m (10 000 pés) AMSL, deve usar-se o nível de voo (FL) 100 em vez de 10 000 pés. (^*2^) Os mínimos VMC no espaço aéreo da classe A servem para orientação dos pilotos e não implicam a aceitação de voos VFR no espaço aéreo da classe A. (^*3^) Se prescrito pela autoridade competente: a) Podem ser autorizadas visibilidades de voo reduzidas para não menos de 1 500 m no caso dos voos realizados: 1) A velocidades de 140 nós IAS, ou inferiores, de modo a permitir obter uma visão adequada do restante tráfego e dos eventuais obstáculos a tempo de evitar a colisão; ou 2) Quando a probabilidade de encontrar outro tráfego é normalmente baixa, por exemplo, nas áreas de reduzido volume de tráfego e em caso do trabalho aéreo a níveis baixos. [**►M2**](http://publications.europa.eu/resource/celex/32016R1185) b) Os helicópteros podem ser autorizados a operar com uma visibilidade de voo inferior a 1 500 m, mas não menos de 800 m, se manobrados a uma velocidade que possibilite uma oportunidade adequada para observar outro tráfego ou quaisquer obstáculos a tempo de evitar a colisão. **◄** |  |  |  |
 
 a) Com exceção das operações de voo VFR especiais, os voos VFR devem ser realizados de modo a que a aeronave voe em condições de visibilidade e de distância das nuvens iguais ou superiores às especificadas no quadro S5-1;
 
-b) Salvo autorização dos serviços de controlo de tráfego aéreo, as aeronaves que efetuam voos VFR não devem realizar descolagens nem aterragens num aeródromo situado numa zona de controlo, nem entrar numa zona de tráfego ou circuito de tráfego de um aeródromo se as condições meteorológicas nesse aeródromo forem inferiores aos seguintes mínimos:
+b) [**►M10**](http://publications.europa.eu/resource/celex/32024R0404) Salvo autorização dos serviços de controlo de tráfego aéreo, as aeronaves que efetuam voos VFR não devem realizar descolagens nem aterragens num aeródromo situado numa zona de controlo, nem entrar numa zona de tráfego ou circuito de tráfego de um aeródromo se as condições meteorológicas registadas nesse aeródromo forem inferiores aos seguintes mínimos:**◄**
 
 1) Teto de nuvens inferior a 450 m (1 500 pés); ou
 
@@ -89,11 +89,11 @@ b) pelo piloto:
 
 3) voar a uma velocidade de 140 nós IAS, ou inferior, de modo a possibilitar a oportunidade adequada para observar outro tráfego ou quaisquer obstáculos, a tempo de evitar a colisão; e
 
-c) um órgão de controlo de tráfego aéreo não deve conceder uma autorização VFR especial a uma aeronave para descolar ou aterrar num aeródromo situado numa zona de controlo, nem para entrar numa zona de tráfego de aeródromo ou circuito de tráfego de um aeródromo se as condições meteorológicas reportadas relativamente a esse aeródromo forem inferiores aos seguintes mínimos:
+c) O órgão de controlo de tráfego aéreo não deve conceder uma autorização de voo VFR especial a uma aeronave para descolar ou aterrar num aeródromo situado numa zona de controlo, nem para entrar num circuito de tráfego de aeródromo inserido numa zona de controlo, se as condições meteorológicas reportadas relativamente a esse aeródromo forem inferiores aos seguintes mínimos:
 
-1) visibilidade no solo inferior a 1 500 metros ou, no caso dos helicópteros, inferior a 800 metros;
+1) Visibilidade no solo inferior a 1 500 metros ou, no caso dos helicópteros, inferior a 800 metros;
 
-2) teto de nuvens inferior a 180 m (600 pés).
+2) Teto de nuvens inferior a 180 m (600 pés).
 
 As aeronaves devem dispor dos instrumentos adequados e do equipamento de navegação necessário para a rota prevista, em conformidade com a legislação aplicável às operações aéreas;
 
