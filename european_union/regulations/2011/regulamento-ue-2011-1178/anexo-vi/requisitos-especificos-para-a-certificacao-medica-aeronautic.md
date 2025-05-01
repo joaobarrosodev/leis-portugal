@@ -146,7 +146,7 @@ c) Para os efeitos especificados na alínea b), as seguintes pessoas devem ter a
 
 d) As autoridades de licenciamento, os EMA e os CMA referidos na alínea c) devem, de cada vez e imediatamente após terem examinado um requerente ou um titular de um certificado médico de classe 1, introduzir os dados referidos na alínea b) no EAMR, ou atualizá-los, se necessário.
 
-e) Se os dados forem dados pessoais, tal como definido na alínea a) do artigo 2.o do Regulamento (CE) n.o 45/2001 ([^8^](http://publications.europa.eu/resource/cellar/ca1f805c-35da-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0023)), as autoridades de licenciamento, os EMA e os CMA devem, sempre que introduzem ou atualizam os dados, informar previamente o requerente ou o titular do certificado de classe 1.
+e) Se os dados forem dados pessoais, tal como definido na alínea a) do artigo 2.o do Regulamento (CE) n.o 45/2001 ([^8^](http://publications.europa.eu/resource/cellar/0eb10746-722e-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0023)), as autoridades de licenciamento, os EMA e os CMA devem, sempre que introduzem ou atualizam os dados, informar previamente o requerente ou o titular do certificado de classe 1.
 
 f) A agência deve garantir a integridade e a segurança do EAMR e das informações aí contidas mediante infraestruturas informáticas adequadas. Deve estabelecer e aplicar, em consulta com as autoridades nacionais competentes, os protocolos e as medidas tecnológicas necessárias para assegurar que qualquer acesso ao EAMR e às informações aí contidas é legítimo e seguro.
 
@@ -184,7 +184,7 @@ a) Se um AME ou AeMC exercer a sua atividade em mais do que um Estado-Membro, a 
 
 b) No caso referido na alínea a), a autoridade competente do(s) outro(s) Estado(s)-Membro(s) onde o AME ou o AeMC exercem a sua atividade deve partilhar todas as informações relevantes para a supervisão do AME ou do AeMC com a autoridade competente que certifica o AME ou o AeMC.
 
-a) [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) A autoridade competente deve limitar, suspender ou revogar um certificado de AME nas seguintes circunstâncias:**◄**
+a) [**►M19**](http://publications.europa.eu/resource/celex/32024R2076) A autoridade competente deve limitar, suspender ou revogar um certificado de AME nas seguintes circunstâncias:**◄**
 
 1. O AME não cumpre os requisitos aplicáveis;
 
@@ -196,13 +196,13 @@ a) [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) A autor
 
 5. Ocultação de factos que devem constar do requerimento ou de dados relativos a um titular de um certificado médico ou apresentação à autoridade competente de declarações falsas ou fraudulentas ou de adulterações;
 
-6. Não correção das constatações de auditorias ao consultório do AME; [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) —————**◄**
+6. Não correção das constatações de auditorias ao consultório do AME; [**►M19**](http://publications.europa.eu/resource/celex/32024R2076) —————**◄**
 
 7. A pedido do AME certificado; e
 
 8. Qualquer contexto operacional do AME que possa ter um impacto negativo direto ou indireto na segurança do voo.
 
-b) [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) O certificado de um AME é considerado inválido em qualquer das seguintes circunstâncias e a autoridade competente deve revogá-lo imediatamente:**◄**
+b) [**►M19**](http://publications.europa.eu/resource/celex/32024R2076) O certificado de um AME é considerado inválido em qualquer das seguintes circunstâncias e a autoridade competente deve revogá-lo imediatamente:**◄**
 
 1. Cancelamento da licença médica para exercer a medicina; ou
 

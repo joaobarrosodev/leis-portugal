@@ -18,6 +18,10 @@ Para efeitos do presente regulamento, entende-se por:
 
 8) «Relatório de conversão» – um relatório com base no qual uma licença pode ser convertida numa licença Parte FCL;
 
+8-A) «aeronave de asas rotativas» – uma aeronave movida a motor, mais pesada do que o ar, que depende principalmente, para a sua sustentação em voo, da elevação gerada por até dois rotores;
+
+8-B) «aeronave com capacidades de descolagem e aterragem vertical (VTOL) — VCA» – uma aeronave mais pesada do que o ar, com motor, à exceção de um avião ou de uma aeronave de asas rotativas, capaz de descolagem e aterragem vertical mediante unidades de sustentação e tração utilizadas para proporcionar sustentação durante a descolagem e a aterragem;
+
 8-C) «Avião SEP» – um avião monomotor e monopiloto para o qual não é exigida qualificação de tipo e cuja unidade de propulsão monocêntrica é operada por um comando de tração único e conduzida por um dos seguintes tipos de motor: a) Um motor de pistão; b) Um sistema motorizado elétrico que, se especificado na sequência do processo de certificação em conformidade com o Regulamento (UE) n.º 748/2012, pode ser constituído por mais do que um motor elétrico; c) Um sistema motorizado híbrido constituído por motores de pistão e elétricos, se assim especificado na sequência do processo de certificação em conformidade com o Regulamento (UE) n.º 748/2012;
 
 8-D) «Helicóptero SEP» – um helicóptero monomotor e monopiloto movido por um motor de pistão;
@@ -36,7 +40,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 18) «Especificações de certificação (CS)» – normas técnicas adotadas pela Agência, que estabelecem os meios que podem ser utilizados por uma organização para fins de certificação;
 
-19) «Instrutor de voo (FI)» – um instrutor com privilégios para ministrar formação a bordo de uma aeronave, de acordo com o anexo I, subparte J (parte FCL) do presente regulamento, subparte FI do anexo III (Parte BFCL) do Regulamento (UE) 2018/395 ([^1^](http://publications.europa.eu/resource/cellar/ca1f805c-35da-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0001)), ou subparte FI do anexo III (Parte SFCL) do Regulamento de Execução (UE) 2018/1976 ([^2^](http://publications.europa.eu/resource/cellar/ca1f805c-35da-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0002));
+19) «Instrutor de voo (FI)» – um instrutor com privilégios para ministrar formação a bordo de uma aeronave, de acordo com o anexo I, subparte J (parte FCL) do presente regulamento, subparte FI do anexo III (Parte BFCL) do Regulamento (UE) 2018/395 ([^1^](http://publications.europa.eu/resource/cellar/0eb10746-722e-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0001)), ou subparte FI do anexo III (Parte SFCL) do Regulamento de Execução (UE) 2018/1976 ([^2^](http://publications.europa.eu/resource/cellar/0eb10746-722e-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 20) «Dispositivo de treino de simulação de voo (FSTD)» – um dispositivo de treino que seja: a) No caso das aeronaves, um simulador de voo integral (FFS), um dispositivo de treino de voo (FTD), um dispositivo de treino de procedimentos de voo e navegação (FNPT) ou um dispositivo de treino básico de instrumentos (BITD); b) No caso dos helicópteros, um simulador de voo integral (FFS), um dispositivo de treino de voo (FTD) ou um dispositivo de treino de procedimentos de voo e navegação (FNPT);
 

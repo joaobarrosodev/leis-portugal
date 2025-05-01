@@ -180,7 +180,7 @@ b) Adicionalmente, para um certificado FI(A):
 
 1. Ser titular de pelo menos uma CPL(A); ou
 
-2. [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) Ser titular de, pelo menos, uma PPL (A) ou uma MPL com privilégios PPL adicionais em conformidade com a secção FCL.405.A, alínea b), ponto 1), e ter cumprido as seguintes condições:**◄**
+2. [**►M19**](http://publications.europa.eu/resource/celex/32024R2076) Ser titular de, pelo menos, uma PPL (A) ou uma MPL com privilégios PPL adicionais em conformidade com a secção FCL.405.A, alínea b), ponto 1), e ter cumprido as seguintes condições:**◄**
 
 i) exceto no caso de um FI(A) que apenas ministre formação para LAPL(A), ter passado o exame de conhecimentos teóricos para CPL, que pode ser realizado sem frequência de um curso de formação de conhecimentos teóricos para CPL, e que nesse caso não é válido para nenhum dos seguintes:
 
@@ -286,7 +286,7 @@ b) TRI para aviões e para aeronaves de descolagem vertical — TRI(A) e TRI(PL)
 
 2. Completado as partes pertinentes da formação técnica e da instrução de voo do curso TRI aplicável;
 
-3. [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) Os privilégios dos TRI devem ser alargados a outras variantes, desde que cumpram o disposto na secção FCL.710 nessas outras variantes e, se aplicável, os elementos estabelecidos nos dados de adequação operacional estabelecidos em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012 para essas variantes.**◄**
+3. Passado as secções pertinentes da avaliação de competência, em conformidade com o disposto na secção FCL.935, demonstrando a um FIE ou a um TRE qualificados em conformidade com a subparte K do presente anexo a sua aptidão para ministrar instrução a um piloto ao nível exigido para a emissão de uma qualificação de tipo, incluindo instrução sobre os procedimentos antes e após o voo e instrução teórica.
 
 c) TRI para helicópteros — TRI(H).
 
@@ -296,7 +296,7 @@ i) completado as partes pertinentes da formação técnica e da instrução de v
 
 ii) efetuado nos 12 meses anteriores ao requerimento pelo menos 10 horas no tipo de helicóptero aplicável, das quais um máximo de 5 horas pode ser obtido num FFS ou num FTD 2/3; e
 
-iii) [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) Os privilégios dos TRI devem ser alargados a outras variantes, desde que cumpram o disposto na secção FCL.710 nessas outras variantes e, se aplicável, os elementos estabelecidos nos dados de adequação operacional estabelecidos em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012 para essas variantes.**◄**
+iii) passado as secções pertinentes da avaliação de competência, em conformidade com o disposto na secção FCL.935, demonstrando a um FIE ou a um TRE qualificados em conformidade com a subparte K do presente anexo a sua aptidão para ministrar instrução a um piloto ao nível exigido para a emissão de uma qualificação de tipo, incluindo instrução sobre os procedimentos antes e após o voo e instrução teórica.
 
 2. A fim de alargar os privilégios de uma TRI(H) a operações multipiloto no mesmo tipo de helicópteros monopiloto, o titular deve ter pelo menos 350 horas de voo como piloto em operações multipiloto em qualquer categoria de aeronave ou ter pelo menos 100 horas de voo como piloto em operações multipiloto no tipo específico nos últimos dois anos.
 
@@ -408,7 +408,7 @@ ii) formação de refrescamento de conhecimentos de instrutor como TRI numa ATO,
 
 3. Se os requerentes forem titulares de um certificado em mais do que um tipo de aeronave da mesma categoria, a avaliação de competência levada a cabo num desses tipos permitirá revalidar o certificado TRI para os outros tipos de que são titulares na mesma categoria de aeronave, salvo especificação em contrário nos OSD.
 
-a) Os privilégios de um CRI habilitam-no a dar instrução para: [▼M3](http://publications.europa.eu/resource/celex/32014R0245) 1. A emissão, revalidação ou renovação de qualificações de classe ou de tipo para aviões monopiloto, à exceção dos aviões monopiloto complexos e de alta *performance*, quando o requerente procurar obter privilégios para realizar operações monopiloto; [▼M18](http://publications.europa.eu/resource/celex/32024R2076) 2. Uma qualificação de reboque ou de voo acrobático para a categoria de avião, desde que o CRI seja titular da qualificação pertinente e tenha demonstrado capacidade para dar instrução para essa qualificação a um FI certificado em conformidade com o preceituado em FCL.905.FI, alínea j); [▼M4](http://publications.europa.eu/resource/celex/32015R0445) 3. A extensão dos privilégios da LAPL(A) a outra classe ou variante de avião. [▼B](http://publications.europa.eu/resource/celex/32011R1178)
+a) Os privilégios de um CRI habilitam-no a dar instrução para: [▼M3](http://publications.europa.eu/resource/celex/32014R0245) 1. A emissão, revalidação ou renovação de qualificações de classe ou de tipo para aviões monopiloto, à exceção dos aviões monopiloto complexos e de alta *performance*, quando o requerente procurar obter privilégios para realizar operações monopiloto; [▼M19](http://publications.europa.eu/resource/celex/32024R2076) 2. Uma qualificação de reboque ou de voo acrobático para a categoria de avião, desde que o CRI seja titular da qualificação pertinente e tenha demonstrado capacidade para dar instrução para essa qualificação a um FI certificado em conformidade com o preceituado em FCL.905.FI, alínea j); [▼M4](http://publications.europa.eu/resource/celex/32015R0445) 3. A extensão dos privilégios da LAPL(A) a outra classe ou variante de avião. [▼B](http://publications.europa.eu/resource/celex/32011R1178)
 
 b) Os privilégios de um CRI estão limitados à classe ou ao tipo de avião em que a avaliação de competência de instrutor foi realizada. Os privilégios de um CRI serão alargados a outras classes e tipos quando o CRI tiver realizado, nos últimos 12 meses: 1. 15 horas de voo como PIC em aviões da classe ou do tipo de avião aplicável; 2. um voo de treino efectuado no lugar de piloto do lado direito sob a supervisão de outro CRI ou FI qualificado para essa classe ou esse tipo que ocupa o outro lugar de piloto.
 
@@ -452,7 +452,7 @@ c) Renovação
 
 a) Os privilégios dos IRI habilitam-nos a ministrar instrução para a emissão, revalidação e renovação de uma BIR e de uma IR na categoria de aeronave adequada.
 
-b) Requisitos específicos para o curso MPL. Para ministrar instrução sobre a fase básica da formação num curso MPL, o IRI(A) deve: 1. Possuir uma IR para aviões multipiloto; e 2. Ter realizado pelo menos 1 500 horas de voo em operações de tripulação múltipla. [▼M18](http://publications.europa.eu/resource/celex/32024R2076) 3. No caso de um IRI já certificado para dar instrução em cursos integrados ATP(A) ou CPL(A)/IR, o requisito da secção FCL.905.IRI, alínea b), ponto 2), pode ser substituído pela realização do curso previsto em FCL.905.FI, alínea k), ponto 3).
+b) Requisitos específicos para o curso MPL. Para ministrar instrução sobre a fase básica da formação num curso MPL, o IRI(A) deve: 1. Possuir uma IR para aviões multipiloto; e 2. Ter realizado pelo menos 1 500 horas de voo em operações de tripulação múltipla. [▼M19](http://publications.europa.eu/resource/celex/32024R2076) 3. No caso de um IRI já certificado para dar instrução em cursos integrados ATP(A) ou CPL(A)/IR, o requisito da secção FCL.905.IRI, alínea b), ponto 2), pode ser substituído pela realização do curso previsto em FCL.905.FI, alínea k), ponto 3).
 
 Os requerentes de um certificado IRI devem:
 

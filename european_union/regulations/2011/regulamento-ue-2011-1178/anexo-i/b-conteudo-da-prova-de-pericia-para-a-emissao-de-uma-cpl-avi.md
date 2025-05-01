@@ -32,7 +32,7 @@ descolagem e aproximação ± 5 nós
 
 todos os outros regimes de voo ± 10 nós
 
-5. [**►M18**](http://publications.europa.eu/resource/celex/32024R2076) Os elementos da secção 2, alíneas c) e e), subalínea iv), da secção 3, alínea g), e a totalidade das secções 5 e 6 podem ser executados num FNPT II ou num FFS. O examinador pode decidir não executar o ponto 6, alínea d).**◄**
+5. [**►M19**](http://publications.europa.eu/resource/celex/32024R2076) Os elementos da secção 2, alíneas c) e e), subalínea iv), da secção 3, alínea g), e a totalidade das secções 5 e 6 podem ser executados num FNPT II ou num FFS. O examinador pode decidir não executar o ponto 6, alínea d).**◄**
 
 | SECÇÃO 1 — OPERAÇÕES ANTES DO VOO E SAÍDA |  |
 | --- | --- |
@@ -57,9 +57,9 @@ todos os outros regimes de voo ± 10 nós
 | d | Ajuste de altímetros. Coordenação com o ATC – cumprimento, procedimentos de radiotelefonia |
 | e | Monitorização da progressão do voo, registo no plano de voo, consumo de combustível, avaliação de erro de rota e correcções à rota |
 | f | Observação das condições atmosféricas, avaliação das tendências, planeamento de diversão |
-| [▼M18](http://publications.europa.eu/resource/celex/32024R2076) |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32024R2076) |  |
 | g | Organização das rotas, posicionamento (NDB, VOR ou encaminhamento entre pontos de passagem), identificação das instalações (voo por instrumentos) |
-| [▼M18](http://publications.europa.eu/resource/celex/32024R2076) |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32024R2076) |  |
 | h | Execução do plano de diversão para um aeródromo alternativo (voo visual) |
 | [▼B](http://publications.europa.eu/resource/celex/32011R1178) |  |
 | SECÇÃO 4 — PROCEDIMENTOS DE APROXIMAÇÃO E DE ATERRAGEM |  |
@@ -83,7 +83,7 @@ todos os outros regimes de voo ± 10 nós
 | a | Falha de motor simulada durante a descolagem (a uma altitude segura, excepto quando realizada num FFS) |
 | b | Aproximação assimétrica com «borrego» |
 | c | Aproximação assimétrica e aterragem com paragem total |
-| [▼M18](http://publications.europa.eu/resource/celex/32024R2076) |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32024R2076) |  |
 | d | Paragem e rearranque do motor (se selecionado pelo examinador) |
 | [▼B](http://publications.europa.eu/resource/celex/32011R1178) |  |
 | e | Coordenação com o ATC – cumprimento, procedimentos R/T, perícia de voo |

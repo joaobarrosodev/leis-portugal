@@ -1,6 +1,6 @@
 #### CERTIFICADO DE CENTRO DE MEDICINA AERONÁUTICA
 
-Nos termos do Regulamento (UE) n.º 1178/2011 da Comissão e do Regulamento (UE) 2015/340 ([^10^](http://publications.europa.eu/resource/cellar/ca1f805c-35da-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0026)) e tendo em conta as condições abaixo especificadas, a [autoridade competente] certifica
+Nos termos do Regulamento (UE) n.º 1178/2011 da Comissão e do Regulamento (UE) 2015/340 ([^10^](http://publications.europa.eu/resource/cellar/0eb10746-722e-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0026)) e tendo em conta as condições abaixo especificadas, a [autoridade competente] certifica
 
 como centro de medicina aeronáutica, nos termos da Parte ORA, com os privilégios e o âmbito de atividades que constam dos termos de certificação anexos.
 

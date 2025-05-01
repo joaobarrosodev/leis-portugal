@@ -2,6 +2,34 @@
 
 Os certificados de tripulante de cabina emitidos pelos Estados-Membros, em conformidade com a Parte CC, devem satisfazer as seguintes especificações:
 
+1. CERTIFICADO DE TRIPULANTE DE CABINA
+
+Emitido de acordo com a Parte CC
+
+2. Número de referência:
+
+3. País de emissão:
+
+4. Nome completo do titular:
+
+5. Data e local de nascimento:
+
+6. Nacionalidade:
+
+7. Assinatura do titular:
+
+8. Autoridade competente:
+
+9. Organismo emissor (selo, carimbo ou logótipo oficial)
+
+10. Assinatura do funcionário responsável pela emissão
+
+11. Data de emissão:
+
+12. O titular só pode exercer os privilégios de tripulante de cabina em aeronaves envolvidas em operações de transporte aéreo comercial se cumprir todos os requisitos definidos na Parte CC no que respeita à aptidão contínua e à validade das qualificações de tipo de aeronave.
+
+Formulário 142 da AESA, edição 1
+
 Instruções:
 
 a) O certificado de tripulante de cabina deve incluir todos as rubricas especificadas no formulário 142 da AESA, de acordo com as rubricas 1 a 12 infra.
