@@ -36,6 +36,10 @@ p) A manutenção de espaços, instalações e equipamentos técnicos dos MMP;
 
 q) A promoção da associação e participação de mecenas institucionais, a cooperação com outros agentes económicos e sociais e do maior envolvimento dos setores do turismo, da ciência e da educação na vida cultural das instituições;
 
-r) A garantia da salvaguarda, gestão e atualização do inventário fotográfico dos bens culturais, bem como o seu acesso público, através do Arquivo de Documentação Fotográfica.
+r) A garantia da salvaguarda, gestão e atualização do inventário fotográfico dos bens culturais, bem como o seu acesso público, através do Arquivo de Documentação Fotográfica;
+
+s) Efetuar a gestão e disponibilizar o acervo de objetos relativos a factos históricos da Secretaria-Geral do Governo.
 
 2 - As orientações setoriais, as obrigações, os objetivos, as metas qualitativas e quantitativas e a sua calendarização, bem como os meios e instrumentos para a sua prossecução constam de contrato-programa a celebrar com a Museus e Monumentos de Portugal, E. P. E.
+
+> Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 62/2025 - Diário da República n.º 67/2025, Série I de 2025-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2025-913816379), em vigor a partir de 2025-05-01, produz efeitos a partir de 2024-11-01
