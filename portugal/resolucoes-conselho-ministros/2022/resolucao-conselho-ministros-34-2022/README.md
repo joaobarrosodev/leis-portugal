@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-03-25 | Resolução do Conselho de Ministros n.º 34/2022 |
+| 2025-05-03 | leis-portugal (ato por identificar) |
