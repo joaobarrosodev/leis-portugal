@@ -14,7 +14,7 @@ e) Auxiliares de secretário;
 
 f) Assistentes.
 
-2 - No início de cada legislatura os grupos parlamentares e representações parlamentares indicam aos serviços da Assembleia Legislativa o quadro de pessoal de apoio, com a indicação das categorias e vencimentos, sem prejuízo de ser alterado no início de cada sessão legislativa.
+2 - No início de cada legislatura, os grupos e representações parlamentares remetem aos serviços da Assembleia Legislativa o quadro de pessoal de apoio, com a indicação das categorias e vencimentos, sem prejuízo de ser alterado no início de cada ano civil ou, a todo o tempo, por despacho da direção do respetivo grupo ou representação parlamentar.
 
 3 - O pessoal nomeado nos termos do n.º 1 não pode auferir, a título de remuneração base acrescida de eventuais complementos ou suplementos, um valor mensal ilíquido superior ao de Deputado em exercício de funções.
 
@@ -40,6 +40,8 @@ e) Grupo parlamentar com mais de 28 Deputados: 35 x 14 x RMMG na RAA + 17,5 x RM
 
 9 - O pessoal dos grupos e representações parlamentares que não esteja vinculado à função pública é obrigatoriamente inscrito no regime geral de segurança social.
 
-10 - O processamento das despesas com remunerações certas e permanentes e com as deslocações do pessoal dos gabinetes dos grupos ou representações parlamentares, é da responsabilidade dos serviços da Assembleia Legislativa.
+10 - O processamento das despesas com remunerações certas e permanentes e com as deslocações do pessoal dos gabinetes dos grupos ou representações parlamentares é da responsabilidade dos serviços da Assembleia Legislativa.
 
 11 - Para efeitos do número anterior apenas são consideradas as deslocações realizadas no âmbito de trabalhos parlamentares, nomeadamente das reuniões do Plenário, das comissões, dos grupos parlamentares ou das jornadas parlamentares.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 16/2025/A - Diário da República n.º 87/2025, Série I de 2025-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2025-917107827), em vigor a partir de 2025-05-08
