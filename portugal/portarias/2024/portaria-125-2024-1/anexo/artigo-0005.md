@@ -10,4 +10,6 @@
 
 5 - Os avisos para apresentação de candidaturas definem e estabelecem, sempre que aplicável, as regras relativas a auxílios de Estado, que devem ser integralmente cumpridas pelas candidaturas, pelos respetivos beneficiários e pelas operações, as quais podem ser mais restritivas do que o previsto no presente Regulamento, designadamente ao nível da elegibilidade de beneficiários, tipologia de operações, despesas elegíveis e taxas máximas de financiamento.
 
-6 - As candidaturas são apresentadas individualmente, nos termos a definir em aviso para apresentação de candidaturas.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 208/2025/1 - Diário da República n.º 88/2025, Série I de 2025-05-08](https://diariodarepublica.pt/dr/detalhe/portaria/208-2025-917272307), em vigor a partir de 2025-05-09

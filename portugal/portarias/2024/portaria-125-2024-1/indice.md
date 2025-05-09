@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento Específico da Área Temática Ação Climática e Sustentabilidade
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
