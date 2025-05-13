@@ -1,8 +1,8 @@
 ###### Artigo 11.º — Circulação dentro das zonas infetadas, dentro das zonas-tampão e a partir das zonas-tampão para as respetivas zonas infetadas, de vegetais especificados que tenham sido cultivados durante uma parte do seu ciclo de vida numa zona demarcada
 
-1 - A circulação dentro das zonas infetadas, dentro das zonas-tampão e a partir das zonas-tampão para as respetivas zonas infetadas, de vegetais especificados suscetíveis à subespécie da bactéria detetada na zona demarcada que tenham sido cultivados durante, pelo menos, uma parte do seu ciclo de vida numa área demarcada só pode ser autorizada se estiverem preenchidas todas as seguintes condições:
+1 - A circulação dentro das zonas infetadas, dentro das zonas-tampão e a partir das zonas-tampão para as respetivas zonas infetadas, de vegetais especificados suscetíveis à subespécie da bactéria detetada na zona demarcada que tenham sido cultivados durante, pelo menos, uma parte do seu ciclo de vida numa área demarcada só pode ser autorizada se estiverem as seguintes condições cumulativas:
 
-a) Os vegetais especificados foram cultivados num local que pertence a um operador registado;
+a) Os vegetais especificados foram cultivados num local que pertence a um operador registado e, no caso de uma zona infetada, o local cumpre os requisitos da alínea a) do n.º 1 do artigo 7.º;
 
 b) Esse local é submetido a amostragem e análises anuais oficiais para detetar a presença da bactéria e os resultados da inspeção anual e da análise de uma amostra representativa confirmam a ausência da bactéria;
 
@@ -16,6 +16,8 @@ c) Os vegetais especificados são submetidos a tratamentos fitossanitários cont
 
 a) No caso de circularem apenas dentro das zonas infetadas, a indicação «Zona infetada - XYLEFA»;
 
-b) No caso de circularem dentro da zona-tampão, ou da zona-tampão para a zona infetada, a indicação «Zona-tampão e zona infetada - XYLEFA».
+b) No caso de circularem dentro da zona-tampão, ou da zona-tampão para a zona infetada, a indicação ‘Zona-tampão - XYLEFA’.
 
 5 - A autorização de circulação a que se refere este artigo não se aplica à comercialização na zona demarcada em feiras e mercados, onde é proibida a venda de qualquer vegetal, destinado a plantação, pertencente aos géneros e espécies especificadas suscetíveis à subespécie da bactéria em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 219/2025/1 - Diário da República n.º 90/2025, Série I de 2025-05-12](https://diariodarepublica.pt/dr/detalhe/portaria/219-2025-917593156), em vigor a partir de 2025-05-13
