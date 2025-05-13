@@ -2,7 +2,7 @@
 
 1 - Os critérios de elegibilidade dos beneficiários são os seguintes:
 
-a) Estar legalmente constituído a 1 de janeiro de 2022;
+a) Estar legalmente constituído;
 
 b) Possuir um estabelecimento industrial legalmente constituído, em qualquer uma das regiões NUTS II;
 
@@ -33,3 +33,5 @@ n) Garantir o cumprimento do princípio do Não Prejudicar Significativamente (�
 o) Declarar que nos dois anos anteriores à candidatura não procedeu a uma relocalização para o estabelecimento em que o investimento objeto do auxílio deva realizar-se.
 
 2 - A confirmação das condições previstas nas alíneas a), c) e d) do número anterior faz-se através dos procedimentos automáticos do Balcão dos Fundos, sendo os restantes critérios e condições comprovados mediante apresentação de declaração de cumprimento, subscrita pelo beneficiário sob compromisso de honra.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 219-A/2025/1 - Diário da República n.º 90/2025, Suplemento, Série I de 2025-05-12](https://diariodarepublica.pt/dr/detalhe/portaria/219-a-2025-917598396), em vigor a partir de 2025-05-13

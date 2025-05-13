@@ -4,4 +4,6 @@
 
 2 - Os AAC podem definir condições específicas em função dos objetivos a alcançar.
 
-3 - A data-limite para o lançamento de AAC ao abrigo do presente Regulamento é 31 de dezembro de 2024.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 219-A/2025/1 - Diário da República n.º 90/2025, Suplemento, Série I de 2025-05-12](https://diariodarepublica.pt/dr/detalhe/portaria/219-a-2025-917598396), em vigor a partir de 2025-05-13
