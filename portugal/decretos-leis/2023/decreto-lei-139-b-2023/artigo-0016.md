@@ -1,10 +1,10 @@
 ###### Artigo 16.º — Contrato de trabalho em funções públicas a termo resolutivo
 
-1 - O contrato de trabalho em funções públicas a termo resolutivo produz efeitos a partir do 1.º dia útil seguinte ao da aceitação e tem a duração mínima de 30 dias e máxima até ao final do ano escolar, incluindo o período de férias.
+1 - O contrato de trabalho em funções públicas a termo resolutivo produz efeitos a partir do 1.º dia útil seguinte ao da aceitação, tendo o primeiro contrato de trabalho em funções públicas a termo resolutivo celebrado a duração mínima de dois anos escolares, incluindo o período de férias.
 
 2 - A sucessão de contratos de trabalho celebrados nos termos do número anterior com a mesma EPERP, na sequência de colocação obtida em um ou em diferentes grupos de recrutamento, não pode exceder o limite previsto no n.º 2 do artigo 42.º do Decreto-Lei n.º 32-A/2023, de 8 de maio.
 
-3 - A vigência dos contratos de trabalho a que se referem os números anteriores não pode exceder em cada ano escolar o dia 31 de agosto.
+3 - (Revogado.)
 
 4 - A renovação dos contratos de trabalho a termo resolutivo em horário anual e completo depende do preenchimento cumulativo dos seguintes requisitos:
 
@@ -33,3 +33,5 @@ c) Concordância expressa das partes.
 13 - Os modelos destinados à celebração do contrato e à renovação são aprovados pela DGAE e disponibilizados na respetiva aplicação informática.
 
 14 - A remuneração do pessoal docente em regime de contrato de trabalho a termo resolutivo é fixada nos termos do artigo 44.º do Decreto-Lei n.º 32-A/2023, de 8 de maio.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 78/2025 - Diário da República n.º 90/2025, Série I de 2025-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2025-917593145), em vigor a partir de 2025-05-13, produz efeitos a partir de 2025-09-01
