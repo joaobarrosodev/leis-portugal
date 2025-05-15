@@ -2,28 +2,22 @@
 
 (n.º 2 do artigo 2.º)
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966882.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966882.png" alt="A imagem não se encontra disponível." />
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966883.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966883.png" alt="A imagem não se encontra disponível." />
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966884.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966884.png" alt="A imagem não se encontra disponível." />
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966885.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966885.png" alt="A imagem não se encontra disponível." />
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966886.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966886.png" alt="A imagem não se encontra disponível." />
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966887.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966887.png" alt="A imagem não se encontra disponível." />
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966888.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966888.png" alt="A imagem não se encontra disponível." />
 
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224966776/224966889.png) |
-| --- |
+<img src="https://files.diariodarepublica.pt/images/224966776/224966889.png" alt="A imagem não se encontra disponível." />
 
-> Nota: [Artigo 2.º, Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438) Os valores correspondentes às posições remuneratórias dos trabalhadores das residências oficiais do Estado nos Serviços Periféricos Externos do Ministério dos Negócios Estrangeiros, no Brasil, são fixados, em euros, nos seguintes termos: Nível remuneratório 1 - (euro) 890,97 Nível remuneratório 2 - (euro) 977,21 Nível remuneratório 3 - (euro) 1 063,46 Nível remuneratório 4 - (euro) 1 149,70 Nível remuneratório 5 - (euro) 1 235,94 Nível remuneratório 6 - (euro) 1 322,19 Nível remuneratório 7 - (euro) 1 408,44 Nível remuneratório 8 - (euro) 1 494,69
+> Nota: [Artigo 2.º, Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438) Os valores correspondentes às posições remuneratórias de cada carreira e categoria dos trabalhadores recrutados para exercer funções nos SPE do MNE, no Brasil, constantes respetivamente, dos anexos ii e iii à presente portaria, são fixados em euros, nos termos dos anexos i e ii da Portaria n.º 221/2025/1, de 15 de maio, Diário da República n.º 93/2025, Série I
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438), em vigor a partir de 2025-05-15, produz efeitos a partir de 2025-01-01

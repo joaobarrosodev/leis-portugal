@@ -1,0 +1,1 @@
+O Ministro dos Negócios Estrangeiros, João Titterington Gomes Cravinho, em 23 de novembro de 2023. - O Ministro das Finanças, Fernando Medina Maciel Almeida Correia, em 21 de novembro de 2023. - A Secretária de Estado da Administração Pública, Inês Pacheco Ramires Ferreira, em 22 de novembro de 2023.

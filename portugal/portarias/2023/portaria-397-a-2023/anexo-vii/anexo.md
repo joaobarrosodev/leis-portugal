@@ -86,4 +86,6 @@
 | Venezuela (VE)... | 8,55 | EUR |
 | Zimbabwe (ZW)... | 7,89 | EUR |
 
-> Nota: [Artigo 3.º, Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438) O valor correspondente ao subsídio de refeição dos trabalhadores recrutados para exercer funções nos Serviços Periféricos Externos do Ministério dos Negócios Estrangeiros, no Brasil, é fixado em (euro) 6,95.
+> Nota: [Artigo 3.º, Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438) Os valores correspondentes ao abono para falhas e subsídio de refeição dos trabalhadores recrutados para exercer funções nos SPE do MNE, no Brasil, constantes respetivamente, dos anexos vi e vii à presente portaria, são fixados em euros, nos termos dos anexos iii e iv da Portaria n.º 221/2025/1, de 15 de maio, Diário da República n.º 93/2025, Série I
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438), em vigor a partir de 2025-05-16, produz efeitos a partir de 2025-01-01

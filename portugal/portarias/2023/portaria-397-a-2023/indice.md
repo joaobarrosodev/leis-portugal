@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Produção de efeitos](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Posições e níveis remuneratórios dos trabalhadores recrutados para exercer funções nos Serviços Periféricos Externos do Ministério dos Negócios Estrangeiros por categoria](anexo-i/anexo.md)
 
 [Anexo II — Tabelas remuneratórias dos trabalhadores recrutados para exercer funções nos Serviços Periféricos Externos do Ministério dos Negócios Estrangeiros](anexo-ii/anexo.md)
