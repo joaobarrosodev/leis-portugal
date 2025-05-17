@@ -15,3 +15,5 @@ c) A distância e o isolamento.
 4 - A reclassificação do posto deverá ser tida em conta na colocação seguinte do funcionário diplomático que nele preste serviço.
 
 5 - Por despacho conjunto dos Ministros dos Negócios Estrangeiros e das Finanças, sob proposta do conselho diplomático, será estabelecido um regime especial para ser aplicado aos postos considerados difíceis.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

@@ -7,3 +7,5 @@
 3 - Mediante despacho do Ministro dos Negócios Estrangeiros, contará igualmente como tendo sido prestado nos serviços externos, até ao limite de um ano, o tempo de serviço prestado no exercício de quaisquer funções em gabinetes de outros membros do Governo ou junto de outros órgãos de soberania.
 
 4 - Um funcionário não pode, porém, beneficiar cumulativamente das equiparações a tempo prestado nos serviços externos previstas nos números anteriores para além dos limites temporais ali fixados.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

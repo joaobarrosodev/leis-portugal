@@ -11,3 +11,5 @@
 5 - O desempenho de uma comissão de serviço por um funcionário diplomático que já esteja colocado num posto não se considera como uma nova colocação, contando-se o período de tempo de comissão como de permanência no posto de origem.
 
 6 - O tempo de serviço prestado num posto, nos termos do n.º 3, por um funcionário diplomático colocado nos serviços internos é contado, para os efeitos previstos no artigo 47.º, como de permanência nesse posto caso o funcionário venha a ser nele colocado no decurso da comissão de serviço.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

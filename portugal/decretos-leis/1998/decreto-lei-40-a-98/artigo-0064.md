@@ -17,3 +17,5 @@ e) As necessidades efectivas de representação dos postos onde os funcionários
 3 - Na fixação dos abonos dever-se-á ter em conta a necessidade de assegurar a estabilidade das condições de vida e a manutenção do poder de compra dos funcionários diplomáticos nos diferentes postos.
 
 4 - Por despacho conjunto dos Ministros dos Negócios Estrangeiros e das Finanças, sob proposta do secretário-geral, ouvido o conselho diplomático, poderão a qualquer momento ser corrigidos os montantes a abonar aos funcionários diplomáticos colocados nos serviços externos em virtude da ocorrência de circunstâncias que não tenha sido possível considerar na proposta anual a que se refere o n.º 1.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

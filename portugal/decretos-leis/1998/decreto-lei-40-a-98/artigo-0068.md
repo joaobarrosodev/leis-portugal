@@ -16,6 +16,8 @@ b) Para os cônjuges sobrevivos e filhos menores ou filhos maiores total ou parc
 
 6 - Quando houver lugar ao transporte dos bens pessoais dos funcionários diplomáticos e dos seus acompanhantes autorizados, o Ministério dos Negócios Estrangeiros assegura o respectivo seguro de transporte.
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85/2023 - Diário da República n.º 195/2023, Série I de 2023-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2023-222547757), em vigor a partir de 2023-10-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140/2014 - Diário da República n.º 178/2014, Série I de 2014-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2014-56890480), em vigor a partir de 2014-09-21

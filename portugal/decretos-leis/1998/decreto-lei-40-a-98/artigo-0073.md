@@ -9,3 +9,5 @@
 4 - O tempo de serviço prestado em instituições ou organismos internacionais ao abrigo do presente artigo contará, até ao limite de dois anos, como tempo de serviço externo para os efeitos previstos nos artigos 18.º, n.º 3, 19.º, n.º 1, e 20.º, n.º 1.
 
 5 - Aplica-se às situações previstas no número anterior o disposto no artigo 21.º
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

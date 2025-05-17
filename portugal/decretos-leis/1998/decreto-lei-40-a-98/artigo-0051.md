@@ -21,3 +21,5 @@
 10 - O secretário-geral, ouvido o conselho diplomático, pode prorrogar, por um período máximo de 60 dias, o prazo referido no n.º 8, por conveniência de serviço ou a pedido dos interessados, com vista a conciliar a colocação ou transferência destes com o calendário escolar dos seus filhos ou cônjuge.
 
 11 - Os funcionários diplomáticos transferidos nos serviços externos ou aí colocados, bem como aqueles que sejam deles transferidos para os serviços internos, têm direito a uma dispensa de serviço pelo período de 15 dias imediatamente anterior à partida para o posto ou deste para os serviços internos.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

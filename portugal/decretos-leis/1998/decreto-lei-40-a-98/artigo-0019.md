@@ -11,3 +11,5 @@
 5 - As promoções a ministro plenipotenciário são da competência do Ministro dos Negócios Estrangeiros.
 
 6 - Os critérios de avaliação do mérito dos conselheiros de embaixada a que o conselho diplomático deve atender na elaboração da lista anual de promoções à categoria de ministro plenipotenciário serão fixados por portaria do Ministro dos Negócios Estrangeiros.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

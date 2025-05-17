@@ -11,3 +11,5 @@
 5 - O prazo máximo de permanência previsto no n.º 1 não se aplica aos funcionários diplomáticos que se encontrem a exercer cargos dirigentes a partir de director de serviços e equiparados.
 
 6 - Os membros dos conselhos directivos das associações profissionais representativas dos funcionários diplomáticos não podem, sem a sua anuência, ser colocados nos serviços externos durante o respectivo mandato.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17

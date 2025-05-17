@@ -18,6 +18,8 @@
 
 9 - (Revogado.)
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/2008 - Diário da República n.º 12/2008, Série I de 2008-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2008-248485), em vigor a partir de 2008-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 153/2005 - Diário da República n.º 169/2005, Série I-A de 2005-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2005-248574), em vigor a partir de 2005-09-03

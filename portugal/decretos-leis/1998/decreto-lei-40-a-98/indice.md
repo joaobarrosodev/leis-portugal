@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Unidade e especificidade da carreira diplomática](artigo-0002.md)
@@ -20,13 +22,19 @@
 
 ### Capítulo II — Da carreira diplomática
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 #### Secção I — Conselho diplomático
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 8.º — Competências do conselho diplomático](artigo-0008.md)
 
 [Artigo 9.º — Composição e funcionamento](artigo-0009.md)
 
 #### Secção II — Recrutamento, selecção e ingresso
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 10.º — Condições de ingresso](artigo-0010.md)
 
@@ -39,6 +47,8 @@
 [Artigo 14.º — Provimento definitivo](artigo-0014.md)
 
 #### Secção III — Progressão e promoção
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 15.º — Regra geral de progressão](artigo-0015.md)
 
@@ -58,9 +68,13 @@
 
 #### Secção IV
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 23.º — Classificações](artigo-0023.md)
 
 #### Secção V — Posses e investiduras
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 24.º — Posse e aceitação](artigo-0024.md)
 
@@ -70,9 +84,13 @@
 
 #### Secção VI — Suspensão de funções
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 27.º — Suspensão de funções](artigo-0027.md)
 
 #### Secção VII — Disponibilidade
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 28.º — Disponibilidade](artigo-0028.md)
 
@@ -84,6 +102,8 @@
 
 #### Secção VIII — Cessação de funções
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 32.º — Formas de cessação de funções](artigo-0032.md)
 
 [Artigo 33.º — Aposentação e jubilação](artigo-0033.md)
@@ -91,6 +111,8 @@
 [Artigo 34.º — Bonificações](artigo-0034.md)
 
 #### Secção IX — Antiguidade
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 35.º — Lista de antiguidade](artigo-0035.md)
 
@@ -102,11 +124,17 @@
 
 #### Secção X — Colocação na situação de supranumerário
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 39.º — Situação de supranumerário](artigo-0039.md)
 
 ### Capítulo III — Do serviço diplomático
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 #### Secção I — Chefia de missões diplomáticas, representações permanentes e postos consulares
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 40.º — Chefia de missões diplomáticas e representações permanentes](artigo-0040.md)
 
@@ -117,6 +145,8 @@
 [Artigo 43.º — Chefia de consulados](artigo-0043.md)
 
 #### Secção II — Colocações e transferências
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 44.º — Competência](artigo-0044.md)
 
@@ -140,11 +170,15 @@
 
 #### Secção III — Missões ordinárias e extraordinárias
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 54.º — Missões ordinárias e extraordinárias de serviço](artigo-0054.md)
 
 [Artigo 55.º — Missões extraordinárias e temporárias](artigo-0055.md)
 
 ### Capítulo IV — Dos direitos e deveres
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 56.º — Princípio geral](artigo-0056.md)
 
@@ -154,11 +188,15 @@
 
 #### Secção I — Remunerações
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 59.º — Estatuto remuneratório](artigo-0059.md)
 
 [Artigo 60.º — Remuneração na disponibilidade](artigo-0060.md)
 
 #### Secção II — Abonos
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 61.º — Abonos mensais](artigo-0061.md)
 
@@ -174,6 +212,8 @@
 
 #### Secção III — Outros direitos
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 67.º — Viagens e transportes](artigo-0067.md)
 
 [Artigo 68.º — Acção social complementar e seguros](artigo-0068.md)
@@ -182,11 +222,15 @@
 
 #### Secção IV — Formação diplomática
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 70.º — Princípio geral](artigo-0070.md)
 
 [Artigo 71.º — Aprendizagem de línguas](artigo-0071.md)
 
 #### Secção V — Licenças e férias
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 72.º — Licenças](artigo-0072.md)
 
@@ -198,15 +242,21 @@
 
 ### Capítulo V — Do procedimento disciplinar
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 76.º — Infracção disciplinar](artigo-0076.md)
 
 [Artigo 77.º — Remissão](artigo-0077.md)
 
 ### Capítulo VI — Direito de associação
 
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
+
 [Artigo 78.º — Direito de associação](artigo-0078.md)
 
 ### Capítulo VII — Das disposições finais e transitórias
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 [Artigo 79.º — Transição de pessoal](artigo-0079.md)
 

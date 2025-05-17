@@ -7,3 +7,5 @@
 3 - A lista de antiguidade é tornada pública por aviso publicado no Diário da República e levada ao conhecimento de todos os funcionários diplomáticos pelos serviços competentes do Ministério dos Negócios Estrangeiros até ao final do 1.º trimestre do ano civil seguinte àquele a que a lista se reporta.
 
 4 - Da lista de antiguidade cabem as reclamações e os recursos previstos na lei geral.
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
