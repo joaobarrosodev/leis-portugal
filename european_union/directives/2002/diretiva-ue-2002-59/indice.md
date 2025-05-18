@@ -124,17 +124,9 @@
 
 [II. NAVIOS AFECTOS AO TRÁFEGO INTERNACIONAL](anexo-ii/ii-navios-afectos-ao-trafego-internacional.md)
 
-### III. NAVIOS NÃO AFECTOS AO TRÁFEGO INTERNACIONAL
+[III. NAVIOS NÃO AFECTOS AO TRÁFEGO INTERNACIONAL](anexo-ii/iii-navios-nao-afectos-ao-trafego-internacional.md)
 
-[1. Sistemas de identificação automática (AIS)](anexo-ii/1-sistemas-de-identificacao-automatica-ais.md)
-
-[2. Sistemas de registo dos dados de viagem (VDR)](anexo-ii/2-sistemas-de-registo-dos-dados-de-viagem-vdr.md)
-
-### IV. ISENÇÕES
-
-[1. Dispensa da instalação de AIS a bordo](anexo-ii/1-dispensa-da-instalacao-de-ais-a-bordo.md)
-
-[2. Dispensa da instalação de VDR ou S-VDR a bordo](anexo-ii/2-dispensa-da-instalacao-de-vdr-ou-s-vdr-a-bordo.md)
+[IV. ISENÇÕES](anexo-ii/iv-isencoes.md)
 
 ## ANEXO III
 
@@ -144,11 +136,7 @@
 
 ### 2. Gestão, funcionamento, desenvolvimento e manutenção
 
-### 2.1. Responsabilidades
-
-[2.1.1. Sistemas SafeSeaNet nacionais](anexo-iii/2-1-1-sistemas-safeseanet-nacionais.md)
-
-[2.1.2. Sistema SafeSeaNet central](anexo-iii/2-1-2-sistema-safeseanet-central.md)
+[2.1. Responsabilidades](anexo-iii/2-1-responsabilidades.md)
 
 [2.2. Princípios de gestão](anexo-iii/2-2-principios-de-gestao.md)
 
@@ -166,22 +154,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 138 de 1.6.1999, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 138 de 1.6.1999, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/106/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 17).
+> ([^2^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/106/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 17).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 131 de 28.5.2009, p. 128.
+> ([^3^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 131 de 28.5.2009, p. 128.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 123 de 12.5.2016, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 163 de 25.6.2009, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 163 de 25.6.2009, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (CE) n.o 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CE) n.o 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Diretiva 2010/65/UE do Parlamento Europeu e do Conselho, de 20 de Outubro de 2010, relativa às formalidades de declaração exigidas aos navios à chegada e/ou à partida dos portos dos Estados-Membros e que revoga a Diretiva 2002/6/CE (JO L 283 de 29.10.2010, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 2010/65/UE do Parlamento Europeu e do Conselho, de 20 de Outubro de 2010, relativa às formalidades de declaração exigidas aos navios à chegada e/ou à partida dos portos dos Estados-Membros e que revoga a Diretiva 2002/6/CE (JO L 283 de 29.10.2010, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Diretiva 2000/59/CE do Parlamento Europeu e do Conselho, de 27 de novembro de 2000, relativa aos meios portuários de receção de resíduos gerados em navios e de resíduos da carga (JO L 332 de 28.12.2000, p. 81).
+> ([^8^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva 2000/59/CE do Parlamento Europeu e do Conselho, de 27 de novembro de 2000, relativa aos meios portuários de receção de resíduos gerados em navios e de resíduos da carga (JO L 332 de 28.12.2000, p. 81).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Diretiva 2005/35/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa à poluição por navios e à introdução de sanções, incluindo sanções penais, por crimes de poluição (JO L 255 de 30.9.2005, p. 11).
+> ([^9^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva 2005/35/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa à poluição por navios e à introdução de sanções, incluindo sanções penais, por crimes de poluição (JO L 255 de 30.9.2005, p. 11).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Diretiva 2009/16/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à inspeção de navios pelo Estado do porto (JO L 131 de 28.5.2009, p. 57).
+> ([^10^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Diretiva 2009/16/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à inspeção de navios pelo Estado do porto (JO L 131 de 28.5.2009, p. 57).

@@ -1,6 +1,8 @@
 ###### Artigo 16.º — Transmissão de informações relativas a determinados navios
 
-1. Os navios que correspondam aos critérios a seguir enumerados são considerados navios de risco potencial para a navegação ou uma ameaça para a segurança marítima, a segurança das pessoas ou o ambiente:
+1.
+
+Os navios que correspondam aos critérios a seguir enumerados são considerados navios de risco potencial para a navegação ou uma ameaça para a segurança marítima, a segurança das pessoas ou o ambiente:
 
 a) Navios que, durante a viagem:
 
@@ -12,7 +14,7 @@ a) Navios que, durante a viagem:
 
 b) Navios relativamente aos quais exista prova ou presunção de descarga deliberada de hidrocarbonetos ou de outras infracções à Convenção Marpol nas águas sob jurisdição de um Estado-Membro;
 
-c) Navios a que tenha sido recusado acesso aos portos dos Estados-Membros da Comunidade ou que tenham sido objecto de um relatório ou de notificação por um Estado-Membro em conformidade com o disposto no ponto 1 do anexo I da Directiva 95/21/CE do Conselho, de 19 de Junho de 1995, relativa à inspecção de navios pelo Estado do porto ([^2^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002));
+c) Navios a que tenha sido recusado acesso aos portos dos Estados-Membros da Comunidade ou que tenham sido objecto de um relatório ou de notificação por um Estado-Membro em conformidade com o disposto no ponto 1 do anexo I da Directiva 95/21/CE do Conselho, de 19 de Junho de 1995, relativa à inspecção de navios pelo Estado do porto ([^2^](http://publications.europa.eu/resource/cellar/fb491345-3b53-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 d) Navios que não possuam certificados de seguro nem garantias financeiras, nos termos da legislação comunitária e das normas internacionais, ou que não os tenham notificado;
 
