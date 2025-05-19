@@ -5,7 +5,7 @@ O presente título contém os códigos a utilizar nas declarações normalizadas
 | IM | : | No âmbito do comércio com os países e territórios situados fora do território aduaneiro da União. Para a sujeição de mercadorias a um dos regimes aduaneiros referidos nas colunas H1 a H4, H6 e I1 do quadro relativo aos requisitos de dados do Título I do anexo D do Regulamento Delegado (UE) 2015/2446. Para a sujeição de mercadorias não-UE a um regime aduaneiro no âmbito do comércio entre Estados-Membros. |
 | --- | --- | --- |
 
-| CO | : | — Para mercadorias UE sujeitas a medidas especiais durante o período transitório que se segue à adesão de novos Estados-Membros. — Para mercadorias UE no âmbito do comércio entre partes do território aduaneiro da União às quais se aplicam as disposições da Diretiva 2006/112/CE do Conselho ([^27^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0042)) ou Diretiva 2008/118/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0043)) e partes desse território às quais essas disposições não se aplicam, ou no âmbito do comércio entre partes desse território onde estas disposições não se aplicam, tal como referido na coluna H5 do quadro relativo aos requisitos de dados do Título I do anexo D do Regulamento Delegado (UE) 2015/2446. |
+| CO | : | — Para mercadorias UE sujeitas a medidas especiais durante o período transitório que se segue à adesão de novos Estados-Membros. — Para mercadorias UE no âmbito do comércio entre partes do território aduaneiro da União às quais se aplicam as disposições da Diretiva 2006/112/CE do Conselho ([^27^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0042)) ou Diretiva 2008/118/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0043)) e partes desse território às quais essas disposições não se aplicam, ou no âmbito do comércio entre partes desse território onde estas disposições não se aplicam, tal como referido na coluna H5 do quadro relativo aos requisitos de dados do Título I do anexo D do Regulamento Delegado (UE) 2015/2446. |
 | --- | --- | --- |
 
 A para uma declaração aduaneira normalizada (nos termos do artigo 162.º do Código)
@@ -278,7 +278,7 @@ B06 Produtos transformados reimportados – só IVA
 | --- | --- |
 | **Importação** |  |
 | E01 | Aplicação do preço unitário para a determinação do valor aduaneiro para determinadas mercadorias perecíveis (artigo 74.º, n.º 2, alínea c), do Código e artigo 142.º, n.º 6) |
-| E02 | Valores forfetários de importação [por exemplo: Regulamento (UE) n.º 543/2011] [(^*1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0045) [(^*2^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0046) |
+| E02 | Valores forfetários de importação [por exemplo: Regulamento (UE) n.º 543/2011] [(^*1^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0045) [(^*2^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0046) |
 | (^*1^) Regulamento de Execução (UE) n.º 543/2011 da Comissão, de 7 de junho de 2011, que estabelece regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho nos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados (JO L 157 de 15.6.2011, p. 1). (^*2^) Regulamento (CE) n.º 612/2009 da Comissão, de 7 de julho de 2009, que estabelece regras comuns de execução do regime das restituições à exportação para os produtos agrícolas (JO L 186 de 17.7.2009, p. 1). |  |
 
 | Código | Descrição |
@@ -296,7 +296,7 @@ B06 Produtos transformados reimportados – só IVA
 | F21 | Isenção de direitos de importação dos produtos da pesca marítima e de outros produtos extraídos do mar territorial de um país ou território situado fora do território aduaneiro da União por navios exclusivamente matriculados ou registados num Estado-Membro e que arvorem pavilhão desse Estado |
 | F22 | Isenção de direitos de importação dos produtos obtidos a partir de produtos da pesca marítima e de outros produtos extraídos do mar territorial de um país ou território situado fora do território aduaneiro da União a bordo de navios-fábrica matriculados ou registados num Estado-Membro e que arvorem pavilhão desse Estado |
 | F44 | Introdução em livre prática de produtos transformados, quando é aplicável o artigo 86.º, n.º 3, do Código |
-| F45 | Isenção do imposto sobre o valor acrescentado na importação definitiva de determinadas mercadorias [Diretiva 2009/132/CE do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0047)] |
+| F45 | Isenção do imposto sobre o valor acrescentado na importação definitiva de determinadas mercadorias [Diretiva 2009/132/CE do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0047)] |
 | F46 | Utilização da classificação pautal inicial das mercadorias nas situações previstas no artigo 86.º, n.º 2, do Código |
 | F47 | Simplificação do preenchimento das declarações aduaneiras para as mercadorias classificadas em diferentes subposições pautais prevista no artigo 177.º do Código |
 | F48 | Importação ao abrigo do regime especial de vendas à distância de bens importados de países terceiros e territórios previsto no Título XII, Capítulo 6, Secção 4, da Diretiva 2006/112/CE. |
@@ -420,8 +420,8 @@ Códigos a utilizar no campo 4 Identificador de procedimento:
 | K | Declaração de trânsito e declaração sumária de saída | Combinações de D1, D2 ou D3 com A1 ou A2 |
 | L | Declaração de trânsito e declaração sumária de entrada | Combinações de D1, D2 ou D3 com F1a, F2a, F3a, F4a ou F5 |
 | M | Prova do estatuto aduaneiro de mercadorias UE/manifesto aduaneiro das mercadorias | E1, E2 |
-| R | Apenas declaração para importação | H1, H2, H3, H4, H6, H7 [(^*1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0048) ou I1 |
-| S | Declaração de importação e declaração sumária de entrada | Combinações de H1, H2, H3, H4, H6, H7 [(^*1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0048) ou I1 com F1a, F2a, F3a, F4a ou F5 |
+| R | Apenas declaração para importação | H1, H2, H3, H4, H6, H7 [(^*1^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0048) ou I1 |
+| S | Declaração de importação e declaração sumária de entrada | Combinações de H1, H2, H3, H4, H6, H7 [(^*1^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0048) ou I1 com F1a, F2a, F3a, F4a ou F5 |
 | T | Apenas declaração sumária de entrada | F1a, F1b, F1c, F1d, F2a, F2b, F2c, F2d, F3a, F3b, F4a, F4b, F4c ou F5 |
 | V | Introdução de mercadorias em relação com os territórios fiscais especiais | H5 |
 | (^*1^) H7 como definido no Título I, Capítulo 3, do anexo B do Regulamento Delegado (UE) 2015/2446 da Comissão. Deve limitar-se às situações em que a declaração para importação é referida como documento precedente numa declaração subsequente. |  |  |
@@ -705,11 +705,11 @@ Os códigos relevantes são:
 
 19 Suspensão temporária para produtos importados com um certificado autorizado de aptidão para serviço (Formulário 1 da AESA) ou um certificado equivalente
 
-20 Contingente pautal ([^*1^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0049))
+20 Contingente pautal ([^*1^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0049))
 
-25 Contingente pautal com certificado relativo à natureza especial do produto [(*1)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0049)
+25 Contingente pautal com certificado relativo à natureza especial do produto [(*1)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0049)
 
-28 Contingente pautal após aperfeiçoamento passivo [(*1)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0049)
+28 Contingente pautal após aperfeiçoamento passivo [(*1)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0049)
 
 50 Certificado relativo à natureza especial do produto
 
@@ -776,7 +776,7 @@ Os códigos aplicáveis são os seguintes:
 | 2 | Em caso de garantia isolada sob a forma de compromisso pela entidade garante (artigo 92.º, n.º 1, alínea b), do Código) |
 | 3 | Em caso de garantia isolada em numerário ou por outros meios de pagamento reconhecidos pelas autoridades aduaneiras como equiparados a um depósito em numerário, em euros ou na moeda do Estado-Membro onde é exigida (artigo 92.º, n.º 1, alínea a), do Código) |
 | 4 | Em caso de garantia isolada sob a forma de títulos (artigo 92.º, n.º 1, alínea b), do Código e artigo 160.º) |
-| 5 | Em caso de dispensa de garantia quando o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado em conformidade com o artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0050) (artigo 89.º, n.º 9, do Código) |
+| 5 | Em caso de dispensa de garantia quando o montante dos direitos de importação ou de exportação a garantir não exceda o limiar do valor estatístico para as declarações fixado em conformidade com o artigo 3.º, n.º 4, do Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0050) (artigo 89.º, n.º 9, do Código) |
 | I | Em caso de garantia isolada por qualquer outra forma de garantia que assegure de forma equivalente o pagamento do montante dos direitos de importação ou de exportação correspondente à dívida aduaneira e de outras imposições (artigo 92.º, n.º 1, alínea c), do Código) |
 | 8 | Em caso de dispensa de garantia para determinados organismos da administração pública (artigo 89.º, n.º 7, do Código) |
 | B | Em caso de garantia prestada para as mercadorias expedidas ao abrigo do regime TIR |

@@ -8,17 +8,11 @@ Declaração do fornecedor a longo prazo
 
 1-A. No comércio entre as Partes Contratantes na Convenção PEM, nos casos em que sejam aplicáveis dois ou mais conjuntos de regras de origem, a origem preferencial das mercadorias pode ser determinada de acordo com um ou mais conjuntos de regras de origem.
 
-Os fornecedores devem especificar o quadro jurídico usado para determinar a origem das mercadorias. Caso esse quadro jurídico não seja especificado, por defeito, considera-se que a declaração do fornecedor indica que foi usada a Convenção PEM para determinar a origem das mercadorias.
+Os fornecedores devem especificar o quadro jurídico usado para determinar a origem das mercadorias. No que respeita às declarações do fornecedor efetuadas até 31 de dezembro de 2025, caso esse quadro jurídico não seja especificado, por defeito, considera-se que a declaração do fornecedor indica que foram usadas as regras de origem da Convenção PEM, na sua versão original, para determinar a origem das mercadorias.
 
-1-B.
+1-B. Para efeitos do comércio entre as Partes Contratantes na Convenção PEM, o exportador pode usar as declarações do fornecedor como documentos de suporte para a emissão de um certificado de circulação de mercadorias ou para efetuar uma declaração de origem em conformidade a Convenção PEM, com a redação que lhe foi dada pela Decisão n.º 1/2023, quando as declarações do fornecedor indiquem o caráter originário em conformidade com as regras de origem da Convenção PEM, na sua versão original, para os produtos classificados nos capítulos 1, 3, 16 (para os produtos da pesca transformados) e 25 a 97 do Sistema Harmonizado.
 
-Para efeitos do comércio entre as Partes Contratantes na Convenção PEM, o exportador pode usar as declarações do fornecedor como documentos de suporte para a emissão de um certificado de circulação de mercadorias ou para elaborar uma declaração de origem em conformidade com as regras de origem transitórias aplicáveis em paralelo com a Convenção PEM, quando:
-
-a) as declarações do fornecedor indiquem o caráter originário em conformidade com as regras de origem da Convenção PEM para produtos classificados nos capítulos 1, 3 e 16 (para produtos da pesca transformados) e 25 a 97 do Sistema Harmonizado; e
-
-b) não haja aplicação da acumulação com Partes Contratantes na Convenção PEM que estejam a aplicar apenas a Convenção PEM.
-
-O exportador deve adotar as medidas necessárias para garantir que estão satisfeitas as condições para emitir ou elaborar uma prova de origem de acordo com um conjunto de regras específico.
+O exportador deve adotar as medidas necessárias para garantir que estão satisfeitas as condições para a acumulação e para emitir ou elaborar uma prova de origem de acordo com um conjunto de regras específico.
 
 2.
 

@@ -57,3 +57,41 @@
 — Izdano naknadno.
 
 7. Os certificados que ostentem na casa do canto superior direito o texto da antiga versão «CERTIFICADO DE ORIGEM para a importação de produtos agrícolas na Comunidade Económica Europeia» e na casa «Notas» o texto da versão antiga, também podem ser utilizados até esgotamento das existências ou até 1 de maio de 2019, consoante o que ocorrer primeiro.
+
+1 Expedidor
+
+CERTIFICADO DE ORIGEM
+
+para importações de produtos sujeitos a regimes especiais de importação não preferencial para a União Europeia
+
+N.º
+
+ORIGINAL
+
+2 Destinatário (menção facultativa)
+
+3 AUTORIDADE EMISSORA
+
+4 País de origem
+
+NOTAS
+
+A. O certificado deve ser preenchido à máquina ou através de processo mecanográfico ou similar.
+
+B. O original do certificado deve ser apresentado, juntamente com a declaração de entrada em livre prática, à estância aduaneira competente da União Europeia.
+
+5 Observações
+
+6 Número de adição — Marcas e números — Quantidade e natureza dos volumes — DESIGNAÇÃO DAS MERCADORIAS
+
+7 Massa bruta e líquida (kg)
+
+8 O PRESENTE CERTIFICADO ATESTA QUE OS PRODUTOS ACIMA DESCRITOS SÃO ORIGINÁRIOS DO PAÍS INDICADO NA CASA 4 E QUE AS INDICAÇÕES NA CASA 5 SÃO CORRETAS.
+
+Local e data de emissão
+
+Assinatura
+
+Carimbo da autoridade emissora
+
+9 RESERVADO ÀS AUTORIDADES ADUANEIRAS DA UNIÃO EUROPEIA

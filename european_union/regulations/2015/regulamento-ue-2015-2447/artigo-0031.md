@@ -18,6 +18,8 @@ c) Uma parte dos registos e da documentação pertinentes para o pedido de estat
 
 d) O requerente do estatuto de AEO mantém armazéns de depósito ou outras atividades aduaneiras num Estado-Membro diferente do da autoridade aduaneira competente.
 
-3. Em derrogação do prazo fixado nos termos do artigo 14.º, n.º 1, primeiro parágrafo, segundo período, do presente regulamento, as autoridades aduaneiras completam o processo de consulta no prazo de 80 dias a contar da data em que a autoridade aduaneira competente para tomar a decisão comunica as necessárias condições e critérios que devem ser examinados pela autoridade aduaneira consultada.
+3. Nos casos referidos no n.º 2, a autoridade aduaneira consultada deve responder dentro do prazo estabelecido pela autoridade aduaneira competente, em conformidade com o artigo 14.º, n.º 1, primeiro parágrafo, segundo período.
+
+Em derrogação do disposto no primeiro parágrafo, as autoridades aduaneiras devem completar o processo de consulta no prazo de 80 dias a contar da data em que a autoridade aduaneira competente para tomar a decisão comunica as necessárias condições e critérios que devem ser examinados pela autoridade aduaneira consultada.
 
 4. Se a autoridade aduaneira de um outro Estado-Membro dispuser de informações relevantes para a concessão do estatuto de AEO, comunica-as à autoridade aduaneira competente para tomar uma decisão no prazo de 30 dias a contar da data da comunicação do pedido através do sistema eletrónico referido no artigo 30.º do presente regulamento.

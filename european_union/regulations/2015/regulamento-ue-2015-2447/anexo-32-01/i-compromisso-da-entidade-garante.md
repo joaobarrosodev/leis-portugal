@@ -1,12 +1,12 @@
 #### I. Compromisso da entidade garante
 
-1. O(a) abaixo assinado(a) ([^48^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0076)) …
+1. O(a) abaixo assinado(a) ([^48^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0076)) …
 
 2. O(a) abaixo assinado(a) obriga-se a efetuar, aquando do primeiro pedido por escrito das autoridades competentes dos países referidos no ponto 1, o pagamento das quantias pedidas, sem o poder diferir para além de um prazo de 30 dias a contar da data do pedido, a menos que, antes de findo aquele prazo, o(a) mesmo(a) ou qualquer outra pessoa interessada apresente às autoridades aduaneiras prova suficiente de que foi apurado o regime especial distinto do regime de destino especial, de que a fiscalização aduaneira das mercadorias sujeitas ao regime de destino especial ou o depósito temporário terminou de forma correta ou, no caso de operações que não os regimes especiais e depósito temporário, de que a situação das mercadorias foi regularizada.
 
 3. O presente compromisso é válido a contar do dia em que for aprovado pela estância de garantia. O(a) abaixo assinado(a) continua responsável pelo pagamento de qualquer dívida que se constitua no decurso da operação aduaneira coberta pelo presente compromisso, e que se tenha iniciado antes da data em que produz efeitos a revogação ou o cancelamento do compromisso, mesmo que o pagamento seja exigido ulteriormente.
 
-4. Para efeitos do presente compromisso, o(a) abaixo assinado(a) elege o seu domicílio em cada um dos países mencionados no ponto 1, em ([^56^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0084)):
+4. Para efeitos do presente compromisso, o(a) abaixo assinado(a) elege o seu domicílio em cada um dos países mencionados no ponto 1, em ([^56^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0084)):
 
 País Apelido e nome próprio, ou firma, e endereço completo
 
@@ -22,4 +22,4 @@ em …
 
 …
 
-(Assinatura) ([^57^](http://publications.europa.eu/resource/cellar/b9887903-35ca-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0085))
+(Assinatura) ([^57^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0085))

@@ -1226,7 +1226,7 @@
 
 ## ANEXO 12-02
 
-### Decisões relativas às informações vinculativas em matéria de origem
+[Decisões relativas às informações vinculativas em matéria de origem](anexo-12-02/decisoes-relativas-as-informacoes-vinculativas-em-materia-de.md)
 
 ## ANEXO 12-03
 
@@ -1446,7 +1446,7 @@
 
 ## ANEXO 51-01
 
-### DOCUMENTO DE REGISTO DO ESTATUTO
+[DOCUMENTO DE REGISTO DO ESTATUTO](anexo-51-01/documento-de-registo-do-estatuto.md)
 
 ## ANEXO 61-02
 
@@ -1456,7 +1456,7 @@
 
 ## ANEXO 62-02
 
-### INF 3 — Boletim de Informações de mercadorias de retorno
+[INF 3 — Boletim de Informações de mercadorias de retorno](anexo-62-02/inf-3.md)
 
 [NOTA RELATIVA AO BOLETIM DE INFORMAÇÕES INF 3](anexo-62-02/nota-relativa-ao-boletim-de-informacoes-inf-3.md)
 

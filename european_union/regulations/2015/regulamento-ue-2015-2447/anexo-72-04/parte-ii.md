@@ -1,6 +1,26 @@
 #### PARTE II
 
+PROCEDIMENTO DE CONTINGÊNCIA NSTI
+
+TRÂNSITO DA UNIÃO/TRÂNSITO COMUM
+
+DADOS NÃO DISPONÍVEIS NO SISTEMA
+
+INICIADO EM
+
+(Data/hora)
+
 (dimensões: 26 × 59 mm)
+
+PROCEDIMENTO DE CONTINUIDADE DAS ATIVIDADES
+
+TRÂNSITO DA UNIÃO/TRÂNSITO COMUM
+
+DADOS NÃO DISPONÍVEIS NO SISTEMA
+
+INICIADO EM
+
+(Data/hora)
 
 (dimensões: 26 × 59 mm)
 
@@ -17,6 +37,18 @@
 5. Expedidor autorizado/emissor autorizado
 
 6. Número da autorização
+
+N.º
+
+Marcas, números e natureza das embalagens, designação das mercadorias
+
+País de expedição/exportação
+
+Massa bruta (kg)
+
+Reservado à administração
+
+(assinatura)
 
 1.1. A lista de carga é um documento que corresponde às características do presente anexo.
 
@@ -70,6 +102,82 @@ Indicar as menções que figuram na casa 35 do DAU [ver anexo B do Regulamento D
 
 6. Os formulários da lista de carga devem ser impressos num papel colado para escrita, pesando pelo menos 40 g/m^2^, e a sua resistência deve ser tal que, no uso normal, não acuse rasgões nem amarrotamento. A cor do papel é deixada à escolha dos interessados. O formato é de 210 × 297 mm, sendo admitida uma tolerância máxima de 5 mm para menos e de 8 mm para mais no que respeita ao comprimento.
 
+TC 10 — AVISO DE PASSAGEM
+
+Identificação do meio de transporte …
+
+DECLARAÇÃO DE TRÂNSITO
+
+NÚMERO DE REFERÊNCIA DA ESTÂNCIA ADUANEIRA DE TRÂNSITO PREVISTA
+
+Tipo (T1, T2 ou T2F) e o número
+
+Número de referência da estância aduaneira de partida
+
+PARA UTILIZAÇÃO OFICIAL
+
+Data do trânsito
+
+(Assinatura) Carimbo
+
+oficial
+
+TC 31 CERTIFICADO DE GARANTIA GLOBAL
+
+Frente
+
+1. Válido até
+
+Dia
+
+Mês
+
+Ano
+
+2. Número
+
+3. Titular do regime (ape-lido e nome ou deno-minação social, ende-reço completo e país)
+
+4. Entidade garante (ape-lido e nome ou deno-minação social, ende-reço completo e país)
+
+5. Estância aduaneira de garantia (número de referência)
+
+6. Montante de referência
+
+Código da moeda
+
+Em algarismos:
+
+Por extenso:
+
+7. A estância aduaneira de garantia certifica que o titular do regime acima mencionado forneceu uma garantia global que é válida para as operações de trânsito da União/comum através dos territórios aduaneiros abaixo indicados cujos nomes não foram riscados:
+
+União Europeia — Islândia — antiga República jugoslava da Macedónia — Noruega — Sérvia — Suíça — Turquia — Andorra (*) — São Marinho (*)
+
+8. Observações especiais
+
+9. Período de validade prorrogado até
+
+dd/mm/aa inclusive
+
+Feito
+
+em, em
+
+(local) (data)
+
+(Assinatura e carimbo da estância aduaneira de garantia)
+
+Feito
+
+em em
+
+(local) (data)
+
+(Assinatura e carimbo da estância aduaneira de garantia)
+
+(*) Unicamente para as operações de trânsito da União
+
 [**►(^1^) M3**](http://publications.europa.eu/resource/celex/32019R1394)
 
 [**►(^2^) M6**](http://publications.europa.eu/resource/celex/32020R2038)
@@ -78,6 +186,74 @@ Indicar as menções que figuram na casa 35 do DAU [ver anexo B do Regulamento D
 
 [**►(^4^) M12**](http://publications.europa.eu/resource/celex/32025R0411)
 
+Verso
+
+10. Pessoas habilitadas a assinar as declarações de trânsito da União/comum por conta do titular do regime
+
+11. Apelido, nome e espé-cime da assinatura da pessoa habilitada
+
+12. Assinatura do titular do regime (*)
+
+11. Apelido, nome e espé-cime da assinatura da pessoa habilitada
+
+12. Assinatura do titular do regime (*)
+
+(*) Quando o titular do regime é uma pessoa coletiva, a pessoa cuja assinatura consta da casa 12 deve indicar, a seguir à sua assinatura, o seu apelido, nome e a qualidade em que assina.
+
+TC33 – CERTIFICADO DE DISPENSA DE GARANTIA
+
+Frente
+
+1. Válido até
+
+Dia
+
+Mês
+
+Ano
+
+2. Número
+
+3. Titular do regime (ape-lido e nome ou deno-minação social, ende-reço completo e país)
+
+4. Estância aduaneira de garantia (número de referência)
+
+5. Montante de referência
+
+Código da moeda
+
+Em algarismos:
+
+Por extenso
+
+6. A estância aduaneira de garantia certifica que o titular do regime acima mencionado obteve uma dispensa de garantia relativa às operações de trânsito da União/comum através dos territórios aduaneiros abaixo indicados cujos nomes não foram riscados:
+
+União Europeia — Islândia — antiga República jugoslava da Macedónia — Noruega — Sérvia — Suíça — Turquia — Andorra (*) — São Marinho (*)
+
+7. Observações especiais
+
+8. Período de validade prorrogado até
+
+dd/mm/aa inclusive
+
+Feito
+
+em, em
+
+(local) (data)
+
+(Assinatura e carimbo da estância aduaneira de garantia)
+
+Feito
+
+em em
+
+(local) (data)
+
+(Assinatura e carimbo da estância aduaneira de garantia)
+
+(*) Unicamente para as operações de trânsito da União
+
 [**►(^1^) M3**](http://publications.europa.eu/resource/celex/32019R1394)
 
 [**►(^2^) M6**](http://publications.europa.eu/resource/celex/32020R2038)
@@ -85,6 +261,20 @@ Indicar as menções que figuram na casa 35 do DAU [ver anexo B do Regulamento D
 [**►(^3^) M9**](http://publications.europa.eu/resource/celex/32023R0403)
 
 [**►(^4^) M12**](http://publications.europa.eu/resource/celex/32025R0411)
+
+Verso
+
+9. Pessoas habilitadas a assinar as declarações de trânsito da União/comum por conta do titular do regime
+
+10. Apelido, nome e espé-cime da assinatura da pessoa habilitada
+
+11. Assinatura do titular do regime (*)
+
+10. Apelido, nome e espé-cime da assinatura da pessoa habilitada
+
+11. Assinatura do titular do regime (*)
+
+(*) Quando o titular do regime é uma pessoa coletiva, a pessoa cuja assinatura consta da casa 11 deve indicar, a seguir à sua assinatura, o seu apelido, nome e a qualidade em que assina.
 
 Após a emissão do certificado, não podem ser feitas alterações, aditamentos ou supressões das menções que figuram nas casas 1 a 8 do certificado de garantia global e nas casas 1 a 7 do certificado de dispensa de garantia.
 
