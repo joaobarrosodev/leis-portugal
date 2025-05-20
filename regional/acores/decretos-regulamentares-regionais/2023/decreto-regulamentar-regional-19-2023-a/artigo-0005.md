@@ -6,4 +6,6 @@ a) Não serem uma empresa em dificuldade, de acordo com a definição prevista n
 
 b) Cumprirem os critérios de micro e pequenas empresas;
 
-c) Não apresentarem uma nova candidatura para um mesmo estabelecimento com um intervalo inferior a dois anos a partir da data de conclusão da anterior operação e num máximo de duas operações por estabelecimento.
+c) Não apresentarem uma nova candidatura para um mesmo estabelecimento antes da data de conclusão da anterior operação e num máximo de duas operações por estabelecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 15/2025/A - Diário da República n.º 95/2025, Série I de 2025-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2025-918555461), em vigor a partir de 2025-05-20
