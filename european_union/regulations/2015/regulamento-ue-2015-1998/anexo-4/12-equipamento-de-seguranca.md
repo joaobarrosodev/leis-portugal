@@ -2,7 +2,7 @@
 
 12.0.1.1. Compete à autoridade, ao operador ou à entidade que utiliza equipamento para aplicar as medidas que são da sua responsabilidade de acordo com o programa nacional de segurança da aviação civil referido no artigo 10.º do Regulamento (CE) n.º 300/2008 garantir que o equipamento cumpre as normas estabelecidas no presente capítulo.
 
-12.0.1.2. Todas as partes do equipamento de segurança devem ser sujeitas a testes de rotina.
+12.0.1.2. Para cada equipamento de segurança instalado deve ser efetuado um teste de aceitação *in situ*, bem como testes de rotina subsequentes. Os testes de rotina devem ser realizados independentemente da manutenção regular e com uma frequência que garanta a identificação razoavelmente rápida de quaisquer anomalias ou da diminuição do desempenho ou da capacidade de deteção do equipamento.
 
 12.0.1.3. O equipamento deve ser avaliado e utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
@@ -172,26 +172,6 @@ d) Os equipamentos instalados a partir de 1 de setembro de 2026 devem cumprir, n
 
 12.4.2.2. A norma 2 deixa de ser aplicável em 1 de setembro de 2021.
 
-12.4.2.3. Para efeitos da prorrogação da utilização de SDE que cumpram a norma 2, devem existir quatro categorias de aeroportos:
-
-a) Categoria I — aeroportos com mais de 25 milhões de passageiros em 2019;
-
-b) Categoria II — aeroportos com serviços regulares para, pelo menos, um dos países terceiros enumerados no apêndice 5-A do presente regulamento, com exceção do Reino Unido da Grã-Bretanha e da Irlanda do Norte;
-
-c) Categoria III — aeroportos com o maior volume de tráfego em 2019 em cada Estado-Membro onde ainda não estejam incluídos nas categorias I ou II;
-
-d) Categoria IV — outros aeroportos.
-
-12.4.2.4. A autoridade competente pode autorizar a utilização de SDE que cumprem a norma 2 a partir de 1 de setembro de 2021, de acordo com o seguinte quadro, até:
-
-|  | Equipamento SDE que cumpre a norma 2 instalado antes de 1 de janeiro de 2011 | Equipamento SDE que cumpre a norma 2 instalado entre 1 de janeiro de 2011 e 1 de setembro de 2014 |
-| --- | --- | --- |
-| Aeroportos da categoria I | 1 de março de 2022 | 1 de março de 2023 |
-| Aeroportos da categoria II ou da categoria III | 1 de setembro de 2022 | 1 de setembro de 2023 |
-| Aeroportos da categoria IV | 1 de março de 2023 | 1 de março de 2024 |
-
-12.4.2.5. Se conceder uma autorização que permita continuar a utilizar os SDE que cumprem a norma 2 a partir de 1 de setembro de 2021, a autoridade competente deve informar a Comissão.
-
 12.4.2.6. Todos os equipamentos SDE concebidos para rastreio da bagagem de cabina devem cumprir, no mínimo, a norma C1.
 
 12.4.2.7. Todos os equipamentos SDE concebidos para rastreio da bagagem de cabina que contenha computadores portáteis e outros aparelhos elétricos de grande dimensão devem cumprir, no mínimo, a norma C2.
@@ -350,7 +330,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/f791dcd8-6469-11ef-a8ba-01aa75ed71a1.0019.02/DOC_1#E0031)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/f791dcd8-6469-11ef-a8ba-01aa75ed71a1.0019.02/DOC_1#E0032)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/0e56ca48-6cb3-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0031)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/0e56ca48-6cb3-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0032)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
@@ -454,7 +434,7 @@ A autoridade ou autoridades competentes que prestam apoio ao destacamento de equ
 
 …
 
-Para a identificação das seguintes funções ([^30^](http://publications.europa.eu/resource/cellar/f791dcd8-6469-11ef-a8ba-01aa75ed71a1.0019.02/DOC_1#E0033)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
+Para a identificação das seguintes funções ([^30^](http://publications.europa.eu/resource/cellar/0e56ca48-6cb3-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0033)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
 
 Autoridade competente responsável pela especificação ou aprovação do conteúdo dos cursos de formação:
 
