@@ -1,0 +1,3 @@
+### 38. Grua automóvel
+
+Guindaste automotriz capaz de se deslocar (carregado ou descarregado) sobre pneumáticos, lagartas ou outros dispositivos, sem necessidade de trilhos fixos. Estabilização por gravidade. Em posições fixas, pode apoiar-se em escoras ou outros acessórios, para aumentar a estabilidade. A superstrutura de uma grua móvel pode ser giratória (total ou parcialmente) ou não giratória. É normalmente provida de um ou mais cabrestantes e/ou cilindros hidráulicos para erguer ou baixar o braço e a carga. O braço (telescópico, articulado, em rede ou uma combinação destes tipos) é concebido de modo a baixar facilmente. A suspensão da carga processa-se por conjuntos de ganchos ou outros dispositivos de elevação para funções especiais.

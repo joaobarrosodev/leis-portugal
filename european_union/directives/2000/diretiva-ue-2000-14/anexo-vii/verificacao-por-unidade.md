@@ -1,0 +1,11 @@
+### VERIFICAÇÃO POR UNIDADE
+
+1. Descreve-se no presente anexo o procedimento pelo qual o fabricante ou o seu mandatário estabelecido na Comunidade garantem e declaram que o equipamento para que foi emitido o certificado a que se refere o ponto 4 satisfaz os requisitos da presente directiva. O fabricante ou o seu mandatário estabelecido na Comunidade aporão ao equipamento a marca CE de conformidade acompanhada da informação exigida pelo artigo 11.º e passarão uma declaração CE de conformidade, como exigido no artigo 8.º
+
+2. O pedido de verificação de uma unidade deve ser apresentado pelo fabricante ou o seu mandatário estabelecido na Comunidade junto de um organismo notificado por ele escolhido. O pedido deve incluir: — o nome e endereço do fabricante e ainda, se o pedido for apresentado pelo mandatário, o nome e endereço deste último, — uma declaração escrita de que o mesmo pedido não foi apresentado a outro organismo notificado, — uma documentação técnica confirmando os requisitos que se seguem: — uma descrição dos aparelhos, — marca, — nome comercial, — tipo, série e números, — os dados técnicos pertinentes para a identificação do equipamento e a avaliação das suas emissões sonoras, incluindo, quando adequado, os esquemas e descrições e explicações necessários para a respectiva compreensão, — a remissão para a presente directiva.
+
+3. O organismo notificado deve: — examinar se o equipamento foi fabricado em conformidade com a documentação técnica, — acordar com o fabricante o local onde, em conformidade com a presente directiva, os ensaios acústicos serão realizados, — em conformidade com a presente directiva, realizar ou ter realizado os necessários ensaios acústicos.
+
+4. Se o equipamento cumprir o disposto na presente directiva, o organismo notificado deve passar ao requerente um certificado de exame CE de tipo, em conformidade com o modelo contemplado no anexo X. Se recusar a emissão de um certificado de conformidade, o organismo notificado deve indicar circunstanciadamente as razões da recusa.
+
+5. O fabricante ou o seu mandatário estabelecido na Comunidade devem conservar, juntamente com a documentação técnica, cópias do certificado de conformidade durante um período de 10 anos a contar da data de colocação do equipamento no mercado.
