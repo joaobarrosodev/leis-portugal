@@ -19,3 +19,5 @@
 9 - Antes de se proceder à ligação de um novo troço de tubagem à rede em serviço, deve estabelecer-se a equipotencialidade eléctrica entre ambos.
 
 10 - Após a ligação da tubagem à rede existente e terminados todos os trabalhos complementares, deve proceder-se à detecção de eventuais fugas no troço em causa.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22

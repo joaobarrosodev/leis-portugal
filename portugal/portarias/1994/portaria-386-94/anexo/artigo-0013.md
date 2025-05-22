@@ -21,3 +21,5 @@ b) Até 100% das soldaduras, nas tubagens aéreas ou instaladas em galerias ou m
 8 - Os tubos de aço com costura longitudinal ou helicoidal devem ser ligados entre si por forma que as respectivas soldaduras fiquem desfasadas.
 
 9 - As soldaduras topo a topo devem ser executadas com os topos dos tubos devidamente chanfrados.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22

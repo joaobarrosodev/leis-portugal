@@ -30,4 +30,6 @@ c) Acompanhar a tubagem de gás até 1,1 m.
 
 12 - Quando a tubagem de polietileno ficar embebida na parede exterior do edifício, deve ser protegida por uma manga de acompanhamento que resista ao ataque químico das argamassas.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
+
 > Alterado pelo/a 1.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

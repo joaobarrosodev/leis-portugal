@@ -31,3 +31,5 @@ b) For mantido um fluxo de gás a uma pressão não superior a 40 mb, com perman
 13 - Os colares de reparação, os acessórios especiais, os sifões e outros dispositivos só podem ser soldados às tubagens em serviço na condição de o seu encaixe ter sido previamente guarnecido com meios de estanquidade inalteráveis com o calor.
 
 14 - A purga das redes após as reparações deve ser efectuada em conformidade com o disposto nos n.os 2 a 6 do artigo 34.º
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22

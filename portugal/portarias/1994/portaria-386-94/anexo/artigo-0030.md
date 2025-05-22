@@ -9,3 +9,5 @@
 4 - Os instrumentos de medida devem dispor de certificado de calibração válido e ter a incerteza máxima de 0,5%.
 
 5 - Quando os troços a ensaiar tiverem um comprimento inferior a 500 m, o ensaio pode ser realizado com o gás distribuído, à pressão de serviço, desde que se faça a verificação da estanquidade de todas as juntas desse troço com o auxílio de um produto espumífero, sendo dispensável o cumprimento das disposições relativas à correcção das pressões em função da temperatura.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22

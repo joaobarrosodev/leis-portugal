@@ -9,3 +9,5 @@
 4 - Para os diâmetros exteriores iguais ou inferiores a 32 mm, a espessura mínima deve ser igual ou superior a 3 mm.
 
 5 - Os tubos devem ser transportados e armazenados de modo a impedir a entrada de matérias estranhas e ser protegidos da acção dos agentes atmosféricos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22

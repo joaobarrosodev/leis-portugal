@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1994-06-16 | Portaria n.º 386/94 |
 | 2001-07-15 | Portaria n.º 690/2001 |
+| 2025-05-22 | Decreto-Lei n.º 79/2025 |
