@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1994-06-17 | Portaria n.º 390/94 |
 | 1994-09-30 | Declaração de Rectificação n.º 171/94 |
 | 2011-04-11 | Portaria n.º 142/2011 |
+| 2025-05-22 | Decreto-Lei n.º 79/2025 |

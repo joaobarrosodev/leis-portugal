@@ -12,4 +12,4 @@ Assim:
 
 Manda o Governo, pelo Ministro da Indústria e Energia, o seguinte:
 
-> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
+> Nota: [Artigo 2.º, Portaria n.º 235/2012 - Diário da República n.º 153/2012, Série I de 2012-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/235-2012-175281) O artigo 2.º da Portaria n.º 235/2012, de 8 de agosto repristina as normas do Regulamento Técnico Relativo ao Projeto, Construção, Exploração e Manutenção de Gasodutos de Transporte de Gases Combustíveis, aprovado pelo presente diploma, na parte concernente à sua aplicação aos gasodutos de transporte de gás combustível cujas pressões de serviço sejam iguais ou inferiores a 20 bar e superiores a 4 bar, com efeitos a partir de 2011-04-11.

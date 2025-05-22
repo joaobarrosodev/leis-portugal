@@ -10,9 +10,15 @@
 
 ## Anexo — Regulamento Técnico Relativo ao Projecto, Construção, Exploração e Manutenção de Gasodutos de Transporte de Gases Combustíveis
 
+> Nota: [Artigo 2.º, Portaria n.º 235/2012 - Diário da República n.º 153/2012, Série I de 2012-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/235-2012-175281) O artigo 2.º da Portaria n.º 235/2012, de 8 de agosto repristina as normas do Regulamento Técnico Relativo ao Projeto, Construção, Exploração e Manutenção de Gasodutos de Transporte de Gases Combustíveis, aprovado pelo presente diploma, na parte concernente à sua aplicação aos gasodutos de transporte de gás combustível cujas pressões de serviço sejam iguais ou inferiores a 20 bar e superiores a 4 bar, com efeitos a partir de 2011-04-11.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
+
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
 
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
@@ -33,6 +39,8 @@
 [Artigo 8.º — Corrosividade do gás](anexo/artigo-0008.md)
 
 ### Capítulo II — Disposições relativas ao fabrico dos tubos
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
 
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
@@ -60,6 +68,8 @@
 
 ### Capítulo III — Curvas, uniões e outros acessórios
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
+
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 20.º — Materiais](anexo/artigo-0020.md)
@@ -71,6 +81,8 @@
 [Artigo 23.º — Ligações flangeadas](anexo/artigo-0023.md)
 
 ### Capítulo IV — Cálculo das tubagens, definição das categorias de localização e valor da tensão de tracção perimetral máxima admissível
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
 
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
@@ -91,6 +103,8 @@
 [Artigo 31.º — Localização do eixo longitudinal](anexo/artigo-0031.md)
 
 ### Capítulo V — Colocação em obra
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
 
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
@@ -134,6 +148,8 @@
 
 ### Capítulo VI — Ensaios em obra
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
+
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 51.º — Disposições gerais](anexo/artigo-0051.md)
@@ -148,6 +164,8 @@
 
 ### Capítulo VII — Entrada em serviço, inspecção e manutenção dos gasodutos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
+
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
 [Artigo 56.º — Disposições gerais](anexo/artigo-0056.md)
@@ -161,6 +179,8 @@
 [Artigo 60.º — Manutenção](anexo/artigo-0060.md)
 
 ### Capítulo VIII — Normalização e certificação
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2025 - Diário da República n.º 97/2025, Série I de 2025-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455), em vigor a partir de 2025-05-22
 
 > Revogado pelo/a Artigo 2.º do/a [Portaria n.º 142/2011 - Diário da República n.º 68/2011, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/142-2011-278022), em vigor a partir de 2011-04-11
 
