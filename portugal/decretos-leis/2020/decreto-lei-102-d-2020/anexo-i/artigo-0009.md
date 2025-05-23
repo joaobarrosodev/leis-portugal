@@ -16,7 +16,7 @@ iii) Sejam suscetíveis de recolha, através das redes de recolha de resíduos u
 
 c) Resultantes da manutenção de parques e jardins públicos ou de serviços de limpeza de mercados e ruas, nomeadamente, o conteúdo dos contentores de lixo e os resíduos provenientes da varredura das ruas, que não constituam areia, pedra, lama ou pó.
 
-3 - Em caso de impossibilidade de determinação do produtor do resíduo, a responsabilidade pela respetiva gestão recai sobre o seu detentor.
+3 - Em caso de impossibilidade de determinação do produtor do resíduo, a responsabilidade pela respetiva gestão recai sobre o seu detentor atual ou, caso seja possível identificar, sobre os seus detentores anteriores.
 
 4 - Quando os resíduos tenham proveniência externa, a sua gestão cabe ao responsável pela sua introdução em território nacional, salvo nos casos expressamente definidos na legislação referente à transferência de resíduos.
 
@@ -35,5 +35,7 @@ d) A um sistema municipal ou multimunicipal de recolha e/ou tratamento de resíd
 7 - As pessoas singulares ou coletivas que procedem, a título profissional, à recolha ou transporte de resíduos devem entregar os resíduos recolhidos e transportados a operadores de tratamento de resíduos.
 
 8 - Para efeitos de determinação do volume de resíduos produzido por dia, a que se reporta a alínea b) do n.º 2, deve ser considerado o volume médio de resíduos urbanos produzidos mensalmente e o número de dias de laboração, incluindo as frações recolhidas de forma seletiva e indiferenciada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2025 - Diário da República n.º 98/2025, Série I de 2025-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2025-918999081), em vigor a partir de 2025-05-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27

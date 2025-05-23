@@ -12,4 +12,8 @@
 
 6 - Os planos municipais, intermunicipais ou multimunicipais referidos no artigo 18.º devem integrar medidas tendentes à redução do desperdício alimentar.
 
+7 - A medição dos níveis de resíduos alimentares é efetuada pelo Instituto Nacional de Estatística nos termos da Decisão Delegada (UE) 2019/1597 da Comissão, de 3 de maio de 2019, que complementa a Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, no que diz respeito a uma metodologia comum e a requisitos mínimos de qualidade para a medição uniforme dos níveis de resíduos alimentares.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2025 - Diário da República n.º 98/2025, Série I de 2025-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2025-918999081), em vigor a partir de 2025-05-23
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), produz efeitos a partir de 2021-07-01
