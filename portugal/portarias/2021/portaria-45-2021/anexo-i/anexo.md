@@ -6,14 +6,16 @@ Unidades
 
 Aplicável nas situações de adesão e não adesão ao Regime PP-SNS para UCCI e UCP-RNCCI (Portaria n.º 322-C/2024/1, de 10 de dezembro)
 
-| Tipologia | Encargos com cuidados de saúde (utente/dia) | Encargos com cuidados de apoio social (utente/dia) | Encargos com utilização de fraldas (utente/dia) | Total (utente/dia) |  |
-| --- | --- | --- | --- | --- | --- |
-| I - Unidades de internamento: |  |  |  |  |  |
-| I.1 - Unidade de convalescença | 120,87 € | – | – | 120,87 € |  |
-| I.2 - Unidade de média duração e reabilitação | 81,26 € | 23,95 € | – | 105,21 € |  |
-| I.3 - Unidade de longa duração e manutenção | 39,32 € | 44,69 € | 1,47 € | 85,48 € |  |
-| II - Unidade de dia e de promoção da autonomia | 19,11 € | 16,18 € | - | 35,29 € |  |
-| III - Unidade de cuidados paliativos | 120,87 € | – | - | 120,87 € |  |
+| Tipologia | Encargos com cuidados de saúde (utente/dia) | Encargos com cuidados de apoio social (utente/dia) | Encargos com utilização de fraldas (utente/dia) | Total(utente/dia) |
+| --- | --- | --- | --- | --- |
+| I - Unidades de internamento: |  |  |  |  |
+| I.1 - Unidade de convalescença | 120,87 € | - | - | 120,87 € |
+| I.2 - Unidade de média duração e reabilitação | 81,26 € | 23,95 € | - | 105,21 € |
+| I.3 - Unidade de longa duração e manutenção | 40,30 € | 45,81 € | 1,51 € | 87,62 € |
+| II - Unidade de dia e de promoção da autonomia | 19,11 € | 16,18 € | - | 35,29 € |
+| III - Unidade de cuidados paliativos | 120,87 € | - | - | 120,87 € |
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 229/2025/1 - Diário da República n.º 98/2025, Série I de 2025-05-22](https://diariodarepublica.pt/dr/detalhe/portaria/229-2025-918999082), em vigor a partir de 2025-05-23, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Anexo I do/a [Portaria n.º 162/2025/1 - Diário da República n.º 70/2025, Série I de 2025-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/162-2025-914375907), em vigor a partir de 2025-04-10, produz efeitos a partir de 2025-01-01
 
