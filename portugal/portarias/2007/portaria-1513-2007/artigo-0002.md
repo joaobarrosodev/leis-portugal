@@ -4,7 +4,7 @@
 
 2 - Caso o achador não saiba a quem pertence o bem e manifeste intenção de fazer sua a coisa perdida, se não for reclamada pelo dono dentro do prazo de um ano, a contar do anúncio ou aviso, deve providenciar pela sua guarda, observando-se o disposto no artigo 1323.º do Código Civil, cabendo às forças de segurança unicamente registar e anunciar o achado.
 
-3 - Em caso algum, o achador ficará fiel depositário de documentos pessoais e intransmissíveis pertencentes a outrem.
+3 - Em caso algum o achador ficará fiel depositário de documentos pessoais e intransmissíveis pertencentes a outrem, bem como de quaisquer outros objetos que, pela sua natureza, sejam suscetíveis de conter dados pessoais, designadamente equipamentos informáticos e de comunicações.
 
 4 - Quando sejam entregues e confiados à guarda das forças de segurança bens perecíveis, bens degradados ou bens que por lei hajam de ser apreendidos ou sujeitos a outro tratamento especial, deve ser adoptado o procedimento seguinte:
 
@@ -21,3 +21,5 @@ c) Os bens que devam ser apreendidos, tais como a arma proibida, os símbolos xe
 7 - Quando se trate de cédulas ou moedas, serão as mesmas, no prazo máximo de dois dias, depositadas em conta bancária exclusivamente afecta a essa finalidade.
 
 8 - Os objectos que, pelas suas características, exijam condições especiais de transporte ou de armazenamento são sujeitos às providências adequadas pela força de segurança competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 232/2025/1 - Diário da República n.º 99/2025, Série I de 2025-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/232-2025-919119505), em vigor a partir de 2025-05-24

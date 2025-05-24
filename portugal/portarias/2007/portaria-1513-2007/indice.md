@@ -16,4 +16,6 @@
 
 [Artigo 7.º — SIISPA](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
