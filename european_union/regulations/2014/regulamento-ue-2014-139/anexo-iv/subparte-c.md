@@ -40,6 +40,8 @@ b) O operador do aeródromo deve:
 
 5) tomar medidas corretivas de manutenção para evitar que as características de atrito da superfície da pista quer para uma parte desta quer para a sua totalidade, quando não contaminada, não respeitem os padrões mínimos.
 
+Sempre que se preveja que o aeródromo seja utilizado regularmente por aeronaves que possam danificar os pavimentos, o operador de aeródromo deve estabelecer critérios para as operações em sobrecarga.
+
 a) O operador de aeródromo deve estabelecer e aplicar um programa de manutenção preventiva e corretiva para assegurar o bom funcionamento dos sistemas elétricos e a disponibilidade de alimentação elétrica para todas as instalações necessárias do aeródromo, de maneira a assegurar a segurança, a regularidade e a eficiência da navegação aérea.
 
 b) O operador de aeródromo deve estabelecer e aplicar um programa de manutenção preventiva e corretiva para assegurar o bom funcionamento de cada luz e a prontidão dos sistemas de iluminação do aeródromo, de forma a assegurar a continuidade das orientações dadas às aeronaves e aos veículos e o seu controlo, a saber:

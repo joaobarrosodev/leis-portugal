@@ -36,6 +36,18 @@ d) a formação do pessoal de salvamento e combate a incêndios deve ser concebi
 
 e) a redução temporária do nível de proteção dos serviços de salvamento e combate a incêndios do aeródromo, devida a condições imprevisíveis, não carece de aprovação prévia da autoridade competente.
 
+a) O operador de aeródromo deve estabelecer um plano para a remoção de uma aeronave desativada que se encontre na área de movimento ou junto desta e designar um coordenador do aeródromo para executar o plano.
+
+b) O plano de remoção da aeronave desativada deve incluir os seguintes elementos:
+
+1) Os dados de contacto do coordenador do aeródromo das operações destinadas à remoção de uma aeronave desativada que se encontre na área de movimento ou junto desta;
+
+2) As responsabilidades, as ações e os canais de comunicação correspondentes a cada organização envolvida;
+
+3) Uma lista do equipamento e outra do pessoal disponíveis para esse efeito no aeródromo ou nas suas imediações;
+
+4) Eventuais disposições para a rápida receção de jogos de equipamento de recuperação de aeronaves disponíveis noutros aeródromos, se for o caso.
+
 a) O operador do aeródromo deve monitorizar as condições da área de movimento e o estado operacional das instalações conexas e fornecer informações sobre questões de importância operacional, de natureza temporária ou permanente, aos prestadores de serviços de tráfego aéreo e de serviços de informação aeronáutica pertinentes.
 
 b) O operador do aeródromo deve realizar inspeções regulares da área de movimento e das instalações conexas.
@@ -282,7 +294,7 @@ a) estabelecer procedimentos de manobra das aeronaves e designar as rotas a util
 
 b) assegurar o fornecimento de orientações adequadas e apropriadas durante as operações de reboque;
 
-c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0009));
+c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/42a0177d-5c12-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 d) estabelecer e aplicar procedimentos para assegurar uma comunicação e coordenação adequadas entre a organização que executa a operação de reboque, o órgão de serviços de gestão da placa de estacionamento e o órgão dos serviços de tráfego aéreo, conforme adequado à operação de reboque;
 
@@ -369,6 +381,24 @@ b) O operador de aeródromo deve, em coordenação com o prestador de serviços 
 3) a divulgação de informações significativas relacionadas com o aeródromo que possam afetar a segurança das operações na área de manobra, utilizando radiocomunicações;
 
 4) sinais e outros meios de comunicação, a utilizar em todas as condições de visibilidade, em caso de avaria das radiocomunicações entre o órgão dos serviços de tráfego aéreo e os veículos ou peões na área de manobra.
+
+c) Se forem utilizados sinais em conformidade com a alínea b), ponto 4), terão o seguinte significado:
+
+Sinal luminoso do serviço de controlo do aeródromo Significado
+
+Luz verde intermitente Autorização para atravessar a área de aterragem ou para se dirigir para o caminho de rolagem
+
+Luz vermelha fixa Parar
+
+Luz vermelha intermitente Desocupar a área de aterragem ou o caminho de rolagem e estar atento às aeronaves em movimento
+
+Luz branca intermitente Evacuar a área de manobra em conformidade com as instruções locais
+
+d) Em condições de emergência ou se os sinais referidos na alínea c) não forem observados, nas pistas ou nos caminhos de rolagem equipados com um sistema de iluminação deve ser utilizado o sinal a seguir indicado, que terá o seguinte significado:
+
+Sinal luminoso do serviço de controlo do aeródromo Significado
+
+Luzes intermitentes na pista ou no caminho de rolagem Evacuar a pista e observar os sinais luminosos emitidos pela torre;
 
 a) O operador de aeródromo deve estabelecer e aplicar procedimentos para:
 
@@ -472,11 +502,51 @@ O operador do aeródromo deve verificar se as entidades envolvidas no armazename
 
 O operador do aeródromo deve dispor de procedimentos para garantir o funcionamento previsto das ajudas visuais e dos sistemas elétricos do aeródromo.
 
-a) O operador do aeródromo deve estabelecer e aplicar procedimentos para garantir que:
+a) O operador de aeródromo deve estabelecer e aplicar um processo de gestão da segurança operacional do aeródromo durante a realização de trabalhos na área de movimento.
 
-1) a segurança operacional das aeronaves não é afetada por obras realizadas no aeródromo; e
+b) O processo deve estabelecer e documentar as responsabilidades em matéria de:
 
-2) a segurança operacional das obras realizadas no aeródromo não é afetada pelas atividades operacionais do mesmo.
+1) Autorização para realizar os trabalhos;
+
+2) Concretização de qualquer proposta de alteração das instalações operacionais;
+
+3) Data e hora em que as operações nas instalações ficarão limitadas ou serão interrompidas;
+
+4) Meios através dos quais essas alterações serão divulgadas;
+
+5) Supervisão e controlo dos trabalhos em curso;
+
+6) Conformidade com todas as regras de segurança pertinentes no que diz respeito à área de movimento.
+
+c) O processo de gestão da segurança operacional do aeródromo durante a realização de trabalhos deve incluir os seguintes elementos:
+
+1) Um processo de planeamento dos trabalhos;
+
+2) Um procedimento de avaliação da segurança das alterações previstas nas operações ou sistemas do aeródromo;
+
+3) Um procedimento de autorização da realização dos trabalhos;
+
+4) Um procedimento para a divulgação de informações relacionadas com os trabalhos;
+
+5) Um procedimento para o estabelecimento do estaleiro e a reintrodução em operação;
+
+6) Um procedimento de acompanhamento, supervisão e controlo dos trabalhos.
+
+d) Caso sejam necessárias operações com comprimento de pista reduzido por motivo de trabalhos, o operador de aeródromo deve desenvolver e aplicar um procedimento para essas operações.
+
+a) O operador de aeródromo deve certificar-se de que se encontram afixadas marcações de interdição:
+
+1) Numa pista, caminho de rolagem, ou respetivos troços, que estejam permanentemente vedado à utilização por todas as aeronaves;
+
+2) Numa pista, caminho de rolagem, ou respetivos troços temporariamente encerrados, admitindo-se excecionalmente a omissão dessas marcações se o fecho for de curta duração e os serviços de tráfego aéreo fornecerem um aviso adequado.
+
+b) Em derrogação da alínea a), não é necessário afixar uma marcação de interdição num caminho de rolagem permanentemente encerrado, ou no respetivo troço, se a entrada do caminho de rolagem encerrado, ou respetivo troço, estiver sinalizada e iluminada com luzes e marcadores de inoperacionalidade.
+
+c) O operador de aeródromo deve assegurar que, quando uma pista ou caminho de rolagem, ou respetivos troços, se encontrar permanentemente vedada, todas as marcações da pista e do caminho de rolagem são fisicamente removidas.
+
+d) O operador de aeródromo deve assegurar que a iluminação numa pista ou caminho de rolagem encerrado, ou nos respetivos troços, não é ligada, exceto na medida do necessário para fins de manutenção.
+
+e) O operador de aeródromo deve certificar-se de que, para além das marcações de interdição, quando uma pista, caminho de rolagem ou respetivos troços intercetados por uma pista ou caminho de rolagem operacional com utilização noturna estiver encerrado, são colocadas luzes de inoperacionalidade na entrada da zona encerrada.
 
 a) O operador do aeródromo deve monitorizar, no aeródromo e na sua área envolvente:
 
@@ -502,6 +572,60 @@ iii) vermelho fixo para objetos com mobilidade limitada.
 
 b) O operador de aeródromo pode isentar da aplicação da alínea a) os equipamentos de serviço às aeronaves e os veículos utilizados exclusivamente nas placas de estacionamento.
 
-a) Com exceção das situações de emergência com aeronaves, um operador de aeródromo pode, mediante aprovação prévia da autoridade competente, permitir a utilização do aeródromo ou de partes deste por aeronaves com um código de letra mais alto do que as características de projeto do aeródromo especificadas nos termos do certificado.
+a) A fim de permitir a utilização do aeródromo ou de partes do mesmo por aeronaves que excedam a letra de código, a extensão externa do rodado do trem principal, ou ambas, inscritas nas características de projeto certificadas do aeródromo, o operador de aeródromo deve solicitar a aprovação prévia da autoridade competente; essa certificação não é exigida em situações de emergência aeronáutica
 
-b) Na demonstração do cumprimento do disposto na alínea a), aplicam-se as disposições da secção ADR.OR.B.040.
+b) No pedido de aprovação prévia da autoridade competente para as aeronaves referidas na alínea a), o operador de aeródromo deve incluir uma avaliação do impacto das seguintes características da aeronave na infraestrutura do aeródromo, nas suas instalações, no seu equipamento e na sua operação, e vice-versa:
+
+1) Envergadura da asa;
+
+2) Extensão externa do rodado do trem principal;
+
+3) Distância entre eixos;
+
+4) Comprimento da fuselagem;
+
+5) Largura da fuselagem;
+
+6) Altura da fuselagem;
+
+7) Geometria do nariz;
+
+8) Altura da cauda;
+
+9) Distância vertical de segurança à ponta da asa;
+
+10) Vista da cabina de pilotagem;
+
+11) Distância entre a posição visual do piloto e o trem de aterragem do nariz;
+
+12) Disposição do trem de aterragem principal;
+
+13) Sistema de direção do trem;
+
+14) Massa máxima da aeronave;
+
+15) Geometria do trem de aterragem, pressão dos pneus e valores de classificação da aeronave;
+
+16) Características do(s) motor(es);
+
+17) Capacidade máxima de transporte de passageiros e de combustível;
+
+18) Desempenho de voo.
+
+a) Sempre que necessário, o operador de aeródromo deve designar um ou vários locais na área de movimento do aeródromo como «ponto(s) crítico(s)», no âmbito do programa de segurança que estabeleceu em conformidade com a secção ADR.OR.D.027.
+
+b) Uma vez identificado um ponto crítico, o operador de aeródromo deve aplicar medidas para eliminar esse perigo e, se tal não for imediatamente possível, fornecer os dados aeronáuticos pertinentes aos serviços de informação aeronáutica (AIS) competentes para divulgação na publicação de informação aeronáutica (AIP).
+
+a) O operador de aeródromo deve estabelecer e aplicar, em cooperação com os serviços de tráfego aéreo, procedimentos para a suspensão temporária das operações na pista ou para o planeamento do encerramento de pistas.
+
+b) Os procedimentos devem incluir os seguintes elementos:
+
+1) Funções e responsabilidades do operador de aeródromo, dos serviços de tráfego aéreo e de outras organizações envolvidas nas operações do aeródromo, conforme adequado à situação;
+
+2) Acesso do pessoal à pista encerrada;
+
+3) Medidas de segurança em conformidade com as secções ADR.OPS.B.070 e ADR.OPS.B.071;
+
+4) Publicação de um NOTAM em conformidade com a secção ADR.OPS.A.057, exceto quando se prevê que a suspensão das operações na pista seja de curta duração;
+
+5) Medidas a tomar antes do reinício das operações na pista.

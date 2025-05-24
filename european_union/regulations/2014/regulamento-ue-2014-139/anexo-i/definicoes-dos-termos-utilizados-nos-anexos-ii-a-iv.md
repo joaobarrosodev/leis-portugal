@@ -10,6 +10,8 @@ Para efeitos do presente regulamento, entende-se por:
 
 4) «Equipamento de aeródromo», qualquer equipamento, componente, aparelho, programa informático ou acessório que seja ou possa ser utilizado com o fim de contribuir para a operação das aeronaves num aeródromo;
 
+4-A) «Densidade de tráfego [do aeródromo]», o número de movimentos na hora de ponta média, que corresponde à média aritmética, ao longo do ano, do número de movimentos no pico diário da hora de ponta;
+
 5) «Dados aeronáuticos», uma representação de factos, conceitos ou instruções aeronáuticas de um modo formalizado, adequado à comunicação, interpretação ou processamento;
 
 6) «Serviço de informação aeronáutica», um serviço estabelecido para uma área de cobertura definida responsável pelo fornecimento de informação e de dados aeronáuticos necessários à segurança, regularidade e eficácia da navegação aérea;
@@ -81,6 +83,8 @@ Para efeitos do presente regulamento, entende-se por:
 19) «Serviço de informação de voo», o serviço prestado com o objetivo de fornecer sugestões e informações úteis para a condução segura e eficiente dos voos;
 
 19-A) «Objetos estranhos/fragmentos (FOD)», um objeto inanimado dentro da área de movimento sem função operacional ou aeronáutica e com potencial para constituir um perigo para a operação da aeronave;
+
+19-B) «Ponto crítico», um local numa área de movimento do aeródromo com um historial, ou um risco potencial, de colisão ou de incursão na pista, que requer especial atenção por parte dos pilotos ou dos condutores;
 
 20) «Princípios relacionados com os fatores humanos», os princípios aplicáveis à conceção, à certificação, à formação, à operação e à manutenção aeronáuticas e que visam assegurar uma interface segura entre a componente humana e outras componentes do sistema, tomando em devida consideração o desempenho humano;
 
@@ -214,15 +218,13 @@ h) neve molhada: neve com água suficiente para fazer uma bola bem compactada e 
 
 — operações do avião em pistas de inverno especialmente preparadas,
 
-— pista,
-
-— distâncias declaradas,
+— pista — distâncias declaradas,
 
 — tipos de pista e aproximações previstos,
 
 — código de referência de aeródromo,
 
-— âmbito das operações de aeronaves com a letra mais alta do código de referência de aeródromo,
+— âmbito das operações de aeronaves que excedam as características de projeto certificadas do aeródromo,
 
 — prestação de serviços de gestão da placa de estacionamento (sim/não),
 

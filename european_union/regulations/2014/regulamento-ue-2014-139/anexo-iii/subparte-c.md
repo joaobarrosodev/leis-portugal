@@ -44,15 +44,25 @@ c) demonstrar que tomou todas as medidas corretivas prescritas pela autoridade c
 
 Um operador de aeródromo deve aplicar todas as medidas de segurança, incluindo diretivas de segurança operacional, adotadas pela autoridade competente, em conformidade com a secção ADR.AR.A.030, alínea c), e a secção ADR.AR.A.040 do anexo II.
 
-a) O operador de aeródromo comunica à autoridade competente e a qualquer outra organização que o Estado do aeródromo considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0005)) e no Regulamento (UE) n.º 376/2014.
+a) O operador de aeródromo deve estabelecer e manter um sistema de comunicação de ocorrências, obrigatória ou voluntária, no quadro do seu sistema de gestão. O operador de aeródromo deve assegurar que o sistema cumpre os requisitos aplicáveis do Regulamento (UE) n.º 376/2014 e do Regulamento (UE) 2018/1139, bem como os atos delegados e de execução adotados com base nesses regulamentos.
 
-b) Sem prejuízo do disposto na alínea a), o operador comunicará à autoridade competente e à organização responsável pela conceção do equipamento do aeródromo qualquer avaria, defeito técnico, desrespeito das limitações técnicas, ocorrência ou outras circunstâncias irregulares que tenham ou possam ter colocado em risco a segurança operacional e que não tenham resultado num acidente ou incidente grave.
+b) O operador de aeródromo deve notificar à autoridade competente, e a qualquer outra organização que o Estado-Membro exija que seja informada, todas as ocorrências relacionadas com a segurança ou condições que ponham em perigo ou, se não forem retificadas ou resolvidas, possam pôr em perigo uma aeronave, os seus ocupantes ou qualquer outra pessoa, em especial acidentes ou incidentes graves.
 
-c) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010, na Diretiva 2003/42/CE, no Regulamento (CE) n.º 1321/2007 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0006)) e no Regulamento (CE) n.º 1330/2007 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0007)), as comunicações referidas nas alíneas a) e b) serão efetuadas conforme estabelecido pela autoridade competente e conterão todas as informações pertinentes sobre as anomalias que são do conhecimento do operador do aeródromo ou do prestador de serviços de gestão da placa de estacionamento.
+c) Para além das comunicações apresentadas em conformidade com a alínea b), o operador de aeródromo deve comunicar à autoridade competente e à organização responsável pelo projeto do equipamento do aeródromo qualquer anomalia, defeito técnico, ultrapassagem das limitações técnicas, ocorrências ou outras circunstâncias irregulares que tenham ou possam ter colocado em risco a segurança de uma aeronave, dos seus ocupantes ou de qualquer outra pessoa e não tenham dado origem a acidentes ou incidentes graves.
 
-d) As comunicações devem ser efetuadas pelo operador do aeródromo no prazo máximo de 72 horas após a identificação da anomalia a que a comunicação se refere, salvo se for impedido por circunstâncias excecionais.
+d) Sem prejuízo do Regulamento (UE) n.º 376/2014 e dos seus atos delegados e de execução, as comunicações referidas na alínea c) devem:
 
-e) Se pertinente, o operador do aeródromo deve elaborar um relatório de acompanhamento contendo informações detalhadas sobre as medidas que tenciona tomar para evitar a ocorrência de futuras situações similares, logo que tais medidas sejam identificadas. Esse relatório deve ser elaborado na forma e do modo estabelecidos pelo Estado-Membro.
+1) Ser efetuadas tão rapidamente quanto possível e, em qualquer caso, no prazo máximo de 72 horas após o operador de aeródromo ter identificado o problema a que se reportam, salvo circunstâncias excecionais que o impeçam;
+
+2) Ser efetuadas na forma e do modo estabelecidos pela autoridade competente;
+
+3) Conter todas as informações pertinentes sobre o problema conhecido do operador de aeródromo.
+
+e) Não obstante o disposto no Regulamento (UE) n.o 376/2014 e nos seus atos delegados e de execução, para efeito das comunicações exigidas na alínea c), o operador de aeródromo deve apresentar um relatório de acompanhamento com informações pormenorizadas sobre as medidas que tenciona tomar para prevenir a ocorrência de futuras situações similares. O relatório de acompanhamento deve ser apresentado logo que essas ações tenham sido identificadas e deve:
+
+1) Ser enviado às entidades relevantes inicialmente referidas nos termos das alíneas b) e c);
+
+2) Ser elaborado no formato e nos moldes estabelecidos pela autoridade competente.
 
 O operador do aeródromo deve estabelecer procedimentos com vista à proibição de:
 

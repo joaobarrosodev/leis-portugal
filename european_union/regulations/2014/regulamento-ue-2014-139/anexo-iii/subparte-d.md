@@ -30,7 +30,7 @@ iii) eliminar ou modificar as medidas de controlo dos riscos de segurança opera
 
 10) a coordenação do sistema de gestão da segurança operacional com o plano de resposta a emergências do aeródromo; e a coordenação deste último com os planos de resposta a emergências das organizações com que interage durante a prestação dos serviços do aeródromo; e
 
-11) um processo formal para monitorizar o cumprimento dos requisitos pertinentes por parte da organização.
+11) uma função de controlo da conformidade da organização com os requisitos pertinentes e da adequação dos procedimentos; o controlo da conformidade deve incluir o envio de informação de retorno sobre as constatações ao administrador responsável, de modo a garantir, se necessário, a aplicação efetiva de medidas corretivas.
 
 c) O operador do aeródromo deve documentar todos os processos fundamentais do sistema de gestão.
 
@@ -134,19 +134,47 @@ a) O operador do aeródromo deve assegurar que estão disponíveis instalações
 
 b) O operador do aeródromo deve designar áreas adequadas para o armazenamento de mercadorias perigosas movimentadas no aeródromo, em conformidade com as Instruções Técnicas.
 
-O operador do aeródromo deve certificar-se de que:
+O operador de aeródromo deve certificar-se de que:
 
-a) o sistema de gestão do aeródromo aborda a coordenação e a interface com os procedimentos de segurança operacional de outras organizações que operam ou prestam serviços no aeródromo; e
+a) O seu sistema de gestão aborda a coordenação e a interface com os procedimentos de segurança de outras organizações que operam ou prestam serviços no aeródromo;
 
-b) essas organizações dispõem de procedimentos de segurança operacional para dar cumprimento aos requisitos aplicáveis do Regulamento (CE) n.º 216/2008 e das suas regras de execução, bem como aos requisitos estabelecidos no manual do aeródromo.
+b) Essas organizações dispõem de procedimentos de segurança para dar cumprimento aos requisitos aplicáveis do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução, bem como o manual do aeródromo estabelecido e mantido em conformidade com a secção ADR.OR.E.005 do presente anexo.
 
-O operador do aeródromo deve:
+a) No âmbito do seu sistema de gestão, o operador de aeródromo deve estabelecer, aplicar e coordenar programas de segurança para promover e reforçar a segurança, incluindo a segurança das pistas, e o intercâmbio de informações de segurança relevantes com todas as organizações pertinentes que operam ou prestam serviços no aeródromo. O operador de aeródromo deve analisar, pelo menos anualmente, a eficácia dos seus programas de segurança.
 
-a) estabelecer, coordenar e aplicar programas para promover a segurança operacional e o intercâmbio de informações de segurança operacional relevantes; e
+b) Como parte dos programas de segurança referidos na alínea a), o operador de aeródromo deve:
 
-b) incentivar o envolvimento nesses programas das organizações que operam ou prestam serviços no aeródromo.
+1) Criar, coordenar e responsabilizar-se pelo funcionamento da equipa local de segurança da pista e de outros comités de segurança do aeródromo;
+
+2) Solicitar a todas as organizações pertinentes que operam ou prestam serviços no aeródromo que participem na equipa local de segurança da pista e noutros comités de segurança do aeródromo, através de representantes nomeados que possuam competências operacionais adequadas e apropriadas, relevantes para o tema da equipa local de segurança da pista ou do(s) comité(s) de segurança do aeródromo, respetivamente.
+
+c) O operador de aeródromo deve certificar-se de que:
+
+1) A equipa local de segurança da pista e os outros comités de segurança do aeródromo convocam regularmente reuniões, cuja frequência deve ser determinada com base [pelo menos]:
+
+i) na densidade de tráfego do aeródromo,
+
+ii) na complexidade do diagrama do aeródromo,
+
+iii) no tipo de operações,
+
+iv) nas ocorrências em matéria de segurança no aeródromo e nos riscos potenciais identificados a partir da sua análise;
+
+2) As propostas e as ações da equipa local de segurança da pista e dos outros comités de segurança do aeródromo são registadas num plano de ação e sujeitas a acompanhamento para assegurar a sua aplicação em tempo útil.
+
+d) A equipa local de segurança da pista e os outros comités de segurança do aeródromo devem:
+
+1) Apoiar a identificação e a revisão multidisciplinar das questões de segurança a nível local, especialmente no que diz respeito à segurança da pista;
+
+2) Propor possíveis medidas de mitigação e planos de ação pertinentes a aplicar pelas organizações em causa a fim de reforçar a segurança;
+
+3) Considerar a necessidade de desenvolver regularmente campanhas de sensibilização para a segurança e programas de formação conjuntos para o pessoal de todas as organizações pertinentes a nível local.
+
+e) O operador de aeródromo deve estabelecer e aplicar um ou mais procedimentos para garantir a aplicação das alíneas a) a d).
 
 a) O operador do aeródromo deve estabelecer e aplicar um sistema de apresentação de relatórios de segurança operacional para todo o pessoal e as organizações que operam ou prestam serviços no aeródromo, com vista à promoção da segurança operacional no aeródromo e à utilização segura do mesmo.
+
+a-B) O operador de aeródromo deve estabelecer acordos de comunicação de informações com todas as organizações que operam ou prestam serviços no aeródromo cujas atividades ou produtos possam ter um impacto na segurança das aeronaves.
 
 b) O operador do aeródromo, nos termos do disposto na secção ADR.OR.D.005, alínea b), subalínea 3), deve:
 
@@ -166,7 +194,7 @@ d) O operador do aeródromo deve:
 
 4) realizar investigações com base nos relatórios, se pertinente; e
 
-5) abster-se de atribuir culpas, em conformidade com os princípios de uma “cultura justa” (*just culture*).
+5) abster-se de atribuir culpas, em conformidade com os princípios de uma «cultura justa» (*just culture*).
 
 a) O operador do aeródromo deve estabelecer um sistema adequado de arquivo, que abranja o exercício de todas as suas atividades no âmbito do Regulamento (CE) n.º 216/2008 e das suas regras de execução.
 

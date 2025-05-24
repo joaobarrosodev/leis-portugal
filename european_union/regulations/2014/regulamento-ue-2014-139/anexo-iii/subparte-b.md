@@ -38,7 +38,7 @@ i) cumpre as disposições da base de certificação notificada, as especificaç
 
 ii) o aeródromo, bem como as suas superfícies delimitadoras de obstáculos e de proteção e outras superfícies a ele associadas, não apresenta aspetos e características que tornem o seu funcionamento inseguro; e
 
-iii) os procedimentos de voo do aeródromo e as alterações associadas foram aprovados em conformidade com o Regulamento de Execução (UE) da Comissão 2017/373 ([^4^](http://publications.europa.eu/resource/cellar/b419114d-1fa2-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0004)).
+iii) os procedimentos de voo do aeródromo e as alterações associadas foram aprovados em conformidade com o Regulamento de Execução (UE) da Comissão 2017/373 ([^4^](http://publications.europa.eu/resource/cellar/42a0177d-5c12-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
 2) fornecer à autoridade competente os meios utilizados para a demonstração desse cumprimento; e
 
@@ -87,6 +87,12 @@ Na sequência de uma alteração às especificações de certificação emitidas
 a) proceder a uma análise destinada a identificar quaisquer especificações de certificação que sejam aplicáveis ao aeródromo; e
 
 b) se pertinente, iniciar um processo de alteração nos termos da secção ADR.OR.B.040 e realizar as alterações necessárias no aeródromo.
+
+a) O operador de aeródromo atual deve notificar a autoridade competente da data em que a transferência ocorrerá.
+
+b) O novo operador para o qual a operação do aeródromo estiver a ser transferida deve solicitar um certificado à autoridade competente, antes da data em que a transferência ocorrer, em conformidade com a secção ADR.OR.B.015.
+
+c) O novo operador para o qual a operação do aeródromo estiver a ser transferida deve demonstrar a conformidade com o disposto na secção ADR.OR.B.025. A nova operação de aeródromo não é obrigada a demonstrar a conformidade com os requisitos estabelecidos na secção ADR.OR.B.025, alínea a), ponto 1), e na secção ADR.OR.E.005, desde que esses requisitos digam respeito a elementos que permanecem inalterados.
 
 Um operador que tencione cessar a operação de um aeródromo deve:
 

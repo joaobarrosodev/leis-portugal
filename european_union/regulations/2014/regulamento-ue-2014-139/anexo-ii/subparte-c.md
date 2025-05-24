@@ -72,7 +72,7 @@ b) A autoridade competente deve emitir:
 
 2) dois certificados separados, um para o aeródromo e outro para o operador do aeródromo.
 
-c) A autoridade competente deve emitir o(s) certificado(s) previsto(s) na alínea b), sempre que o operador do aeródromo lhe tiver demonstrado cabalmente que cumpre as disposições das secções ADR.OR.B.025 e ADR.OR.E.005.
+c) A autoridade competente deve emitir o(s) certificado(s) referido(s) na alínea b), sempre que o operador de aeródromo lhe tiver demonstrado cabalmente que cumpre as disposições das secções ADR.OR.B.025 e ADR.OR.E.005. Em caso de mudança do operador de aeródromo, o novo operador de aeródromo não é obrigado a demonstrar a conformidade com os requisitos estabelecidos na secção ADR.OR.B.025, alínea a), ponto 1), e na secção ADR.OR.E.005, se esses requisitos disserem respeito a elementos que permaneçam inalterados.
 
 d) O certificado deve incluir a base de certificação do aeródromo, o manual do aeródromo e, se pertinente, outras condições ou limitações de operação previstas pela autoridade competente e quaisquer documentos de aceitação de desvios e de ação (DAAD).
 
@@ -149,3 +149,9 @@ b) avaliar a medida corretiva e o plano de execução proposto pelo operador do 
 e) Nos casos em que não tenham sido emitidas constatações de nível 1 ou 2, a autoridade competente poderá emitir observações.
 
 f) Quaisquer conclusões emitidas relativamente a uma organização responsável pela prestação de AMS ou quaisquer observações feitas à organização responsável pela prestação de AMS, devem ser notificadas pela autoridade competente ao operador do aeródromo no qual esse serviço é prestado.
+
+Ao receber um pedido de mudança do operador de aeródromo, em conformidade com a secção ADR.OR.B.060, a autoridade competente deve:
+
+a) Emitir o(s) novo(s) certificado(s) em conformidade com a secção ADR.AR.C.035;
+
+b) Revogar o(s) certificado(s) anterior(es).

@@ -156,6 +156,8 @@ d) A organização responsável pela prestação de AMS deve:
 
 5) abster-se de atribuir culpas, em conformidade com os princípios de uma «cultura justa» («*just culture*»).
 
+e) A organização responsável pela prestação de AMS deve assegurar que quaisquer ocorrências são comunicadas à pessoa que, no âmbito do operador de aeródromo, desempenha funções relacionadas com a gestão da segurança, em conformidade com o artigo 4.º, n.º 6, alínea e), do Regulamento (UE) n.º 376/2014.
+
 A organização responsável pela prestação de AMS deve participar nos programas de segurança estabelecidos pelo operador do aeródromo.
 
 a) A organização responsável pela prestação da AMS deve:
