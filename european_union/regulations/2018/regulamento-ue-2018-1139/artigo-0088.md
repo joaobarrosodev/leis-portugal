@@ -2,7 +2,7 @@
 
 1. A Comissão, a Agência e os Estados-Membros cooperam nas matérias relacionadas com a segurança contra atos de interferência ilícita no domínio da aviação civil, incluindo no domínio da cibersegurança, quando existam interdependências entre a segurança operacional e a segurança contra atos de interferência ilícita no domínio da aviação civil.
 
-2. Caso existam interdependências entre a segurança operacional e a segurança contra atos de interferência ilícita no domínio da aviação civil, a Agência presta assistência técnica à Comissão, a pedido desta, sempre que possua os conhecimentos especializados pertinentes em matéria de segurança operacional, na aplicação do Regulamento (CE) n.º 300/2008 do Parlamento e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0007)) e de outras disposições pertinentes do direito da União.
+2. Caso existam interdependências entre a segurança operacional e a segurança contra atos de interferência ilícita no domínio da aviação civil, a Agência presta assistência técnica à Comissão, a pedido desta, sempre que possua os conhecimentos especializados pertinentes em matéria de segurança operacional, na aplicação do Regulamento (CE) n.º 300/2008 do Parlamento e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a1fcac36-4b90-11f0-85ba-01aa75ed71a1.0020.02/DOC_1#E0007)) e de outras disposições pertinentes do direito da União.
 
 3.
 

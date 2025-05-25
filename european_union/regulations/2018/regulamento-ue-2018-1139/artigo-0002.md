@@ -30,7 +30,7 @@ f) Sem prejuízo da legislação da União e nacional aplicáveis em matéria de
 
 g) À prestação de serviços ATM/ANS no espaço aéreo do céu único europeu e ao projeto, ao fabrico, à manutenção e à operação dos sistemas e dos componentes utilizados para a prestação desses serviços ATM/ANS;
 
-h) Sem prejuízo do disposto no Regulamento (UE) 2024/2803 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0001)) e das responsabilidades dos Estados-Membros no que respeita ao espaço aéreo sob a sua jurisdição, à conceção de estruturas de espaço aéreo no Céu Único Europeu.
+h) Sem prejuízo do disposto no Regulamento (UE) 2024/2803 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a1fcac36-4b90-11f0-85ba-01aa75ed71a1.0020.02/DOC_1#E0001)) e das responsabilidades dos Estados-Membros no que respeita ao espaço aéreo sob a sua jurisdição, à conceção de estruturas de espaço aéreo no Céu Único Europeu.
 
 2. O presente regulamento é também aplicável ao pessoal e às organizações envolvidas nas atividades a que se refere o n.º 1.
 

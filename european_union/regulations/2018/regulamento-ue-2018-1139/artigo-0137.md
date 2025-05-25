@@ -2,7 +2,7 @@
 
 No artigo 2.º, n.º 2, da Diretiva 2014/30/UE, a alínea b) passa a ter a seguinte redação:
 
-«b) Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/e2806681-bcb6-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0021)) e se destine exclusivamente a uma utilização aeronáutica:
+«b) Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/a1fcac36-4b90-11f0-85ba-01aa75ed71a1.0020.02/DOC_1#E0021)) e se destine exclusivamente a uma utilização aeronáutica:
 
 i) aeronaves que não sejam aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado;
 
