@@ -24,9 +24,11 @@
 
 12 - Em cada pedido de pagamento é obrigatória a apresentação da cartografia que evidencie as áreas intervencionadas que estão a ser objeto de pedido de reembolso.
 
-13 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt e no portal do PDR 2020, em www.pdr-2020.pt.
+13 - (Revogado.)
 
 14 - O disposto nos n.os 2, 3, 6, 7 e 8 não é aplicável aos projetos ou parte de projetos com custos definidos através de custos unitários.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 234/2025/1 - Diário da República n.º 100/2025, Série I de 2025-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479), em vigor a partir de 2025-05-27
 
 > Alterado pelo/a [Portaria n.º 227/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-2019-123328902), em vigor a partir de 2019-07-20
 
