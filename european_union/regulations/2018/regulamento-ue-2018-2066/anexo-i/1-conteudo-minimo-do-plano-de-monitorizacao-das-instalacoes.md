@@ -24,7 +24,7 @@ d) Uma descrição dos procedimentos escritos relativos às atividades de fluxo 
 
 e) Uma descrição dos procedimentos escritos relativos às atividades de controlo estabelecidas em conformidade com o artigo 59.º;
 
-f) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do Sistema Comunitário de Ecogestão e Auditoria (EMAS) estabelecido nos termos do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0015)), de sistemas abrangidos pela norma harmonizada [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) ISO 14001:2015**◄** e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
+f) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do Sistema Comunitário de Ecogestão e Auditoria (EMAS) estabelecido nos termos do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0015)), de sistemas abrangidos pela norma harmonizada [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) ISO 14001:2015**◄** e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
 
 g) O número de versão do plano de monitorização e a data a partir da qual essa versão é aplicável;
 
@@ -104,7 +104,7 @@ b) Quando aplicável, procedimentos para a prevenção, a deteção e a quantifi
 
 c) No caso das redes [**►M5**](http://publications.europa.eu/resource/celex/32024R2493) infraestrutura de transporte de CO**◄**, procedimentos que assegurem efetivamente que o CO2 seja transferido apenas para instalações detentoras de um título válido de emissão de gases com efeito de estufa ou que o CO2 eventualmente emitido seja efetivamente monitorizado e contabilizado em conformidade com o previsto no artigo 49.º;
 
-d) Identificação das instalações de receção e de transferência, de acordo com o código de identificação da instalação reconhecido em conformidade com o [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) Regulamento (UE) 2019/1122 ([^16^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0016))**◄**;
+d) Identificação das instalações de receção e de transferência, de acordo com o código de identificação da instalação reconhecido em conformidade com o [**►M4**](http://publications.europa.eu/resource/celex/32023R2122) Regulamento (UE) 2019/1122 ([^16^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0016))**◄**;
 
 e) Quando aplicável, uma descrição dos sistemas de medição contínua utilizados nos pontos de transferência de CO2 ou de N2O entre instalações ou do método de determinação dessas transferências, em conformidade com o estabelecido nos artigos 48.º, 49.º ou 50.º;
 

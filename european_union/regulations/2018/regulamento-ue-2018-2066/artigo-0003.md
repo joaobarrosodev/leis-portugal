@@ -106,7 +106,7 @@ viii) fração de combustíveis que contenham outro carbono que não o provenien
 
 24) «Controlo metrológico legal»: o controlo, por razões de interesse público, saúde, ordem e segurança públicas, proteção do ambiente, cobrança de impostos e taxas, defesa dos consumidores e práticas leais de comércio, das funções de medição que se presente que um instrumento de medição realize;
 
-25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
+25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
 
 26) «Atividades de fluxo de dados»: atividades de aquisição e tratamento de dados necessárias para elaborar um relatório sobre as emissões com base em dados de fontes primárias;
 
@@ -172,7 +172,7 @@ ii) no caso de uma matéria, a fração de biomassa com fator de emissão zero;
 
 43) «Ponto de medição»: a fonte de emissões na qual são utilizados sistemas de medição contínua de emissões (CEMS) para fins de medição das emissões, ou a secção de um sistema de condutas no qual o fluxo de CO2 é determinado utilizando sistemas de medição contínua;
 
-44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0002)), ou em regulamentação internacional equivalente;
+44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0002)), ou em regulamentação internacional equivalente;
 
 45) «Distância»: a distância ortodrómica entre o aeródromo de partida e o aeródromo de chegada, à qual se adiciona um fator fixo de 95 km;
 
@@ -224,7 +224,7 @@ ii) no caso de uma matéria, a fração de biomassa com fator de emissão zero;
 
 69) «Consumidor final»: para efeitos da aplicação da definição de entidade regulamentada, na aceção do artigo 3.º, alínea a-E), da Diretiva 2003/87/CE, no presente regulamento, qualquer pessoa singular ou coletiva que seja o consumidor do combustível e cujo consumo anual de combustível não exceda uma tonelada de CO2;
 
-70) «Introduzido no consumo»: o momento em que o imposto especial de consumo sobre um combustível, na aceção do artigo 3.º, alínea a-F), da Diretiva 2003/87/CE, se torna exigível de acordo com o artigo 6.º, n.^os^ 2 e 3, da Diretiva (UE) 2020/262 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0003)) ou, se for caso disso, de acordo com o artigo 21.º, n.º 5, da Diretiva 2003/96/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0004)), salvo se o Estado-Membro tiver feito uso da flexibilidade prevista no artigo 3.º, alínea a-E), subalínea iv), da Diretiva 2003/87/CE, caso em que se entende como o momento que o Estado-Membro designa como sendo constitutivo de obrigações decorrentes do capítulo IV-A da mesma diretiva;
+70) «Introduzido no consumo»: o momento em que o imposto especial de consumo sobre um combustível, na aceção do artigo 3.º, alínea a-F), da Diretiva 2003/87/CE, se torna exigível de acordo com o artigo 6.º, n.^os^ 2 e 3, da Diretiva (UE) 2020/262 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0003)) ou, se for caso disso, de acordo com o artigo 21.º, n.º 5, da Diretiva 2003/96/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0004)), salvo se o Estado-Membro tiver feito uso da flexibilidade prevista no artigo 3.º, alínea a-E), subalínea iv), da Diretiva 2003/87/CE, caso em que se entende como o momento que o Estado-Membro designa como sendo constitutivo de obrigações decorrentes do capítulo IV-A da mesma diretiva;
 
 71) «Efeitos da aviação não ligados ao CO2»: os efeitos da aviação não ligados ao CO2 na aceção do artigo 3.º, alínea v), da Diretiva 2003/87/CE;
 

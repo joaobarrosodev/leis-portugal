@@ -48,10 +48,10 @@
 | Gases de aterro | — | 50,4 | Orientações IPCC 2006 (só PCI) |
 | Gases de lamas de depuração | — | 50,4 | Orientações IPCC 2006 (só PCI) |
 | Outros biogases | — | 50,4 | Orientações IPCC 2006 (só PCI) |
-| Pneumáticos usados | 85,0 [(^1^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0022) | n.a. | Conselho Empresarial Mundial para o Desenvolvimento Sustentável (WBCSD) e Iniciativa para a Sustentabilidade do Cimento (CSI) |
+| Pneumáticos usados | 85,0 [(^1^)](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0022) | n.a. | Conselho Empresarial Mundial para o Desenvolvimento Sustentável (WBCSD) e Iniciativa para a Sustentabilidade do Cimento (CSI) |
 | [▼M4](http://publications.europa.eu/resource/celex/32023R2122) |  |  |  |
 | Resíduos urbanos (fração não obtida a partir de biomassa) | 91,7 | n.a. | Orientações IPCC 2006 |
 | [▼B](http://publications.europa.eu/resource/celex/32018R2066) |  |  |  |
-| Monóxido de carbono | 155,2 [(^2^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0023) | 10,1 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
-| Metano | 54,9 [(^3^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0024) | 50,0 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
+| Monóxido de carbono | 155,2 [(^2^)](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0023) | 10,1 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
+| Metano | 54,9 [(^3^)](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0024) | 50,0 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
 | (^1^) Este valor é o fator de emissão preliminar, ou seja, antes da aplicação de uma eventual fração de biomassa. (^2^) Com base num PCI de 10,12 TJ/t. (^3^) Com base num PCI de 50,01 TJ/t. |  |  |  |

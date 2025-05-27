@@ -14,7 +14,7 @@ a) Métodos baseados na distinção física dos fluxos de combustível, incluind
 
 b) Métodos baseados nas propriedades químicas dos combustíveis que permitam às entidades regulamentadas demonstrar que, por razões jurídicas, técnicas ou económicas, o combustível em causa só pode ser utilizado para combustão em setores específicos;
 
-c) Utilização do marcador fiscal em conformidade com a Diretiva 95/60/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0012));
+c) Utilização do marcador fiscal em conformidade com a Diretiva 95/60/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0012));
 
 d) Utilização do relatório anual sobre as emissões verificado a que se refere o artigo 68.º, n.º 1;
 

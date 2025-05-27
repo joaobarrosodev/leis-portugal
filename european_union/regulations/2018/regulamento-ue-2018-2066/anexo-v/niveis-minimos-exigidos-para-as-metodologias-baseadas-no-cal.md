@@ -1,6 +1,6 @@
 ### Níveis mínimos exigidos para as metodologias baseadas no cálculo envolvendo instalações da categoria A referidas no artigo 19.º, n.º 2, alínea a), e entidades da categoria A referidas no artigo 75.º-E, n.º 2, alínea a), e fatores de cálculo para combustíveis comerciais normalizados utilizados nas instalações das categorias B e C referidas no artigo 19.º, n.º 2, alíneas b) e c), e pelas entidades da categoria B referidas no artigo 75.º-E, n.º 2, alínea b)
 
-| Tipo de atividade/fluxo-fonte | Dados da atividade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0020) | Dados relativos à composição (teor de carbono) [(^*1^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0020) | Fator de oxidação | Fator de conversão |  |
+| Tipo de atividade/fluxo-fonte | Dados da atividade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0020) | Dados relativos à composição (teor de carbono) [(^*1^)](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0020) | Fator de oxidação | Fator de conversão |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Quantidade de combustível ou matéria | Poder calorífico inferior |  |  |  |  |  |
 | **Queima de combustíveis** |  |  |  |  |  |  |
@@ -75,7 +75,7 @@
 | Desgasagem, fugas e emissões fugitivas de CO2 | 2 | n.a. | n.a. | 2 | n.a. | n.a. |
 | (^*1^) Os níveis para o fator de emissão referem-se ao fator de emissão preliminar e o teor de carbono refere-se ao teor de carbono total. Para as matérias mistas, a fração de biomassa é determinada separadamente. O nível 1 é o nível mínimo a aplicar à fração de biomassa no caso de instalações da categoria A e no caso de combustíveis comerciais normalizados para todas as instalações, em conformidade com o artigo 26.º, n.º 1, alínea a). «n.a.» significa «não aplicável». |  |  |  |  |  |  |
 
-| Tipo de fluxo de combustível | Quantidade de combustível introduzido | Fator de conversão da unidade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| Tipo de fluxo de combustível | Quantidade de combustível introduzido | Fator de conversão da unidade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0021) |
 | --- | --- | --- | --- |
 | Combustíveis comerciais normalizados | 2 | 2a/2b | 2a/2b |
 | Outros combustíveis gasosos e líquidos | 2 | 2a/2b | 2a/2b |

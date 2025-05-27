@@ -32,7 +32,7 @@ f) Fatores de emissão, expressos em conformidade com os requisitos previstos no
 
 g) Caso os fatores de emissão relativos aos combustíveis estejam relacionados com a massa e não com a energia, valores determinados de acordo com o artigo 26.º, n.º 5, relativos ao poder calorífico inferior do respetivo fluxo-fonte;
 
-h) Se um fluxo-fonte for um tipo de resíduo, os códigos de resíduos pertinentes em conformidade com a Decisão 2014/955/UE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/573d2de1-e88b-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0027));
+h) Se um fluxo-fonte for um tipo de resíduo, os códigos de resíduos pertinentes em conformidade com a Decisão 2014/955/UE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/7bbb0f73-61ca-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0027));
 
 7) Sempre que seja aplicada uma metodologia de balanço de massas, o fluxo de massa e o teor de carbono de cada fluxo-fonte que entra e sai da instalação, a fração de biomassa, a fração de biomassa com fator de emissão zero, a fração de CRONB ou CCR, a fração de CRONB ou CCR com fator de emissão zero, a fração sintética hipocarbónica, a fração sintética hipocarbónica com fator de emissão zero e o poder calorífico inferior, quando pertinente;
 
