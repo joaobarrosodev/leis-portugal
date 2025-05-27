@@ -16,6 +16,10 @@
 
 8 - Cabe à DGTF proceder aos pagamentos dos financiamentos a título de subvenção aos beneficiários diretos ou intermediários do PRR mediante ordem de pagamento da estrutura de missão 'Recuperar Portugal' que procede à sua emissão em cumprimento dos contratos referidos no n.º 1.
 
+9 - Os investimentos do PRR financiados por apoios recebidos da União Europeia a título de subvenção ao Estado Português e que passam a ser financiados a título de empréstimo, no âmbito da reprogramação, são objeto de restituição pela DGTF/ETF pelo valor dos montantes financiados à entidade pagadora, a AD&C, mediante ordem de transferência da DGTF/ETF para a conta bancária referida no n.º 1 do artigo 10.º do Decreto-Lei n.º 29-B/2021, de 4 de maio, na sua redação atual, determinada por despacho conjunto das áreas governativas do planeamento e das finanças, sob proposta da estrutura de missão ‘Recuperar Portugal’.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 234-A/2025/1 - Diário da República n.º 100/2025, Suplemento, Série I de 2025-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/234-a-2025-919561891), em vigor a partir de 2025-05-27
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 451-A/2023 - Diário da República n.º 246/2023, 2º Suplemento, Série I de 2023-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/451-a-2023-835663443), em vigor a partir de 2023-12-23
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 53-A/2022 - Diário da República n.º 16/2022, 1º Suplemento, Série I de 2022-01-24](https://diariodarepublica.pt/dr/detalhe/portaria/53-a-2022-178050263), em vigor a partir de 2022-01-25
