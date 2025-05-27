@@ -20,9 +20,11 @@
 
 10 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt.
 
-10 - O disposto nos n.os 2, 3, 5 e 6 não é aplicável aos projetos com custos definidos exclusivamente através de tabelas normalizadas de custos unitários, podendo, nesse caso, ser apresentados até dois pedidos de pagamento por operação.
+10 - (Revogado.)
 
 11 - O disposto nos n.os 2 e 3 não é aplicável aos projetos ou parte de projetos com custos definidos através de custos unitários.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 234/2025/1 - Diário da República n.º 100/2025, Série I de 2025-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479), em vigor a partir de 2025-05-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900), em vigor a partir de 2019-07-20
 
