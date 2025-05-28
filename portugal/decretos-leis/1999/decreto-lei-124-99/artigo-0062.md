@@ -19,3 +19,5 @@ Provimento dos assistentes de investigação
 4 - Obtida a aprovação nas provas mencionadas no n.º 2 do artigo 17.º ou obtido o doutoramento em área científica adequada, os assistentes de investigação são imediatamente providos na categoria de investigador auxiliar, ficando providos em lugares supranumerários, caso não haja lugar no quadro.»
 
 4 - Todas as referências feitas, nas disposições do Decreto-Lei n.º 219/92, de 15 de Outubro, transitoriamente mantidas em vigor, ao conselho responsável pelas actividades de formação (CRAF) consideram-se feitas ao conselho científico da respectiva instituição.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

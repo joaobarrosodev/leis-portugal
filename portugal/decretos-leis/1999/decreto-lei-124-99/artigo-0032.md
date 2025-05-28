@@ -15,3 +15,5 @@ d) Deliberar através de votação nominal justificada.
 3 - O presidente do júri só vota em caso de empate, salvo se for investigador ou professor da área científica em que o concurso for aberto, caso em que, se o júri funcionar com número par de membros, terá voto de qualidade.
 
 4 - O júri só pode funcionar quando estiverem presentes pelo menos dois terços dos seus membros.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

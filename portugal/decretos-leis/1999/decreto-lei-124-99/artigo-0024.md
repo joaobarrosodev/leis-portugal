@@ -23,3 +23,5 @@ h) Local de afixação da lista de candidatos admitidos e excluídos e da lista 
 i) Menção expressa de que os requerimentos de admissão a concurso, assim como os documentos que o devam instruir, podem ser entregues pessoalmente ou remetidos pelo correio, com aviso de recepção, expedido até ao termo do prazo fixado;
 
 j) Menção expressa de que a candidatura é admitida se o candidato apresentar no acto de candidatura documento comprovativo de que requereu ao conselho científico da respectiva instituição que lhe seja considerada, para efeitos de concurso, a habilitação detida como habilitação em área científica afim daquela para que é aberto o concurso ou o tempo de serviço prestado em determinada área científica como tendo sido prestado em área científica afim daquela para que é aberto concurso.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

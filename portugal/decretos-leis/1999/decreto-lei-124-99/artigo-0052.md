@@ -27,3 +27,5 @@ j) Participação em júris e comissões de avaliação e emissão de pareceres 
 k) Prestação de serviço docente em estabelecimento de ensino superior quando, com autorização prévia da instituição a que esteja vinculado, se realize sem prejuízo do exercício de funções durante o período normal de serviço e não exceda, em média anual, um total de quatro horas semanais de actividade lectiva;
 
 l) Actividades exercidas, quer no âmbito de contratos entre a instituição a que pertence e outras entidades públicas ou privadas, nacionais, estrangeiras ou internacionais, quer no âmbito de projectos subsidiados por qualquer dessas entidades, desde que se trate de actividades da responsabilidade da instituição e que os encargos com as correspondentes remunerações sejam satisfeitos através de receitas provenientes dos referidos contratos ou subsídios, nos termos do regulamento aprovado pela própria instituição.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

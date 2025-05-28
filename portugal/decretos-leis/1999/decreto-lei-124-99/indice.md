@@ -4,6 +4,8 @@
 
 ### Capítulo I — Das disposições introdutórias
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -12,13 +14,19 @@
 
 ### Capítulo II — Do pessoal investigador
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 #### Secção I — Da carreira de investigação científica
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 4.º — Carreira de investigação científica](artigo-0004.md)
 
 [Artigo 5.º — Conteúdo funcional das categorias da carreira de investigação científica](artigo-0005.md)
 
 #### Secção II — Do pessoal especialmente contratado
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 6.º — Investigador convidado](artigo-0006.md)
 
@@ -28,9 +36,15 @@
 
 ### Capítulo III — Do recrutamento do pessoal investigador
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 #### Secção I — Do recrutamento do pessoal da carreira de investigação
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 ##### Subsecção I — Das formas de recrutamento
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 9.º — Enumeração](artigo-0009.md)
 
@@ -45,6 +59,8 @@
 [Artigo 14.º — Requisição e destacamento](artigo-0014.md)
 
 ##### Subsecção II — Das regras específicas sobre concursos
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 15.º — Âmbito do concurso](artigo-0015.md)
 
@@ -74,6 +90,8 @@
 
 #### Secção II — Das provas de habilitação para o exercício de funções de coordenação científica
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 [Artigo 28.º — Natureza das provas](artigo-0028.md)
 
 [Artigo 29.º — Condições de admissibilidade](artigo-0029.md)
@@ -92,15 +110,23 @@
 
 #### Secção III — Do recrutamento do pessoal investigador especialmente contratado
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 [Artigo 36.º — Recrutamento de investigadores convidados](artigo-0036.md)
 
 [Artigo 37.º — Recrutamento de assistentes de investigação e de estagiários de investigação](artigo-0037.md)
 
 ### Capítulo IV — Do provimento do pessoal investigador
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 #### Secção I — Do provimento do pessoal da carreira de investigação científica
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 ##### Subsecção I — Da nomeação
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 38.º — Nomeação](artigo-0038.md)
 
@@ -112,11 +138,15 @@
 
 ##### Subsecção II — Dos quadros de pessoal
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 [Artigo 42.º — Aprovação](artigo-0042.md)
 
 [Artigo 43.º — Princípios de elaboração dos quadros de pessoal](artigo-0043.md)
 
 #### Secção II — Do provimento do pessoal investigador especialmente contratado
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 44.º — Provimento e recondução de investigadores convidados, de assistentes de investigação e de estagiários de investigação](artigo-0044.md)
 
@@ -128,7 +158,11 @@
 
 ### Capítulo V — Da prestação das funções de investigação
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 #### Secção I — Das disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 48.º — Âmbito das funções de investigação](artigo-0048.md)
 
@@ -137,6 +171,8 @@
 [Artigo 50.º — Exercício de funções dirigentes](artigo-0050.md)
 
 #### Secção II — Dos regimes de prestação de serviço
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 51.º — Regimes de prestação de serviço](artigo-0051.md)
 
@@ -152,21 +188,29 @@
 
 #### Secção III — Do regime retributivo
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 [Artigo 57.º — Remuneração](artigo-0057.md)
 
 [Artigo 58.º — Férias, faltas e licenças](artigo-0058.md)
 
 #### Secção IV — Dos direitos de propriedade industrial
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 [Artigo 59.º — Direitos de propriedade industrial](artigo-0059.md)
 
 #### Secção V — Antiguidade e aposentação
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 60.º — Antiguidade](artigo-0060.md)
 
 [Artigo 61.º — Aposentação](artigo-0061.md)
 
 ### Capítulo VI — Das disposições finais e transitórias
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
 
 [Artigo 62.º — Regime transitório](artigo-0062.md)
 

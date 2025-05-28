@@ -23,3 +23,5 @@
 11 - O pessoal investigador abrangido pelo presente artigo considera-se sempre provido por urgente conveniência de serviço, tendo direito a ser abonado das correspondentes remunerações desde o dia da entrada em efectivo exercício de funções.
 
 12 - Os investigadores convidados, os assistentes de investigação e os estagiários de investigação podem exercer as suas funções, tanto em regime de dedicação exclusiva, como em regime de tempo integral, sem prejuízo do disposto no n.º 3 do artigo 51.º
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

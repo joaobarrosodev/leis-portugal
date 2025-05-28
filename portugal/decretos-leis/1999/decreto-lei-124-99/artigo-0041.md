@@ -11,3 +11,5 @@ a) A impossibilidade de requerer e obter dispensa de prestação de serviço na 
 b) A passagem do regime de dedicação exclusiva para o tempo integral ou, se o serviço já estiver a ser prestado neste regime, a impossibilidade de transitar para o regime de dedicação exclusiva.
 
 4 - Os relatórios referidos no n.º 1 do presente artigo e no n.º 1 do artigo 39.º devem, juntamente com os pareceres que sobre eles forem emitidos, ser objecto de divulgação através do meio entendido como mais adequado pela instituição e colocados à disposição do público em geral nos centros de documentação dessa instituição.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

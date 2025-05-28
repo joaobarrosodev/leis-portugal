@@ -14,4 +14,6 @@ b) Possuam mestrado na área científica do concurso, no caso de recrutamento pa
 
 5 - No âmbito das universidades e de outras instituições de ensino superior, a abertura dos concursos documentais prevista neste artigo faz-se com respeito pelo princípio da autonomia universitária e pela legislação em vigor sobre o sistema de ensino superior.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 > Alterado pelo/a Artigo único do/a [Lei n.º 157/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/157-1999-570560), em vigor a partir de 1999-09-19

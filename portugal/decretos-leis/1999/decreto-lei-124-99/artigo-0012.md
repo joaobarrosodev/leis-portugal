@@ -9,3 +9,5 @@ b) Os investigadores-coordenadores de outra instituição, da área científica 
 c) Os indivíduos que possuam o grau de doutor na área científica do concurso ou em área científica considerada pelo conselho científico como afim daquela para que é aberto o concurso ou, ainda, os que, embora doutorados em área diversa, possuam currículo científico relevante nessas áreas e que, em qualquer dos casos, contem um mínimo de seis anos de experiência profissional nessas áreas após a obtenção do doutoramento e tenham sido aprovados em provas públicas de habilitação ou de agregação.
 
 2 - O concurso consiste na apreciação do curriculum vitae e da obra científica dos candidatos.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

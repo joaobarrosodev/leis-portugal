@@ -7,3 +7,5 @@
 3 - Compete ao conselho científico aprovar o seu regulamento interno.
 
 4 - A lei orgânica da instituição ou o regulamento interno do conselho científico devem assegurar que este órgão funcione de forma eficiente, podendo, em atenção ao número de membros que o compõem, prever-se, designadamente, o seu funcionamento em secções ou a existência de uma comissão coordenadora do conselho científico.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

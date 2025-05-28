@@ -11,3 +11,5 @@
 5 - A deliberação final do júri é homologada pelo dirigente máximo da instituição e publicada no Diário da República.
 
 6 - Da homologação cabe recurso contencioso, a interpor nos termos gerais.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

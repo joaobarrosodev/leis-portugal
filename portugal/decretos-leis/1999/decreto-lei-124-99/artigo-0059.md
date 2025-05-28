@@ -11,3 +11,5 @@
 5 - O não cumprimento das obrigações previstas por parte do inventor individual, da equipa inventora ou da instituição de investigação acarreta a perda dos direitos que, respectivamente, lhes são reconhecidos neste artigo.
 
 6 - O disposto nos números anteriores não é aplicável aos direitos de propriedade industrial gerado no decurso de investigação sob contrato com entidades terceiras sempre que os respectivos contratos estipulem de modo diverso.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

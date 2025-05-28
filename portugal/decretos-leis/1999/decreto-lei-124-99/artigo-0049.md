@@ -43,3 +43,5 @@ t) Desempenho de outras funções, dentro ou fora do País, que, por despacho mi
 2 - O tempo de serviço prestado nas situações constantes do número anterior suspende, na falta de requerimento dos interessados em contrário, a contagem dos prazos de apresentação dos relatórios curriculares referidos nos artigos 39.º e 41.º e a duração dos vínculos contratuais do pessoal investigador especialmente contratado.
 
 3 - O pessoal investigador pode, no termo do exercício das funções mencionadas no n.º 1, solicitar a dispensa da prestação de serviço prevista no artigo 54.º do presente diploma, por período até um ano, para efeitos de actualização científica e técnica.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28

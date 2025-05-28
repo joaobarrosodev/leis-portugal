@@ -14,4 +14,6 @@
 
 7 - A lista de classificação final deve ser elaborada até ao 60.º dia posterior à data da homologação da lista de candidatos admitidos e excluídos, caso não esteja pendente recurso contencioso de anulação com efeito suspensivo.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), em vigor a partir de 2025-05-28
+
 > Alterado pelo/a Artigo único do/a [Lei n.º 157/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/157-1999-570560), em vigor a partir de 1999-09-19
