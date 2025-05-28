@@ -29,3 +29,5 @@ l) Monitorizar a gestão do processo de atribuição de compensações financeir
 m) Manter o inventário dos valores mobiliários do Estado e das participações de serviços e fundos autónomos no capital de sociedades e assegurar a gestão operacional da carteira do Estado;
 
 n) Recolher, tratar e divulgar informação relacionada com a função tutelar e acionista do Estado e com as relações contratuais no âmbito de atividades que envolvam obrigações de serviço de interesse geral.
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 235/2025/1 - Diário da República n.º 101/2025, Série I de 2025-05-27](https://diariodarepublica.pt/dr/detalhe/portaria/235-2025-919523555), em vigor a partir de 2025-05-28

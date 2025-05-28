@@ -21,3 +21,5 @@ h) Coordenar e acompanhar as respostas ao Tribunal de Contas em todas as vertent
 i) Elaborar os relatórios respeitantes ao setor empresarial do Estado, coordenar e preparar com as restantes unidades orgânicas a informação a facultar relativa ao setor empresarial do Estado, bem como a sua análise crítica;
 
 j) Propor, em articulação com a Direção de Serviços de Participações do Estado, as linhas estratégicas de atuação das empresas do setor empresarial do Estado, nomeadamente em termos de entidades públicas reclassificadas, entidades públicas não reclassificadas e setoriais.
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 235/2025/1 - Diário da República n.º 101/2025, Série I de 2025-05-27](https://diariodarepublica.pt/dr/detalhe/portaria/235-2025-919523555), em vigor a partir de 2025-05-28

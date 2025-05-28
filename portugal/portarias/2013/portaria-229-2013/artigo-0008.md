@@ -23,3 +23,5 @@ i) Assegurar os procedimentos de tratamento do expediente e restante documentaç
 j) Organizar e administrar o arquivo da DGTF;
 
 k) Assegurar a satisfação das necessidades da DGTF no âmbito das infraestruturas informáticas e dos sistemas de informação, em articulação com a entidade responsável no âmbito do Ministério das Finanças.
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 235/2025/1 - Diário da República n.º 101/2025, Série I de 2025-05-27](https://diariodarepublica.pt/dr/detalhe/portaria/235-2025-919523555), em vigor a partir de 2025-05-28

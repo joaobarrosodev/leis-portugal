@@ -23,3 +23,5 @@ i) Assegurar o acompanhamento e o controlo do exercício dos mandatos de gestão
 j) Controlar e atualizar os sistemas de informação de recuperação dos créditos do Tesouro;
 
 k) Promover, negociar e executar acordos de reestruturação de créditos, nomeadamente sobre os países em desenvolvimento.
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 235/2025/1 - Diário da República n.º 101/2025, Série I de 2025-05-27](https://diariodarepublica.pt/dr/detalhe/portaria/235-2025-919523555), em vigor a partir de 2025-05-28

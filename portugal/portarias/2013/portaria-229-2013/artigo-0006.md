@@ -14,4 +14,6 @@ e) Elaborar, atualizar e gerir o inventário, em suporte físico e digital dos b
 
 f) Recolher, tratar e processar a informação relativa aos imóveis para a constituição e gestão de uma base de dados de gestão do património imobiliário público.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 235/2025/1 - Diário da República n.º 101/2025, Série I de 2025-05-27](https://diariodarepublica.pt/dr/detalhe/portaria/235-2025-919523555), em vigor a partir de 2025-05-28
+
 > Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 60/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2023-216055960), em vigor a partir de 2023-07-25

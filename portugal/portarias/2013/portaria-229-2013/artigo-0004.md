@@ -23,3 +23,5 @@ i) Processar as despesas de funcionamento e de investimento;
 j) Elaborar a conta de gerência;
 
 k) Colaborar com a Secretaria-Geral do Ministério das Finanças na gestão dos recursos financeiros e contribuir para a definição de políticas e técnicas de gestão racional dos mesmos, tendo em vista a sua valorização e adequação às necessidades da DGTF.
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 235/2025/1 - Diário da República n.º 101/2025, Série I de 2025-05-27](https://diariodarepublica.pt/dr/detalhe/portaria/235-2025-919523555), em vigor a partir de 2025-05-28
