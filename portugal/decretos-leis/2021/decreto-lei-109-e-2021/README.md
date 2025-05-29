@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-12-09 | Decreto-Lei n.º 109-E/2021 |
+| 2025-05-29 | Decreto-Lei n.º 70/2025 |

@@ -9,3 +9,5 @@
 4 - O tempo de serviço prestado no MENAC considera-se, para todos os efeitos, nomeadamente antiguidade e promoção, como prestado nas categorias e nas carreiras que as pessoas referidas nos n.os 1 e 2 ocupavam no momento da designação, mantendo os/as designados/as todos os direitos, subsídios, regalias sociais, remuneratórias e quaisquer outras correspondentes a essas categorias e carreiras, não podendo, pelo não exercício de atividade, ser prejudicados nas alterações de posicionamento remuneratório a que, entretanto, tenham adquirido direito, nem nos concursos a que se submetam.
 
 5 - Durante o exercício de funções no MENAC, as pessoas referidas nos n.os 1 e 2 não estão sujeitas a avaliação de desempenho, não podendo, contudo, ser prejudicadas na carreira, na antiguidade, na remuneração ou em quaisquer outros efeitos associados àquela avaliação.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29

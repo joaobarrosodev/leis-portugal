@@ -19,3 +19,5 @@ g) Concentrar e difundir informação destinada a melhorar os níveis de preven�
 h) Concertar a atuação das inspeções-gerais ou entidades equiparadas e inspeções regionais com vista à melhor execução dos planos de atividades em matéria de prevenção da corrupção;
 
 i) Elaborar a proposta de orçamento.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29

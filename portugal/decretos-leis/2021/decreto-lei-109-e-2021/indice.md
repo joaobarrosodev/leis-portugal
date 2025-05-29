@@ -20,13 +20,35 @@
 
 [Artigo 9.º — Presidente](artigo-0009.md)
 
+[Artigo 9.º-A — Competências do Conselho de Administração](artigo-0009-a.md)
+
+[Artigo 9.º-B — Composição, designação, mandato do Conselho de Administração](artigo-0009-b.md)
+
+[Artigo 9.º-C — Funcionamento do Conselho de Administração](artigo-0009-c.md)
+
+[Artigo 9.º-D — Exclusividade e estatuto remuneratório dos membros do Conselho de Administração](artigo-0009-d.md)
+
 [Artigo 10.º — Competências do/a Presidente](artigo-0010.md)
 
 [Artigo 11.º — Vice-Presidente](artigo-0011.md)
 
-[Artigo 12.º — Conselho Consultivo](artigo-0012.md)
+[Artigo 12.º — Competências do Conselho Consultivo](artigo-0012.md)
 
 [Artigo 13.º — Composição do Conselho Consultivo](artigo-0013.md)
+
+[Artigo 13.º-A — Competências do Fiscal Único](artigo-0013-a.md)
+
+[Artigo 13.º-B — Designação, mandato e remuneração do Fiscal Único](artigo-0013-b.md)
+
+[Artigo 13.º-C — Serviços](artigo-0013-c.md)
+
+[Artigo 13.º-D — Unidade de Planeamento, Prevenção e Informação](artigo-0013-d.md)
+
+[Artigo 13.º-E — Unidade de Fiscalização e Contraordenações](artigo-0013-e.md)
+
+[Artigo 13.º-F — Secretaria-Geral](artigo-0013-f.md)
+
+[Artigo 13.º-G — Pessoal](artigo-0013-g.md)
 
 [Artigo 14.º — Comissão de Acompanhamento](artigo-0014.md)
 
@@ -54,11 +76,15 @@
 
 [Artigo 26.º — Instalação do Mecanismo Nacional Anticorrupção](artigo-0026.md)
 
+[Artigo 26.º-A — Dados pessoais](artigo-0026-a.md)
+
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
 
 [Artigo 28.º — Produção de efeitos](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Regime geral da prevenção da corrupção](anexo/anexo.md)
 

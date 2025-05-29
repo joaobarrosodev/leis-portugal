@@ -2,30 +2,34 @@
 
 1 - O Conselho Consultivo integra:
 
-a) O/a inspetor/a-geral de Finanças;
+a) O/A Presidente do Conselho de Administração, que preside, sem direito a voto;
 
-b) O/a inspetor/a-geral dos Serviços de Justiça;
+b) Os/as vogais do Conselho de Administração, sem direito a voto;
 
-c) O/a inspetor/a-geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território;
+c) Os dirigentes máximos dos órgãos sectoriais e regionais de controlo interno, previstos no n.º 3 do artigo 4.º do Decreto-Lei n.º 166/98, de 25 de junho;
 
-d) O/a inspetor/a-geral da Autoridade de Segurança Alimentar e Económica;
+d) Um/a representante do/a Presidente do Tribunal de Contas, sem direito a voto no que respeita às matérias previstas nas alíneas b) a d) do n.º 1 do artigo 12.º;
 
-e) O/a inspetor/a-geral da Educação e Ciência;
+e) Um/a magistrado/a do Ministério Público em representação do/a Procurador/a-Geral da República;
 
-f) O/a inspetor/a-geral das Atividades em Saúde;
+f) Um/a representante da Ordem dos Advogados;
 
-g) O/a secretário/a-geral da Economia;
+g) (Revogada.)
 
-h) O/a diretor/a de Serviços Jurídicos, Auditoria e Inspeção da Secretaria-Geral da Presidência do Conselho de Ministros;
+h) (Revogada.)
 
-i) Um/a inspetor/a regional por cada Região Autónoma, designado/a pelo órgão regional competente;
+i) (Revogada.)
 
-j) Um/a magistrado/a do Ministério Público em representação do/a Procurador/a-Geral da República;
+j) (Revogada.)
 
-k) Um/a representante da Ordem dos Advogados;
+k) (Revogada.)
 
-l) Uma pessoa de reconhecido mérito, que se tenha distinguido na investigação e estudo dos fenómenos da corrupção e criminalidade conexa, cooptada pelos demais membros, por um mandato de três anos;
+l) Uma pessoa de reconhecido mérito, que se tenha distinguido na investigação e estudo dos fenómenos da corrupção e criminalidade conexa, cooptado pelos demais membros não cooptados, por um mandato de quatro anos;
 
-m) Um/a representante indicado/a conjuntamente pelas organizações empresariais com assento na Comissão Permanente de Concertação Social, por um mandato de três anos.
+m) Um/a representante indicado/a conjuntamente pelas organizações empresariais com assento na Comissão Permanente de Concertação Social, por um mandato de quatro anos;
 
-2 - O/a Presidente do MENAC pode, por sua iniciativa ou sob proposta de algum dos membros do Conselho Consultivo, convidar a estar presentes nas reuniões deste Conselho, sem direito a voto, pessoas cujo contributo considere importante para as matérias a apreciar em cada reunião.
+n) Um/a representante das organizações não governamentais que exerçam a sua atividade na área da investigação, estudo e combate aos fenómenos da corrupção e criminalidade conexa, cooptado/a pelos demais membros não cooptados, por um mandato de quatro anos.
+
+2 - O/a Presidente do Conselho de Administração pode, por sua iniciativa ou sob proposta de algum dos membros do Conselho Consultivo, convidar a estar presentes nas reuniões deste Conselho, sem direito a voto, pessoas cujo contributo considere importante para as matérias a apreciar em cada reunião.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29

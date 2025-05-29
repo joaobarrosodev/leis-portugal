@@ -24,7 +24,7 @@ h) Produzir e divulgar regularmente informação sobre a corrupção e infraçõ
 
 i) Criar bancos de informação e operar uma plataforma comunicacional que facilite a troca de informações sobre estratégias e boas práticas de prevenção, deteção e repressão da corrupção e infrações conexas entre as entidades públicas com responsabilidades em matéria de prevenção e repressão da corrupção e infrações conexas;
 
-j) Elaborar o relatório anual anticorrupção e apresentá-lo ao Governo;
+j) Elaborar o relatório anual anticorrupção e apresentá-lo à Assembleia da República e ao Governo;
 
 k) Coordenar a conceção e execução do programa do mês anticorrupção;
 
@@ -41,3 +41,5 @@ p) Instaurar, instruir e decidir processos relativos à prática de contraordena
 q) Desenvolver, incentivar ou patrocinar, por si ou em colaboração com outras entidades, estudos, inquéritos, publicações, ações de formação e outras iniciativas semelhantes.
 
 4 - O MENAC não pode exercer atividades ou usar os seus poderes fora do âmbito das suas atribuições, nem dedicar os seus recursos a fins não relacionados com a sua missão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29

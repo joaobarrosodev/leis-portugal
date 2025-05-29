@@ -11,3 +11,5 @@
 5 - No caso de o/a nomeado/a ser trabalhador/a com relação jurídica de emprego público com a Administração Pública, central, regional ou local, ou exercer funções junto de outras entidades públicas, pode optar, mediante autorização expressa constante do ato de nomeação, pelo estatuto remuneratório correspondente ao posto de trabalho de origem.
 
 6 - O mandato do/a Vice-Presidente do MENAC é único e tem a duração de seis anos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29

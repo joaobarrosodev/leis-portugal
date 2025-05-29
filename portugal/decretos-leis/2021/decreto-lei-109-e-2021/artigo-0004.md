@@ -4,7 +4,7 @@
 
 2 - O MENAC e os titulares dos seus órgãos não podem, no exercício das suas funções, receber ou solicitar orientações ou determinações do Governo ou de qualquer entidade pública ou privada.
 
-3 - O/a Presidente e o/a Vice-Presidente do MENAC só podem ser destituídos mediante resolução do Conselho de Ministros, fundamentada em motivo justificado, após audição do/a Presidente do Tribunal de Contas e do/a Procurador/a-Geral da República.
+3 - Os membros do Conselho de Administração do MENAC só podem ser destituídos mediante resolução do Conselho de Ministros, fundamentada em motivo justificado, após audição do/a Presidente do Tribunal de Contas e do/a Procurador/a-Geral da República.
 
 4 - Entende-se que existe motivo justificado sempre que se verifique falta grave no exercício das suas funções, nomeadamente nos casos de:
 
@@ -13,3 +13,5 @@ a) Desrespeito grave ou reiterado das normas legais, em particular do presente d
 b) Incumprimento do dever de exercício de funções em regime de exclusividade ou violação grave ou reiterada do dever de reserva e de sigilo profissional;
 
 c) Incumprimento substancial e injustificado do plano de atividades ou do orçamento do MENAC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29

@@ -13,3 +13,5 @@
 6 - O/a sucessor/a do/a Presidente é nomeado/a nos 60 dias anteriores ao termo do mandato deste/a.
 
 7 - O/a Presidente cessante mantém-se em funções até ao início do mandado do/a seu/sua sucessor/a.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 70/2025 - Diário da República n.º 82/2025, Série I de 2025-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2025-916268331), em vigor a partir de 2025-05-29
