@@ -1,35 +1,38 @@
 ## Parte C — Requisitos fitossanitários
 
-As plantas hortícolas devem estar suficientemente isentas de sintomas de organismos nocivos que diminuam o seu valor de utilização, nomeadamente dos que constam no quadro ii.
-As plantas hortícolas que apresentem sinais ou sintomas atribuíveis a organismos nocivos para os quais não existam tratamentos eficazes devem ser eliminadas.
-QUADRO II
-Lista de organismos nocivos e doenças específicas com incidência significativa na qualidade
+Os materiais de propagação e plantação de espécies hortícolas devem, pelo menos através de uma inspeção visual, ser considerados, no local de produção, praticamente isentos de todas as pragas enumeradas no quadro ii relativamente aos respetivos materiais de propagação e plantação.
 
-| Género ou espécie | Organismos nocivos e doenças específicas |  |  |  |
-| --- | --- | --- | --- | --- |
-| Insetos, ácaros e nemátodos<br>em todas as fases<br>do seu desenvolvimento | Bactérias | Fungos | Vírus e organismos similares |  |
-|  |  |  |  |  |
-| 1 - Allium cepa, aggregatum L. | Delia spp.<br>Ditylenchus dipsaci.<br>Thysanoptera, em especial Thrips tabaci. |  | Botrytis spp.<br>Perenospora destructor.<br>Sclerotium cepivorum. | Todos, em especial Onion yellow dwarf virus. |
-| 2 - Allium cepa, cepa L. ... | Delia spp.<br>Ditylenchus dipsaci.<br>Meloidogyne spp.<br>Thysanoptera, em especial Thrips tabaci. | Pseudomonas spp. | Botrytis spp.<br>Fusarium oxysporum f. sp. cepae.<br>Perenospora destructor.<br>Sclerotium cepivorum. | Todos, em especial Onion yellow dwarf virus. |
-| 3 - Allium fistulosum L. ... | Delia spp.<br>Ditylenchus dipsaci.<br>Thysanoptera, em especial Thrips tabaci. |  | Sclerotium cepivorum. | Todos, em especial Onion yellow dwarf virus. |
-| 4 - Allium porrum L. ... | Delia spp.<br>Ditylenchus dipsaci.<br>Meloidogyne spp.<br>Thysanoptera. | Pseudomonas spp. | Alternaria porri spp.<br>Fusarium culmorum.<br>Phytophtora porri.<br>Sclerotium cepivorum. | Todos, em especial Leek yellow strip virus. |
-| 5 - Allium sativum L. ... | Aceria tulipae.<br>Delia spp.<br>Ditylenchus dipsaci.<br>Thysanoptera. | Pseudomonas fluorescens. | Sclerotium cepivorum. | Todos, em especial Onion yellow dwarf virus. |
-| 6 - Apium graveolens L. ... | Acidia heraclei.<br>Lygus spp.<br>Psila rosae.<br>Thysanoptera, em especial Frankliniella occidentalis.<br>Thrips tabaci. | Erwinia carotovora subsp. Carotovora.<br>Pseudomonas syringae pv. apii. | Fusarium oxysporum f. sp. apii.<br>Phoma apiicola.<br>Pythium spp.<br>Sclerotinia sclerotiorum.<br>Septoria apiicola. | Todos, em especial Celery mosaic virus e Cucum mosaic virus. |
-| 7 - Asparagus officinalis L. | Brachyorynella asparagi.<br>Hypopta caestrum.<br>Platyparea poeclyoptra. |  | Fusarium spp.<br>Rhizoctonia violacea. | Todos. |
-| 8 - Beta vulgaris L. ... | Pegomyia betae. |  | Phoma betae. | Todos, em especial Beet necrotic yellow vein virus. |
-| 9 - Brassica oleracea L. ... | Aleurodidae.<br>Aphididae.<br>Heterodera spp.<br>Lepidoptera, em especial Pieris brassicae.<br>Thysanoptera, em especial Frankliniella occidentalis | Pseudomonas syringae pv. maculicola.<br>Xanthomonas campestris pv. Campestris. | Alternaria brassicae<br>Mycosphaerella spp.<br>Phoma lingam.<br>Plasmodiophora brassicae<br>Pythium spp.<br>Rhizoctonia solani.<br>Peronospora brassicae. | Todos, em especial Cauliflower mosaic virus, Turnip mosaic virus. |
-| 10 - Brassica rapa L. ... | Aphididae.<br>Lepidoptera, em especial Pieris brassicae. | Erwinia carotovora. Xanthomonas campestris pv. campestris. | Alternaria brassicae.<br>Botrytis cinerea.<br>Mycosphaerella spp.<br>Phoma lingam.<br>Plasmodiophora brassicae.<br>Sclerotinia spp. | Todos, em especial Tospoviruses. |
-| 11 - Capsicum annuum L. | Aleyrodidae.<br>Leptinotarsa decemlineata.<br>Ostrinia nubilalis.<br>Phthorimaea operculella.<br>Tetranychidae<br>Thysanoptera, em especial Frankliniella occidentalis. |  | Leveillula taurica.<br>Pyrenochaeta lycopersici.<br>Phythium spp.<br>Phytophthora capsici.<br>Verticillium albo-atrum.<br>Verticillium dahliae | Todos, em especial Cucumber mosaic virus, Tomato mosaic virus, Pepper mild mottle virus e Tobacco mosaic virus. |
-| 12 - Cichorium endivia L. ... | Aphididae.<br>Thysanoptera, em especial Frankliniella occidentalis. |  | Botrytis cinerea.<br>Erysiphe cichoriacearum.<br>Sclerotinia spp. | Todos, em especial Beet western yellow virus e Lettuce mosaic virus. |
-| 13 - Cichorium intybus L. ... | Aphididae.<br>Napomyza cichorii.<br>Apion assimile. | Erwinia carotovora.<br>Erwinia chrysanthemi.<br>Pseudomonas marginalis. | Phoma exigua.<br>Phytophthora<br>erythroseptica.<br>Pythium spp.<br>Sclerotinia spp. |  |
-| 14 - Citrullus lanatus (Thumb.) Matsum et Nakai | Aleyrodidae.<br>Aphididae.<br>Meloidogyne spp.<br>Polyphagotarsonemus latus<br>Tetranychus spp.<br>Thysanoptera, em especial Frankliniella occidentalis. |  | Colletotrichum lagenarium. | Todos, em especial Watermelon mosaic virus 2. |
-| 15 - Cucumis melo L. ... | Aleyrodidae.<br>Aphididae.<br>Meloidogyne spp.<br>Polyphagotarsonemus latus.<br>Tetranychus spp.<br>Thysanoptera, em especial Frankliniella occidentalis | Pseudomonas syringae pv. lachrymans | Colletotrichum lagenarium.<br>Fusarium spp.<br>Pythium spp.<br>Sphaerotheca fuliginea.<br>Verticillium spp. | Todos, em especial Cucumber green mottle virus, Cucumber mosaic virus e Squash mosaic virus. |
-| 16 - Cucumis sativus L. ... | Aleyrodidae.<br>Aphididae.<br>Meloidogyne spp.<br>Polyphagotarsonemus latus.<br>Tetranychus spp.<br>Thysanoptera, em especial Frankliniella occidentalis | Pseudomonas syringae pv. lachrymans | Fusarium spp.<br>Phytophthora spp.<br>Pseudoperonospora cubensis.<br>Pythium spp.<br>Rhizoctonia spp.<br>Sphaerotheca fuliginea.<br>Verticillium spp | Todos. |
-| 17 - Cucurbita maxima Duchesne | Aleyrodidae.<br>Aphididae.<br>Meloidogyne spp.<br>Polyphagotarsonemus latus.<br>Tetranychus spp.<br>Thysanoptera, em especial Frankliniella occidentalis |  |  | Todos. |
-| 18 - Cucurbita pepo L. ... | Aleyrodidae.<br>Aphididae.<br>Delia platura.<br>Meloidogyne spp.<br>Polyphagotarsonemus latus<br>Tetranychus spp.<br>Thysanoptera, em especial Frankliniella occidentalis. | Pseudomonas syringae pv. lachrymans | Fusarium spp.<br>Sphaerotheca fuliginea.<br>Verticillium spp. | Todos, em especial Cucumber mosaic virus, Squash mosaic virus, Zucchini yellow mosaic virus e Tospoviruses. |
-| 19 - Cynara cardunculus L. | Aleyrodidae.<br>Aphididae.<br>Thysanoptera. |  | Bremia lactucae.<br>Leveillula taurica f. sp. cynara.<br>Phythium spp.<br>Rhizoctonia solani.<br>Sclerotium rolfsii.<br>Sclerotinia sclerotiorum.<br>Verticillium spp. | Todos. |
-| 20 - Foeniculum vulgare Mill. | Aleyrodidae<br>Aphididae<br>Thysanoptera, em especial Frankliniella occidentalis. | Erwinia carotovora subsp carotovora.<br>Pseudomonas marginalis margi pv. nalis. | Cercospora foeniculi.<br>Phytophthora syringae. | Celery mosaic vírus. |
-| 21 - Lactuca sativa L. ... | Aphididae.<br>Meloidogyne spp.<br>Thysanoptera, em especial Frankliniella occidentalis. |  | Botrytis cinerea.<br>Bremia lactucae.<br>Phythium spp. | Todos, em especial Lettuce big vein.<br>Lettuce mosaic virus e Lettuce ring necrosis. |
-| 22 - Solanum lycopersicum. | Aleyrodidae.<br>Aphididae.<br>Hauptidia maroccana.<br>Meloidogyne spp.<br>Tetranychus spp.<br>Thysanoptera, em especial Frankliniella occidentalis.<br>Vasates lycopersici. | Pseudomonas syringae pv. tomato. | Alternaria solani.<br>Cladosporum fulvum.<br>Clletotrichum coccoides<br>Didymella lycopersici.<br>Fusarium oxysporum.<br>Leveilluea taurica.<br>Phytophthora nicotianae.<br>Pyrenochaeta lycopersici.<br>Pythium spp.<br>Rhizoctonia solani.<br>Sclerotinia sclerotiorum.<br>Verticillium spp. | Todos, em especial Cucumber mosaic virus, Potato virus X, Potato virus Y, Tobacco mosaic virus e Tomato Yellow leaf curl virus. |
-| 23 - Rheum rhabarbarum L. |  | Agrobacterium tumefaciens.<br>Erwinia rhapontici. | Armillariella melea.<br>Rhizoctonia solani.<br>Sclerotinia sclerotiorum.<br>Sclerotium rolfsii.<br>Verticillium dahliae. | Todos. |
-| 24 - Solanum melongena L. | Aleyrodidae.<br>Aphididae.<br>Hemitarsonemus latus.<br>Leptinotarsa decemlineata.<br>Meloidogyne spp.<br>Tetranychidae spp.<br>Thysanoptera, em especial Frankliniella occidentalis. |  | Fusarium spp.<br>Leveillula taurica f. sp. cynara.<br>Rhizoctonia solani.<br>Pythium spp.<br>Sclerotinia sclerotiorum.<br>Verticillium spp. | Todos, em especial Cucumber mosaic virus, Eggplant mosaic virus, Potato virus Y, Tobacco mosaic virus. |
+A presença de pragas regulamentadas não sujeitas a quarentena (RNQP) nos materiais de propagação e plantação de espécies hortícolas comercializados não deve, pelo menos através de uma inspeção visual, exceder os respetivos limiares estabelecidos no quadro ii.
+
+Os materiais de propagação e plantação de espécies hortícolas devem, através de uma inspeção visual, ser considerados praticamente isentos de quaisquer pragas, com exceção das pragas enumeradas no quadro ii no que se refere aos respetivos materiais de propagação e plantação, que reduzam a sua utilidade e qualidade.
+
+Os materiais de propagação e plantação de produtos hortícolas devem cumprir igualmente os requisitos relativos às pragas de quarentena da União, às pragas de quarentena de zonas protegidas e às pragas regulamentadas não sujeitas a quarentena estabelecidos no [Regulamento (UE) 2016/2031](http://data.europa.eu/eli/reg/2016/2031/oj?locale=pt) e nos atos de execução adotados no âmbito desse regulamento, incluindo as medidas adotadas nos termos do artigo 30.º, n.º 1, do mesmo regulamento.
+
+QUADRO II
+
+RNQP relativas a materiais de propagação e plantação de espécies hortícolas
+
+| RNQP ou sintomas causados por RNQP | Material de propagação e plantação de espécies hortícolas (género ou espécie) | Limiar para a presença de RNQP nos materiais de propagação e plantação de espécies hortícolas |
+| --- | --- | --- |
+| Bactérias |  |  |
+| Clavibacter michiganensis ssp. michiganensis (Smith)Davis et al. [CORBMI] | Solanum lycopersicum L. | 0 % |
+| Xanthomonas euvesicatoriaJones et al. [XANTEU] | Capsicum annuum L., Solanum lycopersicum L. | 0 % |
+| Xanthomonas gardneri (ex Šutič 1957) Jones et al.[XANTGA] | Capsicum annuum L., Solanum lycopersicum L. | 0 % |
+| Xanthomonas perforans Jones et al. [XANTPF] | Capsicum annuum L., Solanum lycopersicum L. | 0 % |
+| Xanthomonas vesicatoria (ex Doidge) Vauterin et al.[XANTVE] | Capsicum annuum L., Solanum lycopersicum L. | 0 % |
+| Fungos e oomicetas |  |  |
+| Fusarium Link (género anamórfico) [1FUSAG], exceto Fusarium oxysporum f. sp. albedinis (Kill. & Maire) W. L. Gordon [FUSAAL] e Fusarium circinatum Nirenberg & O’Donnell [GIBBCI] | Asparagus officinalis L. | 0 % |
+| Helicobasidium brebissonii(Desm.) Donk [HLCBBR] | Asparagus officinalis L. | 0 % |
+| Stromatinia cepivora Berk. [SCLOCE] | Allium cepa L., Allium fistulosum L., Allium porrum L., Allium sativum L. | 0 % |
+| Verticillium dahliae Kleb. [VERTDA] | Cynara cardunculus L. | 0 % |
+| Nemátodes |  |  |
+| Ditylenchus dipsaci (Kuehn) Filipjev [DITYDI] | Allium cepa L., Allium sativum L. | 0 % |
+| Vírus, viroides, doenças similares a vírus e fitoplasmas |  |  |
+| Leek yellow stripe virus [LYSV00] | Allium sativum L. | 1 % |
+| Onion yellow dwarf virus [OYDV00] | Allium cepa L., Allium sativum L. | 1 % |
+| Potato spindle tuber viroid [PSTVD0] | Capsicum annuum L., Solanum lycopersicum L. | 0 % |
+| Vírus do fruto rugoso castanho do tomateiro [ToBRFV] | Capsicum annuum L., com exceção de material pertencente a uma variedade reconhecidamente resistente ao ToBRFV.Solanum lycopersicum L. e seus híbridos. | 0 % |
+| Tomato spotted wilt tospovirus [TSWV00] | Capsicum annuum L., Lactuca sativa L., Solanum lycopersicum L., Solanum melongena L. | 0 % |
+| Tomato yellow leaf curl virus [TYLCV0] | Solanum lycopersicum L. | 0 % |
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 241/2025/1 - Diário da República n.º 102/2025, Série I de 2025-05-28](https://diariodarepublica.pt/dr/detalhe/portaria/241-2025-919680147), em vigor a partir de 2025-05-29
