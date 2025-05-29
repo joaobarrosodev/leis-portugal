@@ -36,4 +36,12 @@
 
 [Artigo 17.º — Entrada em vigor e produção de efeitos](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — (a que se refere o artigo 6.º)
+
+[Parte Tabela I — Comparticipação para as UMDR, ULDM e UDPA](anexo/parte-tabela-i.md)
+
+[Tabela II — Comparticipação para os Cuidados Continuados Integrados de Saúde Mental para os Adultos](anexo/tabela-ii.md)
+
+[Tabela III — Comparticipação para os Cuidados Continuados Integrados de Saúde Mental para a Infância e Adolescência (I-A)](anexo/tabela-iii.md)

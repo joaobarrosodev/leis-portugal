@@ -1,0 +1,1 @@
+30 de novembro de 2023. - O Secretário de Estado da Segurança Social, Gabriel Gameiro Rodrigues Bastos. - 28 de novembro de 2023. - A Secretária de Estado da Inclusão, Ana Sofia Pedroso Lopes Antunes.

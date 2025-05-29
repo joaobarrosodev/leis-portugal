@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-12-12 | Despacho n.º 12678/2023 |
+| 2025-05-29 | Despacho n.º 5991/2025 - 2.ª Série |

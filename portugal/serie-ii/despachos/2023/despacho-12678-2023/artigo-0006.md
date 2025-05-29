@@ -12,7 +12,7 @@ RC - é o rendimento per capita;
 
 R - é o rendimento anual ou anualizado do agregado familiar;
 
-D - é a despesa com habitação, nos termos previstos no n.º 1 do artigo 5.º;
+D - é a despesa com habitação anualizada, nos termos previstos no n.º 1 do artigo 5.º;
 
 n - é o número de elementos que constituem o agregado familiar nos termos previstos no artigo 3.º
 
@@ -31,3 +31,5 @@ PT - Percentagem da tipologia.
 6 - O encargo do utente pode ser inferior ao valor apurado (VA) nos termos dos números anteriores quando: RC - VA (menor que) 12 % IAS.
 
 7 - Na situação prevista no número anterior, o valor a pagar pelo utente corresponde a: RC - 12 % IAS.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho n.º 5991/2025 - Diário da República n.º 102/2025, Série II de 2025-05-28](https://diariodarepublica.pt/dr/detalhe/despacho/5991-2025-919601537), em vigor a partir de 2025-05-29.
