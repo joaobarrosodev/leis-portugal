@@ -14,7 +14,7 @@ c) Casos excluídos da amostra a preservar, nos processos de negócio com destin
 
 4 - O participante elimina os documentos e agregações relativos a:
 
-a) Processos de negócio com destino final de conservação, mediante autorização do serviço responsável pela gestão da informação ou pelo serviço de arquivo, conforme aplicável, da entidade prevista no artigo 2.º;
+a) Processos de negócio com destino final de conservação, mediante consulta ao órgão de coordenação, de acordo com o n.º 11 do artigo 12.º;
 
 b) Processos de negócio com destino final de conservação parcial por amostragem;
 
@@ -37,3 +37,5 @@ d) Submeter o auto de eliminação ao órgão de coordenação nos termos defini
 7 - A eliminação de documentos ou agregações antes do cumprimento do prazo de conservação administrativa é permitida desde que assegurada a substituição de suporte nos termos do artigo 16.º
 
 8 - A decisão sobre a forma de destruição deve atender a critérios de segurança, confidencialidade e racionalidade de meios e custos, devendo ocorrer regularmente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 243/2025/1 - Diário da República n.º 103/2025, Série I de 2025-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/243-2025-919826026), em vigor a partir de 2025-05-30

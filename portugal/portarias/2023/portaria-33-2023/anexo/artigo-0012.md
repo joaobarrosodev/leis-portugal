@@ -23,3 +23,7 @@ b) Ao nível da constituição de tipologias de ocorrência, criando uma tipolog
 9 - Os processos de negócio transversais em que os serviços da entidade prevista no artigo 2.º se encontrem na condição de dono ou de participante ou simultaneamente de dono e participante estão identificados por meio de «x» nas colunas intituladas «Dono PN» e «Participante PN».
 
 10 - A recolha de amostra para a aplicação do destino final de conservação parcial por amostragem deve respeitar o critério aleatório, de acordo com as orientações técnicas publicitadas pelo órgão de coordenação.
+
+11 - Fica vedada ao participante a eliminação de documentos e agregações de processos de negócio transversais, sem a recolha prévia de parecer obrigatório e vinculativo do órgão de coordenação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 243/2025/1 - Diário da República n.º 103/2025, Série I de 2025-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/243-2025-919826026), em vigor a partir de 2025-05-30

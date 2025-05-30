@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO PARA A CLASSIFICAÇÃO E AVALIAÇÃO DA INFORMAÇÃO ARQUIVÍSTICA
 
 ### Capítulo I — Do objeto, natureza, âmbito, aplicação, garantias e definições
