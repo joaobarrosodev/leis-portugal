@@ -2,7 +2,7 @@
 
 1 - São competentes para a concessão do passaporte especial, com possibilidade de delegação e de subdelegação:
 
-a) O membro do Governo responsável pela área dos negócios estrangeiros sempre que as situações ocorram fora do território nacional ou nos casos a que se referem as alíneas c) a f) do n.º 2 e o n.º 3 do artigo anterior;
+a) O membro do Governo responsável pelas áreas dos negócios estrangeiros sempre que as situações ocorram fora do território nacional ou nos casos a que se referem as alíneas f) e g) do n.º 1 do artigo anterior;
 
 b) O membro do Governo responsável pela área da justiça;
 
@@ -21,6 +21,8 @@ b) O IRN, I. P.;
 c) Os serviços designados pelos governos regionais.
 
 5 - A concessão de passaporte especial pelas embaixadas deve ser comunicada, de imediato, à Secretaria-Geral do Ministério dos Negócios Estrangeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/lei/52-2025-913947254), em vigor a partir de 2025-06-01
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
