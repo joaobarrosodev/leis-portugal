@@ -30,7 +30,7 @@ d) Superfície(s) plantada(s) com vinhas elegíveis unicamente para produção d
 
 e) Superfície(s) plantada(s) com vinhas com outro destino.
 
-4) Castas de uva de vinho cultivadas, superfícies estimadas correspondentes e proporções na parcela de vinha em causa, bem como a cor das uvas [informação compatível com o Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/d8777daf-0992-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0015))].
+4) Castas de uva de vinho cultivadas, superfícies estimadas correspondentes e proporções na parcela de vinha em causa, bem como a cor das uvas [informação compatível com o Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/8a48d3f0-56a0-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0015))].
 
 5) Ano de plantação ou, na falta deste, idade estimada da parcela de vinha [informação compatível com o Regulamento (UE) n.º 1337/2011].
 
@@ -38,7 +38,7 @@ e) Superfície(s) plantada(s) com vinhas com outro destino.
 
 7) Superfície plantada com vinha objeto de colheita em verde em conformidade com o artigo 47.º do Regulamento (UE) n.º 1308/2013 [informação compatível com as comunicações referidas nos quadros do anexo IV, partes IV, V e VI, do Regulamento de Execução (UE) 2018/274].
 
-As informações referidas nos pontos 6 e 7 devem compreender igualmente todas as superfícies objeto de reestruturação, de reconversão ou de colheita em verde em conformidade com os artigos 46.º e 47.º do Regulamento (UE) n.º 1308/2013 [informação compatível com as comunicações referidas nos anexos IV ou IV-A e no anexo VI do Regulamento de Execução (UE) 2016/1150 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/d8777daf-0992-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0016))].
+As informações referidas nos pontos 6 e 7 devem compreender igualmente todas as superfícies objeto de reestruturação, de reconversão ou de colheita em verde em conformidade com os artigos 46.º e 47.º do Regulamento (UE) n.º 1308/2013 [informação compatível com as comunicações referidas nos anexos IV ou IV-A e no anexo VI do Regulamento de Execução (UE) 2016/1150 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/8a48d3f0-56a0-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0016))].
 
 Se todas as superfícies plantadas com vinha constantes do registo do vitivinicultor forem abandonadas ou lhes for dada utilização diversa da vitivinicultura, o registo deve ser retirado do cadastro vitícola, ou nele assinalado como tal, deduzindo-se as superfícies correspondentes às superfícies referidas no ponto 1.2 do presente anexo.
 

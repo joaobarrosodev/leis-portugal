@@ -24,7 +24,7 @@ d) Zona C II: 9,5 %;
 
 e) Zona C III: 10,0 %.
 
-1. Os produtores estão obrigados a retirar os subprodutos da vinificação, ou de qualquer outra transformação de uvas, sob supervisão das autoridades competentes dos Estados-Membros, em observância do estabelecido em matéria de entrega e de registo no artigo 9.º, n.º 1, alínea b), do Regulamento Delegado (UE) 2018/273 da Comissão ([^*1^](http://publications.europa.eu/resource/cellar/d8777daf-0992-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0006)) e no artigo 14.º, n.º 1, alínea b), subalínea vii), e no artigo 18.º do Regulamento de Execução (UE) 2018/274 da Comissão ([^*2^](http://publications.europa.eu/resource/cellar/d8777daf-0992-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0007)).
+1. Os produtores estão obrigados a retirar os subprodutos da vinificação, ou de qualquer outra transformação de uvas, sob supervisão das autoridades competentes dos Estados-Membros, em observância do estabelecido em matéria de entrega e de registo no artigo 9.º, n.º 1, alínea b), do Regulamento Delegado (UE) 2018/273 da Comissão ([^*1^](http://publications.europa.eu/resource/cellar/8a48d3f0-56a0-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0006)) e no artigo 14.º, n.º 1, alínea b), subalínea vii), e no artigo 18.º do Regulamento de Execução (UE) 2018/274 da Comissão ([^*2^](http://publications.europa.eu/resource/cellar/8a48d3f0-56a0-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 2. A retirada deve ser efetuada sem demora, até ao final da campanha vitivinícola na qual os subprodutos foram obtidos, em observância da legislação aplicável da União, nomeadamente da legislação relativa ao ambiente.
 
