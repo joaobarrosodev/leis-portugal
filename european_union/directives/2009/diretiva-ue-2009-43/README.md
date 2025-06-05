@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-10-07 | DIRETIVA DELEGADA (UE) 2021/1047 |
 | 2023-06-07 | DIRETIVA DELEGADA (UE) 2023/277 |
 | 2024-06-07 | DIRETIVA DELEGADA (UE) 2024/242 |
+| 2025-06-05 | DIRETIVA DELEGADA (UE) 2025/290 |
