@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria estabelece as condições e os procedimentos aplicáveis à atribuição, em 2025, de um subsídio, no âmbito do auxílio de minimis ao setor da pesca, que corresponde a uma redução no preço final da gasolina e do gás de petróleo liquefeito (GPL) consumidos na pequena pesca artesanal e costeira, na pequena aquicultura e na salicultura, equivalente ao que resulta da redução da taxa aplicável ao gasóleo consumido na pesca, por força do disposto na alínea b) do n.º 3 do artigo 93.º do Código dos Impostos Especiais de Consumo (CIEC), aprovado pelo Decreto-Lei n.º 73/2010, de 21 de junho.
