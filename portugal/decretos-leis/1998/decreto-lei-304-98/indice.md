@@ -32,8 +32,10 @@
 
 [Anexo](anexo/anexo.md)
 
-[Parte I](anexo/parte-i.md)
+[Parte I — SOLVENTES DE EXTRAÇÃO A UTILIZAR RESPEITANDO AS BOAS PRÁTICAS DE FABRICO, PARA TODOS OS USOS (1)](anexo/parte-i.md)
 
-[Parte II — Solventes de extracção cujas condições de utilização são especificadas](anexo/parte-ii.md)
+[Parte II — SOLVENTES DE EXTRAÇÃO CUJAS CONDIÇÕES DE UTILIZAÇÃO SÃO ESPECIFICADAS](anexo/parte-ii.md)
 
-[Parte III — Solventes de extracção cujas condições de utilização são especificadas](anexo/parte-iii.md)
+[Parte III — SOLVENTES DE EXTRAÇÃO CUJAS CONDIÇÕES DE UTILIZAÇÃO SÃO ESPECIFICADAS](anexo/parte-iii.md)
+
+[Parte IV — CRITÉRIOS DE PUREZA ESPECÍFICOS PARA OS SOLVENTES DE EXTRAÇÃO CONSTANTES DO PRESENTE ANEXO](anexo/parte-iv.md)
