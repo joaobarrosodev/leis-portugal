@@ -14,7 +14,7 @@ As atividades abrangidas pelo tipo de compromissos agroambientais e climáticos 
 
 Os Estados-Membros asseguram que os compromissos agroambientais e climáticos para a preservação de raças agrícolas ameaçadas e variedades vegetais ameaçadas de erosão genética a que se refere o n.º 1, primeiro parágrafo, alínea a), implicam:
 
-a) A criação de animais de exploração de raças locais, reconhecidos por um Estado-Membro como ameaçados, adaptados geneticamente a um ou mais ambientes ou sistemas de produção tradicionais nesse Estado-Membro e cujo estatuto de ameaçados foi demonstrado cientificamente por um organismo que disponha das necessárias competências e conhecimentos no domínio das raças ameaçadas, tal como definido no artigo 2.º, ponto 24, do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/9b7fdbdf-282a-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0012)); ou
+a) A criação de animais de exploração de raças locais, reconhecidos por um Estado-Membro como ameaçados, adaptados geneticamente a um ou mais ambientes ou sistemas de produção tradicionais nesse Estado-Membro e cujo estatuto de ameaçados foi demonstrado cientificamente por um organismo que disponha das necessárias competências e conhecimentos no domínio das raças ameaçadas, tal como definido no artigo 2.º, ponto 24, do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/f2b75967-671d-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0012)); ou
 
 b) A preservação dos recursos genéticos vegetais, naturalmente adaptados às condições locais e regionais e ameaçados de erosão genética.
 

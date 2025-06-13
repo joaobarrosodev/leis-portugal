@@ -20,35 +20,29 @@ Sempre que os Estados-Membros prevejam, nos seus planos estratégicos da PAC, ap
 
 3. Os Estados-Membros podem determinar, nos seus planos estratégicos da PAC, o apoio concedido aos investimentos em ativos corpóreos compostos por sistemas que geram energia, desde que a quantidade de energia gerada não exceda a quantidade que pode ser usada, numa base anual, para as atividades habituais do beneficiário.
 
-4.
-
-Os Estados-Membros podem prever, nos seus planos estratégicos da PAC, apoio a investimentos na irrigação, desde que:
-
-a) Sejam estabelecidas percentagens para os objetivos mínimos de poupança de água, tanto em termos de redução potencial como efetiva da utilização da água, a atingir pelo beneficiário do apoio, e sob reserva do plano estratégico da PAC que demonstre que esses objetivos de poupança de água foram definidos tendo em conta as necessidades estabelecidas nos planos de gestão das bacias hidrográficas referidos na Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/9b7fdbdf-282a-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0005));
-
-b) Exista ou seja instalado, no âmbito do investimento, um sistema de contadores que permita medir o consumo de água na exploração ou na unidade de produção em causa;
-
-c) No caso dos investimentos específicos na irrigação referidos nos n.^os^ 5 a 8, sejam respeitadas as condições estabelecidas nesses números.
+4. Nos seus planos estratégicos da PAC, os Estados-Membros podem prever apoio a investimentos em sistemas de irrigação, desde que estejam ou sejam instalados, como parte do investimento, contadores de água que permitam medir o consumo de água a nível da exploração ou da unidade de produção em causa.
 
 5.
 
-O apoio a investimentos para a melhoria de uma instalação de irrigação existente ou de um elemento da infraestrutura de irrigação pode ser concedido nas seguintes condições:
+Pode ser concedido apoio a investimentos na melhoria de instalações de irrigação ou de elementos de infraestruturas de irrigação existentes se forem satisfeitas as seguintes condições:
 
-a) Se a avaliação *ex ante* dos investimentos revelar potenciais poupanças de água que reflitam os parâmetros técnicos das instalações ou infraestruturas existentes;
+a) Uma avaliação *ex ante* realizada pelo beneficiário demonstra que os investimentos oferecem uma poupança de água potencial de acordo com os parâmetros técnicos das instalações ou infraestruturas existentes;
 
-b) Se os investimentos afetarem massas de águas subterrâneas ou de superfície cujo estado tenha sido considerado inferior a bom no plano de gestão de bacias hidrográficas pertinente previsto na Diretiva 2000/60/CE, por motivos relacionados com a quantidade de água, e permitirem uma redução efetiva da utilização da água, contribuindo para a consecução de um bom estado dessas massas de água, tal como previsto no artigo 4.º, n.º 1, da mesma diretiva.
+b) Os investimentos afetam massas de águas subterrâneas ou de superfície cujo estado foi classificado como inferior a bom no plano de gestão de bacia hidrográfica correspondente, previsto na Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/f2b75967-671d-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0005)), por motivos ligados à quantidade de água, permitem uma redução efetiva da utilização da água e contribuem para o bom estado dessas massas de água, conforme estabelecido no artigo 4.º, n.º 1, da mesma diretiva.
 
-As condições estabelecidas no primeiro parágrafo, alíneas a) e b), não se aplicam a investimentos destinados a apoiar a melhoria de uma instalação de irrigação ou de um elemento da infraestrutura de irrigação existente, relacionados com a construção de uma barragem ou com a utilização de águas depuradas que não afetem uma massa de águas subterrâneas ou de superfície.
+Os Estados-Membros devem, nos seus planos estratégicos da PAC, fixar percentagens para a poupança de água potencial e para a redução efetiva da utilização de água como condição de elegibilidade, em conformidade com o artigo 111.º, primeiro parágrafo, alínea d), do Regulamento (UE) 2021/2115. Esses objetivos de poupança de água são definidos tendo em conta as necessidades estabelecidas nos planos de gestão de bacia hidrográfica previstos na Diretiva 2000/60/CE.
+
+As condições fixadas no presente número não se aplicam a investimentos em instalações de irrigação ou elementos de infraestruturas de irrigação existentes que incidam unicamente na eficiência energética, nem a investimentos na criação de barragens ou na utilização de águas depuradas que não afetem uma massa de águas subterrâneas ou de superfície.
 
 6.
 
-O apoio a investimentos na irrigação que resulte num aumento líquido da área irrigada suscetível de afetar uma determinada massa de águas subterrâneas ou de superfície pode ser concedido nas seguintes condições:
+Pode ser concedido apoio a investimentos em sistemas de irrigação que resultem num aumento líquido da área irrigada suscetível de afetar determinada massa de águas subterrâneas ou de superfície se forem satisfeitas as seguintes condições:
 
-a) Se o estado da massa de água não tiver sido classificado como inferior a bom no plano de gestão de bacias hidrográficas pertinente, por motivos ligados à quantidade de água;
+a) O estado da massa de água não foi classificado como inferior a bom no plano de gestão de bacias hidrográficas correspondente por motivos ligados à quantidade de água; e
 
-b) Se uma análise de impacto ambiental revelar que o investimento não terá um impacto ambiental negativo significativo e a análise de impacto ambiental for realizada ou aprovada pela autoridade competente.
+b) Uma análise de impacto ambiental realizada ou aprovada pela autoridade competente revela que o investimento não terá um impacto ambiental negativo significativo.
 
-7. Pode ser concedido apoio a investimentos no consumo de águas residuais tratadas como abastecimento de água alternativo, na condição de o fornecimento e o consumo dessa água cumprir o disposto no Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/9b7fdbdf-282a-11ef-a195-01aa75ed71a1.0020.02/DOC_1#E0006)).
+7. Pode ser concedido apoio a investimentos no consumo de águas residuais tratadas como abastecimento de água alternativo, na condição de o fornecimento e o consumo dessa água cumprir o disposto no Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/f2b75967-671d-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
 8. Pode ser concedido apoio a investimentos na criação ou ampliação de uma barragem para fins de irrigação, desde que a mesma não produza um impacto ambiental negativo significativo.
 
@@ -74,12 +68,12 @@ Em circunstâncias devidamente justificadas, os Estados-Membros podem determinar
 
 10.
 
-Caso os ativos sejam substituídos, que obtiveram o apoio dos investimentos, o valor residual dos investimentos substituídos deve ser:
+Caso os investimentos sejam substituídos, o valor residual dos investimentos substituídos dever ser:
 
 a) Adicionado ao fundo operacional da organização de produtores; ou
 
 b) Subtraído dos custos de substituição.
 
-Não obstante o disposto no primeiro parágrafo, os Estados-Membros não podem prever nos seus planos estratégicos da PAC a mera substituição de investimentos por ativos idênticos.
+Não obstante o disposto no primeiro parágrafo, os Estados-Membros não podem prever apoio para a mera substituição de investimentos por ativos idênticos.
 
 11. Os Estados-Membros não devem prestar apoio aos investimentos especificados como intervenções nos seus planos estratégicos da PAC, se essas intervenções receberem apoio nos termos do artigo 58.º, n.º 1, primeiro parágrafo, alíneas h) a k), do referido regulamento.

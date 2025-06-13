@@ -48,7 +48,7 @@ Salvo nos casos em que é aplicado o disposto no n.º 7, a produção comerciali
 
 a) IVA;
 
-b) Custos internos de transporte para a organização de produtores, a associação de organização de produtores, a organização transnacional de produtores, a associação transnacional de organizações de produtores ou o agrupamento de produtores.
+b) Custos internos de transporte para a organização de produtores, associação de organizações de produtores, organização transnacional de produtores, associação transnacional de organizações de produtores ou agrupamento de produtores, quando a distância entre os pontos de recolha ou de embalagem centralizados da organização ou grupo e o ponto de distribuição da mesma organização ou grupo exceder 300 km.
 
 7.
 
