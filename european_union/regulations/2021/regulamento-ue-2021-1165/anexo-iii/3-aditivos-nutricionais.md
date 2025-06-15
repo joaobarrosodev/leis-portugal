@@ -14,9 +14,12 @@
 | 3b101 | Carbonato de ferro(II) (siderite) |  |
 | 3b103 | Sulfato de ferro(II) mono-hidratado |  |
 | 3b104 | Sulfato de ferro(II) hepta-hidratado |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |
+| 3b105 | Fumarato de ferro(II) | Apenas pode ser utilizado como «alimento para animais com objetivos nutricionais específicos», na aceção do artigo 3.º, n.º 2, alínea o), do Regulamento (CE) n.º 767/2009, para compensar a disponibilidade insuficiente de ferro após o nascimento, em conformidade com a parte B, entrada «64» do quadro, do anexo do Regulamento (UE) 2020/354. Apenas para os leitões não desmamados necessitados, por um período limitado. |
 | [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
 | 3b107 | Quelato de ferro(II) de hidrolisados de proteína | De soja de produção biológica, quando disponível. |
-| 3b110 | Complexo ferro-dextrano 10 % | Utilização limitada em conformidade com o Regulamento (UE) 2020/354 da Comissão como alimento para animais com objetivos nutricionais específicos: compensação da insuficiência da disponibilidade de ferro após o nascimento. Apenas para leitões não desmamados. O meio de cultura para o processo de fermentação do dextrano não deve ser proveniente de OGM. Utilização limitada a uma aplicação seletiva. Apenas para os leitões necessitados e por um período limitado. |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |
+| 3b110 | Complexo ferro(II)-dextrano 10 % | Apenas pode ser utilizado como «alimento para animais com objetivos nutricionais específicos», na aceção do artigo 3.º, n.º 2, alínea o), do Regulamento (CE) n.º 767/2009, para compensar a disponibilidade insuficiente de ferro após o nascimento, em conformidade com a parte B, entrada «64» do quadro, do anexo do Regulamento (UE) 2020/354. O meio de cultura para o processo de fermentação do dextrano não deve ser proveniente de OGM. Apenas para os leitões não desmamados necessitados, por um período limitado. |
 | [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 | 3b201 | Iodeto de potássio |  |
 | 3b202 | Iodato de cálcio anidro |  |

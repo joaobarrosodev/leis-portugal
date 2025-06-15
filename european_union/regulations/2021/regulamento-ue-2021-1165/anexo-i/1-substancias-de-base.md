@@ -1,16 +1,16 @@
 ### 1. Substâncias de base
 
-As substâncias de base enumeradas no anexo, parte C, do Regulamento de Execução (UE) n.º 540/2011 obtidas a partir de géneros alimentícios de origem animal ou vegetal, na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0013)), podem ser utilizadas para proteção fitossanitária na produção biológica. Essas substâncias de base estão assinaladas com um asterisco no quadro *infra.* Devem ser utilizadas em observância das utilizações, condições e restrições estabelecidas nos relatórios de avaliação correspondentes ([^14^](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0014)) e tendo em conta as restrições adicionais eventualmente constantes da última coluna do quadro abaixo.
+As substâncias de base enumeradas no anexo, parte C, do Regulamento de Execução (UE) n.º 540/2011 obtidas a partir de géneros alimentícios de origem animal ou vegetal, na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0013)), podem ser utilizadas para proteção fitossanitária na produção biológica. Essas substâncias de base estão assinaladas com um asterisco no quadro *infra.* Devem ser utilizadas em observância das utilizações, condições e restrições estabelecidas nos relatórios de avaliação correspondentes ([^14^](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0014)) e tendo em conta as restrições adicionais eventualmente constantes da última coluna do quadro abaixo.
 
 As outras substâncias de base enumeradas no anexo, parte C, do Regulamento de Execução (UE) n.º 540/2011, não obtidas a partir de géneros alimentícios de origem animal ou vegetal, só podem ser utilizadas para proteção fitossanitária na produção biológica se constarem do quadro *infra.* Essas substâncias de base devem igualmente ser utilizadas em observância das utilizações, condições e restrições estabelecidas nos relatórios de avaliação correspondentes^3^ e tendo em conta as restrições adicionais eventualmente constantes da coluna da direita do quadro *infra.*
 
 As substâncias de base não podem ser utilizadas como herbicidas.
 
-| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0015) | CAS | Designação | Condições e limites específicos |
+| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0015) | CAS | Designação | Condições e limites específicos |
 | --- | --- | --- | --- |
 | 1 C |  | *Equisetum arvense* L.* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |  |
-| 2 C | 70694-72-3 | Cloridrato de quitosano [(^2^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0016) | Obtido a partir de *Aspergillus*, da aquicultura biológica ou proveniente de pesca sustentável, na aceção do artigo 2.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0016) |
+| 2 C | 70694-72-3 | Cloridrato de quitosano [(^2^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0016) | Obtido a partir de *Aspergillus*, da aquicultura biológica ou proveniente de pesca sustentável, na aceção do artigo 2.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0016) |
 | [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | 3 C | 57-50-1 | Sacarose* |  |
 | 4 C | 1305-62-0 | Hidróxido de cálcio |  |
@@ -27,8 +27,8 @@ As substâncias de base não podem ser utilizadas como herbicidas.
 | 16 C | 7647-14-5 | Cloreto de sódio |  |
 | 17 C | 8029-31-0 | Cerveja* |  |
 | 18 C | – | Pó de sementes de mostarda* |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32023R0121) |  |  |  |
-| 19 C | 14807-96-6 | Hidroximetassilicato de magnésio mineral silicatado Talco E553b | Qualidade alimentar em conformidade com o Regulamento (UE) n.º 231/2012 da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0017) |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |  |
+| 19 C | 14807-96-6 | Hidroximetassilicato de magnésio mineral silicatado (talco E 553b) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | 20 C | 8002-72-0 | Óleo de cebola* |  |
 | 21 C | 52-89-1 | L-cisteína (E 920) |  |

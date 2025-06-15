@@ -2,13 +2,14 @@
 
 | Número de identificação ou grupo funcional | Designação | Condições e limites específicos |
 | --- | --- | --- |
-| E 200 | Ácido sórbico |  |
-| E 236 | Ácido fórmico |  |
-| E 237 | Formato de sódio |  |
-| E 260 | Ácido acético |  |
-| E 270 | Ácido láctico |  |
-| E 280 | Ácido propiónico |  |
-| E 330 | Ácido cítrico |  |
+| 1a200 | Ácido sórbico |  |
+| 1k236 | Ácido fórmico |  |
+| 1k237i | Formato de sódio |  |
+| 1a260 | Ácido acético |  |
+| 1a270 1a270i | Ácidos lácticos |  |
+| 1k280 | Ácido propiónico |  |
+| 1a282 | Propionato de cálcio | Apenas pode ser utilizado como «alimento para animais com objetivos nutricionais específicos», na aceção do artigo 3.º, n.º 2, alínea o), do Regulamento (CE) n.º 767/2009, para a redução do risco de febre vitular e hipocalcemia subclínica, em conformidade com a parte B, entrada «60» do quadro, do anexo do Regulamento (UE) 2020/354, incluindo a formulação em bólus. Apenas para vacas leiteiras necessitadas, por um período limitado. |
+| 1a330 | Ácido cítrico |  |
 
 | Número de identificação ou grupo funcional | Designação | Condições e limites específicos |
 | --- | --- | --- |
@@ -17,7 +18,8 @@
 
 | Número de identificação ou grupo funcional | Designação | Condições e limites específicos |
 | --- | --- | --- |
-| 1c322, 1c322i | Lecitinas | Unicamente provenientes de matérias-primas biológicas. Utilização limitada à alimentação de animais de aquicultura. |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |
+| 1c322, 1c322i | Lecitinas | Provenientes de matérias-primas biológicas. A partir de 1 de janeiro de 2027, unicamente de produção biológica. |
 | [▼M1](http://publications.europa.eu/resource/celex/32023R0121) |  |  |
 | E 407 | Carragenina | Unicamente para alimentos para animais de companhia. |
 | E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | Unicamente para alimentos para animais de companhia. Obtida unicamente por um processo de torrefação. De produção biológica, quando disponível. |

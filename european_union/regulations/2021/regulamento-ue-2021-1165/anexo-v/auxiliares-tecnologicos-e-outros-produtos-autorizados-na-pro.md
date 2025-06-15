@@ -11,3 +11,6 @@
 | Fécula de batata | X | X | Para filtração. Unicamente de produção biológica. |
 | Carbonato de sódio | X | X | Para regulação do pH. |
 | Óleos vegetais | X | X | Agente engordurante, lubrificante ou inibidor da formação de espuma. Unicamente de produção biológica. |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |  |
+| Ativadores de fermentação | X |  | Nutrientes de extrato ou autolisado de levedura Até 5 % do substrato, em peso da matéria seca |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |

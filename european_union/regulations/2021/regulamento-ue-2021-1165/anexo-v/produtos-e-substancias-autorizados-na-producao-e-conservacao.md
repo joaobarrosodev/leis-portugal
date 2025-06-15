@@ -48,8 +48,10 @@
 | Poligalacturonase | CE 3.2.1.15 | Parte A, quadro 2, ponto 7.4 | Apenas para fins enológicos, na clarificação. |
 | Hemicelulase | CE 3.2.1.78 | Parte A, quadro 2, ponto 7.5 | Apenas para fins enológicos, na clarificação. |
 | Celulase | CE 3.2.1.4 | Parte A, quadro 2, ponto 7.6 | Apenas para fins enológicos, na clarificação. |
-| Leveduras de vinificação |  | Parte A, quadro 2, ponto 9.1 | Cada estirpe de levedura: de origem biológica, se disponível. |
-| Bactérias lácticas |  | Parte A, quadro 2, ponto 9.2 |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |  |
+| Leveduras de vinificação |  | Parte A, quadro 2, ponto 1.11 Parte A, quadro 2, ponto 9.1 | Cada estirpe de levedura: de origem biológica, se disponível |
+| Bactérias lácticas |  | Parte A, quadro 2, ponto 1.12 Parte A, quadro 2, ponto 9.2 |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | Citrato de cobre | CAS 866-82-0 | Parte A, quadro 2, ponto 10.2 |  |
 | Resina de pinheiro de Alepo |  | Parte A, quadro 2, ponto 11.1 |  |
 | Borras frescas |  | Parte A, quadro 2, ponto 11.2 | Unicamente de produção biológica. |

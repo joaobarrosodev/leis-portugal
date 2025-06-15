@@ -1,6 +1,6 @@
 #### 2) OUTRAS MATÉRIAS-PRIMAS PARA ALIMENTAÇÃO ANIMAL
 
-| Número no catálogo de matérias-primas para alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0025) | Designação | Condições e limites específicos |
+| Número no catálogo de matérias-primas para alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0026) | Designação | Condições e limites específicos |
 | --- | --- | --- |
 | [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
 | ex 7.1.4 | Óleo de algas | Óleo obtido por extração de microalgas por fermentação. O meio de cultura para o processo de fermentação não deve ser proveniente de OGM e deve provir de matérias-primas orgânicas, se disponíveis. |
@@ -10,9 +10,15 @@
 | 10 | Farinha de peixe e óleo de peixe | Na fase de engorda de peixes de águas interiores, camarões penaeídeos, camarões-d’água-doce e peixes tropicais de água doce. Provenientes de pesca sustentável certificada ao abrigo de um regime reconhecido pela autoridade competente em observância dos princípios estabelecidos no Regulamento (UE) n.º 1380/2013, em conformidade com o anexo II, parte III, ponto 3.1.3.1, alínea c), do Regulamento (UE) 2018/848. Unicamente se os tanques de terra ou lagos não dispuserem de quantidades suficientes de alimentos naturais, no máximo 25% de farinha de peixe e 10% de óleo de peixe na ração dos camarões penaeídeos e dos camarões-d’água-doce (*Macrobrachium* spp.) e no máximo 10% de farinha de peixe ou de óleo de peixe na ração dos pangasius (*Pangasius* spp.), em conformidade com o anexo II, parte III, ponto 3.1.3.4, alínea c), subalíneas i) e ii), do Regulamento (UE) 2018/848. |
 | [▼M1](http://publications.europa.eu/resource/celex/32023R0121) |  |  |
 | 12.1.5 | Leveduras | Quando indisponíveis de produção biológica. |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |
+| ex 12.1.9 | Proteínas monocelulares de *Trichoderma viride* e *Aspergillus oryzae* | Apenas a partir de estirpes e meios de cultura não geneticamente modificados. Não obtidas a partir de substratos com fontes sintéticas de azoto. Obtidas a partir de substratos provenientes da produção biológica quando utilizadas para ruminantes e outros herbívoros. Quando utilizadas, devem autorizar-se agentes inibidores da formação de espuma para a produção biológica. |
+| 12.1.10 | Produtos de *Bacillus subtilis* ricos em proteínas | Apenas a partir de estirpes e meios de cultura não geneticamente modificados. Não obtidos a partir de substratos com fontes sintéticas de azoto. Obtidos a partir de substratos provenientes da produção biológica quando utilizados para ruminantes e outros herbívoros. Quando utilizados, devem autorizar-se agentes inibidores da formação de espuma para a produção biológica. |
+| [▼M1](http://publications.europa.eu/resource/celex/32023R0121) |  |  |
 | 12.1.12 | Produtos de leveduras | Quando indisponíveis de produção biológica. |
-| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
-| 13.11.1 | Propilenoglicol; [1,2-propanodiol]; [propano-1,2-diol] | Utilização limitada em conformidade com o Regulamento (UE) 2020/354 da Comissão como alimento para animais com objetivos nutricionais específicos: redução do risco de cetose. Em vacas, ovelhas e cabras leiteiras. Utilização limitada a uma aplicação seletiva (apenas para os animais necessitados em causa e por um período limitado). |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |
+| ex 13.6.4 | Estearato de cálcio |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |
+| 13.11.1 | Propilenoglicol; [1,2-propanodiol]; [propano-1,2-diol] | Apenas pode ser utilizado como «alimento para animais com objetivos nutricionais específicos», na aceção do artigo 3.º, n.º 2, alínea o), do Regulamento (CE) n.º 767/2009, para a redução do risco de cetose, em conformidade com a parte B, entrada «61» do quadro, do anexo do Regulamento (UE) 2020/354, incluindo a formulação em bólus. Apenas para vacas, ovelhas e cabras leiteiras necessitadas, por um período limitado. |
 | [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 |  | Colesterol | Produto obtido a partir de gordura de lã (lanolina) por saponificação, separação e cristalização, a partir de marisco ou proveniente de outras fontes. Para suprir as necessidades dietéticas quantitativas dos camarões penaeídeos e dos camarões-d’água-doce (*Macrobrachium* spp.) na fase de engorda e nas fases mais precoces de vida em viveiros. Quando indisponível de produção biológica. |
 |  | Plantas aromáticas | Em conformidade com o artigo 24.º, n.º 3, alínea e), subalínea iv), do Regulamento (UE) 2018/848, designadamente: — quando indisponíveis na forma biológica, — produzidas/preparadas sem solventes químicos, — 1%, no máximo, da ração. |

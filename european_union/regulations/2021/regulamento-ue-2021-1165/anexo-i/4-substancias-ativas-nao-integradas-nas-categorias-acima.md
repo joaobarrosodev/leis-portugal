@@ -2,7 +2,7 @@
 
 As substâncias ativas aprovadas nos termos do Regulamento (CE) n.º 1107/2009 e enumeradas no quadro abaixo só podem ser utilizadas como produtos fitofarmacêuticos na produção biológica se o forem em observância do disposto no Regulamento (CE) n.º 1107/2009 no respeitante a utilizações, condições e restrições e tendo em conta as restrições adicionais eventualmente constantes da coluna da direita do quadro *infra.*
 
-| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0019) | CAS | Designação | Condições e limites específicos |
+| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0019) | CAS | Designação | Condições e limites específicos |
 | --- | --- | --- | --- |
 | 139 A | 131929-60-7 131929-63-0 | Espinosade |  |
 | 225 A | 124-38-9 | Dióxido de carbono |  |
@@ -10,12 +10,12 @@ As substâncias ativas aprovadas nos termos do Regulamento (CE) n.º 1107/2009 e
 | 230 A | 67701-09-1 (entre outros) | Ácidos gordos | Autorizadas todas as utilizações, exceto como herbicida. |
 | 231 A | 8008-99-9 | Extrato de alho (*Allium sativum*) |  |
 | 234 A | N.º CAS: não atribuído N.º CIPAC: 901 | Proteínas hidrolisadas, com exceção da gelatina |  |
-| 244 A | 298-14-6 | Hidrogenocarbonato de potássio |  |
-| 249 A | 98999-15-6 | Repulsivos olfativos de origem animal ou vegetal/gordura de ovino |  |
-| 255 A e outros |  | Feromonas e outras substâncias semioquímicas | Apenas em armadilhas e distribuidores. |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) ————— |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | 220 A | 1332-58-7 | Silicato de alumínio (caulino) |  |
 | 236 A | 61790-53-2 | Terra de diatomáceas (*kieselgur*) |  |
-| 247 A | 14808-60-7 7637-86-9 | Areia de quartzo |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) ————— |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | 343 A | 11141-17-6 84696-25-3 | Azadiractina (extrato de amargoseira) | Extraída de sementes de nim (*Azadirachta indica*). |
 | 240 A | 8000-29-1 | Óleo de citronela | Autorizadas todas as utilizações, exceto como herbicida. |
 | 241 A | 84961-50-2 | Óleo de cravo-da-índia | Autorizadas todas as utilizações, exceto como herbicida. |
@@ -31,6 +31,9 @@ As substâncias ativas aprovadas nos termos do Regulamento (CE) n.º 1107/2009 e
 | 45 B | 97-53-0 | Eugenol |  |
 | 46 B | 106-24-1 | Geraniol |  |
 | 47 B | 89-83-8 | Timol |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |  |
+| 153 B e outros |  | Feromonas e outras substâncias semioquímicas |  |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |  |
 | 10 E | 20427-59-2 | Hidróxido de cobre | Nos termos do Regulamento de Execução (UE) n.º 540/2011, só podem ser autorizadas utilizações que resultem numa aplicação total de, no máximo, 28 kg de cobre por hectare ao longo de um período de 7 anos. |
 | 10 E | 1332-65-6 1332-40-7 | Oxicloreto de cobre |  |
 | 10 E | 1317-39-1 | Óxido de cobre |  |

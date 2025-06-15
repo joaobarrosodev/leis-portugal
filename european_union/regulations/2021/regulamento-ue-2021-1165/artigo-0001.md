@@ -2,8 +2,8 @@
 
 Para efeitos do disposto no artigo 24.º, n.º 1, alínea a), do Regulamento (UE) 2018/848, apenas as substâncias ativas enumeradas no anexo I do presente regulamento podem estar presentes em produtos fitofarmacêuticos utilizados na produção biológica, como se estabelece no mesmo anexo, desde que os produtos fitofarmacêuticos em causa:
 
-a) tenham sido autorizados nos termos do Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0001));
+a) tenham sido autorizados nos termos do Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0001));
 
 b) sejam utilizados de acordo com as condições de utilização especificadas nas autorizações dos produtos que contêm as substâncias ativas em questão, concedidas pelos Estados-Membros; e
 
-c) sejam utilizados de acordo com as condições estabelecidas no anexo do Regulamento de Execução (UE) n.º 540/2011 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0002)).
+c) sejam utilizados de acordo com as condições estabelecidas no anexo do Regulamento de Execução (UE) n.º 540/2011 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0002)).

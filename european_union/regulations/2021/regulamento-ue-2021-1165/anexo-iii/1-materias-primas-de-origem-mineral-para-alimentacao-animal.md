@@ -1,13 +1,13 @@
 #### 1) MATÉRIAS-PRIMAS DE ORIGEM MINERAL PARA ALIMENTAÇÃO ANIMAL
 
-| Número no catálogo de matérias-primas para alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0023) | Designação | Condições e limites específicos |
+| Número no catálogo de matérias-primas para alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0024) | Designação | Condições e limites específicos |
 | --- | --- | --- |
 | 11.1.1 | Carbonato de cálcio |  |
 | 11.1.2 | Conchas marinhas calcárias |  |
 | 11.1.4 | Maërl |  |
 | 11.1.5 | Litotâmnio |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
-| 11.1.6 | Cloreto de cálcio | Utilização limitada em conformidade com o Regulamento (UE) 2020/354 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/cf37e4f5-8911-11ee-99ba-01aa75ed71a1.0020.02/DOC_1#E0024) como alimento para animais com objetivos nutricionais específicos: redução do risco de febre vitular e hipocalcemia subclínica. Em vacas leiteiras. Utilização limitada a uma aplicação seletiva (apenas para os animais necessitados em causa e por um período limitado). Cloreto de cálcio purificado a partir de salmoura natural, se disponível. |
+| [▼M3](http://publications.europa.eu/resource/celex/32025R0973) |  |  |
+| 11.1.6 | Cloreto de cálcio | Apenas pode ser utilizado como «alimento para animais com objetivos nutricionais específicos», na aceção do artigo 3.º, n.º 2, alínea o), do Regulamento (CE) n.º 767/2009, para a redução do risco de febre vitular e hipocalcemia subclínica, em conformidade com a parte B, entrada «60» do quadro, do anexo do Regulamento (UE) 2020/354 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0025), incluindo a formulação em bólus. Cloreto de cálcio purificado a partir de salmoura natural, se disponível. Apenas para vacas leiteiras necessitadas, por um período limitado. |
 | [▼B](http://publications.europa.eu/resource/celex/32021R1165) |  |  |
 | 11.1.13 | Gluconato de cálcio |  |
 | 11.2.1 | Óxido de magnésio |  |
@@ -33,4 +33,4 @@
 | 11.4.4 | Carbonato de sódio |  |
 | 11.4.6 | Sulfato de sódio |  |
 | 11.5.1 | Cloreto de potássio |  |
-| (^1^) Em conformidade com o Regulamento (UE) n.º 68/2013 da Comissão, de 16 de janeiro de 2013, relativo ao Catálogo de matérias-primas para alimentação animal (JO L 29 de 30.1.2013, p. 1). (^2^) Regulamento (UE) 2020/354 da Comissão, de 4 de março de 2020, que estabelece uma lista das utilizações previstas para os alimentos para animais com objetivos nutricionais específicos e que revoga a Diretiva 2008/38/CE (JO L 67 de 5.3.2020, p. 1). |  |  |
+| (^1^) Em conformidade com o Regulamento (UE) n.º 68/2013 da Comissão, de 16 de janeiro de 2013, relativo ao Catálogo de matérias-primas para alimentação animal (JO L 29 de 30.1.2013, p. 1). (^2^) Regulamento (UE) 2020/354 da Comissão, de 4 de março de 2020, que estabelece uma lista das utilizações previstas para os alimentos para animais com objetivos nutricionais específicos e que revoga a Diretiva 2008/38/CE (JO L 67 de 5.3.2020, p. 1, ELI: http://data.europa.eu/eli/reg/2020/354/oj). |  |  |
