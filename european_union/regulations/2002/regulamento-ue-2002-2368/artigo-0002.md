@@ -34,4 +34,4 @@ o) «Território da Comunidade»: territórios dos Estados-Membros em que o Trat
 
 p) «Lote certificado»: um lote de diamantes em bruto ao qual se aplica o presente regulamento e cuja localização, volume e valor — e eventuais alterações — foram submetidos a supervisão efectiva por um Estado-Membro.
 
-q) «Trânsito aduaneiro»: trânsito na acepção dos artigos 91.º a 97.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^1^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#E0001)).
+q) «Trânsito aduaneiro»: trânsito na acepção dos artigos 91.º a 97.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^1^](http://publications.europa.eu/resource/cellar/1b0e6dd7-619f-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0001)).

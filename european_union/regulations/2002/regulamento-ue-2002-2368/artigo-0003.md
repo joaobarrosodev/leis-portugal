@@ -1,6 +1,6 @@
 ###### Artigo 3.º
 
-É proibida a importação de diamantes em bruto para o território da Comunidade ([^2^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#E0002)) ou da Gronelândia a menos que sejam satisfeitas as seguintes condições:
+É proibida a importação de diamantes em bruto para o território da Comunidade ([^2^](http://publications.europa.eu/resource/cellar/1b0e6dd7-619f-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0002)) ou da Gronelândia a menos que sejam satisfeitas as seguintes condições:
 
 a) Os diamantes em bruto devem ser acompanhados de um certificado validado pela autoridade competente de um participante;
 

@@ -192,16 +192,6 @@
 
 [REPÚBLICA CENTRO-AFRICANA](anexo-ii/republica-centro-africana.md)
 
-[CHINA, República Popular da](anexo-ii/china-republica-popular-da.md)
-
-[HONG KONG, Região Administrativa Especial da República Popular da China](anexo-ii/hong-kong-regiao-administrativa-especial-da-republica-popula.md)
-
-[MACAU, Região Administrativa Especial da República Popular da China](anexo-ii/macau-regiao-administrativa-especial-da-republica-popular-da.md)
-
-[República Democrática do CONGO](anexo-ii/republica-democratica-do-congo.md)
-
-[CONGO, República do](anexo-ii/congo-republica-do.md)
-
 [COSTA DO MARFIM](anexo-ii/costa-do-marfim.md)
 
 [ESSUATÍNI](anexo-ii/essuatini.md)
@@ -226,11 +216,7 @@
 
 [CAZAQUISTÃO](anexo-ii/cazaquistao.md)
 
-[COREIA, República da](anexo-ii/coreia-republica-da.md)
-
 [QUIRGUISTÃO](anexo-ii/quirguistao.md)
-
-[LAOS, República Democrática Popular do](anexo-ii/laos-republica-democratica-popular-do.md)
 
 [LÍBANO](anexo-ii/libano.md)
 
@@ -245,8 +231,6 @@
 [MAURÍCIA](anexo-ii/mauricia.md)
 
 [MÉXICO](anexo-ii/mexico.md)
-
-[SHCP-AGA. Strategic Planning and Coordination](anexo-ii/shcp-aga-strategic-planning-and-coordination.md)
 
 [MOÇAMBIQUE](anexo-ii/mocambique.md)
 
@@ -289,6 +273,8 @@
 [REINO UNIDO (^3^)](anexo-ii/reino-unido-3.md)
 
 [ESTADOS UNIDOS DA AMÉRICA](anexo-ii/estados-unidos-da-america.md)
+
+[USBEQUISTÃO](anexo-ii/usbequistao.md)
 
 [VENEZUELA](anexo-ii/venezuela.md)
 
@@ -334,8 +320,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2700/2000 (JO L 311 de 12.12.2000, p. 17).
+> ([^1^](http://publications.europa.eu/resource/cellar/1b0e6dd7-619f-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2700/2000 (JO L 311 de 12.12.2000, p. 17).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Com efeitos desde 1 de dezembro de 2009, o Tratado sobre o Funcionamento da União Europeia introduziu determinadas alterações terminológicas, nomeadamente a substituição de «Comunidade» por «União».
+> ([^2^](http://publications.europa.eu/resource/cellar/1b0e6dd7-619f-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Com efeitos desde 1 de dezembro de 2009, o Tratado sobre o Funcionamento da União Europeia introduziu determinadas alterações terminológicas, nomeadamente a substituição de «Comunidade» por «União».
 
-> ([^3^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Sem prejuízo da aplicação do Regulamento (CE) n.º 2368/2002 ao Reino Unido e no Reino Unido no que respeita à Irlanda do Norte, em conformidade com o artigo 5.º, n.º 4, em conjugação com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte do Acordo de Saída, a partir de 1 de janeiro de 2021 (JO L 29 de 31.1.2020, p. 7).
+> ([^3^](http://publications.europa.eu/resource/cellar/1b0e6dd7-619f-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Sem prejuízo da aplicação do Regulamento (CE) n.º 2368/2002 ao Reino Unido e no Reino Unido no que respeita à Irlanda do Norte, em conformidade com o artigo 5.º, n.º 4, em conjugação com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte do Acordo de Saída, a partir de 1 de janeiro de 2021 (JO L 29 de 31.1.2020, p. 7).

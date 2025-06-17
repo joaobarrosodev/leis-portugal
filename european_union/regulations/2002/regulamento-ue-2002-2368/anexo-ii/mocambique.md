@@ -2,7 +2,7 @@
 
 Ministério dos Recursos Minerais e Petróleo
 
-Av. Fernão de Magalhães. 34, 1.º andar
+Av. Fernão de Magalhães, n.º 34, 1º andar
 
 Maputo
 

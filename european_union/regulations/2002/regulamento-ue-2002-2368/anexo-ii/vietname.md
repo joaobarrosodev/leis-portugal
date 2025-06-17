@@ -1,6 +1,6 @@
 ### VIETNAME
 
-Ministry of Industry and Trade
+Ministério da Indústria e Comércio
 
 Agency of Foreign Trade 54 Hai Ba Trung
 

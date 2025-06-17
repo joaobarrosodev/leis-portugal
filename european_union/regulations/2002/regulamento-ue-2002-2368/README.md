@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-12-31 | Regulamento (CE) n.° 2368/2002 do Conselho, de 20 de Dezembro de 2002 |
 | 2021-01-01 | REGULAMENTO (CE) N. o 254/2003 e mais 44 atos |
 | 2022-08-25 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1359 |
+| 2025-06-17 | REGULAMENTO (UE) 2025/1108 DA COMISSÃO de 23 de maio de 2025 |

@@ -2,7 +2,7 @@
 
 Government Diamond Office
 
-Ministry of Mines and Energy
+Ministério de Minas e Energia
 
 Capitol Hill
 
