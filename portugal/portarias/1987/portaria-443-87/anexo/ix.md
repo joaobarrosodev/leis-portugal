@@ -6,13 +6,15 @@
 
 3 - O IEFP terá no CA do centro protocolar um número de votos correspondente a 50% do total.
 
-4 - O CA só reúne validamente desde que esteja presente pelo menos um representante do primeiro outorgante e um representante do segundo outorgante.
+4 - O CA só reúne validamente desde que esteja presente pelo menos um representante de cada outorgante.
 
 5 - As deliberações do CA são tomadas por maioria de votos. Nas deliberações referentes à aprovação do programa de actividades e do orçamento o presidente goza de voto de qualidade.
 
 6 - O CA ou qualquer dos seus membros pode solicitar a assistência e exame às actividades do Centro que entender necessárias, nomeadamente o IEFP.
 
 7 - De cada reunião será lavrada acta, a submeter à aprovação e assinatura do CA na reunião seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 260/2025/1 - Diário da República n.º 114/2025, Série I de 2025-06-16](https://diariodarepublica.pt/dr/detalhe/portaria/260-2025-921435825), em vigor a partir de 2025-06-17
 
 > Reposto em Vigor pelo/a Artigo 3.º do/a [Portaria n.º 276/2011 - Diário da República n.º 196/2011, Série I de 2011-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/276-2011-671253), em vigor a partir de 2011-10-13
 

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-05-27 | Portaria n.º 443/87 |
 | 2011-06-16 | leis-portugal (ato por identificar) |
 | 2011-10-13 | Portaria n.º 276/2011 |
+| 2025-06-17 | Portaria n.º 260/2025/1 |
