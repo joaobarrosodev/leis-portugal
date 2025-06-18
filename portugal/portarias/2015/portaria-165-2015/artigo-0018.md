@@ -8,15 +8,17 @@
 
 4 - Podem ser apresentados até quatro pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
 
-5 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias a contar da data de conclusão do plano de ação, sendo o respetivo pagamento efetuado após aprovação pela autoridade de gestão do relatório final de execução, sob pena de indeferimento.
+5 - (Revogado.)
 
-6 - Em casos excecionais e devidamente justificados, o IFAP, I. P., pode autorizar a prorrogação do prazo estabelecido no número anterior.
+6 - (Revogado.)
 
-7 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt.
+7 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até três meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt, sendo o respetivo pagamento efetuado após aprovação pela autoridade de gestão do relatório final de execução, sob pena de indeferimento.
 
 8 - O disposto nos n.os 2 e 3 não é aplicável às despesas gerais decorrentes da organização e realização da ação de informação, classificadas como custos indiretos, as quais decorrem das despesas com pessoal apresentadas no pedido de pagamento.
 
 9 - O disposto nos n.os 2 e 3 não é aplicável a planos de ação apoiados exclusivamente através de custos simplificados.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 261/2025/1 - Diário da República n.º 115/2025, Série I de 2025-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/261-2025-921693793), em vigor a partir de 2025-06-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 141/2023 - Diário da República n.º 102/2023, Série I de 2023-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/141-2023-213558640), em vigor a partir de 2023-05-27
 
