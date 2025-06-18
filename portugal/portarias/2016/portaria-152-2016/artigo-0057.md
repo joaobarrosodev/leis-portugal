@@ -24,11 +24,11 @@
 
 12 - Em casos excecionais e devidamente justificados, o IFAP, I. P. pode autorizar a prorrogação do prazo estabelecido no número anterior.
 
-13 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, no sítio da Internet dos GAL e no portal do PDR 2020, em
-
-www.pdr-2020.pt.
+13 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até três meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, no sítio da Internet dos GAL e no portal do PDR 2020, em www.pdr-2020.pt.
 
 > Nota: [Artigo 2.º, Portaria n.º 157/2024/1 - Diário da República n.º 108/2024, Série I de 2024-06-05](https://diariodarepublica.pt/dr/detalhe/portaria/157-2024-867843038) As alterações introduzidas no presente artigo aplicam-se a todos os pedidos de pagamento relativos a candidaturas das operações 10.2.1.3 "Diversificação de atividades na exploração agrícola" e 10.2.1.6 "Renovação de Aldeias", submetidas desde 1 de janeiro de 2022, ainda que respeitantes a anúncios já encerrados.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 261/2025/1 - Diário da República n.º 115/2025, Série I de 2025-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/261-2025-921693793), em vigor a partir de 2025-06-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 157/2024/1 - Diário da República n.º 108/2024, Série I de 2024-06-05](https://diariodarepublica.pt/dr/detalhe/portaria/157-2024-867843038), em vigor a partir de 2024-06-06
 
