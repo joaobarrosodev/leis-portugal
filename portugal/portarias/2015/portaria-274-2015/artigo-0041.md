@@ -18,11 +18,15 @@
 
 9 - Em cada pedido de pagamento é obrigatória a apresentação da cartografia que evidencie as áreas intervencionadas que estão a ser objeto de pedido de reembolso, obrigando-se ainda o beneficiário, em relação às parcelas referentes às Operações 8.1.1 e 8.1.2 e previamente à submissão do último pedido de pagamento, a registar no Sistema de Identificação do Parcelar (SIP) as áreas, com indicação das espécies e respetivas densidades de plantação.
 
-10 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt.
+10 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até três meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt.
 
 10 - (Revogado.)
 
 11 - O disposto nos n.os 2 e 3 não é aplicável aos projetos ou parte de projetos com custos definidos através de custos unitários.
+
+12 - O disposto no n.º 10 não é aplicável às operações 8.1.2, «Instalação de sistemas agroflorestais», 8.1.5, «Melhoria da resiliência e do valor ambiental das florestas» e 8.1.6, «Melhoria do valor económico das florestas.
+
+> Alterado pelo/a Artigo 8.º do/a [Portaria n.º 261/2025/1 - Diário da República n.º 115/2025, Série I de 2025-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/261-2025-921693793), em vigor a partir de 2025-06-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 234/2025/1 - Diário da República n.º 100/2025, Série I de 2025-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479), em vigor a partir de 2025-05-27
 
