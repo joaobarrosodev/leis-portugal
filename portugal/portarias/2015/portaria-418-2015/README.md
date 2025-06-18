@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-05-05 | Portaria n.º 124/2016 |
 | 2018-11-27 | Declaração de Retificação n.º 40/2018 e mais 1 ato |
 | 2021-11-25 | Portaria n.º 265/2021 |
+| 2025-06-18 | Portaria n.º 261/2025/1 |

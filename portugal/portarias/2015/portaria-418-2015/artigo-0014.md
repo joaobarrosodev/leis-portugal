@@ -16,9 +16,11 @@
 
 8 - Em casos excecionais e devidamente justificados, o IFAP, I. P. pode autorizar a prorrogação do prazo estabelecido no número anterior.
 
-9 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt e no portal do PDR 2020, em www.pdr-2020.pt.
+9 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até três meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt.
 
 10 - O disposto nos n.os 2 e 3 não é aplicável às despesas de funcionamento classificadas como outros custos diretos, as quais decorrem das despesas com pessoal, apresentadas no pedido de pagamento.
+
+> Alterado pelo/a Artigo 11.º do/a [Portaria n.º 261/2025/1 - Diário da República n.º 115/2025, Série I de 2025-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/261-2025-921693793), em vigor a partir de 2025-06-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 265/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/265-2021-174824637), em vigor a partir de 2021-11-25
 
