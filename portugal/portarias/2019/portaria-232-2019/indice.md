@@ -54,8 +54,18 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tipologia de ações](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
+
+## Despesas elegíveis
+
+[A — Custos Diretos](anexo-ii/a.md)
+
+[B — Custos Indiretos](anexo-ii/b.md)
+
+[Despesas não elegíveis](anexo-ii/despesas-nao-elegiveis.md)
 
 [Anexo III — Reduções e exclusões](anexo-iii/anexo.md)
