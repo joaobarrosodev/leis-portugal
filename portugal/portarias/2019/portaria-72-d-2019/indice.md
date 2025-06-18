@@ -50,4 +50,6 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Reduções e exclusões](anexo/anexo.md)
