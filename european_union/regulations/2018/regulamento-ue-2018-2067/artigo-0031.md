@@ -30,6 +30,6 @@ c) Se, durante o período de informação, tiverem sido introduzidas alteraçõe
 
 c-A) Se, durante o período de informação sobre o nível de atividade, tiverem sido introduzidas alterações significativas na instalação ou nas respetivas subinstalações que exijam profundas alterações do plano metodológico de monitorização, nomeadamente as alterações referidas no artigo 9.º, n.º 5, do Regulamento Delegado (UE) 2019/331;
 
-d) Se o objeto da verificação for o relatório de dados de referência de um operador ou o relatório de dados de novo operador.
+d) Se o objeto da verificação for o relatório de dados de referência, o relatório de dados de novo operador ou o relatório sobre a neutralidade climática de um operador.
 
 4. O n.º 3, alíneas c) e c-A), não é aplicável se, durante o período de informação, apenas tiverem sido introduzidas alterações do valor por defeito referidas no artigo 15.º, n.º 3, alínea h), do Regulamento de Execução (UE) 2018/2066 ou no artigo 9.º, n.º 5, alínea c), do Regulamento Delegado (UE) 2019/331.

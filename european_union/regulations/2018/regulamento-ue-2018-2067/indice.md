@@ -48,6 +48,8 @@
 
 [Artigo 17.º-B — Verificação da aplicação das derrogações enumeradas no artigo 22.º-A, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2019/331](artigo-0017-b.md)
 
+[Artigo 17.º-C — Verificação do cumprimento de metas e marcos](artigo-0017-c.md)
+
 [Artigo 18.º — Verificação dos métodos aplicados em caso de falta de dados](artigo-0018.md)
 
 [Artigo 19.º — Avaliação da incerteza](artigo-0019.md)
@@ -80,13 +82,17 @@
 
 [Artigo 32.º — Condições para a dispensa de visitas aos locais](artigo-0032.md)
 
-[Artigo 33.º — Verificação simplificada para operadores de aeronave](artigo-0033.md)
+[Artigo 33.º — Verificação simplificada do relatório sobre as emissões do operador de aeronave](artigo-0033.md)
+
+[Artigo 33.º-A — Verificação simplificada do relatório sobre os efeitos da aviação não ligados ao CO2 do operador de aeronave](artigo-0033-a.md)
 
 [Artigo 34.º — Planos de verificação simplificados](artigo-0034.md)
 
 [Artigo 34.º-A — Visitas virtuais aos locais para verificação dos relatórios dos operadores de instalação ou de aeronave](artigo-0034-a.md)
 
-[Artigo 34.º-B — Visitas virtuais aos locais para verificação dos relatórios sobre as emissões dos operadores de aeronave](artigo-0034-b.md)
+[Artigo 34.º-B](artigo-0034-b.md)
+
+[Visitas virtuais aos locais para verificação dos relatórios do operador de aeronave](visitas-virtuais-aos-locais-para-verificacao-dos-relatorios.md)
 
 ## CAPÍTULO III
 
@@ -160,7 +166,7 @@
 
 [Artigo 43.º-W — Condições para a dispensa de visitas aos locais](artigo-0043-w.md)
 
-[Artigo 43.º-X — Plano de verificação simplificado e visitas virtuais aos locais](artigo-0043-x.md)
+[Artigo 43.º-X — Plano de verificação simplificado, visitas virtuais aos locais e verificação simplificada](artigo-0043-x.md)
 
 [Artigo 43.º-Y — Âmbito da acreditação](artigo-0043-y.md)
 
@@ -274,12 +280,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2019/1842 da Comissão, de 31 de outubro de 2019, que estabelece normas de aplicação da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante a novas disposições relativas aos ajustamentos na atribuição de licenças de emissão a título gratuito devido a alterações do nível de atividade (JO L 282 de 4.11.2019, p. 20).
+> ([^1^](http://publications.europa.eu/resource/cellar/929e7199-8800-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2019/1842 da Comissão, de 31 de outubro de 2019, que estabelece normas de aplicação da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante a novas disposições relativas aos ajustamentos na atribuição de licenças de emissão a título gratuito devido a alterações do nível de atividade (JO L 282 de 4.11.2019, p. 20).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8, ELI: [http://data.europa.eu/eli/reg_del/2019/331/oj](http://data.europa.eu/eli/reg_del/2019/331/oj)).
+> ([^2^](http://publications.europa.eu/resource/cellar/929e7199-8800-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8, ELI: [http://data.europa.eu/eli/reg_del/2019/331/oj](http://data.europa.eu/eli/reg_del/2019/331/oj)).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3, ELI: [http://data.europa.eu/eli/reg_del/2019/1122/oj](http://data.europa.eu/eli/reg_del/2019/1122/oj)).
+> ([^3^](http://publications.europa.eu/resource/cellar/929e7199-8800-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2023/2441 da Comissão, de 31 de outubro de 2023, que estabelece regras de execução da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao conteúdo e ao formato dos planos de neutralidade climática necessários para a atribuição de licenças de emissão a título gratuito (JO L, 2023/2441, 3.11.2023, ELI:[http://data.europa.eu/eli/reg_impl/2023/2441/oj](http://data.europa.eu/eli/reg_impl/2023/2441/oj)).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2003/96/CE do Conselho, de 27 de Outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51, ELI: [http://data.europa.eu/eli/dir/2003/96/oj](http://data.europa.eu/eli/dir/2003/96/oj)).
+> ([^4^](http://publications.europa.eu/resource/cellar/929e7199-8800-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3, ELI: [http://data.europa.eu/eli/reg_del/2019/1122/oj](http://data.europa.eu/eli/reg_del/2019/1122/oj)).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c3e084fb-bc88-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4, ELI: [http://data.europa.eu/eli/dir/2020/262/oj](http://data.europa.eu/eli/dir/2020/262/oj)).
+> ([^5^](http://publications.europa.eu/resource/cellar/929e7199-8800-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2003/96/CE do Conselho, de 27 de Outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51, ELI: [http://data.europa.eu/eli/dir/2003/96/oj](http://data.europa.eu/eli/dir/2003/96/oj)).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/929e7199-8800-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4, ELI: [http://data.europa.eu/eli/dir/2020/262/oj](http://data.europa.eu/eli/dir/2020/262/oj)).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/929e7199-8800-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva (UE) 2020/262 do Conselho, de 19 de dezembro de 2019, que estabelece o regime geral dos impostos especiais de consumo (JO L 58 de 27.2.2020, p. 4, ELI: [http://data.europa.eu/eli/dir/2020/262/oj](http://data.europa.eu/eli/dir/2020/262/oj)).

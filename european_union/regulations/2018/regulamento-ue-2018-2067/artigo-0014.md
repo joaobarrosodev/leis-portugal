@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Atividades de verificação
 
-O verificador deve executar o plano de verificação e, com base na análise dos riscos, verificar a aplicação do plano de monitorização aprovado pela autoridade competente ou do plano metodológico de monitorização, consoante o caso.
+O verificador deve executar o plano de verificação e, com base na análise dos riscos, verificar a aplicação do plano de monitorização ou do plano metodológico de monitorização aprovado pela autoridade competente ou do plano de neutralidade climática, consoante o caso.
 
 Para o efeito, o verificador deve, pelo menos, realizar testes substantivos, constituídos por procedimentos analíticos, verificação de dados e da metodologia de monitorização, bem como verificar o seguinte:
 

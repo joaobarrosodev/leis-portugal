@@ -8,11 +8,13 @@ a) A complexidade da instalação ou das atividades e da frota do operador de ae
 
 b) O nível de informação e a complexidade do plano de monitorização aprovado pela autoridade competente ou do plano metodológico de monitorização, consoante o caso;
 
+b-A) O nível de informação e complexidade do plano de neutralidade climática, caso esteja em causa a verificação do relatório sobre a neutralidade climática;
+
 c) O nível de materialidade exigido;
 
 d) A complexidade e a exaustividade das atividades de fluxo de dados e do sistema de controlo do operador de instalação ou de aeronave;
 
-e) A localização das informações e dos dados relativos às emissões de gases com efeito de estufa ou dos dados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito.
+e) A localização das informações e dos dados relativos a emissões de gases com efeito de estufa, efeitos da aviação não ligados ao CO2, dados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito ou dados pertinentes para relatórios sobre a neutralidade climática.
 
 2.
 

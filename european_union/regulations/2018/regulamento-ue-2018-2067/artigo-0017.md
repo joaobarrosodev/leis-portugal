@@ -24,29 +24,113 @@ g) Para efeitos da verificação de um relatório anual sobre o nível de ativid
 
 h) Para efeitos de verificação de um relatório anual sobre o nível de atividade, se os parâmetros enumerados no anexo IV, pontos 2.3 a 2.7, do Regulamento Delegado (UE) 2019/331, consoante a instalação, foram devidamente monitorizados e comunicados, em conformidade com o plano metodológico de monitorização.
 
-4. Se o CO2 transferido for subtraído, em conformidade com o artigo 49.º do Regulamento de Execução (UE) 2018/2066, ou se o N2O transferido não for contabilizado como emitido, em conformidade com o artigo 50.º do mesmo regulamento, e se as transferências de CO2 ou N2O forem medidas tanto na instalação de transferência como na de receção, o verificador deve averiguar se as eventuais diferenças entre os valores medidos em ambas as instalações podem ser explicadas pela incerteza dos sistemas de medição e se os valores constantes dos relatórios sobre as emissões de ambas as instalações correspondem à correta média aritmética dos valores medidos.
+4. Se o CO2 transferido for subtraído em conformidade com o artigo 49.º do Regulamento de Execução (UE) 2018/2066 e for medido na instalação de transferência e na instalação de receção ou na infraestrutura de transporte de CO2, o verificador deve averiguar se as eventuais diferenças entre os valores medidos nas duas instalações ou na infraestrutura de transporte de CO2 podem ser explicadas pela incerteza dos sistemas de medição e se os valores constantes dos relatórios sobre as emissões de ambas as instalações ou da infraestrutura de transporte de CO2 correspondem à média aritmética correta dos valores medidos.
 
-Caso as diferenças entre os valores medidos nas duas instalações não possam ser explicadas pela incerteza dos sistemas de medição, o verificador deve averiguar se foram feitos ajustamentos para suprimir as diferenças entre os valores medidos, se esses ajustamentos foram pouco significativos e se a autoridade competente os aprovou.
+Caso as diferenças entre os valores medidos nas duas instalações ou na infraestrutura de transporte de CO2 não possam ser explicadas pela incerteza dos sistemas de medição, o verificador deve averiguar se foram feitos ajustamentos para suprimir as diferenças entre os valores medidos, se esses ajustamentos foram prudentes e se a autoridade competente os aprovou.
 
-5. Para efeitos da verificação do relatório sobre as emissões do operador, o verificador deve, no âmbito da verificação a que se refere o n.º 1, verificar os elementos comprovativos do operador que demonstrem o cumprimento dos critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º, n.^os^ 2 a 7 e 10, da Diretiva (UE) 2018/2001.
+Se o CO2 em trânsito tiver sido comunicado em conformidade com o artigo 49.º, n.º 7, do Regulamento de Execução (UE) 2018/2066, o verificador deve averiguar se o CO2 em trânsito foi transferido para outra instalação ou infraestrutura de transporte de CO2 até 31 de janeiro do ano seguinte.
 
-6. Se for possível atribuir fisicamente o biocombustível ou o combustível de aviação elegível a um voo enumerado no anexo I da Diretiva 2003/87/CE, o verificador deve averiguar se a quantidade de biocombustível ou de combustível de aviação elegível é corretamente atribuída ao voo imediatamente após o abastecimento do combustível.
+4-A. Se o N2O transferido não for contabilizado como emitido, em conformidade com o artigo 50.º do Regulamento de Execução (UE) 2018/2066, e for medido na instalação de transferência e na instalação de receção, o verificador deve averiguar se as eventuais diferenças entre os valores medidos nas duas instalações podem ser explicadas pela incerteza dos sistemas de medição e se os valores constantes dos relatórios sobre as emissões de ambas as instalações correspondem à média aritmética correta dos valores medidos.
 
-Se forem efetuados vários voos subsequentes sem abastecimento de combustível entre os mesmos, o verificador deve averiguar se a quantidade de biocombustível ou de combustível de aviação elegível é atribuída de forma proporcional a esses voos de acordo com a abordagem definida no plano de monitorização aprovado pela autoridade competente e com o procedimento escrito aplicado pelo operador de aeronave para assegurar a atribuição adequada do biocombustível ou do combustível de aviação elegível.
+Caso as diferenças entre os valores medidos nas duas instalações não possam ser explicadas pela incerteza dos sistemas de medição, o verificador deve averiguar se foram feitos ajustamentos para suprimir as diferenças entre os valores medidos, se esses ajustamentos foram prudentes e se a autoridade competente os aprovou.
 
-Se não for possível atribuir fisicamente o biocombustível ou o combustível de aviação elegível a um voo específico num aeródromo, o verificador deve averiguar se:
+4-B.
 
-a) O biocombustível ou combustível de aviação elegível é corretamente atribuído a pares de aeródromos no relatório sobre as emissões do operador de aeronave;
+Se o CO2 transferido em conformidade com o artigo 49.º, n.º 6, do Regulamento de Execução (UE) 2018/2066 resultar de matérias ou combustíveis que contenham carbono com fator de emissão zero, o verificador deve averiguar todos os elementos seguintes:
 
-b) A quantidade total do biocombustível ou do combustível de aviação elegível não excede o total de combustível comunicado por esse operador de aeronave em relação a voos com partida do aeródromo em que o biocombustível ou o combustível de aviação elegível é fornecido e relativamente aos quais tenham de ser devolvidas licenças de emissão por força do artigo 12.º, n.º 3, da Diretiva 2003/87/CE;
+a) Se o CO2 transferido resulta de matérias ou combustíveis que contêm carbono com fator de emissão zero;
 
-c) A quantidade total de biocombustível ou combustível de aviação elegível para voos relativamente aos quais tenham de ser devolvidas licenças de emissão nos termos do artigo 12.º, n.º 3, da Diretiva 2003/87/CE não excede a quantidade total de biocombustível ou combustível de aviação elegível adquirido à qual é subtraída a quantidade total de biocombustível ou combustível de aviação elegível vendido a terceiros;
+b) Se a instalação de transferência ou a infraestrutura de transporte de CO2 subtraiu corretamente o CO2 transferido, ou seja, de forma proporcional à fração de carbono que não tem origem em carbono com fator de emissão zero;
 
-d) A fração de biomassa do biocombustível ou do combustível de aviação elegível atribuído a voos agregados por par de aeródromos não excede o limite máximo de mistura para esse biocombustível ou combustível de aviação elegível certificado de acordo com uma norma internacional reconhecida, se for aplicável tal limitação;
+c) Se o operador da instalação ou da infraestrutura de transporte de CO2 monitorizou as emissões resultantes de fugas, as emissões fugitivas ou as emissões de desgasagem, caso tenham ocorrido;
 
-e) A fração de biomassa agregada do biocombustível ou do combustível de aviação elegível não excede a quantidade de biomassa para a qual são fornecidos elementos comprovativos do cumprimento dos critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º, n.^os^ 2 a 7 e 10, da Diretiva (UE) 2018/2001;
+d) Quaisquer informações que considere necessárias para reduzir o risco de verificação até um nível aceitável, a fim de obter uma garantia razoável de que o relatório sobre as emissões está isento de inexatidões materiais.
 
-f) As mesmas quantidades de biocombustível ou combustível de aviação elegível não foram contabilizadas num relatório anterior, noutro sistema ou por qualquer outra entidade.
+4-C.
+
+Se o CO2 estiver quimicamente ligado a um produto de forma permanente em conformidade com o artigo 49.º-A do Regulamento de Execução (UE) 2018/2066, o verificador deve averiguar todos os seguintes elementos:
+
+a) Se o produto é enumerado no Regulamento Delegado (UE) 2024/2620;
+
+b) Se o operador subtraiu corretamente o CO2 com origem em carbono com fator de emissão diferente de zero e quimicamente ligado de forma permanente em conformidade com o artigo 49.º-A do Regulamento de Execução (UE) 2018/2066;
+
+c) A quantidade de CO2 quimicamente ligado de forma permanente a um produto enumerado no Regulamento Delegado (UE) 2024/2620;
+
+d) Caso o CO2 resulte de matérias ou combustíveis que contenham uma fração de carbono com fator de emissão zero:
+
+i) se o CO2 resulta dessas matérias ou combustíveis,
+
+ii) se o operador subtraiu corretamente o CO2 quimicamente ligado de forma permanente, ou seja, de forma proporcional à fração de carbono que não tem origem em carbono com fator de emissão zero;
+
+e) Quaisquer informações que considere necessárias para reduzir o risco de verificação até um nível aceitável, a fim de obter uma garantia razoável de que o relatório sobre as emissões está isento de inexatidões materiais.
+
+5.
+
+Para efeitos de verificação do relatório sobre as emissões do operador, o verificador deve, no âmbito da verificação a que se refere o n.º 1, examinar os seguintes elementos comprovativos:
+
+a) Os elementos comprovativos do operador que demonstrem que os combustíveis de biomassa com fator de emissão zero cumprem os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º, n.^os^ 2 a 7 e 10, da Diretiva (UE) 2018/2001;
+
+b) Os elementos comprovativos do operador que demonstrem que os combustíveis renováveis de origem não biológica (CRONB) ou combustíveis de carbono reciclado (CCR) com fator de emissão zero cumprem os critérios de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º-A da Diretiva (UE) 2018/2001;
+
+c) Os elementos comprovativos do operador que demonstrem:
+
+i) que os combustíveis sintéticos hipocarbónicos com fator de emissão zero cumprem o limiar de redução das emissões de gases com efeito de estufa a que se refere o artigo 2.º, ponto 13, da Diretiva (UE) 2024/1788,
+
+ii) se o teor de carbono dos combustíveis sintéticos hipocarbónicos foi objeto de devolução prévia de licenças de emissão nos termos da Diretiva 2003/87/CE.
+
+5-A.
+
+Se o operador tiver determinado a fração de biomassa e a idêntica fração de biomassa com fator de emissão zero do biogás utilizando registos de aquisição, em conformidade com o artigo 39.º, n.º 4, do Regulamento de Execução (UE) 2018/2066, o verificador deve averiguar todos os seguintes elementos:
+
+a) Se a utilização da quantidade de biogás adquirido não é reivindicada por outra pessoa;
+
+b) Se o operador e o produtor da fração de biomassa estão ligados à mesma rede;
+
+c) Quaisquer informações que considere necessárias para reduzir o risco de verificação até um nível aceitável, a fim de obter uma garantia razoável de que o relatório sobre as emissões está isento de inexatidões materiais.
+
+5-B.
+
+Se a fração de CRONB ou CCR e a idêntica fração de CRONB ou CCR com fator de emissão zero do gás natural forem determinadas em conformidade com o artigo 39.º-A do Regulamento de Execução (UE) 2018/2066, o verificador deve averiguar todos os seguintes elementos:
+
+a) Se a utilização da quantidade de CRONB ou CCR adquirido não é reivindicada por outra pessoa;
+
+b) Se o operador e o produtor de CRONB ou CCR estão ligados à mesma rede;
+
+c) Quaisquer informações que considere necessárias para reduzir o risco de verificação até um nível aceitável, a fim de obter uma garantia razoável de que o relatório sobre as emissões está isento de inexatidões materiais.
+
+6. Se o combustível de aviação alternativo ou o combustível de aviação elegível for entregue à aeronave em lotes fisicamente identificáveis e puder ser fisicamente atribuído a um voo comunicado, o verificador deve averiguar se a quantidade de combustível de aviação alternativo ou de combustível de aviação elegível é corretamente atribuída ao voo imediatamente após o abastecimento do combustível.
+
+Se forem efetuados vários voos subsequentes sem abastecimento de combustível entre os mesmos, o verificador deve averiguar se a quantidade de combustível de aviação alternativo ou de combustível de aviação elegível é atribuída a esses voos de forma proporcional às emissões desses voos, calculadas utilizando o fator de emissão preliminar.
+
+Se não for possível atribuir fisicamente o combustível de aviação alternativo a um voo específico num aeródromo, o verificador deve averiguar se o combustível de aviação alternativo é atribuído a voos relativamente aos quais tenham de ser devolvidas licenças de emissão nos termos do artigo 12.º, n.º 3, da Diretiva 2003/87/CE, de forma proporcional às emissões de tais voos com partida do aeródromo em causa, calculadas utilizando o fator de emissão preliminar.
+
+Se não for possível atribuir fisicamente o combustível de aviação elegível a um voo específico num aeródromo, o verificador deve averiguar se o combustível de aviação elegível é atribuído a voos relativamente aos quais tenham de ser devolvidas licenças de emissão nos termos do artigo 12.º, n.º 3, da Diretiva 2003/87/CE e a voos abrangidos pelo artigo 3.º-C, n.º 8, da mesma diretiva, de forma proporcional às emissões de tais voos calculadas utilizando o fator de emissão preliminar.
+
+Para efeitos do terceiro e do quarto parágrafos, o verificador deve averiguar se o combustível de aviação alternativo ou o combustível de aviação elegível foi entregue ao sistema de abastecimento de combustível do aeródromo de partida durante o período de informação, ou até três meses antes do início ou até três meses após o termo desse período, conforme especificado no plano de monitorização aprovado pela autoridade competente.
+
+Para efeitos do primeiro, do segundo, do terceiro e do quarto parágrafos, o verificador deve averiguar se:
+
+a) O combustível de aviação alternativo ou o combustível de aviação elegível é corretamente atribuído a pares de aeródromos no relatório sobre as emissões do operador de aeronave;
+
+b) A quantidade total de combustível de aviação alternativo reivindicada não excede o total de combustível comunicado por esse operador de aeronave em relação a voos relativamente aos quais tenham de ser devolvidas licenças de emissão nos termos do artigo 12.º, n.º 3, da Diretiva 2003/87/CE, com partida do aeródromo em que o combustível de aviação alternativo é fornecido;
+
+b-A) A quantidade total de combustível de aviação elegível não excede o total de combustível comunicado por esse operador de aeronave em relação a voos relativamente aos quais tenham de ser devolvidas licenças de emissão nos termos do artigo 12.º, n.º 3, da Diretiva 2003/87/CE e a voos abrangidos pelo artigo 3.º-C, n.º 8, da mesma diretiva, com partida do aeródromo em que o combustível de aviação elegível é fornecido;
+
+c) A quantidade total de combustível de aviação alternativo para voos relativamente aos quais tenham de ser devolvidas licenças de emissão nos termos do artigo 12.º, n.º 3, da Diretiva 2003/87/CE não excede a quantidade total de combustível de aviação alternativo adquirido à qual é subtraída a quantidade total de combustível de aviação alternativo vendido a terceiros;
+
+c-A) A quantidade total de combustível de aviação elegível para voos relativamente aos quais tenham de ser devolvidas licenças de emissão nos termos do artigo 12.º, n.º 3, da Diretiva 2003/87/CE e para voos abrangidos pelo artigo 3.º-C, n.º 8, da mesma diretiva não excede a quantidade total de combustível de aviação elegível adquirido à qual é subtraída a quantidade total de combustível de aviação elegível vendido a terceiros;
+
+d) O rácio entre o combustível de aviação alternativo ou combustível de aviação elegível e os combustíveis fósseis atribuídos a voos agregados por par de aeródromos não excede o limite máximo de mistura para esse combustível de aviação alternativo ou combustível de aviação elegível certificado de acordo com uma norma internacional reconhecida;
+
+e) A fração com fator de emissão zero agregada do combustível de aviação alternativo não excede a quantidade deste combustível para a qual são fornecidos os seguintes elementos comprovativos:
+
+i) se a fração com fator de emissão zero respeitar à fração de biomassa de um combustível de aviação alternativo misto, os elementos comprovativos do cumprimento dos critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º, n.^os^ 2 a 7 e 10, da Diretiva (UE) 2018/2001,
+
+ii) se a fração com fator de emissão zero respeitar à fração de CRONB ou CCR de um combustível alternativo misto, os elementos comprovativos do cumprimento dos critérios de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º-A da Diretiva (UE) 2018/2001,
+
+iii) se a fração com fator de emissão zero respeitar à fração de combustível sintético hipocarbónico de um combustível alternativo misto, os elementos comprovativos do cumprimento do limiar de redução das emissões de gases com efeito de estufa a que se refere o artigo 2.º, ponto 13, da Diretiva (UE) 2024/1788 e de que o teor de carbono do combustível sintético hipocarbónico foi objeto de devolução prévia de licenças de emissão nos termos da Diretiva 2003/87/CE;
+
+f) As mesmas quantidades de combustível de aviação alternativo ou de combustível de aviação elegível não foram contabilizadas nem a sua utilização foi reivindicada num relatório anterior, por outro operador de aeronave ou noutro sistema de fixação do preço do carbono.
 
 7.
 

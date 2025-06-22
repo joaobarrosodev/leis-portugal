@@ -6,7 +6,7 @@ Para permitir que o organismo nacional de acreditação elabore o programa de tr
 
 a) A data e o local previstos das verificações que planeia realizar, incluindo indicação da realização de visitas físicas ou virtuais aos locais;
 
-b) O endereço e os contactos dos operadores de instalação ou operadores de aeronave cujos relatórios sobre as emissões, relatórios de dados de referência, relatórios de dados de novo operador ou relatórios anuais sobre o nível de atividade está incumbido de verificar;
+b) O endereço e os contactos dos operadores de instalação ou de aeronave cujos relatórios sobre as emissões, relatórios sobre os efeitos da aviação não ligados ao CO2, relatórios de dados de referência, relatórios de dados de novo operador, relatórios anuais sobre o nível de atividade ou relatórios sobre a neutralidade climática está incumbido de verificar;
 
 b-A) O endereço e os contactos das entidades regulamentadas cujos relatórios sobre as emissões está incumbido de verificar;
 

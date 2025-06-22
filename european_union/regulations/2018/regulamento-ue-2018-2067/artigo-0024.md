@@ -12,4 +12,6 @@ d) Determinar se o risco de verificação se situa num nível aceitavelmente bai
 
 e) Assegurar que foram recolhidas provas suficientes que permitam a emissão de um parecer de verificação com uma garantia razoável de que o relatório não contém inexatidões materiais;
 
+e-A) Para efeitos de verificação do relatório sobre a neutralidade climática, assegurar que foram recolhidos elementos comprovativos suficientes que permitam a emissão de um parecer de verificação com uma garantia razoável de que foram cumpridas as metas e os marcos estabelecidos no plano de neutralidade climática;
+
 f) Assegurar que o processo de verificação está inteiramente documentado na documentação de verificação interna e que pode ser emitido um parecer final no relatório de verificação.

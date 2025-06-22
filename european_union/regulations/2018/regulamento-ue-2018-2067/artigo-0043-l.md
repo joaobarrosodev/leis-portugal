@@ -10,4 +10,18 @@
 
 5. O verificador deve examinar os elementos comprovativos apresentados pela entidade regulamentada que demonstrem que o combustível foi introduzido no consumo em setores abrangidos pelo capítulo III da Diretiva 2003/87/CE.
 
+5-A.
+
+Para efeitos de verificação dos relatórios da entidade regulamentada, o verificador deve examinar, no âmbito da verificação a que se refere o n.º 1:
+
+a) Os elementos comprovativos apresentados pela entidade regulamentada para demonstrar que os combustíveis de biomassa com fator de emissão zero cumprem os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º, n.^os^ 2 a 7 e 10, da Diretiva (UE) 2018/2001;
+
+b) Os elementos comprovativos apresentados pela entidade regulamentada para demonstrar que os combustíveis renováveis de origem não biológica ou combustíveis de carbono reciclado com fator de emissão zero cumprem os critérios de redução das emissões de gases com efeito de estufa estabelecidos no artigo 29.º-A da Diretiva (UE) 2018/2001;
+
+c) Os elementos comprovativos apresentados pela entidade regulamentada para demonstrar:
+
+i) que os combustíveis sintéticos hipocarbónicos com fator de emissão zero cumprem o limiar de redução das emissões de gases com efeito de estufa a que se refere o artigo 2.º, ponto 13, da Diretiva (UE) 2024/1788,
+
+ii) se o teor de carbono dos combustíveis sintéticos hipocarbónicos foi objeto de devolução prévia de licenças de emissão nos termos da Diretiva 2003/87/CE.
+
 6. Para determinar se os combustíveis introduzidos no consumo em setores abrangidos pelo capítulo III da Diretiva 2003/87/CE são utilizados no mesmo ano de referência e podem ser deduzidos em conformidade com o artigo 75.º-V, n.º 4, do Regulamento de Execução (UE) 2018/2066, o verificador deve verificar a coerência entre as informações referidas no artigo 43.º-E, n.º 1, alínea g), do presente regulamento e as informações constantes do relatório da entidade regulamentada elaborado por força do anexo X-B do Regulamento de Execução (UE) 2018/2066.

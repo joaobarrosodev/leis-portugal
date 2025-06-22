@@ -4,7 +4,7 @@
 
 Um auditor CELE deve possuir as competências necessárias para realizar a verificação. Para este fim, o auditor CELE deve possuir, pelo menos:
 
-a) Conhecimentos sobre a Diretiva 2003/87/CE, o Regulamento de Execução (UE) 2018/2066, o Regulamento Delegado (UE) 2019/331 e o Regulamento de Execução (UE) 2019/1842, no caso de verificação de relatórios de dados de referência, de relatórios de dados de novos operadores ou de relatórios anuais sobre o nível de atividade, o presente regulamento, as normas e os outros atos legislativos pertinentes, orientações aplicáveis, bem como sobre as orientações e os atos legislativos pertinentes adotados pelo Estado-Membro em que o verificador está a realizar uma verificação;
+a) Conhecimentos sobre a Diretiva 2003/87/CE, o Regulamento de Execução (UE) 2018/2066, o Regulamento Delegado (UE) 2019/331, o Regulamento de Execução (UE) 2019/1842 ou o Regulamento de Execução (UE) 2023/2441, no caso de verificação de relatórios de dados de referência, de relatórios de dados de novo operador, de relatórios anuais sobre o nível de atividade ou de relatórios sobre a neutralidade climática, sobre o presente regulamento, normas e outros atos legislativos pertinentes e orientações aplicáveis, e ainda sobre as orientações e os atos legislativos pertinentes adotados pelo Estado-Membro em que o verificador está a realizar uma verificação;
 
 b) Conhecimentos e experiência de auditoria de dados e informações, incluindo:
 

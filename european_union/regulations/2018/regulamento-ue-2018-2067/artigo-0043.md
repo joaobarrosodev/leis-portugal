@@ -8,11 +8,15 @@ Para o assegurar, o verificador, e qualquer parte da mesma pessoa coletiva, não
 
 3. O verificador não deve realizar atividades de verificação para um operador de instalação ou de aeronave que suscite um risco inaceitável para a sua imparcialidade ou que lhe crie um conflito de interesses. Na verificação do relatório de um operador de instalação ou de aeronave, o verificador não deve recorrer a pessoal nem a pessoas contratadas se de tal resultar um conflito de interesses potencial ou real. O verificador deve assegurar também que as atividades do pessoal ou das organizações não afetam a confidencialidade, a objetividade, a independência e a imparcialidade da verificação. [**►M1**](http://publications.europa.eu/resource/celex/32020R2084) Para o efeito, o verificador deve monitorizar os riscos para a imparcialidade e tomar medidas adequadas para fazer face a esses riscos.**◄**
 
-Considera-se que surgiu um risco inaceitável para a imparcialidade ou um conflito de interesses, referidos no primeiro parágrafo, primeiro período, nomeadamente nos seguintes casos:
+Considera-se que surgiu um risco inaceitável para a imparcialidade ou um conflito de interesses, referidos no primeiro parágrafo, primeiro período, nomeadamente, em qualquer um dos seguintes casos:
 
 a) Se um verificador, ou qualquer parte da mesma pessoa coletiva, prestar serviços de consultoria para conceber parte do processo de monitorização e comunicação de informações descrito no plano de monitorização aprovado pela autoridade competente ou no plano metodológico de monitorização, consoante o caso, incluindo a conceção da metodologia de monitorização, a elaboração do relatório do operador de instalação ou de aeronave e a elaboração do plano de monitorização ou do plano metodológico de monitorização;
 
-b) Se um verificador, ou qualquer parte da mesma pessoa coletiva, prestar assistência técnica para conceber ou manter o sistema utilizado para monitorizar e comunicar as emissões, os dados relativos às toneladas-quilómetro ou os dados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito.
+b) Se um verificador, ou qualquer parte da mesma pessoa coletiva, prestar assistência técnica para conceber ou manter o sistema utilizado para monitorizar e comunicar as emissões, os efeitos da aviação não ligados ao CO2 ou os dados pertinentes para efeitos da atribuição de licenças de emissão a título gratuito;
+
+c) Se um verificador efetuar uma verificação do relatório sobre a neutralidade climática e esse verificador, ou qualquer parte da mesma pessoa coletiva, prestar os serviços de consultoria referidos na alínea a), a assistência técnica referida na alínea b) ou serviços de consultoria relativos às medidas e aos investimentos descritos no plano de neutralidade climática, incluindo a avaliação quantitativa e qualitativa dos impactos estimados de tais medidas e investimentos na redução das emissões de gases com efeito de estufa;
+
+d) Se um verificador efetuar uma verificação do relatório sobre a neutralidade climática e esse verificador, ou qualquer parte da mesma pessoa coletiva, prestar os serviços de consultoria referidos na alínea a), a assistência técnica referida na alínea b) ou serviços de consultoria para elaborar o plano de neutralidade climática ou o relatório sobre a neutralidade climática.
 
 4.
 

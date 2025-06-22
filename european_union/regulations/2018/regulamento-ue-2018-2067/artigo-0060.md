@@ -6,7 +6,7 @@
 
 Um perito técnico deve ter a competência necessária para apoiar eficazmente o avaliador-chefe e o avaliador na matéria para a qual os seus conhecimentos e experiência são necessários. Além disso, o perito técnico deve:
 
-a) Conhecer a Diretiva 2003/87/CE, o Regulamento de Execução (UE) 2018/2066, o Regulamento Delegado (UE) 2019/331 e o Regulamento de Execução 2019/1842, caso esteja a avaliar a competência e o desempenho do verificador no âmbito do grupo de atividades n.º 98 referido no anexo I, o presente regulamento, as normas e os outros atos legislativos pertinentes, bem como as orientações aplicáveis;
+a) Conhecer a Diretiva 2003/87/CE, o Regulamento de Execução (UE) 2018/2066, o Regulamento Delegado (UE) 2019/331 e o Regulamento de Execução (UE) 2019/1842, caso esteja a avaliar a competência e o desempenho do verificador no tocante ao âmbito do grupo de atividades n.º 98 referido no anexo I do presente regulamento, o Regulamento de Execução (UE) 2023/2441, caso esteja a avaliar um verificador que efetue a verificação de um relatório sobre a neutralidade climática, o presente regulamento, normas e outros atos legislativos pertinentes, e ainda as orientações aplicáveis;
 
 b) Ter uma compreensão suficiente das atividades de verificação.
 
