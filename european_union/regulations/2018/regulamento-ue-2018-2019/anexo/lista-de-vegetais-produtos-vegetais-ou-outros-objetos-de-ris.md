@@ -1,6 +1,6 @@
 ### Lista de vegetais, produtos vegetais ou outros objetos de risco elevado, na aceção do artigo 42.º, n.º 1, do Regulamento (UE) 2016/2031
 
-1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros ([^1^](http://publications.europa.eu/resource/cellar/487d5408-0f18-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0001)) e pertencentes aos seguintes géneros ou espécies:
+1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros ([^1^](http://publications.europa.eu/resource/cellar/2960d654-56a5-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0001)) e pertencentes aos seguintes géneros ou espécies:
 
 Código NC Descrição
 
@@ -10,7 +10,7 @@ ex 06 02 [**►M18**](http://publications.europa.eu/resource/celex/32023R1535) *
 
 ex 06 02 [**►M2**](http://publications.europa.eu/resource/celex/32020R1214) *Albizia* Durazz., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Albizia julibrissin* Durazzini originários de Israel**◄**
 
-ex 06 02 *Alnus* Mill.
+ex 06 02 [**►M30**](http://publications.europa.eu/resource/celex/32025R1088) *Alnus* Mill., com exceção de: — varas de enxertia de garfo, com um máximo de dois anos e diâmetro máximo de 12 mm, de *Alnus cordata*, *Alnus glutinosa* e *Alnus incana* originárias do Reino Unido, — vegetais para plantação com um máximo de sete anos e um diâmetro máximo de 40 mm na base do caule, de *Alnus cordata*, *Alnus glutinosa* e *Alnus incana* originárias do Reino Unido. **◄**
 
 ex 06 02 *Annona* L.
 
@@ -58,7 +58,7 @@ ex 06 02 [**►M5**](http://publications.europa.eu/resource/celex/32021R1936) *P
 
 ex 06 02 *Populus* L.
 
-ex 06 02 [**►M28**](http://publications.europa.eu/resource/celex/32024R2931) *Prunus* L., com exceção de: — vegetais para plantação com a raiz nua, em dormência, sem folhas, de *Prunus domestica* enxertados em porta-enxertos de *Prunus cerasifera*, originários da Ucrânia, — estacas não enraizadas com um máximo de dois anos, em dormência, sem folhas, de *Prunus persica* e *Prunus dulcis*, originárias da Turquia, — vegetais para plantação com um máximo de dois anos, com a raiz nua, em dormência, sem folhas, de *Prunus persica, Prunus dulcis*, *Prunus armeniaca* e *Prunus davidiana*, originários da Turquia, — vegetais para plantação de *Prunus avium*, *Prunus canescens*, *Prunus cerasus* e *Prunus pseudocerasus* originários do Reino Unido, — varas de enxertia (para enxertia de garfo e de borbulha) de *Prunus spinosa* com um máximo de um ano e diâmetro máximo de 12 mm, originárias do Reino Unido, e — vegetais para plantação não enxertados de *Prunus spinosa* com um máximo de sete anos e diâmetro máximo de 40 mm na base do caule, originários do Reino Unido. **◄**
+ex 06 02 [**►M31**](http://publications.europa.eu/resource/celex/32025R1091) *Prunus* L., com exceção de: — vegetais para plantação com a raiz nua, em dormência, sem folhas, de *Prunus domestica* enxertados em porta-enxertos de *Prunus cerasifera*, originários da Ucrânia, — estacas não enraizadas com um máximo de dois anos, em dormência, sem folhas, de *Prunus persica* e *Prunus dulcis*, originárias da Turquia, — vegetais para plantação com um máximo de dois anos, com a raiz nua, em dormência, sem folhas, de *Prunus persica*, *Prunus dulcis*, *Prunus armeniaca* e *Prunus davidiana*, originários da Turquia, — vegetais para plantação de *Prunus avium*, *Prunus canescens*, *Prunus cerasus* e *Prunus pseudocerasus*, originários do Reino Unido, — varas de enxertia (para enxertia de garfo e de borbulha) de *Prunus spinosa* com um máximo de um ano e diâmetro máximo de 12 mm, originárias do Reino Unido, — vegetais para plantação não enxertados de *Prunus spinosa* com um máximo de sete anos e diâmetro máximo de 40 mm na base do caule, originários do Reino Unido, e — vegetais para plantação com um máximo de dois anos, com a raiz nua, sem folhas, com um diâmetro máximo de 17 mm na base do caule, de *Prunus armeniaca*, *Prunus avium*, *Prunus canescens*, *Prunus cerasifera*, *Prunus cerasus*, *Prunus davidiana*, *Prunus domestica*, *Prunus dulcis*, *Prunus fontanesiana*, *Prunus persica*, *Prunus salicina*, *Prunus tomentosa* e híbridos entre as espécies mencionadas, originários da Moldávia. **◄**
 
 ex 06 02 [**►M20**](http://publications.europa.eu/resource/celex/32023R2743) *Quercus* L., com exceção de: — vegetais para plantação com um máximo de 15 anos, com um diâmetro máximo de 80 mm na base do caule, de *Quercus petraea*, originários do Reino Unido, e — vegetais para plantação com um máximo de 15 anos, com um diâmetro máximo de 80 mm na base do caule, de *Quercus robur*, originários do Reino Unido. **◄**
 
