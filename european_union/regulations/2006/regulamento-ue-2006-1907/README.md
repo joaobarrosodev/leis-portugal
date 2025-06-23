@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-10-10 | REGULAMENTO (UE) 2024/2462 |
 | 2024-12-18 | M79 |
 | 2025-04-22 | REGULAMENTO (UE) 2025/660 DA COMISSÃO de 1 de abril de 2025 |
+| 2025-06-23 | REGULAMENTO (UE) 2025/1090 DA COMISSÃO de 2 de junho de 2025 |
