@@ -6,7 +6,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 (2) «Equipamento de [**►C1**](http://publications.europa.eu/resource/celex/32019R0945R%2804%29) controlo remoto**◄** de uma aeronave não tripulada»: um instrumento, equipamento, mecanismo, aparelho, componente, programa informático ou acessório que seja necessário para o funcionamento seguro de um UA, à exceção de uma peça da mesma, e que não seja transportado a bordo do UA;
 
-(3) «Sistema de aeronave não tripulada» («UAS»): uma aeronave não tripulada, na aceção do artigo 3.º, ponto 30, do Regulamento (UE) 2018/1139 ([^1^](http://publications.europa.eu/resource/cellar/0b241f97-4d29-11f0-a9d0-01aa75ed71a1.0021.02/DOC_1#E0001)), e a sua unidade de controlo e de monitorização;
+(3) «Sistema de aeronave não tripulada» («UAS»): uma aeronave não tripulada, na aceção do artigo 3.º, ponto 30, do Regulamento (UE) 2018/1139 ([^1^](http://publications.europa.eu/resource/cellar/97fd9b52-9372-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0001)), e a sua unidade de controlo e de monitorização;
 
 (4) «Operador de sistema de aeronave não tripulada» («operador de UAS»): qualquer pessoa singular ou coletiva que utilize ou tencione utilizar um ou mais UAS;
 
@@ -52,7 +52,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 (25) «Retirada»: a medida destinada a impedir a disponibilização no mercado de um produto presente na cadeia de abastecimento;
 
-(26) «Espaço aéreo do céu único europeu»: o espaço aéreo por cima do território a que se aplicam os Tratados e qualquer outro espaço aéreo em que os Estados-Membros aplicam o Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/0b241f97-4d29-11f0-a9d0-01aa75ed71a1.0021.02/DOC_1#E0002)), nos termos do artigo 1.º, n.º 3, do mesmo regulamento;
+(26) «Espaço aéreo do céu único europeu»: o espaço aéreo por cima do território a que se aplicam os Tratados e qualquer outro espaço aéreo em que os Estados-Membros aplicam o Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/97fd9b52-9372-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0002)), nos termos do artigo 1.º, n.º 3, do mesmo regulamento;
 
 (27) « [**►C1**](http://publications.europa.eu/resource/celex/32019R0945R%2804%29) Piloto remoto**◄**»: a pessoa singular responsável por comandar com segurança o voo de um UA através da manipulação dos seus comandos de voo, quer manualmente quer, quando o UA se encontrar em voo automático, através da monitorização do seu rumo e podendo intervir e alterar esse rumo a qualquer momento;
 
@@ -80,4 +80,4 @@ Para efeitos do presente regulamento, entende-se por:
 
 (39) «Ligação C2»: a ligação de dados entre a aeronave não tripulada e a CMU com o objetivo de gerir o voo;
 
-(40) «Noite»: as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino, na aceção do Regulamento de Execução (UE) n.º 923/2012 ([^3^](http://publications.europa.eu/resource/cellar/0b241f97-4d29-11f0-a9d0-01aa75ed71a1.0021.02/DOC_1#E0003)).
+(40) «Noite»: as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino, na aceção do Regulamento de Execução (UE) n.º 923/2012 ([^3^](http://publications.europa.eu/resource/cellar/97fd9b52-9372-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0003)).
