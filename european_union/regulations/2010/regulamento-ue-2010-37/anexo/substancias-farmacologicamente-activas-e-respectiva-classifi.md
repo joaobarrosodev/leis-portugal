@@ -210,10 +210,13 @@
 | Cefquinoma | Cefquinoma | Bovinos, suínos, equídeos | 50 μg/kg 50 μg/kg 100 μg/kg 200 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
 | Bovinos | 20 μg/kg | Leite |  |  |  |  |
 | Ceftiofur | Soma de todos os resíduos que conservem a estrutura de beta-lactama expressos em desfuroilceftiofur | Todos os mamíferos destinados à produção de alimentos | 1 000 μg/kg 2 000 μg/kg 2 000 μg/kg 6 000 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
+| [▼M93](http://publications.europa.eu/resource/celex/32025R1102) |  |  |  |  |  |  |
+| Células estaminais — substância biológica não semelhante a uma substância química | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Centellae asiaticae extractum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Cetamina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M89](http://publications.europa.eu/resource/celex/32023R2194) |  |  |  |  |  |  |
-| Cetoprofeno | NÃO SE APLICA | Bovinos, suínos, *equídeos* | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M94](http://publications.europa.eu/resource/celex/32025R1105) |  |  |  |  |  |  |
+| Cetoprofeno | Cetoprofeno | Todos os ruminantes, suínos, *equídeos* | 50 μg/kg 20 μg/kg 20 μg/kg 50 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | NENHUMA ENTRADA |
 | Cetoprofeno | Aves de capoeira | 10 μg/kg 30 μg/kg 10 μg/kg 10 μg/kg | Músculo Pele e tecido adiposo em proporções naturais Fígado Rim | Não utilizar em animais produtores de ovos para consumo humano | NENHUMA ENTRADA |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Cetrimida | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -280,6 +283,9 @@
 | Colina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Colistina | Colistina | Todas as espécies destinadas à produção de alimentos | 150 μg/kg 150 μg/kg 150 μg/kg 200 μg/kg 50 μg/kg 300 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
 | Complexo ferro-dextrano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M93](http://publications.europa.eu/resource/celex/32025R1102) |  |  |  |  |  |  |
+| Componentes probióticos, incluindo bactérias e leveduras — substância biológica não semelhante a uma substância química | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Compostos orgânicos iodados: - iodofórmio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Condurango cortex*, extractos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Convallaria majalis* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações no medicamento não superiores a uma parte por mil | NENHUMA ENTRADA |
@@ -554,6 +560,9 @@
 | Hidrocarbonetos minerais, de baixa a elevada viscosidade incluindo ceras microcristalinas, aproximadamente C10-C60, compostos alifáticos, alifáticos ramificados e alicíclicos | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclui os compostos aromáticos e insaturados | NENHUMA ENTRADA |
 | Hidroclorotiazida | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Hidrocortisona | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
+| [▼M93](http://publications.europa.eu/resource/celex/32025R1102) |  |  |  |  |  |  |
+| Hidrolisado de caseína bovina (bCNH), produzido a partir de caseinato de sódio hidrolisado com tripsina, tratado termicamente — substância biológica não semelhante a uma substância química | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso intramamário | NENHUMA ENTRADA |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Hidroxiacetato de alumínio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | 4-Hidroxibenzoato de benzilo de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | p-Hidroxibenzoato de benzilo | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -578,6 +587,8 @@
 | Hormona luteinizante (LH de origem natural, proveniente de qualquer espécie, e respectivos análogos de síntese) | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Hyperici oleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | *Hypericum perforatum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
+| [▼M93](http://publications.europa.eu/resource/celex/32025R1102) |  |  |  |  |  |  |
+| IL-8 bovina recombinante (com cauda de histidinas) — substância biológica não semelhante a uma substância química | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso intrauterino numa dose máxima de 1 000 μg por animal | NENHUMA ENTRADA |
 | [▼M85](http://publications.europa.eu/resource/celex/32021R0621) |  |  |  |  |  |  |
 | Imidaclopride | Imidaclopride | Peixes de barbatana | 600 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
@@ -822,6 +833,9 @@
 | Rifaximina | Rifaximina | Bovinos | 60 μg/kg | Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/antibióticos |
 | NÃO SE APLICA | Bovinos | LMR não exigido em nenhum tecido à excepção do leite | NÃO SE APLICA | Exclusivamente para uso intramamário, excepto se o úbere puder ser utilizado como alimento para consumo humano, e intra-uterino. |  |  |
 | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32025R1102) |  |  |  |  |  |  |
+| RNA de interferência bicatenário EP15 (dsRNA nu, não modificado) específico para o gene da calmodulina de *Varroa destructor* — substância biológica não semelhante a uma substância química | NÃO SE APLICA | Abelhas | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Romifidina | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilizações terapêuticas | NENHUMA ENTRADA |
 | *Rosmarini aetheroleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Rosmarini folium* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |

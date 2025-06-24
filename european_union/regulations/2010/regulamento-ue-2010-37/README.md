@@ -59,3 +59,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-06-11 | REGULAMENTO DE EXECUÇÃO (UE) 2023/981 |
 | 2023-11-12 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2194 e mais 1 ato |
 | 2024-04-08 | REGULAMENTO DE EXECUÇÃO (UE) 2024/859 e mais 1 ato |
+| 2025-06-24 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1102 e mais 1 ato |
