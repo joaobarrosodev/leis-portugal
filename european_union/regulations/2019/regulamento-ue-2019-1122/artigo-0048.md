@@ -2,7 +2,7 @@
 
 1. O administrador nacional indica na tabela nacional de atribuição, para cada instalação fixa e relativamente a cada ano e por cada base jurídica estabelecida no anexo X, se uma instalação deve ou não beneficiar da atribuição de licenças de emissão para esse ano.
 
-2. O administrador central assegura que o Registo da União procede, em conformidade com a tabela nacional de atribuição aplicável, à transferência automática de licenças de emissão gerais para instalações fixas da conta de atribuição da UE para a respetiva conta de depósito de instalação fixa aberta com o estado de conformidade “A”, como estabelecido no quadro XIV-I do anexo XIII, ou para a respetiva conta de depósito de instalação fixa bloqueada, tendo em conta as modalidades de transferência automática indicadas nas especificações técnicas e de intercâmbio de dados previstas no artigo 75.º.
+2. O administrador central assegura que o Registo da União procede à transferência automática de licenças de emissão gerais da conta de atribuição da UE para a conta de depósito de operador, aberta ou bloqueada, em causa, em conformidade com a tabela nacional de atribuição aplicável, tendo em conta as modalidades de transferência automática indicadas nas especificações técnicas e de intercâmbio de dados previstas no artigo 75.º.
 
 3. Se uma conta de depósito de instalação fixa excluída não receber licenças de emissão ao abrigo do n.º 2, não são transferidas para essa conta as licenças de emissão relativas aos anos em que se aplica a exclusão, ainda que o respetivo estado seja alterado para “aberta” em anos subsequentes.
 

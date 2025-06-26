@@ -16,6 +16,9 @@
 | Conta de atribuição da aviação da UE | UE | Administrador central | 1 | Sim | **Sim** | Não | Não |
 | Conta de supressão da União | UE | Administrador central | 1 | **Sim** | **Sim** | **Sim** | **Sim** |
 | Conta de garantia de entrega mediante leilão | Leiloeiro, plataforma de leilões, sistema de compensação ou sistema de liquidação | Administrador nacional que abriu a conta | 1 ou mais por cada plataforma de leilões | **Sim** | **Sim** | Não | Sim |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R1253) |  |  |  |  |  |  |  |
+| Conta de autoridade nacional competente | Estado-Membro | Administrador central | 1 por cada Estado-Membro | Não | Não | Não | Não |
+| [▼M3](http://publications.europa.eu/resource/celex/32023R2904) |  |  |  |  |  |  |  |
 | **II.** ***Contas de depósito do CELE no Registo da União*** |  |  |  |  |  |  |  |
 | Conta de depósito de instalação fixa | Operador | Administrador nacional do Estado-Membro em que se situa a instalação | 1 por cada instalação | **Sim** | **Sim** | **Sim** | **Não** |
 | Conta de depósito de operador de aeronave | Operador de aeronave | Administrador nacional do Estado-Membro que administra o operador de aeronave | 1 por cada operador de aeronave | **Sim** | **Sim** | **Sim** | **Não** |

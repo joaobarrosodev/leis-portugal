@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Definições
 
-Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 3.º do Regulamento (UE) n.º 1031/2010 e do artigo 3.º do Regulamento Delegado (UE) 2019/331 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0001)). Além dessas, são igualmente aplicáveis as seguintes definições:
+Para efeitos do presente regulamento, são aplicáveis as definições constantes do artigo 3.º do Regulamento (UE) n.º 1031/2010 e do artigo 3.º do Regulamento Delegado (UE) 2019/331 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0001)). Além dessas, são igualmente aplicáveis as seguintes definições:
 
 1) «Administrador central», a pessoa designada pela Comissão nos termos do artigo 20.º da Diretiva 2003/87/CE;
 
@@ -14,9 +14,9 @@ Para efeitos do presente regulamento, são aplicáveis as definições constante
 
 6) «Verificador»:
 
-a) Um verificador na aceção do artigo 3.º, ponto 3, do Regulamento de Execução (UE) 2018/2067 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0002)), no caso das instalações fixas, dos operadores de aeronave e das entidades regulamentadas;
+a) Um verificador na aceção do artigo 3.º, ponto 3, do Regulamento de Execução (UE) 2018/2067 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0002)), no caso das instalações fixas, dos operadores de aeronave e das entidades regulamentadas;
 
-b) Um verificador na aceção do artigo 3.º, alínea f), do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0003)), no caso do transporte marítimo;
+b) Um verificador na aceção do artigo 3.º, alínea f), do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0003)), no caso do transporte marítimo;
 
 7) «Licenças de emissão da aviação», as licenças de emissão criadas ao abrigo dos artigos 3.º-C e 3.°-D da Diretiva 2003/87/CE e emitidas antes de 1 de janeiro de 2025 e as licenças de emissão criadas para o mesmo fim provenientes de sistemas de comércio de licenças de emissão ligados ao CELE nos termos do artigo 25.º da referida diretiva;
 
@@ -44,13 +44,13 @@ b) Um verificador na aceção do artigo 3.º, alínea f), do Regulamento (UE) 20
 
 18) «Diretores», os dirigentes na aceção do artigo 3.º, n.º 1, ponto 25, do Regulamento (UE) n.º 596/2014;
 
-19) «Empresa-mãe», uma empresa-mãe na aceção do artigo 2.º, ponto 9, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0004));
+19) «Empresa-mãe», uma empresa-mãe na aceção do artigo 2.º, ponto 9, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 20) «Empresa filial», uma empresa filial na aceção do artigo 2.º, ponto 10, da Diretiva 2013/34/UE;
 
 21) «Grupo», um grupo na aceção do artigo 2.º, ponto 11, da Diretiva 2013/34/UE;
 
-22) «Contraparte central», uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#E0005));
+22) «Contraparte central», uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 23) «Período de conformidade RPE», o período de 1 de janeiro de 2021 a 31 de dezembro de 2030 durante o qual os Estados-Membros devem limitar as suas emissões de gases com efeito de estufa em cumprimento do disposto no Regulamento (UE) 2018/842;
 

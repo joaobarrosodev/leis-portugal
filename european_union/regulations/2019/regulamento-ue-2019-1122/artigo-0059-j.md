@@ -1,6 +1,6 @@
 ###### Artigo 59.º-J — Acumulação de DAE
 
-O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de DAE da conta de conformidade RPE desse Estado-Membro relativa a um determinado ano do período de conformidade para a sua conta de conformidade RPE relativa a um dos anos seguintes do período de conformidade. Essa transferência não pode ser realizada se:
+O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de DAE da conta de conformidade RPE desse Estado-Membro relativa a um determinado ano do período de conformidade para a sua conta de conformidade RPE relativa a um dos anos seguintes do período de conformidade. [**►C1**](http://publications.europa.eu/resource/celex/32019R1124R%2801%29) Essa transferência não pode ser realizada se se verificar qualquer dos seguintes casos:**◄**
 
 a) O pedido do Estado-Membro for apresentado antes do cálculo do saldo da conta de conformidade RPE relativa ao ano em causa;
 

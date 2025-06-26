@@ -1,6 +1,6 @@
 ###### Artigo 59.º-K — Utilização de unidades de atenuação das emissões resultantes do uso dos solos
 
-O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de unidades de atenuação das emissões resultantes do uso dos solos da conta de conformidade LULUCF de um Estado-Membro para a conta de conformidade RPE desse Estado-Membro. Essa transferência não pode ser realizada se:
+O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de unidades de atenuação das emissões resultantes do uso dos solos da conta de conformidade LULUCF de um Estado-Membro para a conta de conformidade RPE desse Estado-Membro. [**►C1**](http://publications.europa.eu/resource/celex/32019R1124R%2801%29) Essa transferência não pode ser realizada se se verificar qualquer dos seguintes casos:**◄**
 
 a) A quantidade solicitada exceder a quantidade disponível de LMU elegíveis para transferência para a conta de conformidade RPE nos termos do artigo 59.º-X ou a quantidade restante;
 

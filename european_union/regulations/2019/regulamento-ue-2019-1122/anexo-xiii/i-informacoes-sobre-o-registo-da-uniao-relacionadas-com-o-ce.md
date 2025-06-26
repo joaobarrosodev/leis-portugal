@@ -16,7 +16,9 @@ f) A quantidade de emissões verificadas da instalação associada à conta de d
 
 g) Um símbolo e uma declaração indicando se a instalação, o operador de aeronave ou a companhia de transporte marítimo associada às contas de depósito devolveu, até 30 de setembro, um número de licenças de emissão, no mínimo, igual ao total das suas emissões em todos os anos anteriores;
 
-h) Um símbolo e uma declaração indicando se a entidade regulamentada associada à conta de depósito de entidade regulamentada devolveu, até 31 de maio, um número de licenças de emissão, no mínimo, igual ao total das suas emissões em todos os anos anteriores.
+h) Um símbolo e uma declaração indicando se a entidade regulamentada associada à conta de depósito de entidade regulamentada devolveu, até 31 de maio, um número de licenças de emissão, no mínimo, igual ao total das suas emissões em todos os anos anteriores;
+
+i) Emissões agregadas comunicadas em conformidade com o artigo 15.º-B, n.º 8, pelo administrador nacional.
 
 | Linha n.º | Valor do estado de conformidade determinado de acordo com o artigo 33.º | As emissões verificadas relativas ao último ano completo estão registadas? | Símbolo | Declaração |
 | --- | --- | --- | --- | --- |

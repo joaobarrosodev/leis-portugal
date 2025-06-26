@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Atualização de informações relativas às contas ou aos representantes autorizados
 
-1. Todos os titulares de contas notificam o administrador nacional, no prazo de dez dias úteis, das alterações das informações relativas às contas. Além disso, os titulares de contas confirmam ao administrador nacional, até 31 de dezembro de cada ano, que as informações relativas às suas contas se mantêm completas, atualizadas, exatas e verdadeiras.
+1. Todos os titulares de contas notificam o administrador nacional, no prazo de dez dias úteis, das alterações das informações relativas às contas. Além disso, os titulares de contas de depósito de instalação fixa, de contas de depósito de operador de aeronave e de contas de depósito de operador do setor marítimo confirmam ao administrador nacional, até 30 de junho de cada ano, que as informações relativas às suas contas se mantêm completas, atualizadas, exatas e verdadeiras, ao passo que os titulares de contas de depósito de entidade regulamentada devem fornecer essas informações até 31 de março de cada ano.
 
 2. Os operadores notificam os administradores das suas contas, no prazo de dez dias úteis, caso tenham sido objeto de uma fusão ou de uma cisão.
 

@@ -1,6 +1,6 @@
 ###### Artigo 59.º-H — Utilização da flexibilidade prevista no artigo 6.º do Regulamento (UE) 2018/842
 
-O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de DAE da conta de quantidade total de DAE da UE ao abrigo do anexo II para a conta de conformidade RPE desse Estado-Membro relativa a um determinado ano do período de conformidade. Essa transferência não pode ser realizada se:
+O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de DAE da conta de quantidade total de DAE da UE ao abrigo do anexo II para a conta de conformidade RPE desse Estado-Membro relativa a um determinado ano do período de conformidade. [**►C1**](http://publications.europa.eu/resource/celex/32019R1124R%2801%29) Essa transferência não pode ser realizada se se verificar qualquer dos seguintes casos:**◄**
 
 a) O pedido do Estado-Membro for apresentado antes do cálculo do saldo da conta de conformidade RPE ou após a determinação do valor do estado de conformidade para o ano em causa;
 

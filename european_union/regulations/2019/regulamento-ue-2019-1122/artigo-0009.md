@@ -14,4 +14,8 @@
 
 6-A. Caso uma entidade regulamentada esteja isenta da obrigação de devolver licenças de emissão ao abrigo do artigo 30.º-E, n.º 3, da Diretiva 2003/87/CE, o administrador nacional atribui o estado «excluída” à respetiva conta de depósito de entidade regulamentada enquanto durar a isenção.
 
-7. Não podem ser iniciados processos com origem em contas excluídas, com exceção dos especificados nos [**►M3**](http://publications.europa.eu/resource/celex/32023R2904) no artigo 22.º, no artigo 48.º, n.º 4, no artigo 50.º, n.^os^ 6 e 8, no artigo 55.º, n.^os^ 2 e 3, e no artigo 57.º **◄** °Correspondentes ao período em que a conta não tinha o estado «excluída».
+6-B. Após a notificação pela autoridade competente de que uma companhia de transporte marítimo deixou de estar incluída no CELE em conformidade com o estabelecido no anexo I da Diretiva 2003/87/CE, o administrador nacional atribui o estado «excluída» à respetiva conta de depósito de operador do setor marítimo, depois de informar previamente a companhia de transporte marítimo em causa e até que a autoridade administradora o notifique de que a companhia de transporte marítimo está novamente incluída no CELE.
+
+6-C. Sempre que uma instalação não esteja abrangida pelo CELE em conformidade com o ponto 1 do anexo I da Diretiva 2003/87/CE, o administrador nacional atribui o estado «excluída» à respetiva conta de operador enquanto durar a exclusão.
+
+7. Não podem ser iniciados processos com origem em contas excluídas, nomeadamente transferências de licenças de emissão, com exceção dos processos especificados no artigo 22.º, no artigo 48.º, n.^os^ 4 e 5, no artigo 50.º, n.^os^ 6 e 8, e no artigo 57.º e dos especificados nos artigos 31.º e 56.° correspondentes ao período em que a conta não tinha o estado «excluída».

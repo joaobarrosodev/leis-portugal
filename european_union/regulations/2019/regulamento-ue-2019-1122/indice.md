@@ -98,6 +98,8 @@
 
 [Artigo 26.º-B — Encerramento de contas de depósito de entidade regulamentada](artigo-0026-b.md)
 
+[Artigo 26.º-C — Encerramento de contas de autoridade nacional competente](artigo-0026-c.md)
+
 [Artigo 27.º — Remoção de verificadores](artigo-0027.md)
 
 [Artigo 27.º-A — Encerramento da conta de conformidade RPE](artigo-0027-a.md)
@@ -125,6 +127,8 @@
 [**Dados relativos às emissões verificadas de operadores**](dados-relativos-as-emissoes-verificadas-de-operadores.md)
 
 [Artigo 32.º — Bloqueio de contas devido à não apresentação de emissões verificadas](artigo-0032.md)
+
+[Artigo 32.º-A — Bloqueio de contas devido à não devolução de emissões](artigo-0032-a.md)
 
 [Artigo 33.º — Cálculo dos valores do estado de conformidade](artigo-0033.md)
 
@@ -160,7 +164,7 @@
 
 [Artigo 39.º — Transferência de licenças de emissão gerais para instalações fixas a atribuir a título gratuito](artigo-0039.md)
 
-[Artigo 40.º — Transferência de licenças de emissão gerais para a aviação a vender em leilão](artigo-0040.md)
+[Artigo 40.º — Transferência de licenças de emissão da aviação a vender em leilão](artigo-0040.md)
 
 [Artigo 41.º — Transferência de licenças de emissão gerais a atribuir a título gratuito a operadores de aeronave](artigo-0041.md)
 
@@ -226,13 +230,17 @@
 
 [Artigo 58.º — Reversão de processos finalizados iniciados por erro](artigo-0058.md)
 
+[Artigo 58.º-A — Restituição de licenças de emissão](artigo-0058-a.md)
+
 ## CAPÍTULO 3
 
 ### Ligações a outros sistemas de comércio de licenças de emissão de gases com efeito de estufa
 
 [Artigo 59.º — Aplicação de mecanismos de ligação](artigo-0059.md)
 
-[Artigo 59.º-A — Transações autorizadas para contas de supressão de governo de país terceiro](artigo-0059-a.md)
+[Artigo 59.º--A](artigo-0059-a.md)
+
+[Transações autorizadas para contas de supressão de governo de país terceiro](transacoes-autorizadas-para-contas-de-supressao-de-governo-d.md)
 
 ## TÍTULO II-A
 
@@ -446,30 +454,42 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8).
+> ([^1^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2019/331 da Comissão, de 19 de dezembro de 2018, sobre a determinação das regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 59 de 27.2.2019, p. 8).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/2067 da Comissão, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 334 de 31.12.2018, p. 94).
+> ([^2^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/2067 da Comissão, de 19 de dezembro de 2018, relativo à verificação de dados e à acreditação de verificadores nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho (JO L 334 de 31.12.2018, p. 94).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo e que altera a Diretiva 2009/16/CE (JO L 123 de 19.5.2015, p. 55).
+> ([^3^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo e que altera a Diretiva 2009/16/CE (JO L 123 de 19.5.2015, p. 55).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^4^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, que cria o Mecanismo de Recuperação e Resiliência (JO L 57 de 18.2.2021, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho, de 12 de fevereiro de 2021, que cria o Mecanismo de Recuperação e Resiliência (JO L 57 de 18.2.2021, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2023/955 do Parlamento Europeu e do Conselho, de 10 de maio de 2023, que cria o Fundo Social em matéria de Clima e que altera o Regulamento (UE) 2021/1060 (JO L 130 de 16.5.2023, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2023/955 do Parlamento Europeu e do Conselho, de 10 de maio de 2023, que cria o Fundo Social em matéria de Clima e que altera o Regulamento (UE) 2021/1060 (JO L 130 de 16.5.2023, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
+> ([^8^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento Delegado (UE) 2023/2830 da Comissão, de 17 de outubro de 2023, que completa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho mediante o estabelecimento de regras relativas ao calendário, à administração e a outros aspetos dos leilões de licenças de emissão de gases com efeito de estufa (JO L, 2023/2830, 20.12.2023, ELI: http://data.europa.eu/eli/reg_del/2023/2830/oj).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Decisão (UE, Euratom) 2017/46 da Comissão, de 10 de janeiro de 2017, relativa à segurança dos sistemas de comunicação e de informação na Comissão Europeia (JO L 6 de 11.1.2017, p. 40).
+> ([^9^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Decisão n.º 334/2023 do Comité Misto do EEE, de 8 de dezembro de 2023, que altera o anexo XX (Ambiente) do Acordo EEE [2024/1419] (JO L, 2024/1419, 13.6.2024, ELI: http://data.europa.eu/eli/dec/2024/1419/oj).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
+> ([^10^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento Delegado (UE) 2023/2830 da Comissão, de 17 de outubro de 2023, que completa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho mediante o estabelecimento de regras relativas ao calendário, à administração e a outros aspetos dos leilões de licenças de emissão de gases com efeito de estufa (JO L, 2023/2830, 20.12.2023, ELI: http://data.europa.eu/eli/reg_del/2023/2830/oj).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).
+> ([^12^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Decisão (UE, Euratom) 2017/46 da Comissão, de 10 de janeiro de 2017, relativa à segurança dos sistemas de comunicação e de informação na Comissão Europeia (JO L 6 de 11.1.2017, p. 40).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (CE) n.º 336/2006 do Parlamento Europeu e do Conselho, de 15 de fevereiro de 2006, relativo à aplicação do Código Internacional de Gestão da Segurança na Comunidade e que revoga o Regulamento (CE) n.º 3051/95 do Conselho (JO L 64 de 4.3.2006, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e50ffbbd-c1f6-11ef-91ed-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3).»
+> ([^14^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Regulamento (CE) n.º 336/2006 do Parlamento Europeu e do Conselho, de 15 de fevereiro de 2006, relativo à aplicação do Código Internacional de Gestão da Segurança na Comunidade e que revoga o Regulamento (CE) n.º 3051/95 do Conselho (JO L 64 de 4.3.2006, p. 1).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0028)) Regulamento de Execução (UE) 2018/2066 da Comissão, de 19 de dezembro de 2018, relativo à monitorização e comunicação de informações relativas às emissões de gases com efeito de estufa nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho e que altera o Regulamento (UE) n.º 601/2012 da Comissão (JO L 334 de 31.12.2018, p. 1, ELI: [http://data.europa.eu/eli/reg_impl/2018/2066/oj](http://data.europa.eu/eli/reg_impl/2018/2066/oj)).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0029)) Regulamento Delegado (UE) 2019/1603 da Comissão, de 18 de julho de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no que diz respeito às medidas adotadas pela Organização da Aviação Civil Internacional para a monitorização, a comunicação e a verificação das emissões da aviação para efeitos da aplicação de uma medida baseada no mercado global (JO L 250 de 30.9.2019, p. 10, ELI: [http://data.europa.eu/eli/reg_del/2019/1603/oj](http://data.europa.eu/eli/reg_del/2019/1603/oj)).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0030)) Regulamento de Execução (UE) 2024/1879 da Comissão, de 9 de julho de 2024, que estabelece regras de execução da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao cálculo dos requisitos de compensação para efeitos do CORSIA (JO L, 2024/1879, 10.7.2024, ELI: http://data.europa.eu/eli/reg_impl/2024/1879/oj).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0031)) Regulamento Delegado (UE) 2019/1122 da Comissão, de 12 de março de 2019, que complementa a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante ao funcionamento do Registo da União (JO L 177 de 2.7.2019, p. 3).»

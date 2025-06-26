@@ -8,7 +8,7 @@ a) Licenças de emissão gerais da conta de leilões da UE;
 
 b) Até 31 de dezembro de 2024, licenças de emissão da aviação da conta de leilões da aviação da UE;
 
-c) A partir de 1 de janeiro de 2025, licenças de emissão gerais para a aviação da conta de leilões da aviação da UE;
+c) A partir de 1 de janeiro de 2025, licenças de emissão gerais para a aviação da conta de leilões da UE;
 
 d) A partir de 1 de janeiro de 2027, licenças de emissão de entidades regulamentadas da conta de leilões das entidades regulamentadas da UE.
 

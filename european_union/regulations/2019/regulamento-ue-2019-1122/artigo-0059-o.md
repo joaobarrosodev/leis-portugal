@@ -2,7 +2,7 @@
 
 1.
 
-O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de DAE da conta de reserva de segurança RPE da UE para a conta de conformidade RPE desse Estado-Membro relativa a um ano do período 2026-2030, consoante solicitado pelo Estado-Membro. Essa transferência não pode ser realizada se:
+O administrador central assegura que, a pedido de um Estado-Membro, o Registo da União procede a uma transferência de DAE da conta de reserva de segurança RPE da UE para a conta de conformidade RPE desse Estado-Membro relativa a um ano do período 2026-2030, consoante solicitado pelo Estado-Membro. [**►C1**](http://publications.europa.eu/resource/celex/32019R1124R%2801%29) Essa transferência não pode ser realizada se se verificar qualquer dos seguintes casos:**◄**
 
 a) O pedido se referir a uma conta de conformidade RPE relativa a um ano não compreendido entre 2026 e 2030;
 
