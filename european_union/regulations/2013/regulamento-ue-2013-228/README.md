@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-20 | Regulamento (UE) n. ° 228/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013 |
 | 2019-12-14 | REGULAMENTO (UE) 2016/2031 |
 | 2021-12-07 | REGULAMENTO (UE) 2021/2117 |
+| 2025-06-27 | REGULAMENTO (UE) 2025/1276 |

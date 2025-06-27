@@ -2,7 +2,7 @@
 
 1.
 
-As medidas previstas no presente regulamento constituem intervenções destinadas à estabilização dos mercados agrícolas, na aceção do artigo 3.º, n.º 1, alínea b), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, relativo ao financiamento da política agrícola comum ([^8^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0008)), com exceção das medidas previstas:
+As medidas previstas no presente regulamento constituem intervenções destinadas à estabilização dos mercados agrícolas, na aceção do artigo 3.º, n.º 1, alínea b), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de junho de 2005, relativo ao financiamento da política agrícola comum ([^9^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0009)), com exceção das medidas previstas:
 
 a) No artigo 22.º; e
 

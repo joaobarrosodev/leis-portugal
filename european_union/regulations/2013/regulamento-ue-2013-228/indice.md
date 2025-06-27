@@ -110,20 +110,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 155 de 18.6.2009, p. 30.
+> ([^1^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 155 de 18.6.2009, p. 30.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 256 de 7.9.1987, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 256 de 7.9.1987, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 114 de 26.4.2008, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 114 de 26.4.2008, p. 3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 316 de 2.12.2009, p. 65.
+> ([^4^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 316 de 2.12.2009, p. 65.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 214 de 4.8.2006, p. 7.
+> ([^5^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2020/2220 do Parlamento Europeu e do Conselho, de 23 de dezembro de 2020, que estabelece determinadas disposições transitórias para o apoio do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e do Fundo Europeu Agrícola de Garantia (FEAGA) em 2021 e 2022 e que altera os Regulamentos (UE) n.º 1305/2013, (UE) n.º 1306/2013 e (UE) n.º 1307/2013 no respeitante aos recursos e à aplicação em 2021 e 2022, bem como o Regulamento (UE) n.º 1308/2013 no respeitante aos recursos e à distribuição desse apoio em relação a 2021 e 2022 (JO L 437 de 28.12.2020, p. 1, ELI: [http://data.europa.eu/eli/reg/2020/2220/oj](http://data.europa.eu/eli/reg/2020/2220/oj)).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 169 de 10.7.2000, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 214 de 4.8.2006, p. 7.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece disposições para a gestão das despesas relacionadas com a cadeia alimentar, a saúde e o bem-estar animal, a fitossanidade e o material de reprodução vegetal, que altera as Diretivas 98/56/CE, 2000/29/CE e 2008/90/CE do Conselho, os Regulamentos (CE) n.º 178/2002, (CE) n.º 882/2004 e (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, a Diretiva 2009/128/CE do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho e que revoga as Decisões 66/399/CEE, 76/894/CEE e 2009/470/CE do Conselho (JO L 189 de 27.6.2014, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 169 de 10.7.2000, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 209 de 11.8.2005, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece disposições para a gestão das despesas relacionadas com a cadeia alimentar, a saúde e o bem-estar animal, a fitossanidade e o material de reprodução vegetal, que altera as Diretivas 98/56/CE, 2000/29/CE e 2008/90/CE do Conselho, os Regulamentos (CE) n.º 178/2002, (CE) n.º 882/2004 e (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, a Diretiva 2009/128/CE do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho e que revoga as Decisões 66/399/CEE, 76/894/CEE e 2009/470/CE do Conselho (JO L 189 de 27.6.2014, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO L 340 de 9.12.1976, p. 25.
+> ([^9^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO L 209 de 11.8.2005, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0010)) JO L 340 de 9.12.1976, p. 25.

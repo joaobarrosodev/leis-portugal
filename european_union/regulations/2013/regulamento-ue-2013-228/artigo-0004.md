@@ -8,6 +8,6 @@ Em especial, não pode ser financiada ao abrigo do presente regulamento qualquer
 
 a) Um apoio suplementar em relação aos regimes de prémios ou de ajudas criados no quadro de uma organização comum de mercado, salvo em casos de necessidades excecionais justificados por critérios objetivos;
 
-b) Um apoio a projetos de investigação, a medidas que visem apoiar projetos de investigação ou a medidas elegíveis para financiamento da União ao abrigo da Decisão 2009/470/CE do Conselho, de 25 maio de 2009, relativa a determinadas despesas no domínio veterinário ([^1^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0001));
+b) Um apoio a projetos de investigação, a medidas que visem apoiar projetos de investigação ou a medidas elegíveis para financiamento da União ao abrigo da Decisão 2009/470/CE do Conselho, de 25 maio de 2009, relativa a determinadas despesas no domínio veterinário ([^1^](http://publications.europa.eu/resource/cellar/4cdde999-670e-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 c) Um apoio às medidas abrangidas pelo âmbito de aplicação do Regulamento (CE) n.º 1698/2005.
