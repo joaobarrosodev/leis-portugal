@@ -4,6 +4,8 @@
 
 2 - Para efeitos de seleção, apenas podem ser considerados os projetos que obtenham uma pontuação final igual ou superior a 3,00 pontos.
 
-3 - A entrevista mencionada na alínea b) do artigo 5.º visa permitir a recolha de informação necessária à aferição da capacidade técnica e de gestão do beneficiário e à viabilidade do projeto e possui caráter eliminatório.
+3 - (Revogado.)
 
-4 - Para efeitos do número anterior, sempre que se verificar, de forma fundamentada, não estarem reunidas as condições em termos de capacidade técnica e de gestão adequadas à dimensão e complexidade do projeto, a candidatura é considerada não elegível.
+4 - Sempre que se verificar, de forma fundamentada, não estarem reunidas as condições em termos de capacidade técnica e de gestão adequadas à dimensão e complexidade do projeto, a candidatura é considerada não elegível.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2025/A - Diário da República n.º 122/2025, Série I de 2025-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2025-922702036), em vigor a partir de 2025-06-28

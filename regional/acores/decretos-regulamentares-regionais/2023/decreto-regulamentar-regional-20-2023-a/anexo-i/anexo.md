@@ -2,7 +2,7 @@
 
 (a que se refere o n.º 1 do artigo 9.º)
 
-1 - A metodologia para seleção das operações é baseada no indicador de Mérito do Projeto (MP), determinado pela soma ponderada das pontuações obtidas nos critérios de 1.º nível de acordo com a seguinte formula:
+1 - A metodologia para seleção das operações é baseada no indicador de Mérito do Projeto (MP), determinado pela soma ponderada das pontuações obtidas nos critérios de 1.º nível de acordo com a seguinte fórmula:
 
 MP = 0,2 A + 0,25 B + 0,15 C + 0,4 D
 
@@ -31,6 +31,12 @@ A1.1 - Indicador de resultados - Criação de emprego, considerando:
 a) Não cria emprego - 0 pontos;
 
 b) Cria emprego - 5 pontos.
+
+Para efeitos de determinação da criação de emprego, é considerado o mês em que se registe o valor mais baixo de trabalhadores, dos 12 meses anteriores à data da apresentação da candidatura, comparativamente ao mês anterior ao da submissão do pedido de pagamento do saldo final. Desde que devidamente justificada, a criação de emprego pode ser determinada por referência a momento posterior ao mês anterior ao da submissão do pedido de pagamento do saldo final, com eventual penalização do prémio de realização.
+
+O beneficiário está obrigado a manter os postos de trabalho criados na Região durante um período mínimo de três anos, ou até ao ano cruzeiro do projeto, quando este for posterior ao prazo indicado, a contar da data em que tiver sido ocupado pela primeira vez.
+
+Ano cruzeiro = ano normal de laboração referenciado pelo beneficiário, que não pode exceder o segundo ano económico completo de exploração após a conclusão do investimento.
 
 A1.2 - Indicador de resultados - Pequenas e médias empresas introdutoras de inovação de produtos ou de processos.
 
@@ -116,7 +122,7 @@ d) Inclusão de mais de duas medidas - 5 pontos.
 
 3 - A pontuação do critério de 1.º nível B - Impacto, é determinada pelos seguintes subcritérios e calculada do seguinte modo:
 
-B = 0,6 B1 +0,2 B2 + 0,2 B3
+B = 0,6 B1 + 0,2 B2 + 0,2 B3
 
 B1 - Impacto do projeto na economia, calculada do seguinte modo:
 
@@ -146,19 +152,17 @@ b) Sim - 5 pontos.
 
 B3 - Contributo do projeto para o emprego qualificado.
 
-B3.1 - Volume do emprego qualificado criado relacionado com a atividade, apurado pela variação da Taxa de Emprego Qualificado (TEQ) do mês anterior à submissão da candidatura comparativamente à TEQ do mês de submissão do pedido de saldo final.
+B3.1 - Volume do emprego qualificado criado por referência ao mês em que se registe o valor mais baixo de trabalhadores qualificados, dos 12 meses anteriores à data da apresentação da candidatura, comparativamente ao mês anterior ao da submissão do pedido de pagamento do saldo final. Desde que devidamente justificado, a criação de emprego qualificado pode ser determinada por referência a momento posterior ao mês anterior ao da submissão do pedido de pagamento do saldo final, com eventual penalização do prémio de realização.
 
-A TEQ corresponde ao número de trabalhadores qualificados sobre o número total de trabalhadores, considerando o número de colaboradores a tempo inteiro, bem como o número de trabalhadores a tempo parcial que serão considerados como frações de unidades de trabalho anuais.
+Considera-se emprego qualificado todos os trabalhadores com um nível de qualificação iv ou superior, nos termos do Quadro Nacional de Qualificações.
 
-Considera-se emprego qualificado todos os trabalhadores com um nível de qualificação iv ou superior, nos termos do Quadro Nacional das Qualificações.
+A pontuação do critério volume do emprego qualificado criado é determinada da seguinte forma:
 
-A pontuação do critério volume do emprego qualificado criado relacionado com a atividade é determinada da seguinte forma:
+a) 5 pontos - se do projeto resultar um aumento do número de postos de trabalho qualificados;
 
-a) 5 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 10 %, ou se a empresa já apresentar uma TEQ pré-projeto igual ou superior a 40 %;
+b) 3 pontos - se do projeto resultar uma manutenção do número de postos de trabalho qualificados;
 
-b) 3 pontos - se do projeto resultar uma variação da TEQ igual ou superior a 3 %, mas inferior a 10 %, ou se a empresa já apresentar uma TEQ pré-projeto igual ou superior a 20 %;
-
-c) 1 ponto - se do projeto resultar uma variação da TEQ inferior a 3 %.
+c) 1 ponto - se do projeto não resultar a manutenção ou criação de postos de trabalho qualificados.
 
 4 - A pontuação do critério de 1.º nível C - Capacidade de Execução, é determinada pelos seguintes subcritérios:
 
@@ -172,9 +176,9 @@ C = C1.2
 
 no caso de empresas criadas para o projeto, ou existentes sem contabilidade organizada à data de candidatura.
 
-C1.1 - Capacidade financeira para fazer face à componente não financiada do projeto, é aferido pelo indicador meios libertos líquidos sobre vendas, nos seguintes termos:
+C1.1 - Capacidade financeira para fazer face à componente não financiada do projeto, é aferida pelo indicador meios libertos líquidos sobre volume de negócios, nos seguintes termos:
 
-Percentagem dos meios libertos líquidos sobre vendas:
+Percentagem dos meios libertos líquidos sobre volume de negócios:
 
 a) C1.1 ≤ 2,5 % - 1 ponto;
 
@@ -188,9 +192,9 @@ e) C1.1 > 20 % - 5 pontos.
 
 sendo:
 
-Meios libertos líquidos = resultados líquidos do exercício + amortizações + provisões
+Meios libertos líquidos = resultado líquido do período + imparidade de inventários (perdas/reversões) + imparidade de dívidas a receber (perdas/reversões) + provisões (aumentos/reduções) + imparidade de investimento não depreciáveis/amortizações (perdas/reversões) + aumentos/reduções de justo valor + gastos/reversões de depreciação e de amortização + imparidade de investimentos depreciáveis/amortizáveis (perdas/reversões)
 
-Vendas = vendas de produtos + venda de mercadorias + prestação de serviços
+Volume de negócios = vendas de produtos + venda de mercadorias + prestação de serviços
 
 Para o cálculo de C1.1. são utilizados o balanço e a demonstração de resultados referentes ao final do exercício anterior ao da data de apresentação da candidatura.
 
@@ -212,7 +216,7 @@ D1 - Existência de instrumentos que assegurem a igualdade de oportunidades e de
 
 D1.1 - Adoção de medidas de inclusão social e promoção da igualdade de género. O critério é pontuado da seguinte forma:
 
-a) Não inclusão de medidas - 0 pontos;
+a) Não inclusão de medidas - 3 pontos;
 
 b) Inclusão de uma medida - 5 pontos.
 
@@ -232,7 +236,7 @@ d) Totalmente alinhado com o diagnóstico de necessidades, o qual responde a tod
 
 D2.2 - Explicitação das metodologias de acompanhamento e avaliação e/ou autoavaliação, que permitam aferir e corrigir as intervenções, considera se a candidatura apresenta medidas de acompanhamento e controlo da execução do projeto:
 
-a) Não - 0 pontos;
+a) Não - 3 pontos;
 
 b) Sim - 5 pontos.
 
@@ -245,5 +249,7 @@ Prevê a inovação do modelo de gestão, organizacional e marketing:
 a) Não - 0 pontos;
 
 b) Sim - 5 pontos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 17/2025/A - Diário da República n.º 122/2025, Série I de 2025-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2025-922702036), em vigor a partir de 2025-06-28
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 12/2025/A - Diário da República n.º 73/2025, Série I de 2025-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327), em vigor a partir de 2025-04-15
