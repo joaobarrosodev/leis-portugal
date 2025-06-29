@@ -32,7 +32,7 @@ d) O impacto das alterações propostas no montante de financiamento estável re
 
 6.
 
-A EBA controla o montante de financiamento estável requerido para cobrir o risco de financiamento associado às operações de financiamento através de valores mobiliários, incluindo os ativos recebidos ou dados nessas operações, e às operações não garantidas com prazo de vencimento residual inferior a seis meses com clientes financeiros, e apresenta à Comissão um relatório sobre a adequação desse tratamento até 28 de junho de 2023. Esse relatório deve, pelo menos, avaliar:
+[**►M20**](http://publications.europa.eu/resource/celex/32025R1215) A EBA controla o montante de financiamento estável requerido para cobrir o risco de financiamento associado às operações de financiamento através de valores mobiliários, incluindo os ativos recebidos ou dados nessas operações, e às operações não garantidas com clientes financeiros, caso essas operações tenham um prazo de vencimento residual inferior a seis meses. A EBA apresenta à Comissão, até 31 de janeiro de 2029, e, posteriormente, de cinco em cinco anos, um relatório sobre a adequação desse requisito de financiamento estável. Tendo em conta a evolução internacional e o tratamento regulamentar de operações semelhantes noutras jurisdições, esses relatórios devem avaliar, no mínimo:**◄**
 
 a) A conveniência de aplicar fatores de financiamento estável mais elevados ou mais baixos às operações de financiamento através de valores mobiliários com clientes financeiros e às operações não garantidas com prazo de vencimento residual inferior a seis meses com clientes financeiros, a fim de melhor ter em conta o respetivo risco de financiamento no horizonte de um ano do rácio de financiamento estável líquido e os possíveis efeitos de contágio entre clientes financeiros;
 
@@ -40,15 +40,15 @@ b) A conveniência de aplicar o tratamento definido no artigo 428.º-R, n.º 1, 
 
 c) A conveniência de aplicar fatores de financiamento estável aos elementos extrapatrimoniais utilizados em operações de financiamento através de valores mobiliários em alternativa ao tratamento definido no artigo 428.º-P, n.º 5;
 
-d) A adequação do tratamento assimétrico entre passivos com prazo de vencimento residual inferior a seis meses fornecidos por clientes financeiros sujeitos a um fator de financiamento estável disponível de 0 %, nos termos do artigo 428.º-K, n.º 3, alínea c), e ativos resultantes de operações com prazo de vencimento residual inferior a seis meses com clientes financeiros sujeitos a um fator de financiamento estável requerido de 0 %, 5 % ou 10 % nos termos do artigo 428.º-R, n.º 1, alínea g), do artigo 428.º-S, n.º 1, alínea c), e do artigo 428.º-V, alínea b);
+d) A adequação do tratamento assimétrico entre passivos com prazo de vencimento residual inferior a seis meses fornecidos por clientes financeiros sujeitos a um fator de financiamento estável disponível de 0 %, nos termos do artigo 428.º-K, n.º 3, alínea c), e ativos resultantes de operações com prazo de vencimento residual inferior a seis meses com clientes financeiros sujeitos a um fator de financiamento estável requerido de 0 %, 5 % ou 10 % nos termos do artigo 428.º-R, n.º 1, alínea g), do artigo 428.º-S, n.º 1, alínea b), e do artigo 428.º-V, alínea a);
 
-e) O impacto da introdução de fatores de financiamento estável requerido mais elevados ou mais baixos para operações de financiamento através de valores mobiliários, nomeadamente com prazo de vencimento residual inferior a seis meses com clientes financeiros, na liquidez do mercado de ativos recebidos como cauções nessas operações, em particular de obrigações soberanas e de empresas;
+e) O impacto da introdução de fatores de financiamento estável requerido mais elevados ou mais baixos para as operações de financiamento através de valores mobiliários, em particular com prazo de vencimento residual inferior a seis meses, com clientes financeiros, sobre:
+
+i) a estrutura de preços dessas operações, e
+
+ii) a liquidez de mercado dos ativos recebidos como cauções nessas operações, em particular das obrigações soberanas e de empresas,
 
 f) O impacto das alterações propostas no montante de financiamento estável requerido para essas operações das instituições, em particular para operações de financiamento através de valores mobiliários com prazo de vencimento residual inferior a seis meses com clientes financeiros, caso as obrigações soberanas sejam recebidas como garantias nessas operações.
-
-7. Até 28 de junho de 2024, a Comissão apresenta, se adequado e tendo em conta o relatório a que se refere o n.º 6, as normas internacionais e a diversidade do setor bancário na União, uma proposta legislativa ao Parlamento Europeu e ao Conselho sobre a forma de alterar as disposições relativas ao tratamento das operações de financiamento através de valores mobiliários, inclusive dos ativos recebidos ou dados nessas operações, e ao tratamento das operações não garantidas com prazo de vencimento residual inferior a seis meses com clientes financeiros para o cálculo do rácio de financiamento estável líquido definido na parte VI, título IV, se o considerar adequado no que respeita ao impacto do tratamento existente no rácio de financiamento estável líquido das instituições e a fim de melhor ter em conta o risco de financiamento associado a essas operações.
-
-8. Até 28 de junho de 2025, os fatores de financiamento estável requerido aplicados às operações a que se referem o artigo 428.º-R, n.º 1, alínea g), o artigo 428.º-S, n.º 1, alínea b), e o artigo 428.º-V, alínea a), são aumentados de 0 % para 10 %, de 5 % para 15 %, e de 10 % para 15 %, respetivamente, salvo indicação em contrário num ato legislativo adotado com base numa proposta da Comissão, nos termos do n.º 7 do presente artigo.
 
 9.
 

@@ -1,6 +1,6 @@
 ###### Artigo 493.º — Disposições transitórias em matéria de grandes riscos
 
-1. As disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º, do presente regulamento, não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5, 6, 7, 9, 10 e 11, da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/57382806-e88f-11ef-b5e9-01aa75ed71a1.0020.02/DOC_3#E0043)) não se aplicava em 31 de dezembro de 2006.
+1. As disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º, do presente regulamento, não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5, 6, 7, 9, 10 e 11, da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^42^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0043)) não se aplicava em 31 de dezembro de 2006.
 
 3.
 
