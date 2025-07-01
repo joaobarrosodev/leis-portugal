@@ -18,13 +18,17 @@ g) Rendimentos prediais referidos na alínea c) do n.º 1 do artigo 94.º, quand
 
 h) Juros e outros rendimentos resultantes de contratos de suprimento, de papel comercial ou obrigações, de que seja devedora sociedade cujo capital social com direito de voto seja detido pelo sujeito passivo em mais de 10 %, diretamente, ou indiretamente através de outras sociedades em que o sujeito passivo seja dominante, desde que a participação no capital social tenha permanecido na sua titularidade, de modo ininterrupto, durante o ano anterior à data da sua colocação à disposição.
 
-i) Rendimentos provenientes da propriedade intelectual referidos na alínea a) do n.º 1 do artigo 94.º, quando obtidos por sociedades que tenham por objeto a criação, edição, produção, promoção, licenciamento, gestão ou distribuição de obras ou prestações ou outros conteúdos protegidos por direitos de autor e conexos, incluindo publicações de imprensa.
+i) Rendimentos provenientes da propriedade intelectual referidos na alínea a) do n.º 1 do artigo 94.º, quando obtidos por sociedades que tenham por objeto a criação, edição, produção, promoção, licenciamento, gestão ou distribuição de obras ou prestações ou outros conteúdos protegidos por direitos de autor e conexos, incluindo publicações de imprensa;
+
+j) Sempre que o montante de cada retenção seja inferior a € 25.
 
 2 - Não existe ainda obrigação de efetuar a retenção na fonte de IRC, no todo ou em parte, consoante os casos, quando os sujeitos passivos beneficiem de isenção, total ou parcial, relativa a rendimentos que seriam sujeitos a essa retenção na fonte, feita que seja a prova, perante a entidade pagadora, da isenção de que aproveitam, até ao termo do prazo estabelecido para a entrega do imposto que deveria ter sido deduzido.
 
 3 - Quando não seja efetuada a prova a que se refere o número anterior, fica o substituto tributário obrigado a entregar a totalidade do imposto que deveria ter sido deduzido nos termos da lei.
 
 4 - Sem prejuízo da responsabilidade contraordenacional, a responsabilidade estabelecida no número anterior pode ser afastada sempre que o substituto tributário comprove a verificação dos pressupostos para a dispensa total ou parcial de retenção.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 

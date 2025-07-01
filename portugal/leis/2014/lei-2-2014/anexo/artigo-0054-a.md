@@ -28,11 +28,13 @@ a) Não concorrem para a determinação do lucro tributável do sujeito passivo 
 
 b) Em caso de transformação do estabelecimento estável em sociedade, não é aplicável o disposto nos artigos 51.º e 51.º-C e no n.º 3 do artigo 81.º aos lucros e reservas distribuídos, nem às mais-valias decorrentes da transmissão onerosa das partes de capital e da liquidação dessa sociedade, respetivamente, até ao montante dos lucros imputáveis ao estabelecimento estável que não concorreram para a determinação do lucro tributável do sujeito passivo nos 12 períodos de tributação anteriores.
 
-10 - A opção e a renúncia à aplicação do disposto no n.º 1 deve ser comunicada à Autoridade Tributária e Aduaneira através do envio, por transmissão eletrónica de dados, da declaração prevista no artigo 118.º, até ao fim do 3.º mês do período de tributação em que se pretende iniciar ou cessar a respetiva aplicação.
+10 - A opção e a renúncia à aplicação do disposto no n.º 1 deve ser comunicada à Autoridade Tributária e Aduaneira através do envio, por transmissão eletrónica de dados, da declaração prevista no artigo 118.º, até ao fim do 3.º mês do período de tributação em que se pretende iniciar ou cessar a respetiva aplicação, exceto quando o estabelecimento estável se constitui após esse prazo, caso em que a comunicação deve ser efetuada no prazo de 30 dias contados da data da constituição, tendo como limite o último dia do período de tributação em que se pretende iniciar o regime.
 
 11 - Em caso de afetação de elementos patrimoniais de uma entidade residente a um seu estabelecimento estável situado noutro Estado membro da União Europeia ou do Espaço Económico Europeu que esteja vinculado a cooperação administrativa no domínio do intercâmbio de informações e da assistência à cobrança equivalente à estabelecida na União Europeia, relativamente ao qual tenha sido exercida a opção prevista no n.º 1, é aplicável, com as necessárias adaptações, o disposto nos n.os 2 a 9 do artigo 83.º
 
 12 - Para efeitos da determinação do lucro tributável imputável a cada estabelecimento estável, o sujeito passivo deve adotar critérios de imputação proporcional adequados e devidamente justificados para a repartição dos gastos, perdas ou variações patrimoniais negativas que estejam relacionados quer com operações imputáveis, ou elementos patrimoniais afetos, a um estabelecimento estável, quer com outras operações ou elementos patrimoniais do sujeito passivo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 227.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
