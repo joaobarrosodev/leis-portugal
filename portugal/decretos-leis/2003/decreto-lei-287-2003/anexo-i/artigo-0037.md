@@ -2,15 +2,17 @@
 
 1 - A iniciativa da primeira avaliação de um prédio urbano cabe ao chefe de finanças, com base na declaração apresentada pelos sujeitos passivos ou em quaisquer elementos de que disponha.
 
-2 - À declaração referida no número anterior deve o sujeito passivo juntar plantas de arquitectura das construções correspondentes às telas finais aprovadas pela competente câmara municipal ou fotocópias das mesmas autenticadas e, no caso de construções não licenciadas, plantas da sua responsabilidade.
+2 - À declaração referida no número anterior, o sujeito passivo deve juntar, preferencialmente por via eletrónica, plantas de arquitetura das construções, entregues na câmara municipal, ou plantas da sua responsabilidade no caso de construções não licenciadas e de prédios cuja data de construção é anterior a 7 de agosto de 1951.
 
-3 - Em relação aos terrenos para construção, deve ser apresentada fotocópia do alvará de loteamento, que deve ser substituída, caso não exista loteamento, por fotocópia do alvará de licença de construção, projecto aprovado, comunicação prévia, informação prévia favorável ou documento comprovativo de viabilidade construtiva.
+3 - Em relação aos terrenos para construção, deve ser apresentada, preferencialmente por via eletrónica, licença ou comunicação prévia de operação de loteamento ou de construção.
 
 4 - A avaliação reporta-se à data do pedido de inscrição ou actualização do prédio na matriz.
 
 5 - Na avaliação de prédios urbanos é aplicável o disposto no artigo 35.º
 
-6 - Quando as telas finais e os projectos de loteamento referidos nos n.os 2 e 3 sejam entregues na câmara municipal e aí devidamente aprovadas, e caso esta entidade os envie ao serviço de finanças, fica o sujeito passivo dispensado de proceder à sua entrega.
+6 - Quando os elementos referidos nos n.os 2 e 3 sejam enviados à Autoridade Tributária e Aduaneira pela câmara municipal, o sujeito passivo fica dispensado de proceder à sua entrega.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 141.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
