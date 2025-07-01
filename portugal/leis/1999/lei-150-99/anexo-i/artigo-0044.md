@@ -2,7 +2,7 @@
 
 1 - O imposto é pago nas tesourarias de finanças, ou em qualquer outro local autorizado nos termos da lei, até ao dia 20 do mês seguinte àquele em que a obrigação tributária se tenha constituído.
 
-2 - Sempre que o imposto deva ser liquidado pelos serviços da administração fiscal, só se procede a liquidação, ainda que adicional, se o seu quantitativo não for inferior a (euro) 10.
+2 - Sempre que o imposto deva ser liquidado pelos serviços da administração fiscal, só se procede à respetiva cobrança ou reembolso se o seu quantitativo for igual ou superior a €10.
 
 3 - Havendo lugar a liquidação do imposto pelos serviços da administração fiscal, o sujeito passivo é notificado para efectuar o seu pagamento no prazo de 30 dias, sem prejuízo do disposto no n.º 1 do artigo 45.º
 
@@ -11,6 +11,8 @@
 5 - (Revogado).
 
 6 - Havendo lugar a liquidação do imposto a que se refere a verba 2 da tabela geral, o imposto é pago no prazo previsto no n.º 2 do artigo 60.º
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 

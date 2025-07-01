@@ -8,6 +8,8 @@
 
 4 - Sempre que aos serviços da administração fiscal se suscitem dúvidas sobre quaisquer elementos constantes das declarações, notificarão os sujeitos passivos para prestarem por escrito, no prazo que lhes for fixado, nunca inferior a 10 dias, os esclarecimentos necessários.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 
 > Alterado pelo/a Artigo 193.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
