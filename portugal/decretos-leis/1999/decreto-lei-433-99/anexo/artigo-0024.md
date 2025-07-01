@@ -6,7 +6,7 @@
 
 3 - As certidões poderão ser passadas no prazo de 48 horas caso a administração tributária disponha dos elementos necessários e o contribuinte invoque fundamentadamente urgência na sua obtenção.
 
-4 - Salvo o disposto em lei especial, a validade das certidões passadas pela administração tributária é de um ano, exceto as certidões comprovativas de situação tributária regularizada, que têm a validade de três meses.
+4 - Salvo o disposto em lei especial, a validade das certidões passadas pela administração tributária é de um ano, exceto as certidões comprovativas de situação tributária regularizada, que têm a validade de quatro meses.
 
 5 - A validade de certidões passadas pela administração tributária que estejam sujeitas a prazo de caducidade pode ser prorrogada, a pedido dos interessados, por períodos sucessivos de um ano, que não pode ultrapassar três anos, desde que não haja alteração dos elementos anteriormente certificados, exceto as respeitantes à situação tributária regularizada, cujo prazo de validade nunca pode ser prorrogado.
 
@@ -17,6 +17,8 @@
 8 - As cartas precatórias serão cumpridas nos 60 dias posteriores ao da sua entrada nos serviços deprecados.
 
 9 - Os documentos emitidos nos termos do n.º 1 são autenticados com um código de identificação, permitindo-se a consulta do original electrónico disponibilizado no serviço electrónico da Internet da administração tributária pela entidade interessada, considerando-se inexistente o documento enquanto não for efectuada a confirmação da conformidade do seu conteúdo em papel com o original electrónico.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
