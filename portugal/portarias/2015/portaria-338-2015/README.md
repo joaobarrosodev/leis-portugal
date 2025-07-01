@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-10-08 | Portaria n.º 338/2015 |
 | 2022-10-01 | Portaria n.º 243/2022 |
+| 2025-07-01 | Decreto-Lei n.º 49/2025 |

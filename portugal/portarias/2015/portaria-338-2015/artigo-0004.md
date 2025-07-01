@@ -11,3 +11,5 @@
 a) Por transmissão eletrónica de dados para os contribuintes que possuam caixa postal eletrónica ou que tenham autorizado, no Portal das Finanças, o envio de e-mail; ou
 
 b) Por simples via postal, nos restantes casos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
