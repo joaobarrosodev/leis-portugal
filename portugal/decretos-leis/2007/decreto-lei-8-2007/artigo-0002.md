@@ -20,9 +20,9 @@ g) A confirmação da informação sobre o beneficiário efetivo, nos termos pre
 
 a) A declaração anual de informação contabilística e fiscal prevista no n.º 1 do artigo 113.º do CIRS, quando respeite a pessoas singulares que não sejam titulares de estabelecimentos individuais de responsabilidade limitada;
 
-b) A declaração anual de informação contabilística e fiscal e os mapas recapitulativos previstos nas alíneas d) a f) do n.º 1 do artigo 29.º do Código do Imposto sobre o Valor Acrescentado;
+b) A declaração anual de informação contabilística e fiscal e os mapas recapitulativos previstos nas alíneas d) e f) do n.º 1 do artigo 29.º do Código do Imposto sobre o Valor Acrescentado;
 
-c) A declaração anual prevista nos n.os 1 e 2 do artigo 52.º do Código do Imposto do Selo.
+c) (Revogada.)
 
 3 - As obrigações legais previstas no n.º 1 do artigo 2.º são exclusivamente cumpridas através da entrega da IES.
 
@@ -43,3 +43,5 @@ c) A declaração anual prevista nos n.os 1 e 2 do artigo 52.º do Código do Im
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
+
+> Alterado pelo/a [Decreto-Lei n.º 49/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), publicado em 2025-03-27.
