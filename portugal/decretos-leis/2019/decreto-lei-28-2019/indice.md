@@ -16,6 +16,8 @@
 
 [Artigo 4.º — Obrigação de utilização de meio específico](artigo-0004.md)
 
+[Artigo 4.º-A — Aplicações de faturação disponibilizadas pela Autoridade Tributária e Aduaneira](artigo-0004-a.md)
+
 [Artigo 5.º — Elaboração dos documentos](artigo-0005.md)
 
 [Artigo 6.º — Autenticidade da origem, integridade do conteúdo e legibilidade](artigo-0006.md)
