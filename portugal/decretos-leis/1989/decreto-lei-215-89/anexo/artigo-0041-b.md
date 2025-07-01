@@ -42,11 +42,13 @@ c) Os trabalhadores em regime de pluralidade de empregadores, quando o empregado
 
 12 - A dedução à coleta do IRS a que se refere a alínea a) do n.º 1 do artigo 78.º-E do Código do IRS tem o limite de 1000 (euro) durante três anos, sendo o primeiro o da celebração do contrato, no caso de os encargos aí previstos resultarem da transferência da residência permanente para um território do interior identificado na portaria a que se refere o n.º 10.
 
-13 - Para efeitos do disposto nos n.os 11 e 12, os sujeitos passivos devem indicar no Portal das Finanças:
+13 - Para efeitos do disposto nos n.os 11 e 12, os sujeitos passivos devem indicar no Portal das Finanças, até ao final do mês de fevereiro do ano seguinte àquele a que o imposto respeita:
 
-a) No prazo previsto no n.º 6 do artigo 58.º-A do Código do IRS, os membros do agregado familiar que frequentam estabelecimentos de ensino situados em território do interior ou das regiões autónomas e o valor total das respetivas despesas suportadas;
+a) Os membros do agregado familiar que frequentam estabelecimentos de ensino situados em território do interior ou das regiões autónomas e o valor total das respetivas despesas suportadas;
 
 b) As faturas ou outro documento que sejam relativos a arrendamento de que resulte a transferência da residência permanente para um território do interior.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 250.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01
 
