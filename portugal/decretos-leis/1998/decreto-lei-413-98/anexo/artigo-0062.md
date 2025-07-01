@@ -30,7 +30,7 @@ l) Descrição sucinta dos resultados dos actos de inspecção e propostas formu
 
 m) Identificação dos funcionários que o subscreveram, com menção do nome, categoria e número profissional;
 
-n) A não regularização ou a regularização parcial da situação tributária acordada no documento de regularização, nos termos do disposto no n.º 5 do artigo 58.º-A;
+n) A não regularização ou a regularização parcial da situação tributária acordada no documento de regularização, nos termos do disposto no n.º 7 do artigo 58.º-A;
 
 o) Outros elementos relevantes.
 
@@ -41,6 +41,8 @@ o) Outros elementos relevantes.
 6 - O relatório de inspecção será assinado pelo funcionário ou funcionários intervenientes no procedimento e conterá o parecer do chefe de equipa que intervenha ou coordene, bem como o sancionamento superior das suas conclusões.
 
 > Nota: [Artigo 17.º, Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130) A alínea n) do n.º 3 e o n.º 4 do artigo 62.º do RCPITA, na redação dada pela presente lei, entram em vigor a 1 de janeiro de 2022.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 

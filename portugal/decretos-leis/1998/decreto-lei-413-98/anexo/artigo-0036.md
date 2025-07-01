@@ -14,7 +14,7 @@ c) (Revogada);
 
 d) Quando seja necessário realizar novas diligências em resultado de o sujeito passivo apresentar factos novos durante a audição prévia;
 
-e) Outros motivos de natureza excecional, mediante autorização fundamentada do diretor-geral da Autoridade Tributária e Aduaneira.
+e) Seja requerida a regularização da situação tributária pela entidade inspecionada, mantendo-se a suspensão até ao termo do prazo previsto no n.º 3 do artigo 58.º-A ou, se anterior, à data da reunião, ou, caso haja lugar à assinatura ou aceitação do documento de regularização no âmbito do procedimento de inspeção, até ao termo do prazo previsto no n.º 6 do artigo 58.º-A.
 
 4 - A prorrogação do prazo do procedimento de inspeção deve ocorrer até ao seu termo, antes da emissão da nota de diligência, e é notificada à entidade inspecionada com a indicação da data previsível do termo do procedimento.
 
@@ -33,6 +33,8 @@ e) Seja requerida a regularização da situação tributária pela entidade insp
 6 - Caso se verifique alguma das situações referidas no número anterior, deve o sujeito passivo ser notificado do início da data de suspensão.
 
 7 - O decurso do prazo do procedimento de inspeção determina o fim dos atos externos de inspeção, não afetando, porém, o direito à liquidação dos tributos.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2022-01-01
 
