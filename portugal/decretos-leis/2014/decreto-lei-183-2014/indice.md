@@ -38,7 +38,9 @@
 
 [Artigo 13.º — Direção-Geral de Política de Defesa Nacional](artigo-0013.md)
 
-[Artigo 14.º — Direção-Geral de Recursos da Defesa Nacional](artigo-0014.md)
+[Artigo 14.º — Direção-Geral de Recursos Humanos da Defesa Nacional](artigo-0014.md)
+
+[Artigo 14.º-A — Direção-Geral de Armamento e Património da Defesa Nacional](artigo-0014-a.md)
 
 [Artigo 15.º — Instituto da Defesa Nacional](artigo-0015.md)
 
@@ -70,7 +72,7 @@
 
 [Artigo 25.º — Mapas de pessoal dirigente](artigo-0025.md)
 
-[Artigo 26.º — Criação, extinção e reestruturação](artigo-0026.md)
+[Artigo 26.º — Transferência de atribuições e competências](artigo-0026.md)
 
 [Artigo 27.º — Referências legais](artigo-0027.md)
 
