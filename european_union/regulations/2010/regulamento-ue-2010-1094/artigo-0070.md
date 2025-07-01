@@ -2,7 +2,9 @@
 
 1. Os membros do Conselho de Supervisores e todos os membros do pessoal da Autoridade, incluindo os funcionários destacados pelos Estados-Membros numa base temporária, bem como todas as outras pessoas que desempenhem funções ao serviço da Autoridade numa base contratual, ficam sujeitos às obrigações de sigilo profissional decorrentes do artigo 339.º do TFUE e das disposições aplicáveis da legislação da União, mesmo após a cessação das suas funções.
 
-2. Sem prejuízo dos casos do foro penal, as informações confidenciais recebidas pelas pessoas referidas no n.º 1 no exercício das suas funções não podem ser divulgadas a nenhuma pessoa ou autoridade, excepto de forma sumária ou agregada de modo a que não possam ser identificadas instituições financeiras individuais.
+2.
+
+Sem prejuízo dos casos do foro penal, as informações confidenciais recebidas pelas pessoas referidas no n.º 1 no exercício das suas funções não podem ser divulgadas a nenhuma pessoa ou autoridade, excepto de forma sumária ou agregada de modo a que não possam ser identificadas instituições financeiras individuais.
 
 A obrigação estabelecida pelo n.º 1 do presente artigo e pelo primeiro parágrafo do presente número não obsta a que a Autoridade e as autoridades competentes possam utilizar as informações em causa para efeitos da aplicação dos atos legislativos referidos no artigo 1.º, n.º 2, e, nomeadamente, dos procedimentos legais necessários para a adoção de decisões.
 
@@ -14,4 +16,4 @@ Os mesmos requisitos de sigilo profissional são igualmente aplicáveis aos obse
 
 Essas informações estão sujeitas ao sigilo profissional previsto nos n.^os^ 1 e 2. A Autoridade estabelece no seu regulamento interno os mecanismos práticos de aplicação das regras de confidencialidade referidas nos n.^os^ 1 e 2.
 
-4. A Autoridade aplica a Decisão (UE, Euratom) 2015/444 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0013)).
+4. A Autoridade aplica a Decisão (UE, Euratom) 2015/444 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0014)).

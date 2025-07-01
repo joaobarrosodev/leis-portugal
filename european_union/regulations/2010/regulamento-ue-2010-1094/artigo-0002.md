@@ -2,15 +2,17 @@
 
 1. A Autoridade faz parte integrante de um Sistema Europeu de Supervisão Financeira (SESF). O principal objetivo do SESF é assegurar que as regras aplicáveis ao setor financeiro sejam aplicadas adequadamente para preservar a estabilidade financeira e garantir a confiança no sistema financeiro no seu conjunto e uma proteção eficaz e suficiente aos clientes e consumidores de serviços financeiros.
 
-2. O SESF compreende:
+2.
+
+O SESF compreende:
 
 a) O Comité Europeu do Risco Sistémico (ESRB) para o exercício das atribuições especificadas no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho e no presente regulamento;
 
 b) A Autoridade;
 
-c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0005));
+c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0005));
 
-d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0006));
+d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0006));
 
 e) O Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto) para o exercício das atribuições especificadas nos artigos 54.º a 57.º do presente regulamento, do Regulamento (UE) n.º 1093/2010 e do Regulamento (UE) n.º 1095/2010;
 

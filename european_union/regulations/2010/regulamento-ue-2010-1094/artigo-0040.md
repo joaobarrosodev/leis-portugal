@@ -1,6 +1,8 @@
 ###### Artigo 40.º — Composição
 
-1. O Conselho de Supervisores é composto:
+1.
+
+O Conselho de Supervisores é composto:
 
 a) Pelo Presidente;
 
@@ -18,7 +20,9 @@ e) Por um representante de cada uma das outras duas Autoridades Europeias de Sup
 
 4. Nos Estados-Membros em que exista mais de uma autoridade responsável pela supervisão nos termos do presente regulamento, essas autoridades escolhem, de comum acordo, um representante comum. Não obstante, nos casos em que uma questão a debater pelo Conselho de Supervisores não faça parte das competências da autoridade nacional representada pelo membro referido na alínea b) do n.º 1, esse membro pode fazer-se acompanhar de um representante da autoridade nacional competente, sem direito a voto.
 
-5. O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões.
+5.
+
+[**►M3**](http://publications.europa.eu/resource/celex/32024R1620) O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões. Em particular, o Conselho de Supervisores admite um representante da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, criada pelo Regulamento (UE) 2024/1620 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0010)), sempre que sejam debatidas ou decididas questões abrangidas pelo seu mandato.**◄**
 
 O Director Executivo pode participar nas reuniões do Conselho de Supervisores, sem direito a voto.
 

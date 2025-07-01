@@ -1,12 +1,16 @@
 ###### Artigo 37.º — Grupo de Interessados do Sector dos Seguros e Resseguros e Grupo de Interessados do Sector das Pensões Complementares de Reforma
 
-1. Para ajudar a facilitar a consulta com as partes interessadas nos domínios relevantes para as atribuições da Autoridade, são criados um Grupo de Interessados do Sector dos Seguros e Resseguros e um Grupo de Interessados do Sector das Pensões Complementares de Reforma (a seguir colectivamente designados por «Grupos de Interessados»). Os Grupos de Interessados são consultados sobre as medidas tomadas nos termos dos artigos 10.º a 15.º no que se refere a normas técnicas de regulamentação e de execução, e, na medida em que estas não contemplem instituições financeiras individuais, nos termos do artigo 16.º no que se refere às orientações e recomendações. Se for urgente tomar medidas e a consulta se tornar impossível, os Grupos de Interessados devem ser informados o mais cedo possível.
+1.
+
+Para ajudar a facilitar a consulta com as partes interessadas nos domínios relevantes para as atribuições da Autoridade, são criados um Grupo de Interessados do Sector dos Seguros e Resseguros e um Grupo de Interessados do Sector das Pensões Complementares de Reforma (a seguir colectivamente designados por «Grupos de Interessados»). Os Grupos de Interessados são consultados sobre as medidas tomadas nos termos dos artigos 10.º a 15.º no que se refere a normas técnicas de regulamentação e de execução, e, na medida em que estas não contemplem instituições financeiras individuais, nos termos do artigo 16.º no que se refere às orientações e recomendações. Se for urgente tomar medidas e a consulta se tornar impossível, os Grupos de Interessados devem ser informados o mais cedo possível.
 
 Os Grupos de Interessados reúnem pelo menos duas vezes por ano. Podem debater em conjunto matérias de interesse mútuo e devem informar-se mutuamente das outras questões em debate.
 
 Os membros de um grupo de interessados podem também ser membros do outro grupo de interessados.
 
-2. O Grupo de Interessados do Setor dos Seguros e Resseguros é composto por 30 membros. Esses membros são compostos por:
+2.
+
+O Grupo de Interessados do Setor dos Seguros e Resseguros é composto por 30 membros. Esses membros são compostos por:
 
 a) 13 membros que representam de forma equilibrada as empresas de seguros e de resseguros e os mediadores de seguros que operam na União, três dos quais representam seguradoras ou resseguradoras cooperativas e mutualistas;
 
@@ -14,7 +18,9 @@ b) 13 membros que representam os representantes dos trabalhadores das empresas d
 
 c) quatro membros que são personalidades académicas independentes de alto nível.
 
-3. O Grupo de Interessados do Setor das Pensões Complementares de Reforma é composto por 30 membros. Esses membros são compostos por:
+3.
+
+O Grupo de Interessados do Setor das Pensões Complementares de Reforma é composto por 30 membros. Esses membros são compostos por:
 
 a) 13 membros que representam de forma equilibrada as instituições de realização de planos de pensões profissionais que operam na União;
 
@@ -28,7 +34,9 @@ c) quatro membros que são personalidades académicas independentes de alto nív
 
 O Parlamento Europeu pode convidar o presidente de qualquer Grupo de Interessados a proferir uma declaração perante o Parlamento Europeu e a responder às perguntas dos seus deputados, sempre que solicitado.
 
-5. A Autoridade fornece toda a informação necessária, sob reserva do sigilo profissional previsto no artigo 70.º do presente regulamento, e garante um apoio de secretariado adequado aos Grupos de Interessados. Deve ser prevista uma compensação adequada para os membros dos Grupos de Interessados que representem organizações sem fins lucrativos, excetuando os representantes do setor. Essa compensação deve ter em conta o trabalho preparatório e de seguimento dos membros e ser, pelo menos, equivalente às modalidades de reembolso das despesas dos funcionários fixadas no Título V, Capítulo 1, Secção 2, do Estatuto dos Funcionários da União Europeia e no Regime Aplicável aos Outros Agentes da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^9^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0009)) do Conselho (o «Estatuto»). Os Grupos de Interessados podem criar grupos de trabalho sobre questões técnicas. Os membros do Grupo de Interessados do Setor dos Seguros e Resseguros e do Grupo de Interessados do Setor das Pensões Complementares de Reforma têm um mandato de quatro anos, após o qual tem lugar um novo processo de seleção.
+5.
+
+A Autoridade fornece toda a informação necessária, sob reserva do sigilo profissional previsto no artigo 70.º do presente regulamento, e garante um apoio de secretariado adequado aos Grupos de Interessados. Deve ser prevista uma compensação adequada para os membros dos Grupos de Interessados que representem organizações sem fins lucrativos, excetuando os representantes do setor. Essa compensação deve ter em conta o trabalho preparatório e de seguimento dos membros e ser, pelo menos, equivalente às modalidades de reembolso das despesas dos funcionários fixadas no Título V, Capítulo 1, Secção 2, do Estatuto dos Funcionários da União Europeia e no Regime Aplicável aos Outros Agentes da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^7^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0009)) do Conselho (o «Estatuto»). Os Grupos de Interessados podem criar grupos de trabalho sobre questões técnicas. Os membros do Grupo de Interessados do Setor dos Seguros e Resseguros e do Grupo de Interessados do Setor das Pensões Complementares de Reforma têm um mandato de quatro anos, após o qual tem lugar um novo processo de seleção.
 
 Os membros podem ser nomeados para dois mandatos consecutivos.
 
