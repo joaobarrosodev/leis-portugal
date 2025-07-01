@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-01-01 | REGULAMENTO (EU) 2019/2175 |
 | 2022-08-12 | REGULAMENTO (UE) 2021/23 |
 | 2024-12-30 | M5 e mais 1 ato |
+| 2025-07-01 | REGULAMENTO (UE) 2024/1620 |
