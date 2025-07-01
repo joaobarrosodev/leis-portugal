@@ -7,3 +7,9 @@
 3 - Os trabalhadores previstos nos números anteriores são designados pelo diretor-geral da Administração da Justiça.
 
 4 - As comissões de serviço a que se refere o número anterior são automaticamente renovadas, por iguais períodos, salvo oposição apresentada pelo trabalhador, comunicada à Direção-Geral da Administração da Justiça nos 60 dias anteriores à data da renovação.
+
+5 - Até à revisão dos mapas de pessoal das secretarias prevista no artigo 27.º-A, os trabalhadores que forem designados nos termos dos números anteriores não têm direito a colocação em vaga na categoria de escrivão enquanto a comissão de serviço for renovada, sendo automaticamente criada uma nova vaga, caso exerçam o seu direito de oposição à renovação previsto no número anterior.
+
+6 - Para efeitos do n.º 1 do artigo 49.º do Estatuto dos Funcionários de Justiça, aprovado em anexo ao Decreto-Lei n.º 343/99, de 26 de agosto, na sua redação atual, a autorização do diretor-geral da Administração da Justiça depende da avaliação das necessidades de serviço.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85-A/2025 - Diário da República n.º 123/2025, Suplemento, Série I de 2025-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-a-2025-923131697), em vigor a partir de 2025-07-01, produz efeitos a partir de 2025-04-19

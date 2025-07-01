@@ -15,3 +15,7 @@ b) Formação e apoio à formação de oficiais de justiça;
 c) Apoio técnico à coordenação e direção da investigação e da prevenção da criminalidade violenta, altamente organizada ou de especial complexidade;
 
 d) Execução de ações e medidas relativas à gestão, organização e funcionamento dos tribunais.
+
+3 - O disposto nos números anteriores não exclui o dever de os oficiais de justiça realizarem trabalho fora do horário de funcionamento das secretarias que decorra da lei, nomeadamente o serviço de turno e o que resulte do cumprimento das regras relativas a eleições, aplicando-se a estes casos as disposições relativas a trabalho suplementar da LTFP.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 85-A/2025 - Diário da República n.º 123/2025, Suplemento, Série I de 2025-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-a-2025-923131697), em vigor a partir de 2025-07-01, produz efeitos a partir de 2025-04-19

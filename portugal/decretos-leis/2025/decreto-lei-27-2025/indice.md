@@ -58,9 +58,13 @@
 
 [Artigo 25.º — Salvaguarda de mobilidades](artigo-0025.md)
 
+[Artigo 25.º-A — Movimento extraordinário](artigo-0025-a.md)
+
 [Artigo 26.º — Primeiro preenchimento de lugares de secretário de tribunal superior e secretário de justiça](artigo-0026.md)
 
-[Artigo 27.º — Abertura de procedimento concursal para ingresso na categoria de escrivão](artigo-0027.md)
+[Artigo 27.º — Abertura de procedimentos concursais](artigo-0027.md)
+
+[Artigo 27.º-A — Aprovação de novos mapas de pessoal](artigo-0027-a.md)
 
 [Artigo 28.º — Referências](artigo-0028.md)
 
@@ -69,6 +73,8 @@
 [Artigo 30.º — Produção de efeitos](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 2 do artigo 3.º)](anexo-i/anexo.md)
 
