@@ -140,17 +140,18 @@
 | E 1450 | Octenilsuccinato de amido sódico | *quantum satis* | Todos os nutrientes | Sim |
 | E 1451 | Amido oxidado acetilado | *quantum satis* | Todos os nutrientes | Sim |
 | E 1452 | Octenilsuccinato de amido alumínico | 35 000 mg/kg no género alimentício final | Em suplementos alimentares, tal como definidos na Directiva 2002/46/CE, em virtude da sua utilização em preparações de vitaminas, unicamente para fins de encapsulação | Sim |
-| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/7f5fa548-4639-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#E0047) | Todos os nutrientes | Sim, unicamente como agente de transporte |
-| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/7f5fa548-4639-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#E0047) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1518 | Triacetato de glicerilo (triacetina) | (ver nota de rodapé) [(^1^)](http://publications.europa.eu/resource/cellar/16e72725-8d6b-11f0-bfe2-01aa75ed71a1.0020.02/DOC_1#E0047) | Todos os nutrientes | Sim, unicamente como agente de transporte |
+| E 1520 [(^1^)](http://publications.europa.eu/resource/cellar/16e72725-8d6b-11f0-bfe2-01aa75ed71a1.0020.02/DOC_1#E0047) | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) | Todos os nutrientes | Sim, unicamente como agente de transporte |
 | (^1^) Teor máximo de E 1518 e E 1520 a partir de todas as fontes em géneros alimentícios 3 000 mg/kg (estremes ou em combinação com E 1505 e E 1517). No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |  |  |  |  |
 
 — Aditivos alimentares adicionados aos nutrientes para uso em alimentos destinados a lactentes e crianças jovens, constantes do anexo II, parte E, ponto 13.1
 
 | Número E do aditivo alimentar | Designação do aditivo alimentar | Teor máximo | Nutrientes a que o aditivo alimentar pode ser adicionado | Categorias de géneros alimentícios |
 | --- | --- | --- | --- | --- |
-| [▼M22](http://publications.europa.eu/resource/celex/32013R0256) |  |  |  |  |
-| E 301 | Ascorbato de sódio | 100 000 mg/kg na preparação de vitamina D e transferência máxima de 1 mg/l no alimento final | Preparações de vitamina D | Fórmulas para lactentes e fórmulas de transição, conforme definidas na Diretiva 2006/141/CE |
-| Transferência total: 75 mg/l | Revestimentos de preparações de nutrientes que contenham ácidos gordos polinsaturados | Alimentos para lactentes e crianças jovens |  |  |
+| [▼M120](http://publications.europa.eu/resource/celex/32025R1150) |  |  |  |  |
+| E 301 | Ascorbato de sódio | 100 000 mg/kg na preparação de vitamina D e transferência máxima de 1 mg/l no alimento final | Preparações de vitamina D | Fórmulas para lactentes e fórmulas de transição, conforme definidas no Regulamento (UE) n.º 609/2013 |
+| 50 000 mg/kg na preparação de vitamina A microencapsulada e transferência máxima de 1 mg/l no alimento final | Preparações de vitamina A microencapsulada | Fórmulas para lactentes e fórmulas de transição, conforme definidas no Regulamento (UE) n.º 609/2013 |  |  |
+| Transferência total: 75 mg/l | Revestimentos de preparações de nutrientes que contenham ácidos gordos polinsaturados | Alimentos destinados a lactentes e crianças jovens |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |  |
 | E 304(i) | Palmitato de ascorbilo | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1 | Todos os nutrientes | Alimentos destinados a lactentes e crianças jovens |
 | E 306 E 307 E 308 E 309 | Extracto rico em tocoferóis Alfa-tocoferol Gama-tocoferol Delta-tocoferol | Para utilizações em preparações de nutrientes na condição de que não seja excedido o teor máximo nos géneros alimentícios referidos no anexo II, parte E, ponto 13.1 | Todos os nutrientes | Alimentos destinados a lactentes e crianças jovens |
