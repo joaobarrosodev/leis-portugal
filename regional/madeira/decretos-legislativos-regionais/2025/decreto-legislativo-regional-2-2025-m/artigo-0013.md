@@ -1,0 +1,5 @@
+###### Artigo 13.º — Aquisição de ativos e assunção e regularização de passivos e responsabilidades
+
+1 - Fica o Governo Regional autorizado, através do membro do Governo Regional responsável pela área das finanças, a assumir passivos e responsabilidades de entidades públicas e a celebrar acordos para a sua regularização, podendo pagar diretamente aos credores, mediante a conversão em capital dessas entidades.
+
+2 - O Governo Regional fica autorizado, através do membro do Governo Regional responsável pela área das finanças em conjunto com o membro do Governo Regional responsável pela assunção da despesa ou com a tutela da entidade, a assumir passivos e responsabilidades, e a proceder à celebração de acordos de pagamento com credores das entidades que integrem o universo das administrações públicas em contas nacionais, incluindo a assunção liberatória e transmissão de dívidas, salvaguardando os devidos efeitos ao nível da execução orçamental, decorrentes da alteração da sua exigibilidade.
