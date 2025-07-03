@@ -85,3 +85,5 @@
 [Artigo 34.º — Regulamentação](artigo-0034.md)
 
 [Artigo 35.º — Vigência e produção de efeitos](artigo-0035.md)
+
+[Assinatura](assinatura.md)

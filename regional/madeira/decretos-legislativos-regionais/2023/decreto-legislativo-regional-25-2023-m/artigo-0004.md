@@ -18,7 +18,7 @@ d) «Portador de incapacidade», a pessoa com grau de incapacidade igual ou supe
 
 e) «Dependentes», os menores de idade não emancipados (filhos, adotados, enteados ou sob tutela) a cargo do candidato, os maiores de idade até aos 25 anos a estudar em estabelecimento de ensino oficial, e os portadores de deficiência com grau comprovado de incapacidade igual ou superior a 60 %, que não aufiram rendimentos do trabalho;
 
-f) «Promotores», as cooperativas de habitação e as entidades que exerçam a atividade de promoção imobiliária, em associação, ou não, com entidades que exerçam a atividade de construção civil;
+f) ‘Promotores’, as entidades que exerçam a atividade de promoção imobiliária, em associação, ou não, com entidades que exerçam a atividade de construção civil;
 
 g) «Habitação permanente», a fração autónoma objeto da candidatura com o propósito de servir de residência ao candidato e seu agregado familiar e onde venha a organizar, de forma estável, a sua vida pessoal, familiar e social;
 
@@ -59,3 +59,5 @@ v) «Retribuição mínima mensal garantida (RMMG)», o valor da retribuição m
 w) «Freguesias de baixa densidade populacional», as freguesias com uma densidade populacional igual ou inferior a 250 habitantes por km2, nos termos a estabelecer na portaria de regulamentação do presente diploma.
 
 2 - Para efeitos do disposto na alínea t) do número anterior, o RABC é calculado pelo valor do RAB e dos índices de correção, conforme portaria de regulamentação do presente diploma.
+
+> Alterado pelo/a Artigo 109.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-01-01
