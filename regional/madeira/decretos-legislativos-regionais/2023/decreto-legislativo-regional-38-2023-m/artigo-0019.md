@@ -10,4 +10,8 @@
 
 5 - É aplicável à carreira especial de técnico auxiliar de saúde o disposto no Decreto-Lei n.º 62/79, de 30 de março, na sua atual redação, ou no diploma que o venha a suceder, em matéria de suplementos.
 
-6 - O disposto no capítulo VI do presente diploma legal é aplicável ao técnico auxiliar de saúde coordenador.
+6 - Após a integração, caso ocorra a situação de mobilidade funcional ou intercarreiras, atento o caráter especial da presente carreira, o trabalhador é posicionado na posição e nível remuneratório a que corresponda a remuneração atual no âmbito da carreira para a qual transita, sendo que, em caso de falta de identidade, os trabalhadores são reposicionados na posição remuneratória automaticamente criada, de nível remuneratório não inferior ao da primeira posição da categoria para a qual transitam, cujo montante pecuniário seja idêntico ao montante pecuniário correspondente à remuneração base a que atualmente têm direito, salvaguardando-se o previsto no n.º 5 do artigo 104.º da Lei n.º 12-A/2008, de 27 de fevereiro, ou, quando a primeira posição remuneratória da categoria correspondente à função que o trabalhador vai exercer for superior ao nível remuneratório da primeira posição daquela de que é titular, transita para essa primeira posição, assegurando-se sempre que não aufere remuneração inferior à que corresponde à categoria de que é titular.
+
+7 - O disposto no capítulo VI do presente diploma legal é aplicável ao técnico auxiliar de saúde coordenador.
+
+> Alterado pelo/a Artigo 107.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-01-01

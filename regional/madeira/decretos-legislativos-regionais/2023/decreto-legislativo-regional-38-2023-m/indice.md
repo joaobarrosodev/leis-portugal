@@ -60,6 +60,8 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura e posições remuneratórias da carreira especial de técnico auxiliar de saúde](anexo-i/anexo.md)
 
 [Anexo II — Cargo de chefia](anexo-ii/anexo.md)
