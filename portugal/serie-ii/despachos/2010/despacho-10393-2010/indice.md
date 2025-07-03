@@ -116,7 +116,9 @@
 
 [Artigo 45.º — Distintivos de serviço](artigo-0045.md)
 
-[Artigo 46.º — Cabelo, barba e adornos](artigo-0046.md)
+[Artigo 46.º — Cabelo, barba e bigode](artigo-0046.md)
+
+[Artigo 46.º-A — Adornos](artigo-0046-a.md)
 
 #### Secção VII — Exercício de funções
 

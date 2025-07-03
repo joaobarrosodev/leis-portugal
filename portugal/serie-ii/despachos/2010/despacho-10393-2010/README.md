@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-06-22 | Despacho n.º 10393/2010 |
+| 2025-07-03 | Despacho n.º 10654/2021 e mais 1 ato |
