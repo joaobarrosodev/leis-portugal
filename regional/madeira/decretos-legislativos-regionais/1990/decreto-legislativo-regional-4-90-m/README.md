@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-01-18 | Decreto Legislativo Regional n.º 4/90/M |
 | 2012-03-16 | Decreto Legislativo Regional n.º 1/2012/M |
 | 2024-07-30 | Decreto Legislativo Regional n.º 6/2024/M |
+| 2025-07-03 | Decreto Legislativo Regional n.º 2/2025/M |
