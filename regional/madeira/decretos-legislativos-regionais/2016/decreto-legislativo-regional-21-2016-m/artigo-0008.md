@@ -18,7 +18,7 @@ g) Remeter ao Secretário Regional das Finanças e da Administração Pública o
 
 h) Nomear os representantes do instituto em organismos exteriores;
 
-i) Elaborar pareceres, estudos e informações que lhe sejam solicitados pelo membro do Governo da tutela;
+i) Elaborar pareceres, estudos e informações que lhe sejam solicitados pelo membro do Governo Regional da tutela;
 
 j) Constituir mandatários do instituto, em juízo e fora dele, incluindo com o poder de substabelecer;
 
@@ -32,12 +32,14 @@ b) Elaborar a conta de gerência do IFCN, IP-RAM e submetê-la à apreciação e
 
 c) Gerir o património do IFCN, IP-RAM, podendo adquirir, alienar ou onerar bens móveis, aceitar doações, heranças ou legados, nos termos da lei;
 
-d) Adquirir, alienar ou onerar bens imóveis, nos termos da lei e após autorização conjunta do Secretário Regional das Finanças e da Administração Pública e do membro do governo da tutela;
+d) Adquirir, alienar ou onerar bens imóveis, nos termos da lei e após autorização conjunta dos membros do Governo Regional responsáveis pela área das finanças, da Administração Pública e da tutela;
 
 e) Assegurar as condições necessárias ao exercício do controlo financeiro e orçamental pelas entidades legalmente competentes;
 
 f) Exercer os demais poderes previstos na lei, nos estatutos ou que lhe tenham sido delegados;
 
 3 - O IFCN, IP-RAM é representado, designadamente, em juízo ou na prática de atos jurídicos, pelo presidente do conselho diretivo, por dois dos seus membros, ou por mandatários especialmente designados.
+
+> Alterado pelo/a Artigo 94.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2018/M - Diário da República n.º 9/2018, Série I de 2018-01-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2018-114513613), em vigor a partir de 2018-01-13
