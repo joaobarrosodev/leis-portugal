@@ -26,9 +26,13 @@
 
 [Artigo 6.º — Aplicação do SIADAP aos dirigentes superiores e equiparados, intermédios ou equiparados do SESARAM, EPERAM](artigo-0006.md)
 
+[Artigo 6.º-A — Regime especial de avaliação do desempenho](artigo-0006-a.md)
+
 ### Capítulo III — Regime para a avaliação e integração das carreiras de informática no SESARAM, EPERAM
 
 [Artigo 7.º — Avaliação e integração na posição detida](artigo-0007.md)
+
+[Artigo 7.º-A — Revisão das carreiras de informática](artigo-0007-a.md)
 
 ### Capítulo IV — Trabalhadores em regime de comissão de serviço no SESARAM, EPERAM
 
@@ -57,3 +61,5 @@
 [Artigo 14.º — Imperatividade](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor e produção de efeitos](artigo-0015.md)
+
+[Assinatura](assinatura.md)
