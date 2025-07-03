@@ -93,3 +93,5 @@
 [Artigo 35.º — Regulamentação](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor e produção de efeitos](artigo-0036.md)
+
+[Assinatura](assinatura.md)

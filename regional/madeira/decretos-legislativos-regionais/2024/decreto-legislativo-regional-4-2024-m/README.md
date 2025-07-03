@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2024-04-03 | Decreto Legislativo Regional n.º 4/2024/M |
+| 2025-07-03 | Decreto Legislativo Regional n.º 2/2025/M |
