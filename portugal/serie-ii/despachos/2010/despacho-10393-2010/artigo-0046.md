@@ -1,29 +1,61 @@
-###### Artigo 46.º — Cabelo, barba e adornos
+###### Artigo 46.º — Cabelo, barba e bigode
 
-1 - O corte de cabelo, o talhe de barba e adornos são conforme o disposto nos números seguintes, de modo a favorecer a apresentação pessoal e o atavio militar contribuindo para a boa apresentação individual e fortalecimento da imagem da Guarda, só podendo ser alterados com autorização do comandante da unidade, excepcionalmente e mediante a devida justificação.
+1 - O corte de cabelo e o talhe de barba e bigode são conforme o disposto nos números seguintes, de modo a não comprometer o desempenho do serviço operacional, favorecer a apresentação pessoal e o atavio militar, contribuindo para a boa apresentação individual e fortalecimento da imagem da Guarda.
 
-2 - O cabelo dos militares masculinos deve apresentar-se limpo e cuidado, penteado de forma simples e discreta, ser usado pouco volumoso, cortado acima do colarinho da camisa, não podendo tapar qualquer parte da orelha e quando pintado, deve apresentar uma cor natural e discreta. Não é permitido o uso de madeixas e as patilhas não devem passar abaixo do bordo inferior da cavidade auricular.
+2 - Relativamente ao cabelo:
 
-3 - O cabelo dos militares femininos deve apresentar-se limpo e cuidado, penteado de forma simples e discreta. Quando solto, não deve ultrapassar a base do colarinho da camisa. Caso o exceda, deve ser apanhado na nuca, para que não ultrapasse a linha dos ombros, com um gancho, travessa ou elástico, fita ou rede discretos, do tom do cabelo ou de cor escura ou preta. Quando pintado, deve apresentar uma cor natural e discreta, não sendo permitido o uso de madeixas. Não são permitidos outros adornos de cabelo além dos referidos neste número e o comprimento da franja, quando solta, não deve exceder a linha das sobrancelhas.
+a) O cabelo dos militares masculinos deve:
 
-4 - Pode ser autorizado o uso de bigode, desde que seja devidamente aparado e não ultrapasse a linha da comissura dos lábios.
+i) Apresentar-se limpo e cuidado, penteado de forma simples e discreta, ser usado pouco volumoso, cortado acima do colarinho da camisa, não podendo tapar qualquer parte da orelha, e as patilhas não devem passar abaixo do bordo inferior do lóbulo da orelha, de modo que não interfira com o uso correto do uniforme ou do equipamento e possa comprometer o desempenho do serviço operacional;
 
-5 - O uso de outros tipos de talhe de barba apenas é autorizado desde que, contribuindo para uma melhor apresentação pessoal, especialmente para encobrir sinais provenientes de qualquer tipo de lesão, se apresentem limpos e bem cuidados e não prejudiquem a utilização de artigos de equipamento.
+ii) Quando pintado, deve apresentar uma cor natural e discreta, não sendo permitido o uso de madeixas.
 
-6 - Aos militares na frequência de cursos de formação para ingresso na Guarda apenas pode ser autorizado o uso de bigode, nos termos do disposto no n.º 4, desde que este conste no respectivo bilhete de identidade à data do seu alistamento.
+b) O cabelo dos militares femininos deve:
 
-7 - Em caso de alteração autorizada, devem ser tomadas providências para a substituição da fotografia do militar nos seus documentos, dentro do mais curto prazo possível e nas condições a fixar pelo comandante da unidade.
+i) Apresentar-se limpo e cuidado, penteado de forma simples e discreta, permitindo o uso correto do uniforme ou do equipamento;
 
-8 - Quando a alteração do talhe de barba necessitar de um período de transição, esta deve coincidir com a situação de licença de férias do militar.
+ii) Quando solto, não deve ultrapassar a base do colarinho da camisa;
 
-9 - O uso de adornos não deve por em risco o serviço e a segurança, nem conter símbolos de qualquer natureza ofensiva, ou que ponham em causa a ordem, disciplina, a moral, a coesão, o prestígio e a imagem da Guarda.
+iii) Caso o exceda, deve ser apanhado na nuca, para que não ultrapasse a linha dos ombros, com um gancho, travessão ou elástico, fita ou rede, discretos, do tom do cabelo ou de cor escura ou preta, de modo que não interfira com o uso correto do uniforme ou do equipamento e possa comprometer o desempenho do serviço operacional;
 
-10 - Os óculos utilizados pelos militares da Guarda devem ter a armação com dimensões e cores discretas. Não é permitida a utilização de óculos de sol em formatura, excepto se para tal existir prescrição médica.
+iv) O comprimento da franja, quando solta, não deve exceder a linha das sobrancelhas e não deve ser visível aquando do uso correto do uniforme;
 
-11 - Aos militares masculinos, quando uniformizados, não é permitido o uso de fios que sejam visíveis, de pulseiras e de anéis que, pela sua quantidade ou dimensão, ponham em causa a discrição própria do atavio militar, nem o uso de brincos, "piercings", tatuagens ou outras formas de arte corporal que sejam visíveis. As unhas devem apresentar-se cortadas, limpas e cuidadas.
+v) Quando pintado, deve apresentar uma cor natural e discreta, não sendo permitido o uso de madeixas;
 
-12 - Aos militares femininos, quando uniformizados, não é permitido o uso de fios que sejam visíveis, de pulseiras e de anéis que, pela sua quantidade ou dimensão, ponham em causa a discrição própria do atavio militar, nem o uso visível de "piercings", tatuagens ou outras formas de arte corporal. É permitido o uso de brincos, de configuração discreta, no lóbulo inferior de cada orelha e o uso de maquilhagem discreta. As unhas devem apresentar-se cortadas, limpas e cuidadas podendo ser pintadas em tom discreto.
+vi) Não são permitidos outros adornos de cabelo além dos referidos nesta alínea.
 
-13 - O determinado nos números 11 (onze) e 12 (doze) é extensível aos militares trajando civilmente no interior das instalações da Guarda.
+3 - Relativamente ao talhe de barba e bigode:
 
-14 - Não deve ser admitido ao serviço da Guarda nenhum cidadão que ostente tatuagens, "piercings" ou outras formas de arte corporal que não estejam conforme o superiormente determinado.
+a) Como regra, os militares devem apresentar-se de barba feita diariamente, a não ser quando de tal sejam dispensados por questões de saúde;
+
+b) Deve ser aparado, mantido limpo e apresentar uma cor natural, não podendo pôr em causa a discrição própria do atavio militar;
+
+c) Pode ser autorizado o talhe de barba se respeitar as seguintes características:
+
+i) Ser cortado uniformemente, sem que existam diferenças abruptas de tamanho em toda a sua extensão;
+
+ii) Não ser extravagante ou excêntrico ou, pelo seu aspeto, ser contrário ao decoro militar e não prejudicar a utilização de artigos de uniforme e equipamento;
+
+iii) Ser sempre cuidadosamente aparado, contribuindo assim para uma melhor apresentação pessoal, especialmente para encobrir sinais provenientes de qualquer tipo de lesão;
+
+iv) Apresentar-se limpo e bem cuidado;
+
+v) Não possuir um tamanho suficiente para que possa ser agarrado ou puxado.
+
+d) Pode ser autorizado o uso de bigode se respeitar as seguintes características:
+
+i) Seja devidamente e cuidadosamente aparado;
+
+ii) Não seja extravagante ou excêntrico ou, pelo seu aspeto, seja contrário ao decoro militar;
+
+iii) Não se pode prolongar abaixo da linha média da boca e não pode ultrapassar a linha da comissura dos lábios.
+
+4 - Os militares, quando trajarem à civil em serviço, devem manter o padrão de aprumo pessoal determinado nos números anteriores, salvo quando devidamente autorizados por parte do seu comandante, diretor ou chefe por razões de serviço.
+
+5 - A alteração do talhe de barba e bigode deve ser requerido previamente ao comandante, diretor ou chefe, mediante a devida justificação e o desenho do talhe pretendido.
+
+6 - No caso de alteração do talhe de barba e bigode, os militares da GNR devem providenciar a substituição da sua fotografia nos documentos que o identificam, no prazo de 30 dias.
+
+7 - Quando a alteração do talhe de barba ou bigode necessitar de um período de transição, esta deverá coincidir com situação de licença do militar.
+
+> Alterado pelo/a [Despacho n.º 10654/2021](https://diariodarepublica.pt/dr/detalhe/despacho/10654-2021-173587926), publicado em 2021-10-29.
