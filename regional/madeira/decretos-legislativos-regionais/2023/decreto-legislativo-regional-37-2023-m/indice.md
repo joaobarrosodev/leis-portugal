@@ -68,6 +68,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura e posições remuneratórias de tripulante de ambulância de transporte não urgente](anexo-i/anexo.md)
 
 [Anexo II — Cargo de chefia](anexo-ii/anexo.md)
