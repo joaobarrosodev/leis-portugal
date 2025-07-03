@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Donativos](artigo-0012.md)
 
+[Artigo 12.º-A — Taxas](artigo-0012-a.md)
+
 [Artigo 13.º — Contraordenação](artigo-0013.md)
 
 [Artigo 14.º — Reposição da situação anterior à infração](artigo-0014.md)
@@ -39,3 +41,5 @@
 [Artigo 18.º — Regulamentação](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
