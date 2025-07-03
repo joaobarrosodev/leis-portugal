@@ -22,6 +22,8 @@ b) Serviço a que pertencem, carreira, categoria, posição e nível remunerató
 
 c) Identificação do serviço e do posto de trabalho a que respeita o procedimento a que se pretendem candidatar, podendo juntar o respetivo currículo.
 
-7 - Sem prejuízo da possibilidade de aplicação em qualquer situação de recrutamento por mobilidade, o procedimento a que se refere o n.º 2 deve ter lugar, obrigatoriamente, nas situações de mobilidade intercarreiras, salvo em casos devidamente fundamentados, designadamente, por circunstâncias excecionais de urgência ou especial aptidão profissional, mediante autorização do membro do Governo Regional responsável pela Administração Pública, sob proposta do membro do Governo Regional respetivo.
+7 - Sem prejuízo da possibilidade de aplicação em qualquer situação de recrutamento por mobilidade, o procedimento a que se refere o n.º 4 deve ter lugar, obrigatoriamente, nas situações de mobilidade intercarreiras, salvo em casos devidamente fundamentados, designadamente, por circunstâncias excecionais de urgência ou especial aptidão profissional, mediante autorização do membro do Governo Regional responsável pela Administração Pública, sob proposta do membro do Governo Regional respetivo.
+
+> Alterado pelo/a Artigo 99.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 76.º do/a [Decreto Legislativo Regional n.º 26/2022/M - Diário da República n.º 250/2022, Série I de 2022-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2022-205450899), em vigor a partir de 2022-12-30, produz efeitos a partir de 2023-01-01
