@@ -36,3 +36,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-12-30 | Decreto Legislativo Regional n.º 26/2022/M |
 | 2024-07-30 | Decreto Legislativo Regional n.º 6/2024/M |
 | 2024-10-24 | Decreto Legislativo Regional n.º 7/2024/M |
+| 2025-07-03 | Decreto Legislativo Regional n.º 2/2025/M |

@@ -5,21 +5,24 @@
 | Rendimento coletável (em euros) | Taxas (em percentagem) |  |
 | --- | --- | --- |
 | Normal (A) | Média (B) |  |
-| Até 7703 | 9,10 | 9,100 |
-| De mais de 7703 até 11 623 | 11,55 | 9,926 |
-| De mais de 11 623 até 16 472 | 15,40 | 11,538 |
-| De mais de 16 472 até 21 321 | 17,50 | 12,894 |
-| De mais de 21 321 até 27 146 | 22,40 | 14,934 |
-| De mais de 27 146 até 39 791 | 32,31 | 20,454 |
-| De mais de 39 791 até 43 000 | 42,20 | 22,076 |
-| De mais de 43 000 até 80 000 | 43,65 | 32,054 |
-| Superior a 80 000 | 47,52 |  |
+| Até 8 059 | 9,10 | 9,100 |
+| De mais de 8 059 até 12 160 | 11,55 | 9,926 |
+| De mais de 12 160 até 17 233 | 15,40 | 11,538 |
+| De mais de 17 233 até 22 306 | 17,50 | 12,894 |
+| De mais de 22 306 até 28 400 | 22,40 | 14,933 |
+| De mais de 28 400 até 41 629 | 24,85 | 18,085 |
+| De mais de 41 629 até 44 987 | 36,98 | 19,495 |
+| De mais de 44 987 até 83 696 | 40,95 | 29,418 |
+| Superior a 83 696 | 46,56 |  |
 
-2 - O quantitativo do rendimento coletável, quando superior a € 7 703, é dividido em duas partes: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
+2 - O quantitativo do rendimento coletável, quando superior a 8059 euros, é dividido em duas partes, nos seguintes termos: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
+
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) As alterações introduzidas pelo Decreto Legislativo Regional n.º 12/2020/M ao presente artigo, produzem efeitos desde 1 de janeiro de 2020, aplicando-se a taxa de Imposto sobre o Rendimento das Pessoas Coletivas aos períodos de tributação que se iniciem em ou após essa data.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2024/M - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2024-892301185), em vigor a partir de 2024-10-24, produz efeitos a partir de 2024-01-01
 
