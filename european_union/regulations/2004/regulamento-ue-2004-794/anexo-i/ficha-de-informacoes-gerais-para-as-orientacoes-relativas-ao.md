@@ -1,0 +1,3 @@
+### FICHA DE INFORMAÇÕES GERAIS PARA AS ORIENTAÇÕES RELATIVAS AOS AUXÍLIOS ESTATAIS NOS SETORES AGRÍCOLA E FLORESTAL E NAS ZONAS RURAIS
+
+*Queira ter em conta que a presente ficha de informações gerais para a notificação dos auxílios se aplica a todos os setores abrangidos pelas Orientações da União Europeia relativas aos auxílios estatais nos setores agrícola e florestal e nas zonas rurais* ([^490^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0526)) *(«Orientações»). Além disso, para cada medida abrangida pelas Orientações, queira preencher a correspondente ficha de informações complementares.*

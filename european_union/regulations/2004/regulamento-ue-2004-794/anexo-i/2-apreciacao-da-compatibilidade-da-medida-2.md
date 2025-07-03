@@ -1,0 +1,43 @@
+#### 2. Apreciação da compatibilidade da medida
+
+2.1.1. O auxílio ao arranque: a)□ Aumenta a mobilidade dos cidadãos da União Europeia e a conectividade das regiões através da abertura de novas rotas? b)□ Facilita o desenvolvimento regional de regiões periféricas? Indicar de que forma o auxílio contribui para o objetivo escolhido.
+
+2.1.2. No caso de um auxílio individual, demonstrar que a rota ou rotas em causa ainda não estão abrangidos por um serviço ferroviário de alta velocidade ([^596^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0632)) ou a partir de outro aeroporto na mesma zona de influência ([^597^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0633)) em condições comparáveis. Se as condições não são considerados comparáveis, explicar porquê. No caso de regimes de auxílios, explicar de que modo a autoridade que concede o auxílio irá garantir que a condição exigida neste ponto seja satisfeita em todos os casos individuais de auxílios ao arranque.
+
+2.2.1. Indicar se o auxílio ao arranque diz respeito a: a)□ Rotas que ligam um aeroporto com menos de 3 milhões de passageiros *por ano* ([^598^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0634)) a outro aeroporto situado no Espaço de Aviação Comum Europeu ([^599^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0635)); b)□ Rotas que ligam um aeroporto localizado numa região periférica ou numa ilha com outro aeroporto (dentro ou fora do Espaço de Aviação Comum Europeu) independentemente da dimensão dos aeroportos em causa; c)□ Rotas que ligam um aeroporto com mais de 3 milhões de passageiros *por ano* e menos de 5 milhões de passageiros por ano, não localizado em regiões periféricas. Fundamentar devidamente as circunstâncias específicas neste caso; d)□ Outros (especificar)
+
+2.2.2. No caso de um auxílio individual, indicar a localização dos aeroportos ligados por novas rotas elegíveis.
+
+| 2.2.3. | No caso de um auxílio individual, quando o auxílio se destina a empresas em fase de arranque para rotas que ligam um aeroporto **não** localizado numa região periférica ou numa ilha com outro aeroporto, fornecer os seguintes dados relativos ao tráfego de passageiros dos aeroportos ligados pela(s) nova(s) rota(s): a) Aeroportos com um historial de tráfego aéreo comercial de passageiros superior a dois exercícios financeiros: tráfego anual médio de passageiros nos dois exercícios financeiros anteriores àquele em que o auxílio é notificado ou efetivamente concedido; b) Aeroportos com um historial de tráfego de passageiros comerciais inferior a dois exercícios financeiros: tráfego anual médio previsto de passageiros durante os dois exercícios após o início da operação do tráfego aéreo comercial de passageiros; Fornecer os dados sob a forma de um quadro, do seguinte modo: Ano Aeroporto Aeroporto Ano Número de passageiros Número de passageiros Ano Número de passageiros Número de passageiros O número de passageiros deve ser contado em voos «só ida» e para cada rota individual; por exemplo, um passageiro que efetue um voo de ida e volta para o aeroporto seria contado duas vezes. Se um aeroporto fizer parte de um grupo de aeroportos, os dados sobre o tráfego de passageiros devem ser estabelecidos com base no aeroporto individual. |  |
+| --- | --- | --- |
+| Ano | Aeroporto | Aeroporto |
+| Ano | Número de passageiros | Número de passageiros |
+| Ano | Número de passageiros | Número de passageiros |
+
+2.2.4. No caso de regimes de auxílios, explicar de que modo a autoridade que concede o auxílio irá apreciar, com base na localização do aeroporto e nos dados relativos ao tráfego de passageiros e às rotas, se existe a necessidade de intervenção do Estado em cada caso individual de auxílio ao arranque.
+
+2.3.1. No caso de auxílio individual: demonstrar que o auxílio em causa é adequado para alcançar o objetivo pretendido ou resolver os problemas a que pretende dar resposta. Em especial, explicar de que forma as autoridades determinaram que o mesmo objetivo não podia ser alcançado, ou o mesmo problema não podia ser resolvido, através de políticas ou de instrumentos de auxílio que gerem menos distorções. Se o auxílio for concedido sob uma forma que proporcione uma vantagem pecuniária direta ([^600^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0636)), demonstrar por que razão não são adequadas outras formas de auxílio que causem potencialmente menos distorções, como os adiantamentos reembolsáveis, ou outras formas de auxílio que se baseiem em instrumentos de dívida ou de capitais próprios [(600)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0636).
+
+2.3.2. No caso de um auxílio individual, quando o beneficiário tenha elaborado um plano de negócios *ex ante* para a rota beneficiária do auxílio: fornecer o plano de negócios. O plano de negócios deve indicar se a rota beneficiária do auxílio tem perspetivas de se tornar rentável para a companhia aérea sem financiamento público após 3 anos.
+
+2.3.3. No caso de um auxílio individual, na ausência de um plano de negócios *ex ante* para a rota beneficiária do auxílio: apresentar um documento que demonstre que a companhia aérea em questão está irrevogavelmente empenhada em operar a rota por um período pelo menos igual ao período durante o qual recebe um auxílio ao seu arranque.
+
+2.3.4. No caso de regimes de auxílios, explicar de que modo a autoridade que concede o auxílio irá avaliar se a medida é adequada em cada caso individual de auxílios ao arranque.
+
+2.4.1. No caso de auxílios individuais, explicar, com base no plano de negócios disponível, por que motivo é provável que, na ausência do auxílio, o nível de atividade económica do aeroporto em causa não venha a expandir-se. No caso de regimes de auxílio, descrever o método aplicado pela autoridade que concede o auxílio para avaliar a probabilidade de que, na ausência do auxílio, o nível de atividade económica do aeroporto em causa não venha a expandir-se.
+
+2.4.2. No caso de um auxílio individual, confirmar que a nova rota começará/começou a funcionar apenas depois da apresentação do pedido de auxílio à autoridade que o concede e indicar: a) uma cópia do pedido de auxílio enviado pelo beneficiário à autoridade que concede o auxílio; b) provas documentais da data de início do funcionamento da nova rota. No caso de auxílios individuais, confirmar que a nova rota elegível começará/começou a funcionar apenas depois da apresentação do pedido de auxílio à autoridade que o concede.
+
+2.4.3. Confirmar que o auxílio será concedido para cada rota durante um período máximo de três anos.
+
+2.4.4. Especificar a intensidade do auxílio, ou seja, o montante total de auxílio expresso em percentagem dos custos elegíveis ([^601^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0637)). Ambos os montantes devem ser expressos em termos de valor atual líquido no momento da concessão do auxílio e antes da dedução de impostos ou outros encargos.
+
+2.4.5. Especificar as medidas adotadas para evitar a sobrecompensação e para recuperar os montantes do auxílio pagos em excesso à companhia aérea beneficiária.
+
+2.4.6. Especificar as medidas tomadas para evitar subvenções cruzadas de outras rotas da companhia aérea beneficiária para e a partir do aeroporto ou dos aeroportos em causa.
+
+2.5.1. No caso de auxílio individual: confirmar que a ligação (por exemplo, duas cidades) a explorar pela nova rota aérea não é já operada por um serviço ferroviário de alta velocidade ou por outro aeroporto na mesma zona de influência e em condições comparáveis, nomeadamente em termos de duração da viagem. Ver também ponto 2.1.2. No caso de regimes de auxílios: explicar de que modo a autoridade que concede o auxílio irá garantir que a condição exigida neste ponto seja satisfeita em todos os casos individuais de auxílios ao arranque.
+
+2.5.2. Fornecer elementos de prova de que, ao planear conceder um auxílio ao arranque a uma companhia aérea para uma nova rota, seja ou não através de um aeroporto, os planos da autoridade foram ou serão tornados públicos em tempo devido e mediante publicidade adequada, de modo a permitir que todas as companhias aéreas interessadas proponham os seus serviços.
+
+2.5.3. Confirmar que o auxílio ao arranque em questão não pode ser combinado com outros tipos de auxílio estatal concedidos para a exploração da mesma rota.

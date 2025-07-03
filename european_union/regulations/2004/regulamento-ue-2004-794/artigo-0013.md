@@ -11,13 +11,3 @@ O Capítulo IV é aplicável a todos os prazos fixados mas que não tenham chega
 Os artigos 9.º e 11.º são aplicáveis a todas as decisões de recuperação de auxílios notificadas após a data de entrada em vigor do presente regulamento.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 21 de Abril de 2004
-
-***Pela Comissão***
-
-**Mario MONTI**
-
-***Membro da Comissão***
-
----

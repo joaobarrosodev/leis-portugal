@@ -1,0 +1,3 @@
+###### Artigo 11.º-B — Proteção dos segredos comerciais e de outras informações confidenciais
+
+Qualquer pessoa que apresente informações em conformidade com o [**►M11**](http://publications.europa.eu/resource/celex/32025R0905) Regulamento (UE) 2015/1589**◄** deve indicar claramente as informações que considera confidenciais, apresentando as razões para tal confidencialidade, e fornecer à Comissão uma versão não confidencial separada da informação apresentada. No caso de as informações deverem ser apresentadas num prazo determinado, o mesmo prazo é aplicável à apresentação da versão não confidencial.

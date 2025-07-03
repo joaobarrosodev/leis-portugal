@@ -1,8 +1,16 @@
 ###### Artigo 4.º — Procedimento de notificação simplificado para certas alterações de auxílios existentes
 
-1. Para efeitos da alínea c) do artigo 1.º do Regulamento (CE) n.º 659/1999, entende-se por alteração de um auxílio existente qualquer modificação que não seja de natureza puramente formal ou administrativa destinada a não afectar a apreciação da compatibilidade da medida de auxílio com o mercado comum. Qualquer aumento até 20 % do orçamento inicial de um regime de auxílios existente não é considerado como uma alteração de auxílio existente.
+1.
 
-2. Serão notificadas por meio do formulário simplificado constante do Anexo II as seguintes alterações de auxílios existentes:
+Para efeitos da alínea c) do artigo 1.º do [**►M11**](http://publications.europa.eu/resource/celex/32025R0905) Regulamento (UE) 2015/1589**◄**, entende-se por alteração de um auxílio existente qualquer modificação que não seja de natureza puramente formal ou administrativa destinada a não afectar a apreciação da compatibilidade da medida de auxílio com o mercado comum. [**►M11**](http://publications.europa.eu/resource/celex/32025R0905)
+
+No entanto, qualquer aumento até 20 % do orçamento inicial de um regime de auxílios existente que seja autorizado ou considerado compatível nos termos do Regulamento (UE) n.º 651/2014 não é considerado como uma alteração de auxílio existente.
+
+**◄**
+
+2.
+
+Serão notificadas por meio do formulário simplificado constante do Anexo II as seguintes alterações de auxílios existentes:
 
 a) aumentos de mais de 20 % do orçamento de um regime de auxílios autorizado;
 
