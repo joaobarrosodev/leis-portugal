@@ -35,3 +35,23 @@
 [Artigo 16.º — Indemnizações compensatórias](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor e produção de efeitos](artigo-0017.md)
+
+[Assinatura](assinatura.md)
+
+[Mapa I — Receitas da Região](mapa-i/anexo.md)
+
+[Mapa II — Despesas por departamentos regionais e capítulos](mapa-ii/anexo.md)
+
+[Mapa III — Despesas por classificação funcional](mapa-iii/anexo.md)
+
+[Mapa IV — Despesas por grandes agrupamentos económicos](mapa-iv/anexo.md)
+
+[Mapa V — Receita global dos serviços, institutos e fundos autónomos](mapa-v/anexo.md)
+
+[Mapa VI — Despesa global dos serviços, institutos e fundos autónomos](mapa-vi/anexo.md)
+
+[Mapa VII — Despesas dos serviços, institutos e fundos autónomos por classificação funcional](mapa-vii/anexo.md)
+
+[Mapa VIII — Despesas dos serviços, institutos e fundos autónomos por grandes agrupamentos económicos](mapa-viii/anexo.md)
+
+[Mapa IX](mapa-ix/anexo.md)

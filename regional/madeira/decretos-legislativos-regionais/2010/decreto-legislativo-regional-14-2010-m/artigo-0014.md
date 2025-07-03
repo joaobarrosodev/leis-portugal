@@ -3,3 +3,5 @@
 1 - A remuneração fixa mensal ilíquida dos gestores públicos executivos e não executivos, incluindo os pertencentes ao sector empresarial e local da Região Autónoma da Madeira, e dos equiparados a gestores públicos, é reduzida a título excepcional em 5 %.
 
 2 - Para efeitos do presente artigo, consideram-se equiparados a gestores públicos os membros dos conselhos directivos ou de administração dos institutos públicos, incluindo os de regime especial, com excepção daquele cujo estatuto determine que a remuneração dos seus membros é estabelecida por referência à remuneração estabelecida para o cargo de director regional.
+
+> Revogado pelo/a Artigo 127.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-04-10
