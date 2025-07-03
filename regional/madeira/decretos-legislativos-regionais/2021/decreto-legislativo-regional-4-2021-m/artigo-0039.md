@@ -11,3 +11,7 @@ a) São posicionados no nível correspondente às funções de chefia tributári
 b) As atuais chefias tributárias que, pelo exercício da função, aufiram remuneração superior, mantêm essa remuneração até ao termo das respetivas funções.
 
 4 - O reposicionamento remuneratório dos trabalhadores integrados na atual carreira de técnico economista obedece ao disposto no n.º 1, tendo como referência o montante pecuniário que auferem, enquanto em comissão de serviço, no grupo de pessoal de administração tributária.
+
+5 - Aos trabalhadores da AT-RAM que transitem ou que venham a ingressar nas carreiras especiais, aplica-se o disposto no artigo 5.º
+
+> Alterado pelo/a Artigo 100.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-04-01
