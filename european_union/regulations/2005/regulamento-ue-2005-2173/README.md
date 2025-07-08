@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-06-30 | REGULAMENTO (UE) N. o 657/2014 |
 | 2016-11-15 | REGULAMENTO DELEGADO (UE) 2016/1387 |
 | 2020-01-01 | REGULAMENTO (UE) 2019/1010 |
+| 2025-07-08 | REGULAMENTO DELEGADO (UE) 2025/530 |
