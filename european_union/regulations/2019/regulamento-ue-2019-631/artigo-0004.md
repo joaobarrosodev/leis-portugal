@@ -12,6 +12,14 @@ c) Em cada ano civil a partir de 2025, os objetivos de emissões específicas de
 
 Para efeitos do primeiro parágrafo, alínea c), se o objetivo de emissões específicas determinado de acordo com o anexo I, parte A, ponto 6.3, ou com o anexo I, parte B, ponto 6.3, for negativo, o objetivo de emissões específicas é fixado em 0 g/km.
 
+1-A. Em derrogação do n.º 1, relativamente ao período trienal que compreende os anos civis de 2025 a 2027, um fabricante, mesmo quando seja membro de um agrupamento, assegura que as suas emissões médias específicas de CO2 durante esse período não ultrapassem o seu objetivo de emissões específicas para esse período.
+
+Tais emissões médias específicas de CO2 são calculadas como a média, ao longo do período trienal, das emissões médias específicas anuais de CO2 ponderada em função do número de veículos matriculados pela primeira vez pelo fabricante em cada ano civil.
+
+O objetivo de emissões específicas é calculado como a média, ao longo do período trienal, dos objetivos de emissões específicas anuais determinados em conformidade com o anexo I, parte A ou B, ponto 6.3, ou, caso o fabricante beneficie de uma derrogação ao abrigo do artigo 10.º, de acordo com essa derrogação, ponderada em função do número de veículos matriculados pela primeira vez pelo fabricante em cada ano civil.
+
+Para cada ano civil em que um fabricante tenha sido incluído num agrupamento, as emissões médias específicas anuais de CO2 e o objetivo de emissões específicas anuais a utilizar para esses cálculos são os valores para esse agrupamento.
+
 2. Relativamente aos veículos comerciais ligeiros, caso não disponha dos dados sobre as emissões específicas de CO2 do veículo completado, o fabricante do veículo de base deve utilizar as emissões específicas de CO2 do veículo de base para determinar as suas emissões médias específicas de CO2.
 
 3.

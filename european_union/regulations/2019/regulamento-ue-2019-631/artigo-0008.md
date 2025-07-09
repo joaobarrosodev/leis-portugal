@@ -2,6 +2,8 @@
 
 1. No que respeita a cada ano civil, a Comissão deve impor uma taxa sobre as emissões excedentárias ao fabricante ou, se for caso disso, ao gestor do agrupamento, caso as suas emissões médias específicas de CO2 sejam superiores ao seu objetivo de emissões específicas.
 
+Em derrogação do primeiro parágrafo, no que respeita aos anos civis de 2025 a 2027, a Comissão deve impor uma taxa sobre as emissões excedentárias a qualquer fabricante cujas emissões médias específicas de CO2 ao longo desses três anos sejam superiores ao seu objetivo de emissões específicas para o período de 2025 a 2027.
+
 2.
 
 A taxa sobre as emissões excedentárias ao abrigo do n.º 1 deve ser calculada com base nas seguintes fórmulas:

@@ -14,6 +14,8 @@ c) Prova de que o gestor do agrupamento estará em condições de cumprir as obr
 
 d) A categoria de veículos matriculados como M1 ou N1 à qual o agrupamento é aplicável.
 
+Em derrogação do primeiro parágrafo, até 31 de dezembro de 2027 pode ser celebrado um acordo para a formação de um agrupamento relativo aos anos civis de 2025 ou 2026.
+
 3. A Comissão notifica os fabricantes caso o gestor do agrupamento designado não cumpra o dever de pagar eventuais taxas sobre emissões excedentárias impostas ao agrupamento por força do artigo 8.º.
 
 4. Os fabricantes membros de um agrupamento devem informar conjuntamente a Comissão de qualquer alteração do gestor do agrupamento ou da respetiva situação financeira, na medida em que tal possa afetar a sua capacidade para cumprir o dever de pagar eventuais taxas sobre emissões excedentárias impostas ao agrupamento por força do artigo 8.º, de quaisquer alterações quanto à composição do agrupamento e da dissolução do agrupamento.
