@@ -22,6 +22,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/77cfe9f9-f733-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2002/55/CE do Conselho, de 13 de junho de 2002, respeitante à comercialização de sementes de produtos hortícolas (JO L 193 de 20.7.2002, p. 33.
+> ([^1^](http://publications.europa.eu/resource/cellar/ee402cb9-61a0-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2002/55/CE do Conselho, de 13 de junho de 2002, respeitante à comercialização de sementes de produtos hortícolas (JO L 193 de 20.7.2002, p. 33.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/77cfe9f9-f733-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 322 de 25.11.1997, p. 39. Decisão com a última redacção que lhe foi dada pela Decisão 2002/580/CE da Comissão (JO L 184 de 13.7.2002, p. 26).
+> ([^2^](http://publications.europa.eu/resource/cellar/ee402cb9-61a0-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 322 de 25.11.1997, p. 39. Decisão com a última redacção que lhe foi dada pela Decisão 2002/580/CE da Comissão (JO L 184 de 13.7.2002, p. 26).
