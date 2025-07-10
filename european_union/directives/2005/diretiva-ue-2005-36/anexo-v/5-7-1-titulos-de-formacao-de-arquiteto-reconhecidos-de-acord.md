@@ -206,7 +206,7 @@
 | 6. Degree of Bachelor of Architecture (Honours) (B.Arch. (Hons) WIT) | 6. Waterford Institute of Technology | 2005/2006 |  |  |
 | 7. Master of Architecture (M.Arch) | 7. University College Cork and the Cork Institute of Technology through the Cork Centre for Architectural Education |  | 2006/2007 |  |
 | 8. Master of Architecture (March) | 8. University College Dublin | 2007/2008 |  |  |
-| Italia [(^1^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0255) | Laurea in architettura | — Università di Camerino | Diploma di abilitazione all’esercizio indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione (ora Ministero dell’istruzione, dell’università e della ricerca) dopo che il candidato ha sostenuto con esito positivo l’esame di Stato davanti ad una commissione competente | 1988/1989 |
+| Italia [(^1^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0255) | Laurea in architettura | — Università di Camerino | Diploma di abilitazione all’esercizio indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione (ora Ministero dell’istruzione, dell’università e della ricerca) dopo che il candidato ha sostenuto con esito positivo l’esame di Stato davanti ad una commissione competente | 1988/1989 |
 |  | Laurea in ingegneria edile — architettura | — Università di Catania — Sede di Siracusa |  |  |
 | — Università di Chieti |  |  |  |  |
 | — Università di Ferrara |  |  |  |  |
@@ -322,8 +322,8 @@
 | — Università degli Studi di Sassari | 2010/2011 |  |  |  |
 | — Università degli Studi della Basilicata |  |  |  |  |
 | — Università degli Studi di Genova — Università di Bologna | 2014/2015 2021/2022 |  |  |  |
-| Laurea specialistica in architettura -progettazione architettonica e urbana [(^13^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0267) | Facoltà “Ludovico Quaroni” dell’Università degli Studi “La Sapienza” di Roma | 2000/2001 |  |  |
-| Laurea Magistrale in architettura -progettazione architettonica e urbana [(^13^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0267) | Facoltà “Ludovico Quaroni” dell’Università degli Studi “La Sapienza” di Roma | 2004/2005 |  |  |
+| Laurea specialistica in architettura -progettazione architettonica e urbana [(^13^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0267) | Facoltà “Ludovico Quaroni” dell’Università degli Studi “La Sapienza” di Roma | 2000/2001 |  |  |
+| Laurea Magistrale in architettura -progettazione architettonica e urbana [(^13^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0267) | Facoltà “Ludovico Quaroni” dell’Università degli Studi “La Sapienza” di Roma | 2004/2005 |  |  |
 | Laurea Specialistica in Architettura (Progettazione Urbana) | Università di Roma Tre | 2001/2002 |  |  |
 | Laurea Magistrale in Architettura (Progettazione Urbana) | Università di Roma Tre | 2004/2005 |  |  |
 | Laurea Specialistica in Architettura (Progettazione urbana e territoriale) | Politecnico di Torino | 2002/2003 |  |  |
@@ -339,26 +339,26 @@
 | Laurea Specialista in Architettura (costruzione) | Politecnico di Torino | 2002/2003 |  |  |
 | Laurea Specialistica in Architettura (Restauro e Valorizzazione) | Politecnico di Torino | 2005/2006 |  |  |
 | Laurea Specialistica in Architettura (Ambiente e Paesaggio) | Politecnico di Torino | 2005/2006 |  |  |
-| Laurea Specialistica in Architettura (Nuove Qualità delle Costruzioni e dei Contesti) | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0256) | 2007/2008 |  |  |
-| Laurea Magistrale in Architettura e Ingegneria Edile | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0256) | 2009/2010 |  |  |
-| Laurea Magistrale in Architettura e Progetto dell’Ambiente Urbano | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0256) | 2009/2010 |  |  |
-| Laurea Magistrale in Architettura — Progettazione degli Interni e per l’Autonomia | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0256) | 2011/2012 |  |  |
-| Laurea Specialistica Progettazione delle Scenografie, degli allestimenti e delle Architetture di Interno [(^3^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0257) | Università degli Studi di Roma “La Sapienza” | 2002/2003 |  |  |
-| Laurea Specialistica Architettura e Restauro [(^4^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0258) |  |  |  |  |
-| Laurea Specialistica Architettura e Progettazione Urbana [(^5^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0259) |  |  |  |  |
-| Laurea Specialistica Architettura, Progettazione Strutturale e Riabilitazione [(^6^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0260) |  |  |  |  |
-| Laurea Specialistica Architettura, Progettazione Strutturale e Riabilitazione [(^7^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0261) | 2005/2006 |  |  |  |
-| Laurea Specialistica Restauro dell’Architettura [(^8^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0262) |  |  |  |  |
-| Laurea Specialistica Architettura — Restauro dell’Architettura [(^9^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0263) | 2005/2006 |  |  |  |
+| Laurea Specialistica in Architettura (Nuove Qualità delle Costruzioni e dei Contesti) | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0256) | 2007/2008 |  |  |
+| Laurea Magistrale in Architettura e Ingegneria Edile | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0256) | 2009/2010 |  |  |
+| Laurea Magistrale in Architettura e Progetto dell’Ambiente Urbano | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0256) | 2009/2010 |  |  |
+| Laurea Magistrale in Architettura — Progettazione degli Interni e per l’Autonomia | Università degli Studi della Campania “Luigi Vanvitelli” (Seconda Università degli Studi di Napoli) [(^2^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0256) | 2011/2012 |  |  |
+| Laurea Specialistica Progettazione delle Scenografie, degli allestimenti e delle Architetture di Interno [(^3^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0257) | Università degli Studi di Roma “La Sapienza” | 2002/2003 |  |  |
+| Laurea Specialistica Architettura e Restauro [(^4^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0258) |  |  |  |  |
+| Laurea Specialistica Architettura e Progettazione Urbana [(^5^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0259) |  |  |  |  |
+| Laurea Specialistica Architettura, Progettazione Strutturale e Riabilitazione [(^6^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0260) |  |  |  |  |
+| Laurea Specialistica Architettura, Progettazione Strutturale e Riabilitazione [(^7^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0261) | 2005/2006 |  |  |  |
+| Laurea Specialistica Restauro dell’Architettura [(^8^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0262) |  |  |  |  |
+| Laurea Specialistica Architettura — Restauro dell’Architettura [(^9^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0263) | 2005/2006 |  |  |  |
 | Laurea Magistrale in Architettura — Progettazione architettonica | Università degli Studi di Napoli “Federico II” | 2004/2005 |  |  |
 |  | — Politecnico di Torino | 2013/2014 |  |  |
 | Laurea Magistrale in Architettura e Città, Valutazione e progetto | Università degli Studi di Napoli “Federico II” | 2004/2005 |  |  |
 | Laurea Specialistica in Architettura e Città, Valutazione e progetto | Università degli Studi di Napoli “Federico II” |  | 2007/2008 |  |
 | Laurea Magistrale in Architettura — Arredamento e Progetto | Università degli Studi di Napoli “Federico II” | 2008/2009 |  |  |
 | Laurea Magistrale in Architettura Manutenzione e Gestione | Università degli Studi di Napoli “Federico II” | 2008/2009 |  |  |
-| Laurea Magistrale Architettura — Interni e Allestimenti [(^10^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0264) | Università degli Studi di Roma “La Sapienza” | 2009/2010 |  |  |
-| Laurea Magistrale Architettura — Restauro dell’Architettura [(^11^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0265) |  |  |  |  |
-| Laurea Magistrale Architettura — Costruzione [(^12^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0266) |  |  |  |  |
+| Laurea Magistrale Architettura — Interni e Allestimenti [(^10^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0264) | Università degli Studi di Roma “La Sapienza” | 2009/2010 |  |  |
+| Laurea Magistrale Architettura — Restauro dell’Architettura [(^11^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0265) |  |  |  |  |
+| Laurea Magistrale Architettura — Costruzione [(^12^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0266) |  |  |  |  |
 | Laurea Magistrale in Architettura Costruzione Città | Politecnico di Torino | 2010/2011 |  |  |
 | Laurea Magistrale in Architettura per il Progetto Sostenibile | Politecnico di Torino | 2010/2011 |  |  |
 | Laurea Magistrale in Architettura per il Restauro e la Valorizzazione del Patrimonio | Politecnico di Torino | 2010/2011 |  |  |
@@ -444,7 +444,7 @@
 | — Politechnika Poznańska | 2007/2008 |  |  |  |
 | — Uniwersytet Zielonogórski | 2008/2009 |  |  |  |
 | — Politechnika Rzeszowska |  |  |  |  |
-| — Sopocka Szkoła Wyższa [(^16^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0270) | 2015/2016 |  |  |  |
+| — Sopocka Szkoła Wyższa [(^16^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0270) | 2015/2016 |  |  |  |
 |  | — Sopocka Akademia Nauk Stosowanych | 2021/2022 |  |  |
 |  | dyplom studiów wyższych potwierdzający uzyskanie tytułu zawodowego magistra inżyniera architekta | Politechnika Świętokrzyska |  | 2012/2013 |
 | Portugal | Carta de curso de licenciatura em Arquitectura | — Faculdade de Arquitectura da Universidade técnica de Lisboa | Certificado de cumprimento dos pré-requisitos de qualificação para inscrição na Ordem dos Arquitectos, emitido pela competente Ordem dos Arquitectos | 1988/1989 |
@@ -486,7 +486,7 @@
 |  |  | — Universitatea “Politehnică” din Timișoara |  | 2011/2012 |
 | — Universitatea Tehnică din Cluj-Napoca | 2010/2011 |  |  |  |
 | — Universitatea Tehnică “Gheorghe Asachi” din Iași | 2007/2008 |  |  |  |
-| Diploma de licență [(^15^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0269) | — Universitatea Spiru Haret — Facultatea de Arhitectură — Universitatea de arhitectură și urbanism “ION MINCU” — Universitatea “Politehnică” din Timișoara — Universitatea Tehnică din Cluj-Napoca — Universitatea Tehnică “Gheorghe Asachi” din Iași — Universitatea Spiru Haret — Facultatea de Arhitectură |  | 2009/2010 2011/2012 2011/2012 |  |
+| Diploma de licență [(^15^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0269) | — Universitatea Spiru Haret — Facultatea de Arhitectură — Universitatea de arhitectură și urbanism “ION MINCU” — Universitatea “Politehnică” din Timișoara — Universitatea Tehnică din Cluj-Napoca — Universitatea Tehnică “Gheorghe Asachi” din Iași — Universitatea Spiru Haret — Facultatea de Arhitectură |  | 2009/2010 2011/2012 2011/2012 |  |
 | Diploma de licență și master | — Universitatea de arhitectură și urbanism “ION MINCU” |  | 2011/2012 |  |
 |  | — Universitatea “Politehnică” din Timișoara |  |  |  |
 | — Universitatea Tehnică din Cluj-Napoca |  |  |  |  |
@@ -510,19 +510,19 @@
 |  |  | — Kungliga Tekniska Högskolan |  |  |
 | — Lunds Universitet |  |  |  |  |
 | — Umeå universitet | 2009/2010 |  |  |  |
-| United Kingdom | 1. Diplomas in architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 1. — Universities | Certificate of architectural education, issued by the Architects Registration Board. The diploma and degree courses in architecture of the universities, schools and colleges of art should have met the requisite threshold standards as laid down in Article 46 of this Directive and in Criteria for validation published by the Validation Panel of the Royal Institute of British Architects and the Architects Registration Board. EU nationals who possess the Royal Institute of British Architects Part I and Part II certificates, which are recognised by ARB as the competent authority, are eligible. Also EU nationals who do not possess the ARB-recognised Part I and Part II certificates will be eligible for the Certificate of Architectural Education if they can satisfy the Board that their standard and length of education has met the requisite threshold standards of Article 46 of this Directive and of the Criteria for validation. An Architects Registration Board Part 3 Certificate of Architectural Education | 1988/1989 |
+| United Kingdom | 1. Diplomas in architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 1. — Universities | Certificate of architectural education, issued by the Architects Registration Board. The diploma and degree courses in architecture of the universities, schools and colleges of art should have met the requisite threshold standards as laid down in Article 46 of this Directive and in Criteria for validation published by the Validation Panel of the Royal Institute of British Architects and the Architects Registration Board. EU nationals who possess the Royal Institute of British Architects Part I and Part II certificates, which are recognised by ARB as the competent authority, are eligible. Also EU nationals who do not possess the ARB-recognised Part I and Part II certificates will be eligible for the Certificate of Architectural Education if they can satisfy the Board that their standard and length of education has met the requisite threshold standards of Article 46 of this Directive and of the Criteria for validation. An Architects Registration Board Part 3 Certificate of Architectural Education | 1988/1989 |
 | — Colleges of Art |  |  |  |  |
 | — Schools of Art |  |  |  |  |
 | — Cardiff University | 2006/2007 |  |  |  |
 | — University for the Creative Arts | 2008/2009 |  |  |  |
 | — Birmingham City University | 2008/2009 |  |  |  |
 | — University of Nottingham | 2008/2009 |  |  |  |
-| 2. Degrees in architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 2. Universities | 1988/1989 |  |  |
-| 3. Final examination [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 3. Architectural Association |  |  |  |
-| — Final Examination (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | — Architectural Association | 2011/2012 |  |  |
-| 4. Examination in architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 4. Royal College of Art |  |  |  |
-| 5. Examination Part II [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 5. Royal Institute of British Architects |  |  |  |
-| 6. Master of Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 6. — University of Liverpool | 2006/2007 |  |  |
+| 2. Degrees in architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 2. Universities | 1988/1989 |  |  |
+| 3. Final examination [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 3. Architectural Association |  |  |  |
+| — Final Examination (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | — Architectural Association | 2011/2012 |  |  |
+| 4. Examination in architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 4. Royal College of Art |  |  |  |
+| 5. Examination Part II [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 5. Royal Institute of British Architects |  |  |  |
+| 6. Master of Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 6. — University of Liverpool | 2006/2007 |  |  |
 | — Cardiff University | 2006/2007 |  |  |  |
 | — University of Plymouth | 2007/2008 |  |  |  |
 | — Queens University, Belfast | 2009/2010 |  |  |  |
@@ -538,42 +538,42 @@
 | — University of Westminster | 2011/2012 |  |  |  |
 | — University for the Creative Arts | 2013/2014 |  |  |  |
 | — University of Central Lancashire — Coventry University | 2014/2015 2017/2018 |  |  |  |
-| 7. Graduate Diploma in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 7. University College London | 2006/2007 |  |  |
-| 8. Professional Diploma in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 8. University of East London | 2007/2008 |  |  |
+| 7. Graduate Diploma in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 7. University College London | 2006/2007 |  |  |
+| 8. Professional Diploma in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 8. University of East London | 2007/2008 |  |  |
 |  | — Northumbria University | 2008/2009 |  |  |
-| 9. Graduate Diploma in Architecture/MArch Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 9. University College London | 2008/2009 |  |  |
-| 10. Postgraduate Diploma in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 10. — Leeds Metropolitan University | 2007/2008 |  |  |
+| 9. Graduate Diploma in Architecture/MArch Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 9. University College London | 2008/2009 |  |  |
+| 10. Postgraduate Diploma in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 10. — Leeds Metropolitan University | 2007/2008 |  |  |
 | — University of Edinburgh | 2008/2009 |  |  |  |
 |  | — Sheffield Hallam University | 2009/2010 |  |  |
-| 11. MArch Architecture (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 11. — University College London | 2011/2012 |  |  |
+| 11. MArch Architecture (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 11. — University College London | 2011/2012 |  |  |
 |  | — University of Nottingham | 2013/2014 |  |  |
 |  | — University of East London | 2013/2014 |  |  |
-| 12. Master of Architecture (MArch) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 12. Birmingham City University | 2010/2011 |  |  |
+| 12. Master of Architecture (MArch) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 12. Birmingham City University | 2010/2011 |  |  |
 |  | — Arts University Bournemouth | 2011/2012 |  |  |
 |  | — Leeds Metropolitan University — Leeds Beckett University (until 2014 Leeds Metropolitan University) — University of Brighton | 2011/2012 2014/2015 2015/2016 |  |  |
-| 13. Postgraduate Diploma in Architecture and Architectural Conservation [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 13. University of Edinburgh | 2008/2009 |  |  |
-| 14. Postgraduate Diploma in Architecture and Urban Design [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 14. University of Edinburgh | 2008/2009 |  |  |
-| 15. MPhil in Environmental Design in Architecture (Option B) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 15. University of Cambridge | 2009/2010 |  |  |
-| — MPhil in Architecture and Urban Design [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | — University of Cambridge | 2013/2014 |  |  |
-| 16. Professional Diploma in Architecture: Advanced Environmental and Energy Studies [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 16. University of East London/Centre for Alternative Technology | 2008/2009 |  |  |
-| 17. MArchD in Applied Design in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 17. Oxford Brookes University | 2011/2012 |  |  |
-| 18. M’Arch [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 18. University of Portsmouth | 2011/2012 |  |  |
-| 19. Master of Architecture (International) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 19. University of Huddersfield | 2012/2013 |  |  |
-| 20. Master of Architecture with Honours [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 20. University of Liverpool | 2013/2014 |  |  |
-| 21. MArch (Architecture) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 21. Kingston University | 2013/2014 |  |  |
-|  | 22. The degree of Master of Architecture in the College of Humanities and Social Science [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 22. University of Edinburgh/Edinburgh School of Architecture and Landscape Architecture |  | 2012/2013 |
-|  | 23. MArch Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 23. University of the Arts London is the awarding body and the MArch Architecture is offered by Central Saint Martins |  | 2015/2016 |
-|  | 24. MArch: Master of Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 24. London South Bank University |  | 2015/2016 |
-|  | 25. Master of Architecture with Urban Planning [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 25. University of Dundee |  | 2015/2016 |
-|  | 26. MArch Architecture: Collaborative Practice [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 26. University of Sheffield |  | 2015/2016 |
-|  | 27. Master of Architecture M.Arch [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 27. Hull School of Art and Design (Open University) |  | 2015/2016 |
-|  | 28. Professional diploma in Designing Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 28. London Metropolitan University (qualification offered by the London School of Architecture) |  | 2016/2017 |
-|  | 29. Master of Architecture in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 29. De Montfort University |  | 2011/2012 |
-|  | 30. Master of Architecture, in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 30. Liverpool John Moores University |  | 2011/2012 |
-|  | 31. Master of Architecture (MArch) in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 31. Nottingham Trent University |  | 2012/2013 |
-|  | 32. M.Arch in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 32. Sheffield Hallam University |  | 2013/2014 |
-|  | 33. MArch Architecture Part 2 [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 33. University of Greenwich |  | 2013/2014 |
-|  | 34. Master of Architecture (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 34. Arts University Bournemouth |  | 2013/2014 |
-|  | 35. MArch Architecture with Collaborative Practice Research (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 35. University of Nottingham |  | 2017/2018 |
-|  | 36. MArch Sustainable Architecture [(^14^)](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0268) | 36. The University of East London (qualification offered by the Centre for Alternative Technology) |  | 2017/2018 |
+| 13. Postgraduate Diploma in Architecture and Architectural Conservation [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 13. University of Edinburgh | 2008/2009 |  |  |
+| 14. Postgraduate Diploma in Architecture and Urban Design [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 14. University of Edinburgh | 2008/2009 |  |  |
+| 15. MPhil in Environmental Design in Architecture (Option B) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 15. University of Cambridge | 2009/2010 |  |  |
+| — MPhil in Architecture and Urban Design [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | — University of Cambridge | 2013/2014 |  |  |
+| 16. Professional Diploma in Architecture: Advanced Environmental and Energy Studies [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 16. University of East London/Centre for Alternative Technology | 2008/2009 |  |  |
+| 17. MArchD in Applied Design in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 17. Oxford Brookes University | 2011/2012 |  |  |
+| 18. M’Arch [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 18. University of Portsmouth | 2011/2012 |  |  |
+| 19. Master of Architecture (International) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 19. University of Huddersfield | 2012/2013 |  |  |
+| 20. Master of Architecture with Honours [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 20. University of Liverpool | 2013/2014 |  |  |
+| 21. MArch (Architecture) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 21. Kingston University | 2013/2014 |  |  |
+|  | 22. The degree of Master of Architecture in the College of Humanities and Social Science [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 22. University of Edinburgh/Edinburgh School of Architecture and Landscape Architecture |  | 2012/2013 |
+|  | 23. MArch Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 23. University of the Arts London is the awarding body and the MArch Architecture is offered by Central Saint Martins |  | 2015/2016 |
+|  | 24. MArch: Master of Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 24. London South Bank University |  | 2015/2016 |
+|  | 25. Master of Architecture with Urban Planning [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 25. University of Dundee |  | 2015/2016 |
+|  | 26. MArch Architecture: Collaborative Practice [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 26. University of Sheffield |  | 2015/2016 |
+|  | 27. Master of Architecture M.Arch [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 27. Hull School of Art and Design (Open University) |  | 2015/2016 |
+|  | 28. Professional diploma in Designing Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 28. London Metropolitan University (qualification offered by the London School of Architecture) |  | 2016/2017 |
+|  | 29. Master of Architecture in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 29. De Montfort University |  | 2011/2012 |
+|  | 30. Master of Architecture, in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 30. Liverpool John Moores University |  | 2011/2012 |
+|  | 31. Master of Architecture (MArch) in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 31. Nottingham Trent University |  | 2012/2013 |
+|  | 32. M.Arch in Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 32. Sheffield Hallam University |  | 2013/2014 |
+|  | 33. MArch Architecture Part 2 [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 33. University of Greenwich |  | 2013/2014 |
+|  | 34. Master of Architecture (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 34. Arts University Bournemouth |  | 2013/2014 |
+|  | 35. MArch Architecture with Collaborative Practice Research (ARB/RIBA Part 2) [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 35. University of Nottingham |  | 2017/2018 |
+|  | 36. MArch Sustainable Architecture [(^14^)](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0268) | 36. The University of East London (qualification offered by the Centre for Alternative Technology) |  | 2017/2018 |
 | (^1^) As duas denominações “Università degli studi di (nome da cidade)” e “Università di (nome da cidade)” são termos equivalentes que identificam a mesma universidade. (^2^) Desde outubro de 2016, a denominação é “Università degli Studi della Campania ‘Luigi Vanvitelli’”. (^3^) Até 2008/2009. (^4^) Até 2003/2004. (^5^) Até 2003/2004. (^6^) Até 2004/2005. (^7^) Até 2008/2009. (^8^) Até 2004/2005. (^9^) Até 2008/2009. (^10^) Até 2009/2010. (^11^) (11) Até 2009/2010. (^12^) Até 2009/2010. (^13^) (13) Até 2009/2010. (^14^) Emitido antes de 1.1.2021. (^15^) O título de formação com a denominação “Diploma de licență” foi emitido apenas para a promoção de 2017. (^16^) Até 28.2.2022. |  |  |  |  |

@@ -324,7 +324,7 @@
 
 ### V.4. VETERINÁRIO
 
-[5.4.1. Programa de estudos para os veterinários](anexo-v/5-4-1-programa-de-estudos-para-os-veterinarios.md)
+[5.4.1 Programa de estudos para os veterinários](anexo-v/5-4-1-programa-de-estudos-para-os-veterinarios.md)
 
 [5.4.2. Evidence of formal qualifications of veterinary surgeons](anexo-v/5-4-2-evidence-of-formal-qualifications-of-veterinary-surgeo.md)
 
@@ -360,28 +360,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 281 de 23.11.1995, p. 31.
+> ([^1^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 201 de 31.7.2002, p. 37.
+> ([^2^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 201 de 31.7.2002, p. 37.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 8 de 12.1.2001, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
+> ([^4^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2013/55/UE do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, que altera a Diretiva 2005/36/CE relativa ao reconhecimento das qualificações profissionais e o Regulamento (UE) n.º 1024/2012 relativo à cooperação administrativa através do Sistema de Informação do Mercado Interno («Regulamento IMI») (JO L 354 de 28.12.2013, p. 132).
+> ([^5^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2013/55/UE do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, que altera a Diretiva 2005/36/CE relativa ao reconhecimento das qualificações profissionais e o Regulamento (UE) n.º 1024/2012 relativo à cooperação administrativa através do Sistema de Informação do Mercado Interno («Regulamento IMI») (JO L 354 de 28.12.2013, p. 132).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO C 111 de 6.5.2008, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO C 111 de 6.5.2008, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 376 de 27.12.2006, p. 36.
+> ([^7^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 376 de 27.12.2006, p. 36.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 13 de 19.1.2000, p. 12.
+> ([^8^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 274 de 20.10.2009, p. 36.
+> ([^9^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 274 de 20.10.2009, p. 36.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 53 de 26.2.2011, p. 66.
+> ([^10^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 53 de 26.2.2011, p. 66.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 79 de 20.3.2007, p. 38.
+> ([^11^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 79 de 20.3.2007, p. 38.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Os nacionais da Irlanda são também membros das seguintes associações ou organizações do Reino Unido:
+> ([^12^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Os nacionais da Irlanda são também membros das seguintes associações ou organizações do Reino Unido:
 
-> ([^13^](http://publications.europa.eu/resource/cellar/2750e5f8-32e4-11ef-b441-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Somente para efeitos da actividade de verificação de contas.
+> ([^13^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Somente para efeitos da actividade de verificação de contas.

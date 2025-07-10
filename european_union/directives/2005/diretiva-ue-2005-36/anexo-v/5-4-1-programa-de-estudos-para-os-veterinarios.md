@@ -1,8 +1,8 @@
-### 5.4.1. Programa de estudos para os veterinários
+#### 5.4.1 Programa de estudos para os veterinários
 
-O programa de estudos para obtenção do título de veterinário inclui, pelo menos, as disciplinas a seguir indicadas.
+O programa de estudos para obtenção do título de formação em medicina veterinária inclui, pelo menos, as disciplinas a seguir indicadas.
 
-O ensino de uma ou várias dessas disciplinas pode ser efectuado no âmbito de outras disciplinas ou em ligação com elas.
+O ensino de uma ou várias dessas disciplinas pode ser efetuado no âmbito de outras disciplinas ou em ligação com elas.
 
 A. Disciplinas de base
 
@@ -10,11 +10,11 @@ A. Disciplinas de base
 
 — Química
 
-— Biologia animal
+— Biologia animal e celular
 
 — Biologia vegetal
 
-— Matemáticas aplicadas às ciências biológicas
+— Biomatemática
 
 B. Disciplinas específicas
 
@@ -26,11 +26,9 @@ a. Ciências fundamentais:
 
 — Bioquímica
 
-— Genética
+— Genética e genética molecular
 
-— Farmacologia
-
-— Farmácia
+— Farmácia, farmacologia e farmacoterapia (incluindo resistência aos antimicrobianos)
 
 — Toxicologia
 
@@ -56,42 +54,42 @@ b. Ciências clínicas:
 
 — Medicina preventiva
 
-— Radiologia
+— Imagiologia
 
 — Reprodução e problemas da reprodução
 
 — Polícia sanitária
 
-— Medicina legal e legislação veterinária
+— Medicina legal veterinária e legislação veterinária
 
 — Terapêutica
 
 — Propedêutica
 
-c. Produção animal
+c. Produção animal:
 
 — Produção animal
 
-— Nutrição
+— Nutrição animal
 
 — Agronomia
 
-— Economia rural
+— Economia agrária
 
-— Criação e saúde dos animais
+— Pecuária e gestão da saúde dos efetivos
 
 — Higiene veterinária
 
-— Etologia e protecção animal
+— Etologia, bem-estar e proteção animal
 
-d. Higiene alimentar
+d. Higiene dos alimentos:
 
-— Inspecção e controlo dos géneros alimentícios animais ou de origem animal
+— Inspeção e controlo dos alimentos para animais ou dos alimentos de origem animal para consumo humano
 
-— Higiene e tecnologia alimentares
+— Higiene, tecnologia e microbiologia alimentares
 
-— Trabalhos práticos (incluindo os trabalhos práticos nos locais de abate e de tratamento dos géneros alimentícios)
+— Trabalho prático (incluindo trabalho prático nos locais de abate e de transformação dos géneros alimentícios)
 
-A formação prática pode revestir a forma de um estágio, desde que este se faça a tempo inteiro sob a orientação directa da autoridade ou do organismo competentes e que não exceda seis meses num período global de formação de cinco anos de estudos.
+A formação prática pode ter a forma de um estágio, desde que este se faça a tempo inteiro sob a orientação direta da autoridade ou do organismo competentes e que não exceda seis meses num período global de formação de cinco anos de estudos.
 
 A repartição do ensino teórico e prático entre os diferentes grupos de disciplinas deve ser ponderada e coordenada de forma a que os conhecimentos e a experiência possam ser adquiridos de modo adequado para permitir que o veterinário cumpra o conjunto das suas tarefas.

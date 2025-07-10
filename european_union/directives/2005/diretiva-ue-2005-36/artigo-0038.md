@@ -8,16 +8,24 @@ As alterações referidas no segundo parágrafo não devem implicar a alteraçã
 
 2. A admissão à formação de veterinário pressupõe a posse de um diploma ou certificado que faculte o acesso aos estudos em causa em estabelecimentos universitários ou em institutos superiores de um Estado-Membro que tenham um nível reconhecido como equivalente no que diz respeito a esses estudos.
 
-3. A formação de veterinário garante que o profissional em questão adquiriu os conhecimentos e as aptidões seguintes:
+3.
 
-a) Conhecimentos suficientes das ciências em que assentam as atividades de veterinário e da legislação da União relativa a esta atividade;
+A formação de veterinário garante que o profissional em questão adquiriu os conhecimentos e as aptidões seguintes:
 
-b) Conhecimentos suficientes da estrutura, das funções, do comportamento e das necessidades fisiológicas dos animais, bem como as aptidões e competências necessárias para a sua criação, alimentação, bem-estar, reprodução e higiene em geral;
+a) Conhecimento das ciências em que se baseiam as atividades de veterinário, bem como da legislação da UE relativa a essas atividades;
 
-c) As aptidões e competências clínicas, epidemiológicas e analíticas necessárias para a prevenção, o diagnóstico e o tratamento das doenças dos animais, incluindo anestesia, cirurgia assética e morte indolor, quer individualmente quer em grupo, incluindo conhecimentos específicos sobre as doenças que podem ser transmitidas aos seres humanos;
+b) Conhecimentos adequados da estrutura, das funções, do comportamento e das necessidades fisiológicas dos animais, bem como as aptidões e competências necessárias para a sua criação, alimentação, bem-estar, reprodução e higiene em geral;
 
-d) Conhecimentos, aptidões e competências suficientes para exercer a medicina preventiva, incluindo competências em matéria de tratamento de pedidos e certificação;
+c) As aptidões e competências clínicas, epidemiológicas e analíticas necessárias para a prevenção, o diagnóstico e o tratamento das doenças dos animais, bem como para a avaliação e controlo da dor, a realização de cirurgia assética em condições de segurança, a sedação, a anestesia e a eutanásia, quer individualmente quer em grupo, incluindo conhecimentos específicos sobre as doenças que podem ser transmitidas aos seres humanos;
 
-e) Conhecimentos suficientes sobre a higiene e tecnologia envolvidas na produção, fabrico e colocação no mercado dos produtos alimentares animais ou de origem animal destinados ao consumo humano, incluindo as aptidões e competências necessárias para a compreensão e explicação das boas práticas neste domínio;
+d) Conhecimentos, aptidões e competências adequados para exercer medicina preventiva, incluindo competências em matéria de biossegurança, tratamento de pedidos e certificação;
 
-f) Os conhecimentos, aptidões e competências necessários para a utilização responsável e razoável dos medicamentos veterinários com vista a tratar os animais e a garantir a segurança da cadeia alimentar e a proteção do ambiente.
+e) Conhecimentos adequados sobre a higiene e tecnologia envolvidas na produção, fabrico e colocação em circulação de alimentos para animais ou de alimentos de origem animal destinados ao consumo humano, incluindo as aptidões e competências necessárias para a compreensão e explicação das boas práticas neste domínio;
+
+f) Os conhecimentos, aptidões e competências necessários para a utilização responsável e razoável dos medicamentos veterinários de modo a tratar os animais, bem como a garantir a segurança da cadeia alimentar e a proteção do ambiente;
+
+g) Conhecimento e compreensão adequados do conceito «Uma Só Saúde», incluindo aptidões e competências para a sua aplicação e integração no domínio da saúde pública veterinária;
+
+h) Conhecimentos da organização e gestão inerentes a uma atividade empresarial veterinária, incluindo gestão de clínicas e economia aplicada à saúde animal; Conhecimentos, aptidões e competências adequados em matéria de interação interpessoal e interprofissional, comunicação, trabalho em equipa e colaboração multidisciplinar;
+
+i) Conhecimentos adequados de gestão de dados, tecnologias da informação e tecnologias digitais, bem como as aptidões e competências necessárias para a sua aplicação prática no domínio da veterinária.
