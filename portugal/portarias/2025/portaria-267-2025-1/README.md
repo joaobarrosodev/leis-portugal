@@ -1,0 +1,16 @@
+# Portaria n.º 267/2025/1
+
+Estabelece o regime de aplicação dos apoios a conceder ao abrigo dos artigos 73.º e 74.º do Regulamento (UE) 2021/2015,
+
+- Identificador: `pt:dre:924672852:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2025-924789594)
+- Registo no leis-portugal: `data/portugal/portarias/2025/portaria-267-2025-1.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2025-07-14 | Portaria n.º 267/2025/1 |
