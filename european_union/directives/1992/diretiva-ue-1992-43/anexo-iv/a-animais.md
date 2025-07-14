@@ -1,30 +1,16 @@
-#### VERTEBRADOS
-
-Erinaceidae
+#### a) ANIMAIS
 
 *Erinaceus algirus*
-
-Soricidae
 
 *Crocidura canariensis*
 
 *Crocidura sicula*
 
-Talpidae
-
 *Galemys pyrenaicus*
-
-Todas as espécies
-
-Pteropodidae
 
 *Rousettus aegyptiacus*
 
-Gliridae
-
-Todas as espécies excepto *Glis glis* e *Eliomys quercinus*
-
-Sciuridae
+Todas as espécies exceto *Glis glis* e *Eliomys quercinus*
 
 *Marmota marmota latirostris*
 
@@ -36,17 +22,13 @@ Sciuridae
 
 *Sciurus anomalus*
 
-Castoridae
+*Castor fiber* (exceto as populações estónias, letãs, lituanas, polacas, finlandesas e suecas)
 
-*Castor fiber* (excepto as populações estónias, letãs, lituanas, polacas, finlandesas e suecas)
-
-Cricetidae
-
-*Cricetus cricetus* (excepto as populações húngaras)
+*Cricetus cricetus* (exceto as populações húngaras)
 
 *Mesocricetus newtoni*
 
-Microtidae
+*Dinaromys bogdanovi*
 
 *Microtus cabrerae*
 
@@ -56,27 +38,17 @@ Microtidae
 
 *Microtus tatricus*
 
-Zapodidae
-
 *Sicista betulina*
 
 *Sicista subtilis*
 
-Hystricidae
-
 *Hystrix cristata*
-
-Canidae
 
 *Alopex lagopus*
 
-*Canis lupus* (excepto as populações gregas a norte do paralelo 39; as populações estónias e as populações espanholas a norte do Douro; as populações búlgaras, letãs, lituanas, polacas, eslovacas e as populações finlandesas no interior da área de exploração da rena, tal como definida no n.º 2 da Lei finlandesa n.º 848/90, de 14 de Setembro de 1990, relativa à exploração da rena)
-
-Ursidae
+*Canis lupus* (exceto as populações gregas a norte do paralelo 39; as populações estónias; as populações espanholas a norte do Douro; as populações búlgaras, letãs, lituanas, polacas, eslovacas e as populações finlandesas no interior da área de exploração da rena, tal como definido no n.º 2 da Lei finlandesa n.º 848/90, de 14 de setembro de 1990, relativa à exploração da rena)
 
 *Ursus arctos*
-
-Mustelidae
 
 *Lutra lutra*
 
@@ -86,25 +58,17 @@ Mustelidae
 
 *Vormela peregusna*
 
-Felidae
-
 *Felis silvestris*
 
-*Lynx lynx* (excepto as populações estónias)
+*Lynx lynx* (exceto a população da Estónia)
 
 *Lynx pardinus*
-
-Phocidae
 
 *Monachus monachus*
 
 *Phoca hispida saimensis*
 
-Cervidae
-
 *Cervus elaphus corsicanus*
-
-Bovidae
 
 *Bison bonasus*
 
@@ -112,7 +76,7 @@ Bovidae
 
 *Capra pyrenaica pyrenaica*
 
-*Ovis gmelini musimon (Ovis ammon musimon)* (populações naturais — Córsega e Sardenha)
+*Ovis gmelini musimon (Ovis ammon musimon)* (populações naturais – Córsega e Sardenha)
 
 *Ovis orientalis ophion (Ovis gmelini ophion)*
 
@@ -122,17 +86,11 @@ Bovidae
 
 *Rupicapra rupicapra tatrica*
 
-Todas as espécies
-
-Testudinidae
-
 *Testudo graeca*
 
 *Testudo hermanni*
 
 *Testudo marginata*
-
-Cheloniidae
 
 *Caretta caretta*
 
@@ -142,19 +100,13 @@ Cheloniidae
 
 *Eretmochelys imbricata*
 
-Dermochelyidae
-
 *Dermochelys coriacea*
-
-Emydidae
 
 *Emys orbicularis*
 
 *Mauremys caspica*
 
 *Mauremys leprosa*
-
-Lacertidae
 
 *Algyroides fitzingeri*
 
@@ -163,6 +115,10 @@ Lacertidae
 *Algyroides moreoticus*
 
 *Algyroides nigropunctatus*
+
+*Dalmatolacerta oxycephala*
+
+*Dinarolacerta mosorensis*
 
 *Gallotia atlantica*
 
@@ -226,8 +182,6 @@ Lacertidae
 
 *Podarcis wagleriana*
 
-Scincidae
-
 *Ablepharus kitaibelii*
 
 *Chalcides bedriagai*
@@ -242,8 +196,6 @@ Scincidae
 
 *Ophiomorus punctatissimus*
 
-Gekkonidae
-
 *Cyrtopodion kotschyi*
 
 *Phyllodactylus europaeus*
@@ -256,19 +208,11 @@ Gekkonidae
 
 *Tarentola gomerensis*
 
-Agamidae
-
 *Stellio stellio*
-
-Chamaeleontidae
 
 *Chamaeleo chamaeleon*
 
-Anguidae
-
 *Ophisaurus apodus*
-
-Colubridae
 
 *Coluber caspius*
 
@@ -306,23 +250,17 @@ Colubridae
 
 *Telescopus falax*
 
-Viperidae
-
 *Vipera ammodytes*
 
 *Macrovipera schweizeri (Vipera lebetina schweizeri)*
 
-*Vipera seoanni* (excepto as populações espanholas)
+*Vipera seoanni* (exceto as populações espanholas)
 
 *Vipera ursinii*
 
 *Vipera xanthina*
 
-Boidae
-
 *Eryx jaculus*
-
-Salamandridae
 
 *Chioglossa lusitanica*
 
@@ -356,11 +294,7 @@ Salamandridae
 
 *Triturus vulgaris ampelensis*
 
-Proteidae
-
 *Proteus anguinus*
-
-Plethodontidae
 
 *Hydromantes (Speleomantes) ambrosii*
 
@@ -370,11 +304,9 @@ Plethodontidae
 
 *Hydromantes (Speleomantes) imperialis*
 
-*Hydromantes (Speleomantes) strinatii (Hydromantes (Speleomantes) italicus)*
+*Hydromantes (Speleomantes) strinatii [Hydromantes (Speleomantes) italicus]*
 
 *Hydromantes (Speleomantes) supramontis*
-
-Discoglossidae
 
 *Alytes cisternasii*
 
@@ -386,15 +318,13 @@ Discoglossidae
 
 *Bombina variegata*
 
-*Discoglossus galganoi* (incluindo *Discoglossus «jeanneae»*)
+*Discoglossus galganoi* (inclui *Discoglossus «jeanneae»*)
 
 *Discoglossus montalentii*
 
 *Discoglossus pictus*
 
 *Discoglossus sardus*
-
-Ranidae
 
 *Rana arvalis*
 
@@ -410,21 +340,15 @@ Ranidae
 
 *Rana lessonae*
 
-Pelobatidae
-
 *Pelobates cultripes*
 
 *Pelobates fuscus*
 
 *Pelobates syriacus*
 
-Bufonidae
-
 *Bufo calamita*
 
 *Bufo viridis*
-
-Hylidae
 
 *Hyla arborea*
 
@@ -432,30 +356,276 @@ Hylidae
 
 *Hyla sarda*
 
-Acipenseridae
-
 *Acipenser naccarii*
 
 *Acipenser sturio*
 
-Coregonidae
-
-*Coregonus oxyrhynchus* (populações anádromas em determinados sectores do mar do Norte, excepto as populações finlandesas)
-
-Cyprinidae
+*Coregonus oxyrhynchus* (populações anádromas em determinados setores do mar do Norte, exceto as populações finlandesas)
 
 *Anaecypris hispanica*
 
 *Phoxinus percnurus*
 
-Cyprinodontidae
-
 *Valencia hispanica*
-
-Percidae
 
 *Gymnocephalus baloni*
 
 *Romanichthys valsanicola*
 
 *Zingel asper*
+
+*Armadillidium ghardalamensis*
+
+*Bolbelasmus unicornis*
+
+*Buprestis splendens*
+
+*Carabus hampei*
+
+*Carabus hungaricus*
+
+*Carabus olympiae*
+
+*Carabus variolosus*
+
+*Carabus zawadszkii*
+
+*Cerambyx cerdo*
+
+*Cucujus cinnaberinus*
+
+*Dorcadion fulvum cervae*
+
+*Duvalius gebhardti*
+
+*Duvalius hungaricus*
+
+*Dytiscus latissimus*
+
+*Graphoderus bilineatus*
+
+*Leptodirus hochenwarti*
+
+*Pilemia tigrina*
+
+*Osmoderma eremita*
+
+*Phryganophilus ruficollis*
+
+*Probaticus subrugosus*
+
+*Propomacrus cypriacus*
+
+*Pseudogaurotina excellens*
+
+*Pseudoseriscius cameroni*
+
+*Pytho kolwensis*
+
+*Rosalia alpina*
+
+*Apatura metis*
+
+*Arytrura musculus*
+
+*Catopta thrips*
+
+*Chondrosoma fiduciarium*
+
+*Coenonympha hero*
+
+*Coenonympha oedippus*
+
+*Colias myrmidone*
+
+*Cucullia mixta*
+
+*Dioszeghyana schmidtii*
+
+*Erannis ankeraria*
+
+*Erebia calcaria*
+
+*Erebia christi*
+
+*Erebia sudetica*
+
+*Eriogaster catax*
+
+*Fabriciana elisa*
+
+*Glyphipterix loricatella*
+
+*Gortyna borelii lunata*
+
+*Hypodryas maturna*
+
+*Hyles hippophaes*
+
+*Leptidea morsei*
+
+*Lignyoptera fumidaria*
+
+*Lopinga achine*
+
+*Lycaena dispar*
+
+*Lycaena helle*
+
+*Maculinea arion*
+
+*Maculinea nausithous*
+
+*Maculinea teleius*
+
+*Melanargia arge*
+
+*Nymphalis vaualbum*
+
+*Papilio alexanor*
+
+*Papilio hospiton*
+
+*Parnassius apollo*
+
+*Parnassius mnemosyne*
+
+*Phyllometra culminaria*
+
+*Plebicula golgus*
+
+*Polymixis rufocincta isolata*
+
+*Polyommatus eroides*
+
+*Proserpinus proserpina*
+
+*Proterebia afra dalmata*
+
+*Pseudophilotes bavius*
+
+*Xylomoia strix*
+
+*Zerynthia polyxena*
+
+*Apteromantis aptera*
+
+*Aeshna viridis*
+
+*Cordulegaster heros*
+
+*Cordulegaster trinacriae*
+
+*Gomphus graslinii*
+
+*Leucorrhinia albifrons*
+
+*Leucorrhinia caudalis*
+
+*Leucorrhinia pectoralis*
+
+*Lindenia tetraphylla*
+
+*Macromia splendens*
+
+*Ophiogomphus cecilia*
+
+*Oxygastra curtisii*
+
+*Stylurus flavipes*
+
+*Sympecma braueri*
+
+*Baetica ustulata*
+
+*Brachytrupes megacephalus*
+
+*Isophya costata*
+
+*Isophya harzi*
+
+*Isophya stysi*
+
+*Myrmecophilus baronii*
+
+*Odontopodisma rubripes*
+
+*Paracaloptenus caloptenoides*
+
+*Pholidoptera transsylvanica*
+
+*Saga pedo*
+
+*Stenobothrus (Stenobothrodes) eurasius*
+
+*Macrothele calpeiana*
+
+*Anisus vorticulus*
+
+*Caseolus calculus*
+
+*Caseolus commixta*
+
+*Caseolus sphaerula*
+
+*Chilostoma banaticum*
+
+*Discula leacockiana*
+
+*Discula tabellata*
+
+*Discula testudinalis*
+
+*Discula turricula*
+
+*Discus defloratus*
+
+*Discus guerinianus*
+
+*Elona quimperiana*
+
+*Geomalacus maculosus*
+
+*Geomitra moniziana*
+
+*Gibbula nivosa*
+
+*Hygromia kovacsi*
+
+*Idiomela (Helix) subplicata*
+
+*Lampedusa imitatrix*
+
+*Lampedusa melitensis*
+
+*Leiostyla abbreviata*
+
+*Leiostyla cassida*
+
+*Leiostyla corneocostata*
+
+*Leiostyla gibba*
+
+*Leiostyla lamellosa*
+
+*Paladilhia hungarica*
+
+*Patella ferruginea*
+
+*Sadleriana pannonica*
+
+*Theodoxus prevostianus*
+
+*Theodoxus transversalis*
+
+*Lithophaga lithophaga*
+
+*Pinna nobilis*
+
+*Margaritifera auricularia*
+
+*Unio crassus*
+
+*Congeria kusceri*
+
+*Centrostephanus longispinus*

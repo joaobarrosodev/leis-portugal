@@ -1,999 +1,1175 @@
-### b) PLANTAS
+#### b) PLANTAS
 
-ASPLENIACEAE
+*Asplenium jahandiezii* (Litard.) Rouy
 
-Asplenium jahandiezii (Litard.) Rouy
+*Asplenium adulterinum* Milde
 
-Asplenium adulterinum Milde
+*Woodwardia radicans* (L.) Sm.
 
-BLECHNACEAE
+*Culcita macrocarpa* C. Presl
 
-Woodwardia radicans (L.) Sm.
+*Diplazium sibiricum* (Turcz. ex Kunze) Kurata
 
-DICKSONIACEAE
+** Dryopteris corleyi* Fraser-Jenk.
 
-Culcita macrocarpa C. Presl
+*Dryopteris fragans* (L.) Schott
 
-DRYOPTERIDACEAE
+*Trichomanes speciosum* Willd.
 
-Diplazium sibiricum (Turcz. ex Kunze) Kurata
+*Isoetes boryana* Durieu
 
-* Dryopteris corleyi Fraser-Jenk.
+*Isoetes malinverniana* Ces. & De Not.
 
-Dryopteris fragans (L.) Schott
+*Marsilea batardae* Launert
 
-HYMENOPHYLLACEAE
+*Marsilea quadrifolia* L.
 
-Trichomanes speciosum Willd.
+*Marsilea strigosa* Willd.
 
-ISOETACEAE
+*Botrychium simplex* Hitchc.
 
-Isoetes boryana Durieu
+*Ophioglossum polyphyllum* A. Braun
 
-Isoetes malinverniana Ces. & De Not.
+** Abies nebrodensis* (Lojac.) Mattei
 
-MARSILEACEAE
+** Alisma wahlenbergii* (Holmberg) Juz.
 
-Marsilea batardae Launert
+*Caldesia parnassifolia* (L.) Parl.
 
-Marsilea quadrifolia L.
+*Luronium natans* (L.) Raf.
 
-Marsilea strigosa Willd.
+*Leucojum nicaeense* Ard.
 
-OPHIOGLOSSACEAE
+*Narcissus asturiensis* (Jordan) Pugsley
 
-Botrychium simplex Hitchc.
+*Narcissus calcicola* Mendonça
 
-Ophioglossum polyphyllum A. Braun
+*Narcissus cyclamineus* DC.
 
-PINACEAE
+*Narcissus fernandesii* G. Pedro
 
-* Abies nebrodensis (Lojac.) Mattei
+*Narcissus humilis* (Cav.) Traub
 
-ALISMATACEAE
+** Narcissus nevadensis* Pugsley
 
-* Alisma wahlenbergii (Holmberg) Juz.
+*Narcissus pseudonarcissus* L. subsp. *nobilis* (Haw.) A. Fernandes
 
-Caldesia parnassifolia (L.) Parl.
+*Narcissus scaberulus* Henriq.
 
-Luronium natans (L.) Raf.
+*Narcissus triandrus* L. subsp. *capax* (Salisb.) D. A. Webb.
 
-AMARYLLIDACEAE
+*Narcissus viridiflorus* Schousboe
 
-Leucojum nicaeense Ard.
+*Vincetoxicum pannonicum* (Borhidi) Holub
 
-Narcissus asturiensis (Jordan) Pugsley
+* *Anchusa crispa* Viv.
 
-Narcissus calcicola Mendonça
+*Echium russicum* J.F.Gemlin
 
-Narcissus cyclamineus DC.
+* *Lithodora nitida* (H. Ern) R. Fernandes
 
-Narcissus fernandesii G. Pedro
+*Myosotis lusitanica* Schuster
 
-Narcissus humilis (Cav.) Traub
+*Myosotis rehsteineri* Wartm.
 
-* Narcissus nevadensis Pugsley
+*Myosotis retusifolia* R. Afonso
 
-Narcissus pseudonarcissus L. subsp. nobilis (Haw.) A. Fernandes
+*Omphalodes kuzinskyanae* Willk.
 
-Narcissus scaberulus Henriq.
+** Omphalodes littoralis* Lehm.
 
-Narcissus triandrus L. subsp. *capax* (Salisb.) D. A. Webb.
+** Onosma tornensis* Javorka
 
-Narcissus viridiflorus Schousboe
+*Solenanthus albanicus* (Degen & al.) Degen & Baldacci
 
-ASCLEPIADACEAE
+** Symphytum cycladense* Pawl.
 
-Vincetoxicum pannonicum (Borhidi) Holub
+*Adenophora lilifolia* (L.) Ledeb.
 
-BORAGINACEAE
+*Asyneuma giganteum* (Boiss.) Bornm.
 
-* Anchusa crispa Viv.
+** Campanula bohemica* Hruby
 
-Echium russicum J.F.Gemlin
+** Campanula gelida* Kovanda
 
-* Lithodora nitida (H. Ern) R. Fernandes
+*Campanula romanica* Săvul.
 
-Myosotis lusitanica Schuster
+** Campanula sabatia* De Not.
 
-Myosotis rehsteineri Wartm.
+** Campanula serrata* (Kit.) Hendrych
 
-Myosotis retusifolia R. Afonso
+*Campanula zoysii* Wulfen
 
-Omphalodes kuzinskyanae Willk.
+*Jasione crispa* (Pourret) Samp. subsp. *serpentinica* Pinto da Silva
 
-* Omphalodes littoralis Lehm.
+*Jasione lusitanica* A. DC.
 
-* Onosma tornensis Javorka
+*Arenaria ciliata* L. subsp. *pseudofrigida* Ostenf. & O.C. Dahl
 
-Solenanthus albanicus (Degen & al.) Degen & Baldacci
+*Arenaria humifusa* Wahlenberg
 
-* Symphytum cycladense Pawl.
+** Arenaria nevadensis* Boiss. & Reuter
 
-CAMPANULACEAE
+*Arenaria provincialis* Chater & Halliday
 
-Adenophora lilifolia (L.) Ledeb.
+** Cerastium alsinifolium* Tausch *Cerastium dinaricum* G. Beck & Szysz.
 
-Asyneuma giganteum (Boiss.) Bornm.
+*Dianthus arenarius* L. subsp. *arenarius*
 
-* Campanula bohemica Hruby
+** Dianthus arenarius* subsp. *bohemicus* (Novak) O. Schwarz
 
-* Campanula gelida Kovanda
+*Dianthus cintranus* Boiss. & Reuter subsp. *cintranus* Boiss. & Reuter
 
-Campanula romanica Săvul.
+** Dianthus diutinus* Kit.
 
-* Campanula sabatia De Not.
+** Dianthus lumnitzeri* Wiesb.
 
-* Campanula serrata (Kit.) Hendrych
+*Dianthus marizii* (Samp.) Samp.
 
-Campanula zoysii Wulfen
+** Dianthus moravicus* Kovanda
 
-Jasione crispa (Pourret) Samp. subsp. serpentinica Pinto da Silva
+** Dianthus nitidus* Waldst. et Kit.
 
-Jasione lusitanica A. DC.
+*Dianthus plumarius* subsp. *regis-stephani* (Rapcs.) Baksay
 
-CARYOPHYLLACEAE
+*Dianthus rupicola* Biv.
 
-Arenaria ciliata L. subsp. pseudofrigida Ostenf. & O.C. Dahl
+** Gypsophila papillosa* P. Porta
 
-Arenaria humifusa Wahlenberg
+*Herniaria algarvica* Chaudhri
 
-* Arenaria nevadensis Boiss. & Reuter
+** Herniaria latifolia* Lapeyr. subsp. *litardierei* Gamis
 
-Arenaria provincialis Chater & Halliday
+*Herniaria lusitanica* (Chaudhri) subsp. *berlengiana* Chaudhri
 
-* Cerastium alsinifolium Tausch Cerastium dinaricum G. Beck & Szysz.
+*Herniaria maritima* Link
 
-Dianthus arenarius L. subsp. arenarius
+** Minuartia smejkalii* Dvorakova
 
-* Dianthus arenarius subsp. bohemicus (Novak) O.Schwarz
+*Moehringia jankae* Griseb. ex Janka
 
-Dianthus cintranus Boiss. & Reuter subsp. cintranus Boiss. & Reuter
+*Moehringia lateriflora* (L.) Fenzl.
 
-* Dianthus diutinus Kit.
+*Moehringia tommasinii* Marches.
 
-* Dianthus lumnitzeri Wiesb.
+*Moehringia villosa* (Wulfen) Fenzl
 
-Dianthus marizii (Samp.) Samp.
+*Petrocoptis grandiflora* Rothm.
 
-* Dianthus moravicus Kovanda
+*Petrocoptis montsicciana* O. Bolos & Rivas Mart.
 
-* Dianthus nitidus Waldst. et Kit.
+*Petrocoptis pseudoviscosa* Fernández Casas
 
-Dianthus plumarius subsp. regis-stephani (Rapcs.) Baksay
+*Silene furcata* Rafin. subsp. *angustiflora* (Rupr.) Walters
 
-Dianthus rupicola Biv.
+** Silene hicesiae* Brullo & Signorello
 
-* Gypsophila papillosa P. Porta
+*Silene hifacensis* Rouy ex Willk.
 
-Herniaria algarvica Chaudhri
+** Silene holzmanii* Heldr. ex Boiss.
 
-* Herniaria latifolia Lapeyr. subsp. litardierei Gamis
+*Silene longicilia* (Brot.) Otth.
 
-Herniaria lusitanica (Chaudhri) subsp. berlengiana Chaudhri
+*Silene mariana* Pau
 
-Herniaria maritima Link
+** Silene orphanidis* Boiss
 
-* Minuartia smejkalii Dvorakova
+** Silene rothmaleri* Pinto da Silva
 
-Moehringia jankae Griseb. ex Janka
+** Silene velutina* Pourret ex Loisel.
 
-Moehringia lateriflora (L.) Fenzl.
+** Bassia (Kochia) saxicola* (Guss.) A. J. Scott
 
-Moehringia tommasinii Marches.
+** Cremnophyton lanfrancoi* Brullo et Pavone
 
-Moehringia villosa (Wulfen) Fenzl
+** Salicornia veneta* Pignatti & Lausi
 
-Petrocoptis grandiflora Rothm.
+*Cistus palhinhae* Ingram
 
-Petrocoptis montsicciana O. Bolos & Rivas Mart.
+*Halimium verticillatum* (Brot.) Sennen
 
-Petrocoptis pseudoviscosa Fernández Casas
+*Helianthemum alypoides* Losa & Rivas Goday
 
-Silene furcata Rafin. subsp. angustiflora (Rupr.) Walters
+*Helianthemum caput-felis* Boiss.
 
-* Silene hicesiae Brullo & Signorello
+** Tuberaria major* (Willk.) Pinto da Silva & Rozeira
 
-Silene hifacensis Rouy ex Willk.
+** Anthemis glaberrima* (Rech. f.) Greuter
 
-* Silene holzmanii Heldr. ex Boiss.
+*Artemisia campestris* L. subsp. *bottnica* A.N. Lundström ex Kindb.
 
-Silene longicilia (Brot.) Otth.
+** Artemisia granatensis* Boiss.
 
-Silene mariana Pau
+** Artemisia laciniata* Willd.
 
-* Silene orphanidis Boiss
+*Artemisia oelandica* (Besser) Komaror
 
-* Silene rothmaleri Pinto da Silva
+** Artemisia pancicii* (Janka) Ronn.
 
-* Silene velutina Pourret ex Loisel.
+** Aster pyrenaeus* Desf. ex DC
 
-CHENOPODIACEAE
+* *Aster sorrentinii* (Tod) Lojac.
 
-* Bassia (Kochia) saxicola (Guss.) A. J. Scott
+*Carlina onopordifolia* Besser
 
-* Cremnophyton lanfrancoi Brullo et Pavone
+** Carduus myriacanthus* Salzm. ex DC.
 
-* Salicornia veneta Pignatti & Lausi
+** Centaurea alba* L. subsp. *heldreichii* (Halacsy) Dostal
 
-CISTACEAE
+** Centaurea alba* L. subsp. *princeps* (Boiss. & Heldr.) Gugler
 
-Cistus palhinhae Ingram
+** Centaurea akamantis* T. Georgiadis & G. Chatzikyriakou
 
-Halimium verticillatum (Brot.) Sennen
+** Centaurea attica* Nyman subsp. *megarensis* (Halacsy & Hayek) Dostal
 
-Helianthemum alypoides Losa & Rivas Goday
+** Centaurea balearica* J. D. Rodriguez
 
-Helianthemum caput-felis Boiss.
+** Centaurea borjae* Valdes-Berm. & Rivas Goday
 
-* Tuberaria major (Willk.) Pinto da Silva & Rozeira
+** Centaurea citricolor* Font Quer
 
-COMPOSITAE
+*Centaurea corymbosa* Pourret
 
-* Anthemis glaberrima (Rech. f.) Greuter
+*Centaurea gadorensis* G. Blanca
 
-Artemisia campestris L. subsp. bottnica A.N. Lundström ex Kindb.
+** Centaurea horrida* Badaro
 
-* Artemisia granatensis Boiss.
+*Centaurea immanuelis-loewii* Degen
 
-* Artemisia laciniata Willd.
+*Centaurea jankae* Brandza
 
-Artemisia oelandica (Besser) Komaror
+** Centaurea kalambakensis* Freyn & Sint.
 
-* Artemisia pancicii (Janka) Ronn.
+*Centaurea kartschiana* Scop.
 
-* Aster pyrenaeus Desf. ex DC
+** Centaurea lactiflora* Halacsy
 
-* Aster sorrentinii (Tod) Lojac.
+*Centaurea micrantha* Hoffmanns. & Link subsp. *herminii* (Rouy) Dostál
 
-Carlina onopordifolia Besser
+** Centaurea niederi* Heldr.
 
-* Carduus myriacanthus Salzm. ex DC.
+** Centaurea peucedanifolia* Boiss. & Orph.
 
-* Centaurea alba L. subsp. heldreichii (Halacsy) Dostal
+** Centaurea pinnata* Pau
 
-* Centaurea alba L. subsp. princeps (Boiss. & Heldr.) Gugler
+*Centaurea pontica* Prodan & E.I. Nyárády
 
-* Centaurea akamantis T. Georgiadis & G. Chatzikyriakou
+*Centaurea pulvinata* (G. Blanca) G. Blanca
 
-* Centaurea attica Nyman subsp. megarensis (Halacsy & Hayek) Dostal
+*Centaurea rothmalerana* (Arènes) Dostál
 
-* Centaurea balearica J. D. Rodriguez
+*Centaurea vicentina* Mariz
 
-* Centaurea borjae Valdes-Berm. & Rivas Goday
+*Cirsium brachycephalum* Juratzka
 
-* Centaurea citricolor Font Quer
+** Crepis crocifolia* Boiss. & Heldr.
 
-Centaurea corymbosa Pourret
+*Crepis granatensis* (Willk.) B. Blanca & M. Cueto
 
-Centaurea gadorensis G. Blanca
+*Crepis pusilla* (Sommier) Merxmüller
 
-* Centaurea horrida Badaro
+*Crepis tectorum* L. subsp. *nigrescens*
 
-Centaurea immanuelis-loewii Degen
+*Erigeron frigidus* Boiss. ex DC.
 
-Centaurea jankae Brandza
+** Helichrysum melitense* (Pignatti) Brullo et al
 
-* Centaurea kalambakensis Freyn & Sint.
+*Hymenostemma pseudanthemis* (Kunze) Willd.
 
-Centaurea kartschiana Scop.
+*Hyoseris frutescens* Brullo et Pavone
 
-* Centaurea lactiflora Halacsy
+** Jurinea cyanoides* (L.) Reichenb.
 
-Centaurea micrantha Hoffmanns. & Link subsp. herminii (Rouy) Dostál
+** Jurinea fontqueri* Cuatrec.
 
-* Centaurea niederi Heldr.
+** Lamyropsis microcephala* (Moris) Dittrich & Greuter
 
-* Centaurea peucedanifolia Boiss. & Orph.
+*Leontodon microcephalus* (Boiss. ex DC.) Boiss.
 
-* Centaurea pinnata Pau
+*Leontodon boryi* Boiss.
 
-Centaurea pontica Prodan & E. I. Nyárády
+** Leontodon siculus* (Guss.) Finch & Sell
 
-Centaurea pulvinata (G. Blanca) G. Blanca
+*Leuzea longifolia* Hoffmanns. & Link
 
-Centaurea rothmalerana (Arènes) Dostál
+*Ligularia sibirica* (L.) Cass.
 
-Centaurea vicentina Mariz
+** Palaeocyanus crassifolius* (Bertoloni) Dostal
 
-Cirsium brachycephalum Juratzka
+*Santolina impressa* Hoffmanns. & Link
 
-* Crepis crocifolia Boiss. & Heldr.
+*Santolina semidentata* Hoffmanns. & Link
 
-Crepis granatensis (Willk.) B. Blanca & M. Cueto
+*Saussurea alpina* subsp. *esthonica* (Baer ex Rupr) Kupffer
 
-Crepis pusilla (Sommier) Merxmüller
+** Senecio elodes* Boiss. ex DC.
 
-Crepis tectorum L. subsp. nigrescens
+*Senecio jacobea* L. subsp. *gotlandicus* (Neuman) Sterner
 
-Erigeron frigidus Boiss. ex DC.
+*Senecio nevadensis* Boiss. & Reuter
 
-* Helichrysum melitense (Pignatti) Brullo et al
+** Serratula lycopifolia* (Vill.) A. Kern
 
-Hymenostemma pseudanthemis (Kunze) Willd.
+*Tephroseris longifolia* (Jacq.) Griseb et Schenk subsp. *moravica*
 
-Hyoseris frutescens Brullo et Pavone
+** Convolvulus argyrothamnus* Greuter
 
-* Jurinea cyanoides (L.) Reichenb.
+** Convolvulus fernandesii* Pinto da Silva & Teles
 
-* Jurinea fontqueri Cuatrec.
+*Alyssum pyrenaicum* Lapeyr.
 
-* Lamyropsis microcephala (Moris) Dittrich & Greuter
+** Arabis kennedyae* Meikle
 
-Leontodon microcephalus (Boiss. ex DC.) Boiss.
+*Arabis sadina* (Samp.) P. Cout.
 
-Leontodon boryi Boiss.
+*Arabis scopoliana* Boiss
 
-* Leontodon siculus (Guss.) Finch & Sell
+** Biscutella neustriaca* Bonnet
 
-Leuzea longifolia Hoffmanns. & Link
+*Biscutella vincentina* (Samp.) Rothm.
 
-Ligularia sibirica (L.) Cass.
+*Boleum asperum* (Pers.) Desvaux
 
-* Palaeocyanus crassifolius (Bertoloni) Dostal
+*Brassica glabrescens* Poldini
 
-Santolina impressa Hoffmanns. & Link
+*Brassica hilarionis* Post
 
-Santolina semidentata Hoffmanns. & Link
+*Brassica insularis* Moris
 
-Saussurea alpina subsp. esthonica (Baer ex Rupr) Kupffer
+** Brassica macrocarpa* Guss.
 
-* Senecio elodes Boiss. ex DC.
+*Braya linearis* Rouy
 
-Senecio jacobea L. subsp. gotlandicus (Neuman) Sterner
+** Cochlearia polonica* E. Fröhlich
 
-Senecio nevadensis Boiss. & Reuter
+** Cochlearia tatrae* Borbas
 
-* Serratula lycopifolia (Vill.) A.Kern
+** Coincya rupestris* Rouy
 
-Tephroseris longifolia (Jacq.) Griseb et Schenk subsp. moravica
+** Coronopus navasii* Pau
 
-CONVOLVULACEAE
+*Crambe tataria* Sebeok
 
-* Convolvulus argyrothamnus Greuter
+** Degenia velebitica* (Degen) Hayek
 
-* Convolvulus fernandesii Pinto da Silva & Teles
+*Diplotaxis ibicensis* (Pau) Gómez-Campo
 
-CRUCIFERAE
+** Diplotaxis siettiana* Maire
 
-Alyssum pyrenaicum Lapeyr.
+*Diplotaxis vicentina* (P. Cout.) Rothm.
 
-* Arabis kennedyae Meikle
+*Draba cacuminum* Elis Ekman
 
-Arabis sadina (Samp.) P. Cout.
+*Draba cinerea* Adams
 
-Arabis scopoliana Boiss
+*Draba dorneri* Heuffel.
 
-* Biscutella neustriaca Bonnet
+*Erucastrum palustre* (Pirona) Vis.
 
-Biscutella vincentina (Samp.) Rothm.
+** Erysimum pieninicum* (Zapal.) Pawl.
 
-Boleum asperum (Pers.) Desvaux
+** Iberis arbuscula* Runemark
 
-Brassica glabrescens Poldini
+*Iberis procumbens* Lange subsp. *microcarpa* Franco & Pinto da Silva
 
-Brassica hilarionis Post
+** Jonopsidium acaule* (Desf.) Reichenb.
 
-Brassica insularis Moris
+*Jonopsidium savianum* (Caruel) Ball ex Arcang.
 
-* Brassica macrocarpa Guss.
+*Rhynchosinapis erucastrum* (L.) Dandy ex Clapham subsp. *cintrana* (Coutinho) Franco & P. Silva [*Coincya cintrana* (P. Cout.) Pinto da Silva]
 
-Braya linearis Rouy
+*Sisymbrium cavanillesianum* Valdés & Castroviejo
 
-* Cochlearia polonica E. Fröhlich
+*Sisymbrium supinum* L.
 
-* Cochlearia tatrae Borbas
+*Thlaspi jankae* A. Kern.
 
-* Coincya rupestris Rouy
+*Carex holostoma* Drejer
 
-* Coronopus navasii Pau
+** Carex panormitana* Guss.
 
-Crambe tataria Sebeok
+*Eleocharis carniolica* Koch
 
-Diplotaxis ibicensis (Pau) Gómez-Campo
+** Borderea chouardii* (Gaussen) Heslot
 
-* Diplotaxis siettiana Maire
+*Aldrovanda vesiculosa* L.
 
-Diplotaxis vicentina (P. Cout.) Rothm.
+*Elatine gussonei* (Sommier) Brullo et al
 
-Draba cacuminum Elis Ekman
+*Rhododendron luteum* Sweet
 
-Draba cinerea Adams
+** Euphorbia margalidiana* Kuhbier & Lewejohann
 
-Draba dorneri Heuffel.
+*Euphorbia transtagana* Boiss.
 
-Erucastrum palustre (Pirona) Vis.
+** Centaurium rigualii* Esteve
 
-* Erysimum pieninicum (Zapal.) Pawl.
+** Centaurium somedanum* Lainz
 
-* Iberis arbuscula Runemark
+*Gentiana ligustica* R. de Vilm. & Chopinet
 
-Iberis procumbens Lange subsp. microcarpa Franco & Pinto da Silva
+*Gentianella anglica* (Pugsley) E. F. Warburg
 
-* Jonopsidium acaule (Desf.) Reichenb.
+** Gentianella bohemica* Skalicky
 
-Jonopsidium savianum (Caruel) Ball ex Arcang.
+** Erodium astragaloides* Boiss. & Reuter
 
-Rhynchosinapis erucastrum (L.) Dandy ex Clapham subsp. cintrana (Coutinho) Franco & P. Silva (Coincya cintrana (P. Cout.) Pinto da Silva)
+*Erodium paularense* Fernández-González & Izco
 
-Sisymbrium cavanillesianum Valdés & Castroviejo
+** Erodium rupicola* Boiss.
 
-Sisymbrium supinum L.
+** Globularia stygia* Orph. ex Boiss.
 
-Thlaspi jankae A.Kern.
+*Arctagrostis latifolia* (R. Br.) Griseb.
 
-CYPERACEAE
+*Arctophila fulva* (Trin.) N. J. Anderson
 
-Carex holostoma Drejer
+*Avenula hackelii* (Henriq.) Holub
 
-* Carex panormitana Guss.
+*Bromus grossus* Desf. ex DC.
 
-Eleocharis carniolica Koch
+*Calamagrostis chalybaea* (Laest.) Fries
 
-DIOSCOREACEAE
+*Cinna latifolia* (Trev.) Griseb.
 
-* Borderea chouardii (Gaussen) Heslot
+*Coleanthus subtilis* (Tratt.) Seidl
 
-DROSERACEAE
+*Festuca brigantina* (Markgr.-Dannenb.) Markgr.-Dannenb.
 
-Aldrovanda vesiculosa L.
+*Festuca duriotagana* Franco & R. Afonso
 
-ELATINACEAE
+*Festuca elegans* Boiss.
 
-Elatine gussonei (Sommier) Brullo et al
+*Festuca henriquesii* Hack.
 
-ERICACEAE
+*Festuca summilusitana* Franco & R. Afonso
 
-Rhododendron luteum Sweet
+*Gaudinia hispanica* Stace & Tutin
 
-EUPHORBIACEAE
+*Holcus setiglumis* Boiss. & Reuter subsp. *duriensis* Pinto da Silva
 
-* Euphorbia margalidiana Kuhbier & Lewejohann
+*Micropyropsis tuberosa* Romero – Zarco & Cabezudo
 
-Euphorbia transtagana Boiss.
+*Poa granitica* Br.-Bl. subsp. *disparilis* (E. I. Nyárády) E. I. Nyárády
 
-GENTIANACEAE
+** Poa riphaea* (Ascher et Graebner) Fritsch
 
-* Centaurium rigualii Esteve
+*Pseudarrhenatherum pallens* (Link) J. Holub
 
-* Centaurium somedanum Lainz
+*Puccinellia phryganodes* (Trin.) Scribner + Merr.
 
-Gentiana ligustica R. de Vilm. & Chopinet
+*Puccinellia pungens* (Pau) Paunero
 
-Gentianella anglica (Pugsley) E. F. Warburg
+** Stipa austroitalica* Martinovsky
 
-* Gentianella bohemica Skalicky
+** Stipa bavarica* Martinovsky & H. Scholz
 
-GERANIACEAE
+*Stipa danubialis* Dihoru & Roman
 
-* Erodium astragaloides Boiss. & Reuter
+** Stipa styriaca* Martinovsky
 
-Erodium paularense Fernández-González & Izco
+** Stipa veneta* Moraldo
 
-* Erodium rupicola Boiss.
+** Stipa zalesskii* Wilensky
 
-GLOBULARIACEAE
+*Trisetum subalpestre* (Hartman) Neuman
 
-* Globularia stygia Orph. ex Boiss.
+** Ribes sardoum* Martelli
 
-GRAMINEAE
+*Hippuris tetraphylla* L. Fil.
 
-Arctagrostis latifolia (R. Br.) Griseb.
+** Hypericum aciferum* (Greuter) N. K. B. Robson
 
-Arctophila fulva (Trin.) N. J. Anderson
+*Crocus cyprius* Boiss. et Kotschy
 
-Avenula hackelii (Henriq.) Holub
+*Crocus hartmannianus* Holmboe
 
-Bromus grossus Desf. ex DC.
+*Gladiolus palustris* Gaud.
 
-Calamagrostis chalybaea (Laest.) Fries
+*Iris aphylla* L. subsp. *hungarica* Hegi
 
-Cinna latifolia (Trev.) Griseb.
+*Iris humilis* Georgi subsp. *arenaria* (Waldst. et Kit.) A. et D. Löve
 
-Coleanthus subtilis (Tratt.) Seidl
+*Juncus valvatus* Link
 
-Festuca brigantina (Markgr.-Dannenb.) Markgr.-Dannenb.
+*Luzula arctica* Blytt
 
-Festuca duriotagana Franco & R. Afonso
+*Dracocephalum austriacum* L.
 
-Festuca elegans Boiss.
+** Micromeria taygetea* P. H. Davis
 
-Festuca henriquesii Hack.
+*Nepeta dirphya* (Boiss.) Heldr. ex Halacsy
 
-Festuca summilusitana Franco & R. Afonso
+** Nepeta sphaciotica* P. H. Davis
 
-Gaudinia hispanica Stace & Tutin
+*Origanum dictamnus* L.
 
-Holcus setiglumis Boiss. & Reuter subsp. duriensis Pinto da Silva
+*Phlomis brevibracteata* Turril
 
-Micropyropsis tuberosa Romero — Zarco & Cabezudo
+*Phlomis cypria* Post
 
-Poa granitica Br.-Bl. subsp. disparilis (E. I. Nyárády) E. I. Nyárády
+*Salvia veneris* Hedge
 
-* Poa riphaea (Ascher et Graebner) Fritsch
+*Sideritis cypria* Post
 
-Pseudarrhenatherum pallens (Link) J. Holub
+*Sideritis incana* subsp. *glauca* (Cav.) Malagarriga
 
-Puccinellia phryganodes (Trin.) Scribner + Merr.
+*Sideritis javalambrensis* Pau
 
-Puccinellia pungens (Pau) Paunero
+*Sideritis serrata* Cav. ex Lag.
 
-* Stipa austroitalica Martinovsky
+*Teucrium lepicephalum* Pau
 
-* Stipa bavarica Martinovsky & H. Scholz
+*Teucrium turredanum* Losa & Rivas Goday
 
-Stipa danubialis Dihoru & Roman
+** Thymus camphoratus* Hoffmanns. & Link
 
-* Stipa styriaca Martinovsky
+*Thymus carnosus* Boiss.
 
-* Stipa veneta Moraldo
+** Thymus lotocephalus* G. López & R. Morales (*Thymus cephalotos* L.)
 
-* Stipa zalesskii Wilensky
+*Anthyllis hystrix* Cardona, Contandr. & E. Sierra
 
-Trisetum subalpestre (Hartman) Neuman
+** Astragalus algarbiensis* Coss. ex Bunge
 
-GROSSULARIACEAE
+** Astragalus aquilanus* Anzalone
 
-* Ribes sardoum Martelli
+*Astragalus centralpinus* Braun-Blanquet
 
-HIPPURIDACEAE
+** Astragalus macrocarpus* DC. subsp. *lefkarensis*
 
-Hippuris tetraphylla L. Fil.
+** Astragalus maritimus* Moris
 
-HYPERICACEAE
+*Astragalus peterfii* Jáv.
 
-* Hypericum aciferum (Greuter) N.K.B. Robson
+*Astragalus tremolsianus* Pau
 
-IRIDACEAE
+** Astragalus verrucosus* Moris
 
-Crocus cyprius Boiss. et Kotschy
+** Cytisus aeolicus* Guss. ex Lindl.
 
-Crocus hartmannianus Holmboe
+*Genista dorycnifolia* Font Quer
 
-Gladiolus palustris Gaud.
+*Genista holopetala* (Fleischm. ex Koch) Baldacci
 
-Iris aphylla L. subsp. hungarica Hegi
+*Melilotus segetalis* (Brot.) Ser. subsp. *fallax* Franco
 
-Iris humilis Georgi subsp. arenaria (Waldst. et Kit.) A. et D.Löve
+** Ononis hackelii* Lange
 
-JUNCACEAE
+*Trifolium saxatile* All.
 
-Juncus valvatus Link
+** Vicia bifoliolata* J. D. Rodríguez
 
-Luzula arctica Blytt
+** Pinguicula crystallina* Sm.
 
-LABIATAE
+*Pinguicula nevadensis* (Lindb.) Casper
 
-Dracocephalum austriacum L.
+*Allium grosii* Font Quer
 
-* Micromeria taygetea P. H. Davis
+** Androcymbium rechingeri* Greuter
 
-Nepeta dirphya (Boiss.) Heldr. ex Halacsy
+** Asphodelus bento-rainhae* P. Silva
 
-* Nepeta sphaciotica P. H. Davis
+** Chionodoxa lochiae* Meikle in Kew Bull.
 
-Origanum dictamnus L.
+*Colchicum arenarium* Waldst. et Kit.
 
-Phlomis brevibracteata Turril
+*Hyacinthoides vicentina* (Hoffmans. & Link) Rothm.
 
-Phlomis cypria Post
+** Muscari gussonei* (Parl.) Tod.
 
-Salvia veneris Hedge
+*Scilla litardierei* Breist.
 
-Sideritis cypria Post
+** Scilla morrisii* Meikle
 
-Sideritis incana subsp. glauca (Cav.) Malagarriga
+*Tulipa cypria* Stapf
 
-Sideritis javalambrensis Pau
+*Tulipa hungarica* Borbas
 
-Sideritis serrata Cav. ex Lag.
+** Linum dolomiticum* Borbas
 
-Teucrium lepicephalum Pau
+** Linum muelleri* Moris (*Linum maritimum muelleri*)
 
-Teucrium turredanum Losa & Rivas Goday
+** Lythrum flexuosum* Lag.
 
-* Thymus camphoratus Hoffmanns. & Link
+*Kosteletzkya pentacarpos* (L.) Ledeb.
 
-Thymus carnosus Boiss.
+*Najas flexilis* (Willd.) Rostk. & W. L. Schmidt
 
-* Thymus lotocephalus G. López & R. Morales (Thymus cephalotos L.)
+*Najas tenuissima* (A. Braun) Magnus
 
-LEGUMINOSAE
+*Syringa josikaea* Jacq. Fil. ex Reichenb.
 
-Anthyllis hystrix Cardona, Contandr. & E. Sierra
+*Anacamptis urvilleana* Sommier et Caruana Gatto
 
-* Astragalus algarbiensis Coss. ex Bunge
+*Calypso bulbosa* L.
 
-* Astragalus aquilanus Anzalone
+** Cephalanthera cucullata* Boiss. & Heldr.
 
-Astragalus centralpinus Braun-Blanquet
+*Cypripedium calceolus* L.
 
-* Astragalus macrocarpus DC. subsp. lefkarensis
+*Dactylorhiza kalopissii* E. Nelson
 
-* Astragalus maritimus Moris
+*Gymnigritella runei* Teppner & Klein
 
-Astragalus peterfii Jáv.
+*Himantoglossum adriaticum* Baumann
 
-Astragalus tremolsianus Pau
+*Himantoglossum caprinum* (Bieb.) V. Koch
 
-* Astragalus verrucosus Moris
+*Liparis loeselii* (L.) Rich.
 
-* Cytisus aeolicus Guss. ex Lindl.
+** Ophrys kotschyi* H.Fleischm. et Soo
 
-Genista dorycnifolia Font Quer
+** Ophrys lunulata* Parl.
 
-Genista holopetala (Fleischm. ex Koch) Baldacci
+*Ophrys melitensis* (Salkowski) J. et P. Devillers-Terschuren
 
-Melilotus segetalis (Brot.) Ser. subsp. fallax Franco
+*Platanthera obtusata* (Pursh) subsp. *oligantha* (Turez.) Hulten
 
-* Ononis hackelii Lange
+*Orobanche densiflora* Salzm. ex Reut.
 
-Trifolium saxatile All.
+*Paeonia cambessedesii* (Willk.) Willk.
 
-* Vicia bifoliolata J.D. Rodríguez
+*Paeonia clusii* F.C. Stern subsp. *rhodia* (Stearn) Tzanoudakis
 
-LENTIBULARIACEAE
+*Paeonia officinalis* L. subsp. *banatica* (Rachel) Soo
 
-* Pinguicula crystallina Sm.
+*Paeonia parnassica* Tzanoudakis
 
-Pinguicula nevadensis (Lindb.) Casper
+*Phoenix theophrasti* Greuter
 
-LILIACEAE
+*Corydalis gotlandica* Lidén
 
-Allium grosii Font Quer
+*Papaver laestadianum* (Nordh.) Nordh.
 
-* Androcymbium rechingeri Greuter
+*Papaver radicatum* Rottb. subsp. *hyperboreum* Nordh.
 
-* Asphodelus bento-rainhae P. Silva
+*Plantago algarbiensis* Sampaio [*Plantago bracteosa* (Willk.) G. Sampaio]
 
-* Chionodoxa lochiae Meikle in Kew Bull.
+*Plantago almogravensis* Franco
 
-Colchicum arenarium Waldst. et Kit.
+*Armeria berlengensis* Daveau
 
-Hyacinthoides vicentina (Hoffmans. & Link) Rothm.
+** Armeria helodes* Martini & Pold
 
-* Muscari gussonei (Parl.) Tod.
+*Armeria neglecta* Girard
 
-Scilla litardierei Breist.
+*Armeria pseudarmeria* (Murray) Mansfeld
 
-* Scilla morrisii Meikle
+** Armeria rouyana* Daveau
 
-Tulipa cypria Stapf
+*Armeria soleirolii* (Duby) Godron
 
-Tulipa hungarica Borbas
+*Armeria velutina* Welw. ex Boiss. & Reuter
 
-LINACEAE
+*Limonium dodartii* (Girard) O. Kuntze subsp. *lusitanicum* (Daveau) Franco
 
-* Linum dolomiticum Borbas
+** Limonium insulare* (Beg. & Landi) Arrig. & Diana
 
-* Linum muelleri Moris (Linum maritimum muelleri)
+*Limonium lanceolatum* (Hoffmans. & Link) Franco
 
-LYTHRACEAE
+*Limonium multiflorum* Erben
 
-* Lythrum flexuosum Lag.
+** Limonium pseudolaetum* Arrig. & Diana
 
-MALVACEAE
+** Limonium strictissimum* (Salzmann) Arrig.
 
-Kosteletzkya pentacarpos (L.) Ledeb.
+*Persicaria foliosa* (H. Lindb.) Kitag.
 
-NAJADACEAE
+*Polygonum praelongum* Coode & Cullen
 
-Najas flexilis (Willd.) Rostk. & W.L. Schmidt
+*Rumex rupestris* Le Gall
 
-Najas tenuissima (A. Braun) Magnus
+*Androsace mathildae* Levier
 
-OLEACEAE
+*Androsace pyrenaica* Lam.
 
-Syringa josikaea Jacq. Fil. ex Reichenb.
+** Cyclamen fatrense* Halda et Sojak
 
-ORCHIDACEAE
+** Primula apennina* Widmer
 
-Anacamptis urvilleana Sommier et Caruana Gatto
+*Primula carniolica* Jacq.
 
-Calypso bulbosa L.
+*Primula nutans* Georgi
 
-* Cephalanthera cucullata Boiss. & Heldr.
+*Primula palinuri* Petagna
 
-Cypripedium calceolus L.
+*Primula scandinavica* Bruun
 
-Dactylorhiza kalopissii E.Nelson
+*Soldanella villosa* Darracq.
 
-Gymnigritella runei Teppner & Klein
+** Aconitum corsicum* Gayer (*Aconitum napellus* subsp. *corsicum*)
 
-Himantoglossum adriaticum Baumann
+*Aconitum firmum* (Reichenb.) Neilr subsp. *moravicum* Skalicky
 
-Himantoglossum caprinum (Bieb.) V.Koch
+*Adonis distorta* Ten.
 
-Liparis loeselii (L.) Rich.
+*Aquilegia bertolonii* Schott
 
-* Ophrys kotschyi H.Fleischm. et Soo
+*Aquilegia kitaibelii* Schott
 
-* Ophrys lunulata Parl.
+** Aquilegia pyrenaica* D.C. subsp. *cazorlensis* (Heywood) Galiano
 
-Ophrys melitensis (Salkowski) J et P Devillers-Terschuren
+** Consolida samia* P. H. Davis
 
-Platanthera obtusata (Pursh) subsp. oligantha (Turez.) Hulten
+** Delphinium caseyi* B. L. Burtt
 
-OROBANCHACEAE
+*Pulsatilla grandis* Wenderoth
 
-Orobanche densiflora Salzm. ex Reut.
+*Pulsatilla patens* (L.) Miller
 
-PAEONIACEAE
+** Pulsatilla pratensis* (L.) Miller subsp. *hungarica* Soo
 
-Paeonia cambessedesii (Willk.) Willk.
+** Pulsatilla slavica* G. Reuss.
 
-Paeonia clusii F.C. Stern subsp. rhodia (Stearn) Tzanoudakis
+** Pulsatilla subslavica* Futak ex Goliasova
 
-Paeonia officinalis L. subsp. banatica (Rachel) Soo
+*Pulsatilla vulgaris* Hill. subsp. *gotlandica* (Johanss.) Zaemelis & Paegle
 
-Paeonia parnassica Tzanoudakis
+*Ranunculus kykkoensis* Meikle
 
-PALMAE
+*Ranunculus lapponicus* L.
 
-Phoenix theophrasti Greuter
+** Ranunculus weyleri* Mares
 
-PAPAVERACEAE
+** Reseda decursiva Forssk.*
 
-Corydalis gotlandica Lidén
+*Agrimonia pilosa* Ledebour
 
-Papaver laestadianum (Nordh.) Nordh.
+*Potentilla delphinensis* Gren. & Godron
 
-Papaver radicatum Rottb. subsp. hyperboreum Nordh.
+*Potentilla emilii-popii* Nyárády
 
-PLANTAGINACEAE
+** Pyrus magyarica* Terpo
 
-Plantago algarbiensis Sampaio (Plantago bracteosa (Willk.) G. Sampaio)
+*Sorbus teodorii* Liljefors
 
-Plantago almogravensis Franco
+*Galium cracoviense* Ehrend.
 
-PLUMBAGINACEAE
+** Galium litorale* Guss.
 
-Armeria berlengensis Daveau
+*Galium moldavicum* (Dobrescu) Franco
 
-* Armeria helodes Martini & Pold
+** Galium sudeticum* Tausch
 
-Armeria neglecta Girard
+** Galium viridiflorum* Boiss. & Reuter
 
-Armeria pseudarmeria (Murray) Mansfeld
+*Salix salvifolia* Brot. subsp. *australis* Franco
 
-* Armeria rouyana Daveau
+*Thesium ebracteatum* Hayne
 
-Armeria soleirolii (Duby) Godron
+*Saxifraga berica* (Beguinot) D. A. Webb
 
-Armeria velutina Welw. ex Boiss. & Reuter
+*Saxifraga florulenta* Moretti
 
-Limonium dodartii (Girard) O. Kuntze subsp. lusitanicum (Daveau) Franco
+*Saxifraga hirculus* L.
 
-* Limonium insulare (Beg. & Landi) Arrig. & Diana
+*Saxifraga osloënsis* Knaben
 
-Limonium lanceolatum (Hoffmans. & Link) Franco
+*Saxifraga tombeanensis* Boiss. ex Engl.
 
-Limonium multiflorum Erben
+*Antirrhinum charidemi* Lange
 
-* Limonium pseudolaetum Arrig. & Diana
+*Chaenorrhinum serpyllifolium* (Lange) Lange subsp. *lusitanicum* R. Fernandes
 
-* Limonium strictissimum (Salzmann) Arrig.
+** Euphrasia genargentea* (Feoli) Diana
 
-POLYGONACEAE
+*Euphrasia marchesettii* Wettst. ex Marches.
 
-Persicaria foliosa (H. Lindb.) Kitag.
+*Linaria algarviana* Chav.
 
-Polygonum praelongum Coode & Cullen
+*Linaria coutinhoi* Valdés
 
-Rumex rupestris Le Gall
+*Linaria loeselii* Schweigger
 
-PRIMULACEAE
+** Linaria ficalhoana* Rouy
 
-Androsace mathildae Levier
+*Linaria flava* (Poiret) Desf.
 
-Androsace pyrenaica Lam.
+** Linaria hellenica* Turrill
 
-* Cyclamen fatrense Halda et Sojak
+*Linaria pseudolaxiflora* Lojacono
 
-* Primula apennina Widmer
+** Linaria ricardoi* Cout.
 
-Primula carniolica Jacq.
+*Linaria tonzigii* Lona
 
-Primula nutans Georgi
+** Linaria tursica* B. Valdés & Cabezudo
 
-Primula palinuri Petagna
+*Odontites granatensis* Boiss.
 
-Primula scandinavica Bruun
+** Pedicularis sudetica* Willd.
 
-Soldanella villosa Darracq.
+*Rhinanthus oesilensis* (Ronniger & Saarsoo) Vassilcz
 
-RANUNCULACEAE
+*Tozzia carpathica* Wol.
 
-* Aconitum corsicum Gayer (Aconitum napellus subsp. corsicum)
+*Verbascum litigiosum* Samp.
 
-Aconitum firmum (Reichenb.) Neilr subsp. moravicum Skalicky
+*Veronica micrantha* Hoffmanns. & Link
 
-Adonis distorta Ten.
+** Veronica oetaea* L.-A. Gustavsson
 
-Aquilegia bertolonii Schott
+** Atropa baetica* Willk.
 
-Aquilegia kitaibelii Schott
+** Daphne arbuscula* Celak
 
-* Aquilegia pyrenaica D.C. subsp. cazorlensis (Heywood) Galiano
+*Daphne petraea* Leybold
 
-* Consolida samia P.H. Davis
+** Daphne rodriguezii* Texidor
 
-* Delphinium caseyi B.L.Burtt
+*Zelkova abelicea* (Lam.) Boiss.
 
-Pulsatilla grandis Wenderoth Pulsatilla patens (L.) Miller
+** Angelica heterocarpa* Lloyd
 
-* Pulsatilla pratensis (L.) Miller subsp. hungarica Soo
+*Angelica palustris* (Besser) Hoffm.
 
-* Pulsatilla slavica G.Reuss.
+** Apium bermejoi* Llorens
 
-* Pulsatilla subslavica Futak ex Goliasova
+*Apium repens* (Jacq.) Lag.
 
-Pulsatilla vulgaris Hill. subsp. gotlandica (Johanss.) Zaemelis & Paegle
+*Athamanta cortiana* Ferrarini
 
-Ranunculus kykkoensis Meikle
+** Bupleurum capillare* Boiss. & Heldr.
 
-Ranunculus lapponicus L.
+** Bupleurum kakiskalae* Greuter
 
-* Ranunculus weyleri Mares
+*Eryngium alpinum* L.
 
-RESEDACEAE
+** Eryngium viviparum* Gay
 
-*Reseda decursiva Forssk.
+** Ferula sadleriana* Lebed.
 
-ROSACEAE
+*Hladnikia pastinacifolia* Reichenb.
 
-Agrimonia pilosa Ledebour
+** Laserpitium longiradium* Boiss.
 
-Potentilla delphinensis Gren. & Godron
+** Naufraga balearica* Constans & Cannon
 
-Potentilla emilii-popii Nyárády
+** Oenanthe conioides* Lange
 
-* Pyrus magyarica Terpo
+*Petagnia saniculifolia* Guss.
 
-Sorbus teodorii Liljefors
+*Rouya polygama* (Desf.) Coincy
 
-RUBIACEAE
+** Seseli intricatum* Boiss.
 
-Galium cracoviense Ehrend.
+*Seseli leucospermum* Waldst. et Kit
 
-* Galium litorale Guss.
+*Thorella verticillatinundata* (Thore) Briq.
 
-Galium moldavicum (Dobrescu) Franco
+*Centranthus trinervis* (Viv.) Beguinot
 
-* Galium sudeticum Tausch
+*Viola delphinantha* Boiss.
 
-* Galium viridiflorum Boiss. & Reuter
+** Viola hispida* Lam.
 
-SALICACEAE
+*Viola jaubertiana* Mares & Vigineix
 
-Salix salvifolia Brot. subsp. australis Franco
+*Viola rupestris* F. W. Schmidt subsp. *relicta* Jalas
 
-SANTALACEAE
+*Bruchia vogesiaca* Schwaegr. (o)
 
-Thesium ebracteatum Hayne
+*Bryhnia novae-angliae* (Sull & Lesq.) Grout (o)
 
-SAXIFRAGACEAE
+** Bryoerythrophyllum campylocarpum* (C. Müll.) Crum. [*Bryoerythrophyllum machadoanum* (Sergio) M. O. Hill] (o)
 
-Saxifraga berica (Beguinot) D.A. Webb
+*Buxbaumia viridis* (Moug.) Moug. & Nestl. (o)
 
-Saxifraga florulenta Moretti
+*Cephalozia macounii* (Aust.) Aust. (o)
 
-Saxifraga hirculus L.
+*Cynodontium suecicum* (H. Arn. & C. Jens.) I. Hag. (o)
 
-Saxifraga osloënsis Knaben
+*Dichelyma capillaceum* (Dicks) Myr. (o)
 
-Saxifraga tombeanensis Boiss. ex Engl.
+*Dicranum viride* (Sull. & Lesq.) Lindb. (o)
 
-SCROPHULARIACEAE
+*Distichophyllum carinatum* Dix. & Nich. (o)
 
-Antirrhinum charidemi Lange
+*Drepanocladus (Hamatocaulis) vernicosus* (Mitt.) Warnst. (o)
 
-Chaenorrhinum serpyllifolium (Lange) Lange subsp. lusitanicum R. Fernandes
+*Encalypta mutica* (I. Hagen) (o)
 
-* Euphrasia genargentea (Feoli) Diana
+*Hamatocaulis lapponicus* (Norrl.) Hedenäs (o)
 
-Euphrasia marchesettii Wettst. ex Marches.
+*Herzogiella turfacea* (Lindb.) I. Wats. (o)
 
-Linaria algarviana Chav.
+*Hygrohypnum montanum* (Lindb.) Broth. (o)
 
-Linaria coutinhoi Valdés
+*Jungermannia handelii* (Schiffn.) Amak. (o)
 
-Linaria loeselii Schweigger
+*Mannia triandra* (Scop.) Grolle (o)
 
-* Linaria ficalhoana Rouy
+** Marsupella profunda* Lindb. (o)
 
-Linaria flava (Poiret) Desf.
+*Meesia longiseta* Hedw. (o)
 
-* Linaria hellenica Turrill
+*Nothothylas orbicularis* (Schwein.) Sull. (o)
 
-Linaria pseudolaxiflora Lojacono
+*Ochyraea tatrensis* Vana (o)
 
-* Linaria ricardoi Cout.
+*Orthothecium lapponicum* (Schimp.) C. Hartm. (o)
 
-Linaria tonzigii Lona
+*Orthotrichum rogeri* Brid. (o)
 
-* Linaria tursica B. Valdés & Cabezudo
+*Petalophyllum ralfsii* (Wils.) Nees & Gott. (o)
 
-Odontites granatensis Boiss.
+*Plagiomnium drummondii* (Bruch & Schimp.) T. Kop. (o)
 
-* Pedicularis sudetica Willd.
+*Riccia breidleri* Jur. (o)
 
-Rhinanthus oesilensis (Ronniger & Saarsoo) Vassilcz
+*Riella helicophylla* (Bory & Mont.) Mont. (o)
 
-Tozzia carpathica Wol.
+*Scapania massolongi* (K. Müll.) K. Müll. (o)
 
-Verbascum litigiosum Samp.
+*Sphagnum pylaisii* Brid. (o)
 
-Veronica micrantha Hoffmanns. & Link
+*Tayloria rudolphiana* (Garov) B. & S. (o)
 
-* Veronica oetaea L.-A. Gustavsson
+*Tortella rigens* (N. Alberts) (o)
 
-SOLANACEAE
+*Hymenophyllum maderensis* Gibby & Lovis
 
-*Atropa baetica Willk.
+** Polystichum drepanum* (Sw.) C. Presl.
 
-THYMELAEACEAE
+*Isoetes azorica* Durieu & Paiva ex Milde
 
-* Daphne arbuscula Celak
+** Marsilea azorica* Launert & Paiva
 
-Daphne petraea Leybold
+*Caralluma burchardii* N. E. Brown
 
-* Daphne rodriguezii Texidor
+** Ceropegia chrysantha* Svent.
 
-ULMACEAE
+*Echium candicans* L. fil.
 
-Zelkova abelicea (Lam.) Boiss.
+** Echium gentianoides* Webb & Coincy
 
-UMBELLIFERAE
+*Myosotis azorica* H. C. Watson
 
-* Angelica heterocarpa Lloyd
+*Myosotis maritima* Hochst. in Seub.
 
-Angelica palustris (Besser) Hoffm.
+** Azorina vidalii* (H. C. Watson) Feer
 
-* Apium bermejoi Llorens
+*Musschia aurea* (L. f.) DC.
 
-Apium repens (Jacq.) Lag.
+** Musschia wollastonii* Lowe
 
-Athamanta cortiana Ferrarini
+** Sambucus palmensis* Link
 
-* Bupleurum capillare Boiss. & Heldr.
+*Spergularia azorica* (Kindb.) Lebel
 
-* Bupleurum kakiskalae Greuter
+*Maytenus umbellata* (R. Br.) Mabb.
 
-Eryngium alpinum L.
+*Beta patula* Ait.
 
-* Eryngium viviparum Gay
+*Cistus chinamadensis* Banares & Romero
 
-* Ferula sadleriana Lebed.
+** Helianthemum bystropogophyllum* Svent.
 
-Hladnikia pastinacifolia Reichenb.
+*Andryala crithmifolia* Ait.
 
-* Laserpitium longiradium Boiss.
+** Argyranthemum lidii* Humphries
 
-* Naufraga balearica Constans & Cannon
+*Argyranthemum thalassophylum* (Svent.) Hump.
 
-* Oenanthe conioides Lange
+*Argyranthemum winterii* (Svent.) Humphries
 
-Petagnia saniculifolia Guss.
+** Atractylis arbuscula* Svent. & Michaelis
 
-Rouya polygama (Desf.) Coincy
+*Atractylis preauxiana* Schultz.
 
-* Seseli intricatum Boiss.
+*Calendula maderensis* DC.
 
-Seseli leucospermum Waldst. et Kit
+*Cheirolophus duranii* (Burchard) Holub
 
-Thorella verticillatinundata (Thore) Briq.
+*Cheirolophus ghomerytus* (Svent.) Holub
 
-VALERIANACEAE
+*Cheirolophus junonianus* (Svent.) Holub
 
-Centranthus trinervis (Viv.) Beguinot
+*Cheirolophus massonianus* (Lowe) Hansen & Sund.
 
-VIOLACEAE
+*Cirsium latifolium* Lowe
 
-Viola delphinantha Boiss.
+*Helichrysum gossypinum* Webb
 
-* Viola hispida Lam.
+*Helichrysum monogynum* Burtt & Sund.
 
-Viola jaubertiana Mares & Vigineix
+*Hypochoeris oligocephala* (Svent. & Bramw.) Lack
 
-Viola rupestris F.W. Schmidt subsp. relicta Jalas
+** Lactuca watsoniana* Trel.
+
+** Onopordum nogalesii* Svent.
+
+** Onorpordum carduelinum* Bolle
+
+** Pericallis hadrosoma* (Svent.) B. Nord.
+
+*Phagnalon benettii* Lowe
+
+*Stemmacantha cynaroides* (Chr. Son. in Buch) Ditt
+
+*Sventenia bupleuroides* Font Quer
+
+** Tanacetum ptarmiciflorum* Webb & Berth
+
+** Convolvulus caput-medusae* Lowe
+
+** Convolvulus lopez-socasii* Svent.
+
+** Convolvulus massonii* A. Dietr.
+
+*Aeonium gomeraense* Praeger
+
+*Aeonium saundersii* Bolle
+
+*Aichryson dumosum* (Lowe) Praeg.
+
+*Monanthes wildpretii* Banares & Scholz
+
+*Sedum brissemoretii* Raymond-Hamet
+
+** Crambe arborea* Webb ex Christ
+
+*Crambe laevigata* DC. ex Christ
+
+** Crambe sventenii* R. Petters ex Bramwell & Sund.
+
+** Parolinia schizogynoides* Svent.
+
+*Sinapidendron rupestre* (Ait.) Lowe
+
+*Carex malato-belizii* Raymond
+
+*Scabiosa nitens* Roemer & J. A. Schultes
+
+*Erica scoparia* L. subsp. *azorica* (Hochst.) D. A. Webb
+
+** Euphorbia handiensis* Burchard
+
+*Euphorbia lambii* Svent.
+
+*Euphorbia stygiana* H. C. Watson
+
+** Geranium maderense* P. F. Yeo
+
+*Deschampsia maderensis* (Haeck. & Born.) Buschm.
+
+*Phalaris maderensis* (Menezes) Menezes
+
+** Globularia ascanii* D. Bramwell & Kunkel
+
+** Globularia sarcophylla* Svent.
+
+** Sideritis cystosiphon* Svent.
+
+** Sideritis discolor* (Webb ex de Noe) Bolle
+
+*Sideritis infernalis* Bolle
+
+*Sideritis marmorea* Bolle
+
+*Teucrium abutiloides* L'Hér.
+
+*Teucrium betonicum* L'Hér.
+
+** Anagyris latifolia* Brouss. ex. Willd.
+
+*Anthyllis lemanniana* Lowe
+
+** Dorycnium spectabile* Webb & Berthel
+
+** Lotus azoricus* P. W. Ball
+
+*Lotus callis-viridis* D. Bramwell & D. H. Davis
+
+** Lotus kunkelii* (E. Chueca) D. Bramwell & al.
+
+** Teline rosmarinifolia* Webb & Berthel.
+
+** Teline salsoloides* Arco & Acebes.
+
+*Vicia dennesiana* H. C. Watson
+
+** Androcymbium psammophilum* Svent.
+
+*Scilla maderensis* Menezes
+
+*Semele maderensis* Costa
+
+*Arceuthobium azoricum* Wiens & Hawksw.
+
+** Myrica rivas-martinezii* Santos.
+
+*Jasminum azoricum* L.
+
+*Picconia azorica* (Tutin) Knobl.
+
+*Goodyera macrophylla* Lowe
+
+** Pittosporum coriaceum* Dryand. ex. Ait.
+
+*Plantago malato-belizii Lawalree*
+
+** Limonium arborescens* (Brouss.) Kuntze
+
+*Limonium dendroides* Svent.
+
+**Limonium spectabile* (Svent.) Kunkel & Sunding
+
+**Limonium sventenii* Santos & Fernandéz Galván
+
+*Rumex azoricus* Rech. fil.
+
+*Frangula azorica* Tutin
+
+** Bencomia brachystachya* Svent.
+
+*Bencomia sphaerocarpa* Svent.
+
+** Chamaemeles coriacea* Lindl.
+
+*Dendriopoterium pulidoi* Svent.
+
+*Marcetella maderensis* (Born.) Svent.
+
+*Prunus lusitanica* L. subsp. *azorica* (Mouillef.) Franco
+
+*Sorbus maderensis* (Lowe) Dode
+
+*Kunkeliella subsucculenta* Kammer
+
+** Euphrasia azorica* H. C. Watson
+
+*Euphrasia grandiflora* Hochst. in Seub.
+
+** Isoplexis chalcantha* Svent. & O'Shanahan
+
+*Isoplexis isabelliana* (Webb & Berthel.) Masferrer
+
+*Odontites holliana* (Lowe) Benth.
+
+*Sibthorpia peregrina* L.
+
+** Solanum lidii* Sunding
+
+*Ammi trifoliatum* (H. C. Watson) Trelease
+
+*Bupleurum handiense* (Bolle) Kunkel
+
+*Chaerophyllum azoricum* Trelease
+
+*Ferula latipinna* Santos
+
+*Melanoselinum decipiens* (Schrader & Wendl.) Hoffm.
+
+*Monizia edulis* Lowe
+
+*Oenanthe divaricata* (R. Br.) Mabb.
+
+*Sanicula azorica* Guthnick ex Seub.
+
+*Viola paradoxa* Lowe
+
+** Echinodium spinosum* (Mitt.) Jur. (o)
+
+* *Thamnobryum fernandesii* Sergio (o).

@@ -1,6 +1,6 @@
-### b) PLANTAS
+#### b) PLANTAS
 
-O anexo IV, alínea b), inclui todas as espécies vegetais enumeradas no anexo II, alínea b) ([^8^](http://publications.europa.eu/resource/cellar/995762e3-1d55-480e-aa7c-4608884ecb76.0018.03/DOC_1#E0008)), e ainda as espécies a seguir indicadas:
+O anexo IV, alínea b), inclui todas as espécies vegetais enumeradas no anexo II, alínea b) ([^*1^](http://publications.europa.eu/resource/cellar/ed1da5be-6c97-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0003)) e ainda as espécies a seguir indicadas:
 
 *Asplenium hemionitis* L.
 
