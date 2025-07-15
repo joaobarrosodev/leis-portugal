@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza e atribuições
@@ -22,9 +24,13 @@
 
 [Artigo 4.º — Estrutura](anexo/artigo-0004.md)
 
-[Artigo 5.º — Conselho Consultivo para o Combate à Doença Oncológica nos Açores](anexo/artigo-0005.md)
+[Artigo 5.º — Conselho Consultivo](anexo/artigo-0005.md)
 
-[Artigo 6.º — Composição](anexo/artigo-0006.md)
+[Artigo 6.º — Competências e funcionamento](anexo/artigo-0006.md)
+
+[Artigo 6.º-A — Comissão de Ética](anexo/artigo-0006-a.md)
+
+[Artigo 6.º-B — Composição e funcionamento](anexo/artigo-0006-b.md)
 
 [Artigo 7.º — Conselho de Administração](anexo/artigo-0007.md)
 

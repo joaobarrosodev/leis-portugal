@@ -14,7 +14,7 @@ e) Assegurar a articulação com as unidades de saúde do SRS;
 
 f) Planear e coordenar os setores de atividade;
 
-g) Celebrar contratos-programa com a SAUDAÇOR, S. A., bem como protocolos de colaboração ou de apoio e contratos de prestação de serviços com outras instituições, públicas e privadas, no âmbito das suas atividades e visando atingir os seus objetivos;
+g) Celebrar protocolos de colaboração ou de apoio, e contratos de prestação de serviços com outras instituições, públicas e privadas, no âmbito das suas atividades e visando atingir os seus objetivos;
 
 h) Promover a formação do pessoal;
 
@@ -35,3 +35,5 @@ d) Autorizar a realização de despesas e o seu pagamento;
 e) Promover a organização da contabilidade e o cadastro dos bens;
 
 f) Contratar a prestação de serviços com terceiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 19/2025/A - Diário da República n.º 133/2025, Série I de 2025-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2025-924672854), em vigor a partir de 2025-07-15
