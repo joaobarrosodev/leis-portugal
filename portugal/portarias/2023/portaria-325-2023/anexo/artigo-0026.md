@@ -2,15 +2,19 @@
 
 1 - Para efeitos do disposto no presente regulamento, são elegíveis as despesas com remunerações e outras despesas dos formadores, nos seguintes termos:
 
-a) Despesas com a remuneração base dos formadores internos, desde que cumpram, cumulativamente, as seguintes condições:
+a) Despesas com a remuneração dos formadores internos, desde que cumpram as seguintes condições:
 
 i) Correspondam à remuneração a que tenham direito por força da sua relação laboral com a entidade empregadora, a qual integra a remuneração base mensal acrescida dos encargos obrigatórios da entidade patronal, decorrentes da lei e dos instrumentos de regulamentação coletiva de trabalho, e de outras prestações regulares e periódicas documentalmente comprováveis que integrem a remuneração, desde que refletidas na contabilidade da entidade patronal;
 
-ii) Não excedam o valor previsto para a remuneração base dos cargos de direção superior de 1.º grau da Administração Pública, cujo valor não integra, para efeitos deste limite, quaisquer valores a título de despesas de representação, salvo se as remunerações se encontrarem fixadas por lei, por instrumento de regulamentação coletiva de trabalho ou por referência a esse instrumento;
+ii) Tratando-se de remunerações relativas a horas de trabalho prestadas no período normal de trabalho, sejam declaradas através de uma taxa de imputação, calculada na devida proporção das horas prestadas no âmbito da operação;
 
-iii) Tratando-se de remunerações relativas a horas de trabalho prestadas fora do período normal de trabalho, nomeadamente a título de trabalho extraordinário, seja observado o regime jurídico para o efeito aplicável, no que respeita à sua autorização, limites de duração e limites remuneratórios;
+iii) Tratando-se de remunerações relativas a horas de trabalho prestadas fora do período normal de trabalho, a título de trabalho suplementar:
 
-iv) Sejam declaradas através de uma taxa de imputação, calculada na devida proporção das horas prestadas no âmbito da operação;
+(1) Seja observado o regime jurídico para o efeito aplicável, no que respeita à sua autorização, limites de duração e limites remuneratórios;
+
+(2) Sejam declaradas em função das horas reais mensalmente prestadas no âmbito da operação;
+
+iv) A remuneração base mensal acrescida de outras prestações regulares e periódicas e das remunerações relativas a horas de trabalho prestadas fora do período normal de trabalho não excedam o valor previsto para a remuneração base dos cargos de direção superior de 1.º grau da Administração Pública sem o valor das despesas de representação, salvo se as remunerações se encontrarem fixadas por lei, por instrumento de regulamentação coletiva de trabalho ou por referência a esse instrumento;
 
 b) Despesas com os honorários dos formadores externos ou decorrentes da aquisição destes serviços a entidades externas, nos termos do número seguinte;
 
@@ -38,6 +42,10 @@ T2 = total das horas de formação ministradas por formadores externos.
 
 5 - O valor de cada hora ministrada por formador externo para efeitos dos n.os 2 e 3 não pode exceder em mais de 50 %, na operação, os valores constantes do n.º 2
 
+> Nota: [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617) A alteração produzida pela Portaria n.º 268/2025/1, de 15 de julho, produz efeitos a 2023-10-31, data de entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão.
+
 > Nota: [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291) As alterações introduzidas pela Portaria n.º 152/2024/1 ao presente artigo, produzem efeitos a partir de 31 de outubro de 2023, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), produz efeitos a partir de 2023-10-31
 
 > Alterado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18

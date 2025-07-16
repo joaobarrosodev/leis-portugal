@@ -100,6 +100,8 @@
 
 [Artigo 38.º — Formas dos apoios](anexo/artigo-0038.md)
 
+[Artigo 38.º-A — Sistema Integrado de Informação e Gestão da Oferta Educativa e Formativa](anexo/artigo-0038-a.md)
+
 ### Capítulo II — Emprego e empreendedorismo
 
 #### Secção I — Criação de emprego e microempreendedorismo
@@ -177,6 +179,20 @@
 [Artigo 57.º-I — Beneficiários](anexo/artigo-0057-i.md)
 
 [Artigo 57.º-J — Modalidades de apresentação de candidaturas](anexo/artigo-0057-j.md)
+
+#### Secção VII — Apoio à mobilidade geográfica e laboral
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 57.º-K — Âmbito e objetivos](anexo/artigo-0057-k.md)
+
+[Artigo 57.º-L — Ações](anexo/artigo-0057-l.md)
+
+[Artigo 57.º-M — Destinatários](anexo/artigo-0057-m.md)
+
+[Artigo 57.º-N — Beneficiários](anexo/artigo-0057-n.md)
+
+[Artigo 57.º-O — Modalidade de apresentação de candidaturas](anexo/artigo-0057-o.md)
 
 ### Capítulo III — Qualificação
 
@@ -385,6 +401,36 @@
 [Artigo 118.º-V — Beneficiários](anexo/artigo-0118-v.md)
 
 [Artigo 118.º-W — Modalidades de apresentação de candidaturas](anexo/artigo-0118-w.md)
+
+#### Secção XVI — Promoção da cultura científica
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 118.º-X — Âmbito e objetivos](anexo/artigo-0118-x.md)
+
+[Artigo 118.º-Y — Ações](anexo/artigo-0118-y.md)
+
+[Artigo 118.º-Z — Destinatários](anexo/artigo-0118-z.md)
+
+[Artigo 118.º-AA — Beneficiários](anexo/artigo-0118-aa.md)
+
+[Artigo 118.º-BB — Modalidades de apresentação de candidaturas](anexo/artigo-0118-bb.md)
+
+#### Secção XVII — Formação de profissionais do setor da saúde
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 118.º-CC — Âmbito e objetivos](anexo/artigo-0118-cc.md)
+
+[Artigo 118.º-DD — Ações](anexo/artigo-0118-dd.md)
+
+[Artigo 118.º-EE — Destinatários](anexo/artigo-0118-ee.md)
+
+[Artigo 118.º-FF — Beneficiários](anexo/artigo-0118-ff.md)
+
+[Artigo 118.º-GG — Modalidades de apresentação de candidaturas](anexo/artigo-0118-gg.md)
+
+[Artigo 118.º-HH — Receitas](anexo/artigo-0118-hh.md)
 
 ### Capítulo IV — Inclusão Social
 
@@ -726,6 +772,164 @@
 
 [Artigo 230.º-Y — Modalidade de apresentação de candidaturas](anexo/artigo-0230-y.md)
 
+#### Secção XXVIII — Apoio ao emprego de pessoas com deficiência e ou incapacidade
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-Z — Âmbito e objetivos](anexo/artigo-0230-z.md)
+
+[Artigo 230.º-AA — Ações](anexo/artigo-0230-aa.md)
+
+[Artigo 230.º-BB — Destinatários](anexo/artigo-0230-bb.md)
+
+[Artigo 230.º-CC — Beneficiários](anexo/artigo-0230-cc.md)
+
+[Artigo 230.º-DD — Modalidades de apresentação de candidaturas](anexo/artigo-0230-dd.md)
+
+#### Secção XXIX — Planos locais de inclusão de populações marginalizadas
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-EE — Âmbito e objetivos](anexo/artigo-0230-ee.md)
+
+[Artigo 230.º-FF — Ações](anexo/artigo-0230-ff.md)
+
+[Artigo 230.º-GG — Destinatários](anexo/artigo-0230-gg.md)
+
+[Artigo 230.º-HH — Beneficiários](anexo/artigo-0230-hh.md)
+
+[Artigo 230.º-II — Modalidades de apresentação de candidaturas](anexo/artigo-0230-ii.md)
+
+#### Secção XXX — Apoio financeiro e técnico a organizações da sociedade civil de populações imigrantes, refugiados e outras populações marginalizadas
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-JJ — Âmbito e objetivos](anexo/artigo-0230-jj.md)
+
+[Artigo 230.º-KK — Ações](anexo/artigo-0230-kk.md)
+
+[Artigo 230.º-LL — Destinatários](anexo/artigo-0230-ll.md)
+
+[Artigo 230.º-MM — Beneficiários](anexo/artigo-0230-mm.md)
+
+[Artigo 230.º-NN — Modalidades de apresentação de candidaturas](anexo/artigo-0230-nn.md)
+
+#### Secção XXXI — Capacitação de públicos estratégicos para a cidadania e inclusão, com vista à inclusão de PCDI
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-OO — Âmbito e objetivos](anexo/artigo-0230-oo.md)
+
+[Artigo 230.º-PP — Ações](anexo/artigo-0230-pp.md)
+
+[Artigo 230.º-QQ — Destinatários](anexo/artigo-0230-qq.md)
+
+[Artigo 230.º-RR — Beneficiários](anexo/artigo-0230-rr.md)
+
+[Artigo 230.º-SS — Modalidades de apresentação de candidaturas](anexo/artigo-0230-ss.md)
+
+#### Secção XXXII — Estágios na iniciativa ALMA
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-TT — Âmbito e objetivos](anexo/artigo-0230-tt.md)
+
+[Artigo 230.º-UU — Ações](anexo/artigo-0230-uu.md)
+
+[Artigo 230.º-VV — Destinatários](anexo/artigo-0230-vv.md)
+
+[Artigo 230.º-WW — Beneficiários](anexo/artigo-0230-ww.md)
+
+[Artigo 230.º-XX — Modalidades de apresentação de candidaturas](anexo/artigo-0230-xx.md)
+
+#### Secção XXXIII — Ações no âmbito do Plano de Ação para o Envelhecimento Ativo e Saudável
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-YY — Âmbito e objetivos](anexo/artigo-0230-yy.md)
+
+[Artigo 230.º-ZZ — Ações](anexo/artigo-0230-zz.md)
+
+[Artigo 230.º-AAA — Destinatários](anexo/artigo-0230-aaa.md)
+
+[Artigo 230.º-BBB — Beneficiários](anexo/artigo-0230-bbb.md)
+
+[Artigo 230.º-CCC — Modalidades de apresentação de candidaturas](anexo/artigo-0230-ccc.md)
+
+[Artigo 230.º-DDD — Receitas](anexo/artigo-0230-ddd.md)
+
+#### Secção XXXIV — Inserção socioprofissional de comunidades marginalizadas
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-EEE — Âmbito e objetivos](anexo/artigo-0230-eee.md)
+
+[Artigo 230.º-FFF — Ações](anexo/artigo-0230-fff.md)
+
+[Artigo 230.º-GGG — Destinatários](anexo/artigo-0230-ggg.md)
+
+[Artigo 230.º-HHH — Beneficiários](anexo/artigo-0230-hhh.md)
+
+[Artigo 230.º-III — Modalidades de apresentação de candidaturas](anexo/artigo-0230-iii.md)
+
+#### Secção XXXV — Formação de públicos estratégicos
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-JJJ — Âmbito e objetivos](anexo/artigo-0230-jjj.md)
+
+[Artigo 230.º-KKK — Ações](anexo/artigo-0230-kkk.md)
+
+[Artigo 230.º-LLL — Destinatários](anexo/artigo-0230-lll.md)
+
+[Artigo 230.º-MMM — Beneficiários](anexo/artigo-0230-mmm.md)
+
+[Artigo 230.º-NNN — Modalidades de apresentação de candidaturas](anexo/artigo-0230-nnn.md)
+
+[Artigo 230.º-OOO — Receitas](anexo/artigo-0230-ooo.md)
+
+#### Secção XXXVI — Qualificação e especialização do sistema nacional de intervenção precoce na infância
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-PPP — Âmbito e objetivos](anexo/artigo-0230-ppp.md)
+
+[Artigo 230.º-QQQ — Ações](anexo/artigo-0230-qqq.md)
+
+[Artigo 230.º-RRR — Destinatários](anexo/artigo-0230-rrr.md)
+
+[Artigo 230.º-SSS — Beneficiários](anexo/artigo-0230-sss.md)
+
+[Artigo 230.º-TTT — Modalidades de apresentação de candidaturas](anexo/artigo-0230-ttt.md)
+
+#### Secção XXXVII — Qualificação do sistema de promoção e proteção de crianças e jovens em perigo e promoção da desinstitucionalização
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-UUU — Âmbito e objetivos](anexo/artigo-0230-uuu.md)
+
+[Artigo 230.º-VVV — Ações](anexo/artigo-0230-vvv.md)
+
+[Artigo 230.º-WWW — Destinatários](anexo/artigo-0230-www.md)
+
+[Artigo 230.º-XXX — Beneficiários](anexo/artigo-0230-xxx.md)
+
+[Artigo 230.º-YYY — Modalidades de apresentação de candidaturas](anexo/artigo-0230-yyy.md)
+
+#### Secção XXXVIII — Mediadores municipais e facilitadores culturais
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 230.º-ZZZ — Âmbito e objetivos](anexo/artigo-0230-zzz.md)
+
+[Artigo 230.º-AAAA — Ações elegíveis](anexo/artigo-0230-aaaa.md)
+
+[Artigo 230.º-BBBB — Destinatários](anexo/artigo-0230-bbbb.md)
+
+[Artigo 230.º-CCCC — Beneficiários](anexo/artigo-0230-cccc.md)
+
+[Artigo 230.º-DDDD — Modalidades de apresentação de candidaturas](anexo/artigo-0230-dddd.md)
+
 ### Capítulo V — Privação material
 
 #### Secção I — Aquisição direta de géneros alimentares e/ou de bens de primeira necessidade
@@ -865,6 +1069,38 @@
 [Artigo 271.º — Modalidade de apresentação de candidaturas](anexo/artigo-0271.md)
 
 [Artigo 272.º — Enquadramento europeu em matéria de auxílios de Estado](anexo/artigo-0272.md)
+
+### Capítulo VII — Conciliação entre a vida profissional e privada e igualdade de género
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+#### Secção I — Promoção da igualdade de género no trabalho, de combate à segregação profissional e de mitigação do gap salarial de género
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 272.º-A — Âmbito e objetivos](anexo/artigo-0272-a.md)
+
+[Artigo 272.º-B — Ações](anexo/artigo-0272-b.md)
+
+[Artigo 272.º-C — Destinatários](anexo/artigo-0272-c.md)
+
+[Artigo 272.º-D — Beneficiários](anexo/artigo-0272-d.md)
+
+[Artigo 272.º-E — Modalidades de apresentação de candidaturas](anexo/artigo-0272-e.md)
+
+#### Secção II — Serviços e apoios reforçados à conciliação entre trabalho e vida familiar
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
+
+[Artigo 272.º-F — Âmbito e objetivos](anexo/artigo-0272-f.md)
+
+[Artigo 272.º-G — Ações](anexo/artigo-0272-g.md)
+
+[Artigo 272.º-H — Destinatários](anexo/artigo-0272-h.md)
+
+[Artigo 272.º-I — Beneficiários](anexo/artigo-0272-i.md)
+
+[Artigo 272.º-J — Modalidades de apresentação de candidaturas](anexo/artigo-0272-j.md)
 
 ## Título IV — Disposição transitória
 

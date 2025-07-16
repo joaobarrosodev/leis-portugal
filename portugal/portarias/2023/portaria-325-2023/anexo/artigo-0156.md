@@ -16,4 +16,12 @@ f) Ações e iniciativas inovadoras que promovam a inclusão social ativa por vi
 
 g) Promoção da empregabilidade, da integração no mercado de trabalho e do empreendedorismo social em contextos de desfavorecimento e de exclusão;
 
-h) Ações de capacitação de recursos humanos.
+h) Ações de capacitação de recursos humanos;
+
+i) Mediadores municipais e facilitadores culturais, com vista à integração da população imigrante e minorias étnicas através de medidas inovadoras;
+
+j) Iniciativas inovadoras que visem a não institucionalização e vida autónoma na comunidade para pessoas com deficiência ou incapacidade, incluindo, na transição para a vida ativa, após a escolaridade, serviços de atendimento e provisão de apoios dirigidos a este grupo específico;
+
+k) Monitorização e avaliação das medidas de promoção da inclusão ativa de grupos vulneráveis e de intercâmbio de experiências e de partilha de boas práticas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16

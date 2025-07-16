@@ -1,6 +1,6 @@
 ###### Artigo 119.º — Âmbito e objetivos
 
-1 - A presente tipologia de operação visa apoiar os territórios educativos de intervenção prioritária (TEIP), constituídos de acordo com as normas orientadoras para a constituição de territórios educativos de intervenção prioritária e o regime decorrente da Resolução do Conselho de Ministros n.º 90/2021, de 7 de julho, que prevê o alargamento da rede e respetivas atualizações.
+1 - A presente tipologia de operação visa apoiar os territórios educativos de intervenção prioritária (TEIP), constituídos de acordo com as normas orientadoras para a constituição desses territórios adotadas pelo Despacho Normativo n.º 20/2012, de 3 de outubro, e pelo Despacho n.º 7798/2023, de 28 de julho.
 
 2 - Esta medida localiza-se em territórios em risco de pobreza, exclusão social e/ou com prevalência de migrantes, com grande diversidade de línguas maternas, de acordo com critérios de insucesso escolar, risco de abandono, situação económica e outros mecanismos potenciadores de exclusão.
 
@@ -29,3 +29,5 @@ i) Parcerias que permitam aos alunos a diversificação da oferta educativa no d
 j) O exercício de cidadania plena dos jovens para a melhoria da comunidade onde estão inseridos, envolvendo-os nos processos de decisão (institucional, local, regional e nacional).
 
 > Nota: [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617) A alteração produzida pela Portaria n.º 268/2025/1, de 15 de julho, produz efeitos a 2023-10-31, data de entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), produz efeitos a partir de 2023-10-31

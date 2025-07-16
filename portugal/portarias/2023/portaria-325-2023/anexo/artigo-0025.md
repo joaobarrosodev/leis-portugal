@@ -8,7 +8,7 @@ b) Bolsas para material de estudo fixadas em função do grau de carência econ�
 
 c) Bolsas de formação atribuídas a pessoas desempregadas ou em risco de desemprego, nos termos definidos em diploma próprio, que não sejam beneficiários da bolsa prevista na alínea a), bem como a pessoas que se encontrem em risco de exclusão social ou com deficiência e/ou incapacidade, não podendo, em regra, o valor máximo mensal elegível dessa bolsa ultrapassar o valor de 50 % do IAS, sendo que este valor pode ascender a 65 % do IAS quando forem destinatários pessoas com deficiência e/ou incapacidade;
 
-d) Bolsas de estudo e de formação avançada atribuídas a estudantes e bolseiros no âmbito das ofertas promovidas pelas instituições do ensino superior e de outras instituições e centros de investigação científica, incluindo apoios concedidos para a realização de doutoramentos, nas condições e montantes definidos na regulamentação de enquadramento aplicável às ações desta natureza;
+d) Bolsas de estudo e outros subsídios de formação avançada atribuídos a estudantes e bolseiros no âmbito das ofertas promovidas pelas instituições do ensino superior e de outras instituições e centros de investigação científica, incluindo apoios concedidos para a realização de doutoramentos, nas condições e montantes definidos na regulamentação de enquadramento aplicável às ações desta natureza;
 
 e) Encargos com remunerações dos ativos em formação, desde que esta decorra por conta da respetiva entidade patronal e durante o período normal de trabalho, calculados de acordo com a seguinte fórmula:
 
@@ -34,6 +34,8 @@ iv) A cumulação das formas de apoio previstas nas subalíneas anteriores, em s
 
 v) Em montante equivalente ao custo das viagens realizadas em outros meios de transporte no caso de formandos com deficiência condicionada;
 
+vi) Em montante equivalente ao custo das viagens realizadas quando esteja em causa encargos relacionados com o projeto piloto de Partilha de Turmas no âmbito do ensino profissional;
+
 g) Encargos com alimentação de formandos, nos seguintes termos:
 
 i) No caso de estarem a frequentar ofertas de formação desenvolvidas em entidades formadoras que ofereçam serviços de refeitório, devem ser atribuídos em espécie ou, quando não exista este serviço ou não seja possível a sua utilização por toda a comunidade de formandos, o pagamento ao formando de um valor que não pode ultrapassar o montante previsto na subalínea seguinte, exceto nas condições previstas na alínea j), caso em que pode haver lugar ao pagamento desse valor em dobro, nos termos da subalínea iii);
@@ -42,7 +44,7 @@ ii) Independentemente da sua situação face ao emprego, em montante igual ao at
 
 iii) Encargos com alimentação de formandos referentes a um segundo subsídio de refeição de valor igual ao estabelecido na subalínea ii), nos casos em que haja lugar à atribuição de subsídio de alojamento, conforme previsto na alínea j), podendo ser este atribuído em espécie, se aplicável.
 
-h) Encargos com despesas com o acolhimento de filhos menores, filhos com deficiência e adultos dependentes a cargo dos formandos, incluindo o transporte e alimentação supletiva, sempre que necessário, ainda que provido por entidade terceira que não a da guarda do descendente, até ao limite máximo mensal de 50 % do IAS, sendo este encargo extensível também a menores e pessoas com deficiência que integrem o agregado familiar do formando, designadamente enteados;
+h) Encargos com despesas com o acolhimento de filhos menores, filhos com deficiência e adultos dependentes a cargo dos formandos, incluindo o transporte e alimentação supletiva, sempre que necessário, ainda que provido por entidade terceira que não a da guarda do dependente, até ao limite máximo mensal de 50 % do IAS, sendo este encargo extensível também a menores e pessoas com deficiência que integrem o agregado familiar do formando, designadamente enteados, quando os formandos demonstrem que a realização das despesas referidas se justifica pela frequência da formação;
 
 i) Encargos com seguros de acidentes pessoais dos formandos inativos, desempregados, bem como dos empregados que frequentem formação por sua iniciativa;
 
@@ -56,11 +58,11 @@ j) Subsídio de alojamento, até ao limite máximo mensal de 50 % do IAS, atribu
 
 5 - Quando a formação decorra fora do território nacional são elegíveis as despesas com viagens ao estrangeiro, no início e no fim da formação, bem como as respetivas ajudas de custo, durante o período em que aquela decorra.
 
-6 - A concessão de ajudas de custo, nos termos do disposto no número anterior, relativamente aos formandos que frequentem ações dos níveis de qualificação 1, 2, 3 e 4, definidos nos termos da Portaria n.º 782/2009, de 23 de julho, é fixada de acordo com as regras e montantes correspondentes ao escalão mais baixo estabelecido para os trabalhadores que exercem funções públicas e para os que frequentem ações dos níveis 5 e 6, definidos nos termos da mesma portaria, de acordo com o valor praticado para os trabalhadores que exercem funções públicas com remunerações base que se situam entre os níveis remuneratórios 18 e 9.
+6 - A concessão de ajudas de custo, nos termos do disposto nos números anteriores, relativamente aos formandos que frequentem ações dos níveis de qualificação 1, 2, 3 e 4, definidos nos termos da Portaria n.º 782/2009, de 23 de julho, é fixada de acordo com as regras e montantes correspondentes ao escalão mais baixo estabelecido para os trabalhadores que exercem funções públicas e para os que frequentem ações dos níveis 5 e 6, definidos nos termos da mesma portaria, de acordo com o valor praticado para os trabalhadores que exercem funções públicas com remunerações base que se situam entre os níveis remuneratórios 18 e 9.
 
-7 - No setor da pesca e aquicultura, aos profissionais sem vínculo contratual ou quando este seja interrompido para a realização da formação, pode ser atribuído um apoio mensal máximo de montante equivalente a 70 % do IAS, quando estes frequentem ações de formação que lhes sejam especificamente dirigidas, não podendo o formando receber o apoio no âmbito da mesma ação mais do que uma vez.
+7 - No setor da pesca e aquicultura, aos profissionais sem vínculo contratual ou quando este seja interrompido para a realização da formação, pode ser atribuído um apoio mensal máximo de montante equivalente a 70 % do IAS, quando estes frequentem ações de formação que lhes sejam especificamente dirigidas.
 
-8 - No setor da agricultura, aos agricultores não empresários, à mão de obra agrícola familiar e aos trabalhadores eventuais do setor agrícola, pode ser atribuído um apoio mensal máximo de montante equivalente a 70 % do IAS, quando estes frequentem ações de formação que lhes sejam especificamente dirigidas, não podendo o formando receber o apoio no âmbito da mesma ação mais do que uma vez.
+8 - No setor da agricultura, aos agricultores não empresários, à mão-de-obra agrícola familiar e aos trabalhadores eventuais do setor agrícola pode ser atribuído um apoio mensal máximo de montante equivalente a 70 % do IAS quando estes frequentem ações de formação que lhes sejam especificamente dirigidas.
 
 9 - O pagamento da bolsa de profissionalização prevista na alínea a) e da bolsa de formação prevista na alínea c), ambas do n.º 1, bem como os encargos com despesas de alimentação, dependem da assiduidade dos formandos registada na frequência da formação.
 
@@ -90,6 +92,12 @@ Nhf = número mensal de horas de formação frequentadas pelo formando.
 
 17 - Pode ser atribuído apoio ao formando para a frequência da mesma ação e/ou curso apenas nos casos em que a ação e/ou curso anterior não seja concluída com aproveitamento por motivo atendível ou se a ação foi constituída por vários módulos e o reingresso permitir a conclusão com sucesso, levando à certificação da mesma.
 
+18 - Pode ainda ser atribuído apoio ao formando para a frequência do mesmo curso ou partes deste quando estejam em causa atividades e profissões regulamentadas em que se verifiquem exigências legais que obriguem à sua repetição.
+
+> Nota: [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617) A alteração produzida pela Portaria n.º 268/2025/1, de 15 de julho, produz efeitos a 2023-10-31, data de entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão. O disposto no n.º 18 do presente artigo produz efeitos a 2023-10-31, data de entrada em vigor da Portaria n.º 325/2023, de 30 de outubro, sem quaisquer limitações.
+
 > Nota: [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291) As alterações introduzidas pela Portaria n.º 152/2024/1 ao presente artigo, produzem efeitos a partir de 31 de outubro de 2023, desde que as decisões de financiamento de candidaturas ainda não tenham sido proferidas pela autoridade de gestão.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), produz efeitos a partir de 2023-10-31
 
 > Alterado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18

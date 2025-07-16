@@ -32,10 +32,12 @@ f) Programa Regional do Algarve (PR Algarve 2030).
 
 4 - Os Programas referidos no número anterior são financiados pelo FSE+ e, no que se refere aos programas previstos nas alíneas b), c) e e) também pelo FTJ.
 
-5 - O presente regulamento tem aplicação em todo o território de Portugal Continental, sem prejuízo da delimitação geográfica de cada programa, área e tipologia de operação especificada nas tabelas que constam dos anexos i e ii a este regulamento, que do mesmo constituem parte integrante.
+5 - O presente Regulamento tem aplicação em todo o território de Portugal continental, sem prejuízo da delimitação geográfica de cada programa, área e tipologia de operação especificada nas tabelas que constam do anexo i deste Regulamento, que do mesmo constituem parte integrante.
 
 6 - As tabelas referidas no número anterior integram as tipologias de operação constantes nos textos programáticos dos programas financiadores previstos no n.º 3.
 
 7 - As disposições específicas aplicáveis às tipologias de operação integradas nas tabelas do anexo i constam das secções dos capítulos ii e seguintes do título iii do presente regulamento, sendo os demais aspetos relacionados com a apresentação e operacionalização das candidaturas, bem como com o financiamento das operações regulados nos avisos para apresentação das candidaturas, nos termos do disposto no n.º 2 do artigo 12.º do Decreto-Lei n.º 20-A/2023, de 22 de março.
 
-8 - As tipologias de operação integradas nas tabelas do anexo ii são objeto de regulamentação em momento posterior à entrada em vigor do presente regulamento, sem prejuízo do disposto no n.º 6 do artigo 12.º do Decreto-Lei n.º 20-A/2023, de 22 de março.
+8 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
