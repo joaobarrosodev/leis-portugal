@@ -1,14 +1,14 @@
 ###### Artigo 10.º — Divulgação
 
-1 - As entidades gestoras divulgam, no boletim do mercado, no sítio na Internet ou no sítio na Internet da CMVM, nos termos e prazos aplicáveis aos emitentes com acções admitidas à negociação em mercado regulamentado, os elementos mencionados:
+1 - Na sequência da comunicação prevista no artigo anterior, a CMVM divulga no seu sítio da Internet:
 
-a) Na alínea a) do n.º 1 do artigo 11.º relativamente aos primeiro e terceiro trimestres de cada exercício, de acordo com o Anexo II da Instrução da CMVM n.º 11/2011 - Informação Estatística sobre as Entidades Gestoras de Mercados, Sistemas e Serviços;
+a) As informações financeiras previstas nas alíneas b) e c) do n.º 4 do artigo anterior, nos termos aplicáveis aos emitentes com ações admitidas à negociação em mercado regulamentado;
 
-b) Nas alíneas b) e c) do n.º 1 do artigo 11.º;
+b) Os factos supervenientes referidos na alínea b) do n.º 5 do artigo anterior.
 
-c) Na alínea b) do n.º 2 do artigo 11.º
+2 - As entidades gestoras divulgam no seu sítio da Internet as regras de funcionamento de cada mercado, sistema ou serviço por si geridos ou prestado, bem como as regras de acesso aos mesmos pelos membros, participantes ou aderentes, antes da sua entrada em vigor.
 
-2 - Nos locais referidos no n.º 1 e no prazo máximo de seis meses após a concessão do registo pela CMVM, e sempre antes da entrada em funcionamento de cada mercado, sistema ou serviço por si geridos ou prestado as entidades gestoras divulgam as regras de funcionamento destes, bem como as regras de acesso aos mesmos pelos membros, participantes ou aderentes.
+> Alterado pelo/a Artigo 7.º do/a [Regulamento da CMVM n.º 4/2025 - Diário da República n.º 135/2025, Série II de 2025-07-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/4-2025-925084526), em vigor a partir de 2025-07-17.
 
 > Alterado pelo/a Artigo 15.º do/a [Regulamento da CMVM n.º 1/2015 - Diário da República n.º 63/2015, Série II de 2015-03-31](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2015-66888326), em vigor a partir de 2015-04-30.
 

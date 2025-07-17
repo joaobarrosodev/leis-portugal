@@ -91,3 +91,19 @@
 [Anexo VI — Declaração](anexo-vi/anexo.md)
 
 [Anexo VII — Questionário e incompatibilidade dos membros do órgão de fiscalização de entidade gestora de sistema de negociação multilateral ou organizado](anexo-vii/anexo.md)
+
+## Anexo VIII — Comunicação de Informação Financeira à CMVM
+
+> Aditado pelo/a Artigo 8.º do/a [Regulamento da CMVM n.º 4/2025 - Diário da República n.º 135/2025, Série II de 2025-07-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/4-2025-925084526), em vigor a partir de 2025-07-17.
+
+#### Secção I — Comunicação de informação financeira mensal
+
+> Aditado pelo/a Artigo 8.º do/a [Regulamento da CMVM n.º 4/2025 - Diário da República n.º 135/2025, Série II de 2025-07-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/4-2025-925084526), em vigor a partir de 2025-07-17.
+
+[Subsecção I — Tipos de ficheiros](anexo-viii/subseccao-i.md)
+
+[Subsecção II — Ficheiro “IFE” em formato “DAT”](anexo-viii/subseccao-ii.md)
+
+[Subsecção III — Ficheiro “IFE” em formato “PDF”](anexo-viii/subseccao-iii.md)
+
+[Secção II — Comunicação de informação financeira semestral e anual](anexo-viii/seccao-ii.md)
