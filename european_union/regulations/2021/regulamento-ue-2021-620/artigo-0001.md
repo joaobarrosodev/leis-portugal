@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1. O presente regulamento estabelece regras de execução para as doenças listadas dos animais referidas no artigo 9.º, n.º 1, alíneas a), b) e c), do Regulamento (UE) 2016/429, no que diz respeito ao estatuto de indemnidade de doença e de não vacinação de determinados Estados-Membros ([^1^](http://publications.europa.eu/resource/cellar/68a56885-098b-11f0-b1a3-01aa75ed71a1.0018.02/DOC_1#E0001)) ou respetivas zonas ou compartimentos, bem como à aprovação de programas de erradicação para essas doenças listadas.
+1. O presente regulamento estabelece regras de execução para as doenças listadas dos animais referidas no artigo 9.º, n.º 1, alíneas a), b) e c), do Regulamento (UE) 2016/429, no que diz respeito ao estatuto de indemnidade de doença e de não vacinação de determinados Estados-Membros ([^1^](http://publications.europa.eu/resource/cellar/dccc71da-8812-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0001)) ou respetivas zonas ou compartimentos, bem como à aprovação de programas de erradicação para essas doenças listadas.
 
 2. Os anexos do presente regulamento contêm as listas dos Estados-Membros ou respetivas zonas ou compartimentos cujo estatuto de indemnidade de doença ou cujos programas de erradicação são considerados aprovados, em conformidade com o artigo 280.º do Regulamento (UE) 2016/429, bem como aqueles cujo estatuto de indemnidade de doença e cujos programas de erradicação são devidamente aprovados pelo presente regulamento e também devidamente enumerados nos seus anexos.
 

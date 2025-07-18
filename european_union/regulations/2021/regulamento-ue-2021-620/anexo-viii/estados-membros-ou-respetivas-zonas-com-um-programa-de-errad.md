@@ -1,5 +1,5 @@
-### ESTADOS-MEMBROS OU RESPETIVAS ZONAS COM UM PROGRAMA DE ERRADICAÇÃO APROVADO PARA A INFEÇÃO PELO VFCO
+### Estados-Membros ou respetivas zonas com um programa de erradicação aprovado para a infeção pelo VFCO
 
 | Estado-Membro | Território | Data da aprovação inicial a que se refere o artigo 15.º, n.º 2, do Regulamento Delegado (UE) 2020/689 |
 | --- | --- | --- |
-| Espanha | Comunidad Autónoma de Aragon: Ejea de los Caballeros, Sos del Rey Católico na provincia de Zaragoza Provincia de Huesca Comunidad Autónoma de Andalucía Comunidad Autónoma de Castilla-La Mancha: Provincia de Albacete Provincia de Ciudad Real Provincia de Cuenca Guadalajara e Pastrana na provincia de Guadalajara Provincia de Toledo Comunidad Autónoma de Asturias Comunidad Autónoma de Cantabria Comunidad Autónoma de las Islas Baleares Comunidad Autónoma de Castilla y León Provincia de Ávila Condado de Treviño, La Puebla de Arganzón na provincia de Burgos Provincia de Salamanca Cantalejo, Carbonero El Mayor, Santa María la Real de Nieva, Segovia, Villacastín na provincia de Segovia Alcañices, Bermillo de Sayago, Puebla de Sanabria, na provincia de Zamora Comunidad Autónoma de Cataluña Comunidad Autónoma de Extremadura Comunidad Autónoma de Galicia Comunidad Autónoma de Madrid Comunidad Autónoma de Murcia Comunidad Autónoma de Navarra Comunidad Autónoma del País Vasco Comunidad Autónoma de Valencia: provincia de Alicante. | 21.2.2022 |
+| Espanha | Comunidad Autónoma de las Islas Baleares | 21.2.2022 |

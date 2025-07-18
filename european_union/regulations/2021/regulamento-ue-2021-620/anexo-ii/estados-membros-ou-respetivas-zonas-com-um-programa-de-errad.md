@@ -1,6 +1,6 @@
 ### Estados-Membros ou respetivas zonas com um programa de erradicação aprovado para a infeção pelo CMTB
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/68a56885-098b-11f0-b1a3-01aa75ed71a1.0018.02/DOC_1#E0004) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/dccc71da-8812-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0004) | Território |
 | --- | --- |
 | Bulgária | Todo o território |
 | Croácia | Todo o território |
