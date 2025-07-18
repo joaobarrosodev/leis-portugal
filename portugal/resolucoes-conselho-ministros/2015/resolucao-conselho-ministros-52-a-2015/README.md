@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-07-23 | Resolução do Conselho de Ministros n.º 52-A/2015 |
 | 2017-01-04 | Resolução do Conselho de Ministros n.º 84-O/2016 |
 | 2021-10-16 | Resolução do Conselho de Ministros n.º 140/2021 |
+| 2025-07-18 | Resolução do Conselho de Ministros n.º 112/2025 |
