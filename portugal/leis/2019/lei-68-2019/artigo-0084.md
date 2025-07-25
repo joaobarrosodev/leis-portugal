@@ -16,4 +16,6 @@ d) Propor ao magistrado coordenador da comarca a emissão de ordens ou instruç�
 
 4 - Os coordenadores setoriais podem beneficiar de redução de serviço a decidir pelo Conselho Superior do Ministério Público, sob proposta do magistrado coordenador de comarca.
 
-5 - Os coordenadores setoriais podem frequentar o curso de formação referido no artigo 97.º da Lei da Organização do Sistema Judiciário.
+5 - Os coordenadores setoriais podem frequentar o curso de formação referido no artigo 102.º da Lei da Organização do Sistema Judiciário.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 57/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/57-2025-926123337), em vigor a partir de 2025-07-25

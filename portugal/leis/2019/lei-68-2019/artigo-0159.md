@@ -4,4 +4,6 @@
 
 2 - As funções previstas no número anterior são exercidas em comissão de serviço por um período de três anos, renovável por duas vezes.
 
-3 - O diretor de DIAP pode frequentar o curso de formação referido no artigo 97.º da Lei da Organização do Sistema Judiciário.
+3 - O diretor de DIAP pode frequentar o curso de formação referido no artigo 102.º da Lei da Organização do Sistema Judiciário.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 57/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/57-2025-926123337), em vigor a partir de 2025-07-25
