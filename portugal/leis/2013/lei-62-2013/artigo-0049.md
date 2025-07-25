@@ -2,8 +2,10 @@
 
 1 - O Conselho Superior da Magistratura fixa, sempre que o julgar conveniente, sob proposta do Presidente do Supremo Tribunal de Justiça, o número de juízes que compõem cada secção.
 
-2 - Cabe ao Presidente do Supremo Tribunal de Justiça distribuir os juízes pelas secções, tomando sucessivamente em conta o seu grau de especialização, a conveniência do serviço e a preferência manifestada.
+2 - Cabe ao Presidente do Supremo Tribunal de Justiça distribuir os juízes pelas diferentes unidades de cada uma das secções referidas no artigo 47.º, tomando em conta a especialização nas matérias referidas nos n.ºs 2 e 3 do artigo 54.º e a conveniência do serviço.
 
 3 - O Presidente do Supremo Tribunal de Justiça pode autorizar a mudança de secção ou a permuta entre juízes de secções diferentes, com observância do disposto no número anterior.
 
 4 - Quando o relator mudar de secção, mantém-se a sua competência e a dos seus adjuntos que tenham tido visto para julgamento.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 57/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/57-2025-926123337), em vigor a partir de 2025-07-25

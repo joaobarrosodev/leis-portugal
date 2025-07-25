@@ -4,7 +4,7 @@ Compete às secções, segundo a sua especialização:
 
 a) Julgar recursos;
 
-b) Julgar as ações propostas contra juízes de direito e juízes militares de primeira instância, procuradores da República e procuradores-adjuntos, por causa das suas funções;
+b) Julgar as ações propostas contra juízes de direito e juízes militares de primeira instância e procuradores da República, por causa das suas funções;
 
 c) Julgar processos por crimes cometidos pelos magistrados e juízes militares referidos na alínea anterior e recursos em matéria contraordenacional a eles respeitantes;
 
@@ -17,3 +17,5 @@ f) Julgar, por intermédio do relator, os termos dos recursos que lhe estejam co
 g) Praticar, nos termos da lei de processo, os atos jurisdicionais relativos ao inquérito, dirigir a instrução criminal, presidir ao debate instrutório e proferir despacho de pronúncia ou não pronúncia nos processos referidos na alínea c);
 
 h) Exercer as demais competências conferidas por lei.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 57/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/57-2025-926123337), em vigor a partir de 2025-07-25

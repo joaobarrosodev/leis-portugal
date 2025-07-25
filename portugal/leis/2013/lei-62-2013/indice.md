@@ -56,6 +56,14 @@
 
 [Artigo 21.º — Direitos, deveres e incompatibilidades](artigo-0021.md)
 
+### Capítulo V — Assessores
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 57/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/57-2025-926123337), em vigor a partir de 2025-07-25
+
+[Artigo 21.º-A — Funções do assessor](artigo-0021-a.md)
+
+[Artigo 21.º-B — Direitos, deveres e incompatibilidades](artigo-0021-b.md)
+
 ## Título III — Tribunais
 
 [Artigo 22.º — Independência dos tribunais](artigo-0022.md)
@@ -545,6 +553,10 @@
 [Artigo 184.º — Índice remuneratório](artigo-0184.md)
 
 [Artigo 185.º — Estatuto remuneratório](artigo-0185.md)
+
+[Artigo 185.º-A — Provimento de vagas nas magistraturas](artigo-0185-a.md)
+
+[Artigo 185.º-B — Prestação de serviço judicial por magistrados jubilados](artigo-0185-b.md)
 
 [Artigo 186.º — Intervenção dos juízes de círculo](artigo-0186.md)
 
