@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-01-01 | Lei n.º 114/2017 |
 | 2020-01-01 | Lei n.º 67/2019 |
 | 2020-04-01 | Lei n.º 2/2020 |
+| 2025-07-25 | Lei n.º 57/2025 |
