@@ -182,7 +182,7 @@
 
 [Artigo 56.º — Administração, serviços de apoio e assessores](anexo/artigo-0056.md)
 
-[Artigo 56.º-A — Gabinetes de apoio](anexo/artigo-0056-a.md)
+[Artigo 56.º-A — Assessores](anexo/artigo-0056-a.md)
 
 ## Título II — Estatuto dos juízes
 
@@ -254,7 +254,7 @@
 
 [Artigo 81.º — Competência do secretário](anexo/artigo-0081.md)
 
-[Artigo 82.º — Inspetores e secretários de inspeção](anexo/artigo-0082.md)
+[Artigo 82.º — Inspeção e processos disciplinares](anexo/artigo-0082.md)
 
 [Artigo 83.º — Competência dos inspectores](anexo/artigo-0083.md)
 

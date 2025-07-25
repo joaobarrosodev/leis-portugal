@@ -8,7 +8,9 @@
 
 4 - Os tribunais da jurisdição administrativa e fiscal dispõem de serviços administrativos de apoio, regulados na lei.
 
-5 - Sem prejuízo do disposto no artigo seguinte, os tribunais da jurisdição administrativa e fiscal dispõem de assessores que coadjuvam os magistrados judiciais.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 57/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/57-2025-926123337), em vigor a partir de 2025-07-25
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
