@@ -1,6 +1,6 @@
 ## Anexo II — Termo de aceitação
 
-(a que se refere o n.º 9 do artigo 9.º, para pessoas singulares)
+(a que se refere o n.º 10 do artigo 9.º, para pessoas singulares)
 
 Na sequência da candidatura apresentada ao SOLENERGE, apoiada pelo Plano de Recuperação e Resiliência, nos termos do AAC n.º [...] (identificar o aviso), é celebrado o presente termo de aceitação, com [...] (identificação do Beneficiário Final), com domicílio fiscal em [...], adiante designado por Beneficiário Final, o qual se rege pelas seguintes cláusulas:
 
@@ -8,9 +8,9 @@ Cláusula primeira
 
 Objeto
 
-1 - O presente termo de aceitação tem por objeto a concessão de um apoio financeiro para aplicação na execução, pelo beneficiário, do projeto de investimento n.º [...] com um montante de investimento elegível global de [...] (identificação por extenso), nos termos em que foi aprovado e que se considera parte integrante do presente termo de aceitação.
+1 - O presente termo de aceitação tem por objeto a concessão de um apoio financeiro para aplicação na execução, pelo beneficiário, do projeto de investimento n.º [...], correspondente à aquisição e instalação de um sistema solar fotovoltaico, com um montante de investimento elegível global de [...] (identificação por extenso), nos termos em que foi aprovado e que se considera parte integrante do presente termo de aceitação.
 
-2 - O período de execução deste investimento tem um prazo máximo de 6 meses a contar da data de notificação da decisão favorável do beneficiário e decorre entre [...] < [Data de notificação]> [...] e [...] < [Data notificação + 6 meses]> [...]
+2 - O período de execução do investimento referido no número anterior tem um prazo máximo de 4 meses a contar da data de notificação da decisão favorável do beneficiário e decorre entre [...] <[Data de notificação]> [...] e [...] <[Data notificação + 4 meses]> [...].
 
 Cláusula segunda
 
@@ -18,9 +18,9 @@ Decisão favorável condicionada
 
 Conforme estabelecido na decisão de aprovação da respetiva concessão, a atribuição do apoio fica sujeito às seguintes condições:
 
-a) Execução da instalação conforme aprovado pela entidade gestora e constante no parecer de admissibilidade da candidatura, nos termos do artigo 9.º Decreto Regulamentar Regional n.º [...]/2022/A de [...] de [...], no prazo máximo de seis meses.
+a) Execução da instalação conforme aprovado pela entidade gestora e constante no parecer de admissibilidade da candidatura, nos termos do artigo 9.º do Decreto Regulamentar Regional n.º [...]/2022/A, de [...] de [...], no prazo máximo de quatro meses.
 
-b) Apresentação, através da plataforma, da documentação prevista no artigo 10.º do Decreto Regulamentar Regional n.º [...]/2022/A de [...] de [...], no prazo máximo de seis meses.
+b) Apresentação, através da plataforma, da documentação prevista no artigo 10.º do Decreto Regulamentar Regional n.º [...]/2022/A, de [...] de [...], no prazo máximo de quatro meses.
 
 Cláusula terceira
 
@@ -101,3 +101,5 @@ O beneficiário final
 (assinatura)
 
 > Nota: [Artigo 3.º, Decreto Regulamentar Regional n.º 21/2025/A - Diário da República n.º 142/2025, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2025-926311145) As alterações introduzidas no presente artigo, aplicam-se aos processos de candidatura que se encontrem pendentes 26 de julho de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 21/2025/A - Diário da República n.º 142/2025, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2025-926311145), em vigor a partir de 2025-07-26

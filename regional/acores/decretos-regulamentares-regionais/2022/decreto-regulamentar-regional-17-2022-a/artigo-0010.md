@@ -8,7 +8,7 @@ a) Certidão de não dívida do candidato perante a Autoridade Tributária e Adu
 
 b) Certidão de não dívida do candidato perante a Segurança Social, válida, ou, preferencialmente, autorização de consentimento de consulta da situação contributiva;
 
-c) Fatura, onde conste o número de painéis fotovoltaicos a instalar, os quais são propostos para atribuição de incentivo;
+c) Fatura, onde conste o número de painéis fotovoltaicos instalados, os quais são propostos para atribuição do incentivo;
 
 d) Declaração do vendedor a atestar a entrega dos equipamentos adquiridos e que estes são novos;
 
@@ -32,11 +32,13 @@ iii) Não deter nem ter detido capital numa percentagem superior a 50 %, por si 
 
 iv) Não ser uma empresa em dificuldade, de acordo com a definição prevista na regulamentação europeia aplicável.
 
-3 - Caso o candidato não apresente a documentação exigida nos termos do n.º 2 do presente artigo, no prazo máximo de seis meses, a sua candidatura é dada por não elegível, sem prejuízo de poder voltar a apresentar nova candidatura, devidamente instruída.
+3 - Caso o candidato não apresente a documentação exigida nos termos do n.º 2, no prazo máximo de quatro meses, a sua candidatura é considerada não elegível, sem prejuízo do disposto no número seguinte.
 
-4 - A fase de análise conclui-se com a comunicação ao beneficiário sobre a elegibilidade dos equipamentos propostos e do montante do incentivo aprovado.
+4 - O prazo referido no número anterior pode ser prorrogado, mediante pedido do candidato, desde que o mesmo seja fundamentado em motivo que não lhe possa ser imputado.
 
-5 - Após comunicação ao beneficiário há lugar ao pagamento do incentivo, nos seguintes termos:
+5 - A fase de análise conclui-se com a comunicação ao beneficiário sobre a elegibilidade dos equipamentos propostos e do montante do incentivo aprovado.
+
+6 - Após comunicação ao beneficiário há lugar ao pagamento do incentivo, nos seguintes termos:
 
 a) A concessão do incentivo é formalizada mediante despacho do membro do Governo Regional que tutela a entidade gestora;
 
@@ -45,3 +47,5 @@ b) O pagamento do incentivo é efetuado por transferência bancária para a cont
 c) A listagem nominal dos incentivos atribuídos é publicada no Jornal Oficial da Região Autónoma dos Açores.
 
 > Nota: [Artigo 3.º, Decreto Regulamentar Regional n.º 21/2025/A - Diário da República n.º 142/2025, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2025-926311145) As alterações introduzidas no presente artigo, aplicam-se aos processos de candidatura que se encontrem pendentes 26 de julho de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 21/2025/A - Diário da República n.º 142/2025, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2025-926311145), em vigor a partir de 2025-07-26

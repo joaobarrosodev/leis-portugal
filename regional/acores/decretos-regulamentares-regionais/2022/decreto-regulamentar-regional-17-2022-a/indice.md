@@ -54,6 +54,8 @@
 
 [Artigo 18.º — Produção de efeitos](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Declaração de autorização de instalação](anexo-i/anexo.md)
 
 [Anexo II — Termo de aceitação](anexo-ii/anexo.md)
