@@ -48,13 +48,13 @@ i) Nome e número do concurso do jogo principal.
 
 11 - O recibo emitido pelo terminal de jogo é o único título válido para solicitar o pagamento do(s) prémio(s) e constitui a única prova de participação no sorteio para o qual apostas foram realizadas através do referido terminal.
 
-12 - Para as apostas realizadas através de outros canais da plataforma de acesso multicanal do departamento de jogos, nomeadamente o sítio da Internet www.jogossantascasa.pt, o cartão de jogador com o qual foi efetuada a aposta é o único documento válido para solicitar o pagamento dos prémios e constitui a única prova de participação nos sorteios.
+12 - Para as apostas realizadas através de outros canais da plataforma de acesso multicanal do departamento de jogos, nomeadamente o sítio da Internet www.jogossantacasa.pt, o cartão de jogador com o qual foi efetuada a aposta é o único documento válido para solicitar o pagamento dos prémios e constitui a única prova de participação nos sorteios.
 
 13 - A participação nos sorteios mediante registo e validação informáticos só é válida quando, reunidos os demais pressupostos legais, ocorram cumulativamente os seguintes factos:
 
 a) As apostas no jogo principal e as apostas no «Totosorteio» tenham sido registadas validamente e não tenham sido anuladas nos suportes informáticos do sistema central, de acordo com os requisitos e procedimentos estabelecidos no presente regulamento;
 
-b) A cópia de segurança dos suportes referidos na alínea anterior se encontre em poder do júri dos concursos e arquivada, sob sua custódia, antes do início do sorteio semanal do «Totosorteio».
+b) A cópia de segurança dos suportes referidos na alínea anterior se encontre em poder do júri dos concursos e arquivada, sob sua custódia, antes do início do respetivo sorteio do «Totosorteio».
 
 14 - Para todos os efeitos, entendem-se como cópia de segurança dos registos existentes no sistema central os suportes informáticos obtidos a partir daquele, em que se encontre registada a informação respeitante à identificação de todas as apostas participantes em cada sorteio.
 
@@ -65,3 +65,7 @@ b) A cópia de segurança dos suportes referidos na alínea anterior se encontre
 17 - Os únicos títulos válidos para solicitação do pagamento dos prémios são exclusivamente os referidos nos números anteriores.
 
 18 - Se as apostas não puderem, por qualquer motivo, participar no sorteio do «Totosorteio», os apostadores apenas têm direito à devolução dos montantes que tiverem pago.
+
+> Nota: [Artigo 5.º, Portaria n.º 264-B/2025/1 - Diário da República n.º 131/2025, Suplemento, Série I de 2025-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/264-b-2025-924488402) As alterações introduzidas no presente artigo aplicam-se às apostas registadas para participarem nos sorteios que se realizem a partir do dia 29 de agosto de 2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 264-B/2025/1 - Diário da República n.º 131/2025, Suplemento, Série I de 2025-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/264-b-2025-924488402), em vigor a partir de 2025-07-26
