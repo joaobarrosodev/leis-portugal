@@ -4,7 +4,11 @@
 
 ### Capítulo I — ORGANIZAÇÃO DO GOVERNO
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05
+
 #### Secção I — ESTRUTURA DO GOVERNO
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05
 
 [Artigo 1.º — Composição](artigo-0001.md)
 
@@ -18,6 +22,8 @@
 
 #### Secção II — COMPETÊNCIA DOS MEMBROS DO GOVERNO
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05
+
 [Artigo 6.º — Competência do Primeiro-Ministro](artigo-0006.md)
 
 [Artigo 7.º — Ausências e impedimentos do Primeiro-Ministro](artigo-0007.md)
@@ -29,6 +35,8 @@
 [Artigo 10.º — Competência dos secretários de Estado](artigo-0010.md)
 
 #### Secção III — ORGÂNICA DO GOVERNO
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05
 
 [Artigo 11.º — Negócios Estrangeiros](artigo-0011.md)
 
@@ -77,6 +85,8 @@
 [Artigo 33.º — Estruturas ou unidades de missão](artigo-0033.md)
 
 ### Capítulo II — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05
 
 [Artigo 34.º — Procedimento de alienação](artigo-0034.md)
 

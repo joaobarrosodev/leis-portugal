@@ -19,3 +19,5 @@ e) A Inspeção-Geral da Administração Interna.
 4 - A Ministra da Administração Interna exerce a tutela sobre o Instituto Superior de Ciências Policiais e de Segurança Interna, em coordenação com o Ministro da Educação, Ciência e Inovação no que respeita às matérias de ensino e investigação.
 
 5 - A Ministra da Administração Interna exerce ainda os poderes que lhe são conferidos pelos n.<sup>os </sup>3 e 4 do artigo 14.º, pelo n.º 8 do artigo 17.º e pela alínea b) do n.º 4 do artigo 22.º.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05

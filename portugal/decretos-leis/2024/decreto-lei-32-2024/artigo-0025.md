@@ -31,3 +31,5 @@ b) O Conselho Nacional do Ambiente e do Desenvolvimento Sustentável;
 c) A Estrutura de Missão do Programa Temático Ação Climática e Sustentabilidade.
 
 9 - A Ministra do Ambiente e Energia exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 11.º, pelo n.º 5 do artigo 15.º, pela alínea b) do n.º 4 do artigo 22.º, pelos n.<sup>os </sup>12 e 17 do artigo 23.º e pelos n.<sup>os </sup>7 e 13 do artigo 27.º.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05

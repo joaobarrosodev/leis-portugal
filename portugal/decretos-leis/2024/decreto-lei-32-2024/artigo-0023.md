@@ -71,3 +71,5 @@ b) O Conselho Nacional para o Empreendedorismo e a Inovação.
 21 - Sem prejuízo dos poderes legalmente conferidos ao Conselho de Ministros e ao Ministro de Estado e das Finanças, o Ministro da Economia exerce as competências que lhe são conferidas por lei sobre as entidades do setor empresarial do Estado, no domínio das matérias referidas no n.º 1.
 
 22 - O Ministro da Economia exerce ainda os poderes que lhe são conferidos pelos n.<sup>os </sup>6 e 8 do artigo 11.º, pelo n.º 7 do artigo 17.º, pelo n.º 5 do artigo 18.º, pelos n.<sup>os </sup>9, 12 e 13 do artigo 20.º, pela alínea b) do n.º 4 e pelo n.º 6 do artigo 22.º, pelos n.<sup>os </sup>6 e 7 do artigo 24.º, pelos n.<sup>os </sup>3 e 9 do artigo 27.º e pelo n.º 5 do artigo 28.º.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05

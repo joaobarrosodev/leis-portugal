@@ -45,3 +45,5 @@ p) Secretário de Estado da Modernização e da Digitalização.
 6 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes do Primeiro-Ministro, nos termos do respetivo diploma orgânico.
 
 7 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes do Ministro da Presidência, do Ministro Adjunto e da Coesão Territorial, do Ministro dos Assuntos Parlamentares, do Ministro das Infraestruturas e Habitação, da Ministra da Juventude e Modernização e da Ministra da Cultura.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05

@@ -11,3 +11,5 @@
 5 - Salvo indicação em contrário do Primeiro-Ministro, este é substituído, no exercício das suas funções de presidência e de coordenação, durante as suas ausências ou impedimentos, pelo ministro que não se encontre ausente ou impedido, de acordo com a ordem estabelecida no artigo 2.º
 
 6 - Cada ministro é substituído, nas suas ausências ou impedimentos, pelo secretário de Estado que indicar ao Primeiro-Ministro, através de comunicação eletrónica dirigida ao Secretário de Estado da Presidência do Conselho de Ministros.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05

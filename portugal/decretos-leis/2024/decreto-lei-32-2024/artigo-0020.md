@@ -53,3 +53,5 @@ b) O Conselho Nacional para o Empreendedorismo e a Inovação.
 13 - O Ministro da Educação, Ciência e Inovação, conjuntamente com a Ministra do Trabalho, Solidariedade e Segurança Social, exerce os poderes de superintendência e a tutela, nas matérias da sua competência, sobre a Agência Nacional para a Qualificação e o Ensino Profissional, I. P., em coordenação com o Ministro da Economia.
 
 14 - O Ministro da Educação, Ciência e Inovação exerce ainda os poderes que lhe são conferidos pelo n.º 3 do artigo 16.º, pelos n.<sup>os </sup>5 e 7 do artigo 17.º, pelo n.º 5 do artigo 18.º, pelo n.º 4 do artigo 19.º, pela alínea a) do n.º 4 do artigo 22.º, pelos n.<sup>os </sup>12, 13 e 17 do artigo 23.º, pelas alíneas b) e c) do n.º 5 do artigo 26.º, pelos n.<sup>os </sup>7 e 11 do artigo 27.º e pelo n.º 3 do artigo 28.º.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05

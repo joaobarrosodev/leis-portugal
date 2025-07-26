@@ -37,3 +37,5 @@ b) O Camões - Instituto da Cooperação e da Língua, I. P..
 8 - Compete ao Ministro de Estado e dos Negócios Estrangeiros, conjuntamente com o Ministro da Economia, a coordenação intersetorial da participação nacional nos organismos europeus e internacionais responsáveis pela definição e pela monitorização das políticas marítimas.
 
 9 - O Ministro de Estado e dos Negócios Estrangeiros exerce ainda os poderes que lhe são conferidos pelos n.<sup>os </sup>3 e 4 do artigo 14.º, pelo n.º 8 do artigo 15.º, pelos n.<sup>os </sup>4, 15 e 19 do artigo 23.º e pelo n.º 1 do artigo 28.º.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05

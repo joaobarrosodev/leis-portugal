@@ -35,3 +35,5 @@ d) A Museus e Monumentos de Portugal, E. P. E..
 8 - O Conselho Nacional de Cultura é o órgão consultivo da Ministra da Cultura.
 
 9 - Encontra-se na dependência da Ministra da Cultura a estrutura de missão para as comemorações do quinquagésimo aniversário da revolução de 25 de Abril de 1974.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 87-A/2025 - Diário da República n.º 142/2025, Suplemento, Série I de 2025-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), em vigor a partir de 2025-07-26, produz efeitos a partir de 2005-06-05
