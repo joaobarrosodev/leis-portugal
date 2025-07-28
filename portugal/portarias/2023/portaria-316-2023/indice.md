@@ -6,6 +6,14 @@
 
 [Artigo 2.º — Entrada em vigor e produção de efeitos](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — REGULAMENTO DO EUROSORTEIO](anexo/anexo.md)
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo/artigo-0002.md)
+
 [Artigo 3.º — Concursos](anexo/artigo-0003.md)
 
 [Artigo 4.º — Condições gerais de participação](anexo/artigo-0004.md)
