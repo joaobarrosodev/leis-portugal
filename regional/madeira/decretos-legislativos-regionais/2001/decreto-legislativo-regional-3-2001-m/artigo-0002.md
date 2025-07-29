@@ -5,14 +5,14 @@
 | Rendimento coletável (em euros) | Taxas (em percentagem) |  |
 | --- | --- | --- |
 | Normal (A) | Média (B) |  |
-| Até 8 059 | 9,10 | 9,100 |
-| De mais de 8 059 até 12 160 | 11,55 | 9,926 |
-| De mais de 12 160 até 17 233 | 15,40 | 11,538 |
-| De mais de 17 233 até 22 306 | 17,50 | 12,894 |
-| De mais de 22 306 até 28 400 | 22,40 | 14,933 |
-| De mais de 28 400 até 41 629 | 24,85 | 18,085 |
-| De mais de 41 629 até 44 987 | 36,98 | 19,495 |
-| De mais de 44 987 até 83 696 | 40,95 | 29,418 |
+| Até 8 059 | 8,75 | 8,750 |
+| De mais de 8 059 até 12 160 | 11,20 | 9,576 |
+| De mais de 12 160 até 17 233 | 15,05 | 11,188 |
+| De mais de 17 233 até 22 306 | 17,08 | 12,528 |
+| De mais de 22 306 até 28 400 | 21,98 | 14,556 |
+| De mais de 28 400 até 41 629 | 24,43 | 17,694 |
+| De mais de 41 629 até 44 987 | 36,64 | 19,108 |
+| De mais de 44 987 até 83 696 | 40,59 | 29,041 |
 | Superior a 83 696 | 46,56 |  |
 
 2 - O quantitativo do rendimento coletável, quando superior a 8059 euros, é dividido em duas partes, nos seguintes termos: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
@@ -21,6 +21,8 @@
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) As alterações introduzidas pelo Decreto Legislativo Regional n.º 12/2020/M ao presente artigo, produzem efeitos desde 1 de janeiro de 2020, aplicando-se a taxa de Imposto sobre o Rendimento das Pessoas Coletivas aos períodos de tributação que se iniciem em ou após essa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2025/M - Diário da República n.º 143/2025, Série I de 2025-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2025-926481290), em vigor a partir de 2025-07-29, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-01-01
 
