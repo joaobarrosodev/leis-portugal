@@ -18,4 +18,4 @@ a) Equipamentos ligados à proteção dos interesses essenciais dos Estados-Memb
 
 b) Equipamentos concebidos para serem enviados para o espaço.
 
-6. Os capítulos III e IX do presente regulamento não são aplicáveis aos equipamentos especificamente concebidos para a segurança das instalações nucleares, na aceção do artigo 3.º da Diretiva 2009/71/Euratom do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0001)).
+6. Os capítulos III e IX do presente regulamento não são aplicáveis aos equipamentos especificamente concebidos para a segurança das instalações nucleares, na aceção do artigo 3.º da Diretiva 2009/71/Euratom do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0001)).

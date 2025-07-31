@@ -24,7 +24,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 10) «Bateria portátil de uso geral», uma bateria portátil, recarregável ou não, especificamente concebida para ser interoperável e com um dos seguintes formatos comuns: 4,5 volts (3R12), pilha-botão, D, C, AA, AAA, AAAA, A23, 9 volts (PP3);
 
-11) «Bateria de meios de transporte ligeiros», uma bateria que é fechada hermeticamente e que pesa 25 kg ou menos, especificamente concebida para fornecer energia elétrica para a tração de veículos sobre rodas que podem ser alimentados exclusivamente pelo motor elétrico ou por uma combinação de motor e força humana, incluindo veículos homologados da categoria L na aceção do Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0002)), e que não é uma bateria de veículo elétrico;
+11) «Bateria de meios de transporte ligeiros», uma bateria que é fechada hermeticamente e que pesa 25 kg ou menos, especificamente concebida para fornecer energia elétrica para a tração de veículos sobre rodas que podem ser alimentados exclusivamente pelo motor elétrico ou por uma combinação de motor e força humana, incluindo veículos homologados da categoria L na aceção do Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0002)), e que não é uma bateria de veículo elétrico;
 
 12) «Bateria de arranque, iluminação e ignição» ou «bateria SLI», uma bateria especificamente concebida para fornecer energia elétrica para o arranque, a iluminação ou a ignição, e que também pode ser utilizada para fins auxiliares ou de reserva em veículos, noutros meios de transporte ou em máquinas;
 
@@ -88,7 +88,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 42) «Dever de diligência relacionado com as baterias», as obrigações de um operador económico relacionadas com o seu sistema de gestão, com a gestão dos riscos, com as verificações por terceiros e a fiscalização efetuadas por organismos notificados e com a divulgação de informações, para efeitos de identificação, prevenção e eliminação dos riscos sociais e ambientais existentes e potenciais associados ao aprovisionamento, à transformação e à comercialização das matérias-primas e matérias-primas secundárias necessárias para o fabrico de baterias, incluindo por fornecedores da cadeia e as respetivas filiais e subcontratantes;
 
-43) «Filial», uma pessoa coletiva através da qual é exercida a atividade de uma «empresa controlada» na aceção do artigo 2.º, n.º 1, alínea f), da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0003));
+43) «Filial», uma pessoa coletiva através da qual é exercida a atividade de uma «empresa controlada» na aceção do artigo 2.º, n.º 1, alínea f), da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0003));
 
 44) «Empresa-mãe», uma empresa que controla uma ou mais filiais;
 
@@ -146,7 +146,7 @@ d) venda diretamente a utilizadores finais, independentemente de serem ou não p
 
 67) «Plataforma em linha», uma plataforma em linha na aceção do artigo 3.º, alínea i), do Regulamento (UE) 2022/2065;
 
-68) «Participante no mercado», um participante no mercado na aceção do artigo 2.º, ponto 25, do Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0004)).
+68) «Participante no mercado», um participante no mercado na aceção do artigo 2.º, ponto 25, do Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0004)).
 
 2.
 

@@ -34,7 +34,7 @@ o) Resistência interna das células de bateria e das baterias de pilhas;
 
 p) Taxa C do ensaio do ciclo de vida pertinente;
 
-q) Requisitos em matéria de marcação estabelecidos no artigo 13.º, n.^os^ 3 e 4;
+q) Requisitos em matéria de marcação estabelecidos no artigo 13.º, n.^os^ 4 e 5;
 
 r) Declaração de conformidade UE a que se refere o artigo 18.º;
 

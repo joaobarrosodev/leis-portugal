@@ -1,6 +1,6 @@
 ###### Artigo 48.º — Políticas de dever de diligência relacionado com as baterias
 
-1. A partir de 18 de agosto de 2025, os operadores económicos que colocam no mercado ou em serviço baterias devem cumprir as obrigações referentes ao dever de diligência estabelecidas nos n.^os^ 2 e 3 do presente artigo e nos artigos 49.º, 50.º e 52.º, e devem, para esse efeito, estabelecer e aplicar políticas de dever de diligência relacionado com as baterias.
+1. A partir de [**►M2**](http://publications.europa.eu/resource/celex/32025R1561) 18 de agosto de 2027**◄**, os operadores económicos que colocam no mercado ou em serviço baterias devem cumprir as obrigações referentes ao dever de diligência estabelecidas nos n.^os^ 2 e 3 do presente artigo e nos artigos 49.º, 50.º e 52.º, e devem, para esse efeito, estabelecer e aplicar políticas de dever de diligência relacionado com as baterias.
 
 2. Os operadores económicos a que se refere o n.º 1 do presente artigo devem garantir que as suas políticas de dever de diligência relacionado com as baterias são verificadas por um organismo notificado nos termos do artigo 51.º («verificação por terceiros») e são objeto de auditoria periódica pelo referido organismo notificado, de modo a assegurar que as políticas de dever de diligência relacionado com as baterias são mantidas e aplicadas nos termos dos artigos 49.º, 50.º e 52.º. O organismo notificado deve fornecer um relatório de auditoria ao operador económico auditado.
 
@@ -8,7 +8,7 @@
 
 4. Sem prejuízo da responsabilidade individual dos operadores económicos pelas suas políticas de dever de diligência relacionado com as baterias, os operadores económicos a que se refere o n.º 1 do presente artigo podem, para efeitos do cumprimento dos requisitos estabelecidos nos artigos 48.º, 49.º, 50.º e 52.º, colaborar com outros intervenientes, nomeadamente através de regimes de dever de diligência reconhecidos ao abrigo do presente regulamento.
 
-5. Até 18 de fevereiro de 2025, a Comissão publica orientações relativas à aplicação dos requisitos de dever de diligência estabelecidos nos artigos 49.º e 50.º no respeitante aos riscos referidos no ponto 2 do anexo X, e especificamente em consonância com os instrumentos internacionais referidos nos pontos 3 e 4 do anexo X.
+5. Até [**►M2**](http://publications.europa.eu/resource/celex/32025R1561) 26 de julho de 2026**◄**, a Comissão publica orientações relativas à aplicação dos requisitos de dever de diligência estabelecidos nos artigos 49.º e 50.º no respeitante aos riscos referidos no ponto 2 do anexo X, e especificamente em consonância com os instrumentos internacionais referidos nos pontos 3 e 4 do anexo X.
 
 6. Os Estados-Membros podem, a fim de prestar informações e apoio aos operadores económicos no cumprimento das obrigações referentes ao dever de diligência que lhes incumbem por força do presente regulamento, criar e explorar, individual ou conjuntamente, sítios Web, plataformas ou portais para esse efeito.
 

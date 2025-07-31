@@ -8,7 +8,7 @@ a) Estabelecem um sistema de retoma e recolha de resíduos de baterias portátei
 
 b) Propõem, a título gratuito, a recolha de resíduos de baterias portáteis às entidades referidas no n.º 2, alínea a), e preveem a recolha de resíduos de baterias portáteis de todas as entidades que aceitaram essa proposta («pontos de recolha ligados para resíduos de baterias portáteis»);
 
-c) Providenciam as disposições práticas necessárias para a recolha e o transporte de resíduos de baterias portáteis, incluindo o fornecimento gratuito, aos pontos de recolha ligados para resíduos de baterias portáteis, de recipientes adequados para a recolha e o transporte que cumpram os requisitos da Diretiva 2008/68/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0005));
+c) Providenciam as disposições práticas necessárias para a recolha e o transporte de resíduos de baterias portáteis, incluindo o fornecimento gratuito, aos pontos de recolha ligados para resíduos de baterias portáteis, de recipientes adequados para a recolha e o transporte que cumpram os requisitos da Diretiva 2008/68/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0005));
 
 d) Recolhem gratuitamente os resíduos de baterias portáteis recolhidos nos pontos de recolha ligados, com uma frequência proporcional à área abrangida e ao volume e perigosidade dos resíduos de baterias portáteis normalmente recolhidos nos pontos de recolha ligados para resíduos de baterias portáteis;
 

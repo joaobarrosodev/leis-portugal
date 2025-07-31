@@ -4,7 +4,7 @@ O Regulamento (UE) 2019/1020 é alterado do seguinte modo:
 
 1) No artigo 4.º, n.º 5, o texto «(UE) 2016/425^(35)^ e (UE) 2016/426^(36)^» é substituído por:
 
-«(UE) 2016/425 ([^*1^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0007)), (UE) 2016/426 ([^*2^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0008)) e (UE) 2023/1542 ([^*3^](http://publications.europa.eu/resource/cellar/6d4009db-43a6-11ef-865a-01aa75ed71a1.0020.02/DOC_2#E0009))
+«(UE) 2016/425 ([^*1^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0007)), (UE) 2016/426 ([^*2^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0008)) e (UE) 2023/1542 ([^*3^](http://publications.europa.eu/resource/cellar/6aaa202f-a92a-11f0-89c6-01aa75ed71a1.0020.02/DOC_3#E0009))
 
 2) No anexo I, o ponto 21 da lista da legislação de harmonização da União passa a ter a seguinte redação:
 
