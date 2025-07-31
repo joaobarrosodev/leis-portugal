@@ -75,3 +75,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-12-16 | REGULAMENTO (UE) 2024/1451 DA COMISSÃO de 24 de maio de 2024 |
 | 2025-04-23 | REGULAMENTO (UE) 2025/651 DA COMISSÃO de 2 de abril de 2025 e mais 1 ato |
 | 2025-07-02 | REGULAMENTO (UE) 2025/1150 |
+| 2025-07-31 | REGULAMENTO (UE) 2025/1337 |
