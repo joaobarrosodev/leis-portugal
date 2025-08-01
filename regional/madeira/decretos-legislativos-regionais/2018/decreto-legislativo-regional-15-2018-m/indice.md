@@ -46,6 +46,8 @@
 
 [Artigo 19.º — Ajudas de custo](artigo-0019.md)
 
+[Artigo 19.º-A — Suplemento de penosidade](artigo-0019-a.md)
+
 ### Capítulo IV — Disposições transitórias e finais
 
 [Artigo 20.º — Transição para a carreira especial de técnico de espaços verdes](artigo-0020.md)
