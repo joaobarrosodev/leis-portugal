@@ -20,9 +20,11 @@ h) Inspeção Regional de Agricultura, unidade orgânica da Direção Regional d
 
 i) Direção Regional do Turismo, relativamente às unidades orgânicas com funções inspetivas;
 
-j) Instituto de Mobilidade e Transportes, IP-RAM, relativamente às unidades orgânicas com funções inspetivas na área dos transportes terrestres e marítimos.
+j) Instituto de Mobilidade e Transportes, IP-RAM, relativamente às unidades orgânicas com funções inspetivas na área dos transportes terrestres.
 
 2 - As carreiras de inspecção de serviços diferentes dos elencados no número anterior são regulamentadas por diploma próprio, mantendo-se os actuais regimes até à sua revisão, a qual deve obedecer, com as necessárias adaptações, aos princípios constantes do Decreto-Lei n.º 170/2009, de 3 de Agosto, e do presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2025/M - Diário da República n.º 147/2025, Série I de 2025-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2025-927416002), em vigor a partir de 2025-08-02
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto Legislativo Regional n.º 13/2024/M - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2024-898867724), em vigor a partir de 2025-01-01
 
