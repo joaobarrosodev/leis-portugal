@@ -14,7 +14,7 @@ a) Não exista mandatário constituído ou defensor nomeado, salvo se o arguido 
 
 b) Exista defensor nomeado e este tenha faltado a diligência em que devesse estar presente.
 
-6 - A nomeação efectuada nas situações referidas na alínea b) do número anterior implica a substituição do defensor anteriormente nomeado, aplicando-se, com as necessárias adaptações, o disposto no n.º 3 do artigo 15.º
+6 - A nomeação efetuada nas situações referidas na alínea b) do número anterior implica a substituição do defensor anteriormente nomeado, aplicando-se, com as necessárias adaptações, o disposto no artigo 28.º-A.
 
 7 - Havendo mandatário constituído, a nomeação efectuada nos termos do n.º 1 é feita apenas para a diligência em causa.
 
@@ -27,6 +27,8 @@ a) Inoperacionalidade do sistema de informação previsto no n.º 1 do artigo an
 b) Falta de lista de escala de prevenção;
 
 c) Na sequência de incumprimento do n.º 4 do artigo seguinte, inexistência de outro advogado ou advogado estagiário na lista de escala de prevenção ou, em virtude da urgência da diligência, verificação, pela secretaria do tribunal, secretaria ou serviço do Ministério Público ou órgão de polícia criminal, da impossibilidade de nomear outro defensor constante da mesma em tempo.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 26/2025/1 - Diário da República n.º 23/2025, Série I de 2025-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/26-2025-905866322), em vigor a partir de 2025-08-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 235-A/2024/1 - Diário da República n.º 187/2024, Suplemento, Série I de 2024-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2024-888960247), em vigor a partir de 2024-09-27
 
