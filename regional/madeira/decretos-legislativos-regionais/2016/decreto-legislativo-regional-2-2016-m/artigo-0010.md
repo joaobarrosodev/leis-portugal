@@ -8,7 +8,7 @@ a) Dois membros do Governo, a designar por despacho do Presidente do Governo Reg
 
 b) Um representante da União de Sindicatos do Arquipélago da Madeira (USAM);
 
-c) Um representante da Delegação Regional do União Geral de Trabalhadores (UGT Madeira);
+c) Um representante da UGT - União Geral de Trabalhadores da Madeira;
 
 d) Um representante da Delegação da Madeira da União dos Sindicatos Independentes (USI);
 
@@ -18,6 +18,8 @@ f) Um representante da Associação de Agricultores da Madeira;
 
 g) Um representante de Associação de Indústria - Associação da Construção da Região Autónoma da Madeira (ASSICOM);
 
+h) O presidente do Conselho, sem direito a voto.
+
 3 - A Comissão Permanente de Concertação Social é presidida pelo Presidente do Governo Regional ou por um Secretário Regional em que ele delegar.
 
 4 - Os membros da Comissão Permanente de Concertação Social podem fazer-se acompanhar de especialistas para os assistir nas reuniões da Comissão ou dos grupos de trabalho.
@@ -25,5 +27,7 @@ g) Um representante de Associação de Indústria - Associação da Construção
 5 - Em matéria de concertação social, não carecem de aprovação pelo plenário as deliberações tomadas pela respetiva comissão especializada.
 
 6 - Compete à Comissão Permanente de Concertação Social aprovar o seu regulamento específico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2025/M - Diário da República n.º 147/2025, Série I de 2025-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2025-927416001), em vigor a partir de 2025-08-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2018/M - Diário da República n.º 211/2018, Série I de 2018-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2018-116852292), em vigor a partir de 2018-11-03

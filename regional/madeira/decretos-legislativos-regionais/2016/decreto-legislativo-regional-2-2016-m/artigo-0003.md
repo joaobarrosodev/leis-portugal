@@ -12,15 +12,15 @@ b) Emitir decisões, pareceres e recomendações, nos processos legislativos e o
 
 c) Emitir parecer sobre propostas legislativas no domínio das matérias inerentes às suas atribuições;
 
-d) Pronunciar-se sobre matérias de segurança social, emprego, formação profissional, concertação social, contratação coletiva e política de rendimentos em geral;
+d) Pronunciar-se sobre matérias de segurança social, emprego, formação profissional, economia social, concertação social, contratação coletiva e política de rendimentos em geral;
 
 e) Pronunciar-se sobre os planos sectoriais e espaciais, e a acompanhar a sua execução;
 
 f) Pronunciar-se a solicitação do Governo Regional, sobre matérias inerentes às suas atribuições.
 
-g) Acompanhar a atividade dos representantes da Região no Conselho Económico e da Concertação Social;
+g) Acompanhar a atividade dos representantes da Região no Conselho Económico e Social nacional;
 
-h) Apreciar as posições da Região nas instâncias da União Europeias, no âmbito da política económica, social e laboral;
+h) Apreciar as posições da Região nas instâncias da União Europeia, no âmbito da política económica, social e laboral e emitir parecer sobre a participação portuguesa no processo de construção europeia, nomeadamente quanto às implicações económicas, financeiras e sociais de maior impacto na Região, assim como sobre a execução dos fundos estruturais ou outros programas onde se preveja a utilização de fundos da União Europeia na Região;
 
 i) Apreciar, em geral, a evolução da economia e as medidas da política económica, social e laboral no âmbito da Região;
 
@@ -33,5 +33,7 @@ l) Organizar e manter listas para efeitos de designação de árbitros, de arbit
 m) Aprovar o seu regulamento interno.
 
 4 - O Conselho será responsável pela elaboração de um relatório anual sobre o desenvolvimento da economia social regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2025/M - Diário da República n.º 147/2025, Série I de 2025-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2025-927416001), em vigor a partir de 2025-08-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2018/M - Diário da República n.º 211/2018, Série I de 2018-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2018-116852292), em vigor a partir de 2018-11-03

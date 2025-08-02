@@ -26,22 +26,24 @@
 
 [Artigo 12.º — Conselho Coordenador](artigo-0012.md)
 
-[Artigo 12.º-A — Secretário-geral](artigo-0013.md)
+[Artigo 13.º — Secretário-geral](artigo-0013.md)
 
-[Artigo 13.º — Sede e apoios](artigo-0014.md)
+[Artigo 14.º — Sede e apoios](artigo-0014.md)
 
-[Artigo 14.º — Financiamento](artigo-0015.md)
+[Artigo 15.º — Financiamento](artigo-0015.md)
 
-[Artigo 14.º-A — Direito a senhas de presença](artigo-0016.md)
+[Artigo 16.º — Direito a senhas de presença](artigo-0016.md)
 
-[Artigo 14.º-B — Regulamentos internos](artigo-0017.md)
+[Artigo 17.º — Regulamentos internos](artigo-0017.md)
 
-[Artigo 15.º — Regulamentação](artigo-0019.md)
+[Artigo 18.º — Dispensa do exercício efetivo de funções](artigo-0018.md)
 
-[Artigo 16.º — Pessoal](artigo-0020.md)
+[Artigo 19.º — Regulamentação](artigo-0019.md)
 
-[Artigo 17.º — Revogação](artigo-0021.md)
+[Artigo 20.º — Pessoal](artigo-0020.md)
 
-[Artigo 18.º — Entrada em vigor](artigo-0022.md)
+[Artigo 21.º — Revogação](artigo-0021.md)
+
+[Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
 [Assinatura](assinatura.md)

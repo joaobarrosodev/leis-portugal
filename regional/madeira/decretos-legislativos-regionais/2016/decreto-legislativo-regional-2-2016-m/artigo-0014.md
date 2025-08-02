@@ -1,4 +1,4 @@
-###### Artigo 13.º — Sede e apoios
+###### Artigo 14.º — Sede e apoios
 
 1 - O Conselho dispõe de sede própria e de um serviço de apoio técnico e administrativo, cuja instalação compete à Assembleia Legislativa da Região Autónoma da Madeira.
 
