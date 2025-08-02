@@ -22,13 +22,13 @@ i) Exercer a ação inspetiva e fiscalizadora do cumprimento dos direitos e obri
 
 j) Comunicar às autoridades competentes as irregularidades e as infrações de que tenha conhecimento no exercício da sua atividade, em particular nas áreas da fiscalidade, crime, segurança social e defesa da concorrência;
 
-k) A emissão de instruções técnicas e recomendações destinadas às entidades fiscalizadoras em matéria rodoviária e marítima e a outras entidades com responsabilidades na segurança rodoviária e no processo contraordenacional;
+k) A emissão de instruções técnicas e recomendações destinadas às entidades fiscalizadoras em matéria rodoviária e a outras entidades com responsabilidades na segurança rodoviária e no processo contraordenacional;
 
 l) Assegurar as relações com os órgãos de tutela e com os demais organismos públicos e privados;
 
 m) Dirigir, coordenar e assegurar a gestão dos serviços e dos estabelecimentos integrados do IMT, IP-RAM, programar as respetivas ações e zelar pelo seu bom funcionamento, com vista à prossecução das suas atribuições;
 
-n) Elaborar os planos anuais e plurianuais e submetê-los à aprovação do membro do Governo Regional com a tutela dos transportes terrestres e marítimos;
+n) Elaborar os planos anuais e plurianuais e submetê-los à aprovação do membro do Governo Regional com a tutela dos transportes terrestres;
 
 o) Assegurar a execução dos planos aprovados;
 
@@ -63,3 +63,5 @@ aa) Praticar quaisquer outros atos e exercer os demais poderes previstos nos est
 4 - O conselho diretivo pode delegar, com a faculdade de subdelegar, em um ou mais dos seus membros e dirigentes dos serviços, as competências que lhe sejam atribuídas, devendo fixar expressamente os limites de atuação.
 
 5 - O presidente é substituído nas suas faltas e impedimentos pelo vice-presidente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2025/M - Diário da República n.º 147/2025, Série I de 2025-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2025-927416002), em vigor a partir de 2025-08-02

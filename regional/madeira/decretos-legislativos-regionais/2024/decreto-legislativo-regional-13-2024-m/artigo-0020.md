@@ -16,7 +16,7 @@ f) Ao denunciar às entidades competentes as infrações cuja punição não cai
 
 g) À responsabilidade civil extracontratual, no domínio dos atos de gestão pública ou privada;
 
-h) À regulação e supervisão do setor dos transportes terrestres e marítimos na RAM.
+h) À regulação e supervisão do setor dos transportes terrestres na RAM.
 
 2 - O pessoal do IMT, IP-RAM que desempenhe funções de inspeção e de fiscalização é detentor dos necessários poderes de autoridade no exercício das suas funções e goza das seguintes prerrogativas:
 
@@ -32,4 +32,6 @@ e) Efetuar os registos legalmente exigidos, conceder autorizações e aprovaçõ
 
 f) Fiscalizar a aplicação das leis e regulamentos e demais normas aplicáveis às atividades sujeitas à sua jurisdição, nos termos legalmente previstos.
 
-3 - Para efeitos de processamento das contraordenações rodoviárias, de viação e transportes terrestres e marítimos, o pessoal do IMT, IP-RAM que não desempenhe funções inspetivas é equiparado a autoridade pública, competindo-lhe instaurar autos de contraordenação, quando tal lhe for ordenado pelo competente superior hierárquico.
+3 - Para efeitos de processamento das contraordenações rodoviárias, de viação e transportes terrestres, o pessoal do IMT, IP-RAM que não desempenhe funções inspetivas é equiparado a autoridade pública, competindo-lhe instaurar autos de contraordenação, quando tal lhe for ordenado pelo competente superior hierárquico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2025/M - Diário da República n.º 147/2025, Série I de 2025-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2025-927416002), em vigor a partir de 2025-08-02
