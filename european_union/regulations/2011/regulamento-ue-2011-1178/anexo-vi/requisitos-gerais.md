@@ -24,7 +24,7 @@ e) Se ela própria utilizar meios de conformidade alternativos para cumprir o di
 
 a) A autoridade competente notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos atos delegados e de execução adotados com base no regulamento, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0eb10746-722e-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0022)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0022)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
 
 a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e dos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
