@@ -6,9 +6,9 @@
 
 3 - A prova da condição prevista na alínea b) do n.º 1 do artigo 12.º-A é efectuada mediante certificação médica, designadamente de acordo com comprovação ecográfica, constante de modelo próprio, que ateste o tempo de gravidez, bem como o número previsível de nascituros.
 
-4 - A certificação médica prevista no número anterior, emitida por médico especialista de ginecologia/obstetrícia ou de medicina geral e familiar, é transmitida à entidade gestora da prestação, através da Plataforma de Interoperabilidade da Administração Pública (iAP), entre os Serviços Partilhados do Ministério da Saúde, E. P. E. (SPMS, E. P. E.), o Instituto da Segurança Social, I. P. (ISS, I. P.), o Instituto de Informática, I. P. (II, I. P.), e a Agência para a Modernização Administrativa, I. P. (AMA I. P.).
+4 - A certificação médica prevista no número anterior, emitida por médico especialista de ginecologia/obstetrícia ou de medicina geral e familiar, é transmitida à entidade gestora da prestação, através da Plataforma de Interoperabilidade da Administração Pública (iAP), entre os Serviços Partilhados do Ministério da Saúde, EPE (SPMS, EPE), o Instituto da Segurança Social, IP (ISS, IP), o Instituto de Informática, IP (II, IP), a Agência para a Modernização Administrativa, IP (AMA, IP) e a Caixa Geral de Aposentações, IP.
 
-5 - A beneficiária deve prestar, no ato da consulta, consentimento livre e expresso para a interoperabilidade de dados, que autorize a comunicação da certificação médica ao ISS, I. P., para efeitos de atribuição de abono de família pré-natal.
+5 - A beneficiária deve prestar, no ato da consulta, consentimento informado a autorizar a comunicação da certificação médica à ISS, IP, ou à Caixa Geral de Aposentações, IP, consoante se encontre abrangida pelo regime geral de segurança social ou pelo regime de proteção social convergente, para efeitos de atribuição de abono de família pré-natal.
 
 6 - Nas situações de não consentimento por parte da beneficiária ou de falência do sistema informático, a certificação médica é emitida no modelo aprovado por portaria dos membros do Governo responsáveis pelas áreas da saúde e da segurança social e, sem prejuízo do seu registo posterior obrigatório na plataforma eletrónica e comunicada à beneficiária através do Serviço Público de Notificações Eletrónicas (SPNE), sempre que esta tenha aderido à morada única digital.
 
@@ -19,6 +19,8 @@
 9 - O protocolo a que se refere o número anterior deve observar a legislação aplicável em matéria de proteção de dados pessoais, designadamente o Regulamento Geral sobre a Proteção de Dados, aprovado pelo Regulamento (UE) 2016/679, do Parlamento Europeu e do Conselho, de 27 de abril de 2016, a Lei n.º 26/2016, de 22 de agosto, na sua redação atual, a Lei n.º 58/2019, de 8 de agosto, a Lei n.º 59/2019, de 8 de agosto, e demais legislação complementar.
 
 10 - A AMA, I. P., assegura a monitorização contínua da interoperabilidade técnica e semântica entre os sistemas envolvidos na declaração eletrónica de gravidez e os serviços digitais integrados no Gov.pt.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2025 - Diário da República n.º 145/2025, Série I de 2025-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2025-927098651), em vigor a partir de 2025-08-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2025 - Diário da República n.º 86/2025, Série I de 2025-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2025-916914751), em vigor a partir de 2025-05-11
 
