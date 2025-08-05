@@ -42,6 +42,142 @@ A autoridade competente deve efectuar, nos estabelecimentos ou instalações reg
 
 Os operadores devem informar a autoridade competente do Estado-Membro de origem e apresentar à autoridade competente do Estado-Membro de destino os pedidos de autorização da expedição de subprodutos animais e produtos derivados referidos no artigo 48.º, n.º 1, do Regulamento (CE) n.º 1069/2009, bem como de óleo de peixe ou farinha de peixe de matérias da categoria 3 destinados a descontaminação, em conformidade com o seguinte formato no TRACES:
 
+Número de referência:
+
+PÁGINA 1/2
+
+PEDIDO DE AUTORIZAÇÃO DA EXPEDIÇÃO DE SUBPRODUTOS ANIMAIS E PRODUTOS DERIVADOS PARA OUTRO ESTADO-MEMBRO[ARTIGO 48.o DO REGULAMENTO (CE) N.o 1069/2009]
+
+Nome e endereço do requerente
+
+Número de aprovação ou de registo (2)
+
+Nome e endereço do(s) local/locais de origem
+
+Número(s) de aprovação ou de registo (2)
+
+Nome e endereço do expedidor (1)
+
+Número de aprovação ou de registo (2)
+
+Nome e endereço do(s) local/locais de destino (3)
+
+Número(s) de aprovação ou de registo (3)
+
+Subprodutos animais/produtos derivados (4)
+
+Matérias da categoria 1 constituídas por:
+
+(natureza das matérias)
+
+Matérias da categoria 2 constituídas por:
+
+(natureza das matérias)
+
+Farinha de carne e ossos derivada de matérias da cate-goria 1
+
+Gorduras fundidas derivadas de matérias da categoria 1
+
+Farinha de carne e ossos derivada de matérias da cate-goria 2
+
+Gorduras fundidas derivadas de matérias da categoria 2
+
+Óleo de peixe ou farinha de peixe com teor(es) excessivo(s) de dioxinas e/ou de PCB em conformidade com o anexo I da Diretiva 2002/32/CE destinados a descontaminação num estabelecimento aprovado
+
+Utilização prevista (4)
+
+Eliminação como resíduos
+
+Processamento
+
+Combustão
+
+Incineração ou coincineração em estabelecimentos ou instalações aprovados de subprodutos animais
+
+Aplicação no solo
+
+Transformação em biogás
+
+Compostagem
+
+Estabelecimento para atividades intermédias
+
+Alimentos para animais de companhia (5)
+
+Produção de biodiesel ou outros biocombustíveis
+
+Alimentação de (6):
+
+Fabrico dos seguintes produtos derivados (7) (2):
+
+Para descontaminação num estabelecimento aprovado (2)
+
+Indicar a quantidade de subprodutos animais/produtos derivados (em volume ou em massa) (2) (8):
+
+Número de referência:
+
+PÁGINA 2/2
+
+PEDIDO DE AUTORIZAÇÃO DA EXPEDIÇÃO DE SUBPRODUTOS ANIMAIS E PRODUTOS DERIVADOS PARA OUTRO ESTADO-MEMBRO[ARTIGO 48.o DO REGULAMENTO (CE) N.o 1069/2009]
+
+No caso de farinha de carne e ossos e gorduras fundidas:
+
+As matérias foram processadas de acordo com o seguinte método (9):
+
+As matérias foram marcadas com GTH.
+
+Espécie de origem (a informação deve corresponder à indicação da espécies no DOCOM/DC) (12):
+
+No caso do óleo de peixe destinado a descontaminação, o método de processamento:
+
+O abaixo assinado declara que as informações supra são factualmente corretas.
+
+(Assinatura: nome, data e dados de contacto: telefone, fax (se aplicável), e-mail
+
+Decisão da autoridade competente do Estado-Membro de destino (10):
+
+A expedição da remessa é:
+
+recusada.
+
+aceite.
+
+aceite, na condição de as matérias serem submetidas a esterilização sob pressão (método 1) e a marcação com GTH.
+
+aceite, desde que sejam cumpridas as seguintes condições de expedição (2):
+
+A presente autorização é válida até (11)
+
+(Data, carimbo e assinatura da autoridade competente)
+
+Notas:
+
+Preencher o documento em MAIÚSCULAS.
+
+(1) Preencher, se o expedidor for diferente do requerente.
+
+(2) Preencher, se for caso disso.
+
+(3) No caso de remessas a granel para locais de destino múltiplos, o requerente é responsável por fornecer à UVL todos os pormenores dos vários locais de destino. A casa pode ser alargada de modo a incluir todos os dados exigidos. O número de locais de destino múltiplos está sujeito a decisão da autoridade competente responsável pelo local ou locais de destino.
+
+(4) Assinalar a casa apropriada.
+
+(5) No caso de alimentos para animais de companhia produzidos com matérias da categoria 1, importadas de países terceiros, referidas no artigo 8.o, alínea c), do Regulamento (CE) n.o 1069/2009.
+
+(6) Especificar em conformidade com o artigo 18.o do Regulamento (CE) n.o 1069/2009.
+
+(7) Especificar as utilizações previstas, por exemplo fabrico de peles, fertilizantes orgânicos/corretivos orgânicos do solo, taxidermia, etc.
+
+(8) Especificar. No caso de equídeos mortos, indicar o número do repetidor (microchip), se disponível, ou o número único vitalício, tal como definido no artigo 2.o, alínea o), do Regulamento (UE) 2015/262 da Comissão, conforme indicado no documento de identificação.
+
+(9) Especificar um dos métodos de processamento referidos no anexo IV, capítulo III ou capítulo IV, do Regulamento (UE) n.o 142/2011.
+
+(10) Para a autoridade competente: assinalar a casa apropriada.
+
+(11) Inserir data de termo da autorização.
+
+(12) DOCOM: documento comercial sob forma TRACES / DC: documento comercial.
+
 A autoridade competente deve efetuar controlos nos locais onde seja realizada hidrólise com subsequente eliminação em conformidade com o anexo IX, capítulo V, secção 2, letra B.
 
 Tais controlos devem incluir, para verificar a coerência entre as quantidades de matérias hidrolisadas expedidas e eliminadas, controlos documentais:

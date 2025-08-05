@@ -408,45 +408,47 @@
 
 [Notas](anexo-xv/notas.md)
 
-#### CAPÍTULO 1
+[CAPÍTULO 1](anexo-xv/capitulo-1.md)
 
 #### CAPÍTULO 1-A
 
-#### CAPÍTULO 2(A)
+[Certificado sanitário](anexo-xv/certificado-sanitario.md)
 
-#### CAPÍTULO 2(B)
+[CAPÍTULO 2(A)](anexo-xv/capitulo-2-a.md)
 
-#### CAPÍTULO 3(A)
+[CAPÍTULO 2(B)](anexo-xv/capitulo-2-b.md)
 
-#### CAPÍTULO 3(B)
+[CAPÍTULO 3(A)](anexo-xv/capitulo-3-a.md)
 
-#### CAPÍTULO 3(C)
+[CAPÍTULO 3(B)](anexo-xv/capitulo-3-b.md)
 
-#### CAPÍTULO 3(D)
+[CAPÍTULO 3(C)](anexo-xv/capitulo-3-c.md)
 
-#### CAPÍTULO 3(E)
+[CAPÍTULO 3(D)](anexo-xv/capitulo-3-d.md)
+
+[CAPÍTULO 3(E)](anexo-xv/capitulo-3-e.md)
 
 #### CAPÍTULO 3(F)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-2.md)
 
 #### CAPÍTULO 4(A)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-2.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-3.md)
 
-#### CAPÍTULO 4(B)
+[CAPÍTULO 4(B)](anexo-xv/capitulo-4-b.md)
 
-#### CAPÍTULO 4(C)
+[CAPÍTULO 4(C)](anexo-xv/capitulo-4-c.md)
 
-#### CAPÍTULO 4(D)
+[CAPÍTULO 4(D)](anexo-xv/capitulo-4-d.md)
 
 #### CAPÍTULO 5(A)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-3.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-4.md)
 
 #### CAPÍTULO 5(B)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-4.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-5.md)
 
 #### CAPÍTULO 5(C)
 
@@ -454,71 +456,71 @@
 
 #### CAPÍTULO 6(A)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-5.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-6.md)
 
-#### CAPÍTULO 6(B)
+[CAPÍTULO 6(B)](anexo-xv/capitulo-6-b.md)
 
 #### CAPÍTULO 7(A)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-6.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-7.md)
 
 #### CAPÍTULO 7(B)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-7.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-8.md)
 
 #### CAPÍTULO 8
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-8.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-9.md)
 
 #### CAPÍTULO 9
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-9.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-10.md)
 
-#### CAPÍTULO 10(A)
+[CAPÍTULO 10(A)](anexo-xv/capitulo-10-a.md)
 
 #### CAPÍTULO 10(B)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-10.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-11.md)
 
-#### CAPÍTULO 11
+[CAPÍTULO 11](anexo-xv/capitulo-11.md)
 
-#### CAPÍTULO 12
+[CAPÍTULO 12](anexo-xv/capitulo-12.md)
 
 #### CAPÍTULO 13
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-11.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-12.md)
 
 #### CAPÍTULO 14(A)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-12.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-13.md)
 
 #### CAPÍTULO 14(B)
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-13.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-14.md)
 
 #### CAPÍTULO 15
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-14.md)
+[Certificado sanitário](anexo-xv/certificado-sanitario-15.md)
 
 #### CAPÍTULO 16
 
-#### Modelo de declaração
+[Modelo de declaração](anexo-xv/modelo-de-declaracao.md)
 
 #### CAPÍTULO 17
 
-[Certificado sanitário](anexo-xv/certificado-sanitario-15.md)
+#### Certificado sanitário
 
-#### CAPÍTULO 18
+[CAPÍTULO 18](anexo-xv/capitulo-18.md)
 
 #### CAPÍTULO 19
 
 [Certificado sanitário](anexo-xv/certificado-sanitario-16.md)
 
-#### CAPÍTULO 20
+[CAPÍTULO 20](anexo-xv/capitulo-20.md)
 
 #### CAPÍTULO 21
 
-#### Modelo de declaração
+[Modelo de declaração](anexo-xv/modelo-de-declaracao-2.md)
 
 ## ANEXO XVI
 
@@ -538,38 +540,40 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0001)) https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf
+> ([^1^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Regulamento (UE) 2015/786 da Comissão, de 19 de maio de 2015, que define critérios de aceitabilidade dos processos de descontaminação aplicáveis aos produtos destinados à alimentação animal, previstos na Diretiva 2002/32/CE do Parlamento Europeu e do Conselho (JO L 125 de 21.5.2015, p. 10).
+> ([^2^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2015/786 da Comissão, de 19 de maio de 2015, que define critérios de aceitabilidade dos processos de descontaminação aplicáveis aos produtos destinados à alimentação animal, previstos na Diretiva 2002/32/CE do Parlamento Europeu e do Conselho (JO L 125 de 21.5.2015, p. 10).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0003)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
+> ([^3^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0004)) BS EN 12880:2000, Caracterização de lamas. Determinação do resíduo seco e do teor de água. Comité Europeu de Normalização.
+> ([^4^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0004)) BS EN 12880:2000, Caracterização de lamas. Determinação do resíduo seco e do teor de água. Comité Europeu de Normalização.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0005)) Método CEN EN 459-2:2002 CEN/TC 51 – Cimento e cal de construção Comité Europeu de Normalização.
+> ([^5^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Método CEN EN 459-2:2002 CEN/TC 51 – Cimento e cal de construção Comité Europeu de Normalização.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0006)) JO L 135 de 30.5.1991, p. 40.
+> ([^6^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55, ELI: [http://data.europa.eu/eli/reg/2004/853/oj](http://data.europa.eu/eli/reg/2004/853/oj))).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0007)) CEN TC/102 - Esterilizadores para fins médicos - EN 285:2006 + A2:2009 - Esterilização – Esterilizadores a vapor – Grandes esterilizadores; referência publicada no JO C 293 de 2.12.2009, p. 39.
+> ([^7^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 135 de 30.5.1991, p. 40.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0008)) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0008)) CEN TC/102 - Esterilizadores para fins médicos - EN 285:2006 + A2:2009 - Esterilização – Esterilizadores a vapor – Grandes esterilizadores; referência publicada no JO C 293 de 2.12.2009, p. 39.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0009)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
+> ([^9^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0010)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0011)) https://www.bic-code.org/identification-number/
+> ([^11^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0012)) Decisão da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0012)) https://www.bic-code.org/identification-number/
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0013)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o anexo 2 desse protocolo, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^13^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Decisão da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0014)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o anexo 2 desse protocolo, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^14^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o anexo 2 desse protocolo, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0015)) F0 é o efeito calculado de eliminação de esporos bacterianos. Um valor F0 igual a 3,00 significa que o ponto mais frio no produto foi suficientemente aquecido por forma a atingir o mesmo efeito de eliminação que se conseguiria a 121 °C (250 °F) em três minutos com aquecimento e arrefecimento instantâneos.
+> ([^15^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o anexo 2 desse protocolo, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
 
-> [**►C1**](http://publications.europa.eu/resource/celex/32011R0142R%2814%29) ([^*2^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0016)) UHT = Tratamento a temperatura ultra-alta de 132 °C durante pelo menos um segundo.**◄**
+> ([^*1^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0016)) F0 é o efeito calculado de eliminação de esporos bacterianos. Um valor F0 igual a 3,00 significa que o ponto mais frio no produto foi suficientemente aquecido por forma a atingir o mesmo efeito de eliminação que se conseguiria a 121 °C (250 °F) em três minutos com aquecimento e arrefecimento instantâneos.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0017)) HTST = Pasteurização de curta duração a alta temperatura de 72 °C durante pelo menos 15 segundos ou efeito de pasteurização equivalente que conduza a uma reacção negativa no teste da fosfatase.
+> [**►C1**](http://publications.europa.eu/resource/celex/32011R0142R%2814%29) ([^*2^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0017)) UHT = Tratamento a temperatura ultra-alta de 132 °C durante pelo menos um segundo.**◄**
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#src.E0023)) Regulamento de Execução (UE) 2019/1715 da Comissão, de 30 de setembro de 2019, que estabelece regras aplicáveis ao funcionamento do sistema de gestão da informação sobre os controlos oficiais e dos seus componentes de sistema («Regulamento IMSOC») (JO L 261 de 14.10.2019, p. 37).
+> ([^*3^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0018)) HTST = Pasteurização de curta duração a alta temperatura de 72 °C durante pelo menos 15 segundos ou efeito de pasteurização equivalente que conduza a uma reacção negativa no teste da fosfatase.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Regulamento de Execução (UE) 2019/1715 da Comissão, de 30 de setembro de 2019, que estabelece regras aplicáveis ao funcionamento do sistema de gestão da informação sobre os controlos oficiais e dos seus componentes de sistema («Regulamento IMSOC») (JO L 261 de 14.10.2019, p. 37).

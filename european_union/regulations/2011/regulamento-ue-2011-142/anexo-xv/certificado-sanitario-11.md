@@ -1,3 +1,3 @@
 #### Certificado sanitário
 
-*Para subprodutos apícolas destinados a serem utilizados exclusivamente na apicultura, destinados a expedição para ou a trânsito na* (^2^) *União Europeia*
+*Para gorduras fundidas não destinadas ao consumo humano a utilizar para certos fins fora da cadeia alimentar animal, destinadas a expedição para ou a trânsito na(^2^) União Europeia*

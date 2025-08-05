@@ -26,7 +26,9 @@ i) os subprodutos animais referidos no artigo 10.º, alínea f), do Regulamento 
 
 ii) os subprodutos animais referidos no artigo 10.º, alínea g), do Regulamento (CE) n.º 1069/2009, ou
 
-iii) os subprodutos animais que são transformados em biogás, desde que os resíduos da digestão sejam posteriormente compostados ou transformados ou eliminados em conformidade com o presente regulamento.
+iii) os subprodutos animais que são transformados em biogás, desde que os resíduos da digestão sejam posteriormente compostados ou transformados ou eliminados em conformidade com o presente regulamento, ou
+
+g) Excrementos transformados de insetos que tenham sido processados em conformidade com o anexo XI, capítulo I, secção 2, alínea b).
 
 3. Caso a unidade de biogás esteja localizada em instalações ou perto de instalações onde sejam mantidos animais de criação e a referida unidade não use apenas o chorume, leite ou colostro provenientes desses animais, a unidade deve estar localizada a uma distância adequada da área onde são mantidos os animais.
 

@@ -66,7 +66,7 @@ a) A menos que se utilizem óleo de peixe ou gorduras fundidas produzidas em con
 
 i) no caso das matérias de categoria 1 e 2, ao método de processamento 1 (esterilização sob pressão) estabelecido no capítulo III, e
 
-ii) no caso de matérias de categoria 3, a qualquer um dos métodos de processamento 1 a 5 ou ao método de processamento 7 ou, no caso de matérias derivadas de peixe, aos métodos de processamento 1 a 7, estabelecidos no capítulo III;
+ii) no caso de matérias de categoria 3, exceto óleo alimentar usado, a qualquer um dos métodos de processamento 1 a 5 ou ao método de processamento 7 ou, no caso de matérias derivadas de peixe, aos métodos de processamento 1 a 7, estabelecidos no capítulo III;
 
 b) A gordura transformada deve ser submetida a novo processamento utilizando um dos métodos seguintes:
 
@@ -144,13 +144,13 @@ g) O processo deve ser efectuado em modo descontínuo.
 
 Para este processo, pode ser utilizado chorume, na acepção do artigo 9.º, alínea a), do Regulamento (CE) n.º 1069/2009, de suíno e aves de capoeira.
 
-a) O teor de matéria seca do chorume deve ser determinado com recurso ao método CEN EN 12880:2000 ([^4^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#E0004))«Caracterização de lamas. Determinação do resíduo seco e do teor de água».
+a) O teor de matéria seca do chorume deve ser determinado com recurso ao método CEN EN 12880:2000 ([^4^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0004))«Caracterização de lamas. Determinação do resíduo seco e do teor de água».
 
 b) A quantidade de cal a adicionar deve ser determinada de forma a ser alcançada uma das combinações de tempo e temperatura estabelecidas na alínea f);
 
 c) A dimensão das partículas dos subprodutos animais a processar não deve ser superior a 12 mm.
 
-d) O chorume deve ser misturado com cal viva (CaO) que tenha uma reactividade média a elevada de menos de seis minutos para alcançar um aumento de 40 °C de temperatura, segundo o critério no ensaio de reactividade 5.10 no método CEN EN 459-2:2002 ([^5^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#E0005)).
+d) O chorume deve ser misturado com cal viva (CaO) que tenha uma reactividade média a elevada de menos de seis minutos para alcançar um aumento de 40 °C de temperatura, segundo o critério no ensaio de reactividade 5.10 no método CEN EN 459-2:2002 ([^5^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 i) possuir um diâmetro de parafuso sem fim de 0,55 m e um comprimento de parafuso sem fim de 3,5 m,
 
@@ -188,7 +188,9 @@ ii) óleo de peixe ou gorduras fundidas derivadas de matérias de categoria 3, q
 
 — no caso de matérias derivadas de óleo de peixe, a qualquer dos métodos de processamento 1 a 7,
 
-iii) óleo de peixe ou gorduras fundidas produzidas em conformidade com o anexo III, secções VIII ou XII, do Regulamento (CE) n.º 853/2004, respectivamente;
+iii) óleo de peixe ou gorduras fundidas produzidas em conformidade com o anexo III, secções VIII ou XII, do Regulamento (CE) n.º 853/2004, respectivamente,
+
+iv) óleo alimentar usado de matérias de categoria 3.
 
 b) É proibida para este processo a utilização de gorduras fundidas derivadas de matérias de categoria 1.
 
@@ -216,11 +218,43 @@ Para este processo, podem ser utilizadas as seguintes matérias:
 
 a) Gorduras fundidas derivadas de matérias de categoria 1 que foram transformadas com recurso ao método de processamento 1 (esterilização sob pressão);
 
-b) Gorduras fundidas e óleo de peixe conformes com o disposto na letra J, ponto 1, alínea a), da presente secção.
+b) Óleo alimentar usado de matérias de categoria 3, gorduras fundidas e óleo de peixe conformes com o disposto na letra J, ponto 1, alínea a), da presente secção.
 
 a) A gordura fundida deve ser submetida a um pré-tratamento que consiste, pelo menos, no branqueamento do material de base, incluindo as gorduras fundidas, com ácido na presença de argilas de branqueamento e na subsequente remoção da argila de branqueamento usada e das impurezas insolúveis por filtração.
 
 b) As matérias pré-tratadas devem ser submetidas a um processo de hidrotratamento que consiste numa fase de hidrotratamento catalítico, numa fase de extração e numa fase de isomerização.
+
+1. Matérias de base
+
+2. Métodos de processamento
+
+a) No caso das matérias das categorias 1 e 2, ao método de processamento 1 (esterilização sob pressão) estabelecido no capítulo III do presente anexo; e
+
+b) No caso de matérias de categoria 3, exceto óleo alimentar usado, a qualquer um dos métodos de processamento 1 a 5, ou ao método de processamento 7 ou, no caso de matérias derivadas de peixe, aos métodos de processamento 1 a 7, estabelecidos no capítulo III do presente anexo.
+
+3. Após o processamento em conformidade com um dos métodos referidos no ponto 2, as matérias de base referidas no ponto 1 devem ser sujeitas às seguintes etapas:
+
+a) Um processo de pré-limpeza para retirar o excesso de impurezas insolúveis acima de 0,15 %. Os líquidos limpos resultantes do processo de pré-limpeza devem ser bombeados para o reservatório de biodiesel no estabelecimento onde os líquidos limpos são armazenados, como matérias-primas de biodiesel, até ao processamento;
+
+b) Uma esterificação/transesterificação ácida [1,5 % de ácido metanossulfónico (MSA) m/m; 140 °C; pressão absoluta de 5,5 bar (bara); 4 horas] para a conversão em biodiesel da matéria-prima limpa; e
+
+c) Destilação fracionada: o biodiesel deve ser fracionado [≥ 220 °C; 10 a 35 milibares (mbar)] em múltiplos produtos refinados, em que cada um contém cadeias de carbono de um determinado cumprimento, resultando em lotes de biodiesel com especificações diferentes.
+
+4. A autoridade competente deve analisar o plano HACCP, que verifica e regista os principais parâmetros de processamento das etapas descritas nos pontos 1, 2 e 3.
+
+1. Matérias de base
+
+2. Métodos de processamento
+
+a) Exceto nos casos em que se utilize óleos de peixe produzidos em conformidade com o anexo III, secção VIII, do Regulamento (CE) n.º 853/2004, ou gorduras fundidas produzidas em conformidade com o anexo III, secção XII, do Regulamento (CE) n.º 853/2004, a fração gorda derivada de subprodutos animais deve, em primeiro lugar, ser transformada com recurso:
+
+i) no caso das matérias de categoria 1 ou 2, ao método de processamento 1 (esterilização sob pressão) estabelecido no capítulo III do presente anexo, e
+
+ii) no caso de matérias de categoria 3, exceto óleo alimentar usado, a qualquer um dos métodos de processamento 1 a 5, ou ao método de processamento 7 ou, no caso de matérias derivadas de peixe, aos métodos de processamento 1 a 7, estabelecidos no capítulo III do presente anexo; no caso da gordura proveniente de ruminantes, deve ser retirado o excesso de impurezas insolúveis acima de 0,15 % em peso;
+
+b) O seguinte processo de produção de biodiesel consiste numa fase de conversão de esterificação e transesterificação numa única etapa a uma temperatura de pelo menos 200 °C, pressão de pelo menos 70 bar, com um tempo de retenção de pelo menos 15 minutos, utilizando MgO como catalisador e na presença de um álcool (metanol), seguida de destilação a vácuo (a ≥ 150 °C, ≤ 10 mbar) do produto final, biodiesel.
+
+3. A autoridade competente deve analisar o plano HACCP, que verifica e regista os principais parâmetros de processamento das etapas descritas nos pontos 1 e 2.
 
 1. Os produtos derivados do processamento de:
 
@@ -248,7 +282,7 @@ iv) ser compostados ou transformados em biogás.
 
 a) O processo de hidrólise alcalina definido na secção 2, letra A, podem ser transformadas numa unidade de biogás e subsequentemente submetidas a uma combustão rápida, a uma temperatura mínima de 900 °C, seguida de arrefecimento rápido («*quenching*»); se as matérias referidas no artigo 8.º, alíneas a) e b), do Regulamento (CE) n.º 1069/2009 foram utilizadas como matérias de base, a transformação em biogás deve decorrer no mesmo local que o processamento e num sistema fechado;
 
-b) O processo de produção de biodiesel, podem ser:
+b) [**►M36**](http://publications.europa.eu/resource/celex/32025R1377) O processo de produção de biodiesel referido na secção 2, letras D, M e N, podem ser:**◄**
 
 i) no caso do biodiesel e dos resíduos da destilação de biodiesel, utilizadas como combustível sem restrições nos termos do presente regulamento (ponto final);
 
@@ -260,7 +294,7 @@ iii) no caso da glicerina derivada de matérias de categoria 1 e de categoria 2 
 
 — transformadas em biogás, e nesse caso os resíduos da digestão podem ser aplicados no solo no território nacional do Estado-Membro produtor, sob reserva da decisão da autoridade competente, ou
 
-— utilizadas para desnitrificação numa estação de tratamento de águas residuais, e nesse caso os resíduos da desnitrificação podem ser aplicados no solo em conformidade com a Diretiva 91/271/CEE ([^6^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#E0006)),
+— utilizadas para desnitrificação numa estação de tratamento de águas residuais, e nesse caso os resíduos da desnitrificação podem ser aplicados no solo em conformidade com a Diretiva 91/271/CEE ([^7^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0007)),
 
 iv) no caso de glicerina derivada de matérias da categoria 3:
 

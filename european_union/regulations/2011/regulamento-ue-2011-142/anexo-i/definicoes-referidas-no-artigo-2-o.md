@@ -14,7 +14,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 6. «**Farinha de sangue**», proteínas animais transformadas derivadas do tratamento térmico do sangue ou de fracções de sangue, em conformidade com o anexo X, capítulo II, secção 1;
 
-7. «**Farinha de peixe**», proteínas animais transformadas derivadas de animais aquáticos, exceto mamíferos marinhos, incluindo invertebrados aquáticos de criação, incluindo os abrangidos pelo artigo 3.º, n.º 1, alínea e), da Diretiva 2006/88/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ee152b4c-3e13-11ef-ab8f-01aa75ed71a1.0019.02/DOC_2#E0003)), e estrelas-do-mar da espécie *Asterias rubens* colhidas numa zona de produção de moluscos;
+7. «**Farinha de peixe**», proteínas animais transformadas derivadas de animais aquáticos, exceto mamíferos marinhos, incluindo invertebrados aquáticos de criação, incluindo os abrangidos pelo artigo 3.º, n.º 1, alínea e), da Diretiva 2006/88/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0003)), e estrelas-do-mar da espécie *Asterias rubens* colhidas numa zona de produção de moluscos;
 
 8. «**Gorduras fundidas**», gorduras derivadas do processamento de:
 

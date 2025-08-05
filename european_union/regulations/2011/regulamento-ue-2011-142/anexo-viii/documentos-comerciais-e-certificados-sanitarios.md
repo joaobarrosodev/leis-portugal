@@ -18,6 +18,6 @@ a) Um documento comercial diferente, em papel ou em formato electrónico, desde 
 
 b) Um documento comercial em que a quantidade das matérias é expressa em peso ou em volume das matérias ou em número de embalagens.
 
-5. Os registos e documentos comerciais associados ou os certificados sanitários devem ser conservados durante um período mínimo de dois anos para apresentação à autoridade competente.
+5. Os registos e documentos comerciais ou certificados sanitários associados devem ser conservados durante um período mínimo de dois anos para apresentação à autoridade competente.
 
 6. Modelo de documento comercial
