@@ -1,6 +1,6 @@
 ### Formulário referido no artigo 1.º, n.º 2
 
-O formulário a utilizar para os pedidos de informações e de inquéritos administrativos nos termos dos artigos 5.º e 5.º-A da Diretiva 2011/16/UE, bem como para as respetivas respostas, avisos de receção, pedidos de informações complementares de caráter geral e declarações de incapacidade ou de recusa nos termos do artigo 7.º da referida diretiva, deve conter os seguintes campos ([^3^](http://publications.europa.eu/resource/cellar/2be2a4f3-2a96-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0003)):
+O formulário a utilizar para os pedidos de informações e de inquéritos administrativos nos termos dos artigos 5.º e 5.º-A da Diretiva 2011/16/UE, bem como para as respetivas respostas, avisos de receção, pedidos de informações complementares de caráter geral e declarações de incapacidade ou de recusa nos termos do artigo 7.º da referida diretiva, deve conter os seguintes campos ([^3^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0003)):
 
 — Base jurídica,
 

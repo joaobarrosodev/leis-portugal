@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-12-18 | Regulamento de Execução (UE) 2015/2378 da Comissão, de 15 de dezembro de 2015 |
 | 2023-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2016/1963 e mais 3 atos |
 | 2025-04-23 | REGULAMENTO DE EXECUÇÃO (UE) 2025/648 |
+| 2025-08-06 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1325 |
