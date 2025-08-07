@@ -10,7 +10,7 @@ Esta coluna indica, quando pertinente, os códigos NC das mercadorias às quais 
 
 (4) [**►M1**](http://publications.europa.eu/resource/celex/32017R1263) 0301 99 17 **◄**: Outros peixes de água doce
 
-(5) ex 06 02: Vegetais para plantação com suportes de cultura
+(5) ex 0602: Vegetais para plantação com suportes de cultura
 
 (6) [**►M2**](http://publications.europa.eu/resource/celex/32019R1262) ex 1211 90 86: Sementes frescas não cortadas, não trituradas nem em pó**◄**
 
@@ -26,10 +26,12 @@ Esta coluna indica, quando pertinente, os códigos NC das mercadorias às quais 
 
 (12) ex 2309 90: Preparações alimentícias para aves
 
-(13) ex 12 13: Hay
+(13) ex 1213: Hay
 
 (14) ex 0307 11: Ostras vivas
 
 (15) ex 0307 31: Mexilhões vivos
+
+(16) *Lampropeltis getula* (Linnaeus, 1766) refere-se às espécies ou subespécies seguintes: *L. getula getula* («cobra-rei-comum»); *L. californiae* («cobra-rei-da-califórnia»); *L. nigra* («cobra-rei-preta»); *L. splendida* («cobra-rei-do-deserto»); *L. holbrooki* («cobra-rei-pintada»); *L. floridana* («cobra-rei-da-flórida»); *L. nigrita* («cobra-rei-negra-de-sonora») e *L. meansi* («coba-rei-de-apalachicola»).
 
 ---
