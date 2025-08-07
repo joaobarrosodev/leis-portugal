@@ -74,6 +74,8 @@
 
 [Artigo 30.º — Obrigações específicas dos beneficiários](artigo-0030.md)
 
+[Artigo 30.º-A — Hierarquização das candidaturas](artigo-0030-a.md)
+
 [Artigo 31.º — Forma, nível e limite do apoio](artigo-0031.md)
 
 #### Secção V — Análises de qualidade do mel ou outros produtos apícolas

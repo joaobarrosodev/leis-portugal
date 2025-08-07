@@ -22,6 +22,10 @@ c) Apresentação do relatório anual de execução do projeto, tendo em conside
 
 8 - Os pedidos de pagamento relativos à intervenção «Apoio a projetos de investigação aplicada» são remetidos pelo IFAP, I. P., à EA a que se refere a alínea c) do n.º 3 do artigo 56.º, no prazo de cinco dias úteis a contar da sua receção, para análise e parecer, o qual é emitido e comunicado ao IFAP, I. P., no prazo de 10 dias úteis, contendo o detalhe do apuramento da taxa de realização, tendo em conta o cronograma de programação do projeto de investigação da candidatura aprovada.
 
-9 - Os pedidos de pagamento devem ter por base a declaração de existências dos apicultores que integraram a candidatura aprovada, relativas ao ano que precede a apresentação desse pedido, incluindo as respetivas alterações efetuadas até à respetiva submissão.
+9 - Os pedidos de pagamento devem ter por base a declaração de existências dos apicultores que integraram a candidatura aprovada, relativas ao ano que precede a apresentação desse pedido, incluindo as respetivas alterações efetuadas até 31 de março do ano em que é efetuado o pedido de pagamento.
+
+> Nota: [Artigo 3.º, Portaria n.º 139/2025/1 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/139-2025-912820668) A alteração ao presente artigo, produz efeitos a partir do ano apícola de 2025, inclusive.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 139/2025/1 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/139-2025-912820668), em vigor a partir de 2021-03-29
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 349/2024/1 - Diário da República n.º 247/2024, Série I de 2024-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/349-2024-900840744), em vigor a partir de 2024-12-21
