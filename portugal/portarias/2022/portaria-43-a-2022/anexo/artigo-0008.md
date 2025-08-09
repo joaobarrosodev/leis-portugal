@@ -26,19 +26,19 @@ i) Envolver um valor de investimento total mínimo indicativo de 50 milhões de 
 
 ii) Ser desenvolvido por um consórcio que integre, preferencialmente, um mínimo de 10 entidades, abrangendo obrigatoriamente a participação de empresas e de ENESII, incluindo, pelo menos, uma não PME (NPME). Em casos excecionais e mediante fundamentação, poderá não ser exigida a participação de NPME;
 
-iii) Estar concluído e com resultados concretizados até 31 de dezembro de 2025;
+iii) Estar financeiramente concluído até 31 de dezembro de 2026 e com resultados concretizados até 30 de junho de 2026;
 
 b) Os projetos mobilizadores de agendas de inovação devem, adicionalmente, respeitar as seguintes condições específicas:
 
 i) Envolver um valor de investimento total mínimo indicativo de 20 milhões de euros;
 
-ii) Ter uma duração máxima de 36 meses e estar concluído e com resultados concretizados até 31 de dezembro de 2025.
+ii) Estar financeiramente concluído até 31 de dezembro de 2026 e com resultados concretizados até 30 de junho de 2026.
 
 3 - Os critérios específicos quanto à constituição de cada consórcio são os seguintes:
 
 a) Ser obrigatoriamente liderado por uma empresa;
 
-b) As entidades empresariais devem assumir um peso maioritário aferido pelo investimento a realizar por estas face ao total do investimento do projeto;
+b) As entidades empresariais devem assumir um peso maioritário aferido pelo investimento a realizar por estas face ao total do investimento do projeto, podendo em sede de reprogramação, em situações devidamente justificadas e aceites pelo IAPMEI, ser aprovado um peso não maioritário do investimento realizado pelas entidades empresariais face ao total do investimento;
 
 c) No caso da tipologia de projetos de pactos de inovação, integrar obrigatoriamente uma NPME, podendo prescindir da sua participação apenas em casos devidamente fundamentados e aceites em sede de avaliação da proposta;
 
@@ -57,5 +57,7 @@ a) Produção de equipamentos pertinentes para a transição para uma economia c
 b) Produção de componentes essenciais concebidos e utilizados principalmente como insumos diretos para a produção dos equipamentos definidos na alínea a);
 
 c) Produção ou recuperação de matérias-primas críticas conexas necessárias para a produção dos equipamentos e dos componentes essenciais definidos nas alíneas a) e b).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 282/2025/1 - Diário da República n.º 152/2025, Série I de 2025-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/282-2025-928294666), em vigor a partir de 2025-08-09
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 111/2024/1 - Diário da República n.º 57/2024, Série I de 2024-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/111-2024-856339648), em vigor a partir de 2024-03-21

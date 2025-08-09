@@ -40,6 +40,8 @@ o) Os montantes pagos no âmbito de um projeto em que ocorram as alterações pr
 
 p) Iniciar o projeto no prazo máximo de seis meses após a notificação da decisão, salvo motivos não imputáveis ao beneficiário e aceite pelo IAPMEI;
 
-q) Concluir o projeto no prazo máximo de 36 meses, salvo se for autorizada a prorrogação do prazo pelo IAPMEI, mediante pedido fundamentado do líder do consórcio, não podendo exceder o limite de 31 de dezembro de 2025.
+q) Concluir o projeto financeiramente até 31 de dezembro de 2026 e assegurar a concretização dos respetivos resultados até 30 de junho de 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 282/2025/1 - Diário da República n.º 152/2025, Série I de 2025-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/282-2025-928294666), em vigor a partir de 2025-08-09
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 164/2024/1 - Diário da República n.º 114/2024, Série I de 2024-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/164-2024-868549333), em vigor a partir de 2024-06-15
