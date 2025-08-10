@@ -26,7 +26,7 @@ j) Inspeção visual da zona umbilical e das articulações.
 
 2.
 
-[**►M2**](http://publications.europa.eu/resource/celex/32021R1709) Os procedimentos de inspeção *post mortem* devem ser levados a cabo em conformidade com o artigo 18.º, n.º 2, alínea c), do Regulamento (UE) 2017/625 e com os artigos 7.º e 8.º do Regulamento Delegado (UE) 2019/624, utilizando a incisão e palpação da carcaça e das miudezas, quando houver indicações de um possível risco para a saúde humana, a saúde animal ou o bem-estar dos animais, em conformidade com o artigo 24.º:**◄**
+[**►M4**](http://publications.europa.eu/resource/celex/32025R1447) Quando houver indicações de um possível risco para a saúde humana, a saúde animal ou o bem-estar animal em conformidade com o artigo 24.º, o veterinário oficial deve proceder aos procedimentos de inspeção *post mortem*, dentre os indicados a seguir, que sejam pertinentes com base em indicações de um possível risco, em conformidade com o artigo 18.º, n.º 2, alínea c), do Regulamento (UE) 2017/625 e com os artigos 7.º e 8.º do Regulamento Delegado (UE) 2019/624, utilizando a incisão e a palpação da carcaça e das miudezas:**◄**
 
 a) Palpação da garganta, da boca, da língua e dos gânglios linfáticos parotídeos. Salvo disposição em contrário das regras de saúde animal, estes exames não são necessários se as autoridades competentes puderem garantir que a cabeça, incluindo a língua e os miolos, não se destina ao consumo humano;
 

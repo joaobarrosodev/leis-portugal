@@ -10,7 +10,7 @@ c) For proveniente de animais que morreram antes do abate, nados-mortos, mortos 
 
 d) Resultar de aparas de feridas de sangria;
 
-e) For proveniente de animais que sofram de doenças dos animais para as quais foram estabelecidas normas de saúde animal na legislação da União enumeradas no anexo I da Diretiva 2002/99/CE, exceto se for obtida em conformidade com os requisitos específicos estabelecidos nessa diretiva; esta exceção não se aplica se os requisitos relativos aos controlos oficiais da tuberculose e da brucelose estabelecidos nos artigos 33.º e 34.º do presente regulamento dispuserem em contrário;
+e) For proveniente de animais que sofram de doenças dos animais para as quais foram estabelecidas ou adotadas normas de saúde animal com base na parte III, título II, ou no artigo 259.º do Regulamento (UE) 2016/429, em especial que for proveniente de animais que sofram de doenças animais para as quais foram estabelecidas regras de saúde animal no Regulamento Delegado (UE) 2020/687 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0014)), exceto se for obtida em conformidade com os requisitos específicos estabelecidos no Regulamento (UE) 2016/429 e no Regulamento Delegado (UE) 2020/687; esta exceção não se aplica se os requisitos relativos aos controlos oficiais da tuberculose e da brucelose estabelecidos nos artigos 33.º e 34.º do presente regulamento dispuserem em contrário;
 
 f) For proveniente de animais afetados por uma doença generalizada, como septicemia, piemia, toxemia ou viremia generalizada;
 

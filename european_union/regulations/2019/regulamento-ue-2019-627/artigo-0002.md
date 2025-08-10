@@ -20,7 +20,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 9) «Estabelecimento», um estabelecimento tal como definido no artigo 2.º, n.º 1, alínea c), do Regulamento (CE) n.º 852/2004;
 
-10) «Operador de uma empresa do setor alimentar», um operador de uma empresa do setor alimentar tal como definido no artigo 3.º, ponto 3, do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0641d0fe-9675-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0001));
+10) «Operador de uma empresa do setor alimentar», um operador de uma empresa do setor alimentar tal como definido no artigo 3.º, ponto 3, do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 11) «Critério microbiológico», um critério microbiológico tal como definido no artigo 2.º, alínea b), do Regulamento (CE) n.º 2073/2005;
 
@@ -88,7 +88,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 43) «Navio congelador», um navio congelador tal como definido no anexo I, ponto 3.3, do Regulamento (CE) n.º 853/2004;
 
-44) «Répteis», os répteis tal como definidos no artigo 2.º, ponto 15, do Regulamento Delegado 2019/625 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/0641d0fe-9675-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0002));
+44) «Répteis», os répteis tal como definidos no artigo 2.º, ponto 15, do Regulamento Delegado 2019/625 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 45) «Carne de répteis», a carne de répteis tal como definida no artigo 2.º, ponto 16, do Regulamento Delegado (UE) 2019/625;
 

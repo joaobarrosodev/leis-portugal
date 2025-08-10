@@ -6,7 +6,7 @@
 
 O veterinário oficial deve tomar as seguintes medidas sempre que as inspeções revelem a presença de qualquer doença ou afeção que possa afetar a saúde humana ou animal, ou comprometer o bem-estar dos animais:
 
-a) O veterinário oficial deve informar o operador do matadouro;
+a) O veterinário oficial deve informar o operador do matadouro ou do estabelecimento de manuseamento de caça;
 
 b) Se o problema referido no presente número tiver surgido durante a produção primária e disser respeito à saúde humana, à saúde animal, ao bem-estar dos animais ou a resíduos de medicamentos veterinários, substâncias não autorizadas ou proibidas, resíduos de pesticidas, aditivos para a alimentação animal ou contaminantes, o veterinário oficial deve informar:
 
@@ -20,7 +20,9 @@ iv) as autoridades competentes responsáveis pela supervisão da exploração de
 
 c) Se os animais em causa tiverem sido criados noutro país, o veterinário oficial deve assegurar que as autoridades competentes desse país são informadas.
 
-3. As autoridades competentes devem registar os resultados dos controlos oficiais nas bases de dados pertinentes, pelo menos quando a recolha dessas informações for exigida nos termos do artigo 4.º da Diretiva 2003/99/CE, do artigo 8.º da Diretiva 64/432/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/0641d0fe-9675-11ed-b508-01aa75ed71a1.0019.02/DOC_1#E0012)) e do anexo III da Diretiva 2007/43/CE.
+3.
+
+As autoridades competentes devem registar os resultados dos controlos oficiais nas bases de dados pertinentes, pelo menos quando a recolha dessas informações for exigida nos termos do artigo 4.º da Diretiva 2003/99/CE, dos artigos 3.º e 4.º do Regulamento de Execução (UE) 2020/2002 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0013)) e do anexo III da Diretiva 2007/43/CE.
 
 4. Sempre que, ao realizar inspeções *ante mortem* ou *post mortem* ou qualquer outro controlo oficial, o veterinário oficial suspeite da presença de uma doença dos animais para a qual tenham sido estabelecidas normas de saúde animal no Regulamento (UE) 2016/429, deve notificar do facto as autoridades competentes. O veterinário oficial e as autoridades competentes devem tomar, no âmbito das respetivas competências, todas as medidas e precauções necessárias para impedir a eventual propagação do agente da doença.
 

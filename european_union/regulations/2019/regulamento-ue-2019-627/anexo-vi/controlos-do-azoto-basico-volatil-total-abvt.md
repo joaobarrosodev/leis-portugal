@@ -66,4 +66,22 @@ Salvo indicação em contrário, devem utilizar-se reagentes de qualidade analí
 | V0 | = | volume de solução-padrão de ácido clorídrico a 0,01 mol utilizado no ensaio em branco, expresso em ml; |
 | M | = | massa da amostra, expressa em g. |
 
+Extrato de amostra
+
+Tubo de injeção de vapor
+
+Tubo de destilação
+
+Gerador de vapor
+
+Balão de Erlenmeyer
+
+(ácido bórico)
+
+Ponta do condensador
+
+Água de refrigeração
+
+Refrigerante
+
 ---

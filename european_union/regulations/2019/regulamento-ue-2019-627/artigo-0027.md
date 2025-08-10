@@ -12,4 +12,4 @@ c) No caso de outros ungulados de caça não abrangidos pelas alíneas a) e b), 
 
 d) No caso de ratites, os procedimentos *post mortem* aplicáveis às aves de capoeira estabelecidos no artigo 25.º, n.º 1.
 
-2. Quando os animais tiverem sido abatidos fora do matadouro, o veterinário oficial do matadouro deve verificar o certificado.
+2. Quando os animais tiverem sido abatidos fora do matadouro, o veterinário oficial do matadouro ou do estabelecimento de manuseamento de caça deve verificar o certificado.

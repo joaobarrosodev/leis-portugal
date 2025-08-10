@@ -2,7 +2,7 @@
 
 1. Além dos requisitos relativos a auditorias estabelecidos nos artigos 3.º e 4.º, as autoridades competentes devem, ao efetuarem auditorias nos estabelecimentos que manuseiam carne fresca, verificar se são cumpridos permanentemente os procedimentos estabelecidos pelos operadores das empresas do setor alimentar em matéria de recolha, transporte, armazenagem e manuseamento de carne fresca, bem como de utilização ou eliminação de subprodutos animais, incluindo matérias de risco especificadas, pelos quais os operadores são responsáveis.
 
-2. No decurso das auditorias nos matadouros, as autoridades competentes devem verificar a avaliação das informações relativas à cadeia alimentar, tal como se refere no anexo II, secção III, do Regulamento (CE) n.º 853/2004.
+2. No decurso das auditorias nos matadouros ou nos estabelecimentos de manuseamento de caça, as autoridades competentes devem verificar a avaliação das informações relativas à cadeia alimentar, tal como se refere no anexo II, secção III, do Regulamento (CE) n.º 853/2004.
 
 3.
 
