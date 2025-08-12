@@ -132,24 +132,32 @@
 
 [Artigo 41.º — Entrada em vigor e aplicação](artigo-0041.md)
 
+## ANEXO I
+
+### Planos de gestão do risco
+
+[Formato do plano de gestão do risco](anexo-i/formato-do-plano-de-gestao-do-risco.md)
+
+## ANEXO II
+
+[Formato dos relatórios periódicos de segurança](anexo-ii/formato-dos-relatorios-periodicos-de-seguranca.md)
+
+## ANEXO III
+
+### Protocolos, resumos e relatórios finais dos estudos de segurança pós-autorização
+
+[1. Formato do protocolo de estudo](anexo-iii/1-formato-do-protocolo-de-estudo.md)
+
+[2. Formato do resumo do relatório final do estudo](anexo-iii/2-formato-do-resumo-do-relatorio-final-do-estudo.md)
+
+[3. Formato do relatório final do estudo](anexo-iii/3-formato-do-relatorio-final-do-estudo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc1-L_2012159PT.01000501-E0001) [JO L 136 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_136_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 334 de 24.11.2008, p. 7.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc2-L_2012159PT.01000501-E0002) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 255 de 30.9.2005, p. 22.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc3-L_2012159PT.01000501-E0003) [JO L 348 de 31.12.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_348_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) *International Committee of Medical Journal Editors.* «Uniform requirements for manuscripts submitted to biomedical journals.» N Engl J Med 1997; 336:309-15.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc4-L_2012159PT.01000501-E0004) [JO L 348 de 31.12.2010, p. 74](http://publications.europa.eu/resource/oj/JOL_2010_348_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc5-L_2012159PT.01000501-E0005) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc6-L_2012159PT.01000501-E0006) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc7-L_2012159PT.01000501-E0007) [JO L 334 de 24.11.2008, p. 7](http://publications.europa.eu/resource/oj/JOL_2008_334_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc8-L_2012159PT.01000501-E0008) [JO L 255 de 30.9.2005, p. 22](http://publications.europa.eu/resource/oj/JOL_2005_255_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc9-L_2012159PT.01000501-E0009) *International Committee of Medical Journal Editors.* «Uniform requirements for manuscripts submitted to biomedical journals.» N Engl J Med 1997; 336:309-15.
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntc10-L_2012159PT.01000501-E0010) [JO L 121 de 1.5.2001, p. 34](http://publications.europa.eu/resource/oj/JOL_2001_121_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 121 de 1.5.2001, p. 34.

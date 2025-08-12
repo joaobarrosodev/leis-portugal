@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-06-20 | Regulamento de Execução (UE) n. ° 520/2012 da Comissão, de 19 de junho de 2012 |
+| 2025-08-12 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1466 |

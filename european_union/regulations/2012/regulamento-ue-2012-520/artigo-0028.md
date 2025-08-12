@@ -6,13 +6,15 @@ Em caso de notificação expedita, o relatório de segurança de casos individua
 
 2. Os Estados-Membros e os titulares de autorização de introdução no mercado devem registar os pormenores necessários para a obtenção de informações de acompanhamento dos relatórios de segurança de casos individuais. O acompanhamento dos relatórios deve ser documentado adequadamente.
 
-3. Ao notificarem suspeitas de reações adversas, os Estados-Membros e os titulares de autorização de introdução no mercado devem fornecer todas as informações disponíveis sobre cada caso individual, incluindo o seguinte:
+3.
+
+Ao notificarem suspeitas de reações adversas, os Estados-Membros e os titulares de autorização de introdução no mercado devem fornecer todas as informações disponíveis sobre cada caso individual, incluindo o seguinte:
 
 a) Informações administrativas: tipo de relatório, data e um número de identificação do caso, único a nível mundial, bem como um identificador único do remetente e o tipo de remetente; data em que o relatório foi inicialmente recebido da fonte e data de receção das informações mais recentes, devendo essas datas ser indicadas de forma precisa; outros identificadores do caso e respetivas fontes, bem como referências a documentos adicionais de que o remetente do relatório de segurança do caso individual disponha, se aplicável;
 
-b) Referências bibliográficas em conformidade com o «estilo de Vancôver» estabelecido pelo *International Committee of Medical Journal Editors* [([^9])](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntr9-L_2012159PT.01000501-E0009) para as reações adversas provenientes da literatura mundial, incluindo um resumo abrangente do artigo em inglês;
+b) Referências bibliográficas em conformidade com o «estilo de Vancôver» estabelecido pelo *International Committee of Medical Journal Editors* ([^3^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0003)) para as reações adversas provenientes da literatura mundial, incluindo um resumo abrangente do artigo em inglês;
 
-c) O tipo e a designação do estudo, assim como o número do estudo dado pelo promotor ou o número de registo do estudo, no caso de relatórios procedentes de estudos não abrangidos pela Diretiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano [([^10])](http://publications.europa.eu/resource/cellar/8d981f7f-28c0-4fdf-85ba-ab53af679e8e.0016.03/DOC_1#ntr10-L_2012159PT.01000501-E0010);
+c) O tipo e a designação do estudo, assim como o número do estudo dado pelo promotor ou o número de registo do estudo, no caso de relatórios procedentes de estudos não abrangidos pela Diretiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano ([^4^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 d) Informações sobre as fontes primárias: informações que identifiquem o notificador, incluindo o Estado-Membro de residência e as qualificações profissionais;
 

@@ -4,9 +4,9 @@
 
 Para efeitos do presente artigo, entende-se por «validação dos sinais» o processo de avaliação dos dados de apoio do sinal detetado a fim de verificar se a documentação disponível contém provas suficientes da existência de uma nova relação potencial de causa-efeito ou de um aspeto novo de uma relação de causa-efeito conhecida, e, por conseguinte, se se justifica uma análise mais aprofundada do sinal.
 
-2. Se um titular de uma autorização de introdução no mercado detetar um novo sinal no âmbito da monitorização da base de dados Eudravigilance, deve validá-lo e informar imediatamente a Agência e as autoridades nacionais competentes.
+3.
 
-3. Se se considerar que um sinal validado requer uma análise mais aprofundada, esse sinal deve ser confirmado o mais depressa possível e o mais tardar 30 dias a contar da receção, do seguinte modo:
+Se se considerar que um sinal validado requer uma análise mais aprofundada, esse sinal deve ser confirmado o mais depressa possível e o mais tardar 30 dias a contar da receção, do seguinte modo:
 
 a) Se o sinal estiver relacionado com um medicamento autorizado em conformidade com a Diretiva 2001/83/CE, deve ser confirmado pela autoridade competente de um Estado-Membro em que esse medicamento tenha sido introduzido no mercado ou de qualquer Estado-Membro responsável ou corresponsável designado em conformidade com o artigo 22.º, n.º 1;
 
