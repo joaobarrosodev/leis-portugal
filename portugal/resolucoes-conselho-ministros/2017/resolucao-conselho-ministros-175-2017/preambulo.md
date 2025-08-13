@@ -67,5 +67,3 @@ c) Criar e dotar os portos de plataformas de aceleração tecnológica e áreas 
 6 - Atribuir ao membro do Governo responsável pela área das infraestruturas a responsabilidade pela implementação da Estratégia para o Aumento da Competitividade da Rede de Portos Comerciais do Continente - Horizonte 2026, incluindo a execução das medidas nela preconizadas e de outras que se revelem necessárias ao cumprimento dos seus objetivos.
 
 7 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 182/2021 - Diário da República n.º 248/2021, Série I de 2021-12-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/182-2021-176492358), em vigor a partir de 2021-12-29, produz efeitos a partir de 2021-11-18
