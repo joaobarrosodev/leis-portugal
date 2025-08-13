@@ -6,7 +6,7 @@ a) A emissão de COV a partir da instalação não excede os VLE em efluentes ga
 
 b) As exigências do plano de redução definido na parte 5 do anexo VII, desde que se obtenha uma redução de emissões equivalente à que seria possível através da aplicação dos VLE referidos na alínea anterior.
 
-2 - Para aplicação da parte 2 do anexo VII, a instalação existente corresponde a uma instalação em funcionamento ou à qual tenha sido concedida uma licença ou tenha sido registada antes de 1 de setembro de 2001, ou que tenha entrado em funcionamento até 30 de abril de 2002, desde que o operador tenha apresentado um pedido de licença completo antes de 1 de abril de 2001.
+2 - Para efeitos da aplicação da parte 2 do anexo vii, a instalação existente corresponde a uma instalação em funcionamento em 29 de março de 1999, ou à qual tenha sido concedida uma licença ou tenha sido registada antes de 1 de abril de 2001 ou cujo operador tenha apresentado um pedido de licença completo antes de abril de 2001, na condição de ter entrado em funcionamento até 1 de abril de 2002.
 
 3 - Caso o operador demonstre, quanto a uma determinada instalação, que o cumprimento dos valores limite para as emissões difusas não é técnica nem economicamente viável, a APA, I.P., pode permitir, no âmbito da LA, que as emissões excedam esses valores limite, desde que não se prevejam riscos significativos para a saúde humana ou para o ambiente e que o operador demonstre que estão a ser utilizadas as MTD.
 
@@ -21,3 +21,5 @@ a) No que respeita às substâncias abrangidas pelo número anterior, obedecer, 
 b) No que respeita às restantes substâncias, respeitar, em relação a cada atividade, os requisitos constantes do n.º 1 ou ter emissões totais de COV que não excedam as que resultariam da aplicação desta disposição.
 
 7 - Durante as operações de arranque e de paragem, são tomadas as devidas precauções para minimizar as emissões de COV.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13

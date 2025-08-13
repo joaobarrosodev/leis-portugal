@@ -46,6 +46,8 @@
 
 [Artigo 19.º — Alteração da instalação](artigo-0019.md)
 
+[Artigo 19.º-A — Revisão da licença](artigo-0019-a.md)
+
 [Artigo 20.º — Transmissão de licenças](artigo-0020.md)
 
 [Artigo 21.º — Renovação de licenças](artigo-0021.md)
@@ -143,6 +145,8 @@
 [Artigo 60.º — Licenciamento da atividade de incineração ou coincineração de resíduos](artigo-0060.md)
 
 [Artigo 61.º — Decisão final](artigo-0061.md)
+
+[Artigo 61.º-A — Conteúdo da licença de exploração](artigo-0061-a.md)
 
 [Artigo 62.º — Princípio da hierarquia de gestão de resíduos](artigo-0062.md)
 

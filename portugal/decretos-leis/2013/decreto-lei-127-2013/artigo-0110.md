@@ -32,7 +32,7 @@ b) O historial do cumprimento das condições de licenciamento;
 
 c) A participação do operador no sistema de eco gestão e auditoria da União Europeia (EMAS), em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1221" title="Link para Regulamento da Comunidade Europeia">1221/2009</a>, de 25 de novembro.
 
-8 - São realizadas inspeções ambientais não rotineiras para investigar, logo que possível e, quando apropriado, antes da concessão, do reexame ou da atualização de uma licença, queixas graves e casos graves de acidente, incidente e infração em matéria de ambiente.
+8 - São realizadas inspeções ambientais não rotineiras para investigar, logo que possível e, quando apropriado, antes da concessão, da revisão ou da atualização de uma licença, queixas graves e casos graves de acidente, incidente e infração em matéria de ambiente.
 
 9 - Na sequência de cada visita no local, a IGAMAOT elabora um relatório em que se descrevem as constatações pertinentes relativas à conformidade da instalação com os requisitos da licença e se apresentam conclusões sobre a necessidade de tomar outras medidas.
 
@@ -41,3 +41,5 @@ c) A participação do operador no sistema de eco gestão e auditoria da União 
 11 - O relatório é colocado à disposição do público pela IGAMAOT, nos termos da Lei n.º 19/2006, de 12 de junho, no prazo de quatro meses após a realização da inspeção.
 
 12 - Sem prejuízo do disposto no artigo 10.º, a IGAMAOT assegura que o operador adota todas as medidas necessárias identificadas no relatório num prazo razoável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13

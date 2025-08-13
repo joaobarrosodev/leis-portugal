@@ -26,9 +26,11 @@ d) Para o SO(índice 2) proveniente de instalações de combustão que queimem b
 
 7. As medições em contínuo efetuadas em conformidade com o ponto 1 incluem a medição do teor de oxigénio, da temperatura, da pressão e do teor em vapor de água dos efluentes gasosos. Não é necessária a medição contínua do teor de vapor de água dos efluentes gasosos, desde que a amostra de efluentes gasosos seja seca antes de as emissões serem analisadas.
 
-8. A amostragem e a análise das substâncias poluentes e as medições dos parâmetros de processo relevantes, bem como a garantia de qualidade dos sistemas de medição automáticos e os métodos de medição de referência utilizados para calibrar esses sistemas, respeitam as normas CEN. Se não existirem normas CEN, aplicam-se normas ISO, normas nacionais ou internacionais que garantam dados de qualidade científica equivalente.
+8 - A amostragem e a análise das substâncias poluentes e as medições dos parâmetros de processo relevantes, bem como a garantia de qualidade dos sistemas de medição automáticos e os métodos de referência utilizados para calibrar esses sistemas, respeitam as normas CEN. Se não existirem normas CEN, aplicam-se normas ISO, normas nacionais ou internacionais que garantam dados de qualidade científica equivalente.
 
 Os sistemas de medição automáticos são sujeitos a controlo por meio de sistemas de medição paralelos com os métodos de referência pelo menos uma vez por ano.
+
+A chaminé deve ser dotada de tomas de amostragem para captação de emissões e, sempre que necessário, devem ser construídas plataformas fixas por forma a possibilitar a realização, em segurança, das amostragens e de outras intervenções. A localização das secções da chaminé onde se proceda às amostragens, bem como as respetivas plataformas, devem satisfazer os requisitos estabelecidos nas normas NP 2167:2007 e EN 15259.
 
 O operador informa a autoridade competente dos resultados da verificação dos sistemas de medição automáticos.
 
@@ -103,3 +105,5 @@ i) Descrição sumária da instalação incluindo o respetivo layout (capacidade
 ii) Condições relevantes de operação durante cada mês de calendário (capacidade utilizada, matérias-primas);
 
 iii) Informações relativas ao local de amostragem (altura da chaminé, secção/diâmetro interno da chaminé/conduta, comprimento dos segmentos retilíneos livres de perturbação adjacentes às tomas de amostragem).
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13

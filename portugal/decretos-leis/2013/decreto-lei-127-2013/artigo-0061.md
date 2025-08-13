@@ -10,6 +10,8 @@ i) Na fase prévia à construção, sob a forma de emissão de parecer com condi
 
 ii) Na fase prévia à exploração, e depois de vistoria conforme, sob a forma de parecer com condições vinculativas a observar no desenvolvimento da operação de incineração ou coincineração de resíduos, a remeter à EC competente, para efeitos de integração no título de exploração.
 
-2 - Para além de outras menções que sejam julgadas convenientes, a decisão final da APA, I.P., que autoriza o desenvolvimento da operação de incineração ou coincineração de resíduos contém obrigatoriamente toda a informação definida como conteúdo mínimo da LE, nos termos previstos no Decreto-Lei n.º 178/2006, de 5 de setembro.
+2 - [Revogado.]
 
 3 - A decisão final, expressa ou tácita, é válida por sete anos, em ambos os modelos de licenciamento.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13

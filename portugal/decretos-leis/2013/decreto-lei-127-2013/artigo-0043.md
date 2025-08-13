@@ -1,12 +1,12 @@
 ###### Artigo 43.º — Consulta entre Estados-Membros da União Europeia
 
-1 - Nos casos em que a APA, I.P., verifique que a exploração de uma instalação pode ter efeitos significativos nocivos no ambiente de outro Estado-Membro, transmite-lhe a informação constante do pedido de LA referida nos n.os 1, 2 e 9 do anexo IV, de modo a permitir a participação do público desse Estado-Membro antes da tomada de decisão relativa ao pedido.
+1 - Nos casos em que a APA, IP, verifique que a exploração de uma instalação pode ter efeitos significativos nocivos no ambiente de outro Estado-Membro, transmite-lhe, para aquele efeito, toda a informação constante do anexo iv, de modo a permitir a participação do público desse Estado-Membro antes da tomada de decisão relativa ao pedido.
 
 2 - A informação referida no número anterior é igualmente transmitida pela APA, I.P., a outro Estado-Membro potencialmente afetado por um projeto sujeito a procedimento de LA, quando a respetiva autoridade competente manifeste formalmente a intenção de participar nesse procedimento.
 
 3 - Quando a autoridade competente de um Estado-Membro potencialmente afetado por um projeto sujeito a procedimento de LA manifeste formalmente a intenção de participar nesse procedimento, deve ser-lhe facultada a informação constante do pedido de LA referida nos n.os 1, 2 e 9 do anexo IV.
 
-4 - A APA, I.P., informa o Estado-Membro que tenha sido consultado nos termos dos números anteriores da decisão proferida no procedimento de LA e envia-lhe as informações referidas nas alíneas a) e b) do n.º 1 do artigo 18.º.
+4 - A APA, IP, informa o Estado-Membro que tenha sido consultado nos termos dos números anteriores da decisão proferida no procedimento de LA e envia-lhe todas as informações previstas no n.º 1 do artigo 18.º
 
 5 - A consulta aos Estados-Membros nos termos dos n.os 1 e 2 suspende o prazo de decisão da LA, não sendo aplicável o disposto no artigo 23.º.
 
@@ -17,3 +17,5 @@
 8 - Para os efeitos do disposto no número anterior, a APA, I.P., analisa e coloca à disposição do público, nos termos e prazos fixados no anexo IV, a informação remetida pelos demais Estados-Membros.
 
 9 - A APA, I.P., transmite os resultados da sua análise e os resultados da participação do público interessado à autoridade competente do Estado-Membro onde decorra o procedimento de licenciamento ambiental.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13

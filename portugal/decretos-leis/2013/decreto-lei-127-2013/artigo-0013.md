@@ -10,7 +10,7 @@
 
 5 - O balcão único deve produzir notificações automáticas para as entidades envolvidas, alertas sobre prazos e novos elementos adicionados ao processo, bem como permitir ao operador o preenchimento dos formulários e sua instrução, e o acesso a documentação de apoio sobre o regime legal aplicável e de carácter técnico relevante em cada setor de atividade.
 
-6 - Sempre que o operador opte pela adoção de condições técnicas padronizadas, nos termos previstos nos n.os 3 a 5 do artigo 8.º, o pedido deve ser apresentado em conformidade com o disposto no despacho referido no n.º 5 daquele artigo.
+6 - Sempre que o operador opte pela adoção de condições técnicas padronizadas, nos termos previstos nos n.os 5 a 7 do artigo 8.º, o pedido deve ser apresentado em conformidade com o disposto no despacho referido no n.º 7 daquele artigo.
 
 7 - Quando, por motivos de indisponibilidade das plataformas eletrónicas, não for possível o cumprimento do disposto no número anterior, pode ser utilizado formulário editável disponibilizado no sítio na internet das entidades competentes ou, na sua falta, qualquer outro meio legalmente admissível.
 
@@ -19,3 +19,5 @@
 9 - A data do pedido de licença ou autorização é a data indicada no respetivo comprovativo do pagamento das taxas previstas no capítulo VII.
 
 10 - O recibo comprovativo da receção do pedido de licença identifica os condicionamentos aplicáveis ao mesmo, bem como as entidades cuja consulta é obrigatória.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13

@@ -32,10 +32,12 @@ i) Demais características e especificações da instalação, descritas no pedi
 
 7 - A emissão da LA ou a decisão de indeferimento referida no número anterior são comunicadas à EC, com conhecimento ao operador, devendo a APA, I.P., remeter a LA à EC.
 
-8 - As LA não possuem prazo de validade e não estão sujeitas a renovação, sem prejuízo do disposto no n.º 7 do artigo 19.º e no artigo 22.º
+8 - As LA não possuem prazo de validade, sem prejuízo do disposto no n.º 7 do artigo 19.º, no artigo 19.º-A e no artigo 22.º
 
 9 - O disposto no presente artigo não se aplica às licenças padronizadas.
 
 > Nota: [Artigo 33.º, Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800) O disposto no n.º 8 do presente artigo, aplica-se às licenças ambientais válidas à data da sua entrada em vigor (11.02.2023)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

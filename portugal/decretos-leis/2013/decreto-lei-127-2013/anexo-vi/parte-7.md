@@ -28,7 +28,7 @@ ii) No caso das instalações de coincineração de resíduos, sejam cumpridas a
 
 1.5. Não podem ser excluídos mais de 10 valores médios diários por ano devido ao mau funcionamento ou à manutenção do sistema de monitorização em contínuo.
 
-1.6. Os valores médios obtidos durante o período de amostragem e, no caso das medições periódicas de HF, HCl e SO(índice 2), são determinados de acordo com os requisitos previstos na parte 4 do presente anexo.
+1.6 - Os valores médios obtidos durante o período de amostragem e, no caso das medições periódicas de HF, HCl e SO2, são determinados de acordo com os requisitos previstos na alínea b) do n.º 2 do artigo 61.º-A, no n.º 4 do artigo 93.º e na parte 4 do presente anexo.
 
 2. Valores-limite de emissão para a água
 
@@ -39,3 +39,5 @@ a) No que respeita aos sólidos suspensos totais, 95 % e 100 % dos valores medid
 b) No que respeita aos metais pesados Hg, Cd, Tl, As, Pb, Cr, Cu, Ni e Zn, não seja excedido nenhum dos VLE estabelecidos na parte 5 do presente anexo em mais de uma das medições realizadas ao longo de um ano ou, se forem efetuadas mais de 20 amostragens por ano, em mais de 5 % dessas amostragens;
 
 c) No que respeita às dioxinas e aos furanos, as medições não excedam o VLE estabelecido na parte 5 do presente anexo.
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13

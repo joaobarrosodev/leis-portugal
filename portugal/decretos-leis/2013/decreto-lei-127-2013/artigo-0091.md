@@ -14,6 +14,8 @@
 
 7 - Sempre que as águas residuais provenientes do tratamento dos efluentes gasosos sejam tratadas numa unidade não integrada na instalação de incineração ou de coincineração de resíduos e destinada exclusivamente ao tratamento desse género de águas residuais, os VLE constantes da parte 5 do anexo VI são aplicáveis no ponto em que as águas residuais abandonam a ETAR.
 
-8 - Nos casos em que as águas residuais provenientes do tratamento dos efluentes gasosos sejam tratadas em conjunto com águas provenientes de outras fontes, na instalação ou fora da mesma, o operador efetua o cálculo apropriado dos balanços ponderais, utilizando os resultados das medições previstas no n.º 3.2 da parte 4 do anexo VI, de forma a possibilitar a determinação dos níveis de emissão na descarga final de águas residuais suscetíveis de serem atribuídos às águas residuais resultantes do tratamento dos efluentes gasosos.
+8 - Nos casos em que as águas residuais provenientes do tratamento dos efluentes gasosos sejam tratadas em conjunto com águas provenientes de outras fontes, na instalação ou fora da mesma, o operador efetua o cálculo apropriado dos balanços ponderais, utilizando os resultados das medições previstas no n.º 3 da parte 4 do anexo vi, de forma a possibilitar a determinação dos níveis de emissão na descarga final de águas residuais suscetíveis de serem atribuídos às águas residuais resultantes do tratamento dos efluentes gasosos.
 
 9 - É proibida a diluição de águas residuais para efeitos de observância dos VLE estabelecidos na parte 5 do anexo VI.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2025 - Diário da República n.º 154/2025, Série I de 2025-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355), em vigor a partir de 2025-08-13
