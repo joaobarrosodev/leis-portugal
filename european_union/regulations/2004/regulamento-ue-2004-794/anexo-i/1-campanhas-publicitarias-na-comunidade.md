@@ -32,7 +32,7 @@
 | □ | Sim | □ | Não |
 | --- | --- | --- | --- |
 
-1.6 Será a campanha publicitária reservada a produtos de qualidade, definidos como produtos que satisfazem os critérios a estabelecer nos termos do artigo 32.º do Regulamento (CE) n.º 1698/2005 ([^572^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0608))?
+1.6 Será a campanha publicitária reservada a produtos de qualidade, definidos como produtos que satisfazem os critérios a estabelecer nos termos do artigo 32.º do Regulamento (CE) n.º 1698/2005 ([^572^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0608))?
 
 | □ | Sim | □ | Não |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@
 | □ | Sim | □ | Não |
 | --- | --- | --- | --- |
 
-1.15. Cumprirá a campanha publicitária o disposto no artigo 2.º da Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^573^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0609)), assim como, quando pertinente, as regras específicas de rotulagem estabelecidas para diversos produtos (vinho, produtos lácteos, ovos e aves de capoeira)?
+1.15. Cumprirá a campanha publicitária o disposto no artigo 2.º da Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^573^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0609)), assim como, quando pertinente, as regras específicas de rotulagem estabelecidas para diversos produtos (vinho, produtos lácteos, ovos e aves de capoeira)?
 
 | □ | Sim | □ | Não |
 | --- | --- | --- | --- |

@@ -69,7 +69,7 @@
 | □ | Sim | □ | Não |
 | --- | --- | --- | --- |
 
-3.8 Inclui a medida auxílios para os custos de arborização de terras agrícolas ou não agrícolas, implantação de sistemas agro-florestais em terras agrícolas, pagamentos Natura 2000, pagamentos silvo-ambientais, restabelecimento do potencial silvícola, introdução de medidas de prevenção ou investimentos não produtivos e satisfaz a medida as condições estabelecidas nos artigos 43.º a 49.º do Regulamento (CE) n.º 1698/2005 ([^577^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0613)) ou em qualquer legislação que os substitua?
+3.8 Inclui a medida auxílios para os custos de arborização de terras agrícolas ou não agrícolas, implantação de sistemas agro-florestais em terras agrícolas, pagamentos Natura 2000, pagamentos silvo-ambientais, restabelecimento do potencial silvícola, introdução de medidas de prevenção ou investimentos não produtivos e satisfaz a medida as condições estabelecidas nos artigos 43.º a 49.º do Regulamento (CE) n.º 1698/2005 ([^577^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0613)) ou em qualquer legislação que os substitua?
 
 | □ | Sim | □ | Não |
 | --- | --- | --- | --- |

@@ -20,13 +20,13 @@ Em conformidade com o ponto 59 das Orientações, se o auxílio não alterar o c
 
 1.3.2. Queira confirmar que o auxílio estatal no setor das pescas e da aquicultura não é concedido:
 
-(a) □em apoio de atividades de pesca que impliquem infrações graves ao abrigo do artigo 42.º do Regulamento (CE) n.º 1005/2008 do Conselho ([^611^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0647)) ou do artigo 90.º do Regulamento (CE) n.º 1224/2009 do Conselho ([^612^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0648)) e que constituam ou apoiem a pesca ilegal, não declarada e não regulamentada (INN) ([^613^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0649));
+(a) □em apoio de atividades de pesca que impliquem infrações graves ao abrigo do artigo 42.º do Regulamento (CE) n.º 1005/2008 do Conselho ([^611^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0647)) ou do artigo 90.º do Regulamento (CE) n.º 1224/2009 do Conselho ([^612^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0648)) e que constituam ou apoiem a pesca ilegal, não declarada e não regulamentada (INN) ([^613^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0649));
 
 (b) □em apoio da exploração, gestão ou propriedade de navios de pesca incluídos na lista de navios de pesca ilegal, não declarada e não regulamentada da União, referida no artigo 40.º, n.º 3, do Regulamento (CE) n.º 1005/2008, ou de navios que arvoram pavilhão de países identificados como países terceiros não cooperantes, nos termos do artigo 33.º desse regulamento.
 
 1.3.3. Queira confirmar que o auxílio estatal no setor das pescas e da aquicultura não implica:
 
-(a) □o incumprimento das regras previstas no Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^614^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0650)), que estabelece a organização comum dos mercados;
+(a) □o incumprimento das regras previstas no Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^614^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0650)), que estabelece a organização comum dos mercados;
 
 (b) □um aumento da capacidade de pesca ou a construção de novos navios que, direta e automaticamente, conduzam ao incumprimento, por parte do Estado-Membro, do artigo 22.º, n.º 7, do Regulamento (UE) n.º 1380/2013 e dos limites máximos da capacidade de pesca fixados no seu anexo II.
 
@@ -70,7 +70,7 @@ Em conformidade com o ponto 59 das Orientações, se o auxílio não alterar o c
 
 □ auxílios a categorias de medidas abrangidas por regulamentos de isenção por categoria, em conformidade com a parte I, capítulo 2, secção 2.3 das Orientações;
 
-□ medida de auxílio da mesma natureza que uma operação elegível para financiamento ao abrigo do Regulamento (UE) 2021/1139 do Parlamento Europeu e do Conselho ([^615^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0651)).
+□ medida de auxílio da mesma natureza que uma operação elegível para financiamento ao abrigo do Regulamento (UE) 2021/1139 do Parlamento Europeu e do Conselho ([^615^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0651)).
 
 2.2.2. Queira demonstrar, nos termos do ponto 73 das Orientações, que não existe outro instrumento de intervenção que distorça menos a concorrência:
 
@@ -96,7 +96,7 @@ Em conformidade com o ponto 79 das Orientações, a apreciação da compatibilid
 
 2.3.2. As intensidades máximas de auxílio e os montantes máximos de auxílio são calculados em conformidade com a secção aplicável da parte II das Orientações?
 
-2.3.3. O montante do auxílio respeita a intensidade máxima aplicável do auxílio público estabelecida no anexo IV do Regulamento (UE) 2022/2473 da Comissão ([^617^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0653)) para as categorias de medidas abrangidas por esse regulamento estabelecidas na parte I, capítulo 2, secção 2.3, das Orientações?
+2.3.3. O montante do auxílio respeita a intensidade máxima aplicável do auxílio público estabelecida no anexo IV do Regulamento (UE) 2022/2473 da Comissão ([^617^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0653)) para as categorias de medidas abrangidas por esse regulamento estabelecidas na parte I, capítulo 2, secção 2.3, das Orientações?
 
 2.3.4. A intensidade máxima de auxílio e o montante de auxílio serão calculados pela autoridade responsável pela concessão do auxílio no momento da sua concessão?
 
@@ -136,7 +136,7 @@ Em conformidade com o ponto 79 das Orientações, a apreciação da compatibilid
 
 □ em conformidade com as regras de aplicação dos correspondentes custos unitários, montantes fixos e taxas fixas aplicáveis no âmbito das políticas da União para um tipo similar de operações.
 
-2.3.15. Caso a medida seja cofinanciada pela União, os montantes dos custos elegíveis são calculados em conformidade com as opções de custos simplificados estabelecidas no Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^618^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0654))?
+2.3.15. Caso a medida seja cofinanciada pela União, os montantes dos custos elegíveis são calculados em conformidade com as opções de custos simplificados estabelecidas no Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^618^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0654))?
 
 2.3.16. Existe no mercado um seguro para o acontecimento de risco para o qual é concedido o auxílio?
 
@@ -200,13 +200,13 @@ Em conformidade com o ponto 79 das Orientações, a apreciação da compatibilid
 
 2.4.3. Queira explicar se as informações indicadas no ponto 105 das Orientações serão publicadas:
 
-□ no Módulo de Transparência dos Auxílios Estatais da Comissão Europeia ([^620^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0656));
+□ no Módulo de Transparência dos Auxílios Estatais da Comissão Europeia ([^620^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0656));
 
 □ num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional.
 
 2.4.4. Queira confirmar que as informações supra:
 
-□ serão publicadas após a decisão de concessão do auxílio estatal ter sido adotada ([^621^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0657));
+□ serão publicadas após a decisão de concessão do auxílio estatal ter sido adotada ([^621^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0657));
 
 □ serão conservadas durante 10 anos, pelo menos;
 
@@ -264,7 +264,7 @@ Em conformidade com o ponto 116 das Orientações, na apreciação dos efeitos n
 
 2.6. **Ponderação dos efeitos positivos e negativos do auxílio (teste de equilíbrio)**
 
-2.6.1. Queira especificar os impactos positivos e negativos do auxílio na consecução dos objetivos da política comum das pescas (PCP) estabelecidos no artigo 2.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^624^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0660)), e do Regulamento (UE) 2021/1139:
+2.6.1. Queira especificar os impactos positivos e negativos do auxílio na consecução dos objetivos da política comum das pescas (PCP) estabelecidos no artigo 2.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^624^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0660)), e do Regulamento (UE) 2021/1139:
 
 2.6.2. O auxílio será contrário ao objetivo de que as atividades da pesca e da aquicultura sejam ambientalmente sustentáveis a longo prazo e sejam geridas de uma forma consentânea com os objetivos consistentes em gerar benefícios económicos, sociais e de emprego, e em contribuir para o abastecimento de produtos alimentares (artigo 2.º, n.º 1, do Regulamento (UE) n.º 1380/2013)?
 
@@ -294,15 +294,15 @@ Em conformidade com o ponto 116 das Orientações, na apreciação dos efeitos n
 
 2.6.8. O auxílio apoia objetivos da política ambiental que podem ser associados a qualquer um dos seguintes esforços de conservação:
 
-□ contribuindo para o bom estado ambiental, tal como estabelecido no artigo 1.º, n.º 1, da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho ([^625^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0661));
+□ contribuindo para o bom estado ambiental, tal como estabelecido no artigo 1.º, n.º 1, da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho ([^625^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0661));
 
-□ aplicando e monitorizando as zonas marinhas protegidas, em conformidade com a Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^626^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0662)), a Diretiva 92/43/CEE do Conselho ([^627^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0663)) e a Diretiva 2008/56/CE;
+□ aplicando e monitorizando as zonas marinhas protegidas, em conformidade com a Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^626^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0662)), a Diretiva 92/43/CEE do Conselho ([^627^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0663)) e a Diretiva 2008/56/CE;
 
-□ implementando ações que contribuam para restabelecer a continuidade dos rios ao abrigo da da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^628^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0664));
+□ implementando ações que contribuam para restabelecer a continuidade dos rios ao abrigo da da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^628^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0664));
 
-□ implementando ações relacionadas com a Diretiva (UE) 2019/904 do Parlamento Europeu e do Conselho ([^629^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0665)) para as artes de pesca/produtos de plástico;
+□ implementando ações relacionadas com a Diretiva (UE) 2019/904 do Parlamento Europeu e do Conselho ([^629^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0665)) para as artes de pesca/produtos de plástico;
 
-□ criando um quadro de ação prioritária para os sítios Natura 2000 ([^630^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0666)).
+□ criando um quadro de ação prioritária para os sítios Natura 2000 ([^630^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0666)).
 
 2.6.9. O auxílio é concedido a favor de investimentos?
 
@@ -322,7 +322,7 @@ Em conformidade com o ponto 116 das Orientações, na apreciação dos efeitos n
 
 □ Estratégia da UE para a adaptação às alterações climáticas [COM(2013) 216 final e COM(2021) 82 final]
 
-□ Considerações de eficiência energética, em especial no que se refere ao primeiro princípio da eficiência energética ([^632^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0668))
+□ Considerações de eficiência energética, em especial no que se refere ao primeiro princípio da eficiência energética ([^632^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0668))
 
 □ Comunicação intitulada «Construir o futuro digital da Europa» [COM(2020) 67 final]
 
@@ -350,7 +350,7 @@ Em conformidade com o ponto 116 das Orientações, na apreciação dos efeitos n
 
 □ para a construção de novos portos ou novas lotas, com exceção de novos locais de desembarque;
 
-□ para os mecanismos de intervenção no mercado destinados a retirar do mercado, temporária ou permanentemente, produtos da pesca ou da aquicultura para reduzir a oferta, a fim de evitar a descida dos preços ou de fazer subir os preços, que não cumpram o disposto nos artigos 30.º e 31.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^633^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0669));
+□ para os mecanismos de intervenção no mercado destinados a retirar do mercado, temporária ou permanentemente, produtos da pesca ou da aquicultura para reduzir a oferta, a fim de evitar a descida dos preços ou de fazer subir os preços, que não cumpram o disposto nos artigos 30.º e 31.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^633^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0669));
 
 □ para os investimentos a bordo dos navios de pesca necessários para cumprir os requisitos estabelecidos na legislação da União em vigor no momento da apresentação do pedido de auxílio, incluindo os requisitos decorrentes das obrigações da União no contexto das organizações regionais de gestão das pescas;
 
@@ -366,7 +366,7 @@ Em conformidade com o ponto 116 das Orientações, na apreciação dos efeitos n
 
 □ não tiver cumprido as regras da PCP; ou
 
-□ se o pedido de auxílio for apresentado em conformidade com o disposto nos artigos 32.º a 39.º do Regulamento (UE) 2022/2473: tiver cometido uma ou mais das infrações ambientais previstas nos artigos 3.º e 4.º da Diretiva 2008/99/CE do Parlamento Europeu e do Conselho ([^634^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0670)), tal como determinado pela autoridade nacional competente.
+□ se o pedido de auxílio for apresentado em conformidade com o disposto nos artigos 32.º a 39.º do Regulamento (UE) 2022/2473: tiver cometido uma ou mais das infrações ambientais previstas nos artigos 3.º e 4.º da Diretiva 2008/99/CE do Parlamento Europeu e do Conselho ([^634^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0670)), tal como determinado pela autoridade nacional competente.
 
 □ auxílios destinados a remediar os danos causados por calamidades naturais ou por outros acontecimentos extraordinários (parte II, capítulo 1, secção 1.1 das Orientações);
 
@@ -378,7 +378,7 @@ Em conformidade com o ponto 116 das Orientações, na apreciação dos efeitos n
 
 Em conformidade com o seu ponto 8, as Orientações aplicam-se a todos os auxílios concedidos ao setor das pescas e da aquicultura, o que inclui as componentes de auxílio regional relacionadas com este setor. Aplicam-se igualmente a todos os outros auxílios concedidos ao setor das pescas e da aquicultura no quadro dos fundos da União Europeia.
 
-As orientações horizontais e outros instrumentos incluem os Critérios de análise da compatibilidade de auxílios estatais à formação sujeitos a notificação individual ([^635^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0671)), as Orientações relativas aos auxílios estatais que visam promover os investimentos de financiamento de risco ([^636^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0672)), o Enquadramento dos auxílios estatais à investigação, desenvolvimento e inovação ([^637^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0673)), as Orientações relativas a auxílios estatais à proteção do clima e do ambiente e à energia 2022 ([^638^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0674)), as Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade ([^639^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0675)), as regras em matéria de auxílios estatais à implantação rápida de redes de banda larga ([^640^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0676)) e os Critérios para a análise da compatibilidade dos auxílios estatais a favor de trabalhadores desfavorecidos e com deficiência sujeitos a notificação individual ([^641^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0677)). As Orientações relativas aos auxílios estatais com finalidade regional para 2022-2027 ([^642^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0678)) não são aplicáveis ao setor das pescas e da aquicultura, a não ser que o auxílio estatal seja concedido nesse setor como parte de um regime horizontal de auxílios ao funcionamento com finalidade regional.
+As orientações horizontais e outros instrumentos incluem os Critérios de análise da compatibilidade de auxílios estatais à formação sujeitos a notificação individual ([^635^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0671)), as Orientações relativas aos auxílios estatais que visam promover os investimentos de financiamento de risco ([^636^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0672)), o Enquadramento dos auxílios estatais à investigação, desenvolvimento e inovação ([^637^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0673)), as Orientações relativas a auxílios estatais à proteção do clima e do ambiente e à energia 2022 ([^638^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0674)), as Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade ([^639^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0675)), as regras em matéria de auxílios estatais à implantação rápida de redes de banda larga ([^640^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0676)) e os Critérios para a análise da compatibilidade dos auxílios estatais a favor de trabalhadores desfavorecidos e com deficiência sujeitos a notificação individual ([^641^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0677)). As Orientações relativas aos auxílios estatais com finalidade regional para 2022-2027 ([^642^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0678)) não são aplicáveis ao setor das pescas e da aquicultura, a não ser que o auxílio estatal seja concedido nesse setor como parte de um regime horizontal de auxílios ao funcionamento com finalidade regional.
 
 Sempre que o auxílio esteja abrangido por um instrumento horizontal ou por outros instrumentos de auxílio, a Comissão apreciá-lo-á com base nos princípios estabelecidos nas secções pertinentes desse instrumento horizontal ou outros instrumentos de auxílio estatal, bem como nas condições estabelecidas na parte I, capítulo 3, secções 3.1.3 e 3.2.6 das Orientações. Queira preencher as secções 1.3 e 2.6 da presente ficha de informações gerais e, além disso, preencher e anexar à sua notificação os outros formulários aplicáveis a essas orientações horizontais ou instrumentos.
 
@@ -386,7 +386,7 @@ Sempre que o auxílio esteja abrangido por um instrumento horizontal ou por outr
 
 *Para fornecer as informações da presente secção, queira consultar a parte I, secção 2.3 (pontos 23 a 25 e 28) das Orientações.*
 
-Sempre que um auxílio a PME ou a grandes empresas seja da mesma natureza que um auxílio abrangido por uma categoria que possa ser considerada compatível com o mercado interno ao abrigo do Regulamento (UE) 2022/2473 ou do Regulamento (UE) n.º 651/2014 da Comissão ([^643^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0679)), queira preencher, para além da presente secção, todas as secções da parte 1 (Primeira condição) e da parte 2 (Segunda condição) da presente ficha de informações gerais (da secção 1.1 à secção 2.6). Queira ter em consideração que, em conformidade com os pontos 23 e 24 das Orientações, a Comissão apreciará esse auxílio tendo em conta a apreciação da compatibilidade prevista no artigo 107.º, n.º 3, alínea c), do Tratado (parte I, capítulo 3, das Orientações) bem como os critérios estabelecidos para cada categoria de auxílio mencionada no regulamento de isenção por categoria aplicável.
+Sempre que um auxílio a PME ou a grandes empresas seja da mesma natureza que um auxílio abrangido por uma categoria que possa ser considerada compatível com o mercado interno ao abrigo do Regulamento (UE) 2022/2473 ou do Regulamento (UE) n.º 651/2014 da Comissão ([^643^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0679)), queira preencher, para além da presente secção, todas as secções da parte 1 (Primeira condição) e da parte 2 (Segunda condição) da presente ficha de informações gerais (da secção 1.1 à secção 2.6). Queira ter em consideração que, em conformidade com os pontos 23 e 24 das Orientações, a Comissão apreciará esse auxílio tendo em conta a apreciação da compatibilidade prevista no artigo 107.º, n.º 3, alínea c), do Tratado (parte I, capítulo 3, das Orientações) bem como os critérios estabelecidos para cada categoria de auxílio mencionada no regulamento de isenção por categoria aplicável.
 
 2.7.2. O auxílio é da mesma natureza que um auxílio abrangido por uma categoria de auxílio que possa ser considerada compatível com o mercado interno ao abrigo do Regulamento (UE) 2022/2473?
 
@@ -772,9 +772,9 @@ OUTRAS INFORMAÇÕES
 
 10. Queira indicar a ou as categorias em relação às quais o auxílio pode ser concedido:
 
-(a) □doenças dos animais aquáticos enumeradas no artigo 5.º, n.º 1, do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho ([^648^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0684)) ou incluídas na lista de doenças dos animais do Código Sanitário para os Animais Aquáticos da Organização Mundial da Saúde Animal ([^649^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0685))
+(a) □doenças dos animais aquáticos enumeradas no artigo 5.º, n.º 1, do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho ([^648^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0684)) ou incluídas na lista de doenças dos animais do Código Sanitário para os Animais Aquáticos da Organização Mundial da Saúde Animal ([^649^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0685))
 
-(b) □zoonoses de animais aquáticos enumeradas no anexo III, ponto 2, do Regulamento (UE) 2021/690 do Parlamento Europeu e do Conselho ([^650^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0686))
+(b) □zoonoses de animais aquáticos enumeradas no anexo III, ponto 2, do Regulamento (UE) 2021/690 do Parlamento Europeu e do Conselho ([^650^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0686))
 
 (c) □doenças emergentes que preencham as condições estabelecidas no artigo 6.º, n.º 2, do Regulamento (UE) 2016/429
 
@@ -972,7 +972,7 @@ OUTRAS INFORMAÇÕES
 
 1.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 
-2. Se o investimento exige uma avaliação de impacto ambiental nos termos da Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^653^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0689)), queira confirmar que a medida sujeita o auxílio à condição de que essa avaliação tenha sido realizada e que a aprovação tenha sido concedida para o projeto de investimento em causa antes da data de concessão do auxílio individual.
+2. Se o investimento exige uma avaliação de impacto ambiental nos termos da Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^653^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0689)), queira confirmar que a medida sujeita o auxílio à condição de que essa avaliação tenha sido realizada e que a aprovação tenha sido concedida para o projeto de investimento em causa antes da data de concessão do auxílio individual.
 
 2.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 
@@ -1016,7 +1016,7 @@ OUTRAS INFORMAÇÕES
 
 5.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 
-6. Queira confirmar que a medida estabelece que os custos elegíveis devem ser calculados em conformidade com os critérios estabelecidos no Regulamento Delegado (UE) 2021/1972 da Comissão ([^655^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0691)).
+6. Queira confirmar que a medida estabelece que os custos elegíveis devem ser calculados em conformidade com os critérios estabelecidos no Regulamento Delegado (UE) 2021/1972 da Comissão ([^655^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0691)).
 
 6.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 
@@ -1048,7 +1048,7 @@ OUTRAS INFORMAÇÕES
 
 3.1. Caso a resposta seja afirmativa, queira especificar o principal local de registo:
 
-4. Nos termos do ponto 223 das Orientações, à data de concessão do auxílio, o relatório elaborado em conformidade com o artigo 22.º, n.^os^ 2 e 3, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^657^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0693)) antes dessa data deve demonstrar que existe um equilíbrio entre a capacidade de pesca e as possibilidades de pesca no segmento da frota da região ultraperiférica a que pertencerá o novo navio («relatório nacional»). Neste contexto, queira responder às seguintes perguntas:
+4. Nos termos do ponto 223 das Orientações, à data de concessão do auxílio, o relatório elaborado em conformidade com o artigo 22.º, n.^os^ 2 e 3, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^657^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0693)) antes dessa data deve demonstrar que existe um equilíbrio entre a capacidade de pesca e as possibilidades de pesca no segmento da frota da região ultraperiférica a que pertencerá o novo navio («relatório nacional»). Neste contexto, queira responder às seguintes perguntas:
 
 4.1. Quando foi elaborado o último relatório nacional antes da data de concessão do auxílio?
 
@@ -1056,9 +1056,9 @@ OUTRAS INFORMAÇÕES
 
 4.2. Nos termos do ponto 225 das Orientações, queira confirmar que estão preenchidas as seguintes condições para a concessão dos auxílios:
 
-4.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^658^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0694))?
+4.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^658^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0694))?
 
-4.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^659^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0695)).
+4.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^659^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0695)).
 
 4.2.3. O relatório nacional apresentado no ano N demonstra que existe um equilíbrio entre a capacidade de pesca e as possibilidades de pesca no segmento da frota a que o novo navio pertence?
 
@@ -1148,7 +1148,7 @@ OUTRAS INFORMAÇÕES
 
 2.1. Queira identificar a ou as disposições da base jurídica que correspondem à casa selecionada em resposta à pergunta.
 
-3. Nos termos do ponto 245, alínea a), das Orientações, os navios de pesca devem pertencer a um segmento da frota em relação ao qual o mais recente relatório sobre a capacidade de pesca a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^662^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0698)) tenha demonstrado a existência de um equilíbrio entre a capacidade de pesca e as possibilidades de pesca disponíveis para esse segmento («relatório nacional»). Nos termos do ponto 226 das Orientações, o procedimento e as condições estabelecidos nos pontos 225 a 227 da parte II, capítulo 2, secção 2.2., das Orientações, são aplicáveis para efeitos do ponto 245, alínea a). Nesse contexto, queira responder às seguintes perguntas:
+3. Nos termos do ponto 245, alínea a), das Orientações, os navios de pesca devem pertencer a um segmento da frota em relação ao qual o mais recente relatório sobre a capacidade de pesca a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^662^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0698)) tenha demonstrado a existência de um equilíbrio entre a capacidade de pesca e as possibilidades de pesca disponíveis para esse segmento («relatório nacional»). Nos termos do ponto 226 das Orientações, o procedimento e as condições estabelecidos nos pontos 225 a 227 da parte II, capítulo 2, secção 2.2., das Orientações, são aplicáveis para efeitos do ponto 245, alínea a). Nesse contexto, queira responder às seguintes perguntas:
 
 3.1. Quando foi elaborado o último relatório nacional antes da data de concessão do auxílio?
 
@@ -1156,9 +1156,9 @@ OUTRAS INFORMAÇÕES
 
 3.2. Queira confirmar que estão preenchidas as seguintes condições para a concessão dos auxílios:
 
-3.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^663^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0699))?
+3.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^663^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0699))?
 
-3.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^664^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0700)) a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013.
+3.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^664^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0700)) a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013.
 
 3.2.3. O relatório nacional apresentado no ano N demonstra que existe um equilíbrio entre a capacidade de pesca e as possibilidades de pesca no segmento da frota a que o novo navio pertence?
 
@@ -1214,7 +1214,7 @@ OUTRAS INFORMAÇÕES
 
 2.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 
-3. Nos termos do ponto 253, alínea a), das Orientações, os navios de pesca devem pertencer a um segmento da frota em relação ao qual o mais recente relatório sobre a capacidade de pesca a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^666^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0702)) tenha demonstrado a existência de um equilíbrio entre a capacidade de pesca e as possibilidades de pesca disponíveis para esse segmento («relatório nacional»). Nos termos do ponto 254 das Orientações, o procedimento e as condições estabelecidos nos pontos 225 a 227 da parte II, capítulo 2, secção 2.2., são aplicáveis para efeitos do ponto 253, alínea a). Neste contexto, queira responder às seguintes perguntas:
+3. Nos termos do ponto 253, alínea a), das Orientações, os navios de pesca devem pertencer a um segmento da frota em relação ao qual o mais recente relatório sobre a capacidade de pesca a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^666^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0702)) tenha demonstrado a existência de um equilíbrio entre a capacidade de pesca e as possibilidades de pesca disponíveis para esse segmento («relatório nacional»). Nos termos do ponto 254 das Orientações, o procedimento e as condições estabelecidos nos pontos 225 a 227 da parte II, capítulo 2, secção 2.2., são aplicáveis para efeitos do ponto 253, alínea a). Neste contexto, queira responder às seguintes perguntas:
 
 3.1. Quando foi elaborado o último relatório nacional antes da data de concessão do auxílio?
 
@@ -1222,9 +1222,9 @@ OUTRAS INFORMAÇÕES
 
 3.2. Queira confirmar que estão preenchidas as seguintes condições para a concessão dos auxílios:
 
-3.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^667^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0703))?
+3.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^667^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0703))?
 
-3.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^668^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0704)) a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013.
+3.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^668^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0704)) a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013.
 
 3.2.3. O relatório nacional apresentado no ano N demonstra que existe um equilíbrio entre a capacidade de pesca e as possibilidades de pesca no segmento da frota a que o navio pertence?
 
@@ -1284,7 +1284,7 @@ OUTRAS INFORMAÇÕES
 
 11.1. Queira identificar a ou as disposições da base jurídica que correspondem à sua seleção.
 
-11.2. Em conformidade com o ponto 260 das Orientações, queira confirmar que aplica o Regulamento de Execução (UE) 2022/46 da Comissão ([^669^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0705)) para identificar as tecnologias energeticamente eficientes a que se refere o ponto 259, alínea a), das Orientações, e para especificar mais pormenorizadamente os elementos metodológicos para a aplicação do disposto no ponto 259, alínea c) das Orientações.
+11.2. Em conformidade com o ponto 260 das Orientações, queira confirmar que aplica o Regulamento de Execução (UE) 2022/46 da Comissão ([^669^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0705)) para identificar as tecnologias energeticamente eficientes a que se refere o ponto 259, alínea a), das Orientações, e para especificar mais pormenorizadamente os elementos metodológicos para a aplicação do disposto no ponto 259, alínea c) das Orientações.
 
 11.3. Queira descrever de que forma a medida aplica estes requisitos.
 
@@ -1316,9 +1316,9 @@ OUTRAS INFORMAÇÕES
 
 2.2. Queira confirmar que estão preenchidas as seguintes condições para a concessão dos auxílios:
 
-2.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^671^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0707))?
+2.2.1. O relatório nacional foi apresentado até 31 de maio do ano N ([^671^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0707))?
 
-2.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^672^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0708)) a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013.
+2.2.2. Queira confirmar que o relatório nacional apresentado no ano N e, em especial, a avaliação do equilíbrio nele apresentada, foi elaborado com base nos indicadores biológicos, económicos e de utilização dos navios definidos nas orientações comuns ([^672^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0708)) a que se refere o artigo 22.º, n.º 2, do Regulamento (UE) n.º 1380/2013.
 
 2.2.3. O relatório nacional apresentado no ano N demonstra que existe um equilíbrio entre a capacidade de pesca e as possibilidades de pesca no segmento da frota a que o navio pertence?
 
@@ -1356,7 +1356,7 @@ OUTRAS INFORMAÇÕES
 
 (c) □o aumento da arqueação bruta necessário para a subsequente instalação de sistemas integrados da ponte para melhorar a navegação ou o controlo do motor
 
-(d) □o aumento da arqueação bruta necessário para a subsequente instalação ou renovação de um motor ou sistema de propulsão que demonstre uma melhor eficiência energética ou uma redução das emissões de CO2 em comparação com a situação anterior, que não tenha uma potência superior à potência do motor previamente certificada do navio de pesca nos termos do artigo 40.º, n.º 1, do Regulamento (CE) n.º 1224/2009 do Conselho ([^673^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0709)) e cuja potência máxima seja certificada pelo fabricante para esse modelo de motor ou sistema de propulsão
+(d) □o aumento da arqueação bruta necessário para a subsequente instalação ou renovação de um motor ou sistema de propulsão que demonstre uma melhor eficiência energética ou uma redução das emissões de CO2 em comparação com a situação anterior, que não tenha uma potência superior à potência do motor previamente certificada do navio de pesca nos termos do artigo 40.º, n.º 1, do Regulamento (CE) n.º 1224/2009 do Conselho ([^673^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0709)) e cuja potência máxima seja certificada pelo fabricante para esse modelo de motor ou sistema de propulsão
 
 (e) □a substituição ou renovação do bolbo da proa, desde que melhore a eficiência energética global do navio de pesca.
 
@@ -1448,7 +1448,7 @@ OUTRAS INFORMAÇÕES
 
 8.4.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 
-8.5. Queira confirmar que a medida estabelece que as empresas beneficiárias se comprometem igualmente a não utilizar os auxílios para substituir ou modernizar os seus motores, a menos que estejam preenchidas as condições estabelecidas no artigo 18.º do Regulamento (UE) 2021/1139 do Parlamento Europeu e do Conselho ([^675^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0711)).
+8.5. Queira confirmar que a medida estabelece que as empresas beneficiárias se comprometem igualmente a não utilizar os auxílios para substituir ou modernizar os seus motores, a menos que estejam preenchidas as condições estabelecidas no artigo 18.º do Regulamento (UE) 2021/1139 do Parlamento Europeu e do Conselho ([^675^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0711)).
 
 8.5.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 
@@ -1516,7 +1516,7 @@ OUTRAS INFORMAÇÕES
 
 2. Queira indicar o caso para o qual são concedidos auxílios à cessação temporária das atividades de pesca:
 
-(a) □medidas de conservação, referidas no artigo 7.º, n.º 1, alíneas a), b), c), i) e j), do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^677^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0713)) ou, nos casos aplicáveis à União, medidas de conservação equivalentes adotadas por organizações regionais de gestão das pescas, desde que uma redução do esforço de pesca seja necessária, com base em pareceres científicos, para alcançar os objetivos da PCP, em conformidade com o artigo 2.º, n.º 2, e no artigo 2.º, n.º 5, alínea a), do Regulamento (UE) n.º 1380/2013
+(a) □medidas de conservação, referidas no artigo 7.º, n.º 1, alíneas a), b), c), i) e j), do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^677^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0713)) ou, nos casos aplicáveis à União, medidas de conservação equivalentes adotadas por organizações regionais de gestão das pescas, desde que uma redução do esforço de pesca seja necessária, com base em pareceres científicos, para alcançar os objetivos da PCP, em conformidade com o artigo 2.º, n.º 2, e no artigo 2.º, n.º 5, alínea a), do Regulamento (UE) n.º 1380/2013
 
 (b) □medidas da Comissão em caso de ameaça grave para os recursos biológicos marinhos, referidas no artigo 12.º do Regulamento (UE) n.º 1380/2013
 
@@ -1568,7 +1568,7 @@ OUTRAS INFORMAÇÕES
 
 5.2.2. Em caso de incidentes ou crises, queira fornecer uma descrição pormenorizada dos incidentes ou crises em causa e identificar a ou as disposições relevantes na base jurídica que reconhecem formalmente esses acontecimentos.
 
-6. Queira confirmar que os auxílios podem ser concedidos por um período máximo de 12 meses por navio ou por pescador durante o período de programação do Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura, independentemente da fonte de financiamento, quer sejam financiados a nível nacional quer cofinanciados nos termos do artigo 21.º do Regulamento (UE) 2021/1139 do Parlamento Europeu e do Conselho ([^678^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0714)).
+6. Queira confirmar que os auxílios podem ser concedidos por um período máximo de 12 meses por navio ou por pescador durante o período de programação do Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura, independentemente da fonte de financiamento, quer sejam financiados a nível nacional quer cofinanciados nos termos do artigo 21.º do Regulamento (UE) 2021/1139 do Parlamento Europeu e do Conselho ([^678^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0714)).
 
 6.1. Caso a resposta seja afirmativa, queira indicar a ou as disposições relevantes na base jurídica.
 

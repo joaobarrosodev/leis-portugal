@@ -1,6 +1,6 @@
 #### FICHAS DE INFORMAÇÕES COMPLEMENTARES
 
-*Esta ficha de informações complementares não é obrigatória. Recomenda-se, no entanto, que seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer auxílio individual ao investimento abrangido pelas Orientações relativas aos auxílios estatais com finalidade regional, aplicáveis a partir de 1 de janeiro de 2022 («OAR»)* ([^28^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0030)) *.*
+*Esta ficha de informações complementares não é obrigatória. Recomenda-se, no entanto, que seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer auxílio individual ao investimento abrangido pelas Orientações relativas aos auxílios estatais com finalidade regional, aplicáveis a partir de 1 de janeiro de 2022 («OAR»)* ([^28^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0030)) *.*
 
 1. ÂMBITO DE APLICAÇÃO
 
@@ -10,13 +10,13 @@
 
 □ A notificação diz respeito a um auxílio individual concedido fora do âmbito de um regime (auxílio *ad hoc*).
 
-□ A notificação diz respeito a um auxílio concedido a um beneficiário que encerrou uma atividade idêntica ou semelhante ([^29^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0031)) no EEE nos dois anos anteriores à data de apresentação do pedido de auxílio ou que, no momento da apresentação do pedido de auxílio, tenciona encerrar essa atividade num prazo de dois anos após a conclusão do investimento a subvencionar.
+□ A notificação diz respeito a um auxílio concedido a um beneficiário que encerrou uma atividade idêntica ou semelhante ([^29^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0031)) no EEE nos dois anos anteriores à data de apresentação do pedido de auxílio ou que, no momento da apresentação do pedido de auxílio, tenciona encerrar essa atividade num prazo de dois anos após a conclusão do investimento a subvencionar.
 
 □ Outra (especificar).
 
 1.2. **Âmbito de aplicação da medida de auxílio notificada**
 
-1.2.1. Queira confirmar que o beneficiário não é uma empresa em dificuldade ([^30^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0032)).
+1.2.1. Queira confirmar que o beneficiário não é uma empresa em dificuldade ([^30^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0032)).
 
 1.2.2. Queira fornecer uma cópia do formulário de pedido e o (projeto) de contrato de concessão do auxílio.
 
@@ -34,7 +34,7 @@
 
 2.2.1. Queira fornecer as seguintes informações sobre o projeto de investimento notificado:
 
-2.2.2. Caso a notificação abranja um investimento em regiões «a» ou um investimento de uma PME ([^31^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0033)) em regiões «c» (ponto 45 das OAR), queira especificar a(s) categoria(s) de investimento inicial a que a notificação diz respeito [ponto 19, alínea 13), das OAR]:
+2.2.2. Caso a notificação abranja um investimento em regiões «a» ou um investimento de uma PME ([^31^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0033)) em regiões «c» (ponto 45 das OAR), queira especificar a(s) categoria(s) de investimento inicial a que a notificação diz respeito [ponto 19, alínea 13), das OAR]:
 
 □ a criação de um novo estabelecimento
 
@@ -44,7 +44,7 @@
 
 □ uma alteração fundamental do processo global de produção do(s) produto(s) abrangido(s) pelo investimento no estabelecimento
 
-□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido ([^32^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0034))
+□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido ([^32^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0034))
 
 2.2.3. Caso a notificação abranja um investimento de uma grande empresa em regiões «c», queira especificar a(s) categoria(s) de investimento inicial a que a notificação diz respeito [ponto 19, alínea 14), e ponto 14 das OAR]:
 
@@ -52,11 +52,11 @@
 
 □ a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser idêntica ou semelhante a uma atividade anteriormente realizada no estabelecimento
 
-□ a diversificação da produção de um estabelecimento no que se refere a produtos não fabricados anteriormente nesse estabelecimento, em conformidade com os três requisitos cumulativos estabelecidos no ponto 14 das OAR ([^33^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0035))
+□ a diversificação da produção de um estabelecimento no que se refere a produtos não fabricados anteriormente nesse estabelecimento, em conformidade com os três requisitos cumulativos estabelecidos no ponto 14 das OAR ([^33^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0035))
 
 □ uma alteração fundamental do processo global de produção do(s) produto(s) abrangido(s) pelo investimento no estabelecimento, em conformidade com os três requisitos cumulativos estabelecidos no ponto 14 das OAR
 
-□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido, na condição de a nova atividade a realizar utilizando os ativos adquiridos não ser idêntica nem semelhante à atividade realizada no estabelecimento antes da aquisição ([^34^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0036))
+□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido, na condição de a nova atividade a realizar utilizando os ativos adquiridos não ser idêntica nem semelhante à atividade realizada no estabelecimento antes da aquisição ([^34^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0036))
 
 2.2.4. Queira descrever resumidamente o projeto de investimento, explicando também de que modo o projeto em causa é abrangido por uma ou mais das categorias de investimento inicial indicadas supra:
 
@@ -64,7 +64,7 @@
 
 2.3.1. Queira apresentar a seguinte repartição do total dos custos de investimento elegíveis em valor nominal e valor atualizado:
 
-|  | Total dos custos elegíveis (valor nominal) [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0037) | Total dos custos elegíveis (valor atualizado) [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0037) |
+|  | Total dos custos elegíveis (valor nominal) [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0037) | Total dos custos elegíveis (valor atualizado) [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0037) |
 | --- | --- | --- |
 | Custos de estudos preparatórios ou de serviços de consultoria associados ao investimento (apenas PME) |  |  |
 | Terrenos |  |  |
@@ -74,7 +74,7 @@
 | Total dos custos total elegíveis |  |  |
 | (^1^) *Em moeda nacional (ver também o ponto 2.5 infra)* |  |  |
 
-2.3.2. Queira confirmar que os ativos adquiridos são novos (ponto 27 das OAR) ([^35^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0038)).
+2.3.2. Queira confirmar que os ativos adquiridos são novos (ponto 27 das OAR) ([^35^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0038)).
 
 2.3.3. Queira fornecer elementos comprovativos de que, no caso de PME, a percentagem dos custos de estudos preparatórios ou de serviços de consultoria associados ao investimento incluída nos custos elegíveis não excede 50 % (ponto 28 das OAR).
 
@@ -90,7 +90,7 @@
 
 2.3.7. O ponto 32 das OAR determina que no caso de aquisição de um estabelecimento, «*só devem ser tidos em conta, em princípio, os custos de aquisição dos ativos a terceiros não relacionados com o adquirente. No entanto, se um membro da família do proprietário inicial, ou um trabalhador, adquirir uma pequena empresa, não se aplica a condição de que os ativos devem ser adquiridos a terceiros não relacionados com o adquirente. A operação deve ser efetuada em condições de mercado. Se a aquisição dos ativos de um estabelecimento for acompanhada de um investimento adicional elegível para auxílio com finalidade regional, os custos elegíveis deste investimento adicional devem ser acrescentados ao custo de aquisição dos ativos do estabelecimento*».
 
-2.3.8. Se os custos elegíveis para o projeto de investimento incluírem ativos incorpóreos, queira explicar de que modo se garante o cumprimento das condições indicadas nos pontos 33 e 34 das OAR ([^36^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0039)). Nesses casos, queira indicar a referência precisa da disposição pertinente da base jurídica.
+2.3.8. Se os custos elegíveis para o projeto de investimento incluírem ativos incorpóreos, queira explicar de que modo se garante o cumprimento das condições indicadas nos pontos 33 e 34 das OAR ([^36^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0039)). Nesses casos, queira indicar a referência precisa da disposição pertinente da base jurídica.
 
 2.4. **Custos elegíveis calculados com base nos custos salariais**
 
@@ -108,7 +108,7 @@
 
 2.5.1. Queira preencher o quadro *infra* com as informações relativas aos custos elegíveis por categoria de custo elegível a cobrir em todo o período de duração do projeto de investimento:
 
-|  | Valor nominal/atualizado | N-0 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+1 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+2 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+3 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+X [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0040) | Total [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0040) |
+|  | Valor nominal/atualizado | N-0 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+1 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+2 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+3 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0040) | N+X [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0040) | Total [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0040) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Estudos preparatórios, etc (apenas PME) | Valor nominal |  |  |  |  |  |  |
 | Valor atualizado |  |  |  |  |  |  |  |
@@ -130,7 +130,7 @@
 
 2.5.2. Queira preencher o quadro *infra* com as informações relativas ao auxílio notificado concedido (ou a conceder) para o projeto de investimento em relação à forma de auxílio aplicável:
 
-|  | Valor nominal/atualizado | N-0 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+1 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+2 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+3 [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+X [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0042) | Total [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0042) |
+|  | Valor nominal/atualizado | N-0 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+1 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+2 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+3 [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0042) | N+X [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0042) | Total [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0042) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subvenção | Valor nominal |  |  |  |  |  |  |
 |  | Valor atualizado |  |  |  |  |  |  |
@@ -158,9 +158,9 @@
 
 2.5.4. O projeto é cofinanciado por algum dos fundos da União executados em regime de gestão partilhada (os «fundos»)? Em caso afirmativo, queira explicar qual o programa no âmbito do qual se obterá esse financiamento. Queira indicar igualmente o montante do financiamento proveniente dos fundos em causa.
 
-2.5.5. Se o beneficiário (a nível do grupo) tiver recebido auxílios para um ou mais investimentos iniciais relacionados com uma atividade idêntica ou semelhante começados na mesma região NUTS 3 num período de três anos que precede a data de início dos trabalhos relativos ao projeto de investimento notificado [ponto 19, alínea 27), das OAR], queira indicar pormenores sobre as medidas de auxílio para cada um dos investimentos iniciais anteriores que beneficiaram de auxílio (incluindo uma breve descrição do projeto de investimento, a data de apresentação do pedido de auxílio, a data da concessão do auxílio, a data de início dos trabalhos, o montante dos auxílios e os custos elegíveis ([^38^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0043))).
+2.5.5. Se o beneficiário (a nível do grupo) tiver recebido auxílios para um ou mais investimentos iniciais relacionados com uma atividade idêntica ou semelhante começados na mesma região NUTS 3 num período de três anos que precede a data de início dos trabalhos relativos ao projeto de investimento notificado [ponto 19, alínea 27), das OAR], queira indicar pormenores sobre as medidas de auxílio para cada um dos investimentos iniciais anteriores que beneficiaram de auxílio (incluindo uma breve descrição do projeto de investimento, a data de apresentação do pedido de auxílio, a data da concessão do auxílio, a data de início dos trabalhos, o montante dos auxílios e os custos elegíveis ([^38^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0043))).
 
-|  | Custo do investimento elegível [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0044) | Montante do auxílio concedido [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0044) | Data de apresentação do pedido | Data de concessão do auxílio | Data do início dos trabalhos | Breve descrição | Referência(s) do(s) auxílio(s) |
+|  | Custo do investimento elegível [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0044) | Montante do auxílio concedido [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0044) | Data de apresentação do pedido | Data de concessão do auxílio | Data do início dos trabalhos | Breve descrição | Referência(s) do(s) auxílio(s) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Projeto de investimento inicial 1 |  |  |  |  |  |  |  |
 | Projeto de investimento inicial 2 |  |  |  |  |  |  |  |
@@ -190,7 +190,7 @@
 
 — indicar a intensidade máxima de auxílio aplicável a grandes empresas.
 
-3.1.2. Queira explicar de que modo o auxílio contribuirá para o desenvolvimento regional e, se aplicável, que outros efeitos positivos são produzidos pelo auxílio ([^39^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0045)).
+3.1.2. Queira explicar de que modo o auxílio contribuirá para o desenvolvimento regional e, se aplicável, que outros efeitos positivos são produzidos pelo auxílio ([^39^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0045)).
 
 3.1.3. Se a notificação disser respeito a um pedido de auxílio individual ao abrigo de um regime, queira explicar de que modo o projeto contribui para o objetivo do regime e fornecer os documentos de apoio pertinentes (ponto 46 das OAR).
 
@@ -200,7 +200,7 @@
 
 3.1.6. Nos casos em que o auxílio for calculado com base nos custos salariais, queira explicar de que modo é implementada a disposição que exige que os postos de trabalho devem ser criados nos três anos subsequente à conclusão do investimento e que cada posto de trabalho criado graças ao investimento deve ser mantido na região por um período de cinco anos (três no caso das PME) a contar da data em que tiver sido ocupado pela primeira vez (ponto 36 das OAR). Queira indicar a referência da disposição pertinente da base jurídica (por exemplo, o contrato de concessão do auxílio).
 
-3.1.7. Queira indicar a referência da base jurídica ou demonstrar que os beneficiários têm de contribuir para cobrir, pelo menos, 25 % dos custos elegíveis, através de recursos próprios ou de financiamento externo, de uma forma que não inclua qualquer apoio financeiro público ([^40^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0046)) (ponto 48 das OAR)
+3.1.7. Queira indicar a referência da base jurídica ou demonstrar que os beneficiários têm de contribuir para cobrir, pelo menos, 25 % dos custos elegíveis, através de recursos próprios ou de financiamento externo, de uma forma que não inclua qualquer apoio financeiro público ([^40^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0046)) (ponto 48 das OAR)
 
 3.1.8. Foi realizada uma avaliação de impacto ambiental do investimento ou existe o compromisso de realizar essa avaliação? (ponto 49 das OAR)?
 
@@ -226,13 +226,13 @@
 
 3.3.1. Se a notificação disser respeito a um auxílio *ad hoc*, queira demonstrar de que modo o desenvolvimento da região em causa é mais bem assegurado por esse tipo de auxílio do que por um auxílio concedido ao abrigo de um regime ou outro tipo de medidas (ponto 83 das OAR).
 
-3.3.2. Se o auxílio for concedido sob uma forma que proporcione uma vantagem pecuniária direta ([^41^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0047)), queira demonstrar por que razão outras formas de auxílio que causem potencialmente menos distorções não se revelam adequadas, tais como os adiantamentos reembolsáveis ou auxílios que se baseiem em instrumentos de dívida ou de capitais próprios ([^42^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0048)) (ponto 85 das OAR):
+3.3.2. Se o auxílio for concedido sob uma forma que proporcione uma vantagem pecuniária direta ([^41^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0047)), queira demonstrar por que razão outras formas de auxílio que causem potencialmente menos distorções não se revelam adequadas, tais como os adiantamentos reembolsáveis ou auxílios que se baseiem em instrumentos de dívida ou de capitais próprios ([^42^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0048)) (ponto 85 das OAR):
 
 3.4. **Proporcionalidade da medida**
 
 3.4.1. No que diz respeito às situações do cenário 1, queira fornecer as seguintes informações (ou referir as partes pertinentes do cenário contrafactual apresentado) (ponto 96 das OAR):
 
-— Cálculo da taxa interna de retorno («TIR») do investimento com e sem auxílio ([^43^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0049)):
+— Cálculo da taxa interna de retorno («TIR») do investimento com e sem auxílio ([^43^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0049)):
 
 — Informações sobre os parâmetros de referência pertinentes para a empresa (por exemplo, taxas de retorno normais requeridas pelo beneficiário para empreender projetos similares, custo de capital da empresa no seu conjunto, parâmetros de referência pertinentes do setor):
 
@@ -240,7 +240,7 @@
 
 3.4.2. No que diz respeito às situações do cenário 2, queira fornecer as seguintes informações (ou referir as partes pertinentes do cenário contrafactual apresentado) (ponto 97 das OAR):
 
-— Cálculo da diferença entre o valor atual líquido («VAL») do investimento na região visada e o VAL do investimento na localização alternativa ([^44^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0050)):
+— Cálculo da diferença entre o valor atual líquido («VAL») do investimento na região visada e o VAL do investimento na localização alternativa ([^44^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0050)):
 
 — Todos os parâmetros utilizados para o cálculo *supra* (designadamente o prazo em causa, a taxa de atualização usada, etc.):
 
@@ -272,7 +272,7 @@
 
 3.5.5. Queira indicar uma estimativa da capacidade suplementar de produção criada pelo investimento (em termos de volume e de valor):
 
-3.5.6. Para as situações do cenário 1, queira fornecer as seguintes informações e elementos de prova sobre o mercado do produto relevante: ([^46^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0052))
+3.5.6. Para as situações do cenário 1, queira fornecer as seguintes informações e elementos de prova sobre o mercado do produto relevante: ([^46^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0052))
 
 — Numa perspetiva a longo prazo, o mercado relevante encontra-se estruturalmente em declínio absoluto (ou seja, denota uma taxa de crescimento negativa)? (ponto 130 das OAR)
 
@@ -288,11 +288,11 @@
 
 4. TRANSPARÊNCIA
 
-4.1. Queira confirmar que o texto integral da decisão de concessão de um auxílio individual ou do regime de auxílios aprovado e as suas disposições de execução, ou uma ligação para esse texto, e as informações sobre cada auxílio individual concedido que exceda 100 000 EUR, serão publicados utilizando a estrutura constante do anexo VIII no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^47^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0053)), no prazo de seis meses a contar da data de concessão do auxílio ou, no que respeita aos auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida.
+4.1. Queira confirmar que o texto integral da decisão de concessão de um auxílio individual ou do regime de auxílios aprovado e as suas disposições de execução, ou uma ligação para esse texto, e as informações sobre cada auxílio individual concedido que exceda 100 000 EUR, serão publicados utilizando a estrutura constante do anexo VIII no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^47^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0053)), no prazo de seis meses a contar da data de concessão do auxílio ou, no que respeita aos auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida.
 
 □ Sim
 
-4.2. Queira indicar as referências das disposições pertinentes da base jurídica que determinam que a autoridade que concede o auxílio deve publicar no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^48^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0054)), pelo menos as seguintes informações sobre os regimes de auxílios estatais notificados: o texto do regime de auxílio notificado e suas disposições de execução, a autoridade que concede os auxílios, os beneficiários individuais, o montante do auxílio por beneficiário e a intensidade do auxílio (ponto 136 das OAR)
+4.2. Queira indicar as referências das disposições pertinentes da base jurídica que determinam que a autoridade que concede o auxílio deve publicar no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^48^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0054)), pelo menos as seguintes informações sobre os regimes de auxílios estatais notificados: o texto do regime de auxílio notificado e suas disposições de execução, a autoridade que concede os auxílios, os beneficiários individuais, o montante do auxílio por beneficiário e a intensidade do auxílio (ponto 136 das OAR)
 
 4.3. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que as informações supramencionadas serão disponibilizadas ao público sem restrições por um período não inferior a 10 anos a contar da data da concessão do auxílio (ponto 140 das OAR).
 
@@ -306,11 +306,11 @@
 
 □ Sim
 
-*Esta ficha de informações complementares não é obrigatória. Recomenda-se, no entanto, que seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer auxílio individual ao investimento abrangido pelas Orientações relativas aos auxílios estatais com finalidade regional, aplicáveis a partir de 1 de janeiro de 2022 («OAR»)* ([^49^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0055)) *.*
+*Esta ficha de informações complementares não é obrigatória. Recomenda-se, no entanto, que seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer auxílio individual ao investimento abrangido pelas Orientações relativas aos auxílios estatais com finalidade regional, aplicáveis a partir de 1 de janeiro de 2022 («OAR»)* ([^49^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0055)) *.*
 
 1. ÂMBITO DE APLICAÇÃO
 
-1.1. **Justificação para notificar o regime em vez de o aplicar ao abrigo do Regulamento Geral de Isenção por Categoria (RGIC)** ([^50^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0056))**ou do Regulamento *de minimis*** ([^51^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0057))**:**
+1.1. **Justificação para notificar o regime em vez de o aplicar ao abrigo do Regulamento Geral de Isenção por Categoria (RGIC)** ([^50^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0056))**ou do Regulamento *de minimis*** ([^51^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0057))**:**
 
 □ A notificação diz respeito a um regime setorial. Neste caso, queira indicar o setor abrangido pelo regime (código NACE).
 
@@ -328,23 +328,23 @@
 
 | Categorias de empresas e setores excluídas | Disposição pertinente da base jurídica do regime |
 | --- | --- |
-| Empresas em dificuldade [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0058) |  |
-| Setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0059) |  |
-| Setor da lenhite [(^3^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0060) |  |
-| Setor do carvão [(^4^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0061) |  |
-| Pesca e aquicultura [(^5^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0062) |  |
-| Agricultura [(^6^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0063) |  |
-| Transformação e/ou comercialização de produtos agrícolas enumerados no anexo I do Tratado [(^7^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0064) em produtos enumerados no anexo I |  |
-| Transporte [(^8^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0065) |  |
-| Banda larga [(^9^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0066) |  |
-| Energia [(^10^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0067) |  |
+| Empresas em dificuldade [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0058) |  |
+| Setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0059) |  |
+| Setor da lenhite [(^3^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0060) |  |
+| Setor do carvão [(^4^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0061) |  |
+| Pesca e aquicultura [(^5^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0062) |  |
+| Agricultura [(^6^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0063) |  |
+| Transformação e/ou comercialização de produtos agrícolas enumerados no anexo I do Tratado [(^7^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0064) em produtos enumerados no anexo I |  |
+| Transporte [(^8^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0065) |  |
+| Banda larga [(^9^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0066) |  |
+| Energia [(^10^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0067) |  |
 | (^1^) De acordo com a definição constante das Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade (JO C 249 de 31.7.2014, p. 1). (^2^) De acordo com a definição constante do anexo VI das OAR. (^3^) O termo «lenhite» inclui os carvões de baixo nível C, ou ortolignite, e de baixo nível B, ou metalignite, na aceção da classificação estabelecida pela Comissão Económica para a Europa das Nações Unidas no Sistema Internacional de Codificação dos Carvões. (^4^) O termo «carvão» inclui os carvões de nível alto, médio ou baixo das classes A e B, na aceção da classificação estabelecida pela Comissão Económica para a Europa das Nações Unidas no Sistema Internacional de Codificação dos Carvões e clarificada na Decisão do Conselho, de 10 de dezembro de 2010, relativa aos auxílios estatais destinados a facilitar o encerramento de minas de carvão não competitivas (JO L 336 de 21.12.2010, p. 24). (^5^) Em conformidade com o Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que estabelece a organização comum dos mercados dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho (JO L 354 de 28.12.2013, p. 1). (^6^) Os auxílios estatais à produção primária, transformação e comercialização de produtos agrícolas que deem origem a produtos agrícolas enumerados no anexo I do Tratado e à silvicultura estão sujeitos às regras estabelecidas nas Orientações relativas aos auxílios estatais no setor agrícola (JO C 204 de 1.7.2014, p. 1). (^7^) As OAR aplicam-se a regimes de auxílios que apoiam atividades fora do âmbito de aplicação do artigo 42.º do Tratado cofinanciadas pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ou concedidas como um financiamento nacional em suplemento dessas medidas cofinanciadas, salvo disposição em contrário das regras setoriais. (^8^) O termo «transporte» inclui o transporte de passageiros por via aérea, marítima, rodoviária, ferroviária e por vias navegáveis interiores ou serviços de transporte de mercadorias por conta de outrem. As infraestruturas de transportes abrangidas por orientações específicas, como os aeroportos, estão igualmente excluídas do âmbito de aplicação das presentes orientações [ver Comunicação da Comissão — Orientações relativas aos auxílios estatais a aeroportos e companhias aéreas (JO C 99 de 4.4.2014, p. 3)]. (^9^) Comunicação da Comissão — Orientações da UE relativas à aplicação das regras em matéria de auxílios estatais à implantação rápida de redes de banda larga (JO C 25 de 26.1.2013, p. 1). (^10^) A Comissão apreciará a compatibilidade dos auxílios estatais ao setor da energia com base nas Orientações relativas a auxílios estatais à proteção ambiental e à energia 2014-2020 (JO C 200 de 28.6.2014, p. 1). |  |
 
 2. INVESTIMENTO INICIAL, CUSTOS ELEGÍVEIS E AUXÍLIOS
 
 2.1. **Tipos de investimento inicial abrangidos pelo regime**
 
-2.1.1. Caso o regime abranja investimentos de SME ou grandes empresas em regiões «a» ([^52^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0068)) ou investimentos de SME em regiões «c» (ponto 45 das OAR), queira indicar a(s) categoria(s) de investimento inicial a que a notificação diz respeito [ponto 19, alínea 13), das OAR]:
+2.1.1. Caso o regime abranja investimentos de SME ou grandes empresas em regiões «a» ([^52^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0068)) ou investimentos de SME em regiões «c» (ponto 45 das OAR), queira indicar a(s) categoria(s) de investimento inicial a que a notificação diz respeito [ponto 19, alínea 13), das OAR]:
 
 □ a criação de um novo estabelecimento
 
@@ -354,15 +354,15 @@
 
 □ uma alteração fundamental do processo global de produção do(s) produto(s) abrangido(s) pelo investimento no estabelecimento
 
-□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido ([^53^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0069)).
+□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido ([^53^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0069)).
 
 2.1.2. Caso a notificação abranja um investimento de uma grande empresa em regiões «c», especificar a(s) categoria(s) de investimento inicial a que a notificação diz respeito [ponto 19, alínea 14), e ponto 14 das OAR]:
 
 □ a criação de um novo estabelecimento
 
-□ a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser idêntica ou semelhante ([^54^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0070)) a uma atividade anteriormente realizada no estabelecimento
+□ a diversificação da atividade de um estabelecimento, na condição de a nova atividade não ser idêntica ou semelhante ([^54^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0070)) a uma atividade anteriormente realizada no estabelecimento
 
-□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido, na condição de a nova atividade a realizar utilizando os ativos adquiridos não ser idêntica nem semelhante à atividade realizada no estabelecimento antes da aquisição ([^55^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0071))
+□ uma aquisição de ativos pertencentes a um estabelecimento que tenha fechado ou teria fechado se não tivesse sido adquirido, na condição de a nova atividade a realizar utilizando os ativos adquiridos não ser idêntica nem semelhante à atividade realizada no estabelecimento antes da aquisição ([^55^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0071))
 
 2.2. **Custos elegíveis calculados com base nos custos de investimento**
 
@@ -374,7 +374,7 @@
 
 □ instalações/máquinas/equipamento
 
-2.2.2. Queira indicar a referência da disposição pertinente da base jurídica, que determina que os ativos adquiridos devem ser novos ([^56^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0072)) (ponto 27 das OAR)
+2.2.2. Queira indicar a referência da disposição pertinente da base jurídica, que determina que os ativos adquiridos devem ser novos ([^56^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0072)) (ponto 27 das OAR)
 
 2.2.3. Queira indicar a referência da disposição pertinente da base jurídica que determina que, no caso das PME, pode ser considerada elegível uma percentagem não superior a 50 % dos custos de estudos preparatórios ou de serviços de consultoria associados ao investimento (ponto 28 das OAR).
 
@@ -402,7 +402,7 @@
 
 2.2.9. Queira indicar a referência da disposição pertinente da base jurídica que determina que, no caso das grandes empresas, as despesas com o investimento em ativos incorpóreos elegíveis não podem exceder 50 % da totalidade dos custos de investimento elegíveis do projeto (ponto 33 das OAR).
 
-2.2.10. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que devem ser respeitadas as condições estabelecidas no ponto 34 das OAR ([^57^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0073)).
+2.2.10. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que devem ser respeitadas as condições estabelecidas no ponto 34 das OAR ([^57^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0073)).
 
 2.3. **Custos elegíveis calculados com base nos custos salariais**
 
@@ -448,7 +448,7 @@
 
 3.1.6. Nos casos em que o auxílio concedido ao abrigo do regime notificado for calculado com base nos custos salariais, queira explicar de que modo é implementada a disposição que exige que os postos de trabalho devem ser criados nos três anos subsequente à conclusão do investimento e que cada posto de trabalho criado graças ao investimento deve ser mantido na região por um período de cinco anos (três no caso das PME) a contar da data em que tiver sido ocupado pela primeira vez (ponto 36 das OAR). Queira indicar a referência das disposições pertinentes da base jurídica.
 
-3.1.7. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que os beneficiários devem contribuir para cobrir, pelo menos, 25 % dos custos elegíveis, através de recursos próprios ou de financiamento externo, de uma forma que não inclua qualquer apoio financeiro público ([^58^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0074)) (ponto 48 das OAR)
+3.1.7. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que os beneficiários devem contribuir para cobrir, pelo menos, 25 % dos custos elegíveis, através de recursos próprios ou de financiamento externo, de uma forma que não inclua qualquer apoio financeiro público ([^58^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0074)) (ponto 48 das OAR)
 
 3.1.8. Queira indicar a referência das disposições pertinentes da base jurídica que demonstram que o regime deve respeitar os tetos do mapa dos auxílios com finalidade regional aplicável no momento em que o auxílio é concedido (ponto 88 das OAR). Queira indicar igualmente a referência da decisão da Comissão que aprova o mapa dos auxílios com finalidade regional em causa.
 
@@ -460,11 +460,11 @@
 
 3.2.3. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que todas as grandes empresas que apresentam pedidos de auxílio ao abrigo do regime notificado devem apresentar documentos que sustentem o cenário contrafactual descrito (ponto 65 das OAR). Queira explicar igualmente quais os tipos de documentos que serão exigidos.
 
-3.2.4. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que, ao apreciar pedidos de auxílio individuais, a autoridade que concede o auxílio deve verificar a credibilidade do cenário contrafactual fornecido e verificar se o auxílio com finalidade regional tem o efeito de incentivo pretendido, correspondente ao *cenário 1* ou ao *cenário 2* ([^59^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0075)) (ponto 66 das OAR).
+3.2.4. Queira indicar a referência das disposições pertinentes da base jurídica que determinam que, ao apreciar pedidos de auxílio individuais, a autoridade que concede o auxílio deve verificar a credibilidade do cenário contrafactual fornecido e verificar se o auxílio com finalidade regional tem o efeito de incentivo pretendido, correspondente ao *cenário 1* ou ao *cenário 2* ([^59^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0075)) (ponto 66 das OAR).
 
 3.3. **Adequação do regime**
 
-3.3.1. Queira explicar por que razão os auxílios com finalidade regional constituem um instrumento adequado para ajudar a desenvolver a região ([^60^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0076)) (ponto 80 das OAR).
+3.3.1. Queira explicar por que razão os auxílios com finalidade regional constituem um instrumento adequado para ajudar a desenvolver a região ([^60^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0076)) (ponto 80 das OAR).
 
 3.3.2. No caso de regimes setoriais, queira demonstrar as vantagens desse instrumento em comparação com um regime multissetorial ou com outros meios de ação (ponto 81 das OAR).
 
@@ -474,7 +474,7 @@
 
 □ De forma discricionária, na sequência de uma decisão das autoridades
 
-3.3.4. Se o auxílio concedido ao abrigo do regime for concedido sob uma forma que proporcione uma vantagem pecuniária direta ([^61^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0077)), queira demonstrar por que razão outras formas de auxílio que causem potencialmente menos distorções não se revelam adequadas, tais como os adiantamentos reembolsáveis ou auxílios que se baseiem em instrumentos de dívida ou de capitais próprios ([^62^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0078)) (ponto 85 das OAR).
+3.3.4. Se o auxílio concedido ao abrigo do regime for concedido sob uma forma que proporcione uma vantagem pecuniária direta ([^61^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0077)), queira demonstrar por que razão outras formas de auxílio que causem potencialmente menos distorções não se revelam adequadas, tais como os adiantamentos reembolsáveis ou auxílios que se baseiem em instrumentos de dívida ou de capitais próprios ([^62^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0078)) (ponto 85 das OAR).
 
 3.4. **Efeito de incentivo e proporcionalidade do regime**
 
@@ -482,17 +482,17 @@
 
 3.5. **Prevenção de efeitos negativos indevidos sobre a concorrência e as trocas comerciais**
 
-3.5.1. Queira explicar de que modo as distorções da concorrência e das trocas comerciais provocadas pelo regime de auxílio notificado serão limitadas ao mínimo (ponto 120 das OAR) ([^63^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0079)).
+3.5.1. Queira explicar de que modo as distorções da concorrência e das trocas comerciais provocadas pelo regime de auxílio notificado serão limitadas ao mínimo (ponto 120 das OAR) ([^63^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0079)).
 
 3.5.2. Queira indicar as referências das disposições pertinentes da base jurídica que estipulam que, ao conceder um auxílio a projetos individuais ao abrigo do regime, a autoridade que concede o auxílio deve verificar e confirmar que o auxílio não resulta em efeitos negativos manifestos, tais como a criação de sobrecapacidade num mercado em declínio absoluto (pontos 112 a 115 das OAR), efeitos de contracoesão (pontos 116 a 117 das OAR) ou relocalização (ponto 118 das OAR) (ponto 121 das OAR).
 
 4. TRANSPARÊNCIA
 
-4.1. Queira confirmar que o texto integral da decisão de concessão de um auxílio individual ou do regime de auxílios aprovado e as suas disposições de execução, ou uma ligação para esse texto, e as informações sobre cada auxílio individual concedido que exceda 100 000 EUR, serão publicados utilizando a estrutura constante do anexo VIII no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^64^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0080)), no prazo de seis meses a contar da data de concessão do auxílio ou, no que respeita aos auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida.
+4.1. Queira confirmar que o texto integral da decisão de concessão de um auxílio individual ou do regime de auxílios aprovado e as suas disposições de execução, ou uma ligação para esse texto, e as informações sobre cada auxílio individual concedido que exceda 100 000 EUR, serão publicados utilizando a estrutura constante do anexo VIII no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^64^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0080)), no prazo de seis meses a contar da data de concessão do auxílio ou, no que respeita aos auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida.
 
 □ Sim
 
-4.2. Queira indicar as referências das disposições pertinentes da base jurídica que determinam que a autoridade que concede o auxílio deve publicar no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^65^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0081)), pelo menos as seguintes informações sobre os regimes de auxílios estatais notificados: o texto do regime de auxílio notificado e suas disposições de execução, a autoridade que concede os auxílios, os beneficiários individuais, o montante do auxílio por beneficiário e a intensidade do auxílio (ponto 136 das OAR)
+4.2. Queira indicar as referências das disposições pertinentes da base jurídica que determinam que a autoridade que concede o auxílio deve publicar no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^65^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0081)), pelo menos as seguintes informações sobre os regimes de auxílios estatais notificados: o texto do regime de auxílio notificado e suas disposições de execução, a autoridade que concede os auxílios, os beneficiários individuais, o montante do auxílio por beneficiário e a intensidade do auxílio (ponto 136 das OAR)
 
 5. AVALIAÇÃO, RELATÓRIOS E CONTROLO
 
@@ -540,7 +540,7 @@
 
 □ Sim
 
-*Esta ficha de informações complementares não é obrigatória. Recomenda-se, no entanto, que seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer regime de auxílio ao funcionamento abrangido pelas Orientações relativas aos auxílios estatais com finalidade regional, aplicáveis a partir de 1 de janeiro de 2022 («OAR»)* ([^67^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0083)) *.*
+*Esta ficha de informações complementares não é obrigatória. Recomenda-se, no entanto, que seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer regime de auxílio ao funcionamento abrangido pelas Orientações relativas aos auxílios estatais com finalidade regional, aplicáveis a partir de 1 de janeiro de 2022 («OAR»)* ([^67^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0083)) *.*
 
 1. ÂMBITO DE APLICAÇÃO
 
@@ -558,16 +558,16 @@
 
 | Categorias de empresas e setores excluídas |  | Disposição pertinente da base jurídica do regime |
 | --- | --- | --- |
-| Empresas em dificuldade [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0084) |  |  |
-| Setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0085) | □ Sim |  |
-| Setor da lenhite [(^3^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0086) | □ Sim |  |
-| Setor do carvão [(^4^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0087) | □ Sim |  |
-| Pesca e aquicultura [(^5^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0088) | □ Sim |  |
-| Agricultura [(^6^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0089) | □ Sim |  |
-| Transformação e/ou comercialização de produtos agrícolas enumerados no anexo I do Tratado [(^7^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0090) em produtos enumerados no anexo I | □ Sim |  |
-| Transporte [(^8^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0091) | □ Sim |  |
-| Banda larga [(^9^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0092) | □ Sim |  |
-| Energia [(^10^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0093) | □ Sim |  |
+| Empresas em dificuldade [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0084) |  |  |
+| Setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0085) | □ Sim |  |
+| Setor da lenhite [(^3^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0086) | □ Sim |  |
+| Setor do carvão [(^4^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0087) | □ Sim |  |
+| Pesca e aquicultura [(^5^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0088) | □ Sim |  |
+| Agricultura [(^6^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0089) | □ Sim |  |
+| Transformação e/ou comercialização de produtos agrícolas enumerados no anexo I do Tratado [(^7^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0090) em produtos enumerados no anexo I | □ Sim |  |
+| Transporte [(^8^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0091) | □ Sim |  |
+| Banda larga [(^9^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0092) | □ Sim |  |
+| Energia [(^10^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0093) | □ Sim |  |
 | Secção K «Atividades financeiras e de seguros» da NACE Rev. 2, nomenclatura estatística das atividades económicas | □ Sim |  |
 | 70.10 «Atividades das sedes sociais» e 70.22 «Atividades de consultoria para os negócios e outra consultoria para a gestão» | □ Sim |  |
 | (^1^) De acordo com a definição constante das Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade (JO C 249 de 31.7.2014, p. 1). (^2^) De acordo com a definição constante do anexo VI das OAR. (^3^) O termo «lenhite» inclui os carvões de baixo nível C, ou ortolignite, e de baixo nível B, ou metalignite, na aceção da classificação estabelecida pela Comissão Económica para a Europa das Nações Unidas no Sistema Internacional de Codificação dos Carvões. (^4^) O termo «carvão» inclui os carvões de nível alto, médio ou baixo das classes A e B, na aceção da classificação estabelecida pela Comissão Económica para a Europa das Nações Unidas no Sistema Internacional de Codificação dos Carvões e clarificada na Decisão do Conselho, de 10 de dezembro de 2010, relativa aos auxílios estatais destinados a facilitar o encerramento de minas de carvão não competitivas (JO L 336 de 21.12.2010, p. 24). (^5^) Em conformidade com o Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que estabelece a organização comum dos mercados dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho (JO L 354 de 28.12.2013, p. 1). (^6^) Os auxílios estatais à produção primária, transformação e comercialização de produtos agrícolas que deem origem a produtos agrícolas enumerados no anexo I do Tratado e à silvicultura estão sujeitos às regras estabelecidas nas Orientações relativas aos auxílios estatais no setor agrícola (JO C 204 de 1.7.2014, p. 1). (^7^) As OAR aplicam-se a regimes de auxílios que apoiam atividades fora do âmbito de aplicação do artigo 42.º do Tratado cofinanciadas pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ou concedidas como um financiamento nacional em suplemento dessas medidas cofinanciadas, salvo disposição em contrário das regras setoriais. (^8^) O termo «transporte» inclui o transporte de passageiros por via aérea, marítima, rodoviária, ferroviária e por vias navegáveis interiores ou serviços de transporte de mercadorias por conta de outrem. As infraestruturas de transportes abrangidas por orientações específicas, como os aeroportos, estão igualmente excluídas do âmbito de aplicação das presentes orientações [ver Comunicação da Comissão — Orientações relativas aos auxílios estatais a aeroportos e companhias aéreas (JO C 99 de 4.4.2014, p. 3)]. (^9^) Comunicação da Comissão — Orientações relativas aos auxílios estatais a favor das redes de banda larga 2023/C 36/01 (JO C 36 de 31.1.2023, p. 1). (^10^) A Comissão apreciará a compatibilidade dos auxílios estatais ao setor da energia com base nas Orientações relativas a auxílios estatais à proteção do clima e do ambiente e à energia 2022 (JO C 80 de 18.2.2022, p. 1). |  |  |
@@ -604,7 +604,7 @@
 
 3.1.2. Queira explicar por que motivos as dificuldades mencionadas não podem ser ultrapassadas com auxílios ao investimento, tornando, assim, necessário o regime de auxílio ao funcionamento notificado (ponto 55 das OAR).
 
-3.1.3. Queira identificar os custos adicionais específicos ([^69^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0095)) que serão compensados ao abrigo do regime e demonstrar de que modo esses custos estão relacionados com os condicionalismos permanentes indicados no artigo 349.º do Tratado (ponto 56 das OAR).
+3.1.3. Queira identificar os custos adicionais específicos ([^69^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0095)) que serão compensados ao abrigo do regime e demonstrar de que modo esses custos estão relacionados com os condicionalismos permanentes indicados no artigo 349.º do Tratado (ponto 56 das OAR).
 
 3.1.4. Queira demonstrar o risco de despovoamento da região pertinente na ausência do auxílio ao funcionamento (ponto 57 das OAR).
 
@@ -630,11 +630,11 @@
 
 4. TRANSPARÊNCIA
 
-4.1. Queira confirmar que o texto integral da decisão de concessão de um auxílio individual ou do regime de auxílios aprovado e as suas disposições de execução, ou uma ligação para esse texto, e as informações sobre cada auxílio individual concedido que exceda 100 000 EUR, serão publicados utilizando a estrutura constante do anexo VIII no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^70^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0096)), no prazo de seis meses a contar da data de concessão do auxílio ou, no que respeita aos auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida.
+4.1. Queira confirmar que o texto integral da decisão de concessão de um auxílio individual ou do regime de auxílios aprovado e as suas disposições de execução, ou uma ligação para esse texto, e as informações sobre cada auxílio individual concedido que exceda 100 000 EUR, serão publicados utilizando a estrutura constante do anexo VIII no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^70^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0096)), no prazo de seis meses a contar da data de concessão do auxílio ou, no que respeita aos auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida.
 
 □ Sim
 
-4.2. Queira indicar as referências das disposições pertinentes da base jurídica que determinam que a autoridade que concede o auxílio deve publicar no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^71^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0097)), pelo menos as seguintes informações sobre os regimes de auxílios estatais notificados: o texto do regime de auxílio notificado e suas disposições de execução, a autoridade que concede os auxílios, os beneficiários individuais, o montante do auxílio por beneficiário e a intensidade do auxílio (ponto 136 das OAR)
+4.2. Queira indicar as referências das disposições pertinentes da base jurídica que determinam que a autoridade que concede o auxílio deve publicar no Módulo de Transparência da Comissão Europeia (TAM) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional ([^71^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0097)), pelo menos as seguintes informações sobre os regimes de auxílios estatais notificados: o texto do regime de auxílio notificado e suas disposições de execução, a autoridade que concede os auxílios, os beneficiários individuais, o montante do auxílio por beneficiário e a intensidade do auxílio (ponto 136 das OAR)
 
 5. AVALIAÇÃO, RELATÓRIOS E CONTROLO
 
@@ -676,7 +676,7 @@
 
 □ Sim
 
-*A presente ficha de informações complementares deve ser utilizada para a notificação de quaisquer medidas de auxílio (regimes de auxílios e auxílios individuais) abrangidas pelo Enquadramento dos auxílios estatais à investigação, desenvolvimento e inovação («Enquadramento I&D&I»)* ([^73^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0099)) *.*
+*A presente ficha de informações complementares deve ser utilizada para a notificação de quaisquer medidas de auxílio (regimes de auxílios e auxílios individuais) abrangidas pelo Enquadramento dos auxílios estatais à investigação, desenvolvimento e inovação («Enquadramento I&D&I»)* ([^73^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0099)) *.*
 
 *Se uma medida de auxílio individual for concedida a diversos beneficiários, queira apresentar as informações pertinentes relativamente a cada um deles.*
 
@@ -688,7 +688,7 @@
 
 1. Justificação para notificar o regime:
 
-□ o regime inclui auxílios que não são transparentes na aceção do artigo 5.º do Regulamento (UE) n.º 651/2014 da Comissão ([^74^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0100));
+□ o regime inclui auxílios que não são transparentes na aceção do artigo 5.º do Regulamento (UE) n.º 651/2014 da Comissão ([^74^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0100));
 
 □ outras razões.
 
@@ -724,7 +724,7 @@
 
 2. A medida notificada implica um financiamento da União gerido a nível central pelas instituições, agências, empresas comuns ou outros organismos da União que não esteja direta ou indiretamente sob o controlo dos Estados-Membros (que não constitui um auxílio estatal)?
 
-3. A medida notificada envolve empresas em dificuldade, na aceção das Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade ([^75^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0101)) (ver ponto 11 do Enquadramento I&D&I)?
+3. A medida notificada envolve empresas em dificuldade, na aceção das Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade ([^75^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0101)) (ver ponto 11 do Enquadramento I&D&I)?
 
 4. A medida notificada envolve empresas sujeitas a uma injunção de recuperação, ainda pendente, na sequência de uma decisão anterior que declara o auxílio ilegal e incompatível com o mercado interno (ver o ponto 12 do Enquadramento I&D&I)?
 
@@ -738,15 +738,15 @@
 
 9. Pode o auxílio estatal concedido ao abrigo da medida notificada ser cumulado com outros auxílios estatais?
 
-10. Se aplicável à medida notificada, queira assinalar a casa infra aplicável para confirmar que os beneficiários correspondem à definição de micro, pequenas e médias empresas (PME) estabelecida na Recomendação da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^76^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0102)) e, no caso de auxílios individuais, queira anexar à notificação os elementos de prova relevantes:
+10. Se aplicável à medida notificada, queira assinalar a casa infra aplicável para confirmar que os beneficiários correspondem à definição de micro, pequenas e médias empresas (PME) estabelecida na Recomendação da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^76^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0102)) e, no caso de auxílios individuais, queira anexar à notificação os elementos de prova relevantes:
 
 2. ORGANISMOS DE INVESTIGAÇÃO E DIVULGAÇÃO DE CONHECIMENTOS E INFRAESTRUTURAS DE INVESTIGAÇÃO ENQUANTO BENEFICIÁRIOS DE AUXÍLIOS ESTATAIS
 
 1. Os organismos ou as infraestruturas de investigação abrangidos pela medida de auxílio notificada exercem uma atividade económica que consiste na oferta de bens ou serviços num determinado mercado?
 
-2. Se a mesma entidade realizar atividades tanto de natureza económica como não económica ([^77^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0103)), podem os dois tipos de atividades e os respetivos custos, financiamento e receitas ser claramente separados?
+2. Se a mesma entidade realizar atividades tanto de natureza económica como não económica ([^77^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0103)), podem os dois tipos de atividades e os respetivos custos, financiamento e receitas ser claramente separados?
 
-3. Se a mesma entidade realizar atividades tanto de natureza económica como não económica, o financiamento público que lhe é concedido para um determinado exercício contabilístico limita-se a cobrir os custos das atividades não económicas incorridos nesse mesmo período ([^78^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0104))?
+3. Se a mesma entidade realizar atividades tanto de natureza económica como não económica, o financiamento público que lhe é concedido para um determinado exercício contabilístico limita-se a cobrir os custos das atividades não económicas incorridos nesse mesmo período ([^78^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0104))?
 
 4. Se a mesma entidade realizar atividades tanto de natureza económica como não económica, a vertente económica é meramente acessória, ou seja, corresponde a uma atividade que está diretamente relacionada com o funcionamento do organismo ou infraestrutura de investigação, ou que é necessária, ou que está intrinsecamente ligada à sua principal utilização não económica, e tem um âmbito limitado?
 
@@ -764,13 +764,13 @@
 
 (a) Fazem-no a um preço que reflete todos os custos dos serviços, incluindo geralmente uma margem estabelecida por referência às margens habitualmente aplicadas pelas empresas ativas no setor em questão, ou
 
-(b) O preço é o resultado de negociações realizadas em condições de plena concorrência ([^79^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0105)), em que os organismos ou infraestruturas de investigação negoceiam com o fim de obter o máximo benefício económico no momento em que o contrato é celebrado e cobre, pelo menos, os seus custos marginais?
+(b) O preço é o resultado de negociações realizadas em condições de plena concorrência ([^79^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0105)), em que os organismos ou infraestruturas de investigação negoceiam com o fim de obter o máximo benefício económico no momento em que o contrato é celebrado e cobre, pelo menos, os seus custos marginais?
 
 4. Se for caso disso, a propriedade ou o direito de acesso aos direitos de propriedade intelectual (DPI) permanecem na posse do organismo ou infraestrutura de investigação?
 
 3.2. **Colaboração com empresas**
 
-1. Os organismos ou as infraestruturas de investigação abrangidos pela medida de auxílio notificada colaboram efetivamente com as empresas ([^80^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0106)) com vista a realizar em conjunto projetos específicos?
+1. Os organismos ou as infraestruturas de investigação abrangidos pela medida de auxílio notificada colaboram efetivamente com as empresas ([^80^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0106)) com vista a realizar em conjunto projetos específicos?
 
 2. Queira confirmar que as condições de um projeto de colaboração, em especial no que respeita às contribuições para os seus custos, à partilha de riscos e resultados, à divulgação de resultados, ao acesso e às regras para a afetação de DPI, são acordadas antes do início do projeto (não estão incluídos os acordos firmes sobre o valor de mercado dos DPI resultantes nem o valor das contribuições para o projeto).
 
@@ -788,13 +788,13 @@
 
 (b) Os organismos ou infraestruturas de investigação recebem uma compensação para os DPI que resultarem das suas atividades e forem atribuídos às empresas participantes ou cujos direitos de acesso forem afetados às empresas participantes. Uma avaliação feita por peritos independentes confirma que o montante da compensação é, pelo menos, igual ao preço de mercado.
 
-(c) Os organismos ou infraestruturas de investigação conseguem demonstrar que negociaram efetivamente a compensação (para os DPI que resultarem das suas atividades e forem atribuídos às empresas participantes ou cujos direitos de acesso forem afetados às empresas participantes), em condições de plena concorrência ([^81^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0107)), a fim de obter o máximo benefício económico no momento em que o contrato é celebrado.
+(c) Os organismos ou infraestruturas de investigação conseguem demonstrar que negociaram efetivamente a compensação (para os DPI que resultarem das suas atividades e forem atribuídos às empresas participantes ou cujos direitos de acesso forem afetados às empresas participantes), em condições de plena concorrência ([^81^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0107)), a fim de obter o máximo benefício económico no momento em que o contrato é celebrado.
 
 (d) Nos casos em que o acordo de colaboração confere às empresas colaborantes o direito de primeira recusa quanto aos DPI gerados pelos organismos ou infraestruturas de investigação, estes últimos exercem um direito recíproco de solicitar propostas economicamente mais vantajosas de terceiros, de modo que as empresas colaborantes tenham de adaptar as suas propostas em conformidade.
 
 4. CONTRATAÇÃO PÚBLICA DE SERVIÇOS DE INVESTIGAÇÃO E DESENVOLVIMENTO
 
-1. Se a medida notificada implicar a contratação pública de serviços de investigação e desenvolvimento a empresas, estas são selecionadas através de um concurso público efetuado em conformidade com as diretivas aplicáveis ([^82^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0108))?
+1. Se a medida notificada implicar a contratação pública de serviços de investigação e desenvolvimento a empresas, estas são selecionadas através de um concurso público efetuado em conformidade com as diretivas aplicáveis ([^82^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0108))?
 
 2. Nos casos em que não tenha sido realizado um concurso público para a contratação pública em conformidade com as diretivas aplicáveis, e quando a medida notificada envolva a aquisição pública de serviços de investigação e desenvolvimento a empresas, incluindo no caso de contratação pré-comercial, queira indicar se estão preenchidas as seguintes condições:
 
@@ -802,7 +802,7 @@
 
 (b) As disposições contratuais previstas que descrevem todos os direitos e obrigações das partes, inclusive no tocante aos DPI, são disponibilizadas a todos os proponentes interessados antes do procedimento de concurso.
 
-(c) A contratação não confere a nenhum prestador qualquer tratamento preferencial no fornecimento de quantidades comerciais de produtos ou serviços finais a um comprador público do Estado-Membro em causa ([^83^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0109)), e está preenchida uma das seguintes condições (queira assinalar a casa *infra* aplicável).
+(c) A contratação não confere a nenhum prestador qualquer tratamento preferencial no fornecimento de quantidades comerciais de produtos ou serviços finais a um comprador público do Estado-Membro em causa ([^83^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0109)), e está preenchida uma das seguintes condições (queira assinalar a casa *infra* aplicável).
 
 — todos os resultados que não dão origem a DPI podem ser amplamente divulgados, de modo a permitir que outras empresas os reproduzam, e todos os DPI são integralmente atribuídos ao comprador público, ou
 
@@ -838,7 +838,7 @@
 
 (h) Quaisquer outras informações que considere essenciais para demonstrar o conteúdo da investigação e o tipo de investigação a realizar
 
-3. Queira especificar os custos totais, os custos elegíveis e, no caso de auxílios individuais, indicar o respetivo montante por tipo de custo elegível. No caso da investigação relacionada com a saúde, queira clarificar a natureza dos custos elegíveis, apresentando uma repartição mais pormenorizada dos custos elegíveis ([^84^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0110)).
+3. Queira especificar os custos totais, os custos elegíveis e, no caso de auxílios individuais, indicar o respetivo montante por tipo de custo elegível. No caso da investigação relacionada com a saúde, queira clarificar a natureza dos custos elegíveis, apresentando uma repartição mais pormenorizada dos custos elegíveis ([^84^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0110)).
 
 | Custos elegíveis para projetos de I&D | Montante dos custos elegíveis: Investigação fundamental | Montante dos custos elegíveis: Investigação industrial | Montante dos custos elegíveis: Desenvolvimento experimental |
 | --- | --- | --- | --- |
@@ -846,7 +846,7 @@
 | Custos de instrumentos e equipamentos (custos de amortização na medida e durante o período em que forem utilizados no projeto) |  |  |  |
 | Custos de edifícios e terrenos (custos de amortização na medida e durante o período em que forem utilizados no projeto) |  |  |  |
 | Custos de investigação contratual, conhecimentos e patentes adquiridos a fontes externas ou por elas licenciados em condições de plena concorrência, bem como os custos de consultoria e serviços equivalentes utilizados exclusivamente no projeto |  |  |  |
-| Despesas gerais adicionais incorridas diretamente em resultado do projeto [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0111) |  |  |  |
+| Despesas gerais adicionais incorridas diretamente em resultado do projeto [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0111) |  |  |  |
 | Outras despesas de funcionamento |  |  |  |
 | Especificamente para projetos de I&D relevantes para a saúde ou relacionados com a saúde, todos os custos, incluindo ensaios pré-clínicos e clínicos, ensaios da fase IV que promovam o progresso científico e tecnológico |  |  |  |
 | **Total dos custos elegíveis** |  |  |  |
@@ -1019,7 +1019,7 @@ custos de investimento para a construção e modernização de infraestruturas d
 
 □ destacamento de pessoal altamente qualificado
 
-□ serviços de consultoria em inovação e de apoio à inovação ([^85^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0112))
+□ serviços de consultoria em inovação e de apoio à inovação ([^85^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0112))
 
 2. Queira especificar o período durante o qual as atividades de inovação apoiadas serão realizadas (data de início — data de conclusão):
 
@@ -1221,7 +1221,7 @@ Intensidade de auxílio para auxílios ao funcionamento a favor de polos de inov
 
 3. Queira fornecer informações mais pormenorizadas ou remeter para uma secção onde essas informações podem ser consultadas:
 
-4. Queira confirmar que, aquando da concessão do auxílio ao abrigo da medida notificada, será assegurado que os trabalhos respeitantes às atividades de I&D&I em questão não tiveram início antes de o beneficiário apresentar o pedido de auxílio às autoridades nacionais ([^86^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0113)) e, no caso de auxílios individuais, queira especificar as datas relevantes:
+4. Queira confirmar que, aquando da concessão do auxílio ao abrigo da medida notificada, será assegurado que os trabalhos respeitantes às atividades de I&D&I em questão não tiveram início antes de o beneficiário apresentar o pedido de auxílio às autoridades nacionais ([^86^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0113)) e, no caso de auxílios individuais, queira especificar as datas relevantes:
 
 5. Queira assinalar uma das casas *infra* para confirmar que os pedidos de auxílio apresentados pelo beneficiário às autoridades nacionais incluem, pelo menos, o nome e a dimensão do requerente, uma descrição do projeto, nomeadamente a sua localização e as datas de início e fim, o montante de apoio público necessário para o realizar e uma lista dos custos elegíveis:
 
@@ -1325,7 +1325,7 @@ Intensidade de auxílio para auxílios ao funcionamento a favor de polos de inov
 
 (b) Se o auxílio for concedido sob a forma de adiantamento reembolsável expresso em percentagem dos custos elegíveis e ultrapassar, até 10 pontos percentuais, as intensidades máximas de auxílio estabelecidas no Enquadramento I&D&I, queira confirmar, assinalando a casa, que:
 
-□ a medida notificada prevê que, no caso de o projeto ter um resultado favorável, o adiantamento deve ser reembolsado com juros, calculados com uma taxa não inferior à taxa de atualização resultante da aplicação da Comunicação da Comissão sobre a revisão do método de fixação das taxas de referência e de atualização ([^87^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0114))
+□ a medida notificada prevê que, no caso de o projeto ter um resultado favorável, o adiantamento deve ser reembolsado com juros, calculados com uma taxa não inferior à taxa de atualização resultante da aplicação da Comunicação da Comissão sobre a revisão do método de fixação das taxas de referência e de atualização ([^87^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0114))
 
 □ no caso de um êxito que ultrapasse o resultado definido como favorável, o Estado-Membro em causa solicita pagamentos para além do reembolso do montante do adiantamento, incluindo juros à taxa de atualização aplicável
 
@@ -1505,7 +1505,7 @@ Intensidade de auxílio para auxílios ao funcionamento a favor de polos de inov
 
 5. No caso de um regime de auxílios, a medida é parte integrante de um programa ou plano de ação exaustivo para incentivar as atividades de I&D&I ou as estratégias de especialização inteligentes?
 
-6. Se aplicável, queira clarificar se as atividades de I&D&I apoiadas estão em conformidade com o Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^88^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0115)).
+6. Se aplicável, queira clarificar se as atividades de I&D&I apoiadas estão em conformidade com o Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^88^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0115)).
 
 6.2.7.1. Equilíbrio entre os efeitos positivos e os efeitos negativos do auxílio
 
@@ -1517,13 +1517,13 @@ Intensidade de auxílio para auxílios ao funcionamento a favor de polos de inov
 
 2. Queira enumerar *infra* todos os anexos juntos ao formulário (que devem incluir os elementos de prova pertinentes, os planos de atividades, os estudos, etc.). Queira indicar claramente (pontos, páginas, de forma evidente) onde podem ser encontradas nesses anexos as informações que fundamentem as respostas apresentadas no formulário.
 
-*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios individuais de emergência abrangidos pelas Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas em dificuldade* ([^89^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0116)) *(as «Orientações»)*.
+*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios individuais de emergência abrangidos pelas Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas em dificuldade* ([^89^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0116)) *(as «Orientações»)*.
 
-A) A empresa em causa é uma sociedade de responsabilidade limitada ([^90^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0117)) em que mais de metade do capital social desapareceu devido a perdas acumuladas ([^91^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0118))?
+A) A empresa em causa é uma sociedade de responsabilidade limitada ([^90^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0117)) em que mais de metade do capital social desapareceu devido a perdas acumuladas ([^91^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0118))?
 
 □Sim □Não
 
-B) A empresa em causa é uma sociedade em que pelo menos alguns sócios têm responsabilidade ilimitada relativamente às dívidas da sociedade ([^92^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0119)) e em que mais de metade do capital, conforme indicado na contabilidade da sociedade, desapareceu devido a perdas acumuladas?
+B) A empresa em causa é uma sociedade em que pelo menos alguns sócios têm responsabilidade ilimitada relativamente às dívidas da sociedade ([^92^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0119)) e em que mais de metade do capital, conforme indicado na contabilidade da sociedade, desapareceu devido a perdas acumuladas?
 
 □Sim □Não
 
@@ -1555,10 +1555,10 @@ D) Em caso de resposta afirmativa ao ponto C, fornecer dados completos sobre o g
 
 A empresa exerce atividades:
 
-| A) No setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0120): | □Sim | □Não |
+| A) No setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0120): | □Sim | □Não |
 | --- | --- | --- |
-| B) No setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0121) | □Sim | □Não |
-| C) Em setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0122): | □Sim | □Não |
+| B) No setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0121) | □Sim | □Não |
+| C) Em setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0122): | □Sim | □Não |
 | (^1^) Tal como definido na Decisão 2010/787/UE. (^2^) Tal como definido no anexo IV à Comunicação da Comissão: Orientações relativas aos auxílios estatais com finalidade regional para 2014-2020 (JO C 209 de 23.7.2013, p. 1). (^3^) Comunicação da Comissão sobre a aplicação, a partir de 1 de agosto de 2013, das regras em matéria de auxílios estatais às medidas de apoio aos bancos no contexto da crise financeira («Comunicação sobre o setor bancário»), (JO C 216 de 30.7.2013, p. 1). |  |  |
 
 A) O beneficiário está situado numa região ou regiões (ao nível 2 da NUTS) onde a taxa de desemprego é:
@@ -1601,7 +1601,7 @@ A) O auxílio é concedido sob forma de empréstimos ou garantias de empréstimo
 
 B) Se a resposta for afirmativa, descrever os termos do empréstimo ou da garantia e anexar os documentos relevantes (por exemplo, projeto de acordo de empréstimo, projeto de garantia).
 
-C) A taxa de juro do empréstimo (ou, se for caso disso, o custo financeiro total do empréstimo garantido, incluindo a taxa de juro do empréstimo e o prémio da garantia) foi fixada a uma taxa não inferior à taxa de referência fixada pela Comissão na sua comunicação sobre as taxas de referência ([^93^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0123)) para empresas frágeis que oferecem níveis de colateralização normais?
+C) A taxa de juro do empréstimo (ou, se for caso disso, o custo financeiro total do empréstimo garantido, incluindo a taxa de juro do empréstimo e o prémio da garantia) foi fixada a uma taxa não inferior à taxa de referência fixada pela Comissão na sua comunicação sobre as taxas de referência ([^93^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0123)) para empresas frágeis que oferecem níveis de colateralização normais?
 
 □Sim □Não
 
@@ -1633,21 +1633,21 @@ Em caso afirmativo, apresentar o cálculo do montante do auxílio de emergência
 
 Se o montante do auxílio de emergência for superior ao resultado de cálculos efetuados com base na fórmula prevista no anexo I das Orientações, apresentar um plano de liquidez devidamente justificado, que determine as necessidades de liquidez do beneficiário para os próximos seis meses.
 
-A empresa (ou o grupo a que pertence) já beneficiou no passado de um auxílio de emergência, auxílio à reestruturação ou apoio temporário à reestruturação ([^94^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0124)) e/ou eventuais auxílios não notificados?
+A empresa (ou o grupo a que pertence) já beneficiou no passado de um auxílio de emergência, auxílio à reestruturação ou apoio temporário à reestruturação ([^94^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0124)) e/ou eventuais auxílios não notificados?
 
 □Sim □Não
 
-Em caso afirmativo, fornecer dados completos (data, montante, referência a uma eventual decisão anterior da Comissão, etc.) ([^95^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0125)).
+Em caso afirmativo, fornecer dados completos (data, montante, referência a uma eventual decisão anterior da Comissão, etc.) ([^95^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0125)).
 
 Indicar quaisquer outras informações consideradas relevantes para a avaliação da(s) medida(s) em causa nos termos das Orientações:
 
-*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios individuais à reestruturação abrangidos pelas Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas em dificuldade* ([^96^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0126)) *(as «Orientações»)*.
+*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios individuais à reestruturação abrangidos pelas Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas em dificuldade* ([^96^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0126)) *(as «Orientações»)*.
 
-A) A empresa em causa é uma sociedade de responsabilidade limitada ([^97^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0127)) em que mais de metade do capital social desapareceu devido a perdas acumuladas ([^98^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0128))?
+A) A empresa em causa é uma sociedade de responsabilidade limitada ([^97^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0127)) em que mais de metade do capital social desapareceu devido a perdas acumuladas ([^98^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0128))?
 
 □Sim □Não
 
-B) A empresa em causa é uma sociedade em que pelo menos alguns sócios têm responsabilidade ilimitada relativamente às dívidas da sociedade ([^99^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0129)) e em que mais de metade do capital, conforme indicado na contabilidade da sociedade, desapareceu devido a perdas acumuladas?
+B) A empresa em causa é uma sociedade em que pelo menos alguns sócios têm responsabilidade ilimitada relativamente às dívidas da sociedade ([^99^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0129)) e em que mais de metade do capital, conforme indicado na contabilidade da sociedade, desapareceu devido a perdas acumuladas?
 
 □Sim □Não
 
@@ -1677,10 +1677,10 @@ D) Em caso de resposta afirmativa ao ponto C, fornecer dados completos sobre o g
 
 A empresa exerce atividades:
 
-| A) No setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0130): | □Sim | □Não |
+| A) No setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0130): | □Sim | □Não |
 | --- | --- | --- |
-| B) No setor do aço [(^2^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0131): | □Sim | □Não |
-| C) EM setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0132): | □Sim | □Não |
+| B) No setor do aço [(^2^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0131): | □Sim | □Não |
+| C) EM setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0132): | □Sim | □Não |
 | (^1^) Tal como definido na Decisão 2010/787/UE. (^2^) Tal como definido no anexo IV à Comunicação da Comissão: Orientações relativas aos auxílios estatais com finalidade regional para 2014-2020 (JO C 209 de 23.7.2013, p. 1). (^3^) Comunicação da Comissão sobre a aplicação, a partir de 1 de agosto de 2013, das regras em matéria de auxílios estatais às medidas de apoio aos bancos no contexto da crise financeira («Comunicação sobre o setor bancário»), (JO C 216 de 30.7.2013, p. 1). |  |  |
 
 A) A empresa presta serviços de interesse económico geral?
@@ -1725,19 +1725,19 @@ G) O incumprimento do beneficiário implicaria eventuais situações de dificuld
 
 H) Em caso de resposta afirmativa a qualquer uma das perguntas dos pontos A a G, fundamentar a(s) resposta(s), incluindo uma referência aos outros meios de prova ou documentos fornecidos em anexo.
 
-Apresentar o plano de reestruturação ([^100^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0133)) que visa restabelecer a viabilidade a longo prazo ([^101^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0134)) do beneficiário num prazo razoável, juntamente com um estudo de mercado e uma análise de sensibilidade, identificando os parâmetros determinantes do desempenho do beneficiário e os principais fatores de risco no futuro (seguir, tanto quanto possível o plano de reestruturação indicativo constante do anexo II das Orientações).
+Apresentar o plano de reestruturação ([^100^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0133)) que visa restabelecer a viabilidade a longo prazo ([^101^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0134)) do beneficiário num prazo razoável, juntamente com um estudo de mercado e uma análise de sensibilidade, identificando os parâmetros determinantes do desempenho do beneficiário e os principais fatores de risco no futuro (seguir, tanto quanto possível o plano de reestruturação indicativo constante do anexo II das Orientações).
 
-3.1. Fornecer uma comparação entre as medidas estabelecidas no plano de reestruturação e um cenário alternativo credível que não implique auxílios estatais ([^102^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0135)), demonstrando que, em tal cenário alternativo, o objetivo ou objetivos relevantes identificados na secção 2.1 *supra* não seriam alcançados, ou sê-lo-iam em menor grau.
+3.1. Fornecer uma comparação entre as medidas estabelecidas no plano de reestruturação e um cenário alternativo credível que não implique auxílios estatais ([^102^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0135)), demonstrando que, em tal cenário alternativo, o objetivo ou objetivos relevantes identificados na secção 2.1 *supra* não seriam alcançados, ou sê-lo-iam em menor grau.
 
 3.2. Demonstrar que, na ausência do auxílio, o beneficiário teria sido reestruturado, vendido ou liquidado de uma forma que não teria permitido cumprir o objetivo de interesse comum identificado na secção 2.1.
 
-4.1. Fornecer uma breve descrição dos instrumentos do auxílio estatal escolhidos, incluindo a forma, o montante e a remuneração ([^103^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0136)):
+4.1. Fornecer uma breve descrição dos instrumentos do auxílio estatal escolhidos, incluindo a forma, o montante e a remuneração ([^103^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0136)):
 
 4.2. Explicar se as dificuldades do beneficiário são causados por problemas de solvência e/ou de liquidez, ou ambos:
 
 4.3. Demonstrar que os instrumentos do auxílio estatal escolhidos são adequados para resolver os problemas identificados na secção 4.2 (isto é, problemas de liquidez ou de solvência).
 
-A) A contribuição própria do beneficiário é equivalente a, pelo menos, 50 % dos custos de reestruturação ([^104^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0137))?
+A) A contribuição própria do beneficiário é equivalente a, pelo menos, 50 % dos custos de reestruturação ([^104^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0137))?
 
 □Sim □Não
 
@@ -1747,7 +1747,7 @@ C) Descrever e quantificar a contribuição própria para a cobertura dos custos
 
 D) Explicar por que razão se considera que esta contribuição própria é real e isenta de auxílios:
 
-E) Demonstrar que a contribuição própria é comparável ao auxílio concedido em termos de efeitos na solvência ou na situação de liquidez do beneficiário ([^105^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0138)) e, se não for o caso, explicar porquê, com referência, se for caso disso, a documentos comprovativos (por exemplo, balanço, mapas de fluxos de tesouraria):
+E) Demonstrar que a contribuição própria é comparável ao auxílio concedido em termos de efeitos na solvência ou na situação de liquidez do beneficiário ([^105^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0138)) e, se não for o caso, explicar porquê, com referência, se for caso disso, a documentos comprovativos (por exemplo, balanço, mapas de fluxos de tesouraria):
 
 A) As perdas do beneficiário foram plenamente contabilizadas, atribuídas e absorvida pelos acionistas existentes e/ou os credores subordinados?
 
@@ -1775,13 +1775,13 @@ H) Os detentores de dívida prioritária contribuem para restabelecer a posiçã
 
 I) Em caso de resposta afirmativa ao ponto H, explicar de que forma contribuem os detentores de dívida prioritária.
 
-A empresa (ou o grupo a que pertence) já beneficiou no passado de um auxílio de emergência, auxílio à reestruturação ou apoio temporário à reestruturação ([^107^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0140)) e/ou eventuais auxílios não notificados?
+A empresa (ou o grupo a que pertence) já beneficiou no passado de um auxílio de emergência, auxílio à reestruturação ou apoio temporário à reestruturação ([^107^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0140)) e/ou eventuais auxílios não notificados?
 
 □Sim □Não
 
-Em caso afirmativo, fornecer dados completos (data, montante, referência a uma eventual decisão anterior da Comissão, etc.) ([^108^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0141)).
+Em caso afirmativo, fornecer dados completos (data, montante, referência a uma eventual decisão anterior da Comissão, etc.) ([^108^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0141)).
 
-A) Descrever as alienações de ativos, a redução da capacidade ou da presença no mercado a empreender. Demonstrar que as alienações, as remissões de dívida e o encerramento de atividades deficitárias incluídas nos compromissos não são necessários para restabelecer a viabilidade a longo prazo do beneficiário. Indicar, além disso, os mercados relevantes em que ocorrerão estas alienações e o seu calendário ([^109^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0142)). Indicar se o beneficiário irá facilitar as alienações, por exemplo através da circunscrição de atividades e aceitando não recorrer a clientes do negócio alienado.
+A) Descrever as alienações de ativos, a redução da capacidade ou da presença no mercado a empreender. Demonstrar que as alienações, as remissões de dívida e o encerramento de atividades deficitárias incluídas nos compromissos não são necessários para restabelecer a viabilidade a longo prazo do beneficiário. Indicar, além disso, os mercados relevantes em que ocorrerão estas alienações e o seu calendário ([^109^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0142)). Indicar se o beneficiário irá facilitar as alienações, por exemplo através da circunscrição de atividades e aceitando não recorrer a clientes do negócio alienado.
 
 B) Se as medidas estruturais, assumirem, a título excecional, a forma de alienação de ativos e não envolvam a criação de uma entidade viável capaz de enfrentar a concorrência no mercado, demonstrar que nenhuma outra forma de medidas estruturais seria exequível ou que outras medidas estruturais poderiam comprometer gravemente a viabilidade económica da empresa:
 
@@ -1797,13 +1797,13 @@ E) Estão previstas outras medidas comportamentais?
 
 □Sim □Não
 
-F) Serão adotadas medidas pelas autoridades nacionais ou pelo beneficiário com o objetivo de promover mercados mais abertos, saudáveis e competitivos, ao facilitar, por exemplo, a entrada e a saída ([^110^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0143))?
+F) Serão adotadas medidas pelas autoridades nacionais ou pelo beneficiário com o objetivo de promover mercados mais abertos, saudáveis e competitivos, ao facilitar, por exemplo, a entrada e a saída ([^110^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0143))?
 
 □Sim □Não
 
 G) Em caso de resposta afirmativa ao ponto F, descrever que medidas e em que mercado, indicando de que modo as medidas estão direta ou indiretamente associados às atividades do beneficiário:
 
-H) Alguma parte do auxílio se destina a cobrir os custos sociais da reestruturação ([^111^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0144))?
+H) Alguma parte do auxílio se destina a cobrir os custos sociais da reestruturação ([^111^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0144))?
 
 □Sim □Não
 
@@ -1811,7 +1811,7 @@ I) Em caso de resposta afirmativa ao ponto H, especificar.
 
 7.1. Indicar quaisquer outras informações consideradas relevantes para a avaliação da(s) medida(s) em causa nos termos das Orientações (por exemplo, no que diz respeito a medidas destinadas a aumentar a empregabilidade de trabalhadores despedidos ou ajudá-los a encontrar um novo emprego):
 
-*A presente ficha de informações complementares deve ser utilizada para regimes de auxílios de emergência, auxílios à reestruturação e apoios temporários à reestruturação abrangidos pelas Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade* ([^112^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0145)) *(«Orientações»)*.
+*A presente ficha de informações complementares deve ser utilizada para regimes de auxílios de emergência, auxílios à reestruturação e apoios temporários à reestruturação abrangidos pelas Orientações comunitárias relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade* ([^112^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0145)) *(«Orientações»)*.
 
 | 1.1. | O regime diz respeito a: a) auxílio de emergência: □Sim □Não b) auxílios à reestruturação □Sim □Não c) um apoio temporário à reestruturação: □Sim □Não |  |
 | --- | --- | --- |
@@ -1819,11 +1819,11 @@ I) Em caso de resposta afirmativa ao ponto H, especificar.
 | b) auxílios à reestruturação | □Sim | □Não |
 | c) um apoio temporário à reestruturação: | □Sim | □Não |
 
-2.1. O regime limita-se às PME ([^113^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0146)) em dificuldade ou a empresas públicas mais pequenas em dificuldade ([^114^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0147)) (salvo especificamente indicado em contrário, a seguir designadas conjuntamente como «PME»)? □Sim □Não
+2.1. O regime limita-se às PME ([^113^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0146)) em dificuldade ou a empresas públicas mais pequenas em dificuldade ([^114^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0147)) (salvo especificamente indicado em contrário, a seguir designadas conjuntamente como «PME»)? □Sim □Não
 
 □Sim □Não
 
-2.2. O regime limita-se a PME que cumprem um dos seguintes critérios de elegibilidade: a) As PME em causa são sociedades de responsabilidade limitada ([^115^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0148)) em que mais de metade do capital social subscrito desapareceu devido a perdas acumuladas ([^116^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0149))? □Sim □Não b) As PME em causa são sociedades em que pelo menos alguns sócios têm responsabilidade ilimitada relativamente às dívidas da sociedade ([^117^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0150)) e em que mais de metade do capital, conforme indicado na contabilidade da sociedade, desapareceu devido a perdas acumuladas? □Sim □Não c) A empresa é objeto de um processo coletivo de insolvência ou preenche, de acordo com o respetivo direito nacional, os critérios para ser submetida a um processo coletivo de insolvência a pedido dos seus credores? □Sim □Não d) Empresas públicas mais pequenas — o rácio dívida contabilística/fundos próprios da empresa foi superior a 7,5 e o rácio de cobertura dos juros da empresa, calculado com base em EBTIDA, for inferior a 1,0 nos últimos dois anos? □Sim □Não
+2.2. O regime limita-se a PME que cumprem um dos seguintes critérios de elegibilidade: a) As PME em causa são sociedades de responsabilidade limitada ([^115^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0148)) em que mais de metade do capital social subscrito desapareceu devido a perdas acumuladas ([^116^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0149))? □Sim □Não b) As PME em causa são sociedades em que pelo menos alguns sócios têm responsabilidade ilimitada relativamente às dívidas da sociedade ([^117^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0150)) e em que mais de metade do capital, conforme indicado na contabilidade da sociedade, desapareceu devido a perdas acumuladas? □Sim □Não c) A empresa é objeto de um processo coletivo de insolvência ou preenche, de acordo com o respetivo direito nacional, os critérios para ser submetida a um processo coletivo de insolvência a pedido dos seus credores? □Sim □Não d) Empresas públicas mais pequenas — o rácio dívida contabilística/fundos próprios da empresa foi superior a 7,5 e o rácio de cobertura dos juros da empresa, calculado com base em EBTIDA, for inferior a 1,0 nos últimos dois anos? □Sim □Não
 
 □Sim □Não
 
@@ -1843,11 +1843,11 @@ I) Em caso de resposta afirmativa ao ponto H, especificar.
 
 □Sim □Não
 
-| 2.6. | O regime é aplicável a PME ativas: a) no setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0151): □Sim □Não b) no setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0152) □Sim □Não c) setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0153): □Sim □Não (^1^) Tal como definido na Decisão 2010/787/UE. (^2^) Tal como definido no anexo IV à Comunicação da Comissão: Orientações relativas aos auxílios estatais com finalidade regional para 2014-2020 (JO C 209 de 23.7.2013, p. 1). (^3^) Comunicação da Comissão sobre a aplicação, a partir de 1 de agosto de 2013, das regras em matéria de auxílios estatais às medidas de apoio aos bancos no contexto da crise financeira («Comunicação sobre o setor bancário»), (JO C 216 de 30.7.2013, p. 1). |  |
+| 2.6. | O regime é aplicável a PME ativas: a) no setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0151): □Sim □Não b) no setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0152) □Sim □Não c) setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0153): □Sim □Não (^1^) Tal como definido na Decisão 2010/787/UE. (^2^) Tal como definido no anexo IV à Comunicação da Comissão: Orientações relativas aos auxílios estatais com finalidade regional para 2014-2020 (JO C 209 de 23.7.2013, p. 1). (^3^) Comunicação da Comissão sobre a aplicação, a partir de 1 de agosto de 2013, das regras em matéria de auxílios estatais às medidas de apoio aos bancos no contexto da crise financeira («Comunicação sobre o setor bancário»), (JO C 216 de 30.7.2013, p. 1). |  |
 | --- | --- | --- |
-| a) no setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0151): | □Sim | □Não |
-| b) no setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0152) | □Sim | □Não |
-| c) setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0153): | □Sim | □Não |
+| a) no setor do carvão [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0151): | □Sim | □Não |
+| b) no setor siderúrgico [(^2^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0152) | □Sim | □Não |
+| c) setores abrangidos por regras específicas para instituições financeiras [(^3^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0153): | □Sim | □Não |
 | (^1^) Tal como definido na Decisão 2010/787/UE. (^2^) Tal como definido no anexo IV à Comunicação da Comissão: Orientações relativas aos auxílios estatais com finalidade regional para 2014-2020 (JO C 209 de 23.7.2013, p. 1). (^3^) Comunicação da Comissão sobre a aplicação, a partir de 1 de agosto de 2013, das regras em matéria de auxílios estatais às medidas de apoio aos bancos no contexto da crise financeira («Comunicação sobre o setor bancário»), (JO C 216 de 30.7.2013, p. 1). |  |  |
 
 3.1. O montante total máximo do auxílio a ser concedido a uma PME ao abrigo do regime está limitado a um máximo de 10 milhões de euros, incluindo auxílios obtidos de outras fontes ou outros regimes? □Sim □Não
@@ -1866,11 +1866,11 @@ I) Em caso de resposta afirmativa ao ponto H, especificar.
 
 □Sim □Não
 
-Em relação à concessão de um auxílio à reestruturação, o regime exige a apresentação de um plano de reestruturação ([^118^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0154)) que visa restabelecer a viabilidade a longo prazo ([^119^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0155)) do beneficiário num prazo razoável (ver plano de reestruturação indicativo no anexo II das Orientações)?
+Em relação à concessão de um auxílio à reestruturação, o regime exige a apresentação de um plano de reestruturação ([^118^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0154)) que visa restabelecer a viabilidade a longo prazo ([^119^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0155)) do beneficiário num prazo razoável (ver plano de reestruturação indicativo no anexo II das Orientações)?
 
 □Sim □Não
 
-5.1. No caso de concessão de um auxílio à reestruturação, o regime exige que as autoridades nacionais comparem as medidas estabelecidas no plano de reestruturação com um cenário alternativo credível que não implique auxílios estatais ([^120^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0156)), demonstrando que, em tal cenário alternativo, o objetivo ou objetivos relevantes identificados na secção 4.1 *supra* não seriam cumpridos, ou sê-lo-iam em menor grau? Em especial, o regime exige uma demonstração de que, na ausência do auxílio, o beneficiário teria sido reestruturado, vendido ou liquidado de uma forma que não teria permitido cumprir o objetivo ou objetivos de interesse comum descritos na secção 4.1 *supra*? □Sim □Não
+5.1. No caso de concessão de um auxílio à reestruturação, o regime exige que as autoridades nacionais comparem as medidas estabelecidas no plano de reestruturação com um cenário alternativo credível que não implique auxílios estatais ([^120^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0156)), demonstrando que, em tal cenário alternativo, o objetivo ou objetivos relevantes identificados na secção 4.1 *supra* não seriam cumpridos, ou sê-lo-iam em menor grau? Em especial, o regime exige uma demonstração de que, na ausência do auxílio, o beneficiário teria sido reestruturado, vendido ou liquidado de uma forma que não teria permitido cumprir o objetivo ou objetivos de interesse comum descritos na secção 4.1 *supra*? □Sim □Não
 
 □Sim □Não
 
@@ -1880,7 +1880,7 @@ Em relação à concessão de um auxílio à reestruturação, o regime exige a 
 
 □Sim □Não
 
-6.2. A taxa de juro do empréstimo (ou, se for caso disso, o custo financeiro total do empréstimo garantido, incluindo a taxa de juro do empréstimo e o prémio da garantia) foi fixada a uma taxa não inferior à taxa de referência fixada pela Comissão na sua Comunicação ([^121^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0157)) sobre as taxas de referência para empresas frágeis que oferecem níveis de colateralização normais? □Sim □Não
+6.2. A taxa de juro do empréstimo (ou, se for caso disso, o custo financeiro total do empréstimo garantido, incluindo a taxa de juro do empréstimo e o prémio da garantia) foi fixada a uma taxa não inferior à taxa de referência fixada pela Comissão na sua Comunicação ([^121^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0157)) sobre as taxas de referência para empresas frágeis que oferecem níveis de colateralização normais? □Sim □Não
 
 □Sim □Não
 
@@ -1888,7 +1888,7 @@ Em relação à concessão de um auxílio à reestruturação, o regime exige a 
 
 □Sim □Não
 
-6.4. O regime prevê que, no prazo de seis meses após a concessão do auxílio de emergência, o empréstimo seja reembolsado ou que tenha sido posto termo à garantia, exceto se, antes dessa data: a) as autoridades nacionais tiverem aprovado um plano de reestruturação, ou um plano de liquidação, ou b) o beneficiário tenha apresentado um plano de reestruturação simplificado ([^122^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0158)) (no caso de um apoio temporário à reestruturação)? □Sim □Não
+6.4. O regime prevê que, no prazo de seis meses após a concessão do auxílio de emergência, o empréstimo seja reembolsado ou que tenha sido posto termo à garantia, exceto se, antes dessa data: a) as autoridades nacionais tiverem aprovado um plano de reestruturação, ou um plano de liquidação, ou b) o beneficiário tenha apresentado um plano de reestruturação simplificado ([^122^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0158)) (no caso de um apoio temporário à reestruturação)? □Sim □Não
 
 □Sim □Não
 
@@ -1938,13 +1938,13 @@ a) O regime exige o fornecimento de uma contribuição real e isenta de auxílio
 
 b) Em caso de resposta afirmativa ao ponto A, explicar quais os elementos que as autoridades nacionais devem ter em conta para avaliar se a contribuição própria é real e isenta de auxílios estatais?
 
-c) O regime exige que a contribuição própria seja comparável ao auxílio concedido em termos de efeitos sobre a solvência ou a situação de liquidez do beneficiário ([^123^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0159))?
+c) O regime exige que a contribuição própria seja comparável ao auxílio concedido em termos de efeitos sobre a solvência ou a situação de liquidez do beneficiário ([^123^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0159))?
 
 □Sim □Não
 
 d) Em caso de resposta afirmativa ao ponto C, explicar de acordo com que critérios as autoridades nacionais apreciarão esse cenário.
 
-*A preencher se o regime previr que auxílio estatal seja concedido sob uma forma que reforce a posição de capital próprio do beneficiário* ([^124^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0160)) *:*
+*A preencher se o regime previr que auxílio estatal seja concedido sob uma forma que reforce a posição de capital próprio do beneficiário* ([^124^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0160)) *:*
 
 a) O regime prevê que a intervenção do Estado só pode ocorrer após as perdas terem sido plenamente contabilizadas e atribuídas aos acionistas e detentores de dívida subordinada existentes?
 
@@ -1966,11 +1966,11 @@ e) O regime prevê que o Estado irá receber uma parte razoável dos futuros gan
 
 □Sim □Não
 
-8.1. Princípio do auxílio único (*«one time, last time»*) O regime exclui ([^125^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0161)) a concessão de auxílios a favor de qualquer PME que tenha já beneficiado de um auxílio de emergência, auxílio à reestruturação ou apoio temporário à reestruturação no passado ([^126^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0162)) e/ou eventuais auxílios não notificados? □Sim □Não
+8.1. Princípio do auxílio único (*«one time, last time»*) O regime exclui ([^125^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0161)) a concessão de auxílios a favor de qualquer PME que tenha já beneficiado de um auxílio de emergência, auxílio à reestruturação ou apoio temporário à reestruturação no passado ([^126^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0162)) e/ou eventuais auxílios não notificados? □Sim □Não
 
 □Sim □Não
 
-8.2. Medidas para limitar as distorções da concorrência ([^127^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0163)) *Medidas estruturais — alienações e redução de atividades empresariais* a) O regime exige dos beneficiários a alienação de ativos, a redução da capacidade ou da presença no mercado ([^128^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0164)), juntamente com a indicação dos mercados relevantes em que essas alienações terão lugar ([^129^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0165)) e respetivo calendário ([^130^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0166))? □Sim □Não b) O regime refere que as medidas estruturais devem assumir a forma de alienações numa base de continuidade de atividades de empresas autónomas e viáveis que, se exploradas por um adquirente adequado, podem concorrer eficazmente a longo prazo? □Sim □Não c) Em caso de resposta negativa ao ponto B, o regime prevê que, na ausência dessas entidades, o beneficiário pode retirar e, subsequentemente, alienar uma atividade existente e adequadamente financiada, criando uma entidade nova e viável que estaria em condições de competir no mercado? □Sim □Não d) Se o regime permitir medidas estruturais apenas sob a forma de alienação de ativos, sem envolver a criação de uma entidade viável capaz de enfrentar a concorrência no mercado, exige ao beneficiário que demonstre que nenhuma outra forma de medidas estruturais seria exequível ou que outras medidas estruturais poderiam comprometer gravemente a viabilidade económica da empresa? □Sim □Não *Medidas comportamentais* e) O regime exige que o beneficiário se abstenha de adquirir ações em qualquer empresa durante o período de reestruturação, exceto se indispensável para assegurar a sua viabilidade a longo prazo? □Sim □Não f) O regime exige que o beneficiário se abstenha de divulgar o apoio estatal como uma vantagem competitiva ao comercializar os seus produtos e serviços? □Sim □Não g) O regime prevê que o beneficiário se abstenha de um comportamento comercial destinado a uma rápida expansão da sua quota de mercado no que respeita a produtos ou mercados geográficos específicos ao proporem condições (por exemplo, preços e outras condições comerciais) que não podem ser igualadas pelos concorrentes que não recebem auxílio estatal? □Sim □Não h) Em caso de resposta afirmativa ao ponto G, em que circunstâncias? Explicar. i) O regime prevê quaisquer outras medidas comportamentais? □ Não □ Sim Em caso afirmativo, descrever. *Medidas de abertura do mercado* j) O regime prevê a adoção de quaisquer medidas pelas autoridades nacionais ou pelo beneficiário com o objetivo de promover mercados mais abertos, saudáveis e competitivos, ao facilitar, por exemplo, a entrada e a saída ([^131^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0167))? □Sim □Não k) Em caso de resposta afirmativa ao ponto J, descrever:
+8.2. Medidas para limitar as distorções da concorrência ([^127^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0163)) *Medidas estruturais — alienações e redução de atividades empresariais* a) O regime exige dos beneficiários a alienação de ativos, a redução da capacidade ou da presença no mercado ([^128^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0164)), juntamente com a indicação dos mercados relevantes em que essas alienações terão lugar ([^129^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0165)) e respetivo calendário ([^130^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0166))? □Sim □Não b) O regime refere que as medidas estruturais devem assumir a forma de alienações numa base de continuidade de atividades de empresas autónomas e viáveis que, se exploradas por um adquirente adequado, podem concorrer eficazmente a longo prazo? □Sim □Não c) Em caso de resposta negativa ao ponto B, o regime prevê que, na ausência dessas entidades, o beneficiário pode retirar e, subsequentemente, alienar uma atividade existente e adequadamente financiada, criando uma entidade nova e viável que estaria em condições de competir no mercado? □Sim □Não d) Se o regime permitir medidas estruturais apenas sob a forma de alienação de ativos, sem envolver a criação de uma entidade viável capaz de enfrentar a concorrência no mercado, exige ao beneficiário que demonstre que nenhuma outra forma de medidas estruturais seria exequível ou que outras medidas estruturais poderiam comprometer gravemente a viabilidade económica da empresa? □Sim □Não *Medidas comportamentais* e) O regime exige que o beneficiário se abstenha de adquirir ações em qualquer empresa durante o período de reestruturação, exceto se indispensável para assegurar a sua viabilidade a longo prazo? □Sim □Não f) O regime exige que o beneficiário se abstenha de divulgar o apoio estatal como uma vantagem competitiva ao comercializar os seus produtos e serviços? □Sim □Não g) O regime prevê que o beneficiário se abstenha de um comportamento comercial destinado a uma rápida expansão da sua quota de mercado no que respeita a produtos ou mercados geográficos específicos ao proporem condições (por exemplo, preços e outras condições comerciais) que não podem ser igualadas pelos concorrentes que não recebem auxílio estatal? □Sim □Não h) Em caso de resposta afirmativa ao ponto G, em que circunstâncias? Explicar. i) O regime prevê quaisquer outras medidas comportamentais? □ Não □ Sim Em caso afirmativo, descrever. *Medidas de abertura do mercado* j) O regime prevê a adoção de quaisquer medidas pelas autoridades nacionais ou pelo beneficiário com o objetivo de promover mercados mais abertos, saudáveis e competitivos, ao facilitar, por exemplo, a entrada e a saída ([^131^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0167))? □Sim □Não k) Em caso de resposta afirmativa ao ponto J, descrever:
 
 □Sim □Não
 
@@ -2006,7 +2006,7 @@ e) O regime prevê que o Estado irá receber uma parte razoável dos futuros gan
 
 Indicar quaisquer outras informações eventualmente relevantes para a apreciação da medida de auxílio notificada nos termos das Orientações (por exemplo, no que diz respeito a medidas destinadas a aumentar a empregabilidade de trabalhadores despedidos ou ajudá-los a encontrar um novo emprego):
 
-*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios abrangidos pela Comunicação da Comissão relativa aos auxílios estatais a filmes e a outras obras audiovisuais* ([^132^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0168))
+*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios abrangidos pela Comunicação da Comissão relativa aos auxílios estatais a filmes e a outras obras audiovisuais* ([^132^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0168))
 
 1.1. Descrever, com a maior precisão possível, o objetivo do auxílio, se for caso disso, relativamente a cada medida.
 
@@ -2070,23 +2070,23 @@ Se for caso disso, fornecer informações sobre as medidas tomadas no âmbito do
 
 Indicar outras informações consideradas relevantes para a avaliação da(s) medida(s) em causa no quadro da Comunicação relativa aos auxílios estatais a filmes e a outras obras audiovisuais:
 
-*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios a favor da implantação de medidas que promovem a utilização de redes de banda larga, abrangidos pelas Orientações da Comissão relativas aos auxílios estatais a favor das redes de banda larga* ([^133^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0169)) *(«Orientações relativas à banda larga»).*
+*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios a favor da implantação de medidas que promovem a utilização de redes de banda larga, abrangidos pelas Orientações da Comissão relativas aos auxílios estatais a favor das redes de banda larga* ([^133^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0169)) *(«Orientações relativas à banda larga»).*
 
 1. INFORMAÇÕES GERAIS
 
 1.1. Queira apresentar uma descrição pormenorizada da medida de auxílio e dos seus objetivos.
 
-1.2. Queira explicar por que razão considera que a medida de auxílio constitui um auxílio estatal ([^134^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0170)).
+1.2. Queira explicar por que razão considera que a medida de auxílio constitui um auxílio estatal ([^134^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0170)).
 
 1.3. Queira indicar se a medida de auxílio consiste em:
 
-□ Vales sociais ([^135^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0171))
+□ Vales sociais ([^135^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0171))
 
-□ Vales de conectividade ([^136^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0172))
+□ Vales de conectividade ([^136^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0172))
 
-1.4. Queira explicar de que forma a medida de auxílio se inscreve na estratégia nacional para a banda larga e nos objetivos ambientais e da política digital da União ([^137^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0173)).
+1.4. Queira explicar de que forma a medida de auxílio se inscreve na estratégia nacional para a banda larga e nos objetivos ambientais e da política digital da União ([^137^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0173)).
 
-1.5. Queira explicar se a razão que justifica a medida de auxílio é ([^138^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0174)):
+1.5. Queira explicar se a razão que justifica a medida de auxílio é ([^138^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0174)):
 
 □ O impacto económico do custo da subscrição de serviços de banda larga. Em caso afirmativo, queira especificar.
 
@@ -2096,7 +2096,7 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 1.6. Queira explicar o contexto da medida de auxílio (por exemplo, o nível atual de cobertura das redes de banda larga no Estado-Membro, o nível atual de utilização dos serviços de banda larga), indicando as fontes das informações fornecidas.
 
-1.7. Queira confirmar que todas as velocidades mencionadas na presente notificação se referem a velocidades nas condições de horas de ponta ([^139^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0175)).
+1.7. Queira confirmar que todas as velocidades mencionadas na presente notificação se referem a velocidades nas condições de horas de ponta ([^139^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0175)).
 
 1.8. Caso estejam disponíveis, queira apresentar os seguintes documentos e descrever o seu conteúdo.
 
@@ -2108,7 +2108,7 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 2. VALES SOCIAIS
 
-2.1. Queira indicar as categorias específicas de consumidores individuais visadas pela medida de auxílio, especificando a situação financeira que justifica a concessão do auxílio por razões sociais (por exemplo, famílias de baixos rendimentos, estudantes, alunos, etc.) e os critérios objetivos utilizados para identificar os consumidores elegíveis ([^140^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0176)).
+2.1. Queira indicar as categorias específicas de consumidores individuais visadas pela medida de auxílio, especificando a situação financeira que justifica a concessão do auxílio por razões sociais (por exemplo, famílias de baixos rendimentos, estudantes, alunos, etc.) e os critérios objetivos utilizados para identificar os consumidores elegíveis ([^140^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0176)).
 
 2.2. Queira fornecer uma estimativa do número de consumidores que poderiam beneficiar da medida de auxílio.
 
@@ -2116,7 +2116,7 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 2.4. Queira descrever os serviços elegíveis abrangidos pela medida de auxílio (por exemplo, em termos de velocidade de descarregamento, velocidade de carregamento, etc.) e explicar de que forma as autoridades portuguesas identificaram esses serviços.
 
-2.5. Queira indicar para que fins serão utilizados os vales e fornecer pormenores específicos ([^141^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0177)):
+2.5. Queira indicar para que fins serão utilizados os vales e fornecer pormenores específicos ([^141^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0177)):
 
 □ Subscrição de novos serviços de banda larga. Mais informações:
 
@@ -2124,15 +2124,15 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 □ Outras. Mais informações:
 
-2.6. Queira enumerar os custos elegíveis abrangidos pela medida de auxílio ([^142^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0178)).
+2.6. Queira enumerar os custos elegíveis abrangidos pela medida de auxílio ([^142^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0178)).
 
 2.7. Queira indicar a duração máxima do vale (se for caso disso).
 
 2.8. Queira indicar a forma e o montante dos vales, especificando de que forma esse montante foi fixado e a percentagem do custo da subscrição coberta pelo vale.
 
-2.9. Queira explicar se, e de que forma, a medida de auxílio cumpre o princípio da neutralidade tecnológica ([^143^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0179)).
+2.9. Queira explicar se, e de que forma, a medida de auxílio cumpre o princípio da neutralidade tecnológica ([^143^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0179)).
 
-2.10. Para demonstrar que a medida de auxílio garante a igualdade de tratamento de todos os possíveis prestadores de serviços e oferece aos consumidores a mais ampla escolha possível de fornecedores ([^144^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0180)), queira confirmar (fornecendo as informações pertinentes) que ([^145^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0181)):
+2.10. Para demonstrar que a medida de auxílio garante a igualdade de tratamento de todos os possíveis prestadores de serviços e oferece aos consumidores a mais ampla escolha possível de fornecedores ([^144^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0180)), queira confirmar (fornecendo as informações pertinentes) que ([^145^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0181)):
 
 (a) Será criado um registo em linha de todos os prestadores de serviços elegíveis (ou uma plataforma alternativa equivalente).
 
@@ -2144,7 +2144,7 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 2.11. Queira explicar pormenorizadamente o procedimento de execução da medida de auxílio.
 
-2.12. Consulta pública ([^146^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0182)). Queira fornecer as seguintes informações:
+2.12. Consulta pública ([^146^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0182)). Queira fornecer as seguintes informações:
 
 (a) Data de início e de fim de cada consulta pública realizada.
 
@@ -2154,7 +2154,7 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 (d) Uma síntese das principais observações apresentadas pelos participantes em cada consulta pública, especificando a forma como foram tratadas.
 
-2.13. Queira indicar se serão aplicadas salvaguardas adicionais para evitar a eventual utilização abusiva de vales sociais. Em caso afirmativo, queira especificar ([^147^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0183)).
+2.13. Queira indicar se serão aplicadas salvaguardas adicionais para evitar a eventual utilização abusiva de vales sociais. Em caso afirmativo, queira especificar ([^147^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0183)).
 
 2.14. Queira indicar se a medida de auxílio estabelece regras específicas relativas à gestão da subscrição, em especial no que diz respeito à resolução antecipada da subscrição, à possibilidade de alterar a subscrição para outro prestador durante o período abrangido pelo vale (e, em caso afirmativo, em que condições) e à manutenção da subscrição após o termo do vale. Em caso afirmativo, queira especificar.
 
@@ -2172,9 +2172,9 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 3.4. Queira indicar os prestadores de serviços elegíveis.
 
-3.5. Queira descrever os serviços elegíveis abrangidos pela medida de auxílio (por exemplo, em termos de velocidade de descarregamento, velocidade de carregamento, etc.) e explicar de que forma as autoridades portuguesas identificaram esses serviços. A este respeito, queira indicar as necessidades dos utilizadores finais suscetíveis de serem satisfeitas através de ligações que prestem os serviços elegíveis, apresentando provas verificáveis (por exemplo, inquéritos aos consumidores, estudos independentes) ([^148^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0184)).
+3.5. Queira descrever os serviços elegíveis abrangidos pela medida de auxílio (por exemplo, em termos de velocidade de descarregamento, velocidade de carregamento, etc.) e explicar de que forma as autoridades portuguesas identificaram esses serviços. A este respeito, queira indicar as necessidades dos utilizadores finais suscetíveis de serem satisfeitas através de ligações que prestem os serviços elegíveis, apresentando provas verificáveis (por exemplo, inquéritos aos consumidores, estudos independentes) ([^148^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0184)).
 
-3.6. Queira indicar para que fins serão utilizados os vales e fornecer pormenores específicos. Além disso, queira confirmar que os vales não podem ser utilizados para manter as subscrições existentes ([^149^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0185)).
+3.6. Queira indicar para que fins serão utilizados os vales e fornecer pormenores específicos. Além disso, queira confirmar que os vales não podem ser utilizados para manter as subscrições existentes ([^149^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0185)).
 
 □ Subscrição de novos serviços de banda larga. Mais informações:
 
@@ -2182,13 +2182,13 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 □ Confirmação de que os vales não podem ser utilizados para manter as subscrições existentes. Mais informações:
 
-3.7. Queira enumerar os custos elegíveis abrangidos pela medida de auxílio ([^150^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0186)).
+3.7. Queira enumerar os custos elegíveis abrangidos pela medida de auxílio ([^150^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0186)).
 
-3.8. Queira indicar a forma e o montante dos vales, especificando de que forma esse montante foi fixado e a percentagem dos custos da subscrição coberta pelo vale ([^151^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0187)).
+3.8. Queira indicar a forma e o montante dos vales, especificando de que forma esse montante foi fixado e a percentagem dos custos da subscrição coberta pelo vale ([^151^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0187)).
 
-3.9. Queira explicar se, e de que forma, a medida de auxílio cumpre o princípio da neutralidade tecnológica ([^152^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0188)).
+3.9. Queira explicar se, e de que forma, a medida de auxílio cumpre o princípio da neutralidade tecnológica ([^152^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0188)).
 
-3.10. Para demonstrar que a medida de auxílio garante a igualdade de tratamento de todos os possíveis prestadores de serviços e oferece aos consumidores a mais ampla escolha possível de fornecedores, queira confirmar (fornecendo as informações pertinentes) que ([^153^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0189)):
+3.10. Para demonstrar que a medida de auxílio garante a igualdade de tratamento de todos os possíveis prestadores de serviços e oferece aos consumidores a mais ampla escolha possível de fornecedores, queira confirmar (fornecendo as informações pertinentes) que ([^153^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0189)):
 
 (a) Será criado um registo em linha de todos os prestadores de serviços elegíveis (ou uma plataforma alternativa equivalente).
 
@@ -2200,7 +2200,7 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 3.11. Queira explicar pormenorizadamente o procedimento de execução da medida de auxílio.
 
-3.12. Consulta pública. Queira fornecer as seguintes informações ([^154^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0190)):
+3.12. Consulta pública. Queira fornecer as seguintes informações ([^154^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0190)):
 
 (a) Data de início e de fim de cada consulta pública realizada.
 
@@ -2210,25 +2210,25 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 (d) Uma síntese das principais observações apresentadas pelos participantes em cada consulta pública, especificando a forma como foram tratadas.
 
-3.13. Queira indicar se serão aplicadas salvaguardas adicionais para evitar a eventual utilização abusiva de vales de conectividade. Em caso afirmativo, queira especificar ([^155^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0191)).
+3.13. Queira indicar se serão aplicadas salvaguardas adicionais para evitar a eventual utilização abusiva de vales de conectividade. Em caso afirmativo, queira especificar ([^155^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0191)).
 
 3.14. Queira indicar se a medida de auxílio estabelece regras específicas relativas à gestão da subscrição, em especial no que diz respeito à resolução antecipada da subscrição, à possibilidade de alterar a subscrição para outro prestador durante o período abrangido pelo vale (e, em caso afirmativo, em que condições) e à manutenção da subscrição após o termo do vale. Em caso afirmativo, queira especificar.
 
-3.15. Queira indicar as atividades económicas que serão facilitadas pela medida de auxílio através da melhoria da conectividade e do acesso a serviços de banda larga eficientes, e explicar de que forma é apoiado o desenvolvimento dessas atividades ([^156^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0192)).
+3.15. Queira indicar as atividades económicas que serão facilitadas pela medida de auxílio através da melhoria da conectividade e do acesso a serviços de banda larga eficientes, e explicar de que forma é apoiado o desenvolvimento dessas atividades ([^156^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0192)).
 
-3.16. Queira demonstrar o efeito de incentivo da medida de auxílio ([^157^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0193)).
+3.16. Queira demonstrar o efeito de incentivo da medida de auxílio ([^157^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0193)).
 
 3.17. Queira confirmar que nem a medida de auxílio, nem as condições da sua concessão (incluindo o seu modo de financiamento nos casos em que este fizer parte integrante do auxílio), nem a atividade que financia implicam uma violação das disposições ou dos princípios gerais do direito da União.
 
-3.18. Queira explicar por que razão medidas alternativas aos auxílios estatais (por exemplo, medidas administrativas e regulamentares, instrumentos baseados no mercado, empréstimos, medidas fiscais) não são suficientes para atingir o ou os objetivos da medida de auxílio ([^158^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0194)).
+3.18. Queira explicar por que razão medidas alternativas aos auxílios estatais (por exemplo, medidas administrativas e regulamentares, instrumentos baseados no mercado, empréstimos, medidas fiscais) não são suficientes para atingir o ou os objetivos da medida de auxílio ([^158^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0194)).
 
-3.19. Queira apresentar uma avaliação do mercado que inclua: i) uma avaliação do risco de que a medida de auxílio possa conferir uma vantagem desproporcionada – a nível retalhista e/ou grossista – a alguns prestadores em detrimento de outros, possivelmente reforçando a sua posição dominante no mercado (local); ii) uma avaliação da necessidade real de implantar um regime de vales de conectividade, comparando a situação na zona ou zonas de intervenção com a situação noutras regiões do Estado-Membro ou da União; iii) uma análise das tendências de utilização dos serviços elegíveis por parte dos utilizadores finais ([^159^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0195)).
+3.19. Queira apresentar uma avaliação do mercado que inclua: i) uma avaliação do risco de que a medida de auxílio possa conferir uma vantagem desproporcionada – a nível retalhista e/ou grossista – a alguns prestadores em detrimento de outros, possivelmente reforçando a sua posição dominante no mercado (local); ii) uma avaliação da necessidade real de implantar um regime de vales de conectividade, comparando a situação na zona ou zonas de intervenção com a situação noutras regiões do Estado-Membro ou da União; iii) uma análise das tendências de utilização dos serviços elegíveis por parte dos utilizadores finais ([^159^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0195)).
 
 3.20. Queira indicar se algum dos prestadores elegíveis de serviços de banda larga está verticalmente integrado e tem uma quota de mercado retalhista superior a 25 %.
 
 3.21. Se a resposta à pergunta anterior for afirmativa, queira confirmar que qualquer prestador de serviços de banda larga que esteja verticalmente integrado e cuja quota de mercado retalhista seja superior a 25 % oferecerá, no mercado grossista de acesso correspondente, produtos de acesso grossista com base nos quais qualquer requerente de acesso possa prestar os serviços elegíveis em condições abertas, transparentes e não discriminatórias.
 
-3.22. Queira indicar a duração da medida de auxílio e o período de validade dos vales para os utilizadores finais individuais. ([^160^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0196))
+3.22. Queira indicar a duração da medida de auxílio e o período de validade dos vales para os utilizadores finais individuais. ([^160^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0196))
 
 3.23. Queira explicar os potenciais efeitos negativos da medida de auxílio sobre a concorrência e as trocas comerciais e indicar que elementos da medida, tal como concebida, podem minimizar esses riscos.
 
@@ -2242,19 +2242,19 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 4.4. Transparência.
 
-(a) Queira confirmar que Portugal publicará i) o texto integral da decisão que aprova a medida de auxílio e das disposições que lhe dão execução (ou uma ligação para esse texto) e ii) informações sobre cada concessão de auxílio individual superior a 100 000 EUR, em conformidade com o anexo II ([^161^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0197)) (no prazo de seis meses a contar da data de concessão do auxílio ou, no caso de auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida) ([^162^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0198)).
+(a) Queira confirmar que Portugal publicará i) o texto integral da decisão que aprova a medida de auxílio e das disposições que lhe dão execução (ou uma ligação para esse texto) e ii) informações sobre cada concessão de auxílio individual superior a 100 000 EUR, em conformidade com o anexo II ([^161^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0197)) (no prazo de seis meses a contar da data de concessão do auxílio ou, no caso de auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida) ([^162^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0198)).
 
-□ No Módulo de Transparência dos Auxílios Estatais da Comissão ([^163^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0199)).
+□ No Módulo de Transparência dos Auxílios Estatais da Comissão ([^163^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0199)).
 
-□ Num sítio Web exaustivo dedicado aos auxílios estatais (queira fornecer o endereço Web correspondente). Neste caso, queira especificar se se trata de um sítio Web nacional ou regional ([^164^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0200)) e se permite um acesso fácil às informações registadas nesse sítio Web (ou seja, o público em geral deve poder aceder ao sítio Web sem restrições) ([^165^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0201)).
+□ Num sítio Web exaustivo dedicado aos auxílios estatais (queira fornecer o endereço Web correspondente). Neste caso, queira especificar se se trata de um sítio Web nacional ou regional ([^164^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0200)) e se permite um acesso fácil às informações registadas nesse sítio Web (ou seja, o público em geral deve poder aceder ao sítio Web sem restrições) ([^165^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0201)).
 
 (b) Queira confirmar que as informações referidas no ponto 4.4 estarão disponíveis durante, pelo menos, 10 anos a contar da data de concessão do auxílio, serão publicadas numa folha de cálculo de formato não proprietário que permita que os dados sejam eficazmente pesquisados, extraídos, descarregados e facilmente publicados na Internet (por exemplo, em formato CSV ou XML).
 
-(c) Queira confirmar que, no caso de auxílios ilegais mas posteriormente considerados compatíveis, as informações pertinentes serão publicadas num sítio Web sobre auxílios estatais (especificando o endereço Web correspondente) no prazo de seis meses a contar da data da decisão da Comissão que declara o auxílio compatível ([^166^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0202)).
+(c) Queira confirmar que, no caso de auxílios ilegais mas posteriormente considerados compatíveis, as informações pertinentes serão publicadas num sítio Web sobre auxílios estatais (especificando o endereço Web correspondente) no prazo de seis meses a contar da data da decisão da Comissão que declara o auxílio compatível ([^166^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0202)).
 
-4.5. Relatório. Queira confirmar que as autoridades portuguesas apresentarão à Comissão i) relatórios anuais relativos a cada medida aprovada ao abrigo das Orientações relativas à banda larga e ii) de dois em dois anos, um relatório com as principais informações sobre as medidas de auxílio aprovadas ao abrigo das Orientações relativas à banda larga, em conformidade com o anexo III dessas Orientações ([^167^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0203)).
+4.5. Relatório. Queira confirmar que as autoridades portuguesas apresentarão à Comissão i) relatórios anuais relativos a cada medida aprovada ao abrigo das Orientações relativas à banda larga e ii) de dois em dois anos, um relatório com as principais informações sobre as medidas de auxílio aprovadas ao abrigo das Orientações relativas à banda larga, em conformidade com o anexo III dessas Orientações ([^167^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0203)).
 
-4.6. Controlo. Queira confirmar que as autoridades portuguesas conservarão – durante 10 anos a contar da data de concessão do auxílio – registos pormenorizados de todas as medidas de auxílio, que contenham todas as informações necessárias para verificar se são cumpridas todas as condições de compatibilidade estabelecidas nas Orientações relativas à banda larga, e que se comprometem a apresentá-los à Comissão, a pedido desta ([^168^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0204)).
+4.6. Controlo. Queira confirmar que as autoridades portuguesas conservarão – durante 10 anos a contar da data de concessão do auxílio – registos pormenorizados de todas as medidas de auxílio, que contenham todas as informações necessárias para verificar se são cumpridas todas as condições de compatibilidade estabelecidas nas Orientações relativas à banda larga, e que se comprometem a apresentá-los à Comissão, a pedido desta ([^168^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0204)).
 
 4.7. Queira indicar se a medida de auxílio é tida em consideração para o plano de avaliação *ex post*.
 
@@ -2264,33 +2264,33 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 4.8. Queira indicar quaisquer outras informações pertinentes para a apreciação da medida de auxílio ao abrigo das Orientações relativas à banda larga ou quaisquer outras informações pertinentes do ponto de vista das regras da União em matéria de concorrência e de mercado interno.
 
-4.9. Queira indicar se a presente ficha de informações complementares contém informações confidenciais que não devem ser divulgadas a terceiros ([^169^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0205)).
+4.9. Queira indicar se a presente ficha de informações complementares contém informações confidenciais que não devem ser divulgadas a terceiros ([^169^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0205)).
 
 □ Sim. Em caso afirmativo, queira indicar as informações confidenciais e expor os motivos da confidencialidade.
 
 □ Não
 
-4.10. Queira confirmar que a medida de auxílio não se encontra abrangida pelo artigo 52.º-C do Regulamento (UE) n.º 651/2014 ([^170^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0206)) ou pelo Regulamento (UE) 2023/2831 ([^171^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0207)).
+4.10. Queira confirmar que a medida de auxílio não se encontra abrangida pelo artigo 52.º-C do Regulamento (UE) n.º 651/2014 ([^170^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0206)) ou pelo Regulamento (UE) 2023/2831 ([^171^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0207)).
 
-*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios à implantação de redes de banda larga abrangidos pelas Orientações da Comissão relativas aos auxílios estatais a favor das redes de banda larga* ([^172^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0208)) *(«Orientações relativas à banda larga»).*
+*A presente ficha de informações complementares deve ser utilizada para a notificação de auxílios à implantação de redes de banda larga abrangidos pelas Orientações da Comissão relativas aos auxílios estatais a favor das redes de banda larga* ([^172^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0208)) *(«Orientações relativas à banda larga»).*
 
 1. INFORMAÇÕES GERAIS
 
 1.1. Queira apresentar uma descrição pormenorizada da medida de auxílio e dos seus objetivos.
 
-1.2. Queira indicar o tipo de rede de banda larga ([^173^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0209)) apoiada pela medida de auxílio.
+1.2. Queira indicar o tipo de rede de banda larga ([^173^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0209)) apoiada pela medida de auxílio.
 
-□ implantação de redes de acesso fixas ([^174^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0210)). Neste caso, queira especificar o tipo de zonas visadas pela medida de auxílio.
+□ implantação de redes de acesso fixas ([^174^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0210)). Neste caso, queira especificar o tipo de zonas visadas pela medida de auxílio.
 
-□ Brancas ([^175^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0211))
+□ Brancas ([^175^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0211))
 
-□ Cinzentas ([^176^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0212))
+□ Cinzentas ([^176^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0212))
 
-□ Mistas (brancas e cinzentas) ([^177^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0213))
+□ Mistas (brancas e cinzentas) ([^177^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0213))
 
-□ Negras ([^178^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0214))
+□ Negras ([^178^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0214))
 
-□ implantação de redes de acesso móveis ([^179^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0215)).
+□ implantação de redes de acesso móveis ([^179^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0215)).
 
 □ 4G
 
@@ -2298,59 +2298,59 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 □ Outras.
 
-□ implantação de redes intermédias ([^180^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0216)).
+□ implantação de redes intermédias ([^180^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0216)).
 
 □ apenas rede intermédia
 
-□ rede intermédia ligada à implantação de uma rede de acesso ([^181^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0217))
+□ rede intermédia ligada à implantação de uma rede de acesso ([^181^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0217))
 
-1.3. Queira explicar de que forma a medida de auxílio se inscreve na estratégia nacional para a banda larga e nos objetivos ambientais e da política digital da União ([^182^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0218)).
+1.3. Queira explicar de que forma a medida de auxílio se inscreve na estratégia nacional para a banda larga e nos objetivos ambientais e da política digital da União ([^182^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0218)).
 
-1.4. Queira confirmar que todas as velocidades mencionadas na presente notificação se referem a velocidades nas condições de horas de ponta ([^183^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0219)).
+1.4. Queira confirmar que todas as velocidades mencionadas na presente notificação se referem a velocidades nas condições de horas de ponta ([^183^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0219)).
 
-1.5. Queira indicar o horizonte temporal ([^184^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0220)) da medida de auxílio e a forma como foi determinado.
+1.5. Queira indicar o horizonte temporal ([^184^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0220)) da medida de auxílio e a forma como foi determinado.
 
 1.6. Queira indicar o modelo de investimento adotado para a execução da medida de auxílio.
 
-□ Financiamento do défice ([^185^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0221))
+□ Financiamento do défice ([^185^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0221))
 
-□ Apoios em espécie ([^186^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0222))
+□ Apoios em espécie ([^186^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0222))
 
-□ Investimento direto ([^187^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0223))
+□ Investimento direto ([^187^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0223))
 
-□ Concessionário ([^188^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0224))
+□ Concessionário ([^188^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0224))
 
 □ Outro. Em caso afirmativo, queira especificar. …
 
 2. FACILITAÇÃO DO DESENVOLVIMENTO DE UMA ATIVIDADE ECONÓMICA
 
-2.1. Queira indicar as atividades económicas facilitadas pela medida de auxílio e explicar de que forma o desenvolvimento dessas atividades é apoiado ([^189^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0225)).
+2.1. Queira indicar as atividades económicas facilitadas pela medida de auxílio e explicar de que forma o desenvolvimento dessas atividades é apoiado ([^189^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0225)).
 
-2.2. Queira confirmar que nem a medida de auxílio, nem as condições da sua concessão (incluindo o seu modo de financiamento nos casos em que este fizer parte integrante do auxílio), nem a atividade que financia implicam uma violação das disposições ou dos princípios gerais do direito da União ([^190^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0226)).
+2.2. Queira confirmar que nem a medida de auxílio, nem as condições da sua concessão (incluindo o seu modo de financiamento nos casos em que este fizer parte integrante do auxílio), nem a atividade que financia implicam uma violação das disposições ou dos princípios gerais do direito da União ([^190^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0226)).
 
 3. EFEITOS POSITIVOS DO AUXÍLIO
 
-3.1. Queira descrever se a medida de auxílio terá efeitos positivos e, em caso afirmativo, quais (por exemplo, redução da clivagem digital ([^191^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0227)), correção das desigualdades sociais ou regionais, equidade, objetivos de sustentabilidade ([^192^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0228)), descida dos preços e maior escolha para os utilizadores finais, maior qualidade e inovação, realização do mercado único digital ([^193^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0229))) ([^194^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0230)).
+3.1. Queira descrever se a medida de auxílio terá efeitos positivos e, em caso afirmativo, quais (por exemplo, redução da clivagem digital ([^191^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0227)), correção das desigualdades sociais ou regionais, equidade, objetivos de sustentabilidade ([^192^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0228)), descida dos preços e maior escolha para os utilizadores finais, maior qualidade e inovação, realização do mercado único digital ([^193^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0229))) ([^194^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0230)).
 
 4. DEFICIÊNCIA DO MERCADO NO QUE RESPEITA ÀS REDES DE ACESSO FIXAS
 
-4.1. Queira indicar o desempenho em termos de velocidade de descarregamento (e, se for caso disso, em termos de velocidade de carregamento e outros parâmetros) que as redes subvencionadas terão de proporcionar ([^195^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0231)).
+4.1. Queira indicar o desempenho em termos de velocidade de descarregamento (e, se for caso disso, em termos de velocidade de carregamento e outros parâmetros) que as redes subvencionadas terão de proporcionar ([^195^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0231)).
 
-4.2. Queira indicar as necessidades atuais e futuras dos utilizadores finais que podem ser satisfeitas por redes fixas que proporcionem o desempenho referido no ponto 4.1(e não pelas redes fixas existentes), apresentando provas verificáveis (por exemplo, inquéritos aos consumidores, estudos independentes) ([^196^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0232)).
+4.2. Queira indicar as necessidades atuais e futuras dos utilizadores finais que podem ser satisfeitas por redes fixas que proporcionem o desempenho referido no ponto 4.1(e não pelas redes fixas existentes), apresentando provas verificáveis (por exemplo, inquéritos aos consumidores, estudos independentes) ([^196^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0232)).
 
-4.3. Exercício de mapeamento ([^197^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0233)). Queira fornecer as seguintes informações.
+4.3. Exercício de mapeamento ([^197^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0233)). Queira fornecer as seguintes informações.
 
-(a) Desempenho das redes existentes e previstas (no horizonte temporal pertinente) que foram objeto de mapeamento (por exemplo, velocidade de descarregamento, velocidade de carregamento, latência, perda de pacotes, erro de pacotes, instabilidade, disponibilidade do serviço, etc.) ([^198^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0234)).
+(a) Desempenho das redes existentes e previstas (no horizonte temporal pertinente) que foram objeto de mapeamento (por exemplo, velocidade de descarregamento, velocidade de carregamento, latência, perda de pacotes, erro de pacotes, instabilidade, disponibilidade do serviço, etc.) ([^198^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0234)).
 
-(b) A forma como foram avaliados os planos de investimento futuros no horizonte temporal pertinente da medida de auxílio para determinar a sua credibilidade ([^199^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0235)). Queira, nomeadamente, indicar:
+(b) A forma como foram avaliados os planos de investimento futuros no horizonte temporal pertinente da medida de auxílio para determinar a sua credibilidade ([^199^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0235)). Queira, nomeadamente, indicar:
 
-(i) As provas solicitadas às partes interessadas e por estas apresentadas para demonstrar a credibilidade dos seus planos de investimento ([^200^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0236)).
+(i) As provas solicitadas às partes interessadas e por estas apresentadas para demonstrar a credibilidade dos seus planos de investimento ([^200^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0236)).
 
-(ii) Os critérios de avaliação aplicados para avaliar a credibilidade dos planos de investimento futuros ([^201^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0237)).
+(ii) Os critérios de avaliação aplicados para avaliar a credibilidade dos planos de investimento futuros ([^201^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0237)).
 
-(iii) Se as partes interessadas foram convidadas a assinar acordos de compromisso relativos à execução dos planos de investimento declarados ([^202^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0238)).
+(iii) Se as partes interessadas foram convidadas a assinar acordos de compromisso relativos à execução dos planos de investimento declarados ([^202^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0238)).
 
-(iv) Se (e de que forma) os resultados da avaliação e as respetivas conclusões justificadas foram comunicados a todas as partes interessadas que apresentaram informações sobre os seus planos de investimento privado ([^204^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0240))^..^
+(iv) Se (e de que forma) os resultados da avaliação e as respetivas conclusões justificadas foram comunicados a todas as partes interessadas que apresentaram informações sobre os seus planos de investimento privado ([^204^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0240))^..^
 
 (c) Data de início e de fim de cada etapa do exercício de mapeamento.
 
@@ -2358,37 +2358,37 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 (e) Resultados intermédios e finais do exercício de mapeamento.
 
-(f) Confirmação de que o exercício de mapeamento foi realizado ([^205^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0241)):
+(f) Confirmação de que o exercício de mapeamento foi realizado ([^205^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0241)):
 
-□ no que se refere às redes fixas com fios, a nível do endereço com base nas instalações servidas ([^206^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0242)).
+□ no que se refere às redes fixas com fios, a nível do endereço com base nas instalações servidas ([^206^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0242)).
 
 □ no que se refere às redes fixas sem fios, a nível do endereço com base nas instalações servidas ou em quadrículas com a dimensão máxima de 100×100 metros (ou mais pequenas). Queira especificar qual dos dois critérios foi aplicado: …
 
-(g) Confirmação de que o exercício de mapeamento também mapeou as redes existentes que poderiam ser atualizadas com base em investimentos marginais (como a atualização de componentes ativos) para proporcionar uma velocidade de descarregamento de 1 Gbps e uma velocidade de carregamento de 150 Mbps, e de que essas zonas foram excluídas da zona de intervenção ([^207^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0243)).
+(g) Confirmação de que o exercício de mapeamento também mapeou as redes existentes que poderiam ser atualizadas com base em investimentos marginais (como a atualização de componentes ativos) para proporcionar uma velocidade de descarregamento de 1 Gbps e uma velocidade de carregamento de 150 Mbps, e de que essas zonas foram excluídas da zona de intervenção ([^207^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0243)).
 
-(h) Se as autoridades portuguesas respeitaram as melhores práticas para a aplicação das metodologias de mapeamento descritas no anexo I das Orientações relativas à banda larga ([^208^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0244)).
+(h) Se as autoridades portuguesas respeitaram as melhores práticas para a aplicação das metodologias de mapeamento descritas no anexo I das Orientações relativas à banda larga ([^208^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0244)).
 
 □ Sim
 
 □ Não. Neste caso, queira especificar em que aspetos as autoridades portuguesas se desviaram do disposto no anexo I das Orientações relativas à banda larga, bem como as razões para esse desvio.
 
-(i) Confirmação de que a metodologia e os critérios técnicos subjacentes utilizados para o mapeamento foram disponibilizados ao público (e de que forma) ([^209^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0245)).
+(i) Confirmação de que a metodologia e os critérios técnicos subjacentes utilizados para o mapeamento foram disponibilizados ao público (e de que forma) ([^209^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0245)).
 
-4.4. Se a medida de auxílio se destinar a zonas em que estejam presentes ou estejam credivelmente previstas pelo menos duas redes independentes que proporcionem uma velocidade de descarregamento de, pelo menos, 100 Mbps em condições de horas de ponta ([^210^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0246)), queira esclarecer se:
+4.4. Se a medida de auxílio se destinar a zonas em que estejam presentes ou estejam credivelmente previstas pelo menos duas redes independentes que proporcionem uma velocidade de descarregamento de, pelo menos, 100 Mbps em condições de horas de ponta ([^210^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0246)), queira esclarecer se:
 
-(a) Nenhuma das redes existentes ou credivelmente previstas proporciona uma velocidade de descarregamento de, pelo menos, 300 Mbps em condições de horas de ponta ([^211^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0247)).
+(a) Nenhuma das redes existentes ou credivelmente previstas proporciona uma velocidade de descarregamento de, pelo menos, 300 Mbps em condições de horas de ponta ([^211^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0247)).
 
-(b) Pelo menos uma das redes existentes ou credivelmente previstas proporciona uma velocidade de descarregamento igual ou superior a 300 Mbps mas inferior a 500 Mbps em condições de horas de ponta ([^212^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0248)).
+(b) Pelo menos uma das redes existentes ou credivelmente previstas proporciona uma velocidade de descarregamento igual ou superior a 300 Mbps mas inferior a 500 Mbps em condições de horas de ponta ([^212^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0248)).
 
-(c) Pelo menos uma das redes existentes ou credivelmente previstas proporciona uma velocidade de descarregamento igual ou superior a 500 Mbps em condições de horas de ponta ([^214^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0250)).
+(c) Pelo menos uma das redes existentes ou credivelmente previstas proporciona uma velocidade de descarregamento igual ou superior a 500 Mbps em condições de horas de ponta ([^214^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0250)).
 
 4.5. Consulta pública. Queira fornecer as seguintes informações:
 
-(a) Data de início e de fim de cada consulta pública realizada ([^215^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0251)).
+(a) Data de início e de fim de cada consulta pública realizada ([^215^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0251)).
 
-(b) Conteúdo de cada consulta pública ([^216^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0252)).
+(b) Conteúdo de cada consulta pública ([^216^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0252)).
 
-(c) Sítio Internet acessível ao público (a nível regional e nacional) no qual foi publicada a consulta ([^217^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0253)).
+(c) Sítio Internet acessível ao público (a nível regional e nacional) no qual foi publicada a consulta ([^217^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0253)).
 
 (d) Uma síntese das principais observações apresentadas pelos participantes em cada consulta pública, especificando a forma como foram tratadas.
 
@@ -2396,29 +2396,29 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 5. DEFICIÊNCIA DO MERCADO NO QUE RESPEITA ÀS REDES DE ACESSO MÓVEIS
 
-5.1. Queira indicar o desempenho em termos de velocidade de descarregamento (e, se for caso disso, em termos de velocidade de carregamento e outros parâmetros) que as redes subvencionadas terão de proporcionar ([^218^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0254)).
+5.1. Queira indicar o desempenho em termos de velocidade de descarregamento (e, se for caso disso, em termos de velocidade de carregamento e outros parâmetros) que as redes subvencionadas terão de proporcionar ([^218^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0254)).
 
-5.2. Queira indicar as necessidades atuais e futuras dos utilizadores finais que podem ser satisfeitas por redes móveis que proporcionem o desempenho referido no ponto 5.1 (e não pelas redes móveis existentes), apresentando provas verificáveis (por exemplo, inquéritos aos consumidores, estudos independentes) ([^219^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0255)).
+5.2. Queira indicar as necessidades atuais e futuras dos utilizadores finais que podem ser satisfeitas por redes móveis que proporcionem o desempenho referido no ponto 5.1 (e não pelas redes móveis existentes), apresentando provas verificáveis (por exemplo, inquéritos aos consumidores, estudos independentes) ([^219^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0255)).
 
-5.3. Queira confirmar que a medida de auxílio não pode ser utilizada para o cumprimento de quaisquer obrigações legais (por exemplo, obrigações relacionadas com os direitos de utilização do espetro) ([^220^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0256)).
+5.3. Queira confirmar que a medida de auxílio não pode ser utilizada para o cumprimento de quaisquer obrigações legais (por exemplo, obrigações relacionadas com os direitos de utilização do espetro) ([^220^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0256)).
 
-5.4. Queira indicar se a medida de auxílio visa zonas em que já existe, pelo menos, uma rede móvel existente ou credivelmente prevista ([^221^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0257)) capaz de satisfazer necessidades dos utilizadores finais identificadas.
+5.4. Queira indicar se a medida de auxílio visa zonas em que já existe, pelo menos, uma rede móvel existente ou credivelmente prevista ([^221^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0257)) capaz de satisfazer necessidades dos utilizadores finais identificadas.
 
-5.5. Exercício de mapeamento ([^223^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0259)). Queira fornecer as seguintes informações:
+5.5. Exercício de mapeamento ([^223^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0259)). Queira fornecer as seguintes informações:
 
 (a) O tipo de redes (por exemplo, 3G, 4G, 5G, 6G, outras) e o número em que se encontram disponíveis na zona de intervenção
 
-(b) Critérios de desempenho das redes existentes e previstas (no horizonte temporal pertinente) que foram objeto de mapeamento (por exemplo, velocidade de descarregamento, velocidade de carregamento, latência, perda de pacotes, erro de pacotes, instabilidade, disponibilidade do serviço, etc.) ([^224^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0260)).
+(b) Critérios de desempenho das redes existentes e previstas (no horizonte temporal pertinente) que foram objeto de mapeamento (por exemplo, velocidade de descarregamento, velocidade de carregamento, latência, perda de pacotes, erro de pacotes, instabilidade, disponibilidade do serviço, etc.) ([^224^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0260)).
 
 (c) A forma como foram avaliados os planos de investimento futuros no horizonte temporal pertinente da medida de auxílio para determinar a sua credibilidade. Queira, nomeadamente, indicar:
 
-(i) As provas solicitadas às partes interessadas e por estas apresentadas para demonstrar a credibilidade dos seus planos de investimento ([^225^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0261)).
+(i) As provas solicitadas às partes interessadas e por estas apresentadas para demonstrar a credibilidade dos seus planos de investimento ([^225^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0261)).
 
-(ii) Os critérios de avaliação aplicados para avaliar a credibilidade dos planos de investimento futuros ([^226^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0262)).
+(ii) Os critérios de avaliação aplicados para avaliar a credibilidade dos planos de investimento futuros ([^226^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0262)).
 
-(iii) Se as partes interessadas foram convidadas a assinar acordos de compromisso relativos à execução dos planos de investimento declarados ([^227^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0263)).
+(iii) Se as partes interessadas foram convidadas a assinar acordos de compromisso relativos à execução dos planos de investimento declarados ([^227^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0263)).
 
-(iv) Se (e de que forma) os resultados da avaliação e as conclusões justificadas foram comunicados a todas as partes interessadas que apresentaram informações sobre os seus planos de investimento privado ([^229^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0265)).
+(iv) Se (e de que forma) os resultados da avaliação e as conclusões justificadas foram comunicados a todas as partes interessadas que apresentaram informações sobre os seus planos de investimento privado ([^229^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0265)).
 
 (d) Data de início e de fim de cada etapa do exercício de mapeamento.
 
@@ -2426,23 +2426,23 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 (f) Resultados intermédios e finais do exercício de mapeamento.
 
-(g) Confirmação de que o exercício de mapeamento foi realizado a nível do endereço com base nas instalações servidas ou em quadrículas com a dimensão máxima de 100×100 metros (ou mais pequenas) ([^230^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0266)). Queira especificar qual dos dois critérios foi aplicado.
+(g) Confirmação de que o exercício de mapeamento foi realizado a nível do endereço com base nas instalações servidas ou em quadrículas com a dimensão máxima de 100×100 metros (ou mais pequenas) ([^230^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0266)). Queira especificar qual dos dois critérios foi aplicado.
 
-(h) Se as autoridades portuguesas respeitaram as melhores práticas para a aplicação das metodologias de mapeamento descritas no anexo I das Orientações relativas à banda larga ([^231^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0267)).
+(h) Se as autoridades portuguesas respeitaram as melhores práticas para a aplicação das metodologias de mapeamento descritas no anexo I das Orientações relativas à banda larga ([^231^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0267)).
 
 □ Sim
 
 □ Não. Neste caso, queira especificar em que aspetos as autoridades portuguesas se desviaram do disposto no anexo I das Orientações relativas à banda larga, bem como as razões para esse desvio.
 
-(i) Confirmação de que a metodologia e os critérios técnicos subjacentes utilizados para o mapeamento foram disponibilizados ao público (e de que forma) ([^232^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0268)).
+(i) Confirmação de que a metodologia e os critérios técnicos subjacentes utilizados para o mapeamento foram disponibilizados ao público (e de que forma) ([^232^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0268)).
 
 5.6. Consulta pública. Queira fornecer as seguintes informações:
 
-(a) Data de início e de fim de cada consulta pública realizada ([^233^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0269)).
+(a) Data de início e de fim de cada consulta pública realizada ([^233^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0269)).
 
-(b) Conteúdo de cada consulta pública ([^234^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0270)).
+(b) Conteúdo de cada consulta pública ([^234^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0270)).
 
-(c) Sítio Internet acessível ao público (a nível regional e nacional) no qual foi publicada a consulta ([^235^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0271)).
+(c) Sítio Internet acessível ao público (a nível regional e nacional) no qual foi publicada a consulta ([^235^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0271)).
 
 (d) Uma síntese das principais observações apresentadas pelos participantes em cada consulta pública, especificando a forma como foram tratadas.
 
@@ -2456,13 +2456,13 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 □ Ambas
 
-6.2. Queira indicar as características técnicas das redes intermédias subvencionadas, incluindo o seu nível desejado de desempenho, fiabilidade, capacidade ou dimensionamento ([^236^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0272)).
+6.2. Queira indicar as características técnicas das redes intermédias subvencionadas, incluindo o seu nível desejado de desempenho, fiabilidade, capacidade ou dimensionamento ([^236^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0272)).
 
-6.3. Queira explicar o desenvolvimento esperado das redes de acesso fixas ou móveis com base nas necessidades atuais e futuras dos utilizadores finais e a razão pela qual a capacidade existente ou prevista da rede intermédia não consegue fazer face a esse desenvolvimento esperado, apresentando provas verificáveis (por exemplo, inquéritos independentes) ([^237^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0273)).
+6.3. Queira explicar o desenvolvimento esperado das redes de acesso fixas ou móveis com base nas necessidades atuais e futuras dos utilizadores finais e a razão pela qual a capacidade existente ou prevista da rede intermédia não consegue fazer face a esse desenvolvimento esperado, apresentando provas verificáveis (por exemplo, inquéritos independentes) ([^237^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0273)).
 
-6.4. Queira esclarecer se a intervenção do Estado é considerada necessária porque as redes intermédias existentes proporcionam uma combinação insuficiente entre a qualidade do serviço e os preços ([^238^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0274)).
+6.4. Queira esclarecer se a intervenção do Estado é considerada necessária porque as redes intermédias existentes proporcionam uma combinação insuficiente entre a qualidade do serviço e os preços ([^238^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0274)).
 
-6.5. Exercício de mapeamento ([^239^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0275)). Queira fornecer as seguintes informações:
+6.5. Exercício de mapeamento ([^239^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0275)). Queira fornecer as seguintes informações:
 
 (a) Em que se baseiam as redes intermédias existentes ou previstas?
 
@@ -2476,13 +2476,13 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 (c) A forma como foram avaliados os planos de investimento futuros no horizonte temporal pertinente da medida de auxílio para determinar a sua credibilidade. Queira, nomeadamente, indicar:
 
-(i) As provas solicitadas às partes interessadas e por estas apresentadas para demonstrar a credibilidade dos seus planos de investimento ([^240^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0276)).
+(i) As provas solicitadas às partes interessadas e por estas apresentadas para demonstrar a credibilidade dos seus planos de investimento ([^240^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0276)).
 
-(ii) Os critérios de avaliação aplicados para avaliar a credibilidade dos planos de investimento futuros ([^241^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0277)).
+(ii) Os critérios de avaliação aplicados para avaliar a credibilidade dos planos de investimento futuros ([^241^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0277)).
 
-(iii) Se as partes interessadas foram convidadas a assinar acordos de compromisso relativos à execução dos planos de investimento declarados ([^242^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0278)).
+(iii) Se as partes interessadas foram convidadas a assinar acordos de compromisso relativos à execução dos planos de investimento declarados ([^242^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0278)).
 
-(iv) Se (e de que forma) os resultados da avaliação e as respetivas conclusões justificadas foram comunicados a todas as partes interessadas que apresentaram informações sobre os seus planos de investimento privado ([^244^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0280)).
+(iv) Se (e de que forma) os resultados da avaliação e as respetivas conclusões justificadas foram comunicados a todas as partes interessadas que apresentaram informações sobre os seus planos de investimento privado ([^244^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0280)).
 
 (d) Data de início e de fim de cada etapa do exercício de mapeamento.
 
@@ -2490,37 +2490,37 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 (f) Resultados intermédios e finais do exercício de mapeamento.
 
-(g) Confirmação de que a metodologia e os critérios técnicos subjacentes utilizados para o mapeamento foram disponibilizados ao público (e de que forma) ([^245^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0281)).
+(g) Confirmação de que a metodologia e os critérios técnicos subjacentes utilizados para o mapeamento foram disponibilizados ao público (e de que forma) ([^245^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0281)).
 
 6.6. Consulta pública. Queira fornecer as seguintes informações:
 
-(a) Data de início e de fim de cada consulta pública realizada ([^246^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0282)).
+(a) Data de início e de fim de cada consulta pública realizada ([^246^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0282)).
 
-(b) Conteúdo de cada consulta pública ([^247^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0283)).
+(b) Conteúdo de cada consulta pública ([^247^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0283)).
 
-(c) Sítio Internet acessível ao público (a nível regional e nacional) no qual foi publicada a consulta ([^248^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0284)).
+(c) Sítio Internet acessível ao público (a nível regional e nacional) no qual foi publicada a consulta ([^248^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0284)).
 
 (d) Uma síntese das principais observações apresentadas pelos participantes em cada consulta pública, especificando a forma como foram tratadas.
 
 7. ADEQUAÇÃO DO AUXÍLIO COMO INSTRUMENTO POLÍTICO
 
-7.1. Queira explicar por que razão outras medidas que causem menos distorções que os auxílios estatais (por exemplo, medidas administrativas, medidas regulamentares, instrumentos baseados no mercado, empréstimos, medidas fiscais, etc.) não são suficientes para atingir o ou os objetivos da medida de auxílio e corrigir a deficiência de mercado identificada ([^249^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0285)).
+7.1. Queira explicar por que razão outras medidas que causem menos distorções que os auxílios estatais (por exemplo, medidas administrativas, medidas regulamentares, instrumentos baseados no mercado, empréstimos, medidas fiscais, etc.) não são suficientes para atingir o ou os objetivos da medida de auxílio e corrigir a deficiência de mercado identificada ([^249^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0285)).
 
-7.2. Mudança radical ([^250^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0286)).
+7.2. Mudança radical ([^250^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0286)).
 
 (a) Para medidas de auxílio relativas a redes de acesso fixas, queira fornecer as seguintes informações:
 
-(i) Se a intervenção estatal disser respeito a zonas brancas ou cinzentas, queira indicar se as redes subvencionadas, triplicam, pelo menos, a velocidade de descarregamento proporcionada pela rede ou redes existentes, e representam um investimento significativo em novas infraestruturas que trazem novas capacidades significativas para o mercado (por exemplo, em termos de disponibilidade, capacidade, velocidade e concorrência) ([^251^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0287)).
+(i) Se a intervenção estatal disser respeito a zonas brancas ou cinzentas, queira indicar se as redes subvencionadas, triplicam, pelo menos, a velocidade de descarregamento proporcionada pela rede ou redes existentes, e representam um investimento significativo em novas infraestruturas que trazem novas capacidades significativas para o mercado (por exemplo, em termos de disponibilidade, capacidade, velocidade e concorrência) ([^251^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0287)).
 
-(ii) Se a intervenção estatal disser respeito a zonas mistas (ou seja, brancas e cinzentas), queira indicar as razões pelas quais não se justifica dissociar as zonas brancas e cinzentas ([^252^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0288)).
+(ii) Se a intervenção estatal disser respeito a zonas mistas (ou seja, brancas e cinzentas), queira indicar as razões pelas quais não se justifica dissociar as zonas brancas e cinzentas ([^252^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0288)).
 
-— De acordo com os resultados de uma consulta pública, a sobreposição das zonas cinzentas ([^254^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0290)) não cria distorções indevidas da concorrência.
+— De acordo com os resultados de uma consulta pública, a sobreposição das zonas cinzentas ([^254^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0290)) não cria distorções indevidas da concorrência.
 
 — A sobreposição está limitada a um máximo de 10 % de todas as instalações na zona-alvo.
 
 — As redes subvencionadas triplicam, pelo menos, a velocidade de descarregamento proporcionada pela rede ou redes já existentes na parte branca da zona mista, e prestam serviços substancialmente melhores do que os disponíveis na parte cinzenta da zona mista.
 
-(iii) Se a intervenção estatal disser respeito a zonas negras, queira confirmar que as redes subvencionadas preenchem cumulativamente as seguintes condições ([^255^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0291)):
+(iii) Se a intervenção estatal disser respeito a zonas negras, queira confirmar que as redes subvencionadas preenchem cumulativamente as seguintes condições ([^255^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0291)):
 
 — Triplicam, pelo menos, a velocidade de descarregamento proporcionada pelas redes existentes.
 
@@ -2528,175 +2528,175 @@ Indicar outras informações consideradas relevantes para a avaliação da(s) me
 
 — Representam um investimento significativo em novas infraestruturas que trazem novas capacidades significativas para o mercado (por exemplo, em termos de disponibilidade, capacidade, velocidade e concorrência).
 
-(b) Para medidas de auxílio relativas a redes de acesso móveis, queira explicar se, e de que forma, a medida de auxílio assegurará uma melhoria da disponibilidade, capacidade, velocidade e concorrência dos serviços móveis, que possa promover a adoção de novos serviços inovadores ([^256^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0292)).
+(b) Para medidas de auxílio relativas a redes de acesso móveis, queira explicar se, e de que forma, a medida de auxílio assegurará uma melhoria da disponibilidade, capacidade, velocidade e concorrência dos serviços móveis, que possa promover a adoção de novos serviços inovadores ([^256^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0292)).
 
-(c) Para medidas de auxílio relativas a redes intermédias, queira explicar se, e de que forma, em resultado da intervenção estatal, as redes subvencionadas representam um investimento significativo em infraestruturas intermédias e apoiam adequadamente as necessidades crescentes das redes de acesso fixas e/ou móveis ([^257^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0293)).
+(c) Para medidas de auxílio relativas a redes intermédias, queira explicar se, e de que forma, em resultado da intervenção estatal, as redes subvencionadas representam um investimento significativo em infraestruturas intermédias e apoiam adequadamente as necessidades crescentes das redes de acesso fixas e/ou móveis ([^257^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0293)).
 
 8. PROPORCIONALIDADE DO AUXÍLIO
 
 8.1. Procedimento de seleção concorrencial.
 
-(a) Queira indicar se o auxílio é concedido com base num procedimento de seleção concorrencial aberto, transparente e não discriminatório, em conformidade com os princípios da contratação pública ([^258^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0294)).
+(a) Queira indicar se o auxílio é concedido com base num procedimento de seleção concorrencial aberto, transparente e não discriminatório, em conformidade com os princípios da contratação pública ([^258^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0294)).
 
 (b) Em caso afirmativo:
 
-(i) Queira explicar se, e de que forma, o procedimento de seleção concorrencial, tal como concebido, é capaz de promover a mais ampla participação possível ([^259^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0295)).
+(i) Queira explicar se, e de que forma, o procedimento de seleção concorrencial, tal como concebido, é capaz de promover a mais ampla participação possível ([^259^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0295)).
 
-(ii) Queira confirmar que, se o número de participantes no processo de seleção concorrencial ou o número de propostas elegíveis não for suficiente, a avaliação da proposta vencedora será confiada a um auditor independente (incluindo os cálculos de custos) ([^260^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0296)).
+(ii) Queira confirmar que, se o número de participantes no processo de seleção concorrencial ou o número de propostas elegíveis não for suficiente, a avaliação da proposta vencedora será confiada a um auditor independente (incluindo os cálculos de custos) ([^260^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0296)).
 
-(iii) Queira confirmar que será selecionada a proposta economicamente mais vantajosa ([^261^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0297)) e fornecer pormenores a este respeito.
+(iii) Queira confirmar que será selecionada a proposta economicamente mais vantajosa ([^261^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0297)) e fornecer pormenores a este respeito.
 
-(iv) Queira indicar os critérios de adjudicação objetivos, transparentes e não discriminatórios e especificar a ponderação relativa de cada critério ([^262^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0298)).
+(iv) Queira indicar os critérios de adjudicação objetivos, transparentes e não discriminatórios e especificar a ponderação relativa de cada critério ([^262^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0298)).
 
-(c) Em caso negativo, queira confirmar que a intervenção estatal é executada através de um modelo de investimento direto e apresentar uma justificação adequada da escolha da rede e da solução tecnológica adotada ([^263^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0299)).
+(c) Em caso negativo, queira confirmar que a intervenção estatal é executada através de um modelo de investimento direto e apresentar uma justificação adequada da escolha da rede e da solução tecnológica adotada ([^263^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0299)).
 
-(d) Queira confirmar que qualquer concessão ou outra atribuição a terceiros, por parte de uma autoridade pública ou entidade interna, para conceber, construir ou explorar a rede subvencionada é efetuada com base num procedimento de seleção concorrencial aberto, transparente e não discriminatório, em conformidade com os princípios da contratação pública, e com base na proposta economicamente mais vantajosa ([^264^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0300)). Queira fornecer pormenores a este respeito.
+(d) Queira confirmar que qualquer concessão ou outra atribuição a terceiros, por parte de uma autoridade pública ou entidade interna, para conceber, construir ou explorar a rede subvencionada é efetuada com base num procedimento de seleção concorrencial aberto, transparente e não discriminatório, em conformidade com os princípios da contratação pública, e com base na proposta economicamente mais vantajosa ([^264^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0300)). Queira fornecer pormenores a este respeito.
 
-8.2. Neutralidade tecnológica. Queira explicar se, e de que forma, a medida de auxílio cumpre o princípio da neutralidade tecnológica ([^265^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0301)).
+8.2. Neutralidade tecnológica. Queira explicar se, e de que forma, a medida de auxílio cumpre o princípio da neutralidade tecnológica ([^265^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0301)).
 
 8.3. Utilização de infraestruturas existentes. Queira fornecer as seguintes informações:
 
-(a) Se e, em caso afirmativo, de que forma, as empresas dispostas a participar num procedimento de seleção concorrencial são incentivadas a utilizar as infraestruturas existentes disponíveis para implantar as redes subvencionadas ([^266^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0302)).
+(a) Se e, em caso afirmativo, de que forma, as empresas dispostas a participar num procedimento de seleção concorrencial são incentivadas a utilizar as infraestruturas existentes disponíveis para implantar as redes subvencionadas ([^266^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0302)).
 
-(b) Se e, em caso afirmativo, de que forma, as empresas dispostas a participar num procedimento de seleção concorrencial são incentivadas a prestar informações pormenorizadas sobre as infraestruturas existentes de que são proprietárias ou que controlam na zona de intervenção prevista, em tempo útil para serem tidas em conta na preparação das propostas; queira especificar o tipo de informações solicitadas ([^267^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0303)).
+(b) Se e, em caso afirmativo, de que forma, as empresas dispostas a participar num procedimento de seleção concorrencial são incentivadas a prestar informações pormenorizadas sobre as infraestruturas existentes de que são proprietárias ou que controlam na zona de intervenção prevista, em tempo útil para serem tidas em conta na preparação das propostas; queira especificar o tipo de informações solicitadas ([^267^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0303)).
 
-(c) Se a prestação dessas informações constitui uma condição para a participação no procedimento de seleção ([^268^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0304)).
+(c) Se a prestação dessas informações constitui uma condição para a participação no procedimento de seleção ([^268^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0304)).
 
-(d) Se e, em caso afirmativo, de que forma, são disponibilizadas todas as informações disponíveis sobre as infraestruturas existentes que podem ser utilizadas para a implantação de redes de banda larga nas zonas de intervenção; queira especificar se foi criado um ponto de informação único em conformidade com o artigo 4.º, n.º 2, da Diretiva 2014/61/UE ([^269^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0305)).
+(d) Se e, em caso afirmativo, de que forma, são disponibilizadas todas as informações disponíveis sobre as infraestruturas existentes que podem ser utilizadas para a implantação de redes de banda larga nas zonas de intervenção; queira especificar se foi criado um ponto de informação único em conformidade com o artigo 4.º, n.º 2, da Diretiva 2014/61/UE ([^269^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0305)).
 
 8.4. Acesso grossista de terceiros às redes subvencionadas.
 
 (a) Informações gerais.
 
-(i) Queira confirmar que o acesso grossista será concedido tão cedo quanto possível antes do início da prestação dos serviços em causa e, se o operador da rede também pretender prestar serviços a retalho, pelo menos seis meses antes do lançamento destes últimos ([^270^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0306)).
+(i) Queira confirmar que o acesso grossista será concedido tão cedo quanto possível antes do início da prestação dos serviços em causa e, se o operador da rede também pretender prestar serviços a retalho, pelo menos seis meses antes do lançamento destes últimos ([^270^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0306)).
 
-(ii) Queira confirmar que as redes subvencionadas irão proporcionar um acesso em condições equitativas e não discriminatórias, especificando se tal implica a atualização e/ou o aumento da capacidade das infraestruturas existentes, se necessário, bem como a implantação de novas infraestruturas suficientes ([^271^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0307)). Queira fornecer pormenores a este respeito.
+(ii) Queira confirmar que as redes subvencionadas irão proporcionar um acesso em condições equitativas e não discriminatórias, especificando se tal implica a atualização e/ou o aumento da capacidade das infraestruturas existentes, se necessário, bem como a implantação de novas infraestruturas suficientes ([^271^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0307)). Queira fornecer pormenores a este respeito.
 
-(iii) Queira confirmar que os termos, as condições e os preços dos produtos de acesso grossista serão indicados nos documentos do procedimento de seleção concorrencial e publicados num sítio Web exaustivo, de nível nacional ou regional, acessível ao público em geral sem quaisquer restrições (especificando o endereço Web pertinente) ([^272^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0308)).
+(iii) Queira confirmar que os termos, as condições e os preços dos produtos de acesso grossista serão indicados nos documentos do procedimento de seleção concorrencial e publicados num sítio Web exaustivo, de nível nacional ou regional, acessível ao público em geral sem quaisquer restrições (especificando o endereço Web pertinente) ([^272^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0308)).
 
-(iv) Queira confirmar que também será concedido acesso grossista a partes da rede que não tenham sido financiadas pelo Estado ou que possam não ter sido implantadas pelo beneficiário do auxílio, se tal for necessário para tornar o acesso grossista eficaz e permitir que os requerentes de acesso prestem os seus serviços ([^273^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0309)).
+(iv) Queira confirmar que também será concedido acesso grossista a partes da rede que não tenham sido financiadas pelo Estado ou que possam não ter sido implantadas pelo beneficiário do auxílio, se tal for necessário para tornar o acesso grossista eficaz e permitir que os requerentes de acesso prestem os seus serviços ([^273^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0309)).
 
 (b) Termos e condições aplicáveis ao acesso grossista.
 
 (i) Queira indicar durante quantos anos será concedido acesso grossista efetivo a:
 
-□ Produtos ativos [com exceção do acesso desagregado virtual (VULA)] ([^274^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0310)): …
+□ Produtos ativos [com exceção do acesso desagregado virtual (VULA)] ([^274^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0310)): …
 
-□ VULA ([^275^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0311)) …
+□ VULA ([^275^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0311)) …
 
-□ Novas infraestruturas ([^276^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0312)) …
+□ Novas infraestruturas ([^276^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0312)) …
 
-(ii) Queira confirmar que, se um auxílio estatal for concedido a uma nova infraestrutura, a dimensão desta será suficientemente grande para satisfazer a procura atual e futura dos requerentes de acesso ([^277^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0313)).
+(ii) Queira confirmar que, se um auxílio estatal for concedido a uma nova infraestrutura, a dimensão desta será suficientemente grande para satisfazer a procura atual e futura dos requerentes de acesso ([^277^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0313)).
 
 (iii) Queira explicar de que forma a nova infraestrutura permitirá satisfazer a procura atual e futura dos requerentes de acesso (por exemplo, dimensão das condutas, número de fibras, etc.).
 
-(iv) Queira confirmar que são aplicadas as mesmas condições de acesso a toda a rede subvencionada, incluindo as partes da rede em que tenham sido utilizadas infraestruturas existentes ([^278^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0314)).
+(iv) Queira confirmar que são aplicadas as mesmas condições de acesso a toda a rede subvencionada, incluindo as partes da rede em que tenham sido utilizadas infraestruturas existentes ([^278^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0314)).
 
-(v) Queira confirmar que as obrigações respeitantes ao acesso serão aplicadas independentemente de qualquer alteração da propriedade, da gestão ou da exploração da rede subvencionada ([^279^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0315)).
+(v) Queira confirmar que as obrigações respeitantes ao acesso serão aplicadas independentemente de qualquer alteração da propriedade, da gestão ou da exploração da rede subvencionada ([^279^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0315)).
 
-(vi) Queira explicar se o beneficiário do auxílio e/ou os requerentes de acesso ligados ao beneficiário do auxílio estão autorizados a estender as suas redes a zonas adjacentes, fora da zona-alvo, utilizando os seus próprios recursos ([^280^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0316)).
+(vi) Queira explicar se o beneficiário do auxílio e/ou os requerentes de acesso ligados ao beneficiário do auxílio estão autorizados a estender as suas redes a zonas adjacentes, fora da zona-alvo, utilizando os seus próprios recursos ([^280^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0316)).
 
-— Na consulta pública, foi indicado que eram permitidas extensões privadas numa fase posterior e foram prestadas informações úteis sobre a potencial cobertura dessas extensões ([^281^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0317)).
+— Na consulta pública, foi indicado que eram permitidas extensões privadas numa fase posterior e foram prestadas informações úteis sobre a potencial cobertura dessas extensões ([^281^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0317)).
 
-— Os resultados da consulta pública não demonstram a existência de riscos de distorções significativas da concorrência ([^282^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0318)).
+— Os resultados da consulta pública não demonstram a existência de riscos de distorções significativas da concorrência ([^282^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0318)).
 
-— Queira confirmar que, caso se verifique uma das seguintes situações, as extensões a zonas adjacentes só podem ser efetuadas dois anos após a entrada em funcionamento da rede subvencionada ([^283^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0319)):
+— Queira confirmar que, caso se verifique uma das seguintes situações, as extensões a zonas adjacentes só podem ser efetuadas dois anos após a entrada em funcionamento da rede subvencionada ([^283^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0319)):
 
 — na consulta pública, os interessados demonstram que a extensão prevista corre o risco de entrar numa zona adjacente que já é servida por, pelo menos, duas redes independentes que fornecem velocidades comparáveis às da rede financiada pelo Estado; ou
 
-— existe, pelo menos, uma rede na zona adjacente que fornece velocidades comparáveis às da rede subvencionada e que entrou em funcionamento menos de cinco anos antes da entrada em funcionamento da rede subvencionada ([^284^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0320)).
+— existe, pelo menos, uma rede na zona adjacente que fornece velocidades comparáveis às da rede subvencionada e que entrou em funcionamento menos de cinco anos antes da entrada em funcionamento da rede subvencionada ([^284^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0320)).
 
 (c) Produtos de acesso grossista.
 
-(i) Redes de acesso fixas implantadas em zonas brancas. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, o acesso em fluxo contínuo de dados, o acesso à fibra escura e o acesso à infraestrutura (incluindo armários de rua, postes, mastros, torres e condutas) ([^285^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0321)) e, além disso, pelo menos, ou a desagregação física ou o VULA ([^286^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0322)).
+(i) Redes de acesso fixas implantadas em zonas brancas. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, o acesso em fluxo contínuo de dados, o acesso à fibra escura e o acesso à infraestrutura (incluindo armários de rua, postes, mastros, torres e condutas) ([^285^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0321)) e, além disso, pelo menos, ou a desagregação física ou o VULA ([^286^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0322)).
 
-(ii) Redes de acesso fixas implantadas em zonas cinzentas e negras. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, o acesso em fluxo contínuo de dados, o acesso à fibra escura e o acesso à infraestrutura (incluindo armários de rua, postes, mastros, torres e condutas) e, além disso, a desagregação física ([^287^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0323)). Se as autoridades portuguesas pretenderem conceder uma derrogação à obrigação de assegurar a desagregação física, queira apresentar justificações pertinentes, demonstrar que a derrogação não é suscetível de distorcer indevidamente a concorrência e indicar as observações recebidas a este respeito no âmbito da consulta pública (especificando a forma como foram tratadas) ([^288^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0324)).
+(ii) Redes de acesso fixas implantadas em zonas cinzentas e negras. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, o acesso em fluxo contínuo de dados, o acesso à fibra escura e o acesso à infraestrutura (incluindo armários de rua, postes, mastros, torres e condutas) e, além disso, a desagregação física ([^287^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0323)). Se as autoridades portuguesas pretenderem conceder uma derrogação à obrigação de assegurar a desagregação física, queira apresentar justificações pertinentes, demonstrar que a derrogação não é suscetível de distorcer indevidamente a concorrência e indicar as observações recebidas a este respeito no âmbito da consulta pública (especificando a forma como foram tratadas) ([^288^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0324)).
 
-(iii) Redes de acesso móveis. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, a itinerância ([^289^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0325)) e o acesso a postes, mastros, torres e condutas. Além disso, queira confirmar que a rede subvencionada terá de fornecer os produtos de acesso necessários para explorar as características mais avançadas [por exemplo, as redes de acesso multioperador (MORAN), as redes principais multioperador (MOCN), e a divisão da rede ([^290^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0326))] das redes móveis, como a 5G e as futuras gerações de redes móveis, assim que estejam disponíveis ([^291^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0327)).
+(iii) Redes de acesso móveis. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, a itinerância ([^289^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0325)) e o acesso a postes, mastros, torres e condutas. Além disso, queira confirmar que a rede subvencionada terá de fornecer os produtos de acesso necessários para explorar as características mais avançadas [por exemplo, as redes de acesso multioperador (MORAN), as redes principais multioperador (MOCN), e a divisão da rede ([^290^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0326))] das redes móveis, como a 5G e as futuras gerações de redes móveis, assim que estejam disponíveis ([^291^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0327)).
 
-(iv) Redes intermédias. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, um serviço ativo e o acesso a postes, mastros, torres, condutas e fibra escura ([^292^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0328)). Além disso, queira confirmar que a medida de auxílio prevê a implantação de capacidade suficiente para novas infraestruturas, a fim de garantir o acesso efetivo em condições justas e não discriminatórias ([^293^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0329)).
+(iv) Redes intermédias. Queira enumerar os produtos de acesso grossista que a rede subvencionada deve proporcionar, tendo em conta que deve proporcionar, pelo menos, um serviço ativo e o acesso a postes, mastros, torres, condutas e fibra escura ([^292^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0328)). Além disso, queira confirmar que a medida de auxílio prevê a implantação de capacidade suficiente para novas infraestruturas, a fim de garantir o acesso efetivo em condições justas e não discriminatórias ([^293^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0329)).
 
 (v) Acesso grossista com base numa procura razoável. Caso as autoridades portuguesas tencionem limitar o fornecimento de determinados produtos de acesso grossista a casos de procura razoável por parte de um requerente de acesso, queira:
 
-— apresentar dados e argumentos bem fundamentados, objetivos e verificáveis (incluindo cálculos dos custos) que comprovem que o fornecimento desses produtos resultaria num aumento desproporcionado dos custos de investimento sem proporcionar benefícios significativos em termos de aumento da concorrência ([^294^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0330)).
+— apresentar dados e argumentos bem fundamentados, objetivos e verificáveis (incluindo cálculos dos custos) que comprovem que o fornecimento desses produtos resultaria num aumento desproporcionado dos custos de investimento sem proporcionar benefícios significativos em termos de aumento da concorrência ([^294^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0330)).
 
-— confirmar que a procura por parte do requerente de acesso é considerada razoável se o requerente de acesso apresentar um plano de negócios que justifique o desenvolvimento do produto na rede subvencionada e se não houver outra empresa na mesma zona geográfica que forneça um produto de acesso comparável a preços equivalentes aos das zonas mais densamente povoadas ([^295^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0331)).
+— confirmar que a procura por parte do requerente de acesso é considerada razoável se o requerente de acesso apresentar um plano de negócios que justifique o desenvolvimento do produto na rede subvencionada e se não houver outra empresa na mesma zona geográfica que forneça um produto de acesso comparável a preços equivalentes aos das zonas mais densamente povoadas ([^295^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0331)).
 
-— confirmar que, se um pedido de acesso for considerado razoável, o custo adicional da satisfação desse pedido deve ser suportado pelo beneficiário do auxílio ([^296^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0332)).
+— confirmar que, se um pedido de acesso for considerado razoável, o custo adicional da satisfação desse pedido deve ser suportado pelo beneficiário do auxílio ([^296^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0332)).
 
 (d) Fixação dos preços do acesso grossista. Queira indicar em qual dos seguintes valores de referência e princípios de fixação de preços se baseia o preço de acesso grossista para cada produto:
 
-□ Preços grossistas médios publicados praticados noutras zonas comparáveis e mais competitivas do Estado-Membro ([^297^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0333)).
+□ Preços grossistas médios publicados praticados noutras zonas comparáveis e mais competitivas do Estado-Membro ([^297^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0333)).
 
-□ Preços regulados já fixados ou aprovados pela Autoridade Reguladora Nacional (ARN) para os mercados e serviços em causa ([^298^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0334)).
+□ Preços regulados já fixados ou aprovados pela Autoridade Reguladora Nacional (ARN) para os mercados e serviços em causa ([^298^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0334)).
 
-□ Orientação dos custos ou metodologia estabelecida em conformidade com o quadro regulamentar setorial ([^299^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0335)).
+□ Orientação dos custos ou metodologia estabelecida em conformidade com o quadro regulamentar setorial ([^299^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0335)).
 
 8.5. Reembolso (clawback). Queira indicar se será aplicado um mecanismo de reembolso à medida de auxílio:
 
-(a) Queira confirmar que o mecanismo de reembolso será aplicado durante o período de vida da rede subvencionada ([^301^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0337)).
+(a) Queira confirmar que o mecanismo de reembolso será aplicado durante o período de vida da rede subvencionada ([^301^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0337)).
 
-(b) Queira confirmar que as regras do mecanismo de reembolso são definidas de forma transparente e clara na documentação do procedimento de seleção concorrencial ([^302^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0338)). Queira fornecer pormenores a este respeito.
+(b) Queira confirmar que as regras do mecanismo de reembolso são definidas de forma transparente e clara na documentação do procedimento de seleção concorrencial ([^302^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0338)). Queira fornecer pormenores a este respeito.
 
-(c) Queira explicar de que forma a conceção do mecanismo de reembolso terá em conta e equilibrará dois objetivos, a saber, a recuperação, pelo Estado-Membro, dos montantes que excedem um lucro razoável e a salvaguarda dos incentivos para que as empresas participem num procedimento de seleção concorrencial e procurem obter uma melhor relação custos-benefícios (ganhos de eficiência) na implantação da rede ([^303^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0339)). A este respeito, queira especificar os critérios adotados para incentivar ganhos de eficiência.
+(c) Queira explicar de que forma a conceção do mecanismo de reembolso terá em conta e equilibrará dois objetivos, a saber, a recuperação, pelo Estado-Membro, dos montantes que excedem um lucro razoável e a salvaguarda dos incentivos para que as empresas participem num procedimento de seleção concorrencial e procurem obter uma melhor relação custos-benefícios (ganhos de eficiência) na implantação da rede ([^303^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0339)). A este respeito, queira especificar os critérios adotados para incentivar ganhos de eficiência.
 
-(d) Queira indicar o montante máximo de incentivo (em percentagem do lucro razoável permitido ([^304^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0340))). Além disso, queira especificar o conceito de lucro razoável aplicado para efeitos do mecanismo de reembolso ([^305^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0341)).
+(d) Queira indicar o montante máximo de incentivo (em percentagem do lucro razoável permitido ([^304^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0340))). Além disso, queira especificar o conceito de lucro razoável aplicado para efeitos do mecanismo de reembolso ([^305^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0341)).
 
-(e) Queira confirmar que qualquer lucro adicional igual ou inferior ao lucro razoável acrescido do montante do incentivo não será recuperado pelo Estado-Membro, ao passo que qualquer lucro que exceda esse limiar será repartido entre o beneficiário do auxílio e o Estado-Membro, com base na intensidade do auxílio decorrente do resultado do procedimento de seleção concorrencial ([^306^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0342)). Queira fornecer pormenores a este respeito.
+(e) Queira confirmar que qualquer lucro adicional igual ou inferior ao lucro razoável acrescido do montante do incentivo não será recuperado pelo Estado-Membro, ao passo que qualquer lucro que exceda esse limiar será repartido entre o beneficiário do auxílio e o Estado-Membro, com base na intensidade do auxílio decorrente do resultado do procedimento de seleção concorrencial ([^306^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0342)). Queira fornecer pormenores a este respeito.
 
-(f) Queira confirmar que o mecanismo de reembolso tem igualmente em conta os lucros obtidos com outras transações relativas à rede subvencionada ([^307^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0343)).
+(f) Queira confirmar que o mecanismo de reembolso tem igualmente em conta os lucros obtidos com outras transações relativas à rede subvencionada ([^307^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0343)).
 
-8.6. Separação contabilística. Queira confirmar que o beneficiário do auxílio tem de assegurar a separação contabilística, de forma a que os custos da implantação e funcionamento e as receitas da exploração da rede subvencionada estejam claramente identificados ([^308^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0344)).
+8.6. Separação contabilística. Queira confirmar que o beneficiário do auxílio tem de assegurar a separação contabilística, de forma a que os custos da implantação e funcionamento e as receitas da exploração da rede subvencionada estejam claramente identificados ([^308^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0344)).
 
 9. PAPEL DAS AUTORIDADES NACIONAIS
 
-9.1. Queira explicar o papel desempenhado pela ARN na conceção, execução e acompanhamento da medida de auxílio ([^309^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0345)). Queira, nomeadamente, esclarecer se participou em:
+9.1. Queira explicar o papel desempenhado pela ARN na conceção, execução e acompanhamento da medida de auxílio ([^309^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0345)). Queira, nomeadamente, esclarecer se participou em:
 
-□ Exercício de mapeamento ([^310^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0346)). Em caso afirmativo, queira especificar: …
+□ Exercício de mapeamento ([^310^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0346)). Em caso afirmativo, queira especificar: …
 
-□ Apreciação de planos de investimento privado ([^311^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0347)). Em caso afirmativo, queira especificar: …
+□ Apreciação de planos de investimento privado ([^311^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0347)). Em caso afirmativo, queira especificar: …
 
-□ Consulta pública ([^312^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0348)). Em caso afirmativo, queira especificar: …
+□ Consulta pública ([^312^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0348)). Em caso afirmativo, queira especificar: …
 
-□ Avaliação do cumprimento dos requisitos da mudança radical ([^313^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0349)). Em caso afirmativo, queira especificar: …
+□ Avaliação do cumprimento dos requisitos da mudança radical ([^313^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0349)). Em caso afirmativo, queira especificar: …
 
-□ Definição de produtos, condições e preços do acesso grossista ([^314^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0350)). Em caso afirmativo, queira especificar: …
+□ Definição de produtos, condições e preços do acesso grossista ([^314^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0350)). Em caso afirmativo, queira especificar: …
 
-□ Resolução de litígios relacionados com o acesso grossista ([^315^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0351)). Em caso afirmativo, queira especificar: …
+□ Resolução de litígios relacionados com o acesso grossista ([^315^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0351)). Em caso afirmativo, queira especificar: …
 
-□ Infraestruturas existentes sujeitas a regulamentação *ex ante* ([^316^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0352)). Em caso afirmativo, queira especificar: …
+□ Infraestruturas existentes sujeitas a regulamentação *ex ante* ([^316^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0352)). Em caso afirmativo, queira especificar: …
 
 □ Definição do mecanismo de reembolso. Em caso afirmativo, queira especificar: …
 
-9.2. Queira apresentar o parecer da ARN sobre a medida de auxílio ([^317^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0353)) (se este estiver disponível).
+9.2. Queira apresentar o parecer da ARN sobre a medida de auxílio ([^317^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0353)) (se este estiver disponível).
 
-9.3. Queira indicar se a ARN emitiu orientações sobre, entre outros, a realização de análises de mercado, a definição dos produtos de acesso grossista e a fixação dos preços. Se for esse o caso, queira indicar o conteúdo das orientações e esclarecer se estas têm em conta o quadro regulamentar pertinente e as recomendações emitidas pela Comissão ([^318^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0354)).
+9.3. Queira indicar se a ARN emitiu orientações sobre, entre outros, a realização de análises de mercado, a definição dos produtos de acesso grossista e a fixação dos preços. Se for esse o caso, queira indicar o conteúdo das orientações e esclarecer se estas têm em conta o quadro regulamentar pertinente e as recomendações emitidas pela Comissão ([^318^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0354)).
 
-9.4. Queira apresentar o parecer da Autoridade Nacional da Concorrência sobre a medida de auxílio ([^319^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0355)) (se este estiver disponível).
+9.4. Queira apresentar o parecer da Autoridade Nacional da Concorrência sobre a medida de auxílio ([^319^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0355)) (se este estiver disponível).
 
-9.5. Queira indicar se os serviços de competências de banda larga participaram na conceção da medida de auxílio ([^320^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0356)).
+9.5. Queira indicar se os serviços de competências de banda larga participaram na conceção da medida de auxílio ([^320^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0356)).
 
 10. TRANSPARÊNCIA, APRESENTAÇÃO DE RELATÓRIOS E CONTROLO DO AUXÍLIO
 
 10.1. Transparência.
 
-(a) Queira confirmar que as autoridades portuguesas publicarão i) o texto integral da decisão que aprova a medida de auxílio e das disposições que lhe dão execução (ou uma ligação para esse texto) e ii) informações sobre cada concessão de auxílio individual superior a 100 000 EUR, em conformidade com o anexo II ([^321^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0357)) (no prazo de seis meses a contar da data de concessão do auxílio ou, no caso de auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida) ([^322^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0358)).
+(a) Queira confirmar que as autoridades portuguesas publicarão i) o texto integral da decisão que aprova a medida de auxílio e das disposições que lhe dão execução (ou uma ligação para esse texto) e ii) informações sobre cada concessão de auxílio individual superior a 100 000 EUR, em conformidade com o anexo II ([^321^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0357)) (no prazo de seis meses a contar da data de concessão do auxílio ou, no caso de auxílios sob a forma de benefícios fiscais, no prazo de um ano a contar da data em que a declaração fiscal é devida) ([^322^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0358)).
 
-□ No Módulo de Transparência dos Auxílios Estatais da Comissão ([^323^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0359)).
+□ No Módulo de Transparência dos Auxílios Estatais da Comissão ([^323^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0359)).
 
-□ Num sítio Web exaustivo dedicado aos auxílios estatais (queira fornecer o endereço Web correspondente). Neste caso, queira especificar se se trata de um sítio Web nacional ou regional ([^324^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0360)) e se permite um acesso fácil às informações registadas nesse sítio Web (ou seja, o público em geral deve poder aceder ao sítio Web sem restrições) ([^325^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0361)).
+□ Num sítio Web exaustivo dedicado aos auxílios estatais (queira fornecer o endereço Web correspondente). Neste caso, queira especificar se se trata de um sítio Web nacional ou regional ([^324^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0360)) e se permite um acesso fácil às informações registadas nesse sítio Web (ou seja, o público em geral deve poder aceder ao sítio Web sem restrições) ([^325^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0361)).
 
 (b) Queira confirmar que as informações referidas no ponto 10.1 estarão disponíveis durante, pelo menos, 10 anos a contar da data de concessão do auxílio, serão publicadas numa folha de cálculo de formato não proprietário que permita que os dados sejam eficazmente pesquisados, extraídos, descarregados e facilmente publicados na Internet (por exemplo, em formato CSV ou XML).
 
-(c) Queira confirmar que, no caso de auxílios ilegais mas posteriormente considerados compatíveis, as informações pertinentes serão publicadas num sítio Web sobre auxílios estatais (especificando o endereço Web correspondente) no prazo de seis meses a contar da data da decisão da Comissão que declara o auxílio compatível ([^326^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0362)).
+(c) Queira confirmar que, no caso de auxílios ilegais mas posteriormente considerados compatíveis, as informações pertinentes serão publicadas num sítio Web sobre auxílios estatais (especificando o endereço Web correspondente) no prazo de seis meses a contar da data da decisão da Comissão que declara o auxílio compatível ([^326^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0362)).
 
-10.2. Apresentação de relatórios. Queira confirmar que as autoridades portuguesas apresentarão à Comissão i) relatórios anuais relativos a cada medida aprovada ao abrigo das Orientações relativas à banda larga e ii) de dois em dois anos, um relatório com as principais informações sobre as medidas de auxílio aprovadas ao abrigo das Orientações relativas à banda larga, em conformidade com o anexo III dessas Orientações ([^327^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0363)).
+10.2. Apresentação de relatórios. Queira confirmar que as autoridades portuguesas apresentarão à Comissão i) relatórios anuais relativos a cada medida aprovada ao abrigo das Orientações relativas à banda larga e ii) de dois em dois anos, um relatório com as principais informações sobre as medidas de auxílio aprovadas ao abrigo das Orientações relativas à banda larga, em conformidade com o anexo III dessas Orientações ([^327^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0363)).
 
-10.3. Controlo. Queira confirmar que as autoridades portuguesas conservarão – durante 10 anos a contar da data de concessão do auxílio – registos pormenorizados de todas as medidas de auxílio, que contenham todas as informações necessárias para verificar se são cumpridas todas as condições de compatibilidade estabelecidas nas Orientações relativas à banda larga, e que se comprometem a apresentá-los à Comissão, a pedido desta ([^328^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0364)).
+10.3. Controlo. Queira confirmar que as autoridades portuguesas conservarão – durante 10 anos a contar da data de concessão do auxílio – registos pormenorizados de todas as medidas de auxílio, que contenham todas as informações necessárias para verificar se são cumpridas todas as condições de compatibilidade estabelecidas nas Orientações relativas à banda larga, e que se comprometem a apresentá-los à Comissão, a pedido desta ([^328^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0364)).
 
 11. EFEITOS NEGATIVOS SOBRE A CONCORRÊNCIA E AS TROCAS COMERCIAIS
 
-11.1. Queira explicar os potenciais efeitos negativos da medida de auxílio sobre a concorrência e as trocas comerciais (por exemplo, a possibilidade de causar a evicção de investimentos privados ([^329^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0365)) ou o reforço de uma posição dominante) e indicar que elementos da medida, tal como concebida, podem minimizar esses riscos ([^330^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0366)).
+11.1. Queira explicar os potenciais efeitos negativos da medida de auxílio sobre a concorrência e as trocas comerciais (por exemplo, a possibilidade de causar a evicção de investimentos privados ([^329^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0365)) ou o reforço de uma posição dominante) e indicar que elementos da medida, tal como concebida, podem minimizar esses riscos ([^330^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0366)).
 
 Ficha de informações complementares relativa aos auxílios estatais concedidos ao abrigo das orientações relativas a auxílios estatais à proteção do clima e do ambiente e à energia 2022 («CEEAG») no que respeita às medidas abrangidas pela secção 4.1 das CEEAG.
 
@@ -2714,7 +2714,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílio.
 
-2.2. Queira indicar a duração do regime. ([^331^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0367))
+2.2. Queira indicar a duração do regime. ([^331^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0367))
 
 3. **Beneficiário(s)**
 
@@ -2728,7 +2728,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. **Orçamento e financiamento da(s) medida(s).**
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^332^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0368))
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^332^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0368))
 
 5.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -2764,13 +2764,13 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 11. Só se pode considerar que um auxílio facilita uma atividade económica se tiver um efeito de incentivo. A fim de apreciar a conformidade com o n.º 26 das CEEAG, queira explicar de que forma a(s) medida(s) «induz[em] o beneficiário a alterar o seu comportamento ou a participar numa atividade económica suplementar ou numa atividade económica mais respeitadora do ambiente, na qual não participaria sem os auxílios ou participaria de maneira limitada ou diferente».
 
-12. Nos termos do n.º 28 das CEEAG, queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio ([^333^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0369)). Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
+12. Nos termos do n.º 28 das CEEAG, queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio ([^333^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0369)). Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
 
 13. Queira explicar sucintamente a fundamentação da escolha do ou dos cenários contrafactuais prováveis, tendo em conta as diferentes categorias de beneficiários propostas, se aplicável.
 
 (a) Se o auxílio for concedido sem recurso a um procedimento de concurso competitivo, queira justificar a alteração do comportamento, se for caso disso, por cada categoria de beneficiários, com base no respetivo projeto de referência, nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante, em consonância com a quantificação a fornecer em resposta à pergunta 21 *infra*.
 
-(b) Se o auxílio for concedido com base num procedimento de concurso competitivo, queira justificar a alteração do comportamento (se for caso disso, por cada categoria de beneficiários/projeto de referência) utilizando os mesmos elementos de prova exigidos na alínea a) *supra*, ou, em alternativa, fornecer elementos de prova pertinentes baseados noutros elementos quantitativos ou qualitativos, nomeadamente estudos de mercado, planos de investidores, relatórios financeiros, planos de atividades internos de empresas, pareceres de peritos e informações sobre projetos comparáveis noutras regiões, incluindo propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^334^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0370)).
+(b) Se o auxílio for concedido com base num procedimento de concurso competitivo, queira justificar a alteração do comportamento (se for caso disso, por cada categoria de beneficiários/projeto de referência) utilizando os mesmos elementos de prova exigidos na alínea a) *supra*, ou, em alternativa, fornecer elementos de prova pertinentes baseados noutros elementos quantitativos ou qualitativos, nomeadamente estudos de mercado, planos de investidores, relatórios financeiros, planos de atividades internos de empresas, pareceres de peritos e informações sobre projetos comparáveis noutras regiões, incluindo propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^334^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0370)).
 
 14. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica.
 
@@ -2782,7 +2782,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 16. A fim de demonstrar a conformidade com o n.º 30 das CEEAG, queira confirmar que o pedido de auxílio inclui, pelo menos, o nome do proponente, uma descrição do projeto ou da atividade, incluindo a respetiva localização, e o montante do auxílio necessário para o executar.
 
-17. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^335^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0371)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
+17. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^335^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0371)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
 
 18. Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
@@ -2800,7 +2800,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1.1.1. Regimes sem concurso competitivo ou notificações de auxílios *ad hoc*
 
-21. Nos termos do n.º 51 das CEEAG, os sobrecustos líquidos típicos podem ser estimados através da diferença entre o VAL do cenário factual e do cenário contrafactual no decurso do tempo de vida do projeto ou por projeto de referência, se for o caso. Para realizar esta análise, queira apresentar uma quantificação, no cenário factual e num cenário contrafactual realista ([^336^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0372)) identificados em resposta à pergunta 12 *supra*, de todos os custos e receitas principais e do custo médio ponderado do capital (CMPC) dos beneficiários (ou projetos de referência) para atualizar os fluxos de caixa futuros, bem como do valor atual líquido (VAL) dos cenários factual e contrafactual, no decurso do tempo de vida do projeto ou do projeto de referência.
+21. Nos termos do n.º 51 das CEEAG, os sobrecustos líquidos típicos podem ser estimados através da diferença entre o VAL do cenário factual e do cenário contrafactual no decurso do tempo de vida do projeto ou por projeto de referência, se for o caso. Para realizar esta análise, queira apresentar uma quantificação, no cenário factual e num cenário contrafactual realista ([^336^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0372)) identificados em resposta à pergunta 12 *supra*, de todos os custos e receitas principais e do custo médio ponderado do capital (CMPC) dos beneficiários (ou projetos de referência) para atualizar os fluxos de caixa futuros, bem como do valor atual líquido (VAL) dos cenários factual e contrafactual, no decurso do tempo de vida do projeto ou do projeto de referência.
 
 (a) Queira fornecer estas informações num anexo ao presente formulário de notificação (utilizando um ficheiro Excel com todas as fórmulas visíveis).
 
@@ -2950,7 +2950,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 52. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos do n.º 51 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-53. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^337^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0373)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+53. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^337^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0373)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.8. *Transparência*
 
@@ -3022,7 +3022,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 65. Se a ou as medidas notificadas beneficiarem apenas um beneficiário ou um número particularmente limitado de beneficiários, a fim de verificar a conformidade com os n.^os^ 131 e 132 das CEEAG, queira, designadamente:
 
-(a) Fornecer a lista dos cinco maiores intervenientes no mercado nos setores em causa e o seu volume de negócios (em volume ou valor) em comparação com o volume de negócios total desses setores ([^338^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0374)).
+(a) Fornecer a lista dos cinco maiores intervenientes no mercado nos setores em causa e o seu volume de negócios (em volume ou valor) em comparação com o volume de negócios total desses setores ([^338^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0374)).
 
 (b) Indicar os motivos pelos quais os Estados-Membros consideram que a ou as medidas notificadas não reforçariam ou não manteriam o poder de mercado do(s) beneficiário(s), não desincentivariam a expansão dos concorrentes existentes, não induziriam) a sua saída do mercado ou não desencorajariam a entrada de novos concorrentes no mercado.
 
@@ -3030,7 +3030,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 *Para fornecer as informações da presente secção, queira consultar o n.º 76, alínea a), o n.º 131 e a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-66. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^339^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0375)).
+66. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^339^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0375)).
 
 67. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -3078,7 +3078,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílio.
 
-2.2. Queira indicar a duração do regime ([^340^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0376)).
+2.2. Queira indicar a duração do regime ([^340^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0376)).
 
 3. **Beneficiário(s)**:
 
@@ -3092,7 +3092,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. **Orçamento e financiamento da(s) medida(s).**
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^341^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0377)).
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^341^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0377)).
 
 5.2. Se a ou as medidas forem financiadas através de uma imposição, queira esclarecer se:
 
@@ -3122,7 +3122,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (b) Queira explicar se a medida ou medidas de auxílio incluem igualmente os tipos de auxílio excluídos do âmbito de aplicação da secção 4.2 das CEEAG, ao abrigo do n.º 138 das mesmas. Em caso afirmativo, devem ser apresentados o ou os formulários de notificação adequados relativamente à ou às partes pertinentes da(s) medida(s).
 
-10. Queira indicar se os auxílios concedidos ao abrigo da(s) medida(s) dizem respeito à renovação de edifícios existentes, à instalação ou substituição de apenas um tipo de componentes de edifícios ([^342^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0378)) e/ou a investimentos em eficiência energética em edifícios novos, na aceção do n.º 139, alíneas a) a c), das CEEAG.
+10. Queira indicar se os auxílios concedidos ao abrigo da(s) medida(s) dizem respeito à renovação de edifícios existentes, à instalação ou substituição de apenas um tipo de componentes de edifícios ([^342^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0378)) e/ou a investimentos em eficiência energética em edifícios novos, na aceção do n.º 139, alíneas a) a c), das CEEAG.
 
 11. Queira demonstrar que os auxílios concedidos ao abrigo da(s) medida(s) de auxílio induzirão as melhorias do desempenho energético exigidas no n.º 139 [alíneas a) a c), consoante o caso] das CEEAG.
 
@@ -3134,15 +3134,15 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 14. Nos termos do n.º 28 das CEEAG:
 
-(a) Queira apresentar uma descrição abrangente do cenário factual que se prevê venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio ([^343^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0379)). Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
+(a) Queira apresentar uma descrição abrangente do cenário factual que se prevê venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio ([^343^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0379)). Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
 
 (b) Queira explicar sucintamente a fundamentação da escolha do ou dos cenários contrafactuais prováveis, tendo em conta as diferentes categorias de beneficiários propostas, se aplicável.
 
 (c) Queira quantificar os custos e as receitas do cenário factual e dos cenários contrafactuais e justificar a alteração do comportamento, se for caso disso, por cada categoria de beneficiários, com base:
 
-(i) no(s) respetivo(s) projeto(s) de referência ([^344^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0380)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante,
+(i) no(s) respetivo(s) projeto(s) de referência ([^344^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0380)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante,
 
-(ii) em elementos de prova quantitativos pertinentes, baseados em estudos de mercado (designadamente, estudos sobre os períodos de retorno do investimento previstos), planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo, se for o caso, propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^345^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0381)).
+(ii) em elementos de prova quantitativos pertinentes, baseados em estudos de mercado (designadamente, estudos sobre os períodos de retorno do investimento previstos), planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo, se for o caso, propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^345^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0381)).
 
 15. A fim de demonstrar a conformidade com os n.^os^ 29 e 31 das CEEAG:
 
@@ -3154,11 +3154,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 17. A fim de demonstrar a conformidade com os n.^os^ 32 e 142 das CEEAG:
 
-(a) Queira indicar se há normas da União ([^346^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0382)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
+(a) Queira indicar se há normas da União ([^346^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0382)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
 
 (b) Nos casos em que o direito da União imponha normas da União, queira confirmar e demonstrar que os auxílios têm um efeito de incentivo no investimento a realizar e terminar pelo menos 18 meses antes da entrada em vigor da norma.
 
-(c) Queira explicar se os projetos com um período de retorno do investimento ([^347^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0383)) inferior a cinco anos são elegíveis para efeito dos auxílios ao abrigo da(s) medida(s). Em caso afirmativo, queira, tal como previsto no n.º 142 das CEEAG, facultar elementos de prova para demonstrar que os auxílios são necessários para desencadear uma alteração do comportamento.
+(c) Queira explicar se os projetos com um período de retorno do investimento ([^347^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0383)) inferior a cinco anos são elegíveis para efeito dos auxílios ao abrigo da(s) medida(s). Em caso afirmativo, queira, tal como previsto no n.º 142 das CEEAG, facultar elementos de prova para demonstrar que os auxílios são necessários para desencadear uma alteração do comportamento.
 
 1.3. **Inexistência de violação de qualquer disposição pertinente do direito da União**
 
@@ -3226,7 +3226,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 35. Queira demonstrar que a aplicação de uma intensidade de auxílio mais elevada, determinada conforme se indica na pergunta 34, não resultaria num auxílio superior ao défice de financiamento.
 
-36. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^349^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0385)).
+36. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^349^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0385)).
 
 2.1.3.2. Proporcionalidade dos auxílios quando concedidos sob a forma de instrumentos financeiros
 
@@ -3248,7 +3248,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (i) Queira fornecer a lista dos critérios de seleção e especificar quais dos critérios estão ou não direta ou indiretamente relacionados com os principais objetivos da(s) medida(s). Queira incluir a respetiva ponderação.
 
-(ii) Queira explicar de que forma os critérios de seleção estabelecem uma ligação direta ou indireta entre o contributo para os principais objetivos da(s) medida(s) e o montante de auxílio requerido pelo proponente. Esta ligação pode expressar-se, por exemplo, em termos de auxílio por unidade de proteção do ambiente ([^350^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0386)) (n.º 50 e nota de rodapé 44 das CEEAG).
+(ii) Queira explicar de que forma os critérios de seleção estabelecem uma ligação direta ou indireta entre o contributo para os principais objetivos da(s) medida(s) e o montante de auxílio requerido pelo proponente. Esta ligação pode expressar-se, por exemplo, em termos de auxílio por unidade de proteção do ambiente ([^350^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0386)) (n.º 50 e nota de rodapé 44 das CEEAG).
 
 (iii) Caso existam outros critérios de seleção que não estejam direta ou indiretamente relacionados com os principais objetivos da(s) medida(s), queira fundamentar a abordagem proposta e explicar de que forma é adequada aos objetivos visados pela(s) medida(s). Queira confirmar igualmente que esses critérios não representam mais de 30 % da ponderação de todos os critérios de seleção (n.º 50 das CEEAG).
 
@@ -3272,7 +3272,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 41. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos da secção 4.2.4.2. das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-42. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^351^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0387)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+42. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^351^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0387)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.5. *Transparência*
 
@@ -3326,7 +3326,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 3. COMPARAÇÃO DOS EFEITOS POSITIVOS DOS AUXÍLIOS COM OS EFEITOS NEGATIVOS NA CONCORRÊNCIA E NAS TROCAS COMERCIAIS
 
-52. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da(s) medida(s) notificada(s) cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^352^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0388)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
+52. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da(s) medida(s) notificada(s) cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^352^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0388)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
 
 53. (No caso de um procedimento de concurso competitivo) Queira explicar se a ou as medidas notificadas integram características para facilitar a participação das PME em procedimentos de concurso competitivos. Em caso afirmativo, queira fornecer informações sobre essas características e justificar de que forma os efeitos positivos de assegurar a participação das PME na(s) medida(s) notificada(s) superam os eventuais efeitos de distorção.
 
@@ -3338,7 +3338,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 *Para fornecer as informações da presente secção, queira consultar a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-55. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou, em alternativa, juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^353^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0389)).
+55. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou, em alternativa, juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^353^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0389)).
 
 56. Se for apresentado um projeto de plano de avaliação:
 
@@ -3384,7 +3384,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílio.
 
-2.2. Queira indicar a duração do regime. ([^354^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0390))
+2.2. Queira indicar a duração do regime. ([^354^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0390))
 
 3. **Beneficiário(s)**
 
@@ -3398,7 +3398,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. **Orçamento e financiamento da(s) medida(s).**
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^355^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0391))
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^355^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0391))
 
 5.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -3432,7 +3432,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 12. Nos termos do n.º 28 das CEEAG:
 
-(a) Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^356^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0392)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias. Queira ter em consideração que o n.º 165 das CEEAG exige que o cenário contrafactual seja um investimento com a mesma capacidade, vida útil e, se for o caso, outras características técnicas pertinentes do investimento respeitador do ambiente. Queira ter em consideração que os n.^os^ 165 a 169 das CEEAG impõem requisitos alternativos adicionais para o cenário contrafactual:
+(a) Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^356^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0392)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias. Queira ter em consideração que o n.º 165 das CEEAG exige que o cenário contrafactual seja um investimento com a mesma capacidade, vida útil e, se for o caso, outras características técnicas pertinentes do investimento respeitador do ambiente. Queira ter em consideração que os n.^os^ 165 a 169 das CEEAG impõem requisitos alternativos adicionais para o cenário contrafactual:
 
 (i) Se o cenário contrafactual consistir na aquisição ou locação financeira de veículos ou equipamento móvel de serviços menos respeitadores do ambiente da mesma categoria e da mesma capacidade que o veículo com nível nulo de emissões ou não poluente, queira demonstrar que o veículo ou equipamento menos respeitador do ambiente, no mínimo, cumpre as normas da União, se for o caso.
 
@@ -3448,9 +3448,9 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (c) Queira quantificar os custos e as receitas do cenário factual e dos cenários contrafactuais do seguinte modo:
 
-(i) Se o auxílio for concedido sem recurso a um procedimento de concurso competitivo, queira justificar a alteração do comportamento, se for caso disso, para cada categoria de beneficiários, com base no respetivo projeto de referência ([^357^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0393)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante.
+(i) Se o auxílio for concedido sem recurso a um procedimento de concurso competitivo, queira justificar a alteração do comportamento, se for caso disso, para cada categoria de beneficiários, com base no respetivo projeto de referência ([^357^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0393)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante.
 
-(ii) Se o auxílio for concedido com base num procedimento de concurso competitivo, queira justificar a alteração do comportamento (se for caso disso, por cada categoria de beneficiários/projeto de referência) utilizando os mesmos elementos de prova exigidos na alínea c), subalínea i), *supra* ou, em alternativa, fornecer elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas para projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^358^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0394)).
+(ii) Se o auxílio for concedido com base num procedimento de concurso competitivo, queira justificar a alteração do comportamento (se for caso disso, por cada categoria de beneficiários/projeto de referência) utilizando os mesmos elementos de prova exigidos na alínea c), subalínea i), *supra* ou, em alternativa, fornecer elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas para projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^358^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0394)).
 
 13. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica.
 
@@ -3462,7 +3462,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 15. A fim de demonstrar a conformidade com o n.º 30 das CEEAG, queira confirmar que o pedido de auxílio inclui, pelo menos, o nome do proponente, uma descrição do projeto ou da atividade, incluindo a respetiva localização, e o montante do auxílio necessário para o executar.
 
-16. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^359^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0395)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
+16. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^359^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0395)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
 
 17. Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
@@ -3562,7 +3562,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 35. Queira demonstrar igualmente que a aplicação de um auxílio mais elevado, determinado conforme se indica na pergunta 34, não resultaria num auxílio que exceda o défice de financiamento.
 
-36. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^361^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0397)).
+36. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^361^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0397)).
 
 37. Sempre que a proporcionalidade seja justificada com base numa análise do défice de financiamento, queira igualmente confirmar que as autoridades competentes efetuarão um controlo *ex post* para verificar os pressupostos assumidos no que respeita ao nível de auxílio exigido e implementarão um mecanismo de recuperação. Queira igualmente descrever o controlo e o mecanismo de recuperação que as autoridades competentes tencionam aplicar (n.º 180 das CEEAG).
 
@@ -3572,7 +3572,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 39. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos dos n.^os^ 173, 177 ou 180 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-40. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^362^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0398)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+40. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^362^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0398)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.5. *Transparência*
 
@@ -3628,13 +3628,13 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 3. COMPARAÇÃO DOS EFEITOS POSITIVOS DOS AUXÍLIOS COM OS EFEITOS NEGATIVOS NA CONCORRÊNCIA E NAS TROCAS COMERCIAIS
 
-54. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^363^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0399)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
+54. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^363^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0399)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
 
 55. (No caso de um procedimento de concurso competitivo) Queira explicar se a ou as medidas notificadas integram características para facilitar a participação das PME em procedimentos de concurso competitivos. Em caso afirmativo, queira fornecer informações sobre essas características e justificar de que forma os efeitos positivos de assegurar a participação das PME na(s) medida(s) notificada(s) superam os eventuais efeitos de distorção.
 
 *Para fornecer as informações da presente secção, queira consultar a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-56. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^364^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0400)).
+56. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^364^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0400)).
 
 57. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -3682,7 +3682,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílios.
 
-2.2. Queira indicar a duração do regime. ([^365^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0401))
+2.2. Queira indicar a duração do regime. ([^365^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0401))
 
 3. **Beneficiário(s)**
 
@@ -3696,7 +3696,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. **Orçamento e financiamento da(s) medida(s).**
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^366^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0402))
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^366^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0402))
 
 5.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -3730,15 +3730,15 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 12. Nos termos do n.º 28 das CEEAG:
 
-(a) Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^367^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0403)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
+(a) Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^367^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0403)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
 
 (b) Queira explicar sucintamente a fundamentação da escolha do ou dos cenários contrafactuais prováveis, tendo em conta as diferentes categorias de beneficiários propostas, se aplicável.
 
 (c) Queira quantificar os custos e as receitas do cenário factual e dos cenários contrafactuais do seguinte modo:
 
-(i) Se o auxílio for concedido sem recurso a um procedimento de concurso competitivo, queira justificar a alteração do comportamento, se for caso disso, para cada categoria de beneficiários, com base no respetivo projeto de referência ([^368^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0404)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante.
+(i) Se o auxílio for concedido sem recurso a um procedimento de concurso competitivo, queira justificar a alteração do comportamento, se for caso disso, para cada categoria de beneficiários, com base no respetivo projeto de referência ([^368^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0404)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante.
 
-(ii) Se o auxílio for concedido com base num procedimento de concurso competitivo, queira justificar a alteração do comportamento (se for caso disso, por cada categoria de beneficiários/projeto de referência) utilizando os mesmos elementos de prova exigidos na alínea a), *supra* ou, em alternativa, fornecer elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas para projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^369^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0405)).
+(ii) Se o auxílio for concedido com base num procedimento de concurso competitivo, queira justificar a alteração do comportamento (se for caso disso, por cada categoria de beneficiários/projeto de referência) utilizando os mesmos elementos de prova exigidos na alínea a), *supra* ou, em alternativa, fornecer elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas para projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^369^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0405)).
 
 13. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica.
 
@@ -3750,7 +3750,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 15. A fim de demonstrar a conformidade com o n.º 30 das CEEAG, queira confirmar que o pedido de auxílio inclui, pelo menos, o nome do proponente, uma descrição do projeto ou da atividade, incluindo a respetiva localização, e o montante do auxílio necessário para o executar.
 
-16. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^370^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0406)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
+16. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^370^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0406)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
 
 17. Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
@@ -3836,7 +3836,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 29. Se o auxílio for determinado com base numa análise do défice de financiamento, a fim de verificar a conformidade com o ponto 201 das CEEAG, queira justificar o montante do auxílio com base numa análise do défice de financiamento em conformidade com os n.^os^ 48, 51 e 52 das CEEAG para os projetos de referência nos cenários factual e contrafactual identificados na resposta à pergunta 12 *supra*.
 
-30. Para efeitos desta análise do défice de financiamento, queira apresentar uma quantificação, no cenário factual e num cenário contrafactual realista ([^371^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0407)) identificados em resposta à pergunta 12 *supra*, de todos os custos e receitas principais e do custo médio ponderado do capital (CMPC) dos beneficiários (ou projetos de referência) para atualizar os fluxos de caixa futuros, bem como do valor atual líquido (VAL) dos cenários factual e contrafactual, no decurso do tempo de vida do projeto ou do projeto de referência.
+30. Para efeitos desta análise do défice de financiamento, queira apresentar uma quantificação, no cenário factual e num cenário contrafactual realista ([^371^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0407)) identificados em resposta à pergunta 12 *supra*, de todos os custos e receitas principais e do custo médio ponderado do capital (CMPC) dos beneficiários (ou projetos de referência) para atualizar os fluxos de caixa futuros, bem como do valor atual líquido (VAL) dos cenários factual e contrafactual, no decurso do tempo de vida do projeto ou do projeto de referência.
 
 (a) Queira fornecer estas informações num anexo ao presente formulário de notificação (utilizando um ficheiro Excel com todas as fórmulas visíveis).
 
@@ -3846,7 +3846,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (d) Pode igualmente anexar os documentos referidos na nota de rodapé 39 das CEEAG ao presente formulário de notificação. No caso das medidas de auxílio individuais ou regimes que beneficiam um número particularmente limitado de beneficiários, os documentos do conselho de administração podem revelar-se extremamente úteis. Se anexar estes documentos ao formulário de notificação, queira apresentar seguidamente uma lista desses documentos, especificando o autor, a data em que foram redigidos e o contexto em que foram utilizados.
 
-31. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^372^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0408)).
+31. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^372^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0408)).
 
 32. Sempre que a proporcionalidade seja justificada com base numa análise do défice de financiamento, queira igualmente confirmar que as autoridades competentes efetuarão um controlo *ex post* para verificar os pressupostos assumidos no que respeita ao nível de auxílio exigido e implementarão um mecanismo de recuperação. Queira igualmente descrever o mecanismo de recuperação que as autoridades competentes tencionam aplicar (n.º 201 das CEEAG).
 
@@ -3870,7 +3870,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 36. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos dos n.^os^ 199, 201 ou 202 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-37. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^373^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0409)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+37. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^373^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0409)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.5. *Transparência*
 
@@ -3942,13 +3942,13 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 3. **Comparação dos efeitos positivos dos auxílios com os efeitos negativos na concorrência e nas trocas comerciais**
 
-56. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^374^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0410)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
+56. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^374^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0410)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
 
 57. (No caso de um procedimento de concurso competitivo) Queira explicar se a ou as medidas notificadas integram características para facilitar a participação das PME em procedimentos de concurso competitivos. Em caso afirmativo, queira fornecer informações sobre essas características e justificar de que forma os efeitos positivos de assegurar a participação das PME na(s) medida(s) notificada(s) superam os eventuais efeitos de distorção.
 
 *Para fornecer as informações da presente secção, queira consultar a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-58. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG, ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^375^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0411)).
+58. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG, ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^375^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0411)).
 
 59. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -3996,7 +3996,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílio.
 
-2.2. Queira indicar a duração do regime ([^376^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0412)).
+2.2. Queira indicar a duração do regime ([^376^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0412)).
 
 3. **Beneficiário(s)**
 
@@ -4010,7 +4010,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. **Orçamento e financiamento da(s) medida(s).**
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^377^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0413)).
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^377^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0413)).
 
 5.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -4060,7 +4060,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 15. Nos termos do n.º 28 das CEEAG:
 
-15.1. Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^378^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0414)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias. Queira ter em conta os requisitos relativos ao cenário contrafactual constantes dos n.^os^ 226 a 230 e 239 das CEEAG, nomeadamente:
+15.1. Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^378^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0414)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias. Queira ter em conta os requisitos relativos ao cenário contrafactual constantes dos n.^os^ 226 a 230 e 239 das CEEAG, nomeadamente:
 
 (a) De um modo geral, o cenário contrafactual corresponde a um investimento com a mesma capacidade, vida útil e, se for o caso, outras características técnicas pertinentes do investimento respeitador do ambiente, mas que conduz a um nível mais baixo de proteção do ambiente, por exemplo, uma instalação que trata os resíduos com base numa operação de tratamento em posição inferior na ordem de prioridade dos resíduos ou de uma forma menos eficiente em termos de recursos. Se o produto reutilizado ou reciclado (secundário) puder ser substituído, a nível técnico e económico, pela matéria-prima ou o produto primário, o cenário contrafactual pode consistir na instalação convencional utilizada para a produção de matérias-primas ou produtos primários.
 
@@ -4078,9 +4078,9 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 15.3. Queira quantificar os custos e as receitas do cenário factual e dos cenários contrafactuais e justificar a alteração do comportamento, se for caso disso, por cada categoria de beneficiários, com base:
 
-(a) no respetivo projeto de referência ([^379^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0415)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante
+(a) no respetivo projeto de referência ([^379^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0415)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante
 
-(b) em elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^380^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0416)).
+(b) em elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^380^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0416)).
 
 16. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica.
 
@@ -4094,7 +4094,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 19. A fim de demonstrar a conformidade com os n.^os^ 32, 232 e 233 das CEEAG:
 
-(a) Queira indicar se há normas da União ([^381^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0417)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
+(a) Queira indicar se há normas da União ([^381^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0417)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
 
 (b) Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma, em conformidade com o disposto no n.º 233 das CEEAG.
 
@@ -4126,7 +4126,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 29. A fim de demonstrar a conformidade com o n.º 236 das CEEAG:
 
-(a) No caso de auxílios à recolha seletiva e à triagem de resíduos ou outros produtos, materiais ou substâncias, queira demonstrar que a recolha seletiva e a triagem estão subdesenvolvidas no seu Estado-Membro ([^382^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0418)).
+(a) No caso de auxílios à recolha seletiva e à triagem de resíduos ou outros produtos, materiais ou substâncias, queira demonstrar que a recolha seletiva e a triagem estão subdesenvolvidas no seu Estado-Membro ([^382^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0418)).
 
 (b) No caso de um auxílio destinado a cobrir os custos de exploração, queira demonstrar que esse auxílio é necessário durante um período transitório para facilitar o desenvolvimento de atividades relacionadas com a recolha seletiva e a triagem de resíduos. Queira ter em conta e descrever todas as obrigações das empresas por força dos regimes de responsabilidade alargada do produtor que possa ter aplicado nos termos do artigo 8.º da Diretiva 2008/98/CE.
 
@@ -4162,11 +4162,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 39. No que respeita às atividades de ecoinovação, queira demonstrar que se encontram preenchidas as seguintes condições cumulativas (n.º 244 das CEEAG):
 
-(a) O ativo ou o projeto que constitui uma atividade de ecoinovação é inédito ou representa uma melhoria substancial comparativamente ao estado da técnica no setor em causa na União ([^383^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0419));
+(a) O ativo ou o projeto que constitui uma atividade de ecoinovação é inédito ou representa uma melhoria substancial comparativamente ao estado da técnica no setor em causa na União ([^383^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0419));
 
-(b) O benefício esperado para o ambiente é significativamente superior à melhoria resultante da evolução geral do estado da técnica em atividades comparáveis ([^384^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0420));
+(b) O benefício esperado para o ambiente é significativamente superior à melhoria resultante da evolução geral do estado da técnica em atividades comparáveis ([^384^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0420));
 
-(c) O caráter inovador da atividade implica um grau de risco patente, em termos tecnológicos, de mercado ou financeiros, superior ao risco geralmente associado às atividades não inovadoras comparáveis ([^385^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0421)).
+(c) O caráter inovador da atividade implica um grau de risco patente, em termos tecnológicos, de mercado ou financeiros, superior ao risco geralmente associado às atividades não inovadoras comparáveis ([^385^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0421)).
 
 40. Se, em derrogação dos n.^os^ 241 a 244 das CEEAG, se considerar que é necessário um auxílio para além das intensidades máximas de auxílio, queira indicar o nível de auxílio considerado necessário e justificá-lo com base numa análise do défice de financiamento dos projetos de referência nos cenários factual e contrafactual identificados na resposta à pergunta 15 *supra*, em conformidade com o disposto nos n.^os^ 51 e 52 das CEEAG.
 
@@ -4234,7 +4234,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 47. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos dos n.^os^ 241 a 245 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-48. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^387^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0423)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+48. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^387^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0423)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.5. *Transparência*
 
@@ -4288,13 +4288,13 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 3. COMPARAÇÃO DOS EFEITOS POSITIVOS DOS AUXÍLIOS COM OS EFEITOS NEGATIVOS NA CONCORRÊNCIA E NAS TROCAS COMERCIAIS
 
-61. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^388^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0424)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
+61. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^388^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0424)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
 
 62. (No caso de um procedimento de concurso competitivo) Queira explicar se a ou as medidas notificadas integram características para facilitar a participação das PME em procedimentos de concurso competitivos. Em caso afirmativo, queira fornecer informações sobre essas características e justificar de que forma os efeitos positivos de assegurar a participação das PME na(s) medida(s) notificada(s) superam os eventuais efeitos de distorção.
 
 *Para fornecer as informações da presente secção, queira consultar a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-63. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG, ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^389^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0425)).
+63. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG, ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^389^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0425)).
 
 64. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -4342,7 +4342,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílio.
 
-2.2. Queira indicar a duração do regime ([^390^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0426)).
+2.2. Queira indicar a duração do regime ([^390^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0426)).
 
 3. Beneficiário(s)
 
@@ -4356,7 +4356,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. Orçamento e financiamento da(s) medida(s).
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^391^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0427)).
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^391^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0427)).
 
 5.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -4392,7 +4392,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (c) investimentos que permitam às empresas cumprir as normas adotadas pela União mas que ainda não tenham entrado em vigor.
 
-11. Se o auxílio for concedido sob a forma de autorizações negociáveis ([^392^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0428)):
+11. Se o auxílio for concedido sob a forma de autorizações negociáveis ([^392^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0428)):
 
 (a) Queira descrever pormenorizadamente o regime de autorizações negociáveis, incluindo, nomeadamente, os objetivos, a metodologia de atribuição, as autoridades ou entidades envolvidas, o papel do Estado, os beneficiários e os aspetos processuais.
 
@@ -4412,7 +4412,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 17. Nos termos do n.º 28 das CEEAG:
 
-17.1. Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^393^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0429)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
+17.1. Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^393^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0429)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
 
 (a) Regra geral, o cenário contrafactual corresponde a um investimento com a mesma capacidade, vida útil e, se for o caso, outras características técnicas pertinentes do investimento respeitador do ambiente, mas resulta num nível mais baixo de proteção do ambiente;
 
@@ -4430,9 +4430,9 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 17.3. Queira quantificar os custos e as receitas do cenário factual e dos cenários contrafactuais e justificar a alteração do comportamento, se for caso disso, por cada categoria de beneficiários, com base:
 
-(a) no respetivo projeto de referência ([^394^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0430)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante,
+(a) no respetivo projeto de referência ([^394^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0430)), nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante,
 
-(b) em elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^395^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0431)).
+(b) em elementos de prova quantitativos pertinentes, baseados em estudos de mercado, planos de investidores, relatórios financeiros ou outros elementos quantitativos, incluindo propostas apresentadas por projetos semelhantes em procedimentos de concurso competitivos recentes e comparáveis ([^395^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0431)).
 
 18. A fim de demonstrar a conformidade com os n.^os^ 29 e 31 das CEEAG:
 
@@ -4444,7 +4444,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 20. A fim de demonstrar a conformidade com os n.^os^ 32, 261 e 262 das CEEAG:
 
-(a) Queira indicar se há normas da União ([^396^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0432)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
+(a) Queira indicar se há normas da União ([^396^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0432)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
 
 (b) Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma, em conformidade com o disposto no n.º 262 das CEEAG.
 
@@ -4474,7 +4474,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (a) A venda exclusiva em leilão conduz a um aumento substancial dos custos de produção para cada setor ou categoria de beneficiários individuais;
 
-(b) O aumento substancial dos custos de produção não pode ser repercutido nos clientes sem implicar reduções significativas a nível das vendas ([^397^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0433));
+(b) O aumento substancial dos custos de produção não pode ser repercutido nos clientes sem implicar reduções significativas a nível das vendas ([^397^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0433));
 
 (c) As empresas individuais no setor não têm a possibilidade de reduzir os níveis das emissões, de modo a reduzir os custos dos certificados/das autorizações negociáveis até um nível comportável para esses empresas. Essa impossibilidade pode ser demonstrada mediante a comparação do nível de emissões dos potenciais beneficiários com os níveis de emissões alcançados através da aplicação da técnica com os melhores resultados e demonstrando que a técnica com os melhores resultados do EEE foi utilizada como parâmetro de referência no que diz respeito à licença concedida.
 
@@ -4514,11 +4514,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 37. No que respeita às atividades de ecoinovação, queira demonstrar que se encontram preenchidas as seguintes condições cumulativas (n.º 270 das CEEAG):
 
-(a) O ativo ou o projeto que constitui uma atividade de ecoinovação é inédito ou representa uma melhoria substancial comparativamente ao estado da técnica no setor em causa na União ([^398^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0434));
+(a) O ativo ou o projeto que constitui uma atividade de ecoinovação é inédito ou representa uma melhoria substancial comparativamente ao estado da técnica no setor em causa na União ([^398^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0434));
 
-(b) O benefício esperado para o ambiente é significativamente superior à melhoria resultante da evolução geral do estado da técnica em atividades comparáveis ([^399^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0435));
+(b) O benefício esperado para o ambiente é significativamente superior à melhoria resultante da evolução geral do estado da técnica em atividades comparáveis ([^399^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0435));
 
-(c) O caráter inovador da atividade implica um grau de risco patente, em termos tecnológicos, de mercado ou financeiros, superior ao risco geralmente associado às atividades não inovadoras comparáveis ([^400^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0436)).
+(c) O caráter inovador da atividade implica um grau de risco patente, em termos tecnológicos, de mercado ou financeiros, superior ao risco geralmente associado às atividades não inovadoras comparáveis ([^400^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0436)).
 
 38. Se, em derrogação dos n.^os^ 267 a 270 das CEEAG, se considerar que é necessário um auxílio para além das intensidades máximas de auxílio fixadas na secção 4.5.4.2, queira indicar o nível de auxílio considerado necessário e justificá-lo com base numa análise do défice de financiamento dos projetos de referência nos cenários factual e contrafactual identificados na resposta à pergunta 17, alínea c), *supra*, em conformidade com o disposto nos n.^os^ 51 e 52 das CEEAG.
 
@@ -4532,7 +4532,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 39. Queira demonstrar igualmente que a aplicação de um auxílio mais elevado, determinado conforme se indica na pergunta 38, não resultaria num auxílio que exceda o défice de financiamento.
 
-40. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^402^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0438)).
+40. Caso seja aplicável o n.º 52 das CEEAG, ou seja, se o cenário contrafactual mais provável consistir na não realização por parte do beneficiário de uma atividade ou de um investimento ou ainda na prossecução da sua atividade sem alteração, queira fornecer elementos que sustentem este pressuposto ([^402^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0438)).
 
 41. Sempre que a proporcionalidade seja justificada com base numa análise do défice de financiamento, queira igualmente confirmar que as autoridades competentes efetuarão um controlo *ex post* para verificar os pressupostos assumidos no que respeita ao nível de auxílio exigido e implementarão um mecanismo de recuperação. Queira igualmente descrever o controlo e o mecanismo de recuperação que as autoridades competentes tencionam aplicar (n.º 271 das CEEAG).
 
@@ -4546,7 +4546,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (i) Queira fornecer a lista dos critérios de seleção e especificar quais dos critérios estão ou não direta ou indiretamente relacionados com os principais objetivos da(s) medida(s). Queira incluir a respetiva ponderação.
 
-(ii) Queira explicar de que forma os critérios de seleção estabelecem uma ligação direta ou indireta entre o contributo para os principais objetivos da(s) medida(s) e o montante de auxílio requerido pelo proponente. Esta ligação pode expressar-se, por exemplo, em termos de auxílio por unidade de proteção do ambiente ([^403^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0439)) (n.º 50 e nota de rodapé 44 das CEEAG).
+(ii) Queira explicar de que forma os critérios de seleção estabelecem uma ligação direta ou indireta entre o contributo para os principais objetivos da(s) medida(s) e o montante de auxílio requerido pelo proponente. Esta ligação pode expressar-se, por exemplo, em termos de auxílio por unidade de proteção do ambiente ([^403^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0439)) (n.º 50 e nota de rodapé 44 das CEEAG).
 
 (iii) Caso existam outros critérios de seleção que não estejam direta ou indiretamente relacionados com os principais objetivos da(s) medida(s), queira fundamentar a abordagem proposta e explicar de que forma é adequada aos objetivos visados pela(s) medida(s). Queira confirmar igualmente que esses critérios não representam mais de 30 % da ponderação de todos os critérios de seleção (n.º 50 das CEEAG).
 
@@ -4570,7 +4570,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 50. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos dos n.^os^ 267 a 273 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-51. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^404^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0440)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+51. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^404^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0440)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.5. *Transparência*
 
@@ -4628,13 +4628,13 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 3. COMPARAÇÃO DOS EFEITOS POSITIVOS DOS AUXÍLIOS COM OS EFEITOS NEGATIVOS NA CONCORRÊNCIA E NAS TROCAS COMERCIAIS
 
-61. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^405^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0441)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
+61. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^405^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0441)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
 
 62. (No caso de um procedimento de concurso competitivo) Queira explicar se a ou as medidas notificadas integram características para facilitar a participação das PME em procedimentos de concurso competitivos. Em caso afirmativo, queira fornecer informações sobre essas características e justificar de que forma os efeitos positivos de assegurar a participação das PME na(s) medida(s) notificada(s) superam os eventuais efeitos de distorção.
 
 *Para fornecer as informações da presente secção, queira consultar a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-63. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^406^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0442)).
+63. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^406^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0442)).
 
 64. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -4682,7 +4682,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílios.
 
-2.2. Queira indicar a duração do regime. ([^407^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0443))
+2.2. Queira indicar a duração do regime. ([^407^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0443))
 
 3. Beneficiário(s)
 
@@ -4696,7 +4696,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. Orçamento e financiamento da(s) medida(s).
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^408^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0444))
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^408^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0444))
 
 5.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -4736,7 +4736,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 15. Só se pode considerar que um auxílio facilita uma atividade económica se tiver um efeito de incentivo. A fim de apreciar a conformidade com o n.º 26 das CEEAG, queira explicar de que forma a(s) medida(s) «induz[em] o beneficiário a alterar o seu comportamento ou a participar numa atividade económica suplementar ou numa atividade económica mais respeitadora do ambiente, na qual não participaria sem os auxílios ou participaria de maneira limitada ou diferente».
 
-16. Nos termos do n.º 28 das CEEAG, queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio ([^409^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0445)). Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias e justificar a escolha do cenário contrafactual.
+16. Nos termos do n.º 28 das CEEAG, queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio ([^409^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0445)). Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias e justificar a escolha do cenário contrafactual.
 
 17. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica.
 
@@ -4748,11 +4748,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 19. A fim de demonstrar a conformidade com o n.º 30 das CEEAG, queira confirmar que o pedido de auxílio inclui, pelo menos, o nome do proponente, uma descrição do projeto ou da atividade, incluindo a respetiva localização, e o montante do auxílio necessário para o executar.
 
-20. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^411^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0447)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
+20. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^411^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0447)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
 
 21. Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
-22. Sem prejuízo da Diretiva 2004/35/CE ou de outras regras pertinentes da União ([^412^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0448)), a fim de verificar a conformidade com os n.^os^284 e 285 das CEEAG e com o princípio do «poluidor-pagador»:
+22. Sem prejuízo da Diretiva 2004/35/CE ou de outras regras pertinentes da União ([^412^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0448)), a fim de verificar a conformidade com os n.^os^284 e 285 das CEEAG e com o princípio do «poluidor-pagador»:
 
 (a) Queira confirmar que a empresa que está na origem dos danos ambientais não pode ser identificada nem responsabilizada pelo financiamento dos trabalhos necessários para prevenir e corrigir os danos ambientais em conformidade com o princípio do «poluidor-pagador».
 
@@ -4760,7 +4760,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (c) Queira indicar se a empresa que está na origem dos danos ambientais deixou de existir juridicamente e nenhuma outra empresa pode ser considerada sua sucessora legal ou económica, e se a segurança financeira é insuficiente para fazer face aos custos da remediação.
 
-23. A fim de verificar a conformidade com o n.º 286 das CEEAG, queira confirmar que os auxílios não se destinam à aplicação das medidas compensatórias referidas no artigo 6.º, n.º 4, da Diretiva 92/43/CEE do Conselho ([^413^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0449)).
+23. A fim de verificar a conformidade com o n.º 286 das CEEAG, queira confirmar que os auxílios não se destinam à aplicação das medidas compensatórias referidas no artigo 6.º, n.º 4, da Diretiva 92/43/CEE do Conselho ([^413^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0449)).
 
 24. Queira indicar se os auxílios cobrem os sobrecustos necessários para aumentar o âmbito ou o grau de ambição das medidas compensatórias de modo a ir além das obrigações legais previstas no artigo 6.º, n.º 4, da Diretiva 92/43/CEE do Conselho.
 
@@ -4824,7 +4824,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 41. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos do n.º 291 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-42. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^414^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0450)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+42. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^414^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0450)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.5. *Transparência*
 
@@ -4870,11 +4870,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 3. COMPARAÇÃO DOS EFEITOS POSITIVOS DOS AUXÍLIOS COM OS EFEITOS NEGATIVOS NA CONCORRÊNCIA E NAS TROCAS COMERCIAIS
 
-51. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^415^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0451)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
+51. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^415^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0451)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
 
 *Para fornecer as informações da presente secção, queira consultar a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-52. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^416^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0452)).
+52. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^416^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0452)).
 
 53. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -4926,7 +4926,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 — a data prevista para a entrada em vigor do regime:
 
-— a duração do regime ([^417^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0453));
+— a duração do regime ([^417^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0453));
 
 (b) Para os auxílios individuais:
 
@@ -4946,9 +4946,9 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. Orçamento e financiamento da(s) medida(s):
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se o orçamento total for desconhecido (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^418^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0454)).
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se o orçamento total for desconhecido (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^418^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0454)).
 
-5.2. Uma vez que a medida diz respeito a um imposto ou a uma imposição parafiscal ambiental ([^419^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0455)), queira esclarecer se:
+5.2. Uma vez que a medida diz respeito a um imposto ou a uma imposição parafiscal ambiental ([^419^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0455)), queira esclarecer se:
 
 (a) A imposição é fixada por lei ou por qualquer outro ato legislativo; Em caso afirmativo, queira indicar o ato jurídico, o número e a data em que foi adotado e entrou em vigor, e a hiperligação para o ato jurídico.
 
@@ -4988,7 +4988,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (c) Uma descrição da situação desses beneficiários que explique por que motivo não conseguiriam pagar a taxa normal de imposto ou imposição ambiental.
 
-(d) Uma explicação da forma como a redução do imposto ou da imposição contribuirá para um aumento efetivo do nível de proteção do ambiente em comparação com o nível de proteção do ambiente alcançável na ausência de reduções ([^420^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0456)).
+(d) Uma explicação da forma como a redução do imposto ou da imposição contribuirá para um aumento efetivo do nível de proteção do ambiente em comparação com o nível de proteção do ambiente alcançável na ausência de reduções ([^420^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0456)).
 
 1.2. **Inexistência de violação de qualquer disposição pertinente do direito da União**
 
@@ -5056,7 +5056,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (a) Queira indicar se cada beneficiário do auxílio paga, pelo menos, 20 % do montante nominal do imposto ou da imposição parafiscal ambiental que, de outro modo, seria aplicável a esse beneficiário na ausência da redução.
 
-(b) Ou queira indicar se i) a redução de impostos ou imposições parafiscais não excede 100 % do imposto ou imposição parafiscal ambiental nacional; ii) a redução de impostos ou imposições parafiscais está sujeita à celebração de acordos entre o Estado-Membro e os beneficiários ou associações de beneficiários, mediante os quais estes se comprometem a alcançar os objetivos em matéria de proteção do ambiente com vista a assegurar o mesmo efeito que seria obtido se os beneficiários ou associações de beneficiários tivessem pagado, pelo menos, 20 % do imposto ou da imposição parafiscal nacional ([^421^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0457)).
+(b) Ou queira indicar se i) a redução de impostos ou imposições parafiscais não excede 100 % do imposto ou imposição parafiscal ambiental nacional; ii) a redução de impostos ou imposições parafiscais está sujeita à celebração de acordos entre o Estado-Membro e os beneficiários ou associações de beneficiários, mediante os quais estes se comprometem a alcançar os objetivos em matéria de proteção do ambiente com vista a assegurar o mesmo efeito que seria obtido se os beneficiários ou associações de beneficiários tivessem pagado, pelo menos, 20 % do imposto ou da imposição parafiscal nacional ([^421^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0457)).
 
 23. Caso tenha optado pela subalínea ii) da pergunta 22, a fim de apreciar a conformidade com o n.º 309 das CEEAG, queira descrever:
 
@@ -5072,7 +5072,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 25. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos do n.º 308 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-26. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) for combinado com o financiamento da União gerido centralmente ([^422^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0458)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+26. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) for combinado com o financiamento da União gerido centralmente ([^422^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0458)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.3. **Transparência**
 
@@ -5102,7 +5102,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 *Para fornecer as informações da presente secção, queira consultar o n.º 76, alínea a), e a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-32. Se a ou as medidas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo, segundo o Estado-Membro, se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^423^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0459)).
+32. Se a ou as medidas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo, segundo o Estado-Membro, se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^423^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0459)).
 
 33. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -5150,7 +5150,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílio.
 
-2.2. Queira indicar a duração do regime ([^424^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0460)).
+2.2. Queira indicar a duração do regime ([^424^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0460)).
 
 3. Beneficiário(s)
 
@@ -5164,7 +5164,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. Orçamento e financiamento da(s) medida(s).
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^425^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0461)).
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular ([^425^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0461)).
 
 5.2. Se a medida ou as medidas (ou seja, as reduções de impostos ou imposições parafiscais) forem financiadas através de uma imposição, queira esclarecer se:
 
@@ -5214,13 +5214,13 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 14. Nos termos do n.º 28 e do n.º 315 das CEEAG:
 
-14.1. Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^426^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0462)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
+14.1. Queira apresentar uma descrição abrangente do cenário factual que se prevê que venha a resultar da medida de auxílio, bem como do ou dos cenários contrafactuais prováveis sem a medida de auxílio. ([^426^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0462)) Caso preveja a possibilidade de serem apoiadas diferentes categorias de beneficiários, queira certificar-se de que o cenário contrafactual é credível para cada uma dessas categorias.
 
 14.2. Queira explicar sucintamente a fundamentação da escolha do ou dos cenários contrafactuais prováveis, tendo em conta as diferentes categorias de beneficiários propostas, se aplicável.
 
-14.3. Queira quantificar os custos e as receitas do cenário factual e dos cenários contrafactuais e justificar a alteração do comportamento, se for caso disso, por cada categoria de beneficiários, comparando a rendibilidade do projeto ou atividade de referência ([^427^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0463)) com e sem a redução do imposto ou da imposição parafiscal ([^428^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0464)), com base:
+14.3. Queira quantificar os custos e as receitas do cenário factual e dos cenários contrafactuais e justificar a alteração do comportamento, se for caso disso, por cada categoria de beneficiários, comparando a rendibilidade do projeto ou atividade de referência ([^427^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0463)) com e sem a redução do imposto ou da imposição parafiscal ([^428^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0464)), com base:
 
-(a) no respetivo projeto de referência, nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante ([^429^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0465)),
+(a) no respetivo projeto de referência, nos cenários contrafactuais correspondentes e no défice de financiamento daí resultante ([^429^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0465)),
 
 (b) em dados equivalentes.
 
@@ -5240,11 +5240,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 19. A fim de demonstrar a conformidade com o n.º 32 das CEEAG:
 
-(a) Queira indicar se há normas da União ([^430^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0466)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
+(a) Queira indicar se há normas da União ([^430^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0466)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União.
 
 (b) Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
-(c) Para os projetos e atividades abrangidos pelo âmbito de aplicação da secção 4.2, queira explicar se os projetos com um período de retorno do investimento ([^431^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0467)) inferior a cinco anos são elegíveis para os auxílios ao abrigo da(s) medida(s). Em caso afirmativo, queira, tal como previsto no n.º 142 das CEEAG, facultar elementos de prova para demonstrar que os auxílios são necessários para desencadear uma alteração do comportamento.
+(c) Para os projetos e atividades abrangidos pelo âmbito de aplicação da secção 4.2, queira explicar se os projetos com um período de retorno do investimento ([^431^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0467)) inferior a cinco anos são elegíveis para os auxílios ao abrigo da(s) medida(s). Em caso afirmativo, queira, tal como previsto no n.º 142 das CEEAG, facultar elementos de prova para demonstrar que os auxílios são necessários para desencadear uma alteração do comportamento.
 
 1.3. **Inexistência de violação de qualquer disposição pertinente do direito da União**
 
@@ -5356,11 +5356,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 3. COMPARAÇÃO DOS EFEITOS POSITIVOS DOS AUXÍLIOS COM OS EFEITOS NEGATIVOS NA CONCORRÊNCIA E NAS TROCAS COMERCIAIS
 
-45. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^432^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0468)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
+45. A fim de verificar a conformidade com o n.º 72 das CEEAG, queira explicar se as atividades apoiadas ao abrigo da medida notificada cumprem os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^432^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0468)), nomeadamente o princípio de «não prejudicar significativamente», ou outras metodologias comparáveis.
 
 *Para fornecer as informações da presente secção, queira consultar a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-46. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^433^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0469)).
+46. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^433^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0469)).
 
 47. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -5408,7 +5408,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor da(s) medida(s).
 
-2.2. Queira indicar a duração da(s) medida(s) ([^434^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0470)).
+2.2. Queira indicar a duração da(s) medida(s) ([^434^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0470)).
 
 3. Beneficiário(s)
 
@@ -5422,7 +5422,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. Orçamento
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^435^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0471))
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^435^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0471))
 
 1. CONDIÇÃO POSITIVA: OS AUXÍLIOS DEVEM FACILITAR O DESENVOLVIMENTO DE UMA ATIVIDADE ECONÓMICA
 
@@ -5448,7 +5448,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 12. A fim de demonstrar a conformidade com o n.º 30 das CEEAG, queira confirmar que o pedido de auxílio inclui, pelo menos, o nome do proponente, uma descrição do projeto ou da atividade, incluindo a respetiva localização, e o montante do auxílio necessário para o executar.
 
-13. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^436^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0472)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
+13. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^436^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0472)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
 
 14. Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
@@ -5562,7 +5562,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (g) Caso exista a possibilidade de serem apresentadas «propostas de subvenção zero», queira explicar de que forma será assegurada a proporcionalidade.
 
-(h) Queira esclarecer se as autoridades preveem a utilização de preços máximos e mínimos no procedimento de concurso competitivo. Em caso afirmativo, queira justificar a sua utilização e explicar de que forma se garante que não limitam o procedimento de concurso competitivo ([^437^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0473)) (n.º 49 e nota de rodapé 42 das CEEAG).
+(h) Queira esclarecer se as autoridades preveem a utilização de preços máximos e mínimos no procedimento de concurso competitivo. Em caso afirmativo, queira justificar a sua utilização e explicar de que forma se garante que não limitam o procedimento de concurso competitivo ([^437^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0473)) (n.º 49 e nota de rodapé 42 das CEEAG).
 
 2.1.5.2. Proporcionalidade dos auxílios não concedidos através de um procedimento de concurso competitivo
 
@@ -5576,7 +5576,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 40. No caso de regimes de auxílios queria fornecer uma lista de projetos de referência e explicar os motivos pelos quais foram definidos (por exemplo, explicando que, em cada projeto de referência, os custos e as receitas deverão ser globalmente semelhantes). Para evitar quaisquer dúvidas, entende-se por «projeto de referência» um projeto exemplificativo representativo de um projeto habitual na categoria de beneficiários elegíveis de um regime de auxílios (n.º 19, ponto 63, das CEEAG).
 
-41. Nos termos do n.º 51 das CEEAG, para cada projeto de referência (no caso de regimes de auxílios) ou para cada beneficiário (no caso de um auxílio individual), queira demonstrar que o auxílio não excede o mínimo necessário, ou seja, a diferença entre valor atual líquido (VAL) dos cenários factual e contrafactual no decurso do tempo de vida do projeto de referência ou do projeto. Para efeitos desta análise, queira apresentar uma quantificação, para o cenário factual e um cenário contrafactual realista ([^438^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0474)), de todos os custos e receitas principais e do custo médio ponderado do capital (CMPC) dos beneficiários (ou dos projetos de referência no caso de regimes de auxílios) de modo a atualizar os fluxos de caixa futuros, bem como do VAL para os cenários factual e contrafactual, no decurso do tempo de vida do projeto/projeto de referência.
+41. Nos termos do n.º 51 das CEEAG, para cada projeto de referência (no caso de regimes de auxílios) ou para cada beneficiário (no caso de um auxílio individual), queira demonstrar que o auxílio não excede o mínimo necessário, ou seja, a diferença entre valor atual líquido (VAL) dos cenários factual e contrafactual no decurso do tempo de vida do projeto de referência ou do projeto. Para efeitos desta análise, queira apresentar uma quantificação, para o cenário factual e um cenário contrafactual realista ([^438^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0474)), de todos os custos e receitas principais e do custo médio ponderado do capital (CMPC) dos beneficiários (ou dos projetos de referência no caso de regimes de auxílios) de modo a atualizar os fluxos de caixa futuros, bem como do VAL para os cenários factual e contrafactual, no decurso do tempo de vida do projeto/projeto de referência.
 
 (a) Queira fornecer estas informações num anexo ao presente formulário de notificação (utilizando um ficheiro Excel com todas as fórmulas visíveis).
 
@@ -5598,7 +5598,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 45. Caso seja aplicável o n.º 56 das CEEAG, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos das CEEAG. O montante de auxílio máximo permitido nos termos das CEEAG corresponde ou ao montante do auxílio tido em conta na proposta vencedora ou, na ausência de um procedimento de concurso competitivo, ao défice de financiamento, tendo em conta todas as receitas principais, incluindo outras fontes de auxílio (n.º 51 das CEEAG). Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-46. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^439^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0475)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+46. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^439^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0475)) (que não constitui um auxílio estatal), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.7. *Transparência*
 
@@ -5650,9 +5650,9 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (d) Prejudicará as decisões de investimento relativas à capacidade que precederam a medida.
 
-55. A fim de verificar a conformidade com o n.º 367 das CEEAG, queira demonstrar que os custos da medida notificada serão suportados pelos participantes no mercado que contribuem para a necessidade da(s) medida(s). Se considerar que esta imputação de custos não é necessária, queira explicar os motivos para tal e apresentar elementos de prova, incluindo os recolhidos na consulta pública ([^440^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0476)).
+55. A fim de verificar a conformidade com o n.º 367 das CEEAG, queira demonstrar que os custos da medida notificada serão suportados pelos participantes no mercado que contribuem para a necessidade da(s) medida(s). Se considerar que esta imputação de custos não é necessária, queira explicar os motivos para tal e apresentar elementos de prova, incluindo os recolhidos na consulta pública ([^440^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0476)).
 
-56. Nos termos do n.º 72 das CEEAG, queira justificar a conformidade da medida notificada com os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^441^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0477)), nomeadamente o princípio de «não prejudicar significativamente» ([^442^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0478)), ou outras metodologias comparáveis.
+56. Nos termos do n.º 72 das CEEAG, queira justificar a conformidade da medida notificada com os critérios aplicáveis às atividades económicas sustentáveis do ponto de vista ambiental previstos no artigo 3.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^441^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0477)), nomeadamente o princípio de «não prejudicar significativamente» ([^442^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0478)), ou outras metodologias comparáveis.
 
 57. Nos termos do n.º 75 das CEEAG, nos casos em que o Estado-Membro opte por aplicar um procedimento de concurso competitivo, queira esclarecer se a medida notificada integra características para facilitar a participação das PME ou das comunidades de energia renovável. Em caso afirmativo, queira fornecer informações sobre essas características e justificar de que forma os efeitos positivos de assegurar a participação e a aceitação das PME na(s) medida(s) notificada(s) superam os eventuais efeitos de distorção.
 
@@ -5666,7 +5666,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 *Para fornecer as informações da presente secção, queira consultar o n.º 76, alínea a), e a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-60. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^443^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0479)).
+60. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^443^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0479)).
 
 61. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -5714,7 +5714,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor da medida.
 
-2.2. Se a medida disser respeito a um regime de auxílios, queira indicar a sua duração ([^444^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0480)).
+2.2. Se a medida disser respeito a um regime de auxílios, queira indicar a sua duração ([^444^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0480)).
 
 3. Beneficiário(s)
 
@@ -5730,7 +5730,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 4. Orçamento e financiamento da(s) medida(s).
 
-4.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^445^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0481))
+4.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^445^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0481))
 
 4.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -5768,11 +5768,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 9. Só se pode considerar que um auxílio facilita uma atividade económica se tiver um efeito de incentivo. A fim de apreciar a conformidade com o n.º 26 das CEEAG, queira explicar de que forma a(s) medida(s) «induz[em] o beneficiário a alterar o seu comportamento ou a participar numa atividade económica suplementar ou numa atividade económica mais respeitadora do ambiente, na qual não participaria sem os auxílios ou participaria de maneira limitada ou diferente».
 
-10. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica ([^446^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0482))*.*
+10. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica ([^446^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0482))*.*
 
 11. A fim de demonstrar a existência de um efeito de incentivo, o n.º 28 das CEEAG exige a identificação do cenário factual e do provável cenário contrafactual sem os auxílios. No que respeita aos auxílios às infraestruturas energéticas, como explicado no n.º 52, presume-se que o cenário contrafactual é a situação em que o projeto não se realizaria.
 
-(a) Queira apresentar uma descrição abrangente do cenário factual. No caso de regimes que abranjam diferentes projetos de referência ([^447^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0483)), queira apresentar uma descrição do cenário factual para cada projeto de referência.
+(a) Queira apresentar uma descrição abrangente do cenário factual. No caso de regimes que abranjam diferentes projetos de referência ([^447^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0483)), queira apresentar uma descrição do cenário factual para cada projeto de referência.
 
 (b) Na medida em que a medida não constitua um regime de auxílios, queira anexar ao presente formulário de notificação quaisquer documentos oficiais do conselho de administração, avaliações de risco, relatórios financeiros, planos de atividades internos das empresas, pareceres de peritos e outros estudos relacionados com o projeto em apreciação, documentos que contenham previsões sobre a procura, previsões de custos, previsões financeiras, documentos transmitidos a um comité de investimento, em que sejam analisados cenários de investimento/de exploração, ou documentos transmitidos a instituições financeiras, como previsto no n.º 28, nota de rodapé 39, das CEEAG.
 
@@ -5784,7 +5784,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 13. A fim de demonstrar a conformidade com o n.º 30 das CEEAG, queira confirmar que o pedido de auxílio inclui, pelo menos, o nome do proponente, uma descrição do projeto ou da atividade, incluindo a respetiva localização, e o montante do auxílio necessário para o executar.
 
-14. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^448^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0484)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
+14. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^448^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0484)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
 
 15. Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
@@ -5832,7 +5832,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 22. Nos termos do n.º 51 das CEEAG, os sobrecustos líquidos típicos podem ser estimados através da diferença entre o VAL do cenário factual e do cenário contrafactual no decurso do tempo de vida do projeto ou por projeto de referência, se for o caso. Se o cenário contrafactual consistir na não execução do projeto (ver n.º 52 das CEEAG), o VAL negativo do cenário factual é igual aos sobrecustos líquidos.
 
-(a) A fim de determinar o défice de financiamento ([^449^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0485)), queira apresentar uma quantificação, para o cenário factual, de:
+(a) A fim de determinar o défice de financiamento ([^449^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0485)), queira apresentar uma quantificação, para o cenário factual, de:
 
 (i) todos os custos e receitas principais do projeto,
 
@@ -5844,7 +5844,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 23. Nos termos do n.º 53 das CEEAG, no caso de auxílios individuais e regimes que beneficiem um número particularmente limitado de beneficiários, o Estado-Membro deve apresentar os dados comprovativos ao nível do plano de negócios pormenorizado do projeto.
 
-24. A fim de permitir à Comissão verificar se o montante do auxílio não excede o mínimo necessário para que o projeto que beneficia do auxílio seja suficientemente rentável ([^450^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0486)), queira fornecer as seguintes informações:
+24. A fim de permitir à Comissão verificar se o montante do auxílio não excede o mínimo necessário para que o projeto que beneficia do auxílio seja suficientemente rentável ([^450^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0486)), queira fornecer as seguintes informações:
 
 (a) A taxa interna de retorno (TIR) correspondente à taxa de referência ou taxa mínima praticadas no setor ou na empresa; ou
 
@@ -5862,7 +5862,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 27. Caso os auxílios sejam concedidos simultaneamente ao abrigo de vários regimes de auxílios ou cumulados com auxílios *ad hoc* ou *de minimis* em relação aos mesmos custos elegíveis, queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos dos n.^os^ 51 e 381 das CEEAG. Queira especificar, para cada medida com a qual o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-28. Caso o auxílio concedido ao abrigo da(s) medida(s) notificada(s) seja combinado com o financiamento da União gerido centralmente, nos termos do n.º 57 das CEEAG ([^451^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0487)), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+28. Caso o auxílio concedido ao abrigo da(s) medida(s) notificada(s) seja combinado com o financiamento da União gerido centralmente, nos termos do n.º 57 das CEEAG ([^451^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0487)), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.4. *Transparência*
 
@@ -5892,7 +5892,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 *Para fornecer as informações da presente secção, queira consultar o n.º 76, alínea a), e a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-34. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^452^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0488)).
+34. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar ao presente formulário de notificação um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^452^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0488)).
 
 35. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -5940,7 +5940,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 2.1. Se ainda não a tiver indicado na secção 5.5 do formulário de informações gerais (parte I), queira indicar a data prevista para a entrada em vigor do regime de auxílio.
 
-2.2. Queira indicar a duração do regime. ([^453^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0489))
+2.2. Queira indicar a duração do regime. ([^453^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0489))
 
 3. Beneficiário(s)
 
@@ -5954,7 +5954,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. Orçamento e financiamento da(s) medida(s).
 
-5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^454^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0490))
+5.1. Se ainda não os tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^454^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0490))
 
 5.2. Se a medida for financiada através de uma imposição, queira esclarecer se:
 
@@ -6010,9 +6010,9 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 12. Só se pode considerar que um auxílio facilita uma atividade económica se tiver um efeito de incentivo. A fim de apreciar a conformidade com o n.º 26 das CEEAG, queira explicar de que forma a(s) medida(s) «induz[em] o beneficiário a alterar o seu comportamento ou a participar numa atividade económica suplementar ou numa atividade económica mais respeitadora do ambiente, na qual não participaria sem os auxílios ou participaria de maneira limitada ou diferente».
 
-13. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica ([^455^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0491)).
+13. A fim de apreciar a conformidade com o n.º 27 das CEEAG, queira fornecer informações que confirmem que os auxílios não suportam os custos de uma atividade que o beneficiário dos auxílios teria realizado em todo o caso, nem compensam o risco comercial normal de uma atividade económica ([^455^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0491)).
 
-14. Queira apresentar uma descrição abrangente do cenário factual e do(s) cenário(s) contrafactual(is) provável(is). No caso de regimes que abranjam diferentes projetos de referência ([^456^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0492)), a descrição deve ser apresentada para cada projeto de referência. No que respeita à construção, modernização e exploração das redes de distribuição, presume-se que o cenário contrafactual é a situação em que o projeto não teria lugar (n.º 395 das CEEAG).
+14. Queira apresentar uma descrição abrangente do cenário factual e do(s) cenário(s) contrafactual(is) provável(is). No caso de regimes que abranjam diferentes projetos de referência ([^456^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0492)), a descrição deve ser apresentada para cada projeto de referência. No que respeita à construção, modernização e exploração das redes de distribuição, presume-se que o cenário contrafactual é a situação em que o projeto não teria lugar (n.º 395 das CEEAG).
 
 (a) Como previsto no n.º 28, nota de rodapé 39, das CEEAG queira anexar à presente ficha de informações complementares quaisquer documentos oficiais do conselho de administração, avaliações de risco, relatórios financeiros, planos de atividades internos das empresas, pareceres de peritos e outros estudos relacionados com o projeto em apreciação, documentos que contenham previsões sobre a procura, previsões de custos, previsões financeiras, documentos transmitidos a um comité de investimento, em que sejam analisados cenários de investimento/de exploração, ou documentos transmitidos a instituições financeiras.
 
@@ -6024,11 +6024,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (a) Queira confirmar que o início dos trabalhos no projeto ou atividade não ocorreu antes de o beneficiário apresentar um pedido de auxílio às autoridades nacionais;
 
-(b) Para projetos iniciados antes do pedido de auxílio, queira demonstrar que o projeto se enquadra num dos casos excecionais previstos no n.º 31, alíneas a), b) ou c), das CEEAG ([^457^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0493)).
+(b) Para projetos iniciados antes do pedido de auxílio, queira demonstrar que o projeto se enquadra num dos casos excecionais previstos no n.º 31, alíneas a), b) ou c), das CEEAG ([^457^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0493)).
 
 16. A fim de demonstrar a conformidade com o n.º 30 das CEEAG, queira confirmar que o pedido de auxílio inclui, pelo menos, o nome do proponente, uma descrição do projeto ou da atividade, incluindo a respetiva localização, e o montante do auxílio necessário para o executar.
 
-17. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^458^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0494)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
+17. A fim de demonstrar a conformidade com o n.º 32 das CEEAG, queira indicar se há normas da União ([^458^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0494)) aplicáveis à(s) medida(s) notificada(s), normas nacionais obrigatórias mais rigorosas ou ambiciosas do que as normas da União correspondentes ou normas nacionais obrigatórias adotadas na ausência de normas da União. Neste contexto, queira fornecer informações que demonstrem o efeito de incentivo.
 
 18. Nos casos em que a norma da União em causa já tenha sido adotada, mas ainda não esteja em vigor, queira demonstrar que os auxílios têm um efeito de incentivo, uma vez que incentivam a que o investimento seja realizado e finalizado pelo menos 18 meses antes da entrada em vigor da norma
 
@@ -6054,7 +6054,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 24. A fim de verificar a conformidade com o n.º 51 das CEEAG, queira fornecer as seguintes informações:
 
-(a) A fim de determinar o défice de financiamento ([^459^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0495)), queira apresentar uma quantificação, para o cenário factual e um cenário contrafactual credível ([^460^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0496)), de:
+(a) A fim de determinar o défice de financiamento ([^459^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0495)), queira apresentar uma quantificação, para o cenário factual e um cenário contrafactual credível ([^460^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0496)), de:
 
 (i) todos os custos e receitas principais do projeto,
 
@@ -6064,7 +6064,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (b) A fundamentação dos pressupostos utilizados para cada aspeto da quantificação e explicar e justificar as metodologias aplicadas.
 
-25. Na ausência de um projeto alternativo, a fim de permitir à Comissão verificar se o montante do auxílio não excede o mínimo necessário para que o projeto que beneficia do auxílio seja suficientemente rentável ([^461^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0497)), queira fornecer as seguintes informações:
+25. Na ausência de um projeto alternativo, a fim de permitir à Comissão verificar se o montante do auxílio não excede o mínimo necessário para que o projeto que beneficia do auxílio seja suficientemente rentável ([^461^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0497)), queira fornecer as seguintes informações:
 
 (a) A taxa interna de retorno (TIR) correspondente à taxa de referência ou taxa mínima praticadas no setor ou na empresa; ou
 
@@ -6080,7 +6080,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 27. Caso o n.º 56 das CEEAG seja aplicável à(s) medida(s) de auxílio notificada(s), queira explicar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a um projeto ou atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos do n.º 394 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-28. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^462^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0498)), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+28. Caso seja aplicável o n.º 57 das CEEAG, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^462^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0498)), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.1.4. *Transparência*
 
@@ -6112,7 +6112,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 *Para fornecer as informações da presente secção, queira consultar o n.º 76, alínea a), e a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-34. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^463^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0499)).
+34. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementares um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^463^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0499)).
 
 35. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -6166,7 +6166,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 — a data prevista para a entrada em vigor do regime:
 
-— a duração do regime ([^464^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0500));
+— a duração do regime ([^464^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0500));
 
 (b) Para os auxílios individuais:
 
@@ -6186,7 +6186,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 5. Orçamento e financiamento da(s) medida(s).
 
-5.1. Se ainda não o(s) tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^465^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0501))
+5.1. Se ainda não o(s) tiver indicado no quadro da secção 7.1 do formulário de informações gerais (parte I), queira indicar o orçamento anual e/ou total para toda a duração da(s) medida(s). Se desconhecer o orçamento total (por exemplo, por depender dos resultados de concursos), queira indicar uma previsão orçamental, incluindo os pressupostos utilizados para a calcular. ([^465^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0501))
 
 5.2. Uma vez que a medida diz respeito a uma taxa, queira especificar se:
 
@@ -6250,11 +6250,11 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 11. O n.º 405 das CEEAG define os setores eletrointensivos «em situação de risco significativo» (alínea a)) e «em situação em risco» (alínea b)). A fim de verificar a conformidade com o n.º 405 das CEEAG, queira confirmar que todos os setores eletrointensivos elegíveis «em situação de risco» e «em situação de risco significativo» ao abrigo da medida notificada estão enumerados nas partes conexas do anexo I das CEEAG e fornecer, em anexo ao presente formulário, as listas dos setores NACE-4 «em situação de risco» e «de risco significativo» elegíveis para auxílio ao abrigo da medida, indicando onde na (ou no projeto de) base jurídica podem ser consultadas estas informações (por exemplo, artigo 7.º, n.º 3).
 
-12. O n.º 406 das CEEAG estabelece que um setor ou subsetor ([^466^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0502)) que esteja não incluído no anexo I das CEEAG será igualmente considerado elegível desde que satisfaça os critérios de elegibilidade do n.º 405. Se o auxílio ao abrigo da medida notificada se destinar a ser concedido igualmente a setores e/ou subsetores não incluídos no anexo I das CEEAG, queira:
+12. O n.º 406 das CEEAG estabelece que um setor ou subsetor ([^466^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0502)) que esteja não incluído no anexo I das CEEAG será igualmente considerado elegível desde que satisfaça os critérios de elegibilidade do n.º 405. Se o auxílio ao abrigo da medida notificada se destinar a ser concedido igualmente a setores e/ou subsetores não incluídos no anexo I das CEEAG, queira:
 
 (a) Demonstrar a conformidade com a metodologia prevista no n.º 405 das CEEAG para cada (sub)setor;
 
-(b) Fornecer em anexo ao presente formulário dados representativos do setor ou subsetor a nível da União ([^467^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0503)), verificados por um perito independente e com base num período de, pelo menos, três anos consecutivos, com início não anterior a 2013.
+(b) Fornecer em anexo ao presente formulário dados representativos do setor ou subsetor a nível da União ([^467^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0503)), verificados por um perito independente e com base num período de, pelo menos, três anos consecutivos, com início não anterior a 2013.
 
 13. Queira descrever a forma como os candidatos terão de demonstrar que operam num setor elegível, indicando onde na (ou no projeto de) base jurídica podem ser consultadas estas informações (por exemplo, artigo 7.º, n.º 3).
 
@@ -6302,7 +6302,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 22. Caso o n.º 56 das CEEAG seja aplicável à(s) medida(s) notificada(s), queira justificar de que forma o montante total do auxílio concedido, ao abrigo da(s) medida(s) notificada(s), a uma atividade não conduz à sobrecompensação nem excede o montante de auxílio máximo permitido nos termos dos n.^os^ 408 a 410 das CEEAG. Queira especificar, para cada medida em que o auxílio concedido ao abrigo da(s) medida(s) notificada(s) possa ser cumulado, o método utilizado para assegurar o cumprimento das condições previstas no n.º 56 das CEEAG.
 
-23. Se o n.º 57 das CEEAG for aplicável, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^468^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0504)), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
+23. Se o n.º 57 das CEEAG for aplicável, ou seja, se o auxílio concedido ao abrigo da(s) medida(s) notificada(s) for combinado com o financiamento da União gerido centralmente ([^468^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0504)), queira justificar de que forma o montante total do financiamento público concedido em relação aos mesmos custos elegíveis não conduz à sobrecompensação.
 
 2.3.4. *Regras transitórias*
 
@@ -6338,7 +6338,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 *Para fornecer as informações da presente secção, queira consultar o n.º 76, alínea a), e a secção 5 (n.^os^ 455 a 463) das CEEAG.*
 
-34. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementar um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^469^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0505)).
+34. Se a ou as medidas notificadas excederem os limiares do orçamento/das despesas estabelecidos no n.º 456 das CEEAG, queira explicar por que motivo se deve aplicar a exceção prevista no n.º 457 das CEEAG ou juntar à presente ficha de informações complementar um anexo com um projeto de plano de avaliação que abranja o âmbito referido no n.º 458 das CEEAG ([^469^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0505)).
 
 35. Se for apresentado um projeto de plano de avaliação, queira:
 
@@ -6370,19 +6370,19 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 40. Queira confirmar que o Estado-Membro cumprirá os requisitos em matéria de relatórios e controlo estabelecidos na secção 6, n.^os^ 464 e 465, das CEEAG.
 
-*Queira preencher a ficha de informações complementares, juntamente com o formulário «Informações gerais», para a notificação de qualquer regime de auxílios abrangido pelas Orientações relativas aos auxílios estatais que visam promover os investimentos de financiamento de risco (a seguir «RFG»)* ([^470^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0506)) *. Queira consultar as definições no ponto 35 das RFG.*
+*Queira preencher a ficha de informações complementares, juntamente com o formulário «Informações gerais», para a notificação de qualquer regime de auxílios abrangido pelas Orientações relativas aos auxílios estatais que visam promover os investimentos de financiamento de risco (a seguir «RFG»)* ([^470^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0506)) *. Queira consultar as definições no ponto 35 das RFG.*
 
-*Queira apresentar, juntamente com a presente ficha de informações complementares, uma «avaliação* ex ante» *aprofundada que demonstre a deficiência específica do mercado ou outro obstáculo pertinente e justifique de que forma o regime notificado é necessário, adequado e proporcionado para os corrigir* ([^471^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0507)) *.*
+*Queira apresentar, juntamente com a presente ficha de informações complementares, uma «avaliação* ex ante» *aprofundada que demonstre a deficiência específica do mercado ou outro obstáculo pertinente e justifique de que forma o regime notificado é necessário, adequado e proporcionado para os corrigir* ([^471^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0507)) *.*
 
 1. ÂMBITO DE APLICAÇÃO
 
 1.1. **Justificação para notificar o regime:**
 
-(a) **□**O regime não está em conformidade com o Regulamento (UE) n.º 651/2014 ([^472^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0508)). Queira indicar as disposições da base jurídica do regime que estão fora do âmbito de aplicação do Regulamento (UE) n.º 651/2014 e identificar com que disposições do Regulamento (UE) n.º 651/2014 não estão conformes:
+(a) **□**O regime não está em conformidade com o Regulamento (UE) n.º 651/2014 ([^472^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0508)). Queira indicar as disposições da base jurídica do regime que estão fora do âmbito de aplicação do Regulamento (UE) n.º 651/2014 e identificar com que disposições do Regulamento (UE) n.º 651/2014 não estão conformes:
 
-(b) □O regime não está em conformidade com o Regulamento *de minimis* ([^473^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0509)). Queira indicar por que razões:
+(b) □O regime não está em conformidade com o Regulamento *de minimis* ([^473^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0509)). Queira indicar por que razões:
 
-(c) □O regime não cumpre o teste do operador numa economia de mercado a um ou mais níveis (ao nível dos investidores, do intermediário financeiro e do seu gestor, e das empresas em que o investimento é realizado) (ver Comunicação da Comissão sobre a noção de auxílio estatal ([^474^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0510)); no que se refere aos empréstimos, remete-se para a Comunicação sobre a taxa de referência ([^475^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0511)); no que se refere às garantias, remete-se para a Comunicação relativa às garantias ([^476^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0512))). Queira indicar por que razões:
+(c) □O regime não cumpre o teste do operador numa economia de mercado a um ou mais níveis (ao nível dos investidores, do intermediário financeiro e do seu gestor, e das empresas em que o investimento é realizado) (ver Comunicação da Comissão sobre a noção de auxílio estatal ([^474^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0510)); no que se refere aos empréstimos, remete-se para a Comunicação sobre a taxa de referência ([^475^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0511)); no que se refere às garantias, remete-se para a Comunicação relativa às garantias ([^476^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0512))). Queira indicar por que razões:
 
 (d) □O regime não inclui elementos de auxílio estatal e é notificado por razões de segurança jurídica.
 
@@ -6400,7 +6400,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (f) □O regime notificado não pode ser utilizado para apoiar aquisições de empresas (ponto 27 das RFG).
 
-(g) □O regime notificado estabelece que não será concedido qualquer auxílio ao financiamento de risco a empresas em dificuldade, de acordo com a definição constante das Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade ([^477^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0513)) (Salienta-se que, para efeito das RFG, as PME que operem em qualquer mercado por um período não superior ao período de elegibilidade fixado no artigo 21.º do Regulamento (UE) n.º 651/2014, e elegíveis para investimentos de financiamento de risco na sequência de um exame pormenorizado levado a cabo pelo intermediário financeiro selecionado, não serão consideradas como empresas em dificuldade, a não ser que sejam objeto de um processo de insolvência ou preencham os critérios, nos termos do seu direito nacional, para ficarem sujeitas a um processo de insolvência a pedido dos seus credores) [ponto 28, alínea a), das RFG].
+(g) □O regime notificado estabelece que não será concedido qualquer auxílio ao financiamento de risco a empresas em dificuldade, de acordo com a definição constante das Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade ([^477^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0513)) (Salienta-se que, para efeito das RFG, as PME que operem em qualquer mercado por um período não superior ao período de elegibilidade fixado no artigo 21.º do Regulamento (UE) n.º 651/2014, e elegíveis para investimentos de financiamento de risco na sequência de um exame pormenorizado levado a cabo pelo intermediário financeiro selecionado, não serão consideradas como empresas em dificuldade, a não ser que sejam objeto de um processo de insolvência ou preencham os critérios, nos termos do seu direito nacional, para ficarem sujeitas a um processo de insolvência a pedido dos seus credores) [ponto 28, alínea a), das RFG].
 
 (h) □O regime notificado exclui os auxílios às empresas que tenham recebido auxílios ilegais que ainda não tenham sido totalmente recuperados [ponto 28, alínea b), das RFG].
 
@@ -6432,7 +6432,7 @@ Ficha de informações complementares relativa aos auxílios estatais concedidos
 
 (d) Existem datas de termo diferentes para as diferentes formas de auxílio ao abrigo do regime?
 
-2.3. **Empresas-alvo que são as beneficiárias finais do regime notificado: A avaliação *ex ante*** ([^478^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0514))**demonstra a necessidade de as seguintes empresas serem visadas pelo regime como beneficiárias finais (pontos 53 a 66 das RFG)**
+2.3. **Empresas-alvo que são as beneficiárias finais do regime notificado: A avaliação *ex ante*** ([^478^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0514))**demonstra a necessidade de as seguintes empresas serem visadas pelo regime como beneficiárias finais (pontos 53 a 66 das RFG)**
 
 (a) □Pequenas empresas de média capitalização (uma empresa que não é uma PME) e i) cujo número de trabalhadores não excede 499, calculado em conformidade com os artigos 3.º a 6.º do anexo I do Regulamento (UE) n.º 651/2014, e ii) cujo volume de negócios anual não excede 100 milhões de EUR ou cujo balanço anual não excede 86 milhões de EUR). Com base na avaliação *ex ante*, queira apresentar uma síntese dos seus elementos de prova de natureza económica e justificar de forma adequada:
 
@@ -6864,7 +6864,7 @@ B. **INTERVENÇÃO DE INTERMEDIÁRIOS FINANCEIROS A OUTROS NÍVEIS DE INTERMEDI�
 
 3.1. **Necessidade de intervenção do Estado (secção 3.2.2 das RFG)**
 
-(a) Um regime de auxílio ao financiamento de risco só pode ser justificado se se destinar a suprir a deficiência específica do mercado ou outro obstáculo relevante no acesso ao financiamento demonstrado na avaliação *ex ante* ([^479^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0515)).
+(a) Um regime de auxílio ao financiamento de risco só pode ser justificado se se destinar a suprir a deficiência específica do mercado ou outro obstáculo relevante no acesso ao financiamento demonstrado na avaliação *ex ante* ([^479^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0515)).
 
 (b) Queira apresentar, juntamente com a presente ficha de informações complementares, a **avaliação *ex ante* aprofundada** que comprove a existência de uma deficiência específica do mercado ou de outro obstáculo relevante (pontos 50 e 56 das RFG).
 
@@ -6882,7 +6882,7 @@ B. **INTERVENÇÃO DE INTERMEDIÁRIOS FINANCEIROS A OUTROS NÍVEIS DE INTERMEDI�
 
 (d) □Queira assinalar para confirmar que a avaliação *ex ante* data de menos de três anos antes da notificação (ponto 57 das RFG):
 
-(e) □O regime notificado é parcialmente financiado pelos Fundos Europeus Estruturais e de Investimento (FEEI) e a avaliação foi elaborada em conformidade com o artigo 37.º, n.º 2, do Regulamento (UE) n.º 1303/2013 ([^480^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0516)) ou com o artigo 58, n.º 3, do Regulamento (UE) 2021/1060 ([^481^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0517)) (Regulamento Disposições Comuns) (pontos 60 das RFG).
+(e) □O regime notificado é parcialmente financiado pelos Fundos Europeus Estruturais e de Investimento (FEEI) e a avaliação foi elaborada em conformidade com o artigo 37.º, n.º 2, do Regulamento (UE) n.º 1303/2013 ([^480^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0516)) ou com o artigo 58, n.º 3, do Regulamento (UE) 2021/1060 ([^481^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0517)) (Regulamento Disposições Comuns) (pontos 60 das RFG).
 
 3.1.2. *O auxílio facilita o desenvolvimento de uma atividade económica (secção 3.1 das RFG)*
 
@@ -7124,9 +7124,9 @@ B. **SELEÇÃO DE INVESTIDORES PRIVADOS**
 
 5. OUTRAS INFORMAÇÕES
 
-*Os Estados-Membros devem utilizar esta ficha para a notificação dos planos de avaliação previstos no artigo 1.º, n.º 2, alínea a), do Regulamento (UE) n.º 651/2014 da Comissão* ([^482^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0518)) *, no artigo 1.º, n.º 3, alínea a) do Regulamento (UE) 2022/2472 da Comissão* ([^483^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0519)) *, ou no artigo 1.º, n.º 7, alínea a) do Regulamento (UE) 2022/2473 da Comissão* ([^484^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0520)) *e para os regimes de auxílios notificados sujeitos a uma avaliação, conforme previsto nas orientações pertinentes da Comissão.*
+*Os Estados-Membros devem utilizar esta ficha para a notificação dos planos de avaliação previstos no artigo 1.º, n.º 2, alínea a), do Regulamento (UE) n.º 651/2014 da Comissão* ([^482^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0518)) *, no artigo 1.º, n.º 3, alínea a) do Regulamento (UE) 2022/2472 da Comissão* ([^483^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0519)) *, ou no artigo 1.º, n.º 7, alínea a) do Regulamento (UE) 2022/2473 da Comissão* ([^484^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0520)) *e para os regimes de auxílios notificados sujeitos a uma avaliação, conforme previsto nas orientações pertinentes da Comissão.*
 
-*Para orientação na elaboração dos planos de avaliação, queira consultar o documento de trabalho dos serviços da Comissão intitulado «Common methodology for State aid evaluation»* (não traduzido para português) ([^485^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0521)) *.*
+*Para orientação na elaboração dos planos de avaliação, queira consultar o documento de trabalho dos serviços da Comissão intitulado «Common methodology for State aid evaluation»* (não traduzido para português) ([^485^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0521)) *.*
 
 1. IDENTIFICAÇÃO DO REGIME DE AUXÍLIOS A AVALIAR
 
@@ -7156,9 +7156,9 @@ B. **SELEÇÃO DE INVESTIDORES PRIVADOS**
 
 2. Queira indicar os objetivos do regime e o impacto esperado, tanto a nível dos beneficiários previstos como no que diz respeito ao objetivo de interesse comum:
 
-3. Queira indicar os eventuais efeitos negativos, direta ou indiretamente relacionados com o regime de auxílios, que possam incidir sobre os beneficiários do auxílio ou sobre a economia em geral ([^486^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0522)):
+3. Queira indicar os eventuais efeitos negativos, direta ou indiretamente relacionados com o regime de auxílios, que possam incidir sobre os beneficiários do auxílio ou sobre a economia em geral ([^486^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0522)):
 
-4. Queira indicar a) o orçamento anual previsto ao abrigo do regime, b) a duração prevista do regime ([^487^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0523)), c) o instrumento ou instrumentos de auxílio e d) os custos elegíveis:
+4. Queira indicar a) o orçamento anual previsto ao abrigo do regime, b) a duração prevista do regime ([^487^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0523)), c) o instrumento ou instrumentos de auxílio e d) os custos elegíveis:
 
 5. Queira apresentar uma síntese dos critérios de elegibilidade e dos métodos de seleção dos beneficiários do auxílio. Queira, em especial, descrever o seguinte: a) os métodos de seleção dos beneficiários (por exemplo, método de notação), b) o orçamento indicativo disponível para cada grupo de beneficiários, c) a probabilidade de o orçamento se esgotar para certos grupos de beneficiários, d) as eventuais regras de notação, caso sejam utilizadas no âmbito do regime, e) os limiares de intensidade do auxílio e f) os critérios a aplicar pela a autoridade que concede o auxílio aquando da apreciação dos pedidos:
 
@@ -7177,7 +7177,7 @@ B. **SELEÇÃO DE INVESTIDORES PRIVADOS**
 
 5. MÉTODOS PREVISTOS PARA A REALIZAÇÃO DA AVALIAÇÃO
 
-1. À luz das questões colocadas na avaliação, queira descrever os métodos que se prevê utilizar na avaliação para identificar o impacto causal do auxílio nos beneficiários e apreciar outros impactos indiretos. Em especial, queira explicar as razões para a escolha destes métodos e para a rejeição de outros (por exemplo, motivos relacionados com a conceção do regime) ([^488^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0524)):
+1. À luz das questões colocadas na avaliação, queira descrever os métodos que se prevê utilizar na avaliação para identificar o impacto causal do auxílio nos beneficiários e apreciar outros impactos indiretos. Em especial, queira explicar as razões para a escolha destes métodos e para a rejeição de outros (por exemplo, motivos relacionados com a conceção do regime) ([^488^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0524)):
 
 2. Queira descrever em pormenor a estratégia de identificação para a avaliação do impacto causal do auxílio e os pressupostos em que assenta essa estratégia. Queira descrever em pormenor a composição e a significância do grupo de controlo:
 
@@ -7187,7 +7187,7 @@ B. **SELEÇÃO DE INVESTIDORES PRIVADOS**
 
 6. RECOLHA DE DADOS
 
-1. Queira fornecer informações sobre os mecanismos e as fontes utilizados para a recolha e o tratamento de dados sobre os beneficiários do auxílio e sobre o cenário contrafactual previsto ([^489^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0525)). Queira fornecer uma descrição de todas as informações pertinentes que digam respeito à fase de seleção: dados recolhidos sobre os requerentes do auxílio, dados apresentados pelos requerentes e resultados da seleção. Queira ainda explicar eventuais problemas no que respeita à disponibilidade dos dados:
+1. Queira fornecer informações sobre os mecanismos e as fontes utilizados para a recolha e o tratamento de dados sobre os beneficiários do auxílio e sobre o cenário contrafactual previsto ([^489^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0525)). Queira fornecer uma descrição de todas as informações pertinentes que digam respeito à fase de seleção: dados recolhidos sobre os requerentes do auxílio, dados apresentados pelos requerentes e resultados da seleção. Queira ainda explicar eventuais problemas no que respeita à disponibilidade dos dados:
 
 2. Queira fornecer informações sobre a frequência da recolha de dados relevantes para a avaliação. As observações estão disponíveis a um nível de desagregação suficiente, isto é, ao nível de cada empresa?
 

@@ -6,7 +6,7 @@
 
 (b) □Uma notificação em conformidade com o artigo 108.º, n.º 3, do Tratado sobre o Funcionamento da União Europeia («Tratado»)?
 
-(c) □Uma notificação por meio de formulário simplificado nos termos do artigo 4.º, n.º 2, do Regulamento (CE) n.º 794/2004 ([^2^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0002))? Em caso afirmativo, queira preencher apenas o formulário de notificação simplificado constante do anexo II.
+(c) □Uma notificação por meio de formulário simplificado nos termos do artigo 4.º, n.º 2, do Regulamento (CE) n.º 794/2004 ([^2^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0002))? Em caso afirmativo, queira preencher apenas o formulário de notificação simplificado constante do anexo II.
 
 (d) □Uma medida que não constitui um auxílio estatal na aceção do artigo 107.º, n.º 1, do Tratado mas que é notificada à Comissão por razões de segurança jurídica?
 
@@ -34,7 +34,7 @@
 
 (a) □Medida aberta a todos os setores
 
-(b) □Medida setorial. Se for esse o caso, queira especificar o ou os setores ao nível de grupo da NACE ([^3^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0003)):.... …
+(b) □Medida setorial. Se for esse o caso, queira especificar o ou os setores ao nível de grupo da NACE ([^3^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0003)):.... …
 
 3.4. **No caso de regimes de auxílios, queira especificar:**
 
@@ -74,7 +74,7 @@
 
 □ Grande empresa
 
-3.6. **O ou os beneficiários são uma empresa em dificuldade** ([^6^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0006))**?**
+3.6. **O ou os beneficiários são uma empresa em dificuldade** ([^6^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0006))**?**
 
 3.7. **Injunções de recuperação pendentes**
 
@@ -132,7 +132,7 @@
 
 □ Sim: queira especificar:
 
-— Número do auxílio ([^7^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0007)): …
+— Número do auxílio ([^7^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0007)): …
 
 — Data da aprovação da Comissão (referência da carta da Comissão) se for caso disso, ou número da isenção: …
 
@@ -142,7 +142,7 @@
 
 □ Não: queira especificar quando o regime foi aplicado: …
 
-5.3.2. *A notificação diz respeito a um auxílio individual* ([^8^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0008))*?*
+5.3.2. *A notificação diz respeito a um auxílio individual* ([^8^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0008))*?*
 
 □ Não
 
@@ -172,7 +172,7 @@
 
 6.1. Queira indicar o objetivo principal e, se for caso disso, o ou os objetivos secundários, de interesse comum para o qual o auxílio contribui:
 
-|  | Objetivo principal (indicar apenas um) | Objetivo secundário [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0012) |
+|  | Objetivo principal (indicar apenas um) | Objetivo secundário [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0012) |
 | --- | --- | --- |
 | Agricultura; Silvicultura; Zonas rurais | □ | □ |
 | Auxílios à cooperação no setor florestal | □ | □ |
@@ -221,7 +221,7 @@
 
 6.6. Queira indicar os possíveis efeitos negativos do auxílio sobre a concorrência e as trocas comerciais e especificar em que medida são compensados pelos efeitos positivos.
 
-6.7. Em conformidade com os requisitos em matéria de transparência estabelecidos nos enquadramentos e orientações da UE em matéria de auxílios estatais, queira confirmar se as seguintes informações serão publicadas no Módulo de Transparência dos Auxílios Estatais da Comissão Europeia ([^12^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0013)) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional: i) texto integral do regime de auxílio aprovado ou da decisão de concessão de um auxílio individual e das disposições que lhe dão execução, ou uma ligação para esse texto; ii) a identidade da ou das autoridades que concedem o auxílio; iii) a identidade do ou dos beneficiários individuais, iv) o instrumento de auxílio ([^13^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0014)) e o montante de auxílio concedido a cada beneficiários; v) o objetivo do auxílio, a data de concessão, vi) o tipo de empresa (por exemplo, PME, grande empresa); vii) o número de referência da medida de auxílio atribuído pela Comissão; viii) a região em que o ou os beneficiários estão localizados (ao nível NUTS 2) e ix) o seu principal setor económico (a nível de grupo NACE) ([^14^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0015)).
+6.7. Em conformidade com os requisitos em matéria de transparência estabelecidos nos enquadramentos e orientações da UE em matéria de auxílios estatais, queira confirmar se as seguintes informações serão publicadas no Módulo de Transparência dos Auxílios Estatais da Comissão Europeia ([^12^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0013)) ou num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional: i) texto integral do regime de auxílio aprovado ou da decisão de concessão de um auxílio individual e das disposições que lhe dão execução, ou uma ligação para esse texto; ii) a identidade da ou das autoridades que concedem o auxílio; iii) a identidade do ou dos beneficiários individuais, iv) o instrumento de auxílio ([^13^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0014)) e o montante de auxílio concedido a cada beneficiários; v) o objetivo do auxílio, a data de concessão, vi) o tipo de empresa (por exemplo, PME, grande empresa); vii) o número de referência da medida de auxílio atribuído pela Comissão; viii) a região em que o ou os beneficiários estão localizados (ao nível NUTS 2) e ix) o seu principal setor económico (a nível de grupo NACE) ([^14^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0015)).
 
 6.7.1. *Queira indicar o(s) endereço(s) do sítio Web em que a informação será disponibilizada:*
 
@@ -229,11 +229,13 @@
 
 6.7.3. *Se o ou os endereços dos sítios Web referidos no ponto 6.7.2 não forem conhecidos no momento da apresentação da notificação, o Estado-Membro deve comprometer-se a informar a Comissão logo que sejam criados esses sítios Web e conhecidos os endereços.*
 
+6.8. **Relativamente aos auxílios notificados nos termos do artigo 107.º, n.º 3, alínea a), alínea b), primeira parte (auxílios destinados a fomentar a realização de um projeto importante de interesse europeu comum), alíneas c), d) e e), do Tratado, do artigo 93.º do Tratado e do artigo 106, n.º 2, do Tratado, queira confirmar que nem a atividade que beneficia de auxílio, nem quaisquer aspetos da medida de auxílio notificada indissoluvelmente ligados ao objeto do auxílio violam a legislação ambiental da União:**
+
 7. INSTRUMENTO DE AUXÍLIO, MONTANTE DO AUXÍLIO, INTENSIDADE DO AUXÍLIO E MEIOS DE FINANCIAMENTO
 
 7.1. **Instrumento de auxílio e montante do auxílio**
 
-| Instrumento de auxílio: | Montante do auxílio ou afetação do orçamento [(^1^)](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0017) |  |
+| Instrumento de auxílio: | Montante do auxílio ou afetação do orçamento [(^1^)](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0017) |  |
 | --- | --- | --- |
 | Total | Anual |  |
 | □ **Subvenções (ou medidas de efeito equivalente)** (a) □Subvenção direta (b) □Bonificação de juros (c) □Remissão de dívidas |  |  |
@@ -296,7 +298,7 @@
 
 9. RELATÓRIOS E CONTROLO
 
-□ Apresentar anualmente à Comissão os relatórios previstos no artigo 26.º do Regulamento (UE) 2015/1589 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0023)).
+□ Apresentar anualmente à Comissão os relatórios previstos no artigo 26.º do Regulamento (UE) 2015/1589 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0023)).
 
 □ Conservar, durante pelo menos 10 anos a contar da data de concessão do auxílio (auxílio individual e auxílios concedidos no âmbito de um regime), registos pormenorizados com as informações e a documentação necessárias para atestar do cumprimento de todas as condições de compatibilidade, e transmiti-los à Comissão, a pedido apresentado por escrito, no prazo de 20 dias úteis ou num prazo mais alargado eventualmente fixado no pedido.
 
@@ -396,15 +398,15 @@
 
 2. No que respeita aos auxílios não abrangidos por qualquer uma das fichas de informações complementares, queira selecionar a disposição pertinente do Tratado, das orientações ou de outro texto aplicável aos auxílios estatais:
 
-(a) □Crédito à exportação de curto prazo ([^23^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0025))
+(a) □Crédito à exportação de curto prazo ([^23^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0025))
 
-(b) □Sistemas de comércio de licenças de emissão ([^24^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0026))
+(b) □Sistemas de comércio de licenças de emissão ([^24^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0026))
 
-(c) □Comunicação sobre o setor bancário ([^25^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0027))
+(c) □Comunicação sobre o setor bancário ([^25^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0027))
 
-(d) □Comunicação sobre projetos importantes de interesse europeu comum ([^26^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0028))
+(d) □Comunicação sobre projetos importantes de interesse europeu comum ([^26^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0028))
 
-(e) □Serviços de Interesse Económico Geral (artigo 106.º, n.º 2 do Tratado) ([^27^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0029))
+(e) □Serviços de Interesse Económico Geral (artigo 106.º, n.º 2 do Tratado) ([^27^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0029))
 
 (f) □Artigo 93.º do Tratado
 

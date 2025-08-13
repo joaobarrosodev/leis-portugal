@@ -28,7 +28,7 @@ Com base no artigo 107.º, n.º 3, alínea c), do Tratado sobre o Funcionamento 
 
 1.1.1. O artigo 107.º, n.º 3, alínea c), do Tratado prevê que a Comissão pode declarar compatíveis os «auxílios destinados a facilitar o desenvolvimento de certas atividades ou regiões económicas, quando não alterem as condições das trocas comerciais de maneira que contrariem o interesse comum». Por conseguinte, os auxílios compatíveis ao abrigo desta disposição do Tratado têm de contribuir para o desenvolvimento de certas atividades económicas.
 
-1.1.2. Queira descrever se e, em caso afirmativo, de que forma o auxílio contribui para a realização dos objetivos da PAC e, no âmbito dessa política, para os objetivos do Regulamento (UE) 2021/2115 do Parlamento Europeu e do Conselho ([^491^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0527)), e descrever de forma mais pormenorizada os benefícios esperados do auxílio.
+1.1.2. Queira descrever se e, em caso afirmativo, de que forma o auxílio contribui para a realização dos objetivos da PAC e, no âmbito dessa política, para os objetivos do Regulamento (UE) 2021/2115 do Parlamento Europeu e do Conselho ([^491^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0527)), e descrever de forma mais pormenorizada os benefícios esperados do auxílio.
 
 1.1.3. O auxílio é concedido a favor de medidas de gestão dos riscos e das crises concedido em conformidade com a parte II, secção 1.2, das Orientações?
 
@@ -58,7 +58,7 @@ Com base no artigo 107.º, n.º 3, alínea c), do Tratado sobre o Funcionamento 
 
 (a) o regime de auxílios estabelece um direito ao auxílio com base em critérios objetivos e sem que o Estado-Membro exerça qualquer outro poder discricionário; e
 
-(b) o regime de auxílios foi adotado e encontra-se em vigor antes do início dos trabalhos relacionados com o projeto ou atividade que beneficiam do auxílio ([^492^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0528))?
+(b) o regime de auxílios foi adotado e encontra-se em vigor antes do início dos trabalhos relacionados com o projeto ou atividade que beneficiam do auxílio ([^492^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0528))?
 
 1.2.11. O auxílio insere-se numa das seguintes categorias previstas nas Orientações?
 
@@ -120,7 +120,7 @@ Com base no artigo 107.º, n.º 3, alínea c), do Tratado sobre o Funcionamento 
 
 1.3.2. O sistema de financiamento faz parte integrante da medida de auxílio?
 
-1.3.3. Se o auxílio disser respeito a produtos agrícolas ([^495^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0531)), o auxílio é compatível com as disposições que regem a organização comum dos mercados dos produtos agrícolas?
+1.3.3. Se o auxílio disser respeito a produtos agrícolas ([^495^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0531)), o auxílio é compatível com as disposições que regem a organização comum dos mercados dos produtos agrícolas?
 
 1.3.4. A concessão do auxílio está sujeita à obrigação de a empresa beneficiária utilizar produtos ou serviços nacionais?
 
@@ -226,7 +226,7 @@ Em conformidade com o ponto 75 das Orientações, os auxílios podem ser concedi
 
 (b) □em conformidade com as regras de aplicação dos correspondentes custos unitários, montantes fixos e taxas fixas aplicáveis no âmbito das políticas da União para um tipo similar de operações.
 
-2.3.15. Caso a medida seja cofinanciada, os montantes dos custos elegíveis são calculados em conformidade com as opções de custos simplificados estabelecidas no Regulamento (UE) 2021/1060 ([^496^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0532)) e no Regulamento (UE) 2021/2115?
+2.3.15. Caso a medida seja cofinanciada, os montantes dos custos elegíveis são calculados em conformidade com as opções de custos simplificados estabelecidas no Regulamento (UE) 2021/1060 ([^496^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0532)) e no Regulamento (UE) 2021/2115?
 
 2.3.16. Existe um seguro relacionado com a medida para a qual o auxílio é concedido?
 
@@ -304,7 +304,7 @@ ii. 100 000 EUR para os beneficiários nos setores da transformação e comercia
 
 2.4.3. Queira especificar se as informações previstas no ponto 112 das Orientações serão publicadas:
 
-(a) □no Módulo de Transparência dos Auxílios Estatais da Comissão Europeia ([^498^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0534));
+(a) □no Módulo de Transparência dos Auxílios Estatais da Comissão Europeia ([^498^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0534));
 
 (b) □num sítio Web abrangente dedicado aos auxílios estatais, a nível nacional ou regional.
 
@@ -314,7 +314,7 @@ ii. 100 000 EUR para os beneficiários nos setores da transformação e comercia
 
 □ serão conservadas durante 10 anos, pelo menos;
 
-□ serão disponibilizadas ao público em geral, sem restrições ([^499^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0535)).
+□ serão disponibilizadas ao público em geral, sem restrições ([^499^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0535)).
 
 2.4.5. Queira indicar a ligação do sítio web abrangente dedicado aos auxílios estatais onde serão publicadas as informações referidas na presente secção:
 
@@ -444,13 +444,13 @@ Queira fornecer quaisquer outras informações que considere importantes/necess�
 
 1.1.1.1. **Ficha de informações complementares sobre os auxílios aos investimentos em explorações agrícolas ligadas à produção agrícola primária**
 
-1. Os investimentos a que se destinam os auxílios respeitam as proibições ou restrições impostas pelo Regulamento (UE) n.º 1308/2013 ([^503^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0539)), incluindo quando essas proibições e restrições só digam respeito ao apoio da União previsto nesse regulamento?
+1. Os investimentos a que se destinam os auxílios respeitam as proibições ou restrições impostas pelo Regulamento (UE) n.º 1308/2013 ([^503^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0539)), incluindo quando essas proibições e restrições só digam respeito ao apoio da União previsto nesse regulamento?
 
 2. Os auxílios concedidos a favor de investimentos em ativos tangíveis e intangíveis realizados por um ou mais beneficiários ou respeitantes a um ativo corpóreo ou incorpóreo são utilizados por um ou mais beneficiários em explorações agrícolas ligadas à produção agrícola primária?
 
 3. Os auxílios concedidos a favor de investimentos em ativos tangíveis e intangíveis estão relacionados com a produção de biocombustíveis ou com a produção de energia a partir de fontes renováveis em explorações?
 
-3.1. Os investimentos são realizados para a produção de biocombustíveis, na aceção do artigo 2.º, ponto 33), da Diretiva (UE) 2018/2001 ([^504^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0540))?
+3.1. Os investimentos são realizados para a produção de biocombustíveis, na aceção do artigo 2.º, ponto 33), da Diretiva (UE) 2018/2001 ([^504^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0540))?
 
 3.2. Em caso de resposta afirmativa à pergunta 3.1, as instalações de produção de energia a partir de fontes renováveis só são elegíveis para auxílio se a sua capacidade de produção for inferior ou igual ao equivalente do consumo médio anual de combustível da exploração agrícola?
 
@@ -530,7 +530,7 @@ Queira fornecer quaisquer outras informações que considere importantes/necess�
 
 □ aquisição que vise a concretização do objetivo referido no ponto 152, alínea d), das Orientações;
 
-□ aquisição de animais de raças ameaçadas, na aceção do artigo 2.º, ponto 24), do Regulamento (UE) 2016/1012 ([^507^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0543)) no âmbito dos compromissos referidos no ponto 207 das Orientações;
+□ aquisição de animais de raças ameaçadas, na aceção do artigo 2.º, ponto 24), do Regulamento (UE) 2016/1012 ([^507^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0543)) no âmbito dos compromissos referidos no ponto 207 das Orientações;
 
 □ aquisição de cães de guarda para proteção dos animais contra os grandes predadores.
 
@@ -552,7 +552,7 @@ Queira fornecer quaisquer outras informações que considere importantes/necess�
 
 7. O auxílio é concedido a favor de investimentos em irrigação?
 
-7.1. Foi notificado à Comissão um plano de gestão de bacia hidrográfica, nos termos da Diretiva 2000/60/CE ([^508^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0544)), para toda a zona que é alvo do investimento e para quaisquer outras zonas cujo ambiente possa ser afetado pelo investimento?
+7.1. Foi notificado à Comissão um plano de gestão de bacia hidrográfica, nos termos da Diretiva 2000/60/CE ([^508^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0544)), para toda a zona que é alvo do investimento e para quaisquer outras zonas cujo ambiente possa ser afetado pelo investimento?
 
 7.2. As medidas a aplicar em conformidade com o plano de gestão das bacias hidrográficas e com o artigo 11.º da Diretiva 2000/60/CE e que sejam relevantes para o setor agrícola foram especificadas no programa de medidas correspondente?
 
@@ -570,7 +570,7 @@ Queira fornecer quaisquer outras informações que considere importantes/necess�
 
 (ii) a percentagem da redução efetiva do consumo de água, ao nível de todo o investimento, ascende a, pelo menos, 50 % da poupança de água potencial possibilitada pelo investimento na instalação ou elemento da infraestrutura de irrigação existente.
 
-7.5. Se o auxílio for concedido para investimentos na utilização de água para reutilização como fonte alternativa de abastecimento de água, o fornecimento e a utilização dessa água estão em conformidade com o Regulamento (UE) 2020/741 ([^509^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0545))?
+7.5. Se o auxílio for concedido para investimentos na utilização de água para reutilização como fonte alternativa de abastecimento de água, o fornecimento e a utilização dessa água estão em conformidade com o Regulamento (UE) 2020/741 ([^509^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0545))?
 
 7.6. Se o auxílio for concedido para investimentos que resultem num aumento líquido da superfície irrigada que tenham incidência numa dada massa de águas subterrâneas ou de superfície, as condições seguintes estão preenchidas?
 
@@ -590,7 +590,7 @@ Queira fornecer quaisquer outras informações que considere importantes/necess�
 
 — ..... % dos custos de investimentos nas regiões ultraperiféricas ou nas ilhas menores do mar Egeu;
 
-— ..... % dos custos elegíveis em caso de investimentos de pequenos agricultores na aceção do artigo 28.º do Regulamento (UE) 2021/2115 ([^510^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0546));
+— ..... % dos custos elegíveis em caso de investimentos de pequenos agricultores na aceção do artigo 28.º do Regulamento (UE) 2021/2115 ([^510^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0546));
 
 — ..... % dos custos de investimentos não produtivos associados a um ou mais dos objetivos específicos em matéria de ambiente e de clima referidos no ponto 152, alíneas e), f) e g), das Orientações;
 
@@ -612,7 +612,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1.1.1.2. **FICHA DE INFORMAÇÕES COMPLEMENTARES SOBRE OS AUXÍLIOS AOS INVESTIMENTOS A FAVOR DA CONSERVAÇÃO DO PATRIMÓNIO CULTURAL E NATURAL LOCALIZADO NA EXPLORAÇÃO AGRÍCOLA**
 
-1. Os investimentos a que se destinam os auxílios respeitam as proibições ou restrições impostas pelo Regulamento (UE) n.º 1308/2013 ([^511^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0547)), incluindo quando essas proibições e restrições só digam respeito ao apoio da União previsto nesse regulamento?
+1. Os investimentos a que se destinam os auxílios respeitam as proibições ou restrições impostas pelo Regulamento (UE) n.º 1308/2013 ([^511^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0547)), incluindo quando essas proibições e restrições só digam respeito ao apoio da União previsto nesse regulamento?
 
 2. Os auxílios são concedidos a favor da conservação do património cultural e natural sob a forma de paisagens naturais e edifícios que sejam formalmente reconhecidos como património natural ou cultural pela autoridade competente de um Estado-Membro?
 
@@ -632,7 +632,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1.1.1.3. **FICHA DE INFORMAÇÕES COMPLEMENTARES SOBRE OS AUXÍLIOS AOS INVESTIMENTOS RELACIONADOS COM A TRANSFORMAÇÃO E A COMERCIALIZAÇÃO DE PRODUTOS AGRÍCOLAS**
 
-1. Os investimentos a que se destinam os auxílios respeitam as proibições ou restrições impostas pelo Regulamento (UE) n.º 1308/2013 ([^512^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0548)), incluindo quando essas proibições e restrições só digam respeito ao apoio da União previsto nesse regulamento?
+1. Os investimentos a que se destinam os auxílios respeitam as proibições ou restrições impostas pelo Regulamento (UE) n.º 1308/2013 ([^512^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0548)), incluindo quando essas proibições e restrições só digam respeito ao apoio da União previsto nesse regulamento?
 
 2. O auxílio é concedido para biocombustíveis a partir de culturas alimentares para consumo humano e animal?
 
@@ -640,9 +640,9 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 4. Os Estados-Membros podem conceder auxílios aos investimentos relacionados com a transformação e a comercialização de produtos agrícolas, desde que os auxílios preencham todas as condições de um dos seguintes instrumentos de auxílio.
 
-(a) Regulamento (UE) n.º 651/2014 da Comissão (RGIC) ([^513^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0549));
+(a) Regulamento (UE) n.º 651/2014 da Comissão (RGIC) ([^513^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0549));
 
-(b) Orientações relativas aos auxílios estatais com finalidade regional ([^514^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0550));
+(b) Orientações relativas aos auxílios estatais com finalidade regional ([^514^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0550));
 
 (c) as condições da parte II, secção 1.1.1.3, das Orientações.
 
@@ -708,7 +708,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1. O auxílio é concedido exclusivamente aos agrupamentos ou organizações de produtores que tenham sido oficialmente reconhecidos pela autoridade competente do Estado-Membro em causa?
 
-2. Os acordos, decisões e outros comportamentos adotados no âmbito do agrupamento ou organização de produtores são conformes com as regras de concorrência aplicáveis por força dos artigos 206.º a 210.º-A do Regulamento (UE) n.º 1308/2013 ([^516^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0552))?
+2. Os acordos, decisões e outros comportamentos adotados no âmbito do agrupamento ou organização de produtores são conformes com as regras de concorrência aplicáveis por força dos artigos 206.º a 210.º-A do Regulamento (UE) n.º 1308/2013 ([^516^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0552))?
 
 3. Se o auxílio for concedido diretamente aos produtores para compensar as suas contribuições para as despesas de funcionamento dos agrupamentos ou organizações, o auxílio é concedido até ao mesmo montante global que o que seria concedido aos agrupamentos ou organizações de produtores?
 
@@ -760,7 +760,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 3. Queira indicar se os compromissos voluntários para os quais é concedido o auxílio superam:
 
-(a) □os requisitos legais de gestão e as normas BCAA pertinentes estabelecidos no título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^517^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0553));
+(a) □os requisitos legais de gestão e as normas BCAA pertinentes estabelecidos no título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^517^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0553));
 
 (b) □os requisitos mínimos pertinentes relativos à utilização de fertilizantes e produtos fitofarmacêuticos, bem como outros requisitos obrigatórios pertinentes estabelecidos no direito nacional e da União;
 
@@ -868,7 +868,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1. O auxílio é concedido exclusivamente às empresas ativas na produção agrícola primária que assumam, a título voluntário, compromissos que consistam na realização de uma ou mais operações relativas ao bem-estar dos animais?
 
-2. Os auxílios são concedidos unicamente para compromissos que superem as normas obrigatórias pertinentes estabelecidas em conformidade com o título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^518^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0554)) e outros requisitos obrigatórios pertinentes estabelecidos no direito nacional e da União?
+2. Os auxílios são concedidos unicamente para compromissos que superem as normas obrigatórias pertinentes estabelecidas em conformidade com o título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^518^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0554)) e outros requisitos obrigatórios pertinentes estabelecidos no direito nacional e da União?
 
 3. Quando não existam normas ou requisitos obrigatórios pertinentes, o auxílio é concedido para compromissos que superam as práticas agrícolas estabelecidas a nível nacional?
 
@@ -948,7 +948,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1. O auxílio é concedido exclusivamente às empresas ativas na produção agrícola primária?
 
-2. A medida destina-se a compensar os agricultores das zonas em questão pelos custos suportados e pela perda de rendimentos resultantes de desvantagens relacionadas com a aplicação da Diretiva 92/43/CEE do Conselho ([^519^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0555)) («Diretiva Habitats»), da Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^520^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0556)) («Diretiva Aves») e da Diretiva 2000/60/CE ([^521^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0557)) («Diretiva-Quadro Água»)?
+2. A medida destina-se a compensar os agricultores das zonas em questão pelos custos suportados e pela perda de rendimentos resultantes de desvantagens relacionadas com a aplicação da Diretiva 92/43/CEE do Conselho ([^519^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0555)) («Diretiva Habitats»), da Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^520^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0556)) («Diretiva Aves») e da Diretiva 2000/60/CE ([^521^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0557)) («Diretiva-Quadro Água»)?
 
 3. Queira indicar os custos elegíveis:
 
@@ -970,7 +970,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 9. Queira confirmar que, para efeitos de cálculo da compensação, o Estado-Membro avalia se se trata de custos de transação por empresa agrícola ou por hectare:
 
-10. Os auxílios ligados à Diretiva 92/43/CEE e à Diretiva 2009/147/CE são concedidos apenas em relação a desvantagens decorrentes de requisitos que vão além das normas BCAA aplicáveis estabelecidos nos termos do título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^522^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0558)), bem como das condições estabelecidas para a manutenção da superfície agrícola em conformidade com o artigo 4.o, n.o 2, alínea b), do Regulamento (UE) 2021/2115?
+10. Os auxílios ligados à Diretiva 92/43/CEE e à Diretiva 2009/147/CE são concedidos apenas em relação a desvantagens decorrentes de requisitos que vão além das normas BCAA aplicáveis estabelecidos nos termos do título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^522^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0558)), bem como das condições estabelecidas para a manutenção da superfície agrícola em conformidade com o artigo 4.o, n.o 2, alínea b), do Regulamento (UE) 2021/2115?
 
 11. Os auxílios ligados à Diretiva 2000/60/CE são concedidos apenas em relação às desvantagens decorrentes de requisitos que vão além de um ou mais dos seguintes? Queira indicar:
 
@@ -994,7 +994,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1.1.7. **FICHA DE INFORMAÇÕES COMPLEMENTARES SOBRE OS AUXÍLIOS A ZONAS SUJEITAS A CONDICIONANTES NATURAIS OU OUTRAS CONDICIONANTES LOCAIS ESPECÍFICAS**
 
-1. O auxílio é concedido a empresas ativas na produção agrícola primária que são agricultores ativos e que se comprometem a prosseguir a sua atividade agrícola na(s) zona(s) designada(s) nos termos do artigo 32.º do Regulamento (UE) n.º 1305/2013 ([^523^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0559))?
+1. O auxílio é concedido a empresas ativas na produção agrícola primária que são agricultores ativos e que se comprometem a prosseguir a sua atividade agrícola na(s) zona(s) designada(s) nos termos do artigo 32.º do Regulamento (UE) n.º 1305/2013 ([^523^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0559))?
 
 2. Queira especificar as zonas designadas nos termos do artigo 32.º do Regulamento (UE) n.º 1305/2013 para as quais o auxílio é concedido:
 
@@ -1020,11 +1020,11 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1. O auxílio é concedido exclusivamente às empresas ativas na produção agrícola primária?
 
-2. Os beneficiários são empresas agrícolas ou grupos de empresas agrícolas que se comprometem, voluntariamente, a passar para as práticas e métodos de agricultura biológica definidos no Regulamento (UE) 2018/848, ou a manter tais práticas e métodos ([^524^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0560))?
+2. Os beneficiários são empresas agrícolas ou grupos de empresas agrícolas que se comprometem, voluntariamente, a passar para as práticas e métodos de agricultura biológica definidos no Regulamento (UE) 2018/848, ou a manter tais práticas e métodos ([^524^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0560))?
 
 3. O auxílio é concedido exclusivamente para compromissos que superem as normas e os requisitos seguintes? Queira indicar:
 
-(a) □os requisitos legais de gestão e as normas BCAA pertinentes estabelecidos no título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^525^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0561));
+(a) □os requisitos legais de gestão e as normas BCAA pertinentes estabelecidos no título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^525^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0561));
 
 (b) □os requisitos mínimos pertinentes para a utilização de fertilizantes e produtos fitofarmacêuticos e para o bem-estar dos animais, bem como outros requisitos obrigatórios pertinentes estabelecidos no direito nacional e da União;
 
@@ -1118,7 +1118,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (iv) o regime de qualidade é transparente e assegura uma total rastreabilidade dos produtos agrícolas.
 
-(c) □Sistemas voluntários de certificação dos produtos agrícolas reconhecidos pelos Estados-Membros como conformes com as orientações da União sobre as melhores práticas previstas na Comunicação da Comissão de 16 de dezembro de 2010 intitulada «Orientações da UE sobre as melhores práticas para o funcionamento dos sistemas voluntários de certificação dos produtos agrícolas e géneros alimentícios» no que respeita aos produtos agrícolas e géneros alimentícios ([^526^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0562)).
+(c) □Sistemas voluntários de certificação dos produtos agrícolas reconhecidos pelos Estados-Membros como conformes com as orientações da União sobre as melhores práticas previstas na Comunicação da Comissão de 16 de dezembro de 2010 intitulada «Orientações da UE sobre as melhores práticas para o funcionamento dos sistemas voluntários de certificação dos produtos agrícolas e géneros alimentícios» no que respeita aos produtos agrícolas e géneros alimentícios ([^526^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0562)).
 
 5. O auxílio é acessível a todas as empresas elegíveis na zona em causa, com base em condições definidas objetivamente.?
 
@@ -1174,7 +1174,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (e) □intercâmbios de curta duração e visitas a explorações agrícolas.
 
-2.3. O auxílio contribui para alcançar um ou mais dos objetivos específicos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^527^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0563))?
+2.3. O auxílio contribui para alcançar um ou mais dos objetivos específicos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^527^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0563))?
 
 2.4. Queira indicar os custos elegíveis:
 
@@ -1234,7 +1234,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (b) □as práticas agrícolas benéficas para o clima e o ambiente, a que se refere o artigo 31.º do Regulamento (UE) 2021/2115, e a manutenção da superfície agrícola a que se refere o artigo 4.º, n.º 2, alínea b), do Regulamento (UE) 2021/2115;
 
-(c) □os requisitos estabelecidos pelos Estados-Membros em aplicação da Diretiva 2000/60/CE ([^528^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0564)), da Diretiva 92/43/CEE ([^529^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0565)), da Diretiva 2009/147/CE ([^530^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0566)), da Diretiva 2008/50/CE ([^531^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0567)), da Diretiva (UE) 2016/2284 ([^532^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0568)), do Regulamento (UE) 2016/2031, do Regulamento (UE) 2016/429 ([^533^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0569)), do artigo 55.º do Regulamento (CE) n.º 1107/2009 ([^534^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0570)) e da Diretiva 2009/128/CE ([^535^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0571));
+(c) □os requisitos estabelecidos pelos Estados-Membros em aplicação da Diretiva 2000/60/CE ([^528^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0564)), da Diretiva 92/43/CEE ([^529^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0565)), da Diretiva 2009/147/CE ([^530^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0566)), da Diretiva 2008/50/CE ([^531^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0567)), da Diretiva (UE) 2016/2284 ([^532^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0568)), do Regulamento (UE) 2016/2031, do Regulamento (UE) 2016/429 ([^533^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0569)), do artigo 55.º do Regulamento (CE) n.º 1107/2009 ([^534^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0570)) e da Diretiva 2009/128/CE ([^535^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0571));
 
 (d) □as práticas agrícolas que impedem o desenvolvimento da resistência antimicrobiana, conforme estabelecido na Comunicação da Comissão «Plano de Ação Europeu “Uma Só Saúde” contra a Resistência aos Agentes Antimicrobianos»;
 
@@ -1294,7 +1294,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1. TIPO DE AUXÍLIO
 
-1.1. Queira confirmar que o auxílio é concedido para promover a cooperação que contribui para alcançar um ou mais dos objetivos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^536^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0572)):
+1.1. Queira confirmar que o auxílio é concedido para promover a cooperação que contribui para alcançar um ou mais dos objetivos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^536^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0572)):
 
 1.2. O auxílio é concedido para uma cooperação que envolva, pelo menos, dois intervenientes?
 
@@ -1326,11 +1326,11 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (f) □intervenções coletivas destinadas à atenuação das alterações climáticas e adaptação às mesmas;
 
-(g) □abordagens coordenadas relativas a projetos ambientais e práticas ambientais em curso, nomeadamente gestão eficiente dos recursos hídricos, utilização de energias renováveis ([^537^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0573)) e preservação da paisagem agrícola;
+(g) □abordagens coordenadas relativas a projetos ambientais e práticas ambientais em curso, nomeadamente gestão eficiente dos recursos hídricos, utilização de energias renováveis ([^537^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0573)) e preservação da paisagem agrícola;
 
 (h) □cooperação horizontal e vertical entre intervenientes na cadeia de abastecimento, no domínio da produção sustentável de biomassa para utilização na produção de alimentos, se o produto resultante for um produto agrícola, e na produção de energia para consumo próprio;
 
-(i) □aplicação, em especial por grupos de parceiros públicos e privados, que não os referidos no artigo 31.º, n.º 2, alínea b), do Regulamento (UE) 2021/1060 ([^538^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0574)), de estratégias de desenvolvimento local, que não as referidas no artigo 32.º do Regulamento (UE) 2021/1060;
+(i) □aplicação, em especial por grupos de parceiros públicos e privados, que não os referidos no artigo 31.º, n.º 2, alínea b), do Regulamento (UE) 2021/1060 ([^538^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0574)), de estratégias de desenvolvimento local, que não as referidas no artigo 32.º do Regulamento (UE) 2021/1060;
 
 (j) □outras formas de cooperação
 
@@ -1536,11 +1536,11 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (ii) □medidas de emergência instituídas pela autoridade pública competente;
 
-(iii) □medidas de erradicação ou contenção de pragas vegetais, aplicadas em conformidade com os artigos 17.º e 18.º, o artigo 28.º, n.^os^ 1 e 2, o artigo 29.º, n.^os^ 1 e 2, o artigo 30.º, n.º 1, e o artigo 33.º, n.º 1, do Regulamento (UE) 2016/2031 ([^539^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0575));
+(iii) □medidas de erradicação ou contenção de pragas vegetais, aplicadas em conformidade com os artigos 17.º e 18.º, o artigo 28.º, n.^os^ 1 e 2, o artigo 29.º, n.^os^ 1 e 2, o artigo 30.º, n.º 1, e o artigo 33.º, n.º 1, do Regulamento (UE) 2016/2031 ([^539^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0575));
 
-(iv) □medidas para erradicar ou conter espécies exóticas invasoras, aplicadas em conformidade com o Regulamento (UE) n.º 1143/2014 ([^540^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0576)).
+(iv) □medidas para erradicar ou conter espécies exóticas invasoras, aplicadas em conformidade com o Regulamento (UE) n.º 1143/2014 ([^540^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0576)).
 
-5. No que se refere aos danos causados por pragas vegetais, o Estado-Membro aplicou o artigo 14.º, n.º 1, da Diretiva 2009/128/CE ([^541^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0577)) e o artigo 55.º do Regulamento (CE) n.º 1107/2009 ([^542^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0578)) do Parlamento Europeu e do Conselho?
+5. No que se refere aos danos causados por pragas vegetais, o Estado-Membro aplicou o artigo 14.º, n.º 1, da Diretiva 2009/128/CE ([^541^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0577)) e o artigo 55.º do Regulamento (CE) n.º 1107/2009 ([^542^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0578)) do Parlamento Europeu e do Conselho?
 
 6. O auxílio diz respeito a uma medida em relação à qual a legislação da União preveja que as despesas devam ser suportadas pelo beneficiário?
 
@@ -1554,7 +1554,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 11. Queira confirmar que não serão concedidos auxílios individuais se se apurar que a doença ou a infestação com a praga vegetal ou as espécies exóticas invasoras foi deliberadamente provocada ou resultou da negligência do beneficiário:
 
-12. Se o auxílio for concedido relativamente a uma doença dos animais, essa doença consta da lista de doenças dos animais prevista no artigo 5.º, n.º 1, do Regulamento (UE) 2016/429 ([^543^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0579)), do anexo III do Regulamento (UE) 2021/690 ([^544^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0580)) ou da lista de doenças dos animais do Código Sanitário para os Animais Terrestres adotado pela Organização Mundial da Saúde Animal?
+12. Se o auxílio for concedido relativamente a uma doença dos animais, essa doença consta da lista de doenças dos animais prevista no artigo 5.º, n.º 1, do Regulamento (UE) 2016/429 ([^543^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0579)), do anexo III do Regulamento (UE) 2021/690 ([^544^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0580)) ou da lista de doenças dos animais do Código Sanitário para os Animais Terrestres adotado pela Organização Mundial da Saúde Animal?
 
 13. O auxílio é concedido em relação a doenças emergentes?
 
@@ -1868,9 +1868,9 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1.7. As terras agrícolas retiradas da produção serão arborizadas ou transformadas em zonas naturais no prazo de dois anos?
 
-1.8. Caso as terras agrícolas possam ser reutilizadas após 20 anos da supressão efetiva da capacidade, essas terras agrícolas serão, até essa altura, mantidas em boas condições agrícolas e ambientais, em conformidade com as normas BCAA estabelecidas no título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^545^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0581)), e com as normas de execução pertinentes, de modo a evitar efeitos negativos no ambiente?
+1.8. Caso as terras agrícolas possam ser reutilizadas após 20 anos da supressão efetiva da capacidade, essas terras agrícolas serão, até essa altura, mantidas em boas condições agrícolas e ambientais, em conformidade com as normas BCAA estabelecidas no título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 ([^545^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0581)), e com as normas de execução pertinentes, de modo a evitar efeitos negativos no ambiente?
 
-1.9. Queira confirmar que, se o encerramento de instalações for abrangido pelo âmbito de aplicação da Diretiva 2010/75 ([^546^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0582)), esse encerramento será efetuado em conformidade com os artigos 11.º e 22.º dessa diretiva.
+1.9. Queira confirmar que, se o encerramento de instalações for abrangido pelo âmbito de aplicação da Diretiva 2010/75 ([^546^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0582)), esse encerramento será efetuado em conformidade com os artigos 11.º e 22.º dessa diretiva.
 
 1.10. Queira indicar os custos elegíveis:
 
@@ -2016,7 +2016,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (a) □produtos agrícolas;
 
-(b) □produtos alimentares à base de produtos agrícolas, enumerados no anexo I do Regulamento (UE) n.º 1144/2014 ([^547^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0583)).
+(b) □produtos alimentares à base de produtos agrícolas, enumerados no anexo I do Regulamento (UE) n.º 1144/2014 ([^547^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0583)).
 
 2. Queira especificar se a atividade de promoção se destina a:
 
@@ -2038,7 +2038,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (b) □têm caráter genérico e beneficiam todos os produtores do tipo de produto em causa.
 
-6. A campanha de promoção cumpre o disposto no Regulamento (UE) n.º 1169/2011 ([^548^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0584)) e, se estas forem aplicáveis, as regras específicas de rotulagem estabelecidas para diversos produtos?
+6. A campanha de promoção cumpre o disposto no Regulamento (UE) n.º 1169/2011 ([^548^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0584)) e, se estas forem aplicáveis, as regras específicas de rotulagem estabelecidas para diversos produtos?
 
 7. A notificação inclui amostras ou maquetas do material de promoção?
 
@@ -2096,7 +2096,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (a) □o auxílio é concedido para as atividades e campanhas de promoção a que se refere o ponto 468, alínea c) e d), respetivamente, que incidem especificamente em produtos abrangidos por regimes de qualidade, a que se refere o ponto 274 das Orientações, se estiverem preenchidas as seguintes condições:
 
-(i) □a atividade de promoção ou a campanha de promoção incide especificamente em denominações reconhecidas pela União a que se refere o título II do Regulamento (UE) n.º 1151/2012 ([^549^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0585)). Neste caso, a indicação da origem dos produtos na atividade ou campanha de promoção deve corresponder exatamente à registada pela União,
+(i) □a atividade de promoção ou a campanha de promoção incide especificamente em denominações reconhecidas pela União a que se refere o título II do Regulamento (UE) n.º 1151/2012 ([^549^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0585)). Neste caso, a indicação da origem dos produtos na atividade ou campanha de promoção deve corresponder exatamente à registada pela União,
 
 (ii) □a atividade de promoção ou a campanha de promoção diz respeito a produtos abrangidos por regimes de qualidade que não os regimes de denominações reconhecidas pela União a que se refere o título II do Regulamento (UE) n.º 1151/2012. Neste caso, a indicação da origem dos produtos deve ter caráter secundário em relação à mensagem;
 
@@ -2218,7 +2218,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1. CRITÉRIOS GERAIS DE ELEGIBILIDADE
 
-1.1. O auxílio é concedido no âmbito de um plano estratégico em conformidade com o Regulamento (UE) 2021/2115 ([^553^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0589))?
+1.1. O auxílio é concedido no âmbito de um plano estratégico em conformidade com o Regulamento (UE) 2021/2115 ([^553^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0589))?
 
 1.2. Queira indicar o plano estratégico em causa e a medida ao abrigo da qual o auxílio é concedido:
 
@@ -2290,13 +2290,13 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (b) □a um prémio anual por hectare para cobrir os custos de compensação pelas perdas de rendimento agrícola e de manutenção, incluindo as atividades de limpeza precoce e tardia, por um período máximo determinado pelo Estado-Membro.
 
-2. Queira confirmar que não serão concedidos auxílios para a plantação de árvores para talhadia de rotação curta, árvores de Natal e árvores de crescimento rápido utilizadas na produção de energia, e para os investimentos em florestação que não sejam compatíveis com os objetivos climáticos e ambientais nem com os princípios de gestão sustentável da floresta definidos nas orientações pan-europeias para a florestação e a reflorestação ([^555^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0591)):
+2. Queira confirmar que não serão concedidos auxílios para a plantação de árvores para talhadia de rotação curta, árvores de Natal e árvores de crescimento rápido utilizadas na produção de energia, e para os investimentos em florestação que não sejam compatíveis com os objetivos climáticos e ambientais nem com os princípios de gestão sustentável da floresta definidos nas orientações pan-europeias para a florestação e a reflorestação ([^555^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0591)):
 
 3. Queira confirmar que as espécies plantadas são adaptadas às condições ambientais e climáticas da zona e cumprem os requisitos mínimos ambientais:
 
 4. Queira confirmar, e demonstrar através de descrições e informações adicionais, que o auxílio cumpre os seguintes requisitos mínimos ambientais:
 
-(a) □a seleção das espécies a plantar, e das zonas e dos métodos a utilizar deve ir ao encontro do objetivo de evitar uma florestação inadequada de habitats sensíveis, como turfeiras e zonas húmidas, e impactos negativos em zonas de elevado valor ecológico, incluindo zonas de elevado valor natural. Em sítios designados como pertencentes à rede Natura 2000, em conformidade com a Diretiva 92/43/CEE ([^556^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0592)) e a Diretiva 2009/147/CE ([^557^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0593)), apenas é permitida a florestação coerente com os objetivos de gestão dos sítios em causa acordados com a autoridade do Estado-Membro responsável pela implementação da rede Natura 2000;
+(a) □a seleção das espécies a plantar, e das zonas e dos métodos a utilizar deve ir ao encontro do objetivo de evitar uma florestação inadequada de habitats sensíveis, como turfeiras e zonas húmidas, e impactos negativos em zonas de elevado valor ecológico, incluindo zonas de elevado valor natural. Em sítios designados como pertencentes à rede Natura 2000, em conformidade com a Diretiva 92/43/CEE ([^556^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0592)) e a Diretiva 2009/147/CE ([^557^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0593)), apenas é permitida a florestação coerente com os objetivos de gestão dos sítios em causa acordados com a autoridade do Estado-Membro responsável pela implementação da rede Natura 2000;
 
 (b) □a seleção das espécies, variedades, ecótipos e proveniências das árvores deve ter em conta a necessidade de maior resiliência aos impactos das alterações climáticas e das catástrofes naturais, assim como as condições pedológicas e hidrológicas da zona em causa, e do eventual caráter invasivo das espécies nas condições locais, definidos pelo Estado-Membro. O beneficiário deve proteger e cuidar da floresta, pelo menos durante o período em que é pago o prémio para manutenção e compensação pelas perdas de rendimento agrícola. A proteção e os cuidados incluem tratamento, desbastes e pastagem, sempre que necessário, com vista ao desenvolvimento futuro da floresta, controlo da competição com a vegetação herbácea e prevenção da acumulação de sub-bosque vulnerável aos incêndios; No que se refere às espécies de rápido crescimento, os Estados-Membros devem definir as idades mínima e máxima de abate. A idade mínima não deve ser inferior a oito anos e a máxima não deve exceder 20 anos;
 
@@ -2392,7 +2392,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (b) ……. % do montante dos custos elegíveis nas regiões ultraperiféricas ou nas ilhas menores do mar Egeu;
 
-(c) ……. % do montante dos custos elegíveis para investimentos associados a um ou mais dos objetivos específicos em matéria de ambiente e de clima referidos no artigo 73.º, n.º 4, alínea a), subalínea i), do Regulamento (UE) 2021/2115 ([^558^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0594)).
+(c) ……. % do montante dos custos elegíveis para investimentos associados a um ou mais dos objetivos específicos em matéria de ambiente e de clima referidos no artigo 73.º, n.º 4, alínea a), subalínea i), do Regulamento (UE) 2021/2115 ([^558^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0594)).
 
 □ **Auxílios aos investimentos em infraestruturas relacionadas com o desenvolvimento, a modernização e a adaptação das florestas. (secção 2.1.6. das Orientações)**
 
@@ -2588,7 +2588,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (c) □elaboração e atualização de planos e estudos;
 
-(d) □intercâmbio e divulgação de conhecimentos e informações que contribuam para a realização de um ou mais dos objetivos específicos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^559^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0595));
+(d) □intercâmbio e divulgação de conhecimentos e informações que contribuam para a realização de um ou mais dos objetivos específicos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^559^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0595));
 
 (e) □intercâmbios de gestão florestal a curto prazo e visitas florestais que incidem, em especial, nos métodos ou tecnologias florestais sustentáveis, no desenvolvimento de novas oportunidades empresariais e novas tecnologias e na melhoria da capacidade de resistência das florestas;
 
@@ -2606,11 +2606,11 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 2. Queira confirmar que os serviços de aconselhamento abrangem as dimensões económica, ambiental e social e transmitir informações científicas e tecnológicas atualizadas desenvolvidas no âmbito das atividades de investigação e inovação.
 
-3. Queira confirmar que o aconselhamento aos proprietários florestais está associado a, pelo menos, um dos objetivos específicos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^560^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0596)):
+3. Queira confirmar que o aconselhamento aos proprietários florestais está associado a, pelo menos, um dos objetivos específicos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^560^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0596)):
 
 4. Queira especificar os objetivos específicos correspondentes definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115:
 
-5. Queira confirmar que o aconselhamento aos proprietários florestais abrange, no mínimo, as obrigações pertinentes nos termos da Diretiva 92/43/CEE ([^561^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0597)), da Diretiva 2009/147/CE ([^562^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0598)) e da Diretiva 2000/60/CE ([^563^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0599)):
+5. Queira confirmar que o aconselhamento aos proprietários florestais abrange, no mínimo, as obrigações pertinentes nos termos da Diretiva 92/43/CEE ([^561^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0597)), da Diretiva 2009/147/CE ([^562^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0598)) e da Diretiva 2000/60/CE ([^563^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0599)):
 
 6. Queira especificar as obrigações pertinentes nos termos da Diretiva 92/43/CEE, da Diretiva 2009/147/CE e da Diretiva 2000/60/CE abrangidas pelo aconselhamento:
 
@@ -2636,7 +2636,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 1. TIPO DE AUXÍLIO
 
-1.1. O auxílio é concedido para promover uma cooperação que contribui para alcançar um ou mais dos objetivos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^564^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0600))?
+1.1. O auxílio é concedido para promover uma cooperação que contribui para alcançar um ou mais dos objetivos definidos no artigo 6.º, n.º 1, do Regulamento (UE) 2021/2115 ([^564^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0600))?
 
 1.2. A cooperação envolve, pelo menos, dois intervenientes?
 
@@ -2666,7 +2666,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 (f) □intervenções coletivas destinadas à atenuação das alterações climáticas e adaptação às mesmas;
 
-(g) □aplicação, em especial por grupos de parceiros públicos e privados que não os referidos no artigo 31.º, n.º 2, alínea b), do Regulamento (UE) 2021/1060 ([^565^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0601)), de estratégias de desenvolvimento local que não as referidas no artigo 32.º do Regulamento (UE) 2021/1060.
+(g) □aplicação, em especial por grupos de parceiros públicos e privados que não os referidos no artigo 31.º, n.º 2, alínea b), do Regulamento (UE) 2021/1060 ([^565^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0601)), de estratégias de desenvolvimento local que não as referidas no artigo 32.º do Regulamento (UE) 2021/1060.
 
 2.2. Se o auxílio for concedido para a criação de polos e redes, é concedido unicamente a polos e redes recém-constituídos e aos que iniciam uma nova atividade?
 
@@ -2784,7 +2784,7 @@ Queira indicar outras informações consideradas pertinentes para a apreciação
 
 2.3.2. Queira descrever mais pormenorizadamente a medida e os custos elegíveis:
 
-2.3.3. Queira confirmar que as medidas destinadas à aplicação da Diretiva 92/43/CEE ([^568^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0604)) e da Diretiva 2009/147/CE ([^569^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0605)) estão excluídas deste tipo de auxílios (estas medidas devem ser incluídas no formulário correspondente à parte II, secção 2.2, das Orientações).
+2.3.3. Queira confirmar que as medidas destinadas à aplicação da Diretiva 92/43/CEE ([^568^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0604)) e da Diretiva 2009/147/CE ([^569^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0605)) estão excluídas deste tipo de auxílios (estas medidas devem ser incluídas no formulário correspondente à parte II, secção 2.2, das Orientações).
 
 2.4. **□Auxílios à manutenção de estradas para a prevenção dos incêndios florestais**
 

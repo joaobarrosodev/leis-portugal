@@ -1,6 +1,6 @@
 ### FICHA DE INFORMAÇÕES GERAIS PARA AS ORIENTAÇÕES RELATIVAS AOS AUXÍLIOS ESTATAIS NO SETOR DAS PESCAS E DA AQUICULTURA
 
-*Queira ter em consideração que a presente ficha de informações gerais para a notificação dos auxílios se aplica a todos os setores abrangidos pelas Orientações relativas aos auxílios estatais no setor das pescas e da aquicultura* ([^606^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0642)) *(«Orientações»). Além disso, para cada medida abrangida pelas Orientações, queira preencher a correspondente ficha de informações complementares.*
+*Queira ter em consideração que a presente ficha de informações gerais para a notificação dos auxílios se aplica a todos os setores abrangidos pelas Orientações relativas aos auxílios estatais no setor das pescas e da aquicultura* ([^606^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0642)) *(«Orientações»). Além disso, para cada medida abrangida pelas Orientações, queira preencher a correspondente ficha de informações complementares.*
 
 APRECIAÇÃO DA COMPATIBILIDADE NOS TERMOS DO ARTIGO 107.º, N.º 3, ALÍNEA C), DO TRATADO
 
@@ -60,7 +60,7 @@ A medida de auxílio estatal preenche as condições seguintes?
 
 1.2.7. O pedido de auxílio incluirá, pelo menos, o nome do requerente e a dimensão da empresa, uma descrição do projeto ou da atividade, nomeadamente a sua localização e as datas de início e conclusão, o montante de auxílio necessário para a sua execução e uma lista dos custos elegíveis?
 
-1.2.8. O auxílio será concedido a grandes empresas ([^607^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0643))?
+1.2.8. O auxílio será concedido a grandes empresas ([^607^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0643))?
 
 1.2.9. Caso a resposta à questão anterior seja afirmativa, os beneficiários que sejam grandes empresas irão explicar no pedido de auxílio a situação que se verificaria sem o auxílio (designada por «cenário contrafactual» ou «projeto ou atividade alternativa») e apresentar documentos que comprovem o cenário contrafactual descrito no pedido?
 
@@ -70,7 +70,7 @@ A medida de auxílio estatal preenche as condições seguintes?
 
 (a) o regime de auxílios estabelece um direito ao auxílio com base em critérios objetivos e sem que o Estado-Membro exerça qualquer outro poder discricionário; e
 
-(b) o regime de auxílios foi adotado e encontra-se em vigor antes do início dos trabalhos relacionados com o projeto ou atividade que beneficiam do auxílio ([^608^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0644))?
+(b) o regime de auxílios foi adotado e encontra-se em vigor antes do início dos trabalhos relacionados com o projeto ou atividade que beneficiam do auxílio ([^608^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0644))?
 
 1.2.12. O auxílio insere-se numa das seguintes categorias previstas nas Orientações?
 

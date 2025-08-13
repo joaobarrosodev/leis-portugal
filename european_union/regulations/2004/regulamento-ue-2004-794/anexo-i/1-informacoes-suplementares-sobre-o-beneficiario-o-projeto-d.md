@@ -40,7 +40,7 @@ Data prevista em que se atinge a capacidade de produção plena:
 | --- | --- | --- | --- |
 | Tipo de obras | Financiamento | Estrutura dos custos | Calendarização |
 
-1.2.4. Apresentar uma síntese de (i) os custos totais elegíveis de investimento ([^579^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0615)) de natureza económica, e (ii) os custos totais elegíveis de natureza não económica. Os custos devem ser atualizados para o seu valor atual; indicar a taxa de atualização. Indicar nessa síntese que partes do auxílio notificado se destinarão a apoiar investimentos da categoria (i) e (ii), respetivamente:
+1.2.4. Apresentar uma síntese de (i) os custos totais elegíveis de investimento ([^579^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0615)) de natureza económica, e (ii) os custos totais elegíveis de natureza não económica. Os custos devem ser atualizados para o seu valor atual; indicar a taxa de atualização. Indicar nessa síntese que partes do auxílio notificado se destinarão a apoiar investimentos da categoria (i) e (ii), respetivamente:
 
 1.2.5. No caso de serem também financiados pelo auxílio estatal custos de investimento relacionados com atividades não aeronáuticas de natureza económica: explicar em que se baseiam as autoridades para considerar o auxílio compatível com o mercado interno:
 

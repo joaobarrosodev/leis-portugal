@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-04-30 | Regulamento(CE) n.o 794/2004 da Comissão, de 21 de Abril 2004, relativoà aplicação do Regulamento (CE) n.o 659/1999 |
 | 2025-07-03 | M1 e mais 10 atos |
+| 2025-08-13 | leis-portugal (ato por identificar) |

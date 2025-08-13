@@ -1,6 +1,6 @@
 ### FICHA DE INFORMAÇÕES COMPLEMENTARES RELATIVA AOS AUXÍLIOS AO FUNCIONAMENTO PARA AEROPORTOS
 
-*Recomenda-se que a presente ficha de informações complementares seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer auxílio ao funcionamento individual abrangido pelas Orientações em matéria de auxílios estatais a aeroportos e companhias aéreas* ([^585^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0621)) *.*
+*Recomenda-se que a presente ficha de informações complementares seja preenchida juntamente com o formulário «Informações gerais» para a notificação de qualquer auxílio ao funcionamento individual abrangido pelas Orientações em matéria de auxílios estatais a aeroportos e companhias aéreas* ([^585^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0621)) *.*
 
 1. INFORMAÇÕES SUPLEMENTARES SOBRE O BENEFICIÁRIO E RESPETIVAS ATIVIDADES
 
@@ -32,7 +32,7 @@ Ano Número total de passageiros
 
 1.2.3. *No caso de auxílios individuais ao funcionamento: queira fornecer o plano de negócios que o beneficiário implementou no período de 2009-2013, e que tenciona implementar até 4 de abril de 2027. Queira descrever os pressupostos subjacentes a esses planos de negócios.*
 
-1.2.4. *No caso de auxílios individuais ao funcionamento: queira apresentar uma descrição sumária das perdas de exploração* ([^587^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0623))*incorridas pelo beneficiário no período de 2009-2013, bem como das previsões de perdas de exploração no restante período, até 4 de abril de 2027. Queira fornecer os dados sob a forma de um quadro estruturado do seguinte modo:*
+1.2.4. *No caso de auxílios individuais ao funcionamento: queira apresentar uma descrição sumária das perdas de exploração* ([^587^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0623))*incorridas pelo beneficiário no período de 2009-2013, bem como das previsões de perdas de exploração no restante período, até 4 de abril de 2027. Queira fornecer os dados sob a forma de um quadro estruturado do seguinte modo:*
 
 | Receitas |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -43,13 +43,13 @@ Ano Número total de passageiros
 | … |  |  |  |  |
 | Resultados de exploração |  |  |  |  |
 
-1.2.5. *No caso de auxílios individuais ao funcionamento: queira fornecer cópia dos relatórios financeiros dos aeroportos elegíveis* ([^588^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0624))*nos cinco anos anteriores ao ano do pedido de auxílio ao funcionamento.*
+1.2.5. *No caso de auxílios individuais ao funcionamento: queira fornecer cópia dos relatórios financeiros dos aeroportos elegíveis* ([^588^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0624))*nos cinco anos anteriores ao ano do pedido de auxílio ao funcionamento.*
 
 1.2.6. *Queira especificar as medidas adotadas para evitar a sobrecompensação e para recuperar os montantes em excesso pagos ao beneficiário.*
 
 1.3. **Atividades de serviços aeroportuários**
 
-1.3.1. *Queira especificar os serviços aeroportuários elegíveis* ([^589^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0625))*e as categorias de custos de exploração elegíveis* ([^590^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0626))*no que respeita à prestação destes serviços.*
+1.3.1. *Queira especificar os serviços aeroportuários elegíveis* ([^589^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0625))*e as categorias de custos de exploração elegíveis* ([^590^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0626))*no que respeita à prestação destes serviços.*
 
 1.4. **Atividades correspondentes a atribuições de serviço público**
 
@@ -79,7 +79,7 @@ Ano Número total de passageiros
 
 2.2.2. *A medida notificada diz respeito ao operador de um novo aeroporto?*
 
-2.2.3. *No caso de auxílios individuais ao funcionamento: o aeroporto beneficiário está localizado na mesma zona de influência* ([^591^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0627))*de outro aeroporto com capacidade disponível?*
+2.2.3. *No caso de auxílios individuais ao funcionamento: o aeroporto beneficiário está localizado na mesma zona de influência* ([^591^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0627))*de outro aeroporto com capacidade disponível?*
 
 2.2.4. *No caso de auxílios individuais ao funcionamento: se a resposta ao ponto 2.2.3 for negativa, queira especificar a dimensão e a forma da zona de influência. Queira fornecer informações, identificando o efeito provável no tráfego dos outros aeroportos localizados nessa zona de influência. Essa informação deverá ser parte integrante do plano de negócios do aeroporto beneficiário e basear-se em previsões sólidas do tráfego de passageiros e de carga.*
 
@@ -89,7 +89,7 @@ Ano Número total de passageiros
 
 2.4. **Adequação da medida**
 
-2.4.1. *Queira demonstrar que o auxílio em causa é adequado para alcançar o objetivo pretendido ou resolver os problemas a que pretende dar resposta. Em especial, queira explicar de que forma as autoridades determinaram que o mesmo objetivo não podia ser alcançado, ou o mesmo problema não podia ser resolvido, através de instrumentos políticos ou de auxílio que causem menos distorções. Se o auxílio for concedido sob uma forma que proporcione uma vantagem pecuniária direta* ([^592^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0628))*, queira demonstrar por que razão não são adequadas outras formas de auxílio que causem potencialmente menos distorções, como os adiantamentos reembolsáveis, ou outras formas de auxílio que se baseiem em instrumentos de dívida ou de capitais próprios* ([^593^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0629))*:*
+2.4.1. *Queira demonstrar que o auxílio em causa é adequado para alcançar o objetivo pretendido ou resolver os problemas a que pretende dar resposta. Em especial, queira explicar de que forma as autoridades determinaram que o mesmo objetivo não podia ser alcançado, ou o mesmo problema não podia ser resolvido, através de instrumentos políticos ou de auxílio que causem menos distorções. Se o auxílio for concedido sob uma forma que proporcione uma vantagem pecuniária direta* ([^592^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0628))*, queira demonstrar por que razão não são adequadas outras formas de auxílio que causem potencialmente menos distorções, como os adiantamentos reembolsáveis, ou outras formas de auxílio que se baseiem em instrumentos de dívida ou de capitais próprios* ([^593^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0629))*:*
 
 2.4.2. *No caso de auxílios individuais ao funcionamento: o montante de auxílio foi estabelecido* ex ante *como um montante fixo que cobre o défice de financiamento dos custos de exploração previsto, determinado com base no plano de negócios do beneficiário?*
 
@@ -97,7 +97,7 @@ Ano Número total de passageiros
 
 2.4.4. *Em caso de respostas negativas aos pontos 2.4.2 e 2.4.3, queira especificar: a) o grau de incerteza das previsões de custos e receitas e b) quaisquer assimetrias de informação que impeçam as autoridades nacionais de calcular* ex ante *o montante do auxílio com base no plano de negócios.*
 
-2.4.5. *Em caso de respostas negativas aos pontos 2.4.2 e 2.4.3, queira confirmar que o montante máximo de auxílio ao funcionamento foi/será estabelecido de acordo com um modelo assente na média dos défices de financiamento dos custos de exploração previsto* ([^594^](http://publications.europa.eu/resource/cellar/373ea4e1-77ba-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0630))*durante o período de cinco anos de 2009 a 2013.*
+2.4.5. *Em caso de respostas negativas aos pontos 2.4.2 e 2.4.3, queira confirmar que o montante máximo de auxílio ao funcionamento foi/será estabelecido de acordo com um modelo assente na média dos défices de financiamento dos custos de exploração previsto* ([^594^](http://publications.europa.eu/resource/cellar/e99bb9c5-a385-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0630))*durante o período de cinco anos de 2009 a 2013.*
 
 2.4.6. *Queira confirmar que o montante do auxílio ao funcionamento não será aumentado* ex post.
 
