@@ -1,6 +1,6 @@
 ### Lista de substâncias inventariadas
 
-| Substância | Designação NC (se diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0009) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0010) |
+| Substância | Designação NC (se diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0009) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0010) |
 | --- | --- | --- | --- |
 | 1-fenil-2-propanona | Fenilacetona | 2914 31 00 | 103-79-7 |
 | [▼M7](http://publications.europa.eu/resource/celex/32023R0196) |  |  |  |
@@ -8,10 +8,10 @@
 | [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
 | *Alfa*-fenilacetoacetato de metilo (MAPA) |  | 2918 30 00 | 16648-44-5 |
 | [▼M6](http://publications.europa.eu/resource/celex/32022R1518) |  |  |  |
-| Alfa-fenilacetoacetato de etilo (EAPA) [(^4^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0012) |  | ex 2918 30 00 | 5413-05-8 |
+| Alfa-fenilacetoacetato de etilo (EAPA) [(^4^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0012) |  | ex 2918 30 00 | 5413-05-8 |
 | [▼M8](http://publications.europa.eu/resource/celex/32024R1331) ————— |  |  |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32024R1331) |  |  |  |
-| Ácido 2-metil-3-feniloxirano-2-carboxílico (ácido BMK-glicídico) [(^6^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0014) |  | 2918 99 90 | 25547-51-7 |
+| Ácido 2-metil-3-feniloxirano-2-carboxílico (ácido BMK-glicídico) [(^6^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0014) |  | 2918 99 90 | 25547-51-7 |
 | [▼B](http://publications.europa.eu/resource/celex/32004R0273) |  |  |  |
 | Ácido N-acetilantranílico | Ácido 2-acetamido-benzóico | 2924 23 00 | 89-52-1 |
 | [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
@@ -25,11 +25,11 @@
 | Safrole |  | 2932 94 00 | 94-59-7 |
 | [▼M8](http://publications.europa.eu/resource/celex/32024R1331) ————— |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32022R1518) |  |  |  |
-| 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo (MAMDPA) [(^5^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0013) | 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo | ex 2932 99 00 | 1369021-80-6 |
+| 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo (MAMDPA) [(^5^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0013) | 3-oxo-2-(3,4-metilenodioxifenil)butanoato de metilo | ex 2932 99 00 | 1369021-80-6 |
 | [▼M8](http://publications.europa.eu/resource/celex/32024R1331) |  |  |  |
-| Ácido 3-(1,3-benzodioxol-5-il)-2-metiloxirano-2-carboxílico (ácido PMK-glicídico) [(^7^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0015) |  | 2932 99 00 | 2167189-50-4 |
+| Ácido 3-(1,3-benzodioxol-5-il)-2-metiloxirano-2-carboxílico (ácido PMK-glicídico) [(^7^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0015) |  | 2932 99 00 | 2167189-50-4 |
 | [▼M8](http://publications.europa.eu/resource/celex/32024R1331) |  |  |  |
-| (2-(3,4-metilenodioxifenil)acetil)Malonato de isopropilideno (IMDPAM) [(^8^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0016) | IMDPAM | 2932 99 00 |  |
+| (2-(3,4-metilenodioxifenil)acetil)Malonato de isopropilideno (IMDPAM) [(^8^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0016) | IMDPAM | 2932 99 00 |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32023R0196) |  |  |  |
 | *N*-fenil-1-(2-feniletil)piperidina-4-amina | 4-anilino-*N*-fenetilpiperidina (ANPP) | 2933 36 00 | 21409-26-7 |
 | 1-(2-feniletil)piperidina-4-ona | *N*-fenetil-4-piperidona (NPP) | 2933 37 00 | 39742-60-4 |
@@ -37,6 +37,9 @@
 | *N*-fenilpiperidina-4-amina (4-AP) |  | 2933 39 99 | 23056-29-3 |
 | 4-anilinopiperidina-1-carboxilato de *terc*-butilo (1-boc-4-AP) |  | 2933 39 99 | 125541-22-2 |
 | *N*-fenil-*N*-(piperidina-4-il)propanamida (norfentanilo) |  | 2933 39 99 | 1609-66-1 |
+| [▼M9](http://publications.europa.eu/resource/celex/32025R1475) |  |  |  |
+| 4-piperidona | Piperidin-4-ona | 2933 39 99 | 41661-47-6 |
+| 1-boc-4-piperidona | 4-oxopiperidina-1-carboxilato de *terc*-butilo | 2933 39 99 | 79099-07-3 |
 | [▼B](http://publications.europa.eu/resource/celex/32004R0273) |  |  |  |
 | Efedrina |  | 2939 41 00 | 299-42-3 |
 | Pseudoefedrina |  | 2939 42 00 | 90-82-4 |
@@ -44,7 +47,7 @@
 | Ergometrina |  | 2939 61 00 | 60-79-7 |
 | Ergotamina |  | 2939 62 00 | 113-15-5 |
 | Ácido lisérgico |  | 2939 63 00 | 82-58-6 |
-| As formas estereoisoméricas das substâncias listadas nesta categoria que não sejam catina [(^3^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0011), sempre que a existência de tais formas seja possível. |  |  |  |
+| As formas estereoisoméricas das substâncias listadas nesta categoria que não sejam catina [(^3^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0011), sempre que a existência de tais formas seja possível. |  |  |  |
 | Os sais das substâncias listadas nesta categoria, sempre que a existência de tais sais seja possível e que não sejam os sais de catina. |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32016R1443) |  |  |  |
 | (1R,2S)-(-)-Cloroefedrina |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) 2939 79 90 **◄** | 110925-64-9 |
@@ -55,7 +58,7 @@
 
 **CATEGORIA 2**
 
-| Substância | Designação NC (se diferente) | Código NC [(^17^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0017) | N.º CAS [(^18^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0018) |
+| Substância | Designação NC (se diferente) | Código NC [(^17^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0017) | N.º CAS [(^18^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0018) |
 | --- | --- | --- | --- |
 | [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
 | Fósforo vermelho |  | [**►M8**](http://publications.europa.eu/resource/celex/32024R1331) 2804 70 10 **◄** | 7723-14-0 |
@@ -63,7 +66,7 @@
 | Anidrido acético |  | 2915 24 00 | 108-24-7 |
 | Os sais das substâncias listadas nesta categoria, sempre que a existência de tais sais seja possível. |  |  |  |
 
-| Substância | Designação NC (se diferente) | Código NC [(^17^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0017) | N.º CAS [(^18^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0018) |
+| Substância | Designação NC (se diferente) | Código NC [(^17^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0017) | N.º CAS [(^18^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0018) |
 | --- | --- | --- | --- |
 | Ácido fenilacético |  | 2916 34 00 | 103-82-2 |
 | Ácido antranílico |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) [**►C1**](http://publications.europa.eu/resource/celex/32020R1737R%2803%29) 2922 43 00 **◄** **◄** | 118-92-3 |
@@ -71,7 +74,7 @@
 | Permanganato de potássio |  | 2841 61 00 | 7722-64-7 |
 | Os sais das substâncias listadas nesta categoria, sempre que a existência de tais sais seja possível. |  |  |  |
 
-| Substância | Designação NC (se diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0019) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/bb7dc8a7-2d9e-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0020) |
+| Substância | Designação NC (se diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0019) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/7939013e-7d50-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0020) |
 | --- | --- | --- | --- |
 | Ácido clorídrico | Cloreto de hidrogénio | 2806 10 00 | 7647-01-0 |
 | Ácido sulfúrico |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) 2807 00 00 **◄** | 7664-93-9 |
