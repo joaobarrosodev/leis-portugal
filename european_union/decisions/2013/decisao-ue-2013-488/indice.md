@@ -148,11 +148,11 @@
 
 [DEFINIÇÕES](anexo-vi/definicoes.md)
 
-## APÊNDICE B
+## Apêndice B
 
 [EQUIVALÊNCIA DAS CLASSIFICAÇÕES DE SEGURANÇA](anexo-vi/equivalencia-das-classificacoes-de-seguranca.md)
 
-## APÊNDICE C
+## Apêndice C
 
 [LISTA DAS AUTORIDADES NACIONAIS DE SEGURANÇA (ANS)](anexo-vi/lista-das-autoridades-nacionais-de-seguranca-ans.md)
 
@@ -160,8 +160,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ca78a6ba-fa34-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Decisão 2011/292/UE do Conselho, de 31 de março de 2011, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 141 de 27.5.2011, p. 17).
+> ([^1^](http://publications.europa.eu/resource/cellar/3141c50f-c4af-11f0-8da2-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Decisão 2011/292/UE do Conselho, de 31 de março de 2011, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 141 de 27.5.2011, p. 17).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ca78a6ba-fa34-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Decisão 2001/264/CE do Conselho, de 19 de março de 2001, que aprova as regras de segurança do Conselho (JO L 101 de 11.4.2001, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/3141c50f-c4af-11f0-8da2-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Decisão 2001/264/CE do Conselho, de 19 de março de 2001, que aprova as regras de segurança do Conselho (JO L 101 de 11.4.2001, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ca78a6ba-fa34-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho, de 29 de fevereiro de 1968, que fixa o Estatuto dos Funcionários das Comunidades Europeias assim como o Regime aplicável aos outros agentes destas Comunidades, e institui medidas especiais temporariamente aplicáveis aos funcionários da Comissão (JO L 56 de 4.3.1968, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/3141c50f-c4af-11f0-8da2-01aa75ed71a1.0019.02/DOC_2#src.E0003)) Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho, de 29 de fevereiro de 1968, que fixa o Estatuto dos Funcionários das Comunidades Europeias assim como o Regime aplicável aos outros agentes destas Comunidades, e institui medidas especiais temporariamente aplicáveis aos funcionários da Comissão (JO L 56 de 4.3.1968, p. 1).

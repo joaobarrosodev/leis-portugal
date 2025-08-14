@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-26 | Decisão do Conselho de 14 de abril de 2014 |
 | 2019-12-30 | REGULAMENTO (UE) 2019/2247 |
 | 2021-07-01 | DECISÃO (UE) 2021/1075 DO CONSELHO de 21 de junho de 2021 |
+| 2025-08-14 | DECISÃO (UE) 2025/1540 DO CONSELHO de 18 de julho de 2025 |
