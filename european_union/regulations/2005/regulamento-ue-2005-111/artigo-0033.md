@@ -1,8 +1,8 @@
 ###### Artigo 33.º
 
-1. O tratamento de dados pessoais pelas autoridades competentes nos Estados-Membros deve ser realizado nos termos das disposições legais, regulamentares e administrativas que transpõem a Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/37f22dbb-2d70-11ef-a61b-01aa75ed71a1.0019.02/DOC_1#E0007)) e sob a supervisão da autoridade de controlo do Estado-Membro referida no artigo 28.º da mesma diretiva.
+1. O tratamento de dados pessoais pelas autoridades competentes nos Estados-Membros deve ser realizado nos termos das disposições legais, regulamentares e administrativas que transpõem a Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/d6b370f2-7d38-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0007)) e sob a supervisão da autoridade de controlo do Estado-Membro referida no artigo 28.º da mesma diretiva.
 
-2. O tratamento de dados pessoais pela Comissão, incluindo para efeitos da base de dados europeia, é efetuado nos termos do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/37f22dbb-2d70-11ef-a61b-01aa75ed71a1.0019.02/DOC_1#E0008)) e sob a supervisão da Autoridade Europeia para a Proteção de Dados.
+2. O tratamento de dados pessoais pela Comissão, incluindo para efeitos da base de dados europeia, é efetuado nos termos do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/d6b370f2-7d38-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0008)) e sob a supervisão da Autoridade Europeia para a Proteção de Dados.
 
 3. Nenhuma categoria especial de dados na aceção do artigo 8.º, n.º 1, da Diretiva 95/46/CE pode ser tratada para fins do presente regulamento.
 
