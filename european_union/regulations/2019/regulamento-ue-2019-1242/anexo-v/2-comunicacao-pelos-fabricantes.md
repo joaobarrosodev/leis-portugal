@@ -4,7 +4,7 @@
 
 a) Nome do fabricante conforme indicado no certificado de conformidade ou certificado de homologação individual;
 
-b) Código de identificação mundial do fabricante (WMI) definido no Regulamento (UE) n.º 19/2011 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/115e4605-3898-11ef-b441-01aa75ed71a1.0020.02/DOC_3#E0040)) a utilizar nos números de identificação de veículo dos veículos pesados novos a colocar no mercado;
+b) Código de identificação mundial do fabricante (WMI) definido no Regulamento (UE) n.º 19/2011 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0040)) a utilizar nos números de identificação de veículo dos veículos pesados novos a colocar no mercado;
 
 c) Ponto de contacto responsável pela transmissão dos dados à Agência Europeia do Ambiente.
 

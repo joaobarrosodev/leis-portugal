@@ -6,4 +6,4 @@ a) No caso dos veículos pesados da categoria N, ao fabricante de veículos na a
 
 b) No caso dos veículos pesados da categoria M, ao fabricante do veículo primário na aceção do artigo 3.º, ponto 29), do Regulamento (UE) 2017/2400;
 
-c) No caso dos veículos pesados da categoria O, ao fabricante de veículos na aceção do artigo 2.º, ponto 5), do Regulamento de Execução (UE) 2022/1362 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/115e4605-3898-11ef-b441-01aa75ed71a1.0020.02/DOC_3#E0008)).
+c) No caso dos veículos pesados da categoria O, ao fabricante de veículos na aceção do artigo 2.º, ponto 5), do Regulamento de Execução (UE) 2022/1362 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0008)).

@@ -2,7 +2,7 @@
 
 1.1.1. Para os veículos pesados da categoria N, o subgrupo de veículos *sg* é definido do seguinte modo:
 
-| Grupo de veículos nos termos do anexo I do Regulamento (UE) 2017/2400 | Tipo de cabina | Potência do motor | Autonomia (OR) | Subgrupo de veículos (*sg*) atribuído para efeitos do presente regulamento [(^*1^)](http://publications.europa.eu/resource/cellar/115e4605-3898-11ef-b441-01aa75ed71a1.0020.02/DOC_3#E0015) |  |
+| Grupo de veículos segundo o anexo I do Regulamento (UE) 2017/2400 | Tipo de cabina | Potência do motor | Autonomia (OR) | Subgrupo de veículos (*sg*) atribuído para efeitos do presente regulamento [(^1^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0015) |  |
 | --- | --- | --- | --- | --- | --- |
 | Outros veículos que não os veículos de serviço | Veículos de serviço |  |  |  |  |
 | 53 e veículos pesados com nível nulo de emissões do 51 | Todos | 53 | 53v |  |  |
@@ -11,25 +11,28 @@
 | 1 | Todos | 1 | 1v |  |  |
 | 2 | Todos | 2 | 2v |  |  |
 | 3 | Todos | 3 | 3v |  |  |
-| 4 | Todos | <170 kW | Todos | 4-UD | 4v |
-| Cabina curta | ≥170 kW | Todos | 4-RD |  |  |
-| Cabina-cama | ≥170 kW e <265 kW |  |  |  |  |
-| Cabina-cama | ≥265 kW | < 350 km |  |  |  |
-| Cabina-cama | ≥265 kW | ≥ 350 km | 4-LH |  |  |
-| 9 | Cabina curta | Todos | Todos | 9-RD | 9v |
-| Cabina-cama | Todos | < 350 km |  |  |  |
-| Cabina-cama | Todos | ≥ 350 km | 9-LH |  |  |
+| 4 | Todos | < 170 kW | Todos | 4-UD | 4v |
+| Cabina curta | ≥ 170 kW | Todos | 4-RD |  |  |
+| Cabina-cama | ≥ 170 kW e < 265 kW |  |  |  |  |
+| Cabina-cama | ≥ 265 kW | < 350 km |  |  |  |
+| Cabina-cama | ≥ 265 kW | ≥ 350 km | 4-LH |  |  |
 | 5 | Cabina curta | Todos | Todos | 5-RD | 5v |
 | Cabina-cama | < 265 kW |  |  |  |  |
 | Cabina-cama | ≥ 265 kW | < 350 km |  |  |  |
 | Cabina-cama | ≥ 265 kW | ≥ 350 km | 5-LH |  |  |
+| 9 | Cabina curta | Todos | Todos | 9-RD | 9v |
+| Cabina-cama | Todos | < 350 km |  |  |  |
+| Cabina-cama | Todos | ≥ 350 km | 9-LH |  |  |
 | 10 | Cabina curta | Todos | Todos | 10-RD | 10v |
 | Cabina-cama | Todos | < 350 km |  |  |  |
 | Cabina-cama | Todos | ≥ 350 km | 10-LH |  |  |
-| 11 | Todos | 11 | 11v |  |  |
-| 12 | Todos | 12 | 12v |  |  |
-| 16 | Todos | 16 | 16v |  |  |
-| (^*1^) Para o cálculo das percentagens de veículos e das emissões específicas médias de CO2 dos fabricantes dos períodos de referência dos anos de 2030 a 2034, de acordo com os pontos 2.4 e 2.7, respetivamente, os veículos de serviço com nível nulo de emissões da categoria N são atribuídos do seguinte modo: |  |  |  |  |  |
+| 11 | Todos, excluindo os camiões de conjunto extrapesado | 11 | 11v |  |  |
+| Todos, apenas os camiões de conjunto extrapesado | 11-EHC |  |  |  |  |
+| 12 | Todos, excluindo os camiões de conjunto extrapesado | 12 | 12v |  |  |
+|  | Todos, apenas os camiões de conjunto extrapesado | 12-EHC |  |  |  |
+| 16 | Todos, excluindo os camiões de conjunto extrapesado | 16 | 16v |  |  |
+|  | Todos, apenas os camiões de conjunto extrapesado | 16-EHC |  |  |  |
+| (^1^) Para o cálculo das percentagens de veículos e das emissões específicas médias de CO2 dos fabricantes dos períodos de referência dos anos de 2030 a 2034, de acordo com os pontos 2.4 e 2.7, respetivamente, os veículos de serviço com nível nulo de emissões da categoria N são atribuídos do seguinte modo: |  |  |  |  |  |
 
 Veículo de serviço com nível nulo de emissões no subgrupo de veículos Atribuído ao subgrupo de veículos
 
