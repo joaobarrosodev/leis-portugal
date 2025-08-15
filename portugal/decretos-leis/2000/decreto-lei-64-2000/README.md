@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-04-22 | Decreto-Lei n.º 64/2000 |
 | 2008-08-08 | Decreto-Lei n.º 155/2008 |
 | 2022-01-01 | Lei n.º 96/2021 |
+| 2025-08-15 | Decreto-Lei n.º 94/2025 |

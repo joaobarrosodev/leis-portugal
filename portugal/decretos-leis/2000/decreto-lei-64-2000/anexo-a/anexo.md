@@ -40,7 +40,7 @@ Animais criados ao ar livre
 
 Equipamento automático ou mecânico
 
-15 - Todo o equipamento automático ou mecânico indispensável para a saúde e o bem-estar dos animais, incluindo sistemas de deteção de incêndio, deve ser inspecionado, pelo menos, uma vez ao dia e quaisquer anomalias detetadas devem ser imediatamente corrigidas ou, quando tal não for possível, devem ser tomadas medidas para salvaguardar a saúde e o bem-estar dos animais.
+15 - Todo o equipamento automático ou mecânico indispensável para a saúde e o bem-estar dos animais deve ser inspeccionado, pelo menos, uma vez ao dia e quaisquer anomalias eventualmente detectadas devem ser imediatamente corrigidas ou, quando tal não for possível, devem ser tomadas medidas para salvaguardar a saúde e o bem-estar dos animais.
 
 16 - Quando a saúde e o bem-estar dos animais depender de sistemas de ventilação artificial, devem ser tomadas providências para que exista um sistema de recurso alternativo adequado, que garanta uma renovação do ar suficiente para manter a saúde e o bem-estar dos animais na eventualidade de uma falha do sistema principal e, ainda, deve existir um sistema de alarme que advirta de qualquer avaria, o qual deve ser testado regularmente.
 
@@ -71,5 +71,7 @@ Sistema de deteção de incêndio
 25 - As explorações pecuárias de classe 1 e de classe 2 em regime intensivo, nos termos do anexo i do Decreto-Lei n.º 81/2013, de 14 de junho, devem dispor de sistemas de deteção de incêndio nos locais onde os animais estejam detidos.
 
 > Nota: [Artigo 4.º, Lei n.º 96/2021 - Diário da República n.º 251/2021, Série I de 2021-12-29](https://diariodarepublica.pt/dr/detalhe/lei/96-2021-176714549) As instalações pecuárias referidas no ponto 25 do presente anexo, já existentes, dispõem de um prazo de um ano após 1 de janeiro de 2022 para proceder à implementação de sistemas de deteção de incêndios.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 94/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2025-928937304), em vigor a partir de 2025-08-15
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 96/2021 - Diário da República n.º 251/2021, Série I de 2021-12-29](https://diariodarepublica.pt/dr/detalhe/lei/96-2021-176714549), em vigor a partir de 2022-01-01
