@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-07-25 | Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho, de 20 de junho de 2019 |
+| 2025-08-15 | REGULAMENTO DELEGADO (UE) 2023/205 |

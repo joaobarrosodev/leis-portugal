@@ -30,4 +30,4 @@ Para efeitos do presente regulamento, entende-se por:
 
 14) «Transmissão eletrónica de informações», o processo de transmissão de informações codificadas digitalmente, mediante a utilização de um formato estruturado passível de revisão que pode ser usado diretamente para armazenamento e tratamento de dados por computador;
 
-15) «Prestador de serviços portuários», qualquer pessoa singular ou coletiva que preste uma ou mais das categorias de serviços portuários enumeradas no artigo 1.º, n.º 2, do Regulamento (UE) 2017/352 do Parlamento Europeu e do Conselho [([^13])](http://publications.europa.eu/resource/cellar/b4cf0abe-ae8d-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#ntr13-L_2019198PT.01006401-E0013).
+15) «Prestador de serviços portuários», qualquer pessoa singular ou coletiva que preste uma ou mais das categorias de serviços portuários enumeradas no artigo 1.º, n.º 2, do Regulamento (UE) 2017/352 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/028a9e3d-720f-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0001)).
