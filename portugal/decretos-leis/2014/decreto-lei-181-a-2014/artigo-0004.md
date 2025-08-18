@@ -21,3 +21,5 @@ f) A ausência de condicionantes jurídicas ou económico-financeiras do interes
 g) A respetiva experiência técnica e de gestão no setor da aviação, a sua idoneidade e capacidade financeira, bem como as garantias eventualmente prestadas para cumprimento dos critérios constantes das alíneas anteriores, e
 
 h) Outras condições específicas adequadas, a definir por resolução do Conselho de Ministros.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 92/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2025-928937302), em vigor a partir de 2025-08-18

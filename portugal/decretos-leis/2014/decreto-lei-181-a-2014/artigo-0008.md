@@ -35,3 +35,5 @@ e) Fixar a quantidade mínima de ações que podem ser adquiridas por cada traba
 f) Fixar o preço unitário de venda das ações;
 
 g) Determinar a existência e o prazo do período de indisponibilidade.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 92/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2025-928937302), em vigor a partir de 2025-08-18

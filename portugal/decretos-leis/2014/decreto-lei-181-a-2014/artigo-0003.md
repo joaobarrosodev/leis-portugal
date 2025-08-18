@@ -9,3 +9,5 @@
 4 - O Conselho de Ministros pode, em cumprimento do Direito da União Europeia, limitar as ações representativas da TAP - SGPS, S. A., ou os direitos de voto que venham a ser adquiridos por qualquer entidade, singular ou coletiva, direta ou indiretamente a, respetivamente, 49,9 % do capital social ou da totalidade dos direitos de voto emitidos em Assembleia Geral.
 
 5 - Para os efeitos previstos no número anterior, consideram-se como uma mesma entidade as que se encontrem em alguma das situações a que se refere o n.º 1 do artigo 20.º do Código dos Valores Mobiliários.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 92/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2025-928937302), em vigor a partir de 2025-08-18

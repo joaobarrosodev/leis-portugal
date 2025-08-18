@@ -21,3 +21,5 @@
 10 - Em casos devidamente justificados, o membro do Governo responsável pelas áreas das finanças e da economia podem, mediante despacho, a requerimento dos interessados, autorizar a celebração dos negócios previstos no presente artigo, desde que não seja prejudicada a realização dos objetivos da reprivatização.
 
 11 - O Conselho de Ministros pode sujeitar a alienação das ações, após o período de indisponibilidade, a direito de preferência, ou outro de natureza similar, a favor do Estado ou de terceiro por este indicado, selecionado para o efeito, e que assegure o cumprimento dos objetivos previstos no presente diploma.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 92/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2025-928937302), em vigor a partir de 2025-08-18
