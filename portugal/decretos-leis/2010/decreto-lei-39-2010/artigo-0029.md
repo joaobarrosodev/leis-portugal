@@ -19,3 +19,5 @@ c) Quando a instalação do ponto de carregamento ou tomada eléctrica coloque e
 6 - O regime de propriedade e operação dos pontos de carregamento ou tomadas eléctricas previstos no presente artigo é o do local de instalação dessa infra-estrutura, com excepção dos casos de pontos de carregamento de acesso privativo para uso exclusivo instalados em partes comuns do edifício, em que a operação cabe aos respectivos utilizadores.
 
 7 - Aplica-se à instalação, disponibilização, exploração e manutenção dos pontos de carregamento previstos no presente artigo o disposto no artigo 26.º ou no artigo 27.º, consoante aplicável.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19

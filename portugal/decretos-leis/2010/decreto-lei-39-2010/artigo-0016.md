@@ -48,6 +48,8 @@ v) Assegurar a confidencialidade da informação que lhes seja transmitida pelos
 
 3 - Os operadores de pontos de carregamento a que se referem os n.os 3 e 4 do artigo 11.º devem, quando lhes seja solicitado pelo operador detentor de registo de comercialização de eletricidade para a mobilidade elétrica interessado, apresentar proposta comercial destinada a permitir o cumprimento do disposto nesses preceitos legais.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2012-179069), em vigor a partir de 2012-08-02

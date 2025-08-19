@@ -155,3 +155,5 @@ Modelos n.os 19a e 19b - ...
 Modelo n.º 20 - ...»
 
 2 - Os quadros xxix e xxxv anexos ao Decreto Regulamentar n.º 22-A/98, de 1 de Outubro, alterado pelos Decretos Regulamentares n.os 41/2002, de 20 de Agosto, e 13/2003, de 26 de Junho, são alterados de acordo com o anexo ao presente decreto-lei, que dele faz parte integrante.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19

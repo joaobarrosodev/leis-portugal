@@ -12,4 +12,6 @@
 
 6 - As entidades concessionárias, subconcessionárias ou exploradoras de áreas de serviço ou de abastecimento de combustíveis em auto-estradas e outras vias de circulação com elevado tráfego médio diário compreendidas na rede piloto da mobilidade eléctrica, identificadas por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças, da energia e dos transportes, disponibilizam, ou permitem que terceiros disponibilizem, o acesso a pontos de carregamento rápido para, pelo menos, dois veículos eléctricos em simultâneo em cada sentido de circulação, desde que fique assegurado que tal disponibilização não gera uma obrigação de reposição do equilíbrio económico-financeiro da respectiva concessão ou subconcessão.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-12

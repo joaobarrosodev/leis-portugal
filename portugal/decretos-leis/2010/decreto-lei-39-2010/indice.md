@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 [Artigo 1.º — Objeto e âmbito territorial](artigo-0001.md)
 
 [Artigo 2.º — Rede de mobilidade eléctrica](artigo-0002.md)
@@ -18,7 +20,11 @@
 
 ### Capítulo II — Actividades de mobilidade eléctrica
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 #### Secção I — Comercialização de electricidade para a mobilidade eléctrica
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
 
 [Artigo 7.º — Regime de exercício da comercialização de electricidade para a mobilidade eléctrica](artigo-0007.md)
 
@@ -36,6 +42,8 @@
 
 #### Secção II — Operação de pontos de carregamento
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 [Artigo 14.º — Regime de exercício da operação de pontos de carregamento](artigo-0014.md)
 
 [Artigo 15.º — Licença de operação de pontos de carregamento](artigo-0015.md)
@@ -50,6 +58,8 @@
 
 #### Secção III — Gestão de operações da rede de mobilidade eléctrica
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 [Artigo 20.º — Atividade de gestão da rede de mobilidade elétrica](artigo-0020.md)
 
 [Artigo 21.º — Atribuições da entidade gestora da rede de mobilidade elétrica](artigo-0021.md)
@@ -61,6 +71,8 @@
 [Artigo 24.º — Direitos da entidade gestora da rede de mobilidade elétrica](artigo-0024.md)
 
 ### Capítulo III — Pontos de carregamento
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
 
 [Artigo 25.º — Pontos de carregamento em local público](artigo-0025.md)
 
@@ -82,6 +94,8 @@
 
 ### Capítulo IV — Programa para a mobilidade eléctrica
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 [Artigo 34.º — Rede piloto da mobilidade eléctrica](artigo-0034.md)
 
 [Artigo 35.º — Execução da rede piloto da mobilidade eléctrica](artigo-0035.md)
@@ -91,6 +105,8 @@
 [Artigo 37.º — Gabinete para a Mobilidade Eléctrica em Portugal](artigo-0037.md)
 
 ### Capítulo V — Incentivos
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
 
 > Revogado pelo/a Artigo 139.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
@@ -104,6 +120,8 @@
 
 ### Capítulo VI — Regulação da actividade de gestão de operações da rede de mobilidade eléctrica
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 [Artigo 42.º — Finalidade da regulação](artigo-0042.md)
 
 [Artigo 43.º — Incumbência da regulação](artigo-0043.md)
@@ -112,6 +130,8 @@
 
 ### Capítulo VII — Regime contra-ordenacional
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
+
 [Artigo 45.º — Infracções leves](artigo-0045.md)
 
 [Artigo 46.º — Infracções graves](artigo-0046.md)
@@ -119,6 +139,8 @@
 [Artigo 47.º — Regime aplicável](artigo-0047.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
 
 [Artigo 48.º — Taxas administrativas](artigo-0048.md)
 
@@ -145,6 +167,8 @@
 [Assinatura](assinatura.md)
 
 ## Anexo I
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2014 - Diário da República n.º 111/2014, Série I de 2014-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2014-25676885), em vigor a partir de 2014-06-10
 

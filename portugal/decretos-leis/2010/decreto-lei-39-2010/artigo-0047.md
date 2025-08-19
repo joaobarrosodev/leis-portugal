@@ -13,3 +13,5 @@
 6 - O auto de notícia levantado e assinado nos termos do número anterior faz fé sobre os factos presenciados pelo autuante, até prova em contrário.
 
 7 - O produto das coimas reverte, em 40 %, para a DGEG, independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória, revertendo os 60 % remanescentes para o Estado.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 93/2025 - Diário da República n.º 156/2025, Série I de 2025-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303), em vigor a partir de 2025-08-19
