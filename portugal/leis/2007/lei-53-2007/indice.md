@@ -80,7 +80,7 @@
 
 [Artigo 29.º — Operações e segurança](artigo-0029.md)
 
-[Artigo 29.º-A — Segurança aeroportuária e controlo fronteiriço](artigo-0029-a.md)
+[Artigo 29.º-A — Estrangeiros, fronteiras e segurança aeroportuária](artigo-0029-a.md)
 
 [Artigo 30.º — Recursos humanos](artigo-0030.md)
 

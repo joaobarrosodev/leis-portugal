@@ -42,13 +42,19 @@ s) Atribuir vistos na fronteira, nos termos da lei, nas suas áreas de jurisdiç
 
 t) A execução do cumprimento das decisões prévias da entidade competente de afastamento coercivo e das decisões judiciais de expulsão de cidadãos estrangeiros a concretizar por via aérea;
 
-u) Assegurar a execução dos processos de readmissão, a concretizar por via aérea;
+u) Instruir e gerir os processos de afastamento coercivo, expulsão, readmissão e retorno voluntário de cidadãos estrangeiros, bem como elaborar normas técnicas com vista à uniformização de procedimentos;
 
-v) Assegurar a realização de controlos móveis e de operações conjuntas com serviços ou forças de segurança congéneres, nacionais ou estrangeiros, nas suas áreas de jurisdição;
+v) Executar os afastamentos e as decisões judiciais de expulsão de cidadãos estrangeiros a concretizar por via aérea;
 
-x) Gerir os centros de instalação temporária e os espaços equiparados nas suas áreas de jurisdição;
+x) Assegurar a execução dos processos de readmissão, a concretizar por via aérea;
 
-z) Prosseguir as demais atribuições que lhe forem cometidas por lei.
+z) Assegurar a realização de controlos móveis e de operações conjuntas com serviços ou forças de segurança congéneres, nacionais ou estrangeiros, nas suas áreas de jurisdição;
+
+aa) Gerir os centros de instalação temporária e os espaços equiparados;
+
+bb) Fiscalizar a permanência de estrangeiros em território nacional na sua área de jurisdição;
+
+cc) Prosseguir as demais atribuições que lhe forem cometidas por lei.
 
 3 - Constituem ainda atribuições da PSP:
 
@@ -61,6 +67,8 @@ c) Garantir a segurança pessoal dos membros dos órgãos de soberania e de alta
 d) Assegurar o ponto de contacto permanente para intercâmbio internacional de informações relativas aos fenómenos de violência associada ao desporto.
 
 > Nota: [Artigo 5.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) As alterações introduzidas no presente artigo produzem efeitos apenas a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14.º-A do mesmo diploma, aditado pela Lei n.º 11/2022.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 55-C/2025 - Diário da República n.º 139/2025, Suplemento, Série I de 2025-07-22](https://diariodarepublica.pt/dr/detalhe/lei/55-c-2025-925904931), em vigor a partir de 2025-08-21
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 53/2023 - Diário da República n.º 169/2023, Série I de 2023-08-31](https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276), em vigor a partir de 2023-10-29
 
