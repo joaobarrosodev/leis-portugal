@@ -2,17 +2,17 @@
 
 Para efeitos do presente regulamento, aplicam-se as seguintes definições geográficas das zonas de pesca:
 
-a) «Mar do Norte», águas da União nas divisões CIEM ([^1^](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0001)) 2a e 3a e subzona CIEM 4;
+a) «Mar do Norte», águas da União nas divisões CIEM ([^1^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0001)) 2a e 3a e subzona CIEM 4;
 
 b) «Mar Báltico», águas da União nas divisões CIEM 3b, 3c e 3d;
 
 c) «Águas Ocidentais Norte», águas da União nas subzonas CIEM 5, 6 e 7;
 
-d) «Águas Ocidentais Sul», as subzonas CIEM 8, 9, 10 (águas da União) e as zonas CECAF ([^2^](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0002)) 34.1.1, 34.1.2 e 34.2.0 (águas da União);
+d) «Águas Ocidentais Sul», as subzonas CIEM 8, 9, 10 (águas da União) e as zonas CECAF ([^2^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0002)) 34.1.1, 34.1.2 e 34.2.0 (águas da União);
 
 e) «Mar Mediterrâneo», as águas marítimas do Mediterrâneo a leste do meridiano 5°36′ O;
 
-f) «Mar Negro», as águas da subzona geográfica 29 da CGPM, na aceção do anexo I do Regulamento (UE) n.º % 1343/2011 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0003));
+f) «Mar Negro», as águas da subzona geográfica 29 da CGPM, na aceção do anexo I do Regulamento (UE) n.º % 1343/2011 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0003));
 
 g) «Águas da União Europeia no Oceano Índico e no Atlântico Oeste», as águas em torno de Guadalupe, da Guiana Francesa, da Martinica, Maiote, da Reunião e de São Martinho sob soberania ou jurisdição de um Estado-Membro;
 

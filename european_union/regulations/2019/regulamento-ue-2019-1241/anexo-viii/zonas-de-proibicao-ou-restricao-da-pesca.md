@@ -106,7 +106,7 @@ c) Zona 3:
 
 4.2. É autorizada a pesca dirigida ao salmão com redes de emalhar, redes de enredar e tresmalhos de malhagem igual ou superior a 157 mm ou com palangres derivantes. Não podem ser mantidas a bordo quaisquer outras artes de pesca.
 
-4.3. É proibida a pesca dirigida ao bacalhau com as artes especificadas no ponto 5.2.
+4.3. É proibida a pesca dirigida ao bacalhau com as artes especificadas no ponto 4.2.
 
 5.1. É proibido manter a bordo as seguintes espécies de peixes capturados nas zonas geográficas e durante os períodos abaixo indicados:
 

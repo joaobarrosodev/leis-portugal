@@ -22,7 +22,7 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 
 | Zona | Arte |
 | --- | --- |
-| A oeste e a leste da restinga Ryf Mew (baía de Puck interior e exterior, dentro e fora do sítio Natura 2000 «Zatoka Pucka Półwysep Helski» (PLH220032)) A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0076) |
+| A oeste e a leste da restinga Ryf Mew (baía de Puck interior e exterior, dentro e fora do sítio Natura 2000 «Zatoka Pucka Półwysep Helski» (PLH220032)) A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0076) |
 | — 54,606030°N | — 18,803830°E |
 | — 54,631210°N | — 18,772230°E |
 | — 54,681520°N | — 18,711720°E |
@@ -49,7 +49,7 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 | — 54,510950°N | — 18,543760°E |
 | — 54,486220°N | — 18,564530°E |
 | — 54,592910°N | — 18,808350°E |
-| No sítio Natura 2000 «Sydvästskånes utsjövatten» (SE0430187), esta proibição é aplicável de 1 de maio a 31 de outubro. A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0076) |
+| No sítio Natura 2000 «Sydvästskånes utsjövatten» (SE0430187), esta proibição é aplicável de 1 de maio a 31 de outubro. A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0076) |
 | — 55,35106°N | — 12,97893°E |
 | — 55,22202°N | — 13,53572°E |
 | — 55,01445°N | — 13,39068°E |
@@ -67,7 +67,7 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 | — 55,26932°N | — 12,88011°E |
 | — 55,27786°N | — 12,92801°E |
 | [▼M17](http://publications.europa.eu/resource/celex/32024R3089) |  |
-| Subzona CIEM 8 | Redes de arrasto pelágico (OTM, PTM, TM) e redes de arrasto pelo fundo de parelha (PTB) [()](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0076) |
+| Subzona CIEM 8 | Redes de arrasto pelágico (OTM, PTM, TM) e redes de arrasto pelo fundo de parelha (PTB) [()](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0076) |
 | (^1^) As redes de semideriva classificadas no ficheiro da frota da Comissão Europeia como redes de emalhar (GNS), que são ancoradas no fundo marinho de um lado, são abrangidas pela definição de redes fixas. (^2^) Esta medida é aplicável até 31 de dezembro de 2025. |  |
 
 1.2. O ponto 1.1 não é aplicável às operações de pesca realizadas exclusivamente para efeitos de investigação científica com autorização e sob a autoridade do Estado-Membro ou dos Estados-Membros interessados cujo objetivo seja desenvolver novas medidas técnicas destinadas a reduzir as capturas acessórias ou a morte de cetáceos.
@@ -100,11 +100,11 @@ Divisões CIEM 3b, 3c e 3d Redes de emalhar fundeadas ou redes de enredar com ma
 
 — 56,022°N — 17,202°E
 
-— 56,380°N — 17,675°E
-
 — 56,145°N — 17,710°E
 
-3.2. É proibida a pesca com todos os tipos de redes fixas ([^21^](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0078)) nas zonas seguintes delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
+— 56,380°N — 17,675°E
+
+3.2. É proibida a pesca com todos os tipos de redes fixas ([^21^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0078)) nas zonas seguintes delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
 
 — 55,64194°N — 17,55060°E
 
@@ -148,7 +148,7 @@ A zona «Midsjöbank» do sul é definida como a parte sueca do «Midsjöbank» 
 
 — 55,797°N — 18,037°E
 
-3.3. É proibida a pesca com redes fixas [(21)](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0078) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, entre 1 de novembro e 31 de janeiro:
+3.3. [**►M21**](http://publications.europa.eu/resource/celex/32025R1719) De 1 de novembro a 31 de janeiro, é proibida a pesca com redes fixas ([^22^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0079)) nas zonas delimitadas pelas linhas de rumo, linhas de separação da ZEE da Alemanha em direção do mar ([^23^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0080)) ou linhas de delimitação das águas territoriais alemãs ([^24^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0081)) que unem sequencialmente as seguintes séries de coordenadas, medidas em conformidade com o sistema WGS84:**◄**
 
 — 55,035336°N — 14,459815°E
 
@@ -158,89 +158,44 @@ A zona «Midsjöbank» do sul é definida como a parte sueca do «Midsjöbank» 
 
 — 54,812496°N — 14,171885°E
 
-— 55,64194°N — 17,55060°E
+A zona geográfica delimitada:
 
-— 55,77718°N — 17,45729°E
+1) pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
-— 55,80195°N — 17,32586°E
+| Ponto | Latitude (N) | Longitude (E) |
+| --- | --- | --- |
+| MGI-01 | 54,719193 | 13,901025 |
+| MGI-02 | 54,770556 | 14,003889 |
+| MGI-03 | 54,702500 | 14,103889 |
+| MGI-04 | 54,647584 | 13,991417 |
 
-— 55,69214°N — 17,11479°E
+2) pela linha de delimitação externa das águas territoriais alemãs, entre os pontos 54,647584° N, 13,991417° E e 54,719193° N, 13,901025° E
 
-— 55,54258°N — 17,18434°E
+A zona geográfica delimitada:
 
-— 55,50003°N — 17,00016°E
+1) pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
-— 55,37749°N — 16,58925°E
+| Ponto | Latitude (N) | Longitude (E) |
+| --- | --- | --- |
+| MGII-01 | 54,811946 | 14,239196 |
+| MGII-02 | 54,721667 | 14,141667 |
+| MGII-03 | 54,698889 | 14,117222 |
+| MGII-04 | 54,657727 | 14,413062 |
 
-— 56,01093°N — 16,61700°E
+2) pela linha de separação entre as zonas económicas exclusivas alemã e dinamarquesa em direção do mar, entre os pontos 54,657727° N, 14,413062° E e 54,811946° N, 14,239196° E
 
-— 56,45158°N — 17,14420°E
+A zona geográfica delimitada:
 
-— 56,50419°N — 18,05446°E
+1) pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
-— 56,84110°N — 18,08191°E
+| Ponto | Latitude (N) | Longitude (E) |
+| --- | --- | --- |
+| MGIII-01 | 54,500000 | 14,055211 |
+| MGIII -02 | 54,500000 | 14,742241 |
 
-— 56,82638°N — 18,64635°E
+2) pelas linhas de separação entre as zonas económicas exclusivas alemã e dinamarquesa em direção do mar, entre os pontos 54,811946° N, 14,239196° E e 54,657727° N, 14,413062º E, as zonas económicas exclusivas alemã e dinamarquesa ou alemã e polaca, entre os pontos 54,657727º N, 14,413062º e 54,5° N, 14,742241° E, e as zonas económicas exclusivas alemã e a polaca, entre os pontos 54,5° N, 14,742241° E e 54,126151° N, 14,201431° E.
 
-— 56,67028°N — 18,75222°E
-
-— 56,40337°N — 18,60704°E
-
-— 55,79712°N — 18,03668°E
-
-— 55,78242°N — 17,99611°E
-
-— 55,64194°N — 17,55060°E
-
-— 54,70283°N — 14,10320°E
-
-— 54,64811°N — 13,99096°E
-
-— 54,66159°N — 13,97909°E
-
-— 54,67779°N — 13,96169°E
-
-— 54,69590°N — 13,93852°E
-
-— 54,70927°N — 13,91839°E
-
-— 54,71866°N — 13,90198°E
-
-— 54,74805°N — 13,96202°E
-
-— 54,77042°N — 14,00388°E
-
-— 54,76700°N — 14,00920°E
-
-— 54,72013°N — 14,07838°E
-
-— 54,70283°N — 14,10320°E
-
-— 54,12615°N — 14,20141°E
-
-— 54,23882°N — 14,16802°E
-
-— 54,27765°N — 14,06962°E
-
-— 54,44113°N — 14,07828°E
-
-— 54,50001°N — 14,05618°E
-
-— 54,50001°N — 14,05786°E
-
-— 54,50000°N — 14,74218°E
-
-— 54,49839°N — 14,74796°E
-
-— 54,38175°N — 14,59768°E
-
-— 54,16732°N — 14,35027°E
-
-— 54,12576°N — 14,23746°E
-
-— 54,12608°N — 14,20783°E
-
-— 54,12615°N — 14,20141°E
+3) pela linha de delimitação externa das águas territoriais alemãs, entre os pontos 54,126151° N, 14,201431° E e 54,5° N, 14,055211° E e 54,5° N, 14,055211° E e 54,647584° N, 13,991417° E
 
 A zona marítima delimitada:
 
@@ -416,53 +371,22 @@ a) As linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
 b) O litoral entre 53,93854°N e 14,45827°E
 
-A zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
+A zona geográfica delimitada:
 
-— 54,12576°N — 14,23746°E
+1) pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
-— 54,12615°N — 14,20141°E
+| Ponto | Latitude (N) | Longitude (E) |
+| --- | --- | --- |
+| MGIV-01 | 54,647584 | 13,991417 |
+| MGIV-02 | 54,702500 | 14,103889 |
+| MGIV-03 | 54,721667 | 14,141667 |
+| MGIV-04 | 54,811946 | 14,239196 |
 
-— 54,23882°N — 14,16801°E
+2) pela linha de separação entre a zona económica exclusiva alemã e polaca em direção do mar, entre os pontos 54,5° N, 14,742241° E e 54,126151° N, 14,201431° E
 
-— 54,27765°N — 14,06962°E
+3) pela linha de delimitação externa das águas territoriais alemãs, entre os pontos 54,126151° N, 14,201431° E e 54,5° N, 14,055211° E
 
-— 54,44109°N — 14,07828°E
-
-— 54,44113°N — 14,07828°E
-
-— 54,61491°N — 14,01307°E
-
-— 54,62898°N — 14,00541°E
-
-— 54,64622°N — 13,99307°E
-
-— 54,64642°N — 13,99285°E
-
-— 54,64811°N — 13,99096°E
-
-— 54,72155°N — 14,14161°E
-
-— 54,81190°N — 14,23910°E
-
-— 54,81190°N — 14,41303°E
-
-— 54,65773°N — 14,41303°E
-
-— 54,53561°N — 14,63560°E
-
-— 54,53208°N — 14,62721°E
-
-— 54,50000°N — 14,74218°E
-
-— 54,49839°N — 14,74796°E
-
-— 54,38175°N — 14,59768°E
-
-— 54,16732°N — 14,35027°E
-
-— 54,12576°N — 14,23746°E
-
-3.4. É proibida a pesca com redes fixas [(21)](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0078) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, de 1 de novembro a 30 de abril.
+3.4. É proibida a pesca com redes fixas [(21)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0078) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, de 1 de novembro a 30 de abril.
 
 — 55,35106°N — 12,97893°E
 

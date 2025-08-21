@@ -32,9 +32,9 @@ iii) um saco de malha quadrada constituído por dois panos com o mesmo pano de r
 
 | Malhagem | Zonas geográficas | Condições |
 | --- | --- | --- |
-| No mínimo, 90 mm | Nas subdivisões 22 a 23 | Pesca dirigida aos peixes-chatos [(^1^)](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0065) Directed fishing for whiting |
+| No mínimo, 90 mm | Nas subdivisões 22 a 23 | Pesca dirigida aos peixes-chatos [(^1^)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0065) Directed fishing for whiting |
 | No mínimo, 32 mm | Nas subdivisões 22 a 27 | Pesca dirigida ao arenque, à sarda/cavala, ao carapau e ao verdinho |
-| No mínimo, 16 mm | Nas subdivisões 22 a 27 | Pesca dirigida à espadilha [(^2^)](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0066) |
+| No mínimo, 16 mm | Nas subdivisões 22 a 27 | Pesca dirigida à espadilha [(^2^)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0066) |
 | No mínimo, 16 mm | Toda a zona | Pesca dirigida a espécies que não os peixes-chatos, não sujeitas a limites de captura e que não estão abrangidas por outras partes do quadro |
 | No mínimo, 16 mm | Nas subdivisões 28 a 32 | Pesca dirigida a pequenos pelágicos que não estão abrangidos por outras partes do quadro |
 | Inferior a 16 mm | Toda a zona | Pesca dirigida à galeota |
@@ -44,7 +44,7 @@ iii) um saco de malha quadrada constituído por dois panos com o mesmo pano de r
 
 2.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 2.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para o mar Báltico, desde que sejam cumpridas as condições associadas previstas nesse quadro e que as capturas acessórias de bacalhau não excedam 10 % das capturas totais em peso vivo de todos os recursos biológicos marinhos desembarcados após cada saída de pesca ou 5 espécimes de salmão.
 
-| Malhagem | Zonas geográficas | Condições [(^1^)](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0067) |
+| Malhagem | Zonas geográficas | Condições [(^1^)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0067) |
 | --- | --- | --- |
 | No mínimo, 90 mm | Toda a zona | Pesca dirigida a espécies de peixes-chatos |
 | Inferior a 90 mm | Toda a zona | Pesca dirigida a espécies de pequenos pelágicos |

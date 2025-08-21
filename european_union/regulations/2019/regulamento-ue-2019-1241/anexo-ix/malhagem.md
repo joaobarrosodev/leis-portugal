@@ -4,9 +4,9 @@
 
 No mar Mediterrâneo, são aplicáveis as seguintes malhagens:
 
-| Malhagem [(^1^)](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0073) | Zonas geográficas | Condições |
+| Malhagem [(^1^)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0073) | Zonas geográficas | Condições |
 | --- | --- | --- |
-| Saco com malhas quadradas de, no mínimo, 40 mm [(^2^)](http://publications.europa.eu/resource/cellar/ac28c623-6716-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0074) | Toda a zona | Em alternativa ao saco com malhas quadradas de 40 mm, e mediante pedido devidamente justificado do proprietário do navio, pode ser utilizado um saco com malhas em losango de 50 mm^2^ |
+| Saco com malhas quadradas de, no mínimo, 40 mm [(^2^)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0074) | Toda a zona | Em alternativa ao saco com malhas quadradas de 40 mm, e mediante pedido devidamente justificado do proprietário do navio, pode ser utilizado um saco com malhas em losango de 50 mm^2^ |
 | No mínimo, 20 mm | Toda a zona | Pesca dirigida à sardinha e ao biqueirão |
 | (^1^) É proibido utilizar panos de rede com uma espessura de fio superior a 3 mm ou com fios múltiplos; ou panos de rede com uma espessura de fio superior a 6 mm em qualquer parte da rede de arrasto pelo fundo. (^2^) Só se pode ter a bordo ou utilizar um tipo de rede (de malhas quadradas de 40 mm ou de malhas em losango de 50 mm). |  |  |
 
