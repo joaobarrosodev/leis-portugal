@@ -9,3 +9,5 @@
 [Artigo 3.º — Extinção do sistema multimunicipal e transferência de bens](artigo-0003.md)
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
+
+[Assinatura](assinatura.md)

@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Extinção do sistema multimunicipal e transferência de bens
 
-1 - O sistema multimunicipal de triagem, recolha seletiva, valorização e tratamento de resíduos sólidos urbanos do Baixo Cávado extingue-se no dia 1 de janeiro de 2024.
+1 - O sistema multimunicipal de triagem, recolha seletiva, valorização e tratamento de resíduos sólidos urbanos do Baixo Cávado extingue-se no dia 1 de janeiro de 2027.
 
 2 - No termo do prazo referido no número anterior, os bens afetos à concessão que sejam propriedade da concessionária transferem-se, livres de quaisquer ónus ou encargos e em perfeitas condições de operacionalidade, utilização e manutenção, para a entidade intermunicipal que os municípios utilizadores encarreguem da gestão do sistema intermunicipal, nos termos do disposto no Decreto-Lei n.º 194/2009, de 20 de agosto, na sua redação atual.
 
@@ -19,3 +19,5 @@ b) Quaisquer fundos ou reservas consignadas à garantia do cumprimento das obrig
 c) A totalidade das relações jurídicas que se encontrem diretamente relacionadas com a continuidade da exploração da concessão, designadamente, as de natureza laboral, de empreitada, de locação e de prestação de serviços.
 
 7 - Caso não seja designada entidade gestora delegatária nos termos do n.º 3, a concessionária tem direito a um montante calculado em função do valor contabilístico corrigido da depreciação monetária, líquido de amortizações fiscais, dos bens que tenham resultado de novos investimentos de expansão ou de modernização do sistema não previstos no contrato de concessão feitos a seu cargo, aprovados ou impostos pelo concedente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 98/2025 - Diário da República n.º 160/2025, Série I de 2025-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2025-932837042), em vigor a partir de 2025-08-22
