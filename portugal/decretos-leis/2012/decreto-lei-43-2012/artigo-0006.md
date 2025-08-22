@@ -15,3 +15,5 @@ e) Atuar como único porta-voz da AMA, I. P.
 2 - O presidente do conselho diretivo pode delegar ou subdelegar competências próprias em qualquer dos vogais ou em trabalhadores da AMA, I. P.
 
 > Nota: [Artigo 7.º, Decreto-Lei n.º 96/2025 - Diário da República n.º 160/2025, Série I de 2025-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2025-932837040) A revogação do presente artigo produz efeitos a partir do momento em que forem designados os membros do conselho diretivo da ARTE, IP.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 96/2025 - Diário da República n.º 160/2025, Série I de 2025-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2025-932837040), em vigor a partir de 2025-08-22

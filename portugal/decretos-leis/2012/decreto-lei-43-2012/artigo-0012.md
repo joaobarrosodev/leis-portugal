@@ -1,3 +1,3 @@
 ###### Artigo 12.º — Despesas
 
-Constituem despesas da AMA, I. P., as que resultem de encargos decorrentes da prossecução das respetivas atribuições.
+Constituem despesas da ARTE, IP, as que resultem de encargos decorrentes da prossecução das respetivas atribuições.

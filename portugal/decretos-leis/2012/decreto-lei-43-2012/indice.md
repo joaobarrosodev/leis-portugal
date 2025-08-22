@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Órgãos](artigo-0004.md)
 
+[Artigo 4.º-A — Diretor de sistemas e tecnologias de informação da Administração Pública](artigo-0004-a.md)
+
 [Artigo 5.º — Conselho diretivo](artigo-0005.md)
 
 [Artigo 6.º — Competências do presidente do conselho diretivo](artigo-0006.md)

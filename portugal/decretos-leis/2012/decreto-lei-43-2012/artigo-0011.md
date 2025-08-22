@@ -1,8 +1,8 @@
 ###### Artigo 11.º — Receitas
 
-1 - A AMA, I. P., dispõe das receitas provenientes de dotações que lhe forem atribuídas no Orçamento do Estado.
+1 - A ARTE, IP, dispõe das receitas provenientes de dotações que lhe forem atribuídas no Orçamento do Estado.
 
-2 - A AMA, I. P., dispõe ainda das seguintes receitas próprias:
+2 - A ARTE, IP, dispõe ainda das seguintes receitas próprias:
 
 a) Os saldos de gerência, nos termos do decreto-lei de execução orçamental em vigor;
 
