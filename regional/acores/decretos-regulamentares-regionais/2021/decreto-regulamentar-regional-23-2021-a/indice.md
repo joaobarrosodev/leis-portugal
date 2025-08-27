@@ -12,7 +12,9 @@
 
 [Artigo 5.º — Órgão de acompanhamento](artigo-0005.md)
 
-[Artigo 6.º — Órgão de coordenação técnica e de monitorização](artigo-0006.md)
+[Artigo 6.º — Órgão de coordenação técnica](artigo-0006.md)
+
+[Artigo 6.º-A — Órgão de gestão e contratualização](artigo-0006-a.md)
 
 [Artigo 7.º — Órgão de auditoria e controlo](artigo-0007.md)
 
