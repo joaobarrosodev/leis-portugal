@@ -22,42 +22,16 @@ ii) 4 % no caso de um MP maior ou igual a 4,00 pontos;
 
 iii) 5 % no caso de um MP maior ou igual a 4,50 pontos.
 
-2 - Obtenção de resultados no encerramento do projeto, ou seja, após avaliação do ano cruzeiro:
+c) 5 % no caso do Volume de Emprego Qualificado criado, por referência ao mês em que se registe o valor mais baixo de trabalhadores qualificados, dos 12 meses anteriores à data da apresentação da candidatura, comparativamente ao mês anterior ao da submissão do pedido de pagamento do saldo final, desde que a remuneração ilíquida dos trabalhadores se enquadre nos valores seguintes:
 
-a) Nível de remuneração médio e/ou atribuição de regalias:
+i) Para trabalhadores detentores de qualificação de nível vi, vii e viii do QNQ, a remuneração ilíquida deve ser igual ou superior a 1,6 vezes a Remuneração Mínima Mensal Garantida na Região Autónoma dos Açores;
 
-i) Para novas empresas:
+ii) Para trabalhadores detentores de qualificação de nível iv e v do QNQ, a remuneração ilíquida deve ser igual ou superior a 1,3 vezes a Remuneração Mínima Mensal Garantida na Região Autónoma dos Açores;
 
-Apurando-se um nível de remuneração por posto de trabalho superior a 1,3 vezes o salário mínimo regional, e/ou, a atribuição de outras regalias de valor equiparado, excluindo sócios, gerentes e administradores, sendo:
+d) 5 % no caso de projetos que integrem outras Construções e reabilitação de edifícios, desde que diretamente relacionadas com a concretização do projeto, que preencha os requisitos de uma construção sustentável pautada por critérios técnicos.
 
-2,5 % se o número de trabalhadores com o referido nível for igual ou superior a 25 %;
+2 -  (Revogado.)
 
-5 % se o número de trabalhadores com o referido nível for igual ou superior a 50 %.
+3 -  (Revogado.)
 
-ii) Para empresas existentes:
-
-Apurando-se um nível de remuneração por posto de trabalho superior a 1,3 vezes quando comparado com o mês anterior à entrada da candidatura, e/ou, a atribuição de outras regalias de valor equiparado, excluindo sócios, gerentes e administradores, sendo:
-
-2,5 % se o número de trabalhadores com o referido nível for igual ou superior a 25 %
-
-5 % se o número de trabalhadores com o referido nível for igual ou superior a 50 %.
-
-b) Produtividade económica do projeto (PEP, determinada conforme referido no n.º 3, sendo de 2,5 % se a PEP variar em mais de cinquenta pontos percentuais.
-
-c) Peso do volume de negócios (VN) acumulado entre o primeiro ano completo de exploração após a conclusão e o ano cruzeiro face ao previsto para esse mesmo período:
-
-(Volume de negócios real/Volume de negócios previsto) X 100%
-
-Sendo de 2,5 % se o peso for igual ou superior 70 %.
-
-3 - A produtividade económica do projeto (PEP), a que se refere a alínea b) do número anterior é calculada através do rácio da variação do valor acrescentado bruto (VAB) entre o ano pré-projeto e o ano cruzeiro sobre o investimento elegível do projeto (IE), sendo:
-
-a) VAB = vendas (volume de negócios + variação nos inventários da produção + trabalhos para a própria entidade + subsídios à exploração) - consumos intermédios (custo das mercadorias + custo das matérias-primas e subsidiárias consumidas + fornecimentos e serviços externos);
-
-b) Variação do VAB = VAB calculado no ano cruzeiro do projeto VAB no ano anterior à apresentação da candidatura;
-
-c) Ano pré-projeto = ano anterior à candidatura. No caso de projetos promovidos por beneficiários que não tenham contabilidade organizada no ano anterior ao da candidatura, são utilizadas as contas das demonstrações de abertura de contas com contabilidade organizada;
-
-d) Ano cruzeiro = ano normal de laboração referenciado pelo beneficiário, que não pode exceder o segundo ano completo de exploração após a conclusão do investimento, para projetos com investimento elegível até 200 000,00 (euro) (duzentos mil euros) ou o terceiro ano completo de exploração após a conclusão do investimento, para projetos com investimento elegível superior 200 000,00 (euro) (duzentos mil euros).
-
-116719384
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 23/2025/A - Diário da República n.º 164/2025, Série I de 2025-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2025-933332096), em vigor a partir de 2025-08-28
