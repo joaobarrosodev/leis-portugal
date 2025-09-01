@@ -15,3 +15,5 @@ d) Os saldos finais resultantes das candidaturas ao Fundo Social Europeu.
 3 - As receitas referidas no número anterior obedecem ao regime de tesouraria do Estado e são consignadas à realização de despesas da DGAE.
 
 4 - As quantias cobradas pela DGAE são fixadas e periodicamente actualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças e da educação e ciência, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indirectos de funcionamento.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 99/2025 - Diário da República n.º 165/2025, Série I de 2025-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), em vigor a partir de 2025-09-01
