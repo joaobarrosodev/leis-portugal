@@ -18,7 +18,7 @@
 | Ver: | Nota a) Nota b) |  |  |  |
 | Cutânea (mg/kg de peso corporal) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1 000 < ATE ≤ 2 000 |
 | Ver: | Nota a) Nota b) |  |  |  |
-| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/e2325a32-040a-11f0-9503-01aa75ed71a1.0019.02/DOC_2#E0029)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
+| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0029)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
 | Ver: | Nota a) Nota b) Nota c) |  |  |  |
 | Vapor (mg/l) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
 | Ver: | Nota a) Nota b) Nota c) Nota d) |  |  |  |
@@ -70,6 +70,50 @@ c) Se, relativamente a todos os componentes de uma mistura, a conversão para a 
 
 d) Se, no tocante aos componentes de uma mistura, apenas estiverem disponíveis dados relativamente a gamas de valores (ou informações relativas a categorias de perigo de toxicidade aguda), estes podem ser convertidos para estimativas em pontos determinados, de acordo com o quadro 3.1.2, para o cálculo da classificação da nova mistura usando as fórmulas constantes dos pontos 3.1.3.6.1 e 3.1.3.6.2.3.
 
+Dados dos ensaios respeitantes à mistura no seu todo
+
+Não
+
+Sim
+
+Estão disponíveis dados suficientes acerca de misturas semelhantes para estimar a classificação dos perigos
+
+Sim
+
+Aplicar as regras de extrapolação referidas no ponto 1.1.3
+
+CLASSIFICAR
+
+Não
+
+Há dados disponíveis para todos os ingredientes
+
+Sim
+
+Aplicar a fórmula do ponto 3.1.3.6.1
+
+CLASSIFICAR
+
+Não
+
+Há outros dados disponíveis para estimar os valores de conversão para a classificação
+
+Sim
+
+Aplicar a fórmula do ponto 3.1.3.6.1
+
+CLASSIFICAR
+
+Não
+
+Incluir os perigos dos ingredientes conhecidos
+
+• Aplicar a fórmula do ponto 3.1.3.6.1 (ingredientes desconhecidos ≤ 10 %)
+
+• Aplicar a fórmula do ponto 3.1.3.6.2.3 (ingredientes desconhecidos 10 %)
+
+CLASSIFICAR
+
 3.1.3.4.1. Se a própria mistura tiver sido ensaiada para a determinação da sua toxicidade aguda, será classificada de acordo com os critérios utilizados para as substâncias, apresentados no Quadro 3.1.1. Se não se dispuser de dados de ensaio da mistura, devem seguir-se os procedimentos apresentados nos pontos 3.1.3.5 e 3.1.3.6.
 
 3.1.3.5.1. Quando a própria mistura não tiver sido ensaiada para a determinação da sua toxicidade aguda, mas existirem dados suficientes sobre cada ingrediente e misturas similares já ensaiadas para caracterizar convenientemente os perigos da mistura, esses dados deverão ser utilizados de acordo com as regras de extrapolação mencionadas em 1.1.3.
@@ -104,7 +148,7 @@ em que:
 
 3.1.3.6.2.1 Quando não existir uma ATE para um dado ingrediente da mistura, mas estiverem disponíveis informações, como as enumeradas abaixo, que permitam obter um valor de conversão derivado conforme estabelecido, nomeadamente, no Quadro 3.1.2, deve aplicar-se a fórmula indicada no ponto 3.1.3.6.1.
 
-a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^15^](http://publications.europa.eu/resource/cellar/e2325a32-040a-11f0-9503-01aa75ed71a1.0019.02/DOC_2#E0030)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
+a) Fazer uma extrapolação entre as estimativas da toxicidade aguda por vira oral, cutânea e inalatória ([^15^](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0030)). Essa avaliação poderia exigir dados farmacodinâmicos e farmacocinéticos adequados;
 
 b) Avaliar os dados da exposição humana que indiquem efeitos tóxicos mas não forneçam dados sobre a dose letal;
 

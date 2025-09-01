@@ -18,6 +18,118 @@ Os aerossóis, ou seja, os geradores de aerossóis são recipientes não recarre
 
 Os aerossóis que contenham mais de 1 % de componentes inflamáveis ou com um calor de combustão de pelo menos 20 kJ/g, que não sejam submetidos aos procedimentos de classificação de inflamabilidade do presente ponto, devem ser classificados como aerossóis da categoria 1.
 
+AEROSOL
+
+Contém ≤ 1% de componentes inflamáveis (em massa) e possui um calor de combustão < 20 kJ/g?
+
+SIM
+
+Categoria 3
+
+Sem pictograma
+
+Atenção
+
+NÃO
+
+Contém ≥ 85% de componentes inflamáveis (em massa) e possui um calor de combustão ≥ 30 kJ/g?
+
+SIM
+
+Categoria 1
+
+Perigo
+
+NÃO
+
+No caso dos aerossóis de pulverização, ver diagrama de decisão 2.3.1 b)
+
+No caso dos aerossóis de espuma, ver diagrama de decisão 2.3.1 c)
+
+AEROSSOL DE PULVERIZAÇÃO
+
+No ensaio da distância de ignição, esta ocorre a uma distância ≥ 75 cm?
+
+SIM
+
+Categoria 1
+
+Perigo
+
+NÃO
+
+Tem um calor de combustão < 20 kJ/g?
+
+NÃO
+
+Categoria 2
+
+Atenção
+
+SIM
+
+No ensaio da distância de ignição, esta ocorre a uma distância ≥ 15 cm?
+
+SIM
+
+Categoria 2
+
+Atenção
+
+NÃO
+
+No ensaio de ignição em ambiente fechado:
+
+a) o equivalente de tempo é ≤ 300 s/m^3^ ou
+
+b) a densidade de deflagração é ≤ 300 g/m^3^?
+
+SIM
+
+Categoria 2
+
+Atenção
+
+NÃO
+
+Categoria 3
+
+S/ pictograma
+
+Atenção
+
+AEROSSOL DE ESPUMA
+
+No ensaio de espuma:
+
+a) a altura da chama é ≥ 20 cm e a duração da chama é ≥ 2 s; ou
+
+b) a altura da chama é ≥ 4 cm e a duração da chama é ≥ 7s?
+
+SIM
+
+Categoria 1
+
+Perigo
+
+NÃO
+
+No ensaio de espuma, a altura da chama é ≥ 4 cm e a duração da chama é ≥ 2 s?
+
+SIM
+
+Categoria 2
+
+Atenção
+
+NÃO
+
+Categoria 3
+
+S/ pictograma
+
+Atenção
+
 Devem utilizar-se elementos do rótulo para as substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo, de acordo com o quadro 2.3.1.
 
 | Classificação | Categoria 1 | Categoria 2 | Categoria 3 |

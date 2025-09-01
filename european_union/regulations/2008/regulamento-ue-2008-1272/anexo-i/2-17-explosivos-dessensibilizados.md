@@ -1,6 +1,6 @@
 #### 2.17. Explosivos dessensibilizados
 
-2.17.1.1. Os explosivos dessensibilizados são substâncias ou misturas sólidas ou líquidas explosivas que são fleumatizadas para eliminar as suas propriedades explosivas de modo que não expludam em massa e que não se queimem demasiado rapidamente, podendo, por conseguinte, ser isentas da classe de perigo «explosivos» (ver também o ponto 2.1.4.1, terceiro parágrafo) ([^14^](http://publications.europa.eu/resource/cellar/e2325a32-040a-11f0-9503-01aa75ed71a1.0019.02/DOC_2#E0028)).
+2.17.1.1. Os explosivos dessensibilizados são substâncias ou misturas sólidas ou líquidas explosivas que são fleumatizadas para eliminar as suas propriedades explosivas de modo que não expludam em massa e que não se queimem demasiado rapidamente, podendo, por conseguinte, ser isentas da classe de perigo «explosivos» (ver também o ponto 2.1.4.1, terceiro parágrafo) ([^14^](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0028)).
 
 2.17.1.2. A classe de perigo dos explosivos dessensibilizados inclui: a) Explosivos sólidos dessensibilizados: substâncias ou misturas explosivas, que são humidificadas com água ou álcoois ou diluídas com outras substâncias, formando uma mistura sólida e homogénea que elimina as suas propriedades explosivas. *NOTA: Tal inclui a dessensibilização alcançada através da formação de hidratos das substâncias.* b) Explosivos líquidos dessensibilizados: substâncias ou misturas explosivas, que são dissolvidas ou suspensas em água ou noutras substâncias líquidas, formando uma mistura líquida e homogénea que elimina as suas propriedades explosivas.
 
@@ -29,6 +29,100 @@ Os elementos do rótulo devem ser utilizados para substâncias ou misturas líqu
 | Recomendação de prudência — Resposta | P370 + P380 + P375 | P370 + P380 + P375 | P370 + P380 + P375 | P371 + P380 + P375 |
 | Recomendação de prudência — Armazenamento | P401 | P401 | P401 | P401 |
 | Recomendação de prudência — Eliminação | P501 | P501 | P501 | P501 |
+
+Não
+
+Explosivo
+
+Divisão 1.1
+
+Explosivo
+
+Divisão 1.1
+
+Classe de perigo «Explosivos» (ver critérios no ponto 2.1)
+
+Sim
+
+Não
+
+Não classificada como um explosivo dessensibilizado
+
+Pode ser abrangida pelo âmbito de aplicação de outras classes de perigo físico
+
+Sim
+
+Sim
+
+Perigo
+
+Perigo
+
+Sim
+
+O resultado é uma explosão em massa?
+
+Ensaio 6 a), 6 b)
+
+A energia de decomposição exotérmica é inferior a 300 J/g?
+
+Contém uma substância ou mistura explosiva que é fleumatizada para eliminar as propriedades explosivas?
+
+A substância/mistura é sólida ou líquida?
+
+Não
+
+Sim
+
+Não
+
+AC &gt; 1 200 kg/min?
+
+O resultado é uma explosão em massa?
+
+Ensaio de velocidade de combustão
+
+(Parte V, ponto 51.4)
+
+AC ≥ 60 kg/min, mas &lt; 140 kg/min?
+
+Categoria 4
+
+Categoria 3
+
+Categoria 2
+
+AC &lt; 60 kg/min?
+
+Atenção
+
+Sim
+
+Não
+
+AC ≥ 140 kg/min, mas &lt; 300 kg/min?
+
+Não
+
+Atenção
+
+Perigo
+
+Perigo
+
+Categoria 1
+
+Sim
+
+Sim
+
+Sim
+
+AC ≥ 300 kg/min, mas &lt; 1 200 kg/min?
+
+Não
+
+Não
 
 2.17.4.1. Não se aplica o procedimento de classificação de explosivos dessensibilizados, se: a) As substâncias ou misturas não contiverem explosivos, de acordo com os critérios estabelecidos no ponto 2.1; ou b) A energia de decomposição exotérmica for inferior a 300 J/g.
 

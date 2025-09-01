@@ -43,7 +43,107 @@ Se um gás inflamável ou uma mistura de gases for classificada como pirofórica
 
 O procedimento de classificação é estabelecido no diagrama de decisão seguinte (ver figura 2.2.1).
 
+Categoria 1A
+
+Gás quimicamente instável A
+
+Categoria 1A
+
+Gás pirofórico
+
+Categoria 1A
+
+Gás pirofórico e gás quimicamente instável B
+
+Perigo
+
+Perigo
+
+Perigo
+
+Perigo
+
+Categoria 1A
+
+Gás pirofórico e gás quimicamente instável A
+
+É quimicamente instável a 20 °C e uma pressão normal de 101,3 kPa?
+
+É quimicamente instável a uma temperatura superior a 20 °C e/ou uma pressăo superior a 101,3 kPa?
+
+É quimicamente instável a 20 °C e uma pressão normal de 101,3 kPa?
+
+Inflama-se espontaneamente ao ar a temperatura igual ou inferior a 54 °C? (1)
+
+Não classificada como um gás inflamável
+
+Tem uma faixa de inflamabilidade com ar a 20 °C e uma pressão normal de 101,3 kPa?
+
+Sim
+
+Não
+
+Não
+
+Não
+
+Sim
+
+Sim
+
+Não
+
+Não
+
+Sim
+
+Sim
+
+A substância/mistura é um gás
+
 (^1^) *Na ausência de informação sobre a sua capacidade pirofórica, uma mistura de gases inflamáveis é classificada como um gás pirofórico se contiver mais de 1 % (em volume) de componentes pirofóricos.*
+
+É quimicamente instável a uma temperatura superior a 20 °C e/ou uma pressão superior a 101,3 kPa?
+
+Não ou desconhecido
+
+Categoria 2
+
+Sem pictograma
+
+Atenção
+
+Tem um limite inferior de inflamabilidade &gt; 6 % (volume) com ar, e/ou uma velocidade de combustăo fundamental &lt; 10 cm/s?
+
+A 20 °C e uma pressão normal de 101,3 kPa:
+
+a) Inflama-se numa mistura a 13 % ou menos (volume) com ar?; ou
+
+b) Tem uma faixa de inflamabilidade com o ar de, pelo menos, 12 pontos percentuais, qualquer que seja o seu limite inferior de inflamabilidade?
+
+Sim
+
+Sim
+
+Sim
+
+Não
+
+Não
+
+Categoria 1B
+
+Categoria 1A
+
+Perigo
+
+Perigo
+
+Perigo
+
+Categoria 1A
+
+Gás quimicamente instável B
 
 2.2.4.1. A inflamabilidade deve ser determinada com ensaios ou, no caso de misturas para as quais haja dados suficientes, com cálculos, em conformidade com os métodos adotados pela ISO (ver ISO 10156 alterada, Gases e misturas de gases — Determinação do potencial de combustão e da capacidade comburente para a seleção de válvulas; se for usada a velocidade de combustão fundamental para a categoria 1B, ver ISO 817 alterada, Refrigerantes — Designação e classificação de segurança, anexo C, Método de ensaio para medição da velocidade de combustão de gases inflamáveis). Em vez da aparelhagem de ensaio em conformidade com a norma ISO 10156 alterada, pode ser usada a aparelhagem de ensaio para o método do tubo, de acordo com a cláusula 4.2 da EN 1839 alterada, Determinação dos limites de explosão de gases e vapores.
 

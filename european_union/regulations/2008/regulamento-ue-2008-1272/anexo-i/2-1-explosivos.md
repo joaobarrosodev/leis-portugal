@@ -43,7 +43,7 @@ f) Divisão 1.6 Artigos extremamente insensíveis, não comportando perigo de ex
 | Categoria | Critérios |
 | --- | --- |
 | Explosivos instáveis ou explosivos das Divisões 1.1 a 1.6 | Em relação aos explosivos das Divisões 1.1 a 1.6, os ensaios essenciais que têm de ser realizados são os seguintes: |
-| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/e2325a32-040a-11f0-9503-01aa75ed71a1.0019.02/DOC_2#E0017) não serão submetidos aos ensaios da série 2 da ONU. |  |
+| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0017) não serão submetidos aos ensaios da série 2 da ONU. |  |
 | Sensibilidade: de acordo com a Série de Ensaios 3 da ONU (secção 13 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). |  |
 | Estabilidade térmica: de acordo com o ensaio 3.c) da série de Ensaios da ONU (subsecção 13.6.1 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). São necessários mais ensaios para a atribuição da divisão correcta |  |
 | (^1^) Incluem-se substâncias, misturas e artigos fabricados com vista a produzir um efeito prático explosivo ou pirotécnico. |  |
@@ -76,7 +76,229 @@ a menos que esteja demonstrado que o perigo corresponde a uma das categorias de 
 
 2.1.4.1. A classificação de substâncias, misturas e artigos na classe de perigo de explosivos e a posterior classificação numa divisão é um procedimento muito complexo, realizado em três fases. É necessário consultar a Parte I do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**.
 
+SUBSTÂNCIA, MISTURA OU ARTIGO A CLASSIFICAR
+
+PROCEDIMENTO DE ACEITAÇÃO
+
+CLASSIFICAR como EXPLOSIVO INSTÁVEL
+
+REJEITAR Não é um explosivo
+
+CLASSIFICAR como EXPLOSIVO
+
+ATRIBUIÇÃO DA DIVISÃO DE PERIGO
+
+ATRIBUIÇÃO DO GRUPO DE COMPATIBILIDADE
+
+DIVISÃO 1.1, 1.2, 1.3, 1.4, 1.5 ou 1.6
+
+GRUPO DE COMPATIBILIDADE A, B, C, D, E, F, G, H, J, K, L, N ou S (*)
+
+CÓDIGO DE CLASSIFICAÇÃO (*)
+
+(*) ver Recomendações da ONU relativas ao Transporte de Mercadorias Perigosas — Regulamento-Tipo, 15ª edição revista, ponto 2.1.2.
+
+[**►(^1^) M2**](http://publications.europa.eu/resource/celex/32011R0286)
+
+[**►(^2^) M4**](http://publications.europa.eu/resource/celex/32013R0487)
+
+SUBSTÂNCIA/MISTURA A CLASSIFICAR
+
+ARTIGO A CLASSIFICAR
+
+A substância/mistura é fabricada tendo em vista a produção de um efeito explosivo prático ou pirotécnico?
+
+Sim
+
+Substância/mistura a ser considerada nesta Classe
+
+Nã
+
+SÉRIE DE ENSAIOS 3
+
+A substância/ mistura é candidata à classificação como nitrato de amónio em emulsão, suspensão ou gel, para fabrico de explosivos de mina?
+
+A substância/mistura é estável termicamente?
+
+Sim
+
+Não
+
+Não
+
+Sim
+
+SÉRIE DE ENSAIOS 8 Passar para a figura 2.1.4
+
+SÉRIE DE ENSAIOS 1 (*)
+
+A substância/mistura é demasiado perigosa na forma em que foi objecto do ensaio?
+
+Não
+
+Sim
+
+Não
+
+Trata-se de uma substância/ mistura explosiva?
+
+Encapsular e/ou embalar a substância/mistura
+
+Sim
+
+SÉRIE DE ENSAIOS 2
+
+SÉRIE DE ENSAIOS 4
+
+Sim
+
+A substância/mistura é demasiado insensível para aceitação nesta Classe?
+
+Não
+
+O perigo do artigo, artigo embalado, ou da substância/mistura embalada é demasiado grande?
+
+Não
+
+Sim
+
+NÃO É UM EXPLOSIVO
+
+CLASSIFICAR como Explosivo Instável
+
+ACEITAR PROVISORIAMENTE NESTA CLASSE (passar para a figura 2.1.3)
+
+(*) Para efeitos de classificação, começar com os ensaios da série 2.
+
+DIVISÃO 1.1
+
+DIVISÃO 1.2
+
+DIVISÃO 1.3
+
+DIVISÃO 1.5
+
+O produto é um artigo excluído por definiçăo? [ver 2.1.1.1, alínea b)]
+
+A substância/mistura ou o artigo săo fabricados tendo em vista a produçăo de um efeito explosivo prático ou pirotécnico?
+
+Existem efeitos perigosos fora da embalagem?
+
+O perigo dificultaria o combate a um incêndio na vizinhança imediata?
+
+O principal perigo é o calor radiante e/ou a combustão violenta, mas sem perigo de sopro ou projeções?
+
+O principal perigo são as projeções perigosas?
+
+Trata-se de um artigo extremamente insensível?
+
+Trata-se de uma substância/mistura explosiva muito insensível com perigo de explosão em massa?
+
+O resultado é uma explosão em massa?
+
+A substância/mistura é candidata à Divisão 1.5?
+
+O artigo é candidato à Divisão 1.6?
+
+ARTIGO OU SUBSTÂNCIA/MISTURA ACEITE PROVISORIAMENTE NESTA CLASSE (vem da figura 2.1.2)
+
+Embalar a substância/mistura
+
+Aplica-se a cláusula especial 347? (1)
+
+DIVISÃO 1.4
+
+Grupos de compatibili-dade diferentes de S
+
+DIVISÃO 1.4
+
+Grupo de compatibilidade S
+
+SÉRIE DE ENSAIOS 5
+
+SÉRIE DE ENSAIOS 6
+
+DIVISÃO 1.6
+
+NÃO É UM EXPLOSIVO
+
+SÉRIE DE ENSAIOS 7
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
 (^1^) *Para detalhes, ver o capítulo 3.3 das RTMP da ONU — Regulamento-Tipo.*
+
+SÉRIE DE ENSAIOS 8
+
+ENSAIO 8 (a) Ensaio de estabilidade térmica. A substância/mistura é estável termicamente?
+
+Não
+
+Classificar como explosivo instável
+
+Sim
+
+ENSAIO 8 (b) Ensaio de escorvamento da detonação de NAE a grande escala. A substância /mistura é demasiado sensível ao choque para ser aceite como líquido ou sólido comburente?
+
+Sim
+
+Substância/mistura deve ser considerada para classificação como explosivo que não um explosivo instável. Se, na figura 2.1.3, a resposta à pergunta «Trata-se de uma substância/mistura explosiva muito insensível com perigo de explosão em massa?» for «não», a substância/mistura deve ser classificada na divisão 1.1
+
+Não
+
+ENSAIO 8 (c) Ensaio de Koenen. A substância/mistura é demasiado sensível ao aquecimento em ambiente fechado?
+
+Sim
+
+Substância/mistura deve ser considerada para classificação como explosivo da divisão 1.5, continuar com a série de ensaios 5. Se, na figura 2.1.3, a resposta à pergunta «Trata-se de uma substância/mistura explosiva muito insensível com perigo de explosão em massa?» for «sim», a substância/mistura deve ser classificada na divisão 1.5; se a resposta for «não», a substância/mistura deve ser classificada na divisão 1.1
+
+Não
+
+Substância/mistura de NAE deve ser classificada como líquido comburente da categoria 2 ou sólido comburente da categoria 2 (pontos 2.13 e 2.14)
 
 As propriedades explosivas estão associadas à presença de determinados grupos químicos numa molécula, que podem reagir e produzir aumentos muito rápidos da temperatura ou da pressão. O procedimento de despistagem permite detectar a presença desses grupos reactivos e identificar o potencial de libertação rápida de energia. Se o procedimento de despistagem permitir concluir que a substância ou mistura é potencialmente explosiva, terá de recorrer-se ao procedimento de aceitação (ver ponto 10.3 das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios).
 

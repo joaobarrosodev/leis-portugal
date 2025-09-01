@@ -47,3 +47,63 @@ Os elementos do rótulo devem ser utilizados para substâncias ou misturas que p
 a) O ensaio com forno de Grewer (Directriz VDI 2262, parte 1, 1990, *Test methods for the Determination of the Safety Characteristics of Dust*s), com uma temperatura inicial 80 K acima da temperatura de referência para um volume de 1 litro;
 
 b) O ensaio de despistagem das matérias pulverulentas a granel [Gibson, N. Harper, D.J. Rogers, R., Evaluation of the fire and explosion risks in drying powders, Plant Operations Progress, 4 (3), 181-189, 1985], com uma temperatura inicial 60 K acima da temperatura de referência para um volume de 1 litro.
+
+SUBSTÂNCIA/MISTURA
+
+Sofre um auto-aquecimento perigoso quando se analisa uma amostra de 100 mm^3^ a 140 °C?
+
+NÃO
+
+NÃO CLASSIFICADO
+
+SIM
+
+Sofre um auto-aquecimento perigoso quando se analisa uma amostra de 25 mm^3^ a 140 °C?
+
+SIM
+
+Categoria 1
+
+Perigo
+
+NÃO
+
+Está contida numa embalagem com um volume superior a 3 m^3^?
+
+SIM
+
+Categoria 2
+
+Atenção
+
+NÃO
+
+Sofre um auto-aquecimento perigoso quando se analisa uma amostra de 100 mm^3^ a 120 °C?
+
+NÃO
+
+NÃO CLASSIFICADO
+
+SIM
+
+Está contida numa embalagem com um volume superior a 450 litros?
+
+SIM
+
+Categoria 2
+
+Atenção
+
+NÃO
+
+Sofre um auto-aquecimento perigoso quando se analisa uma amostra de 100 mm^3^ a 100 °C?
+
+SIM
+
+Categoria 2
+
+Atenção
+
+NÃO
+
+NÃO CLASSIFICADO
