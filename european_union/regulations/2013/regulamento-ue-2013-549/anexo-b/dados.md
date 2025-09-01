@@ -5,15 +5,15 @@
 | Quadro n.º | Assunto dos quadros | Prazo t + meses (dias, se especificado) após o período de referência | Período abrangido |
 | --- | --- | --- | --- |
 | 1F | Estimativas rápidas do PIB e do emprego — transmissões voluntárias trimestrais | As datas devem ser acordadas entre os Estados-Membros participantes e a Comissão (Eurostat) e devem corresponder às publicações do Eurostat a 30 ou 45 dias | Último trimestre comunicado |
-| 1Q | Principais agregados das contas nacionais – trimestrais | 2/(3) [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0051) | A partir de 1995T1 |
-| 1A | Principais agregados das contas nacionais – anuais | 2/(3) [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0051)/9 | A partir de 1995 |
+| 1Q | Principais agregados das contas nacionais – trimestrais | 2/(3) [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0051) | A partir de 1995T1 |
+| 1A | Principais agregados das contas nacionais – anuais | 2/(3) [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0051)/9 | A partir de 1995 |
 | 2 | Principais agregados das administrações públicas e respetivos subsetores – anuais | 3/9 | A partir de 1995 |
 | 3 | Principais agregados por atividade económica – anuais | 9/21 | A partir de 1995 |
 | 5 | Despesa de consumo final das famílias por função – anual | 9 | A partir de 1995 |
 | 6 | Contas financeiras por setor (operações) – anuais | 4/9 | A partir de 1995 |
 | 7 | Contas de património para os ativos financeiros e passivos por setor – anuais | 4/9 | A partir de 1995 |
 | 8 | Contas não financeiras por setor – anuais | 9 | A partir de 1995 |
-| 801 | Contas não financeiras por setor – trimestrais – não corrigidas | 85 dias/(3) [(^3^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0052) | A partir de 1999T1 |
+| 801 | Contas não financeiras por setor – trimestrais – não corrigidas | 85 dias/(3) [(^3^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0052) | A partir de 1999T1 |
 | 801SA | Contas não financeiras por setor – trimestrais – dados corrigidos da sazonalidade e de efeitos de calendário | 85 dias + 3 dias úteis | A partir de 1999T1 |
 | 9 | Receitas detalhadas de impostos e contribuições sociais, incluindo a lista dos impostos e contribuições sociais de acordo com a classificação nacional – dados anuais | 9 | A partir de 1995 |
 | 10 | Principais agregados por região, NUTS níveis 2 e 3 – anuais | 12/24 | A partir de 2000 |

@@ -1,14 +1,14 @@
 #### NOMENCLATURA DOS SETORES INSTITUCIONAIS (S)
 
-| S.1 | Total da economia [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0040) |
+| S.1 | Total da economia [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0040) |
 | --- | --- |
 | S.11 | Sociedades não financeiras |
 | S.11001 | Sociedades não financeiras públicas |
 | S.11002 | Sociedades não financeiras privadas nacionais |
 | S.11003 | Sociedades não financeiras sob controlo estrangeiro |
 | S.12 | Sociedades financeiras |
-| S.121 | Banco Central [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0041) (público) |
-| S.122 | Entidades depositárias, exceto o Banco Central [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0041) |
+| S.121 | Banco Central [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0041) (público) |
+| S.122 | Entidades depositárias, exceto o Banco Central [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0041) |
 | S.12201 | Públicas |
 | S.12202 | Privadas nacionais |
 | S.12203 | Sob controlo estrangeiro |
@@ -32,11 +32,11 @@
 | S.12701 | Públicas |
 | S.12702 | Privadas nacionais |
 | S.12703 | Sob controlo estrangeiro |
-| S.128 | Sociedades de seguros [(^3^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0042) |
+| S.128 | Sociedades de seguros [(^3^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0042) |
 | S.12801 | Públicas |
 | S.12802 | Privadas nacionais |
 | S.12803 | Sob controlo estrangeiro |
-| S.129 | Fundos de pensões [(^3^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0042) |
+| S.129 | Fundos de pensões [(^3^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0042) |
 | S.12901 | Públicos |
 | S.12902 | Privados nacionais |
 | S.12903 | Sob controlo estrangeiro |

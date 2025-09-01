@@ -17,3 +17,233 @@ d) A conta de património financeiro contém entradas relativas a provisões té
 16.71 As provisões técnicas de seguros de vida e os direitos associados a seguros de vida e anuidades refletem as apólices que geram um montante único numa determinada data. O montante único pode ser utilizado para comprar uma anuidade que, por sua vez, converte um montante único numa série de pagamentos. Os direitos condicionais dos tomadores de seguros – em que se verifica um montante a receber, aquando ou após o vencimento de um pagamento de montante único ou de uma anuidade — não devem ser agregados ao valor das obrigações do segurador. A diferença decorre da condicionalidade e do cálculo do valor atual. O montante a declarar em direitos associados a seguros de vida e anuidades é definido em conformidade com os princípios de contabilidade dos seguradores.
 
 16.72 É apresentado um exemplo destes fluxos no quadro 16.2.
+
+Utilizações ou ativosRecursos ou responsabilidades
+
+S.1
+
+S.15
+
+S.14
+
+S.13
+
+S.12
+
+S.11
+
+S.11
+
+S.12
+
+S.13
+
+S.14
+
+S.15
+
+S.1
+
+Entradas correspondentes a
+
+Entradas correspondentes a
+
+Total
+
+Conta de bens e serviços
+
+Conta do resto do mundo
+
+Total da economia
+
+ISFLSF
+
+Famílias
+
+Administrações públicas
+
+Sociedades financeiras
+
+Sociedades não financeiras
+
+Operações e saldos
+
+Sociedades não financeiras
+
+Sociedades financeiras
+
+Administrações públicas
+
+Famílias
+
+ISFLSF
+
+Total da economia
+
+Conta do resto do mundo
+
+Conta de bens e serviços
+
+Total
+
+Conta externa
+
+0
+
+0
+
+P.62
+
+Exportação de serviços
+
+0
+
+0
+
+0
+
+0
+
+P.72
+
+Importação de serviços
+
+0
+
+0
+
+Conta de produção
+
+4
+
+4
+
+P.1
+
+Produção
+
+4
+
+4
+
+4
+
+Conta de afetação do rendimento primário
+
+7
+
+7
+
+7
+
+D.441
+
+Rendimento de propriedade atribuíveis
+
+7
+
+7
+
+0
+
+7
+
+aos tomadores de seguros
+
+Conta de utilização do rendimento disponível
+
+4
+
+0
+
+4
+
+4
+
+P.3
+
+Despesa de consumo final
+
+4
+
+4
+
+Contas de património financeiro (início do exercício)
+
+221
+
+0
+
+221
+
+221
+
+AF.62
+
+Provisões técnicas de seguros de vida
+
+221
+
+221
+
+221
+
+Contas de património financeiro (final do exercício)
+
+243
+
+0
+
+243
+
+243
+
+AF.62
+
+Provisões técnicas de seguros de vida
+
+243
+
+243
+
+243
+
+Operações financeiras
+
+22
+
+0
+
+22
+
+22
+
+F.62
+
+Provisões técnicas de seguro de vida
+
+22
+
+22
+
+22
+
+Conta de reavaliação
+
+0
+
+0
+
+0
+
+0
+
+AF.62
+
+Provisões técnicas de seguro de vida
+
+0
+
+0
+
+0

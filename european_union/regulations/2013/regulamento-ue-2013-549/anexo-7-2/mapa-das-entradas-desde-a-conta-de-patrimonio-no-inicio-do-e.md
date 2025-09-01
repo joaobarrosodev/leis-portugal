@@ -7,7 +7,7 @@ O Anexo 7.2 apresenta um mapa desde a conta de património no início do exercí
 | III.3.2.1 Ganhos e perdas de detenção neutros | III.3.2.2 Ganhos e perdas de detenção reais |  |  |  |  |  |
 | Ativos não financeiros | AN. | P.5, NP | K.1, K.2, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN. |
 | Ativos não financeiros produzidos | AN.1 | P.5 | K.1, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.1 |
-| Ativos fixos [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0010) | AN.11 | P.51g, P.51c | K.1, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.11 |
+| Ativos fixos [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0010) | AN.11 | P.51g, P.51c | K.1, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.11 |
 | Habitações | AN.111 | P.51g, P.51c | K.1, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.111 |
 | Outros edifícios e construções | AN.112 | P.51g, P.51c | K.1, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.112 |
 | Maquinaria e equipamento | AN.113 | P.51g, P.51c | K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.113 |
@@ -27,7 +27,7 @@ O Anexo 7.2 apresenta um mapa desde a conta de património no início do exercí
 | Outros | AN.2159 | NP.1 | K.1, K.21, K.22, K.3, K.4, K.5, K.61, K.62 | K.71 | K.72 | AN.2159 |
 | Contratos, locações e licenças | AN.22 | NP.2 | K.1, K.22, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.22 |
 | *Goodwill* e ativos de *marketing* | AN.23 | NP.3 | K.1, K.22, K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AN.23 |
-| Ativos financeiros/passivos [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0011) | AF | F | K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AF. |
+| Ativos financeiros/passivos [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0011) | AF | F | K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AF. |
 | Ouro monetário e DSE | AF.1 | F.1 | K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AF.1 |
 | Numerário e depósitos | AF.2 | F.2 | K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AF.2 |
 | Títulos de dívida | AF.3 | F.3 | K.3, K.4, K.5, K.61, K.62. | K.71 | K.72 | AF.3 |

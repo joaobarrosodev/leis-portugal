@@ -31,7 +31,7 @@
 | AN. | ATIVOS NÃO FINANCEIROS (AN.1 + AN.2) |
 | --- | --- |
 | AN.1 | Ativos não financeiros produzidos |
-| AN.11 | Ativos fixos [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0008) |
+| AN.11 | Ativos fixos [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0008) |
 | AN.111 | Habitações |
 | AN.112 | Outros edifícios e construções |
 | AN.1121 | Edifícios não residenciais |
@@ -86,7 +86,7 @@
 | AN.23 | Compras líquidas de vendas de *goodwill* e ativos de *marketing* |
 | (^1^) Rubrica para memória: AN.m: Bens de consumo duradouros. |  |
 
-| AF | ATIVOS FINANCEIROS [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0009) (AF.1 + AF.2 + AF.3 + AF.4 + AF.5 + AF.6 + AF.7 + AF.8) |
+| AF | ATIVOS FINANCEIROS [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0009) (AF.1 + AF.2 + AF.3 + AF.4 + AF.5 + AF.6 + AF.7 + AF.8) |
 | --- | --- |
 | AF.1 | Ouro monetário e direitos de saque especiais (DSE) |
 | AF.11 | Ouro monetário |

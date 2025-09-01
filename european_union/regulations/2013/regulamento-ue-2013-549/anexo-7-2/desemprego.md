@@ -1,6 +1,6 @@
 #### DESEMPREGO
 
-11.20 *Definição:* de acordo com as orientações estabelecidas pela Organização Internacional do Trabalho (Décima Terceira Conferência Internacional dos Estaticistas do Trabalho), definidas, no contexto da União Europeia, pelo Regulamento (CE) n.º 1897/2000 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0017)), o conceito de desemprego inclui todas as pessoas acima de uma determinada idade que, durante o período de referência, estavam:
+11.20 *Definição:* de acordo com as orientações estabelecidas pela Organização Internacional do Trabalho (Décima Terceira Conferência Internacional dos Estaticistas do Trabalho), definidas, no contexto da União Europeia, pelo Regulamento (CE) n.º 1897/2000 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0017)), o conceito de desemprego inclui todas as pessoas acima de uma determinada idade que, durante o período de referência, estavam:
 
 a) "Sem trabalho", isto é, não estavam num emprego remunerado ou num emprego por conta própria;
 

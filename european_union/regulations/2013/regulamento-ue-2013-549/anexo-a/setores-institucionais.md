@@ -38,6 +38,68 @@
 
 2.32 Os setores e subsetores agrupam as unidades institucionais que têm um comportamento económico análogo.
 
+A unidade é residente?
+
+Não
+
+Sim
+
+Resto do mundo
+
+Famílias
+
+A unidade é uma família?
+
+A unidade é um produtor não mercantil?
+
+A unidade produz serviços financeiros?
+
+A unidade é controlada pelas administrações públicas?
+
+ISFLSF
+
+Administrações públicas
+
+Sociedades não financeiras
+
+Sociedades financeiras
+
+A unidade é controlada pelas administrações públicas?
+
+A unidade é controlada pelas administrações públicas?
+
+Sociedades não financeiras públicas
+
+Sociedades não financeiras privadas
+
+Sociedades financeiras privadas
+
+Sociedades financeiras públicas
+
+Não
+
+Sim
+
+Não
+
+Sim
+
+Não
+
+Não
+
+Não
+
+Não
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
 2.33 As unidades institucionais são classificadas em setores com base no respetivo tipo de produtor e dependendo das suas função e atividade principal, que são consideradas indicativas do seu comportamento económico.
 
 2.34 O diagrama 2.1 mostra como as unidades são afetadas aos setores principais. Para determinar o setor de uma unidade residente que não é uma família, de acordo com o diagrama, é necessário determinar se é controlado pelas administrações públicas ou não, e se é um produtor mercantil ou não mercantil.

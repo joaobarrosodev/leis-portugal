@@ -172,6 +172,50 @@ c) Alterações de classificação e estrutura.
 
 1.118 Um saldo é obtido mediante subtração ao valor total das entradas de um lado de uma conta do valor total do outro lado.
 
+Conta de produção
+
+Valor acrescentado
+
+Conta de exploração
+
+Excedente de exploração/ rendimento misto
+
+Conta de afetação do rendimento primário
+
+Saldo dos rendimentos primários
+
+Conta de distribuição secundária do rendimento
+
+Rendimento disponível
+
+Conta de redistribuição do rendimento em espécie
+
+Rendimento disponível ajustado
+
+Conta de utilização do rendimento disponível
+
+Poupança
+
+Conta de utilização do rendimento disponível ajustado
+
+Poupança
+
+Conta de património no início do exercício Património líquido
+
+Conta de capital
+
+Capacidade (+)/ necessidade (–) líquida de financiamento
+
+Conta financeira
+
+Capacidade (+)/ necessidade (–) líquida de financiamento
+
+Conta de outras variações no volume Variações no volume de activos
+
+Conta de reavaliação Ganhos/ perdas de detenção nominais
+
+Conta de património no final do exercício Património líquido
+
 1.119 A primeira conta na sequência é a conta de produção, que regista a produção e as entradas do processo de produção, sendo o valor acrescentado o saldo contabilístico.
 
 1.120 O valor acrescentado transita para a conta seguinte que é a conta de exploração. Nesta conta é registada a remuneração dos empregados no processo de produção e os impostos ligados à produção devidos às administrações públicas, para que o excedente de exploração (ou rendimento misto dos trabalhadores por conta própria do setor das famílias) possa ser obtido como o saldo contabilístico para cada setor. Esta etapa é necessária para poder medir o montante do valor acrescentado retido no setor da produção como excedente de exploração ou rendimento misto.

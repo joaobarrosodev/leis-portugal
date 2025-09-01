@@ -66,7 +66,7 @@ mais a variação (mais o aumento ou menos a diminuição) nas provisões para s
 
 16.43 *Definição*: as provisões técnicas de seguros são os montantes que os seguradores colocam em reserva. As provisões são ativos para os tomadores de seguros e passivos para os seguradores. As provisões técnicas podem subdividir-se em seguros não vida e vida e anuidades.
 
-16.44 Nos termos da Diretiva 91/674/CEE do Conselho ([^16^](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0020)), há que distinguir sete tipos de provisões técnicas. Em cada caso, o montante bruto do resseguro, o montante cedido aos resseguradores e o montante líquido são registados em balanço. São as seguintes as sete categorias:
+16.44 Nos termos da Diretiva 91/674/CEE do Conselho ([^16^](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0020)), há que distinguir sete tipos de provisões técnicas. Em cada caso, o montante bruto do resseguro, o montante cedido aos resseguradores e o montante líquido são registados em balanço. São as seguintes as sete categorias:
 
 a) Provisão para prémios não adquiridos – a diferença entre os prémios emitidos e os prémios adquiridos. Esta provisão pode, dependendo da legislação nacional, incluir um elemento distinto relativo aos riscos em curso;
 

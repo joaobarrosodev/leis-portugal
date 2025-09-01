@@ -6,6 +6,26 @@
 
 16.75 A produção do seguro direto é calculada bruta do resseguro. O cálculo alternativo, líquido de resseguro, serviria para mostrar a parte dos prémios dos tomadores de seguros diretos paga ao segurador direto e a parte paga ao ressegurador, mas esta forma de registo, denominada "registo líquido", não é autorizada.
 
+1a Prémio bruto
+
+2a Indemn. bruta
+
+3a Rend. propried. bruto
+
+Tomador de seguro
+
+Segurador direto
+
+1b Prémio resseguro
+
+2b Indemn. resseguro
+
+3b Rend. propriedade
+
+Rend. propriedade
+
+Ressegurador
+
 16.76 O gráfico 1 resume os seguintes fluxos:
 
 1 O tomador de seguro efetua o pagamento do prémio bruto de resseguro ao segurador direto (1a), sendo a parte do resseguro do prémio bruto cedida ao ressegurador (1b);

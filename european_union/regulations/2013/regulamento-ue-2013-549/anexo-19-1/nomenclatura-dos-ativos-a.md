@@ -16,7 +16,7 @@
 | AN.115 | Recursos biológicos cultivados |
 | AN.1151 | Recursos animais que geram regularmente produtos |
 | AN.1152 | Recursos em árvores, culturas e plantas que geram regularmente produtos |
-| (AN.116) | Custos de transferência de propriedade de ativos não produzidos) [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0048) |
+| (AN.116) | Custos de transferência de propriedade de ativos não produzidos) [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0048) |
 | AN.117 | Produtos de propriedade intelectual |
 | AN.1171 | Investigação e desenvolvimento |
 | AN.1172 | Exploração e avaliação mineira |
@@ -73,7 +73,7 @@ Para os mesmos ativos e passivos, há uma correspondência biunívoca entre os c
 | AF.3 | Títulos de dívida |
 | AF.31 | De curto prazo |
 | AF.32 | De longo prazo |
-| AF.4 | Empréstimos [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0049) |
+| AF.4 | Empréstimos [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0049) |
 | AF.41 | De curto prazo |
 | AF.42 | De longo prazo |
 | AF.5 | Ações e outras participações |

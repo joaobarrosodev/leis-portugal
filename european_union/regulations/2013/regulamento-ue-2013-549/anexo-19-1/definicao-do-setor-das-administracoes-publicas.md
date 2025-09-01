@@ -36,6 +36,32 @@ e) Exposição ao risco.
 
 20.17 Pode ser difícil decidir como classificar os produtores de bens e serviços que operam sob a influência de unidades das administrações públicas. As alternativas consistem em classificá-los como administrações públicas ou, se puderem ser consideradas unidades institucionais, como sociedades públicas. Nestes casos, é utilizada a seguinte árvore de decisão.
 
+A entidade é uma unidade institucional?
+
+Não
+
+Parte da unidade de controlo
+
+Sim
+
+A unidade é controlada pelas administrações públicas?
+
+Não
+
+A unidade é classificada no setor privado
+
+Sim
+
+A unidade é um produtor não mercantil?
+
+Não
+
+A unidade é classificada como sociedade pública
+
+Sim
+
+A unidade faz parte das administrações públicas
+
 20.18 O controlo de uma entidade é a capacidade de determinar a política geral ou o programa dessa entidade. Para determinar a existência de controlo das administrações públicas, os critérios utilizados são os mesmos que no caso das sociedades suscetíveis de serem sociedades públicas, como indicado no ponto 2.32.
 
 20.19 Os produtores não mercantis fornecem toda ou a maior parte da sua produção a terceiros gratuitamente ou a preços economicamente não significativos. Preços economicamente significativos são os preços que têm uma influência substancial nas quantidades de produtos que os produtores estão dispostos a fornecer e nas quantidades de produtos que os compradores desejam comprar. Este é o critério utilizado para classificar a produção e os produtores como mercantis ou não mercantis, ficando decidido dessa forma se uma unidade institucional em que as administrações públicas têm uma participação de controlo deve ser designada como produtor não mercantil – e, por conseguinte, classificada no setor das administrações públicas – ou como produtor mercantil – e, por conseguinte, classificada como uma sociedade pública.

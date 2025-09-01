@@ -10,11 +10,11 @@
 
 **Quadro 17.5 –** **Quadro suplementar dos direitos associados a pensões adquiridos até à data em seguro social**
 
-| Relações | Linha N.º | Registo | Contas nacionais (corpo principal) | Não incluído no corpo principal das contas nacionais | Total dos regimes de pensões | Contrapartidas: direitos associados a pensões de famílias não residentes [(^4^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0024) |  |  |  |  |  |  |
+| Relações | Linha N.º | Registo | Contas nacionais (corpo principal) | Não incluído no corpo principal das contas nacionais | Total dos regimes de pensões | Contrapartidas: direitos associados a pensões de famílias não residentes [(^4^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0024) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gestor de pensões | Não administrações públicas | Administrações públicas |  |  |  |  |  |  |  |  |  |  |
-|  | Regimes de contribuições definidas | Regimes de benefícios definidos e outros [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0021) regimes de contribuições não definidas | Total | Regimes de contribuições definidas | Regimes de benefícios definidos para os empregados das administrações públicas [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0022) | Regimes de pensões de segurança social |  |  |  |  |  |  |
-| Classificados em sociedades financeiras | Classificados nas administrações públicas [(^3^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0023) | Classificados nas administrações públicas |  |  |  |  |  |  |  |  |  |  |
+|  | Regimes de contribuições definidas | Regimes de benefícios definidos e outros [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0021) regimes de contribuições não definidas | Total | Regimes de contribuições definidas | Regimes de benefícios definidos para os empregados das administrações públicas [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0022) | Regimes de pensões de segurança social |  |  |  |  |  |  |
+| Classificados em sociedades financeiras | Classificados nas administrações públicas [(^3^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0023) | Classificados nas administrações públicas |  |  |  |  |  |  |  |  |  |  |
 | Coluna n.º | A | B | C | D | E | F | G | H | I | J |  |  |
 |  |  | **Conta de património no início do exercício** |  |  |  |  |  |  |  |  |  |  |
 |  | 1 | Direitos associados a pensões |  |  |  |  |  |  |  |  |  |  |
@@ -23,7 +23,7 @@
 |  | 2.1 | Contribuições sociais efetivas dos empregadores |  |  |  |  |  |  |  |  |  |  |
 |  | 2.2 | Contribuições sociais imputadas dos empregadores |  |  |  |  |  |  |  |  |  |  |
 |  | 2.3 | Contribuições sociais efetivas das famílias |  |  |  |  |  |  |  |  |  |  |
-|  | 2.4 | Suplementos às contribuições sociais das famílias [(^5^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0025) |  |  |  |  |  |  |  |  |  |  |
+|  | 2.4 | Suplementos às contribuições sociais das famílias [(^5^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0025) |  |  |  |  |  |  |  |  |  |  |
 |  | 2.5 | Menos: encargos de serviço do regime de pensões |  |  |  |  |  |  |  |  |  |  |
 |  | 3 | Outras variações (atuariais) de direitos associados a pensões em fundos de segurança social |  |  |  |  |  |  |  |  |  |  |
 |  | 4 | Redução de direitos associados a pensões devida ao pagamento de pensões |  |  |  |  |  |  |  |  |  |  |
@@ -31,8 +31,8 @@
 |  | 6 | Transferências de direitos associados a pensões entre regimes |  |  |  |  |  |  |  |  |  |  |
 |  | 7 | Variação dos direitos devida a alterações negociadas na estrutura dos regimes |  |  |  |  |  |  |  |  |  |  |
 |  |  | **Variação dos direitos associados a pensões devida a outros fluxos** |  |  |  |  |  |  |  |  |  |  |
-|  | 8 | Variações dos direitos devidas a reavaliações [(^6^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |  |  |  |  |  |  |  |  |  |  |
-|  | 9 | Variações dos direitos devidas a outras variações no volume [(^6^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0026) |  |  |  |  |  |  |  |  |  |  |
+|  | 8 | Variações dos direitos devidas a reavaliações [(^6^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0026) |  |  |  |  |  |  |  |  |  |  |
+|  | 9 | Variações dos direitos devidas a outras variações no volume [(^6^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0026) |  |  |  |  |  |  |  |  |  |  |
 |  |  | **Conta de património no final do exercício** |  |  |  |  |  |  |  |  |  |  |
 | 1 + Σ 5 to 9 | 10 | Direitos associados a pensões |  |  |  |  |  |  |  |  |  |  |
 |  |  | **Indicadores conexos** |  |  |  |  |  |  |  |  |  |  |
@@ -74,7 +74,7 @@
 | 2.1 | Contribuições sociais efetivas dos empregadores |
 | 2.2 | Contribuições sociais imputadas dos empregadores |
 | 2.3 | Contribuições sociais efetivas das famílias |
-| 2.4 | Suplementos às contribuições sociais das famílias [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0027) |
+| 2.4 | Suplementos às contribuições sociais das famílias [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0027) |
 | 2.5 | Menos: encargos de serviço do regime de pensões |
 | 3 | Outros aumentos (atuariais) de direitos associados a pensões em regimes de pensões de segurança social |
 | 4 | Redução de direitos associados a pensões devida ao pagamento de prestações de pensões |
@@ -82,8 +82,8 @@
 | 6 | Transferências de direitos associados a pensões entre regimes |
 | 7 | Variação dos direitos devida a alterações negociadas na estrutura dos regimes |
 | **Variação dos direitos associados a pensões devida a outros fluxos económicos** |  |
-| 8 | Variação dos direitos devida a reavaliações [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0028) |
-| 9 | Variação dos direitos devida a outras variações de volume [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0028) |
+| 8 | Variação dos direitos devida a reavaliações [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0028) |
+| 9 | Variação dos direitos devida a outras variações de volume [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0028) |
 | **Conta de património no final do exercício** |  |
 | 10 | Direitos associados a pensões |
 | **Indicadores conexos** |  |
@@ -165,6 +165,52 @@ Variações dos pressupostos demográficos
 Outras alterações
 
 17.161 Os serviços financeiros produzidos por todos os regimes de pensões são registados como sendo pagos pelos membros do regime, pelo que os custos dos regimes de pensões não são registados como consumo intermédio do empregador que gere o regime. Assim, o gráfico 17.1 mostra os serviços financeiros separados das contribuições sociais. A apresentação dos serviços financeiros desta forma significa que os valores indicados como contribuições recebidas pelos empregados dos seus empregadores são exatamente os mesmos que a parte das contribuições pagas pelos empregados para o regime de pensões. Além disso, não é necessário mostrar qual o elemento das contribuições sociais que inclui a remuneração do serviço. São os suplementos às contribuições sociais das famílias que inclui a remuneração do serviço para um regime de contribuições definidas e é a contribuição dos empregadores ou das famílias que a inclui para um regime de benefícios definidos.
+
+Contribuições
+
+(efetivas, imputadas das
+
+quais: rendimentos de
+
+propriedade) (linhas 2 e 3)
+
+Prestações de pensões (linha 4)
+
+Serviços financeiros
+
+Outros fluxos
+
+(reavaliações,
+
+outras variações no volume)
+
+(linhas 8 e 9)
+
+Variação dos direitos
+
+associados a pensões
+
+(devida a operações e outros
+
+fluxos económicos)
+
+Direitos associados a pensões
+
+no início
+
+do período (linha 1)
+
+Direitos associados a
+
+pensõesno final
+
+do período (linha 10)
+
+Stock em t0
+
+Operações e outros fluxos entre t0 e t1
+
+Stock em t1
 
 17.162 Os direitos associados a pensões nas contas nacionais são medidos numa base bruta. Não são tomados em consideração quaisquer ativos ou contribuições sociais acumulados para compilar um qualquer tipo de direitos líquidos. São abrangidos apenas os direitos de pensão devidos a atuais e a futuras prestações de pensões.
 

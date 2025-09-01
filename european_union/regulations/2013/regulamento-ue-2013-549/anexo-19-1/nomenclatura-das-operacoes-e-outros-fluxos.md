@@ -164,7 +164,7 @@ D.45 Rendas
 | D.614 | Suplementos às contribuições sociais das famílias |
 | D.6141 | Suplementos às contribuições das famílias para pensões |
 | D.6142 | Suplementos às contribuições das famílias, exceto para pensões |
-| D.61SC | Encargos de serviço do regime de seguro social (-) [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0043) |
+| D.61SC | Encargos de serviço do regime de seguro social (-) [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0043) |
 | D.62 | Prestações sociais, exceto transferências sociais em espécie |
 | D.621 | Prestações de segurança social em dinheiro |
 | D.6211 | Prestações de pensões de segurança social em dinheiro |
@@ -215,7 +215,7 @@ D.45 Rendas
 | F.3 | Títulos de dívida |
 | F.31 | De curto prazo |
 | F.32 | De longo prazo |
-| F.4 | Empréstimos [(^1^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0044) |
+| F.4 | Empréstimos [(^1^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0044) |
 | F.41 | De curto prazo |
 | F.42 | De longo prazo |
 | F.5 | Ações e outras participações |
@@ -284,7 +284,7 @@ K.72 Ganhos e perdas de detenção reais
 | B.9N | Capacidade (+) / necessidade (-) líquida de financiamento das contas não financeiras |
 | B.9F | Capacidade (+) / necessidade (-) líquida de financiamento das contas financeiras |
 | B.10 | Variações do património líquido |
-| B.101 | Variações do património líquido resultantes de poupança e de transferências de capital [(^2^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0046) [(^3^)](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0047) |
+| B.101 | Variações do património líquido resultantes de poupança e de transferências de capital [(^2^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0046) [(^3^)](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0047) |
 | B.102 | Variações do património líquido resultantes de outras variações no volume de ativos |
 | B.103 | Variações do património líquido resultantes de ganhos e perdas de detenção nominais |
 | B.1031 | Variações do património líquido resultantes de ganhos e perdas de detenção neutros |

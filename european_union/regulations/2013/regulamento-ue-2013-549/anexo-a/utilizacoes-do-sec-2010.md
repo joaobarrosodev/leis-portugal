@@ -92,7 +92,7 @@ b) Para os Estados-Membros da UE, o SEC 2010 é a norma para apresentar os dados
 
 c) A compatibilidade dos conceitos a nível internacional é essencial para comparar estatísticas de diferentes países.
 
-1.22 Os conceitos do SEC 2010 são harmonizados com os das outras estatísticas sociais e económicas porque o SEC 2010 emprega conceitos e nomenclaturas (p. ex., a nomenclatura estatística das atividades económicas na União Europeia, NACE rev.2 ([^6^](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0006))) utilizados para outras estatísticas sociais e económicas dos Estados-Membros; por exemplo, estatísticas de produção industrial, de comércio externo e de emprego; as diferenças conceptuais são mínimas. Além disso, os conceitos e as nomenclaturas do SEC 2010 estão harmonizados com os das Nações Unidas.
+1.22 Os conceitos do SEC 2010 são harmonizados com os das outras estatísticas sociais e económicas porque o SEC 2010 emprega conceitos e nomenclaturas (p. ex., a nomenclatura estatística das atividades económicas na União Europeia, NACE rev.2 ([^6^](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0006))) utilizados para outras estatísticas sociais e económicas dos Estados-Membros; por exemplo, estatísticas de produção industrial, de comércio externo e de emprego; as diferenças conceptuais são mínimas. Além disso, os conceitos e as nomenclaturas do SEC 2010 estão harmonizados com os das Nações Unidas.
 
 1.23 Os conceitos comuns utilizados em toda a contabilidade nacional e nos outros sistemas de estatísticas sociais e económicas permitem obter medições coerentes. Por exemplo, podem ser calculados os seguintes rácios:
 
@@ -285,7 +285,7 @@ b) Em vários pontos, os conceitos do SEC 2010 são mais específicos e precisos
 
 3) O SEC 2010 faz referência a disposições institucionais da UE, como o sistema Intrastat para registar os fluxos de bens intra-UE e as contribuições dos Estados-Membros para a UE;
 
-4) O SEC 2010 contém nomenclaturas específicas da UE, por exemplo, a Classificação de produtos por atividade (CPA) ([^7^](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0007)) para os produtos e a NACE Rev. 2 para os ramos de atividade (ambas harmonizadas com as nomenclaturas correspondentes das Nações Unidas);
+4) O SEC 2010 contém nomenclaturas específicas da UE, por exemplo, a Classificação de produtos por atividade (CPA) ([^7^](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0007)) para os produtos e a NACE Rev. 2 para os ramos de atividade (ambas harmonizadas com as nomenclaturas correspondentes das Nações Unidas);
 
 5) O SEC 2010 inclui uma nomenclatura adicional para todas as operações externas: dividem-se em operações entre residentes da UE e operações com residentes de países terceiros;
 

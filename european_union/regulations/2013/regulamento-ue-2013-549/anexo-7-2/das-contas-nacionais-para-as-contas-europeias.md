@@ -2,6 +2,22 @@
 
 19.05 Conceptualmente, as contas europeias não são iguais à soma das contas nacionais dos Estados-Membros após conversão para uma moeda comum. É necessário adicionar as contas das instituições europeias residentes. O conceito de residência muda o seu âmbito quando se passa das contas nacionais dos Estados-Membros para as contas europeias. As formas como são tratados os lucros reinvestidos do investimento direto estrangeiro das entidades de finalidade especial são bons exemplos neste contexto. Nas contas nacionais dos Estados-Membros, uma empresa de investimento direto estrangeiro pode ter investidores que são residentes num outro Estado-Membro da União Europeia/área do euro. Os lucros reinvestidos correspondentes não são registados como tais nas contas europeias. Além disso, as entidades de finalidade especial podem precisar de ser reclassificadas no mesmo setor institucional que a respetiva empresa-mãe quando esta última for residente noutro Estado-Membro. Por fim, os fluxos económicos transfronteiriços e os stocks financeiros entre os países europeus têm de ser reclassificados. Estas diferenças são apresentadas nos diagramas 19.1 e 19.2, assumindo, por razões de simplicidade, um espaço europeu composto por apenas dois Estados-Membros: A e B. Os fluxos e stocks que envolvem residentes e não residentes são esquematicamente apresentados com setas.
 
+Quando as contas nacionais dos países A e B são agregadas, as contas agregadas do resto do mundo registam os fluxos internos entre os países A e B, e com outros países e instituições europeias.
+
+Instituições Europeias
+
+País A
+
+País B
+
+A União Europeia/área do euro é considerada como uma única entidade: as contas das instituições europeias/Banco Central Europeu são incluídas, sendo registadas nas contas do resto do mundo apenas as operações das unidades residentes com países terceiros.
+
+Instituições europeias
+
+país A
+
+país B
+
 19.06 Nas contas europeias, os fluxos económicos e os stocks de ativos e passivos têm de ser expressos numa única moeda padrão. Para esse efeito, os dados registados nas diferentes moedas nacionais são convertidos em euros, quer:
 
 a) Utilizando as taxas de câmbio do mercado (ou uma média das mesmas) em vigor durante o período de tempo em que as contas são compiladas;
@@ -20,7 +36,7 @@ b) Órgãos não financeiros da UE, incluindo os órgãos abrangidos pelo orçam
 
 c) Instituições e órgãos financeiros da UE, incluindo, nomeadamente: o Banco Central Europeu, o Banco Europeu de Investimento e o Fundo Europeu de Investimento.
 
-19.09 As instituições e órgãos europeus não financeiros cobertos pelo orçamento geral da União Europeia formam uma unidade institucional que presta, sobretudo, serviços não mercantis das administrações públicas em benefício da União Europeia. São, portanto, classificados no subsetor "instituições e órgãos europeus" (S.1315) ([^20^](http://publications.europa.eu/resource/cellar/3671cb02-9628-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0033)) do setor "administrações públicas" (S.13).
+19.09 As instituições e órgãos europeus não financeiros cobertos pelo orçamento geral da União Europeia formam uma unidade institucional que presta, sobretudo, serviços não mercantis das administrações públicas em benefício da União Europeia. São, portanto, classificados no subsetor "instituições e órgãos europeus" (S.1315) ([^20^](http://publications.europa.eu/resource/cellar/e47000eb-72c3-11f0-bf4e-01aa75ed71a1.0023.02/DOC_1#E0033)) do setor "administrações públicas" (S.13).
 
 19.10 Enquanto o seu orçamento não for adotado como parte integrante do orçamento geral da União Europeia, o Fundo Europeu de Desenvolvimento constitui uma unidade institucional distinta classificada no subsetor "instituições e órgãos europeus" (S.1315) do setor "administrações públicas" (S.13).
 
