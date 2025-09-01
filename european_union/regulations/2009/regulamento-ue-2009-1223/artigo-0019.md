@@ -16,7 +16,9 @@ e) O número de lote de fabrico ou a referência que permita identificar o produ
 
 f) A função do produto cosmético, salvo se esta decorrer claramente da respectiva apresentação;
 
-g) Uma lista de ingredientes. Esta informação pode figurar apenas na embalagem. A lista deve ser precedida do termo «ingredientes».
+g) [▼C13](http://publications.europa.eu/resource/celex/32009R1223R%2815%29)
+
+Uma lista de ingredientes. Esta informação pode figurar apenas na embalagem. A lista deve ser precedida do termo «ingredients».
 
 i) as impurezas existentes nas matérias-primas utilizadas,
 

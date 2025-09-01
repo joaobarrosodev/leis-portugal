@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-04-04 | REGULAMENTO (UE) 2024/858 DA COMISSÃO de 14 de março de 2024 |
 | 2024-04-24 | REGULAMENTO (UE) 2024/996 DA COMISSÃO de 3 de abril de 2024 |
 | 2025-05-01 | leis-portugal (ato por identificar) |
+| 2025-09-01 | REGULAMENTO (UE) 2025/877 DA COMISSÃO de 12 de maio de 2025 |
