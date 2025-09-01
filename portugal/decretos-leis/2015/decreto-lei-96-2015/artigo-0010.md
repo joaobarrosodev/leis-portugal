@@ -19,3 +19,5 @@ f) Comparticipações ou subsídios concedidos por quaisquer entidades;
 g) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
 
 3 - Os saldos das receitas referidas no número anterior, verificados no final de cada ano, transitam para o ano seguinte, nos termos do decreto-lei de execução orçamental anual.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 99/2025 - Diário da República n.º 165/2025, Série I de 2025-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), em vigor a partir de 2025-09-01

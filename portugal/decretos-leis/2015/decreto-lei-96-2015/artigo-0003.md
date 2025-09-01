@@ -60,4 +60,6 @@ g) Assegurar a articulação com os organismos com atribuições interministeria
 
 5 - Para a prossecução das suas atribuições, o IGeFE, I. P., deve promover a articulação e colaboração com os restantes serviços e organismos das áreas governativas da ciência, tecnologia, ensino superior e educação.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 99/2025 - Diário da República n.º 165/2025, Série I de 2025-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), em vigor a partir de 2025-09-01
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
