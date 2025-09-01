@@ -9,6 +9,8 @@
 | Triamida hexametilfosfórica | 015-106-00-2 | 211-653-8 | 680-31-9 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Mistura de: (2-(Hidroximetilcarbamoíl)etil)fosfonato de dimetilo; (2-(Hidroximetilcarbamoíl)etil)fosfonato de dietilo; (2-(Hidroximetilcarbamoíl)etil)fosfonato de metilo e etilo | 015-196-00-3 | 435-960-3 | — |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| Propilfosfonato de dimetilo | 015-208-00-7 | 242-555-3 | 18755-43-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Sulfato de dietilo | 016-027-00-6 | 200-589-6 | 64-67-5 |  |
 | Trióxido de crómio (VI) | 024-001-00-0 | 215-607-8 | 1333-82-0 | [**►M21**](http://publications.europa.eu/resource/celex/32013R0126) —**◄** |

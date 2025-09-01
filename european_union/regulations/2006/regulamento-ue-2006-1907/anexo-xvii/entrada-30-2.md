@@ -54,6 +54,13 @@
 | Glufosinato-amónio (ISO); 2-amino-4-(hidroximetilfosfinil)butirato de amónio | 015-155-00-X | 278-636-5 | 77182-82-2 |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | Fosfato de trixililo | 015-201-00-9 | 246-677-8 | 25155-23-1 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| Óxido de difenil(2,4,6-trimetilbenzoil)fosfina | 015-203-00-X | 278-355-8 | 75980-60-8 |  |
+| 4-[1,1,1,3,3,3-Hexafluoro-2-(4-hidroxifenil)propan-2-il]fenolato de benzil(dietilamino)difenilfosfónio | 015-204-00-5 | 479-100-5 | 577705-90-9 |  |
+| Sal benziltrifenilfosfónico de 4,4’-[2,2,2-trifluoro-1-(trifluorometil)etilideno]bis[fenol] (1:1) | 015-205-00-0 | 278-305-5 | 75768-65-9 |  |
+| Mistura reacional de 4,4’-[2,2,2-trifluoro-1-(trifluorometil)etilideno]difenol e 4-[1,1,1,3,3,3-hexafluoro-2-(4-hidroxifenil)propan-2-il]fenolato de benzil(dietilamino)difenilfosfónio (1:1) | 015-206-00-6 | — | — |  |
+| Mistura reacional de 4,4’-[2,2,2-trifluoro-1-(trifluorometil)etilideno]difenol e sal benziltrifenilfosfónico de 4,4’-[2,2,2-trifluoro-1-(trifluorometil)etilideno]difenol (1:1) | 015-207-00-1 | — | — |  |
+| Propilfosfonato de dimetilo | 015-208-00-7 | 242-555-3 | 18755-43-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Dicromato de potássio | 024-002-00-6 | 231-906-6 | 7778-50-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Dicromato de amónio | 024-003-00-1 | 232-143-1 | 7789-09-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -166,6 +173,10 @@
 | [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
 | Bis(2-etil-hexanoato) de dibutilestanho | 050-032-00-4 | 220-481-2 | 2781-10-4 |  |
 | Di(acetato) de dibutilestanho | 050-033-00-X | 213-928-8 | 1067-33-0 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| Maleato de dibutilestanho | 050-034-00-5 | 201-077-5 | 78-04-6 |  |
+| Óxido de dibutilestanho | 050-035-00-0 | 212-449-1 | 818-08-6 |  |
+| [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
 | Telúrio | 052-001-00-0 | 236-813-4 | 13494-80-9 |  |
 | Dióxido de telúrio | 052-002-00-6 | 231-193-1 | 7446-07-3 |  |
 | Tetróxido de bário e diboro | 056-005-00-3 | 237-222-4 | 13701-59-2 |  |
@@ -204,6 +215,8 @@
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | Ipconazol (ISO); (1*RS*,2*SR*,5*RS*;1*RS*,2*SR*,5*SR*)-2-(4-clorobenzil)-5-isopropil-1-(1*H*-1,2,4-triazol-1-ilmetil)ciclopentanol | 603-237-00-3 | - | 125225-28-7 115850-69-6 115937-89-8 |  |
 | Éter bis(2-(2-metoxietoxi)etílico); tetraglime | 603-238-00-9 | 205-594-7 | 143-24-8 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| Mistura reacional de 1-(2,3-epoxipropoxi)-2,2-bis((2,3-epoxipropoxi)metil)butano e 1-(2,3-epoxipropoxi)-2-((2,3-epoxipropoxi)metil)-2-hidroximetilbutano | 603-244-00-1 | — | — |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 4,4'-Isobutiletilidenodifenol; 2,2-bis (4'-hidroxifenil)-4-metilpentano | 604-024-00-8 | 401-720-1 | 6807-17-6 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
@@ -217,6 +230,8 @@
 | [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
 | 2,4,6-tri-terc-butilfenol | 604-097-00-6 | 211-989-5 | 732-26-3 |  |
 | 4,4’-sulfonildifenol; bisfenol S | 604-098-00-1 | 201-250-5 | 80-09-1 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| 4,4’-[2,2,2-Trifluoro-1-(trifluorometil)etilideno]difenol; bisfenol AF | 604-099-00-7 | 216-036-7 | 1478-61-1 |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
 | 2-(4-*terc*-butilbenzil)propionaldeído | 605-041-00-3 | 201-289-8 | 80-54-6 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
@@ -329,6 +344,8 @@
 | 7-Metoxi-6-(3-morfolin-4-il-propoxi)-3*H*-quinazolin-4-ona; [contendo ≥ 0,5 % de formamida (n.º CE 200-842-0)] | 612-253-01-7 | 429-400-7 | 199327-61-2 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Triflumizol (ISO); (1*E*)-*N*-[4-cloro-2-(trifluorometil)fenil]-1-(1*H*-imidazol-1-il)-2-propoxietanimina | 612-289-00-6 | — | 68694-11-1 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| Mistura de derivados *N,N’*-fenílicos e/ou tolílicos de 1,4-benzenodiamina; | 612-298-00-5 | 273-227-8 | 68953-84-4 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Tridemorfe (ISO); 2,6-dimetil-4-tridecilmorfolina | 613-020-00-5 | 246-347-3 | 24602-86-6 |  |
 | Etilenotioureia; imidazolidina-2-tiona | 613-039-00-9 | 202-506-9 | 96-45-7 |  |
@@ -369,6 +386,8 @@
 | 3-Metilpirazole | 613-339-00-X | 215-925-7 | 1453-58-3 |  |
 | [▼M73](http://publications.europa.eu/resource/celex/32023R1132) |  |  |  |  |
 | Teofilina; 1,3-dimetil-3,7-di-hidro-1*H*-purina-2,6-diona | 613-342-00-6 | 200-385-7 | 58-55-9 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| 4-Metilimidazole | 613-349-00-4 | 212-497-3 | 822-36-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | N, N-dimetilformamida | 616-001-00-X | 200-679-5 | 68-12-2 |  |
 | N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |

@@ -5,6 +5,9 @@
 | Berílio | 004-001-00-7 | 231-150-7 | 7440-41-7 |  |
 | Compostos de berílio com excepção dos silicatos duplos de alumínio e berílio | 004-002-00-2 |  |  |  |
 | Óxido de berílio | 004-003-00-8 | 215-133-1 | 1304-56-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| Diurão (ISO); 3-(3,4-diclorofenil)-1,1-dimetilureia | 006-015-00-9 | 206-354-4 | 330-54-1 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Sulfalato (ISO); dietilditiocarbamato de 2-cloroalilo | 006-038-00-4 | 202-388-9 | 95-06-7 |  |
 | Cloreto de dimetilcarbamoilo | 006-041-00-0 | 201-208-6 | 79-44-7 |  |
 | Diazometano | 006-068-00-8 | 206-382-7 | 334-88-3 |  |
@@ -144,6 +147,8 @@
 | 1,2-di-hidroxibenzeno; pirocatecol | 604-016-00-4 | 204-427-5 | 120-80-9 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 4-Amino-3-fluorfenol | 604-028-00-X | 402-230-0 | 399-95-1 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| 2,2’,6,6’-Tetrabromo-4,4’-isopropilidenodifenol; tetrabromobisfenol-A | 604-074-00-0 | 201-236-9 | 79-94-7 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Fenolftaleína | 604-076-00-1 | 201-004-7 | 77-09-8 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
@@ -255,6 +260,8 @@
 | Produtos de reação de paraformaldeído com 2-hidroxipropilamina (rácio 3:2); [formaldeído libertado por 3,3′-metilenobis[5- metiloxazolidina]; formaldeído libertado por oxazolidina]; [MBO] | 612-290-00-1 | — | — |  |
 | Produtos de reação de paraformaldeído com 2-hidroxipropilamina (rácio 1:1); [formaldeído libertado por α,α,α-trimetil-1,3,5- triazina-1,3,5(2H,4H,6H)-trietanol]; [HPT] | 612-291-00-7 | — | — |  |
 | Metil-hidrazina | 612-292-00-2 | 200-471-4 | 60-34-4 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| *N,N*-Dimetil-*p*-toluidina | 612-296-00-4 | 202-805-4 | 99-97-8 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Etilenoimina; aziridina | 613-001-00-1 | 205-793-9 | 151-56-4 |  |
 | 2-Metilaziridina; propilenimina | 613-033-00-6 | 200-878-7 | 75-55-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -263,6 +270,9 @@
 | Mistura de: 1,3,5-tris(3-aminometilfenil)-1,3,5-(1H,3H,5H)-triazin-2,4,6-triona; mistura de oligómeros de 3,5-bis(3-aminometilfenil)-1-poli[3,5-bis(3-aminometilfenil)-2,4,6-trioxo-1,3,5-(1H,3H,5H)-triazin-1-il]-1,3,5-(1H,3H,5H)-triazin-2,4,6-triona | 613-199-00-X | 421-550-1 | — |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Quinolina | 613-281-00-5 | 202-051-6 | 91-22-5 |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32025R1731) |  |  |  |  |
+| 4-Nitrosomorfolina | 613-346-00-8 | — | 59-89-2 |  |
+| 4-Metilimidazole | 613-349-00-4 | 212-497-3 | 822-36-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Acrilamida | 616-003-00-0 | 201-173-7 | 79-06-1 |  |
 | [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
