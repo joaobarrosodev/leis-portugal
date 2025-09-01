@@ -84,9 +84,11 @@
 
 [Artigo 25.º — Reposicionamento remuneratório](artigo-0025.md)
 
+[Artigo 27.º — Suplementos de penosidade](artigo-0027.md)
+
 [Artigo 26.º — Posições remuneratórias complementares](artigo-0026.md)
 
-[Artigo 27.º — Suplemento de penosidade, risco e transporte](artigo-0027.md)
+[Artigo 27.º-A — Suplemento de risco](artigo-0027-a.md)
 
 [Artigo 28.º — Disposição transitória](artigo-0028.md)
 
