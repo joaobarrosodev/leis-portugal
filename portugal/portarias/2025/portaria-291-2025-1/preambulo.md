@@ -1,0 +1,13 @@
+A Lei n.º 17/2024, de 5 de fevereiro, cria a linha nacional para a prevenção do suicídio e de comportamentos autolesivos, designada linha nacional, com o objetivo de reduzir o número de suicídios e tentativas de suicídio.
+
+Através da referida linha nacional pretende-se assegurar a toda a população um serviço de apoio especializado, prestado por profissionais de saúde mental, que possam responder a qualquer solicitação relacionada com ideias e comportamentos suicidas, através de atendimento telefónico, que funcione, de forma gratuita, 24 horas por dia, 365 dias por ano.
+
+Como decorre do artigo 2.º da citada Lei n.º 17/2024, de 5 de fevereiro, embora integrada na linha SNS 24 e em especial articulação com o respetivo Serviço de Aconselhamento Psicológico, a linha nacional opera de forma totalmente autónoma, nomeadamente com identidade e número próprios, garantindo o cumprimento dos demais requisitos previstos na referida lei.
+
+Nos termos do disposto no artigo 5.º da Lei n.º 17/2024, de 5 de fevereiro, e atendendo à sensibilidade e urgência da temática em causa, nomeadamente a necessidade de reforçar as medidas de prevenção do suicídio, de modo a garantir uma resposta célere e eficaz a uma questão de relevante interesse público e impacto social, compete ao Governo regulamentar a linha nacional.
+
+Com este objetivo, impõe-se ter em consideração as atribuições da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E., designadamente o previsto no n.º 7 do artigo 3.º do Decreto-Lei n.º 19/2010, de 22 de março, na sua redação atual, de onde resulta ser esta a entidade responsável pela coordenação - em articulação, neste caso, com a Coordenação Nacional das Políticas de Saúde Mental - e manutenção da linha nacional.
+
+A presente regulamentação foi feita em articulação com a Coordenação Nacional das Políticas de Saúde Mental, tendo sido ouvidas as ordens profissionais dos médicos, dos enfermeiros, dos psicólogos e dos assistentes sociais, assim como a Sociedade Portuguesa de Psiquiatria e Saúde Mental, a Sociedade Portuguesa de Suicidologia e personalidades da sociedade civil com trabalho relevante na área.
+
+Assim, ao abrigo do disposto no artigo 5.º da Lei n.º 17/2024, de 5 de fevereiro, em conjugação com os artigos 8.º, 10.º e 23.º do Decreto-Lei n.º 87-A/2025, de 25 de julho, que aprova o regime de organização e funcionamento do XXV Governo Constitucional, e no uso das competências delegadas pelo Despacho n.º 9578/2025, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 154, de 12 de agosto, manda o Governo, pela Secretária de Estado da Saúde, o seguinte:
