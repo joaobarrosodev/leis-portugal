@@ -12,6 +12,20 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Republicação da Portaria n.º 243/2020, de 14 de outubro](anexo/anexo.md)
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo/artigo-0002.md)
+
+[Artigo 3.º — Dever de informação da presença da praga](anexo/artigo-0003.md)
+
+[Artigo 4.º — Prospeção nacional](anexo/artigo-0004.md)
+
+[Artigo 5.º — Estabelecimento da zona demarcada para erradicação da praga e sua publicitação](anexo/artigo-0005.md)
+
 [Artigo 5.º-A — Estabelecimento da zona demarcada para confinamento da praga e sua publicitação](anexo/artigo-0005-a.md)
 
 [Artigo 6.º — Destruição de vegetais numa zona infetada em erradicação](anexo/artigo-0006.md)
