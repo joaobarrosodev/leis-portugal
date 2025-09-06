@@ -42,4 +42,6 @@ s) Elaborar o balanço social do IGeFE, I. P.;
 
 t) Desenvolver as ações necessárias, no âmbito da gestão e conservação das instalações e equipamentos, de forma a garantir boas condições de trabalho aos trabalhadores do IGeFE, I. P., em articulação com o Departamento de Administração Geral.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 296-A/2025/1 - Diário da República n.º 171/2025, Suplemento, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2025-934422119), em vigor a partir de 2025-09-06
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 310/2022 - Diário da República n.º 249/2022, Série I de 2022-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/310-2022-205378568), em vigor a partir de 2022-12-29, produz efeitos a partir de 2022-06-01

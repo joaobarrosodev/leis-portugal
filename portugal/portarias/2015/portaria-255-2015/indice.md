@@ -12,6 +12,8 @@
 
 ## ANEXO — ESTATUTOS DO INSTITUTO DE GESTÃO FINANCEIRA DA EDUCAÇÃO, I. P.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 296-A/2025/1 - Diário da República n.º 171/2025, Suplemento, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2025-934422119), em vigor a partir de 2025-09-06
+
 [Artigo 1.º — Estrutura](anexo/artigo-0001.md)
 
 [Artigo 2.º — Estrutura nuclear](anexo/artigo-0002.md)
