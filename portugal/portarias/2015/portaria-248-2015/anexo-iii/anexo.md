@@ -1,12 +1,10 @@
-## Anexo III — (a que se refere o n.º 1 do artigo 3.º)
+## Anexo III — Zona de proteção intermédia
 
-Zona de proteção intermédia
+(a que se refere o n.º 1 do artigo 3.º)
 
 Polo de captação de Água das Casas
 
-Dreno
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Água Travessa
 
@@ -22,9 +20,7 @@ Poço e Dreno
 
 Polo de captação de Amoreira
 
-AC1 e AC2
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Arrancada
 
@@ -74,9 +70,7 @@ LSR2
 
 Polo de captação de Casal das Mansas
 
-FD1
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Chaminé
 
@@ -92,27 +86,19 @@ SL1
 
 Polo de captação de Esteveira
 
-Dreno
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Lampreia
 
-Dreno
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Martinchel
 
-MF1
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Matagosa
 
-Dreno 1 - Antigo e Dreno 2 - Novo
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Pego
 
@@ -126,7 +112,7 @@ AC1
 
 AC2
 
-(ver documento original)
+(Revogado.)
 
 Polo de captação de S. Macário
 
@@ -176,14 +162,14 @@ FD2
 
 Polo de captação de Vale de Açor
 
-Nascente
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação de Abrantes
 
 JK5
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 294/2025/1 - Diário da República n.º 171/2025, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/294-2025-934278893), em vigor a partir de 2025-09-06
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 259/2023 - Diário da República n.º 156/2023, Série I de 2023-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/259-2023-219826020), em vigor a partir de 2023-08-12

@@ -2,13 +2,13 @@
 
 1 - É aprovada a delimitação dos perímetros de proteção das seguintes captações, localizadas no concelho de Abrantes:
 
-a) Dreno do polo de captação de Água das Casas;
+a) [Revogada.]
 
 b) LS1 do polo de captação de Água Travessa;
 
 c) Poço e Dreno do polo de captação de Alvega;
 
-d) AC1 e AC2 do polo de captação de Amoreira;
+d) [Revogada.]
 
 e) Dreno do polo de captação de Arrancada;
 
@@ -24,21 +24,21 @@ j) AC1 do polo de captação de Brunheirinho;
 
 k) CPQ1 e LSR2 do polo de captação de Caniceira;
 
-l) FD1 do polo de captação de Casal das Mansas;
+l) [Revogada.]
 
 m) AC1 do polo de captação de Chaminé;
 
 n) SL1 do polo de captação de Concavada;
 
-o) Dreno do polo de captação de Esteveira;
+o) [Revogada.]
 
-p) Dreno do polo de captação de Lampreia;
+p) [Revogada.]
 
-q) MF1 do polo de captação de Martinchel;
+q) [Revogada.]
 
-r) Dreno 1 (Antigo) e dreno 2 (Novo) do polo de captação de Matagosa;
+r) [Revogada.]
 
-s) SL2, AC1 e AC2 do polo de captação de Pego;
+s) SL2 e AC1 do polo de captação do Pego;
 
 t) CPQ1 do polo de captação de S. Macário;
 
@@ -50,16 +50,16 @@ w) Furo do polo de captação de Vale das Cortiças;
 
 x) Dreno do polo de captação de Vale das Donas (Rossio ao Sul do Tejo);
 
-y) Dreno 1, Dreno 2, Dreno 3, Dreno 4 e Dreno 5 do polo de captação de Vale das Donas (S.
-
-Miguel do Rio Torto);
+y) Dreno 1, Dreno 2, Dreno 3, Dreno 4 e Dreno 5 do polo de captação de Vale das Donas (S. Miguel do Rio Torto);
 
 z) FD2 do polo de captação de Vale das Mós;
 
-aa) Nascente do polo de captação de Vale de Açor;
+aa) [Revogada.]
 
 bb) JK5 do polo de captação de Abrantes.
 
 2 - As coordenadas das captações referidas no número anterior constam do anexo i à presente portaria, que dela faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 294/2025/1 - Diário da República n.º 171/2025, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/294-2025-934278893), em vigor a partir de 2025-09-06.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 259/2023 - Diário da República n.º 156/2023, Série I de 2023-08-11](https://diariodarepublica.pt/dr/detalhe/portaria/259-2023-219826020), em vigor a partir de 2023-08-12
