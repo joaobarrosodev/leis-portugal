@@ -23,3 +23,5 @@ b) Unidades orgânicas desconcentradas, de âmbito regional:
 4 -As unidades orgânicas desconcentradas, de âmbito regional, exercem as suas competências na respetiva circunscrição territorial que corresponde à estrutura territorial definida nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R1059" title="Link para Regulamento da Comunidade Europeia">1059/2003</a> do Parlamento Europeu e do Conselho de 26 de Maio de 2003, correspondente à Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS), de nível II excluindo as regiões autónomas da Madeira e dos Açores.
 
 5 - A área geográfica de intervenção dos serviços regionais pode ser temporariamente ajustada, através da reafectação de concelhos ou freguesias, por despacho do membro do Governo responsável pela área da educação.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 296-A/2025/1 - Diário da República n.º 171/2025, Suplemento, Série I de 2025-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2025-934422119), em vigor a partir de 2025-09-06
