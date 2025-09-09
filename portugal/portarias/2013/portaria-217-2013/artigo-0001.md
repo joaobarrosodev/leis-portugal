@@ -4,7 +4,7 @@
 
 a) Furo da Pedra Furada do polo de captação da Pedra Furada;
 
-b) Mina do Duche do polo de captação da Mina do Duche;
+b) (Revogada.)
 
 c) RT1, RT2, RT3, RT4, RT5, RT6, RT7, RT8, RT9, RT10, RT11, RT12, RT13, RT14, RT15, RT16, RT17, RT18, RT19, RT20, RT21, RT22, RT23, RT24, RT25, RT26, RT27, RT28, RT29, RT30 e RT31 do polo de captação da Azóia-Rio Touro;
 
@@ -19,3 +19,5 @@ g) ES1, ES2, ES3, ES4, ES6, ES7, ES8, ES9 e ES11 do polo de captação da Encost
 localizadas no concelho de Sintra, nos termos dos artigos seguintes.
 
 2 - As coordenadas das captações referidas no número anterior constam do anexo I à presente portaria, que dela faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 300/2025/1 - Diário da República n.º 172/2025, Série I de 2025-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/300-2025-934454758), em vigor a partir de 2025-09-09

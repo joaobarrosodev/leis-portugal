@@ -10,9 +10,7 @@ Captação Furo da Pedra Furada
 
 Polo de captação da Mina do Duche
 
-Captação Mina do Duche
-
-(ver documento original)
+(Revogado.)
 
 Polo de captação da Azóia-Rio Touro
 
@@ -67,3 +65,5 @@ Polo de captação da Encosta do Sol
 Captações ES1, ES2, ES3, ES4, ES6, ES7, ES8, ES9 e ES11
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 300/2025/1 - Diário da República n.º 172/2025, Série I de 2025-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/300-2025-934454758), em vigor a partir de 2025-09-09
