@@ -18,9 +18,9 @@ g) Departamento de Segurança Privada (DSP);
 
 h) Departamento de Sistemas de Informação e Comunicações (DSIC);
 
-i) Departamento de Segurança Aeroportuária (DSA);
+i) (Revogada.)
 
-j) Departamento de Gestão Integrada de Fronteiras (DGIF);
+j) (Revogada.)
 
 k) Departamento de Recursos Humanos (DRH);
 
@@ -34,14 +34,26 @@ o) Departamento de Infraestruturas (DIE);
 
 p) Departamento de Gestão Financeira (DGF).
 
-2 - As unidades referidas nas alíneas a) e b) do número anterior dependem directamente do director nacional.
+2 - A Unidade Nacional de Estrangeiros e Fronteiras (UNEF) compreende as seguintes unidades nucleares:
 
-3 - As unidades referidas nas alíneas c) a h) do n.º 1 integram a unidade orgânica de operações e segurança.
+a) Unidade Central de Gestão de Fronteiras (UCGF);
 
-4 - As unidades referidas nas alíneas i) e j) integram a unidade orgânica de segurança aeroportuária e controlo fronteiriço.
+b) Unidade Central de Retorno e Readmissão (UCRR);
 
-5 - As unidades referidas nas alíneas k) a m) integram a unidade orgânica de recursos humanos.
+c) Unidade Central de Estrangeiros e Migrações (UCEM);
 
-6 - As unidades referidas nas alíneas n) a p) integram a unidade orgânica de logística e finanças.
+d) Unidade Central de Segurança da Aviação Civil (UCSAC).
+
+3 - As unidades referidas nas alíneas a) e b) do n.º 1 dependem diretamente do diretor nacional.
+
+4 - As unidades referidas nas alíneas c) a h) do n.º 1 integram a unidade orgânica de operações e segurança.
+
+5 - A UNEF e respetivas unidades centrais integram a unidade orgânica de estrangeiros, fronteiras e segurança aeroportuária.
+
+6 - As unidades referidas nas alíneas k) a m) do n.º 1 integram a unidade orgânica de recursos humanos.
+
+7 - As unidades referidas nas alíneas n) a p) do n.º 1 integram a unidade orgânica de logística e finanças.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 303/2025/1 - Diário da República n.º 173/2025, Série I de 2025-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/303-2025-934502553), em vigor a partir de 2025-09-10
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 379-B/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-b-2023-224462297), em vigor a partir de 2023-11-18

@@ -38,6 +38,16 @@
 
 [Artigo 14.º — Departamento de Gestão Financeira](artigo-0014.md)
 
+[Artigo 14.º-A — Competências transversais da UNEF](artigo-0014-a.md)
+
+[Artigo 14.º-B — Unidade Central de Gestão de Fronteiras](artigo-0014-b.md)
+
+[Artigo 14.º-C — Unidade Central de Retorno e Readmissão](artigo-0014-c.md)
+
+[Artigo 14.º-D — Unidade Central de Estrangeiros e Migrações](artigo-0014-d.md)
+
+[Artigo 14.º-E — Unidade Central de Segurança da Aviação Civil](artigo-0014-e.md)
+
 [Artigo 15.º — Pessoal dirigente](artigo-0015.md)
 
 [Artigo 16.º — Início de vigência](artigo-0016.md)

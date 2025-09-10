@@ -26,4 +26,6 @@ h) Garantir a coordenação com as entidades nacionais e internacionais relevant
 
 i) Representar a PSP nas diferentes estruturas nacionais de coordenação, designadamente na Comissão Nacional de Facilitação e Segurança, e internacionais, relacionados com a segurança da aviação civil, nomeadamente na AIRPOL.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 303/2025/1 - Diário da República n.º 173/2025, Série I de 2025-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/303-2025-934502553), em vigor a partir de 2025-09-10
+
 > Aditado pelo/a Artigo 4.º do/a [Portaria n.º 379-B/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-b-2023-224462297), em vigor a partir de 2023-11-18
