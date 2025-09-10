@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-12-31 | Resolução do Conselho de Ministros n.º 104/2013 |
 | 2022-01-04 | Resolução do Conselho de Ministros n.º 188/2021 |
+| 2025-09-10 | Resolução do Conselho de Ministros n.º 134/2025 |
