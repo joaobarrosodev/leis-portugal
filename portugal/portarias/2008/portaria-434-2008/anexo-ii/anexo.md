@@ -48,7 +48,7 @@ a) Divisão Policial de Faro, que integra as seguintes subunidades operacionais:
 
 b) Divisão Policial de Portimão, que integra as seguintes subunidades operacionais: Esquadra de Portimão, Esquadra de Lagos, Esquadra de Trânsito de Portimão, Esquadra de Investigação Criminal de Portimão e Esquadra de Intervenção e Fiscalização Policial de Portimão.
 
-c) Divisão de Segurança Aeroportuária de Faro, que integra as seguintes subunidades operacionais: Esquadra de Segurança Aeroportuária de Faro e Esquadra de Intervenção e Fiscalização Aeroportuária de Faro.
+c) Divisão de Segurança Aeroportuária e Controlo Fronteiriço no Aeroporto Gago Coutinho, que integra as seguintes Esquadras de Polícia: Esquadra de Segurança Aeroportuária; Esquadra de Controlo Fronteiriço e Esquadra de Intervenção e Fiscalização Policial Aeroportuária.
 
 Comando Distrital da Guarda
 
@@ -86,7 +86,9 @@ d) Divisão Policial do Seixal, que integra as seguintes subunidades operacionai
 
 Comando Distrital de Viana do Castelo
 
-Divisão Policial de Viana do Castelo, que integra as seguintes Esquadras de Polícia: 1.ª Esquadra de Viana do Castelo, 2.ª Esquadra de Viana do Castelo, Esquadra de Ponte de Lima, Esquadra de Trânsito de Viana do Castelo, Esquadra de Investigação Criminal de Viana do Castelo e Esquadra de Intervenção e Fiscalização Policial de Viana do Castelo.
+a) Divisão Policial de Viana do Castelo, que integra as seguintes Esquadras de Polícia: 1.ª Esquadra de Viana do Castelo, 2.ª Esquadra de Viana do Castelo, Esquadra de Trânsito de Viana do Castelo, Esquadra de Investigação Criminal de Viana do Castelo e Esquadra de Intervenção e Fiscalização Policial de Viana do Castelo;
+
+b) Esquadra de Ponte de Lima.
 
 Comando Distrital de Vila Real
 
@@ -99,6 +101,10 @@ Comando Distrital de Viseu
 a) Divisão Policial de Viseu, que integra as seguintes Esquadras de Polícia: Esquadra de Viseu, Esquadra de Trânsito de Viseu, Esquadra de Investigação Criminal de Viseu e Esquadra de Intervenção e Fiscalização Policial de Viseu;
 
 b) Divisão Policial de Lamego, que integra as seguintes subunidades operacionais: Esquadra de Lamego, Esquadra de Trânsito de Lamego, Esquadra de Investigação Criminal de Lamego e Esquadra de Intervenção e Fiscalização Policial de Lamego.
+
+> Nota: [Artigo 4.º, Portaria n.º 304/2025/1 - Diário da República n.º 173/2025, Série I de 2025-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/304-2025-934502554) As referências a Divisões e Esquadras de Segurança e Controlo Fronteiriço consideram-se reportadas às novas subunidades a assumir pela Unidade Nacional de Estrangeiros e Fronteiras (UNEF).
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2023 - Diário da República n.º 239/2023, Série I de 2023-12-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2023-230006493), produz efeitos a partir de 2023-11-18
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 379-C/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-c-2023-224462298), em vigor a partir de 2023-11-18
 

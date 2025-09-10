@@ -32,6 +32,8 @@ i) No Aeroporto Cristiano Ronaldo: Esquadra de Segurança Aeroportuária e Esqua
 
 ii) No Aeroporto de Porto Santo: Esquadra de Segurança Aeroportuária e de Controlo Fronteiriço.
 
+> Nota: [Artigo 4.º, Portaria n.º 304/2025/1 - Diário da República n.º 173/2025, Série I de 2025-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/304-2025-934502554) As referências a Divisões e Esquadras de Segurança e Controlo Fronteiriço consideram-se reportadas às novas subunidades a assumir pela Unidade Nacional de Estrangeiros e Fronteiras (UNEF).
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 379-C/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-c-2023-224462298), em vigor a partir de 2023-11-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2009 - Diário da República n.º 1/2009, Série I de 2009-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2009-396944), em vigor a partir de 2009-10-02

@@ -68,6 +68,8 @@ m) Divisão Policial de Vila do Conde, que integra as seguintes subunidades oper
 
 n) Divisão Policial de Vila Nova de Gaia, que integra as seguintes subunidades operacionais: Esquadra da Afurada, Esquadra de Canidelo, Esquadra de Oliveira do Douro, Esquadra de Valadares, Esquadra de Vila Nova de Gaia, Esquadra de Trânsito de Vila Nova de Gaia e Esquadra de Intervenção e Fiscalização Policial de Vila Nova de Gaia.
 
+> Nota: [Artigo 4.º, Portaria n.º 304/2025/1 - Diário da República n.º 173/2025, Série I de 2025-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/304-2025-934502554) As referências a Divisões e Esquadras de Segurança e Controlo Fronteiriço consideram-se reportadas às novas subunidades a assumir pela Unidade Nacional de Estrangeiros e Fronteiras (UNEF).
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 379-C/2023 - Diário da República n.º 223/2023, 1º Suplemento, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/379-c-2023-224462298), em vigor a partir de 2023-11-18
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 340/2019 - Diário da República n.º 188/2019, Série I de 2019-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/340-2019-125028209), em vigor a partir de 2019-10-02

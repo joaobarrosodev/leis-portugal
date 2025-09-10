@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Estrutura da Unidade Especial de Polícia](artigo-0006.md)
 
+[Artigo 7.º — Unidade Nacional de Estrangeiros e Fronteiras](artigo-0007.md)
+
 [Assinatura](assinatura.md)
 
 [Anexo I — Comando Regional dos Açores](anexo-i/anexo.md)

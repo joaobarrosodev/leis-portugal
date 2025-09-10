@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-10-13 | Portaria n.º 1195/2009 |
 | 2019-10-02 | Portaria n.º 340/2019 |
 | 2023-11-18 | Portaria n.º 379-C/2023 |
+| 2025-09-10 | Portaria n.º 304/2025/1 |
