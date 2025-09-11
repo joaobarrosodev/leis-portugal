@@ -1,4 +1,4 @@
-#### 2. Medidas a adotar por nível de crise ([^24^](http://publications.europa.eu/resource/cellar/b4163f2a-c225-11ef-91ed-01aa75ed71a1.0021.02/DOC_1#E0024))
+#### 2. Medidas a adotar por nível de crise ([^23^](http://publications.europa.eu/resource/cellar/45e9fe09-9f78-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0025))
 
 Descreva as medidas a aplicar nesta fase, indicando, por medida:
 

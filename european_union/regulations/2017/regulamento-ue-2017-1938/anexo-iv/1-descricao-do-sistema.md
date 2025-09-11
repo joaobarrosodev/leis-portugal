@@ -2,11 +2,11 @@
 
 Apresente uma breve descrição da rede de gás do grupo de risco, incluindo:
 
-a) Os principais valores relativos ao consumo de gás ([^10^](http://publications.europa.eu/resource/cellar/b4163f2a-c225-11ef-91ed-01aa75ed71a1.0021.02/DOC_1#E0010)): consumo anual final de gás (em milhares de milhões de metros cúbicos) e distribuição por tipo de clientes ([^11^](http://publications.europa.eu/resource/cellar/b4163f2a-c225-11ef-91ed-01aa75ed71a1.0021.02/DOC_1#E0011)) e picos de procura (total e repartição por categoria de clientes em hm^3^/dia);
+a) Os principais valores relativos ao consumo de gás ([^9^](http://publications.europa.eu/resource/cellar/45e9fe09-9f78-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0011)): consumo anual final de gás (em milhares de milhões de metros cúbicos) e distribuição por tipo de clientes ([^10^](http://publications.europa.eu/resource/cellar/45e9fe09-9f78-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0012)) e picos de procura (total e repartição por categoria de clientes em hm^3^/dia);
 
 b) Uma descrição do funcionamento do sistema de gás no grupo de risco: principais fluxos (entrada/saída/trânsito), capacidade das interligações de e para a região e por Estado-Membro, incluindo a taxa de utilização, as instalações de GNL (capacidade diária máxima, taxa de utilização e regime de acesso), etc.;
 
-c) Uma repartição, na medida do possível, das fontes de importação de gás, por país de origem ([^12^](http://publications.europa.eu/resource/cellar/b4163f2a-c225-11ef-91ed-01aa75ed71a1.0021.02/DOC_1#E0012));
+c) Uma repartição, na medida do possível, das fontes de importação de gás, por país de origem ([^11^](http://publications.europa.eu/resource/cellar/45e9fe09-9f78-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 d) Uma descrição do papel das instalações de armazenamento relevantes para o grupo de risco, incluindo o acesso transfronteiriço:
 

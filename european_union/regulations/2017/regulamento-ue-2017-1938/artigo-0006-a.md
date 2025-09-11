@@ -2,7 +2,7 @@
 
 1.
 
-Nos termos do disposto nos n.^os^ 2 a 5, os Estados-Membros asseguram as seguintes metas de enchimento para a capacidade agregada de todas as instalações de armazenamento subterrâneo de gás situadas no seu território e diretamente interligadas a uma área de mercado no seu território e para as instalações de armazenamento enumeradas no anexo I-B até 1 de novembro de cada ano:
+Nos termos do disposto nos n.^os^ 2 a 5-F, os Estados-Membros cumprem as seguintes metas de enchimento para a capacidade agregada de todas as instalações de armazenamento subterrâneo de gás situadas no seu território e diretamente interligadas a uma área de mercado no seu território e para as instalações de armazenamento enumeradas no anexo I-B, num momento entre 1 de outubro e 1 de dezembro de cada ano:
 
 a) Para 2022: 80%;
 
@@ -24,36 +24,38 @@ a) A rede de gás inclui uma capacidade significativa de armazenamento de GNL, r
 
 b) O Estado-Membro impôs aos fornecedores de gás a obrigação de armazenarem volumes mínimos de gás em instalações de armazenamento subterrâneo de gás e/ou em instalações de GNL, nos termos do artigo 6.º-B, n.º 1, alínea a).
 
-6.
+5-A. Não obstante o disposto no n.º 1, e sem prejuízo da obrigação de outros Estados-Membros encherem as instalações de armazenamento subterrâneo de gás em causa, em caso de condições difíceis que limitem a capacidade de assegurar o enchimento das instalações de armazenamento subterrâneo de gás nos termos do presente regulamento, cada Estado-Membro pode decidir desviar-se da meta de enchimento estabelecida no n.º 1, alínea b), até dez pontos percentuais.
 
-Os Estados-Membros tomam as medidas necessárias para cumprir as metas intermédias ou para garantir o seu cumprimento conforme segue:
+5-B.
 
-a) Para 2022: conforme estabelecidas no anexo I-A; e
+Não obstante o disposto no n.º 1, para além de um possível desvio nos termos do n.º 5-A e sem prejuízo da obrigação de outros Estados-Membros encherem as instalações de armazenamento subterrâneo de gás em causa, cada Estado-Membro pode decidir desviar-se da meta de enchimento estabelecida no n.º 1, alínea b), até cinco pontos percentuais, se:
 
-b) A partir de 2023: conforme estabelecido no n.º 7.
+a) A sua produção nacional de gás exceder o seu consumo de gás médio anual nos dois anos anteriores; ou
 
-7. Para 2023 e os anos seguintes, cada Estado-Membro que dispõe de instalações de armazenamento subterrâneo de gás submete à Comissão, até 15 de setembro do ano anterior, um projeto de trajetória de enchimento, com metas intermédias para fevereiro, maio, julho e setembro, incluindo informações técnicas, para as instalações de armazenamento subterrâneo de gás no seu território e diretamente interligadas com a sua área de mercado de forma agregada. A trajetória de enchimento e as metas intermédias baseiam-se na taxa de enchimento média durante os cinco anos anteriores.
+b) As características técnicas específicas de uma instalação individual de armazenamento subterrâneo com uma capacidade técnica superior a 40 TWh situada no seu território exigirem uma taxa de injeção lenta que provoque um período de injeção excecionalmente longo superior a 115 dias.
 
-Para os Estados-Membros relativamente aos quais a meta de enchimento é reduzida para 35% do seu consumo médio anual de gás nos termos do n.º 2, as metas intermédias da trajetória de enchimento são reduzidas em conformidade.
+Os Estados-Membros apenas podem usar as flexibilidades previstas no primeiro parágrafo se tal não afetar negativamente a capacidade dos Estados-Membros diretamente interligados de assegurar o aprovisionamento de gás aos seus clientes protegidos nem tiver um impacto negativo no funcionamento do mercado interno do gás. A Comissão, em cooperação com os Estados-Membros que utilizem as flexibilidades a que se refere o presente parágrafo, avalia as consequências potenciais da aplicação dessas flexibilidades e informa de imediato o GCG.
 
-Com base nas informações técnicas fornecidas por cada Estado-Membro e tendo em conta a avaliação do GCG, a Comissão adota atos de execução para estabelecer a trajetória de enchimento para cada Estado-Membro. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 18.º-A, n.º 2. Os referidos atos de execução são adotados até 15 de novembro do ano anterior, se necessário e sempre que um Estado-Membro tenha apresentado um projeto de trajetória de enchimento atualizado. Os referidos atos de execução baseiam-se numa avaliação da situação geral em matéria de segurança do aprovisionamento de gás e da evolução da procura e da oferta de gás na União e em cada Estado-Membro, devendo garantir a segurança do aprovisionamento de gás, evitando simultaneamente encargos desnecessários para os Estados-Membros, os participantes no mercado do gás, os operadores da rede de armazenamento ou os clientes, e sem distorcer indevidamente a concorrência entre instalações de armazenamento situadas em Estados-Membros vizinhos.
+5-C. Em caso de condições de mercado desfavoráveis persistentes, e contanto que a segurança do aprovisionamento da União e dos Estados-Membros não seja posta em causa, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 19.º para aumentar, para uma época de enchimento, o nível do desvio autorizado nos termos do n.º 5-A do presente artigo. Este aumento não pode ser superior a cinco pontos percentuais adicionais. Aquando da avaliação de um potencial aumento, a Comissão tem em conta, em particular, o nível de enchimento das instalações de armazenamento, o aprovisionamento mundial de gás, as perspetivas sazonais de aprovisionamento da REORT-G e as indicações de manipulação de mercado. A Comissão, ao aumentar, nos termos do presente número, o nível de desvio autorizado nos termos do n.º 5-A do presente artigo, adapta na mesma medida os volumes estabelecidos no n.º 2 do presente artigo e no artigo 6.º-C, n.^os^ 1 e 5, de modo a garantir a plena coerência das metas de enchimento aplicáveis aos Estados-Membros.
 
-8. Caso um Estado-Membro não consiga alcançar, num determinado ano, a sua meta de enchimento até 1 de novembro devido a características técnicas específicas de uma ou mais instalações de armazenamento subterrâneo de gás no seu território, tais como taxas de injeção excecionalmente baixas, é autorizado a alcançar a sua meta de enchimento até 1 de dezembro. O Estado-Membro informa a Comissão antes de 1 de novembro, indicando as razões do atraso.
+5-D. Os Estados-Membros podem, nas mesmas condições que as estabelecidas no n.º 5-A, decidir desviar-se até três pontos percentuais e 88 centésimos do volume estabelecido no n.º 2.
+
+5-E. Os Estados-Membros podem, nas mesmas condições que as estabelecidas no n.º 5-A do presente artigo, decidir desviar-se até um ponto percentual e 66 centésimos do volume do consumo médio anual de gás estabelecido no artigo 6.º-C, n.^os^ 1 e 5.
+
+5-F. Um Estado-Membro que utilize as flexibilidades previstas nos n.^os^ 5-A a 5-E consulta a Comissão e apresenta uma justificação de imediato. A Comissão atualiza sem demora o GCG e os Estados-Membros diretamente afetados quanto aos efeitos cumulativos de todas as flexibilidades utilizadas.
+
+6. A fim de cumprir a meta de enchimento, os Estados-Membros esforçam-se por seguir a trajetória de enchimento estabelecida nos termos do n.º 7.
+
+7. Para 2023 e os anos seguintes, cada Estado-Membro que dispõe de instalações de armazenamento subterrâneo de gás submete à Comissão, até 15 de setembro do ano anterior, uma trajetória de enchimento, com metas intermédias para fevereiro, maio, julho e setembro, incluindo informações técnicas, para as instalações de armazenamento subterrâneo de gás no seu território e diretamente interligadas com a sua área de mercado de forma agregada. A trajetória de enchimento e as metas intermédias baseiam-se na taxa de enchimento média durante os cinco anos anteriores.
+
+Para os Estados-Membros relativamente aos quais a meta de enchimento é reduzida para 35 % do seu consumo médio anual de gás nos termos do n.º 2, as metas intermédias da trajetória de enchimento são reduzidas em conformidade.
+
+A Comissão informa o GCG das trajetórias de enchimento agregadas apresentadas pelos Estados-Membros sem demora injustificada.
+
+8. Cada Estado-Membro toma todas as medidas necessárias, nos termos do artigo 6.º-B, para cumprir a meta de enchimento. Caso um Estado-Membro não cumpra, num determinado ano, a sua meta de enchimento, deve tomar medidas eficazes para garantir a segurança do aprovisionamento, tendo também em conta o impacto nos preços no mercado do gás. Se um Estado-Membro não cumprir a meta de enchimento, esse Estado-Membro informa a Comissão e o GCG sem demora, apresentando as razões do não cumprimento da meta de enchimento e as medidas tomadas.
 
 9. A meta de enchimento não é aplicável enquanto persistir uma emergência a nível regional ou a nível da União declarada pela Comissão nos termos do artigo 12.º mediante pedido, consoante o caso, de um ou mais Estados-Membros que tenham declarado uma emergência nacional.
 
-10. A autoridade competente de cada Estado-Membro monitoriza continuamente o cumprimento da trajetória de enchimento e informa periodicamente o GCG. Se o nível de enchimento de um dado Estado-Membro for inferior em mais de cinco pontos percentuais ao nível da trajetória de enchimento, a autoridade competente toma, sem demora, medidas eficazes para aumentá-lo. Os Estados-Membros informam a Comissão e o GCG das medidas tomadas.
+10. A autoridade competente de cada Estado-Membro pode tomar todas as medidas necessárias, nos termos do artigo 6.º-B, para cumprir a trajetória de enchimento, incluindo a introdução de metas intermédias vinculativas a nível nacional. A autoridade competente de cada Estado-Membro monitoriza em permanência o alinhamento com a trajetória de enchimento e informa periodicamente o GCG do alinhamento com a trajetória de enchimento. A Comissão informa periodicamente o GCG da medida em que cada Estado-Membro cumpre a trajetória indicativa.
 
-11. Caso um Estado-Membro se desvie substancial e persistentemente da trajetória de enchimento de forma que comprometa o cumprimento da meta de enchimento, ou se desvie da meta de enchimento, a Comissão, após consulta do GCG e dos Estados-Membros em causa, dirige uma recomendação a esse Estado-Membro ou aos outros Estados-Membros em causa sobre as medidas a adotar imediatamente.
-
-Se o desvio não for significativamente reduzido no prazo de um mês a contar da data de receção da recomendação da Comissão, a Comissão, após consulta do GCG e do Estado-Membro em questão, adota uma decisão, como medida de último recurso, para exigir ao Estado-Membro em causa que tome medidas que eliminem eficazmente o desvio, incluindo, se for caso disso, uma ou mais das medidas previstas no artigo 6.º-B, n.º 1, ou qualquer outra medida destinada a assegurar que a referida meta de enchimento prevista no presente artigo é alcançada.
-
-Ao decidir quais as medidas a adotar nos termos do segundo parágrafo, a Comissão tem em conta a situação específica dos Estados-Membros em causa, por exemplo, a dimensão das instalações de armazenamento subterrâneo de gás relativamente ao consumo nacional de gás, a importância das instalações de armazenamento subterrâneo de gás para a segurança do aprovisionamento de gás na região e quaisquer instalações de armazenamento de GNL existentes.
-
-Quaisquer medidas adotadas pela Comissão para corrigir os desvios em relação à trajetória de enchimento ou à meta de enchimento para 2022 têm em conta o prazo limitado para dar execução ao presente artigo a nível nacional, que pode ter contribuído para o desvio em relação à trajetória de enchimento ou à meta de enchimento para 2022.
-
-A Comissão assegura que as medidas tomadas nos termos do presente número:
-
-a) Não vão além do necessário para garantir a segurança do aprovisionamento de gás;
-
-b) Não impõem encargos desproporcionais aos Estados-Membros, aos participantes no mercado do gás, aos operadores da rede de armazenamento ou aos clientes.
+11. Caso um Estado-Membro se desvie substancial e persistentemente da trajetória de enchimento de forma que comprometa o cumprimento da meta de enchimento, ou se desvie da meta de enchimento numa medida não autorizada nos termos dos n.^os^ 5-A a 5-E, a Comissão, se adequado, após consulta ao GCG e aos Estados-Membros em causa, dirige uma recomendação a esse Estado-Membro ou aos outros Estados-Membros em causa sobre as medidas a adotar para eliminar esse desvio ou minimizar o impacto na segurança do aprovisionamento, tendo ao mesmo tempo em conta, nomeadamente, as possíveis condições adversas ou as condições de mercado desfavoráveis, assim como as especificidades dos Estados-Membros, tais como as características técnicas e a dimensão das instalações de armazenamento subterrâneo de gás relativamente ao consumo interno de gás, a importância decrescente das instalações de armazenamento subterrâneo de gás de baixo poder calorífico para a segurança do aprovisionamento de gás e a capacidade de armazenamento de GNL existente.

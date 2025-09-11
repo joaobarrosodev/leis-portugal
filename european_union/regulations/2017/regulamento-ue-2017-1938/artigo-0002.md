@@ -62,7 +62,7 @@ b) Um serviço social essencial, se se tratar de um «cliente protegido» no Est
 
 26) «Serviços auxiliares» significa serviços auxiliares, na aceção do artigo 2.º, ponto 14, da Diretiva 2009/73/CE;
 
-27) «Trajetória de enchimento», uma série de metas intermédias para as instalações de armazenamento subterrâneo de gás de cada Estado-Membro, enumeradas no anexo I-A para 2022 e, para os anos seguintes, estabelecidas em conformidade com o artigo 6.º-A;
+27) «Trajetória de enchimento», uma série de metas intermédias indicativas para as instalações de armazenamento subterrâneo de gás de cada Estado-Membro, que representam o plano de enchimento desse Estado-Membro, estabelecidas nos termos do artigo 6.º-A, n.º 7;
 
 28) «Meta de enchimento», uma meta vinculativa para o nível de enchimento agregado das instalações de armazenamento subterrâneo de gás;
 
@@ -82,4 +82,4 @@ b) Despachado apenas caso tal seja necessário para manter a rede em funcionamen
 
 31) «Instalação de armazenamento subterrâneo de gás», uma instalação de armazenamento, na aceção do artigo 2.º, ponto 9, da Diretiva 2009/73/CE, que é utilizada para o armazenamento de gás natural e incluindo de reservas de compensação e que está ligada a uma rede de transporte ou de distribuição, excluindo as instalações de armazenamento esféricas ou de armazenamento na rede (linepack) à superfície;
 
-32) «Gás» significa gás natural na aceção do artigo 2.º, ponto 1), da Diretiva (UE) 2024/1788 ([^1^](http://publications.europa.eu/resource/cellar/b4163f2a-c225-11ef-91ed-01aa75ed71a1.0021.02/DOC_1#E0001)).
+32) «Gás» significa gás natural na aceção do artigo 2.º, ponto 1), da Diretiva (UE) 2024/1788 ([^1^](http://publications.europa.eu/resource/cellar/45e9fe09-9f78-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0001)).
