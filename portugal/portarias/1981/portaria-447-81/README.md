@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1981-06-02 | Portaria n.º 447/81 |
+| 2025-09-12 | leis-portugal (ato por identificar) |
