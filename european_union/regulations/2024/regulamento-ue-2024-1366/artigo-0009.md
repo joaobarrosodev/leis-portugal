@@ -1,0 +1,7 @@
+###### Artigo 9.º — Consulta
+
+1. Os ORT, com o apoio da REORT para a Eletricidade e em cooperação com a entidade ORDUE, devem consultar as partes interessadas, incluindo a ACER, a ENISA e a autoridade competente de cada Estado-Membro, sobre os projetos de propostas de termos e condições ou metodologias enumerados no artigo 6.º, n.º 2, e de planos referidos no artigo 6.º, n.º 3. A consulta deve decorrer durante um período não inferior a um mês.
+
+2. As propostas de termos e condições ou metodologias enumeradas no artigo 6.º, n.º 2, apresentadas pelos ORT em cooperação com a entidade ORDUE, devem ser publicadas e submetidas a consulta a nível da União. As propostas de planos enumeradas no artigo 6.º, n.º 3, apresentadas a nível regional pelos ORT pertinentes em cooperação com a entidade ORDUE, devem ser submetidas a consulta, pelo menos, a nível regional.
+
+3. Os ORT, com o apoio da REORT para a Eletricidade, e a entidade ORDUE responsável pela proposta de termos e condições ou metodologias ou de planos devem ter devidamente em conta os pontos de vista das partes interessadas resultantes das consultas realizadas em conformidade com o n.º 1, antes da sua apresentação para aprovação regulamentar. Em todos os casos, deve ser elaborada e oportunamente publicada, antes ou com a publicação da proposta de termos e condições ou metodologias, uma justificação sólida dos motivos da incorporação ou não incorporação, no documento apresentado, dos pontos de vista resultantes da consulta.
