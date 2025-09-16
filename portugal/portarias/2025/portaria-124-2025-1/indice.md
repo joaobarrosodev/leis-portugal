@@ -62,6 +62,8 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Níveis e limites de apoio](anexo-ii/anexo.md)

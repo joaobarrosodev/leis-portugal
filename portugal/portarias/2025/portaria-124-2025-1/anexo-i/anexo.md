@@ -5,7 +5,8 @@ Despesas elegíveis
 
 | Tipo de investimento | Despesas elegíveis |
 | --- | --- |
-| Florestação de terras agrícolas e não agrícolasInfraestruturas | 1 - Instalação de povoamentos florestais através de sementeira, plantação ou aproveitamento de regeneração natural;2 - Sacha e amontoa, apenas elegível para folhosas;3 - Rega das plantas instaladas durante o período de execução;4 - Correção e fertilização do solo;5 - Aquisição e instalação de proteções individuais de plantas, para melhorar as condições microclimáticas e conciliar com a fauna selvagem de pequeno porte;6 - Aquisição e instalação de vedações, para proteção dos povoamentos contra a ação do gado ou fauna selvagem de grande porte;7 - Construção e manutenção de rede viária e divisional na área a intervencionar; |
+| Florestação de terras agrícolas e não agrícolas | 1 - Instalação de povoamentos florestais através de sementeira, plantação ou aproveitamento de regeneração natural;2 - Sacha e amontoa, apenas elegível para folhosas;3 - Rega das plantas instaladas durante o período de execução;4 - Correção e fertilização do solo;5 - Aquisição e instalação de proteções individuais de plantas, para melhorar as condições microclimáticas e conciliar com a fauna selvagem de pequeno porte; |
+| Infraestruturas | 6 - Aquisição e instalação de vedações, para proteção dos povoamentos contra a ação do gado ou fauna selvagem de grande porte;7 - Construção e manutenção de rede viária e divisional na área a intervencionar; |
 | Imateriais | 8 - Elaboração do PGF, incluindo os custos de levantamento perimetral em áreas sem cadastro geométrico, bem como a elaboração do RJAAR, com um limite máximo de 6 000,00 € por candidatura;9 - Elaboração e acompanhamento da candidatura incluindo a cartografia digital, com um limite máximo de 4 000,00 € por candidatura. |
 
 Limites às elegibilidades
@@ -24,3 +25,5 @@ Despesas não elegíveis
 
 28 -  Bens cuja amortização a legislação fiscal permita ser efetuada num único ano;
 29 - IVA recuperável.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 313/2025/1 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/313-2025-935257201), em vigor a partir de 2025-09-16, produz efeitos a partir de 2025-03-22
