@@ -67,3 +67,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-05-15 | REGULAMENTO (UE) 2025/903 DO CONSELHO de 13 de maio de 2025 |
 | 2025-05-20 | REGULAMENTO DE EXECUÇÃO (UE) 2025/933 |
 | 2025-07-19 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1476 |
+| 2025-09-16 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1894 |
