@@ -1,15 +1,17 @@
 ## Anexo I — Despesas elegíveis e não elegíveis
 
 (a que se refere o artigo 11.º)
+
 I - Operações ao nível das explorações florestais e agroflorestais
+
 Agentes bióticos
 
 | Tipo de investimento | Despesas elegíveis |
 | --- | --- |
-| Reabilitação de povoamentos florestais | 1 - Abate e eliminação no local de árvores afetadas;2 - Tratamentos fitossanitários de natureza química e cultural;3 - Adensamentos através de sementeira ou plantação;4 - Redução de densidades;5 - Sinalização da regeneração natural; |
-|  | Despesas complementares:6 - Correção e fertilização do solo; (*)7 - Controlo da vegetação espontânea (**);8 - Controlo de espécies invasoras lenhosas; (**)9 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença de fauna selvagem de pequeno porte, ou conciliar o adensamento com a presença de gado e fauna selvagem de grande porte, estas últimas apenas elegíveis para folhosas; (***) |
-| Reflorestação de áreas afetadas | 10 - Rearborização através de sementeira, plantação ou aproveitamento de regeneração natural; (****) |
-| Infraestruturas | Despesas complementares:11 - Abate e eliminação no local de árvores afetadas, enquanto despesa complementar da despesa 10;12 - Sacha e amontoa, apenas elegível para folhosas, enquanto despesa complementar da despesa 10;13 - Rega, enquanto despesa complementar da despesa 10;14 - Correção e fertilização do solo; (*)15 - Controlo de espécies invasoras lenhosas; (**)16 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença de fauna selvagem de pequeno porte; (***)17 - Aquisição e instalação de vedações para proteção dos povoamentos contra a ação do gado ou fauna selvagem de grande porte; (***) |
+| Reabilitação de povoamentos florestais | 1 - Abate e eliminação no local de árvores afetadas;2 - Tratamentos fitossanitários de natureza química e cultural;3 - Adensamentos através de sementeira ou plantação;4 - Redução de densidades;5 - Sinalização da regeneração natural;Despesas complementares:6 - Correção e fertilização do solo; (*)7 - Controlo da vegetação espontânea (**);8 - Controlo de espécies invasoras lenhosas; (**)9 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença de fauna selvagem de pequeno porte, ou conciliar o adensamento com a presença de gado e fauna selvagem de grande porte, estas últimas apenas elegíveis para folhosas; (***) |
+| Reflorestação de áreas afetadas | 10 - Rearborização através de sementeira, plantação ou aproveitamento de regeneração natural; (****)Despesas complementares:11 - Abate e eliminação no local de árvores afetadas, enquanto despesa complementar da despesa 10;12 - Sacha e amontoa, apenas elegível para folhosas, enquanto despesa complementar da despesa 10;13 - Rega, enquanto despesa complementar da despesa 10;14 - Correção e fertilização do solo; (*) |
+|  | 15 - Controlo de espécies invasoras lenhosas; (**)16 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença da fauna selvagem de pequeno porte; (***) |
+| Infraestruturas | 17 - Aquisição e instalação de vedações para proteção dos povoamentos contra a ação do gado ou fauna selvagem de grande porte; (***) |
 
 (*) As despesas referentes à correção e fertilização do solo são complementares às despesas elegíveis 1 a 5 e 10 a 13 e apenas são consideradas elegíveis mediante apresentação de análise de solo que justifique a operação.
 (**) As despesas 7 e 8 são elegíveis enquanto despesas complementares das despesas elegíveis 1 a 6;
@@ -17,20 +19,16 @@ A despesa 15 é elegível enquanto despesa complementar das despesas elegíveis 
 (***) A despesa 9 apenas é elegível enquanto despesa complementar das despesas elegíveis 1 a 8, sendo o respetivo investimento limitado a 20 % do investimento elegível das despesas base indicadas.
 As despesas 16 e 17 apenas são elegíveis enquanto despesas complementares das despesas elegíveis 10 a 15, sendo o respetivo investimento limitado a 40 % do investimento elegível das despesas base indicadas.
 (****) As despesas referentes ao aproveitamento de regeneração natural estão limitadas a 25 % da área total elegível. A referida despesa corresponde à sinalização da regeneração natural, quando aplicável, e o controlo da vegetação espontânea.
+
 Agentes abióticos
 
 | Tipo de investimento | Despesas elegíveis |
 | --- | --- |
-| Reabilitação de povoamentos florestais | 18 - Abate e eliminação no local de árvores afetadas;19 - Adensamentos através de sementeira ou plantação;20 - Redução de densidades;21 - Sinalização da regeneração natural;22 - Podas e desramações;Despesas complementares:23 - Correção e fertilização do solo; (*)24 - Controlo da vegetação espontânea; (**) |
-|  | 25 - Controlo de espécies invasoras lenhosas; (**)26 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença de fauna selvagem de pequeno porte, ou conciliar o adensamento com a presença de gado e fauna selvagem de grande porte, estas últimas apenas elegíveis para folhosas; (***) |
-| Reflorestação de áreas afetadas | 27 - Rearborização após corte de povoamentos florestais, através de sementeira, plantação ou aproveitamento de regeneração natural; (****) |
-| Infraestruturas | Despesas complementares:28 - Abate e eliminação no local de árvores afetadas, enquanto despesa complementar da despesa 27;29 - Sacha e amontoa, apenas elegível para folhosas, enquanto despesa complementar da despesa 27;30 - Rega, enquanto despesa complementar da despesa 27;31 - Correção e fertilização do solo; (*)32 - Controlo de espécies invasoras lenhosas; (**)33 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença de fauna selvagem de pequeno porte; (***)34 - Aquisição e instalação de vedações para proteção dos povoamentos contra a ação do gado ou fauna selvagem de grande porte; (***) |
+| Reabilitação de povoamentos florestais | 18 - Abate e eliminação no local de árvores afetadas;19 - Adensamentos através de sementeira ou plantação;20 - Redução de densidades;21 - Sinalização da regeneração natural;22 - Podas e desramações;Despesas complementares:23 - Correção e fertilização do solo;(*) |
+|  | 24 - Controlo da vegetação espontânea; (**)25 - Controlo de espécies invasoras lenhosas; (**)26 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença de fauna selvagem de pequeno porte, ou conciliar o adensamento com a presença de gado e fauna selvagem de grande porte, estas últimas apenas elegíveis para folhosas; (***) |
+| Reflorestação de áreas afetadas | 27 - Rearborização após corte de povoamentos florestais, através de sementeira, plantação ou aproveitamento de regeneração natural; (****)Despesas complementares:28 - Abate e eliminação no local de árvores afetadas, enquanto despesa complementar da despesa 27;29 - Sacha e amontoa, apenas elegível para folhosas, enquanto despesa complementar da despesa 27;30 - Rega, enquanto despesa complementar da despesa 27;31 - Correção e fertilização do solo; (*)32 - Controlo de espécies invasoras lenhosas; (**)33 - Aquisição e instalação de proteções individuais de plantas para melhorar as condições microclimáticas e conciliar com a presença de fauna selvagem de pequeno porte; (***) |
+| Infraestruturas | 34 - Aquisição e instalação de vedações para proteção dos povoamentos contra a ação do gado ou fauna selvagem de grande porte; (***) |
 | Recuperação de infraestruturas afetadas | 35 - Recuperação e tratamento da rede viária e divisional na área a intervencionar;36 - Recuperação de pontos de água;37 - Recuperação de vedações para proteção dos povoamentos contra a ação do gado ou fauna selvagem de grande porte;38 - Substituição de sinalização de caça, pesca e informação florestal danificada; |
-
-Agentes abióticos e bióticos
-
-| Imateriais | 39 - Elaboração do PGF, incluindo os custos de levantamento perimetral em áreas sem cadastro geométrico, bem como à elaboração do RJAAR, com um limite máximo de 6 000,00 € por candidatura;40 - Elaboração e acompanhamento da candidatura, incluindo a cartografia digital, com um limite máximo de 4 000,00 € por candidatura. |
-| --- | --- |
 
 (*) As despesas referentes à correção e fertilização do solo, são complementares às despesas elegíveis 18 a 22 ou 27 a 30 e apenas são consideradas elegíveis mediante apresentação de análise de solo que justifique a operação.
 (**) As despesas 24 e 25 são elegíveis enquanto despesas complementares das despesas elegíveis 18 a 23;
@@ -38,9 +36,16 @@ A despesa 32 é elegível enquanto despesa complementar das despesas elegíveis 
 (***) A despesa 26 apenas é elegível enquanto despesa complementar das despesas elegíveis 18 a 25, sendo o respetivo investimento limitado a 20 % do investimento elegível das despesas base indicadas.
 As despesas 33 e 34 apenas são elegíveis enquanto despesas complementares das despesas elegíveis 27 a 32, sendo o respetivo investimento limitado a 40 % do investimento elegível das despesas base indicadas.
 (****) As despesas referentes ao aproveitamento de regeneração natural estão limitadas a 25 % da área total elegível. A referida despesa corresponde à sinalização da regeneração natural, quando aplicável, e o controlo da vegetação espontânea.
+
+Agentes abióticos e bióticos
+
+| Imateriais | 39 - Elaboração do PGF, incluindo os custos de levantamento perimetral em áreas sem cadastro geométrico, bem como à elaboração do RJAAR, com um limite máximo de 6 000,00 € por candidatura;40 - Elaboração e acompanhamento da candidatura, incluindo a cartografia digital, com um limite máximo de 4 000,00 € por candidatura. |
+| --- | --- |
+
 Limites às elegibilidades
 41 - Para a despesa de rega apenas são elegíveis as operações localizadas, após plantação, efetuadas com recurso a trator e cisterna, e, no máximo, quatro regas durante o período de execução da operação.
 42 - A despesa relativa à aquisição e instalação de protetores individuais de plantas para conciliar o adensamento com a presença do gado ou fauna selvagem de grande porte, é limitada a 45 protetores/hectare.
+
 II - Operações com escala territorial relevante
 Abióticos - Estabilização de emergência
 
@@ -65,3 +70,5 @@ IV - Despesas não elegíveis
 
 67 - Bens cuja amortização a legislação fiscal permita ser efetuada num único ano.
 68 - IVA recuperável.
+
+> Alterado pelo/a Anexo II do/a [Portaria n.º 313/2025/1 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/313-2025-935257201), em vigor a partir de 2025-09-16, produz efeitos a partir de 2025-03-22

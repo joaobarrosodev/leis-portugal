@@ -66,6 +66,8 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Nível dos apoios](anexo-ii/anexo.md)

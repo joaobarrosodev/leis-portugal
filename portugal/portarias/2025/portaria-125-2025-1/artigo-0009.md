@@ -40,4 +40,6 @@ viii) Não contemplem investimentos cuja decisão ainda se encontre pendente, ou
 
 2 - As áreas correspondentes aos investimentos que respeitem exclusivamente a infraestruturas não são consideradas no âmbito do apuramento dos critérios de elegibilidade da subalínea i) das alíneas a) e b) do número anterior.
 
-> Nota: [Artigo 11.º, Portaria n.º 281-B/2026/1 - Diário da República n.º 123/2026, Suplemento, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-2026-1140260281) De acordo com o disposto na Portaria n.º 281-B/2026/1, de 29 de junho, as alterações aos n.os 4, 5 e 6 do presente artigo produzem efeitos a 22-03-2025.
+3 - As condições previstas nas subalíneas vi) e vii) das alíneas a) e b) do n.º 1 do presente artigo devem encontrar-se cumpridas à data de submissão da candidatura e, no caso em que foi apresentado comprovativo da apresentação do pedido de autorização, ou foi entregue o PGF no ICNF, I. P., o documento de aprovação deve ser apresentado até à data de assinatura do termo de aceitação.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 313/2025/1 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/313-2025-935257201), em vigor a partir de 2025-09-16, produz efeitos a partir de 2025-03-22
