@@ -16,7 +16,7 @@ d) Divulgação anual da linha nacional, de forma independente, mas considerando
 
 4 - Além do previsto no número anterior, a SPMS, E. P. E., realiza uma avaliação semestral dos respetivos procedimentos e dos eventuais problemas de funcionamento da linha nacional, cujos resultados devem ser comunicados ao membro do governo responsável pela área da saúde.
 
-5 - A linha nacional é coordenada por um coordenador clínico, proposto pela Coordenação Nacional das Políticas de Saúde Mental, que deverá ser designado para o respetivo cargo pela SPMS, E. P. E., após parecer favorável do membro do Governo responsável pela área da saúde.
+5 - A linha nacional é coordenada por um coordenador clínico, designado pelo conselho de administração da SPMS, E. P. E., sob proposta da Coordenação Nacional das Políticas de Saúde Mental.
 
 6 - O coordenador clínico referido no número anterior integra e articula o exercício das suas funções com a direção do Centro Nacional de Telessaúde da SPMS, E. P. E., à qual compete, no âmbito da Linha Nacional de Prevenção do Suicídio e de Comportamentos Autolesivos:
 
@@ -36,8 +36,12 @@ g) Colaborar com a SPMS, E. P. E., para a realização da avaliação semestral 
 
 h) Outras atividades que venham a ser necessárias no âmbito da linha nacional.
 
-7 - O coordenador científico, em articulação com Coordenação Nacional das Políticas de Saúde Mental e com a SPMS, E. P. E., deve manter permanentemente atualizados os requisitos científicos e clínicos da linha nacional, assim como os respetivos fluxogramas de encaminhamento, de forma a assegurar o seu correto funcionamento.
+7 - O coordenador clínico, em articulação com Coordenação Nacional das Políticas de Saúde Mental e com a SPMS, E. P. E., deve manter permanentemente atualizados os requisitos científicos e clínicos da linha nacional, assim como os respetivos fluxogramas de encaminhamento, de forma a assegurar o seu correto funcionamento.
 
-8 - O coordenador científico referido no número anterior exerce as respetivas funções em regime de comissão de serviço, com a duração de dois anos, com a possibilidade de renovação, duas vezes, por iguais períodos, de acordo com os n.<sup>os </sup>5 e 6.
+8 - O coordenador clínico referido nos números anteriores, deve ser profissional de saúde, com formação ou especialização na área da saúde mental e deter, pelo menos, 5 anos de experiência comprovada na área da prevenção do suicídio e da suicidologia.
 
-9 - Sem prejuízo do disposto no Código do Trabalho, o contrato em comissão de serviço a celebrar, nos termos do número anterior, deve conter, obrigatoriamente, a carga horária a afetar ao exercício das funções de coordenador científico.
+9 - O coordenador clínico referido nos números anteriores exerce as respetivas funções, em regime de comissão de serviço, com a duração de dois anos, com a possibilidade de renovação, duas vezes, por iguais períodos, de acordo com os n.os 5 e 6, e, para efeitos remuneratórios, é equiparado a coordenador da SPMS, E. P. E.
+
+10 - Sem prejuízo do disposto no Código do Trabalho, o contrato em comissão de serviço a celebrar, nos termos do número anterior, deve conter, obrigatoriamente, a carga horária a afetar ao exercício das funções de coordenador clínico.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2025/1 - Diário da República n.º 180/2025, Série I de 2025-09-18](https://diariodarepublica.pt/dr/detalhe/portaria/316-2025-935742275), em vigor a partir de 2025-09-19
