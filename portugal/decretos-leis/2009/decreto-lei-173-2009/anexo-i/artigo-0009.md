@@ -9,3 +9,5 @@
 4 - A legalização de vinhas, os novos direitos de plantação e a transferência de direitos de replantação originários de parcelas sem direito à DO «Porto» não concedem o direito a produzir vinho apto à DO «Porto».
 
 5 - A transferência de direitos de replantação no interior da RDD, originários de parcelas aptas à DO «Porto», e as reconstituições de parcelas aptas à DO «Porto» apenas podem conceder o direito a produzir vinho apto à DO «Porto», nos termos da legislação em vigor.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

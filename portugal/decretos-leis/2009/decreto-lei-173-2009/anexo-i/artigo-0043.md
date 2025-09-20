@@ -6,4 +6,6 @@
 
 3 - [Revogado].
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 6/2018 - Diário da República n.º 28/2018, Série I de 2018-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2018-114655027), em vigor a partir de 2018-02-09

@@ -11,3 +11,5 @@ c) 15 % dos vinhos adquiridos ou elaborados na última vindima, no caso de ser u
 d) A percentagem da fórmula A / B = 30 / x, se os vinhos adquiridos ou elaborados na última vindima não atingirem 75 % das vendas efectuadas no ano anterior (n - 1), representando A os 75 % que a firma deveria ter obtido, B a quantidade obtida e x a percentagem de capacidade que os vinhos obtidos atribuam.
 
 2 - Por vinhos adquiridos ou elaborados entendem-se aqueles que satisfaçam os preceitos regulamentares estabelecidos pelo IVDP, I. P., ouvido o conselho interprofissional.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

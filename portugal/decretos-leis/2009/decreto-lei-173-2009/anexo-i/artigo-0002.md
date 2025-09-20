@@ -25,3 +25,5 @@ c) O fabricante do produto tenha obtido o consentimento do IVDP, I. P;
 d) A menção ou referência à DO ou IG conste na lista de ingredientes do produto e não contribua para a diluição ou enfraquecimento da sua força distintiva, ou signifique um aproveitamento desta.
 
 9 - As DO e a IG são imprescritíveis e não podem tornar-se genéricas.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

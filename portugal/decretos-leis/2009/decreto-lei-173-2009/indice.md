@@ -48,6 +48,8 @@
 
 ### Capítulo II — Indicação geográfica «Duriense»
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
+
 [Artigo 17.º — Vinificação](anexo-i/artigo-0017.md)
 
 [Artigo 18.º — Título alcoométrico](anexo-i/artigo-0018.md)
@@ -56,7 +58,11 @@
 
 ### Capítulo III — Denominação de origem «Douro»
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
 
 [Artigo 20.º — Práticas e tratamentos enológicos](anexo-i/artigo-0020.md)
 
@@ -68,6 +74,8 @@
 
 #### Secção II — Moscatel do Douro
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
+
 [Artigo 24.º — Aguardente de origem vitícola](anexo-i/artigo-0024.md)
 
 [Artigo 25.º — Título alcoométrico](anexo-i/artigo-0025.md)
@@ -76,15 +84,21 @@
 
 #### Secção III — Vinho espumante
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
+
 [Artigo 27.º — Elaboração](anexo-i/artigo-0027.md)
 
 [Artigo 28.º — Menções tradicionais](anexo-i/artigo-0028.md)
 
 #### Secção IV — Aguardente vínica
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
+
 [Artigo 29.º — Elaboração](anexo-i/artigo-0029.md)
 
 ### Capítulo IV — Denominação de origem «Porto»
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
 
 [Artigo 30.º — Práticas e tratamentos enológicos](anexo-i/artigo-0030.md)
 
@@ -105,6 +119,8 @@
 [Artigo 38.º — Liquidação](anexo-i/artigo-0038.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
 
 [Artigo 39.º — Instalações de armazenagem](anexo-i/artigo-0039.md)
 

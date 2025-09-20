@@ -17,3 +17,5 @@ e) «Crusted»;
 f) «Reserva» ou «reserve».
 
 3 - Os critérios de apreciação sensorial, em especial das menções tradicionais integradas nas categorias especiais, são estabelecidos pelo IVDP, I. P., ouvido o conselho interprofissional.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

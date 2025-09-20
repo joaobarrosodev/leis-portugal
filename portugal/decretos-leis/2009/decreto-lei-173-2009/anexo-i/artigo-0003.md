@@ -13,3 +13,5 @@ c) Douro Superior: no distrito de Bragança abrange a freguesia de Vilarelhos, d
 3 - Em regulamentação do IVDP, I. P., ouvido o conselho interprofissional, podem ser individualizadas sub-regiões e reconhecidas designações de carácter localizado, correspondentes a áreas restritas, em relação às quais sejam notórias a qualidade e particularidade dos seus vinhos ou produtos vínicos.
 
 4 - Para cada DO da RDD, pode ser definida, em regulamentação do IVDP, I. P., ouvido o conselho interprofissional, uma área ainda mais restrita de produção, em função das exigências edafoclimáticas e culturais de cada uma, a qual, no que respeita à DO «Porto», é determinada através do método de avaliação qualitativa das parcelas com vinha, tal como previsto no n.º 2 do artigo 8.º do presente estatuto.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

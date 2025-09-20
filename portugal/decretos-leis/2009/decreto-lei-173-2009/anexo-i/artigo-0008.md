@@ -9,3 +9,5 @@
 4 - Quando ocorram alterações na titularidade ou na exploração das parcelas registadas ou, ainda, nos elementos caracterizadores das mesmas, devem os viticultores comunicá-las ao IVDP, I. P., nos termos a regulamentar por este Instituto.
 
 5 - Os vinhos e produtos vínicos abrangidos pelo presente estatuto têm direito à respectiva DO na quarta vindima seguinte após enxertia ou plantação no caso de enxertos-prontos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

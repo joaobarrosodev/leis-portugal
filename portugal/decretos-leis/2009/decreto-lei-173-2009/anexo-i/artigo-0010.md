@@ -22,6 +22,8 @@ e) Que, no caso de vinhas instaladas em patamares ou socalcos, em locais com dec
 
 6 - A rega da vinha só é admitida para obstar a situações de défice hídrico que possam provocar desequilíbrios na composição e qualidade da uva e pôr em causa o normal desenvolvimento fisiológico da videira, devendo o viticultor informar o IVDP, I. P., na sua área reservada no portal daquele instituto.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2023 - Diário da República n.º 121/2023, Série I de 2023-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2023-214724639), em vigor a partir de 2023-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2019 - Diário da República n.º 10/2019, Série I de 2019-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2019-117821809), em vigor a partir de 2019-01-16

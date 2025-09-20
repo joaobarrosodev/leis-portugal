@@ -5,3 +5,5 @@
 2 - Estão ainda sujeitos a inscrição nas condições a regulamentar pelo IVDP, I. P., os armazenistas e retalhistas que procedam à introdução no comércio de vinhos e produtos vínicos abrangidos pelo presente estatuto, desde que os vinhos e os produtos vínicos procedam da RDD ou do EG já engarrafados, rotulados e selados.
 
 3 - As entidades a que se refere o n.º 1 são classificadas e definidas por portaria do membro do Governo responsável pela área da agricultura.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

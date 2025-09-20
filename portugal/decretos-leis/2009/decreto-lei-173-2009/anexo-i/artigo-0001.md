@@ -15,3 +15,5 @@
 7 - Competem ao IVDP, I. P., as funções de controlo da produção e do comércio, de promoção, de defesa e de certificação dos vinhos e produtos vínicos com direito às DO e IG da RDD.
 
 8 - É aprovado por portaria do membro do Governo responsável pela área da agricultura, a emitir no prazo de 180 dias, o modelo de cartão de identificação para uso exclusivo dos funcionários do IVDP, I. P., que exercem funções de controlo e de fiscalização.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

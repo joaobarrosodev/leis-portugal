@@ -19,3 +19,5 @@
 9 - Em derrogação ao disposto no número anterior, é permitida a distribuição dos produtos engarrafados e a venda a retalho.
 
 10 - Os encargos suplementares causados pelos regimes especiais de controlo previstos nos n.os 3 e 4 são suportados pelos interessados.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

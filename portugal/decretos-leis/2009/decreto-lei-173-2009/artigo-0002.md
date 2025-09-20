@@ -37,3 +37,5 @@ q) Portaria n.º 1247-A/95, de 17 de Outubro;
 r) Portaria n.º 1484/2002, de 22 de Novembro;
 
 s) Portaria n.º 1197/2006, de 7 de Novembro.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20

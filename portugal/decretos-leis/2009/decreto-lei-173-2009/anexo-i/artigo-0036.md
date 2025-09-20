@@ -17,3 +17,5 @@ e) De mais de 6 anos de idade - 100 %.
 3 - O IVDP, I. P., pronuncia-se previamente sobre a qualidade e idade dos vinhos adquiridos à produção, verificando também se apresentam as características organolépticas adequadas ou susceptíveis de assim se tornarem mediante tratamento conveniente.
 
 4 - Os vinhos em poder da produção ficam em regime de contas correntes no IVDP, I. P., de acordo com a legislação em vigor, para efeitos de controlo e confirmação de idade, se a merecerem.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2025 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), em vigor a partir de 2025-09-20
