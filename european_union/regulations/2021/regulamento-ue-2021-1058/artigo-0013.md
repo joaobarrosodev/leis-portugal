@@ -26,4 +26,4 @@ O grupo de peritos apoia a Comissão na definição de um programa de trabalho a
 
 8. O instrumento relativo aos investimentos inter-regionais ligados à inovação abrange todo o território da União.
 
-Os países terceiros podem participar neste instrumento, em conformidade com o disposto nos artigos 16.º e 23.º do Regulamento (UE) 2021/695 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/1d2f4254-e306-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0008)).
+Os países terceiros podem participar neste instrumento, em conformidade com o disposto nos artigos 16.º e 23.º do Regulamento (UE) 2021/695 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/85bdd5a5-af3a-11f0-89c6-01aa75ed71a1.0020.02/DOC_1#E0010)).

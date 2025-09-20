@@ -12,6 +12,7 @@ relativo ao Fundo Europeu de Desenvolvimento Regional e ao Fundo de Coesão
 | Artigo 5.º | Âmbito de intervenção do FEDER |
 | Artigo 6.º | Âmbito de intervenção do Fundo de Coesão |
 | Artigo 7.º | Exclusões do âmbito de intervenção do FEDER e do Fundo de Coesão |
+| Artigo 7.º-A | Disposições específicas relacionadas com a revisão intercalar e as flexibilidades conexas |
 | Artigo 8.º | Indicadores |
 | CAPÍTULO II | DISPOSIÇÕES ESPECÍFICAS RELATIVAS AO TRATAMENTO DAS PARTICULARIDADES TERRITORIAIS E AOS INVESTIMENTOS INTER-REGIONAIS LIGADOS À INOVAÇÃO |
 | Artigo 9.º | Desenvolvimento territorial integrado |

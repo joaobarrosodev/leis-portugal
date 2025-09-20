@@ -1,0 +1,45 @@
+###### Artigo 7.º-A — Disposições específicas relacionadas com a revisão intercalar e as flexibilidades conexas
+
+1. Em 2026, a Comissão paga 1,5 % do apoio total do FEDER, do Fundo de Coesão e do Fundo para uma Transição Justa (FTJ), criado pelo Regulamento (UE) 2021/1056 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/85bdd5a5-af3a-11f0-89c6-01aa75ed71a1.0020.02/DOC_1#E0008)), de acordo com a decisão que aprova a alteração do programa, a título de pré-financiamento pontual adicional. Esta percentagem de pré-financiamento pontual adicional aumenta para 9,5 % no caso dos programas ao abrigo do objetivo de Investimento no Emprego e no Crescimento que abranjam uma ou mais região do nível NUTS 2 limítrofes da Rússia, da Bielorrússia e da Ucrânia, desde que o programa não abranja a totalidade do território do Estado-Membro em causa. Porém, sempre que as regiões do nível NUTS 2 limítrofes da Rússia, da Bielorrússia e da Ucrânia sejam incluídas apenas em programas que abranjam a totalidade do território do Estado-Membro em causa, o aumento da percentagem também é aplicável a esses programas.
+
+2. O pré-financiamento pontual adicional referido no n.º 1 do presente artigo só é aplicável se tiverem sido aprovadas reafetações de, pelo menos, 10 % dos recursos financeiros do programa a uma ou mais prioridades específicas estabelecidas para os objetivos específicos referidos no artigo 3.º, n.º 1, primeiro parágrafo, alínea a), subalíneas vi) e vii), alínea b), subalíneas v), ix), xi) e xii), alínea c), subalínea iii), alínea d), subalínea vii), e alínea e), subalíneas iii) e iv), no contexto da revisão intercalar, desde que o pedido de alteração do programa seja apresentado à Comissão até 31 de dezembro de 2025 («limiar de 10 %»).
+
+As seguintes reafetações efetuadas no âmbito do mesmo programa contam igualmente para o limiar de 10 %:
+
+a) Reafetações do FSE+ a uma ou mais das prioridades específicas criadas nos termos dos artigos 12.º-A, 12.º-C e 12.º-D do Regulamento (UE) 2021/1057 no contexto da revisão intercalar;
+
+b) Reafetações do FTJ às prioridades específicas estabelecidas para apoiar investimentos que contribuam para os objetivos da STEP ou estabelecidas para promover o acesso à habitação a preços acessíveis e sustentável nos termos do Regulamento (UE) 2021/1056, no contexto da revisão intercalar;
+
+c) Reafetações do FEDER ou do Fundo de Coesão às prioridades específicas para os objetivos específicos referidos no artigo 3.º, n.º 1, primeiro parágrafo, alínea a), subalínea vi), e alínea b), subalínea ix), do presente regulamento ou do FSE+ às prioridades específicas estabelecidas nos termos do artigo 12.º-A do Regulamento (UE) 2021/1057 ou do FTJ às prioridades específicas estabelecidas para apoiar investimentos que contribuam para os objetivos da STEP, aprovadas em alterações do programa antes da revisão intercalar;
+
+d) Reafetações do FEDER ou do Fundo de Coesão às prioridades estabelecidas para o objetivo específico referido no artigo 3.º, n.º 1, primeiro parágrafo, alínea b), subalínea v), aprovadas em alterações do programa desde 1 de janeiro de 2025.
+
+3.
+
+Os seguintes recursos não são tidos em conta para efeitos do cálculo do montante correspondente ao limiar de 10 %:
+
+a) Recursos do Instrumento de Recuperação da União Europeia nos termos do artigo 4.º do Regulamento (UE) 2021/1056;
+
+b) Financiamento adicional para as regiões ultraperiféricas referido no artigo 110.º, n.º 1, alínea e), do Regulamento (UE) 2021/1060;
+
+c) Recursos reafetados a uma ou mais das prioridades específicas estabelecidas para apoiar a resposta a catástrofes naturais, nos termos do artigo 12.º-B do Regulamento (UE) 2021/1057, ou ao abrigo do objetivo específico previsto no artigo 3.º, n.º 1, alínea b), subalínea x), do presente regulamento.
+
+4. O pré-financiamento pontual adicional devido ao Estado-Membro que resulte de alterações do programa na sequência da reafetação às prioridades a que se refere o n.º 2 do presente artigo é contabilizado sob a forma de pagamentos efetuados em 2025 para efeitos do cálculo dos montantes a anular nos termos do artigo 105.º do Regulamento (UE) 2021/1060, desde que o pedido de alteração do programa seja apresentado à Comissão até 31 de dezembro de 2025.
+
+5. Em derrogação do artigo 63.º, n.º 2, e do artigo 105.º, n.º 2, do Regulamento (UE) 2021/1060, a data-limite de elegibilidade das despesas e anulação de autorizações é 31 de dezembro de 2030, se tiverem sido aprovadas alterações do programa que reafetem pelo menos 10 % dos recursos financeiros do programa a uma ou mais prioridades específicas referidas no n.º 2 do presente artigo.
+
+6. Caso um Estado-Membro tenha apenas um programa que abranja todo o seu território e esse programa seja financiado pelo FEDER, pelo Fundo de Coesão, pelo FSE+ e pelo FTJ, a derrogação referida no n.º 5 é aplicável se pelo menos 7 % dos recursos financeiros do programa forem reafetados a uma ou mais prioridades específicas a que se refere o n.º 2.
+
+7. No que concerne aos programas a que se referem os n.^os^ 5 e 6 do presente artigo, sempre que o Regulamento (UE) 2021/1060 ou um dos regulamentos específicos dos fundos fixem a data-limite para efeitos da aplicação do quadro de desempenho, da gestão financeira, da comunicação de informações e dos requisitos de avaliação, essa data deve entender-se que se refere à mesma data do ano seguinte. Além disso, em derrogação do artigo 2.º, ponto 29, do Regulamento (UE) 2021/1060, para esses programas, deve considerar-se que o exercício contabilístico final é o período compreendido entre 1 de julho de 2030 e 30 de junho de 2031.
+
+8. Nos pedidos de alteração dos programas apresentados nos termos do artigo 24.º do Regulamento (UE) 2021/1060, os Estados-Membros podem solicitar a reafetação dos recursos do FEDER programados no âmbito do objetivo de Investimento no Emprego e no Crescimento à Iniciativa Urbana Europeia e aos instrumentos relativos aos investimentos inter-regionais ligados à inovação referidos, respetivamente, nos artigos 12.º e 13.º do presente regulamento. Os recursos reafetados são executados em benefício do Estado-Membro em causa. Essas reafetações não constituem transferências na aceção do artigo 26.º do Regulamento (UE) 2021/1060.
+
+9. Nos termos do artigo 40.º, n.º 2, alínea d), e do artigo 8.º do Regulamento (UE) 2021/1060, os pedidos de alteração do programa para reafetar recursos no âmbito da revisão intercalar só podem ser apresentados após aprovação pelo comité de acompanhamento. Se essa reafetação disser respeito a recursos programados ao abrigo do artigo 28.º desse regulamento, deve ser realizada após consulta das autoridades locais e regionais responsáveis, em conformidade com o Código de Conduta Europeu sobre Parcerias.
+
+10. Em derrogação do artigo 112.º, n.^os^ 3 e 4, do Regulamento (UE) 2021/1060, a taxa máxima de cofinanciamento para as prioridades dos programas ao abrigo do objetivo de Investimento no Emprego e no Crescimento que abranjam uma ou mais regiões do nível NUTS 2 limítrofes da Rússia, da Bielorrússia ou da Ucrânia é aumentada em 10 pontos percentuais acima da taxa de cofinanciamento aplicável, sem exceder os 100 %. A taxa de cofinanciamento mais elevada não se aplica a programas que abranjam a totalidade do território do Estado-Membro em causa, a menos que as referidas regiões do nível NUTS 2 estejam incluídas apenas em programas que abranjam a totalidade do território do Estado-Membro em causa.
+
+A derrogação prevista no primeiro parágrafo do presente número só é aplicável se tiverem sido aprovadas reafetações de, pelo menos, 10 % dos recursos financeiros do programa a uma ou mais prioridades específicas referidas no n.º 2 do presente artigo, desde que o pedido de alteração do programa seja apresentado à Comissão até 31 de dezembro de 2025.
+
+11. Para além da avaliação, para cada programa, dos resultados da revisão intercalar a apresentar nos termos do artigo 18.º, n.º 2, do Regulamento (UE) 2021/1060, os Estados-Membros podem, até 31 de dezembro de 2025, voltar a apresentar à Comissão uma avaliação complementar, bem como pedidos conexos de alteração dos programas, tendo em conta os objetivos específicos referidos no artigo 3.º, n.º 1, primeiro parágrafo, alínea a), subalíneas vi) e vii), alínea b), subalíneas v), ix), xi) e xii), alínea c), subalínea iii), alínea d), subalínea vii), e alínea e), subalíneas iii) e iv). São aplicáveis os prazos estabelecidos no artigo 24.º do Regulamento (UE) 2021/1060.
+
+12. Se a contribuição para a ação climática do Fundo de Coesão a que se refere o artigo 6.º, n.º 1, do Regulamento (UE) 2021/1060 exceder a meta de 37 % da sua dotação total, o montante que excede essa meta pode ser tido em conta no cálculo da contribuição do FEDER para a ação climática a fim de alcançar a meta de 30 % da sua dotação total. Os montantes que excedam a meta de contribuição do FEDER à ação climática de 30 % da sua dotação total podem ser tidos em conta no cálculo da contribuição do Fundo de Coesão para a ação climática.

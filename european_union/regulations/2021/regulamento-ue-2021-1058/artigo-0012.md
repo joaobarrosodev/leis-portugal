@@ -17,3 +17,7 @@ A pedido de um ou mais Estados-Membros, a Iniciativa Urbana Europeia pode també
 A Comissão apresenta, de dois em dois anos, ao Parlamento Europeu e ao Conselho um relatório sobre a evolução da situação no que diz respeito à Iniciativa Urbana Europeia.
 
 3. O modelo de governação da Iniciativa Urbana Europeia inclui a participação dos Estados-Membros, das autoridades regionais e locais e das cidades, e assegura uma coordenação e complementaridade adequadas com o programa específico, previsto no artigo 3.º, n.º 3, alínea b), do Regulamento (UE) 2021/1059, relativo ao desenvolvimento urbano sustentável.
+
+4. As ações inovadoras que tenham sido avaliadas num convite à apresentação de propostas no âmbito da Iniciativa Urbana Europeia, que cumpram os requisitos mínimos de qualidade desse convite e que não possam ser financiadas devido a restrições orçamentais, podem receber um Selo de Excelência atribuído pela Comissão.
+
+Para efeitos do Selo de Excelência, a Iniciativa Urbana Europeia é considerada outra fonte da União distinta dos programas executados e elaborados nos termos do artigo 7.º do Regulamento (UE) 2021/1060.

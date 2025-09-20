@@ -44,7 +44,7 @@ ii) investimentos na expansão e reorientação, conversão ou adaptação de re
 
 iii) investimentos em:
 
-— veículos não poluentes, na aceção da Diretiva 2009/33/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/1d2f4254-e306-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0005)), para fins públicos, e
+— veículos não poluentes, na aceção da Diretiva 2009/33/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/85bdd5a5-af3a-11f0-89c6-01aa75ed71a1.0020.02/DOC_1#E0006)), para fins públicos, e
 
 — veículos, aeronaves e navios concebidos e construídos ou adaptados para utilização pelos serviços de proteção civil e de bombeiros.
 
@@ -66,4 +66,4 @@ Para efeitos do presente artigo, por «quota-parte de combustíveis fósseis só
 
 5. O Fundo de Coesão não apoia investimentos na habitação, a não ser que estejam relacionados com a promoção da eficiência energética ou da utilização de energias renováveis.
 
-6. Os países e territórios ultramarinos não são elegíveis para apoio do FEDER ou do Fundo de Coesão, mas podem participar nos programas Interreg, em conformidade com as condições estabelecidas no Regulamento (UE) 2021/1059 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/1d2f4254-e306-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0006)).
+6. Os países e territórios ultramarinos não são elegíveis para apoio do FEDER ou do Fundo de Coesão, mas podem participar nos programas Interreg, em conformidade com as condições estabelecidas no Regulamento (UE) 2021/1059 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/85bdd5a5-af3a-11f0-89c6-01aa75ed71a1.0020.02/DOC_1#E0007)).
