@@ -6,7 +6,7 @@
 
 Os alimentos e/ou a assistência material de base podem ser fornecidos diretamente às pessoas mais carenciadas ou indiretamente, por exemplo, através de vales ou cartões, em formato eletrónico ou noutro formato, desde que os referidos vales ou cartões só possam ser trocados por alimentos e/ou por assistência material de base. O apoio às pessoas mais carenciadas acresce a qualquer prestação social que possa ser concedida aos destinatários últimos pelos sistemas sociais nacionais ou nos termos do direito nacional.
 
-Os alimentos fornecidos às pessoas mais carenciadas podem ser obtidos através da utilização, da transformação ou da venda dos produtos escoados nos termos do artigo 16.º, n.º 2, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0003)), desde que esta opção seja a mais favorável do ponto de vista económico e não atrase indevidamente a entrega dos alimentos às pessoas mais carenciadas.
+Os alimentos fornecidos às pessoas mais carenciadas podem ser obtidos através da utilização, da transformação ou da venda dos produtos escoados nos termos do artigo 16.º, n.º 2, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0003)), desde que esta opção seja a mais favorável do ponto de vista económico e não atrase indevidamente a entrega dos alimentos às pessoas mais carenciadas.
 
 As quantidades que resultem de uma operação deste tipo são usadas em benefício das pessoas mais carenciadas, para além das quantidades já disponíveis ao abrigo do programa.
 

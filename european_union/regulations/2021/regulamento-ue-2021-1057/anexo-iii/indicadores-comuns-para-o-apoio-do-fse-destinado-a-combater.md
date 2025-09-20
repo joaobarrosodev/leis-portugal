@@ -4,13 +4,13 @@
 
 1.1. Valor monetário total dos alimentos e bens distribuídos
 
-1.1.1. Valor total da ajuda alimentar ([^8^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0012));
+1.1.1. Valor total da ajuda alimentar ([^8^](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0012));
 
 1.1.1.1 Valor monetário total dos alimentos destinados às pessoas sem abrigo;
 
 1.1.1.2. Valor monetário total dos alimentos destinados a outros grupos-alvo;
 
-1.1.2. Valor total dos bens distribuídos ([^9^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0013));
+1.1.2. Valor total dos bens distribuídos ([^9^](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 1.1.2.1. Valor monetário total dos bens destinados às crianças;
 
@@ -18,7 +18,7 @@
 
 1.1.2.3. Valor monetário total dos bens destinados a outros grupos-alvo.
 
-1.2. Quantidade total da ajuda alimentar distribuída (em toneladas) ([^10^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0014)):
+1.2. Quantidade total da ajuda alimentar distribuída (em toneladas) ([^10^](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0014)):
 
 1.2.1. Quota-parte dos alimentos relativamente aos quais o programa só pagou o transporte, a distribuição e o armazenamento (em %);
 
@@ -36,13 +36,13 @@
 
 — Número de destinatários últimos com 65 ou mais anos,
 
-— Número de destinatários últimos com deficiência ([^*5^](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015)),
+— Número de destinatários últimos com deficiência ([^*5^](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015)),
 
-— Número de nacionais de países terceiros [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de nacionais de países terceiros [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de destinatários últimos de origem estrangeira e pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de destinatários últimos de origem estrangeira e pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de destinatários últimos sem abrigo ou afetados por exclusão habitacional [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015).
+— Número de destinatários últimos sem abrigo ou afetados por exclusão habitacional [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015).
 
 2.2. Número de destinatários últimos que recebem assistência material
 
@@ -54,13 +54,13 @@
 
 — Número de destinatários últimos com 65 ou mais anos,
 
-— Número de destinatários últimos com deficiência [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de destinatários últimos com deficiência [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de nacionais de países terceiros [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de nacionais de países terceiros [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de destinatários últimos de origem estrangeira e pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de destinatários últimos de origem estrangeira e pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de destinatários últimos sem abrigo ou afetados por exclusão habitacional [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015).
+— Número de destinatários últimos sem abrigo ou afetados por exclusão habitacional [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015).
 
 2.3. Número de destinatários últimos que beneficiam de vales ou cartões
 
@@ -72,10 +72,10 @@
 
 — Número de mulheres,
 
-— Número de destinatários últimos com deficiência [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de destinatários últimos com deficiência [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de nacionais de países terceiros [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de nacionais de países terceiros [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de destinatários últimos de origem estrangeira e pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015),
+— Número de destinatários últimos de origem estrangeira e pertencentes a minorias (incluindo comunidades marginalizadas, como os ciganos) [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015),
 
-— Número de destinatários últimos sem abrigo ou afetados por exclusão habitacional [(*5)](http://publications.europa.eu/resource/cellar/549a9287-e311-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015).
+— Número de destinatários últimos sem abrigo ou afetados por exclusão habitacional [(*5)](http://publications.europa.eu/resource/cellar/163f1ca4-a393-11f0-97c8-01aa75ed71a1.0020.02/DOC_1#E0015).
