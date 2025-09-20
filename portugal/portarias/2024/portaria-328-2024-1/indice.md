@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Denominação](artigo-0002.md)
 
-[Artigo 3.º — Processo de fusão](artigo-0003.md)
+[Artigo 3.º — Processo de fusão por incorporação](artigo-0003.md)
 
 [Artigo 4.º — Prazo e procedimento](artigo-0004.md)
 
