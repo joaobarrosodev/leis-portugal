@@ -1,11 +1,9 @@
-###### Artigo 3.º — Grupos de recrutamento deficitários e escolas carenciadas
+###### Artigo 3.º — Quadros de zona pedagógica carenciados
 
-1 - Para o efeito do disposto no presente decreto-lei, consideram-se:
+1 - Para o efeito do disposto no presente decreto-lei, consideram-se «quadros de zona pedagógica carenciados» aqueles em que se verifique uma insuficiência estrutural de docentes, nos termos a definir por despacho dos membros do Governo responsáveis pelas áreas das finanças e da educação.
 
-a) "Grupos de recrutamento deficitários", aqueles em que foi identificada a ausência de colocação de docentes na contratação inicial e nas reservas de recrutamento;
+2 - (Revogado.)
 
-b) "Escolas carenciadas", aquelas em que no próprio ano letivo e nos dois anos letivos anteriores se verificou a existência de alunos sem aulas durante, pelo menos, 60 dias consecutivos.
+3 - (Revogado.)
 
-2 - Os grupos de recrutamento deficitários e as escolas carenciadas são identificados através de despacho do membro do Governo responsável pela área da educação, ciência e inovação.
-
-3 - Sem prejuízo do disposto no número anterior, o membro do Governo responsável pela área da educação, ciência e inovação pode, mediante proposta da Direção-Geral da Administração Escolar devidamente fundamentada e através de despacho, reconhecer outros grupos de recrutamento deficitários e outras escolas carenciadas.
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 108/2025 - Diário da República n.º 181/2025, Série I de 2025-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2025-935913495), em vigor a partir de 2025-09-20
