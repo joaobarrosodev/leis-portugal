@@ -54,7 +54,7 @@ Campo de texto [12000]
 
 Preencher apenas se for prestado apoio a investimentos produtivos em empresas que não sejam PME:
 
-— uma lista indicativa das operações e empresas a apoiar e justificação, para cada uma delas, da necessidade desse apoio, através de uma análise diferencial que demonstre que as perdas de postos de trabalho previstas excedem o número esperado de postos de trabalho criados na ausência do investimento
+— uma lista indicativa das operações e empresas a apoiar e, para cada uma delas, uma justificação da necessidade desse apoio, incluindo, se necessário para efeitos da avaliação dos auxílios estatais, por meio de uma análise do diferencial que demonstre que as perdas de postos de trabalho previstas excedem o número esperado de postos de trabalho criados na ausência do investimento.
 
 Preencher apenas se for prestado apoio a investimentos destinados a reduzir as emissões de gases com efeito de estufa provenientes de atividades enumeradas no anexo I da Diretiva 2003/87/CE:
 
