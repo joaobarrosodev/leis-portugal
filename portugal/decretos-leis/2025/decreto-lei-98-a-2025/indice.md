@@ -38,6 +38,8 @@
 
 [Artigo 15.º — Cumprimento de obrigações contributivas e fiscais](artigo-0015.md)
 
+[Artigo 15.º-A — Isenção temporária de imposto sobre o valor acrescentado](artigo-0015-a.md)
+
 [Artigo 16.º — Trabalho suplementar prestado no contexto de incêndios](artigo-0016.md)
 
 #### Secção II — HABITAÇÃO
@@ -70,9 +72,13 @@
 
 [Artigo 27.º — Prestação adicional de serviço público](artigo-0027.md)
 
+#### Secção VI — INFRAESTRUTURAS E EQUIPAMENTOS
+
 [Artigo 28.º — Apoios à reposição e reparação de infraestruturas e equipamentos públicos das autarquias locais e setor público empresarial](artigo-0028.md)
 
 [Artigo 29.º — Resiliência do território e aquisição e substituição de meios operacionais](artigo-0029.md)
+
+[Artigo 29.º-A — Auxílio financeiro e celebração de contratos ou protocolos entre municípios e Comissões de Coordenação e Desenvolvimento Regional, I. P.](artigo-0029-a.md)
 
 ### Capítulo III — OPERACIONALIZAÇÃO DAS MEDIDAS DE APOIO
 
@@ -93,6 +99,8 @@
 [Artigo 36.º — Regime dos procedimentos de ajuste direto e consulta prévia](artigo-0036.md)
 
 [Artigo 37.º — Escolha das entidades convidadas](artigo-0037.md)
+
+[Artigo 37.º-A — Qualificação como urgência imperiosa](artigo-0037-a.md)
 
 [Artigo 38.º — Regime excecional de autorização da despesa](artigo-0038.md)
 

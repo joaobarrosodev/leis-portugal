@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2025-08-24 | Decreto-Lei n.º 98-A/2025 |
+| 2025-09-25 | Lei n.º 57-A/2025 |
