@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-03-25 | Resolução do Conselho de Ministros n.º 13/2020 |
 | 2022-02-14 | Resolução do Conselho de Ministros n.º 21/2022 |
+| 2025-09-26 | Resolução do Conselho de Ministros n.º 142-A/2025 |

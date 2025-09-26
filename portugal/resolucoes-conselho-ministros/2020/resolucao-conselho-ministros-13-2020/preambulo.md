@@ -12,53 +12,87 @@ Assim:
 
 Nos termos do n.º 2 do artigo 45.º da Lei n.º 91/2001, de 20 de agosto, na sua redação atual, da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Aprovar a construção dos troços Casa da Música-S. Bento, a expansão da linha Amarela (Sto. Ovídio-Vila d'Este), que inclui a construção de um Parque de Material e Oficina (PMO) em Vila d'Este, e autorizar a Metro do Porto, S. A., a realizar a respetiva despesa, até ao montante global de (euro) 407 700 000,00, valor ao qual acresce IVA à taxa legal em vigor.
+1 - Autorizar a despesa necessária à construção dos troços Casa da Música-São Bento e à expansão da Linha Amarela (Santo Ovídio-Vila d’Este), que inclui a construção de um parque de material e oficina (PMO) em Vila d’Este, a realizar pela Metro do Porto, S. A., até ao montante global de € 589 691 967,96, valor ao qual acresce o imposto sobre valor acrescentado (IVA) à taxa legal em vigor.
 
-2 - Determinar que os encargos orçamentais decorrentes da execução do contrato referido no número anterior, não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce IVA à taxa legal em vigor:
+2 - Estabelecer que os encargos financeiros referidos no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 
-a) 2018: (euro) 1 355 200,00;
+a) Em 2018: (euro) 1 763 923,10;
 
-b) 2019: (euro) 19 408 400,00;
+b) Em 2019: (euro) 3 045 517,23;
 
-c) 2020: (euro) 32 356 988,00;
+c) Em 2020: (euro) 2 494 383,76;
 
-d) 2021: (euro) 113 649 121,00;
+d) Em 2021: (euro) 43 068 983,19;
 
-e) 2022: (euro) 112 555 545,00;
+e) Em 2022: € 96 705 161,96;
 
-f) 2023: (euro) 98 374 746,00;
+f) Em 2023: € 153 912 608,10;
 
-g) 2024: (euro) 30 000 000,00.
+g) Em 2024: € 122 234 084,54;
 
-3 - Determinar que o investimento inerente à construção dos troços Casa da Música-S. Bento e à expansão da linha Amarela (Sto. Ovídio-Vila d'Este), que inclui a construção de um PMO em Vila d'Este, é integralmente financiado pelo Fundo Ambiental e por fundos europeus no âmbito do Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR), nos seguintes termos:
+h) Em 2025: € 145 562 528,53;
+
+i) Em 2026: € 20 904 777,55.
+
+3 - Determinar que o investimento inerente à construção dos troços Casa da Música-São Bento e à expansão da Linha Amarela (Santo Ovídio-Vila d’Este), que inclui a construção de um PMO em Vila d’Este, é integralmente financiado pelo Fundo Ambiental, Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR), Orçamento do Estado e Sustentável 2030, nos seguintes termos:
 
 a) Transferências orçamentais provenientes do Fundo Ambiental, reconhecendo-se, nos termos da lei, estar em causa uma intervenção de especial relevância, no montante de (euro) 260 700 000,00, repartidos da seguinte forma:
 
 i) Em 2018: (euro) 1 355 200,00;
 
-ii) Em 2019: (euro) 19 408 400,00;
+ii) Em 2019: € 3 045 517,23;
 
-iii) Em 2020: (euro) 36 445 200,00;
+iii) Em 2020: € 1 369 023,89;
 
-iv) Em 2021: (euro) 36 493 600,00;
+iv) Em 2021: € 17 433 548,95;
 
-v) Em 2022: (euro) 62 797 600,00;
+v) Em 2022: € 52 199 150,30;
 
-vi) Em 2023: (euro) 34 200 000,00;
+vi) Em 2023: € 97 060 676,19;
 
-vii) Em 2024: (euro) 36 493 600,00;
+vii) Em 2024: € 54 730 483,44;
 
-viii) Em 2025: (euro) 33 506 400,00;
+viii) Em 2025: € 33 506 400,00;
 
-b) Verbas cofinanciadas por fundos europeus no âmbito do POSEUR, no montante de (euro) 147 000 000,00, que poderá ser reforçado em função das disponibilidades financeiras do Programa, repartidas da seguinte forma:
+b) Verbas cofinanciadas por fundos europeus no âmbito do POSEUR, no montante de € 147 000 000,00, que poderão ser reforçadas em função das disponibilidades financeiras do Programa e do processo de encerramento das operações, repartidas da seguinte forma:
 
-i) Em 2020: (euro) 7 356 988,00
+i) Em 2020: (euro) 1 125 359,87;
 
-ii) Em 2021: (euro) 48 212 721,00
+ii) Em 2021: (euro) 25 635 434,24;
 
-iii) Em 2022: (euro) 58 055 545,00;
+iii) Em 2022: (euro) 44 506 011,66;
 
-iv) Em 2023: (euro) 33 374 746,00.
+iv) Em 2023: € 56 851 931,91;
+
+v) Em 2024: € 11 854 449,30;
+
+vi) Em 2025: € 7 026 813,02;
+
+c) Verbas provenientes do Orçamento do Estado, no montante de € 85 991 967,96, que poderão vir a ser reduzidas em função do financiamento efetivo por parte dos fundos comunitários, repartidas da seguinte forma:
+
+i) Em 2018: € 408 723,10;
+
+ii) Em 2019: € 0,00
+
+iii) Em 2020: € 0,00
+
+iv) Em 2021: € 0,00
+
+v) Em 2022: € 0,00
+
+vi) Em 2023: € 0,00
+
+vii) Em 2024: € 25 848 404,34;
+
+viii) Em 2025: € 38 830 062,97;
+
+ix) Em 2026: € 20 904 777,55;
+
+d) Verbas provenientes do Sustentável 2030, no montante de pelo menos € 96 000 000,00, que poderão ser reforçadas em função das disponibilidades financeiras do Programa e reescalonadas em função do recebimento efetivo do Fundo, repartidas da seguinte forma:
+
+i) Em 2024: € 29 800 747,46;
+
+ii) Em 2025: € 66 199 252,54.
 
 4 - Determinar que o montante fixado para cada ano económico nos n.os 2 e 3 pode ser acrescido do saldo apurado no ano anterior.
 
@@ -69,5 +103,3 @@ iv) Em 2023: (euro) 33 374 746,00.
 7 - Revogar a Resolução do Conselho de Ministros n.º 172/2018, de 14 de dezembro.
 
 8 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 21/2022 - Diário da República n.º 28/2022, Série I de 2022-02-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/21-2022-178859288), em vigor a partir de 2022-02-14
