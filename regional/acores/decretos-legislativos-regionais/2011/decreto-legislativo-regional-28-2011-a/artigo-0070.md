@@ -1,5 +1,9 @@
-###### Artigo 23.º — Área Marinha Protegida do Monte Submarino Altair
+###### Artigo 70.º — Área Marinha Protegida do Monte Submarino Altair
 
-1 - A Área Marinha Protegida do Monte Submarino Altair, referida na alínea b) do n.º 1 do artigo 21.º, foi classificada com os fundamentos específicos constantes da Decisão OSPAR 2010/3, sobre o estabelecimento da Área Marinha Protegida Oceânica do Monte Submarino Altair (OSPAR 10/23/1-E, anexo n.º 38), e a sua gestão visa dar cumprimento à Recomendação OSPAR 2010/14, sobre a gestão da Área Marinha Protegida Oceânica do Monte Submarino Altair (OSPAR 10/23/1-E, anexo n.º 39), adoptadas pelas Partes da Convenção OSPAR reunidas em Bergen em Setembro de 2010.
+1 - A Área Marinha Protegida para a gestão de habitats e espécies do Monte Submarino Altair, referida na alínea a) do n.º 1 do artigo 52.º e na alínea a) do n.º 1 do artigo anterior, é classificada em função dos objetivos específicos de gestão referidos no n.º 3 do artigo 14.º
 
-2 - Os limites territoriais da Área Marinha Protegida do Monte Submarino Altair, conforme fixados pela Decisão OSPAR 2010/3, sobre o estabelecimento da Área Marinha Protegida Oceânica do Monte Submarino Altair (OSPAR 10/23/1-E, anexo n.º 38), estão representados no anexo ii pela sigla PMA08.
+2 - Constituem, ainda, objetivos específicos subjacentes à classificação da Área Marinha Protegida do Monte Submarino Altair os constantes da Decisão OSPAR 2010/3, sobre o estabelecimento da Área Marinha Protegida Oceânica do Monte Submarino Altair (OSPAR 10/23/1-E, anexo n.º 38), e a sua gestão visa dar cumprimento à Recomendação OSPAR 2010/14, sobre a gestão da Área Marinha Protegida Oceânica do Monte Submarino Altair (OSPAR 10/23/1-E, anexo n.º 39), adotadas pelas Partes Contratantes da Convenção OSPAR reunidas em Bergen em setembro de 2010, por proposta do Estado português.
+
+3 - A Área Marinha Protegida do Monte Submarino Altair tem os limites descritos e fixados no anexo i, pelo código PMA08, e representados na carta simplificada constante do anexo ii, conforme disposto na Decisão OSPAR 2010/3, sobre o estabelecimento da Área Marinha Protegida Oceânica do Monte Submarino Altair (OSPAR 10/23/1-E, anexo n.º 38).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.

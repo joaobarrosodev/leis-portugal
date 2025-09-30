@@ -1,5 +1,9 @@
-###### Artigo 25.º — Área Marinha Protegida do MARNA
+###### Artigo 72.º — Área Marinha Protegida do MARNA
 
-1 - A Área Marinha Protegida do MARNA, referida na alínea d) do n.º 1 do artigo 21.º, foi classificada com os fundamentos específicos constantes da Decisão OSPAR 2010/6, sobre o estabelecimento da Área Marinha Protegida Oceânica do MARNA (Mid-Atlantic Ridge North of the Azores High Seas Marine Protected Area - Decisão OSPAR 10/23/1-E, anexo n.º 44), e a sua gestão visa dar cumprimento à Recomendação OSPAR 2010/17, sobre a gestão da Área Marinha Protegida Oceânica do MARNA (OSPAR 10/23/1-E, anexo n.º 45), adoptadas pelas Partes da Convenção OSPAR reunidas em Bergen em Setembro de 2010.
+1 - A Área Marinha Protegida para a gestão de habitats e espécies do MARNA, referida na alínea c) do n.º 1 do artigo 52.º e na alínea c) do n.º 1 do artigo 69.º, é classificada em função dos objetivos específicos de gestão referidos no n.º 3 do artigo 14.º
 
-2 - Os limites territoriais da Área Marinha Protegida do MARNA, conforme fixados pela Decisão OSPAR 2010/6, sobre o estabelecimento da Área Marinha Protegida Oceânica do MARNA (OSPAR 10/23/1-E, anexo n.º 44), estão representados no anexo ii pela sigla PMA10.
+2 - Constituem, ainda, objetivos específicos subjacentes à classificação da Área Marinha Protegida do MARNA os constantes da Decisão OSPAR 2010/6, sobre o estabelecimento da Área Marinha Protegida Oceânica do MARNA (Decisão OSPAR 10/23/1-E, anexo n.º 44), e a sua gestão visa dar cumprimento à Recomendação OSPAR 2010/17, sobre a gestão da Área Marinha Protegida Oceânica do MARNA (OSPAR 10/23/1-E, anexo n.º 45), adotadas pelas Partes Contratantes da Convenção OSPAR reunidas em Bergen em setembro de 2010, por proposta do Estado português.
+
+3 - A Área Marinha Protegida do MARNA tem os limites descritos e fixados no anexo i, pelo código PMA10, e representados na carta simplificada constante do anexo ii, conforme disposto na Decisão OSPAR 2010/6, sobre o estabelecimento da Área Marinha Protegida Oceânica do MARNA (OSPAR 10/23/1-E, anexo n.º 44).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.

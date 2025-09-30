@@ -1,5 +1,23 @@
-###### Artigo 25.º-B — Área Marinha Protegida de perímetro de proteção e gestão de recursos localizada a sudoeste dos Açores, para além da Zona Económica Exclusiva (ZEE) portuguesa
+###### Artigo 74.º — Área Marinha Protegida de perímetro de proteção e gestão de recursos localizada a Sudoeste dos Açores
 
-1 - A Área Marinha Protegida de perímetro de proteção e gestão de recursos localizada a sudoeste dos Açores, para além da Zona Económica Exclusiva (ZEE) portuguesa, referida na alínea f) do n.º 1 do artigo 21.º é classificada com os fundamentos constantes no n.º 1 do artigo 5.º conforme ficha descritiva constante do anexo iii.
+1 - A Área Marinha Protegida para a gestão de recursos do perímetro de proteção e gestão de recursos localizada a Sudoeste dos Açores, referida na alínea b) do artigo 67.º e na alínea e) do n.º 1 do artigo 69.º, é classificada em função dos objetivos específicos de gestão referidos no n.º 3 do artigo 15.º
 
-2 - Os limites territoriais da Área Marinha Protegida de perímetro de proteção e gestão de recursos localizada a sudoeste dos Açores, para além da Zona Económica Exclusiva (ZEE) portuguesa, estão representados no anexo ii pela sigla PMA13.
+2 - Constituem fundamentos para a classificação da Área Marinha Protegida de perímetro de proteção e gestão de recursos localizada a Sudoeste dos Açores as características e o estado de conservação dos seus habitats, bem como os valores geológicos e naturais em presença.
+
+3 - A Área Marinha Protegida de perímetro de proteção e gestão de recursos localizada a Sudoeste dos Açores tem os limites descritos e fixados no anexo i, pelo código PMA13, e representados na carta simplificada constante do anexo ii.
+
+4 - A Área Marinha Protegida de perímetro de proteção e gestão de recursos localizada a Sudoeste dos Açores (PMA13) integra no seu âmbito a Reserva Natural Marinha do Campo Hidrotermal Rainbow, referida na alínea d) do artigo 41.º e no artigo 45.º
+
+5 - Constituem fundamentos para a classificação da Reserva Natural Marinha do Campo Hidrotermal Rainbow as características únicas dos seus habitats, os valores geológicos e naturais em presença e os objetivos de conservação inerentes à classificação como área marinha protegida no âmbito da Convenção OSPAR Campo Hidrotermal Rainbow, identificada no n.º 7.
+
+6 - A Reserva Natural Marinha do Campo Hidrotermal Rainbow é classificada em função dos objetivos específicos de gestão referidos no n.º 3 do artigo 13.º
+
+7 - A Reserva Natural Marinha do Campo Hidrotermal Rainbow integra no seu âmbito a Área Marinha Protegida OSPAR Campo Hidrotermal Rainbow (O-PT-020007).
+
+8 - O Campo Hidrotermal Rainbow consta da lista nacional de propostas de novos sítios de importância comunitária, aprovada pela Resolução do Conselho do Governo Regional n.º 56/2010, de 10 de maio, aplicando-se o disposto no n.º 3 do artigo 22.º
+
+9 - A Reserva Natural Marinha do Campo Hidrotermal Rainbow tem os limites descritos e fixados no anexo i, pelo código PMA04, e representados na carta simplificada constante do anexo ii.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2016/A - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2016-74967224), em vigor a partir de 2016-07-20.

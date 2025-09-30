@@ -1,0 +1,11 @@
+###### Artigo 23.º — Áreas marinhas protegidas OSPAR
+
+1 - As áreas marinhas protegidas OSPAR, designadas no âmbito do anexo v da Convenção OSPAR, são áreas no interior da região marinha onde aquela Convenção é aplicável, para as quais são adotadas medidas de gestão específicas, incluindo medidas de proteção, recuperação e precaução, consistentes com o direito internacional aplicável, com o propósito de proteger e conservar espécies, habitats, ecossistemas e processos ecológicos do meio marinho.
+
+2 - A designação das áreas marinhas protegidas referidas no número anterior observa a aplicação da abordagem ecossistémica à gestão das atividades humanas e procura contribuir para a criação de uma rede de áreas marinhas protegidas representativa, ecologicamente coerente e efetivamente gerida, com vista à realização dos objetivos de conservação fixados, e tendo presente o disposto nas estratégias globais ou específicas desenvolvidas no âmbito da Convenção OSPAR.
+
+3 - A proposta para incluir uma área marinha protegida integrada na RAMPA na rede de áreas marinhas protegidas OSPAR é aprovada nos termos da legislação em vigor, indicando os tipos de habitats naturais e as espécies que a área marinha protegida inclui, tendo em consideração os habitats e as espécies considerados relevantes no contexto da Convenção OSPAR, sendo posteriormente submetida aos competentes órgãos nacionais e seguindo-se os demais trâmites definidos nas disposições aplicáveis, aprovadas pela Comissão OSPAR e pelo respetivo Secretariado.
+
+4 - Após a comunicação da aceitação de inclusão de uma nova área marinha protegida na rede OSPAR, pelo órgão competente da Convenção OSPAR, as normas de gestão aplicáveis, incluindo medidas de proteção, conservação, recuperação e precaução, são fixadas nos termos da legislação em vigor, no prazo máximo de cinco anos.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.

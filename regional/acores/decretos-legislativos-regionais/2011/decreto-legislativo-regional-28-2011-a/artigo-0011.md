@@ -1,15 +1,19 @@
-###### Artigo 6.º — Inclusão de áreas marinhas protegidas
+###### Artigo 11.º — Inclusão de áreas marinhas protegidas
 
-1 - Sem prejuízo do disposto no artigo 26.º, integram o Parque Marinho dos Açores as áreas marinhas protegidas sitas no Mar dos Açores, a que se refere o artigo 4.º do Decreto Legislativo Regional n.º 29/2010/A, de 9 de Novembro, bem como as áreas marinhas protegidas situadas na plataforma continental, para além das 200 milhas náuticas, nos termos em que se encontrem reconhecidas no âmbito da Convenção OSPAR ou de outras organizações internacionais de que o Estado Português seja Parte.
+1 - Nos termos do disposto na alínea a) do n.º 2 e no n.º 3 do artigo 4.º, integram a RAMPA, com a natureza de áreas marinhas protegidas costeiras dos Parques Naturais de Ilha (PNI):
 
-2 - Quando situadas fora do mar territorial, integram o Parque Marinho dos Açores:
+a) As áreas marinhas protegidas classificadas que compreendam, na sua delimitação, zonas de interface terra-mar, podendo abranger águas interiores marítimas e mar territorial;
 
-a) As zonas especiais de conservação (ZEC) marinhas e os sítios marinhos constantes na lista actualizada dos sítios de importância comunitária (SIC) da região biogeográfica macaronésica, aprovadas no âmbito da gestão da Rede Natura 2000;
+b) As áreas marinhas protegidas classificadas nas águas interiores marítimas e, ou, no mar territorial.
 
-b) As zonas definidas como áreas marinhas protegidas no âmbito da Convenção OSPAR;
+2 - Nos termos do previsto na alínea b) do n.º 2 e no n.º 3 do artigo 4.º, integram a RAMPA, com a natureza de áreas marinhas protegidas oceânicas do Parque Marinho dos Açores:
 
-c) As zonas identificadas como áreas importantes para as aves marinhas (important bird area ou IBA);
+a) As áreas marinhas protegidas classificadas no mar territorial e na zona económica exclusiva;
 
-d) As restantes áreas importantes para a conservação da natureza definidas no presente diploma.
+b) As áreas marinhas protegidas classificadas na zona económica exclusiva e plataforma continental subjacente;
 
-3 - Consideram-se integradas no Parque Marinho dos Açores as áreas situadas na plataforma continental para além das 200 milhas náuticas, em conformidade com as decisões tomadas neste âmbito pelo Estado Português e reconhecidas pelas organizações internacionais competentes.
+c) As áreas marinhas protegidas classificadas em zonas da plataforma continental situada além do limite exterior da ZEE, adjacente ao arquipélago dos Açores, nos termos do disposto na secção iv do capítulo iv.
+
+3 - Integram e são identificadas, também, na RAMPA, as áreas da rede fundamental de conservação da natureza nos termos da secção iii do capítulo ii.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.

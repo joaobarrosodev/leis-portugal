@@ -1,21 +1,21 @@
-###### Artigo 5.º — Fundamentos para a classificação
+###### Artigo 10.º — Fundamentos
 
-1 - Constituem fundamentos gerais para a classificação de uma área oceânica como área marinha protegida a integrar no Parque Marinho dos Açores, nomeadamente:
+Constituem fundamentos para a classificação de uma área marinha protegida a integrar na RAMPA, designadamente os seguintes:
 
-a) O reconhecimento da sua raridade, representatividade, conectividade e valor ecológico;
+a) O reconhecimento da raridade, representatividade, conectividade e valores ecológicos e naturais nela presentes;
 
-b) A produtividade e diversidade biológicas;
+b) A importância para a produtividade e diversidade biológicas;
 
-c) A importância para as espécies e habitats marinhos ameaçados;
+c) A importância para as espécies e habitats marinhos vulneráveis, ameaçados ou criticamente ameaçados;
 
 d) O grau de naturalidade, vulnerabilidade, fragilidade, sensibilidade e capacidade de recuperação dos ecossistemas;
 
-e) A importância para as diversas fases do ciclo de vida das espécies marinhas;
+e) A importância para mitigar impactes das alterações climáticas e aumentar a resiliência dos ecossistemas marinhos;
 
-f) O interesse para a investigação científica e para a regulação do acesso aos recursos genéticos e à bioprospecção.
+f) A importância para as diversas fases do ciclo de vida das espécies marinhas;
 
-2 - Sem prejuízo dos fundamentos gerais referidos no número anterior, constituem fundamentos específicos para a classificação das áreas que integram o Parque Marinho dos Açores os seguintes:
+g) A importância para a proteção e gestão dos ecossistemas marinhos costeiros e de mar aberto, bem como dos ecossistemas do mar profundo;
 
-a) A adopção de medidas dirigidas à protecção de estruturas submarinas, bem como dos recursos, das comunidades e dos habitats marinhos sensíveis;
+h) O contributo para a prossecução dos objetivos de conservação da RAMPA previstos no artigo anterior.
 
-b) A adopção de um regime específico e modelo de gestão para as estruturas submarinas classificadas ou a classificar no arquipélago dos Açores, nos termos definidos no presente diploma, com o objectivo de assegurar a manutenção e preservação da biodiversidade marinha e de garantir a prossecução de medidas de protecção, valorização e uso sustentado dos recursos marinhos, através da integração harmonizada das actividades humanas e dos estudos científicos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.

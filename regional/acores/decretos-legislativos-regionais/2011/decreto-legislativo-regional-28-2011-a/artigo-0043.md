@@ -1,53 +1,39 @@
-###### Artigo 13.º — Reserva Natural Marinha do Campo Hidrotermal Menez Gwen
+###### Artigo 43.º — Reserva Natural Marinha do Campo Hidrotermal Menez Gwen
 
-1 - Constituem fundamentos específicos para a classificação da Reserva Natural Marinha do Campo Hidrotermal Menez Gwen as características únicas dos seus habitats, a produtividade, os valores geológicos e naturais em presença e a importância da área para espécies, habitats e ecossistemas protegidos.
+1 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen, referida na alínea b) do artigo 41.º, está integrada na Área Marinha Protegida para Gestão de Habitats e Espécies Açores Sudoeste (PMA13-A), como área com nível de proteção total.
 
-2 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen, referida na alínea b) do artigo 11.º, é classificada em função dos objectivos de gestão referidos no n.º 1 do artigo 9.º e dos seguintes objectivos específicos:
+2 - Constituem fundamentos para a classificação da Reserva Natural Marinha do Campo Hidrotermal Menez Gwen as características únicas dos seus habitats, a importância para a produtividade biológica, os valores geológicos e naturais em presença e a importância da área para espécies, habitats e ecossistemas protegidos.
 
-a) Contribuir para assegurar a biodiversidade, através da conservação dos habitats naturais da fauna selvagens num estado de conservação favorável;
+3 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen é classificada em função dos objetivos de gestão referidos no artigo 8.º e no n.º 3 do artigo 13.º tendo, ainda, por objetivo aumentar o conhecimento científico relacionado com os processos que regulam o funcionamento das fontes hidrotermais de grande profundidade.
 
-b) Aumentar o conhecimento científico relacionado com os processos que regulam o funcionamento das fontes hidrotermais de grande profundidade;
+4 - Para além do disposto no artigo 76.º, na Reserva Natural Marinha do Campo Hidrotermal Menez Gwen ficam proibidos os seguintes usos e atividades:
 
-c) Reduzir potenciais conflitos entre utilizadores da área marinha;
+a) A pesquisa e o aproveitamento de recursos que envolvam técnicas invasivas do fundo marinho e dos ecossistemas associados, incluindo energia geotérmica e atividades com fins biotecnológicos;
 
-d) Promover a educação ambiental através da promoção do conhecimento e dos valores naturais presentes, promovendo práticas para a sua conservação;
+b) A deposição de quaisquer materiais com impacte na paisagem submarina e no funcionamento dos ecossistemas bentónicos;
 
-e) Potenciar actividades económicas sustentáveis e amigas do ambiente de forma a potenciar os benefícios provenientes desta área, em particular para a economia e as instituições científicas dos Açores.
+c) A utilização de quaisquer armas, substâncias tóxicas ou poluentes, ou de explosivos que possam causar dano ou perturbação das espécies em presença;
 
-3 - Sem prejuízo do disposto no n.º 4, na Reserva Natural Marinha do Campo Hidrotermal Menez Gwen ficam interditos os actos e as actividades seguintes:
+d) A introdução de ruído no meio aéreo ou subaquático que possa causar perturbação nas populações de aves marinhas ou dos cetáceos;
 
-a) Todas as actividades de pesca, com excepção da pesca dirigida a espécies epipelágicas migratórias;
+e) A realização de quaisquer atividades que perturbem o equilíbrio natural.
 
-b) A exploração de recursos que envolva técnicas invasivas do fundo marinho e dos ecossistemas associados, incluindo a exploração mineral, de hidratos e de outros compostos ricos em energia, energia geotérmica e actividades com fins biotecnológicos;
+5 - Sem prejuízo do disposto no número anterior, na Reserva Natural Marinha do Campo Hidrotermal Menez Gwen aplica-se o disposto nos artigos 79.º e 80.º, ficando ainda condicionados, e sujeitos a autorização da Autoridade de Gestão da RAMPA, os seguintes usos e atividades:
 
-c) A instalação de estruturas para a produção de energia;
-
-d) A deposição de quaisquer materiais com impacte na paisagem submarina e no funcionamento dos ecossistemas bentónicos;
-
-e) A utilização de quaisquer armas, substâncias tóxicas ou poluentes, ou de explosivos que possam causar dano ou perturbação das espécies em presença;
-
-f) A introdução de ruído no meio aéreo ou subaquático que possa causar perturbação nas populações de aves marinhas ou cetáceos;
-
-g) A realização de quaisquer actividades que perturbem o equilíbrio natural.
-
-4 - Na Reserva Natural Marinha do Campo Hidrotermal Menez Gwen ficam condicionados e sujeitos a parecer prévio vinculativo do director do Parque Marinho dos Açores os actos e actividades seguintes:
-
-a) A investigação científica e monitorização ambiental, incluindo a captura de espécimes;
+a) A monitorização ambiental, incluindo a captura de espécimes;
 
 b) A recolha de amostras biológicas e geológicas;
 
-c) A visitação e as actividades de turismo de natureza;
+c) As filmagens para fins comerciais ou publicitários.
 
-d) Filmagens para fins comerciais ou publicitários;
+6 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen integra no seu âmbito:
 
-e) Instalação de cabos submarinos de comunicações e de transmissão de energia, condutas de gás, hidrocarbonetos ou outros;
+a) O sítio de importância comunitária Menez Gwen (código PTMAZ0001), conforme o anexo da Decisão de Execução (UE) 2023/240 da Comissão, de 26 de janeiro, que adota, em aplicação da Diretiva n.º 92/43/CEE, do Conselho, de 21 de maio, na sua redação atual, a décima atualização da lista dos sítios de importância comunitária da região biogeográfica Macaronésica;
 
-f) A prospecção de recursos minerais, biológicos ou energéticos que envolvam técnicas invasivas que possam colocar em risco os fundos marinhos e ecossistemas associados;
+b) A Área Marinha Protegida OSPAR Campo Hidrotermal Menez Gwen (O-PT-020006).
 
-g) Lançar âncoras.
+7 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen observa os objetivos e limites definidos para o sítio de importância comunitária Menez Gwen e os objetivos inerentes à classificação como Área Marinha Protegida OSPAR Campo Hidrotermal Menez Gwen.
 
-5 - Para garantir os objectivos de gestão mencionados na alínea a) do n.º 2, por portaria conjunta dos membros do Governo Regional com competência em matéria de ambiente, assuntos do mar e pescas podem ser definidas zonas de protecção integral ou outras normas organizativas aplicáveis no território da Reserva Natural Marinha do Campo Hidrotermal Menez Gwen, podendo incidir sobre os fundos submarinos ou sobre parte ou toda a coluna de água sobrejacente.
+8 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen tem os limites descritos e fixados no anexo i, pelo código PMA02, e representados na carta simplificada constante do anexo ii.
 
-6 - A Reserva Natural Marinha do Campo Hidrotermal Menez Gwen integra no seu âmbito os objectivos e limites territoriais definidos para o sítio de interesse comunitário Menez Gwen (código PTMAZ0001), conforme o anexo da Decisão da Comissão n.º 2009/1001/UE, de 22 de Dezembro, que adopta, em aplicação da Directiva n.º 92/43/CEE, do Conselho, a segunda lista actualizada dos sítios de importância comunitária da região biogeográfica macaronésica, e os objectivos resultantes da classificação como Área Marinha Protegida OSPAR Campo Hidrotermal Menez Gwen (O-PT-020006).
-
-7 - Os limites territoriais da Reserva Natural Marinha do Campo Hidrotermal Menez Gwen estão representados no anexo ii pela sigla PMA02.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30.
