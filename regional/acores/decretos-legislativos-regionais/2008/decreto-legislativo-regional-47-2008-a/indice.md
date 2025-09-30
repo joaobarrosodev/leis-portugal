@@ -96,6 +96,8 @@
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Limites do Parque Natural da Ilha de Santa Maria](anexo-i/anexo.md)
 
 [Anexo II — Cartas](anexo-ii/anexo.md)

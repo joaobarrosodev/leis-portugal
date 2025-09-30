@@ -41,3 +41,5 @@ f) A realização de eventos culturais e desportivos.
 6 - A Reserva Natural dos Ilhéus das Formigas integra no seu âmbito os objectivos e limites territoriais definidos para o Sítio de Importância Comunitária, doravante designado por SIC, Ilhéus das Formigas e Recife Dollabarat, e observa, cumulativamente com o regime definido pelo presente diploma, o regime estabelecido pelo Decreto Legislativo Regional n.º 20/2006/A, de 6 de Junho, que aprova o Plano Sectorial da Rede Natura 2000, da Região Autónoma dos Açores, alterado pelo Decreto Legislativo Regional n.º 7/2007/A, de 10 de Abril, adiante sempre designado por Plano Sectorial da Rede Natura 2000.
 
 7 - A Reserva Natural dos Ilhéus das Formigas integra no seu âmbito as zonas de reserva integral de captura de lapas definidas no n.º 2 do artigo 4.º do Decreto Regulamentar Regional n.º 14/93/A, de 31 de Julho.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30

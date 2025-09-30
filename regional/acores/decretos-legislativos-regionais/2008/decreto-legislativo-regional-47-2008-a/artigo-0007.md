@@ -2,7 +2,7 @@
 
 1 - Integram o Parque Natural com a categoria de reserva natural:
 
-a) A Reserva Natural dos Ilhéus das Formigas;
+a) (Revogado.)
 
 b) A Reserva Natural do Ilhéu da Vila.
 
@@ -23,3 +23,5 @@ f) Garantir a compatibilização do primado da conservação do património natu
 g) Adoptar medidas que assegurem a protecção das comunidades e dos habitats marinhos;
 
 h) Definição de limites e condicionamentos ao livre acesso público.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto Legislativo Regional n.º 14/2024/A - Diário da República n.º 249/2024, Série I de 2024-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128), em vigor a partir de 2025-09-30
