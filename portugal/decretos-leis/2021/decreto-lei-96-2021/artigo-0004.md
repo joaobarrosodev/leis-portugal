@@ -12,4 +12,8 @@ i) Seja objetivamente inapta a integrar obras de arte, nomeadamente obras de con
 
 ii) Em razão da sua localização, nomeadamente por se localizar no subsolo, determine a insuscetibilidade de fruição pelo público de obras de arte.
 
+c) A procedimentos de formação de contratos destinados à promoção de habitação pública ou de custos controlados.
+
 3 - Sem prejuízo do disposto no n.º 1, a entidade adjudicante que assim o determine pode aplicar o regime previsto no presente decreto-lei a contratos de valor inferior ao aí estabelecido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 110/2025 - Diário da República n.º 185/2025, Série I de 2025-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2025-936526997), em vigor a partir de 2025-09-30
