@@ -36,7 +36,9 @@ e) A produção de moeda metálica corrente e de coleção;
 
 f) A autenticação de artigos com metais preciosos;
 
-g) Gerir o DIGESTO - Sistema Integrado de Tratamento da Informação Jurídica, assegurando o tratamento da informação legislativa e jurídica de base, e administrar a PCMLEX - Base de Dados Central de Informação Legislativa do DIGESTO.
+g) Gerir o DIGESTO - Sistema Integrado de Tratamento da Informação Jurídica, assegurando o tratamento da informação legislativa e jurídica de base, e administrar a PCMLEX - Base de Dados Central de Informação Legislativa do DIGESTO;
+
+h) Administrar os serviços gráficos de produção, edição e distribuição de instrumentos de avaliação externa e de outros documentos e materiais pedagógicos e didáticos de suporte ao processo educativo, em estreita articulação com o organismo competente do Ministério da Educação, Ciência e Inovação.
 
 3 - A INCM pode ainda exercer quaisquer atividades que sejam complementares, subsidiárias ou acessórias das referidas nos números anteriores.
 
@@ -45,5 +47,9 @@ g) Gerir o DIGESTO - Sistema Integrado de Tratamento da Informação Jurídica, 
 5 - A INCM pode representar Portugal junto das instituições comunitárias ou em outras organizações ou instâncias internacionais nas áreas que integram o seu objeto social.
 
 6 - A superintendência sobre a atividade da INCM relacionada com a edição do Diário da República cabe ao Primeiro-Ministro, com faculdade de delegação.
+
+7 - A superintendência sobre a atividade da INCM, S. A., a que se refere a alínea h) do n.º 2 cabe ao membro do Governo responsável pela área da educação.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 102/2025 - Diário da República n.º 172/2025, Série I de 2025-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2025-934454753), em vigor a partir de 2025-10-01
 
 > Alterado pelo/a Artigo 148.º do/a [Decreto-Lei n.º 10/2023 - Diário da República n.º 28/2023, Série I de 2023-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), em vigor a partir de 2023-02-09, produz efeitos a partir de 2023-01-01
