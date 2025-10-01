@@ -7,3 +7,5 @@
 3 - A participação efetiva em reuniões plenárias ou em comissões especializadas confere aos membros do CNIPES o direito a senhas de presença de montante a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do ensino superior.
 
 4 - A perceção da gratificação a que se refere o número anterior é compatível com o exercício de funções docentes ou de investigação em regime de dedicação exclusiva.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 109/2025 - Diário da República n.º 185/2025, Série I de 2025-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2025-936526996), em vigor a partir de 2025-10-01
