@@ -14,7 +14,7 @@ d) Prestar apoio técnico estatístico em matéria de definição e estruturaç�
 
 e) Elaborar, difundir e apoiar a criação de instrumentos estatísticos de planeamento e de avaliação das políticas e programas das áreas governativas da ciência, tecnologia e ensino superior e educação, procedendo ao respetivo acompanhamento e avaliação;
 
-f) Desenvolver e coordenar estudos sobre os sistemas educativo, científico e tecnológico;
+f) (Revogada.)
 
 g) (Revogada.)
 
@@ -30,10 +30,16 @@ m) (Revogada.)
 
 n) (Revogada.)
 
-o) Garantir, a nível nacional, a inquirição e observação dos instrumentos dos sistemas educativo, científico e tecnológico, definidos nos quadros europeu e na Organização para a Cooperação e o Desenvolvimento Económico (OCDE);
+o) (Revogada.)
 
 p) Assegurar a articulação com estruturas congéneres, a nível nacional e internacional, tendo em vista a harmonização estatística e a intercomunicabilidade de dados, sem prejuízo das atribuições próprias do Ministério dos Negócios Estrangeiros;
 
-q) Assegurar o desempenho das actividades da Unidade Portuguesa da Rede Eurydice.
+q) (Revogada.)
+
+r) Desenvolver análises descritivas de indicadores estatísticos no âmbito dos sistemas educativo,
+
+científico e tecnológico.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 101/2025 - Diário da República n.º 172/2025, Série I de 2025-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2025-934454752), em vigor a partir de 2025-10-01
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
