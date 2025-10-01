@@ -1,12 +1,12 @@
 ###### Artigo 2.º — Missão e atribuições
 
-1 - A DGE tem por missão assegurar a concretização das políticas relativas à componente pedagógica e didáctica da educação pré-escolar, dos ensinos básico e secundário e da educação extra-escolar, prestando apoio técnico à sua formulação e acompanhando e avaliando a sua concretização, coordenar a planificação das diversas provas e exames, conceber, organizar e executar as medidas de prevenção do risco, segurança e controlo da violência nas escolas.
+1 - A DGE tem por missão assegurar a concretização das políticas relativas à componente pedagógica e didática da educação pré-escolar, dos ensinos básico e secundário e da educação extraescolar, prestando apoio técnico à sua formulação e acompanhando e avaliando a sua concretização, bem como coordenar a planificação das diversas provas e exames.
 
 2 - A DGE prossegue as seguintes atribuições:
 
 a) Desenvolver os currículos e os programas das disciplinas, as orientações relativas às áreas curriculares não disciplinares, bem como propor a respectiva revisão em coerência com os objectivos do sistema educativo;
 
-b) Desenvolver o estudo sobre a organização pedagógica das escolas, propondo medidas de reorganização;
+b) [Revogada];
 
 c) Coordenar a planificação das provas de aferição, das provas finais, dos exames nacionais, dos exames a nível de escola equivalentes aos nacionais, e dos exames de equivalência à frequência dos 2.º e 3.º ciclos do ensino básico e do ensino secundário;
 
@@ -28,6 +28,10 @@ l) Identificar as necessidades de material didáctico, incluindo manuais escolar
 
 m) Contribuir para o planeamento das necessidades de formação inicial, contínua e especializada do pessoal docente, em articulação com a Direcção-Geral de Estatísticas da Educação e Ciência e a Direcção-Geral da Administração Escolar;
 
-n) Promover, coordenar e acompanhar a prevenção e intervenção na área da segurança escolar e assegurar a actividade de vigilância no espaço escolar, garantindo a necessária articulação com o Programa Escola Segura e, quando necessário, com o Observatório da Segurança, promovendo a formação de pessoal docente e não docente na área da segurança escolar;
+n) [Revogada];
 
 o) Assegurar na sua área de actuação as relações internacionais, sem prejuízo da coordenação exercida pela SG e das atribuições próprias do Ministério dos Negócios Estrangeiros, bem como promover a cooperação internacional.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 105/2025 - Diário da República n.º 176/2025, Série I de 2025-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2025-935098429), em vigor a partir de 2025-10-01
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 266-F/2012 - Diário da República n.º 252/2012, 3º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-f-2012-632418), produz efeitos a partir de 2012-12-31
