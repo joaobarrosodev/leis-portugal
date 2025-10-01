@@ -29,3 +29,5 @@ l) Elaborar o relatório anual das actividades da EMEIC, submetendo-o à aprova�
 2. Servirá de secretário, sem direito a voto, um funcionário da secretaria da Editorial.
 
 3. As actas das reuniões, lavradas sob a responsabilidade do secretário, serão passadas a livro próprio com termos de abertura e encerramento, assinadas pelo presidente, que rubricará todas as folhas devidamente numeradas.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 102/2025 - Diário da República n.º 172/2025, Série I de 2025-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2025-934454753), em vigor a partir de 2025-10-01
