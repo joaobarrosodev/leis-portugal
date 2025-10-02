@@ -10,9 +10,9 @@
 
 [Artigo 2.º — Presidência do Governo](artigo-0002.md)
 
-[Artigo 3.º — Secretaria Regional de Educação, Ciência e Tecnologia](artigo-0003.md)
+[Artigo 3.º — Secretaria Regional de Turismo, Ambiente e Cultura](artigo-0003.md)
 
-[Artigo 4.º — Secretaria Regional de Turismo, Ambiente e Cultura](artigo-0004.md)
+[Artigo 4.º — Secretaria Regional de Educação, Ciência e Tecnologia](artigo-0004.md)
 
 [Artigo 5.º — Secretaria Regional de Economia](artigo-0005.md)
 
@@ -51,3 +51,5 @@
 [Artigo 20.º — Produção de efeitos](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)

@@ -1,43 +1,35 @@
-###### Artigo 4.º — Secretaria Regional de Turismo, Ambiente e Cultura
+###### Artigo 4.º — Secretaria Regional de Educação, Ciência e Tecnologia
 
-1 - À Secretaria Regional de Turismo, Ambiente e Cultura são cometidas as atribuições referentes aos setores seguintes:
+1 - À Secretaria Regional de Educação, Ciência e Tecnologia são cometidas as atribuições referentes aos setores seguintes:
 
-a) Turismo;
+a) Educação;
 
-b) Cultura;
+b) Educação especial;
 
-c) Aeroportos e transportes aéreos;
+c) Formação profissional;
 
-d) Mobilidade aérea.
+d) Desporto;
 
-e) Mar e economia azul;
+e) Ciência, investigação e tecnologia;
 
-f) Ambiente;
+f) Administração da justiça;
 
-g) Ação climática;
+g) Relações com a Universidade da Madeira e demais entidades de formação superior;
 
-h) Recursos hídricos;
+h) Comunicação social.
 
-i) Litoral;
+2 - No âmbito das atribuições referidas no número anterior, funcionam sob a tutela e superintendência da Secretaria Regional de Educação, Ciência e Tecnologia os seguintes serviços da administração indireta da Região Autónoma da Madeira:
 
-j) Resíduos e economia circular;
+a) Instituto para a Qualificação, IP-RAM;
 
-k) Ordenamento do território;
+b) Conservatório - Escola das Artes da Madeira - Eng.º Luiz Peter Clode;
 
-l) Urbanismo;
+c) Escola de Hotelaria e Turismo da Madeira (EHTM).
 
-m) Informação geográfica, cartográfica e cadastral;
+3 - A Secretaria Regional de Educação, Ciência e Tecnologia exerce a tutela sobre a ARDITI - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação.
 
-n) Paisagem;
+4 - Na dependência da Secretaria Regional de Educação, Ciência e Tecnologia funciona a estrutura de missão da Unidade de Implementação da Estratégia Regional de Especialização Inteligente (EREI) da Região Autónoma da Madeira (RAM).
 
-o) Conservação da natureza, geo e biodiversidade;
+5 - Compete ainda à Secretaria Regional de Educação, Ciência e Tecnologia suportar os encargos relativos às iniciativas das instituições de defesa e militares.
 
-p) Florestas;
-
-q) Áreas protegidas.
-
-2 - No âmbito das atribuições referidas no número anterior, funciona sob a tutela e superintendência da Secretaria Regional de Turismo, Ambiente e Cultura o Instituto das Florestas e Conservação da Natureza, IP-RAM, serviço da administração indireta da Região Autónoma da Madeira.
-
-3 - A Secretaria Regional de Turismo, Ambiente e Cultura exerce a tutela sobre a Associação de Promoção da Madeira.
-
-4 - Na dependência da Secretaria Regional de Turismo, Ambiente e Cultura funciona ainda a estrutura de missão do Observatório do Transporte Aéreo da Região Autónoma da Madeira, OTA-RAM.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 15/2025/M - Diário da República n.º 189/2025, Série I de 2025-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2025-937443531), em vigor a partir de 2025-10-02, produz efeitos a partir de 2025-09-15
