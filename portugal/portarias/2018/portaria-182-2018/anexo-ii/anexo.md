@@ -2,19 +2,21 @@
 
 Tabela de retribuições mínimas mensais
 
-| Níveis | Profissões e categorias profissionais | Remuneraçãomínima mensal |
+| Níveis | Profissões e categorias profissionais | Retribuições mínimas mensais |
 | --- | --- | --- |
-| I | Diretor de serviçosSecretário-geral | 1 297,00 € |
-| II | Analista de informáticaChefe de serviçosContabilista certificadoInspetor administrativo | 1 258,00 € |
-| III | Programador de informáticaTesoureiroTécnico de apoio jurídico IIITécnico de computador IIITécnico de contabilidade IIITécnico de estatística IIITécnico de recursos humanos III | 1 177,00 € |
-| IV | Técnico de apoio jurídico IITécnico de computador IITécnico de contabilidade IITécnico de estatística IITécnico de recursos humanos II | 1 084,00 € |
-| V | Chefe de secçãoTécnico de apoio jurídico ITécnico de computador ITécnico de contabilidade ITécnico de estatística ITécnico de recursos humanos IVigilante de 1.ª | 1 003,00 € |
-| VI | Analista de funçõesCorrespondente em línguas estrangeirasDocumentalistaPlaneador de Informática de 1.ªTécnico administrativoTécnico de secretariadoTradutorVigilante de 2.ª | 944,00 € |
-| VII | Assistente administrativo de 1.ªCaixaOperador de computador de 1.ªOperador de máquinas auxiliares de 1.ªPlaneador de informática de 2.ª | 851,00 € |
-| VIII | Assistente administrativo de 2.ªAssistente de consultório de 1.ªCobrador de 1.ªControlador de informática de 1.ªOperador de computador de 2.ªOperador de máquinas auxiliares de 2.ªRececionista de 1.ª | 840,00 € |
-| IX | Assistente administrativo de 3.ªAssistente de consultório de 2.ªCobrador de 2.ªChefe de trabalhadores auxiliaresControlador de informática de 2.ªOperador de tratamento de texto de 1.ªRececionista de 2.ªTelefonista de 1.ª | 834,00 € |
-| X | Assistente administrativo de 3.ª (até um ano)Contínuo de 1.ªOperador de tratamento de texto de 2.ªPorteiro de 1.ªRececionista de 2.ª (até 4 meses)Telefonista de 2.ª | 828,00 € |
-| XI | Contínuo de 2.ªPorteiro de 2.ªTrabalhador de limpeza | 820,00 € |
+| I | Diretor de serviçosSecretário-geral | 1376,00 € |
+| II | Analista de informáticaChefe de serviçosContabilista certificadoInspetor administrativo | 1335,00 € |
+| III | Programador de informáticaTesoureiroTécnico de apoio jurídico IIITécnico de computador IIITécnico de contabilidade IIITécnico de estatística IIITécnico de recursos humanos III | 1249,00 € |
+| IV | Técnico de apoio jurídico IITécnico de computador IITécnico de contabilidade IITécnico de estatística IITécnico de recursos humanos II | 1150,00 € |
+| V | Chefe de secçãoTécnico de apoio jurídico ITécnico de computador ITécnico de contabilidade ITécnico de estatística ITécnico de recursos humanos IVigilante de 1.ª | 1064,00 € |
+| VI | Analista de funçõesCorrespondente em línguas estrangeirasDocumentalistaPlaneador de Informática de 1.ªTécnico administrativoTécnico de secretariadoTradutorVigilante de 2.ª | 1002,00 € |
+| VII | Assistente administrativo de 1.ªCaixaOperador de computador de 1.ªOperador de máquinas auxiliares de 1.ªPlaneador de informática de 2.ª | 903,00 € |
+| VIII | Assistente administrativo de 2.ªAssistente de consultório de 1.ªCobrador de 1.ªControlador de informática de 1.ªOperador de computador de 2.ªOperador de máquinas auxiliares de 2.ªRececionista de 1.ª | 891,00 € |
+| IX | Assistente administrativo de 3.ªAssistente de consultório de 2.ªCobrador de 2.ªChefe de trabalhadores auxiliaresControlador de informática de 2.ªOperador de tratamento de texto de 1.ªRececionista de 2.ªTelefonista de 1.ª | 885,00 € |
+| X | Assistente administrativo de 3.ª (até um ano)Contínuo de 1.ªOperador de tratamento de texto de 2.ªPorteiro de 1.ªRececionista de 2.ª (até 4 meses)Telefonista de 2.ª | 879,00 € |
+| XI | Contínuo de 2.ªPorteiro de 2.ªTrabalhador de limpeza | 870,00 € |
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 321/2025/1 - Diário da República n.º 187/2025, Série I de 2025-09-29](https://diariodarepublica.pt/dr/detalhe/portaria/321-2025-936963773), em vigor a partir de 2025-10-04, produz efeitos a partir de 2025-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 128/2024/1 - Diário da República n.º 65/2024, Série I de 2024-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/128-2024-858576212), em vigor a partir de 2024-04-07, produz efeitos a partir de 2024-03-01
 
