@@ -8,7 +8,7 @@ b) Cópia dos relatórios dos exames e dos tratamentos realizados.
 
 2 - As unidades com internamento devem conservar durante um mínimo de cinco anos, salvo se prazo mais longo resultar da lei, os seguintes documentos:
 
-a) Os relatórios de classificação de sala limpa referentes às salas de operações, unidade de cuidados intensivos (UCI), unidade de cuidados pós anestésicos (UCPA), salas de recuperação (recobro) e zonas limpas (URDMUM), devem ser realizados de acordo com o previsto nas Normas ISO 14644-1 e ISO 14644-2;
+a) Os relatórios de classificação de sala limpa referentes às salas de operações, unidade de cuidados intensivos (UCI), unidade de cuidados pós-anestésicos (UCPA), salas de recuperação (recobro - quando integrada no bloco operatório) e zonas limpas (URDMUM) devem ser realizados de acordo com o previsto nas normas ISO 14644-1 e ISO 14644-2 ou ao abrigo de normativo que as venha a substituir;
 
 b) Dados referentes ao controlo da qualidade;
 
@@ -65,3 +65,5 @@ n) Plano de prevenção e controlo ou programa de manutenção e limpeza, bem co
 o) Cópia do contrato do programa de desfibrilhação automática externa (DAE) e dos registos de formação;
 
 p) Autorização para aquisição direta de medicamentos, emitida pelo INFARMED, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 327/2025/1 - Diário da República n.º 192/2025, Série I de 2025-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/327-2025-938108822), em vigor a partir de 2025-10-07
