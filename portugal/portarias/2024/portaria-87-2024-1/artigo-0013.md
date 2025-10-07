@@ -1,10 +1,10 @@
 ###### Artigo 13.º — Direção clínica
 
-1 - Os laboratórios de anatomia patológica são tecnicamente dirigidos por um diretor clínico da respetiva especialidade.
+1 - Os laboratórios de anatomia patológica são tecnicamente dirigidos por um diretor clínico, médico com especialidade de anatomia patológica.
 
-2 - Sempre que a unidade se encontre integrada num estabelecimento de saúde onde sejam desenvolvidas outras tipologias de atividade, o estabelecimento é dirigido por um diretor clínico, com responsabilidade clínica transversal a todas elas.
+2 - Sempre que a unidade se encontre integrada num estabelecimento de saúde onde sejam desenvolvidas outras tipologias de atividade o estabelecimento é dirigido por um diretor clínico, sendo a responsabilidade técnica do laboratório de anatomia patológica assumida por um diretor de serviço, médico da respetiva especialidade.
 
-3 - Cada valência deve dispor ainda de um diretor de serviço, médico especialista da especialidade a que a valência se refira.
+3 - [Revogado.]
 
 4 - A atividade dos laboratórios de anatomia patológica implica a presença física do diretor clínico ou, no caso previsto no número anterior, do diretor de serviço por forma a garantir a supervisão da atividade realizada, devendo ser substituído, nos seus impedimentos e ausências, por um profissional qualificado com formação equivalente.
 
@@ -29,3 +29,5 @@ f) Colaborar na definição das normas referentes à proteção da saúde e à s
 g) Garantir a idoneidade e a qualificação técnica dos profissionais adequadas para o desempenho da atividade;
 
 h) Aprovar o procedimento de emergência médica e assegurar a sua divulgação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2025/1 - Diário da República n.º 192/2025, Série I de 2025-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/325-2025-938108820), em vigor a partir de 2025-10-07
