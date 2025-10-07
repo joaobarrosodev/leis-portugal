@@ -58,9 +58,9 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Consulta externa](anexo-i/anexo.md)
+[Anexo I — Consulta externa (se existir)](anexo-i/anexo.md)
 
-[Anexo II — Serviço de Atendimento Permanente (se existir)](anexo-ii/anexo.md)
+[Anexo II — Serviço de atendimento permanente (se existir)](anexo-ii/anexo.md)
 
 [Anexo III — Bloco operatório](anexo-iii/anexo.md)
 
