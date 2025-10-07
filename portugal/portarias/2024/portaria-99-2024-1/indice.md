@@ -62,8 +62,8 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — (a que se refere o artigo 18.º)](anexo-i/anexo.md)
+[Anexo I — Clínicas ou consultórios dentários](anexo-i/anexo.md)
 
-[Anexo II — (a que se refere o artigo 18.º)](anexo-ii/anexo.md)
+[Anexo II — Equipamento sanitário (*)](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere o artigo 18.º)](anexo-iii/anexo.md)
+[Anexo III — Equipamento médico e equipamento geral](anexo-iii/anexo.md)
