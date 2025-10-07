@@ -1,10 +1,10 @@
 ###### Artigo 13.º — Direção Clínica
 
-1 - As unidades de radiologia são clinicamente dirigidas por um diretor clínico.
+1 - As unidades de radiologia são clinicamente dirigidas por um diretor clínico, médico com especialidade de radiologia.
 
-2 - Sempre que a unidade se encontre integrada num estabelecimento de saúde onde sejam desenvolvidas outras tipologias de atividade, o estabelecimento é dirigido por um Diretor Clínico com responsabilidade clínica transversal a todas elas.
+2 - Sempre que a unidade se encontre integrada num estabelecimento de saúde onde sejam desenvolvidas outras tipologias de atividade, o estabelecimento é dirigido por um diretor clínico, sendo a responsabilidade técnica da unidade de radiologia assumida por um diretor de serviço, médico da respetiva especialidade.
 
-3 - Cada tipologia deve dispor de um diretor de serviço, médico especialista da especialidade a que a valência se refira.
+3 - [Revogado.]
 
 4 - Em caso de impedimento ou cessação permanente de funções do diretor clínico ou, no caso previsto no número anterior, do diretor de serviço, deve ser promovida a sua substituição por um profissional qualificado com formação equivalente no prazo máximo de 30 dias, com comunicação da substituição à entidade competente.
 
@@ -27,3 +27,5 @@ g) Garantir a idoneidade e a qualificação técnica dos profissionais adequadas
 h) Aprovar o relatório anual da avaliação dos exames e cuidados prestados na unidade de saúde;
 
 i) Aprovar o procedimento de emergência médica e assegurar a sua divulgação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2025/1 - Diário da República n.º 192/2025, Série I de 2025-10-06](https://diariodarepublica.pt/dr/detalhe/portaria/332-2025-938108827), em vigor a partir de 2025-10-07
