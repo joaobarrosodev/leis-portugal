@@ -4,13 +4,13 @@
 
 a) Contratos de trabalho que reúnam os seguintes requisitos:
 
-i) Tenham início entre 1 de janeiro de 2019 e a data de fim da vigência do Programa Regressar;
+i) Tenham início entre 1 de janeiro de 2019 e 31 de dezembro de 2025;
 
 ii) Garantam a observância do previsto em termos de retribuição mínima mensal garantida e, quando aplicável, do respetivo instrumento de regulamentação coletiva de trabalho, nomeadamente na determinação da remuneração prevista no contrato de trabalho, bem como das restantes condições laborais exigíveis por lei;
 
 iii) Sejam celebrados a tempo completo ou parcial;
 
-b) Criação de empresas ou do próprio emprego em Portugal continental, com início entre 1 de janeiro de 2019 e a data de fim de vigência do Programa Regressar, e que se enquadre numa das seguintes formas:
+b) Criação de empresas ou do próprio emprego em Portugal continental, com início entre 1 de janeiro de 2019 e 31 de dezembro de 2025, e que se enquadre numa das seguintes formas:
 
 i) Desenvolvimento de atividade como trabalhador independente, com rendimentos comerciais ou profissionais;
 
@@ -43,6 +43,8 @@ c) Contratos de trabalho a termo resolutivo incerto com duração previsível ig
 8 - Nas situações previstas nas subalíneas ii), iii) e iv) da alínea b) do n.º 1, o destinatário deve possuir mais de 50 % do capital social e dos direitos de voto, nos casos aplicáveis.
 
 9 - Para efeitos do disposto na subalínea iv) da alínea b) do n.º 1, a empresa transmitente ou cedente do estabelecimento e a empresa cujo capital social é adquirido não podem ser detidas em 25 % ou mais por cônjuge, unido de facto ou familiar do destinatário até ao 2.º grau da linha reta ou colateral, nem detidas em 25 % ou mais por outra empresa na qual os mesmos detenham 25 % ou mais do respetivo capital.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 333/2025/1 - Diário da República n.º 193/2025, Série I de 2025-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/333-2025-938398658), em vigor a partir de 2025-10-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 114/2023 - Diário da República n.º 84/2023, Série I de 2023-05-02](https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684), em vigor a partir de 2023-05-03
 

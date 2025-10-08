@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Regime de acesso
 
-1 - O período de candidatura é definido por deliberação do Conselho Diretivo do IEFP, I. P., e divulgado no seu portal eletrónico, sendo aprovadas candidaturas até ao limite da dotação orçamental fixada.
+1 - O período de candidatura tem início 15 dias úteis após a publicação da presente portaria e termina em 31 de março de 2026, sendo as candidaturas aprovadas até ao limite da dotação orçamental fixada.
 
 2 - A candidatura aos apoios previstos na presente medida deve ser efetuada no portal eletrónico do IEFP, I. P.
 
@@ -29,6 +29,8 @@ c) (Revogada.)
 d) Comprovativos das despesas efetuadas com o reconhecimento de qualificações, até ao 12.º mês após a data de início do contrato de trabalho ou da data de aprovação da candidatura, para as situações de trabalho por conta própria.
 
 6 - A falta de envio dos documentos previstos no número anterior, bem como o seu envio fora de prazo, salvo apresentação de motivo justificativo que seja aceite, determina a caducidade da decisão de aprovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 333/2025/1 - Diário da República n.º 193/2025, Série I de 2025-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/333-2025-938398658), em vigor a partir de 2025-10-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 114/2023 - Diário da República n.º 84/2023, Série I de 2023-05-02](https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684), em vigor a partir de 2023-05-03
 
