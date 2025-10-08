@@ -4,7 +4,7 @@
 
 a) No continente: Viana do Castelo, Matosinhos, Figueira da Foz, Peniche, Sesimbra, Sines e Olhão;
 
-b) Na Região Autónoma da Madeira: Funchal e Caniçal;
+b) Na Região Autónoma da Madeira: Funchal, Caniçal, Porto Santo, Porto Moniz e Paul do Mar;
 
 c) Na Região Autónoma dos Açores:
 
@@ -33,5 +33,7 @@ a) No Continente: Aveiro;
 b) Na Região Autónoma da Madeira: Funchal e Caniçal;
 
 c) Na Região Autónoma dos Açores: Horta.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 337/2025/1 - Diário da República n.º 193/2025, Série I de 2025-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/337-2025-938398662), em vigor a partir de 2025-10-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 139/2023 - Diário da República n.º 101/2023, Série I de 2023-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/139-2023-213498833), em vigor a partir de 2023-05-26

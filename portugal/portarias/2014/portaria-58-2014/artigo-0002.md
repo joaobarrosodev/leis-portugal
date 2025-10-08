@@ -4,7 +4,7 @@ Os portos designados para a descarga de qualquer mistura de produtos da pesca co
 
 a) No Continente: Viana do Castelo, Póvoa do Varzim, Matosinhos, Aveiro, Figueira da Foz, Nazaré, Peniche, Sesimbra, Setúbal, Sines, Sagres, Portimão, Olhão e Vila Real de Santo António;
 
-b) Na Região Autónoma da Madeira: Funchal, Caniçal, Porto Moniz e Porto Santo;
+b) Na Região Autónoma da Madeira: Funchal, Caniçal, Porto Moniz, Paul do Mar e Porto Santo;
 
 c) Na Região Autónoma dos Açores:
 
@@ -25,3 +25,5 @@ vii) Ilha Terceira: Praia da Vitória, Porto de Pipas, São Mateus, Biscoitos, P
 viii) Ilha de São Miguel: Ponta Delgada, Rabo de Peixe, Lagoa, Vila Franca do Campo, Água de Pau, Ribeira Quente, Mosteiros, Porto Formoso e Maia;
 
 ix) Ilha de Santa Maria: Vila do Porto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 337/2025/1 - Diário da República n.º 193/2025, Série I de 2025-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/337-2025-938398662), em vigor a partir de 2025-10-08
