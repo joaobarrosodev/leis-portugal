@@ -42,7 +42,7 @@ d) Respeitem a operações que não estejam diretamente relacionadas com o consu
 
 6 - As operações que contemplem a criação ou expansão de reservatórios são elegíveis se não existir impacto ambiental significativo, baseado em análise efetuada ou aprovada pela autoridade competente.
 
-7 - As condições previstas nas alíneas a), b), c), d), g) e h) do n.º 1 e no n.º 3 e n.º 7 devem encontrar-se cumpridas à data de submissão da candidatura.
+7 - As condições previstas nas alíneas a), b), c), d), g) e h) do n.º 1, no n.º 3 e no n.º 6 devem encontrar-se cumpridas à data de submissão da candidatura.
 
 8 - As condições previstas nas alíneas e) e f) do n.º 1 e no n.º 4 podem ser aferidas até ao momento da apresentação do último pedido de pagamento.
 
@@ -51,3 +51,5 @@ d) Respeitem a operações que não estejam diretamente relacionadas com o consu
 10 - Às operações exclusivamente relativas a elaboração de estudos e projetos de infraestruturas de hidráulica agrícola ou a obras de defesa contra cheias e conservação do solo são apenas aplicáveis os critérios do n.º 1, com as necessárias adaptações.
 
 11 - Para efeitos de aplicação do previsto na alínea b) do n.º 1 do presente artigo, no aviso para apresentação de candidaturas, pode ser determinada percentagem superior à definida na alínea n) do artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 356/2025/1 - Diário da República n.º 196/2025, Série I de 2025-10-10](https://diariodarepublica.pt/dr/detalhe/portaria/356-2025-939048260), em vigor a partir de 2025-10-11, produz efeitos a partir de 2025-07-15

@@ -74,11 +74,11 @@ Limites às elegibilidades
 
 1 - Excetuando as operações cujo anúncio vise candidaturas para objetivos específicos, o somatório das despesas consideradas elegíveis em trabalhos complementares deve ser inferior ao somatório das despesas consideradas elegíveis em obras de infraestruturas de hidráulica agrícola;
 
-2 - O somatório das despesas consideradas elegíveis nas alíneas h), i) e j) do ponto 3 das despesas elegíveis estão limitadas até 5 % da despesa elegível considerada na execução das obras em infraestruturas de hidráulica agrícola;
+2 - O somatório das despesas consideradas elegíveis nas alíneas h), i) e j) do ponto 4 das despesas elegíveis, estão limitadas até 5 % da despesa elegível considerada na execução das obras em infraestruturas de hidráulica agrícola;
 
-3 - As despesas consideradas elegíveis na alínea k) do ponto 3 das despesas elegíveis estão limitadas até 10 % da despesa elegível considerada na execução das obras em infraestruturas de hidráulica agrícola;
+3 - As despesas consideradas elegíveis na alínea k) do ponto 4 das despesas elegíveis estão limitadas até 10 % da despesa elegível considerada na execução das obras em infraestruturas de hidráulica agrícola;
 
-4 - A elegibilidade temporal das despesas previstas na alínea o) do ponto 3 das despesas elegíveis está limitada até 12 meses após o auto de receção provisória da obra a que digam respeito.
+4 - A elegibilidade temporal das despesas previstas na alínea o) do ponto 4 das despesas elegíveis está limitada até 12 meses após o auto de receção provisória da obra a que digam respeito.
 
 Despesas não elegíveis
 
@@ -91,3 +91,7 @@ Despesas não elegíveis
 4 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública;
 
 5 - Despesas relativas a custos administrativos ligados a registos ou outros atos similares resultantes da aplicação da legislação nacional, nomeadamente os custos com a publicação de anúncios de procedimento no Diário da República.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 356/2025/1 - Diário da República n.º 196/2025, Série I de 2025-10-10](https://diariodarepublica.pt/dr/detalhe/portaria/356-2025-939048260), em vigor a partir de 2025-10-11, produz efeitos a partir de 2025-07-15
+
+> Retificado pelo/a [Declaração de Retificação n.º 35/2025/1 - Diário da República n.º 145/2025, Série I de 2025-07-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-2025-927098652), produz efeitos a partir de 2025-07-15

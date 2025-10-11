@@ -12,6 +12,8 @@
 
 6 - Antes de ser adotada a decisão final, os candidatos são ouvidos, nos termos do Código de Procedimento Administrativo, designadamente quanto à eventual intenção de indeferimento total ou parcial e respetivos fundamentos.
 
-7 - Ouvidos os candidatos, em sede de audiência prévia, o projeto de decisão do presidente da Comissão Diretiva da Autoridade de Gestão do PEPAC no Continente, após audição da comissão de gestão, é submetido a homologação do membro do governo responsável pela área da agricultura, a proferir no prazo máximo de 60 dias úteis contados a partir da data-limite para apresentação das candidaturas.
+7 - Ouvidos os candidatos, em sede de audiência prévia, o projeto de decisão do presidente da Comissão Diretiva da Autoridade de Gestão do PEPAC no Continente, após audição da comissão de gestão, é submetido a homologação do membro do governo responsável pela área da agricultura.
 
 8 - A decisão homologada nos termos do número anterior é notificada aos candidatos pela autoridade de gestão do PEPAC no Continente, no prazo máximo de cinco dias úteis a contar da data da homologação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 356/2025/1 - Diário da República n.º 196/2025, Série I de 2025-10-10](https://diariodarepublica.pt/dr/detalhe/portaria/356-2025-939048260), em vigor a partir de 2025-10-11, produz efeitos a partir de 2025-07-15

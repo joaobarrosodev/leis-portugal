@@ -16,8 +16,10 @@ a) Possuírem registo e declaração do beneficiário efetivo devidamente atuali
 
 b) Não terem sido condenados em processo-crime por factos que envolvam disponibilidades financeiras no âmbito dos Fundos Europeus.
 
-3 - As condições previstas nas alíneas a), c), d), e e) do n.º 1 e no número anterior devem encontrar-se cumpridas à data de submissão da candidatura.
+3 - As condições previstas nas alíneas a), c), e d) do n.º 1 e a) e b) do número anterior devem encontrar-se cumpridas à data de submissão da candidatura.
 
 4 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento.
 
 5 - No caso de candidaturas em parceria, todos os parceiros devem reunir as condições estabelecidas no n.º 1 e no n.º 2, bem como apresentar o respetivo contrato de parceria.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 356/2025/1 - Diário da República n.º 196/2025, Série I de 2025-10-10](https://diariodarepublica.pt/dr/detalhe/portaria/356-2025-939048260), em vigor a partir de 2025-10-11, produz efeitos a partir de 2025-07-15
