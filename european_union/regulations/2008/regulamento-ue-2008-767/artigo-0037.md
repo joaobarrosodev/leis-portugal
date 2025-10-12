@@ -16,7 +16,7 @@ d) O período de conservação dos dados;
 
 e) O carácter obrigatório da recolha de dados para a análise do pedido;
 
-e-A) O facto de os dados pessoais armazenados no VIS poderem ser transferidos para um país terceiro ou uma organização internacional, nos termos do artigo 31.º do presente regulamento, e para os Estados-Membros, nos termos da Decisão (UE) 2017/1908 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4da3989f-b723-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0012));
+e-A) O facto de os dados pessoais armazenados no VIS poderem ser transferidos para um país terceiro ou uma organização internacional, nos termos do artigo 31.º do presente regulamento, e para os Estados-Membros, nos termos da Decisão (UE) 2017/1908 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/c3c19ad5-aea4-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0012));
 
 f) A existência do direito de solicitar acesso aos dados que lhes digam respeito, do direito de solicitar que os dados inexatos que lhes digam respeito sejam retificados e que os dados pessoais incompletos que lhes digam respeito sejam completados, que os dados pessoais que lhes digam respeito e que tenham sido objeto de tratamento ilícito sejam apagados ou que o seu tratamento seja limitado, bem como do direito a serem informados sobre os procedimentos relativos ao exercício de tais direitos, incluindo os contactos das autoridades de controlo, ou da Autoridade Europeia para a Proteção de Dados, se for caso disso, que podem receber reclamações em matéria de proteção dos dados pessoais.
 
