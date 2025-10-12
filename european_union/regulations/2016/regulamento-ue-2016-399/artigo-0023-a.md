@@ -1,6 +1,4 @@
-###### Artigo 23.º-A
-
-Procedimento de transferência de pessoas detidas nas zonas fronteiriças internas
+###### Artigo 23.º-A — Procedimento de transferência de pessoas detidas nas zonas fronteiriças internas
 
 1.
 
@@ -10,7 +8,7 @@ a) O nacional de um país terceiro é detido durante controlos realizados pelas 
 
 b) Existem indícios claros de que o nacional de um país terceiro chegou diretamente de outro Estado-Membro, e está definido que o nacional de um país terceiro não tem o direito de permanecer no território do Estado-Membro a que chegou, com base nas informações imediatamente disponíveis às autoridades de detenção, incluindo declarações da pessoa em causa, a identidade, os documentos de viagem ou outros documentos encontrados na posse dessa pessoa ou os resultados de consultas efetuadas nas bases de dados nacionais e da União pertinentes.
 
-O procedimento previsto nos n.^os^ 1 e 2 não se aplica aos requerentes, tal como definidos no artigo 3.º, ponto 13, do Regulamento (UE) 2024/1348 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0022)), nem a beneficiários de proteção internacional, tal como definidos no artigo 3.º, ponto 4, do Regulamento (UE) 2024/1347 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0023)).
+O procedimento previsto nos n.^os^ 1 e 2 não se aplica aos requerentes, tal como definidos no artigo 3.º, ponto 13, do Regulamento (UE) 2024/1348 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0022)), nem a beneficiários de proteção internacional, tal como definidos no artigo 3.º, ponto 4, do Regulamento (UE) 2024/1347 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0023)).
 
 Um Estado-Membro que proceda à transferência de um nacional de um país terceiro que presuma ser menor deve informar desse facto o Estado-Membro de acolhimento e ambos os Estados-Membros asseguram que são tomadas todas as medidas no interesse superior da criança e em conformidade com o respetivo direito nacional.
 

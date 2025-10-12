@@ -32,7 +32,7 @@ c) Titulares do título de residência a que se refere o artigo 2.º, n.º 16, q
 
 d) Titulares de vistos de longa duração;
 
-e) Nacionais de países terceiros que exercem o seu direito à mobilidade nos termos da Diretiva 2014/66/UE do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0012)) ou da Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0013));
+e) Nacionais de países terceiros que exercem o seu direito à mobilidade nos termos da Diretiva 2014/66/UE do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0012)) ou da Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0013));
 
 f) Nacionais de Andorra, do Mónaco e de São Marinho e [**►C1**](http://publications.europa.eu/resource/celex/32017R2225R%2801%29) titulares de um passaporte emitido pelo Estado da Cidade do Vaticano ou pela Santa Sé;**◄**
 
@@ -56,12 +56,12 @@ viii) pessoas que se encontrem a bordo de navios de recreio e não estejam sujei
 
 h) Pessoas que beneficiem de uma derrogação da obrigação de passagem das fronteiras externas apenas nos pontos de passagem de fronteira e durante as horas de abertura fixadas, nos termos do artigo 5.º, n.º 2;
 
-i) Pessoas que apresentem uma autorização de pequeno tráfego fronteiriço válida para a sua passagem nas fronteiras, em conformidade com o Regulamento (CE) n.º 1931/2006 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0014));
+i) Pessoas que apresentem uma autorização de pequeno tráfego fronteiriço válida para a sua passagem nas fronteiras, em conformidade com o Regulamento (CE) n.º 1931/2006 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0014));
 
 j) Membros de tripulações dos comboios internacionais de passageiros e de mercadorias;
 
 k) Pessoas que apresentem, para a sua passagem nas fronteiras:
 
-i) um Documento de Trânsito Ferroviário Facilitado válido, emitido em conformidade com o Regulamento (CE) n.º 693/2003 do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0015)), ou
+i) um Documento de Trânsito Ferroviário Facilitado válido, emitido em conformidade com o Regulamento (CE) n.º 693/2003 do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0015)), ou
 
 ii) um Documento de Trânsito Facilitado válido, emitido em conformidade com o Regulamento (CE) n.º 693/2003, desde que viajem de comboio e não desembarquem no território de um Estado-Membro.

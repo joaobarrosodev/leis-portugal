@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2016-03-23 | Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho, de 9 de março de 2016 |
 | 2024-07-10 | REGULAMENTO (UE) 2016/1624 e mais 5 atos |
+| 2025-10-12 | M4 |

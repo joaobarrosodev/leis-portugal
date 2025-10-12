@@ -1,6 +1,4 @@
-###### Artigo 13.º
-
-Vigilância de fronteiras
+###### Artigo 13.º — Vigilância de fronteiras
 
 1. A vigilância de fronteiras tem por objetivo principal impedir ou detetar a passagem não autorizada da fronteira, contribuir para aumentar o conhecimento da situação, lutar contra a criminalidade transfronteiriça e tomar medidas contra quem tiver atravessado ilegalmente a fronteira. Implica igualmente a realização de análises dos riscos. Sem prejuízo dos artigos 3.º e 4.º, quem atravessar ilegalmente uma fronteira e não tiver direito a residir no território do Estado-Membro em questão deve ser detido e ficar sujeito a procedimentos por força da Diretiva 2008/115/CE.
 
@@ -10,4 +8,4 @@ Vigilância de fronteiras
 
 4. A vigilância é efetuada por unidades fixas ou móveis, que desempenham a sua missão patrulhando ou colocando-se em pontos reconhecida ou presumivelmente sensíveis. O objetivo dessa vigilância é impedir passagens não autorizadas da fronteira ou deter as pessoas no âmbito de uma passagem não autorizada da fronteira externa. As operações de vigilância podem também efetuar-se por meios técnicos, incluindo meios eletrónicos, tais como equipamento, sistemas de vigilância e, se for caso disso, todos os tipos de infraestruturas fixas e móveis.
 
-5. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 37.º do presente regulamento, no que diz respeito a medidas adicionais que regulem a vigilância, incluindo a elaboração de normas mínimas comuns para a vigilância de fronteiras. As referidas normas mínimas comuns têm em conta o tipo de fronteiras, isto é, fronteiras terrestres, marítimas ou aéreas, os níveis de impacto atribuídos a cada troço de fronteira externa, nos termos do artigo 34.º do Regulamento (UE) 2019/1896 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0020)), bem como outros fatores pertinentes, tais como particularidades geográficas.
+5. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 37.º do presente regulamento, no que diz respeito a medidas adicionais que regulem a vigilância, incluindo a elaboração de normas mínimas comuns para a vigilância de fronteiras. As referidas normas mínimas comuns têm em conta o tipo de fronteiras, isto é, fronteiras terrestres, marítimas ou aéreas, os níveis de impacto atribuídos a cada troço de fronteira externa, nos termos do artigo 34.º do Regulamento (UE) 2019/1896 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0020)), bem como outros fatores pertinentes, tais como particularidades geográficas.

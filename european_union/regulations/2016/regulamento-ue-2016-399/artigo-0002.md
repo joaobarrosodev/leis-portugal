@@ -18,13 +18,13 @@ c) Os portos marítimos, fluviais e lacustres dos Estados-Membros no que diz res
 
 5) «Beneficiários do direito à livre circulação ao abrigo do direito da União»:
 
-a) Os cidadãos da União, na aceção do artigo 20.º, n.º 1, do TFUE, bem como os nacionais de países terceiros membros da família de um cidadão da União que exerça o seu direito à livre circulação, aos quais é aplicável a Diretiva 2004/38/CE, do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0001));
+a) Os cidadãos da União, na aceção do artigo 20.º, n.º 1, do TFUE, bem como os nacionais de países terceiros membros da família de um cidadão da União que exerça o seu direito à livre circulação, aos quais é aplicável a Diretiva 2004/38/CE, do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0001));
 
 b) Os nacionais de países terceiros e membros das suas famílias, independentemente da sua nacionalidade, que, por força de acordos celebrados entre a União e os seus Estados-Membros, por um lado, e esses países terceiros, por outro, beneficiem de direitos em matéria de livre circulação equivalentes aos dos cidadãos da União;
 
 6) «Nacional de país terceiro», qualquer pessoa que não seja cidadão da União na aceção do artigo 20.º, n.º 1, do TFUE nem seja abrangida pelo ponto 5 do presente artigo;
 
-7) «Pessoa indicada para efeitos de não admissão», qualquer nacional de país terceiro indicado no Sistema de Informação Schengen («SIS») nos termos e para efeitos do disposto nos artigos 24.º e 26.º do Regulamento (CE) n.º 1987/2006 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0002));
+7) «Pessoa indicada para efeitos de não admissão», qualquer nacional de país terceiro indicado no Sistema de Informação Schengen («SIS») nos termos e para efeitos do disposto nos artigos 24.º e 26.º do Regulamento (CE) n.º 1987/2006 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0002));
 
 8) «Ponto de passagem de fronteira», qualquer ponto de passagem autorizado pelas autoridades competentes para a passagem das fronteiras externas;
 
@@ -44,13 +44,13 @@ b) Os nacionais de países terceiros e membros das suas famílias, independentem
 
 16) «Título de residência»:
 
-a) Todos os títulos de residência emitidos pelos Estados-Membros segundo o modelo uniforme estabelecido pelo Regulamento (CE) n.º 1030/2002 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0003)), bem como os cartões de residência emitidos nos termos da Diretiva 2004/38/CE;
+a) Todos os títulos de residência emitidos pelos Estados-Membros segundo o modelo uniforme estabelecido pelo Regulamento (CE) n.º 1030/2002 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0003)), bem como os cartões de residência emitidos nos termos da Diretiva 2004/38/CE;
 
 b) Todos os outros documentos emitidos por um Estado-Membro a nacionais de países terceiros autorizando a sua permanência no seu território, desde que tenham sido objeto de notificação e publicação ulterior nos termos do artigo 39.º, com exceção:
 
 i) das autorizações temporárias emitidas enquanto se aguarda a análise de um primeiro pedido do título de residência a que se refere a alínea a), ou de um pedido de asilo, e
 
-ii) dos vistos emitidos pelos Estados-Membros segundo o modelo uniforme previsto pelo Regulamento (CE) n.º 1683/95 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0004));
+ii) dos vistos emitidos pelos Estados-Membros segundo o modelo uniforme previsto pelo Regulamento (CE) n.º 1683/95 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0004));
 
 17) «Navio de cruzeiro», um navio que efetua uma viagem segundo um itinerário pré-estabelecido, que inclui um programa de atividades turísticas nos vários portos, e que normalmente não embarca nem desembarca passageiros durante a viagem;
 
@@ -62,7 +62,7 @@ ii) dos vistos emitidos pelos Estados-Membros segundo o modelo uniforme previsto
 
 21) «Ameaça para a saúde pública», qualquer doença de caráter potencialmente epidémico na aceção do Regulamento Sanitário Internacional da Organização Mundial da Saúde, e outras doenças infecciosas ou parasíticas contagiosas, se estiverem sujeitas a disposições de proteção aplicáveis a nacionais dos Estados-Membros;
 
-22) «Sistema de Entrada/Saída (SES)», o sistema estabelecido pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0005));
+22) «Sistema de Entrada/Saída (SES)», o sistema estabelecido pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0005));
 
 23) «Sistema de *self-service*», um sistema automatizado que realiza a totalidade ou parte dos controlos de fronteira aplicáveis a uma pessoa e que pode ser utilizado para o pré-registo de dados no SES;
 

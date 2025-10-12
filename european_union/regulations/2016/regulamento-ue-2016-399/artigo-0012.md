@@ -8,6 +8,6 @@
 
 Se a presunção for ilidida, as autoridades competentes criam no SES, se necessário, um processo individual ou indicam no SES a data em que, e o local onde, o nacional de país terceiro atravessou a fronteira externa de um dos Estados-Membros ou a fronteira interna de um Estado-Membro que ainda não aplica integralmente o acervo de Schengen mas que executa o SES em conformidade com o artigo 20.º do Regulamento (UE) 2017/2226.
 
-4. Caso a presunção referida no n.º 1 não seja ilidida, o nacional de um país terceiro presente no território dos Estados-Membros pode ser repatriado, em conformidade com a Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0019)).
+4. Caso a presunção referida no n.º 1 não seja ilidida, o nacional de um país terceiro presente no território dos Estados-Membros pode ser repatriado, em conformidade com a Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0019)).
 
 O nacional de um país terceiro que beneficie do direito de livre circulação ao abrigo do direito da União só pode ser repatriado em conformidade com a Diretiva 2004/38/CE.

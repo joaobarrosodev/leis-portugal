@@ -60,7 +60,7 @@ g) Nomeadamente com vista à deteção de imigrantes clandestinos, são efetuada
 
 h) Os tripulantes dos ferries são tratados da mesma maneira que os tripulantes dos navios de mercadorias;
 
-i) O ponto 3.1.2 (obrigação de apresentar as listas da tripulação e dos passageiros) não se aplica. Se tiver de ser elaborada uma lista das pessoas presentes a bordo nos termos da Diretiva 98/41/CE do Conselho ([^25^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0030)), uma cópia dessa lista é transmitida o mais tardar trinta minutos após a partida de um porto de um país terceiro pelo comandante à autoridade competente do porto de chegada no território dos Estados-Membros.
+i) O ponto 3.1.2 (obrigação de apresentar as listas da tripulação e dos passageiros) não se aplica. Se tiver de ser elaborada uma lista das pessoas presentes a bordo nos termos da Diretiva 98/41/CE do Conselho ([^25^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0030)), uma cópia dessa lista é transmitida o mais tardar trinta minutos após a partida de um porto de um país terceiro pelo comandante à autoridade competente do porto de chegada no território dos Estados-Membros.
 
 3.2.10. Se um *ferry* procedente de um país terceiro que efetue mais de uma escala no território dos Estados-Membros embarcar passageiros destinados exclusivamente ao troço restante situado nesse território, esses passageiros são submetidos a um controlo de saída no porto de partida e a um controlo de entrada no porto de chegada.
 

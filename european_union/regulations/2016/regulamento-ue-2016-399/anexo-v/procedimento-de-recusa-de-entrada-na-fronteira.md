@@ -12,7 +12,7 @@ d) Em relação aos nacionais de países terceiros cuja recusa de entrada não s
 
 2. Se o nacional de país terceiro a quem foi recusada a entrada tiver sido conduzido por um transportador até à fronteira, a autoridade localmente responsável:
 
-a) Ordena ao transportador que o nacional de país terceiro seja imediatamente transportado para o país terceiro donde tenha vindo, para o país terceiro que emitiu o documento que permite a passagem da fronteira ou para qualquer outro país terceiro em que a sua admissão esteja garantida, ou que sejam encontrados meios de o reencaminhar, nos termos do artigo 26.º da Convenção de Schengen e da Diretiva 2001/51/CE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0028));
+a) Ordena ao transportador que o nacional de país terceiro seja imediatamente transportado para o país terceiro donde tenha vindo, para o país terceiro que emitiu o documento que permite a passagem da fronteira ou para qualquer outro país terceiro em que a sua admissão esteja garantida, ou que sejam encontrados meios de o reencaminhar, nos termos do artigo 26.º da Convenção de Schengen e da Diretiva 2001/51/CE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0028));
 
 b) Até ao momento da recondução, toma as medidas adequadas, nos termos do direito nacional e atendendo às circunstâncias locais, para evitar a entrada ilegal de nacionais de países terceiros a quem tenha sido recusada a entrada.
 

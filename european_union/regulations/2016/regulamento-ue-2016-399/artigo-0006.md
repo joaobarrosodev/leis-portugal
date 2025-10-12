@@ -10,7 +10,7 @@ i) ser válido pelo menos para os três meses seguintes à data prevista de part
 
 ii) ter sido emitido há menos de 10 anos;
 
-b) Estar na posse de um visto válido, se tal for exigido nos termos do Regulamento (CE) n.º 539/2001 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0008)), exceto se for detentor de um título de residência válido ou de um visto de longa duração válido;
+b) Estar na posse de um visto válido, se tal for exigido nos termos do Regulamento (CE) n.º 539/2001 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0008)), exceto se for detentor de um título de residência válido ou de um visto de longa duração válido;
 
 c) Justificar o objetivo e as condições da estada prevista e dispor de meios de subsistência suficientes, tanto para a duração dessa estada como para o regresso ao país de origem ou para o trânsito para um país terceiro em que a sua admissão esteja garantida, ou estar em condições de obter licitamente esses meios;
 
@@ -22,7 +22,7 @@ f) Fornecer dados biométricos, se for necessário para:
 
 i) criar o processo individual no SES de acordo com os artigos 16.º e 17.º do Regulamento (UE) 2017/2226;
 
-ii) realizar controlos de fronteira em conformidade com o artigo 8.º, n.º 3, alínea a), subalínea i), e alínea g), subalínea i), do presente regulamento, com o artigo 23.º, n.^os^ 2 e 4, do Regulamento (UE) 2017/2226 e, quando aplicável, com o artigo 18.º do Regulamento (CE) n.º 767/2008 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0009)).
+ii) realizar controlos de fronteira em conformidade com o artigo 8.º, n.º 3, alínea a), subalínea i), e alínea g), subalínea i), do presente regulamento, com o artigo 23.º, n.^os^ 2 e 4, do Regulamento (UE) 2017/2226 e, quando aplicável, com o artigo 18.º do Regulamento (CE) n.º 767/2008 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0009)).
 
 1-A. O período de 90 dias em qualquer período de 180 dias referido no n.º 1 do presente artigo é calculado como um único período para os Estados-Membros que executam o SES com base no Regulamento (UE) 2017/2226. Esse período é calculado separadamente para cada um dos Estados-Membros que não executam o SES.
 
@@ -42,6 +42,6 @@ Não obstante o n.º 1:
 
 a) Os nacionais de países terceiros que não preencham todas as condições estabelecidas no n.º 1, mas que possuam um título de residência ou um visto de longa duração, são autorizados a entrar no território dos outros Estados-Membros para efeitos de trânsito, a fim de poderem alcançar o território do Estado-Membro que lhes emitiu o título de residência ou o visto de longa duração, exceto se os seus nomes constarem da lista nacional de pessoas indicadas do Estado-Membro cujas fronteiras externas pretendam passar e a indicação correspondente for acompanhada de instruções no sentido da recusa de entrada ou de trânsito;
 
-b) Os nacionais de países terceiros que preencham as condições estabelecidas no n.º 1, com exceção da estabelecida na alínea b), e que se apresentem na fronteira podem ser autorizados a entrar no território dos Estados-Membros se lhes for concedido um visto na fronteira nos termos dos artigos 35.º e 36.º do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0010)).
+b) Os nacionais de países terceiros que preencham as condições estabelecidas no n.º 1, com exceção da estabelecida na alínea b), e que se apresentem na fronteira podem ser autorizados a entrar no território dos Estados-Membros se lhes for concedido um visto na fronteira nos termos dos artigos 35.º e 36.º do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0010)).
 
 c) O nacional de país terceiro que não preencha uma ou várias das condições estabelecidas no n.º 1 pode ser autorizado por um Estado-Membro a entrar no seu território por motivos humanitários ou de interesse nacional, ou ainda devido a obrigações internacionais. Caso o nacional de país terceiro seja uma pessoa indicada na aceção do n.º 1, alínea d), o Estado-Membro que o autoriza a entrar no seu território informa deste facto os demais Estados-Membros.

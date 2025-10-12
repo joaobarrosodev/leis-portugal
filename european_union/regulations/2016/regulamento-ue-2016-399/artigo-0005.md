@@ -18,12 +18,12 @@ c) De acordo com as regras específicas previstas nos artigos 19.º e 20.º em c
 
 Os Estados-Membros podem tomar as medidas necessárias para preservar a segurança e a ordem pública, sempre que um elevado número de migrantes tente atravessar as respetivas fronteiras externas de forma não autorizada, em massa e com recurso à força.
 
-4. Em particular, numa situação de instrumentalização dos migrantes, os Estados-Membros podem, como previsto no artigo 1.º, n.º 4, alínea b), primeira frase, do Regulamento (UE) 2024/1359 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0006)), encerrar temporariamente, ou limitar as suas horas de abertura de pontos de passagem de fronteira específicos, conforme notificação nos termos do n.º 1, segundo parágrafo, do presente artigo, se as circunstâncias assim o exigirem.
+4. Em particular, numa situação de instrumentalização dos migrantes, os Estados-Membros podem, como previsto no artigo 1.º, n.º 4, alínea b), primeira frase, do Regulamento (UE) 2024/1359 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0006)), encerrar temporariamente, ou limitar as suas horas de abertura de pontos de passagem de fronteira específicos, conforme notificação nos termos do n.º 1, segundo parágrafo, do presente artigo, se as circunstâncias assim o exigirem.
 
 As medidas adotadas nos termos do primeiro parágrafo do presente número e do n.º 3, segundo parágrafo, do presente artigo, são aplicadas de forma proporcionada e que tenha plenamente em conta os direitos:
 
 a) Dos beneficiários do direito à livre circulação ao abrigo do direito da União;
 
-b) Dos nacionais de países terceiros residentes de longa duração ao abrigo da Diretiva 2003/109/CE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e64e8e15-437f-11ef-865a-01aa75ed71a1.0020.02/DOC_1#E0007)) e as pessoas cujo direito de residência decorra de outros instrumentos da União ou do direito nacional ou que sejam titulares de vistos nacionais de longa duração, bem como os respetivos familiares; e
+b) Dos nacionais de países terceiros residentes de longa duração ao abrigo da Diretiva 2003/109/CE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/ccb228a7-aa87-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0007)) e as pessoas cujo direito de residência decorra de outros instrumentos da União ou do direito nacional ou que sejam titulares de vistos nacionais de longa duração, bem como os respetivos familiares; e
 
 c) Dos nacionais de países terceiros que pretendam proteção internacional.
