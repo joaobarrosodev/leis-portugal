@@ -1,6 +1,6 @@
 ###### Artigo 6.º-A — Acordos de ligação flexíveis
 
-1. A entidade reguladora ou uma outra autoridade competente nos casos em que um Estado-Membro assim o tenha previsto, elabora um quadro para que os operadores das redes de transporte e os operadores das redes de distribuição ofereçam a possibilidade de celebrar acordos de ligação flexíveis em zonas em que a disponibilidade de capacidade de rede para novas ligações seja limitada ou inexistente como publicado em conformidade com o artigo 31.º, n.º 3, e o artigo 50.º, n.º 4-A, primeiro parágrafo, do Regulamento (UE) 2019/943. Esse quadro deve assegurar que:
+1. A entidade reguladora ou uma outra autoridade competente nos casos em que um Estado-Membro assim o tenha previsto, elabora um quadro para que os operadores das redes de transporte e os operadores das redes de distribuição ofereçam a possibilidade de celebrar acordos de ligação flexíveis em zonas em que a disponibilidade de capacidade de rede para novas ligações seja limitada ou inexistente como publicado em conformidade com o artigo 31.º, n.º 3, da presente diretiva e o artigo 50.º, n.º 4-A, primeiro parágrafo, do Regulamento (UE) 2019/943. Esse quadro deve assegurar que:
 
 a) Regra geral, as ligações flexíveis não atrasem os reforços da rede nas zonas identificadas;
 

@@ -40,7 +40,7 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 13) «Contrato de fornecimento de eletricidade», um contrato de comercialização de eletricidade, excluindo derivados de eletricidade;
 
-14) «Derivado de eletricidade», um instrumento financeiro constante do anexo I, secção C, pontos 5, 6 ou 7, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0001)), sempre que esteja relacionado com a eletricidade;
+14) «Derivado de eletricidade», um instrumento financeiro constante do anexo I, secção C, pontos 5, 6 ou 7, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0001)), sempre que esteja relacionado com a eletricidade;
 
 15) «Contrato de eletricidade a preços dinâmicos», um contrato de fornecimento de eletricidade entre um comercializador e um cliente final, que reflete a variação de preços nos mercados à vista, incluindo nos mercados de dia seguinte e intradiário, com intervalos pelo menos iguais à frequência de ajustamento do mercado;
 
@@ -54,7 +54,7 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 19) «Agregador independente», um participante no mercado envolvido na agregação que não se encontra associado ao comercializador do cliente;
 
-20) «Resposta da procura», a alteração, por parte dos clientes finais, dos seus padrões de consumo normais ou correntes em resposta a sinais do mercado, incluindo em resposta à variação periódica dos preços da eletricidade ou dos incentivos financeiros, ou em resposta à aceitação de ofertas dos clientes finais, a fim de vender a redução ou o aumento da procura por um determinado preço num mercado organizado, na aceção do artigo 2.º, n.º4 do Regulamento de Execução (UE) n.º 1348/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0002)), de forma isolada ou mediante agregação;
+20) «Resposta da procura», a alteração, por parte dos clientes finais, dos seus padrões de consumo normais ou correntes em resposta a sinais do mercado, incluindo em resposta à variação periódica dos preços da eletricidade ou dos incentivos financeiros, ou em resposta à aceitação de ofertas dos clientes finais, a fim de vender a redução ou o aumento da procura por um determinado preço num mercado organizado, na aceção do artigo 2.º, n.º4 do Regulamento de Execução (UE) n.º 1348/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0002)), de forma isolada ou mediante agregação;
 
 21) «Informações relativas à faturação», as informações fornecidas numa fatura dos clientes finais, com exceção dos pedidos de pagamento;
 
@@ -66,7 +66,7 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 24-A) «Comercializador de último recurso», um comercializador designado para assumir o fornecimento de eletricidade aos clientes de um comercializador que tenha cessado a sua atividade;
 
-24-B) «Pobreza energética», a pobreza energética na aceção do artigo 2.º, ponto 52, da Diretiva (UE) 2023/1791 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0003));
+24-B) «Pobreza energética», a pobreza energética na aceção do artigo 2.º, ponto 52, da Diretiva (UE) 2023/1791 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 24-C) «Acordo de ligação flexível», um conjunto de condições acordadas para a ligação da capacidade elétrica à rede, que inclui condições para limitar e controlar a injeção de eletricidade na rede de transporte ou na rede de distribuição e a retirada de eletricidade a partir dessas redes;
 
@@ -130,7 +130,7 @@ c) Pode participar em atividades de produção, inclusive de energia de fontes r
 
 54) «Empresa horizontalmente integrada», uma empresa de eletricidade que exerce pelo menos, uma das atividades de entre a produção para venda, ou transporte, ou distribuição ou comercialização e, outra atividade não ligada ao setor da eletricidade;
 
-55) «Empresas coligadas», as empresas filiais, na aceção do artigo 2.º, ponto 12, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0004)) e as empresas que pertencem aos mesmos titulares de participações sociais;
+55) «Empresas coligadas», as empresas filiais, na aceção do artigo 2.º, ponto 12, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0004)) e as empresas que pertencem aos mesmos titulares de participações sociais;
 
 56) «Controlo», os direitos, contratos ou outros meios que, individual ou conjuntamente e tendo em conta as circunstâncias de facto ou de direito envolvidas, conferem a possibilidade de exercer influência determinante sobre uma empresa, em especial através de:
 

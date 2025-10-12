@@ -36,7 +36,7 @@ g) Criação de empresas comuns adequadas, incluindo com um ou mais operadores d
 
 h) Realização de todos os serviços empresariais, incluindo serviços jurídicos, contabilísticos e informáticos.
 
-3. Os operadores de redes de transporte devem estar organizados na forma jurídica a que se refere o anexo I da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0012)).
+3. Os operadores de redes de transporte devem estar organizados na forma jurídica a que se refere o anexo I da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 4. Os operadores de redes de transporte não podem criar qualquer confusão, no que se refere à sua identidade empresarial, comunicação, marca e instalações, quanto à identidade distinta da empresa verticalmente integrada ou de qualquer parte da mesma.
 

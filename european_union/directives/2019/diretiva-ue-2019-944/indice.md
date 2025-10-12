@@ -206,8 +206,6 @@
 
 [Artigo 69.º — Monitorização pela Comissão, reexame e apresentação de relatórios](artigo-0069.md)
 
-[Artigo 70.º — Alteração da Diretiva 2012/27/UE](artigo-0070.md)
-
 [Artigo 71.º — Transposição](artigo-0071.md)
 
 [Artigo 72.º — Revogação](artigo-0072.md)
@@ -238,34 +236,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^1^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento de Execução (UE) n.º 1348/2014 da Comissão, de 17 de dezembro de 2014, relativo à comunicação de dados que dá execução ao artigo 8.º, n.^os^ 2 e 6, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho relativo à integridade e à transparência nos mercados grossistas da energia (JO L 363 de 18.12.2014, p. 121).
+> ([^2^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento de Execução (UE) n.º 1348/2014 da Comissão, de 17 de dezembro de 2014, relativo à comunicação de dados que dá execução ao artigo 8.º, n.^os^ 2 e 6, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho relativo à integridade e à transparência nos mercados grossistas da energia (JO L 363 de 18.12.2014, p. 121).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva (UE) 2023/1791 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, relativa à eficiência energética e que altera o Regulamento (UE) 2023/955 (JO L 231 de 20.9.2023, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva (UE) 2023/1791 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, relativa à eficiência energética e que altera o Regulamento (UE) 2023/955 (JO L 231 de 20.9.2023, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^4^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
+> ([^5^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva 93/13/CEE do Conselho e a Diretiva 1999/44/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 85/577/CEE do Conselho e a Diretiva 97/7/CE do Parlamento Europeu e do Conselho (JO L 304 de 22.11.2011, p. 64).
+> ([^6^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva 93/13/CEE do Conselho e a Diretiva 1999/44/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 85/577/CEE do Conselho e a Diretiva 97/7/CE do Parlamento Europeu e do Conselho (JO L 304 de 22.11.2011, p. 64).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 93/13/CEE do Conselho, de 5 de abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores (JO L 95 de 21.4.1993, p. 29).
+> ([^7^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 93/13/CEE do Conselho, de 5 de abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores (JO L 95 de 21.4.1993, p. 29).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
+> ([^8^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução alternativa de litígios de consumo, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (Diretiva RAL) (JO L 165 de 18.6.2013, p. 63).
+> ([^9^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução alternativa de litígios de consumo, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (Diretiva RAL) (JO L 165 de 18.6.2013, p. 63).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2017/1485 da Comissão, de 2 de agosto de 2017, que estabelece orientações sobre a operação de redes de transporte de eletricidade (JO L 220 de 25.8.2017, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2017/1485 da Comissão, de 2 de agosto de 2017, que estabelece orientações sobre a operação de redes de transporte de eletricidade (JO L 220 de 25.8.2017, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva 2014/94/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativa à criação de uma infraestrutura para combustíveis alternativos (JO L 307 de 28.10.2014, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva 2014/94/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativa à criação de uma infraestrutura para combustíveis alternativos (JO L 307 de 28.10.2014, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, relativa a determinados aspetos do direito das sociedades (JO L 169 de 30.6.2017, p. 46).
+> ([^12^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, relativa a determinados aspetos do direito das sociedades (JO L 169 de 30.6.2017, p. 46).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022 p. 45).
+> ([^13^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022 p. 45).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) 2016/1719 da Comissão, de 26 de setembro de 2016, que estabelece orientações sobre a atribuição de capacidade a prazo (JO L 259 de 27.9.2016, p. 42).
+> ([^14^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) 2016/1719 da Comissão, de 26 de setembro de 2016, que estabelece orientações sobre a atribuição de capacidade a prazo (JO L 259 de 27.9.2016, p. 42).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (UE) 2016/1952 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo às estatísticas europeias sobre os preços do gás natural e da eletricidade e que revoga a Diretiva 2008/92/CE (JO L 311 de 17.11.2016, p. 1)
+> ([^15^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (UE) 2016/1952 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo às estatísticas europeias sobre os preços do gás natural e da eletricidade e que revoga a Diretiva 2008/92/CE (JO L 311 de 17.11.2016, p. 1)
 
-> ([^16^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Recomendação 2012/148/UE da Comissão, de 9 de março de 2012, sobre os preparativos para a implantação de sistemas de contador inteligente (JO L 73 de 13.3.2012, p. 9).
+> ([^16^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Recomendação 2012/148/UE da Comissão, de 9 de março de 2012, sobre os preparativos para a implantação de sistemas de contador inteligente (JO L 73 de 13.3.2012, p. 9).

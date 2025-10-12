@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem garantir que todos os clientes finais têm direito ao fornecimento de eletricidade por um comercializador, com o consentimento deste, independentemente do Estado-Membro em que o comercializador está registado, e desde que este cumpra as regras de comércio e de balanço aplicáveis. Nesse contexto, os Estados-Membros devem tomar todas as medidas necessárias para garantir que os procedimentos administrativos não discriminam comercializadores já registados noutro Estado-Membro.
 
-2. Sem prejuízo das regras da União em matéria de proteção dos consumidores, em especial da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0006)) e da Diretiva 93/13/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0007)), os Estados-Membros devem garantir que os clientes finais têm os direitos previstos nos n.^os^ 3 a 12, do presente artigo.
+2. Sem prejuízo das regras da União em matéria de proteção dos consumidores, em especial da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0006)) e da Diretiva 93/13/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0007)), os Estados-Membros devem garantir que os clientes finais têm os direitos previstos nos n.^os^ 3 a 12, do presente artigo.
 
 3.
 
@@ -32,7 +32,7 @@ Os clientes finais recebem uma síntese das condições contratuais essenciais, 
 
 5. Os comercializadores prestam informações transparentes aos clientes finais sobre os preços e tarifas aplicáveis e sobre as condições normais de acesso e utilização dos serviços de eletricidade;
 
-6. Os comercializadores proporcionam aos clientes finais uma ampla escolha quanto aos métodos de pagamento. Esses métodos de pagamento não podem promover uma discriminação entre os clientes. Qualquer diferença nas taxas relacionadas com métodos de pagamento ou sistemas de pré-pagamento deve ser objetiva, não discriminatória e proporcionada, e não exceder os custos diretos suportados pelo beneficiário pelo uso de um método de pagamento ou um sistema de pré-pagamento específicos, em consonância com o artigo 62.º da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e5898e62-4916-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0008));
+6. Os comercializadores proporcionam aos clientes finais uma ampla escolha quanto aos métodos de pagamento. Esses métodos de pagamento não podem promover uma discriminação entre os clientes. Qualquer diferença nas taxas relacionadas com métodos de pagamento ou sistemas de pré-pagamento deve ser objetiva, não discriminatória e proporcionada, e não exceder os custos diretos suportados pelo beneficiário pelo uso de um método de pagamento ou um sistema de pré-pagamento específicos, em consonância com o artigo 62.º da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/dba44a94-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 7. Nos termos do n.º 6, os clientes domésticos que tenham acesso a sistemas de pré-pagamento não podem ser prejudicados pelo uso desses sistemas;
 
