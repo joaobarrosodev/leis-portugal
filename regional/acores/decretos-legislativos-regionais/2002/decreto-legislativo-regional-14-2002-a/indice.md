@@ -38,6 +38,8 @@
 
 [Artigo 10.º — Actualização das taxas das autoridades portuárias](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Fixação das tarifas para as marinas](anexo/artigo-0010-a.md)
+
 [Artigo 11.º — Divulgação dos regulamentos de taxas](anexo/artigo-0011.md)
 
 [Artigo 12.º — Concessões e licenciamentos](anexo/artigo-0012.md)
