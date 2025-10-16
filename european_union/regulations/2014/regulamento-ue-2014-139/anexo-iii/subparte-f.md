@@ -132,6 +132,8 @@ iii) eliminar ou modificar as medidas de controlo dos riscos de segurança que j
 
 c) A organização responsável pela prestação de AMS documentará os principais processos do sistema de gestão num manual.
 
+A entidade responsável pela prestação de AMS deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento Delegado (UE) 2022/1645 a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014, a organização responsável pela prestação de AMS deverá comunicar à autoridade competente do Estado no qual o aeródromo se encontra situado, ao operador do aeródromo e à organização responsável pela conceção de quaisquer equipamentos de aeródromo utilizados na prestação de serviços de gestão da placa de estacionamento, quaisquer anomalias, defeitos técnicos, transgressões das limitações técnicas, ocorrências ou outras circunstâncias irregulares que tenham colocado ou possam ter colocado em risco a segurança e que não tenham originado acidentes ou incidentes graves.
 
 a) A organização responsável pela prestação de AMS deve estabelecer e aplicar um sistema de apresentação de relatórios de segurança para o seu pessoal.

@@ -38,6 +38,8 @@ d) O sistema de gestão deve corresponder à dimensão da organização e das su
 
 e) Caso o operador do aeródromo possua também um certificado de prestação de serviços de navegação aérea, deve certificar-se de que o sistema de gestão abrange todas as atividades incluídas no âmbito dos seus certificados.
 
+O operador do aeródromo deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento Delegado (UE) 2022/1645 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/59e4e08c-9876-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0005)) a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) Como parte do seu sistema de gestão, o operador do aeródromo deve aplicar e manter um sistema de gestão da qualidade que abranja as atividades seguintes;
 
 1) as suas atividades relacionadas com o fornecimento de dados aeronáuticos;
@@ -46,17 +48,17 @@ a) Como parte do seu sistema de gestão, o operador do aeródromo deve aplicar e
 
 b) Como parte do seu sistema de gestão, o operador do aeródromo deve definir um sistema de gestão da segurança para garantir a segurança dos dados operacionais que recebe, produz ou utiliza, de forma a que o acesso a esses dados operacionais seja restrito exclusivamente às pessoas autorizadas.
 
-c) O sistema de gestão da segurança do operador do aeródromo deve definir os seguintes elementos:
+c) O sistema de gestão da segurança deve definir os seguintes elementos:
 
 1) os procedimentos relacionados com a avaliação e a atenuação dos riscos para a segurança dos dados, a monitorização e a melhoria da segurança, as revisões da segurança e a difusão de ensinamentos;
 
-2) os meios para detetar falhas da segurança e alertar o pessoal através de avisos adequados;
+2) Os meios para detetar falhas da segurança e alertar o pessoal através de avisos adequados;
 
 3) os meios para circunscrever os efeitos de falhas na segurança e identificar ações de recuperação e procedimentos de atenuação dos riscos a fim de prevenir a repetição da ocorrência.
 
 d) O operador de aeródromo deve assegurar a credenciação de segurança do seu pessoal no que respeita à segurança dos dados aeronáuticos.
 
-e) O operador de aeródromo deve tomar as medidas necessárias para proteger os seus dados aeronáuticos contra as ameaças à cibersegurança.
+e) Os aspetos relacionados com a segurança da informação devem ser geridos em conformidade com o ponto ADR.OR.D.005A.
 
 a) As atividades contratadas incluem todas as atividades abrangidas pelo âmbito da certificação do operador do aeródromo que sejam realizadas por outras organizações, elas próprias certificadas para o exercício dessas atividades ou, caso não estejam certificadas, que exerçam a sua atividade ao abrigo da aprovação do operador do aeródromo. Quando da contratação ou aquisição de qualquer serviço ou produto no âmbito da sua atividade, o operador do aeródromo deve assegurar o cumprimento dos requisitos aplicáveis.
 

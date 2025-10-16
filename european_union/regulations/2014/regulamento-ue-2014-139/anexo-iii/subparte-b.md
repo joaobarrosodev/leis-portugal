@@ -38,7 +38,7 @@ i) cumpre as disposições da base de certificação notificada, as especificaç
 
 ii) o aeródromo, bem como as suas superfícies delimitadoras de obstáculos e de proteção e outras superfícies a ele associadas, não apresenta aspetos e características que tornem o seu funcionamento inseguro; e
 
-iii) os procedimentos de voo do aeródromo e as alterações associadas foram aprovados em conformidade com o Regulamento de Execução (UE) da Comissão 2017/373 ([^4^](http://publications.europa.eu/resource/cellar/42a0177d-5c12-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0004)).
+iii) os procedimentos de voo do aeródromo e as alterações associadas foram aprovados em conformidade com o Regulamento de Execução (UE) da Comissão 2017/373 ([^4^](http://publications.europa.eu/resource/cellar/59e4e08c-9876-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
 2) fornecer à autoridade competente os meios utilizados para a demonstração desse cumprimento; e
 
