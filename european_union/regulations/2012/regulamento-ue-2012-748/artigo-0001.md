@@ -2,7 +2,7 @@
 
 1.
 
-[**►M17**](http://publications.europa.eu/resource/celex/32025R1065) Em conformidade com o disposto nos artigos 19.º, 58.° e 62.° do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0001)), o presente regulamento estabelece os requisitos técnicos e os procedimentos administrativos comuns para a certificação de aeronavegabilidade e de proteção ambiental ou a declaração de conformidade dos produtos, peças, equipamentos, unidades de controlo e de monitorização e seus componentes, especificando o seguinte:**◄**
+[**►M18**](http://publications.europa.eu/resource/celex/32025R1065) Em conformidade com o disposto nos artigos 19.º, 58.° e 62.° do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/645b46d5-c495-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0001)), o presente regulamento estabelece os requisitos técnicos e os procedimentos administrativos comuns para a certificação de aeronavegabilidade e de proteção ambiental ou a declaração de conformidade dos produtos, peças, equipamentos, unidades de controlo e de monitorização e seus componentes, especificando o seguinte:**◄**
 
 a) A emissão de certificados-tipo, de certificados-tipo restritos e de certificados-tipo suplementares, bem como de alterações a esses certificados;
 

@@ -7,7 +7,7 @@
 | **SECÇÃO A — REQUISITOS TÉCNICOS** |  |
 | SUBPARTE A — DISPOSIÇÕES GERAIS |  |
 | 21.A.1 | Âmbito |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.2 | Ações a realizar por outra pessoa que não o requerente ou titular de um certificado |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.3A | Sistema de comunicação |
@@ -27,7 +27,7 @@
 | 21.A.21 | Requisitos para a emissão de um certificado-tipo ou de um certificado-tipo restrito |
 | 21.A.31 | Projeto de tipo |
 | 21.A.33 | Inspeções e ensaios |
-| 21.A.35 | [**►M15**](http://publications.europa.eu/resource/celex/32024R1108) Ensaios de voo**◄** |
+| 21.A.35 | [**►M16**](http://publications.europa.eu/resource/celex/32024R1108) Ensaios de voo**◄** |
 | 21.A.41 | Certificado-tipo |
 | 21.A.44 | Obrigações do titular |
 | 21.A.47 | Transmissibilidade |
@@ -39,7 +39,7 @@
 | 21.A.90A | Âmbito |
 | 21.A.90B | Alterações normalizadas |
 | 21.A.90C | Alterações autónomas às instruções de aeronavegabilidade permanente |
-| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R1065) |  |
 | 21.A.91 | Classificação das alterações a um certificado-tipo |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.92 | Elegibilidade |
@@ -54,7 +54,7 @@
 | 21.A.112A | Elegibilidade |
 | 21.A.112B | Prova de capacidade |
 | 21.A.113 | Requerimento de certificado-tipo suplementar |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.115 | Requisitos para a aprovação de grandes alterações sob a forma de certificado-tipo suplementar |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.116 | Transmissibilidade |
@@ -72,7 +72,7 @@
 | 21.A.125C | Prazo e continuidade da validade |
 | 21.A.126 | Sistema de inspeção da produção |
 | 21.A.127 | Ensaios: aeronaves |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.115 | Ensaios: **motores, hélices e unidades de controlo e de monitorização (CMU)** |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.129 | Obrigações da entidade de produção |
@@ -84,6 +84,9 @@
 | 21.A.134A | Meios de conformidade |
 | 21.A.135 | Emissão de um título de certificação de entidade de produção |
 | 21.A.139 | Sistema de gestão da produção |
+| [▼M14](http://publications.europa.eu/resource/celex/32022R1645) |  |
+| 21.A.139A | Sistema de gestão da segurança das informações |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.143 | Manual da entidade de produção |
 | 21.A.145 | Recursos |
 | 21.A.147 | Alterações ao sistema de gestão da produção |
@@ -118,6 +121,9 @@
 | 21.A.234 | Requerimento |
 | 21.A.235 | Emissão da certificação de entidade de projeto |
 | 21.A.239 | Sistema de gestão de projeto |
+| [▼M14](http://publications.europa.eu/resource/celex/32022R1645) |  |
+| 21.A.239A | Sistema de gestão da segurança das informações |
+| [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.243 | Manual |
 | 21.A.245 | Recursos |
 | 21.A.247 | Alterações ao sistema de gestão de projeto |
@@ -128,16 +134,16 @@
 | 21.A.259 | Prazo e continuidade da validade |
 | 21.A.263 | Prerrogativas |
 | 21.A.265 | Obrigações do titular |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | SUBPARTE K — PEÇAS, EQUIPAMENTOS E COMPONENTES DA UNIDADE DE CONTROLO E DE MONITORIZAÇÃO (CMU) |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.301 | Âmbito |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.303 | Conformidade com os requisitos aplicáveis |
 | 21.A.305 | Homologação de peças, equipamentos e componentes da unidade de controlo e de monitorização (CMU) |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.307 | A elegibilidade de peças e equipamentos para fins de instalação |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.308 | Elegibilidade de um componente para instalação numa unidade de controlo e monitorização (CMU) |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | (SUBPARTE L — NÃO APLICÁVEL) |  |
@@ -184,12 +190,12 @@
 | 21.A.723 | Prazo e continuidade da validade |
 | 21.A.725 | Renovação das licenças de voo |
 | 21.A.727 | Obrigações do titular de uma licença de voo |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | SUBPARTE Q — IDENTIFICAÇÃO DE PRODUTOS, PEÇAS, EQUIPAMENTOS, UNIDADES DE CONTROLO E DE MONITORIZAÇÃO (CMU) E SEUS COMPONENTES |  |
 | 21.A.801 | Identificação de produtos e unidades de controlo e monitorização (CMU) |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.803 | Tratamento dos dados de identificação |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | 21.A.804 | Identificação de peças, equipamentos e componentes da unidade de controlo e de monitorização (CMU) |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.A.805 | Identificação de peças críticas |
@@ -209,14 +215,14 @@
 | 21.B.75 | Condições especiais |
 | 21.B.80 | Fundamentação da certificação de tipo para a emissão de um certificado-tipo ou de um certificado-tipo restrito |
 | 21.B.82 | Fundamentação da certificação dos dados de adequação operacional para a emissão de um certificado-tipo ou de um certificado-tipo restrito para uma aeronave |
-| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R1065) |  |
 | 21.B.85 | Requisitos de proteção ambiental aplicáveis a um certificado-tipo ou a um certificado-tipo restrito |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.B.100 | Nível de participação |
 | 21.B.103 | Emissão de um certificado-tipo ou de um certificado-tipo restrito |
 | (SUBPARTE C — NÃO APLICÁVEL) |  |
 | SUBPARTE D — ALTERAÇÕES AOS CERTIFICADOS-TIPO E CERTIFICADOS-TIPO RESTRITOS |  |
-| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R1065) |  |
 | 21.B.105 | Fundamentação da certificação de tipo, requisitos de proteção ambiental e fundamentação da certificação dos dados de adequação operacional para uma grande alteração de um certificado-tipo |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.B.107 | Emissão de uma aprovação de alteração de um certificado-tipo |
@@ -250,12 +256,12 @@
 | 21.B.432 | Programa de supervisão |
 | 21.B.433 | Constatações e medidas corretivas; observações |
 | 21.B.435 | Alterações ao sistema de gestão de projeto |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | SUBPARTE K — PEÇAS, EQUIPAMENTOS E COMPONENTES DA UNIDADE DE CONTROLO E DE MONITORIZAÇÃO (CMU) |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | (SUBPARTE L — NÃO APLICÁVEL) |  |
 | SUBPARTE M — REPARAÇÕES |  |
-| [▼M17](http://publications.europa.eu/resource/celex/32025R1065) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R1065) |  |
 | 21.B.450 | Alterações à fundamentação da certificação-de tipo para a aprovação de um projeto de reparação |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | 21.B.453 | Emissão de uma aprovação de projeto de reparação |
@@ -265,7 +271,7 @@
 | SUBPARTE P — LICENÇAS DE VOO |  |
 | 21.B.520 | Investigações |
 | 21.B.525 | Emissão de licenças de voo |
-| [▼M15](http://publications.europa.eu/resource/celex/32024R1108) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32024R1108) |  |
 | SUBPARTE Q — IDENTIFICAÇÃO DE PRODUTOS, PEÇAS, EQUIPAMENTOS, UNIDADES DE CONTROLO E DE MONITORIZAÇÃO (CMU) E SEUS COMPONENTES |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32022R0201) |  |
 | Apêndices |  |

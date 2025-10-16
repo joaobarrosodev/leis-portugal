@@ -130,7 +130,7 @@ b) As condições especiais contêm as normas de segurança que a Agência consi
 
 A Agência deve estabelecer a fundamentação da certificação de tipo e notificá-la ao requerente de um certificado-tipo ou de um certificado-tipo restrito. A fundamentação da certificação de tipo deve consistir no seguinte:
 
-a) [**►M15**](http://publications.europa.eu/resource/celex/32024R1108) As especificações de certificação de aeronavegabilidade designadas pela Agência aplicáveis ao produto, ao UAS ou à CMU na data do pedido de certificado, conforme aplicável na data de pedido desse certificado e qualquer outra condição especial prevista pela Agência em conformidade com o ponto 21.B.75, alínea a), salvo se:**◄**
+a) [**►M16**](http://publications.europa.eu/resource/celex/32024R1108) As especificações de certificação de aeronavegabilidade designadas pela Agência aplicáveis ao produto, ao UAS ou à CMU na data do pedido de certificado, conforme aplicável na data de pedido desse certificado e qualquer outra condição especial prevista pela Agência em conformidade com o ponto 21.B.75, alínea a), salvo se:**◄**
 
 1. o requerente optar por cumprir, ou for obrigado a cumprir em conformidade com o ponto 21.A.15, alínea f), especificações de certificação que só passaram a ser aplicáveis após a data do pedido; se o requerente optar por cumprir uma especificação de certificação que só passou a ser aplicável após a data do requerimento, a Agência deve incluir na fundamentação da certificação de tipo qualquer outra especificação de certificação diretamente relacionada; ou
 

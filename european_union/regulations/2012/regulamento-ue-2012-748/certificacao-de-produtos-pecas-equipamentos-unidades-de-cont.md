@@ -4,7 +4,7 @@
 
 2.
 
-[**►M15**](http://publications.europa.eu/resource/celex/32024R1108) Em derrogação do n.º 1, podem ser emitidos certificados, em alternativa, conforme especificado no anexo I-B (parte 21 - Light) para os seguintes produtos à exceção das aeronaves não tripuladas:**◄**
+[**►M16**](http://publications.europa.eu/resource/celex/32024R1108) Em derrogação do n.º 1, podem ser emitidos certificados, em alternativa, conforme especificado no anexo I-B (parte 21 - Light) para os seguintes produtos à exceção das aeronaves não tripuladas:**◄**
 
 a) Um avião com uma massa máxima à descolagem (MTOM) igual ou inferior a 2 000 kg e uma configuração operacional máxima de quatro lugares de passageiros;
 
@@ -24,7 +24,7 @@ h) Um giroplano.
 
 3.
 
-[**►M15**](http://publications.europa.eu/resource/celex/32024R1108) Em derrogação dos n.^os^ 1 e 2, pode, em alternativa, ser feita uma declaração de conformidade do projeto, conforme especificado no anexo I-B (parte 21 - Light), para os seguintes produtos à exceção das aeronaves não tripuladas:**◄**
+[**►M16**](http://publications.europa.eu/resource/celex/32024R1108) Em derrogação dos n.^os^ 1 e 2, pode, em alternativa, ser feita uma declaração de conformidade do projeto, conforme especificado no anexo I-B (parte 21 - Light), para os seguintes produtos à exceção das aeronaves não tripuladas:**◄**
 
 a) Um avião com uma MTOM equivalente ou inferior a 1 200 kg, não alimentado a jato e com uma configuração operacional máxima de dois lugares de passageiros;
 

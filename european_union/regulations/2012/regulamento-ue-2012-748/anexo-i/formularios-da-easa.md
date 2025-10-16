@@ -14,7 +14,7 @@ Apêndice V — Formulário 24 da AESA — Certificado de aeronavegabilidade res
 
 Apêndice VI — Formulário 25 da AESA — Certificado de aeronavegabilidade
 
-Apêndice VII — [**►M17**](http://publications.europa.eu/resource/celex/32025R1065) —————**◄**
+Apêndice VII — [**►M18**](http://publications.europa.eu/resource/celex/32025R1065) —————**◄**
 
 Apêndice VIII — Formulário 52 da AESA — Declaração de Conformidade da aeronave/do sistema de aeronave não tripulada
 

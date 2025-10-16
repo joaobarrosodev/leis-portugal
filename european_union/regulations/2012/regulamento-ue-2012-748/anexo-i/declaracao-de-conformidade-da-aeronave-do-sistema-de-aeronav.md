@@ -2,15 +2,15 @@
 
 | **DECLARAÇÃO DE CONFORMIDADE DA AERONAVE/DO SISTEMA DE AERONAVE NÃO TRIPULADA** |  |  |
 | --- | --- | --- |
-| 1. Estado de fabrico | 2. [ESTADO-MEMBRO] [(^*1^)](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0017) Estado-Membro da União Europeia [(^*2^)](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0018) | 3. N.º de referência da declaração: |
+| 1. Estado de fabrico | 2. [ESTADO-MEMBRO] [(^*1^)](http://publications.europa.eu/resource/cellar/645b46d5-c495-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0018) Estado-Membro da União Europeia [(^*2^)](http://publications.europa.eu/resource/cellar/645b46d5-c495-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0019) | 3. N.º de referência da declaração: |
 | 4. Entidade |  |  |
 | 5. Tipo de aeronave | 6. N.º de referência do certificado-tipo: |  |
 | 7. Matrícula ou marca da aeronave | 8. N.º de identificação da entidade de produção: |  |
-| 9. Detalhes do motor/hélice/unidade de controlo e de monitorização [(^*3^)](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0019) |  |  |
-| 10. Alterações e/ou boletins de serviço [(^*3^)](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0019) |  |  |
+| 9. Detalhes do motor/hélice/unidade de controlo e de monitorização [(^*3^)](http://publications.europa.eu/resource/cellar/645b46d5-c495-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0020) |  |  |
+| 10. Alterações e/ou boletins de serviço [(^*3^)](http://publications.europa.eu/resource/cellar/645b46d5-c495-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0020) |  |  |
 | 11. Diretivas de aeronavegabilidade |  |  |
 | 12. Concessões |  |  |
-| 13. Isenções, renúncias ou derrogações [(^*3^)](http://publications.europa.eu/resource/cellar/ad098cdf-40c3-11f0-b9f2-01aa75ed71a1.0019.02/DOC_2#E0019) |  |  |
+| 13. Isenções, renúncias ou derrogações [(^*3^)](http://publications.europa.eu/resource/cellar/645b46d5-c495-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0020) |  |  |
 | 14. Observações |  |  |
 | 15. Certificado de aeronavegabilidade |  |  |
 | 16. Requisitos adicionais |  |  |
