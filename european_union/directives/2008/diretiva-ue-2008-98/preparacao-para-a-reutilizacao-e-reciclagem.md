@@ -6,9 +6,13 @@ Os Estados-Membros tomam medidas para promover uma reciclagem de alta qualidade 
 
 Sem prejuízo do disposto no artigo 10.º, n.^os^ 2 e 3, os Estados-Membros estabelecem a recolha seletiva pelo menos para o papel, o metal, o plástico e o vidro, e, até 1 de janeiro de 2025, para os têxteis.
 
+A fim de cumprir os objetivos do presente artigo, os Estados-Membros asseguram a existência de infraestruturas necessárias para a recolha seletiva de resíduos, nomeadamente uma cobertura material e territorial suficiente dos pontos de recolha seletiva, nos termos do artigo 28.º, n.º 3, alínea c-B).
+
 Os Estados-Membros tomam medidas para promover a demolição seletiva, a fim de permitir a remoção e a manipulação segura das substâncias perigosas e de facilitar a reutilização e a reciclagem de alta qualidade através da remoção seletiva de materiais, e a fim de assegurar a criação de sistemas de triagem de resíduos de construção e demolição, pelo menos, para a madeira, as frações minerais (betão, tijolos, ladrilhos, telhas e materiais cerâmicos, pedra), o metal, o vidro, o plástico e o gesso.
 
-2. A fim de cumprir os objetivos da presente diretiva e avançar rumo a uma economia circular europeia, dotada de um elevado nível de eficiência dos recursos, os Estados-Membros tomam as medidas necessárias para assegurar o cumprimento das seguintes metas:
+2.
+
+A fim de cumprir os objetivos da presente diretiva e avançar rumo a uma economia circular europeia, dotada de um elevado nível de eficiência dos recursos, os Estados-Membros tomam as medidas necessárias para assegurar o cumprimento das seguintes metas:
 
 a) Até 2020, a preparação para a reutilização e a reciclagem de resíduos como, pelo menos, papel, metal, plástico e vidro domésticos, e possivelmente com outra origem desde que esses fluxos de resíduos sejam semelhantes aos resíduos domésticos, sofrem um aumento mínimo global de 50 % em peso;
 
@@ -20,7 +24,9 @@ d) Até 2030, a preparação para a reutilização e a reciclagem de resíduos u
 
 e) Até 2035, a preparação para a reutilização e a reciclagem de resíduos urbanos devem aumentar para um mínimo de 65 %, em peso.
 
-3. Os Estados-Membros podem prorrogar os prazos para cumprimento das metas a que se refere o n.º 2, alíneas c), d) e e), por um máximo de cinco anos, desde que:
+3.
+
+Os Estados-Membros podem prorrogar os prazos para cumprimento das metas a que se refere o n.º 2, alíneas c), d) e e), por um máximo de cinco anos, desde que:
 
 a) Tenha preparado para a reutilização e reciclado menos de 20 %, ou depositado em aterro mais de 60 %, dos seus resíduos urbanos produzidos em 2013, tal como comunicados no âmbito do Questionário Conjunto da OCDE e do Eurostat; e
 
@@ -28,7 +34,9 @@ b) O mais tardar 24 meses antes do termo do respetivo prazo fixado no n.º 2, al
 
 4. No prazo de três meses a contar da receção do plano de execução apresentado por força do n.º 3, alínea b), a Comissão pode solicitar a um Estado-Membro que reveja esse plano se a Comissão considerar que o plano não cumpre os requisitos estabelecidos no anexo IV-B. O Estado-Membro em causa apresenta um plano revisto no prazo de três meses a contar da receção do pedido da Comissão.
 
-5. Em caso de prorrogação do prazo para cumprimento das metas nos termos do n.º 3, o Estado-Membro em causa toma as medidas necessárias para aumentar a preparação para a reutilização e a reciclagem de resíduos urbanos:
+5.
+
+Em caso de prorrogação do prazo para cumprimento das metas nos termos do n.º 3, o Estado-Membro em causa toma as medidas necessárias para aumentar a preparação para a reutilização e a reciclagem de resíduos urbanos:
 
 a) Para um mínimo de 50 % até 2025, em caso de prorrogação do prazo para o cumprimento da meta a que se refere o n.º 2, alínea c);
 

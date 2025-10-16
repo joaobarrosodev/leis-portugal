@@ -4,7 +4,7 @@
 
 São excluídos do âmbito de aplicação da presente directiva:
 
-a) Os efluentes gasosos lançados na atmosfera;
+a) Os efluentes gasosos lançados na atmosfera e o dióxido de carbono captado e transportado para efeitos de armazenamento geológico e geologicamente armazenado nos termos da Diretiva 2009/31/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 b) A terra (*in situ*), incluindo os solos contaminados não escavados e os edifícios com ligação permanente ao solo;
 
@@ -26,9 +26,9 @@ b) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo R
 
 c) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º 1774/2002;
 
-d) Os resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais e da exploração de pedreiras, abrangidos pela Directiva 2006/21/CE do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativa à gestão dos resíduos de indústrias extractivas ([^1^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0001));
+d) Os resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais e da exploração de pedreiras, abrangidos pela Directiva 2006/21/CE do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativa à gestão dos resíduos de indústrias extractivas ([^2^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0002));
 
-e) As substâncias que se destinam a ser utilizadas como matérias-primas para alimentação animal na aceção do artigo 3.º, n.º 2, alínea g), do Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0002)) e que não são nem contêm subprodutos animais.
+e) As substâncias que se destinam a ser utilizadas como matérias-primas para alimentação animal na aceção do artigo 3.º, n.º 2, alínea g), do Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0003)) e que não são nem contêm subprodutos animais.
 
 3. Sem prejuízo do cumprimento das obrigações decorrentes da demais legislação comunitária aplicável, os sedimentos deslocados no interior das águas de superfície para efeitos de gestão das águas e dos cursos de água, de prevenção de inundações ou de atenuação dos efeitos de inundações e secas ou da recuperação de terras são excluídos do âmbito de aplicação da presente directiva caso se prove que tais sedimentos não são perigosos.
 

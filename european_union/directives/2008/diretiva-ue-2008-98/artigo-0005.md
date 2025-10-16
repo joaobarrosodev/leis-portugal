@@ -20,4 +20,4 @@ Os referidos atos de execução são adotados pelo procedimento de exame a que s
 
 3. Caso não tenham sido definidos critérios a nível da União ao abrigo do n.º 2, os Estados-Membros podem estabelecer critérios pormenorizados sobre a aplicação das condições estabelecidas no n.º 1 a substâncias ou objetos específicos.
 
-Os Estados-Membros notificam a Comissão dos referidos critérios pormenorizados em conformidade com a Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0004)), nos casos em que essa diretiva assim o exija.
+Os Estados-Membros notificam a Comissão dos referidos critérios pormenorizados em conformidade com a Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0009)), nos casos em que essa diretiva assim o exija.

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-07-31 | DIRETIVA (UE) 2015/1127 |
 | 2018-07-05 | REGULAMENTO (UE) 2017/997 DO CONSELHO de 8 de junho de 2017 e mais 1 ato |
 | 2024-02-18 | REGULAMENTO (UE) 2023/1542 |
+| 2025-10-16 | DIRETIVA (UE) 2025/1892 |

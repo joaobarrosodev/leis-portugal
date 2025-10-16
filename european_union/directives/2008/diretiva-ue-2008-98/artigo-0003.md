@@ -20,7 +20,39 @@ b) Resíduos de recolha indiferenciada e resíduos de recolha seletiva de outras
 
 4. «Biorresíduos», os resíduos biodegradáveis de jardins e parques, os resíduos alimentares e de cozinha das habitações, dos escritórios, dos restaurantes, dos grossistas, das cantinas, das unidades de *catering* e retalho, e os resíduos similares das unidades de transformação de alimentos;
 
-4-A. «Resíduos alimentares», todos os géneros alimentícios na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/280c8bff-d598-11ee-b9d9-01aa75ed71a1.0019.02/DOC_2#E0003)) que se tornaram resíduos;
+4-A. «Resíduos alimentares», todos os géneros alimentícios na aceção do artigo 2.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0004)) que se tornaram resíduos;
+
+4-B. «Produtor de produtos têxteis, relacionados com os têxteis ou de calçado enumerados no anexo IV-C», qualquer fabricante, importador ou distribuidor ou outra pessoa singular ou coletiva que, independentemente da técnica de venda utilizada, inclusive por meio de contratos à distância na aceção do artigo 2.º, ponto 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0005)):
+
+a) Esteja estabelecido num Estado-Membro e fabrique produtos têxteis, relacionados com os têxteis ou de calçado enumerados no anexo IV-C sob a sua própria denominação ou marca comercial, ou mande concebê-los ou fabricá-los e os forneça pela primeira vez sob a sua própria denominação ou marca comercial no território desse Estado-Membro;
+
+b) Esteja estabelecido num Estado-Membro e revenda no território desse Estado-Membro, sob a sua própria denominação ou marca comercial, produtos têxteis, relacionados com os têxteis ou de calçado enumerados no anexo IV-C fabricados por outros operadores económicos e nos quais não figure a denominação, a marca ou a marca comercial desses outros operadores económicos;
+
+c) Esteja estabelecido num Estado-Membro e forneça pela primeira vez no território desse Estado-Membro, a título profissional, produtos têxteis, relacionados com os têxteis ou de calçado enumerados no anexo IV-C provenientes de outro Estado-Membro ou de um país terceiro; ou
+
+d) Venda produtos têxteis, relacionados com os têxteis ou de calçado enumerados no anexo IV-C por meio de contratos à distância diretamente a utilizadores finais, sejam ou não agregados familiares, num Estado-Membro e esteja estabelecido noutro Estado-Membro ou num país terceiro.
+
+4-C. «Disponibilização no mercado», fornecimento de produtos têxteis, relacionados com os têxteis ou de calçado enumerados no anexo IV-C para distribuição ou utilização no mercado de um Estado-Membro no âmbito de uma atividade comercial, a título oneroso ou gratuito;
+
+4-D. «Organização competente em matéria de responsabilidade do produtor», uma entidade jurídica que organiza financeiramente, ou financeira e operacionalmente, o cumprimento das obrigações decorrentes da responsabilidade alargada do produtor em nome dos produtores;
+
+4-E. «Plataforma em linha», uma plataforma em linha na aceção do artigo 3.º, alínea i), do Regulamento (UE) 2022/2065 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0006));
+
+4-F. «Prestador de serviços de execução», um prestador de serviços de execução na aceção do artigo 3.º, ponto 11, do Regulamento (UE) 2019/1020 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0007));
+
+4-G. «Consumidor», uma pessoa singular que atue com fins que não se incluam no âmbito da sua atividade comercial, industrial, artesanal ou profissional;
+
+4-H. «Utilizador final», um utilizador final na aceção do artigo 3.º, ponto 21, do Regulamento (UE) 2019/1020;
+
+4-I. «Entidade da economia social», uma entidade de direito privado que fornece bens ou presta serviços e opera de acordo com os seguintes princípios:
+
+a) primazia das pessoas e da finalidade social ou ambiental sobre o lucro;
+
+b) reinvestimento da totalidade ou da maior parte dos lucros e excedentes na prossecução das suas finalidades sociais ou ambientais e na realização de atividades no interesse dos seus membros ou utilizadores ou da sociedade em geral; e
+
+c) governação democrática ou participativa;
+
+4-J. «Produto de consumo não vendido», um produto de consumo não vendido na aceção do artigo 2.º, ponto 37, do Regulamento (UE) 2024/1781 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/d38341fd-b43b-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0008));
 
 5. «Produtor de resíduos», qualquer pessoa cuja actividade produza resíduos (produtor inicial dos resíduos) ou qualquer pessoa que efectue operações de pré-processamento, de mistura ou outras, que conduzam a uma alteração da natureza ou da composição desses resíduos;
 

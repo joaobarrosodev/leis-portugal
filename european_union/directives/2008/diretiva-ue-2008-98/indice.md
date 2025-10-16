@@ -30,6 +30,8 @@
 
 [Artigo 9.º — Prevenção de resíduos](artigo-0009.md)
 
+[Artigo 9.º-A — Prevenção da criação de resíduos alimentares](artigo-0009-a.md)
+
 [Artigo 10.º — Valorização](artigo-0010.md)
 
 [Artigo 11.º](artigo-0011.md)
@@ -66,6 +68,14 @@
 
 [Artigo 22.º — Biorresíduos](artigo-0022.md)
 
+[Artigo 22.º-A — Regime de responsabilidade alargada do produtor relativamente a têxteis](artigo-0022-a.md)
+
+[Artigo 22.º-B — Registo de produtores de produtos têxteis, relacionados com os têxteis ou de calçado](artigo-0022-b.md)
+
+[Artigo 22.º-C — Organizações competentes em matéria de responsabilidade do produtor relativamente a têxteis](artigo-0022-c.md)
+
+[Artigo 22.º-D — Gestão dos resíduos têxteis](artigo-0022-d.md)
+
 ## CAPÍTULO IV
 
 ### LICENÇAS E REGISTOS
@@ -87,6 +97,8 @@
 [Artigo 28.º — Planos de gestão de resíduos](artigo-0028.md)
 
 [Artigo 29.º — Programas de prevenção de resíduos](artigo-0029.md)
+
+[Artigo 29.º-A — Programas de prevenção de resíduos alimentares](artigo-0029-a.md)
 
 [Artigo 30.º — Avaliação e revisão dos planos e programas](artigo-0030.md)
 
@@ -122,6 +134,8 @@
 
 [Artigo 41.º — Revogação e disposições transitórias](artigo-0041.md)
 
+[Artigo 41.º-A — Revisão](artigo-0041-a.md)
+
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
 
 [Artigo 43.º — Destinatários](artigo-0043.md)
@@ -150,11 +164,19 @@
 
 ## ANEXO IV-A
 
-[EXEMPLOS DE INSTRUMENTOS ECONÓMICOS E OUTRAS MEDIDAS PARA INCENTIVAR A APLICAÇÃO DA HIERARQUIA DOS RESÍDUOS REFERIDA NO ARTIGO 4.º, N.º 3 (^17^)](anexo-iv-a/exemplos-de-instrumentos-economicos-e-outras-medidas-para-in.md)
+[EXEMPLOS DE INSTRUMENTOS ECONÓMICOS E OUTRAS MEDIDAS PARA INCENTIVAR A APLICAÇÃO DA HIERARQUIA DOS RESÍDUOS REFERIDA NO ARTIGO 4.º, N.º 3 (^30^)](anexo-iv-a/exemplos-de-instrumentos-economicos-e-outras-medidas-para-in.md)
 
 ## ANEXO IV-B
 
 [PLANO DE EXECUÇÃO A APRESENTAR NOS TERMOS DO ARTIGO 11.º, N.º 3](anexo-iv-b/plano-de-execucao-a-apresentar-nos-termos-do-artigo-11-o-n-o.md)
+
+## ANEXO IV-C
+
+### PRODUTOS ABRANGIDOS PELO ÂMBITO DA RESPONSABILIDADE ALARGADA DO PRODUTOR RELATIVAMENTE A DETERMINADOS PRODUTOS TÊXTEIS, RELACIONADOS COM OS TÊXTEIS E DE CALÇADO
+
+[Parte I](anexo-iv-c/parte-i.md)
+
+[Parte II](anexo-iv-c/parte-ii.md)
 
 [ANEXO V](anexo-v/anexo.md)
 

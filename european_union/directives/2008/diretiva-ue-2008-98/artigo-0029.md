@@ -8,6 +8,6 @@ Esses programas devem ser integrados nos planos de gestão de resíduos exigidos
 
 Essas medidas e objectivos têm por fim dissociar o crescimento económico dos impactos ambientais relacionados com a geração de resíduos.
 
-2-A. Os Estados-Membros adotam programas específicos de prevenção de resíduos alimentares no âmbito dos seus programas de prevenção de resíduos.
+2-A. Os Estados-Membros adotam programas específicos de prevenção de resíduos alimentares, que podem ser apresentados no âmbito dos seus programas de prevenção de resíduos.
 
 5. A Comissão cria um sistema de partilha de informações sobre as melhores práticas relativas à prevenção de resíduos e elabora orientações destinadas a assistir os Estados-Membros na preparação dos programas.
