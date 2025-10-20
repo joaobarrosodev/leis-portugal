@@ -4,7 +4,7 @@
 
 2 - A aplicação do regime de tramitação eletrónica previsto na Portaria n.º 280/2013, de 29 de agosto, na redação dada pela presente portaria, aos processos nos tribunais da Relação ocorre a partir do dia 9 de outubro de 2018.
 
-3 - O disposto no artigo 19.º da Portaria n.º 280/2013, de 29 de agosto, na redação dada pela presente portaria, é voluntário para os atos praticados nos processos nos tribunais da Relação por juízes desembargadores até à cessação, determinada por portaria, do período de implementação do sistema informático de suporte à atividade dos tribunais nos tribunais da Relação, competindo à secretaria, nos casos em que os atos sejam praticados em suporte de papel, proceder à digitalização e inserção do ato no sistema informático de suporte à atividade dos tribunais.
+3 - (Revogado.)
 
 4 - Aplica-se a partir de 27 de novembro de 2018:
 
@@ -43,5 +43,7 @@ d) O disposto nos artigos 1.º e 3.º da Portaria n.º 246/2016, de 7 de setembr
 6 - O disposto na Portaria n.º 209/2017, de 13 de julho, aplica-se ao Supremo Tribunal de Justiça, ao Supremo Tribunal Administrativo, aos tribunais da Relação e aos tribunais centrais administrativos a partir de 11 de dezembro.
 
 7 - O disposto na Portaria n.º 178/2017, de 30 de maio, na redação dada pela presente portaria, aplica-se ao Supremo Tribunal Administrativo e aos tribunais centrais administrativos a partir de 11 de dezembro de 2018.
+
+> Alterado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 93/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/93-2019-121665682), em vigor a partir de 2019-03-29
