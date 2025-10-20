@@ -12,6 +12,8 @@
 
 6 - O disposto no n.º 1 não se aplica na fase de inquérito do processo penal, devendo o responsável pelo prévio pagamento da taxa de justiça juntar ao processo o documento comprovativo do pagamento, nos termos do n.º 4.
 
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2024/1 - Diário da República n.º 200/2024, Série I de 2024-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/266-2024-890961427), em vigor a partir de 2024-12-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170/2017 - Diário da República n.º 101/2017, Série I de 2017-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/170-2017-107078025), em vigor a partir de 2017-05-29

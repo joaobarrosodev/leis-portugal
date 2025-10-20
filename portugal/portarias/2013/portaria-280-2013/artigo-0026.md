@@ -9,3 +9,5 @@
 4 - A declaração feita pelo mandatário, nos formulários, da data em que procedeu ou vai proceder ao envio dos documentos referidos no número anterior dispensa o envio de documento comprovativo desse envio, sem prejuízo de o juiz poder determinar a sua apresentação, caso a data declarada seja contestada ou exista outro motivo que o justifique.
 
 5 - Nos casos em que o mandatário declare, nos formulários, que vai proceder ao envio da notificação à contraparte, esse envio deve ser feito no prazo máximo de um dia útil.
+
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20

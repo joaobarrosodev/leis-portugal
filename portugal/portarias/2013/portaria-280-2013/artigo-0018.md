@@ -22,6 +22,8 @@ g) As informações que os intervenientes pretendam consignar.
 
 4 - Declarada a conclusão da distribuição, a ata é assinada pelo juiz, pelo magistrado do Ministério Público, pelo oficial de justiça e pelo advogado.
 
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 86/2023 - Diário da República n.º 61/2023, Série I de 2023-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/86-2023-210982935), em vigor a partir de 2023-05-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27

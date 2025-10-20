@@ -50,6 +50,8 @@ o) Comunicações previstas no artigo 477.º do Código de Processo Penal, por t
 
 7 - (Revogado.)
 
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2024/1 - Diário da República n.º 200/2024, Série I de 2024-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/266-2024-890961427), em vigor a partir de 2024-12-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 86/2023 - Diário da República n.º 61/2023, Série I de 2023-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/86-2023-210982935), em vigor a partir de 2023-05-11
