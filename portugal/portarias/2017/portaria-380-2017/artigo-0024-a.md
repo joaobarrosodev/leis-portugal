@@ -8,4 +8,6 @@
 
 4 - Aplica-se à consulta eletrónica de processos nos termos do presente artigo o disposto no n.º 3 do artigo anterior.
 
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20
+
 > Aditado pelo/a Artigo 5.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30

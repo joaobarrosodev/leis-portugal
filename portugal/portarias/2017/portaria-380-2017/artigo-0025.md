@@ -25,3 +25,5 @@ d) Comunicações internas;
 e) Certidões negativas resultantes da consulta às bases de dados de serviços da Administração Pública através de meios eletrónicos.
 
 3 - Em caso de recurso ou reclamação dirigida a tribunal superior, o suporte físico deve incluir os articulados, a decisão recorrida, as alegações e as contra-alegações apresentadas.
+
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20

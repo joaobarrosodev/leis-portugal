@@ -11,3 +11,5 @@
 5 - O regime previsto na presente portaria aplica-se aos processos e incidentes instaurados ou deduzidos antes de 1 de janeiro de 2004 a partir de 3 de maio de 2018, constando obrigatoriamente do processo eletrónico apenas os atos praticados após esta data.
 
 6 - A aplicação da presente portaria aos processos e incidentes referidos no número anterior determina a sua renumeração, devendo o tribunal notificar as partes do novo número único de identificação do processo atribuído ao processo ou incidente.
+
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20

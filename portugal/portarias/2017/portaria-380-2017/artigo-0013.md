@@ -34,4 +34,6 @@ b) Se verificar alguma irregularidade ou erro.
 
 11 - Cabe ao juiz que preside declarar a conclusão das operações de distribuição.
 
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 86/2023 - Diário da República n.º 61/2023, Série I de 2023-03-27](https://diariodarepublica.pt/dr/detalhe/portaria/86-2023-210982935), em vigor a partir de 2023-05-11

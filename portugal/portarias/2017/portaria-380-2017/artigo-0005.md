@@ -21,3 +21,5 @@ a) Cujo suporte físico não seja em papel ou cujo papel tenha uma espessura sup
 b) Em formatos superiores a A4.
 
 6 - A entrega dos documentos referidos no número anterior deve ser efetuada na secretaria do tribunal no prazo de cinco dias após o envio dos formulários e ficheiros.
+
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20

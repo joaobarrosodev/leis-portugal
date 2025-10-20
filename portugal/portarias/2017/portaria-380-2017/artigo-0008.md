@@ -9,3 +9,5 @@
 4 - Nos casos em que a lei exija a junção de documento comprovativo do pagamento das quantias a que se refere o n.º 1, o mesmo é apresentado por transmissão eletrónica de dados, nos termos da alínea b) do n.º 1 do artigo 5.º
 
 5 - O pedido ou a concessão do benefício do apoio judiciário são comprovados através da apresentação, por transmissão eletrónica de dados, dos correspondentes documentos comprovativos, nos termos definidos para os restantes documentos na alínea b) do n.º 1 do artigo 5.º
+
+> Revogado pelo/a Artigo 40.º do/a [Portaria n.º 350-A/2025/1 - Diário da República n.º 195/2025, Suplemento, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/350-a-2025-939191643), em vigor a partir de 2025-10-20
