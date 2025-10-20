@@ -1,0 +1,3 @@
+### 6. CONDIÇÕES PARA A APLICAÇÃO DAS EMISSÕES REAIS INCORPORADAS PARA AS EMISSÕES INDIRETAS
+
+Um declarante CBAM autorizado pode aplicar emissões reais incorporadas em vez de valores predefinidos para o cálculo a que se refere o artigo 7.º, n.º 4, se puder demonstrar uma ligação técnica direta entre a instalação em que a mercadoria importada é produzida e a fonte de produção de eletricidade, ou se o operador dessa instalação tiver celebrado um contrato de aquisição de eletricidade com um produtor de eletricidade localizado num país terceiro relativo a uma quantidade de eletricidade equivalente à quantidade para a qual se requer a utilização de um valor específico.

@@ -1,0 +1,5 @@
+###### Artigo 13.º — Sigilo profissional e divulgação de informações
+
+1. Todas as informações obtidas pela autoridade competente ou pela Comissão no exercício das respetivas funções, que sejam de caráter confidencial ou prestadas a título confidencial estão cobertas pela obrigação de sigilo profissional. Essas informações não devem ser divulgadas pelas autoridades competentes nem pela Comissão sem autorização prévia expressa da pessoa ou da autoridade que as facultou ou por força do direito do direito nacional ou da União.
+
+2. Em derrogação do disposto no n.º 1, as autoridades competentes e a Comissão podem partilhar essas informações entre si, com as autoridades aduaneiras, as autoridades responsáveis por sanções administrativas ou penais e a Procuradoria Europeia, a fim de assegurar que as pessoas cumprem as obrigações que lhes incumbem por força do presente regulamento e da aplicação da legislação aduaneira. As informações partilhadas são abrangidas pelo sigilo profissional e não devem ser divulgadas a qualquer outra pessoa ou autoridade, exceto por força do direito nacional ou da União.

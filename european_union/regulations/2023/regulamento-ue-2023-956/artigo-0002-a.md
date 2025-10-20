@@ -1,0 +1,9 @@
+###### Artigo 2.º-A — Isenção de minimis
+
+1. O importador, incluindo quando tenha o estatuto de declarante CBAM autorizado, fica isento das obrigações que lhe incumbem por força do presente regulamento quando a massa líquida das mercadorias importadas num determinado ano civil não exceder cumulativamente o limiar único baseado na massa estabelecido no ponto 1 do anexo VII («limiar único baseado na massa»). Esse limiar aplica-se à massa líquida total das mercadorias ao abrigo de todos os códigos NC, agregada por importador e por ano civil. Nesse caso o importador, incluindo quando tenha o estatuto de declarante CBAM autorizado, declara essa isenção na declaração aduaneira pertinente.
+
+2. Quando, num dado ano civil, o importador, incluindo quando tenha o estatuto de declarante CBAM autorizado, exceder o limiar único baseado na massa, o importador ou o declarante CBAM autorizado fica sujeito a todas as obrigações que lhe incumbem por força do presente regulamento no que diz respeito a todas as emissões incorporadas em todas as mercadorias importadas nesse ano civil.
+
+3. Até 30 de abril de cada ano, a Comissão avalia, com base nos dados de importação relativos aos 12 meses civis anteriores, se o limiar único baseado na massa assegura que o n.º 1 do presente artigo se aplica a um máximo de 1 % das emissões incorporadas nas mercadorias importadas e nos produtos transformados. Se o valor do limiar daí resultante se afastar em mais de 15 toneladas do limiar aplicável, a Comissão adota atos delegados em conformidade com o artigo 28.º para alterar o limiar único baseado na massa utilizando a metodologia estabelecida no ponto 2 do anexo VII. O limiar único baseado na massa alterado é aplicável a partir de 1 de janeiro do ano seguinte.
+
+4. O presente artigo não se aplica às importações de eletricidade ou hidrogénio.

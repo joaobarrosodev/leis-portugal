@@ -1,0 +1,3 @@
+### 4. DETERMINAÇÃO DOS VALORES PREDEFINIDOS A QUE SE REFERE O Artigo 7.º, N.^os^ 2 E 3
+
+Para efeitos da determinação dos valores predefinidos, devem utilizar-se apenas valores reais para determinar as emissões incorporadas. Na ausência de dados reais, podem utilizar-se valores da literatura. Os valores predefinidos devem ser determinados com base nos melhores dados disponíveis. Os melhores dados disponíveis devem basear-se em informações fiáveis e publicamente disponíveis. Os valores predefinidos devem ser revistos periodicamente através dos atos de execução adotados nos termos do artigo 7.º, n.º 7, baseados nas informações mais atualizadas e fiáveis, nomeadamente com base nas informações facultadas por um país terceiro ou grupo de países terceiros.
