@@ -18,7 +18,7 @@ g) Declarar a suspensão da instância;
 
 h) Julgar extinta a instância por causa diversa do julgamento ou julgar findo o recurso, por não haver que conhecer do seu objeto.
 
-2 - Na decisão do objeto do recurso e das questões a apreciar em conferência intervêm, pela ordem de antiguidade no tribunal, os juízes seguintes ao relator.
+2 - (Revogado.)
 
 3 - Salvo o disposto no n.º 6 do artigo 641.º, quando a parte se considere prejudicada por qualquer despacho do relator, que não seja de mero expediente, pode requerer que sobre a matéria do despacho recaia um acórdão; o relator deve submeter o caso à conferência, depois de ouvida a parte contrária.
 
@@ -29,5 +29,7 @@ h) Julgar extinta a instância por causa diversa do julgamento ou julgar findo o
 a) Reclamar, com efeito suspensivo, da decisão proferida sobre a competência relativa da Relação para o Presidente do Supremo Tribunal de Justiça, o qual decide definitivamente a questão;
 
 b) Recorrer nos termos gerais.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 56/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/56-2025-926123336), em vigor a partir de 2025-10-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 55/2021 - Diário da República n.º 157/2021, Série I de 2021-08-13](https://diariodarepublica.pt/dr/detalhe/lei/55-2021-169529624), em vigor a partir de 2021-10-12

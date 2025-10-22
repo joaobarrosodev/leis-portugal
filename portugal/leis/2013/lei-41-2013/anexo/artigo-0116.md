@@ -6,6 +6,8 @@
 
 3 - Declarado o impedimento, a causa passa ao juiz substituto, com exceção do caso previsto no n.º 2 do artigo 84.º.
 
-4 - Nos tribunais superiores observa-se o disposto no n.º 1 do artigo 217.º, se o impedimento respeitar ao relator, ou a causa passa ao juiz imediato, se o impedimento respeitar a qualquer dos adjuntos.
+4 - Nos tribunais superiores observa-se o disposto no artigo 217.º
 
 5 - É sempre admissível recurso da decisão de indeferimento para o tribunal imediatamente superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 56/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/56-2025-926123336), em vigor a partir de 2025-10-22

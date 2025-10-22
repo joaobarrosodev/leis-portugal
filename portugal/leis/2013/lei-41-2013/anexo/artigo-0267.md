@@ -1,4 +1,4 @@
-###### Artigo 267.º — Apensação de ações
+###### Artigo 267.º — Apensação e separação de ações
 
 1 - Se forem propostas separadamente ações que, por se verificarem os pressupostos de admissibilidade do litisconsórcio, da coligação, da oposição ou da reconvenção, pudessem ser reunidas num único processo, é ordenada a junção delas, a requerimento de qualquer das partes com interesse atendível na junção, ainda que pendam em tribunais diferentes, a não ser que o estado do processo ou outra razão especial torne inconveniente a apensação.
 
@@ -8,4 +8,8 @@
 
 4 - Quando se trate de processos que pendam perante o mesmo juiz, pode este determinar, mesmo oficiosamente, ouvidas as partes, a apensação.
 
-5 - Tendo sido penhorados, em execuções distintas, quinhões no mesmo património autónomo ou direitos relativos ao mesmo bem indiviso, pode o juiz, oficiosamente ou a requerimento da parte, ordenar a apensação ao processo em que tenha sido feita a primeira penhora desde que não ocorra nenhuma das circunstâncias previstas no n.º 1 do artigo 709.º.
+5 - Quando um mesmo processo respeite a ações que pudessem ser propostas separadamente, pode ser ordenada a separação delas, oficiosamente ou a requerimento de qualquer das partes com interesse atendível na separação, a não ser que o estado do processo ou outra razão especial torne inconveniente a separação.
+
+6 - Tendo sido penhorados, em execuções distintas, quinhões no mesmo património autónomo ou direitos relativos ao mesmo bem indiviso, pode o juiz, oficiosamente ou a requerimento da parte, ordenar a apensação ao processo em que tenha sido feita a primeira penhora desde que não ocorra nenhuma das circunstâncias previstas no n.º 1 do artigo 709.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 56/2025 - Diário da República n.º 141/2025, Série I de 2025-07-24](https://diariodarepublica.pt/dr/detalhe/lei/56-2025-926123336), em vigor a partir de 2025-10-22

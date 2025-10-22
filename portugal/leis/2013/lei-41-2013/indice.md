@@ -538,7 +538,7 @@
 
 [Artigo 216.º — Como se faz a distribuição](anexo/artigo-0216.md)
 
-[Artigo 217.º — Segunda distribuição](anexo/artigo-0217.md)
+[Artigo 217.º — Nova distribuição](anexo/artigo-0217.md)
 
 [Artigo 218.º — Manutenção do relator, no caso de novo recurso](anexo/artigo-0218.md)
 
@@ -662,7 +662,7 @@
 
 [Artigo 266.º — Admissibilidade da reconvenção](anexo/artigo-0266.md)
 
-[Artigo 267.º — Apensação de ações](anexo/artigo-0267.md)
+[Artigo 267.º — Apensação e separação de ações](anexo/artigo-0267.md)
 
 [Artigo 268.º — Apensação de processos em fase de recurso](anexo/artigo-0268.md)
 
