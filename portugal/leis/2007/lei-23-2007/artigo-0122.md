@@ -34,9 +34,11 @@ o) Que, tendo beneficiado de autorização de residência para estudantes do ens
 
 p) Que, tendo beneficiado de autorização de residência para estudo em instituição de ensino superior nos termos do artigo 91.º ou de autorização de residência para investigação nos termos do artigo 91.º-B, e concluídos, respetivamente, os estudos ou a investigação, pretendam usufruir do período máximo de um ano para procurar trabalho ou criar uma empresa em território nacional compatível com as suas qualificações;
 
-q) Que, tendo beneficiado de visto de estada temporária para atividade de investigação ou altamente qualificada, pretendam exercer em território nacional uma atividade de investigação, uma atividade docente num estabelecimento de ensino superior ou altamente qualificada, subordinada ou independente:
+q) Que, tendo beneficiado de visto de estada temporária para atividade de investigação ou altamente qualificada, pretendam exercer em território nacional uma atividade de investigação, uma atividade docente num estabelecimento de ensino superior ou altamente qualificada, subordinada ou independente;
 
-r) Que façam prova da atividade de investimento, nos termos a que se refere a alínea d) do artigo 3.º
+r) Que façam prova da atividade de investimento, nos termos a que se refere a alínea d) do artigo 3.º;
+
+s) As crianças e jovens acolhidos em instituição pública, cooperativa, social ou privada com acordo de cooperação com o Estado, na sequência e na vigência de um processo de promoção e proteção.
 
 2 - Para efeitos do disposto na alínea m) do número anterior, apenas são consideradas as infrações que se traduzam em condições de desproteção social, de exploração salarial ou de horário, em condições de trabalho particularmente abusivas ou no caso de utilização da atividade de menores em situação ilegal.
 
@@ -51,6 +53,10 @@ r) Que façam prova da atividade de investimento, nos termos a que se refere a a
 7 - Os titulares de autorização de residência concedida com dispensa de visto ao abrigo dos números anteriores gozam dos direitos previstos no artigo 83.º
 
 8 - Sem prejuízo das regras em matéria de reagrupamento familiar, a concessão de autorização de residência nos termos da alínea g) do n.º 1 é extensível a cidadão estrangeiro que acompanhe o requerente na qualidade de acompanhante ou cuidador informal, podendo ser solicitada em simultâneo.
+
+> Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2020-08-26
 

@@ -6,9 +6,11 @@
 
 3 - Decorrido o prazo previsto no número anterior, pode ainda qualquer cidadão solicitar ao curador de menores que se substitua aos progenitores e requeira a concessão do estatuto para os menores.
 
-4 - As crianças e jovens de nacionalidade estrangeira acolhidos em instituição pública, cooperativa, social ou privada com acordo de cooperação com o Estado, na sequência de um processo de promoção e proteção, beneficiam do estatuto de residente nos termos da alínea b) do n.º 1 e do n.º 2 do artigo 123.º
+4 - (Revogado).
 
 5 - Os menores estrangeiros não nascidos em território português, mas que nele se encontrem, beneficiam de estatuto de residente idêntico ao concedido àquelas pessoas que sobre eles exerçam efetivamente as responsabilidades parentais, para efeitos, nomeadamente, de atribuição da prestação de abono de família e do número de identificação de segurança social.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 

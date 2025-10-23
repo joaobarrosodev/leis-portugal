@@ -4,13 +4,17 @@
 
 a) Por razões de interesse nacional;
 
-b) Por razões humanitárias;
+b) Por razões humanitárias, designadamente atendendo ao superior interesse da criança;
 
 c) Por razões de interesse público decorrentes do exercício de uma actividade relevante no domínio científico, cultural, desportivo, económico ou social.
 
-2 - Consideram-se incluídas na previsão da alínea b) do número anterior as situações de crianças e jovens de nacionalidade estrangeira acolhidos em instituição pública, cooperativa, social ou privada com acordo de cooperação com o Estado, na sequência de um processo de promoção e proteção, nos termos da alínea k) do n.º 1 do artigo 58.º da Lei de Proteção de Crianças e Jovens em Perigo, aprovada em anexo à Lei n.º 147/99, de 1 de setembro.
+2 - (Revogado.)
 
 3 - As decisões do membro do Governo responsável pela área das migrações sobre os pedidos de autorização de residência que sejam formulados ao abrigo do regime excecional previsto no presente artigo devem ser devidamente fundamentadas.
+
+> Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

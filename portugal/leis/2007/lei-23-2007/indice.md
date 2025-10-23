@@ -208,7 +208,7 @@
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
-[Artigo 57.º-A — Visto para procura de trabalho](artigo-0057-a.md)
+[Artigo 57.º-A — Visto para procura de trabalho qualificado](artigo-0057-a.md)
 
 ##### Subsecção iii — Visto de residência
 
@@ -303,6 +303,8 @@
 #### Secção II — Autorização de residência
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
+
+[Artigo 87.º-B — Tutela jurisdicional](artigo-0087-b.md)
 
 ##### Subsecção I — Autorização de residência para exercício de atividade profissional
 

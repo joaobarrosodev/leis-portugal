@@ -32,6 +32,12 @@ a) Tenha entrado no território nacional não acompanhado nem se encontre a carg
 
 b) Seja abandonado após a sua entrada em território nacional.
 
+6 - O direito ao reagrupamento de cônjuge ou equiparado depende de o casamento ou a união de facto serem válidos e reconhecidos nos termos da lei portuguesa, e de o requerente do reagrupamento e o seu cônjuge ou equiparado terem uma idade mínima de 18 anos à data do pedido.
+
+> Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2015 - Diário da República n.º 125/2015, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-2015-67637970), em vigor a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

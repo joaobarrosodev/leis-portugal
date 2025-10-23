@@ -1,12 +1,16 @@
 ###### Artigo 105.º — Prazo
 
-1 - Logo que possível, e em todo o caso no prazo de três meses, a AIMA, I. P., notifica por escrito a decisão ao requerente.
+1 - O pedido deve ser decidido no prazo de nove meses.
 
-2 - Em circunstâncias excepcionais associadas à complexidade da análise do pedido, o prazo a que se refere o número anterior pode ser prorrogado por três meses, sendo o requerente informado desta prorrogação.
+2 - Com exceção dos casos previstos nos n.os 1 e 2 do artigo 98.º, o prazo a que se refere o número anterior pode ser prorrogado, em circunstâncias excecionais associadas à complexidade da análise do pedido, pelo órgão competente para a decisão final por igual período, sendo o requerente informado desta prorrogação.
 
-3 - Corresponde a deferimento tácito do pedido a ausência de decisão no prazo de seis meses.
+3 - (Revogado.)
 
-4 - Em caso de deferimento tácito, a AIMA, I. P., certifica-o, a pedido do interessado, comunicando-o, no prazo de 48 horas, à Direção-Geral dos Assuntos Consulares e Comunidades Portuguesas, para efeitos de emissão do visto de residência nos termos do artigo 64.º
+4 - (Revogado.)
+
+> Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 

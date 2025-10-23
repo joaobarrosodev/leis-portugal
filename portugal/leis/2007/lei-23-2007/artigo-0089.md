@@ -12,13 +12,17 @@ d) Estejam inscritos na segurança social;
 
 e) Quando exigível, apresentem declaração da ordem profissional respectiva de que preenchem os respectivos requisitos de inscrição.
 
-2 - [Revogado.]
+2 - (Revogado.)
 
 3 - O titular de uma autorização de residência para exercício de uma actividade profissional independente pode exercer uma actividade profissional subordinada, sendo aplicável, com as necessárias adaptações, o disposto no artigo anterior, mediante substituição do título de residência.
 
-4 - [Revogado.]
+4 - É concedida autorização de residência ao nacional de Estado terceiro que desenvolva projeto empreendedor, incluindo a criação de empresa de base inovadora, integrado em incubadora certificada nos termos definidos por portaria dos membros do Governo responsáveis pelas áreas das migrações, administração interna e da economia, desde que preencha os requisitos gerais do artigo 77.º, com dispensa do estabelecido na alínea a) do seu n.º 1.
 
-5 - [Revogado.]
+5 - (Revogado.)
+
+> Nota: [Artigo 8.º, Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426) O disposto na presente Lei, com a redação dada pela Lei n.º 61/2025, de 22 de outubro, aplica-se aos procedimentos administrativos e processos judiciais iniciados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2025 - Diário da República n.º 204/2025, Série I de 2025-10-22](https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426), em vigor a partir de 2025-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37-A/2024 - Diário da República n.º 106/2024, Suplemento, Série I de 2024-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979), em vigor a partir de 2024-06-04
 
