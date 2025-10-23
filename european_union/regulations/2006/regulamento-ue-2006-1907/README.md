@@ -34,3 +34,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-04-22 | REGULAMENTO (UE) 2025/660 DA COMISSÃO de 1 de abril de 2025 |
 | 2025-06-23 | REGULAMENTO (UE) 2025/1090 DA COMISSÃO de 2 de junho de 2025 |
 | 2025-09-01 | REGULAMENTO (UE) 2025/1731 |
+| 2025-10-23 | REGULAMENTO (UE) 2025/1988 |
