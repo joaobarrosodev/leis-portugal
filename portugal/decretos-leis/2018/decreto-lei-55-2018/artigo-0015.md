@@ -1,8 +1,8 @@
 ###### Artigo 15.º — Cidadania e Desenvolvimento
 
-1 - No âmbito da Estratégia Nacional da Educação para a Cidadania, a componente Cidadania e Desenvolvimento é desenvolvida de acordo com o disposto nos números seguintes.
+1 - A componente de Cidadania e Desenvolvimento é desenvolvida pelas escolas no âmbito da Estratégia Nacional de Educação para a Cidadania e de acordo com o disposto nos números seguintes.
 
-2 - Cabe a cada escola aprovar a sua estratégia de educação para a cidadania, definindo:
+2 - Cabe a cada escola aprovar a sua estratégia de educação para a cidadania.
 
 a) Os domínios, os temas e as aprendizagens a desenvolver em cada ciclo e ano de escolaridade;
 
@@ -33,3 +33,5 @@ c) O funcionamento em justaposição com outra disciplina;
 d) A abordagem, no âmbito das diferentes disciplinas da matriz, dos temas e projetos, sob coordenação de um dos professores da turma ou grupo de alunos.
 
 5 - As opções previstas nas alíneas a) a c) do número anterior são desenvolvidas ao abrigo do previsto nos n.os 1 e 2 do artigo 12.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2025 - Diário da República n.º 205/2025, Série I de 2025-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2025-941702851), em vigor a partir de 2025-10-24

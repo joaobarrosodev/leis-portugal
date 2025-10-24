@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-08-04 | Decreto-Lei n.º 70/2021 |
 | 2023-07-26 | Decreto-Lei n.º 62/2023 |
 | 2025-02-26 | Decreto-Lei n.º 12/2025 |
+| 2025-10-24 | Decreto-Lei n.º 113/2025 |

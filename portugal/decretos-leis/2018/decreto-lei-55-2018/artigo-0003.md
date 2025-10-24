@@ -14,8 +14,10 @@ e) «Domínios de autonomia curricular» (DAC), áreas de confluência de trabal
 
 f) «Dupla certificação», o reconhecimento de competências para exercer uma ou mais atividades profissionais e de uma habilitação escolar, através de um diploma;
 
-g) «Estratégia Nacional de Educação para a Cidadania», a estratégia que visa o desenvolvimento de competências para uma cultura de democracia e aprendizagens com impacto na atitude cívica individual, no relacionamento interpessoal e no relacionamento social e intercultural, através da componente de Cidadania e Desenvolvimento;
+g) «Estratégia Nacional de Educação para a Cidadania», a estratégia, aprovada por resolução do Conselho de Ministros, que visa o desenvolvimento de competências e aprendizagens promotoras de uma cidadania ativa e alinhada com os Direitos Humanos e com os valores democrático-constitucionais;
 
 h) «Matrizes curriculares-base», o conjunto de componentes de currículo, áreas disciplinares e disciplinas, que integram os planos curriculares de âmbito nacional, por ciclo e ano de escolaridade ou por ciclo de formação, bem como a carga horária prevista para cada um deles, que serve de suporte ao desenvolvimento do currículo concretizado nos instrumentos de planeamento curricular, ao nível da escola e da turma ou grupo de alunos;
 
 i) «Perfil dos Alunos à Saída da Escolaridade Obrigatória», estruturado em princípios, visão, valores e áreas de competências, constitui a matriz comum para todas as escolas, ofertas e modalidades educativas e formativas no âmbito da escolaridade obrigatória, designadamente ao nível curricular, contribuindo para a convergência e a articulação das decisões inerentes às várias dimensões do desenvolvimento curricular: o planeamento e a realização do ensino e da aprendizagem, bem como a avaliação interna e externa das aprendizagens dos alunos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 113/2025 - Diário da República n.º 205/2025, Série I de 2025-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2025-941702851), em vigor a partir de 2025-10-24
