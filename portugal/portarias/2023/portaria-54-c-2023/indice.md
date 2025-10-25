@@ -62,9 +62,9 @@
 
 [Artigo 23.º — Montantes e limites do apoio](artigo-0023.md)
 
-### Capítulo III — Uso eficiente da água
-
 [Artigo 23.º-A — Compromisso opcional](artigo-0023-a.md)
+
+### Capítulo III — Uso eficiente da água
 
 [Artigo 24.º — Objetivos](artigo-0024.md)
 

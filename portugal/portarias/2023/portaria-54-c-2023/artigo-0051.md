@@ -14,7 +14,7 @@ c) Manter, quando existente, o sistema de rega tradicional funcional.
 
 a) Controlar a vegetação através do pastoreio, garantindo, durante o período de retenção, um encabeçamento mínimo de 0,200 CN/ha de superfície forrageira da exploração, de efetivo pecuário do próprio, em pastoreio, de bovinos, ovinos, caprinos, de suínos e equídeos;
 
-b) Nas situações de seca extrema ou severa reconhecida pelas autoridades nacionais competentes o valor referido na alínea anterior é de 0,100 CN/ha de superfície forrageira da exploração.
+b) Nas situações de epizootia ou de seca extrema ou severa reconhecida pelas autoridades nacionais competentes o valor referido na alínea anterior é de 0,100 CN/ha de superfície forrageira da exploração.
 
 4 - Os beneficiários do apoio previsto no presente capítulo, no caso de culturas permanentes, nomeadamente o olival, a vinha e outras culturas frutícolas, exceto o pinheiro manso, devem ainda:
 
@@ -25,3 +25,5 @@ b) Controlar a vegetação lenhosa espontânea de altura superior a 50 cm, de mo
 c) Realizar as mobilizações do solo segundo as curvas de nível nas subparcelas sob compromissos com IQFP superior a dois;
 
 d) Garantir a existência de vegetação de cobertura do solo, no período compreendido entre 15 de novembro a 1 de março, com controlo do desenvolvimento vegetativo através de pastoreio ou de cortes sem enterramento nas subparcelas com IQFP inferior a três.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 366/2025/1 - Diário da República n.º 206/2025, Série I de 2025-10-24](https://diariodarepublica.pt/dr/detalhe/portaria/366-2025-941845860), em vigor a partir de 2025-10-25, produz efeitos a partir de 2025-01-01

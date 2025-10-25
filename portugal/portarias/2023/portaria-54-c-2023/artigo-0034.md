@@ -6,8 +6,10 @@
 
 3 - A superfície elegível é paga, caso se verifique durante o período de retenção, para cada espécie, um encabeçamento mínimo de 0,200 CN/ha de superfície forrageira da exploração dos efetivos de bovinos, ovinos, caprinos, suínos e equídeos, do próprio, em pastoreio.
 
-4 - Quando se verifiquem situações de seca extrema ou severa reconhecidas pelas autoridades nacionais competentes, o nível de encabeçamento mínimo referido no número anterior é de 0,100 CN/ha de superfície forrageira da exploração.
+4 - Quando se verifiquem situações de epizootia ou de seca extrema ou severa reconhecidas pelas autoridades nacionais competentes, o nível de encabeçamento mínimo referido no número anterior é de 0,100 CN/ha de superfície forrageira da exploração.
 
 5 - Os apoios que resultam dos compromissos opcionais são cumulativos com os restantes apoios previstos na presente intervenção.
 
 6 - No caso de pastoreio de porcos em regime de montanheira, o montante total do apoio é majorado em 25 %, devendo o beneficiário atualizar anualmente o registo deste efetivo pecuário em formulário disponibilizado pelo IFAP, I. P.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 366/2025/1 - Diário da República n.º 206/2025, Série I de 2025-10-24](https://diariodarepublica.pt/dr/detalhe/portaria/366-2025-941845860), em vigor a partir de 2025-10-25, produz efeitos a partir de 2025-01-01
