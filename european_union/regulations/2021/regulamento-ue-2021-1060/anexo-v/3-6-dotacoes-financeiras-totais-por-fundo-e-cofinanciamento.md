@@ -4,7 +4,7 @@ Referência: artigo 22.º, n.º 3, alínea g), subalínea ii), e n.º 6, e artig
 
 Para programas no âmbito do objetivo de Investimento no Emprego e no Crescimento para os quais foi escolhida, no Acordo de Parceria, a assistência técnica nos termos do artigo 36.º, n.º 4, do RDC.
 
-| Número do objetivo estratégico / objetivo específico do FTJ ou assistência técnica | Prioridade | Base para o cálculo do apoio da União (custo total elegível ou contribuição pública) | Fundo | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0131) | Contribuição da União a) = g)+h) | Repartição da contribuição da União | Contribuição nacional | Repartição indicativa da contribuição nacional | Total | Taxa de cofinanciamento |  |  |  |
+| Número do objetivo estratégico / objetivo específico do FTJ ou assistência técnica | Prioridade | Base para o cálculo do apoio da União (custo total elegível ou contribuição pública) | Fundo | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0131) | Contribuição da União a) = g)+h) | Repartição da contribuição da União | Contribuição nacional | Repartição indicativa da contribuição nacional | Total | Taxa de cofinanciamento |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribuição da União menos o montante de flexibilidade g) | Montante de flexibilidade h) | pública | privada |  |  |  |  |  |  |  |  |  |  |
 | b)=c)+d) | c) | d) | e)=a)+b) | f)=a)/e) |  |  |  |  |  |  |  |  |  |
@@ -16,7 +16,7 @@ Para programas no âmbito do objetivo de Investimento no Emprego e no Cresciment
 | Em transição |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ultraperiféricas e setentrionais de baixa densidade populacional |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Prioridade 3 |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0132) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |
+|  | Prioridade 3 |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0132) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |
 | Recursos do FTJ ao abrigo do artigo 4.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Prioridade 4 |  | Fundo de Coesão |  |  |  |  |  |  |  |  |  |  |
@@ -30,7 +30,7 @@ Para programas no âmbito do objetivo de Investimento no Emprego e no Cresciment
 |  | Em transição |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Ultraperiféricas e setentrionais de baixa densidade populacional |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0132) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |
+|  |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0132) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |
 |  | Recursos do FTJ ao abrigo do artigo 4.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Total Fundo de Coesão |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Total geral |  |  |  |  |  |  |  |  |  |  |  |
@@ -38,7 +38,7 @@ Para programas no âmbito do objetivo de Investimento no Emprego e no Cresciment
 
 Programas no âmbito do objetivo de Investimento no Emprego e no Crescimento que recorrem à assistência técnica nos termos do artigo 36.º, n.º 5, do RDC, em conformidade com a escolha feita no Acordo de Parceria.
 
-| Número do objetivo estratégico / objetivo específico do FTJ ou assistência técnica | Prioridade | Base para o cálculo do apoio da União (custo total elegível ou contribuição pública) | Fundo | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0133) | Contribuição da União a)=b)+c)+i)+j) | Repartição da contribuição da União | Contribuição nacional | Repartição indicativa da contribuição nacional | Total | Taxa de cofinanciamento |  |  |  |  |  |
+| Número do objetivo estratégico / objetivo específico do FTJ ou assistência técnica | Prioridade | Base para o cálculo do apoio da União (custo total elegível ou contribuição pública) | Fundo | Categoria de região [(^*1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0133) | Contribuição da União a)=b)+c)+i)+j) | Repartição da contribuição da União | Contribuição nacional | Repartição indicativa da contribuição nacional | Total | Taxa de cofinanciamento |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | pública | privada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | d)=e)+f) | e) | f) | g)=a)+d) | h)=a)/g) |  |  |  |  |  |  |  |  |  |  |
@@ -53,7 +53,7 @@ Programas no âmbito do objetivo de Investimento no Emprego e no Crescimento que
 | Em transição |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | Ultraperiféricas e setentrionais de baixa densidade populacional |  |  |  |  |  |  |  |  |  |  |  |
-|  | Prioridade 3 |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0134) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |
+|  | Prioridade 3 |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0134) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |
 | Recursos do FTJ ao abrigo do artigo 4.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Prioridade 4 |  | Fundo de Coesão |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -66,7 +66,7 @@ Programas no âmbito do objetivo de Investimento no Emprego e no Crescimento que
 |  | Em transição |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Menos desenvolvidas |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  | Ultraperiféricas e setentrionais de baixa densidade populacional |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0134) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | FTJ [(^*2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0134) | Recursos do FTJ ao abrigo do artigo 3.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  | Recursos do FTJ ao abrigo do artigo 4.º do Regulamento FTJ |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Total Fundo de Coesão |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total geral |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

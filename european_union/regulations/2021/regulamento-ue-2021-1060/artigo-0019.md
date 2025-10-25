@@ -6,7 +6,7 @@ Tal pedido pode ser efetuado para os seguintes fins:
 
 a) Apoiar a execução de uma recomendação específica por país pertinente adotada nos termos do artigo 121.º, n.º 2, do TFUE e de uma recomendação pertinente do Conselho adotada nos termos do artigo 148.º, n.º 4, do TFUE, dirigidas ao Estado-Membro em causa;
 
-b) Apoiar a execução de recomendações pertinentes do Conselho dirigidas ao Estado-Membro em causa adotadas nos termos do artigo 7.º, n.º 2, ou do artigo 8.º, n.º 2, do Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0010)), desde que essas alterações sejam consideradas necessárias para ajudar a corrigir os desequilíbrios macroeconómicos.
+b) Apoiar a execução de recomendações pertinentes do Conselho dirigidas ao Estado-Membro em causa adotadas nos termos do artigo 7.º, n.º 2, ou do artigo 8.º, n.º 2, do Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0010)), desde que essas alterações sejam consideradas necessárias para ajudar a corrigir os desequilíbrios macroeconómicos.
 
 2. O pedido apresentado pela Comissão a um Estado-Membro nos termos do n.º 1 deve ser fundamentado, referindo a necessidade de apoiar a execução das recomendações pertinentes, e indicar os programas ou as prioridades que a Comissão considera estarem em causa e a natureza das alterações que se pretendem. Tal pedido não pode ser apresentado antes de 2023 ou após 2026, nem, para os mesmos programas, em dois anos consecutivos.
 
@@ -20,7 +20,7 @@ b) Apoiar a execução de recomendações pertinentes do Conselho dirigidas ao E
 
 O Conselho decide sobre essa proposta por meio de um ato de execução. Esse ato de execução só é aplicável aos pedidos de pagamento apresentados após a data em que foi adotado.
 
-7. A Comissão apresenta ao Conselho uma proposta de suspensão da totalidade ou de uma parte das autorizações ou dos pagamentos relativos a um ou vários programas de um Estado-Membro quando o Conselho decide, nos termos do artigo 126.º, n.º 8 ou n.º 11, do TFUE, que o Estado-Membro não tomou medidas eficazes para corrigir o seu défice excessivo, salvo no caso de o Conselho ter determinado a existência de uma recessão económica grave na área do euro que afete toda a União na aceção do artigo 3.º, n.º 5, e do artigo 5.º, n.º 2, do Regulamento (CE) n.º 1467/97 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0011)).
+7. A Comissão apresenta ao Conselho uma proposta de suspensão da totalidade ou de uma parte das autorizações ou dos pagamentos relativos a um ou vários programas de um Estado-Membro quando o Conselho decide, nos termos do artigo 126.º, n.º 8 ou n.º 11, do TFUE, que o Estado-Membro não tomou medidas eficazes para corrigir o seu défice excessivo, salvo no caso de o Conselho ter determinado a existência de uma recessão económica grave na área do euro que afete toda a União na aceção do artigo 3.º, n.º 5, e do artigo 5.º, n.º 2, do Regulamento (CE) n.º 1467/97 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0011)).
 
 8.
 
@@ -30,9 +30,9 @@ a) Quando o Conselho adota duas recomendações sucessivas no mesmo procedimento
 
 b) Quando o Conselho adota duas decisões sucessivas no mesmo procedimento por desequilíbrios excessivos do artigo 10.º, n.º 4, do Regulamento (UE) n.º 1176/2011, em que declara o incumprimento do Estado-Membro com base no facto de este não ter aplicado as medidas corretivas recomendadas;
 
-c) Quando a Comissão conclui que o Estado-Membro em causa não tomou medidas como referido no Regulamento (CE) n.º 332/2002 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0012)) e, consequentemente, decide não autorizar o desembolso do apoio financeiro concedido a esse Estado-Membro;
+c) Quando a Comissão conclui que o Estado-Membro em causa não tomou medidas como referido no Regulamento (CE) n.º 332/2002 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0012)) e, consequentemente, decide não autorizar o desembolso do apoio financeiro concedido a esse Estado-Membro;
 
-d) Quando o Conselho decide que o Estado-Membro não cumpre o programa de ajustamento macroeconómico a que se refere o artigo 7.º do Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0013)), ou as medidas requeridas por decisão do Conselho adotada nos termos do artigo 136.º, n.º 1, do TFUE.
+d) Quando o Conselho decide que o Estado-Membro não cumpre o programa de ajustamento macroeconómico a que se refere o artigo 7.º do Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0013)), ou as medidas requeridas por decisão do Conselho adotada nos termos do artigo 136.º, n.º 1, do TFUE.
 
 9. É dada prioridade à suspensão das autorizações. Os pagamentos só são suspensos quando for solicitada uma ação imediata e em caso de incumprimento significativo. A suspensão dos pagamentos é aplicável aos pedidos de pagamento apresentados para os programas em causa, a contar da data da decisão de suspensão.
 

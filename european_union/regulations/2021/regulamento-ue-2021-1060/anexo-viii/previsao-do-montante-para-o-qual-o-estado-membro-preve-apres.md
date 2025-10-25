@@ -9,14 +9,14 @@ Para cada programa, a preencher por Fundo e por categoria de região, consoante 
 | FEDER | Regiões menos desenvolvidas | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 |  | Regiões em transição | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 |  | Regiões mais desenvolvidas | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
-|  | Regiões ultraperiféricas e regiões setentrionais de baixa densidade populacional [(^1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0188) | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
+|  | Regiões ultraperiféricas e regiões setentrionais de baixa densidade populacional [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0188) | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 | Interreg |  | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 | FSE+ | Regiões menos desenvolvidas | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 |  | Regiões em transição | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 |  | Regiões mais desenvolvidas | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
-|  | Regiões ultraperiféricas e regiões setentrionais de baixa densidade populacional [(^2^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0189) | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
+|  | Regiões ultraperiféricas e regiões setentrionais de baixa densidade populacional [(^2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0189) | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 | Fundo de Coesão |  | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
-| FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0187) | Regiões menos desenvolvidas | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
+| FTJ [(^*1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0187) | Regiões menos desenvolvidas | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 | FEAMPA |  | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 | FAMI |  | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |
 | FSI |  | *<type="Cu" input="M">* | *<type="Cu" input="M">* | *<type="Cu" input="M">* |

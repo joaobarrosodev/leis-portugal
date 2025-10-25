@@ -1,6 +1,6 @@
 ### Informações sobre as contribuições do programa pagas a instrumentos financeiros, como referido no artigo 92.º, e incluídas nos pedidos de pagamento (cumulativas desde o início do programa)
 
-| Prioridade | Montante incluído no primeiro pedido de pagamento e pago ao instrumento financeiro em conformidade com o artigo 92.º (no máximo 30 % do montante total das contribuições do programa autorizadas para o[s] instrumento[s] financeiro[s] ao abrigo do acordo de financiamento pertinente) | Montante apurado correspondente, tal como referido no artigo 92.º, n.º 3 [(^1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0228) |  |  |
+| Prioridade | Montante incluído no primeiro pedido de pagamento e pago ao instrumento financeiro em conformidade com o artigo 92.º (no máximo 30 % do montante total das contribuições do programa autorizadas para o[s] instrumento[s] financeiro[s] ao abrigo do acordo de financiamento pertinente) | Montante apurado correspondente, tal como referido no artigo 92.º, n.º 3 [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0228) |  |  |
 | --- | --- | --- | --- | --- |
 | (A) | (B) | (C) | (D) |  |
 | Montante total das contribuições do programa pagas a instrumentos financeiros | Montante total da contribuição pública correspondente | Montante total das contribuições do programa, nos termos do artigo 92.º, n.º 2, alínea b) | Montante total da contribuição pública correspondente |  |
@@ -24,7 +24,7 @@
 
 O modelo é automaticamente adaptado em função do CCI. Por exemplo, no caso de programas que não incluam categorias de regiões (Fundo de Coesão, FTJ, objetivo de Cooperação Territorial Europeia (Interreg), FEAMPA, se for caso disso) ou de programas em que não se efetue a modulação das taxas de cofinanciamento no âmbito de uma prioridade (objetivo específico), o quadro terá a seguinte estrutura:
 
-| Prioridade | Montante incluído no primeiro pedido de pagamento e pago ao instrumento financeiro em conformidade com o artigo 92.º (no máximo 30 % do montante total das contribuições do programa autorizadas para o[s] instrumento[s] financeiro[s] ao abrigo do acordo de financiamento pertinente) | Montante apurado correspondente, tal como referido no artigo 92.º, n.º 3 [(^1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0229) |  |  |
+| Prioridade | Montante incluído no primeiro pedido de pagamento e pago ao instrumento financeiro em conformidade com o artigo 92.º (no máximo 30 % do montante total das contribuições do programa autorizadas para o[s] instrumento[s] financeiro[s] ao abrigo do acordo de financiamento pertinente) | Montante apurado correspondente, tal como referido no artigo 92.º, n.º 3 [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0229) |  |  |
 | --- | --- | --- | --- | --- |
 | (A) | (B) | (C) | (D) |  |
 | Montante total das contribuições do programa pagas a instrumentos financeiros | Montante total da contribuição pública correspondente | Montante total das contribuições do programa, nos termos do artigo 92.º, n.º 2, alínea b) | Montante total da contribuição pública correspondente |  |
@@ -38,7 +38,7 @@ Ou
 
 Aplicável ao FAMI, ao FSI e ao IGFV
 
-| Objetivo específico | Montante incluído no primeiro pedido de pagamento e pago ao instrumento financeiro em conformidade com o artigo 92.º (no máximo 30 % do montante total das contribuições do programa autorizadas para o[s] instrumento[s] financeiro[s] ao abrigo do acordo de financiamento pertinente) | Montante apurado correspondente, tal como referido no artigo 92.º, n.º 3 [(^1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0230) |  |  |
+| Objetivo específico | Montante incluído no primeiro pedido de pagamento e pago ao instrumento financeiro em conformidade com o artigo 92.º (no máximo 30 % do montante total das contribuições do programa autorizadas para o[s] instrumento[s] financeiro[s] ao abrigo do acordo de financiamento pertinente) | Montante apurado correspondente, tal como referido no artigo 92.º, n.º 3 [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0230) |  |  |
 | --- | --- | --- | --- | --- |
 | (A) | (B) | (C) | (D) |  |
 | Montante total das contribuições do programa pagas a instrumentos financeiros | Montante total da contribuição pública correspondente | Montante total das contribuições do programa, nos termos do artigo 92.º, n.º 2, alínea b) | Montante total da contribuição pública correspondente |  |

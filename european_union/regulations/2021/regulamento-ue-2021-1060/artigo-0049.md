@@ -24,7 +24,7 @@ a) No caso de entidades jurídicas, o nome do beneficiário e, no caso de contra
 
 b) Caso o beneficiário seja uma pessoa singular, o nome próprio e o apelido;
 
-c) Para as operações do FEAMPA ligadas a um navio de pesca, o número de identificação no ficheiro da frota de pesca da União, como referido no Regulamento de Execução (UE) 2017/218 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0018));
+c) Para as operações do FEAMPA ligadas a um navio de pesca, o número de identificação no ficheiro da frota de pesca da União, como referido no Regulamento de Execução (UE) 2017/218 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0018));
 
 d) O nome da operação;
 
@@ -50,7 +50,7 @@ n) O tipo de intervenção para a operação nos termos do artigo 73.º, n.º 2,
 
 Os dados referidos no primeiro parágrafo, alíneas b) e c), são suprimidos decorridos dois anos a contar da data da sua publicação inicial no sítio Web.
 
-4. Os dados referidos nos n.^os^ 2 e 3 do presente artigo são publicados no sítio Web a que se refere o n.º 1 do presente artigo, ou no portal Web único a que se refere o artigo 46.º, alínea b), do presente regulamento, utilizando um formato aberto e legível por máquina, tal como estabelecido no artigo 5.º, n.º 1, da Diretiva (UE) 2019/1024 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0019)), que permita que os dados sejam classificados, pesquisados, extraídos, comparados e reutilizados.
+4. Os dados referidos nos n.^os^ 2 e 3 do presente artigo são publicados no sítio Web a que se refere o n.º 1 do presente artigo, ou no portal Web único a que se refere o artigo 46.º, alínea b), do presente regulamento, utilizando um formato aberto e legível por máquina, tal como estabelecido no artigo 5.º, n.º 1, da Diretiva (UE) 2019/1024 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0019)), que permita que os dados sejam classificados, pesquisados, extraídos, comparados e reutilizados.
 
 5. A autoridade de gestão informa os beneficiários de que os dados serão tornados públicos antes da sua publicação nos termos do presente artigo.
 

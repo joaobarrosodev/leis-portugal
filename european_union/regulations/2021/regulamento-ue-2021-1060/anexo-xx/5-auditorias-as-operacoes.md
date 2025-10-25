@@ -18,11 +18,11 @@ As secções 5.1 a 5.10 devem ser adaptadas para os programas Interreg, a fim de
 
 a) Do número de unidades de amostragem auditadas e do respetivo montante;
 
-b) Do tipo de erro por unidade de amostragem ([^60^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0215));
+b) Do tipo de erro por unidade de amostragem ([^60^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0215));
 
-c) Da natureza dos erros detetados ([^61^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0216));
+c) Da natureza dos erros detetados ([^61^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0216));
 
-d) Da taxa de erro por estrato ([^62^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0217)) e das deficiências graves ou irregularidades correspondentes, do limite superior da taxa de erro, das causas profundas, das medidas corretivas propostas (incluindo as destinadas a melhorar os sistemas de gestão e de controlo) e do impacto no parecer de auditoria.
+d) Da taxa de erro por estrato ([^62^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0217)) e das deficiências graves ou irregularidades correspondentes, do limite superior da taxa de erro, das causas profundas, das medidas corretivas propostas (incluindo as destinadas a melhorar os sistemas de gestão e de controlo) e do impacto no parecer de auditoria.
 
 5.8. Informações pormenorizadas sobre quaisquer correções financeiras relativas ao exercício contabilístico aplicadas pela autoridade de gestão antes de apresentar as contas à Comissão, e resultantes das auditorias às operações, incluindo as correções de taxa fixa ou extrapoladas que tenham por efeito reduzir para 2 % a taxa de erro residual das despesas incluídas nas contas, nos termos do artigo 98.º.
 

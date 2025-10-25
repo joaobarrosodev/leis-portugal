@@ -1,4 +1,4 @@
-### 1. Estratégia do programa: principais desafios em matéria de desenvolvimento e linhas de ação ([^35^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0097))
+### 1. Estratégia do programa: principais desafios em matéria de desenvolvimento e linhas de ação ([^35^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0097))
 
 Referência: artigo 22.º, n.º 3, alínea a), subalíneas i) a viii) e x), e alínea b, do Regulamento (UE) 2021/1060 (RDC)
 
@@ -7,7 +7,7 @@ Referência: artigo 22.º, n.º 3, alínea a), subalíneas i) a viii) e x), e al
 
 Para o objetivo de Investimento no Emprego e no Crescimento:
 
-| Objetivo estratégico ou objetivo específico do FTJ | Objetivo específico ou prioridade específica [(^*1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0098) | Justificação (resumo) |
+| Objetivo estratégico ou objetivo específico do FTJ | Objetivo específico ou prioridade específica [(^*1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0098) | Justificação (resumo) |
 | --- | --- | --- |
 |  |  | [2 000 por objetivo específico ou prioridade específica do FSE+ ou objetivo específico do FTJ] |
 | (^*1^) Prioridades específicas de acordo com o Regulamento FSE+. |  |  |

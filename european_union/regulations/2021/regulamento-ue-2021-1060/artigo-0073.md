@@ -16,7 +16,7 @@ c) Garantir que as operações selecionadas apresentem a melhor relação possí
 
 d) Verificar que o beneficiário dispõe dos recursos e mecanismos financeiros necessários para cobrir os custos de exploração e de manutenção no quadro das operações que incluam investimentos em infraestruturas ou investimentos produtivos, de modo a assegurar a sua sustentabilidade financeira;
 
-e) Garantir que as operações selecionadas abrangidas pelo âmbito de aplicação da Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0022)) sejam objeto de uma avaliação do impacto ambiental ou de um procedimento de exame e que a avaliação de soluções alternativas tenha sido tida em devida conta, com base nos requisitos dessa diretiva;
+e) Garantir que as operações selecionadas abrangidas pelo âmbito de aplicação da Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0022)) sejam objeto de uma avaliação do impacto ambiental ou de um procedimento de exame e que a avaliação de soluções alternativas tenha sido tida em devida conta, com base nos requisitos dessa diretiva;
 
 f) Verificar que, sempre que as operações tenham sido iniciadas antes da apresentação de um pedido de financiamento à autoridade de gestão, o direito aplicável foi cumprido;
 

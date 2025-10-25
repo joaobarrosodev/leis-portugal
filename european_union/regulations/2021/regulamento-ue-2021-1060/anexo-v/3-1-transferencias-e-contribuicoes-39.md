@@ -1,4 +1,4 @@
-#### 3.1. Transferências e contribuições ([^39^](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0107))
+#### 3.1. Transferências e contribuições ([^39^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0107))
 
 Referência: artigos 14.º, 26.º, 26.º-A e 27.º do RDC
 
@@ -6,7 +6,7 @@ Referência: artigos 14.º, 26.º, 26.º-A e 27.º do RDC
 | --- | --- |
 | □ uma transferência para instrumentos em regime de gestão direta ou indireta |  |
 | □ uma transferência entre o FEDER, o FSE+ e o Fundo de Coesão ou para outro Fundo ou Fundos |  |
-| □ a contribuição dos Fundos para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241 [(^1^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0108) |  |
+| □ a contribuição dos Fundos para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241 [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0108) |  |
 | (^1^) Indicar se a alteração do programa contribui, nos termos do artigo 26.º-A do presente regulamento, para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241. Em caso afirmativo, indicar o montante adicional por Fundo, por ano e por categoria de região a nível do programa no Quadro 21. |  |
 
 | Contribuição de | Contribuição para | Repartição por ano |  |  |  |  |  |  |  |  |
@@ -51,7 +51,7 @@ Referência: artigos 14.º, 26.º, 26.º-A e 27.º do RDC
 | Fundo de Coesão | Não aplicável |  |  |  |  |  |  |  |  |  |
 | FEAMPA | Não aplicável |  |  |  |  |  |  |  |  |  |
 
-| Fundo | Categoria de região | Instrumento 1 | Instrumento 2 | Instrumento 3 | Instrumento 4 | Instrumento 5 [(^*2^)](http://publications.europa.eu/resource/cellar/f8b9734b-2d88-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0112) | Total |
+| Fundo | Categoria de região | Instrumento 1 | Instrumento 2 | Instrumento 3 | Instrumento 4 | Instrumento 5 [(^*2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0112) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | a) | b) | c) | d) | e) | f)=a)+b)+c)+d)+e) |
 | FEDER | Mais desenvolvidas |  |  |  |  |  |  |
