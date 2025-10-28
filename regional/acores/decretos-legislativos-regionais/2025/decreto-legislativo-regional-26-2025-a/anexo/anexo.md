@@ -1,0 +1,43 @@
+## Anexo — Quadro plurianual de programação orçamental
+
+(a que se refere o n.º 1 do artigo 2.º)
+
+| (Milhões de euros) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Agrupamento | Programa | 2026 | 2027 | 2028 | 2029 |
+| Soberania | A01 Órgão Executivo e Legislativo | 16,7 |  |  |  |
+| A02 Governação e Representação | 14,3 |  |  |  |  |
+| Subtotal agrupamento | 31,0 | 31,6 |  |  |  |
+| Social | A03 Ciência e Inovação | 43,6 |  |  |  |
+| A04 Saúde e Segurança Social | 685,3 |  |  |  |  |
+| A05 Educação | 441,1 |  |  |  |  |
+| A06 Media e Comunidades | 6,5 |  |  |  |  |
+| A07 Ambiente e Ação Climática | 50,7 |  |  |  |  |
+| Subtotal agrupamento | 1 227,1 | 1 240,4 |  |  |  |
+| Económica | A08 Finanças e Administração Pública | 661,2 |  |  |  |
+| A09 Qualificação Profissional e Habitação | 121,2 |  |  |  |  |
+| A10 Mar | 47,9 |  |  |  |  |
+| A11 Infraestruturas, Transportes, Turismo e Energia | 416,3 |  |  |  |  |
+| A12 Agricultura e Alimentação | 120,9 |  |  |  |  |
+| Subtotal agrupamento | 1 367,6 |  |  |  |  |
+| Total Geral | 2 625,7 | 2 695,4 | 2 717,6 | 2 640,7 |  |
+
+| (Milhões de euros) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Agrupamento | Programa | 2026 | 2027 | 2028 | 2029 |
+| Soberania | A01 Órgão Executivo e Legislativo | 16,7 |  |  |  |
+| A02 Governação e Representação | 14,3 |  |  |  |  |
+| Subtotal agrupamento | 31,0 | 31,6 |  |  |  |
+| Social | A03 Ciência e Inovação | 43,6 |  |  |  |
+| A04 Saúde e Segurança Social | 685,3 |  |  |  |  |
+| A05 Educação | 441,1 |  |  |  |  |
+| A06 Media e Comunidades | 6,5 |  |  |  |  |
+| A07 Ambiente e Ação Climática | 50,7 |  |  |  |  |
+| Subtotal agrupamento | 1 227,1 | 1 240,4 |  |  |  |
+| Económica | A08 Finanças e Administração Pública | 661,2 |  |  |  |
+| A09 Qualificação Profissional e Habitação | 121,2 |  |  |  |  |
+| A10 Mar | 47,9 |  |  |  |  |
+| A11 Infraestruturas, Transportes, Turismo e Energia | 416,3 |  |  |  |  |
+| A12 Agricultura e Alimentação | 120,9 |  |  |  |  |
+| Subtotal agrupamento | 1 367,6 |  |  |  |  |
+| Total Geral | 2 625,7 | 2 695,4 | 2 717,6 | 2 640,7 |  |
