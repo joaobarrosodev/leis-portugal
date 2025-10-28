@@ -76,9 +76,9 @@ dd) Manter a necessária colaboração com as entidades às quais compete a fisc
 
 ee) Estudar, planear, gerir e manter as bases de dados e sistemas de informação em matéria de estrangeiros que não contenham informação de natureza policial;
 
-ff) Assegurar a componente nacional do Sistema Europeu de Comparação de Impressões Digitais dos Requerentes de Asilo (EURODAC), inserindo, consultando e comunicando os dados relativos aos requerentes de proteção internacional;
+ff) (Revogada.)
 
-gg) Assegurar o acesso das forças e serviços de segurança e demais serviços e organismos competentes, em razão da matéria, à informação constante dos sistemas e das bases de dados sob sua gestão e do EURODAC, nos termos da legislação aplicável, com respeito pela proteção dos dados pessoais e dos direitos, liberdades e garantias dos cidadãos nacionais e estrangeiros;
+gg) (Revogada.)
 
 hh) Compilar e manter atualizada uma base de dados que congregue indicadores sobre os requerentes e beneficiários de proteção internacional, bem como da informação resultante de processos de avaliação e monitorização do acolhimento e integração que incluam consultas a requerentes e beneficiários de proteção internacional, em conformidade com o regime jurídico de proteção de dados pessoais;
 
@@ -119,6 +119,8 @@ h) Promover Portugal enquanto destino, de acordo com a definição de política 
 4 - A AIMA, I. P., pode celebrar protocolos com as autarquias locais, bem como com os órgãos e serviços das regiões autónomas e outras entidades da Administração Pública, com vista a facilitar e simplificar os procedimentos de receção e encaminhamento de pedidos, designadamente os previstos na alínea c) do n.º 2.
 
 5 - Por forma a promover fluxos migratórios seguros, ordenados e regulares, o membro do Governo responsável pela área das migrações pode, por despacho, e na sequência de pedido fundamentado da AIMA, I. P., celebrar protocolos com a Ordem dos Advogados e a Ordem dos Solicitadores e dos Agentes de Execução, com vista à disponibilização da prestação de serviços de acompanhamento da instrução dos processos relativos aos pedidos previstos no presente artigo, por advogados, advogados estagiários e solicitadores.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 116-A/2025 - Diário da República n.º 207/2025, Suplemento, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-a-2025-942710377), em vigor a partir de 2025-10-28, produz efeitos a partir de 2026-06-12
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 55-C/2025 - Diário da República n.º 139/2025, Suplemento, Série I de 2025-07-22](https://diariodarepublica.pt/dr/detalhe/lei/55-c-2025-925904931), em vigor a partir de 2025-08-21
 
