@@ -14,4 +14,6 @@
 
 > Nota: [Artigo 7.º, Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713) determina a reavaliação do regime estabelecido no presente artigo, até 31 de dezembro de 2026.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 112/2025 - Diário da República n.º 205/2025, Série I de 2025-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2025-941702850), em vigor a partir de 2025-10-28
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 78/2022 - Diário da República n.º 214/2022, Série I de 2022-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713), em vigor a partir de 2022-12-02
