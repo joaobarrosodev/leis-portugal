@@ -22,6 +22,6 @@ c) Os requisitos devem ser adequados para garantir a consecução do objetivo pe
 
 7. A Comissão transmite os relatórios referidos no n.º 6 aos outros Estados-Membros, que, no prazo de seis meses, comunicam as suas observações. Nesse mesmo período, a Comissão consulta as partes interessadas, incluindo as profissões em causa.
 
-8. A Comissão apresenta um relatório de síntese baseado nas informações facultadas pelos Estados-Membros ao grupo de coordenadores criado ao abrigo da Decisão 2007/172/CE da Comissão, de 19 de março de 2007, que cria o grupo de coordenadores para o reconhecimento das qualificações profissionais ([^11^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0011)), que pode apresentar observações.
+8. A Comissão apresenta um relatório de síntese baseado nas informações facultadas pelos Estados-Membros ao grupo de coordenadores criado ao abrigo da Decisão 2007/172/CE da Comissão, de 19 de março de 2007, que cria o grupo de coordenadores para o reconhecimento das qualificações profissionais ([^11^](http://publications.europa.eu/resource/cellar/58dcea75-e025-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0011)), que pode apresentar observações.
 
 9. À luz das observações previstas nos n.^os^ 7 e 8, a Comissão apresenta ao Parlamento Europeu e ao Conselho, até 18 de janeiro de 2017, um relatório de síntese acompanhado, se necessário, de propostas de iniciativas complementares.

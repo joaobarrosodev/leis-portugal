@@ -4,4 +4,4 @@ Os Estados-Membros de acolhimento garantem a validade do reconhecimento do títu
 
 a) Do artigo 33.º-A da presente diretiva, na versão em vigor em 1 de janeiro de 2007; ou
 
-b) Do artigo 33.º-A da presente diretiva, com a redação que lhe foi dada pela Diretiva 2013/55/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/74742fc2-a904-11f0-89c6-01aa75ed71a1.0019.02/DOC_1#E0005)).
+b) Do artigo 33.º-A da presente diretiva, com a redação que lhe foi dada pela Diretiva 2013/55/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/58dcea75-e025-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0005)).
