@@ -74,9 +74,9 @@ O colostro só pode ser utilizado desde que seja proveniente de animais vivos qu
 
 1. O leite deve ser submetido a um dos seguintes tratamentos:
 
-1.1. Esterilização a um valor F0 ([^*1^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0016)) igual ou superior a três;
+1.1. Esterilização a um valor F0 ([^*1^](http://publications.europa.eu/resource/cellar/5060cac1-bf1e-11f0-a612-01aa75ed71a1.0019.02/DOC_2#E0016)) igual ou superior a três;
 
-1.2. [**►C1**](http://publications.europa.eu/resource/celex/32011R0142R%2814%29) UHT ([^*2^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0017)) em combinação com uma das seguintes opções:**◄**
+1.2. [**►C1**](http://publications.europa.eu/resource/celex/32011R0142R%2814%29) UHT ([^*2^](http://publications.europa.eu/resource/cellar/5060cac1-bf1e-11f0-a612-01aa75ed71a1.0019.02/DOC_2#E0017)) em combinação com uma das seguintes opções:**◄**
 
 a) [**►C1**](http://publications.europa.eu/resource/celex/32011R0142R%2814%29) Um tratamento físico subsequente, mediante:**◄**
 
@@ -86,7 +86,7 @@ ii) a redução do pH para menos de 6,0 durante pelo menos uma hora;
 
 b) A condição de o leite, o produto à base de leite ou o produto derivado do leite ter sido produzido pelo menos 21 dias antes da expedição e de, durante esse período, não ter sido detetado qualquer caso de febre aftosa no Estado-Membro de origem.
 
-1.3. Tratamento HTST ([^*3^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0018)) aplicado duas vezes;
+1.3. Tratamento HTST ([^*3^](http://publications.europa.eu/resource/cellar/5060cac1-bf1e-11f0-a612-01aa75ed71a1.0019.02/DOC_2#E0018)) aplicado duas vezes;
 
 1.4. [**►C1**](http://publications.europa.eu/resource/celex/32011R0142R%2814%29) Tratamento HTST em combinação com uma das seguintes opções:**◄**
 
@@ -124,7 +124,7 @@ b) Transportado a granel em contentores ou outros meios de transporte cuidadosam
 
 6.2. Ter sido produzido pelo menos 21 dias antes da expedição e não ter sido detectado, durante esse período, nenhum caso de febre aftosa no Estado-Membro de origem;
 
-6.3. Ter sido submetidos a um único tratamento HTST [(*3)](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0018);
+6.3. Ter sido submetidos a um único tratamento HTST [(*3)](http://publications.europa.eu/resource/cellar/5060cac1-bf1e-11f0-a612-01aa75ed71a1.0019.02/DOC_2#E0018);
 
 6.4. Cumprir os requisitos estabelecidos no ponto 4 da presente parte.
 

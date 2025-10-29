@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-12-14 | REGULAMENTO (UE) 2023/2613 |
 | 2024-07-11 | M35 |
 | 2025-08-05 | REGULAMENTO (UE) 2025/1377 e mais 1 ato |
+| 2025-10-29 | M38 e mais 1 ato |

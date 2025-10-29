@@ -2,7 +2,7 @@
 
 1. A autoridade competente do posto de controlo fronteiriço só autoriza a entrada na União de remessas de subprodutos animais ou produtos derivados não embalados ou a granel originários da União e que regressam à União na sequência de uma recusa de entrada num país terceiro não enumerado no anexo XIV no que respeita à totalidade ou a parte do seu território para a entrada na União do tipo de produto, se estiverem reunidas as seguintes condições:
 
-a) a remessa é acompanhada do certificado ou documento oficial, no seu original ou como cópia autenticada, ou do equivalente eletrónico desse certificado ou documento gerado pela utilização do IMSOC ([^16^](http://publications.europa.eu/resource/cellar/622e946d-825b-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0024)), emitido pela autoridade competente do Estado-Membro de exportação;
+a) a remessa é acompanhada do certificado ou documento oficial, no seu original ou como cópia autenticada, ou do equivalente eletrónico desse certificado ou documento gerado pela utilização do IMSOC ([^16^](http://publications.europa.eu/resource/cellar/5060cac1-bf1e-11f0-a612-01aa75ed71a1.0019.02/DOC_2#E0024)), emitido pela autoridade competente do Estado-Membro de exportação;
 
 b) a remessa é acompanhada de uma declaração da autoridade competente do Estado-Membro de destino na qual essa autoridade aceita receber a remessa e indica o local de destino;
 
