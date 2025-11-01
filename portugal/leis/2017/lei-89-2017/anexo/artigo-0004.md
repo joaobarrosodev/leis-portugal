@@ -20,6 +20,8 @@ h) Os condomínios, quanto a edifícios ou a conjuntos de edifícios que se enco
 
 i) As massas insolventes;
 
-j) As heranças jacentes.
+j) As heranças jacentes e as heranças indivisas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2025-942401303), em vigor a partir de 2025-11-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01, produz efeitos a partir de 2017-11-19

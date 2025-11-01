@@ -36,7 +36,7 @@ vii) O NIF, quando aplicável, e, tratando-se de cidadão estrangeiro, o NIF emi
 
 viii) O endereço eletrónico de contacto;
 
-c) Relativamente ao declarante:
+c) Relativamente ao declarante e ao representante legal do beneficiário efetivo menor ou maior acompanhado:
 
 i) O nome;
 
@@ -55,5 +55,7 @@ vi) O endereço eletrónico de contacto.
 3 - A informação sobre o beneficiário efetivo, bem como sobre as pessoas a que se referem as alíneas e) e f) do n.º 2 do artigo anterior, inclui sempre as circunstâncias indiciadoras dessa qualidade e do interesse económico detido, devendo ser indicada, nos casos aplicáveis, a cadeia de controlo com identificação das entidades que a compõem.
 
 4 - A informação sobre as circunstâncias indiciadoras da qualidade de beneficiário efetivo e o interesse económico detido deve incluir a respetiva fonte, mediante a indicação da base de dados da Administração Pública, designadamente, a do registo comercial ou, quando tal não seja possível, por junção de documento bastante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2025-942401303), em vigor a partir de 2025-11-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01, produz efeitos a partir de 2020-12-01
