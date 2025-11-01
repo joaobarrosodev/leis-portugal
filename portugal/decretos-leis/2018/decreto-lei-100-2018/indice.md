@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Mutação dominial](artigo-0007.md)
 
+[Artigo 7.º-A — Mutação dominial simplificada](artigo-0007-a.md)
+
 [Artigo 8.º — Titularidade](artigo-0008.md)
 
 [Artigo 9.º — Competências excluídas](artigo-0009.md)
@@ -28,4 +30,8 @@
 
 [Artigo 13.º — Adaptação](artigo-0013.md)
 
+[Artigo 13.º-A — Prevalência](artigo-0013-a.md)
+
 [Artigo 14.º — Produção de efeitos](artigo-0014.md)
+
+[Assinatura](assinatura.md)

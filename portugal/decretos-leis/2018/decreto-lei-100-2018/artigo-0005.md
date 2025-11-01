@@ -1,15 +1,9 @@
 ###### Artigo 5.º — Troços de estrada em perímetros urbanos
 
-1 - São objeto de acordo de mutação dominial entre a IP e o respetivo município os troços de estrada localizados em perímetro urbano que seja sede de concelho.
+1 - São objeto de acordo de mutação dominial entre a IP, S. A., e o respetivo município os troços de estrada localizados em perímetro urbano em que se verifique a utilização local da estrada como suporte da relação humana, social e económica, que se equipara ou prevalece sobre a utilização pelo tráfego de atravessamento.
 
-2 - Os troços de estrada localizados em perímetro urbano que não seja sede de concelho são objeto de acordo de mutação dominial entre a IP e o respetivo município, caso se verifiquem cumulativamente os seguintes requisitos:
+2 - Para efeitos do presente decreto-lei, entende-se por perímetro urbano a área identificada na Carta de Uso e Ocupação de Solo, concebida, desenvolvida e publicada pela Direção-Geral do Território, correspondente às classes identificadas no respetivo relatório técnico com a numeração e denominação seguintes: 1.1.1 Áreas edificadas residenciais contínuas; 1.1.2 Áreas edificadas residenciais descontínuas; 1.7.1.1 Vazios sem construção; 1.2.1.1 Indústria e logística; 1.2.1.2 Comércio e serviços.
 
-a) Atravessamento de zona urbana consolidada em que se verifica dinâmica autónoma e existência de outros arruamentos paralelos ao troço de estrada objeto de mutação dominial, com ocupação marginal em ambos os lados, numa extensão não inferior a 500 metros;
+3 - A título excecional, devidamente fundamentado em razões operacionais e de gestão da rede rodoviária nacional ou regional ou do troço de estrada cuja titularidade é transferida para o município, um ou ambos os pontos extremos do mesmo troço podem localizar-se fora dos limites determinados como perímetro urbano, nos termos do número anterior, numa extensão total nunca superior a um terço da extensão do troço localizado dentro do perímetro urbano e desde que a mesma seja contínua.
 
-b) Inexistência de espaço marginal entre a faixa de rodagem da estrada e o edificado;
-
-c) Utilização local da estrada como suporte da relação humana, social e económica, que se equipara ou prevalece sobre a utilização pelo tráfego de atravessamento;
-
-d) A excisão do troço de estrada da rede rodoviária nacional não compromete os modelos operacionais e de gestão.
-
-3 - Para efeitos do presente decreto-lei, entende-se por perímetro urbano a área identificada na Carta de Uso e Ocupação de Solo, publicada pela Direção-Geral do Território, correspondente às classes identificadas no respetivo relatório técnico com a numeração e denominação seguintes: 1.1 tecido urbano; 1.2.1 indústria, comércio e equipamentos gerais; 1.3.3 áreas em Construção; e 1.4.1 espaços verdes urbanos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2025 - Diário da República n.º 206/2025, Série I de 2025-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2025-941845856), em vigor a partir de 2025-11-01
