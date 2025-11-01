@@ -1,6 +1,6 @@
 ## ANEXO 21-03
 
-| E.D. N.º [(^1^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0052) | Nome do elemento/classe de dados [(^2^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0053) | Nome do subelemento/ sub-classe de dados | Nome do subelemento de dados |
+| E.D. N.º [(^1^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0052) | Nome do elemento/classe de dados [(^2^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0053) | Nome do subelemento/ sub-classe de dados | Nome do subelemento de dados |
 | --- | --- | --- | --- |
 | 11 01 000 000 | Tipo de declaração |  |  |
 | 11 02 000 000 | Tipo de declaração adicional |  |  |
@@ -56,7 +56,7 @@
 | 19 07 063 000 | *Equipamento de transporte* | Número de identificação do contentor |  |
 | 99 01 000 000 | Número de ordem do contingente |  |  |
 | 99 06 000 000 | Valor estatístico |  |  |
-| - - | Data de aceitação da declaração [(^3^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0054) |  |  |
-| - - | Número da declaração (referência única) [(^4^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0055) |  |  |
-| - - | Emitente [(^5^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0056) |  |  |
+| - - | Data de aceitação da declaração [(^3^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0054) |  |  |
+| - - | Número da declaração (referência única) [(^4^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0055) |  |  |
+| - - | Emitente [(^5^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0056) |  |  |
 | (^1^) Os formatos e as cardinalidades dos requisitos em matéria de dados da coluna «E.D. N.º» são os mesmos que os indicados no anexo B. (^2^) Para a classe de dados impressos em itálico, apenas os atributos indicados estão sujeitos a vigilância. (^3^) O formato desta informação deve ser «aaaammdd». A cardinalidade desta informação deve ser «1x», a nível da declaração. (^4^) O formato desta informação deve ser fornecido em conformidade com o formato do MRN, tal como definido no subelemento de dados n.º 12 01 001 000. A cardinalidade desta informação deve ser «1x», a nível da declaração. (^5^) O formato desta informação deve ser fornecido em conformidade com o formato do elemento de dados n.º 16 03 000 000. Utilizar o código GEONOM referido na nota introdutória 13 número 3 do anexo B. A cardinalidade deste elemento deve ser «1x», a nível da declaração. |  |  |  |

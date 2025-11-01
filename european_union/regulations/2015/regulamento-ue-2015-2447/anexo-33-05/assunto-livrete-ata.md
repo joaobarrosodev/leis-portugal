@@ -1,6 +1,6 @@
 #### ASSUNTO: LIVRETE ATA — APURAMENTO
 
-Informo que, em conformidade com a Convenção ATA/Convenção de Istambul ([^83^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0112)), foi apresentada em ([^84^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0113)) à associação garante à qual estamos vinculados um pedido de pagamento dos direitos e imposições relativa a:
+Informo que, em conformidade com a Convenção ATA/Convenção de Istambul ([^83^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0112)), foi apresentada em ([^84^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0113)) à associação garante à qual estamos vinculados um pedido de pagamento dos direitos e imposições relativa a:
 
 1. Livrete ATA n.º:
 
@@ -10,9 +10,9 @@ Informo que, em conformidade com a Convenção ATA/Convenção de Istambul ([^83
 
 4. Data de caducidade do livrete:
 
-5. Data fixada para a reexportação ([^85^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0114)):
+5. Data fixada para a reexportação ([^85^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0114)):
 
-6. Número da folha de trânsito/de importação ([^86^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0115)):
+6. Número da folha de trânsito/de importação ([^86^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0115)):
 
 7. Data do visto da folha:
 

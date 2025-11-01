@@ -32,7 +32,7 @@ b) Despesas habituais de transporte e de seguro, bem como despesas conexas incor
 
 c) Os direitos de importação e outros encargos a pagar no território aduaneiro da União por motivo da importação ou da venda das mercadorias.
 
-6. O valor aduaneiro de determinadas mercadorias perecíveis referidas no anexo 23-02 importadas à consignação pode ser determinado diretamente em conformidade com o artigo 74.º, n.º 2, alínea c), do Código. Para este efeito, os preços unitários devem ser notificados pelos Estados-Membros à Comissão, que assegura a sua divulgação através da TARIC, em conformidade com o artigo 6.º do Regulamento (CEE) n.º 2658/87 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0016)).
+6. O valor aduaneiro de determinadas mercadorias perecíveis referidas no anexo 23-02 importadas à consignação pode ser determinado diretamente em conformidade com o artigo 74.º, n.º 2, alínea c), do Código. Para este efeito, os preços unitários devem ser notificados pelos Estados-Membros à Comissão, que assegura a sua divulgação através da TARIC, em conformidade com o artigo 6.º do Regulamento (CEE) n.º 2658/87 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0016)).
 
 Estes preços unitários podem ser utilizados para determinar o valor aduaneiro das mercadorias importadas por períodos de 14 dias, Cada período deve ter início numa sexta-feira.
 

@@ -6,7 +6,7 @@
 | 1/10 | [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) Regime**◄** | Mesmo que o elemento de dados com o número de ordem 1/10 | 37(1) — n 2 |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32019R1394) |  |  |  |  |  |
 | 3/40 | N.º de identificação das referências fiscais adicionais | Mesmo que o elemento de dados com o número de ordem 3/40 | 44 – an..40 |  |  |
-| 4/4 | Cálculo das imposições – Base tributável [(^1^)](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0051) | Mesmo que o elemento de dados com o número de ordem 4/4 | 47 – an..6 + n..16,6 |  |  |
+| 4/4 | Cálculo das imposições – Base tributável [(^1^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0051) | Mesmo que o elemento de dados com o número de ordem 4/4 | 47 – an..6 + n..16,6 |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32015R2447) |  |  |  |  |  |
 | 4/17 | Preferência | Mesmo que o elemento de dados com o número de ordem 4/17 | 36 — n 3 |  |  |
 | 5/8 | Código do país de destino | Mesmo que o elemento de dados com o número de ordem 5/8 | 17a — a 2 |  |  |

@@ -8,7 +8,7 @@ Base de dados do exportador registado: proteção de dados
 
 2.
 
-Devem ser fornecidas aos exportadores registados todas as informações previstas no artigo 11.º, n.º 1, alíneas a) a e), do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0014)) ou no artigo 10.º da Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0015)). Além disso, devem igualmente ser-lhes fornecidas as seguintes informações:
+Devem ser fornecidas aos exportadores registados todas as informações previstas no artigo 11.º, n.º 1, alíneas a) a e), do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0014)) ou no artigo 10.º da Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0015)). Além disso, devem igualmente ser-lhes fornecidas as seguintes informações:
 
 a) Informações sobre a base jurídica das operações de tratamento a que os dados se destinam;
 

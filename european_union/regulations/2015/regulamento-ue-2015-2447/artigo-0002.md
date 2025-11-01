@@ -8,7 +8,7 @@ Formatos e códigos dos requisitos comuns em matéria de dados
 
 2. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 2, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo B do presente regulamento.
 
-4. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 4, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo 9 do Regulamento Delegado (UE) 2016/341 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0004)).
+4. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 4, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo 9 do Regulamento Delegado (UE) 2016/341 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
 4-A. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 4-A, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo C do presente regulamento.
 

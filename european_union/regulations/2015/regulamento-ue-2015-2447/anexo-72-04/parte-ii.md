@@ -186,6 +186,8 @@ em em
 
 [**►(^4^) M12**](http://publications.europa.eu/resource/celex/32025R0411)
 
+[**►(^5^) M15**](http://publications.europa.eu/resource/celex/32026R0329)
+
 Verso
 
 10. Pessoas habilitadas a assinar as declarações de trânsito da União/comum por conta do titular do regime
@@ -261,6 +263,8 @@ em em
 [**►(^3^) M9**](http://publications.europa.eu/resource/celex/32023R0403)
 
 [**►(^4^) M12**](http://publications.europa.eu/resource/celex/32025R0411)
+
+[**►(^5^) M15**](http://publications.europa.eu/resource/celex/32026R0329)
 
 Verso
 

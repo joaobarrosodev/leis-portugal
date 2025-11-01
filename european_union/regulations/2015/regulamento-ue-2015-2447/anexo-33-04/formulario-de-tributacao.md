@@ -6,7 +6,7 @@ As informações seguintes devem ser fornecidas pela ordem indicada:
 
 1. Livrete ATA n.º:
 
-2. Número da folha de trânsito/de importação ([^*2^](http://publications.europa.eu/resource/cellar/90a3d099-66f9-11f0-bf4e-01aa75ed71a1.0019.02/DOC_2#E0111)):
+2. Número da folha de trânsito/de importação ([^*2^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0111)):
 
 3. Data do visto da folha:.
 
