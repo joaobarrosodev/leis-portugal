@@ -26,6 +26,22 @@ b) O valor remanescente, com a assinatura do contrato de empreitada.
 
 11 - A libertação de verbas depende da existência de liquidez por parte do IHRU, I. P., e da apresentação dos comprovativos das despesas realizadas que atestem a boa aplicação dos montantes entretanto recebidos.
 
+12 - No caso de candidaturas submetidas pelas entidades beneficiárias previstas nas alíneas a) e b) do artigo 26.º, ao abrigo do Aviso n.º 01/C02-i01/2021, que venham a ser financiadas pelo Plano de Recuperação e Resiliência (PRR) ou convertidas para o regime do 1.º Direito, nos termos previstos nos artigos 83.º e 83.º-A, o adiantamento previsto no n.º 5 pode atingir 95 % do financiamento, quando as obras se encontrem concluídas ou com aquisição concretizada, ou 85 % do financiamento, quando as obras apresentem um grau de execução superior a 50 %, desde que se observe o disposto no número seguinte.
+
+13 - A disponibilização de adiantamentos de valor superior a 25 % do financiamento, nos termos do número anterior, depende da apresentação ao IHRU, I. P., consoante aplicável:
+
+a) Auto de receção provisória, acompanhado de declaração do dirigente máximo com poderes de representação, que ateste a conclusão das habitações; ou
+
+b) Declaração do dirigente máximo com poderes de representação, que ateste um grau avançado de execução da obra, superior a 50 % e que a obra fica concluída até 30 de junho de 2026.
+
+14 - As entidades beneficiárias devem enviar ao IHRU, I. P., todos os documentos comprovativos das despesas e pagamentos realizados, no prazo de 30 dias úteis após a receção do adiantamento referido no número anterior, sob pena de incorrer em incumprimento e na recuperação dos montantes disponibilizados, nos termos previstos no artigo 10.º-A do Decreto-Lei n.º 29-B/2021, de 4 de maio, na sua redação atual.
+
+15 - Nas obras de reabilitação e de construção promovidas pelos municípios, em nome e no interesse dos beneficiários previstos no artigo 25.º, ao abrigo da celebração de um acordo de representação, nos termos previstos nos artigos 60.º e 61.º, é aplicável o disposto nos n.os 12 a 14 do presente artigo, sendo as declarações emitidas pelo presidente da Câmara Municipal.
+
+> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304), em vigor a partir de 2025-11-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 38/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805), em vigor a partir de 2023-05-30

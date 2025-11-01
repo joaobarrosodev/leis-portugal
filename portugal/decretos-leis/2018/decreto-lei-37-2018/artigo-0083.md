@@ -8,7 +8,7 @@
 
 4 - Uma vez esgotada a dotação orçamental disponibilizada para a comparticipação prevista no número anterior, as candidaturas que tenham sido submetidas dentro do prazo, ao abrigo do Aviso n.º 01/CO2-i01/2021, mas que, apesar de cumprirem os respetivos requisitos de acesso e de atribuição, não tenham sido abrangidas por financiamento com verbas do PRR, podem ser convertidas para o regime do 1.º Direito, mediante comunicação da intenção de conversão, remetida por escrito ao IHRU, I. P., no prazo concedido por este para o efeito, beneficiando, até ao limite da dotação orçamental definida, de uma comparticipação de 60 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 31 de dezembro de 2030.
 
-5 - As candidaturas aprovadas ou contratadas ao abrigo do Aviso n.º 01/CO2-i01/2021, que cumpram os respetivos requisitos de acesso e de atribuição do financiamento, mas cujo estado de execução comprometa o cumprimento das metas e marcos previstos para o investimento RE-C02-i01 do PRR, e cujos beneficiários comuniquem a intenção de conversão, por escrito, ao IHRU, I. P., no prazo concedido por este para o efeito, podem ser convertidas para o regime do 1.º Direito, beneficiando, até ao limite da dotação disponibilizada, das seguintes percentagens de comparticipação:
+5 - As candidaturas submetidas até ao cumprimento da meta constante do Aviso n.º 01/CO2-i01/2021, aprovadas ou contratadas ao abrigo do Aviso n.º 01/CO2-i01/2021, que cumpram os respetivos requisitos de acesso e de atribuição do financiamento, mas cujo estado de execução comprometa o cumprimento das metas e marcos previstos para o investimento RE-C02-i01 do PRR, e cujos beneficiários comuniquem a intenção de conversão, por escrito, ao IHRU, I. P., no prazo concedido por este para o efeito, podem ser convertidas para o regime do 1.º Direito, beneficiando, até ao limite da dotação disponibilizada, das seguintes percentagens de comparticipação:
 
 a) 85 % das despesas elegíveis até aos respetivos valores de referência, quando a conclusão da solução habitacional, incluindo a celebração do contrato de arrendamento se aplicável, se verifique até 31 de dezembro de 2026;
 
@@ -25,6 +25,10 @@ d) 60 % das despesas elegíveis até aos respetivos valores de referência, quan
 8 - A disponibilização das comparticipações relativas a candidaturas previstas nos n.os 3, 4 e 5 obedece ao disposto no artigo 22.º
 
 9 - Nos investimentos financiados pelo Plano de Recuperação e Resiliência, ao programa regulado no presente decreto-lei é aplicado com as condições especiais constantes da Portaria n.º 138-C/2021, de 30 de junho, o Aviso de Publicitação n.º 01/CO2-i01/2021, de 27 de dezembro.
+
+> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304), em vigor a partir de 2025-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01
 

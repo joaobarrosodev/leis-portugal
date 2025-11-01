@@ -8,13 +8,15 @@ a) Soluções habitacionais concretizadas, com contrato de arrendamento celebrad
 
 b) Soluções habitacionais em fase de obra, em processo de aquisição ou de arrendamento para subarrendamento, com previsão de concretização ou de celebração de contrato de arrendamento, quando aplicável, até junho de 2025;
 
-c) Soluções habitacionais em fase de obra, em processo de aquisição ou de arrendamento para subarrendamento com previsão de concretização até março de 2026 e de celebração de contrato de arrendamento, quando aplicável, até junho de 2026;
+c) Soluções habitacionais em fase de obra, em processo de aquisição ou de arrendamento para subarrendamento com previsão de conclusão da solução habitacional, incluindo a celebração de contrato de arrendamento se aplicável, até 30 de junho de 2026;
 
-d) Soluções habitacionais com previsão de conclusão da obra até março de 2026, e de celebração de contrato de arrendamento, quando aplicável, até junho de 2026, que se encontrem numa das seguintes fases anteriores ao início da obra:
+d) Soluções habitacionais com previsão de conclusão da obra, incluindo a celebração de contrato de arrendamento, se aplicável, até 30 de junho de 2026 que se encontrem numa das seguintes fases anteriores ao início da obra:
 
 i) Com concurso de empreitada a decorrer; ou
 
-ii) Com empreitada orçamentada, quando a obra não seja sujeita a concurso.
+ii) Com empreitada orçamentada, quando a obra não seja sujeita a concurso; ou
+
+iii) Com os projetos concluídos.
 
 3 - A ordenação das candidaturas em sede de cada prioridade definida no número anterior é efetuada de acordo com a antiguidade da respetiva data de submissão.
 
@@ -23,5 +25,9 @@ ii) Com empreitada orçamentada, quando a obra não seja sujeita a concurso.
 5 - No caso de instrumentos contratuais já celebrados ao abrigo do Aviso n.º 01/CO2-i01/2021 e do artigo 3.º-A da Portaria n.º 138-C/2021, de 30 de junho, que sejam convertidos para o regime do 1.º Direito, é dispensada a apresentação de nova candidatura, sendo os referidos instrumentos objeto de aditamento, nos termos previstos no n.º 1 do artigo 19.º do Decreto-Lei n.º 175/2012, de 2 de agosto, alterado pelos Decretos-Leis n.os 102/2015, de 5 de junho, e 81/2020, de 2 de outubro, pela Lei n.º 12/2021, de 10 de março, e pelo Decreto-Lei n.º 74/2022, de 24 de outubro, por simples troca de correspondência.
 
 6 - Mantêm-se válidos para o efeito da conversão prevista nos n.os 3, 4 e 5 do artigo anterior todas as aquisições e demais atos anteriormente praticados no âmbito das candidaturas apresentadas e dos contratos celebrados nos termos do Aviso n.º 01/CO2-i01/2021, ao abrigo das disposições constantes do Decreto-Lei n.º 53-B/2021, de 23 de junho, alterado pela Lei n.º 24-D/2022, de 30 de dezembro, e pelos Decretos-Leis n.os 10/2023, de 8 de fevereiro, 61/2023, de 24 de julho, e 17/2024, de 29 de janeiro, que estabelece o regime excecional de execução orçamental e de simplificação de procedimentos dos projetos aprovados no âmbito do PRR, e da Lei n.º 30/2021, de 21 de maio, que aprova medidas especiais de contratação pública em matéria de projetos financiados ou cofinanciados por fundos europeus.
+
+> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304), em vigor a partir de 2025-11-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 44/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2025-912653921), em vigor a partir de 2025-04-01
