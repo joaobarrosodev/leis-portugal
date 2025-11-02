@@ -6,7 +6,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 2) «Órgão dos serviços de tráfego aéreo» («órgão ATS»): uma unidade organizacional, civil ou militar, responsável pela prestação de serviços de tráfego aéreo num determinado espaço aéreo;
 
-3) «Coordenador de aeroporto»: a pessoa singular ou coletiva designada por um Estado-Membro para desempenhar em aeroportos coordenados as funções de coordenação definidas no artigo 4.º do Regulamento (CEE) n.º 95/93 ([^1^](http://publications.europa.eu/resource/cellar/4fbd29b7-d7ee-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0001));
+3) «Coordenador de aeroporto»: a pessoa singular ou coletiva designada por um Estado-Membro para desempenhar em aeroportos coordenados as funções de coordenação definidas no artigo 4.º do Regulamento (CEE) n.º 95/93 ([^1^](http://publications.europa.eu/resource/cellar/087c5bfc-d521-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 4) «Operador de aeroporto»: qualquer pessoa singular ou coletiva que opere um ou mais aeródromos;
 
