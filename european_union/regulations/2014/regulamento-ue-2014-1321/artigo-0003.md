@@ -24,7 +24,7 @@ b) A manutenção exigida pelo programa de manutenção a que se refere a alíne
 
 c) Procedeu-se a uma avaliação da aeronavegabilidade, tendo sido emitido um novo certificado de avaliação da aeronavegabilidade em conformidade com o ponto M.A.901 do anexo I (parte M).
 
-4. Em derrogação do disposto no n.º 1 do presente artigo, a aeronavegabilidade permanente das aeronaves referidas no artigo 1.º, alínea a), detentoras de uma licença de voo emitida em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/aac836c4-387d-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0004)), deve ser assegurada com base nas disposições específicas de aeronavegabilidade permanente que constam da licença.
+4. Em derrogação do disposto no n.º 1 do presente artigo, a aeronavegabilidade permanente das aeronaves referidas no artigo 1.º, alínea a), detentoras de uma licença de voo emitida em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0004)), deve ser assegurada com base nas disposições específicas de aeronavegabilidade permanente que constam da licença.
 
 5. Considera-se que os programas de manutenção das aeronaves a que se refere o artigo 1.º, alínea a), que cumpram os requisitos especificados no ponto M.A.302 do anexo I (parte M), aplicável até 24 de março de 2020, cumprem os requisitos especificados no ponto M.A.302 do anexo I (parte M) ou no ponto ML.A.302 do anexo V-B (parte ML), conforme aplicável, em conformidade com os n.^os^ 1 e 2.
 

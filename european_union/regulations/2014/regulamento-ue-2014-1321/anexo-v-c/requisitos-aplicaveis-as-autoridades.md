@@ -26,7 +26,7 @@ a) Em caso de deficiências graves na aplicação do Regulamento (UE) 2018/1139 
 
 b) A autoridade competente deve fornecer à Agência as informações de segurança pertinentes que constem dos relatórios de ocorrências que tenha recebido em conformidade com o ponto CAMO.A.160.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^17^](http://publications.europa.eu/resource/cellar/aac836c4-387d-11ef-b441-01aa75ed71a1.0019.02/DOC_1#E0026)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^17^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0026)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
 b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
 
