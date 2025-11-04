@@ -23,6 +23,8 @@
 | 01.8 | Sucedâneos de produtos lácteos, incluindo branqueadores para bebidas |
 | [▼M65](http://publications.europa.eu/resource/celex/32016R0691) |  |
 | 01.9 | Caseinatos alimentares |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |
+| 01.10 | Bebidas lácteas e produtos semelhantes destinados a crianças pequenas [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0039) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | **02.** | **Gorduras, óleos e emulsões de gorduras e óleos** |
 | 02.1 | Gorduras e óleos essencialmente isentos de água (excepto a matéria gorda láctea anidra) |
@@ -123,18 +125,18 @@
 | 12.7 | Saladas e pastas de barrar salgadas |
 | 12.8 | Leveduras e produtos à base de leveduras |
 | 12.9 | Produtos proteicos, excepto os produtos abrangidos pela categoria 1.8 |
-| **13.** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |
-| 13.1 | Alimentos destinados a lactentes e crianças jovens |
-| 13.1.1 | Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/7635c665-9870-11f0-97c8-01aa75ed71a1.0002.02/DOC_1#E0033) |
-| 13.1.2 | Fórmulas de transição, tal como definidas na Directiva 2006/141/CE |
-| 13.1.3 | Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/7635c665-9870-11f0-97c8-01aa75ed71a1.0002.02/DOC_1#E0034) |
-| 13.1.4 | Outros alimentos destinados a crianças jovens |
-| 13.1.5 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/7635c665-9870-11f0-97c8-01aa75ed71a1.0002.02/DOC_1#E0035), e fórmulas especiais para lactentes |
-| 13.1.5.1 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes |
-| 13.1.5.2 | Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE |
-| 13.2 | Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Directiva 1999/21/CE (excepto os produtos da categoria 13.1.5) |
-| 13.3 | Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele) |
-| 13.4 | Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/7635c665-9870-11f0-97c8-01aa75ed71a1.0002.02/DOC_1#E0036) |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |
+| **13.** | **Géneros alimentícios destinados a grupos específicos, como definidos no Regulamento (UE) n.º 609/2013** |
+| 13.1 | Alimentos para lactentes e crianças pequenas |
+| 13.1.1 | Fórmulas para lactentes, tal como definidas no Regulamento (UE) n.º 609/2013 |
+| 13.1.2 | Fórmulas de transição, tal como definidas no Regulamento (UE) n.º 609/2013 |
+| 13.1.3. | Alimentos transformados à base de cereais e alimentos para bebés, tal como definidos no Regulamento (UE) n.º 609/2013 |
+| 13.1.5 | Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes e crianças pequenas |
+| 13.1.5.1 | Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes |
+| 13.1.5.2 | Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes a partir dos quatro meses de idade e a crianças pequenas |
+| 13.2 | Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013 (exceto produtos da categoria de géneros alimentícios 13.1.5) |
+| 13.3 | Substitutos integrais da dieta para controlo do peso, tal como definidos no Regulamento (UE) n.º 609/2013 |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | **14.** | **Bebidas** |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.1.1 | Água, incluindo águas minerais naturais, tal como definidas na Directiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas |
@@ -165,6 +167,10 @@
 | **17.** | **Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE** |
 | 17.1 | Suplementos alimentares que se apresentam em forma sólida, exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 17.2 | Suplementos alimentares que se apresentam em forma líquida, exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |
+| **18.** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17** |
+| 18.1 | Géneros alimentícios transformados não abrangidos pelas categorias 18.2 e 18.3, exceto géneros alimentícios destinados a lactentes e crianças pequenas |
+| 18.2 | Substitutos de refeição para controlo do peso, tal como referidos no Regulamento (UE) n.º 432/2012 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0040) |
+| 18.3 | Géneros alimentícios especialmente produzidos para reduzir o teor de glúten dos ingredientes que contêm glúten ou para substituir os ingredientes que contêm glúten |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
-| **18.** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |
-| (^1^) JO L 401 de 30.12.2006, p. 1. (^2^) JO L 339 de 6.12.2006, p. 16. (^3^) JO L 91 de 7.4.1999, p. 29. (^4^) JO L 16 de 21.1.2009, p. 3. |  |
+| (^1^) Categoria de produtos estabelecida com o único objetivo de regulamentar a utilização de aditivos nos géneros alimentícios em causa. (^2^) JO L 136 de 25.5.2012, p. 1, ELI: http://data.europa.eu/eli/reg/2012/432/oj. |  |

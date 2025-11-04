@@ -4,13 +4,15 @@
 | --- | --- | --- | --- | --- | --- |
 | [▼M61](http://publications.europa.eu/resource/celex/32016R0324) |  |  |  |  |  |
 | **0** | **Aditivos alimentares permitidos em todas as categorias de géneros alimentícios à exceção dos alimentos destinados a lactentes e crianças jovens, salvo quando especificamente determinado** |  |  |  |  |
-| E 290 | Dióxido de carbono | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
-| E 938 | Árgon | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
-| E 939 | Hélio | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
-| E 941 | Azoto | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
-| E 942 | Óxido nitroso | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
-| E 948 | Oxigénio | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
-| E 949 | Hidrogénio | *quantum satis* |  | Pode ser utilizado em alimentos destinados a lactentes e crianças jovens |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| E 290 | Dióxido de carbono | *quantum satis* |  | Pode ser utilizado nos alimentos para lactentes e crianças pequenas e nos alimentos mencionados no anexo II, parte E, ponto 01.10 |  |
+| E 938 | Árgon | *quantum satis* |  | Pode ser utilizado nos alimentos para lactentes e crianças pequenas e nos alimentos mencionados no anexo II, parte E, ponto 01.10 |  |
+| E 939 | Hélio | *quantum satis* |  | Pode ser utilizado nos alimentos para lactentes e crianças pequenas e nos alimentos mencionados no anexo II, parte E, ponto 01.10 |  |
+| E 941 | Azoto | *quantum satis* |  | Pode ser utilizado nos alimentos para lactentes e crianças pequenas e nos alimentos mencionados no anexo II, parte E, ponto 01.10 |  |
+| E 942 | Óxido nitroso | *quantum satis* |  | Pode ser utilizado nos alimentos para lactentes e crianças pequenas e nos alimentos mencionados no anexo II, parte E, ponto 01.10 |  |
+| E 948 | Oxigénio | *quantum satis* |  | Pode ser utilizado nos alimentos para lactentes e crianças pequenas e nos alimentos mencionados no anexo II, parte E, ponto 01.10 |  |
+| E 949 | Hidrogénio | *quantum satis* |  | Pode ser utilizado nos alimentos para lactentes e crianças pequenas e nos alimentos mencionados no anexo II, parte E, ponto 01.10 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32016R0324) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | 10 000 | (1) (4) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 10 000 | (1) (57) | Unicamente géneros alimentícios em forma pulverulenta seca (ou seja, géneros alimentícios secos durante o processo de produção e suas misturas), excluindo os géneros alimentícios enumerados no quadro 1 da parte A Período de aplicação: até 31 de janeiro de 2014 |  |
@@ -452,6 +454,52 @@
 | E 526 | Hidróxido de cálcio | *quantum satis* |  |  |  |
 | E 527 | Hidróxido de amónio | *quantum satis* |  |  |  |
 | E 528 | Hidróxido de magnésio | *quantum satis* |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **01.10** | **Bebidas lácteas e produtos semelhantes destinados a crianças pequenas** [(^3^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0043) |  |  |  |  |
+|  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
+|  | *Nota*: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
+|  | E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |
+|  | E 304(i) | Palmitato de L-ascorbilo | 100 | (19) |  |
+|  | E 306 | Extrato rico em tocoferóis | 100 | (19) |  |
+|  | E 307 | Alfa-tocoferol | 100 | (19) |  |
+|  | E 308 | Gama-tocoferol | 100 | (19) |  |
+|  | E 309 | Delta-tocoferol | 100 | (19) |  |
+|  | E 322 | Lecitinas | 10 000 | (14) |  |
+|  | E 330 | Ácido cítrico | *quantum satis* |  |  |
+|  | E 331 | Citratos de sódio | 2 000 | (1) |  |
+|  | E 332 | Citratos de potássio | *quantum satis* | (1) |  |
+|  | E 338 | Ácido fosfórico |  | (1) (4) |  |
+|  | E 339 | Fosfatos de sódio | 1 000 | (1) (4) |  |
+|  | E 340 | Fosfatos de potássio | 1 000 | (1) (4) |  |
+|  | E 407 | Carragenina | 300 |  |  |
+|  | E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 10 000 | (21) |  |
+|  | E 412 | Goma de guar | 10 000 | (21) |  |
+|  | E 414 | Goma arábica (goma de acácia) | 10 000 | (21) |  |
+|  | E 415 | Goma xantana | 10 000 | (21) |  |
+|  | E 440 | Pectinas | 5 000 | (21) |  |
+|  | E 471 | Mono e diglicéridos de ácidos gordos | 4 000 | (14) |  |
+|  | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 7 500 | (14) | Unicamente quando vendidos sob a forma de pó |
+|  | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 | (14) | Unicamente quando vendidos na forma líquida e quando os produtos contêm proteínas parcialmente hidrolisadas, péptidos ou aminoácidos |
+|  | E 473 | Ésteres de sacarose de ácidos gordos | 120 | (14) | Unicamente em produtos que contêm proteínas hidrolisadas, péptidos ou aminoácidos |
+|  | E 500 | Carbonatos de sódio | *quantum satis* |  |  |
+|  | E 501 | Carbonatos de potássio | *quantum satis* |  |  |
+|  | E 503 | Carbonatos de amónio | *quantum satis* |  |  |
+|  | E 507 | Ácido clorídrico | *quantum satis* |  | Unicamente para ajuste do pH |
+|  | E 524 | Hidróxido de sódio | *quantum satis* |  | Unicamente para ajuste do pH |
+|  | E 525 | Hidróxido de potássio | *quantum satis* |  | Unicamente para ajuste do pH |
+|  | E 1404 | Amido oxidado | 50 000 |  |  |
+|  | E 1410 | Fosfato de monoamido | 50 000 |  |  |
+|  | E 1412 | Fosfato de diamido | 50 000 |  |  |
+|  | E 1413 | Fosfato de diamido fosfatado | 50 000 |  |  |
+|  | E 1414 | Fosfato de diamido acetilado | 50 000 |  |  |
+|  | E 1420 | Amido acetilado | 50 000 |  |  |
+|  | E 1422 | Adipato de diamido acetilado | 50 000 |  |  |
+|  | E 1450 | Octenilsuccinato de amido sódico | 50 000 |  |  |
+|  |  | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |
+|  |  | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |
+|  |  | (14): Se forem incorporadas num género alimentício mais do que uma das substâncias E 322, E 471, E 472c e E 473, o teor máximo fixado para cada uma dessas substâncias nesse género alimentício será reduzido da parcela correspondente ao conjunto das outras substâncias presentes |  |  |  |
+|  |  | (19): Os aditivos E 304, E 306, E 307, E 308 e E 309 são autorizados estremes ou em combinação |  |  |  |
+|  |  | (21): Os aditivos E 410, E 412, E 414, E 415 e E 440 são autorizados estremes ou em combinação |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **02** | **Gorduras, óleos e emulsões de gorduras e óleos** |  |  |  |  |
 | **02.1** | **Gorduras e óleos essencialmente isentos de água (excepto a matéria gorda láctea anidra)** |  |  |  |  |
@@ -521,7 +569,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/7635c665-9870-11f0-97c8-01aa75ed71a1.0002.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0041), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -1830,8 +1878,10 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  |  |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
 | **06.4.2** | **Massas alimentícias secas** |  |  |  |  |
-| Grupo I | Aditivos |  |  | Unicamente massas alimentícias isentas de glúten e/ou destinadas a dietas hipoproteicas, em conformidade com a Directiva 2009/39/CE |  |
+| Grupo I | Aditivos |  |  | Unicamente massas alimentícias isentas de glúten (como géneros alimentícios especialmente produzidos para reduzir o teor de glúten dos ingredientes que contêm glúten ou para substituir os ingredientes que contêm glúten) e massas alimentícias destinadas a dietas hipoproteicas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.4.3** | **Massas alimentícias frescas pré-cozinhadas** |  |  |  |  |
 | [▼M108](http://publications.europa.eu/resource/celex/32023R2086) |  |  |  |  |  |
 | E 267 | Vinagre tamponado | *quantum satis* |  |  |  |
@@ -3344,13 +3394,14 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **13** | **Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Directiva 2009/39/CE** |  |  |  |  |
-| **13.1** | **Alimentos destinados a lactentes e crianças jovens** |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **13** | **Géneros alimentícios destinados a grupos específicos, tal como definidos no Regulamento (UE) n.º 609/2013** |  |  |  |  |
+| **13.1** | **Alimentos para lactentes e crianças pequenas** |  |  |  |  |
 | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |  |
 |  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
-|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos nos anexos da Directiva 2006/141/CE |  |  |  |  |
-| **13.1.1** | **Fórmulas para lactentes, tal como definidas na Directiva 2006/141/CE** |  |  |  |  |
+|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013, nos anexos do Regulamento Delegado (UE) 2016/127 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0044), nos anexos do Regulamento Delegado (UE) 2016/128 da Comissão [(^5^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0045) e nos anexos da Diretiva 2006/125/CE da Comissão [(^6^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0046) |  |  |  |  |
+| **13.1.1** | **Fórmulas para lactentes, tal como definidas no Regulamento (UE) n.º 609/2013** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 |  | Nota: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |  |
 | E 304(i) | Palmitato de L-ascorbilo | 10 |  |  |  |
@@ -3372,11 +3423,15 @@
 | E 473 | Ésteres de sacarose de ácidos gordos | 120 | (14) | Unicamente produtos que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (14): Se forem incorporadas num género alimentício mais do que uma das substâncias E 322, E 471, E 472c e E 473, o teor máximo fixado para cada uma dessas substâncias nesse género alimentício será reduzido da parcela correspondente ao conjunto das outras substâncias presentes |  |  |  |  |  |
-| (15): Os aditivos E 339 e E 340 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| (15): Os aditivos E 339 e E 340 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013 e nos anexos do Regulamento Delegado (UE) 2016/127 |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (16): Os aditivos E 306, E 307, E 308 e E 309 são autorizados estremes ou em combinação |  |  |  |  |  |
-| (43): Os aditivos E 331 e E 332 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
-| (44): Em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
-| **13.1.2** | **Fórmulas de transição, tal como definidas na Directiva 2006/141/CE** |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| (43): Os aditivos E 331 e E 332 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013 e nos anexos do Regulamento Delegado (UE) 2016/127 |  |  |  |  |  |
+| (44): Em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013 e nos anexos do Regulamento Delegado (UE) 2016/127 |  |  |  |  |  |
+| **13.1.2** | **Fórmulas de transição, tal como definidas no Regulamento (UE) n.º 609/2013** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 |  | Nota: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |  |
 | E 304(i) | Palmitato de L-ascorbilo | 10 |  |  |  |
@@ -3401,12 +3456,16 @@
 | E 473 | Ésteres de sacarose de ácidos gordos | 120 | (14) | Unicamente produtos que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (14): Se forem incorporadas num género alimentício mais do que uma das substâncias E 322, E 471, E 472c e E 473, o teor máximo fixado para cada uma dessas substâncias nesse género alimentício será reduzido da parcela correspondente ao conjunto das outras substâncias presentes |  |  |  |  |  |
-| (15): Os aditivos E 339 e E 340 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| (15): Os aditivos E 339 e E 340 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013 e nos anexos do Regulamento Delegado (UE) 2016/127. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (16): Os aditivos E 306, E 307, E 308 e E 309 são autorizados estremes ou em combinação |  |  |  |  |  |
 | (17): Se forem incorporadas num género alimentício mais do que uma das substâncias E 407, E 410 e E 412, o teor máximo fixado para cada uma dessas substâncias nesse género alimentício será reduzido da parcela correspondente ao conjunto das outras substâncias presentes |  |  |  |  |  |
-| (43): Os aditivos E 331 e E 332 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
-| (44): Em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
-| **13.1.3** | **Alimentos à base de cereais e alimentos para bebés destinados a lactentes e crianças jovens, tal como definidos na Directiva 2006/125/CE** |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| (43): Os aditivos E 331 e E 332 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013 e nos anexos do Regulamento Delegado (UE) 2016/127. |  |  |  |  |  |
+| (44): Em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013 e nos anexos do Regulamento Delegado (UE) 2016/127. |  |  |  |  |  |
+| **13.1.3** | **Alimentos transformados à base de cereais e alimentos para bebés, tal como definidos no Regulamento (UE) n.º 609/2013** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente alimentos à base de cereais e alimentos para bebés, unicamente para ajuste do pH |  |
 | [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |  |  |  |  |
@@ -3498,60 +3557,11 @@
 | [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |  |  |
 | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
 | (100): Teores máximos individualmente ou para a combinação de E 334, E 335 e E 336 |  |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) ————— |  |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **13.1.5** | **Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes e crianças pequenas** |  |  |  |  |
+| **13.1.5.1** | **Alimentos destinados a fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **13.1.4** | **Outros alimentos destinados a crianças jovens** |  |  |  |  |
-|  | Nota: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
-| E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |  |
-| E 304(i) | Palmitato de L-ascorbilo | 100 | (19) |  |  |
-| E 306 | Extracto rico em tocoferóis | 100 | (19) |  |  |
-| E 307 | Alfa-tocoferol | 100 | (19) |  |  |
-| E 308 | Gama-tocoferol | 100 | (19) |  |  |
-| E 309 | Delta-tocoferol | 100 | (19) |  |  |
-| E 322 | Lecitinas | 10 000 | (14) |  |  |
-| E 330 | Ácido cítrico | *quantum satis* |  |  |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| E 331 | Citratos de sódio | 2 000 | (43) |  |  |
-| E 332 | Citratos de potássio | *quantum satis* | (43) |  |  |
-| E 338 | Ácido fosfórico |  | (1) (4) (44) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 339 | Fosfatos de sódio | 1 000 | (1) (4) (15) |  |  |
-| E 340 | Fosfatos de potássio | 1 000 | (1) (4) (15) |  |  |
-| E 407 | Carragenina | 300 |  |  |  |
-| E 410 | Farinha de sementes de alfarroba (goma de alfarroba) | 10 000 | (21) |  |  |
-| E 412 | Goma de guar | 10 000 | (21) |  |  |
-| E 414 | Goma arábica (goma de acácia) | 10 000 | (21) |  |  |
-| E 415 | Goma xantana | 10 000 | (21) |  |  |
-| E 440 | Pectinas | 5 000 | (21) |  |  |
-| E 471 | Mono e diglicéridos de ácidos gordos | 4 000 | (14) |  |  |
-| E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 7 500 | (14) | Unicamente quando vendidos sob a forma de pó |  |
-| E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 | (14) | Unicamente quando vendidos na forma líquida e quando os produtos contêm proteínas parcialmente hidrolisadas, péptidos ou aminoácidos |  |
-| E 473 | Ésteres de sacarose de ácidos gordos | 120 | (14) | Unicamente produtos que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
-| E 500 | Carbonatos de sódio | *quantum satis* |  |  |  |
-| E 501 | Carbonatos de potássio | *quantum satis* |  |  |  |
-| E 503 | Carbonatos de amónio | *quantum satis* |  |  |  |
-| E 507 | Ácido clorídrico | *quantum satis* |  | Unicamente para ajuste do pH |  |
-| E 524 | Hidróxido de sódio | *quantum satis* |  | Unicamente para ajuste do pH |  |
-| E 525 | Hidróxido de potássio | *quantum satis* |  | Unicamente para ajuste do pH |  |
-| E 1404 | Amido oxidado | 50 000 |  |  |  |
-| E 1410 | Fosfato de monoamido | 50 000 |  |  |  |
-| E 1412 | Fosfato de diamido | 50 000 |  |  |  |
-| E 1413 | Fosfato de diamido fosfatado | 50 000 |  |  |  |
-| E 1414 | Fosfato de diamido acetilado | 50 000 |  |  |  |
-| E 1420 | Amido acetilado | 50 000 |  |  |  |
-| E 1422 | Adipato de diamido acetilado | 50 000 |  |  |  |
-| E 1450 | Octenilsuccinato de amido sódico | 50 000 |  |  |  |
-| (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
-| (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
-| (14): Se forem incorporadas num género alimentício mais do que uma das substâncias E 322, E 471, E 472c e E 473, o teor máximo fixado para cada uma dessas substâncias nesse género alimentício será reduzido da parcela correspondente ao conjunto das outras substâncias presentes |  |  |  |  |  |
-| (15): Os aditivos E 339 e E 340 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Directivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
-| (16): Os aditivos E 304, E 306, E 307, E 308 e E 309 são autorizados estremes ou em combinação |  |  |  |  |  |
-| (21): Os aditivos E 410, E 412, E 414, E 415 e E 440 são autorizados estremes ou em combinação |  |  |  |  |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| (43): Os aditivos E 331 e E 332 são autorizados estremes ou em combinação e em conformidade com os limites estabelecidos nas Diretivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
-| (44): Em conformidade com os limites estabelecidos nas Diretivas 2006/141/CE, 2006/125/CE e 1999/21/CE |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **13.1.5** | **Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE, e fórmulas especiais para lactentes** |  |  |  |  |
-| **13.1.5.1** | **Alimentos dietéticos destinados a fins medicinais específicos para lactentes e fórmulas especiais para lactentes** |  |  |  |  |
 | Podem usar-se os aditivos das categorias 13.1.1 e 13.1.2 |  |  |  |  |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  |  |  |
 | E 304(i) | Palmitato de L-ascorbilo | 100 |  |  |  |
@@ -3585,7 +3595,8 @@
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (20): Os aditivos E 339, E 340 e E 341 são autorizados estremes ou em combinação |  |  |  |  |  |
-| **13.1.5.2** | **Alimentos dietéticos destinados a fins medicinais específicos para lactentes e crianças jovens, tal como definidos na Directiva 1999/21/CE** |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **13.1.5.2** | **Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013, destinados a lactentes a partir dos quatro meses de idade e a crianças pequenas** |  |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | Podem usar-se os aditivos das categorias 13.1.2 e 13.1.3, exceto E 270, E 333 e E 341 |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3603,7 +3614,9 @@
 | E 472c | Ésteres cítricos de mono e diglicéridos de ácidos gordos | 9 000 |  | Unicamente quando vendidos na forma líquida; desde o nascimento |  |
 | E 473 | Ésteres de sacarose de ácidos gordos | 120 |  | Unicamente produtos que contêm proteínas hidrolisadas, péptidos ou aminoácidos |  |
 | E 1450 | Octenilsuccinato de amido sódico | 20 000 |  |  |  |
-| **13.2** | **Alimentos dietéticos destinados a fins medicinais específicos, tal como definidos na Directiva 1999/21/CE (excepto os produtos da categoria 13.1.5)** |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **13.2** | **Alimentos para fins medicinais específicos, tal como definidos no Regulamento (UE) n.º 609/2013 (exceto produtos da categoria de géneros alimentícios 13.1.5)** |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Os produtos pertencentes a esta categoria também podem conter os aditivos autorizados nas categorias de géneros alimentícios correspondentes |  |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -3640,8 +3653,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 32 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |  |
-| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
-| E 960 | Advantame | 10 |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| E 969 | Advantame | 10 |  |  |  |
 | [▼M102](http://publications.europa.eu/resource/celex/32022R1038) |  |  |  |  |  |
 | E 1201 | Polivinilpirrolidona | *quantum satis* |  | Unicamente em comprimidos e drageias |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3659,8 +3672,9 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M50](http://publications.europa.eu/resource/celex/32015R0537) |  |  |  |  |  |
 | (88): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 3 mg/kg, apenas em produtos líquidos tratados termicamente. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **13.3** | **Substitutos integrais da dieta para controlo do peso, tal como definidos no Regulamento (UE) n.º 609/2013** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **13.3** | **Alimentos dietéticos para dietas de controlo do peso destinados a substituir a ingestão diária total de alimentos ou uma refeição (a totalidade do regime alimentar diário ou parte dele)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 50 |  |  |  |
@@ -3693,8 +3707,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | 26 |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |  |
-| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
-| E 960 | Advantame | 8 |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| E 969 | Advantame | 8 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -3708,16 +3722,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **13.4** | **Géneros alimentícios destinados a pessoas com intolerância ao glúten, tal como definidos no Regulamento (CE) n.º 41/2009** |  |  |  |  |
-| Os produtos pertencentes a esta categoria também podem conter os aditivos autorizados nas categorias de géneros alimentícios homólogas |  |  |  |  |  |
-| Grupo I | Aditivos |  |  | Incluindo massas alimentícias secas |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| Grupo IV | Polióis | *quantum satis* |  |  |  |
-| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
-| Adicionalmente, são autorizados todos os aditivos nos homólogos que contenham glúten |  |  |  |  |  |
-|  | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |
-|  | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |
 | **14** | **Bebidas** |  |  |  |  |
 | **14.1** | **Bebidas não-alcoólicas** |  |  |  |  |
 | **14.1.1** | **Água, incluindo águas minerais naturais, tal como definidas na Directiva 2009/54/CE, águas de nascente e todas as outras águas engarrafadas ou embaladas** |  |  |  |  |
@@ -3977,7 +3983,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013** |  |  |  |  |
-| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/7635c665-9870-11f0-97c8-01aa75ed71a1.0002.02/DOC_1#E0039) e das respetivas medidas de execução |  |  |  |  |  |
+| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0042) e das respetivas medidas de execução |  |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
@@ -4482,6 +4488,8 @@
 | E 160b ii) | Norbixina de anato | 7,5 | (94) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
+| [▼M123](http://publications.europa.eu/resource/celex/32025R2060) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 500 | (1) (2) | Unicamente *mousses* de origem vegetal não submetidas a tratamento térmico |  |
 | [▼M116](http://publications.europa.eu/resource/celex/32024R2597) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico — sorbato de potássio | 1 000 | (1) (2) | Unicamente *Frugtgrød*, *Rote Grütze* e *Pasha*; sobremesas aquosas gelificadas com aromas de frutos |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
@@ -4727,7 +4735,56 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M83](http://publications.europa.eu/resource/celex/32018R1497) ————— |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |  |  |  |  |
-| Grupo I | Aditivos |  |  |  |  |
-| [▼M91](http://publications.europa.eu/resource/celex/32020R0355) (^1^) JO L 347 de 20.12.2013, p. 67. [▼M2](http://publications.europa.eu/resource/celex/32011R1129) (^2^) JO L 149 de 7.6.2019, p. 1. |  |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17** |  |  |  |  |
+| [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
+| **18.1** | **Géneros alimentícios transformados não abrangidos pelas categorias 18.2 e 18.3, exceto géneros alimentícios destinados a lactentes e crianças pequenas** |  |  |  |  |
+|  | Grupo I | Aditivos |  |  |  |
+| **18.2** | **Substitutos de refeição para controlo do peso, tal como referidos no Regulamento (UE) n.º 432/2012** |  |  |  |  |
+|  | Grupo I | Aditivos |  |  |  |
+|  | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |
+|  | Grupo III | Corantes com um teor máximo em combinação | 50 |  |  |
+|  | Grupo IV | Polióis | *quantum satis* |  |  |
+|  | E 104 | Amarelo de quinoleína | 10 | (61) |  |
+|  | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |
+|  | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |
+|  | E 160d | Licopeno | 30 |  |  |
+|  | E 200-213 | Ácido sórbico — sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) |  |
+|  | E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | 5 000 | (1) (4) |  |
+|  | E 405 | Alginato de propilenoglicol (alginato de propano-1,2-diol) | 1 200 |  |  |
+|  | E 432-436 | Polissorbatos | 1 000 | (1) |  |
+|  | E 473-474 | Ésteres de sacarose de ácidos gordos — sacaroglicéridos | 5 000 | (1) |  |
+|  | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |
+|  | E 477 | Ésteres de propilenoglicol de ácidos gordos | 1 000 |  |  |
+|  | E 481-482 | Estearoíl-2-lactilatos | 2 000 | (1) |  |
+|  | E 491-495 | Ésteres de sorbitano | 5 000 | (1) |  |
+|  | E 950 | Acessulfame K | 450 |  |  |
+|  | E 951 | Aspartame | 800 |  |  |
+|  | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 400 | (51) |  |
+|  | E 954 | Sacarina e seus sais de Na, K e Ca | 240 | (52) |  |
+|  | E 955 | Sucralose | 320 |  |  |
+|  | E 959 | Neo-hesperidina DC | 100 |  |  |
+|  | E 960a — 960d | Glicosídeos de esteviol | 270 | (1) (60) |  |
+|  | E 961 | Neotame | 26 |  |  |
+|  | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |
+|  | E 969 | Advantame | 8 |  |  |
+|  |  | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |
+|  |  | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |
+|  |  | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |
+|  |  | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |
+|  |  | (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |
+|  |  | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |
+|  |  | (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |
+|  |  | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |
+|  |  | (60): Expressos em equivalentes de esteviol |  |  |  |
+|  |  | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |
+| **18.3** | **Géneros alimentícios especialmente produzidos para reduzir o teor de glúten dos ingredientes que contêm glúten ou para substituir os ingredientes que contêm glúten** |  |  |  |  |
+|  | Os produtos pertencentes a esta categoria também podem conter os aditivos autorizados nas categorias de géneros alimentícios homólogas |  |  |  |  |
+|  | Grupo I | Aditivos |  |  | Incluindo massas alimentícias secas |
+|  | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |
+|  | Grupo IV | Polióis | *quantum satis* |  |  |
+|  | E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | 5 000 | (1) (4) |  |
+|  | Adicionalmente, são autorizados todos os aditivos nos homólogos que contenham glúten |  |  |  |  |
+|  |  | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |
+|  |  | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |
+| [▼M91](http://publications.europa.eu/resource/celex/32020R0355) (^1^) JO L 347 de 20.12.2013, p. 67. [▼M2](http://publications.europa.eu/resource/celex/32011R1129) (^2^) JO L 149 de 7.6.2019, p. 1. (^3^) Categoria de produtos estabelecida com o único objetivo de regulamentar a utilização de aditivos nos géneros alimentícios em causa. (^4^) JO L 25 de 2.2.2016, p. 1, ELI: http://data.europa.eu/eli/reg_del/2016/127/oj. (^5^) JO L 25 de 2.2.2016, p. 30, ELI: http://data.europa.eu/eli/reg_del/2016/128/oj. (^6^) JO L 339 de 6.12.2006, p. 16, ELI: http://data.europa.eu/eli/dir/2006/125/oj.. |  |  |  |  |  |

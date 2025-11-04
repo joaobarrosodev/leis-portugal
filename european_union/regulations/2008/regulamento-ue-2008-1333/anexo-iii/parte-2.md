@@ -11,7 +11,7 @@
 | [▼M88](http://publications.europa.eu/resource/celex/32020R0268) |  |  |  |
 | E 200 | Ácido sórbico | 2 500 mg/kg na preparação | Preparações corantes líquidas, para venda ao consumidor final, para coloração decorativa de cascas de ovos |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
-| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/7635c665-9870-11f0-97c8-01aa75ed71a1.0002.02/DOC_1#E0042) |
+| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0050) |
 | E 320 | Butil-hidroxianisole (BHA) | 20 mg/kg, estremes ou em combinação (expresso em relação à matéria gorda) na preparação; 0,4 mg/kg no produto final (estremes ou em combinação) | Emulsionantes que contenham ácidos gordos |
 | E 321 | Butil-hidroxitolueno (BHT) |  |  |
 | [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |
