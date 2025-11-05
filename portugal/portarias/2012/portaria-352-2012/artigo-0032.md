@@ -2,4 +2,6 @@
 
 1 - O INFARMED, I. P., não pode abrir concurso para a instalação de nova farmácia na pendência de procedimento instaurado nos termos do artigo anterior.
 
-2 - Sem prejuízo do disposto no número anterior, o INFARMED, I. P., pode abrir concurso público para a instalação de uma nova farmácia em zona delimitada inferior à área do município, desde que a nova farmácia a instalar não implique que o município passe a ter capitação inferior a 3500 habitantes por farmácia, considerando também o resultado da transferência, e desde que seja respeitada a distância mínima de 350 m ao local para onde pretende transferir-se a farmácia com procedimento pendente.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 375/2025/1 - Diário da República n.º 213/2025, Série I de 2025-11-04](https://diariodarepublica.pt/dr/detalhe/portaria/375-2025-944098802), em vigor a partir de 2025-11-05
