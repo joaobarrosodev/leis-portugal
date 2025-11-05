@@ -70,7 +70,7 @@
 
 ## ANEXO I
 
-[Taxas por registos apresentados nos termos dos artigos 6.º, 7.º ou 11.º do Regulamento (CE) n.º 1907/2006](anexo-i/taxas-por-registos-apresentados-nos-termos-dos-artigos-6-o-7.md)
+[Taxas por registos apresentados nos termos dos artigos 6.º, 7.° ou 11.° do Regulamento (CE) n.º 1907/2006](anexo-i/taxas-por-registos-apresentados-nos-termos-dos-artigos-6-o-7.md)
 
 ## ANEXO II
 
@@ -90,11 +90,31 @@
 
 ## ANEXO VI
 
-[Taxas por pedido de autorização nos termos do artigo 62.º do Regulamento (CE) n.º 1907/2006](anexo-vi/taxas-por-pedido-de-autorizacao-nos-termos-do-artigo-62-o-do.md)
+[1. Taxas aplicadas aos pedidos de autorização nos termos do artigo 62.º do Regulamento (CE) n.º 1907/2006](anexo-vi/1-taxas-aplicadas-aos-pedidos-de-autorizacao-nos-termos-do-a.md)
+
+### 2. Taxas aplicadas aos pedidos de autorização para as utilizações de substâncias na produção de peças sobresselentes antigas ou na reparação de artigos ou produtos complexos que deixaram de ser produzidos, tal como referido no artigo 8.º, n.º 2, quinto parágrafo
+
+[Quadro 1 — Taxas normais](anexo-vi/quadro-1.md)
+
+[Quadro 2 — Taxas reduzidas para médias empresas](anexo-vi/quadro-2.md)
+
+[Quadro 3 — Taxas reduzidas para pequenas empresas](anexo-vi/quadro-3.md)
+
+[Quadro 4 — Taxas reduzidas para microempresas](anexo-vi/quadro-4.md)
 
 ## ANEXO VII
 
-[Emolumentos por revisão de uma autorização nos termos do artigo 61.º do Regulamento (CE) n.º 1907/2006](anexo-vii/emolumentos-por-revisao-de-uma-autorizacao-nos-termos-do-art.md)
+[1. Emolumentos aplicados à revisão de uma autorização nos termos do artigo 61.º do Regulamento (CE) n.º 1907/2006](anexo-vii/1-emolumentos-aplicados-a-revisao-de-uma-autorizacao-nos-ter.md)
+
+### 2. Emolumentos aplicados à revisão de uma autorização concedida para utilizações de substâncias na produção de peças sobresselentes antigas ou na reparação de artigos ou produtos complexos que deixaram de ser produzidos, tal como referido no artigo 9.º, n.º 2, quinto parágrafo
+
+[Quadro 1 — Emolumentos normais](anexo-vii/quadro-1.md)
+
+[Quadro 2 — Emolumentos reduzidos para médias empresas](anexo-vii/quadro-2.md)
+
+[Quadro 3 — Emolumentos reduzidos para pequenas empresas](anexo-vii/quadro-3.md)
+
+[Quadro 4 — Emolumentos reduzidos para microempresas](anexo-vii/quadro-4.md)
 
 ## ANEXO VIII
 
@@ -102,4 +122,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ec735c9e-0518-11ec-b5d3-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (EU) 2021/876 da Comissão, de 31 de maio de 2021, que estabelece as regras de aplicação do Regulamento (CE) n.º 1907/2006 no que se refere aos pedidos de autorização e aos relatórios de revisão para as utilizações de substâncias na produção de peças sobresselentes antigas e na reparação de artigos e produtos complexos que deixaram de ser produzidos e que altera o Regulamento (CE) n.º 340/2008 (JO L … de …, p. 192
+> ([^1^](http://publications.europa.eu/resource/cellar/b9b92ffc-c4a3-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (EU) 2021/876 da Comissão, de 31 de maio de 2021, que estabelece as regras de aplicação do Regulamento (CE) n.º 1907/2006 no que se refere aos pedidos de autorização e aos relatórios de revisão para as utilizações de substâncias na produção de peças sobresselentes antigas e na reparação de artigos e produtos complexos que deixaram de ser produzidos e que altera o Regulamento (CE) n.º 340/2008 (JO L … de …, p. 192

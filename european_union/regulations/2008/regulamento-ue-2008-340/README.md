@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-06-25 | REGULAMENTO DE EXECUÇÃO (UE) 2015/864 |
 | 2018-07-15 | REGULAMENTO DE EXECUÇÃO (UE) 2018/895 |
 | 2021-06-21 | REGULAMENTO DE EXECUÇÃO (UE) 2021/876 |
+| 2025-11-05 | REGULAMENTO DE EXECUÇÃO (UE) 2025/2067 |
