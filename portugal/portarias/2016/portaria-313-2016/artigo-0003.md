@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Zona de proteção intermédia
 
-1 - A zona de proteção intermédia respeitante ao perímetro de proteção das captações mencionadas no n.º 1 do artigo 1.º corresponde à área da superfície do terreno delimitada pelo polígono que resulta da união dos vértices indicados nos quadros constantes do anexo III à presente portaria, da qual faz parte integrante.
+1 - A zona de proteção intermédia respeitante aos perímetros de proteção das captações mencionadas no artigo 1.º corresponde à área da superfície do terreno delimitada através de polígono que resulta da união dos vértices cujas coordenadas são indicadas no quadro constante do anexo ii da presente portaria, da qual faz parte integrante.
 
 2 - Na zona de proteção intermédia a que se refere o número anterior são interditas, nos termos dos n.os 2 e 3 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de setembro, as seguintes atividades e instalações:
 
@@ -51,3 +51,5 @@ c) Instalação de coletores de águas residuais, que podem ser permitidos desde
 d) Instalação de sistemas autónomos de águas residuais domésticas, tipo fossa, que podem ser permitidos caso respeitem rigorosos critérios de estanqueidade, devendo os sistemas existentes ser substituídos ou reconvertidos em sistemas estanques e ser desativados logo que estejam disponíveis sistemas públicos de saneamento de águas residuais nestas zonas;
 
 e) Usos agrícolas, que podem ser permitidos desde que não causem poluição das águas subterrâneas, nomeadamente através da aplicação inadequada de fertilizantes e pesticidas móveis e persistentes na água ou no solo, ou que possam formar substâncias tóxicas, persistentes e passíveis de bioacumulação, devendo ser cumpridas as regras do Código das Boas Práticas Agrícolas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 376/2025/1 - Diário da República n.º 213/2025, Série I de 2025-11-04](https://diariodarepublica.pt/dr/detalhe/portaria/376-2025-944098803), em vigor a partir de 2025-11-05

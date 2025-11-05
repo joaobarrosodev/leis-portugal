@@ -18,12 +18,12 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Coordenadas das captações](anexo-i/anexo.md)
+[Anexo I — Zonas de proteção imediata](anexo-i/anexo.md)
 
-[Anexo II — Zona de proteção imediata](anexo-ii/anexo.md)
+[Anexo II — Zona de proteção intermédia](anexo-ii/anexo.md)
 
 [Anexo III — Zona de proteção intermédia](anexo-iii/anexo.md)
 
-[Anexo IV — Zona de proteção alargada](anexo-iv/anexo.md)
+[Anexo IV — Planta de localização das zonas de proteção](anexo-iv/anexo.md)
 
 [Anexo V — Planta de localização das zonas de proteção](anexo-v/anexo.md)
