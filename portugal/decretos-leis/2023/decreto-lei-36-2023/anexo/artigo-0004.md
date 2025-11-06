@@ -28,7 +28,7 @@ l) Participar no planeamento regional dos recursos necessários à prestação d
 
 m) Colaborar com a DE-SNS, I. P., a nível regional, no âmbito do apoio técnico a prestar às instituições e serviços prestadores de cuidados de saúde, bem como da respetiva avaliação;
 
-n) Executar as políticas agrícola e de pescas, agroalimentar e de desenvolvimento rural, bem como assegurar o planeamento e a coordenação na aplicação dos respetivos financiamentos, nacionais e europeus, reforçando lógicas de proximidade territorial na interação com os diferentes agentes e operadores sectoriais;
+n) Executar as políticas agrícolas e de pescas, agroalimentar e de desenvolvimento rural, bem como assegurar o planeamento e a coordenação na aplicação dos respetivos financiamentos, nacionais e europeus, e coordenar, sem prejuízo da possibilidade de celebrar contratos administrativos com os municípios, as escolas profissionais agrícolas públicas, reforçando lógicas de proximidade territorial na integração com os diferentes agentes e operadores setoriais;
 
 o) Realizar o levantamento das caraterísticas e das necessidades dos subsetores agrícola, agroindustrial e pescas, no quadro do sistema estatístico nacional;
 
@@ -40,7 +40,17 @@ r) Assegurar a articulação entre instituições da administração direta do E
 
 s) Desenvolver políticas de captação de mecenato;
 
-t) Exercer a ação fiscalizadora nos termos do previsto no presente decreto-lei.
+t) Participar no planeamento da rede escolar da circunscrição regional e da oferta formativa, nos seus diferentes níveis e modalidades, nomeadamente do ensino profissional e dos cursos técnicos superiores profissionais, sem prejuízo das competências de aprovação e validação dos serviços da área governativa da educação, ciência e inovação, contribuindo para um melhor alinhamento com a estratégia de desenvolvimento regional;
+
+u) Colaborar na recolha de informação para efeitos de controlo e de monitorização da execução das políticas educativas na sua dimensão regional, em articulação com os serviços da área governativa da educação, ciência e invocação;
+
+v) Contribuir para o planeamento e para a concretização da política nacional no domínio das instalações e equipamentos escolares, em articulação com os municípios, as comunidades intermunicipais e os serviços da área governativa da educação, ciência e inovação, assegurando o acompanhamento das iniciativas de requalificação, modernização e conservação da rede escolar;
+
+w) Acompanhar a organização e funcionamento das escolas, em articulação com os municípios, as comunidades intermunicipais e os serviços da área governativa da educação, ciência e inovação, promovendo o desenvolvimento e consolidação da sua autonomia;
+
+x) Planear as redes de dupla certificação para jovens, de ofertas educativas para adultos e dos centros especializados em qualificação escolar de adultos, sem prejuízo da supervisão estratégica e da definição de orientações por parte do Instituto de Educação, Qualidade e Avaliação, I. P., e os demais serviços da área governativa da educação, ciência e inovação;
+
+y) Exercer a ação fiscalizadora nos termos do previsto no presente decreto-lei.
 
 2 - As CCDR, I. P., são o balcão único dos pedidos de licenciamento ou de parecer cuja decisão seja da sua competência ou da competência de outras entidades do Estado, devendo articular com as entidades envolvidas, através de um sistema de interoperabilidade, assegurando, a conferência de serviços, nos termos da lei, sem prejuízo das competências legalmente atribuídas a entidades coordenadoras nos respetivos regimes de licenciamento.
 
@@ -51,5 +61,7 @@ a) Zelar pela manutenção dos atributos que conferem integridade e autenticidad
 b) Participar no estudo e no desenvolvimento de políticas públicas para o Alto Douro Vinhateiro consonantes com as exigências da Convenção para a Proteção do Património Mundial, Cultural e Natural, adotada pela Conferência Geral da Organização das Nações Unidas para a Educação, Ciência e Cultura (UNESCO) e aprovada, para adesão, pelo Decreto n.º 49/79, de 6 de junho;
 
 c) Promover a articulação e coordenação entre as entidades das administrações central e local com competências na Região do Douro, estimular a participação e a iniciativa da sociedade civil e dinamizar ações para o seu desenvolvimento integrado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2025 - Diário da República n.º 214/2025, Série I de 2025-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2025-944410938), em vigor a partir de 2025-11-06
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 103/2024 - Diário da República n.º 237/2024, Série I de 2024-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), em vigor a partir de 2024-12-11
