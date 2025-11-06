@@ -62,6 +62,10 @@
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Orgânica da Agência para a Gestão do Sistema Educativo, I. P.](anexo/anexo.md)
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Natureza e atribuições](anexo/artigo-0001.md)
