@@ -1,4 +1,4 @@
-#### BELGIQUE/BELGIË
+### BELGIQUE/BELGIË
 
 — De curator/Le curateur,
 
@@ -8,4 +8,8 @@
 
 — De vereffenaar/Le liquidateur,
 
-— De voorlopige bewindvoerder/L'administrateur provisoire,
+— De voorlopige bewindvoerder/L’administrateur provisoire,
+
+— Herstructureringsdeskundige/Praticien de la réorganisation,
+
+— Vereffeningsdeskundige/Praticien de la liquidation,

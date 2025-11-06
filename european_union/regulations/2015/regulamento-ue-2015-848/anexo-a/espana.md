@@ -1,9 +1,9 @@
-#### ESPAÑA
+### ESPAÑA
 
-— Concurso,
+— Concurso de acreedores,
 
-— Procedimiento de homologación de acuerdos de refinanciación,
+— Comunicación pública de apertura de negociaciones con los acreedores,
 
-— Procedimiento de acuerdos extrajudiciales de pago,
+— Planes de reestructuración (con publicidad registral),
 
-— Procedimiento de negociación pública para la consecución de acuerdos de refinanciación colectivos, acuerdos de refinanciación homologados y propuestas anticipadas de convenio,
+— Procedimiento especial para microempresas,

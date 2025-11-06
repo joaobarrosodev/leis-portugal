@@ -238,7 +238,7 @@
 
 [БЪЛГАРИЯ](anexo-a/texto.md)
 
-[ČESKÁ REPUBLIKA](anexo-a/ceska-republika.md)
+[ČESKO](anexo-a/cesko.md)
 
 [DEUTSCHLAND](anexo-a/deutschland.md)
 
@@ -294,7 +294,7 @@
 
 [БЪЛГАРИЯ](anexo-b/texto.md)
 
-[ČESKÁ REPUBLIKA](anexo-b/ceska-republika.md)
+[ČESKO](anexo-b/cesko.md)
 
 [DEUTSCHLAND](anexo-b/deutschland.md)
 
@@ -350,14 +350,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2e0f8440-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^1^](http://publications.europa.eu/resource/cellar/a5788259-cfaf-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2e0f8440-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/a5788259-cfaf-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2e0f8440-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^3^](http://publications.europa.eu/resource/cellar/a5788259-cfaf-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2e0f8440-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Diretiva 2008/94/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativa à proteção dos trabalhadores assalariados em caso de insolvência do empregador (JO L 283 de 28.10.2008, p. 36).
+> ([^4^](http://publications.europa.eu/resource/cellar/a5788259-cfaf-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2008/94/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativa à proteção dos trabalhadores assalariados em caso de insolvência do empregador (JO L 283 de 28.10.2008, p. 36).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2e0f8440-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (UE) 2023/2844 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, relativo à digitalização da cooperação judiciária e do acesso à justiça em matéria civil, comercial e penal com incidência transfronteiriça, e que altera determinados atos no domínio da cooperação judiciária (JO L, 2023/2844, 27.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2844/oj).**◄**
+> ([^5^](http://publications.europa.eu/resource/cellar/a5788259-cfaf-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2023/2844 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, relativo à digitalização da cooperação judiciária e do acesso à justiça em matéria civil, comercial e penal com incidência transfronteiriça, e que altera determinados atos no domínio da cooperação judiciária (JO L, 2023/2844, 27.12.2023, ELI: http://data.europa.eu/eli/reg/2023/2844/oj).**◄**
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2e0f8440-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#src.E0006)) Decisão 2001/470/CE do Conselho, de 28 de maio de 2001, que cria uma rede judiciária europeia em matéria civil e comercial (JO L 174 de 27.6.2001, p. 25).
+> ([^6^](http://publications.europa.eu/resource/cellar/a5788259-cfaf-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Decisão 2001/470/CE do Conselho, de 28 de maio de 2001, que cria uma rede judiciária europeia em matéria civil e comercial (JO L 174 de 27.6.2001, p. 25).

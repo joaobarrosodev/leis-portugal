@@ -1,4 +1,4 @@
-#### MALTA
+### MALTA
 
 — Xoljiment,
 
@@ -8,6 +8,12 @@
 
 — Stralċ mill-Qorti,
 
-— Falliment f'każ ta' kummerċjant,
+— Falliment f’każ ta’ kummerċjant,
 
-— Proċedura biex kumpanija tirkupra',
+— Proċedura biex kumpanija tirkupra,
+
+— Proċedura bażika ta’ ristrutturar preventiv,
+
+— Proċedura ta’ ristrutturar preventiv ifformulata minn qabel,
+
+— Proċedura ta’ ristrutturar preventiv approvata minn qabel,

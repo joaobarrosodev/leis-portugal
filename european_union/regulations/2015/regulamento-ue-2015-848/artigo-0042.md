@@ -6,7 +6,7 @@
 
 3.
 
-[**►M4**](http://publications.europa.eu/resource/celex/32023R2844) A cooperação referida no n.º 1 do presente artigo é assegurada em conformidade com o artigo 3.º do Regulamento (UE) 2023/2844 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/2e0f8440-2aa3-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0005)).**◄** Pode dizer respeito, designadamente, aos seguintes aspetos:
+[**►M4**](http://publications.europa.eu/resource/celex/32023R2844) A cooperação referida no n.º 1 do presente artigo é assegurada em conformidade com o artigo 3.º do Regulamento (UE) 2023/2844 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/a5788259-cfaf-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0005)).**◄** Pode dizer respeito, designadamente, aos seguintes aspetos:
 
 a) Coordenação para a nomeação dos administradores da insolvência;
 

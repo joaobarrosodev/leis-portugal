@@ -1,4 +1,4 @@
-#### ČESKÁ REPUBLIKA
+### ČESKO
 
 — Insolvenční správce,
 
@@ -9,3 +9,5 @@
 — Zvláštní insolvenční správce,
 
 — Zástupce insolvenčního správce,
+
+— Restrukturalizační správce,

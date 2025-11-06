@@ -1,13 +1,19 @@
-#### MALTA
+### MALTA
+
+— Amministratur,
 
 — Amministratur Proviżorju,
 
 — Riċevitur Uffiċjali,
 
-— Stralċjarju,
+— Stralċjarju/Likwidatur,
 
 — Manager Speċjali,
 
-— Kuraturi f'każ ta' proċeduri ta' falliment,
+— Kuratur,
 
-— Kontrolur Speċjali,
+— Kontrollur Speċjali,
+
+— Prattikant fl-insolvenza,
+
+— Trustee tal-falliment,
