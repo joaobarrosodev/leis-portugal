@@ -38,8 +38,6 @@
 
 [Artigo 14.º — Comissão de Acompanhamento](artigo-0014.md)
 
-[Artigo 14.º-A — Acompanhamento financeiro](artigo-0014-a.md)
-
 [Artigo 15.º — Comunicações](artigo-0015.md)
 
 ### Capítulo V — Avaliação e publicidade
@@ -71,5 +69,7 @@
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor e produção de efeitos](artigo-0027.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Lista de produtos elegíveis no âmbito da ajuda à distribuição de fruta e produtos hortícolas e bananas a que se refere a alínea a) do n.º 1 do artigo 6.º](anexo/anexo.md)
