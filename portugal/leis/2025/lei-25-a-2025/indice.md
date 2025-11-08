@@ -18,11 +18,15 @@
 
 [Artigo 8.º — Mapas finais](artigo-0008.md)
 
+[Artigo 8.º-A — Transferência de fundos](artigo-0008-a.md)
+
 [Artigo 9.º — Comissão instaladora](artigo-0009.md)
 
 [Artigo 10.º — Instalação das comissões](artigo-0010.md)
 
 [Artigo 11.º — Competências dos órgãos de freguesia a extinguir](artigo-0011.md)
+
+[Artigo 11.º-A — Competências dos órgãos de freguesia a repor](artigo-0011-a.md)
 
 [Artigo 12.º — Reposição de freguesias sem extinção](artigo-0012.md)
 
@@ -31,5 +35,7 @@
 [Artigo 14.º — Produção de efeitos](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se referem os artigos 2.º e 3.º)](anexo/anexo.md)

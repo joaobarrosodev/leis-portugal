@@ -110,8 +110,8 @@
 | Freguesia de Vilarinho |  |  |
 | Lousada | União de Freguesias de Lustosa e Barrosas (Santo Estêvão) | Freguesia de Lustosa |
 | Freguesia de Barrosas (Santo Estêvão) |  |  |
-| Marco de Canaveses | União das Freguesias de Penha Longa e Paços de Gaiolo | Freguesia de Penha Longa |
-| Freguesia de Paços de Gaiola |  |  |
+| Marco de Canaveses | Freguesia de Penha Longa e Paços de Gaiolo | Freguesia de Penha Longa |
+| Freguesia de Paços de Gaiolo |  |  |
 | Matosinhos | União das Freguesias de São Mamede de Infesta e Senhora da Hora | Freguesia de São Mamede de Infesta |
 | Freguesia da Senhora da Hora |  |  |
 | Matosinhos | União das Freguesias de Matosinhos e Leça da Palmeira | Freguesia de Matosinhos |
@@ -201,10 +201,10 @@
 | Santa Maria da Feira | União das Freguesias de Canedo, Vale e Vila Maior | Freguesia de Canedo |
 | Freguesia de Vale |  |  |
 | Freguesia de Vila Maior |  |  |
-| Santa Marta de Penaguião | União das Freguesias de Lobrigos (São Miguel e São João Baptista) e SanhoaneSão Miguel de Lobrigos | Freguesia de Lobrigos (São Miguel) |
+| Santa Marta de Penaguião | União das Freguesias de Lobrigos (São Miguel e São João Baptista) e Sanhoane | Freguesia de Lobrigos (São Miguel) |
 | Freguesia de Lobrigos (São João Baptista) |  |  |
 | Freguesia de Sanhoane |  |  |
-| Santarém | União das Freguesias de São Vicente do Paul e Vale de Figueira | Freguesia de São Vicente do Paul |
+| Santarém | União das Freguesias de São Vicente do Paul e Vale de Figueira | Freguesia de Lobrigos (São Miguel) |
 | Freguesia de Vale de Figueira |  |  |
 | Santiago do Cacém | União das Freguesias de São Domingos e Vale de Água | Freguesia de São Domingos |
 | Freguesia de Vale de Água |  |  |
@@ -306,3 +306,7 @@
 | Freguesia de Vizela (São Paio) |  |  |
 
 118813322
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2025/1 - Diário da República n.º 96/2025, Série I de 2025-05-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2025-918700389), produz efeitos a partir de 2025-03-14
+
+> Retificado pelo/a [Declaração de Retificação n.º 23-A/2025/1 - Diário da República n.º 90/2025, Suplemento, Série I de 2025-05-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-a-2025-917817243), produz efeitos a partir de 2025-03-14
