@@ -29,3 +29,5 @@
 | 61 | 2 | 4 | 1 | 2 | 5 | 3 | 1 | 1 | 1 | 12 | 2 | 1 | 2 | 5 | 1 | 5 | 1 | 8 | 0 | 2 | 2 | 9 | 3 | 73 |
 | 62 | 1 | 3 | 1 | 1 | 4 | 2 | 1 | 1 | 1 | 9 | 2 | 1 | 2 | 4 | 1 | 4 | 0 | 6 | 0 | 1 | 1 | 7 | 3 | 56 |
 | Total | 42 | 107 | 24 | 42 | 117 | 65 | 23 | 23 | 23 | 310 | 52 | 23 | 52 | 129 | 23 | 128 | 22 | 192 | 0 | 42 | 42 | 234 | 85 | 1800 |
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 379-A/2025/1 - Diário da República n.º 216/2025, Suplemento, Série I de 2025-11-07](https://diariodarepublica.pt/dr/detalhe/portaria/379-a-2025-945116939), em vigor a partir de 2025-11-08
