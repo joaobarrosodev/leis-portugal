@@ -77,3 +77,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-07-02 | REGULAMENTO (UE) 2025/1150 |
 | 2025-07-31 | REGULAMENTO (UE) 2025/1337 |
 | 2025-11-04 | REGULAMENTO (UE) 2025/2058 e mais 1 ato |
+| 2025-11-09 | REGULAMENTO (UE) 2025/2084 |

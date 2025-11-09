@@ -455,7 +455,7 @@
 | E 527 | Hidróxido de amónio | *quantum satis* |  |  |  |
 | E 528 | Hidróxido de magnésio | *quantum satis* |  |  |  |
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
-| **01.10** | **Bebidas lácteas e produtos semelhantes destinados a crianças pequenas** [(^3^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0043) |  |  |  |  |
+| **01.10** | **Bebidas lácteas e produtos semelhantes destinados a crianças pequenas** [(^3^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0043) |  |  |  |  |
 |  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
 |  | *Nota*: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
 |  | E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |
@@ -569,7 +569,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0041), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0041), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -3399,7 +3399,7 @@
 | **13.1** | **Alimentos para lactentes e crianças pequenas** |  |  |  |  |
 | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |  |
 |  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
-|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013, nos anexos do Regulamento Delegado (UE) 2016/127 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0044), nos anexos do Regulamento Delegado (UE) 2016/128 da Comissão [(^5^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0045) e nos anexos da Diretiva 2006/125/CE da Comissão [(^6^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0046) |  |  |  |  |
+|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013, nos anexos do Regulamento Delegado (UE) 2016/127 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0044), nos anexos do Regulamento Delegado (UE) 2016/128 da Comissão [(^5^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0045) e nos anexos da Diretiva 2006/125/CE da Comissão [(^6^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0046) |  |  |  |  |
 | **13.1.1** | **Fórmulas para lactentes, tal como definidas no Regulamento (UE) n.º 609/2013** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 |  | Nota: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
@@ -3863,8 +3863,9 @@
 | E 968 | Eritritol | 16 000 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar, unicamente como intensificador de sabor |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 6 |  | Unicamente produtos com valor energético reduzido ou sem adição de açúcar |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| E 999 | Extrato de quilaia | 170 | (45) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 999 | Extracto de quilaia | 200 | (45) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -3877,8 +3878,8 @@
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (25): A quantidade de cada um dos corantes E 122 e E 155 não pode exceder 50 mg/kg ou mg/l |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| (45): Calculado como extracto anidro |  |  |  |  |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| (45): Expresso em saponinas |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
@@ -3983,7 +3984,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013** |  |  |  |  |
-| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0042) e das respetivas medidas de execução |  |  |  |  |  |
+| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0042) e das respetivas medidas de execução |  |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
@@ -4026,7 +4027,8 @@
 | E 961 | Neotame | 20 |  | Exceto *cydr jakościowy, perry jakościowe, cydr lodowy, perry lodowe* |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Exceto *cydr jakościowy, perry jakościowe, cydr lodowy, perry lodowe* |  |
 | E 969 | Advantame | 6 |  | Exceto *cydr jakościowy, perry jakościowe, cydr lodowy, perry lodowe* |  |
-| E 999 | Extrato de quilaia | 200 | (45) | Exceto *cidre bouché, cydr jakościowy, perry jakościowe, cydr lodowy, perry lodowe* |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| E 999 | Extrato de quilaia | 170 | (45) | Exceto *cidre bouché, cydr jakościowy, perry jakościowe, cydr lodowy, perry lodowe* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -4037,7 +4039,8 @@
 | (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
 | (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
 | (24): Quantidade adicionada, resíduo não detectável |  |  |  |  |  |
-| (45): Calculado como extracto anidro |  |  |  |  |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| (45): Expresso em saponinas |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (64): A quantidade total de E 104, E 110 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -4629,6 +4632,9 @@
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente suplementos alimentares para mastigar |  |
 | E 969 | Advantame | 20 |  |  |  |
 | E 969 | Advantame | 55 |  | Unicamente suplementos alimentares para mastigar |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| E 999 | Extrato de quilaia | 3350 | (45) |  |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 1201 | Polivinilpirrolidona | *quantum satis* |  | Unicamente suplementos alimentares em comprimidos e drageias |  |
 | E 1202 | Polivinilpolipirrolidona | *quantum satis* |  | Unicamente suplementos alimentares em comprimidos e drageias |  |
 | E 1203 | Poli(álcool vinílico) (PVA) | 18 000 |  | Unicamente suplementos alimentares em cápsulas e comprimidos |  |
@@ -4662,6 +4668,8 @@
 | (91): O teor máximo aplica-se ao suplemento alimentar dissolvido pronto para consumo quando diluído com 200 ml de água |  |  |  |  |  |
 | [▼M111](http://publications.europa.eu/resource/celex/32024R0346) |  |  |  |  |  |
 | (97): em conformidade com a Diretiva 2002/46/CE |  |  |  |  |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| (45): Expresso em saponinas |  |  |  |  |  |
 | [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | **17.2** | **Suplementos alimentares que se apresentam em forma líquida, exceto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -4719,6 +4727,8 @@
 | E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente suplementos alimentares em xarope |  |
 | E 969 | Advantame | 6 |  |  |  |
 | E 969 | Advantame | 55 |  | Unicamente suplementos alimentares em xarope |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| E 999 | Extrato de quilaia | 3350 | (45) |  |  |
 | [▼M104](http://publications.europa.eu/resource/celex/32023R0440) |  |  |  |  |  |
 | E 1210 | Carbómero | 30 000 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -4734,6 +4744,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |  |  |
+| (45): Expresso em saponinas |  |  |  |  |  |
 | [▼M83](http://publications.europa.eu/resource/celex/32018R1497) ————— |  |  |  |  |  |
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
 | **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17** |  |  |  |  |

@@ -24,7 +24,7 @@
 | [▼M65](http://publications.europa.eu/resource/celex/32016R0691) |  |
 | 01.9 | Caseinatos alimentares |
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |
-| 01.10 | Bebidas lácteas e produtos semelhantes destinados a crianças pequenas [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0039) |
+| 01.10 | Bebidas lácteas e produtos semelhantes destinados a crianças pequenas [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0039) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | **02.** | **Gorduras, óleos e emulsões de gorduras e óleos** |
 | 02.1 | Gorduras e óleos essencialmente isentos de água (excepto a matéria gorda láctea anidra) |
@@ -170,7 +170,7 @@
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |
 | **18.** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17** |
 | 18.1 | Géneros alimentícios transformados não abrangidos pelas categorias 18.2 e 18.3, exceto géneros alimentícios destinados a lactentes e crianças pequenas |
-| 18.2 | Substitutos de refeição para controlo do peso, tal como referidos no Regulamento (UE) n.º 432/2012 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0040) |
+| 18.2 | Substitutos de refeição para controlo do peso, tal como referidos no Regulamento (UE) n.º 432/2012 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0040) |
 | 18.3 | Géneros alimentícios especialmente produzidos para reduzir o teor de glúten dos ingredientes que contêm glúten ou para substituir os ingredientes que contêm glúten |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | (^1^) Categoria de produtos estabelecida com o único objetivo de regulamentar a utilização de aditivos nos géneros alimentícios em causa. (^2^) JO L 136 de 25.5.2012, p. 1, ELI: http://data.europa.eu/eli/reg/2012/432/oj. |  |

@@ -2,7 +2,7 @@
 
 | Número E do agente de transporte | Designação do agente de transporte | Teor máximo | Aditivos alimentares a que o agente de transporte pode ser adicionado |
 | --- | --- | --- | --- |
-| E 1520 | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0048) | Corantes, emulsionantes e antioxidantes |
+| E 1520 | Propano-1,2-diol (propilenoglicol) | 1 000 mg/kg no género alimentício final (por transferência) [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0048) | Corantes, emulsionantes e antioxidantes |
 | E 422 | Glicerol | *quantum satis* | Todos os aditivos alimentares |
 | E 420 | Sorbitol |  |  |
 | E 421 | Manitol |  |  |
@@ -69,8 +69,8 @@
 | E 517 | Sulfato de amónio |  |  |
 | E 577 | Gluconato de potássio |  |  |
 | E 640 | Glicina e seu sal de sódio |  |  |
-| E 1505 [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0048) | Citrato trietílico |  |  |
-| E 1518 [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0048) | Triacetato de glicerilo (triacetina) |  |  |
+| E 1505 [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0048) | Citrato trietílico |  |  |
+| E 1518 [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0048) | Triacetato de glicerilo (triacetina) |  |  |
 | E 551 | Dióxido de silício | *quantum satis* | Emulsionantes e corantes |
 | E 552 | Silicato de cálcio |  |  |
 | E 553b | Talco | 50 mg/kg na preparação corante | Corantes |

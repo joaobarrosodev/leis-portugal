@@ -13,7 +13,7 @@
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |
 | E 310 | Galato de propilo | Óleos essenciais | 1 000 mg/kg (galato de propilo, TBHQ e BHA, estremes ou em combinação) em óleos essenciais |
 | E 319 | *terc*-Butil-hidroquinona (TBHQ) |  |  |
-| E 320 | Butil-hidroxianisole (BHA) | Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0053) (galato de propilo) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0053) (TBHQ e BHA, estremes ou em combinação) em aromas |
+| E 320 | Butil-hidroxianisole (BHA) | Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0053) (galato de propilo) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0053) (TBHQ e BHA, estremes ou em combinação) em aromas |
 | [▼M115](http://publications.europa.eu/resource/celex/32024R1451) |  |  |  |
 | E 334-337 e E 354 | Ácido tartárico — tartaratos (quadro 8 da parte 6) | Todos os aromas | 20 000 mg/kg, estremes ou em combinação, no aroma e 400 mg/kg no produto final, expresso em ácido livre |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
@@ -32,7 +32,7 @@
 | Emulsões de óleos aromatizantes utilizadas na categoria 15: Aperitivos e salgadinhos prontos a comer | 440 mg/kg no género alimentício final |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
 | E 425 | *Konjac* | Todos os aromas | *quantum satis* |
-| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/511ae8e3-eb0f-11f0-8d3c-01aa75ed71a1.0001.02/DOC_1#E0054) | 10 000 mg/kg em aromas |
+| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0054) | 10 000 mg/kg em aromas |
 | Géneros alimentícios que contenham aromas à base de soluções aquosas de fumo e aromas à base de oleorresinas de especiarias | 1 000 mg/kg no género alimentício final |  |  |
 | E 459 | Beta-ciclodextrina | Aromas encapsulados em: |  |
 | — chás aromatizados e bebidas instantâneas em pó aromatizadas | 500 mg/l no género alimentício final |  |  |
@@ -43,6 +43,14 @@
 | E 551 | Dióxido de silício | Todos os aromas | 50 000 mg/kg em aromas |
 | E 900 | Dimetilpolissiloxano | Todos os aromas | 10 mg/kg em aromas |
 | E 901 | Cera de abelhas | Aromas em bebidas aromatizadas não alcoólicas | 200 mg/l em bebidas aromatizadas |
+| [▼M124](http://publications.europa.eu/resource/celex/32025R2084) |  |  |  |
+| E 999 | Extrato de quilaia | Todos os aromas utilizados nas seguintes categorias: |  |
+| 05.2: Outros produtos de confeitaria, incluindo minirrebuçados para refrescar o hálito | 4 mg/kg no género alimentício final (expresso em saponinas) |  |  |
+| 05.3: Gomas de mascar | 2 mg/kg no género alimentício final (expresso em saponinas) |  |  |
+| 12.5: Sopas e caldos | 2 mg/l no género alimentício final (expresso em saponinas) |  |  |
+| 14.1.5: Café, chá, infusões de plantas e de frutos, chicória; extratos de chá, de infusões de plantas e de frutos e de chicória; preparações à base de chá, plantas, frutos e cereais para infusões, bem como misturas e misturas instantâneas destes produtos | 1,2 mg/l no género alimentício final (expresso em saponinas) |  |  |
+| 15.1: Aperitivos à base de batata, cereais, farinha ou amido | 0,2 mg/kg no género alimentício final (expresso em saponinas) |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
 | E 1505 | Citrato trietílico | Todos os aromas | 3 000 mg/kg a partir de todas as fontes nos géneros alimentícios tal como consumidos ou tal como reconstituídos de acordo com as instruções do fabricante; estremes ou em combinação. No caso das bebidas, com excepção dos licores emulsionados, o teor máximo de E 1520 é de 1 000 mg/l a partir de todas as fontes. |
 | E 1517 | Diacetato de glicerilo (diacetina) |  |  |
 | E 1518 | Triacetato de glicerilo (triacetina) |  |  |
