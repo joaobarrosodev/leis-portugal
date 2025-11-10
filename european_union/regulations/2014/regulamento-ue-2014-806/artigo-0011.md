@@ -12,7 +12,7 @@ a) A natureza da atividade da instituição ou grupo, a sua estrutura acionista,
 
 b) A sua participação num sistema de proteção institucional ou noutros sistemas cooperativos de solidariedade mútua a que se refere o artigo 113.º, n.º 7, do Regulamento (UE) n.º 575/2013;
 
-c) Qualquer exercício de serviços ou atividades de investimento na aceção do artigo 4.º, n.º 1, ponto 2, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/3e7f200f-9242-11ef-a130-01aa75ed71a1.0020.02/DOC_1#E0003)); e
+c) Qualquer exercício de serviços ou atividades de investimento na aceção do artigo 4.º, n.º 1, ponto 2, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/872c9600-bf45-11f0-a612-01aa75ed71a1.0021.02/DOC_1#E0003)); e
 
 d) Se a sua situação de insolvência e subsequente entrada em liquidação, ao abrigo dos processos normais de insolvência, seria suscetível de afetar negativamente e de forma significativa os mercados financeiros, outras instituições, as condições de financiamento ou a economia em geral.
 
