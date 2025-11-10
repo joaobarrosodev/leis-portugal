@@ -6,11 +6,13 @@
 
 3. Mediante pedido devidamente justificado de uma autoridade competente, a Autoridade presta todas as informações necessárias ao exercício das atribuições da autoridade competente de acordo com as obrigações de sigilo profissional previstas na legislação setorial e no artigo 70.º do presente regulamento.
 
-4. Antes de pedir informações ao abrigo do presente artigo e para evitar a duplicação das obrigações de apresentação de informações, a Autoridade deve ter em conta as estatísticas existentes, produzidas e divulgadas pelo Sistema Estatístico Europeu e pelo Sistema Europeu de Bancos Centrais.
+4. Antes de pedir informações ao abrigo do presente artigo, e para garantir que não haja duplicação dos requisitos de comunicação, a Autoridade deve ter em conta as informações recolhidas por outras autoridades na aceção do artigo 35.º-A, n.º 12, bem como quaisquer estatísticas pertinentes existentes, produzidas e divulgadas pelo Sistema Estatístico Europeu e pelo Sistema Europeu de Bancos Centrais.
 
 5. Caso a informação não esteja disponível ou não seja disponibilizada em tempo útil pelas autoridades competentes, a Autoridade pode dirigir directamente um pedido devidamente justificado e fundamentado a outras autoridades de supervisão, ao Ministério responsável pelas finanças, se este último dispuser de informações prudenciais, ao banco central nacional ou ao instituto de estatística do Estado-Membro em causa.
 
-6. Caso não esteja disponível ou não seja disponibilizada atempadamente informação completa e precisa nos termos dos n.^os^ 1 ou 5, a Autoridade pode, por pedido devidamente justificado e fundamentado, requerer diretamente informação:
+6.
+
+Caso não esteja disponível ou não seja disponibilizada atempadamente informação completa e precisa nos termos dos n.^os^ 1 ou 5, a Autoridade pode, por pedido devidamente justificado e fundamentado, requerer diretamente informação:
 
 a) Às instituições financeiras em causa;
 
