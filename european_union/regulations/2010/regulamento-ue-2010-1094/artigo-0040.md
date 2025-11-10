@@ -22,7 +22,7 @@ e) Por um representante de cada uma das outras duas Autoridades Europeias de Sup
 
 5.
 
-[**►M3**](http://publications.europa.eu/resource/celex/32024R1620) O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões. Em particular, o Conselho de Supervisores admite um representante da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, criada pelo Regulamento (UE) 2024/1620 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0010)), sempre que sejam debatidas ou decididas questões abrangidas pelo seu mandato.**◄**
+[**►M3**](http://publications.europa.eu/resource/celex/32024R1620) O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões. Em particular, o Conselho de Supervisores admite um representante da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, criada pelo Regulamento (UE) 2024/1620 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/19a88415-ca3f-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0017)), sempre que sejam debatidas ou decididas questões abrangidas pelo seu mandato.**◄**
 
 O Director Executivo pode participar nas reuniões do Conselho de Supervisores, sem direito a voto.
 

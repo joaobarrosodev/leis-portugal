@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-05-23 | Diretiva 2014/51/UE |
 | 2020-01-01 | REGULAMENTO (EU) 2019/2175 |
 | 2025-07-01 | REGULAMENTO (UE) 2024/1620 |
+| 2025-11-10 | REGULAMENTO (UE) 2025/2088 |

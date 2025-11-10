@@ -12,8 +12,8 @@ A obrigação estabelecida pelo n.º 1 do presente artigo e pelo primeiro parág
 
 Os mesmos requisitos de sigilo profissional são igualmente aplicáveis aos observadores que assistem às reuniões do Conselho de Administração e do Conselho de Supervisores que participem nas atividades da Autoridade.
 
-3. Os n.^os^ 1 e 2 não obstam a que a Autoridade troque informações com as autoridades competentes nos termos do presente regulamento e de outras normas da legislação da União aplicáveis às instituições financeiras.
+3. Os n.^os^ 1 e 2 do presente artigo não obstam a que a Autoridade troque informações com as autoridades competentes e com outras autoridades, na aceção do artigo 35.º-A, n.º 12, nos termos do presente regulamento e de outra legislação da União aplicável às instituições financeiras.
 
 Essas informações estão sujeitas ao sigilo profissional previsto nos n.^os^ 1 e 2. A Autoridade estabelece no seu regulamento interno os mecanismos práticos de aplicação das regras de confidencialidade referidas nos n.^os^ 1 e 2.
 
-4. A Autoridade aplica a Decisão (UE, Euratom) 2015/444 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0014)).
+4. A Autoridade aplica a Decisão (UE, Euratom) 2015/444 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/19a88415-ca3f-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0021)).

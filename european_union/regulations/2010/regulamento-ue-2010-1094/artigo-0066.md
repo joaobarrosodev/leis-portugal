@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Medidas antifraude
 
-1. Para efeitos de luta contra a fraude, a corrupção e outros atos ilegais, aplica-se à Autoridade, sem quaisquer restrições, o Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0013)).
+1. Para efeitos de luta contra a fraude, a corrupção e outros atos ilegais, aplica-se à Autoridade, sem quaisquer restrições, o Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/19a88415-ca3f-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0020)).
 
 2. A Autoridade adere ao Acordo Interinstitucional relativo aos inquéritos internos efectuados pelo OLAF e aprova imediatamente as disposições adequadas a todo o seu pessoal.
 

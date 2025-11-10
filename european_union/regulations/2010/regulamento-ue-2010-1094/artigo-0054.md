@@ -20,7 +20,9 @@ O Comité Conjunto constitui uma instância na qual a Autoridade coopera regular
 
 — serviços financeiros de retalho e proteção dos consumidores e dos investidores,
 
-— aconselhamento pelo Comité estabelecido nos termos do artigo 1.º, n.º 7.
+— aconselhamento pelo Comité estabelecido nos termos do artigo 1.º, n.º 7,
+
+— requisitos de comunicação e de divulgação de informações e recolha de informações junto das instituições financeiras.
 
 3. O Comité Conjunto dispõe de pessoal específico, fornecido pelas ESA, que assegura o secretariado permanente. A Autoridade contribui com recursos adequados para as despesas administrativas, de infraestruturas e de funcionamento.
 

@@ -6,11 +6,13 @@
 
 3. Mediante pedido devidamente justificado de uma autoridade competente de um Estado-Membro, a Autoridade pode fornecer todas as informações necessárias ao exercício das funções da autoridade competente, em conformidade com as obrigações de sigilo profissional previstas na legislação sectorial e no artigo 70.º.
 
-4. Antes de pedir informação ao abrigo do presente artigo e para evitar a duplicação da obrigação de apresentação de informações, a Autoridade deve ter em conta as estatísticas existentes, produzidas e divulgadas pelo Sistema Estatístico Europeu e pelo Sistema Europeu de Bancos Centrais.
+4. Antes de pedir informações ao abrigo do presente artigo, e para garantir que não haja duplicação dos requisitos de comunicação, a Autoridade deve ter em conta as informações recolhidas por outras autoridades na aceção do artigo 35.º-A, n.º 12, bem como quaisquer estatísticas pertinentes existentes, produzidas e divulgadas pelo Sistema Estatístico Europeu e pelo Sistema Europeu de Bancos Centrais.
 
 5. Caso a informação não esteja disponível ou não seja disponibilizada em tempo útil pelas autoridades competentes, a Autoridade pode dirigir directamente um pedido devidamente justificado e fundamentado a outras autoridades de supervisão, ao Ministério responsável pelas finanças, se este último dispuser de informações prudenciais, ao banco central nacional ou ao serviço de estatística do Estado-Membro em causa.
 
-6. Caso a informação não esteja disponível ou não seja disponibilizada nos termos dos n.^os^ 1 ou 5, em tempo útil, a Autoridade pode dirigir directamente às instituições financeiras pertinentes um pedido devidamente justificado e fundamentado. O pedido fundamentado deve explicar por que motivo são necessárias as informações relativas a cada uma das instituições financeiras em causa.
+6.
+
+Caso a informação não esteja disponível ou não seja disponibilizada nos termos dos n.^os^ 1 ou 5, em tempo útil, a Autoridade pode dirigir directamente às instituições financeiras pertinentes um pedido devidamente justificado e fundamentado. O pedido fundamentado deve explicar por que motivo são necessárias as informações relativas a cada uma das instituições financeiras em causa.
 
 A Autoridade informa as autoridades competentes interessadas dos pedidos formulados nos termos do presente número e do n.º 5.
 

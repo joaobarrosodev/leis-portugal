@@ -10,9 +10,9 @@ a) O Comité Europeu do Risco Sistémico (ESRB) para o exercício das atribuiç�
 
 b) A Autoridade;
 
-c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0005));
+c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/19a88415-ca3f-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0005));
 
-d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7f561da1-4b8c-11f0-85ba-01aa75ed71a1.0021.02/DOC_1#E0006));
+d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/19a88415-ca3f-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 e) O Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto) para o exercício das atribuições especificadas nos artigos 54.º a 57.º do presente regulamento, do Regulamento (UE) n.º 1093/2010 e do Regulamento (UE) n.º 1095/2010;
 
