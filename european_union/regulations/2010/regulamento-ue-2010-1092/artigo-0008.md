@@ -10,6 +10,6 @@ O disposto no presente número aplica-se sem prejuízo dos debates orais confide
 
 2-B. Sempre que as informações tenham origem em autoridades distintas das referidas no n.º 2-A, os membros do ESRB provenientes dos bancos centrais nacionais, das autoridades nacionais de supervisão e de autoridades nacionais encarregadas da condução da política macroprudencial devem usar essas informações para o desempenho das suas atribuições legais apenas com o acordo expresso dessas autoridades.
 
-3. Sem prejuízo do artigo 16.º e da aplicação do direito penal, nenhuma informação confidencial recebida pelas pessoas referidas no n.º 1 no exercício das suas funções pode ser comunicada a pessoa ou autoridade alguma, excepto sob forma resumida ou agregada, de tal modo que não possam ser identificadas instituições financeiras individuais.
+3. Sem prejuízo dos artigos 15.º e 16.º e da aplicação do direito penal, nenhuma informação confidencial recebida pelas pessoas referidas no n.º 1 do presente artigo no exercício das suas funções pode ser comunicada a pessoa ou autoridade alguma, exceto sob forma resumida ou agregada, de tal modo que não possam ser identificadas instituições financeiras individuais.
 
 4. O ESRB, em conjunto com as ESAs, define e estabelece os procedimentos de confidencialidade específicos a fim de proteger as informações relativas a instituições financeiras individuais e as informações que permitam identificar instituições financeiras individuais.

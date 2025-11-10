@@ -2,7 +2,7 @@
 
 1. O ESRB é presidido pelo presidente do BCE.
 
-2. O primeiro vice-presidente é eleito pelos e de entre os membros nacionais do Conselho Geral com direito de voto por um mandato de cinco anos, respeitando a necessidade de uma representação equilibrada dos Estados-Membros entre aqueles que são Estados-Membros participantes na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 1024/2013 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#E0003)) e os restantes. O primeiro vice-presidente pode ser reeleito uma vez.
+2. O primeiro vice-presidente é eleito pelos e de entre os membros nacionais do Conselho Geral com direito de voto por um mandato de cinco anos, respeitando a necessidade de uma representação equilibrada dos Estados-Membros entre aqueles que são Estados-Membros participantes na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 1024/2013 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/61f8cb90-bf27-11f0-a612-01aa75ed71a1.0020.02/DOC_1#E0003)) e os restantes. O primeiro vice-presidente pode ser reeleito uma vez.
 
 3. O Segundo Vice-Presidente é o Presidente do Comité Conjunto, designado nos termos do n.º 3 do artigo 55.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010;
 

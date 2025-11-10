@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-12-15 | Regulamento (UE) n. o 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010 |
 | 2019-12-30 | REGULAMENTO (UE) 2019/2176 |
+| 2025-11-10 | REGULAMENTO (UE) 2025/2088 |
