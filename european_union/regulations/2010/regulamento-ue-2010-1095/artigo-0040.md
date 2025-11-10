@@ -26,7 +26,7 @@ Para efeitos das medidas no âmbito do Regulamento (UE) 2021/23, o membro do Con
 
 6.
 
-[**►M6**](http://publications.europa.eu/resource/celex/32024R1620) O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões. Em particular, o Conselho de Supervisores admite um representante da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, criada pelo Regulamento (UE) 2024/1624 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/e0d7765f-4ba1-11f0-85ba-01aa75ed71a1.0020.02/DOC_1#E0015)), sempre que sejam debatidas ou decididas questões abrangidas pelo seu mandato.**◄**
+[**►M6**](http://publications.europa.eu/resource/celex/32024R1620) O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões. Em particular, o Conselho de Supervisores admite um representante da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, criada pelo Regulamento (UE) 2024/1624 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/df88eb9a-ca42-11f0-8da2-01aa75ed71a1.0021.02/DOC_1#E0022)), sempre que sejam debatidas ou decididas questões abrangidas pelo seu mandato.**◄**
 
 O Director Executivo pode participar nas reuniões do Conselho de Supervisores, sem direito a voto.
 

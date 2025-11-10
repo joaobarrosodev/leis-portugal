@@ -4,7 +4,9 @@
 
 2. Para efeitos do presente artigo, a Autoridade cria comités ad hoc de avaliação entre pares, compostos por membros do pessoal da Autoridade e por membros das autoridades competentes. Os comités de avaliação entre pares são presididos por um membro do pessoal da Autoridade. Após consulta do Conselho de Administração, e na sequência de um convite aberto à participação, o Presidente propõe o presidente e os membros de um comité de avaliação entre pares, que são aprovados pelo Conselho de Supervisores. A proposta é considerada aprovada, a menos que, no prazo de 10 dias após ter sido proposta pelo Presidente, o Conselho de Supervisores adote uma decisão de rejeição.
 
-3. A avaliação entre pares deve nomeadamente incluir a avaliação dos seguintes elementos:
+3.
+
+A avaliação entre pares deve nomeadamente incluir a avaliação dos seguintes elementos:
 
 a) A adequação dos recursos, o grau de independência e os mecanismos de governação da autoridade competente, em particular no que respeita à aplicação efetiva dos atos legislativos referidos no artigo 1.º, n.º 2, e à capacidade de resposta à evolução dos mercados;
 
@@ -12,7 +14,9 @@ b) A eficácia e o grau de convergência alcançados no que respeita à aplicaç
 
 c) A aplicação das melhores práticas desenvolvidas por algumas autoridades competentes cuja adoção possa ser benéfica para outras autoridades competentes;
 
-d) A eficácia e o grau de convergência alcançados na aplicação das disposições adotadas em execução do direito da União, incluindo as sanções administrativas e as outras medidas administrativas impostas a pessoas responsáveis em caso de não cumprimento destas disposições.
+d) A eficácia e o grau de convergência alcançados na aplicação das disposições adotadas em execução do direito da União, incluindo as sanções administrativas e as outras medidas administrativas impostas a pessoas responsáveis em caso de não cumprimento destas disposições;
+
+e) A eficácia e o grau de convergência dos requisitos de comunicação e de divulgação de informações adotados em aplicação ou execução do direito da União, tendo simultaneamente em conta as características específicas dos regimes jurídicos financeiros nacionais.
 
 4. A Autoridade elabora um relatório que expõe os resultados da avaliação entre pares. Esse relatório de avaliação entre pares é preparado pelo comité de avaliação entre pares e adotado pelo Conselho de Supervisores nos termos do artigo 44.º, n.º 3-A. Ao elaborar o relatório, o comité de avaliação entre pares consulta o Conselho de Administração a fim de manter a coerência com outros relatórios de avaliação entre pares e de assegurar condições de igualdade. O Conselho de Administração avalia, em especial, se a metodologia foi aplicada da mesma forma. O relatório explica e indica as medidas de seguimento consideradas adequadas, proporcionadas e necessárias em consequência da avaliação entre pares. As medidas de seguimento podem ser adotadas sob a forma de orientações e recomendações ao abrigo do artigo 16.º e de pareceres ao abrigo do artigo 29.º, n.º 1, alínea a).
 

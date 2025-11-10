@@ -14,7 +14,13 @@ b) Promover um intercâmbio eficaz de informações entre as autoridades compete
 
 c) Contribuir para o desenvolvimento de normas de supervisão comuns de elevada qualidade, nomeadamente normas de comunicação de informação, e de normas internacionais de contabilidade, nos termos do n.º 3 do artigo 1.º;
 
-d) Analisar a aplicação das normas técnicas de regulamentação e execução pertinentes adoptadas pela Comissão e das orientações e recomendações emitidas pela Autoridade, e propor alterações às mesmas, se necessário; e
+d) Analisar a aplicação das normas técnicas de regulamentação e execução pertinentes adotadas pela Comissão e das orientações e recomendações emitidas pela Autoridade, e propor alterações às mesmas, se necessário, nomeadamente alterações para:
+
+i) eliminar requisitos redundantes ou obsoletos em matéria de comunicação e de divulgação de informações, e minimizar custos, preservando simultaneamente a facilidade de utilização e a qualidade dos dados,
+
+ii) assegurar requisitos de comunicação e de divulgação de informações proporcionados e coerentes, e
+
+iii) colmatar as lacunas regulamentares relacionadas com os requisitos de comunicação e de divulgação de informações;
 
 e) Estabelecer programas de formação setoriais e intersetoriais, designadamente no que respeita à inovação tecnológica, facilitar os intercâmbios de pessoal e encorajar as autoridades competentes a intensificarem a utilização dos regimes de destacamento de pessoal e outros instrumentos;
 
