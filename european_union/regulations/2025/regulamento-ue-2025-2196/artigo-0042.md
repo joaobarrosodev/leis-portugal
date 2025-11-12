@@ -1,0 +1,7 @@
+###### Artigo 42.º — Relatórios dos inspetores da União
+
+1. Os inspetores da União apresentam um resumo diário das suas atividades de inspeção, incluindo o nome e o número de identificação de cada navio de pesca ou embarcação inspecionados e o tipo de inspeção realizada, às autoridades competentes do Estado-Membro em cujas águas ou território a inspeção foi realizada ou, se a inspeção foi realizada fora das águas da União, ao Estado-Membro de pavilhão do navio de pesca da União inspecionado, e à AECP.
+
+2. Se os inspetores da União detetarem uma infração no decurso de uma inspeção, devem apresentar sem demora um relatório de inspeção sucinto às autoridades competentes do Estado-Membro costeiro ou, se a referida inspeção tiver sido realizada fora das águas da União, às autoridades competentes do Estado-Membro de pavilhão do navio de pesca inspecionado, e à AECP. O referido relatório de inspeção especifica, pelo menos, a data e o local da inspeção, a identificação da plataforma de inspeção, a identificação do alvo inspecionado e o tipo de infração detetada.
+
+3. No prazo de sete dias a contar da data da inspeção, os inspetores da União apresentam às autoridades competentes do Estado de pavilhão do navio de pesca ou embarcação inspecionado e do Estado-Membro em cujas águas a inspeção foi realizada uma cópia do relatório de inspeção completo, em conformidade com o artigo 76.º do Regulamento (CE) n.º 1224/2009, que contenha os elementos pertinentes no módulo de inspeção adequado do relatório de inspeção do anexo VII.

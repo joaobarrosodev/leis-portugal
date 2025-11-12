@@ -1,0 +1,3 @@
+###### Artigo 32.º — Conclusão do desembarque de produtos da pesca após transporte no âmbito de planos de controlo e programas de controlo comuns
+
+Quando os produtos da pesca forem transportados do local de desembarque antes de terem sido pesados em conformidade com um plano de controlo ou um programa de controlo comum nos termos do artigo 60.º, n.º 3, alíneas c) e d), do Regulamento (CE) n.º 1224/2009, respetivamente, o desembarque só é considerado concluído para efeitos da aplicação do artigo 23.º, n.º 2, alíneas f) e g), do artigo 24.º, n.^os^ 1 e 2, e do artigo 66.º, n.^os^ 1, 3 e 4, alínea c), do Regulamento (CE) n.º 1224/2009 se os produtos da pesca tiverem sido pesados.
