@@ -6,7 +6,7 @@ a) O aumento da retribuição base anual média na empresa, por referência ao f
 
 b) O aumento da retribuição base anual dos trabalhadores que aufiram um valor inferior ou igual à retribuição base média anual da empresa no final do ano anterior seja, no mínimo, de 4,7 %.
 
-2 - Estão excluídos do presente regime os sujeitos passivos relativamente aos quais se verifique um aumento do leque salarial dos trabalhadores face ao exercício anterior.
+2 - (Revogado).
 
 3 - Apenas são considerados os encargos relativos a trabalhadores abrangidos por instrumento de regulamentação coletiva de trabalho celebrado ou atualizado há menos de três anos.
 
@@ -34,7 +34,11 @@ b) (Revogada.)
 
 c) Os trabalhadores que detenham, direta ou indiretamente, uma participação não inferior a 50 % do capital social ou dos direitos de voto do sujeito passivo de IRC, bem como os membros do respetivo agregado familiar.
 
+> Nota: [Artigo 3.º, Lei n.º 65/2025 - Diário da República n.º 216/2025, Série I de 2025-11-07](https://diariodarepublica.pt/dr/detalhe/lei/65-2025-944874409) A alteração introduzida ao presente artigo pela Lei n.º 65/2025, de 7 de novembro, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2025.
+
 > Nota: [Artigo 282.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) O presente artigo cessa a sua vigência em 31 de dezembro de 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/2025 - Diário da República n.º 216/2025, Série I de 2025-11-07](https://diariodarepublica.pt/dr/detalhe/lei/65-2025-944874409), em vigor a partir de 2025-11-12
 
 > Alterado pelo/a Artigo 91.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 

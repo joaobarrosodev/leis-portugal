@@ -105,3 +105,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-06-29 | Lei n.º 31/2024 |
 | 2025-01-01 | Lei n.º 45-A/2024 |
 | 2025-07-01 | Decreto-Lei n.º 49/2025 |
+| 2025-11-12 | Lei n.º 65/2025 |
