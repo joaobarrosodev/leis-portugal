@@ -30,17 +30,17 @@ b. 'Raio de ação' igual ou superior a 25 milhas náuticas;
 
 *1.* *Para efeitos de 8A001.b., por 'funcionamento autónomo' entende-se totalmente submersos, sem snorquel, com todos os sistemas em funcionamento e deslocando-se à velocidade mínima a que o submersível é capaz de controlar dinamicamente com segurança a profundidade utilizando apenas os estabilizadores, sem necessidade de recurso a um navio de apoio ou a uma base de apoio à superfície, no fundo do mar, ou em terra e com um sistema de propulsão para utilizar em submersão ou à superfície.*
 
-*2.* *Para efeitos de 8A001.b., por 'raio de ação' entende-se metade da distância máxima em que um veículo submersível é capaz de 'funcionamento autónomo'.*
+*2.* *Para efeitos de 8A001.b.3.b., por 'raio de ação' entende-se metade da distância máxima em que um veículo submersível é capaz de 'funcionamento autónomo'.*
 
 c. Veículos submersíveis não tripulados, como se segue:
 
 1. Veículos submersíveis não tripulados com qualquer das seguintes características:
 
-a. Concebidos para determinarem uma trajetória relativamente a um referencial geográfico sem assistência humana em tempo real;
+a. Concebidos para determinarem uma trajetória relativamente a um referencial geográfico sem assistência humana em tempo real; ou
 
-b. Transmissão de dados ou comando por via acústica; ou
+b. Transmissão de dados ou comando por via acústica;
 
-c. Ligação ótica para transmissão de dados ou comando sem fios a distância superior a 1 000 m;
+c. Não utilizado;
 
 2. Veículos submersíveis não tripulados, não especificados em 8A001.c.1., com todas as seguintes características:
 
@@ -78,19 +78,23 @@ a. Sistemas, equipamentos e componentes especialmente concebidos ou modificados 
 
 1. Caixas ou cascos pressurizados com câmara interior de diâmetro máximo superior a 1,5 m;
 
-2. Motores de propulsão ou impulsores de corrente contínua;
+2. Propulsores elétricos de corrente contínua e motores elétricos especialmente concebidos para os mesmos;
+
+*Para efeitos de 8A002.a.2., os motores de corrente contínua sem escovas podem ser designados por motores de motores de corrente alternada de ímanes permanentes (PMAC).*
 
 3. Cabos umbilicais, e respetivos conectores, que utilizem fibras óticas e sejam reforçados com elementos sintéticos;
 
 4. Componentes fabricados a partir de materiais especificados em 8C001;
 
-b. Sistemas especialmente concebidos ou modificados para o controlo automático dos movimentos de veículos submersíveis especificados em 8A001 que utilizem dados de navegação, disponham de servocomandos em circuito fechado e possuam qualquer das seguintes características:
+b. Sistemas especialmente concebidos ou modificados para o 'controlo automatizado' dos movimentos de veículos submersíveis especificados em 8A001 que utilizem dados de navegação, disponham de servocomandos em circuito fechado e possuam qualquer uma das seguintes características:
 
 1. Permitam movimentar o veículo num raio de 10 m em relação a um ponto predeterminado da coluna de água;
 
 2. Permitam manter a posição do veículo num raio de 10 m em relação a um ponto predeterminado da coluna de água; ou
 
 3. Permitam manter a posição do veículo num raio de 10 m em relação a um cabo assente ou enterrado no fundo marinho;
+
+*Para efeitos de 8A002.b., os sistemas de 'controlo automatizado' aplicam-se aos sistemas instalados a bordo de veículos submersíveis.*
 
 c. Dispositivos de fibras óticas para penetração de cascos pressurizados;
 
@@ -102,7 +106,7 @@ d. Sistemas de visão subaquáticos com todas as seguintes características:
 
 a. Dispositivos tomoscópicos de impulsos luminosos; ou
 
-b. Sistemas *laser* tomoscópicos;
+b. Sistemas "*laser"* tomoscópicos;
 
 e. Não utilizado;
 
@@ -110,7 +114,7 @@ f. Não utilizado;
 
 g. Sistemas de iluminação especialmente concebidos ou modificados para utilização subaquática, como se segue:
 
-1. Sistemas de iluminação estroboscópicos capazes de produzir uma energia luminosa superior a 300 J por *flash* e uma velocidade de *flash* superior a 5 *flashes* por segundo;
+1. Sistemas de iluminação estroboscópicos capazes de produzir uma energia luminosa superior a 300 J por *flash* e uma frequência superior a 5 *flashes* por segundo;
 
 2. Sistemas de iluminação de arco de árgon especialmente concebidos para utilização a profundidades superiores a 1 000 m;
 
@@ -188,7 +192,7 @@ n. Não utilizado;
 
 o. Hélices, sistemas de transmissão de potência, sistemas de geração de potência e sistemas de redução do ruído, e equipamento conexo, como se segue:
 
-1. Não utilizado.
+1. Não utilizado;
 
 2. Hélices de propulsão, sistemas de geração de potência ou sistemas de transmissão de potência concebidos para utilização em navios, como se segue:
 
@@ -258,7 +262,7 @@ b. De densidade inferior a 561 kg/m^3^.
 
 a. "Tecnologia" para o "desenvolvimento", a "produção", a reparação, a revisão geral ou a retificação (nova maquinagem) de hélices especialmente concebidas para a redução do ruído subaquático;
 
-b. "Tecnologia" para a revisão geral ou a retificação dos equipamentos especificados em 8A001, 8A002.b., 8A002.j., 8A002.o. ou 8A002.p.
+b. "Tecnologia" para a revisão geral ou a retificação dos equipamentos especificados em 8A001, 8A002.b., 8A002.j., 8A002.o. ou 8A002.p.;
 
 c. "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" de qualquer dos seguintes equipamentos:
 

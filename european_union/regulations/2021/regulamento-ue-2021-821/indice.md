@@ -140,13 +140,15 @@
 
 [DEFINIÇÕES DOS TERMOS UTILIZADOS NO PRESENTE ANEXO](anexo-i/definicoes-dos-termos-utilizados-no-presente-anexo.md)
 
-[Nota técnica:](anexo-i/nota-tecnica.md)
-
 [Notas técnicas:](anexo-i/notas-tecnicas.md)
 
 [Notas:](anexo-i/notas.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-2.md)
+
+[Nota técnica:](anexo-i/nota-tecnica.md)
+
+[Notas:](anexo-i/notas-2.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-3.md)
 
@@ -154,73 +156,69 @@
 
 [Nota técnica:](anexo-i/nota-tecnica-3.md)
 
-[Notas:](anexo-i/notas-2.md)
+[Nota técnica:](anexo-i/nota-tecnica-4.md)
 
-[Notas técnicas:](anexo-i/notas-tecnicas-4.md)
+[Nota técnica:](anexo-i/nota-tecnica-5.md)
 
 ### PARTE II
 
-#### Categoria 0
+### Categoria 0
 
 [CATEGORIA 0 — MATERIAIS, INSTALAÇÕES E EQUIPAMENTOS NUCLEARES](anexo-i/categoria-0.md)
 
 ### PARTE III
 
-#### Categoria 1
+### Categoria 1
 
 [CATEGORIA 1 — MATERIAIS ESPECIAIS E EQUIPAMENTO CONEXO](anexo-i/categoria-1.md)
 
 ### PARTE IV
 
-#### Categoria 2
+### Categoria 2
 
 [CATEGORIA 2 — TRATAMENTO DE MATERIAIS](anexo-i/categoria-2.md)
 
 ### PARTE V
 
-#### Categoria 3
+### Categoria 3
 
 [CATEGORIA 3 — ELETRÓNICA](anexo-i/categoria-3.md)
 
 ### PARTE VI
 
-#### Categoria 4
+### Categoria 4
 
 [CATEGORIA 4 — COMPUTADORES](anexo-i/categoria-4.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-4.md)
+[Nota técnica:](anexo-i/nota-tecnica-6.md)
 
 ### PARTE VII
 
-#### Categoria 5
+### Categoria 5
 
 [CATEGORIA 5 — TELECOMUNICAÇÕES E "SEGURANÇA DA INFORMAÇÃO"](anexo-i/categoria-5.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-5.md)
-
-[Nota à nota sobre criptografia:](anexo-i/nota-a-nota-sobre-criptografia.md)
-
 ### PARTE VIII
 
-#### Categoria 6
+### Categoria 6
 
 [CATEGORIA 6 — SENSORES E LASERS](anexo-i/categoria-6.md)
 
 ### PARTE IX
 
-#### Categoria 7
+### Categoria 7
 
 [CATEGORIA 7 — NAVEGAÇÃO E AVIÓNICA](anexo-i/categoria-7.md)
 
 ### PARTE X
 
-#### Categoria 8
+### Categoria 8
 
 [CATEGORIA 8 — ENGENHARIA NAVAL](anexo-i/categoria-8.md)
 
 ### PARTE XI
 
-#### Categoria 9
+### Categoria 9
 
 [CATEGORIA 9 — AEROSPAÇO E PROPULSÃO](anexo-i/categoria-9.md)
 
@@ -316,26 +314,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento Delegado (UE) 2015/2446 da Comissão, de 28 de julho de 2015, que completa o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, com regras pormenorizadas relativamente a determinadas disposições do Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento Delegado (UE) 2015/2446 da Comissão, de 28 de julho de 2015, que completa o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, com regras pormenorizadas relativamente a determinadas disposições do Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (CE) nº 515/97 do Conselho, de 13 de março de 1997, relativo à assistência mútua entre as autoridades administrativas dos Estados-Membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correta aplicação das regulamentações aduaneira e agrícola (JO L 82 de 22.3.1997, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (CE) nº 515/97 do Conselho, de 13 de março de 1997, relativo à assistência mútua entre as autoridades administrativas dos Estados-Membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correta aplicação das regulamentações aduaneira e agrícola (JO L 82 de 22.3.1997, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
+> ([^3^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0004)) [https://www.australiagroup.net/](https://www.australiagroup.net/).
+> ([^4^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0004)) [https://www.australiagroup.net/](https://www.australiagroup.net/)
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0005)) [http://mtcr.info/](http://mtcr.info/).
+> ([^5^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0005)) [http://mtcr.info/](http://mtcr.info/)
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0006)) [http://www.nuclearsuppliersgroup.org/](http://www.nuclearsuppliersgroup.org/).
+> ([^6^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0006)) [http://www.nuclearsuppliersgroup.org/](http://www.nuclearsuppliersgroup.org/)
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0007)) [http://www.wassenaar.org/](http://www.wassenaar.org/).
+> ([^7^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0007)) [http://www.wassenaar.org/](http://www.wassenaar.org/)
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0008)) [https://www.opcw.org/chemical-weapons-convention](https://www.opcw.org/chemical-weapons-convention).
+> ([^8^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0008)) [https://www.opcw.org/chemical-weapons-convention](https://www.opcw.org/chemical-weapons-convention).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Lista Militar Comum da União Europeia (equipamento abrangido pela Posição Comum 2008/944/PESC do Conselho que define regras comuns aplicáveis ao controlo das exportações de tecnologia e equipamento militares).
+> ([^9^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Lista Militar Comum da União Europeia (equipamento abrangido pela Posição Comum 2008/944/PESC do Conselho que define regras comuns aplicáveis ao controlo das exportações de tecnologia e equipamento militares).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
+> ([^10^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0012)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
+> ([^11^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0012)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#src.E0015)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.
+> ([^12^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#src.E0015)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.

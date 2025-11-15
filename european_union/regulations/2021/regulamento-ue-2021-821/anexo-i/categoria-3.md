@@ -1,6 +1,6 @@
 #### CATEGORIA 3 — ELETRÓNICA
 
-*Nota 1:* *O estatuto dos equipamentos e componentes descritos em 3A001 ou 3A002, exceto os descritos em 3A001.a.3. a 3A001.a.10., 3A001.a.12. a 3A001.a.14., ou 3A001.b.12, que sejam especialmente concebidos para apresentar as mesmas características funcionais que outros equipamentos ou que possuam essas mesmas características, é determinado pelo estatuto desses outros equipamentos.*
+*Nota 1:* *O estatuto dos equipamentos e componentes descritos em 3A001, 3A002 ou 3A501, exceto os descritos em 3A001.a.3. a 3A001.a.10., 3A001.a.12. a 3A001.a.14., 3A001.b.12. ou 3A501.a.15, que sejam especialmente concebidos para apresentar as mesmas características funcionais que outros equipamentos ou que possuam essas mesmas características, é determinado pelo estatuto desses outros equipamentos.*
 
 *Nota 2:* *O estatuto dos circuitos integrados descritos em 3A001.a.3. a 3A001.a.9. ou 3A001.a.12. a 3A001.a.14., concebidos ou programados de forma inalterável para uma função específica para outros equipamentos, é determinado pelo estatuto desses outros equipamentos.*
 
@@ -20,13 +20,19 @@ a. Circuitos integrados de uso geral, como se segue:
 
 — *"Circuitos integrados multipastilhas";*
 
-— *"Circuitos integrados do tipo película", incluindo circuitos integrados de silício sobre safira;*
+— *'Circuito integrado do tipo película', incluindo circuitos integrados de silício sobre safira;*
 
 — *"Circuitos integrados óticos";*
 
-— *"Circuitos integrados tridimensionais";*
+— *'Circuito integrado tridimensional';*
 
 — *"Circuitos Integrados Monolíticos de Micro-Ondas" ("MMIC").*
+
+*Para efeitos de 3A001.a.:*
+
+1. *'Circuito integrado do tipo película' — Conjunto de "elementos de circuito" e de interligações metálicas formados por deposição de uma película fina ou espessa sobre um "substrato" isolante.*
+
+2. *'Circuito integrado tridimensional' — Conjunto de pastilhas semicondutoras ou camadas de dispositivos ativos, integrado por meio de vias através do silício, que atravessam completamente um interpositor, um substrato, uma pastilha ou uma camada para estabelecer interligações entre as camadas de dispositivos. Um interpositor é uma interface que possibilita ligações elétricas.*
 
 1. Circuitos integrados concebidos ou classificados como reforçados contra radiações, capazes de suportar:
 
@@ -38,7 +44,7 @@ c. Uma fluência (fluxo integrado) de neutrões (equivalente de 1 MeV) igual ou 
 
 *Nota:* *3A001.a.1.c. não se aplica aos semicondutores isolantes metálicos (MIS).*
 
-2. "Microcircuitos microprocessadores","microcircuitos microcomputadores", microcircuitos microcontroladores, circuitos integrados de memória fabricados a partir de um semicondutor composto, conversores analógico-digitais, circuitos integrados que contêm conversores analógico-digitais e armazenam ou processam os dados digitalizados, conversores digital-analógicos,"circuitos integrados óticos" ou eletro-óticos para "processamento de sinais", dispositivos lógicos de campo programáveis, circuitos integrados por encomenda (*custom*) cuja função é desconhecida ou que se destinem a ser utilizados em equipamentos cujo estatuto é desconhecido, processadores de transformada rápida de Fourier (TRF), memórias estáticas de acesso aleatório (SRAM) ou 'memórias não voláteis', com qualquer das seguintes características:
+2. "Microcircuitos microprocessadores","microcircuitos microcomputadores", microcircuitos microcontroladores, circuitos integrados de memória fabricados a partir de um semicondutor composto, conversores analógico-digitais, circuitos integrados que contêm conversores analógico-digitais e armazenam ou processam os dados digitalizados, conversores digital-analógicos,"circuitos integrados óticos" ou eletro-óticos para "processamento de sinais", dispositivos lógicos programáveis pós-fabrico, circuitos integrados por encomenda (*custom*) cuja função é desconhecida ou que se destinem a ser utilizados em equipamentos cujo estatuto é desconhecido, processadores de transformada rápida de Fourier (TRF), memórias estáticas de acesso aleatório (SRAM) ou 'memórias não voláteis', com qualquer das seguintes características:
 
 a. Classificados como aptos a funcionar a uma temperatura ambiente superior a 398 K (125 °C);
 
@@ -49,6 +55,8 @@ c. Classificados como aptos a funcionar em toda a gama de temperaturas ambientes
 *Nota:* *3A001.a.2. não abrange circuitos integrados concebidos para aplicações civis em viaturas rodoviárias ou ferroviárias.*
 
 *Para efeitos de 3A001.a.2., as 'memórias não voláteis' são memórias que retêm os dados durante um certo tempo após a energia ter sido desligada.*
+
+*N.B.* *Para os circuitos integrados CMOS criogénicos não especificados em 3A001.a.2., ver 3A501.a.15.*
 
 3. "Microcircuitos microprocessadores", "microcircuitos microcomputadores" e microcircuitos microcontroladores fabricados a partir de um semicondutor composto e funcionando com uma frequência de relógio superior a 40 MHz;
 
@@ -72,7 +80,7 @@ a. Conversores analógico-digitais (ADC) com qualquer das seguintes característ
 
 5. Resolução igual ou superior a 16 bits, com um "débito de amostragem" superior a 65 MSPS;
 
-*N.B.* *Para circuitos integrados que contêm conversores analógico-digitais e armazenam ou processam os dados digitalizados, ver 3A001.a.14.*
+*N.B.* *Para os circuitos integrados que contêm conversores analógico-digitais e armazenam ou processam os dados digitalizados, ver 3A001.a.14.*
 
 *Para efeitos de 3A001.a.5.a.:*
 
@@ -84,7 +92,7 @@ a. Conversores analógico-digitais (ADC) com qualquer das seguintes característ
 
 4. *Para os "ADC entrelaçados" ou os "ADC de canais múltiplos" cujas especificações indicam que possuem um modo de funcionamento entrelaçado, os "débitos de amostragem" são agregados e o "débito de amostragem" é o débito combinado total máximo de todos os canais entrelaçados.*
 
-b. Conversores digital-analógicos (DAC) com qualquer das seguintes características:
+b. DAC com qualquer das seguintes características:
 
 1. Resolução igual ou superior a 10 bits, mas inferior a 12 bits, com uma 'velocidade de atualização ajustada' superior a 3 500 MSPS; ou
 
@@ -94,7 +102,7 @@ a. 'Velocidade de atualização ajustada' superior a 1 250 MSPS mas não superio
 
 1. Um tempo de estabilização inferior a 9 ns para atingir a escala completa ou um valor a 0,024 % da escala completa a partir de um incremento de escala completa; ou
 
-2. Uma 'gama dinâmica sem espúrios' (SFDR, *Spurious Free Dynamic Range*) superior a 68 dBc (portadora) quando se sintetiza um sinal analógico de escala completa de 100 MHz ou a mais alta frequência de sinal analógico de escala completa especificada abaixo de 100 MHz; ou
+2. Uma 'gama dinâmica sem espúrios' (SFDR, Spurious Free Dynamic Range) superior a 68 dBc (portadora) quando se sintetiza um sinal analógico de escala completa de 100 MHz ou a mais alta frequência de sinal analógico de escala completa especificada abaixo de 100 MHz; ou
 
 b. 'Velocidade de atualização ajustada' superior a 3 500 MSPS;
 
@@ -130,7 +138,7 @@ b. Um ou mais elementos fotodetetores internos; e
 
 c. Guias de ondas óticas;
 
-7. Dispositivos lógicos de campo programáveis com qualquer das seguintes características:
+7. Dispositivos lógicos programáveis pós-fabrico com qualquer das seguintes características:
 
 a. Um número máximo de entradas/saídas digitais ponta-massa superior a 700; ou
 
@@ -140,13 +148,15 @@ b. Um 'débito de dados unidirecional global de pico de emissão-receção em s�
 
 — *Dispositivos lógicos programáveis complexos (CPLD);*
 
-— *Matrizes de portas de campo programáveis (FPGA)*
+— *Matrizes de portas lógicas programáveis pós-fabrico(FPGA);*
 
-— *Matrizes lógicas de campo programáveis (FPLA);*
+— *Matrizes lógicas programáveis pós-fabrico(FPLA);*
 
-— *Interligações de campo programáveis (FPIC).*
+— *Interligações programáveis pós-fabrico(FPIC).*
 
-*N.B.* *Para circuitos integrados com dispositivos lógicos de campo programáveis que são combinados com um conversor analógico-digital, ver 3A001.a.14.*
+*N.B.1* *Para circuitos integrados com dispositivos lógicos programáveis pós-fabrico que são combinados com um conversor analógico-digital, ver 3A001.a.14.*
+
+*N.B.2* *Para "conjuntos eletrónicos", módulos ou equipamentos que contenham um ou mais dispositivos lógicos programáveis pós-fabrico (FPLD) 'configuráveis pelo utilizador', ver 3A502.i.*
 
 *Para efeitos de 3A001.a.7.:*
 
@@ -158,13 +168,29 @@ b. Um 'débito de dados unidirecional global de pico de emissão-receção em s�
 
 9. Circuitos integrados de redes neuronais;
 
+*N.B.* *Para circuitos integrados que possuam uma ou mais unidades de processamento digital com uma 'capacidade total de processamento' ('TPP') igual ou superior a 6 000, ver 3A501.a.16.*
+
 10. Circuitos integrados por encomenda cuja função é desconhecida ou que se destinem a ser utilizados em equipamentos cujo estatuto o fabricante desconhece, com qualquer das seguintes características:
 
 a. Mais de 1 500 terminais;
 
-b. Um "tempo de propagação por porta lógica elementar" típico inferior a 0,02 ns; ou
+b. Um 'tempo de propagação por porta lógica elementar' típico inferior a 0,02 ns; ou
 
 c. Uma frequência de funcionamento superior a 3 GHz;
+
+*Para efeitos de 3A001.a.10.b.:*
+
+1. *'Tempo de propagação por porta lógica elementar' — Valor do atraso de propagação correspondente à porta lógica elementar utilizada num "circuito integrado monolítico". Para uma 'família' de "circuitos integrados monolíticos" este valor pode ser especificado quer como o tempo de propagação por porta típica dentro da 'família' em causa, quer como o tempo de propagação típico por porta dentro da 'família' em causa.*
+
+2. *O 'tempo de propagação por porta lógica elementar' não deve ser confundido com o tempo de entrada/saída de um "circuito integrado monolítico" complexo.*
+
+3. *A 'família' é constituída por todos os circuitos integrados aos quais se aplicam todos os requisitos seguintes em termos de metodologia e especificações de fabrico, mas não em termos de funções:*
+
+a. *Arquitetura comum do* hardware *e do* software;
+
+b. *Tecnologia comum de conceção e de fabrico; e*
+
+c. *Características básicas comuns.*
 
 11. Circuitos integrados digitais, com exceção dos descritos em 3A001.a.3. a 3A001.a.10. e 3A001.a.12., fabricados a partir de um semicondutor composto e com qualquer das seguintes características:
 
@@ -174,7 +200,7 @@ b. Uma frequência de comutação superior a 1,2 GHz;
 
 12. Processadores de transformada rápida de Fourier (TRF) com um tempo de execução nominal de uma TRF complexa de N pontos inferior a (N log2 N) /20 480 ms, em que N é o número de pontos;
 
-*Para efeitos de 3A001.a.12., quando N é igual a 1 024 pontos, a fórmula dá um tempo de execução de 500 μs.*
+*Para efeitos de 3A001.a.12., quando N é igual a 1024 pontos, a fórmula dá um tempo de execução de 500 μs.*
 
 13. Circuitos integrados de sintetizador digital direto (DDS) com qualquer das seguintes características:
 
@@ -204,9 +230,9 @@ b. Qualquer das seguintes características:
 
 2. Processamento de dados digitalizados;
 
-*N.B.1.* *Para circuitos integrados de conversores analógico-digitais, ver 3A001.a.5.a.*
+*N.B.1.* *Para os circuitos integrados ADC, ver 3A001.a.5.a.*
 
-*N.B.2.* *Para dispositivos lógicos de campo programáveis, ver 3A001.a.7.*
+*N.B.2.* *Para dispositivos lógicos programáveis pós-fabrico, ver 3A001.a.7.*
 
 *Para efeitos de 3A001.a.14.:*
 
@@ -226,17 +252,17 @@ b. Elementos de micro-ondas ou de ondas milimétricas, como se segue:
 
 *Nota 1:* *3A001.b.1. não abrange os "dispositivos eletrónicos a vácuo" concebidos ou classificados como aptos para funcionar em qualquer banda de frequências e possuindo todas as seguintes características:*
 
-a. *Não exceder 31,8 GHz;* *e*
+a. *Não exceder 31,8 GHz; e*
 
 b. *"Atribuídas pela UIT" para serviços de radiocomunicações mas não para radiodeterminação.*
 
 *Nota 2:* *3A001.b.1. não abrange "dispositivos eletrónicos a vácuo" não "qualificados para uso espacial" com todas as seguintes características:*
 
-a. *Potência de saída média igual ou inferior a 50 W;* *e*
+a. *Potência de saída média igual ou inferior a 50 W; e*
 
 b. *Concebidas ou dimensionadas para funcionar em qualquer banda de frequências com todas as seguintes características:*
 
-1. *Superiores a 31,8 GHz mas sem exceder 43,5 GHz;* *e*
+1. *Superiores a 31,8 GHz mas sem exceder 43,5 GHz; e*
 
 2. *"Atribuídas pela UIT" para serviços de radiocomunicações mas não para radiodeterminação.*
 
@@ -270,7 +296,7 @@ b. "Dispositivos eletrónicos a vácuo" amplificadores de campo cruzado com ganh
 
 c. Cátodos termoiónicos concebidos para "dispositivos eletrónicos a vácuo" que produzam uma densidade de corrente emitida nas condições nominais de funcionamento superior a 5 A/cm^2^ ou uma densidade de corrente pulsada (não contínua) nas condições nominais de funcionamento superior a 10 A/cm^2^;
 
-d. "Dispositivos eletrónicos a vácuo" com capacidade para funcionamento 'bimodal'.
+d. "Dispositivos eletrónicos a vácuo" com capacidade para funcionamento 'bimodal';
 
 *Para efeitos de 3A001.b.1.d., ''bimodal' significa que a corrente de feixe do "dispositivo eletrónico a vácuo" pode ser mudada intencionalmente entre funcionamento em modo contínuo e funcionamento em modo pulsado com a utilização de uma grelha e que produz uma potência de saída em pico de impulso superior à potência de saída em onda contínua.*
 
@@ -378,9 +404,9 @@ e. Classificados para funcionamento a frequências superiores a 43,5 GHz e com q
 
 2. Um pico de potência saturada de saída superior a 20 mW (13 dBm) a quaisquer frequências superiores a 75 GHz até 90 GHz, inclusive, e com uma "largura de banda fracionada" superior a 5 %; ou
 
-3. Um pico de potência saturada de saída superior a 0,1 nW (-70 dBm) a quaisquer frequências superiores a 90 GHz; ou
+3. Um pico de potência saturada de saída superior a 0,1 nW (-70 dBm) a quaisquer frequências superiores a 90 GHz;
 
-f. Não utilizado.
+f. Não utilizado;
 
 *N.B.1.* *Para amplificadores de "MMIC", ver 3A001.b.2.*
 
@@ -444,7 +470,7 @@ c. Uma "largura de banda instantânea" superior a uma oitava (fmax > 2fmin) e co
 
 *1.* *Para efeitos de 3A001.b.9.a., o 'tempo de arranque' refere-se ao tempo que decorre entre a fase de completamente desligado à de operacionalidade plena, ou seja, inclui o tempo de aquecimento do MPM.*
 
-*2.* *Para efeitos de 3A001.b.9.b., apresenta-se o seguinte exemplo para calcular a capacidade: para uma potência nominal máxima de 20 W, a capacidade seria: 20 W × 10 cm^3^/W = 200 cm^3^.*
+*2.* Para efeitos de 3A001.b.9.b., apresenta-se o seguinte exemplo para calcular a capacidade: *para uma potência nominal máxima de 20 W, a capacidade seria: 20 W × 10 cm^3^/W = 200 cm^3^.*
 
 10. Osciladores ou conjuntos de osciladores, especificados para funcionar com ruído de fase em banda lateral única (SSB), expresso em dBc/Hz, inferior a (melhor que) -(126 + 20log10F - 20log10f), em qualquer ponto na gama de 10 Hz ≤ F ≤ 10 kHz;
 
@@ -472,11 +498,11 @@ g. Inferior a 1 ms dentro da gama de frequências sintetizadas superiores a 90 G
 
 12. 'Módulos de transmissão/receção', 'MMIC de transmissão/receção', 'módulos de transmissão' e 'MMIC de transmissão', classificados para funcionamento a frequências superiores a 2,7 GHz e com todas as seguintes características:
 
-a. Um pico de potência saturada de saída (em watts), Psat, superior a 505,62 a dividir pela frequência máxima de funcionamento (em GHz) elevada ao quadrado [Psat>505,62 W*GHz^2^/fGHz ^2^] para qualquer canal;
+a. Um pico de potência saturada de saída (em watts), Psat, superior a 505,62 a dividir pela frequência máxima de funcionamento (em GHz) elevada ao quadrado [Psat>505,62 W × GHz^2^/fGHz ^2^] para qualquer canal;
 
 b. "Largura de banda fracionada" igual ou superior a 5 % para qualquer canal;
 
-c. Qualquer lado plano com comprimento d (em cm) igual ou inferior a 15 a dividir pela frequência mínima de funcionamento em GHz [d ≤ 15cm*GHz*N/fGHz] em que N é o número de canais de transmissão ou de transmissão/receção; e
+c. Qualquer lado plano com comprimento d (em cm) igual ou inferior a 15 a dividir pela frequência mínima de funcionamento em GHz [d ≤ 15 cm × Ghz × N/fGHz] em que N é o número de canais de transmissão ou de transmissão/receção; e
 
 d. Um desfasador eletronicamente variável por canal.
 
@@ -490,7 +516,7 @@ d. Um desfasador eletronicamente variável por canal.
 
 4. *Um 'MMIC de transmissão' é um "MMIC" que proporciona controlo de amplitude e fase para a transmissão de sinais.*
 
-5. *Nos módulos de transmissão/receção e de transmissão classificados numa gama de funcionamento que desça até 2,7 GHz e abaixo, deve utilizar-se a frequência 2,7 GHz como frequência de funcionamento mais baixa (fGHz) na fórmula contida em 3A001.b.12.c. [d≤15cm*GHz*N/2,7 GHz].*
+5. *Nos módulos de transmissão/receção e de transmissão classificados numa gama de funcionamento que desça até 2,7 GHz e abaixo, deve utilizar-se a frequência 2,7 GHz como frequência de funcionamento mais baixa (fGHz) na fórmula contida em 3A001.b.12.c. [d ≤ 15 cm × Ghz × N/2,7 GHz].*
 
 6. *3A001.b.12. é aplicável a 'módulos de transmissão/receção' ou 'módulos de transmissão', com ou sem dissipador de calor. O valor de d em 3A001.b.12.c. não inclui qualquer parte do 'módulo de transmissão/receção' ou do 'módulo de transmissão' que funcione como dissipador de calor.*
 
@@ -502,7 +528,7 @@ c. Dispositivos de ondas acústicas e componentes especialmente concebidos para 
 
 a. Frequência portadora superior a 6 GHz;
 
-b. Frequência portadora superior a 1 GHz, mas não a 6 GHz, e com qualquer das seguintes características:
+b. Frequência portadora superior a 1 GHz, mas não superior a 6 GHz, e com qualquer das seguintes características:
 
 1. 'Rejeição dos lobos laterais de frequência' superior a 65 dB;
 
@@ -546,7 +572,7 @@ a. 'Elementos primários' com qualquer das seguintes características a 20 °C;
 
 b. 'Elementos secundários' com uma 'densidade de energia' superior a 350 Wh/kg a 20 °C;
 
-*1.* *Para efeitos de 3A001.e.1., a 'densidade de energia' (Wh/kg) é calculada a partir da tensão nominal multiplicada pela capacidade nominal em ampere-hora (Ah) dividida pela massa em quilogramas. Se a capacidade nominal não estiver indicada, a densidade de energia é calculada a partir da tensão nominal ao quadrado que é depois multiplicada pela duração da descarga, em horas, dividida pela resistência de descarga, em ohms, e pela massa, em quilogramas.*
+*1.* *Para efeitos de 3A001.e.1., a 'densidade de energia' (Wh/kg) é calculada a partir da tensão* nominal *multiplicada pela capacidade nominal em ampere-hora (Ah) dividida pela massa em quilogramas. Se a capacidade nominal não estiver indicada, a densidade de energia é calculada a partir da tensão nominal ao quadrado que é depois multiplicada pela duração da descarga, em horas, dividida pela resistência de descarga, em ohms, e pela massa, em quilogramas.*
 
 *2.* *Para efeitos de 3A001.e.1., um 'elemento' é um dispositivo eletroquímico, que dispõe de elétrodos positivo e negativo, de um eletrólito, e constitui uma fonte de energia elétrica. Constitui o componente de base de uma bateria.*
 
@@ -590,7 +616,9 @@ a. Energia fornecida durante a descarga superior a 10 kJ no primeiro segundo;
 
 b. Diâmetro interior dos enrolamentos que transportam a corrente superior a 250 mm; e
 
-c. Previstos para uma indução magnética superior a 8 T ou uma "densidade total de corrente" no enrolamento superior a 300 A/mm^2^;
+c. Previstos para uma indução magnética superior a 8 T ou uma 'densidade total da corrente' no enrolamento superior a 300 A/mm^2^;
+
+*Para efeitos de 3A001.e.3.c., a 'densidade total da corrente' é o número total de amperes-espira da bobina (isto é, o número de espiras multiplicado pela corrente máxima transportada por cada espira), dividido pela secção transversal total da bobina (incluindo os filamentos supercondutores, a matriz metálica onde estes são incorporados, o material de encapsulagem, os canais de refrigeração, etc.).*
 
 4. Células solares, conjuntos de janelas de células solares interligadas (CIC), painéis solares e grupos solares "qualificados para uso espacial", com uma eficiência média mínima superior a 20 % a uma temperatura de funcionamento de 301 K (28 °C) em condições de iluminação simulada 'AM0' com uma irradiância de 1 367 watts por metro quadrado (W/m^2^);
 
@@ -610,17 +638,17 @@ b. Um pico (oscilação) de corrente igual ou superior a 3 000 A.
 
 *Nota 1:* *3A001.g. abrange:*
 
-— *Retificadores controlados de silício (SCR)*
+— *Retificadores controlados de silício (SCR);*
 
-— *Tirístores ativados pela eletricidade (ETT)*
+— *Tirístores ativados pela eletricidade (ETT);*
 
-— *Tirístores ativados pela luz (LTT)*
+— *Tirístores ativados pela luz (LTT);*
 
-— *Tirístores comutados com porta integrada (IGCT)*
+— *Tirístores comutados com porta integrada (IGCT);*
 
-— *Tirístores de bloqueio por porta (GTO)*
+— *Tirístores de bloqueio por porta (GTO);*
 
-— *Tirístores controlados por MOS (MCT)*
+— *Tirístores controlados por MOS (MCT);*
 
 — *Solidtrons*
 
@@ -640,29 +668,29 @@ h. Comutadores, díodos ou 'módulos' com semicondutores de energia no estado s�
 
 *Nota 2:* *3A001.h. abrange:*
 
-— *Transístores de efeito de campo de junção (JFETs)*
+— *Transístores de efeito de campo de junção (JFETs);*
 
-— *Transístores de efeito de campo de junção vertical (VJFET)*
+— *Transístores de efeito de campo de junção vertical (VJFET);*
 
-— *Transístores de efeito de campo em tecnologia MOS (MOSFET)*
+— *Transístores de efeito de campo em tecnologia MOS (MOSFET);*
 
-— *Transístores de efeito de campo em tecnologia MOS com difusão dupla (DMOSFET)*
+— *Transístores de efeito de campo em tecnologia MOS com difusão dupla (DMOSFET);*
 
-— *Transístores bipolares de porta isolada (IGBT)*
+— *Transístores bipolares de porta isolada (IGBT);*
 
-— *Transístores de elevada mobilidade eletrónica (HEMT)*
+— *Transístores de elevada mobilidade eletrónica (HEMT);*
 
-— *Transístores bipolares de junção (BJT)*
+— *Transístores bipolares de junção (BJT);*
 
-— *Tirístores e retificadores controlados de silício (SCR)*
+— *Tirístores e retificadores controlados de silício (SCR);*
 
-— *Tirístores de bloqueio por porta (GTO)*
+— *Tirístores de bloqueio por porta (GTO);*
 
-— *Tirístores de bloqueio por emissor (ETO)*
+— *Tirístores de bloqueio por emissor (ETO);*
 
-— *Díodos PiN*
+— *Díodos PiN;*
 
-— *Díodos Schottky*
+— *Díodos Schottky;*
 
 *Nota 3:* *3A001.h. não abrange comutadores, díodos, ou 'módulos' de controlo incorporados em equipamentos concebidos para aplicações em automóveis civis, comboios civis ou "aeronaves civis".*
 
@@ -712,9 +740,23 @@ b. "Processamento de sinais" dos dados do sinal de radiofrequência enquanto est
 
 2. *'Débito contínuo' é o débito de dados mais elevado que o instrumento pode gravar em disco ou em unidade de memória de estado sólido sem perda de qualquer informação, mantendo, ao mesmo tempo, a velocidade de entrada de dados digitais ou a velocidade de conversão do digitalizador.*
 
-7. Osciloscópios em tempo real com uma tensão de ruído vertical eficaz (rms) inferior a 2 % da escala total na escala vertical que proporciona o valor mais baixo de ruído para qualquer entrada a 3 dB de largura de banda de 60 GHz ou mais por canal;
+7. Osciloscópios em tempo real com todas as seguintes características:
+
+a. Valor eficaz (rms) da tensão de ruído vertical inferior a 2 % da escala completa na configuração da escala vertical que proporciona o valor de ruído mais baixo; e
+
+b. 'Frequência superior de 3 dB' superior a 90 GHz em qualquer canal.
 
 *Nota:* *3A002.a.7. não abrange osciloscópios de amostragem de tempo equivalente.*
+
+*Para efeitos de 3A002.a.7.b.:*
+
+1. *'Frequência superior de 3 dB' é a mais elevada das seguintes frequências:*
+
+a. *A largura de banda de 3 dB especificada para o osciloscópio; ou*
+
+b. *O valor superior máximo da gama de frequências de qualquer 'janela móvel da largura de banda'.*
+
+2. *'Janela móvel da largura de banda' é um filtro passa-banda com uma frequência central ou um intervalo de frequências que o utilizador pode definir.*
 
 b. Não utilizado;
 
@@ -856,7 +898,7 @@ a. Saída de dados digitalizados;
 
 b. Armazenamento de dados digitalizados; ou
 
-c. Processamento de dados digitalizados;
+c. Processamento de dados digitalizados.
 
 *N.B.* *Os gravadores de dados digitais, osciloscópios, "analisadores de sinais", geradores de sinais, analisadores de rede e recetores de ensaio de micro-ondas são especificados em 3A002.a.6., 3A002.a.7., 3A002.c., 3A002.d., 3A002.e. e 3A002.f., respetivamente.*
 
@@ -876,7 +918,7 @@ c. Processamento de dados digitalizados;
 
 3A101 Equipamentos, dispositivos e componentes eletrónicos, exceto os especificados em 3A001, como se segue:
 
-a. Conversores analógico-digitais, utilizáveis em "mísseis", concebidos para responder a especificações militares relativas a equipamentos robustecidos;
+a. Conversores analógico-digitais (ADC), utilizáveis em "mísseis", concebidos para responder a especificações militares relativas a equipamentos robustecidos;
 
 b. Aceleradores capazes de fornecer uma radiação eletromagnética produzida por radiação de travagem (Bremsstrahlung) a partir de eletrões acelerados com uma energia igual ou superior a 2 MeV e sistemas que contenham estes aceleradores.
 
@@ -948,9 +990,9 @@ b. Uma 'potência de pico' superior a 50 MW.
 
 3A225 Modificadores ou geradores de frequência, exceto os especificados em 0B001.b.13., utilizáveis como um controlador de frequência variável ou fixa, com todas as seguintes características:
 
-*N.B.1.* *O "software" especialmente concebido para melhorar ou libertar o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225 está especificado em 3D225.*
+*N.B.1.* *O* "software" *especialmente concebido para melhorar ou desbloquear o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225 está especificado em 3D225.*
 
-*N.B.2.* *A "tecnologia", sob a forma de códigos ou chaves para melhorar ou libertar o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225 está especificada em 3E225.*
+*N.B.2.* *A "tecnologia", sob a forma de códigos ou chaves para melhorar ou desbloquear o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225 está especificada em 3E225.*
 
 a. Saída multifásica capaz de fornecer uma potência igual ou superior a 40 VA;
 
@@ -958,13 +1000,13 @@ b. Funcionamento numa frequência igual ou superior a 600 Hz; e
 
 c. Controlo de frequência melhor que (inferior a) 0,2 %.
 
-*Nota:* *3A225 não abrange os modificadores ou geradores de frequência se tiverem restrições de hardware, "software" ou "tecnologia" que limitem o desempenho a valores inferiores ao especificado supra, na condição de satisfazerem qualquer das seguintes características:*
+*Nota:* *3A225 não abrange os modificadores ou geradores de frequência se tiverem restrições de* hardware*,*"software" *ou "tecnologia" que limitem o desempenho a valores inferiores ao especificado* supra*, na condição de satisfazerem qualquer das seguintes características:*
 
-1. *Devem ser devolvidos ao fabricante original para proceder a melhorias ou libertar os condicionamentos;*
+1. *Devem ser devolvidos ao fabricante original para proceder a melhorias ou eliminar os condicionamentos;*
 
-2. *Necessitam de* "software" *como especificado em 3D225 para melhorar ou libertar o desempenho a fim de satisfazer as características de 3A225;* *ou*
+2. *Necessitam de* "software" *como especificado em 3D225 para melhorar ou desbloquear o desempenho a fim de satisfazer as características de 3A225;* *ou*
 
-3. *Necessitam de "tecnologia" sob a forma de códigos ou chaves como especificado em 3E225 para melhorar ou libertar o desempenho a fim de satisfazer as características de 3A225.*
+3. *Necessitam de "tecnologia" sob a forma de códigos ou chaves como especificado em 3E225 para melhorar ou desbloquear o desempenho a fim de satisfazer as características de 3A225.*
 
 *1.* *Os modificadores de frequência em 3A225 são igualmente conhecidos por conversores ou inversores.*
 
@@ -1094,11 +1136,71 @@ f. Espetrómetros de massa equipados com uma fonte iónica de microfluoração c
 
 *2.* *Em 3A233.d.2., por 'armadilha fria' entende-se um dispositivo que armadilha as moléculas de gás condensando-as ou congelando-as em superfícies frias. Para efeitos de 3A233.d.2., uma bomba de vácuo criogénica em circuito fechado de hélio gasoso não é uma 'armadilha fria'.*
 
-3A234 Striplines para fornecer uma trajetória de baixa indutância aos detonadores com as seguintes características:
+3A234 *Striplines* para fornecer uma trajetória de baixa indutância aos detonadores com as seguintes características:
 
 a. Tensão nominal superior a 2 kV; e
 
 b. Indutância inferior a 20 nH.
+
+3A501 Elementos eletrónicos como se segue:
+
+a. Circuitos integrados de uso geral, como se segue:
+
+15. Circuitos integrados de semicondutores de óxido metálico complementar (CMOS), não especificados em 3A001.a.2., concebidos para funcionar a uma temperatura ambiente igual ou inferior a (melhor que) 4,5 K (-268,65 °C).
+
+*Para efeitos de 3A501.a.15, os circuitos integrados CMOS são também referidos como CMOS criogénicos ou circuitos integrados crio-CMOS.*
+
+16. Circuitos integrados que possuam uma ou mais unidades de processamento digital com uma 'capacidade total de processamento' ('TPP') igual ou superior a 6 000.
+
+*N.B.* *Para "computadores digitais" e "conjuntos eletrónicos" que contenham circuitos integrados especificados em 3A501.a.16., ver 4A507.*
+
+*Para efeitos de 3A501.a.16.:*
+
+1. *A 'capacidade total de processamento' ('TPP') é 2 × 'MacTOPS' × 'tamanho da operação em bits', agregada para todas as unidades de processamento do circuito integrado.*
+
+a. *'MacTOPS' é o valor do pico teórico de teraoperações (10^12^) por segundo nas operações MAC (D=A×B+C).*
+
+b. *O 2 na fórmula 'TPP' baseia-se na convenção usada na indústria de contar uma operação MAC, D=A×B+C, como 2 operações para efeitos das fichas técnicas. Por conseguinte, 2 × MacTOPS pode corresponder às TOPS ou às FLOPS declaradas numa ficha técnica.*
+
+c. *O 'tamanho da operação em bits' para uma operação MAC é o maior tamanho em bits dos dados de entrada para a operação de multiplicação.*
+
+d. *Agregar as 'TPP' de cada unidade de processamento do circuito integrado para chegar a um total. 'TPP' = TPP1 + TPP2 +.... + TPP*n *(em que* n *é o número de unidades de processamento do circuito integrado).*
+
+2. *O valor de 'MacTOPS' é calculado segundo o seu valor máximo teoricamente possível. Presume-se que o valor de 'MacTOPS' é o valor mais elevado que o fabricante declara num manual ou numa brochura do circuito integrado. Por exemplo, o limiar 'TPP' de 6 000 pode ser atingido com 750 teraoperações com inteiros (ou 2 × 375 'MacTOPS') a 8 bits ou 300 TeraFLOPS (ou 2 × 150 'MacTOPS') a 16 bits. Se o circuito integrado for concebido para operações MAC com múltiplos tamanhos em bits que atinjam valores 'TPP' diferentes, avalia-se o valor 'TPP' mais elevado em função dos parâmetros indicados em 3A501.a.16.*
+
+3. *Para os circuitos integrados, especificados em 3A501.a.16., que oferecem processamento de matrizes esparsas e densas, os valores 'TPP' são os valores do processamento de matrizes densas (por exemplo, sem esparsidade).*
+
+b. Elementos de micro-ondas ou de ondas milimétricas, como se segue:
+
+13. Amplificadores paramétricos de sinais com todas as seguintes características:
+
+a. Concebidos para funcionar a uma temperatura ambiente inferior a 1 K (-272,15 °C);
+
+b. Concebidos para funcionar a quaisquer frequências entre 2 GHz e 15 GHz, inclusive; e
+
+c. Valor de ruído inferior a (melhor que) 0,015 dB a quaisquer frequências entre 2 GHz e 15 GHz, inclusive, a 1 K (-272,15 °C).
+
+*Nota:* *Os amplificadores paramétricos de sinais incluem os amplificadores paramétricos de ondas progressivas (TWPA).*
+
+*Para efeitos de 3A501.b.13., os amplificadores paramétricos de sinais podem também ser referidos como amplificadores limitados pelo ruído quântico (QLA).*
+
+3A502 "Conjuntos eletrónicos", módulos e equipamento de uso geral, como se segue:
+
+i. "Conjuntos eletrónicos", módulos ou equipamentos que contenham um ou mais dispositivos lógicos programáveis pós-fabrico (FPLD) 'configuráveis pelo utilizador' e com uma 'contagem agregada de entradas das tabelas de consulta' igual ou superior a 1 800 000.
+
+*N.B.* *Para os produtos com FPLD combinados com um conversor analógico-digital (ADC), classificados para gamas de temperaturas de funcionamento alargadas ou resistentes às radiações, ou com funcionalidade criptográfica, ver 3A002.h., 4A001.a. e 5A002.a., respetivamente.*
+
+*Para efeitos de 3A502.i.:*
+
+1. *'Configurável pelo utilizador' significa que um utilizador pode configurar ou modificar as células lógicas ou as interligações entre as células lógicas no tecido lógico FPLD para prescrever a função específica que o produto 3A502.i. desempenha.*
+
+2. *'Contagem agregada de entradas das tabelas de consulta' é a soma do número de dados independentes disponíveis para cada tabela de consulta programável (LUT), tal como acumulados em todas as LUT físicas contidas num FPLD ou noutro elemento programável. Por exemplo: uma placa de circuito com 2 FPGA, cada uma com 150 000 LUT programáveis com 6 entradas, teria uma 'contagem agregada de entradas das tabelas de consulta' de 2 × 150 000 × 6 = 1 800 000.*
+
+3A504 Sistemas e componentes de arrefecimento criogénicos, como se segue:
+
+a. Sistemas classificados para fornecer uma potência de refrigeração igual ou superior a 600 μW a uma temperatura igual ou inferior a 0,1 K (-273,05 °C) durante um período superior a 48 horas;
+
+b. Criorrefrigeradores de tubo pulsado de duas fases, classificados para manter uma temperatura inferior a 4 K (-269,15 °C) e fornecer uma potência de refrigeração igual ou superior a 1,5 W a uma temperatura igual ou inferior a 4,2 K (-268,95 °C).
 
 3B001 Equipamentos para o fabrico de dispositivos ou materiais semicondutores, como se segue, e componentes e acessórios especialmente concebidos para os mesmos:
 
@@ -1113,6 +1215,8 @@ a. Equipamentos concebidos para crescimento epitaxial, como se segue:
 2. Reatores de deposição química de organometálicos em fase vapor (MOCVD) concebidos para o crescimento epitaxial de semicondutores compostos de material com dois ou mais dos seguintes elementos: alumínio, gálio, índio, arsénio, fósforo, antimónio, oxigénio ou azoto;
 
 3. Equipamentos de crescimento epitaxial através de feixe molecular que utilizem fontes gasosas ou sólidas;
+
+*N.B.* *Para os equipamentos concebidos para crescimento epitaxial de silício (Si) ou de silício e germânio (SiGe), ver 3B501.a.4.*
 
 b. Equipamentos concebidos para implantação iónica e com qualquer das seguintes características:
 
@@ -1154,19 +1258,19 @@ b. Capazes de produzir um padrão com 'dimensão do Traço Mínimo Resolúvel' (
 
 *TMR =*
 
-*em que o fator K = 0,35*
+*N.B.* *VER TAMBÉM 3B501.f.*
 
 2. Equipamentos de impressão litográfica capazes de produzir traços iguais ou inferiores a 45 nm;
 
 *Nota:* *3B001.f.2. abrange:*
 
-— *Instrumentação de impressão por microcontacto*
+— *Instrumentação de impressão por microcontacto;*
 
-— *Instrumentação de embossagem a quente*
+— *Instrumentação de embossagem a quente;*
 
-— *Ferramentas de litografia por nanoimpressão*
+— *Ferramentas de litografia por nanoimpressão;*
 
-— *Ferramentas de impressão litográfica step and flash (S-FIL)*
+— *Ferramentas de impressão litográfica* step and flash *(S-FIL).*
 
 3. Equipamentos especialmente concebidos para a realização de máscaras com todas as seguintes características:
 
@@ -1198,7 +1302,7 @@ h. Máscaras multicamadas com uma camada de deslocamento de fase não especifica
 
 *N.B.* *Para máscaras e retículas especialmente concebidos para sensores óticos, ver 6B002.*
 
-i. Placas de impressão litográfica concebidas para circuitos integrados especificados em 3A001.
+i. Placas de impressão litográfica concebidas para circuitos integrados especificados em 3A001;
 
 j. "Substratos em bruto" de máscaras com estrutura refletora multicamadas em molibdénio e silício, com todas as seguintes características:
 
@@ -1216,7 +1320,173 @@ b. Não utilizado;
 
 c. Para ensaio dos elementos especificados em 3A001.b.2.
 
-3C001 Materiais heteroepitaxiais constituídos por um "substrato" com múltiplas camadas sobrepostas obtidas por crescimento epitaxial de:
+3B501 Equipamentos para o fabrico de dispositivos ou materiais semicondutores, como se segue, e componentes e acessórios especialmente concebidos para os mesmos:
+
+a. Equipamentos concebidos para crescimento epitaxial, como se segue:
+
+4. Equipamentos concebidos para crescimento epitaxial de silício (Si) ou de silício e germânio (SiGe), com todas as seguintes características:
+
+a. Pelo menos uma câmara de pré-limpeza concebida para oferecer uma preparação superficial destinada a limpar a superfície da bolacha; e
+
+b. Uma câmara para deposição epitaxial concebida para funcionar a uma temperatura inferior a 958 K (685 °C).
+
+*Nota:* *3B501.a.4. inclui os equipamentos de epitaxia por camadas atómicas (ALE).*
+
+f. Equipamentos litográficos, como se segue:
+
+1. Equipamentos com repetição de alinhamento e exposição (avanço em bolacha) ou avanço e varrimento (dispositivo de varrimento) para o processamento de bolachas através de métodos de raios X ou foto-óticos e com qualquer das seguintes características:
+
+a. [**►C3**](http://publications.europa.eu/resource/celex/32025R2003R%2803%29) Não utilizado;**◄**
+
+b. Com todas as seguintes características:
+
+1. Comprimento de onda da fonte de luz igual ou superior a 193 nm;
+
+2. Capazes de produzir um padrão com 'dimensão do Traço Mínimo Resolúvel' ('TMR') igual ou inferior a 45 nm; e
+
+3. Valor máximo de 'sobreposição utilizando suportes de fixação específicos' inferior ou igual a 1,50 nm.
+
+*Para efeitos de 3B501.f.1.b.:*
+
+1. *A 'dimensão do Traço Mínimo Resolúvel' (TMR) é calculada pela seguinte fórmula:*
+
+2. *'Sobreposição utilizando suportes de fixação específicos' é a precisão de alinhamento de um novo padrão com um padrão existente impresso numa bolacha pelo mesmo sistema litográfico. A 'sobreposição utilizando suportes de fixação específicos' é também conhecida como sobreposição por máquina única.*
+
+*N.B.* *VER TAMBÉM 3B001.f.1.*
+
+k. Equipamentos concebidos para a gravação a seco, com qualquer das seguintes características:
+
+1. Equipamentos concebidos ou modificados para a gravação a seco isotrópica, com uma 'seletividade de gravação de silício-germânio em relação ao silício (SiGe: Si)' máxima igual ou superior a 100:1; ou
+
+2. Equipamentos concebidos ou modificados para a gravação anisotrópica a seco, com todas as seguintes características:
+
+a. Fonte(s) de energia de radiofrequência com, pelo menos, uma saída de radiofrequências pulsada;
+
+b. Uma ou mais válvulas de comutação rápida de gás com tempo de comutação inferior a 300 milissegundos; e
+
+c. Fixação eletrostática com 20 ou mais elementos de temperatura variável controláveis individualmente.
+
+*Nota 1:* *3B501.k inclui a gravação por 'radicais', iões, reações sequenciais ou reação não sequencial.*
+
+*Nota 2:* *3B501.k.2 inclui a gravação com plasma excitado por impulsos de radiofrequência, plasma excitado com ciclo de trabalho pulsado, plasma modificado com tensão pulsada em elétrodos, injeção cíclica e purga de gases em combinação com plasma, a gravação de camada atómica de plasma ou a gravação de camada quase atómica de plasma.*
+
+*Para efeitos de 3B501.k.:*
+
+*1.* *'Seletividade de gravação de silício-germânio em relação ao silício (SiGe:Si)' é medida para uma concentração de germânio superior ou igual a 30 % (Si0,70 Ge0,30).*
+
+*2.* *'Radical' é definido como um átomo, uma molécula ou um ião que tem um eletrão desemparelhado numa configuração de camada de eletrões aberta.*
+
+l. Máscaras de 'ultravioleta extremo' ('EUV') e retículas 'EUV', concebidas para circuitos integrados não especificados em 3B001.g., e com um "substrato em bruto" para máscara especificado em 3B001.j.;
+
+*1.* *Para efeitos de 3B501.l., as máscaras ou retículas nas quais foi montada uma película são consideradas máscaras e retículas.*
+
+*2.* *Para efeitos de 3B501.l., o 'ultravioleta extremo' ('EUV') corresponde ao espetro eletromagnético de comprimentos de onda superiores a 5 nm e inferiores a 124 nm.*
+
+m. 'Películas' especialmente concebidas para litografia 'EUV'.
+
+*1.* *Para efeitos de 3B501.m., uma 'película' é uma membrana integrada com um quadro, concebida para proteger uma máscara ou uma retícula da contaminação por partículas.*
+
+*2.* *Para efeitos de 3B501.m., o 'ultravioleta extremo' ('EUV') corresponde ao espetro eletromagnético de comprimentos de onda superiores a 5 nm e inferiores a 124 nm.*
+
+n. Equipamentos de deposição para o fabrico de semicondutores, como se segue:
+
+1. Equipamentos de deposição por camadas atómicas (ALD), como se segue:
+
+a. Equipamentos concebidos para a deposição de tungsténio para preencher uma interligação inteira ou num canal de largura inferior a 40 nm;
+
+b. Equipamentos concebidos para 'deposição seletiva por área' de uma barreira lateral metálica ou de nitreto metálico com recurso a um precursor de compostos organometálicos;
+
+*Para efeitos de 3B501.n.1.b., 'deposição seletiva por área' é a deposição de material na parede lateral, mas não no fundo de um elemento.*
+
+c. Equipamentos concebidos para a deposição de um 'metal com função de trabalho' composto por carboneto de alumínio e titânio (TiAlC) e com uma função de trabalho superior a 4,0 eV, e com todas as seguintes características:
+
+1. Mais do que uma fonte metálica, uma das quais funciona como fonte precursora de alumínio; e
+
+2. Recipiente precursor concebido para funcionar a uma temperatura igual ou superior a 303,15 K (30 °C);
+
+*Para efeitos de 3B501.n.1.c., 'metal com função de trabalho' é um material que controla a tensão de limiar de um transístor.*
+
+2. Equipamentos concebidos para processos de galvanoplastia de cobalto ou de deposição não eletrolítica de cobalto;
+
+3. Equipamento concebido para deposição química em fase vapor (CVD) de cobalto para enchimento metálico;
+
+4. Equipamentos concebidos para deposição química em fase vapor 'seletiva ascendente' (CVD) de tungsténio para enchimento metálico;
+
+*Para efeitos de 3B501.n.4., designa-se por 'seletiva ascendente' a deposição preferencial de material no fundo em relação à parede lateral.*
+
+5. Equipamentos concebidos para a deposição sem vazios assistida por plasma de uma camada com uma constante dielétrica inferior a 3,3, nas 'lacunas' com uma 'razão de aspeto' igual ou superior a 1:1 e uma largura inferior a 25 nm;
+
+*Para efeitos de 3B501.n.5.:*
+
+*1.* *Uma 'lacuna' é o espaço entre linhas metálicas.*
+
+*2.* *A 'razão de aspeto' (profundidade:largura) é definida como a relação entre a profundidade e a largura da lacuna entre as linhas metálicas.*
+
+6. Equipamentos concebidos para a deposição de uma camada de ruténio utilizando um precursor de compostos organometálicos, mantendo simultaneamente o substrato da bolacha a uma temperatura superior a 293,15 K (20 °C) e inferior a 773,15 K (500 °C);
+
+7. Equipamentos concebidos para processamento multifaseado em câmaras múltiplas e manutenção de um ambiente inerte ou de vácuo elevado durante a transferência entre as fases do processo, como se segue:
+
+a. Equipamentos concebidos para fabricar um contacto metálico através da execução de todos os seguintes processos:
+
+1. Processo de tratamento da superfície por plasma com recurso a hidrogénio, hidrogénio e azoto, ou amoníaco (NH3), mantendo o substrato da bolacha a uma temperatura superior a 373,15 K (100 °C) e inferior a 773,15 K (500 °C);
+
+2. Processo de tratamento da superfície por plasma com recurso a oxigénio ou ozono, mantendo o substrato da bolacha a uma temperatura superior a 313,15 K (40 °C) e inferior a 773,15 K (500 °C); e
+
+3. Deposição de uma camada de tungsténio mantendo o substrato da bolacha a uma temperatura superior a 373,15 K (100 °C) e inferior a 773,15 K (500 °C);
+
+b. Equipamentos concebidos para fabricar um contacto metálico através da execução de todos os seguintes processos:
+
+1. Processo de tratamento da superfície por plasma com recurso a um gerador de plasma remoto e a um filtro de iões; e
+
+2. Deposição seletiva de uma camada de cobalto sobre cobre utilizando um precursor de compostos organometálicos;
+
+c. Equipamentos concebidos para fabricar um contacto metálico através da execução de todos os seguintes processos:
+
+1. Deposição de uma camada de nitreto de titânio (TiN) ou de carboneto de tungsténio (WC) com recurso a um precursor de compostos organometálicos, mantendo o substrato da bolacha a uma temperatura superior a 293,15 K (20 °C) e inferior a 773,15 K (500 °C);
+
+2. Deposição de uma camada de cobalto utilizando uma técnica de deposição física por pulverização catódica e com uma pressão de processo superior a 1,33 × 10^-1^ Pa (1 mTorr) e inferior a 1,33 × 10^1^ Pa (100 mTorr), mantendo o substrato da bolacha a uma temperatura inferior a 773,15 K (500 °C); e
+
+3. Deposição de uma camada de cobalto utilizando um precursor de compostos organometálicos e com uma pressão de processo superior a 1,33 × 10^2^ Pa (1 Torr) e inferior a 1,33 × 10^4^ Pa (100 Torr), mantendo o substrato da bolacha a uma temperatura superior a 293,15 K (20 °C) e inferior a 773,15 K (500 °C);
+
+d. Equipamentos concebidos para fabricar interligações de cobre através da execução de todos os seguintes processos:
+
+1. Deposição de uma camada de cobalto ou de ruténio utilizando um precursor de compostos organometálicos e com uma pressão de processo superior a 1,33 × 10^2^ Pa (1 Torr) e inferior a 1,33 × 10^4^ Pa (100 Torr), mantendo o substrato da bolacha a uma temperatura superior a 293,15 K (20 °C) e inferior a 773,15 K (500 °C); e
+
+2. Deposição de uma camada de cobre utilizando uma técnica de deposição física em fase vapor (PVD), com uma pressão de processo superior a 1,33 × 10^-1^ Pa (1 mTorr) e inferior a 1,33 × 10^1^ Pa (100 mTorr), mantendo o substrato da bolacha a uma temperatura inferior a 773,15 K (500 °C);
+
+8. Equipamentos concebidos para fabricar um contacto metálico por processamento multifaseado numa única câmara, realizando todas as seguintes operações:
+
+a. Deposição de uma camada de tungsténio com recurso a um precursor de compostos organometálicos, mantendo o substrato da bolacha a uma temperatura superior a 373,15 K (100 °C) e inferior a 773,15 K (500 °C); e
+
+b. Processo de tratamento da superfície por plasma com recurso a hidrogénio, hidrogénio e azoto, ou amoníaco (NH3).
+
+3B503 Equipamentos de microscópios eletrónicos de varrimento concebidos para imagens de dispositivos semicondutores ou circuitos integrados, com todas as seguintes características:
+
+a. Precisão de posicionamento na platina inferior a (melhor que) 30 nm;
+
+b. Medição da precisão de posicionamento na platina realizada por interferometria laser;
+
+c. Calibração de posição num campo de visão baseado na medição do comprimento de escala por interferometria *laser*;
+
+d. Recolha e armazenamento de imagens com mais de 2 × 10^8^ píxeis;
+
+e. Sobreposição do campo de visão inferior a 5 % nas direções vertical e horizontal;
+
+f. União do FOV por sobreposição inferior a 50 nm; e
+
+g. Tensão de aceleração superior a 21 kV.
+
+*Nota 1:* *3B503 inclui equipamentos de microscópios eletrónicos de varrimento concebidos para a recuperação do desenho de circuitos integrados.*
+
+*Nota 2:* *3B503 não se aplica aos equipamentos de microscópios eletrónicos de varrimento concebidos para aceitar um suporte de bolacha normalizado segundo a norma SEMI (Semiconductor Equipment and Materials International), como um recipiente unificado com abertura frontal de 200 mm ou maior.*
+
+3B504 Equipamento de ensaio criogénico de bolachas por pontas de prova com todas as seguintes características:
+
+a. Concebido para ensaiar dispositivos a temperaturas iguais ou inferiores a 4,5 K (-268,65 °C); e
+
+b. Concebido para acolher bolachas de diâmetro igual ou superior a 100 mm.
+
+3C001 Materiais heteroepitaxiais, não especificados em 3C507, constituídos por um "substrato" com múltiplas camadas sobrepostas obtidas por crescimento epitaxial de qualquer dos seguintes elementos:
 
 a. Silício (Si);
 
@@ -1262,15 +1532,37 @@ b. Compostos orgânicos de arsénio, antimónio ou fósforo com um grau de purez
 
 3C005 Materiais de alta resistividade, como se segue:
 
-a. "Substratos" semicondutores de carboneto de silício (SiC), de nitreto de gálio (GaN), de nitreto de alumínio (AlN), de nitreto de gálio-alumínio (AlGaN), de óxido de gálio (Ga2O3) ou de diamante ou lingotes, compostos sintéticos ou outras pré-formas daqueles materiais, com uma resistividade superior a 10 000 ohm-cm a 20 °C;
+a. "Substratos" semicondutores de carboneto de silício (SiC), de nitreto de gálio (GaN), de nitreto de alumínio (AlN), de nitreto de gálio-alumínio (AlGaN), de óxido de gálio (Ga2O3) ou de diamante, ou lingotes, bolas ou outras pré-formas daqueles materiais, com uma resistividade superior a 10 000 ohm-cm a 20 °C;
 
 b. "Substratos" policristalinos ou "substratos" cerâmicos policristalinos, com resistividades superiores a 10 000 ohm-cm a 20 °C e com, pelo menos, uma camada monocristalina não epitaxial de silício (Si), de carboneto de silício (SiC), de nitreto de gálio (GaN), de nitreto de alumínio (AlN), de nitreto de gálio-alumínio (AlGaN) de óxido de gálio (Ga2O3) ou de diamante na superfície do "substrato".
 
+*N.B.* *Para materiais constituídos por um "substrato" especificado em 3C005 com pelo menos uma camada epitaxial, ver 3C001 ou 3C006.*
+
 3C006 Materiais não especificados em 3C001, constituídos por um "substrato" especificado em 3C005 com pelo menos uma camada epitaxial de carboneto de silício (SiC), nitreto de gálio (GaN), nitreto de alumínio (AlN), nitreto de gálio-alumínio (AlGaN), óxido de gálio (Ga2O3) ou diamante.
 
-3D001 "*Software*" especialmente concebido para o "desenvolvimento" ou a "produção" de equipamentos especificados em 3A001.b. a 3A002.h. ou 3B.
+3C507 Materiais heteroepitaxiais constituídos por um "substrato" com múltiplas camadas sobrepostas obtidas por crescimento epitaxial de de qualquer dos seguintes elementos:
 
-3D002 "*Software*" especialmente concebido para a "utilização" dos equipamentos especificados em 3B001.a. a 3B001.f., 3B002 ou 3A225.
+a. Silício com uma impureza isotópica inferior a 0,08 % de isótopos de silício que não sejam silício-28 ou silício-30; ou
+
+b. Germânio com uma impureza isotópica inferior a 0,08 % de isótopos de germânio que não sejam germânio-70, germânio-72, germânio-74 ou germânio-76.
+
+3C508 Fluoretos, hidretos ou cloretos, de silício ou de germânio, que contenham qualquer dos seguintes elementos:
+
+a. Silício com uma impureza isotópica inferior a 0,08 % de isótopos de silício que não sejam silício-28 ou silício-30; ou
+
+b. Germânio com uma impureza isotópica inferior a 0,08 % de isótopos de germânio que não sejam germânio-70, germânio-72, germânio-74 ou germânio-76.
+
+3C509 Silício, óxidos de silício, germânio ou óxidos de germânio, que contenham qualquer dos seguintes elementos:
+
+a. Silício com uma impureza isotópica inferior a 0,08 % de isótopos de silício que não sejam silício-28 ou silício-30; ou
+
+b. Germânio com uma impureza isotópica inferior a 0,08 % de isótopos de germânio que não sejam germânio-70, germânio-72, germânio-74 ou germânio-76.
+
+*Nota:* *3C509 inclui "substratos", nódulos, lingotes, bolas e pré-formas.*
+
+3D001 "*Software*" especialmente concebido para o "desenvolvimento" ou a "produção" dos equipamentos especificados em 3A001.b, 3A002.h, 3A501.b.13 ou 3B.
+
+3D002 "*Software*" especialmente concebido para a "utilização" dos equipamentos especificados em 3B001.a. a 3B001.f., 3B002, 3A225, 3B501.a.4., 3B501.f.1., 3B501.k. ou 3B501.n.
 
 3D003 "*Software*" de 'litografia computacional' especialmente concebido para o "desenvolvimento" de padrões em máscaras ou retículas para litografia EUV.
 
@@ -1288,23 +1580,27 @@ b. Especialmente concebidos para a otimização das regras de potência ou de te
 
 *Para efeitos de 3D006:*
 
-*1.* *'Desenho de eletrónica assistido por computador' ('ECAD') é uma categoria de ferramentas de "software" utilizadas para a conceção, a análise, a otimização e a validação do desempenho de circuitos integrados ou placas de circuitos impressos.*
+1. *'Desenho de eletrónica assistido por computador' ('ECAD') é uma categoria de ferramentas de* "software" *utilizadas para a conceção, a análise, a otimização e a validação do desempenho de circuitos integrados ou placas de circuitos impressos.*
 
-*2.* *'Nível de transferência de registo' ('RTL') é uma abstração da conceção que modela um circuito digital síncrono em termos de fluxo de sinais digitais entre os registos do hardware e as operações lógicas realizadas com esses sinais.*
+2. *'Nível de transferência de registo' ('RTL') é uma abstração da conceção que modela um circuito digital síncrono em termos de fluxo de sinais digitais entre os registos do* hardware *e as operações lógicas realizadas com esses sinais.*
 
-*3.* *'Geometrical Database Standard II' ('GDSII') é um formato de ficheiro de base de dados para o intercâmbio de dados de arte final de circuitos integrados ou da respetiva topografia.*
+3. *'Geometrical Database Standard II' ('GDSII') é um formato de ficheiro de base de dados para o intercâmbio de dados de arte final de circuitos integrados ou da respetiva topografia.*
 
 3D101 "*Software*" especialmente concebido ou modificado para a "utilização" de equipamentos especificados em 3A101.b.
 
-3D225 "*Software*" especialmente concebido para melhorar ou libertar o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225.
+3D225 "*Software*" especialmente concebido para melhorar ou desbloquear o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225.
 
-3E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" de equipamentos ou materiais especificados em 3A, 3B ou 3C;
+3D507 "*Software*" concebido para extrair dados 'GDSII' ou dados de configuração normalizada equivalentes e realizar um alinhamento intercamadas a partir de imagens de microscópios eletrónicos de varrimento e gerar dados multicamadas em formato 'GDSII' ou a rede de interligações do circuito.
+
+*Para efeitos de 3D507, 'GDSII' ('sistema de design gráfico II') é um formato de ficheiro de base de dados para o intercâmbio de dados de desenho estrutural de circuitos integrados ou de esquemas de configuração de circuitos integrados.*
+
+3E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" de equipamentos ou materiais especificados em 3A, 3B ou 3C.
 
 *Nota 1:* *3E001 não abrange a "tecnologia" para os equipamentos ou componentes especificados em 3A003.*
 
 *Nota 2:* *3E001 não abrange a "tecnologia" para os circuitos integrados especificados em 3A001.a.3. a 3A001.a.12. com todas as seguintes características:*
 
-a. *Utilização de "tecnologia" igual ou superior a 0,130 μm;* *e*
+a. *Utilização de "tecnologia" igual ou superior a 0,130 μm; e*
 
 b. *Incorporação de estruturas multicamadas com três ou menos camadas de metal.*
 
@@ -1330,7 +1626,7 @@ c. Concebida para efetuar mais de oito resultados de operações de multiplicaç
 
 *Nota 2:* *3E002 não abrange a "tecnologia" de núcleos de microprocessadores com todas as seguintes características:*
 
-a. *Utilização de "tecnologia" igual ou superior a 0,130 μm;* *e*
+a. *Utilização de "tecnologia" igual ou superior a 0,130 μm; e*
 
 b. *Incorporação de estruturas multicamadas com cinco ou menos camadas de metal.*
 
@@ -1342,7 +1638,7 @@ a. Dispositivos microeletrónicos de vácuo;
 
 b. Dispositivos eletrónicos de semicondutores com heteroestrutura como transístores de elevada mobilidade eletrónica (HEMT), transístores heterobipolares (HBT), e dispositivos de poços quânticos ou de super-redes;
 
-*Nota:* *3E003.b. não abrange a "tecnologia" para transístores de elevada mobilidade eletrónica (HEMT) que funcionem a frequências inferiores a 31,8 GHz nem para transístores bipolares de heterojunção (HBT) que funcionem a frequências inferiores a 31,8 GHz.*
+*Nota:* *3E003.b. não abrange a "tecnologia" para HEMT que funcionem a frequências inferiores a 31,8 GHz nem para HBT que funcionem a frequências inferiores a 31,8 GHz.*
 
 c. Dispositivos eletrónicos "supercondutores";
 
@@ -1356,7 +1652,7 @@ g. "Dispositivos eletrónicos a vácuo" que funcionem a frequências iguais ou s
 
 h. Substratos de óxido de gálio para componentes eletrónicos;
 
-3E004 "Tecnologia" "necessária" para o corte, a retificação e o polimento de bolachas de silício de 300 mm de diâmetro, com o objetivo de atingir um valor de planicidade 'SFQR' (*Site Front least-sQuares Range*) menor ou igual a 20 nm em qualquer sítio de 26 mm × 8 mm da superfície frontal da bolacha e um espaço de margem igual ou inferior a 2 mm.
+3E004 "Tecnologia" "necessária" para o corte, a retificação e o polimento de bolachas de silício de 300 mm de diâmetro, com o objetivo de atingir um valor de planicidade 'SFQR' (Site Front least-sQuares Range) menor ou igual a 20 nm em qualquer sítio de 26 mm × 8 mm da superfície frontal da bolacha e um espaço de margem igual ou inferior a 2 mm.
 
 *Para efeitos de 3E004, 'SFQR' é a gama de desvio máximo e de desvio mínimo em relação ao plano de referência da superfície frontal, calculada através do método dos quadrados mínimos com os dados de toda a superfície frontal, incluindo fronteiras internas no interior de um sítio.*
 
@@ -1366,4 +1662,16 @@ h. Substratos de óxido de gálio para componentes eletrónicos;
 
 3E201 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" de equipamentos especificados em 3A001.e.2., 3A001.e.3., 3A001.g., 3A201, 3A225 a 3A234.
 
-3E225 "Tecnologia", sob a forma de códigos ou chaves para melhorar ou libertar o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225.
+3E225 "Tecnologia", sob a forma de códigos ou chaves para melhorar ou desbloquear o desempenho de um modificador ou gerador de frequência para satisfazer as características de 3A225.
+
+3E505 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" ou a "produção" de circuitos integrados ou dispositivos, utilizando estruturas de transístores de efeito de campo com porta em redor do canal (GAAFET).
+
+*Nota 1:* *3E505 inclui as 'receitas de processos'.*
+
+*Nota 2:* *3E505 não se aplica à qualificação ou manutenção de ferramentas.*
+
+*Nota 3: 3E505 não se aplica aos 'pacotes de projeto de processos' ('PDK'), a menos que incluam bibliotecas que executem funções ou tecnologias para os produtos especificados em 3A001 ou 3A501.*
+
+*1.* *Para efeitos de 3E505, uma 'receita de processo' é um conjunto de condições e parâmetros para uma determinada etapa de um processo.*
+
+*2.* *Para efeitos de 3E505, um 'pacote de projeto de processos' ('PDK') é uma ferramenta informática fornecida por um fabricante de semicondutores para assegurar que as práticas e as regras de conceção necessárias são tidas em conta para produzir um tipo específico de circuito integrado num processo específico de semicondutores, de acordo com os condicionalismos tecnológicos e de fabrico (cada processo de fabrico de semicondutores tem o seu próprio 'PDK').*

@@ -12,9 +12,9 @@ a. Rolamentos de esferas e rolamentos de rolos maciços com todas as tolerância
 
 *Para efeitos de 2A001.a.:*
 
-1. *'Caminho de rolamento' é uma peça anular de um rolamento radial que incorpore uma ou mais caixas (ISO 5593:1997).*
+*1.* *'Caminho de rolamento' é uma peça anular de um rolamento radial que incorpore uma ou mais caixas (ISO 5593:1997).*
 
-2. *'Elemento de revolução' é uma esfera ou um cilindro que rola em caixas (ISO 5593:1997).*
+*2.* *'Elemento de revolução' é uma esfera ou um cilindro que rola em caixas (ISO 5593:1997).*
 
 b. Não utilizado;
 
@@ -94,7 +94,7 @@ b. *Eixos de rotação paralelos destinados à montagem de peças separadas;*
 
 c. *Eixos de rotação colineares destinados à manipulação da mesma peça mantendo-a num mandril por extremidades diferentes.*
 
-*3.* *Para efeitos de 2B, a nomenclatura dos eixos deve estar de acordo com a norma internacional ISO 841:2001, Industrial automation systems and integration — Numerical Control of machines — Coordinate system and motion nomenclature.*
+*3.* *Para efeitos de 2B, a nomenclatura dos eixos deve estar de acordo com a norma ISO 841:2001, Industrial automation systems and integration — Numerical Control of machines — Coordinate system and motion nomenclature.*
 
 *4.* *Para efeitos de 2B001 a 2B009, um "fuso basculante" é contado como eixo rotativo.*
 
@@ -104,13 +104,13 @@ a. *Selecionam-se cinco máquinas de um modelo a avaliar;*
 
 b. *Procede-se à medição da repetibilidade do eixo linear (R↑,R↓) de acordo com a norma ISO 230-2:2014 e avalia-se a "repetibilidade do posicionamento unidirecional" de cada eixo de cada uma das cinco máquinas;*
 
-c. *Determina-se o valor médio aritmético dos valores da "repetibilidade do posicionamento unidirecional" de cada eixo de todas as cinco máquinas em conjunto. Estes valores médios aritméticos da "repetibilidade do posicionamento unidirecional" (* *) passam a constituir o valor declarado de cada eixo para o modelo model (* *x,* *y, …);*
+c. *Determina-se o valor médio aritmético dos valores da "repetibilidade do posicionamento unidirecional" de cada eixo de todas as cinco máquinas em conjunto. Estes valores médios aritméticos da "repetibilidade do posicionamento unidirecional" () passam a constituir o valor declarado de cada eixo para o modelo ( x, y, …);*
 
 d. *Dado que a lista da categoria 2 se refere a cada eixo linear, haverá tantos valores da '"repetibilidade do posicionamento unidirecional" declarada' quantos os eixos lineares;*
 
 e. *Se qualquer eixo de um modelo de máquina não especificado em 2B001.a. a 2B001.c. tiver uma '"repetibilidade do posicionamento unidirecional" declarada' igual ou inferior à "repetibilidade do posicionamento unidirecional" especificada de cada modelo de máquina-ferramenta mais 0,7 μm, deverá ser solicitado ao fabricante que reitere o nível de precisão de 18 em 18 meses.*
 
-*6.* *Para efeitos de 2B001.a. a 2B001.c., não deve ser considerada a incerteza de medição para a "repetibilidade do posicionamento unidirecional" de máquinas-ferramentas, como definido na norma internacional ISO 230-2:2014 ou em equivalentes nacionais.*
+*6.* *Para efeitos de 2B001.a. a 2B001.c., não deve ser considerada a incerteza de medição para a "repetibilidade do posicionamento unidirecional" de máquinas-ferramentas, como definido na norma ISO 230-2:2014 ou em equivalentes nacionais.*
 
 *7.* *Para efeitos de 2B001.a. a 2B001.c., a medição dos eixos deve ser efetuada em conformidade com os procedimentos de ensaio que constam do ponto 5.3.2 da norma ISO 230-2:2014. Os ensaios de eixos de comprimento superior a 2 metros devem ser efetuados em segmentos de 2 m. Os eixos com mais de 4 m de comprimento exigem ensaios múltiplos (por exemplo, dois ensaios para os eixos com mais de 4 m e até 8 m de comprimento, três ensaios para os eixos com mais de 8 m e até 12 m de comprimento), sendo que cada ensaio deve incidir em segmentos de 2 m distribuídos a intervalos iguais ao longo do comprimento do eixo. Os segmentos de ensaio espaçam-se de forma equidistante ao longo do comprimento de todo o eixo, devendo qualquer excesso de comprimento ser uniformemente repartido pelo início, o meio e o fim dos segmentos de ensaio. Comunica-se o menor valor da "repetibilidade do posicionamento unidirecional" de todos os segmentos de ensaio.*
 
@@ -128,7 +128,7 @@ b. *Ferramentas ou ferros de corte;*
 
 c. *Sem-fins para extrusoras;*
 
-d. *Peças de joalharia gravadas ou facetadas;* *ou*
+d. *Peças de joalharia gravadas ou facetadas; ou*
 
 e. *Próteses dentárias.*
 
@@ -146,7 +146,7 @@ a. Máquinas-ferramentas para tornear com dois ou mais eixos que possam ser coor
 
 *Nota 1:* *2B001.a. não abrange os tornos especialmente concebidos para produzir lentes de contacto com todas as seguintes características:*
 
-a. *Controlador do torno limitado à utilização de* software *de base oftalmológica para a introdução de dados relativos à programação de peça;* *e*
+a. *Controlador do torno limitado à utilização de* software *oftalmológico para a introdução de dados relativos à programação de peça;* *e*
 
 b. *Sem dispositivo de sucção.*
 
@@ -172,9 +172,15 @@ c. "Repetibilidade do posicionamento unidirecional" igual ou inferior a (melhor 
 
 4. Máquinas de corte de volante com todas as seguintes características:
 
-a. "Excentricidade" e "desalinhamento" do fuso inferiores a (melhores que) 0,0004 mm TIR; e
+a. 'Excentricidade' e 'desalinhamento' do fuso inferiores a (melhores que) 0,0004 mm TIR; e
 
 b. Desvio angular do movimento do carro (desvio de direção, inclinação longitudinal e inclinação transversal) inferior a (melhor que) 2 segundos de arco, TIR, num percurso de 300 mm;
+
+*Para efeitos de 2B001.b.4.a.:*
+
+*1.* *'Excentricidade' — Deslocamento radial do fuso principal numa rotação, medido num plano perpendicular ao eixo do fuso, num ponto da superfície rotativa interior ou exterior a examinar (ISO 230-1:2012).*
+
+*2.* *'Desalinhamento' (Deslocamento axial) — Deslocamento axial do fuso principal numa rotação, medido num plano perpendicular ao prato porta-ferro do fuso, num ponto junto da periferia do prato (ISO 230-1:2012).*
 
 c. Máquinas-ferramentas para retificar, com qualquer das seguintes características:
 
@@ -190,15 +196,15 @@ a. "Repetibilidade do posicionamento unidirecional" igual ou inferior a (melhor 
 
 b. "Repetibilidade do posicionamento unidirecional" igual ou inferior a (melhor que) 1,4 μm, em um ou mais eixos lineares com um curso igual ou superior a 1 m e inferior a 4 m; ou
 
-c. "Repetibilidade do posicionamento unidirecional" igual ou inferior a (melhor que) 6,0 μm, em um ou mais eixos lineares com um curso igual ou superior a 4 m.
+c. "Repetibilidade do posicionamento unidirecional" igual ou inferior a (melhor que) 6,0 μm, em um ou mais eixos lineares com um curso igual ou superior a 4 m;
 
 *Nota:* *2B001.c. não abrange as seguintes retificadoras:*
 
 a. *Retificadoras cilíndricas de exteriores, de interiores ou de exteriores e interiores com todas as seguintes características:*
 
-1. *Estarem limitadas à retificação cilíndrica;* *e*
+1. *Estarem limitadas à retificação cilíndrica; e*
 
-2. *Estarem limitadas a peças com um comprimento ou um diâmetro exterior máximos de 150 mm.*
+2. *Estarem limitadas a peças com um comprimento ou um diâmetro exterior máximos de 150 mm;*
 
 b. *Máquinas especialmente concebidas como retificadoras por coordenadas que não tenham um eixo z ou um eixo w, com uma "repetibilidade do posicionamento unidirecional" inferior a (melhor que) 1,1 μm;*
 
@@ -234,9 +240,9 @@ c. Com quatro ou mais eixos que possam ser coordenados simultaneamente para "con
 
 d. Utilizem qualquer dos processos seguintes:
 
-1. Acabamento magnetorreológico ('MRF');
+1. 'Acabamento magnetorreológico' ('MRF');
 
-2. Acabamento eletrorreológico ('ERF');
+2. 'Acabamento eletrorreológico' ('ERF');
 
 3. 'Acabamento por feixe de partículas energéticas';
 
@@ -246,15 +252,15 @@ d. Utilizem qualquer dos processos seguintes:
 
 *Para efeitos de 2B002:*
 
-1. *Por 'MRF' entende-se um processo de remoção de material que utiliza um fluido magnético abrasivo de viscosidade controlada por um campo magnético.*
+*1.* *Por 'MRF' entende-se um processo de remoção de material que utiliza um fluido magnético abrasivo de viscosidade controlada por um campo magnético.*
 
-2. *Por 'ERF' entende-se um processo de remoção de material que utiliza um fluido abrasivo de viscosidade controlada por um campo elétrico.*
+*2.* *Por 'ERF' entende-se um processo de remoção de material que utiliza um fluido abrasivo de viscosidade controlada por um campo elétrico.*
 
-3. *O 'acabamento por feixe de partículas energéticas' utiliza Plasmas de Átomos Reativos ou feixes de iões para a remoção de material de forma seletiva.*
+*3.* *O 'acabamento por feixe de partículas energéticas' utiliza Plasmas de Átomos Reativos ou feixes de iões para a remoção de material de forma seletiva.*
 
-4. *O 'acabamento com instrumento de membrana deformável' é um processo que utiliza uma membrana pressurizada que se deforma ao contacto com a peça numa área reduzida.*
+*4.* *O 'acabamento com instrumento de membrana deformável' é um processo que utiliza uma membrana pressurizada que se deforma ao contacto com a peça numa área reduzida.*
 
-5. *O 'acabamento por jato de fluido' utiliza uma corrente de fluido para a remoção de material.*
+*5.* *O 'acabamento por jato de fluido' utiliza uma corrente de fluido para a remoção de material.*
 
 2B003 Máquinas-ferramentas com "controlo numérico", especialmente concebidas para talhar, acabar, retificar ou polir engrenagens endurecidas de dentes retos, helicoidais e helicoidais duplas (Rc = 40 ou mais) dotadas de todas as seguintes características:
 
@@ -338,15 +344,15 @@ a. Máquinas de medição por coordenadas (CMM) comandadas por computador ou "co
 
 b. Instrumentos ou sistemas de medição do deslocamento linear, unidades de retroalimentação da posição linear e "conjuntos eletrónicos", como se segue:
 
-*Nota:* *Os interferómetros e os sistemas de medição de codificador ótico com um "laser" apenas são especificados em 2B006.b.3 e 2B206.c.*
+*Nota:* *Os interferómetros e os sistemas de medição de codificador ótico com um* "laser" *apenas são especificados em 2B006.b.3 e 2B206.c.*
 
 1. 'Sistemas de medição sem contacto', com 'resolução' igual ou inferior a (melhor que) 0,2 μm no intervalo 0 a 0,2 mm da 'gama de medição';
 
 *Para efeitos de 2B006.b.1.:*
 
-1. *Os 'sistemas de medição sem contacto' são concebidos para medir a distância entre a sonda e o objeto medido ao longo de um único vetor quando a sonda ou o objeto medido estão em movimento.*
+*1.* *Os 'sistemas de medição sem contacto' são concebidos para medir a distância entre a sonda e o objeto medido ao longo de um único vetor quando a sonda ou o objeto medido estão em movimento.*
 
-2. *'Gama de medição', a distância entre a distância mínima e máxima de trabalho.*
+*2.* *'Gama de medição', a distância entre a distância mínima e máxima de trabalho.*
 
 2. Unidades de retroalimentação da posição linear especialmente concebidas para máquinas-ferramentas e com uma "precisão" total inferior a (melhor que) [800 + (600 × L/1 000 )] nm (L é a distância efetiva em mm);
 
@@ -356,15 +362,15 @@ a. Um "*laser*";
 
 b. Uma 'resolução' igual ou inferior a (melhor que) 0,200 nm na escala completa; e
 
-c. Capazes de atingir uma "incerteza de medição" igual ou inferior a (melhor que) (1,6 + L/2 000 ) nm (L é a distância medida em mm) em qualquer ponto dentro do intervalo de medição, quando compensada pelo índice de refração do ar e medida durante um período de 30 segundos à temperatura de 20 ±0,01 °C; ou
+c. Capazes de atingir uma "incerteza de medição" igual ou inferior a (melhor que) (1,6 + L/2 000 ) nm (L é a distância medida em mm) em qualquer ponto dentro do intervalo de medição, quando compensada pelo índice de refração do ar e medida durante um período de 30 segundos à temperatura de 20 ±0,01 °C;
 
 4. "Conjuntos eletrónicos" especialmente concebidos para disporem de uma capacidade de retroalimentação em sistemas especificados em 2B006.b.3.;
 
-*Para efeitos de 2B006.b., por ‘resolução’ entende-se o menor incremento de um dispositivo de medição; em instrumentos digitais é o bit menos significativo.*
+*Para efeitos de 2B006.b., por 'resolução' entende-se o menor incremento de um dispositivo de medição; em instrumentos digitais é o bit menos significativo.*
 
 c. Unidades de retroalimentação da posição angular especialmente concebidas para máquinas-ferramentas ou instrumentos de medição de deslocamentos angulares, com uma "precisão" da posição angular igual ou inferior a (melhor que) 0,9 segundos de arco;
 
-*Nota:* *2B006.c. não abrange os instrumentos óticos, por exemplo, autocolimadores, que utilizem luz colimada (por exemplo, luz "laser") para detetar deslocamentos angulares de espelhos.*
+*Nota:* *2B006.c. não abrange os instrumentos óticos, por exemplo, autocolimadores, que utilizem luz colimada (por exemplo, luz* "laser") *para detetar deslocamentos angulares de espelhos.*
 
 d. Equipamentos para a medição de rugosidade (incluindo defeitos superficiais) através da dispersão ótica, com sensibilidades iguais ou inferiores a (melhores que) 0,5 nm.
 
@@ -516,23 +522,23 @@ b. "Precisão" de posicionamento igual ou inferior a (melhor que) 5 arc/s.
 
 2B201 Máquinas-ferramentas ou qualquer combinação das mesmas diferentes das especificadas em 2B001 para remoção ou corte de metais ou de materiais cerâmicos ou "compósitos" que, de acordo com as especificações técnicas do fabricante, possam ser equipadas com dispositivos eletrónicos para "controlo de contorno" simultâneo em dois ou mais eixos:
 
-*Os níveis de precisão de posicionamento declarada derivados de medições efetuadas de acordo com a norma ISO 230-2:1988* ([^10^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#E0010)) *ou com equivalentes nacionais podem ser utilizados para cada modelo de máquina-ferramenta, se disponibilizados às autoridades nacionais e por elas aceites, em alternativa aos ensaios individuais. Determinação da precisão de posicionamento declarada:*
+*Os níveis de precisão de posicionamento declarada derivados de medições efetuadas de acordo com a norma ISO 230-2:1988* ([^10^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#E0010)) *ou com equivalentes nacionais podem ser utilizados para cada modelo de máquina-ferramenta, se disponibilizados às autoridades nacionais e por elas aceites, em alternativa aos ensaios individuais. Determinação da precisão de posicionamento declarada:*
 
 a. *Selecionam-se cinco máquinas de um modelo a avaliar;*
 
-b. *Procede-se à medição da precisão do eixo linear de acordo com a norma ISO 230-2:1988^7^;*
+b. *Procede-se à medição da precisão do eixo linear de acordo com a norma ISO 230-2:1988^6^;*
 
-c. *Determinam-se os valores de precisão (A) de cada eixo de cada máquina. O método para calcular o valor da precisão é descrito na norma ISO 230-2:1988^7^;*
+c. *Determinam-se os valores de precisão (A) de cada eixo de cada máquina. O método para calcular o valor da precisão é descrito na norma ISO 230-2:1988^6^*
 
 d. *Determinar o valor da precisão média de cada eixo. Este valor médio passa a ser o valor declarado de precisão de posicionamento de cada eixo do modelo (Âx Ây. etc.);*
 
 e. *Dado que 2B201 se refere a cada eixo linear, haverá tantos valores declarados de precisão de posicionamento quantos os eixos lineares;*
 
-f. *Se qualquer eixo de uma máquina-ferramenta não especificada em 2B201.a., 2B201.b. ou 2B201.c. tiver uma precisão de posicionamento declarada de 6 μm ou melhor (menor) para as retificadoras e de 8 μm, ou melhor (menor), para as fresadoras e os tornos, em ambos casos em conformidade com a norma ISO 230-2:1988^7^, deverá ser solicitado ao fabricante que reitere o nível de precisão de dezoito em dezoito meses.*
+f. *Se qualquer eixo de uma máquina-ferramenta não especificada em 2B201.a., 2B201.b. ou 2B201.c. tiver uma precisão de posicionamento declarada de 6 μm ou melhor (menor) para as retificadoras e de 8 μm, ou melhor (menor), para as fresadoras e os tornos, em ambos casos em conformidade com a norma ISO 230-2:1988^6^, deverá ser solicitado ao fabricante que reitere o nível de precisão de dezoito em dezoito meses.*
 
 a. Máquinas-ferramentas para fresar, com qualquer das seguintes características:
 
-1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 6 μm de acordo com a norma ISO 230-2:1988^7^ ou com equivalentes nacionais;
+1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 6 μm de acordo com a norma ISO 230-2:1988^6^ ou com equivalentes nacionais;
 
 2. Dois ou mais eixos de rotação de contorno; ou
 
@@ -540,13 +546,13 @@ a. Máquinas-ferramentas para fresar, com qualquer das seguintes característica
 
 *Nota*: *2B201.a. não abrange as fresadoras com as seguintes características:*
 
-a. *Curso no eixo X superior a 2 m;* *e*
+a. *Curso no eixo X superior a 2 m; e*
 
 b. *Precisão de posicionamento global no eixo x superior a (pior que) 30 μm.*
 
 b. Máquinas-ferramentas para retificar, com qualquer das seguintes características:
 
-1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 4 μm de acordo com a norma ISO 230-2:1988^7^ ou com equivalentes nacionais;
+1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 4 μm de acordo com a norma ISO 230-2:1988^6^ ou com equivalentes nacionais;
 
 2. Dois ou mais eixos de rotação de contorno; ou
 
@@ -556,13 +562,13 @@ b. Máquinas-ferramentas para retificar, com qualquer das seguintes característ
 
 a. *Retificadoras cilíndricas de exteriores, de interiores ou de exteriores e interiores, com todas as seguintes características:*
 
-1. *Estarem limitadas a peças com um comprimento ou um diâmetro exterior máximos de 150 mm;* *e*
+1. *Estarem limitadas a peças com um comprimento ou um diâmetro exterior máximos de 150 mm; e*
 
 2. *Eixos limitados a x, z e c;*
 
-b. *Retificadoras por coordenadas sem eixos z ou w, com uma precisão de posicionamento global inferior a (melhor que) 4 μm, de acordo com a norma ISO 230-2:1988^7^ ou com equivalentes nacionais.*
+b. *Retificadoras por coordenadas sem eixos z ou w, com uma precisão de posicionamento global inferior a (melhor que) 4 μm, de acordo com a norma ISO 230-2:1988^6^ ou com equivalentes nacionais.*
 
-c. Máquinas-ferramentas para tornear, que tenham uma precisão de posicionamento com "todas as compensações disponíveis" inferiores a (melhores que) 6 μm de acordo com a norma ISO 230-2:1988^7^ ao longo de qualquer eixo linear (posicionamento global), para máquinas com capacidade para produzir diâmetros superiores a 35 mm;
+c. Máquinas-ferramentas para tornear, que tenham uma precisão de posicionamento com "todas as compensações disponíveis" inferiores a (melhores que) 6 μm de acordo com a norma ISO 230-2:1988^6^ ao longo de qualquer eixo linear (posicionamento global), para máquinas com capacidade para produzir diâmetros superiores a 35 mm;
 
 *Nota*: *2B201.c. não abrange tornos para barras (Swissturn) limitados ao torneamento exclusivo de barras de alimentação automática, se o diâmetro das barras não exceder 42 mm e não houver a possibilidade de montar dispositivos de fixação. Os tornos podem ter a possibilidade de furar e fresar peças de diâmetro inferior a 42 mm.*
 
@@ -596,7 +602,7 @@ b. Matrizes, moldes e comandos especialmente concebidos para as "prensas isostá
 
 a. Máquinas de medição por coordenadas (CMM) comandadas por computador ou com controlo numérico com uma das seguintes características:
 
-1. Com apenas dois eixos e um erro máximo admissível para a medição do comprimento em qualquer eixo (unidimensional), identificado como qualquer combinação de E0x,MPE, E0y,MPE, ou E0z,MPE igual ou inferior a (melhor que) (1,25 + /1 000 ) μm (L é o comprimento medido, em mm) em qualquer ponto dentro da gama de funcionamento da máquina (ou seja, dentro do comprimento do eixo), de acordo com a norma ISO 10360-2:2009; ou
+1. Com apenas dois eixos e um erro máximo admissível para a medição do comprimento em qualquer eixo (unidimensional), identificado como qualquer combinação de E0x,MPE, E0y,MPE, ou E0z,MPE igual ou inferior a (melhor que) (1,25 + L/1 000 ) μm (L é o comprimento medido, em mm) em qualquer ponto dentro da gama de funcionamento da máquina (ou seja, dentro do comprimento do eixo), de acordo com a norma ISO 10360-2:2009; ou
 
 2. Três ou mais eixos e com um erro máximo admissível tridimensional (volumétrico) para a medição do comprimento (E0,MPE), igual ou inferior a (melhor que) (1,7 + L/800) μm, (L é o comprimento medido, em mm) em qualquer ponto, dentro da gama de funcionamento da máquina (ou seja, dentro do comprimento do eixo), de acordo com a norma ISO 10360-2:2009;
 
@@ -618,11 +624,11 @@ c. Sistemas de medição de 'deslocamentos lineares' com todas as seguintes cara
 
 a. Uma 'resolução' igual a 0,1 μm ou melhor na totalidade da escala; e
 
-*Para efeitos de 2B206.c.2.a., por ‘resolução’ entende-se o menor incremento de um dispositivo de medição; em instrumentos digitais é o bit menos significativo.*
+*Para efeitos de 2B206.c.2.a., por 'resolução' entende-se o menor incremento de um dispositivo de medição; em instrumentos digitais é o bit menos significativo.*
 
 b. Uma "incerteza de medição", igual ou melhor que (inferior a) (0,2 + L/2 000 ) μm (L é a distância medida em mm).
 
-*Nota:* *2B206.c. não abrange os sistemas de medição com interferómetro, sem retroalimentação em circuito aberto ou fechado, com um laser para medir os erros de deslocação do carro da máquina-ferramenta, máquinas de controlo dimensional ou equipamento semelhante.*
+*Nota:* *2B206.c. não abrange os sistemas de medição com interferómetro, sem retroalimentação em circuito aberto ou fechado, com um* laser *para medir os erros de deslocação do carro da máquina-ferramenta, máquinas de controlo dimensional ou equipamento semelhante.*
 
 d. Sistemas de transformadores diferenciais de variável linear (LVDT) com ambas as seguintes características:
 
@@ -746,7 +752,7 @@ c. Mandris e matrizes para a enformação de foles utilizados no fabrico de fole
 
 2. *Comprimento igual ou superior a 12,7 mm;*
 
-3. *Profundidade da espira única superior a 2 mm;* *e*
+3. *Profundidade da espira única superior a 2 mm; e*
 
 4. *Fabricados em ligas de alumínio de alta resistência, de aço maraging ou de "materiais fibrosos ou filamentosos" de alta resistência.*
 
@@ -954,7 +960,7 @@ f. *Titânio ou ligas de titânio;*
 
 g. *Zircónio ou ligas de zircónio;*
 
-h. *Nióbio (colômbio) ou ligas de nióbio;* *ou*
+h. *Nióbio (colômbio) ou ligas de nióbio; ou*
 
 i. *Materiais cerâmicos, como se segue:*
 
@@ -1032,7 +1038,7 @@ k. Conjuntos de reparação prefabricados com superfícies metálicas que entram
 
 *1.* *O 'carbono-grafite' é um composto de carbono amorfo e grafite cujo teor de grafite é igual ou superior a 8 %, em massa.*
 
-*2.* *Para os materiais enumerados nas entradas supra, entende-se que o termo 'liga', quando não acompanhado de uma concentração elementar específica, designa as ligas em que o metal identificado está presente numa percentagem, em massa, mais elevada do que qualquer outro elemento.*
+*2.* *Para os materiais enumerados nas entradas* supra*, entende-se que o termo 'liga', quando não acompanhado de uma concentração elementar específica, designa as ligas em que o metal identificado está presente numa percentagem, em massa, mais elevada do que qualquer outro elemento.*
 
 2B351 Monitores e sistemas de monitorização de gases tóxicos e respetivos detetores específicos, não especificados em 1A004, como se segue; bem como detetores, sensores e recargas substituíveis para esses sistemas, com as seguintes características:
 
@@ -1074,17 +1080,19 @@ c. Unidades de controlo de processos capazes de monitorizar e controlar simultan
 
 *2.* *Para efeitos de 2B352.b., os dispositivos de suporte de câmara de cultura incluem câmaras de cultura de utilização única com paredes rígidas.*
 
-c. Separadores centrífugos capazes de separação contínua sem propagação de aerossóis, com todas as seguintes características:
+c. Separadores centrífugos capazes de separação contínua, sem propagação de aerossóis, com um caudal superior a 100 litros por hora, como se segue:
 
-1. Caudal superior a 100 litros por hora;
+1. Separadores centrífugos com todas as seguintes características:
 
-2. Componentes de titânio ou de aço inoxidável polido;
+a. Uma ou mais juntas de vedação na zona de contenção do vapor;
 
-3. Uma ou mais juntas de vedação na zona de contenção do vapor; e
+b. Componentes de titânio ou de aço inoxidável polido;
 
-4. Em que possa ser efetuada a esterilização *in situ* a vapor com o centrifugador fechado;
+c. Em que possa ser efetuada a esterilização *in situ* a vapor com o centrifugador fechado;
 
-*Os separadores centrífugos incluem os decantadores.*
+2. Separadores centrífugos de uso único, em que todos os componentes que entram em contacto direto com as substâncias processadas são descartáveis ou de uso único.
+
+*Os separadores centrífugos e os separadores centrífugos de uso único incluem os decantadores.*
 
 d. Equipamentos de filtragem em contracorrente (corrente tangencial) e respetivos componentes, como se segue:
 
@@ -1098,7 +1106,7 @@ b. Com qualquer das seguintes características:
 
 2. Utilização de componentes de filtragem descartáveis ou de utilização única.
 
-*Em 2B352.d.1.b., por “esterilização” entende-se a eliminação de todos os micróbios viáveis do equipamento mediante a utilização de agentes físicos (por exemplo, vapor) ou químicos. “Desinfeção” significa um processo para reduzir o número de microrganismos, mas normalmente não os esporos bacterianos, através da utilização de agentes químicos, sem necessariamente matar ou eliminar todos os organismos.*
+*Em 2B352.d.1.b., por "esterilização" entende-se a eliminação de todos os micróbios viáveis do equipamento mediante a utilização de agentes físicos (por exemplo, vapor) ou químicos. "Desinfeção" significa um processo para reduzir o número de microrganismos, mas normalmente não os esporos bacterianos, através da utilização de agentes químicos, sem necessariamente matar ou eliminar todos os organismos.*
 
 *Nota:* *2B352.d. não abrange o equipamento de osmose inversa e de hemodiálise, especificado pelo fabricante.*
 
@@ -1148,23 +1156,65 @@ h. Equipamento de secagem por pulverização concebido para secar toxinas ou "mi
 
 i. Assembladores e sintetizadores do ácido nucleico, total ou parcialmente automatizados, concebidos para gerar ácidos nucleicos contínuos com um comprimento superior a 1,5 quilobases, com taxas de erro inferiores a 5 % numa única passagem.
 
+j. Sintetizadores de péptidos parcial ou totalmente automatizados e capazes de gerar péptidos numa 'escala de síntese do sistema' igual ou superior a 1 mmol.
+
+*'Escala de síntese do sistema' representa a quantidade máxima de péptido (mmol) que pode ser produzida pelo instrumento utilizando os maiores vasos de reação compatíveis (L). Para múltiplos péptidos produzidos em paralelo, trata-se da soma dos maiores vasos de reação compatíveis (L).*
+
+*N.B.* *Para vasos de reação química ou reatores, ver 2B350.a.*
+
+2B510 Equipamento de fabrico aditivo, concebido para produzir componentes metálicos ou de ligas metálicas, com todas as seguintes características, e componentes especialmente concebidos para os mesmos:
+
+a. Com pelo menos uma das seguintes fontes de consolidação:
+
+1. "*Laser*";
+
+2. Feixes de eletrões; ou
+
+3. Arco elétrico;
+
+b. Com uma atmosfera do processo controlada com qualquer das seguintes características:
+
+1. Gás inerte; ou
+
+2. Vácuo (igual ou inferior a 100 Pa);
+
+c. Com qualquer dos seguintes equipamentos de 'monitorização durante o processo' em 'configuração coaxial' ou 'configuração paraxial':
+
+1. Câmara de imagem com pico de resposta na gama de comprimentos de onda superiores a 380 nm, mas não superiores a 14 000 nm;
+
+2. Pirómetro projetado para medir temperaturas superiores a 1 273,15 K (1 000 °C); ou
+
+3. Radiómetro ou espetrómetro com pico de resposta na gama de comprimentos de onda superiores a 380 nm, mas não superiores a 3 000 nm; e
+
+d. Sistema de controlo de circuito fechado concebido para modificar os parâmetros da fonte de consolidação, da trajetória de fabrico ou a configuração do equipamento durante o ciclo de fabrico em resposta a reações do equipamento de 'monitorização durante o processo' especificado em 2B510.c.
+
+*Para efeitos de 2B510:*
+
+*1.* *A 'monitorização durante o processo', também conhecida como monitorização* in situ*, diz respeito à observação e medição do processo de fabrico aditivo, incluindo das emissões eletromagnéticas ou térmicas provenientes do banho de fusão.*
+
+*2.* *A 'configuração coaxial', também conhecida como configuração axial ou em linha, diz respeito a um ou mais sensores montados numa trajetória ótica partilhada pela fonte de consolidação "laser".*
+
+*3.* *A 'configuração paraxial' refere-se a um ou mais sensores fisicamente montados ou integrados na fonte de consolidação "laser", de feixe de eletrões ou de arco elétrico.*
+
+*4.* *Tanto para a 'configuração coaxial' como para a 'configuração paraxial', o campo de visão do(s) sensor(es) é fixado ao quadro de referência móvel da fonte de consolidação e move-se nas mesmas trajetórias de varrimento da fonte de consolidação durante o processo de fabrico.*
+
 Nada.
 
 2D001 "*Software*", exceto o especificado em 2D002, como se segue:
 
-a. "*Software*" especialmente concebido ou modificado para o "desenvolvimento" ou a "produção" dos equipamentos especificados em 2A001 ou em 2B001 a 2B009
+a. "*Software*" especialmente concebido ou modificado para o "desenvolvimento" ou a "produção" dos equipamentos especificados em 2A001, 2B001 a 2B009 ou 2B510.
 
 b. "*Software*" especialmente concebido ou modificado para a "utilização" dos equipamentos especificados em 2A001.c., 2B001 ou 2B003 a 2B009.
 
-*Nota:* *2D001 não abrange o "software" de programação de partes que gera códigos de "controlo numérico" para maquinagem de diversas partes.*
+*Nota:* *2D001 não abrange o* "software" *de programação de partes que gera códigos de "controlo numérico" para maquinagem de diversas partes.*
 
 2D002 "*Software*" para dispositivos eletrónicos, mesmo quando residentes no próprio dispositivo ou sistema eletrónico, que permita que esses dispositivos ou sistemas funcionem como unidades de "controlo numérico", capazes de fazer a coordenação simultânea de mais de quatro eixos para "controlo de contorno".
 
-*Nota 1:* *2D002 não abrange o "software" especialmente concebido ou modificado para operar produtos não especificados na categoria 2.*
+*Nota 1:* *2D002 não abrange o* "software" *especialmente concebido ou modificado para operar produtos não especificados na categoria 2.*
 
-*Nota 2:* *2D002 não abrange o "software" para os produtos especificados em 2B002. Ver 2D001 e 2D003 para "software" destinado a produtos especificados em 2B002.*
+*Nota 2:* *2D002 não abrange o* "software" *para os produtos especificados em 2B002. Relativamente ao* "software" *para os produtos especificados em 2B002, ver 2D001 e 2D003.*
 
-*Nota 3:* *2D002 não abrange o "software" que é exportado com, e o mínimo necessário para a operação de, produtos não especificados na categoria 2.*
+*Nota 3:* *2D002 não abrange o* "software" *que é exportado com, e o mínimo necessário para a operação de, produtos não especificados na categoria 2.*
 
 2D003 "*Software*" concebido ou modificado para a operação dos equipamentos especificados em 2B002, que converte as funções de conceção ótica, medições de peças e de remoção de material em comandos de "controlo numérico" para alcançar a forma desejada da peça.
 
@@ -1176,7 +1226,7 @@ b. "*Software*" especialmente concebido ou modificado para a "utilização" dos 
 
 2D202 "*Software*" especialmente concebido ou modificado para o "desenvolvimento", a "produção" ou a "utilização" dos equipamentos especificados em 2B201.
 
-*Nota:* *2D202 não abrange o "software" de programação de peças que gera códigos de "controlo numérico", mas não permite a utilização direta de equipamentos para maquinagem de diversas peças.*
+*Nota:* *2D202 não abrange o* "software" *de programação de peças que gera códigos de "controlo numérico", mas não permite a utilização direta de equipamentos para maquinagem de diversas peças.*
 
 2D351 "*Software*", exceto o especificado em 1D003, especialmente concebido para a "utilização" do equipamento especificado em 2B351.
 
@@ -1184,7 +1234,7 @@ b. "*Software*" especialmente concebido ou modificado para a "utilização" dos 
 
 2E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" do equipamento ou do "*software*" especificados em 2A, 2B ou 2D.
 
-*Nota:* *2E001 inclui "tecnologia" para a integração de sistemas de sonda em máquinas de medição por coordenadas especificadas em 2B006.a.*
+*Nota:* *2E001 inclui "tecnologia" para a integração de sistemas de sonda em máquinas de medição por coordenadas (CMM) especificadas em 2B006.a.*
 
 2E002 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "produção" dos equipamentos especificados em 2A ou 2B.
 
@@ -1226,7 +1276,17 @@ f. "Tecnologia" para a aplicação de revestimentos inorgânicos por cobertura o
 
 2E301 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 2B350 a 2B352.
 
-| 1. Processo de revestimento (1) [(^*1^)](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#E0011) | 2. Substrato | 3. Revestimento resultante |
+2E503 "Tecnologia", como se segue:
+
+g. "Tecnologia", não especificada noutro local, para o "desenvolvimento" ou a "produção" de 'sistemas de revestimento' com todas as seguintes características:
+
+1. Concebida para proteger contra a corrosão os materiais "compósitos" da "matriz" cerâmica especificados em 1C007; e
+
+2. Concebida para funcionar a temperaturas superiores a 1 373,15 K (1 100 °C).
+
+*Para efeitos de 2E503g, os 'sistemas de revestimento' consistem em uma ou mais camadas (por exemplo, camada de ligação, intercamada, camada de acabamento) de material depositado no substrato.*
+
+| 1. Processo de revestimento [(^1^)](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#E0011) | 2. Substrato | 3. Revestimento resultante |
 | --- | --- | --- |
 | A. Deposição química em fase vapor (CVD) | "Superligas" | Aluminetos para tubulações internas |
 |  | Materiais cerâmicos (19) e vidros de pequena dilatação (14) | Silicietos Carbonetos Camadas dielétricas (15) Diamante Carbono diamante (17) |
@@ -1261,13 +1321,13 @@ f. "Tecnologia" para a aplicação de revestimentos inorgânicos por cobertura o
 |  | Polímeros (11) e materiais "compósitos" de "matriz" orgânica | Boretos Carbonetos Nitretos Carbono diamante (17) |
 | C. Cementação em caixa (ver A acima para a cementação fora de caixa) (10) | Materiais "compósitos" carbono-carbono, cerâmicos e de "matriz" metálica | Silicietos Carbonetos Misturas destes (4) |
 |  | Ligas de titânio (13) | Silicietos Aluminetos Aluminetos ligados (2) |
-|  | Metais e ligas refratários (8) | Silicietos Óxidos |
+|  | 'Metais e ligas refratários' (8) | Silicietos Óxidos |
 | D. Pulverização por plasma | "Superligas" | MCrAlX (5) Zircónia modificada (12) Misturas destes (4) Níquel-grafite que possa ser submetido a abrasão Materiais que contenham Ni-Cr-Al e possam ser submetidos a abrasão Al-Si-poliéster que possa ser submetido a abrasão Aluminetos ligados (2) |
 |  | Ligas de alumínio (6) | MCrAlX (5) Zircónia modificada (12) Silicietos Misturas destes (4) |
-|  | Metais e ligas refratários (8) | Aluminetos Silicietos Carbonetos |
+|  | 'Metais e ligas refratários' (8) | Aluminetos Silicietos Carbonetos |
 |  | Aço resistente à corrosão (7) | MCrAlX (5) Zircónia modificada (12) Misturas destes (4) |
 |  | Ligas de titânio (13) | Carbonetos Aluminetos Silicietos Aluminetos ligados (2) Níquel-grafite que possa ser submetido a abrasão Materiais que contenham Ni-Cr-Al e possam ser submetidos a abrasão Al-Si-poliéster que possa ser submetido a abrasão |
-| E. Deposição de mistura pastosa líquida | Metais e ligas refratários (8) | Silicietos fundidos Aluminetos fundidos exceto no que se refere a elementos de aquecimento por resistência elétrica |
+| E. Deposição de mistura pastosa líquida | 'Metais e ligas refratários' (8) | Silicietos fundidos Aluminetos fundidos exceto no que se refere a elementos de aquecimento por resistência elétrica |
 |  | Materiais "compósitos" carbono-carbono, cerâmicos e de "matriz" metálica | Silicietos Carbonetos Misturas destes (4) |
 | F. Deposição por pulverização catódica | "Superligas" | Silicietos ligados Aluminetos ligados (2) Aluminetos modificados por metais nobres (3) MCrAlX (5) Zircónia modificada (12) Platina Misturas destes (4) |
 |  | Materiais cerâmicos e vidros de pequena dilatação (14) | Silicietos Platina Misturas destes (4) Camadas dielétricas (15) Carbono diamante (17) |
@@ -1277,12 +1337,12 @@ f. "Tecnologia" para a aplicação de revestimentos inorgânicos por cobertura o
 |  | Molibdénio e ligas de molibdénio | Camadas dielétricas (15) |
 |  | Berílio e ligas de berílio | Boretos Camadas dielétricas (15) Berílio |
 |  | Materiais para janelas de sensores (9) | Camadas dielétricas (15) Carbono diamante (17) |
-|  | Metais e ligas refratários (8) | Aluminetos Silicietos Óxidos Carbonetos |
+|  | 'Metais e ligas refratários' (8) | Aluminetos Silicietos Óxidos Carbonetos |
 | G. Implantação iónica | Aços para rolamentos para altas temperaturas | Incorporação de crómio, tântalo ou nióbio (colômbio) |
 |  | Ligas de titânio (13) | Boretos Nitretos |
 |  | Berílio e ligas de berílio | Boretos |
 |  | Carboneto de tungsténio cementado (16) | Carbonetos Nitretos |
-| (^*1^) Os números entre parênteses referem-se às notas que se seguem ao quadro. |  |  |
+| (^1^) Os números entre parênteses referem-se às notas que se seguem ao quadro. |  |  |
 
 1. O termo 'processo de revestimento' abrange tanto o revestimento original como a reparação ou a renovação do revestimento.
 
@@ -1316,7 +1376,7 @@ c. Revestimentos de NiCrAlY com 21 % a 23 %, em massa, de crómio, 10 % a 12 %, 
 
 13. As 'ligas de titânio' abrangem apenas as ligas utilizadas na indústria aeroespacial com uma tensão de rotura à tração igual ou superior a 900 MPa, medida a 293 K (20 °C).
 
-14. Os 'vidros de pequena dilatação' abrangem os vidros com coeficiente de dilatação térmica igual ou inferior a 1 × 10-^7^ K-^1^, medido a 293 K (20 °C).
+14. Os 'vidros de pequena dilatação' abrangem os vidros com coeficiente de dilatação térmica igual ou inferior a 1 × 10-^-7^ K^-1^, medido a 293 K (20 °C).
 
 15. As 'camadas dielétricas' são revestimentos constituídos por várias camadas de materiais isolantes, utilizando-se as propriedades de interferência de um conjunto de materiais com índices de refração distintos para refletir, transmitir ou absorver diferentes bandas de comprimento de onda. As camadas dielétricas dizem respeito a mais de quatro camadas dielétricas ou camadas "compósitas" dielétricas/metálicas.
 
@@ -1344,7 +1404,7 @@ b. A deposição em fase vapor por processo físico com vaporização térmica (
 
 2. A deposição em fase vapor por processo físico com aquecimento por resistência assistida por feixes de iões, na qual se utilizam fontes de aquecimento por resistência elétrica em associação com o impacto de feixes de iões de forma a produzir um fluxo controlado e uniforme do material vaporizado que irá constituir o revestimento;
 
-3. A vaporização por "*laser*", na qual se utilizam feixes "laser" contínuos ou pulsados para vaporizar o material que constitui o revestimento;
+3. A vaporização por "*laser*", na qual se utilizam feixes "*laser*" contínuos ou pulsados para vaporizar o material que constitui o revestimento;
 
 4. A deposição por arco catódico, na qual se utiliza um cátodo consumível do material que irá constituir o revestimento e se produz uma descarga de arco na superfície, por contacto momentâneo de um disparador ligado à terra. A movimentação controlada do arco desgasta a superfície do cátodo, criando um plasma fortemente ionizado. O ânodo poderá ser um cone, fixado na periferia do cátodo com um isolador, ou a própria câmara. A polarização do substrato permite efetuar a deposição em zonas fora da linha de visão;
 

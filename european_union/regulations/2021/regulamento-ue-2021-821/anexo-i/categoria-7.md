@@ -2,6 +2,8 @@
 
 *N.B.* *Em relação aos pilotos automáticos para veículos submersíveis, ver categoria 8.*
 
+*Para os radares, ver categoria 6.*
+
 7A001 Acelerómetros, como se segue, e componentes especialmente concebidos para os mesmos:
 
 *N.B.* *VER TAMBÉM 7A101.*
@@ -60,7 +62,9 @@ b. Especificados para funcionar a níveis de aceleração linear superiores a 10
 
 *Nota:* *7A003 não é aplicável a 'equipamentos ou sistemas de medição inercial' aprovados para utilização em "aeronaves civis" pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou Estados participantes no acordo de Wassenaar.*
 
-*1.* *Para efeitos de 7A003, os 'equipamentos ou sistemas de medição inercial' incorporam acelerómetros ou giroscópios para medir alterações na velocidade e orientação a fim de determinar ou manter o rumo ou a posição que não precisam de uma referência externa uma vez alinhados. Os 'equipamentos ou sistemas de medição inercial' incluem:*
+*Para efeitos de 7A003:*
+
+*1.* *Os 'equipamentos ou sistemas de medição inercial' incorporam acelerómetros ou giroscópios para medir alterações na velocidade e orientação a fim de determinar ou manter o rumo ou a posição sem necessidade de referência externa uma vez alinhados. Os 'equipamentos ou sistemas de medição inercial' incluem:*
 
 — *Sistemas de referência de atitude e de rumo (AHRS);*
 
@@ -74,7 +78,7 @@ b. Especificados para funcionar a níveis de aceleração linear superiores a 10
 
 — *Unidades de referência inerciais (IRS).*
 
-*2.* *Para efeitos de 7A003, as 'referências de ajuda ao posicionamento' indicam a posição de forma independente e incluem:*
+*2.* *As 'referências de ajuda ao posicionamento' indicam a posição de forma independente e incluem:*
 
 a. *"Sistema de navegação por satélite";*
 
@@ -152,7 +156,7 @@ b. Que utilizem modulação por deslocamento de fase.
 
 *N.B.* *Ver 6A001.a. para sistemas acústicos, e 6A001.b. para equipamentos de registo com sonar de correlação da velocidade e de velocidade de Doppler.*
 
-*Ver 8A002 para outros sistemas marítimos.*
+*Para outros sistemas de engenharia naval, ver 8A002.*
 
 7A101 Acelerómetros lineares, exceto os especificados em 7A001, concebidos para serem utilizados em sistemas de navegação inercial ou em sistemas de orientação de todos os tipos, utilizáveis em 'mísseis', com todas as seguintes características e componentes especialmente concebidos para os mesmos:
 
@@ -208,9 +212,9 @@ c. 'Sistemas de navegação integrados' concebidos ou modificados para 'mísseis
 
 a. *Um dispositivo de medição inercial (por exemplo, um sistema de referência para atitude e rumo, uma unidade de referência inercial ou um sistema de navegação inercial);*
 
-b. *Um ou mais sensores externos para atualizar a posição e/ou a velocidade, periódica ou continuamente, ao longo do voo (por exemplo, um recetor de navegação por satélite, um altímetro de radar e/ou um radar Doppler);* *e*
+b. *Um ou mais sensores externos para atualizar a posição e/ou a velocidade, periódica ou continuamente, ao longo do voo (por exemplo, um recetor de navegação por satélite, um altímetro de radar e/ou um radar Doppler); e*
 
-c. *Hardware e software de integração;*
+c. Hardware *e* software *de integração;*
 
 *2.* *Em 7A103.c., 'CEP' (erro circular provável ou círculo de igual probabilidade) é a medida de precisão, definida como o raio do círculo no interior do qual existe uma probabilidade de 50 % de um ponto estar situado.*
 
@@ -274,13 +278,7 @@ c. Servoválvulas de controlo de voo concebidas ou modificadas para os sistemas 
 
 7B001 Equipamentos de ensaio, calibragem ou alinhamento, especialmente concebidos para os equipamentos especificados em 7A.
 
-*Nota:* *7B001 não abrange os equipamentos de ensaio, calibragem ou alinhamento destinados à 'manutenção de nível I' ou à 'manutenção de nível II'.*
-
-*Para efeitos de 7B001:*
-
-1. *'* *Manutenção de nível I* *'*
-
-2. *'* *Manutenção de nível II* *'*
+*Nota:* *7B001 não abrange os equipamentos de ensaio, calibragem ou alinhamento destinados à "Manutenção de nível I" ou à "Manutenção de nível II".*
 
 7B002 Equipamentos especialmente concebidos para caracterizar espelhos para giroscópios a "*laser*" em anel, como se segue:
 
@@ -315,6 +313,8 @@ b. Medidores de perfil com uma "precisão" de medida igual ou inferior (melhor) 
 a. "Instalações de produção" especialmente concebidas para equipamentos especificados em 7A117;
 
 b. "Equipamentos de produção" e outros equipamentos de ensaio, calibração e alinhamento, exceto os especificados em 7B001 a 7B003, concebidos ou modificados para serem utilizados com equipamentos especificados em 7A.
+
+Nada.
 
 7D001 "*Software*" especialmente concebido ou modificado para o "desenvolvimento" ou a "produção" dos equipamentos especificados em 7A ou 7B.
 
@@ -372,15 +372,15 @@ b. "*Software*" de integração especialmente concebido para os equipamentos esp
 
 c. "*Software*" de integração concebido ou modificado para os equipamentos especificados em 7A103.c.
 
-*Nota:* *Uma forma comum de "software" de integração utiliza filtragem Kalman.*
+*Nota:* *Uma forma comum de* "software" *de integração utiliza filtragem Kalman.*
 
 7D103 "*Software*" especialmente concebido para modelização ou simulação, dos "conjuntos de orientação" especificados em 7A117 ou para a sua integração na conceção com os veículos lançadores espaciais especificados em 9A004 ou os foguetes-sonda especificados em 9A104.
 
-*Nota:* *O "software" especificado em 7D103 continua sujeito a controlo quando combinado com o hardware especialmente concebido especificado em 4A102.*
+*Nota:* *O* "software" *especificado em 7D103 continua sujeito a controlo quando combinado com o* hardware *especialmente concebido especificado em 4A102.*
 
 7D104 "*Software*" especialmente concebido ou modificado para a operação ou a manutenção dos "conjuntos de orientação" especificados em 7A117.
 
-*Nota:* *7D104 inclui "software" especialmente concebido ou modificado para melhorar o desempenho dos "conjuntos de orientação" a fim de permitir alcançar ou exceder a precisão especificada em 7A117.*
+*Nota:* *7D104 inclui* "software" *especialmente concebido ou modificado para melhorar o desempenho dos "conjuntos de orientação" a fim de permitir alcançar ou exceder a precisão especificada em 7A117.*
 
 7E001 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para o "desenvolvimento" dos equipamentos ou do "*software*" especificados em 7A, 7B, 7D001, 7D002, 7D003, 7D005 e 7D101 a 7D103.
 
@@ -390,9 +390,7 @@ c. "*Software*" de integração concebido ou modificado para os equipamentos esp
 
 7E003 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a reparação, a retificação ou a revisão geral dos equipamentos especificados em 7A001 a 7A004.
 
-*Nota:* *7E003 não abrange a "tecnologia" de manutenção diretamente associada à calibragem, remoção ou substituição de unidades substituíveis na linha da frente (LRU) e de módulos substituíveis em oficina (SRA) avariados ou irreparáveis de "aeronaves civis", descritos em 'manutenção de nível I' ou 'manutenção de nível II'.*
-
-*N.B.* *Ver notas técnicas de 7B001.*
+*Nota:* *7E003 não abrange a "tecnologia" de manutenção diretamente associada à calibragem, remoção ou substituição de unidades substituíveis na linha da frente (LRU) e de módulos substituíveis em oficina (SRA) avariados ou irreparáveis de "aeronaves civis", descritos em "Manutenção de nível I" ou "Manutenção de nível II".*
 
 7E004 Outra "tecnologia", como se segue:
 
@@ -412,7 +410,7 @@ a. "Tecnologia" para o "desenvolvimento" ou a "produção" de qualquer dos segui
 
 6. 'Sistemas de sensores óticos de controlo de voo', especialmente concebidos para o funcionamento dos "sistemas de controlo ativo de voo"; ou
 
-*Para efeitos de 7E004.a.6., um 'sistema de sensores óticos de controlo de voo' é uma rede de sensores óticos distribuídos que utiliza feixes "laser", destinada a fornecer dados de controlo de voo em tempo real para processamento a bordo.*
+*Para efeitos de 7E004.a.6., um 'sistema de sensores óticos de controlo de voo' é uma rede de sensores óticos distribuídos que utiliza feixes* "laser", destinada a fornecer dados de controlo de voo em tempo real para processamento a bordo.
 
 7. "Sistemas de navegação referenciada com recurso a bases de dados (DBRN)" concebidos para navegação subaquática com recurso a bases de dados sonares ou gravitacionais com uma "precisão" de posicionamento igual ou inferior a (melhor que) 0,4 milhas náuticas;
 

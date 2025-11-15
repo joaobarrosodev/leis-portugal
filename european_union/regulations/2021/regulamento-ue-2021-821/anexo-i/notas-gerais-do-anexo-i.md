@@ -1,6 +1,6 @@
 #### NOTAS GERAIS DO ANEXO I
 
-1. Para o controlo dos produtos concebidos ou modificados para uso militar, consultar a Lista Militar Comum da União Europeia ([^9^](http://publications.europa.eu/resource/cellar/f6802503-b15e-11ef-acb1-01aa75ed71a1.0020.02/DOC_2#E0009)) e a(s) lista(s) correspondente(s) de controlo do material de guerra mantida(s) por cada um dos Estados-Membros da UE. As referências "VER TAMBÉM A LISTA DE MATERIAL DE GUERRA" contidas no presente anexo remetem para essas listas.
+1. Para o controlo dos produtos concebidos ou modificados para uso militar, consultar a Lista Militar Comum da União Europeia ([^9^](http://publications.europa.eu/resource/cellar/b65a977a-e5ca-11f0-8d3c-01aa75ed71a1.0020.02/DOC_2#E0009)) e a(s) lista(s) correspondente(s) de controlo do material de guerra mantida(s) por cada um dos Estados-Membros da UE. As referências "VER TAMBÉM A LISTA DE MATERIAL DE GUERRA" contidas no presente anexo remetem para essas listas.
 
 2. O objetivo dos controlos referidos no presente anexo não deve ser contrariado pela exportação de produtos não sujeitos a controlo (incluindo instalações) que contenham um ou mais componentes sujeitos a controlo, nos casos em que o ou os componentes sujeitos a controlo sejam o elemento principal desses produtos e possam ser removidos ou utilizados para outros fins.
 

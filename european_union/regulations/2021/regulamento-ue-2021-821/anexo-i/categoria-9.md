@@ -10,11 +10,11 @@ a. Que incorporem qualquer das "tecnologias" especificadas em 9E003.a., 9E003.h.
 
 *Nota 1:* *9A001 não abrange os motores aeronáuticos de turbina a gás que satisfaçam todos os seguintes requisitos:*
 
-a. *Certificados pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou de Estados participantes no acordo de Wassenaar;* *e*
+a. *Certificados pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou de Estados participantes no acordo de Wassenaar; e*
 
 b. *Destinados a propulsar "aeronaves" com tripulação não militar para as quais um dos documentos seguintes tenha sido emitido pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou de um dos Estados participantes no Acordo de Wassenaar para a "aeronave" com este tipo específico de motor:*
 
-1. *Um certificado de tipo civil;* *ou*
+1. *Um certificado de tipo civil; ou*
 
 2. *Um documento equivalente reconhecido pela Organização da Aviação Civil Internacional (OACI).*
 
@@ -38,7 +38,7 @@ a. Especificados em 9A001; ou
 
 b. Cuja conceção ou produção não sejam de Estados-Membros da UE ou de Estados participantes no Acordo de Wassenaar; ou tenham origem desconhecida do fabricante.
 
-9A004 Veículos lançadores espaciais, "espaçonaves", "plataformas de espaçonave", "cargas úteis de espaçonaves", sistemas ou equipamentos de bordo de "espaçonaves", equipamentos terrestres, plataformas de lançamento aéreo e "naves suborbitais", como se segue;
+9A004 Veículos lançadores espaciais, "espaçonaves", "plataformas de espaçonave", "equipamento de missão da espaçonave", sistemas ou equipamentos de bordo de "espaçonaves", equipamentos terrestres, plataformas de lançamento aéreo e "naves suborbitais", como se segue;
 
 *N.B.* *VER TAMBÉM 9A104.*
 
@@ -46,23 +46,25 @@ a. Veículos lançadores espaciais;
 
 b. "Espaçonaves";
 
+*N.B.* *Para "naves suborbitais", ver 9A004.h.*
+
 c. "Plataformas de espaçonave";
 
-d. "Cargas úteis das espaçonaves" que incorporam produtos especificados em 3A001.b.1.a.4., 3A002.g., 5A001.a.1., 5A001.b.3., 5A002.c., 5A002.e., 6A002.a.1., 6A002.a.2., 6A002.b., 6A002.d., 6A003.b., 6A004.c., 6A004.e., 6A008.d., 6A008.e., 6A008.k., 6A008.l. ou 9A010.c.;
+d. "Equipamento de missão da espaçonave" que incorpore produtos especificados em 3A001.b.1.a.4., 3A002.g., 5A001.a.1., 5A001.b.3., 5A002.c., 5A002.e., 6A002.a.1., 6A002.a.2., 6A002.b., 6A002.d., 6A003.b., 6A004.c., 6A004.e., 6A008.d., 6A008.e., 6A008.k., 6A008.l. ou 9A010.c.;
 
 e. Sistemas ou equipamentos de bordo especialmente concebidos para "espaçonaves" e com qualquer uma das seguintes funções:
 
-1. 'Tratamento dos dados dos comandos e da telemetria';
+1. Tratamento dos dados dos comandos e da telemetria;
 
-*Nota:* *Para efeitos de 9A004.e.1., 'tratamento dos dados dos comandos e da telemetria' inclui a gestão, o armazenamento e o processamento dos dados do módulo de serviço.*
+*Nota:* *9A004.e.1. inclui a gestão, o armazenamento e o tratamento dos dados do módulo de serviço.*
 
-2. 'Tratamento dos dados da carga útil'; ou
+2. Tratamento dos dados da carga útil; ou
 
-*Nota:* *Para efeitos de 9A004.e.2., o 'tratamento dos dados da carga útil' inclui a gestão, o armazenamento e o processamento dos dados da carga útil.*
+*Nota:* *9A004.e.2. inclui a gestão, o armazenamento e o tratamento dos dados do "equipamento de missão da espaçonave".*
 
-3. 'Comando de atitude e de órbita';
+3. Comando de atitude e de órbita;
 
-*Nota:* *Para efeitos de 9A004.e.3., o 'comando de atitude e de órbita' inclui a deteção e a ativação para determinar e controlar a posição e a orientação de uma "espaçonave".*
+*Nota:* *9A004.e.3. inclui a deteção e a ativação para determinar e controlar a posição e a orientação de uma "espaçonave".*
 
 *N.B.* *Para os equipamentos especialmente concebidos para uso militar, VER A LISTA DE MATERIAL DE GUERRA.*
 
@@ -82,7 +84,7 @@ b. Processamento dos dados de comando para a formatação dos dados de comando e
 
 2. *Formação operacional;*
 
-3. *Ensaios operacionais;* *ou*
+3. *Ensaios operacionais; ou*
 
 4. *Análise operacional.*
 
@@ -100,7 +102,7 @@ h. "Nave suborbital".
 
 a. Refrigeradores criogénicos, vasos de Dewar embarcados, condutas de calor criogénicas ou sistemas criogénicos concebidos para limitar as perdas de fluido criogénico a menos de 30 % por ano;
 
-b. Reservatórios criogénicos ou sistemas de refrigeração de ciclo fechado concebidos para manter ou produzir temperaturas iguais ou inferiores a 100 K (173,15 °C);
+b. Reservatórios criogénicos ou sistemas de refrigeração de ciclo fechado concebidos para manter ou produzir temperaturas iguais ou inferiores a 100 K (-173,15 °C);
 
 c. Sistemas de armazenamento ou transferência de hidrogénio pastoso;
 
@@ -126,17 +128,13 @@ c. Frações da massa por estágio superiores a 88 % e cargas de propelente sól
 
 d. Componentes especificados em 9A008; ou
 
-e. Sistemas de isolamento e sistemas de ligação do propelente que utilizem motores de ligação direta para garantir uma 'forte ligação mecânica' ou uma barreira à migração química entre o propelente sólido e o material de isolamento do cárter.
-
-*Para efeitos de 9A007.e., uma 'forte ligação mecânica' é uma força de ligação igual ou superior à força do propelente.*
+e. Sistemas de isolamento e sistemas de ligação do propelente que utilizem motores de ligação direta para garantir uma "forte ligação mecânica" ou uma barreira à migração química entre o propelente sólido e o material de isolamento do cárter.
 
 9A008 Componentes especialmente concebidos para os sistemas de propulsão constituídos por foguetes de propelente sólido, como se segue:
 
 *N.B.* *VER TAMBÉM 9A108.*
 
-a. Sistemas de isolamento e sistemas de ligação do propelente que utilizem camisas para garantir uma 'forte ligação mecânica' ou uma barreira à migração química entre o propelente sólido e o material de isolamento do cárter;
-
-*Para efeitos de 9A008.a., uma 'forte ligação mecânica' é uma força de ligação igual ou superior à força do propelente.*
+a. Sistemas de isolamento e sistemas de ligação do propelente que utilizem camisas para garantir uma "forte ligação mecânica" ou uma barreira à migração química entre o propelente sólido e o material de isolamento do cárter;
 
 b. Corpos de propulsor em filamentos "compósitos" enrolados de diâmetro superior a 0,61 m ou com 'coeficientes de eficiência estrutural (PV/W)' superiores a 25 km;
 
@@ -228,11 +226,13 @@ b. Concebidos para descolar e ter um voo estável e controlado com rajadas de ve
 
 2. 'Autonomia' máxima igual ou superior a 1 hora;
 
-*1.* *Para efeitos de 9A012.a., 'operador' é a pessoa que inicia ou comanda o voo do "UAV" ou do "dirigível" não tripulado.*
+*Para efeitos de 9A012.a.:*
 
-*2.* *Para efeitos de 9A012.a., a 'autonomia' calcula-se segundo as condições ISA (ISO 2533:1975) ao nível do mar e com ausência total de vento.*
+1. *'Operador' é a pessoa que inicia ou comanda o voo do "UAV" ou do "dirigível" não tripulado.*
 
-*3.* *Para efeitos de 9A012.a., 'visão natural' é a visão do olho humano, com ou sem lentes de correção.*
+2. *A 'autonomia' calcula-se segundo as condições ISA (ISO 2533:1975) ao nível do mar e com ausência total de vento.*
+
+3. *'Visão natural' é a visão do olho humano, com ou sem lentes de correção.*
 
 b. Equipamento e componentes conexos, como se segue:
 
@@ -272,7 +272,7 @@ b. Motores concebidos ou modificados para utilização em "mísseis" ou veículo
 
 *1.* *Para efeitos de 9A102, um 'sistema de motor turbo-hélice' incorpora todos os seguintes elementos:*
 
-a. *Um motor turboeixo;* *e*
+a. *Um motor turboeixo; e*
 
 b. *Um sistema de transmissão de potência para transmitir potência à hélice.*
 
@@ -306,7 +306,7 @@ c. Subsistemas de controlo do vetor de impulso, utilizáveis em "mísseis";
 
 3. *Motor ou tubeira orientáveis;*
 
-4. *Deflexão do fluxo de gases de escape (palhetas ou sondas);* *ou*
+4. *Deflexão do fluxo de gases de escape (palhetas ou sondas); ou*
 
 5. *Compensadores de impulso.*
 
@@ -330,7 +330,7 @@ e. Câmaras de combustão e tubeiras para propulsores de foguete de propelente l
 
 a. Corpos de propulsor de foguete, e componentes isolantes para os mesmos, utilizáveis nos subsistemas especificados em 9A007, 9A009, 9A107 ou 9A109.a.;
 
-*N.B.* *Para o material de isolamento a granel ou em folhas, VER TAMBÉM 9C108.*
+*N.B. Para o material de isolamento a granel ou em folhas, VER TAMBÉM 9C108.*
 
 *Em 9A108, o isolamento a aplicar aos componentes de um propulsor de foguete, isto é, cárter, tubeiras, entradas, fechos do cárter, inclui componentes de folhas de borracha endurecida ou semiendurecida contendo material isolante ou refratário. Pode também ser incorporado como manga ou elemento de alívio da tensão.*
 
@@ -346,7 +346,7 @@ c. Subsistemas de controlo do vetor de impulso, utilizáveis em "mísseis".
 
 3. *Motor ou tubeira orientáveis;*
 
-4. *Deflexão do fluxo de gases de escape (palhetas ou sondas);* *ou*
+4. *Deflexão do fluxo de gases de escape (palhetas ou sondas); ou*
 
 5. *Compensadores de impulso.*
 
@@ -414,7 +414,7 @@ d. Equipamentos eletrónicos especialmente concebidos para os veículos de reent
 
 9A117 Mecanismos de separação de andares, mecanismos de separação e dispositivos interandares, utilizáveis em "mísseis".
 
-*N.B.* *: VER TAMBÉM 9A121.*
+*N.B.: VER TAMBÉM 9A121.*
 
 9A118 Dispositivos de regulação da combustão utilizáveis nos motores especificados em 9A011 ou 9A111 que podem ser utilizados nos "mísseis" ou nos veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
 
@@ -444,9 +444,11 @@ c. Unidades geradoras de aerossóis especialmente concebidas para serem integrad
 
 a. *Laser Doppler;*
 
-b. *Difração por laser frontal.*
+b. *Difração por* laser *frontal.*
 
 *2.* *Em 9A350, 'DMV' significa Diâmetro Mediano Volumétrico, que para os sistemas de base aquosa é equivalente ao Diâmetro Mediano Mássico (DMM).*
+
+*Nota:* *9B inclui os equipamentos para ensaio, inspeção e produção aplicáveis aos motores de turbina a gás aeronáuticos, aeroderivados, industriais ou marítimos.*
 
 9B001 Equipamento de fabrico, ferramentas ou dispositivos de fixação, como se segue:
 
@@ -470,9 +472,9 @@ a. Especialmente concebidos para o "desenvolvimento" de motores de turbina a gá
 
 b. Que incorporem qualquer das "tecnologias" especificadas em 9E003.h. ou 9E003.i.
 
-9B003 Equipamentos especialmente concebidos para a "produção" ou ensaio de vedantes de escovas de turbinas a gás, concebidos para funcionar a velocidades periféricas superiores a 335 m/s e a temperaturas superiores a 773 K (500 °C) e componentes ou acessórios especialmente concebidos para os mesmos.
+9B003 Equipamentos especialmente concebidos para a "produção" ou ensaio de vedantes de escovas de motores de turbina a gás, concebidos para funcionar a velocidades periféricas superiores a 335 m/s e a temperaturas superiores a 773 K (500 °C) e componentes ou acessórios especialmente concebidos para os mesmos.
 
-9B004 Ferramentas, matrizes ou dispositivos de fixação para a união em estado sólido de combinações de "superligas", titânio, ou perfis aerodinâmicos intermetálicos descritos em 9E003.a.3. ou 9E003.a.6. para turbinas a gás.
+9B004 Ferramentas, matrizes ou dispositivos de fixação para a união em estado sólido de combinações de "superligas", titânio, ou perfis aerodinâmicos intermetálicos descritos em 9E003.a.3. ou 9E003.a.6. para motores de turbina a gás.
 
 9B005 Sistemas de controlo em linha (tempo real), instrumentação (incluindo sensores) ou equipamentos automatizados de aquisição e tratamento de dados, especialmente concebidos para utilização com qualquer dos seguintes dispositivos:
 
@@ -608,25 +610,25 @@ d. Não utilizado;
 
 e. "*Software*" especialmente concebido ou modificado para operar os produtos especificados em 9A012;
 
-f. "*Software*" especialmente concebido para a conceção das tubagens internas de arrefecimento de lâminas, palhetas e "proteções das extremidades" de turbinas a gás;
+f. "*Software*" especialmente concebido para a conceção das tubagens internas de arrefecimento de lâminas, palhetas e "proteções das extremidades" de turbinas aeronáuticas a gás;
 
 g. "*Software*" com todas as seguintes características:
 
 1. Especialmente concebido para calcular as condições aerotérmicas, aeromecânicas e de combustão de motores aeronáuticos de turbina a gás; e
 
-2. Que dispõem de modelos teóricos de cálculo das condições aerotérmicas, aeromecânicas e de combustão validados com dados de desempenho reais de motores de turbina a gás (experimentais ou em produção).
+2. Que dispõem de modelos teóricos de cálculo das condições aerotérmicas, aeromecânicas e de combustão validados com dados de desempenho reais de motores aeronáuticos de turbina a gás (experimentais ou em produção).
 
 9D005 "*Software*" especialmente concebido ou modificado para operar os produtos especificados em 9A004.e. ou 9A004.f.
 
-*N.B.* *No que se refere ao "software" para produtos enumerados em 9A004.d. incorporados em "cargas úteis de espaçonaves", ver as categorias correspondentes.*
+*N.B.* *No que se refere ao* "software" *para produtos especificados em 9A004.d. incorporados em "equipamento de missão da espaçonave", ver as categorias correspondentes.*
 
-9D101 "*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 9B105, 9B106, 9B116 ou 9B117.
+9D101 "*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 9B105, 9B106, 9B107, 9B116 ou 9B117.
 
 9D103 "*Software*" especialmente concebido para a modelização, simulação ou integração da conceção dos veículos lançadores espaciais especificados em 9A004 ou dos foguetes-sonda especificados em 9A104 ou dos "mísseis" ou dos subsistemas especificados em 9A005, 9A007, 9A105, 9A106.c., 9A107, 9A108.c., 9A116 ou 9A119.
 
-*Nota:* *O "software" especificado em 9D103 continua sujeito a controlo quando combinado com o hardware especialmente concebido especificado em 4A102.*
+*Nota:* *O* "software" *especificado em 9D103 continua sujeito a controlo quando combinado com o* hardware *especialmente concebido especificado em 4A102.*
 
-9D104 "*Software*", como se segue:
+9D104 "*Software*", como a seguir indicado:
 
 a. "*Software*" especialmente concebido ou modificado para a "utilização" dos produtos especificados em 9A001, 9A005, 9A006.d., 9A006.g., 9A007.a., 9A009.a., 9A010.d., 9A011, 9A101, 9A102, 9A105, 9A106.d., 9A107, 9A109, 9A111, 9A115.a., 9A117 ou 9A118.
 
@@ -634,11 +636,11 @@ b. "*Software*" especialmente concebido ou modificado para a operação ou a man
 
 9D105 "*Software*" especialmente concebido ou modificado para coordenar o funcionamento de mais do que um subsistema, com exceção dos especificados em 9D004.e., em veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104 ou em 'mísseis'.
 
-*Nota:* *9D105 inclui "software" especialmente concebido para uma "aeronave" tripulada convertida para funcionar como "veículo aéreo não tripulado", como se segue:*
+*Nota:* *9D105 inclui* "software" *especialmente concebido para uma "aeronave" tripulada convertida para funcionar como "veículo aéreo não tripulado", como se segue:*
 
 a. *"*Software" *especialmente concebido ou modificado para integrar o equipamento de conversão nas funções dos sistemas da "aeronave";* *e*
 
-b. *"Software" especialmente concebido ou modificado para operar a "aeronave" como "veículo aéreo não tripulado".*
+b. *"*Software" *especialmente concebido ou modificado para operar a "aeronave" como "veículo aéreo não tripulado".*
 
 *Em 9D105, por 'mísseis' entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
@@ -652,9 +654,11 @@ b. *"Software" especialmente concebido ou modificado para operar a "aeronave" co
 
 9E003 Outra "tecnologia", como se segue:
 
-a. "Tecnologia""necessária" para o "desenvolvimento" ou a "produção" de qualquer dos seguintes componentes ou sistemas de motores de turbina a gás:
+*Nota:* *9E003 inclui a tecnologia aplicável aos motores de turbina a gás aeronáuticos, aeroderivados, marítimos ou industriais.*
 
-1. Lâminas ou palhetas de turbinas a gás ou "proteções das extremidades", obtidas a partir de ligas de solidificação dirigida (DS) ou monocristalinas (SC), que tenham (na direção 001 do Índice de Miller) uma vida útil à rotura sob tensão superior a 400 horas a 1,273 K (1 000 °C) com uma tensão de 200 MPa, com base nos valores médios das características dos materiais;
+a. "Tecnologia" "necessária" para o "desenvolvimento" ou a "produção" de qualquer dos seguintes componentes ou sistemas de motores de turbina a gás:
+
+1. Lâminas ou palhetas de turbinas ou "proteções das extremidades", obtidas a partir de ligas de solidificação dirigida (DS) ou monocristalinas (SC), que tenham (na direção 001 do Índice de Miller) uma vida útil à rotura sob tensão superior a 400 horas a 1 273 K (1 000 °C) com uma tensão de 200 MPa, com base nos valores médios das características dos materiais;
 
 *Para efeitos de 9E003.a.1., os ensaios de vida útil à rotura sob tensão, são, regra geral, efetuados numa amostra.*
 
@@ -668,17 +672,17 @@ c. Cascas não metálicas;
 
 d. Camisas concebidas para operar a uma 'temperatura de saída da câmara de combustão' superior a 1 883 K (1 610 °C) e com furos que satisfazem os parâmetros especificados em 9E003.c.; ou
 
-e. Utilização de 'combustão com ganho em pressão';
-
-*Para efeitos de 9E003.a.2.e., na 'combustão com ganho em pressão', a pressão de estagnação global média à saída da câmara de combustão é superior à pressão de estagnação global média à entrada da câmara de combustão, principalmente devido ao processo de combustão, quando o motor está a funcionar em "estado estacionário".*
+e. 'Combustão com ganho em pressão';
 
 *Nota:* *A "tecnologia" "necessária" para os furos em 9E003.a.2. limita-se à derivação da geometria e localização dos furos.*
 
-*1.* *Para efeitos de 9E003.a.2.a., as 'camisas termicamente desacopladas' comportam, pelo menos, uma estrutura de apoio concebida para suportar cargas mecânicas e uma estrutura exposta à combustão concebida para proteger a estrutura de apoio do calor da combustão. A estrutura exposta à combustão e a estrutura de apoio têm deslocamentos térmicos (deslocamentos mecânicos devidos à carga térmica) relativos independente, ou seja, estão termicamente desacopladas.*
+*1.* *Para efeitos de 9E003.a.2.a., as 'camisas termicamente desacopladas' comportam, pelo menos, uma estrutura de apoio concebida para suportar cargas mecânicas e uma estrutura exposta à combustão concebida para proteger a estrutura de apoio do calor da combustão. A estrutura exposta à combustão e a estrutura de apoio têm deslocamentos térmicos (deslocamentos mecânicos devidos à carga térmica) relativos independentes, ou seja, estão termicamente desacopladas.*
 
-*2.* *Para efeitos de 9E003.a.2.d., a 'temperatura de saída da câmara de combustão' é a temperatura total global média do fluxo de gases (estagnação) entre o plano de saída da câmara de combustão e o bordo de ataque das pás de entrada da turbina (ou seja, medida na estação de motor T40, conforme definido em SAE ARP 755A) quando o motor funciona em "modo estacionário" à temperatura de funcionamento máxima contínua certificada.*
+*2.* *Para efeitos de 9E003.a.2.a. e 9E003.a.2.d., a 'temperatura de saída da câmara de combustão' é a temperatura total global média do fluxo de gases (estagnação) entre o plano de saída da câmara de combustão e o bordo de ataque das pás de entrada da turbina (ou seja, medida na estação de motor T40, conforme definido em SAE ARP 755A) quando o motor funciona em "modo estacionário" à temperatura de funcionamento máxima contínua certificada.*
 
-*N.B.* *Ver 9E003.c. para "tecnologia" "necessária" para realizar furos de arrefecimento.*
+*3.* *Para efeitos de 9.E.3.a.2.e., a 'combustão com ganho em pressão', refere-se a uma câmara de combustão em que a pressão de estagnação global média à saída da câmara de combustão é superior à pressão de estagnação global média à entrada da câmara de combustão, principalmente devido ao processo de combustão, quando o motor está a funcionar em "estado estacionário".*
+
+*N.B.* *Para a "tecnologia" "necessária" para realizar furos de arrefecimento, ver 9E003.c.*
 
 3. Quaisquer dos componentes seguintes:
 
@@ -710,13 +714,13 @@ c. Estatores, palhetas, lâminas, proteções das extremidades, anéis monobloco
 
 5. Lâminas, palhetas, "proteções das extremidades" de turbinas arrefecidas, exceto as descritas em 9E003.a.1., concebidas para funcionar a uma 'temperatura do fluxo de gases' igual ou superior a 1 693 K (1 420 °C);
 
-*Para efeitos de 9E003.a.5., a 'temperatura do fluxo de gás' é a temperatura total global média do fluxo de gases (estagnação) no plano do bordo de ataque do componente da turbina quando o motor funciona em "modo estacionário" à temperatura de funcionamento máxima contínua certificada ou especificada.*
+*Para efeitos de 9E003.a.4. e 9E003.a.5., a 'temperatura do fluxo de gás' é a temperatura total global média do fluxo de gases (estagnação) no plano do bordo de ataque do componente da turbina quando o motor funciona em "modo estacionário" à temperatura de funcionamento máxima contínua certificada ou especificada.*
 
 6. Combinações perfil aerodinâmico-disco de lâminas que utilizem uniões em estado sólido;
 
 7. Não utilizado;
 
-8. Componentes rotativos de motores de turbina a gás 'tolerantes a danos' que utilizem materiais obtidos através de processos da metalurgia dos pós especificados em 1C002.b.; ou
+8. Componentes rotativos 'tolerantes a danos' que utilizem materiais obtidos através de processos da metalurgia dos pós especificados em 1C002.b.; ou
 
 *Para efeitos de 9E003.a.8., os componentes 'tolerantes a danos' são concebidos utilizando metodologia e fundamentação para prever e limitar o aumento das fissuras.*
 
@@ -758,13 +762,15 @@ c. 'Ângulo de incidência' superior a 25 °;
 
 *Nota:* *9E003.c. não abrange a "tecnologia" para a realização de furos cilíndricos de raio constante que atravessam o componente, entrando e saindo nas superfícies externas.*
 
-*1.* *Para efeitos de 9E003.c., a 'área de secção transversal' é a área do furo no plano perpendicular ao eixo do furo.*
+*Para efeitos de 9E003.c.:*
 
-*2.* *Para efeitos de 9E003.c., o 'índice de forma do furo' é o comprimento nominal do eixo do furo dividido pela raiz quadrada da 'área de secção transversal' mínima.*
+1. *A 'área de secção transversal' é a área do furo no plano perpendicular ao eixo do furo.*
 
-*3.* *Para efeitos de 9E003.c., o 'ângulo de incidência' é o ângulo agudo medido entre o plano tangencial à superfície do aerofólio e o eixo do furo no ponto em que o eixo do furo interseta a superfície do aerofólio.*
+2. *O 'índice de forma do furo' é o comprimento nominal do eixo do furo dividido pela raiz quadrada da 'área de secção transversal' mínima.*
 
-*4.* *Para efeitos de 9E003.c., os métodos para a realização de furos incluem a maquinagem por feixe "laser", a maquinagem por jato de água, a maquinagem eletroquímica (ECM) ou maquinagem por eletroerosão (EDM).*
+3. *O 'ângulo de incidência' é o ângulo agudo medido entre o plano tangencial à superfície do aerofólio e o eixo do furo no ponto em que o eixo do furo interseta a superfície do aerofólio.*
+
+4. *Os métodos para a realização de furos incluem a maquinagem por feixe* "laser"*, a maquinagem por jato de água, a maquinagem eletroquímica (ECM) ou maquinagem por eletroerosão (EDM).*
 
 d. "Tecnologia" "necessária" para o "desenvolvimento" ou a "produção" de sistemas de transferência de potência de helicópteros ou de "aeronaves" de rotores ou de asas basculantes;
 
@@ -784,13 +790,13 @@ e. "Tecnologia" para o "desenvolvimento" ou a "produção" de sistemas de propul
 
 a. *A distância exterior entre tampas das válvulas;*
 
-b. *A distância entre as arestas exteriores das cabeças dos cilindros;* *ou*
+b. *A distância entre as arestas exteriores das cabeças dos cilindros; ou*
 
 c. *O diâmetro do cárter do volante;*
 
 *Altura:* *A maior de qualquer das dimensões seguintes:*
 
-a. *A distância do eixo da cambota à superfície da tampa das válvulas (ou da cabeça do motor) adicionada do dobro do curso;* *ou*
+a. *A distância do eixo da cambota à superfície da tampa das válvulas (ou da cabeça do motor) adicionada do dobro do curso; ou*
 
 b. *O diâmetro do cárter do volante.*
 
@@ -832,13 +838,13 @@ h. "Tecnologia" para "sistemas FADEC" de motores de turbina a gás, como se segu
 
 *Nota:* *9E003.h. não abrange os dados técnicos relacionados com a integração do motor na "aeronave" exigidos pelas autoridades da aviação civil de um ou mais Estados-Membros da UE ou dos Estados participantes no acordo de Wassenaar a publicar para utilização geral das companhias aéreas (ex. manuais de instalação, instruções de operação, instruções para a aeronavegabilidade contínua) ou as funções de interface (ex. processamento de entrada/saída, impulso da célula ou exigência de potência no veio).*
 
-i. "Tecnologia" para sistemas de percurso de escoamento ajustável concebidos para manter a estabilidade do motor no caso das turbinas geradoras a gás, das turbinas de ventilador ou de potência ou das tubeiras propulsoras, como se segue:
+i. "Tecnologia" para sistemas de percurso de escoamento ajustável de motores de turbina a gás concebidos para manter a estabilidade do motor no caso das turbinas geradoras a gás, das turbinas de ventilador ou de potência ou das tubeiras propulsoras, como se segue:
 
 1. "Tecnologia" de "desenvolvimento" para a obtenção dos requisitos funcionais dos componentes que mantêm a estabilidade do motor;
 
 2. "Tecnologia" de "desenvolvimento" ou de "produção" para os componentes específicos do sistema de percurso de escoamento ajustável e que mantêm a estabilidade do motor;
 
-3. "Tecnologia" de "desenvolvimento" para os algoritmos da lei de comando, incluindo o "código-fonte", específicos do sistema de percurso de escoamento ajustável e que mantêm a estabilidade do motor.
+3. "Tecnologia" de "desenvolvimento" para os algoritmos da lei de comando, incluindo o "código-fonte", específicos do sistema de percurso de escoamento ajustável e que mantêm a estabilidade do motor;
 
 *Nota:* *9E003.i. não abrange a "tecnologia" de nenhum dos elementos seguintes:*
 
@@ -848,7 +854,7 @@ b. *Ventiladores de passo variável ou propfans;*
 
 c. *Palhetas de compressor variáveis;*
 
-d. *Válvulas de sangria para compressores;* *ou*
+d. *Válvulas de sangria para compressores; ou*
 
 e. *Geometria ajustável do percurso de escoamento para o impulso invertido.*
 
@@ -882,9 +888,9 @@ k. "Tecnologia", não especificada em 9E003.a., 9E003.h. ou 9E003.i., "necessár
 
 5. *Um 'suporte de rotor de motor' é o rolamento que suporta o veio principal do motor que aciona o sistema de compressão ou os rotores da turbina.*
 
-*N.B. 1* *Ver 9E003.h. Para efeitos de 1B001 para a tecnologia de controlo dos motores.*
+*N.B.1* *Para a tecnologia de comando do motor, ver 9E003.h.*
 
-*N.B. 2* *Ver 9E003.i. para a tecnologia dos sistemas de percurso de escoamento ajustável.*
+*N.B.2* *Para a tecnologia dos sistemas de percurso de escoamento ajustável, ver 9E003i.*
 
 9E101 "Tecnologia", como se segue:
 
@@ -894,6 +900,6 @@ b. "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "produção"
 
 *Em 9E101.b., por 'UAV' entende-se os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
 
-9E102 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" de veículos lançadores espaciais especificados em 9A004, produtos especificados em 9A005 a 9A011, 'UAV' especificados em 9A012 ou produtos especificados em 9A101, 9A102, 9A104 a 9A111, 9A112.a., 9A115 a 9A121, 9B105, 9B106, 9B115, 9B116, 9B117, 9D101 ou 9D103.
+9E102 "Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" de veículos lançadores espaciais especificados em 9A004, produtos especificados em 9A005 a 9A011, 'UAV' especificados em 9A012 ou produtos especificados em 9A101, 9A102, 9A104 a 9A111, 9A112.a., 9A115 a 9A121, 9B105, 9B106, 9B107, 9B115, 9B116, 9B117, 9D101 ou 9D103.
 
 *Em 9E102, por 'UAV' entende-se os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*

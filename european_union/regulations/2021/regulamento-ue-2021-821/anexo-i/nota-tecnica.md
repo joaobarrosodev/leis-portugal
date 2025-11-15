@@ -1,23 +1,19 @@
 #### Nota técnica:
 
-*Os gases lacrimogéneos são um subconjunto dos "agentes antimotim".*
+*'Criptoanálise': análise de um sistema criptográfico ou das suas entradas ou saídas para obter variáveis confidenciais ou dados sensíveis, incluindo texto transparente.*
 
-"Agentes biológicos" (1) — Agentes patogénicos ou toxinas, selecionados ou modificados (como alteração da pureza, do tempo de conservação, da virulência, das características de disseminação ou da resistência às radiações UV), de modo a causar vítimas humanas ou animais, degradar equipamento, causar danos a culturas ou ao ambiente.
+"Largura de banda instantânea" (3 5 7) — Largura de banda em que a potência de saída permanece constante com uma tolerância de 3 dB, sem ajustamento de outros parâmetros de funcionamento.
 
-"Agilidade de frequência de radar" (6) — Técnica por meio da qual a frequência portadora de um emissor de radar pulsado é modificada segundo uma sequência pseudoaleatória, entre impulsos ou grupos de impulsos, sendo o valor da modificação igual ou superior à largura de banda pulsada.
+"Revestimento interior" (9) — Material adequado para formar a interface de ligação entre o propelente sólido e o cárter ou a camisa de isolamento. Normalmente, trata-se de uma dispersão líquida de materiais refratários ou isolantes numa base polimérica, por exemplo, de polibutadieno com extremidades hidroxilo (HTPB) com enchimento de carbono, ou de outro polímero, com adição de endurecedores, que é pulverizada ou aplicada na superfície interior de uma blindagem.
 
-"Algoritmo assimétrico" (5) — Algoritmo criptográfico que utiliza chaves diferentes de tipo matemático para a cifragem e a decifragem.
+"Conversor analógico-digital entrelaçado (ADC)" (3) — Dispositivos que possuem múltiplas unidades ADC que fazem a amostragem da mesma entrada analógica em momentos diferentes, de modo que, quando as saídas são agregadas, a entrada analógica foi efetivamente amostrada e convertida a uma frequência de amostragem mais elevada.
 
-*N.B.* *Uma utilização comum de "algoritmos assimétricos" é a gestão de chaves.*
+"Gradiómetro magnético intrínseco" (6) — Elemento simples de deteção de gradientes de campos magnéticos e equipamentos eletrónicos associados, que produzem uma medida do gradiente do campo magnético.
 
-"Algoritmo simétrico" (5) — Algoritmo criptográfico que utiliza uma chave idêntica para a cifragem e a decifragem.
+*N.B.* *Ver também "Gradiómetro Magnético".*
 
-*N.B.* *Uma utilização comum de "algoritmos simétricos" é a confidencialidade dos dados.*
+"*Software* de intrusão" (4 5) — "*Software*" especialmente concebido ou modificado para evitar a deteção através de 'ferramentas de monitorização', ou para ultrapassar 'contramedidas de proteção', de um computador ou de um dispositivo suscetível de ligação em rede e que desempenhe qualquer das seguintes ações:
 
-"Analisadores de sinais" (3) — Aparelhos capazes de medir e visualizar as propriedades fundamentais dos componentes de frequência única de sinais multifrequência.
+a. A extração de dados ou informações de um computador ou dispositivo suscetível de ligação em rede, ou a alteração de dados do sistema ou do utilizador; ou
 
-"Ativação criptográfica" (5) — Qualquer técnica que especificamente ative ou possibilite uma capacidade criptográfica de um produto, através de um mecanismo implementado pelo fabricante do produto e este mecanismo está ligado de forma unívoca a:
-
-1. Um único exemplar do produto; ou
-
-2. Um cliente, para múltiplos exemplares do produto.
+b. A alteração do percurso de execução normal de um programa ou processo, a fim de permitir a execução de instruções externas.
