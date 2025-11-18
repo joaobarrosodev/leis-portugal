@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Taxa de autorização de viagem
 
-1. Por cada pedido, o requerente paga uma taxa de autorização de viagem no valor de 7 euros.
+1. Por cada pedido, o requerente paga uma taxa de autorização de viagem no valor de 20 euros.
 
 2. Os requerentes de idade inferior a 18 anos ou superior a 70 no momento do pedido estão isentos do pagamento da taxa de autorização de viagem.
 
