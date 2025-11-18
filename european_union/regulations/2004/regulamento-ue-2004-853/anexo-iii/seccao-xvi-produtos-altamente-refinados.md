@@ -16,9 +16,9 @@ f) Coalho;
 
 g) Ictiocola;
 
-h) Aminoácidos autorizados como aditivos alimentares em conformidade com o Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0039));
+h) Aditivos alimentares de origem animal autorizados em conformidade com o artigo 4.º do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/d12c067b-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0039));
 
-i) Aromas alimentares autorizados em conformidade com o Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/193c4d15-7ff2-11ef-a67d-01aa75ed71a1.0019.02/DOC_1#E0040));
+i) Aromas alimentares autorizados em conformidade com o Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/d12c067b-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0040));
 
 j) Derivados de gorduras.
 
@@ -38,4 +38,8 @@ c) Gorduras fundidas e torresmos conformes com a secção XII, ou lã, caso este
 
 — em processo contínuo: a 140 °C e uma pressão de 2 bar (2 000 hPa), durante oito minutos; ou
 
-3) Hidrogenação a 160 °C e à pressão de 12 bar (12 000 hPa), durante 20 minutos.
+3) Hidrogenação a 160 °C e à pressão de 12 bar (12 000 hPa), durante 20 minutos;
+
+4) Quando derivado de gordura da lã, um tratamento térmico a uma temperatura de, pelo menos, 135 °C durante, pelo menos, 90 minutos;
+
+d) Insetos.
