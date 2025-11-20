@@ -1,6 +1,6 @@
 ### Lista de vegetais, produtos vegetais ou outros objetos de risco elevado, na aceção do artigo 42.º, n.º 1, do Regulamento (UE) 2016/2031
 
-1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros ([^1^](http://publications.europa.eu/resource/cellar/e633ed71-b43e-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0001)) e pertencentes aos seguintes géneros ou espécies:
+1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros ([^1^](http://publications.europa.eu/resource/cellar/5b0b9955-e044-11f0-8439-01aa75ed71a1.0019.03/DOC_1#E0001)) e pertencentes aos seguintes géneros ou espécies:
 
 Código NC Descrição
 
@@ -64,7 +64,7 @@ ex 0602 [**►M20**](http://publications.europa.eu/resource/celex/32023R2743) *Q
 
 ex 0602 [**►M7**](http://publications.europa.eu/resource/celex/32022R0490) *Robinia* L., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Robinia pseudoacacia* L. originários de Israel e de vegetais para plantação com um máximo de sete anos, com um diâmetro máximo de 25 cm, de *Robinia pseudoacacia* L. originários da Turquia**◄**
 
-ex 0602 *Salix* L.
+ex 0602 [**►M34**](http://publications.europa.eu/resource/celex/32025R2298) *Salix* L., com exceção dos vegetais para plantação de *Salix caprea* e *Salix cinerea* originários do Reino Unido.**◄**
 
 ex 0602 [**►M32**](http://publications.europa.eu/resource/celex/32025R1545) *Sorbus* L., com exceção dos vegetais para plantação de *Sorbus aucuparia* originários do Reino Unido.**◄**
 
