@@ -24,7 +24,7 @@ h) Se aplicável, uma indicação de que a transação estava sujeita a condiç�
 
 3. Os APA operam e mantêm mecanismos administrativos eficazes, destinados a evitar conflitos de interesses com os seus clientes. Mais especificamente, um APA que seja também um operador de mercado ou uma empresa de investimento trata todas as informações recolhidas de forma não discriminatória e aplica e mantém modos de funcionamento adequados para separar as diferentes áreas de atividade.
 
-4. Os APA cumprem os requisitos relativos à segurança dos sistemas de rede e informação estabelecidos no Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/36f87942-dd8f-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0012)).
+4. Os APA cumprem os requisitos relativos à segurança dos sistemas de rede e informação estabelecidos no Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/f759d033-0147-11f1-825d-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 4-A. Os APA devem estabelecer requisitos objetivos, não discriminatórios e publicamente divulgados para o acesso aos seus serviços por parte de empresas sujeitas às obrigações de transparência previstas no artigo 20.º, n.º 1, e no artigo 21.º, n.º 1.
 
