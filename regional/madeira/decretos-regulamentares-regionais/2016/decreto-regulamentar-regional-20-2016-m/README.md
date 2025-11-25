@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-08-25 | Decreto Regulamentar Regional n.º 20/2016/M |
+| 2025-11-25 | Decreto Regulamentar Regional n.º 22/2025/M |

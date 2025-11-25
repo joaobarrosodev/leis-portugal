@@ -12,7 +12,7 @@ d) Emitir pareceres e informações jurídicas, promover a preparação de proje
 
 e) Coordenar e acompanhar a tramitação processual dos diferentes procedimentos administrativos de contratação pública sujeita ao regime jurídico aplicável aos contratos públicos;
 
-f) Coordenar a utilização, gestão e manutenção dos equipamentos e viaturas ao serviço do Governo Regional e promover a aquisição e gestão dos materiais destinados à manutenção dos mesmos e às obras promovidas por administração direta;
+f) [Revogado];
 
 g) Assegurar a gestão dos recursos humanos e das instalações afetas à Direção Regional, bem como da Direção Regional do Equipamento Social e Conservação;
 
@@ -27,3 +27,5 @@ j) Programar e coordenar a implementação de medidas conducentes a promover de 
 a) Coordenar a gestão dos recursos humanos, orçamentais, e patrimoniais móveis não mecânicos, assegurando os procedimentos administrativos dessa gestão;
 
 b) Coordenar e executar o procedimento relativo à cabimentação e processamento de despesas da Direção Regional do Equipamento Social e Conservação e da Direção Regional de Planeamento, Recursos e Gestão de Obras Públicas e todas aquelas que se encontram no centro financeiro desta última, relativas a contratos da extinta Secretaria Regional do Equipamento Social, que não transitaram para outros departamentos.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto Regulamentar Regional n.º 22/2025/M - Diário da República n.º 227/2025, Série I de 2025-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2025-950872047), em vigor a partir de 2025-11-25
