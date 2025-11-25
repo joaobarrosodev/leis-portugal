@@ -26,6 +26,12 @@ f) Se sujeitar, mediante prévio consentimento, a tratamento de dependência de 
 
 7 - No caso de pessoa coletiva ou entidade equiparada arguida, o juiz pode impor a proibição de contactos, a proibição de adquirir ou usar certos objetos e a obrigação de entrega de certos objetos.
 
+8 - Se houver fortes indícios da prática dos factos descritos nos n.os 1 a 3 do artigo 215.º do Código Penal e se estiver fortemente indiciada a titularidade do imóvel por parte do queixoso, o juiz pode impor ao arguido a obrigação de restituição imediata do imóvel ao respetivo titular.
+
+9 - Quando os imóveis integrem o parque habitacional público e estiverem a ser utilizados para fins habitacionais, o órgão competente para apresentar a queixa por crime de usurpação de coisa imóvel analisa as condições socioeconómicas dos visados e, quando for o caso, ativa as respostas sociais ou habitacionais adequadas e previstas na lei e regulamentos aplicáveis, podendo prescindir da apresentação de queixa quando tiver lugar a desocupação voluntária do imóvel.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 67/2025 - Diário da República n.º 227/2025, Série I de 2025-11-24](https://diariodarepublica.pt/dr/detalhe/lei/67-2025-950872040), em vigor a partir de 2025-11-25
+
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/101-2019-124500715), em vigor a partir de 2019-09-07
