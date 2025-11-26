@@ -3,7 +3,7 @@
 | Substância sujeita a restrições | Condições de utilização | Requisitos adicionais |
 | --- | --- | --- |
 | [▼M12](http://publications.europa.eu/resource/celex/32022R2340) |  |  |
-| Extratos de chá verde contendo (-)-epigalocatequina-3-galato [(^1^)](http://publications.europa.eu/resource/cellar/accdcf4f-501c-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0007) | Uma dose diária de alimento deve conter menos de 800 mg de (-)-epigalocatequina-3-galato | O rótulo deve indicar o número máximo de doses do alimento para consumo diário e uma advertência para não se consumir uma quantidade diária igual ou superior a 800 mg de (-)-epigalocatequina-3-galato. O rótulo deve indicar o teor de (-)-epigalocatequina-3-galato por porção do alimento. O rótulo deve conter as seguintes advertências: «Não deve ser consumido se consumir no mesmo dia outros produtos que contenham chá verde». «Não deve ser consumido por mulheres grávidas ou lactantes e crianças com menos de 18 anos de idade». «Não deve ser consumido com o estômago vazio». |
+| Extratos de chá verde contendo (-)-epigalocatequina-3-galato [(^1^)](http://publications.europa.eu/resource/cellar/775779c4-d51b-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0008) | Uma dose diária de alimento deve conter menos de 800 mg de (-)-epigalocatequina-3-galato | O rótulo deve indicar o número máximo de doses do alimento para consumo diário e uma advertência para não se consumir uma quantidade diária igual ou superior a 800 mg de (-)-epigalocatequina-3-galato. O rótulo deve indicar o teor de (-)-epigalocatequina-3-galato por porção do alimento. O rótulo deve conter as seguintes advertências: «Não deve ser consumido se consumir no mesmo dia outros produtos que contenham chá verde». «Não deve ser consumido por mulheres grávidas ou lactantes e crianças com menos de 18 anos de idade». «Não deve ser consumido com o estômago vazio». |
 | [▼M11](http://publications.europa.eu/resource/celex/32022R0860) |  |  |
 | Monacolinas de arroz vermelho fermentado | Uma porção individual do produto para consumo diário deve fornecer menos de 3 mg de monacolinas de arroz vermelho fermentado. | O rótulo deve indicar o número de porções individuais do produto correspondente ao consumo diário máximo e uma advertência no sentido de não consumir uma quantidade diária igual ou superior a 3 mg de monacolinas de arroz vermelho fermentado. O rótulo deve indicar o teor de monacolinas por porção do produto. O rótulo deve conter as seguintes advertências: «Não deve ser consumido por mulheres grávidas ou lactantes, crianças com menos de 18 anos de idade e adultos com mais de 70 anos de idade»; «Consultar um médico sobre o consumo deste produto em caso de problemas de saúde»; «Não deve ser consumido se estiver a tomar medicamentos para reduzir o colesterol»; «Não deve ser consumido se já consumir outros produtos que contenham arroz vermelho fermentado». |
 | [▼M8](http://publications.europa.eu/resource/celex/32019R0649) |  |  |
@@ -12,7 +12,7 @@
 
 Parte C — Substâncias sob controlo comunitário
 
-Extratos de chá verde contendo (-)-epigalocatequina-3-galato ([^5^](http://publications.europa.eu/resource/cellar/accdcf4f-501c-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0008))
+Extratos de chá verde contendo (-)-epigalocatequina-3-galato ([^5^](http://publications.europa.eu/resource/cellar/775779c4-d51b-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0009))
 
 Monacolinas de arroz vermelho fermentado
 

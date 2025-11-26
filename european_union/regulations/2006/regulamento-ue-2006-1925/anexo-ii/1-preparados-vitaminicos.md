@@ -24,7 +24,7 @@ succinato ácido de D-alfa-tocoferilo
 
 filoquinona (fitomenadiona)
 
-menaquinona ([^*1^](http://publications.europa.eu/resource/cellar/accdcf4f-501c-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0004))
+menaquinona ([^*1^](http://publications.europa.eu/resource/cellar/775779c4-d51b-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0004))
 
 cloridrato de tiamina
 
@@ -55,6 +55,8 @@ dipalmitato de piridoxina
 ácido pteroilmonoglutâmico
 
 L-metilfolato de cálcio
+
+sal monossódico do ácido L-5-metiltetra-hidrofólico ([^*2^](http://publications.europa.eu/resource/cellar/775779c4-d51b-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0005))
 
 cianocobalamina
 

@@ -78,7 +78,7 @@ sacarato férrico
 
 ferro elementar (resultante da redução por carbonilo, electrólise ou hidrogénio)
 
-caseinato de ferro de leite ([^4^](http://publications.europa.eu/resource/cellar/accdcf4f-501c-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0005))
+caseinato de ferro de leite ([^4^](http://publications.europa.eu/resource/cellar/775779c4-d51b-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0006))
 
 carbonato cúprico
 
@@ -142,7 +142,7 @@ hidróxido de sódio
 
 sais de sódio do ácido ortofosfórico
 
-levedura enriquecida em selénio ([^*2^](http://publications.europa.eu/resource/cellar/accdcf4f-501c-11ef-acbc-01aa75ed71a1.0019.02/DOC_1#E0006))
+levedura enriquecida em selénio ([^*3^](http://publications.europa.eu/resource/cellar/775779c4-d51b-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0007))
 
 selenato de sódio
 
