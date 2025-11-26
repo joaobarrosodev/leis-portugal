@@ -86,6 +86,8 @@ taurato de magnésio
 
 acetiltaurato de magnésio
 
+L-treonato de magnésio ([^10^](http://publications.europa.eu/resource/cellar/2932c627-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0010))
+
 carbonato ferroso
 
 citrato ferroso
@@ -118,9 +120,9 @@ fosfato de amónio ferroso
 
 EDTA de sódio férrico
 
-tartarato adipato de hidróxido de ferro (nano) ([^9^](http://publications.europa.eu/resource/cellar/058693ec-146a-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0009))
+tartarato adipato de hidróxido de ferro (nano) ([^11^](http://publications.europa.eu/resource/cellar/2932c627-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0011))
 
-caseinato de ferro de leite ([^10^](http://publications.europa.eu/resource/cellar/058693ec-146a-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0010))
+caseinato de ferro de leite ([^12^](http://publications.europa.eu/resource/cellar/2932c627-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0012))
 
 taurato de ferro (II)
 
@@ -244,7 +246,7 @@ sais de potássio do ácido ortofosfórico
 
 L-selenometionina
 
-levedura enriquecida em selénio ([^11^](http://publications.europa.eu/resource/cellar/058693ec-146a-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0011))
+levedura enriquecida em selénio ([^13^](http://publications.europa.eu/resource/cellar/2932c627-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0013))
 
 ácido selenioso
 
@@ -256,7 +258,7 @@ selenito de sódio
 
 cloreto de crómio (III)
 
-levedura enriquecida em crómio ([^12^](http://publications.europa.eu/resource/cellar/058693ec-146a-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0012))
+levedura enriquecida em crómio ([^14^](http://publications.europa.eu/resource/cellar/2932c627-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0014))
 
 lactato de crómio (III) tri-hidratado
 
@@ -288,7 +290,7 @@ borato de sódio
 
 dióxido de silício
 
-ácido silícico ([^13^](http://publications.europa.eu/resource/cellar/058693ec-146a-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0013))
+ácido silícico ([^15^](http://publications.europa.eu/resource/cellar/2932c627-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0015))
 
 silício orgânico (monometilsilanotriol)
 

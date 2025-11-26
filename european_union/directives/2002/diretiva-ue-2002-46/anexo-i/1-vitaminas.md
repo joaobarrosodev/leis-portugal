@@ -18,7 +18,7 @@ Niacina (mg NE)
 
 Vitamina B6 (mg)
 
-Ácido fólico (μg) ([^3^](http://publications.europa.eu/resource/cellar/058693ec-146a-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0003))
+Ácido fólico (μg) ([^3^](http://publications.europa.eu/resource/cellar/2932c627-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0003))
 
 Vitamina B12 (μg)
 
