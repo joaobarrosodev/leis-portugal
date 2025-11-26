@@ -30,15 +30,15 @@ a) Cumprem as disposições previstas no artigo 3.º do Regulamento (CE) n.º 20
 
 b) Cumprem a legislação da União em matéria de:
 
-— monitorização de resíduos químicos, em conformidade com a Diretiva 96/23/CE do Conselho e a Decisão 97/747/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0003));
+— monitorização de resíduos químicos, em conformidade com a Diretiva 96/23/CE do Conselho e a Decisão 97/747/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0003));
 
-— limites máximos de resíduos de substâncias farmacologicamente ativas, em conformidade com o Regulamento (UE) n.º 37/2010 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0004)) e com o Regulamento de Execução (UE) 2018/470 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0005));
+— limites máximos de resíduos de substâncias farmacologicamente ativas, em conformidade com o Regulamento (UE) n.º 37/2010 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0004)) e com o Regulamento de Execução (UE) 2018/470 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0005));
 
-— substâncias proibidas e substâncias não autorizadas, em conformidade com o Regulamento (UE) n.º 37/2010 da Comissão, a Diretiva 96/22/CE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0006)) e a Decisão 2005/34/CE da Comissão ([^7^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0007));
+— substâncias proibidas e substâncias não autorizadas, em conformidade com o Regulamento (UE) n.º 37/2010 da Comissão, a Diretiva 96/22/CE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0006)) e a Decisão 2005/34/CE da Comissão ([^7^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0007));
 
 — contaminantes, em conformidade com os Regulamentos (CE) n.º 1881/2006 e (CE) n.º 124/2009 da Comissão, que fixam teores máximos para certos contaminantes nos géneros alimentícios;
 
-— resíduos de pesticidas, em conformidade com o Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0008));
+— resíduos de pesticidas, em conformidade com o Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0008));
 
 c) Não contêm perigos físicos, como corpos estranhos.
 

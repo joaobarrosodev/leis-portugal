@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-10-14 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1709 |
 | 2023-01-09 | REGULAMENTO DE EXECUÇÃO (UE) 2022/2503 |
 | 2025-08-10 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1447 |
+| 2025-11-26 | REGULAMENTO DE EXECUÇÃO (UE) 2025/2241 |

@@ -14,7 +14,7 @@ d) Inspeção visual do diafragma;
 
 e) Inspeção visual do fígado e dos gânglios linfáticos hepáticos e pancreáticos (*Lnn. portales*);
 
-f) Inspeção visual do trato gastrointestinal, do mesentério e dos gânglios linfáticos gástricos e mesentéricos (*Lnn. gastrici, mesenterici, craniales* e *caudales*); palpação dos gânglios linfáticos gástricos e mesentéricos;
+f) Inspeção visual do trato gastrointestinal, do mesentério e dos gânglios linfáticos gástricos e mesentéricos (*Lnn. gastrici, mesenterici, craniales* e *caudales*);
 
 g) Inspeção visual do baço;
 

@@ -2,7 +2,7 @@
 
 1. A marca de salubridade deve ser de forma oval, com pelo menos 6,5 cm de largura por 4,5 cm de altura, e conter as informações abaixo indicadas em carateres claramente legíveis:
 
-a) O nome do país onde está situado o estabelecimento, que pode ser escrito por extenso em maiúsculas ou indicado através de um código de duas letras de acordo com o código ISO pertinente. Todavia, no caso dos Estados-Membros ([^18^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0018)), estes códigos são BE, BG, CZ, DK, DE, EE, IE, GR, ES, FR, HR, IT, CY, LV, LT, LU, HU, MT, NL, AT, PL, PT, RO, SI, SK, FI, SE e UK(NI);
+a) O nome do país onde está situado o estabelecimento, que pode ser escrito por extenso em maiúsculas ou indicado através de um código de duas letras de acordo com o código ISO pertinente. Todavia, no caso dos Estados-Membros ([^18^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0018)), estes códigos são BE, BG, CZ, DK, DE, EE, IE, GR, ES, FR, HR, IT, CY, LV, LT, LU, HU, MT, NL, AT, PL, PT, RO, SI, SK, FI, SE e UK(NI);
 
 b) Número de aprovação do matadouro ou do estabelecimento de manuseamento de caça;
 

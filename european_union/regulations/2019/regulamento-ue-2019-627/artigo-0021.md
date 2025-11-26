@@ -2,7 +2,7 @@
 
 1.
 
-As carcaças e miudezas dos ovinos que apresentem um incisivo definitivo ou que tenham 12 meses de idade ou mais e dos caprinos com seis meses de idade ou mais devem ser submetidas aos seguintes procedimentos de inspeção *post mortem*:
+[**►M5**](http://publications.europa.eu/resource/celex/32025R2241) As carcaças e miudezas dos ovinos e caprinos que apresentem um incisivo definitivo ou que tenham 12 meses de idade ou mais devem ser submetidas aos seguintes procedimentos de inspeção *post mortem*:**◄**
 
 a) Inspeção visual da cabeça, incluindo a garganta, a boca, a língua e os gânglios linfáticos parotídeos e palpação dos gânglios linfáticos retrofaríngeos. Estes exames não são necessários se as autoridades competentes puderem garantir que a cabeça, incluindo a língua e os miolos, não se destina ao consumo humano;
 
@@ -32,7 +32,7 @@ k) Inspeção visual do úbere e dos seus gânglios linfáticos.
 
 a) Palpação da garganta, da boca, da língua e dos gânglios linfáticos parotídeos. Salvo disposição em contrário das regras de saúde animal, estes exames não são necessários se as autoridades competentes puderem garantir que a cabeça, incluindo a língua e os miolos, não se destina ao consumo humano;
 
-b) Incisão dos pulmões, traqueia, esófago e gânglios linfáticos brônquicos e mediastínicos;
+b) Incisão dos pulmões, traqueia e gânglios linfáticos brônquicos e mediastínicos;
 
 c) Incisão do coração;
 

@@ -1,6 +1,6 @@
 #### MÉTODO DE DETEÇÃO DAS TOXINAS PARALISANTES
 
-A. O teor de toxinas paralisantes (*paralytic shellfish poison* — PSP) do corpo inteiro ou de qualquer parte comestível separadamente dos moluscos bivalves deve ser determinado utilizando o método descrito na norma EN 14526 ([^19^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0019)) ou qualquer outro método validado internacionalmente reconhecido que não implique a utilização de animais vivos.
+A. O teor de toxinas paralisantes (*paralytic shellfish poison* — PSP) do corpo inteiro ou de qualquer parte comestível separadamente dos moluscos bivalves deve ser determinado utilizando o método descrito na norma EN 14526 ([^19^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0019)) ou qualquer outro método validado internacionalmente reconhecido que não implique a utilização de animais vivos.
 
 B. Os métodos acima referidos devem determinar, pelo menos, os seguintes compostos:
 
@@ -12,6 +12,6 @@ c) Toxinas descarbamoiladas dcSTX, dcNeoSTX, goniautoxinas-2 e -3 descarbamoilad
 
 B.1. Se aparecerem novos análogos das toxinas acima referidas para os quais tenha sido estabelecido um fator de equivalência de toxicidade (FET), os mesmos devem ser incluídos na análise.
 
-B.2. A toxicidade total será expressa em μg STX 2-HCL equivalente/kg e será calculada utilizando os FET recomendados no parecer mais recente da EFSA ou no relatório da FAO/OMS, mediante proposta do laboratório de referência da UE para as biotoxinas marinhas e da sua rede de laboratórios nacionais de referência e aceitação por parte da Comissão Europeia. Os FET utilizados serão publicados no sítio Web do laboratório de referência da UE para as biotoxinas marinhas ([^20^](http://publications.europa.eu/resource/cellar/fd58828f-8807-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0020));
+B.2. A toxicidade total será expressa em μg STX 2-HCL equivalente/kg e será calculada utilizando os FET recomendados no parecer mais recente da EFSA ou no relatório da FAO/OMS, mediante proposta do laboratório de referência da UE para as biotoxinas marinhas e da sua rede de laboratórios nacionais de referência e aceitação por parte da Comissão Europeia. Os FET utilizados serão publicados no sítio Web do laboratório de referência da UE para as biotoxinas marinhas ([^20^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0020));
 
 C. Em caso de contestação dos resultados, o método de referência é o método descrito na norma EN 14526, como referido na parte A.
