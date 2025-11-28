@@ -83,3 +83,7 @@
 [Anexo XXXIII — Incumprimentos de compromissos da intervenção «Uso racional de antimicrobianos»](anexo-xxxiii/anexo.md)
 
 [Anexo XXXIV — Incumprimentos de compromissos da intervenção «Práticas promotoras da biodiversidade»](anexo-xxxiv/anexo.md)
+
+[Anexo XXXV — Incumprimentos de compromissos da intervenção «Agricultura biológica - Conversão e Manutenção»](anexo-xxxv/anexo.md)
+
+[Anexo XXXVI — Incumprimentos de compromissos da intervenção «Produção Integrada»](anexo-xxxvi/anexo.md)

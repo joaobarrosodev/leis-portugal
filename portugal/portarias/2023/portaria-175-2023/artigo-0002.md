@@ -56,11 +56,11 @@ j) Incumprimentos de compromissos da intervenção «Manutenção de raças aut�
 
 3 - As reduções e exclusões aplicáveis em caso de incumprimento de compromissos relativos às intervenções referidas no artigo 2.º da Portaria n.º 54-E/2023, de 27 de fevereiro, que estabelece o regime de aplicação do Domínio «Sustentabilidade - Ecorregime» do Eixo «A - Rendimento e sustentabilidade», do PEPAC Portugal, determinam-se respetivamente nos seguintes termos:
 
-a) Incumprimentos de compromissos da intervenção «Agricultura biológica - Conversão», nos termos da tabela constante do anexo xxvi da presente portaria, da qual faz parte integrante;
+a) (Revogada.)
 
-b) Incumprimentos de compromissos da intervenção «Agricultura biológica - Manutenção», nos termos da tabela constante do anexo xxvii da presente portaria, da qual faz parte integrante;
+b) (Revogada.)
 
-c) Incumprimentos de compromissos da intervenção «Produção Integrada (PRODI) - Culturas agrícolas», nos termos da tabela constante do anexo xxviii da presente portaria, da qual faz parte integrante;
+c) (Revogada.)
 
 d) Incumprimentos de compromissos da intervenção «Maneio da pastagem permanente», nos termos da tabela constante do anexo xxix da presente portaria, da qual faz parte integrante;
 
@@ -73,3 +73,11 @@ g) Incumprimentos de compromissos da intervenção «Bem-estar animal», nos ter
 h) Incumprimentos de compromissos da intervenção «Uso racional de antimicrobianos», nos termos da tabela constante do anexo xxxiii da presente portaria, da qual faz parte integrante;
 
 i) Incumprimentos de compromissos da intervenção «Práticas promotoras da biodiversidade», nos termos da tabela constante do anexo xxxiv da presente portaria, da qual faz parte integrante.
+
+4 - As reduções e exclusões aplicáveis em caso de incumprimento de compromissos relativos às intervenções referidas no artigo 2.º da Portaria n.º 360/2024/1, de 30 de dezembro, que estabelece o regime específico do apoio a conceder, ao abrigo do artigo 70.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere às tipologias C.1.1.7, «Produção Integrada (PRODI) - culturas agrícolas», e C1.1.8, «Agricultura biológica (conversão e manutenção)», integradas na intervenção C.1.1, «Compromissos agroambientais e clima», do domínio C.1 «Gestão ambiental e climática» do eixo C «Desenvolvimento Rural» do PEPAC Portugal, determinam-se, respetivamente, nos seguintes termos:
+
+a) Incumprimentos de compromissos da intervenção «Agricultura biológica (conversão e manutenção)», nos termos da tabela constante do anexo xxxv da presente portaria, da qual faz parte integrante;
+
+b) Incumprimentos de compromissos da intervenção «Produção Integrada (PRODI) - Culturas agrícolas», nos termos da tabela constante do anexo xxxvi da presente portaria, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 426/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/426-2025-955747734), em vigor a partir de 2025-11-28, produz efeitos a partir de 2025-01-01
