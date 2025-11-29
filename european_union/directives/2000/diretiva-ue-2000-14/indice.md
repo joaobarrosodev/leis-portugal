@@ -32,8 +32,6 @@
 
 [Artigo 15.º — Organismos notificados](artigo-0015.md)
 
-[Artigo 16.º — Recolha de dados acústicos](artigo-0016.md)
-
 [Artigo 17.º — Regulamentação da utilização](artigo-0017.md)
 
 [Artigo 18.º — Comité](artigo-0018.md)
@@ -342,10 +340,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6f60c968-35d7-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 207 de 23.7.1998, p. 1. Directiva alterada pela Directiva 98/79/CE (JO L 331 de 7.12.1998, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 207 de 23.7.1998, p. 1. Directiva alterada pela Directiva 98/79/CE (JO L 331 de 7.12.1998, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6f60c968-35d7-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 123 de 12.5.2016, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6f60c968-35d7-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Um motor a trabalhar em vazio pode correr à velocidade mais baixa do motor (sem pressionar o acelerador) ou à velocidade mais baixa do motor necessária para desempenhar as funções básicas, incluindo dar a pressão hidráulica suficiente para mover a máquina ou qualquer das suas ferramentas, conforme aplicável à categoria de equipamento específica.
+> ([^3^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Um motor a trabalhar em vazio pode correr à velocidade mais baixa do motor (sem pressionar o acelerador) ou à velocidade mais baixa do motor necessária para desempenhar as funções básicas, incluindo dar a pressão hidráulica suficiente para mover a máquina ou qualquer das suas ferramentas, conforme aplicável à categoria de equipamento específica.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6f60c968-35d7-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Potência líquida ou potência efetiva é a potência do motor em kW obtida no banco de ensaios na extremidade da cambota ou seu equivalente, medida de acordo com o método de medição da potência dos motores de combustão interna especificado no Regulamento n.º 120, revisão 2, da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de motores de combustão interna a instalar em tratores agrícolas e florestais e em máquinas móveis não rodoviárias no que diz respeito à medição da potência útil, do binário útil e do consumo específico de combustível (JO L 166 de 30.6.2015, p. 170).
+> ([^4^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Potência líquida ou potência efetiva é a potência do motor em kW obtida no banco de ensaios na extremidade da cambota ou seu equivalente, medida de acordo com o método de medição da potência dos motores de combustão interna especificado no Regulamento n.º 120, revisão 2, da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de motores de combustão interna a instalar em tratores agrícolas e florestais e em máquinas móveis não rodoviárias no que diz respeito à medição da potência útil, do binário útil e do consumo específico de combustível (JO L 166 de 30.6.2015, p. 170).
