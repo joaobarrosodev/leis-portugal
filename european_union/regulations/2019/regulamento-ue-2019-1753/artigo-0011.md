@@ -42,14 +42,18 @@ Nas circunstâncias mencionadas no primeiro parágrafo, alínea a), o Estado-Mem
 
 Se o pedido de inscrição no registo ao abrigo do Regulamento (UE) 2024/1143 for recusado e tiverem sido esgotados os recursos administrativos e judiciais relacionados, ou se o pedido de inscrição no registo ao abrigo do Ato de Genebra não tiver sido apresentado, o Estado-Membro em causa solicita sem demora o cancelamento da inscrição dessa denominação de origem no registo internacional.
 
-3. No que se refere às denominações de origem de produtos que não sejam abrangidos pelo âmbito de aplicação de um dos regulamentos referidos no artigo 1.º, n.º 2, do presente regulamento, em relação aos quais não esteja prevista a proteção das indicações geográficas a nível da União, um Estado-Membro que já seja parte no Acordo de Lisboa pode manter a inscrição existente no registo internacional.
+3.
 
-Esse Estado-Membro pode também apresentar mais pedidos de inscrição no registo internacional ao abrigo do Acordo de Lisboa de tais denominações de origem originárias do seu território se estiverem reunidas as seguintes condições:
+No que se refere a uma denominação de origem originária de um Estado-Membro que seja parte no Acordo de Lisboa, de um produto abrangido pelo âmbito de aplicação do Regulamento (UE) 2023/2411, mas ainda não protegido ao abrigo desse regulamento, o Estado-Membro em causa opta, com base num pedido apresentado por uma pessoa singular ou coletiva a que se refere o artigo 5.º, n.º 2, alínea ii), do Ato de Genebra ou por um beneficiário na aceção do artigo 1.º, alínea xvii), do Ato de Genebra, ou por sua própria iniciativa, por solicitar:
 
-a) O Estado-Membro em causa notificou à Comissão o projeto de pedido de inscrição de tais denominações de origem; essa notificação deve incluir provas de que o pedido cumpre os requisitos para a inscrição ao abrigo do Acordo de Lisboa; e
+a) A inscrição dessa denominação de origem nos termos do Regulamento (UE) 2023/2411; ou
 
-b) A Comissão não emitiu parecer negativo no prazo de dois meses a contar da notificação; um parecer negativo só pode ser emitido após consulta ao Estado-Membro em causa, e nos casos excecionais e devidamente justificados em que as provas exigidas nos termos da alínea a) não demonstram suficientemente que os requisitos para a inscrição ao abrigo do Acordo de Lisboa foram cumpridos, ou nos casos em que a inscrição teria um impacto adverso na política comercial da União.
+b) O cancelamento da inscrição dessa denominação de origem no registo internacional.
 
-No caso de a Comissão solicitar mais informações sobre a notificação apresentada nos termos do segundo parágrafo, alínea a), o prazo para a Comissão agir é de um mês a contar da receção das informações solicitadas.
+O Estado-Membro em causa notifica o Instituto da sua escolha nos termos do primeiro parágrafo do presente número e apresenta o respetivo pedido até 2 de dezembro de 2026. É aplicável o procedimento de registo previsto no artigo 70.º, n.º 4, do Regulamento (UE) 2023/2411 com as devidas adaptações.
 
-A Comissão informa imediatamente os outros Estados-Membros das notificações efetuadas nos termos do segundo parágrafo, alínea a).
+No caso referido no primeiro parágrafo, alínea a), do presente número, o Estado-Membro em causa solicita a inscrição dessa denominação de origem no registo internacional, ao abrigo do Ato de Genebra, caso tenha ratificado o Ato de Genebra ou a ele aderido nos termos da autorização a que se refere o artigo 3.º da Decisão (UE) 2019/1754, no prazo de 12 meses a contar da data do registo da indicação geográfica ao abrigo do Regulamento (UE) 2023/2411.
+
+O Estado-Membro em causa verifica, em coordenação com o Instituto, junto da Secretaria Internacional, se é necessário efetuar alterações nos termos da regra 7, n.º 4, dos regulamentos comuns para efeitos do registo ao abrigo do Ato de Genebra. O Instituto autoriza o Estado-Membro em causa a prever as alterações necessárias e a notificar a Secretaria Internacional.
+
+Se o registo ao abrigo do Regulamento (UE) 2023/2411 for recusado e tiverem sido esgotados os recursos administrativos e judiciais correspondentes, ou se o pedido de inscrição no registo ao abrigo do Ato de Genebra não tiver sido apresentado nos termos do terceiro parágrafo do presente número, o Estado-Membro em causa solicita sem demora o cancelamento da inscrição dessa denominação de origem no registo internacional.

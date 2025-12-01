@@ -15,3 +15,5 @@ ii) por iniciativa própria.
 2. O ato de execução referido no n.º 1 do presente artigo é adotado pelo procedimento de exame a que se refere o artigo 15.º, n.º 2.
 
 3. A Comissão notifica, sem demora, a Secretaria Internacional do pedido de cancelamento.
+
+4. No que diz respeito às indicações geográficas de produtos artesanais e industriais, o Instituto solicita à Secretaria Internacional que cancele a inscrição no registo internacional de uma indicação geográfica originária de um Estado-Membro em qualquer uma das circunstâncias referidas no n.º 1.
