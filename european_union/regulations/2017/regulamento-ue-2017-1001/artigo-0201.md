@@ -1,0 +1,3 @@
+###### Artigo 201.º — Exame de pedidos de registo de transmissões, de licenças ou de restrições do direito de alienação do titular
+
+O Instituto transmite à Secretaria Internacional os pedidos de registo de mudanças de titularidade, de licenças ou de restrições do direito de alienação do titular, de alteração ou extinção de uma licença ou de uma eliminação de restrições do direito de alienação do titular que nele tenham sido depositados, se esses pedidos forem acompanhados de provas adequadas da transmissão, da licença, da restrição do direito de alienação ou de uma prova de que a licença se encontra extinta ou foi alterada.

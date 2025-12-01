@@ -1,0 +1,7 @@
+###### Artigo 94.º — Decisões e comunicações do Instituto
+
+1. As decisões do Instituto são fundamentadas. Essas decisões baseiam-se apenas em motivos ou provas sobre os quais as partes envolvidas tenham tido oportunidade de se pronunciar. Em caso de processo oral perante o Instituto, a decisão pode ser proferida oralmente. Posteriormente, a decisão deve ser notificada às partes por escrito.
+
+2. As decisões, comunicações ou avisos emanados do Instituto indicam o departamento ou divisão do Instituto, bem como o nome do funcionário ou funcionários responsáveis. São assinados por esse funcionário ou funcionários ou, em vez da assinatura, são validados com o selo do Instituto. O diretor-executivo pode determinar que possam ser utilizados outros meios de identificação do departamento ou divisão do Instituto e do nome do funcionário ou funcionários responsáveis, ou uma outra validação que não seja um selo, no caso de as decisões, comunicações ou avisos do Instituto serem transmitidos por fax ou por qualquer outro meio técnico de comunicação.
+
+3. As decisões do Instituto que sejam suscetíveis de recurso são acompanhadas de uma comunicação por escrito que indique que o recurso deve ser interposto por escrito no Instituto no prazo de dois meses a contar da data de notificação da decisão em causa. Essa comunicação deve chamar igualmente a atenção das partes para o disposto nos artigos 66.º, 67.º e 68.º. As partes não podem invocar qualquer omissão do Instituto de comunicar a possibilidade de recurso.

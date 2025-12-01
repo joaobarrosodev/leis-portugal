@@ -1,0 +1,7 @@
+###### Artigo 74.º — Marcas coletivas da UE
+
+1. Podem constituir marcas coletivas da União Europeia (a seguir designadas por «marcas coletivas da UE») as marcas da UE assim designadas aquando do seu depósito e próprias para distinguir os produtos ou os serviços dos membros da associação que delas é titular dos de outras empresas. Podem depositar marcas coletivas da UE as associações de fabricantes, de produtores, de prestadores de serviços ou de comerciantes que, nos termos da legislação que lhes seja aplicável, tenham capacidade, em seu próprio nome, para serem titulares de direitos e obrigações de qualquer natureza, para celebrar contratos ou realizar outros atos jurídicos, e para comparecer em juízo, ou ainda as pessoas coletivas de direito público.
+
+2. Em derrogação do artigo 7.º, n.º 1, alínea c), podem constituir marcas coletivas da UE, na acepção do n.º 1, sinais ou indicações que possam servir para designar a proveniência geográfica do produto ou serviço no comércio. Uma marca coletiva da UE não autoriza o titular a proibir que um terceiro utilize esses sinais ou indicações no comércio, desde que essa utilização seja feita de acordo com os códigos de práticas leais em matéria industrial ou comercial; em particular, essa marca não pode ser oposta a terceiros habilitados a utilizar uma denominação geográfica.
+
+3. Salvo disposição em contrário da presente secção, os capítulos I a VII e IX a XIV são aplicáveis às marcas coletivas da UE.

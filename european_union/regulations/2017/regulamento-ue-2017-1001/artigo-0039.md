@@ -1,0 +1,15 @@
+###### Artigo 39.º — Reivindicação da antiguidade da marca nacional num pedido de marca da UE ou depois do depósito do pedido
+
+1. O titular de uma marca anterior registada num Estado-Membro, incluindo as marcas registadas no território do Benelux, ou de uma marca anterior objeto de um registo internacional com efeitos num Estado-Membro, que deposite um pedido de marca idêntica para registo como marca da UE para produtos ou serviços idênticos àqueles para os quais a marca anterior foi registada, ou que estejam incluídos nesses produtos ou serviços, pode prevalecer-se, em relação à marca da UE, da antiguidade da marca anterior no que diz respeito ao Estado-Membro no qual ou para o qual a marca foi registada.
+
+2. As reivindicações de antiguidade são depositadas juntamente com o pedido de marca da UE ou no prazo de dois meses a contar da data de depósito do pedido, com indicação do Estado-Membro ou dos Estados-Membros nos quais ou para os quais a marca se encontra registada, do número e da data de apresentação do registo correspondente e dos produtos e serviços para os quais a marca foi registada. Se a antiguidade de uma ou mais marcas registadas anteriores for reivindicada no pedido, a documentação comprovativa em apoio da reivindicação de antiguidade é apresentada no prazo de três meses a contar da data de depósito do pedido. Se o requerente desejar reivindicar a antiguidade depois do depósito do pedido, a documentação comprovativa em apoio da reivindicação de antiguidade é apresentada ao Instituto no prazo de três meses a contar da receção da reivindicação de antiguidade.
+
+3. O único efeito da antiguidade, nos termos do presente regulamento, é o de, no caso do titular da marca da UE renunciar à marca anterior ou a deixar caducar, ser considerado como se continuasse a beneficiar dos mesmos direitos que teria se a marca anterior continuasse registada.
+
+4. A antiguidade reivindicada para a marca da UE caduca se a marca anterior cuja antiguidade foi reivindicada for declarada nula ou extinta. No caso de a marca anterior ser extinta, a antiguidade caduca, sob reserva de a extinção começar a produzir efeitos antes da data de depósito ou da data de prioridade da marca da UE.
+
+5. O Instituto informa o Instituto Benelux da Propriedade Intelectual ou o instituto central da propriedade industrial do Estado-Membro em causa da reivindicação efetiva da antiguidade.
+
+6. A Comissão adota atos de execução que especifiquem o tipo de documentação a apresentar para a reivindicação de antiguidade de uma marca nacional ou de uma marca registada ao abrigo de acordos internacionais com efeitos num Estado-Membro nos termos do n.º 2 do presente artigo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 207.º, n.º 2.
+
+7. O diretor-executivo pode determinar que a documentação a fornecer pelo requerente em apoio da reivindicação de antiguidade possa consistir em menos elementos do que os requeridos no âmbito das especificações adotadas nos termos do n.º 6, desde que o Instituto tenha acesso às informações exigidas a partir de outras fontes.

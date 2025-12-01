@@ -1,0 +1,7 @@
+###### Artigo 132.º — Regras específicas em matéria de conexão
+
+1. Salvo se existirem razões especiais para que o processo prossiga, um tribunal de marcas da UE a que seja submetida uma ação referida no artigo 124.º, com excepção de uma ação declarativa de não infração, suspende a instância por sua própria iniciativa, após audição das partes, ou a pedido de uma das partes e após audição das outras partes, sempre que a validade da marca da UE já tenha sido contestada num outro tribunal de marcas da UE por um pedido reconvencional ou já tenha sido apresentado ao Instituto um pedido de extinção ou de declaração de nulidade.
+
+2. Salvo se existirem razões especiais para que o processo prossiga, quando um pedido de extinção ou de declaração de nulidade for apresentado ao Instituto, este suspende a instância, por sua própria iniciativa, após audição das partes, ou a pedido de uma das partes e após audição das outras partes, sempre que a validade de marca da UE já tenha sido contestada num tribunal de marcas da UE por um pedido reconvencional. Todavia, se uma das partes no processo pendente no tribunal de marcas da UE o requerer, o tribunal pode, após audição das outras partes, suspender o processo. Nesse caso, o Instituto prossegue o processo perante ele pendente.
+
+3. Sempre que o tribunal de marcas da UE suspender o processo, pode ordenar medidas provisórias e cautelares aplicáveis durante o período de suspensão.

@@ -1,0 +1,3 @@
+###### Artigo 99.º — Notificação da perda de direitos
+
+Se o Instituto considerar que do presente regulamento, ou dos atos adotados nos termos do presente regulamento, resulta uma perda de direitos sem que tenha sido tomada qualquer decisão, comunica o facto ao interessado nos termos do artigo 98.º. Este pode solicitar que seja tomada uma decisão sobre a questão no prazo de dois meses a contar da notificação da comunicação, se considerar que a conclusão do Instituto é incorreta. O Instituto só adota uma tal decisão caso não concorde com a opinião do requerente; caso contrário, corrige a sua conclusão e informa o requerente da sua decisão.
