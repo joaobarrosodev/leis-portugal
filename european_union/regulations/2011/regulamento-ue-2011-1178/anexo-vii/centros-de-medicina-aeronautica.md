@@ -4,7 +4,7 @@ A presente subparte estabelece os requisitos adicionais a cumprir por uma organi
 
 a) Fornecer conhecimentos médicos aeronáuticos e formação prática aos AME;
 
-b) Emitir certificados médicos e relatórios médicos sobre a tripulação de cabina, incluindo certificados médicos iniciais de classe 1, ou certificados médicos de classe 3 em conformidade com o Regulamento (UE) 2015/340 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0034)), ou ambos, consoante o caso.
+b) Emitir certificados médicos e relatórios médicos sobre a tripulação de cabina, incluindo certificados médicos iniciais de classe 1, ou certificados médicos de classe 3 em conformidade com o Regulamento (UE) 2015/340 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#E0034)), ou ambos, consoante o caso.
 
 Os pedidos de certificados de AeMC devem:
 

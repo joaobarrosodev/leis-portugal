@@ -354,7 +354,7 @@
 
 ### CERTIFICADO DE CENTRO DE MEDICINA AERONÁUTICA (AEMC)
 
-### União Europeia ([^9^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0025))
+### União Europeia ([^9^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#E0025))
 
 ### Autoridade competente
 
@@ -368,7 +368,7 @@
 
 ### CERTIFICADO DE EXAMINADORES MÉDICOS AERONÁUTICOS (AME)
 
-### União Europeia ([^12^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0029))
+### União Europeia ([^12^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#E0029))
 
 ### Autoridade Competente
 
@@ -412,34 +412,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2018/395 da Comissão, de 13 de março de 2018, que estabelece regras pormenorizadas para as operações aéreas com balões, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 71 de 14.3.2018, p. 10).
+> ([^1^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2018/395 da Comissão, de 13 de março de 2018, que estabelece regras pormenorizadas para as operações aéreas com balões, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 71 de 14.3.2018, p. 10).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/1976 da Comissão, de 14 de dezembro de 2018, que estabelece regras pormenorizadas para as operações aéreas com planadores, em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho (JO L 326 de 20.12.2018, p. 64).
+> ([^2^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/1976 da Comissão, de 14 de dezembro de 2018, que estabelece regras pormenorizadas para as operações aéreas com planadores, em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho (JO L 326 de 20.12.2018, p. 64).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento Delegado (UE) 2020/723 da Comissão de 4 de março de 2020 que estabelece regras pormenorizadas no que diz respeito à aceitação da certificação de pilotos de países terceiros e que altera o Regulamento (UE) n.º 1178/2011 (JO L 170 de 2.6.2020, p. 1, ELI: [http://data.europa.eu/eli/reg_del/2020/723/oj](http://data.europa.eu/eli/reg_del/2020/723/oj)).
+> ([^3^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento Delegado (UE) 2020/723 da Comissão de 4 de março de 2020 que estabelece regras pormenorizadas no que diz respeito à aceitação da certificação de pilotos de países terceiros e que altera o Regulamento (UE) n.º 1178/2011 (JO L 170 de 2.6.2020, p. 1, ELI: [http://data.europa.eu/eli/reg_del/2020/723/oj](http://data.europa.eu/eli/reg_del/2020/723/oj)).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2018/1065 da Comissão, de 27 de julho de 2018, que altera o Regulamento (UE) n.º 1178/2011 no respeitante à validação automática das licenças de tripulante de voo da União e à formação sobre descolagem e aterragem (JO L 192 de 30.7.2018, p. 31).
+> ([^4^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2018/1065 da Comissão, de 27 de julho de 2018, que altera o Regulamento (UE) n.º 1178/2011 no respeitante à validação automática das licenças de tripulante de voo da União e à formação sobre descolagem e aterragem (JO L 192 de 30.7.2018, p. 31).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 243 de 27.9.2003, p. 6.
+> ([^5^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 243 de 27.9.2003, p. 6.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010 e (UE) n.º 376/2014 e as Diretivas 2014/30/UE e 2014/53/UE do Parlamento Europeu e do Conselho, e revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento (CEE) n.º 3922/91 do Conselho (JO L 212 de 22.8.2018, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010 e (UE) n.º 376/2014 e as Diretivas 2014/30/UE e 2014/53/UE do Parlamento Europeu e do Conselho, e revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento (CEE) n.º 3922/91 do Conselho (JO L 212 de 22.8.2018, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
+> ([^7^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0022)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Regulamento (CE) n.o 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0023)) Regulamento (CE) n.o 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Suprimir «União Europeia» no caso de países terceiros ou AESA.
+> ([^9^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0025)) Suprimir «União Europeia» no caso de países terceiros ou AESA.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0026)) Referência ao Regulamento (UE) n.º 1178/2011 ou ao Regulamento (UE) 2015/340 deve ser alterada de acordo com o âmbito do certificado.
+> ([^10^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0026)) Referência ao Regulamento (UE) n.º 1178/2011 ou ao Regulamento (UE) 2015/340 deve ser alterada de acordo com o âmbito do certificado.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0027)) Este anexo pode ser emitido como parte do certificado AeMC ou como documento separado.
+> ([^11^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0027)) Este anexo pode ser emitido como parte do certificado AeMC ou como documento separado.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0029)) No caso de países terceiros, eliminar a designação «União Europeia».
+> ([^12^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0029)) No caso de países terceiros, eliminar a designação «União Europeia».
 
-> ([^13^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0030)) Referências ao Regulamento (UE) n.º 1178/2011 ou ao Regulamento (UE) 2015/340, assim como à Parte MED e à Parte ATCO.MED, devem ser alteradas de acordo com o âmbito do certificado.
+> ([^13^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0030)) Referências ao Regulamento (UE) n.º 1178/2011 ou ao Regulamento (UE) 2015/340, assim como à Parte MED e à Parte ATCO.MED, devem ser alteradas de acordo com o âmbito do certificado.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0031)) Formato do prazo de validade: dia/mês/ano.
+> ([^14^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0031)) Formato do prazo de validade: dia/mês/ano.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0032)) Este anexo pode ser emitido como parte do certificado de AME ou como documento separado.
+> ([^15^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0032)) Este anexo pode ser emitido como parte do certificado de AME ou como documento separado.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/bb56c031-d506-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0034)) Regulamento (UE) 2015/340 da Comissão, de 20 de fevereiro de 2015, que estabelece os requisitos técnicos e os procedimentos administrativos relativos às licenças e aos certificados dos controladores de tráfego aéreo, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, que altera o Regulamento de Execução (UE) n.º 923/2012 da Comissão, e que revoga o Regulamento (UE) n.º 805/2011 da Comissão (JO L 63 de 6.3.2015, p. 1, ELI: [http://data.europa.eu/eli/reg/2015/340/oj](http://data.europa.eu/eli/reg/2015/340/oj)).
+> ([^16^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#src.E0034)) Regulamento (UE) 2015/340 da Comissão, de 20 de fevereiro de 2015, que estabelece os requisitos técnicos e os procedimentos administrativos relativos às licenças e aos certificados dos controladores de tráfego aéreo, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, que altera o Regulamento de Execução (UE) n.º 923/2012 da Comissão, e que revoga o Regulamento (UE) n.º 805/2011 da Comissão (JO L 63 de 6.3.2015, p. 1, ELI: [http://data.europa.eu/eli/reg/2015/340/oj](http://data.europa.eu/eli/reg/2015/340/oj)).
