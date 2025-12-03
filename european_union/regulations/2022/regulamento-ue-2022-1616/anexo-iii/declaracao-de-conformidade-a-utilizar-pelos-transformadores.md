@@ -25,7 +25,7 @@
 | 3.2.3 | Duração e temperatura de tratamento e armazenagem em contacto com o alimento |  |  |  |  |
 | 3.2.4 | O maior rácio entre a área superficial em contacto com o alimento e o volume para o qual foi verificada a conformidade |  |  |  |  |
 | 3.2.5 | Lista de substâncias adicionadas com limites de migração; acrescentar as linhas necessárias. [Nota: o número do material destinado a entrar em contacto com alimentos (FCM) e o limite de migração específica (LME) podem não existir para determinadas substâncias] | FCM n.º* | Outra designação (n.º CAS, nome químico) | LME* (mg/kg de alimento) |  |
-| 3.2.6 | Outras informações e instruções pertinentes, nomeadamente em conformidade com os pontos 7 e 9 do anexo IV do Regulamento (UE) n.º 10/2011 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0011) |  |  |  |  |
+| 3.2.6 | Outras informações e instruções pertinentes, nomeadamente em conformidade com os pontos 7 e 9 do anexo IV do Regulamento (UE) n.º 10/2011 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/1e829b92-eb37-11f0-8d3c-01aa75ed71a1.0020.02/DOC_1#E0011) |  |  |  |  |
 | 3.2.7 | O plástico reciclado a que se aplica a presente declaração está contido numa camada de um material ou objeto multicamadas sujeito, respetivamente, ao artigo 13.º ou 14.º do Regulamento (UE) n.º 10/2011 que contém plástico fabricado em conformidade com esse regulamento noutra(s) camada(s). Existe uma declaração de conformidade separada, nos termos do artigo 15.º do mesmo regulamento, relativa a essa(s) camada(s), que tem de ser tida em conta. | □ |  |  |  |
 | Secção 4: assinatura |  |  |  |  |  |
 | 4.1 Assinatura e carimbo da empresa |  |  |  |  |  |

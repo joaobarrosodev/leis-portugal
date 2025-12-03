@@ -6,7 +6,7 @@
 
 3.
 
-Os recipientes de plástico reciclado entregues aos transformadores devem ser rotulados. O rótulo deve ostentar o símbolo definido no anexo II do Regulamento (CE) n.º 1935/2004, seguido de:
+[**►M2**](http://publications.europa.eu/resource/celex/32025R2269) O plástico reciclado entregue aos transformadores deve ostentar um rótulo aposto em cada recipiente, mostrando o símbolo definido no anexo II do Regulamento (CE) n.º 1935/2004, seguido de:**◄**
 
 a) O símbolo e o número de registo do equipamento de descontaminação em que o plástico reciclado foi fabricado em conformidade com o artigo 24.º;
 

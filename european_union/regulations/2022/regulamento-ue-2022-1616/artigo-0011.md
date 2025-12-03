@@ -10,4 +10,4 @@
 
 5. O reciclador deve ter uma ficha de síntese da monitorização da conformidade devidamente preenchida com base no modelo fornecido pelo criador em conformidade com o artigo 10.º, n.º 5.
 
-6. As informações suplementares referidas no n.º 3, incluindo qualquer documentação de apoio, e a ficha de síntese da monitorização da conformidade a que se refere o n.º 4 devem ser fornecidas ao criador e às autoridades competentes, a pedido destes.
+6. As informações suplementares referidas no n.º 4, incluindo qualquer documentação de apoio, e a ficha de síntese da monitorização da conformidade a que se refere o n.º 5 devem ser fornecidas ao criador e às autoridades competentes, a pedido destes.

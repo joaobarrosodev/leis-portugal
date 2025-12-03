@@ -36,7 +36,7 @@ Titular da autorização? (Sim/Não/Não aplicável)
 
 Número de Registo UE, ou seja, número de autorização do processo de reciclagem («RAN»), número da tecnologia nova («NTN»)
 
-| Nome do titular da autorização [(^*1^)](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0006)/do criador da tecnologia [(^*2^)](http://publications.europa.eu/resource/cellar/41a746df-0458-11f0-9503-01aa75ed71a1.0001.02/DOC_1#E0007), conforme aplicável |  |
+| Nome do titular da autorização [(^*1^)](http://publications.europa.eu/resource/cellar/1e829b92-eb37-11f0-8d3c-01aa75ed71a1.0020.02/DOC_1#E0006)/do criador da tecnologia [(^*2^)](http://publications.europa.eu/resource/cellar/1e829b92-eb37-11f0-8d3c-01aa75ed71a1.0020.02/DOC_1#E0007), conforme aplicável |  |
 | --- | --- |
 | Endereço |  |
 | Dados de contacto |  |

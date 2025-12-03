@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Parecer da Autoridade
 
-1. A Autoridade deve publicar um parecer no prazo de seis meses a contar da receção de um pedido válido sobre se o processo de reciclagem é capaz de aplicar a tecnologia de reciclagem adequada que utiliza para que os materiais e objetos de plástico com ele fabricados cumpram o disposto no artigo 3.º do Regulamento (CE) n.º 1935/2004 e sejam seguros do ponto de vista microbiológico.
+1. [**►M2**](http://publications.europa.eu/resource/celex/32025R2269) A Autoridade deve formular um parecer no prazo de seis meses, a contar da receção de um pedido válido, sobre se o processo de reciclagem é capaz de aplicar a tecnologia de reciclagem adequada que utiliza para que os materiais e objetos de plástico com ele fabricados cumpram o disposto no artigo 3.º do Regulamento (CE) n.º 1935/2004 e sejam seguros do ponto de vista microbiológico.**◄**
 
 A Autoridade pode prorrogar o prazo previsto no primeiro parágrafo por um período máximo de mais seis meses. Nesse caso, deve dar ao requerente, à Comissão e aos Estados-Membros uma explicação para tal prorrogação.
 

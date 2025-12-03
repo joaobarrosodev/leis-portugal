@@ -16,7 +16,7 @@ d) Um diagrama de tubagens e instrumentação do processo de descontaminação, 
 
 3.
 
-Para efeitos do n.º 1, alínea b), a documentação de apoio deve incluir, pelo menos, os seguintes elementos:
+Para efeitos do n.º 1, alínea b), a informação suplementar deve incluir, pelo menos, os seguintes elementos:
 
 a) Informações sobre o nível de contaminação inerente presente nos materiais plásticos de partida e informações sobre outros tipos de contaminação e respetivos níveis, em especial se, com base no artigo 11.º, n.º 3, os materiais plásticos de partida não satisfizerem um ou mais dos requisitos estabelecidos no artigo 6.º;
 
