@@ -6,15 +6,15 @@ a) Consideram-se elegíveis os custos totais do investimento ou os sobrecustos d
 
 b) Para intervenções que não sejam em edifícios, os custos ou os sobrecustos de investimento são determinados da seguinte forma:
 
-i) Caso o investimento consista num investimento claramente identificável que vise exclusivamente a melhoria da eficiência energética, para o qual não exista um cenário contrafactual energeticamente menos eficiente, os custos elegíveis devem ser os custos totais do investimento;
+i) Caso o investimento consista num investimento claramente identificável que vise exclusivamente um nível mais elevado de eficiência energética ou de proteção do ambiente, para os quais não exista um cenário contrafactual energeticamente menos eficiente ou menos protetor do ambiente, consoante o caso, os custos elegíveis devem ser os custos totais do investimento, sendo as taxas base de financiamento aplicáveis e as majorações previstas na alínea a) do n.º 1 do artigo 87.º reduzidas em 50 %;
 
-ii) Em todos os outros casos, os custos elegíveis correspondem aos custos associados à eficiência energética, calculados pela diferença entre os custos do investimento que se pretende realizar, mais eficiente energeticamente, e os custos de investimento que seria efetuado na ausência do auxílio num cenário contrafactual, menos favorável em termos de eficiência energética;
+ii) Em todos os outros casos, os custos elegíveis são os sobrecustos de investimento necessários para alcançar o nível mais elevado de eficiência energética ou um nível mais elevado de proteção do ambiente, sendo determinados comparando os custos do investimento com os do cenário contrafactual que ocorreria na ausência do auxílio;
 
-c) Para intervenções em edifícios, os custos elegíveis correspondem aos custos totais de investimento, que podem combinar os seguintes tipos:
+c) Tratando-se de investimentos com intervenções no domínio da eficiência energética em edifícios, os custos elegíveis correspondem aos custos totais de investimento, que podem combinar as seguintes categorias:
 
 i) Instalação de equipamentos integrados que gerem eletricidade, aquecimento ou refrigeração a partir de fontes de energia renováveis, incluindo, entre outros, painéis fotovoltaicos e bombas de calor;
 
-ii) Instalação de equipamentos para o armazenamento da energia gerada pelas instalações de energia renovável, sendo que o equipamento de armazenamento deve absorver pelo menos 75 % da sua energia de uma instalação de geração de energia renovável conectada diretamente, anualmente;
+ii) Instalação de equipamentos para o armazenamento da energia gerada pelas instalações de energia renovável, sendo que o equipamento de armazenamento deve absorver, anualmente, pelo menos 75 % da sua energia a partir da instalação de geração de energia renovável conectada diretamente;
 
 iii) Ligação a sistemas de aquecimento e/ou arrefecimento urbano energeticamente eficiente e equipamento associado;
 
@@ -24,15 +24,15 @@ v) Instalação de equipamentos para a digitalização do edifício, em especial
 
 vi) Investimentos em telhados verdes e equipamentos para retenção e aproveitamento da água da chuva;
 
-d) Consideram-se elegíveis as seguintes despesas, desde que diretamente relacionadas com o desenvolvimento da operação:
+d) (Revogada.)
 
-i) Ativos corpóreos, nomeadamente com a aquisição, substituição ou adaptação de equipamentos ou sistemas, podendo incluir, de forma complementar, instalações de energia renovável e intervenções na otimização energética dos edifícios, devendo, nestes casos, cumprir a legislação nacional em matéria de NZEB (Nearly-Zero Energy Building ou Edifícios com necessidades energéticas quase nulas);
+i) (Revogada.)
 
-ii) Ativos incorpóreos, incluindo a aquisição ou o desenvolvimento de soluções digitais, software, tecnologias inteligentes ou licenças;
+ii) (Revogada.)
 
-iii) Outras despesas de investimento, incluindo despesas com a intervenção de contabilistas certificados ou de revisores oficiais de contas, na validação da despesa dos pedidos de pagamento; estudos, diagnósticos e auditorias, designadamente energéticas e certificações.
+iii) (Revogada.)
 
-2 - Na tipologia de operação «Investimento Produtivo Verde», consideram-se elegíveis as despesas referidas no artigo 25.º
+2 - Na tipologia de operação ‘Investimento Produtivo Verde’, consideram-se elegíveis as despesas referidas no artigo 25.º, sendo que no caso em que o apoio assume um formato híbrido, as despesas elegíveis são financiadas através do presente sistema de incentivos e do Instrumento Financeiro, assegurando o respeito pelos limites máximos de auxílio.
 
 3 - Na tipologia de operação «Qualificação Verde das PME», consideram-se elegíveis as seguintes despesas, desde que diretamente relacionadas com o desenvolvimento da operação:
 
@@ -48,4 +48,4 @@ e) No caso das operações em conjunto ou em parceria, custos com o acompanhamen
 
 4 - No caso da tipologia de operação «Qualificação Verde das PME», não são elegíveis custos diretamente relacionados com a área produtiva ou operacional dos beneficiários.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

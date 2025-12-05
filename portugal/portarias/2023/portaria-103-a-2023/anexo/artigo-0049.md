@@ -18,7 +18,7 @@ ii) Ser realizada em colaboração efetiva entre uma empresa e uma ou mais ENESI
 
 iii) Os respetivos resultados são amplamente divulgados através de conferências, publicação em revistas científicas, repositórios de acesso livre ou programas informáticos gratuitos ou públicos, para efeitos de aferição da existência de "Divulgação Ampla dos Resultados".
 
-c) «Localização da operação»: até 15 p.p. a atribuir às operações localizadas nas regiões Norte, Centro ou Alentejo e até 5 p.p. a atribuir às operações localizadas nas zonas c) do mapa de auxílios com finalidade regional 2022-2027 aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 100752 e n.º SA. 106697);
+c) ‘Localização da operação’: até 15 p.p. a atribuir às operações localizadas nas regiões Norte, Centro ou Alentejo e até 5 p.p. a atribuir às operações localizadas nas zonas c) do mapa de auxílios com finalidade regional 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA. 100752, n.º SA. 106697 e n.º SA. 115173);
 
 d) «Prioridades de Políticas Setoriais»: até 5 p.p. a atribuir a operações fundamentalmente orientadas para temáticas com especial relevância para políticas públicas setoriais, transversais ou territoriais, nos termos a definir em aviso para apresentação de candidaturas.
 
@@ -44,6 +44,6 @@ c) Os organismos ou infraestruturas de investigação recebem uma compensação 
 
 10 - O incentivo a atribuir às operações resulta da aplicação das taxas referidas no presente artigo às despesas elegíveis de cada beneficiário, quando aplicável.
 
-> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09, produz efeitos a partir de 2023-04-13
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09, produz efeitos a partir de 2023-04-13

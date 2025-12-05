@@ -4,8 +4,10 @@
 
 a) Decisão de investimento: o financiamento incentiva a adoção de uma decisão de investimento positiva, uma vez que, de outra forma, o investimento não seria suficientemente rentável para que o beneficiário o realizasse na região em causa; ou
 
-b) Decisão de localização: o financiamento incentiva a realização do investimento projetado na região relevante, em detrimento de outra, visto compensar as desvantagens e os custos líquidos associados à implantação nessa região.
+b) Decisão de localização: o financiamento incentiva a realização do investimento projetado na região relevante, em detrimento de outra, visto compensar as desvantagens e os custos líquidos associados à implantação nessa região;
+
+c) Decisão de sustentabilidade ambiental: o financiamento incentiva o beneficiário a alterar o seu comportamento ou a participar numa atividade económica suplementar ou numa atividade económica mais respeitadora do ambiente, na qual não participaria sem os auxílios ou participaria de maneira limitada ou diferente.
 
 2 - Caso não se demonstre o efeito de incentivo nos termos do número anterior, para as operações localizadas nas NUTS II Norte, Centro e Alentejo considera-se que há efeito de incentivo quando, na ausência do financiamento, a realização do investimento na respetiva região não teria sido suficientemente rentável para o beneficiário, resultando no encerramento de um estabelecimento existente nessa região.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

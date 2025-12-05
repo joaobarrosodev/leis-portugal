@@ -6,6 +6,10 @@
 
 ## ANEXO — REGULAMENTO ESPECÍFICO DA ÁREA TEMÁTICA INOVAÇÃO E TRANSIÇÃO DIGITAL, NO ÂMBITO DOS SISTEMAS DE INCENTIVOS DO PORTUGAL 2030
 
+[Artigo 97.º-A — Obrigações dos beneficiários](anexo/artigo-0097-a.md)
+
+[Artigo 167.º-A — Receitas](anexo/artigo-0167-a.md)
+
 ## Título I — Disposições gerais
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)

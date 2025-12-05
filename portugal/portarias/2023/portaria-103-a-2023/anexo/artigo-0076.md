@@ -26,7 +26,7 @@ c) Não ser adquiridos a empresas sedeadas em países, territórios e regiões c
 
 d) Para as despesas das alíneas a) e b) do número anterior, ser amortizáveis e incluídas nos ativos da empresa beneficiária.
 
-3 - Em casos devidamente justificados pelo objetivo da operação, as operações podem ainda incluir a construção de edifícios, obras de remodelação e outras construções.
+3 - Em casos devidamente justificados pelo objetivo da operação, as operações podem ainda incluir despesas com construção de edifícios, obras de remodelação e outras construções, as quais, quando sujeitas a procedimento administrativo de comunicação prévia, nos termos do regime jurídico da urbanização e edificação, apenas são elegíveis, quando comprovada a apresentação da comunicação prévia, não rejeitada pela entidade competente.
 
 4 - No que se refere às despesas elegíveis definidas na alínea g) e nas despesas elegíveis previstas na alínea d) do n.º 1, nos custos associados às deslocações, podem ser utilizadas OCS, nos termos a definir em aviso para apresentação de candidatura.
 
@@ -45,5 +45,7 @@ d) Os trabalhadores a contratar não terem tido vínculo de trabalho com a empre
 e) Não corresponder a postos de trabalho de gerentes, administradores e/ou sócios das empresas beneficiárias.
 
 7 - A elegibilidade das despesas referidas no n.º 5 depende da demonstração, por parte do beneficiário, da criação líquida de postos de trabalho.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

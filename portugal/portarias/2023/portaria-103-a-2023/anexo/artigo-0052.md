@@ -10,6 +10,8 @@ a) Ter por objetivo a produção de bens de alta ou média-alta intensidade tecn
 
 b) Estar inseridos em domínios prioritários de especialização inteligente;
 
-c) Corresponder a um investimento inicial, ou a um investimento inicial a favor de uma nova atividade económica, conforme definido no n.º 2 do artigo 19.º
+c) Corresponder a um investimento inicial, ou a um investimento inicial a favor de uma nova atividade económica, conforme definido no artigo 19.º
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+4 - A presente tipologia pode incluir operações às quais tenha sido atribuído um Selo de Soberania, nos termos a definir em aviso de apresentação de candidaturas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

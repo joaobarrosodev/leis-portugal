@@ -20,10 +20,10 @@ c) No caso do SI Transição Climática e Energética, apresentar um custo total
 
 a) No caso de visarem uma alteração fundamental no processo de produção, os custos elegíveis devem exceder a amortização e depreciação dos ativos associados à atividade a modernizar no decurso dos três exercícios fiscais precedentes, conforme previsto no n.º 7 do artigo 14.º do Regulamento (UE) n.º 651/2014, de 17 de junho, na redação atual;
 
-b) No caso de estarem localizadas nas NUTS II de Lisboa e Algarve, nos territórios previstos no mapa de auxílios com finalidade regional para 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA. 100752 e n.º SA.106697), apenas são elegíveis se consubstanciarem um investimento inicial que crie uma nova atividade económica na região em causa, conforme n.º 3 do artigo 14.º do Regulamento (UE) n.º 651/2014, de 17 de junho, na sua redação atual.
+b) No caso de estarem localizadas nas NUTS II de Lisboa e Algarve, nos territórios previstos no mapa de auxílios com finalidade regional para 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA. 100752, n.º SA.106697 e n.º SA.115173), apenas são elegíveis se consubstanciarem um investimento inicial que crie uma nova atividade económica na região em causa, conforme n.º 3 do artigo 14.º do Regulamento (UE) n.º 651/2014, de 17 de junho, na sua redação atual.
 
 7 - No regime contratual de investimento podem ser aplicadas regras diferentes das previstas no presente diploma quando os beneficiários demonstrem a existência, no âmbito dos fundos europeus, de regime de incentivos ao investimento nas empresas mais favorável noutro país da União Europeia, sem prejuízo do cumprimento das regras de auxílios de Estado, incluindo a respetiva notificação, e das regras de elegibilidade estabelecidas nos programas.
 
-> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09

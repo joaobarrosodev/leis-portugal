@@ -8,6 +8,6 @@ b) Aumento da criação de conhecimento para resposta a desafios empresariais e 
 
 c) Aumento da valorização económica do conhecimento.
 
-2 - Os apoios atribuídos ao abrigo do presente sistema de apoio enquadram-se no Objetivo Específico 1.1 «Desenvolver e reforçar as capacidades de investigação e inovação e a adoção de tecnologias avançadas» do FEDER.
+2 - Os apoios atribuídos ao abrigo do presente sistema de apoio enquadram-se nos Objetivos Específicos 1.1 ‘Desenvolver e reforçar as capacidades de investigação e inovação e a adoção de tecnologias avançadas’ e 1.6 ‘Apoiar investimentos que contribuam para os objetivos da Plataforma de Tecnologias Estratégicas para a Europa (STEP) a que se refere o artigo 2.º do Regulamento (UE) 2024/795 do Parlamento Europeu e do Conselho’ do FEDER.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

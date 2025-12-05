@@ -24,10 +24,12 @@ e) Custos de obtenção, validação e defesa de patentes e outros registos de p
 
 f) Formação de recursos humanos;
 
-g) Outras despesas relacionadas com a promoção da internacionalização, incluindo a prospeção e captação de novos clientes e ações de promoção realizadas em mercados externos;
+g) (Revogada.)
 
-h) No caso das candidaturas em conjunto, custos com o acompanhamento e desenvolvimento da operação, incluindo ações de divulgação, sensibilização e disseminação dos resultados, estudos e custos com pessoal.
+h) No caso das candidaturas em conjunto, custos gerais adicionais com a gestão da parceria designadamente com o acompanhamento e desenvolvimento da operação, incluindo ações de divulgação, sensibilização e disseminação dos resultados, estudos e custos com pessoal.
 
 2 - Não são elegíveis custos diretamente relacionados com a área produtiva ou operacional dos beneficiários.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

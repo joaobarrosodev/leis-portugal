@@ -1,6 +1,6 @@
 ###### Artigo 103.º — Elegibilidade das operações
 
-Para além dos requisitos de elegibilidade fixados no artigo 19.º do Decreto-Lei n.º 20-A/2023, de 22 de março, e no artigo 7.º, as operações elegíveis à tipologia de intervenção «Formação empresarial conjunta», devem ainda cumprir os seguintes requisitos:
+Para além dos requisitos de elegibilidade fixados no artigo 19.º do Decreto-Lei n.º 20-A/2023, de 22 de março, e no artigo 7.º, as operações elegíveis à tipologia de intervenção ‘Formação empresarial conjunta’ e ‘Formação de executivos’ devem ainda cumprir os seguintes requisitos:
 
 a) Cada candidatura deve abranger, no mínimo, 10 empresas a intervencionar, salvo em situações devidamente fundamentadas e aceites pela autoridade de gestão;
 
@@ -12,4 +12,4 @@ d) Identificar as competências internas e externas necessárias ao desenvolvime
 
 e) Os grupos formativos podem ser organizados em modelos de formação interempresas ou intraempresas, sendo que, nas operações que recorram à metodologia de formação-ação, a componente de formação realizada individualmente nas empresas participantes (on the job), só pode ser organizada em modelo intraempresa.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

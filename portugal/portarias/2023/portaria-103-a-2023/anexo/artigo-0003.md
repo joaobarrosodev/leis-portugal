@@ -2,7 +2,7 @@
 
 Para efeitos do disposto no presente Regulamento, e sem prejuízo das definições constantes do artigo 3.º do Decreto-Lei n.º 20-A/2023, de 22 de março, entende-se por:
 
-a) «Atividade económica da operação», o código de atividade da Classificação Portuguesa das Atividades Económicas, Revisão 3 (CAE Rev.3) onde se insere a operação, podendo o mesmo corresponder à CAE principal ou secundária da empresa ou a uma nova CAE da empresa, devendo, neste último caso, o beneficiário demonstrar na conclusão da operação a existência de volume de negócios na CAE selecionada;
+a) ‘Atividade económica da operação’, o código de atividade da classificação portuguesa das atividades económicas, Revisão 4 (CAE Rev.4) onde se insere a operação, podendo o mesmo corresponder à CAE principal ou secundária da empresa ou a uma nova CAE da empresa, devendo, neste último caso, o beneficiário demonstrar na conclusão da operação a existência de volume de negócios na CAE selecionada;
 
 b) «Bens em estado de uso» ou «bens em segunda mão», todos os bens suscetíveis de reutilização no estado em que se encontram ou após reparação, com exclusão dos objetos de arte, de coleção, das antiguidades e da aquisição de ativos pertencentes a um estabelecimento que tenha cessado a sua atividade e cuja aquisição, inicial ou subsequente, não tenha sido apoiada por fundos europeus;
 
@@ -26,17 +26,7 @@ k) «Micro, pequenas e médias empresas (PME)», as micro, pequenas e médias em
 
 l) «Recursos humanos qualificados», corresponde aos recursos humanos titulares de nível de qualificação igual ou superior a VI, nos termos da Portaria n.º 782/2009, de 23 de julho;
 
-m) «Terceiros não relacionados com o adquirente», os terceiros sobre os quais o adquirente não tenha a possibilidade de exercer controlo ou vice-versa, decorrendo o controlo dos direitos, contratos ou outros meios que conferem, isoladamente ou em conjunto, e tendo em conta as circunstâncias de facto e de direito, a possibilidade de exercer uma influência determinante sobre uma empresa, através de:
-
-i) Direitos de propriedade ou de uso ou de fruição sobre a totalidade ou parte dos ativos de uma empresa;
-
-ii) Direitos ou contratos que conferem uma influência determinante na composição, nas deliberações ou nas decisões dos órgãos de uma empresa;
-
-O controlo é adquirido pelas pessoas ou pelas empresas:
-
-i) Que sejam titulares desses direitos ou beneficiários desses contratos; ou
-
-ii) Que, não sendo titulares desses direitos nem beneficiários desses contratos, tenham o poder de exercer os direitos deles decorrentes;
+m) (Revogada.)
 
 n) «Auditoria energética», procedimento sistemático através do qual se obtêm conhecimentos adequados sobre o perfil atual de consumo de energia de um edifício ou de um conjunto de edifícios, de uma atividade e/ou instalação industrial, comercial ou de serviços públicos ou privados, se identificam e quantificam as oportunidades de economias de energia com boa relação custo-eficácia e se dão a conhecer os resultados;
 
@@ -90,6 +80,16 @@ cc) «Renovação de grau médio», renovação no edificado que conduza a uma p
 
 dd) «Resistência às alterações climáticas», processo destinado a evitar que as infraestruturas sejam vulneráveis aos potenciais efeitos, a longo prazo, das alterações climáticas, assegurando simultaneamente o respeito pelo princípio da «prioridade à eficiência energética» e a conformidade do nível de emissões de gases com efeito de estufa com o objetivo de neutralidade climática em 2050;
 
-ee) «Selo de excelência», rótulo de qualidade atribuído pela Comissão Europeia a uma proposta de projeto apresentada para financiamento no âmbito do programa Horizonte 2020, do programa Horizonte Europa ou de outros programas europeus, considerada como cumprindo os requisitos de qualidade desse instrumento, mas que não pôde beneficiar de apoio face ao orçamento disponível.
+ee) «Selo de excelência», rótulo de qualidade atribuído pela Comissão Europeia a uma proposta de projeto apresentada para financiamento no âmbito do programa Horizonte 2020, do programa Horizonte Europa ou de outros programas europeus, considerada como cumprindo os requisitos de qualidade desse instrumento, mas que não pôde beneficiar de apoio face ao orçamento disponível;
+
+ff) ‘Selo de Soberania’, rótulo de qualidade atribuído pela Comissão Europeia a uma proposta de projeto que contribua para a consecução de qualquer um dos objetivos da Plataforma de Tecnologias Estratégicas para a Europa (STEP), nos termos do artigo 4.º do Regulamento (UE) 2024/795 do Parlamento Europeu e do Conselho, de 29 de fevereiro;
+
+gg) ‘Captura e armazenamento de carbono’ ou ‘CAC’, um conjunto de tecnologias que possibilitam a captura do CO2 emitido pelas instalações industriais, incluindo emissões inerentes aos processos, ou a captura direta a partir do ar ambiente, o seu transporte para um local de armazenamento e a sua injeção em formações geológicas subterrâneas adequadas, para fins de armazenamento permanente;
+
+hh) ‘Captura e utilização de carbono’ ou ‘CUC’, um conjunto de tecnologias que possibilitam a captura do CO2 emitido pelas instalações industriais, incluindo emissões inerentes aos processos, ou a captura direta a partir do ar ambiente, e o seu transporte para um local destinado ao consumo de CO2 ou com vista à plena utilização do CO;
+
+ii) ‘Grande projeto de investimento’, um investimento inicial que envolva custos elegíveis superiores a 50 milhões de euros, calculados a preços e à taxa de câmbio na data em que o auxílio é concedido.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31

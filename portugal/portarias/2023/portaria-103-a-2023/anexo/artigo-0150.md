@@ -34,4 +34,6 @@ d) Estar localizado, através da sede ou de estabelecimento com atividade regula
 
 e) Evidenciar capacidade interna, em termos de recursos humanos, financeiros e outros para executar as ações propostas, sendo excluídas as candidaturas maioritariamente desenvolvidas por entidades externas aos beneficiários nas atividades de coordenação e monitorização.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+4 - No caso das agências e entidades públicas, que na prossecução da sua missão desenvolvem atividades de abrangência nacional, o requisito estabelecido na alínea d) do número anterior não é aplicável nas operações financiadas pelo Programa Inovação e Transição Digital.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

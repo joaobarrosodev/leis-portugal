@@ -6,6 +6,8 @@ a) Ativos corpóreos, incluindo a aquisição e instalação de equipamentos e s
 
 b) Ativos incorpóreos, incluindo a transferência de conhecimento tecnologia através da aquisição de direitos de patentes, nacionais e internacionais, licenças, conhecimentos técnicos não protegidos por patente, e software;
 
-c) Outras despesas de investimento, incluindo despesas com a intervenção de contabilistas certificados ou de revisores oficiais de contas, na validação da despesa dos pedidos de pagamento; estudos, diagnósticos e auditorias, designadamente energéticas e certificações.
+c) Em casos devidamente justificados, podem ainda ser elegíveis obras de remodelação e outras construções, não podendo exceder 40 % das despesas elegíveis totais da operação.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+d) Outras despesas de investimento, incluindo despesas com a intervenção de contabilistas certificados ou de revisores oficiais de contas, na validação da despesa dos pedidos de pagamento; estudos, diagnósticos e auditorias, designadamente energéticas e certificações.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

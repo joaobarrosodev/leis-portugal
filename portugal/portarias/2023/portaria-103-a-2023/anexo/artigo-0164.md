@@ -8,6 +8,8 @@
 
 a) Em 15 p.p. se a infraestrutura a apoiar se situar nas NUTS II Norte, Centro ou Alentejo;
 
-b) Em 5 p.p. se a infraestrutura a apoiar se situar nas zonas c) do mapa de auxílios com finalidade regional 2022-2027 aprovado pela Comissão Europeia (Auxílio Estatal n.º SA. 100752 e n.º SA. 106697).
+b) Em 5 p.p. se a infraestrutura a apoiar se situar nas zonas c) do mapa de auxílios com finalidade regional 2022-2027, aprovado pela Comissão Europeia (Auxílio Estatal n.º SA. 100752, n.º SA. 106697 e n.º SA. 115173).
 
-> Aditado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
+4 - Às operações enquadradas na STEP pode ser aplicada uma taxa de até 100 %, caso se verifiquem as condições previstas no n.º 2.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

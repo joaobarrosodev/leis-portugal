@@ -22,6 +22,6 @@ d) «Internacionalização de I&D», operações que visam o apoio à preparaç�
 
 2 - No âmbito da tipologia de intervenção «Infraestruturas de Ciência e Tecnologia» é suscetível de apoio a tipologia de operação «Infraestruturas Científicas», que inclui o desenvolvimento e a implementação de infraestruturas de investigação enquadradas na RIS3, bem como as consideradas no Roteiro Nacional de Infraestruturas de Investigação de Interesse Estratégico.
 
-3 - As tipologias de operação previstas no n.º 1 podem ser mobilizadas para financiar atividades de I&D decorrentes da participação em projetos, parcerias ou programas europeus de I&I, nos termos previstos na regulamentação europeia.
+3 - As tipologias de operação previstas nas alíneas a) e b) do n.º 1 podem ser mobilizadas para financiar atividades de I&D decorrentes da participação em projetos, parcerias ou programas europeus de I&I, nos termos previstos na regulamentação europeia.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

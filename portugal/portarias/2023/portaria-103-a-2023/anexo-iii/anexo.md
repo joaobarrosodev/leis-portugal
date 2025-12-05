@@ -30,17 +30,17 @@ AT - ativo total da empresa.
 
 4 - Em casos devidamente fundamentados, é admissível a apresentação de um balanço corrigido, através do qual se contemplem as especificidades relacionadas com práticas habituais no mercado, nomeadamente no que se refere a situações caracterizadas por ciclos de produção longos ou resultantes de concursos públicos.
 
-5 - As empresas que, à data da candidatura, tenham menos de um ano de atividade, assim como as que apresentem operações de elevada intensidade tecnológica, em alternativa ao cumprimento do n.º 1, devem demonstrar capacidade de financiamento da operação com capitais próprios igual ou superior a 20 % das despesas elegíveis, através do seguinte rácio:
+5 - As empresas que, à data da candidatura, tenham menos de um ano de atividade, assim como as PME reconhecidas com o estatuto legal de startup, nos termos da Lei n.º 21/2023, de 25 de maio, ou que apresentem operações de elevada intensidade tecnológica, em alternativa ao cumprimento do n.º 1, devem demonstrar capacidade de financiamento da operação com capitais próprios igual ou superior a 20 % das despesas elegíveis, através do seguinte rácio:
 
-FCP = (CP(índice p)/DE(índice p)) x 100
+FCP = (CPp/DEp) x 100
 
 em que:
 
 FCP - financiamento por capitais próprios;
 
-CP(índice p) - capital próprio da operação, incluindo novas entradas de capital (capital social, incorporação de suprimentos e prestações suplementares de capital), desde que venham a ser incorporados em capital próprio até à conclusão material e financeira da operação;
+CPp - capital próprio da operação, incluindo novas entradas de capital (capital social, incorporação de suprimentos e prestações suplementares de capital), desde que venham a ser incorporados em capital próprio até à conclusão material e financeira da operação;
 
-DE(índice p) - montante da despesa elegível da operação.
+DEp - montante da despesa elegível da operação.
 
 6 - Para efeitos da aferição do cumprimento do financiamento adequado com capitais próprios em sede de encerramento financeiro, as novas entradas de capital social, prestações suplementares e empréstimos de sócios e acionistas podem ser substituídas pelo montante dos resultados líquidos gerados pela empresa e retidos durante o período de realização da operação.
 
@@ -49,6 +49,8 @@ DE(índice p) - montante da despesa elegível da operação.
 8 - Para as PME que se constituíram como Empresários em Nome Individual há menos de um ano, por referência à data da candidatura ou à data de adesão à operação, no caso de operações em conjunto ou em parceria, no cumprimento da legislação aplicável em matéria de contabilidade simplificada, não reunindo desta forma os requisitos para aferição dos capitais próprios nos termos fixados no n.º 5, a aferição da capacidade de financiamento da operação resulta do cumprimento da seguinte condição: o volume de negócios (vendas e prestação de serviços) expectável a realizar no ano (recolhido na declaração de início de atividade) é igual ou superior a 20 % do custo elegível financiado da operação, ou da parte desse valor que cabe à PME, no caso de operações em conjunto ou em parceria.
 
 9 - Em alternativa ao disposto nos n.os 5 e 6, no caso do Sistema de Incentivos à Investigação e Desenvolvimento, as empresas que à data da candidatura tenham menos de um ano de atividade, assim como as empresas que apresentem operações de elevada intensidade tecnológica, podem, em sede de encerramento financeiro, demonstrar a sua capacidade de financiamento da operação mediante declaração do Revisor Oficial de Contas ou Contabilista Certificado.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05
 
 > Alterado pelo/a [Portaria n.º 181/2024/1 - Diário da República n.º 153/2024, Série I de 2024-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/181-2024-875899346), em vigor a partir de 2024-08-09
 

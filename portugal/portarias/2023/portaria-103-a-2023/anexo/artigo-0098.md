@@ -1,5 +1,5 @@
 ###### Artigo 98.º — Enquadramento europeu de auxílios de Estado
 
-As operações enquadradas na tipologia de operação «Produção de energia renovável» respeitam o artigo 41.º Regulamento (UE) n.º 651/2014, de 17 de junho, na redação atual.
+As operações enquadradas na tipologia de operação ‘Produção de energia renovável’ e ‘Produção de Hidrogénio Verde’ respeitam o artigo 41.º do Regulamento (UE) n.º 651/2014, de 17 de junho, na redação atual.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05

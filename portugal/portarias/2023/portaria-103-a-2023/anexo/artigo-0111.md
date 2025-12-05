@@ -6,7 +6,7 @@ a) Os recursos humanos a contratar devem ter um grau académico com nível de qu
 
 b) O grau académico dos recursos humanos a contratar deve ser atribuído por instituições do ensino superior portuguesas em programas acreditados ou obtido em instituições do ensino superior estrangeiras, desde que tenha sido reconhecido à luz do disposto no Decreto-Lei n.º 66/2018, de 16 de agosto;
 
-c) Quando estejam em causa licenciados e mestres, para além do grau académico, deverá ser evidenciada especialização profissional específica relevante para a área de contratação, no contexto empresarial ou regional em que o beneficiário se insere, sendo exigida uma experiência profissional mínima de 5 anos;
+c) Quando estejam em causa licenciados e mestres, para além do grau académico, deverá ser evidenciada especialização profissional específica relevante para a área de contratação, no contexto empresarial ou regional em que o beneficiário se insere, sendo exigida uma experiência profissional mínima de cinco anos no domínio em causa;
 
 d) Apresentar um programa de inserção dos recursos humanos na dinâmica do beneficiário, identificando os objetivos e as tarefas a atribuir, evidenciando o contributo esperado para a concretização da estratégia de inovação da empresa em matéria de processos e organização, bem como para o reforço das competências empresariais em I&D&I e para a intensificação das interações entre empresas e outras entidades do sistema nacional de I&I;
 
@@ -26,4 +26,4 @@ i) As contratações não podem corresponder a postos de trabalho de gerentes, a
 
 j) Registar uma criação líquida de postos de trabalho, ao nível dos recursos humanos altamente qualificados, calculada pela diferença entre a média mensal do ano da conclusão do projeto e a média mensal do ano pré-projeto.
 
-> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-B/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-b-2023-223573621), em vigor a partir de 2023-10-31
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 429/2025/1 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/429-2025-962603406), em vigor a partir de 2025-12-05
