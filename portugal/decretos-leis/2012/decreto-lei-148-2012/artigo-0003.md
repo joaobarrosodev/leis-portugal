@@ -32,7 +32,9 @@ m) Regulamentar, controlar e fiscalizar a atividade notarial e os atos notariais
 
 n) Colaborar com as autoridades competentes na definição e na execução das políticas de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo, bem como assegurar a disponibilização de informação sobre a identificação das pessoas singulares que detêm a propriedade e o controlo de pessoas coletivas e de centros de interesses coletivos sem personalidade jurídica, nos termos previstos na lei.
 
-o) Assegurar a receção e confirmação dos elementos necessários para a renovação das autorizações de residências e proceder à entrega das mesmas, com exceção dos pedidos formulados na Região Autónoma da Madeira.
+o) (Revogada.)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 126/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2025-962603402), em vigor a partir de 2025-12-05
 
 > Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 41/2023 - Diário da República n.º 107/2023, Série I de 2023-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), em vigor a partir de 2023-10-29
 
