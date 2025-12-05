@@ -198,7 +198,7 @@ XIV - Promoção da utilização de meios digitais
 
 Às taxas relativas aos pontos ii, iii, v, vi, vii, viii e xiii aplica-se uma redução de 25 % quando os pedidos sejam apresentados em canal digital.
 
-Às taxas relativas aos pontos ii, iii, v, vi, vii, viii e xiii aplica-se uma redução de 10 % quando os pedidos sejam apresentados com recurso a atendimento presencial assistido. Até os serviços descritos nos pontos ii, iii, v, vi, vii, viii e xiii passarem a ser prestados em canal digital, aplica-se uma redução de 25 % ao valor das taxas cobradas no atendimento presencial.
+Às taxas relativas aos pontos ii, iii, v, vi, vii, viii e xiii aplica-se uma redução de 10 % quando os pedidos sejam apresentados com recurso a atendimento digital assistido. Até os serviços descritos nos pontos ii, iii, v, vi, vii, viii e xiii passarem a ser prestados em canal digital, aplica-se uma redução de 25 % ao valor das taxas cobradas no atendimento presencial.
 
 XV - Serviço externo
 
@@ -215,3 +215,5 @@ a) Normal, com emissão até ao 5.º dia útil a contar da data da decisão de d
 b) Urgente, com emissão até ao 2.º dia útil a contar da data da decisão de deferimento da concessão ou renovação de autorização de residência - acrescem (euro) 43,66 aos montantes previstos.
 
 116935143
+
+> Retificado pelo/a [Declaração de Retificação n.º 24/2023 - Diário da República n.º 230/2023, Série I de 2023-11-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-2023-224892461), em vigor a partir de 2023-10-29, produz efeitos a partir de 2023-10-29

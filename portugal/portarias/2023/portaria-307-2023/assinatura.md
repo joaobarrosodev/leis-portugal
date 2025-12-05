@@ -1,0 +1,1 @@
+O Ministro da Administração Interna, José Luís Pereira Carneiro, em 8 de outubro de 2023. - A Ministra da Justiça, Catarina Teresa Rola Sarmento e Castro, em 7 de outubro de 2023. - A Ministra Adjunta e dos Assuntos Parlamentares, Ana Catarina Veiga dos Santos Mendonça Mendes, em 9 de outubro de 2023.

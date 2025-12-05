@@ -14,4 +14,6 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Tabela das taxas e demais encargos devidos pelos procedimentos administrativos previstos no n.º 2 do artigo 209.º da Lei n.º 23/2007, de 4 de julho](anexo/anexo.md)
