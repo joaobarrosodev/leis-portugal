@@ -22,7 +22,7 @@
 
 [Artigo 9.º-A — Forma de apuramento das categorias de entidades](artigo-0009-a.md)
 
-[Artigo 9.º-B — Pequenos grupos](artigo-0009-b.md)
+[Artigo 9.º-B — Grupos](artigo-0009-b.md)
 
 [Artigo 9.º-C — Pequenas entidades](artigo-0009-c.md)
 
