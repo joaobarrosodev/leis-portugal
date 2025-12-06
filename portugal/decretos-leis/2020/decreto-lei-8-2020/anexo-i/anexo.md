@@ -6,11 +6,13 @@
 
 2 - Sempre que a marcação prevista no número anterior não for possível nos componentes essenciais de dimensão demasiado reduzida, pode ser utilizado um tamanho inferior.
 
-3 - O alfabeto utilizado na marcação deve ser o latino.
+3 - A profundidade mínima da marcação é de, pelo menos, 0,0762 milímetros.
 
-4 - O sistema numérico utilizado na marcação deve ser o árabe.
+4 - O alfabeto utilizado na marcação deve ser o latino.
 
-5 - O código alfanumérico deve identificar:
+5 - O sistema numérico utilizado na marcação deve ser o árabe.
+
+6 - O código alfanumérico deve identificar:
 
 a) O nome do fabricante ou a marca;
 
@@ -22,8 +24,10 @@ d) O calibre; e
 
 e) O modelo, sempre que possível.
 
-6 - As carcaças ou caixas da culatra feitas de materiais não metálicos, designadamente, madeira, plástico e polímero, devem comportar uma marcação de acordo com os números anteriores, numa placa metálica permanentemente incorporada no material da carcaça ou da caixa da culatra, de modo a que:
+7 - As carcaças ou caixas da culatra feitas de materiais não metálicos, designadamente, madeira, plástico e polímero, devem comportar uma marcação de acordo com os números anteriores, numa placa metálica permanentemente incorporada no material da carcaça ou da caixa da culatra, de modo a que:
 
 a) A placa não possa ser fácil ou prontamente removida; e
 
 b) A remoção da placa destrua parcialmente a carcaça ou a caixa da culatra.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 126-A/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2025-964514220), em vigor a partir de 2025-12-06
