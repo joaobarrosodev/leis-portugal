@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-06-20 | Diretiva (UE) 2019/997 do Conselho, de 18 de junho de 2019 |
+| 2025-12-09 | DIRETIVA DELEGADA (UE) 2024/1986 |
