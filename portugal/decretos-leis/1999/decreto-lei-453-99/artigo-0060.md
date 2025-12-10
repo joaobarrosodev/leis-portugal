@@ -6,7 +6,7 @@
 
 3 - A oferta pública e a oferta particular de obrigações titularizadas estão sujeitas ao disposto no título III do Código dos Valores Mobiliários e às disposições que o complementem.
 
-4 - O pedido de aprovação de prospecto de oferta pública de distribuição de obrigações titularizadas deve ser instruído com relatório de notação de risco cujo conteúdo deve observar, com as devidas adaptações, o disposto no n.º 4 do artigo 27.º
+4 - O pedido de aprovação de prospeto de oferta pública de distribuição de obrigações titularizadas deve ser instruído com relatório de notação de risco cujo conteúdo deve observar, com as devidas adaptações, o disposto no n.º 4 do artigo 27.º
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 

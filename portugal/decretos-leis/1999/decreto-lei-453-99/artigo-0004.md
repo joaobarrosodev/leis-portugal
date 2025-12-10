@@ -22,7 +22,7 @@ d) Não serem litigiosos e não se encontrarem dados em garantia nem judicialmen
 
 7 - Os riscos e créditos suscetíveis de titularização podem ser garantidos por terceiro ou o risco de não cumprimento transferido para empresa de seguros, desde que a entidade que concede garantias ou assume responsabilidades pelo cumprimento não se encontre em relação de domínio ou de grupo com o cedente.
 
-8 - A entidade cedente fica obrigada a revelar ao cessionário os factos relevantes susceptíveis de afectar significativamente o valor global dos créditos que sejam do seu conhecimento à data da produção de efeitos da cessão.
+8 - A entidade cedente fica obrigada a revelar ao cessionário os factos relevantes suscetíveis de afetar significativamente o valor global dos créditos que sejam do seu conhecimento à data da produção de efeitos da cessão.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 

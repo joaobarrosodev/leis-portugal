@@ -2,9 +2,9 @@
 
 1 - O contrato de cessão de créditos, ou de transferência dos respetivos riscos, para titularização pode ser celebrado por documento particular, ainda que tenha por objeto ou referência créditos hipotecários.
 
-2 - Para efeitos de averbamento no registo da transmissão dos créditos hipotecários, ou outras garantias sujeitas a registo, o documento particular referido no número anterior constitui título bastante desde que contenha o reconhecimento presencial das assinaturas nele apostas, efectuado por notário ou, se existirem, pelos secretários das sociedades intervenientes.
+2 - Para efeitos de averbamento no registo da transmissão dos créditos hipotecários, ou outras garantias sujeitas a registo, o documento particular referido no número anterior constitui título bastante desde que contenha o reconhecimento presencial das assinaturas nele apostas, efetuado por notário ou, se existirem, pelos secretários das sociedades intervenientes.
 
-3 - O disposto nos números anteriores aplica-se igualmente às transmissões efectuadas nos termos das alíneas b) e c) do artigo 11.º, do n.º 5 do artigo 38.º e do artigo 45.º
+3 - O disposto nos números anteriores aplica-se igualmente às transmissões efetuadas nos termos das alíneas b) e c) do artigo 11.º, do n.º 5 do artigo 38.º e do artigo 45.º
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 

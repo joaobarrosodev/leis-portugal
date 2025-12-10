@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
+[Artigo 1.º-A — Cessão de créditos bancários para efeitos de titularização](artigo-0001-a.md)
+
 [Artigo 2.º — Intervenientes na titularização](artigo-0002.md)
 
 [Artigo 3.º — Entidades cessionárias](artigo-0003.md)
@@ -15,6 +17,8 @@
 [Artigo 5.º — Gestão dos créditos quando não intervenha patrocinador](artigo-0005.md)
 
 [Artigo 6.º — Efeitos da cessão](artigo-0006.md)
+
+[Artigo 6.º-A — Comunicação em cessão de créditos bancários para efeitos de titularização](artigo-0006-a.md)
 
 [Artigo 7.º — Forma do contrato de cessão de créditos ou de transferência de riscos](artigo-0007.md)
 
@@ -30,7 +34,7 @@
 
 [Artigo 10.º — Modalidades de fundos](artigo-0010.md)
 
-[Artigo 11.º — Modificação do activo dos fundos](artigo-0011.md)
+[Artigo 11.º — Modificação do ativo dos fundos](artigo-0011.md)
 
 [Artigo 12.º — Composição do património dos fundos](artigo-0012.md)
 
@@ -130,7 +134,7 @@
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10
 
-[Artigo 39.º — Tipo e objecto](artigo-0039.md)
+[Artigo 39.º — Tipo e objeto](artigo-0039.md)
 
 [Artigo 40.º — Firma e capital social](artigo-0040.md)
 

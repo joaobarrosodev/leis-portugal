@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Composição do património dos fundos
 
-1 - Os fundos devem aplicar os seus activos na aquisição inicial ou subsequente de créditos, nos termos do presente decreto-lei e do respectivo regulamento de gestão, os quais não podem representar menos de 75% do activo do fundo.
+1 - Os fundos devem aplicar os seus ativos na aquisição inicial ou subsequente de créditos, nos termos do presente decreto-lei e do respetivo regulamento de gestão, os quais não podem representar menos de 75% do ativo do fundo.
 
 2 - Os fundos podem ainda, a título acessório e na medida adequada para assegurar uma gestão eficiente do fundo, aplicar as respetivas reservas de liquidez em:
 
@@ -24,13 +24,15 @@ c) Créditos que integram o fundo à data da liquidação, nos termos do dispost
 
 d) Alienação de créditos pelo fundo a qualquer entidade, se se tratar de créditos em situação de incumprimento;
 
-e) Alienação de créditos em cumprimento a outros fundos de titularização de créditos, a sociedades de titularização de créditos, a instituições de crédito e a sociedades financeiras autorizadas a conceder crédito a título profissional.
+e) Alienação de créditos em cumprimento a outros fundos de titularização de créditos, a sociedades de titularização de créditos, a instituições de crédito, a sociedades financeiras e organismos de investimento alternativo de créditos.
 
-6 - Os créditos cedidos pelo Estado e pela segurança social para efeitos de titularização não são susceptíveis de posterior cessão pela entidade cessionária a terceiros, salvo para fundos de titularização de créditos ou sociedades de titularização de créditos com o consentimento do Estado ou da segurança social, conforme aplicável.
+6 - Os créditos cedidos pelo Estado e pela segurança social para efeitos de titularização não são suscetíveis de posterior cessão pela entidade cessionária a terceiros, salvo para fundos de titularização de créditos ou sociedades de titularização de créditos com o consentimento do Estado ou da segurança social, conforme aplicável.
 
 7 - Os fundos podem ainda integrar imóveis no seu ativo, quando estes sejam adquiridos em resultado de dação em pagamento ou da execução de garantias reais associadas aos ativos detidos, devendo os imóveis ser alienados no prazo máximo de dois anos a contar da data em que tenham integrado o referido património, o qual, havendo motivo fundado, poderá ser prorrogado, nos termos a fixar em regulamento da CMVM.
 
 8 - Os fundos que realizem operações de titularização sintética devem verificar o limite a que se refere o n.º 1 relativamente à exposição proporcionada pelos instrumentos de transferência de riscos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 

@@ -8,6 +8,6 @@ a) A aquisição de novos créditos ou a transferência de riscos, direitos e ob
 
 b) A realização de novas emissões de unidades de titularização.
 
-3 - São de património fixo os fundos em relação aos quais não seja possível, nos termos do número anterior, modificar os respectivos activos ou passivos.
+3 - São de património fixo os fundos em relação aos quais não seja possível, nos termos do número anterior, modificar os respetivos ativos ou passivos.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
