@@ -84,7 +84,7 @@ ao) O incumprimento das normas relativas ao cálculo da taxa de juro, constantes
 
 ap) O incumprimento do dever de colocar em documento autónomo a contratação de instrumentos financeiros para limitação de risco da taxa de juro do empréstimo, em violação do disposto no n.º 5 do artigo 21.º;
 
-aq) O incumprimento do dever de informar o consumidor de quaisquer alterações da TAN, nos termos do disposto no artigo 22.º;
+aq) O incumprimento dos deveres de prestação de informação durante a vigência do contrato de crédito ou de envio de elementos ao consumidor no seu termo, a título gratuito e no prazo estabelecido;
 
 ar) A violação do direito do consumidor ao reembolso antecipado, nos termos do disposto nos n.os 1 a 3 do artigo 23.º;
 
@@ -123,6 +123,8 @@ bi) O incumprimento dos deveres previstos no artigo 21.º-A.
 bj) A cobrança de qualquer comissão ou despesa pela renegociação do contrato de crédito ou associada ao processamento de prestações de crédito, à emissão de distrate após o termo do contrato ou à emissão de declarações de dívida ou qualquer declaração emitida para o cumprimento de obrigações para acesso a apoios ou prestações sociais e serviços públicos, em violação do disposto no artigo 28.º-A;
 
 bk) A não-disponibilização de informação sobre o impacto na prestação de cada venda facultativa associada, como previsto no n.º 4 do artigo 11.º
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 24/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800), em vigor a partir de 2023-06-28
 
