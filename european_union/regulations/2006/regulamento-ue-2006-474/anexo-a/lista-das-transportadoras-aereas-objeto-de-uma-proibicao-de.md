@@ -1,6 +1,6 @@
-### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/f6304bee-56a8-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0001))
+### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/dc06443b-0c93-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0001))
 
-| Nome da entidade jurídica da transportadora aérea, conforme consta do COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo («COA») ou número da licença de operação | Código da companhia aérea da OACI com três letras | Estado do operador |
+| Nome da entidade jurídica da transportadora aérea, conforme consta do COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo («COA») ou número da licença de exploração | Código da companhia aérea da OACI com três letras | Estado do operador |
 | --- | --- | --- | --- |
 | *AIR ZIMBABWE (PVT)* | 177/04 | AZW | Zimbabué |
 | *AVIOR AIRLINES* | ROI-RNR-011 | ROI | Venezuela |
@@ -24,10 +24,10 @@
 | *ARMENIA AIRWAYS* | AM AOC 063 | AMW | Arménia |
 | *ARMENIAN HELICOPTERS* | AM AOC 067 | KAV | Arménia |
 | *FLY ARNA* | AM AOC 075 | ACY | Arménia |
-| *FLYONE ARMÉNIA* | AM AOC 074 | FIE | Arménia |
+| *FLYONE ARMENIA* | AM AOC 074 | FIE | Arménia |
 | *NOVAIR* | AM AOC 071 | NAI | Arménia |
 | *SHIRAK AVIA* | AM AOC 072 | SHS | Arménia |
-| *SKYBALL* | AM AOC 073 | N/D | Arménia |
+| *SKYBALL* | AM AOC 073 | n.a. | Arménia |
 | **Todas as transportadoras aéreas certificadas pelas autoridades do Congo (Brazzaville) responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Congo (Brazzaville)** |
 | *CANADIAN AIRWAYS CONGO* | CG-CTA 006 | TWC | Congo (Brazzaville) |
 | *EQUAFLIGHT SERVICES* | CG-CTA 002 | EKA | Congo (Brazzaville) |
@@ -40,7 +40,7 @@
 | *AIR KASAI* | AAC/DG/OPS-09/11 | Desconhecido | República Democrática do Congo (RDC) |
 | *AIR KATANGA* | AAC/DG/OPS-09/08 | Desconhecido | República Democrática do Congo (RDC) |
 | *BUSY BEE CONGO* | AAC/DG/OPS-09/04 | Desconhecido | República Democrática do Congo (RDC) |
-| *COMPAGNIE AFRICAINE D'AVIATION (CAA)* | AAC/DG/OPS-09/02 | DPB | República Democrática do Congo (RDC) |
+| *COMPAGNIE AFRICAINE D'AVIATION (CAA)* | AAC/DG/OPS-09/02 | DBP | República Democrática do Congo (RDC) |
 | *CONGO AIRWAYS* | AAC/DG/OPS-09/01 | COG | República Democrática do Congo (RDC) |
 | *GOMA EXPRESS* | AAC/DG/OPS-09/13 | Desconhecido | República Democrática do Congo (RDC) |
 | *KIN AVIA* | AAC/DG/OPS-09/10 | Desconhecido | República Democrática do Congo (RDC) |
@@ -48,7 +48,7 @@
 | *SERVE AIR CARGO* | AAC/DG/OPS-09/07 | Desconhecido | República Democrática do Congo (RDC) |
 | *SWALA AVIATION* | AAC/DG/OPS-09/06 | Desconhecido | República Democrática do Congo (RDC) |
 | *TRACEP CONGO AVIATION* | AAC/DG/OPS-09/15 | Desconhecido | República Democrática do Congo (RDC) |
-| **Todas as transportadoras aéreas certificadas pelas autoridades de Jibuti responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Jibuti** |
+| **Todas as transportadoras aéreas certificadas pelas autoridades do Jibuti responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Jibuti** |
 | *DAALLO AIRLINES* | Desconhecido | DAO | Jibuti |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Guiné Equatorial responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Guiné Equatorial** |
 | *CEIBA INTERCONTINENTAL* | 2011/0001/MTTCT/DGAC/SOPS | CEL | Guiné Equatorial |
@@ -106,19 +106,19 @@
 | *SITA AIR* | 033/2000 | Desconhecido | Nepal |
 | *TARA AIR* | 053/2009 | Desconhecido | Nepal |
 | *YETI AIRLINES* | 037/2004 | NYT | Nepal |
-| **As seguintes transportadoras aéreas certificadas pelas autoridades da Rússia responsáveis pela supervisão regulamentar:** |  |  | **Rússia** |
+| **As seguintes transportadoras aéreas certificadas pelas autoridades da Rússia responsáveis pela supervisão regulamentar** |  |  | **Rússia** |
 | *AURORA AIRLINES* | 486 | SHU | Rússia |
 | *AVIACOMPANY «AVIASTAR-TU» CO. LTD* | 458 | TUP | Rússia |
 | *IZHAVIA* | 479 | IZA | Rússia |
 | *SOCIEDADE ANÓNIMA «AIR COMPANY YAKUTIA»* | 464 | SYL | Rússia |
 | *SOCIEDADE ANÓNIMA «RUSJET»* | 498 | RSJ | Rússia |
 | *SOCIEDADE ANÓNIMA «UVT AERO»* | 567 | UVT | Rússia |
-| *SOCIEDADE ANÓNIMA «SIBERIA AIRLINES»* | 31 | SBI | Rússia |
-| *SOCIEDADE ANÓNIMA «SMARTAVIA AIRLINES»* | 466 | AUL | Rússia |
-| *SOCIEDADE ANÓNIMA «IRAERO» AIRLINES* | 480 | IAE | Rússia |
+| *SOCIEDADE ANÓNIMA SIBERIA AIRLINES* | 31 | SBI | Rússia |
+| *SOCIEDADE ANÓNIMA SMARTAVIA AIRLINES* | 466 | AUL | Rússia |
+| *SOCIEDADE ANÓNIMA «IRAERO AIRLINES»* | 480 | IAE | Rússia |
 | *SOCIEDADE ANÓNIMA «URAL AIRLINES»* | 18 | SVR | Rússia |
-| *SOCIEDADE ANÓNIMA «ALROSA AIR COMPANY»* | 230 | DRU | Rússia |
-| *SOCIEDADE ANÓNIMA «NORDSTAR AIRLINES»* | 452 | TYA | Rússia |
+| *SOCIEDADE ANÓNIMA ALROSA AIR COMPANY* | 230 | DRU | Rússia |
+| *SOCIEDADE ANÓNIMA NORDSTAR AIRLINES* | 452 | TYA | Rússia |
 | *JS AVIATION COMPANY «RUSLINE»* | 225 | RLU | Rússia |
 | *JSC YAMAL AIRLINES* | 142 | LLM | Rússia |
 | *LLC «NORD WIND»* | 516 | NWS | Rússia |
@@ -126,9 +126,9 @@
 | *LTD. I FLY* | 533 | RSY | Rússia |
 | *«POBEDA AIRLINES» SOCIEDADE DE RESPONSABILIDADE LIMITADA* | 562 | PBD | Rússia |
 | *SOCIEDADE ANÓNIMA PÚBLICA «AEROFLOT — RUSSIAN AIRLINES»* | 1 | AFL | Rússia |
-| *«ROSSIYA AIRLINES» SOCIEDADE ANÓNIMA* | 2 | SDM | Rússia |
+| *ROSSIYA AIRLINES, SOCIEDADE ANÓNIMA* | 2 | SDM | Rússia |
 | *SKOL AIRLINE LLC* | 228 | CDV | Rússia |
-| *«UTAIR AVIATION» SOCIEDADE ANÓNIMA* | 6 | UTA | Rússia |
+| *UTAIR AVIATION, SOCIEDADE ANÓNIMA* | 6 | UTA | Rússia |
 | **Todas as transportadoras aéreas certificadas pelas autoridades de São Tomé e Príncipe responsáveis pela supervisão regulamentar, incluindo:** |  |  | **São Tomé e Príncipe** |
 | *STP AIRWAYS* | 03/AOC/2006 | STP | São Tomé e Príncipe |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Serra Leoa responsáveis pela supervisão regulamentar** |  |  | **Serra Leoa** |
@@ -147,14 +147,14 @@
 | *TARCO AIR* | 56 | TRQ | Sudão |
 | ***Todas as transportadoras aéreas certificadas pelas autoridades do Suriname responsáveis pela supervisão regulamentar, incluindo:*** |  |  | **Suriname** |
 | *BLUE WING AIRLINES N.V.* | SR/BWA-02/2010 | BWI | Suriname |
-| *FLY ALL WAYS N.V.* | SR/FAW-06-2015 | RDE | Suriname |
+| *FLY ALL WAYS N.V.* | SR/FAW-06-2015 | EDR | Suriname |
 | *GUM AIR N.V.* | SR/GUM-03-2010 | GUM | Suriname |
 | *SAMAVCO N.V. (VORTEX AIR SERVICES)* | SR/VORTEX-9-2019 | Desconhecido | Suriname |
 | *STICHTING MISSION AVIATION FELLOWSHIP SURINAME (STICHTING MAF SURINAME)* | SR/MAF-07-2017 | Desconhecido | Suriname |
 | *SURINAAMSE LUCHTVAART MAATSCHAPPIJ N.V. (SURINAM AIRWAYS)* | SR/SLM-01-2010 | SLM | Suriname |
 | *UNITED AVIATION SERVICES N.V.* | SR/UAS-8-2019 | Desconhecido | Suriname |
 | *BADJAS CARGO N.V.* | SR/BAC-11-2023 | Desconhecido | Suriname |
-| **Todas as transportadoras aéreas certificadas pelas autoridades da Tanzânia responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Tanzânia** |
+| ***Todas as transportadoras aéreas certificadas pelas autoridades da Tanzânia responsáveis pela supervisão regulamentar, incluindo:*** |  |  | **Tanzânia** |
 | *ADVENTURE ALOFT* | TCAA/AOC/043 | Desconhecido | Tanzânia |
 | *AFRICAN SKYDIVE ADVENTURES LTD.* | TCAA/AOC/079 | Desconhecido | Tanzânia |
 | *AIR EXCEL LTD* | TCAA/AOC/028 | XLL | Tanzânia |

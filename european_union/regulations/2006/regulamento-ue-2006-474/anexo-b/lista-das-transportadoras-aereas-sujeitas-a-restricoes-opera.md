@@ -1,4 +1,4 @@
-### LISTA DAS TRANSPORTADORAS AÉREAS SUJEITAS A RESTRIÇÕES OPERACIONAIS NA UNIÃO ([^2^](http://publications.europa.eu/resource/cellar/f6304bee-56a8-11f0-a9d0-01aa75ed71a1.0019.02/DOC_1#E0002))
+### LISTA DAS TRANSPORTADORAS AÉREAS SUJEITAS A RESTRIÇÕES OPERACIONAIS NA UNIÃO ([^2^](http://publications.europa.eu/resource/cellar/dc06443b-0c93-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0002))
 
 | Nome da entidade jurídica da transportadora aérea, conforme consta do COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo («COA») | Código da companhia aérea da OACI com três letras | Estado do operador | Tipo de aeronave objeto de restrições | Matrícula(s) e, quando disponível(is), número(s) de série de construção das aeronaves objeto de restrições | Estado de registo |
 | --- | --- | --- | --- | --- | --- | --- |
