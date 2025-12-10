@@ -20,4 +20,6 @@ d) Outras entidades designadas pelo Banco de Portugal que, de algum modo, exerç
 
 6 - Sempre que sejam constituídos deveres ou imputadas atuações aos organismos de investimento coletivo referidos na alínea c) do n.º 1, na qualidade de entidade participante, deve entender-se como sujeito do dever ou objeto de imputação a respetiva sociedade gestora, salvo se outro sentido resultar da norma em causa ou da natureza da entidade.
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29

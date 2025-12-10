@@ -39,3 +39,5 @@ b) As operações realizadas entre as entidades participantes e o Banco de Portu
 c) As dívidas perdoadas pelas entidades participantes;
 
 d) O valor do crédito concedido em desconto de títulos que foram objecto de reforma, para os quais apenas deve ser comunicado o crédito concedido em desconto do novo título.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10

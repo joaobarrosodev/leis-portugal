@@ -7,3 +7,5 @@
 3 - O Banco de Portugal só pode prestar informações de natureza confidencial a organismos estrangeiros desde que beneficiem de garantias de segredo pelo menos equivalentes às estabelecidas na lei portuguesa.
 
 4 - O dever de segredo não impede que o Banco de Portugal, no desempenho das suas atribuições, utilize as informações confidenciais recebidas nos termos do presente artigo para os fins previstos no artigo 4.º
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10

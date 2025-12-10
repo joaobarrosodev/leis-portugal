@@ -11,3 +11,5 @@
 5 - Aos processos de contra-ordenação instaurados nos termos do n.º 1 aplica-se o disposto nos artigos 201.º a 209.º e 213.º a 232.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras.
 
 6 - Aos processos de contra-ordenação instaurados nos termos do n.º 2 aplica-se o disposto na secção ii do capítulo vi da Lei n.º 67/98, de 26 de Outubro.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10
