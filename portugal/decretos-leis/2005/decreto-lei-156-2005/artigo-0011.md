@@ -28,7 +28,7 @@ l) À Autoridade Nacional de Aviação Civil, quando praticadas em estabelecimen
 
 m) Ao Instituto da Segurança Social, I. P., e respetivos centros distritais da segurança social quando praticadas em estabelecimentos mencionados no n.º 12 do anexo ao presente decreto-lei;
 
-n) Ao Banco de Portugal, quando praticadas nos estabelecimentos mencionados no n.º 13 do anexo ao presente decreto-lei;
+n) Ao Banco de Portugal, quando praticadas nos estabelecimentos previstos no n.º 13 do anexo ao presente decreto-lei ou por um fornecedor de bens ou prestador de serviços constante desse anexo que seja um cessionário para efeitos do regime da cessão e gestão de créditos bancários, que consta do anexo i do Decreto-Lei n.º 103/2025, de 11 de setembro (RCGCB), e estiver em causa matéria relativa ao cumprimento do disposto nesse regime;
 
 o) À Autoridade de Supervisão de Seguros e Fundos de Pensões, quando praticadas em estabelecimentos mencionados no n.º 14 do anexo ao presente decreto-lei;
 
@@ -51,6 +51,8 @@ b) À ASAE, quando a fiscalização e a instrução dos processos é efetuada pe
 4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10
 
 > Alterado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
