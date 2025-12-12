@@ -18,7 +18,7 @@ g) Possuir, ou poder assegurar até à aprovação da candidatura, os meios téc
 
 h) Demonstrar ter capacidade de financiamento do projeto e apresentar uma situação económico-financeira equilibrada, nos termos a definir no respetivo AAC;
 
-i) Possuir um estabelecimento legalmente constituído em qualquer uma das regiões NUTS II do território do continente;
+i) Possuir um estabelecimento legalmente constituído em qualquer uma das regiões NUTS II do território nacional;
 
 j) Não se enquadrar no conceito de empresa em dificuldade, quando aplicável, nos termos da definição que consta do n.º 18 do artigo 2.º do RGIC;
 
@@ -29,3 +29,5 @@ l) Cumprir as regras aplicáveis aos auxílios de Estado;
 m) Não deter nem ter detido capital numa percentagem superior a 50 %, por si ou pelo seu cônjuge, não separado de pessoas e bens, ou pelos seus ascendentes e descendentes até ao 1.º grau, bem como por aquele que consigo viva em condições análogas às dos cônjuges, em empresa que não tenha cumprido notificação para devolução de apoios no âmbito de uma operação apoiada por fundos europeus;
 
 n) Não ter apresentado os mesmos investimentos em candidatura, no âmbito da qual ainda esteja a decorrer o processo de decisão ou em que a decisão sobre o pedido de financiamento tenha sido favorável, exceto nas situações em que tenha sido apresentada desistência.
+
+> Alterado pelo/a Anexo 2.º do/a [Portaria n.º 437-A/2025/1 - Diário da República n.º 238/2025, Suplemento, Série I de 2025-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/437-a-2025-979302884), em vigor a partir de 2025-12-12

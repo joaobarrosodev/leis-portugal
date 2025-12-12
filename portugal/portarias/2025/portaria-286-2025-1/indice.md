@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento do Sistema de Incentivos «Instrumento Financeiro para a Inovação e Competitividade»
 
 #### Secção I — DISPOSIÇÕES GERAIS
