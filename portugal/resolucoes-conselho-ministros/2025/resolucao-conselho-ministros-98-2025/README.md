@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2025-05-06 | Resolução do Conselho de Ministros n.º 98/2025 |
+| 2025-12-16 | Resolução do Conselho de Ministros n.º 194/2025 |
