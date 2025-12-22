@@ -1,11 +1,15 @@
 ###### Artigo 12.º — Regime de dispensa
 
-1 - Quando a farmácia funcione por turnos, pode ser recusada a dispensa de medicamentos não prescritos em receita médica.
+1 - A farmácia em assistência farmacêutica não pode recusar a dispensa de medicamentos, nem a dispensa de produtos prescritos em receita médica, salvo nos casos expressamente previstos na lei.
 
-2 - O funcionamento da farmácia por turnos é insusceptível de originar qualquer acréscimo de pagamento nos medicamentos prescritos em receita médica datada do próprio dia ou do dia anterior.
+2 - A farmácia em assistência farmacêutica não pode exigir qualquer acréscimo de pagamento quando dispense medicamentos e outros produtos prescritos em receita médica datada do próprio dia ou do dia anterior.
 
-3 - Nas situações não compreendidas no número anterior, o funcionamento da farmácia por turnos pode originar um acréscimo no pagamento cujo valor máximo é fixado por portaria do Ministro da Saúde.
+3 - Nas situações não compreendidas no número anterior, o funcionamento da farmácia em assistência farmacêutica pode originar um acréscimo no pagamento cujo valor máximo é fixado por portaria do membro do Governo responsável pela área da saúde.
 
-4 - O funcionamento das farmácias nos termos previstos no n.º 2 do artigo 4.º não origina qualquer acréscimo de pagamento na dispensa dos medicamentos.
+4 - A farmácia em assistência farmacêutica deve, nas situações compreendidas no número anterior, informar previamente o utente sobre a existência do acréscimo no pagamento e os fundamentos que o justificam, antes da conclusão da compra do medicamento ou produto.
+
+5 - O funcionamento das farmácias nos termos previstos no n.º 2 do artigo 4.º não origina qualquer acréscimo de pagamento na dispensa dos medicamentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2025 - Diário da República n.º 242/2025, Série I de 2025-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2025-989282074), em vigor a partir de 2025-12-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2011 - Diário da República n.º 6/2011, Série I de 2011-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2011-485633), em vigor a partir de 2011-01-15

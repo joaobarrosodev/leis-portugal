@@ -1,3 +1,17 @@
-###### Artigo 10.º — Turno de regime de disponibilidade
+###### Artigo 10.º — Assistência farmacêutica
 
-A farmácia de turno de regime de disponibilidade tem de assegurar que um farmacêutico ou um auxiliar legalmente habilitado está disponível para atender o público que o solicite, em caso de urgência.
+1 - As farmácias estão obrigadas a participar nas escalas de assistência farmacêutica, com exceção das seguintes situações:
+
+a) Se outra farmácia do mesmo município assegurar a realização das escalas de assistência farmacêutica;
+
+b) Se as escalas de assistência farmacêutica incluírem uma farmácia do mesmo município com um período de funcionamento diário que lhe permita estar aberta 24 horas por dia, todos os dias da semana;
+
+c) Se a farmácia estiver situada a uma distância igual ou inferior a dois quilómetros, contados em linha reta, de uma farmácia de município limítrofe com um período de funcionamento diário que lhe permita estar aberta 24 horas por dia, todos os dias da semana.
+
+2 - Nas situações previstas no número anterior, as farmácias que constam das escalas de assistência farmacêutica são, consoante o caso, a farmácia de substituição ou a farmácia aberta 24 horas por dia, todos os dias da semana.
+
+3 - A farmácia em assistência farmacêutica tem de assegurar o atendimento ao público que o solicite, em caso de urgência, através dos meios previstos no presente decreto-lei.
+
+4 - A farmácia em assistência farmacêutica permanente tem de assegurar o atendimento ao público nas suas instalações de forma presencial e ininterrupta.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2025 - Diário da República n.º 242/2025, Série I de 2025-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2025-989282074), em vigor a partir de 2025-12-22
