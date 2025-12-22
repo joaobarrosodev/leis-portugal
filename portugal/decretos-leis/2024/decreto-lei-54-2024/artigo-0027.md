@@ -18,4 +18,6 @@ e) Às ULS respetivas, quando sejam relativas a atribuições transferidas nos t
 
 4 - As referências feitas às ARS, I. P., na Portaria n.º 134-A/2022, de 30 de março, consideram-se feitas à ACSS, I. P.
 
-5 - A competência das ARS, I. P., prevista no artigo 14.º do Decreto-Lei n.º 53/2007, de 8 de março, relativa à aprovação dos turnos das farmácias é transferida para o INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 128/2025 - Diário da República n.º 242/2025, Série I de 2025-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2025-989282074), em vigor a partir de 2025-12-22

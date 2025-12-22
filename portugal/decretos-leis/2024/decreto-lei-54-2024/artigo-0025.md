@@ -24,7 +24,7 @@ g) [...]
 
 h) [...]
 
-i) Centro Hospitalar de Entre o Douro e Vouga, E. P. E., com integração dos Agrupamentos de Centros de Saúde de Entre Douro e Vouga I - Feira e Arouca, Entre Douro e Vouga II - Aveiro Norte, Cuidados de Saúde de Ovar (ex-Hospital Dr. Francisco Zagalo) e o Agrupamento de Centros de Saúde do Baixo Vouga, passando a denominar-se Unidade Local de Saúde de Entre Douro e Vouga, E. P. E.;
+i) Centro Hospitalar de Entre o Douro e Vouga, E. P. E., com integração dos Agrupamentos de Centros de Saúde de Entre Douro e Vouga I - Feira e Arouca, Entre Douto e Vouga II - Aveiro Norte, o Centro de Saúde de Ovar do Agrupamento de Centros de Saúde do Baixo Vouga e o Hospital Dr. Francisco Zagalo, passando a denominar-se Unidade Local de Saúde de Entre Douro e Vouga, E. P. E.;
 
 j) [...]
 
@@ -40,7 +40,7 @@ o) [...]
 
 p) [...]
 
-q) [...]
+q) Centro Hospitalar do Baixo Vouga, E. P. E., com integração do Agrupamento de Centros de Saúde do Baixo Vouga, com exceção do Centro de Saúde de Ovar, passando a denominar-se Unidade Local de Saúde da Região de Aveiro, E. P. E.;
 
 r) [...]
 
@@ -64,9 +64,9 @@ aa) [...]
 
 bb) [...]
 
-cc) Unidade Local de Saúde do Norte Alentejano, E. P. E., com integração do polo de Portalegre Laboratório de Saúde Pública do Alentejo, passando a denominar-se Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+cc) [...]
 
-dd) [...]
+dd) Unidade Local de Saúde do Norte Alentejano, E. P. E., com integração do polo de Portalegre do Laboratório de Saúde Pública do Alentejo, passando a denominar-se Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 ee) [...]
 
@@ -93,3 +93,5 @@ Artigo 18.º
 8 - Os processos de reestruturação previstos no presente decreto-lei não determinam a cessação das comissões de serviço dos delegados de saúde-coordenadores, com exceção dos casos em que, por virtude daqueles processos, ocorra a integração de mais do que um ACES numa ULS.
 
 9 - Sem prejuízo do disposto na parte final do número anterior, mantém-se em funções, até à designação de novo titular, o delegado de saúde-coordenador que tiver maior antiguidade, sucessivamente, no exercício dessas funções, na categoria ou na carreira ou, em igualdade de circunstâncias, aquele que for fundamentadamente designado pelo delegado de saúde regional respetivo, passando os demais a exercer as funções de delegados de saúde."
+
+> Retificado pelo/a [Declaração de Retificação n.º 38/2024/1 - Diário da República n.º 205/2024, Série I de 2024-10-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2024-892125866), produz efeitos a partir de 2024-10-01
