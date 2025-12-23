@@ -1,10 +1,12 @@
 ###### Artigo 4.º — Selo de Soberania e financiamento combinado e cumulativo
 
-1. A Comissão atribui um Selo de Soberania a qualquer projeto que contribua para a consecução de qualquer um dos objetivos da STEP, desde que o projeto tenha sido avaliado e cumpra os requisitos mínimos de qualidade, em especial os critérios de elegibilidade, exclusão e atribuição, previstos num convite à apresentação de propostas ao abrigo dos Regulamentos (UE) 2021/522, (UE) 2021/694, (UE) 2021/695, ou (UE) 2021/697, ou ao abrigo do Regulamento Delegado (UE) 2019/856 da Comissão [([^27])](http://publications.europa.eu/resource/cellar/f6746034-d6e9-11ee-b9d9-01aa75ed71a1.0020.03/DOC_1#ntr27-L_202400795PT.000101-E0027).
+1. A Comissão atribui um Selo de Soberania a qualquer projeto que contribua para a consecução de qualquer um dos objetivos da STEP, desde que o projeto tenha sido avaliado e cumpra os requisitos mínimos de qualidade, em especial os critérios de elegibilidade, exclusão e atribuição, previstos num convite à apresentação de propostas ao abrigo dos Regulamentos (UE) 2021/522, (UE) 2021/694, (UE) 2021/695, ou (UE) 2021/697, ou ao abrigo do Regulamento Delegado (UE) 2019/856 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/fff00ef1-1cca-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 2. Os convites à apresentação de propostas a que se refere o n.º 1 podem incluir limitações geográficas e, se for caso disso, em conformidade com a legislação setorial pertinente da União, devem incluir a obrigação de respeitar as condições de trabalho e de emprego ao abrigo do direito nacional e da União aplicável, das convenções da Organização Internacional do Trabalho e das convenções coletivas.
 
-3. O Selo de Soberania é utilizado como rótulo de qualidade, nomeadamente para os seguintes efeitos:
+3.
+
+O Selo de Soberania é utilizado como rótulo de qualidade, nomeadamente para os seguintes efeitos:
 
 a) Receber apoio para o projeto no âmbito de outro programa da União, em conformidade com as regras aplicáveis a esse programa; ou
 

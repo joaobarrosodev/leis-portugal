@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2024-02-29 | Regulamento (UE) 2024/795 do Parlamento Europeu e do Conselho, de 29 de fevereiro de 2024 |
+| 2025-12-23 | REGULAMENTO (UE) 2025/2653 |
