@@ -6,9 +6,9 @@
 
 3. Se for caso disso, a Comissão ou o organismo encarregado da execução do Programa procede a um controlo de segurança das propostas de financiamento apresentadas pelos candidatos que apresentem problemas de segurança.
 
-4. Se for caso disso, as ações levadas a cabo no âmbito do programa devem cumprir a Decisão (UE, Euratom) 2015/444/da Comissão ([^6^](http://publications.europa.eu/resource/cellar/13d9b1cf-1a5d-11f0-b1a3-01aa75ed71a1.0020.02/DOC_2#E0006)) e as regras de execução dessa decisão.
+4. Se for caso disso, as ações levadas a cabo no âmbito do programa devem cumprir a Decisão (UE, Euratom) 2015/444/da Comissão ([^6^](http://publications.europa.eu/resource/cellar/c5461646-1ce1-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0006)) e as regras de execução dessa decisão.
 
-5. O programa de trabalho pode igualmente prever que as entidades jurídicas estabelecidas em países associados e as entidades jurídicas estabelecidas na União, mas controladas a partir de países terceiros não sejam elegíveis para participar em todas ou em algumas das ações no quadro do objetivo específico n.º 3, por razões de segurança devidamente justificadas. Nesses casos, os convites à apresentação de propostas e os concursos devem ser limitados às entidades jurídicas estabelecidas ou consideradas como estando estabelecidas nos Estados-Membros e controladas pelos Estados-Membros ou por cidadãos dos Estados-Membros.
+5. O programa de trabalho pode igualmente prever que as entidades jurídicas estabelecidas em países associados e as entidades jurídicas estabelecidas na União, mas controladas a partir de países terceiros, não sejam elegíveis para participar em todas ou em algumas das ações no quadro do objetivo específico n.º 3, bem como em ações centradas em tecnologias com potencial de dupla utilização, no quadro de qualquer objetivo específico por razões de segurança devidamente justificadas. Nesses casos, os convites à apresentação de propostas e os concursos devem ser limitados às entidades jurídicas estabelecidas ou consideradas como estando estabelecidas nos Estados-Membros e controladas pelos Estados-Membros ou por cidadãos dos Estados-Membros. Estas restrições podem aplicar-se ao acesso às capacidades implantadas no âmbito desses convites e concursos. Tais restrições devem ser proporcionadas e aplicadas apenas quando estritamente necessário.
 
 5-A.
 

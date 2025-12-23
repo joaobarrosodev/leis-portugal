@@ -8,7 +8,9 @@ a) A maturidade da ação na fase de desenvolvimento do projeto;
 
 b) A solidez do plano de execução proposto;
 
-c) A necessidade de ultrapassar obstáculos financeiros, tais como a falta de financiamento do mercado.
+c) A necessidade de ultrapassar obstáculos financeiros, tais como a falta de financiamento do mercado;
+
+d) No caso dos convites à apresentação de propostas que se destinem a apoiar tecnologias, serviços, competências ou aplicações de dupla utilização, a dimensão transeuropeia do projeto.
 
 2.
 

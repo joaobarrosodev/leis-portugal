@@ -4,7 +4,7 @@
 
 A contribuição financeira da União no quadro do objetivo específico n.º 5, Implantação e melhor utilização das capacidades digitais e interoperabilidade, visa a realização dos seguintes objetivos operacionais, e colmatar, ao mesmo tempo o fosso digital:
 
-a) Apoiar o setor público e os domínios de interesse público, como a saúde e a prestação de cuidados, o ensino, o sistema judiciário, as alfândegas, os transportes, a mobilidade, a energia, o ambiente e os setores cultural e criativo, incluindo as empresas relevantes estabelecidas na União, na implantação efetiva de tecnologias digitais de ponta e no acesso efetivo às mesmas, tais como a computação de alto desempenho, a IA e a cibersegurança;
+a) Apoiar o setor público e os domínios de interesse público, como a saúde e a prestação de cuidados, o ensino, o sistema judiciário, as alfândegas, a proteção civil, a defesa, os transportes, a mobilidade, a energia, o ambiente e os setores cultural e criativo, incluindo as empresas relevantes estabelecidas na União, na implantação efetiva de tecnologias digitais de ponta e no acesso efetivo às mesmas, tais como a computação de alto desempenho, as tecnologias quânticas, a IA e a cibersegurança;
 
 b) Implantar, operar e manter infraestruturas de ponta transeuropeias e interoperáveis de serviços digitais em toda a União incluindo os serviços conexos, em complementaridade com ações a nível nacional e regional;
 

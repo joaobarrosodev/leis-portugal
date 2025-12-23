@@ -6,7 +6,9 @@ O Programa deve ser executado em estreita coordenação com outros programas de 
 
 a) Reforçar e promover as capacidades da Europa em domínios essenciais das tecnologias digitais, através de uma implantação em grande escala;
 
-b) No setor privado e em domínios de interesse público, alargar a difusão e o uso das capacidades da Europa em domínios essenciais das tecnologias digitais, bem como promover a transformação dessas capacidades e o acesso a tecnologias digitais.
+b) No setor privado e em domínios de interesse público, alargar a difusão e o uso das capacidades da Europa em domínios essenciais das tecnologias digitais, bem como promover a transformação dessas capacidades e o acesso a tecnologias digitais;
+
+c) Apoiar e acelerar projetos, serviços, competências e aplicações de dupla utilização, que reforcem a resiliência da sociedade.
 
 2.
 
