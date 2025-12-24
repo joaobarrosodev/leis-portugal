@@ -76,7 +76,7 @@ g) Capital humano, cultura e saúde, em especial através de:
 
 i) educação e formação;
 
-ii) indústrias culturais e criativas, para as quais são autorizados mecanismos financeiros setoriais através da interação com o Programa Europa Criativa, criado pelo Regulamento (UE) n.º 1295/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0002)), e o Mecanismo de Garantia dos Setores Criativos e Culturais, criado por esse regulamento, a fim de conceder empréstimos adequados a essas indústrias;
+ii) indústrias culturais e criativas, para as quais são autorizados mecanismos financeiros setoriais através da interação com o Programa Europa Criativa, criado pelo Regulamento (UE) n.º 1295/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0002)), e o Mecanismo de Garantia dos Setores Criativos e Culturais, criado por esse regulamento, a fim de conceder empréstimos adequados a essas indústrias;
 
 iii) soluções inovadoras no domínio da saúde;
 
@@ -86,9 +86,9 @@ v) infraestruturas sociais, serviços sociais e economia social e solidária;
 
 vi) turismo;
 
-h) agricultura, silvicultura, pescas e aquicultura sustentáveis e outros elementos da bioeconomia em sentido lato;
+h) Agricultura, silvicultura, pescas e aquicultura sustentáveis e outros elementos da bioeconomia em sentido lato;
 
-i) no respeito dos requisitos estabelecidos pelo presente regulamento, para as regiões menos desenvolvidas e as regiões em transição enumeradas, respetivamente, nos anexos I e II da Decisão de Execução 2014/99/UE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0003)), outros setores e serviços elegíveis para efeitos do apoio do BEI.
+i) No respeito dos requisitos estabelecidos pelo presente regulamento, para as regiões menos desenvolvidas e as regiões em transição enumeradas, respetivamente, nos anexos I e II da Decisão de Execução 2014/99/UE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0003)), outros setores e serviços elegíveis para efeitos do apoio do BEI.
 
 Mesmo reconhecendo que o FEIE é, por natureza, impulsionado pela procura, o BEI visa que pelo menos 40 % do financiamento do FEIE, ao abrigo da vertente infraestruturas e inovação, sirva para apoiar componentes de projetos que contribuam para a ação climática, em consonância com os compromissos assumidos na 21.ª Conferência das Partes na Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas (COP21). O financiamento do FEIE para as PME e para as empresas de média capitalização não deve entrar neste cálculo. O BEI deve utilizar a sua metodologia internacionalmente reconhecida para identificar as componentes ou quotas de custos de tais projetos relativos à ação climática. O Conselho Diretivo deve, se for necessário, fornecer orientações pormenorizadas para o efeito.
 

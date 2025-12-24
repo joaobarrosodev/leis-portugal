@@ -10,10 +10,10 @@ A repartição indicativa referente ao Horizonte 2020, sob reserva do processo o
 | 3. Ações Marie Skłodowska-Curie | 6 162,3 |
 | 4. Infraestruturas de investigação | 2 389,6 |
 | II Liderança industrial, nomeadamente: | 16 466,5 |
-| 1. Liderança em tecnologias facilitadoras e industriais [(^*1^)](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0013), [(^*4^)](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0016) | 13 035 |
-| 2. Acesso a financiamento de risco [(^*2^)](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0014) | 2 842,3 |
-| 3. Inovação nas PME [(^*3^)](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0015) | 589,2 |
-| III Desafios societais, nomeadamente [(^*4^)](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0016) | 28 629,6 |
+| 1. Liderança em tecnologias facilitadoras e industriais [(^*1^)](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0014), [(^*4^)](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0017) | 13 035 |
+| 2. Acesso a financiamento de risco [(^*2^)](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0015) | 2 842,3 |
+| 3. Inovação nas PME [(^*3^)](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0016) | 589,2 |
+| III Desafios societais, nomeadamente [(^*4^)](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0017) | 28 629,6 |
 | 1. Saúde, alterações demográficas e bem-estar | 7 256,7 |
 | 2. Segurança alimentar, agricultura e silvicultura sustentáveis, investigação marinha e marítima e nas águas interiores, e bioeconomia | 3 707,7 |
 | 3. Energia segura, não poluente e eficiente | 5 688,1 |
@@ -42,7 +42,7 @@ b) Setor das telecomunicações: 1 041 602 000 EUR;
 
 c) Setor da energia: 5 350 075 000 EUR.
 
-Estes montantes não prejudicam a aplicação do mecanismo de flexibilidade previsto no Regulamento (UE, Euratom) n.º 1311/2013 do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0017)).
+Estes montantes não prejudicam a aplicação do mecanismo de flexibilidade previsto no Regulamento (UE, Euratom) n.º 1311/2013 do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0018)).
 
 b) No artigo 14.º, o n.º 2 passa a ter a seguinte redação:
 

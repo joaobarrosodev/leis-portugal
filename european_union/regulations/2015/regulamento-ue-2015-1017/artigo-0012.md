@@ -14,7 +14,7 @@ c) Montantes recuperados junto de devedores em incumprimento, de acordo com o pr
 
 d) Receitas e outros pagamentos recebidos pela União nos termos do Acordo FEIE.
 
-3. As dotações do fundo de garantia previstas no n.º 2, alíneas b), c) e d), do presente artigo constituem receitas afetadas internas nos termos do artigo 21.º, n.º 4, do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0005)).
+3. As dotações do fundo de garantia previstas no n.º 2, alíneas b), c) e d), do presente artigo constituem receitas afetadas internas nos termos do artigo 21.º, n.º 4, do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 4. Os recursos do fundo de garantia que lhe são fornecidos nos termos do n.º 2 são geridos diretamente pela Comissão e investidos de acordo com o princípio da boa gestão financeira, respeitando normas prudenciais adequadas.
 

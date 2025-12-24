@@ -1,6 +1,6 @@
 #### 6. Formas de investimento
 
-a) Os instrumentos de dívida e de capital próprio a que se refere o artigo 10.º, n.º 2, alínea a), são indicados no âmbito de uma Secção Infraestruturas e Inovação, que inclui uma subsecção para os instrumentos de dívida e uma subsecção para os instrumentos de capital próprio. A afetação das operações ([^14^](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0019)) a uma ou a outra das subsecções baseia-se no sistema de classificação de empréstimos do BEI e na avaliação normalizada de risco do BEI, ficando sujeita às orientações prestadas pelo Conselho Diretivo;
+a) Os instrumentos de dívida e de capital próprio a que se refere o artigo 10.º, n.º 2, alínea a), são indicados no âmbito de uma Secção Infraestruturas e Inovação, que inclui uma subsecção para os instrumentos de dívida e uma subsecção para os instrumentos de capital próprio. A afetação das operações ([^15^](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0020)) a uma ou a outra das subsecções baseia-se no sistema de classificação de empréstimos do BEI e na avaliação normalizada de risco do BEI, ficando sujeita às orientações prestadas pelo Conselho Diretivo;
 
 b) Secção Infraestruturas e Inovação – Subsecção Instrumentos de Dívida
 

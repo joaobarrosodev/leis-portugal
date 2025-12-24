@@ -16,7 +16,7 @@ b) Plataformas transfronteiras, plurinacionais, regionais ou macrorregionais que
 
 c) Plataformas temáticas que agrupam projetos de investimento num determinado setor;
 
-5) "Pequenas e médias empresas" ou "PME", micro, pequenas e médias empresas na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0001));
+5) "Pequenas e médias empresas" ou "PME", micro, pequenas e médias empresas na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4f612dcb-1cd0-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 6) "Pequenas empresas de média capitalização", entidades com o máximo de 499 trabalhadores que não sejam PME;
 

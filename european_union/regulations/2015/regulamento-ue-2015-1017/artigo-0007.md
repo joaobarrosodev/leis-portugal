@@ -4,7 +4,9 @@
 
 1-A. Todas as instituições e organismos envolvidos na estrutura de governação do FEIE devem procurar garantir o equilíbrio de género nos órgãos de direção pertinentes do FEIE.
 
-2. O Acordo FEIE deve estipular que o FEIE seja governado por um Conselho Diretivo, o qual está incumbido de definir, para efeitos da utilização da garantia da UE e de acordo com os objetivos gerais fixados no artigo 9.º, n.º 2:
+2.
+
+O Acordo FEIE deve estipular que o FEIE seja governado por um Conselho Diretivo, o qual está incumbido de definir, para efeitos da utilização da garantia da UE e de acordo com os objetivos gerais fixados no artigo 9.º, n.º 2:
 
 a) A orientação estratégica do FEIE, incluindo a afetação da garantia da UE no âmbito das secções das infraestruturas e de inovação e as decisões a tomar nos termos do artigo 11.º, n.º 3, e do anexo II, ponto 7, alínea b);
 
@@ -78,7 +80,7 @@ l) Agricultura, silvicultura, pescas e aquicultura sustentáveis e outros elemen
 
 12. O Comité de Investimento decide da utilização da garantia da UE em conformidade com o presente regulamento, incluindo as orientações de investimento constantes do anexo II.
 
-Decyzje komitetu inwestycyjnego podejmowane są zwykłą większością głosów. [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) As decisões de aprovação da utilização da garantia da UE são públicas e acessíveis, incluem a fundamentação da decisão e atribuem particular atenção ao cumprimento do critério da adicionalidade. As decisões remetem igualmente para a avaliação global realizada com base no painel de avaliação de indicadores a que se refere o n.º 14. A publicação não deve conter informações comercialmente sensíveis. Para tomar a sua decisão, o Comité de Investimento baseia-se na documentação apresentada pelo BEI.
+O Comité de Investimento delibera por maioria simples. [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) As decisões de aprovação da utilização da garantia da UE são públicas e acessíveis, incluem a fundamentação da decisão e atribuem particular atenção ao cumprimento do critério da adicionalidade. As decisões remetem igualmente para a avaliação global realizada com base no painel de avaliação de indicadores a que se refere o n.º 14. A publicação não deve conter informações comercialmente sensíveis. Para tomar a sua decisão, o Comité de Investimento baseia-se na documentação apresentada pelo BEI.
 
 O painel de avaliação, que constitui um instrumento que permite ao Comité de Investimento dar prioridade à utilização da garantia da UE nas operações que apresentem a pontuação mais elevada e o maior valor acrescentado, deve ser disponibilizado publicamente após a assinatura de um projeto. A publicação não deve conter informações comercialmente sensíveis.
 
