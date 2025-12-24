@@ -4,7 +4,7 @@
 
 Para efeitos da presente diretiva, entende-se por:
 
-1) «Rede rodoviária transeuropeia», a infraestrutura de transporte rodoviário referida no capítulo II, secção 3, do Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0001)), tal como ilustrada nos mapas constantes do anexo I do referido regulamento;
+1) «Rede rodoviária transeuropeia», a infraestrutura de transporte rodoviário referida no capítulo II, secção 3, do Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0002)), tal como ilustrada nos mapas constantes do anexo I do referido regulamento;
 
 2) «Rede transeuropeia de transportes principal», a infraestrutura de transporte identificada nos termos do capítulo III do Regulamento (UE) n.º 1315/2013;
 
@@ -76,7 +76,7 @@ c) Emissões de CO2 originadas pelo tráfego;
 
 22) «Veículo ligeiro de passageiros», um veículo ligeiro de quatro rodas destinado ao transporte de, no máximo, oito passageiros, além do condutor;
 
-23) «Veículo de interesse histórico», um veículo de interesse histórico na aceção do artigo 3.º, ponto 7, da Diretiva 2014/45/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0002));
+23) «Veículo de interesse histórico», um veículo de interesse histórico na aceção do artigo 3.º, ponto 7, da Diretiva 2014/45/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 24) «Miniautocarro», um veículo ligeiro destinado ao transporte de mais de oito passageiros, além do condutor;
 
@@ -84,13 +84,13 @@ c) Emissões de CO2 originadas pelo tráfego;
 
 26) «Veículo comercial ligeiro», um veículo ligeiro destinado ao transporte de mercadorias;
 
-27) «Furgão», um veículo ligeiro tal como definido anexo I, parte C, ponto 4.2, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0003));
+27) «Furgão», um veículo ligeiro tal como definido anexo I, parte C, ponto 4.2, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0004));
 
-28) «Emissões de CO2» de veículos pesados, as emissões de CO2 específicas destes veículos previstas no ponto 2.3 do respetivo ficheiro de informações ao cliente, tal como definido no anexo IV, parte II, do Regulamento (UE) 2017/2400 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0004));
+28) «Emissões de CO2» de veículos pesados, as emissões de CO2 específicas destes veículos previstas no ponto 2.3 do respetivo ficheiro de informações ao cliente, tal como definido no anexo IV, parte II, do Regulamento (UE) 2017/2400 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0005));
 
 29) «Veículo com nível nulo de emissões»:
 
-a) Um «veículo pesado com nível nulo de emissões», na aceção do artigo 3.º, ponto 11, do Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0005)); ou
+a) Um «veículo pesado com nível nulo de emissões», na aceção do artigo 3.º, ponto 11, do Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0006)); ou
 
 b) Qualquer veículo ligeiro de passageiros, um miniautocarro ou um veículo comercial ligeiro sem motor de combustão interna;
 
@@ -118,9 +118,9 @@ b) Um veículo pesado não abrangido pelo âmbito de aplicação do artigo 2.º,
 
 a) No caso dos veículos abrangidos pelo Regulamento (UE) 2019/1242, o valor calculado de acordo com a fórmula constante do anexo I, ponto 3, desse regulamento;
 
-b) No caso dos veículos não abrangidos pelo Regulamento (UE) 2019/1242, o valor médio de todas as emissões de CO2 dos veículos desse grupo, comunicado nos termos do Regulamento (UE) 2018/956 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0006)) para o primeiro período de referência que tenha início após a data em que a matrícula, a venda ou a entrada em circulação de veículos desse grupo de veículos que não cumpram as obrigações a que se refere o artigo 9.º do Regulamento (UE) 2017/2400 sejam proibidas nos termos do artigo 24.º do Regulamento (UE) 2017/2400;
+b) No caso dos veículos não abrangidos pelo Regulamento (UE) 2019/1242, o valor médio de todas as emissões de CO2 dos veículos desse grupo, comunicado nos termos do Regulamento (UE) 2018/956 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0007)) para o primeiro período de referência que tenha início após a data em que a matrícula, a venda ou a entrada em circulação de veículos desse grupo de veículos que não cumpram as obrigações a que se refere o artigo 9.º do Regulamento (UE) 2017/2400 sejam proibidas nos termos do artigo 24.º do Regulamento (UE) 2017/2400;
 
-39) «Contrato de concessão», uma «concessão de obras» ou uma «concessão de serviços», na aceção do artigo 5.º, ponto 1, alíneas a) ou b), da Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0007));
+39) «Contrato de concessão», uma «concessão de obras» ou uma «concessão de serviços», na aceção do artigo 5.º, ponto 1, alíneas a) ou b), da Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0008));
 
 40) «Portagem concessionada», uma portagem cobrada por um concessionário ao abrigo de um contrato de concessão;
 

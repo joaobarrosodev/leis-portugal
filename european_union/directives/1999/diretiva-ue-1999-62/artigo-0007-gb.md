@@ -4,9 +4,9 @@
 
 Sem prejuízo do disposto no n.º 2 do presente artigo, aplicam-se as taxas de portagens e os direitos de utilização mais baixos aos veículos ligeiros de passageiros, aos miniautocarros e aos veículos comerciais ligeiros que satisfaçam as duas condições seguintes:
 
-a) As suas emissões específicas de CO2, determinadas nos termos do Regulamento (UE) 2017/1151 ([^12^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0012)) da Comissão, são iguais a zero ou inferiores aos níveis a seguir indicados:
+a) As suas emissões específicas de CO2, determinadas nos termos do Regulamento (UE) 2017/1151 ([^13^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0013)) da Comissão, são iguais a zero ou inferiores aos níveis a seguir indicados:
 
-i) para o período de 2021 a 2024, aos objetivos para a frota da União2021, determinados nos termos do anexo I, parte A, ponto 6, e parte B, ponto 6, do Regulamento (UE) 2019/631 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0013)),
+i) para o período de 2021 a 2024, aos objetivos para a frota da União2021, determinados nos termos do anexo I, parte A, ponto 6, e parte B, ponto 6, do Regulamento (UE) 2019/631 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0014)),
 
 ii) para o período de 2025 a 2029, aos objetivos para a frota da União, determinados nos termos do anexo I, parte A, ponto 6.1.1, e parte B, ponto 6.1.1, do Regulamento (UE) 2019/631,
 

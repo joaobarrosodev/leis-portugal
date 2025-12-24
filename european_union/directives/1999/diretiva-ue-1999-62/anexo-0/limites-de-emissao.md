@@ -10,16 +10,16 @@
 
 |  | Massa de monóxido de carbono (CO) g/kWh | Massa de hidrocarbonetos (HC) g/kWh | Massa de óxidos de azoto (NOx) g/kWh | Massa de partículas (PT) g/kWh |
 | --- | --- | --- | --- | --- |
-| Veículo «EURO I» | 4,9 | 1,23 | 9,0 | 0,4 [(^1^)](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0019) |
+| Veículo «EURO I» | 4,9 | 1,23 | 9,0 | 0,4 [(^1^)](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0020) |
 | Veículo «EURO II» | 4,0 | 1,1 | 7,0 | 0,15 |
 | (^1^) Ao valor-limite das emissões de partículas aplica-se um coeficiente de 1,7 para os motores de potência igual ou inferior a 85 kW. |  |  |  |  |
 
 3. **Veículos «EURO III»/«EURO IV»/«EURO V»/«VEA»**
 
-| As massas específicas de monóxido de carbono, hidrocarbonetos totais, óxidos de azoto e partículas, determinadas no ensaio ESC, e a opacidade dos fumos, determinada no ensaio ELR, não devem exceder os seguintes valores [(^1^)](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0020): |  |  |  |  |  |
+| As massas específicas de monóxido de carbono, hidrocarbonetos totais, óxidos de azoto e partículas, determinadas no ensaio ESC, e a opacidade dos fumos, determinada no ensaio ELR, não devem exceder os seguintes valores [(^1^)](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0021): |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | Massa de monóxido de carbono (CO) g/kWh | Massa de hidrocarbonetos (HC) g/kWh | Massa de óxidos de azoto (NOx) g/kWh | Massa de partículas (PT) g/kWh | Fumos m^-1^ |
-| Veículo «EURO III» | 2,1 | 0,66 | 5,0 | 0,10 [(^2^)](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0021) | 0,8 |
+| Veículo «EURO III» | 2,1 | 0,66 | 5,0 | 0,10 [(^2^)](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0022) | 0,8 |
 | Veículo «EURO IV» | 1,5 | 0,46 | 3,5 | 0,02 | 0,5 |
 | Veículo «EURO V» | 1,5 | 0,46 | 2,0 | 0,02 | 0,5 |
 | Veículo «VEA» | 1,5 | 0,25 | 2,0 | 0,02 | 0,15 |

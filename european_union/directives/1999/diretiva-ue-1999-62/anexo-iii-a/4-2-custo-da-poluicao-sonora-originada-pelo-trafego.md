@@ -25,10 +25,10 @@ em que:
 
 A poluição sonora originada pelo tráfego tem como referência o impacto do ruído sobre a saúde dos cidadãos na proximidade da estrada.
 
-A população exposta ao nível de ruído k deve ser determinada a partir dos mapas estratégicos de ruído elaborados nos termos do artigo 7.º da Diretiva 2002/49/CE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0029)), ou de outra fonte de dados equivalente.
+A população exposta ao nível de ruído k deve ser determinada a partir dos mapas estratégicos de ruído elaborados nos termos do artigo 7.º da Diretiva 2002/49/CE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0030)), ou de outra fonte de dados equivalente.
 
 O custo por pessoa exposta ao nível de ruído k deve ser estimado pelos Estados-Membros ou, conforme o caso, por uma autoridade independente, fazendo uso de métodos cientificamente comprovados.
 
-Para determinar o tráfego diário médio ponderado, deve aplicar-se um fator de equivalência «e» entre veículos pesados de mercadorias e ligeiros de passageiros estabelecido com base nos níveis de emissões sonoras da média dos veículos ligeiros e da média dos veículos pesados de mercadorias e tendo ainda em conta o Regulamento (UE) n.º 540/2014 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0030)).
+Para determinar o tráfego diário médio ponderado, deve aplicar-se um fator de equivalência «e» entre veículos pesados de mercadorias e ligeiros de passageiros estabelecido com base nos níveis de emissões sonoras da média dos veículos ligeiros e da média dos veículos pesados de mercadorias e tendo ainda em conta o Regulamento (UE) n.º 540/2014 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0031)).
 
 Os Estados-Membros ou, conforme o caso, uma autoridade independente, podem estabelecer taxas de ruído diferenciadas para recompensar a utilização de veículos mais silenciosos, desde que tal não discrimine os veículos estrangeiros.

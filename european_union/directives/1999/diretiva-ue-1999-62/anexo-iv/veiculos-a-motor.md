@@ -1,6 +1,6 @@
 ### Veículos a motor
 
-| Eixos motores equipados com suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0033) | Outros sistemas de suspensão dos eixos motores | Classe de danos |  |  |
+| Eixos motores equipados com suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0034) | Outros sistemas de suspensão dos eixos motores | Classe de danos |  |  |
 | --- | --- | --- | --- | --- |
 | Número de eixos e peso bruto máximo autorizado (toneladas) | Número de eixos e peso bruto máximo autorizado (toneladas) |  |  |  |
 | Igual ou superior a | Inferior a | Igual ou superior a | Inferior a |  |

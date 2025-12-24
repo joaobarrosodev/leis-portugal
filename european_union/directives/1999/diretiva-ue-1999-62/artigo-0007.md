@@ -38,7 +38,7 @@ d) Da origem ou destino da operação de transporte.
 
 Os Estados-Membros podem prever reduções das portagens ou dos direitos de utilização, ou isenções da obrigação de pagamento de portagens ou de direitos de utilização, para:
 
-a) Veículos pesados isentos da obrigação de instalar e utilizar um aparelho de controlo nos termos do Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0009));
+a) Veículos pesados isentos da obrigação de instalar e utilizar um aparelho de controlo nos termos do Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/24500f68-d6d5-11f0-8da2-01aa75ed71a1.0019.03/DOC_1#E0010));
 
 b) Veículos pesados de mercadorias com uma massa máxima em carga tecnicamente admissível superior a 3,5 toneladas e inferior a 7,5 toneladas utilizados para o transporte de materiais, equipamento ou máquinas a utilizar pelo condutor no exercício da sua profissão, ou para a entrega de mercadorias produzidas artesanalmente, sempre que o transporte não seja efetuado por conta de outrem;
 
