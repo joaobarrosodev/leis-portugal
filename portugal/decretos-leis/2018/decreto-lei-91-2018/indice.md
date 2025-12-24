@@ -190,6 +190,8 @@
 
 [Artigo 68.º — Acesso a sistemas de pagamento](anexo/artigo-0068.md)
 
+[Artigo 68.º-A — Condições para solicitar a participação em sistemas de pagamentos designados](anexo/artigo-0068-a.md)
+
 [Artigo 69.º — Acesso a contas detidas junto de uma instituição de crédito](anexo/artigo-0069.md)
 
 ### Capítulo IX — Regras sobre gestão dos riscos operacionais e de segurança

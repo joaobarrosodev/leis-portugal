@@ -18,8 +18,10 @@ f) Dispor de dispositivos sólidos em matéria de governo da sociedade, incluind
 
 g) Organizar processos eficazes de identificação, gestão, controlo e comunicação dos riscos a que está ou possa vir a estar exposta;
 
-h) Dispor de mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos, que sejam completos e proporcionais à natureza, ao nível e à complexidade das atividades a desenvolver;
+h) Dispor de mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos, que sejam completos e proporcionais à natureza, ao nível e à complexidade das atividades a desenvolver, bem como uma descrição dos seus acordos relativos à utilização de serviços de TIC nos termos do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022, que demonstre que esses sistemas de governo e mecanismos de controlo interno são proporcionados, adequados, sólidos e suficientes;
 
 i) Dispor de mecanismos de controlo interno para dar cumprimento às disposições legais ou regulamentares destinadas a prevenir o branqueamento de capitais e o financiamento do terrorismo.
 
 3 - Depende igualmente de autorização do Banco de Portugal a ampliação do elenco dos serviços de pagamento, de entre os enumerados no artigo 4.º, que instituições de pagamento já constituídas se proponham prestar.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28

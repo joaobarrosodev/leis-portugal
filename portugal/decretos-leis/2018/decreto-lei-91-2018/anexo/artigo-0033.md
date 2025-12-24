@@ -6,7 +6,7 @@
 
 3 - Caso as instituições recorram a terceiros para o desempenho de funções operacionais, essas instituições tomam medidas razoáveis para assegurar o cumprimento dos requisitos estabelecidos no presente Regime Jurídico.
 
-4 - Quando sejam subcontratadas funções operacionais relevantes, incluindo sistemas informáticos, as instituições de pagamento e as instituições de moeda eletrónica devem salvaguardar a qualidade do controlo interno e assegurar que o Banco de Portugal tem condições de verificar o cumprimento de todas as disposições legais aplicáveis.
+4 - Quando sejam subcontratadas funções operacionais relevantes, incluindo sistemas de TIC, as instituições de pagamento e as instituições de moeda eletrónica devem salvaguardar a qualidade do controlo interno e assegurar que o Banco de Portugal tem condições de verificar e obrigar ao cumprimento de todas as disposições legais aplicáveis.
 
 5 - A subcontratação a terceiros de funções operacionais relevantes deve respeitar as seguintes condições:
 
@@ -19,3 +19,5 @@ c) A instituição é responsável pelo cumprimento das disposições previstas 
 d) A instituição continua obrigada a respeitar as condições de autorização.
 
 6 - As instituições comunicam de imediato ao Banco de Portugal todas as alterações relativas à subcontratação em terceiros de funções operacionais.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
