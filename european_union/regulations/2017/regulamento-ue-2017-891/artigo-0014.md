@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Organizações transnacionais de produtores
 
-1. A sede de uma organização transnacional de produtores deve estar localizada no Estado-Membro em que a organização obtém a maior parte do valor da sua produção comercializada, calculado em conformidade com os artigos 22.º e 23.º.
+1. [**►M9**](http://publications.europa.eu/resource/celex/32025R2184) A sede de uma organização transnacional de produtores deve estar localizada no Estado-Membro em que a organização transnacional de produtores obtém a maior parte do valor da sua produção comercializada, calculado em conformidade com os artigos 31.º e 32.° do Regulamento Delegado (UE) 2022/126.**◄**
 
 Em alternativa, a sede pode estar estabelecida no Estado-Membro em que a maioria dos produtores membros estejam situados, desde que os Estados-Membros em causa concordem.
 
@@ -8,11 +8,11 @@ Em alternativa, a sede pode estar estabelecida no Estado-Membro em que a maioria
 
 No entanto, se no final da execução do novo programa operacional a maior parte do valor da produção comercializada for ainda obtida ou a maioria dos membros da organização estiverem ainda situados num Estado-Membro diferente daquele em que está localizada a sede social, a sede deve ser transferida para o outro Estado-Membro, a não ser que os Estados-Membros em questão acordem em que a localização da sede não deve ser alterada.
 
-3. São da responsabilidade do Estado-Membro em que a organização transnacional de produtores tem a sua sede social:
+3.
+
+São da responsabilidade do Estado-Membro em que a organização transnacional de produtores tem a sua sede social:
 
 a) o reconhecimento da organização transnacional de produtores;
-
-b) a aprovação do programa operacional da organização transnacional de produtores;
 
 c) o estabelecimento da necessária colaboração administrativa com os outros Estados-Membros em que estejam situados os membros, no respeitante à observância das condições de reconhecimento e ao regime de controlos e sanções administrativas. Os outros Estados-Membros em causa devem prestar toda a assistência necessária ao Estado-Membro em que está localizada a sede social, na devida altura; e
 

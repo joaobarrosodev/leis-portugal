@@ -8,11 +8,11 @@ Em alternativa, a sede pode estar estabelecida no Estado-Membro em que a maioria
 
 No entanto, se no final da execução do novo programa operacional a maior parte do valor da produção comercializada for ainda obtida ou a maioria das organizações de produtores membros estiverem ainda situadas num Estado-Membro diferente daquele em que está localizada a sede social, a sede deve ser transferida para o outro Estado-Membro, a não ser que os Estados-Membros em questão acordem em que a localização da sede não deve ser alterada.
 
-3. São da responsabilidade do Estado-Membro em que a associação transnacional de organizações de produtores tem a sua sede social:
+3.
+
+São da responsabilidade do Estado-Membro em que a associação transnacional de organizações de produtores tem a sua sede social:
 
 a) o reconhecimento da associação;
-
-b) a aprovação, se for caso disso, do programa operacional da associação transnacional;
 
 c) o estabelecimento da necessária colaboração administrativa com os outros Estados-Membros em que estejam situadas as organizações associadas, no respeitante à observância das condições de reconhecimento, à execução do programa operacional pelas organizações de produtores membros e ao regime de controlos e sanções administrativas. Os outros Estados-Membros em causa devem prestar toda a assistência necessária ao Estado-Membro em que está localizada a sede social; e
 

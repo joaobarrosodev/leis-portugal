@@ -6,7 +6,7 @@ Para efeitos do artigo 155.º do Regulamento (UE) n.º 1308/2013, o termo «fili
 
 2. As organizações de produtores que externalizem atividades devem estabelecer acordos comerciais, sob a forma de contratos, acordos ou protocolos escritos, com outras entidades, incluindo um ou vários dos seus membros, uma filial ou uma entidade dentro de uma cadeia de filiais, para efeitos de prestação da atividade em questão. A organização de produtores conserva a responsabilidade pela realização da atividade externalizada e pelo controlo da gestão e supervisão globais do acordo comercial de prestação da atividade.
 
-No entanto, considera-se que a atividade é executada pela organização de produtores se for realizada por uma associação de organizações de produtores ou por uma cooperativa cujos membros sejam cooperativas e da qual a organização de produtores seja membro, ou por uma filial ou uma entidade dentro de uma cadeia de filiais que cumpra o requisito dos 90 % a que se refere o artigo 22.º, n.º 8.
+No entanto, considera-se que a atividade é executada pela organização de produtores se for realizada por uma associação de organizações de produtores ou por uma cooperativa cujos membros sejam cooperativas e da qual a organização de produtores seja membro, ou por uma filial ou uma entidade dentro de uma cadeia de filiais que cumpra o requisito dos 90 % a que se refere o [**►M9**](http://publications.europa.eu/resource/celex/32025R2184) artigo 31.º, n.º 7, do Regulamento Delegado (UE) 2022/126**◄**.
 
 3.
 
