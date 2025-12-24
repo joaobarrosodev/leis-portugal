@@ -26,7 +26,9 @@ k) Tráfico de influência, recebimento indevido de vantagem, corrupção, pecul
 
 l) Abuso de informação privilegiada ou manipulação de mercado;
 
-m) Violação do exclusivo da patente, do modelo de utilidade ou da topografia de produtos semicondutores, violação dos direitos exclusivos relativos a desenhos ou modelos, contrafação, imitação e uso ilegal de marca, venda ou ocultação de produtos ou fraude sobre mercadorias.
+m) Violação do exclusivo da patente, do modelo de utilidade ou da topografia de produtos semicondutores, violação dos direitos exclusivos relativos a desenhos ou modelos, contrafação, imitação e uso ilegal de marca, venda ou ocultação de produtos ou fraude sobre mercadorias;
+
+n) Violação de medidas restritivas, previsto no artigo 28.º da Lei n.º 97/2017, de 23 de agosto.
 
 2 - Consideram-se igualmente vantagens os bens obtidos através dos bens referidos no número anterior.
 
@@ -49,6 +51,8 @@ m) Violação do exclusivo da patente, do modelo de utilidade ou da topografia d
 11 - A pena pode ser especialmente atenuada se o agente auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura dos responsáveis pela prática dos factos ilícitos típicos de onde provêm as vantagens.
 
 12 - A pena aplicada nos termos dos números anteriores não pode ser superior ao limite máximo da pena mais elevada de entre as previstas para os factos ilícitos típicos de onde provêm as vantagens.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 72/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/72-2025-992402106), em vigor a partir de 2025-12-24
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2024 - Diário da República n.º 10/2024, Série I de 2024-01-15](https://diariodarepublica.pt/dr/detalhe/lei/4-2024-836604893), em vigor a partir de 2024-02-14
 

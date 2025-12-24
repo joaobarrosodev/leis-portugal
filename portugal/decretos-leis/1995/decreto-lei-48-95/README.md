@@ -54,3 +54,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-02-14 | Lei n.º 4/2024 |
 | 2025-04-18 | Lei n.º 26/2025 |
 | 2025-11-25 | Lei n.º 67/2025 |
+| 2025-12-24 | Lei n.º 72/2025 |
