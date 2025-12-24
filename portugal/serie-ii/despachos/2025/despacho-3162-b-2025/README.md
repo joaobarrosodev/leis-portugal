@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2025-03-11 | Despacho n.º 3162-B/2025 |
+| 2025-12-24 | Despacho n.º 12087/2025 e mais 1 ato |
