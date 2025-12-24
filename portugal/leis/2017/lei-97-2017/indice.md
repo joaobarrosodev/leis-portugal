@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Definição](artigo-0002.md)
+[Artigo 2.º — Definições](artigo-0002.md)
 
 [Artigo 3.º — Âmbito de aplicação](artigo-0003.md)
 
@@ -64,17 +64,25 @@
 
 [Artigo 24.º — Dever de denúncia](artigo-0024.md)
 
+[Artigo 24.º-A — Proteção de denunciantes](artigo-0024-a.md)
+
 [Artigo 25.º — Dever de confidencialidade](artigo-0025.md)
 
 [Artigo 26.º — Cooperação internacional e assistência mútua](artigo-0026.md)
 
 [Artigo 27.º — Supervisão e fiscalização](artigo-0027.md)
 
-### Capítulo VI — Regime sancionatório
+### Capítulo VI — Infrações e regime sancionatório
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 72/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/72-2025-992402106), em vigor a partir de 2025-12-24
 
 [Artigo 28.º — Violação de medidas restritivas](artigo-0028.md)
 
 [Artigo 29.º — Responsabilidade e punição das pessoas coletivas e entidades equiparadas](artigo-0029.md)
+
+[Artigo 29.º-A — Agravação](artigo-0029-a.md)
+
+[Artigo 29.º-B — Atenuação](artigo-0029-b.md)
 
 [Artigo 30.º — Pena acessória](artigo-0030.md)
 
@@ -83,6 +91,10 @@
 [Artigo 31.º — Nulidade](artigo-0031.md)
 
 [Artigo 32.º — Responsabilidade por danos](artigo-0032.md)
+
+[Artigo 32.º-A — Isenção do dever de comunicação](artigo-0032-a.md)
+
+[Artigo 32.º-B — Cláusula de ajuda humanitária](artigo-0032-b.md)
 
 [Artigo 33.º — Isenção de responsabilidade](artigo-0033.md)
 
