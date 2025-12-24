@@ -4,9 +4,11 @@
 
 Estão isentas da aplicação do direito adicional de importação as seguintes mercadorias:
 
-a) Mercadorias importadas ao abrigo de contingentes pautais;
+a) Mercadorias importadas ao abrigo de contingentes pautais não preferenciais;
 
-b) Mercadorias que tenham deixado o país de origem antes da decisão de aplicação do direito de importação adicional, e que sejam transportadas, desde o local de carregamento no país de origem até ao local de descarregamento na União, ao abrigo de um documento de transporte válido emitido antes da aplicação do direito de importação adicional.
+b) Mercadorias que tenham deixado o país de origem antes da decisão de aplicação do direito de importação adicional, e que sejam transportadas, desde o local de carregamento no país de origem até ao local de descarregamento na União, ao abrigo de um documento de transporte válido emitido antes da aplicação do direito de importação adicional;
+
+c) Mercadorias importadas ao abrigo do sistema de preferências pautais generalizadas nos termos do Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/91f8f009-06d4-11f1-825d-01aa75ed71a1.0020.02/DOC_1#E0007)).
 
 2. Os interessados devem fornecer prova suficiente perante as autoridades aduaneiras de que estão preenchidas as condições previstas no n.º 1, alínea b).
 

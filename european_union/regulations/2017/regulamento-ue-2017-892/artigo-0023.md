@@ -1,3 +1,3 @@
-###### Artigo 23.º — Procedimentos de apresentação de pedidos
+###### Artigo 23.º — Pedidos de reconhecimento
 
-Sem prejuízo do disposto nos artigos 9.º, 24.º e 25.º, os Estados-Membros devem prever procedimentos para a apresentação de pedidos de ajuda, de pedidos de reconhecimento ou de aprovação de programas operacionais e de pedidos de pagamento.
+Sem prejuízo do disposto no artigo 24.º, os Estados-Membros devem prever procedimentos para os pedidos de reconhecimento de organizações de produtores e de associações de organizações de produtores.

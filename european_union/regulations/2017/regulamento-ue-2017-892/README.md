@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2022-04-01 | leis-portugal (ato por identificar) |
 | 2023-01-01 | M3 e mais 1 ato |
+| 2025-12-24 | REGULAMENTO DE EXECUÇÃO (UE) 2025/2185 |
