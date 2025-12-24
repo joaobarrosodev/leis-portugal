@@ -38,11 +38,15 @@ q) Contrabando;
 
 r) Tráfico e viciação de veículos furtados;
 
+s) Violação de medidas restritivas, previstas no artigo 28.º da Lei n.º 97/2017, de 23 de agosto.
+
 2 - O disposto na presente lei só é aplicável aos crimes previstos nas alíneas p) a r) do número anterior se o crime for praticado de forma organizada.
 
 3 - O disposto nos capítulos II e III é ainda aplicável aos demais crimes referidos no n.º 1 do artigo 1.º da Lei n.º 36/94, de 29 de Setembro.
 
 4 - O disposto na secção ii do capítulo iv é ainda aplicável aos crimes previstos na Lei n.º 109/2009, de 15 de setembro, quando não abrangidos pela alínea m) do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 72/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/72-2025-992402106), em vigor a partir de 2025-12-24
 
 > Alterado pelo/a Artigo 35.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03
 
