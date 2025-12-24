@@ -6,7 +6,7 @@ Não são financiados os seguintes domínios de investigação:
 
 a) Atividades destinadas à clonagem humana para efeitos de reprodução;
 
-b) Atividades destinadas a alterar o património genético de seres humanos e que possam tornar essas alterações hereditárias ([^2^](http://publications.europa.eu/resource/cellar/4c8c5a43-ebad-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0002));
+b) Atividades destinadas a alterar o património genético de seres humanos e que possam tornar essas alterações hereditárias ([^2^](http://publications.europa.eu/resource/cellar/23d5d1c5-0ce7-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 c) Atividades destinadas à criação de embriões humanos exclusivamente para fins de investigação ou para fins de aquisição de células estaminais, incluindo por transferência de núcleos de células somáticas.
 

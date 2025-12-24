@@ -8,4 +8,6 @@
 
 4. Os reembolsos, incluindo receitas e adiantamentos reembolsados, do financiamento misto do Horizonte Europa e do financiamento misto do CEI são considerados receitas afetadas internas nos termos do artigo 21.º, n.º 3, alínea f), e do artigo 21.º, n.º 4, do Regulamento Financeiro.
 
+4-A. Em derrogação do artigo 212.º, n.º 3, do Regulamento (UE, Euratom) 2024/2509 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/23d5d1c5-0ce7-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0007)), os reembolsos, incluindo adiantamentos reembolsados, receitas e montantes não utilizados líquidos de taxas e custos do financiamento misto do CEI do projeto-piloto do CEI no âmbito do programa Horizonte 2020, são considerados como receitas afetadas internas, de acordo com o artigo 21.º, n.º 3, alínea f), e com o artigo 21.º, n.^os^ 4 e 5, do Regulamento (UE, Euratom) 2024/2509, devendo a limitação temporal de dois anos, prevista no artigo 212.º, n.º 3, segundo parágrafo, do Regulamento (UE, Euratom) 2024/2509, aplicar-se a partir de 23 de dezembro de 2025.
+
 5. O financiamento misto do Horizonte Europa e o financiamento misto do CEI são concedidos de forma a promover a competitividade da União sem provocar distorções da concorrência no mercado interno.

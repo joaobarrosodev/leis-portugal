@@ -38,7 +38,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 18) «Entidade jurídica sem fins lucrativos», uma entidade jurídica que, pela sua forma jurídica, não tem fins lucrativos ou que tem a obrigação legal ou estatutária de não distribuir lucros aos seus acionistas ou membros individuais;
 
-19) «Pequenas ou médias empresas» ou «PME», micro, pequenas ou médias empresas, na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4c8c5a43-ebad-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0001));
+19) «Pequenas ou médias empresas» ou «PME», micro, pequenas ou médias empresas, na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/23d5d1c5-0ce7-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 20) «Pequena empresa de média capitalização», uma entidade que não é uma PME e que tem um número máximo de 499 trabalhadores, sendo o cálculo dos efetivos efetuado em conformidade com os artigos 3.º a 6.º do anexo da Recomendação 2003/361/CE;
 

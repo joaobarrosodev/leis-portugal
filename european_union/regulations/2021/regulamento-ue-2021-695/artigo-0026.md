@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Contratos pré-comerciais e contratos públicos para soluções inovadoras
 
-1. As ações podem incluir ou ter como objetivo principal contratos pré-comerciais ou contratos públicos para soluções inovadoras a executar por beneficiários que sejam autoridades adjudicantes ou entidades adjudicantes na aceção das Diretivas 2014/24/UE ([^3^](http://publications.europa.eu/resource/cellar/4c8c5a43-ebad-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0003)) e 2014/25/UE ([^4^](http://publications.europa.eu/resource/cellar/4c8c5a43-ebad-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0004)) do Parlamento Europeu e do Conselho.
+1. As ações podem incluir ou ter como objetivo principal contratos pré-comerciais ou contratos públicos para soluções inovadoras a executar por beneficiários que sejam autoridades adjudicantes ou entidades adjudicantes na aceção das Diretivas 2014/24/UE ([^3^](http://publications.europa.eu/resource/cellar/23d5d1c5-0ce7-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0003)) e 2014/25/UE ([^4^](http://publications.europa.eu/resource/cellar/23d5d1c5-0ce7-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0004)) do Parlamento Europeu e do Conselho.
 
 2.
 

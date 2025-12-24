@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Procedimento de revisão da avaliação, pedidos de esclarecimentos e apresentação de queixas
 
-1. O requerente pode solicitar a revisão da avaliação se considerar que o procedimento de avaliação aplicável não foi corretamente aplicado à sua proposta ([^5^](http://publications.europa.eu/resource/cellar/4c8c5a43-ebad-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0005)).
+1. O requerente pode solicitar a revisão da avaliação se considerar que o procedimento de avaliação aplicável não foi corretamente aplicado à sua proposta ([^5^](http://publications.europa.eu/resource/cellar/23d5d1c5-0ce7-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 2. Só podem ser objeto de um pedido de revisão da avaliação os aspetos procedimentais de uma avaliação. A avaliação do mérito de uma proposta não pode ser objeto de revisão da avaliação.
 

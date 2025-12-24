@@ -4,7 +4,7 @@
 
 É estabelecido um mecanismo de garantia mútua (Mecanismo) que substitui e sucede ao fundo criado nos termos do artigo 38.º do Regulamento (UE) n.º 1290/2013. O Mecanismo cobre o risco associado à não recuperação de montantes devidos pelos beneficiários:
 
-a) À Comissão no âmbito da Decisão n.º 1982/2006/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/4c8c5a43-ebad-11ee-8e14-01aa75ed71a1.0020.02/DOC_1#E0006));
+a) À Comissão no âmbito da Decisão n.º 1982/2006/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/23d5d1c5-0ce7-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 b) À Comissão e aos organismos da União no âmbito do Horizonte 2020;
 
