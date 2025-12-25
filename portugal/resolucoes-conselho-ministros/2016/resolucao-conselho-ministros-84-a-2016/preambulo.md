@@ -34,7 +34,7 @@ d) Divulgar a importância da extensão da plataforma continental de Portugal pa
 
 a) Promover e apoiar a realização de projetos de investigação e desenvolvimento, bem como a prospeção de recursos naturais marinhos no âmbito dos projetos a levar a cabo pela EMEPC e outros projetos afins considerados relevantes para a prossecução dos objetivos principais, nomeadamente através de cruzeiros científicos no quadro do processo de extensão da plataforma continental;
 
-b) Revogada;
+b) (Revogada.)
 
 c) Apoiar a comunidade científica nacional, a participação de jovens estudantes e investigadores nos projetos desenvolvidos pela EMEPC e apoiar o desenvolvimento do conhecimento científico sobre o mar profundo como suporte aos objetivos de desenvolvimento sustentável definidos na Agenda 2030 das Nações Unidas.
 
@@ -48,15 +48,15 @@ a) Um responsável, equiparado, para efeitos remuneratórios, a presidente de co
 
 b) Dois adjuntos, equiparados, para efeitos remuneratórios, a investigadores coordenadores da carreira do pessoal de investigação científica;
 
-c) Quatro técnicos, sendo, para efeitos remuneratórios, dois equiparados a investigadores principais e dois equiparados a investigadores auxiliares, da carreira do pessoal de investigação científica;
+c) Seis técnicos, sendo, para efeitos remuneratórios, três equiparados a investigadores principais e três equiparados a investigadores auxiliares, da carreira do pessoal de investigação científica;
 
-d) 10 técnicos superiores;
+d) Onze técnicos superiores;
 
 e) Dois assistentes técnicos;
 
 f) Um assistente operacional.
 
-7 - Determinar que, em casos excecionais e devidamente fundamentados, podem ser contratados especialistas de reconhecido mérito, nos termos da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, até ao máximo de oito elementos.
+7 - Determinar que, em casos excecionais e devidamente fundamentados, podem ser contratados especialistas de reconhecido mérito, nos termos da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, até ao máximo de cinco elementos.
 
 8 - Determinar que o/a responsável pela EMEPC tem as seguintes competências:
 
@@ -88,17 +88,17 @@ b) Contrato de trabalho em funções públicas a termo resolutivo certo ou incer
 
 13 - Determinar que o tempo de serviço prestado na EMEPC suspende a contagem dos prazos para a apresentação de relatórios ou prestação de provas para a carreira docente do ensino superior ou para a carreira de investigação científica, nos termos do Decreto-Lei n.º 448/79, de 13 de novembro, na sua versão atual, e do Decreto-Lei n.º 124/99, de 20 de abril, na sua versão atual, respetivamente.
 
-14 - Estabelecer que o apoio logístico e financeiro ao funcionamento da EMEPC é assegurado pela Secretaria-Geral da Economia.
+14 - Estabelecer que o apoio logístico e financeiro ao funcionamento da EMEPC é assegurado pelo Gabinete de Planeamento, Políticas e Administração Geral do Ministério da Agricultura e Mar.
 
 15 - Determinar que os encargos orçamentais decorrentes do funcionamento e da redefinição do mandato da EMEPC são suportados por verbas inscritas no orçamento da área do mar.
 
 16 - Determinar que, para além das receitas provenientes de dotações que lhe forem atribuídas no Orçamento do Estado, a EMEPC dispõe ainda das seguintes receitas próprias:
 
-a) Receitas provenientes da cedência e operação do ROV Luso, afeto à EMEPC;
+a) Receitas provenientes da cedência e operação do ROV Luso e de outros equipamentos afetos à EMEPC, bem como da prestação de serviços nos domínios da sua atividade;
 
 b) Subsídios, subvenções e comparticipações de entidades públicas e privadas.
 
-17 - Determinar que o mandato da EMEPC termina a 31 de dezembro de 2025.
+17 - (Revogado.)
 
 18 - Determinar que a presente resolução entra em vigor no dia 1 de janeiro de 2020, mantendo-se, nessa data, nos termos em que se encontram estabelecidos e sem necessidade de formalidades adicionais:
 
@@ -111,7 +111,3 @@ b) O uso e a gestão dos bens do Estado afetos à EMEPC.
 20 - (Revogado.)
 
 21 - Revogar a Resolução do Conselho de Ministros n.º 3/2011, de 12 de janeiro.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 130/2022 - Diário da República n.º 243/2022, Série I de 2022-12-20](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/130-2022-204953814), em vigor a partir de 2022-12-21
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 191/2019 - Diário da República n.º 238/2019, Série I de 2019-12-11](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/191-2019-127095318), produz efeitos a partir de 2022-01-01
