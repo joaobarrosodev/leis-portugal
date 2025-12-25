@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Bens móveis e imóveis](artigo-0006.md)
 
+[Artigo 6.º-A — Bens móveis relativos a factos históricos](artigo-0006-a.md)
+
 [Artigo 7.º — Processos e procedimentos pendentes](artigo-0007.md)
 
 [Artigo 8.º — Recursos financeiros](artigo-0008.md)
@@ -64,6 +66,8 @@
 
 [Artigo 5.º — Secretário-Geral](anexo-i/artigo-0005.md)
 
+[Artigo 5.º-A — Consultores de comunicação](anexo-i/artigo-0005-a.md)
+
 [Artigo 6.º — Fórum da Administração Pública](anexo-i/artigo-0006.md)
 
 [Artigo 7.º — Composição do Fórum da Administração Pública](anexo-i/artigo-0007.md)
@@ -86,7 +90,7 @@
 
 [Artigo 15.º — Estatuto remuneratório dos chefes de equipas multidisciplinares](anexo-i/artigo-0015.md)
 
-[Artigo 16.º — Regime especial](anexo-i/artigo-0016.md)
+[Artigo 16.º — Regimes especiais](anexo-i/artigo-0016.md)
 
 [Artigo 17.º — Receitas](anexo-i/artigo-0017.md)
 

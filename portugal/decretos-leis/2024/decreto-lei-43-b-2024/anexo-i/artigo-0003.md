@@ -32,9 +32,13 @@ n) Administrar a Residência Oficial do Primeiro-Ministro;
 
 o) Administrar o Campus XXI, em coordenação com a ESTAMO - Participações Imobiliárias, S. A.;
 
-p) Garantir a gestão da rede informática do Governo, velando pela sua segurança e pela segurança de informações e de bases de dados, bem como das suas ligações, promovendo a formação dos seus utilizadores, tendo em vista uma eficiente e eficaz exploração dos meios e serviços disponíveis;
+p) Administrar o Polo do Terreiro do Paço;
 
-q) Gerir o parque de equipamentos e software da rede do Governo e dar apoio aos utilizadores sob a sua responsabilidade, bem como gerir as infraestruturas tecnológicas e desenvolver os sistemas e tecnologias de informação dos serviços, organismos e entidades públicas, quando tal lhe seja solicitado.
+q) Garantir a gestão da rede informática do Governo, velando pela sua segurança e pela segurança de informações e de bases de dados, bem como das suas ligações, promovendo a formação dos seus utilizadores, tendo em vista uma eficiente e eficaz exploração dos meios e serviços disponíveis;
+
+r) Gerir o parque de equipamentos e software da rede do Governo e dar apoio aos utilizadores sob a sua responsabilidade, bem como gerir as infraestruturas tecnológicas e desenvolver os sistemas e tecnologias de informação dos serviços, organismos e entidades públicas, quando tal lhe seja solicitado;
+
+s) Assegurar todo o apoio informativo, técnico, logístico, administrativo e documental às entidades, serviços e programas operacionais identificados em portaria a aprovar pelo membro do Governo que exerce o poder de direção sobre a Secretaria-Geral.
 
 2 - São atribuições da SG-Gov, no âmbito da certificação do Estado e sistemas informáticos:
 
@@ -63,5 +67,7 @@ k) Atuar como entidade certificadora de outros serviços, organismos e entidades
 l) Certificação e pagamento dos montantes devidos aos beneficiários e aos operadores postais, a título de incentivos à comunicação social, previstos no Decreto-Lei n.º 98/2007, na sua redação atual, e no Decreto-Lei n.º 23/2015, de 6 de fevereiro, bem como do reembolso dos encargos de expedição para as regiões autónomas de publicações periódicas de informação geral, nos termos previstos no Decreto-Lei n.º 43/2006, de 24 de fevereiro;
 
 m) Assegurar a gestão dos equipamentos e do parque de veículos automóveis afetos ao Primeiro-Ministro, ministros e demais membros do Governo integrados na PCM e nas áreas governativas apoiadas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 130/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2025-992627242), em vigor a partir de 2025-12-25
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01

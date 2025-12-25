@@ -2,7 +2,7 @@
 
 1 - A organização interna da Secretaria-Geral obedece ao seguinte modelo misto:
 
-a) Nas áreas relativas à administração geral e financeira, controlo orçamental e desempenho, gestão de mobilidade, sustentabilidade e aquisições, auditoria e inspeção, relações internacionais, relações-públicas e sistemas de informação, o modelo de estrutura hierarquizada;
+a) Nas áreas relativas à administração geral e financeira, controlo orçamental e desempenho, organização e gestão de pessoas, gestão de mobilidade, sustentabilidade e aquisições, relações internacionais, relações-públicas e sistemas de informação, o modelo de estrutura hierarquizada;
 
 b) Nas demais áreas, o modelo de estrutura matricial.
 
@@ -15,5 +15,7 @@ b) Nas demais áreas, o modelo de estrutura matricial.
 5 - Aos titulares dos cargos de direção intermédia de 3.º grau compete a gestão geral do respetivo núcleo, das suas atividades e dos recursos que lhe estão afetos, de acordo com os objetivos superiormente definidos, bem como exercer as competências que lhe sejam delegadas ou subdelegadas.
 
 6 - O recrutamento para coordenador de núcleo é efetuado de entre trabalhadores com relação jurídica de emprego público por tempo indeterminado que reúnam a competência técnica, a aptidão, a experiência profissional e a formação adequadas ao exercício das respetivas funções e possuam conhecimentos e experiência nos domínios das atribuições do núcleo para que são recrutados.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 130/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2025-992627242), em vigor a partir de 2025-12-25
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 94/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2024-898201691), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
