@@ -60,6 +60,8 @@
 
 [Artigo 24.º — Mapas de pessoal](artigo-0024.md)
 
+[Artigo 24.º-A — Trabalhadores em cedência de interesse público na Entidade de Serviços Partilhados da Administração Pública, I. P.](artigo-0024-a.md)
+
 [Artigo 25.º — Norma transitória](artigo-0025.md)
 
 [Artigo 26.º — Alteração ao Decreto-Lei n.º 78/2003, de 23 de abril](artigo-0026.md)
