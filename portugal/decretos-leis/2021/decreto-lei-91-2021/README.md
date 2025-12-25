@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 91/2021
+
+Regula a instalação, funcionamento e extinção dos Gabinetes dos ex-titulares do cargo de Presidente da República
+
+- Identificador: `pt:dre:173909856:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2021-173925242)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2021/decreto-lei-91-2021.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2025-12-25 | leis-portugal (ato por identificar) |
