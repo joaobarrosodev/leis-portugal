@@ -21,3 +21,5 @@ e) Número de edição do cheque-livro.
 5 - A validação do cheque-livro é efetuada pelas livrarias aderentes, na Plataforma e no momento da compra, mediante apresentação pelo beneficiário do respetivo cartão de cidadão.
 
 6 - A abertura de cada edição do Programa do Cheque-Livro é feita mediante despacho do membro do Governo responsável pela área da cultura, o qual define, nomeadamente, o montante do cheque-livro e a sua validade.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 470/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/470-2025-992627262), em vigor a partir de 2025-12-25, produz efeitos a partir de 2026-01-02

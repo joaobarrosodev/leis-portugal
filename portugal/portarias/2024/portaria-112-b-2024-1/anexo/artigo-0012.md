@@ -11,3 +11,5 @@
 5 - A finalidade do tratamento dos dados pessoais relativos ao Programa Cheque-Livro é a realização de todos os procedimentos necessários para verificar o cumprimento dos requisitos estabelecidos no presente Regulamento para a concessão e usufruto do cheque-livro, com a identificação dos beneficiários, bem como a adesão das livrarias aderentes, através dos seus representantes legais, que participem neste Programa.
 
 6 - Os dados obtidos podem ser utilizados para fins estatísticos oficiais e para a avaliação e monitorização do Programa.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 470/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/470-2025-992627262), em vigor a partir de 2025-12-25, produz efeitos a partir de 2026-01-02

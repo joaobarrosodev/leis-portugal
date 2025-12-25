@@ -6,6 +6,14 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — REGULAMENTO DO PROGRAMA CHEQUE-LIVRO](anexo/anexo.md)
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Objetivos](anexo/artigo-0002.md)
+
 [Artigo 3.º — Programa Cheque-Livro](anexo/artigo-0003.md)
 
 [Artigo 4.º — Cheque-livro](anexo/artigo-0004.md)
