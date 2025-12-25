@@ -4,4 +4,6 @@
 
 2 - A comissão de serviço pode ser dada por finda a todo o tempo.
 
-3 - O mordomo tem direito à remuneração equivalente ao índice 290 da escala salarial da função publica.
+3 - O mordomo é remunerado pelo nível remuneratório 16 da Tabela Remuneratória Única.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 135/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2025-992627247), em vigor a partir de 2025-12-25, produz efeitos a partir de 2026-03-09
