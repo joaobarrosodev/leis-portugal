@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-12-01 | Decreto-Lei n.º 288/2000 |
 | 2018-03-15 | Decreto-Lei n.º 18/2018 |
 | 2023-07-15 | Decreto-Lei n.º 54/2023 |
+| 2025-12-25 | Decreto-Lei n.º 135/2025 |

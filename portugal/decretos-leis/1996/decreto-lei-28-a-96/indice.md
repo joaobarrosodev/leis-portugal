@@ -69,3 +69,5 @@
 [Artigo 33.º](artigo-0033.md)
 
 [Assinatura](assinatura.md)
+
+[Mapa a que se refere o artigo 23.º](mapa-a-que-se-refere-o-artigo-23-o/anexo.md)
