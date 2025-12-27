@@ -8,7 +8,7 @@ b) Sociedades gestoras de organismos de investimento coletivo e sociedades gesto
 
 c) Sociedades de investimento coletivo autogeridas;
 
-d) Sociedades de capital de risco, investidores em capital de risco, sociedades de empreendedorismo social, sociedades gestoras de fundos de capital de risco, sociedades de investimento em capital de risco autogeridas e sociedades de investimento alternativo especializado autogeridas;
+d) Sociedades de capital de risco;
 
 e) Sociedades de titularização de créditos;
 
@@ -22,12 +22,14 @@ i) Entidades referidas nas alíneas a) a g), ou outras entidades de natureza equ
 
 j) Sociedades de investimento mobiliário para fomento da economia;
 
-k) Gestores de fundos de capital de risco qualificados;
+k) Gestores de fundos de capital de risco qualificados com a designação «EuVeca»;
 
-l) Gestores de fundos de empreendedorismo social qualificados;
+l) Gestores de fundos de empreendedorismo social qualificados com a designação «EuSEF»;
 
 m) Fundos de investimento de longo prazo da União Europeia com a designação 'ELTIF' autogeridos;
 
 n) Sociedades de Investimento e Gestão Imobiliária em Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

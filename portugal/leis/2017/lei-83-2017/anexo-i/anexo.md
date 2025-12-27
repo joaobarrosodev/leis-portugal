@@ -28,4 +28,8 @@ l) Custódia e administração de valores mobiliários;
 
 m) Aluguer de cofres;
 
-n) Emissão de moeda eletrónica.
+n) Emissão de moeda eletrónica;
+
+o) Serviços de criptoativos, na aceção do ponto 16 do n.º 1 do artigo 3.º do Regulamento (UE) 2023/1114, com exceção da consultoria sobre criptoativos a que se refere a alínea h) do mesmo ponto.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27

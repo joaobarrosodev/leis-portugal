@@ -26,4 +26,6 @@ c) A entidade ter cessado o exercício de atividades com ativos virtuais ou ter 
 
 5 - Para efeitos da alínea b) do n.º 3, consideram-se supervenientes tanto os factos ocorridos posteriormente ao registo como os factos anteriores de que só haja conhecimento depois de efetuado o registo.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27, produz efeitos a partir de 2026-07-01
+
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

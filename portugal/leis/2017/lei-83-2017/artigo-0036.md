@@ -2,7 +2,7 @@
 
 1 - Em complemento dos procedimentos normais de identificação e diligência, as entidades obrigadas reforçam as medidas adotadas ao abrigo do dever de identificação e diligência quando for identificado, pelas próprias entidades obrigadas ou pelas respetivas autoridades setoriais, um risco acrescido de branqueamento de capitais ou de financiamento do terrorismo nas relações de negócio, nas transações ocasionais ou nas operações que efetuem.
 
-2 - São sempre aplicáveis medidas reforçadas às situações previstas nos artigos 37.º a 39.º e 69.º a 71.º, bem como em quaisquer outras situações que, para o efeito, venham a ser designadas pelas autoridades setoriais competentes, inclusive através da identificação de pessoas singulares ou coletivas ou centros de interesses coletivos sem personalidade jurídica que devam motivar a adoção de tais medidas.
+2 - São sempre aplicáveis medidas reforçadas às situações previstas nos artigos 37.º a 39.º e 69.º a 71.º-A, bem como em quaisquer outras situações que, para o efeito, venham a ser designadas pelas autoridades setoriais competentes, inclusive através da identificação de pessoas singulares ou coletivas ou centros de interesses coletivos sem personalidade jurídica que devam motivar a adoção de tais medidas.
 
 3 - As autoridades setoriais podem igualmente definir o concreto conteúdo das medidas reforçadas que se mostrem adequadas a fazer face aos riscos acrescidos de branqueamento de capitais ou de financiamento do terrorismo identificados.
 
@@ -29,3 +29,5 @@ e) A redução dos intervalos temporais para atualização da informação e dem
 f) A monitorização do acompanhamento da relação de negócio pelo responsável pelo cumprimento normativo referido no artigo 16.º ou por outro colaborador da entidade obrigada que não esteja diretamente envolvido no relacionamento comercial com o cliente;
 
 g) A exigibilidade da realização do primeiro pagamento relativo a uma dada operação através de meio rastreável com origem em conta de pagamento aberta pelo cliente junto de entidade financeira ou outra legalmente habilitada que, não se situando em país terceiro de risco elevado, comprovadamente aplique medidas de identificação e diligência equivalentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27

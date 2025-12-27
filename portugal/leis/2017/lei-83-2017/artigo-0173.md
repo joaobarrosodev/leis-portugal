@@ -4,7 +4,7 @@
 
 a) À Autoridade de Supervisão de Seguros e Fundos de Pensões, ao Banco de Portugal ou à CMVM, no caso das contraordenações praticadas pelas entidades financeiras referidas nos n.os 1 e 2 e na alínea a) do n.º 3 do artigo 3.º, no âmbito específico das competências de supervisão conferidas àquelas autoridades pelos artigos 85.º a 88.º;
 
-b) Ao Banco de Portugal, no caso das contraordenações praticadas pelas entidades referidas na alínea o) do n.º 1 do artigo 4.º, na alínea a) do artigo 5.º e no artigo 6.º;
+b) Ao Banco de Portugal, no caso das contraordenações praticadas pelas entidades referidas na alínea a) do artigo 5.º e no artigo 6.º;
 
 c) À CMVM:
 
@@ -29,5 +29,7 @@ ii) No caso das contraordenações praticadas pelas entidades referidas nas suba
 2 - As competências instrutória e decisória dos procedimentos instaurados pela prática da contraordenação prevista na alínea d) do artigo 169.º cabem sempre ao IMPIC, I. P., qualquer que seja a natureza da entidade infratora.
 
 3 - Quando as contraordenações previstas na presente secção sejam praticadas por pessoa coletiva, entidade equiparada a pessoa coletiva ou pessoa singular de natureza diversa das entidades previstas nos artigos 3.º a 6.º, as competências instrutória e decisória cabem à autoridade setorial perante a qual a adoção do comportamento ou cessação da conduta sejam devidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

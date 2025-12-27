@@ -18,11 +18,11 @@ g) A não adoção de medidas de segurança necessárias para assegurar a efetiv
 
 h) O incumprimento do dever de retorno de informação à Unidade de Informação Financeira previsto no n.º 2 do artigo 114.º;
 
-i) A ausência de conservação, pelos prestadores de serviços de pagamento, das informações sobre os ordenantes e os beneficiários juntamente com as transferências, em violação do disposto no artigo 10.º do Regulamento (UE) 2015/847;
+i) A ausência de conservação, pelos prestadores de serviços de pagamento, das informações sobre os ordenantes e os beneficiários juntamente com as transferências, em violação do disposto no artigo 10.º do Regulamento (UE) 2023/1113 e nas correspondentes disposições regulamentares;
 
-j) O incumprimento, pelos prestadores de serviços de pagamento, dos deveres sobre proteção de dados pessoais previstos no artigo 15.º do Regulamento (UE) 2015/847, com as especificações constantes do artigo 152.º da presente lei;
+j) O incumprimento, pelos prestadores de serviços de pagamento e pelos prestadores de serviços de criptoativos, dos deveres sobre proteção de dados pessoais previstos no artigo 25.º do Regulamento (UE) 2023/1113, com as especificações constantes do artigo 152.º da presente lei e nas correspondentes disposições regulamentares;
 
-k) A não instituição, pelos prestadores de serviços de pagamento, de procedimentos internos adequados que permitam aos funcionários ou pessoas equiparadas comunicar infrações cometidas a nível interno, em violação do disposto no n.º 2 do artigo 21.º do Regulamento (UE) 2015/847, com as especificações constantes do artigo 156.º da presente lei;
+k) A não instituição, pelos prestadores de serviços de pagamento e pelos prestadores de serviços de criptoativos, de procedimentos internos adequados que permitam aos funcionários ou pessoas equiparadas comunicar infrações cometidas a nível interno, em violação do disposto no n.º 2 do artigo 32.º do Regulamento (UE) 2023/1113, com as especificações constantes do artigo 156.º da presente lei e nas correspondentes disposições regulamentares;
 
 l) As violações dos preceitos imperativos da presente lei e da legislação específica, incluindo da União Europeia, que rege as medidas de natureza preventiva e repressiva de combate ao branqueamento de capitais e do financiamento do terrorismo, não previstas nas alíneas anteriores e no artigo seguinte, bem como dos regulamentos emitidos em cumprimento ou para a execução dos referidos preceitos;
 
@@ -193,5 +193,7 @@ pppp) (Revogada.)
 qqqq) (Revogada.)
 
 rrrr) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

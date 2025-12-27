@@ -20,7 +20,7 @@ h) Ao membro do Governo responsável pela área da justiça, coadjuvado pelo Ins
 
 i) À ASAE, relativamente às demais pessoas ou entidades que, estando abrangidas pelo n.º 1 do artigo 4.º, não se encontrem sujeitas à supervisão ou fiscalização de uma outra autoridade referida no presente artigo;
 
-j) Ao Banco de Portugal, relativamente às entidades referidas na alínea o) do n.º 1 do artigo 4.º
+j) (Revogada.)
 
 2 - A CMVM e a Ordem dos Revisores Oficiais de Contas integram a verificação do cumprimento, pelos auditores, dos deveres e obrigações previstos na presente lei e nos respetivos diplomas regulamentares, nas atividades de supervisão que exerçam ao abrigo do Regime Jurídico de Supervisão de Auditoria, aprovado pela Lei n.º 148/2015, de 9 de setembro, e do Estatuto da Ordem dos Revisores Oficiais de Contas, aprovado pela Lei n.º 140/2015, de 7 de setembro.
 
@@ -29,5 +29,7 @@ j) Ao Banco de Portugal, relativamente às entidades referidas na alínea o) do 
 a) Supervisionar os auditores de entidades de interesse público, como tal qualificadas no artigo 3.º do Regime Jurídico de Supervisão de Auditoria;
 
 b) Instruir e decidir processos de contraordenação relativamente a quaisquer auditores, incluindo a aplicação de sanções de natureza contraordenacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

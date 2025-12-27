@@ -18,7 +18,7 @@
 
 [Artigo 5.º — Entidades equiparadas a entidades obrigadas](artigo-0005.md)
 
-[Artigo 6.º — Prestadores de serviços de pagamento sujeitos ao Regulamento (UE) 2015/847](artigo-0006.md)
+[Artigo 6.º — Prestadores de serviços de pagamento e prestadores de serviços de criptoativos sujeitos ao Regulamento (UE) 2023/1113](artigo-0006.md)
 
 [Artigo 7.º — Conservadores e oficiais dos registos](artigo-0007.md)
 
@@ -207,6 +207,12 @@
 [Artigo 70.º — Medidas reforçadas a cargo do correspondente](artigo-0070.md)
 
 [Artigo 71.º — Medidas reforçadas a cargo do respondente](artigo-0071.md)
+
+##### Subsecção III — Endereços autoalojados
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
+
+[Artigo 71.º-A — Transferências de criptoativos cujo destino ou origem seja um endereço autoalojado](artigo-0071-a.md)
 
 #### Secção IV — Atividade em Portugal de entidades financeiras com sede no exterior
 
@@ -412,17 +418,21 @@
 
 [Artigo 140.º — Recusa e restrições na prestação de informação](artigo-0140.md)
 
-##### Subsecção III — Cooperação com o Banco Central Europeu e com a Autoridade Bancária Europeia
+##### Subsecção III — Cooperação com a Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, com a Autoridade Bancária Europeia e com o Banco Central Europeu
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01
 
-[Artigo 141.º — Cooperação com a Autoridade Bancária Europeia](artigo-0141.md)
+[Artigo 141.º — Cooperação com a Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo e com a Autoridade Bancária Europeia](artigo-0141.md)
 
 [Artigo 142.º — Cooperação com o Banco Central Europeu](artigo-0142.md)
 
-##### Subsecção IV — Cooperação entre a Unidade de Informação Financeira e a Comissão Europeia
+##### Subsecção IV — Cooperação da Unidade de Informação Financeira com a Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo e com a Comissão Europeia
 
-[Artigo 143.º — Cooperação com a Comissão Europeia](artigo-0143.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
+
+[Artigo 143.º — Cooperação da Unidade de Informação Financeira com a Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo e com a Comissão Europeia](artigo-0143.md)
 
 ### Capítulo X — Entidades equiparadas a entidades obrigadas
 
@@ -436,15 +446,21 @@
 
 [Artigo 146.º — Deveres das organizações sem fins lucrativos](artigo-0146.md)
 
-### Capítulo XI — Medidas de execução do Regulamento (UE) 2015/847
+### Capítulo XI — Medidas de execução do Regulamento (UE) 2023/1113
 
-[Artigo 147.º — Verificação da exatidão das informações relativas ao ordenante ou ao beneficiário](artigo-0147.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 70/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/70-2025-992098940), em vigor a partir de 2025-12-27
+
+[Artigo 147.º — Verificação da exatidão das informações que acompanham as transferências de fundos e de criptoativos](artigo-0147.md)
 
 [Artigo 148.º — Procedimentos baseados no risco](artigo-0148.md)
+
+[Artigo 148.º-A — Medidas específicas de mitigação dos riscos associados às transferências de criptoativos com endereços autoalojados](artigo-0148-a.md)
 
 [Artigo 149.º — Comunicações sobre omissão de informação e adoção de medidas](artigo-0149.md)
 
 [Artigo 150.º — Operações suspeitas](artigo-0150.md)
+
+[Artigo 150.º-A — Medidas restritivas](artigo-0150-a.md)
 
 [Artigo 151.º — Prestação de informações](artigo-0151.md)
 
