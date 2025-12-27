@@ -22,7 +22,7 @@ i) «Montante base», o valor que o apostador associa a cada combinação de pro
 
 j) «Montante total», o valor do Montante base multiplicado pelo número de combinações selecionadas pelo apostador;
 
-k) «Período de jogo», o intervalo de tempo de um evento desportivo sobre o qual podem ser efetuadas apostas, quer seja a totalidade do tempo regulamentar do evento, ou quaisquer outros períodos de jogo previstos no presente Regulamento, na denominação dos tipos de apostas apresentadas ao apostador, ou estabelecido pelo Departamento de Jogos;
+k) «Período de jogo», o intervalo de tempo de um evento desportivo sobre o qual podem ser efetuadas apostas, quer seja a totalidade do tempo regulamentar do evento ou quaisquer outros períodos de jogo previstos no presente Regulamento, na denominação dos tipos de apostas apresentadas ao apostador e estabelecidos pelo Departamento de Jogos;
 
 l) «Prognóstico», uma das respostas possíveis à pergunta que é colocada ao apostador;
 
@@ -30,6 +30,8 @@ m) «Tempo regulamentar», o período de tempo de duração total de um evento d
 
 n) «Jogo» o período de tempo de duração total de um evento desportivo que compreende o 'tempo regulamentar' e os prolongamentos ou outro método de desempate;
 
-o) «Tipo de Aposta», a pergunta colocada ao apostador, sobre factos que ocorrem no decurso de determinado período de jogo de um ou vários eventos desportivos, nos termos previstos no artigo 6.º
+o) «Tipo de aposta», a pergunta colocada ao apostador, sobre factos que ocorrem no decurso de determinado período de jogo de um ou vários eventos desportivos, nos termos previstos no artigo 6.º, podendo ser apresentadas em simultâneo duas ou mais perguntas combinando distintos tipos de apostas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 472/2025/1 - Diário da República n.º 248/2025, Série I de 2025-12-26](https://diariodarepublica.pt/dr/detalhe/portaria/472-2025-992662014), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 288/2023 - Diário da República n.º 185/2023, Série I de 2023-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/288-2023-221937436), em vigor a partir de 2023-09-23
