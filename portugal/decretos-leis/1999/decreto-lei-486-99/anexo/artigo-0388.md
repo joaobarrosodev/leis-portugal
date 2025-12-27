@@ -6,7 +6,7 @@ a) Entre (euro) 25 000 e (euro) 5 000 000, quando sejam qualificadas como muito 
 
 b) Entre (euro) 12 500 e (euro) 2 500 000, quando sejam qualificadas como graves;
 
-c) Entre (euro) 5 000 e (euro) 1 000 000, quando sejam qualificadas como menos graves
+c) Entre (euro) 5 000 e (euro) 1 000 000, quando sejam qualificadas como menos graves.
 
 2 - O limite máximo da coima aplicável é elevado ao maior dos seguintes valores:
 
@@ -26,7 +26,9 @@ c) Ao regime relativo ao abuso de mercado;
 
 d) Organismos de investimento coletivo;
 
-e) Deveres dos particulares em relação à CMVM enquanto supervisor.
+e) Deveres dos particulares em relação à CMVM enquanto supervisor;
+
+f) Oferentes, pessoas que solicitam a admissão à negociação de criptoativos, emitentes de criptofichas referenciadas a ativos e criptofichas de moeda eletrónica e prestadores de serviços de criptoativos.
 
 4 - Se a lei ou o regulamento exigirem que dever seja cumprido num determinado prazo considera-se que existe incumprimento logo que o prazo fixado tenha sido ultrapassado.
 
@@ -36,7 +38,7 @@ e) Deveres dos particulares em relação à CMVM enquanto supervisor.
 
 7 - Quando norma diversa das previstas no n.º 3 determinar a competência contraordenacional da CMVM, é aplicável o regime substantivo e processual do presente Código.
 
-> Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 69/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), em vigor a partir de 2025-12-27.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 

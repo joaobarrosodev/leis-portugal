@@ -6,11 +6,13 @@ a) As entidades gestoras de mercados regulamentados, de sistemas de negociação
 
 b) Os organismos de investimento coletivo;
 
-c) [Revogada];
+c) [Revogada.]
 
 d) As sociedades gestoras de organismos de investimento coletivo, as sociedades de capital de risco, as sociedades gestoras de fundos de titularização de créditos e as sociedades de titularização de créditos;
 
-e) (Revogada.)
+e) [Revogada.]
+
+f) Prestadores de serviços de financiamento colaborativo.
 
 2 - A supervisão prudencial é orientada pelos seguintes princípios:
 
@@ -20,7 +22,7 @@ b) Prevenção de riscos sistémicos, designadamente mediante a avaliação do i
 
 c) Controlo da adequação dos titulares dos órgãos de administração e fiscalização, das pessoas que dirigem efetivamente a atividade e dos titulares de participações qualificadas de entidades sujeitas à supervisão prudencial da CMVM;
 
-d) [Revogada].
+d) [Revogada.]
 
 3 - Para efeitos do disposto no número anterior, as entidades referidas no n.º 1 são obrigadas a prestar à CMVM as informações que esta considere necessárias à verificação, nomeadamente, do seu grau de liquidez e de solvabilidade, dos riscos em que incorrem, incluindo o nível de exposição a diferentes tipos de instrumentos financeiros, das práticas de gestão e controlo dos riscos a que estão ou possam vir a estar sujeitas e das metodologias adoptadas na avaliação dos seus activos, em particular daqueles que não sejam transaccionados em mercados de elevada liquidez e transparência.
 
@@ -53,6 +55,8 @@ i) Exigir que limitem a remuneração variável em termos de percentagem dos luc
 j) Exigir que detenham fundos próprios superiores aos impostos pelas regras aplicáveis ou que adotem medidas que visem reforçar a base de fundos próprios.
 
 6 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 69/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), em vigor a partir de 2025-12-27.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 

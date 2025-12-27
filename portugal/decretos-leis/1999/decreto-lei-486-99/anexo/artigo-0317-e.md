@@ -1,10 +1,12 @@
 ###### Artigo 317.º-E — Negociação algorítmica
 
-1 - O intermediário financeiro que desenvolva negociação algorítmica adota sistemas, procedimentos e controlos de risco eficazes e adequados, nos termos previstos na legislação da União Europeia, de forma a assegurar que:
+1 - O intermediário financeiro que desenvolva negociação algorítmica dispõe de sistemas, procedimentos e controlos de risco eficazes e adequados, nos termos previstos na legislação da União Europeia, de forma a assegurar que:
 
-a) Os seus sistemas de negociação têm a resistência e capacidade suficientes para a atividade desenvolvida, estão sujeitos a limiares e limites de negociação adequados e impedem o envio de ofertas erradas;
+a) Os seus sistemas de negociação são resilientes e têm capacidade suficiente, em conformidade com os requisitos definidos no capítulo ii do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022, estão sujeitos a limiares e limites de negociação adequados e impedem o envio de ofertas erradas;
 
 b) Os seus sistemas de negociação não funcionam de modo a criar ou contribuir para uma perturbação do funcionamento ordenado do mercado e não possam ser utilizados para qualquer objetivo contrário ao disposto no presente Código, no regime do abuso de mercado, ou nas regras de uma plataforma de negociação.2 - O intermediário financeiro adota planos de continuidade das atividades que desenvolve e que sejam eficazes para fazer face a qualquer falha dos seus sistemas de negociação, bem como assegurar que os seus sistemas foram plenamente testados e são devidamente supervisionados, de modo a garantir o cumprimento do disposto no número anterior.
+
+2 - O intermediário financeiro adota planos de contingência e de continuidade de negócio que sejam eficazes para fazer face a qualquer falha dos seus sistemas de negociação, incluindo políticas e planos de continuidade das atividades no domínio das TIC e planos de resposta e recuperação em matéria de TIC estabelecidos em conformidade com o artigo 11.º do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022, bem como um procedimento para testar regularmente esses sistemas e proceder à sua avaliação, por forma a garantir que satisfazem os requisitos gerais constantes do presente número e quaisquer requisitos específicos definidos nos capítulos ii e iv do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 3 - O intermediário financeiro, com sede em Portugal, que pretenda exercer a atividade de negociação algorítmica, comunica previamente esse facto à CMVM e à plataforma de negociação em que pretende exercer a atividade.
 
@@ -21,6 +23,8 @@ c) Informações pormenorizadas sobre os controlos de cumprimento e de risco ado
 6 - O intermediário financeiro mantém os documentos e registos necessários para permitir à CMVM verificar o cumprimento dos deveres previstos no presente Código e em legislação complementar nacional e europeia.
 
 7 - Considera-se negociação algorítmica a negociação em instrumentos financeiros em que um algoritmo informático determina automaticamente os parâmetros individuais das ofertas, tais como o eventual início da oferta, o calendário, o preço ou a quantidade da oferta ou o modo de gestão após a sua introdução, com pouca ou nenhuma intervenção humana, com exceção de sistemas utilizados apenas para fins de encaminhamento de ordens para uma ou mais plataformas de negociação, para o processamento de ordens que não envolvam a determinação de parâmetros de negociação ou para a confirmação das ordens ou o processamento pós-negociação das transações executadas.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
