@@ -1,4 +1,4 @@
-## Anexo — (a que se referem os n.ºs 1, 2 e 4 do artigo 2.º, os n.ºs 1 e 6 do artigo 5.º e os n.ºs 1 e 3 do artigo 11.º)
+## Anexo I — (a que se referem os n.ºs 1, 2 e 4 do artigo 2.º, os n.ºs 1 e 6 do artigo 5.º e os n.ºs 1 e 3 do artigo 11.º)
 
 1 - Estabelecimentos de venda ao público e de prestação de serviços de:
 
@@ -124,11 +124,11 @@ f) No âmbito do apoio à família e comunidade: serviço de atendimento e acomp
 
 g) No âmbito do apoio social: estabelecimentos em que sejam desenvolvidas atividades similares às referidas nas alíneas anteriores ainda que sob designação diferente.
 
-13 - Instituições de crédito, sociedades financeiras, instituições de pagamento, instituições de moeda eletrónica, prestadores de serviços postais no que se refere à prestação de serviços de pagamento, intermediários de crédito e gestores de créditos.
+13 - Instituições de crédito, sociedades financeiras, instituições de pagamento, instituições de moeda eletrónica, prestadores de serviços postais no que se refere à prestação de serviços de pagamento, intermediários de crédito, emitentes de criptofichas referenciadas a ativos e emitentes de criptofichas de moeda eletrónica.
 
 14 - Estabelecimentos das empresas de seguros, bem como os estabelecimentos de mediadores de seguros e de sociedades gestoras de fundos de pensões.
 
-15 - Prestadores de serviços de Intermediação financeira em relação a instrumentos financeiros ou equiparados sob supervisão da Comissão do Mercado de Valores Mobiliários.
+15 - Empresas de Investimento e prestadores de serviços de criptoativos.
 
 16 - Estabelecimentos particulares e cooperativos de educação pré-escolar e dos ensinos básico e secundário.
 
@@ -145,6 +145,8 @@ c) Outros operadores sujeitos à atividade reguladora da Entidade Reguladora da 
 d) Unidades privadas de prestação de cuidados de saúde na área da toxicodependência.
 
 19 - Farmácias.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei n.º 69/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), em vigor a partir de 2025-12-27
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10
 
