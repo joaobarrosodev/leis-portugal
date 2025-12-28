@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime jurídico da constituição e do funcionamento dos fundos de pensões e das entidades gestoras de fundos de pensões](anexo/anexo.md)
 
 ## Título I — Disposições gerais

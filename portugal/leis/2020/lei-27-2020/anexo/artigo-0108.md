@@ -16,8 +16,10 @@ c) Assegurar a consideração de fatores ambientais, sociais e de governação r
 
 5 - Sem prejuízo da necessidade de aprovação por outros órgãos sociais legal ou estatutariamente prevista, as políticas referidas no número anterior são previamente aprovadas pelo órgão de administração, devendo ser revistas, no mínimo, de três em três anos e adaptadas sempre que se verifique uma alteração significativa no sistema de governação ou na área em causa.
 
-6 - As entidades gestoras de fundos de pensões devem utilizar sistemas, recursos e procedimentos adequados e proporcionados que lhes permitam adotar as medidas necessárias para assegurar a continuidade e a regularidade do exercício das suas atividades, incluindo o desenvolvimento de planos de contingência.
+6 - A fim de adotar as medidas necessárias para assegurar a continuidade e a regularidade do exercício das suas atividades, incluindo o desenvolvimento de planos de contingência, as entidades gestoras de fundos de pensões devem utilizar sistemas, recursos e procedimentos adequados e proporcionados e, em especial, criar e gerir sistemas de rede e informação em conformidade com o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 7 - As entidades gestoras de fundos de pensões devem dispor, no mínimo, de duas pessoas que dirijam efetivamente a entidade, salvo se a ASF autorizar que apenas uma pessoa dirija efetivamente a entidade gestora, com base numa avaliação fundamentada, que tenha em conta a dimensão, a natureza, a escala e a complexidade das suas atividades.
 
 8 - A ASF pode determinar que o sistema de governação seja melhorado e reforçado a fim de garantir o cumprimento do disposto no presente capítulo, bem como, através de norma regulamentar, detalhar os requisitos do sistema de governação.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
