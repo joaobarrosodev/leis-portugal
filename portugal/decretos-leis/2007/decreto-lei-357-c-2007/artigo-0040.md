@@ -4,11 +4,11 @@
 
 2 - A sociedade gestora:
 
-a) É dotada dos meios necessários para gerir os riscos a que está exposta;
+a) Dispõe dos meios necessários para gerir os riscos a que está exposta, incluindo o risco associado às tecnologias de informação e comunicação (TIC), de acordo com o capítulo ii do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022, e, para o efeito, adota os mecanismos e sistemas adequados para identificar todos os riscos significativos para o seu funcionamento, bem como as medidas que se revelem eficazes para mitigar esses riscos;
 
-b) Implementa mecanismos e sistemas adequados para identificar todos os riscos significativos para o seu funcionamento, nomeadamente o risco de perda de dados em caso de problemas operacionais; e
+b) (Revogada.)
 
-c) Adota medidas eficazes, incluindo planos de contingência e de continuidade, para atenuar esses riscos.
+c) (Revogada.)
 
 3 - Uma fração não inferior a 10 % dos lucros líquidos apurados em cada exercício pelas sociedades gestoras de mercado regulamentado destina-se à constituição de reserva legal até ao limite do capital social.
 
@@ -35,6 +35,8 @@ e) À definição do conteúdo dos planos contabilísticos.
 a) Conservam em arquivo as informações relevantes relacionadas com todas as ofertas relativas a instrumentos financeiros que tenham divulgado através dos seus sistemas, nos termos previstos na legislação da União Europeia relativa aos mercados de instrumentos financeiros;
 
 b) Estabelecem mecanismos de segurança sólidos destinados a garantir a segurança e a autenticação dos meios de transferência da informação, a minimizar o risco de corrupção de dados e de acesso não autorizado e a evitar fugas de informação, mantendo em permanência a confidencialidade dos dados, sempre que reportem operações por conta de um intermediário financeiro nos termos na legislação da União Europeia relativa aos mercados de instrumentos financeiros.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 

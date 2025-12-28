@@ -2,7 +2,7 @@
 
 1 - As sociedades gestoras de mercado regulamentado e as empresas de investimento que exerçam a atividade de gestão de sistemas de negociação multilateral ou organizado asseguram a manutenção de padrões de elevada qualidade e eficiência na gestão dos mercados ou sistemas a seu cargo, bem como na prestação de outros serviços.
 
-2 - As sociedades gestoras e as empresas de investimento implementam mecanismos destinados a assegurar uma gestão sã das operações técnicas dos respetivos sistemas, incluindo a adoção de medidas de emergência eficazes para fazer face aos riscos de perturbação dos sistemas.
+2 - (Revogado.)
 
 3 - Os órgãos de administração e de fiscalização das sociedades gestoras de mercados regulamentados definem, fiscalizam e são responsáveis, no âmbito das respetivas competências, pela aplicação de sistemas de governo que garantam a gestão eficaz e prudente da mesma, incluindo a separação de funções no seio da organização de modo a assegurar a integridade do mercado e a prevenção de conflitos de interesses.
 
@@ -31,6 +31,8 @@ b) Divulgar, anualmente, um relatório sobre a estrutura e as práticas de gover
 9 - As sociedades gestoras devem afetar recursos humanos e financeiros adequados à formação dos colaboradores e membros do órgão de administração.
 
 10 - As empresas de investimento que exerçam a atividade de gestão de sistemas de negociação multilateral ou organizado sujeitam-se aos requisitos de governo societário constantes do Regime das Empresas de Investimento.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
