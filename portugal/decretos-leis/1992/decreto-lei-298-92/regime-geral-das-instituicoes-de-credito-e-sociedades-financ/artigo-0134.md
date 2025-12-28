@@ -8,8 +8,10 @@
 
 4 - As instituições sujeitas à supervisão do Banco de Portugal que sejam participadas por instituições de crédito com sede no estrangeiro ficam autorizadas a fornecer às instituições participantes as informações e elementos necessários para a supervisão, em base consolidada, pelas autoridades competentes.
 
-5 - O Banco de Portugal pode, sempre que seja necessário para a supervisão em base consolidada das instituições de crédito, proceder ou mandar proceder a verificações e exames periciais nas companhias financeiras, companhias mistas ou nas companhias financeiras mistas e nas respetivas filiais, bem como nas sociedades de serviços auxiliares.
+5 - O Banco de Portugal pode, sempre que seja necessário para a supervisão em base consolidada das instituições de crédito, proceder ou mandar proceder a verificações e exames periciais nas companhias financeiras, companhias mistas ou nas companhias financeiras mistas e nas respetivas filiais, bem como nas sociedades de serviços auxiliares, incluindo terceiros prestadores de serviços de TIC referidos no capítulo v do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 6 - As filiais de qualquer instituição de crédito, companhia financeira ou companhia financeira mista não incluída no âmbito da supervisão numa base consolidada são obrigadas a apresentar ao Banco de Portugal todas as informações úteis para o exercício da supervisão.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

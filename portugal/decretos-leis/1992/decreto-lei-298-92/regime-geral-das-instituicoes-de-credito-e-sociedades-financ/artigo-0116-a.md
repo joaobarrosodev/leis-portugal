@@ -6,7 +6,9 @@ a) Os riscos a que as instituições de crédito estejam ou possam vir a estar e
 
 b) [Revogada.]
 
-c) Os riscos revelados por testes de esforço, tendo em consideração a natureza, nível e complexidade das atividades das instituições de crédito.
+c) Os riscos revelados por testes de esforço, tendo em consideração a natureza, nível e complexidade das atividades das instituições de crédito;
+
+d) Os riscos revelados pelos testes de resiliência operacional digital realizados em conformidade com o capítulo iv do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 2 - Com base na análise e avaliação referidas no número anterior, o Banco de Portugal decide se as disposições, estratégias, processos e mecanismos aplicados pelas instituições de crédito e os fundos próprios e liquidez que detêm garantem uma gestão sólida e a cobertura dos seus riscos.
 
@@ -45,6 +47,8 @@ a) Articula a sua posição com as autoridades ou organismos responsáveis pela 
 b) Notifica, de imediato e conjuntamente com as entidades referidas na alínea anterior, a Autoridade Bancária Europeia da sua avaliação conjunta.
 
 13 - Para efeitos do n.º 11 e do número anterior, o Banco de Portugal toma, se necessário, as medidas adequadas nos termos do presente Regime Geral.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 

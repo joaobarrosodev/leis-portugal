@@ -32,7 +32,7 @@ n) Mecanismos e medidas para reestruturar linhas de negócio;
 
 o) Mecanismos e medidas necessárias para manter o acesso contínuo a infraestruturas dos mercados financeiros;
 
-p) Mecanismos e medidas necessárias para manter o funcionamento continuado dos processos operacionais da instituição de crédito, incluindo as infraestruturas e os serviços de tecnologias de informação;
+p) Mecanismos e medidas necessárias para manter o funcionamento continuado dos processos operacionais da instituição de crédito, incluindo as infraestruturas e os sistemas de rede e informação criados e geridos em conformidade com o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022;
 
 q) Mecanismos preparatórios para facilitar a alienação de ativos ou linhas de negócio num prazo adequado ao restabelecimento da solidez financeira;
 
@@ -45,6 +45,8 @@ t) Quadro de indicadores relativos à situação financeira da instituição de 
 u) Opções de recuperação, metodologias e procedimentos adequados para assegurar a execução tempestiva das medidas de recuperação.
 
 2 - O Banco de Portugal pode estabelecer, por aviso, elementos adicionais para os planos de recuperação.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 

@@ -46,7 +46,7 @@ o) Cada sistema no qual as entidades identificadas na alínea a) realizem um nú
 
 p) Cada sistema de pagamentos, compensação ou liquidação de que as entidades identificadas na alínea a) fazem parte, direta ou indiretamente, com discriminação por entidades, funções críticas e linhas de negócio estratégicas;
 
-q) Inventário pormenorizado e descrição dos principais sistemas de informação de gestão utilizados pelas entidades identificadas na alínea a), incluindo os destinados à gestão de risco, contabilidade e relatórios financeiros e regulamentares, com discriminação por entidades, funções críticas e linhas de negócio estratégicas;
+q) Identificação dos proprietários dos sistemas identificados na alínea anterior, acordos de nível de serviço associados e programas, sistemas ou licenças informáticas, incluindo uma discriminação das respetivas entidades jurídicas, das funções críticas e linhas de negócio estratégicas, bem como uma identificação dos terceiros prestadores de serviços de TIC críticos, tal como definido no artigo 3.º, ponto 23, do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022;
 
 r) Identificação dos proprietários dos sistemas identificados na alínea anterior, acordos de nível de serviço associados e programas, sistemas ou licenças informáticos, com discriminação por entidades, funções críticas e linhas de negócio estratégicas;
 
@@ -54,7 +54,7 @@ s) Identificação dos contratos celebrados pelas entidades identificadas na al�
 
 t) Identificação e contacto dos membros dos órgãos de administração das várias entidades identificadas na alínea a) responsáveis por prestar as informações necessárias à elaboração do plano de resolução, bem como dos responsáveis pelas diferentes funções críticas e linhas de negócio estratégicas;
 
-u) Descrição dos procedimentos destinados a assegurar, em caso de resolução, a disponibilidade tempestiva de todas as informações que o Banco de Portugal solicite por as entender necessárias para a aplicação das medidas de resolução.
+u) Resultados dos testes de resiliência operacional digital das instituições realizados ao abrigo do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 2 - O Banco de Portugal pode determinar a qualquer momento que a instituição de crédito ou a empresa-mãe de um grupo sujeito à sua supervisão em base consolidada preste, no prazo razoável fixado, todos os esclarecimentos, informações e documentos, independentemente da natureza do seu suporte, e inspecionar os seus estabelecimentos, examinar a escrita no local e extrair cópias e traslados de toda a documentação pertinente.
 
@@ -67,5 +67,7 @@ u) Descrição dos procedimentos destinados a assegurar, em caso de resolução,
 a) Não envie os elementos informativos necessários à elaboração, revisão ou atualização do respetivo plano de resolução; ou
 
 b) Não preste as informações complementares solicitadas, nos termos do disposto no n.º 2, no prazo adequado fixado para o efeito.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

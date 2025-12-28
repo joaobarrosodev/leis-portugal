@@ -20,11 +20,15 @@ h) Dispor de mecanismos adequados de controlo interno, incluindo procedimentos a
 
 i) Dispor de políticas e práticas de remuneração que promovam e sejam consentâneas com uma gestão sã e prudente do risco, bem como neutras do ponto de vista do género;
 
-j) Ter nos órgãos de administração e fiscalização membros cuja idoneidade, qualificação profissional, independência e disponibilidade deem, quer a título individual, quer ao nível dos órgãos no seu conjunto, garantias de gestão sã e prudente da instituição de crédito.
+j) Ter nos órgãos de administração e fiscalização membros cuja idoneidade, qualificação profissional, independência e disponibilidade deem, quer a título individual, quer ao nível dos órgãos no seu conjunto, garantias de gestão sã e prudente da instituição de crédito;
+
+k) Dispor de sistemas de rede e informação criados e geridos em conformidade com o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 2 - As condições previstas nas alíneas f) a i) do número anterior devem ser preenchidas de forma completa e proporcional aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, devendo ser tomados em consideração os critérios técnicos previstos nos artigos 86.º-A, 86.º-B, 90.º-A a 90.º-C, 115.º-A a 115.º F, 115.º-H e 115.º-K a 115.º-V.
 
 3 - Na data da constituição, o capital social deve estar inteiramente subscrito e realizado em montante não inferior ao mínimo legal.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10
 

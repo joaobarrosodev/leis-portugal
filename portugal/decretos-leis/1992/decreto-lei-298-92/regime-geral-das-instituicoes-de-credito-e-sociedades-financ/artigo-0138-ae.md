@@ -18,7 +18,7 @@ a) A síntese dos principais elementos do plano;
 
 b) A síntese das alterações significativas ocorridas na instituição de crédito desde a última vez que foram apresentadas informações, relativas à sua organização jurídico-societária, à sua estrutura operacional, ao modelo de negócio ou à situação financeira da instituição de crédito, que possam ter um impacto relevante na execução do plano;
 
-c) A explicação da forma como as funções críticas e as linhas de negócio estratégicas podem ser jurídica, económica e operacionalmente separadas, na medida do necessário, de outras funções, para assegurar a sua continuidade após a verificação de uma situação de insolvência da instituição de crédito;
+c) A explicação da forma como as funções críticas e as linhas de negócio estratégicas podem ser jurídica, económica e operacionalmente separadas, na medida do necessário, de outras funções, para assegurar a sua continuidade, e a resiliência operacional digital, em caso de insolvência da instituição de crédito;
 
 d) A estimativa do calendário para a execução de cada aspeto significativo do plano;
 
@@ -48,7 +48,7 @@ p) O requisito mínimo de fundos próprios e créditos elegíveis e o prazo para
 
 q) Se aplicável, o período de transição determinado pelo Banco de Portugal para o cumprimento dos montantes de subordinação do requisito mínimo de fundos próprios e créditos elegíveis;
 
-r) A descrição das operações e dos sistemas essenciais para manter os processos operacionais da instituição de crédito em funcionamento contínuo;
+r) A descrição das operações e dos sistemas essenciais para manter os processos operacionais da instituição de crédito em funcionamento contínuo, incluindo os sistemas de rede e informação a que se refere o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022;
 
 s) Se aplicável, as opiniões expressas pela instituição de crédito quanto aos elementos do plano de resolução que lhe tenham sido transmitidos.
 
@@ -75,5 +75,7 @@ d) Após a aplicação de medidas de resolução ou do exercício dos poderes de
 11 - Se a instituição de crédito objeto do plano de resolução exercer uma atividade de intermediação financeira ou emitir instrumentos financeiros admitidos à negociação em mercado regulamentado, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários o respetivo do plano de resolução.
 
 12 - O Banco de Portugal transmite os planos de resolução que elaborar, bem como quaisquer alterações aos mesmos, às autoridades de supervisão relevantes.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

@@ -12,7 +12,7 @@ c) A existência de mecanismos que assegurem os recursos humanos, as infraestrut
 
 d) A possibilidade de assegurar que, em caso de resolução, não são utilizados mecanismos de apoio financeiro público extraordinário, para além da utilização do apoio prestado pelo Fundo de Resolução e, se aplicável, pelos restantes mecanismos nacionais de financiamento da resolução de cada uma das entidades que fazem parte do grupo, de cedência de liquidez em situação de emergência pelo Banco de Portugal, ou por outros bancos centrais, ou de cedência de liquidez pelo Banco de Portugal ou por outros bancos centrais em condições não convencionais em termos de constituição de garantias, de prazo e taxas de juro;
 
-e) A possibilidade de assegurar que, em caso de resolução, mantém-se a validade e eficácia dos contratos de prestação de serviços celebrados pela instituição de crédito ou pelo grupo;
+e) A possibilidade de assegurar que, em caso de resolução, mantém-se a validade, solidez e eficácia dos contratos de prestação de serviços, incluindo acordos contratuais relativos à utilização de serviços de TIC, celebrados pela instituição ou pelo grupo;
 
 f) A adequação da estrutura de governo da instituição de crédito ou das entidades do grupo para gerir e assegurar o cumprimento das políticas internas no que respeita aos seus acordos de nível de serviço;
 
@@ -60,10 +60,14 @@ aa) A possibilidade de a resolução provocar consequências negativas significa
 
 bb) A possibilidade de o contágio a outras instituições de crédito ou aos mercados financeiros poder ser contido através da aplicação de medidas e poderes de resolução;
 
-cc) A possibilidade de a resolução poder provocar um efeito significativo sobre o funcionamento dos sistemas de pagamento e liquidação.
+cc) A possibilidade de a resolução poder provocar um efeito significativo sobre o funcionamento dos sistemas de pagamento e liquidação;
+
+dd) A resiliência operacional digital dos sistemas de rede e informação que apoiam as funções críticas e as linhas de negócio estratégicas da instituição de crédito ou do grupo, tendo em conta a notificação de incidentes de caráter severo relacionados com as TIC e os resultados dos testes de resiliência operacional digital realizados ao abrigo do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 3 - À avaliação da resolubilidade do grupo, bem como de cada grupo de resolução quando o plano de resolução do grupo identifique mais do que um grupo de resolução, aplica-se, com as necessárias adaptações, o disposto no número anterior, devendo essa avaliação ser ponderada pelos colégios de resolução a que se refere o artigo 145.º-AG.
 
 4 - Caso uma instituição de crédito ou um grupo não sejam considerados passíveis de resolução, o Banco de Portugal notifica a Autoridade Bancária Europeia desse facto.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 73/2025 - Diário da República n.º 246/2025, Série I de 2025-12-23](https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107), em vigor a partir de 2025-12-28
 
 > Aditado pelo/a Artigo 9.º do/a [Lei n.º 23-A/2022 - Diário da República n.º 236/2022, 3º Suplemento, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612), em vigor a partir de 2022-12-10

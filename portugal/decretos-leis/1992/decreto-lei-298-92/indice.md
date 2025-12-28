@@ -98,16 +98,6 @@
 
 [Artigo 23.º-B — Regime especial de revogação da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0023-b.md)
 
-[Artigo 24.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0024.md)
-
-[Artigo 25.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0025.md)
-
-[Artigo 26.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0026.md)
-
-[Artigo 27.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0027.md)
-
-[Artigo 28.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0028.md)
-
 [Artigo 29.º — Caixas económicas anexas e caixas de crédito agrícola mútuo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029.md)
 
 [Artigo 29.º-A — Intervenção da Comissão do Mercado de Valores Mobiliários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-a.md)
