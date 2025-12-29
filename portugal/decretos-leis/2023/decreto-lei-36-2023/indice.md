@@ -66,7 +66,7 @@
 
 #### Secção III — Designação e eleição
 
-[Artigo 13.º — Designação do presidente e dos vice-presidentes](anexo/artigo-0013.md)
+[Artigo 13.º — Designação dos membros do conselho diretivo](anexo/artigo-0013.md)
 
 [Artigo 14.º — Eleição do presidente](anexo/artigo-0014.md)
 

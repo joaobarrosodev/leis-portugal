@@ -14,7 +14,7 @@ d) Por extinção da CCDR, I. P.;
 
 e) Por deliberação do Governo, devidamente fundamentada, após audiência prévia do respetivo titular e ouvido o conselho regional da respetiva área geográfica, mediante resolução do Conselho de Ministros, nos casos previstos no número seguinte;
 
-f) Por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela coesão territorial ou, no caso do vice-presidente responsável pela agricultura e pescas, sob proposta do membro do Governo responsável pela agricultura e pescas;
+f) Por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela coesão territorial ou, no caso do vice-presidentes a que se refere o n.º 5 do artigo 13.º, ouvido o presidente do conselho diretivo da CCDR, I. P., sob proposta dos membros do Governo de cuja superintendência e tutela dependem;
 
 g) Por caducidade, nos termos do n.º 5 do artigo 12.º
 
@@ -22,14 +22,20 @@ g) Por caducidade, nos termos do n.º 5 do artigo 12.º
 
 a) O incumprimento das orientações estratégicas estabelecidas no contrato-programa e dos objetivos fixados para as CCDR, I. P.;
 
-b) A prática de infrações graves ou reiteradas às normas que regem as CCDR, I. P.;
+b) A violação grave ou reiterada de resultados definidos pelo Governo, desde que suportados pelas orientações estratégicas definidas no contrato-programa;
 
-c) A grave violação dos princípios de gestão fixados nos diplomas legais e regulamentares aplicáveis.
+c) A prática de infrações graves ou reiteradas às normas que regem as CCDR, I. P.;
+
+d) A grave violação dos princípios de gestão fixados nos diplomas legais e regulamentares aplicáveis;
+
+e) A prática de comportamentos pessoais ou funcionais ofensivos da honra e da dignidade inerentes ao cargo.
 
 4 - Em caso de vacatura do cargo de presidente, a designação em substituição é feita, de entre os vice-presidentes, pelo membro do Governo responsável pela tutela e superintendência das CCDR, I. P., de modo a garantir a continuidade da ação da respetiva CCDR, I. P., até à convocação da nova eleição e designação de novo titular.
 
 5 - Em caso de vacatura do cargo de vice-presidente previsto no n.º 3 do artigo 13.º, a designação do novo titular é feita nos termos previstos na referida norma, nos três meses seguintes à data da verificação da vacatura.
 
 6 - Nos casos previstos nos números anteriores, o novo titular desempenha funções apenas até ao termo do mandato do titular anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 131/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2025-992627243), em vigor a partir de 2025-12-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 103/2024 - Diário da República n.º 237/2024, Série I de 2024-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), em vigor a partir de 2024-12-11
