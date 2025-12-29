@@ -14,7 +14,9 @@ O mel deve estar isento, na medida do possível, de matérias orgânicas ou inor
 
 Com excepção da categoria referida no n.º 3 do anexo I, o mel não deve apresentar sabores ou cheiros estranhos, nem ter começado a fermentar, nem apresentar uma acidez modificada artificialmente, nem ter sido aquecido de modo que as enzimas naturais sejam destruídas ou consideravelmente inactivadas.
 
-Sem prejuízo do disposto na subalínea viii) da alínea b) do n.º 2 do anexo I, não pode ser retirado ao mel o pólen nem nenhum dos seus constituintes próprios, exceto quando tal for inevitável no processo de eliminação de matérias orgânicas ou inorgânicas estranhas.
+Não pode ser retirado ao mel o pólen nem nenhum dos seus constituintes próprios, exceto quando tal for inevitável no processo de eliminação de matérias orgânicas ou inorgânicas estranhas.
+
+Sempre que ocorra essa remoção, o operador económico deve apresentar evidência técnica documentada que comprove a inevitabilidade da operação, garantindo que não foram introduzidas alterações que comprometam a autenticidade e a rastreabilidade do produto.
 
 Quando comercializado como tal ou quando utilizado em qualquer produto destinado ao consumo humano, o mel deve obedecer aos seguintes critérios de composição:
 
@@ -75,5 +77,7 @@ b) HMF:
 - Em geral, com excepção do mel para uso industrial - no máximo 40 mg/kg [sem prejuízo do disposto na alínea a), segundo travessão];
 
 - Mel de origem declarada de regiões de clima tropical e misturas desses méis - no máximo 80 mg/kg.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 136/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2025-992627248), em vigor a partir de 2025-12-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 126/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2015-69736207), em vigor a partir de 2015-07-12

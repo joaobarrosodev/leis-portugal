@@ -22,7 +22,7 @@ vi) Mel centrifugado - mel obtido por centrifugação de favos desoperculados qu
 
 vii) Mel prensado - mel obtido por compressão de favos que não contenham criação, sem aquecimento ou com aquecimento moderado de 45ºC, no máximo;
 
-viii) Mel filtrado - mel obtido por um processo de eliminação de matérias orgânicas ou inorgânicas estranhas à sua composição que retire uma parte importante do pólen.
+viii) (Revogada.)
 
 3 - Mel para uso industrial:
 
@@ -36,4 +36,8 @@ Apresentar um sabor ou cheiro anormal; ou
 
 Ter começado a fermentar ou ter fermentado; ou
 
-Ter sido sobreaquecido.
+Ter sido sobreaquecido; ou
+
+Ter sido obtido por um processo de eliminação de matérias orgânicas ou inorgânicas estranhas à sua composição que retire uma parte importante do pólen.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 136/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2025-992627248), em vigor a partir de 2025-12-29

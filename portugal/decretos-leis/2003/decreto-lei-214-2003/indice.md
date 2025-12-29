@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Rotulagem](artigo-0004.md)
 
-[Artigo 5.º — Mel filtrado e mel para uso industrial](artigo-0005.md)
+[Artigo 5.º — Mel para uso industrial](artigo-0005.md)
 
 [Artigo 6.º — Autoridades competentes](artigo-0006.md)
 
