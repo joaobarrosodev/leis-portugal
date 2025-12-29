@@ -36,7 +36,7 @@ iv) Leite em pó magro - leite desidratado que contém, em massa, um máximo de 
 
 a) No fabrico dos produtos definidos na alínea b) do n.º 1, é autorizada uma quantidade adicional de lactose não superior a 0,03 %, em massa, do produto acabado;
 
-b) Sem prejuízo do disposto no Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal a conservação dos produtos referidos nos n.os 1 e 2 é obtida:
+b) Sem prejuízo do disposto no Regulamento (CE) n.º 853/2004, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal a conservação dos produtos referidos nos n.ºs 1 e 2 é obtida:
 
 i) No tocante aos produtos referidos na alínea a) do n.º 1, por tratamento térmico (esterilização, UHT, etc.);
 
@@ -44,7 +44,9 @@ ii) No tocante aos produtos referidos na alínea b) do n.º 1, por adição de s
 
 iii) No tocante aos produtos referidos no n.º 2, por desidratação.
 
-c) Sem prejuízo dos requisitos relativos à composição constantes dos n.os 1 e 2 do presente anexo, o teor de proteí-nas do leite pode ser ajustado a um valor mínimo de 34 % em massa (em relação ao resíduo seco isento de matéria gorda), por adição e/ou eliminação de constituintes do leite sem alterar, no leite ajustado, a proporção entre proteínas do soro e caseína.
+c) Sem prejuízo dos requisitos relativos à composição constantes dos n.ºs 1 e 2 do presente anexo, o teor de proteínas do leite pode ser ajustado a um valor mínimo de 34 % em massa (em relação ao resíduo seco isento de matéria gorda), por adição e/ou eliminação de constituintes do leite sem alterar, no leite ajustado, a proporção entre proteínas do soro e caseína;
+
+d) Redução do teor de lactose por conversão desta em glicose e galactose. As modificações da composição do leite em resultado deste tratamento só são admitidas se forem indicadas na embalagem do produto de modo claramente visível e legível e de maneira indelével. Essa indicação não prejudica a obrigatoriedade da rotulagem nutricional prevista pelo Regulamento (UE) n.º 1169/2011, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011.
 
 4 - Adições e matérias primas autorizadas:
 
@@ -63,3 +65,9 @@ Permeato lácteo é o produto obtido por eliminação, por ultrafiltração, das
 iii) Lactose
 
 A lactose é um constituinte natural do leite, normalmente obtido a partir do soro, com um teor de lactose anidra não inferior a 99 % (m/m) da matéria seca. Pode ser anidra ou conter uma molécula de água de cristalização, ou ainda uma mistura de ambas as formas.
+
+c) Enzimas alimentares autorizadas em conformidade com o Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+
+d) Aditivos alimentares autorizados em conformidade com o Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 134/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2025-992627246), em vigor a partir de 2025-12-29

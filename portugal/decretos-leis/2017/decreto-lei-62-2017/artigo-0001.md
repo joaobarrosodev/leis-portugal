@@ -10,4 +10,6 @@
 
 a) Diretiva n.º 2006/141/CE, da Comissão, de 22 de dezembro de 2006, alterada pela Diretiva n.º 2013/46/UE, da Comissão, de 28 de agosto de 2013, relativa às fórmulas para lactentes e fórmulas de transição, no que diz respeito aos requisitos relativos às proteínas em fórmulas para lactentes e fórmulas de transição;
 
-b) Diretiva n.º 2001/114/CE, do Conselho, de 20 de dezembro de 2001, alterada pela Diretiva n.º 2007/61/CE, do Conselho, de 26 de setembro de 2007.
+b) Diretiva 2001/114/CE, do Conselho, de 20 de dezembro de 2001, na sua redação atual conferida pela Diretiva (UE) 2024/1438 do Parlamento Europeu e do Conselho, de 14 de maio de 2024.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2025-992627246), em vigor a partir de 2025-12-29
