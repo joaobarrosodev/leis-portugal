@@ -30,10 +30,10 @@ Tratamentos pelo calor ou pelo frio;
 
 Liofilização;
 
-Concentração, se tal for tecnicamente possível;
-
-Com excepção das matérias-primas utilizadas no fabrico de produtos «extra»: utilização de dióxido de enxofre (E 220) ou dos seus sais (E 221, E 222, E 223, E 224, E 226 e E 227) como auxiliar de fabrico desde que não se exceda o teor máximo de dióxido de enxofre fixado na legislação em vigor relativa a aditivos alimentares, com excepção dos corantes e edulcorantes, nos produtos definidos na parte I do anexo I.
+Concentração, se tal for tecnicamente possível.
 
 2 - Os damascos e as ameixas destinados ao fabrico de doces podem ser submetidos a outros tratamentos de desidratação além da liofilização.
 
 3 - As cascas de citrinos podem ser conservadas em salmoura.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 133/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2025-992627245), em vigor a partir de 2025-12-29
