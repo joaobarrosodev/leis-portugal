@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-09-06 | Lei n.º 104/2019 |
 | 2024-01-01 | Lei n.º 82/2023 |
 | 2025-01-01 | Lei n.º 45-A/2024 |
+| 2025-12-29 | Decreto-Lei n.º 129/2025 |

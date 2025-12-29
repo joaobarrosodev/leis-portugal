@@ -46,7 +46,9 @@ o) O local de trabalho;
 
 p) A duração e a modalidade de horário de trabalho;
 
-q) A data e o motivo de saída do empregador público.
+q) A data e o motivo de saída do empregador público;
+
+r) O exercício de funções como perito nacional destacado na União Europeia ou o destacamento noutras organizações internacionais e respetiva duração.
 
 2 - Os dados de caracterização dos prestadores de serviços são os previstos nas alíneas a) a d) do número anterior, a que acresce a modalidade contratual e respetivo encargo, o número de horas afetas à atividade desenvolvida e a CAE.
 
@@ -65,5 +67,7 @@ b) A entidade gestora da valorização profissional procede ao registo e atualiz
 7 - O registo e atualização a que se refere o presente artigo pode ser efetuado de forma automática, através de ato de aceitação e ou validação do respetivo empregador público.
 
 8 - É correspondentemente aplicável o disposto nos n.os 2 a 4 do artigo 9.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 129/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2025-992627241), em vigor a partir de 2025-12-29
 
 > Alterado pelo/a Artigo 330.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
