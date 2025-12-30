@@ -48,7 +48,9 @@ c) A segunda cópia de segurança tenha sido enviada pelo referido júri, e rece
 
 13 - Os únicos títulos válidos para solicitação do pagamento dos prémios são exclusivamente os referidos nos números anteriores.
 
-14 - Se as apostas não puderem, por qualquer motivo, participar no concurso, cabe ao Departamento de Jogos decidir se os apostadores têm direito à devolução dos montantes que tiverem pago ou ao montante dos prémios a que teriam direito se as apostas tivessem validamente participado no concurso, ouvido o júri de reclamações.
+14 - Sem prejuízo do disposto nos números anteriores, se as apostas não puderem, por qualquer motivo, participar no concurso a que se destinam, os apostadores têm direito à devolução dos montantes que tiverem pago.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 478/2025/1 - Diário da República n.º 249/2025, Série I de 2025-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/478-2025-992879817), em vigor a partir de 2025-12-30
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 399/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/399-2019-126774994), em vigor a partir de 2019-12-03
 
