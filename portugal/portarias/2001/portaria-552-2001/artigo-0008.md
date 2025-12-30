@@ -14,7 +14,9 @@ e) Manterem intacta a zona «Não raspar»;
 
 f) Manterem intacto o código de barras na zona removida pelo jogador e os elementos de segurança impressos no bilhete.
 
-2 - Sempre que o prémio seja de valor igual ou superior ao estabelecido na legislação que regula as medidas de natureza preventiva e repressiva de combate ao branqueamento de vantagens de proveniência ilícita e de financiamento do terrorismo é obrigatória a identificação do apresentante do título ou do titular do cartão de jogador através de documento de identificação com fotografia, nos termos aí estabelecidos.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 477/2025/1 - Diário da República n.º 249/2025, Série I de 2025-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/477-2025-992879816), em vigor a partir de 2025-12-30
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 148/2013 - Diário da República n.º 72/2013, Série I de 2013-04-12](https://diariodarepublica.pt/dr/detalhe/portaria/148-2013-260446), em vigor a partir de 2013-04-13
 
