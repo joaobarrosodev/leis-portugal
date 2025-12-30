@@ -2,7 +2,7 @@
 
 A presente parte define os componentes que devem constituir exclusivamente os produtos fertilizantes UE.
 
-1. Um produto fertilizante UE pode conter substâncias e misturas, à exceção de ([^4^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0006)):
+1. Um produto fertilizante UE pode conter substâncias e misturas, à exceção de ([^4^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0006)):
 
 a) Resíduos, na aceção da Diretiva 2008/98/CE;
 
@@ -42,7 +42,7 @@ k) Materiais de pirólise e gaseificação que sejam valorizados a partir de res
 
 l) Sais de amónio, sais de sulfato, sais de fosfato, enxofre elementar, carbonato de cálcio ou óxido de cálcio que tenham sido valorizados a partir de resíduos na aceção do ponto 1 do artigo 3.º da Diretiva 2008/98/CE.
 
-2. Todas as substâncias incorporadas no produto fertilizante UE, individualmente ou em mistura, exceto polímeros, devem ter sido registadas nos termos do Regulamento (CE) n.º 1907/2006 ([^5^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0007)), com um dossiê que contenha:
+2. Todas as substâncias incorporadas no produto fertilizante UE, individualmente ou em mistura, exceto polímeros, devem ter sido registadas nos termos do Regulamento (CE) n.º 1907/2006 ([^5^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0007)), com um dossiê que contenha:
 
 a) As informações previstas nos anexos VI, VII e VIII do Regulamento (CE) n.º 1907/2006;
 
@@ -98,7 +98,7 @@ Quaisquer matérias referidas nas alíneas a) ou c), ou no ponto 1-A, que:
 
 i) tenham sido previamente convertidas em digerido e
 
-ii) não contenham mais de 6 mg/kg de matéria seca de PAH16 ([^6^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0008)).
+ii) não contenham mais de 6 mg/kg de matéria seca de PAH16 ([^6^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0008)).
 
 1-A. Não obstante o ponto 1, um produto fertilizante UE pode conter composto obtido através da compostagem aeróbia de matérias das categorias 2 ou 3 ou de produtos delas derivados, em conformidade com as condições estabelecidas no artigo 32.º, n.^os^ 1 e 2, e nas medidas referidas no artigo 32.º, n.º 3, do Regulamento (CE) n.º 1069/2009, isoladamente ou após mistura com as matérias de base referidas no ponto 1, desde que:
 
@@ -124,7 +124,7 @@ b) Os contactos físicos entre as matérias de base e o composto sejam evitados,
 
 4. O composto não pode conter:
 
-a) Mais de 6 mg/kg de matéria seca de PAH16 ([^7^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0009));
+a) Mais de 6 mg/kg de matéria seca de PAH16 ([^7^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0009));
 
 b) Mais de 3 g/kg de matéria seca de impurezas macroscópicas com granulometria superior a 2 mm, de qualquer uma das seguintes formas: vidro, metal ou plástico; e
 
@@ -168,7 +168,7 @@ b) Os contactos físicos entre as matérias de base e o digerido sejam evitados,
 
 a) Digestão anaeróbia termófila a 55 °C durante, pelo menos, 24 horas seguida de um período de retenção hidráulica de, pelo menos, 20 dias;
 
-b) Digestão anaeróbia mesófila a 55 °C, com um processo de tratamento que inclua uma pasteurização, tal como se descreve no capítulo I, secção 1, ponto 1 do anexo V do Regulamento (UE) n.º 142/2011 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0010));
+b) Digestão anaeróbia mesófila a 55 °C, com um processo de tratamento que inclua uma pasteurização, tal como se descreve no capítulo I, secção 1, ponto 1 do anexo V do Regulamento (UE) n.º 142/2011 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0010));
 
 c) Digestão anaeróbia termófila a 55 °C, seguida de compostagem a:
 
@@ -242,7 +242,7 @@ Quaisquer matérias referidas nas alíneas a) ou c), ou no ponto 1-A, que:;
 
 i) tenham sido previamente convertidas em digerido, e
 
-ii) não contenham mais de 6 mg/kg de matéria seca de PAH16 ([^9^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0011)).
+ii) não contenham mais de 6 mg/kg de matéria seca de PAH16 ([^9^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0011)).
 
 1-A. Não obstante o ponto 1, um produto fertilizante UE pode conter digerido obtido através de digestão anaeróbia de matérias das categorias 2 ou 3 ou de produtos delas derivados, em conformidade com as condições estabelecidas no artigo 32.º, n.^os^ 1 e 2, e nas medidas referidas no artigo 32.º, n.º 3, do Regulamento (CE) n.º 1069/2009, isoladamente ou após mistura com as matérias de base referidas no ponto 1, desde que:
 
@@ -296,7 +296,7 @@ a) o aditivo cumpra o requisito estabelecido no ponto 2 da CMC 1;
 
 b) a concentração dos aditivos necessários em cada um dos processos não exceda 5% do peso do digerido ou fração utilizados como material de base no respetivo processo.
 
-4. Nem o digerido nem a fração referidos nos pontos 3-A, 3-B e 3-C podem conter mais de 6 mg/kg de matéria seca de PAH16 ([^10^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0012)).
+4. Nem o digerido nem a fração referidos nos pontos 3-A, 3-B e 3-C podem conter mais de 6 mg/kg de matéria seca de PAH16 ([^10^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0012)).
 
 5. [**►M6**](http://publications.europa.eu/resource/celex/32022R1519) O digerido ou a fração referidos nos pontos 3-A, 3-B e 3-C devem conter:**◄**
 
@@ -468,12 +468,12 @@ b) Controlos negativos: polímeros não biodegradáveis, tais como o polietileno
 
 | N.º | Material componente | Requisitos adicionais |
 | --- | --- | --- |
-|  | Chorume transformado que preenche as condições do artigo 3.º, alínea d), do Regulamento Delegado (UE) 2023/1605 [(^1^)](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0013) | 1.1. Em conformidade com o Regulamento (CE) n.º 1069/2009, um produto fertilizante UE só pode conter chorume transformado se tiver sido tratado para alcançar um ponto final e o mais tardar 36 meses antes da assinatura da declaração de conformidade UE para o produto em causa e se as matérias tiverem sido objeto de transformação adicional de modo que seja cumprida pelo menos uma das seguintes condições: a) **pelo menos 90 % da massa seca do material pode passar por um peneiro com abertura de malha de 0,25 mm;** b) **o material foi granulado sob pressão, peletizado, seco a temperaturas superiores a 100 °C ou submetido a qualquer processo equivalente que garanta que o teor de sementes e propágulos de infestantes viáveis no chorume transformado não excede 3 unidades/l; ou** c) **o material cumpre, pelo menos, um dos critérios de estabilidade estabelecidos no ponto 5 da CMC 3.** 1.2. O material referido no ponto 1.1 pode ser submetido a um ou mais dos seguintes processos adicionais: a) os métodos de transformação referidos na CMC 2; b) tratamento biológico que envolva nitrificação e desnitrificação; c) separação mecânica das frações sólida e líquida; d) processos de valorização de nutrientes e/ou carbono orgânico, sem a intenção de alterar o material de outro modo; e) processamento químico para modificar o Ph, sem a intenção de alterar o material de outro modo; f) transformação física para remover água e transformar o material em pó, grânulos ou péletes, sem a intenção de alterar o material de outro modo. 1.3 Podem ser utilizados aditivos necessários para os processos de transformação referidos nos pontos 1.1 e 1.2, desde que: a) o aditivo cumpra o requisito estabelecido no ponto 2 da CMC 1; b) a concentração dos aditivos necessários em cada um dos processos não exceda 5 % do peso do chorume transformado ou fração utilizados como material de base no respetivo processo. 1.4. O chorume transformado não deve conter mais de 6 mg/kg, em matéria seca, de PAH16 [(^2^)](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0014). 1.5. O chorume transformado a utilizar como componente num produto fertilizante UE deve ser armazenado de forma a estar protegido da precipitação e da luz solar direta. |
+|  | Chorume transformado que preenche as condições do artigo 3.º, alínea d), do Regulamento Delegado (UE) 2023/1605 [(^1^)](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0013) | 1.1. Em conformidade com o Regulamento (CE) n.º 1069/2009, um produto fertilizante UE só pode conter chorume transformado se tiver sido tratado para alcançar um ponto final e o mais tardar 36 meses antes da assinatura da declaração de conformidade UE para o produto em causa e se as matérias tiverem sido objeto de transformação adicional de modo que seja cumprida pelo menos uma das seguintes condições: a) **pelo menos 90 % da massa seca do material pode passar por um peneiro com abertura de malha de 0,25 mm;** b) **o material foi granulado sob pressão, peletizado, seco a temperaturas superiores a 100 °C ou submetido a qualquer processo equivalente que garanta que o teor de sementes e propágulos de infestantes viáveis no chorume transformado não excede 3 unidades/l; ou** c) **o material cumpre, pelo menos, um dos critérios de estabilidade estabelecidos no ponto 5 da CMC 3.** 1.2. O material referido no ponto 1.1 pode ser submetido a um ou mais dos seguintes processos adicionais: a) os métodos de transformação referidos na CMC 2; b) tratamento biológico que envolva nitrificação e desnitrificação; c) separação mecânica das frações sólida e líquida; d) processos de valorização de nutrientes e/ou carbono orgânico, sem a intenção de alterar o material de outro modo; e) processamento químico para modificar o Ph, sem a intenção de alterar o material de outro modo; f) transformação física para remover água e transformar o material em pó, grânulos ou péletes, sem a intenção de alterar o material de outro modo. 1.3 Podem ser utilizados aditivos necessários para os processos de transformação referidos nos pontos 1.1 e 1.2, desde que: a) o aditivo cumpra o requisito estabelecido no ponto 2 da CMC 1; b) a concentração dos aditivos necessários em cada um dos processos não exceda 5 % do peso do chorume transformado ou fração utilizados como material de base no respetivo processo. 1.4. O chorume transformado não deve conter mais de 6 mg/kg, em matéria seca, de PAH16 [(^2^)](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0014). 1.5. O chorume transformado a utilizar como componente num produto fertilizante UE deve ser armazenado de forma a estar protegido da precipitação e da luz solar direta. |
 | (^1^) Regulamento Delegado (UE) 2023/1605 da Comissão, de 22 de maio de 2023, que complementa o Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho no que diz respeito à determinação de pontos finais na cadeia de fabrico de determinados fertilizantes orgânicos e corretivos orgânicos do solo (JO L 198 de 8.8.2023, p. 1). (^2^) Soma de naftaleno, acenaftileno, acenafteno, fluoreno, fenantreno, antraceno, fluoranteno, pireno, benzo[a]antraceno, criseno, benzo[b]fluoranteno, benzo[k]fluoranteno, benzo[a]pireno, indeno[1,2,3-cd]pireno, dibenzo[a,h]antraceno e benzo[ghi]perileno. |  |  |
 
 2. Caso a conformidade com o requisito estabelecido no ponto 1.4 decorra certa e incontestavelmente da natureza ou do processamento do material componente ou do processo de fabrico do produto fertilizante UE, essa conformidade pode ser presumida na avaliação da conformidade sem verificação (por exemplo, através de ensaios), sob a responsabilidade do fabricante.
 
-1. Os produtos fertilizantes UE podem conter subprodutos na aceção da Diretiva 2008/98/CE, exceto ([^11^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0015)):
+1. Os produtos fertilizantes UE podem conter subprodutos na aceção da Diretiva 2008/98/CE, exceto ([^11^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0015)):
 
 a) Subprodutos animais ou produtos derivados, na aceção do Regulamento (CE) n.º 1069/2009;
 
@@ -513,13 +513,13 @@ h) sais de amónio, sais de sulfato, sais de fosfato, enxofre elementar, carbona
 
 a) Águas residuais e lamas de depuração de estações de tratamento de águas residuais municipais, com exceção dos subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009;
 
-b) Águas residuais e lamas da transformação de alimentos, bebidas, alimentos para animais de companhia, alimentos para animais ou produtos lácteos, com exceção dos subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009, a menos que as fases de transformação envolvam o contacto com produtos biocidas na aceção do artigo 3.º, n.º 1, alínea a), do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0016)), com exceção dos definidos como produtos do tipo 4 do grupo principal 1 do anexo V desse regulamento;
+b) Águas residuais e lamas da transformação de alimentos, bebidas, alimentos para animais de companhia, alimentos para animais ou produtos lácteos, com exceção dos subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009, a menos que as fases de transformação envolvam o contacto com produtos biocidas na aceção do artigo 3.º, n.º 1, alínea a), do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0016)), com exceção dos definidos como produtos do tipo 4 do grupo principal 1 do anexo V desse regulamento;
 
 c) Biorresíduos, na aceção do artigo 3.º, ponto 4, da Diretiva 2008/98/CE, resultantes da recolha seletiva de biorresíduos na fonte, com exceção dos subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009;
 
-d) Resíduos da transformação, na aceção do artigo 2.º, alínea t), da Diretiva 2009/28/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0017)), provenientes da produção de bioetanol e biodiesel e derivados das matérias referidas nas alíneas b), c) e e) do presente ponto;
+d) Resíduos da transformação, na aceção do artigo 2.º, alínea t), da Diretiva 2009/28/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0017)), provenientes da produção de bioetanol e biodiesel e derivados das matérias referidas nas alíneas b), c) e e) do presente ponto;
 
-e) Organismos vivos ou mortos, ou partes deles, não transformados ou transformados apenas por meios manuais, mecânicos ou gravitacionais, por dissolução na água, por flutuação, por extração com água, por destilação a vapor ou por aquecimento exclusivamente para fins de remoção da água, ou ainda extraídos da atmosfera por qualquer meio, exceto ([^14^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0018)):
+e) Organismos vivos ou mortos, ou partes deles, não transformados ou transformados apenas por meios manuais, mecânicos ou gravitacionais, por dissolução na água, por flutuação, por extração com água, por destilação a vapor ou por aquecimento exclusivamente para fins de remoção da água, ou ainda extraídos da atmosfera por qualquer meio, exceto ([^14^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0018)):
 
 — materiais provenientes de resíduos urbanos mistos,
 
@@ -527,7 +527,7 @@ e) Organismos vivos ou mortos, ou partes deles, não transformados ou transforma
 
 — subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009;
 
-f) Substâncias e misturas, exceto [(14)](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0018):
+f) Substâncias e misturas, exceto [(14)](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0018):
 
 — as mencionadas nas alíneas a) a e),
 
@@ -611,7 +611,7 @@ a) Esterilização sob pressão através do aquecimento a uma temperatura centra
 
 b) Transformação numa unidade de pasteurização ou higienização que atinja uma temperatura de 70 °C durante, pelo menos, uma hora.
 
-11. Os sais de fosfato precipitados obtidos a partir das matérias referidas na alínea a), ponto 1, e os derivados desses sais de fosfato precipitados não podem conter mais de 6 mg/kg de matéria seca de PAH16 ([^15^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0019)).
+11. Os sais de fosfato precipitados obtidos a partir das matérias referidas na alínea a), ponto 1, e os derivados desses sais de fosfato precipitados não podem conter mais de 6 mg/kg de matéria seca de PAH16 ([^15^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0019)).
 
 12. A soma de alumínio (Al) e ferro (Fe) em sais de fosfato precipitados ou derivados não pode exceder 10 % da matéria seca dos sais de fosfato precipitados ou derivados.
 
@@ -623,7 +623,7 @@ b) Transformação numa unidade de pasteurização ou higienização que atinja 
 
 1. Um produto fertilizante UE pode conter materiais de oxidação térmica obtidos por conversão termoquímica em condições de não limitação do oxigénio exclusivamente a partir de uma ou mais das seguintes matérias de base:
 
-a) organismos vivos ou mortos, ou partes deles, não transformados ou transformados apenas por meios manuais, mecânicos ou gravitacionais, por dissolução na água, por flutuação, por extração com água, por destilação a vapor ou por aquecimento exclusivamente para fins de remoção da água, ou ainda extraídos da atmosfera por qualquer meio, exceto ([^16^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0020)):
+a) organismos vivos ou mortos, ou partes deles, não transformados ou transformados apenas por meios manuais, mecânicos ou gravitacionais, por dissolução na água, por flutuação, por extração com água, por destilação a vapor ou por aquecimento exclusivamente para fins de remoção da água, ou ainda extraídos da atmosfera por qualquer meio, exceto ([^16^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0020)):
 
 — materiais provenientes de resíduos urbanos mistos,
 
@@ -639,9 +639,9 @@ d) materiais resultantes de um processo controlado de conversão microbiana ou t
 
 e) lamas de depuração de estações de tratamento de águas residuais municipais, com exceção de subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009;
 
-f) materiais provenientes do tratamento independente de águas residuais não abrangidos pela Diretiva 91/271/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0021)) provenientes das indústrias da transformação de alimentos, alimentos para animais de companhia, alimentos para animais, leite e bebidas, com exceção dos subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009;
+f) materiais provenientes do tratamento independente de águas residuais não abrangidos pela Diretiva 91/271/CEE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0021)) provenientes das indústrias da transformação de alimentos, alimentos para animais de companhia, alimentos para animais, leite e bebidas, com exceção dos subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009;
 
-g) resíduos na aceção da Diretiva 2008/98/CE, com as seguintes exceções [(16)](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0020):
+g) resíduos na aceção da Diretiva 2008/98/CE, com as seguintes exceções [(16)](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0020):
 
 — matérias de base mencionadas nas alíneas a) a f),
 
@@ -657,7 +657,7 @@ h) combustíveis auxiliares (gás natural, gás liquefeito, condensado de gás n
 
 i) substâncias utilizadas nos processos de produção da indústria siderúrgica; ou
 
-j) substâncias e misturas, com exceção de [(16)](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0020):
+j) substâncias e misturas, com exceção de [(16)](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0020):
 
 — matérias de base mencionadas nas alíneas a) a i),
 
@@ -691,9 +691,9 @@ c) o contacto físico entre os materiais de base e os materiais produzidos deve 
 
 5. Os materiais de oxidação térmica devem ser cinzas ou escórias e não devem exceder:
 
-a) 6 mg/kg de matéria seca de PAH16 ([^18^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0022)),
+a) 6 mg/kg de matéria seca de PAH16 ([^18^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0022)),
 
-b) 20 ng equivalentes de toxicidade da OMS ([^19^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0023)) de PCDD/F/kg ([^20^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0024)) de matéria seca.
+b) 20 ng equivalentes de toxicidade da OMS ([^19^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0023)) de PCDD/F/kg ([^20^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0024)) de matéria seca.
 
 6. Um produto fertilizante UE pode conter derivados de materiais de oxidação térmica que tenham sido produzidos a partir das matérias de base referidas nos pontos 1 e 2 que satisfaçam as condições do ponto 5 e que tenham sido fabricadas por um processo de conversão termoquímica em conformidade com os pontos 3 e 4.
 
@@ -713,7 +713,7 @@ b) tálio (Tl): 2 mg/kg de matéria seca, se os materiais de oxidação térmica
 
 1. Um produto fertilizante UE pode conter materiais de pirólise ou gaseificação obtidos por conversão termoquímica em condições de não limitação do oxigénio exclusivamente a partir de uma ou mais das seguintes matérias de base:
 
-a) Organismos vivos ou mortos, ou partes deles, não transformados ou transformados apenas por meios manuais, mecânicos ou gravitacionais, por dissolução na água, por flutuação, por extração com água, por destilação a vapor ou por aquecimento exclusivamente para fins de remoção da água, ou ainda extraídos da atmosfera por qualquer meio, exceto ([^21^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0025)):
+a) Organismos vivos ou mortos, ou partes deles, não transformados ou transformados apenas por meios manuais, mecânicos ou gravitacionais, por dissolução na água, por flutuação, por extração com água, por destilação a vapor ou por aquecimento exclusivamente para fins de remoção da água, ou ainda extraídos da atmosfera por qualquer meio, exceto ([^21^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0025)):
 
 — materiais provenientes de resíduos urbanos mistos,
 
@@ -727,7 +727,7 @@ c) Resíduos da transformação, na aceção do artigo 2.º, alínea t), da Dire
 
 d) Biorresíduos, na aceção do artigo 3.º, ponto 4, da Diretiva 2008/98/CE, resultantes da recolha seletiva de biorresíduos na fonte, com exceção dos subprodutos animais ou produtos derivados abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1069/2009, ou
 
-e) Aditivos de pirólise e gaseificação necessários para melhorar o desempenho do processo ou o desempenho ambiental do processo de pirólise ou gaseificação, desde que esses aditivos sejam consumidos na transformação química ou utilizados para essa transformação e que a concentração total de todos os aditivos não exceda 25% da matéria fresca da matéria de base total, exceto [(21)](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0025):
+e) Aditivos de pirólise e gaseificação necessários para melhorar o desempenho do processo ou o desempenho ambiental do processo de pirólise ou gaseificação, desde que esses aditivos sejam consumidos na transformação química ou utilizados para essa transformação e que a concentração total de todos os aditivos não exceda 25% da matéria fresca da matéria de base total, exceto [(21)](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0025):
 
 — as matérias de base mencionadas nas alíneas a) a d),
 
@@ -745,9 +745,9 @@ e) Aditivos de pirólise e gaseificação necessários para melhorar o desempenh
 
 3. Os materiais de pirólise e gaseificação devem ter um rácio molar de hidrogénio (H) para carbono orgânico (H/Corg) inferior a 0,7, e os ensaios devem ser realizados sobre a fração seca e sem cinzas de materiais que tenham um teor de carbono orgânico (H/Corg) inferior a 50%. Os materiais não podem ter mais do que:
 
-a) 6 mg/kg de matéria seca de PAH16 ([^22^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0026)),
+a) 6 mg/kg de matéria seca de PAH16 ([^22^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0026)),
 
-b) 20 ng equivalentes de toxicidade da OMS ([^23^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0027)) de PCDD/F/kg ([^24^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0028)) de matéria seca,
+b) 20 ng equivalentes de toxicidade da OMS ([^23^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0027)) de PCDD/F/kg ([^24^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0028)) de matéria seca,
 
 4. Não obstante o disposto no ponto 1, um produto fertilizante UE pode conter materiais de pirólise ou gaseificação obtidos por conversão termoquímica em condições de limitação de oxigénio a partir de matérias de categoria 2 ou de categoria 3 ou de produtos delas derivados, em conformidade com as condições estabelecidas no artigo 32.º, n.^os^ 1 e 2, do Regulamento (CE) n.º 1069/2009 e nas medidas referidas no artigo 32.º, n.º 3, do mesmo regulamento, isolados ou misturados com as matérias de base referidas no ponto 1, desde que ambas as condições seguintes estejam satisfeitas:
 
@@ -771,7 +771,7 @@ b) O teor de tálio (Tl) não deve ser superior a 2 mg/kg de matéria seca, caso
 
 2) A matéria de elevada pureza deve ser valorizada a partir de resíduos produzidos mediante:
 
-a) um processo de produção que utiliza substâncias e misturas como matérias de base, com exceção de subprodutos animais ou produtos derivados, no âmbito do Regulamento (CE) n.º 1069/2009 ([^25^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0030)); ou
+a) um processo de produção que utiliza substâncias e misturas como matérias de base, com exceção de subprodutos animais ou produtos derivados, no âmbito do Regulamento (CE) n.º 1069/2009 ([^25^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0030)); ou
 
 b) um processo de purificação de gases ou de controlo das emissões concebido para remover nutrientes de efluentes gasosos provenientes de uma ou mais das seguintes matérias de base e instalações:
 
@@ -781,11 +781,11 @@ ii) plantas ou partes de plantas,
 
 iii) biorresíduos na aceção do artigo 3.º, n.º 4, da Diretiva 2008/98/CE, resultantes da recolha seletiva de biorresíduos na fonte,
 
-iv) águas residuais urbanas e domésticas, na aceção, respetivamente, do artigo 2.º, pontos 1 e 2, da Diretiva 91/271/CEE ([^26^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0031)),
+iv) águas residuais urbanas e domésticas, na aceção, respetivamente, do artigo 2.º, pontos 1 e 2, da Diretiva 91/271/CEE ([^26^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0031)),
 
-v) lamas, na aceção da alínea a) do artigo 2.º da Diretiva 86/278/CEE ([^27^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0032)), que não apresentem as características de perigosidade enumeradas no anexo III da Diretiva 2008/98/CE,
+v) lamas, na aceção da alínea a) do artigo 2.º da Diretiva 86/278/CEE ([^27^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0032)), que não apresentem as características de perigosidade enumeradas no anexo III da Diretiva 2008/98/CE,
 
-vi) resíduos, na aceção do artigo 3.º, ponto 1, da Diretiva 2008/98/CE, e combustíveis introduzidos numa instalação de coincineração de resíduos, tal como definida na Diretiva 2010/75/UE do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0033)), e explorados de acordo com as condições da referida diretiva, desde que esses materiais de base não apresentem as características de perigosidade enumeradas no anexo III da Diretiva 2008/98/CE,
+vi) resíduos, na aceção do artigo 3.º, ponto 1, da Diretiva 2008/98/CE, e combustíveis introduzidos numa instalação de coincineração de resíduos, tal como definida na Diretiva 2010/75/UE do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0033)), e explorados de acordo com as condições da referida diretiva, desde que esses materiais de base não apresentem as características de perigosidade enumeradas no anexo III da Diretiva 2008/98/CE,
 
 vii) matérias da categoria 2 ou da categoria 3 ou produtos delas derivados, em conformidade com as condições estabelecidas no artigo 32.º, n.^os^ 1 e 2, e nas medidas referidas no artigo 32.º, n.º 3, do Regulamento (CE) n.º 1069/2009, desde que os efluentes gasosos sejam derivados de um processo de compostagem ou digestão em conformidade com as CMC 3 e 5, respetivamente, do anexo II do presente regulamento,
 
@@ -797,9 +797,9 @@ ix) instalações de alojamento de animais.
 
 4) a matéria de elevada pureza não deve conter mais de:
 
-a) 6 mg/kg de matéria seca de hidrocarbonetos aromáticos policíclicos (PAH16) ([^29^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0034));
+a) 6 mg/kg de matéria seca de hidrocarbonetos aromáticos policíclicos (PAH16) ([^29^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0034));
 
-b) 20 ng equivalentes de toxicidade da OMS ([^30^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0035))/kg de matéria seca de dibenzo-para-dioxinas e dibenzofuranos policlorados (PCDD/PCDF) ([^31^](http://publications.europa.eu/resource/cellar/d76059eb-e89d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0036)).
+b) 20 ng equivalentes de toxicidade da OMS ([^30^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0035))/kg de matéria seca de dibenzo-para-dioxinas e dibenzofuranos policlorados (PCDD/PCDF) ([^31^](http://publications.europa.eu/resource/cellar/715d5c48-fb98-11f0-8da5-01aa75ed71a1.0020.02/DOC_2#E0036)).
 
 5) um produto fertilizante UE que contenha ou seja constituído por matérias de elevada pureza não pode conter mais do que:
 
