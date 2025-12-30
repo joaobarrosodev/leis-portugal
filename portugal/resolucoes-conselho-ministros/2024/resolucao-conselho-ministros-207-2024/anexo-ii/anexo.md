@@ -140,3 +140,5 @@ Iniciativa #16 - Nação Digital e Inteligente
 |  | Desenvolvimento do Portal dos Territórios Inteligentes.Implementação do Dashboard de Políticas Públicas e do Observatório do Poder Local.Implementação do Sistema Nacional de Gestão de Dados para os Territórios Inteligentes.Dinamização de sessões de capacitação, alcançando 650 trabalhadores da AP. |  |  |  |  |
 
 118502306
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 214/2025 - Diário da República n.º 249/2025, Série I de 2025-12-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/214-2025-992879810), em vigor a partir de 2025-12-30
