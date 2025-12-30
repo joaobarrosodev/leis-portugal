@@ -10,28 +10,34 @@ c) Aeroportos e transportes aéreos;
 
 d) Mobilidade aérea;
 
-e) Mar e economia azul;
+e) Coordenação política;
 
-f) Ambiente;
+f) Assuntos parlamentares;
 
-g) Ação climática;
+g) Mar e economia azul;
 
-h) Recursos hídricos;
+h) Coordenação da política regional do mar e articulação com as demais entidades competentes;
 
-i) Litoral;
+i) Ambiente;
 
-j) Resíduos e economia circular;
+j) Ação climática;
 
-k) Ordenamento do território;
+k) Recursos hídricos;
 
-l) Urbanismo;
+l) Litoral;
 
-m) Informação geográfica, cartográfica e cadastral;
+m) Economia circular;
 
-n) Paisagem;
+n) Ordenamento do território;
 
-o) Conservação da natureza, geo e biodiversidade;
+o) Urbanismo;
 
-p) Florestas;
+p) Informação geográfica, cartográfica e cadastral;
 
-q) Áreas protegidas.
+q) Conservação da natureza, geo e biodiversidade;
+
+r) Florestas;
+
+s) Áreas protegidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 26/2025/M - Diário da República n.º 249/2025, Série I de 2025-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2025-992879820), em vigor a partir de 2025-12-30

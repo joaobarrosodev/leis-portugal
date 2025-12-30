@@ -30,38 +30,46 @@ m) Promover e adotar as ações necessárias no domínio dos transportes aéreos
 
 n) Garantir o acompanhamento, a monitorização, a análise e o estudo, de forma permanente e atualizada, do setor do transporte aéreo comercial de passageiros e das infraestruturas aeroportuárias;
 
-o) Licenciar as ocupações e usos do domínio público marítimo, litoral, mar e seus fundos;
+o) Assegurar a coordenação política do Governo Regional;
 
-p) Gerir, valorizar e conservar os recursos hídricos, biológicos e geológicos, bem como as áreas protegidas e classificadas da Região;
+p) Promover e assegurar a articulação entre o Governo Regional e a Assembleia Legislativa da Região Autónoma da Madeira;
 
-q) Promover a qualidade do solo, da água e do ar;
+q) Promover e garantir a coordenação da política regional do mar, bem como assegurar a articulação com as demais entidades competentes;
 
-r) Coordenar os instrumentos de gestão, monitorização ambiental, informação, reporte e participação públicas;
+r) Licenciar as ocupações e usos do domínio público marítimo, litoral, mar e seus fundos;
 
-s) Assegurar uma política de gestão dos resíduos assente em princípios de eficiência e eficácia e estimular políticas de redução, reutilização e valorização, bem como iniciativas de transição para uma economia circular;
+s) Gerir, valorizar e conservar os recursos hídricos, biológicos e geológicos, bem como as áreas protegidas e classificadas da Região;
 
-t) Promover o controlo e monitorização da atividade das entidades gestoras das águas residuais bem como a aplicação do regime económico e financeiro de cobrança das taxas de utilização dos recursos hídricos;
+t) Promover a qualidade do solo, da água e do ar;
 
-u) Preservar e valorizar os recursos hídricos e a racionalização das utilizações;
+u) Coordenar os instrumentos de gestão, monitorização ambiental, informação, reporte e participação públicas;
 
-v) Assegurar o exercício das competências de planeamento e gestão do mar e litoral, suportado no conhecimento, na proteção e na valorização, fomentando a cooperação institucional, numa abordagem intersectorial e numa lógica de exploração sustentada e sustentável;
+v) Assegurar uma política de gestão dos resíduos assente em princípios de eficiência e eficácia e estimular políticas de redução, reutilização e valorização, bem como iniciativas de transição para uma economia circular;
 
-w) Definir os princípios orientadores da política regional de ordenamento do território, urbanismo, paisagem e informação geográfica, cartográfica e cadastral;
+w) Promover o controlo e monitorização da atividade das entidades gestoras das águas residuais bem como a aplicação do regime económico e financeiro de cobrança das taxas de utilização dos recursos hídricos;
 
-x) Implementar, a nível regional, as diretivas e instrumentos operacionais, nacionais e comunitários, nos domínios do ordenamento do território, urbanismo, paisagem e informação geográfica, cartográfica e cadastral;
+x) Preservar e valorizar os recursos hídricos e a racionalização das utilizações;
 
-y) Promover o cumprimento das normas legais e regulamentares aplicáveis nas áreas do ordenamento do território, urbanismo, paisagem, cadastro, cartografia e informação geográfica;
+y) Assegurar o exercício das competências de planeamento e gestão do mar e litoral, suportado no conhecimento, na proteção e na valorização, fomentando a cooperação institucional, numa abordagem intersectorial e numa lógica de exploração sustentada e sustentável;
 
-z) Articular as estratégias de ordenamento territorial determinadas pela prossecução dos interesses públicos com expressão territorial;
+z) Definir os princípios orientadores da política regional de ordenamento do território, urbanismo, paisagem e informação geográfica, cartográfica e cadastral;
 
-aa) Apoiar tecnicamente as entidades públicas envolvidas na elaboração, alteração, revisão e avaliação de instrumentos de gestão territorial;
+aa) Implementar, a nível regional, as diretivas e instrumentos operacionais, nacionais e comunitários, nos domínios do ordenamento do território, urbanismo, paisagem e informação geográfica, cartográfica e cadastral;
 
-bb) Promover a fiscalização das atividades desenvolvidas por entidades públicas e privadas, nos domínios do ordenamento do território, urbanismo, cadastro predial, cartografia e informação geográfica;
+bb) Promover o cumprimento das normas legais e regulamentares aplicáveis nas áreas do ordenamento do território, urbanismo, paisagem, cadastro, cartografia e informação geográfica;
 
-cc) Definir e orientar a política do Governo Regional para a conservação da natureza, o ordenamento e a gestão sustentável da bio e geodiversidade terrestre e marinha, da paisagem, da floresta e dos recursos a ela associados, e ainda para as áreas classificadas e protegidas;
+cc) Articular as estratégias de ordenamento territorial determinadas pela prossecução dos interesses públicos com expressão territorial;
 
-dd) Planear, conceber, gerir e monitorizar programas e projetos financiados ou cofinanciados por instrumentos financeiros nacionais e comunitários, nos domínios sob a sua tutela;
+dd) Apoiar tecnicamente as entidades públicas envolvidas na elaboração, alteração, revisão e avaliação de instrumentos de gestão territorial;
 
-ee) Exercer a atividade inspetiva e a fiscalização do cumprimento de leis e regulamentos através dos seus serviços com atribuições e competências para o efeito;
+ee) Promover a fiscalização das atividades desenvolvidas por entidades públicas e privadas, nos domínios do ordenamento do território, urbanismo, cadastro predial, cartografia e informação geográfica;
 
-ff) Garantir o cumprimento das demais atribuições que lhe sejam cometidas por lei ou regulamento.
+ff) Definir e orientar a política do Governo Regional para a conservação da natureza, o ordenamento e a gestão sustentável da bio e geodiversidade terrestre e marinha, da paisagem, da floresta e dos recursos a ela associados, e ainda para as áreas classificadas e protegidas;
+
+gg) Planear, conceber, gerir e monitorizar programas e projetos financiados ou cofinanciados por instrumentos financeiros nacionais e comunitários, nos domínios sob a sua tutela;
+
+hh) Exercer a atividade inspetiva e a fiscalização do cumprimento de leis e regulamentos através dos seus serviços com atribuições e competências para o efeito;
+
+ii) Garantir o cumprimento das demais atribuições que lhe sejam cometidas por lei ou regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 26/2025/M - Diário da República n.º 249/2025, Série I de 2025-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2025-992879820), em vigor a partir de 2025-12-30

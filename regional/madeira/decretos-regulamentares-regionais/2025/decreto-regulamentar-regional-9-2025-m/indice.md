@@ -80,6 +80,8 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Cargos de direção superior da administração direta da SRTAC](anexo-i/anexo.md)
 
 [Anexo II — Cargos de direção superior da administração indireta da SRTAC](anexo-ii/anexo.md)
