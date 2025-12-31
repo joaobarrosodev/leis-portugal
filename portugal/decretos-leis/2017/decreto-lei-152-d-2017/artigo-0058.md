@@ -12,6 +12,12 @@
 
 6 - As entidades gestoras de sistemas integrados devem, em conjunto, apresentar à APA, I. P., e à DGAE, até 30 de junho de 2024, um estudo de viabilidade de implementação de um sistema de incentivo ou de depósito para o fluxo de REEE, acompanhado, se tecnicamente viável, de propostas de medidas.
 
+7 - A partir de 31 de dezembro de 2026 é obrigatória a existência de um sistema de incentivo ou de depósito para o fluxo de REEE.
+
+8 - Os termos e os critérios do sistema de incentivo ou de depósito referidos no número anterior são definidos por portaria dos membros do Governo responsáveis pelas áreas das finanças, da economia e do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-2025-993270169), em vigor a partir de 2025-12-31
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2024 - Diário da República n.º 61/2024, Série I de 2024-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), em vigor a partir de 2024-03-27
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
