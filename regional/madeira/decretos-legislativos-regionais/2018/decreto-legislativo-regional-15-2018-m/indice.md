@@ -54,6 +54,8 @@
 
 [Artigo 21.º — Reposicionamento remuneratório](artigo-0021.md)
 
+[Artigo 21.º-A — Reposicionamento remuneratório](artigo-0021-a.md)
+
 [Artigo 22.º — Posições remuneratórias complementares](artigo-0022.md)
 
 [Artigo 23.º — Norma transitória](artigo-0023.md)
@@ -62,6 +64,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Estrutura da carreira de técnico de espaços verdes](anexo-i/anexo.md)
+[Anexo I — Estrutura remuneratória da carreira especial de técnico de espaços verdes](anexo-i/anexo.md)
 
 [Anexo II — Posições remuneratórias complementares](anexo-ii/anexo.md)
