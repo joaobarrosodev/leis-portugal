@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-08-25 | Decreto Regional n.º 10/82/M |
+| 2025-12-31 | Decreto Legislativo Regional n.º 8/2025/M |
