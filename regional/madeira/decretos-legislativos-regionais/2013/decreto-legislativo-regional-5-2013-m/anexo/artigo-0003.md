@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O IVBAM, IP-RAM tem por missão a definição, coordenação e execução da política de valorização e preservação da vinha, do vinho, das bebidas espirituosas, do artesanato, do bordado e da tapeçaria, produzidos na Região Autónoma da Madeira, assim como da política de promoção e divulgação desses produtos e dos demais produtos tradicionais e agroalimentares produzidos na Região.
+1 - O IVBAM, IP-RAM tem por missão a definição, coordenação e execução da política de valorização e preservação da vinha, do vinho, das bebidas espirituosas, do bordado da Madeira, do artesanato e das artes tradicionais, produzidos na Região Autónoma da Madeira, assim como da política de promoção e divulgação desses produtos e da sidra regional.
 
 2 - Para a realização da sua missão são atribuições do IVBAM, IP-RAM:
 
@@ -29,3 +29,5 @@ k) Articular a sua ação com outras entidades, promovendo ligações, acordos e
 l) Possuir uma gestão por objetivos, nos termos da alínea c) do nº 1 do artigo 5º da Lei nº 3/2004, de 15 de janeiro, alterada e republicada pelo Decreto-Lei nº 5/2012, de 17 de janeiro;
 
 m) Observar os princípios gerais da atividade administrativa, de acordo com a alínea d) do nº 1 e o nº 2 do artigo 5º do diploma referido na alínea anterior.
+
+> Alterado pelo/a Artigo 101.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2026-01-01
