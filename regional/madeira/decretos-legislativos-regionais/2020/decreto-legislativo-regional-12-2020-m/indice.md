@@ -42,4 +42,30 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
+
+[Quadro plurianual de programação orçamental 2020-2023](anexo/quadro-plurianual-de-programacao-orcamental-2020-2023.md)
+
+[MAPA I — Receitas da região](anexo/mapa-i.md)
+
+[MAPA II — Despesas por departamentos regionais e capítulos](anexo/mapa-ii.md)
+
+[MAPA III — Despesas por classificação funcional](anexo/mapa-iii.md)
+
+[MAPA IV — Despesas por grandes agrupamentos económicos](anexo/mapa-iv.md)
+
+[MAPA V — Receita global dos serviços, institutos e fundos autónomos (em euros)](anexo/mapa-v.md)
+
+[MAPA VI — Despesa global dos serviços, institutos e fundos autónomos (em euros)](anexo/mapa-vi.md)
+
+[MAPA VII — Despesas dos serviços, institutos e fundos autónomos por classificação funcional](anexo/mapa-vii.md)
+
+[MAPA VIII — Despesas dos serviços, institutos e fundos autónomos por grandes agrupamentos económicos](anexo/mapa-viii.md)
+
+[MAPA IX — Programação plurianual do investimento por programas e medidas](anexo/mapa-ix.md)
+
+[MAPA X — Despesas correspondentes a programas](anexo/mapa-x.md)
+
+[MAPA XI — Finanças locais](anexo/mapa-xi.md)
