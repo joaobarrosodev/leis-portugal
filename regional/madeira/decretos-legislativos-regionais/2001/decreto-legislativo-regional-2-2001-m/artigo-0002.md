@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Taxas
 
-1 - A taxa do imposto sobre o rendimento das pessoas coletivas, prevista no n.º 1 do artigo 87.º do CIRC, para vigorar na Região Autónoma da Madeira é de 14 %.
+1 - A taxa do imposto sobre o rendimento das pessoas coletivas, prevista nos n.os 1 e 5 do artigo 87.º do CIRC, para vigorar na Região Autónoma da Madeira é de 13,3 %.
 
 2 - As taxas referidas no número anterior são aplicáveis aos sujeitos passivos do IRC que:
 
@@ -14,7 +14,7 @@ c) Tenham sede ou direcção efectiva fora do território nacional e possuam est
 
 4 - Para efeitos da contagem do prazo referido no número anterior, no caso dos estaleiros de construção, de fiscalização ou de montagem, o prazo aplica-se a cada estaleiro, individualmente, a partir da data de início de actividade, incluindo os trabalhos preparatórios, não sendo relevantes as interrupções voluntárias ou a empreitada ter sido encomendada a diversas pessoas ou ainda, as subempreitadas.
 
-5 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial, que sejam qualificados como pequena ou média empresa ou empresa de pequena-média capitalização (Small Mid Cap), nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, na sua atual redação, a taxa de IRC aplicável aos primeiros 50 000 euros de matéria coletável é de 11,2 %, aplicando-se a taxa prevista no n.º 1 ao excedente.
+5 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial, que sejam qualificados como pequena ou média empresa ou empresa de pequena-média capitalização (Small Mid Cap), nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, na sua atual redação, a taxa de IRC aplicável aos primeiros 50 000 euros de matéria coletável é de 10,5 %, aplicando-se a taxa prevista no n.º 1 ao excedente.
 
 6 - A aplicação da taxa prevista nos n.os 5 e 8, está sujeita às regras comunitárias para os auxílios de minimis definidas no Regulamento (CE) n.º 1998/2006, da Comissão, de 15 de dezembro.
 
@@ -23,6 +23,8 @@ c) Tenham sede ou direcção efectiva fora do território nacional e possuam est
 8 - Quando o disposto no n.º 5 seja aplicado a entidades qualificadas como startup, nos termos previstos na Lei n.º 21/2023, de 25 de maio, na sua redação atual, e que reúnam cumulativamente as condições previstas na alínea f) do n.º 1 do artigo 2.º daquele diploma, a taxa de IRC prevista no n.º 5 é reduzida para 8,75 %.
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) A taxa de Imposto sobre o Rendimento das Pessoas Coletivas, introduzida pelo Decreto Legislativo Regional n.º 12/2020/M, é aplicável aos períodos de tributação que se iniciem em 1 de janeiro de 2020 ou após essa data.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 2/2025/M - Diário da República n.º 125/2025, Série I de 2025-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710), em vigor a partir de 2025-07-03, produz efeitos a partir de 2025-01-01
 
