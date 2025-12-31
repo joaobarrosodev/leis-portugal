@@ -38,6 +38,8 @@
 
 [Artigo 12.º — Área geográfica de competência](artigo-0012.md)
 
+[Artigo 12.º-A — Isenção de horário](artigo-0012-a.md)
+
 #### Secção II — Poderes e prerrogativas
 
 [Artigo 13.º — Competências](artigo-0013.md)
@@ -59,3 +61,5 @@
 [Artigo 20.º — Condução de veículos](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)
