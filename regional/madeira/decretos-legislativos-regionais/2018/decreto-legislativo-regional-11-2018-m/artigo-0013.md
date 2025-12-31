@@ -12,10 +12,12 @@ c) A identificação das áreas com maior carência de recursos humanos, por car
 
 a) Departamento governamental;
 
-b) Órgão ou serviço do destino ou de afetação;
+b) [Revogada.]
 
 c) Carreira e categoria;
 
 d) Modalidade de vinculação;
 
 e) Tempo indeterminado ou a termo.
+
+> Alterado pelo/a Artigo 106.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2026-01-01
