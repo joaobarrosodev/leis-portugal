@@ -1,12 +1,12 @@
 ###### Artigo 8.º — Cargos específicos de coordenação
 
-1 - Em cada área geográfica, definida nos termos do artigo 16.º, poderá ser provido um lugar de mestre florestal coordenador, ao qual compete as funções de supervisão, de controlo, de coordenação, de orientação e de superintendência da atuação dos guardas florestais, mestres florestais e mestres florestais principais afetos à respetiva área, sem prejuízo de em caso de necessidade praticarem todas as funções inerentes às categorias enunciadas nos artigos 6.º, 7.º e 7.º-A, com remuneração correspondente ao nível remuneratório 22 da tabela remuneratória única.
+1 - Em cada área geográfica, definida nos termos do artigo 16.º, poderá ser provido um lugar de mestre florestal coordenador, ao qual compete as funções de supervisão, de controlo, de coordenação, de orientação e de superintendência da atuação dos guardas florestais, mestres florestais e mestres florestais principais afetos à respetiva área, sem prejuízo de em caso de necessidade praticarem todas as funções inerentes às categorias enunciadas nos artigos 6.º, 7.º e 7.º-A, com remuneração correspondente ao nível remuneratório 23 da tabela remuneratória única.
 
 2 - O cargo de mestre florestal coordenador é exercido em regime de comissão de serviço com a duração de três anos, renováveis por iguais períodos se, antes do seu termo, houver manifestação expressa de vontade do membro do Governo Regional que tutela o setor das florestas nesse sentido, na sequência de proposta apresentada pelo dirigente máximo do organismo referido no artigo 2.º
 
 3 - O recrutamento para os lugares de mestre florestal coordenador far-se-á mediante procedimento concursal, nos termos a estabelecer através de portaria conjunta dos membros do Governo Regional que tutelam os setores das florestas e da administração pública regional, de entre mestres florestais principais cuja última avaliação do desempenho obtida na carreira de guarda florestal não seja inferior a Adequado.
 
-4 - Para o desempenho das funções de coordenação, orientação, avaliação do funcionamento, superintendência do CPF e elaboração de normativos de suporte à atividade do mesmo poderá ser ainda nomeado, em regime de comissão de serviço pelo período de três anos, um coordenador geral, com remuneração correspondente ao nível remuneratório 42 da tabela remuneratória única.
+4 - Para o desempenho das funções de coordenação, orientação, avaliação do funcionamento, superintendência do CPF e elaboração de normativos de suporte à atividade do mesmo poderá ser ainda nomeado, em regime de comissão de serviço, pelo período de três anos, um coordenador geral, com remuneração correspondente ao nível remuneratório 43 da tabela remuneratória única.
 
 5 - No desempenho das funções referidas no número anterior compete ainda ao coordenador geral:
 
@@ -39,6 +39,8 @@ i) Assegurar o cumprimento de toda a logística associada a atividade diária do
 10 - O exercício de funções em regime de gestão corrente não poderá exceder o prazo máximo de 90 dias.
 
 11 - O trabalhador provido no cargo de coordenador geral tem o direito de optar, a todo o tempo, pela remuneração base devida na categoria de origem, não podendo, todavia, exceder, em caso algum, o vencimento-base do Presidente do Governo Regional, sem prejuízo de outro limite legalmente aplicável.
+
+> Alterado pelo/a Artigo 102.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 19/2022/M - Diário da República n.º 152/2022, Série I de 2022-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-187154280), em vigor a partir de 2022-10-01
 

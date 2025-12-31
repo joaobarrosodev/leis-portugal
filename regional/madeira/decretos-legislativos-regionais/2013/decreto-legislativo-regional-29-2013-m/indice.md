@@ -50,6 +50,8 @@
 
 [Artigo 12.º — Posições remuneratórias](artigo-0012.md)
 
+[Artigo 12.º-A — Posições remuneratórias complementares](artigo-0012-a.md)
+
 [Artigo 13.º — Duração de trabalho](artigo-0013.md)
 
 [Artigo 13.º-A — Modalidades de horários de trabalho](artigo-0013-a.md)
@@ -84,11 +86,13 @@
 
 [Artigo 25.º — Reposicionamento remuneratório](artigo-0025.md)
 
+[Artigo 25.º-A — Reposicionamento remuneratório](artigo-0025-a.md)
+
 [Artigo 27.º — Suplementos de penosidade](artigo-0027.md)
 
-[Artigo 26.º — Posições remuneratórias complementares](artigo-0026.md)
-
 [Artigo 27.º-A — Suplemento de risco](artigo-0027-a.md)
+
+[Artigo 26.º — Posições remuneratórias complementares](artigo-0026.md)
 
 [Artigo 28.º — Disposição transitória](artigo-0028.md)
 
@@ -98,6 +102,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Estrutura da carreira especial de guarda florestal](anexo-i/anexo.md)
+[Anexo I — Estrutura remuneratória da carreira especial de guarda florestal](anexo-i/anexo.md)
 
 [Anexo II — Posições remuneratórias complementares](anexo-ii/anexo.md)
