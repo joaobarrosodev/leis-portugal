@@ -2,25 +2,26 @@
 
 1 - A tabela de taxas do imposto aplicável aos sujeitos passivos de IRS residentes na Região Autónoma da Madeira, em substituição da tabela de taxas gerais previstas no artigo 68.º do CIRS, é a seguinte:
 
-| Rendimento coletável (em euros) | Taxas (em percentagem) |  |
+| Rendimento coletável (euro) | Taxas (percentagem) |  |
 | --- | --- | --- |
 | Normal (A) | Média (B) |  |
-| Até 8 059 | 8,75 | 8,750 |
-| De mais de 8 059 até 12 160 | 11,20 | 9,576 |
-| De mais de 12 160 até 17 233 | 15,05 | 11,188 |
-| De mais de 17 233 até 22 306 | 17,08 | 12,528 |
-| De mais de 22 306 até 28 400 | 21,98 | 14,556 |
-| De mais de 28 400 até 41 629 | 24,43 | 17,694 |
-| De mais de 41 629 até 44 987 | 36,64 | 19,108 |
-| De mais de 44 987 até 83 696 | 40,59 | 29,041 |
-| Superior a 83 696 | 46,56 |  |
+| Até 8 342 | 8,75 | 8,750 |
+| De mais de 8 342 até 12 587 | 10,99 | 9,505 |
+| De mais de 12 587 até 17 838 | 14,84 | 11,076 |
+| De mais de 17 838 até 23 089 | 16,87 | 12,394 |
+| De mais de 23 089 até 29 397 | 21,77 | 14,406 |
+| De mais de 29 397 até 43 090 | 24,43 | 17,591 |
+| De mais de 43 090 até 46 566 | 30,17 | 18,530 |
+| De mais de 46 566 até 86 634 | 31,22 | 24,399 |
+| Superior a 86 634 | 33,60 | - |
 
-2 - O quantitativo do rendimento coletável, quando superior a 8059 euros, é dividido em duas partes, nos seguintes termos: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
-
+2 - O quantitativo do rendimento coletável, quando superior a 8 342 euros, é dividido em duas partes, nos seguintes termos: uma igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra igual ao excedente, a que se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) As alterações introduzidas pelo Decreto Legislativo Regional n.º 12/2020/M ao presente artigo, produzem efeitos desde 1 de janeiro de 2020, aplicando-se a taxa de Imposto sobre o Rendimento das Pessoas Coletivas aos períodos de tributação que se iniciem em ou após essa data.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2025/M - Diário da República n.º 143/2025, Série I de 2025-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2025-926481290), em vigor a partir de 2025-07-29, produz efeitos a partir de 2025-01-01
 
