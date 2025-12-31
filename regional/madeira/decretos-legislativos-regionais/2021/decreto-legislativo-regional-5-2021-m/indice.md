@@ -66,7 +66,11 @@
 
 [Artigo 28.º — Transição para a carreira especial de vigilante da natureza](artigo-0028.md)
 
+[Artigo 28.º-A — Transição para a carreira especial de vigilante da natureza especialista](artigo-0028-a.md)
+
 [Artigo 29.º — Reposicionamento remuneratório](artigo-0029.md)
+
+[Artigo 29.º-A — Reposicionamento remuneratório](artigo-0029-a.md)
 
 [Artigo 30.º — Posições remuneratórias complementares](artigo-0030.md)
 
@@ -92,6 +96,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Estrutura da carreira especial de vigilante da natureza](anexo-i/anexo.md)
+[Anexo I — Estrutura remuneratória da carreira especial de vigilante da natureza](anexo-i/anexo.md)
 
 [Anexo II — Posições remuneratórias complementares](anexo-ii/anexo.md)
