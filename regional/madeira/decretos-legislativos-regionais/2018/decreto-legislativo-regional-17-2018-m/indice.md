@@ -44,9 +44,13 @@
 
 [Artigo 18.º — Posições remuneratórias](artigo-0018.md)
 
+[Artigo 18.º-A — Reposicionamento remuneratório](artigo-0018-a.md)
+
 [Artigo 19.º — Ajudas de custo](artigo-0019.md)
 
 [Artigo 20.º — Suplemento de risco](artigo-0020.md)
+
+[Artigo 20.º-A — Suplemento de penosidade](artigo-0020-a.md)
 
 ### Capítulo IV — Disposições transitórias e finais
 
