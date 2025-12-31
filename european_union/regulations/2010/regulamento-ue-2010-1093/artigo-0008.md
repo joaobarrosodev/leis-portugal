@@ -1,6 +1,8 @@
 ###### Artigo 8.º — Atribuições e competências da Autoridade
 
-1. A Autoridade tem as seguintes atribuições:
+1.
+
+A Autoridade tem as seguintes atribuições:
 
 a) Com base nos atos legislativos referidos no artigo 1.º, n.º 2, contribuir para o estabelecimento de normas e práticas comuns de regulamentação e de supervisão de elevada qualidade, nomeadamente através da elaboração de projetos de normas técnicas de regulamentação e de execução, orientações, recomendações e outras medidas, incluindo pareceres;
 
@@ -32,9 +34,9 @@ k) Publicar no seu sítio Web e actualizar regularmente informações relativas 
 
 k-A) Publicar no seu sítio Web e atualizar regularmente todas as normas técnicas de regulamentação, normas técnicas de execução, orientações, recomendações e perguntas e respostas relativamente a cada ato legislativo referido no artigo 1.º, n.º 2, incluindo sínteses sobre o ponto da situação dos trabalhos em curso e o calendário previsto para a adoção de projetos de normas técnicas de regulamentação; e projetos de normas técnicas de execução;
 
-l) Contribuir para a prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo, nomeadamente promovendo uma aplicação coerente, eficiente e eficaz dos atos legislativos referidos no artigo 1.º, n.º 2, do presente regulamento, no artigo 1.º, n.º 2, do Regulamento (UE) n.º 1094/2010 e no artigo 1.º, n.º 2, do Regulamento (UE) n.º 1095/2010, respetivamente, no que se refere à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo.
+1-A.
 
-1-A. No exercício das atribuições que lhe são conferidas pelo presente regulamento, a Autoridade deve:
+No exercício das atribuições que lhe são conferidas pelo presente regulamento, a Autoridade deve:
 
 a) Utilizar plenamente as competências de que dispõe; e
 
@@ -42,7 +44,9 @@ b) Tendo em devida conta o objetivo de assegurar a segurança e a solidez das in
 
 c) Ter em conta a inovação tecnológica, modelos de negócio sustentáveis e inovadores, bem como a integração de fatores ambientais, sociais e de governo.
 
-2. Para exercer as atribuições descritas no n.º 1, a Autoridade dispõe das competências estabelecidas no presente regulamento, nomeadamente para:
+2.
+
+Para exercer as atribuições descritas no n.º 1, a Autoridade dispõe das competências estabelecidas no presente regulamento, nomeadamente para:
 
 a) Elaborar projectos de normas técnicas de regulamentação nos casos específicos referidos no artigo 10.º;
 

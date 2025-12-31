@@ -2,7 +2,7 @@
 
 1.
 
-As receitas da Autoridade, organismo europeu nos termos do artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/34491f29-cfdb-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0031)) (o «Regulamento Financeiro»), provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
+As receitas da Autoridade, organismo europeu nos termos do artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/e11117be-0cdf-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0032)) (o «Regulamento Financeiro»), provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
 
 a) Contribuições obrigatórias das autoridades públicas nacionais competentes para a supervisão das instituições financeiras, prestadas de acordo com uma fórmula baseada na ponderação de votos prevista no n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias. Para efeitos do presente artigo, o n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias continua aplicável depois da data-limite de 31 de Outubro de 2014 nele estabelecida;
 

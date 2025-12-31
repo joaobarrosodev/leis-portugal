@@ -18,7 +18,7 @@ Em derrogação do n.º 4 do presente artigo, a Autoridade e o Banco Central Eur
 
 a) As informações foram anonimizadas de modo a terem deixado de estar relacionadas com qualquer pessoa singular identificada ou identificável e de modo a que a instituição financeira ou outras entidades jurídicas já não sejam identificáveis; ou
 
-b) As informações foram alteradas, agregadas ou tratadas por qualquer outro método de controlo da divulgação para proteger as informações confidenciais, incluindo os segredos comerciais, e para proteger os dados pessoais através de medidas técnicas e organizativas adequadas, em conformidade com os Regulamentos (UE) 2016/679 ([^26^](http://publications.europa.eu/resource/cellar/34491f29-cfdb-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0026)) e (UE) 2018/1725 ([^27^](http://publications.europa.eu/resource/cellar/34491f29-cfdb-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0027)) do Parlamento Europeu e do Conselho.
+b) As informações foram alteradas, agregadas ou tratadas por qualquer outro método de controlo da divulgação para proteger as informações confidenciais, incluindo os segredos comerciais, e para proteger os dados pessoais através de medidas técnicas e organizativas adequadas, em conformidade com os Regulamentos (UE) 2016/679 ([^21^](http://publications.europa.eu/resource/cellar/e11117be-0cdf-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0026)) e (UE) 2018/1725 ([^22^](http://publications.europa.eu/resource/cellar/e11117be-0cdf-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0027)) do Parlamento Europeu e do Conselho.
 
 6. Em derrogação do n.º 4 do presente artigo, a Autoridade e o Banco Central Europeu, tal como referido no artigo 4.º, ponto 2, alínea i), não informam a instituição financeira do intercâmbio de informações se determinarem – ou se a autoridade requerente lhes comunicar – que tal poderia comprometer os processos, medidas ou investigações em matéria de supervisão ou resolução.
 
@@ -66,9 +66,9 @@ h) O Conselho Único de Resolução (CUR) criado pelo Regulamento (UE) n.º 806/
 
 i) As autoridades de resolução, tais como aquelas referidas no artigo 3.º, n.º 3, da Diretiva 2014/59/UE;
 
-j) A Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo criada pelo Regulamento (UE) 2024/1620 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/34491f29-cfdb-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0028));
+j) A Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo criada pelo Regulamento (UE) 2024/1620 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/e11117be-0cdf-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0028));
 
-k) Os supervisores financeiros na aceção do artigo 2.º, segundo parágrafo, ponto 1, da Diretiva (UE) 2024/1640 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/34491f29-cfdb-11f0-8da2-01aa75ed71a1.0020.02/DOC_1#E0029)).
+k) Os supervisores financeiros na aceção do artigo 2.º, segundo parágrafo, ponto 1, da Diretiva (UE) 2024/1640 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/e11117be-0cdf-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0029)).
 
 Para efeitos do presente artigo, entende-se por “instituição financeira” uma “instituição financeira” na aceção do artigo 2.º, alínea a), do Regulamento (UE) n.º 1092/2010.
 
