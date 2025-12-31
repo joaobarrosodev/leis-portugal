@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Orgânica da Inspeção Regional de Finanças
 
 ### Capítulo I — Natureza, âmbito e atribuições
