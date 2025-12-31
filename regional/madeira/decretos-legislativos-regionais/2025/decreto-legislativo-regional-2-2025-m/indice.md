@@ -2,17 +2,23 @@
 
 [Diploma](preambulo.md)
 
+### Capítulo I — Aprovação do Orçamento
+
 [Artigo 1.º — Aprovação do Orçamento](artigo-0001.md)
 
 [Artigo 2.º — Aplicação dos normativos às entidades integradas no setor público administrativo](artigo-0002.md)
 
 [Artigo 3.º — Orçamento Participativo da Região Autónoma da Madeira](artigo-0003.md)
 
+### Capítulo II — Disposições fundamentais de disciplina orçamental
+
 [Artigo 4.º — Transferências do Orçamento do Estado](artigo-0004.md)
 
 [Artigo 5.º — Cooperação técnica e financeira](artigo-0005.md)
 
 [Artigo 6.º — Dívidas das autarquias locais relativas ao setor das águas, saneamento e resíduos](artigo-0006.md)
+
+### Capítulo III — Operações passivas
 
 [Artigo 7.º — Financiamento do Orçamento da Região Autónoma da Madeira](artigo-0007.md)
 
@@ -21,6 +27,8 @@
 [Artigo 9.º — Gestão e emissão de dívida](artigo-0009.md)
 
 [Artigo 10.º — Endividamento de entidades incluídas no universo das administrações públicas e das empresas do setor empresarial da Região Autónoma da Madeira](artigo-0010.md)
+
+### Capítulo IV — Operações ativas, regularização de responsabilidades e prestação de garantias
 
 [Artigo 11.º — Operações ativas do Tesouro Público Regional](artigo-0011.md)
 
@@ -34,6 +42,8 @@
 
 [Artigo 16.º — Emissão de garantias](artigo-0016.md)
 
+### Capítulo V — Adaptação do sistema fiscal nacional às especificidades regionais
+
 [Artigo 17.º — Imposto sobre o rendimento das pessoas singulares](artigo-0017.md)
 
 [Artigo 18.º — Imposto sobre o rendimento das pessoas coletivas](artigo-0018.md)
@@ -41,6 +51,8 @@
 [Artigo 19.º — Derrama regional](artigo-0019.md)
 
 [Artigo 20.º — Taxa de IRC aplicável à Região Autónoma da Madeira no âmbito do n.º 5 do artigo 41.º-B do Estatuto dos Benefícios Fiscais](artigo-0020.md)
+
+### Capítulo VI — Execução orçamental
 
 [Artigo 21.º — Execução](artigo-0021.md)
 
@@ -53,6 +65,8 @@
 [Artigo 25.º — Contas de ordem](artigo-0025.md)
 
 [Artigo 26.º — Reporte de informação por parte das entidades públicas que integram o universo das administrações públicas em contas nacionais](artigo-0026.md)
+
+### Capítulo VII — Disposições relativas a assunção de despesa
 
 [Artigo 27.º — Competência para autorização de despesas no âmbito de procedimentos de contratação pública](artigo-0027.md)
 
@@ -71,6 +85,8 @@
 [Artigo 34.º — Requisito prévio para a autorização de despesas](artigo-0034.md)
 
 [Artigo 35.º — Violação das regras relativas a compromissos](artigo-0035.md)
+
+### Capítulo VIII — Concessão de subsídios e outras formas de apoio
 
 [Artigo 36.º — Concessão de subsídios e outras formas de apoio](artigo-0036.md)
 
@@ -94,11 +110,19 @@
 
 [Artigo 46.º — Monitorização e avaliação dos apoios sociais](artigo-0046.md)
 
+### Capítulo IX — Autonomia administrativa e financeira
+
 [Artigo 47.º — Cessação da autonomia financeira](artigo-0047.md)
+
+### Capítulo X — Transparência e prevenção de riscos de corrupção
 
 [Artigo 48.º — Gabinete Autónomo da Transparência e Prevenção da Corrupção](artigo-0048.md)
 
 [Artigo 49.º — Portal da Transparência Madeira](artigo-0049.md)
+
+### Capítulo XI — Disposições relativas à administração pública regional
+
+#### Secção I — Disposições gerais
 
 [Artigo 50.º — Valorização especial dos trabalhadores da administração pública regional](artigo-0050.md)
 
@@ -122,6 +146,8 @@
 
 [Artigo 60.º — Norma interpretativa da compensação por caducidade dos contratos a termo celebrados com docentes pela Secretaria Regional de Educação, Ciência e Tecnologia](artigo-0060.md)
 
+#### Secção II — Disposições relativas ao setor da saúde
+
 [Artigo 61.º — Medida transitória de incentivo à recuperação de atividade clínica](artigo-0061.md)
 
 [Artigo 62.º — Tempos máximos de resposta](artigo-0062.md)
@@ -129,6 +155,8 @@
 [Artigo 63.º — Contratação de médicos aposentados](artigo-0063.md)
 
 [Artigo 64.º — Regime excecional de gozo de férias vencidas](artigo-0064.md)
+
+#### Secção III — Disposições relativas a aquisição de serviços
 
 [Artigo 65.º — Encargos com contratos de aquisição de serviços](artigo-0065.md)
 
@@ -138,11 +166,15 @@
 
 [Artigo 68.º — Pagamentos aos fornecedores de bens e serviços](artigo-0068.md)
 
+#### Secção IV — Disposições relativas ao SERAM
+
 [Artigo 69.º — Setor empresarial e entidades públicas da Região Autónoma da Madeira](artigo-0069.md)
 
 [Artigo 70.º — Reestruturação e extinção de empresas públicas e de entidades públicas integradas nas administrações públicas em contas nacionais](artigo-0070.md)
 
 [Artigo 71.º — Contratações pela ARDITI no âmbito de projetos de investigação](artigo-0071.md)
+
+#### Secção V — Outras disposições relativas à administração pública regional
 
 [Artigo 72.º — Informação relativa a pessoal das entidades públicas regionais](artigo-0072.md)
 
@@ -155,6 +187,8 @@
 [Artigo 76.º — Subsídio de insularidade dos trabalhadores dos setores privado e social](artigo-0076.md)
 
 [Artigo 77.º — Norma de salvaguarda de valorizações remuneratórias aos trabalhadores da administração pública regional](artigo-0077.md)
+
+### Capítulo XII — Outras disposições e alterações a diplomas legislativos
 
 [Artigo 78.º — Distribuição das verbas dos jogos sociais](artigo-0078.md)
 
@@ -222,6 +256,8 @@
 
 [Artigo 110.º — Alterações ao Decreto Legislativo Regional n.º 4/2024/M, de 3 de abril](artigo-0110.md)
 
+### Capítulo XIII — Disposições finais e transitórias
+
 [Artigo 111.º — Quadro Plurianual de Programação Orçamental](artigo-0111.md)
 
 [Artigo 112.º — Remuneração de referência a jovens licenciados](artigo-0112.md)
@@ -257,3 +293,35 @@
 [Artigo 127.º — Norma revogatória](artigo-0127.md)
 
 [Artigo 128.º — Entrada em vigor e produção de efeitos](artigo-0128.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo
+
+[Mapa I — Receitas da Região](mapa-i/anexo.md)
+
+[Mapa II — Despesas por departamentos regionais e capítulos](mapa-ii/anexo.md)
+
+[Mapa III — Despesas](mapa-iii/anexo.md)
+
+[Mapa IV — Despesas](mapa-iv/anexo.md)
+
+[Mapa V — Receita global dos serviços, institutos e fundos autónomos](mapa-v/anexo.md)
+
+[Mapa VI — Despesa global dos serviços, institutos e fundos autónomos](mapa-vi/anexo.md)
+
+[Mapa VII — Despesas dos serviços, institutos e fundos autónomos](mapa-vii/anexo.md)
+
+[Mapa VIII — Despesas dos serviços, institutos e fundos autónomos](mapa-viii/anexo.md)
+
+[Mapa IX — Programação plurianual do investimento por programas e medidas](mapa-ix/anexo.md)
+
+[Mapa X — Despesas correspondentes a programas](mapa-x/anexo.md)
+
+[Mapa XI — Finanças locais](mapa-xi/anexo.md)
+
+[Mapa XIV — Responsabilidades contratuais plurianuais dos serviços integrados e dos serviços e fundos autónomos, agrupadas por departamentos](mapa-xiv/anexo.md)
+
+[Mapa XXI — Receitas tributárias cessantes dos serviços integrados — Região Autónoma da Madeira](mapa-xxi/anexo.md)
+
+[Quadro Plurianual de Programação Orçamental 2025-2028](quadro-plurianual-de-programacao-orcamental-2025-2028/anexo.md)

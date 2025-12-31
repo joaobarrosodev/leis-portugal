@@ -89,10 +89,14 @@ Posições remuneratórias/níveis remuneratórios das chefias tributárias
 
 4 - Os trabalhadores que se encontram integrados em posições remuneratórias virtuais automaticamente criadas, têm um acréscimo remuneratório correspondente a dois níveis remuneratórios da tabela remuneratória única.
 
-5 - Os pontos obtidos e correspondentes menções qualitativas no âmbito do processo de avaliação do desempenho não relevam para efeitos de alteração do posicionamento remuneratório relativamente aos trabalhadores que tenham tido uma valorização remuneratória ao abrigo deste artigo.
+5 - Os pontos obtidos e correspondentes menções qualitativas no âmbito do processo de avaliação do desempenho relevam para efeitos de futura alteração de posicionamento remuneratório relativamente aos trabalhadores que tenham tido uma valorização remuneratória ao abrigo deste artigo.
 
-6 - O disposto no presente artigo não prejudica a aplicação do disposto no Decreto-Lei n.º 75/2023, de 29 de agosto.
+6 - O disposto no presente artigo não prejudica a aplicação do disposto no Decreto-Lei n.º 75/2023, de 29 de agosto, e do disposto no artigo 50.º do presente diploma.
 
-7 - Para os trabalhadores abrangidos pelo n.º 6 que, até 31 de dezembro de 2026, perfizessem as condições para alteração do posicionamento remuneratório se não tivessem beneficiado da valorização prevista nesse número, pode resultar uma nova valorização remuneratória para o nível remuneratório correspondente à posição seguinte àquela em que se encontravam integrados, tendo por referência a tabela remuneratória vigente até à data da entrada em vigor desta alteração, numa posição virtual automaticamente criada, salvaguardando as suas expectativas de evolução remuneratória.
+7 - (Revogado.)
 
 8 - As alterações introduzidas por este artigo produzem os seus efeitos a 1 de abril de 2025.
+
+> Alterado pelo/a Artigo 111.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2025-04-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 1/2025/M/1 - Diário da República n.º 130/2025, Série I de 2025-07-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-2025-924155519), produz efeitos a partir de 2025-07-03
