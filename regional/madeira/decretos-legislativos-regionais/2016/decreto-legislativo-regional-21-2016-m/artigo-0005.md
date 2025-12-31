@@ -32,4 +32,10 @@ n) Acompanhar os desenvolvimentos de iniciativas nacionais e internacionais nas 
 
 o) Fiscalizar o cumprimento das normas legais e regulamentares em matérias de proteção e conservação da natureza;
 
-p) Exercer as demais competências que lhe forem legalmente cometidas.
+p) Prestar serviços, no âmbito das atribuições enunciadas nas alíneas anteriores, a entidades públicas ou privadas, de acordo com a tabela de preços a aprovar pelo membro do Governo Regional responsável pela área das florestas e conservação da natureza;
+
+q) Requerer ao Governo Regional a declaração de utilidade pública para expropriação de imóveis e dos direitos a eles inerentes e, bem assim, a autorização para a posse administrativa dos bens a expropriar e para a constituição de servidões administrativas, nos termos definidos no Código das Expropriações, sendo-lhe conferido para o efeito o caráter de entidade expropriante;
+
+r) Exercer as demais competências que lhe forem legalmente cometidas.
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2026-01-01
