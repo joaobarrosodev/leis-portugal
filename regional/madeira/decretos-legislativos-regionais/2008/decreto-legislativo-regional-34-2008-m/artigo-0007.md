@@ -8,9 +8,9 @@ a) Última Declaração de Rendimentos modelo 3 ou modelo 22, este último acomp
 
 b) Última Declaração de Rendimentos e Retenções de Residentes (modelo 10) e DMR;
 
-c) Anexo Q da última informação empresarial simplificada (IES);
+c) Última Declaração Mensal de Imposto do Selo (DMIS);
 
-d) Anexo R da última declaração periódica do IVA.
+d) Última declaração periódica do IVA.
 
 3 - A documentação referida no número anterior deve ainda ser apresentada por eventuais subcontratados identificados na proposta do adjudicatário. No decurso da execução do contrato, a autorização do contraente público à subcontratação fica condicionada à apresentação daquela documentação relativa ao potencial subcontratado por parte do co-contratante.
 
@@ -19,6 +19,8 @@ d) Anexo R da última declaração periódica do IVA.
 5 - Os adjudicatários que considerem não preencher as condições legais relativas ao cumprimento das obrigações declarativas referidas no presente artigo, devem apresentar declaração sob compromisso de honra, subscrita por quem os obriga, referindo expressamente essa situação.
 
 6 - (Revogado).
+
+> Alterado pelo/a Artigo 100.º do/a [Decreto Legislativo Regional n.º 8/2025/M - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451), em vigor a partir de 2025-12-31, produz efeitos a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 81.º do/a [Decreto Legislativo Regional n.º 1-A/2020/M - Diário da República n.º 22/2020, 1º Suplemento, Série I de 2020-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-a-2020-128771582), em vigor a partir de 2020-02-01, produz efeitos a partir de 2020-01-01
 
