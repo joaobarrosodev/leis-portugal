@@ -20,7 +20,11 @@ c) 'Mercadorias não-UE', as mercadorias não abrangidas ou que tenham perdido o
 
 d) 'Produção', qualquer processo de fabrico, incluindo a transformação e, se aplicável, de extração, através do qual se obtenham produtos sujeitos a impostos especiais de consumo, bem como as operações de desnaturação e as de adição de marcadores e de corantes, e ainda a envolumação de tabaco manufaturado, desde que se integrem no referido processo de fabrico.
 
-4 - Os artigos 21.º a 46.º não são aplicáveis aos produtos que tenham o estatuto aduaneiro de mercadorias não-UE.
+4 - Os produtos detidos a bordo de embarcações ou aeronaves que efetuam travessias ou voos entre os territórios de dois Estados-Membros, mas que não estão disponíveis para venda quando a embarcação ou aeronave se encontra no território nacional, não estão sujeitos a impostos especiais de consumo.
+
+5 - Os artigos 21.º a 46.º não são aplicáveis aos produtos que tenham o estatuto aduaneiro de mercadorias não-UE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-C/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-c-2025-964514222), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-02-13
 

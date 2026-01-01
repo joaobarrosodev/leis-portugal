@@ -13,3 +13,7 @@ b) Antes do início da operação de circulação, o expedidor informe a estânc
 4 - O expedidor deve manter nos seus registos uma cópia do exemplar do documento referido na alínea a) do n.º 1.
 
 5 - Caso pretenda efectuar uma alteração de destino durante a inacessibilidade do sistema, o expedidor deve previamente informar a estância aduaneira competente.
+
+6 - O documento referido na alínea a) do n.º 1 deve ser disponibilizado ao transportador e, no caso de uma exportação, ao declarante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-C/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-c-2025-964514222), em vigor a partir de 2026-01-01

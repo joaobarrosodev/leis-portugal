@@ -6,7 +6,7 @@
 
 3 - O destinatário certificado deve cumprir as seguintes obrigações:
 
-a) Antes da expedição dos produtos com destino ao território nacional, presta uma garantia que cubra os riscos inerentes à introdução no consumo dos produtos que lhe sejam destinados;
+a) Antes da expedição dos produtos com destino ao território nacional, presta uma garantia que cubra os riscos inerentes à introdução no consumo dos produtos que lhe sejam destinados, sendo a mesma válida em toda a União;
 
 b) Paga o imposto devido após a receção dos produtos; e
 
@@ -28,4 +28,4 @@ c) Permite os controlos que possibilitem à autoridade aduaneira comprovar a efe
 
 11 - Na falta de registo ou certificação de uma ou de várias pessoas envolvidas na circulação, essas pessoas tornam-se também devedores do imposto, a título solidário.
 
-> Aditado pelo/a Artigo 5.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-C/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-c-2025-964514222), em vigor a partir de 2026-01-01

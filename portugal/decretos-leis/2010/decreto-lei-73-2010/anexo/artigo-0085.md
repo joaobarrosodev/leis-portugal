@@ -1,8 +1,8 @@
 ###### Artigo 85.º — Circulação
 
-1 - A circulação de álcool e de bebidas alcoólicas rege-se pelo disposto na parte geral do presente diploma, com as seguintes excepções na circulação nacional:
+1 - A circulação de álcool e de bebidas alcoólicas rege-se pelo disposto na parte geral do presente diploma, com as seguintes exceções na circulação nacional:
 
-a) É proibida a circulação de produtos em regime suspensivo entre entrepostos fiscais de produção, excepto no caso de serem considerados matérias-primas ou produtos não acabados;
+a) É proibida a circulação de produtos em regime suspensivo entre entrepostos fiscais de produção, exceto no caso de serem considerados matérias-primas ou produtos não acabados;
 
 b) A circulação de produtos entre o continente e as Regiões Autónomas dos Açores e da Madeira, e vice-versa, e entre as Regiões Autónomas, deve efetuar-se em regime de suspensão do imposto, sem prejuízo da situação prevista no n.º 8 do artigo 60.º;
 
@@ -10,7 +10,13 @@ c) Excetuam-se do previsto na alínea anterior, após a introdução no consumo,
 
 d) (Revogada).
 
-2 - A circulação do álcool está subordinada à regulamentação aplicável ao transporte de mercadorias perigosas.
+2 - A circulação do álcool está subordinada à regulamentação aplicável ao transporte de mercadorias perigosas e ainda:
+
+a) No caso de álcool totalmente desnaturado, ao documento previsto no n.º 2 do artigo 60.º e respetivo regime de circulação;
+
+b) No caso de álcool puro ou parcialmente desnaturado, ao documento previsto no n.º 1 do artigo 36.º e respetivo regime de circulação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-C/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-c-2025-964514222), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-02-13
 

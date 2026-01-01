@@ -30,6 +30,10 @@ d) Produtos obtidos a partir da biomassa, incluindo os produtos abrangidos pelos
 
 11 - Beneficiam ainda de isenção total do imposto os biocombustíveis avançados, na aceção da alínea c) do n.º 1 do artigo 2.º do Decreto-Lei n.º 117/2010, de 25 de outubro, desde que certificados com o Título de Biocombustível (TdB), bem como os gases de origem renovável, na aceção da alínea bb) do artigo 3.º do Decreto-Lei n.º 62/2020, de 28 de agosto, desde que certificados com garantia de origem (GO).
 
+12 - São excluídos da isenção prevista no número anterior, os biocombustíveis avançados que utilizem efluentes da produção do óleo de palma e cachos de frutos de palma vazios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-C/2025 - Diário da República n.º 235/2025, Suplemento, Série I de 2025-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-c-2025-964514222), em vigor a partir de 2026-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01
 
 > Alterado pelo/a Artigo 385.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
