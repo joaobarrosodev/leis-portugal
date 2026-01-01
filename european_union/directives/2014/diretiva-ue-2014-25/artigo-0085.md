@@ -2,7 +2,7 @@
 
 1. O presente artigo é aplicável às propostas que englobem produtos originários de países terceiros com os quais a União não tenha celebrado, num quadro multilateral ou bilateral, qualquer acordo que garanta um acesso comparável e efetivo das empresas da União aos mercados desses países terceiros. Não prejudica as obrigações da União ou dos seus Estados-Membros relativamente a países terceiros.
 
-2. Qualquer proposta apresentada para adjudicação de um contrato de fornecimento pode ser rejeitada quando a parte de produtos originários de países terceiros, determinada em conformidade com o Regulamento (UE) n.o 952/2013 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/0641cd51-937b-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#E0014)), exceder em 50 % o valor total dos produtos que compõem a proposta.
+2. Qualquer proposta apresentada para adjudicação de um contrato de fornecimento pode ser rejeitada quando a parte de produtos originários de países terceiros, determinada em conformidade com o Regulamento (UE) n.o 952/2013 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/a0ff8521-e5ca-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0014)), exceder em 50 % o valor total dos produtos que compõem a proposta.
 
 Para efeitos do presente artigo, considera-se produto o software utilizado nos equipamentos de redes de telecomunicações.
 

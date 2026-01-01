@@ -28,7 +28,7 @@ A entidade adjudicante participante cumpre as obrigações que lhe incumbem por 
 
 5.
 
-Quando várias entidades adjudicantes de Estados-Membros diferentes tiverem criado uma entidade comum, nomeadamente agrupamentos europeus de cooperação territorial ao abrigo do Regulamento (CE) n.o 1082/2006 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/0641cd51-937b-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#E0012)) ou outras entidades instituídas ao abrigo do direito da União, as entidades adjudicantes participantes devem definir, através de uma decisão do órgão competente da entidade jurídica comum, qual a regulamentação nacional em matéria de contratos públicos que será aplicável, de um dos seguintes Estados-Membros:
+Quando várias entidades adjudicantes de Estados-Membros diferentes tiverem criado uma entidade comum, nomeadamente agrupamentos europeus de cooperação territorial ao abrigo do Regulamento (CE) n.o 1082/2006 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a0ff8521-e5ca-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0012)) ou outras entidades instituídas ao abrigo do direito da União, as entidades adjudicantes participantes devem definir, através de uma decisão do órgão competente da entidade jurídica comum, qual a regulamentação nacional em matéria de contratos públicos que será aplicável, de um dos seguintes Estados-Membros:
 
 a) Disposições nacionais do Estado-Membro onde a entidade jurídica conjunta tem a sua sede social;
 

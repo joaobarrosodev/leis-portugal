@@ -10,7 +10,7 @@ b) Outros serviços diferentes dos serviços postais, desde que serviços sejam 
 
 2.
 
-Para efeitos do presente artigo, e sem prejuízo da Diretiva 97/67/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/0641cd51-937b-11ee-8aa6-01aa75ed71a1.0019.02/DOC_1#E0002)), entende-se por:
+Para efeitos do presente artigo, e sem prejuízo da Diretiva 97/67/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a0ff8521-e5ca-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0002)), entende-se por:
 
 a) «Envio postal», um envio endereçado sob a forma definitiva em que deve ser transportado, seja qual for o seu peso. Para além dos envios de correspondência, pode tratar-se, por exemplo, de livros, catálogos, jornais, publicações periódicas e encomendas postais que contenham mercadorias com ou sem valor comercial, independentemente do peso;
 
