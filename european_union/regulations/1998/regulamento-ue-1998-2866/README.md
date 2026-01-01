@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | REGULAMENTO (UE) N. o 870/2013 |
 | 2015-01-01 | REGULAMENTO (UE) N. o 851/2014 |
 | 2023-01-01 | REGULAMENTO (UE) 2022/1208 |
+| 2026-01-01 | REGULAMENTO (UE) 2025/1409 DO CONSELHO de 8 de julho de 2025 |
