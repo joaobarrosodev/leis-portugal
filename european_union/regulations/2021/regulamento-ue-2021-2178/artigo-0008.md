@@ -14,22 +14,20 @@ As empresas financeiras utilizam os dados e indicadores-chave de desempenho mais
 
 6.
 
-As empresas não financeiras e as empresas financeiras divulgam o montante e a proporção de:
+Ao realizarem ou financiarem as atividades económicas referidas nos anexos I e II, secções 4.26, 4.27 e 4.28, do Regulamento Delegado (UE) 2021/2139, as empresas não financeiras e as empresas financeiras devem divulgar a proporção de:
 
-a) Atividades económicas alinhadas pela taxonomia referidas nas secções 4.26, 4.27 e 4.28 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador e no numerador dos seus indicadores-chave de desempenho;
+a) Atividades económicas alinhadas pela taxonomia, tal como referidas nas secções 4.26, 4.27 e 4.28 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador dos seus indicadores-chave de desempenho;
 
-b) Atividades económicas elegíveis para taxonomia, mas não alinhadas pela taxonomia, referidas nas secções 4.26, 4.27 e 4.28 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador dos seus indicadores-chave de desempenho;
-
-c) Atividades relacionadas com a energia nuclear não elegíveis para taxonomia no denominador dos seus indicadores-chave de desempenho.
+b) Atividades económicas elegíveis para taxonomia, tal como referidas nas secções 4.26, 4.27 e 4.28 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador dos seus indicadores-chave de desempenho;
 
 7.
 
-As empresas não financeiras e as empresas financeiras divulgam o montante e a proporção de:
+Ao realizarem ou financiarem as atividades económicas referidas nos anexos I e II, secções 4.29, 4.30 e 4.31, do Regulamento Delegado (UE) 2021/2139, as empresas não financeiras e as empresas financeiras devem divulgar a proporção de:
 
-a) Atividades económicas alinhadas pela taxonomia referidas nas secções 4.29, 4.30 e 4.31 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador e no numerador dos seus indicadores-chave de desempenho;
+a) Atividades económicas alinhadas pela taxonomia, tal como referidas nas secções 4.29, 4.30 e 4.31 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador dos seus indicadores-chave de desempenho;
 
-b) Atividades económicas elegíveis para taxonomia, mas não alinhadas pela taxonomia, referidas nas secções 4.29, 4.30 e 4.31 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador dos seus indicadores-chave de desempenho;
+b) Atividades económicas elegíveis para taxonomia, tal como referidas nas secções 4.29, 4.30 e 4.31 dos anexos I e II do Regulamento Delegado (UE) 2021/2139 no denominador dos seus indicadores-chave de desempenho;
 
-c) Atividades relacionadas com o gás natural não elegíveis para taxonomia no denominador dos seus indicadores-chave de desempenho.
+8.
 
-8. As informações referidas nos n.^os^ 6 e 7 são apresentadas sob a forma de um quadro utilizando os modelos constantes do anexo XII do presente regulamento.
+As informações referidas nos n.^os^ 6 e 7 são apresentadas sob a forma de um quadro utilizando os modelos constantes dos anexos II, IV, VI, VIII e X do presente regulamento.

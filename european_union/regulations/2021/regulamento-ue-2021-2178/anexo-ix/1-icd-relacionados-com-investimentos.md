@@ -2,9 +2,9 @@
 
 O ICD relacionado com os investimentos efetuados por empresas de seguros ou de resseguros deve apresentar a média ponderada dos investimentos destinados a financiamento ou associados a atividades económicas alinhadas pela taxonomia. O ICD deve ser apresentado tanto em termos percentuais em relação ao «total dos investimentos» como em unidades monetárias absolutas.
 
-Entende-se por «investimentos» todos os investimentos diretos e indiretos, incluindo os investimentos em organismos de investimento coletivo e participações, empréstimos e hipotecas, ativos fixos tangíveis, bem como, se for caso disso, ativos intangíveis.
+Investimentos: todos os investimentos diretos e indiretos e posições em risco, abrangidos pelo artigo 7.º, n.º 6, incluindo os investimentos em organismos de investimento coletivo e participações, empréstimos e hipotecas.
 
-Nas divulgações adicionais, as empresas de seguros ou de resseguros devem distinguir a proporção dos investimentos detidos relativamente a contratos de seguro de vida em que o risco de investimento é suportado pelos tomadores de seguros e a proporção dos restantes investimentos. A cobertura do rácio com referência ao total do balanço deve ser divulgada com exclusão das posições em risco a que se refere o artigo 7.º, n.º 1, do presente regulamento.
+Nas divulgações adicionais, as empresas de seguros ou de resseguros devem distinguir a proporção dos investimentos detidos relativamente a contratos de seguro de vida em que o risco de investimento é suportado pelos tomadores de seguros e a proporção dos restantes investimentos. [**►M3**](http://publications.europa.eu/resource/celex/32026R0073) Deve ser divulgada a cobertura do rácio dos investimentos cobertos em posições em risco cobertas abrangidas pelo artigo 7.º, n.º 6, do presente regulamento no total do balanço.**◄**
 
 As divulgações devem ser discriminadas por objetivo ambiental em termos percentuais e por unidades monetárias, quando disponíveis.
 

@@ -52,7 +52,9 @@ a) uma discriminação quantitativa do numerador, a fim de ilustrar os principai
 
 b) informações sobre os montantes relacionados com atividades alinhadas pela taxonomia desenvolvidas para consumo interno da própria empresa não financeira;
 
-c) uma explicação qualitativa dos principais elementos de alteração do ICD do volume de negócios durante o período de relato.
+c) uma explicação qualitativa dos principais elementos de alteração do ICD do volume de negócios durante o período de relato;
+
+d) Informações sobre o setor das atividades económicas consideradas não significativas nos termos do artigo 2.º, n.º 1-A, e uma explicação da razão pela qual essas atividades económicas não são consideradas significativas.
 
 As empresas não financeiras que tenham emitido obrigações sustentáveis do ponto de vista ambiental ou títulos de dívida com o objetivo de financiar determinadas atividades alinhadas pela taxonomia identificadas devem também divulgar o ICD do volume de negócios ajustado a fim de evitar a dupla contagem.
 
@@ -62,7 +64,9 @@ a) valor agregado das adições ao ativo fixo tangível, a ativos intangíveis g
 
 b) valor agregado das adições relacionadas com aquisições por intermédio de concentrações de atividades empresariais;
 
-c) valor agregado das despesas incorridas em relação a atividades económicas alinhadas pela taxonomia e das despesas incorridas no âmbito de um plano CapEx referido no ponto 1.1.2 do presente anexo.
+c) valor agregado das despesas incorridas em relação a atividades económicas alinhadas pela taxonomia e das despesas incorridas no âmbito de um plano CapEx referido no ponto 1.1.2 do presente anexo;
+
+d) Informações sobre o setor das atividades económicas consideradas não significativas nos termos do artigo 2.º, n.º 1-B, e uma explicação da razão pela qual essas atividades económicas não são consideradas significativas.
 
 As empresas não financeiras devem divulgar as principais informações sobre cada um dos seus planos CapEx referidos no ponto 1.1.2 do presente anexo, incluindo todos os seguintes elementos:
 
@@ -84,6 +88,8 @@ a) uma discriminação quantitativa do numerador (despesas operacionais determin
 
 b) uma explicação qualitativa dos principais elementos de alteração do ICD OpEx durante o período de relato;
 
-c) uma explicação das outras despesas relacionadas com a manutenção diária de itens do ativo fixo tangível que se encontram incluídos no cálculo das OpEx, tanto para o numerador como para o denominador.
+c) uma explicação das outras despesas relacionadas com a manutenção diária de itens do ativo fixo tangível que se encontram incluídos no cálculo das OpEx, tanto para o numerador como para o denominador;
+
+d) Informações sobre o setor das atividades económicas consideradas não significativas nos termos do artigo 2.º, n.º 1-C, e uma explicação da razão pela qual essas atividades económicas não são consideradas significativas.
 
 Se as OpEx fizerem parte de um plano CapEx, tal como referido nos pontos 1.1.2.2 e 1.1.3.2 do presente anexo, as empresas não financeiras devem divulgar as principais informações sobre cada um dos seus planos CapEx em conformidade com os requisitos do ponto 1.2.3.2 do presente anexo.

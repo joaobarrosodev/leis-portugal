@@ -18,7 +18,7 @@ f) cauções imobiliárias obtidas por instituições de crédito mediante a aqu
 
 As posições em risco a que se refere o artigo 7.º, n.º 1, do presente regulamento são excluídas da cobertura do RAE.
 
-São excluídos do numerador do RAE os seguintes ativos:
+São excluídos do numerador e do denominador do RAE os seguintes ativos:
 
 a) Ativos financeiros detidos para negociação;
 

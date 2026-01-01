@@ -9,7 +9,3 @@ b) Total dos prémios brutos emitidos de resseguros não vida;
 c) Total das receitas de seguros não vida;
 
 d) Total das receitas de resseguros não vida.
-
-As divulgações devem ser discriminadas por objetivo ambiental em termos percentuais e por unidades monetárias, quando disponíveis.
-
-As divulgações complementares devem explicar em que medida as atividades de subscrição sustentáveis do ponto de vista ambiental são cedidas a uma empresa de resseguros e em que medida as atividades de subscrição sustentáveis que representam atividades de resseguro foram aceites de outras empresas de seguros ou de resseguros.

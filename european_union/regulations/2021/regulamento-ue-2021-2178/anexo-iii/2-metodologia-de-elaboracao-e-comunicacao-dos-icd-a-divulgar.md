@@ -10,8 +10,6 @@ c) fornecer uma desagregação do numerador e do denominador por tipo de investi
 
 d) divulgar os ICD em relação às atividades económicas elegíveis para taxonomia agregadas;
 
-e) divulgar a proporção das atividades económicas não elegíveis para taxonomia nos ativos sob gestão;
-
-f) divulgar a proporção das posições em risco a que se refere o artigo 7.º, n.º 1, do presente regulamento em relação aos investimentos totais;
+f) Divulgar a proporção, em relação ao total dos investimentos, dos investimentos em posições em risco a que se refere o artigo 7.º, n.º 6, do presente regulamento cobertos;
 
 g) fornecer os ICD ao nível do gestor de ativos individual, caso essa empresa elabore apenas demonstrações não financeiras individuais, ou ao nível do grupo, caso a empresa elabore demonstrações não financeiras consolidadas.

@@ -24,7 +24,7 @@ As empresas de seguros e de resseguros divulgam também a proporção das suas a
 
 5. Os indicadores-chave de desempenho das empresas não financeiras, incluindo quaisquer informações que os acompanhem nos termos dos anexos III, V, VII, IX e XI do presente regulamento, são divulgados a partir de 1 de janeiro de 2024.
 
-Os pontos 1.2.3 e 1.2.4 do anexo são aplicáveis a partir de 1 de janeiro de 2026.
+Os pontos 1.2.3 e 1.2.4 do anexo V são aplicáveis a partir de 1 de janeiro de 2028.
 
 6. De 1 de janeiro de 2024 até 31 de dezembro de 2024, as empresas não financeiras só divulgam a proporção de atividades económicas elegíveis para taxonomia e não elegíveis para taxonomia nos termos do Regulamento Delegado (UE) 2023/2486, do anexo I, secções 3.18 a 3.21 e 6.18 a 6.20, do Regulamento Delegado (UE) 2021/2139 e do anexo II, secções 5.13, 7.8, 8.4, 9.3, 14.1 e 14.2, do Regulamento Delegado (UE) 2021/2139 no total do seu volume de negócios e das suas despesas de capital e despesas operacionais e as informações qualitativas referidas no anexo I, secção 1.2, relevantes para essa divulgação.
 
