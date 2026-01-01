@@ -36,11 +36,15 @@ d) 6 e 24 meses registados no livro genealógico ou registo fundador, no caso do
 
 6 - Para os bovinos e os equídeos, no caso dos efetivos reprodutores terem dimensão inferior ou igual a 10 CN, no ano de inscrição das primeiras crias no livro de nascimentos, as fêmeas reprodutoras recebem o dobro do apoio.
 
-7 - Para efeitos do apoio previsto nas alíneas c) e d) do n.º 2, são consideradas as raças em função do nível de risco e de ameaça das espécies bovina, ovina, caprina e equídea constantes do anexo xv da presente portaria, da qual faz parte integrante.
+7 - Para os suínos, ovinos e caprinos autóctones classificados com o grau de ameaça ‘Rara’, no ano de inscrição das primeiras crias no livro de nascimentos, as fêmeas reprodutoras recebem o dobro do apoio.
 
-8 - Para efeitos de verificação do previsto nas alíneas c) e d) do n.º 2, considera­-se o disposto no artigo 16.º da Portaria n.º 54­-L/2023, de 27 de fevereiro.
+8 - Para efeitos do apoio previsto nas alíneas c) e d) do n.º 2, são consideradas as raças em função do nível de risco e de ameaça das espécies bovina, ovina, caprina e equídea constantes do anexo xv da presente portaria, da qual faz parte integrante.
 
-9 - Em situação de epizootia reconhecida pela autoridade nacional competente, os intervalos previstos no n.º 3 são definidos por despacho do membro do governo responsável pela área da agricultura e pescas.
+9 - Para efeitos de verificação do previsto nas alíneas c) e d) do n.º 2, considera­-se o disposto no artigo 16.º da Portaria n.º 54­-L/2023, de 27 de fevereiro.
+
+10 - Em situação de epizootia reconhecida pela autoridade nacional competente, os intervalos previstos no n.º 3 são definidos por despacho do membro do governo responsável pela área da agricultura e pescas.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 482-B/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 363/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/363-2024-901536095), em vigor a partir de 2024-12-31, produz efeitos a partir de 2025-01-01
 
