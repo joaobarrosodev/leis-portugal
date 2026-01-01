@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Procedimento de comité
 
-1. A Comissão é assistida pelo comité criado pelo artigo 7.º da Diretiva 91/672/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0006)) (a seguir designado «Comité»). O referido Comité é um comité na aceção do Regulamento (UE) n.º 182/2011.
+1. A Comissão é assistida pelo comité criado pelo artigo 7.º da Diretiva 91/672/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/3f259e31-eb0c-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0006)) (a seguir designado «Comité»). O referido Comité é um comité na aceção do Regulamento (UE) n.º 182/2011.
 
 2. Caso se remeta para o presente número, aplica-se o artigo 4.º do Regulamento (UE) n.º 182/2011.
 

@@ -2,9 +2,9 @@
 
 1. A Comissão mantém a BDEE de forma a apoiar medidas administrativas com vista à preservação da segurança e da normalidade da navegação e para assegurar a aplicação da presente diretiva.
 
-O tratamento de dados pessoais efetuado pelos Estados-Membros obedece ao disposto no direito da União sobre a proteção de dados pessoais, em especial o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0002)).
+O tratamento de dados pessoais efetuado pelos Estados-Membros obedece ao disposto no direito da União sobre a proteção de dados pessoais, em especial o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/3f259e31-eb0c-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
-O tratamento das informações pela Comissão observa o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0003)).
+O tratamento das informações pela Comissão observa o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/3f259e31-eb0c-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 2.
 
@@ -22,7 +22,7 @@ e) Quaisquer alterações aos dados referidos nas alíneas a) a d).
 
 3.
 
-Os dados referidos no n.º 2 podem ser tratados pelas autoridades competentes dos Estados-Membros, pelas partes contratantes da Convenção Revista para a Navegação do Reno e por países terceiros incumbidos de tarefas relacionadas com a aplicação da presente diretiva e da Diretiva 2005/44/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0004)), para os seguintes fins:
+Os dados referidos no n.º 2 podem ser tratados pelas autoridades competentes dos Estados-Membros, pelas partes contratantes da Convenção Revista para a Navegação do Reno e por países terceiros incumbidos de tarefas relacionadas com a aplicação da presente diretiva e da Diretiva 2005/44/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/3f259e31-eb0c-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0004)), para os seguintes fins:
 
 a) Aplicar a presente diretiva e a Diretiva 2005/44/CE;
 

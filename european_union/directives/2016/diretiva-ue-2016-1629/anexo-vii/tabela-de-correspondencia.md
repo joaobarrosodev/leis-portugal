@@ -27,7 +27,7 @@
 | — | Artigo 21.º |
 | Artigo 17.º | Artigo 22.º |
 | Artigo 5.º | Artigo 23.º |
-| Artigo 6.º, suprimido pela Diretiva 2008/68/CE do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0009) | — |
+| Artigo 6.º, suprimido pela Diretiva 2008/68/CE do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/3f259e31-eb0c-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0009) | — |
 | Artigo 7.º, n.^os^ 1 a 3 | Artigo 24.º |
 | — | Artigo 25.º |
 | — | Artigo 26.º |

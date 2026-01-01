@@ -1,6 +1,6 @@
 #### CAPÍTULO 1
 
-| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [(^1^)](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0007) |
+| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [(^1^)](http://publications.europa.eu/resource/cellar/3f259e31-eb0c-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0007) |
 | --- | --- |
 | (^1^) No caso das embarcações registadas noutro Estado, devem aplicar-se as disposições do artigo 32.º do Tratado Ems-Dollart de 8 de Abril de 1960 (BGBl. 1963 II p. 602). |  |
 
@@ -42,7 +42,7 @@ A área entre o continente e Öland, delimitada a norte por uma linha que vai da
 
 Represa de Lipno
 
-| Ems | Da linha que atravessa o Ems junto à entrada do porto de Papenburg entre a antiga estação de bombagem de Diemen e a abertura do dique em Halte até à linha que une o antigo farol de Greetsiel e o molhe oeste da entrada do porto em Eemshaven [(^1^)](http://publications.europa.eu/resource/cellar/b340475c-a03c-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0008) |
+| Ems | Da linha que atravessa o Ems junto à entrada do porto de Papenburg entre a antiga estação de bombagem de Diemen e a abertura do dique em Halte até à linha que une o antigo farol de Greetsiel e o molhe oeste da entrada do porto em Eemshaven [(^1^)](http://publications.europa.eu/resource/cellar/3f259e31-eb0c-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0008) |
 | --- | --- |
 | Leda | Da entrada do anteporto da eclusa marítima de Leer à foz no Ems |
 | Jade | Em direção a terra a partir da linha que une o antigo farol superior de Schillig e o campanário de Langwarden |
