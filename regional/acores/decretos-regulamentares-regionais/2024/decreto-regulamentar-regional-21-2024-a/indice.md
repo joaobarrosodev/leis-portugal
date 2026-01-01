@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Orgânica e quadro de pessoal dirigente, de direção específica e de chefia da Secretaria Regional do Mar e das Pescas](anexo-i/anexo.md)
 
 ### Capítulo I — MISSÃO, ATRIBUIÇÕES E COMPETÊNCIAS
@@ -45,6 +47,8 @@
 [Artigo 7.º — Conselho Regional das Pescas e da Aquicultura](anexo-i/artigo-0007.md)
 
 [Artigo 8.º — Conselho Regional da Economia Azul](anexo-i/artigo-0008.md)
+
+[Artigo 8.º-A — Conselho consultivo da Rede de Áreas Marinhas Protegidas dos Açores](anexo-i/artigo-0008-a.md)
 
 #### Secção II — SERVIÇOS EXECUTIVOS CENTRAIS
 
