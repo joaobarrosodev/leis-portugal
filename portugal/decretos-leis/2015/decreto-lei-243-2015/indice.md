@@ -388,6 +388,8 @@
 
 [Artigo 154.º — Suplemento por serviço e risco nas forças de segurança](artigo-0154.md)
 
+[Artigo 154.º-A — Suplemento de patrulha](artigo-0154-a.md)
+
 [Artigo 155.º — Promoção à categoria de chefe coordenador](artigo-0155.md)
 
 [Artigo 156.º — Promoção à categoria de agente coordenador](artigo-0156.md)
