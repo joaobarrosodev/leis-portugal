@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-08-04 | REGULAMENTO DELEGADO (UE) 2025/718 e mais 2 atos |
 | 2025-10-15 | REGULAMENTO DELEGADO (UE) 2025/1930 |
 | 2025-12-03 | REGULAMENTO DELEGADO (UE) 2025/1482 |
+| 2026-01-01 | REGULAMENTO (UE) 2025/2457 |

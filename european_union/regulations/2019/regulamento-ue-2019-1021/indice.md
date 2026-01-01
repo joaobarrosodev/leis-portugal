@@ -46,6 +46,8 @@
 
 [Artigo 21.º-A — Disposição transitória](artigo-0021-a.md)
 
+[Artigo 21.º-B — Reexame](artigo-0021-b.md)
+
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
 ## ANEXO I
@@ -104,12 +106,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/02b55f0e-cfbb-11f0-8da2-01aa75ed71a1.0021.02/DOC_1#src.E0001)) Diretiva 2012/18/UE do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa ao controlo dos perigos associados a acidentes graves que envolvem substâncias perigosas, que altera e subsequentemente revoga a Diretiva 96/82/CE do Conselho (JO L 197 de 24.7.2012, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/dc2b84ee-0ca6-11f1-8870-01aa75ed71a1.0021.02/DOC_1#src.E0001)) Diretiva 2012/18/UE do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa ao controlo dos perigos associados a acidentes graves que envolvem substâncias perigosas, que altera e subsequentemente revoga a Diretiva 96/82/CE do Conselho (JO L 197 de 24.7.2012, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/02b55f0e-cfbb-11f0-8da2-01aa75ed71a1.0021.02/DOC_1#src.E0002)) Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição) (JO L 334 de 17.12.2010, p. 17).
+> ([^2^](http://publications.europa.eu/resource/cellar/dc2b84ee-0ca6-11f1-8870-01aa75ed71a1.0021.02/DOC_1#src.E0002)) Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição) (JO L 334 de 17.12.2010, p. 17).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/02b55f0e-cfbb-11f0-8da2-01aa75ed71a1.0021.02/DOC_1#src.E0003)) Diretiva 96/59/CE do Conselho, de 16 de setembro de 1996, relativa à eliminação dos policlorobifenilos e dos policlorotrifenilos (PCB/PCT) (JO L 243 de 24.9.1996, p. 31).
+> ([^3^](http://publications.europa.eu/resource/cellar/dc2b84ee-0ca6-11f1-8870-01aa75ed71a1.0021.02/DOC_1#src.E0003)) Diretiva 96/59/CE do Conselho, de 16 de setembro de 1996, relativa à eliminação dos policlorobifenilos e dos policlorotrifenilos (PCB/PCT) (JO L 243 de 24.9.1996, p. 31).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/02b55f0e-cfbb-11f0-8da2-01aa75ed71a1.0021.02/DOC_1#src.E0015)) Para a realização dos inventários das emissões, serão utilizados os seguintes quatro indicadores compostos: benzo(a)pireno, benzo(b) fluoranteno, benzo(k)fluoranteno e indeno(1,2,3–cd) pireno.
+> ([^4^](http://publications.europa.eu/resource/cellar/dc2b84ee-0ca6-11f1-8870-01aa75ed71a1.0021.02/DOC_1#src.E0015)) Para a realização dos inventários das emissões, serão utilizados os seguintes quatro indicadores compostos: benzo(a)pireno, benzo(b) fluoranteno, benzo(k)fluoranteno e indeno(1,2,3–cd) pireno.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/02b55f0e-cfbb-11f0-8da2-01aa75ed71a1.0021.02/DOC_1#src.E0021)) Decisão 2000/532/CE da Comissão, de 3 de maio de 2000, que substitui a Decisão 94/3/CE, que estabelece uma lista de resíduos em conformidade com a alínea a) do artigo 1.º da Diretiva 75/442/CEE do Conselho relativa aos resíduos, e a Decisão 94/904/CE do Conselho, que estabelece uma lista de resíduos perigosos em conformidade com o n.º 4 do artigo 1.º da Diretiva 91/689/CEE do Conselho relativa aos resíduos perigosos (JO L 226 de 6.9.2000, p. 3).
+> ([^5^](http://publications.europa.eu/resource/cellar/dc2b84ee-0ca6-11f1-8870-01aa75ed71a1.0021.02/DOC_1#src.E0021)) Decisão 2000/532/CE da Comissão, de 3 de maio de 2000, que substitui a Decisão 94/3/CE, que estabelece uma lista de resíduos em conformidade com a alínea a) do artigo 1.º da Diretiva 75/442/CEE do Conselho relativa aos resíduos, e a Decisão 94/904/CE do Conselho, que estabelece uma lista de resíduos perigosos em conformidade com o n.º 4 do artigo 1.º da Diretiva 91/689/CEE do Conselho relativa aos resíduos perigosos (JO L 226 de 6.9.2000, p. 3).

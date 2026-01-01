@@ -1,6 +1,8 @@
 ###### Artigo 13.º — Acompanhamento da aplicação
 
-1. Sem prejuízo das Diretivas 2003/4/CE e 2007/2/CE, os Estados-Membros devem elaborar, e publicar um relatório com:
+1.
+
+Sem prejuízo das Diretivas 2003/4/CE e 2007/2/CE, os Estados-Membros devem elaborar, e publicar um relatório com:
 
 a) Informações sobre a aplicação do presente regulamento, incluindo informações sobre as atividades de controlo do cumprimento, as infrações e as sanções;
 
@@ -18,9 +20,9 @@ Os Estados-Membros devem atualizar o relatório anualmente, na medida em que haj
 
 Os Estados-Membros devem fornecer o acesso às informações contidas nos relatórios à Comissão e à Agência.
 
-2. Se um Estado-Membro partilhar as informações a que se refere o n.º 1, alínea e), na Plataforma de Informação para a Monitorização Química, deve indicá-lo no seu relatório, considerando-se que o Estado-Membro cumpriu as suas obrigações em matéria de comunicação de informações decorrentes daquela disposição.
+2. Se um Estado-Membro partilhar as informações a que se refere o n.º 1, alínea e), com a Agência Europeia do Ambiente (AEA), deve indicá-lo no relatório, considerando-se, assim, que cumpriu as suas obrigações de comunicação de informações decorrentes daquela disposição.
 
-Se o relatório de um Estado-Membro enviado à Agência incluir as informações referidas no n.º 1, alínea e), a Agência deve utilizar a Plataforma de Informação para a Monitorização Química para compilar, armazenar e partilhar essas informações.
+Se o relatório enviado por um Estado-Membro à Agência incluir as informações referidas no n.º 1, alínea e), a Agência deve transmitir as informações à AEA, que as deverá compilar, armazenar e partilhar.
 
 3. No que respeita às substâncias enumeradas nas listas da Convenção, a Comissão, assistida pela Agência, deve, com a periodicidade determinada pela Conferência das Partes na Convenção, elaborar um relatório baseado nas informações fornecidas pelos Estados-Membros à Agência nos termos do n.º 1, alínea f), e enviá-lo ao secretariado da Convenção.
 
