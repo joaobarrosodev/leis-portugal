@@ -19,5 +19,3 @@ a) Ser obtidas a partir da fermentação de frutos, bagas, legumes, de uma solu�
 b) O álcool contido resultar inteiramente de fermentação, sem prejuízo da adição de álcool utilizado para diluir ou dissolver aromas na dose estritamente necessária, na medida em que o título alcoométrico não aumente mais de 1,2 % vol. e desde que a adição de tais aromas não altere significativamente as características do produto de origem.
 
 4 - As taxas do imposto relativas às bebidas que os pequenos produtores independentes anualmente produzam e declarem para introdução no consumo, são fixadas em 50 % da taxa normal aplicável aos produtos intermédios e a outras bebidas fermentadas.
-
-> Aditado pelo/a Artigo 5.º do/a [Lei n.º 24-E/2022 - Diário da República n.º 251/2022, 3º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185), em vigor a partir de 2023-01-01

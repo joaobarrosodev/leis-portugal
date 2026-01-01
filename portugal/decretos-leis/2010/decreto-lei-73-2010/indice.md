@@ -36,7 +36,7 @@
 
 [Artigo 4.º — Incidência subjectiva](anexo/artigo-0004.md)
 
-[Artigo 5.º — Incidência objectiva](anexo/artigo-0005.md)
+[Artigo 5.º — Incidência objetiva](anexo/artigo-0005.md)
 
 [Artigo 6.º — Isenções comuns](anexo/artigo-0006.md)
 
@@ -192,7 +192,7 @@
 
 > Aditado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
-[Artigo 66.º — Incidência objectiva](anexo/artigo-0066.md)
+[Artigo 66.º — Incidência objetiva](anexo/artigo-0066.md)
 
 [Artigo 67.º — Isenções](anexo/artigo-0067.md)
 
@@ -230,9 +230,9 @@
 
 [Artigo 83.º — Obrigações dos produtores de álcool e de bebidas alcoólicas](anexo/artigo-0083.md)
 
-[Artigo 84.º — Entrepostos de armazenagem](anexo/artigo-0084.md)
-
 [Artigo 85.º — Circulação](anexo/artigo-0085.md)
+
+[Artigo 84.º — Entrepostos de armazenagem](anexo/artigo-0084.md)
 
 [Artigo 85.º-A — Certificado anual](anexo/artigo-0085-a.md)
 
@@ -294,7 +294,7 @@
 
 ### Capítulo III — Imposto sobre o tabaco
 
-[Artigo 101.º — Incidência objectiva](anexo/artigo-0101.md)
+[Artigo 101.º — Incidência objetiva](anexo/artigo-0101.md)
 
 [Artigo 102.º — Isenções](anexo/artigo-0102.md)
 
@@ -309,6 +309,8 @@
 [Artigo 104.º-B — Tabaco para cachimbo de água](anexo/artigo-0104-b.md)
 
 [Artigo 104.º-C — Líquido para cigarros eletrónicos](anexo/artigo-0104-c.md)
+
+[Artigo 104.º-D — Bolsas de nicotina](anexo/artigo-0104-d.md)
 
 [Artigo 105.º — Taxas na Região Autónoma dos Açores](anexo/artigo-0105.md)
 
@@ -332,7 +334,7 @@
 
 [Artigo 114.º — Entrepostos fiscais](anexo/artigo-0114.md)
 
-[Artigo 115.º — Regras especiais aplicáveis às folhas de tabaco destinadas a venda ao público, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido para cigarros eletrónicos](anexo/artigo-0115.md)
+[Artigo 115.º — Regras especiais aplicáveis às folhas de tabaco destinadas a venda ao público, ao rapé, ao tabaco de mascar, ao tabaco aquecido, ao líquido para cigarros eletrónicos e às bolsas de nicotina](anexo/artigo-0115.md)
 
 ### Capítulo IV — Disposições finais
 
