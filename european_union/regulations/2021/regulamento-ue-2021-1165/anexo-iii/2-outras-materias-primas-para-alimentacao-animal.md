@@ -1,6 +1,6 @@
 #### 2) OUTRAS MATÉRIAS-PRIMAS PARA ALIMENTAÇÃO ANIMAL
 
-| Número no catálogo de matérias-primas para alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0026) | Designação | Condições e limites específicos |
+| Número no catálogo de matérias-primas para alimentação animal [(^1^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0026) | Designação | Condições e limites específicos |
 | --- | --- | --- |
 | [▼M2](http://publications.europa.eu/resource/celex/32023R2229) |  |  |
 | ex 7.1.4 | Óleo de algas | Óleo obtido por extração de microalgas por fermentação. O meio de cultura para o processo de fermentação não deve ser proveniente de OGM e deve provir de matérias-primas orgânicas, se disponíveis. |

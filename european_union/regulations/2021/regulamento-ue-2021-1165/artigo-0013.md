@@ -4,7 +4,7 @@ O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua public
 
 O presente regulamento é aplicável a partir de 1 de janeiro de 2022.
 
-O artigo 5.º, n.^os^ 1, 2 e 3, é aplicável a partir de 1 de janeiro de 2026.
+O artigo 5.º, n.^os^ 1, 2 e 3, é aplicável a partir de 1 de janeiro de 2028.
 
 O artigo 7.º é aplicável a partir de 1 de janeiro de 2024.
 

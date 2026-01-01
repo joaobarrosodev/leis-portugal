@@ -2,7 +2,7 @@
 
 As substâncias ativas de baixo risco, com exceção dos microrganismos, enumeradas no anexo, parte D, do Regulamento de Execução (UE) n.º 540/2011 podem ser utilizadas para proteção fitossanitária na produção biológica se constarem do quadro *infra* ou de outra parte do presente anexo. Estas substâncias ativas devem ser utilizadas em observância do disposto no Regulamento (CE) n.º 1107/2009 no respeitante a utilizações, condições e restrições e tendo em conta as restrições adicionais eventualmente constantes da última coluna do quadro *infra.*
 
-| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0018) | CAS | Designação | Condições e limites específicos |
+| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0018) | CAS | Designação | Condições e limites específicos |
 | --- | --- | --- | --- |
 | 2 D |  | COS-OGA |  |
 | 3 D |  | Cerevisana e outros produtos à base de fragmentos de células de microrganismos | Não provenientes de organismos geneticamente modificados. |

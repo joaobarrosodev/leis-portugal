@@ -2,7 +2,7 @@
 
 As substâncias ativas aprovadas nos termos do Regulamento (CE) n.º 1107/2009 e enumeradas no quadro abaixo só podem ser utilizadas como produtos fitofarmacêuticos na produção biológica se o forem em observância do disposto no Regulamento (CE) n.º 1107/2009 no respeitante a utilizações, condições e restrições e tendo em conta as restrições adicionais eventualmente constantes da coluna da direita do quadro *infra.*
 
-| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0019) | CAS | Designação | Condições e limites específicos |
+| Número e parte do anexo [(^1^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0019) | CAS | Designação | Condições e limites específicos |
 | --- | --- | --- | --- |
 | 139 A | 131929-60-7 131929-63-0 | Espinosade |  |
 | 225 A | 124-38-9 | Dióxido de carbono |  |

@@ -12,7 +12,7 @@ a) a autorização específica se justifica na zona em causa;
 
 b) o produto ou substância descrito no processo respeita os princípios enunciados no capítulo II, os critérios definidos no artigo 24.º, n.º 3, e a condição estabelecida no artigo 24.º, n.º 5, do Regulamento (UE) 2018/848; e
 
-c) a utilização do produto ou substância em questão cumpre as disposições aplicáveis do direito da União, nomeadamente, no respeitante às substâncias ativas presentes em produtos fitofarmacêuticos, o disposto no Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0011)).
+c) a utilização do produto ou substância em questão cumpre as disposições aplicáveis do direito da União, nomeadamente, no respeitante às substâncias ativas presentes em produtos fitofarmacêuticos, o disposto no Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0011)).
 
 Uma vez autorizado, o produto ou substância é incluído no anexo VI do presente regulamento.
 

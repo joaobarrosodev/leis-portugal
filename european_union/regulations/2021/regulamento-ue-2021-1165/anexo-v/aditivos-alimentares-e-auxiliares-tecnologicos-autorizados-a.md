@@ -8,7 +8,7 @@ A utilização como aditivos alimentares ou como auxiliares tecnológicos é atr
 
 Para efeitos de cálculo das percentagens referidas no artigo 30.º, n.º 5, do Regulamento (UE) 2018/848, os aditivos alimentares marcados com um asterisco na coluna «Número E ou EINECS, ou ambos» são considerados ingredientes de origem agrícola.
 
-| Número E ou EINECS [(^1^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0027), ou ambos | Designação | Géneros alimentícios biológicos nos quais pode ser utilizado o aditivo ou auxiliar tecnológico e condições e limites específicos |  |
+| Número E ou EINECS [(^1^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0027), ou ambos | Designação | Géneros alimentícios biológicos nos quais pode ser utilizado o aditivo ou auxiliar tecnológico e condições e limites específicos |  |
 | --- | --- | --- | --- |
 | Utilização como aditivo | Utilização como auxiliar tecnológico |  |  |
 | E 153 | Carvão vegetal | Casca comestível de queijo de cabra com cinza |  |
@@ -31,7 +31,7 @@ Para efeitos de cálculo das percentagens referidas no artigo 30.º, n.º 5, do 
 | E 270/200-018-0 | Ácido láctico | Produtos de origem vegetal ou animal | Queijo Para a regulação do pH da salmoura na produção de queijo |
 | E 290/204-696-9 | Dióxido de carbono | Produtos de origem vegetal ou animal | Produtos de origem vegetal ou animal |
 | E 296 | Ácido málico | Produtos de origem vegetal |  |
-| E 300 | Ácido ascórbico | Produtos de origem vegetal Produtos à base de carne [categoria 08.3 [(^2^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0028)] e preparados de carne [categoria 08.2 [(^2^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0028)] aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
+| E 300 | Ácido ascórbico | Produtos de origem vegetal Produtos à base de carne [categoria 08.3 [(^2^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0028)] e preparados de carne [categoria 08.2 [(^2^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0028)] aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | E 301 | Ascorbato de sódio | Produtos à base de carne Só pode ser utilizado em associação com nitratos e nitritos |  |
 | E 306* | Extrato rico em tocoferóis | Produtos de origem vegetal ou animal Apenas como antioxidante |  |
 | E 322* | Lecitinas | Produtos de origem vegetal ou animal Unicamente de produção biológica |  |
@@ -91,7 +91,7 @@ Para efeitos de cálculo das percentagens referidas no artigo 30.º, n.º 5, do 
 | Enchidos à base de carne Apenas como tratamento de superfície |  |  |  |
 | E 901*/232-383-7 | Cera de abelhas | Produtos de confeitaria Unicamente de produção biológica Unicamente como agente de revestimento | Produtos de origem vegetal Unicamente de produção biológica Unicamente como agente lubrificante |
 | E 903*/232-399-4 | Cera de carnaúba | Produtos de confeitaria Unicamente de produção biológica Unicamente como agente de revestimento | Produtos de origem vegetal Unicamente de produção biológica Unicamente como agente lubrificante |
-| Citrinos Unicamente de produção biológica Unicamente como método de atenuação no caso do tratamento obrigatório dos frutos pelo frio extremo contra organismos prejudiciais, de acordo com o Regulamento de Execução (UE) 2019/2072 da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0029) |  |  |  |
+| Citrinos Unicamente de produção biológica Unicamente como método de atenuação no caso do tratamento obrigatório dos frutos pelo frio extremo contra organismos prejudiciais, de acordo com o Regulamento de Execução (UE) 2019/2072 da Comissão [(^3^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0029) |  |  |  |
 | E 938 | Árgon | Produtos de origem vegetal ou animal |  |
 | E 939 | Hélio | Produtos de origem vegetal ou animal |  |
 | E 941/231-783-9 | Azoto | Produtos de origem vegetal ou animal | Produtos de origem vegetal ou animal |
@@ -129,6 +129,9 @@ Para efeitos de cálculo das percentagens referidas no artigo 30.º, n.º 5, do 
 |  | Óleos vegetais |  | Produtos de origem vegetal ou animal Unicamente de produção biológica Unicamente como agente engordurante, lubrificante ou inibidor da formação de espuma |
 |  | Vinagre |  | Produtos de origem vegetal Unicamente de produção biológica |
 | Peixe Unicamente de produção biológica |  |  |  |
-|  | Água |  | Produtos de origem vegetal ou animal Água destinada ao consumo humano, na aceção da Diretiva (UE) 2020/2184 do Parlamento Europeu e do Conselho [(^4^)](http://publications.europa.eu/resource/cellar/f1cc662f-6caa-11f0-bf4e-01aa75ed71a1.0020.02/DOC_2#E0030) |
+|  | Água |  | Produtos de origem vegetal ou animal Água destinada ao consumo humano, na aceção da Diretiva (UE) 2020/2184 do Parlamento Europeu e do Conselho [(^4^)](http://publications.europa.eu/resource/cellar/5c4ff2fd-e60a-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0030) |
 |  | Fibras de madeira |  | Produtos de origem vegetal ou animal As madeiras devem ter como fontes madeiras certificadas, exploradas de forma sustentável A madeira utilizada não pode conter componentes tóxicos (tratamento após colheita, toxinas naturalmente presentes ou toxinas a partir de microrganismos) |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R2501) |  |  |  |
+|  | Proteína de ervilha |  | Utilização para clarificação de sumos de frutos e bebidas fermentadas de frutos (obtidas a partir de frutos que não sejam uvas, incluindo a sidra e a perada) e hidromel De produção biológica, quando disponível |
+|  | Proteína de batata |  | Utilização para clarificação de sumos de frutos e bebidas fermentadas de frutos (obtidas a partir de frutos que não sejam uvas, incluindo a sidra e a perada) e hidromel De produção biológica, quando disponível |
 | (^1^) Inventário Europeu das Substâncias Químicas Existentes no Mercado (JO C 146 de 15.6.1990, p. 4). (^2^) Categorias de géneros alimentícios constantes do anexo II, parte D, do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares (JO L 354 de 31.12.2008, p. 16, ELI: http://data.europa.eu/eli/reg/2008/1333/oj). (^3^) Regulamento de Execução (UE) 2019/2072 da Comissão, de 28 de novembro de 2019, que estabelece condições uniformes para a execução do Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho no que se refere a medidas de proteção contra as pragas dos vegetais, e que revoga o Regulamento (CE) n.º 690/2008 da Comissão e altera o Regulamento de Execução (UE) 2018/2019 da Comissão (JO L 319 de 10.12.2019, p. 1, ELI: http://data.europa.eu/eli/reg_impl/2019/2072/oj). (^4^) Diretiva (UE) 2020/2184 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2020, relativa à qualidade da água destinada ao consumo humano (JO L 435 de 23.12.2020, p. 1, ELI: http://data.europa.eu/eli/dir/2020/2184/oj). |  |  |  |

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-02-07 | leis-portugal (ato por identificar) |
 | 2023-11-15 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2229 |
 | 2025-06-15 | REGULAMENTO DE EXECUÇÃO (UE) 2025/973 |
+| 2026-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2025/2501 |
