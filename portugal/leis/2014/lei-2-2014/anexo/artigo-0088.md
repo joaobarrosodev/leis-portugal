@@ -48,7 +48,7 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 
 17 - O disposto no presente artigo não é aplicável relativamente às despesas ou encargos de estabelecimento estável situado fora do território português e relativos à atividade exercida por seu intermédio.
 
-18 - No caso de viaturas ligeiras de passageiros híbrida plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 50 km e emissões oficiais inferiores a 50 gCO(índice 2)/km, e de viaturas ligeiras de passageiros movidas a gás natural veicular (GNV), as taxas referidas nas alíneas a), b) e c) do n.º 3 são, respetivamente, de 2,5 %, 7,5 % e 15 %.
+18 - No caso de viaturas ligeiras de passageiros híbridas plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 50 km e emissões oficiais inferiores a 50 gCO (índice 2)/km ou, quando homologadas de acordo com a norma de emissões ‘Euro 6e-bis’, nos termos do Regulamento (UE) 2023/443 da Comissão, de 8 de fevereiro de 2023, que altera o Regulamento (UE) 2017/1151 no que diz respeito aos procedimentos de homologação das emissões dos veículos ligeiros de passageiros e comerciais, a 80 gCO (índice 2)/km, e de viaturas ligeiras de passageiros movidas a gás natural veicular (GNV), as taxas referidas nas alíneas a), b) e c) do n.º 3 são, respetivamente, de 2,5 %, 7,5 % e 15 %.
 
 19 - (Revogado.)
 
@@ -61,6 +61,8 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 23 - A liquidação das tributações autónomas em IRC é efetuada nos termos previstos no artigo 89.º e tem por base os valores e as taxas que resultem do disposto nos números anteriores, não sendo efetuadas quaisquer deduções ao montante global apurado, ainda que essas deduções resultem de legislação especial.
 
 > Nota: [Artigo 5.º, Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083) O disposto no n.º 3 do artigo 88.º, com a redação dada pela presente lei, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2015.
+
+> Alterado pelo/a Artigo 72.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 90.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
