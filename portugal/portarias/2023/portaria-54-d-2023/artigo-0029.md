@@ -6,32 +6,38 @@
 
 a) Apoio ao rendimento base:
 
-i) Se houver diferença entre o número declarado de direitos ao pagamento e a superfície declarada, esta deve ser ajustada ao valor mais baixo;
+i) Se houver diferença entre o número declarado de direitos ao pagamento e a superfície declarada, esta deve ser ajustada ao valor mais baixo, resultando na superfície candidata;
 
-ii) Se a superfície declarada ajustada ao número de direitos exceder a superfície determinada, a ajuda será calculada com base na superfície determinada, diminuída de 1,5 vezes a diferença detetada, se esta for superior a 3 % ou a dois hectares e igual ou inferior a 50 % da superfície determinada;
+ii) Se a superfície candidata exceder a superfície determinada, a ajuda é calculada com base na superfície determinada diminuída de 1,5 vezes a diferença detetada, se esta for superior a 3 % da superfície determinada ou a dois hectares mas igual ou inferior a 50 % da superfície determinada;
 
-iii) Se a diferença entre a superfície declarada e a superfície determinada for superior a 50 %, não é concedido o apoio e o beneficiário é objeto de uma sanção adicional no montante correspondente à diferença entre a superfície declarada ajustada e a superfície determinada, sendo o saldo anulado quando este montante não puder ser deduzido nos três anos seguintes ao ano em que a diferença seja detetada;
+iii) Se a diferença entre a superfície candidata e a superfície determinada for superior a 50 %, não é concedido apoio;
 
-iv) Se a diferença entre a superfície declarada e a superfície determinada for inferior ou igual a 0,1 hectares, considera-se a superfície determinada igual à declarada, desde que a diferença não represente mais do que 20 % da superfície declarada.
+iv) Se a diferença entre a superfície candidata e a superfície determinada for igual ou inferior a 0,1 hectares, considera-se a superfície determinada igual à candidata, desde que a diferença não represente mais do que 20 % da superfície candidata;
 
 b) Apoio redistributivo complementar:
 
-i) Se houver diferença entre a superfície declarada e o limite máximo de hectares elegíveis ao pagamento do apoio redistributivo complementar, esta deve ser ajustada ao valor mais baixo;
+i) Se houver diferença entre a superfície declarada e o limite máximo de hectares elegíveis ao pagamento do apoio redistributivo complementar, esta deve ser ajustada ao valor mais baixo, resultando na superfície candidata;
 
-ii) Se a superfície declarada ajustada exceder a superfície determinada, a ajuda será calculada com base na superfície determinada diminuída de 1,5 vezes a diferença detetada, se esta for superior a 3 % da área determinada ou a dois hectares, mas igual ou inferior a 50 % da superfície determinada;
+ii) Se a superfície candidata exceder a superfície determinada, a ajuda é calculada com base na superfície determinada diminuída de 1,5 vezes a diferença detetada, se esta for superior a 3 % da superfície determinada ou a dois hectares, mas igual ou inferior a 50 % da superfície determinada;
 
-iii) Se a diferença entre a superfície ajustada e a superfície determinada for superior a 50 % não é concedido o apoio e o beneficiário é objeto de uma sanção adicional no montante correspondente à diferença entre a superfície declarada ajustada e a superfície determinada, sendo o saldo anulado quando este montante não puder ser deduzido nos três anos seguintes ao ano em que a diferença seja detetada;
+iii) (Revogada.)
 
-iv) Se a diferença entre a superfície declarada e a superfície determinada for inferior ou igual a 0,1 hectare, considera-se a superfície determinada igual à declarada desde que a diferença não represente mais do que 20 % da superfície declarada.
+iv) Se a diferença entre a superfície candidata e a superfície determinada for igual ou inferior a 0,1 hectares, considera-se a superfície determinada igual à candidata, desde que a diferença não represente mais do que 20 % da superfície candidata;
 
 c) Pagamento aos pequenos agricultores para cada escalão de hectares elegíveis definido no n.º 1 do artigo 20.º:
 
-i) Se houver diferença entre o número declarado de direitos ao pagamento e a superfície declarada, esta deve ser ajustada ao valor mais baixo;
+i) Se houver diferença entre o número declarado de direitos ao pagamento e a superfície declarada, esta deve ser ajustada ao valor mais baixo, resultando na superfície candidata;
 
-ii) Se a diferença entre a superfície ajustada e a superfície determinada for superior a 0,1 hectares, não é concedido o apoio;
+ii) Se a diferença entre a superfície candidata e a superfície determinada for superior a 0,1 hectares, não é concedido o apoio;
 
-iii) Se a diferença entre a superfície ajustada e a superfície determinada for superior a 50 %, o beneficiário é objeto de uma sanção adicional no montante correspondente à diferença entre a superfície declarada ajustada e a superfície determinada, sendo o saldo anulado quando este montante não puder ser deduzido nos três anos seguintes ao ano em que a diferença seja detetada;
+iii) (Revogada.)
 
-iv) Se a diferença entre a superfície declarada e a superfície determinada for igual ou inferior a 0,1 hectares, considera-se a superfície determinada igual à declarada, desde que a diferença não represente mais do que 20 % da superfície declarada.
+iv) Se a diferença entre a superfície candidata e a superfície determinada for igual ou inferior a 0,1 hectares, considera-se a superfície determinada igual à candidata, desde que a diferença não represente mais do que 20 % da superfície candidata.
+
+3 - Caso se verifique que a superfície determinada de um grupo de culturas é maior do que a superfície candidata, a superfície a utilizar no cálculo da ajuda ou do apoio será a superfície candidata.
+
+4 - Para efeitos do presente artigo, são aplicáveis as definições constantes do artigo 1.º-A da Portaria n.º 54-L/2023, de 27 de fevereiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 482-A/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590), em vigor a partir de 2026-01-01, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 365/2024/1 - Diário da República n.º 252/2024, Série I de 2024-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/365-2024-901536097), em vigor a partir de 2024-12-31, produz efeitos a partir de 2023-01-01

@@ -8,4 +8,6 @@ a) As transferências de direitos a que se refere o n.º 1 do artigo 10.º, efet
 
 b) As transferências de direitos a que se refere o n.º 1 do artigo 10.º, efetuadas por agricultores beneficiários do apoio base ao rendimento para evitar a aplicação do disposto no artigo 11.º;
 
-c) A declaração de áreas de baldio sem pastoreio dessas áreas por efetivo pecuário do próprio.
+c) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 482-A/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590), em vigor a partir de 2026-01-01

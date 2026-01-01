@@ -97,3 +97,5 @@
 [Anexo II — Envelopes financeiros indicativos](anexo-ii/anexo.md)
 
 [Anexo III — Referenciais de formação excluída](anexo-iii/anexo.md)
+
+[Anexo IV — Montantes unitários indicativos, médios, mínimo e máximo](anexo-iv/anexo.md)
