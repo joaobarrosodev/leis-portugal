@@ -13,3 +13,13 @@ Em derrogação do disposto no n.º 1, segundo parágrafo, para as intervençõe
 a) Caso o incumprimento que dá origem à anulação da contribuição seja detetado ao nível do destinatário final conforme definido no artigo 2.º, ponto 18, do Regulamento (UE) 2021/1060, a contribuição pode ser reutilizada apenas para outros destinatários finais no âmbito do mesmo instrumento financeiro;
 
 b) Caso o incumprimento que dá origem à anulação da contribuição seja detetado ao nível de um fundo específico, conforme definido no artigo 2.º, ponto 21, do Regulamento (UE) 2021/1060, no âmbito de um fundo de participação, conforme definido no artigo 2.º, ponto 20, desse regulamento, a contribuição pode ser reutilizada apenas para outros fundos específicos.
+
+3. Os organismos que executam os instrumentos financeiros reembolsam aos Estados-Membros as contribuições do programa afetadas por irregularidades, juntamente com os juros e outras receitas gerados por essas contribuições.
+
+Em derrogação do n.º 1, os organismos que executam instrumentos financeiros não reembolsam aos Estados-Membros os montantes referidos no primeiro parágrafo do presente número, desde que esses organismos demonstrem, relativamente a uma determinada irregularidade, que estão preenchidas todas as seguintes condições:
+
+a) A irregularidade ocorreu a nível dos destinatários finais ou, no caso de um fundo de participação, a nível dos organismos que executam fundos específicos ou dos destinatários finais;
+
+b) Os organismos que executam os instrumentos financeiros cumpriram as suas obrigações, relativamente às contribuições do programa afetadas pela irregularidade, em conformidade com o direito aplicável, e agiram com o grau de profissionalismo, transparência e diligência expectável de um organismo profissional com experiência na execução de instrumentos financeiros; e
+
+c) Os montantes afetados pela irregularidade não podem ser recuperados, apesar de os organismos de execução de todos os instrumentos financeiros terem envidado todos os esforços contratuais e legais para o efeito.

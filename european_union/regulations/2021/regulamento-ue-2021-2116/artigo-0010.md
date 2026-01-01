@@ -6,7 +6,7 @@ Se for acreditado mais de um organismo pagador num Estado-Membro, esse Estado-Me
 
 a) Recolher as informações que devem ser fornecidas à Comissão e transmiti-las a esta última;
 
-b) Apresentar à Comissão o relatório anual de desempenho referido no artigo 54.º, n.º 1, do presente regulamento e no artigo 134.º do Regulamento (UE) 2021/2115;
+b) Apresentar à Comissão o relatório anual de desempenho previsto no artigo 134.º do Regulamento (UE) 2021/2115;
 
 c) Realizar ou coordenar ações destinadas a resolver eventuais deficiências de natureza comum e informar a Comissão do eventual seguimento;
 

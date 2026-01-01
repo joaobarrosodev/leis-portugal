@@ -10,6 +10,8 @@ b) O incumprimento diz respeito à exploração, tal como definida no artigo 3.�
 
 Contudo, no que respeita às superfícies florestais, as sanções administrativas referidas no primeiro parágrafo não são aplicáveis se não tiver sido pedido apoio relativamente à superfície em causa, nos termos dos artigos 70.º e 71.º do Regulamento (UE) 2021/2115.
 
+1-A. Em derrogação do n.º 1 do presente artigo, o sistema de sanções administrativas em matéria de condicionalidade não se aplica aos beneficiários que recebem os pagamentos a que se refere o artigo 28.º do Regulamento (UE) 2021/2115.
+
 2.
 
 Nos seus regimes de sanções administrativas referidos no n.º 1, os Estados-Membros:
@@ -28,4 +30,6 @@ Para efeitos do primeiro parágrafo, alínea a), entende-se por «cedência» qu
 
 3. A aplicação de sanções administrativas não afeta a legalidade e a regularidade das despesas às quais se aplicam.
 
-4. No caso das explorações com uma dimensão máxima não superior a 10 ha de superfície agrícola declarada em conformidade com o artigo 69.º, n.º 1, os agricultores ficam isentos das sanções a que se referem os n.^os^ 1, 2 e 3 do presente artigo e o artigo 85.º.
+4. Os beneficiários enumerados no artigo 83.º, n.º 1, ficam isentos das sanções referidas no n.º 1 do presente artigo se a superfície elegível para os pagamentos e para apoio a que se refere o artigo 83.º, n.º 1, declarada no pedido geoespacial referido no artigo 69.º, n.º 1, não exceder 10 hectares.
+
+5. Os agricultores com uma dimensão máxima da exploração não superior a 30 hectares de superfície agrícola declarada nos termos do artigo 69.º, n.º 1, do presente regulamento, ficam isentos das sanções dos requisitos da norma BCAA 7, tal como definida no anexo III do Regulamento (UE) 2021/2115, referido nos n.^os^ 1, 2 e 3 do presente artigo e no artigo 85.º do presente regulamento.

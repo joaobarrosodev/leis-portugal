@@ -6,9 +6,9 @@
 
 Não obstante o disposto no primeiro parágrafo, os Estados-Membros podem:
 
-a) Pagar, antes de 1 de dezembro, mas não antes de 16 de outubro, adiantamentos até 50 %, no que diz respeito às intervenções sob a forma de pagamentos diretos e às medidas referidas no capítulo IV do Regulamento (UE) n.º 228/2013 e no capítulo IV do Regulamento (UE) n.º 229/2013;
+a) Pagar, antes de 1 de dezembro, mas não antes de 16 de outubro, adiantamentos até 70 %, para intervenções sob a forma de pagamentos diretos e para as medidas referidas no capítulo IV do Regulamento (UE) n.º 228/2013 e no capítulo IV do Regulamento (UE) n.º 229/2013;
 
-b) Pagar, antes de 1 de dezembro, adiantamentos até 75 %, no que diz respeito ao apoio concedido às intervenções de desenvolvimento rural previstas no artigo 65.º, n.º 2.
+b) Pagar, antes de 1 de dezembro, adiantamentos até 85 %, para o apoio concedido às intervenções de desenvolvimento rural previstas no artigo 65.º, n.º 2, do presente regulamento.
 
 3. Os Estados-Membros podem decidir pagar adiantamentos até 50 % no âmbito das intervenções referidas nos artigos 73.º e 77.º do Regulamento (UE) 2021/2115.
 

@@ -4,6 +4,8 @@
 
 Os Estados-Membros asseguram a realização de um nível de controlos necessário para uma gestão eficaz dos riscos para o interesse financeiro da União. A autoridade pertinente extrai do conjunto total dos requerentes a sua amostra de controlo, que deve incluir, sempre que adequado, uma parte aleatória e uma parte com base no risco.
 
+Se um beneficiário tiver sido selecionado para um controlo no local de um pedido de ajuda, de um pedido de pagamento ou do cumprimento das regras relativas à condicionalidade nos termos do artigo 83.º, os Estados-Membros não devem, na medida do possível e tendo em conta os riscos associados, selecionar esse beneficiário para um controlo e uma amostra de controlo subsequentes para esse ano, exceto se as circunstâncias exigirem um controlo adicional a fim de assegurar a proteção eficaz dos interesses financeiros da União. Esta disposição não deve reduzir o nível dos controlos.
+
 2. Os controlos das operações que recebem ajuda de instrumentos financeiros conforme referido no artigo 58.º do Regulamento (UE) 2021/1060 são realizados apenas a nível dos fundos de participação e dos fundos específicos e, no contexto dos fundos de garantia, a nível dos organismos que fornecem os novos empréstimos subjacentes.
 
 Não são efetuados controlos ao nível do BEI ou de outras instituições financeiras internacionais de que um Estado-Membro seja acionista.

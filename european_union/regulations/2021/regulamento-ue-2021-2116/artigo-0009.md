@@ -26,7 +26,7 @@ Para efeitos do artigo 63.º, n.ºs 5 e 6, do Regulamento Financeiro, a pessoa r
 
 a) As contas anuais relativas às despesas efetuadas no exercício das funções confiadas a esse organismo pagador acreditado, conforme previsto no artigo 63.º, n.º 5, alínea a), do Regulamento Financeiro, acompanhadas das informações necessárias ao apuramento, nos termos do artigo 53.º do presente regulamento;
 
-b) O relatório anual de desempenho, referido no artigo 54.º, n.º 1, do presente regulamento e no artigo 134.º do Regulamento (UE) 2021/2115, indicando que as despesas foram efetuadas nos termos do artigo 37.º do presente regulamento;
+b) O relatório anual de desempenho, referido no artigo 134.º do Regulamento (UE) 2021/2115, indicando que as despesas foram efetuadas nos termos do artigo 37.º do presente regulamento;
 
 c) Um resumo anual dos relatórios finais de auditoria e dos controlos realizados, uma análise da natureza e da extensão dos erros e das deficiências identificados nos sistemas de governação, bem como as medidas corretivas tomadas ou previstas, conforme previsto no artigo 63.º, n.º 5, alínea b), do Regulamento Financeiro;
 

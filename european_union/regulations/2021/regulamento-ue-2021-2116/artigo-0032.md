@@ -30,7 +30,7 @@ c) Transmissão à Comissão dos documentos a apresentar, nos termos do artigo 9
 
 7. Se algum dos requisitos estabelecidos no n.º 6 não for cumprido, a Comissão informa imediatamente o organismo pagador acreditado ou o organismo de coordenação, caso tenha sido designado um organismo de coordenação. Se algum dos requisitos estabelecidos no n.º 6, alínea a) ou alínea c), não for cumprido, a declaração de despesas é considerada inadmissível.
 
-8. Sem prejuízo dos artigos 53.º, 54.º e 55º, a Comissão efetua os pagamentos intercalares no prazo de 45 dias a contar do registo de uma declaração de despesas que cumpra os requisitos definidos no n.º 6 do presente artigo.
+8. Sem prejuízo dos artigos 53.º e 55.º, a Comissão efetua os pagamentos intercalares no prazo de 45 dias a contar do registo de uma declaração de despesas que cumpra os requisitos definidos no n.º 6 do presente artigo.
 
 9. Os organismos pagadores acreditados estabelecem declarações intercalares de despesas relativas aos planos estratégicos da PAC e enviam-nas à Comissão, quer diretamente, quer por intermédio do organismo de coordenação, caso tenha sido designado um organismo de coordenação, segundo uma periodicidade a estabelecer pela Comissão. A Comissão adota atos de execução que fixam essa periodicidade. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 103.º, n.º 3.
 

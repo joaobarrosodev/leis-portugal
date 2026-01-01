@@ -22,7 +22,7 @@ A fim de ajudar os Estados-Membros a este respeito, a Comissão disponibiliza ao
 
 3. Os Estados-Membros asseguram a qualidade e a fiabilidade do sistema de notificação e dos dados sobre os indicadores.
 
-4. Os Estados-Membros asseguram que os beneficiários do FEAGA e do FEADER lhes forneçam as informações necessárias para a sua identificação, incluindo, se for caso disso, a identificação do grupo em que participam, conforme definido no artigo 2.º, ponto 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b9e01065-2d99-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0006)).
+4. Os Estados-Membros asseguram que os beneficiários do FEAGA e do FEADER lhes forneçam as informações necessárias para a sua identificação, incluindo, se for caso disso, a identificação do grupo em que participam, conforme definido no artigo 2.º, ponto 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#E0006)).
 
 5. Os Estados-Membros tomam as medidas adequadas para garantir que as sanções aplicadas referidas no n.º 1, alínea d), são proporcionadas e têm um grau adequado em função da gravidade, extensão, permanência e recorrência do incumprimento detetado.
 

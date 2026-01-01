@@ -6,7 +6,7 @@
 
 O FEAGA financia as seguintes despesas em regime de gestão partilhada:
 
-a) Medidas que regulam ou apoiam os mercados agrícolas previstas no Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b9e01065-2d99-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0002));
+a) Medidas que regulam ou apoiam os mercados agrícolas previstas no Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#E0002));
 
 b) Contribuição financeira da União para as intervenções em determinados sectores a que se refere o título III, capítulo III, do Regulamento (UE) 2021/2115;
 

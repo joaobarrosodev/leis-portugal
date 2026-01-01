@@ -11,9 +11,3 @@ a) Identifica exclusivamente cada parcela agrícola e as unidades de terra que c
 b) Contém valores atualizados no âmbito das áreas consideradas elegíveis pelos Estados-Membros para receberem a ajuda para as intervenções referidas no artigo 65.º, n.º 2;
 
 c) Permite a localização correta de parcelas agrícolas e superfícies não agrícolas objeto de pedidos de pagamento.
-
-3. Os Estados-Membros avaliam anualmente a qualidade do sistema de identificação de parcelas agrícolas em conformidade com a metodologia definida a nível da União.
-
-Se a avaliação revelar deficiências no sistema, os Estados-Membros adotam medidas corretivas adequadas ou, na sua falta, a Comissão solicita que estabeleçam um plano de ação nos termos do artigo 42.º.
-
-São enviados à Comissão, até 15 de fevereiro do ano seguinte ao ano em causa, um relatório de avaliação e, se for caso disso, as medidas corretivas e o calendário de execução das mesmas.

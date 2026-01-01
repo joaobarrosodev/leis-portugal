@@ -10,13 +10,15 @@ b) Beneficiários que recebam pagamentos anuais nos termos dos artigos 70.º, 71
 
 c) Beneficiários que recebam apoio nos termos do capítulo IV do Regulamento (UE) n.º 228/2013 ou do capítulo IV do Regulamento (UE) n.º 229/2013.
 
-2. No caso das explorações com uma dimensão máxima não superior a 10 ha de superfície agrícola declarada em conformidade com o artigo 69.º, n.º 1, os agricultores ficam isentos dos controlos ao abrigo de um sistema estabelecido em conformidade com o n.º 1 do presente artigo.
+1-A. Em derrogação do n.º 1 do presente artigo, o sistema de controlo da condicionalidade não se aplica aos beneficiários que recebem os pagamentos a que se refere o artigo 28.º do Regulamento (UE) 2021/2115.
+
+2. Os beneficiários enumerados no n.º 1 do presente artigo ficam isentos de controlos ao abrigo do sistema estabelecido nos termos desse número se a superfície elegível para os pagamentos e para apoio a que se refere esse número declarada no pedido geoespacial referido no artigo 69.º, n.º 1, não exceder 10 hectares.
+
+2-A. Os agricultores com uma dimensão máxima da exploração não superior a 30 hectares de superfície agrícola declarada nos termos do artigo 69.º, n.º 1, do presente regulamento, ficam isentos dos controlos dos requisitos da norma BCAA 7, tal como definida no anexo III do Regulamento (UE) 2021/2115, ao abrigo de um sistema criado nos termos do n.º 1 do presente artigo.
 
 3. Os Estados-Membros podem utilizar os sistemas e administração de controlo existentes para garantir o cumprimento das regras relativas à condicionalidade.
 
-Esses sistemas são compatíveis com os sistemas de controlo referidos nos n.ºs 1 e 2.
-
-4. Os Estados-Membros realizam uma revisão anual dos sistemas de controlo referidos nos n.ºs 1 e 2 tendo em conta os resultados alcançados.
+Esses sistemas são compatíveis com os sistemas de controlo referidos no n.º 1.
 
 5.
 
@@ -30,7 +32,7 @@ c) «Recorrência de um incumprimento», o incumprimento do mesmo requisito ou d
 
 6.
 
-Com vista a cumprir a suas obrigações em matéria de controlo estabelecidas nos n.ºs 1 a 4, os Estados-Membros:
+Com vista a cumprir a suas obrigações em matéria de controlo estabelecidas nos n.^os^ 1 e 3, os Estados-Membros:
 
 a) Incluem verificações no local para aferir o cumprimento das obrigações estabelecidas no título III, capítulo I, secção 2, do Regulamento (UE) 2021/2115 pelos beneficiários;
 
@@ -38,12 +40,6 @@ b) Podem decidir, em função dos requisitos, normas, atos jurídicos ou domíni
 
 c) Podem, se necessário, utilizar a teledeteção, o sistema de vigilância de superfícies ou outras tecnologias relevantes que os ajudem a efetuar as verificações no local referidas na alínea a);
 
-d) Estabelecem a amostra de controlo para as verificações no local referidas na alínea a) a realizar anualmente com base numa análise de risco que:
+d) Estabelecem a amostra de controlo para as verificações no local referidas na alínea a) do presente número a realizar anualmente com base numa análise de risco anual que inclua uma componente aleatória e abranja, pelo menos, 1 % dos beneficiários enumerados no n.º 1 do presente artigo; se, nos termos do artigo 60.º, n.º 1, terceiro parágrafo, os Estados-Membros não selecionarem um beneficiário para uma verificação ou amostra de controlo, devem assegurar que a taxa de controlo mínima seja respeitada;
 
-i) tem em conta e aplica fatores de ponderação à estrutura das explorações agrícolas, o risco inerente de incumprimento e, se for caso disso, a participação dos beneficiários nos serviços de aconselhamento agrícola a que se refere o artigo 15.º do Regulamento (UE) 2021/2115,
-
-ii) inclui uma componente aleatória, e
-
-iii) fornece a amostra de controlo para abranger pelo menos 1 % dos beneficiários referidos no n.º 1;
-
-e) No que diz respeito às obrigações de condicionalidade relacionadas com a Diretiva 96/22/CE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/b9e01065-2d99-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0011)), consideram que a aplicação de um determinado nível de amostragem dos planos de acompanhamento satisfaz o requisito da taxa mínima estabelecida na alínea d) do presente número.
+e) No que diz respeito às obrigações de condicionalidade relacionadas com a Diretiva 96/22/CE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a3054ebd-3dcd-11f1-814f-01aa75ed71a1.0022.02/DOC_1#E0011)), consideram que a aplicação de um determinado nível de amostragem dos planos de acompanhamento satisfaz o requisito da taxa mínima estabelecida na alínea d) do presente número.

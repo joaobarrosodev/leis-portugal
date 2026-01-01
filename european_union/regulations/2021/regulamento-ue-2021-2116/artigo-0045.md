@@ -4,7 +4,7 @@
 
 Na aceção do artigo 21.º, n.º 5, do Regulamento Financeiro, entende-se por receitas afetadas:
 
-a) No que diz respeito às despesas do FEAGA e do FEADER, os montantes ao abrigo dos artigos 38.º, 54.º e 55.º do presente regulamento e do artigo 54.º do Regulamento (UE) n.º 1306/2013 aplicável nos termos do artigo 104.º do presente regulamento e, no que diz respeito às despesas do FEAGA, os montantes ao abrigo dos artigos 53.º e 56.º do presente regulamento, que devem ser pagos ao orçamento da União, incluindo os respetivos juros;
+a) No que diz respeito às despesas do FEAGA e do FEADER, os montantes ao abrigo dos artigos 38.º e 55.º do presente regulamento e do artigo 54.º do Regulamento (UE) n.º 1306/2013 aplicável nos termos do artigo 104.º do presente regulamento e, no que diz respeito às despesas do FEAGA, os montantes ao abrigo dos artigos 53.º e 56.º do presente regulamento, que devem ser pagos ao orçamento da União, incluindo os respetivos juros;
 
 b) No que diz respeito às despesas do FEAGA, os montantes respeitantes às sanções aplicadas nos termos dos artigos 12.º e 14.º do Regulamento (UE) 2021/2115;
 
