@@ -1,4 +1,4 @@
-### como referida no artigo 1.º, n.º 5, do Regulamento (CE) n.º 2150/2002, entre a CER-Stat/Versão 4 (nomenclatura estatística dos resíduos orientada principalmente para as substâncias) e a lista europeia de resíduos estabelecida pela Decisão 2000/532/CE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/c694ef08-6b29-40a6-9124-4b6d3f82883d.0018.03/DOC_1#E0018))
+### como referida no artigo 1.º, n.º 5, do Regulamento (CE) n.º 2150/2002, entre a CER-Stat/Versão 4 (nomenclatura estatística dos resíduos orientada principalmente para as substâncias) e a lista europeia de resíduos estabelecida pela Decisão 2000/532/CE da Comissão ([^14^](http://publications.europa.eu/resource/cellar/be971180-0c59-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0014))
 
 | 01 Resíduos de compostos químicos |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -128,9 +128,9 @@
 | 01.4 Catalisadores químicos usados |  |  |  |  |  |
 | 01.41 Catalisadores químicos usados |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 16 08 01 | catalisadores usados contendo ouro, prata, rénio, ródio, paládio, irídio ou platina (excepto 16 08 07) |
+|  |  |  |  | 16 08 01 | catalisadores usados contendo ouro, prata, rénio, ródio, paládio, irídio ou platina (excepto 16 08 07 ) |
 |  |  |  |  | 16 08 03 | catalisadores usados contendo metais de transição ou compostos de metais de transição, não especificados de outra forma |
-|  |  |  |  | 16 08 04 | catalisadores usados de *cracking* catalítico em leito fluido (excepto 16 08 07) |
+|  |  |  |  | 16 08 04 | catalisadores usados de *cracking* catalítico em leito fluido (excepto 16 08 07 ) |
 | 1 Perigosos |  |  |  |  |  |
 |  |  |  |  | 16 08 02* | catalisadores usados contendo metais de transição ou compostos de metais de transição perigosos |
 |  |  |  |  | 16 08 05* | catalisadores usados contendo ácido fosfórico |
@@ -468,12 +468,12 @@
 | 05.2 Resíduos não infecciosos da prestação de cuidados de saúde |  |  |  |  |  |
 | 05.21 Resíduos não infecciosos da prestação de cuidados de saúde a pessoas |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 18 01 01 | objectos cortantes e perfurantes (excepto 18 01 03) |
-|  |  |  |  | 18 01 02 | partes anatómicas e órgãos, incluindo sacos de sangue e sangue conservado (excepto 18 01 03) |
+|  |  |  |  | 18 01 01 | objectos cortantes e perfurantes (excepto 18 01 03 ) |
+|  |  |  |  | 18 01 02 | partes anatómicas e órgãos, incluindo sacos de sangue e sangue conservado (excepto 18 01 03 ) |
 |  |  |  |  | 18 01 04 | resíduos cuja recolha e eliminação não está sujeita a requisitos específicos tendo em vista a prevenção de infecções (por exemplo, pensos, compressas, ligaduras, gessos, roupas, vestuário descartável, fraldas) |
 | 05.22 Resíduos não infecciosos da prestação de cuidados de saúde a animais |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 18 02 01 | objectos cortantes e perfurantes (excepto 18 02 02) |
+|  |  |  |  | 18 02 01 | objectos cortantes e perfurantes (excepto 18 02 02 ) |
 |  |  |  |  | 18 02 03 | resíduos cuja recolha e eliminação não está sujeita a requisitos específicos tendo em vista a prevenção de infecções |
 | 06 Resíduos metálicos |  |  |  |  |  |
 | 06.1 Resíduos metálicos ferrosos |  |  |  |  |  |
@@ -632,7 +632,7 @@
 | 08.4 Máquinas e componentes de equipamento fora de uso |  |  |  |  |  |
 | 08.41 Resíduos de pilhas e acumuladores |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
-|  |  |  |  | 16 06 04 | pilhas alcalinas (excepto 16 06 03) |
+|  |  |  |  | 16 06 04 | pilhas alcalinas (excepto 16 06 03 ) |
 |  |  |  |  | 16 06 05 | outras pilhas e acumuladores |
 |  |  |  |  | 20 01 34 | pilhas e acumuladores, não abrangidos em 20 01 33 |
 | 1 Perigosos |  |  |  |  |  |
@@ -958,7 +958,7 @@
 | 12.42 Escórias e cinzas de tratamentos térmicos e de combustão |  |  |  |  |  |
 | 0 Não perigosos |  |  |  |  |  |
 |  |  |  |  | 06 09 02 | escórias com fósforo |
-|  |  |  |  | 10 01 01 | cinzas, escórias e poeiras de caldeiras (excluindo as poeiras de caldeiras, abrangidas em 10 01 04) |
+|  |  |  |  | 10 01 01 | cinzas, escórias e poeiras de caldeiras (excluindo as poeiras de caldeiras, abrangidas em 10 01 04 ) |
 |  |  |  |  | 10 01 02 | cinzas volantes da combustão de carvão |
 |  |  |  |  | 10 01 03 | cinzas volantes da combustão de turfa ou madeira não tratada |
 |  |  |  |  | 10 01 15 | cinzas, escórias e poeiras de caldeiras de co–incineração, não abrangidas em 10 01 14 |
@@ -1020,7 +1020,7 @@
 |  |  |  |  | 10 12 08 | resíduos do fabrico de peças cerâmicas, tijolos, ladrilhos, telhas e produtos de construção (após o processo térmico) |
 |  |  |  |  | 10 12 12 | resíduos de vitrificação, não abrangidos em 10 12 11 |
 |  |  |  |  | 10 13 04 | resíduos da calcinação e hidratação da cal |
-|  |  |  |  | 10 13 06 | partículas e poeiras (excepto 10 13 12 e 10 13 13) |
+|  |  |  |  | 10 13 06 | partículas e poeiras (excepto 10 13 12 e 10 13 13 ) |
 |  |  |  |  | 10 13 10 | resíduos do fabrico de fibrocimento, não abrangidos em 10 13 09 |
 |  |  |  |  | 10 13 11 | resíduos de materiais compósitos à base de cimento, não abrangidos em 10 13 09 e 10 13 10 |
 |  |  |  |  | 10 13 14 | resíduos de betão e de lamas de betão |

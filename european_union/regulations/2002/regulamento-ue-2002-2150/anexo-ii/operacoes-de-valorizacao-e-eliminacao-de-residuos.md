@@ -2,7 +2,7 @@
 
 1. Os resultados serão compilados para cada artigo entre os tipos de operações enumeradas no ponto 2 da secção 8, de acordo com as características referidas na secção 3.
 
-2. Lista das Operações de Valorização e Eliminação; os códigos remetem para os códigos dos anexos I e II à Directiva 2008/98/CE ([^17^](http://publications.europa.eu/resource/cellar/c694ef08-6b29-40a6-9124-4b6d3f82883d.0018.03/DOC_1#E0017)):
+2. Lista das Operações de Valorização e Eliminação; os códigos remetem para os códigos dos anexos I e II à Directiva 2008/98/CE ([^13^](http://publications.europa.eu/resource/cellar/be971180-0c59-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0013)):
 
 | Número do artigo |  | Tipo de operações de valorização e eliminação |
 | --- | --- | --- |
