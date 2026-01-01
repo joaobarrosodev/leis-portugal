@@ -22,7 +22,7 @@ b) Sejam titulares, no caso de centros eletroprodutores licenciados ao abrigo do
 
 c) Sejam concessionárias das atividades de transporte ou de distribuição de eletricidade, nos termos definidos no Decreto-Lei n.º 29/2006, de 15 de fevereiro, alterado pelos Decretos-Leis n.os 104/2010, de 29 de setembro, 78/2011, de 20 de junho, 75/2012, de 26 de março, 112/2012, de 23 de maio, e 215-A/2012, de 8 de outubro;
 
-d) Sejam concessionárias das atividades de transporte, de distribuição ou de armazenamento subterrâneo de gás natural, nos termos definidos no Decreto-Lei n.º 140/2006, de 26 de julho, alterado pelos Decretos-Leis n.os 65/2008, de 9 de abril, 66/2010, de 11 de junho, e 231/2012, de 26 de outubro;
+d) [Revogada.]
 
 e) Sejam titulares de licenças de distribuição local de gás natural, nos termos definidos no Decreto-Lei n.º 140/2006, de 26 de julho, alterado pelos Decretos-Leis n.os 65/2008, de 9 de abril, 66/2010, de 11 de junho, e 231/2012, de 26 de outubro;
 
@@ -92,7 +92,11 @@ e) Prevenção e o controlo da poluição;
 
 f) Proteção e o restauro da biodiversidade e dos ecossistemas.
 
-15 - Para efeitos do disposto no número anterior, apenas se consideram as despesas de investimento relativas a ativos fixos tangíveis adquiridos em estado de novo, construídos ou na parte em que sejam ampliados, nos períodos de tributação que se iniciem em, ou após, 1 de janeiro de 2024.
+15 - Para efeitos do disposto no número anterior, apenas se consideram as despesas de investimento relativas a ativos fixos tangíveis adquiridos em estado de novo, construídos ou na parte em que sejam ampliados, nos períodos de tributação que se iniciem em 2024 e em 2025.
+
+16 - Para efeitos do disposto nos n.os 1 a 13, não são considerados os elementos do ativo afetos à exploração de rede de transporte e distribuição da energia elétrica.
+
+17 - Para efeitos do disposto no número anterior, apenas se consideram as despesas de investimento relativas a ativos fixos tangíveis adquiridos em estado de novo, construídos ou na parte em que sejam ampliados, nos períodos de tributação que se iniciem em ou após 1 de janeiro de 2026.
 
 Artigo 4.º
 
@@ -300,6 +304,10 @@ ANEXO II
 
 8 - A Direção-Geral de Energia e Geologia, ou outra entidade pública designada pelo membro do Governo responsável pela área da energia, deve proceder à publicação mensal do valor acumulado do IOR, até ao 5.º dia útil do mês seguinte a que se refere a publicação.»
 
+> Nota: [Artigo 92.º, Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096) Mantém em vigor, em 2026, a contribuição extraordinária sobre o setor energético (CESE), cujo regime foi aprovado pelo presente artigo, com as seguintes alterações: a) Todas as referências ao ano de 2015 consideram-se feitas ao ano de 2026, com exceção das que constam do n.º 1 do anexo i a que se referem os n.ºs 6 e 7 do artigo 3.º do regime; b) A referência ao ano de 2017 constante do n.º 4 do artigo 7.º do regime considera-se feita ao ano de 2026.
+
+> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 677/2025 - Diário da República n.º 190/2025, Série I de 2025-10-02](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/677-2025-937614440) Declara a inconstitucionalidade, com força obrigatória geral e com efeitos a partir de 1 de janeiro de 2014, da norma contida no artigo 2.º, alínea d), do regime jurídico da Contribuição Extraordinária sobre o Setor Energético (CESE), na parte em que determina que o tributo incide sobre o valor dos elementos do ativo a que se refere o n.º 1 do artigo 3.º do mesmo regime, da titularidade das pessoas coletivas que integram o setor energético nacional, com domicílio fiscal ou com sede, direção efetiva ou estabelecimento estável em território português, que, em 1 de janeiro de 2019, sejam concessionárias das atividades de transporte, de distribuição ou de armazenamento subterrâneo de gás natural (nos termos definidos no Decreto-Lei n.º 140/2006, de 26 de julho, na redação em vigor em 2019).
+
 > Nota: [Artigo 275.º, Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042) Mantém em vigor a contribuição extraordinária sobre o setor energético, cujo regime é aprovado pelo presente artigo, com as seguintes alterações: a) Todas as referências ao ano de 2015 consideram-se feitas ao ano de 2024, com exceção das que constam do n.º 1 do anexo i a que se referem os n.os 6 e 7 do artigo 3.º do regime; b) A referência ao ano de 2017 constante do n.º 4 do artigo 7.º do regime considera-se feita ao ano de 2024.
 
 > Nota: [Artigo 261.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) Mantém em vigor, em 2023, a contribuição extraordinária sobre o setor energético, com as seguintes alterações: a) Todas as referências ao ano de 2015 consideram-se feitas ao ano de 2023, com exceção das que constam do n.º 1 do anexo i a que se referem os n.os 6 e 7 do artigo 3.º do regime; b) A referência ao ano de 2017 constante do n.º 4 do artigo 7.º do regime considera-se feita ao ano de 2023.
@@ -309,6 +317,8 @@ ANEXO II
 > Nota: [Artigo 415.º, Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825) Mantem em vigor a contribuição extraordinária sobre o setor energético, em 2021.
 
 > Nota: [Artigo 376.º, Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436) Para além da alteração ao artigo 4.º do regime da contribuição extraordinária sobre o setor energético, mantém em vigor, em 2020, a referida contribuição, com as seguintes alterações: a) Consideram-se feitas ao ano de 2020 todas as referências ao ano de 2015, com exceção das que constam do n.º 1 do anexo I a que se referem os n.os 6 e 7 do artigo 3.º daquele regime; b) Considera-se feita ao ano de 2020 a referência ao ano de 2017 constante no n.º 4 do artigo 7.º daquele regime.
+
+> Alterado pelo/a Artigo 93.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 276.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 
