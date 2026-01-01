@@ -23,3 +23,5 @@ b) Os depósitos abrangidos pela garantia do Fundo de Garantia de Depósitos, pe
 3 - Para efeitos do disposto na alínea b) do artigo anterior, entende-se por instrumento financeiro derivado o que seja qualificado como tal pelas normas de contabilidade aplicáveis, com exceção dos instrumentos financeiros derivados de cobertura ou cujas posições em risco se compensem mutuamente.
 
 4 - A base de incidência apurada nos termos do artigo 3.º e dos números anteriores é calculada por referência à média anual dos saldos finais de cada mês, que tenham correspondência nas contas anuais do próprio ano a que respeita o adicional, tal como aprovadas no ano seguinte.
+
+> Revogado pelo/a Artigo 261.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01

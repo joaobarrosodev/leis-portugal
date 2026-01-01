@@ -68,6 +68,8 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Alteração ao anexo I da Lei n.º 2/2020, de 31 de março](anexo-i/anexo.md)
 
 [Anexo II — Alteração aos mapas I a XVI e XXI anexos à Lei n.º 2/2020, de 31 de março](anexo-ii/anexo.md)
