@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-05-20 | Lei n.º 23/2011 |
 | 2019-09-07 | Lei n.º 103/2019 |
 | 2025-04-04 | Lei n.º 49/2025 |
+| 2026-01-01 | Lei n.º 73-C/2025 |

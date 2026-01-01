@@ -4,12 +4,14 @@
 
 2 - O período experimental tem ainda como objectivos a preparação e a formação teórico-prática do estagiário para o desenvolvimento eficaz e competente das funções de funcionário parlamentar, bem como a avaliação da sua aptidão e capacidade de adaptação ao serviço da Assembleia da República.
 
-3 - O período experimental nas carreiras parlamentares tem a duração de 18 meses, não podendo ser objecto de dispensa total ou parcial, salvo nos casos previstos no artigo 45.º
+3 - O período experimental nas carreiras parlamentares tem a duração de 12 meses, não podendo ser objeto de dispensa total ou parcial, salvo nos casos previstos no artigo 45.º
 
 4 - O plano de estágio integra:
 
 a) Uma fase inicial teórico-prática, de natureza formativa, com a duração de seis meses, que inclui a frequência de curso de formação específico sobre o desempenho de funções na Assembleia da República;
 
-b) Uma segunda fase, de carácter prático, com a duração de 12 meses, que envolve o desempenho de funções em diferentes serviços parlamentares.
+b) Uma segunda fase, de caráter prático, com a duração de seis meses, que envolve o desempenho de funções em diferentes serviços parlamentares.
 
 5 - O período experimental começa a contar-se a partir da data contratualmente fixada para o seu início, sendo acrescido dos dias de faltas, ainda que justificadas, e licenças.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73-C/2025 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/lei/73-c-2025-993605848), em vigor a partir de 2026-01-01

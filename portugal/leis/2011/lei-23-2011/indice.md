@@ -24,6 +24,8 @@
 
 [Artigo 4.º — Direitos profissionais](anexo/artigo-0004.md)
 
+[Artigo 4.º-A — Código de conduta](anexo/artigo-0004-a.md)
+
 ### Capítulo III — Garantias de imparcialidade e isenção
 
 [Artigo 5.º — Princípio geral](anexo/artigo-0005.md)
@@ -52,6 +54,10 @@
 
 [Artigo 15.º — Mobilidade interna](anexo/artigo-0015.md)
 
+[Artigo 15.º-A — Mobilidade entre unidades orgânicas](anexo/artigo-0015-a.md)
+
+[Artigo 15.º-B — Mobilidade intercarreiras](anexo/artigo-0015-b.md)
+
 [Artigo 16.º — Duração da mobilidade interna](anexo/artigo-0016.md)
 
 [Artigo 17.º — Consolidação da mobilidade interna](anexo/artigo-0017.md)
@@ -64,9 +70,9 @@
 
 [Artigo 20.º — Carreiras especiais](anexo/artigo-0020.md)
 
-[Artigo 21.º — Acesso às categorias superiores](anexo/artigo-0021.md)
+[Artigo 21.º — Carreiras parlamentares](anexo/artigo-0021.md)
 
-[Artigo 22.º — Carreira de assessor parlamentar](anexo/artigo-0022.md)
+[Artigo 22.º — Acesso às categorias superiores](anexo/artigo-0022.md)
 
 [Artigo 23.º — Acesso à categoria de assessor parlamentar sénior](anexo/artigo-0023.md)
 
@@ -87,6 +93,8 @@
 [Artigo 29.º — Alteração do posicionamento remuneratório: Regra](anexo/artigo-0029.md)
 
 [Artigo 30.º — Alteração de posicionamento remuneratório dos dirigentes na categoria de origem](anexo/artigo-0030.md)
+
+[Artigo 30.º-A — Alteração de posicionamento remuneratório por obtenção do grau de doutor](anexo/artigo-0030-a.md)
 
 ### Capítulo VIII — Recrutamento
 

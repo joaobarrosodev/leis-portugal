@@ -14,4 +14,8 @@ d) Mau relacionamento estabelecido com os superiores hierárquicos, demais coleg
 
 e) Incompreensão quanto às condições e limites do exercício da sua actividade;
 
-f) Não aproveitamento na fase formativa teórica.
+f) Não aproveitamento na fase formativa teórico-prática.
+
+3 - A cessação antecipada do período experimental produz os efeitos previstos nos n.os 3 e 4 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73-C/2025 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/lei/73-c-2025-993605848), em vigor a partir de 2026-01-01

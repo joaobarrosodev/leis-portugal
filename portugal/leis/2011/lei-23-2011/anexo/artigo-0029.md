@@ -14,4 +14,8 @@ d) 1 ponto negativo por cada menção de Insuficiente.
 
 3 - A alteração do posicionamento remuneratório reporta-se a 1 de Janeiro do ano em que tem lugar.
 
+4 - O funcionário que, por estar na última posição remuneratória da categoria superior da sua carreira, já não tiver direito a alteração de posição remuneratória, tem direito à conversão dos pontos acumulados em férias, nos termos a definir por regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73-C/2025 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/lei/73-c-2025-993605848), em vigor a partir de 2026-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2025 - Diário da República n.º 66/2025, Série I de 2025-04-03](https://diariodarepublica.pt/dr/detalhe/lei/49-2025-913636014), em vigor a partir de 2025-04-04, produz efeitos a partir de 2025-01-01
