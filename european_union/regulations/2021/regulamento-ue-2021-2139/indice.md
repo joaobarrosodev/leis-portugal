@@ -248,7 +248,7 @@
 
 ## Apêndice C
 
-[PREVENÇÃO E CONTROLO DA POLUIÇÃO NO RESPEITANTE À UTILIZAÇÃO E À PRESENÇA DE PRODUTOS QUÍMICOS – CRITÉRIOS GENÉRICOS NPS](anexo-i/prevencao-e-controlo-da-poluicao-no-respeitante-a-utilizacao.md)
+[PREVENÇÃO E CONTROLO DA POLUIÇÃO NO RESPEITANTE À UTILIZAÇÃO E À PRESENÇA DE PRODUTOS QUÍMICOS — CRITÉRIOS GENÉRICOS NPS](anexo-i/prevencao-e-controlo-da-poluicao-no-respeitante-a-utilizacao.md)
 
 ## Apêndice D
 
@@ -256,7 +256,7 @@
 
 ## Apêndice E
 
-[ESPECIFICAÇÕES TÉCNICAS (^65^) PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA](anexo-i/especificacoes-tecnicas-65-para-dispositivos-de-distribuicao.md)
+[ESPECIFICAÇÕES TÉCNICAS (^58^) PARA DISPOSITIVOS DE DISTRIBUIÇÃO DE ÁGUA](anexo-i/especificacoes-tecnicas-58-para-dispositivos-de-distribuicao.md)
 
 ## ANEXO II
 
@@ -506,7 +506,7 @@
 
 ## Apêndice A
 
-[CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA (^119^)](anexo-ii/classificacao-dos-perigos-relacionados-com-o-clima-119.md)
+[CLASSIFICAÇÃO DOS PERIGOS RELACIONADOS COM O CLIMA (^112^)](anexo-ii/classificacao-dos-perigos-relacionados-com-o-clima-112.md)
 
 ## Apêndice B
 
@@ -514,7 +514,7 @@
 
 ## Apêndice C
 
-[PREVENÇÃO E CONTROLO DA POLUIÇÃO NO RESPEITANTE À UTILIZAÇÃO E À PRESENÇA DE PRODUTOS QUÍMICOS – CRITÉRIOS GENÉRICOS NPS](anexo-ii/prevencao-e-controlo-da-poluicao-no-respeitante-a-utilizacao.md)
+[PREVENÇÃO E CONTROLO DA POLUIÇÃO NO RESPEITANTE À UTILIZAÇÃO E À PRESENÇA DE PRODUTOS QUÍMICOS — CRITÉRIOS GENÉRICOS NPS](anexo-ii/prevencao-e-controlo-da-poluicao-no-respeitante-a-utilizacao.md)
 
 ## Apêndice D
 

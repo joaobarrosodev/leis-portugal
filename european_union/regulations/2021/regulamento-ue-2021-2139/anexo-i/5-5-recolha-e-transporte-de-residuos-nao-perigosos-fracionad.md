@@ -1,6 +1,6 @@
 #### 5.5. Recolha e transporte de resíduos não perigosos fracionados, triados na origem
 
-Recolha seletiva e transporte de resíduos não perigosos fracionados, separados ou misturados ([^28^](http://publications.europa.eu/resource/cellar/9d3a1808-35b8-11f0-8a44-01aa75ed71a1.0020.02/DOC_1#E0235)), tendo em vista a sua preparação para reutilização ou reciclagem.
+Recolha seletiva e transporte de resíduos não perigosos fracionados, separados ou misturados ([^28^](http://publications.europa.eu/resource/cellar/7e7d2677-2238-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0235)), tendo em vista a sua preparação para reutilização ou reciclagem.
 
 As atividades económicas incluídas nesta categoria poderão estar associadas ao código E.38.11 da NACE – nomenclatura estatística das atividades económicas estabelecida pelo Regulamento (CE) n.º 1893/2006.
 
