@@ -330,7 +330,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/0e56ca48-6cb3-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0031)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/0e56ca48-6cb3-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0032)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/5b87cac4-0750-11f1-825d-01aa75ed71a1.0019.02/DOC_1#E0031)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/5b87cac4-0750-11f1-825d-01aa75ed71a1.0019.02/DOC_1#E0032)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
@@ -434,7 +434,7 @@ A autoridade ou autoridades competentes que prestam apoio ao destacamento de equ
 
 …
 
-Para a identificação das seguintes funções ([^30^](http://publications.europa.eu/resource/cellar/0e56ca48-6cb3-11f0-bf4e-01aa75ed71a1.0019.02/DOC_1#E0033)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
+Para a identificação das seguintes funções ([^30^](http://publications.europa.eu/resource/cellar/5b87cac4-0750-11f1-825d-01aa75ed71a1.0019.02/DOC_1#E0033)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
 
 Autoridade competente responsável pela especificação ou aprovação do conteúdo dos cursos de formação:
 
