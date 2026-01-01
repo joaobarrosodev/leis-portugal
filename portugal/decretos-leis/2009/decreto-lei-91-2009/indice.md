@@ -92,7 +92,7 @@
 
 [Artigo 35.º — Montante dos subsídios por riscos específicos e para assistência a filho](artigo-0035.md)
 
-[Artigo 36.º — Montante do subsídio para assistência a filho com deficiência, doença crónica ou doença oncológica](artigo-0036.md)
+[Artigo 36.º — Montante do subsídio para assistência a filho com deficiência, doença crónica ou doença oncológica e complementos](artigo-0036.md)
 
 [Artigo 37.º — Montante do subsídio para assistência a neto](artigo-0037.md)
 
