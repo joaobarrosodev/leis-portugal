@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2022/1647 |
 | 2024-01-01 | DIRETIVA DE EXECUÇÃO (UE) 2023/1438 |
 | 2025-06-01 | DIRETIVA DE EXECUÇÃO (UE) 2024/2963 |
+| 2026-01-01 | DIRETIVA DE EXECUÇÃO (UE) 2025/1079 |

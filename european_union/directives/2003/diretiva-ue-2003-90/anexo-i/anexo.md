@@ -18,12 +18,13 @@
 | *Phleum pratense* L. | Rabo-de-gato | TP 34/1 de 22.12.2021. |
 | *Pisum sativum* L. (partim) | Ervilha-forrageira | TP 7/2 rev. 3 corr. de 6.3.2020. |
 | *Poa pratensis* L. | Erva-de-febra | TP 33/1 de 15.3.2017. |
-| *Trifolium pratense* L. | Trevo-violeta | TP 5/1 de 22.12.2021. |
+| *Trifolium pratense* L. | Trevo-violeta | TP 5/1 rev. de 13.2.2025. |
 | *Vicia faba* L. | Favarola | TP 8/1 de 19.3.2019. |
 | *Vicia sativa* L. | Ervilhaca-vulgar | TP 32/1 de 19.4.2016. |
-| *Brassica napus* L. var. *napobrassica* (L.) Rchb. | Swede | TP 89/1 de 11.3.2015. |
+| *Brassica napus* L. var*. napobrassica* (L.) Rchb. | Rutabaga | TP 89/1 de 11.3.2015. |
 | *Raphanus sativus* L. var. *oleiformis* Pers. | Rabanete-oleaginoso | TP 178/1 de 15.3.2017. |
-| *Brassica napus* L. (partim) | Colza | TP 36/3 de 21.4.2020. |
+| *Brassica napus L.* (partim) | Colza | TP 36/4 de 31.3.2025. |
+| *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabita | TP 185/1 de 31.3.2025. |
 | *Cannabis sativa* L. | Cânhamo | TP 276/2 rev. de 30.12.2022. |
 | *Glycine max* (L.) Merr. | Soja | TP 80/1 de 15.3.2017. |
 | *Gossypium* spp. | Algodão | TP 88/2 de 11.12.2020. |
