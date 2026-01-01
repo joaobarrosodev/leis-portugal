@@ -1,0 +1,5 @@
+###### Artigo 31.º — Notificações relativas à pesca exploratória de marlonga na campanha de pesca de 2026-2027
+
+1. Os Estados-Membros podem participar ou autorizar que os seus navios de pesca participem na pesca exploratória de marlonga (*Dissostichus* spp.) com palangre nas subzonas da Organização das Nações Unidas para a Alimentação e a Agricultura (FAO) 48.6, 88.1 e 88.2 e nas divisões FAO 58.4.1, 58.4.2 e 58.4.3a fora das zonas sob jurisdição nacional no período compreendido entre 1 de dezembro de 2026 e 30 de novembro de 2027, em conformidade com o artigo 7.º, n.^os^ 2 a 7, do Regulamento (CE) n.º 601/2004 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0025)).
+
+2. Em derrogação dos prazos estabelecidos no artigo 7.º, n.^os^ 5 e 6, do Regulamento (CE) n.º 601/2004, os Estados-Membros que pretendam participar ou autorizar os seus navios de pesca a participar nas atividades de pesca exploratória a que se refere o n.º 1 do presente artigo devem notificar desse facto o Secretariado da CCAMLR até 1 de junho de 2026.

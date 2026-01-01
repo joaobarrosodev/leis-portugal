@@ -1,0 +1,7 @@
+###### Artigo 9.º — Limites do esforço de pesca na divisão CIEM 7e
+
+1. Para o período referido no artigo 1.º, n.º 2, alínea b), do presente regulamento, as limitações do esforço de pesca do linguado-legítimo (*Solea solea*) na divisão CIEM 7e (canal da Mancha ocidental) são fixadas no anexo II.
+
+2. A pedido de um Estado-Membro em conformidade com o ponto 7.4 do anexo II, a Comissão pode adotar um ato de execução através do qual lhe atribua um número de dias no mar, em acréscimo dos referidos no ponto 5 do anexo II, em que esse Estado-Membro pode autorizar um navio de pesca que arvore o seu pavilhão a estar presente na divisão CIEM 7e tendo a bordo qualquer arte regulamentada. A Comissão adota esse ato de execução em conformidade com o procedimento de exame a que se refere o artigo 61.º, n.º 2, do presente regulamento.
+
+3. A pedido de um Estado-Membro, a Comissão pode adotar um ato de execução através do qual lhe atribua um máximo de três dias no mar, entre 1 de fevereiro de 2026 e 31 de janeiro de 2027, em acréscimo dos referidos no ponto 5 do anexo II, em que um navio de pesca pode estar presente na divisão CIEM 7e com base num programa de reforço da presença de observadores científicos, como referido no ponto 8.1 do anexo II. A Comissão deve fazer essa atribuição com base na descrição apresentada pelo Estado-Membro, em conformidade com o ponto 8.3 do anexo II e após consulta ao CCTEP. Esse ato de execução é adotado em conformidade com o procedimento de exame a que se refere o artigo 61.º, n.º 2, do presente regulamento.

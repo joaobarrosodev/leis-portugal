@@ -1,0 +1,3 @@
+###### Artigo 54.º — Navios de pesca que arvoram o pavilhão do Reino Unido, registados no Reino Unido, no Bailiado de Guernesey, no Bailiado de Jersey ou na Ilha de Man, e licenciados por uma administração das pescas do Reino Unido
+
+Os navios de pesca que arvoram o pavilhão do Reino Unido, registados no Reino Unido, no Bailiado de Guernesey, no Bailiado de Jersey ou na Ilha de Man e licenciados por uma administração das pescas do Reino Unido podem ser autorizados pela Comissão a pescar nas águas da União, no respeito dos TAC fixados no anexo I e sob reserva das condições estabelecidas no presente regulamento, no Regulamento (UE) 2017/2403 e em atos delegados adotados pela Comissão com base nesse regulamento.

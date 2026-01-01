@@ -1,0 +1,22 @@
+### ZONA DO ACORDO SIOFA
+
+| Espécie: | Carocho *Centroscymnus coelolepis* | Zona: | subzona SIOFA 2 [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0336) (CYO/F517S2) |
+| --- | --- | --- | --- |
+| TAC | 767,6 | [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0337) [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0338) | TAC de precaução |
+| (^1^) Zona delimitada: — a sul, pelo paralelo 36°00'S, — a leste, pelo meridiano 49°00'E, — a oeste, pelo meridiano 40°00'E, — a norte, pelas zonas económicas exclusivas adjacentes. (^2^) As capturas acessórias autorizadas acima indicadas não são repartidas entre as partes no SIOFA, pelo que a parte da União não está determinada. (^3^) Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito destas capturas acessórias autorizadas. Quando as capturas acessórias autorizadas tiverem sido esgotadas, o Secretariado do SIOFA notifica as partes contratantes. Ao receber essa notificação do esgotamento das capturas acessórias autorizadas, os Estados-Membros devem assegurar que os seus navios de pesca em atividade na subzona 2 da SIOFA não conservem a bordo mais nenhum espécime de carocho até ao final do ano. Essa proibição de retenção a bordo é aplicável a quaisquer aparelhos de linha que se encontrem molhados após a notificação pelo Secretariado do SIOFA do esgotamento das capturas acessórias autorizadas. Os navios que tenham aparelhos de linha molhados no momento em que recebem a notificação podem conservar a bordo os espécimes mortos no momento da alagem, mas devem libertar todos os carochos que ainda se encontrem vivos. |  |  |  |
+
+| Espécie: | Marlongas *Dissostichus* spp. | Zona: | Banco del Cano [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0339) (TOT/F517DC) |
+| --- | --- | --- | --- |
+| União | 14,66 | [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0340) | TAC de precaução |
+| TAC | 44 | [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0340) |  |
+| (^1^) Zona delimitada: — a norte, por 44°00'S quando a oeste de 44°09'E e por 43°30'S quando a leste de 44°09'E, — a sul, pelo paralelo 45°00'S, — a oeste e a leste, pelas zonas económicas exclusivas adjacentes. (^2^) Só podem ser pescadas por navios de pesca que tenham a bordo observadores e utilizem palangres durante a campanha de pesca de 1 de dezembro de 2025 a 30 de novembro de 2026. Os palangres não devem ter mais de 3 000 anzóis por linha e devem estar afastados uns dos outros três milhas marítimas, no mínimo. As capturas dos navios que não dirigem a pesca a esta espécie não podem exceder 0,5 toneladas de *Dissostichus* spp. por campanha de pesca. Quando um navio atinge este limite, deixa de poder pescar no banco Del Cano. |  |  |  |
+
+| Espécie: | Marlongas *Dissostichus* spp. | Zona: | Crista de Williams [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0341) (TOT/F574WR) |
+| --- | --- | --- | --- |
+| TAC | 140 | [()](http://publications.europa.eu/resource/cellar/37399629-6591-11f1-9b18-01aa75ed71a1.0023.02/DOC_3#E0342) | TAC de precaução |
+| (^1^) Zona delimitada pelas seguintes coordenadas: Ponto Latitude Longitude 1 52°50'00"S 80°00'00"E 2 55°00'00"S 80°00'00"E 3 55°00'00"S 85°00'00"E 4 52°50'00"S 85°00'00"E (^2^) O TAC acima indicado não é repartido entre as partes no SIOFA, pelo que a parte da União não está determinada. Só pode ser pescado por navios de pesca que tenham a bordo observadores durante a campanha de pesca de 1 de dezembro de 2025 a 30 de novembro de 2026. Em cada célula da grelha definida pelo SIOFA só podem ser instalados no máximo dois palangres, com não mais de 6 250 anzóis, e as viagens de pesca dos navios devem ser espaçadas de pelo menos 30 dias, segundo as condições de acesso estabelecidas pelo SIOFA. As capturas dos navios que não dirigem a pesca a esta espécie não podem exceder 0,5 toneladas de *Dissostichus* spp. por campanha de pesca. Quando um navio de pesca atinge este limite, deixa de poder pescar na crista de Williams. |  |  |  |
+| Ponto | Latitude | Longitude |  |
+| 1 | 52°50'00"S | 80°00'00"E |  |
+| 2 | 55°00'00"S | 80°00'00"E |  |
+| 3 | 55°00'00"S | 85°00'00"E |  |
+| 4 | 52°50'00"S | 85°00'00"E |  |
