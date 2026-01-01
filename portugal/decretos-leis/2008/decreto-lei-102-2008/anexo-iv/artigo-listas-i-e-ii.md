@@ -34,6 +34,8 @@ Bens e serviços sujeitos a taxa reduzida
 
 1.2.6 – Coelhos domésticos.
 
+1.2.7 – Espécies cinegéticas de caça maior e menor.
+
 1.3 – Peixes e moluscos:
 
 1.3.1 – Peixe fresco (vivo ou morto), refrigerado, congelado, seco, salgado ou em salmoura, com exclusão do peixe fumado, do espadarte, do esturjão e do salmão, quando secos, salgados ou em conserva e preparados de ovas (caviar);
@@ -260,7 +262,9 @@ g) A destruição de plantas e animais nocivos e o tratamento de plantas e de te
 
 h) A exploração de instalações de irrigação e de drenagem;
 
-i) A poda de árvores, corte de madeira e outras operações silvícolas.
+i) A poda de árvores, corte de madeira e outras operações silvícolas;
+
+j) As operações de transformação de azeitona em azeite.
 
 5. – As transmissões de bens e prestações de serviços efetuadas no âmbito das seguintes atividades de produção agrícola:
 
@@ -375,6 +379,8 @@ Bens e serviços sujeitos a taxa intermédia
 > Nota: [Artigo 4.º, Lei n.º 19/2022 - Diário da República n.º 204/2022, Série I de 2022-10-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2022-202455960) adita, com efeitos entre 01/10/2022 e 31/12/2023, a verba 2.38 à presente lista I, com a seguinte redação: «2.38 - Fornecimento de eletricidade para consumo, com exclusão das suas componentes fixas, relativamente a uma potência contratada que não ultrapasse 6,90 kVA, na parte que não exceda: a) 100 kWh por período de 30 dias; b) 150 kWh por período de 30 dias, quando adquirida para consumo de famílias numerosas, considerando-se como tais os agregados familiares constituídos por cinco ou mais pessoas. As regras a que deve obedecer a aplicação da verba, nomeadamente no que respeita à eletricidade adquirida para consumo de famílias numerosas, ao seu apuramento em tarifas multi-horárias ou à definição das regras aplicáveis ao cálculo da proporção dos limites a que se referem as alíneas a) e b) para os casos em que se verifiquem períodos inferiores ou superiores a 30 dias, são determinadas por portaria dos membros do Governo responsáveis pelas áreas das finanças e da energia.»
 
 > Nota: [Artigo 330.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina a seguinte produção de efeitos em matéria fiscal: o aditamento das verbas 1.13, 2.36 e 2.37 à lista I produz efeitos a partir de 1 de julho de 2022; e o aditamento da verba 2.37 cessa a sua vigência em 30 de junho de 2025.
+
+> Alterado pelo/a Artigo 76.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
