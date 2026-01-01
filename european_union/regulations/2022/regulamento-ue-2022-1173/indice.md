@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
-[Artigo 2.º — Relatórios de avaliação da qualidade](artigo-0002.md)
+[Artigo 2.º — Relatório de avaliação da qualidade](artigo-0002.md)
 
 [Artigo 3.º — Regras gerais para o sistema de pedidos de ajuda](artigo-0003.md)
 
@@ -34,10 +34,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3089530d-960a-11ef-a130-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2019/2035 da Comissão, de 28 de junho de 2019, que complementa o Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho no que se refere às regras aplicáveis aos estabelecimentos que detêm animais terrestres e aos centros de incubação, e à rastreabilidade de determinados animais terrestres detidos e ovos para incubação (JO L 314 de 5.12.2019, p. 115).
+> ([^1^](http://publications.europa.eu/resource/cellar/67860058-1ca6-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2019/2035 da Comissão, de 28 de junho de 2019, que complementa o Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho no que se refere às regras aplicáveis aos estabelecimentos que detêm animais terrestres e aos centros de incubação, e à rastreabilidade de determinados animais terrestres detidos e ovos para incubação (JO L 314 de 5.12.2019, p. 115).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3089530d-960a-11ef-a130-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2021/520 da Comissão, de 24 de março de 2021, que estabelece regras para a aplicação do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho no que se refere à rastreabilidade de determinados animais terrestres detidos (JO L 104 de 25.3.2021, p. 39).
+> ([^2^](http://publications.europa.eu/resource/cellar/67860058-1ca6-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2021/520 da Comissão, de 24 de março de 2021, que estabelece regras para a aplicação do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho no que se refere à rastreabilidade de determinados animais terrestres detidos (JO L 104 de 25.3.2021, p. 39).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3089530d-960a-11ef-a130-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CE) n.º 834/2007 do Conselho (JO L 150 de 14.6.2018, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/67860058-1ca6-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CE) n.º 834/2007 do Conselho (JO L 150 de 14.6.2018, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3089530d-960a-11ef-a130-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de sementes de plantas oleaginosas e de fibras (JO L 193 de 20.7.2002, p. 74).
+> ([^4^](http://publications.europa.eu/resource/cellar/67860058-1ca6-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de sementes de plantas oleaginosas e de fibras (JO L 193 de 20.7.2002, p. 74).

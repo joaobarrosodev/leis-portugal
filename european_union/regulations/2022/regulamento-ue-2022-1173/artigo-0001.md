@@ -4,9 +4,9 @@ O presente regulamento estabelece as regras de aplicação do Regulamento (UE) 2
 
 a) À forma, ao conteúdo e às modalidades de transmissão ou de disponibilização à Comissão:
 
-i) dos relatórios de avaliação da qualidade do sistema de identificação das parcelas agrícolas, do sistema de pedido geoespacial e do sistema de vigilância de superfícies,
+i) do relatório de avaliação da qualidade do sistema de identificação das parcelas agrícolas, do sistema de pedido geoespacial e do sistema de vigilância de superfícies,
 
-ii) das medidas corretivas a que se referem os artigos 68.º, 69.º e 70.º do Regulamento (UE) 2021/2116;
+ii) das medidas corretivas a que se refere o artigo 70.º-A do Regulamento (UE) 2021/2116;
 
 b) Às características básicas e às regras aplicáveis ao sistema de pedidos de ajuda, previsto no artigo 69.º do Regulamento (UE) 2021/2116, e ao sistema de vigilância de superfícies, previsto no artigo 70.º do mesmo regulamento, incluindo os parâmetros do aumento gradual do número de intervenções no quadro do sistema de vigilância de superfícies;
 
