@@ -22,7 +22,7 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 
 | Zona | Arte |
 | --- | --- |
-| A oeste e a leste da restinga Ryf Mew (baía de Puck interior e exterior, dentro e fora do sítio Natura 2000 «Zatoka Pucka Półwysep Helski» (PLH220032)) A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0076) |
+| A oeste e a leste da restinga Ryf Mew (baía de Puck interior e exterior, dentro e fora do sítio Natura 2000 «Zatoka Pucka Półwysep Helski» (PLH220032)) A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0076) |
 | — 54,606030°N | — 18,803830°E |
 | — 54,631210°N | — 18,772230°E |
 | — 54,681520°N | — 18,711720°E |
@@ -49,7 +49,7 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 | — 54,510950°N | — 18,543760°E |
 | — 54,486220°N | — 18,564530°E |
 | — 54,592910°N | — 18,808350°E |
-| No sítio Natura 2000 «Sydvästskånes utsjövatten» (SE0430187), esta proibição é aplicável de 1 de maio a 31 de outubro. A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0076) |
+| No sítio Natura 2000 «Sydvästskånes utsjövatten» (SE0430187), esta proibição é aplicável de 1 de maio a 31 de outubro. A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0076) |
 | — 55,35106°N | — 12,97893°E |
 | — 55,22202°N | — 13,53572°E |
 | — 55,01445°N | — 13,39068°E |
@@ -66,9 +66,9 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 | — 55,27558°N | — 12,80246°E |
 | — 55,26932°N | — 12,88011°E |
 | — 55,27786°N | — 12,92801°E |
-| [▼M17](http://publications.europa.eu/resource/celex/32024R3089) |  |
-| Subzona CIEM 8 | Redes de arrasto pelágico (OTM, PTM, TM) e redes de arrasto pelo fundo de parelha (PTB) [()](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0076) |
-| (^1^) As redes de semideriva classificadas no ficheiro da frota da Comissão Europeia como redes de emalhar (GNS), que são ancoradas no fundo marinho de um lado, são abrangidas pela definição de redes fixas. (^2^) Esta medida é aplicável até 31 de dezembro de 2025. |  |
+| [▼M27](http://publications.europa.eu/resource/celex/32025R2593) |  |
+| Subzona CIEM 8 | Redes de arrasto pelágico (OTM, PTM, TM) e redes de arrasto pelo fundo de parelha (PTB) [()](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0077) |
+| (^1^) As redes de semideriva classificadas no ficheiro da frota da Comissão Europeia como redes de emalhar (GNS), que são ancoradas no fundo marinho de um lado, são abrangidas pela definição de redes fixas. (^2^) Esta medida é aplicável até 31 de dezembro de 2026.; |  |
 
 1.2. O ponto 1.1 não é aplicável às operações de pesca realizadas exclusivamente para efeitos de investigação científica com autorização e sob a autoridade do Estado-Membro ou dos Estados-Membros interessados cujo objetivo seja desenvolver novas medidas técnicas destinadas a reduzir as capturas acessórias ou a morte de cetáceos.
 
@@ -104,7 +104,7 @@ Divisões CIEM 3b, 3c e 3d Redes de emalhar fundeadas ou redes de enredar com ma
 
 — 56,380°N — 17,675°E
 
-3.2. É proibida a pesca com todos os tipos de redes fixas ([^21^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0078)) nas zonas seguintes delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
+3.2. É proibida a pesca com todos os tipos de redes fixas ([^21^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0078)) nas zonas seguintes delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
 
 — 55,64194°N — 17,55060°E
 
@@ -148,7 +148,7 @@ A zona «Midsjöbank» do sul é definida como a parte sueca do «Midsjöbank» 
 
 — 55,797°N — 18,037°E
 
-3.3. [**►M21**](http://publications.europa.eu/resource/celex/32025R1719) De 1 de novembro a 31 de janeiro, é proibida a pesca com redes fixas ([^22^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0079)) nas zonas delimitadas pelas linhas de rumo, linhas de separação da ZEE da Alemanha em direção do mar ([^23^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0080)) ou linhas de delimitação das águas territoriais alemãs ([^24^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0081)) que unem sequencialmente as seguintes séries de coordenadas, medidas em conformidade com o sistema WGS84:**◄**
+3.3. [**►M21**](http://publications.europa.eu/resource/celex/32025R1719) De 1 de novembro a 31 de janeiro, é proibida a pesca com redes fixas ([^22^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0079)) nas zonas delimitadas pelas linhas de rumo, linhas de separação da ZEE da Alemanha em direção do mar ([^23^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0080)) ou linhas de delimitação das águas territoriais alemãs ([^24^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0081)) que unem sequencialmente as seguintes séries de coordenadas, medidas em conformidade com o sistema WGS84:**◄**
 
 — 55,035336°N — 14,459815°E
 
@@ -386,7 +386,7 @@ A zona geográfica delimitada:
 
 3) pela linha de delimitação externa das águas territoriais alemãs, entre os pontos 54,126151° N, 14,201431° E e 54,5° N, 14,055211° E
 
-3.4. É proibida a pesca com redes fixas [(21)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0078) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, de 1 de novembro a 30 de abril.
+3.4. É proibida a pesca com redes fixas [(21)](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0078) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, de 1 de novembro a 30 de abril.
 
 — 55,35106°N — 12,97893°E
 

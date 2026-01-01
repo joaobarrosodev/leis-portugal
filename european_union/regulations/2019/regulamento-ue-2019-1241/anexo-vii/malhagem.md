@@ -1,6 +1,6 @@
 #### Malhagem
 
-1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 70 mm ([^17^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0060)) ([^18^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0061)) ou, pelo menos, 55 mm na divisão CIEM 9a a este de 7°23′48″ de longitude oeste.
+1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 70 mm ([^17^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0060)) ([^18^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0061)) ou, pelo menos, 55 mm na divisão CIEM 9a a este de 7°23′48″ de longitude oeste.
 
 1.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 1.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para as águas ocidentais norte, desde que:
 
@@ -16,7 +16,7 @@ ii) sejam utilizadas outras modificações de seletividade que tenham sido avali
 | No mínimo, 16 mm | Toda a zona | Pesca dirigida a pequenos pelágicos que não estão abrangidos por outras partes do quadro. Pesca dirigida ao camarão (*Palaemon serratus*, *Crangron crangon*) e ao caranguejo (*Polybius henslowi*) |
 | Menos de 16 mm | Toda a zona | Pesca dirigida à galeota |
 
-2.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 70 mm ([^19^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0062)) ou, pelo menos, 55 mm na divisão CIEM 8c e subzona CIEM 9.
+2.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 70 mm ([^19^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0062)) ou, pelo menos, 55 mm na divisão CIEM 8c e subzona CIEM 9.
 
 2.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 2.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para as águas ocidentais sul, desde que sejam cumpridas as condições associadas previstas nesse quadro e que as capturas acessórias de pescada não excedam 20 % das capturas totais em peso vivo de todos os recursos biológicos marinhos desembarcados após cada saída de pesca.
 
@@ -24,6 +24,6 @@ ii) sejam utilizadas outras modificações de seletividade que tenham sido avali
 | --- | --- | --- |
 | No mínimo, 80 mm | Toda a zona exceto divisão CIEM 8c e subzona CIEM 9 | Pesca dirigida ao robalo-legítimo, ao badejo, ao pregado, à solha-das-pedras e à juliana |
 | No mínimo, 60 mm | Toda a zona | Pesca dirigida a espécies não sujeitas a limites de captura e que não estão abrangidas por outras partes do quadro |
-| No mínimo, 50 mm | Toda a zona | Pesca dirigida a pequenos pelágicos [(^1^)](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0063) que não estão abrangidos por outras partes do quadro |
+| No mínimo, 50 mm | Toda a zona | Pesca dirigida a pequenos pelágicos [(^1^)](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0063) que não estão abrangidos por outras partes do quadro |
 | No mínimo, 40 mm | Toda a zona | Pesca dirigida ao salmonete, ao camarão (*Penaeus* spp.), à zagaia-castanheta, à língua e ao bodião |
 | (^1^) Pentru sardine se poate utiliza o dimensiune a ochiului de plasă mai mică de 40 mm. |  |  |

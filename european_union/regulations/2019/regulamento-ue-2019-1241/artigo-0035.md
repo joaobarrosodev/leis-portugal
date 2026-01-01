@@ -4,7 +4,7 @@ No Regulamento (UE) 2016/1139, o artigo 8.º é alterado do seguinte modo:
 
 a) No n.º % 1, a parte introdutória passa a ter a seguinte redação:
 
-«1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 16.º do presente regulamento e do artigo 18.º do Regulamento (UE) n.º % 1380/2013, relativamente às seguintes medidas técnicas, na medida em que não se encontrem abrangidas pelo Regulamento (UE) 2019/1241 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/33dca659-bf2c-11f0-a612-01aa75ed71a1.0020.02/DOC_2#E0007)).
+«1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 16.º do presente regulamento e do artigo 18.º do Regulamento (UE) n.º % 1380/2013, relativamente às seguintes medidas técnicas, na medida em que não se encontrem abrangidas pelo Regulamento (UE) 2019/1241 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/2b99c6d4-11ef-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0007)).
 
 b) O n.º % 2 passa a ter a seguinte redação:
 
