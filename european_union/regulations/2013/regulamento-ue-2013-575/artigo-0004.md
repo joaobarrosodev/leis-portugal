@@ -8,7 +8,7 @@ Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
 a) Aceitar do público depósitos ou outros fundos reembolsáveis e conceder crédito por conta própria;
 
-b) Exercer qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0006)), caso se verifique uma das seguintes situações, não sendo a empresa um operador em mercadorias e licenças de emissão, um organismo de investimento coletivo, uma empresa de seguros ou uma empresa de investimento que tenha obtido uma dispensa de autorização como instituição de crédito nos termos do artigo 8.º-A da Diretiva 2013/36/UE:
+b) Exercer qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0006)), caso se verifique uma das seguintes situações, não sendo a empresa um operador em mercadorias e licenças de emissão, um organismo de investimento coletivo, uma empresa de seguros ou uma empresa de investimento que tenha obtido uma dispensa de autorização como instituição de crédito nos termos do artigo 8.º-A da Diretiva 2013/36/UE:
 
 i) o valor total dos ativos consolidados da empresa estabelecida na União, incluindo qualquer das suas sucursais e filiais estabelecidas num país terceiro, é igual ou superior a 30 mil milhões de EUR,
 
@@ -20,11 +20,11 @@ iii) o valor total dos ativos da empresa estabelecida na União, incluindo qualq
 
 3) "Instituição": uma instituição de crédito autorizada nos termos do artigo 8.º da Diretiva 2013/36/UE, ou uma empresa a que se refere o artigo 8.º‐A, n.º 3;
 
-5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^7^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0007));
+5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^7^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0007));
 
 6) "Empresa de resseguros": uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
-7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0008)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0009));
+7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0008)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0009));
 
 8) "Entidade do setor público: um organismo administrativo não comercial que responde perante as administrações centrais, as administrações regionais ou as autoridades locais ou as autoridades que exerçam as mesmas responsabilidades que as administrações regionais e as autoridades regionais e locais ou uma empresa não comercial detida, ou estabelecida e patrocinada, pelas administrações centrais, pelas administrações regionais ou pelas autoridades locais e que dispõe de acordos específicos de garantia e incluem organismos com autonomia administrativa que estejam sob supervisão pública;
 
@@ -34,7 +34,7 @@ iii) o valor total dos ativos da empresa estabelecida na União, incluindo qualq
 
 11) "Risco sistémico": o risco sistémico na aceção do artigo 3.º, n.º 1, ponto 10 da 2013/36/UE;
 
-13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^10^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0010));
+13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^10^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0010));
 
 14) "Patrocinador": um patrocinador na aceção do artigo 2.º, ponto 5, do Regulamento (UE) 2017/2402;
 
@@ -102,7 +102,7 @@ b) Preenche uma ou mais das condições seguintes:
 
 i) a atividade principal da empresa consiste na aquisição ou na detenção de participações, ou no exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e pontos 15, 16 e 17, da Diretiva 2013/36/UE, ou no exercício de um ou mais dos serviços ou das atividades enumerados no anexo I, secção A ou B, da Diretiva 2014/65/UE em relação aos instrumentos financeiros enumerados no anexo I, secção C, da Diretiva 2014/65/UE,
 
-ii) a empresa é uma empresa de investimento, uma companhia financeira mista, uma companhia financeira de investimento, um prestador de serviços de pagamento das categorias enunciadas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0011)), uma sociedade de gestão de ativos ou uma empresa de serviços auxiliares;
+ii) a empresa é uma empresa de investimento, uma companhia financeira mista, uma companhia financeira de investimento, um prestador de serviços de pagamento das categorias enunciadas no artigo 1.º, n.º 1, alíneas a) a d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0011)), uma sociedade de gestão de ativos ou uma empresa de serviços auxiliares;
 
 26-A) «Sociedade gestora de participações no setor puramente industrial»: uma empresa que preencha cumulativamente as seguintes condições:
 
@@ -154,11 +154,11 @@ l) Uma empresa de um país terceiro com uma atividade de negócios principal com
 
 34) "Contraparte central" ou "CCP": uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012;
 
-35) «Participação»: uma participação na aceção do artigo 2.º, ponto 2, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0012)), ou a detenção, direta ou indireta, de 20 % ou mais dos direitos de voto ou do capital de uma empresa;
+35) «Participação»: uma participação na aceção do artigo 2.º, ponto 2, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0012)), ou a detenção, direta ou indireta, de 20 % ou mais dos direitos de voto ou do capital de uma empresa;
 
 36) "Participação qualificada": uma participação direta ou indireta numa empresa que represente percentagem não inferior a 10 % do capital ou dos direitos de voto ou que permita exercer uma influência significativa na gestão dessa empresa;
 
-37) «Controlo»: a relação entre uma empresa-mãe e uma filial, tal como descrita no artigo 22.º da Diretiva 2013/34/UE ou nas normas de contabilidade a que a instituição esteja sujeita por força do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0013)), ou uma relação da mesma natureza entre qualquer pessoa singular ou coletiva e uma empresa;
+37) «Controlo»: a relação entre uma empresa-mãe e uma filial, tal como descrita no artigo 22.º da Diretiva 2013/34/UE ou nas normas de contabilidade a que a instituição esteja sujeita por força do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0013)), ou uma relação da mesma natureza entre qualquer pessoa singular ou coletiva e uma empresa;
 
 38) "Relação estreita": uma situação em que duas ou mais pessoas singulares ou coletivas se encontram ligadas de uma das seguintes formas:
 
@@ -244,7 +244,7 @@ f) O acompanhamento ou a validação não tempestivos ou ineficazes do desempenh
 
 52-D) «Risco ambiental, social e de governação» ou «risco ASG»: o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial de fatores ambientais, sociais ou de governação (ASG) nas contrapartes ou nos ativos investidos dessa instituição; os riscos ASG materializam-se através das categorias tradicionais de riscos financeiros;
 
-52-E) «Risco ambiental»: o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial de fatores ambientais nas contrapartes ou nos ativos investidos dessa instituição, incluindo fatores relacionados com a transição para os objetivos estabelecidos no artigo 9.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0014)); o risco ambiental inclui o risco físico e o risco de transição;
+52-E) «Risco ambiental»: o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial de fatores ambientais nas contrapartes ou nos ativos investidos dessa instituição, incluindo fatores relacionados com a transição para os objetivos estabelecidos no artigo 9.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0014)); o risco ambiental inclui o risco físico e o risco de transição;
 
 52-F) «Risco físico»: como parte do risco ambiental, o risco de qualquer impacto financeiro negativo numa instituição derivado do impacto atual ou potencial dos efeitos físicos de fatores ambientais nas contrapartes ou nos ativos investidos dessa instituição;
 
@@ -394,7 +394,7 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 97) "Obrigação de referência": uma obrigação utilizada para determinar o valor de liquidação em numerário de um derivado de crédito;
 
-98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^15^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0015)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
+98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^15^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0015)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
 
 99) "ECAI reconhecida": uma ECAI designada por uma instituição;
 
@@ -498,7 +498,7 @@ c) A medida da exposição total da filial, a que se refere o artigo 429.º, n.�
 
 137) "Instrumento de recapitalização interna" (*bail in*): um instrumento de recapitalização interna na aceção do artigo 2.º, n.º 1, ponto 57), da Diretiva 2014/59/UE;
 
-138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0016));
+138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0016));
 
 139) "Operação de financiamento através de valores mobiliários" ou "OFVM": uma operação de recompra, uma operação de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, ou uma operação de empréstimo com imposição de margem;
 
@@ -546,7 +546,7 @@ d) O valor total dos seus ativos em base individual ou, se aplicável, com base 
 
 148) "Instituição não cotada": uma instituição que não emitiu valores mobiliários que estejam admitidos à negociação num mercado regulamentado de qualquer Estado-Membro, na aceção do artigo 4.º, n.º 1, ponto 21), da Diretiva 2014/65/UE;
 
-149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0017));
+149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0017));
 
 150) "Operadores em mercadorias e licenças de emissão": as empresas cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento em relação a derivados de mercadorias ou contratos de derivados de mercadorias a que se refere o anexo I, secção C, pontos 5, 6, 7, 9 e 10, da Diretiva 2014/65/UE, derivados de licenças de emissão a que se refere o anexo I, secção C, ponto 4, dessa diretiva, ou licenças de emissão a que se refere o anexo I, secção C, ponto 11), da mesma diretiva;
 
@@ -558,7 +558,7 @@ a) Uma posição em risco relativamente à qual, numa base regular de pelo menos
 
 b) Uma linha de crédito a descoberto em que não tenham ocorrido levantamentos nos 12 meses anteriores;
 
-153) «Entidade do setor dos combustíveis fósseis»: uma sociedade ou empresa classificada em termos estatísticos como tendo a sua atividade económica principal no setor do carvão, do petróleo ou do gás, tal como estabelecido no anexo XXXIX, modelo 3, do Regulamento de Execução (UE) 2021/637 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0018)), e identificada por referência aos códigos da nomenclatura estatística das atividades económicas (NACE Revisão 2) enumerados no anexo I, secções B, C, D e G, do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0019)); se a atividade económica principal de uma sociedade ou empresa não estiver classificada por meio dos códigos NACE Revisão 2 estabelecidos no Regulamento (CE) n.º 1893/2006, ou de uma classificação nacional deles derivada, as instituições determinam de forma prudente se essa sociedade ou empresa tem a sua atividade principal num desses setores;
+153) «Entidade do setor dos combustíveis fósseis»: uma sociedade ou empresa classificada em termos estatísticos como tendo a sua atividade económica principal no setor do carvão, do petróleo ou do gás, tal como estabelecido no anexo XXXIX, modelo 3, do Regulamento de Execução (UE) 2021/637 da Comissão ([^18^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0018)), e identificada por referência aos códigos da nomenclatura estatística das atividades económicas (NACE Revisão 2) enumerados no anexo I, secções B, C, D e G, do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0019)); se a atividade económica principal de uma sociedade ou empresa não estiver classificada por meio dos códigos NACE Revisão 2 estabelecidos no Regulamento (CE) n.º 1893/2006, ou de uma classificação nacional deles derivada, as instituições determinam de forma prudente se essa sociedade ou empresa tem a sua atividade principal num desses setores;
 
 154) «Posições em risco sujeitas ao impacto de fatores ambientais ou sociais»: posições em risco que prejudicam a ambição da União de alcançar os seus objetivos regulamentares relacionados com fatores ASG de uma forma que possa ter um impacto financeiro negativo nas instituições da União;
 

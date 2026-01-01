@@ -18,7 +18,7 @@ iii) aos rácios de eficiência dos minerais do solo, incluindo carbono, amonía
 
 iv) à eficiência na utilização da água,
 
-v) à confirmação do impacto positivo nos indicadores referidos nas subalíneas i) a iv) da presente alínea com um logótipo de produção biológica da União Europeia referido no Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho ([^43^](http://publications.europa.eu/resource/cellar/a42ffcc9-61ad-11f0-bf4e-01aa75ed71a1.0020.03/DOC_1#E0044)).
+v) à confirmação do impacto positivo nos indicadores referidos nas subalíneas i) a iv) da presente alínea com um logótipo de produção biológica da União Europeia referido no Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho ([^43^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0044)).
 
 2. Tomando em consideração o relatório da EBA referido no n.º 1, a Comissão apresenta o relatório ao Parlamento Europeu e ao Conselho. Se for caso disso, esse relatório é acompanhado de uma proposta legislativa de alteração do presente regulamento, a fim de atenuar os seus efeitos negativos no financiamento agrícola.
 
