@@ -10,7 +10,7 @@ a) Características de apresentação das marcas;
 
 b) Características físicas do produto e seu enquadramento nos termos do artigo 101.º;
 
-c) O teor de nicotina, no caso dos recipientes utilizados para carga e recarga de cigarros eletrónicos;
+c) O teor de nicotina, no caso dos recipientes utilizados para carga e recarga de cigarros eletrónicos e das bolsas de nicotina;
 
 d) Preço de venda ao público pretendido, com a adequada fundamentação.
 
@@ -21,5 +21,7 @@ d) Preço de venda ao público pretendido, com a adequada fundamentação.
 6 - Os operadores económicos que comercializem produtos de tabaco que não se destinam a ser introduzidos no consumo no território nacional devem indicar previamente à estância aduaneira competente os preços de venda que seriam praticados se os produtos referidos se destinassem a ser introduzidos naquele território, bem como as subsequentes alterações desses preços.
 
 7 - No caso de determinada marca de tabacos deixar de ser comercializada, o operador económico deve comunicar o facto à autoridade aduaneira, indicando a data em que tal ocorreu, considerando-se que uma marca de tabaco deixou de ser comercializada se durante 12 meses seguidos não tiver sido introduzida no consumo.
+
+> Alterado pelo/a Artigo 79.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
