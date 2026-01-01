@@ -14,6 +14,18 @@ e) Secção M, classe 75000 - atividades veterinárias;
 
 f) (Revogada.)
 
+g) Secção G, classe 47610 - Comércio a retalho de livros, em estabelecimentos especializados;
+
+h) Secção R, classe 90 - Atividades de teatro, de música, de dança e outras atividades artísticas e literárias;
+
+i) Secção R, classe 9004 - Exploração de salas de espetáculos e atividades conexas;
+
+j) Secção R, classe 9101 - Atividades das bibliotecas e arquivos;
+
+k) Secção R, classe 9102 - Atividades dos museus;
+
+l) Secção R, classe 9103 - Atividades dos sítios e monumentos históricos.
+
 2 - O valor do incentivo, calculado nos termos do presente artigo, pode ser atribuído:
 
 a) À mesma igreja ou comunidade religiosa radicada em Portugal, à mesma pessoa coletiva de utilidade pública de fins de beneficência, de assistência ou humanitários ou à mesma instituição particular de solidariedade social constante da lista oficial de instituições, escolhida pelo sujeito passivo para receber a consignação de quota do IRS prevista na Lei da Liberdade Religiosa, aprovada pela Lei n.º 16/2001, de 22 de junho;
@@ -37,6 +49,8 @@ a) Secção J, classe 58130 - Edição de jornais;
 b) Secção J, classe 58140 - Edição de revistas e de outras publicações periódicas.
 
 8 - É também dedutível à coleta, concorrendo para o limite referido no n.º 1, um montante correspondente a 30 % do IVA suportado por qualquer membro do agregado familiar, que conste de faturas que titulem prestações de serviços comunicadas à Autoridade Tributária e Aduaneira nos termos das disposições indicadas no n.º 1, emitidas por entidades enquadradas no âmbito da secção P, com o CAE classe 85510 (Ensinos desportivo e recreativo) e secção R, classes 93120 (Atividades dos clubes desportivos) e 93130 (atividades de ginásio-fitness).
+
+> Alterado pelo/a Artigo 71.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 

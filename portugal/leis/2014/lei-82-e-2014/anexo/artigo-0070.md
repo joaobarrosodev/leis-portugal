@@ -1,6 +1,6 @@
 ###### Artigo 70.º — Mínimo de existência
 
-1 - O valor de referência do mínimo de existência é igual ao maior valor entre 12 180 € e 1,5 × 14 × IAS.
+1 - O valor de referência do mínimo de existência é igual ao maior valor entre 12 880 € e 1,5 × 14 × IAS.
 
 2 - No apuramento do rendimento coletável, para os titulares de rendimentos brutos predominantemente originados em trabalho dependente, em atividades previstas na tabela constante do anexo i à Portaria n.º 1011/2001, de 21 de agosto, com exceção do código 15, ou em pensões é abatido um montante por mínimo de existência, por titular, nos seguintes termos:
 
@@ -37,6 +37,8 @@ d) «Taxa 1.º escalão», a taxa normal do 1.º escalão de IRS, em percentagem
 e) «Limite do 1.º escalão», o limite do 1.º escalão de IRS, conforme definido no n.º 1 do artigo 68.º
 
 6 - A AT publicita no seu sítio na Internet, durante o primeiro trimestre do ano seguinte àquele a que respeitam os rendimentos, os valores das variáveis utilizadas para o cálculo do mínimo de existência e as fórmulas simplificadas correspondentes ao previsto nos n.os 2, 3 e 4.
+
+> Alterado pelo/a Artigo 71.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 

@@ -28,7 +28,7 @@ c) Os prémios em reconhecimento do valor e mérito de êxitos desportivos, nos 
 
 6 - O IRS não incide sobre os incrementos patrimoniais provenientes de transmissões gratuitas sujeitas ao imposto do selo, nem sobre os que se encontrem expressamente previstos em norma de delimitação negativa de incidência deste imposto.
 
-7 - O IRS não incide sobre as compensações e subsídios, referentes à atividade voluntária, postos à disposição dos bombeiros pela Autoridade Nacional de Proteção Civil, municípios e comunidades intermunicipais e pagos pelas respetivas entidades detentoras de corpos de bombeiros, no âmbito do dispositivo especial de combate a incêndios florestais e do dispositivo conjunto de proteção e socorro na Serra da Estrela, nos termos do respetivo enquadramento legal.
+7 - O IRS não incide sobre as compensações e subsídios, referentes à atividade voluntária, postos à disposição dos bombeiros pela Autoridade Nacional de Proteção Civil, municípios e comunidades intermunicipais e pagos pelas respetivas entidades detentoras de corpos de bombeiros, no âmbito do dispositivo especial de combate a incêndios florestais e do dispositivo conjunto de proteção e socorro na Serra da Estrela, nos termos do respetivo enquadramento legal, nem sobre as compensações e subsídios, referentes à atividade voluntária, postos à disposição dos bombeiros, pelas associações humanitárias de bombeiros, até ao limite máximo anual, por bombeiro, de seis vezes o indexante de apoios sociais.
 
 8 - O IRS não incide sobre o valor atribuído em resultado da liquidação, revogação ou extinção de estruturas fiduciárias a sujeitos passivos beneficiários das referidas estruturas distintos daqueles que as constituíram.
 
@@ -41,6 +41,8 @@ c) Os prémios em reconhecimento do valor e mérito de êxitos desportivos, nos 
 a) Transação da energia excedente produzida para autoconsumo a partir de fontes de energia renovável, por unidades de produção para o autoconsumo, até ao limite de 1 MW da respetiva potência instalada;
 
 b) Transação da energia produzida em unidades de pequena produção a partir de fontes de energia renovável, até ao limite de 1 MW da respetiva potência instalada.
+
+> Alterado pelo/a Artigo 71.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926), em vigor a partir de 2025-07-01
 

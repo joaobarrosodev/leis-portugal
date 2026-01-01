@@ -60,7 +60,7 @@ c) Os ganhos previstos no n.º 3) da alínea b) e na alínea j) do n.º 1 do art
 
 d) As mais-valias previstas na alínea a) do n.º 1 do artigo 10.º auferidas por entidades não residentes sem estabelecimento estável em território português, que sejam domiciliadas em país, território ou região sujeitos a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças.
 
-19 - Para efeitos da aplicação da taxa prevista no n.º 3, são equiparadas a gratificações auferidas pela prestação ou em razão da prestação de trabalho, quando não atribuídas pela entidade patronal, as compensações e subsídios, referentes à atividade voluntária, postos à disposição dos bombeiros, pelas associações humanitárias de bombeiros, até ao limite máximo anual, por bombeiro, de três vezes o indexante de apoios sociais.
+19 - (Revogado.)
 
 20 - Sempre que os contratos de arrendamento previstos nos n.os 3, 4 e 5 cessem os seus efeitos antes de decorridos os prazos de duração dos mesmos ou das suas renovações, por motivo imputável ao senhorio, ou, no caso do direito real de habitação duradoura, por acordo das partes, extingue-se o direito às reduções das taxas aí previstas, com efeitos desde o início do contrato ou renovação, devendo os titulares dos rendimentos, no ano da cessação do contrato, proceder à declaração desse facto para efeitos de regularização da diferença entre o montante do imposto que foi pago em cada ano e aquele que deveria ter sido pago com base na taxa aplicável à duração efetivamente decorrida, acrescida de juros compensatórios.
 
@@ -75,6 +75,8 @@ d) As mais-valias previstas na alínea a) do n.º 1 do artigo 10.º auferidas po
 > Nota: [Artigo 50.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) O disposto nos n.os 2 a 5 do presente artigo, aplica-se a novos contratos de arrendamento e respetivas renovações contratuais, bem como às renovações dos contratos de arrendamento em vigor verificadas a partir da data de entrada em vigor da Lei n.º 56/2023, de 6 de outubro. O disposto no n.º 2 não é aplicável aos rendimentos prediais decorrentes de contratos de arrendamento para habitação permanente com duração inferior a cinco anos que beneficiem de uma taxa de IRS inferior à nele prevista.
 
 > Nota: [Artigo 280.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que o disposto no presente artigo aplica-se aos rendimentos auferidos a partir de 1 de janeiro de 2023.
+
+> Alterado pelo/a Artigo 261.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 230.º do/a [Lei n.º 82/2023 - Diário da República n.º 250/2023, Série I de 2023-12-29](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), em vigor a partir de 2024-01-01
 

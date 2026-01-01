@@ -5,17 +5,19 @@
 | Rendimento coletável (euro) | Taxas (percentagem) |  |
 | --- | --- | --- |
 | Normal (A) | Média (B) |  |
-| Até 8 059 | 12,50 | 12,500 |
-| De mais de 8 059 até 12 160 | 16,00 | 13,680 |
-| De mais de 12 160 até 17 233 | 21,50 | 15,982 |
-| De mais de 17 233 até 22 306 | 24,40 | 17,897 |
-| De mais de 22 306 até 28 400 | 31,40 | 20,794 |
-| De mais de 28 400 até 41 629 | 34,90 | 25,277 |
-| De mais de 41 629 até 44 987 | 43,10 | 26,607 |
-| De mais de 44 987 até 83 696 | 44,60 | 34,929 |
-| Superior a 83 696 | 48,00 | − |
+| Até 8 342 | 12,50 | 12,500 |
+| De mais de 8 342 até 12 587 | 15,70 | 13,579 |
+| De mais de 12 587 até 17 838 | 21,20 | 15,823 |
+| De mais de 17 838 até 23 089 | 24,10 | 17,705 |
+| De mais de 23 089 até 29 397 | 31,10 | 20,579 |
+| De mais de 29 397 até 43 090 | 34,90 | 25,130 |
+| De mais de 43 090 até 46 566 | 43,10 | 26,472 |
+| De mais de 46 566 até 86 634 | 44,60 | 34,856 |
+| Superior a 86 634 | 48,00 | − |
 
 2 - O quantitativo do rendimento coletável, quando superior a 8059 €, é dividido em duas partes, nos seguintes termos: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna B correspondente a esse escalão; outra, igual ao excedente, a que se aplica a taxa da coluna A respeitante ao escalão imediatamente superior.
+
+> Alterado pelo/a Artigo 71.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 55-A/2025 - Diário da República n.º 139/2025, Suplemento, Série I de 2025-07-22](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2025-925904929), em vigor a partir de 2025-07-23
 

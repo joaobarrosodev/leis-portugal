@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-03-07 | Decreto-Lei n.º 13/2025 |
 | 2025-03-29 | Decreto-Lei n.º 35/2025 |
 | 2025-07-23 | Lei n.º 55-A/2025 |
+| 2026-01-01 | Lei n.º 73-A/2025 |
