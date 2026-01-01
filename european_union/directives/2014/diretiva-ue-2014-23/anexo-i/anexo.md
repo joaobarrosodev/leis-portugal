@@ -1,6 +1,6 @@
 ## ANEXO I
 
-| NACE Rev. 1 [(^2^)](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0022) | Código CPV |  |  |  |  |
+| NACE Rev. 1 [(^2^)](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#E0022) | Código CPV |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | SECÇÃO F | CONSTRUÇÃO |  |  |  |  |
 | Divisão | Grupo | Classe | Objeto | Notas |  |

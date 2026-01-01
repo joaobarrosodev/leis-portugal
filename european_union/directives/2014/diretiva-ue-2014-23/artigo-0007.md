@@ -14,7 +14,7 @@ c) Entidades distintas das referidas nas alíneas a) e b), do presente número, 
 
 As entidades às quais foram concedidos direitos especiais ou exclusivos, mediante um procedimento em que foi assegurada uma publicidade adequada e em que a concessão desses direitos foi baseada em critérios objetivos, não constituem «autoridades adjudicantes» na aceção do n.º 1, alínea c). Esses procedimentos incluem:
 
-a) Os procedimentos de adjudicação com abertura prévia de concurso nos termos da Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0002)) e da Diretiva 2014/25/UE, da Diretiva 2009/81/CE ou da presente diretiva;
+a) Os procedimentos de adjudicação com abertura prévia de concurso nos termos da Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#E0002)) e da Diretiva 2014/25/UE, da Diretiva 2009/81/CE ou da presente diretiva;
 
 b) Os procedimentos nos termos de outros atos jurídicos da União, enumerados no Anexo III, que garantam a transparência prévia adequada na concessão de autorizações com base em critérios objetivos.
 

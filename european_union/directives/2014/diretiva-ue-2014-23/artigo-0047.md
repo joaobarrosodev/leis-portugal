@@ -4,11 +4,11 @@ A Diretiva 92/13/CEE é alterada do seguinte modo:
 
 1) No artigo 1.º, o n.º 1 passa a ter a seguinte redação:
 
-«1. A presente diretiva é aplicável aos contratos a que se refere a Diretiva 2014/25/UE do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0018)), salvo os contratos excluídos nos termos dos artigos 18.º a 24.º, dos artigos 27.º a 30.º, dos artigos 34.º ou 55.º dessa diretiva.
+«1. A presente diretiva é aplicável aos contratos a que se refere a Diretiva 2014/25/UE do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#E0018)), salvo os contratos excluídos nos termos dos artigos 18.º a 24.º, dos artigos 27.º a 30.º, dos artigos 34.º ou 55.º dessa diretiva.
 
 Os contratos na aceção da presente diretiva incluem os contratos de fornecimentos, de obras e de serviços, as concessões de obras e de serviços, os acordos-quadro e os sistemas de aquisição dinâmicos.
 
-A presente diretiva aplica-se ainda às concessões adjudicadas por entidades adjudicantes, referidas na Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#E0019)) salvo se esses contratos se encontrarem excluídos nos termos dos artigos 10.º, 12.º, 13.º, 14.º, 16.º, 17.º e 25.º dessa diretiva.
+A presente diretiva aplica-se ainda às concessões adjudicadas por entidades adjudicantes, referidas na Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#E0019)) salvo se esses contratos se encontrarem excluídos nos termos dos artigos 10.º, 12.º, 13.º, 14.º, 16.º, 17.º e 25.º dessa diretiva.
 
 Os Estados-Membros adotam as medidas necessárias para assegurar que, no que se refere aos contratos abrangidos pelo âmbito de aplicação da Diretiva 2014/25/UE ou da Diretiva 2014/23/UE, as decisões das entidades adjudicantes possam ser objeto de recursos eficazes, e, sobretudo, tão céleres quanto possível, nos termos dos artigos 2.º a 2.º-F da presente diretiva, com fundamento na violação, por tais decisões, do direito da União em matéria de contratos ou das normas nacionais de transposição desse direito.
 

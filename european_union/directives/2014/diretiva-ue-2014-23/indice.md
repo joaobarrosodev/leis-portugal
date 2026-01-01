@@ -212,42 +212,42 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) (JO L 154 de 21.6.2003, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) (JO L 154 de 21.6.2003, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, sobre contratos públicos e que revoga a Diretiva 2004/18/CE (ver página 65 do presente Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0002)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, sobre contratos públicos e que revoga a Diretiva 2004/18/CE (ver página 65 do presente Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativo a regras comuns de exploração dos serviços aéreos na Comunidade (JO L 293 de 31.10.2008, p. 3).
+> ([^3^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativo a regras comuns de exploração dos serviços aéreos na Comunidade (JO L 293 de 31.10.2008, p. 3).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva Serviços de Comunicação Social Audiovisual) (JO L 95 de 15.4.2010, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0004)) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva Serviços de Comunicação Social Audiovisual) (JO L 95 de 15.4.2010, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 77/249/CEE do Conselho, de 22 de março de 1977, que facilita o exercício efetivo da livre prestação de serviços (JO L 78 de 26.3.1977, p. 17).
+> ([^5^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0005)) Diretiva 77/249/CEE do Conselho, de 22 de março de 1977, que facilita o exercício efetivo da livre prestação de serviços (JO L 78 de 26.3.1977, p. 17).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0006)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
+> ([^7^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0007)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, relativo ao Vocabulário Comum para os Contratos Públicos (CPV) (JO L 340 de 16.12.2002, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0008)) Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, relativo ao Vocabulário Comum para os Contratos Públicos (CPV) (JO L 340 de 16.12.2002, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008, relativa à luta contra a criminalidade organizada (JO L 300 de 11.11.2008, p. 42).
+> ([^9^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0009)) Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008, relativa à luta contra a criminalidade organizada (JO L 300 de 11.11.2008, p. 42).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO C 195 de 25.6.1997, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0010)) JO C 195 de 25.6.1997, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Decisão-Quadro 2003/568/JAI do Conselho, de 22 de julho de 2003, relativa ao combate à corrupção no setor privado (JO L 192 de 31.7.2003, p. 54).
+> ([^11^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0011)) Decisão-Quadro 2003/568/JAI do Conselho, de 22 de julho de 2003, relativa ao combate à corrupção no setor privado (JO L 192 de 31.7.2003, p. 54).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO C 316 de 27.11.1995, p. 48.
+> ([^12^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0012)) JO C 316 de 27.11.1995, p. 48.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Decisão-Quadro 2002/475/JAI do Conselho, de 13 de junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
+> ([^13^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0013)) Decisão-Quadro 2002/475/JAI do Conselho, de 13 de junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
+> ([^14^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0014)) Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Diretiva 2011/36/UE do Parlamento Europeu e do Conselho, de 5 de abril de 2011, relativa à prevenção e luta contra o tráfico de seres humanos e à proteção das vítimas. e que substitui a Decisão-Quadro 2002/629/JAI do Conselho (JO L 101 de 15.4.2011, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0015)) Diretiva 2011/36/UE do Parlamento Europeu e do Conselho, de 5 de abril de 2011, relativa à prevenção e luta contra o tráfico de seres humanos e à proteção das vítimas. e que substitui a Decisão-Quadro 2002/629/JAI do Conselho (JO L 101 de 15.4.2011, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos (JO L 94 de 28.3.2014, p. 65).
+> ([^*1^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0016)) Diretiva 2014/24/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos (JO L 94 de 28.3.2014, p. 65).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Diretiva 2014/23/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à adjudicação de contratos de concessão (JO L 94 de 28.3.2014, p. 1).».
+> ([^*2^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0017)) Diretiva 2014/23/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à adjudicação de contratos de concessão (JO L 94 de 28.3.2014, p. 1).».
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à coordenação dos processos de adjudicação de contratos nos setores da água, da energia, dos transportes e dos serviços postais (JO L 94 de 28.3.2014, p. 243).
+> ([^*3^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0018)) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à coordenação dos processos de adjudicação de contratos nos setores da água, da energia, dos transportes e dos serviços postais (JO L 94 de 28.3.2014, p. 243).
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Diretiva 2014/23/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à adjudicação de contratos de concessão (JO L 94 de 28.3.2014, p. 1).».
+> ([^*4^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0019)) Diretiva 2014/23/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à adjudicação de contratos de concessão (JO L 94 de 28.3.2014, p. 1).».
 
-> ([^16^](http://publications.europa.eu/resource/cellar/78f2726d-9912-11ee-b164-01aa75ed71a1.0019.02/DOC_1#src.E0020)) Decisão 71/306/CEE do Conselho, de 26 de julho de 1971, que institui um Comité Consultivo para os Contratos de Empreitada de Obras Públicas (JO L 185 de 16.8.1971, p. 15).
+> ([^16^](http://publications.europa.eu/resource/cellar/8d01d3a7-06cf-11f1-825d-01aa75ed71a1.0003.02/DOC_1#src.E0020)) Decisão 71/306/CEE do Conselho, de 26 de julho de 1971, que institui um Comité Consultivo para os Contratos de Empreitada de Obras Públicas (JO L 185 de 16.8.1971, p. 15).
