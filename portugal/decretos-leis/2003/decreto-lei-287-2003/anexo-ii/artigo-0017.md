@@ -6,13 +6,13 @@ a) Aquisição de prédio urbano ou de fração autónoma de prédio urbano dest
 | Valor sobre que incide o IMT (euros) | Taxas percentuais |  |
 | --- | --- | --- |
 | Marginal | Média (*) |  |
-| Até 104 261 | [...] | [...] |
-| De mais de 104 261 e até 142 618 | [...] | [...] |
-| De mais de 142 618 e até 194 458 | [...] | [...] |
-| De mais de 194 458 e até 324 058 | [...] | [...] |
-| De mais de 324 058 e até 648 022 | [...] | [...] |
-| De mais de 648 022 e até 1 128 287 | [...] |  |
-| Superior a 1 128 287 | [...] |  |
+| Até 106 346 | 0 | 0 |
+| De mais de 106 346 e até 145 470 | 2 | 0,5379 |
+| De mais de 145 470 e até 198 347 | 5 | 1,7274 |
+| De mais de 198 347 e até 330 539 | 7 | 3,8361 |
+| De mais de 330 539 e até 660 982 | 8 | − |
+| De mais de 660 982 e até 1 150 853 | 6 (taxa única) |  |
+| Superior a 1 150 853 | 7,5 (taxa única) |  |
 
 (*) No limite superior do escalão.
 
@@ -21,10 +21,10 @@ b) Aquisição de prédio urbano ou de fração autónoma de prédio urbano dest
 | Valor sobre que incide o IMT<br>(em euros) | Taxas percentuais |  |
 | --- | --- | --- |
 | Marginal | Média (*) |  |
-| Até 324 058 | 0 | 0 |
-| De mais de 324 058 e até 648 022 | 8 | − |
-| De mais de 648 022 e até 1 128 287 | 6 (taxa única) |  |
-| Superior a 1 128 287 | 7,5 (taxa única) |  |
+| Até 330 539 | 0 | 0 |
+| De mais de 330 539 e até 660 982 | 8 | − |
+| De mais de 660 982 e até 1 150 853 | 6 (taxa única) |  |
+| Superior a 1 150 853 | 7,5 (taxa única) |  |
 
 (*) No limite superior do escalão.
 c) Aquisição de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação, não abrangida pelas alíneas anteriores:
@@ -33,18 +33,17 @@ c) Aquisição de prédio urbano ou de fração autónoma de prédio urbano dest
 | --- | --- | --- |
 | Marginal | Média (*) |  |
 |  |  |  |
-| Até 104 261 | 1 | 1 |
-| De mais de 104 261 e até 142 618 | 2 | 1,268 9 |
-| De mais de 142 618 e até 194 458 | 5 | 2,263 6 |
-| De mais de 194 458 e até 324 058 | 7 | 4, 157 8 |
-| De mais de 324 058 e até 621 501 | 8 | - |
-| De mais de 621 501 e até 1 128 287 | 6 (taxa única) |  |
-| Superior a 1 128 287 | 7,5 (taxa única) |  |
+| Até 106 346 | 1 | 1 |
+| De mais de106 346e até 145 470 | 2 | 1,268 9 |
+| De mais de 145 470e até198 347 | 5 | 2,263 6 |
+| De mais de 198 347 e até 330 539 | 7 | 4, 157 8 |
+| De mais de 330 539 e até 633 931 | 8 | - |
+| De mais de 633 931 e até 1 150 853 | 6 (taxa única) |  |
+| Superior a 1 150 853 | 7,5 (taxa única) |  |
 
 (*) No limite superior do escalão.
 
 d) Aquisição de prédios rústicos - 5%;
-(ver tabela no documento original)
 e) Aquisição de outros prédios urbanos e outras aquisições onerosas - 6,5%.
 2 - À aquisição onerosa de figuras parcelares do direito de propriedade aplica-se a taxa referida no número anterior correspondente à natureza dos bens sobre que incide o direito adquirido, sendo aplicável a taxa referida na alínea a) ou b) do número anterior apenas quando estejam em causa a transmissão do usufruto, uso e habitação, direito de superfície ou direito real de habitação duradoura, que incidam sobre prédio urbano ou fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente.
 3 - Relativamente às aquisições a que se referem as alíneas a), b) e c) do n.º 1, quando o valor sobre o qual incide o imposto for superior ao limite do 1.º escalão, é dividido em duas partes, sendo uma igual ao limite do maior dos escalões que nela couber, à qual se aplica a taxa média correspondente a este escalão, e outra, igual ao excedente, a que se aplica a taxa marginal respeitante ao escalão imediatamente superior.
@@ -60,6 +59,8 @@ b) Se no ato não se transmitir a totalidade do prédio ou se se transmitirem fi
 9 - Para efeitos do disposto nas alíneas a), b) e c) do n.º 1, nas permutas de imóveis é aplicável, com as devidas adaptações, o disposto na alínea b) do n.º 6.
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 48-A/2024 - Diário da República n.º 143/2024, Suplemento, Série I de 2024-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2024-873616105) Os municípios são objeto de compensação pelas receitas cessantes apuradas pela diferença entre a aplicação das taxas previstas na alínea a) do n.º 1 do presente artigo e a aplicação da isenção e da redução de taxas previstas no n.º 2 do artigo 9.º e na alínea b) do n.º 1 do presente artigo, todos do presente diploma, na redação dada pelo Decreto-Lei n.º 48-A/2024. A compensação será feita nos termos dos n.ºs 2 e 3 do artigo 4.º do Decreto-Lei n.º 48-A/2024.
+
+> Alterado pelo/a Artigo 83.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 100.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
