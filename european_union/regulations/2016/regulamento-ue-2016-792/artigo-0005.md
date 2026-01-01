@@ -2,7 +2,7 @@
 
 1. As informações de base recolhidas pelos Estados-Membros para os índices harmonizados e respetivos subíndices devem ser representativas para cada Estado-Membro.
 
-2. As informações devem ser obtidas a partir das unidades estatísticas, tal como estão definidas no Regulamento (CEE) n.º 696/93 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e1bbaf4f-ddb4-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0002)) ou de outras fontes, desde que estejam satisfeitos os requisitos harmonizados de comparabilidade referidos no artigo 4.º do presente regulamento.
+2. As informações devem ser obtidas a partir das unidades estatísticas, tal como estão definidas no Regulamento (CEE) n.º 696/93 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/cb3d6f04-1741-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0002)) ou de outras fontes, desde que estejam satisfeitos os requisitos harmonizados de comparabilidade referidos no artigo 4.º do presente regulamento.
 
 3. As unidades estatísticas que comunicam informações sobre os produtos que constituem a despesa monetária de consumo final das famílias cooperam na recolha e na comunicação das informações contextuais consoante as necessidades. As unidades estatísticas transmitem informações de base exatas e completas aos organismos nacionais responsáveis pela compilação dos índices harmonizados.
 

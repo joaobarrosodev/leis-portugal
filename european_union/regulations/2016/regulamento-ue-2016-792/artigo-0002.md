@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-1) «Produtos», bens e serviços na aceção do anexo A, ponto 3.01 do Regulamento (UE) n.º 549/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e1bbaf4f-ddb4-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0001)) (a seguir designado por «SEC 2010»);
+1) «Produtos», bens e serviços na aceção do anexo A, ponto 3.01 do Regulamento (UE) n.º 549/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cb3d6f04-1741-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0001)) (a seguir designado por «SEC 2010»);
 
 2) «Preços no consumidor», os preços de aquisição pagos pelas famílias para adquirir produtos individuais no âmbito de operações monetárias;
 
