@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-06-06 | leis-portugal (ato por identificar) |
 | 2018-06-15 | Lei n.º 25/2018 |
+| 2026-01-01 | Lei n.º 73-A/2025 |
