@@ -58,6 +58,8 @@
 
 [Artigo 18.º — Condições de atribuição do apoio](artigo-0018.md)
 
+[Artigo 18.º-A — Regeneração produtiva dos arrozais](artigo-0018-a.md)
+
 #### Secção III — Pagamento ao tomate para indústria
 
 [Artigo 19.º — Objetivo](artigo-0019.md)
@@ -116,6 +118,8 @@
 
 [Artigo 38.º — Contributo para o desempenho do PEPAC Portugal](artigo-0038.md)
 
+[Artigo 38.º-A — Gestão financeira](artigo-0038-a.md)
+
 [Artigo 39.º — Disposição transitória](artigo-0039.md)
 
 [Artigo 40.º — Entrada em vigor e produção de efeitos](artigo-0040.md)
@@ -126,11 +130,19 @@
 
 [Anexo II — Processo de aprovação, obrigações e situações de exclusão dos primeiros transformadores de tomate para indústria](anexo-ii/anexo.md)
 
+[Parte A — Processo de aprovação dos primeiros transformadores de tomate para indústria](anexo-ii/parte-a.md)
+
+[Parte B — Termos do contrato de transformação](anexo-ii/parte-b.md)
+
 [Parte C — Obrigações dos primeiros transformadores de tomate para indústria](anexo-ii/parte-c.md)
 
 [Parte D — Situações de exclusão dos primeiros transformadores de tomate para indústria](anexo-ii/parte-d.md)
 
 [Anexo III — Termos do contrato e obrigações das OP para o pagamento aos cereais praganosos e pagamento ao milho grão](anexo-iii/anexo.md)
+
+[Parte A — Termos do contrato para agricultores não membros da OP](anexo-iii/parte-a.md)
+
+[Parte B — Obrigações das OP](anexo-iii/parte-b.md)
 
 [Parte C — Situações de exclusão das Organizações de Produtores](anexo-iii/parte-c.md)
 
@@ -145,3 +157,5 @@
 [Anexo VIII — (a que se refere o artigo 35.º)](anexo-viii/anexo.md)
 
 [Anexo IX — (a que se refere o artigo 33.º)](anexo-ix/anexo.md)
+
+[Anexo X — Montantes unitários indicativos, médios, mínimo e máximo](anexo-x/anexo.md)
