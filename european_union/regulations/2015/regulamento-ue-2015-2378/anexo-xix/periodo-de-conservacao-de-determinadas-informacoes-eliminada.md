@@ -1,0 +1,3 @@
+### Período de conservação de determinadas informações eliminadas ou excluídas do registo de operadores de criptoativos referido no artigo 2.º-G, n.º 4
+
+Se o registo de um operador de criptoativos que é um prestador de serviços de criptoativos reportante, na aceção do anexo VI, secção IV, ponto B, n.º 3, da Diretiva 2011/16/UE, for revogado em conformidade com o anexo VI, secção V, ponto F, n.º 7, da Diretiva 2011/16/UE, o Estado-Membro de registo único deve eliminar o operador de criptoativos do registo de operadores de criptoativos. O registo de operadores de criptoativos não pode conservar as informações eliminadas por um período superior a 12 meses a contar da data de eliminação.

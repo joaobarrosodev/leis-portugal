@@ -16,4 +16,6 @@ Os dados estatísticos necessários para a troca automática de informações ob
 
 — No caso de mensagens relativas ao estatuto: estatísticas sobre mensagens relativas ao estatuto, erros nestas mensagens,
 
-— No caso de mensagens não contendo nenhum dado: estatísticas sobre as mensagens que não contêm nenhum dado.
+— No caso de mensagens não contendo nenhum dado: estatísticas sobre as mensagens que não contêm nenhum dado,
+
+— No caso de dividendos sem custódia: estatísticas sobre a mensagem e o beneficiário, a mensagem e o pagador, o beneficiário e relação, o pagador e a relação, o beneficiário e o rendimento.

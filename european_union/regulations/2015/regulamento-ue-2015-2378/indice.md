@@ -18,6 +18,8 @@
 
 [Artigo 2.º-F — Formulários normalizados para a comunicação de informações ao registo central sobre operadores de plataformas excluídos e operadores de plataformas estrangeiros, formato do número de identificação individual dos operadores de plataforma estrangeiros e período de conservação das informações eliminadas do registo central](artigo-0002-f.md)
 
+[Artigo 2.º-G — Formulários normalizados, incluindo o regime linguístico, para a comunicação de informações sobre os operadores de criptoativos e o período de conservação das informações suprimidas do registo de operadores de criptoativos](artigo-0002-g.md)
+
 [Artigo 3.º — Modalidades práticas relativas à utilização da rede CCN](artigo-0003.md)
 
 [Artigo 4.º — Revogação](artigo-0004.md)
@@ -96,22 +98,44 @@
 
 [Formato eletrónico a utilizar para a troca automática de informações obrigatória nos termos do artigo 8.º-AE, n.º 5](anexo-xvii/formato-eletronico-a-utilizar-para-a-troca-automatica-de-inf.md)
 
+## ANEXO XVIII
+
+[Formato informatizado referido no artigo 2.º, n.º 5](anexo-xviii/formato-informatizado-referido-no-artigo-2-o-n-o-5.md)
+
+[CARF XML](anexo-xviii/carf-xml.md)
+
+[ISO CARF TYPES](anexo-xviii/iso-carf-types.md)
+
+[OECD CARF TYPES](anexo-xviii/oecd-carf-types.md)
+
+## ANEXO XIX
+
+[Formulário a que se refere o artigo 2.º-G, n.^os^ 1 e 2](anexo-xix/formulario-a-que-se-refere-o-artigo-2-o-g-n-os-1-e-2.md)
+
+[O formato do número de identificação individual a que se refere o artigo 2.º-G, n.º 3](anexo-xix/o-formato-do-numero-de-identificacao-individual-a-que-se-ref.md)
+
+[Período de conservação de determinadas informações eliminadas ou excluídas do registo de operadores de criptoativos referido no artigo 2.º-G, n.º 4](anexo-xix/periodo-de-conservacao-de-determinadas-informacoes-eliminada.md)
+
+[Alteração do Estado-Membro de registo único no registo de operadores de criptoativos a que se refere o artigo 2.º-G, n.º 5](anexo-xix/alteracao-do-estado-membro-de-registo-unico-no-registo-de-op.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.° 45/2001 e a Decisão n.° 1247/2002/CE (JO L 295 de 21.11.2018, p. 39)
+> ([^2^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.° 45/2001 e a Decisão n.° 1247/2002/CE (JO L 295 de 21.11.2018, p. 39)
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
+> ([^3^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
+> ([^4^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
+> ([^5^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
+> ([^6^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Contudo, apenas os campos efetivamente preenchidos num caso concreto devem constar do respetivo formulário.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Contudo, apenas terão de constar do formato eletrónico utilizado num determinado caso as classes de elementos efetivamente disponíveis e aplicáveis no caso em questão.
+> ([^7^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Contudo, apenas terão de constar do formato eletrónico utilizado num determinado caso as classes de elementos efetivamente disponíveis e aplicáveis no caso em questão.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Contudo, apenas os elementos e atributos efetivamente aplicáveis a um determinado caso após a execução das regras em matéria de comunicação e de diligência devida previstas nos anexos I e II da Diretiva 2011/16/UE terão de constar do formato eletrónico utilizado nesse caso.
+> ([^8^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Contudo, apenas os elementos e atributos efetivamente aplicáveis a um determinado caso após a execução das regras em matéria de comunicação e de diligência devida previstas nos anexos I e II da Diretiva 2011/16/UE terão de constar do formato eletrónico utilizado nesse caso.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5883b273-779a-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Contudo, apenas os elementos e atributos efetivamente aplicáveis a um determinado caso após a execução das regras em matéria diligência devida e comunicação previstas no anexo V, secções II e III, da Diretiva 2011/16/UE do Conselho, com a redação que lhe foi dada pela Diretiva (UE) 2021/514 do Conselho, devem constar do formato eletrónico utilizado nesse caso.
+> ([^9^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Contudo, apenas os elementos e atributos efetivamente aplicáveis a um determinado caso após a execução das regras em matéria diligência devida e comunicação previstas no anexo V, secções II e III, da Diretiva 2011/16/UE do Conselho, com a redação que lhe foi dada pela Diretiva (UE) 2021/514 do Conselho, devem constar do formato eletrónico utilizado nesse caso.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/f439d547-fb7d-11f0-8da5-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Contudo, apenas os elementos e atributos efetivamente aplicáveis a um determinado caso após a execução das regras em matéria de diligência devida e comunicação previstas no anexo VI, secções II e III, da Diretiva 2011/16/UE devem constar do formato eletrónico utilizado nesse caso.

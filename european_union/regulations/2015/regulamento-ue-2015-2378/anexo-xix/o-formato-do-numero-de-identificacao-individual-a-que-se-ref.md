@@ -1,0 +1,3 @@
+### O formato do número de identificação individual a que se refere o artigo 2.º-G, n.º 3
+
+O número de identificação individual consiste num formato de 10 dígitos, com a estrutura CCXXXXXXXX, em que «CC» representa o código ISO do país do Estado-Membro onde o número de identificação é emitido e «XXXXXXXX» é uma sequência única de carateres alfanuméricos, gerada e atribuída ao operador de criptoativos pelo Estado-Membro ou pelo registo de operadores de criptoativos. Quando o número de identificação individual não é atribuído pelo Estado-Membro, a atribuição é feita pelo registo de operadores de criptoativos.
