@@ -110,7 +110,7 @@
 
 [Artigo 29.º — Pareceres científicos](artigo-0029.md)
 
-[Artigo 30.º — Pareceres científicos divergentes](artigo-0030.md)
+[Artigo 30.º](artigo-0030.md)
 
 [Artigo 31.º — Assistência científica e técnica](artigo-0031.md)
 
@@ -250,34 +250,36 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO 22 de 9.12.1965, p. 369. Directiva com a última redacção que lhe foi dada pela Directiva 93/39/CEE (JO L 214 de 24.8.1993, p. 22).
+> ([^1^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO 22 de 9.12.1965, p. 369. Directiva com a última redacção que lhe foi dada pela Directiva 93/39/CEE (JO L 214 de 24.8.1993, p. 22).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 297 de 13.10.1992, p. 8.
+> ([^2^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 297 de 13.10.1992, p. 8.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 262 de 27.9.1976, p. 169. Directiva com a última redacção que lhe foi dada pela Directiva 2000/41/CE da Comissão (JO L 145 de 20.6.2000, p. 25).
+> ([^3^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 262 de 27.9.1976, p. 169. Directiva com a última redacção que lhe foi dada pela Directiva 2000/41/CE da Comissão (JO L 145 de 20.6.2000, p. 25).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 359 de 8.12.1989, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 92/41/CEE (JO L 158 de 11.6.1992, p. 30).
+> ([^4^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 359 de 8.12.1989, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 92/41/CEE (JO L 158 de 11.6.1992, p. 30).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos, que altera a Diretiva 2001/83/CE, o Regulamento (CE) n.º 178/2002 e o Regulamento (CE) n.º 1223/2009 e que revoga as Diretivas 90/385/CEE e 93/42/CEE do Conselho (JO L 117 de 5.5.2017, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos, que altera a Diretiva 2001/83/CE, o Regulamento (CE) n.º 178/2002 e o Regulamento (CE) n.º 1223/2009 e que revoga as Diretivas 90/385/CEE e 93/42/CEE do Conselho (JO L 117 de 5.5.2017, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 210 de 7.8.1985, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 1999/34/CE do Parlamento Europeu e do Conselho (JO L 141 de 4.6.1999, p. 20).
+> ([^6^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 210 de 7.8.1985, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 1999/34/CE do Parlamento Europeu e do Conselho (JO L 141 de 4.6.1999, p. 20).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 357 de 31.12.2002, p. 72 (rectificação no JO L 2 de 7.1.2003, p. 39).
+> ([^7^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 357 de 31.12.2002, p. 72 (rectificação no JO L 2 de 7.1.2003, p. 39).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1, ELI: [http://data.europa.eu/eli/reg/2008/1272/oj](http://data.europa.eu/eli/reg/2008/1272/oj)).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
+> ([^9^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
+> ([^10^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, a participação do público no processo de tomada de decisão e o acesso à justiça em matéria de ambiente aos interesses comunitários instituições e organismos (JO L 264 de 25.9.2006, p. 13).
+> ([^11^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
+> ([^12^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, a participação do público no processo de tomada de decisão e o acesso à justiça em matéria de ambiente aos interesses comunitários instituições e organismos (JO L 264 de 25.9.2006, p. 13).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0013)) JO L 123 de 12.5.2016, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^14^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0014)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0015)) JO L 147 de 9.6.1975, p. 13. Directiva alterada pela Directiva 2001/83/CE do Parlamento Europeu e do Conselho (JO L 311 de 28.11.2001, p. 67).
+> ([^15^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#src.E0016)) JO L 317 de 6.11.1981, p. 1. Directiva alterada pela Directiva 2001/82/CE do Parlamento Europeu e do Conselho (JO L 311 de 28.11.2001, p. 1).
+> ([^16^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0016)) JO L 147 de 9.6.1975, p. 13. Directiva alterada pela Directiva 2001/83/CE do Parlamento Europeu e do Conselho (JO L 311 de 28.11.2001, p. 67).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0017)) JO L 317 de 6.11.1981, p. 1. Directiva alterada pela Directiva 2001/82/CE do Parlamento Europeu e do Conselho (JO L 311 de 28.11.2001, p. 1).

@@ -12,14 +12,14 @@ b) animais vivos, a menos que sejam preparados para colocação no mercado para 
 
 c) plantas, antes da colheita;
 
-d) medicamentos, na acepção das Directivas 65/65/CEE ([^1^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0001)) e 92/73/CEE ([^2^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0002)) do Conselho;
+d) medicamentos, na acepção das Directivas 65/65/CEE ([^1^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0001)) e 92/73/CEE ([^2^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0002)) do Conselho;
 
-e) produtos cosméticos, na acepção da Directiva 76/768/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0003));
+e) produtos cosméticos, na acepção da Directiva 76/768/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0003));
 
-f) tabaco e produtos do tabaco, na acepção da Directiva 89/622/CEE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0004));
+f) tabaco e produtos do tabaco, na acepção da Directiva 89/622/CEE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 g) estupefacientes ou substâncias psicotrópicas, na acepção da Convenção das Nações Unidas sobre Estupefacientes, de 1961, e da Convenção das Nações Unidas sobre Substâncias Psicotrópicas, de 1971;
 
 h) resíduos e contaminantes;
 
-i) Dispositivos médicos na aceção do Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/a2c18673-32f6-11ef-b441-01aa75ed71a1.0020.02/DOC_1#E0005)).
+i) Dispositivos médicos na aceção do Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/0ac7c9d6-0c92-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0005)).
