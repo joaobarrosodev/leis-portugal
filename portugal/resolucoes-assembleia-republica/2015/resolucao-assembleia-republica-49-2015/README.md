@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-05-08 | Resolução da Assembleia da República n.º 49/2015 |
 | 2019-04-06 | Declaração de Retificação n.º 25/2019 e mais 1 ato |
+| 2026-01-01 | Resolução da Assembleia da República n.º 205/2025 |

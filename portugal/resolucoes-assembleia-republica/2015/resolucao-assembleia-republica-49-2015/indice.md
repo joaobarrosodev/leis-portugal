@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Regulamento da Gestão do Desempenho na Assembleia da República
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Âmbito de aplicação](artigo-0001.md)

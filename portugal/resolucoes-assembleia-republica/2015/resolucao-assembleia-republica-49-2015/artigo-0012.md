@@ -4,9 +4,9 @@
 
 2 - Compete ao CCA:
 
-a) Garantir a seletividade da GEDAR através da fixação anual de critérios prévios à avaliação;
+a) Garantir a seletividade da GEDAR através da fixação anual de critérios prévios à avaliação e verificar do seu cumprimento;
 
-b) Emitir parecer favorável relativamente às avaliações iguais ou superiores a 9 valores ou iguais ou inferiores a 4,5 valores e quanto às avaliações de Inadequado atribuídas aos dirigentes;
+b) Tomar conhecimento das avaliações iguais ou superiores a 9 valores ou iguais ou inferiores a 4,5 valores e quanto às avaliações de Inadequado atribuídas aos dirigentes;
 
 c) Determinar os avaliados que reúnem condições para a avaliação extraordinária, designando, para tal, os respetivos avaliadores;
 
@@ -15,5 +15,7 @@ d) Aprovar ou propor, consoante o caso, medidas de reconhecimento e compensaçã
 e) Designar novo avaliador no caso de não homologação da avaliação pelo Secretário-Geral.
 
 3 - As deliberações que devam ser adotadas no âmbito do número anterior e que envolvam a apreciação de comportamentos ou de qualidades pessoais são tomadas por escrutínio secreto, devendo a respetiva fundamentação, quando exigida, ser produzida pelo Secretário-Geral em função da discussão anteriormente verificada.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 205/2025 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/205-2025-992627239), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 52/2019 - Diário da República n.º 68/2019, Série I de 2019-04-05](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2019-122031278), em vigor a partir de 2019-04-06
