@@ -1,8 +1,20 @@
-### D. Conta sujeita a comunicação
+#### D. Conta sujeita a comunicação
 
 1. Entende-se por «Conta sujeita a comunicação» uma Conta financeira mantida por uma Instituição financeira reportante de um Estado-Membro e detida por uma ou mais Pessoas sujeitas a comunicação ou por uma ENF passiva com uma ou mais pessoas que exercem o controlo que são Pessoas sujeitas a comunicação, desde que tenha sido identificada como tal de acordo com os procedimentos de diligência devida indicados nas Secções II a VII.
 
-2. Entende-se por «Pessoa sujeita a comunicação» uma Pessoa de um Estado-Membro que não seja: i) uma sociedade de capitais cujos títulos são regularmente negociados num ou em vários mercados regulamentados de valores mobiliários, ii) qualquer sociedade que seja uma Entidade relacionada de uma sociedade tal como descrita na subalínea i), iii) uma Entidade pública, iv) uma Organização internacional, v) um Banco central, ou vi) uma Instituição financeira.
+2. Entende-se por «Pessoa sujeita a comunicação» uma Pessoa de um Estado-Membro que não seja:
+
+a) Uma Entidade cujos títulos são regularmente negociados num ou em vários mercados regulamentados de valores mobiliários:
+
+b) Qualquer Entidade que seja uma Entidade relacionada com uma sociedade tal como descrita na alínea a);
+
+c) Uma Entidade pública;
+
+d) Uma Organização internacional;
+
+e) Um Banco central; ou
+
+f) Uma Instituição financeira.
 
 3. Entende-se por «Pessoa de um Estado-Membro» em relação a cada Estado-Membro uma pessoa singular ou Entidade residente em qualquer outro Estado-Membro nos termos do direito fiscal desse outro Estado-Membro, ou a herança jacente de uma pessoa falecida que era residente em qualquer outro Estado-Membro. Para o efeito, uma entidade tal como uma *partnership* (sociedade de pessoas), uma sociedade de responsabilidade limitada ou de um instrumento jurídico similar, que não tenha residência fiscal é equiparada a residente na jurisdição em que estiver situada a sede de direção efetiva.
 

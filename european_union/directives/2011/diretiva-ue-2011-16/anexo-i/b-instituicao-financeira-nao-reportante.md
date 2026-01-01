@@ -1,8 +1,12 @@
-### B. Instituição financeira não reportante
+#### B. Instituição financeira não reportante
 
 1. Entende-se por «Instituição financeira não reportante» qualquer Instituição financeira que seja:
 
-a) Uma Entidade pública, uma Organização internacional ou um Banco central, salvo no que diz respeito ao pagamento resultante de uma obrigação detida em ligação com uma atividade financeira comercial exercida por uma Empresa de seguros especificada, uma Instituição de custódia, ou uma Instituição de depósito;
+a) Uma Entidade pública, uma Organização internacional ou um Banco central, salvo no que diz respeito:
+
+i) ao pagamento resultante de uma obrigação detida em ligação com uma atividade financeira comercial exercida por uma Empresa de seguros especificada, uma Instituição de custódia ou uma Instituição de depósito; ou
+
+ii) à atividade de manutenção de Moeda digital do Banco central para Titulares de contas que não sejam Instituições financeiras, Entidades públicas, Organizações internacionais ou Bancos centrais.
 
 b) Um Fundo de pensões de participação alargada, um Fundo de pensões de participação limitada, um Fundo de pensões de uma Entidade pública, de uma Organização internacional ou de um Banco central, ou um Emitente qualificado de cartões de crédito;
 

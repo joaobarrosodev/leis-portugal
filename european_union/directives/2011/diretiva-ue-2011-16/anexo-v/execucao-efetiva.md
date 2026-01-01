@@ -34,7 +34,7 @@ c) Os endereços eletrónicos, incluindo os sítios Web;
 
 d) Qualquer NIF emitido ao Operador de plataforma reportante;
 
-e) Uma declaração com informações sobre a identificação do Operador de plataforma reportante para efeitos de IVA na União, nos termos da Diretiva 2006/112/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/faae1983-9ffd-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0009)), título XII, capítulo 6, secções 2 e 3;
+e) Uma declaração com informações sobre a identificação do Operador de plataforma reportante para efeitos de IVA na União, nos termos da Diretiva 2006/112/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4328aa6c-1209-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0013)), título XII, capítulo 6, secções 2 e 3;
 
 f) Os Estados-Membros em que os Vendedores sujeitos a comunicação são residentes na aceção da secção II, ponto D.
 
@@ -42,7 +42,9 @@ f) Os Estados-Membros em que os Vendedores sujeitos a comunicação são residen
 
 4. O Estado-Membro no qual foi efetuado o registo único atribui um número de identificação individual ao Operador de plataforma reportante e notifica desse número, por via eletrónica, as autoridades competentes de todos os Estados-Membros.
 
-5. O Estado-Membro no qual foi efetuado o registo único solicita à Comissão que elimine o Operador de plataforma reportante do registo central nos seguintes casos:
+5. [▼M8](http://publications.europa.eu/resource/celex/32023L2226)
+
+O Estado-Membro no qual foi efetuado o registo único elimina o Operador de plataforma reportante do registo central nos seguintes casos:
 
 a) Se o Operador de plataforma notificar esse Estado-Membro de que já não exerce qualquer atividade enquanto Operador de plataforma;
 
@@ -55,5 +57,3 @@ d) Se esse Estado-Membro tiver revogado o registo junto da sua autoridade compet
 6. Cada Estado-Membro notifica imediatamente a Comissão de qualquer Operador de plataforma na aceção da secção I, ponto A, n.º 4, alínea b), que inicie a sua atividade como Operador de plataforma sem se ter registado nos termos do presente ponto.
 
 7. Se o Operador de plataforma reportante não cumprir a obrigação de comunicação estabelecida na secção III, ponto A, n.º 3 do presente anexo, após dois avisos recordatórios enviados pelo Estado-Membro onde foi efetuado o registo único, esse Estado-Membro, sem prejuízo do artigo 25.º-A, toma as medidas necessárias para revogar o registo do Operador de plataforma reportante efetuado nos termos do artigo 8.º-AC, n.º 4. O registo é revogado o mais tardar decorridos 90 dias, mas não antes de decorridos 30 dias, após o segundo aviso.
-
----

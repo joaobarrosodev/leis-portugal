@@ -1,0 +1,3 @@
+### MEDIDAS TRANSITÓRIAS
+
+Não obstante o disposto na secção I, ponto A, n.º 1, alínea b), e n.º 6-A, para cada Conta sujeita a comunicação que seja mantida por uma Instituição financeira reportante em 31 de dezembro de 2025 e para os períodos de comunicação que terminam no segundo ano civil subsequente a essa data, as informações relativas à(s) função(ões) por força das quais cada Pessoa sujeita a comunicação é uma Pessoa que exerce o controlo ou um Detentor de uma participação representativa de capital da Entidade só têm de ser comunicadas se estiverem disponíveis nos dados eletronicamente pesquisáveis mantidos pela Instituição financeira reportante.

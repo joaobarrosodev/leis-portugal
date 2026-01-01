@@ -28,7 +28,9 @@ j) Cada Estado-Membro em que o Vendedor sujeito a comunicação seja residente, 
 
 k) O montante total da Contrapartida paga ou creditada durante cada trimestre do Período sujeito a comunicação e o número de Atividades relevantes em relação às quais foi paga ou creditada;
 
-l) Quaisquer taxas, comissões ou impostos retidos ou cobrados pela Plataforma reportante durante cada trimestre do Período sujeito a comunicação.
+l) Quaisquer taxas, comissões ou impostos retidos ou cobrados pela Plataforma reportante durante cada trimestre do Período sujeito a comunicação;
+
+m) O identificador do Serviço de identificação e o Estado-Membro de emissão, caso o Operador de plataforma reportante dependa da confirmação direta da identidade e da residência do Vendedor através de um Serviço de identificação disponibilizado por um Estado-Membro ou pela União para determinar a identidade e a residência fiscal do Vendedor — nesses casos, não é necessário comunicar ao Estado-Membro de emissão do identificador do Serviço de identificação as informações referidas nas alíneas c) a g).
 
 Sempre que o Vendedor sujeito a comunicação prestar serviços de arrendamento de bens imóveis, são comunicadas as seguintes informações complementares:
 
@@ -60,7 +62,7 @@ Quando age por sua própria iniciativa, a Comissão só adota o ato de execuçã
 
 Ao determinar se as informações são equivalentes, na aceção do primeiro parágrafo, em relação a uma Atividade relevante, a Comissão tem devidamente em conta em que medida o regime que está na base dessas informações corresponde ao previsto no anexo V, em especial no que diz respeito:
 
-i) às definições de “Operador de plataforma reportante”, de “Vendedor sujeito a comunicação” e de “Atividade relevante”;
+i) às definições de «Operador de plataforma reportante», de «Vendedor sujeito a comunicação» e de «Atividade relevante»;
 
 ii) aos procedimentos aplicáveis para efeitos de identificação dos Vendedores sujeitos a comunicação;
 

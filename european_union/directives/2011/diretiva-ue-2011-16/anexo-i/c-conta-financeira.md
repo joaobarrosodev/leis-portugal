@@ -1,4 +1,4 @@
-### C. Conta financeira
+#### C. Conta financeira
 
 1. Entende-se por «Conta financeira» uma conta mantida por uma Instituição financeira, e inclui uma Conta de depósito, uma Conta de custódia e:
 
@@ -8,7 +8,13 @@ b) No caso de uma Instituição financeira não indicada no ponto C, n.º 1, al�
 
 c) Qualquer Contrato de seguro monetizável e qualquer Contrato de renda emitido ou gerido por uma Instituição financeira, que não seja uma renda vitalícia imediata, incessível e não ligada a um investimento, que é emitida a uma pessoa singular e converte em valor monetário uma pensão ou prestação por invalidez paga no âmbito de uma Conta excluída.
 
-2. A expressão «Conta de depósito» inclui qualquer conta comercial, conta à ordem, conta poupança, conta a prazo ou plano poupança com tributação diferida, ou uma conta comprovada por um certificado de depósito, certificado de poupança com tributação diferida, certificado de investimento, certificado de endividamento ou outro instrumento similar mantido por uma Instituição financeira no decurso regular da atividade bancária ou similar. Uma Conta de depósito inclui também um montante detido por uma empresa de seguros a título de um contrato de investimento garantido ou contrato similar que tenha por objeto o pagamento de juros ou o respetivo crédito em conta.
+2. A expressão «Conta de depósito» inclui qualquer conta comercial, conta à ordem, conta poupança, conta a prazo ou plano poupança com tributação diferida, ou uma conta comprovada por um certificado de depósito, certificado de poupança com tributação diferida, certificado de investimento, certificado de endividamento ou outro instrumento similar mantido por uma Instituição de depósito. Uma Conta de depósito inclui igualmente:
+
+a) Um montante detido por uma empresa de seguros a título de um contrato de investimento garantido ou contrato similar que tenha por objeto o pagamento de juros ou o respetivo crédito nessa conta;
+
+b) Uma conta ou conta nocional que represente todas as moedas eletrónicas detidas em benefício de um cliente; e
+
+c) Uma conta que detenha uma ou mais Moedas digitais do Banco central em benefício de um cliente.
 
 3. Entende-se por «Conta de custódia» uma conta (que não seja um Contrato de seguro ou um Contrato de renda) na qual são conservados um ou vários Ativos financeiros em benefício de outra pessoa.
 
@@ -34,19 +40,19 @@ e) A título de devolução de um prémio provisional ou de um depósito de pré
 
 9. Entende-se por «Conta pré-existente»:
 
-a) Uma Conta financeira mantida por uma Instituição financeira reportante em 31 de dezembro de 2015;
+a) Uma Conta financeira mantida por uma Instituição financeira reportante em 31 de dezembro de 2015 ou, se a conta for equiparada a Conta financeira unicamente por força das alterações da presente diretiva introduzidas pela Diretiva (UE) 2023/2226 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4328aa6c-1209-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0011)) a partir de 31 de dezembro de 2025;
 
 b) Qualquer Conta financeira do Titular da conta, independentemente da data de abertura dessa Conta financeira, se:
 
-i) o Titular da conta também detiver na Instituição financeira reportante (ou numa Entidade relacionada no mesmo Estado-Membro que a Instituição financeira reportante) uma Conta financeira que seja uma Conta pré-existente nos termos do ponto C, n.º 9, alínea a),
+i) o Titular da conta também detiver na Instituição financeira reportante (ou numa Entidade relacionada no mesmo Estado-Membro que a Instituição financeira reportante) uma Conta financeira que seja uma Conta pré-existente nos termos do ponto C, n.º 9, alínea a);
 
-ii) a Instituição financeira reportante (e, quando aplicável, a Entidade relacionada no mesmo Estado-Membro que a Instituição financeira reportante) equiparar as Contas financeiras em causa, e quaisquer outras Contas financeiras do Titular da conta que sejam equiparadas a Contas pré-existentes nos termos da alínea b), a uma Conta financeira única para cumprimento dos requisitos em matéria de conhecimento estabelecidos na Secção VII, ponto A, e para determinar o saldo ou valor de qualquer uma das Contas financeiras quando se lhes aplica qualquer um dos limiares,
+ii) a Instituição financeira reportante (e, quando aplicável, a Entidade relacionada no mesmo Estado-Membro que a Instituição financeira reportante) equiparar as Contas financeiras em causa, e quaisquer outras Contas financeiras do Titular da conta que sejam equiparadas a Contas pré-existentes nos termos do ponto C, n.º 9, alínea b), a uma Conta financeira única para cumprimento dos requisitos em matéria de conhecimento estabelecidos na secção VII, ponto A, e para determinar o saldo ou valor de qualquer uma das Contas financeiras quando se lhes aplica qualquer um dos limiares;
 
-iii) relativamente a uma Conta financeira que esteja sujeita aos Procedimentos AML/KYC, a Instituição financeira reportante puder cumprir os Procedimentos AML/KYC para a Conta financeira baseando-se nos Procedimentos AML/KYC seguidos para a Conta pré-existente indicada no ponto C, n.º 9, alínea a), e
+iii) relativamente a uma Conta financeira que esteja sujeita aos Procedimentos AML/KYC, a Instituição financeira reportante puder cumprir os Procedimentos AML/KYC para a Conta financeira baseando-se nos Procedimentos AML/KYC seguidos para a Conta pré-existente indicada no ponto C, n.º 9, alínea a); e
 
 iv) a abertura da Conta financeira não exigir a prestação de informações novas, adicionais ou alteradas sobre o cliente por parte do Titular da conta, exceto para efeitos da presente diretiva.
 
-10. Entende-se por «Conta nova» uma Conta financeira mantida por uma Instituição financeira reportante aberta em 1 de janeiro de 2016 ou após essa data, a não ser que seja equiparada a Conta pré-existente nos termos do ponto C, n.º 9, alínea b).
+10. Entende-se por «Conta nova», uma Conta financeira mantida por uma Instituição financeira reportante aberta em 1 de janeiro de 2016 ou após essa data ou, se a conta for equiparada a Conta financeira exclusivamente por força das alterações da presente diretiva introduzidas pela Diretiva (UE) 2023/2226, em 1 de janeiro de 2026 ou após essa data.
 
 11. Entende-se por «Conta pré-existente de pessoa singular» uma Conta pré-existente detida por uma ou várias pessoas singulares.
 
@@ -115,6 +121,20 @@ ii) a venda, permuta, ou locação de um bem imóvel ou pessoal, desde que a con
 iii) a obrigação que incumbe a uma Instituição financeira que concede um empréstimo garantido por um bem imóvel de reservar uma parcela do pagamento exclusivamente para facilitar o pagamento de impostos ou de seguros relacionados com o bem imóvel numa data posterior,
 
 iv) a obrigação que incumbe a uma Instituição financeira exclusivamente para facilitar o pagamento de impostos numa data posterior;
+
+v) a constituição ou o aumento de capital de uma sociedade, desde que a conta satisfaça os seguintes requisitos:
+
+— a conta é utilizada exclusivamente para depositar capital destinado a ser utilizado para efeitos da constituição ou do aumento de capital de uma sociedade, nos termos da lei;
+
+— os eventuais montantes detidos na conta ficam bloqueados até que a Instituição financeira reportante obtenha uma confirmação independente relativamente à constituição ou ao aumento de capital;
+
+— a conta é encerrada ou transformada numa conta em nome da sociedade após a constituição ou o aumento de capital;
+
+— os eventuais reembolsos resultantes de uma constituição falhada ou de um aumento de capital falhado, líquidos de taxas de prestadores de serviços e de outras taxas semelhantes, são pagos exclusivamente às pessoas que contribuíram com os montantes; e
+
+— a conta não foi constituída mais de 12 meses antes;
+
+e-A) Uma Conta de depósito que representa todas as Moedas eletrónicas detidas em benefício de um cliente, se a média móvel do saldo ou do valor agregado da conta no final do dia de 90 dias durante qualquer período de 90 dias consecutivos não exceder 10 000 USD em nenhum dia do ano civil ou de outro período de comunicação adequado;
 
 f) Uma Conta de depósito que satisfaça os seguintes requisitos:
 

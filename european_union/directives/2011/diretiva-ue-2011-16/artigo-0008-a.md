@@ -8,13 +8,23 @@ Se as decisões fiscais prévias transfronteiriças e os acordos prévios sobre 
 
 Se as decisões fiscais prévias transfronteiriças e os acordos prévios sobre preços de transferência tiverem sido emitidos, alterados ou renovados entre 1 de janeiro de 2014 e 31 de dezembro de 2016, a comunicação de informações é efetuada independentemente de essas decisões e acordos estarem ainda válidos.
 
-Os Estados-Membros podem excluir da comunicação a que se refere o presente número as informações sobre decisões fiscais prévias transfronteiriças e acordos prévios sobre preços de transferência emitidos, alterados ou renovados antes de 1 de abril de 2016 em relação a uma determinada pessoa ou a um grupo de pessoas, com exceção daquelas pessoas ou grupos que exerçam principalmente atividades financeiras ou de investimento, e cujo volume de negócios líquido anual, na aceção do artigo 2.º, ponto 5, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/faae1983-9ffd-11ee-b164-01aa75ed71a1.0020.02/DOC_1#E0002)) seja, no conjunto do grupo, inferior a 40 000 000 EUR (ou a um montante equivalente noutra divisa) no exercício que antecede a data de emissão, alteração ou renovação dessas decisões fiscais prévias transfronteiriças e desses acordos prévios sobre preços de transferência.
+Os Estados-Membros podem excluir da comunicação a que se refere o presente número as informações sobre decisões fiscais prévias transfronteiriças e acordos prévios sobre preços de transferência emitidos, alterados ou renovados antes de 1 de abril de 2016 em relação a uma determinada pessoa ou a um grupo de pessoas, com exceção daquelas pessoas ou grupos que exerçam principalmente atividades financeiras ou de investimento, e cujo volume de negócios líquido anual, na aceção do artigo 2.º, ponto 5, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4328aa6c-1209-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0004)) seja, no conjunto do grupo, inferior a 40 000 000 EUR (ou a um montante equivalente noutra divisa) no exercício que antecede a data de emissão, alteração ou renovação dessas decisões fiscais prévias transfronteiriças e desses acordos prévios sobre preços de transferência.
 
 3. Os acordos prévios bilaterais ou multilaterais sobre preços de transferência com países terceiros ficam excluídos do âmbito da troca automática de informações ao abrigo do presente artigo, caso o acordo fiscal internacional ao abrigo do qual tenha sido negociado o acordo prévio sobre preços de transferência não permita a sua divulgação a terceiros. Esses acordos prévios bilaterais ou multilaterais sobre preços de transferência serão objeto de troca ao abrigo do artigo 9.º, caso o acordo fiscal internacional ao abrigo do qual tenha sido negociado o acordo prévio sobre preços de transferência permita a sua divulgação, e a autoridade competente do país terceiro conceda autorização para a divulgação das informações.
 
 No entanto, caso os acordos prévios bilaterais ou multilaterais sobre preços de transferência sejam excluídos da troca automática de informações ao abrigo do primeiro parágrafo, primeiro período, do presente número, as informações identificadas no n.º 6 do presente artigo referidas no pedido que levou à emissão de tal acordo prévio bilateral ou multilateral sobre preços de transferência devem, em vez disso, ser trocadas ao abrigo dos n.^os^ 1 e 2 do presente artigo.
 
-4. O disposto nos n.^os^ 1 e 2 não é aplicável no caso de uma decisão fiscal prévia transfronteiriça ter por objeto e envolver exclusivamente a situação fiscal de uma ou mais pessoas singulares.
+4.
+
+O disposto nos n.^os^ 1 e 2 não é aplicável no caso de uma decisão fiscal prévia transfronteiriça ter por objeto e envolver exclusivamente a situação fiscal de uma ou mais pessoas singulares, salvo se essa decisão f tiver sido emitida, alterada ou renovada após 1 de janeiro de 2026 e se:
+
+a) O montante da operação ou série de operações da decisão fiscal prévia transfronteiriça exceder 1 500 000 EUR (ou o montante equivalente numa outra moeda), se esse montante constar da decisão fiscal prévia transfronteiriça; ou
+
+b) A decisão fiscal prévia transfronteiriça determinar se uma pessoa é ou não residente para efeitos fiscais no Estado-Membro que emite a decisão.
+
+Para efeitos do primeiro parágrafo, alínea a), e sem prejuízo do montante referido na decisão fiscal prévia transfronteiriça, numa série de operações relativas a diferentes bens, serviços ou ativos, o montante da decisão fiscal prévia transfronteiriça inclui o valor subjacente total. Os montantes não são agregados se os mesmos bens, serviços ou ativos forem transacionados várias vezes.
+
+Não obstante o disposto no primeiro parágrafo, alínea b), a troca de informações sobre decisões fiscais prévias transfronteiriças relativas a pessoas singulares não inclui tais decisões sobre a tributação na fonte no que diz respeito aos rendimentos do trabalho, aos honorários de administradores ou às pensões dos não residentes.
 
 5.
 
@@ -28,7 +38,7 @@ b) No que diz respeito às informações trocadas nos termos do n.º 2 — antes
 
 As informações a comunicar por um Estado-Membro nos termos dos n.^os^ 1 e 2 do presente artigo incluem o seguinte:
 
-a) A identificação da pessoa, que não seja uma pessoa singular, e, sendo o caso, do grupo de pessoas a que pertence;
+a) A identificação da pessoa, que não seja uma pessoa singular, salvo se a decisão fiscal prévia transfronteiriça disser respeito a uma pessoa singular e for comunicada nos termos dos n.^os^ 1 e 4, e, sendo o caso, do grupo de pessoas a que pertence;
 
 b) Um resumo da decisão fiscal prévia transfronteiriça ou do acordo prévio sobre preços de transferência, que inclua uma descrição das atividades, operações ou séries de operações relevantes e qualquer outra informação que possa ajudar a autoridade competente a avaliar um potencial risco fiscal, mas que não conduza à divulgação de um segredo comercial, industrial ou profissional ou de um processo comercial, ou de uma informação cuja divulgação seja contrária à ordem pública;
 
@@ -48,7 +58,7 @@ i) A identificação do método utilizado para a determinação do preço de tra
 
 j) A identificação dos outros Estados-Membros, quando aplicável, suscetíveis de serem afetados pela decisão fiscal prévia transfronteiriça ou pelo acordo prévio sobre preços de transferência;
 
-k) A identificação de qualquer pessoa, que não seja uma pessoa singular, nos outros Estados-Membros, quando aplicável, suscetível de ser afetada pela decisão fiscal prévia transfronteiriça ou pelo acordo prévio sobre preços de transferência (indicando a que Estados-Membros estão ligadas as pessoas afetadas); e
+k) A identificação de qualquer pessoa, que não seja uma pessoa singular, salvo se a decisão fiscal prévia transfronteiriça disser respeito a uma pessoa singular e for comunicada nos termos dos n.^os^ 1 e 4, nos outros Estados-Membros, quando aplicável, suscetível de ser afetada pela decisão fiscal prévia transfronteiriça ou pelo acordo prévio de preços de transferência (indicando Estados-Membros aos quais estão ligadas as pessoas afetadas); e
 
 l) Uma menção que indique se as informações comunicadas se baseiam na própria decisão fiscal prévia transfronteiriça ou no próprio acordo prévio sobre preços de transferência ou no pedido a que se refere o n.º 3, segundo parágrafo, do presente artigo.
 

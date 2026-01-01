@@ -11,3 +11,5 @@ Nos termos do artigo 8.º, n.º 3-A, da presente diretiva, os Estados-Membros t�
 4) Procedimentos administrativos para assegurar que as Entidades e contas definidas no direito nacional como Instituições financeiras não reportantes e Contas excluídas continuam a apresentar um risco baixo de serem utilizadas para efeitos de evasão fiscal; e
 
 5) Disposições executórias eficazes para resolver os casos de incumprimento.
+
+A fim de alcançar os objetivos da presente diretiva, os registos referidos no primeiro parágrafo, n.º 2, devem permanecer disponíveis por um período não superior ao necessário, mas nunca inferior a cinco anos.

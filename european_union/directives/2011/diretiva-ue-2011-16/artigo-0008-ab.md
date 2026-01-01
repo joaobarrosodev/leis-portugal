@@ -1,6 +1,8 @@
 ###### Artigo 8.º-AB — Âmbito de aplicação e condições relativas à troca automática de informações obrigatória sobre mecanismos transfronteiriços a comunicar
 
-1. Cada Estado-Membro toma as medidas necessárias para exigir que os intermediários apresentem informações que sejam do seu conhecimento ou que estejam na sua posse ou sob o seu controlo relativas a mecanismos transfronteiriços a comunicar. Essas informações são apresentadas às autoridades competentes no prazo de 30 dias a contar:
+1.
+
+Cada Estado-Membro toma as medidas necessárias para exigir que os intermediários apresentem informações que sejam do seu conhecimento ou que estejam na sua posse ou sob o seu controlo relativas a mecanismos transfronteiriços a comunicar. Essas informações são apresentadas às autoridades competentes no prazo de 30 dias a contar:
 
 a) Do dia seguinte àquele em que o mecanismo transfronteiriço a comunicar é disponibilizado para ser aplicado; ou
 
@@ -14,7 +16,9 @@ Não obstante o primeiro parágrafo, os intermediários a que se refere o artigo
 
 2. No caso dos mecanismos comercializáveis, os Estados-Membros tomam as medidas necessárias para exigir que o intermediário apresente de três em três meses um relatório periódico com uma atualização que inclua novas informações a comunicar, referidas no n.º 14, alíneas a), d), g) e h), que tenham surgido desde a apresentação do relatório anterior.
 
-3. Caso o intermediário esteja sujeito à obrigação de apresentar informação sobre mecanismos transfronteiriços a comunicar perante as autoridades competentes de mais de um Estado-Membro, essa informação é apresentada apenas num desses Estados-Membros, conforme o que primeiro corresponder à lista que se segue:
+3.
+
+Caso o intermediário esteja sujeito à obrigação de apresentar informação sobre mecanismos transfronteiriços a comunicar perante as autoridades competentes de mais de um Estado-Membro, essa informação é apresentada apenas num desses Estados-Membros, conforme o que primeiro corresponder à lista que se segue:
 
 a) O Estado-Membro em que o intermediário é residente para efeitos fiscais;
 
@@ -26,7 +30,7 @@ d) O Estado-Membro em que o intermediário está registado junto de uma associa�
 
 4. Quando do disposto no n.º 3 resultar uma obrigação múltipla de prestação de informações, o intermediário fica isento da apresentação de informações se puder comprovar, nos termos do direito nacional, que as mesmas informações já foram apresentadas noutro Estado-Membro.
 
-5. Cada Estado-Membro pode tomar as medidas necessárias para dispensar os intermediários da apresentação de informações sobre um mecanismo transfronteiriço a comunicar se a obrigação de apresentação de informações violar um dever de sigilo profissional legalmente protegido ao abrigo do direito nacional desse Estado-Membro. Nessas circunstâncias, cada Estado-Membro toma as medidas necessárias para exigir que esses intermediários notifiquem, sem demora, qualquer outro intermediário ou, na inexistência deste intermediário, o contribuinte relevante das suas obrigações de apresentação de informações nos termos do n.º 6.
+5. Cada Estado-Membro pode tomar as medidas necessárias para dispensar os intermediários da apresentação de informações sobre um mecanismo transfronteiriço a comunicar se a obrigação de comunicação de informações violar um dever de sigilo profissional legalmente protegido ao abrigo do direito nacional desse Estado-Membro. Nessas circunstâncias, cada Estado-Membro toma as medidas necessárias para exigir que quaisquer intermediários a quem tenha sido concedida dispensa notifiquem, sem demora, o respetivo cliente, se esse cliente for um intermediário ou, na inexistência de intermediário, se esse cliente for o contribuinte relevante, das suas obrigações de comunicação de informações nos termos do n.º 6.
 
 Os intermediários só podem ter direito a uma dispensa ao abrigo do primeiro parágrafo na medida em que operem dentro dos limites do direito nacional aplicável que regula as suas profissões.
 
@@ -50,7 +54,9 @@ d) O Estado-Membro em que o contribuinte relevante exerce uma atividade, apesar 
 
 Os intermediários ficam isentos de apresentar as informações apenas na medida em que puderem comprovar, nos termos do direito nacional, que as mesmas informações referidas no n.º 14 já foram apresentadas por outro intermediário.
 
-10. Cada Estado-Membro toma as medidas necessárias para exigir que, caso a obrigação de apresentação de informações caiba ao contribuinte relevante e caso haja mais do que um contribuinte relevante, o contribuinte relevante que apresenta as informações, nos termos do n.º 6, seja apenas um deles, conforme o que primeiro corresponder à lista que se segue:
+10.
+
+Cada Estado-Membro toma as medidas necessárias para exigir que, caso a obrigação de apresentação de informações caiba ao contribuinte relevante e caso haja mais do que um contribuinte relevante, o contribuinte relevante que apresenta as informações, nos termos do n.º 6, seja apenas um deles, conforme o que primeiro corresponder à lista que se segue:
 
 a) O contribuinte relevante que acordou com o intermediário o mecanismo transfronteiriço a comunicar;
 
@@ -64,13 +70,15 @@ Os contribuintes relevantes ficam isentos de apresentar as informações apenas 
 
 13. A autoridade competente de um Estado-Membro onde a informação tenha sido apresentada nos termos dos n.^os^ 1 a 12 do presente artigo comunica, por meio de uma troca automática, as informações referidas no n.º 14 do presente artigo às autoridades competentes de todos os outros Estados-Membros, em conformidade com as medidas práticas adotadas nos termos do artigo 21.º.
 
-14. As informações a comunicar pela autoridade competente de um Estado-Membro nos termos do n.º 13 contêm os seguintes elementos, se aplicável:
+14.
 
-a) A identificação dos intermediários e dos contribuintes relevantes, incluindo o respetivo nome, a data e o local de nascimento (se se tratar de uma pessoa singular), a residência para efeitos fiscais, o NIF e, se for caso disso, as pessoas que sejam empresas associadas do contribuinte relevante;
+As informações a comunicar pela autoridade competente de um Estado-Membro nos termos do n.º 13 contêm os seguintes elementos, se aplicável:
+
+a) A identificação dos intermediários, que não sejam intermediários dispensados da obrigação de comunicação de informações por força do sigilo profissional legalmente protegido nos termos do n.º 5, e dos contribuintes relevantes, incluindo o respetivo nome, a data e o local de nascimento (se se tratar de uma pessoa singular), a residência para efeitos fiscais, o NIF e, se for caso disso, as pessoas que sejam empresas associadas do contribuinte relevante;
 
 b) Os pormenores das características-chave, conforme constam do anexo IV, que tornam o mecanismo transfronteiriço um mecanismo a comunicar;
 
-c) Uma síntese do conteúdo do mecanismo transfronteiriço a comunicar, incluindo uma referência ao nome por que é vulgarmente conhecido, caso exista, e uma descrição em termos abstratos das principais atividades ou mecanismos empresariais, sem conduzir à divulgação de um segredo comercial, industrial ou profissional ou de um processo comercial, ou ainda de informações cuja divulgação fosse contrária à ordem pública;
+c) Uma síntese do conteúdo do mecanismo transfronteiriço a comunicar, incluindo uma referência ao nome por que é vulgarmente conhecido, caso exista, e uma descrição dos principais mecanismos e quaisquer outras informações que possam ajudar a autoridade competente a avaliar um potencial risco fiscal, sem conduzir à divulgação de um segredo comercial, industrial ou profissional ou de um processo comercial, ou ainda de informações cuja divulgação fosse contrária à ordem pública;
 
 d) A data em que foi ou será realizado o primeiro passo da aplicação do mecanismo transfronteiriço a comunicar;
 

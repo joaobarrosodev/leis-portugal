@@ -20,11 +20,11 @@ Para efeitos da presente directiva, entende-se por:
 
 9. Entende-se por «troca automática»:
 
-a) Para efeitos do artigo 8.º, n.º 1, e dos artigos 8.º-A a 8.º-AC, a comunicação sistemática de informações predefinidas a outro Estado-Membro, sem pedido prévio, a intervalos regulares preestabelecidos. Para efeitos do artigo 8.º, n.º 1, as referências às informações disponíveis dizem respeito às informações constantes dos registos fiscais do Estado-Membro que comunica as informações, que podem ser consultadas em conformidade com os procedimentos de recolha e tratamento de informações desse Estado-Membro;
+a) para efeitos do artigo 8.º, n.º 1, e dos artigos 8.º-A a 8.º-AE, a comunicação sistemática de informações predefinidas a outro Estado-Membro, sem pedido prévio, a intervalos regulares preestabelecidos. Para efeitos do artigo 8.º, n.º 1, as referências às informações disponíveis dizem respeito às informações constantes dos registos fiscais do Estado-Membro que comunica as informações, que podem ser consultadas em conformidade com os procedimentos de recolha e tratamento de informações desse Estado-Membro;
 
 b) para efeitos do artigo 8.º, n.º 3-A, a comunicação sistemática de informações predefinidas sobre residentes noutros Estados-Membros ao Estado-Membro de residência relevante, sem pedido prévio, a intervalos regulares preestabelecidos;
 
-c) Para efeitos das disposições da presente diretiva que não sejam o artigo 8.º, n.^os^ 1 e 3-A, nem os artigos 8.º-A a 8.º-AC, a comunicação sistemática de informações predefinidas prevista nas alíneas a) e b) do primeiro parágrafo do presente ponto.
+c) para efeitos das disposições da presente diretiva que não sejam o artigo 8.º, n.^os^ 1 e 3-A, nem os artigos 8.º-A a 8.º-AE, a comunicação sistemática de informações predefinidas prevista no primeiro parágrafo, alíneas a) e b), do presente ponto.
 
 10. «Troca espontânea», a comunicação não sistemática, a qualquer momento e sem pedido prévio, de informações a outro Estado-Membro;
 
@@ -50,7 +50,7 @@ b) Seja emitida, alterada ou renovada em relação a determinada pessoa ou a um 
 
 c) Diga respeito à interpretação ou à aplicação de uma disposição legal ou administrativa relativa à administração ou aplicação das leis nacionais em matéria tributária do Estado-Membro ou das subdivisões territoriais ou administrativas do Estado-Membro, incluindo as autoridades locais,
 
-d) Se refira a uma operação transfronteiriça ou à questão de saber se as atividades exercidas por uma pessoa noutra jurisdição criam ou não um estabelecimento estável, e
+d) Se refira a uma operação transfronteiriça ou à questão de saber se as atividades exercidas por uma pessoa noutra jurisdição criam ou não um estabelecimento estável, ou se uma pessoa singular é ou não residente para efeitos fiscais no Estado-Membro que emite a decisão, e
 
 e) Seja tomada previamente às operações ou às atividades noutra jurisdição suscetíveis de criar um estabelecimento estável, ou antes da apresentação de uma declaração fiscal relativa ao período em que a operação ou série de operações ou as atividades se realizaram.
 
@@ -118,4 +118,12 @@ d) uma pessoa tem direito a 25 % ou mais dos lucros de outra pessoa.
 
 26. «Auditoria conjunta» designa um inquérito administrativo conduzido conjuntamente pelas autoridades competentes de dois ou mais Estados-Membros e relacionado com uma ou mais pessoas de interesse comum ou complementar às autoridades competentes desses Estados-Membros;
 
-27. «Violação de dados» significa uma violação de segurança que leva à destruição, perda, alteração ou qualquer incidente de acesso inapropriado ou não autorizado, divulgação ou uso de informações, incluindo, mas não se limitando a dados pessoais transmitidos, armazenados ou processados de outra forma, como o resultado de atos ilícitos deliberados, negligência ou acidentes. Uma violação de dados pode dizer respeito à confidencialidade, disponibilidade e integridade dos dados.
+27. «Violação de dados» significa uma violação de segurança que leva à destruição, perda, alteração ou qualquer incidente de acesso inapropriado ou não autorizado, divulgação ou uso de informações, incluindo, mas não se limitando a dados pessoais transmitidos, armazenados ou processados de outra forma, como o resultado de atos ilícitos deliberados, negligência ou acidentes. Uma violação de dados pode dizer respeito à confidencialidade, disponibilidade e integridade dos dados;
+
+28. «Rendimentos de dividendos sem custódia», dividendos ou outros rendimentos equiparados a dividendos no Estado-Membro do ordenante, pagos ou creditados numa conta que não seja uma Conta de custódia na aceção secção VIII, ponto C, n.º 3, do anexo I;
+
+29. «Produtos de seguro de vida não abrangidos por outros instrumentos jurídicos da União em matéria de troca de informações e outras medidas análogas», Contratos de seguro, com exceção dos Contratos de seguro monetizáveis sujeitos a comunicação nos termos da secção I do anexo I, em que as prestações ao abrigo dos contratos devem ser pagos em caso de morte do tomador de seguro;
+
+30. «Endereço de registo distribuído», o endereço de registo distribuído conforme definido no artigo 3.º, ponto 18, do Regulamento (UE) 2023/1113 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4328aa6c-1209-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0002));
+
+31. «Cliente», para efeitos do artigo 8.º-AB, qualquer intermediário ou contribuinte relevante que receba serviços, nomeadamente assistência, aconselhamento, consultoria ou orientação, de um intermediário sujeito ao sigilo profissional legalmente protegido em relação a um mecanismo transfronteiriço a comunicar.

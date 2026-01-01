@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-07-01 | DIRETIVA (UE) 2018/822 DO CONSELHO de 25 de maio de 2018 e mais 1 ato |
 | 2023-01-01 | DIRETIVA (UE) 2021/514 DO CONSELHO de 22 de março de 2021 |
 | 2024-01-01 | leis-portugal (ato por identificar) |
+| 2026-01-01 | DIRETIVA (UE) 2023/2226 DO CONSELHO de 17 de outubro de 2023 e mais 1 ato |

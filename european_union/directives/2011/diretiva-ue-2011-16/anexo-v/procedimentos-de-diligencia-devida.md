@@ -32,8 +32,6 @@ e) O número de registo comercial;
 
 f) Informação, se disponível, quanto à existência de qualquer estabelecimento estável através do qual sejam exercidas Atividades relevantes na União, com indicação de cada Estado-Membro em que estejam situados tais estabelecimentos estáveis.
 
-3. Não obstante o disposto no ponto B, n.^os^ 1 e 2, o Operador de plataforma reportante não é obrigado a recolher as informações referidas no ponto B, n.º 1, alíneas b) a e), e no ponto B, n.º 2, alíneas b) a f), caso se baseie numa confirmação direta da identidade e da residência do Vendedor obtida através de um serviço de identificação disponibilizado por um Estado-Membro ou pela União para averiguar a identidade e a residência fiscal do Vendedor.
-
 4. Não obstante o disposto no ponto B, n.º 1, alínea c), e no ponto B, n.º 2, alíneas c) e e), o Operador de plataforma reportante não é obrigado a recolher o NIF ou o número de registo comercial, conforme o caso, nas seguintes situações:
 
 a) O Estado-Membro de residência do Vendedor não emite um NIF nem um número de registo comercial ao Vendedor;
