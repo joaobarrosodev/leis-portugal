@@ -48,12 +48,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6f339926-046e-11ee-87ec-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água (JO L 327 de 22.12.2000, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/e54eae82-5ee0-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água (JO L 327 de 22.12.2000, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6f339926-046e-11ee-87ec-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
+> ([^2^](http://publications.europa.eu/resource/cellar/e54eae82-5ee0-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6f339926-046e-11ee-87ec-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
+> ([^3^](http://publications.europa.eu/resource/cellar/e54eae82-5ee0-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6f339926-046e-11ee-87ec-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de março de 2007, que estabelece uma infraestrutura de informação geográfica na Comunidade Europeia (Inspire) (JO L 108 de 25.4.2007, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/e54eae82-5ee0-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de março de 2007, que estabelece uma infraestrutura de informação geográfica na Comunidade Europeia (Inspire) (JO L 108 de 25.4.2007, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6f339926-046e-11ee-87ec-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento de Execução (UE) 2022/128 da Comissão, de 21 de dezembro de 2021, que estabelece as normas de execução do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho no respeitante aos organismos pagadores e outros, à gestão financeira, ao apuramento das contas, aos controlos, às garantias e à transparência (JO L 20 de 31.1.2022, p. 131).
+> ([^5^](http://publications.europa.eu/resource/cellar/e54eae82-5ee0-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento de Execução (UE) 2022/128 da Comissão, de 21 de dezembro de 2021, que estabelece as normas de execução do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho no respeitante aos organismos pagadores e outros, à gestão financeira, ao apuramento das contas, aos controlos, às garantias e à transparência (JO L 20 de 31.1.2022, p. 131).

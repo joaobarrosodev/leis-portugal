@@ -2,7 +2,7 @@
 
 1.
 
-Para efeitos do apoio ao rendimento de base com o objetivo de garantir a sustentabilidade, os Estados-Membros devem realizar anualmente a avaliação da qualidade prevista no artigo 68.º, n.º 3, do Regulamento (UE) 2021/2116, a qual deve incidir nos seguintes elementos:
+[**►M2**](http://publications.europa.eu/resource/celex/32026R0149) Para efeitos do apoio ao rendimento de base com o objetivo de garantir a sustentabilidade, os Estados-Membros devem realizar anualmente a avaliação da qualidade prevista no artigo 70.º-A, do Regulamento (UE) 2021/2116, a qual deve incidir nos seguintes elementos:**◄**
 
 a) quantificação correta da superfície máxima elegível;
 
