@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-01-13 | Lei n.º 4/98 |
 | 2013-01-01 | Decreto-Lei n.º 197/2012 |
 | 2025-03-29 | Decreto-Lei n.º 33/2025 |
+| 2026-01-01 | Lei n.º 73-A/2025 |
