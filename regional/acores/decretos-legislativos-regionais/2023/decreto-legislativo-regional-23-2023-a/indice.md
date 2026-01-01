@@ -318,6 +318,8 @@
 
 ### Capítulo XV — Férias, faltas e licenças
 
+[Artigo 128.º — Regime geral](anexo/artigo-0128.md)
+
 #### Secção I — Férias
 
 [Artigo 129.º — Direito a férias](anexo/artigo-0129.md)
