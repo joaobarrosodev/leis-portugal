@@ -27,7 +27,7 @@ A desnaturação de mercadorias impróprias para alimentação ou desnaturadas c
 | N.º de ordem | Código NC | Designação das mercadorias | Desnaturante |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Denominação | Quantidade mínima (em g) a empregar por 100 kg do produto a desnaturar |  |  |
-|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0261) |  |
+|  |  |  | Denominação química ou descrição | Denominação usual | CI [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0262) |  |
 | (1) | (2) | (3) | (4) | (4) | (4) | (5) |
 | 3 | 2501 00 | Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez; água do mar | Sal sódico de 4-sulfobenzenoazoresorcinol ou ácido 2,4-di-hidroxiazobenzo-4-sulfónico (cor: amarelo) | Crisoína S | 14270 | 6 |
 |  |  | – Sal (incluindo o sal de mesa e o sal desnaturado) e cloreto de sódio puro, mesmo em solução aquosa ou adicionados de agentes antiaglomerantes ou de agentes que assegurem uma boa fluidez: | Sal dissódico do ácido 1-(4-sulfo-1-fenilazo)-4-aminobenzeno-5-sulfónico (cor: amarelo) | Amarelo sólido | 13015 | 6 |
@@ -63,11 +63,11 @@ A desnaturação de mercadorias impróprias para alimentação ou desnaturadas c
 
 Na condição de ser apresentado um certificado de um modelo reproduzido no presente anexo, é concedido um tratamento favorável em função da natureza, da qualidade ou da autenticidade das mercadorias aos seguintes produtos:
 
-— uvas frescas de mesa da posição NC ex 08 06,
+— uvas frescas de mesa da posição NC ex 0806,
 
-— tabacos da posição NC ex 24 01,
+— tabacos da posição NC ex 2401,
 
-— nitratos da posição NC ex 31 02 ou 3105.
+— nitratos da posição NC ex 3102 ou 3105.
 
 Os certificados devem corresponder aos modelos reproduzidos no presente anexo.
 
@@ -170,7 +170,7 @@ Em caso de fracionamento da remessa, deve ser feita uma fotocópia do original d
 |  |  | Ministry of Trade Republic of Indonesia - Regional Laboratory for testing and quality control and tobacco institution | Surabaya - Jawa Timur |
 |  |  | Lembaga Tembakau Cabang Medan | Medan |
 |  |  | (Lembaga Tembakau Medan)Tobacco Institution in Medan | Medan |
-|  | México | Secretaría de Economía Dirección General de Facilitacíon Comercial y de Comercio Exterior Insurgentes Sur 1940, PH Col. Florida. C.P. 01030 - Ciudad de México. | Col. Florida. C.P. 01030 |
+|  | México | Secretaría de Economía Dirección General de Facilitación Comercial y de Comercio Exterior Insurgentes Sur 1940, PH Col. Florida. C.P. 01030 - Ciudad de México. | Col. Florida. C.P. 01030 |
 |  | Filipinas | Republic of Philippines Department of Agriculture National Tobacco Administration | Cidade de Quezon |
 |  | Coreia do Sul | Korea Tobacco and Ginseng Corporation, ou organismos autorizados dela dependentes | Taejon |
 |  | Sri Lanca | Department of Commerce ou organismos autorizados dele dependentes | Colombo |

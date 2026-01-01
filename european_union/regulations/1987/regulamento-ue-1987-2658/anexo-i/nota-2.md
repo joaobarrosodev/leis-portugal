@@ -6,7 +6,7 @@
 
 2. As preparações alimentícias incluem-se no presente Capítulo, desde que contenham mais de 20 %, em peso, de enchidos, carne, miudezas, sangue, insetos, peixes ou crustáceos, moluscos ou de outros invertebrados aquáticos, ou de uma combinação destes produtos. Quando estas preparações contiverem dois ou mais dos produtos acima mencionados, incluem-se na posição do Capítulo 16 correspondente ao componente predominante em peso. Estas disposições não se aplicam aos produtos recheados da posição 19.02, nem às preparações das posições 2103 ou 2104.
 
-1. Na aceção da subposição 1602 10, consideram-se “preparações homogeneizadas” as preparações de carne, miudezas, sangue ou de insetos, finamente homogeneizadas, acondicionadas para venda a retalho como alimentos para lactentes e crianças de tenra idade ou para usos dietéticos, em recipientes de conteúdo de peso líquido não superior a 250 g. Para aplicação desta definição, não se consideram as pequenas quantidades de ingredientes que possam ter sido adicionados à preparação para tempero, conservação ou outros fins. Estas preparações podem conter, em pequenas quantidades, fragmentos visíveis de carne, miudezas ou de insetos. A subposição 1602,10 tem prioridade sobre todas as outras subposições da posição 1602.
+1. Na aceção da subposição 1602 10, consideram-se “preparações homogeneizadas” as preparações de carne, miudezas, sangue ou de insetos, finamente homogeneizadas, acondicionadas para venda a retalho como alimentos para lactentes e crianças de tenra idade ou para usos dietéticos, em recipientes de conteúdo de peso líquido não superior a 250 g. Para aplicação desta definição, não se consideram as pequenas quantidades de ingredientes que possam ter sido adicionados à preparação para tempero, conservação ou outros fins. Estas preparações podem conter, em pequenas quantidades, fragmentos visíveis de carne, miudezas ou de insetos. A subposição 1602, 10 tem prioridade sobre todas as outras subposições da posição 1602.
 
 2. Os peixes, crustáceos, moluscos e outros invertebrados aquáticos, designados nas subposições das posições 1604 ou 1605 unicamente pelo nome vulgar pertencem às mesmas espécies mencionadas no Capítulo 3 sob as mesmas denominações.
 
@@ -19,9 +19,9 @@
 | 1 | 2 | 3 | 4 |
 | **1601 00** | **Enchidos e produtos semelhantes, de carne, miudezas, sangue ou de insetos; preparações alimentícias à base destes produtos:** |  |  |
 | **1601 00 10** | – De fígado | 15,4 | — |
-|  | – Outros [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0088): |  |  |
-| **1601 00 91** | – – Enchidos, secos ou em pasta para barrar, não cozidos | 149,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1601 00 99** | – – Outros | 100,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+|  | – Outros: |  |  |
+| **1601 00 91** | – – Enchidos, secos ou em pasta para barrar, não cozidos [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0088) | 149,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1601 00 99** | – – Outros [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0088) | 100,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1602** | **Outras preparações e conservas de carne, miudezas, sangue ou de insetos:** |  |  |
 | **1602 10 00** | – **Preparações homogeneizadas** | 16,6 | — |
 | **1602 20** | – **De fígados de quaisquer animais:** |  |  |
@@ -29,37 +29,37 @@
 | **1602 20 90** | – – Outros | 16 | — |
 |  | – **De aves da posição 0105:** |  |  |
 | **1602 31** | – – **De peruas e de perus:** |  |  |
-|  | – – – Que contenham, em peso, 57 % ou mais de carne ou de miudezas de aves [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0090): |  |  |
-| **1602 31 11** | – – – – Que contenham exclusivamente carne de peru não cozida | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 31 19** | – – – – Outras | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 31 80** | – – – Outras | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+|  | – – – Que contenham, em peso, 57 % ou mais de carne ou de miudezas de aves: |  |  |
+| **1602 31 11** | – – – – Que contenham exclusivamente carne de peru não cozida [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0090) | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 31 19** | – – – – Outras [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0090) | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 31 80** | – – – Outras | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1602 32** | – – **De aves da espécie *Gallus domesticus*:** |  |  |
-|  | – – – Que contenham, em peso, 57 % ou mais de carne ou de miudezas de aves [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0090): |  |  |
-| **1602 32 11** | – – – – Não cozidas | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 32 19** | – – – – Outras | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 32 30** | – – – Que contenham, em peso, de 25 %, inclusive, a 57 %, exclusive, de carne ou de miudezas de aves [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0090) | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 32 90** | – – – Outras | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+|  | – – – Que contenham, em peso, 57 % ou mais de carne ou de miudezas de aves: |  |  |
+| **1602 32 11** | – – – – Não cozidas [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0090) | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 32 19** | – – – – Outras [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0090) | 102,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 32 30** | – – – Que contenham, em peso, de 25 %, inclusive, a 57 %, exclusive, de carne ou de miudezas de aves [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0090) | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 32 90** | – – – Outras | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1602 39** | – – **Outras:** |  |  |
-|  | – – – Que contenham, em peso, 57 % ou mais de carne ou de miudezas de aves [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0090): |  |  |
-| **1602 39 21** | – – – – Não cozidas | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 39 29** | – – – – Outras | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 39 85** | – – – Outras | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+|  | – – – Que contenham, em peso, 57 % ou mais de carne ou de miudezas de aves: |  |  |
+| **1602 39 21** | – – – – Não cozidas [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0090) | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 39 29** | – – – – Outras [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0090) | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 39 85** | – – – Outras | 276,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 |  | – **Da espécie suína:** |  |  |
 | **1602 41** | – – **Pernas e respetivos pedaços:** |  |  |
-| **1602 41 10** | – – – Da espécie suína doméstica | 156,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+| **1602 41 10** | – – – Da espécie suína doméstica | 156,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1602 41 90** | – – – Outros | 10,9 | — |
 | **1602 42** | – – **Pás e respetivos pedaços:** |  |  |
-| **1602 42 10** | – – – Da espécie suína doméstica | 129,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+| **1602 42 10** | – – – Da espécie suína doméstica | 129,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1602 42 90** | – – – Outros | 10,9 | — |
 | **1602 49** | – – **Outras, incluindo as misturas:** |  |  |
 |  | – – – Da espécie suína doméstica: |  |  |
 |  | – – – – Que contenham, em peso, 80 % ou mais de carne ou miudezas, de qualquer espécie, incluindo o toucinho e as gorduras de qualquer natureza ou origem: |  |  |
-| **1602 49 11** | – – – – – Lombos (exceto espinhaços) e respetivos pedaços, incluindo as misturas de lombos e pernas | 156,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 49 13** | – – – – – Espinhaços e respetivos pedaços, incluindo as misturas de espinhaços e pás | 129,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 49 15** | – – – – – Outras misturas que contenham pernas, pás, lombos ou espinhaços e respetivos pedaços | 129,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 49 19** | – – – – – Outros | 85,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 49 30** | – – – – Que contenham, em peso, 40 % ou mais e menos de 80 %, de carne ou miudezas, de qualquer espécie, incluindo o toucinho e as gorduras de qualquer natureza ou origem | 75 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1602 49 50** | – – – – Que contenham, em peso, menos de 40 % de carne ou miudezas, de qualquer espécie, incluindo o toucinho e as gorduras de qualquer natureza ou origem | 54,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+| **1602 49 11** | – – – – – Lombos (exceto espinhaços) e respetivos pedaços, incluindo as misturas de lombos e pernas | 156,8 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 49 13** | – – – – – Espinhaços e respetivos pedaços, incluindo as misturas de espinhaços e pás | 129,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 49 15** | – – – – – Outras misturas que contenham pernas, pás, lombos ou espinhaços e respetivos pedaços | 129,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 49 19** | – – – – – Outros | 85,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 49 30** | – – – – Que contenham, em peso, 40 % ou mais e menos de 80 %, de carne ou miudezas, de qualquer espécie, incluindo o toucinho e as gorduras de qualquer natureza ou origem | 75 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1602 49 50** | – – – – Que contenham, em peso, menos de 40 % de carne ou miudezas, de qualquer espécie, incluindo o toucinho e as gorduras de qualquer natureza ou origem | 54,3 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1602 49 90** | – – – Outras | 10,9 | — |
 | **1602 50** | – **Da espécie bovina:** |  |  |
 | **1602 50 10** | – – Não cozidas; misturas de carne ou de miudezas cozidas e de carne ou de miudezas não cozidas | 303,4 €/100 kg/net | — |
@@ -124,7 +124,7 @@
 | **1604 18 00** | – – **Barbatanas de tubarão** | 20 | — |
 | **1604 19** | – – **Outros:** |  |  |
 | **1604 19 10** | – – – Salmonídeos, exceto salmões | 7 | — |
-|  | – – – Peixes do género *Euthynnus*, exceto o gaiado (bonito-listrado) (*Katsuwonuspelamis*): |  |  |
+|  | – – – Peixes do género *Euthynnus*, exceto o gaiado (bonito-listrado) (*Katsuwonus pelamis*): |  |  |
 | **1604 19 31** | – – – – Filetes denominados “*loins*” | 24 | — |
 | **1604 19 39** | – – – – Outros | 24 | — |
 | **1604 19 50** | – – – Peixes da espécie *Orcynopsis unicolor* | 12,5 | — |
@@ -142,8 +142,8 @@
 | **1604 20 10** | – – – De salmões | 5,5 | — |
 | **1604 20 30** | – – – De salmonídeos, exceto salmões | 7 | — |
 | **1604 20 40** | – – – De biqueirões (anchovas) | 25 | — |
-| **1604 20 50** | – – – De sardinhas, de bonitos, de cavalas e cavalinhas das espécies *Scomber scombrus* e *Scomber japonicus* e peixes das espécies *Orcynopsis unicolor* | 25 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1604 20 70** | – – – De atuns, gaiado (bonito-listrado) e outros peixes do género *Euthynnus* | 24 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+| **1604 20 50** | – – – De sardinhas, de bonitos, de cavalas e cavalinhas das espécies *Scomber scombrus* e *Scomber japonicus* e peixes das espécies *Orcynopsis unicolor* | 25 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1604 20 70** | – – – De atuns, gaiado (bonito-listrado) e outros peixes do género *Euthynnus* | 24 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1604 20 90** | – – – De outros peixes | 14 | — |
 |  | – **Caviar e seus sucedâneos:** |  |  |
 | **1604 31 00** | – – **Caviar** | 20 | — |
@@ -152,13 +152,13 @@
 | **1605 10 00** | – **Caranguejos** | 8 | — |
 |  | – **Camarões:** |  |  |
 | **1605 21** | – – **Não acondicionados em recipientes hermeticamente fechados:** |  |  |
-| **1605 21 10** | – – – Em embalagens imediatas de conteúdo líquido não superior a 2 kg | 20 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1605 21 90** | – – – Outros | 20 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
-| **1605 29 00** | – – **Outros** | 20 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+| **1605 21 10** | – – – Em embalagens imediatas de conteúdo líquido não superior a 2 kg | 20 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1605 21 90** | – – – Outros | 20 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
+| **1605 29 00** | – – **Outros** | 20 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 | **1605 30** | – **Lavagantes:** |  |  |
-| **1605 30 10** | – – Carne de lavagante, cozida, destinada à produção de manteiga de lavagante ou pastas, patês, sopas ou molhos de lavagante [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0091) | Isenção | — |
+| **1605 30 10** | – – Carne de lavagante, cozida, destinada à produção de manteiga de lavagante ou pastas, patês, sopas ou molhos de lavagante [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0091) | Isenção | — |
 | **1605 30 90** | – – Outra | 20 | — |
-| **1605 40 00** | – **Outros crustáceos** | 20 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0089) | — |
+| **1605 40 00** | – **Outros crustáceos** | 20 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0089) | — |
 |  | – **Moluscos:** |  |  |
 | **1605 51 00** | – – **Ostras** | 20 | — |
 | **1605 52 00** | – – **Vieiras, incluindo a americana** | 20 | — |
@@ -176,7 +176,7 @@
 | **1605 62 00** | – – **Ouriços-do-mar** | 26 | — |
 | **1605 63 00** | – – **Medusas (águas-vivas)** | 26 | — |
 | **1605 69 00** | – – **Outros** | 26 | — |
-| (^1^) O direito aplicável às salsichas importadas que se apresentem em recipientes que contenham igualmente um líquido de conservação é cobrado sobre o peso líquido, após dedução do peso do citado líquido. (^2^) Contingente pautal OMC. (^3^) Para a determinação da percentagem de carne de aves de capoeira, o peso dos ossos não é tomado em consideração. (^4^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| (^1^) O direito aplicável às salsichas importadas que se apresentem em recipientes que contenham igualmente um líquido de conservação é cobrado sobre o peso líquido, após dedução do peso do citado líquido. (^2^) Contingente pautal OMC. (^3^) Para a determinação da percentagem de carne de aves de capoeira, o peso dos ossos não é tomado em consideração. (^4^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1, ELI: http://data.europa.eu/eli/reg/2013/952/oj)). |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -216,25 +216,25 @@ b) *Na aceção da subposição 1702 90 80 o produto, obtido imediatamente após
 | **1701** | **Açúcares de cana ou de beterraba e sacarose quimicamente pura, no estado sólido:** |  |  |
 |  | – **Açúcares em bruto sem adição de aromatizantes ou de corantes:** |  |  |
 | **1701 12** | – – **De beterraba:** |  |  |
-| **1701 12 10** | – – – Destinados a refinação [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0093) | 33,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0094) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
-| **1701 12 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1701 12 10** | – – – Destinados a refinação [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0093) | 33,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0094) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
+| **1701 12 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 | **1701 13** | – – **Açúcar de cana mencionado na Nota de subposição 2 do presente Capítulo:** |  |  |
-| **1701 13 10** | – – – Destinados a refinação [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0093) | 33,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0094) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
-| **1701 13 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1701 13 10** | – – – Destinados a refinação [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0093) | 33,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0094) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
+| **1701 13 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 | **1701 14** | – – **Outros açúcares de cana:** |  |  |
-| **1701 14 10** | – – – Destinados a refinação [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0093) | 33,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0094) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
-| **1701 14 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1701 14 10** | – – – Destinados a refinação [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0093) | 33,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0094) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
+| **1701 14 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 |  | – **Outros:** |  |  |
-| **1701 91 00** | – – **Adicionados de aromatizantes ou de corantes** | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1701 91 00** | – – **Adicionados de aromatizantes ou de corantes** | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 | **1701 99** | – – **Outros:** |  |  |
-| **1701 99 10** | – – – Açúcares brancos | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
-| **1701 99 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1701 99 10** | – – – Açúcares brancos | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
+| **1701 99 90** | – – – Outros | 41,9 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 | **1702** | **Outros açúcares, incluindo a lactose, maltose, glicose e frutose (levulose), quimicamente puras, no estado sólido; xaropes de açúcares, sem adição de aromatizantes ou de corantes; sucedâneos do mel, mesmo misturados com mel natural; açúcares e melaços caramelizados:** |  |  |
 |  | – **Lactose e xarope de lactose:** |  |  |
 | **1702 11 00** | – – **Que contenham, em peso, 99 % ou mais de lactose, expressos em lactose anidra, calculado sobre a matéria seca** | 14 €/100 kg/net | — |
 | **1702 19 00** | – – **Outros** | 14 €/100 kg/net | — |
 | **1702 20** | – **Açúcar e xarope, de bordo (ácer):** |  |  |
-| **1702 20 10** | – – Açúcar de bordo (ácer), no estado sólido, adicionado de aromatizantes ou de corantes | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0096) | — |
+| **1702 20 10** | – – Açúcar de bordo (ácer), no estado sólido, adicionado de aromatizantes ou de corantes | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0096) | — |
 | **1702 20 90** | – – Outros | 8 | — |
 | **1702 30** | – **Glicose e xarope de glicose, que não contenham frutose (levulose) ou que contenham, em peso, no estado seco, menos de 20 % de frutose (levulose):** |  |  |
 | **1702 30 10** | – – Isoglicose | 50,7 €/100 kg/net mas | — |
@@ -244,44 +244,44 @@ b) *Na aceção da subposição 1702 90 80 o produto, obtido imediatamente após
 | **1702 40** | – **Glicose e xarope de glicose, que contenham, em peso, no estado seco, um teor de frutose (levulose) igual ou superior a 20 % e inferior a 50 %, com exceção do açúcar invertido:** |  |  |
 | **1702 40 10** | – – Isoglicose | 50,7 €/100 kg/net mas | — |
 | **1702 40 90** | – – Outros | 20 €/100 kg/net | — |
-| **1702 50 00** | – **Frutose (levulose) quimicamente pura** | 16 + 50,7 €/100 kg/net mas [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1702 50 00** | – **Frutose (levulose) quimicamente pura** | 16 + 50,7 €/100 kg/net mas [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 | **1702 60** | – **Outra frutose (levulose) e xarope de frutose (levulose), que contenham, em peso, no estado seco, um teor de frutose (levulose) superior a 50 %, com exceção do açúcar invertido:** |  |  |
 | **1702 60 10** | – – Isoglicose | 50,7 €/100 kg/net mas | — |
-| **1702 60 80** | – – Xarope de inulina | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0096) | — |
-| **1702 60 95** | – – Outros | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0096) | — |
+| **1702 60 80** | – – Xarope de inulina | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0096) | — |
+| **1702 60 95** | – – Outros | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0096) | — |
 | **1702 90** | – **Outros, incluindo o açúcar invertido e os outros açúcares e xaropes de açúcares, que contenham, em peso, no estado seco, 50 % de frutose (levulose):** |  |  |
 | **1702 90 10** | – – Maltose quimicamente pura | 12,8 | — |
 | **1702 90 30** | – – Isoglicose | 50,7 €/100 kg/net mas | — |
 | **1702 90 50** | – – Maltodextrina e xarope de maltodextrina | 20 €/100 kg/net | — |
 |  | – – Açúcares e melaços, caramelizados: |  |  |
-| **1702 90 71** | – – – Que contenham, em peso, no estado seco, 50 % ou mais de sacarose | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0096) | — |
+| **1702 90 71** | – – – Que contenham, em peso, no estado seco, 50 % ou mais de sacarose | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0096) | — |
 |  | – – – Outros: |  |  |
 | **1702 90 75** | – – – – Em pó, mesmo aglomerado | 27,7 €/100 kg/net | — |
 | **1702 90 79** | – – – – Outros | 19,2 €/100 kg/net | — |
-| **1702 90 80** | – – Xarope de inulina | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0096) | — |
-| **1702 90 95** | – – Outros | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0096) | — |
+| **1702 90 80** | – – Xarope de inulina | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0096) | — |
+| **1702 90 95** | – – Outros | 0,4 €/100 kg/net [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0096) | — |
 | **1703** | **Melaços resultantes da extração ou refinação do açúcar:** |  |  |
 | **1703 10 00** | – **Melaços de cana** | 0,35 €/100 kg/net | — |
 | **1703 90 00** | – **Outros** | 0,35 €/100 kg/net | — |
 | **1704** | **Produtos de confeitaria, sem cacau (incluindo o chocolate branco):** |  |  |
 | **1704 10** | – **Pastilhas elásticas (gomas de mascar), mesmo revestidas de açúcar:** |  |  |
-| **1704 10 10** | – – De teor, em peso, de sacarose, inferior a 60 % (incluindo o açúcar invertido expresso em sacarose) | 6,2 + 27,1 €/100 kg/net MAX 17,9 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
-| **1704 10 90** | – – De teor, em peso, de sacarose, igual ou superior a 60 % (incluindo o açúcar invertido expresso em sacarose) | 6,3 + 30,9 €/100 kg/net MAX 18,2 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1704 10 10** | – – De teor, em peso, de sacarose, inferior a 60 % (incluindo o açúcar invertido expresso em sacarose) | 6,2 + 27,1 €/100 kg/net MAX 17,9 [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
+| **1704 10 90** | – – De teor, em peso, de sacarose, igual ou superior a 60 % (incluindo o açúcar invertido expresso em sacarose) | 6,3 + 30,9 €/100 kg/net MAX 18,2 [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 | **1704 90** | – **Outros:** |  |  |
-| **1704 90 10** | – – Extratos de alcaçuz que contenham, em peso, mais de 10 % de sacarose, sem adição de outras matérias | 13,4 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
-| **1704 90 30** | – – Chocolate branco | 9,1 + 45,1 €/100 kg/net MAX 18,9 + 16,5 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) | — |
+| **1704 90 10** | – – Extratos de alcaçuz que contenham, em peso, mais de 10 % de sacarose, sem adição de outras matérias | 13,4 [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
+| **1704 90 30** | – – Chocolate branco | 9,1 + 45,1 €/100 kg/net MAX 18,9 + 16,5 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) | — |
 |  | – – Outros: |  |  |
-| **1704 90 51** | – – – Pastas e massas, incluindo o maçapão, em embalagens imediatas de conteúdo líquido igual ou superior a 1 kg | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
-| **1704 90 55** | – – – Pastilhas para a garganta e rebuçados para a tosse | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
-| **1704 90 61** | – – – Drageias e doçarias semelhantes em forma de drageia | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
+| **1704 90 51** | – – – Pastas e massas, incluindo o maçapão, em embalagens imediatas de conteúdo líquido igual ou superior a 1 kg | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
+| **1704 90 55** | – – – Pastilhas para a garganta e rebuçados para a tosse | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
+| **1704 90 61** | – – – Drageias e doçarias semelhantes em forma de drageia | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
 |  | – – – Outros: |  |  |
-| **1704 90 65** | – – – – Gomas e outras doçarias à base de gelificantes incluindo as pastas de frutas sob a forma de doçarias | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
-| **1704 90 71** | – – – – Rebuçados de açúcar cozido, mesmo recheados | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
-| **1704 90 75** | – – – – Caramelos | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
+| **1704 90 65** | – – – – Gomas e outras doçarias à base de gelificantes incluindo as pastas de frutas sob a forma de doçarias | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
+| **1704 90 71** | – – – – Rebuçados de açúcar cozido, mesmo recheados | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
+| **1704 90 75** | – – – – Caramelos | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
 |  | – – – – Outros: |  |  |
-| **1704 90 81** | – – – – – Obtidos por compressão | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
-| **1704 90 99** | – – – – – Outros | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0097) | — |
-| (^1^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) Esta taxa aplica-se aos açúcares em bruto com um rendimento de 92 %. (^3^) Contingente pautal OMC. (^4^) Por cada 1 %, em peso, de sacarose, incluindo o teor de outros açúcares calculados em sacarose (ver Nota complementar 4 (NC)). (^5^) Ver anexo 1. |  |  |  |
+| **1704 90 81** | – – – – – Obtidos por compressão | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
+| **1704 90 99** | – – – – – Outros | (9 + EA) MAX (18,7 + AD S/Z) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0095) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0097) | — |
+| (^1^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1, ELI: http://data.europa.eu/eli/reg/2013/952/oj)). (^2^) Este direito aplica-se aos açúcares em bruto com um rendimento de 92 %. (^3^) Contingente pautal OMC. (^4^) Por cada 1 %, em peso, de sacarose, incluindo o teor de outros açúcares calculados em sacarose (ver Nota complementar 4 (NC)). (^5^) Ver anexo 1. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -307,35 +307,35 @@ b) As preparações das posições 0403, 1901, 1902, 1904, 1905, 2105, 2202, 220
 | **1805 00 00** | **Cacau em pó, sem adição de açúcar ou de outros edulcorantes** | 8 | — |
 | **1806** | **Chocolate e outras preparações alimentícias que contenham cacau:** |  |  |
 | **1806 10** | – **Cacau em pó, com adição de açúcar ou de outros edulcorantes:** |  |  |
-| **1806 10 15** | – – Que não contenha ou que contenha menos de 5%, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose | 8 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
-| **1806 10 20** | – – De teor, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose, igual ou superior a 5%, mas inferior a 65% | 8 + 25,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
-| **1806 10 30** | – – De teor, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose, igual ou superior a 65%, mas inferior a 80% | 8 + 31,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
-| **1806 10 90** | – – De teor, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose, igual ou superior a 80% | 8 + 41,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
+| **1806 10 15** | – – Que não contenha ou que contenha menos de 5%, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose | 8 [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
+| **1806 10 20** | – – De teor, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose, igual ou superior a 5%, mas inferior a 65% | 8 + 25,2 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
+| **1806 10 30** | – – De teor, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose, igual ou superior a 65%, mas inferior a 80% | 8 + 31,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
+| **1806 10 90** | – – De teor, em peso, de sacarose (incluindo o açúcar invertido expresso em sacarose) ou de isoglicose, expresso igualmente em sacarose, igual ou superior a 80% | 8 + 41,9 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
 | **1806 20** | – **Outras preparações em blocos ou em barras, de peso superior a 2 kg, ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo superior a 2 kg:** |  |  |
-| **1806 20 10** | – – De teor, em peso, de manteiga de cacau, igual ou superior a 31% ou de teor total, em peso, de manteiga de cacau e de matérias gordas provenientes do leite, igual ou superior a 31% | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
-| **1806 20 30** | – – De teor total, em peso, de manteiga de cacau e de matérias gordas provenientes do leite, igual ou superior a 25%, mas inferior a 31% | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
+| **1806 20 10** | – – De teor, em peso, de manteiga de cacau, igual ou superior a 31% ou de teor total, em peso, de manteiga de cacau e de matérias gordas provenientes do leite, igual ou superior a 31% | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
+| **1806 20 30** | – – De teor total, em peso, de manteiga de cacau e de matérias gordas provenientes do leite, igual ou superior a 25%, mas inferior a 31% | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
 |  | – – Outras: |  |  |
-| **1806 20 50** | – – – De teor, em peso, de manteiga de cacau, igual ou superior a 18% | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
-| **1806 20 70** | – – – Preparações denominadas “*chocolate milk crumb*” | 15,4 + EA [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
-| **1806 20 80** | – – – Cobertura de cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
-| **1806 20 95** | – – – Outras | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
+| **1806 20 50** | – – – De teor, em peso, de manteiga de cacau, igual ou superior a 18% | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
+| **1806 20 70** | – – – Preparações denominadas “*chocolate milk crumb*” | 15,4 + EA [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
+| **1806 20 80** | – – – Cobertura de cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
+| **1806 20 95** | – – – Outras | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
 |  | – **Outros, em tabletes, barras e paus:** |  |  |
-| **1806 31 00** | – – **Recheados** | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) | — |
+| **1806 31 00** | – – **Recheados** | (8,3 + EA) MAX (18,7 + AD S/Z) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) | — |
 | **1806 32** | – – **Não recheados:** |  |  |
-| **1806 32 10** | – – – Adicionados de cereais, nozes ou outras frutas | (8,3 + EA) MAX (18,7 + AD S/Z [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
-| **1806 32 90** | – – – Outros | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
+| **1806 32 10** | – – – Adicionados de cereais, nozes ou outras frutas | (8,3 + EA) MAX (18,7 + AD S/Z [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
+| **1806 32 90** | – – – Outros | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
 | **1806 90** | – **Outros:** |  |  |
 |  | – – Chocolate e artigos de chocolate: |  |  |
 |  | – – – Bombons de chocolate (denominados *pralines*), mesmo recheados: |  |  |
-| **1806 90 11** | – – – – Que contenham álcool | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
-| **1806 90 19** | – – – – Outros | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
+| **1806 90 11** | – – – – Que contenham álcool | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
+| **1806 90 19** | – – – – Outros | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
 |  | – – – Outros: |  |  |
-| **1806 90 31** | – – – – Recheados | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
-| **1806 90 39** | – – – – Não recheados | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
-| **1806 90 50** | – – Produtos de confeitaria e respetivos sucedâneos fabricados a partir de substitutos do açúcar, que contenham cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
-| **1806 90 60** | – – Pastas de barrar (espalhar), que contenham cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
-| **1806 90 70** | – – Preparações para bebidas, que contenham cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
-| **1806 90 90** | – – Outros | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0099) | — |
+| **1806 90 31** | – – – – Recheados | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
+| **1806 90 39** | – – – – Não recheados | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
+| **1806 90 50** | – – Produtos de confeitaria e respetivos sucedâneos fabricados a partir de substitutos do açúcar, que contenham cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
+| **1806 90 60** | – – Pastas de barrar (espalhar), que contenham cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
+| **1806 90 70** | – – Preparações para bebidas, que contenham cacau | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
+| **1806 90 90** | – – Outros | (8,3 + EA) MAX (18,7 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0098) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0099) | — |
 | (^1^) Contingente pautal OMC. (^2^) Ver anexo 1. |  |  |  |
 
 1. O presente Capítulo não compreende:
@@ -372,50 +372,50 @@ b) “Farinhas e sêmolas”:
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **1901** | **Extratos de malte; preparações alimentícias de farinhas, grumos, sêmolas, amidos, féculas ou de extratos de malte, que não contenham cacau ou que contenham menos de 40 %, em peso, de cacau, calculado sobre uma base totalmente desengordurada, não especificadas nem compreendidas noutras posições; preparações alimentícias de produtos das posições 0401 a 0404, que não contenham cacau ou que contenham menos de 5 %, em peso, de cacau, calculado sobre uma base totalmente desengordurada, não especificadas nem compreendidas noutras posições:** |  |  |
-| **1901 10 00** | – **Preparações para alimentação de lactentes e crianças de tenra idade, acondicionadas para venda a retalho** | 7,6 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
-| **1901 20 00** | – **Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 1905** | 7,6 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1901 10 00** | – **Preparações para alimentação de lactentes e crianças de tenra idade, acondicionadas para venda a retalho** | 7,6 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
+| **1901 20 00** | – **Misturas e pastas para a preparação de produtos de padaria, pastelaria e da indústria de bolachas e biscoitos, da posição 1905** | 7,6 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 | **1901 90** | – **Outros:** |  |  |
 |  | – – Extratos de malte: |  |  |
 | **1901 90 11** | – – – De teor, em extrato seco, igual ou superior a 90 %, em peso | 5,1 + 18 €/100 kg/net | — |
 | **1901 90 19** | – – – Outros | 5,1 + 14,7 €/100 kg/net | — |
 |  | – – Outros: |  |  |
 | **1901 90 91** | – – – Que não contenham matérias gordas provenientes do leite, sacarose, isoglicose, glicose, amido ou fécula, ou que contenham, em peso, menos de 1,5 % de matérias gordas provenientes do leite, menos de 5 % de sacarose (incluindo o açúcar invertido) ou de isoglicose, menos de 5 % de glicose ou amido ou fécula, excluindo as preparações alimentícias em pó de produtos das posições 0401 a 0404 | 12,8 | — |
-| **1901 90 95** | – – – Preparações alimentícias em pó, constituídas por uma mistura de leite desnatado e/ou soro de leite e gorduras/óleos vegetais, com um teor de matérias gordas não superior a 30 %, em peso | 7,6 + EA [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
-| **1901 90 99** | – – – Outros | 7,6 + EA [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1901 90 95** | – – – Preparações alimentícias em pó, constituídas por uma mistura de leite desnatado e/ou soro de leite e gorduras/óleos vegetais, com um teor de matérias gordas não superior a 30 %, em peso | 7,6 + EA [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
+| **1901 90 99** | – – – Outros | 7,6 + EA [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 | **1902** | **Massas alimentícias, mesmo cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, tais como esparguete, macarrão, aletria, lasanha, nhoque, ravióli e canelone; cuscuz, mesmo preparado:** |  |  |
 |  | – **Massas alimentícias não cozidas, nem recheadas, nem preparadas de outro modo:** |  |  |
-| **1902 11 00** | – – **Que contenham ovos** | 7,7 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1902 11 00** | – – **Que contenham ovos** | 7,7 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | **1902 19** | – – **Outras:** |  |  |
-| **1902 19 10** | – – – Que não contenham farinha nem sêmola de trigo mole | 7,7 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1902 19 90** | – – – Outras | 7,7 + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1902 19 10** | – – – Que não contenham farinha nem sêmola de trigo mole | 7,7 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1902 19 90** | – – – Outras | 7,7 + 21,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | **1902 20** | – **Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo):** |  |  |
 | **1902 20 10** | – – Que contenham, em peso, mais de 20 % de peixes e crustáceos, moluscos e outros invertebrados aquáticos | 8,5 | — |
 | **1902 20 30** | – – Que contenham, em peso, mais de 20 % de enchidos e produtos semelhantes, de carnes e miudezas de qualquer espécie, incluindo as gorduras de qualquer natureza ou origem | 54,3 €/100 kg/net | — |
 |  | – – Outras: |  |  |
-| **1902 20 91** | – – – Cozidas | 8,3 + 6,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1902 20 99** | – – – Outras | 8,3 + 17,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1902 20 91** | – – – Cozidas | 8,3 + 6,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1902 20 99** | – – – Outras | 8,3 + 17,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | **1902 30** | – **Outras massas alimentícias:** |  |  |
-| **1902 30 10** | – – Secas | 6,4 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1902 30 90** | – – Outras | 6,4 + 9,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1902 30 10** | – – Secas | 6,4 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1902 30 90** | – – Outras | 6,4 + 9,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | **1902 40** | – **Cuscuz:** |  |  |
-| **1902 40 10** | – – Não preparado | 7,7 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1902 40 90** | – – Outro | 6,4 + 9,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1903 00 00** | **Tapioca e seus sucedâneos preparados a partir de féculas, em flocos, grumos, grãos, pérolas ou formas semelhantes** | 6,4 + 15,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1902 40 10** | – – Não preparado | 7,7 + 24,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1902 40 90** | – – Outro | 6,4 + 9,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1903 00 00** | **Tapioca e seus sucedâneos preparados a partir de féculas, em flocos, grumos, grãos, pérolas ou formas semelhantes** | 6,4 + 15,1 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | **1904** | **Produtos à base de cereais, obtidos por expansão ou por torrefação (flocos de milho (*corn flakes*), por exemplo); cereais (exceto milho) em grãos ou sob a forma de flocos ou de outros grãos trabalhados (com exceção da farinha, do grumo e da sêmola), pré-cozidos ou preparados de outro modo, não especificados nem compreendidos noutras posições:** |  |  |
 | **1904 10** | – **Produtos à base de cereais, obtidos por expansão ou por torrefação:** |  |  |
 | **1904 10 10** | – – À base de milho | 3,8 + 20 €/100 kg/net | — |
 | **1904 10 30** | – – À base de arroz | 5,1 + 46 €/100 kg/net | — |
 | **1904 10 90** | – – Outros | 5,1 + 33,6 €/100 kg/net | — |
 | **1904 20** | – **Preparações alimentícias obtidas a partir de flocos de cereais não torrados ou de misturas de flocos de cereais não torrados com flocos de cereais torrados ou expandidos:** |  |  |
-| **1904 20 10** | – – Preparações de tipo *Müsli* à base de flocos de cereais não torrados | 9 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1904 20 10** | – – Preparações de tipo *Müsli* à base de flocos de cereais não torrados | 9 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 |  | – – Outros: |  |  |
 | **1904 20 91** | – – – À base de milho | 3,8 + 20 €/100 kg/net | — |
 | **1904 20 95** | – – – À base de arroz | 5,1 + 46 €/100 kg/net | — |
 | **1904 20 99** | – – – Outros | 5,1 + 33,6 €/100 kg/net | — |
-| **1904 30 00** | – **Trigo *bulgur*** | 8,3 + 25,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1904 30 00** | – **Trigo *bulgur*** | 8,3 + 25,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | **1904 90** | – **Outros:** |  |  |
 | **1904 90 10** | – – À base de arroz | 8,3 + 46 €/100 kg/net | — |
-| **1904 90 80** | – – Outros | 8,3 + 25,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1904 90 80** | – – Outros | 8,3 + 25,7 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | **1905** | **Produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos, mesmo adicionados de cacau; hóstias, cápsulas vazias para medicamentos, obreias, pastas secas de farinha, amido ou fécula, em folhas, e produtos semelhantes:** |  |  |
 | **1905 10 00** | – **Pão crocante denominado *knäckebrot*** | 5,8 + 13 €/100 kg/net | — |
 | **1905 20** | – **Pão de especiarias:** |  |  |
@@ -425,35 +425,35 @@ b) “Farinhas e sêmolas”:
 |  | – **Bolachas e biscoitos, adicionados de edulcorantes; *waffles* e *wafers*:** |  |  |
 | **1905 31** | – – **Bolachas e biscoitos, adicionados de edulcorantes:** |  |  |
 |  | – – – Total ou parcialmente revestidos ou recobertos de chocolate ou de outras preparações que contenham cacau: |  |  |
-| **1905 31 11** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 85 g | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
-| **1905 31 19** | – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1905 31 11** | – – – – Em embalagens imediatas de conteúdo líquido não superior a 85 g | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
+| **1905 31 19** | – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 |  | – – – Outros: |  |  |
-| **1905 31 30** | – – – – De teor, em peso, de matérias gordas provenientes do leite, igual ou superior a 8 % | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1905 31 30** | – – – – De teor, em peso, de matérias gordas provenientes do leite, igual ou superior a 8 % | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 |  | – – – – Outros: |  |  |
-| **1905 31 91** | – – – – – Bolachas e biscoitos, duplos, recheados | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
-| **1905 31 99** | – – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1905 31 91** | – – – – – Bolachas e biscoitos, duplos, recheados | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
+| **1905 31 99** | – – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 | **1905 32** | – – ***Waffles* e *wafers*:** |  |  |
-| **1905 32 05** | – – – De teor, em peso, de água superior a 10 % | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1905 32 05** | – – – De teor, em peso, de água superior a 10 % | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 |  | – – – Outros: |  |  |
 |  | – – – – Total ou parcialmente revestidos ou recobertos de chocolate ou de outras preparações que contenham cacau: |  |  |
-| **1905 32 11** | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 85 g | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
-| **1905 32 19** | – – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1905 32 11** | – – – – – Em embalagens imediatas de conteúdo líquido não superior a 85 g | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
+| **1905 32 19** | – – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 |  | – – – – Outros: |  |  |
-| **1905 32 91** | – – – – – Salgados, mesmo recheados | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
-| **1905 32 99** | – – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1905 32 91** | – – – – – Salgados, mesmo recheados | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
+| **1905 32 99** | – – – – – Outros | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 | **1905 40** | – **Tostas (torradas), pão torrado e produtos semelhantes torrados:** |  |  |
-| **1905 40 10** | – – Tostas | 9,7 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
-| **1905 40 90** | – – Outros | 9,7 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) | — |
+| **1905 40 10** | – – Tostas | 9,7 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
+| **1905 40 90** | – – Outros | 9,7 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) | — |
 | **1905 90** | – **Outros:** |  |  |
-| **1905 90 10** | – – Pão ázimo (*mazoth*) | 3,8 + 15,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1905 90 20** | – – Hóstias, cápsulas vazias para medicamentos, obreias, pastas secas de farinha, amido ou fécula em folhas e produtos semelhantes | 4,5 + 60,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1905 90 10** | – – Pão ázimo (*mazoth*) | 3,8 + 15,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1905 90 20** | – – Hóstias, cápsulas vazias para medicamentos, obreias, pastas secas de farinha, amido ou fécula em folhas e produtos semelhantes | 4,5 + 60,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 |  | – – Outros: |  |  |
-| **1905 90 30** | – – – Pão sem adição de mel, ovos, queijo ou frutas, de teor de açúcares e de matérias gordas não superior, cada um, a 5 %, em peso, sobre a matéria seca | 9,7 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1905 90 45** | – – – Bolachas e biscoitos | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1905 90 55** | – – – Produtos extrudidos ou expandidos, salgados ou aromatizados | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1905 90 30** | – – – Pão sem adição de mel, ovos, queijo ou frutas, de teor de açúcares e de matérias gordas não superior, cada um, a 5 %, em peso, sobre a matéria seca | 9,7 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1905 90 45** | – – – Bolachas e biscoitos | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1905 90 55** | – – – Produtos extrudidos ou expandidos, salgados ou aromatizados | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 |  | – – – Outros: |  |  |
-| **1905 90 70** | – – – – Que contenham, em peso, 5 % ou mais de sacarose, açúcar invertido ou isoglicose | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
-| **1905 90 80** | – – – – Outros | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0101) | — |
+| **1905 90 70** | – – – – Que contenham, em peso, 5 % ou mais de sacarose, açúcar invertido ou isoglicose | (9 + EA) MAX (24,2 + AD S/Z) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
+| **1905 90 80** | – – – – Outros | (9 + EA) MAX (20,7 + AD F/M) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0100) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0101) | — |
 | (^1^) Ver anexo 1. (^2^) Contingente pautal OMC. |  |  |  |
 
 1. O presente Capítulo não compreende:
@@ -486,7 +486,7 @@ e) As preparações alimentícias compostas homogeneizadas, da posição 2104.
 
 *1.* *São considerados como produtos da posição 2001 unicamente os produtos hortícolas, fruta e outras partes comestíveis de plantas, preparados ou conservados em vinagre ou em ácido acético, que contenham 0,5 % ou mais, em peso, de ácido volátil livre calculado como ácido acético. Por outro lado, os cogumelos classificados na subposição 2001 90 50 não podem conter um teor de sal superior a 2,5 %, em peso.*
 
-*2.* **a)* *O teor de açúcares diversos, expresso em sacarose («teor de açúcares» ), dos produtos referidos no presente Capítulo corresponde à indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0102))] e multiplicada por um dos seguintes fatores:* *— *0,93 para os produtos das subposições 2008 20 a 2008 80, 2008 93, 2008 97 e 2008 99;* — *0,95 para os produtos das outras posições.** *Contudo, o teor de açúcares diversos, expresso em sacarose (“teor de açúcares” ), dos seguintes produtos classificados no presente Capítulo:* *— *produtos fabricados à base de algas marinhas e outras algas preparadas ou conservadas por processos não previstos no Capítulo 12;** *— *produtos fabricados à base de raízes de mandioca, de araruta e de salepo, tupinambos, batatas-doces e raízes ou tubérculos semelhantes, com elevado teor de fécula ou de inulina, da posição 0714;** *— *produtos fabricados à base de folhas de videira;** *corresponde ao valor resultante de um cálculo efetuado com base em medições que foram obtidas mediante a aplicação do método da cromatografia líquida de alta eficiência (o “método HPLC” ), de acordo com a seguinte fórmula:* *S + (G + F) × 0,95;* *em que:* *“S” é o teor de sacarose determinado pelo método HPLC;* *“F” é o teor de frutose (levulose) determinado pelo método HPLC;* *“G” é o teor de glicose determinado pelo método HPLC.* *b)* *A expressão «valor Brix» mencionada nas subposições da posição 2009 corresponde à indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 ([^20^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0103))].**
+*2.* **a)* *O teor de açúcares diversos, expresso em sacarose («teor de açúcares» ), dos produtos referidos no presente Capítulo corresponde à indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0102))] e multiplicada por um dos seguintes fatores:* *— *0,93 para os produtos das subposições 2008 20 a 2008 80, 2008 93, 2008 97 e 2008 99;* — *0,95 para os produtos das outras posições.** *Contudo, o teor de açúcares diversos, expresso em sacarose (“teor de açúcares” ), dos seguintes produtos classificados no presente Capítulo:* *— *produtos fabricados à base de algas marinhas e outras algas preparadas ou conservadas por processos não previstos no Capítulo 12;** *— *produtos fabricados à base de raízes de mandioca, de araruta e de salepo, tupinambos, batatas-doces e raízes ou tubérculos semelhantes, com elevado teor de fécula ou de inulina, da posição 0714;** *— *produtos fabricados à base de folhas de videira;** *corresponde ao valor resultante de um cálculo efetuado com base em medições que foram obtidas mediante a aplicação do método da cromatografia líquida de alta eficiência (o “método HPLC” ), de acordo com a seguinte fórmula:* *S + (G + F) × 0,95;* *em que:* *“S” é o teor de sacarose determinado pelo método HPLC;* *“F” é o teor de frutose (levulose) determinado pelo método HPLC;* *“G” é o teor de glicose determinado pelo método HPLC.* *b)* *A expressão «valor Brix» mencionada nas subposições da posição 2009 corresponde à indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 ([^20^](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0103))].**
 
 *3.* *Os produtos das posições 2008 20 a 2008 80, 2008 93, 2008 97 e 2008 99 consideram-se como sendo “com adição de açúcar”, quando o seu teor de açúcares for superior, em peso, a uma das percentagens indicadas seguidamente, consoante a espécie de fruta ou partes comestíveis de plantas:*
 
@@ -512,9 +512,9 @@ a) *O teor de açúcares de adição dos produtos da posição 2009 corresponde 
 
 b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não superior a 67 e que contenham menos de 50 %, em peso, de sumos (sucos) de fruta perdem o caráter original de sumo (suco) de fruta da posição 2009.*
 
-*6.* *Para efeitos das subposições 2009 69 51 e 2009 69 71, considera-se como «sumo (suco) de uvas (compreendendo o mosto de uvas) concentrado» o sumo (suco) (compreendendo o mosto) de uvas cuja indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 ([^21^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0104))] seja igual ou superior a 50,9 %.*
+*6.* *Para efeitos das subposições 2009 69 51 e 2009 69 71, considera-se como «sumo (suco) de uvas (compreendendo o mosto de uvas) concentrado» o sumo (suco) (compreendendo o mosto) de uvas cuja indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 ([^21^](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0104))] seja igual ou superior a 50,9 %.*
 
-*7.* *Na aceção das subposições 2001 90 92, 2006 00 35, 2006 00 91, 2007 10 91, 2007 99 93, 2008 97 03, 2008 97 05, 2008 97 12, 2008 97 16, 2008 97 32, 2008 97 36, 2008 97 51, 2008 97 72, 2008 97 76, 2008 97 92, 2008 97 94, 2008 97 97, 2008 99 24, 2008 99 31, 2008 99 36, 2008 99 38, 2008 99 48, 2008 99 63, 2009 89 34, 2009 89 36, 2009 89 73, 2009 89 85, 2009 89 88, 2009 89 97, 2009 90 92, 2009 90 95 e 2009 90 97 considera-se “fruta tropical” as goiabas, mangas, mangostões, papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e os pitaiaiás.*
+*7.* *Na aceção das subposições 2001 90 92, 2006 00 35, 2006 00 91, 2007 10 91, 2007 99 93, 2008 97 03, 2008 97 05, 2008 97 12, 2008 97 16, 2008 97 32, 2008 97 36, 2008 97 51, 2008 97 72, 2008 97 76, 2008 97 92, 2008 97 94, 2008 97 97, 2008 99 24, 2008 99 31, 2008 99 36, 2008 99 38, 2008 99 48, 2008 99 63, 2009 89 34, 2009 89 36, 2009 89 73, 2009 89 85, 2009 89 88, 2009 89 97, 2009 90 92, 2009 90 95 e 2009 90 97 considera-se “fruta tropical” as goiabas, mangas, mangostões, papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e as pitaias.*
 
 *8.* *Na aceção das subposições 2001 90 92, 2006 00 35, 2006 00 91, 2007 99 93, 2008 19 12, 2008 19 92, 2008 97 03, 2008 97 05, 2008 97 12, 2008 97 16, 2008 97 32, 2008 97 36, 2008 97 51, 2008 97 72, 2008 97 76, 2008 97 92, 2008 97 94 e 2008 97 97 consideram-se “nozes tropicais” os cocos, castanhas de caju, castanhas-do-brasil (castanha-do-pará), nozes-de-areca (ou de bétele), de cola e de macadâmia.*
 
@@ -528,8 +528,8 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2001 90** | – **Outros:** |  |  |
 | **2001 90 10** | – – *Chutney* de manga | Isenção | — |
 | **2001 90 20** | – – Fruta do género *Capsicum*, exceto pimentos doces ou pimentões | 5 | — |
-| **2001 90 30** | – – Milho doce (*Zea mays* var. *saccharata*) | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0105) | — |
-| **2001 90 40** | – – Inhames, batatas-doces e partes comestíveis semelhantes de plantas, de teor, em peso, de amido ou de fécula, igual ou superior a 5 % | 8,3 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0105) | — |
+| **2001 90 30** | – – Milho doce (*Zea mays* var. *saccharata*) | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0105) | — |
+| **2001 90 40** | – – Inhames, batatas-doces e partes comestíveis semelhantes de plantas, de teor, em peso, de amido ou de fécula, igual ou superior a 5 % | 8,3 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0105) | — |
 | **2001 90 50** | – – Cogumelos | 16 | — |
 | **2001 90 65** | – – Azeitonas | 16 | — |
 | **2001 90 70** | – – Pimentos doces ou pimentões | 16 | — |
@@ -552,8 +552,8 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2002 90 80** | – – De teor, em peso, de matéria seca, superior a 34 % | 14,4 | — |
 | **2003** | **Cogumelos e trufas, preparados ou conservados, exceto em vinagre ou em ácido acético:** |  |  |
 | **2003 10** | – **Cogumelos do género *Agaricus*:** |  |  |
-| **2003 10 20** | – – Conservados provisoriamente, cozidos por inteiro | 18,4 + 191 €/100 kg/net eda [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | kg/net eda |
-| **2003 10 30** | – – Outros | 18,4 + 222 €/100 kg/net eda [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | kg/net eda |
+| **2003 10 20** | – – Conservados provisoriamente, cozidos por inteiro | 18,4 + 191 €/100 kg/net eda [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | kg/net eda |
+| **2003 10 30** | – – Outros | 18,4 + 222 €/100 kg/net eda [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | kg/net eda |
 | **2003 90** | – **Outros:** |  |  |
 | **2003 90 10** | – – Trufas | 14,4 | — |
 | **2003 90 90** | – – Outros | 18,4 | — |
@@ -561,10 +561,10 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2004 10** | – **Batatas:** |  |  |
 | **2004 10 10** | – – Simplesmente cozidas | 14,4 | — |
 |  | – – Outras: |  |  |
-| **2004 10 91** | – – – Sob a forma de farinhas, sêmolas ou flocos | 7,6 + EA [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0107) | — |
+| **2004 10 91** | – – – Sob a forma de farinhas, sêmolas ou flocos | 7,6 + EA [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0107) | — |
 | **2004 10 99** | – – – Outras | 17,6 | — |
 | **2004 90** | – **Outros produtos hortícolas e misturas de produtos hortícolas:** |  |  |
-| **2004 90 10** | – – Milho doce (*Zea mays* var. *saccharata*) | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0105) | — |
+| **2004 90 10** | – – Milho doce (*Zea mays* var. *saccharata*) | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0105) | — |
 | **2004 90 30** | – – Chucrute, alcaparras e azeitonas | 16 | — |
 | **2004 90 50** | – – Ervilhas (*Pisum sativum*) e feijão verde | 19,2 | — |
 |  | – – Outros, incluindo as misturas: |  |  |
@@ -573,7 +573,7 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2005** | **Outros produtos hortícolas preparados ou conservados, exceto em vinagre ou em ácido acético, não congelados, com exceção dos produtos da posição 2006:** |  |  |
 | **2005 10 00** | – **Produtos hortícolas homogeneizados** | 17,6 | — |
 | **2005 20** | – **Batatas:** |  |  |
-| **2005 20 10** | – – Sob a forma de farinhas, sêmolas ou flocos | 8,8 + EA [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0107) | — |
+| **2005 20 10** | – – Sob a forma de farinhas, sêmolas ou flocos | 8,8 + EA [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0107) | — |
 |  | – – Outras: |  |  |
 | **2005 20 20** | – – – Rodelas finas, fritas, mesmo salgadas ou aromatizadas, em embalagens hermeticamente fechadas, próprias para alimentação nesse estado | 14,1 | — |
 | **2005 20 80** | – – – Outras | 14,1 | — |
@@ -583,7 +583,7 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2005 59 00** | – – **Outros** | 19,2 | — |
 | **2005 60 00** | – **Espargos** | 17,6 | — |
 | **2005 70 00** | – **Azeitonas** | 12,8 | kg/net eda |
-| **2005 80 00** | – **Milho doce (*Zea mays* var. *saccharata*)** | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0105) | — |
+| **2005 80 00** | – **Milho doce (*Zea mays* var. *saccharata*)** | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0105) | — |
 |  | – **Outros produtos hortícolas e misturas de produtos hortícolas:** |  |  |
 | **2005 91 00** | – – **Rebentos (brotos) de bambu** | 17,6 | — |
 | **2005 99** | – – **Outros:** |  |  |
@@ -616,7 +616,7 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2007 91 90** | – – – Outros | 21,6 | — |
 | **2007 99** | – – **Outros:** |  |  |
 |  | – – – De teor de açúcares superior a 30 %, em peso: |  |  |
-| **2007 99 10** | – – – – Purés e pastas de ameixas, em embalagens imediatas de conteúdo líquido superior a 100 kg, destinados a transformação industrial [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0108) | 22,4 | — |
+| **2007 99 10** | – – – – Purés e pastas de ameixas, em embalagens imediatas de conteúdo líquido superior a 100 kg, destinados a transformação industrial [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0108) | 22,4 | — |
 | **2007 99 20** | – – – – Purés e pastas de castanhas | 24 + 19,7 €/100 kg/net | — |
 |  | – – – – Outros: |  |  |
 | **2007 99 31** | – – – – – De cerejas | 24 + 23 €/100 kg/net | — |
@@ -652,27 +652,27 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2008 20** | – **Ananases (abacaxis):** |  |  |
 |  | – – Com adição de álcool: |  |  |
 |  | – – – Em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
-| **2008 20 11** | – – – – De teor de açúcares superior a 17 %, em peso | 25,6 + 2,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 20 19** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 20 11** | – – – – De teor de açúcares superior a 17 %, em peso | 25,6 + 2,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 20 19** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Em embalagens imediatas de conteúdo líquido não superior a 1 kg: |  |  |
-| **2008 20 31** | – – – – De teor de açúcares superior a 19 %, em peso | 25,6 + 2,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 20 39** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 20 31** | – – – – De teor de açúcares superior a 19 %, em peso | 25,6 + 2,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 20 39** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Sem adição de álcool: |  |  |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 | **2008 20 51** | – – – – De teor de açúcares superior a 17 %, em peso | 19,2 | — |
 | **2008 20 59** | – – – – Outros | 17,6 | — |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido não superior a 1 kg: |  |  |
-| **2008 20 71** | – – – – De teor de açúcares superior a 19 %, em peso | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 20 71** | – – – – De teor de açúcares superior a 19 %, em peso | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 | **2008 20 79** | – – – – Outros | 19,2 | — |
 | **2008 20 90** | – – – Sem adição de açúcar | 18,4 | — |
 | **2008 30** | – **Citrinos (citros):** |  |  |
 |  | – – Com adição de álcool: |  |  |
 |  | – – – De teor de açúcares superior a 9 %, em peso: |  |  |
-| **2008 30 11** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 30 19** | – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 30 11** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 30 19** | – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Outros: |  |  |
-| **2008 30 31** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 30 39** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 30 31** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 30 39** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Sem adição de álcool: |  |  |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 | **2008 30 51** | – – – – Pedaços de toranjas e pomelos | 15,2 | — |
@@ -681,20 +681,20 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido não superior a 1 kg: |  |  |
 | **2008 30 71** | – – – – Pedaços de toranjas e pomelos | 15,2 | — |
 | **2008 30 75** | – – – – Mandarinas (incluindo as tangerinas e as *satsumas*); clementinas, *wilkings* e outros citrinos (citros) híbridos semelhantes | 17,6 | — |
-| **2008 30 79** | – – – – Outros | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 30 79** | – – – – Outros | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 | **2008 30 90** | – – – Sem adição de açúcar | 18,4 | — |
 | **2008 40** | – **Peras:** |  |  |
 |  | – – Com adição de álcool: |  |  |
 |  | – – – Em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 |  | – – – – De teor de açúcares superior a 13 %, em peso: |  |  |
-| **2008 40 11** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 40 19** | – – – – – Outras | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 40 11** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 40 19** | – – – – – Outras | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – – Outras: |  |  |
-| **2008 40 21** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 40 29** | – – – – – Outras | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 40 21** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 40 29** | – – – – – Outras | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Em embalagens imediatas de conteúdo líquido não superior a 1 kg: |  |  |
-| **2008 40 31** | – – – – De teor de açúcares superior a 15 %, em peso | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 40 39** | – – – – Outras | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 40 31** | – – – – De teor de açúcares superior a 15 %, em peso | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 40 39** | – – – – Outras | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Sem adição de álcool: |  |  |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 | **2008 40 51** | – – – – De teor de açúcares superior a 13 %, em peso | 17,6 | — |
@@ -707,36 +707,36 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 |  | – – Com adição de álcool: |  |  |
 |  | – – – Em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 |  | – – – – De teor de açúcares superior a 13 %, em peso: |  |  |
-| **2008 50 11** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 50 19** | – – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 50 11** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 50 19** | – – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – – Outros: |  |  |
-| **2008 50 31** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 50 39** | – – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 50 31** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 50 39** | – – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Em embalagens imediatas de conteúdo líquido não superior a 1 kg: |  |  |
-| **2008 50 51** | – – – – De teor de açúcares superior a 15 %, em peso | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 50 59** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 50 51** | – – – – De teor de açúcares superior a 15 %, em peso | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 50 59** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Sem adição de álcool: |  |  |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 | **2008 50 61** | – – – – De teor de açúcares superior a 13 %, em peso | 19,2 | — |
 | **2008 50 69** | – – – – Outros | 17,6 | — |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido não superior a 1 kg: |  |  |
-| **2008 50 71** | – – – – De teor de açúcares superior a 15 %, em peso | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 50 71** | – – – – De teor de açúcares superior a 15 %, em peso | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 | **2008 50 79** | – – – – Outros | 19,2 | — |
 |  | – – – Sem adição de açúcar, em embalagens imediatas de conteúdo líquido: |  |  |
 | **2008 50 92** | – – – – De 5 kg ou mais | 13,6 | — |
-| **2008 50 98** | – – – – De menos de 5 kg | 18,4 [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0109) | — |
+| **2008 50 98** | – – – – De menos de 5 kg | 18,4 [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0109) | — |
 | **2008 60** | – **Cerejas:** |  |  |
 |  | – – Com adição de álcool: |  |  |
 |  | – – – De teor de açúcares superior a 9 %, em peso: |  |  |
-| **2008 60 11** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 60 19** | – – – – Outras | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 60 11** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 60 19** | – – – – Outras | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Outras: |  |  |
-| **2008 60 31** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 60 39** | – – – – Outras | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 60 31** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 60 39** | – – – – Outras | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Sem adição de álcool: |  |  |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido: |  |  |
 | **2008 60 50** | – – – – Superior a 1 kg | 17,6 | — |
-| **2008 60 60** | – – – – Não superior a 1 kg | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 60 60** | – – – – Não superior a 1 kg | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Sem adição de açúcar, em embalagens imediatas de conteúdo líquido: |  |  |
 | **2008 60 70** | – – – – De 4,5 kg ou mais | 18,4 | — |
 | **2008 60 90** | – – – – De menos de 4,5 kg | 18,4 | — |
@@ -744,14 +744,14 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 |  | – – Com adição de álcool: |  |  |
 |  | – – – Em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 |  | – – – – De teor de açúcares superior a 13 %, em peso: |  |  |
-| **2008 70 11** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 70 19** | – – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 70 11** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 70 19** | – – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – – Outros: |  |  |
-| **2008 70 31** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 70 39** | – – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 70 31** | – – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 70 39** | – – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Em embalagens imediatas de conteúdo líquido não superior a 1 kg: |  |  |
-| **2008 70 51** | – – – – De teor de açúcares superior a 15 %, em peso | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 70 59** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 70 51** | – – – – De teor de açúcares superior a 15 %, em peso | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 70 59** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Sem adição de álcool: |  |  |
 |  | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido superior a 1 kg: |  |  |
 | **2008 70 61** | – – – – De teor de açúcares superior a 13 %, em peso | 19,2 | — |
@@ -765,14 +765,14 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2008 80** | – **Morangos:** |  |  |
 |  | – – Com adição de álcool: |  |  |
 |  | – – – De teor de açúcares superior a 9 %, em peso: |  |  |
-| **2008 80 11** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 80 19** | – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 80 11** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 80 19** | – – – – Outros | 25,6 + 4,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Outros: |  |  |
-| **2008 80 31** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2008 80 39** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 80 31** | – – – – De teor alcoólico adquirido, em massa, não superior a 11,85 % mas | 24 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2008 80 39** | – – – – Outros | 25,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Sem adição de álcool: |  |  |
 | **2008 80 50** | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido superior a 1 kg | 17,6 | — |
-| **2008 80 70** | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido não superior a 1 kg | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2008 80 70** | – – – Com adição de açúcar, em embalagens imediatas de conteúdo líquido não superior a 1 kg | 20,8 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 | **2008 80 90** | – – – Sem adição de açúcar | 18,4 | — |
 |  | – **Outras, incluindo as misturas, com exclusão das da subposição 2008 19:** |  |  |
 | **2008 91 00** | – – **Palmitos** | 10 | — |
@@ -868,23 +868,23 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 |  | – – – – – Ameixas em embalagens imediatas de conteúdo líquido: |  |  |
 | **2008 99 72** | – – – – – – De 5 kg ou mais | 15,2 | — |
 | **2008 99 78** | – – – – – – De menos de 5 kg | 18,4 | — |
-| **2008 99 85** | – – – – – Milho com exclusão do milho doce (*Zea mays* var. *saccharata*) | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0105) | — |
-| **2008 99 91** | – – – – – Inhames, batatas-doces e partes comestíveis semelhantes de plantas, de teor, em peso, de amido ou de fécula, igual ou superior a 5 % | 8,3 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0105) | — |
+| **2008 99 85** | – – – – – Milho com exclusão do milho doce (*Zea mays* var. *saccharata*) | 5,1 + 9,4 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0105) | — |
+| **2008 99 91** | – – – – – Inhames, batatas-doces e partes comestíveis semelhantes de plantas, de teor, em peso, de amido ou de fécula, igual ou superior a 5 % | 8,3 + 3,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0105) | — |
 | **2008 99 99** | – – – – – Outras | 18,4 | — |
 | **2009** | **Sumos (sucos) de fruta (incluindo os mostos de uvas e a água de coco) ou de produtos hortícolas, não fermentados, sem adição de álcool, mesmo com adição de açúcar ou de outros edulcorantes:** |  |  |
 |  | – **Sumo (suco) de laranja:** |  |  |
 | **2009 11** | – – **Congelado:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 11 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 11 19** | – – – – Outros | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 11 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 11 19** | – – – – Outros | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix não superior a 67: |  |  |
 | **2009 11 91** | – – – – De valor não superior a 30 € por 100 kg de peso líquido e de teor de açúcares de adição superior a 30 %, em peso | 15,2 + 20,6 €/100 kg/net | — |
-| **2009 11 99** | – – – – Outros | 15,2 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 11 99** | – – – – Outros | 15,2 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 | **2009 12 00** | – – **Não congelado, com valor Brix não superior a 20** | 12,2 | — |
 | **2009 19** | – – **Outros:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 19 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 19 19** | – – – – Outros | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 19 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 19 19** | – – – – Outros | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix superior a 20, mas não superior a 67: |  |  |
 | **2009 19 91** | – – – – De valor não superior a 30 € por 100 kg de peso líquido e de teor de açúcares de adição superior a 30 %, em peso | 15,2 + 20,6 €/100 kg/net | — |
 | **2009 19 98** | – – – – Outros | 12,2 | — |
@@ -892,8 +892,8 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2009 21 00** | – – **Com valor Brix não superior a 20** | 12 | — |
 | **2009 29** | – – **Outros:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 29 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 29 19** | – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 29 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 29 19** | – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix superior a 20, mas não superior a 67: |  |  |
 | **2009 29 91** | – – – – De valor não superior a 30 € por 100 kg de peso líquido e de teor de açúcares de adição superior a 30 %, em peso | 12 + 20,6 €/100 kg/net | — |
 | **2009 29 99** | – – – – Outro | 12 | — |
@@ -911,8 +911,8 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2009 31 99** | – – – – – Sem açúcares de adição | 15,2 | — |
 | **2009 39** | – – **Outros:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 39 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 39 19** | – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 39 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 39 19** | – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix superior a 20, mas não superior a 67: |  |  |
 |  | – – – – De valor superior a 30 € por 100 kg de peso líquido: |  |  |
 | **2009 39 31** | – – – – – Com açúcares de adição | 14,4 | — |
@@ -932,8 +932,8 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2009 41 99** | – – – Sem açúcares de adição | 16 | — |
 | **2009 49** | – – **Outros:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 49 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 49 19** | – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 49 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 49 19** | – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix superior a 20, mas não superior a 67: |  |  |
 | **2009 49 30** | – – – – De valor superior a 30 € por 100 kg de peso líquido, com açúcares de adição | 15,2 | — |
 |  | – – – – Outro: |  |  |
@@ -945,29 +945,29 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2009 50 90** | – – Outro | 16,8 | — |
 |  | – **Sumo (suco) de uva (incluindo os mostos de uvas):** |  |  |
 | **2009 61** | – – **Com valor Brix não superior a 30:** |  |  |
-| **2009 61 10** | – – – De valor superior a 18 € por 100 kg de peso líquido | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
-| **2009 61 90** | – – – De valor não superior a 18 € por 100 kg de peso líquido | 22,4 + 27 €/hl [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
+| **2009 61 10** | – – – De valor superior a 18 € por 100 kg de peso líquido | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
+| **2009 61 90** | – – – De valor não superior a 18 € por 100 kg de peso líquido | 22,4 + 27 €/hl [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
 | **2009 69** | – – **Outros:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 69 11** | – – – – De valor não superior a 22 € por 100 kg de peso líquido | 40 + 121 €/hl + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
-| **2009 69 19** | – – – – Outro | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
+| **2009 69 11** | – – – – De valor não superior a 22 € por 100 kg de peso líquido | 40 + 121 €/hl + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
+| **2009 69 19** | – – – – Outro | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
 |  | – – – Com valor Brix superior a 30, mas não superior a 67: |  |  |
 |  | – – – – De valor superior a 18 € por 100 kg de peso líquido: |  |  |
-| **2009 69 51** | – – – – – Concentrado | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
-| **2009 69 59** | – – – – – Outro | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
+| **2009 69 51** | – – – – – Concentrado | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
+| **2009 69 59** | – – – – – Outro | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0110) | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
 |  | – – – – De valor não superior a 18 € por 100 kg de peso líquido: |  |  |
 |  | – – – – – De teor de açúcares de adição superior a 30 %, em peso: |  |  |
-| **2009 69 71** | – – – – – – Concentrado | 22,4 + 131 €/hl + 20,6 €/100 kg/net | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
-| **2009 69 79** | – – – – – – Outro | 22,4 + 27 €/hl + 20,6 €/100 kg/net | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
-| **2009 69 90** | – – – – – Outro | 22,4 + 27 €/hl [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0111) |
+| **2009 69 71** | – – – – – – Concentrado | 22,4 + 131 €/hl + 20,6 €/100 kg/net | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
+| **2009 69 79** | – – – – – – Outro | 22,4 + 27 €/hl + 20,6 €/100 kg/net | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
+| **2009 69 90** | – – – – – Outro | 22,4 + 27 €/hl [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0111) |
 |  | – **Sumo (suco) de maçã:** |  |  |
 | **2009 71** | – – **Com valor Brix não superior a 20:** |  |  |
 | **2009 71 20** | – – – Com açúcares de adição | 18 | — |
 | **2009 71 99** | – – – Sem açúcares de adição | 18 | — |
 | **2009 79** | – – **Outros:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 79 11** | – – – – De valor não superior a 22 € por 100 kg de peso líquido | 30 + 18,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 79 19** | – – – – Outro | 30 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 79 11** | – – – – De valor não superior a 22 € por 100 kg de peso líquido | 30 + 18,4 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 79 19** | – – – – Outro | 30 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix superior a 20, mas não superior a 67: |  |  |
 | **2009 79 30** | – – – – De valor superior a 18 € por 100 kg de peso líquido, com açúcares de adição | 18 | — |
 |  | – – – – Outro: |  |  |
@@ -976,8 +976,8 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 |  | – **Sumo (suco) de qualquer outra fruta ou produto hortícola:** |  |  |
 | **2009 81** | – – **Sumo (suco) de arando vermelho (*cranberry*) (*Vaccinium macrocarpon*, *Vaccinium oxycoccos*); sumo (suco) de airela vermelha (*Vaccinium vitis-idaea*):** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
-| **2009 81 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 81 19** | – – – – Outros | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 81 11** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 81 19** | – – – – Outros | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix não superior a 67: |  |  |
 | **2009 81 31** | – – – – De valor superior a 30 € por 100 kg de peso líquido, com açúcares de adição | 16,8 | — |
 |  | – – – – Outros: |  |  |
@@ -989,15 +989,15 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2009 89** | – – **Outros:** |  |  |
 |  | – – – Com valor Brix superior a 67: |  |  |
 |  | – – – – Sumo (suco) de pera: |  |  |
-| **2009 89 11** | – – – – – De valor não superior a 22 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 89 19** | – – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 89 11** | – – – – – De valor não superior a 22 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 89 19** | – – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – – Outro: |  |  |
 |  | – – – – – De valor não superior a 30 € por 100 kg de peso líquido: |  |  |
-| **2009 89 34** | – – – – – – Sumo (suco) de fruta tropical | 21 + 12,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 89 35** | – – – – – – Outro | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 89 34** | – – – – – – Sumo (suco) de fruta tropical | 21 + 12,9 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 89 35** | – – – – – – Outro | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – – – Outro: |  |  |
-| **2009 89 36** | – – – – – – Sumo (suco) de fruta tropical | 21 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 89 38** | – – – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 89 36** | – – – – – – Sumo (suco) de fruta tropical | 21 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 89 38** | – – – – – – Outro | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Com valor Brix não superior a 67: |  |  |
 |  | – – – – Sumo (suco) de pera: |  |  |
 | **2009 89 50** | – – – – – De valor superior a 18 € por 100 kg de peso líquido, com açúcares de adição | 19,2 | — |
@@ -1024,11 +1024,11 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 | **2009 90** | – **Misturas de sumos (sucos):** |  |  |
 |  | – – Com valor Brix superior a 67: |  |  |
 |  | – – – Misturas de sumo (suco) de maçã e de sumo (suco) de pera: |  |  |
-| **2009 90 11** | – – – – De valor não superior a 22 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 90 19** | – – – – Outras | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 90 11** | – – – – De valor não superior a 22 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 90 19** | – – – – Outras | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – – Outras: |  |  |
-| **2009 90 21** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
-| **2009 90 29** | – – – – Outras | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0106) | — |
+| **2009 90 21** | – – – – De valor não superior a 30 € por 100 kg de peso líquido | 33,6 + 20,6 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
+| **2009 90 29** | – – – – Outras | 33,6 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0106) | — |
 |  | – – Com valor Brix não superior a 67: |  |  |
 |  | – – – Misturas de sumo (suco) de maçã e de sumo (suco) de pera: |  |  |
 | **2009 90 31** | – – – – De valor não superior a 18 € por 100 kg de peso líquido e de teor de açúcares de adição superior a 30 %, em peso | 20 + 20,6 €/100 kg/net | — |
@@ -1056,7 +1056,7 @@ b) *Os sumos (sucos) de fruta adicionados de açúcar, com valor Brix não super
 |  | – – – – – – Sem açúcares de adição: |  |  |
 | **2009 90 97** | – – – – – – – Misturas de sumo (suco) de fruta tropical | 11 | — |
 | **2009 90 98** | – – – – – – – Outras | 17,6 | — |
-| (^1^) O montante específico é, enquanto medida autónoma, cobrado sobre o peso líquido escorrido. (^2^) Contingente pautal OMC. (^3^) Ver anexo 1. (^4^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^5^) Com 4,5 kg ou mais, mas com menos de 5 kg: taxa do direito autónomo: 17. (^6^) Ver anexo 2. (^7^) Na importação para a União Europeia, a unidade suplementar utilizada para efeitos de direitos é l. |  |  |  |
+| (^1^) O direito específico é, enquanto medida autónoma, cobrado sobre o peso líquido escorrido. (^2^) Contingente pautal OMC. (^3^) Ver anexo 1. (^4^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1, ELI: http://data.europa.eu/eli/reg/2013/952/oj)). (^5^) Com 4,5 kg ou mais, mas menos de 5 kg: Direito autónomo: 17. (^6^) Ver anexo 2. (^7^) Na importação para a União Europeia, a unidade suplementar utilizada para efeitos de direitos é l. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1086,7 +1086,7 @@ h) As enzimas preparadas da posição 3507.
 
 *3.* *Considera-se como “isoglicose”, na aceção da subposição 2106 90 30, o produto obtido a partir da glicose ou dos seus polímeros, com um teor, em peso, no estado seco, de, pelo menos, 10 % de frutose.*
 
-*4.* *Para os produtos das subposições 2106 90 30 e 2106 90 59, o teor de sacarose, incluindo o teor de outros açúcares expresso em sacarose, é determinado segundo o método refratométrico [expresso em graus Brix, em conformidade com o anexo do Regulamento de Execução (UE) n.º 974/2014 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0112))].*
+*4.* *Para os produtos das subposições 2106 90 30 e 2106 90 59, o teor de sacarose, incluindo o teor de outros açúcares expresso em sacarose, é determinado segundo o método refratométrico [expresso em graus Brix, em conformidade com o anexo do Regulamento de Execução (UE) n.º 974/2014 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0112))].*
 
 *5.* *As outras preparações alimentícias apresentadas sob a forma de doses, tais como cápsulas, comprimidos, pastilhas e pílulas e que se destinem a ser utilizadas como complementos alimentares, devem ser classificadas na posição 2106, salvo se forem especificadas ou compreendidas noutras posições.*
 
@@ -1100,12 +1100,12 @@ h) As enzimas preparadas da posição 3507.
 | **2101 11 00** | – – **Extratos, essências e concentrados** | 9 | — |
 | **2101 12** | – – **Preparações à base de extratos, essências ou concentrados ou à base de café:** |  |  |
 | **2101 12 92** | – – – Preparações à base de extratos, essências ou concentrados de café | 11,5 | — |
-| **2101 12 98** | – – – Outras | 9 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0113) | — |
+| **2101 12 98** | – – – Outras | 9 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0113) | — |
 | **2101 20** | – **Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate:** |  |  |
 | **2101 20 20** | – – Extratos, essências e concentrados | 6 | — |
 |  | – – Preparações: |  |  |
 | **2101 20 92** | – – – À base de extratos, de essências ou de concentrados de chá ou de mate | 6 | — |
-| **2101 20 98** | – – – Outros | 6,5 + EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0113) | — |
+| **2101 20 98** | – – – Outros | 6,5 + EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0113) | — |
 | **2101 30** | – **Chicória torrada e outros sucedâneos torrados do café e respetivos extratos, essências e concentrados:** |  |  |
 |  | – – Chicória torrada e outros sucedâneos torrados do café: |  |  |
 | **2101 30 11** | – – – Chicória torrada | 11,5 | — |
@@ -1117,8 +1117,8 @@ h) As enzimas preparadas da posição 3507.
 | **2102 10** | – **Leveduras vivas:** |  |  |
 | **2102 10 10** | – – Leveduras-mães selecionadas (leveduras de cultura) | 10,9 | — |
 |  | – – Leveduras para panificação: |  |  |
-| **2102 10 31** | – – – Secas | 12 + 49,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0114) | — |
-| **2102 10 39** | – – – Outras | 12 + 14,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0114) | — |
+| **2102 10 31** | – – – Secas | 12 + 49,2 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0114) | — |
+| **2102 10 39** | – – – Outras | 12 + 14,5 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0114) | — |
 | **2102 10 90** | – – Outras | 14,7 | — |
 | **2102 20** | – **Leveduras mortas; outros microrganismos monocelulares mortos:** |  |  |
 |  | – – Leveduras mortas: |  |  |
@@ -1147,7 +1147,7 @@ h) As enzimas preparadas da posição 3507.
 | **2106** | **Preparações alimentícias não especificadas nem compreendidas noutras posições:** |  |  |
 | **2106 10** | – **Concentrados de proteínas e substâncias proteicas texturizadas:** |  |  |
 | **2106 10 20** | – – Que não contenham matérias gordas provenientes do leite, sacarose, isoglicose, glicose, amido ou fécula, ou que contenham, em peso, menos de 1,5 % de matérias gordas provenientes do leite, menos de 5 % de sacarose ou de isoglicose, menos de 5 % de glicose ou amido ou fécula | 12,8 | — |
-| **2106 10 80** | – – Outros | EA [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0113) | — |
+| **2106 10 80** | – – Outros | EA [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0113) | — |
 | **2106 90** | – **Outras:** |  |  |
 | **2106 90 20** | – – Preparações alcoólicas compostas, do tipo utilizado na fabricação de bebidas, exceto as preparações à base de substâncias odoríferas | 17,3 MIN 1 €/% vol/hl | l alc. 100 % |
 |  | – – Xaropes de açúcar, aromatizados ou adicionados de corantes: |  |  |
@@ -1155,10 +1155,10 @@ h) As enzimas preparadas da posição 3507.
 |  | – – – Outros: |  |  |
 | **2106 90 51** | – – – – De lactose | 14 €/100 kg/net | — |
 | **2106 90 55** | – – – – De glicose ou de maltodextrina | 20 €/100 kg/net | — |
-| **2106 90 59** | – – – – Outros | 0,4 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0115) | — |
+| **2106 90 59** | – – – – Outros | 0,4 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0115) | — |
 |  | – – Outras: |  |  |
 | **2106 90 92** | – – – Que não contenham matérias gordas provenientes do leite, sacarose, isoglicose, glicose, amido ou fécula, ou que contenham, em peso, menos de 1,5 % de matérias gordas provenientes do leite, menos de 5 % de sacarose ou de isoglicose, menos de 5 % de glicose ou amido ou fécula | 12,8 | — |
-| **2106 90 98** | – – – Outras | 9 + EA [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0116) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0113) | — |
+| **2106 90 98** | – – – Outras | 9 + EA [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0116) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0113) | — |
 | (^1^) Ver anexo 1. (^2^) A cobrança do direito específico está suspensa, a título autónomo, por um período indeterminado. (^3^) Por cada 1 %, em peso, de sacarose, incluindo o teor de outros açúcares calculados em sacarose (ver Nota complementar 4 (NC)). (^4^) Contingente pautal OMC. |  |  |  |
 
 1. O presente Capítulo não compreende:
@@ -1271,7 +1271,7 @@ e) *2-Metilpropan-1-ol (2-metil-1-propanol, isobutanol);*
 
 f) *Propan-2-ol (álcool isopropílico, 2-propanol, isopropanol).*
 
-*13.* *Na aceção das subposições 2202 99 11 e 2202 99 15, o teor proteico é determinado multiplicando o teor total de azoto, calculado em conformidade com o método estabelecido nos pontos 2 a 8 da parte C do anexo III do Regulamento (CE) n.º 152/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0117)), pelo fator de 6,25.*
+*13.* *Na aceção das subposições 2202 99 11 e 2202 99 15, o teor proteico é determinado multiplicando o teor total de azoto, calculado em conformidade com o método estabelecido nos pontos 2 a 8 da parte C do anexo III do Regulamento (CE) n.º 152/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0117)), pelo fator de 6,25.*
 
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
@@ -1324,164 +1324,164 @@ f) *Propan-2-ol (álcool isopropílico, 2-propanol, isopropanol).*
 |  | – – – – – De teor alcoólico adquirido não superior a 15 % vol: |  |  |
 |  | – – – – – – Vinhos com denominação de origem protegida (DOP): |  |  |
 |  | – – – – – – – Vinhos brancos: |  |  |
-| **2204 21 11** | – – – – – – – – Alsace (Alsácia) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 12** | – – – – – – – – Bordeaux (Bordéus) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 13** | – – – – – – – – Bourgogne (Borgonha) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 17** | – – – – – – – – Val de Loire (Vale do Loire) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 18** | – – – – – – – – Mosel | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 19** | – – – – – – – – Pfalz | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 22** | – – – – – – – – Rheinhessen | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 23** | – – – – – – – – Tokaj | [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0119) | l |
-| **2204 21 24** | – – – – – – – – Lazio (Lácio) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 26** | – – – – – – – – Toscana | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 27** | – – – – – – – – Trentino, Alto Adige e Friuli | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 28** | – – – – – – – – Veneto | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 31** | – – – – – – – – Sicilia | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 32** | – – – – – – – – Vinho Verde | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 34** | – – – – – – – – Penedés | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 36** | – – – – – – – – Rioja | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 37** | – – – – – – – – Valencia | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 38** | – – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
+| **2204 21 11** | – – – – – – – – Alsace (Alsácia) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 12** | – – – – – – – – Bordeaux (Bordéus) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 13** | – – – – – – – – Bourgogne (Borgonha) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 17** | – – – – – – – – Val de Loire (Vale do Loire) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 18** | – – – – – – – – Mosel | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 19** | – – – – – – – – Pfalz | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 22** | – – – – – – – – Rheinhessen | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 23** | – – – – – – – – Tokaj | [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0119) | l |
+| **2204 21 24** | – – – – – – – – Lazio (Lácio) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 26** | – – – – – – – – Toscana | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 27** | – – – – – – – – Trentino, Alto Adige e Friuli | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 28** | – – – – – – – – Veneto | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 31** | – – – – – – – – Sicilia | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 32** | – – – – – – – – Vinho Verde | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 34** | – – – – – – – – Penedés | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 36** | – – – – – – – – Rioja | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 37** | – – – – – – – – Valencia | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 38** | – – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
 |  | – – – – – – – Outros: |  |  |
-| **2204 21 42** | – – – – – – – – Bordeaux (Bordéus) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 43** | – – – – – – – – Bourgogne (Borgonha) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 44** | – – – – – – – – Beaujolais | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 46** | – – – – – – – – Vallée du Rhône (Vale do Ródano) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 47** | – – – – – – – – Languedoc-Roussillon (Languedoc-Roussilhão) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 48** | – – – – – – – – Val de Loire (Vale do Loire) | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 61** | – – – – – – – – Sicilia | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 62** | – – – – – – – – Piemonte | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 66** | – – – – – – – – Toscana | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 67** | – – – – – – – – Trentino e Alto Adige | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 68** | – – – – – – – – Veneto | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 69** | – – – – – – – – Dão, Bairrada e Douro | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 71** | – – – – – – – – Navarra | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 74** | – – – – – – – – Penedés | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 76** | – – – – – – – – Rioja | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 77** | – – – – – – – – Valdepeñas | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 78** | – – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
+| **2204 21 42** | – – – – – – – – Bordeaux (Bordéus) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 43** | – – – – – – – – Bourgogne (Borgonha) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 44** | – – – – – – – – Beaujolais | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 46** | – – – – – – – – Vallée du Rhône (Vale do Ródano) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 47** | – – – – – – – – Languedoc-Roussillon (Languedoc-Roussilhão) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 48** | – – – – – – – – Val de Loire (Vale do Loire) | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 61** | – – – – – – – – Sicilia | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 62** | – – – – – – – – Piemonte | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 66** | – – – – – – – – Toscana | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 67** | – – – – – – – – Trentino e Alto Adige | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 68** | – – – – – – – – Veneto | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 69** | – – – – – – – – Dão, Bairrada e Douro | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 71** | – – – – – – – – Navarra | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 74** | – – – – – – – – Penedés | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 76** | – – – – – – – – Rioja | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 77** | – – – – – – – – Valdepeñas | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 78** | – – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
 |  | – – – – – – Vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 21 79** | – – – – – – – Vinhos brancos | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 80** | – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
+| **2204 21 79** | – – – – – – – Vinhos brancos | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 80** | – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
 |  | – – – – – – Outros vinhos de casta: |  |  |
-| **2204 21 81** | – – – – – – – Vinhos brancos | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 82** | – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
+| **2204 21 81** | – – – – – – – Vinhos brancos | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 82** | – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
 |  | – – – – – – Outros: |  |  |
-| **2204 21 83** | – – – – – – – Vinhos brancos | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
-| **2204 21 84** | – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0118) | l |
+| **2204 21 83** | – – – – – – – Vinhos brancos | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
+| **2204 21 84** | – – – – – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0118) | l |
 |  | – – – – – De teor alcoólico adquirido superior a 15 % vol: |  |  |
 |  | – – – – – – Vinhos com denominação de origem protegida (DOP) ou vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 21 85** | – – – – – – – Vinho da Madeira e moscatel de Setúbal | [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0120) | l |
-| **2204 21 86** | – – – – – – – Vinho de Xerês | [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0120) | l |
-| **2204 21 87** | – – – – – – – Vinho de Marsala | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0121) | l |
-| **2204 21 88** | – – – – – – – Vinho de Samos e moscatel de Lemnos | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0121) | l |
-| **2204 21 89** | – – – – – – – Vinho do Porto | [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0120) | l |
-| **2204 21 90** | – – – – – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0121) | l |
-| **2204 21 91** | – – – – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0121) | l |
+| **2204 21 85** | – – – – – – – Vinho da Madeira e moscatel de Setúbal | [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0120) | l |
+| **2204 21 86** | – – – – – – – Vinho de Xerês | [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0120) | l |
+| **2204 21 87** | – – – – – – – Vinho de Marsala | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0121) | l |
+| **2204 21 88** | – – – – – – – Vinho de Samos e moscatel de Lemnos | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0121) | l |
+| **2204 21 89** | – – – – – – – Vinho do Porto | [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0120) | l |
+| **2204 21 90** | – – – – – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0121) | l |
+| **2204 21 91** | – – – – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0121) | l |
 |  | – – – – Outros: |  |  |
 |  | – – – – – Vinhos com denominação de origem protegida (DOP) ou vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 21 93** | – – – – – – Vinhos brancos | [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0122) | l |
-| **2204 21 94** | – – – – – – Outros | [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0122) | l |
+| **2204 21 93** | – – – – – – Vinhos brancos | [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0122) | l |
+| **2204 21 94** | – – – – – – Outros | [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0122) | l |
 |  | – – – – – Outros vinhos de casta: |  |  |
-| **2204 21 95** | – – – – – – Vinhos brancos | [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0122) | l |
-| **2204 21 96** | – – – – – – Outros | [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0122) | l |
+| **2204 21 95** | – – – – – – Vinhos brancos | [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0122) | l |
+| **2204 21 96** | – – – – – – Outros | [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0122) | l |
 |  | – – – – – Outros: |  |  |
-| **2204 21 97** | – – – – – – Vinhos brancos | [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0122) | l |
-| **2204 21 98** | – – – – – – Outros | [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0122) | l |
+| **2204 21 97** | – – – – – – Vinhos brancos | [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0122) | l |
+| **2204 21 98** | – – – – – – Outros | [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0122) | l |
 | **2204 22** | – – **Em recipientes de capacidade superior a 2 l, mas não superior a 10 l:** |  |  |
 | **2204 22 10** | – – – Vinhos, excluindo os referidos na subposição 2204 10, apresentados em garrafas fechadas por uma rolha em forma de cogumelo, fixa por açaimes ou grampos apropriados; vinhos apresentados de outro modo com uma sobrepressão derivada do anidrido carbónico em solução, igual ou superior a 1 bar, mas inferior a 3 bar, medida à temperatura de 20 °C | 32 €/hl | l |
 |  | – – – Outros: |  |  |
 |  | – – – – Produzidos na União Europeia: |  |  |
 |  | – – – – – De teor alcoólico adquirido não superior a 15 % vol: |  |  |
 |  | – – – – – – Vinhos com denominação de origem protegida (DOP): |  |  |
-| **2204 22 22** | – – – – – – – Bordeaux (Bordéus) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 23** | – – – – – – – Bourgogne (Borgonha) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 24** | – – – – – – – Beaujolais | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 26** | – – – – – – – Vallée du Rhône (Vale do Ródano) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 27** | – – – – – – – Languedoc-Roussillon (Languedoc-Roussilhão) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 28** | – – – – – – – Val de Loire | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 32** | – – – – – – – Piemonte | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 33** | – – – – – – – Tokaj | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 22 22** | – – – – – – – Bordeaux (Bordéus) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 23** | – – – – – – – Bourgogne (Borgonha) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 24** | – – – – – – – Beaujolais | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 26** | – – – – – – – Vallée du Rhône (Vale do Ródano) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 27** | – – – – – – – Languedoc-Roussillon (Languedoc-Roussilhão) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 28** | – – – – – – – Val de Loire | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 32** | – – – – – – – Piemonte | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 33** | – – – – – – – Tokaj | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – – Outros: |  |  |
-| **2204 22 38** | – – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 78** | – – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 22 38** | – – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 78** | – – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – Vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 22 79** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 80** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 22 79** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 80** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – Outros vinhos de casta: |  |  |
-| **2204 22 81** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 82** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 22 81** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 82** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – Outros: |  |  |
-| **2204 22 83** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 22 84** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 22 83** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 22 84** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – De teor alcoólico adquirido superior a 15 % vol: |  |  |
 |  | – – – – – – Vinhos com denominação de origem protegida (DOP) ou vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 22 85** | – – – – – – – Vinho da Madeira e moscatel de Setúbal | [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0124) | l |
-| **2204 22 86** | – – – – – – – Vinho de Xerês | [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0124) | l |
-| **2204 22 88** | – – – – – – – Vinho de Samos e moscatel de Lemnos | [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0125) | l |
-| **2204 22 90** | – – – – – – – Outros | [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0125) | l |
-| **2204 22 91** | – – – – – – Outros | [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0125) | l |
+| **2204 22 85** | – – – – – – – Vinho da Madeira e moscatel de Setúbal | [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0124) | l |
+| **2204 22 86** | – – – – – – – Vinho de Xerês | [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0124) | l |
+| **2204 22 88** | – – – – – – – Vinho de Samos e moscatel de Lemnos | [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0125) | l |
+| **2204 22 90** | – – – – – – – Outros | [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0125) | l |
+| **2204 22 91** | – – – – – – Outros | [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0125) | l |
 |  | – – – – Outros: |  |  |
 |  | – – – – – Vinhos com denominação de origem protegida (DOP) ou vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 22 93** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
-| **2204 22 94** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
+| **2204 22 93** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
+| **2204 22 94** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
 |  | – – – – – Outros vinhos de casta: |  |  |
-| **2204 22 95** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
-| **2204 22 96** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
+| **2204 22 95** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
+| **2204 22 96** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
 |  | – – – – – Outros: |  |  |
-| **2204 22 97** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
-| **2204 22 98** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
+| **2204 22 97** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
+| **2204 22 98** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
 | **2204 29** | – – **Outros:** |  |  |
 | **2204 29 10** | – – – Vinhos, excluindo os referidos na subposição 2204 10, apresentados em garrafas fechadas por uma rolha em forma de cogumelo, fixa por açaimes ou grampos apropriados; vinhos apresentados de outro modo com uma sobrepressão derivada do anidrido carbónico em solução, igual ou superior a 1 bar, mas inferior a 3 bar, medida à temperatura de 20 °C | 32 €/hl | l |
 |  | – – – Outros: |  |  |
 |  | – – – – Produzidos na União Europeia: |  |  |
 |  | – – – – – De teor alcoólico adquirido não superior a 15 % vol: |  |  |
 |  | – – – – – – Vinhos com denominação de origem protegida (DOP): |  |  |
-| **2204 29 22** | – – – – – – – Bordeaux (Bordéus) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 23** | – – – – – – – Bourgogne (Borgonha) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 24** | – – – – – – – Beaujolais | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 26** | – – – – – – – Vallée du Rhône (Vale do Ródano) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 27** | – – – – – – – Languedoc-Roussillon (Languedoc-Roussilhão) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 28** | – – – – – – – Val de Loire (Vale do Loire) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 32** | – – – – – – – Piemonte | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 29 22** | – – – – – – – Bordeaux (Bordéus) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 23** | – – – – – – – Bourgogne (Borgonha) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 24** | – – – – – – – Beaujolais | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 26** | – – – – – – – Vallée du Rhône (Vale do Ródano) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 27** | – – – – – – – Languedoc-Roussillon (Languedoc-Roussilhão) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 28** | – – – – – – – Val de Loire (Vale do Loire) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 32** | – – – – – – – Piemonte | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – – Outros: |  |  |
-| **2204 29 38** | – – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 78** | – – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 29 38** | – – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 78** | – – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – Vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 29 79** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 80** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 29 79** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 80** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – Outros vinhos de casta: |  |  |
-| **2204 29 81** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 82** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 29 81** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 82** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – – Outros: |  |  |
-| **2204 29 83** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
-| **2204 29 84** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0123) | l |
+| **2204 29 83** | – – – – – – – Vinhos brancos | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
+| **2204 29 84** | – – – – – – – Outros | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0123) | l |
 |  | – – – – – De teor alcoólico adquirido superior a 15 % vol: |  |  |
 |  | – – – – – – Vinhos com denominação de origem protegida (DOP) ou vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 29 85** | – – – – – – – Vinho da Madeira e moscatel de Setúbal | [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0124) | l |
-| **2204 29 86** | – – – – – – – Vinho de Xerês | [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0124) | l |
-| **2204 29 88** | – – – – – – – Vinho de Samos e moscatel de Lemnos | [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0125) | l |
-| **2204 29 90** | – – – – – – – Outros | [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0124) | l |
-| **2204 29 91** | – – – – – – Outros | [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0125) | l |
+| **2204 29 85** | – – – – – – – Vinho da Madeira e moscatel de Setúbal | [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0124) | l |
+| **2204 29 86** | – – – – – – – Vinho de Xerês | [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0124) | l |
+| **2204 29 88** | – – – – – – – Vinho de Samos e moscatel de Lemnos | [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0125) | l |
+| **2204 29 90** | – – – – – – – Outros | [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0124) | l |
+| **2204 29 91** | – – – – – – Outros | [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0125) | l |
 |  | – – – – Outros: |  |  |
 |  | – – – – – Vinhos com denominação de origem protegida (DOP) ou vinhos com indicação geográfica protegida (IGP): |  |  |
-| **2204 29 93** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
-| **2204 29 94** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
+| **2204 29 93** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
+| **2204 29 94** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
 |  | – – – – – Outros vinhos de casta: |  |  |
-| **2204 29 95** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
-| **2204 29 96** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
+| **2204 29 95** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
+| **2204 29 96** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
 |  | – – – – – Outros: |  |  |
-| **2204 29 97** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
-| **2204 29 98** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0126) | l |
+| **2204 29 97** | – – – – – – Vinhos brancos | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
+| **2204 29 98** | – – – – – – Outros | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0126) | l |
 | **2204 30** | – **Outros mostos de uvas:** |  |  |
 | **2204 30 10** | – – Parcialmente fermentados, mesmo amuados, exceto com álcool | 32 | l |
 |  | – – Outros: |  |  |
 |  | – – – De massa volúmica não superior a 1,33 g/cm^3^ à temperatura de 20 °C e de teor alcoólico adquirido não superior a 1 % vol: |  |  |
-| **2204 30 92** | – – – – Concentrados | [(^10^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0127) | l |
-| **2204 30 94** | – – – – Outros | [(^10^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0127) | l |
+| **2204 30 92** | – – – – Concentrados | [(^10^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0127) | l |
+| **2204 30 94** | – – – – Outros | [(^10^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0127) | l |
 |  | – – – Outros: |  |  |
-| **2204 30 96** | – – – – Concentrados | [(^10^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0127) | l |
-| **2204 30 98** | – – – – Outros | [(^10^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0127) | l |
+| **2204 30 96** | – – – – Concentrados | [(^10^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0127) | l |
+| **2204 30 98** | – – – – Outros | [(^10^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0127) | l |
 | **2205** | **Vermutes e outros vinhos de uvas frescas aromatizados por plantas ou substâncias aromáticas:** |  |  |
 | **2205 10** | – **Em recipientes de capacidade não superior a 2 l:** |  |  |
 | **2205 10 10** | – – De teor alcoólico adquirido não superior a 18 % vol | 10,9 €/hl | l |
@@ -1658,44 +1658,44 @@ b) *Relativamente aos produtos com um teor em substâncias gordas igual ou super
 | **2302 10 10** | – – De teor de amido inferior ou igual a 35 %, em peso | 44 €/t | — |
 | **2302 10 90** | – – Outros | 89 €/t | — |
 | **2302 30** | – **De trigo:** |  |  |
-| **2302 30 10** | – – De teor de amido inferior ou igual a 28 %, em peso, e em que a proporção de produto que passa através de uma peneira com abertura de malha de 0,2 mm não exceda 10 %, em peso, ou, no caso contrário, em que o produto que passa através da peneira tenha um teor de cinzas, calculado sobre a matéria seca, igual ou superior a 1,5 %, em peso | 44 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0129) | — |
-| **2302 30 90** | – – Outros | 89 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) | — |
+| **2302 30 10** | – – De teor de amido inferior ou igual a 28 %, em peso, e em que a proporção de produto que passa através de uma peneira com abertura de malha de 0,2 mm não exceda 10 %, em peso, ou, no caso contrário, em que o produto que passa através da peneira tenha um teor de cinzas, calculado sobre a matéria seca, igual ou superior a 1,5 %, em peso | 44 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0129) | — |
+| **2302 30 90** | – – Outros | 89 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) | — |
 | **2302 40** | – **De outros cereais:** |  |  |
 |  | – – De arroz: |  |  |
 | **2302 40 02** | – – – De teor de amido inferior ou igual a 35 %, em peso | 44 €/t | — |
 | **2302 40 08** | – – – Outros | 89 €/t | — |
 |  | – – Outros: |  |  |
-| **2302 40 10** | – – – De teor de amido inferior ou igual a 28 %, em peso, e em que a proporção de produto que passa através de uma peneira com abertura de malha de 0,2 mm não exceda 10 %, em peso, ou, no caso contrário, em que o produto que passa através da peneira tenha um teor de cinzas, calculado sobre a matéria seca, igual ou superior a 1,5 %, em peso | 44 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0129) | — |
-| **2302 40 90** | – – – Outros | 89 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) | — |
+| **2302 40 10** | – – – De teor de amido inferior ou igual a 28 %, em peso, e em que a proporção de produto que passa através de uma peneira com abertura de malha de 0,2 mm não exceda 10 %, em peso, ou, no caso contrário, em que o produto que passa através da peneira tenha um teor de cinzas, calculado sobre a matéria seca, igual ou superior a 1,5 %, em peso | 44 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0129) | — |
+| **2302 40 90** | – – – Outros | 89 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) | — |
 | **2302 50 00** | – **De leguminosas** | 5,1 | — |
 | **2303** | **Resíduos da fabricação do amido e resíduos semelhantes, polpas de beterraba, bagaços de cana-de-açúcar e outros desperdícios da indústria do açúcar, borras e desperdícios da indústria da cerveja e das destilarias, mesmo em *pellets*:** |  |  |
 | **2303 10** | – **Resíduos da fabricação do amido e resíduos semelhantes:** |  |  |
 |  | – – Resíduos da fabricação do amido de milho (exceto águas de maceração concentradas) de teor em proteínas, calculado sobre a matéria seca: |  |  |
-| **2303 10 11** | – – – Superior a 40 %, em peso | 320 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) | — |
-| **2303 10 19** | – – – Inferior ou igual a 40 %, em peso | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2303 10 90** | – – Outros | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2303 10 11** | – – – Superior a 40 %, em peso | 320 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) | — |
+| **2303 10 19** | – – – Inferior ou igual a 40 %, em peso | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2303 10 90** | – – Outros | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2303 20** | – **Polpas de beterraba, bagaços de cana-de-açúcar e outros desperdícios da indústria do açúcar:** |  |  |
-| **2303 20 10** | – – Polpas de beterraba | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2303 20 90** | – – Outros | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2303 30 00** | – **Borras e desperdícios da indústria da cerveja e das destilarias** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2304 00 00** | **Bagaços (Tortas) e outros resíduos sólidos, mesmo triturados ou em *pellets*, da extração do óleo de soja** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2305 00 00** | **Bagaços (Tortas) e outros resíduos sólidos, mesmo triturados ou em *pellets*, da extração do óleo de amendoim** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2303 20 10** | – – Polpas de beterraba | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2303 20 90** | – – Outros | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2303 30 00** | – **Borras e desperdícios da indústria da cerveja e das destilarias** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2304 00 00** | **Bagaços (Tortas) e outros resíduos sólidos, mesmo triturados ou em *pellets*, da extração do óleo de soja** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2305 00 00** | **Bagaços (Tortas) e outros resíduos sólidos, mesmo triturados ou em *pellets*, da extração do óleo de amendoim** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2306** | **Bagaços (Tortas) e outros resíduos sólidos, mesmo triturados ou em *pellets*, da extração de gorduras ou óleos vegetais ou de origem microbiana, exceto os das posições 2304 e 2305:** |  |  |
-| **2306 10 00** | – **De sementes de algodão** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2306 20 00** | – **De linhaça (sementes de linho)** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2306 30 00** | – **De sementes de girassol** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2306 10 00** | – **De sementes de algodão** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2306 20 00** | – **De linhaça (sementes de linho)** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2306 30 00** | – **De sementes de girassol** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 |  | – **De sementes de nabo silvestre ou de colza:** |  |  |
-| **2306 41 00** | – – **Com baixo teor de ácido erúcico** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2306 49 00** | – – **Outros** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2306 50 00** | – **De coco ou de copra** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2306 60 00** | – **De nozes ou de amêndoas de palma (palmiste) (coconote)** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2306 41 00** | – – **Com baixo teor de ácido erúcico** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2306 49 00** | – – **Outros** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2306 50 00** | – **De coco ou de copra** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2306 60 00** | – **De nozes ou de amêndoas de palma (palmiste) (coconote)** | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2306 90** | – **Outros:** |  |  |
-| **2306 90 05** | – – De gérmen de milho | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2306 90 05** | – – De gérmen de milho | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 |  | – – Outros: |  |  |
 |  | – – – Bagaço de azeitona e outros resíduos da extração do azeite de oliveira (oliva): |  |  |
 | **2306 90 11** | – – – – De teor, em peso, de azeite de oliveira (oliva), inferior ou igual a 3 % | Isenção | — |
 | **2306 90 19** | – – – – De teor, em peso, de azeite de oliveira (oliva), superior a 3 % | 48 €/t | — |
-| **2306 90 90** | – – – Outros | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2306 90 90** | – – – Outros | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2307 00** | **Borras de vinho; tártaro em bruto:** |  |  |
 |  | – Borras de vinho: |  |  |
 | **2307 00 11** | – – De teor alcoólico total inferior ou igual a 7,9 %, mas e de teor de matéria seca igual ou superior a 25 %, em peso | Isenção | — |
@@ -1706,50 +1706,50 @@ b) *Relativamente aos produtos com um teor em substâncias gordas igual ou super
 | **2308 00 11** | – – De teor alcoólico total inferior ou igual a 4,3 %, mas e de teor de matéria seca igual ou superior a 40 %, em peso | Isenção | — |
 | **2308 00 19** | – – Outros | 1,62 €/kg/tot. alc. | — |
 | **2308 00 40** | – Bolotas de carvalho e castanhas da Índia; bagaços de frutas, exceto de uvas | Isenção | — |
-| **2308 00 90** | – Outros | 1,6 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2308 00 90** | – Outros | 1,6 [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2309** | **Preparações do tipo utilizado na alimentação de animais:** |  |  |
 | **2309 10** | – **Alimentos para cães ou gatos, acondicionados para venda a retalho:** |  |  |
 |  | – – Que contenham amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina, classificáveis pelas subposições 1702 30 50, 1702 30 90, 1702 40 90, 1702 90 50 e 2106 90 55, ou produtos lácteos: |  |  |
 |  | – – – Que contenham amido ou fécula, glicose ou maltodextrina, xarope de glicose ou xarope de maltodextrina: |  |  |
 |  | – – – – Que não contenham nem amido nem fécula ou de teor, em peso, destas matérias inferior ou igual a 10 %: |  |  |
 | **2309 10 11** | – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | Isenção | — |
-| **2309 10 13** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 498 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
-| **2309 10 15** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 %, mas inferior a 75 % | 730 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
-| **2309 10 19** | – – – – – De teor, em peso, de produtos lácteos igual ou superior 75 % | 948 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
+| **2309 10 13** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 498 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
+| **2309 10 15** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 %, mas inferior a 75 % | 730 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
+| **2309 10 19** | – – – – – De teor, em peso, de produtos lácteos igual ou superior 75 % | 948 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
 |  | – – – – De teor, em peso, de amido ou de fécula superior a 10 %, mas inferior ou igual a 30 %: |  |  |
 | **2309 10 31** | – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | Isenção | — |
-| **2309 10 33** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 530 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
-| **2309 10 39** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 % | 888 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
+| **2309 10 33** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 530 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
+| **2309 10 39** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 % | 888 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
 |  | – – – – De teor, em peso, de amido ou de fécula superior a 30 %: |  |  |
-| **2309 10 51** | – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 102 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
-| **2309 10 53** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 577 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
-| **2309 10 59** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 % | 730 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
-| **2309 10 70** | – – – Que não contenham amido, fécula, glicose ou xarope de glicose maltodextrina ou xarope de maltodextrina, mas que contenham produtos lácteos | 948 €/t [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0131) | — |
+| **2309 10 51** | – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 102 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
+| **2309 10 53** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 577 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
+| **2309 10 59** | – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 % | 730 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
+| **2309 10 70** | – – – Que não contenham amido, fécula, glicose ou xarope de glicose maltodextrina ou xarope de maltodextrina, mas que contenham produtos lácteos | 948 €/t [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0131) | — |
 | **2309 10 90** | – – Outros | 9,6 | — |
 | **2309 90** | – **Outras:** |  |  |
 | **2309 90 10** | – – Produtos denominados “solúveis” de peixe ou de mamíferos marinhos | 3,8 | — |
-| **2309 90 20** | – – Produtos referidos na Nota complementar 5 do presente Capítulo | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2309 90 20** | – – Produtos referidos na Nota complementar 5 do presente Capítulo | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 |  | – – Outras, incluindo as pré-misturas: |  |  |
 |  | – – – Que contenham amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina, classificáveis pelas subposições 1702 30 50, 1702 30 90, 1702 40 90, 1702 90 50 e 2106 90 55, ou produtos lácteos: |  |  |
 |  | – – – – Que contenham amido ou fécula, glicose ou maltodextrina, xarope de glicose ou xarope de maltodextrina: |  |  |
 |  | – – – – – Que não contenham nem amido nem fécula ou de teor, em peso, destas matérias inferior ou igual a 10 %: |  |  |
-| **2309 90 31** | – – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 23 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2309 90 31** | – – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 23 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2309 90 33** | – – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 498 €/t | — |
 | **2309 90 35** | – – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 %, mas inferior a 75 % | 730 €/t | — |
 | **2309 90 39** | – – – – – – De teor, em peso, de produtos lácteos igual ou superior a 75 % | 948 €/t | — |
 |  | – – – – – De teor, em peso, de amido ou fécula superior a 10 %, mas inferior ou igual a 30 %: |  |  |
-| **2309 90 41** | – – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 55 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2309 90 41** | – – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 55 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2309 90 43** | – – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 530 €/t | — |
 | **2309 90 49** | – – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 % | 888 €/t | — |
 |  | – – – – – De teor, em peso, de amido ou de fécula superior a 30 %: |  |  |
-| **2309 90 51** | – – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 102 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0128) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
+| **2309 90 51** | – – – – – – Que não contenham produtos lácteos ou de teor, em peso, destes produtos inferior a 10 % | 102 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0128) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
 | **2309 90 53** | – – – – – – De teor, em peso, de produtos lácteos igual ou superior a 10 %, mas inferior a 50 % | 577 €/t | — |
 | **2309 90 59** | – – – – – – De teor, em peso, de produtos lácteos igual ou superior a 50 % | 730 €/t | — |
 | **2309 90 70** | – – – – Que não contenham amido, fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina, mas que contenham produtos lácteos | 948 €/t | — |
 |  | – – – Outras: |  |  |
-| **2309 90 91** | – – – – Polpas de beterraba, melaçadas | 12 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| **2309 90 96** | – – – – Outras | 9,6 [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0130) | — |
-| (^1^) Contingente pautal OMC. Este contingente não é aplicável aos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia. (^2^) Direito aduaneiro aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica uma taxa de 95 €/t. (^3^) Direito aduaneiro aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %. (^4^) Contingente pautal OMC. |  |  |  |
+| **2309 90 91** | – – – – Polpas de beterraba, melaçadas | 12 [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| **2309 90 96** | – – – – Outras | 9,6 [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0130) | — |
+| (^1^) Contingente pautal OMC. Este contingente não é aplicável aos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia. (^2^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito de 95 €/t. (^3^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %.. (^4^) Contingente pautal OMC. |  |  |  |
 
 1. O presente Capítulo não compreende os cigarros medicamentosos (Capítulo 30).
 
@@ -1764,17 +1764,17 @@ b) *Relativamente aos produtos com um teor em substâncias gordas igual ou super
 | 1 | 2 | 3 | 4 |
 | **2401** | **Tabaco não manufaturado; desperdícios de tabaco:** |  |  |
 | **2401 10** | – **Tabaco não destalado:** |  |  |
-| **2401 10 35** | – – Tabaco “*light air cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0132) | — |
+| **2401 10 35** | – – Tabaco “*light air cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0132) | — |
 | **2401 10 60** | – – Tabaco “*sun cured*” do tipo oriental | 11,2 MIN 22 € MAX 56 €/100 kg/net | — |
 | **2401 10 70** | – – Tabaco “*dark air cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net | — |
-| **2401 10 85** | – – Tabaco “*flue cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0133) | — |
-| **2401 10 95** | – – Outro | 10 MIN 22 € MAX 56 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0134) | — |
+| **2401 10 85** | – – Tabaco “*flue cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0133) | — |
+| **2401 10 95** | – – Outro | 10 MIN 22 € MAX 56 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0134) | — |
 | **2401 20** | – **Tabaco total ou parcialmente destalado:** |  |  |
-| **2401 20 35** | – – Tabaco “*light air cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0132) | — |
+| **2401 20 35** | – – Tabaco “*light air cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0132) | — |
 | **2401 20 60** | – – Tabaco “*sun cured*” do tipo oriental | 11,2 MIN 22 € MAX 56 €/100 kg/net | — |
 | **2401 20 70** | – – Tabaco “*dark air cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net | — |
-| **2401 20 85** | – – Tabaco “*flue cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0133) | — |
-| **2401 20 95** | – – Outro | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0134) | — |
+| **2401 20 85** | – – Tabaco “*flue cured*” | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0133) | — |
+| **2401 20 95** | – – Outro | 11,2 MIN 22 € MAX 56 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0134) | — |
 | **2401 30 00** | – **Desperdícios de tabaco** | 11,2 MIN 22 € MAX 56 €/100 kg/net | — |
 | **2402** | **Charutos, cigarrilhas e cigarros, de tabaco ou dos seus sucedâneos:** |  |  |
 | **2402 10 00** | – **Charutos e cigarrilhas, que contenham tabaco** | 26 | 1 000 p/st |

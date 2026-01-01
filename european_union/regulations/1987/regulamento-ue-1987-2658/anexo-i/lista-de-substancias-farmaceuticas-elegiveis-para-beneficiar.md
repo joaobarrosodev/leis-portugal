@@ -6,7 +6,7 @@
 | **2833 22 00** | 61115-28-4 | alusulfo |
 | **2842 10 00** | 12408-47-8 | simaldrato |
 |  | 71205-22-6 | almasilato |
-| **2842 90 80** | 0-00-0 | almagodrato |
+| **2842 90 70** | 0-00-0 | almagodrato |
 |  | 12247-75-5 | almadrate sulfate |
 |  | 12304-65-3 | hidrotalcita |
 |  | 12539-23-0 | vangatalcita |
@@ -321,7 +321,7 @@
 |  | 91431-42-4 | lonapaleno |
 |  | 99107-52-5 | bunaprolast |
 | **2915 70 40** | 555-44-2 | tripalmitina |
-| **2915 90 70** | 99-66-1 | ácido valproíco |
+| **2915 90 90** | 99-66-1 | ácido valproíco |
 |  | 124-07-2 | ácido octanóico |
 |  | 7008-02-8 | iodetrilo |
 |  | 76584-70-8 | valproato semisódico |
@@ -3113,7 +3113,7 @@
 |  | 793655-64-8 | vapitadina |
 |  | 861151-12-4 | rosonabant |
 | **2933 41 00** | 77-07-6 | levorfanol |
-| **2933 49 10** | 132-60-5 | cincofene |
+| 2933 49 10 | 132-60-5 | cincofene |
 |  | 485-34-7 | neocincofeno |
 |  | 485-89-2 | oxicincofene |
 |  | 1698-95-9 | proquinolato |
@@ -8045,10 +8045,10 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **diciclo-hexilamónio** |  |  |
 | **dietilamina** |  |  |
 | **dietilamónio** |  |  |
-| **diftitox (DCIRG)** |  | *N*-*L*-metionil-387-*L*-histidina-388-*L*-alanina-1-388-toxina (estirpe C7 de *Corynebacterium diphtheriae*) proteína (388→2′) (DCINQ) |
+| **diftitox (DCIRG)** |  | *N-L*-metionil-387-*L*-histidina-388-*L*-alanina-1-388-toxina (estirpe C7 de *Corynebacterium diphtheriae*) proteína (388→2′) (DCINQ) |
 | **digolilo (DCIRG)** |  | 2-(2-hidroxietoxi)etilo (DCINQ) |
 | **di-hidroxibenzoato** |  |  |
-| ***N*,*N*-dimetil-β-alanina** | *N*,*N*-dimetil-beta-alanina |  |
+| *N*,*N*-dimetil-β-alanina | *N*,*N*-dimetil-beta-alanina |  |
 | **dinitrobenzoato** |  |  |
 | **diolamina (DCIRG)** | dietanolamina | 2,2-azanodiildietanol (DCINQ) |
 | **dissulfureto** |  |  |
@@ -8296,12 +8296,12 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 167155-76-2 | 1,1-difluoro-1,1a,6,10b-tetra-hidrodibenzo[*a*,*e*]ciclopropa[*c*][7]anulen-6-ol |
 | **2907 19 90** | 27673-48-9 | 5,8-di-hidro-1-naftol |
 | **2907 29 00** | 700-13-0 | 2,3,5-trimetil-hidroquinona |
-| **2909 30 38** | 3259-03-8 | 1-(2-bromoetoxi)-2-etoxibenzeno ou éter de 2-bromoetil 2-etoxifenilo |
+| **2909 30 39** | 3259-03-8 | 1-(2-bromoetoxi)-2-etoxibenzeno ou éter de 2-bromoetil 2-etoxifenilo |
 |  | 5111-65-9 | éter 6-bromo-2-naftilo metílico |
 | **2909 30 90** | 3383-72-0 | éter 2-cloroetilo 4-nitrofenilico |
 |  | 31264-51-4 | éter 3-cloropropilo 2,5-xilílico |
 |  | 92878-95-0 | 2-(3-cloropropoxi)-1-metoxi-4-nitrobenzeno |
-|  | 165254-21-7 | 1,2-bis{2-[2-(2-metoxietoxi)etoxi]etoxi}-4,5-dinitrobenzeno |
+|  | 165254-21-7 | 1,2-bis{2-[2-(2-metoxietoxi)etoxi]etoxi}-4,5 -dinitrobenzeno |
 |  | 461432-23-5 | éter 4-(5-bromo-2-clorbenzil)fenílico e etílico |
 |  | 503070-57-3 | 2-({2-[(6-bromo-hexil)oxi]etoxi}metil)-1,3-diclorobenzeno |
 | **2909 49 80** | 85309-91-7 | 2-[(2,6-diclorobenzil)oxi]etanol |
@@ -8377,7 +8377,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **2915 50 00** | 158894-67-8 | propionato de 1-bromo-2-metilpropilo |
 | **2915 60 90** | 18997-19-8 | pivalato de clorometilo |
 |  | 53064-79-2 | pivalato de iodometilo |
-| **2915 90 70** | 638-41-5 | cloroformato de pentilo |
+| **2915 90 90** | 638-41-5 | cloroformato de pentilo |
 |  | 1069-66-5 | 2-propilpentanoato de sódio |
 |  | 7693-41-6 | cloroformato de 4-metoxifenilo |
 |  | 22328-90-1 | ácido (3R)-3-metil-hexanoico |
@@ -8521,8 +8521,8 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 209414-27-7 | (*S*)-2-(2-amino-5-clorofenil)-4-ciclopropil-1,1,1-trifluoro-3-butino-2-ol |
 |  | 214353-17-0 | cloridrato de 1-(2-amino-5-clorofenil)-2,2,2-trifluoroetano-1,1-diol |
 |  | 467426-34-2 | metanossulfonato de (2*S*)-2-(2-amino-5-clorofenil)-4-ciclopropil-1,1,1-trifluorobut-3-in-2-ol (1.5:1) |
-|  | 702686-97-3 | 3-(3-{[(2R)-3-{[1-(2,3-di-hidro-1H-inden-2-il)-2-metilpropan-2-il]amino}-2-hidroxipropil]oxi}-4,5-difluorofenil)propanoato de etilo, cloridrato |
-|  | 1035455-87-8 | (2E)-3-(3-{[(2R)-3-{[1-(2,3-di-hidro-1H-inden-2-il)-2-metilpropan-2-il]amino}-2-hidroxipropil]oxi}-4,5-difluorofenil)prop-2-enoato de etilo, cloridrato |
+|  | 702686-97-3 | 3-(3-{[(2R)-3-{[1-(2,3-di-hidro-1H-inden-2-il)-2-metilpropan-2-il]amino}-2-hidroxipropil]oxi}-4,5 -difluorofenil)propanoato de etilo, cloridrato |
+|  | 1035455-87-8 | (2E)-3-(3-{[(2R)-3-{[1-(2,3-di-hidro-1H-inden-2-il)-2-metilpropan-2-il]amino}-2-hidroxipropil]oxi}-4,5 -difluorofenil)prop-2-enoato de etilo, cloridrato |
 |  | 1035455-90-3 | cloridrato de (2R)-1-(5-bromo-2,3-difluorofenoxi)-3-{[1-(2,3-di-hidro-1H-inden-2-il)-2-metilpropan-2-il]amino}propan-2-ol |
 |  | 1260403-55-1 | cloridrato de [2-(clorometil)-4-(dibenzilamino)fenil]metanol |
 | **2922 29 00** | 120-20-7 | 3,4-dimetoxifenetilamina |
@@ -8818,7 +8818,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 87392-07-2 | ácido (2*S*)-tetra-hidrofurano-2-carboxílico |
 |  | 97148-39-5 | (Z)-2-(2-furil)-2-metoxi-iminoacetato de amónio |
 |  | 253128-10-8 | (1S)-1,5:7,10-dianidro-12,13-bis-O-[terc-butil(dimetil)silil]-2,3,4,6,8,11-hexadesoxi-1-{2-[(2S,5S)-5-(3-hidroxipropil)-3-metilidenotetra-hidrofuran-2-il]etil}-3-metil-9-O-metil-4-metilideno-8-[(fenilsulfonil)metil]-D-arabino-D-altro-tridecitol |
-|  | 441045-17-6 | metanossulfonato de (1S,3S,6S,9S,12S,14R,16R,18S,20R,21R,22S,26R,29S,31R,32S,33R,35R,36S)-20-[(2S)-3-amino-2-hidroxipropil]-21-metoxi-14-metil–8,15-bis(metileno)-2,19,30,34,37,39,40,41-octaoxanonaciclo[24.9.2.13,32.13,33.16,9.112,16.018,22.029,36031,35]hentetracontan-24-ona |
+|  | 441045-17-6 | metanossulfonato de (1S,3S,6S,9S,12S,14R,16R,18S,20R,21R,22S,26R,29S,31R,32S,33R,35R,36S)-20-[(2S)-3-amino-2-hidroxipropil]-21-metoxi-14-metil-8,15-bis(metileno)-2,19,30,34,37,39,40,41-octaoxanonaciclo[24.9.2.13,32.13,33.16,9.112,16.018,22.029,36.031,35]hentetracontan-24-ona |
 | **2932 20 90** | 79-50-5 | *DL*-alfa-hidroxi-beta,beta-dimetil-gama-butirolactona |
 |  | 298-81-7 | 9-metoxifuro[3,2-*g*]cromeno-7-ona |
 |  | 482-44-0 | 9-(3-metilbut-2-eniloxi)-7*H*-furo[3,2-*g*]cromeno-7-ona |
@@ -8861,8 +8861,8 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 69999-16-2 | ácido (2,3-di-hidrobenzofurano-5-il)acético |
 |  | 79944-37-9 | trans-6-amino-2,2-dimetil-1,3-dioxepano-5-ol |
 |  | 88128-61-4 | (3a*S*,9a*S*,9b*R*)-3a-metil-6-[2-(2,5,5-trimetil-1,3-dioxano-2-il)etil]-1,2,4,5,8,9,9a,9b-octa-hidro-3a*H*-ciclopenta [*a*]naftaleno-3,7-diona |
-|  | 99541-23-8 | acetato de (1R,2S,3R,4R,5R)-4-azido-2-{[(4aR,6S,7R,8S,8aR)-7,8-bis(benziloxi)-2-fenil-hexa-hidropirano[3,2-d][1,3]dioxin-6-il]oxi}-6,8-dioxabiciclo[3.2.1]oct-3-ilo |
-|  | 99541-26-1 | (2S,3S,4S,5S,6S)-6-{[(1S,2S,3S,4R,5R)-3-(acetiloxi)-4-azido-6,8-dioxabiciclo[3.2.1]oct-2-il]metil}-4,5-bis(benziloxi)-3-hidroxitetra-hidro-2H-pirano-2-carboxilato de metilo |
+|  | 99541-23-8 | acetato de (1R,2S,3R,4R,5R)-4-azido-2-{[(4aR,6S,7R,8S,8aR)-7,8-bis(benziloxi)-2-fenil-hexa-hidropirano[3,2-d][1,3]dioxin-6-il]oxi}-6,8 -dioxabiciclo[3.2.1]oct-3-ilo |
+|  | 99541-26-1 | (2S,3S,4S,5S,6S)-6-{[(1S,2S,3S,4R,5R)-3-(acetiloxi)-4-azido-6,8-dioxabiciclo[3.2.1]oct-2-il]metil}-4,5 -bis(benziloxi)-3-hidroxitetra-hidro-2H-pirano-2-carboxilato de metilo |
 |  | 107188-34-1 | acetato de 2,5,7,8-tetrametil-2-(4-nitrofenoximetil)-4-oxocromano-6-ilo |
 |  | 107188-37-4 | acetato de 2-(4-aminofenoximetil)-2,5,7,8-tetrametil-4-oxocromano-6-ilo |
 |  | 110638-68-1 | bis(4-O-(beta-*D*-galactopiranosil)-*D*-gluconato) de cálcio, di-hidrato |
@@ -9112,19 +9112,19 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 118864-75-8 | (1*S*)-1-fenil-1,2,3,4-tetra-hidroisoquinolina |
 |  | 120578-03-2 | 3-[(E)-2-(7-cloro-2-quinolil)vinil]benzaldeído |
 |  | 134388-95-7 | ácido (3S,4aS,8aR)-2-(metoxicarbonil)-6-oxodeca-hidroisoquinolina-3-carboxílico—(1R)-1-feniletanamina (1:1) |
-|  | 136465-81-1 | (3*S*,4a*S*,8a*S*)-*N*-*ter*-butildeca-hidroisoquinolina-3-carboxamida |
+|  | 136465-81-1 | (3*S*,4a*S*,8a*S*)-*N-ter*-butildeca-hidroisoquinolina-3-carboxamida |
 |  | 136465-98-0 | *N*-(2-quinolilcarbonil)-*L*-asparagina |
-|  | 136522-17-3 | (3*S*,4a*S*,8a*S*)-2-[(2*R*,3*S*)-3-amino-4-fenil-2-hidroxibutil]-*N*-*ter*-butildeca-hidroisoquinolina-3-carboxamida |
+|  | 136522-17-3 | (3*S*,4a*S*,8a*S*)-2-[(2*R*,3*S*)-3-amino-4-fenil-2-hidroxibutil]-*N-ter*-butildeca-hidroisoquinolina-3-carboxamida |
 |  | 142522-81-4 | (*R*)-1-[(1-{3-[2-(7-cloro-2-quinolil)vinil]fenil}-3-[2-(1-hidroxi-1-metiletil)fenil]propil)tiometil]ciclopropilacetato de sódio |
-|  | 149057-17-0 | (*S*)-*N*-*ter*-butil-1,2,3,4-tetra-hidroisoquinolina-3-carboxamida, cloridrato |
-|  | 149182-72-9 | (*S*)-*N*-*ter*-butil-1,2,3,4-tetra-hidroisoquinolina-3-carboxamida |
+|  | 149057-17-0 | (*S*)-*N-ter*-butil-1,2,3,4-tetra-hidroisoquinolina-3-carboxamida, cloridrato |
+|  | 149182-72-9 | (*S*)-*N-ter*-butil-1,2,3,4-tetra-hidroisoquinolina-3-carboxamida |
 |  | 149968-11-6 | 2-(3-{(E)-3-[2-(7-cloro-2-quinolil)vinil]fenil}-3-oxopropil)benzoato de metilo |
 |  | 159878-04-3 | (1*S*,2*S*)-3-[(3*S*,4a*S*,8a*S*)-3-*ter*-butilcarbamoílperidro-2-isoquinolil]-1-(feniltiometil)-2-hidroxipropilcarbamato de benzilo |
 |  | 159989-65-8 | (3*S*,4a*S*,8a*S*)-*N*-(*ter*-butil)-2-[(2*S*,3*S*)-4-(feniltio)-2-hidroxi-3-(3-hidroxi-2-metilbenzamido) butil]peridroisoquinolina-3-carboxamida—ácido metanossulfónico (1:1) |
 |  | 172649-40-0 | 3-[(4*S*)-5-oxo-2-(trifluorometil)-1,4,5,6,7,8-hexa-hidroquinolin-4-il]benzonitrilo |
 |  | 178680-13-2 | {(1*S*,2*R*)-1-benzil-3-[(3*S*,4a*S*,8a*S*)-3-(*ter*-butilcarbamoíl)deca-hidro-2-isoquinolil]-2-hidroxipropil}carbamato de metilo |
 |  | 181139-72-0 | 2-[(*S*)-3-{(E)-3-[2-(7-cloro-2-quinolil)vinil]fenil}-3-hidroxipropil]benzoato de metilo |
-|  | 186537-30-4 | (*S*)-*N*-*ter*-butil-1,2,3,4-tetra-hidroisoquinolina-3-carboxamida, sulfato |
+|  | 186537-30-4 | (*S*)-*N-ter*-butil-1,2,3,4-tetra-hidroisoquinolina-3-carboxamida, sulfato |
 |  | 189279-58-1 | ácido 1-(6-amino-3,5-difluoropiridin-2-il)-8-cloro-6-fluoro-7-(3-hidroxiazetidin-1-il)-4-oxo-1,4-di-hidroquinolina-3-carboxílico |
 |  | 189746-15-4 | 2,6-dimetoxi-4-metil-8-nitro-5-[3-(trifluorometil)fenoxi]quinolina |
 |  | 189746-19-8 | 5-cloro-2,6-dimetoxi-4-metilquinolina |
@@ -9208,7 +9208,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 137234-74-3 | 4-cloro-6-etil-5-fluoropirimidina |
 |  | 137234-87-8 | 6-etil-5-fluoropirimidina-4(1*H*)-ona |
 |  | 137281-39-1 | ácido 4-[2-(2-amino-4-oxo-4,7-di-hidro-3*H*-pirrolo[2,3-d]pirimidin-5-il)etil]benzoico |
-|  | 140373-09-7 | ácido 4-{[(3-{[(2,2-dimetilpropanoíl)oxi]metil}-2,7-dimetil-4-oxo-3,4-di-hidroquinazolin-6-il)metil](prop-2-in-1-il)amino}-2-fluorobenzoico |
+|  | 140373-09-7 | ácido 4-{[(3-{[(2,2-dimetilpropanoíl)oxi]metil}-2,7 -dimetil-4-oxo-3,4-di-hidroquinazolin-6-il)metil](prop-2-in-1-il)amino}-2-fluorobenzoico |
 |  | 145012-50-6 | (7*RS*,9a*RS*)-peridropirido[1,2-*a*]pirazina-7-ilmetanol |
 |  | 145783-14-8 | 4,6-dicloro-5-nitro-2-(propilsulfanil)pirimidina |
 |  | 147149-89-1 | 2-amino-5-bromo-6-metilquinazolina-4(1*H*)-ona |
@@ -9261,9 +9261,9 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 941685-40-1 | (3R)-3-ciclopentil-3-[4-(7-{[2-(trimetilsilil)etoxi]metil}-7H-pirrolo[2,3-d]pirimidin-4-il)-1H-pirazol-1-il]propanonitrilo |
 |  | 941685-41-2 | (3S)-3-ciclopentil-3-[4-(7-{[2-(trimetilsilil)etoxi]metil}-7H-pirrolo[2,3-d]pirimidin-4-il)-1H-pirazol-1-il]propanonitrilo |
 |  | 957187-34-7 | ácido [(8R)-8-(3,5-difluorofenil)-10-oxo-6,9-diazaespiro[4.5]dec-9-il]acético |
-|  | 1032066-96-8 | 2-amino-9-{(1S,3R,4S)-3-[(benziloxi)metil]-4-[dimetil(fenil)silil]-2-metilidenociclopentil}-1,9-di-hidro-6H-purin-6-ona metanossulfonato (2:1) |
+|  | 1032066-96-8 | 2-amino-9-{(1S,3R,4S)-3-[(benziloxi)metil]-4-[dimetil(fenil)silil]-2-metilidenociclopentil}-1,9 -di-hidro-6H-purin-6-ona metanossulfonato (2:1) |
 |  | 1068967-96-3 | N-(5-fluoro-3-metil-1H-indol-1-il)-4-metil-2-(piridin-2-il)pirimidina-5-carboxamida |
-|  | 1137917-12-4 | ácido 3-{[6-(etilsulfonil)piridin-3-il]oxi}-5-{[(2S)-1-hidroxipropan-2-il]oxi}benzoico-1,4-diazabiciclo[2.2.2]octano (2:1) |
+|  | 1137917-12-4 | ácido 3-{[6-(etilsulfonil)piridin-3-il]oxi}-5-{[(2S)-1-hidroxipropan-2-il]oxi}benzoico—1,4-diazabiciclo[2.2.2]octano (2:1) |
 |  | 1401419-78-0 | ácido 2,3-di-hidroxi-2,3-bis(fenilcarbonil)butanodioico—[(8R)-8-(3,5-difluorofenil)-10-oxo-6,9-diazaespiro[4.5]dec-9-il]acetato de etilo (1:1) |
 |  | 1401420-08-3 | 5-(benzilamino)-2-(3-metoxifenil)-7-(4-metilpiperazin-1-il)[1,2,4]triazolo[1,5-a]quinolina-4-carbonitrilo hidrato de (2E)-but-2-enodioato (2:1) |
 | **2933 69 80** | 58909-39-0 | tetra-hidro-2-metil-3-tioxo-1,2,4-triazina-5,6-diona |
@@ -9530,12 +9530,12 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 76823-93-3 | 1-{4-[(2-cianoetil)tiometil]tiazol-2-il}guanidina |
 |  | 88023-65-8 | 3-[(2-formamido-1,3-tiazol-4-il)oxoacetamido]-2-metil-4-oxoazetidina-1-sulfonato de potássio |
 |  | 88046-01-9 | carbamimidotioato de 2-guanidinotiazol-4-ilmetilo, dicloridrato |
-|  | 102199-36-0 | ácido (2E)-2-(2-{[(benziloxi)carbonil]amino}-1,3-tiazol-4-il)-5-[(3-metilbut-2-en-1-il)oxi]-5-oxopent-2-enoico |
+|  | 102199-36-0 | ácido (2E)-2-(2-{[(benziloxi)carbonil]amino}-1,3 -tiazol-4-il)-5-[(3-metilbut-2-en-1-il)oxi]-5-oxopent-2-enoico |
 |  | 105889-80-3 | 7-{(Z)-2-[2-(*ter*-butoxicarbonilamino)tiazole-4-il]pent-2-enamido}-3-(carbamoíloximetil)-3-cefem-4-carboxilato de pivaloiloximetilo |
 |  | 110130-88-6 | ácido (2Z)-[(acetiloxi)imino](2-amino-1,3-tiazol-4-il)etanoico |
 |  | 119154-86-8 | cloreto de (Z)-2-(2-amino-1,3-tiazole-4-il)-2-metoxi-iminoacetilo, cloridrato |
 |  | 127660-04-2 | (2Z)-(2-amino-1,3-tiazol-4-il)(hidroxi-imino)etanoato de sódio |
-|  | 136401-69-9 | (Z)-5-{4-[2-(5-etilpiridin-2-il)etoxi]benzilideno}-1,3-tiazolidina-2,4-diona |
+|  | 136401-69-9 | (Z)-5-{4-[2-(5-etilpiridin-2-il)etoxi]benzilideno}-1,3 -tiazolidina-2,4-diona |
 |  | 139340-56-0 | metanossulfonato de {5-[(Z)-3,5-di(*ter*-butil)-4-hidroxibenzilideno]-4-oxo-4,5-di-hidrotiazol-2-il}amónio |
 |  | 154212-59-6 | carbonato de 4-nitrofenilo e tiazol-5-ilmetilo, cloridrato |
 |  | 154212-61-0 | *N*-[2-isopropiltiazol-4-ilmetil(metil)carbamoíl]-*L*-valina |
@@ -9769,7 +9769,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 229340-73-2 | trifluoroacetato de 3-cloro-*N*-{4-cloro-2-[(5-cloropiridin-2-il)carbamoíl]-6-metoxifenil}-4-{[2-(metilamino)imidazol-1-il]metil}tiofeno-2-carboxamida |
 |  | 252317-48-9 | {(3*S*)-1-[1-(2,3-di-hidro-1-benzofuran-5-il)etil]pirrolidin-3-il}difenilacetonitrilo |
 |  | 253450-09-8 | 6-({2-[4-(4-fluorobenzil)piperidin-1-il]etil}sulfinil)-1,3-benzoxazol-2(3*H*)-ona |
-|  | 253450-12-3 | 6-{[2-(4-benzilpiperidin-1-il)etil]sulfinil}-1,3-benzoxazol-2(3*H*)-ona |
+|  | 253450-12-3 | 6-{[2-(4-benzilpiperidin-1-il)etil]sulfinil}-1,3 -benzoxazol-2(3*H*)-ona |
 |  | 265121-04-8 | ácido (3-{[(2R,3S)-2-{(1R)-1-[3,5-bis(trifluorometil)fenil]etoxi}-3-(2-fluorofenil)morfolin-4-il]metil}-5-oxo-2,5-di-hidro-1H-1,2,4-triazol-1-il)fosfónico—1-desoxi-1-(metilamino)-D-glucitol (1:2) |
 |  | 287737-72-8 | ácido (2*S*)-hidroxi(fenil)acético—(1*S*)-3-(dimetilamino)-1-(2-tienil)propano-1-ol (1:1) (sal) |
 |  | 287930-73-8 | 4-benzil-2-hidroximorfolin-3-ona |
@@ -9777,7 +9777,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 345217-03-0 | 2-[(2*S*,3*S*)-2-(benziloxi)pentan-3-il]-4-(4-{4-[4-({(3*R*,5*R*)-5-(2,4-difluorofenil)-5-[(1*H*-1,2,4-triazol-1-il)metil]tetra-hidrofuran-3-il}metoxi)fenil]piperazin-1-il}fenil)semicarbazida |
 |  | 356782-84-8 | 3-oxo-4-(β-D-ribofuranosil)-3,4-di-hidropirazina-2-carboxamida |
 |  | 362543-73-5 | ADN, d(P-tio) (C-T-A-G-A-T-T-T-C-C-C-G-C-G), sal de tridecassódio |
-|  | 376608-74-1 | 2-{[(3aR,4S,6R,6aS)-6-{[5-amino-6-cloro-2-(propilsulfanil)pirimidin-4-il]amino}-2,2-dimetiltetra-hidro-3aH-ciclopenta[d][1,3]dioxol-4-il]oxi}etanol |
+|  | 376608-74-1 | 2-{[(3aR,4S,6R,6aS)-6-{[5-amino-6-cloro-2-(propilsulfanil)pirimidin-4-il]amino}-2,2 -dimetiltetra-hidro-3aH-ciclopenta[d][1,3]dioxol-4-il]oxi}etanol |
 |  | 388082-75-5 | 5-[4-[[3-cloro-4-[(3-fluorofenil)metoxi]fenil]amino]-6-quinazolinil]-2-furancarboxaldeído 4-metilbenzenossulfonato (1:1) |
 |  | 390800-88-1 | N,N′,N′′-(boroxin-2,4,6-triiltris{[(1S)-3-metilbutano-1,1-diil]imino[(2S)-1-oxo-3-fenilpropano-1,2-diil]})tripirazina-2-carboxamida |
 |  | 452339-73-0 | (5R)-5-(2,2-dimetil-4H-1,3-benzodioxin-6-il)-1,3-oxazolidin-2-ona |
@@ -9790,7 +9790,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 519188-55-7 | 3-[2-(1-benzotiofen-5-il)etoxi]-1-(3-hidroxiazetidin-1-il)propan-1-ona |
 |  | 521266-46-6 | (2*S*)-1-{*N*-[2-(5-metil-2-fenil-1,3-oxazol-4-il)etil]glicil}pirrolidina-2-carbonitrilo |
 |  | 530141-72-1 | ácido 3-(5-{[4-(ciclopentiloxi)-2-hidroxifenil]carbonil}-2-[(3-hidroxi-1,2-benzoxazol-6-il)metoxi]fenil)propanoico |
-|  | 630100-90-2 | (1R)-1,2-anidro-4-C-{(1E,3E)-4-[(1S,2S,3E,5R,6R,9R)-5-(1-carboxilato-4-ciclo-heptilpiperazin-2-il)-6,9-di-hidroxi-2,6-dimetil-11-oxo-oxaciclododec-3-en-1-il]penta-1,3-dien-1-il}-3,5-didesoxi-1-[(2R,3S)-3-hidroxipentan-2-il]-D-eritropentitol |
+|  | 630100-90-2 | (1R)-1,2-anidro-4-C-{(1E,3E)-4-[(1S,2S,3E,5R,6R,9R)-5-(1-carboxilato-4-ciclo-heptilpiperazin-2-il)-6,9-di-hidroxi-2,6-dimetil-11-oxo-oxaciclododec-3-en-1-il]penta-1,3-dien-1-il}-3,5 -didesoxi-1-[(2R,3S)-3-hidroxipentan-2-il]-D-eritropentitol |
 |  | 635724-55-9 | succinato de (2*S*)-2-[(*S*)-(2-etoxifenoxi)fenilmetil]morfolina |
 |  | 649761-25-1 | cloridrato de *N*-{4-[2-(5-metil-2-fenil-1,3-oxazol-4-il)etoxi]benzil}glicinato de metilo |
 |  | 655233-39-9 | cloridrato de (7*R*)-7-amino-3-((2S)-tetra-hidrofuran-2-il)-3,4-didesidrocefam-4-carboxilato de 4-nitrobenzilo ou cloridrato de 4-nitrobenzil(6R,7R)-7-amino-8-oxo-3-[(2S)-tetra-hidrofuran-2-il]-5-tia-1-azabiciclo[4.2.0]oct-2-eno-2-carboxilato |
@@ -9928,7 +9928,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 0-00-0 | concentrado intermédio obtido a partir de um meio de fermentação de *E. coli* geneticamente modificada, contendo interferão humano alfa-2b, utilizado na produção de medicamentos da posição 3002 do SH |
 |  | 0-00-0 | concentrados intermédios obtidos a partir de um meio de fermentação de *Micromonospora inyoensis* utilizados no fabrico dos antibióticos sisomicina (DCI) e netilmicina (DCI) |
 |  | 0-00-0 | concentrados intermédios obtidos a partir de um meio de fermentação de *Micromonospora purpúrea* utilizados no fabrico dos antibióticos sulfato de gentamicina (DCIM) e isepamicina (DCI) |
-|  | 330-95-0 | 1,3-bis(4-nitrofenil)ureia-4,6-dimetilpirimidina-2-ol (1:1) |
+|  | 330-95-0 | 1,3-bis(4-nitrofenil)ureia—4,6-dimetilpirimidina-2-ol (1:1) |
 | **3824 99 92** | 30165-96-9 | 4-(4-cloro-1,2,5-tiadiazol-3-il)morfolina, solução de tolueno |
 |  | 38345-66-3 | (2*S*,3*R*)-4-(dimetilamino)-3-metil-1,2-difenilbutan-2-ol, solução de tolueno |
 |  | 78834-75-0 | 7-cloro-2-oxo-heptanoato de etilo, sob a forma de solução em tolueno |

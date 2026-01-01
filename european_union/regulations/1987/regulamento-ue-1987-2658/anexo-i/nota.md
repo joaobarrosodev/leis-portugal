@@ -56,15 +56,15 @@
 | **0602 90 99** | – – – – – Outros | 6,5 | p/st |
 | **0603** | **Flores e botões de flores, cortados, para ramos (buquês) ou para ornamentação, frescos, secos, branqueados, tingidos, impregnados ou preparados de outro modo:** |  |  |
 |  | – **Frescos:** |  |  |
-| **0603 11 00** | – – **Rosas** | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
-| **0603 12 00** | – – **Cravos** | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
-| **0603 13 00** | – – **Orquídeas** | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
-| **0603 14 00** | – – **Crisântemos** | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
-| **0603 15 00** | – – **Lírios (*Lilium* spp.)** | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
+| **0603 11 00** | – – **Rosas** | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
+| **0603 12 00** | – – **Cravos** | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
+| **0603 13 00** | – – **Orquídeas** | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
+| **0603 14 00** | – – **Crisântemos** | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
+| **0603 15 00** | – – **Lírios (*Lilium* spp.)** | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
 | **0603 19** | – – **Outros:** |  |  |
-| **0603 19 10** | – – – Gladíolos | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
-| **0603 19 20** | – – – Ranúnculos | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
-| **0603 19 70** | – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0041) | p/st |
+| **0603 19 10** | – – – Gladíolos | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
+| **0603 19 20** | – – – Ranúnculos | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
+| **0603 19 70** | – – – Outros | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0041) | p/st |
 | **0603 90 00** | – **Outros** | 10 | — |
 | **0604** | **Folhagem, folhas, ramos e outras partes de plantas, sem flores nem botões de flores, e ervas, musgos e líquenes, para ramos de flores (buquês) ou para ornamentação, frescos, secos, branqueados, tingidos, impregnados ou preparados de outro modo:** |  |  |
 | **0604 20** | – **Frescos:** |  |  |
@@ -105,28 +105,28 @@ d) As farinhas, sêmolas e os pós, dos legumes de vagem, secos, da posição 07
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **0701** | **Batatas, frescas ou refrigeradas:** |  |  |
-| **0701 10 00** | – **Batata-semente** [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0042) | 4,5 | — |
+| **0701 10 00** | – **Batata-semente** [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0042) | 4,5 | — |
 | **0701 90** | – **Outras:** |  |  |
-| **0701 90 10** | – – Destinadas à fabricação de fécula [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0043) | 5,8 | — |
+| **0701 90 10** | – – Destinadas à fabricação de fécula [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0043) | 5,8 | — |
 |  | – – Outras: |  |  |
-| **0701 90 50** | – – – Temporãs, de 1 de janeiro a 30 de junho | [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0044) | — |
+| **0701 90 50** | – – – Temporãs, de 1 de janeiro a 30 de junho | [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0044) | — |
 | **0701 90 90** | – – – Outras | 11,5 | — |
-| **0702** | **Tomates, frescos ou refrigerados:** |  |  |
-| **0702 00 10** | – Tomates inteiros, de diâmetro máximo inferior a 47 mm | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0045) | — |
+| **0702 00** | **Tomates, frescos ou refrigerados:** |  |  |
+| **0702 00 10** | – Tomates inteiros, de diâmetro máximo inferior a 47 mm | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0045) | — |
 |  | – Outros: |  |  |
-| **0702 00 91** | – – Em cachos | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0045) | — |
-| **0702 00 99** | – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0045) | — |
+| **0702 00 91** | – – Em cachos | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0045) | — |
+| **0702 00 99** | – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0045) | — |
 | **0703** | **Cebolas, chalotas, alhos, alhos-porros e outros produtos hortícolas aliáceos, frescos ou refrigerados:** |  |  |
 | **0703 10** | – **Cebolas e chalotas:** |  |  |
 |  | – – Cebolas: |  |  |
 | **0703 10 11** | – – – De semente | 9,6 | — |
 | **0703 10 19** | – – – Outras | 9,6 | — |
 | **0703 10 90** | – – Chalotas | 9,6 | — |
-| **0703 20 00** | – **Alhos** | 9,6 + 120 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
+| **0703 20 00** | – **Alhos** | 9,6 + 120 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
 | **0703 90 00** | – **Alhos-porros e outros produtos hortícolas aliáceos** | 10,4 | — |
 | **0704** | **Couves, couve-flor, repolho ou couve frisada, couve-rábano e produtos comestíveis semelhantes do género *Brassica*, frescos ou refrigerados:** |  |  |
 | **0704 10** | – **Couve-flor e brócolos:** |  |  |
-| **0704 10 10** | – – Couve-flor e brócolos (var. *botrytis* L.) | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0047) | — |
+| **0704 10 10** | – – Couve-flor e brócolos (var. *botrytis* L.) | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0047) | — |
 | **0704 10 90** | – – Outros | 12 | — |
 | **0704 20 00** | – **Couve-de-bruxelas** | 12 | — |
 | **0704 90** | – **Outros:** |  |  |
@@ -134,23 +134,23 @@ d) As farinhas, sêmolas e os pós, dos legumes de vagem, secos, da posição 07
 | **0704 90 90** | – – Outros | 12 | — |
 | **0705** | **Alface (*Lactuca sativa*) e chicórias (*Cichorium* spp.), frescas ou refrigeradas:** |  |  |
 |  | – **Alface:** |  |  |
-| **0705 11 00** | – – **Repolhuda** | [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0048) | — |
+| **0705 11 00** | – – **Repolhuda** | [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0048) | — |
 | **0705 19 00** | – – **Outra** | 10,4 | — |
 |  | – **Chicórias:** |  |  |
 | **0705 21 00** | – – **Endívia (*Cichorium intybus* var. *foliosum*)** | 10,4 | — |
 | **0705 29 00** | – – **Outras** | 10,4 | — |
 | **0706** | **Cenouras, nabos, beterrabas para salada, cercefi, aipo-rábano, rabanetes e raízes comestíveis semelhantes, frescos ou refrigerados:** |  |  |
-| **0706 10 00** | – **Cenouras e nabos** | 13,6 [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
+| **0706 10 00** | – **Cenouras e nabos** | 13,6 [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
 | **0706 90** | – **Outros:** |  |  |
-| **0706 90 10** | – – Aipo-rábano | [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0049) | — |
+| **0706 90 10** | – – Aipo-rábano | [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0049) | — |
 | **0706 90 30** | – – Rábano (*Cochlearia armoracia*) | 12 | — |
 | **0706 90 90** | – – Outros | 13,6 | — |
 | **0707 00** | **Pepinos e pepininhos (*cornichons*), frescos ou refrigerados:** |  |  |
-| **0707 00 05** | – Pepinos | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0045) | — |
+| **0707 00 05** | – Pepinos | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0045) | — |
 | **0707 00 90** | – Pepininhos (*cornichons*) | 12,8 | — |
 | **0708** | **Legumes de vagem, mesmo com vagem, frescos ou refrigerados:** |  |  |
-| **0708 10 00** | – **Ervilhas (*Pisum sativum*)** | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0050) | — |
-| **0708 20 00** | – **Feijões (*Vigna* spp., *Phaseolus* spp.)** | [(^10^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0051) | — |
+| **0708 10 00** | – **Ervilhas (*Pisum sativum*)** | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0050) | — |
+| **0708 20 00** | – **Feijões (*Vigna* spp., *Phaseolus* spp.)** | [(^10^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0051) | — |
 | **0708 90 00** | – **Outros legumes de vagem** | 11,2 | — |
 | **0709** | **Outros produtos hortícolas, frescos ou refrigerados:** |  |  |
 | **0709 20 00** | – **Espargos** | 10,2 | — |
@@ -165,19 +165,19 @@ d) As farinhas, sêmolas e os pós, dos legumes de vagem, secos, da posição 07
 | **0709 56 00** | – – **Trufas (*Tuber* spp.)** | 6,4 | — |
 | **0709 59 00** | – – **Outros** | 6,4 | — |
 | **0709 60** | – **Pimentos (pimentões) e pimentas do género *Capsicum* ou do género *Pimenta*:** |  |  |
-| **0709 60 10** | – – Pimentos doces ou pimentões | 7,2 [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
+| **0709 60 10** | – – Pimentos doces ou pimentões | 7,2 [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
 |  | – – Outros: |  |  |
-| **0709 60 91** | – – – Do género *Capsicum* destinados à fabricação de capsicina ou de tinturas de oleorresinas de *Capsicum* [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0043) | Isenção | — |
-| **0709 60 95** | – – – Destinados à fabricação industrial de óleos essenciais ou de resinoides [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0043) | Isenção | — |
+| **0709 60 91** | – – – Do género *Capsicum* destinados à fabricação de capsicina ou de tinturas de oleorresinas de *Capsicum* [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0043) | Isenção | — |
+| **0709 60 95** | – – – Destinados à fabricação industrial de óleos essenciais ou de resinoides [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0043) | Isenção | — |
 | **0709 60 99** | – – – Outros | 6,4 | — |
 | **0709 70 00** | – **Espinafres, espinafres-da-nova-zelândia e espinafres gigantes** | 10,4 | — |
 |  | – **Outros:** |  |  |
-| **0709 91 00** | – – **Alcachofras** | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0045) | — |
+| **0709 91 00** | – – **Alcachofras** | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0045) | — |
 | **0709 92** | – – **Azeitonas:** |  |  |
-| **0709 92 10** | – – – Não destinadas à produção de azeite [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0043) | 4,5 | — |
+| **0709 92 10** | – – – Não destinadas à produção de azeite [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0043) | 4,5 | — |
 | **0709 92 90** | – – – Outras | 13,1 €/100 kg/net | — |
 | **0709 93** | – – **Abóboras, curgetes (abobrinhas) e cabaças (*Cucurbita* spp.):** |  |  |
-| **0709 93 10** | – – – Abobrinhas | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0045) | — |
+| **0709 93 10** | – – – Abobrinhas | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0045) | — |
 | **0709 93 90** | – – – Outras | 12,8 | — |
 | **0709 99** | – – **Outros:** |  |  |
 | **0709 99 10** | – – – Saladas, exceto alface (*Lactuca sativa*) e chicórias (*Cichorium* spp.) | 10,4 | — |
@@ -193,7 +193,7 @@ d) As farinhas, sêmolas e os pós, dos legumes de vagem, secos, da posição 07
 | **0710 22 00** | – – **Feijões (*Vigna* spp., *Phaseolus* spp.)** | 14,4 | — |
 | **0710 29 00** | – – **Outros** | 14,4 | — |
 | **0710 30 00** | – **Espinafres, espinafres-da-nova-zelândia e espinafres gigantes** | 14,4 | — |
-| **0710 40 00** | – **Milho doce** | 5,1 + 9,4 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0052) | — |
+| **0710 40 00** | – **Milho doce** | 5,1 + 9,4 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0052) | — |
 | **0710 80** | – **Outros produtos hortícolas:** |  |  |
 | **0710 80 10** | – – Azeitonas | 15,2 | — |
 |  | – – Pimentos (Pimentões e pimentas) dos géneros *Capsicum* ou *Pimenta*: |  |  |
@@ -209,22 +209,22 @@ d) As farinhas, sêmolas e os pós, dos legumes de vagem, secos, da posição 07
 | **0710 90 00** | – **Misturas de produtos hortícolas** | 14,4 | — |
 | **0711** | **Produtos hortícolas conservados transitoriamente, mas impróprios para alimentação neste estado:** |  |  |
 | **0711 20** | – **Azeitonas:** |  |  |
-| **0711 20 10** | – – Não destinadas à produção de azeite [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0043) | 6,4 | — |
+| **0711 20 10** | – – Não destinadas à produção de azeite [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0043) | 6,4 | — |
 | **0711 20 90** | – – Outras | 13,1 €/100 kg/net | — |
 | **0711 40 00** | – **Pepinos e pepininhos (*cornichons*)** | 12 | — |
 |  | – **Cogumelos e trufas:** |  |  |
-| **0711 51 00** | – – **Cogumelos do género *Agaricus*** | 9,6 + 191 €/100 kg/net eda [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | kg/net eda |
+| **0711 51 00** | – – **Cogumelos do género *Agaricus*** | 9,6 + 191 €/100 kg/net eda [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | kg/net eda |
 | **0711 59 00** | – – **Outros** | 9,6 | — |
 | **0711 90** | – **Outros produtos hortícolas; misturas de produtos hortícolas:** |  |  |
 |  | – – Produtos hortícolas: |  |  |
 | **0711 90 10** | – – – Pimentos (Pimentões e pimentas) do género *Capsicum* ou do género *Pimenta*, exceto pimentos doces ou pimentões | 6,4 | — |
-| **0711 90 30** | – – – Milho doce | 5,1 + 9,4 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0052) | — |
+| **0711 90 30** | – – – Milho doce | 5,1 + 9,4 €/100 kg/net [(^11^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0052) | — |
 | **0711 90 50** | – – – Cebolas | 7,2 | — |
 | **0711 90 70** | – – – Alcaparras | 4,8 | — |
 | **0711 90 80** | – – – Outros | 9,6 | — |
 | **0711 90 90** | – – Misturas de produtos hortícolas | 12 | — |
 | **0712** | **Produtos hortícolas secos, mesmo cortados em pedaços ou fatias, ou ainda triturados ou em pó, mas sem qualquer outro preparo:** |  |  |
-| **0712 20 00** | – **Cebolas** | 12,8 [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
+| **0712 20 00** | – **Cebolas** | 12,8 [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
 |  | – **Cogumelos, orelhas-de-judas (*Auricularia* spp.), tremelas (*Tremella* spp.) e trufas:** |  |  |
 | **0712 31 00** | – – **Cogumelos do género *Agaricus*** | 12,8 | — |
 | **0712 32 00** | – – **Orelhas-de-judas (*Auricularia* spp.)** | 12,8 | — |
@@ -234,16 +234,16 @@ d) As farinhas, sêmolas e os pós, dos legumes de vagem, secos, da posição 07
 | **0712 90** | – **Outros produtos hortícolas; misturas de produtos hortícolas:** |  |  |
 | **0712 90 05** | – – Batatas, mesmo cortadas em pedaços ou fatias, mas sem qualquer outro preparo | 10,2 | — |
 |  | – – Milho doce (*Zea mays* var. *saccharata*): |  |  |
-| **0712 90 11** | – – – Híbrido, destinado a sementeira [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0042) | Isenção | — |
+| **0712 90 11** | – – – Híbrido, destinado a sementeira [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0042) | Isenção | — |
 | **0712 90 19** | – – – Outro | 9,4 €/100 kg/net | — |
 | **0712 90 30** | – – Tomates | 12,8 | — |
 | **0712 90 50** | – – Cenouras | 12,8 | — |
 | **0712 90 90** | – – Outros | 12,8 | — |
 | **0713** | **Legumes de vagem, secos, em grão, mesmo pelados ou partidos:** |  |  |
 | **0713 10** | – **Ervilhas (*Pisum sativum*):** |  |  |
-| **0713 10 10** | – – Destinadas a sementeira | Isenção [(^12^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0053) | — |
-| **0713 10 90** | – – Outras | Isenção [(^12^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0053) | — |
-| **0713 20 00** | – **Grão-de-bico** | Isenção [(^12^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0053) | — |
+| **0713 10 10** | – – Destinadas a sementeira | Isenção [(^12^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0053) | — |
+| **0713 10 90** | – – Outras | Isenção [(^12^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0053) | — |
+| **0713 20 00** | – **Grão-de-bico** | Isenção [(^12^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0053) | — |
 |  | – **Feijões (*Vigna* spp., *Phaseolus* spp.):** |  |  |
 | **0713 31 00** | – – **Feijões das espécies *Vigna mungo* (L.) *Hepper* ou *Vigna radiata* (L.) *Wilczek*** | Isenção | — |
 | **0713 32 00** | – – **Feijão-adzuki (*Phaseolus* ou *Vigna angularis*)** | Isenção | — |
@@ -258,17 +258,17 @@ d) As farinhas, sêmolas e os pós, dos legumes de vagem, secos, da posição 07
 | **0713 60 00** | – **Ervilha-de-angola (feijão-guando) (*Cajanus cajan*)** | 3,2 | — |
 | **0713 90 00** | – **Outros** | 3,2 | — |
 | **0714** | **Raízes de mandioca, de araruta e de salepo, tupinambos, batatas-doces e raízes ou tubérculos semelhantes, com elevado teor de fécula ou de inulina, frescos, refrigerados, congelados ou secos, mesmo cortados em pedaços ou em *pellets*; medula de sagueiro:** |  |  |
-| **0714 10 00** | – **Raízes de mandioca** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
+| **0714 10 00** | – **Raízes de mandioca** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
 | **0714 20** | – **Batatas-doces:** |  |  |
-| **0714 20 10** | – – Frescas, inteiras, destinadas à alimentação humana [(^13^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0054) | 3,8 [(^14^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0055) | — |
-| **0714 20 90** | – – Outras | 6,4 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
-| **0714 30 00** | – **Inhames (*Dioscorea* spp.)** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
-| **0714 40 00** | – **Taros (inhames-brancos) (*Colocasia* spp.)** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
-| **0714 50 00** | – **Orelhas-de-elefante (Mangaritos) (*Xanthosoma* spp.)** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
+| **0714 20 10** | – – Frescas, inteiras, destinadas à alimentação humana [(^13^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0054) | 3,8 [(^14^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0055) | — |
+| **0714 20 90** | – – Outras | 6,4 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
+| **0714 30 00** | – **Inhames (*Dioscorea* spp.)** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
+| **0714 40 00** | – **Taros (inhames-brancos) (*Colocasia* spp.)** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
+| **0714 50 00** | – **Orelhas-de-elefante (Mangaritos) (*Xanthosoma* spp.)** | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
 | **0714 90** | – **Outros:** |  |  |
-| **0714 90 20** | – – Raízes de araruta e de salepo e raízes ou tubérculos semelhantes com elevado teor de fécula | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0046) | — |
-| **0714 90 90** | – – Outros | 3,8 [(^14^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0055) | — |
-| (^1^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^2^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^3^) — De 1 de janeiro a 15 de maio: 9,6. Contingente pautal OMC. — De 16 de maio a 30 de junho: 13,4. (^4^) Ver anexo 2. (^5^) Contingente pautal OMC. (^6^) — De 1 de janeiro a 14 de abril: 9,6 MIN 1,1 €/100 kg/net. — De 15 de abril a 30 de novembro: 13,6 MIN 1,6 €/100 kg/net. — De 1 a 31 de dezembro: 9,6 MIN 1,1 €/100 kg/net. (^7^) — De 1 de janeiro a 31 de março: 10,4 MIN 1,3 €/100 kg/br. — De 1 de abril a 30 de novembro: 12 MIN 2 €/100 kg/br. — De 1 a 31 de dezembro: 10,4 MIN 1,3 €/100 kg/br. (^8^) — De 1 de janeiro a 30 de abril: 13,6. — De 1 de maio a 30 de setembro: 10,4. — De 1 de outubro a 31 de dezembro: 13,6. (^9^) — De 1 de janeiro a 31 de maio: 8. — De 1 de junho a 31 de agosto: 13,6. — De 1 de setembro a 31 de dezembro: 8. (^10^) — De 1 de janeiro a 30 de junho: 10,4 MIN 1,6 €/100 kg/net. — De 1 de julho a 30 de setembro: 13,6 MIN 1,6 €/100 kg/net. — De 1 de outubro a 31 de dezembro: 10,4 MIN 1,6 €/100 kg/net. (^11^) O montante específico é, enquanto medida autónoma, cobrado sobre o peso líquido escorrido. (^12^) Direito aduaneiro aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %. (^13^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver Regulamento (UE) n.º 2020/1988 da Comissão (JO L 422 de 14.12.2020, p. 4)). (^14^) Taxa do direito autónomo: 3. |  |  |  |
+| **0714 90 20** | – – Raízes de araruta e de salepo e raízes ou tubérculos semelhantes com elevado teor de fécula | 9,5 €/100 kg/net [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0046) | — |
+| **0714 90 90** | – – Outros | 3,8 [(^14^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0055) | — |
+| (^1^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^2^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1, ELI: http://data.europa.eu/eli/reg/2013/952/oj)). (^3^) — De 1 de janeiro a 15 de maio: 9,6. Contingente pautal OMC. — De 16 de maio a 30 de junho: 13,4. (^4^) Ver anexo 2. (^5^) Contingente pautal OMC. (^6^) — De 1 de janeiro a 14 de abril: 9,6 MIN 1,1 €/100 kg/net. — De 15 de abril a 30 de novembro: 13,6 MIN 1,6 €/100 kg/net. — De 1 a 31 de dezembro: 9,6 MIN 1,1 €/100 kg/net. (^7^) — De 1 de janeiro a 31 de março: 10,4 MIN 1,3 €/100 kg/br. — De 1 de abril a 30 de novembro: 12 MIN 2 €/100 kg/br. — De 1 a 31 de dezembro: 10,4 MIN 1,3 €/100 kg/br. (^8^) — De 1 de janeiro a 30 de abril: 13,6. — De 1 de maio a 30 de setembro: 10,4. — De 1 de outubro a 31 de dezembro: 13,6. (^9^) — De 1 de janeiro a 31 de maio: 8. — De 1 de junho a 31 de agosto: 13,6. — De 1 de setembro a 31 de dezembro: 8. (^10^) — De 1 de janeiro a 30 de junho: 10,4 MIN 1,6 €/100 kg/net. — De 1 de julho a 30 de setembro: 13,6 MIN 1,6 €/100 kg/net. — De 1 de outubro a 31 de dezembro: 10,4 MIN 1,6 €/100 kg/net. (^11^) O direito específico é, enquanto medida autónoma, cobrado sobre o peso líquido escorrido. (^12^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %.. (^13^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver Regulamento (UE) n.º 2020/1988 da Comissão (JO L 422 de 14.12.2020, p. 4, ELI: http://data.europa.eu/eli/reg_impl/2020/1988/oj)). (^14^) Direito autónomo: 3. |  |  |  |
 
 1. O presente Capítulo não compreende os frutos não comestíveis.
 
@@ -282,9 +282,9 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 
 4. A posição 0812 compreende a fruta submetida a um tratamento que tenha exclusivamente por efeito conservá-la transitoriamente durante o transporte e armazenagem antes da sua utilização (por exemplo, com gás de dióxido de enxofre ou água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação), desde que seja imprópria para alimentação neste estado.
 
-*1.* *O teor de açúcares diversos, expresso em sacarose (“teor de açúcares” ), dos produtos referidos no presente Capítulo corresponde à indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 ([^14^](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0056))] e multiplicada pelo fator 0,95.*
+*1.* *O teor de açúcares diversos, expresso em sacarose (“teor de açúcares” ), dos produtos referidos no presente Capítulo corresponde à indicação numérica fornecida à temperatura de 20 °C pelo refratómetro [utilizado segundo o método previsto no anexo do Regulamento de Execução (UE) n.º 974/2014 ([^14^](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0056))] e multiplicada pelo fator 0,95.*
 
-*2.* *Na aceção das subposições 0811 90 11, 0811 90 31 e 0811 90 85 considera-se “fruta tropical” as goiabas, mangas, mangostões, papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e os pitaiaiás.*
+*2.* *Na aceção das subposições 0811 90 11, 0811 90 31 e 0811 90 85 considera-se “fruta tropical” as goiabas, mangas, mangostões, papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e as pitaias.*
 
 *3.* *Na aceção das subposições 0811 90 11, 0811 90 31, 0811 90 85, 0812 90 70 e 0813 50 31 consideram-se “nozes tropicais” os cocos, castanhas de caju, castanhas-do-brasil (castanha-do-pará), nozes-de-areca (ou de bétele), de cola e de macadâmia.*
 
@@ -306,10 +306,10 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 |  | – **Amêndoas:** |  |  |
 | **0802 11** | – – **Com casca:** |  |  |
 | **0802 11 10** | – – – Amargas | Isenção | — |
-| **0802 11 90** | – – – Outras | 5,6 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0057) | — |
+| **0802 11 90** | – – – Outras | 5,6 [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0057) | — |
 | **0802 12** | – – **Sem casca:** |  |  |
 | **0802 12 10** | – – – Amargas | Isenção | — |
-| **0802 12 90** | – – – Outras | 3,5 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0057) | — |
+| **0802 12 90** | – – – Outras | 3,5 [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0057) | — |
 |  | – **Avelãs (*Corylus* spp.):** |  |  |
 | **0802 21 00** | – – **Com casca** | 3,2 | — |
 | **0802 22 00** | – – **Sem casca** | 3,2 | — |
@@ -328,11 +328,11 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 | **0802 70 00** | – **Nozes-de-cola (*Cola* spp.)** | Isenção | — |
 | **0802 80 00** | – **Nozes-de-areca (nozes de bétele)** | Isenção | — |
 |  | – **Outra:** |  |  |
-| **0802 91 00** | – – **Pinhões, com casca** | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0058) | — |
-| **0802 92 00** | – – **Pinhões, sem casca** | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0058) | — |
+| **0802 91 00** | – – **Pinhões, com casca** | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0058) | — |
+| **0802 92 00** | – – **Pinhões, sem casca** | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0058) | — |
 | **0802 99** | – – **Outra:** |  |  |
 | **0802 99 10** | – – – Nozes *pécan* | Isenção | — |
-| **0802 99 90** | – – – Outra | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0058) | — |
+| **0802 99 90** | – – – Outra | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0058) | — |
 | **0803** | **Bananas, incluindo os plátanos (bananas-pão) (bananas-da-terra), frescas ou secas:** |  |  |
 | **0803 10** | – **Plátanos (Bananas-pão) (Bananas-da-terra):** |  |  |
 | **0803 10 10** | – – Frescos | 16 | — |
@@ -348,30 +348,30 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 | **0804 20 10** | – – Frescos | 5,6 | — |
 | **0804 20 90** | – – Secos | 8 | — |
 | **0804 30 00** | – **Ananases (abacaxis)** | 5,8 | — |
-| **0804 40 00** | – **Abacates** | [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0059) | — |
+| **0804 40 00** | – **Abacates** | [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0059) | — |
 | **0804 50 00** | – **Goiabas, mangas e mangostões** | Isenção | — |
 | **0805** | **Citrinos (citros), frescos ou secos:** |  |  |
 | **0805 10** | – **Laranjas:** |  |  |
 |  | – – Laranjas doces, frescas: |  |  |
-| **0805 10 22** | – – – Laranjas-da-baía | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0805 10 24** | – – – Laranjas brancas | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0805 10 28** | – – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0805 10 80** | – – Outras | [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0061) | — |
+| **0805 10 22** | – – – Laranjas-da-baía | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0805 10 24** | – – – Laranjas brancas | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0805 10 28** | – – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0805 10 80** | – – Outras | [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0061) | — |
 |  | – **Mandarinas (incluindo as tangerinas e as *satsumas*); clementinas, *wilkings* e citrinos (citros) híbridos semelhantes:** |  |  |
 | **0805 21** | – – **Mandarinas (incluindo as tangerinas e as *satsumas*):** |  |  |
-| **0805 21 10** | – – – *Satsumas* | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0805 21 90** | – – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0805 22 00** | – – **Clementinas** | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0805 29 00** | – – **Outros** | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0805 40 00** | – **Toranjas e pomelos** | [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0062) | — |
+| **0805 21 10** | – – – Satsumas | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0805 21 90** | – – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0805 22 00** | – – **Clementinas** | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0805 29 00** | – – **Outros** | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0805 40 00** | – **Toranjas e pomelos** | [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0062) | — |
 | **0805 50** | – **Limões (*Citrus limon*, *Citrus limonum*) e limas (*Citrus aurantifolia*, *Citrus latifolia*):** |  |  |
-| **0805 50 10** | – – Limões (*Citrus limon*, *Citrus limonum*) | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0805 50 10** | – – Limões (*Citrus limon*, *Citrus limonum*) | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 | **0805 50 90** | – – Limas (*Citrus aurantifolia*, *Citrus latifolia*) | 12,8 | — |
 | **0805 90 00** | – **Outros** | 12,8 | — |
 | **0806** | **Uvas frescas ou secas (passas):** |  |  |
 | **0806 10** | – **Frescas:** |  |  |
-| **0806 10 10** | – – De mesa | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0806 10 90** | – – Outras | [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0063) | — |
+| **0806 10 10** | – – De mesa | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0806 10 90** | – – Outras | [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0063) | — |
 | **0806 20** | – **Secas (passas):** |  |  |
 | **0806 20 10** | – – Uvas de Corinto | 2,4 | — |
 | **0806 20 30** | – – Sultanas | 2,4 | — |
@@ -384,26 +384,26 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 | **0808** | **Maçãs, peras e marmelos, frescos:** |  |  |
 | **0808 10** | – **Maçãs:** |  |  |
 | **0808 10 10** | – – Maçãs para sidra, a granel, de 16 de setembro a 15 de dezembro | 7,2 MIN 0,36 €/100 kg/net | — |
-| **0808 10 80** | – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0808 10 80** | – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 | **0808 30** | – **Peras:** |  |  |
 | **0808 30 10** | – – Peras para perada, a granel, de 1 de agosto a 31 de dezembro | 7,2 MIN 0,36 €/100 kg/net | — |
-| **0808 30 90** | – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0808 30 90** | – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 | **0808 40 00** | – **Marmelos** | 7,2 | — |
 | **0809** | **Damascos, cerejas, pêssegos (incluindo as nectarinas), ameixas e abrunhos, frescos:** |  |  |
-| **0809 10 00** | – **Damascos** | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0809 10 00** | – **Damascos** | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 |  | – **Cerejas:** |  |  |
-| **0809 21 00** | – – **Ginjas (*Prunus cerasus*)** | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0809 29 00** | – – **Outras** | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0809 21 00** | – – **Ginjas (*Prunus cerasus*)** | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0809 29 00** | – – **Outras** | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 | **0809 30** | – **Pêssegos, incluindo as nectarinas:** |  |  |
-| **0809 30 20** | – – Pêssegos planos (*Prunus persica var. platycarpa*) e nectarinas planas (*Prunus persica var. platerina*) | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0809 30 20** | – – Pêssegos planos (*Prunus persica var. platycarpa*) e nectarinas planas (*Prunus persica var. platerina*) | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 |  | – – Outros: |  |  |
-| **0809 30 30** | – – – Nectarinas | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
-| **0809 30 80** | – – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0809 30 30** | – – – Nectarinas | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
+| **0809 30 80** | – – – Outras | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 | **0809 40** | – **Ameixas e abrunhos:** |  |  |
-| **0809 40 05** | – – Ameixas | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0060) | — |
+| **0809 40 05** | – – Ameixas | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0060) | — |
 | **0809 40 90** | – – Abrunhos | 12 | — |
 | **0810** | **Outra fruta fresca:** |  |  |
-| **0810 10 00** | – **Morangos** | [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0064) | — |
+| **0810 10 00** | – **Morangos** | [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0064) | — |
 | **0810 20** | – **Framboesas, amoras, incluindo as silvestres, e amoras-framboesas:** |  |  |
 | **0810 20 10** | – – Framboesas | 8,8 | — |
 | **0810 20 90** | – – Outras | 9,6 | — |
@@ -416,11 +416,11 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 | **0810 40 30** | – – Mirtilos (frutos do *Vaccinium myrtillus*) | 3,2 | — |
 | **0810 40 50** | – – Frutos do *Vaccinium macrocarpon* e do *Vaccinium corymbosum* | 3,2 | — |
 | **0810 40 90** | – – Outras | 9,6 | — |
-| **0810 50 00** | – **Quivis (kiwis)** | [(^9^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0065) | — |
+| **0810 50 00** | – **Quivis (kiwis)** | [(^9^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0065) | — |
 | **0810 60 00** | – **Duriangos (duriões)** | 8,8 | — |
 | **0810 70 00** | – **Dióspiros (caquis)** | 8,8 | — |
 | **0810 90** | – **Outra:** |  |  |
-| **0810 90 20** | – – Tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaiaiás | Isenção | — |
+| **0810 90 20** | – – Tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaias | Isenção | — |
 | **0810 90 75** | – – Outra | 8,8 | — |
 | **0811** | **Fruta, não cozida ou cozida em água ou vapor, congelada, mesmo adicionada de açúcar ou de outros edulcorantes:** |  |  |
 | **0811 10** | – **Morangos:** |  |  |
@@ -460,7 +460,7 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 | **0812 90 25** | – – Damascos; laranjas | 12,8 | — |
 | **0812 90 30** | – – Papaias (mamões) | 2,3 | — |
 | **0812 90 40** | – – Mirtilos (frutos do *Vaccinium myrtillus*) | 6,4 | — |
-| **0812 90 70** | – – Goiabas, mangas, mangostões, tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas, pitaiaiás e nozes tropicais | 5,5 | — |
+| **0812 90 70** | – – Goiabas, mangas, mangostões, tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas, pitaias e nozes tropicais | 5,5 | — |
 | **0812 90 98** | – – Outra | 8,8 | — |
 | **0813** | **Fruta seca, exceto a das posições 0801 a 0806; misturas de fruta seca ou de fruta de casca rija, do presente Capítulo:** |  |  |
 | **0813 10 00** | – **Damascos** | 5,6 | — |
@@ -470,12 +470,12 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 | **0813 40 10** | – – Pêssegos, incluindo as nectarinas | 5,6 | — |
 | **0813 40 30** | – – Peras | 6,4 | — |
 | **0813 40 50** | – – Papaias (mamões) | 2 | — |
-| **0813 40 65** | – – Tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaiaiás | Isenção | — |
+| **0813 40 65** | – – Tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaias | Isenção | — |
 | **0813 40 95** | – – Outra | 2,4 | — |
 | **0813 50** | – **Misturas de fruta seca ou de fruta de casca rija, do presente Capítulo:** |  |  |
 |  | – – Misturas de fruta seca, exceto da fruta incluída nas posições 0801 a 0806: |  |  |
 |  | – – – Sem ameixas: |  |  |
-| **0813 50 12** | – – – – De papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaiaiás | 4 | — |
+| **0813 50 12** | – – – – De papaias (mamões), tamarindos, maçãs de caju, lechias, jacas, sapotilhas, maracujás, carambolas e pitaias | 4 | — |
 | **0813 50 15** | – – – – Outras | 6,4 | — |
 | **0813 50 19** | – – – Com ameixas | 9,6 | — |
 |  | – – Misturas constituídas exclusivamente de fruta de casca rija das posições 0801 e 0802: |  |  |
@@ -485,7 +485,7 @@ b) Melhorar ou manter o seu aspeto (por exemplo, por meio de óleo vegetal ou po
 | **0813 50 91** | – – – Sem ameixas nem figos | 8 | — |
 | **0813 50 99** | – – – Outras | 9,6 | — |
 | **0814 00 00** | **Cascas de citrinos (citros), de melões ou de melancias, frescas, secas, congeladas ou apresentadas em água salgada, sulfurada ou adicionada de outras substâncias destinadas a assegurar transitoriamente a sua conservação** | 1,6 | — |
-| (^1^) Contingente pautal OMC. (^2^) Taxa do direito autónomo: 2. (^3^) — De 1 de janeiro a 31 de maio: 4. — De 1 de junho a 30 de novembro: 5,1. — De 1 a 31 de dezembro: 4. (^4^) Ver anexo 2. (^5^) — De 1 de janeiro a 31 de março: 16. — De 1 de abril a 15 de outubro: 12. — De 16 de outubro a 31 de dezembro: 16. (^6^) — De 1 de janeiro a 30 de abril: 1,5. — De 1 de maio a 31 de outubro: 2,4. — De 1 de novembro a 31 de dezembro: 1,5. (^7^) — De 1 de janeiro a 14 de julho: 14,4. — De 15 de julho a 31 de outubro: 17,6. — De 1 de novembro a 31 de dezembro: 14,4. (^8^) — De 1 de janeiro a 30 de abril: 11,2. — De 1 de maio a 31 de julho: 12,8 MIN 2,4 €/100 kg/net. — De 1 de agosto a 31 de dezembro: 11,2. (^9^) — De 1 de janeiro a 14 de maio: 8,8. — De 15 de maio a 15 de novembro: 8. — De 16 de novembro a 31 de dezembro: 8,8. |  |  |  |
+| (^1^) Contingente pautal OMC. (^2^) Direito autónomo: 2. (^3^) — De 1 de janeiro a 31 de maio: 4. — De 1 de junho a 30 de novembro: 5,1. — De 1 a 31 de dezembro: 4. (^4^) Ver anexo 2. (^5^) — De 1 de janeiro a 31 de março: 16. — De 1 de abril a 15 de outubro: 12. — De 16 de outubro a 31 de dezembro: 16. (^6^) — De 1 de janeiro a 30 de abril: 1,5. — De 1 de maio a 31 de outubro: 2,4. — De 1 de novembro a 31 de dezembro: 1,5. (^7^) — De 1 de janeiro a 14 de julho: 14,4. — De 15 de julho a 31 de outubro: 17,6. — De 1 de novembro a 31 de dezembro: 14,4. (^8^) — De 1 de janeiro a 30 de abril: 11,2. — De 1 de maio a 31 de julho: 12,8 MIN 2,4 €/100 kg/net. — De 1 de agosto a 31 de dezembro: 11,2. (^9^) — De 1 de janeiro a 14 de maio: 8,8. — De 15 de maio a 15 de novembro: 8. — De 16 de novembro a 31 de dezembro: 8,8. |  |  |  |
 
 1. As misturas, entre si, de produtos das posições 0904 a 0910 classificam-se da seguinte forma:
 
@@ -619,104 +619,104 @@ b) *Nos outros casos, essa taxa é a do direito aplicável ao componente sujeito
 | 1 | 2 | 3 | 4 |
 | **1001** | **Trigo e mistura de trigo com centeio (*méteil*):** |  |  |
 |  | – **Trigo duro:** |  |  |
-| **1001 11 00** | – – **Para sementeira (semeadura)** | 148 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
-| **1001 19 00** | – – **Outros** | 148 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
+| **1001 11 00** | – – **Para sementeira (semeadura)** | 148 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
+| **1001 19 00** | – – **Outros** | 148 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
 |  | – **Outros:** |  |  |
 | **1001 91** | – – **Para sementeira (semeadura):** |  |  |
-| **1001 91 10** | – – – Espelta [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0069) | 12,8 [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1001 91 20** | – – – Trigo mole e mistura de trigo com centeio | 95 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
+| **1001 91 10** | – – – Espelta [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0069) | 12,8 [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1001 91 20** | – – – Trigo mole e mistura de trigo com centeio | 95 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
 | **1001 91 90** | – – – Outros | 95 €/t | — |
-| **1001 99 00** | – – **Outros** | 95 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
+| **1001 99 00** | – – **Outros** | 95 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
 | **1002** | **Centeio:** |  |  |
-| **1002 10 00** | – **Para sementeira (semeadura)** | 93 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
-| **1002 90 00** | – **Outros** | 93 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
+| **1002 10 00** | – **Para sementeira (semeadura)** | 93 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
+| **1002 90 00** | – **Outros** | 93 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
 | **1003** | **Cevada:** |  |  |
-| **1003 10 00** | – **Para sementeira (semeadura)** | 93 €/t [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) | — |
-| **1003 90 00** | – **Outras** | 93 €/t [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) | — |
+| **1003 10 00** | – **Para sementeira (semeadura)** | 93 €/t [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) | — |
+| **1003 90 00** | – **Outras** | 93 €/t [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) | — |
 | **1004** | **Aveia:** |  |  |
 | **1004 10 00** | – **Para sementeira (semeadura)** | 89 €/t | — |
 | **1004 90 00** | – **Outras** | 89 €/t | — |
 | **1005** | **Milho:** |  |  |
 | **1005 10** | – **Para sementeira (semeadura):** |  |  |
-|  | – – Híbrido [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0069): |  |  |
-| **1005 10 13** | – – – Híbrido três vias | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1005 10 15** | – – – Híbrido simples | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1005 10 18** | – – – Outro | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1005 10 90** | – – Outro | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
-| **1005 90 00** | – **Outros** | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
+|  | – – Híbrido: |  |  |
+| **1005 10 13** | – – – Híbrido três vias [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0069) | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1005 10 15** | – – – Híbrido simples [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0069) | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1005 10 18** | – – – Outro [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0069) | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1005 10 90** | – – Outro | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
+| **1005 90 00** | – **Outros** | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
 | **1006** | **Arroz:** |  |  |
 | **1006 10** | – **Arroz com casca (arroz *paddy*):** |  |  |
-| **1006 10 10** | – – Para sementeira (semeadura) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0069) | 7,7 | — |
+| **1006 10 10** | – – Para sementeira (semeadura) [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0069) | 7,7 | — |
 |  | – – Outros: |  |  |
-| **1006 10 30** | – – – De grãos redondos | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 10 50** | – – – De grãos médios | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 10 30** | – – – De grãos redondos | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 10 50** | – – – De grãos médios | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – – De grãos longos: |  |  |
-| **1006 10 71** | – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 10 79** | – – – – Com uma relação comprimento/largura igual ou superior a 3 | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 10 90** | – – – Outro | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 10 71** | – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 10 79** | – – – – Com uma relação comprimento/largura igual ou superior a 3 | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 10 90** | – – – Outro | 211 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 | **1006 20** | – **Arroz descascado (arroz *cargo* ou castanho):** |  |  |
 |  | – – Estufado (*parboiled*): |  |  |
-| **1006 20 11** | – – – De grãos redondos | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
-| **1006 20 13** | – – – De grãos médios | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
+| **1006 20 11** | – – – De grãos redondos | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
+| **1006 20 13** | – – – De grãos médios | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
 |  | – – – De grãos longos: |  |  |
-| **1006 20 15** | – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
-| **1006 20 17** | – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
-| **1006 20 19** | – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
+| **1006 20 15** | – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
+| **1006 20 17** | – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
+| **1006 20 19** | – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
 |  | – – Outro: |  |  |
-| **1006 20 92** | – – – De grãos redondos | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
-| **1006 20 94** | – – – De grãos médios | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
+| **1006 20 92** | – – – De grãos redondos | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
+| **1006 20 94** | – – – De grãos médios | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
 |  | – – – De grãos longos: |  |  |
-| **1006 20 96** | – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
-| **1006 20 98** | – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
-| **1006 20 99** | – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
+| **1006 20 96** | – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
+| **1006 20 98** | – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
+| **1006 20 99** | – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 65 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
 | **1006 30** | – **Arroz semibranqueado ou branqueado, mesmo polido ou glaciado (brunido):** |  |  |
 |  | – – Arroz semibranqueado: |  |  |
 |  | – – – Estufado (*parboiled*): |  |  |
-| **1006 30 21** | – – – – De grãos redondos | 175 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) | — |
-| **1006 30 23** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 21** | – – – – De grãos redondos | 175 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) | — |
+| **1006 30 23** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – – – De grãos longos: |  |  |
-| **1006 30 25** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 27** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 29** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 25** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 27** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 29** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – – Outro: |  |  |
-| **1006 30 42** | – – – – De grãos redondos | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 44** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 42** | – – – – De grãos redondos | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 44** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – – – De grãos longos: |  |  |
-| **1006 30 46** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 48** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 49** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 46** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 48** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 49** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – Arroz branqueado: |  |  |
 |  | – – – Estufado (*parboiled*): |  |  |
-| **1006 30 61** | – – – – De grãos redondos | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 63** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 61** | – – – – De grãos redondos | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 63** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – – – De grãos longos: |  |  |
-| **1006 30 65** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 67** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 69** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 65** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 67** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 69** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – – Outro: |  |  |
-| **1006 30 92** | – – – – De grãos redondos | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 94** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 92** | – – – – De grãos redondos | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 94** | – – – – De grãos médios | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 |  | – – – – De grãos longos: |  |  |
-| **1006 30 96** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 98** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 30 99** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
-| **1006 40 00** | – **Trinca de arroz (Arroz quebrado)** | 128 €/t [(^6^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0071) | — |
+| **1006 30 96** | – – – – – Com uma relação comprimento/largura superior a 2, mas inferior a 3 | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 98** | – – – – – Com uma relação comprimento/largura igual ou superior a 3 [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 30 99** | – – – – Outro [(^8^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0073) | 175 €/t [(^7^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0072) [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
+| **1006 40 00** | – **Trinca de arroz (Arroz quebrado)** | 128 €/t [(^6^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0071) | — |
 | **1007** | **Sorgo de grão:** |  |  |
 | **1007 10** | – **Para sementeira (semeadura):** |  |  |
-| **1007 10 10** | – – Híbrido, destinado a sementeira (semeadura) [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0069) | 6,4 [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1007 10 90** | – – Outro | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
-| **1007 90 00** | – **Outros** | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0067) | — |
+| **1007 10 10** | – – Híbrido, destinado a sementeira (semeadura) [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0069) | 6,4 [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1007 10 90** | – – Outro | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
+| **1007 90 00** | – **Outros** | 94 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0066) [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0067) | — |
 | **1008** | **Trigo mourisco, painço e alpista; outros cereais:** |  |  |
-| **1008 10 00** | – **Trigo mourisco** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
+| **1008 10 00** | – **Trigo mourisco** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
 |  | – **Painço:** |  |  |
-| **1008 21 00** | – – **Para sementeira (semeadura)** | 56 €/t [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1008 29 00** | – – **Outros** | 56 €/t [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0068) [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1008 30 00** | – **Alpista** | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1008 40 00** | – **Milhã (*Digitaria* spp.)** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| **1008 50 00** | – **Quinoa (*Chenopodium quinoa*)** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
+| **1008 21 00** | – – **Para sementeira (semeadura)** | 56 €/t [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1008 29 00** | – – **Outros** | 56 €/t [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0068) [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1008 30 00** | – **Alpista** | Isenção [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1008 40 00** | – **Milhã (*Digitaria* spp.)** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| **1008 50 00** | – **Quinoa (*Chenopodium quinoa*)** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
 | **1008 60 00** | – **Triticale** | 93 €/t | — |
-| **1008 90 00** | – **Outros cereais** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0070) | — |
-| (^1^) A União compromete-se a aplicar, com exceção dos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia ou da República da Bielorrússia, um direito a um nível e de tal modo que o preço de importação após pagamento do direito no que diz respeito a esses cereais não seja superior ao preço de intervenção efetivo (ou, no caso de uma modificação do sistema atual, do preço de apoio efetivo) aumentado de 55 %. O direito aplicado não deverá, em caso algum, exceder o direito indicado na coluna 3 para os cereais das seguintes posições: ex 10 01 trigo, 1002 centeio, ex 10 05 milho, exceto de sementes híbridas, e ex 10 07 sorgo, exceto híbridos destinados a sementeira. (^2^) Taxa do direito aduaneiro aplicável aos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia. (^3^) Contingente pautal OMC. Este contingente não é aplicável aos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia. (^4^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^5^) Direito aduaneiro aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica uma taxa de 95 €/t. (^6^) Contingente pautal OMC. (^7^) No que diz respeito ao arroz descascado, referido nas subposições 1006 20 11 a 1006 20 99, os direitos de importação poderão ser objeto de uma redução pautal, em conformidade com as condições previstas nas disposições pertinentes da União. No que diz respeito ao arroz semibranqueado ou branqueado, referido nas subposições 1006 30 21 a 1006 30 99, os direitos de importação poderão ser objeto de uma redução pautal segundo as condições definidas nas disposições pertinentes da União. (^8^) Códigos TARIC estatísticos: ver anexo 10. |  |  |  |
+| **1008 90 00** | – **Outros cereais** | 37 €/t [(^5^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0070) | — |
+| (^1^) A União compromete-se a aplicar, com exceção dos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia ou da República da Bielorrússia, um direito a um nível e de tal modo que o preço de importação após pagamento do direito no que diz respeito a esses cereais não seja superior ao preço de intervenção efetivo (ou, no caso de uma modificação do sistema atual, do preço de apoio efetivo) aumentado de 55 %. O direito aplicado não deverá, em caso algum, exceder o direito indicado na coluna 3 para os cereais das seguintes posições: ex 1001 trigo, 1002 centeio, ex 1005 milho, exceto de sementes híbridas, e ex 1007 sorgo, exceto híbridos destinados a sementeira. (^2^) Direito aplicável aos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia. (^3^) Contingente pautal OMC. Este contingente não é aplicável aos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia. (^4^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^5^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito de 95 €/t. (^6^) Contingente pautal OMC. (^7^) No que diz respeito ao arroz descascado das subposições 1006 20 11 a 1006 20 99, o direito poderá ser objeto de uma redução, em conformidade com as condições previstas nas disposições pertinentes da União. No que diz respeito ao arroz semibranqueado ou branqueado das subposições 1006 30 21 a 1006 30 99, o direito poderá ser objeto de uma redução, em conformidade com as condições previstas nas disposições pertinentes da União. (^8^) Códigos TARIC estatísticos: ver anexo 10. |  |  |  |
 
 1. Excluem-se do presente Capítulo:
 
@@ -827,7 +827,7 @@ b) *As frutas de casca rija compreendidas nas posições 0801 e 0802 devem passa
 | **1104 22** | – – **De aveia:** |  |  |
 | **1104 22 40** | – – – Descascados (em película ou pelados), mesmo cortados ou partidos | 162 €/t | — |
 | **1104 22 50** | – – – Em pérolas | 145 €/t | — |
-| **1104 22 95** | – – – Outros | 93 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0074) | — |
+| **1104 22 95** | – – – Outros | 93 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0074) | — |
 | **1104 23** | – – **De milho:** |  |  |
 | **1104 23 40** | – – – Descascados (em película ou pelados), mesmo cortados ou partidos; em pérolas | 152 €/t | — |
 | **1104 23 98** | – – – Outros | 98 €/t | — |
@@ -854,9 +854,9 @@ b) *As frutas de casca rija compreendidas nas posições 0801 e 0802 devem passa
 | **1105 10 00** | – **Farinha, sêmola e pó** | 12,2 | — |
 | **1105 20 00** | – **Flocos, grânulos e *pellets*** | 12,2 | — |
 | **1106** | **Farinhas, sêmolas e pós, dos legumes de vagem, secos, da posição 0713, de sagu ou das raízes ou tubérculos da posição 0714 e dos produtos do Capítulo 8:** |  |  |
-| **1106 10 00** | – **Dos legumes de vagem, secos, da posição 0713** | 7,7 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0075) | — |
+| **1106 10 00** | – **Dos legumes de vagem, secos, da posição 0713** | 7,7 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0075) | — |
 | **1106 20** | – **De sagu ou das raízes ou tubérculos, da posição 0714:** |  |  |
-| **1106 20 10** | – – Desnaturadas [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0076) | 95 €/t | — |
+| **1106 20 10** | – – Desnaturadas [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0076) | 95 €/t | — |
 | **1106 20 90** | – – Outras | 166 €/t | — |
 | **1106 30** | – **Dos produtos do Capítulo 8:** |  |  |
 | **1106 30 10** | – – De bananas | 10,9 | — |
@@ -875,13 +875,13 @@ b) *As frutas de casca rija compreendidas nas posições 0801 e 0802 devem passa
 | **1108 11 00** | – – **Amido de trigo** | 224 €/t | — |
 | **1108 12 00** | – – **Amido de milho** | 166 €/t | — |
 | **1108 13 00** | – – **Fécula de batata** | 166 €/t | — |
-| **1108 14 00** | – – **Fécula de mandioca** | 166 €/t [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0074) | — |
+| **1108 14 00** | – – **Fécula de mandioca** | 166 €/t [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0074) | — |
 | **1108 19** | – – **Outros amidos e féculas:** |  |  |
 | **1108 19 10** | – – – Amido de arroz | 216 €/t | — |
 | **1108 19 90** | – – – Outros | 166 €/t | — |
 | **1108 20 00** | – **Inulina** | 19,2 | — |
 | **1109 00 00** | **Glúten de trigo, mesmo seco** | 512 €/t | — |
-| (^1^) Contingente pautal OMC. (^2^) Direito aduaneiro aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %. (^3^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. |  |  |  |
+| (^1^) Contingente pautal OMC. (^2^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %.. (^3^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. |  |  |  |
 
 1. Consideram-se “sementes oleaginosas”, na aceção da posição 1207, entre outras, as nozes e amêndoas de palma (palmiste) (coconote), as sementes de algodão, rícino (mamona), gergelim (sésamo), mostarda, cártamo, dormideira (papoula) e de carité (vitelária). Pelo contrário, excluem-se desta posição os produtos das posições 0801 ou 0802, bem como as azeitonas (Capítulos 7 ou 20).
 
@@ -919,53 +919,53 @@ c) Os adubos (fertilizantes) das posições 3101 ou 3105.
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **1201** | **Soja, mesmo triturada:** |  |  |
-| **1201 10 00** | – **Para sementeira (semeadura)** [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1201 90 00** | – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1201 10 00** | – **Para sementeira (semeadura)** [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1201 90 00** | – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1202** | **Amendoins não torrados nem de outro modo cozidos, mesmo descascados ou triturados:** |  |  |
-| **1202 30 00** | – **Para sementeira (semeadura)** [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1202 30 00** | – **Para sementeira (semeadura)** [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 |  | – **Outros:** |  |  |
-| **1202 41 00** | – – **Com casca** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1202 42 00** | – – **Descascados, mesmo triturados** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1203 00 00** | **Copra** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1202 41 00** | – – **Com casca** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1202 42 00** | – – **Descascados, mesmo triturados** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1203 00 00** | **Copra** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1204 00** | **Linhaça (sementes de linho), mesmo triturada:** |  |  |
-| **1204 00 10** | – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1204 00 90** | – Outras | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0079) | — |
+| **1204 00 10** | – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1204 00 90** | – Outras | Isenção [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0079) | — |
 | **1205** | **Sementes de nabo silvestre ou de colza, mesmo trituradas:** |  |  |
 | **1205 10** | – **Sementes de nabo silvestre ou de colza com baixo teor de ácido erúcico:** |  |  |
-| **1205 10 10** | – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1205 10 90** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1205 90 00** | – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1205 10 10** | – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1205 10 90** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1205 90 00** | – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1206 00** | **Sementes de girassol, mesmo trituradas:** |  |  |
-| **1206 00 10** | – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1206 00 10** | – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 |  | – Outras: |  |  |
-| **1206 00 91** | – – Descascadas; com casca estriada cinzento e branco | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1206 00 99** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1206 00 91** | – – Descascadas; com casca estriada cinzento e branco | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1206 00 99** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1207** | **Outras sementes e frutos oleaginosos, mesmo triturados:** |  |  |
-| **1207 10 00** | – **Nozes e amêndoas de palma (palmiste) (coconote)** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1207 10 00** | – **Nozes e amêndoas de palma (palmiste) (coconote)** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 |  | – **Sementes de algodão:** |  |  |
-| **1207 21 00** | – – **Para sementeira (semeadura)** [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 29 00** | – – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 30 00** | – **Sementes de rícino (mamona)** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1207 21 00** | – – **Para sementeira (semeadura)** [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 29 00** | – – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 30 00** | – **Sementes de rícino (mamona)** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1207 40** | – **Sementes de gergelim (sésamo):** |  |  |
-| **1207 40 10** | – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 40 90** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1207 40 10** | – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 40 90** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1207 50** | – **Sementes de mostarda:** |  |  |
-| **1207 50 10** | – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 50 90** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 60 00** | – **Sementes de cártamo (*Carthamus tinctorius*)** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 70 00** | – **Sementes de melão** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1207 50 10** | – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 50 90** | – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 60 00** | – **Sementes de cártamo (*Carthamus tinctorius*)** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 70 00** | – **Sementes de melão** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 |  | – **Outros:** |  |  |
 | **1207 91** | – – **Sementes de dormideira (papoula):** |  |  |
-| **1207 91 10** | – – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 91 90** | – – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1207 91 10** | – – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 91 90** | – – – Outras | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1207 99** | – – **Outros:** |  |  |
-| **1207 99 20** | – – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1207 99 20** | – – – Para sementeira (semeadura) [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0077) | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 |  | – – – Outros: |  |  |
-| **1207 99 91** | – – – – Sementes de cânhamo | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1207 99 96** | – – – – Outros | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1207 99 91** | – – – – Sementes de cânhamo | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1207 99 96** | – – – – Outros | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1208** | **Farinhas de sementes ou de frutos oleaginosos, exceto farinha de mostarda:** |  |  |
-| **1208 10 00** | – **De soja** | 4,5 [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
-| **1208 90 00** | – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0078) | — |
+| **1208 10 00** | – **De soja** | 4,5 [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
+| **1208 90 00** | – **Outras** | Isenção [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0078) | — |
 | **1209** | **Sementes, frutos e esporos, para sementeira (semeadura):** |  |  |
 | **1209 10 00** | – **Sementes de beterraba sacarina** | 8,3 | — |
 |  | – **Sementes de plantas forrageiras:** |  |  |
@@ -1032,7 +1032,7 @@ c) Os adubos (fertilizantes) das posições 3101 ou 3105.
 | **1214 90** | – **Outros:** |  |  |
 | **1214 90 10** | – – Beterrabas forrageiras, rutabagas e outras raízes forrageiras | 5,8 | — |
 | **1214 90 90** | – – Outros | Isenção | — |
-| (^1^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^2^) Direito aduaneiro aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %. (^3^) Direito aduaneiro aplicável, exceto aos produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 10 % até 31 de dezembro de 2024, um direito *ad valorem* de 20 % entre 1 de janeiro de 2025 e 31 de dezembro de 2025 e um direito *ad valorem* de 50 % a partir de 1 de janeiro de 2026. |  |  |  |
+| (^1^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^2^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %.. (^3^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 10 % até 31 de dezembro de 2024, um direito *ad valorem* de 20 % entre 1 de janeiro de 2025 e 31 de dezembro de 2025 e um direito *ad valorem* de 50 % a partir de 1 de janeiro de 2026. |  |  |  |
 
 1. A posição 1302 compreende, entre outros, os extratos de alcaçuz (regoliz), de píretro, de lúpulo, de aloés e o ópio.
 
@@ -1100,5 +1100,5 @@ k) A borracha natural, a balata, a guta-percha, o guaiule, o chicle e as gomas n
 | [**1403**] |  |  |  |
 | **1404** | **Produtos vegetais não especificados nem compreendidos noutras posições:** |  |  |
 | **1404 20 00** | – ***Linters* de algodão** | Isenção | — |
-| **1404 90 00** | – **Outros** | Isenção [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0080) | — |
-| (^1^) Direito aduaneiro aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %. |  |  |  |
+| **1404 90 00** | – **Outros** | Isenção [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0080) | — |
+| (^1^) Direito aplicável, exceto para os produtos originários ou exportados, direta ou indiretamente, da Federação da Rússia e da República da Bielorrússia, aos quais se aplica um direito *ad valorem* de 50 %.. |  |  |  |

@@ -171,7 +171,7 @@ b) Apresentar as resistências mínimas ao rasgamento e à rutura por tração i
 | Gramagem (gramatura)(g/m^2^) | Resistência mínima ao rasgamento (mN) | Resistência mínima à rutura por tração (kN/m) |  |  |
 | --- | --- | --- | --- | --- |
 |  | Sentido longitudinal | Sentido longitudinal e transversal | Sentido transversal | Sentido longitudinal e transversal |
-| 60 | 700 | 1 510 | 1,9 | 6 |
+| 60 | 700 | 1 510 | 1,9 | 6,0 |
 | 70 | 830 | 1 790 | 2,3 | 7,2 |
 | 80 | 965 | 2 070 | 2,8 | 8,3 |
 | 100 | 1 230 | 2 635 | 3,7 | 10,6 |
@@ -273,7 +273,7 @@ b) Apresentar as resistências mínimas ao rasgamento e à rutura por tração i
 | **4805 11 00** | – – **Papel semiquímico para canelar (ondular)** | Isenção | — |
 | **4805 12 00** | – – **Papel palha para canelar (ondular)** | Isenção | — |
 | **4805 19** | – – **Outros:** |  |  |
-| **4805 19 10** | – – – *Wellenstoff* | Isenção | — |
+| **4805 19 10** | – – – Wellenstoff | Isenção | — |
 | **4805 19 90** | – – – Outros | Isenção | — |
 |  | – ***Testliner* (fibras recicladas):** |  |  |
 | **4805 24 00** | – – **De peso não superior a 150 g/m^2^** | Isenção | — |
@@ -352,7 +352,7 @@ b) Apresentar as resistências mínimas ao rasgamento e à rutura por tração i
 | **4814 90** | – **Outros:** |  |  |
 | **4814 90 10** | – – Papel de parede e revestimentos de parede semelhantes, constituídos por papel granido, gofrado, colorido à superfície, impresso com desenhos ou decorado de qualquer outra forma à superfície, revestidos ou recobertos de plástico protetor transparente | Isenção | — |
 | **4814 90 70** | – – Outros | Isenção | — |
-| [**4815 ]** |  |  |  |
+| [**4815**] |  |  |  |
 | **4816** | **Papel químico (papel-carbono), papel autocopiativo e outro papel para cópia ou duplicação (exceto os da posição 4809 ), estênceis completos e chapas offset, de papel, mesmo acondicionados em caixas:** |  |  |
 | **4816 20 00** | – **Papel autocopiativo** | Isenção | — |
 | **4816 90 00** | – **Outros** | Isenção | — |

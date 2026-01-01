@@ -165,7 +165,7 @@ m) Os artigos do Capítulo 97 (objetos de arte, por exemplo).
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-|  | **I. - PRODUTOS DE FARINHAS SILICIOSAS FÓSSEIS OU DE TERRAS SILICIOSAS SEMELHANTES E PRODUTOS REFRATÁRIOS** |  |  |
+|  | I. - PRODUTOS DE FARINHAS SILICIOSAS FÓSSEIS OU DE TERRAS SILICIOSAS SEMELHANTES E PRODUTOS REFRATÁRIOS |  |  |
 | **6901 00 00** | **Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis (por exemplo, *kieselguhr*, tripolite, diatomite) ou de terras siliciosas semelhantes** | 2 | — |
 | **6902** | **Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes:** |  |  |
 | **6902 10 00** | – **Que contenham, em peso, mais de 50 % dos elementos Mg, Ca ou Cr, tomados isoladamente ou em conjunto, expressos em MgO, CaO ou Cr2O3** | 2 | — |
@@ -183,7 +183,7 @@ m) Os artigos do Capítulo 97 (objetos de arte, por exemplo).
 | **6903 90** | – **Outros:** |  |  |
 | **6903 90 10** | – – Que contenham, em peso, mais de 25 %, mas não mais de 50 % de carbono livre | 5 | — |
 | **6903 90 90** | – – Outros | 5 | — |
-|  | **II. OUTROS PRODUTOS CERÂMICOS** |  |  |
+|  | II. OUTROS PRODUTOS CERÂMICOS |  |  |
 | **6904** | **Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica:** |  |  |
 | **6904 10 00** | – **Tijolos para construção** | 2 | p/st |
 | **6904 90 00** | – **Outros** | 2 | — |
@@ -455,7 +455,7 @@ b) As lãs minerais cujo teor de sílica (SiO2), em peso, seja inferior a 60 %, 
 |  | – – Imitações de pedras preciosas ou semipreciosas: |  |  |
 | **7018 10 51** | – – – Lapidadas e polidas mecanicamente | Isenção | — |
 | **7018 10 59** | – – – Outras | 3 | — |
-| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0189) | — |
+| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0190) | — |
 | **7018 20 00** | – **Microsferas de vidro, de diâmetro não superior a 1 mm** | 3 | — |
 | **7018 90** | – **Outros:** |  |  |
 | **7018 90 10** | – – Olhos de vidro; vidrilhos | 3 | — |
@@ -467,7 +467,7 @@ b) As lãs minerais cujo teor de sílica (SiO2), em peso, seja inferior a 60 %, 
 | **7019 13 00** | – – **Outros fios, mechas** | 7 | — |
 | **7019 14 00** | – – **Mantas (*mats*) consolidadas mecanicamente** | 7 | — |
 | **7019 15 00** | – – **Mantas (*mats*) consolidadas quimicamente** | 7 | — |
-| **7019 19 00** | – – **Outros** | 7 |  |
+| **7019 19 00** | – – **Outros** | 7 | — |
 |  | – **Tecidos consolidados mecanicamente:** |  |  |
 | **7019 61 00** | – – **Tecidos de mechas ligeiramente torcidas (*rovings*) de malha fechada (*other closed fabrics*)** | 7 | — |
 | **7019 62** | – – **Outros, obtidos de mechas ligeiramente torcidas (*rovings*) de malha fechada (*other closed fabrics*):** |  |  |

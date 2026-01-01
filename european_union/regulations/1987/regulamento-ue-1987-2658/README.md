@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-07-01 | REGULAMENTO (UE) 2024/1652 DO CONSELHO de 30 de maio de 2024 |
 | 2024-10-26 | M231 |
 | 2025-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2522 |
+| 2026-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1926 |

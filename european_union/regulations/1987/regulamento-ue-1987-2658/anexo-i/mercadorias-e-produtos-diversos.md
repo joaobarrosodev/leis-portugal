@@ -260,34 +260,6 @@ a) As consolas de jogos de vídeo cujas imagens são reproduzidas num ecrã (tel
 
 b) As máquinas de jogos de vídeo com ecrã (tela) incorporado, portáteis ou não.
 
-*1.* *A subposição 9505 10 compreende:*
-
-**a)** **Os artigos que são geralmente reconhecidos como tradicionalmente utilizados em festas de Natal e exclusivamente fabricados e concebidos como artigos para festas de Natal.**
-
-**A saber:**
-
-**1) Os artigos associados ao Natal (por exemplo, artigos para o presépio tradicional de Natal), tais como, figuras e animais para o presépio, estrelas de Belém, os três reis magos e presépios;**
-
-**2) Os artigos reconhecidos como sendo utilizados em festas de Natal devido a tradições nacionais de longa data, tais como:**
-
-**— árvores de Natal artificiais,**
-
-**— meias de Natal,**
-
-**— imitações de troncos de Natal,**
-
-**— "Christmas crackers",**
-
-**— pais natais com ou sem trenó,**
-
-**— anjos de Natal.**
-
-**A subposição não compreende os artigos da época de inverno que sejam adequados para uma utilização mais geral como elementos decorativos durante essa época, devido às suas características objetivas que indicam que não são unicamente utilizados em festas de Natal, mas sobretudo como elementos decorativos durante a época de inverno, tais como estalactites de gelo, cristais de neve, estrelas, renas, piscos-de-peito-ruivo, bonecos de neve e outras imagens associadas ao inverno, mesmo se as cores ou outros elementos sugiram uma ligação ao Natal.**
-
-**b)** **Os artigos de decoração para árvores de Natal.**
-
-**São artigos concebidos para serem pendurados na árvore de Natal (a saber, artigos leves, geralmente de material não duradouro, concebidos para decorar a árvore de Natal).**
-
 |  | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
@@ -533,21 +505,21 @@ c) *Uma camada exterior (por exemplo, plástico) para evitar qualquer fuga dos f
 | **9617 00 00** | **Garrafas térmicas e outros recipientes isotérmicos, montados, com isolamento produzido pelo vácuo, e suas partes (exceto ampolas de vidro)** | 6,7 | — |
 | **9618 00 00** | **Manequins e artigos semelhantes; autómatos e cenas animadas, para vitrinas e mostruários** | 1,7 | — |
 | **9619 00** | **Pensos (Absorventes) e tampões higiénicos, cueiros, fraldas e artigos higiénicos semelhantes, de qualquer matéria:** |  |  |
-| **9619 00 30** | – De pastas (*ouates*) de matérias têxteis | [(^1^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0208) | — |
+| **9619 00 30** | – De pastas (*ouates*) de matérias têxteis | [(^1^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0209) | — |
 |  | – De outras matérias têxteis: |  |  |
-| **9619 00 40** | – – Pensos, tampões higiénicos e artigos semelhantes | [(^2^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0209) | — |
-| **9619 00 50** | – – Fraldas e artigos semelhantes | [(^3^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0210) | — |
+| **9619 00 40** | – – Pensos, tampões higiénicos e artigos semelhantes | [(^2^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0210) | — |
+| **9619 00 50** | – – Fraldas e artigos semelhantes | [(^3^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0211) | — |
 |  | – De outras matérias: |  |  |
 |  | – – Pensos, tampões higiénicos e artigos semelhantes: |  |  |
-| **9619 00 71** | – – – Pensos higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0211) | — |
-| **9619 00 75** | – – – Tampões higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0211) | — |
-| **9619 00 79** | – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0211) | — |
+| **9619 00 71** | – – – Pensos higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0212) | — |
+| **9619 00 75** | – – – Tampões higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0212) | — |
+| **9619 00 79** | – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0212) | — |
 |  | – – Fraldas e artigos semelhantes: |  |  |
-| **9619 00 81** | – – – Fraldas para bebés | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0211) | — |
-| **9619 00 89** | – – – Outros (por exemplo, artigos para incontinência) | [(^4^)](http://publications.europa.eu/resource/cellar/0fd299dc-c7b6-11ef-91ed-01aa75ed71a1.0014.02/DOC_1#E0211) | — |
+| **9619 00 81** | – – – Fraldas para bebés | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0212) | — |
+| **9619 00 89** | – – – Outros (por exemplo, artigos para incontinência) | [(^4^)](http://publications.europa.eu/resource/cellar/6802391f-da8f-11f0-8da2-01aa75ed71a1.0023.02/DOC_1#E0212) | — |
 | **9620 00** | **Monopés, bipés, tripés e artigos semelhantes:** |  |  |
 | **9620 00 10** | – Do tipo utilizado com as câmaras fotográficas ou de vídeo, digitais, as câmaras e projetores cinematográficos; do tipo utilizado com outros aparelhos do Capítulo 90 | 3,7 | — |
 |  | – Outros: |  |  |
 | **9620 00 91** | – – De plástico ou de alumínio | 6 | — |
 | **9620 00 99** | – – Outros | Isenção | — |
-| (^1^) Taxa do direito autónomo: 3,8 %. Taxas dos direitos convencionais: — De fibras sintéticas ou artificiais: 5 %, — Outros: 3,8 %. (^2^) Taxa do direito autónomo: 6,3 %. Taxas dos direitos convencionais: — De malha: 12 %, — Outros: 6,3 %. (^3^) Taxa do direito autónomo: 10,5 %. Taxas dos direitos convencionais: — De malha: 12 %, — Outros: 10,5 %. (^4^) Taxa do direito autónomo: isenção. Taxas dos direitos convencionais: — De papel, pasta (*ouate*) de celulose ou mantas de fibras de celulose: isenção, — Outros: 6,5 %. |  |  |  |
+| (^1^) Direito autónomo: 3,8. Direito convencional: — De fibras sintéticas ou artificiais: 5, — Outros: 3,8. (^2^) Direito autónomo: 6,3. Direito convencional: — De malha: 12, — Outros: 6,3. (^3^) Direito autónomo: 10,5. Direito convencional: — De malha: 12, — Outros: 10,5. (^4^) Direito autónomo: isenção. Direito convencional: — De papel, pasta (*ouate*) de celulose ou mantas de fibras de celulose: isenção, — Outros: 6,5. |  |  |  |
