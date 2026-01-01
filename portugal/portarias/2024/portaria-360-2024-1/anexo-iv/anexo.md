@@ -14,6 +14,7 @@
 | Culturas temporárias de regadio (2) | 184 | 147 | 92 | 37 | ≤ 50 | ≤ 100 | ≤ 200 | >200 |  |
 | Culturas temporárias de sequeiro | 42 | 34 | 21 | 8 | ≤ 70 | ≤ 140 | ≤ 320 | >320 |  |
 | Horticultura (3) | 536 | 428 | 268 | 107 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |  |
+| Regeneração produtiva dos arrozais | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
 
 Notas
 (
@@ -38,5 +39,7 @@ Proporção de cabeceiras e áreas envolventes da parcela = área da cabeceira e
 4
 
 ) Inclui superfícies adjacentes a terra arável, declaradas como elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 482-B/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189-A/2025/1 - Diário da República n.º 74/2025, Suplemento, Série I de 2025-04-15](https://diariodarepublica.pt/dr/detalhe/portaria/189-a-2025-915234326), em vigor a partir de 2025-04-16, produz efeitos a partir de 2025-01-01

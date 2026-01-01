@@ -1,6 +1,6 @@
 ## Anexo V — Densidades de plantas por grupos de culturas para agricultura biológica - Conversão e manutenção
 
-[a que se refere a alínea d) do n.º 1 do artigo 18.º]
+[a que se refere a alínea f) do n.º 1 do artigo 19.º]
 
 | Culturas | Número de plantas por ha |
 | --- | --- |
@@ -33,3 +33,5 @@
 3
 
 ) Plantas.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 482-B/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591), em vigor a partir de 2026-01-01

@@ -8,8 +8,10 @@ b) Submeter a área candidata ao regime de controlo por OC reconhecido e acredit
 
 c) Candidatar uma superfície agrícola mínima de 0,5 hectares de prados e pastagens permanentes ou de culturas temporárias ou permanentes;
 
-d) Respeitar as densidades mínimas previstas no anexo v à presente portaria, da qual faz parte integrante, no caso das culturas permanentes,
+d) (Revogada.)
 
-e) Deter formação específica homologada em agricultura biológica.
+e) (Revogada.)
 
-2 - A formação prevista na alínea e) do número anterior pode, durante o período de compromisso, ser substituída pelo contrato de assistência técnica previsto no n.º 7 do artigo 20.º
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 482-B/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591), em vigor a partir de 2026-01-01

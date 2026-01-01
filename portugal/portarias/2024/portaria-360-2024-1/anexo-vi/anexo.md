@@ -15,6 +15,7 @@
 | Culturas temporárias de sequeiro | 98 | 78 | 49 | 20 | ≤ 30 | ≤ 60 | ≤ 150 | > 150 |  |
 | Horticultura (3) | 640 | 512 | 320 | 128 | ≤ 5 | ≤ 10 | ≤ 25 | > 25 |  |
 | Pastagem permanente (4) | 145 | 116 | 73 | 29 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
+| Regeneração produtiva dos arrozais | 684 | 547 | 342 | 137 | ≤ 20 | ≤ 40 | ≤ 100 | > 100 |  |
 
 Notas
 (
@@ -49,5 +50,7 @@ Proporção de cabeceiras e áreas envolventes da parcela = área da cabeceira e
 6
 
 ) Inclui superfícies adjacentes a terra arável, declaradas como elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 482-B/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189-A/2025/1 - Diário da República n.º 74/2025, Suplemento, Série I de 2025-04-15](https://diariodarepublica.pt/dr/detalhe/portaria/189-a-2025-915234326), em vigor a partir de 2025-04-16, produz efeitos a partir de 2025-01-01

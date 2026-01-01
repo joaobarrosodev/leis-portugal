@@ -34,6 +34,8 @@
 
 [Artigo 14.º — Compromissos obrigatórios](artigo-0014.md)
 
+[Artigo 14.º-A — Regeneração produtiva dos arrozais](artigo-0014-a.md)
+
 [Artigo 15.º — Montantes e limites do apoio](artigo-0015.md)
 
 ### Capítulo III — AGRICULTURA BIOLÓGICA - CONVERSÃO E MANUTENÇÃO
@@ -45,6 +47,8 @@
 [Artigo 18.º — Critérios de elegibilidade](artigo-0018.md)
 
 [Artigo 19.º — Compromissos obrigatórios](artigo-0019.md)
+
+[Artigo 19.º-A — Regeneração produtiva dos arrozais](artigo-0019-a.md)
 
 [Artigo 20.º — Montantes e limites do apoio](artigo-0020.md)
 

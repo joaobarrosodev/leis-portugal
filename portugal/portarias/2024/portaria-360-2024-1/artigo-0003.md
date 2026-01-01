@@ -28,4 +28,8 @@ l) «Subparcela», a porção contínua de terreno homogénea com a mesma ocupa�
 
 m) «Superfície agrícola», qualquer superfície de terras aráveis, prados e pastagens permanentes, ou culturas permanentes, com as ocupações culturais definidas nos termos constantes do anexo i da Portaria n.º 54-Q/2023, de 27 de fevereiro;
 
-n) «Superfície forrageira», as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes sem predominância de vegetação arbustiva e as superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio.
+n) «Superfície forrageira», as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes sem predominância de vegetação arbustiva e as superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio;
+
+o) «Falsa sementeira», a preparação do canteiro tal como seria efetuada para proceder à sementeira normal, incluindo as operações usuais de mobilização e rega, mas sem a realizar, induzindo a germinação de infestantes, com posterior eliminação dos mesmos exclusivamente através de ação mecânica.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 482-B/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591), em vigor a partir de 2026-01-01
