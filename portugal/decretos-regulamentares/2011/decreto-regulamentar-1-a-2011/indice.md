@@ -34,9 +34,13 @@
 
 #### Secção II — Relação jurídica contributiva
 
-##### Subsecção I — Declaração de remunerações
+##### Subsecção I — Declaração à segurança social
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 7/2025 - Diário da República n.º 236/2025, Série I de 2025-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2025-967317022), em vigor a partir de 2026-01-01
 
 [Artigo 13.º — Suporte da declaração de remunerações](artigo-0013.md)
+
+[Artigo 13.º-A — Declaração à segurança social](artigo-0013-a.md)
 
 [Artigo 14.º — Identificação dos trabalhadores](artigo-0014.md)
 
@@ -50,25 +54,25 @@
 
 [Artigo 19.º — Tempo de trabalho no domicílio](artigo-0019.md)
 
-[Artigo 20.º — Declarações de remunerações autónomas](artigo-0020.md)
+[Artigo 20.º — Valores de remuneração e tempos de trabalho](artigo-0020.md)
 
-[Artigo 21.º — Entrega da declaração de remunerações](artigo-0021.md)
+[Artigo 21.º — Validade da declaração à segurança social](artigo-0021.md)
 
-[Artigo 22.º — Verificação da declaração de remunerações](artigo-0022.md)
+[Artigo 22.º — Verificação dos elementos da declaração](artigo-0022.md)
 
-[Artigo 23.º — Validade e eficácia da declaração de remunerações por transmissão electrónica de dados](artigo-0023.md)
+[Artigo 23.º — Validade e eficácia da declaração à segurança social](artigo-0023.md)
 
-[Artigo 24.º — Confirmação dos elementos da declaração de remunerações](artigo-0024.md)
+[Artigo 24.º — Confirmação dos elementos das declarações à segurança social](artigo-0024.md)
 
-[Artigo 25.º — Certificação da entrega da declaração de remunerações](artigo-0025.md)
+[Artigo 25.º — Certificação da declaração à segurança social](artigo-0025.md)
 
 [Artigo 26.º — Correcção dos elementos declarados](artigo-0026.md)
 
-[Artigo 27.º — Suprimento oficioso da declaração de remunerações](artigo-0027.md)
+[Artigo 27.º — Suprimento oficioso da declaração à segurança social](artigo-0027.md)
 
 [Artigo 28.º — Notificação do suprimento oficioso](artigo-0028.md)
 
-[Artigo 29.º — Elaboração oficiosa da declaração de remunerações](artigo-0029.md)
+[Artigo 29.º — Procedimento para suprimento da declaração à segurança social](artigo-0029.md)
 
 [Artigo 30.º — Comunicação do registo da declaração oficiosa](artigo-0030.md)
 

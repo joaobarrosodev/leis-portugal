@@ -1,9 +1,11 @@
-###### Artigo 21.º — Entrega da declaração de remunerações
+###### Artigo 21.º — Validade da declaração à segurança social
 
-1 - A declaração de remunerações efectuada por transmissão electrónica de dados considera-se entregue na data em que é considerada válida pelo sistema de informação da segurança social.
+1 - A declaração é considerada validamente entregue em cada mês na data em que é confirmada ou na data-limite para aceitação pela entidade empregadora.
 
-2 - A declaração de remunerações em suporte de papel é entregue nas instituições de segurança social da área do local de trabalho, podendo ainda ser-lhes remetida por correio.
+2 - (Revogado.)
 
-3 - A declaração de remunerações em suporte de papel considera-se entregue na data em que é apresentada, ou na data do carimbo dos serviços dos correios quando remetida por esta via, desde que seja validada pelo sistema de informação da segurança social.
+3 - (Revogado.)
 
-4 - Quando o prazo para entrega da declaração de remunerações termine ao sábado, domingo ou dia feriado transfere-se o seu termo para o 1.º dia útil seguinte.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 7/2025 - Diário da República n.º 236/2025, Série I de 2025-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2025-967317022), em vigor a partir de 2026-01-01

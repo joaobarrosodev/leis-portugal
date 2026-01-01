@@ -1,7 +1,9 @@
-###### Artigo 25.º — Certificação da entrega da declaração de remunerações
+###### Artigo 25.º — Certificação da declaração à segurança social
 
-1 - A entrega das declarações de remunerações é certificada pelas entidades competentes para a respectiva recepção.
+1 - A confirmação das declarações à segurança social pelas entidades empregadoras, bem como, quando ocorra, a aceitação das declarações preenchidas pelo sistema com base em declarações prévias, são certificadas através da disponibilização do comprovativo respetivo.
 
-2 - A certificação da entrega da declaração de remunerações por transmissão electrónica de dados é feita através da disponibilização do comprovativo de entrega.
+2 - (Revogado.)
 
-3 - A certificação da entrega da declaração de remunerações em papel é feita mediante aposição de carimbo de recepção no duplicado da declaração de remunerações entregue.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 7/2025 - Diário da República n.º 236/2025, Série I de 2025-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2025-967317022), em vigor a partir de 2026-01-01
