@@ -10,6 +10,18 @@ b) Prestação efectiva de serviço no exterior das instalações da subunidade 
 
 3 - O valor mensal do suplemento de ronda ou patrulha é fixado nos seguintes montantes:
 
-a) Sargentos - (euro) 65,03;
+a) Em 2026:
 
-b) Guardas - (euro) 59,13.
+i) Sargentos - 90,03 €;
+
+ii) Guardas - 84,13 €;
+
+b) A partir de 2027:
+
+i) Sargentos - 115,03 €;
+
+ii) Guardas - 109,13 €.
+
+4 - O valor mensal do suplemento é atualizado anualmente pelo índice de preços no consumidor a partir de 2028.
+
+> Alterado pelo/a Artigo 255.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
