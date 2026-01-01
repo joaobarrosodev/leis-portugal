@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2019-11-04 | Regulamento de Execução (UE) 2019/1842 da Comissão de 31 de outubro de 2019 |
 | 2022-06-19 | M1 |
+| 2026-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2025/772 |
