@@ -48,4 +48,8 @@ f) «Vala de drenagem sem revestimento», estrutura da rede de drenagem que asse
 
 g) «Vala de rega sem revestimento», estrutura permanente da rede de rega que assegura o transporte e a distribuição da água até à parcela a regar e que não faça parte dos elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura, com largura superior a dois metros e inferior a oito metros.
 
+5 - Para efeitos da alínea b) do n.º 1, são incluídas em ‘Árvores em linha’ as vinhas em sistema de enforcado.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 482-A/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590), em vigor a partir de 2026-01-01
+
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 155-A/2024/1 - Diário da República n.º 101/2024, Suplemento, Série I de 2024-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874), em vigor a partir de 2024-05-25, produz efeitos a partir de 2024-01-01
