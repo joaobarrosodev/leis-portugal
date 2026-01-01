@@ -104,7 +104,7 @@
 
 [Artigo 31.º — Enquadramento dos trabalhadores](anexo/artigo-0031.md)
 
-[Artigo 32.º — Cessação, suspensão e alteração da modalidade do contrato de trabalho](anexo/artigo-0032.md)
+[Artigo 32.º — Cessação, suspensão e alteração do contrato de trabalho](anexo/artigo-0032.md)
 
 [Artigo 33.º — Declaração do trabalhador](anexo/artigo-0033.md)
 
@@ -128,7 +128,9 @@
 
 [Artigo 39.º — Entidades contribuintes](anexo/artigo-0039.md)
 
-[Artigo 40.º — Declaração de remunerações](anexo/artigo-0040.md)
+[Artigo 40.º — Declaração à segurança social](anexo/artigo-0040.md)
+
+[Artigo 40.º-A — Suprimento oficioso da comunicação de remunerações](anexo/artigo-0040-a.md)
 
 [Artigo 41.º — Suporte das declarações](anexo/artigo-0041.md)
 

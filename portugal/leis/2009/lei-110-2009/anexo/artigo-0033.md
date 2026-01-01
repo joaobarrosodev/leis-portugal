@@ -7,3 +7,5 @@
 a) Não tenha sido efectuada a comunicação prevista no artigo 29.º;
 
 b) Não tenha dado entrada a correspondente declaração de remunerações.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 127/2025 - Diário da República n.º 236/2025, Série I de 2025-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2025-967317021), em vigor a partir de 2026-01-01
