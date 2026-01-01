@@ -60,8 +60,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6e066aeb-f474-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 248 de 16.9.2002, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/70cd1409-0c93-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6e066aeb-f474-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 357 de 31.12.2002, p. 72.
+> ([^2^](http://publications.europa.eu/resource/cellar/70cd1409-0c93-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 357 de 31.12.2002, p. 72.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6e066aeb-f474-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) A cooperação nestes domínios deve, igualmente, ter em conta os trabalhos realizados pelo Instituto de Materiais e Medições de Referência.
+> ([^3^](http://publications.europa.eu/resource/cellar/70cd1409-0c93-11f1-8870-01aa75ed71a1.0020.02/DOC_1#src.E0003)) A cooperação nestes domínios deve, igualmente, ter em conta os trabalhos realizados pelo Instituto de Materiais e Medições de Referência.

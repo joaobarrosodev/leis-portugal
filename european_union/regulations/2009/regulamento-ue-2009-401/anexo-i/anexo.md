@@ -2,9 +2,9 @@
 
 A. **Cooperação com o Centro Comum de Investigação**
 
-— harmonização dos métodos de medição no domínio do ambiente ([^3^](http://publications.europa.eu/resource/cellar/6e066aeb-f474-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0003)),
+— harmonização dos métodos de medição no domínio do ambiente ([^3^](http://publications.europa.eu/resource/cellar/70cd1409-0c93-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0003)),
 
-— intercalibração dos instrumentos [(3)](http://publications.europa.eu/resource/cellar/6e066aeb-f474-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0003),
+— intercalibração dos instrumentos [(3)](http://publications.europa.eu/resource/cellar/70cd1409-0c93-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0003),
 
 — normalização dos formatos dos dados,
 

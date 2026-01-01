@@ -30,4 +30,6 @@ m) Contribuir para a ampla divulgação de informação ambiental, fiável e com
 
 n) Apoiar a Comissão no processo da troca de informações sobre o desenvolvimento das metodologias e boas práticas das acções de avaliação ambiental;
 
-o) Apoiar a Comissão na divulgação de informações sobre os resultados da investigação ambiental relevante na forma que melhor possa servir a aplicação de políticas.
+o) Apoiar a Comissão na divulgação de informações sobre os resultados da investigação ambiental relevante na forma que melhor possa servir a aplicação de políticas;
+
+p) Desenvolver metodologias de avaliação relacionadas com produtos químicos nos domínios que se inserem no âmbito do seu mandato.
