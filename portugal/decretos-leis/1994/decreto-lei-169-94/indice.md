@@ -19,3 +19,7 @@
 [Artigo 8.º — Salvaguarda de situações](artigo-0008.md)
 
 [Artigo 9.º — Revogação](artigo-0009.md)
+
+[Assinatura](assinatura.md)
+
+[Tabela — (a que se refere o n.º 2 do artigo 2.º)](tabela/anexo.md)
