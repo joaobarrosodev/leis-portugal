@@ -4,7 +4,9 @@
 
 2. Os administradores devem criar e manter procedimentos robustos relativamente à sua função de supervisão, os quais devem ser disponibilizados às autoridades competentes relevantes.
 
-3. A função de supervisão deve atuar com integridade e deve exercer as seguintes funções, as quais devem ser adaptadas pelo administrador em função da complexidade, da utilização e da vulnerabilidade do índice de referência:
+3.
+
+A função de supervisão deve atuar com integridade e deve exercer as seguintes funções, as quais devem ser adaptadas pelo administrador em função da complexidade, da utilização e da vulnerabilidade do índice de referência:
 
 a) Revisão da definição e da metodologia do índice de referência pelo menos uma vez por ano;
 
@@ -28,10 +30,8 @@ i) Comunicação às autoridades competentes relevantes das faltas dos fornecedo
 
 5. A ESMA elabora projetos de normas técnicas de regulamentação para especificar os procedimentos relativos à função de supervisão e as características dessa função, incluindo a sua composição e a posição da função na estrutura organizativa do administrador, de modo a garantir a sua integridade e a inexistência de conflitos de interesses. Em especial, a ESMA elabora uma lista, não exaustiva, das formas de governação adequadas previstas no n.º 4.
 
-A ESMA deve estabelecer uma distinção entre os diferentes tipos de índices de referência e de setores definidos no presente regulamento, e deve ter em conta as diferenças na estrutura de propriedade e de controlo dos administradores, a natureza, a escala e a complexidade da na elaboração dos índices de referência, bem como o risco e o impacto do índice de referência, também em função da convergência internacional das práticas de supervisão em relação aos requisitos de governação dos índices de referência. No entanto, os projetos de normas técnicas de regulamentação da ESMA não abrangem os administradores de índices de referência não significativos nem se lhes aplicam.
+A ESMA deve estabelecer uma distinção entre os diferentes tipos de índices de referência e de setores definidos no presente regulamento, e deve ter em conta as diferenças na estrutura de propriedade e de controlo dos administradores, a natureza, a escala e a complexidade da na elaboração dos índices de referência, bem como o risco e o impacto do índice de referência, também em função da convergência internacional das práticas de supervisão em relação aos requisitos de governação dos índices de referência. [**►M6**](http://publications.europa.eu/resource/celex/32025R0914) —————**◄**
 
 A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 1 de abril de 2017.
 
 O poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo é delegado na Comissão, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
-
-6. A ESMA pode emitir orientações nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010, dirigidas aos administradores de índices de referência não significativos, para especificar os elementos a que se refere o n.º 5 do presente artigo.

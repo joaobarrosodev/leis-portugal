@@ -22,7 +22,17 @@ h) Exigir a cessação temporária de todas as práticas que a autoridade compet
 
 i) Impor uma proibição temporária do exercício da atividade profissional;
 
-j) Tomar todas as medidas necessárias para assegurar que o público seja devidamente informado sobre a elaboração de um índice de referência, nomeadamente exigindo que o administrador pertinente ou a pessoa que publicou ou divulgou o índice de referência, ou ambos, publiquem uma declaração corretiva acerca das contribuições ou dos valores anteriores do índice de referência.
+j) Tomar todas as medidas necessárias para assegurar que o público seja devidamente informado sobre a elaboração de um índice de referência, nomeadamente exigindo que o administrador pertinente ou a pessoa que publicou ou divulgou o índice de referência, ou ambos, publiquem uma declaração corretiva acerca das contribuições ou dos valores anteriores do índice de referência;
+
+k) Designar um índice de referência como significativo nos termos do artigo 24.º, n.º 3;
+
+l) Caso existam motivos razoáveis para suspeitar do incumprimento de algum dos requisitos estabelecidos no título III, capítulo 3-A, exigir que o administrador deixe, por um período máximo de 12 meses, de:
+
+i) elaborar índices de referência da UE para a transição climática ou índices de referência da UE alinhados com o Acordo de Paris,
+
+ii) utilizar os termos «índice de referência da UE para a transição climática» ou «índice de referência da UE alinhado com o Acordo de Paris» no nome dos índices de referência que disponibiliza para utilização na União ou na documentação jurídica ou comercial dos mesmos,
+
+iii) sugerir que estão cumpridos os requisitos aplicáveis à elaboração de tais índices de referência no nome dos índices de referência que disponibiliza para utilização na União ou na documentação jurídica ou comercial dos mesmos.
 
 2.
 

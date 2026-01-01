@@ -4,7 +4,9 @@
 
 2. Caso o administrador opte por não aplicar uma ou mais das disposições referidas no n.º 1, deve notificar imediatamente a autoridade competente e fornecer-lhe todas as informações pertinentes que confirmem a sua avaliação de que seria desproporcionado aplicar uma ou mais dessas disposições, tendo em conta a natureza ou o impacto dos índices de referência, ou a dimensão do administrador.
 
-3. No entanto, a autoridade competente pode decidir que o administrador de um índice de referência significativo deve aplicar um ou mais dos requisitos previstos no artigo 4.º, n.º 2 e n.º 7, alíneas c), d) e e), no artigo 11.º, n.º 3, alínea b), e no artigo 15.º, n.º 2, caso considere que essa aplicação é adequada, tendo em conta a natureza ou o impacto dos índices de referência ou a dimensão do administrador. Na sua avaliação, feita com base nas informações fornecidas pelo administrador, a autoridade competente deve ter em conta os seguintes critérios:
+3.
+
+No entanto, a autoridade competente pode decidir que o administrador de um índice de referência significativo deve aplicar um ou mais dos requisitos previstos no artigo 4.º, n.º 2 e n.º 7, alíneas c), d) e e), no artigo 11.º, n.º 3, alínea b), e no artigo 15.º, n.º 2, caso considere que essa aplicação é adequada, tendo em conta a natureza ou o impacto dos índices de referência ou a dimensão do administrador. Na sua avaliação, feita com base nas informações fornecidas pelo administrador, a autoridade competente deve ter em conta os seguintes critérios:
 
 a) A vulnerabilidade do índice de referência à manipulação;
 
@@ -43,3 +45,5 @@ A Comissão fica habilitada a adotar as normas técnicas de execução a que se 
 A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 1 de abril de 2017.
 
 O poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo é delegado na Comissão nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+10. O presente artigo não se aplica aos índices de referência de mercadorias.

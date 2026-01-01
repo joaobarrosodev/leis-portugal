@@ -1,6 +1,6 @@
 ###### Artigo 48.º-F — Coimas
 
-1. Se, nos termos do artigo 48.º-I, n.º 5, a ESMA concluir que uma pessoa cometeu, com dolo ou por negligência, uma ou mais das infrações enumeradas no artigo 42.º, n.º 1, alínea a), deve adotar uma decisão impondo uma coima ao abrigo do n.º 2 do presente artigo.
+1. [**►M6**](http://publications.europa.eu/resource/celex/32025R0914) Se, nos termos do artigo 48.º-I, n.º 5, concluir que uma pessoa cometeu, com dolo ou por negligência, uma ou mais das infrações enumeradas no artigo 42.º, n.º 1, alínea a), ou que se verificou uma situação de não cooperação ou não conformidade com uma investigação, inspeção ou pedido abrangidos pela secção 1 do presente capítulo, a ESMA adota uma decisão que imponha uma coima ao abrigo do n.º 2 do presente artigo.**◄**
 
 Entende-se que uma infração foi cometida com dolo se a ESMA identificar elementos objetivos que demonstrem que a pessoa agiu deliberadamente para cometer a infração.
 

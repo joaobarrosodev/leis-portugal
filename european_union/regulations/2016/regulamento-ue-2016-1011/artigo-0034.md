@@ -2,19 +2,17 @@
 
 1.
 
-Uma pessoa singular ou coletiva localizada na União que pretenda assumir as funções de administrador deve apresentar um pedido à autoridade competente designada ao abrigo do artigo 40.º do Estado-Membro onde essa pessoa está localizada, a fim de receber:
+Qualquer pessoa singular ou coletiva localizada na União que assuma ou pretenda assumir as funções de administrador apresenta um pedido à autoridade competente designada ao abrigo do artigo 40.º do Estado-Membro onde essa pessoa está localizada, ou à ESMA, nos casos referidos no n.º 1-A do presente artigo, a fim de receber:
 
-a) Uma autorização, se fornecer ou pretender elaborar índices que sejam utilizados ou que pretendam ser utilizados como índices de referência na aceção do presente regulamento,
+a) Uma autorização, caso elabore ou pretenda elaborar índices que sejam utilizados ou se destinem a ser utilizados como índices de referência críticos, índices de referência significativos, índices de referência de mercadorias abrangidos pelo anexo II, índices de referência da UE para a transição climática ou índices de referência da UE alinhados com o Acordo de Paris;
 
-b) Um registo, se for uma entidade supervisionada mas não um administrador, que elabore ou pretenda elaborar índices que sejam utilizados ou que pretendam ser utilizados como índices de referência na aceção do presente regulamento, com a condição de a atividade de elaboração de índices de referência não ser proibida pela disciplina setorial aplicável à entidade supervisionada e de nenhum dos índices elaborados ser passível de ser considerado um índice de referência crítico; ou
+b) Um registo, caso se trate de uma entidade supervisionada, mas não de um administrador, que elabore ou pretenda elaborar índices que sejam utilizados ou se destinem a ser utilizados como índices de referência significativos, índices de referência da UE para a transição climática ou índices de referência da UE alinhados com o Acordo de Paris, desde que a atividade de elaboração de índices de referência não seja proibida pela disciplina setorial aplicável à entidade supervisionada e que nenhum dos índices elaborados seja passível de ser considerado um índice de referência crítico.
 
-c) Um registo, se elaborar ou pretender elaborar apenas índices de referência passíveis de ser considerados não significativos.
-
-1-A. Caso um ou mais dos índices elaborados pela pessoa a que se refere o n.º 1 possam ser considerados índices de referência críticos, como referido no artigo 20.º, n.º 1, alíneas a) e c), o pedido é dirigido à ESMA.
+1-A. Caso um ou mais dos índices elaborados pela pessoa a que se refere o n.º 1 sejam passíveis de ser considerados índices de referência críticos, como referido no artigo 20.º, n.º 1, alíneas a) e c), ou se essa pessoa, ao mesmo tempo, apresentar à ESMA, nos termos do artigo 33.º, n.º 1, um pedido de validação de um índice de referência ou de uma família de índices de referência, o pedido deve ser dirigido à ESMA.
 
 2. Um administrador autorizado ou registado deve cumprir sempre as condições estabelecidas no presente regulamento e deve notificar a autoridade competente de qualquer alteração substancial das mesmas.
 
-3. O pedido referido no n.º 1 deve ser realizado no prazo de 30 dias úteis a contar da celebração de um acordo por uma entidade supervisionada para a utilização de um índice elaborado pelo requerente como referência para um instrumento financeiro ou um contrato financeiro ou para a medição do desempenho de um fundo de investimento.
+3. O pedido referido no n.º 1 é apresentado no prazo de 30 dias úteis a contar da celebração de um acordo por uma entidade supervisionada para a utilização de um índice elaborado pelo requerente como referência num instrumento financeiro ou num contrato financeiro ou para a aferição do desempenho de um fundo de investimento, ou dentro dos prazos estabelecidos no artigo 24.º-A, n.^os^ 2 e 3, conforme aplicável.
 
 4. O requerente deve prestar todas as informações necessárias para permitir que a autoridade competente se certifique de que o requerente estabeleceu, à data da autorização ou do registo, todas as disposições necessárias para cumprir os requisitos estabelecidos no presente regulamento.
 

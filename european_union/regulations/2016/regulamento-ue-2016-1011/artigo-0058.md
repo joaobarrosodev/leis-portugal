@@ -4,7 +4,7 @@ A Diretiva 2014/17/UE é alterada do seguinte modo:
 
 1) No artigo 13.º, n.º 1, segundo parágrafo, é inserida a seguinte alínea:
 
-«e-A) Caso os contrato que referenciem um índice de referência, na aceção do artigo 3.º, n.º 1, ponto 3, do Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/bdbf03f9-d255-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0021)) estejam disponibilizados, o nome do índice de referência e dos seus administradores e as potenciais implicações para o consumidor;
+«e-A) Caso os contrato que referenciem um índice de referência, na aceção do artigo 3.º, n.º 1, ponto 3, do Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/12ce647d-f614-11f0-b9bc-01aa75ed71a1.0020.02/DOC_1#E0022)) estejam disponibilizados, o nome do índice de referência e dos seus administradores e as potenciais implicações para o consumidor;
 
 2) No artigo 42.º, n.º 2, após o primeiro parágrafo, é inserido o seguinte parágrafo:
 
