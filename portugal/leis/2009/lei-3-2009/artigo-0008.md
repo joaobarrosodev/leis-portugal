@@ -8,10 +8,12 @@
 
 4 - O montante anual do suplemento especial de pensão é atribuído aos antigos combatentes de acordo com os seguintes critérios:
 
-a) (euro) 75 aos que detenham uma bonificação de tempo de serviço até 11 meses;
+a) 112,50 € aos que detenham uma bonificação de tempo de serviço até 11 meses;
 
-b) (euro) 100 aos que detenham uma bonificação de tempo de serviço entre 12 e 23 meses;
+b) 150 € aos que detenham uma bonificação de tempo de serviço entre 12 e 23 meses;
 
-c) (euro) 150 aos que detenham uma bonificação de tempo de serviço igual ou superior a 24 meses.
+c) 225 € aos que detenham uma bonificação de tempo de serviço igual ou superior a 24 meses.
 
 5 - O suplemento especial é pago, anualmente, no mês de Outubro.
+
+> Alterado pelo/a Artigo 251.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
