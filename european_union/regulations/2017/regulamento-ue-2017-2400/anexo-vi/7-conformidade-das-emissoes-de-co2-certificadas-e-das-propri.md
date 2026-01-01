@@ -10,7 +10,7 @@
 
 7.5 O fabricante deve ensaiar pelo menos uma vez por ano o número de transmissões indicado no quadro 3, com base nos valores totais da sua produção anual de transmissões. Para estabelecer os valores da produção, apenas são consideradas as transmissões que cumprirem os requisitos do presente regulamento.
 
-7.6 Cada transmissão que é testada pelo fabricante deve ser representativa de uma família específica. Não obstante as disposições do ponto 7.10, deve ser ensaiada apenas uma transmissão por família.
+7.6 Cada transmissão que é testada pelo fabricante deve ser representativa de uma família específica. [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Deve ser ensaiada apenas uma transmissão por família.**◄**
 
 7.7 No caso de volumes de produção anual totais entre 1 001 e 10 000 transmissões, a escolha da família que será submetida a ensaios deve ser acordada entre o fabricante e a entidade homologadora.
 
@@ -30,4 +30,4 @@ Produção anual total de transmissões Número de ensaios
 
 7.9 Para efeitos da conformidade dos ensaios das emissões de CO2 certificadas e das propriedades relativas ao consumo de combustível, a entidade homologadora deve identificar, em conjunto com o fabricante, o(s) tipo(s) de transmissão a ensaiar. A entidade homologadora deve certificar-se de que o(s) tipo(s) de transmissão selecionado(s) é (são) fabricados em conformidade com as mesmas normas que as da produção em série.
 
-7.10 Se o resultado de um ensaio realizado em conformidade com o ponto 8 for maior do que o especificado no ponto 8.1.3, são testados três transmissões adicionais da mesma família. Se pelo menos um deles não passar no ensaio, aplicam-se as disposições do artigo 23.º
+7.10 [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Não obstante as disposições do ponto 7.6, se o resultado de um ensaio realizado em conformidade com o ponto 8 for maior do que o especificado no ponto 8.1.3, são testados três transmissões adicionais da mesma família.**◄** Se pelo menos um deles não passar no ensaio, aplicam-se as disposições do artigo 23.º

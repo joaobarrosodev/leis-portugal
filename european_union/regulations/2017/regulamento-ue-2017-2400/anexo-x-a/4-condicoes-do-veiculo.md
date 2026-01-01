@@ -1,6 +1,6 @@
 #### 4. Condições do veículo
 
-Cada veículo para o ensaio de verificação deve estar em condições semelhantes às da sua colocação prevista no mercado. Não são permitidas alterações de *hardware*, por exemplo, em lubrificantes, ou de *software*, por exemplo, em controladores auxiliares. Os pneus podem ser substituídos por pneus de medição de dimensões semelhantes (± 10 %).
+Cada veículo para o ensaio de verificação deve estar em condições semelhantes às da sua colocação prevista no mercado. Não são permitidas alterações de *hardware*, por exemplo em lubrificantes, ou de *software*, por exemplo em controladores auxiliares. Os pneus podem ser substituídos por pneus de medição de diâmetro não superior a ±10 % do diâmetro do pneu original.
 
 Aplicam-se as disposições estabelecidas no anexo II, pontos 3.3 a 3.6, o Regulamento (UE) n.º 582/2011.
 

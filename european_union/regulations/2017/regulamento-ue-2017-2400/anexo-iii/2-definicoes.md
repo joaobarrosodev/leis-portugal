@@ -94,4 +94,40 @@
 
 (36) «IEPC»: um componente do grupo motopropulsor elétrico integrado (*integrated electric powertrain component*) em conformidade com o anexo X-B, ponto 2, subponto 36;
 
-(37) «IHPC tipo 1»: um componente do grupo motopropulsor híbrido elétrico integrado (*integrated hybrid electric vehicle powertrain component*) do tipo 1 em conformidade com o anexo X-B, ponto 2, subponto 38.
+(37) «IHPC tipo 1»: um componente do grupo motopropulsor híbrido elétrico integrado (*integrated hybrid electric vehicle powertrain component*) do tipo 1 em conformidade com o anexo X-B, ponto 2, subponto 38;
+
+(38) «Tecnologia de carregamento dinâmico»: tecnologia que permite ligar o veículo em movimento a uma fonte externa de energia elétrica, fornecendo energia diretamente aos sistemas de propulsão e/ou auxiliares do veículo e/ou carregando as baterias;
+
+(39) «Pantógrafo aéreo»: tecnologia de carregamento dinâmico para ligação e alimentação elétrica com a infraestrutura da catenária nas estradas;
+
+(40) «Pértiga aérea»: tecnologia de carregamento dinâmico com varas coletoras de corrente para ligação com a infraestrutura da catenária;
+
+(41) «Calha no solo»: tecnologia de carregamento dinâmico que transfere condutivamente a energia elétrica para o veículo através de calhas incorporadas na estrada ou sobre a sua superfície;
+
+(42) «Sem fios»: tecnologia de carregamento dinâmico que transfere indutivamente a energia elétrica para o veículo através de dispositivos incorporados na estrada ou sobre a sua superfície, fornecendo campos magnéticos;
+
+(43) «Hidrogénio gasoso comprimido»: tecnologia de armazenamento de hidrogénio que armazena hidrogénio em forma gasosa;
+
+(44) «Hidrogénio líquido»: tecnologia de armazenamento de hidrogénio que armazena hidrogénio em forma líquida;
+
+(45) «Hidrogénio criocomprimido»: tecnologia de armazenamento de hidrogénio que armazena hidrogénio a temperaturas desde próximo da liquefação até à temperatura ambiente e a uma pressão de, pelo menos, 200 bar. A tecnologia de armazenamento de hidrogénio pode ser capaz de funcionar à temperatura ambiente, mas a sua capacidade nominal só pode ser atingida próximo da temperatura de liquefação do hidrogénio;
+
+(46) «Estado vazio do reservatório de hidrogénio»: o estado de um reservatório de hidrogénio a partir do qual ainda é possível atingir um reservatório cheio num único evento de reabastecimento sem ventilação e que satisfaz uma das seguintes condições:
+
+a) Abaixo desse estado, é apresentada ao condutor uma indicação de «vazio», «quase vazio» ou semelhante;
+
+b) Abaixo desse estado, o sistema de conversão de energia do hidrogénio proporciona um desempenho significativamente limitado;
+
+(47) «Veículo híbrido com carregamento do exterior» ou «VH-CE»: um veículo híbrido que pode ser carregado a partir de uma fonte exterior;
+
+(48) «Veículo híbrido a pilha de combustível com carregamento do exterior» ou «VH-PCCE»: um veículo híbrido a pilha de combustível que pode ser carregado a partir de uma fonte exterior;
+
+(49) «Modo a selecionar pelo condutor»: uma determinada condição a selecionar pelo condutor suscetível de afetar as emissões ou o consumo de combustível e/ou energia;
+
+(50) «Modo predominante»: um único modo a selecionar pelo condutor que é sempre selecionado quando o veículo é ligado, independentemente do modo a selecionar pelo condutor que estava ativado quando o veículo foi previamente desligado, que satisfaz as seguintes condições:
+
+a) Não pode ser redefinido para outro modo;
+
+b) Só pode ser comutado para outro modo a selecionar pelo condutor por uma ação intencional do condutor depois de o veículo ter sido ligado;
+
+(51) «Modo predominante apenas a bateria», um modo predominante em que um VH-CE funciona com a energia de propulsão fornecida exclusivamente pelo SRAEE.

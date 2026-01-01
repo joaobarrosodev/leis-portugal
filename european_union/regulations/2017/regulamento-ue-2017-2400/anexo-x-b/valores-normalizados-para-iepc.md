@@ -79,7 +79,7 @@ Quando mais do que um sistema de máquina elétrica fizer parte do IEPC, todas a
 
 (2) Caixa de velocidades como componente interno do IEPC
 
-(a) Tgbx,l,in (nin, Tin, gear) = Td0 + Td1000 × nin / 1000 rpm + fT,gear × Tin
+(a) [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Tgbx,l,in (nin, Tin, gear) = Td0 + Td1000 × nin / 1000 rpm + fT,gear × |Tin|**◄**
 
 | Tgbx,l,in | = | Perda de binário relativa ao veio de entrada [Nm] |
 | --- | --- | --- |
@@ -117,7 +117,7 @@ Quando mais do que um sistema de máquina elétrica fizer parte do IEPC, todas a
 
 (3) Diferencial como componente interno do IEPC
 
-(a) Tdiff,l,in (Tin) = ηdiff × Tdiff,d0 / idiff + (1- ηdiff) × Tin
+(a) [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Tdiff,l,in (Tin) = ηdiff × Tdiff,d0 / idiff + (1 - ηdiff) × |Tin|**◄**
 
 | Tdiff,l,in | = | Perda de binário relacionada com a entrada do diferencial [Nm] |
 | --- | --- | --- |

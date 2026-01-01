@@ -38,7 +38,7 @@ Os motores com duplo combustível devem cumprir os limites aplicáveis em confor
 
 A curva de plena carga do motor registada em conformidade com o ponto 4.3.1 deve ser utilizada para a desnormalização do ciclo de referência e todos os cálculos de valores de referência efetuados em conformidade com o anexo 4, pontos 7.4.6, 7.4.7 e 7.4.8, do Regulamento n.º 49 da ONU.
 
-Para além das disposições definidas no anexo 4 do [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Regulamento n.º 49 da ONU**◄**, deve ser registado o caudal mássico efetivo do combustível consumido pelo motor em conformidade com o ponto 3.4.
+Para além das disposições definidas no anexo 4 do Regulamento n.º 49 da ONU, devem ser registados o caudal mássico efetivo do combustível consumido pelo motor em conformidade com o ponto 3.4 e os dados referidos no ponto 4.3.5.3, n.º 5, alínea a), em aplicação ao ensaio WHTC.
 
 Para os sistemas WHR_mech, deve registar-se a P_WHR_net mecânica e para os sistemas WHR_elec a P_WHR_net elétrica em conformidade com o ponto 3.1.6.
 
@@ -48,7 +48,7 @@ Os motores com duplo combustível devem cumprir os limites aplicáveis em confor
 
 A curva de plena carga do motor registada em conformidade com o ponto 4.3.1 deve ser utilizada para a desnormalização do ciclo de referência e todos os cálculos de valores de referência efetuados em conformidade com o anexo 4, pontos 7.4.6, 7.4.7 e 7.4.8, do Regulamento n.º 49 da ONU.
 
-Para além das disposições definidas no anexo 4 do [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) UN Regulation No. 49**◄**, deve ser registado o caudal mássico efetivo do combustível consumido pelo motor em conformidade com o ponto 3.4.
+Para além das disposições definidas no anexo 4 do Regulamento n.º 49 da ONU, devem ser registados o caudal mássico efetivo do combustível consumido pelo motor em conformidade com o ponto 3.4 e os dados referidos no ponto 4.3.5.3, n.º 5, alínea a), em aplicação ao ensaio WHSC.
 
 Para os sistemas WHR_mech, deve registar-se a P_WHR_net mecânica e para os sistemas WHR_elec a P_WHR_net elétrica em conformidade com o ponto 3.1.6.
 
@@ -128,9 +128,37 @@ Os 6 valores-alvo adicionais de regulação da velocidade de referência do moto
 
 A figura 1 ilustra claramente a definição dos valores-alvo de regulação da velocidade de referência do motor de acordo com o subponto 1 acima.
 
+4 secções equidistantes
+
+4 secções equidistantes
+
+Velocidade do motor
+
+Binário do motor
+
+n95h
+
+nB
+
+nA
+
+nidle
+
+Tmax_overall
+
 Os 11 valores-alvo de regulação do binário são definidos a partir de 2 valores-alvo de regulação do binário básicos e 9 valores-alvo adicionais. Os 2 valores-alvo de regulação básicos do binário são definidos a partir do binário zero e da carga máxima do motor precursor CO2, como determinado em conformidade com o ponto 4.3.1. (binário máximo global Tmax_overall). Os 9 valores-alvo adicionais são determinados dividindo a distância entre o binário zero e o binário máximo, Tmax_overall, em 10 secções equidistantes.
 
 [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Todos os valores-alvo de regulação do binário, num valor-alvo específico de regulação da velocidade do motor, que excedam o valor-limite definido pelo valor do binário de plena carga (determinado a partir da curva de plena carga do motor registada em conformidade com o ponto 4.3.1), nesse valor-alvo específico de regulação da velocidade do motor, menos 5 % de Tmax_overall, devem ser substituídos por um único valor-alvo de regulação do binário em plena carga nesse valor-alvo específico de regulação da velocidade do motor.**◄** Cada um desses valores-alvo de regulação de substituição deve ser medido apenas uma única vez durante a sequência do ensaio FCMC, definida em conformidade com o ponto 4.3.5.5. A figura 2 ilustra claramente a definição dos valores-alvo de regulação do binário.
+
+Valores-alvo do binário defini-dos no binário de plena carga (binário de plena carga menos 5 % de Tmax_overall)
+
+10 secções equidistantes
+
+Tmax_overall
+
+Velocidade do motor
+
+Binário do motor
 
 Devem ser registados os seguintes dados de medição:
 
@@ -141,6 +169,14 @@ Devem ser registados os seguintes dados de medição:
 (3) caudal mássico do combustível consumido por todo o sistema do motor em conformidade com o ponto 3.4
 
 (4) Poluentes gasosos, como definido no [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Regulamento n.º 49 da ONU**◄**. [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) As partículas poluentes e as emissões de amoníaco não precisam de ser monitorizadas durante os ensaios do FCMC.**◄**
+
+(5) Se o motor de ensaio estiver equipado com um dispositivo a bordo para a monitorização e registo do consumo de combustível e/ou de energia e da quilometragem dos veículos a motor, em conformidade com o ponto 3.1.2:
+
+a) As informações descritas nos pontos 8.13.15.3 a 8.13.15.8 do anexo X-A;
+
+b) Para cada ponto do caudal mássico do combustível registado em conformidade com o ponto 3, o valor instantâneo OBFCM do caudal do combustível do motor referido no ponto 5.13 do anexo X-A;
+
+c) Os intervalos de tempo entre os diferentes pontos do caudal mássico do combustível registados em conformidade com o ponto 3.
 
 A medição dos poluentes gasosos deve ser efetuada de acordo com os pontos 7.5.1, 7.5.2, 7.5.3, 7.5.5, 7.7.4, 7.8.1, 7.8.2, 7.8.4 e 7.8.5 do anexo 4 do [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Regulamento n.º 49 da ONU**◄**.
 
@@ -176,7 +212,41 @@ Devem seguir-se os seguintes passos para cobrir todos os valores-alvo de regula�
 
 A figura 3 ilustra os três passos a respeitar em cada valor-alvo de medição para a realização do ensaio em conformidade com o subponto 1 mais acima.
 
+Período de transição (rampa)
+
+Período de pós-tratamento
+
+Período de transição (rampa)
+
+55 ± 1 segundos
+
+10 ± 1 s.
+
+30 ± 1 segundos
+
+Período de medição
+
+(Registo de dados)
+
+Período de estabilização
+
+Fim de fase
+
+95 ± 3 segundos
+
+Início de fase
+
 A figura 4 apresenta claramente a sequência de valores-alvo de medição em estado estacionário que devem ser respeitados para realizar o ensaio.
+
+Fim
+
+Início
+
+Binário do motor
+
+Velocidade do motor
+
+Tmax_overall
 
 Os poluentes gasosos, como definido no ponto 4.3.5.3, devem ser monitorizados durante o FCMC. As definições das velocidades características do motor em conformidade com o ponto 7.4.6 do anexo 4 do R [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Regulamento n.º 49 da ONU**◄**, são aplicáveis.
 
@@ -198,6 +268,24 @@ A zona de controlo para a monitorização das emissões durante o FCMC deve ser 
 
 A figura 5 mostra através de exemplos a definição da velocidade do motor, do binário e da variação da potência adotados para a zona de controlo.
 
+curva original de plena carga do motor de refe-rência CO2
+
+limite inferior (baseado na curva do motor de plena carga com menor potência da família CO2)
+
+Velocidade do motor
+
+limite superior (definido pela curva aumentada do motor a plena carga)
+
+Zona de controlo
+
+n30
+
+nhi
+
+Binário do motor
+
+Tmax_overall
+
 A zona de controlo definida em conformidade com o ponto 4.3.5.6.1 deve ser dividida num certo número de células para monitorização das emissões durante o FCMC.
 
 O quadro deve conter 9 células para os motores com velocidade nominal inferior a 3 000 min^– 1^ e 12 células para motores com velocidade nominal superior ou igual a 3 000 min^– 1^. Os quadros são definidos de acordo com as seguintes disposições:
@@ -211,6 +299,22 @@ O quadro deve conter 9 células para os motores com velocidade nominal inferior 
 Todos os valores de velocidade do motor em min^– 1^ e todos os valores do binário em newton-metros que definem os limites das células o quadro devem ser arredondados para duas casas decimais, em conformidade com a norma ASTM E 29-06.
 
 A figura 6 mostra através de exemplos a definição de células do quadro para a zona de controlo, com 9 células.
+
+limite superior (definido pela curva aumentada do motor a plena carga)
+
+limite inferior (baseado na curva do motor de plena carga com menor potência da família CO2)
+
+curva original de plena carga do motor de referência CO2
+
+nhi
+
+n30
+
+Velocidade do motor
+
+Binário do motor
+
+Tmax_overall
 
 As emissões mássicas específicas dos poluentes gasosos devem ser determinadas sob a forma de valor médio, para cada célula definida em conformidade com o ponto 4.3.5.6.2. O valor médio a utilizar para cada célula deve ser determinado enquanto média aritmética das emissões mássicas específicas de todos os pontos de velocidade e do binário do motor medidos durante o FCMC, situados na mesma célula do quadro.
 

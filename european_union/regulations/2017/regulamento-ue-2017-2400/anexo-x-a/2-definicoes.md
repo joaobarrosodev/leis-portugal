@@ -8,7 +8,7 @@ Para efeitos do presente anexo, entende-se por:
 
 (3) «Massa efetiva do veículo corrigida», a «massa efetiva do veículo corrigida» na aceção do anexo III, ponto 2, subponto 4;
 
-(4) «Massa efetiva do veículo para VTP», a massa efetiva do veículo na aceção do artigo 2.º, n.º 6, do Regulamento (UE) n.º 1230/2012, mas com um reservatório cheio e mais o equipamento de medição adicional, tal como especificado no ponto 5 (equipamento de medição), mais a massa efetiva do reboque ou semirreboque, se exigido pelo ponto 6.1.4.1;
+4) «Massa efetiva do veículo para VTP», a massa efetiva do veículo na aceção do artigo 2.º, n.º 6, do Regulamento (UE) 2021/535, mas com um reservatório cheio e mais o equipamento de medição adicional, tal como especificado no ponto 5, mais a massa efetiva do reboque ou semirreboque em conformidade com o ponto 6.1.4.1;
 
 (5) «Massa efetiva do veículo para VTP com carga útil», a massa efetiva do veículo para o procedimento de ensaio de verificação (VTP, *verification testing procedure*) com a carga útil aplicada no procedimento de ensaio de verificação descrito no ponto 6.1.4.2;
 

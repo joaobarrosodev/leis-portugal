@@ -1,5 +1,11 @@
 #### Razão de binário genérica
 
+Ponto de engate
+
+Ponto de sobrerrotação
+
+Ponto de paragem
+
 em que:
 
 | TP1000 | = | Binário de referência da bomba; [Nm] |
@@ -43,7 +49,7 @@ Para calcular a capacidade de binário genérica, o modelo requer as definiçõe
 
 Para calcular a razão de binário genérica, o modelo requer as definições seguintes:
 
-— Razão de binário no ponto de perda *v0* = *vs* = 0:
+— Razão de binário no ponto de perda v0 = 0:
 
 — Interpolação linear entre o ponto de perda e o ponto de engate
 

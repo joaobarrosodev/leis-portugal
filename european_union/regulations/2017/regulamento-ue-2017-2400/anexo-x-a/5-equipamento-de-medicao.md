@@ -28,6 +28,8 @@ No caso das ventoinhas de arrefecimento do motor não elétricas, a velocidade d
 
 No caso das ventoinhas de arrefecimento do motor elétricas, devem ser registadas a corrente e a tensão da entrada de corrente contínua no terminal do motor elétrico ou do inversor. A partir destes dois sinais, a potência elétrica no terminal é calculada por multiplicação e deve estar disponível na forma de sinal com resolução temporal como dado de entrada na ferramenta de simulação. No caso de várias ventoinhas de arrefecimento do motor elétricas, deve ser disponibilizada a soma da potência elétrica nos terminais.
 
+Para autocarros pesados, deve ser registado o estado do compressor do sistema pneumático. As fases em que o ar comprimido é fornecido ao reservatório devem ser assinaladas nos dados de medição de acordo com as disposições do quadro 4 do presente anexo. O estado do compressor deve ser monitorizado através do registo da pressão do sistema ou através dos sinais CAN disponíveis.
+
 O combustível consumido deve ser medido a bordo com um dispositivo de medição baseado num dos seguintes métodos de medição:
 
 — Medição da massa de combustível. O aparelho de medição do combustível deve preencher os requisitos de exatidão estabelecidos no quadro 2 para o sistema de medição da massa do combustível.
@@ -56,7 +58,7 @@ em que:
 | ti | = | Temperatura do combustível medida na amostra i [°C] |
 | --- | --- | --- |
 
-| β | = | Fator de correção da temperatura (0,001 K^-1^). |
+| β | = | 0,001 [K^–1^] (Fator de correção da temperatura) |
 | --- | --- | --- |
 
 Para veículos com duplo combustível, o caudal de combustível deve ser medido separadamente para cada um dos dois combustíveis.
@@ -73,19 +75,21 @@ Os dados de entrada da ferramenta de simulação podem ser fornecidos por difere
 
 Todos os equipamentos de medição utilizados devem satisfazer os requisitos de exatidão estabelecidos no quadro 2. Os equipamentos não enumerados no quadro 2 devem satisfazer os requisitos de exatidão estabelecidos no quadro 2 do anexo V.
 
-| Sistema de medição | Exatidão | Tempo de subida [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0059) |
+| Sistema de medição | Exatidão | Tempo de subida [(^1^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0063) |
 | --- | --- | --- |
 | Balança para pesar o veículo | 50 kg ou < 0,5 % da calibração máxima consoante o que for menor | — |
 | Velocidade de rotação das rodas | < 0,5 % da leitura a 80 km/h | ≤ 1 s |
-| Caudal mássico de combustíveis líquidos [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0060) | < 1,0 % da leitura ou < 0,2 % da calibração máxima consoante o que for maior | — |
-| Caudal mássico de combustíveis gasosos [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0060) | < 1,0 % da leitura ou < 0,5 % da calibração máxima consoante o que for maior | — |
-| Sistema de medição do volume do combustível [(^2^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0060) | < 1,0 % da leitura ou < 0,5 % da calibração máxima consoante o que for maior | — |
+| Caudal mássico de combustíveis líquidos [(^2^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0064) | < 1,0 % da leitura ou < 0,2 % da calibração máxima consoante o que for maior | — |
+| Caudal mássico de combustíveis gasosos [(^2^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0064) | < 1,0 % da leitura ou < 0,5 % da calibração máxima consoante o que for maior | — |
+| Sistema de medição do volume do combustível [(^2^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0064) | < 1,0 % da leitura ou < 0,5 % da calibração máxima consoante o que for maior | — |
 | Temperatura do combustível | ± 1 °C | ≤ 2 s |
 | Sensor para medir a velocidade de rotação da ventoinha de arrefecimento | < 0,4 % da leitura ou < 0,2 % da calibração máxima da velocidade, consoante o que for maior | ≤ 1 s |
 | Tensão | < 2 % da leitura ou < 1 % da calibração máxima da velocidade, consoante o que for maior | ≤ 1 s |
 | Corrente | < 2 % da leitura ou < 1 % da calibração máxima da velocidade, consoante o que for maior | ≤ 1 s |
 | Velocidade do motor | Como definida no anexo V. No caso de veículos com função «para/arranca» do motor, deve verificar-se se a velocidade do motor também é registada corretamente para velocidades inferiores ao *ralenti*. |  |
-| Binário das rodas | Para uma calibração de 10 kNm (para toda a gama de calibração): i. Não linearidade [(^3^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0061): < ± 40 Nm para camiões pesados < ± 30 Nm para camiões médios ii. Repetibilidade [(^4^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0062): < ± 20 Nm para camiões pesados < ± 15 Nm para camiões médios iii. Diafonia: < ± 20 Nm para camiões pesados < ± 15 Nm para camiões médios (aplicável apenas aos medidores de binário das jantes); iv. Taxa de medição: ≥ 20 Hz | < 0,1 s |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |  |
+| Binário das rodas | Para uma calibração de 10 kNm (para toda a gama de calibração): i. não linearidade [(^3^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0065): < ±40 Nm para camiões pesados e autocarros pesados < ±30 Nm para camiões médios ii. repetibilidade [(^4^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0066): < ±20 Nm para camiões pesados e autocarros pesados < ±15 Nm para camiões médios iii. diafonia: < ±20 Nm para camiões pesados e autocarros pesados < ±15 Nm para camiões médios (aplicável apenas aos medidores de binário das jantes); iv. frequência de medição: ≥ 20 Hz | < 0,1 s |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |  |
 | (^1^) O tempo de subida corresponde ao intervalo de tempo decorrido entre a exibição de 10 % e 90 % da leitura final do analisador (t90 – t10). (^2^) A exatidão deve ser respeitada para o caudal integral do combustível durante 100 minutos. (^3^) «Não linearidade» é o desvio máximo entre as características ideais e reais do sinal de saída em relação ao valor medido numa determinada gama de medição. (^4^) «Repetibilidade» é a proximidade da concordância entre os resultados de medições sucessivas do mesmo valor medido realizadas nas mesmas condições de medição. |  |  |
 
 Os valores máximos de calibração devem ser os valores máximos previstos para todos os ensaios do respetivo sistema de medição, multiplicados por um fator arbitrário superior a 1 e inferior ou igual a 2. Para o sistema de medição do binário, a calibração máxima pode ser limitada a 10 kNm.
@@ -101,3 +105,9 @@ Para a medição das emissões de poluentes, devem ser utilizados os instrumento
 Com base nestes sinais de entrada, a ferramenta de simulação calcula automaticamente as emissões poluentes específicas da travagem medidas no ensaio de verificação (BSEM), conforme estabelecido no apêndice 1, parte B, do presente anexo. Estes resultados são então automaticamente inseridos na saída da ferramenta de simulação, em conformidade com o ponto 8.13.14. Não são aplicáveis os requisitos adicionais estabelecidos no Regulamento (UE) n.º 582/2011 em matéria de avaliação de dados (por exemplo, janelas de cálculo baseadas no trabalho, janelas de cálculo de médias móveis), início do ensaio e percurso.
 
 No procedimento de ensaio de verificação, não são aplicáveis os critérios de aprovação/rejeição no que respeita às emissões poluentes.
+
+Se o veículo estiver equipado com um dispositivo a bordo para a monitorização e registo do consumo de combustível e/ou de energia e da quilometragem dos veículos a motor, em conformidade com os requisitos referidos no artigo 5.º-C, alínea b), do Regulamento (CE) n.º 595/2009, a quilometragem deve ser registada a partir do dispositivo.
+
+Se o veículo estiver equipado com um dispositivo a bordo para a monitorização e registo do consumo de combustível e/ou de energia e da quilometragem dos veículos a motor, em conformidade com os requisitos referidos no artigo 5.º-C, alínea b), do Regulamento (CE) n.º 595/2009, o valor instantâneo do caudal do combustível do motor, bem como o combustível total consumido no início e no fim do ensaio, devem ser registados a partir do dispositivo.
+
+Se o veículo estiver equipado com um dispositivo a bordo para a monitorização da massa com vista a determinar e registar as cargas úteis ou o peso total dos veículos, em conformidade com os requisitos referidos no artigo 5.º-C, alínea b), do Regulamento (CE) n.º 595/2009, o valor instantâneo da massa total do veículo deve ser registado a partir do dispositivo.

@@ -12,7 +12,9 @@ Sob reserva do disposto nos n.^os^ 3 a 6, os valores certificados determinados p
 
 — No anexo V, apêndice 3, no que diz respeito aos motores, os valores certificados para os membros de uma família de motores criada de acordo com a definição de família devem ser calculados de acordo com o anexo V, pontos 4, 5 e 6;
 
-— No anexo X-B, apêndice 13, no que diz respeito ao conceito de família de sistemas de máquinas elétricas ou componentes de grupos motopropulsores elétricos integrados, os valores certificados para os membros de uma família criados em conformidade com a definição de família de sistemas de máquinas elétricas devem ser determinados em conformidade com o anexo X-B, ponto 4.
+— No anexo X-B, apêndice 13, no que diz respeito ao conceito de família de sistemas de máquinas elétricas ou componentes de grupos motopropulsores elétricos integrados, os valores certificados para os membros de uma família criados em conformidade com a definição de família de sistemas de máquinas elétricas devem ser determinados em conformidade com o anexo X-B, ponto 4;
+
+— Anexo VII-A no que diz respeito ao conceito de família de extremidades de rodas.
 
 2. Para os motores, os valores certificados para os membros de uma família de motores devem ser calculados de acordo com o anexo V, pontos 4, 5 e 6.
 

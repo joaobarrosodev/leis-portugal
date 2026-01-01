@@ -74,6 +74,8 @@ O quadro 2 do ponto 4.2 define o nível ou níveis de tensão a que devem ser ef
 
 — Vmax,Test é o valor-alvo da tensão de entrada CC para a UEE correspondente à tensão máxima para uma capacidade de funcionamento ilimitada.
 
+A tensão para capacidade de funcionamento ilimitada deve ser uma gama de tensões representativa normalmente aplicada em veículos reais e não deve necessariamente refletir a tensão de entrada mínima/máxima tecnicamente permitida para a UEE, nem deve refletir condições-limite extremas em que as capacidades de funcionamento da UEE são limitadas por um controlo de alto nível do veículo que não faz parte da lógica de controlo real da UEE (por exemplo, redução do binário de propulsão disponível da UEE devido a limitações no SRAEE do veículo).
+
 Todos os cabos, blindagens, suportes, etc., devem estar em conformidade com as condições especificadas pelo(s) fabricante(s) dos diferentes componentes da UEE.
 
 A temperatura de todos os elementos do sistema de máquina elétrica deve situar-se na gama permitida pelo fabricante do componente durante todo o tempo de execução de todos os ensaios realizados em conformidade com o presente anexo. No caso do IEPC e o IHPC tipo 1, tal inclui também todos os outros componentes como caixas de velocidades e eixos que façam parte do IEPC ou IHPC tipo 1.
@@ -126,6 +128,8 @@ São autorizados um acondicionamento do óleo e um sistema de filtragem externos
 
 O sistema de acondicionamento do óleo não deve ser instalado de forma a permitir a alteração dos níveis de óleo da UEE para aumentar a eficiência ou para gerar binários de propulsão de acordo com as boas práticas de engenharia.
 
+A UEE deve ser instalada no banco de ensaio com um ângulo de inclinação correspondente à instalação no veículo, de acordo com as especificações de homologação ±1°. Em alternativa, deve ser instalada a 0°±1° no banco de ensaio para cobrir todas as diferentes variantes de instalação no veículo.
+
 Os valores medidos do binário e da potência devem ter um sinal positivo para a UEE que aciona o dinamómetro e um sinal negativo para a UEE que trava o dinamómetro (ou seja, o dinamómetro a acionar a UEE).
 
 Os valores medidos da corrente devem ter um sinal positivo para a UEE que extrai energia elétrica da fonte de alimentação para o inversor (ou conversor CC/CC, se aplicável) e um sinal negativo para a UEE que fornece energia elétrica ao inversor (ou conversor CC/CC, se aplicável) e à fonte de alimentação.
@@ -154,9 +158,17 @@ Para um IEPC, todos os valores de binário e velocidade indicados devem referir-
 
 O ensaio mede as características do binário máximo e mínimo da UEE, a fim de verificar as limitações declaradas do sistema.
 
-Para um IEPC com caixa de velocidades múltiplas, o ensaio deve ser efetuado apenas para a velocidade com a relação de transmissão mais próxima de 1. Se as relações de transmissão de duas velocidades estiverem à mesma distância de uma relação de transmissão de 1, o ensaio deve ser efetuado apenas para a velocidade com a mais elevada das duas relações de transmissão.
+No caso de IEPC com caixa de velocidades múltiplas, o ensaio deve ser realizado em conformidade com as seguintes disposições:
 
-O fabricante do componente deve declarar os valores dos binários máximo e mínimo da UEE em função da velocidade de rotação da UEE entre 0 rpm e a velocidade máxima de funcionamento da UEE antes do ensaio. Esta declaração deve ser feita separadamente para cada um dos dois níveis de tensão Vmin,Test e Vmax,Test.
+a) O ensaio deve ser efetuado para a velocidade com a relação de transmissão mais próxima de 1;
+
+b) Se as relações de transmissão de duas velocidades estiverem à mesma distância de uma relação de transmissão de 1, o ensaio deve ser efetuado para a velocidade com a mais elevada dessas relações de transmissão;
+
+c) Além disso, o ensaio pode também ser realizado para todas as outras velocidades de marcha avante do IEPC, de modo a determinar um conjunto de dados específico para cada velocidade de marcha avante do IEPC.
+
+O ensaio dos limites de binário máximo e mínimo deve ser realizado para cada combinação de tensão e velocidade aplicável (ou seja, nível de tensão ou velocidade de marcha avante no caso de um IEPC com caixa de velocidades múltiplas) declarado em conformidade com o ponto 4.2.2.1, aplicando as disposições estabelecidas nos pontos 4.2.2.2, 4.2.2.3 e 4.2.2.4 separadamente a cada uma dessas variantes aplicáveis.
+
+O fabricante do componente deve declarar os valores dos binários máximo e mínimo da UEE em função da velocidade de rotação da UEE entre 0 rpm e a velocidade máxima de funcionamento da UEE antes do ensaio. [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Essa declaração deve ser feita separadamente para cada velocidade de marcha avante de um IEPC com caixa de velocidades múltiplas medida em conformidade com o ponto 4.2.2 e também para cada um dos dois níveis de tensão Vmin,Test e Vmax,Test.**◄**
 
 A UEE deve ser condicionada (isto é, sem operar o sistema) a uma temperatura ambiente de 25 ±10 °C durante, pelo menos, duas horas até ao início do ensaio. Se este ensaio for realizado diretamente após qualquer outro ensaio executado em conformidade com o presente anexo, o condicionamento durante, pelo menos, duas horas pode ser omitido ou reduzido, desde que a UEE permaneça dentro da câmara de ensaio cuja temperatura ambiente seja mantida a 25 ±10 °C.
 
@@ -266,7 +278,7 @@ O ensaio EPMC mede a potência elétrica de ou para o inversor (ou conversor CC/
 
 A UEE deve ser condicionada (isto é, sem operar o sistema) a uma temperatura ambiente de 25 ±10 °C durante, pelo menos, duas horas. Se este ensaio for realizado diretamente após qualquer outro ensaio executado em conformidade com o presente anexo, o condicionamento durante, pelo menos, duas horas pode ser omitido ou reduzido, desde que a UEE permaneça dentro da câmara de ensaio cuja temperatura ambiente seja mantida a 25 ±10 °C.
 
-Para IEPC com caixa de velocidades múltiplas, determinam-se os pontos de regulação para a velocidade de rotação em conformidade com o ponto 4.2.6.2.1 e para o binário em conformidade com o ponto 4.2.6.2.2 para cada relação de transmissão de marcha avante.
+Para IEPC com caixa de velocidades múltiplas, os pontos de regulação da velocidade de rotação e do binário que devem ser medidos durante o ensaio efetivo devem ser determinados para cada velocidade de marcha avante, em conformidade com os pontos 4.2.6.2.1, 4.2.6.2.2 e 4.2.6.2.3.
 
 Os pontos de regulação de um sistema autónomo de máquina elétrica ou de um IEPC sem possibilidade de mudança de velocidades devem ser definidos em conformidade com as seguintes disposições:
 
@@ -276,7 +288,7 @@ Os pontos de regulação de um sistema autónomo de máquina elétrica ou de um 
 
 (c) Podem ser definidos outros pontos de regulação da velocidade além dos previstos nas alíneas a) e b) *supra*.
 
-No caso de um IEPC com caixa de velocidades múltiplas, deve ser definido um conjunto de dados separado relativo aos pontos de regulação para a velocidade de rotação da UEE para cada relação de transmissão de marcha avante, com base nas seguintes disposições:
+No caso de um IEPC com caixa de velocidades múltiplas em que os limites de binário foram determinados apenas para uma única velocidade em conformidade com o ponto 4.2.2, alíneas a) e b), deve ser definido um conjunto de dados separado relativo aos pontos de regulação para a velocidade de rotação da UEE para cada velocidade de marcha avante, com base nas seguintes disposições:
 
 (d) Os pontos de regulação da velocidade em rotação para a velocidade engrenável com a relação de transmissão mais próxima de 1 (nos casos em que as relações de transmissão de duas velocidades têm a mesma distância em relação a uma relação de transmissão de 1, o ensaio deve ser realizado apenas para a velocidade com a mais elevada das duas relações de transmissão), determinados em conformidade com as alíneas a) a c), nk,gear_iCT1, devem ser utilizados como base para o passo seguinte na alínea e).
 
@@ -294,6 +306,14 @@ No caso de um IEPC com caixa de velocidades múltiplas, deve ser definido um con
 | igear_iCT1 | = | relação de transmissão da velocidade com a relação de transmissão mais próxima de 1 em conformidade com a alínea d) [-] |
 | --- | --- | --- |
 
+No caso de um IEPC com caixa de velocidades múltiplas em que os limites de binário foram determinados para cada velocidade de marcha avante em conformidade com o ponto 4.2.2, alínea c), deve ser definido um conjunto de dados separado relativo aos pontos de regulação para a velocidade de rotação da UEE para cada velocidade de marcha avante, com base nas seguintes disposições:
+
+f) Como pontos de regulação para a velocidade de rotação da UEE, utilizam-se os mesmos pontos de regulação utilizados para a medição efetuada nos termos do ponto 4.2.2.2 para o respetivo nível de tensão e a respetiva velocidade de marcha avante;
+
+g) Além dos pontos de regulação definidos na alínea f) do presente ponto, utiliza-se o ponto de regulação da velocidade para a verificação do binário máximo contínuo de 30 minutos, efetuada em conformidade com o ponto 4.2.4.2, para o respetivo nível de tensão. Esse ponto de regulação para a velocidade de rotação é convertido no respetivo ponto de regulação para uma velocidade de marcha avante específica através da equação definida na alínea e) do presente ponto.
+
+h) Podem ser definidos outros pontos de regulação da velocidade além dos previstos nas alíneas f) e g).
+
 Os pontos de regulação de um sistema autónomo de máquina elétrica ou de um IEPC sem possibilidade de mudança de velocidades devem ser definidos em conformidade com as seguintes disposições:
 
 (a) Devem ser estabelecidos, para a medição, pelo menos 10 pontos de regulação do binário da UEE, situados tanto no lado do binário positivo (ou seja, de condução) como do negativo (isto é, de travagem). Os pontos de regulação do binário mais baixo e mais alto são definidos com base nos limites mínimo e máximo do binário determinados em conformidade com o ponto 4.2.2.4 para o respetivo nível de tensão, em que o ponto de regulação do binário mais baixo é o binário mínimo global, Tmin_overall, e o ponto de regulação do binário mais elevado é o binário máximo global, Tmax_overall, determinado a partir destes valores.
@@ -306,7 +326,7 @@ Os pontos de regulação de um sistema autónomo de máquina elétrica ou de um 
 
 (e) As limitações de binário mínimo e máximo para um determinado ponto de regulação da velocidade de rotação devem ser determinadas com base nos dados gerados em conformidade com o ponto 4.2.2.4 para o respetivo nível de tensão, utilizando a interpolação linear.
 
-No caso de um IEPC com caixa de velocidades múltiplas, deve ser definido um conjunto de dados separado relativo aos pontos de regulação para o binário da UEE para cada velocidade, com base nas seguintes disposições:
+No caso de um IEPC com caixa de velocidades múltiplas em que os limites de binário foram determinados apenas para uma única velocidade em conformidade com o ponto 4.2.2, alínea a), deve ser definido um conjunto de dados separado relativo aos pontos de regulação para o binário da UEE para cada velocidade de marcha avante, com base nas seguintes disposições:
 
 (f) Os pontos de regulação do binário para a velocidade com a relação de transmissão mais próxima de 1 (nos casos em que as relações de transmissão de duas velocidades têm a mesma distância em relação a uma relação de transmissão de 1, o ensaio deve ser realizado apenas para a velocidade com a mais elevada das duas relações de transmissão), determinados em conformidade com as alíneas a) a e), Tj,gear_iCT1, devem ser utilizados como base para o passo seguinte nas alíneas g) a h).
 
@@ -325,6 +345,54 @@ No caso de um IEPC com caixa de velocidades múltiplas, deve ser definido um con
 | --- | --- | --- |
 
 (h) Não é necessário medir todos os pontos de regulação do binário Tj,gear que tenham um valor absoluto superior a 10 kNm durante o ensaio efetivo realizado em conformidade com o ponto 4.2.6.4.
+
+No caso de um IEPC com caixa de velocidades múltiplas em que os limites de binário foram determinados para cada velocidade de marcha avante em conformidade com o ponto 4.2.2, alínea c), deve ser definido um conjunto de dados separado relativo aos pontos de regulação para o binário da UEE para cada velocidade de marcha avante, com base nas seguintes disposições:
+
+i) Devem ser definidos pelo menos 10 pontos de regulação para o binário da UEE para a medição de cada velocidade de marcha avante, situados tanto do lado do binário positivo (ou seja, de condução) como do negativo (ou seja, de travagem), aplicando as disposições definidas nas alíneas a) a e) do presente ponto para a velocidade específica;
+
+j) Não é necessário medir todos os pontos de regulação do binário resultantes que tenham um valor absoluto superior a 10 kNm durante o ensaio efetivo para a velocidade específica realizado em conformidade com o ponto 4.2.6.4.
+
+Para cada ponto de regulação da velocidade de rotação definido em conformidade com o ponto 4.2.6.2.1, aplicam-se os seguintes requisitos:
+
+a) Se o número de pontos de regulação do binário originais definidos em conformidade com o ponto 4.2.6.2.2 situados no lado positivo (ou seja, de condução) com um valor de binário absoluto inferior ou igual a 10 kNm for 1, devem ser acrescentados dois pontos de regulação do binário adicionais em conformidade com as seguintes disposições:
+
+i) Se o ponto de regulação do binário original se situar acima de 6,66 kNm, devem ser definidos dois novos pontos de regulação do binário adicionais equidistantes entre o ponto de regulação do binário original e 0 kNm.
+
+ii) Se o ponto de regulação do binário original se situar abaixo de 6,66 kNm:
+
+— deve ser definido um novo ponto de regulação do binário adicional em 9,8 kNm.
+
+— se o ponto de regulação do binário original se situar abaixo de 3,33 kNm, deve ser definido um novo ponto de regulação do binário adicional equidistante entre o ponto de regulação do binário original e 9,8 kNm.
+
+— se o ponto de regulação do binário original se situar acima de 3,33 kNm ou neste valor, deve ser definido um novo ponto de regulação do binário adicional equidistante entre o ponto de regulação do binário original e 0 kNm.
+
+b) Se o número de pontos de regulação do binário originais definidos em conformidade com o ponto 4.2.6.2.2 situados no lado positivo (ou seja, de condução) com um valor de binário absoluto inferior ou igual a 10 kNm for 2, aplicam-se as seguintes disposições:
+
+i) Se não existir um ponto de regulação do binário original situado acima de 6,66 kNm, deve ser definido um novo ponto de regulação do binário adicional em 9,8 kNm.
+
+ii) Se existir um ponto de regulação do binário original situado acima de 6,66 kNm e também existir um ponto de regulação do binário original situado abaixo de 3,33 kNm, deve ser definido um novo ponto de regulação do binário adicional equidistante entre os pontos de regulação do binário originais positivos mais baixo e mais alto (ou seja, de condução).
+
+iii) Se existir um ponto de regulação do binário original situado acima de 6,66 kNm e também existir um ponto de regulação do binário original situado acima de 3,33 kNm ou neste valor, deve ser definido um novo ponto de regulação do binário adicional equidistante entre o ponto de regulação do binário positivo original mais baixo (ou seja, de condução) e 0 kNm.
+
+c) Se o número de pontos de regulação do binário originais definidos em conformidade com o ponto 4.2.6.2.2 situados no lado negativo (ou seja, de travagem) com um valor de binário absoluto inferior ou igual a 10 kNm for 1, devem ser acrescentados dois pontos de regulação do binário adicionais em conformidade com as seguintes disposições:
+
+i) Se o ponto de regulação do binário original se situar abaixo de 6,66 kNm, devem ser definidos dois novos pontos de regulação do binário adicionais equidistantes entre o ponto de regulação do binário original e 0 kNm.
+
+ii) Se o ponto de regulação do binário original se situar abaixo de 6,66 kNm:
+
+— deve ser definido um novo ponto de regulação do binário adicional em 9,8 kNm.
+
+— se o ponto de regulação do binário original se situar acima de 3,33 kNm, deve ser definido um novo ponto de regulação do binário adicional equidistante entre o ponto de regulação do binário original e 9,8 kNm.
+
+— se o ponto de regulação do binário original se situar abaixo de 3,33 kNm ou neste valor, deve ser definido um novo ponto de regulação do binário adicional equidistante entre o ponto de regulação do binário original e 0 kNm.
+
+d) Se o número de pontos de regulação do binário originais definidos em conformidade com o ponto 4.2.6.2.2 situados no lado negativo (ou seja, de travagem) com um valor de binário absoluto inferior ou igual a 10 kNm for 2, aplicam-se as seguintes disposições:
+
+i) Se não existir um ponto de regulação do binário original situado abaixo de 6,66 kNm, deve ser definido um novo ponto de regulação do binário adicional em 9,8 kNm.
+
+ii) Se existir um ponto de regulação do binário original situado abaixo de 6,66 kNm e também existir um ponto de regulação do binário original situado acima de 3,33 kNm, deve ser definido um novo ponto de regulação do binário adicional equidistante entre os pontos de regulação do binário originais negativos (ou seja, de travagem) mais alto e mais baixo.
+
+iii) Se existir um ponto de regulação do binário original situado abaixo de 6,66 kNm e também existir um ponto de regulação do binário original situado abaixo de 3,33 kNm ou neste valor, deve ser definido um novo ponto de regulação do binário adicional equidistante entre o ponto de regulação do binário original negativo (ou seja, de travagem) mais alto e 0 kNm.
 
 Nos pontos de funcionamento especificados em conformidade com o 4.2.6.2, mede-se a potência elétrica de ou para o inversor (ou conversor CC/CC, se aplicável) e a velocidade e o binário de saída da UEE.
 
@@ -382,7 +450,7 @@ Os restantes pontos de regulação para a relação de transmissão real medida 
 
 (m) O ensaio deve continuar no ponto de regulação da velocidade de rotação imediatamente superior, repetindo as etapas a) a m) da sequência de ensaio acima definida, até estarem concluídos todos os pontos de regulação da velocidade de rotação para a relação de transmissão real medida.
 
-Todos os pontos de funcionamento devem ser mantidos durante um tempo de funcionamento mínimo de 5 segundos. Durante este tempo de funcionamento, a velocidade de rotação da UEE deve ser mantida no ponto de regulação da velocidade de rotação com uma tolerância de ±1 % ou 20 rpm, consoante o que for maior. Além disso, durante este período de funcionamento, exceto no ponto de regulação do binário mais alto e mais baixo em cada ponto de regulação da velocidade de rotação, o binário deve ser mantido no ponto de regulação do binário com uma tolerância de ±1 % ou ±5 Nm, consoante o que for o valor maior do ponto de regulação do binário.
+Todos os pontos de funcionamento devem ser mantidos durante um tempo de funcionamento mínimo de 5 segundos. Durante este tempo de funcionamento, a velocidade de rotação da UEE deve ser mantida no ponto de regulação da velocidade de rotação com uma tolerância de ±1 % ou 20 rpm, consoante o que for maior. Além disso, durante esse tempo de funcionamento, exceto para os pontos de regulação do binário mais alto e mais baixo em cada ponto de regulação da velocidade de rotação, o binário médio deve ser mantido no ponto de regulação do binário com uma tolerância de ±1 % do valor do ponto de regulação do binário ou ±5 Nm (±2 % do valor do ponto de regulação do binário ou ±20 Nm no caso de a UEE ser um IEPC com uma caixa de velocidades e/ou um diferencial incluído), consoante o que for maior.
 
 A potência elétrica de ou para o inversor (ou conversor CC/CC, se aplicável), a velocidade de rotação e o binário de saída da UEE devem ser registados como valor médio dos últimos dois segundos do tempo de funcionamento.
 
@@ -390,7 +458,9 @@ Todas as etapas de pós-tratamento definidas nos pontos 4.3.2 a 4.3.6 devem ser 
 
 Os dados relativos aos limites de binário máximo e mínimo determinados em conformidade com o ponto 4.2.2.4 devem ser alargados por extrapolação linear (utilizando os dois pontos mais próximos) à velocidade de rotação zero e à velocidade máxima de funcionamento da UEE declarada pelo fabricante do componente, caso os dados de medição registados não abranjam estas gamas.
 
-Os dados relativos à curva de resistência, determinados em conformidade com o ponto 4.2.3, devem ser alterados em conformidade com as seguintes disposições:
+No caso de um IEPC com caixa de velocidades múltiplas em que os limites de binário foram determinados para cada velocidade de marcha avante em conformidade com o ponto 4.2.2, alínea c), a etapa de manipulação deve ser executada separadamente para cada velocidade de marcha avante.
+
+Os dados relativos à curva de resistência, determinados em conformidade com o ponto 4.2.3, devem ser alterados em conformidade com as seguintes disposições, tendo em conta que o binário resistente deve ter um sinal negativo em conformidade com os sinais convencionados estabelecidos no ponto 4.1.9:
 
 (1) Se a alimentação elétrica do inversor (ou conversor CC/CC, se aplicável) tiver sido desativada ou desligada, os respetivos valores de potência elétrica para o inversor (ou conversor CC/CC, se aplicável) devem ser regulados para 0.
 
@@ -404,23 +474,29 @@ Os dados relativos à curva de resistência, determinados em conformidade com o 
 
 (6) Os valores do binário resistente total da UEE no ponto de regulação da velocidade de rotação mais baixo, determinados a partir dos dados modificados em conformidade com o subponto 5 *supra*, devem ser copiados para uma nova entrada à velocidade de rotação de 0 rpm e acrescentados aos dados alterados nos termos do subponto 5 *supra*.
 
-Os dados relativos ao EPMC determinados de acordo com o disposto no ponto 4.2.6.4 são alargados em conformidade com as disposições seguintes para cada velocidade de marcha avante medida separadamente:
+Os dados relativos ao EPMC determinados de acordo com o disposto no ponto 4.2.6.4 são alargados em conformidade com as disposições seguintes para cada velocidade de marcha avante medida, e também para cada um dos dois níveis de tensão Vmin,Test e Vmax,Test, separadamente:
 
 (1) Os valores de todos os pares de dados para o binário de saída e a potência do inversor elétrico, determinados no ponto de regulação da velocidade de rotação mais baixo, devem ser copiados para uma nova entrada à velocidade de rotação zero.
 
 (2) Os valores de todos os pares de dados para o binário de saída e a potência do inversor elétrico, determinados no ponto de regulação mais elevado da velocidade de rotação, devem ser copiados para uma nova entrada no ponto de regulação mais elevado da velocidade de rotação vezes 1.05.
 
-(3) Se, num ponto de regulação da velocidade de rotação específico (incluindo os dados recentemente introduzidos nos termos dos subpontos 1 e 2), um ponto de regulação do binário determinado em conformidade com o disposto no ponto 4.2.6.2.2, alíneas a) a g), tiver sido omitido para a medição real em conformidade com o ponto 4.2.6.2.2, alínea h), calcula-se um novo ponto de dados com base nas seguintes disposições:
+(3) Se, num ponto de regulação da velocidade de rotação específico, incluindo os dados recentemente introduzidos em conformidade com os subpontos 1 e 2 do presente ponto, um ponto de regulação do binário determinado em conformidade com o ponto 4.2.6.2.2, alíneas a) a g) e i), tiver sido omitido para a medição real em conformidade com o ponto 4.2.6.2.2, alínea h) ou j), calcula-se um novo ponto de dados que represente o ponto omitido com base nas seguintes disposições:
 
-(a) Velocidade de rotação: utiliza-se o valor do ponto de regulação omitido para a velocidade de rotação
+a) Velocidade de rotação: utiliza-se o valor do ponto de regulação omitido para a velocidade de rotação;
 
-(b) Binário: utiliza-se o valor do ponto de regulação omitido para o binário
+b) Binário: utiliza-se o valor do ponto de regulação omitido para o binário;
 
-(c) Potência do inversor: calcula-se um novo valor por extrapolação linear em que deve ser aplicado o declive da curva de regressão linear determinada com base nos três pontos de binário efetivamente medidos e localizados mais próximos do valor do binário da alínea b) *supra* para o ponto de regulação da velocidade de rotação correspondente.
+c) Potência do inversor: calcula-se um novo valor por extrapolação linear de acordo com as disposições subsequentes do presente subponto. Os parâmetros da curva de regressão linear segundo o método dos mínimos quadrados (ou seja, declive e ordenada na origem) de um ponto omitido específico devem ser determinados com base nos três pontos efetivamente medidos (ou seja, pares de dados para o binário e a potência do inversor) localizados mais próximo do valor do binário da alínea b) para o ponto de regulação da velocidade de rotação correspondente. O valor extrapolado da potência do inversor deve ser determinado tomando como ponto de partida a potência do inversor do ponto efetivamente medido localizado mais próximo do valor do binário da alínea b) e aplicando apenas o declive da curva específica de regressão linear segundo o método dos mínimos quadrados;
 
-(d) Para os valores do binário positivo, os valores extrapolados da potência do inversor que resultem em valores inferiores ao medido no ponto de binário efetivamente medido localizado mais próximo do valor do binário da alínea b) *supra* devem ser regulados para a potência do inversor efetivamente medida no ponto de binário localizado mais próximo do valor do binário da alínea b) *supra*.
+d) Para os valores de binário positivo, os valores extrapolados da potência do inversor de que resultem valores inferiores ao medido no ponto de binário efetivamente medido localizado mais próximo do valor do binário da alínea b) devem ser regulados para a potência do inversor efetivamente medida no ponto de binário localizado mais próximo do valor do binário da alínea b);
 
-(e) Para os valores do binário negativo, os valores extrapolados da potência do inversor que resultem em valores superiores ao medido no ponto de binário efetivamente medido localizado mais próximo do valor do binário da alínea b) *supra* devem ser regulados para a potência do inversor efetivamente medida no ponto de binário localizado mais próximo do valor do binário da alínea b) *supra*.
+e) Para os valores de binário negativo, os valores extrapolados da potência do inversor de que resultem valores superiores ao medido no ponto de binário efetivamente medido localizado mais próximo do valor do binário da alínea b) devem ser regulados para a potência do inversor efetivamente medida no ponto de binário localizado mais próximo do valor do binário da alínea b);
+
+f) Sem prejuízo do disposto nas alíneas d) e e), os valores extrapolados da potência do inversor que resultem numa eficiência do IEPC total (ou seja, determinada com base na potência elétrica do inversor e na potência mecânica no veio de saída do componente) superior à resultante das duas eficiências indicadas na subalínea i) ou na subalínea ii), consoante o caso, devem ser substituídos por um novo valor de potência do inversor que reflita exatamente a eficiência:
+
+i) a eficiência resultante para este ponto de funcionamento específico quando são aplicadas as disposições para a determinação dos valores normalizados em conformidade com o apêndice 9,
+
+ii) ou a eficiência do ponto de binário efetivamente medido localizado mais próximo do valor do binário da alínea b) menos 2 pontos percentuais (por exemplo, 90,5 %–2 % = 88,5 %).
 
 (4) Em cada ponto de regulação da velocidade de rotação (incluindo os dados recentemente introduzidos de acordo com os subpontos 1 a 3 *supra*), calcula-se um novo ponto de dados com base nos dados do ponto de regulação do binário mais elevado, em conformidade com as seguintes regras:
 

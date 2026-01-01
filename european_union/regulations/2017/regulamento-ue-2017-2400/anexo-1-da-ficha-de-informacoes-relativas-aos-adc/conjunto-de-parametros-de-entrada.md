@@ -7,10 +7,10 @@
 | CertificationNumber | P207 | token | [-] |  |
 | Date | P208 | dateTime | [-] | Data e hora de criação do valor da dispersão do componente |
 | AppVersion | P209 | token | [-] |  |
-| TransmissionType | P076 | string | [-] | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Valores admitidos [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0039): «SMT», «AMT», «APT-S», «APT-P», «APT-N», «IHPC Type 1»**◄** |
+| TransmissionType | P076 | string | [-] | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Valores admitidos [(^1^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0042): «SMT», «AMT», «APT-S», «APT-P», «APT-N», «IHPC Type 1»**◄** |
 | MainCertificationMethod | P254 | string | [-] | Valores admitidos: «Option 1», «Option 2», «Option 3», «Standard values» |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |  |  |  |
-| DifferentialIncluded | P353 | boolean | [-] |  |
+| DifferentialIncluded | P353 | boolean | [-] | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Este parâmetro de entrada só é exigido para os veículos com tração dianteira.**◄** |
 | AxlegearRatio | P150 | double, 3 | [-] | Facultativo, apenas exigido no caso de «DifferentialIncluded» ser verdadeiro. |
 | (^1^) O DCT deve ser declarado como tipo de transmissão AMT. |  |  |  |  |
 

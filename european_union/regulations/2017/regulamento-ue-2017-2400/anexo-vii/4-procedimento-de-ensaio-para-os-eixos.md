@@ -34,6 +34,22 @@ Além disso, pode ser aplicado o isolamento mecânico dos sensores de binário r
 
 Para as configurações das instalações de ensaio de tipo A, o fabricante deve fornecer uma análise das cargas parasitas. Com base nessa análise, a entidade homologadora deve tomar uma decisão sobre o máximo de influência das cargas parasitas. No entanto, o valor *ipara* não pode ser inferior a 10 %.
 
+E: Máquina elétrica (com transmissão opcional)
+
+T: Sensor do binário
+
+F: Ligações flexíveis/transmissão com eixo cardã de liga leve
+
+B: Apoio
+
+A: Eixo
+
+DADOS
+
+DADOS
+
+Exemplo da configuração de ensaio A
+
 Qualquer outra configuração da instalação de ensaio é denominada instalação de ensaio de tipo B. O máximo de influência das cargas parasitas *ipara* essas configurações deve ser regulado para 100 %.
 
 Podem ser usados valores inferiores para *ipara*, com o acordo da entidade homologadora.

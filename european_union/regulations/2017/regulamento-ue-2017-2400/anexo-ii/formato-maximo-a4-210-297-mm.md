@@ -1,6 +1,6 @@
 #### Formato máximo: A4 (210 × 297 mm)
 
-| Carimbo da administração — concessão [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0023) — extensão [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0023) — recusa [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0023) — retirada [(^1^)](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0023) | Comunicação relativa a: |
+| Carimbo da administração — concessão [(^1^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0023) — extensão [(^1^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0023) — recusa [(^1^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0023) — retirada [(^1^)](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0023) | Comunicação relativa a: |
 | --- | --- |
 | (^1^) Suprimir o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada) |  |
 
@@ -12,7 +12,7 @@ Razão da prorrogação: …
 
 0.1 Nome e endereço do fabricante do veículo:
 
-0.2 Instalações de produção e/ou fábricas de montagem em que foram instituídos os processos referidos no anexo II, ponto 1, do Regulamento (UE) 2017/2400 ([^11^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0024)) da Comissão, com vista à utilização da ferramenta de simulação
+0.2 Instalações de produção e/ou fábricas de montagem em que foram instituídos os processos referidos no anexo II, ponto 1, do Regulamento (UE) 2017/2400 ([^11^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0024)) da Comissão, com vista à utilização da ferramenta de simulação
 
 0.3 Caso de aplicação abrangido:
 

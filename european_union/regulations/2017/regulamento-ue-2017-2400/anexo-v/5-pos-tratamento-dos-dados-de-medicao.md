@@ -138,6 +138,9 @@ em que:
 | GPL/Ignição Comandada | GPL — Combustível B | 46.0 |
 | [▼M1](http://publications.europa.eu/resource/celex/32019R0318) |  |  |
 | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Gás natural/Ignição comandada ou Gás natural/Ignição por compressão**◄** | G25 ou GR | 45.1 |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |  |
+| Hidrogénio/Ignição comandada ou Hidrogénio/Ignição por compressão | Hidrogénio | 120,0 |
+| Gasóleo/Ignição por compressão | B100 | 37,2 |
 | [▼B](http://publications.europa.eu/resource/celex/32017R2400) |  |  |
 
 Nos casos em que seja utilizado o combustível de referência de tipo B7 (Gasóleo/Ignição por Compressão) em conformidade com o ponto 3.2 durante o ensaio, a correção de normalização em conformidade com o ponto 5.3.3.1 não deve ser efetuada e o valor corrigido, SFCWHSC,corr, deve ser fixado de acordo com o valor não corrigido SFCWHSC.

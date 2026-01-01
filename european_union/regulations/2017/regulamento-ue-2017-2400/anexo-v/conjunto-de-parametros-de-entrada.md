@@ -34,7 +34,8 @@
 | BFColdHot | P159 | double, 4 | [-] |  |
 | CFRegPer | P192 | double, 4 | [-] |  |
 | CFNCV | P260 | double, 4 | [-] |  |
-| FuelType | P193 | string | [-] | Valores admitidos: «Diesel CI», «Ethanol CI», «Petrol PI», «Ethanol PI», «LPG PI», «NG PI», «NG CI» |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |  |  |  |
+| FuelType | P193 | string | [-] | Valores admitidos: «Diesel CI», «Ethanol CI», «Petrol PI», «Ethanol PI», «LPG PI», «NG PI», «NG CI», «H2 CI», «H2 PI», «Diesel B100 CI»; |
 
 | Parameter name | Parameter ID | Type | Unit | Descrição/referência |
 | --- | --- | --- | --- | --- |

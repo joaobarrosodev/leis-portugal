@@ -56,7 +56,7 @@ A tecnologia do sistema elétrico deve ser fornecida em conformidade com o quadr
 
 | Grupo do sistema elétrico | Parâmetro | Parâmetro (ID) | Dados de entrada na ferramenta de simulação | Explicações |
 | --- | --- | --- | --- | --- |
-| Alternador | Tecnologia do alternador | P294 | Convencional / inteligente / nenhum alternador | «Inteligente» deve ser declarado para os sistemas que satisfaçam as definições constantes do ponto 2, subponto 48; «Nenhum alternador» é aplicável aos VHE que não tenham um alternador no sistema auxiliar elétrico. No caso de VEE, não é necessária nenhuma entrada. |
+| Alternador | Tecnologia do alternador | P294 | Convencional / inteligente / nenhum alternador | «Inteligente» deve ser declarado para os sistemas que satisfaçam as definições constantes do ponto 2, subponto 48; «Nenhum alternador» é aplicável aos VHE que não tenham um alternador no sistema auxiliar elétrico. [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Para VEE ou FCHV, não é necessário introduzir dados**◄** |
 | Alternador inteligente – Corrente nominal máxima | P295 | Valor em [A] | Corrente nominal máxima à velocidade nominal, de acordo com a rotulagem ou ficha técnica do fabricante, ou medição de acordo com a norma ISO 8854:2012 Entrada por alternador inteligente |  |
 | Alternador inteligente – tensão nominal | P296 | Valor em [V] | Valores admitidos: «12», «24», «48» Entrada por alternador inteligente |  |
 | Baterias para sistemas de alternadores inteligentes | Tecnologia | P297 | Bateria de chumbo-ácido — convencional / Bateria de chumbo-ácido — AGM/ Bateria de chumbo-ácido — gel / Bateria de iões de lítio — alta potência / Bateria de iões de lítio — alta energia | Entrada separada por bateria carregada por sistema de alternador inteligente Se uma tecnologia de bateria não constar na lista, deve ser fornecida como entrada a tecnologia «Bateria de chumbo-ácido — convencional». |
@@ -103,20 +103,20 @@ As tecnologias economizadoras de combustível devem ser fornecidas em conformida
 
 | N.º da combinação | Acionamento do compressor (P310) | Embraiagem do compressor(P311) | Sistema de regeneração inteligente (P312) | Sistema de compressão inteligente (P313) |
 | --- | --- | --- | --- | --- |
-| 1 | Mecânico | Não | Não | Não |
-| 2 | Mecânico | Não | Sim | Não |
-| 3 | Mecânico | Não | Não | Sim |
-| 4 | Mecânico | Não | Sim | Sim |
-| 5 | Mecânico | Viscosa | Não | Não |
-| 6 | Mecânico | Viscosa | Sim | Não |
-| 7 | Mecânico | Viscosa | Não | Sim |
-| 8 | Mecânico | Viscosa | Sim | Sim |
-| 9 | Mecânico | Mecânica | Não | Não |
-| 10 | Mecânico | Mecânica | Sim | Não |
-| 11 | Mecânico | Mecânica | Não | Sim |
-| 12 | Mecânico | Mecânica | Sim | Sim |
-| 13 | Elétrico | Não | Não | Não |
-| 14 | Elétrico | Não | Sim | Não |
+| 1 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Nenhuma**◄** | Não | Não |
+| 2 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Nenhuma**◄** | Sim | Não |
+| 3 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Nenhuma**◄** | Não | Sim |
+| 4 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Nenhuma**◄** | Sim | Sim |
+| 5 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Viscosa**◄** | Não | Não |
+| 6 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Viscosa**◄** | Sim | Não |
+| 7 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Viscosa**◄** | Não | Sim |
+| 8 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Viscosa**◄** | Sim | Sim |
+| 9 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Mecânica**◄** | Não | Não |
+| 10 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Mecânica**◄** | Sim | Não |
+| 11 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Mecânica**◄** | Não | Sim |
+| 12 | Mecânico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Mecânica**◄** | Sim | Sim |
+| 13 | Elétrico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Nenhuma**◄** | Não | Não |
+| 14 | Elétrico | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Nenhuma**◄** | Sim | Não |
 
 Para os autocarros pesados, as informações sobre outras características do sistema pneumático devem ser fornecidas em conformidade com o quadro 11.
 
@@ -157,19 +157,19 @@ Os parâmetros do sistema de AVAC devem ser declarados em conformidade com o qua
 
 | Parâmetro | ID do parâmetro | Dados de entrada na ferramenta de simulação | Explicações |
 | --- | --- | --- | --- |
-| Tipo de bomba de calor para arrefecimento do compartimento do condutor | P318 | Nenhum / Não aplicável / R-744 / Não R-744 de 2 fases / Não R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | «Não aplicável» deve ser declarado para as configurações 6 e 10 do sistema AVAC devido à alimentação a partir da bomba de calor de passageiros |
-| Tipo de bomba de calor para aquecimento do compartimento do condutor | P319 | Nenhum / Não aplicável / R-744 / Não R-744 de 2 fases / Não R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | «Não aplicável» deve ser declarado para as configurações 6 e 10 do sistema AVAC devido à alimentação a partir da bomba de calor de passageiros |
-| Tipo de bomba de calor para arrefecimento do compartimento de passageiros | P320 | Nenhum / R-744 / Não R-744 de 2 fases / non R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | No caso de bombas de calor múltiplas com diferentes tecnologias para arrefecer o compartimento dos passageiros, deve ser declarada a tecnologia dominante (p. ex., de acordo com a potência disponível ou a utilização preferida em funcionamento). |
-| Tipo de bomba de calor para aquecimento do compartimento de passageiros | P321 | Nenhum / R-744 / Não R-744 de 2 fases / non R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | No caso de bombas de calor múltiplas com diferentes tecnologias para aquecer o compartimento dos passageiros, deve ser declarada a tecnologia dominante (p. ex., de acordo com a potência disponível ou a utilização preferida em funcionamento). |
+| Tipo de bomba de calor para arrefecimento do compartimento do condutor | P318 | Nenhum / Não aplicável / R-744 / Não R-744 de 2 fases / Não R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | «Não aplicável» deve ser declarado para as configurações 6 e 10 do sistema AVAC devido à alimentação a partir da bomba de calor de passageiros [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Para os VEE e os VH-CE, apenas são permitidas entradas dos tipos de bombas de calor contínuas (ou seja, elétricas) (isto é, «R-744» ou «não R-744 contínua»). **◄** |
+| Tipo de bomba de calor para aquecimento do compartimento do condutor | P319 | Nenhum / Não aplicável / R-744 / Não R-744 de 2 fases / Não R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | «Não aplicável» deve ser declarado para as configurações 6 e 10 do sistema AVAC devido à alimentação a partir da bomba de calor de passageiros [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Para os VEE e os VH-CE, apenas são permitidas entradas dos tipos de bombas de calor contínuas (ou seja, elétricas) (isto é, «R-744» ou «não R-744 contínua»). **◄** |
+| Tipo de bomba de calor para arrefecimento do compartimento de passageiros | P320 | Nenhum / R-744 / Não R-744 de 2 fases / non R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | No caso de bombas de calor múltiplas com diferentes tecnologias para arrefecer o compartimento dos passageiros, deve ser declarada a tecnologia dominante (p. ex., de acordo com a potência disponível ou a utilização preferida em funcionamento). [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Para os VEE e os VH-CE, apenas são permitidas entradas dos tipos de bombas de calor contínuas (ou seja, elétricas) (isto é, «R-744» ou «não R-744 contínua»). **◄** |
+| Tipo de bomba de calor para aquecimento do compartimento de passageiros | P321 | Nenhum / R-744 / Não R-744 de 2 fases / non R-744 de 3 fases / Não R-744 de 4 fases / Não R-744 contínua | No caso de bombas de calor múltiplas com diferentes tecnologias para aquecer o compartimento dos passageiros, deve ser declarada a tecnologia dominante (p. ex., de acordo com a potência disponível ou a utilização preferida em funcionamento). [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Para os VEE e os VH-CE, apenas são permitidas entradas dos tipos de bombas de calor contínuas (ou seja, elétricas) (isto é, «R-744» ou «não R-744 contínua»). **◄** |
 | Potência do aquecedor auxiliar | P322 | Valor em [W] | Potência nominal especificada para o dispositivo; Introduzir «0» se não estiver instalado nenhum aquecedor auxiliar. |
 | Vidros duplos | P323 | verdadeiro/falso |  |
 | Termóstato ajustável do fluido de arrefecimento | P324 | verdadeiro/falso |  |
 | Aquecedor auxiliar ajustável | P325 | verdadeiro/falso |  |
 | Permutador de calor de gases residuais do motor | P326 | verdadeiro/falso |  |
 | Condutas de distribuição de ar separadas | P327 | verdadeiro/falso |  |
-| Aquecedor elétrico de água | P328 | verdadeiro/falso | Introduzir dados apenas para VHE e VEE |
-| Aquecedor elétrico do ar | P329 | verdadeiro/falso | Introduzir dados apenas para VHE e VEE |
-| Outra tecnologia de aquecimento | P330 | verdadeiro/falso | Introduzir dados apenas para VHE e VEE |
+| Aquecedor elétrico de água | P328 | verdadeiro/falso | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Introduzir dados apenas para VHE, FCHV e VEE**◄** |
+| Aquecedor elétrico do ar | P329 | verdadeiro/falso | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Introduzir dados apenas para VHE, FCHV e VEE**◄** |
+| Outra tecnologia de aquecimento | P330 | verdadeiro/falso | [**►M4**](http://publications.europa.eu/resource/celex/32025R0258) Introduzir dados apenas para VHE, FCHV e VEE**◄** |
 
 Para os camiões pesados com tomada de força (PTO) e/ou mecanismo de acionamento PTO instalado na transmissão, o consumo de energia deve ser tido em conta utilizando valores genéricos determinados. Estes representam as perdas de energia no modo de funcionamento habitual quando o consumidor ligado a uma tomada de força, por exemplo, uma bomba hidráulica, é desligado/desengatado. Os consumos de energia relacionados com a aplicação no consumidor engatado são adicionados pela ferramenta de simulação e não são descritos a seguir.
 
@@ -189,4 +189,4 @@ Para os camiões pesados com tomada de força (PTO) e/ou mecanismo de acionament
 | Veio de transmissão e/ou mais de 2 rodas dentadas engatadas | Embraiagem multidisco com bomba própria para a embraiagem da tomada de força | 3 100 |
 | Tomada de força que inclui 1 ou mais engrenagens adicionais, sem embraiagem | — | 1 500 |
 
-No caso de várias tomadas de força ( PTO) instaladas na transmissão, apenas deve ser declarado o componente com as perdas mais elevadas de acordo com o quadro 12, para a combinação dos critérios «PTOShaftsGearWheels» e «PTOShaftsOtherElements». Para camiões médios e autocarros pesados, não está prevista qualquer declaração de PTO da transmissão.
+No caso de várias tomadas de força (PTO) instaladas na transmissão, apenas deve ser declarado o componente com as perdas mais elevadas de acordo com o quadro 15, para a combinação dos critérios «PTOShaftsGearWheels» e «PTOShaftsOtherElements». Para camiões médios e autocarros pesados, não está prevista qualquer declaração de PTO da transmissão.

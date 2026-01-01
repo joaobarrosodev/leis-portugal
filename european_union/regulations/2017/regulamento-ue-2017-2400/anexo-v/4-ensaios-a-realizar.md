@@ -1,8 +1,10 @@
-### 4. Ensaios a realizar
+#### 4. Ensaios a realizar
 
 O número mínimo de motores que são submetidos a ensaio para cada família de motores CO2, nCOP,min, deve ser determinado dividindo nCOP,base por nCOP,fam, ambos os valores estabelecidos em conformidade com o ponto 2. O resultado de nCOP,min deve ser arredondado para o número inteiro mais próximo. Se o valor resultante de nCOP,min for inferior a 4, é fixado em 4, e caso seja superior a 19, é fixado em 19.
 
 Para cada família de motores CO2 determinada em conformidade com o ponto 3 do presente apêndice, deve ser ensaiado um número mínimo de motores nCOP,min, a fim de tomar uma decisão de aprovação, em conformidade com o ponto 9 do presente apêndice.
+
+Se um motor da família de motores CO2, selecionado em conformidade com o ponto 3, estiver instalado num veículo equipado com um dispositivo a bordo para a monitorização e registo do consumo de combustível e/ou de energia e da quilometragem dos veículos a motor, em conformidade com os requisitos referidos no artigo 5.º-C, alínea b), do Regulamento (CE) n.º 595/2009, o motor de ensaio deve estar equipado com este dispositivo de bordo.
 
 O número de ensaios a realizar numa mesma família de motores CO2 deve ser fixado aleatoriamente para os diferentes motores dessa família CO2 e acordado entre o fabricante e a entidade homologadora.
 

@@ -76,7 +76,7 @@
 
 ### DISPOSIÇÕES FINAIS
 
-[Artigo 24.º — Disposições transitórias](artigo-0024.md)
+[Artigo 24.º — Aplicação dos requisitos](artigo-0024.md)
 
 [Artigo 25.º — Alteração à Diretiva 2007/46/CE](artigo-0025.md)
 
@@ -128,7 +128,7 @@
 
 [5. Eixos hidráulicos e mecânicos](anexo-iii/5-eixos-hidraulicos-e-mecanicos.md)
 
-[6. Limites do binário do motor dependentes da velocidade e desativação de velocidades](anexo-iii/6-limites-do-binario-do-motor-dependentes-da-velocidade-e-de.md)
+[6. Limites do binário dependentes da velocidade e desativação de velocidades](anexo-iii/6-limites-do-binario-dependentes-da-velocidade-e-desativacao.md)
 
 [7. Velocidade de ralenti específica do veículo](anexo-iii/7-velocidade-de-ralenti-especifica-do-veiculo.md)
 
@@ -136,9 +136,11 @@
 
 [9. Volume de carga](anexo-iii/9-volume-de-carga.md)
 
-[10. VHE e VEE](anexo-iii/10-vhe-e-vee.md)
+[10. VHE, FCHV e VEE](anexo-iii/10-vhe-fchv-e-vee.md)
 
 [11. Transferência dos resultados da ferramenta de simulação para outros veículos](anexo-iii/11-transferencia-dos-resultados-da-ferramenta-de-simulacao-p.md)
+
+[12. Capacidade utilizável do sistema de armazenamento de combustível com hidrogénio](anexo-iii/12-capacidade-utilizavel-do-sistema-de-armazenamento-de-comb.md)
 
 ## Apêndice 1
 
@@ -384,7 +386,7 @@
 
 #### Figura 1
 
-#### Capacidade de binário genérica
+[Capacidade de binário genérica](anexo-1-da-ficha-de-informacoes-relativas-aos-adc/capacidade-de-binario-generica.md)
 
 #### Figura 2
 
@@ -468,6 +470,26 @@
 
 [Conjunto de parâmetros de entrada](anexo-vii/conjunto-de-parametros-de-entrada.md)
 
+## ANEXO VII-A
+
+### Procedimento de certificação para o ensaio das extremidades das rodas
+
+[1. Introdução e definições](anexo-vii-a/1-introducao-e-definicoes.md)
+
+[2. Requisitos gerais](anexo-vii-a/2-requisitos-gerais.md)
+
+[3. Procedimento de ensaio para as extremidades das rodas](anexo-vii-a/3-procedimento-de-ensaio-para-as-extremidades-das-rodas.md)
+
+[4. Conformidade das propriedades certificadas relativas às emissões de CO2 e ao combustível](anexo-vii-a/4-conformidade-das-propriedades-certificadas-relativas-as-em.md)
+
+[5. Ensaios de conformidade da produção](anexo-vii-a/5-ensaios-de-conformidade-da-producao.md)
+
+[6. Perda de binário de atrito normalizada](anexo-vii-a/6-perda-de-binario-de-atrito-normalizada.md)
+
+[Apêndice 1](anexo-vii-a/apendice-1.md)
+
+[Apêndice 2](anexo-vii-a/apendice-2.md)
+
 ## ANEXO VIII
 
 ### VERIFICAÇÃO DOS DADOS SOBRE A RESISTÊNCIA AERODINÂMICA
@@ -541,6 +563,20 @@
 [Definições](anexo-viii/definicoes.md)
 
 [Conjunto de parâmetros de entrada](anexo-viii/conjunto-de-parametros-de-entrada.md)
+
+## Apêndice 10
+
+[Aprovação do método CFD](anexo-viii/aprovacao-do-metodo-cfd.md)
+
+## Apêndice 11
+
+[MODELO DE LICENÇA DE APLICAÇÃO DE UM MÉTODO CFD PARA A DETERMINAÇÃO DA RESISTÊNCIA AERODINÂMICA](anexo-viii/modelo-de-licenca-de-aplicacao-de-um-metodo-cfd-para-a-deter.md)
+
+[LICENÇA DE APLICAÇÃO DE UM MÉTODO CFD PARA A DETERMINAÇÃO DA RESISTÊNCIA AERODINÂMICA](anexo-viii/licenca-de-aplicacao-de-um-metodo-cfd-para-a-determinacao-da.md)
+
+[SECÇÃO I](anexo-viii/seccao-i.md)
+
+[SECÇÃO II](anexo-viii/seccao-ii.md)
 
 ## ANEXO IX
 
@@ -640,6 +676,8 @@
 
 [6. Ensaio de sistemas de condensadores ou subsistemas representativos de condensadores](anexo-x-b/6-ensaio-de-sistemas-de-condensadores-ou-subsistemas-represe.md)
 
+[7. Ensaio de FCS](anexo-x-b/7-ensaio-de-fcs.md)
+
 ## Apêndice 1
 
 ### MODELO DE CERTIFICADO DE COMPONENTE, UNIDADE TÉCNICA OU SISTEMA
@@ -694,7 +732,15 @@
 
 [LISTA DE ANEXOS](anexo-x-b/lista-de-anexos-4.md)
 
-[Apêndice 7](anexo-x-b/apendice-7.md)
+## Apêndice 7
+
+[Ficha de informações para FCS](anexo-x-b/ficha-de-informacoes-para-fcs.md)
+
+### PARTE 1
+
+[CARACTERÍSTICAS ESSENCIAIS DO FCS (PRECURSOR) E DOS TIPOS DE FCS DENTRO DE UMA FAMÍLIA DE FCS](anexo-x-b/caracteristicas-essenciais-do-fcs-precursor-e-dos-tipos-de-f.md)
+
+[LISTA DE ANEXOS](anexo-x-b/lista-de-anexos-5.md)
 
 ## Apêndice 8
 
@@ -708,7 +754,9 @@
 
 [Valores normalizados para SRAEE](anexo-x-b/valores-normalizados-para-sraee.md)
 
-[Apêndice 11](anexo-x-b/apendice-11.md)
+## Apêndice 11
+
+[Valores normalizados para FCS](anexo-x-b/valores-normalizados-para-fcs.md)
 
 ## Apêndice 12
 
@@ -722,11 +770,15 @@
 
 [4. Sistemas de condensador](anexo-x-b/4-sistemas-de-condensador.md)
 
+[5. Sistemas de pilha de combustível](anexo-x-b/5-sistemas-de-pilha-de-combustivel.md)
+
 ## Apêndice 13
 
 ### Conceito de família
 
 [1. Sistemas de máquina elétrica e IEPC](anexo-x-b/1-sistemas-de-maquina-eletrica-e-iepc.md)
+
+[2. Sistemas de pilha de combustível](anexo-x-b/2-sistemas-de-pilha-de-combustivel.md)
 
 ## Apêndice 14
 
@@ -752,62 +804,66 @@
 
 [Conjunto de parâmetros de entrada para o sistema de condensador](anexo-x-b/conjunto-de-parametros-de-entrada-para-o-sistema-de-condensa.md)
 
+[Conjunto de parâmetros de entrada para o sistema de pilha de combustível](anexo-x-b/conjunto-de-parametros-de-entrada-para-o-sistema-de-pilha-de.md)
+
 ## ANEXO XI
 
 [ALTERAÇÕES À DIRETIVA 2007/46/CE](anexo-xi/alteracoes-a-diretiva-2007-46-ce.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à homologação e à fiscalização do mercado dos veículos a motor e seus reboques, e dos sistemas, componentes e unidades técnicas destinados a esses veículos, que altera os Regulamentos (CE) n.º 715/2007 e (CE) n.º 595/2009 e revoga a Diretiva 2007/46/CE (JO L 151 de 14.6.2018, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0001)) Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à homologação e à fiscalização do mercado dos veículos a motor e seus reboques, e dos sistemas, componentes e unidades técnicas destinados a esses veículos, que altera os Regulamentos (CE) n.º 715/2007 e (CE) n.º 595/2009 e revoga a Diretiva 2007/46/CE (JO L 151 de 14.6.2018, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2017/2400 da Comissão, de 12 de dezembro de 2017, que dá execução ao Regulamento (CE) n.º 595/2009 do Parlamento Europeu e do Conselho no que respeita à determinação das emissões de CO2 e do consumo de combustível dos veículos pesados e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho e o Regulamento (UE) n.º 582/2011 da Comissão (JO L 349 de 29.12.2017, p. 1).»;
+> ([^2^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0002)) Regulamento (UE) 2017/2400 da Comissão, de 12 de dezembro de 2017, que dá execução ao Regulamento (CE) n.º 595/2009 do Parlamento Europeu e do Conselho no que respeita à determinação das emissões de CO2 e do consumo de combustível dos veículos pesados e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho e o Regulamento (UE) n.º 582/2011 da Comissão (JO L 349 de 29.12.2017, p. 1).»;
 
-> ([^3^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento n.º 107 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação de veículos das categorias M2 ou M3 no que respeita às suas características gerais de construção (JO L 52 de 23.2.2018, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0009)) Regulamento n.º 107 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação de veículos das categorias M2 ou M3 no que respeita às suas características gerais de construção (JO L 52 de 23.2.2018, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento de Execução (UE) 2020/683 da Comissão, de 15 de abril de 2020, que executa o Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho no que diz respeito aos requisitos administrativos para a homologação e a fiscalização do mercado dos veículos a motor e seus reboques e dos sistemas, componentes e unidades técnicas destinados a esses veículos (JO L 163 de 26.5.2020, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0010)) Regulamento de Execução (UE) 2020/683 da Comissão, de 15 de abril de 2020, que executa o Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho no que diz respeito aos requisitos administrativos para a homologação e a fiscalização do mercado dos veículos a motor e seus reboques e dos sistemas, componentes e unidades técnicas destinados a esses veículos (JO L 163 de 26.5.2020, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Informações e dados de entrada, tal como definidos no anexo III para os veículos primários.
+> ([^5^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0017)) Informações e dados de entrada, tal como definidos no anexo III para os veículos primários.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Os resultados das emissões de CO2 e do consumo de combustível não precisam de ser apresentados através do FIV, uma vez que estas informações podem ser calculadas a partir dos resultados relativos ao consumo de energia e ao tipo de combustível conhecido.
+> ([^6^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0018)) Os resultados das emissões de CO2 e do consumo de combustível não precisam de ser apresentados através do FIV, uma vez que estas informações podem ser calculadas a partir dos resultados relativos ao consumo de energia e ao tipo de combustível conhecido.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0019)) O conteúdo do FIV é especificado em pormenor no anexo IV, parte III.
+> ([^7^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0019)) O conteúdo do FIV é especificado em pormenor no anexo IV, parte III.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0020)) Informações e dados de entrada, tal como definidos no anexo III para veículos completos e completados.
+> ([^8^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0020)) Informações e dados de entrada, tal como definidos no anexo III para veículos completos e completados.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0021)) «i» representa o número de fases de fabrico envolvidas no processo até à data.
+> ([^9^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0021)) «i» representa o número de fases de fabrico envolvidas no processo até à data.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Ver anexo IV, parte III, ponto 1.1.
+> ([^10^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0022)) Ver anexo IV, parte III, ponto 1.1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0024)) JO L 349 de 29.12.2017, p. 1
+> ([^11^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0024)) JO L 349 de 29.12.2017, p. 1
 
-> ([^12^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0031)) Regulamento n.º 49 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes no que diz respeito às medidas a tomar contra a emissão de gases e de partículas poluentes provenientes dos motores de ignição por compressão e de ignição comandada utilizados em veículos (JO L 171 de 24.6.2013, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0034)) Regulamento n.º 49 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes no que diz respeito às medidas a tomar contra a emissão de gases e de partículas poluentes provenientes dos motores de ignição por compressão e de ignição comandada utilizados em veículos (JO L 171 de 24.6.2013, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0035)) Para motores com duplo combustível, indicar valores para cada tipo de combustível e cada modo de funcionamento separadamente.
+> ([^13^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0038)) Para motores com duplo combustível, indicar valores para cada tipo de combustível e cada modo de funcionamento separadamente.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0036)) Especificar a tolerância; devem ter uma aproximação de ± 3 % em relação aos valores declarados pelo fabricante.**◄**
+> ([^14^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0039)) Especificar a tolerância; devem ter uma aproximação de ± 3 % em relação aos valores declarados pelo fabricante.**◄**
 
-> ([^15^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0037)) Regulamento n.º 85 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de motores de combustão interna ou de unidades de tração elétricas destinadas à propulsão dos veículos a motor das categorias «M» e «N» no que diz respeito à medição da potência útil e da potência máxima de 30 minutos de unidades de tração elétricas (JO L 323 de 7.11.2014, p. 52)
+> ([^15^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0040)) Regulamento n.º 85 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de motores de combustão interna ou de unidades de tração elétricas destinadas à propulsão dos veículos a motor das categorias «M» e «N» no que diz respeito à medição da potência útil e da potência máxima de 30 minutos de unidades de tração elétricas (JO L 323 de 7.11.2014, p. 52)
 
-> ([^16^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0038)) Riscar o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada)
+> ([^16^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0041)) Riscar o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada)
 
-> ([^17^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0041)) Regulamento n.º 54 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação dos pneus para veículos comerciais e seus reboques (JO L 183 de 11.7.2008, p. 41).
+> ([^17^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0044)) Regulamento n.º 54 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação dos pneus para veículos comerciais e seus reboques (JO L 183 de 11.7.2008, p. 41).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0047)) Regulamento n.º 107 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação de veículos das categorias M2 ou M3 no que respeita às suas características gerais de construção (JO L 52 de 23.2.2018, p. 1).
+> ([^*1^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0051)) Regulamento n.º 107 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação de veículos das categorias M2 ou M3 no que respeita às suas características gerais de construção (JO L 52 de 23.2.2018, p. 1).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0048)) Regulamento n.º 48 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que diz respeito à instalação de dispositivos de iluminação e sinalização luminosa (JO L 14 de 16.1.2019, p. 42).
+> ([^*2^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0052)) Regulamento n.º 48 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que diz respeito à instalação de dispositivos de iluminação e sinalização luminosa (JO L 14 de 16.1.2019, p. 42).
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0049)) Regulamento n.º 122 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes respeitantes à homologação dos veículos das categorias M, N e O no que diz respeito aos seus sistemas de aquecimento (JO L 19 de 24.1.2020, p. 42).
+> ([^*3^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0053)) Regulamento n.º 122 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes respeitantes à homologação dos veículos das categorias M, N e O no que diz respeito aos seus sistemas de aquecimento (JO L 19 de 24.1.2020, p. 42).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0050)) Regulamento n.º 54 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação dos pneus para veículos comerciais e seus reboques (JO L 183 de 11.7.2008, p. 41).
+> ([^18^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0054)) Regulamento n.º 54 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação dos pneus para veículos comerciais e seus reboques (JO L 183 de 11.7.2008, p. 41).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0051)) Regulamento n.º 117 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de pneus no que diz respeito ao ruído de rolamento e à aderência em pavimento molhado e/ou à resistência ao rolamento [2016/1350] (JO L 218 de 12.8.2016, p. 1).
+> ([^19^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0055)) Regulamento n.º 117 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de pneus no que diz respeito ao ruído de rolamento e à aderência em pavimento molhado e/ou à resistência ao rolamento [2016/1350] (JO L 218 de 12.8.2016, p. 1).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0052)) Regulamento (UE) 2020/740 do Parlamento Europeu e do Conselho, de 25 de maio de 2020, relativo à rotulagem dos pneus no que respeita à eficiência energética e a outros parâmetros, que altera o Regulamento (UE) 2017/1369 e revoga o Regulamento (CE) n.º 1222/2009 (JO L 177 de 5.6.2020, p. 1).;
+> ([^20^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0056)) Regulamento (UE) 2020/740 do Parlamento Europeu e do Conselho, de 25 de maio de 2020, relativo à rotulagem dos pneus no que respeita à eficiência energética e a outros parâmetros, que altera o Regulamento (UE) 2017/1369 e revoga o Regulamento (CE) n.º 1222/2009 (JO L 177 de 5.6.2020, p. 1).;
 
-> ([^21^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0053)) Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 200 de 31.7.2009, p. 1).
+> ([^21^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0057)) Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 200 de 31.7.2009, p. 1).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0054)) Regulamento (UE) 2019/2144 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo aos requisitos de homologação de veículos a motor e seus reboques e dos sistemas, componentes e unidades técnicas destinados a esses veículos, no que se refere à sua segurança geral e à proteção dos ocupantes dos veículos e dos utentes da estrada vulneráveis, que altera o Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho (JO L 325 de 16.12.2019, p. 1).
+> ([^22^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0058)) Regulamento (UE) 2019/2144 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo aos requisitos de homologação de veículos a motor e seus reboques e dos sistemas, componentes e unidades técnicas destinados a esses veículos, no que se refere à sua segurança geral e à proteção dos ocupantes dos veículos e dos utentes da estrada vulneráveis, que altera o Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho (JO L 325 de 16.12.2019, p. 1).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0056)) Regulamento n.º 30 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação dos pneus para veículos a motor e seus reboques (JO L 201 de 30.7.2008, p. 70).
+> ([^23^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0060)) Regulamento n.º 30 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes relativas à homologação dos pneus para veículos a motor e seus reboques (JO L 201 de 30.7.2008, p. 70).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#src.E0068)) Determinada em conformidade com os pontos 4.3.5 e 4.3.6 do presente anexo.
+> ([^24^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0070)) Para autocarros pesados, apenas o fabricante do veículo primário
+
+> ([^25^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#src.E0087)) Determinada em conformidade com os pontos 4.3.5 e 4.3.6 do presente anexo.

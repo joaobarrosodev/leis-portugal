@@ -67,3 +67,7 @@ Para além dos parâmetros constantes dos pontos 1.1 a 1.10, o fabricante pode i
 1.9.1. Todos os motores da mesma família de motores CO2 devem ter um número mínimo de 54 pontos de mapeamento do mapa de consumo de combustível do motor situados abaixo da respetiva curva do motor de plena carga, como determinado em conformidade com o ponto 4.3.1.
 
 1.10. Variation in GERWHTC 1.10.1. **Para motores com duplo combustível, a diferença entre a GERWHTC mais alta e a mais baixa** (ou seja, a GERWHTC mais alta menos a GERWHTC mais baixa) na mesma família de motores CO2 não pode ser superior a 10 %. (i.e. the highest GERWHTC minus the lowest GERWHTC) within the same CO2-family shall not exceed 10 %.
+
+1.11. Disposições especiais para motores Diesel ensaiados com um tipo de combustível de referência B100
+
+1.11.1. Todos os motores da mesma família de CO2 devem poder funcionar com B100 puro e exatamente com a mesma gama de misturas de biogasóleo, tal como indicado no ponto 3.2.2.2.1 da ficha de informações elaborada em conformidade com o apêndice 2.

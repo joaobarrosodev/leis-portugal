@@ -1,4 +1,4 @@
-### 2. Definições
+#### 2. Definições
 
 Para efeitos do presente anexo, entende-se por:
 
@@ -35,3 +35,5 @@ Para efeitos do presente anexo, entende-se por:
 (16) «Secção de medição», uma parte designada da pista de ensaio que é importante para o registo dos dados e para a sua avaliação.
 
 (17) «Altura do teto», a distância na vertical Z desde o ponto de referência da cabina até ao ponto mais alto da cabina sem teto de abrir.
+
+(18) «CFD», simulação computacional da dinâmica dos fluidos.

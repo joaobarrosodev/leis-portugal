@@ -22,9 +22,11 @@ h) dispositivos auxiliares;
 
 i) pneus;
 
-j) Componentes do grupo motopropulsor elétrico.
+j) Componentes do grupo motopropulsor elétrico;
 
-2. As propriedades relacionadas com as emissões de CO2 e o consumo de combustível dos componentes, unidades técnicas e sistemas referidos no n.º 1, alíneas b) a g), i) e j), do presente artigo devem basear-se nos valores determinados para cada componente, unidade técnica, sistema ou, se aplicável, respetiva família, em conformidade com o artigo 14.º e certificados em conformidade com o disposto no artigo 17.º («valores certificados»), ou, na ausência dos valores certificados, em valores normalizados, determinados em conformidade com o artigo 13.º.
+k) As extremidades das rodas.
+
+2. As propriedades relacionadas com as emissões de CO2 e o consumo de combustível dos componentes, unidades técnicas e sistemas referidos no n.º 1, alíneas b) a g), i), j) e k), do presente artigo devem basear-se nos valores determinados para cada componente, unidade técnica, sistema ou, se aplicável, respetiva família, em conformidade com o artigo 14.º e certificados em conformidade com o disposto no artigo 17.º («valores certificados»), ou, na ausência dos valores certificados, em valores normalizados, determinados em conformidade com o artigo 13.º.
 
 3. As propriedades relacionadas com as emissões de CO2 e o consumo de combustível dos motores devem basear-se nos valores determinados para cada família de motores em conformidade com o artigo 14.º e certificados em conformidade com o artigo 17.º.
 

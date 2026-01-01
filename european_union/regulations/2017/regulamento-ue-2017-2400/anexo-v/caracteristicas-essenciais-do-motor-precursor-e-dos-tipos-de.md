@@ -30,8 +30,8 @@
 | 3.2.1.11. | Manufacturer references of the documentation package required by paragraphs 3.1, 3.2 and 3.3 of UN Regulation No. 49 enabling the Type Approval Authority to evaluate the emission control strategies and the systems on-board the engine to ensure the correct operation of NOx control measures |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32017R2400) |  |  |  |  |  |  |  |  |
 | 3.2.2. | Combustível |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32019R0318) |  |  |  |  |  |  |  |  |
-| 3.2.2.2. | Veículos pesados a diesel/gasolina/GPL/GN/etanol (ED95)/etanol (E85) (^1^) |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |  |  |  |  |  |  |  |
+| 3.2.2.2. | Veículos pesados a Diesel/gasolina/GPL/GN/etanol (ED95)/etanol (E85)/ hidrogénio (T) /hidrogénio (TD) /hidrogénio (U) /hidrogénio (UD) /Diesel B100 (^1^)(^11^) |  |  |  |  |  |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |  |  |  |  |  |  |  |
 | 3.2.2.2.1. | Fuels compatible with use by the engine declared by the manufacturer in accordance with paragraph 4.6.2 of UN Regulation No. 49 (as applicable) |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32017R2400) |  |  |  |  |  |  |  |  |
@@ -215,8 +215,9 @@
 | [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |  |  |  |  |  |  |  |
 | 3.2.12.2.7. | If applicable, manufacturer’s reference to the documentation for installing the dual-fuel engine in a vehicle |  |  |  |  |  |  |  |
 | 3.2.17. | Specific information related to gas fuelled engines and dual-fuel engines for heavy-duty vehicles (in the case of systems laid out in a different manner, supply equivalent information) |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |  |  |  |  |  |  |  |
+| 3.2.17.1. | Combustível: GPL /GN-H/GN-L /GN-HL/ hidrogénio (T) /hidrogénio (TD) /hidrogénio (U) /hidrogénio (UD) (^1^)(^11^) |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32017R2400) |  |  |  |  |  |  |  |  |
-| 3.2.17.1. | Combustível: GPL/GN-H/GN-L/GN-HL (^1^) |  |  |  |  |  |  |  |
 | 3.2.17.2. | Regulador(es) de pressão ou vaporizador(es)/regulador(es) de pressão (^1^) |  |  |  |  |  |  |  |
 | 3.2.17.2.1. | Marca(s) |  |  |  |  |  |  |  |
 | 3.2.17.2.2. | Tipo(s) |  |  |  |  |  |  |  |
@@ -279,8 +280,11 @@
 | [▼B](http://publications.europa.eu/resource/celex/32017R2400) |  |  |  |  |  |  |  |  |
 | 3.5.5.1. | Consumo específico de combustível durante os ensaios WHSC «SFCWHSC», em conformidade com o ponto 5.3.3 g/kWh [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) (^9^)**◄** |  |  |  |  |  |  |  |
 | 3.5.5.2. | Consumo específico de combustível durante o WHSC «SFCWHSC», em conformidade com o ponto 5.3.3.1:... g/kWh [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) (^9^)**◄** |  |  |  |  |  |  |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |  |  |  |  |  |  |  |
-| 3.5.5.2.1. | No caso de motores com duplo combustível: emissões específicas de CO2 durante o WHSC em conformidade com o ponto 6.1 do apêndice 4 g/kWh (^9^) |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |  |  |  |  |  |  |  |
+| 3.5.5.2.1. | Para os motores com duplo combustível alimentados gás natural ou GPL: emissões específicas de CO2 durante o WHSC em conformidade com o ponto 6.1 do apêndice 4 — g/kWh |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |  |  |  |  |  |  |  |
+| 3.5.5.2.2. | Para os motores com duplo combustível alimentados a hidrogénio: consumo específico de energia durante o WHSC em conformidade com o ponto 6.2 do apêndice 4 — MJ/kWh |  |  |  |  |  |  |  |
+| 3.5.5.2.3. | Para os motores com duplo combustível alimentados a hidrogénio: consumo específico de gasóleo durante o WHSC, SFCWHSC,corr, determinado em conformidade com o ponto 6 do apêndice 4 — MJ/kWh |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32017R2400) |  |  |  |  |  |  |  |  |
 | 3.5.5.3. | Fator de correção da parte urbana do WHTC (a partir dos dados de saída da ferramenta de pré-tratamento do motor) [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) (^9^)**◄** |  |  |  |  |  |  |  |
 | 3.5.5.4. | Fator de correção da parte rural do WHTC (a partir dos dados de saída da ferramenta de pré-tratamento do motor) [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) (^9^)**◄** |  |  |  |  |  |  |  |

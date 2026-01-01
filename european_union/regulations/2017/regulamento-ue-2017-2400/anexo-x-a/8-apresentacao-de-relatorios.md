@@ -4,7 +4,7 @@ O relatório de ensaio deve ser estabelecido pelo fabricante do veículo para ca
 
 8.1. Generalidades
 
-8.1.1. Nome e endereço do fabricante do veículo
+8.1.1. Nome e endereço do fabricante do veículo ([^24^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0070))
 
 8.1.2. Endereço(s) da(s) instalação(ões) de montagem
 
@@ -26,7 +26,7 @@ O relatório de ensaio deve ser estabelecido pelo fabricante do veículo para ca
 
 8.2.2.1. Se o ensaio tiver sido efetuado na sequência de um primeiro ensaio que tenha terminado em incumprimento das tolerâncias referidas no ponto 7.3, o número de identificação (NIV) do veículo testado em primeiro lugar
 
-8.2.3. Categoria do veículo (N2, N3)
+8.2.3. Categoria do veículo (N2, N3, M3)
 
 8.2.4. Configuração dos eixos
 
@@ -231,6 +231,34 @@ O relatório de ensaio deve ser estabelecido pelo fabricante do veículo para ca
 8.13.14.6. Número de partículas (#/kWh)
 
 8.13.14.7. Trabalho positivo do motor (kWh)
+
+8.13.14.8. CO2 (g/kWh)
+
+8.13.15. Valores do OBFCM no ensaio de verificação (se aplicável)
+
+8.13.15.1. Leitura de quilometragem do OBFCM no início do ensaio de medição do consumo de combustível a partir do sinal referido no ponto 5.12 (km)
+
+8.13.15.2. Leitura de quilometragem do OBFCM no final do ensaio de medição do consumo de combustível a partir do sinal referido no ponto 5.12 (km)
+
+8.13.15.3. Massa total de combustível consumido do OBFCM a partir do sinal do ciclo de vida referido no ponto 5.13 no início da medição do consumo de combustível (kg)
+
+8.13.15.4. Massa total de combustível consumido do OBFCM a partir do sinal do ciclo de vida referido no ponto 5.13 no final da medição do consumo de combustível (kg)
+
+8.13.15.5. Volume total de combustível consumido do OBFCM a partir do sinal do ciclo de vida referido no ponto 5.13 no início da medição do consumo de combustível (l)
+
+8.13.15.6. Volume total de combustível consumido do OBFCM a partir do sinal do ciclo de vida referido no ponto 5.13 no final da medição do consumo de combustível (l)
+
+8.13.15.7. Valores acumulados do caudal mássico do combustível do motor do OBFCM a partir do sinal instantâneo referido no ponto 5.13 (kg)
+
+8.13.15.8. Valores acumulados do caudal volúmico do combustível do motor do OBFCM a partir do sinal instantâneo referido no ponto 5.13 (l)
+
+8.13.15.9. Massa total média do OBFCM a partir do sinal referido no ponto 5.14 (kg)
+
+8.13.15.10. Leitura do conta-quilómetros no final do ensaio de medição do consumo de combustível (km)
+
+8.13.15.11. Valor da massa total de combustível consumido no ensaio de verificação medido (kg)
+
+8.13.15.12. Valor do volume total de combustível consumido no ensaio de verificação medido (l)
 
 8.14. Informação sobre o *software* e o utilizador
 

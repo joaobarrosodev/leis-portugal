@@ -86,6 +86,8 @@ O valor determinado em conformidade com o ponto 6.1.8 correspondente ao respetiv
 
 Os dados de entrada devem ser o tipo do combustível de ensaio selecionado em conformidade com o ponto 3.2.
 
+No caso de um motor a gasóleo ensaiado com um tipo de combustível de referência B100 em conformidade com o ponto 3.2, é indicado «Diesel B100 CI» nos dados de entrada da ferramenta de pré-tratamento do motor.
+
 O tipo de combustível de ensaio correspondente ao respetivo tipo de combustível utilizado como entrada na coluna «massflow fuel 1» em conformidade com o ponto 6.1.4 é o dado de entrada no separador «Fuel 1» da GUI.
 
 O tipo de combustível de ensaio correspondente ao respetivo tipo de combustível utilizado como entrada na coluna «massflow fuel 2» em conformidade com o ponto 6.1.4.1 é o dado de entrada no separador «Fuel 2» da GUI.

@@ -10,11 +10,13 @@ Essas medidas devem incluir também o seguinte:
 
 — os procedimentos estabelecidos no ponto 5 e 6 do anexo VII, no que respeita aos eixos;
 
-— os procedimentos estabelecidos no apêndice 6 do anexo VIII, no que se refere à resistência aerodinâmica da carroçaria ou do reboque;
+— os procedimentos estabelecidos no apêndice 6 do anexo VIII, no que respeita à resistência aerodinâmica.
 
 — os procedimentos estabelecidos no ponto 4 do anexo X, no que respeita aos pneus;
 
-— os procedimentos estabelecidos no anexo X-B, apêndice 12, pontos 1 a 4, no que respeita aos componentes do grupo motopropulsor elétrico
+— os procedimentos estabelecidos no anexo X-B, apêndice 12, pontos 1 a 4, no que respeita aos componentes do grupo motopropulsor elétrico;
+
+— os procedimentos estabelecidos no ponto 5 do anexo VII-A, no que respeita às extremidades das rodas.
 
 Caso as propriedades relacionadas com as emissões de CO2 e o consumo de combustível de um membro da família de um componente, da família de uma unidade técnica ou da família de um sistema tenham sido certificadas em conformidade com o disposto no artigo 15.º, n.º 5, o valor de referência para a verificação das propriedades relacionadas com as emissões de CO2 e do consumo de combustível deve ser o valor certificado para esse membro da família.
 

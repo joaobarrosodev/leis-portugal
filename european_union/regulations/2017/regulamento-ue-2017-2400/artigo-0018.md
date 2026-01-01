@@ -12,7 +12,9 @@ A pedido do fabricante e mediante acordo da entidade homologadora, um componente
 
 — Apêndice 5 do anexo VIII no que diz respeito ao conceito de família para efeitos da determinação da resistência aerodinâmica;
 
-— Anexo X-B, apêndice 13, no que diz respeito ao conceito de família de sistemas de máquinas elétricas ou componentes de grupos motopropulsores elétricos integrados, tendo em conta os requisitos do artigo 15.º, n.º 2.
+— Anexo X-B, apêndice 13, no que diz respeito ao conceito de família de sistemas de máquinas elétricas ou componentes de grupos motopropulsores elétricos integrados, tendo em conta os requisitos do artigo 15.º, n.º 2;
+
+— Anexo VII-A no que diz respeito ao conceito de família de extremidades de rodas.
 
 Nestes casos, a entidade homologadora deve emitir um certificado revisto, ao qual atribui um número de extensão.
 

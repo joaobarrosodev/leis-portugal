@@ -22,7 +22,9 @@ O pedido de certificação deve assumir a forma de uma ficha de informações el
 
 — Apêndice 2 do anexo X, no que respeita aos pneus;
 
-— Anexo X-B, apêndices 2 a 6, no que respeita aos componentes do grupo motopropulsor elétrico.
+— Anexo X-B, apêndices 2 a 6, no que respeita aos componentes do grupo motopropulsor elétrico;
+
+— Apêndice 2 do anexo VII-A no que diz respeito às extremidades das rodas.
 
 3. O pedido de certificação deve ser acompanhado de uma explicação sobre os elementos de conceção do componente, da unidade técnica e do sistema em causa ou, se aplicável, respetivas famílias, que tenham um efeito não negligenciável sobre as propriedades relacionadas com as emissões de CO2 e o consumo de combustível dos componentes, unidades técnicas ou sistemas em causa.
 

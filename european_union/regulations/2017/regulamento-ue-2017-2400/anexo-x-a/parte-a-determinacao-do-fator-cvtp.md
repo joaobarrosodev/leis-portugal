@@ -95,41 +95,43 @@ Para determinar o fator CVTPdescrito no ponto 7.2.2, aplicam-se os seguintes pro
 | C3 | = | 810 mm |
 | --- | --- | --- |
 
+| C4 | = | para autocarros pesados, o fator indicado no quadro 6, para as outras categorias de veículos é igual a 1 |
+| --- | --- | --- |
+
+| Grupo de acionamento da ventoinha | Controlo da ventoinha | C4 |
+| --- | --- | --- |
+| Montado na cambota | Embraiagem viscosa com controlo eletrónico | 1,05 |
+| Embraiagem viscosa com controlo bimetálico | 1,05 |  |
+| Engate de embraiagem descontínua, 2 fases (0 % / fase 1 / fase 2) | 1,05 |  |
+| Engate de embraiagem descontínua, 3 fases (0 % / fase 1 / fase 2 / fase 3) | 1,05 |  |
+| Embraiagem ligada/desligada | 1,05 |  |
+| Movido por correia ou por transmissão | Embraiagem viscosa com controlo eletrónico | 1,11 |
+| Embraiagem viscosa com controlo bimetálico | 1,11 |  |
+| Engate de embraiagem descontínua, 2 fases (0 % / fase 1 / fase 2) | 1,11 |  |
+| Engate de embraiagem descontínua, 3 fases (0 % / fase 1 / fase 2 / fase 3) | 1,11 |  |
+| Embraiagem ligada/desligada | 1,11 |  |
+| Hidráulico | Bomba de deslocamento variável | 1,75 |
+| Bomba de deslocamento constante | 2,25 |  |
+
 | Pfan | = | consumo de energia da ventoinha de arrefecimento do motor [kW] |
 | --- | --- | --- |
-
 | t | = | nó temporal [s] |
-| --- | --- | --- |
-
 | Pel | = | potência elétrica nos terminais da(s) ventoinha(s) de arrefecimento do motor, medida em conformidade com o ponto 5.6.1. |
-| --- | --- | --- |
 
-— Interpolação a partir do mapa de combustível do motor utilizando a velocidade medida do motor e o binário do motor resultante do cálculo retrospetivo, incluindo inércia de rotação do motor calculada a partir da velocidade medida do motor
+— interpolação a partir do mapa de combustível do motor utilizando a velocidade medida do motor e o binário do motor resultante do cálculo retrospetivo, incluindo inércia de rotação do motor calculada a partir da velocidade medida do motor,
 
-— A solicitação de binário do motor, tal como acima determinada, limita-se às capacidades certificadas de plena carga do motor. Para esses intervalos, a potência de roda na simulação retrospetiva é reduzida em conformidade. No cálculo do BSFCsim, tal como apresentado abaixo, toma-se em consideração este perfil simulado de potência de roda (Pwheel,sim(t)).
+— a solicitação de binário do motor, tal como acima determinada, limita-se às capacidades certificadas de plena carga do motor. Para esses intervalos, a potência de roda na simulação retrospetiva é reduzida em conformidade. No cálculo do BSFCsim, tal como apresentado abaixo, toma-se em consideração este perfil simulado de potência de roda (Pwheel,sim(t)),
 
-— É aplicado um fator de correção WHTC correspondente à atribuição de circulação em zonas urbana, rural e em autoestrada com base nas definições dadas no ponto 2, subpontos 8 a 10, e na velocidade medida do veículo.
+— aplicação de um fator de correção WHTC correspondente à atribuição de circulação em zonas urbana, rural e em autoestrada com base nas definições dadas no ponto 2, subpontos 8 a 10, e na velocidade medida do veículo.
 
 | BSFCsim | = | consumo de combustível específico da travagem determinado pela ferramenta de simulação para o ensaio de verificação [g/kWh] |
 | --- | --- | --- |
-
 | t | = | nó temporal [s] |
-| --- | --- | --- |
-
 | FCsim | = | consumo instantâneo de combustível dos motores [g/s] |
-| --- | --- | --- |
-
 | Δt | = | duração do incremento de tempo = 0,5 [s] |
-| --- | --- | --- |
-
-| FCESS,corr | = | correção do consumo de combustível no que diz respeito ao consumo de energia dos dispositivos auxiliares resultante da função «para/arranca» do motor (ESS, *engine stop start*), tal como aplicada no modo de declaração da ferramenta de simulação [g] |
-| --- | --- | --- |
-
+| FCESS,corr | = | correção do consumo de combustível no que diz respeito ao consumo de energia dos dispositivos auxiliares resultante da função «para/arranca» do motor (ESS — *engine stop start*), tal como aplicada no modo de declaração da ferramenta de simulação [g] |
 | Wwheel,pos,sim | = | trabalho positivo das rodas determinado pela ferramenta de simulação para o ensaio de verificação [kWh] |
-| --- | --- | --- |
 
 | fs | = | frequência de simulação = 2 [Hz] |
 | --- | --- | --- |
-
 | Pwheel,sim | = | potência da roda simulada para o ensaio de verificação [kW] |
-| --- | --- | --- |

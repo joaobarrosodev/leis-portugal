@@ -24,3 +24,7 @@
 1.9. Valor declarado da resistência aerodinâmica *Cd · Adeclared* [m^2^]
 
 1.10. Número da versão da ferramenta de pré-tratamento da resistência aerodinâmica.
+
+1.1. Número da licença do método CFD
+
+1.2. Diferença incremental ΔCd·Acr (0) CFD conforme obtida por CFD

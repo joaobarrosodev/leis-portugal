@@ -52,4 +52,10 @@ Razão da extensão:
 
 *Anexos:*
 
-Dossiê de homologação. Relatório de ensaio.
+— Relatórios dos ensaios a velocidade constante.
+
+— Para os tipos de resistência aerodinâmica gerados utilizando um método CFD:
+
+— imagens do veículo centradas nas áreas que são diferentes em relação ao veículo ensaiado a velocidade constante,
+
+— dados brutos da curva de evolução de CD·Acr (0) CFD em relação à iteração (para os métodos em estado estacionário) ou em relação ao tempo (para os métodos transitórios), em formato *.csv.

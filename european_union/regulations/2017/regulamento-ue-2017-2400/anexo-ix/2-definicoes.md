@@ -72,7 +72,7 @@ Para efeitos do presente anexo, entende-se por (o tipo de sistema auxiliar corre
 
 (32) «Embraiagem descontínua (desligada + 3 fases)», um dispositivo mecânico cujo acionamento gradual é possível apenas em três etapas distintas e desligado (variável não contínua) (ventoinha de arrefecimento do motor);
 
-(33) «Relação entre compressor e motor», a relação de transmissão para a frente entre a velocidade do motor e a velocidade do compressor de ar sem deslizamento (i = nin/nout) (sistema pneumático);
+(33) «Relação entre compressor e motor», a relação de transmissão para a frente do compressor de ar em relação à velocidade do motor sem deslizamento (sistema pneumático);
 
 (34) «Controlo mecânico da suspensão pneumática», um sistema de suspensão pneumática em que as válvulas de controlo da suspensão funcionam mecanicamente sem eletrónica nem *software* (sistema pneumático);
 
@@ -90,9 +90,9 @@ Para efeitos do presente anexo, entende-se por (o tipo de sistema auxiliar corre
 
 (41) «Sistema de compressão inteligente», um sistema pneumático em que o débito de ar é controlado eletronicamente com débito de ar privilegiado durante as condições de sobrerrotação (sistema pneumático);
 
-(42) «Luzes interiores», as luzes instaladas no interior do compartimento dos passageiros para cumprir os requisitos do anexo 3, ponto 7.8 (iluminação artificial do interior), do Regulamento n.º 107 ([^*1^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0047)) da ONU (sistema elétrico);
+(42) «Luzes interiores», as luzes instaladas no interior do compartimento dos passageiros para cumprir os requisitos do anexo 3, ponto 7.8 (iluminação artificial do interior), do Regulamento n.º 107 ([^*1^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0051)) da ONU (sistema elétrico);
 
-(43) «Luzes de circulação diurna», a «luz de circulação diurna», na aceção do ponto 2.7.25 do Regulamento n.º 48 ([^*2^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0048)) da ONU (sistema elétrico);
+(43) «Luzes de circulação diurna», a «luz de circulação diurna», na aceção do ponto 2.7.25 do Regulamento n.º 48 ([^*2^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0052)) da ONU (sistema elétrico);
 
 (44) «Luzes de posição», a «Luz de presença lateral», na aceção do ponto 2.7.24 do Regulamento n.º 48 da ONU (sistema elétrico);
 
@@ -126,13 +126,13 @@ Para efeitos do presente anexo, entende-se por (o tipo de sistema auxiliar corre
 
 (59) «Bomba de calor contínua», uma bomba de calor cujo acionamento gradual é variável de forma contínua ou em que o compressor de ar condicionado é acionado por um motor elétrico com velocidade variável de forma contínua (sistema AVAC);
 
-(60) «Potência do aquecedor auxiliar», a potência indicada no dístico definido no anexo 7, ponto 4, do Regulamento n.º 122 ([^*3^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0049)) da ONU (sistema AVAC);
+(60) «Potência do aquecedor auxiliar», a potência indicada no dístico definido no anexo 7, ponto 4, do Regulamento n.º 122 ([^*3^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0053)) da ONU (sistema AVAC);
 
 (61) «Vidros duplos», janelas do compartimento de passageiros constituídas por duas vidraças separadas por um espaço cheio de gás ou em vácuo. No caso de vários tipos de janelas no compartimento de passageiros, deve selecionar-se o tipo predominante de janela em termos de área de superfície. Para a avaliação do tipo predominante de janela, o para-brisas, a janela traseira, a(s) janela(s) lateral (ou laterais) do condutor, as janelas nas portas, as janelas acima e à frente do eixo dianteiro (ver exemplos na figura 1), bem como as janelas basculáveis, não devem ser consideradas (sistema AVAC);
 
 (62) «Bomba de calor», um sistema que utiliza um refrigerante num processo circular para transferir energia térmica do ambiente para o compartimento de passageiros e/ou do condutor e/ou transfere energia térmica no sentido oposto (funcionalidade de arrefecimento e/ou aquecimento) com um coeficiente de desempenho superior a 1 (sistema AVAC);
 
-(63) «Bomba de calor R-744», uma bomba de calor que utiliza o refrigerante R-744 como fluido de trabalho (sistema AVAC);
+(63) «Bomba de calor R-744», uma bomba de calor contínua (ou seja, elétrica) que utiliza o refrigerante R-744 como fluido de trabalho (sistema AVAC);
 
 (64) «Bomba de calor não-R-744», uma bomba de calor que um outro fluido de trabalho diferente do refrigerante R-744. No que concerne ao acionamento gradual possível (2 fases, 3 fases, 4 fases, contínuo), aplicam-se as definições 56 a 59 (sistema AVAC);
 

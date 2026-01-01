@@ -29,6 +29,8 @@ As medições devem ser efetuadas a 200 rpm e 400 rpm (no veio de entrada do com
 
 (3) A perda de binário do sistema do componente de tração com uma única relação de velocidade deve ser determinada através do cálculo das diferenças entre os dois conjuntos de dados de ensaio
 
+6.1.3. Caso C: Correia (ou tecnologia semelhante) utilizada para a ligação de um sistema de máquina elétrica ao grupo motopropulsor principal do veículo (tal como definido na descrição dos dados de entrada do ADC facultativos constante do anexo III, quadro 8, do presente regulamento). Neste caso, os dados de entrada exigidos em conformidade com o quadro 7 do apêndice 12 devem ser determinados em conformidade com as disposições definidas no apêndice 11, em que o valor de fT deve ser 0,08 e o binário máximo disponível do sistema de máquina elétrica deve ser utilizado para Tmax,in.
+
 6.2.1. As perdas de binário para velocidades inferiores à velocidade mínima acima definida e, adicionalmente, no ponto de velocidade de entrada de 0 rpm, devem ser reguladas para um valor igual à perda de binário à velocidade mínima.
 
 6.2.2. Quando a velocidade de entrada testada mais elevada do componente do sistema de tração com uma única relação de velocidade for o último ponto de velocidade abaixo da velocidade máxima admissível para o componente do sistema de tração com uma única relação de velocidade, deve aplicar-se uma extrapolação da perda de binário até à velocidade máxima, através de regressão linear, com base nos dois últimos pontos de velocidade medidos.

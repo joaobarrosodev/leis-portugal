@@ -38,15 +38,15 @@ No caso de um componente do grupo motopropulsor elétrico ser homologado em conf
 
 1.4. A marca de certificação deve também incluir, junto ao retângulo, o «número de certificação de base», conforme especificado na secção 4 do número de homologação previsto no anexo IV do Regulamento (UE) 2020/683, precedido do número de ordem de dois algarismos atribuído à mais recente alteração técnica deste regulamento e por uma letra indicando a parte para a qual o certificado foi concedido:
 
-M Sistema de máquina elétrica
-
-I Componente do grupo motopropulsor elétrico integrado (IEPC)
-
-H Componente do grupo motopropulsor de VHE integrado (IHPC) de tipo 1
-
-B Sistema de bateria
-
-A Sistema de condensador
+| M | Sistema de máquina elétrica |
+| --- | --- |
+| I | Componente do grupo motopropulsor elétrico integrado (IEPC) |
+| H | Componente do grupo motopropulsor de VHE integrado (IHPC) de tipo 1 |
+| B | Sistema de bateria |
+| [▼M4](http://publications.europa.eu/resource/celex/32025R0258) |  |
+| F | Sistema de pilha de combustível (FCS) |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |
+| A | Sistema de condensador |
 
 1.4.1. Exemplo e dimensões da marca de certificação
 

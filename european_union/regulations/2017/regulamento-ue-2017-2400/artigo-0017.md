@@ -16,7 +16,9 @@ No caso referido no n.º 1, a entidade homologadora deve emitir um certificado s
 
 — Apêndice 1 do anexo X, no que respeita aos pneus;
 
-— Anexo X-B, apêndice 1, no que respeita aos componentes do grupo motopropulsor elétrico.
+— Anexo X-B, apêndice 1, no que respeita aos componentes do grupo motopropulsor elétrico;
+
+— Apêndice 1 do anexo VII-A no que diz respeito às extremidades das rodas.
 
 3.
 

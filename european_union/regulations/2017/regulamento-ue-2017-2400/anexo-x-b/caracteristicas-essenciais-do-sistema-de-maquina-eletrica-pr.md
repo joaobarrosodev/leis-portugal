@@ -79,7 +79,7 @@
 
 5. Valores documentados dos ensaios dos componentes
 
-5.1. Valores de eficiência para CoP ([^24^](http://publications.europa.eu/resource/cellar/26501331-1470-11f0-b1a3-01aa75ed71a1.0019.02/DOC_1#E0068)):
+5.1. Valores de eficiência para CoP ([^25^](http://publications.europa.eu/resource/cellar/89df9629-1224-11f1-8870-01aa75ed71a1.0018.02/DOC_1#E0087)):
 
 5.2. Sistema de arrefecimento (declaração para cada circuito de arrefecimento):
 

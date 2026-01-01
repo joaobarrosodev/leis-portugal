@@ -17,3 +17,13 @@
 (^9^) Para motores com duplo combustível, indicar valores para cada tipo de combustível e cada modo de funcionamento separadamente.
 
 (^10^) Para outros sistemas WHR, tal deve refletir o tipo de permutador de calor em conformidade com o ponto 3.1.6.2, alínea d).
+
+(^11^) No caso dos motores alimentados a hidrogénio, as letras T, TD, U e UD correspondem ao seguinte:
+
+(a) T no caso de um motor de ignição comandada estar homologado e calibrado para hidrogénio gasoso
+
+(b) TD no caso de um motor Diesel estar homologado e calibrado para hidrogénio gasoso
+
+(c) U no caso de um motor de ignição comandada estar homologado e calibrado para hidrogénio liquefeito
+
+(d) UD no caso de um motor Diesel estar homologado e calibrado para hidrogénio liquefeito

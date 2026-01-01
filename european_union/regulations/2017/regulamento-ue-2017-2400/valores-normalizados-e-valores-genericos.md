@@ -10,10 +10,12 @@
 
 5. Os valores normalizados para os eixos devem determinar-se em conformidade com o apêndice 3 do anexo VII.
 
-6. Os valores normalizados para a resistência aerodinâmica de uma carroçaria ou de um reboque devem determinar-se em conformidade com o apêndice 7 do anexo VIII.
+6. Os valores normalizados para a resistência aerodinâmica devem determinar-se em conformidade com o apêndice 7 do anexo VIII.
 
 7. Para os dispositivos auxiliares, os valores genéricos são atribuídos pela ferramenta de simulação em função das tecnologias selecionadas em conformidade com o anexo IX.
 
 8. O valor normalizado para os pneus deve ser determinado em conformidade com o anexo X, ponto 3.2.
 
-9. Os valores normalizados para os componentes do grupo motopropulsor elétrico devem ser determinados em conformidade com o anexo X-B, apêndices 8, 9 e 10.
+9. Os valores normalizados para os componentes do grupo motopropulsor elétrico devem ser determinados em conformidade com os apêndices 8, 9, 10 e 11 do anexo X-B.
+
+10. Os valores normalizados para as extremidades das rodas devem determinar-se em conformidade com o ponto 6 do anexo VII-A.

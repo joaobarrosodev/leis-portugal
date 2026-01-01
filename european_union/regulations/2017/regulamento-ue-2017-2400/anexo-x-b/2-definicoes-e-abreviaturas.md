@@ -146,6 +146,44 @@ Para efeitos do presente anexo, entende-se por:
 
 (53) «UEE de condensador», o sistema de condensador ou o subsistema representativo de condensador a ensaiar efetivamente.
 
+(54) «UEE FCS», o sistema de pilha de combustível («FCS») ou o subsistema de pilha de combustível («FC») representativo a ser efetivamente ensaiado;
+
+(55) «Instalações auxiliares» ou «BoP», o conjunto de todos os componentes de apoio e sistemas auxiliares de um FCS necessários para fornecer a energia, com exceção da própria unidade geradora. Podem incluir transformadores, inversores, estruturas de apoio, etc., consoante o tipo de instalação;
+
+(56) «Componente BoP» ou «BoPC», um componente que pertence a BoP;
+
+(57) «Subsistema de tratamento do ar» ou «APS», um conjunto de componentes que fornece ar (meios que contêm oxigénio) para reação no FCS. O APS pode fornecer ar conforme necessário para a) o subsistema de tratamento do combustível, b) o subsistema de gestão térmica (TMS) e c) o subsistema de pilha de combustível (FCSS). O APS pode incluir filtragem, purificação, compressão, humidificação, bem como componentes de controlo do caudal;
+
+(58) «Subsistema de tratamento do combustível» ou «FPS», o conjunto de componentes que convertem química ou fisicamente o combustível fornecido numa forma adequada para utilização no subsistema de pilha de combustível. O subsistema de tratamento do combustível pode incluir componentes de regulação da pressão, humidificação e mistura. O subsistema de tratamento do combustível também pode ser designado por «subsistema tratador do combustível» ou «tratador do combustível».
+
+(59) «Subsistema de gestão térmica» ou «TMS», o conjunto de componentes que proporcionam a gestão da temperatura e da água do FCS. O subsistema de gestão térmica pode incluir um acumulador, bomba, radiador e/ou condensador. Pode também proporcionar funções de recuperação de água e humidificação de processo;
+
+(60) «Subsistema de pilha de combustível» ou «FCSS», o conjunto que contém uma ou mais pilhas de combustível nas quais, por meio de uma reação eletroquímica entre o combustível e o oxidante, se transforma energia química em energia elétrica. O FCSS inclui geralmente ligações para conduzir o combustível, o oxidante e os gases de escape; ligações elétricas para a potência fornecida pelo subsistema de pilha; e meios de monitorização das cargas elétricas, que servem de interface com o FCS. Além disso, o FCSS pode incluir meios para a condução de fluidos adicionais (por exemplo, meios de arrefecimento, gás inerte), meios para detetar condições normais e/ou anormais de funcionamento, caixas de proteção ou recipientes sob pressão e sistemas de ventilação. O FCSS é também conhecido como «módulo de pilha de combustível», «módulo de potência de pilha de combustível» ou «conjunto de pilha de combustível»;
+
+(61) «Subsistema de controlo de pilha de combustível», um sistema que controla e/ou monitoriza as condições do FCS e responde automaticamente às necessidades de potência do veículo, evitando simultaneamente condições perigosas e danos no FCS. O sistema de controlo automático inclui geralmente um dispositivo baseado num microprocessador com funções de entrada e de saída e pode proporcionar uma função de diagnóstico ou de resolução de avarias;
+
+(62) «Subsistema de distribuição da potência» (PDS), o conjunto de componentes que ligam o FCSS ao sistema de condicionamento da potência e que converte potência para utilização pelo FCS. O subsistema de distribuição da potência pode incluir cabos, comutadores e/ou contactores e/ou relés, barramentos, outros conectores e instrumentos. O PDS apenas é alimentado por CC.
+
+(63) «Sistema de pilha de combustível» ou «FCS», um conversor de energia que transforma energia química em energia elétrica através de células eletroquímicas ligadas em série, designadas por «pilha de combustível». O FCS inclui todos os componentes auxiliares necessários para fornecer combustível, oxigénio (por exemplo, sob a forma de ar), arrefecimento e condicionamento dos meios, a fim de assegurar o bom funcionamento da pilha de combustível. São conhecidas diferentes configurações de FCS, também designadas por diferentes tipos ou variantes; os tipos de FCS relevantes são descritos no quadro 9;
+
+(64) «Sistema de condicionamento da potência» ou «PCS», o conjunto de componentes que convertem a energia elétrica gerada pela(s) pilha(s) de combustível em eletricidade útil para o veículo. O PCS inclui, pelo menos, um regulador de tensão (CC/CC) e/ou conversores de tensão (CC/CA). Pode estar ligado ao circuito dos meios de arrefecimento. Proporciona a interface entre o FCS e a bateria e outras cargas elétricas do veículo;
+
+(65) «Subsistema de tratamento de água» ou «WTS», o conjunto de componentes que proporciona o tratamento necessário para a água de processo utilizada no sistema de pilha de combustível (FCS). Por exemplo, o WTS pode incluir um leito de resina e instrumentos para desmineralização/desionização e pode proporcionar funções de recuperação de água e humidificação de processo;
+
+(66) «Circuito de arrefecimento interno» ou «ICL», nos FCS com uma separação dos circuitos de arrefecimento interno (primário) e externo (secundário) do BoPC, um circuito fechado de fluido de arrefecimento ligado aos meios de arrefecimento dos diferentes BoPC e integrado no FCS como parte do TMS. Podem existir vários circuitos de arrefecimento interno dentro de um FCS, por exemplo, um para a eletrónica de potência (PDS, PCS) e outro para o FCSS;
+
+(67) «Subsistema de arrefecimento externo», o conjunto de componentes para a permuta do calor residual do FCS, que é armazenado no interior do fluido de arrefecimento, com o ambiente. Pode incluir radiadores, bombas, ventoinhas e outros atuadores.
+
+(68) «Componentes elétricos externos», todos os componentes elétricos que não fazem parte do FCS e/ou que não estão ligados eletricamente à alimentação de CC entre o FCSS e o PCS. Incluem as máquinas elétricas do grupo motopropulsor e do SRAEE;
+
+(69) «Declive relativo de transição» ou «RTS», um coeficiente que exprime a taxa de variação do ponto de regulação para a potência elétrica de saída do FCS. O RTS estabelece a relação entre a variação no tempo e a potência elétrica de saída superior do FCS.
+
+(70) «Ponto de funcionamento de condicionamento do sistema» ou «SCOP», um ponto de referência, relativo à potência elétrica de saída do sistema, que é adequado para condicionar o FCS na duração especificada da fase de condicionamento;
+
+(71) «Ponto de regulação» ou «SP», o valor pretendido ou visado para uma variável essencial, ou o valor de processo de um sistema;
+
+(72) «Valor de processo» ou «variável de processo» ou «PV», o valor atual medido para uma variável essencial, ou um valor de processo de um sistema.
+
 Para efeitos do presente anexo, entende-se por:
 
 CA corrente alternada
