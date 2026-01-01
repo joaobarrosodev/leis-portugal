@@ -8,13 +8,15 @@ b) 40 %, aos automóveis ligeiros de utilização mista, com peso bruto superior
 
 c) 40 %, aos automóveis ligeiros de passageiros que utilizem exclusivamente como combustível gás natural;
 
-d) 25 %, aos automóveis ligeiros de passageiros equipados com motores híbridos plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 50 km e emissões oficiais inferiores a 50 gCO(índice 2)/km;
+d) 25 %, aos automóveis ligeiros de passageiros equipados com motores híbridos plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 50 km e emissões oficiais inferiores a 50 gCO (índice 2)/km ou, quando homologados de acordo com a norma de emissões ‘Euro 6e-bis’, nos termos do Regulamento (UE) 2023/443 da Comissão, de 8 de fevereiro de 2023, que altera o Regulamento (UE) 2017/1151 no que diz respeito aos procedimentos de homologação das emissões dos veículos ligeiros de passageiros e comerciais, a 80 gCO (índice 2)/km.
 
 e) 25 %, aos automóveis ligeiros de passageiros matriculados noutro Estado-Membro da União Europeia entre 1 de janeiro de 2015 e 31 de dezembro de 2020, equipados com motores híbridos plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 25 km.
 
 2 - [Revogado]
 
 3 - É aplicável uma taxa intermédia, correspondente a 50 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos automóveis ligeiros de mercadorias, de caixa aberta, ou sem caixa, com lotação superior a três lugares, incluindo o do condutor, que apresentem tracção às quatro rodas, permanente ou adaptável.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 99.º do/a [Lei n.º 45-A/2024 - Diário da República n.º 253/2024, Suplemento, Série I de 2024-12-31](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), em vigor a partir de 2025-01-01
 
