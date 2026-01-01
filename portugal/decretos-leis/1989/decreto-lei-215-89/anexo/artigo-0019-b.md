@@ -2,9 +2,9 @@
 
 1 - Para a determinação do lucro tributável dos sujeitos passivos do IRC e dos sujeitos passivos do IRS com contabilidade organizada, os encargos correspondentes aos aumentos salariais relativos a trabalhadores com contrato de trabalho por tempo indeterminado são considerados em 200 % do respetivo montante, contabilizado como custo do exercício, quando:
 
-a) O aumento da retribuição base anual média na empresa, por referência ao final do ano anterior seja, no mínimo, de 4,7 %; e
+a) O aumento da retribuição base anual média na empresa, por referência ao final do ano anterior, seja, no mínimo, de 4,6 %; e
 
-b) O aumento da retribuição base anual dos trabalhadores que aufiram um valor inferior ou igual à retribuição base média anual da empresa no final do ano anterior seja, no mínimo, de 4,7 %.
+b) O aumento da retribuição base anual dos trabalhadores que aufiram um valor inferior ou igual à retribuição base média anual da empresa no final do ano anterior seja, no mínimo, de 4,6 %.
 
 2 - (Revogado).
 
@@ -37,6 +37,8 @@ c) Os trabalhadores que detenham, direta ou indiretamente, uma participação n�
 > Nota: [Artigo 3.º, Lei n.º 65/2025 - Diário da República n.º 216/2025, Série I de 2025-11-07](https://diariodarepublica.pt/dr/detalhe/lei/65-2025-944874409) A alteração introduzida ao presente artigo pela Lei n.º 65/2025, de 7 de novembro, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2025.
 
 > Nota: [Artigo 282.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) O presente artigo cessa a sua vigência em 31 de dezembro de 2026.
+
+> Alterado pelo/a Artigo 73.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/2025 - Diário da República n.º 216/2025, Série I de 2025-11-07](https://diariodarepublica.pt/dr/detalhe/lei/65-2025-944874409), em vigor a partir de 2025-11-12
 
