@@ -84,7 +84,7 @@ A Comissão publica o parecer e aconselhamento científicos emitidos nos termos 
 
 14. As taxas determinadas de acordo com o procedimento previsto no n.º 13 do presente artigo são fixadas de modo transparente e com base nos custos dos serviços prestados. As taxas a pagar são reduzidas em caso de procedimento de consulta relativo a uma avaliação clínica iniciado em conformidade com o anexo IX, secção 5.1, alínea c), e que envolva um fabricante que seja uma micro, pequena ou média empresa na aceção da Recomendação 2003/361/CE.
 
-As taxas relacionadas com o aconselhamento prestado por painéis de peritos são pagas à EMA nos termos do artigo 30.º, alínea f), do Regulamento (UE) 2022/123 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/c262459f-bcb4-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0005)).
+As taxas relacionadas com o aconselhamento prestado por painéis de peritos são pagas à EMA nos termos do artigo 30.º, alínea f), do Regulamento (UE) 2022/123 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/fddb3266-f0ab-11f0-8d3c-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 As taxas relativas ao aconselhamento prestado pelos laboratórios especializados são pagas à Comissão.
 
