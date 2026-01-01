@@ -14,7 +14,7 @@ Não obstante o n.º 1, cada Estado-membro participante pode tomar as medidas qu
 
 — permitir a alteração da unidade de conta dos respectivos procedimentos operacionais, substituindo a unidade monetária nacional pela unidade euro, por parte de:
 
-a) Mercados em que se efectuam regularmente operações de negociação, compensação e liquidação quer de quaisquer instrumentos enumerados na secção B do Anexo da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^2^](http://publications.europa.eu/resource/cellar/451c8ec3-85f3-11ed-9887-01aa75ed71a1.0001.02/DOC_1#E0002)), quer de mercadorias;
+a) Mercados em que se efectuam regularmente operações de negociação, compensação e liquidação quer de quaisquer instrumentos enumerados na secção B do Anexo da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^2^](http://publications.europa.eu/resource/cellar/a35e5cb3-e5ca-11f0-8d3c-01aa75ed71a1.0019.02/DOC_1#E0002)), quer de mercadorias;
 
 b) Sistemas em que se efectuam regularmente operações de negociação, compensação e liquidação de pagamentos.
 

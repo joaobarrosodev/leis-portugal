@@ -3,6 +3,9 @@
 | Estado-Membro | Data de adopção do euro | Data de passagem para as notas e moedas em euros | Estado-Membro com um período de extinção gradual |
 | --- | --- | --- | --- |
 | Bélgica | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R1408) |  |  |  |
+| Bulgária | 1 de janeiro de 2026 | 1 de janeiro de 2026 | Não |
+| [▼M2](http://publications.europa.eu/resource/celex/32005R2169) |  |  |  |
 | Alemanha | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | [▼M7](http://publications.europa.eu/resource/celex/32010R0670) |  |  |  |
 | Estónia | 1 de Janeiro de 2011 | 1 de Janeiro de 2011 | Não |
