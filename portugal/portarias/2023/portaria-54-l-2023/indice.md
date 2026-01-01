@@ -16,6 +16,8 @@
 
 [Artigo 1.º — Objeto e âmbito de aplicação](anexo/artigo-0001.md)
 
+[Artigo 1.º-A — Definições](anexo/artigo-0001-a.md)
+
 ### Capítulo II — Procedimentos gerais
 
 #### Secção I — Procedimentos aplicáveis aos beneficiários
@@ -42,9 +44,11 @@
 
 [Artigo 11.º — Notificações](anexo/artigo-0011.md)
 
-[Artigo 12.º — Manutenção e partilha de informação](anexo/artigo-0012.md)
+[Artigo 12.º — Partilha de informação](anexo/artigo-0012.md)
 
 [Artigo 13.º — Pagamentos](anexo/artigo-0013.md)
+
+[Artigo 13.º-A — Condições artificiais](anexo/artigo-0013-a.md)
 
 ### Capítulo III — Procedimentos específicos
 
@@ -52,7 +56,7 @@
 
 [Artigo 14.º — Parcela de referência e subparcelas](anexo/artigo-0014.md)
 
-[Artigo 15.º — Fotografias Georreferenciadas](anexo/artigo-0015.md)
+[Artigo 15.º — Fotografias com geomarcação](anexo/artigo-0015.md)
 
 [Artigo 16.º — Baldios](anexo/artigo-0016.md)
 
@@ -66,13 +70,13 @@
 
 [Artigo 20.º — Superfície da exploração agrícola](anexo/artigo-0020.md)
 
-[Artigo 21.º — Alterações, retiradas ou incorreções do PU](anexo/artigo-0021.md)
+[Artigo 21.º — Alterações ou retiradas do PU](anexo/artigo-0021.md)
 
 [Artigo 22.º — Data limite de apresentação do PU](anexo/artigo-0022.md)
 
 [Artigo 23.º — Apresentação tardia](anexo/artigo-0023.md)
 
-[Artigo 24.º — Controlo administrativo cruzado PU](anexo/artigo-0024.md)
+[Artigo 24.º — Controlo administrativo PU](anexo/artigo-0024.md)
 
 [Artigo 25.º — Casos de força maior e circunstâncias excecionais](anexo/artigo-0025.md)
 
@@ -122,4 +126,4 @@
 
 [Artigo 44.º — Aplicação no espaço](anexo/artigo-0044.md)
 
-[Anexo — (a que se refere o n.º 4 do artigo 20.º do Regulamento anexo da portaria)](anexo-2/anexo.md)
+[Anexo — (a que se refere o n.º 4 do artigo 20.º e o n.º 3 do artigo 31.º do Regulamento aprovado em anexo à Portaria n.º 54-L/2023, de 27 de fevereiro)](anexo-2/anexo.md)

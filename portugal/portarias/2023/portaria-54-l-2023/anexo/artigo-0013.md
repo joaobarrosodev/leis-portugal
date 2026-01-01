@@ -12,6 +12,8 @@ b) Disponibilidade orçamental da fonte de financiamento ou, no caso de medidas 
 
 4 - Os pagamentos referidos no n.º 2 podem ser efetuados para conta de entidade distinta do beneficiário, sempre que os regimes específicos da ajuda o prevejam
 
-5 - Os pagamentos das ajudas e das intervenções definidos no n.º 2 do artigo 19.º são efetuados pelo IFAP, I. P., entre 1 de dezembro e 30 de junho do ano civil seguinte.
+5 - Os pagamentos e os adiantamentos das ajudas e das intervenções incluídas no PU são efetuados pelo IFAP, I. P., no período definido no n.º 2 do artigo 44.º do Regulamento (UE) 2021/2116, do Parlamento Europeu e do Conselho.
 
-6 - Sem prejuízo do disposto no número anterior, o IFAP, I. P., pode proceder ao pagamento de adiantamentos, até 50 % no caso das intervenções previstas na alínea a) do n.º 2 do artigo 19.º do presente Regulamento, ou até 75 % no caso dos apoios e intervenções previstos nas alíneas c), d), e) e f) da mesma norma, no período compreendido entre 16 de outubro e 1 de dezembro.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 482/2025/1 - Diário da República n.º 251/2025, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-2025-993270163), em vigor a partir de 2026-01-01

@@ -18,9 +18,17 @@ c) O caderno de recenseamento com a constituição da assembleia de compartes;
 
 d) A ata que designa o conselho diretivo.
 
-4 - O gestor do baldio está obrigado a elaborar, assinar e submeter anualmente no iSIP, uma relação de compartes com a identificação dos mesmos e a distribuição, por comparte, das áreas efetivamente pastoreadas, em conformidade com as práticas locais de utilização destas áreas.
+4 - O gestor do baldio está obrigado a:
 
-5 - São consideradas condições artificiais para o acesso às ajudas, nos termos do artigo 62.º do Regulamento (UE) 2021/2016, do Parlamento Europeu e do Conselho de 2 de dezembro de 2021, as candidaturas que incluam áreas de baldio relativamente às quais não se confirme a existência dos animais declarados ou qualquer outra situação contrária à prática de pastoreio comunitário de carácter tradicional.
+a) Elaborar, assinar e submeter anualmente no iSIP, uma relação de compartes com a identificação dos mesmos e a distribuição, por comparte, das áreas efetivamente pastoreadas, em conformidade com as práticas locais de utilização destas áreas, não sendo elegíveis as superfícies de prados e pastagens permanentes - prática local quando o encabeçamento for inferior a 0,2 CN por hectare;
+
+b) Atualizar anualmente, até à data de início do período definido para a apresentação do pedido único (PU), a lista de compartes no SNIRA, de acordo com a relação prevista na alínea anterior.
+
+5 - (Revogado.)
+
+6 - Para o cálculo do encabeçamento previsto na alínea a) do n.º 4, considera-se o efetivo pecuário do próprio de bovinos, ovinos, caprinos e equídeos detidos nas marcas de exploração localizadas nos concelhos ou concelhos limítrofes do baldio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 482/2025/1 - Diário da República n.º 251/2025, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-2025-993270163), em vigor a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 275/2024/1 - Diário da República n.º 204/2024, Série I de 2024-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/275-2024-891867285), em vigor a partir de 2024-10-22, produz efeitos a partir de 2023-02-28
 
