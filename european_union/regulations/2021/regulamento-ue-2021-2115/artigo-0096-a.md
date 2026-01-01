@@ -1,0 +1,5 @@
+###### Artigo 96.º-A — Dotações financeiras máximas para pagamentos em situações de crise aos agricultores na sequência de catástrofes naturais, fenómenos climáticos adversos ou acontecimentos catastróficos
+
+1. O montante máximo para cada Estado-Membro que pode ser reservado para os pagamentos em situações de crise aos agricultores na sequência de catástrofes naturais, fenómenos climáticos adversos ou acontecimentos catastróficos a que se refere o artigo 78.º-A é limitado aos montantes anuais estabelecidos no anexo XV.
+
+2. As despesas totais do FEADER para os pagamentos em situações de crise a que se refere o artigo 78.º-A não podem exceder a soma das dotações financeiras indicativas para este tipo de intervenção para os exercícios financeiros de 2026 e 2027, estabelecidas pelos Estados-Membros nos seus planos financeiros nos termos do artigo 112.º, n.º 2, alínea a), e aprovadas pela Comissão nos termos do artigo 119.º. Esse limite máximo financeiro constitui um limite máximo financeiro fixado pelo direito da União.

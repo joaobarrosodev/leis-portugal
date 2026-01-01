@@ -24,7 +24,7 @@ c) Aplica-se a taxa de contribuição do FEADER estabelecida no plano estratégi
 
 3.
 
-As despesas relativas a compromissos jurídicos assumidos para com beneficiários incorridas no âmbito das medidas plurianuais referidas nos artigos 22.º, 28.º, 29.º, 33.º e 34.º do Regulamento (UE) n.º 1305/2013 podem ser elegíveis para uma contribuição do FEADER no período do plano estratégico da PAC nas seguintes condições:
+[**►M5**](http://publications.europa.eu/resource/celex/32025R2649) As despesas relativas a compromissos jurídicos assumidos para com beneficiários incorridas no âmbito das medidas plurianuais referidas nos artigos 22.º, 28.º, 29.º, 33.º e 34.º do Regulamento (UE) n.º 1305/2013, ou a medida referida no artigo 31.º desse regulamento podem ser elegíveis para uma contribuição do FEADER no período do plano estratégico da PAC nas seguintes condições:**◄**
 
 a) As despesas estão previstas no plano estratégico da PAC pertinente, nos termos do presente regulamento, e cumprem o Regulamento (UE) 2021/2116;
 

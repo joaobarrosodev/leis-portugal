@@ -12,7 +12,7 @@ b) 4,5 % do valor da produção comercializada de cada associação de organiza�
 
 c) 5 % do valor da produção comercializada de cada organização transnacional de produtores ou associação transnacional de organizações de produtores.
 
-Esses limites podem ser aumentados em 0,5 pontos percentuais desde que o montante que excede a percentagem pertinente definida no primeiro parágrafo seja utilizado exclusivamente para uma ou mais intervenções ligadas aos objetivos referidos no artigo 46.º, alíneas d), e), f), h), i) e j). No caso das associações de organizações de produtores, inclusive das associações transnacionais de organizações de produtores, essas intervenções podem ser realizadas pela associação em nome dos seus membros.
+Esses limites podem ser aumentados em 0,5 pontos percentuais se o programa operacional incluir uma ou mais intervenções ligadas a qualquer um dos objetivos referidos no artigo 46.º, alíneas d), e), f), h), i) ou j), desde que o montante que excede a percentagem pertinente estabelecida no primeiro parágrafo do presente número seja utilizado exclusivamente para financiar as despesas resultantes da execução dessas intervenções. No caso das associações de organizações de produtores, inclusive das associações transnacionais de organizações de produtores, essas intervenções podem ser realizadas pela associação em nome dos seus membros.
 
 3.
 

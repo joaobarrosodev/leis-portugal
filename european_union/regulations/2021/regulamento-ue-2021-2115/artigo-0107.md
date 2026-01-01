@@ -24,7 +24,7 @@ h) Sempre que certos elementos do plano estratégico da PAC sejam estabelecidos 
 
 Cada plano estratégico da PAC deve incluir os seguintes anexos:
 
-a) Anexo I relativo à avaliação *ex ante* e à avaliação ambiental estratégica a que se refere a Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/0108c4f7-2d9a-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0017));
+a) Anexo I relativo à avaliação *ex ante* e à avaliação ambiental estratégica a que se refere a Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/7a147fa4-1767-11f1-8870-01aa75ed71a1.0021.02/DOC_1#E0019));
 
 b) Anexo II relativo à análise SWOT;
 

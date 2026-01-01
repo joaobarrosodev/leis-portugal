@@ -10,13 +10,13 @@ Se, depois da notificação pelos Estados-Membros de todas as realizações prev
 
 Após a data indicada no artigo 118.º, n.º 1, os Estados-Membros deixam de poder alterar por iniciativa própria a sua superfície apoiada.
 
-4. Se um Estado-Membro tencionar aumentar as realizações previstas a que se refere o n.º 1 do presente artigo enunciadas no seu plano estratégico da PAC aprovado pela Comissão, o Estado-Membro notifica a Comissão das realizações previstas revistas, mediante pedido de alteração do seu plano estratégico da PAC, nos termos do artigo 119.º, antes de 1 de janeiro do ano que precede o ano do pedido em causa.
+4. Se um Estado-Membro tencionar aumentar as realizações previstas a que se refere o n.º 1 do presente artigo enunciadas no seu plano estratégico da PAC aprovado pela Comissão, o Estado-Membro notifica a Comissão das suas realizações previstas revistas, nos termos do artigo 119.º, n.º 9, antes de 1 de janeiro do ano que precede o ano do pedido em causa.
 
 5. Sempre que adequado, para evitar que seja excedida a superfície máxima apoiada no conjunto da União a que se refere o n.º 1, a Comissão fixa coeficientes de redução ou revê os coeficientes de redução existentes, se estes tiverem sido fixados em conformidade com o n.º 3, segundo parágrafo, em relação a todos os Estados-Membros que tenham excedido a sua superfície de referência nos seus planos estratégicos da PAC.
 
 A Comissão informa os Estados-Membros em causa sobre os coeficientes de redução até 31 de janeiro do ano que precede o ano do pedido em causa.
 
-Cada Estado-Membro em causa apresenta o respetivo pedido de alteração do plano estratégico da PAC, com o coeficiente de redução a que se refere o segundo parágrafo, até 31 de março do ano que precede o ano de pedido em causa. O coeficiente de redução desse Estado-Membro é fixado na decisão de execução a que se refere o artigo 119.º, n.º 10, através da qual a Comissão aprova a alteração do plano estratégico da PAC.
+Cada Estado-Membro em causa apresenta uma notificação nos termos do artigo 119.º, n.º 9, com o coeficiente de redução a que se refere o segundo parágrafo do presente número, até 31 de março do ano que precede o ano de pedido em causa.
 
 6. No que diz respeito às sementes oleaginosas abrangidas pelo Memorando de Acordo a que se refere o n.º 1 do presente artigo, os Estados-Membros informam a Comissão, nos relatórios anuais de desempenho previstos no artigo 134.º, do número total de hectares em relação aos quais o apoio foi efetivamente pago.
 

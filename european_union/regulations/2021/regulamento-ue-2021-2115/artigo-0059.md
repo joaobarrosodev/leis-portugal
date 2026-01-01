@@ -22,11 +22,11 @@ c) 75 % dos custos de investimento elegíveis no caso das regiões ultraperifér
 
 d) 65 % dos custos de investimento elegíveis no caso das ilhas menores do mar Egeu.
 
-A assistência financeira da União à taxa máxima prevista no primeiro parágrafo abrange unicamente as micro, pequenas e médias empresas, na aceção da Recomendação 2003/361/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/0108c4f7-2d9a-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0010)). Contudo, pode ser concedida a todas as empresas das regiões ultraperiféricas e das ilhas menores do mar Egeu.
+A assistência financeira da União à taxa máxima prevista no primeiro parágrafo abrange unicamente as micro, pequenas e médias empresas, na aceção da Recomendação 2003/361/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/7a147fa4-1767-11f1-8870-01aa75ed71a1.0021.02/DOC_1#E0011)). Contudo, pode ser concedida a todas as empresas das regiões ultraperiféricas e das ilhas menores do mar Egeu.
 
 No caso das empresas não abrangidas pelo artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE, que empreguem menos de 750 pessoas ou tenham um volume de negócios anual inferior a 200 milhões de EUR, níveis máximos da assistência financeira concedida pela União previstos no primeiro parágrafo do presente número são reduzidos para metade.
 
-A assistência financeira da União não abrange as empresas em dificuldade na aceção da Comunicação da Comissão intitulada «Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade» ([^11^](http://publications.europa.eu/resource/cellar/0108c4f7-2d9a-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0011)).
+A assistência financeira da União não abrange as empresas em dificuldade na aceção da Comunicação da Comissão intitulada «Orientações relativas aos auxílios estatais de emergência e à reestruturação concedidos a empresas não financeiras em dificuldade» ([^12^](http://publications.europa.eu/resource/cellar/7a147fa4-1767-11f1-8870-01aa75ed71a1.0021.02/DOC_1#E0012)).
 
 3. A assistência financeira concedida pela União para a colheita em verde a que se refere o artigo 58.º, n.º 1, primeiro parágrafo, alínea c), não pode exceder 50 % da soma dos custos diretos da destruição ou remoção dos cachos de uvas e da perda de receitas decorrente dessa destruição ou remoção.
 

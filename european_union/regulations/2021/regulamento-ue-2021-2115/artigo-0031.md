@@ -38,7 +38,9 @@ c) Vão além das condições estabelecidas para a manutenção da superfície a
 
 d) Sejam diferentes dos compromissos em relação aos quais são concedidos pagamentos nos termos do artigo 70.º.
 
-Relativamente aos compromissos referidos no primeiro parágrafo, alínea b), caso o direito nacional imponha novos requisitos que vão além dos requisitos mínimos correspondentes estabelecidos no direito da União, pode ser concedido apoio a compromissos que contribuam para o cumprimento desses requisitos por um período máximo de 24 meses a contar da data em que passem a ser obrigatórios para as explorações.
+Relativamente aos compromissos referidos no primeiro parágrafo, alínea b), caso o direito nacional imponha requisitos que vão além dos requisitos mínimos obrigatórios correspondentes estabelecidos no direito da União, pode ser concedido apoio para compromissos que contribuam para o cumprimento desses requisitos.
+
+Em derrogação do primeiro parágrafo, os Estados-Membros podem decidir excluir do requisito estabelecido no primeiro parágrafo, alínea a), as normas BCAA 2 e 9 estabelecidas ao abrigo do capítulo I, secção 2, do presente título.
 
 6. Nos termos do n.º 5, os Estados-Membros podem basear-se num ou mais dos requisitos e normas estabelecidos no capítulo I, secção 2 para descrever os compromissos a cumprir pelos beneficiários dos regimes ecológicos referidos no presente artigo, desde que as obrigações no âmbito dos regimes ecológicos vão além dos requisitos legais de gestão aplicáveis e das normas mínimas em matéria de boas condições agrícolas e ambientais das terras estabelecidos pelos Estados-Membros nos termos do capítulo I, secção 2.
 
@@ -54,7 +56,9 @@ a) Pagamentos adicionais ao apoio ao rendimento de base estabelecido na subsecç
 
 b) Pagamentos para compensar os agricultores ativos ou os agrupamentos de agricultores ativos pela totalidade ou por uma parte dos custos adicionais incorridos e pela perda de rendimentos resultante dos compromissos assumidos, devendo esses custos e perdas ser calculados nos termos do artigo 82.º e tendo em conta as metas dos regimes ecológicos; esses pagamentos podem também cobrir os custos da transação.
 
-Em derrogação do primeiro parágrafo, os pagamentos concedidos nos termos da alínea b) desse parágrafo por compromissos em matéria de bem-estar dos animais, por compromissos que visem combater a resistência antimicrobiana e, se devidamente justificado, por compromissos relacionados com práticas agrícolas benéficas para o clima podem igualmente assumir a forma de um pagamento anual pelas cabeças normais.
+Em derrogação do primeiro parágrafo, os pagamentos concedidos nos termos da alínea b) desse parágrafo por compromissos em matéria de bem-estar dos animais, por compromissos que visem combater a resistência antimicrobiana, por compromissos relacionados com práticas agrícolas benéficas para o clima e por compromissos de conversão ou manutenção de práticas e métodos de agricultura biológica, estabelecidos no Regulamento (UE) 2018/848 podem igualmente assumir a forma de um pagamento anual pelas cabeças normais.
+
+Em derrogação do primeiro parágrafo, os pagamentos concedidos nos termos da alínea b) desse parágrafo podem, se for caso disso, assumir a forma de um pagamento anual pelas colmeias. Para efeitos desta derrogação, aplica-se a definição de «colmeia» estabelecida no ato delegado a que se refere o artigo 56.º, alínea b).
 
 8. Os Estados-Membros demonstram de que forma as práticas agrícolas objeto de compromisso no âmbito dos regimes ecológicos dão resposta às necessidades referidas no artigo 108.º e de que forma contribuem para a arquitetura ambiental e climática referida no artigo 109.º, n.º 2, alínea a), assim como para o bem-estar dos animais e para a diminuição da resistência antimicrobiana. Utilizam um sistema de notação ou classificação, ou qualquer outra metodologia adequada para assegurar a eficácia e a eficiência dos regimes ecológicos no que respeita a alcançar as metas fixadas. Ao estabelecerem o nível de pagamentos para os diferentes compromissos assumidos ao abrigo dos regimes ecológicos nos termos do n.º 7, primeiro parágrafo, alínea a) do presente artigo, os Estados-Membros têm em conta o nível de sustentabilidade e ambição de cada regime ecológico, com base em critérios objetivos e transparentes.
 

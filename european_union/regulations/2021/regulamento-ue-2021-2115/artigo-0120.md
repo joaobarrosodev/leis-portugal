@@ -1,5 +1,0 @@
-###### Artigo 120.º — Revisão dos planos estratégicos da PAC
-
-Sempre que seja feita uma alteração a qualquer dos atos legislativos enumerados no anexo XIII, cada Estado-Membro avalia se o seu plano estratégico da PAC deve ser alterado em conformidade, em especial relativamente à explicação a que se refere o artigo 109.º, n.º 2, alínea a), subalínea v), e aos outros elementos do plano estratégico da PAC referidos nessa explicação. No prazo de seis meses após o termo do prazo de transposição da alteração, no caso de uma diretiva enumerada no anexo XIII, ou no prazo de seis meses a contar da data de aplicação da alteração, no caso de um regulamento enumerado no anexo XIII, cada Estado-Membro notifica a Comissão do resultado da sua avaliação, acompanhado de uma explicação, e, se necessário, apresenta um pedido de alteração do seu plano estratégico da PAC, nos termos do artigo 119.º, n.º 2.
-
-O primeiro parágrafo do presente artigo não se aplica às alterações, que entrem em vigor após 31 de dezembro de 2025, dos atos legislativos enumerados no anexo XIII.

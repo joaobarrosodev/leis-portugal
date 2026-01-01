@@ -60,3 +60,6 @@
 | Investimentos em sistemas de irrigação | Artigo 74.º | 11 |
 | Cooperação | Artigo 77.º | 2 |
 | Intercâmbio de conhecimentos e divulgação de informação | Artigo 78.º | 2 |
+| [▼M5](http://publications.europa.eu/resource/celex/32025R2649) |  |  |
+| Pagamentos em situações de crise aos agricultores na sequência de catástrofes naturais, de fenómenos climáticos adversos ou de acontecimentos catastróficos | *Artigo 78.º-A* | 8 |
+| [▼B](http://publications.europa.eu/resource/celex/32021R2115) |  |  |

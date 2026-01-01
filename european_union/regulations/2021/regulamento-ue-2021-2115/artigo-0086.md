@@ -8,11 +8,11 @@ a) Para contribuição do FEAGA a partir de 1 de janeiro do ano seguinte ao ano 
 
 b) Para contribuição do FEADER a partir da data de apresentação do plano estratégico da PAC, mas não antes de 1 de janeiro de 2023.
 
-2. As despesas que se tornam elegíveis em resultado da alteração de um plano estratégico da PAC são elegíveis para contribuição do FEAGA após a aprovação da alteração pela Comissão e a partir da data de produção de efeitos da alteração estabelecida pelo Estado-Membro em causa nos termos do artigo 119.º, n.º 8.
+2. As despesas que se tornam elegíveis em resultado da alteração de um plano estratégico da PAC são elegíveis para contribuição do FEAGA a partir da data de produção de efeitos da alteração definida pelo Estado-Membro, nos termos do artigo 119.º, n.º 8, mas não antes da data de apresentação à Comissão do pedido de alteração ou da data de apresentação à Comissão da notificação a que se refere o artigo 119.º, n.º 9.
 
-3. As despesas que se tornam elegíveis em resultado da alteração de um plano estratégico da PAC são elegíveis para contribuição do FEADER a partir da data de apresentação do pedido de alteração à Comissão, ou a partir da data de notificação da alteração a que se refere o artigo 119.º, n.º 9.
+3. As despesas que se tornam elegíveis em resultado da alteração de um plano estratégico da PAC são elegíveis para contribuição do FEADER a partir da data de apresentação do pedido de alteração à Comissão, ou a partir da data de notificação a que se refere o artigo 119.º, n.º 9.
 
-Em derrogação do primeiro parágrafo do presente número e do n.º 4, segundo parágrafo, o plano estratégico da PAC pode dispor que, em caso de adoção de medidas de emergência devido a desastres naturais, acontecimentos catastróficos ou fenómenos climatéricos adversos ou de mudança significativa e súbita das condições socioeconómicas do Estado-Membro ou região, a elegibilidade das despesas financiadas pelo FEADER relacionadas com alterações do plano estratégico da PAC possa começar a contar da data em que ocorreu o acontecimento.
+Em derrogação do primeiro parágrafo do presente número e do n.º 4, segundo parágrafo, do presente artigo o plano estratégico da PAC pode dispor que, em caso de adoção de medidas de emergência devido a catástrofes naturais, acontecimentos catastróficos ou fenómenos climáticos adversos ou de mudança significativa e súbita das condições socioeconómicas do Estado-Membro ou região, a elegibilidade das despesas financiadas pelo FEADER relacionadas com alterações do plano estratégico da PAC possa começar a contar da data em que ocorreu o acontecimento.
 
 4. As despesas são elegíveis para contribuição do FEADER se tiverem sido incorridas pelo beneficiário e pagas até 31 de dezembro de 2029. Além disso, as despesas só são elegíveis para contribuição do FEADER se o apoio em causa for efetivamente pago pelo organismo pagador até 31 de dezembro de 2029.
 

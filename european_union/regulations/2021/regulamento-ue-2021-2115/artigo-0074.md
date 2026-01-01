@@ -18,7 +18,7 @@ Os Estados-Membros estabelecem percentagens para a poupança de água potencial 
 
 Nenhuma das condições previstas no presente número se aplica a investimentos em instalações existentes que incidam unicamente na eficiência energética, a investimentos na criação de um reservatório nem a investimentos na utilização de água para reutilização que não tenham incidência em massas de águas subterrâneas ou de superfície.
 
-5. Os Estados-Membros podem conceder apoio a investimentos na utilização de água para reutilização como fonte alternativa de abastecimento de água se o fornecimento e a utilização dessa água estiverem em conformidade com o Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/0108c4f7-2d9a-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0013)).
+5. Os Estados-Membros podem conceder apoio a investimentos na utilização de água para reutilização como fonte alternativa de abastecimento de água se o fornecimento e a utilização dessa água estiverem em conformidade com o Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/7a147fa4-1767-11f1-8870-01aa75ed71a1.0021.02/DOC_1#E0014)).
 
 6.
 

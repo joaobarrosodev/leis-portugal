@@ -24,4 +24,6 @@ a) No que respeita aos condicionalismos resultantes das Diretivas 92/43/CEE e 20
 
 b) No que respeita aos condicionalismos resultantes da Diretiva 2000/60/CE, em relação às desvantagens decorrentes de requisitos que vão além dos requisitos legais de gestão aplicáveis, com exceção do RLG 1, enumerados no anexo III do presente regulamento, e das normas BCAA estabelecidas nos termos do capítulo I, secção 2, do presente título, bem como das condições estabelecidas para a manutenção da superfície agrícola nos termos do artigo 4.º, n.º 2, do presente regulamento.
 
+Em derrogação do primeiro parágrafo do presente número, os Estados-Membros podem decidir incluir no cálculo os custos adicionais e a perda de rendimentos relacionados com as desvantagens resultantes do cumprimento da norma BCAA 2 estabelecida nos termos do capítulo I, secção 2, do presente título.
+
 6. Os pagamentos ao abrigo do presente artigo são concedidos anualmente, por hectare.

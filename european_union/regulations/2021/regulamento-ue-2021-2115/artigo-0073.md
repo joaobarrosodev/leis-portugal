@@ -22,9 +22,11 @@ i) restauração do potencial agrícola ou florestal na sequência de catástrof
 
 ii) proteção dos animais contra os grandes predadores ou utilização de animais na silvicultura em vez de máquinas,
 
-iii) criação de raças ameaçadas, tal como definidas no artigo 2.º, ponto 24, do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/0108c4f7-2d9a-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0012)), no âmbito dos compromissos referidos no artigo 70.º, ou
+iii) criação de raças ameaçadas, tal como definidas no artigo 2.º, ponto 24, do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/7a147fa4-1767-11f1-8870-01aa75ed71a1.0021.02/DOC_1#E0013)), no âmbito dos compromissos referidos no artigo 70.º, ou
 
-iv) preservação de variedades vegetais ameaçadas de erosão genética, no âmbito dos compromissos referidos no artigo70.º;
+iv) preservação de variedades vegetais ameaçadas de erosão genética, no âmbito dos compromissos referidos no artigo70.º;ou
+
+v) criação de bovinos, ovinos ou caprinos de raça pura de elevado valor genético para reprodução, a fim de melhorar a qualidade e a produtividade dos efetivos pecuários ou preservar raças raras ou locais;
 
 e) A taxa de juro da dívida, exceto para subvenções concedidas sob a forma de juros bonificados ou prémios de garantias;
 
@@ -58,4 +60,6 @@ iii) investimentos na restauração do potencial agrícola ou florestal, na sequ
 
 iv) investimentos não produtivos apoiados através das estratégias de desenvolvimento local de base comunitária estabelecidas no artigo 32.º do Regulamento (UE) 2021/1060 e dos projetos dos grupos operacionais da PEI referidos no artigo 127.º, n.º 3, do presente regulamento.
 
-5. Caso o direito da União resulte na imposição de novos requisitos aos agricultores, pode ser concedido apoio aos investimentos destinados a dar cumprimento a esses requisitos por um período máximo de 24 meses a contar da data em que passem a ser obrigatórios para as explorações.
+5. Caso o direito da União resulte na imposição de novos requisitos aos agricultores, o apoio aos investimentos destinados a dar cumprimento a esses requisitos pode ser concedido por um período máximo de 36 meses a contar da data em que passem a ser obrigatórios para as explorações.
+
+No caso dos jovens agricultores que se instalem pela primeira vez numa exploração agrícola na qualidade de responsáveis da exploração, pode ser concedido apoio a investimentos destinados a cumprir os requisitos do direito da União por um período máximo de 36 meses a contar da data da instalação, ou até à conclusão das ações definidas no plano de negócios a que se refere o artigo 75.º, n.º 3.

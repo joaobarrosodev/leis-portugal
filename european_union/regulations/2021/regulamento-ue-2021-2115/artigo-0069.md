@@ -10,10 +10,12 @@ c) Desvantagens locais específicas decorrentes de determinados requisitos obrig
 
 d) Investimentos, incluindo investimentos em sistemas de irrigação;
 
-e) Instalação de jovens agricultores e de novos agricultores e lançamento de empresas rurais;
+e) Instalação de jovens agricultores e de novos agricultores, lançamento de empresas rurais e desenvolvimento empresarial de pequenas explorações agrícolas;
 
 f) Instrumentos de gestão dos riscos;
 
 g) Cooperação;
 
-h) Intercâmbio de conhecimentos e divulgação de informação.
+h) Intercâmbio de conhecimentos e divulgação de informação;
+
+i) Pagamentos em situações de crise aos agricultores na sequência de catástrofes naturais, fenómenos climáticos adversos ou acontecimentos catastróficos.

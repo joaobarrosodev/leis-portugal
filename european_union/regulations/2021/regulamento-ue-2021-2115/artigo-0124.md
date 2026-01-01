@@ -44,6 +44,6 @@ b) Os relatórios anuais de desempenho;
 
 c) O plano de avaliação e as alterações do mesmo;
 
-d) Qualquer proposta de alteração do plano estratégico da PAC emanada da autoridade de gestão.
+d) Qualquer proposta de alteração de um plano estratégico da PAC apresentada pela autoridade de gestão e, no que diz respeito a uma proposta de alteração de um plano estratégico da PAC relacionado com o FEAGA, a data de produção de efeitos da alteração proposta pela autoridade de gestão nos termos do artigo 119.º, n.º 8.
 
 5. Sempre que certos elementos sejam estabelecidos a nível regional, o Estado-Membro em causa pode criar comités de acompanhamento regionais encarregados de acompanhar a execução dos elementos regionais e de fornecer ao comité de acompanhamento nacional informações a esse respeito. O presente artigo aplica-se a esses comités de acompanhamento regionais, com as devidas adaptações, no que diz respeito aos elementos estabelecidos a nível regional.

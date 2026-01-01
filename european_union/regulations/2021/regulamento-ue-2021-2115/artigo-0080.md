@@ -2,13 +2,15 @@
 
 1. No âmbito dos tipos de intervenção referidos nos artigos 73.º a 78.º do presente regulamento, pode ser concedido apoio sob a forma dos instrumentos financeiros referidos no artigo 58.º do Regulamento (UE) 2021/1060.
 
-2. Sempre que o apoio seja concedido sob a forma de instrumentos financeiros, aplicam-se as definições de «instrumento financeiro», «produto financeiro», «destinatário final», «fundo de participação», «fundo específico», «efeito de alavanca», «rácio multiplicador», «custos de gestão» e «comissões de gestão» enunciadas no artigo 2.º do Regulamento (UE) 2021/1060 e as disposições do título V, capítulo II, secção 2, desse regulamento.
+2.
+
+Sempre que o apoio seja concedido sob a forma de instrumentos financeiros, aplicam-se as definições de «instrumento financeiro», «produto financeiro», «destinatário final», «fundo de participação», «fundo específico», «efeito de alavanca», «rácio multiplicador», «custos de gestão» e «comissões de gestão» enunciadas no artigo 2.º do Regulamento (UE) 2021/1060 e as disposições do título V, capítulo II, secção II, desse regulamento e do ponto II do anexo XIII desse regulamento.
 
 Além disso, são aplicáveis os n.^os^ 3, 4 e 5 do presente artigo.
 
 3. Nos termos do artigo 58.º, n.º 2, do Regulamento (UE) 2021/1060, os fundos de maneio, incluindo os fundos de maneio autónomos, podem constituir uma despesa elegível ao abrigo dos artigos 73.º, 74.º, 76.º, 77.º e 78.º do presente regulamento, se contribuírem para o cumprimento de pelo menos um dos objetivos específicos pertinentes para a intervenção em causa. O apoio ao financiamento de um fundo de maneio autónomo ao abrigo de qualquer dos referidos artigos pode ser concedido sem estar sujeito ao requisito segundo o qual o destinatário final deve receber apoio para outras despesas nos termos do mesmo artigo.
 
-No caso das atividades abrangidas pelo âmbito de aplicação do artigo 42.º do TFUE, o montante total do apoio para fundo de maneio concedido a um destinatário final não pode exceder um equivalente-subvenção bruto de 200 000 EUR durante qualquer período de três exercícios financeiros.
+No caso das atividades abrangidas pelo âmbito de aplicação do artigo 42.º do TFUE, o montante total do apoio para fundo de maneio concedido a um destinatário final não pode exceder um equivalente-subvenção bruto de 300 000 EUR durante qualquer período de três anos.
 
 4. Em derrogação dos artigos 73.º, 74.º, 76.º, 77.º e 78.º, as taxas de apoio estabelecidas nesses artigos não se aplicam ao financiamento de um fundo de maneio autónomo.
 
@@ -35,3 +37,5 @@ Quando os organismos que executam um fundo específico são selecionados atravé
 Para efeitos do primeiro parágrafo, alínea d), quando os organismos que executam um fundo de participação ou fundos específicos são selecionados através de um concurso público em conformidade com o direito aplicável, o montante dos custos e comissões de gestão é estabelecido no acordo de financiamento e reflete o resultado do concurso público.
 
 As comissões de negociação, ou parte delas, que sejam cobradas aos destinatários finais não podem ser declaradas como despesas elegíveis.
+
+O imposto sobre o valor acrescentado (IVA) é uma despesa elegível no que respeita aos investimentos efetuados pelos destinatários finais no contexto dos instrumentos financeiros. Se esses investimentos forem apoiados por instrumentos financeiros combinados com o apoio do programa sob a forma de uma subvenção, tal como referido no artigo 58.º, n.º 5, do Regulamento (UE) 2021/1060, o IVA não é uma despesa elegível para a parte do custo de investimento correspondente ao apoio do programa sob a forma de subvenção, a menos que o IVA relativo aos custos de investimento não seja recuperável nos termos da legislação nacional em matéria de IVA.

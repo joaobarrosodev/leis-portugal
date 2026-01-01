@@ -26,6 +26,8 @@ iii) na aplicação das práticas habituais de contabilidade de custos dos benef
 
 b) Com base em projetos de orçamento estabelecidos numa base casuística e acordados *ex ante* pelo organismo que seleciona a operação;
 
+b-A) De acordo com os métodos de cálculo estabelecidos nos termos do artigo 54.º, do artigo 55.º e do artigo 56.º, n.^os^ 1 e 3, do Regulamento (UE) 2021/1060;
+
 c) Em conformidade com as regras de aplicação dos custos unitários, montantes fixos e taxas fixas correspondentes aplicáveis no âmbito das políticas da União para um tipo similar de operações;
 
 d) Em conformidade com as regras de aplicação dos custos unitários, montantes fixos e taxas fixas correspondentes aplicados no âmbito de regimes de subvenções integralmente financiados pelo Estado-Membro para um tipo similar de operações.

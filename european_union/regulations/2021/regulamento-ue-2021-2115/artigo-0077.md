@@ -42,4 +42,4 @@ Os Estados-Membros limitam o apoio:
 
 a) Para as ações de informação e promoção dos regimes de qualidade, a uma ou mais taxas não superiores a 70 % dos custos elegíveis;
 
-b) Para a criação de agrupamentos de produtores, organizações de produtores ou organizações interprofissionais, a 10 % da produção anual comercializada pelo agrupamento ou organização, com um máximo de 100 000 EUR por ano; esse apoio é degressivo e limita-se aos primeiros cinco anos após o reconhecimento.
+b) Para a criação de agrupamentos de produtores, organizações de produtores ou organizações interprofissionais, a 10 % da produção anual comercializada pelo agrupamento ou organização, com um máximo de 500 000 EUR ao longo do período de programação que termina em 31 de dezembro de 2027; esse apoio é degressivo e limita-se aos primeiros cinco anos após o reconhecimento.
