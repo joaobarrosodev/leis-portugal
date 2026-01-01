@@ -96,6 +96,12 @@
 
 [Artigo 37.º — Disponibilização do guia informativo do estabelecimento de ensino](artigo-0037.md)
 
+#### Secção IV — Reconhecimento automático
+
+> Aditado pelo/a Artigo 249.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01.
+
+[Artigo 37.º-A — Reconhecimento automático de créditos em mobilidade interna](artigo-0037-a.md)
+
 ### Capítulo V — Mobilidade após a formação
 
 [Artigo 38.º — Suplemento ao diploma](artigo-0038.md)
@@ -112,6 +118,6 @@
 
 [Artigo 43.º — Prazos](artigo-0043.md)
 
-[Artigo 44.º — Norma revogatória](artigo-0044.md)
-
 [Assinatura](assinatura.md)
+
+[Artigo 44.º — Norma revogatória](artigo-0044.md)
