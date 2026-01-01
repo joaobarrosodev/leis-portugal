@@ -6,7 +6,7 @@
 
 3 - Nos anos de 2023 e 2024, a formação específica prevista como critério de elegibilidade nas intervenções ‘Agricultura biológica (Conversão e manutenção)’ e ‘Produção Integrada (PRODI) - Culturas Agrícolas’, pode, em alternativa, ser substituída por contrato de assistência técnica prestada por técnico inscrito em lista de técnicos detentores de formação regulamentada para apoio técnico, de acordo com o artigo 13.º-A do Decreto-Lei n.º 256/2009, de 24 de setembro, na sua redação atual, disponível no sítio na Internet da DGADR, em www.dgadr.pt, a vigorar durante o período de compromisso anual, a apresentar até ao dia 9 de outubro, não havendo, neste caso, lugar a qualquer majoração.
 
-4 - Para efeitos dos anos de 2023 e 2024, o compromisso de partilha de dados, previsto na alínea d) do n.º 1 dos artigos 13.º, 19.º e 25.º, e na alínea f) do n.º 1 do artigo 31.º, é cumprido através da detenção dos dados em formato eletrónico.
+4 - Para efeitos dos anos de 2023 a 2025 o compromisso de partilha de dados, previsto na alínea d) do n.º 1 do artigo 25.º e na alínea f) do n.º 1 do artigo 31.º, é cumprido através da detenção dos dados em formato eletrónico.
 
 5 - (Revogado.)
 
@@ -29,6 +29,8 @@
 14 - No PU do ano de 2025, a apresentação do plano de fertilização, previsto na alínea b) do artigo 30.º deve ser entregue na CCDR, I. P. territorialmente competente ou OC, para efeitos de aprovação até ao final do período de candidaturas.
 
 15 - No PU do ano de 2025, a validação da existência de plano de fertilização aprovado será também assegurada através de listagem de todos os planos aprovados a remeter por cada uma das CCDR, I. P., ou da DGADR ao IFAP, em condições a definir por este, até ao dia 15 de julho.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 482-A/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590), em vigor a partir de 2026-01-01, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 196/2025/1 - Diário da República n.º 76/2025, Série I de 2025-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/196-2025-915381302), em vigor a partir de 2025-04-21, produz efeitos a partir de 2025-01-01
 
