@@ -38,6 +38,16 @@ Sem prejuízo do Regulamento (CE) n.º 1924/2006, do Parlamento Europeu e do Con
 
 Podem ser restituídos ao néctar de frutos o aroma, a polpa e as células obtidos por processos físicos adequados a partir da mesma espécie de fruto.
 
+6 - a) «Sumo de frutos com teor de açúcares reduzido» designa o produto obtido a partir de sumo de frutos como definido no n.º 1, alínea a), se a quantidade de açúcares naturalmente presentes tiver sido reduzida em pelo menos 30 % através de um processo autorizado nas condições estabelecidas no n.º 3 da parte ii do presente anexo, que conserva os valores médios de todas as outras características físicas, químicas, organoléticas e nutricionais essenciais dos sumos obtidos a partir dos frutos de que provém.
+
+O sumo de frutos com teor de açúcares reduzido pode ser obtido por mistura de sumo de frutos com teor de açúcares reduzido com sumo de frutos, polme de frutos ou ambos.
+
+b) «Sumo de frutos com teor de açúcares reduzido obtido a partir de um produto concentrado» designa o produto obtido a partir de sumo de frutos obtido a partir de um produto concentrado como definido no n.º 1, alínea b), se a quantidade de açúcares naturalmente presentes tiver sido reduzida em pelo menos 30 % através de um processo autorizado nas condições estabelecidas no n.º 3 da parte ii do presente anexo, que conserva os valores médios de todas as outras características físicas, químicas, organoléticas e nutricionais essenciais dos sumos obtidos a partir dos frutos de que provém, ou o produto obtido através da reconstituição de sumo concentrado de frutos com teor de açúcares reduzido, tal como definido no n.º 7, com água potável que preencha os requisitos previstos no Decreto-Lei n.º 69/2023, de 21 de agosto, que estabelece o regime jurídico da qualidade da água destinada ao consumo humano.
+
+O sumo de frutos com teor de açúcares reduzido obtido a partir de um produto concentrado pode ser obtido por mistura de sumo de frutos com teor de açúcares reduzido obtido a partir de um produto concentrado com um ou mais dos seguintes produtos: sumo de frutos, sumo de frutos obtido a partir de um produto concentrado, sumo de frutos com teor de açúcares reduzido, polme de frutos concentrado e polme de frutos.
+
+7 - «Sumo de frutos concentrado com teor de açúcares reduzido» designa o produto obtido a partir de sumo de frutos concentrado como definido no n.º 2, se a quantidade de açúcares naturalmente presentes tiver sido reduzida em pelo menos 30 % através de um processo autorizado nas condições estabelecidas no n.º 3 parte ii do presente anexo, que conserva os valores médios de todas as outras características físicas, químicas, organoléticas e nutricionais essenciais dos produtos, ou o produto obtido a partir de sumo de frutos com teor de açúcares reduzido como definido no n.º 6, alínea a), através da eliminação física de uma proporção específica do seu teor de água. Caso o produto se destine a consumo direto, a água eliminada deve representar pelo menos 50 % do teor de água.
+
 II - Ingredientes, tratamentos e substâncias autorizadas
 
 1 - Composição - a espécie de fruto correspondente à designação botânica indicada no anexo V deve ser utilizada na preparação de sumos de frutos, polmes de frutos e néctares de frutos identificados pela denominação do produto para o fruto em causa ou pelo nome comum do produto. Se a espécie de fruto não constar do anexo V, deve utilizar-se a designação botânica ou o nome comum corretos.
@@ -50,25 +60,25 @@ As graduações Brix mínimas estabelecidas no anexo V para o sumo de frutos rec
 
 - As vitaminas e os minerais autorizados no Regulamento (CE) n.º 1925/2006, do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativo à adição de vitaminas, minerais e determinadas outras substâncias aos alimentos;
 
-- Os aditivos alimentares autorizados nos termos do Regulamento (CE) n.º 1333/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares.
+- Aditivos alimentares autorizados nos termos do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008; no entanto, não são autorizados edulcorantes no fabrico dos produtos enumerados na parte i do presente anexo, com exceção dos néctares de frutos;
 
 E, além disso:
 
-- No caso dos sumos de frutos, dos sumos de frutos fabricados a partir de produtos concentrados e dos sumos de frutos concentrados: aromas, polpa e células restituídos;
+- No caso dos sumos de frutos, dos sumos de frutos obtidos a partir de um produto concentrado, dos sumos de frutos concentrados, dos sumos de frutos com teor de açúcares reduzido, dos sumos de frutos com teor de açúcares reduzido obtidos a partir de um produto concentrado e dos sumos de frutos concentrados com teor de açúcares reduzido: aromas, polpa e células restituídos;
 
 - No caso dos sumos de uva: sais de ácido tartárico restituídos;
 
-- No caso dos néctares de fruto: aromas, polpa e células restituídos; açúcares e ou mel em quantidades que não representem mais de 20 %, em massa, do produto acabado; e ou edulcorantes.
+- No caso dos néctares de frutos: aromas, polpa e células restituídos; açúcares e/ou mel em quantidades que não representem mais de 20 %, em massa, dos produtos acabados referidos na parte i do anexo iv, 15 %, em massa, dos produtos acabados referidos na parte ii do anexo iv, e 10 %, em massa, dos produtos acabados referidos na parte iii do anexo iv; e/ou edulcorantes.
 
-A menção referente à não adição de açúcares ao néctar de fruto, e qualquer menção suscetível de ter o mesmo significado para o consumidor, só pode ser ostentada se o produto não contiver monossacáridos ou dissacarídeos adicionados ou quaisquer outros géneros alimentícios utilizados pelas suas propriedades edulcorantes, incluindo edulcorantes, conforme definidos no Regulamento (CE) n.º 1333/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008.
-
-Caso os açúcares estejam naturalmente presentes no alimento, o rótulo deve também ostentar a seguinte indicação: «Contém açúcares naturalmente presentes».
+A alegação de acordo com a qual não foram adicionados açúcares ao néctar de frutos, e qualquer alegação suscetível de ter o mesmo significado para o consumidor, só pode ser ostentada se o produto não contiver monossacáridos ou dissacáridos adicionados ou quaisquer outros géneros alimentícios utilizados pelas suas propriedades edulcorantes, incluindo edulcorantes, conforme definidos no Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008. Se for feita uma tal alegação, o rótulo deve conter igualmente a seguinte indicação: «Contém açúcares naturalmente presentes».
 
 - No caso dos produtos referidos na alínea a), no primeiro travessão da alínea b), na alínea c), no segundo travessão da alínea e), e na alínea h) do anexo III: açúcares e ou mel;
 
-- No caso dos produtos definidos nos n.os 1 a 5 da parte I, para correção do gosto ácido: sumo de limão e ou de lima e ou de sumo concentrado de limão e ou de lima em quantidade não superior a 3 g por litro de sumo, expressa em ácido cítrico anidro;
+- No caso dos produtos definidos na parte i, n.os 1 a 7, para correção do gosto ácido: sumo de limão e/ou de lima e/ou sumo de limão e/ou de lima concentrado em quantidade não superior a 3 g por litro de sumo, expressa em ácido cítrico anidro;
 
 - No caso de sumo de tomate e sumo de tomate fabricado a partir de concentrado: sal, especiarias e ervas aromáticas.
+
+- No caso dos sumos de frutos com teor de açúcares reduzido e de sumo de frutos com teor de açúcares reduzido obtido a partir de um produto concentrado: água, na medida do estritamente necessário para restituir a água perdida devido ao processo de redução de açúcares.
 
 3 - Tratamentos e substâncias autorizados:
 
@@ -98,7 +108,13 @@ b) Aos produtos referidos na parte I só podem adicionadas as seguintes substân
 
 - Adjuvantes de filtração e agentes de precipitação quimicamente inertes (incluindo perlite, diatomite lavada, celulose, poliamida insolúvel, polivinilpolipirrolidona, poliestireno) que cumpram os requisitos do Regulamento (CE) n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, relativo aos materiais e objetos destinados a entrar em contacto com os alimentos;
 
-- Adjuvantes de adsorção quimicamente inertes que cumpram os requisitos do Regulamento (CE) n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, e sejam utilizados para reduzir o teor de limonóides e de naringina dos sumos de citrinos sem afetarem significativamente os teores de glucósidos limonóides, de ácidos, de açúcares (incluindo os oligossacáridos) ou de minerais.
+- Adjuvantes de adsorção quimicamente inertes que cumpram os requisitos do Regulamento (CE) n.º 1935/2004, do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, e sejam utilizados para reduzir o teor de limonóides e de naringina dos sumos de citrinos sem afetarem significativamente os teores de glucósidos limonóides, de ácidos, de açúcares (incluindo os oligossacáridos) ou de minerais;
+
+- Proteínas vegetais provenientes do trigo, de ervilhas, de batatas ou de sementes de girassol, para clarificação;
+
+- Só no caso dos sumos de frutos com teor de açúcares reduzido, dos sumos de frutos com teor de açúcares reduzido obtidos a partir de um produto concentrado e dos sumos de frutos concentrados com teor de açúcares reduzido: os processos de redução da quantidade de açúcares naturalmente presentes, na medida em que conservem os valores médios de todas as outras características físicas, químicas, organoléticas e nutricionais essenciais dos sumos obtidos a partir dos frutos de que provêm, a saber, filtração por membranas e fermentação por leveduras.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 137/2025 - Diário da República n.º 249/2025, Série I de 2025-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2025-992879807), em vigor a partir de 2026-01-03
 
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 145/2013 - Diário da República n.º 203/2013, Série I de 2013-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2013-503049), em vigor a partir de 2013-10-22
 

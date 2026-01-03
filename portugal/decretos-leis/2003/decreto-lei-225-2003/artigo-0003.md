@@ -1,10 +1,10 @@
 ###### Artigo 3.º — Rotulagem
 
-A rotulagem dos produtos abrangidos por este diploma obedece ao disposto na legislação em vigor sobre rotulagem dos géneros alimentícios, exigindo-se ainda o cumprimento das seguintes regras:
+A rotulagem dos produtos abrangidos pelo presente diploma obedece ao disposto no Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, exigindo-se ainda o cumprimento das seguintes regras:
 
 a) As denominações de venda constantes do anexo I são reservadas aos produtos nele referidos e devem ser utilizadas no comércio para designar esses produtos, sem prejuízo do disposto na alínea b) do presente artigo;
 
-b) Em alternativa às denominações de venda de produtos referidos na alínea a), o anexo III deste diploma, que dele faz parte integrante, contém uma lista das denominações específicas que podem ser utilizadas na língua e nas condições nele definidas;
+b) Em alternativa às denominações referidas na alínea a), o anexo III contém uma lista das denominações específicas;
 
 c) Quando um produto for obtido a partir de uma única espécie de fruto, o nome deste fruto deve substituir a palavra «frutos»;
 
@@ -18,9 +18,21 @@ g) A reconstituição dos produtos definidos na parte I do anexo I, utilizando a
 
 h) A adição ao sumo de frutos de polpa ou de células definidas no anexo II deste diploma, que dele faz parte integrante, deve ser indicada na rotulagem;
 
-i) No caso das misturas de sumos de frutos e de sumos de frutos obtidos a partir de um produto concentrado e dos néctares de frutos obtidos total ou parcialmente a partir de um ou mais produtos concentrados, deve constar da rotulagem a indicação 'Proveniente de concentrado(s)' e 'Parcialmente proveniente de concentrados(s)', consoante o caso, figurando esta indicação na proximidade imediata da denominação de venda, em caracteres claramente visíveis e destacada dos restantes elementos da rotulagem;
+i) Sem prejuízo do disposto no artigo 22.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, deve constar da rotulagem, respetivamente, a indicação «proveniente de concentrado(s)» ou «parcialmente proveniente de concentrado(s)», consoante se verifiquem as seguintes situações:
 
-j) No caso dos néctares de frutos, o teor mínimo de sumo de frutos, de polme de frutos ou de uma mistura destes ingredientes deve constar da rotulagem através da indicação «Teor mínimo de frutos: ...%», figurando esta indicação no mesmo campo visual em que se encontra a denominação de venda.
+i) Misturas dos sumos de frutos obtidos a partir de um produto concentrado ou dos sumos de frutos com teor de açúcares reduzido obtidos a partir de um produto concentrado com sumos de frutos ou com sumos de frutos com teor de açúcares reduzido;
+
+ii) Néctares de frutos obtidos total ou parcialmente a partir de um ou mais produtos concentrados;
+
+j) A indicação referida na alínea anterior deve figurar na proximidade imediata da denominação do produto, em caracteres claramente visíveis e destacada dos restantes elementos da rotulagem;
+
+k) No caso dos néctares de frutos, o teor mínimo de sumo de frutos, de polme de frutos ou de uma mistura destes ingredientes deve constar da rotulagem através da indicação «Teor mínimo de frutos: ...%», figurando esta indicação no mesmo campo visual em que se encontra a denominação de venda;
+
+l) Quando um operador utiliza as denominações enumeradas na parte i do anexo iii, as mesmas são utilizadas na língua e nas condições nele definidas;
+
+m) A menção «os sumos de frutos contêm apenas açúcares naturalmente presentes» pode figurar no rótulo no mesmo campo visual que a denominação dos produtos referidos no n.º 1 da parte i do anexo i.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2025 - Diário da República n.º 249/2025, Série I de 2025-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2025-992879807), em vigor a partir de 2026-01-03
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 145/2013 - Diário da República n.º 203/2013, Série I de 2013-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2013-503049), em vigor a partir de 2013-10-22
 
