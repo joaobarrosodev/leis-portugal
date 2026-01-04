@@ -2,7 +2,7 @@
 
 1 - Os sujeitos passivos do IRC podem deduzir à colecta, até ao limite da mesma, os lucros comerciais, industriais e agrícolas reinvestidos na importância correspondente a:
 
-a) 20% para os investimentos realizados nas ilhas de São Miguel e Terceira, que terão ainda uma majoração de 25% nos investimentos concretizados nos concelhos de Nordeste e Povoação;
+a) 20 % para os investimentos realizados nas ilhas de São Miguel e Terceira, que terão ainda uma majoração de 25 % nos investimentos concretizados nos concelhos de Nordeste, Povoação e Praia da Vitória;
 
 b) 30% para os investimentos realizados nas ilhas de São Jorge, Faial e Pico;
 
@@ -17,3 +17,5 @@ c) 40% para os investimentos realizados nas ilhas de Santa Maria, Graciosa, Flor
 5 - Os valores das deduções podem ser utilizados nos três anos subsequentes ao exercício em que foram apurados.
 
 6 - Os incentivos previstos neste artigo são cumuláveis com os incentivos da mesma natureza que vigorem no sistema nacional.
+
+> Alterado pelo/a Artigo 90.º do/a [Decreto Legislativo Regional n.º 27/2025/A - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2025-993031450), em vigor a partir de 2026-01-04, produz efeitos a partir de 2026-01-01
