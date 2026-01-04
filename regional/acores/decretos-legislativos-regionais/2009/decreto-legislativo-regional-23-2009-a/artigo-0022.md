@@ -1,18 +1,6 @@
 ###### Artigo 22.º — Prioridades de instrução
 
-1 - São prioritariamente instruídos os processos de candidatura que configurem situações de maior gravidade, designadamente:
-
-a) Agregados familiares sem local para habitar;
-
-b) Agregados familiares que tenham de ser desalojados em virtude de o local habitado não oferecer condições mínimas de segurança ou de salubridade;
-
-c) Agregados familiares que incluam pessoas com deficiência ou acamados;
-
-d) Agregados familiares que incluam crianças com idade igual ou inferior a 10 anos;
-
-e) Agregados familiares que incluam idosos;
-
-f) Os casos em que, por motivos de violência doméstica, seja considerado urgente o realojamento.
+1. São prioritariamente instruídos os processos cujas candidaturas obtenham maior pontuação em função, nomeadamente, do tipo de alojamento à data do pedido e da fundamentação deste, bem como do tipo de família e escalão de rendimento per capita em função do IAS.
 
 2 - O estabelecido no número anterior, conjugado com o disposto no artigo 5.º, implica que:
 
@@ -23,3 +11,5 @@ b) A decisão de admissão da candidatura fica suspensa até que estejam reunida
 3 - Os candidatos devem ser notificados da suspensão referida na alínea b) do n.º 2 do presente artigo.
 
 4 - Se, por virtude da suspensão mencionada no número anterior, for ultrapassado o ano civil relevante no que concerne aos documentos apresentados em sede de candidatura, a decisão sobre admissibilidade da mesma deverá ser precedida da actualização dos documentos que se afigurem necessários para o efeito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 16/2014/A - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2014-56384936)

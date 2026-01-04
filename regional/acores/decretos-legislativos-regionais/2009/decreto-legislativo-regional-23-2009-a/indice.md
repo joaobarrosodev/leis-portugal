@@ -62,7 +62,7 @@
 
 [Artigo 22.º — Prioridades de instrução](artigo-0022.md)
 
-[Artigo 23.º — Projecto de decisão, audiência prévia e relatório final](artigo-0023.md)
+[Artigo 23.º — Projeto de decisão e audiência prévia](artigo-0023.md)
 
 [Artigo 24.º — Decisão](artigo-0024.md)
 
@@ -127,5 +127,7 @@
 [Artigo 47.º — Norma revogatória](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — [a que se refere a alínea f) do n.º 1 do artigo 6.º]](anexo/anexo.md)
