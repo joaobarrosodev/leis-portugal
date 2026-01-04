@@ -1,6 +1,6 @@
 ###### Artigo 202.º — Portos de pesca e núcleos de pesca
 
-1 - O departamento do Governo Regional responsável pelas pescas exerce a jurisdição e as funções de autoridade portuária nas áreas dos portos de classe D, conforme disposto no Decreto Legislativo Regional n.º 24/2011/A, de 22 de agosto, que aprova o Sistema Portuário dos Açores.
+1 - O departamento do Governo Regional responsável pelas pescas exerce a jurisdição e as funções de autoridade portuária nas áreas dos portos de classe D, conforme disposto no Decreto Legislativo Regional n.º 24/2011/A, de 22 de agosto, na sua redação atual, que aprova o Sistema Portuário dos Açores, sem prejuízo de, por despacho do membro do Governo Regional com competência em matéria de pescas, ser designada outra entidade para o exercício de parte, ou da totalidade, das referidas funções.
 
 2 - As áreas portuárias destinadas à pesca nos portos da classe A, B e C, conforme disposto no Decreto Legislativo Regional n.º 24/2011/A, de 22 de agosto, que aprova o Sistema Portuário dos Açores, tomam a designação de núcleos de pesca e são definidas por resolução do Conselho do Governo Regional.
 
@@ -17,5 +17,7 @@
 8 - Decorridos 90 dias após notificação do proprietário ou do armador de embarcação abandonada num porto ou núcleo de pesca, pode o departamento do Governo Regional responsável pelas pescas desmantelar, demolir ou retirar a embarcação do porto de pesca ou do núcleo de pesca.
 
 9 - Os custos decorrentes da operação mencionada no número anterior devem ser imputados ao proprietário ou ao armador da embarcação abandonada.
+
+> Alterado pelo/a Artigo 83.º do/a [Decreto Legislativo Regional n.º 27/2025/A - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2025-993031450), em vigor a partir de 2026-01-04, produz efeitos a partir de 2026-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14
