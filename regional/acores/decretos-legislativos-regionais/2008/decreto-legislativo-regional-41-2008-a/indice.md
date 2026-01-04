@@ -204,6 +204,8 @@
 
 [Artigo 75.º — Diferenciação de desempenhos](artigo-0075.md)
 
+[Artigo 75.º-A — Suporte tecnológico](artigo-0075-a.md)
+
 ## Título V — Sistema de informação de suporte à gestão de desempenho e acções de controlo
 
 [Artigo 76.º — Gestão e acompanhamento do SIADAPRA 3](artigo-0076.md)

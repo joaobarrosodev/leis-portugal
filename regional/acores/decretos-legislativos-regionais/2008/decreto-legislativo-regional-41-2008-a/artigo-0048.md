@@ -12,4 +12,8 @@
 
 6 - A formação a que se refere o número anterior é objeto de avaliação pela entidade formadora.
 
+7 - Aos trabalhadores inseridos em carreiras e categorias com grau de complexidade funcional 1 não é aplicável o disposto nos n.os 5 e 6.
+
+> Alterado pelo/a Artigo 82.º do/a [Decreto Legislativo Regional n.º 27/2025/A - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2025-993031450), em vigor a partir de 2026-01-04, produz efeitos a partir de 2026-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 15/2025/A - Diário da República n.º 78/2025, Série I de 2025-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953), em vigor a partir de 2025-04-23, produz efeitos a partir de 2025-01-01
