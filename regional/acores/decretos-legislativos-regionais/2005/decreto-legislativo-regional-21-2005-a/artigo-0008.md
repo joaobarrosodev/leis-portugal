@@ -10,7 +10,7 @@ b) Não ser o interessado, ou qualquer outro elemento do seu agregado familiar, 
 
 c) Não ser o interessado, ou qualquer outro elemento do seu agregado familiar, proprietário de prédios rústicos, salvo se o somatório das respectivas áreas não ultrapassar um valor a fixar e não sejam passíveis de operações de loteamento e obras de urbanização, sem prejuízo do disposto no n.º 3 do presente artigo;
 
-d) Não ser o rendimento mensal bruto do agregado superior ao limite máximo resultante do produto dos coeficientes indicados no anexo II, tendo como aferidor o índice 100 do regime geral da função pública do ano a que aquele se reporta, pelo número de elementos do agregado familiar;
+d) Rendimento mensal bruto do agregado familiar ser inferior ao limite máximo resultante do produto dos coeficientes indicados no anexo II, tendo por referência o indexante dos apoios sociais (IAS) do ano a que aquele se reporta, e o número de elementos do agregado familiar;
 
 e) Possuir capacidade financeira para fazer face aos custos de construção da habitação.
 
@@ -19,3 +19,5 @@ e) Possuir capacidade financeira para fazer face aos custos de construção da h
 3 - Caso os prédios referidos na alínea c) do n.º 1 sejam a única fonte de rendimento do agregado familiar e não sejam passíveis de operações de loteamento e obras de urbanização, não poderá o somatório das respectivas áreas exceder um valor a fixar.
 
 4 - Os valores referidos na alínea c) do n.º 1 e no n.º 3 serão fixados em diploma regulamentar.
+
+> Alterado pelo/a Artigo 85.º do/a [Decreto Legislativo Regional n.º 27/2025/A - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2025-993031450), em vigor a partir de 2026-01-04, produz efeitos a partir de 2026-01-01

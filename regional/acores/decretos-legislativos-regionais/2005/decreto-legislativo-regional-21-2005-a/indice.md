@@ -12,7 +12,7 @@
 
 [Artigo 5.º](artigo-0005.md)
 
-[Artigo 6.º](artigo-0006.md)
+[Artigo 6.º — Beneficiários e finalidade dos apoios](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
 

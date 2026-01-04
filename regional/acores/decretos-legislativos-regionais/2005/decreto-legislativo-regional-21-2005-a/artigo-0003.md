@@ -16,7 +16,7 @@ c) «Pessoa portadora de deficiência» aquela que, por motivo de perda ou anoma
 
 d) «Rendimento mensal bruto (Rmb)» o quantitativo que resulte da divisão por 12 dos rendimentos auferidos, sem dedução de quaisquer encargos, por todos os elementos do agregado familiar durante o ano civil anterior ao da candidatura;
 
-e) «Índice 100 do regime geral da função pública (I100)» o valor previsto nos n.os 2 e 3 do artigo 4.º do Decreto-Lei n.º 353-A/89, de 16 de Outubro, anualmente actualizado por portaria do Ministro das Finanças;
+e) Indexante dos apoios sociais (IAS), o valor base de referência ao cálculo e atualização das contribuições, pensões e demais prestações sociais atribuídas pela segurança social, nos termos previstos na Lei n.º 53-B/2006, de 29 de dezembro, na sua redação atual;
 
 f) «Rendimentos» as remunerações provenientes de trabalho subordinado ou independente, incluindo ordenados, salários e outras remunerações do trabalho, tais como diuturnidades, horas extraordinárias e subsídios, os rendimentos provenientes de participações em sociedades comerciais ou rendas de prédios rústicos e urbanos, as pensões de reforma, de aposentação, de velhice, de invalidez, de sobrevivência, sociais, de sangue ou outras, rendimento social de inserção, subsídio de desemprego e ainda as resultantes do exercício de actividade comercial, industrial, agrícola, agro-pecuária e piscatória, incluindo os subsídios auferidos em razão destas actividades, com excepção do subsídio familiar;
 
@@ -43,3 +43,5 @@ o) «Equipamento social» as áreas construídas destinadas a apoio social, cult
 p) «Espaços comerciais» as áreas construídas, integradas nos edifícios, destinadas ao exercício de actividade comercial;
 
 q) «Área bruta das partes acessórias» o total das superfícies das garagens individuais, dos lugares de garagem ou das arrecadações, sendo cada unidade medida pelo perímetro exterior das paredes exteriores e pelos eixos separadores dessas unidades, incluindo a quota-parte que lhe corresponda nos espaços comuns de circulação e acesso.
+
+> Alterado pelo/a Artigo 85.º do/a [Decreto Legislativo Regional n.º 27/2025/A - Diário da República n.º 250/2025, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2025-993031450), em vigor a partir de 2026-01-04, produz efeitos a partir de 2026-01-01
