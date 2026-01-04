@@ -4,4 +4,10 @@
 
 2 - Para efeitos do disposto no número anterior, considera-se que os enfermeiros reúnem os requisitos para a transição prevista no disposto no n.º 2 do artigo 8.º do Decreto-Lei n.º 71/2019, de 27 de maio, na sua redação atual, desde 1 de junho de 2019.
 
-3 - Aos trabalhadores abrangidos pela transição prevista no número anterior, independentemente do vínculo, é reconhecido o reposicionamento na posição remuneratória da tabela constante do anexo i do Decreto-Lei n.º 71/2019, de 27 de maio, na sua redação atual, de nível remuneratório não inferior ao da primeira posição da categoria para a qual transitam, correspondente ao somatório da remuneração base a que atualmente têm direito e do suplemento remuneratório de função de enfermeiro especialista de (euro) 150 (cento e cinquenta euros), desde 1 de junho de 2019, respetivamente.
+3 - Aos trabalhadores abrangidos pela transição prevista no número anterior, independentemente do vínculo, é reconhecido o reposicionamento na posição remuneratória da tabela constante do anexo i do Decreto-Lei n.º 71/2019, de 27 de maio, na sua redação atual, de nível remuneratório mais próximo do que resultar do somatório da remuneração base mensal a que tinham direito e do suplemento remuneratório de função, com exceção dos que transitaram para a posição remuneratória de nível não inferior ao da primeira posição da categoria para a qual transitam, com efeitos à data da entrada em vigor do Decreto-Lei n.º 71/2019, de 27 de maio.
+
+4 - A transição prevista no artigo 8.º do Decreto-Lei n.º 71/2019, de 27 de maio, na sua redação atual, não equivale a alteração da posição remuneratória obrigatória, mantendo todos os trabalhadores a totalidade dos pontos obtidos na pretérita categoria, ainda não utilizados.
+
+5 - Para efeitos de reposicionamento remuneratório na nova categoria, são contabilizados os pontos correspondentes ao tempo de serviço e à avaliação do desempenho da pretérita categoria.
+
+> Alterado pelo/a Artigo 73.º do/a [Decreto Legislativo Regional n.º 2/2024/A - Diário da República n.º 120/2024, Série I de 2024-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2024-869798290), produz efeitos a partir de 2024-01-01
