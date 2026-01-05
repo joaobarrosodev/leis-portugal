@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-04-26 | REGULAMENTO DE EXECUÇÃO (UE) 2025/659 |
 | 2025-07-23 | M19 e mais 2 atos |
 | 2025-12-01 | REGULAMENTO DE EXECUÇÃO (UE) 2025/2294 |
+| 2026-01-05 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1953 e mais 1 ato |

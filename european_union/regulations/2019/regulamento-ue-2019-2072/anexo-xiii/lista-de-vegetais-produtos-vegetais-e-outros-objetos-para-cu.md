@@ -32,6 +32,14 @@ ex 4407 99 Madeira de não coníferas [com exceção de madeiras tropicais, de c
 
 4.1. Madeira de *Chionanthus virginicus* L. e *Fraxinus* L., como referido no ponto 27 do anexo VIII.
 
+4.2. Madeira, exceto sob a forma de estilhas, partículas, aparas, desperdícios e resíduos, originária de áreas demarcadas, ou madeira que retenha a totalidade ou parte da sua superfície arredondada, não originária mas introduzida nessas áreas demarcadas, de *Acer* spp., *Aesculus* spp., *Betula* spp., *Fraxinus* spp., *Populus* spp., *Salix* spp. e *Ulmus* spp., tal como referido no anexo VIII, ponto 30.
+
+4.3. Madeira sob a forma de estilhas, partículas, aparas, desperdícios e resíduos, originária de áreas demarcadas, obtida no todo ou em parte de *Acer* spp., *Aesculus* spp., *Betula* spp., *Fraxinus* spp., *Populus* spp., *Salix* spp. e *Ulmus* spp., tal como referido no anexo VIII, ponto 31.
+
+4.4. Madeira, exceto sob a forma de estilhas, partículas, aparas, desperdícios e resíduos, originária de áreas demarcadas, ou madeira que mantenha a totalidade ou parte da sua superfície arredondada, não originária mas introduzida nessas áreas demarcadas, de *Prunus spp*., tal como referida no anexo VIII, ponto 33.
+
+4.5. Madeira sob a forma de estilhas, partículas, aparas, desperdícios e resíduos, originária de zonas demarcadas, obtida no todo ou em parte de *Prunus spp*., tal como referida no ponto 34 do anexo VIII.
+
 5. Sementes, cuja circulação é efetuada no âmbito de aplicação da Diretiva 66/402/CEE e para as quais foram indicados RNQP específicos na lista do anexo IV, em conformidade com o disposto no artigo 37.º, n.º 2, do Regulamento (EU) 2016/2031, de:
 
 — *Oryza sativa* L.
