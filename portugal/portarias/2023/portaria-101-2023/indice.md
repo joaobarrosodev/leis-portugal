@@ -36,6 +36,8 @@
 
 [Artigo 13.º — Candidaturas](anexo/artigo-0013.md)
 
+[Artigo 13.º-A — Pedidos de enquadramento no plano anual de eventos](anexo/artigo-0013-a.md)
+
 [Artigo 14.º — Procedimentos de análise, seleção e decisão das candidaturas](anexo/artigo-0014.md)
 
 [Artigo 15.º — Formalização do apoio](anexo/artigo-0015.md)

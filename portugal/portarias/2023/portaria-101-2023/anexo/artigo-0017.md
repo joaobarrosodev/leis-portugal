@@ -2,7 +2,7 @@
 
 1 - O pagamento do apoio financeiro é concretizado da seguinte forma:
 
-1.1 - Para os eventos e planos de eventos enquadrados nas alíneas a) e c) do n.º 1 do artigo 6.º:
+1.1 - Para os eventos e planos de eventos, incluindo para os eventos aí integrados, enquadrados nas alíneas a) e c) do n.º 1 do artigo 6.º do presente Regulamento:
 
 a) Libertação de 50 % com a assinatura do Termo de Aceitação;
 
@@ -31,6 +31,8 @@ i) Inferior a 90 % do estimado e superior ao limite mínimo de dormidas, há lug
 ii) Inferior ao limite mínimo de dormidas, há lugar à resolução do Termo de Aceitação, nos termos do artigo 16.º
 
 5 - A devolução de montantes já pagos por força da revisão a que se refere a alínea b) do número anterior ocorre no prazo máximo de 60 dias úteis a contar da data da notificação para o efeito.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 4/2026/1 - Diário da República n.º 2/2026, Série I de 2026-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/4-2026-993782275), em vigor a partir de 2026-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 34/2025/1 - Diário da República n.º 28/2025, Série I de 2025-02-10](https://diariodarepublica.pt/dr/detalhe/portaria/34-2025-906727861), em vigor a partir de 2025-02-11
 
