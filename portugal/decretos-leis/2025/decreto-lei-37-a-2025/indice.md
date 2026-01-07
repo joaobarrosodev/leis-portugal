@@ -62,4 +62,6 @@
 
 [Artigo 25.º — Entrada em vigor e produção de efeitos](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — [a que se refere a alínea b) do n.º 2 do artigo 23.º]](anexo/anexo.md)

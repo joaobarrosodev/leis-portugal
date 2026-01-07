@@ -1,19 +1,17 @@
 ###### Artigo 23.º — Norma transitória
 
-1 - Até à disponibilização da plataforma eletrónica referida no artigo 6.º:
+1 - Até à entrada em funcionamento pleno da plataforma eletrónica, a tramitação dos pedidos de SSM é assegurada pela entidade prestadora do serviço de pagamento definida na alínea d) do artigo 2.º
 
-a) O pagamento do SSM é efetuado pela entidade prestadora do serviço de pagamento anteriormente designada para o efeito pelos membros do Governo responsáveis pelas áreas das finanças e dos transportes aéreo e marítimo, no âmbito do anterior modelo de atribuição do SSM; e
+2 - Durante o período de transição, a entidade referida no número anterior assume as funções de Entidade Gestora, conforme previstas neste decreto-lei e respetivas portarias regulamentadoras, competindo-lhe designadamente:
 
-b) São aplicáveis as regras de processamento do SSM anteriormente vigentes, as quais constam do anexo ao presente decreto-lei e do qual faz parte integrante.
+a) Prestar apoio presencial aos beneficiários, nomeadamente nos seus pontos físicos de atendimento, incluindo para o acesso e submissão do pedido por parte dos beneficiários individuais, através da plataforma;
 
-2 - A entidade referida no número anterior:
+b) Assegurar o serviço de suporte técnico de primeira linha aos utilizadores;
 
-a) É responsável pela verificação da documentação comprovativa da elegibilidade do beneficiário, não lhe sendo devido pelo Estado qualquer reembolso por pagamentos feitos indevidamente ou com base em documentação incompleta ou incorreta;
+c) Assegurar a receção, a análise e a validação dos pedidos de SSM;
 
-b) Deve apresentar à IGF, nos 30 dias subsequentes a cada trimestre vencido ou depois de solicitado pela IGF, a informação relevante para efeitos do controlo dos subsídios pagos por tipo de beneficiários, de acordo com o formato e conteúdo fixados no ato que designou a entidade prestadora do serviço de pagamento; e
+d) Gerir, na sua totalidade, os pedidos coletivos, definidos na portaria que cria e regulamenta a plataforma eletrónica, ou quaisquer outros pedidos que a plataforma não consiga a qualquer momento processar, incluindo a respetiva tramitação e o pagamento do SSM, para posterior reembolso por parte do Estado, através da ETF.
 
-c) Está sujeita à fiscalização da IGF nos termos previstos no artigo 15.º, com as devidas adaptações.
+3 - O período de transição vigora até 30 de junho de 2026, podendo ser prorrogado por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças, da reforma do Estado e das infraestruturas.
 
-3 - Os valores do SSM, bem como a documentação comprovativa da elegibilidade, a ser definidos na portaria referida no artigo 4.º, são aplicáveis independentemente da disponibilização da plataforma eletrónica referida no artigo 6.º
-
-4 - A vigência do disposto no presente artigo cessa no dia 31 de dezembro 2025, ou até que seja expressamente revogado, em data anterior ao referido prazo.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1-A/2026 - Diário da República n.º 3/2026, Suplemento, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-a-2026-998824792), em vigor a partir de 2026-01-07

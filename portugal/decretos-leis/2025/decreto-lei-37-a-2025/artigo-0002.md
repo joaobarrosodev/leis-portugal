@@ -22,13 +22,15 @@ vii) Comissões bancárias;
 
 viii) Outros encargos incorridos no ou após o momento de aquisição do bilhete.
 
-c) «Entidades gestora», a entidade, ou entidades, designada(s) para a prestação do serviço de atribuição, pagamento do SSM, gestão da plataforma do referido subsídio e respetivo apoio logístico e administrativo, nos termos do artigo 7.º;
+c) ‘Entidade gestora’, a entidade, ou entidades, designada(s) para a prestação do serviço de atribuição, gestão da plataforma do referido subsídio e respetivo apoio logístico e administrativo, nos termos do artigo 7.º, ou do artigo 23.º, conforme aplicável;
+
+d) ‘Entidade prestadora do serviço de pagamento’, a entidade designada para o efeito pelos membros do Governo responsáveis pelas áreas das finanças e dos transportes aéreos, no âmbito do anterior modelo de atribuição do SSM;
 
 d) «Entidade prestadora do serviço de pagamento», a entidade designada para a prestação do serviço de pagamento no regime transitório, nos termos do artigo 20.º;
 
 e) «Estabelecimento de ensino», a escola, o colégio ou o estabelecimento de ensino superior que ministre cursos educacionais, vocacionais ou técnicos durante um ano escolar, excluindo-se os estabelecimentos comerciais, industriais, militares ou hospitalares, nos quais o estudante se encontre a realizar estágio, exceto se se tratar de um estágio curricular aprovado pelo estabelecimento de ensino no qual o estudante esteja matriculado;
 
-f) «Passageiros estudantes», as pessoas que, à data da realização da viagem se encontrem a frequentar qualquer nível do ensino oficial ou equivalente incluindo cursos de pós-graduação, realização de mestrados ou doutoramentos e que se encontre nas seguintes situações:
+f) ‘Passageiros estudantes’, as pessoas que se encontrem a frequentar qualquer nível do ensino oficial ou equivalente incluindo cursos de pós-graduação, realização de mestrados ou doutoramentos e que se encontre nas seguintes situações:
 
 i) Frequenta estabelecimento de ensino numa Região Autónoma, tendo fixado última residência fora dessa Região Autónoma; ou
 
@@ -46,8 +48,10 @@ i) Os membros dos Governos Regionais ou cidadãos que exerçam funções públic
 
 ii) Os trabalhadores da Administração Pública, civis ou militares, quando deslocados em comissão de serviço, mobilidade interna, cedência de interesse público ou ao abrigo de outros institutos de mobilidade previstos na lei, nas Regiões Autónomas, ainda que nesta residam há menos de seis meses;
 
-iii) Os trabalhadores nacionais ou de qualquer outro Estado-Membro da União Europeia, do Espaço Económico Europeu, ou de qualquer outro país com o qual Portugal ou a União Europeia tenha celebrado um acordo relativo à livre circulação de pessoas, ou relativo ao estatuto geral de igualdade de direitos e deveres, que se encontrem vinculados por um contrato de trabalho, ainda que de duração inferior a um ano, celebrado com entidade patronal com sede ou estabelecimento nas regiões autónomas e ao abrigo do qual o local de prestação de trabalho seja nas regiões autónomas;
+iii) Os cidadãos nacionais ou de qualquer outro Estado-Membro da União Europeia, do Espaço Económico Europeu, ou de qualquer outro país com o qual Portugal ou a União Europeia tenha celebrado um acordo relativo à livre circulação de pessoas, ou relativo ao estatuto geral de igualdade de direitos e deveres, que se encontrem vinculados por um contrato de trabalho, ainda que de duração inferior a um ano, celebrado com entidade patronal com sede, ou estabelecimento, e atividade nas regiões autónomas e ao abrigo do qual o local de prestação de trabalho seja nas regiões autónomas, ou que sejam, comprovadamente, gerentes de sociedade com sede, ou estabelecimento, e atividade nas regiões autónomas;
 
 iv) Menores de idade que não tenham residência fiscal nas regiões autónomas, desde que um dos progenitores tenha residência habitual na região em causa.
 
 i) «Residência habitual», o local onde uma pessoa singular reside, pelo menos, 183 dias em cada ano civil, em consequência de vínculos pessoais e profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1-A/2026 - Diário da República n.º 3/2026, Suplemento, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-a-2026-998824792), em vigor a partir de 2026-01-07
