@@ -100,4 +100,6 @@
 
 [Anexo IV](anexo-iv/anexo.md)
 
+[Anexo V — Direitos adquiridos dos engenheiros civis para elaborar projetos de arquitetura](anexo-v/anexo.md)
+
 [Assinatura](anexo-v/assinatura.md)
