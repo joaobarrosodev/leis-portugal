@@ -11,3 +11,13 @@
 5 - É concedido um apoio extraordinário às comissões de cogestão de áreas protegidas para implementarem medidas de recuperação de linhas de água, infraestruturas danificadas, contenção de solos e restauro ecológico.
 
 6 - É concedido um apoio extraordinário às entidades gestoras de baldios que foram diretamente afetadas pelos incêndios, para assegurar a realização de ações de recuperação da biodiversidade, reflorestação e recuperação de infraestruturas.
+
+7 - Os baldios podem proceder a melhoramentos relativamente à estimativa prevista no n.º 2 do artigo 2.º, tendo direito ao correspondente apoio, até ao limite de 200 %.
+
+8 - O Governo abre, em 2026, concursos específicos para apoios à reflorestação nas áreas abrangidas pelo presente decreto-lei.
+
+9 - Os concursos previstos no número anterior devem garantir prioridade à reflorestação com espécies autóctones.
+
+10 - As organizações de produtores florestais ou entidades gestoras de áreas florestais atingidas têm direito a candidatar-se a todos os apoios referidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2026 - Diário da República n.º 3/2026, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2026-996007052), em vigor a partir de 2026-01-07

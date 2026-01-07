@@ -50,8 +50,12 @@ c) 10 % do montante é entregue no final da obra, com a apresentação de relat�
 
 16 - A comparticipação mensal referida na alínea c) do n.º 8 é concedida por um prazo máximo de cinco anos, sem prejuízo de, no caso de a pessoa ou de o agregado não ter alternativa habitacional subsequente, a sua situação poder ser sinalizada pelo município como especialmente vulnerável para efeito de acesso a uma solução habitacional ao abrigo do 1.º Direito - Programa de Apoio ao Acesso à Habitação, criado pelo Decreto-Lei n.º 37/2018, de 4 de junho, na sua redação atual, desde que preencha os demais requisitos de elegibilidade.
 
-17 - O apoio financeiro para alojamento urgente e temporário é concedido em situações de necessidade de alojamento imediato e provisório definido e atribuído pelo município, assumindo-se como uma solução intercalar face à solução habitacional definitiva a concretizar por via dos apoios e nos prazos estabelecidos no presente decreto-lei, sendo para o efeito disponibilizada uma comparticipação às autarquias locais destinada a suportar os encargos relativos a:
+17 - O apoio financeiro para alojamento urgente e temporário é concedido em situações de necessidade de alojamento imediato e provisório definido e atribuído pela Segurança Social, assumindo-se como uma solução intercalar face à solução habitacional definitiva a concretizar por via dos apoios e nos prazos estabelecidos no presente decreto-lei:
 
-a) Alojamento em empreendimentos turísticos ou pousadas da juventude e estabelecimentos de alojamento local; ou
+a) O alojamento temporário deve ser assegurado em condições adequadas à preservação das relações familiares e sociais e ao restabelecimento da normalidade do quotidiano das pessoas afetadas pelos incêndios.
 
-b) Arrendamento ou subarrendamento de uma habitação.
+b) O alojamento temporário é da responsabilidade da Segurança Social, assegurando a adequada articulação com as entidades públicas, cooperativas ou sociais.
+
+18 - Têm direito a apoio para a reconstrução de casas de segunda habitação, as vítimas que tenham efetiva ligação às localidades onde estas estavam implantadas, num montante de pelo menos 50 %, até um máximo de € 100 000, podendo o restante ser suportado por uma linha de crédito com garantia estatal e taxa de juro máximo de 3 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2026 - Diário da República n.º 3/2026, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2026-996007052), em vigor a partir de 2026-01-07

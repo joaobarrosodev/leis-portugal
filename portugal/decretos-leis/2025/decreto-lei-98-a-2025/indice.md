@@ -50,6 +50,8 @@
 
 [Artigo 18.º — Linhas e sistemas de apoio a empresas e cooperativas](artigo-0018.md)
 
+[Artigo 18.º-A — Restabelecimento do potencial produtivo no âmbito das atividades económicas](artigo-0018-a.md)
+
 [Artigo 19.º — Valor máximo de apoios a fundo perdido](artigo-0019.md)
 
 #### Secção IV — AGRICULTURA
@@ -70,6 +72,10 @@
 
 [Artigo 26.º — Restabelecimento dos ecossistemas e da floresta](artigo-0026.md)
 
+[Artigo 26.º-A — Parques de receção de salvados](artigo-0026-a.md)
+
+[Artigo 26.º-B — Criação de equipas de sapadores florestais](artigo-0026-b.md)
+
 [Artigo 27.º — Prestação adicional de serviço público](artigo-0027.md)
 
 #### Secção VI — INFRAESTRUTURAS E EQUIPAMENTOS
@@ -80,9 +86,13 @@
 
 [Artigo 29.º-A — Auxílio financeiro e celebração de contratos ou protocolos entre municípios e Comissões de Coordenação e Desenvolvimento Regional, I. P.](artigo-0029-a.md)
 
+[Artigo 29.º-B — Contratos Locais de Desenvolvimento Social](artigo-0029-b.md)
+
 ### Capítulo III — OPERACIONALIZAÇÃO DAS MEDIDAS DE APOIO
 
 [Artigo 30.º — Entidade competente para a atribuição dos apoios](artigo-0030.md)
+
+[Artigo 30.º-A — Reforço de profissionais nos serviços públicos](artigo-0030-a.md)
 
 [Artigo 31.º — Despesas elegíveis](artigo-0031.md)
 
@@ -90,9 +100,29 @@
 
 [Artigo 33.º — Balcão de apoio](artigo-0033.md)
 
-[Artigo 34.º — Disponibilização de informação online](artigo-0034.md)
+[Artigo 33.º-A — Financiamento](artigo-0033-a.md)
+
+[Artigo 34.º — Avaliação e disponibilização de informação online](artigo-0034.md)
+
+### Capítulo IV — Procedimentos pós-incêndios
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2026 - Diário da República n.º 3/2026, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2026-996007052), em vigor a partir de 2026-01-07
+
+[Artigo 34.º-A — Definição de procedimentos pós-incêndios](artigo-0034-a.md)
+
+[Artigo 34.º-B — Entidades envolvidas](artigo-0034-b.md)
+
+[Artigo 34.º-C — Divulgação de procedimentos pós-incêndios](artigo-0034-c.md)
+
+[Artigo 34.º-D — Mecanismos próprios de intervenção](artigo-0034-d.md)
+
+[Artigo 34.º-E — Apoios para as áreas ardidas de menor dimensão](artigo-0034-e.md)
 
 ### Capítulo IV — MEDIDAS EXCECIONAIS DE CONTRATAÇÃO PÚBLICA
+
+### Capítulo V
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2026 - Diário da República n.º 3/2026, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2026-996007052), em vigor a partir de 2026-01-07
 
 [Artigo 35.º — Âmbito das medidas excecionais de contratação pública](artigo-0035.md)
 
@@ -109,6 +139,10 @@
 [Artigo 40.º — Aplicação subsidiária do Código dos Contratos Públicos](artigo-0040.md)
 
 ### Capítulo V — DISPOSIÇÕES COMPLEMENTARES E FINAIS
+
+### Capítulo VI
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 1/2026 - Diário da República n.º 3/2026, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2026-996007052), em vigor a partir de 2026-01-07
 
 [Artigo 41.º — Proibição de cumulação de apoios](artigo-0041.md)
 

@@ -5,3 +5,7 @@
 2 - O incentivo referido no número anterior destina-se, exclusivamente, a apoiar o cumprimento das obrigações retributivas até ao montante da retribuição normal ilíquida do trabalhador, deduzida a contribuição para a segurança social, não podendo ultrapassar o valor de duas vezes a retribuição mínima mensal garantida, acrescido de apoio à alimentação e de apoio ao transporte.
 
 3 - O incentivo não suspende o contrato de trabalho, exceto nos casos de crise empresarial, definidos no artigo 14.º, podendo o empregador encarregar o trabalhador de exercer temporariamente funções não compreendidas na atividade contratada para prevenir ou reparar prejuízo grave para a empresa e cooperativa ou para a sua viabilidade, em resultado dos incêndios rurais.
+
+4 - O não pagamento pontual de todas as obrigações retributivas ao trabalhador determina a suspensão imediata da concessão do incentivo financeiro previsto no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2026 - Diário da República n.º 3/2026, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/lei/1-2026-996007052), em vigor a partir de 2026-01-07
