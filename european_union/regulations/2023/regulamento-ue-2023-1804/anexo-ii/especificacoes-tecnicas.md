@@ -1,30 +1,40 @@
 ### Especificações técnicas
 
-1. Especificações técnicas para o fornecimento de eletricidade aos transportes rodoviários
+0. Definições:
 
-1.1. Pontos de carregamento de potência normal para veículos a motor:
+a) «Instalado», a colocação inicial de todos os equipamentos pertinentes para os pontos de carregamento, incluindo *hardware*, *software* e infraestruturas elétricas conexas, tais como ligações de fornecimento de eletricidade, transformadores e outros sistemas elétricos, a fim de permitir o carregamento de veículos elétricos;
 
-— os pontos de carregamento de potência normal e corrente alternada (CA) para veículos elétricos devem ser equipados, para efeitos de interoperabilidade, pelo menos com tomadas ou conectores de veículos de tipo 2, em conformidade com a norma EN 62196-2:2017.
+b) «Renovado», uma substituição substancial ou completa do equipamento pertinente do ponto de carregamento.
 
-1.2. Pontos de carregamento de alta potência para veículos a motor:
+1.1. Pontos de carregamento de potência normal para veículos elétricos ligeiros:
 
-— os pontos de carregamento de potência normal e corrente contínua (CC) para veículos elétricos devem ser equipados, para efeitos de interoperabilidade, pelo menos com conectores de sistemas de carregamento combinado «Combo 2», em conformidade com a norma EN 62196-3:2014,
+— os pontos de carregamento de potência normal com corrente alternada (CA) para veículos elétricos ligeiros instalados ou renovados a partir de 8 de janeiro de 2026 devem ser equipados, para efeitos de interoperabilidade, pelo menos com tomadas ou conectores de veículos de tipo 2 para carregamento em modo 3, tal como descrito na norma EN IEC 62196-2:2022 ou, se a sua potência for inferior ou igual a 3,7 kW e o seu objetivo principal for o carregamento de veículos elétricos em modo 2, com tomadas conformes com a norma IEC 60884-1:2022; os pontos de carregamento de potência normal com corrente alternada (CA) instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-2:2017 até serem renovados;
 
-— os pontos de carregamento de alta potência e corrente alternada (CA) para veículos elétricos devem ser equipados, para efeitos de interoperabilidade, pelo menos com conectores de tipo 2, em conformidade com a norma EN 62196-2:2017,
+— os pontos de carregamento de potência normal com corrente contínua (CC) para veículos elétricos ligeiros instalados ou renovados a partir de 8 de janeiro de 2026 devem estar equipados, para efeitos de interoperabilidade, pelo menos, com conectores de veículos do sistema de carregamento combinado «Combo 2» para carregamento em modo 4, conforme descrito na norma EN IEC 62196-3:2022; os pontos de carregamento de potência normal com corrente contínua (CC) instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-3:2014 até serem renovados;
 
-— os pontos de carregamento de alta potência e corrente contínua (CC) para veículos elétricos devem ser equipados, para efeitos de interoperabilidade, pelo menos com conectores de sistemas de carregamento combinado «Combo 2», em conformidade com a norma EN 62196-3:2014.
+1.2. Pontos de carregamento de alta potência para veículos elétricos ligeiros:
 
-1.3. Pontos de carregamento para veículos a motor da categoria L:
+— os pontos de carregamento de alta potência com corrente alternada (CA) para veículos elétricos ligeiros instalados ou renovados a partir de 8 de janeiro de 2026 devem estar equipados, para efeitos de interoperabilidade, pelo menos, com conectores de veículos do tipo 2 para carregamento em modo 3, conforme descrito na norma EN IEC 62196-2:2022; os pontos de carregamento de alta potência com corrente alternada (CA) instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-2:2017 até serem renovados;
 
-a) Tomadas ou conectores de veículos de tipo 3A, tal como descritos na norma EN 62196-2:2017 (para carga em modo 3);
+— os pontos de carregamento de alta potência com corrente contínua (CC) para veículos elétricos ligeiros instalados ou renovados a partir de 8 de janeiro de 2026 devem estar equipados, para efeitos de interoperabilidade, pelo menos, com conectores de veículos do sistema de carregamento combinado «Combo 2» para carregamento em modo 4, conforme descrito na norma EN IEC 62196-3:2022; os pontos de carregamento de alta potência com corrente contínua (CC) instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-3:2014 até serem renovados;
 
-b) Tomadas conformes à norma IEC 60884-1:2002**^+^**A1:2006**^+^**A2:2013 (para carga em modo 1 ou modo 2).
+1.3. Pontos de carregamento para veículos elétricos da categoria L:
+
+1.3.1. Os pontos de carregamento de corrente alternada (CA) acessíveis ao público reservados para veículos elétricos da categoria L com potência igual ou inferior a 3,7 kW devem estar equipados, para efeitos de interoperabilidade, pelo menos, com um dos seguintes itens:
+
+a) tomadas ou conectores de veículos do tipo 3A, conforme descrito na norma EN IEC 62196-2:2022 (para carregamento em modo 3);
+
+b) tomadas em conformidade com a norma IEC 60884-1:2022 (para carregamento em modo 1 ou modo 2).
+
+1.3.2. Os pontos de carregamento com corrente alternada (CA) acessíveis ao público reservados para veículos elétricos da categoria L com mais de 3,7 kW instalados ou renovados a partir de 8 de janeiro de 2026 devem estar equipados, para efeitos de interoperabilidade, pelo menos, com tomadas ou conectores de veículos do tipo 2 para carregamento em modo 3, conforme descrito na norma EN IEC 62196-2:2022; os pontos de carregamento com corrente alternada (CA) acessíveis ao público reservados para veículos elétricos da categoria L com mais de 3,7 kW instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-2: 2017 até serem renovados.
+
+1.3.3. Os pontos de carregamento de potência normal e de alta potência com corrente contínua (CC) acessíveis ao público reservados para veículos elétricos da categoria-L instalados ou renovados a partir de 8 de janeiro de 2026 devem estar equipados, para efeitos de interoperabilidade, pelo menos, com conectores de veículos do sistema de carregamento combinado «Combo 2» para carregamento em modo 4, conforme descrito na norma EN IEC 62196-3:2022; os pontos de carregamento de potência normal e de alta potência com corrente contínua (CC) acessíveis ao público instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-3:2014 até serem renovados.
 
 1.4. Pontos de carregamento de potência normal e pontos de carregamento de alta potência para autocarros elétricos:
 
-— os pontos de carregamento de potência normal e os pontos de carregamento de alta potência com corrente alternada (CA) para autocarros elétricos devem ser equipados pelo menos com conectores de tipo 2, em conformidade com a norma EN 62196-2:2017,
+— os pontos de carregamento de potência normal e de alta potência com corrente alternada (CA) para autocarros elétricos instalados ou renovados a partir de 8 de janeiro de 2026 devem estar equipados, para efeitos de interoperabilidade, pelo menos, com conectores de veículos do tipo 2 para carregamento em modo 3, conforme descrito na norma EN IEC 62196-2:2022; os pontos de carregamento de potência normal e de alta potência com corrente alternada (CA) instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-2:2017 até serem renovados;
 
-— os pontos de carregamento de potência normal e os pontos de carregamento de alta potência com corrente contínua (CC) para autocarros elétricos devem ser equipados pelo menos com conectores de sistemas de carregamento combinado "Combo 2", em conformidade com a norma EN 62196-3:2014.
+— os pontos de carregamento de potência normal e de alta potência com corrente contínua (CC) para autocarros elétricos instalados ou renovados a partir de 8 de janeiro de 2026 devem estar equipados, para efeitos de interoperabilidade, pelo menos, com conectores de veículos do sistema de carregamento combinado «Combo 2» para carregamento em modo 4, conforme descrito na norma EN IEC 62196-3:2022; os pontos de carregamento de potência normal e de alta potência com corrente contínua (CC) instalados antes dessa data devem continuar a cumprir a norma EN IEC 62196-3:2014 até serem renovados.
 
 1.5. Os dispositivos automatizados de interface de contacto destinados a ser utilizados nos sistemas de carga condutiva para autocarros elétricos em modo 4, de acordo com a norma EN 61851-23-1:2020, devem ser equipados pelo menos com interfaces mecânicas e elétricas, tal como definido na norma EN 50696:2021, no que respeita:
 
@@ -36,9 +46,17 @@ b) Tomadas conformes à norma IEC 60884-1:2002**^+^**A1:2006**^+^**A2:2013 (para
 
 — e ao dispositivo de conexão automática (*automated connection device* – ACD) montado na infraestrutura do veículo e ligado à parte lateral ou ao tejadilho do veículo.
 
-1.6. Especificações técnicas relativas ao conector para carregamento de veículos elétricos pesados (carregamento de corrente contínua).
+1.6. Pontos de carregamento de alta potência para veículos elétricos pesados:
 
-1.7. Especificações técnicas para o carregamento estático indutivo sem fios de automóveis de passageiros e veículos elétricos ligeiros.
+— os pontos de carregamento de alta potência com corrente contínua (CC) para infraestruturas de carregamento capazes de fornecer eletricidade tanto a veículos elétricos ligeiros como pesados devem estar equipados, para efeitos de interoperabilidade, pelo menos, com conectores de veículos do sistema de carregamento combinado «Combo 2» para carregamento em modo 4, conforme descrito na norma EN IEC 62196-3:2022.
+
+1.7. Especificações técnicas para o carregamento estático indutivo sem fios de veículos elétricos ligeiros:
+
+— EN IEC 61980-1:2021 «Sistemas de transferência de potência sem fios (TPSF) para veículos elétricos — Parte 1: Requisitos gerais»;
+
+— EN IEC 61980-2:2023 «Sistemas de transferência de potência sem fios (TPSF) para veículos elétricos — Parte 2: Requisitos específicos para a comunicação e as atividades dos sistemas de transferência de potência sem fios à base de campos magnéticos (TPSF-CM)»;
+
+— EN IEC 61980-3:2022 «Sistemas de transferência de potência sem fios (TPSF) para veículos elétricos — Parte 3: Requisitos específicos para os sistemas de transferência de potência sem fios à base de campos magnéticos (TPSF-CM)».
 
 1.8. Especificações técnicas para o carregamento estático indutivo sem fios de veículos elétricos pesados.
 
@@ -52,7 +70,9 @@ b) Tomadas conformes à norma IEC 60884-1:2002**^+^**A1:2006**^+^**A2:2013 (para
 
 1.13. Especificações técnicas para o sistema de estradas elétricas de alimentação elétrica aérea dinâmica através de um pantógrafo para veículos elétricos pesados.
 
-1.14. Especificações técnicas para o sistema de estradas elétricas de alimentação elétrica dinâmica ao nível do solo através de carris condutores para automóveis de passageiros elétricos, veículos elétricos ligeiros e veículos elétricos pesados.
+1.14. Especificações técnicas para o sistema de estradas elétricas (ERS) relativas à alimentação elétrica dinâmica ao nível do solo através de carris condutores para veículos elétricos ligeiros e pesados:
+
+— CLC/TS 50717: 2022 «Requisitos técnicos para coletores de corrente destinados aos sistemas de alimentação ao nível do solo de veículos rodoviários em funcionamento».
 
 1.15. Especificações técnicas para a troca de baterias de veículos elétricos da categoria L.
 
@@ -64,7 +84,27 @@ b) Tomadas conformes à norma IEC 60884-1:2002**^+^**A1:2006**^+^**A2:2013 (para
 
 2. Especificações técnicas para o intercâmbio de comunicações no setor do carregamento de veículos elétricos
 
-2.1. Especificações técnicas relativas à comunicação entre o veículo elétrico e o ponto de carregamento (comunicação do veículo para a rede).
+2.1. Especificações técnicas relativas à comunicação entre o veículo elétrico e o ponto de carregamento (comunicação veículo-rede).
+
+2.1.1. Os pontos de carregamento acessíveis ao público com corrente alternada (CA) e corrente contínua (CC) destinados a veículos elétricos ligeiros e pesados instalados ou renovados a partir de 8 de janeiro de 2026, devem cumprir, para efeitos de interoperabilidade, pelo menos as seguintes normas:
+
+— EN ISO 15118-1:2019 «Veículos rodoviários — Interface de comunicação veículo-rede Parte 1: Informações gerais e definição dos casos de utilização»;
+
+— EN ISO 15118-2:2016 «Veículos rodoviários — Interface de comunicação veículo-rede Parte 2: Requisitos de rede e do protocolo de aplicação»;
+
+— EN ISO 15118-3:2016 «Veículos rodoviários — Interface de comunicação veículo-rede Parte 3: Requisitos relativos à camada física e à camada de ligação de dados»;
+
+— EN ISO 15118-4:2019 «Veículos rodoviários — Interface de comunicação veículo-rede Parte 4: Ensaio de conformidade da rede e do protocolo de aplicação»;
+
+— EN ISO 15118-5:2019 «Veículos rodoviários — Interface de comunicação veículo-rede — Parte 5: Ensaio de conformidade da camada física e da camada de ligação de dados».
+
+2.1.2. Os pontos de carregamento acessíveis ao público com corrente alternada (CA) e corrente contínua (CC) destinados a veículos elétricos ligeiros e pesados, instalados ou renovados a partir de 1 de janeiro de 2027, devem cumprir, para efeitos de interoperabilidade, pelo menos, a norma EN ISO 15118-20:2022 «Veículos rodoviários — Interface de comunicação veículo-rede — Parte 20: Requisitos da camada de rede de 2.ª geração e da camada de aplicação». Sempre que esses pontos de carregamento ofereçam serviços de autenticação e autorização automáticas, como o *plug-and-charge*, devem cumprir, para efeitos de interoperabilidade e segurança, tanto a norma EN ISO 15118-2:2016 como a norma EN ISO 15118-20:2022.
+
+2.1.3. Os pontos de carregamento privados com corrente alternada (CA) e corrente contínua (CC) destinados a veículos elétricos ligeiros e pesados, instalados ou renovados a partir de 1 de janeiro de 2027, devem cumprir, para efeitos de interoperabilidade, pelo menos, as seguintes normas:
+
+a) EN IEC 61851-1:2019 «Sistema de carga por condução para veículos elétricos — Parte 1: Requisitos gerais» (para carregamento em modo 2);
+
+b) EN ISO 15118-20:2022 «Veículos rodoviários — Interface de comunicação veículo-rede — Parte 20: Requisitos da camada de rede de 2.ª geração e da camada de aplicação» (para carregamento em modo 3 ou modo 4).
 
 2.2. Especificações técnicas relativas à comunicação entre o ponto de carregamento e o sistema de gestão dos pontos de carregamento (comunicação da retaguarda).
 
@@ -74,15 +114,15 @@ b) Tomadas conformes à norma IEC 60884-1:2002**^+^**A1:2006**^+^**A2:2013 (para
 
 3. Especificações técnicas para o fornecimento de hidrogénio a veículos para o transporte rodoviário
 
-3.1. Os pontos de abastecimento exteriores que fornecem hidrogénio gasoso para utilização como combustível a bordo de veículos a motor devem estar conformes, pelo menos, com os requisitos de interoperabilidade descritos na norma EN 17127:2020.
+3.1. As especificações técnicas dos conectores para pontos de abastecimento que fornecem hidrogénio gasoso (comprimido) para veículos ligeiros devem cumprir, para efeitos de interoperabilidade, pelo menos, os requisitos de interoperabilidade descritos na norma EN 17127:2024.
 
 3.2. As características de qualidade do hidrogénio fornecido pelos pontos de abastecimento de hidrogénio para veículos a motor devem cumprir os requisitos descritos na norma EN 17124:2022. Os métodos para garantir o cumprimento da qualidade do hidrogénio são também descritos na norma.
 
-3.3. O algoritmo de alimentação de combustível deve cumprir os requisitos da norma EN 17127:2020.
+3.3. O algoritmo de abastecimento de hidrogénio deve cumprir os requisitos da norma EN 17127:2024.
 
 3.4. Uma vez concluído o processo de certificação da norma EN ISO 17268:2020, os dispositivos de conexão para veículos a motor para o abastecimento com hidrogénio gasoso devem cumprir pelo menos essa norma.
 
-3.5. Especificações técnicas para conectores para pontos de abastecimento de hidrogénio gasoso (comprimido) para veículos pesados.
+3.5. As especificações técnicas dos conectores para pontos de abastecimento que fornecem hidrogénio gasoso (comprimido) para veículos pesados devem cumprir, para efeitos de interoperabilidade, pelo menos, os requisitos descritos na norma EN 17127:2024.
 
 3.6. Especificações técnicas para conectores para pontos de abastecimento de hidrogénio liquefeito para veículos pesados.
 
@@ -146,6 +186,6 @@ b) Tomadas conformes à norma IEC 60884-1:2002**^+^**A1:2006**^+^**A2:2013 (para
 
 10.2. A "Identificação da compatibilidade dos veículos e das infraestruturas – expressão gráfica para informação ao consumidor sobre a alimentação elétrica do VE" deve cumprir pelo menos a norma EN 17186:2019.
 
-10.3. A metodologia comum para a comparação dos preços unitários dos combustíveis alternativos é estabelecida pelo Regulamento de Execução (UE) 2018/732 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0008)).
+10.3. A metodologia comum para a comparação dos preços unitários dos combustíveis alternativos é estabelecida pelo Regulamento de Execução (UE) 2018/732 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0008)).
 
 10.4. Especificações técnicas para instalações de abastecimento elétrico e de hidrogénio para transporte ferroviário.

@@ -134,6 +134,6 @@ b) Procedimentos pormenorizados que permitam a disponibilização e a acessibili
 
 Os referidos atos de execução são adotados em harmonia com o procedimento de exame a que se refere o artigo 23.º, n.º 2.
 
-Esses atos de execução não prejudicam a Diretiva 2010/40/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0007)) nem os atos delegados e de execução adotados com base na mesma.
+Esses atos de execução não prejudicam a Diretiva 2010/40/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0007)) nem os atos delegados e de execução adotados com base na mesma.
 
 8. Os atos delegados e os atos de execução a que se referem os n.ºs 6 e 7 devem prever períodos transitórios razoáveis antes de as disposições neles contidas, ou as suas alterações, se tornarem vinculativas para os operadores ou proprietários de pontos de carregamento e de pontos de abastecimento para combustíveis alternativos.

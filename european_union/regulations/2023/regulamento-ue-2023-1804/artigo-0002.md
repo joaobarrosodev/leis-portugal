@@ -52,7 +52,7 @@ c) «Combustíveis alternativos não renováveis e combustíveis fósseis de tra
 
 12) «Conector», a interface física entre o ponto de carregamento ou de abastecimento e o veículo através da qual ocorre a transferência de combustível ou energia elétrica;
 
-13) «Transporte aéreo comercial», o transporte aéreo comercial na aceção do artigo 3.º, ponto 24, do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0001));
+13) «Transporte aéreo comercial», o transporte aéreo comercial na aceção do artigo 3.º, ponto 24, do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 14) «Navio porta-contentores», um navio concebido exclusivamente para o transporte de contentores em porões e no convés;
 
@@ -64,7 +64,7 @@ c) «Combustíveis alternativos não renováveis e combustíveis fósseis de tra
 
 18) «Operador da rede de distribuição», um operador da rede de distribuição na aceção do artigo 2.º, ponto 29, da Diretiva (UE) 2019/944;
 
-19) «Distribuidor», um distribuidor na aceção do artigo 3.º, ponto 43, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0002));
+19) «Distribuidor», um distribuidor na aceção do artigo 3.º, ponto 43, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 20) «Dados dinâmicos», os dados que sofrem alterações frequentes ou regulares;
 
@@ -84,7 +84,7 @@ c) «Combustíveis alternativos não renováveis e combustíveis fósseis de tra
 
 28) «Aviação geral», todas as operações de aviação civil, com exceção dos serviços aéreos regulares e das operações de transporte aéreo não regulares contra remuneração ou aluguer;
 
-29) «Arqueação bruta», a arqueação bruta na aceção do artigo 3.º, alínea e), do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0003));
+29) «Arqueação bruta», a arqueação bruta na aceção do artigo 3.º, alínea e), do Regulamento (UE) 2015/757 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 30) «Veículo pesado», um veículo a motor da categoria M2, tal como descrito no artigo 4.º, n.º 1, alínea a), subalínea ii), um veículo a motor da categoria M3, tal como descrito no artigo 4.º, n.º 1, alínea a), subalínea iii), um veículo a motor da categoria N2, tal como descrito no artigo 4.º, n.º 1, alínea b), subalínea ii), ou um veículo a motor da categoria N3, tal como descrito no artigo 4.º, n.º 1, alínea b), subalínea iii), do Regulamento (UE) 2018/858;
 
@@ -110,7 +110,7 @@ c) «Combustíveis alternativos não renováveis e combustíveis fósseis de tra
 
 41) «Navio de passageiros», um navio que transporte mais de 12 passageiros, incluindo navios de cruzeiro, embarcações de passageiros de alta velocidade e navios ro-ro de passageiros;
 
-42) «Serviço de pagamento», um «serviço de pagamento» na aceção do artigo 4.º, ponto 3, da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0004));
+42) «Serviço de pagamento», um «serviço de pagamento» na aceção do artigo 4.º, ponto 3, da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 43) «Veículo híbrido elétrico recarregável», um veículo elétrico com um motor de combustão convencional combinado com um sistema de propulsão elétrica que pode ser carregado a partir de uma fonte de alimentação elétrica externa;
 
@@ -152,7 +152,7 @@ c) «Combustíveis alternativos não renováveis e combustíveis fósseis de tra
 
 62) «Navio ro-ro de passageiros», um navio equipado de forma a permitir o embarque e o desembarque diretos em marcha de veículos rodoviários ou ferroviários, que transporta mais de 12 passageiros;
 
-63) «Zona de estacionamento segura e protegida», uma área de estacionamento acessível aos condutores envolvidos no transporte de mercadorias ou de passageiros, certificada em conformidade com o Regulamento Delegado da Comissão (UE) 2022/1012 ([^5^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0005));
+63) «Zona de estacionamento segura e protegida», uma área de estacionamento acessível aos condutores envolvidos no transporte de mercadorias ou de passageiros, certificada em conformidade com o Regulamento Delegado da Comissão (UE) 2022/1012 ([^5^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 64) «Fornecimento de eletricidade a partir da rede terrestre», o fornecimento de energia elétrica a partir da rede terrestre, através de uma interface fixa ou móvel normalizada, a navios de mar ou a embarcações de navegação interior amarrados no cais;
 

@@ -38,7 +38,7 @@ n) Uma panorâmica da situação, perspetivas e medidas previstas no que diz res
 
 O quadro de ação nacional pode conter os seguintes elementos:
 
-a) Uma panorâmica da situação, perspetivas e medidas previstas no que diz respeito à implantação de infraestruturas para combustíveis alternativos nos portos marítimos, como a eletricidade e o hidrogénio, para os serviços portuários, tal como definido no Regulamento (UE) 2017/352 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/4cbcab6e-6721-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0006));
+a) Uma panorâmica da situação, perspetivas e medidas previstas no que diz respeito à implantação de infraestruturas para combustíveis alternativos nos portos marítimos, como a eletricidade e o hidrogénio, para os serviços portuários, tal como definido no Regulamento (UE) 2017/352 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/5a6f6fd4-fbaa-11f0-8da5-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 b) Metas e medidas nacionais para promover infraestruturas para combustíveis alternativos ao longo das redes rodoviárias que não estão incluídas na rede principal da RTE-T ou na rede global da RTE-T, em especial no que diz respeito aos pontos de carregamento acessíveis ao público;
 
