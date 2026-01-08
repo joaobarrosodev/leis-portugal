@@ -1,87 +1,59 @@
 #### DADOS E RELATÓRIOS
 
-66. Recomenda-se que o relatório do estudo tenha um índice.
+34. Os valores da resistência (kΩ) e os valores do teor de corante (μg/disco), se for caso disso, para o produto químico em estudo, bem como para os controlos positivos e negativos devem ser apresentados sob a forma de uma tabela, incluindo os dados para cada disco individual replicado (experiência) e os valores médios ±do DP. Todas as repetições de experiências devem ser comunicadas. Devem comunicar-se os danos observados nos discos cutâneos relativamente a cada produto químico em estudo.
 
-67. O corpo do relatório deve estar organizado nas seguintes secções e subsecções e conter as informações previstas no presente método:
+35. O relatório de ensaio deve conter as seguintes informações:
 
-68. Deve resumir a conceção do estudo e descrever os métodos utilizados. Deve igualmente salientar os principais resultados, nomeadamente os relativos ao balanço de massas, à natureza e importância dos metabolitos, aos resíduos nos tecidos, à taxa de eliminação, ao potencial de bioacumulação e às diferenças entre os sexos. Deve ser suficientemente pormenorizado para possibilitar a avaliação dos resultados.
+— Substância monocomponente: dados de identificação química, como as denominações IUPAC ou CAS, número CAS, código SMILES ou InChI, fórmula estrutural, pureza, identidade química das impurezas, caso se justifique e seja exequível, etc.;
 
-69. Deve compreender os objetivos, os fundamentos e a conceção do estudo, bem como as referências pertinentes e os eventuais elementos históricos.
+— Substância multicomponentes, UVCB e mistura: caracterizada, na medida do possível, pela identidade química (ver acima), ocorrência quantitativa e pelas propriedades físico-químicas dos componentes;
 
-70. Deve descrever pormenorizadamente todas as informações pertinentes, nomeadamente:
+— Aspeto físico, solubilidade em água e outras propriedades físico-químicas pertinentes;
 
-a) Produto químico em estudo
+— Proveniência e número do lote, se disponíveis;
 
-b) Animais estudados
+— Tratamento do produto químico em estudo/substância de controlo antes do ensaio, se for o caso;
 
-c) Métodos
+— Estabilidade do produto químico em estudo, data-limite de utilização ou data de reanálise, se conhecidas;
 
-1) Justificação das alterações da via ou das condições de exposição eventualmente efetuadas;
+— Condições de armazenagem.
 
-2) Justificação das doses escolhidas;
+— Estipe e sexo;
 
-3) Descrição dos estudos-piloto eventualmente utilizados na conceção experimental dos estudos subsequentes, incluindo os dados de base provenientes dos primeiros;
+— Idade dos animais no momento em que foram dadores;
 
-4) Modo de preparação da solução administrada e tipo de solvente ou veículo, se tiver sido utilizado algum;
+— Proveniência, condições de alojamento, alimentação, etc.;
 
-5) Número de grupos expostos e número de animais por grupo;
+— Pormenores sobre a preparação da pele.
 
-6) Nível e volume das doses (e a atividade correspondente, caso se utilize marcação radioativa);
+— Curvas de calibração da montagem de ensaio;
 
-7) Via(s) e métodos de administração;
+— Curvas de calibração para o ensaio de desempenho de ligação do corante, filtro de banda passante utilizado para a medição da densidade ótica (DO) e linearidade do dispositivo de medição da DO (espetrofotómetro), se for caso disso;
 
-8) Frequência da administração;
+— Pormenores sobre o método de ensaio utilizado na medição das RET;
 
-9) Período de jejum (se for o caso);
+— Pormenores sobre o método de ensaio utilizado na medição da ligação do corante, se tiver sido o caso;
 
-10) Radioatividade total por animal;
+— Doses de ensaio utilizadas, duração do(s) período(s) de exposição e temperatura(s) de exposição;
 
-11) Manipulação dos animais;
+— Informações pormenorizadas sobre o procedimento de lavagem utilizado após o período de exposição;
 
-12) Colheita e tratamento das amostras;
+— Número de replicados cutâneos utilizados para cada produto químico em estudo (controlos positivos e negativos);
 
-13) Métodos analíticos utilizados na separação, quantificação e identificação de metabolitos;
+— Descrição de eventuais modificações na execução do ensaio;
 
-14) Limites de deteção dos métodos utilizados;
+— Referência a dados anteriormente publicados sobre o modelo; tal deve incluir, nomeadamente, o seguinte:
 
-15) Outras medições e protocolos experimentais utilizados (incluindo a validação dos métodos de análise dos metabolitos).
+i) Aceitabilidade dos valores do controlo positivo e negativo de RET (em kΩ), por referência aos intervalos de resistência do controlo positivo e negativo,
 
-d) Análise estatística
+ii) Aceitabilidade dos valores do controlo positivo e negativo do teor de corante (em μg/disco) por referência a concentrações de corante de controlo positivo e negativo,
 
-71. Os dados devem ser resumidos e ser apresentados em quadros, juntamente com uma avaliação estatística adequada, e ser complementados por uma explicação no campo de texto correspondente. Os dados das contagens de radioatividade devem ser resumidos e ser apresentados da maneira mais adequada ao estudo – normalmente em microgramas ou miligramas equivalentes por massa de amostra, embora possam utilizar-se outras unidades. Devem inserir-se gráficos ilustrativos dos resultados, reproduzir-se os dados cromatográficos e espetrométricos representativos, identificar-se e quantificar-se os metabolitos, especificando a estrutura molecular dos mesmos, e propor-se as vias metabólicas correspondentes. Esta secção deve ainda conter os seguintes elementos que se justifiquem:
+iii) Aceitabilidade dos resultados do ensaio por referência à variabilidade histórica entre os replicados do disco cutâneo,
 
-1) Quantidade e percentagem de recuperação de radioatividade na urina, nas fezes, no ar expirado e na lavagem (urina e fezes) da gaiola;
+— Descrição do modelo de critérios de decisão/previsão aplicado.
 
-— nos estudos por via dérmica, devem incluir-se igualmente dados relativos à recuperação do produto químico em estudo na pele exposta e nas lavagens da pele, dados relativos à radioatividade residual na cobertura de proteção da pele e na unidade metabólica e os resultados do estudo de lavagem da pele. Para mais informações, ver os pontos 74 a 77,
+— Quadro dos dados correspondentes aos ensaios específicos de determinação da RET e de ligação dos corantes (se for caso disso) para cada produto químico em estudo e controlos, para cada série de ensaios (experiências) e cada replicado de disco cutâneo (animais individuais e amostras individuais de pele), médias, DS e CV;
 
-— nos estudos por via inalatória, devem incluir-se igualmente dados relativos à recuperação do produto químico em estudo nos pulmões e nos tecidos nasais (8). Para mais informações, ver o ponto 78;
+— Descrição dos efeitos eventualmente observados;
 
-2) Distribuição pelos tecidos, expressa em percentagem da dose administrada e em concentração (microgramas equivalentes por grama de tecido), e razões tecido/sangue e tecido/plasma;
-
-3) Balanço de matérias referente a cada estudo no qual sejam analisados os tecidos corporais e as excreções;
-
-4) Concentrações no plasma e parâmetros toxicocinéticos (biodisponibilidade, AUC, Cmax, Tmax, eliminação, meia vida) depois da administração pela(s) via(s) de exposição correspondente(s);
-
-5) Taxa e grau de absorção do produto químico em estudo depois da administração pela(s) via(s) de exposição correspondente(s);
-
-6) Quantidades do produto químico em estudo e de metabolitos (em percentagem da dose administrada) recolhidas nas excreções;
-
-7) Referência aos dados por animal apresentados em apêndice para todos os parâmetros medidos (por exemplo, dose administrada, percentagem de recuperação, concentrações, parâmetros toxicocinéticos, etc.);
-
-8) Figura com as vias metabólicas propostas e com as estruturas moleculares dos metabolitos.
-
-72. Elementos a constar desta secção:
-
-1) Proposta de via metabólica baseada nos resultados do metabolismo e da eliminação do produto químico em estudo;
-
-2) Discussão das eventuais diferenças ligadas à espécie ou ao sexo no que respeita à eliminação e/ou biotransformação do produto químico em estudo;
-
-3) Quadros e discussão relativos à identificação e importância dos metabolitos, às taxas de eliminação, ao potencial de bioacumulação e ao nível de resíduos do composto parental e/ou do(s) metabolito(s) deste nos tecidos, bem como a eventuais alterações dos parâmetros toxicocinéticos em função da dose;
-
-4) Dados toxicocinéticos pertinentes obtidos em estudos de toxicidade;
-
-5) Conclusão concisa, fundamentada nos resultados do estudo;
-
-6) As subsecções suplementares eventualmente necessárias.
-
-73. Pode inserir-se outras secções para incluir informações bibliográficas, quadros, figuras, apêndices, etc. complementares.
+— Classificação atribuída, mencionando o modelo de previsão ou os critérios de decisão utilizados.

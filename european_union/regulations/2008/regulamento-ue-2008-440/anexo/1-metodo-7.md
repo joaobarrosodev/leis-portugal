@@ -1,137 +1,75 @@
 #### 1. MÉTODO
 
-O presente método, que utiliza a cromatografia de permeação em gel, é idêntico ao método OCDE TG 119 (1996). Os respectivos fundamentos e outras informações técnicas são apresentados nas referências.
+O presente método descreve um procedimento para medição do diâmetro médio geométrico ponderado em função do comprimento (LWGMD) de lotes de fibras minerais artificiais (FMA). Dado que o LWGMD do material terá uma probabilidade de 95 % de se encontrar no interior dos níveis de confiança a 95 % (LWGMD ± dois desvios-padrão) da amostra, o valor apresentado (resultado do teste) será o valor inferior do intervalo de confiança a 95 % da amostra (ou seja, LWGMD — 2 desvios-padrão). O método baseia-se numa actualização (Junho de 1994) de um projecto de procedimento industrial do HSE (Departamento de Saúde e Segurança Britânico) adoptado numa reunião entre o ECFIA e o HSE em Chester, em 26/9/93, e desenvolvido para e por um segundo ensaio interlaboratorial (1, 2). Este método de medição pode ser utilizado para caracterizar o diâmetro das fibras em lotes de substâncias ou produtos que contenham FMA, nomeadamente fibras cerâmicas refractárias (FCR), fibras vítricas artificiais (FVA), fibras cristalinas e fibras policristalinas.
 
-Tendo em conta a diversidade das propriedades dos biopolímeros, torna-se impossível descrever um único método que estabeleça de modo preciso as condições de separação e avaliação dos mesmos, abrangendo todas as possibilidades e especificidades. Muitos sistemas poliméricos complexos, nomeadamente, não são analisáveis por cromatografia de permeação em gel (GPC). Nos casos em que o recurso a esta técnica não se afigure viável, a massa molecular pode ser determinada através de outros métodos (ver apêndice), devendo documentar-se e justificar-se a opção utilizada.
+A ponderação em função do comprimento é uma forma de compensar o efeito de distribuição dos diâmetros causada pela quebra das fibras longas durante a amostragem ou manuseamento dos materiais. Na medição da distribuição por tamanhos do diâmetro das FMA utilizam-se métodos estatísticos geométricos (média geométrica), visto que essa distribuição se aproxima geralmente da distribuição logarítmica normal.
 
-O método descrito baseia-se na norma DIN 55672 (1); esta última contém informações pormenorizadas sobre o modo de execução do ensaio e a avaliação dos respectivos resultados. Caso seja necessário alterar determinadas condições do processo experimental, deve apresentar-se a devida justificação. Podem utilizar-se outras normas, na condição de apresentar as respectivas referências. O método descrito utiliza, para fins de calibração, amostras de poliestireno de polidispersibilidade conhecida, podendo ser necessário efectuar alterações de modo a torná-lo adequado a determinados polímeros, nomeadamente polímeros hidrossolúveis e polímeros reticulados de cadeia longa.
+A medição do comprimento em complemento da medição do diâmetro é tediosa e demorada, mas se se medirem apenas as fibras que tocam uma linha infinitamente fina em cada campo de visão do miscroscópio electrónico, a probabilidade de que uma determinada fibra seja seleccionada é proporcional ao seu comprimento. Na medida em que esse facto resolve a questão do comprimento e da sua ponderação nos cálculos, a única medição necessária é a do diâmetro, e o LWGMD-2SD pode ser calculado como se descreve.
 
-Por convenção, considera-se baixa uma massa molecular inferior a 1 000 dalton.
+**Partícula**: Um objecto em que a relação do comprimento com a espessura é menor do que 3:1.
 
-A massa molecular média em função do número de moles, Mn, e a massa molecular média relativa à massa das espécies, Mw, são determinadas por recurso às equações:
+**Fibra**: Um objecto em que a relação do comprimento com a espessura (razão de forma) é igual ou superior a 3:1.
 
-em que:
+O método foi concebido para a análise da distribuição dos diâmetros nos casos em que o diâmetro médio varia entre 0,5 μm e 6 μm. Os diâmetros superiores podem ser medidos utilizando a microscopia electrónica com menor ampliação, mas o método terá limitações cada vez maiores quanto mais finas sejam as fibras, pelo que se recomenda, quando o diâmetro médio for inferior a 0,5 μm, a utilização de um microscópio electrónico de transmissão (MET) para a medição do diâmetro das fibras.
 
-| Hi | = | é a intensidade do sinal do detector correspondente ao volume de retenção Vj, contado a partir da linha de base, |
-| --- | --- | --- |
+Retira-se um determinado número de amostras representativas das mantas de fibra ou dos lotes de fibras soltas. Reduz-se o comprimento das fibras através de um procedimento de esmagamento e dilui-se em água uma subamostra representativa. Extraem-se aliquotas que são filtradas em filtro de policarbonato com uma dimensão de poro de 0,2 μm e preparadas para serem examinadas utilizando técnicas de microscopia electrónica de varrimento (MEV). O diâmetro das fibras é medido com uma ampliação de 10 000 x ou superior ([^1^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0007)) utilizando o método da intersecção com uma linha para obtenção de uma estimativa do diâmetro médio não afectada de erro sistemático. O limite inferior do intervalo de confiança a 95 % (com base num teste unicaudal) é calculado para obter uma estimativa do valor inferior da média geométrica do diâmetro das fibras presentes no material.
 
-| Mi | = | é a massa molecular da fracção do polímero correspondente ao volume de retenção Vi, e n é o número de pontos obtidos experimentalmente. |
-| --- | --- | --- |
+A exposição física às fibras em suspensão no ar deve ser reduzida ao mínimo, pelo que o manuseamento das fibras secas deve ser feito em câmara de fluxo laminar (*hotte*) ou caixa de luvas. A exposição física deve ser objecto de seguimento periódico que permita avaliar a eficácia dos métodos de controlo. Durante o manuseamento de FMA, devem ser utilizadas luvas descartáveis, para reduzir a irritação da pele e para evitar a contaminação cruzada.
 
-A amplitude da distribuição de massas moleculares, que constitui uma medida da dispersibilidade do sistema, é dada pelo quociente Mw/Mn.
+— Prensa (capaz de produzir 10 MPa) e cadinhos,
 
-Uma vez que a cromatografia de permeação em gel constitui um método relativo deve efectuar-se uma calibração. Para tal, podem utilizar-se padrões de poliestireno de cadeia linear, com uma distribuição limitada, e massas moleculares médias (Mn e Mw) e distribuição de massas moleculares conhecidas. A curva de calibração apenas pode ser utilizada na determinação da massa molecular da amostra desconhecida caso as condições de separação da referida amostra e dos padrões tenham sido seleccionadas de modo idêntico.
+— Filtros capilares de policarbonato com diâmetro de poro de 0,2 μm (25 mm de diâmetro),
 
-Uma determinada relação entre a massa molecular e o volume de eluição apenas é válida nas condições específicas de cada ensaio. Estas últimas incluem, nomeadamente, a temperatura, o tipo de solvente (ou mistura de solventes), as condições cromatográficas e a coluna ou sistema de colunas de separação.
+— Filtro de membranas em éster de celulose com diâmetro de poro de 5 μm, para suporte durante a filtração,
 
-As massas moleculares da amostra determinadas pelo método em causa constituem valores relativos, sendo designadas «massas moleculares em equivalentes de poliestireno». Tal facto significa que as massas moleculares podem apresentar desvios relativamente aos valores absolutos em função das diferenças estruturais e químicas entre a amostra e os padrões. Caso se utilizem outros padrões, nomeadamente polietilenoglicol, óxido de polietileno, metracrilato de polimetilo ou ácido poliacrílico, devem justificar-se os motivos.
+— Aparelho de filtração em vidro (ou sistema de filtração descartável) que aceite filtros de 25 mm de diâmetro (p.ex.: sistema de microanálise em vidro da Millipore, tipo XX10 025 00),
 
-A determinação da distribuição das massas moleculares, bem como das massas moleculares médias da amostra (Mn Mw), pode fazer-se por recurso à cromatografia de permeação em gel, que consiste numa variante da cromatografia líquida em que a amostra é separada em função dos volumes hidrodinâmicos dos diversos componentes (2).
+— Água recém-destilada filtrada a 0,2 μm para remoção dos microorganismos,
 
-A separação é efectuada por passagem através de uma coluna cujo enchimento consiste num material poroso, de modo geral um gel orgânico. As moléculas de dimensões mais reduzidas passam através dos poros, sendo as restantes excluídas. A fixação das moléculas de maiores dimensões é, pois, menor, sendo eluídas em primeiro lugar. As moléculas de dimensões médias passam através de alguns poros, sendo eluídas numa fase posterior. Finalmente, as moléculas de dimensões mais reduzidas, que possuem um raio hidrodinâmico inferior ao dos poros do gel, penetram estes últimos, sendo eluídas em último lugar.
+— Aparelho de revestimento a quente com eléctrodo em ouro ou ouro/paládio,
 
-Em condições ideais, a separação é determinada apenas pelas dimensões das moléculas, embora, na prática, seja difícil evitar algumas interferências devidas à absorção. A não uniformidade do enchimento e a existência de volumes mortos poderão induzir problemas complementares (2).
+— Microscópio electrónico de varrimento com capacidade de resolução a 10 nm e com ampliação de 10 000 x,
 
-A detecção pode ser efectuada com base no índice de refracção ou por absorção no ultravioleta, originando uma curva de distribuição simples. Todavia, de modo a atribuir valores de massa molecular aos vários pontos da curva, é necessário efectuar uma calibração por recurso a polímeros de massa molecular conhecida e, se possível, de estrutura similar, nomeadamente padrões de poliestireno. A curva resultante da representação gráfica da quantidade, expressa em massa, das diversas espécies eluídas em função do logaritmo da massa molecular deve exibir uma distribuição de Gauss, por vezes distorcida por uma ligeira assimetria na região das massas moleculares mais reduzidas.
+— Diversos: espátulas, lâmina de bisturi tipo 24, tesouras, tubos de MEV, cola ou fita adesiva de carbono, prata coloidal,
 
-O teor de espécies de baixa massa molecular é determinado a partir da curva. O respectivo cálculo preciso depende da reprodução do comportamento do polímero por parte das referidas espécies, por unidade de massa.
+— Sonda de ultra-sons ou banho ultra-sónico de bancada,
 
-A repetibilidade (desvio-padrão relativo) do volume de eluição deve ser superior a 0,3 %. Se um cromatograma elaborado em função do tempo não corresponder aos critérios *supra* deve assegurar-se a necessária repetibilidade da análise mediante correcção por recurso a um padrão interno (1). As polidispersões dependem da massa molecular de cada padrão. No caso da utilização de padrões de poliestireno, os valores característicos são os seguintes:
+— Amostrador ou sonda para recolha de amostras cilíndricas das mantas de FMA.
 
-Mp < 2 000 Mw/Mn < 1,20
+No caso das mantas e placas, um amostrador ou sonda de 25 mm de diâmetro é utilizado para a recolha de amostras em toda a secção. Essas amostras devem ser igualmente espaçadas por toda a largura nas peças pequenas ou retiradas aleatoriamente de diversas áreas quando as peças sejam longas. O mesmo equipamento pode ser utilizado para retirar amostras aleatórias no caso de fibras soltas. Quando possível, devem ser retiradas seis amostras, por forma a reflectir as variações espaciais do material.
 
-2 000 ≤ Mp ≤ 10^6^ Mw/Mn < 1,05
+Esmaga-se as seis amostras num cadinho de 50 mm de diâmetro a 10 MPa. O material é re-homogeneizado com uma espátula e prensado uma segunda vez a 10 Mpa, podendo depois ser removido do cadinho e armazenado num frasco de vidro selado.
 
-Mp > 10^6^ Mw/Mn < 1,20
+Se necessário, qualquer ligante orgânico poderá ser removido colocando a fibra numa estufa a 450 °C durante cerca de uma hora.
 
-(Mp representa a massa molecular do padrão correspondente ao máximo do pico).
+Formar um cone e dividir em quatro para obter subamostras (este passo deve ser realizado em câmara de fluxo laminar).
 
-Os padrões de poliestireno são dissolvidos, com agitação, no eluente escolhido, tendo em conta as recomendações do fabricante.
+Utilizando uma espátula, adicionar uma pequena quantidade (< 0,5 g) de amostra a 100 ml de água acabada de destilar e filtrada através de um filtro de membrana de 0,2 μm (poderão ser utilizadas fontes alternativas de água ultrapura, desde que se demonstre que a sua qualidade é satisfatória). Dispersar totalmente utilizando uma sonda de ultra-sons com uma potência de 100 W regulada de forma a produzir cavitação. (Se esse tipo de sonda não estiver disponível, utilizar o seguinte método: agitar e inverter a amostra repetidamente durante 30 segundos; passar por ultra-sons num banho ultra-sónico de bancada durante cinco minutos; voltar a agitar e inverter repetidamente durante mais 30 segundos).
 
-As concentrações dos padrões dependem de vários factores, nomeadamente o volume de injecção, a viscosidade da solução e a sensibilidade do detector. Deve adaptar-se o volume de injecção máximo ao comprimento da coluna, de modo a evitar uma sobrecarga. Os volumes de injecção característicos de separações analíticas por cromatografia de permeação em gel com uma coluna de 30 cm × 7,8 mm situam-se, de modo geral, entre 40 e 100 μl. É possível injectar volumes superiores, que não devem, contudo, exceder 250 μl. Antes de calibrar a coluna, deve determinar-se o rácio adequado volume de injecção/concentração.
+Imediatamente após a dispersão da fibra, remover um determinado número de aliquotas (p.ex.: três aliquotas de 3, 6 e 10 ml) utilizando uma pipeta de boca larga (com uma capacidade de 2 a 5 ml).
 
-De modo geral, as condições atrás referidas são também aplicáveis à preparação das soluções de amostra. Esta última é dissolvida num solvente adequado, nomeadamente tetra-hidrofurano (THF), sob agitação cuidadosa. Em caso algum deverá utilizar-se um banho de ultra-sons. Se necessário, a solução de amostra pode ser purificada por passagem através de um filtro de membrana, cujos poros deverão ter dimensões compreendidas entre 0,2 e 2 μm.
+Filtrar todas as aliquotas em vácuo através de um filtro de policarbonato com poro de 0,2 μm, suportado por um filtro de suporte MEC com poro de 5 μm, utilizando um funil de filtração em vidro de 25 mm com um reservatório cilíndrico. Colocam-se primeiro cerca de 5 ml da água destilada filtrada no funil e a aliquota é depois lentamente pipetada para a água com a ponta da pipeta abaixo do menisco. A pipeta e o reservatório devem ser cuidadosamente lavadas depois de pipetar, dado que as fibras mais finas têm tendência para se concentrarem perto da superfície.
 
-Deve referir-se no relatório final a eventual presença de partículas não dissolvidas, que poderão conter espécies de massa molecular superior. Deve utilizar-se um método adequado para determinar a percentagem ponderal das partículas em causa. As soluções devem ser utilizadas nas 24 horas subsequentes à sua preparação.
+Remover cuidadosamente o filtro e separá-lo do filtro de suporte antes de o colocar num recipiente para secagem.
 
-No que respeita ao teor de espécies com M < 1 000, torna-se geralmente necessário introduzir uma correcção destinada a ter em conta a presença de componentes específicos não poliméricos (nomeadamente impurezas e aditivos), excepto no caso de o teor determinado ser inferior a 1 %. A referida correcção pode ser efectuada por análise directa da solução de polímero ou da solução obtida após a eluição cromatográfica.
+Cortar uma secção de um quarto ou metade do filtrado com uma lâmina de bisturi de tipo 24, fazendo movimentos laterais durante o corte. Colar cuidadosamente a secção cortada num suporte de SEM utilizando fita ou cola de carbono. Aplicar prata coloidal em pelo menos três sítios para melhorar o contacto eléctrico entre a borda do filtro e o suporte. Quando a cola/prata coloidal estiverem secos, revestir a superfície do depósito a quente com aproximadamente 50 nm de ouro ou de ouro/paládio.
 
-Se a solução obtida por eluição cromatográfica for demasiado diluída para permitir a análise, deverá ser concentrada, podendo ser necessário evaporá-la à secura, redissolvendo o resíduo. A concentração deve ser efectuada em condições que assegurem a não concorrência de alterações na solução eluída. O tratamento desta depende do método analítico utilizado para a análise quantitativa.
+A calibração do MEV deve ser verificada pelo menos uma vez por semana (idealmente uma vez por dia) utilizando uma grelha de calibração normalizada. A calibração deve ser verificada utilizando uma amostra-padrão, e se o valor medido (MEV) não se encontrar num intervalo de ± 2 % do respectivo valor, o MEV deve ser novamente calibrado e o procedimento de verificação deve ser repetido.
 
-O equipamento de cromatografia de permeação em gel inclui os seguintes componentes:
+O MEV deve ter uma resolução que permita um diâmetro mínimo de campo de pelo menos 0,2 μm, utilizando uma matriz de amostra real, com uma ampliação de 2 000 x.
 
-— reservatório de solvente,
+O MEV deve ser operado com uma ampliação de 10 000 x ([^2^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0008)) em condições que permitam uma boa resolução, com imagem aceitável, a baixas velocidades de varrimento, por exemplo de 5 segundos por imagem. Embora os parâmetros operacionais de diferentes MEV possam variar, em geral obtém-se a melhor visibilidade e resolução, em materiais de peso atómico relativamente baixo, utilizando voltagens de aceleração de 5-10 keV e trabalhando com um pequeno diâmetro de feixe (*spot size*) e com uma distância de trabalho curta. Dado que se vai utilizar a linha mediana como referência, deve utilizar-se uma inclinação de 0º, para evitar a necessidade de voltar a focar ou, no caso de MEV com um módulo eucêntrico, utilizar a distância de trabalho eucêntrica. Pode trabalhar-se com menor ampliação desde que o material não contenha nenhuma fibra de pequeno diâmetro e que o diâmetro das fibras seja grande (> 5 μm).
 
-— desgaseificador (se adequado),
+A amostra deve ser inicialmente examinada com baixa ampliação para verificar se não existem aglomerados de fibras de grandes dimensões e para avaliar a densidade de fibras na amostra. Caso haja muita aglomeração, recomenda-se a preparação de uma nova amostra.
 
-— bomba,
+Para fins de exactidão estatística, é necessário proceder à medição de um número mínimo de fibras, pelo que poderá parecer desejável dispor de maior densidade de fibras, na medida em que o exame de campos vazios leva tempo e não contribui em nada para a análise. No entanto, se o filtro estiver sobrecarregado, torna-se difícil medir o diâmetro de todas as fibras e as fibras de menor diâmetro podem ser escondidas por outras de maior diâmetro.
 
-— amortecedor de pulsações (se adequado),
+Uma densidade de fibras superior a 150 fibras por milímetro linear poderá resultar numa sobreestimação do LWGMD. Por outro lado, a baixa concentração de fibras aumentará o tempo necessário para a análise, pelo que frequentemente é mais útil preparar uma nova amostra com uma densidade de fibras próxima da ideal do que persistir nas contagens de filtros em que a concentração de fibras é baixa. A densidade ideal das fibras deverá resultar, em média, em uma ou duas fibras que podem ser medidas por cada campo de visão, com uma ampliação de 5 000 x. A densidade ideal depende, contudo, do diâmetro das fibras, pelo que é necessário que o operador utilize a sua experiência e discernimento para decidir se a densidade de fibras está ou não próxima do ideal.
 
-— sistema de injecção,
+Só devem ser contadas as fibras que toquem (ou interceptem) uma linha (infinitamente) fina traçada no ecrã do MEV. Para tal, deve ser traçada no centro do ecrã uma linha horizontal (ou vertical).
 
-— colunas cromatográficas,
+Em alternativa, pode colocar-se um ponto no centro do ecrã e proceder depois a um exame linear contínuo ao longo do filtro numa determinada direcção. O diâmetro de todas as fibras com uma razão de forma superior a 3:1 que toquem ou interceptem esse ponto deverá ser medido e registado.
 
-— detector,
+Recomenda-se que sejam medidas pelo menos 300 fibras. Cada fibra deve ser medida uma única vez no ponto de intersecção com o ponto ou linha traçados no ecrã (ou perto do ponto de intersecção se a parede exterior da fibra estiver escondida). Caso se encontrem fibras de secção irregular, deve ser feita uma medição que represente o diâmetro médio da fibra. Os pontos de medição na parede exterior da fibra devem ser cuidadosamente definidos antes da medição da distância que separa os dois pontos opostos. A medição pode ser efectuada em linha, no ecrã, ou *a posteriori*, em imagens armazenadas ou fotografias. Recomenda-se a utilização de sistemas semi-automáticos de medição em imagens que transferem os dados directamente para uma folha de cálculo, na medida em que permitem poupar tempo, eliminar os erros de transcrição e automatizar o processo de cálculo.
 
-— medidor de caudal (se adequado),
-
-— sistema de registo e processamento de dados,
-
-— recipiente para resíduos.
-
-Deve assegurar-se o carácter inerte do sistema cromatográfico em relação aos solventes utilizados (nomeadamente no caso da utilização de capilares de aço com THF).
-
-Introduz-se na coluna um determinado volume de solução de amostra, manualmente ou por intermédio de um amostrador automático, numa zona bem definida. No caso da introdução manual, a compressão do êmbolo ou a retirada da seringa demasiado rápidas poderão determinar alterações na distribuição de massas moleculares obtida. O sistema de aporte de solvente deve ser uniforme, recorrendo, se possível, a um amortecedor de pulsações. O caudal deve ser da ordem de 1 ml/min.
-
-Em função do tipo de amostra, os polímeros são analisados por recurso a uma única coluna ou a diversas colunas ligadas em série. Encontram-se disponíveis nos circuitos comerciais colunas de materiais porosos com propriedades (por exemplo, dimensões dos poros, limites de exclusão) bem definidas. A selecção do gel a utilizar, bem como do comprimento da coluna, depende das propriedades da amostra (volumes hidrodinâmicos, distribuição das massas moleculares) e das condições específicas de separação, nomeadamente o tipo de solvente utilizado, a temperatura e o caudal (1) (2) (3).
-
-Deve caracterizar-se a coluna ou sistema de colunas a utilizar na separação pelo respectivo número de pratos teóricos. No caso da utilização de THF como solvente de eluição, introduzir uma solução de etilbenzeno ou outro soluto apolar adequado numa coluna de comprimento conhecido. O número de pratos teóricos é dado pela equação:
-
-|  | ou |  |
-| --- | --- | --- |
-
-em que:
-
-| N | = | representa o número de pratos teóricos, |
-| --- | --- | --- |
-
-| Ve | = | representa o volume de eluição correspondente ao máximo do pico, |
-| --- | --- | --- |
-
-| W | = | representa a largura da base do pico, |
-| --- | --- | --- |
-
-| W1/2 | = | representa a largura do pico a meia altura. |
-| --- | --- | --- |
-
-Além do número de pratos teóricos, que determina a largura das bandas, a eficiência de separação, obtida a partir do declive da curva de calibração, desempenha também um papel importante. A eficiência de separação de uma coluna é dada por:
-
-em que
-
-| Ve, Mx | = | representa o volume de eluição de uma fracção de poliestireno com massa molecular Mx e |
-| --- | --- | --- |
-
-| Ve,(10Mx) | = | representa o volume de eluição de uma fracção de poliestireno com massa molecular dez vezes superior. |
-| --- | --- | --- |
-
-A resolução do sistema é geralmente definida do seguinte modo:
-
-em que
-
-| Ve1, Ve2 | = | representam os volumes de eluição dos dois padrões de poliestireno, correspondentes ao máximo dos picos, |
-| --- | --- | --- |
-
-| W1, W2 | = | representam a largura da base dos picos, e |
-| --- | --- | --- |
-
-| M1, M2 | = | representam as massas moleculares correspondentes aos máximos dos picos, devendo diferir num factor de 10. |
-| --- | --- | --- |
-
-O valor R do sistema de colunas deve ser superior a 1,7 (4).
-
-Todos os solventes devem possuir um elevado grau de pureza (no caso do THF, o grau de pureza deve ser de 99,5 %). As dimensões do reservatório de solvente (que pode, se necessário, encontrar-se sob atmosfera inerte) devem ser suficientes para permitir a calibração da coluna e a realização de diversas análises. O solvente deve ser desgaseificado antes da sua introdução na coluna por intermédio da bomba.
-
-A temperatura dos componentes críticos internos (septo de injecção, colunas, detector e tubagens) deve ser constante e adequada ao solvente escolhido.
-
-A função do detector consiste no registo quantitativo da concentração da amostra eluída da coluna. De modo a evitar o alargamento dos picos, o volume da célula de detecção deve ser tão reduzido quanto possível, não devendo exceder 10 μl, excepto no caso dos detectores de difusão de radiações e de viscosidade. O método de detecção mais corrente consiste na refractometria diferencial. Todavia, se as propriedades específicas da amostra ou do solvente de eluição o justificarem, podem utilizar-se outros tipos de detectores, nomeadamente de radiação ultravioleta/visível, infravermelha e detectores de viscosidade.
+As extremidades das fibras mais longas devem ser observadas a baixa ampliação para verificar se não estão a encaracolar de volta para o campo de visão, por forma a garantir que só sejam medidas uma única vez.

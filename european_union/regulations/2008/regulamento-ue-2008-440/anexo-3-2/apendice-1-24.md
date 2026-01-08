@@ -1,27 +1,31 @@
 #### Apêndice 1
 
-**Ingrediente ativo (ou substância ativa)**: material destinado a produzir um efeito biológico específico (p. ex., combate aos insetos e às doenças das plantas, controlo das sementes na zona de tratamento); também designado por ingrediente tecnicamente ativo ou substância tecnicamente ativa.
+No âmbito do presente método de ensaio, aplicam-se as seguintes definições:
 
 **Produto químico**: uma substância ou mistura.
 
-**Produtos para proteção de plantas, ou produtos fitofarmacêuticos, ou pesticidas**: produtos com uma actividade biológica específica, utilizados intencionalmente para proteger as culturas alimentares das pestes (p. ex., doenças provocadas por fungos, insectos e plantas competidoras).
+**Período de acondicionamento**: período utilizado para estabilizar a componente microbiana do sedimento e eliminar, por exemplo, o amoníaco proveniente dos componentes deste; tem lugar antes do enriquecimento do sedimento com o produto químico em estudo. Geralmente, a água sobrenadante é eliminada após o condicionamento.
 
-**ECx (concentração com x % de efeitos) ou ERx (dose com x % de efeitos)**: concentração ou dose que produz uma alteração indesejável de x % no parâmetro-alvo do ensaio, relativamente ao controlo (p. ex., uma redução de 25 % ou de 50 % na germinação, no peso dos rebentos, no número de plantas presentes no final, ou um aumento dos danos observados, constituem, respetivamente, uma EC25/ER25 ou EC50/ER50).
+**ECx**: concentração do produto químico em estudo no sedimento que resulta num efeito de x % (por exemplo: 50 %) num parâmetro biológico, num determinado período de exposição.
 
-**Germinação**: aparecimento dos cotilédones acima da superfície do solo.
+**Período de equilibração**: período utilizado para permitir a distribuição do produto químico em estudo entre a fase sólida, a água dos poros e a água sobrenadante; tem lugar após o enriquecimento dos sedimentos com o produto químico em estudo e antes da introdução dos organismos de ensaio.
 
-**Formulação**: produto de formulação comercial que contém a substância ativa (ingrediente ativo); também designado por preparação final ([^94^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0222)) ou produto para utilização final.
+**Fase de exposição**: período durante o qual os organismos de ensaio são expostos ao produto químico em estudo.
 
-**LOEC (menor concentração comnefeitos observados)**: concentração mais baixa do produto químico em estudo à qual se observa um efeito. No presente ensaio, a concentração correspondente à LOEC tem um efeito estatisticamente significativo (p < 0,05) num dado período de exposição, comparativamente com o controlo, e é mais elevada que a NOEC.
+**Sedimentos formulados** (também conhecidos por reconstituídos, artificiais ou sintéticos): mistura de matérias utilizadas para simular os componentes físicos de sedimentos naturais.
 
-**Plantas não-alvo**: plantas exteriores à zona-alvo. No caso dos produtos para proteção de plantas cultivadas destinadas à alimentação, refere-se às plantas situadas fora da zona de tratamento.
+**Menor concentração com efeitos observáveis (LOEC)**: menor concentração de ensaio do produto químico em estudo para a qual se observa um efeito significativo (a p ≤ 0,05), comparativamente com o controlo. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito igual ou superior ao verificado com a LOEC. Se estas duas condições não puderem ser satisfeitas, deve fornecer-se uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
 
-**NOEC (concentração sem efeitos observados)**: concentração mais elevada do produto químico em estudo à qual não se observam efeitos. No presente ensaio, a concentraçao correspondente à NOEC não produz efeitos estatisticamante significativos (p < 0,05), num dado período de exposição, comparativamente com o controlo.
+**Concentração sem efeitos observáveis (NOEC)**: a mais elevada concentração ensaiada que, quando comparada com o controlo, não tem qualquer efeito estatisticamente significativo (p ≤ 0,05), durante um determinado período de exposição.
 
-**Fitotoxicidade**: Desvios prejudiciais (medidos e por constatação visual) à morfologia e ao crescimento normais da planta em resposta a um determinado produto químico.
+**Coeficiente de partição octanol/água** (Kow; também representado por Pow): quociente entre a solubilidade de um produto químico em *n*-octanol e em água, em condições de equilíbrio, representando a lipofilia desse produto químico (capítulo A.24 do presente anexo). O valor Kow ou o logaritmo de Kow (log Kow) é utilizado como indicador do potencial de bioacumulação de um produto químico em organismos aquáticos.
 
-**Replicado**: unidade experimental que representa o controlo e/ou os tratamentos. Nestes estudos, o vaso é definido como o replicado.
+**Coeficiente de partição carbono orgânico-água** (Koc): quociente entre a concentração de um produto químico no interior ou à superfície da fração de carbono orgânico de um sedimento e a concentração do mesmo produto químico na água, em condições de equilíbrio.
 
-**Avaliação visual**: classificação das alterações visuais com base em observações da planta, vigor, malformações, clorose, necrose e sua aparência geral, quando comparada com o controlo.
+**Água sobrenadante**: água que cobre o sedimento, no recipiente de ensaio.
 
-**Produto químico em estudo**: Qualquer substância ou mistura testada pelo presente protocolo.
+**Água intersticial** ou água dos poros: água que ocupa o espaço entre as partículas do sedimento ou do solo.
+
+**Sedimento enriquecido**: sedimento ao qual foi adicionado o produto químico em estudo.
+
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.

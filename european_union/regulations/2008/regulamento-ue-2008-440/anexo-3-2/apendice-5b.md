@@ -1,6 +1,6 @@
 #### Apêndice 5B
 
-Descreve-se a seguir o protocolo de medição dos processos papilares ([^*3^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0234)), que constituem os caracteres sexuais secundários do peixe-do-arroz-japonês (*Oryzias latipes*).
+Descreve-se a seguir o protocolo de medição dos processos papilares ([^*3^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0197)), que constituem os caracteres sexuais secundários do peixe-do-arroz-japonês (*Oryzias latipes*).
 
 1) Após excisão do fígado (apêndice 6), coloca-se a carcaça num tubo cónico com 10 ml de formol a 10 % tamponado a pH neutro (cabeça para cima, cauda para baixo). Se a gónada for fixada numa solução que não seja formol a 10 % tamponado a pH neutro, corta-se a carcaça transversalmente com uma lâmina, entre a região anterior da barbatana anal e o ânus, tendo o cuidado de não lesionar o gonóporo nem a gónada (figura 3). Coloca-se o lado da cabeça do corpo do peixe na solução fixadora, para conservar a gónada, e o lado da cauda em formol a 10 % tamponado a pH neutro, como se referiu.
 

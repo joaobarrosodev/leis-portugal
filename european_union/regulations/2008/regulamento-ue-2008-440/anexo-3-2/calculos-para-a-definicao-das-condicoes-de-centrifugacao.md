@@ -41,6 +41,22 @@
 
 5. Além disso, na definição das condições experimentais para a separação de fases solo/solução é conveniente ter em conta a possível existência de uma «pseudofase» coloidal. As partículas coloidais, de diâmetro inferior a 0,2 μm, podem apresentar um impacto considerável no mecanismo de adsorção de uma substância numa suspensão de solo. Sempre que se executa uma centrifugação do modo descrito *supra,* os colóides permanecem na fase aquosa, sendo objecto de análise juntamente com esta última. Perdem-se, pois, as informações referentes ao seu impacto.
 
+Centrifugation time (min)
+
+Centrifugation speed (rpm)
+
+1 day
+
+1 hour
+
 Variação do tempo de centrifugação (t) em função da velocidade de centrifugação (rpm), para solos de diversas densidades (ρs). Rt = 10 cm, Rb -Rt = 10 cm, η = 8,95 × 10^-3^g s^-1^cm^-1^ e ρaq = 1,0 g.cm^-3^ a 25 ºC.
+
+Centrifugation time (min)
+
+Centrifugation speed (rpm)
+
+1 day
+
+1 hour
 
 Variação do tempo de centrifugação (t) em função da velocidade de centrifugação (rpm) para diversas alturas da mistura nos tubos de ensaio (R|,-R,) - L; Rt = 10 cm, η = 8,95 × 10^-3^g s^-1^cm^-1^, ρaq = 1,0 g.cm^-3^ a 25 ºC e ρs = 2,0 g cm^-3^.

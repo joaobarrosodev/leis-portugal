@@ -92,7 +92,9 @@
 
 [A.12. INFLAMABILIDADE (CONTACTO COM ÁGUA)](anexo/a-12-inflamabilidade-contacto-com-agua.md)
 
-### A.13 PROPRIEDADES PIROFÓRICAS DE SÓLIDOS E LÍQUIDOS
+[A.13 PROPRIEDADES PIROFÓRICAS DE SÓLIDOS E LÍQUIDOS](anexo/a-13-propriedades-piroforicas-de-solidos-e-liquidos.md)
+
+### A.14. PROPRIEDADES EXPLOSIVAS
 
 [1. MÉTODO](anexo/1-metodo-4.md)
 
@@ -101,16 +103,6 @@
 [3. RELATÓRIO](anexo/3-relatorio-4.md)
 
 [4. REFERÊNCIAS](anexo/4-referencias-4.md)
-
-### A.14. PROPRIEDADES EXPLOSIVAS
-
-[1. MÉTODO](anexo/1-metodo-5.md)
-
-[2. RESULTADOS](anexo/2-resultados-4.md)
-
-[3. RELATÓRIO](anexo/3-relatorio-5.md)
-
-[4. REFERÊNCIAS](anexo/4-referencias-5.md)
 
 [Apêndice](anexo/apendice.md)
 
@@ -122,7 +114,7 @@
 
 ### A.18. MASSA MOLECULAR MÉDIA EM FUNÇÃO DO NÚMERO DE MOLES E DISTRIBUIÇÃO DA MASSA MOLECULAR EM POLÍMEROS
 
-[1. MÉTODO](anexo/1-metodo-6.md)
+[1. MÉTODO](anexo/1-metodo-5.md)
 
 [2. RESULTADOS E SUA APRESENTAÇÃO](anexo/2-resultados-e-sua-apresentacao.md)
 
@@ -134,7 +126,7 @@
 
 ### A.19. TEOR EM POLÍMEROS DE BAIXA MASSA MOLECULAR
 
-[1. MÉTODO](anexo/1-metodo-7.md)
+[1. MÉTODO](anexo/1-metodo-6.md)
 
 [2. RESULTADOS E SUA APRESENTAÇÃO](anexo/2-resultados-e-sua-apresentacao-2.md)
 
@@ -150,7 +142,7 @@
 
 ### A.22. DIÂMETRO MÉDIO GEOMÉTRICO PONDERADO EM FUNÇÃO DO COMPRIMENTO DE FIBRAS
 
-[1. MÉTODO](anexo/1-metodo-8.md)
+[1. MÉTODO](anexo/1-metodo-7.md)
 
 [2. DADOS](anexo/2-dados.md)
 
@@ -234,21 +226,21 @@
 
 ### B.1.bis. TOXICIDADE ORAL AGUDA — PROCEDIMENTO DE DOSE FIXA
 
-[1. MÉTODO](anexo/1-metodo-9.md)
+[1. MÉTODO](anexo/1-metodo-8.md)
 
 [2. DADOS](anexo/2-dados-2.md)
 
-[3. RELATÓRIO](anexo/3-relatorio-6.md)
+[3. RELATÓRIO](anexo/3-relatorio-5.md)
 
-[4. REFERÊNCIAS](anexo/4-referencias-6.md)
+[4. REFERÊNCIAS](anexo/4-referencias-5.md)
 
 #### ANEXO 1
 
-#### FLUXOGRAMA PARA O ESTUDO DE DETERMINAÇÃO DE AMPLITUDE
+[FLUXOGRAMA PARA O ESTUDO DE DETERMINAÇÃO DE AMPLITUDE](anexo-1/fluxograma-para-o-estudo-de-determinacao-de-amplitude.md)
 
 #### ANEXO 2
 
-#### FLUXOGRAMA PARA O ESTUDO PRINCIPAL
+[FLUXOGRAMA PARA O ESTUDO PRINCIPAL](anexo-2/fluxograma-para-o-estudo-principal.md)
 
 #### ANEXO 3
 
@@ -258,7 +250,7 @@
 
 #### MÉTODO DE ENSAIO B.1 bis
 
-#### Orientações sobre a classificação em conformidade com o esquema transitório da UE, válido até à implementação total do Sistema de Classificação Harmonizado a Nível Mundial (GHS) (obtido da referência (8))
+[Orientações sobre a classificação em conformidade com o esquema transitório da UE, válido até à implementação total do Sistema de Classificação Harmonizado a Nível Mundial (GHS) (obtido da referência (8))](anexo-4/orientacoes-sobre-a-classificacao-em-conformidade-com-o-esqu.md)
 
 ### B.1.tris. TOXICIDADE ORAL AGUDA — MÉTODO DE CLASSIFICAÇÃO DE TOXICIDADE AGUDA
 
@@ -280,45 +272,17 @@
 
 #### ANEXO 3
 
-#### MÉTODO DE ENSAIO B.l.tris: Orientações sobre a classificação em conformidade com o esquema transitório da UE em vigor até à implementação total do Sistema de Classificação Harmonizado a Nível Mundial (GHS) [obtido da referência (8)]
+[MÉTODO DE ENSAIO B.l.tris: Orientações sobre a classificação em conformidade com o esquema transitório da UE em vigor até à implementação total do Sistema de Classificação Harmonizado a Nível Mundial (GHS) [obtido da referência (8)]](anexo-3-2/metodo-de-ensaio-b-l-tris-orientacoes-sobre-a-classificacao.md)
 
-### B.2. TOXICIDADE AGUDA POR INALAÇÃO
-
-[INTRODUÇÃO](anexo-3-2/introducao.md)
-
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais.md)
-
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo.md)
-
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo.md)
-
-[CONDIÇÕES DE EXPOSIÇÃO](anexo-3-2/condicoes-de-exposicao.md)
-
-[MONITORIZAÇÃO DAS CONDIÇÕES DE EXPOSIÇÃO](anexo-3-2/monitorizacao-das-condicoes-de-exposicao.md)
-
-[PROCEDIMENTO](anexo-3-2/procedimento.md)
-
-[PROTOCOLO TRADICIONAL](anexo-3-2/protocolo-tradicional.md)
-
-[PROTOCOLO "CONCENTRAÇÃO EM FUNÇÃO DO TEMPO" (C × t)](anexo-3-2/protocolo-concentracao-em-funcao-do-tempo-c-t.md)
-
-[EXAMES](anexo-3-2/exames.md)
-
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios.md)
-
-[REFERÊNCIAS:](anexo-3-2/referencias.md)
-
-[DEFINIÇÃO](anexo-3-2/definicao.md)
-
-[Apêndice 1](anexo-3-2/apendice-1.md)
+[B.2. TOXICIDADE AGUDA POR INALAÇÃO](anexo-3-2/b-2-toxicidade-aguda-por-inalacao.md)
 
 [B.3. TOXICIDADE AGUDA (DÉRMICA)](anexo-3-2/b-3-toxicidade-aguda-dermica.md)
 
 ### B.4. TOXICIDADE AGUDA: IRRITAÇÃO/CORROSÃO DÉRMICA
 
-[INTRODUÇÃO](anexo-3-2/introducao-2.md)
+[INTRODUÇÃO](anexo-3-2/introducao.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-2.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais.md)
 
 [PRINCÍPIO DO ENSAIO IN VIVO](anexo-3-2/principio-do-ensaio-in-vivo.md)
 
@@ -326,7 +290,7 @@
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-2.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios.md)
 
 [BIBLIOGRAFIA](anexo-3-2/bibliografia.md)
 
@@ -338,25 +302,25 @@
 
 ### B.7. ESTUDO DA TOXICIDADE ORAL POR DOSE REPETIDA DURANTE 28 DIAS EM ROEDORES
 
-[INTRODUÇÃO](anexo-3-2/introducao-3.md)
+[INTRODUÇÃO](anexo-3-2/introducao-2.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-2.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-2.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-2.md)
+[PROCEDIMENTO](anexo-3-2/procedimento.md)
 
 [PATOLOGIA](anexo-3-2/patologia.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-3.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-2.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-2.md)
+[Apêndice 1](anexo-3-2/apendice-1.md)
 
 [Apêndice 2](anexo-3-2/apendice-2.md)
 
-[REFERÊNCIAS:](anexo-3-2/referencias-2.md)
+[REFERÊNCIAS:](anexo-3-2/referencias.md)
 
 [B.8. TOXICIDADE SUBAGUDA POR INALAÇÃO: ESTUDO DE 28 DIAS](anexo-3-2/b-8-toxicidade-subaguda-por-inalacao-estudo-de-28-dias.md)
 
@@ -372,13 +336,13 @@
 
 ### B.10. ENSAIO IN VITRO DE ABERRAÇÕES CROMOSSÓMICAS EM MAMÍFEROS
 
-[INTRODUÇÃO](anexo-3-2/introducao-4.md)
+[INTRODUÇÃO](anexo-3-2/introducao-3.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-2.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-3.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-2.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-2.md)
 
@@ -386,51 +350,51 @@
 
 [BIBLIOGRAFIA](anexo-3-2/bibliografia-2.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-3.md)
+[Apêndice 1](anexo-3-2/apendice-1-2.md)
 
 [Apêndice 2](anexo-3-2/apendice-2-2.md)
 
 ### B.11. ENSAIO DE ABERRAÇÕES CROMOSSÓMICAS EM CÉLULAS DA MEDULA DE MAMÍFEROS
 
-[INTRODUÇÃO](anexo-3-2/introducao-5.md)
+[INTRODUÇÃO](anexo-3-2/introducao-4.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-3.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-2.md)
 
 [PRINCÍPIO DO MÉTODO DE ENSAIO](anexo-3-2/principio-do-metodo-de-ensaio.md)
 
 [VERIFICAÇÃO DA PROFICIÊNCIA DO LABORATÓRIO](anexo-3-2/verificacao-da-proficiencia-do-laboratorio.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-4.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-3.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-3.md)
 
 [RESULTADOS E RELATÓRIO](anexo-3-2/resultados-e-relatorio-2.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-3.md)
+[REFERÊNCIAS](anexo-3-2/referencias-2.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-4.md)
+[Apêndice 1](anexo-3-2/apendice-1-3.md)
 
 [Apêndice 2](anexo-3-2/apendice-2-3.md)
 
 ### B.12. ENSAIO DE MICRONÚCLEOS EM ERITRÓCITOS DE MAMÍFEROS
 
-[INTRODUÇÃO](anexo-3-2/introducao-6.md)
+[INTRODUÇÃO](anexo-3-2/introducao-5.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-4.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-3.md)
 
 [PRINCÍPIO DO MÉTODO DE ENSAIO](anexo-3-2/principio-do-metodo-de-ensaio-2.md)
 
 [VERIFICAÇÃO DA COMPETÊNCIA TÉCNICA DO LABORATÓRIO](anexo-3-2/verificacao-da-competencia-tecnica-do-laboratorio.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-5.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-4.md)
 
 [PROTOCOLO DE ENSAIO](anexo-3-2/protocolo-de-ensaio.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-4.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-3.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-4.md)
+[REFERÊNCIAS](anexo-3-2/referencias-3.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-5.md)
+[Apêndice 1](anexo-3-2/apendice-1-4.md)
 
 [Apêndice 2](anexo-3-2/apendice-2-4.md)
 
@@ -452,19 +416,19 @@
 
 ### B.23. ENSAIO DE ABERRAÇÕES CROMOSSÓMICAS EM ESPERMATOGÓNIAS DE MAMÍFERO
 
-[INTRODUÇÃO](anexo-3-2/introducao-7.md)
+[INTRODUÇÃO](anexo-3-2/introducao-6.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-5.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-4.md)
 
 [PRINCÍPIO DO MÉTODO DE ENSAIO](anexo-3-2/principio-do-metodo-de-ensaio-3.md)
 
 [VERIFICAÇÃO DA COMPETÊNCIA DO LABORATÓRIO](anexo-3-2/verificacao-da-competencia-do-laboratorio.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-6.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-5.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-3.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-2.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-5.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-4.md)
 
 [REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas.md)
 
@@ -506,9 +470,9 @@
 
 ### B.36. TOXICOCINÉTICA
 
-[INTRODUÇÃO](anexo-3-2/introducao-8.md)
+[INTRODUÇÃO](anexo-3-2/introducao-7.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-6.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-5.md)
 
 [LIMITAÇÕES](anexo-3-2/limitacoes.md)
 
@@ -520,11 +484,11 @@
 
 [OUTRAS ABORDAGENS](anexo-3-2/outras-abordagens.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-6.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-5.md)
 
 [VIAS ALTERNATIVAS DE EXPOSIÇÃO](anexo-3-2/vias-alternativas-de-exposicao.md)
 
-[REFERÊNCIAS:](anexo-3-2/referencias-5.md)
+[REFERÊNCIAS:](anexo-3-2/referencias-4.md)
 
 [Apêndice](anexo-3-2/apendice-4.md)
 
@@ -552,19 +516,19 @@
 
 ### B.40. CORROSÃO DA PELE IN VITRO: MÉTODO DE ENSAIO DA RESISTÊNCIA ELÉTRICA TRANSCUTÂNEA (RET)
 
-[INTRODUÇÃO](anexo-3-2/introducao-9.md)
+[INTRODUÇÃO](anexo-3-2/introducao-8.md)
 
 [DEFINIÇÕES](anexo-3-2/definicoes-2.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-7.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-6.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-2.md)
 
 [DEMONSTRAÇÃO DE COMPETÊNCIA](anexo-3-2/demonstracao-de-competencia.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-4.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-3.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-7.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-6.md)
 
 [REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-2.md)
 
@@ -584,7 +548,7 @@
 
 ### B.42. SENSIBILIZAÇÃO CUTÂNEA: ENSAIO DE GÂNGLIOS LINFÁTICOS LOCAIS
 
-[INTRODUÇÃO](anexo-3-2/introducao-10.md)
+[INTRODUÇÃO](anexo-3-2/introducao-9.md)
 
 [DEFINIÇÕES](anexo-3-2/definicoes-3.md)
 
@@ -600,11 +564,11 @@
 
 [CÁLCULO DOS RESULTADOS](anexo-3-2/calculo-dos-resultados.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-8.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-7.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-6.md)
+[REFERÊNCIAS](anexo-3-2/referencias-5.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-6.md)
+[Apêndice 1](anexo-3-2/apendice-1-5.md)
 
 [Apêndice 2](anexo-3-2/apendice-2-5.md)
 
@@ -630,7 +594,7 @@
 
 #### Figura 1
 
-#### Exemplo de esquema de dispositivo tipicamente utilizado para definir e proteger o local de aplicação cutânea nos estudos de absorção percutânea in vivo
+[Exemplo de esquema de dispositivo tipicamente utilizado para definir e proteger o local de aplicação cutânea nos estudos de absorção percutânea in vivo](anexo-3-2/exemplo-de-esquema-de-dispositivo-tipicamente-utilizado-para.md)
 
 ### B.45. ABSORÇÃO CUTÂNEA: MÉTODO IN VITRO
 
@@ -644,7 +608,7 @@
 
 #### Figura 1
 
-#### Exemplo de esquema típico de uma célula de difusão estática para estudos de absorção percutânea in vitro
+[Exemplo de esquema típico de uma célula de difusão estática para estudos de absorção percutânea in vitro](anexo-3-2/exemplo-de-esquema-tipico-de-uma-celula-de-difusao-estatica.md)
 
 [B.46. IRRITAÇÃO CUTÂNEA IN VITRO: MÉTODO DE ENSAIO EM EPIDERME HUMANA RECONSTRUÍDA](anexo-3-2/b-46-irritacao-cutanea-in-vitro-metodo-de-ensaio-em-epiderme.md)
 
@@ -656,7 +620,7 @@
 
 ### B.50. SENSIBILIZAÇÃO CUTÂNEA: ENSAIO DE GÂNGLIOS LINFÁTICOS LOCAIS: DA
 
-[INTRODUÇÃO](anexo-3-2/introducao-11.md)
+[INTRODUÇÃO](anexo-3-2/introducao-10.md)
 
 [DEFINIÇÕES](anexo-3-2/definicoes-4.md)
 
@@ -672,15 +636,69 @@
 
 [CÁLCULO DOS RESULTADOS](anexo-3-2/calculo-dos-resultados-2.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-9.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-8.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-7.md)
+[REFERÊNCIAS](anexo-3-2/referencias-6.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-7.md)
+[Apêndice 1](anexo-3-2/apendice-1-6.md)
 
 [B.51. SENSIBILIZAÇÃO CUTÂNEA: ENSAIO DE GÂNGLIOS LINFÁTICOS LOCAIS: BRDU-ELISA](anexo-3-2/b-51-sensibilizacao-cutanea-ensaio-de-ganglios-linfaticos-lo.md)
 
 ### B.52. TOXICIDADE AGUDA POR INALAÇÃO — MÉTODO DE CLASSIFICAÇÃO DE TOXICIDADE AGUDA
+
+[INTRODUÇÃO](anexo-3-2/introducao-11.md)
+
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-7.md)
+
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-2.md)
+
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-6.md)
+
+[CONDIÇÕES DE EXPOSIÇÃO](anexo-3-2/condicoes-de-exposicao.md)
+
+[MONITORIZAÇÃO DAS CONDIÇÕES DE EXPOSIÇÃO](anexo-3-2/monitorizacao-das-condicoes-de-exposicao.md)
+
+[PROCEDIMENTO](anexo-3-2/procedimento-4.md)
+
+[EXAMES](anexo-3-2/exames.md)
+
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-9.md)
+
+[REFERÊNCIAS:](anexo-3-2/referencias-7.md)
+
+[Apêndice 1](anexo-3-2/apendice-1-7.md)
+
+[Apêndice 2](anexo-3-2/apendice-2-6.md)
+
+[Apêndice 2a](anexo-3-2/apendice-2a.md)
+
+[Apêndice 2b](anexo-3-2/apendice-2b.md)
+
+[Apêndice 2c](anexo-3-2/apendice-2c.md)
+
+[Apêndice 2d](anexo-3-2/apendice-2d.md)
+
+[Apêndice 3](anexo-3-2/apendice-3-2.md)
+
+[Apêndice 3a](anexo-3-2/apendice-3a.md)
+
+[Apêndice 3b](anexo-3-2/apendice-3b.md)
+
+[Apêndice 3c](anexo-3-2/apendice-3c.md)
+
+[Apêndice 3d](anexo-3-2/apendice-3d.md)
+
+[Apêndice 4](anexo-3-2/apendice-4-2.md)
+
+[Apêndice 4a](anexo-3-2/apendice-4a.md)
+
+[Apêndice 4b](anexo-3-2/apendice-4b.md)
+
+[Apêndice 4c](anexo-3-2/apendice-4c.md)
+
+[Apêndice 4d](anexo-3-2/apendice-4d.md)
+
+### B.53. ESTUDO DE NEUROTOXICIDADE DURANTE O DESENVOLVIMENTO
 
 [INTRODUÇÃO](anexo-3-2/introducao-12.md)
 
@@ -688,75 +706,21 @@
 
 [PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-3.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-7.md)
+[PREPARATIVOS PARA O ENSAIO](anexo-3-2/preparativos-para-o-ensaio.md)
 
-[CONDIÇÕES DE EXPOSIÇÃO](anexo-3-2/condicoes-de-exposicao-2.md)
-
-[MONITORIZAÇÃO DAS CONDIÇÕES DE EXPOSIÇÃO](anexo-3-2/monitorizacao-das-condicoes-de-exposicao-2.md)
-
-[PROCEDIMENTO](anexo-3-2/procedimento-5.md)
+[PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-6.md)
 
 [EXAMES](anexo-3-2/exames-2.md)
 
 [DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-10.md)
 
-[REFERÊNCIAS:](anexo-3-2/referencias-8.md)
-
-[Apêndice 1](anexo-3-2/apendice-1-8.md)
-
-[Apêndice 2](anexo-3-2/apendice-2-6.md)
-
-#### Apêndice 2a
-
-#### Apêndice 2b
-
-#### Apêndice 2c
-
-#### Apêndice 2d
-
-[Apêndice 3](anexo-3-2/apendice-3-2.md)
-
-#### Apêndice 3a
-
-#### Apêndice 3b
-
-#### Apêndice 3c
-
-#### Apêndice 3d
-
-[Apêndice 4](anexo-3-2/apendice-4-2.md)
-
-#### Apêndice 4a
-
-#### Apêndice 4b
-
-#### Apêndice 4c
-
-#### Apêndice 4d
-
-### B.53. ESTUDO DE NEUROTOXICIDADE DURANTE O DESENVOLVIMENTO
-
-[INTRODUÇÃO](anexo-3-2/introducao-13.md)
-
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-9.md)
-
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-4.md)
-
-[PREPARATIVOS PARA O ENSAIO](anexo-3-2/preparativos-para-o-ensaio.md)
-
-[PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-6.md)
-
-[EXAMES](anexo-3-2/exames-3.md)
-
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-11.md)
-
-[REFERÊNCIAS](anexo-3-2/referencias-9.md)
+[REFERÊNCIAS](anexo-3-2/referencias-8.md)
 
 ### Figura 1
 
-### Diagrama de resumo dos ensaios funcionais e comportamentais, da avaliação neuropatológica e da pesagem cerebral. Baseia-se na descrição constante dos pontos 13 a 15. O apêndice 1 contém exemplos da repartição dos animais
+[Diagrama de resumo dos ensaios funcionais e comportamentais, da avaliação neuropatológica e da pesagem cerebral. Baseia-se na descrição constante dos pontos 13 a 15. O apêndice 1 contém exemplos da repartição dos animais](anexo-3-2/diagrama-de-resumo-dos-ensaios-funcionais-e-comportamentais.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-9.md)
+[Apêndice 1](anexo-3-2/apendice-1-8.md)
 
 [Exemplo 1](anexo-3-2/exemplo-1.md)
 
@@ -770,51 +734,51 @@
 
 ### B.54. BIOENSAIO UTEROTRÓFICO EM ROEDORES: ENSAIO DE DESPISTAGEM A CURTO PRAZO DE PROPRIEDADES ESTROGÉNICAS
 
-[INTRODUÇÃO](anexo-3-2/introducao-14.md)
+[INTRODUÇÃO](anexo-3-2/introducao-13.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-5.md)
+
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-4.md)
+
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-7.md)
+
+[PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-7.md)
+
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-11.md)
+
+[ORIENTAÇÕES PARA INTERPRETAÇÃO E ACEITAÇÃO DOS RESULTADOS](anexo-3-2/orientacoes-para-interpretacao-e-aceitacao-dos-resultados.md)
+
+[Apêndice 1](anexo-3-2/apendice-1-9.md)
+
+[Apêndice 2](anexo-3-2/apendice-2-7.md)
+
+[NOTAS EXPLICATIVAS DO QUADRO CONCEPTUAL](anexo-3-2/notas-explicativas-do-quadro-conceptual.md)
+
+[REFERÊNCIAS](anexo-3-2/referencias-9.md)
+
+### B.55. BIOENSAIO DE HERSHBERGER NO RATO: ENSAIO DE DESPISTAGEM A CURTO PRAZO DE PROPRIEDADES (ANTI)ANDROGÉNICAS
+
+[INTRODUÇÃO](anexo-3-2/introducao-14.md)
+
+[CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-6.md)
 
 [PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-5.md)
 
 [DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-8.md)
 
-[PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-7.md)
-
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-12.md)
-
-[ORIENTAÇÕES PARA INTERPRETAÇÃO E ACEITAÇÃO DOS RESULTADOS](anexo-3-2/orientacoes-para-interpretacao-e-aceitacao-dos-resultados.md)
-
-[Apêndice 1](anexo-3-2/apendice-1-10.md)
-
-#### Apêndice 2
-
-[NOTAS EXPLICATIVAS DO QUADRO CONCEPTUAL](anexo-3-2/notas-explicativas-do-quadro-conceptual.md)
-
-[REFERÊNCIAS](anexo-3-2/referencias-10.md)
-
-### B.55. BIOENSAIO DE HERSHBERGER NO RATO: ENSAIO DE DESPISTAGEM A CURTO PRAZO DE PROPRIEDADES (ANTI)ANDROGÉNICAS
-
-[INTRODUÇÃO](anexo-3-2/introducao-15.md)
-
-[CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-6.md)
-
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-6.md)
-
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-9.md)
-
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-8.md)
 
-[EXAMES](anexo-3-2/exames-4.md)
+[EXAMES](anexo-3-2/exames-3.md)
 
 [RELATÓRIOS](anexo-3-2/relatorios.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-11.md)
+[Apêndice 1](anexo-3-2/apendice-1-10.md)
 
-#### Apêndice 2
+[Apêndice 2](anexo-3-2/apendice-2-8.md)
 
 [NOTAS EXPLICATIVAS DO QUADRO CONCEPTUAL](anexo-3-2/notas-explicativas-do-quadro-conceptual-2.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-11.md)
+[REFERÊNCIAS](anexo-3-2/referencias-10.md)
 
 [B.56 ESTUDO ALARGADO DE TOXICIDADE DURANTE A REPRODUÇÃO NUMA GERAÇÃO](anexo-3-2/b-56-estudo-alargado-de-toxicidade-durante-a-reproducao-numa.md)
 
@@ -830,15 +794,15 @@
 
 ### B.62. ENSAIO DOS COMETAS IN VIVO COM CÉLULAS DE MAMÍFEROS EM MEIO ALCALINO
 
-[INTRODUÇÃO](anexo-3-2/introducao-16.md)
+[INTRODUÇÃO](anexo-3-2/introducao-15.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-7.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-7.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-6.md)
 
 [VERIFICAÇÃO DA PROFICIÊNCIA DO LABORATÓRIO](anexo-3-2/verificacao-da-proficiencia-do-laboratorio-2.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-10.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-9.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-9.md)
 
@@ -848,31 +812,31 @@
 
 [RESULTADOS E RELATÓRIO](anexo-3-2/resultados-e-relatorio-3.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-12.md)
+[REFERÊNCIAS](anexo-3-2/referencias-11.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-12.md)
+[Apêndice 1](anexo-3-2/apendice-1-11.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-7.md)
+[Apêndice 2](anexo-3-2/apendice-2-9.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-3.md)
 
 ### B.63. ENSAIO DE TOXICIDADE PARA A REPRODUÇÃO/O DESENVOLVIMENTO
 
-[INTRODUÇÃO](anexo-3-2/introducao-17.md)
+[INTRODUÇÃO](anexo-3-2/introducao-16.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-10.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-9.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-3.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-11.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-10.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-6.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-5.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-13.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-12.md)
 
 [REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-3.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-13.md)
+[Apêndice 1](anexo-3-2/apendice-1-12.md)
 
 #### Apêndice 2
 
@@ -880,23 +844,23 @@
 
 ### B.64. ESTUDO DA TOXICIDADE DE DOSE REPETIDA COMBINADO COM O ENSAIO DE RASTREIO DA TOXICIDADE PARA A REPRODUÇÃO/O DESENVOLVIMENTO
 
-[INTRODUÇÃO](anexo-3-2/introducao-18.md)
+[INTRODUÇÃO](anexo-3-2/introducao-17.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-11.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-10.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-4.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-12.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-11.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-7.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-6.md)
 
 [PATOLOGIA](anexo-3-2/patologia-2.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-14.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-13.md)
 
 [REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-4.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-14.md)
+[Apêndice 1](anexo-3-2/apendice-1-13.md)
 
 #### Apêndice 2
 
@@ -904,7 +868,7 @@
 
 ### B.65. MÉTODO DE ENSAIO IN VITRO DE MEMBRANA DE ESTANQUIDADE PARA A CORROSÃO CUTÂNEA
 
-[INTRODUÇÃO](anexo-3-2/introducao-19.md)
+[INTRODUÇÃO](anexo-3-2/introducao-18.md)
 
 [DEFINIÇÕES](anexo-3-2/definicoes-6.md)
 
@@ -914,13 +878,13 @@
 
 [DEMONSTRAÇÃO DE COMPETÊNCIA](anexo-3-2/demonstracao-de-competencia-2.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-8.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-7.md)
 
 [COMPONENTES DO MÉTODO DE ENSAIO DE MEMBRANA DE ESTANQUIDADE](anexo-3-2/componentes-do-metodo-de-ensaio-de-membrana-de-estanquidade.md)
 
 [REALIZAÇÃO DO ENSAIO](anexo-3-2/realizacao-do-ensaio.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-15.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-14.md)
 
 [REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-5.md)
 
@@ -930,59 +894,35 @@
 
 ### B.67. ENSAIO DE MUTAÇÃO GENÉTICA EM CÉLULAS DE MAMÍFEROS IN VITRO COM O GENE DA TIMIDINA-CINASE
 
-[INTRODUÇÃO](anexo-3-2/introducao-20.md)
+[INTRODUÇÃO](anexo-3-2/introducao-19.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-9.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-6.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-13.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-12.md)
 
 [CONDIÇÕES DE REALIZAÇÃO DO ENSAIO](anexo-3-2/condicoes-de-realizacao-do-ensaio.md)
 
 [MEDIÇÃO DA CITOTOXICIDADE E ESCOLHA DAS CONCENTRAÇÕES DE TRATAMENTO](anexo-3-2/medicao-da-citotoxicidade-e-escolha-das-concentracoes-de-tra.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-9.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-8.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-16.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-15.md)
 
 [RELATÓRIO DE ENSAIO](anexo-3-2/relatorio-de-ensaio.md)
 
 [REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-6.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-15.md)
+[Apêndice 1](anexo-3-2/apendice-1-14.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-8.md)
+[Apêndice 2](anexo-3-2/apendice-2-10.md)
 
 [B.68. MÉTODO DE ENSAIO IN VITRO DE EXPOSIÇÃO DE CURTA DURAÇÃO PARA IDENTIFICAR i) PRODUTOS QUÍMICOS INDUTORES DE LESÕES OCULARES GRAVES E ii) PRODUTOS QUÍMICOS QUE NÃO NECESSITAM DE SER CLASSIFICADOS EM TERMOS DE IRRITAÇÃO OCULAR NEM DE LESÕES OCULARES GRAVES](anexo-3-2/b-68-metodo-de-ensaio-in-vitro-de-exposicao-de-curta-duracao.md)
 
 [B.69. MÉTODO DE ENSAIO DO EPITÉLIO HUMANO SIMILAR À CÓRNEA RECONSTRUÍDO (RhCE), PARA IDENTIFICAÇÃO DE PRODUTOS QUÍMICOS QUE NÃO NECESSITAM DE CLASSIFICAÇÃO E ROTULAGEM EM MATÉRIA DE IRRITAÇÃO OCULAR E LESÕES OCULARES GRAVES](anexo-3-2/b-69-metodo-de-ensaio-do-epitelio-humano-similar-a-cornea-re.md)
 
-### B.70. ENSAIOS IN VITRO DE RECETOR DE ESTROGÉNIO HUMANO RECOMBINANTE PARA DETEÇÃO DE PRODUTOS QUÍMICOS COM AFINIDADE LIGANTE COM O ER
-
-[INTRODUÇÃO GERAL](anexo-3-2/introducao-geral.md)
-
-[COMPONENTES DO ENSAIO DE FIXAÇÃO HRER](anexo-3-2/componentes-do-ensaio-de-fixacao-hrer.md)
-
-[REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-7.md)
-
-[Apêndice 1](anexo-3-2/apendice-1-16.md)
-
-[Apêndice 2](anexo-3-2/apendice-2-9.md)
-
-[Apêndice 2.1](anexo-3-2/apendice-2-1.md)
-
-[Apêndice 2.2](anexo-3-2/apendice-2-2-2.md)
-
-[Apêndice 2.3](anexo-3-2/apendice-2-3-2.md)
-
-[Apêndice 3](anexo-3-2/apendice-3-6.md)
-
-[Apêndice 3.1](anexo-3-2/apendice-3-1.md)
-
-[Apêndice 3.2](anexo-3-2/apendice-3-2-2.md)
-
-[Apêndice 4](anexo-3-2/apendice-4-3.md)
+[B.70. ENSAIOS IN VITRO DE RECETOR DE ESTROGÉNIO HUMANO RECOMBINANTE PARA DETEÇÃO DE PRODUTOS QUÍMICOS COM AFINIDADE LIGANTE COM O ER](anexo-3-2/b-70-ensaios-in-vitro-de-recetor-de-estrogenio-humano-recomb.md)
 
 [B.71. ENSAIOS DE SENSIBILIZAÇÃO CUTÂNEA IN VITRO RESPEITANTES A EVENTOS ESSENCIAIS DE ATIVAÇÃO DAS CÉLULAS DENDRÍTICAS NA VIA DETERMINANTE DOS EFEITOS NOCIVOS PARA A SENSIBILIZAÇÃO CUTÂNEA](anexo-3-2/b-71-ensaios-de-sensibilizacao-cutanea-in-vitro-respeitantes.md)
 
@@ -1010,9 +950,9 @@
 
 ### C.3. ALGAS E CIANOBACTÉRIAS DE ÁGUA DOCE — ENSAIO DE INIBIÇÃO DO CRESCIMENTO
 
-[INTRODUÇÃO](anexo-3-2/introducao-21.md)
+[INTRODUÇÃO](anexo-3-2/introducao-20.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-8.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-7.md)
 
 [INFORMAÇÕES SOBRE O PRODUTO QUÍMICO EM ESTUDO](anexo-3-2/informacoes-sobre-o-produto-quimico-em-estudo.md)
 
@@ -1024,19 +964,19 @@
 
 [DESCRIÇÃO DO MÉTODO DE ENSAIO](anexo-3-2/descricao-do-metodo-de-ensaio-3.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-17.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-16.md)
 
 [RELATÓRIO DO ENSAIO](anexo-3-2/relatorio-do-ensaio.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-13.md)
+[REFERÊNCIAS](anexo-3-2/referencias-12.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-17.md)
+[Apêndice 1](anexo-3-2/apendice-1-15.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-10.md)
+[Apêndice 2](anexo-3-2/apendice-2-11.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-7.md)
+[Apêndice 3](anexo-3-2/apendice-3-6.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-4.md)
+[Apêndice 4](anexo-3-2/apendice-4-3.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-2.md)
 
@@ -1108,7 +1048,7 @@
 
 #### Apêndice 1
 
-#### Representação esquemática do ensaio de hidrólise progressivo
+[Representação esquemática do ensaio de hidrólise progressivo](anexo-3-2/representacao-esquematica-do-ensaio-de-hidrolise-progressivo.md)
 
 #### Apêndice 2
 
@@ -1140,19 +1080,19 @@
 
 [C.10-A: Unidades de lamas ativadas](anexo-3-2/c-10-a-unidades-de-lamas-ativadas.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-18.md)
+[Apêndice 1](anexo-3-2/apendice-1-16.md)
 
-#### Apêndice 2
+[Apêndice 2](anexo-3-2/apendice-2-12.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-8.md)
+[Apêndice 3](anexo-3-2/apendice-3-7.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-5.md)
+[Apêndice 4](anexo-3-2/apendice-4-4.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-3.md)
 
 [Apêndice 6](anexo-3-2/apendice-6-2.md)
 
-#### Apêndice 6.1
+[Apêndice 6.1](anexo-3-2/apendice-6-1.md)
 
 [Apêndice 6.2](anexo-3-2/apendice-6-2-2.md)
 
@@ -1164,7 +1104,7 @@
 
 ### C.11. LAMAS ATIVADAS — ENSAIO DE INIBIÇÃO DA RESPIRAÇÃO (OXIDAÇÃO DO CARBONO E DO AMÓNIO)
 
-[INTRODUÇÃO](anexo-3-2/introducao-22.md)
+[INTRODUÇÃO](anexo-3-2/introducao-21.md)
 
 [PRINCÍPIO DO MÉTODO DE ENSAIO](anexo-3-2/principio-do-metodo-de-ensaio-6.md)
 
@@ -1180,17 +1120,17 @@
 
 [MÉTODO DE ENSAIO](anexo-3-2/metodo-de-ensaio.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-18.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-17.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-14.md)
+[REFERÊNCIAS](anexo-3-2/referencias-13.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-19.md)
+[Apêndice 1](anexo-3-2/apendice-1-17.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-11.md)
+[Apêndice 2](anexo-3-2/apendice-2-13.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-9.md)
+[Apêndice 3](anexo-3-2/apendice-3-8.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-6.md)
+[Apêndice 4](anexo-3-2/apendice-4-5.md)
 
 ### C.12. BIODEGRADAÇÃO
 
@@ -1210,11 +1150,11 @@
 
 #### Apêndice 2
 
-#### Exemplo de equipamento
+[Exemplo de equipamento](anexo-3-2/exemplo-de-equipamento.md)
 
 ### C.13 BIOACUMULAÇÃO EM PEIXES: EXPOSIÇÃO PELAS VIAS AQUOSA E ALIMENTAR
 
-[INTRODUÇÃO](anexo-3-2/introducao-23.md)
+[INTRODUÇÃO](anexo-3-2/introducao-22.md)
 
 ### C.13 — I ENSAIO DE BIOCONCENTRAÇÃO DA EXPOSIÇÃO AQUOSA EM PEIXES
 
@@ -1226,21 +1166,21 @@
 
 [SUBSTÂNCIAS DE REFERÊNCIA](anexo-3-2/substancias-de-referencia.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-14.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-13.md)
 
 [REALIZAÇÃO DO ENSAIO](anexo-3-2/realizacao-do-ensaio-2.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-19.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-18.md)
 
 ### C.13 — II ENSAIO MINIMIZADO DE EXPOSIÇÃO AQUOSA EM PEIXES
 
-[INTRODUÇÃO](anexo-3-2/introducao-24.md)
+[INTRODUÇÃO](anexo-3-2/introducao-23.md)
 
 [CALENDÁRIO DE AMOSTRAGEM PARA ESTUDOS QUE SEGUEM A CONCEÇÃO MINIMIZADA](anexo-3-2/calendario-de-amostragem-para-estudos-que-seguem-a-concecao.md)
 
 ### C.13 — III ENSAIO DE BIOACUMULAÇÃO COM EXPOSIÇÃO POR VIA ALIMENTAR EM PEIXES
 
-[INTRODUÇÃO](anexo-3-2/introducao-25.md)
+[INTRODUÇÃO](anexo-3-2/introducao-24.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-8.md)
 
@@ -1250,21 +1190,21 @@
 
 [SUBSTÂNCIAS DE REFERÊNCIA](anexo-3-2/substancias-de-referencia-2.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-15.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-14.md)
 
 [REALIZAÇÃO DO ENSAIO](anexo-3-2/realizacao-do-ensaio-3.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-20.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-19.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-15.md)
+[REFERÊNCIAS](anexo-3-2/referencias-14.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-20.md)
+[Apêndice 1](anexo-3-2/apendice-1-18.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-12.md)
+[Apêndice 2](anexo-3-2/apendice-2-14.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-10.md)
+[Apêndice 3](anexo-3-2/apendice-3-9.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-7.md)
+[Apêndice 4](anexo-3-2/apendice-4-6.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-4.md)
 
@@ -1322,7 +1262,7 @@
 
 #### Apêndice 1
 
-#### Protocolo de ensaio
+[Protocolo de ensaio](anexo-3-2/protocolo-de-ensaio-2.md)
 
 #### Apêndice 2
 
@@ -1356,7 +1296,7 @@
 
 ### C.20. ENSAIO DE REPRODUÇÃO COM DAPHNIA MAGNA
 
-[INTRODUÇÃO](anexo-3-2/introducao-26.md)
+[INTRODUÇÃO](anexo-3-2/introducao-25.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-9.md)
 
@@ -1364,21 +1304,21 @@
 
 [VALIDADE DO ENSAIO](anexo-3-2/validade-do-ensaio-3.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-16.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-15.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-10.md)
 
 [RESULTADOS E RELATÓRIO](anexo-3-2/resultados-e-relatorio-4.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-16.md)
+[REFERÊNCIAS](anexo-3-2/referencias-15.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-21.md)
+[Apêndice 1](anexo-3-2/apendice-1-19.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-13.md)
+[Apêndice 2](anexo-3-2/apendice-2-15.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-11.md)
+[Apêndice 3](anexo-3-2/apendice-3-10.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-8.md)
+[Apêndice 4](anexo-3-2/apendice-4-7.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-5.md)
 
@@ -1418,13 +1358,13 @@
 
 #### Apêndice 1
 
-[TENSÃO DE ÁGUA, CAPACIDADE DE CAMPO (FC) E CAPACIDADE DE RETENÇÃO DE ÁGUA (WHC) (^82^) 1)](anexo-3-2/tensao-de-agua-capacidade-de-campo-fc-e-capacidade-de-retenc.md)
+[TENSÃO DE ÁGUA, CAPACIDADE DE CAMPO (FC) E CAPACIDADE DE RETENÇÃO DE ÁGUA (WHC) (^77^) 1)](anexo-3-2/tensao-de-agua-capacidade-de-campo-fc-e-capacidade-de-retenc.md)
 
 #### Apêndice 2
 
 [TEORES DE HUMIDADE DO SOLO (g de água por 100 g de solo seco) DE VÁRIOS TIPOS DE SOLOS PROVENIENTES DE DIFERENTES PAÍSES](anexo-3-2/teores-de-humidade-do-solo-g-de-agua-por-100-g-de-solo-seco.md)
 
-#### Apêndice 3
+[Apêndice 3](anexo-3-2/apendice-3-11.md)
 
 ### C.24. TRANSFORMAÇÕES AERÓBIAS E ANAERÓBIAS EM SISTEMAS DE SEDIMENTOS AQUÁTICOS
 
@@ -1442,11 +1382,11 @@
 
 #### Annex 2
 
-#### EXAMPLE OF A GAS FLOW-THROUGH APPARATUS
+[EXAMPLE OF A GAS FLOW-THROUGH APPARATUS](anexo-3-2/example-of-a-gas-flow-through-apparatus.md)
 
 #### Annex 3
 
-#### EXAMPLE OF A BIOMETER APPARATUS
+[EXAMPLE OF A BIOMETER APPARATUS](anexo-3-2/example-of-a-biometer-apparatus.md)
 
 #### ANNEX 4
 
@@ -1476,7 +1416,7 @@
 
 ### C.26. ESPÉCIES DO GÉNERO LEMNA — ENSAIO DE INIBIÇÃO DE CRESCIMENTO
 
-[INTRODUÇÃO](anexo-3-2/introducao-27.md)
+[INTRODUÇÃO](anexo-3-2/introducao-26.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-10.md)
 
@@ -1486,19 +1426,19 @@
 
 [PRODUTO QUÍMICO DE REFERÊNCIA](anexo-3-2/produto-quimico-de-referencia.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-17.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-16.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-21.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-20.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-17.md)
+[REFERÊNCIAS](anexo-3-2/referencias-16.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-22.md)
+[Apêndice 1](anexo-3-2/apendice-1-20.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-14.md)
+[Apêndice 2](anexo-3-2/apendice-2-16.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-12.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-9.md)
+[Apêndice 4](anexo-3-2/apendice-4-8.md)
 
 [C.27. ENSAIO DE TOXICIDADE EM QUIRONOMÍDEOS NUM SISTEMA SEDIMENTOS-ÁGUA COM SEDIMENTOS ENRIQUECIDOS](anexo-3-2/c-27-ensaio-de-toxicidade-em-quironomideos-num-sistema-sedim.md)
 
@@ -1506,9 +1446,9 @@
 
 ### C.29. BIODEGRADABILIDADE "FÁCIL" — CO2 EM RECIPIENTES FECHADOS (Ensaio do espaço livre)
 
-[INTRODUÇÃO](anexo-3-2/introducao-28.md)
+[INTRODUÇÃO](anexo-3-2/introducao-27.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-9.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-8.md)
 
 [INFORMAÇÕES SOBRE O PRODUTO QUÍMICO EM ESTUDO](anexo-3-2/informacoes-sobre-o-produto-quimico-em-estudo-5.md)
 
@@ -1518,21 +1458,21 @@
 
 [REPRODUTIBILIDADE](anexo-3-2/reprodutibilidade.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-18.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-17.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-10.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-9.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-22.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-21.md)
 
-[REFERÊNCIAS:](anexo-3-2/referencias-18.md)
+[REFERÊNCIAS:](anexo-3-2/referencias-17.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-23.md)
+[Apêndice 1](anexo-3-2/apendice-1-21.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-15.md)
+[Apêndice 2](anexo-3-2/apendice-2-17.md)
 
 ### C.30. BIOACUMULAÇÃO EM OLIGOQUETAS TERRESTRES
 
-[INTRODUÇÃO](anexo-3-2/introducao-29.md)
+[INTRODUÇÃO](anexo-3-2/introducao-28.md)
 
 [CONDIÇÃO PRÉVIA](anexo-3-2/condicao-previa.md)
 
@@ -1540,27 +1480,27 @@
 
 [VALIDADE DOS ENSAIOS](anexo-3-2/validade-dos-ensaios-2.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-19.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-18.md)
 
 [REALIZAÇÃO DO ENSAIO](anexo-3-2/realizacao-do-ensaio-4.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-23.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-22.md)
 
-[REFERÊNCIAS:](anexo-3-2/referencias-19.md)
+[REFERÊNCIAS:](anexo-3-2/referencias-18.md)
 
 #### Apêndice 1
 
-[Apêndice 2](anexo-3-2/apendice-2-16.md)
+[Apêndice 2](anexo-3-2/apendice-2-18.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-13.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-10.md)
+[Apêndice 4](anexo-3-2/apendice-4-9.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-6.md)
 
 ### C.31. ENSAIO COM PLANTAS TERRESTRES: PROTOCOLO PARA O DESENVOLVIMENTO DE PLÂNTULAS A PARTIR DE SEMENTES
 
-[INTRODUÇÃO](anexo-3-2/introducao-30.md)
+[INTRODUÇÃO](anexo-3-2/introducao-29.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-12.md)
 
@@ -1570,21 +1510,21 @@
 
 [PRODUTO QUÍMICO DE REFERÊNCIA](anexo-3-2/produto-quimico-de-referencia-2.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-20.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-19.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-11.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-10.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-24.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-23.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-20.md)
+[REFERÊNCIAS](anexo-3-2/referencias-19.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-24.md)
+[Apêndice 1](anexo-3-2/apendice-1-22.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-17.md)
+[Apêndice 2](anexo-3-2/apendice-2-19.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-14.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-11.md)
+[Apêndice 4](anexo-3-2/apendice-4-10.md)
 
 [C.32. ENSAIO DE REPRODUÇÃO COM ENQUITREÍDEOS](anexo-3-2/c-32-ensaio-de-reproducao-com-enquitreideos.md)
 
@@ -1592,9 +1532,9 @@
 
 ### C.34. DETERMINAÇÃO DA INIBIÇÃO DA ATIVIDADE DE BACTÉRIAS ANAERÓBIAS — REDUÇÃO DA PRODUÇÃO DE GÁS A PARTIR DE LAMAS DIGERIDAS EM CONDIÇÕES DE ANAEROBIOSE
 
-[INTRODUÇÃO](anexo-3-2/introducao-31.md)
+[INTRODUÇÃO](anexo-3-2/introducao-30.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-10.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-9.md)
 
 [INFORMAÇÕES SOBRE O PRODUTO QUÍMICO EM ESTUDO](anexo-3-2/informacoes-sobre-o-produto-quimico-em-estudo-7.md)
 
@@ -1604,29 +1544,29 @@
 
 [REPRODUTIBILIDADE DOS RESULTADOS](anexo-3-2/reprodutibilidade-dos-resultados.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-21.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-20.md)
 
 [INTERFERÊNCIAS/ERROS](anexo-3-2/interferencias-erros.md)
 
 [PROCEDIMENTO EXPERIMENTAL](anexo-3-2/procedimento-experimental.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-25.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-24.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-21.md)
+[REFERÊNCIAS](anexo-3-2/referencias-20.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-25.md)
+[Apêndice 1](anexo-3-2/apendice-1-23.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-18.md)
+[Apêndice 2](anexo-3-2/apendice-2-20.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-15.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-12.md)
+[Apêndice 4](anexo-3-2/apendice-4-11.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-7.md)
 
 ### C.35. ENSAIO DE TOXICIDADE PARA LUMBRICULUS NUM SISTEMA SEDIMENTO-ÁGUA COM SEDIMENTO ENRIQUECIDO
 
-[INTRODUÇÃO](anexo-3-2/introducao-32.md)
+[INTRODUÇÃO](anexo-3-2/introducao-31.md)
 
 [REQUISITOS PRÉVIOS E DADOS DE ORIENTAÇÃO](anexo-3-2/requisitos-previos-e-dados-de-orientacao.md)
 
@@ -1640,17 +1580,17 @@
 
 [REALIZAÇÃO DO ENSAIO](anexo-3-2/realizacao-do-ensaio-5.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-26.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-25.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-22.md)
+[REFERÊNCIAS](anexo-3-2/referencias-21.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-26.md)
+[Apêndice 1](anexo-3-2/apendice-1-24.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-19.md)
+[Apêndice 2](anexo-3-2/apendice-2-21.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-16.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-13.md)
+[Apêndice 4](anexo-3-2/apendice-4-12.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-8.md)
 
@@ -1660,35 +1600,35 @@
 
 ### C.37. ENSAIO A 21 DIAS EM PEIXES: DESPISTAGEM A CURTO PRAZO DE ATIVIDADE ESTROGÉNICA E ANDROGÉNICA E DE INIBIÇÃO DA AROMATASE
 
-[INTRODUÇÃO](anexo-3-2/introducao-33.md)
+[INTRODUÇÃO](anexo-3-2/introducao-32.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-10.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-11.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-10.md)
 
 [CRITÉRIOS DE ACEITAÇÃO DO ENSAIO](anexo-3-2/criterios-de-aceitacao-do-ensaio.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-22.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-21.md)
 
 [PLANEAMENTO DO ENSAIO](anexo-3-2/planeamento-do-ensaio.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-11.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-27.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-26.md)
 
 [ORIENTAÇÕES PARA INTERPRETAÇÃO E ACEITAÇÃO DOS RESULTADOS DO ENSAIO](anexo-3-2/orientacoes-para-interpretacao-e-aceitacao-dos-resultados-do.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-23.md)
+[REFERÊNCIAS](anexo-3-2/referencias-22.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-27.md)
+[Apêndice 1](anexo-3-2/apendice-1-25.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-20.md)
+[Apêndice 2](anexo-3-2/apendice-2-22.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-17.md)
 
-[Apêndice 4A](anexo-3-2/apendice-4a.md)
+[Apêndice 4A](anexo-3-2/apendice-4a-2.md)
 
-[Apêndice 4B](anexo-3-2/apendice-4b.md)
+[Apêndice 4B](anexo-3-2/apendice-4b-2.md)
 
 [Apêndice 5A](anexo-3-2/apendice-5a.md)
 
@@ -1698,37 +1638,37 @@
 
 [Apêndice 7](anexo-3-2/apendice-7-5.md)
 
-#### Apêndice 8
+[Apêndice 8](anexo-3-2/apendice-8-3.md)
 
 ### C.38. ENSAIO DE METAMORFOSE EM ANFÍBIOS
 
-[INTRODUÇÃO](anexo-3-2/introducao-34.md)
+[INTRODUÇÃO](anexo-3-2/introducao-33.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-12.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-11.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-23.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-22.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-12.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-28.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-27.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-24.md)
+[REFERÊNCIAS](anexo-3-2/referencias-23.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-28.md)
+[Apêndice 1](anexo-3-2/apendice-1-26.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-21.md)
+[Apêndice 2](anexo-3-2/apendice-2-23.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-18.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-14.md)
+[Apêndice 4](anexo-3-2/apendice-4-13.md)
 
 [C.39. ENSAIO DE REPRODUÇÃO DE COLÊMBOLOS NO SOLO](anexo-3-2/c-39-ensaio-de-reproducao-de-colembolos-no-solo.md)
 
 ### C.40. ENSAIO DE TOXICIDADE NO CICLO DE VIDA EM QUIRONOMÍDEOS NUM SISTEMA SEDIMENTOS-ÁGUA COM SEDIMENTOS OU ÁGUA ENRIQUECIDOS
 
-[INTRODUÇÃO](anexo-3-2/introducao-35.md)
+[INTRODUÇÃO](anexo-3-2/introducao-34.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-13.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-12.md)
 
 [INFORMAÇÕES SOBRE O PRODUTO QUÍMICO EM ESTUDO](anexo-3-2/informacoes-sobre-o-produto-quimico-em-estudo-8.md)
 
@@ -1736,31 +1676,31 @@
 
 [VALIDADE DO ENSAIO](anexo-3-2/validade-do-ensaio-6.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-24.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-23.md)
 
 [PLANEAMENTO DO ENSAIO](anexo-3-2/planeamento-do-ensaio-2.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-13.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-29.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-28.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-25.md)
+[REFERÊNCIAS](anexo-3-2/referencias-24.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-29.md)
+[Apêndice 1](anexo-3-2/apendice-1-27.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-22.md)
+[Apêndice 2](anexo-3-2/apendice-2-24.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-19.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-15.md)
+[Apêndice 4](anexo-3-2/apendice-4-14.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-9.md)
 
 ### C.41. ENSAIO DE DESENVOLVIMENTO SEXUAL EM PEIXES
 
-[INTRODUÇÃO](anexo-3-2/introducao-36.md)
+[INTRODUÇÃO](anexo-3-2/introducao-35.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-14.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-13.md)
 
 [INFORMAÇÕES SOBRE O PRODUTO QUÍMICO EM ESTUDO](anexo-3-2/informacoes-sobre-o-produto-quimico-em-estudo-9.md)
 
@@ -1768,17 +1708,17 @@
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-14.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-30.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-29.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-26.md)
+[REFERÊNCIAS](anexo-3-2/referencias-25.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-30.md)
+[Apêndice 1](anexo-3-2/apendice-1-28.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-23.md)
+[Apêndice 2](anexo-3-2/apendice-2-25.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-20.md)
 
-[Apêndice 4](anexo-3-2/apendice-4-16.md)
+[Apêndice 4](anexo-3-2/apendice-4-15.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-10.md)
 
@@ -1786,7 +1726,7 @@
 
 [Apêndice 7](anexo-3-2/apendice-7-6.md)
 
-#### Apêndice 8
+[Apêndice 8](anexo-3-2/apendice-8-4.md)
 
 [Apêndice 9](anexo-3-2/apendice-9-2.md)
 
@@ -1796,7 +1736,7 @@
 
 ### C.42. BIODEGRADABILIDADE NA ÁGUA DO MAR
 
-[INTRODUÇÃO GERAL](anexo-3-2/introducao-geral-2.md)
+[INTRODUÇÃO GERAL](anexo-3-2/introducao-geral.md)
 
 [APLICAÇÃO](anexo-3-2/aplicacao.md)
 
@@ -1806,21 +1746,21 @@
 
 [MÉTODO DO FRASCO FECHADO](anexo-3-2/metodo-do-frasco-fechado.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-31.md)
+[Apêndice 1](anexo-3-2/apendice-1-29.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-24.md)
+[Apêndice 2](anexo-3-2/apendice-2-26.md)
 
 [Apêndice 3](anexo-3-2/apendice-3-21.md)
 
-#### Apêndice 4
+[Apêndice 4](anexo-3-2/apendice-4-16.md)
 
 [Apêndice 5](anexo-3-2/apendice-5-11.md)
 
 ### C.43. ENSAIO DE BIODEGRADABILIDADE ANAERÓBIA DE SUBSTÂNCIAS ORGÂNICAS EM LAMAS DIGERIDAS: MÉTODO POR MEDIÇÃO DA PRODUÇÃO GASOSA
 
-[INTRODUÇÃO](anexo-3-2/introducao-37.md)
+[INTRODUÇÃO](anexo-3-2/introducao-36.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-15.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-14.md)
 
 [INFORMAÇÕES SOBRE A SUBSTÂNCIA EM ESTUDO](anexo-3-2/informacoes-sobre-a-substancia-em-estudo.md)
 
@@ -1832,23 +1772,23 @@
 
 [DESCRIÇÃO DO MÉTODO DE ENSAIO](anexo-3-2/descricao-do-metodo-de-ensaio-7.md)
 
-[PROTOCOLO DE ENSAIO](anexo-3-2/protocolo-de-ensaio-2.md)
+[PROTOCOLO DE ENSAIO](anexo-3-2/protocolo-de-ensaio-3.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-31.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-30.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-27.md)
+[REFERÊNCIAS](anexo-3-2/referencias-26.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-32.md)
+[Apêndice 1](anexo-3-2/apendice-1-30.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-25.md)
+[Apêndice 2](anexo-3-2/apendice-2-27.md)
 
-#### Apêndice 3
+[Apêndice 3](anexo-3-2/apendice-3-22.md)
 
 [Apêndice 4](anexo-3-2/apendice-4-17.md)
 
 ### C.44. LIXIVIAÇÃO EM COLUNAS DE SOLO
 
-[INTRODUÇÃO](anexo-3-2/introducao-38.md)
+[INTRODUÇÃO](anexo-3-2/introducao-37.md)
 
 [PRINCÍPIO DO MÉTODO DE ENSAIO](anexo-3-2/principio-do-metodo-de-ensaio-7.md)
 
@@ -1864,21 +1804,21 @@
 
 [DESCRIÇÃO DO MÉTODO DE ENSAIO](anexo-3-2/descricao-do-metodo-de-ensaio-8.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-32.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-31.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-28.md)
+[REFERÊNCIAS](anexo-3-2/referencias-27.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-33.md)
+[Apêndice 1](anexo-3-2/apendice-1-31.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-26.md)
+[Apêndice 2](anexo-3-2/apendice-2-28.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-22.md)
+[Apêndice 3](anexo-3-2/apendice-3-23.md)
 
 ### C.45. ESTIMATIVA DAS EMISSÕES PARA O AMBIENTE DE MADEIRAS TRATADAS COM PRODUTOS DE PRESERVAÇÃO DA MADEIRA: MÉTODO LABORATORIAL PARA ARTIGOS DE MADEIRA SEM COBERTURA E EM CONTACTO COM ÁGUA DOCE OU COM ÁGUA DO MAR
 
-[INTRODUÇÃO](anexo-3-2/introducao-39.md)
+[INTRODUÇÃO](anexo-3-2/introducao-38.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-12.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-11.md)
 
 [PRINCÍPIO DO MÉTODO DE ENSAIO](anexo-3-2/principio-do-metodo-de-ensaio-8.md)
 
@@ -1892,35 +1832,35 @@
 
 [MEDIÇÕES DAS EMISSÕES](anexo-3-2/medicoes-das-emissoes.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-33.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-32.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-29.md)
+[REFERÊNCIAS](anexo-3-2/referencias-28.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-34.md)
+[Apêndice 1](anexo-3-2/apendice-1-32.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-27.md)
+[Apêndice 2](anexo-3-2/apendice-2-29.md)
 
 ### C.46. BIOACUMULAÇÃO EM OLIGOQUETAS BENTÓNICOS SEDIMENTARES
 
-[INTRODUÇÃO](anexo-3-2/introducao-40.md)
+[INTRODUÇÃO](anexo-3-2/introducao-39.md)
 
 [PRÉ-REQUISITOS E INFORMAÇÕES SOBRE A SUBSTÂNCIA EM ESTUDO](anexo-3-2/pre-requisitos-e-informacoes-sobre-a-substancia-em-estudo.md)
 
-[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-16.md)
+[PRINCÍPIO DO MÉTODO](anexo-3-2/principio-do-metodo-15.md)
 
 [VALIDADE DO ENSAIO](anexo-3-2/validade-do-ensaio-7.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-25.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-24.md)
 
 [REALIZAÇÃO DO ENSAIO](anexo-3-2/realizacao-do-ensaio-6.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-34.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-33.md)
 
 #### Apêndice 1
 
-[Apêndice 2](anexo-3-2/apendice-2-28.md)
+[Apêndice 2](anexo-3-2/apendice-2-30.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-23.md)
+[Apêndice 3](anexo-3-2/apendice-3-24.md)
 
 [Apêndice 4](anexo-3-2/apendice-4-18.md)
 
@@ -1930,7 +1870,7 @@
 
 ### C.47. ENSAIO DE TOXICIDADE NOS PRIMEIROS ESTÁDIOS DE VIDA EM PEIXES
 
-[INTRODUÇÃO](anexo-3-2/introducao-41.md)
+[INTRODUÇÃO](anexo-3-2/introducao-40.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-14.md)
 
@@ -1938,19 +1878,19 @@
 
 [VALIDADE DO ENSAIO](anexo-3-2/validade-do-ensaio-8.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-26.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-25.md)
 
-[PROTOCOLO DE ENSAIO](anexo-3-2/protocolo-de-ensaio-3.md)
+[PROTOCOLO DE ENSAIO](anexo-3-2/protocolo-de-ensaio-4.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-35.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-34.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-30.md)
+[REFERÊNCIAS](anexo-3-2/referencias-29.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-35.md)
+[Apêndice 1](anexo-3-2/apendice-1-33.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-29.md)
+[Apêndice 2](anexo-3-2/apendice-2-31.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-24.md)
+[Apêndice 3](anexo-3-2/apendice-3-25.md)
 
 [Apêndice 4](anexo-3-2/apendice-4-19.md)
 
@@ -1960,7 +1900,7 @@
 
 ### C.48. ENSAIO CURTO DE EFEITOS NA REPRODUÇÃO EM PEIXES
 
-[INTRODUÇÃO](anexo-3-2/introducao-42.md)
+[INTRODUÇÃO](anexo-3-2/introducao-41.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-11.md)
 
@@ -1968,27 +1908,27 @@
 
 [CRITÉRIOS DE ACEITAÇÃO DO ENSAIO](anexo-3-2/criterios-de-aceitacao-do-ensaio-2.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-27.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-26.md)
 
 [PLANEAMENTO DO ENSAIO](anexo-3-2/planeamento-do-ensaio-3.md)
 
-[PROTOCOLO DE ENSAIO](anexo-3-2/protocolo-de-ensaio-4.md)
+[PROTOCOLO DE ENSAIO](anexo-3-2/protocolo-de-ensaio-5.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-36.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-35.md)
 
 [ORIENTAÇÕES PARA INTERPRETAÇÃO E ACEITAÇÃO DOS RESULTADOS DO ENSAIO](anexo-3-2/orientacoes-para-interpretacao-e-aceitacao-dos-resultados-do-2.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-31.md)
+[REFERÊNCIAS](anexo-3-2/referencias-30.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-36.md)
+[Apêndice 1](anexo-3-2/apendice-1-34.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-30.md)
+[Apêndice 2](anexo-3-2/apendice-2-32.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-25.md)
+[Apêndice 3](anexo-3-2/apendice-3-26.md)
 
-[Apêndice 4A](anexo-3-2/apendice-4a-2.md)
+[Apêndice 4A](anexo-3-2/apendice-4a-3.md)
 
-[Apêndice 4B](anexo-3-2/apendice-4b-2.md)
+[Apêndice 4B](anexo-3-2/apendice-4b-3.md)
 
 [Apêndice 5A](anexo-3-2/apendice-5a-2.md)
 
@@ -1998,21 +1938,21 @@
 
 [Apêndice 7](anexo-3-2/apendice-7-7.md)
 
-#### Apêndice 8
+[Apêndice 8](anexo-3-2/apendice-8-5.md)
 
 ### C.49. ENSAIO DE TOXICIDADE AGUDA EM EMBRIÕES DE PEIXES (FET)
 
-[INTRODUÇÃO](anexo-3-2/introducao-43.md)
+[INTRODUÇÃO](anexo-3-2/introducao-42.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-16.md)
 
-[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-13.md)
+[CONSIDERAÇÕES INICIAIS](anexo-3-2/consideracoes-iniciais-12.md)
 
 [VALIDADE DO ENSAIO](anexo-3-2/validade-do-ensaio-9.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-28.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-27.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-12.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-11.md)
 
 [ENSAIO NO LIMITE](anexo-3-2/ensaio-no-limite.md)
 
@@ -2020,11 +1960,11 @@
 
 [BIBLIOGRAFIA](anexo-3-2/bibliografia-3.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-37.md)
+[Apêndice 1](anexo-3-2/apendice-1-35.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-31.md)
+[Apêndice 2](anexo-3-2/apendice-2-33.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-26.md)
+[Apêndice 3](anexo-3-2/apendice-3-27.md)
 
 [Apêndice 4](anexo-3-2/apendice-4-20.md)
 
@@ -2032,7 +1972,7 @@
 
 ### C.50. ENSAIO DE TOXICIDADE EM MYRIOPHYLLUM SPICATUM SEM SEDIMENTOS
 
-[INTRODUÇÃO](anexo-3-2/introducao-44.md)
+[INTRODUÇÃO](anexo-3-2/introducao-43.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-17.md)
 
@@ -2042,23 +1982,23 @@
 
 [PRODUTO QUÍMICO DE REFERÊNCIA](anexo-3-2/produto-quimico-de-referencia-3.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-29.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-28.md)
 
-[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-37.md)
+[DADOS E RELATÓRIOS](anexo-3-2/dados-e-relatorios-36.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-32.md)
+[REFERÊNCIAS](anexo-3-2/referencias-31.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-38.md)
+[Apêndice 1](anexo-3-2/apendice-1-36.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-32.md)
+[Apêndice 2](anexo-3-2/apendice-2-34.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-27.md)
+[Apêndice 3](anexo-3-2/apendice-3-28.md)
 
 [Apêndice 4](anexo-3-2/apendice-4-21.md)
 
 ### C.51. ENSAIO DE TOXICIDADE DE MYRIOPHYLLUM SPICATUM ÁGUA-SEDIMENTO
 
-[INTRODUÇÃO](anexo-3-2/introducao-45.md)
+[INTRODUÇÃO](anexo-3-2/introducao-44.md)
 
 [PRINCÍPIO DO ENSAIO](anexo-3-2/principio-do-ensaio-18.md)
 
@@ -2068,23 +2008,23 @@
 
 [PRODUTO QUÍMICO DE REFERÊNCIA](anexo-3-2/produto-quimico-de-referencia-4.md)
 
-[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-30.md)
+[DESCRIÇÃO DO MÉTODO](anexo-3-2/descricao-do-metodo-29.md)
 
 [PROCEDIMENTO DE ENSAIO](anexo-3-2/procedimento-de-ensaio-15.md)
 
 [AVALIAÇÃO DOS DADOS](anexo-3-2/avaliacao-dos-dados.md)
 
-[REFERÊNCIAS](anexo-3-2/referencias-33.md)
+[REFERÊNCIAS](anexo-3-2/referencias-32.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-39.md)
+[Apêndice 1](anexo-3-2/apendice-1-37.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-33.md)
+[Apêndice 2](anexo-3-2/apendice-2-35.md)
 
 [C.52. ENSAIO ALARGADO DE REPRODUÇÃO NUMA GERAÇÃO EM PEIXE DO ARROZ-JAPONÊS (MEOGRT)](anexo-3-2/c-52-ensaio-alargado-de-reproducao-numa-geracao-em-peixe-do.md)
 
 ### C.53. ENSAIO DE CRESCIMENTO E DESENVOLVIMENTO DE LARVAS DE ANFÍBIOS (LAGDA)
 
-[INTRODUÇÃO](anexo-3-2/introducao-46.md)
+[INTRODUÇÃO](anexo-3-2/introducao-45.md)
 
 [CONSIDERAÇÕES INICIAIS E LIMITAÇÕES](anexo-3-2/consideracoes-iniciais-e-limitacoes-12.md)
 
@@ -2098,17 +2038,17 @@
 
 [CONCEÇÃO DO ENSAIO](anexo-3-2/concecao-do-ensaio.md)
 
-[PROCEDIMENTO](anexo-3-2/procedimento-13.md)
+[PROCEDIMENTO](anexo-3-2/procedimento-12.md)
 
 [DADOS E RELATÓRIO](anexo-3-2/dados-e-relatorio.md)
 
-[REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-8.md)
+[REFERÊNCIAS BIBLIOGRÁFICAS](anexo-3-2/referencias-bibliograficas-7.md)
 
-[Apêndice 1](anexo-3-2/apendice-1-40.md)
+[Apêndice 1](anexo-3-2/apendice-1-38.md)
 
-[Apêndice 2](anexo-3-2/apendice-2-34.md)
+[Apêndice 2](anexo-3-2/apendice-2-36.md)
 
-[Apêndice 3](anexo-3-2/apendice-3-28.md)
+[Apêndice 3](anexo-3-2/apendice-3-29.md)
 
 [Apêndice 4](anexo-3-2/apendice-4-22.md)
 
@@ -2118,6 +2058,6 @@
 
 [Apêndice 7](anexo-3-2/apendice-7-8.md)
 
-[Apêndice 8](anexo-3-2/apendice-8-3.md)
+[Apêndice 8](anexo-3-2/apendice-8-6.md)
 
 [Notas](anexo-3-2/notas.md)

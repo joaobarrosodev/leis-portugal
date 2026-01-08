@@ -105,7 +105,7 @@ b) concentração de x mg por litro da substância em estudo (x tem normalmente 
 
 c) concentração de 2 mg por litro de uma substância facilmente degradável e de x mg por litro da substância em estudo.
 
-28. Caso se opte por realizar análises específicas, pode realizar-se uma experiência físico-química para verificar se a substância em estudo é removida por mecanismos abióticos, por exemplo hidrólise ou adsorção. Pode realizar-se um ensaio de controlo físico-químico adicionando cloreto de mercúrio (II) (HgCl2) ([^101^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0246)) (50-100 mg/l), a fim de suspender a atividade microbiana, a frascos em duplicado que contenham a substância em estudo. Uma diminuição significativa, neste ensaio de controlo físico-químico, da concentração da substância específica indicia mecanismos de remoção abióticos.
+28. Caso se opte por realizar análises específicas, pode realizar-se uma experiência físico-química para verificar se a substância em estudo é removida por mecanismos abióticos, por exemplo hidrólise ou adsorção. Pode realizar-se um ensaio de controlo físico-químico adicionando cloreto de mercúrio (II) (HgCl2) ([^96^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0209)) (50-100 mg/l), a fim de suspender a atividade microbiana, a frascos em duplicado que contenham a substância em estudo. Uma diminuição significativa, neste ensaio de controlo físico-químico, da concentração da substância específica indicia mecanismos de remoção abióticos.
 
 29. Utilizam-se normalmente num ensaio os seguintes frascos:
 
@@ -186,6 +186,76 @@ c) concentração de 2 mg por litro de uma substância facilmente degradável e 
 43. Pode considerar-se que (à concentração utilizada) a substância em estudo inibe as bactérias se a carência bioquímica de oxigénio da mistura da substância de referência e da substância em estudo for inferior à soma das carências bioquímicas de oxigénio das soluções separadas das duas substâncias.
 
 44. Dadas as concentrações relativamente elevadas utilizadas neste ensaio comparativamente à maior parte dos sistema naturais (e à consequente relação desfavorável entre as concentrações da substância em estudo e das outras fontes de carbono), deve encarar-se este método como um ensaio preliminar destinado a avaliar se uma substância é ou não facilmente biodegradável. Nessa perspetiva, um resultado baixo não significa necessariamente que a substância em estudo não é biodegradável em ambientes marinhos, mas antes que é necessário mais trabalho para tirar conclusões acerca disso.
+
+Mínimo de quatro replicados por exposição?
+
+Teste U de Bonferroni
+
+Teste de Jonckheere-Terpstra
+
+Teste de Shirley
+
+Teste de Dunn
+
+Sim
+
+Excluir controlo sem solvente
+
+Ambos os controlos idênticos? Teste t
+
+Ambos os controlos idênticos? Teste t
+
+Controlos podem ser combinados
+
+Controlo adicional com solvente?
+
+Controlo adicional com solventel?
+
+Análise estatística não recomendada
+
+Sem êxito
+
+Transformação de dados
+
+Dados:
+
+Variação homogénea? Distribuição normal?
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Teste de Dunnett Teste de Williams
+
+Excluir controlo sem solvente
+
+Controlos podem ser combinados
+
+Início
+
+Testes não-paramétricos
+
+Testes paramétricos
 
 1) de Kreuk J.F., Hanstveit, A.O. (1981). Determination of the biodegradability of the organic fraction of chemical wastes. *Chemosphere*, 10 (6); 561-573.
 

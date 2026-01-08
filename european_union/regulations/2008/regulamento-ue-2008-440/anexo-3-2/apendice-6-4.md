@@ -2,6 +2,8 @@
 
 Considerando que a concentração do produto químico em estudo pode diminuir durante o período que decorre entre renovações do meio, é necessário determinar um valor de concentração representativo da gama de concentrações a que os progenitores *Daphnia* foram expostos. A determinação desse valor deve basear-se em considerações tanto biológicas como estatísticas. Por exemplo, se se considerar que a reprodução é afetada principalmente pela concentração máxima experimentada, deverá utilizar-se a concentração máxima. No entanto, se se considerar que o efeito acumulado ou a longo prazo da substância tóxica tem peso mais importante, será mais adequado utilizar um valor médio de concentração. Neste caso, o valor adequado será o da concentração média ponderada em função do tempo, uma vez que tem em conta a variação da concentração instantânea ao longo do tempo.
 
+Dias
+
 A figura 1 mostra um exemplo de ensaio (simplificado) com a duração de sete dias, em que o meio é renovado nos dias 0, 2 e 4.
 
 — A linha em ziguezague representa a concentração ao longo do tempo. Assume-se que a queda da concentração segue uma curva exponencial.

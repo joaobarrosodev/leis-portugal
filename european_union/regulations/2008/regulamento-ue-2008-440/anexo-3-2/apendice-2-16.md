@@ -1,111 +1,69 @@
 #### Apêndice 2
 
-O principal parâmetro final de um ensaio de bioacumulação é o fator de bioacumulação — BAF. O BAF pode ser calculado dividindo a concentração no organismo sujeito ao ensaio, Ca, pela concentração no solo, Cs, em estado estacionário. Se não se atingir o estado estacionário durante a fase de absorção, calcula-se o BAFK a partir das constantes de velocidade, em vez do BAFss. Deve, porém, indicar-se se o BAF é ou não baseado nas concentrações em estado estacionário.
+A planta aquática que tem o nome comum de lentilha-d'água, *Lemna* spp., pertence à família Lemnaceae, composta por quatro géneros, com espécies distribuídas por todo o mundo. As suas diferentes formas e taxonomia já foram descritas de forma exaustiva (1) (2). A *Lemna gibba* e a *L. minor* são espécies representativas das zonas temperadas, muito utilizadas em ensaios de toxicidade. Ambas as espécies apresentam um caule discoide (fronde), flutuante ou submerso, e uma raiz muito fina que parte do centro da face inferior de cada fronde. As *Lemna* spp. raramente produzem flores, sendo a reprodução garantida pela produção vegetativa de novas frondes (3). Em comparação com as mais velhas, as plantas jovens tendem a ser mais claras, com raízes mais curtas, e são constituídas por duas ou três frondes de tamanhos diferentes. O pequeno tamanho, a estrutura simples, a reprodução assexuada e o curto tempo de duplicação das *Lemna* fazem com que estas plantas sejam muito utilizadas em ensaios de laboratório (4) (5).
 
-O meio habitual para obter o fator de bioacumulação cinético (BAFK), a constante de velocidade de absorção do solo (ks) e a constante de velocidade de eliminação (ke) são métodos informáticos de estimativa de parâmetros não lineares — por exemplo, com base nos modelos descritos na referência (68). Dado um conjunto de dados sequenciais de concentração em função do tempo e as equações de modelo:
+Devido a variações de sensibilidade, provavelmente interespecíficas, só são válidas as comparações de sensibilidade no seio de uma mesma espécie.
 
-|  | 0 < t < tc | (equação 1) |
-| --- | --- | --- |
+Exemplos de espécies de *Lemna* que já foram utilizadas em ensaios laboratoriais: referências das espécies
 
-ou
+University of Toronto Culture Collection of Algae and Cyanobacteria
 
-|  | t > tc | (equação 2) |
-| --- | --- | --- |
+Department of Botany, University of Toronto
 
-em que
+Toronto, Ontario, CANADA, M5S 3 B2
 
-| Ca | = | concentração do produto químico nos vermes [g por kg de massa húmida ou seca] |
-| --- | --- | --- |
+Tel: +1-416-978-3641
 
-| ks | = | constante de velocidade de absorção nos tecidos [g de solo por kg de verme por dia] |
-| --- | --- | --- |
+Fax:+1-416-978-5878
 
-| Cs | = | concentração do produto químico no solo [g por kg de massa húmida ou seca] |
-| --- | --- | --- |
+e-mail: jacreman@botany.utoronto.ca
 
-| ke | = | constante de velocidade de eliminação [dia^-1^] |
-| --- | --- | --- |
+North Carolina State University
 
-| tc | = | tempo decorrido até ao final da fase de absorção, |
-| --- | --- | --- |
+Forestry Dept
 
-esses programas informáticos calculam os valores de BAFK, ks e ke.
+Duckweed Culture Collection
 
-Se a concentração de fundo nos vermes não expostos — por exemplo, no dia 0 — diferir significativamente de zero (pode, por exemplo, ser o caso relativamente aos metais), essa concentração de fundo (Ca,0) deve ser incluída nas equações, transformando-as em:
+Campus Box 8002
 
-|  | 0 < t < tc | (equação 3) |
-| --- | --- | --- |
+Raleigh, NC 27695-8002
 
-e
+UNITED STATES
 
-|  | t > tc | (equação 4) |
-| --- | --- | --- |
+phone 001 (919) 515-7572
 
-Nos casos em que, durante a fase de absorção, se observa ao longo do tempo um decréscimo significativo da concentração do produto químico no solo, podem utilizar-se os seguintes modelos — p. ex., 67 e 79:
+astomp@unity.ncsu.edu
 
-(equação 5)
+Institute of Applied Environmental Research (ITM) Stockholm University
 
-em que
+SE-106 91
 
-| Cs | = | concentração do produto químico no solo [g por kg de massa húmida ou seca] |
-| --- | --- | --- |
+STOCKHOLM
 
-| k0 | = | constante de velocidade de degradação no solo [dia^-1^] |
-| --- | --- | --- |
+SWEDEN
 
-| C0 | = | concentração inicial do produto químico no solo [g por kg de massa húmida ou seca] |
-| --- | --- | --- |
+Tel: +46 8 674 7240
 
-|  | 0 < t < tc | (equação 6) |
-| --- | --- | --- |
-|  | t > tc | (equação 7) |
+Fax +46 8 674 7636
 
-em que
+Federal Environmental Agency (UBA)
 
-| Ca | = | concentração do produto químico nos vermes [g por kg de massa húmida ou seca] |
-| --- | --- | --- |
+FG III 3.4
 
-| ks | = | constante de velocidade de absorção nos tecidos [g de solo por kg de verme por dia] |
-| --- | --- | --- |
+Schichauweg 58
 
-| k0 | = | constante de velocidade de degradação no solo [dia^-1^] |
-| --- | --- | --- |
+12307 Berlin
 
-| ke | = | constante de velocidade de eliminação [dia^-1^] |
-| --- | --- | --- |
+GERMANY
 
-| tc | = | tempo decorrido até ao final da fase de absorção. |
-| --- | --- | --- |
+e-mail: lemna@uba.de
 
-Se durante a fase de absorção for atingido o estado estacionário (ou seja, se t = ∞), a equação 1
+(1) Hillman, W.S. (1961). The Lemnaceae or duckweeds: A review of the descriptive and experimental literature. The Botanical Review, 27:221-287.
 
-|  | 0 < t < tc | (equação 1) |
-| --- | --- | --- |
+(2) Landolt, E. (1986). Biosystematic investigations in the family of duckweed (*Lemnaceae*). Vol. 2. Geobotanischen Inst. ETH, Stiftung Rubel, Zürich, Switzerland.
 
-pode ser reduzida a:
+(3) Björndahl, G. (1982). Growth performance, nutrient uptake and human utilization of duckweeds *(Lemnaceae* family). ISBN 82-991150-0-0. The Agricultural Research Council of Norway, University of Oslo.
 
-ou
+(4) Wang, W. (1986). Toxicity tests of aquatic pollutants by using common duckweed. Environmental Pollution, Ser B, 11:1-14.
 
-(equação 8)
-
-Então ks/ke x Cs é uma aproximação à concentração do produto químico nos tecidos dos vermes em estado estacionário (Ca,ss).
-
-O fator de acumulação biota-solo (BSAF) pode ser calculado pela seguinte fórmula:
-
-(equação 9)
-
-em que foc é a fração de carbono orgânico do solo e flip é a fração de lípidos dos vermes, ambas preferencialmente determinadas em amostras colhidas no âmbito do ensaio e baseadas, ambas, na massa seca ou na massa húmida.
-
-As constantes cinéticas de eliminação podem ser modelizadas utilizando os dados da fase de eliminação e aplicando a equação de modelo *infra* e um método informático de estimativa de parâmetros não lineares. Se o gráfico dos dados em função do tempo indicar um decréscimo exponencial constante da concentração do produto químico nos animais, pode utilizar-se um modelo monocompartimental (equação 9) para descrever a eliminação ao longo do tempo.
-
-(equação 10)
-
-Os processos de eliminação revelam-se por vezes bifásicos, com rápido decréscimo de Ca durante as primeiras fases da eliminação e perda mais lenta do produto químico em estudo nas fases posteriores — p. ex., 27 e 68. As duas fases podem ser interpretadas admitindo que há dois compartimentos distintos no organismo, que eliminam a velocidades diferentes o produto químico em estudo. Nestes casos, deve consultar-se literatura específica — p. ex., 38, 39, 40 e 78.
-
-Por meio das equações de modelo *supra,* os parâmetros cinéticos (ks e ke) podem também ser calculados de uma só vez aplicando o modelo de cinética de primeira ordem simultaneamente a todos os dados da fase de absorção e da fase de eliminação. Para a descrição de um método que permita esse cálculo combinado das constantes de velocidade de absorção e de eliminação, consultar, por exemplo, as referências 41, 73 e 70.
-
-(equação 11)
-
-*Nota:* Se os parâmetros de absorção e de eliminação forem estimados simultaneamente a partir dos dados combinados de absorção e de eliminação, o "m" que aparece na equação 11 é um descritor que permite ao programa informático associar os subtermos da equação aos conjuntos de dados da fase respetiva e efetuar corretamente os cálculos (m = 1 para a fase de absorção, m = 2 para a fase de eliminação).
-
-Estas equações de modelo devem, porém, ser utilizadas com precaução, em especial se, durante o ensaio, ocorrerem alterações da biodisponibilidade ou da (bio)degradação do produto químico em estudo — p. ex., (79).
+(5) Wang, W. (1990). Literature review on duckweed toxicity testing. Environmental Research, 52:7-22.

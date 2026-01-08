@@ -1,31 +1,32 @@
 #### Apêndice 1
 
-No âmbito do presente método de ensaio, aplicam-se as seguintes definições:
-
-**Produto químico**: uma substância ou mistura.
-
-**Período de acondicionamento**: período utilizado para estabilizar a componente microbiana do sedimento e eliminar, por exemplo, o amoníaco proveniente dos componentes deste; tem lugar antes do enriquecimento do sedimento com o produto químico em estudo. Geralmente, a água sobrenadante é eliminada após o condicionamento.
-
-**ECx**: concentração do produto químico em estudo no sedimento que resulta num efeito de x % (por exemplo: 50 %) num parâmetro biológico, num determinado período de exposição.
-
-**Período de equilibração**: período utilizado para permitir a distribuição do produto químico em estudo entre a fase sólida, a água dos poros e a água sobrenadante; tem lugar após o enriquecimento dos sedimentos com o produto químico em estudo e antes da introdução dos organismos de ensaio.
-
-**Fase de exposição**: período durante o qual os organismos de ensaio são expostos ao produto químico em estudo.
-
-**Sedimentos formulados** (também conhecidos por reconstituídos, artificiais ou sintéticos): mistura de matérias utilizadas para simular os componentes físicos de sedimentos naturais.
-
-**Menor concentração com efeitos observáveis (LOEC)**: menor concentração de ensaio do produto químico em estudo para a qual se observa um efeito significativo (a p ≤ 0,05), comparativamente com o controlo. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito igual ou superior ao verificado com a LOEC. Se estas duas condições não puderem ser satisfeitas, deve fornecer-se uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
-
-**Concentração sem efeitos observáveis (NOEC)**: a mais elevada concentração ensaiada que, quando comparada com o controlo, não tem qualquer efeito estatisticamente significativo (p ≤ 0,05), durante um determinado período de exposição.
-
-**Coeficiente de partição octanol/água** (Kow; também representado por Pow): quociente entre a solubilidade de um produto químico em *n*-octanol e em água, em condições de equilíbrio, representando a lipofilia desse produto químico (capítulo A.24 do presente anexo). O valor Kow ou o logaritmo de Kow (log Kow) é utilizado como indicador do potencial de bioacumulação de um produto químico em organismos aquáticos.
-
-**Coeficiente de partição carbono orgânico-água** (Koc): quociente entre a concentração de um produto químico no interior ou à superfície da fração de carbono orgânico de um sedimento e a concentração do mesmo produto químico na água, em condições de equilíbrio.
-
-**Água sobrenadante**: água que cobre o sedimento, no recipiente de ensaio.
-
-**Água intersticial** ou água dos poros: água que ocupa o espaço entre as partículas do sedimento ou do solo.
-
-**Sedimento enriquecido**: sedimento ao qual foi adicionado o produto químico em estudo.
-
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+| Animais sujeitos ao ensaio | Larvas de *Xenopus laevis* |  |
+| --- | --- | --- |
+| Estado larvar inicial | Estádio 51 segundo Nieuwkoop e Faber |  |
+| Período de exposição | 21 dias |  |
+| Critérios de seleção das larvas | Estádio de desenvolvimento e comprimento total (facultativo) |  |
+| Concentrações ensaiadas | Pelo menos 3 concentrações, abrangendo aproximadamente uma ordem de grandeza |  |
+| Regime de exposição | Fluxo contínuo (preferido) e/ou estático com renovação |  |
+| Caudal no sistema de ensaio | 25 ml/minuto (renovação completa do volume aproximadamente cada 2,7 horas) |  |
+| Parâmetros principais / Dias das determinações | Mortalidade | Diariamente |
+| Estádio de desenvolvimento | Dias 7 e 21 |  |
+| Comprimento das patas traseiras | Dias 7 e 21 |  |
+| Distância entre a boca e a cloaca | Dias 7 e 21 |  |
+| Peso corporal húmido | Dias 7 e 21 |  |
+| Histologia da tiroide | Dia 21 |  |
+| Água de diluição / Controlo do laboratório | Água da torneira desclorada (filtrada por carvão vegetal) ou fonte laboratorial equivalente |  |
+| Densidade de larvas | 20 larvas por cuba de ensaio (5 por litro) |  |
+| Solução de ensaio por cuba de ensaio | 4-10 l (altura mínima de água de 10-15 cm) por cuba de ensaio de vidro ou de aço inoxidável (por exemplo 22,5 cm x 14 cm x 16,5 cm) |  |
+| Replicados | 4 cubas de replicação de cada concentração ensaiada e 4 replicados de controlo |  |
+| Taxa de mortalidade aceitável nas cubas de controlo | ≤ 10 % em cada cuba de replicação |  |
+| Fixação da tiroide | Número fixado | Todos os girinos (avaliam-se inicialmente 5 girinos por replicado) |
+| Zona | Cabeça ou todo o corpo |  |
+| Fluido de fixação | Fixador de Davidson |  |
+| Alimentação | Alimento | Micron® da SERA ou equivalente |
+| Quantidade / Frequência | Ver no quadro 1 o regime alimentar para o produto Micron® da SERA |  |
+| Iluminação | Fotoperíodo | 12 horas de luz seguidas de 12 horas de escuridão |
+| Intensidade | 600 a 2 000 lux (medidos à superfície da água) |  |
+| Temperatura da água | 22 °C ± 1 °C |  |
+| pH | 6,5 a 8,5 |  |
+| Concentração de oxigénio dissolvido | >3,5 mg/l (>40 % da saturação com ar) |  |
+| Colheita de amostras para as análises químicas | Uma vez por semana (4 colheitas de amostras por ensaio) |  |

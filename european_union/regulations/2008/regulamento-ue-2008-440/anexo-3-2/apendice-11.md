@@ -12,7 +12,7 @@ Este apêndice descreve o método de obtenção de ovos fertilizados de esgana-g
 
 5. Retiram-se os testículos com uma pinça fina e colocam-se numa placa de Petri.
 
-6. Cobre-se cada testículo com 100 μl de **solução final de Hank** ([^*6^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0244)) preparada de fresco.
+6. Cobre-se cada testículo com 100 μl de **solução final de Hank** ([^*6^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0207)) preparada de fresco.
 
 7. Utilizando uma lâmina de barbear ou um bisturi, cortam-se os testículos em pequenos cubos. Esta operação provoca a libertação de esperma e confere à solução de Hank um aspeto leitoso.
 

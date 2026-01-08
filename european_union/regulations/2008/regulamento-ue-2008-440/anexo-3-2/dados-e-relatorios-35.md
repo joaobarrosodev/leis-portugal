@@ -1,65 +1,55 @@
 #### DADOS E RELATÓRIOS
 
-32. Se for necessário determinar a NOEC, recomenda-se que a capacidade do protocolo experimental e do teste estatístico escolhido para detetar alterações de importância biológica nos parâmetros se situe, pelo menos, ao nível de 80 %. Os parâmetros e concentrações associados a efeitos a mencionar nos relatórios podem ser condicionados pelo quadro regulamentar aplicável. Se for necessário determinar uma CEx, o protocolo experimental e o modelo de regressão escolhido devem permitir que essa concentração seja estimada nas seguintes condições: i) o intervalo de confiança a 95 % da CEx não compreende o valor zero e não é demasiado amplo; ii) o intervalo de confiança a 95 % da média prevista à concentração CEx não compreende a média do grupo de controlo; iii) o modelo de regressão não está significativamente desajustado dos dados. Em ambos os casos, é necessário precisar a variação percentual de cada parâmetro que importa detetar ou estimar. O protocolo experimental deve possibilitá-lo. Se as condições enunciadas para a determinação da CEx não forem satisfeitas, deve optar-se pela NOEC. É improvável que a mesma variação percentual ocorra em todos os parâmetros e que seja possível conceber uma experiência realizável que satisfaça os referidos critérios para todos os parâmetros. Por conseguinte, a experiência deve ser concebida de modo a concentrar-se adequadamente nos parâmetros que nela sejam importantes. Os apêndices 5 e 6 contêm orientações e fluxogramas estatísticos para ambos os casos, úteis para orientar o tratamento dos dados e a escolha do modelo ou teste estatístico mais adequado a utilizar. Admitem-se outras abordagens estatísticas, desde que cientificamente justificadas.
+49. A fim de identificar atividade potencial do produto químico em estudo, comparam-se as reações obtidas para os grupos expostos e para os grupos de controlo por meio de uma análise de variância (ANOVA). Caso se utilize uma cuba de controlo do solvente, é necessário efetuar, para cada parâmetro, um teste estatístico adequado de comparação entre a cuba de controlo da água de diluição e a cuba de controlo do solvente. A referência (28) [OCDE (2006c)] fornece orientações sobre o tratamento de análise estatística a dar aos dados relativos à cuba de controlo da água de diluição e à cuba de controlo do solvente. Os dados relativos às reações biológicas analisam-se e apresentam-se no relatório, separadamente, por sexo. Se as exigências dos métodos paramétricos não forem satisfeitas — distribuição não-normal (teste de Shapiro-Wilk, por exemplo) ou variância heterogénea (teste de Bartlett ou teste de Levene) –, deve equacionar-se a possibilidade de proceder a uma transformação dos dados, para homogeneizar as variâncias antes da análise de variância, ou de optar por uma análise de variância ponderada. Se a relação entre a dose fornecida e a reação obtida não for monótona, pode aplicar-se o teste (paramétrico) de Dunnett a múltiplas comparações par a par ou recorrer-se ao teste (não-paramétrico) de Mann-Whitney com ajustamento de Bonferroni. Se a relação entre a dose fornecida e a reação obtida for aproximadamente monótona, pode recorrer-se a outros testes estatísticos: por exemplo o teste de Jonckheere-Terpstra ou o teste de Williams. O fluxograma do apêndice 8 visa facilitar a escolha do teste estatístico mais adequado. O documento da OCDE sobre as abordagens atuais na análise estatística de dados de ecotoxicidade (28) contém informações complementares.
 
-33. É necessário analisar as variações em cada série de replicados, efetuando uma análise de variância ou recorrendo a tabelas de contingência, e utilizar os métodos de análise estatística que aquela aconselhe. Para efeitos de comparações múltiplas entre os resultados obtidos para cada concentração e os resultados obtidos para o grupo de controlo, recomendam-se os testes regressivos de Jonckheere-Terpstra ou de Williams, no caso das respostas contínuas, e o teste regressivo de Cochran-Armitage, no caso das respostas quantais compatíveis com uma relação concentração-resposta monótona e sem indícios de variância extrabinomial (14). Se houver indícios de variância extrabinomial, recomendam-se a modificação de Rao-Scott do teste de Cochran-Armitage (15) (16) ou os testes de Williams ou de Dunnett (após transformação arcosseno da raiz quadrada) ou de Jonckheere-Terpstra, aplicados às proporções associadas a cada replicado. Se os dados não forem compatíveis com uma relação monótona concentração-resposta, os métodos de Dunnett, de Dunn ou de Mann-Whitney poderão ser úteis no caso das respostas contínuas e o teste exato de Fisher no caso das respostas quantais (14) (17) (18). Ao aplicar um método ou modelo estatístico, há que verificar se todos os requisitos do modelo ou método são satisfeitos (por exemplo, a variabilidade de cuba para cuba é estimada e tida em conta no protocolo experimental e no modelo ou teste estatístico utilizado). O grau de normalidade dos dados deve ser avaliado; o apêndice 5 indica o tratamento a dar aos resíduos de uma ANOVA. O apêndice 6 contém elementos adicionais relativos à regressão. Deve ponderar-se a necessidade de transformações para satisfazer os requisitos do teste estatístico. No entanto, as transformações com vista ao ajustamento de um modelo de regressão exigem grande cuidado, uma vez que, por exemplo, uma variação de 25 % na resposta não-transformada não corresponde a uma variação de 25 % na resposta transformada. Em todas as análises, é a cuba de ensaio, e não o peixe, que constitui a unidade de análise e a unidade experimental, facto que tanto os testes de hipóteses como as regressões têm de espelhar (3) (14) (19) (20).
+50. Dados do estudo a fornecer:
 
-34. Elementos a constar do relatório do ensaio:
+— pessoal responsável e responsabilidades de cada um no estudo;
 
-— aspeto físico, hidrossolubilidade e outras propriedades físico-químicas relevantes;
+— competência técnica do laboratório, previamente demonstrada para uma gama de produtos químicos representativos.
 
-— dados de identificação química, como denominações IUPAC ou CAS, número CAS, código SMILES ou código InChI, fórmula estrutural, grau de pureza, identidade química das impurezas, caso se justifique e seja exequível, etc. (incluindo teor de carbono orgânico, se for caso disso).
+— caracterização do produto químico;
 
-— caracterização, tanto quanto possível, por exemplo: pela identidade química (ver acima), pela ocorrência quantitativa e pelas propriedades físico-químicas relevantes dos componentes.
+— estado físico e propriedades físico-químicas relevantes;
 
-— nome científico, estirpe, origem e método de recolha e de manipulação dos ovos fertilizados.
+— método e frequência de preparação das concentrações utilizadas no ensaio;
 
-— protocolo de ensaio utilizado (por exemplo: semiestático ou de fluxo contínuo, carga);
+— informações sobre estabilidade e biodegradabilidade.
 
-— fotoperíodo(s);
+— caracterização do solvente (natureza, concentração utilizada);
 
-— planeamento do ensaio — por exemplo: número de cubas de ensaio e de replicados, número de ovos por replicado, material e dimensão das cubas de ensaio (altura, largura, volume), volume de água por cuba;
+— justificação da escolha do solvente (se não for água).
 
-— método de preparação das soluções de reserva e frequência de renovação (indicar o agente de solubilização e a sua concentração, quando utilizado);
+— espécie e estirpe;
 
-— método de dosagem do produto químico em estudo (por exemplo: bombas, sistemas de diluição);
+— fornecedor e instalações específicas do fornecedor;
 
-— eficiência de recuperação do método e valores nominais das concentrações de ensaio, limite de quantificação, médias dos valores medidos e respetivos desvios-padrão nas cubas de ensaio e o método de obtenção desses desvios e médias, bem como elementos comprovativos de que as medições correspondem às concentrações do produto químico em estudo na verdadeira solução;
+— idade dos peixes no início do ensaio e estado reprodutivo ou estado de desova dos peixes;
 
-— características da água de diluição: pH, dureza, temperatura, concentração do oxigénio dissolvido, níveis de cloro residual (caso tenham sido medidos), carbono orgânico total (idem), sólidos em suspensão (idem), salinidade do meio de ensaio (idem) e quaisquer outras medições efetuadas;
+— elementos relativos ao processo de aclimatação dos peixes;
 
-— qualidade da água nas cubas de ensaio (pH, dureza, temperatura e concentração do oxigénio dissolvido);
+— peso corporal dos peixes no início da exposição (determinado a partir de uma subamostra do lote de peixes).
 
-— informações pormenorizadas sobre a alimentação (por exemplo: tipo de alimento(s), proveniência, quantidade fornecida e frequência).
+— protocolo de ensaio utilizado (tipo de ensaio, taxa de carga, densidade de ocupação etc.);
 
-— prova de que o grupo de controlo satisfez o critério de aceitação estabelecido para a sobrevivência global da espécie estudada (apêndice 2);
+— método de preparação das soluções de reserva e caudal;
 
-— dados de mortalidade referentes a cada estádio (embrionário, larvar e juvenil) e mortalidade acumulada;
+— concentrações de ensaio nominais, concentrações das soluções utilizadas no ensaio (medidas semanalmente) e métodos analíticos para esse efeito, médias dos valores medidos nas cubas de ensaio e desvios-padrão correspondentes e elementos comprovativos de que as medições dizem respeito às concentrações reais do produto químico em solução;
 
-— dias decorridos até à eclosão, número de ovos eclodidos por dia e final da eclosão;
+— características da água de diluição (pH, dureza, alcalinidade, temperatura, concentração de oxigénio dissolvido, níveis de cloro residuais, carbono orgânico total, sólidos em suspensão e outras medições efetuadas);
 
-— número de peixes saudáveis no final do ensaio;
+— qualidade da água nas cubas de ensaio: pH, dureza, temperatura e concentração de oxigénio dissolvido;
 
-— dados de comprimento (indicar se normalizado ou total) e de peso dos animais sobreviventes;
+— informações pormenorizadas sobre a alimentação dos peixes — por exemplo, tipo(s) e proveniência do alimento, quantidade e frequência do fornecimento de alimento e resultados das análises de contaminantes relevantes (por exemplo, bifenilos policlorados, hidrocarbonetos aromáticos policíclicos e pesticidas organoclorados), se disponíveis.
 
-— incidência, descrição e número das anomalias morfológicas eventualmente observadas;
+— elementos comprovativos de que as cubas de controlo respeitaram os critérios de aceitação do ensaio;
 
-— incidência, descrição e número dos efeitos comportamentais eventualmente observados;
+— dados relativos à mortalidade ocorrida para cada concentração ensaiada e nas cubas de controlo;
 
-— abordagem seguida na análise estatística (análise de regressão ou análise da variância) e no tratamento dos dados (modelo ou teste estatístico utilizado);
+— técnicas de análise estatística utilizadas, tratamento dos dados e justificação das técnicas;
 
-— concentração sem efeitos observáveis (NOEC) correspondente a cada resposta avaliada;
+— dados relativos ao exame biológico da morfologia macroscópica (incluindo caracteres sexuais secundários), à produção de ovos e à vitelogenina;
 
-— menor concentração com efeitos observáveis (a p=0,05) (LOEC) correspondente a cada resposta avaliada;
+— resultados das análises dos dados, de preferência reunidos em quadros e sob a forma de gráficos;
 
-— CEx correspondente a cada resposta avaliada, se for o caso, e intervalos de confiança (90 % ou 95 %, por exemplo), gráfico do modelo ajustado utilizado para a calcular, declive da curva concentração-resposta, fórmula do modelo de regressão, estimativa dos parâmetros do modelo e erros-padrão correspondentes.
-
-DE ÁGUA DOCE ESTUARINAS OU MARINHAS
-
-*Oncorhynchus mykiss* Truta arco-íris *Cyprinodon variegatus* Sargo-choupa
-
-*Pimephales promelas* Vairão-de-cabeça-grande *Menidia* sp. Peixe-rei
-
-*Danio rerio* Peixe-zebra
-
-*Oryzias latipes* Peixe-do-arroz-japonês
+— incidência de reações inabituais manifestadas pelos peixes e de efeitos visíveis do produto químico em estudo.

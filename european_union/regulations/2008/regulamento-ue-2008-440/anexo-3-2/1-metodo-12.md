@@ -12,7 +12,7 @@ Não é necessário utilizar substâncias de referência em todos os casos quand
 
 Utilizando dicromato de potássio em ácido sulfúrico concentrado e utilizando sulfato de prata como catalisador, oxida-se uma quantidade predeterminada da substância, dissolvida ou dispersa em água, e levada a refluxo, durante duas horas. Determina-se o dicromato residual por um processo de titulação com um padrão de sulfato de amónio ferroso.
 
-No caso das substâncias que contêm cloro, adiciona-se sulfato mercúrico ([^25^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0108)) para reduzir a interferência.
+No caso das substâncias que contêm cloro, adiciona-se sulfato mercúrico ([^20^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0071)) para reduzir a interferência.
 
 Devido ao processo arbitrário de determinação, o valor da CQO constitui um «indicador de oxidabilidade» e como tal utiliza-se como um método prático para a medição de matéria orgânica.
 

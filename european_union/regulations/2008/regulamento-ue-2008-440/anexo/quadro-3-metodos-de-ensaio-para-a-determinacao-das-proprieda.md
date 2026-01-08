@@ -44,6 +44,9 @@
 | OECD Test Guideline 319A: Determination of In Vitro Intrinsic Clearance Using Cryopreserved Rainbow Trout Hepatocytes (RT-HEP) (2018) |  |  |
 | OECD Test Guideline 319B: Determination of In Vitro Intrinsic Clearance Using Rainbow Trout Liver S9 Sub-Cellular Fraction (RT-S9) (2018) |  |  |
 | OECD Test Guideline 320: Anaerobic Transformation of Chemicals in Liquid Manure (2022) |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
+| OECD Test Guideline 321: *Hyalella azteca* Bioconcentration Test (HYBIT) (2024) |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32023R0464) |  |  |
 | Efeitos nos organismos terrestres | OECD Test Guideline 216: Soil Microorganisms: Nitrogen Transformation Test (2000) | C.21 |
 | OECD Test Guideline 217: Soil Microorganisms: Carbon Transformation Test (2000) | C.22 |  |
 | OECD Test Guideline 207: Earthworm, Acute Toxicity Tests (1984) | C.8 |  |
@@ -79,3 +82,6 @@
 | OECD Test Guideline 248: *Xenopus* Eleutheroembryonic Thyroid Assay (XETA) (2019) |  |  |
 | OECD Test Guideline 250: EASZY assay - Detection of Endocrine Active Substances, Acting Through Estrogen Receptors, Using Transgenic tg(cyp19a1b:GFP) Zebrafish embrYos (2021) |  |  |
 | OECD Test Guideline 251: Rapid Androgen Disruption Activity Reporter (RADAR) Assay (2022) |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
+| OECD Test Guideline 252: Rapid Estrogen Activity *In Vivo* (REACTIV) assay (2024) |  |  |
+| OECD Test Guideline 253: Short-term Juvenile Hormone Activity Screening Assay using *Daphnia magna* (JHASA) (2024) |  |  |

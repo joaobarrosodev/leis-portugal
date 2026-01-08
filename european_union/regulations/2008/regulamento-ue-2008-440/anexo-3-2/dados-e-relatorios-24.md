@@ -1,61 +1,55 @@
 #### DADOS E RELATÓRIOS
 
-30. Os dados relativos a cada espécie devem ser analisados com um método estatístico adequado. Deve registar-se o nível do efeito para uma dada concentração/dose deve ser registado, bem como a ausência de efeitos para uma dada concentração/dose (p. ex., < x % de efeitos observados a uma concentração ou dose).
+37. Calcular a soma e a média das pressões registadas em cada intervalo de tempo em cada conjunto de replicados, bem como a sua média cumulativa para cada pressão de gás. Traçar os gráficos da produção de gás (Pa) (média cumulativa) em função do tempo, para o controlo, as garrafas de referência e de ensaio. Selecionar um tempo na zona linear da curva, geralmente nas 48 h, e calcular a inibição percentual (I) para cada concentração, a partir da seguinte equação [1]:
 
-31. A relação dose/resposta é estabelecida por uma equação de regressão. Pode recorrer-se a vários modelos: por exemplo, para estimar a ECx ou a EDx (ou EC25, ED25, EC50, ED50) e os respetivos limites de confiança na germinação, podem utilizar-se, entre outros, os seguintes métodos: dados quantitativos, modelos de variável dependente binária (logit ou probit), Weibull, Spearman-Karber. Para o crescimento das plântulas (peso e comprimento), em que a ECx ou a EDx representam os estádios finais, os limites de confiança podem ser estimados por recurso a um método de regressão adequado — p. ex., análise de regressão não linear de Bruce-Versteeg (25). Sempre que possível, R^2^ deve ser 0,7 — ou maior — para as espécies mais sensíveis; as concentrações selecionadas devem produzir efeitos de 20 % a 80 %. Caso se pretenda estimar a NOEC, é aconselhável a aplicação de testes estatísticos mais complexos, a selecionar com base na distribuição dos dados (26).
+I = (1 – Pt/PC) × 100 [1],
 
-32. O relatório deve apresentar os resultados do estudo efetuado, assim como uma descrição pormenorizada das condições experimentais, uma discussão dos resultados, a análise dos dados e as conclusões retiradas da análise realizada. Devem também apresentar-se um sumário em forma tabular e um resumo dos resultados. O relatório deve incluir o seguinte:
+I inibição, expressa em percentagem;
 
-— caracterização do produto químico, suas propriedades mais relevantes (por exemplo, coeficiente de partição (log Pow), solubilidade em água, pressão de vapor de água e informação sobre o seu comportamento e presença no meio ambiente, se disponível);
+Pt pressão do gás produzido com o material em estudo para um determinado tempo, em Pascal (Pa);
 
-— detalhes sobre a preparação da solução e verificação das concentrações testadas, como especificado no ponto 18.
+Pc pressão do gás produzido no controlo para um determinado tempo em Pascal (Pa).
 
-— detalhes sobre o organismo selecionado: espécie/variedade, família a que pertence, nome comum e científico e história da aquisição da semente de forma tão detalhada quanto possível (isto é, nome do fornecedor, percentagem de germinação, dimensões da semente, número do lote, ano da semente ou em que altura do ano foi colhida, dados sobre a sua capacidade de germinação), viabilidade, etc.;
+38. Calcular a inibição percentual para cada concentração do produto químico de referência utilizado, ou a EC50, se tiver sido estudado um número significativo de concentrações.
 
-— número de espécies mono ou dicotiledóneas experimentadas;
+39. Converter em volume a pressão média do gás produzido no controlo Pc (Pa), com base na curva de calibração do medidor de pressão (apêndice 2); a partir desse valor, calcular o rendimento de gás, expresso em volume produzido em 48 h a partir de 100 ml de lamas não diluídas, numa concentração de 2 g/l (20 g/l) a 4 % (40 g/l).
 
-— critérios de seleção das espécies;
+40. Os resultados obtidos o estudo interlaboratorial da ISO (5) mostraram que o produto químico de referência (3,5-diclorofenol) causa 50 % de inibição na produção de gás num intervalo de concentrações entre 32 mg/l e 510 mg/l, com a média nos 153 mg/l (parágrafo 10). Este intervalo de concentrações é tão vasto que é impossível de estabelecer com razoabilidade os limites de inibição; tal só será possível quando os inóculos se tornarem mais reprodutíveis. Os volumes de gás produzido nos controlos em 48 h variam entre 21 ml/g de peso seco de lamas e 149 ml/g (média 72 ml/g). Não há uma relação consistente entre o volume de gás produzido e o valor de EC50 correspondente. O pH final varia entre 6,1 e 7,5.
 
-— descrição da forma de armazenamento, tratamento e manutenção das sementes.
+41. O ensaio é considerado válido quando se obtém uma inibição superior a 20 % no controlo de referência (150 mg/l de 3,5-diclorofenol), o branco produz mais de 50 ml de gás por g de peso seco e o pH, no final, se situa entre 6,2 e 7,5.
 
-— equipamento experimental (câmaras de crescimento, fitotrões e estufas);
+42. O relatório deve obrigatoriamente incluir as seguintes informações:
 
-— descrição das condições experimentais (p. ex., dimensões e características dos vasos e quantidades de solo);
+— nome vulgar, denominação química, número CAS, fórmula estrutural e principais propriedades fisico-químicas;
 
-— características do solo: textura e tipo de solo: distribuição das partículas do solo, classificação física e propriedades químicas, matéria orgânica (em %), carbono orgânico (em %) e pH;
+— pureza (teor de impurezas).
 
-— forma de preparação do solo/substrato (solo artificial, areia e outros);
+— volume do líquido e do espaço vazio dos recipientes utilizados;
 
-— descrição do meio de cultura utilizado;
+— descrição dos recipientes utilizados e da forma de medição do gás (por exemplo, tipo de medidor de gás);
 
-— aplicação do produto químico: descrição do método de aplicação, descrição do equipamento, dose e volumes aplicados — incluindo a verificação do produto químico —, descrição do método de calibração e das condições ambientais durante a aplicação;
+— forma de aplicação do produto químico em estudo e do produto químico de referência, concentrações utilizadas e quais os solventes;
 
-— condições de crescimento: intensidade luminosa (isto é, PAR, radiação fotossinteticamente ativa), fotoperíodo, temperaturas máxima e mínima, método e esquema de rega, fertilização;
+— descrição detalhada do inóculo utilizado; nome da estação de tratamento de esgoto, descrição da origem das águas residuais tratadas (por exemplo, temperatura, tempo de retenção das lamas, predominantemente, de origem doméstica ou industrial, etc.), concentração de sólidos, atividade de produção de gás no digestor anaeróbio, possível exposição ou pré-tratamento com produtos químicos tóxicos ou local de colheita do lodo, sedimento, etc.;
 
-— número de sementes por vaso, número de plantas por dose, número de replicados (vasos) por concentração experimentada;
+— temperatura de incubação e sua variação etc.;
 
-— tipo e número de controlos (controlo negativo/positivo, controlo do solvente se utilizado);
+— temperatura de incubação, com o respetivo intervalo de variação;
 
-— duração do ensaio.
+— número de replicados.
 
-— tabela de todos os extremos para cada replicado, concentração/dose experimentada e espécies;
+— valores de pH no final do ensaio;
 
-— número e percentagem de plantas germinadas comparados com o controlo;
+— todas as medições realizadas nos recipientes de teste, de controlo, do branco e do produto químico de referência, em forma de quadro (por exemplo, pressão em Pa ou milibares;
 
-— medições de biomassa (peso seco ou fresco dos rebentos) das plantas, expressa em percentagem relativa ao controlo;
+— inibição, em percentagem, determinada nas garrafas de ensaio e de referência; curvas concentração *versus* inibição;
 
-— comprimento dos rebentos das plantas, expressa em percentagem relativa ao controlo, se aplicável;
+— cálculo dos valores de EC50, expressos em mg/l e mg/g;
 
-— percentagem das alterações morfológicas observáveis e uma descrição quantitativa e qualitativa das alterações morfológicas (clorose, necrose, murchidão, deformações das folhas e dos pecíolos, assim como, a ausência de efeitos) provocadas pelo produto químico, em comparação com o controlo;
+— produção de gás por grama de lamas, em 48 horas;
 
-— descrição dos critérios e dos seus intervalos utilizados para qualificar os danos observados, se isso for possível;
+— motivos para a rejeição de algum dos resultados obtidos;
 
-— no caso dos ensaios com uma única concentração, deve apresentar-se a percentagem de dados observados;
+— discussão dos resultados, incluindo alguma alteração efetuada ao método descrito, nomeadamente com base em interferências e erros ocorridos que se desviem do esperado;
 
-— valores de ECx ou EDx (por exemplo, EC25, ED25, EC50, ED50) e seus limites de confiança. Quando se realiza uma análise de regressão, apresentar o erro-padrão da equação de regressão e o erro-padrão de cada parâmetro individual (por exemplo, declive, ordenada na origem);
-
-— valores de NOEC (e LOEC), se calculados;
-
-— descrição dos métodos estatísticos e pressupostos utilizados;
-
-— gráficos de dados e relação dose/resposta para as espécies testadas.
+— referir se a finalidade do teste consistiu, também, em medir a toxicidade para microrganismos nunca expostos ou pré-expostos ao produto químico em estudo.

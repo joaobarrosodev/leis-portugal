@@ -1,131 +1,145 @@
 #### DADOS E RELATÓRIOS
 
-Devem ser apresentados num quadro os dados relativos a cada animal. Devem ser indicados separadamente, para cada animal examinado, o número de eritrócitos imaturos, o número de eritrócitos imaturos micronucleados e a proporção de eritrócitos imaturos no total de eritrócitos. Se se tiverem exposto ratos ao produto químico em estudo continuamente durante quatro semanas ou mais, também devem ser indicados os dados eventualmente obtidos relativamente ao número e à proporção de eritrócitos maturos micronucleados. Devem também ser indicados dados relativos à toxicidade revelada nos animais e aos sinais clínicos neles evidenciados.
+35. Os dados relativos a cada animal devem ser apresentados num quadro. Também para cada animal, devem verificar-se o número de células com aberrações cromossómicas estruturais e o número de aberrações cromossómicas por célula. As aberrações cromatídicas e cromossómicas, classificadas em subtipos (quebras, intercâmbios), devem ser enumeradas separadamente, com os respetivos números e frequências, para os grupos experimentais e os grupos de controlo. As lacunas são registadas separadamente. A frequência das lacunas é incluída no relatório, mas, em geral, não é tida em conta na análise da frequência total das aberrações cromossómicas estruturais. Devem registar-se as percentagens de poliploidia e de células com cromossomas endorreduplicadas, sempre que ocorram.
 
-Critérios para determinar a aceitabilidade do ensaio:
+36. Devem comunicar-se os dados relativos à toxicidade e aos sinais clínicos, em conformidade com o ponto 30.
 
-a. Os dados relativos ao grupo de controlo negativo ensaiado em paralelo são considerados aceitáveis para inclusão na base de dados históricos de controlo do laboratório (ver os pontos 15 a 18);
+37. A aceitabilidade de um ensaio é determinada pelos seguintes critérios:
 
-b. Os grupos de controlo positivo ou de controlo de contagem ensaiados em paralelo induzem respostas compatíveis com as incluídas na base de dados históricos de controlo positivo e geram um aumento com significância estatística relativamente ao grupo de controlo negativo ensaiado em paralelo (ver os pontos 24 a 25);
+— O controlo negativo em paralelo está em sintonia com as normas publicadas relativas a dados históricos de controlo negativo – segundo as quais a percentagem prevista de células com aberrações cromossómicas deverá ser, em geral, > 0 % e ≤ 1,5 % –, bem como com dados históricos de controlo do laboratório, se disponíveis (ver pontos 10 e 18).
 
-c. Foi analisado um número adequado de doses e de células;
+— Os controlos positivos realizados em paralelo induzem respostas coerentes com as normas publicadas relativas a dados históricos de controlo positivo ou com base de dados históricos de controlo positivo do laboratório, se disponíveis, e produzem um aumento estatisticamente significativo em relação ao controlo negativo (ver pontos 17 e 18).
 
-d. Os critérios de seleção da dose mais elevada são coerentes com os descritos nos pontos 30 a 33.
+— Analisaram-se números adequados de células e doses (ver pontos 28 e 32).
 
-Se forem cumpridos todos os critérios de aceitabilidade, o produto químico em estudo é considerado inequivocamente positivo se:
+— Os critérios de seleção da dose máxima são coerentes com os descritos nos pontos 25 e 26.
 
-a. Pelo menos um dos grupos de exposição apresentar aumento, com significância estatística, da frequência de eritrócitos imaturos micronucleados, em relação ao grupo de controlo negativo ensaiado em paralelo;
+38. Se, para além das mitoses, também se observarem meioses, a relação entre o número de mitoses e de metáfases I ou II das espermatogónias deve ser determinada num total de 100 células em divisão por animal, para medição da citotoxicidade em todos os animais tratados e do controlo negativo. Se apenas se observarem mitoses, o índice mitótico deve ser calculado utilizando pelo menos 1 000 células de cada animal.
 
-b. Esse aumento, avaliado por recurso a uma análise de tendências adequada, for dependente da dose no período correspondente a, pelo menos, um dos tempos de colheita de amostras; e
+39. Devem analisar-se, pelo menos, três grupos tratados, de modo a proporcionar dados suficientes para uma análise da resposta à dosagem.
 
-c. Nenhum destes resultados estiver fora da distribuição dos dados históricos de controlo negativo (por exemplo limites de 95 % dos controlos, com base numa distribuição de Poisson).
+40. Caso sejam cumpridos todos os critérios de aceitabilidade, o produto químico em estudo é considerado inequivocamente positivo se:
 
-Se, ao se colherem amostras uma vez transcorrido um período determinado para o efeito, apenas se examinar a dose mais elevada, o produto químico em estudo é considerado inequivocamente positivo caso se verifique aumento, com significância estatística, em relação ao grupo de controlo negativo ensaiado em paralelo e os resultados correspondentes se situem fora da distribuição dos dados históricos de controlo negativo (por exemplo: limites de 95 % dos controlos, com base numa distribuição de Poisson). As referências bibliográficas (44) (45) (46) (47) contêm recomendações sobre os métodos estatísticos mais adequados. Quando se estuda a resposta à dosagem, devem ser analisados, pelo menos, três grupos expostos a doses diferentes do produto químico em estudo. A unidade experimental dos testes estatísticos deve ser o animal. Um resultado positivo no ensaio de micronúcleos indica que o produto químico em estudo induz a formação de micronúcleos, como resultado de danos provocados nos cromossomas ou no aparelho mitótico dos eritroblastos da espécie ensaiada. Caso se tenha realizado um ensaio de deteção de centrómeros em micronúcleos, considerar-se-ão aneugénicos os produtos químicos que produzam micronúcleos com centrómeros (deteção de ADN centromérico ou de cinetócoro, indicativos de perda cromossómica total).
+— pelo menos, uma das doses de ensaio apresentar um aumento estatisticamente significativo em relação ao controlo negativo;
 
-Se forem cumpridos todos os critérios de aceitabilidade, o produto químico em estudo é considerado inequivocamente negativo se, em todas as condições experimentais examinadas:
+— o aumento estiver relacionado com a dose em, pelo menos, um momento de amostragem;
 
-a. Nenhum dos grupos de exposição apresentar aumento, com significância estatística, da frequência de eritrócitos imaturos micronucleados, em relação ao grupo de controlo negativo ensaiado em paralelo;
+— nenhum dos resultados estiver fora da gama aceitável de dados de controlo negativo ou da distribuição dos dados históricos de controlo negativo do laboratório (por exemplo, limites de controlo de 95 % com base numa distribuição de Poisson), caso existam.
 
-b. Não se observar nenhum aumento dependente da dose, numa avaliação feita com base numa análise de tendências adequada, para nenhum tempo de amostragem;
+41. Caso sejam cumpridos todos os critérios de aceitabilidade, o produto químico em estudo é considerado inequivocamente negativo se:
 
-c. Todos os resultados se situarem dentro da distribuição dos dados históricos de controlo negativo (por exemplo: limites de 95 % dos controlos, com base numa distribuição de Poisson); e
+— nenhuma das doses de ensaio apresentar um aumento estatisticamente significativo em relação ao controlo negativo;
 
-d. A medula óssea tiver sido exposta ao(s) produto(s) químico(s) em estudo.
+— não se observar qualquer aumento relacionado com a dose em nenhuma condição experimental;
 
-As referências bibliográficas (44) (45) (46) (47) contêm recomendações sobre os métodos estatísticos mais adequados. A exposição da medula óssea ao produto químico em estudo pode ser comprovada por uma redução da razão entre os eritrócitos imaturos e os eritrócitos maturos ou por medição dos níveis do produto químico em estudo no plasma ou no sangue. No caso da administração intravenosa, não são necessárias provas da exposição. Em alternativa, para demonstrar a exposição da medula óssea, pode recorrer-se a dados de absorção, distribuição, metabolismo e excreção (ADME) obtidos num estudo independente, pela mesma via e na mesma espécie. Um resultado negativo indica que, nas condições do ensaio, o produto químico em estudo não induz a formação de micronúcleos em eritrócitos imaturos da espécie ensaiada.
+— todos os resultados estiverem dentro da gama aceitável de dados de controlo negativo ou dos dados históricos de controlo negativo do laboratório (por exemplo, limites de controlo de 95 % com base numa distribuição de Poisson), caso existam.
 
-As respostas inequivocamente positivas ou inequivocamente negativas não carecem de confirmação.
+42. As respostas inequivocamente positivas ou inequivocamente negativas não carecem de confirmação.
 
-No caso de a resposta não ser inequivocamente negativa nem inequivocamente positiva, para se tirarem conclusões sobre a importância biológica de um resultado (por exemplo um aumento ténue ou no limite), os dados devem ser avaliados por peritos e/ou as experiências realizadas devem ser objeto de estudos complementares. Em alguns casos, pode ser útil analisar mais células ou repetir o ensaio, alterando as condições experimentais.
+43. Se a resposta não for inequivocamente negativa ou positiva, e a fim de contribuir para o estabelecimento da adequação biológica de um resultado (por exemplo, um aumento ténue ou no limite), os dados devem ser avaliados por pareceres de peritos e/ou estudos complementares que utilizem os dados experimentais existentes, nomeadamente para determinar se o resultado positivo está fora da gama aceitável de dados de controlo negativo ou dos dados históricos de controlo negativo do laboratório (19).
 
-Em certos casos, raros, mesmo após estudos complementares, os dados obtidos não permitirão concluir por um resultado positivo ou negativo do ensaio do produto químico, pelo que se considerará que o resultado do estudo é ambíguo.
+44. Em casos raros, mesmo após estudos complementares, os dados obtidos não permitem concluir se um resultado é positivo ou negativo, pelo que se considera inconclusivo.
 
-Elementos a constar do relatório do ensaio:
+45. Um aumento do número de células poliploides pode indicar que o produto químico em estudo apresenta potencial de inibição da mitose e de indução de aberrações cromossómicas numéricas (20). Um aumento do número de células com cromossomas endorreduplicados pode indicar que o produto químico em estudo apresenta potencial de inibição dos progressos do ciclo celular (21) (22), o que constitui um mecanismo de indução de mudanças cromossómicas numéricas diferente da inibição dos processos mitóticos (ver ponto 2). Por conseguinte, deve registar-se separadamente a incidência de células poliploides e de células com cromossomas endorreduplicados.
 
-— origem, número de lote e data-limite de utilização, se forem conhecidos;
+46. O relatório de ensaio deve conter as seguintes informações:
 
-— estabilidade, se for conhecida.
+— origem, número de lote e data-limite de utilização, se conhecidos;
 
-— aspeto físico, hidrossolubilidade e outras propriedades físico-químicas relevantes;
+— estabilidade, se conhecida;
 
-— dados de identificação química, como as denominações IUPAC ou CAS, o número CAS, o código SMILES ou InChI, a fórmula estrutural, o grau de pureza, a identidade química das impurezas, se justificado e exequível, etc.
+— solubilidade e estabilidade no solvente, se conhecidas;
 
-— caracterização, tanto quanto possível, pela identidade química (ver acima), pela ocorrência quantitativa e pelas propriedades físico-químicas relevantes dos componentes.
+— medição do pH, da pressão osmótica e da quantidade de precipitado no meio de cultura ao qual foi adicionado o produto químico em estudo, consoante o caso.
 
-— justificação do excipiente escolhido;
+— aspeto físico, hidrossolubilidade e outras propriedades físico-químicas pertinentes;
 
-— solubilidade e estabilidade do produto químico em estudo no solvente/excipiente, se forem conhecidas;
+— dados de identificação química, como: denominações IUPAC ou CAS, número CAS, código SMILES ou InChI, fórmula estrutural, pureza, identidade química de impurezas, caso se justifique e seja exequível, etc.
+
+— caracterizada, na medida do possível, pela identidade química (ver acima), pela ocorrência quantitativa e pelas principais propriedades físico-químicas dos componentes.
+
+— justificação da escolha do veículo;
+
+— solubilidade e estabilidade do produto químico em estudo no solvente/veículo.
 
 — preparação de fórmulas alimentares, na água de beber ou inaláveis;
 
-— determinações analíticas realizadas (eventualmente) a essas fórmulas (por exemplo: estabilidade, homogeneidade, concentrações nominais).
+— determinações analíticas com essas fórmulas (p. ex., estabilidade, homogeneidade, concentrações nominais). quando realizadas.
 
 — espécie/estirpe utilizada e justificação da utilização;
 
-— número, idade e sexo;
+— número e idade dos animais,
 
-— origem, condições de alojamento, dieta etc.;
+— proveniência, condições de alojamento, alimentação, etc.;
 
-— método de identificação unívoca dos animais;
+— método de identificação unívoca dos animais
 
-— em estudos de curta duração: peso de cada animal no início e no final do ensaio; em estudos de duração superior a uma semana: peso corporal de cada animal durante o estudo e consumo de alimentos; devem incluir-se, para cada grupo, a gama de pesos corporais, com a média e o desvio-padrão respetivos.
+— para estudos de curta duração: peso individual dos animais machos no início e no final do teste; para estudos de duração superior a uma semana: pesos durante o estudo e consumo alimentar. Deve incluir-se, relativamente a cada grupo, a gama de pesos corporais, com a respetiva média e o desvio-padrão.
 
-— dados de controlo positivo e de controlo negativo (excipiente/solvente);
+— controlos positivos e negativos (veículo/solvente);
 
 — resultados do eventual estudo exploratório da gama de dosagem;
 
 — fundamentação da escolha das doses;
 
-— elementos relativos à preparação do produto químico em estudo;
+— justificação da via de administração escolhida;
+
+— detalhes da preparação do produto químico em estudo;
 
 — elementos relativos à administração do produto químico em estudo;
 
-— fundamentação da via e do período de administração;
+— justificação do momento da eutanásia;
 
-— métodos para verificar se os produtos químicos em estudo entraram na circulação geral ou atingiram o tecido-alvo;
+— métodos de medição da toxicidade para os animais, incluindo, sempre que disponíveis, análises histopatológicas ou hematológicas e a frequência com que foram realizadas observações dos animais e dos respetivos pesos corporais;
 
-— dose real (mg/kg de peso corporal/dia), calculada a partir da concentração do produto químico em estudo nos alimentos/na água de beber (ppm) e do consumo de alimentos/de água de beber, se aplicável;
+— métodos para verificar se o produto químico em estudo atingiu o tecido-alvo ou a circulação geral, caso se obtenham resultados negativos;
+
+— dose real (mg/kg de peso corporal/dia), calculada a partir da concentração do produto químico em estudo nos alimentos ou na água de beber (ppm) e do consumo, se aplicável;
 
 — elementos relativos à qualidade dos alimentos e da água;
+
+— descrição detalhada da exposição e do programa de colheita de amostras e justificação das escolhas feitas;
 
 — método de eutanásia;
 
 — eventual método de analgesia;
 
-— descrição detalhada da exposição e do programa de colheita de amostras e justificação das escolhas feitas;
+— procedimentos para o isolamento de tecidos;
+
+— identidade do agente de fixação da metáfase e respetiva concentração e duração do tratamento;
 
 — métodos de preparação das lâminas;
 
-— procedimentos para o isolamento e a conservação das amostras;
+— critérios de contabilização das aberrações;
 
-— métodos de medição da toxicidade;
+— número de células analisadas por animal;
 
-— critérios de contabilização dos eritrócitos imaturos micronucleados;
-
-— número de células analisadas por animal para determinar a frequência de eritrócitos imaturos micronucleados e a proporção de eritrócitos imaturos em relação aos eritrócitos maturos;
-
-— critérios de aceitabilidade do estudo;
-
-— métodos (como a utilização de anticorpos anticinetócoro ou de sondas específicas de ADN centromérico) para determinar se os micronúcleos contêm cromossomas inteiros ou fragmentos de cromossomas, se aplicável;
+— critérios definidos para que o estudo seja considerado positivo, negativo ou inconclusivo.
 
 — estado dos animais antes e durante o período de ensaio, incluindo sinais de toxicidade;
 
-— proporção de eritrócitos imaturos em relação ao total de eritrócitos;
+— peso corporal e dos órgãos no momento da eutanásia (se forem utilizados múltiplos tratamentos, peso corporal durante o período de tratamento);
 
-— número de eritrócitos imaturos micronucleados correspondente a cada animal;
+— sinais de toxicidade;
 
-— média e desvio-padrão dos eritrócitos imaturos micronucleados correspondentes a cada grupo;
+— índice mitótico;
+
+— proporção de células espermatogónias em mitose em relação às células em metáfase meiótica I ou II ou outras provas da exposição ao tecido-alvo;
+
+— tipo e número de aberrações, discriminados por animal;
+
+— número total de aberrações em cada grupo, com as respetivas médias e desvios-padrão;
+
+— número de células aberrantes em cada grupo, com as respetivas médias e desvios-padrão;
 
 — relação dose-resposta, se possível;
 
 — métodos estatísticos utilizados e análises estatísticas efetuadas;
 
-— dados relativos aos grupos de controlo negativo e de controlo positivo ensaiados em paralelo, indicando os intervalos, valores médios e desvios-padrão correspondentes;
+— dados relativos ao controlo negativo realizado em paralelo com o ensaio;
 
-— dados históricos relativos ao controlo negativo e ao controlo positivo, indicando os intervalos, valores médios e desvios-padrão correspondentes e os limites de 95 % dos controlos da distribuição, bem como o período abrangido e o número de pontos de dados;
+— dados históricos de controlo negativo, com indicação de intervalos, médias, desvios-padrão e intervalos de confiança de 95 % (se disponíveis), ou dados históricos de controlo negativo publicados, utilizados para efeitos de aceitação dos resultados do ensaio;
 
-— dados comprovativos da exposição da medula óssea;
+— dados sobre o controlo positivo simultâneo;
 
-— dados de caracterização indicativos da presença, nos micronúcleos, de cromossomas inteiros ou de fragmentos de cromossomas, se aplicável;
-
-— critérios de resposta positiva ou negativa cumpridos.
+— alterações da ploidia, quando observadas, incluindo as frequências de poliploidia e/ou de células endorreduplicadas;

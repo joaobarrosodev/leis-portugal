@@ -27,34 +27,34 @@
 
 | Substância de referência | Número CAS | Valores médios de log KOC em reactor descontínuo | Número de valores de KOC | Log desvio-padrão | Fonte |
 | --- | --- | --- | --- | --- | --- |
-| Acetanilida | 103-84-4 | 1,25 | 4 | 0,48 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Fenol | 108-95-2 | 1,32 | 4 | 0,70 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| 2-Nitrobenzamida | 610-15-1 | 1,45 | 3 | 0,90 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0186) |
-| N,N-dimetilbenzamida | 611-74-5 | 1,52 | 2 | 0,45 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| 4-Metilbenzamida | 619-55-6 | 1,78 | 3 | 1,76 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Benzoato de metilo | 93-58-3 | 1,80 | 4 | 1,08 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Atrazina | 1912-24-9 | 1,81 | 3 | 1,08 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Isoproturão | 34123-59-6 | 1,86 | 5 | 1,53 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| 3-Nitrobenzamida | 645-09-0 | 1,95 | 3 | 1,31 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0186) |
-| Anilina | 62-53-3 | 2,07 | 4 | 1,73 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| 3,5-Dinitrobenzamida | 121-81-3 | 2,31 | 3 | 1,27 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0186) |
-| Carbendazim | 10605-21-7 | 2,35 | 3 | 1,37 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Triadimenol | 55219-65-3 | 2,40 | 3 | 1,85 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Triazóxido | 72459-58-6 | 2,44 | 3 | 1,66 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Triazofos | 24017-47-8 | 2,55 | 3 | 1,78 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Linurão | 330-5 5-2 | 2,59 | 3 | 1,97 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Naftaleno | 91-20-3 | 2,75 | 4 | 2,20 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Endosulfan-diol | 2157-19-9 | 3,02 | 5 | 2,29 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Metiocarbe | 2032-65-7 | 3,10 | 4 | 2,39 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Amarelo Ácido 21 9 | 63405-85-6 | 3,16 | 4 | 2,83 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| 1,2,3-Triclorobenzeno | 87-61-6 | 3,16 | 4 | 1,40 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Y-HCH | 58-89-9 | 3,23 | 5 | 2,94 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Fentião | 55-38-9 | 3,31 | 3 | 2,49 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Vermelho Directo 81 | 2610-11-9 | 3,43 | 4 | 2,68 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Pirazofos | 1 3457-18-6 | 3,65 | 3 | 2,70 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| a-Endosulfan | 959-98-8 | 4,09 | 5 | 3,74 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Diclofop-metilo | 51338-27-3 | 4,20 | 3 | 3,77 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0187) |
-| Fenantreno | 85-01-8 | 4,09 | 4 | 3,83 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| Azul Básico 41 (mistura) | 268 50-47-5 12270-13-2 | 4,89 | 4 | 4,46 | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0185) |
-| DDT | 50-29-3 | 5,63 | 1 | — | [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0186) |
+| Acetanilida | 103-84-4 | 1,25 | 4 | 0,48 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Fenol | 108-95-2 | 1,32 | 4 | 0,70 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| 2-Nitrobenzamida | 610-15-1 | 1,45 | 3 | 0,90 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0149) |
+| N,N-dimetilbenzamida | 611-74-5 | 1,52 | 2 | 0,45 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| 4-Metilbenzamida | 619-55-6 | 1,78 | 3 | 1,76 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Benzoato de metilo | 93-58-3 | 1,80 | 4 | 1,08 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Atrazina | 1912-24-9 | 1,81 | 3 | 1,08 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Isoproturão | 34123-59-6 | 1,86 | 5 | 1,53 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| 3-Nitrobenzamida | 645-09-0 | 1,95 | 3 | 1,31 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0149) |
+| Anilina | 62-53-3 | 2,07 | 4 | 1,73 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| 3,5-Dinitrobenzamida | 121-81-3 | 2,31 | 3 | 1,27 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0149) |
+| Carbendazim | 10605-21-7 | 2,35 | 3 | 1,37 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Triadimenol | 55219-65-3 | 2,40 | 3 | 1,85 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Triazóxido | 72459-58-6 | 2,44 | 3 | 1,66 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Triazofos | 24017-47-8 | 2,55 | 3 | 1,78 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Linurão | 330-5 5-2 | 2,59 | 3 | 1,97 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Naftaleno | 91-20-3 | 2,75 | 4 | 2,20 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Endosulfan-diol | 2157-19-9 | 3,02 | 5 | 2,29 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Metiocarbe | 2032-65-7 | 3,10 | 4 | 2,39 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Amarelo Ácido 21 9 | 63405-85-6 | 3,16 | 4 | 2,83 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| 1,2,3-Triclorobenzeno | 87-61-6 | 3,16 | 4 | 1,40 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Y-HCH | 58-89-9 | 3,23 | 5 | 2,94 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Fentião | 55-38-9 | 3,31 | 3 | 2,49 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Vermelho Directo 81 | 2610-11-9 | 3,43 | 4 | 2,68 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Pirazofos | 1 3457-18-6 | 3,65 | 3 | 2,70 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| a-Endosulfan | 959-98-8 | 4,09 | 5 | 3,74 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Diclofop-metilo | 51338-27-3 | 4,20 | 3 | 3,77 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0150) |
+| Fenantreno | 85-01-8 | 4,09 | 4 | 3,83 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| Azul Básico 41 (mistura) | 268 50-47-5 12270-13-2 | 4,89 | 4 | 4,46 | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0148) |
+| DDT | 50-29-3 | 5,63 | 1 | — | [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0149) |
 | (^1^) W. Kördel, J. Müller (1994). Bestimmung des Adsorptionskoeffizienten organischer Chemikalien mit der HPLC. UBA R & D Report No 106 01044 (1994). (^2^) B.V. Oepen, W. Kördel, W. Klein (1991). Chemosphere, 22, p. 285-304. (^3^) Dados fornecidos por entidades industriais. |  |  |  |  |  |

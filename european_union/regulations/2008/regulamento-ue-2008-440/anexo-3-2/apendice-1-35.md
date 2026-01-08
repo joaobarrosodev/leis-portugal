@@ -1,23 +1,31 @@
 #### Apêndice 1
 
-**Comprimento à forquilha**: comprimento entre a extremidade do focinho e a extremidade dos raios centrais da barbatana caudal; é utilizado nos peixes nos quais é difícil indicar onde termina a coluna vertebral (www.fishbase.org).
+**Parâmetro apical**: Indicador de efeitos ao nível de toda a população.
 
-**Comprimento normalizado**: comprimento do peixe medido entre a extremidade do focinho e a extremidade posterior da última vértebra ou a extremidade posterior da parte lateral média da placa hipural. Ou seja, esta medida exclui o comprimento da barbatana caudal (www.fishbase.org).
-
-**Comprimento total**: comprimento entre a extremidade do focinho e a extremidade do lobo mais longo da barbatana caudal, normalmente medido com os lobos espalmados no prolongamento da linha média; mede-se um segmento de reta, não a curva de contorno do corpo (www.fishbase.org). *Figura 1* **Representação dos diversos comprimentos utilizados.**
+**Blástula**: Formação celular em torno do polo animal que abrange uma parte determinada do saco vitelino.
 
 **Produto químico**: Substância ou mistura.
 
-**CEx** (concentração com efeitos em x %): concentração que causa efeitos em x % dos organismos sujeitos a ensaio num determinado período de exposição, comparativamente ao grupo de controlo. Por exemplo, a CE50 é a concentração que causa efeitos, num parâmetro ensaiado, em 50 % da população exposta durante o período definido.
+**Epíbole**: Enorme proliferação de, predominantemente, células epidérmicas na fase de gastrulação do embrião e o seu movimento da zona dorsal para a zona ventral, através do qual, as camadas celulares endodérmicas são integradas num processo tipo de invaginação e o saco vitelino é incorporado no embrião.
 
-**Menor concentração com efeitos observáveis (LOEC)**: menor concentração de ensaio do produto químico em estudo à qual este tem algum efeito com significância estatística (p < 0,05), comparativamente ao grupo de controlo. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter efeitos nocivos iguais ou superiores aos verificados à LOEC. Se não estiverem preenchidas estas duas condições, deve explicar-se como se escolheu a LOEC (e a NOEC). Os apêndices 5 e 6 contêm orientações neste domínio.
+**Ensaio de fluxo contínuo**: Um ensaio com fluxo contínuo de soluções de ensaio através do sistema de ensaio, durante o período de exposição.
 
-**Concentração sem efeitos observáveis (NOEC)**: das concentrações ensaiadas, é a mais elevada imediatamente abaixo do LOEC que, comparativamente ao grupo de controlo, não tem nenhum efeito com significância estatística (p < 0,05), durante o período de exposição indicado.
-
-**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
-
-**UVCB**: substâncias de composição desconhecida ou variável, produtos de reação complexos ou matérias biológicas.
+**Controlo Interno da Placa**: Controlo interno com 4 poços cheios com água de diluição por placa de 24 poços, com vista a identificar potencias contaminações das placas pelo fabricante ou pelo investigador durante o processo e qualquer efeito da placa que possa influenciar o resultado do ensaio (p. ex., gradiente de temperatura).
 
 **IUPAC**: União Internacional de Química Pura e Aplicada.
 
-**SMILES** *(Simplified Molecular Input Line Entry Specification)*: Especificação de escrita molecular linear simplificada.
+**Água de manutenção**: Água onde a criação dos peixes adultos é realizada.
+
+**Concentração Letal Média (CL 50)**: Concentração do produto químico em estudo que se estima ser letal para 50 % dos organismos de ensaio durante o ensaio.
+
+**Ensaio semiestático com renovação**: Ensaio com renovação frequente das soluções de ensaio após períodos de tempo determinados (por exemplo, a cada 24 horas).
+
+**SMILES**: *Simplified Molecular Input Line Entry Specification*
+
+**Somito**: No desenvolvimento do embrião vertebrado, os somitos são massas de mesoderme distribuídos lateralmente ao tubo neural, que acabará por desenvolver derme (dermátomo), músculo esquelético (miótomo) e vértebras (esclerótomo).
+
+**Ensaio estático**: Ensaio em que as soluções de ensaio permanecem inalteradas durante o período do ensaio.
+
+**Produto químico de ensaio**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
+
+**UVCB**: Substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos.

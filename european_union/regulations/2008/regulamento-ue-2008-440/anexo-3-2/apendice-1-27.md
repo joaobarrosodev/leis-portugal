@@ -1,19 +1,15 @@
 #### Apêndice 1
 
-**Produto químico**: Substância ou mistura.
+Aplicam-se neste método de ensaio as seguintes definições:
 
-**CV**: Coeficiente de variação.
+**Produto químico**: substância ou mistura.
 
-**ELISA** (*Enzyme-Linked Immunosorbent Assay*): Ensaio de imunossorção com ligação enzimática.
+**Sedimentos formulados** ou reconstituídos ou artificiais ou sintéticos: mistura de matérias utilizadas para simular os componentes de sedimentos naturais.
 
-**Taxa de carga**: Peso húmido de peixe por volume de água.
+**Água sobrenadante**: água à superfície dos sedimentos, no recipiente de ensaio.
 
-**Densidade de ocupação**: Número de peixes por volume de água.
+**Água intersticial** ou água dos poros: água que ocupa o espaço entre as partículas de sedimentos e de solo.
 
-**Vitelogenina (VTG)**: Fosfolipoglicoproteína precursora das proteínas do vitelo que normalmente ocorre nas fêmeas sexualmente ativas de todas as espécies ovíparas.
+**Água enriquecida**: água utilizada no ensaio, à qual foi adicionado o produto químico em estudo.
 
-**Eixo HHG**: Eixo hipotálamo-hipófise-gónadas.
-
-**CMT**: Concentração máxima tolerada; representa cerca de 10 % da CL50.
-
-**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado este método de ensaio.

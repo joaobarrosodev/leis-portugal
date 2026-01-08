@@ -1,41 +1,25 @@
 #### Apêndice 3
 
-Reconhece-se que o teor de carbono das algas que servem de alimento não será normalmente medido diretamente, mas sim através de correlações (isto é, nomogramas) com medições alternativas, tais como o número de células de algas ou a absorvância.
+1: válvula de agulha
 
-O COT deve ser medido por oxidação a alta temperatura, em vez de se utilizarem métodos com UV ou persulfato (ver: The Instrumental Determination of Total Organic Carbon, Total Oxygen Demand and Related Determinands 1979, HMSO 1980; 49 High Holborn, London WC1V 6HB).
+2: frasco de lavagem de gás, contendo água
 
-Para a elaboração do nomograma, as algas devem ser separadas do meio de crescimento por centrifugação, seguida de ressuspensão em água destilada. Medir o parâmetro de substituição e a concentração de COT em cada amostra em triplicado. Devem ser analisados brancos de água destilada, e a concentração de COT deve ser deduzida a partir da concentração de COT presente na amostra de algas.
+3: membrana de ultrafiltração (apenas para condições estéreis), porosidade. 0,2 μm
 
-Os nomogramas devem ser lineares em toda a gama de concentrações de carbono necessária. Indicam-se a seguir alguns exemplos.
+4: balão de metabolismo do solo (coberto de água apenas para condições anaeróbias e paddy)
 
-*N.B.* Estes exemplos não devem ser aproveitados para efetuar conversões; é essencial que os laboratórios preparem os seus próprios nomogramas.
+5: frasco com etilenoglicol para retenção de compostos orgânicos voláteis
 
-*Chlorella vulgaris* var. *viridis* (CCAP 211/12).
+6: frasco com ácido sulfúrico para retenção de compostos voláteis alcalinos
 
-Regressão de mg/l (peso seco) em mg C/1. Dados obtidos a partir de suspensões concentradas de células cultivadas em sistema semicontínuo, ressuspensas em água destilada
+7, 8: frasco com hidróxido de sódio para retenção de CO2 e outros compostos voláteis acídicos.
 
-Eixo das abcissas: mg C/l de algas concentradas utilizadas como alimento
+9: medidor de fluxo.
 
-Eixo das ordenadas: mg/l de massa seca de algas concentradas utilizadas como alimento
+AIR or N2
 
-Coeficiente de correlação -0,980
+Cal de soda para absorção de CO2
 
-*Chlorella vulgaris* var. *viridis* (CCAP 211/12).
+Lã de vidro ou espuma de poliuretano impregnadas de óleo para absorção de compostos orgânicos voláteis
 
-Regressão do número de células em mg C/1. Dados obtidos a partir de suspensões concentradas de células cultivadas em sistema semicontínuo, ressuspensas em água destilada
-
-Eixo das abcissas: mg C/l de algas concentradas utilizadas como alimento
-
-Eixo das ordenadas: número de células/l de algas concentradas utilizadas como alimento
-
-Coeficiente de correlação -0,926
-
-*Chlorella vulgaris* var. *viridis* (CCAP 211/12).
-
-Regressão da absorvância em mg C/l (células com 1 cm de comprimento). Dados obtidos a partir de suspensões concentradas de células cultivadas em sistema semicontínuo, ressuspensas em água destilada
-
-Eixo das abcissas: mg C/l de algas concentradas utilizadas como alimento
-
-Eixo das ordenadas: absorvância a 440 nm de uma diluição 1/10 de algas concentradas utilizadas como alimento
-
-Coeficiente de correlação – 0,998
+Solo + substância de ensaio

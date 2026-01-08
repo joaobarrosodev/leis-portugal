@@ -2,7 +2,7 @@
 
 11. Antes de utilizarem de forma rotineira o método da barreira de membrana *in vitro* em conformidade com o presente método de ensaio, os laboratórios devem demonstrar a sua competência técnica, classificando corretamente as doze substâncias recomendadas no quadro 2. No caso de uma substância incluída na lista estar indisponível ou sempre que se justifique, pode ser utilizada outra substância para a qual estejam disponíveis dados adequados de referência *in vivo* e *in vitro* (por exemplo, da lista de produtos químicos de referência (10)), desde que sejam aplicados os critérios de seleção descritos no quadro 1.
 
-| Substância [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0059) | N.º CAS | Classe química | Subcategoria *in vivo* do sistema GHS da ONU [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0060) | Subcategoria *in vitro* do sistema GHS da ONU [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0060) |
+| Substância [(^2^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0054) | N.º CAS | Classe química | Subcategoria *in vivo* do sistema GHS da ONU [(^3^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0055) | Subcategoria *in vitro* do sistema GHS da ONU [(^3^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0055) |
 | --- | --- | --- | --- | --- |
 | Trifluoreto de boro di-hidratado | 13319-75-0 | Ácido inorgânico | 1A | 1A |
 | Ácido nítrico | 7697-37-2 | Ácido inorgânico | 1A | 1A |

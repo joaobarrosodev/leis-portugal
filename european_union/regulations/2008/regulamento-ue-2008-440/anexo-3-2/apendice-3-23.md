@@ -1,67 +1,23 @@
 #### Apêndice 3
 
-Dia Ações
+| Intervalo do FMR | Produto químico (FMR) | Classe de mobilidade |
+| --- | --- | --- |
+| ≤ 0,15 | Paratião (< 0,15), flurodifena (0,15) | I imóvel |
+| 0,15 — 0,8 | Profenofos (0,18), propiconazol (0,23), diazinão (0,28), diurão (0,38), terbutilazina (0,52), metidatião (0,56), prometrina (0,59), propazina (0,64), alacloro (0,66), metolacloro (0,68) | II ligeiramente móvel |
+| 0,8 — 1,3 | Monurão [(^*2^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0241) (1,00), atrazina (1,03), simazina (1,04), fluometurão (1,18) | III moderadamente móvel |
+| 1,3 — 2,5 | Prometão (1,67), cianazina (1,85), bromacil (1,91), carbutilato (1,98) | IV bastante móvel |
+| 2,5 — 5,0 | Carbofurão (3,00), dioxacarbe (4,33) | V móvel |
+| > 5,0 | Monocrotofos (> 5,0), dicrotofos (> 5,0) | VI muito móvel |
+| (^*1^) O fator de mobilidade relativa calcula-se do seguinte modo: (^*2^) Produto químico de referência. (^1^) + Outros sistemas de classificação da mobilidade de produtos químicos no solo baseiam-se em valores de Rf de cromatografia em camada fina de solo (4) e valores de Kco (5)(6). |  |  |
 
--6 Preparação de uma suspensão de turfa para os sedimentos; condicionamento da suspensão durante 48 h.
+1) Guth, J.A. (1985). Adsorção/dessorção *In* Joint International Symposium «Physicochemical Properties and their Role in Environmental Hazard Assessment». Canterbury, Reino Unido, 1-3 de julho de 1985.
 
--4 Enriquecimento dos sedimentos ou de uma fração dos sedimentos; mistura dos componentes dos sedimentos; colheita de amostras de sedimentos dos sedimentos expostos e dos sedimentos do controlo do solvente para determinação da concentração da substância em estudo; adição da água sobrenadante; incubação nas condições de realização do ensaio (fase de equilibração).
+2) Guth, J.A., Hörmann, W.D. (1987). Problematik und Relevanz von Pflanzenschutzmittel-Spuren im Grund (Trink-) Wasser. *Schr. Reihe Verein WaBoLu*, 68, 91-106.
 
--3/-2 Separação, da cultura, dos organismos destinados ao ensaio, para aclimatação.
+3) Harris, C.I. (1967). Movement of herbicides in soil. *Weeds*,15, 214-216.
 
-0 Medição da qualidade da água (ver o ponto 52); separação de replicados para colheita de amostras de água e de sedimentos para determinação da concentração da substância em estudo; distribuição aleatória dos vermes pelas câmaras de ensaio; conservação de um número de subamostras de vermes suficiente para a determinação dos valores analíticos de fundo; verificação da alimentação de ar, caso se utilize um sistema de ensaio fechado.
+4) Helling, C.S. (1971). Pesticide mobility in soils. *Soil Sci. Soc. Am. Proc.*, 35, 743-748.
 
-1 Separação de replicados para colheita de amostras; verificação da alimentação de ar, do comportamento dos vermes, da qualidade da água (ver o ponto 56); colheita de amostras de água, de sedimentos e de vermes para determinação da concentração da substância em estudo.
+5) McCall, P.J., Laskowski, D.A., Swann, R.L., Dishburger, H.J. (1981). Measurements of sorption coefficients of organic chemicals and their use in environmental fate analysis. *In* Test Protocols for Environmental Fate and Movement of Toxicants. Proceedings of AOAC Symposium, AOAC, Washington D.C.
 
-2 Verificação da alimentação de ar, do comportamento dos vermes e da temperatura.
-
-3 O mesmo que no dia 1.
-
-4 — 6 O mesmo que no dia 2.
-
-7 O mesmo que no dia 1; compensação da água evaporada, se necessário.
-
-8 — 13 O mesmo que no dia 2.
-
-14 O mesmo que no dia 1; compensação da água evaporada, se necessário.
-
-15 — 20 O mesmo que no dia 2.
-
-21 O mesmo que no dia 1; compensação da água evaporada, se necessário.
-
-22 — 27 O mesmo que no dia 2.
-
-28 O mesmo que no dia 1; medição da qualidade da água (ver o ponto 52); termo da fase de absorção; conservação de um número de subamostras de vermes suficiente para a determinação dos valores analíticos de fundo, do peso húmido, do peso seco e do teor de lípidos; transferência dos vermes dos replicados expostos restantes para os recipientes com sedimentos limpos destinados à fase de eliminação (sem purga intestinal); colheita de amostras de água, de sedimentos e de vermes dos recipientes de controlo do solvente; colheita de amostras das soluções de retenção, se for caso disso.
-
-Na programação das ações anteriores à exposição (fase de estabelecimento do equilíbrio) devem ser tidas em conta as propriedades da substância em estudo. Se necessário, condicionam-se durante 7 dias os sedimentos preparados, mantendo-os cobertos com uma camada de água sobrenadante a 20 °C ± 2 °C; nesse caso, é necessário preparar previamente os sedimentos.
-
-As ações descritas para o dia 2 devem ser executadas diariamente (pelo menos nos dias úteis).
-
-Dia Ações
-
--6 Preparação de uma suspensão de turfa para os sedimentos; condicionamento da suspensão durante 48 h.
-
--4 Mistura dos componentes dos sedimentos; colheita de amostras de sedimentos dos sedimentos expostos e dos sedimentos do controlo do solvente para determinação da concentração da substância em estudo; adição da água sobrenadante; incubação nas condições de realização do ensaio.
-
-0 (dia 28 da fase de absorção) Medição da qualidade da água (ver o ponto 52); transferência dos vermes dos replicados expostos restantes para recipientes com sedimentos limpos; após **4 a 6 horas**, separação de replicados para colheita de amostras de água, de sedimentos e de vermes para determinação da concentração da substância em estudo; distribuição aleatória dos vermes pelas câmaras de ensaio.
-
-1 Separação de replicados para colheita de amostras; verificação da alimentação de ar, do comportamento dos vermes, da qualidade da água (ver o ponto 52); colheita de amostras de água, de sedimentos e de vermes para determinação da concentração da substância em estudo.
-
-2 Verificação da alimentação de ar, do comportamento dos vermes e da temperatura.
-
-3 O mesmo que no dia 1.
-
-4 O mesmo que no dia 2.
-
-5 O mesmo que no dia 1.
-
-6 O mesmo que no dia 2.
-
-7 O mesmo que no dia 1; compensação da água evaporada, se necessário.
-
-8 — 9 O mesmo que no dia 2.
-
-10 O mesmo que no dia 1; termo da fase de eliminação; medição da qualidade da água (ver o ponto 52); colheita de amostras de água, de sedimentos e de vermes dos recipientes de controlo do solvente; colheita de amostras das soluções de retenção, se for caso disso.
-
-A preparação dos sedimentos antes do início da fase de eliminação deve ser realizada do mesmo modo que a preparação dos sedimentos antes do início da fase de absorção.
-
-As ações descritas para o dia 2 devem ser executadas diariamente (pelo menos nos dias úteis).
+6) Hollis, J.M. (1991). Mapping the vulnerability of aquifers and surface waters to pesticide contamination at the national/regional scale. BCPC Monograph No. 47, Pesticides in Soil and Water, 165-174.

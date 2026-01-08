@@ -1,3 +1,11 @@
 #### PRINCÍPIO DO MÉTODO
 
-10. Administra-se diariamente por via oral o produto químico em estudo a vários grupos de animais, em doses crescentes de grupo para grupo, durante um período de 28 dias. No decurso deste período, verifica-se atentamente todos os dias se os animais evidenciam sinais de toxicidade. Autopsia-se os animais que morrem ou são eutanasiados durante os ensaios. No final dos ensaios, eutanasiam-se e autopsia-se os animais sobreviventes. Este estudo durante 28 dias fornece informações sobre os efeitos da exposição repetida por via oral e pode revelar a necessidade de estudos complementares mais longos. Pode igualmente fornecer informações que facilitem a escolha das concentrações a utilizar nesses estudos durante períodos mais longos. Os dados gerados pela aplicação deste método devem possibilitar a caracterização da toxicidade do produto químico estudado, fornecer indicações sobre a resposta às doses administradas e permitir determinar o NOAEL (nível sem observação de efeitos adversos).
+6. Com base num processo sequencial, obtêm-se informações sobre a toxicidade aguda do produto químico em estudo por inalação durante um período de exposição de quatro horas que são suficientes para o classificar. Por razões ligadas à regulamentação aplicável, a duração da exposição pode ser diferente. São ensaiados três animais de cada sexo em cada uma das etapas de concentração definidas. Consoante a mortalidade e/ou o número de animais moribundos, podem bastar duas etapas para ajuizar da toxicidade aguda do produto químico em estudo. Caso se verifique que um dos sexos é mais sensível do que o outro, pode prosseguir-se o ensaio apenas com o sexo mais sensível. O resultado de uma etapa determina o que fazer a seguir:
+
+a) Não são necessários mais ensaios;
+
+b) Ensaia-se três animais de cada sexo; ou
+
+c) Ensaia-se seis animais apenas do sexo mais sensível — a estimativa do limite inferior da classe de toxicidade deve basear-se no ensaio de seis animais (independentemente do sexo) por grupo de concentração em estudo.
+
+7. Os animais moribundos ou que apresentem sinais óbvios de dor ou de grande sofrimento continuado devem ser eutanasiados e, na interpretação dos resultados do ensaio, ser considerados do mesmo modo que os animais que morrem no ensaio. O documento de orientações n.º 19, relativo aos parâmetros eticamente mensuráveis (7), define os critérios que devem presidir à decisão de eutanasiar animais moribundos ou em grande sofrimento, bem como orientações sobre o reconhecimento da morte previsível ou iminente.

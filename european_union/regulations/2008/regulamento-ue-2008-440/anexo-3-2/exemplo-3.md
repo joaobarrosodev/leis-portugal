@@ -8,7 +8,7 @@
 
 13. Utilizam-se outras 20 crias de cada sexo por nível de dose (um macho e uma fêmea de cada ninhada) nos testes da função cognitiva em adultos jovens. Destes, no termo do estudo, eutanasiam-se 10 animais de cada sexo por grupo (um macho ou uma fêmea de cada ninhada), removem-se os seus cérebros e pesam-se estes últimos.
 
-| N.º da cria [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0049) | N.º de crias integradas no ensaio | Exame/teste |  |
+| N.º da cria [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0044) | N.º de crias integradas no ensaio | Exame/teste |  |
 | --- | --- | --- | --- |
 | m | f |  |  |
 | 1 | 5 | 10 m + 10 f | Peso cerebral/neuropatologia/morfometria 11 dias após o nascimento |

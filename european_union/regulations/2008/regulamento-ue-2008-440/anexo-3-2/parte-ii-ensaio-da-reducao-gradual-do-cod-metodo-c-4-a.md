@@ -107,7 +107,7 @@ Analisador de carbono:
 | 0 | n1 | n2 | n3 | n4 |  |  |
 | 1 |  | 0 |  |  |  |  |
 | 2 |  | 0 |  |  |  |  |
-| Média [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0101) |  | 0 |  |  |  |  |
+| Média [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0064) |  | 0 |  |  |  |  |
 | (^*1^) D1 e D2 não devem ser ponderados, se há uma diferença considerável. |  |  |  |  |  |  |
 
 *Nota:* É possível utilizar fórmulas idênticas para a substância química de referência e para os controlos de toxicidade.

@@ -1,83 +1,55 @@
 #### DADOS E RELATÓRIOS
 
-60. As principais variáveis de resposta a que devem obrigatoriamente ser objeto de avaliação estatística são a biomassa e o número total de vermes por replicado. A título facultativo, podem também avaliar-se a reprodução (aumento do número de vermes) e o crescimento (aumento de biomassa seca). Neste caso, importa obter uma estimativa do peso seco dos vermes no início da exposição, nomeadamente por medição do peso seco de uma subamostra representativa do lote de vermes sincronizados utilizado no ensaio.
+46. A fim de identificar a atividade endócrina potencial do produto químico em estudo, comparam-se as reações obtidas para os grupos expostos e para os grupos de controlo por meio de uma análise de variância (ANOVA). Caso se utilize uma cuba de controlo do solvente, é necessário efetuar, para cada parâmetro, um teste estatístico adequado de comparação entre a cuba de controlo da água de diluição e a cuba de controlo do solvente. A referência (27) [OCDE (2006c)] fornece orientações sobre o tratamento de análise estatística a dar aos dados relativos à cuba de controlo da água de diluição e à cuba de controlo do solvente. Os dados relativos às reações biológicas analisam-se e apresentam-se no relatório separadamente por sexo. Se as exigências dos métodos paramétricos não forem satisfeitas — distribuição não-normal (teste de Shapiro-Wilk, por exemplo) ou variância heterogénea (teste de Bartlett ou teste de Levene) –, deve equacionar-se a possibilidade de proceder a uma transformação dos dados, para homogeneizar as variâncias antes da análise de variância, ou de optar por uma análise de variância ponderada. Se a relação entre a dose fornecida e a reação obtida não for monótona, pode aplicar-se o teste (paramétrico) de Dunnett a múltiplas comparações par a par ou recorrer-se ao teste (não-paramétrico) de Mann-Whitney com ajustamento de Bonferroni. Se a relação entre a dose fornecida e a reação obtida for aproximadamente monótona, pode recorrer-se a outros testes, por exemplo o teste de Jonckheere-Terpstra ou o teste de Williams. O fluxograma do apêndice 8 visa facilitar a escolha do teste estatístico mais adequado. O documento da OCDE sobre as abordagens atuais na análise estatística de dados de ecotoxicidade (27) contém informações complementares.
 
-61. Embora a mortalidade não constitua um ponto final do ensaio, deve ser estimada sempre que possível. Para tal, consideram-se mortos os vermes que não reagirem a um ligeiro estímulo mecânico ou revelem sinais de decomposição, bem como os vermes ausentes. A mortalidade deve, no mínimo, ser registada e tida em conta na interpretação dos resultados dos ensaios.
+47. Dados do estudo a fornecer:
 
-62. As concentrações com efeitos são expressas em mg/kg de massa seca de sedimento. Se a recuperação do produto químico determinada nos sedimentos, ou nos sedimentos e da água sobrenadante, no início da exposição se situar entre 80 e 120 % da concentração nominal, as concentrações com efeitos (ECx, LOEC, NOEC) podem ser expressas em concentrações nominais. Se a recuperação se desviar da concentração nominal em mais de ± 20 %, as concentrações sem efeitos (ECx, NOEC, LOEC) devem basear-se nas as concentrações medidas no início da exposição, tendo em conta, nomeadamente, o balanço de massas do produto químico em estudo no sistema de ensaio (ver ponto 30). Nestes casos, podem obter-se informações complementares a partir da análise da solução de reserva e/ou das soluções aplicadas, para confirmar que os sedimentos de ensaio foram preparados de forma correta.
+— pessoal responsável e responsabilidades de cada um no estudo;
 
-63. Os valores dos parâmetros ECx, descritos no ponto 60 são calculados por recurso a métodos estatísticos adequados (análise da função probit, função logística ou de Weibull, método abreviado de Spearman-Karber ou simples interpolação). Para mais orientações a avaliação estatística, consultar as referências bibliográficas (15) (50). Determina-se a ECx inserindo o valor correspondente a x % da média do grupo de controlo na equação obtida. Para calcular a EC50 ou qualquer outra ECx, procede-se a uma análise de regressão da média das séries ( ).
+— competência técnica do laboratório, previamente demonstrada para uma gama de produtos químicos representativos.
 
-64. Caso se pretenda determinar a NOEC ou LOEC por análise estatística, é necessário dispor de dados estatísticos por recipiente (sendo cada recipiente considerado um replicado). Devem utilizar-se métodos estatísticos adequados. Em geral, investigam-se os efeitos nocivos do produto químico em estudo, comparativamente ao grupo de controlo, testando a hipótese unilateral (mais reduzida) para p ≤ 0,05. Os pontos que se seguem apresentam vários exemplos. As referências bibliográficas (15) (50) fornecem orientações para a seleção dos métodos estatísticos adequados.
+— caracterização do produto químico;
 
-65. A distribuição normal dos dados pode ser sujeita, por exemplo, ao teste de ajustamento de Kolmogorov-Smirnov, ao teste de rácio gama-desvio padrão (teste R/s) ou ao teste dual de Shapiro-Wilk (p ≤ 0,05). Para avaliar a homogeneidade da variância, pode recorrer-se aos testes de Cochran, de Levene ou de Bartlett (dual, p ≤ 0,05). Se forem cumpridos as requisitos dos testes paramétricos (normalidade homogeneidade da variância), podem realizar-se uma análise ANOVA e os testes multicomparativos subsequentes. Para averiguar se existem diferenças significativas (p < 0,05) entre os controlos e a várias concentrações de ensaio do produto, podem utilizar-se, comparações par-a-par (por exemplo, teste de Dunnett) ou testes de tendência regressiva (epor exemplo, teste de Williams). Alternativamente, pode recorrer-se a métodos não paramétricos (por exemplo, teste U de Bonferroni na versão de Holm ou teste de tendências de Jonckheere-Terpstra) para determinar a NOEC ou a LOEC.
+— estado físico e propriedades físico-químicas pertinentes;
 
-66. Se for realizado um ensaio do limite (comparação de apenas uma amostra de controlo e uma amostra tratada com o produto) e forem cumpridos os requisitos dos testes paramétricos (normalidade homogeneidade), as respostas métricas (número total de vermes e biomassa, expressa na massa seca de vermes) podem ser avaliadas por um teste t de Student. Se estes requisitos não forem preenchidos, pode recorrer-se a um teste t de variância desigual (teste de Welch) ou a um teste não paramétrico, como o teste U de Mann-Whitney. O apêndice 6 apresenta algumas informações sobre a representatividade estatística observada nos testes de hipóteses no contexto do estudo interlaboratorial comparativo do método de ensaio.
+— método e frequência de preparação das concentrações utilizadas no ensaio;
 
-67. Para detetar diferenças significativas entre os controlos (ensaio de controlo e controlo do solvente), os replicados de cada controlo podem ser testados da forma descrita para o ensaio do limite. Se esses testes não detetarem diferenças significativas, podem agrupar-se todos replicados. Caso contrário, todas as amostras tratadas com o produto devem ser comparadas com o controlo com solvente.
+— informações sobre estabilidade e biodegradabilidade.
 
-68. Os resultados devem ser interpretados com precaução caso se tenham registado desvios ao presente método de ensaio e sempre que as concentrações determinadas das soluções de ensaio sejam próximas do limite de deteção do método analítico utilizado. Devem indicar-se quaisquer desvios em relação ao presente método de ensaio.
+— caracterização do solvente (natureza, concentração utilizada);
 
-69. O relatório de ensaio deve incluir pelo menos as seguintes informações:
+— justificação da escolha do solvente (se não for água).
 
-— *Produto químico em estudo:*
+— espécie e estirpe;
 
-— dados de identificação química (denominação comum, denominação química, fórmula estrutural, número CAS, etc.), incluindo o grau de pureza e o método analítico de quantificação do produto químico em estudo; proveniência do produto químico em estudo, identidade e concentração dos solventes eventualmente utilizados;
+— fornecedor e instalações específicas do fornecedor;
 
-— quaisquer informações disponíveis sobre a natureza física e as propriedades físico-químicas, obtidas antes do início do ensaio — por exemplo, hidrossolubilidade, pressão de vapor, coeficiente de partição no solo (ou nos sedimentos, se disponível), log Kow, estabilidade na água, etc.;
+— idade dos peixes no início do ensaio e estado reprodutivo/de procriação dos peixes;
 
-— *Espécies sujeitas a ensaio:*
+— elementos relativos ao processo de aclimatação dos peixes;
 
-— denominação científica, origem, pré-tratamentos eventuais, aclimatação, condições de cultura, etc.
+— peso corporal dos peixes no início da exposição (determinado a partir de uma subamostra do lote de peixes).
 
-— *Condições de ensaio:*
+— protocolo experimental utilizado (tipo de ensaio, taxa de carga, densidade de ocupação etc.);
 
-— procedimento de ensaio utilizado (estático, semiestático ou contínuo);
+— método de preparação das soluções de reserva e caudal;
 
-— conceção do ensaio (número, material constituinte e dimensões das células de ensaio, volume de água por recipiente, massa e volume de sedimento por recipiente; no caso dos ensaios dinâmicos ou semiestáticos, taxa de renovação do volume de água), eventual arejamento utilizado antes e durante o ensaio, número de replicados, número de vermes por replicado no início da exposição, número de concentrações de ensaio, duração do condicionamento, períodos de equilibração e de exposição, frequência da colheita de amostras);
+— concentrações de ensaio nominais, concentrações medidas semanalmente das soluções utilizadas no ensaio e métodos analíticos utilizados para isso, médias dos valores medidos nas cubas e desvios-padrão correspondentes e elementos comprovativos de que as medições dizem respeito às concentrações reais em solução do produto químico em estudo;
 
-— espessura dos sedimentos e da água sobrenadante;
+— características da água de diluição (pH, dureza, alcalinidade, temperatura, concentração de oxigénio dissolvido, níveis de cloro residuais, carbono orgânico total, sólidos em suspensão e outras medições efetuadas);
 
-— método de pré-tratamento e de enriquecimento ou aplicação do produto químico em estudo;
+— qualidade da água nas cubas de ensaio: pH, dureza, temperatura e concentração de oxigénio dissolvido;
 
-— concentrações de ensaio nominais, pormenores sobre a colheita de amostras para análise química, métodos analíticos através dos quais foram obtidas as concentrações do produto químico em estudo;
+— informações pormenorizadas sobre a alimentação dos peixes — por exemplo, tipo(s) de alimento, proveniência do(s) mesmo(s), quantidade e frequência do fornecimento de alimento e resultados das análises de contaminantes relevantes (por exemplo, bifenilos policlorados, hidrocarbonetos aromáticos policíclicos e pesticidas organoclorados), se disponíveis.
 
-— características dos sedimentos, como descrito nos ponto 24-25, e quaisquer outras medições efetuadas; preparação dos sedimentos formulados;
+— elementos comprovativos de que as cubas de controlo respeitaram os critérios de aceitação do ensaio;
 
-— preparação da água para o ensaio — caso seja utilizada água reconstituída — e respetivas características (concentração de oxigénio, pH, condutividade, dureza e quaisquer outros parâmetros medidos) antes do início do ensaio;
+— dados relativos à mortalidade ocorrida para cada concentração ensaiada e nas cubas de controlo;
 
-— informações pormenorizadas sobre a alimentação dos organismos, incluindo o tipo de alimentos, a preparação, a quantidade e o regime alimentar;
+— técnicas de análise estatística utilizadas, tratamento dos dados e justificação das técnicas utilizadas;
 
-— intensidade luminosa e período(s) de iluminação;
+— dados relativos ao exame biológico da morfologia macroscópica, incluindo os caracteres sexuais secundários, e à vitelogenina;
 
-— métodos utilizados para a determinação de todos os parâmetros biológicos (por exemplo, para a amostragem, inspeção e pesagem dos organismos de ensaio) e de todos os parâmetros abióticos (por exemplo, os parâmetros de qualidade da água e dos sedimentos);
+— resultados das análises dos dados, de preferência reunidos em quadros e sob a forma de gráficos;
 
-— volume e/ou peso de todas as amostras para análise química;
-
-— explicação detalhada do tratamento de todas as amostras para análise química, incluindo pormenores sobre a preparação, a armazenagem, os procedimentos de enriquecimento do solo com o produto químico em estudo, a extração, os procedimentos de análise do produto químico (com a respetiva precisão) e a recuperação do mesmo.
-
-— *Resultados:*
-
-— qualidade da água nos recipientes de ensaio (pH, temperatura, concentração de oxigénio dissolvido, dureza, concentração de amoníaco e quaisquer outros parâmetros medidos);
-
-— teor de carbono orgânico total (COT), rácio massa seca/massa húmida, pH dos sedimentos e quaisquer outros parâmetros medidos;
-
-— número total e, se determinado, número de vermes completos e incompletos em cada câmara de ensaio, no final do mesmo;
-
-— peso seco dos vermes em cada câmara de ensaio no final do ensaio, e caso tenha sido medido, o peso seco de uma subamostra dos vermes no início do ensaio;
-
-— qualquer comportamento anómalo em comparação com os controlos (por exemplo, fuga dos sedimentos, presença ou ausência de péletes fecais);
-
-— mortalidade observada;
-
-— estimativas de parâmetros de toxicidade, (por exemplo ECx, NOEC e/ou LOEC) e métodos estatísticos utilizados para a sua determinação;
-
-— concentrações de ensaio nominais, concentrações de ensaio medidas e resultados de todas as análises efetuadas para determinar a concentração do produto químico em estudo nos recipientes de ensaio;
-
-— quaisquer desvios aos critérios de validade.
-
-— *Avaliação dos resultados:*
-
-— coerência dos resultados com os critérios de validade referidos no ponto 13;
-
-— discussão dos resultados, incluindo qualquer influência sobre os resultado do ensaio que decorra das alterações em relação ao presente método de ensaio.
+— incidência de quaisquer reações inabituais manifestadas pelos peixes e de quaisquer efeitos visíveis do produto químico em estudo.

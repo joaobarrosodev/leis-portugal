@@ -1,26 +1,19 @@
 #### Apêndice 2
 
-| 1. Espécies recomendadas | **Vairão-de-cabeça-gorda** (*Pimephales promelas*) | **Peixe-do-arroz-japonês** (*Oryzias latipes*) | **Peixe-zebra** (*Danio rerio*) |
-| --- | --- | --- | --- |
-| 2. Tipo de ensaio | Fluxo contínuo | Fluxo contínuo | Fluxo contínuo |
-| 3. Temperatura da água | 25 ± 2 °C | 25 ± 2 °C | 26 ± 2 °C |
-| 4. Iluminação | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) |
-| 5. Intensidade luminosa | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) |
-| 6. Fotoperíodo (as transições alvorada e crepúsculo não são consideradas necessárias e são facultativas) | 16 horas de luz seguidas de 8 horas de escuridão | 12-16 horas de luz seguidas de 12-8 horas de escuridão | 12-16 horas de luz seguidas de 12-8 horas de escuridão |
-| 7. Taxa de carga | <5 g por litro | <5 g por litro | <5 g por litro |
-| 8. Volume de cada cuba | 10 l (mínimo) | 2 l (mínimo) | 5 l (mínimo) |
-| 9. Volume de solução em cada cuba | 8 l (mínimo) | 1,5 l (mínimo) | 4 l (mínimo) |
-| 10. Substituição total do volume de solução em cada cuba | Mínimo 6 diárias | Mínimo 5 diárias | Mínimo 5 diárias |
-| 11. Idade dos organismos utilizados no ensaio | Ver o ponto 20. | Ver o ponto 20. | Ver o ponto 20. |
-| 12. Peso húmido aproximado de um peixe adulto (g) | Fêmeas: 1,5 ± 20 % Machos: 2,5 ± 20 % | Fêmeas: 0,35 ± 20 % Machos: 0,35 ± 20 % | Fêmeas: 0,65 ± 20 % Machos: 0,4 ± 20 % |
-| 13. Número de peixes por cuba | 6 (2 machos e 4 fêmeas) | 10 (5 machos e 5 fêmeas) | 10 (5 machos e 5 fêmeas) |
-| 14. Número de concentrações de exposição | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) |
-| 15. Número de cubas por concentração de exposição | Mínimo 4 | Mínimo 2 | Mínimo 2 |
-| 16. Número de peixes por concentração ensaiada | 16 fêmeas adultas e 8 machos adultos (4 fêmeas e 2 machos em cada cuba replicada) | 10 fêmeas adultas e 10 machos adultos (5 fêmeas e 5 machos em cada cuba replicada) | 10 fêmeas adultas e 10 machos adultos (5 fêmeas e 5 machos em cada cuba replicada) |
-| 17. Alimentação | Artémias adultas ou náuplios de artémias, vivos ou congelados, duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois |
-| 18. Arejamento | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar |
-| 19. Água de diluição | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa |
-| 20. Período de pré-exposição | 7 dias (recomendado) | 7 dias (recomendado) | 7 dias (recomendado) |
-| 21. Duração da exposição ao produto químico | 21 dias | 21 dias | 21 dias |
-| 22. Parâmetros biológicos | sobrevivência comportamento caracteres sexuais secundários vitelogenina | sobrevivência comportamento caracteres sexuais secundários vitelogenina | sobrevivência comportamento vitelogenina |
-| 23. Aceitabilidade do ensaio | concentração de oxigénio dissolvido >60 % do valor de saturação; temperatura média de 25 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ±20 % relativamente à média dos valores medidos para cada nível de exposição. | concentração de oxigénio dissolvido >60 % do valor de saturação; temperatura média de 24 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ±20 % relativamente à média dos valores medidos para cada nível de exposição. | concentração de oxigénio dissolvido >60 % do valor de saturação; temperatura média de 26 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ±20 % relativamente à média dos valores medidos para cada nível de exposição. |
+As leituras no medidor de pressão podem estar relacionadas com o volume do gás por intermédio de uma curva-padrão; pode, assim, calcular-se o volume do gás produzido por g de lama seca durante 48 h. Este índice de atividade é utilizado com um dos critérios de validação dos resultados obtidos. A curva de calibração é definida injetando volume conhecidos de gás a 35 °C ± 2 °C em frascos de soro que contêm um volume de água igual ao da mistura de reação, VR;
+
+— Colocar VR ml de alíquotas de água, mantidas a 35 °C ± 2 °C, em cinco frascos de soro. Vedar as garrafas e colocá-las num banho de água a 35 °C ± 2 °C durante 1h, para uniformizar;
+
+— Ligar o medidor de pressão, deixá-lo estabilizar e ajustar o zero;
+
+— Inserir a agulha da seringa através da tampa de uma das garrafas, abrir a válvula até que o medidor de pressão chegue a zero e depois fechar a válvula;
+
+— Repetir o procedimento com as restantes garrafas;
+
+— Injetar 1 ml de ar a 35 °C ± 2 °C em cada uma das garrafas. Inserir a agulha (no medidor) através da tampa de uma das garrafas e deixar a pressão estabilizar. Registar a pressão, abrir a válvula até que a pressão chegue a zero e depois fechar a válvula;
+
+— Repetir o procedimento com as restantes garrafas;
+
+— Repetir todo o procedimento utilizando 2 ml, 3 ml, 4 ml, 5 ml, 6 ml, 8 ml, 10 ml, 12 ml, 16 ml, 20 ml, e 50 ml de ar;
+
+— Traçar uma curva de conversão da pressão (Pa) em função do volume do gás injetado (ml). A resposta do aparelho é linear para o intervalo de pressão entre 0 Pa e 70 000 Pa e entre 0 ml e 50 ml de gás produzido.

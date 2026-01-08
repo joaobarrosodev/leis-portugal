@@ -14,7 +14,7 @@ ou
 
 Quando se investiga uma substância nova, não é necessário utilizar em todos os casos as substâncias de referência que se seguem. Referem-se, principalmente, para executar com regularidade a calibração do método, bem como para possibilitar a comparação dos resultados se se aplicar outro método.
 
-|  | pKa [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0011) | Temp. em °C |
+|  | pKa [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0011) | Temp. em °C |
 | --- | --- | --- |
 | *p*-Nitrofenol | 7,15 | 251 |
 | Ácido benzoico | 4,12 | 20 |

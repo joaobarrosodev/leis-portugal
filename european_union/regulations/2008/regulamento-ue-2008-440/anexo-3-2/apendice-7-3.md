@@ -15,7 +15,7 @@
 | Principal constituinte | farinha de peixe |
 | --- | --- |
 | Proteína bruta | ≤ 55,0 % |
-| Matéria gorda bruta | ≤ 15,0 % [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0173) |
+| Matéria gorda bruta | ≤ 15,0 % [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0136) |
 | Fibra bruta | ≥ 2,0 % |
 | Humidade | ≥ 12 % |
 | Cinzas | ≥ 8 % |

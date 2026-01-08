@@ -8,7 +8,7 @@
 
 9. Os restantes 20 animais de cada sexo por grupo, não selecionados para os testes, são eutanasiados e eliminados quando do desmame.
 
-| N.º da cria [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0047) | N.º de crias integradas no ensaio | Exame/teste |  |
+| N.º da cria [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0042) | N.º de crias integradas no ensaio | Exame/teste |  |
 | --- | --- | --- | --- |
 | m | f |  |  |
 | 1 | 5 | 20 m + 20 f | Ontogenia comportamental |
@@ -18,8 +18,8 @@
 |  |  | 20 m + 20 f | Maturidade sexual |
 |  |  | 20 m + 20 f | Funções motoras e sensoriais |
 |  |  | 10 m + 10 f | Peso cerebral/neuropatologia/morfometria em adultos jovens (aproximadamente 70 dias após o nascimento) |
-| 3 | 7 | 10 m + 10 f [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0048) | Aprendizagem e memória (23 dias após o nascimento) |
-| 3 | 7 | 10 m + 10 f [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0048) | Aprendizagem e memória (adultos jovens) |
+| 3 | 7 | 10 m + 10 f [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0043) | Aprendizagem e memória (23 dias após o nascimento) |
+| 3 | 7 | 10 m + 10 f [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0043) | Aprendizagem e memória (adultos jovens) |
 |  |  |  | Peso cerebral em adultos jovens |
 | 4 | 8 | — | Eutanásia e eliminação dos animais 21 dias após o nascimento |
 | (^1^) Neste exemplo, as ninhadas são reduzidas a 4 machos e 4 fêmeas, por eliminação dos restantes animais; as crias do sexo masculino são numeradas de 1 a 4; as do sexo feminino, de 5 a 8. (^2^) As crias utilizadas nos testes cognitivos efetuados 23 dias após o nascimento não são as mesmas utilizadas na realização desses testes em adultos jovens (por exemplo, ninhadas pares num caso e ímpares no outro, do total de 20). |  |  |  |

@@ -1,145 +1,87 @@
 #### DADOS E RELATÓRIOS
 
-35. Os dados relativos a cada animal devem ser apresentados num quadro. Também para cada animal, devem verificar-se o número de células com aberrações cromossómicas estruturais e o número de aberrações cromossómicas por célula. As aberrações cromatídicas e cromossómicas, classificadas em subtipos (quebras, intercâmbios), devem ser enumeradas separadamente, com os respetivos números e frequências, para os grupos experimentais e os grupos de controlo. As lacunas são registadas separadamente. A frequência das lacunas é incluída no relatório, mas, em geral, não é tida em conta na análise da frequência total das aberrações cromossómicas estruturais. Devem registar-se as percentagens de poliploidia e de células com cromossomas endorreduplicadas, sempre que ocorram.
+66. Recomenda-se que o relatório do estudo tenha um índice.
 
-36. Devem comunicar-se os dados relativos à toxicidade e aos sinais clínicos, em conformidade com o ponto 30.
+67. O corpo do relatório deve estar organizado nas seguintes secções e subsecções e conter as informações previstas no presente método:
 
-37. A aceitabilidade de um ensaio é determinada pelos seguintes critérios:
+68. Deve resumir a conceção do estudo e descrever os métodos utilizados. Deve igualmente salientar os principais resultados, nomeadamente os relativos ao balanço de massas, à natureza e importância dos metabolitos, aos resíduos nos tecidos, à taxa de eliminação, ao potencial de bioacumulação e às diferenças entre os sexos. Deve ser suficientemente pormenorizado para possibilitar a avaliação dos resultados.
 
-— O controlo negativo em paralelo está em sintonia com as normas publicadas relativas a dados históricos de controlo negativo – segundo as quais a percentagem prevista de células com aberrações cromossómicas deverá ser, em geral, > 0 % e ≤ 1,5 % –, bem como com dados históricos de controlo do laboratório, se disponíveis (ver pontos 10 e 18).
+69. Deve compreender os objetivos, os fundamentos e a conceção do estudo, bem como as referências pertinentes e os eventuais elementos históricos.
 
-— Os controlos positivos realizados em paralelo induzem respostas coerentes com as normas publicadas relativas a dados históricos de controlo positivo ou com base de dados históricos de controlo positivo do laboratório, se disponíveis, e produzem um aumento estatisticamente significativo em relação ao controlo negativo (ver pontos 17 e 18).
+70. Deve descrever pormenorizadamente todas as informações pertinentes, nomeadamente:
 
-— Analisaram-se números adequados de células e doses (ver pontos 28 e 32).
+a) Produto químico em estudo
 
-— Os critérios de seleção da dose máxima são coerentes com os descritos nos pontos 25 e 26.
+b) Animais estudados
 
-38. Se, para além das mitoses, também se observarem meioses, a relação entre o número de mitoses e de metáfases I ou II das espermatogónias deve ser determinada num total de 100 células em divisão por animal, para medição da citotoxicidade em todos os animais tratados e do controlo negativo. Se apenas se observarem mitoses, o índice mitótico deve ser calculado utilizando pelo menos 1 000 células de cada animal.
+c) Métodos
 
-39. Devem analisar-se, pelo menos, três grupos tratados, de modo a proporcionar dados suficientes para uma análise da resposta à dosagem.
+1) Justificação das alterações da via ou das condições de exposição eventualmente efetuadas;
 
-40. Caso sejam cumpridos todos os critérios de aceitabilidade, o produto químico em estudo é considerado inequivocamente positivo se:
+2) Justificação das doses escolhidas;
 
-— pelo menos, uma das doses de ensaio apresentar um aumento estatisticamente significativo em relação ao controlo negativo;
+3) Descrição dos estudos-piloto eventualmente utilizados na conceção experimental dos estudos subsequentes, incluindo os dados de base provenientes dos primeiros;
 
-— o aumento estiver relacionado com a dose em, pelo menos, um momento de amostragem;
+4) Modo de preparação da solução administrada e tipo de solvente ou veículo, se tiver sido utilizado algum;
 
-— nenhum dos resultados estiver fora da gama aceitável de dados de controlo negativo ou da distribuição dos dados históricos de controlo negativo do laboratório (por exemplo, limites de controlo de 95 % com base numa distribuição de Poisson), caso existam.
+5) Número de grupos expostos e número de animais por grupo;
 
-41. Caso sejam cumpridos todos os critérios de aceitabilidade, o produto químico em estudo é considerado inequivocamente negativo se:
+6) Nível e volume das doses (e a atividade correspondente, caso se utilize marcação radioativa);
 
-— nenhuma das doses de ensaio apresentar um aumento estatisticamente significativo em relação ao controlo negativo;
+7) Via(s) e métodos de administração;
 
-— não se observar qualquer aumento relacionado com a dose em nenhuma condição experimental;
+8) Frequência da administração;
 
-— todos os resultados estiverem dentro da gama aceitável de dados de controlo negativo ou dos dados históricos de controlo negativo do laboratório (por exemplo, limites de controlo de 95 % com base numa distribuição de Poisson), caso existam.
+9) Período de jejum (se for o caso);
 
-42. As respostas inequivocamente positivas ou inequivocamente negativas não carecem de confirmação.
+10) Radioatividade total por animal;
 
-43. Se a resposta não for inequivocamente negativa ou positiva, e a fim de contribuir para o estabelecimento da adequação biológica de um resultado (por exemplo, um aumento ténue ou no limite), os dados devem ser avaliados por pareceres de peritos e/ou estudos complementares que utilizem os dados experimentais existentes, nomeadamente para determinar se o resultado positivo está fora da gama aceitável de dados de controlo negativo ou dos dados históricos de controlo negativo do laboratório (19).
+11) Manipulação dos animais;
 
-44. Em casos raros, mesmo após estudos complementares, os dados obtidos não permitem concluir se um resultado é positivo ou negativo, pelo que se considera inconclusivo.
+12) Colheita e tratamento das amostras;
 
-45. Um aumento do número de células poliploides pode indicar que o produto químico em estudo apresenta potencial de inibição da mitose e de indução de aberrações cromossómicas numéricas (20). Um aumento do número de células com cromossomas endorreduplicados pode indicar que o produto químico em estudo apresenta potencial de inibição dos progressos do ciclo celular (21) (22), o que constitui um mecanismo de indução de mudanças cromossómicas numéricas diferente da inibição dos processos mitóticos (ver ponto 2). Por conseguinte, deve registar-se separadamente a incidência de células poliploides e de células com cromossomas endorreduplicados.
+13) Métodos analíticos utilizados na separação, quantificação e identificação de metabolitos;
 
-46. O relatório de ensaio deve conter as seguintes informações:
+14) Limites de deteção dos métodos utilizados;
 
-— origem, número de lote e data-limite de utilização, se conhecidos;
+15) Outras medições e protocolos experimentais utilizados (incluindo a validação dos métodos de análise dos metabolitos).
 
-— estabilidade, se conhecida;
+d) Análise estatística
 
-— solubilidade e estabilidade no solvente, se conhecidas;
+71. Os dados devem ser resumidos e ser apresentados em quadros, juntamente com uma avaliação estatística adequada, e ser complementados por uma explicação no campo de texto correspondente. Os dados das contagens de radioatividade devem ser resumidos e ser apresentados da maneira mais adequada ao estudo – normalmente em microgramas ou miligramas equivalentes por massa de amostra, embora possam utilizar-se outras unidades. Devem inserir-se gráficos ilustrativos dos resultados, reproduzir-se os dados cromatográficos e espetrométricos representativos, identificar-se e quantificar-se os metabolitos, especificando a estrutura molecular dos mesmos, e propor-se as vias metabólicas correspondentes. Esta secção deve ainda conter os seguintes elementos que se justifiquem:
 
-— medição do pH, da pressão osmótica e da quantidade de precipitado no meio de cultura ao qual foi adicionado o produto químico em estudo, consoante o caso.
+1) Quantidade e percentagem de recuperação de radioatividade na urina, nas fezes, no ar expirado e na lavagem (urina e fezes) da gaiola;
 
-— aspeto físico, hidrossolubilidade e outras propriedades físico-químicas pertinentes;
+— nos estudos por via dérmica, devem incluir-se igualmente dados relativos à recuperação do produto químico em estudo na pele exposta e nas lavagens da pele, dados relativos à radioatividade residual na cobertura de proteção da pele e na unidade metabólica e os resultados do estudo de lavagem da pele. Para mais informações, ver os pontos 74 a 77,
 
-— dados de identificação química, como: denominações IUPAC ou CAS, número CAS, código SMILES ou InChI, fórmula estrutural, pureza, identidade química de impurezas, caso se justifique e seja exequível, etc.
+— nos estudos por via inalatória, devem incluir-se igualmente dados relativos à recuperação do produto químico em estudo nos pulmões e nos tecidos nasais (8). Para mais informações, ver o ponto 78;
 
-— caracterizada, na medida do possível, pela identidade química (ver acima), pela ocorrência quantitativa e pelas principais propriedades físico-químicas dos componentes.
+2) Distribuição pelos tecidos, expressa em percentagem da dose administrada e em concentração (microgramas equivalentes por grama de tecido), e razões tecido/sangue e tecido/plasma;
 
-— justificação da escolha do veículo;
+3) Balanço de matérias referente a cada estudo no qual sejam analisados os tecidos corporais e as excreções;
 
-— solubilidade e estabilidade do produto químico em estudo no solvente/veículo.
+4) Concentrações no plasma e parâmetros toxicocinéticos (biodisponibilidade, AUC, Cmax, Tmax, eliminação, meia vida) depois da administração pela(s) via(s) de exposição correspondente(s);
 
-— preparação de fórmulas alimentares, na água de beber ou inaláveis;
+5) Taxa e grau de absorção do produto químico em estudo depois da administração pela(s) via(s) de exposição correspondente(s);
 
-— determinações analíticas com essas fórmulas (p. ex., estabilidade, homogeneidade, concentrações nominais). quando realizadas.
+6) Quantidades do produto químico em estudo e de metabolitos (em percentagem da dose administrada) recolhidas nas excreções;
 
-— espécie/estirpe utilizada e justificação da utilização;
+7) Referência aos dados por animal apresentados em apêndice para todos os parâmetros medidos (por exemplo, dose administrada, percentagem de recuperação, concentrações, parâmetros toxicocinéticos, etc.);
 
-— número e idade dos animais,
+8) Figura com as vias metabólicas propostas e com as estruturas moleculares dos metabolitos.
 
-— proveniência, condições de alojamento, alimentação, etc.;
+72. Elementos a constar desta secção:
 
-— método de identificação unívoca dos animais
+1) Proposta de via metabólica baseada nos resultados do metabolismo e da eliminação do produto químico em estudo;
 
-— para estudos de curta duração: peso individual dos animais machos no início e no final do teste; para estudos de duração superior a uma semana: pesos durante o estudo e consumo alimentar. Deve incluir-se, relativamente a cada grupo, a gama de pesos corporais, com a respetiva média e o desvio-padrão.
+2) Discussão das eventuais diferenças ligadas à espécie ou ao sexo no que respeita à eliminação e/ou biotransformação do produto químico em estudo;
 
-— controlos positivos e negativos (veículo/solvente);
+3) Quadros e discussão relativos à identificação e importância dos metabolitos, às taxas de eliminação, ao potencial de bioacumulação e ao nível de resíduos do composto parental e/ou do(s) metabolito(s) deste nos tecidos, bem como a eventuais alterações dos parâmetros toxicocinéticos em função da dose;
 
-— resultados do eventual estudo exploratório da gama de dosagem;
+4) Dados toxicocinéticos pertinentes obtidos em estudos de toxicidade;
 
-— fundamentação da escolha das doses;
+5) Conclusão concisa, fundamentada nos resultados do estudo;
 
-— justificação da via de administração escolhida;
+6) As subsecções suplementares eventualmente necessárias.
 
-— detalhes da preparação do produto químico em estudo;
-
-— elementos relativos à administração do produto químico em estudo;
-
-— justificação do momento da eutanásia;
-
-— métodos de medição da toxicidade para os animais, incluindo, sempre que disponíveis, análises histopatológicas ou hematológicas e a frequência com que foram realizadas observações dos animais e dos respetivos pesos corporais;
-
-— métodos para verificar se o produto químico em estudo atingiu o tecido-alvo ou a circulação geral, caso se obtenham resultados negativos;
-
-— dose real (mg/kg de peso corporal/dia), calculada a partir da concentração do produto químico em estudo nos alimentos ou na água de beber (ppm) e do consumo, se aplicável;
-
-— elementos relativos à qualidade dos alimentos e da água;
-
-— descrição detalhada da exposição e do programa de colheita de amostras e justificação das escolhas feitas;
-
-— método de eutanásia;
-
-— eventual método de analgesia;
-
-— procedimentos para o isolamento de tecidos;
-
-— identidade do agente de fixação da metáfase e respetiva concentração e duração do tratamento;
-
-— métodos de preparação das lâminas;
-
-— critérios de contabilização das aberrações;
-
-— número de células analisadas por animal;
-
-— critérios definidos para que o estudo seja considerado positivo, negativo ou inconclusivo.
-
-— estado dos animais antes e durante o período de ensaio, incluindo sinais de toxicidade;
-
-— peso corporal e dos órgãos no momento da eutanásia (se forem utilizados múltiplos tratamentos, peso corporal durante o período de tratamento);
-
-— sinais de toxicidade;
-
-— índice mitótico;
-
-— proporção de células espermatogónias em mitose em relação às células em metáfase meiótica I ou II ou outras provas da exposição ao tecido-alvo;
-
-— tipo e número de aberrações, discriminados por animal;
-
-— número total de aberrações em cada grupo, com as respetivas médias e desvios-padrão;
-
-— número de células aberrantes em cada grupo, com as respetivas médias e desvios-padrão;
-
-— relação dose-resposta, se possível;
-
-— métodos estatísticos utilizados e análises estatísticas efetuadas;
-
-— dados relativos ao controlo negativo realizado em paralelo com o ensaio;
-
-— dados históricos de controlo negativo, com indicação de intervalos, médias, desvios-padrão e intervalos de confiança de 95 % (se disponíveis), ou dados históricos de controlo negativo publicados, utilizados para efeitos de aceitação dos resultados do ensaio;
-
-— dados sobre o controlo positivo simultâneo;
-
-— alterações da ploidia, quando observadas, incluindo as frequências de poliploidia e/ou de células endorreduplicadas;
+73. Pode inserir-se outras secções para incluir informações bibliográficas, quadros, figuras, apêndices, etc. complementares.

@@ -1,23 +1,31 @@
 #### Apêndice 4
 
-O objetivo de proceder a uma cultura com base no procedimento a seguir descrito consiste em proporcionar culturas de algas para ensaios de toxicidade.
+1. Um produto químico (ou uma água residual) pode não ser degradado ou removido no ensaio de simulação, podendo mesmo apresentar um efeito inibidor nos microrganismos presentes nas lamas. Alguns produtos químicos são biodegradados a baixas concentrações, mas são inibidores a concentrações mais elevadas (hormese). Os efeitos inibidores podem ser detetados numa fase precoce ou podem ser determinados por recurso a um ensaio de toxicidade, utilizando um inóculo semelhante ou idêntico ao utilizado no ensaio de simulação (1). Estes métodos consistem na inibição do consumo de oxigénio (capítulo C.11 do presente anexo (2) e norma ISO 8192, n.º 3) ou na inibição do crescimento dos organismos das lamas (ISO 15522, n.º 4).
 
-Devem utilizar-se métodos que permitam garantir que as culturas de algas não são infetadas por bactérias. Mesmo que se pretendam utilizar culturas puras, devem preparar-se e conservar-se culturas de cada uma das diferentes espécies de algas.
+2. No ensaio de simulação, observa-se inibição se a diferença de teores de COD ou CQO entre os efluentes do recipiente de ensaio e do recipiente de controlo for superior ao COD correspondente ao produto químico em estudo. Por outras palavras, a percentagem de remoção de COD (ou de CBO, CQO, e/ou NH^+^ 4) do meio orgânico tratado baixará devido à presença do produto químico em estudo. Caso tal suceda, o ensaio deve ser repetido, reduzindo-se a concentração do produto químico em estudo até ser atingido um nível em que não ocorra inibição e, eventualmente, até o produto ser biodegradado. Se o produto químico, ou as águas residuais, em estudo revelarem efeitos negativos no processo a todas as concentrações testadas, isso indica que o processamento biológico do produto é difícil, ou mesmo impossível; poderá, contudo, ser interessante repetir o ensaio com lamas ativadas de origem diferente e/ou submetendo as lamas a uma aclimatação mais gradual.
 
-Todas as operações devem ser realizadas em condições de esterilidade, de modo a evitar a contaminação por bactérias ou por outras algas.
+3. Reciprocamente, se o produto químico em estudo for bioeliminado no primeiro ensaio de simulação, a sua concentração deve ser aumentada, caso se pretenda conhecer os seus possíveis efeitos de inibição.
 
-No ponto «Método de Ensaio», ver: «Equipamento».
+4. Nas tentativas para determinar os graus de inibição, importa recordar que as populações colonizadoras das lamas ativadas podem variar, pelo que, com o tempo, os microrganismos podem exibir tolerância a uma substância inibidora.
 
-Todos os sais nutrientes do meio são preparados como soluções de reserva concentradas e armazenados ao abrigo da luz e ao frio. As soluções são esterilizadas por filtração ou em autoclave.
+5. Cálculo do grau de inibição:
 
-O meio é preparado misturando a quantidade correta de solução de reserva com água destilada esterilizada, tomando o cuidado de evitar infeções. No caso dos meios sólidos, é acrescentado ágar-ágar à concentração de 0,8 %.
+| I | = | concentração de CBO, DOC, COD, etc. no afluente, nos recipientes de ensaio ou de controlo (mg/l) |
+| --- | --- | --- |
 
-As culturas de reserva são culturas de algas com pequeno volume que são regularmente transferidas para meio fresco, de modo a que possam ser utilizadas como inóculo para os ensaios. Se as culturas não forem regularmente utilizadas, são conservadas em tubos de ágar-ágar inclinados. São transferidas para um meio fresco pelo menos de dois em dois meses.
+| E | = | mesmas concentrações no efluente (mg/l). |
+| --- | --- | --- |
 
-As culturas de reserva são feitas em frascos cónicos (com um volume de cerca de 100 ml), com o meio apropriado. Quando as algas são incubadas à temperatura de 20 °C com iluminação contínua, é necessário fazer uma transferência semanal.
+| Rc | = | percentagem de remoção nos recipientes de controlo |
+| --- | --- | --- |
 
-Durante a transferência, uma determinada quantidade da cultura «antiga» é transferida com uma pipeta esterilizada para um frasco com meio fresco, de modo a obter, para as espécies de crescimento rápido, uma concentração inicial cerca de 100 vezes inferior à que existia na cultura original.
+| Rt | = | percentagem de remoção nos recipientes de ensaio |
+| --- | --- | --- |
 
-A taxa de crescimento de uma espécie pode ser determinada a partir da sua curva de crescimento. A partir do momento em que esta seja conhecida, é possível estimar a densidade a que a cultura deve ser transferida para o meio fresco. A transferência deve ser feita antes de a cultura atingir a fase de morte celular.
+(1) Reynolds L *et al.* (1987): Evaluation of the toxicity of substances to be assessed for biodegradability. *Chemosphere* 16: 2259.
 
-O objetivo da pré-cultura é obter uma quantidade de algas adequada para a inoculação das culturas de ensaio. A pré-cultura é incubada em condições de ensaio e utilizada enquanto se encontra na fase exponencial, normalmente após um período de incubação de 2 a 4 dias. Quando as culturas de algas apresentam células deformadas ou anormais, devem ser descartadas.
+(2) Captítulo C.11 deste anexo: "Biodegradação — Lamas Ativadas: Ensaios de Inibição da Respiração".
+
+(3) ISO 8192 (2007) Water quality — Test for inhibition of oxygen consumption by activated sludge for carbonaceous and ammonium oxidation.
+
+(4) ISO 15522 (1999) Water Quality — Determination of the inhibitory effect of water constituents on activated sludge microorganisms.

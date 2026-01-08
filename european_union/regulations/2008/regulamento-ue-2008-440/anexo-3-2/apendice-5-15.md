@@ -63,7 +63,7 @@ TAE 50X 8 ml
 
 2. Aquecer a mistura de agarose no microondas até estar completamente dissolvida (evitar que ferva até transbordar). Deixar arrefecer ligeiramente.
 
-3. Adicionar 1,0 μl de brometo de etídio (10 mg/ml). Agitar o frasco. Note-se que o brometo de etídio é mutagénico, pelo que, para minimizar os riscos para a saúde dos trabalhadores, devem ser utilizados produtos químicos alternativos, na medida do possível do ponto de vista técnico ([^114^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0297)).
+3. Adicionar 1,0 μl de brometo de etídio (10 mg/ml). Agitar o frasco. Note-se que o brometo de etídio é mutagénico, pelo que, para minimizar os riscos para a saúde dos trabalhadores, devem ser utilizados produtos químicos alternativos, na medida do possível do ponto de vista técnico ([^109^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0260)).
 
 4. Verter o gel para um molde, com um pente. Deixar arrefecer completamente.
 

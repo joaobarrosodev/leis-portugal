@@ -1,25 +1,19 @@
 #### Apêndice 1
 
-**Aneuploidia**: desvio do número diploide (ou haploide) normal de cromossomas, cifrando-se a diferença em um ou mais cromossomas mas não em múltiplos de séries completas de cromossomas (*cf.* poliploidia).
+**Centrómero**: Região ou regiões de um cromossoma às quais se ligam as fibras fusiformes durante a divisão celular, permitindo o movimento organizado dos cromossomas-filhos para os polos das células-filhas.
 
-**Centrómero**: região ou regiões de um cromossoma a que estão associadas fibras fusiformes durante a divisão celular, permitindo o movimento ordeiro dos cromossomas para os polos da célula.
+**Produto químico**: Substância ou mistura.
 
-**Produto químico**: substância ou mistura.
+**Eritroblasto**: Estádio inicial do desenvolvimento dos eritrócitos, imediatamente anterior à formação do eritrócito imaturo, durante o qual a célula ainda possui um núcleo.
 
-**Aberração cromatídica**: lesão estrutural de um cromossoma, expressa pela rutura de cromatídeos em isolado ou pela rutura de cromatídeos seguida da sua união.
+**Cinetócoro**: Estrutura proteica que se forma no centrómero das células eucarióticas, que liga o cromossoma a polímeros microtubulares do fuso mitótico durante a mitose e a meiose e que separa os cromatídeos do mesmo cromossoma durante a divisão celular.
 
-**Aberração cromossómica**: lesão estrutural de um cromossoma, expressa pela rutura de ambos os cromatídeos no mesmo local ou pela sua rutura seguida de união.
+**Micronúcleo**: Pequeno núcleo separado do núcleo principal da célula e que se adiciona a este, formado durante a telófase da mitose ou meiose por cromossomas inteiros ou fragmentos de cromossoma retardatários.
 
-**Endorreduplicação**: processo mediante o qual, após um período S de replicação do ADN, o núcleo não sofre mitose mas inicia um novo período S. O resultado são cromossomas com cromatídeos em número de 4, 8, 16, etc.
+**Eritrócito normocromático ou maturo**: Eritrócito totalmente maturo, que perdeu o ARN residual presente depois da enucleação e/ou outros marcadores celulares de vida curta que geralmente desaparecem a seguir à enucleação, depois da divisão final do eritroblasto.
 
-**Lacuna**: lesão acromática de extensão inferior à largura de um cromatídeo e com desalinhamento mínimo dos cromatídeos.
+**Eritrócito policromático ou imaturo**: Eritrócito recém-formado, num estádio intermédio de desenvolvimento, que é corado tanto pelo componente azul como pelo componente vermelho dos corantes sanguíneos clássicos, como o corante combinado de Wright-Giemsa, devido à presença de ARN residual na célula recém-formada. Estas células recém-formadas são praticamente idênticas aos reticulócitos, observáveis por meio de um corante vital que faz o ARN residual aglutinar-se num retículo. Atualmente, utilizam-se muitas vezes outros métodos para identificar eritrócitos recém-formados, como a coloração monocromática do ARN com corantes fluorescentes ou a marcação de marcadores superficiais de vida curta, como a CD71, com anticorpos fluorescentes. Os eritrócitos policromáticos, os reticulócitos e os eritrócitos com reação positiva à CD71 são todos eles eritrócitos imaturos, embora corresponda a cada um deles uma distribuição etária ligeiramente diferente.
 
-**Índice mitótico**: relação entre o número de células em mitose e o número total de células de uma população, que constitui uma medida do estado de proliferação dessa população celular.
+**Reticulócito**: Eritrócito recém-formado que é corado por um corante vital que faz o ARN residual aglutinar-se num retículo característico. A distribuição etária dos reticulócitos e dos eritrócitos policromáticos é semelhante.
 
-**Aberração numérica**: alteração do número de cromossomas, relativamente ao número de cromossomas característico dos animais utilizados (aneuploidia).
-
-**Poliploidia**: aberração cromossómica numérica que implica uma alteração no número de cromossomas no seu conjunto — por oposição a uma alteração numérica numa parte do conjunto dos cromossomas (*cf.* aneuploidia).
-
-**Aberração cromossomática estrutural**: alteração da estrutura dos cromossomas detetável por exame microscópico das células em metáfase, na forma de supressões e fragmentos e de alterações num cromatídeo ou entre cromatídeos.
-
-**Produto químico em estudo**: qualquer substância ou mistura à qual se aplique o presente método de ensaio.
+**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.

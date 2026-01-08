@@ -62,7 +62,7 @@
 
 | Composição | pH |
 | --- | --- |
-| **0,1 M citrato monopotássico e 0,1 N HCl a 18 ºC** [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0113) |  |
+| **0,1 M citrato monopotássico e 0,1 N HCl a 18 ºC** [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0076) |  |
 | 49,7 ml 0,1 N HC1 + 50 ml citrato dil. para 100 ml | 2,2 |
 | 43,4 ml 0,1 N HC1 + 50 ml citrato dil. para 100 ml | 2,4 |
 | 36,8 ml 0,1 N HC1 + 50 ml citrato dil. para 100 ml | 2,6 |
@@ -71,7 +71,7 @@
 | 17,2 ml 0,1 N HC1 + 50 ml citrato dil. para 100 ml | 3,2 |
 | 10,7 ml 0,1 N HC1 + 50 ml citrato dil. para 100 ml | 3,4 |
 | 4,2 ml 0,1 N HC1 + 50 ml citrato dil. para 100 ml | 3,6 |
-| **0,1 M citrato monopotássico e 0,1 N NaOH a 18 ºC** [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0113) |  |
+| **0,1 M citrato monopotássico e 0,1 N NaOH a 18 ºC** [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0076) |  |
 | 2,0 ml 0,1 N NaOH + 50 ml citrato dil. para 100 ml | 3,8 |
 | 9,0 ml 0,1 N NaOH + 50 ml citrato dil. para 100 ml | 4,0 |
 | 16,3 ml 0,1 N NaOH + 50 ml citrato dil. para 100 ml | 4,2 |

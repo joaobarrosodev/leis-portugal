@@ -16,9 +16,9 @@
 
 27. Utiliza-se o tempo (em minutos) decorrido entre a aplicação do produto químico em estudo na membrana e a penetração nesta para classificar o produto em causa em termos das subcategorias de corrosividade do sistema GHS da ONU (1) e, se for caso disso, do grupo de embalagens da ONU (16). Para cada método de ensaio proposto, são estabelecidos valores-limite para cada uma das três subcategorias. As decisões finais sobre tempos-limite devem ter em conta a necessidade de minimizar a subclassificação do perigo de corrosão (ou seja, os falsos negativos). No presente ensaio, devem utilizar-se os tempos-limite do Corrositex^®^, descritos no quadro 3, uma vez que este constitui o único método de ensaio atualmente abrangido pela *Test Guideline* em vigor (7).
 
-| Tempo médio de penetração (min) | Previsão do GHS da ONU [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0063) |  |
+| Tempo médio de penetração (min) | Previsão do GHS da ONU [(^3^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0058) |  |
 | --- | --- | --- |
-| Produtos químicos em estudo da categoria [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0061) (determinados pelo ensaio de classificação do método) | Produtos químicos em estudo da categoria [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0062) (determinados pelo método de classificação do método) |  |
+| Produtos químicos em estudo da categoria [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0056) (determinados pelo ensaio de classificação do método) | Produtos químicos em estudo da categoria [(^2^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0057) (determinados pelo método de classificação do método) |  |
 | 0-3 min | 0-3 min | Subcategoria facultativa de corrosividade 1A |
 | > 3-60 min | > 3-30 min | Subcategoria facultativa de corrosividade 1B |
 | > 60-240 min | > 30-60 min | Subcategoria facultativa de corrosividade 1C |

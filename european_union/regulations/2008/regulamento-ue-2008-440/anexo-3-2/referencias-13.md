@@ -1,37 +1,23 @@
 #### REFERÊNCIAS
 
-(1) Organização Internacional de Normalização (1993). ISO 8692 Water quality — Algal growth inhibition test.
+(1) Brown, D., Hitz, H. R. & Schäfer, L. (1981). The assessment of the possible inhibitory effect of dyestuffs on aerobic waste-water bacteria, Experience with a screening test. *Chemosphere* 10 (3): 245-261.
 
-(2) Organização Internacional de Normalização (1998). ISO/DIS 14442. Water quality — Guidelines for algal growth inhibition tests with poorly soluble materials, volatile compounds, metals and waster water.
+(2) King, E. F. & Painter H. A. (1986). Inhibition of respiration of activated sludge; variability and reproducibility of results. *Toxicity Assessment* 1(1): 27-39.
 
-(3) OCDE (2000). Guidance Document on Aquatic Toxicity Testing of Difficult Substances and mixtures. Environmental Health and Safety Publications. Series on Testing and Assessment, no. 23. Organisation for Economic Co-operation and Development, Paris.
+(3) OCDE (1984), Activated sludge, Respiration inhibition test, Test Guideline No. 209, Guidelines for the testing of chemicals, OECD, Paris.
 
-(4) Organização Internacional de Normalização (1998). ISO 5667-16 Water quality — Sampling — Part 16: Guidance on Biotesting of Samples.
+(4) ISO (2007). ISO 8192 Water Quality — Test for inhibition of oxygen consumption by activated sludge for carbonaceous and ammonium oxidation, International Organization for Standardization.
 
-(5) Mayer, P., Cuhel, R. & Nyholm, N. (1997). A simple in vitro fluorescence method for biomass measurements in algal growth inhibition tests. *Water Research* 31: 2525-2531.
+(5) Bealing, D. J. (2003). Document ISO/TC147/WGI/N.183, International Organization for Standardization.
 
-(6) Slovacey, R.E. & Hanna, P.J. (1997). In vivo fluorescence determinations of phytoplancton chlorophyll, Limnology & Oceanography 22: 919-925
+(6) Painter, H. A, Jones, K. (1963). The use of the wide-bore dropping-mercury electrode for the determination of the rates of oxygen uptake and oxidation of ammonia by micro-orgranisms. *Journal of Applied Bacteriology* 26 (3): 471-483.
 
-(7) Simpson, S.L., Roland, M.G.E., Stauber, J.L. & Batley, G.E. (2003). Effect of declining toxicant concentrations on algal bioassay endpoints. *Environ. Toxicol. Chem.* 22: 2073-2079.
+(7) Painter, H. A. (1986). Testing the toxicity of chemicals by the inhibition of respiration of activated sludge. *Toxicity Assessment* 1:515-524.
 
-(8) Christensen, E.R., Nyholm, N. (1984). Ecotoxicological Assays with Algae: Weibull Dose-Response Curves. *Env. Sci. Technol*. 19: 713-718.
+(8) Robra, B. (1976). Wasser/Abwasser 117, 80.
 
-(9) Nyholm, N. Sørensen, P.S., Kusk, K.O. & Christensen, E.R. (1992). Statistical treatment of data from microbial toxicity tests. *Environ. Toxicol. Chem*. 11: 157-167.
+(9) Fiebig, S. & Noack, U. (2004). The use of copper(II)sulphate pentahydrate as reference substance in the activated sludge respiration inhibition test — acc. to the OECD guideline 209. *Fresenius Environmental Bulletin* 13 No. 12b: 1556-1557.
 
-(10) Bruce, R.D.,and Versteeg, D.J. (1992). A statistical procedure for modelling continuous toxicity data. *Environ. Toxicol. Chem*. 11: 1485-1494.
+(10) ISO (1995). ISO 10634 Water Quality — Guidance for the preparation and treatment of poorly water-soluble organic compounds for the subsequent evaluation of their biodegradability in aqueous medium, International Organization for Standardization.
 
-(11) OCDE (2006). Current Approaches in the Statistical Analysis of Ecotoxicity Data: A guidance to application. Organisation for Economic Co-operation and Development, Paris.
-
-(12) Dunnett, C.W. (1955). A multiple comparisons procedure for comparing several treatments with a control. *J. Amer. Statist. Assoc*. 50: 1096-1121
-
-(13) Norberg-King T.J. (1988). An interpolation estimate for chronic toxicity: The ICp approach. National Effluent Toxicity Assessment Center Technical Report 05-88. US EPA, Duluth, MN.
-
-(14) Dunnett, C.W. (1964). New tables for multiple comparisons with a control. Biometrics 20: 482-491.
-
-(15) Williams, D.A. (1971). A test for differences between treatment means when several dose levels are compared with a zero dose control. Biometrics 27: 103-117.
-
-(16) Williams, D.A. (1972). The comparison of several dose levels with a zero dose control. Biometrics 28: 519-531.
-
-(17) Draper, N.R. & Smith, H. (1981). Applied Regression Analysis, second edition. Wiley, New York.
-
-(18) Brain, P. & Cousens, R. (1989). An equation to describe dose-responses where there is stimulation of growth at low doses. *Weed Research*, 29, 93-96.
+(11) OCDE (2006). Current approaches in the statistical analysis of ecotoxicity data: a guidance to application, Series on testing and assessment No. 54, ENV/JM/MONO(2006)18, OECD, Paris.

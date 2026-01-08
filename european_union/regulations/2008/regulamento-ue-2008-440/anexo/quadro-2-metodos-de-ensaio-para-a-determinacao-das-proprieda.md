@@ -9,29 +9,33 @@
 | OECD Test Guideline 439: *In Vitro* Skin Irritation: Reconstructed Human Epidermis Test Method (2021) | (B.46) |  |
 | *In vivo:* |  |  |
 | OECD Test Guideline 404: Acute Dermal Irritation/Corrosion (2015) | B.4 |  |
-| [▼M10](http://publications.europa.eu/resource/celex/32024R2492) |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
 | Lesões oculares graves/irritação ocular | *In vitro:* |  |
 | OECD Test Guideline 437: Bovine Corneal Opacity and Permeability Test Method for Identifying i) Chemicals Inducing Serious Eye Damage and ii) Chemicals Not Requiring Classification for Eye Irritation or Serious Eye Damage (2023) | (B.47) |  |
 | OECD Test Guideline 438: Isolated Chicken Eye Test Method for Identifying i) Chemicals Inducing Serious Eye Damage and ii) Chemicals Not Requiring Classification for Eye Irritation or Serious Eye Damage (2023) | (B.48) |  |
-| OECD Test Guideline 460: Fluorescein Leakage Test Method for Identifying Ocular Corrosives and Severe Irritants (2023) | (B.61) |  |
+| OECD Test Guideline 460: Fluorescein Leakage Test Method or Identifying Ocular Corrosives and Severe Irritants (2023) | (B.61) |  |
 | OECD Test Guideline 491: Short Time Exposure *In Vitro* Test Method for Identifying i) Chemicals Inducing Serious Eye Damage and ii) Chemicals Not Requiring Classification for Eye Irritation or Serious Eye Damage (2023) | (B.68) |  |
-| OECD Test Guideline 492: Reconstructed Human Cornea-Like Epithelium (RhCE) Test Method for Identifying Chemicals Not Requiring Classification and Labelling for Eye Irritation or Serious Eye Damage (2023) | (B.69) |  |
-| OECD Test Guideline 492B: Reconstructed Human Cornea-like Epithelium (RHCE) Test Method for Eye Hazard Identification (2022) |  |  |
+| OECD Test Guideline 492: Reconstructed human Cornea-like Epithelium (RhCE) test method for identifying chemicals not requiring classification and labelling for eye irritation or serious eye damage (2024) | (B.69) |  |
+| OECD Test Guideline 492B: Reconstructed Human Cornea-like Epithelium (RHCE) Test Method for Eye Hazard Identification (2024) |  |  |
 | OECD Test Guideline 494: Vitrigel-Eye Irritancy Test Method for Identifying Chemicals Not Requiring Classification and Labelling for Eye Irritation or Serious Eye Damage (2021) |  |  |
-| OECD Test Guideline 496: *In Vitro* Macromolecular Test Method for Identifying Chemicals Inducing Serious Eye Damage and Chemicals Not Requiring Classification for Eye Irritation or Serious Eye Damage (2023) |  |  |
-| OECD Test Guideline 467: Defined Approaches for Serious Eye Damage and Eye Irritation (2022) |  |  |
+| OECD Test Guideline 496: *In vitro* Macromolecular Test Method for Identifying Chemicals Inducing Serious Eye Damage and Chemicals Not Requiring Classification for Eye Irritation or Serious Eye Damage (2024) |  |  |
+| OECD Test Guideline 467: Defined Approaches for Serious Eye Damage and Eye Irritation (2024) |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R2492) |  |  |
 | *In vivo:* |  |  |
 | OECD Test Guideline 405: Acute Eye Irritation/Corrosion (2023) | (B.5) |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
+| Sensibilização cutânea | *In vitro:* |  |
+| OECD Test Guideline 442C: *In Chemico* Skin Sensitisation: Assays addressing the Adverse Outcome Pathway key event on covalent binding to proteins (2024) | (B.59) |  |
+| OECD Test Guideline 442D: *In Vitro* Skin Sensitisation: Assays addressing the Adverse Outcome Pathway Key Event on Keratinocyte activation (2024) | (B.60) |  |
+| OECD Test Guideline 442E: *In Vitro* Skin Sensitisation: *In Vitro* Skin Sensitisation assays addressing the Key Event on activation of dendritic cells on the Adverse Outcome Pathway for Skin Sensitisation (2024) | (B.71) |  |
+| OECD Test Guideline 497: Defined Approaches on Skin Sensitisation (2023) |  |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32023R0464) |  |  |
-| Sensibilização cutânea | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) *In vitro*:**◄** |  |
-| [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 442C: In Chemico Skin Sensitisation Assays addressing the Adverse Outcome Pathway key event on covalent binding to proteins (2023)**◄** | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) (B.59)**◄** |  |
-| [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 442D: In Vitro Skin Sensitisation Assays Addressing the AOP Key Event on Keratinocyte Activation (2022)**◄** | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) (B.60)**◄** |  |
-| [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 442E: *In Vitro* Skin Sensitisation: *In Vitro* Skin Sensitisation Assays Addressing the Key Event on Activation of Dendritic Cells on the Adverse Outcome Pathway for Skin Sensitisation (2023)**◄** | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) (B.71)**◄** |  |
-| [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 497: Defined Approaches on Skin Sensitisation (2023)**◄** |  |  |
 | *In vivo:* |  |  |
 | OECD Test Guideline 429: Skin Sensitisation - Local Lymph Node Assay (2010) | B.42 |  |
 | OECD Test Guideline 442A: Skin Sensitisation - Local Lymph Node Assay: DA (2010) | B.50 |  |
-| OECD Test Guideline 442B: Skin Sensitisation - Local Lymph Node Assay: BrdU-ELISA or –FCM (2018) | (B.51) |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
+| OECD Test Guideline 442B: Skin Sensitisation — Local Lymph Node Assay: BrdU-ELISA or –FCM (2024) | (B.51) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32023R0464) |  |  |
 | OECD Test Guideline 406: Skin Sensitisation Guinea Pig Maximisation Test and Buehler Test (2022) | (B.6) |  |
 | Mutagenicidade | *In vitro:* |  |
 | OECD Test Guideline 471: Bacterial Reverse Mutation Test (2020) | (B.13/14) |  |
@@ -53,7 +57,9 @@
 | Por via cutânea: |  |  |
 | OECD Test Guideline 402: Acute Dermal Toxicity - Fixed Dose Procedure (2017) | (B.3) |  |
 | Por inalação: |  |  |
-| OECD Test Guideline 403: Acute Inhalation Toxicity (2009) | B.2 |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
+| OECD Test Guideline 403: Acute Inhalation Toxicity (2024) | (B.2) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32023R0464) |  |  |
 | OECD Test Guideline 436: Acute Inhalation Toxicity - Acute Toxic Class Method (2009) | B.52 |  |
 | OECD Test Guideline 433: Acute Inhalation Toxicity: Fixed Concentration Procedure (2018) |  |  |
 | Toxicidade por dose repetida | OECD Test Guideline 407: Repeated Dose 28-Day Oral Toxicity Study in Rodents (2008) | B.7 |
@@ -84,7 +90,9 @@
 | OECD Test Guideline 455: Performance-Based Test Guideline for Stably Transfected Transactivation *In Vitro* Assays to Detect Estrogen Receptor Agonists and Antagonistsals (2021) | (B.66) |  |
 | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 456: H295R Steroidogenesis Assay (2023)**◄** | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) (B.57)**◄** |  |
 | [**►M10**](http://publications.europa.eu/resource/celex/32024R2492) OECD Test Guideline 458: Stably Transfected Human Androgen Receptor Transcriptional Activation Assay for Detection of Androgenic Agonist and Antagonist Activity of Chemicals (2023)**◄** |  |  |
-| OECD Test Guideline 493: Performance-Based Test Guideline for Human Recombinant Estrogen Receptor (hrER) *In Vitro* Assays to Detect Chemicals with ER Binding Affinity (2015) | B.70 |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
+| OECD Test Guideline 493: Performance-Based Test Guideline for Human Recombinant Estrogen Receptor (hrER) *In Vitro* Assays to Detect Chemicals with ER Binding Affinity (2024) | (B.70.) |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32023R0464) |  |  |
 | *In vivo:* |  |  |
 | OECD Test Guideline 440: Uterotrophic Bioassay in Rodents, A Short-term Screening Test for Oestrogenic Properties (2007) | B.54 |  |
 | OECD Test Guideline 441: Hershberger Bioassay in Rats, A Short-term Screening Assay for (Anti)Androgenic Properties (2009) | B.55 |  |

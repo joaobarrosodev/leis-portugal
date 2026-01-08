@@ -1,7 +1,11 @@
-#### Apêndice 4A
+#### Apêndice 4a
 
-**Placa de desova**: Tabuleiro de instrumentos totalmente em vidro, por exemplo com 22 cm de comprimento, 15 cm de largura e 5,5 cm de profundidade, coberto com uma grelha amovível de arame de aço inoxidável (malha de 2 mm de largura). A base desta grelha de cobertura está a um nível inferior ao rebordo do tabuleiro.
+3 ♂ + 3 ♀, or 6 animals of the more susceptible sex are used per step
 
-Fixa-se um substrato de desova à grelha, de modo a formar uma estrutura na qual os peixes possam penetrar. São adequadas, por exemplo, plantas de aquário artificiais de plástico verde (nota: deve avaliar-se a possibilidade de adsorção do produto químico em estudo ao plástico). Mergulham-se os elementos de plástico num volume de água tépida suficiente, durante tempo suficiente para que deles não passem produtos químicos para a água utilizada nos ensaios. Caso sejam utilizados objetos de vidro, esses objetos não devem poder ferir os peixes nem tolhê-los quando os peixes executarem movimentos vigorosos.
+0-6: Number of moribund or dead animals/tested concentraion
 
-A distância entre a placa e as paredes do tabuleiro de vidro não deve ser inferior a 3 cm, para que a desova não possa ocorrer fora daquela. Os ovos postos sobre a placa atravessam a grelha e podem ser colhidos 45 a 60 minutos após o início da iluminação. Os ovos são transparentes e não-aderentes, podendo ser contados com facilidade utilizando luz lateral. Quando cada cuba alberga cinco fêmeas, pode considerar-se baixo um número diário de ovos até 20, médio entre 20 e 100 e alto superior a 100. O mais tarde possível à noite ou de manhã muito cedo, retira-se a placa de desova, colhem-se os ovos e recoloca-se a placa na cuba de ensaio. A recolocação da placa na cuba não deve tardar mais de uma hora; caso contrário, o ressurgimento do substrato de desova pode induzir acasalamentos e desova fora de tempo. Se for necessário recolocar a placa de desova mais tarde do que uma hora passada, deve a mesma ser recolocada pelo menos nove horas após o início da iluminação. A essa hora tardia do dia já não haverá indução de desova.
+GHS: Globally Harmonized Classification System
+
+∞: unclassified
+
+Testing at 12.5 mg/L4h: see Guidance Document 39 (8)

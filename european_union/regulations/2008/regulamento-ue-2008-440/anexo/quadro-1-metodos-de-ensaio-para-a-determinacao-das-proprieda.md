@@ -29,10 +29,16 @@
 | OECD Test Guideline 124: Determination of the Volume Specific Surface Area of Manufactured Nanomaterials (2022) |  |  |
 | OECD Test Guideline 125: Particle Size and Particle Size Distribution of Nanomaterials (2023) |  |  |
 | ISO/TR 14187:2020 — Surface chemical analysis —Characterization of nanostructured materials |  |  |
-| Pulverulência (para nanoformas de uma substância) | EN 17199-1:2019 — Workplace exposure — Measurement of dustiness of bulk materials that contain or release respirable NOAA and other respirable particles |  |
-| EN 15051-1: Workplace exposure — Measurement of the dustiness of bulk materials — Part 1: Requirements and choice of test methods |  |  |
-| EN 15051-2: Workplace exposure — Measurement of the dustiness of bulk materials — Part 2: Rotating drum method |  |  |
-| EN 15051-3: Workplace exposure — Measurement of the dustiness of bulk materials — Part 3: Continuous drop method |  |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32025R2573) |  |  |
+| Pulverulência (para nanoformas de uma substância) | EN 17199-1:2019 Workplace exposure — Measurement of dustiness of bulk materials that contain or release respirable NOAA and other respirable particles — Part 1: Requirements and choice of test methods |  |
+| EN 17199-2:2019 Workplace exposure — Measurement of dustiness of bulk materials that contain or release respirable NOAA and other respirable particles — Part 2: Rotating drum method |  |  |
+| EN 17199-3:2019 Workplace exposure — Measurement of dustiness of bulk materials that contain or release respirable NOAA and other respirable particles — Part 3: Continuous drop method |  |  |
+| EN 17199-4:2019 Workplace exposure — Measurement of dustiness of bulk materials that contain or release respirable NOAA and other respirable particles — Part 4: Small rotating drum method |  |  |
+| EN 17199-5:2019 Workplace exposure — Measurement of dustiness of bulk materials that contain or release respirable NOAA and other respirable particles — Part 5: Vortex shaker method |  |  |
+| EN 15051-1:2013 Workplace exposure - Measurement of the dustiness of bulk materials - Part 1: Requirements and choice of test methods |  |  |
+| EN 15051-2:2016 Workplace exposure - Measurement of the dustiness of bulk materials - Part 2: Rotating drum method |  |  |
+| EN 15051-3:2013 Workplace exposure - Measurement of the dustiness of bulk materials - Part 3: Continuous drop method |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R2492) |  |  |
 | Tensão superficial | OECD Test Guideline 115: Surface Tension of Aqueous Solutions (1995) | A.5 |
 | Constante de dissociação | OECD Test Guideline 112: Dissociation Constants in Water. (1981) | A.25 |
 | Hidrofobicidade | OECD Test Guideline 126: Determination of the Hydrophobicity Index of Nanomaterials Through an Affinity Measurement (2023), https://doi.org/10.1787/ae9c0fd1-en. |  |

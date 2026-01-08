@@ -124,7 +124,7 @@ Tipo de respirómetro utilizado:
 | % de degradação |  | 1 |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |  |
 | 3 |  |  |  |  |  |  |  |
-| média [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0107) |  |  |  |  |  |  |  |
+| média [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0070) |  |  |  |  |  |  |  |
 | (^*1^) Não retomar o valor médio, se existirem diferenças consideráveis entre os duplicados. |  |  |  |  |  |  |  |
 
 *NB*: Podem ser utilizados esquemas idênticos para a substância química de referência.

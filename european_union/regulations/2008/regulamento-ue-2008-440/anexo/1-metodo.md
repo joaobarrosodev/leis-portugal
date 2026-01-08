@@ -64,7 +64,7 @@ A aplicabilidade e a precisão dos diversos métodos utilizados para a determina
 
 A. **Métodos capilares**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0001) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0001) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Dispositivos com banho líquido | Sim | Só para algumas | 273 a 573 K | ± 0,3 K | JIS K 0064 |
 | Dispositivos com bloco metálico | Sim | Só para algumas | 293 a > 573 K | ± 0,5 K | ISO 1218 (E) |
@@ -73,7 +73,7 @@ A. **Métodos capilares**
 
 B. **Métodos das fases quentes e de congelação**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0002) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0002) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Barra quente de Kofler | Sim | Não | 283 a > 573 K | ± 1,0 K | ANSI/ASTM D 3451-76 |
 | Microscópio de fusão | Sim | Só para algumas | 273 a > 573 K | ± 0,5 K | DIN 53736 |
@@ -83,7 +83,7 @@ B. **Métodos das fases quentes e de congelação**
 
 C. **Análise térmica**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0003) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0003) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Análise térmica diferencial | Sim | Sim | 173 a 1 273 K | até 600 K ± 0,5 K até 1 273 K ± 2,0 K | ASTM E 537-76 |
 | Calorimetria de exploração diferencial | Sim | Sim | 173 a 1 273 K | até 600 K ± 0,5 K até 1 273 K ± 2,0 K | ASTM E 537-76 |
@@ -91,7 +91,7 @@ C. **Análise térmica**
 
 D. **Ponto de fluidez**
 
-| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0004) | Norma existente |
+| Método de medição | Substâncias que podem ser pulverizadas | Substâncias dificilmente pulverizadas | Intervalo de temperaturas | Precisão estimada [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0004) | Norma existente |
 | --- | --- | --- | --- | --- | --- |
 | Ponto de fluidez | Para derivados oleosos do petróleo e para substâncias oleosas | Para derivados oleosos do petróleo e para substâncias oleosas | 223 a 323 K | ± 3,0 K | ASTM D 97-66 |
 | (^1^) Dependente do tipo de instrumento e do grau de pureza da substância. |  |  |  |  |  |
@@ -100,9 +100,55 @@ Os procedimentos de quase todos os métodos de ensaio encontram-se descritos em 
 
 Quando submetidas a uma lenta subida de temperatura, as substâncias finamente pulverizadas apresentam normalmente as fases de fusão representadas na figura 1.
 
+Fase A
+
+Fase B
+
+Fase C
+
+Fase D
+
+Fase E
+
+Fase A
+
+(início da fusão): gotículas finas aderem uniformemente à parede interior do tubo capilar.
+
+Fase B
+
+aparece um espaço livre entre a amostra e a parede interior devido à contracção da substância fundida.
+
+Fase C
+
+a amostra contraída inicia a queda sobre o fundo e liquefaz-se.
+
+Fase D
+
+forma-se um menisco completo à superfície mas uma quantidade apreciável da amostra permanece sólida.
+
+Fase E
+
+(fase final da fusão): não existem quaisquer partículas sólidas.
+
 Durante a determinação da temperatura de fusão procede-se ao registo das temperaturas da fase inicial da fusão e da fase final.
 
 A figura 2 representa um tipo de aparelho normalizado para a determinação da temperatura de fusão, feito de vidro (JIS K 0064); todas as especificações são dadas em milímetros.
+
+A: recipiente de medição
+
+B: rolha
+
+C: ventilador
+
+D: termómetro
+
+E: termómetro auxiliar
+
+F: banho líquido
+
+G: tubo capilar de vidro, de 80 a 100 mm de comprimento, 1,0 ± 0,2 mm de diâmetro interno, 0,2 a 0,3 mm de espessura da parede
+
+H: tubo lateral
 
 Deve escolher-se um líquido adequado. A escolha do líquido depende da temperatura de fusão que se pretende determinar; por exemplo, escolher-se-á parafina líquida para temperaturas de fusão não superiores a 473 K, óleo de silicone para temperaturas de fusão não superiores a 573 K.
 
@@ -151,6 +197,20 @@ em que:
 — um tubo capilar, em vidro resistente ao calor e fechado numa extremidade (ver 1.6.1.1).
 
 Ver as normas referidas em 1.6.1.1. Também se podem utilizar dispositivos de medição termoeléctrica, de precisão equivalente.
+
+Tampa metálica
+
+Lâmpada
+
+Bloco de aquecimento metálico
+
+Termómetro
+
+Tubo capilar
+
+Óculo
+
+Resistência eléctrica
 
 *Aparelho e procedimento:*
 

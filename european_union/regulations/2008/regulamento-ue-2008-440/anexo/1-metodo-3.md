@@ -58,6 +58,12 @@ Normalmente o anel é feito de um fio de platina/irídio com a espessura aproxim
 
 (Todas as dimensões estão expressas em milímetros)
 
+Suporte triangular de montagem
+
+Haste
+
+Anel
+
 O recipiente de medição que contém a solução a testar deverá ser um recipiente de vidro termostatizado. Deve ser concebido de tal modo que durante a medição a temperatura da solução líquida que se pretende testar e a fase gasosa sobre a sua superfície permaneçam constantes e impedindo que haja evaporação da amostra. São aceitáveis recipientes cilíndricos de vidro que possuam um diâmetro interno não inferior a 45 mm.
 
 Os recipientes de vidro devem ser cuidadosamente limpos. Se necessário, deverão ser lavados com ácido cromossulfúrico quente e depois lavados com ácido fosfórico xaroposo (83 a 98 % em peso de H3PO4), lavados muito bem com água da torneira e lavados finalmente com água bidestilada até se obter uma reacção neutra, efectuando-se depois a secagem ou a lavagem com um pouco do líquido da amostra que se pretende medir.

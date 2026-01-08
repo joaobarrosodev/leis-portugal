@@ -1,26 +1,51 @@
 #### Apêndice 2
 
-| 1. Espécies recomendadas | Vairão-de-cabeça-grande (*Pimephales promelas*) | Peixe-do-arroz-japonês (*Oryzias latipes*) | Peixe-zebra (*Danio rerio*) |
-| --- | --- | --- | --- |
-| 2. Tipo de ensaio | Fluxo contínuo | Fluxo contínuo | Fluxo contínuo |
-| 3. Temperatura da água | 25 ± 2 °C | 25 ± 2 C | 26 ± 2 °C |
-| 4. Iluminação | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) | Lâmpadas fluorescentes (espetro largo) |
-| 5. Intensidade luminosa | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) | 10-20 μE/m^2^/s, 540-1 000 lux ou 50-100 ft-c (níveis ambientes no laboratório) |
-| 6. Fotoperíodo (as transições alvorada e crepúsculo não são consideradas necessárias e são facultativas) | 16 horas de luz, seguidas de 8 horas de escuridão | 12-16 horas de luz, seguidas de 12-8 horas de escuridão | 12-16 horas de luz, seguidas de 12-8 horas de escuridão |
-| 7. Taxa de carga | < 5 g por litro | < 5 g por litro | < 5 g por litro |
-| 8. Volume de cada cuba | 10 l (mínimo) | 2 l (mínimo) | 5 l (mínimo) |
-| 9. Volume de solução em cada cuba | 8 l (mínimo) | 1,5 l (mínimo) | 4 l (mínimo) |
-| 10. Substituição total do volume de solução em cada cuba | Mínimo: 6 diárias | Mínimo: 5 diárias | Mínimo: 5 diárias |
-| 11. Idade dos organismos utilizados no ensaio | Ver o ponto 21. | Ver o ponto 21. | Ver o ponto 21. |
-| 12. Peso húmido aproximado de um peixe adulto (g) | Fêmeas: 1,5 ± 20 % Machos: 2,5 ± 20 % | Fêmeas: 0,35 ± 20 % Machos: 0,35 ± 20 % | Fêmeas: 0,65 ± 20 % Machos: 0,4 ± 20 % |
-| 13. Número de peixes por cuba | 6 (2 machos e 4 fêmeas) | 6 (3 machos e 3 fêmeas) | 10 (5 machos e 5 fêmeas) |
-| 14. Número de concentrações de exposição | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) | 3 (mais as cubas de controlo adequadas) |
-| 15. Número de cubas por concentração de exposição | Mínimo 4 | Mínimo 4 | Mínimo 2 |
-| 16. Número de peixes por concentração ensaiada | 16 fêmeas adultas e 8 machos adultos (4 fêmeas e 2 machos em cada cuba replicada) | 12 fêmeas adultas e 12 machos adultos (3 fêmeas e 3 machos em cada cuba replicada) | 10 fêmeas adultas e 10 machos adultos (5 fêmeas e 5 machos em cada cuba replicada) |
-| 17. Alimentação | Artémias adultas ou náuplios de artémias, vivos ou congelados, duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois | Náuplios de artémias duas ou três vezes por dia (*ad libitum*), alimento para peixes disponível no comércio ou uma combinação dos dois |
-| 18. Arejamento | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar | Nenhum, salvo se a concentração de oxigénio dissolvido descer abaixo de 60 % do valor da saturação com ar |
-| 19. Água de diluição | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa | Água de superfície, de poço ou reconstituída, ou água da torneira desclorada, limpa |
-| 20. Período de pré-exposição | 7-14 dias (recomendado) | 7-14 dias (recomendado) | 7-14 dias (recomendado) |
-| 21. Duração da exposição ao produto químico | 21 dias | 21 dias | 21 dias |
-| 22. Parâmetros biológicos | — sobrevivência — comportamento — fecundidade — caracteres sexuais secundários — vitelogenina — histopatologia das gónadas (facultativo) | — sobrevivência — comportamento — fecundidade — caracteres sexuais secundários — vitelogenina — histopatologia das gónadas (facultativo) | — sobrevivência — comportamento — fecundidade — vitelogenina — histopatologia das gónadas (facultativo) |
-| 23. Aceitabilidade do ensaio | concentração de oxigénio dissolvido > 60 % do valor de saturação; temperatura média de 25 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ± 20 % relativamente à média dos valores medidos, para cada nível de exposição. | concentração de oxigénio dissolvido > 60 % do valor de saturação; temperatura média de 25 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ± 20 % relativamente à média dos valores medidos, para cada nível de exposição. | concentração de oxigénio dissolvido > 60 % do valor de saturação; temperatura média de 26 ± 2 °C; 90 % de peixes sobreviventes nas cubas de controlo; concentrações medidas no ensaio situadas num intervalo de ± 20 % relativamente à média dos valores medidos, para cada nível de exposição. |
+O principal parâmetro de um ensaio de bioacumulação é o fator de bioacumulação — FBA. Pode calcular-se o fator de bioacumulação dividindo a concentração da substância em estudo no organismo sujeito ao ensaio, Ca, pela concentração da substância em estudo nos sedimentos, Cs, em estado estacionário. Caso não se atinja um estado estacionário na fase de absorção, calcula-se o FBA da mesma maneira para o dia 28. Deve, porém, indicar-se se o FBA se baseia ou não em concentrações no estado estacionário.
+
+A via preferida para a obtenção do fator de bioacumulação cinético (FBAk), da constante de velocidade de absorção a partir dos sedimentos (ks) e da constante de velocidade de eliminação (ke) é o recurso a métodos informáticos de estimativa de parâmetros não-linear. A partir de uma série temporal de fatores de acumulação médios (valores médios de Ca correspondentes a cada data de colheita de amostras/valores médios de Cs correspondentes a cada data de colheita de amostras = FA) da fase de absorção, com base no peso húmido dos vermes e dos sedimentos e na equação de modelo
+
+AF(t) = FBA × (1 – e^ke × t^) [equação 1]
+
+em que AF(t) é a razão entre a concentração da substância em estudo nos vermes e a concentração da substância em estudo nos sedimentos no instante t da fase de absorção, os programas informáticos utilizados calculam valores de FBAk, ks e ke.
+
+Se, durante a fase de absorção, for atingido o estado estacionário (ou seja, se t = ∞), a equação 1 pode simplificar-se do seguinte modo:
+
+[equação 2]
+
+em que:
+
+| ks | = | constante de velocidade de absorção dos tecidos [expressa em g de sedimentos por kg de vermes por dia]; |
+| --- | --- | --- |
+
+| ke | = | constante de velocidade de eliminação [dia^-1^]. |
+| --- | --- | --- |
+
+Nestas condições, ks/ke × Cs é uma aproximação da concentração da substância em estudo nos tecidos dos vermes em estado estacionário (Ca,ee).
+
+Calcula-se o fator de acumulação biota-sedimentos (FABS) do seguinte modo:
+
+em que fco é a fração de carbono orgânico dos sedimentos e flip é a fração de lípidos dos vermes, ambos com base no peso seco ou no peso húmido.
+
+Dispondo de uma série temporal de valores de concentração, pode estabelecer-se um modelo da cinética de eliminação utilizando as equações de modelo a seguir indicadas e recorrendo a um método informático de estimativa de parâmetros não-linear.
+
+Salvo indicação em contrário, recomenda-se que o ponto de partida seja o valor médio do resíduo corporal medido no final da fase de absorção. Apenas deve utilizar-se o valor modelado/estimado a partir da fase de absorção se, por exemplo, o valor medido se desviar significativamente do resíduo corporal previsto no modelo. Ver igualmente no ponto 50 uma alternativa de exposição prévia dos vermes destinados à fase de eliminação. Nessa abordagem, considera-se que as amostras desses vermes pré-expostos colhidas no dia 0 da fase de eliminação fornecem valores realistas dos resíduos corporais, para servirem de ponto de partida da cinética de eliminação.
+
+Se o traçado gráfico dos dados em função do tempo indicar um decréscimo exponencial constante da concentração da substância em estudo nos animais, pode utilizar-se um modelo monocompartimental (equação 4) para descrever a eliminação ao longo do tempo.
+
+[equação 3]
+
+Os processos de eliminação revelam-se por vezes bifásicos, com rápido decréscimo de Ca no início da eliminação e perda mais lenta da substância em estudo no final desta (8)(19)(25). Estas duas fases podem ser interpretadas admitindo que há dois compartimentos distintos no organismo, que eliminam a velocidades diferentes a substância em estudo. Nesses casos, deve consultar-se literatura específica (15)(16)(17)(25).
+
+Esta eliminação bicompartimental pode ser descrita, por exemplo, pela seguinte equação (25):
+
+[equação 4]
+
+em que A e B representam a dimensão dos compartimentos (em percentagem do resíduo total nos tecidos), sendo A o compartimento que elimina rapidamente a substância em estudo e B o compartimento que a elimina lentamente. A soma de A e B corresponde a 100 % do volume total do compartimento animal em estado estacionário; ka e kb representam as constantes de eliminação correspondentes [d^-1^]. Se o modelo bicompartimental se ajustar aos dados de depuração, pode determinar-se a constante de velocidade de absorção, ks, do seguinte modo (53)(54):
+
+[equação 5]
+
+Estas equações de modelo devem, porém, ser utilizadas com precaução, em especial se, durante o ensaio, ocorrerem alterações da biodisponibilidade da substância em estudo (42).
+
+Em alternativa ao recurso às equações de modelo *supra*, os parâmetros cinéticos (ks e ke) também podem ser calculados de uma só vez, aplicando o modelo de cinética de primeira ordem simultaneamente a todos os dados da fase de absorção e da fase de eliminação. Para a descrição de um método que permite esse cálculo combinado das constantes de velocidade de absorção e de eliminação, consultem-se as referências (55), (56) e (57).
+
+Calculam-se os resíduos não-eliminados (RNE), como parâmetro secundário, multiplicando por 100 a razão entre a concentração média nos vermes (Ca) no dia 10 da fase de eliminação e a concentração média nos vermes (Ca) em estado estacionário (dia 28 da fase de absorção):

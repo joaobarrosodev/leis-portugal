@@ -1,21 +1,19 @@
 #### Apêndice 1
 
-| 1 | — | Medidor de pressão |
-| --- | --- | --- |
+**Produto químico**: Substância ou mistura.
 
-| 2 | — | Válvula de gás de três vias |
-| --- | --- | --- |
+**CV**: Coeficiente de variação.
 
-| 3 | — | Agulha da seringa |
-| --- | --- | --- |
+**ELISA** (*Enzyme-Linked Immunosorbent Assay*): Ensaio de imunossorção com ligação enzimática.
 
-| 4 | — | Vedante à prova de gás (tampa metálica e rolha) |
-| --- | --- | --- |
+**Taxa de carga**: Peso húmido de peixe por volume de água.
 
-| 5 | — | Volume livre |
-| --- | --- | --- |
+**Densidade de ocupação**: Número de peixes por volume de água.
 
-| 6 | — | Inóculo |
-| --- | --- | --- |
+**Vitelogenina (VTG)**: Fosfolipoglicoproteína precursora das proteínas do vitelo que normalmente ocorre nas fêmeas sexualmente ativas de todas as espécies ovíparas.
 
-As garrafas são colocadas num ambiente a 35 °C ± 2 °C
+**Eixo HHG**: Eixo hipotálamo-hipófise-gónadas.
+
+**CMT**: Concentração máxima tolerada; representa cerca de 10 % da CL50.
+
+**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.

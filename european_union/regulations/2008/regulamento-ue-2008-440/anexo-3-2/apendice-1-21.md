@@ -1,37 +1,31 @@
 #### Apêndice 1
 
-Aplicam-se neste método de ensaio as seguintes definições:
+CI: carbono inorgânico.
 
-**Mortalidade acidental**: mortalidade não relacionada com o produto químico, de origem acidental (ou seja, sem causa conhecida).
+CO2Te: o dióxido de carbono teórico (mg) é a quantidade calculada do dióxido de carbono que seria produzido a partir do teor de carbono medido ou conhecido do produto químico em estudo, quando totalmente mineralizado; também pode ser expresso em mg de dióxido de carbono libertado por mg de produto químico em estudo.
 
-**Produto químico**: Substância ou mistura.
+COD: o carbono orgânico dissolvido é o carbono orgânico presente na solução ou que passa através de um filtro de 0,45 micra ou que permanece no sobrenadante após centrifugação a cerca de 4 000 g (aproximadamente 40 000 ms^-2^) durante 15 minutos.
 
-**Ecx**: a concentração do produto químico em estudo dissolvido em água que provoca uma redução de x % na reprodução dos espécimes de *Daphnia*, durante um período de exposição definido.
+CID: carbono inorgânico dissolvido.
 
-**Mortalidade por inadvertência**: mortalidade não relacionada com o produto químico, de causa desconhecida
+CITe: carbono inorgânico teórico.
 
-**Taxa intrínseca de crescimento da população**: medida do crescimento da população que integra a produção de descendência e a mortalidade específica da idade (1) (2) (3). Nas populações estáveis, é igual a zero. Nas populações em crescimento, o seu valor será positivo; nas populações em declínio, será negativo. Manifestamente, a última situação não é sustentável e, em última análise, conduzirá à extinção.
+CIT: carbono inorgânico total.
 
-**Limite de deteção**: a menor concentração que pode ser detetada, mas não quantificada.
+Facilmente biodegradável: classificação arbitrária atribuída aos produtos químicos que satisfazem os critérios de determinados ensaios específicos de verificação da biodegradabilidade total; dado o grau de exigência destes ensaios, presume-se que esses produtos químicos são fácil e completamente biodegradados num ambiente aquático, em condições aeróbias.
 
-**Limite de determinação**: a menor concentração que pode ser medida de forma quantitativa.
+Período de dez dias: período de dez dias imediatamente após ter sido alcançado o nível de biodegradação de 10 %.
 
-**Menor concentração com efeito observável (LOEC)**: a menor concentração testada em que o produto químico produz um efeito observável estatisticamente significativo sobre a reprodução e a mortalidade dos progenitores (a p < 0,05), comparativamente ao controlo, durante um período de exposição definido. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter efeito nocivo igual ou superior ao verificado para a LOEC. Quando estas duas condições não puderem ser satisfeitas, deve ser fornecida uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
+Biodegradabilidade inerente: classificação atribuída aos produtos químicos para os quais existem provas inequívocas de biodegradação (primária ou total) num ensaio de biodegradabilidade.
 
-**Mortalidade**: um animal é considerado morto quando permanece imóvel, isto é, quando não é capaz de nadar ou quando não se observa movimento dos apêndices ou do pós-abdómen num intervalo de 15 segundos após agitação suave do recipiente de ensaio (deve ser mencionada outra definição que se utilize, juntamente com a sua referência).
+Biodegradação aeróbia total: nível de degradação alcançado quando o produto químico em estudo é totalmente consumido pelos microrganismos, produzindo dióxido de carbono, água, sais minerais e novos componentes celulares microbianos (biomassa).
 
-**Concentração sem efeitos observáveis (NOEC)**: a concentração ensaiada imediatamente abaixo da LOEC, que, quando comparada com o controlo, não tem efeito estatisticamente significativo (p < 0,05), durante um período de exposição definido.
+Mineralização: degradação completa de um produto químico orgânico em CO2 e H2O, em condições aeróbias, ou em CH4, CO2 e H2O, em condições anaeróbias.
 
-**Progenitura**: os juvenis do género *Daphnia* produzidos pelos animais progenitores no decorrer do ensaio.
+Fase de latência: período que decorre do início do ensaio até à aclimatação e/ou adaptação dos microrganismos responsáveis pela degradação e ao surgimento de um grau detetável de biodegradação do produto químico ou matéria orgânica em estudo (p. ex.: 10 % da biodegradação teórica máxima, ou menos, consoante a precisão da técnica de medição).
 
-**Animais progenitores**: as fêmeas do género *Daphnia* presentes no início do ensaio e cuja produção de descendência é o objeto do estudo.
+Fase de degradação: período que decorre do final da fase de latência até ao momento em que se atinge 90 % da degradação máxima.
 
-**Produção de descendência**: o número de descendentes vivos produzidos por animais progenitores durante o período de ensaio.
+Fase de patamar: fase na qual já se atingiu a degradação máxima e a curva de biodegração estabiliza.
 
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado este método de ensaio.
-
-1) Wilson, E.O. and Bossert, W.H. (1971). A Primer of Population Biology. Sinauer Associates Inc. Publishers.
-
-2) Poole, R.W. (1974). An Introduction to quantitative Ecology. Mc Graw Hill Series in Population Biology, New York, p 532.
-
-3) Meyer, J. S., Ingersoll, C. G., McDonald, L.L. and Boyce, M.S. (1986). Estimating uncertainty in population growth rates: Jackknife vs bootstrap techniques. Ecology, 67, 1156-1166.
+Produto químico em estudo: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.

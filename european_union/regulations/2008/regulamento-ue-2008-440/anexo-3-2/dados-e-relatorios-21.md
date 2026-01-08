@@ -1,111 +1,92 @@
 #### DADOS E RELATÓRIOS
 
-49. Para determinar o tempo de duplicação *(Td)* do número de frondes e verificar se o ensaio cumpre o critério de validade correspondente (ponto 12), deve aplicar-se a seguinte fórmula aos dados obtidos a partir dos recipientes de controlo:
+58. Pressupondo que a mineralização do produto químico em estudo em CO2 é de 100 %, o teor de carbono inorgânico teórico (CITe) superior ao produzido nos frascos de ensaio em branco é igual ao COT adicionado a cada frasco no início dos ensaios, isto é:
 
-50. O objetivo do ensaio consiste em determinar os efeitos do produto químico sobre o crescimento vegetativo de espécies *Lemna*. O presente método de ensaio descreve duas variáveis de resposta, já que as várias jurisdições têm preferências e necessidades regulamentares diversas. Para que os resultados dos ensaios possam ser aceitáveis em todas as jurisdições, os efeitos têm de ser avaliados por recurso a ambas as variáveis de resposta, a) e b), a seguir descritas:
+Equação 1
 
-a) *Taxa média de crescimento específico*: esta variável de resposta é calculada com base no aumento logarítmico do número de frondes e, adicionalmente, na evolução logarítmica de outro parâmetro de medição (área total, peso seco ou peso fresco das frondes) em função do tempo (por dia), tanto nos recipientes de controlo como nos grupos tratados com o produto químico em estudo. É por vezes designada taxa de crescimento relativa (12).
+| VL | = | volume de líquido no frasco (litros); |
+| --- | --- | --- |
 
-b) *Rendimento*: esta variável de resposta é calculada com base no aumento do número de frondes e, adicionalmente, na evolução de outro parâmetro de medição (área total das frondes, peso seco ou peso fresco), tanto nos recipientes de controlo como nos grupos tratados com o produto químico em estudo, até ao final do ensaio.
+| CL | = | concentração de carbono inorgânico no líquido (mg/l, expressa em carbono); |
+| --- | --- | --- |
 
-51. Cabe aqui notar que os valores de toxicidade calculados através destas duas variáveis de resposta não são comparáveis e que a diferença tem de ser reconhecida para efeitos da utilização dos resultados do ensaio. Se se seguirem as condições de ensaio apresentadas no presente método, os valores de ECx baseados na taxa média de crescimento específico (ErCx) são geralmente mais elevados do que os resultados baseados no rendimento (EyCx), devido à base matemática das respetivas abordagens. Este facto não deve ser interpretado como diferença de sensibilidade entre as duas variáveis de resposta, mas simplesmente como diferença matemática entre os valores. O conceito de taxa média de crescimento específico baseia-se no padrão geral de crescimento exponencial da lentilha-d'água em culturas não sujeitas a limitações, sendo a toxicidade estimada com base nos efeitos sobre a taxa de crescimento independentemente do valor absoluto da taxa de crescimento específico dos controlos, do declive da curva de concentração-resposta ou da duração do ensaio. Em contrapartida, os resultados baseados no rendimento enquanto variável de resposta dependem de todas essas variáveis. O valor de EyCx depende da taxa de crescimento específico da espécie de lentilha-d'água utilizada em cada ensaio e da taxa máxima de crescimento específico, que pode variar consoante as espécies ou mesmo os clones. Esta variável de resposta não deve ser utilizada para comparar a sensibilidade das espécies ou mesmo dos clones de lentilha-d'água aos produtos tóxicos. Embora, do ponto de vista científico, seja preferível utilizar a taxa média de crescimento específico para estimar a toxicidade, as estimativas da toxicidade com base no rendimento foram também incluídas no presente método de ensaio para satisfazer as atuais exigências regulamentares de algumas jurisdições.
+| VH | = | volume do espaço livre (litros); |
+| --- | --- | --- |
 
-52. As estimativas da toxicidade devem basear-se no número de frondes e numa variável de medição adicional (área total, peso seco ou peso fresco das frondes), já que certos produtos químicos podem afetar outras variáveis de medição de forma muito mais severa do que o número de frondes. Esse efeito passará despercebido se o cálculo se basear exclusivamente no número de frondes.
+| CH | = | concentração de carbono inorgânico no espaço livre (mg/l, expressa em carbono). |
+| --- | --- | --- |
 
-53. O número de frondes e o valor de qualquer outra variável de resposta medida, como a área total, o peso seco ou o peso fresco das frondes, são registados numa tabela, juntamente com as concentrações do produto químico em estudo em cada momento de medição. A subsequente análise dos dados (por exemplo, para determinar a LOEC, a NOEC ou as ECx) deve basear-se nos valores obtidos para cada replicado e não em médias calculadas para cada grupo exposto ao produto químico em estudo.
+Equação 2
 
-54. A taxa média de crescimento específico num determinado período é calculada como o aumento logarítmico das variáveis de crescimento — número de frondes e outra variável de medição (área total, peso seco ou peso fresco das frondes) — aplicando a fórmula que se segue aos valores obtidos para cada replicado dos controlos e dos recipientes expostos ao produto em estudo:
+| CITt | = | mg de CIT no frasco de ensaio, no instante *t*; |
+| --- | --- | --- |
 
-— μi-j: taxa média de crescimento específico entre o momento i e o momento j
+| CITb | = | mg de CIT (em média) nos frascos de ensaio em branco, no instante *t*; |
+| --- | --- | --- |
 
-— Ni: variável de medição no recipiente de ensaio ou de controlo no momento i
+| COT | = | mg de COT almente no recipiente de ensaio. |
+| --- | --- | --- |
 
-— Nj: variável de medição no recipiente de ensaio ou de controlo no momento j
+59. Caso se observe um aumento significativo do teor de CIT nos frascos de controlo estéreis (FS) no período de ensaio, pode concluir-se ter ocorrido degradação abiótica do produto químico em estudo, devendo este facto ser tido em conta no cálculo do parâmetro D na equação 2.
 
-— t: período decorrido entre i e j
+60. Uma vez que a acidificação para pH < 3 e o posterior equilíbrio resultam na uniformização da concentração de carbono inorgânico total nas fases gasosa e líquida, apenas é necessário determinar a concentração de carbono inorgânico na fase gasosa. Aplica-se a equação 1, em que VB é o volume do frasco de soro.
 
-55. A taxa média de crescimento específico deve ser calculada para a totalidade do período de ensaio (na fórmula acima, «i» é o momento inicial e «j» o momento final do ensaio). Para cada uma das concentrações de ensaio e de controlo, calcular o valor médio da taxa média de crescimento específico, juntamente com as estimativas da variância. Deve também avaliar-se a taxa de crescimento em cada secção do ensaio para verificar os efeitos do produto químico durante o período de exposição (por exemplo, pela análise das curvas de crescimento após transformação logarítmica). A existência de diferenças substanciais entre as taxas de crescimento de cada secção do ensaio e a taxa média de crescimento indica um desvio relativamente à situação de crescimento exponencial constante, exigindo portanto uma análise mais pormenorizada das curvas de crescimento. Nestes casos, a abordagem mais cautelosa passa pela comparação entre as taxas de crescimento específico das culturas expostas durante o período de máxima inibição e as taxas observadas nos controlos durante o mesmo período.
+61. No presente método, os cálculos são realizados como na equação 1, sem ter em conta a quantidade insignificante de carbono inorgânico na fase gasosa, ou seja, e.
 
-56. A inibição percentual da taxa de crescimento (Ir) pode então ser calculada para cada concentração de ensaio (grupos expostos), de acordo com a seguinte fórmula:
+62. A curva de biodegradação é obtida através da representação gráfica da percentagem de biodegradação (D) em função do tempo de incubação, indicando-se, se possível, a fase de latência, a fase de degradação, o período de 10 dias e a fase de patamar, que é a fase na qual já se atingiu a degradação máxima e a curva de biodegradação estabilizou. Se forem obtidos resultados comparáveis (diferença inferior a 20 %) para os recipientes de ensaio em paralelo, FT, representa-se graficamente uma curva média (ver o apêndice 2, figura 1); se tal não for o caso, representam-se as curvas relativas a cada recipiente. Determina-se o valor médio da percentagem de biodegradação na fase de patamar ou identifica-se o valor mais elevado da mesma (por exemplo, quando a curva começa a infletir, na fase de patamar), mas, neste último caso, é importante verificar se o valor em causa não é anómalo. No relatório dos ensaios, este nível máximo de biodegradação deve ser expresso como "grau de biodegradação do produto químico em estudo". Se o número de recipientes de ensaio se tiver revelado insuficiente para definir uma fase de patamar, utilizam-se os dados determinados no último dia do ensaio para calcular um valor médio. Este valor (média de cinco replicados), serve de indicador da precisão de determinação da percentagem de biodegradação. Indicar também o valor obtido no final do período de 10 dias.
 
-— % Ir: inibição percentual da taxa média de crescimento específico
+63. Representar, do mesmo modo, a curva correspondente ao produto químico de referência (FC), bem como, se for caso disso, a curva relativa ao controlo da eliminação abiótica (FS) e a curva relativa ao controlo da inibição (FI).
 
-— μC: valor médio de μ no controlo
+64. Registar os teores de carbono inorgânico total presentes nos ensaios em branco (FB), bem como, se for caso disso, os teores de CIT presentes nos frascos FS (controlo da eliminação abiótica).
 
-— μT: valor médio de μ no grupo exposto
+65. Calcular a degradação (D) para os recipientes FI a partir do rendimento teórico de carbono inorgânico previsto apenas com base no componente de referência da mistura. Se, no dia 28, [(DFC ([^87^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0183)) – DFI ([^88^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0184)))/DFC] x 100 > 25 %, pode presumir-se que o produto químico em estudo inibe a atividade do inóculo, facto que permite justificar os valores reduzidos de DFT obtidos nas condições de ensaio. Neste caso, pode repetir-se o ensaio com uma concentração mais baixa, reduzindo, de preferência, o CID no inóculo e o CIT formado nos ensaios em branco, dado que, se assim não for, a redução da concentração reduzirá a precisão do método. Em alternativa, pode utilizar-se outro inóculo. Se, no frasco FS (controlo da eliminação abiótica), se observar um aumento significativo (> 10 %) da quantidade de CIT, é possível que tenham ocorrido processos de degradação abiótica.
 
-57. Os efeitos no rendimento são determinados com base em duas variáveis de medição, o número de frondes e outra variável (área total, peso seco ou peso fresco das frondes), para cada recipiente de ensaio, no início e no final do ensaio. No que respeita ao peso seco ou ao peso fresco, a biomassa de partida é determinada com base numa amostra das frondes retirada da cultura utilizada para inocular os recipientes de ensaio (ver ponto 20). Para cada concentração de ensaio e cada controlo, calcular um valor médio de rendimento, associado às respetivas estimativas da variância. Para cada grupo exposto, a percentagem média de inibição do rendimento ( %Iy) pode ser calculada do seguinte modo:
+66. Um ensaio é considerado válido se:
 
-— % Iy: redução percentual do rendimento
+a) a percentagem média de degradação nos recipientes FC que contêm o produto químico de referência (FC) for superior a 60 % até ao 14.º dia de incubação; e
 
-— bC: biomassa final menos biomassa inicial do grupo de controlo
+b) a quantidade média de CIT presente nos ensaios em branco (FB) no final do ensaio for inferior a 3 mg C/l.
 
-— bT: biomassa final menos biomassa inicial do grupo exposto
+67. Se o produto químico em estudo não gerar 60 % do teor de carbono inorgânico teórico e tiver sido demonstrado que não tem efeitos inibidores (ponto 65), pode repetir-se o ensaio com uma concentração mais elevada de inóculo (até 30 mg de lamas ativadas por litro e 100 ml de efluente por litro) ou com inóculos provenientes de outras fontes, nomeadamente nos casos em que a degradação se tenha situado na gama de 20 a 60 %.
 
-58. Devem representar-se as curvas de concentração-resposta, que relacionam a percentagem média de inibição da variável de resposta (Ir, ou Iy, calculadas como se indica nos pontos 56 ou 57) com o logaritmo da concentração do produto químico em estudo.
+68. A obtenção de uma biodegradação superior a 60 % do carbono inorgânico teórico no período de 10 dias do presente ensaio demonstra que o produto químico em estudo é facilmente biodegradável em condições aeróbias.
 
-59. As estimativas da ECx (por exemplo, EC50) devem basear-se tanto na taxa média de crescimento específico (ErCx) como no rendimento (EyCx), devendo cada uma destas medidas, por seu turno, basear-se no número de frondes e numa variável de medição adicional (área total, peso seco ou peso fresco das frondes), já que certos produtos químicos afetam de forma diferente o número de frondes e outras variáveis de medição. Os parâmetros de toxicidade pretendidos são, portanto, quatro valores de ECx para cada um dos níveis de inibição x calculados: ErCx (número de frondes); ErCx (área total, peso seco ou peso fresco das frondes); EyCx (número de frondes); e EyCx (área total, peso seco ou peso fresco das frondes).
+69. Se o referido valor de 60 % não for atingido, determinar o pH no meio presente nos frascos que não tenham sido acidificados nem alcalinizados; um valor inferior a 6,5 pode indicar a ocorrência de nitrificação. Nesse caso, repetir o ensaio com uma solução-tampão de concentração mais elevada.
 
-60. O objetivo consiste em descrever de forma quantitativa, por análise de regressão, a relação concentração-resposta. Pode utilizar-se uma regressão linear ponderada, antecedida de uma transformação de linearização dos dados de resposta — por exemplo, para unidades probit, logit ou de Weibull (13) — mas a técnica preferida é o recurso a procedimentos de regressão não linear, que permitem lidar melhor com as inevitáveis irregularidades dos dados e com os desvios relativamente a uma boa distribuição. Nas zonas próximas da inibição nula ou total, essas irregularidades podem mesmo ser reforçadas pela transformação, interferindo com a análise (13). Cabe aqui notar que os métodos-padrão de análise que utilizam os transformados probit, logit ou de Weibull se destinam à análise de dados quantais (por exemplo, mortalidade ou sobrevivência), pelo que têm de ser alterados em função dos dados relativos à taxa de crescimento ou ao rendimento. Em (14) (15) (16) podem consultar-se procedimentos específicos para a determinação dos valores de ECx a partir de dados contínuos.
+70. Elaborar um quadro com a percentagem de degradação para cada frasco de ensaio (FT), de referência (FC) e, se for caso disso, de controlo da inibição (FI), para cada dia de colheita de amostras. Se forem obtidos resultados comparáveis para os frascos replicados, traçar a curva da percentagem média de degradação (% D) em função do tempo. Registar o CIT nos frascos correspondentes aos ensaios em branco (FB) e aos controlos estéreis (FS), bem como o COD e/ou outros parâmetros, além da percentagem de remoção.
 
-61. Para cada uma das variáveis de resposta em análise, utilizar a relação concentração-resposta para estimar os valores pontuais de ECx. Sempre que possível, devem determinar-se os limites de confiança a 95 % para cada estimativa. A adequação do ajustamento da curva estimada pelo modelo de regressão aos dados de resposta deve ser avaliada, graficamente ou por métodos estatísticos. A análise de regressão deve utilizar os valores de cada replicado e não o valor médio para cada grupo exposto.
+71. Determinar o valor médio da percentagem de degradação na fase de patamar, ou utilizar o valor mais elevado, se a curva de biodegradação começar a infletir na fase de patamar, e apresentar um deles como "grau de biodegradação do produto químico em estudo". Neste último caso, importa garantir que o valor mais elevado não é um resultado anómalo.
 
-62. Se os modelos/métodos de regressão disponíveis não forem aplicáveis aos dados existentes, as estimativas da EC50 e os respetivos intervalos de confiança podem também obter-se utilizando uma interpolação linear com *bootstrapping* (17).
+72. O relatório do ensaio deve incluir as seguintes informações:
 
-63. Para a estimativa da LOEC e, portanto, da NOEC, é necessário comparar as médias dos recipientes expostos utilizando técnicas de análise da variância (ANOVA). A média para cada concentração deve então ser comparada com a média observada nos controlos, utilizando um método adequado de comparação múltipla ou de análise de tendências. Os testes de Dunnett ou de Williams (18) (19) (20) (21) podem ser úteis para o efeito. É necessário verificar se se cumpre o pressuposto de homogeneidade da variância das análises ANOVA. Essa verificação pode ser realizada graficamente ou por um teste formal (22). Os testes de Levene ou de Bartlett são adequados neste contexto. O problema colocado pelo incumprimento do pressuposto de homogeneidade das variâncias pode, por vezes, ser corrigido através da transformação logarítmica dos dados. Caso a heterogeneidade das variâncias seja extrema e não possa ser corrigida por transformação, deve ser considerada a possibilidade de utilizar métodos de análise das tendências como, por exemplo, o método degressivo de Jonkheere. Para mais orientações sobre a determinação da NOEC, consultar a referência (16).
+— denominação comum, denominação química, número CAS, fórmula estrutural e propriedades físico-químicas pertinentes,
 
-64. Os dados científicos mais recentes recomendam o abandono do conceito de NOEC, que deve ser substituído pela estimativa dos valores de ECx por regressão. Em relação ao presente ensaio com *Lemna*, não foi definido nenhum valor ideal para o x. Contudo, a gama de 10 % a 20 % afigura-se adequada (em função da variável de resposta escolhida), devendo ser comunicados, de preferência, tanto os valores de EC10 como de EC20.
+— grau de pureza do produto químico (presença de impurezas).
 
-65. O relatório do ensaio deve incluir as seguintes informações:
+— referência ao presente método,
 
-— natureza física e propriedades físico-químicas, incluindo o limite de hidrossolubilidade;
+— descrição do sistema de ensaio utilizado (por exemplo, volume dos recipientes, proporção espaço livre/volume de líquido, método de agitação, etc.),
 
-— dados de identificação química (por exemplo, número CAS) e grau de pureza (eventual presença de impurezas).
+— introdução do produto químico em estudo e do produto químico de referência no sistema de ensaio: concentração de ensaio utilizada, e quantidade de carbono introduzida, em cada frasco de ensaio, bem como os solventes eventualmente utilizados,
 
-— nome científico, clone (se for conhecido) e fonte.
+— pormenores relativos ao inóculo utilizado, bem como a qualquer pré-tratamento e pré-acondicionamento,
 
-— procedimento de ensaio utilizado (estático, semiestático ou contínuo);
+— temperatura de incubação,
 
-— data de início do ensaio e respetiva duração;
+— validação do princípio de análise do carbono inorgânico,
 
-— meio de ensaio;
+— principais características do analisador de carbono inorgânico (e de quaisquer outros métodos analíticos utilizados),
 
-— descrição do método experimental: recipientes e coberturas utilizados no ensaio, volumes das soluções, número de colónias e de frondes em cada recipiente de ensaio, no início do mesmo;
+— número de replicados.
 
-— concentrações de ensaio (nominais ou medidas, conforme o caso) e número de replicados por concentração;
+— dados não tratados e valores de biodegradabilidade calculados, na forma de quadros,
 
-— métodos de preparação das soluções de reserva e de ensaio, incluindo a eventual utilização de solventes ou dispersantes;
+— gráfico da percentagem de degradação em função do tempo, para o produto químico em estudo e o produto químico de referência, fase de latência, fase de degradação, período de 10 dias e declive,
 
-— temperatura durante o ensaio;
+— percentagem de remoção na fase de patamar, no final do ensaio e após o período de 10 dias,
 
-— fonte luminosa, intensidade e homogeneidade da luz;
+— motivos de uma eventual rejeição de resultados dos ensaios,
 
-— valores de pH dos meios de controlo e de ensaio;
+— quaisquer outros factos relevantes ligados ao procedimento seguido,
 
-— concentrações do produto químico em estudo e respetivo método de análise, juntamente com os dados adequados à avaliação da qualidade do método (estudos de validação, desvios-padrão ou limites de confiança das análises);
-
-— métodos utilizados para a determinação do número de frondes ou de outras variáveis de medição, como o peso seco, o peso fresco ou a superfície das frondes;
-
-— todos os desvios em relação ao presente método de ensaio.
-
-— dados brutos: número de frondes e outras variáveis de medição em cada recipiente de ensaio e de controlo, para cada momento de amostragem, e momento de realização da análise;
-
-— médias e desvios-padrão para cada variável de medição;
-
-— curvas de crescimento para cada concentração (recomenda-se a transformação logarítmica da variável de medição — ver ponto 55);
-
-— tempo de duplicação/ taxa de crescimento dos controlos, com base no número de frondes;
-
-— variáveis de resposta calculadas para cada replicado exposto, com os respetivos valores médios, e coeficiente de variação dos replicados;
-
-— representação gráfica da relação concentração/efeito;
-
-— estimativas de parâmetros de toxicidade para as variáveis de resposta (por exemplo, EC50, EC10, EC20) e os intervalos de confiança associados. Se forem calculados, valores da LOEC e/ou da NOEC e métodos estatísticos utilizados para a respetiva determinação;
-
-— caso tenha sido efetuada uma análise ANOVA, dimensão do efeito detetado (por exemplo, diferenças menos significativas);
-
-— estimulação do crescimento eventualmente verificada em qualquer dos grupos expostos;
-
-— sinais visuais de fitotoxicidade, bem como quaisquer observações em relação às soluções de ensaio;
-
-— discussão dos resultados, incluindo qualquer influência nos resultados do ensaio decorrente de alterações do presente método de ensaio.
+— discussão dos resultados.

@@ -2,7 +2,7 @@
 
 1. Descongelam-se placas de microtitulação (Maxisorp F96 certificadas da Nunc, Roskilde, Dinamarca) previamente revestidas com IgG antilipovitelina de peixe-zebra a 5 μg/ml e lavam-se três vezes com tampão de lavagem (*).
 
-2. Dilui-se padrão de vitelogenina de peixe-zebra purificada ([^99^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0243)) a 0,2, 0,5, 1, 2, 5, 10 e 20 ng/ml com tampão de diluição (**) e diluem-se as amostras pelo menos 200 vezes (para evitar o efeito da matriz) em tampão de diluição, após o que se aplicam padrões e amostras às placas. Constitui-se nas placas um controlo do ensaio em duplicado. Introduz-se um volume de 150 μl em cada alvéolo. Dos padrões constituem-se duplicados; das amostras, triplicados. Incuba-se de um dia para o outro a 4 °C num agitador.
+2. Dilui-se padrão de vitelogenina de peixe-zebra purificada ([^94^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0206)) a 0,2, 0,5, 1, 2, 5, 10 e 20 ng/ml com tampão de diluição (**) e diluem-se as amostras pelo menos 200 vezes (para evitar o efeito da matriz) em tampão de diluição, após o que se aplicam padrões e amostras às placas. Constitui-se nas placas um controlo do ensaio em duplicado. Introduz-se um volume de 150 μl em cada alvéolo. Dos padrões constituem-se duplicados; das amostras, triplicados. Incuba-se de um dia para o outro a 4 °C num agitador.
 
 3. Lavam-se as placas 5 vezes com tampão de lavagem (*).
 

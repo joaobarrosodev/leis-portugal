@@ -1,61 +1,61 @@
 #### DADOS E RELATÓRIOS
 
-21. Os resultados do estudo devem ser resumidos sob a forma de tabela no relatório final de ensaio e devem abranger todos os aspetos descritos no ponto 24.
+50. Devem ser apresentados todos os dados individuais. Os dados devem ainda ser resumidos num quadro, indicando, para cada grupo estudado, o número de animais no início do ensaio, o número de animais que morreram durante o ensaio ou que foram eutanasiados, a hora de cada morte ou eutanásia, o número de animais que apresentaram sinais de toxicidade, os sinais de toxicidade observados, nomeadamente o momento do seu aparecimento e a sua duração e intensidade, o número de animais que apresentaram lesões, o tipo e a intensidade destas e a percentagem de animais que apresentaram cada tipo de lesão.
 
-22. Os resultados de irritação dérmica devem ser avaliados conjuntamente com a natureza e a gravidade das lesões e a sua reversibilidade ou ausência de reversibilidade. As respostas individuais não representam um padrão absoluto das propriedades irritantes de um material, já que são também avaliados outros efeitos do material de ensaio. Pelo contrário, os resultados individuais devem ser encarados como valores de referência, que necessitam de ser avaliados conjuntamente com todas as outras observações efetuadas durante o estudo.
+51. Se possível, devem ser avaliados os resultados numéricos por um método estatístico corrente adequado. Na comparação de um efeito numa gama de doses, deve evitar-se o recurso a múltiplos testes t. Os métodos estatísticos devem ser escolhidos no planeamento do estudo.
 
-23. Deve-se ter em conta a reversibilidade das lesões dérmicas na avaliação da resposta irritante. Nos casos em que ocorram respostas como alopecia (área limitada), hiperqueratose, hiperplasia e descamação persistentes no final do período de 14 dias de observação, o produto químico em estudo deve ser considerada irritante.
+52. Para fins de controlo de qualidade, propõe-se a compilação de dados de controlo históricos e o cálculo de coeficientes de variação dos dados numéricos, especialmente no caso dos parâmetros relacionados com a deteção de desreguladores do sistema endócrino. Estes dados podem ser utilizados para fins comparativos quando da avaliação de estudos reais.
 
-24. O relatório do ensaio deve incluir as seguintes informações:
+53. Elementos a constar do relatório dos ensaios:
 
-— análise de ponderação da suficiência da prova relativa aos dados de ensaio preexistentes, incluindo os resultados da estratégia de ensaio sequencial;
+— natureza física, grau de pureza e propriedades físico-químicas,
 
-— descrição dos dados relevantes disponíveis de ensaios anteriores;
+— dados de identificação.
 
-— dados obtidos em cada etapa da estratégia de ensaio;
+— justificação da escolha do veículo (se não for água).
 
-— descrição dos ensaios *in vitro* efetuados, incluindo informações sobre o protocolo, resultados obtidos com substâncias de ensaio/referência;
+— espécie e estirpe utilizadas,
 
-— análise de ponderação da suficiência da prova para a realização do estudo *in vivo*.
+— número, idade e sexo,
 
-— substância monocomponente: dados de identificação química, como as denominações IUPAC ou CAS, número CAS, código SMILES ou InChI, fórmula estrutural, pureza, identidade química das impurezas, caso se justifique e seja exequível, etc.;
+— proveniência, condições de alojamento, dieta, etc.,
 
-— substância multicomponentes, mistura e substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos (UVCB): caracterização, tanto quanto possível, por identidade química (ver *supra*), ocorrência quantitativa e principais propriedades físico-químicas dos componentes;
+— peso de cada animal no início do ensaio,
 
-— aspeto físico, solubilidade em água e ouras propriedades físico-químicas pertinentes;
+— caso não sejam utilizados ratos, justificação da utilização de outra espécie.
 
-— proveniência, número do lote, se disponíveis;
+— fundamentação da escolha das doses,
 
-— tratamento do produto químico em estudo/substância de controlo antes do ensaio, se for o caso;
+— elementos relativos à formulação do produto químico em estudo/à incorporação do mesmo na dieta dos animais; concentração atingida, estabilidade e homogeneidade da preparação,
 
-— estabilidade do produto químico em estudo, data-limite de utilização ou data de reanálise, se conhecidas;
+— elementos relativos à administração do produto químico em estudo,
 
-— condições de armazenagem.
+— se aplicável, equivalência entre a concentração do produto químico em estudo na dieta ou na água de beber, expressa em ppm, e a dose real, expressa em mg/kg de peso corporal/dia,
 
-— identificação, concentração (se pertinente), volume utilizado;
+— elementos sobre a qualidade dos alimentos e da água.
 
-— justificação do excipiente escolhido.
+— lista desses parâmetros.
 
-— espécie/estirpe utilizada, justificação da eventual utilização de outros animais que não coelhos albinos;
+— pesos corporais e alterações de peso corporal,
 
-— número de animais de cada sexo;
+— consumo de alimentos e de água, se aplicável,
 
-— peso de cada animal no início e no final do ensaio;
+— respostas tóxicas em função do sexo e da dose administrada, incluindo sinais de toxicidade,
 
-— idade no início do estudo;
+— natureza, intensidade e duração dos sinais clínicos observados (reversíveis ou irreversíveis),
 
-— origem dos animais, condições de alojamento, dieta, etc.
+— dados relativos à atividade sensorial, à força de preensão e à atividade motora,
 
-— pormenores relativos à preparação da zona de ensaio;
+— resultados das análises hematológicas, acompanhados dos respetivos valores de base,
 
-— pormenores relativos aos materiais e técnicas de apósito utilizadas;
+— resultados das análises bioquímicas, acompanhados dos respetivos valores de base,
 
-— descrição pormenorizada da preparação, aplicação e remoção do produto químico em estudo.
+— pesos corporais no momento da eutanásia e pesos dos órgãos,
 
-— tabelas com a classificação das respostas de irritação/corrosão para cada animal em cada observação;
+— resultados das autópsias,
 
-— descrição de todas as lesões observadas;
+— descrição pormenorizada dos resultados do exame histopatológico,
 
-— descrição pormenorizada da natureza e grau da irritação ou corrosão observada e de quaisquer observações histopatológicas;
+— dados de absorção, se disponíveis,
 
-— descrição de quaisquer outros efeitos nocivos locais (por exemplo, perda de gordura cutânea) e efeitos sistémicos, além da irritação ou corrosão dérmica.
+— tratamento estatístico dos resultados, se for o caso.

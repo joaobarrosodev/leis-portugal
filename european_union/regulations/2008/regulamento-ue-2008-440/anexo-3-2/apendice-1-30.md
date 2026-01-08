@@ -1,35 +1,21 @@
 #### Apêndice 1
 
-**Parâmetro apical**: Indicador de efeitos ao nível de toda a população.
+| 1 | — | Manómetro; |
+| --- | --- | --- |
 
-**VSA**: Valor da saturação com ar.
+| 2 | — | Válvula de três vias estanque a gases; |
+| --- | --- | --- |
 
-**Biomarcador**: Indicador de efeitos ao nível individual.
+| 3 | — | Agulha de seringa; |
+| --- | --- | --- |
 
-**Produto químico**: Substância ou mistura.
+| 4 | — | Tampa estanque a gases (septo e sobrecápsula de aperto); |
+| --- | --- | --- |
 
-**Dae**: Dias após a eclosão.
+| 5 | — | Espaço livre acima da superfície do líquido (*Vh*); |
+| --- | --- | --- |
 
-**DMY**: Gene do domínio DM específico do cromossoma Y, necessário ao desenvolvimento masculino no peixe-do-arroz-japonês.
+| 6 | — | Inóculo de lamas digeridas (*Vl*). |
+| --- | --- | --- |
 
-**ELISA** (*Enzyme-Linked Immunosorbent Assay*): Ensaio de imunossorção com ligação enzimática.
-
-**Peso de peixe**: Peso húmido de peixe (enxuto).
-
-**EDSP**: Ensaio de desenvolvimento sexual em peixes.
-
-**Eixo HHG**: Eixo hipotálamo-hipófise-gónadas.
-
-**Peixe intersexual**: Peixe com mais de um ovócito nos testículos (por série de seis cortes analisados) ou com células espermatogénicas nos ovários (ocorrência ou não).
-
-**Taxa de carga**: Peso húmido de peixe por volume de água.
-
-**MDA**: Modo de ação.
-
-**RT-PCR**: Reação em cadeia da polimerase após transcriptase inversa.
-
-**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
-
-**Peixe indiferenciado**: Peixe cujas gónadas não apresentam células germinativas visíveis.
-
-**VTG**: Vitelogenina.
+Mantêm-se os recipientes de ensaio a 35 °C ± 2 °C.

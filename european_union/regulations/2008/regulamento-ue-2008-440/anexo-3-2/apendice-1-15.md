@@ -1,47 +1,31 @@
 #### Apêndice 1
 
-**Amostra de controlo não tratada**: Cultura não sujeita a qualquer tratamento (com o produto químico em estudo ou solvente), mas processada do mesmo modo que as culturas tratadas com o produto químico em estudo.
+Para efeitos do presente método de ensaio, utilizam-se as seguintes definições e abreviaturas:
 
-**Aneugénio**: Produto ou processo químico que, por interação com os componentes do aparelho do ciclo mitótico e meiótico de divisão celular, origina aneuploidia em células ou organismos.
-
-**Aneuploidia**: Desvio, num único ou em mais cromossomas, mas não por séries completas de cromossomas (poliploidia), do número diploide (ou haploide) normal de cromossomas.
-
-**Citotoxicidade**: No âmbito dos ensaios abrangidos pelo presente método de ensaio, a citotoxicidade é identificada como uma redução do crescimento relativo total (RTG) ou da sobrevivência relativa (RS) para, respetivamente, o MLA e o TK6.
-
-**Clastogénio**: Produto ou processo químico que provoca aberrações cromossómicas estruturais em populações de células ou organismos.
-
-**Crescimento da suspensão (SG)**: Aumento do número de células durante as fases de tratamento e expressão do MLA. O SG é calculado multiplicando o aumento registado no dia 1, pelo aumento do dia 2 para o tratamento curto (3-4 horas). Se for utilizado um tratamento de 24 horas, o SG é o aumento durante o tratamento de 24 horas multiplicado pelos aumentos dos dias 1 e 2.
-
-**Crescimento relativo em suspensão (RSG)**: No caso do MLA, crescimento total relativo da cultura após dois dias em suspensão em comparação com o crescimento total do controlo negativo/de solvente em dois dias (Clive e Spector, 1975). O RSG deve incluir o crescimento relativo da cultura de ensaio em relação ao controlo negativo/de solvente durante o período de exposição.
-
-**Crescimento total relativo (RTG)**: Utilizado como medida da citotoxicidade do MLA decorrente do tratamento. É uma medida do crescimento relativo (em relação ao controlo do veículo) das culturas de ensaio durante as fases de tratamento, dois dias de expressão, seleção e clonagem de mutantes do ensaio. O RSG de cada cultura de ensaio é multiplicado pela eficiência relativa de clonagem da cultura de ensaio no momento da seleção de mutantes e expresso em relação à eficiência de clonagem da amostra de controlo negativa/solvente (Clive e Spector, 1975).
-
-**Controlo do solvente**: Termo geral que define as culturas de controlo tratadas apenas com o solvente utilizado para dissolver o produto químico em estudo.
-
-**Eficiência de clonagem**: Percentagem de células incubadas em placas em baixa densidade que consegue originar uma colónia que pode ser contada.
-
-**Frações de fígado S9**: Sobrenadante após centrifugação a 9 000 g do homogeneizado hepático (extrato de fígado em bruto).
-
-**Frequência de mutação (MF)**: Relação entre o número de células mutantes observadas e o número de células viáveis.
-
-**Genotóxico**: Termo geral que abrange todos os tipos de danos ao ADN ou aos cromossomas, incluindo quebra do ADN, aduções, rearranjos, mutações, aberrações cromossómicas e aneuploidia. Nem todos os tipos de efeitos genotóxicos originam mutações ou danos cromossómicos estáveis.
-
-**Mistura S9**: Mistura da fração de fígado S9 e dos cofatores necessários à atividade enzimática metabólica.
-
-**Mutação para diante**: Uma mutação genética do tipo parental para a forma mutante que causa uma alteração ou perda de atividade enzimática da função da proteína codificada.
-
-**Mutagéneos por deslocação do quadro de leitura**: Produtos químicos que causam a adição ou supressão de um par de bases ou de uma sequência de pares de bases do ADN.
-
-**Mutagéneos por substituição de um par de bases**: Produtos químicos que causam a substituição de pares de bases do ADN.
-
-**Mutagénico**: Que produz uma alteração hereditária de sequências de pares de bases do ADN em genes ou da estrutura dos cromossomas (aberrações cromossómicas).
-
-**Período de expressão fenotípica**: Período após o tratamento durante o qual a modificação genética é fixada no genoma e os produtos dos genes inalterados se esgotam ao ponto de alterar o caráter fenotípico.
+**Biomassa**: peso seco de matéria viva presente numa população, expresso por unidade de volume; por exemplo, mg de algas/litro de solução de ensaio. Normalmente, a biomassa é definida como uma massa, mas no presente ensaio o termo é utilizado na aceção de massa por unidade de volume. Ainda no presente ensaio, são normalmente medidos alguns valores alternativos de biomassa, como as contagens de células, a fluorescência, etc., sendo o termo «biomassa» utilizado também para essas medições alternativas.
 
 **Produto químico**: uma substância ou mistura.
 
-**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+medida adimensional da variabilidade de um parâmetro, definida como a relação entre o desvio-padrão e a média. Esta medida pode igualmente ser expressa em termos de percentagem. No respeitante ao coeficiente de variação médio da taxa de crescimento específica média em culturas de controlo replicadas:
 
-**Recombinação mitótica**: Recombinação entre cromatídeos homólogos durante a mitose, eventualmente resultante na indução de quebras em cadeias duplas do ADN ou numa perda de heterozigotia.
+1. Calcular o CV, em percentagem, da taxa média de crescimento específico de cada replicado a partir das taxas de crescimento diárias/em cada secção do ensaio.
 
-**Sobrevivência relativa (RS)**: Utilizada para medir a citotoxicidade do TK6 decorrente da exposição. Consiste na eficiência de clonagem (CE) relativa de células colocadas em placas imediatamente após o tratamento, ajustada por qualquer perda de células durante o tratamento, em comparação com a eficiência de clonagem do controlo negativo.
+2. Calcular o valor médio de todos os valores calculados de acordo com o ponto 1, a fim de obter o coeficiente de variação médio das taxas de crescimento específico diárias/em cada secção do ensaio dos replicados das culturas de controlo.
+
+**ECx**: concentração do produto químico em estudo que, dissolvida no meio de ensaio, resulta numa redução de x % (por exemplo: 50 %) do crescimento do organismo de ensaio, após um determinado período de exposição (que deverá ser explicitamente mencionado nos casos em que se afaste da duração total ou normal do ensaio). A fim de indicar de forma inequívoca se o valor de EC se refere à taxa de crescimento ou ao rendimento, o símbolo «ErC» é utilizado no primeiro caso e o símbolo «EyC» no segundo.
+
+**Meio de cultura**: meio de cultura sintético completo em que as algas de ensaio são cultivadas quando expostas ao produto químico em estudo. Em geral, o produto químico em estudo é dissolvido no meio de ensaio.
+
+**Taxa de crescimento** (taxa média de crescimento específico): aumento logarítmico da biomassa durante o período de exposição.
+
+**Menor concentração com efeito observável (LOEC)**: concentração mais baixa à qual se observa que o produto químico em estudo tem um efeito estatisticamente significativo (p < 0,05) de redução do crescimento, quando comparada com o controlo, para um determinado período de exposição. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior ao verificado com a LOEC. Se estas duas condições não puderem ser satisfeitas, deve fornecer-se uma explicação circunstanciada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
+
+**Concentração sem efeitos observáveis (NOEC)**: concentração de ensaio imediatamente inferior à LOEC.
+
+**Variável de resposta**: variável de estimação da toxicidade, derivada de qualquer dos parâmetros medidos que descrevem a biomassa por diferentes métodos de cálculo. No caso do presente método de ensaio, as taxas de crescimento e os rendimentos são variáveis de resposta derivadas da medição direta da biomassa ou de qualquer dos métodos alternativos mencionados.
+
+**Taxa de crescimento específico**: variável de resposta definida como o quociente da diferença entre os logaritmos naturais de um parâmetro de observação (no presente método, a biomassa) e o respetivo período.
+
+**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
+
+**Rendimento**: valor de uma variável de medição no final do período de exposição menos o valor da variável de medição no início do período de exposição, que exprime o aumento da biomassa durante o ensaio.

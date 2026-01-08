@@ -131,14 +131,14 @@ O quadro 1 fornece directrizes para a selecção dos solos a utilizar nos ensaio
 
 Caso se utilizem outros tipos de solos, estes últimos devem ser caracterizados pelos mesmos parâmetros, devendo as suas propriedades apresentar uma variação semelhante à dos solos descritos no quadro 1, mesmo que não satisfaçam os critérios de forma rigorosa.
 
-| Tipo de solo | Gama de pH (em CaCl20,01 M) | Teor de carbono orgânico (%) | Teor de argila (%) | Textura [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0176) |
+| Tipo de solo | Gama de pH (em CaCl20,01 M) | Teor de carbono orgânico (%) | Teor de argila (%) | Textura [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0139) |
 | --- | --- | --- | --- | --- |
 | 1 | 4,5 - 5,5 | 1,0 - 2,0 | 65-80 | argilosa |
 | 2 | > 7,5 | 3,5 - 5,0 | 20-40 | argilo-limosa |
 | 3 | 5,5 - 7,0 | 1,5 - 3,0 | 15-25 | franco-limosa |
 | 4 | 4,0 - 5,5 | 3,0 - 4,0 | 15-30 | limosa |
-| 5 | < 4,0 - 6,0 [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0177) | < 0,5 - 1,5 [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0177) [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0178) | < 10-15 [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0177) | limo-arenosa |
-| 6 | > 7,0 | < 0,5 - 1,0 [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0177) [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0178) | 40-65 | argilo-limosa/argilosa |
+| 5 | < 4,0 - 6,0 [(^2^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0140) | < 0,5 - 1,5 [(^2^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0140) [(^3^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0141) | < 10-15 [(^2^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0140) | limo-arenosa |
+| 6 | > 7,0 | < 0,5 - 1,0 [(^2^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0140) [(^3^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0141) | 40-65 | argilo-limosa/argilosa |
 | 7 | < 4,5 | > 10 | < 10 | arenosa/limo-arenosa |
 | (^1^) Em conformidade com o sistema da FAO e dos Estados Unidos (85). (^2^) As variáveis respectivas devem, preferencialmente, exibir valores incluídos nas gamas indicadas. Todavia, caso se observem dificuldades em encontrar solos adequados, podem utilizar-se valores inferiores aos mínimos indicados. (^3^) A utilização de solos com teor de carbono orgânico inferior a 0,3 % poderá perturbar a correlação entre o referido teor e a adsorção. Recomenda-se, pois, a utilização de solos com um teor mínimo de carbono orgânico de 0,3 %. |  |  |  |  |
 
@@ -178,13 +178,17 @@ As características e limites de detecção do método analítico utilizado nos 
 
 A selecção das razões solo/solução adequadas aos estudos de adsorção/dessorção depende do coeficiente de distribuição Kd e do grau de adsorção relativa pretendido. A alteração da concentração da substância na solução determina o rigor estatístico da determinação, baseado na forma da equação de adsorção e do limite da metodologia analítica. Na prática, é conveniente adoptar uma série de razões fixas, relativamente às quais a percentagem adsorvida seja superior a 20 % e, preferentemente, a 50 % (62), devendo procurar manter-se a concentração da substância em estudo na fase aquosa a níveis que possam ser determinados com rigor. Tal facto é particularmente importante no caso de se observarem percentagens de adsorção elevadas.
 
-A estimativa do valor de Kd, quer através de estudos preliminares quer por técnicas de estimativa consagradas (apêndice 3). fornece uma abordagem conveniente da selecção das razões solo/água adequadas. A selecção de uma razão pode ser efectuada com base numa representação das razões solo/solução em função dos valores de Kd, para percentagens fixas de adsorção (figura 1), presumindo a linearidade da equação de adsorção ([^69^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0179)). A relação aplicável é obtida através do rearranjo da equação (4), de modo a obter a equação (1):
+A estimativa do valor de Kd, quer através de estudos preliminares quer por técnicas de estimativa consagradas (apêndice 3). fornece uma abordagem conveniente da selecção das razões solo/água adequadas. A selecção de uma razão pode ser efectuada com base numa representação das razões solo/solução em função dos valores de Kd, para percentagens fixas de adsorção (figura 1), presumindo a linearidade da equação de adsorção ([^64^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0142)). A relação aplicável é obtida através do rearranjo da equação (4), de modo a obter a equação (1):
 
 [1]
 
 ou, na forma logarítmica, assumíndo que R = msolo/V0 c Aeq %/100 =:
 
 [2]
+
+Razão solo/solução
+
+Coeficiente de distribuição Kd (cm^3^ g^–1^)
 
 **Figura 1.** Relação entre as razões solo/solução e Kd, para diferentes percentagens de substância em estudo adsorvida
 
@@ -232,7 +236,7 @@ a) Método paralelo: preparam-se amostras com a mesma razão solo/solução, em 
 
 b) Método sequencial: prepara-se uma única amostra em duplicado por cada razão solo/solução. A mistura é centrifugada a intervalos regulares, de modo a separar as fases. Determina-se de imediato a substância em estudo numa pequena alíquota da fase aquosa, prosseguindo-se o ensaio com a mistura original. Caso se recorra à filtração após a centrifugação, as condições do laboratório devem permitir filtrar alíquotas aquosas de volume reduzido. Recomenda-se que o volume total de alíquotas recolhidas não exceda 1 % do volume total da solução, de modo a não alterar significativamente a razão solo/solução e reduzir a massa de soluto disponível para adsorção durante o ensaio.
 
-Calcula-se a percentagem de adsorção em cada instante (ti) com base na concentração inicial nominal e na concentração determinada no instante de amostragem (tj), corrigida do valor referente à amostra em branco. A representação gráfica A, em função! do tempo (figura 1 do apêndice 5) permite obter uma estimativa do tempo necessário para atingir o patamar de equilíbrio ([^70^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0180)), bem como calcular o valor de Kd no estado de equilíbrio. Com base no valor de Kd, seleccionam-se da figura l razões solo/solução adequadas, que determinem uma percentagem de adsorção superior a 20 % e, preferentemente, superior a 50 % (61). As equações a aplicar e princípios de representação gráfica são fornecidos na secção «Apresentação dos resultados» e no apêndice 5.
+Calcula-se a percentagem de adsorção em cada instante (ti) com base na concentração inicial nominal e na concentração determinada no instante de amostragem (tj), corrigida do valor referente à amostra em branco. A representação gráfica A, em função! do tempo (figura 1 do apêndice 5) permite obter uma estimativa do tempo necessário para atingir o patamar de equilíbrio ([^65^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0143)), bem como calcular o valor de Kd no estado de equilíbrio. Com base no valor de Kd, seleccionam-se da figura l razões solo/solução adequadas, que determinem uma percentagem de adsorção superior a 20 % e, preferentemente, superior a 50 % (61). As equações a aplicar e princípios de representação gráfica são fornecidos na secção «Apresentação dos resultados» e no apêndice 5.
 
 Como referido *supra*, a representação gráfica de ou em função do tempo permite obter uma estimativa do instante em que é atingido o equilíbrio de adsorção, bem como da quantidade de substância em estudo adsorvida no estado de equilíbrio. As figuras 1 e 2 do apêndice 5 fornecem exemplos das referidas representações. O tempo necessário para atingir o equilíbrio traduz-se no tempo de que o sistema necessita para atingir o patamar de equilíbrio.
 
@@ -254,7 +258,7 @@ A percentagem de adsorção é calculada em cada instante e/ou em cada intervalo
 
 Resultados do ensaio de cinética de adsorção
 
-De modo geral, o valor linear de Kd é suficientemente preciso para descrever o comportamento do solo em termos de adsorção/dessorção (35) (78), constituindo uma expressão da mobilidade característica da substância no solo. Considera-se, por exemplo, que as substâncias com Kd ≤ 1 cm^3^ g^-1^ apresentam uma mobilidade qualitativa apreciável. Além disso, MacCall *et al.* (16) desenvolveram um método de classificação da mobilidade com base nos valores de Koc. Existem também sistemas de classificação da lixiviação baseados na relação entre Koc e DT-50 ([^71^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0181)) (32) (79).
+De modo geral, o valor linear de Kd é suficientemente preciso para descrever o comportamento do solo em termos de adsorção/dessorção (35) (78), constituindo uma expressão da mobilidade característica da substância no solo. Considera-se, por exemplo, que as substâncias com Kd ≤ 1 cm^3^ g^-1^ apresentam uma mobilidade qualitativa apreciável. Além disso, MacCall *et al.* (16) desenvolveram um método de classificação da mobilidade com base nos valores de Koc. Existem também sistemas de classificação da lixiviação baseados na relação entre Koc e DT-50 ([^66^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0144)) (32) (79).
 
 Por outro lado, de acordo com os estudos de análise de erros (61), os valores de Kd inferiores a 0,3 cm^3^ g^-1^ não podem ser estimados de forma rigorosa com base no decréscimo da concentração da fase aquosa, mesmo quando se utiliza a razão solo/solução mais favorável do ponto de vista da precisão, ou seja, 1:1. Neste caso, recomenda-se proceder à análise de ambas as fases (solo e solução).
 

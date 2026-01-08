@@ -23,7 +23,7 @@ em função do passo determinante da velocidade. Uma vez que a água se encontra
 
 kobs = k [H2O] [2]
 
-e pode ser determinada por recurso à expressão ([^*1^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0111))
+e pode ser determinada por recurso à expressão ([^*1^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0074))
 
 ln [3]
 

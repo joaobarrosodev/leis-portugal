@@ -1,61 +1,61 @@
 #### DADOS E RELATÓRIOS
 
-54. A curva de absorção do produto químico em estudo é obtida exprimindo em função do tempo a concentração do produto no interior ou à superfície dos vermes durante a fase de absorção, em escalas aritméticas. Quando a curva atinge um patamar ou estado estacionário (ver definições no apêndice 1), calcula-se o fator de bioacumulação em estado estacionário BAFss pela seguinte fração:
+30. Os dados relativos a cada espécie devem ser analisados com um método estatístico adequado. Deve registar-se o nível do efeito para uma dada concentração/dose deve ser registado, bem como a ausência de efeitos para uma dada concentração/dose (p. ex., < x % de efeitos observados a uma concentração ou dose).
 
-55. Se não for atingido estado estacionário (ou seja, se a curva não atingir um patamar), deve ser determinado o BAFK, baseado nas constantes de velocidade, em vez do BAFss, como se segue:
+31. A relação dose/resposta é estabelecida por uma equação de regressão. Pode recorrer-se a vários modelos: por exemplo, para estimar a ECx ou a EDx (ou EC25, ED25, EC50, ED50) e os respetivos limites de confiança na germinação, podem utilizar-se, entre outros, os seguintes métodos: dados quantitativos, modelos de variável dependente binária (logit ou probit), Weibull, Spearman-Karber. Para o crescimento das plântulas (peso e comprimento), em que a ECx ou a EDx representam os estádios finais, os limites de confiança podem ser estimados por recurso a um método de regressão adequado — p. ex., análise de regressão não linear de Bruce-Versteeg (25). Sempre que possível, R^2^ deve ser 0,7 — ou maior — para as espécies mais sensíveis; as concentrações selecionadas devem produzir efeitos de 20 % a 80 %. Caso se pretenda estimar a NOEC, é aconselhável a aplicação de testes estatísticos mais complexos, a selecionar com base na distribuição dos dados (26).
 
-— determina-se o fator de acumulação (BAFK) como quociente ks/ke,
+32. O relatório deve apresentar os resultados do estudo efetuado, assim como uma descrição pormenorizada das condições experimentais, uma discussão dos resultados, a análise dos dados e as conclusões retiradas da análise realizada. Devem também apresentar-se um sumário em forma tabular e um resumo dos resultados. O relatório deve incluir o seguinte:
 
-— de preferência, as velocidades de absorção e de eliminação calculam-se simultaneamente (cf. equação 11 no apêndice 2),
+— caracterização do produto químico, suas propriedades mais relevantes (por exemplo, coeficiente de partição (log Pow), solubilidade em água, pressão de vapor de água e informação sobre o seu comportamento e presença no meio ambiente, se disponível);
 
-— a constante de velocidade de eliminação (ke) é normalmente determinada a partir da curva de eliminação (ou seja, da linha que representa a concentração do produto químico nos vermes durante a fase de eliminação). A constante de velocidade de absorção (ks) é então calculada em função de ke e de um valor de Ca derivado da curva de absorção — ver no apêndice 2 uma descrição destes métodos. Para obter o fator BAFK e as constantes de velocidade ks e ke, é preferível recorrer a métodos informáticos de estimativa de parâmetros não lineares. Se, manifestamente, a curva de eliminação não obedecer a uma cinética de primeira ordem, devem ser utilizados modelos mais complexos.
+— detalhes sobre a preparação da solução e verificação das concentrações testadas, como especificado no ponto 18.
 
-56. Elementos a constar do relatório dos ensaios:
+— detalhes sobre o organismo selecionado: espécie/variedade, família a que pertence, nome comum e científico e história da aquisição da semente de forma tão detalhada quanto possível (isto é, nome do fornecedor, percentagem de germinação, dimensões da semente, número do lote, ano da semente ou em que altura do ano foi colhida, dados sobre a sua capacidade de germinação), viabilidade, etc.;
 
-— todas as informações disponíveis sobre toxicidade aguda e a longo prazo (p. ex., CEx, CLx, NOEC) para oligoquetas que vivem no solo,
+— número de espécies mono ou dicotiledóneas experimentadas;
 
-— grau de pureza, estado físico e propriedades físico-químicas — p. ex., log Kow, hidrossolubilidade,
+— critérios de seleção das espécies;
 
-— dados de identificação química: proveniência do produto químico em estudo, identidade e concentração dos solventes eventualmente utilizados,
+— descrição da forma de armazenamento, tratamento e manutenção das sementes.
 
-— se o produto químico tiver marcação radioativa, a posição precisa dos átomos marcados, a radioatividade específica e a pureza radioquímica.
+— equipamento experimental (câmaras de crescimento, fitotrões e estufas);
 
-— denominação científica, estirpe, origem, pré-tratamentos eventuais, aclimatação, idade, gama de dimensões, etc.
+— descrição das condições experimentais (p. ex., dimensões e características dos vasos e quantidades de solo);
 
-— procedimento de ensaio utilizado,
+— características do solo: textura e tipo de solo: distribuição das partículas do solo, classificação física e propriedades químicas, matéria orgânica (em %), carbono orgânico (em %) e pH;
 
-— tipo e características da iluminação utilizada e fotoperíodo(s),
+— forma de preparação do solo/substrato (solo artificial, areia e outros);
 
-— protocolo do ensaio (por exemplo, número e tamanho dos recipientes, massa de solo e espessura da camada de solo, número de replicados, número de vermes por replicado, número de concentrações de ensaio, duração da fase de absorção e da fase de eliminação, frequência da colheita de amostras),
+— descrição do meio de cultura utilizado;
 
-— justificação da escolha do material dos recipientes de ensaio,
+— aplicação do produto químico: descrição do método de aplicação, descrição do equipamento, dose e volumes aplicados — incluindo a verificação do produto químico —, descrição do método de calibração e das condições ambientais durante a aplicação;
 
-— método de preparação e aplicação do produto químico em estudo e razões da escolha desse método,
+— condições de crescimento: intensidade luminosa (isto é, PAR, radiação fotossinteticamente ativa), fotoperíodo, temperaturas máxima e mínima, método e esquema de rega, fertilização;
 
-— concentrações de ensaio nominais, bem como as médias e os desvios-padrão dos valores medidos nos recipientes de ensaio e o método de obtenção desses valores,
+— número de sementes por vaso, número de plantas por dose, número de replicados (vasos) por concentração experimentada;
 
-— origem dos componentes do solo artificial ou — se se utilizar um meio natural — origem do solo, descrição de eventuais pré-tratamentos, resultados dos controlos (sobrevivência, evolução da biomassa, reprodução), características do solo — pH, teor de carbono orgânico total, distribuição granulométrica (percentagem de areia, de limo e de argila), capacidade máxima de retenção de água, teor percentual de água no início e no final do ensaio e quaisquer outras medições efetuadas,
+— tipo e número de controlos (controlo negativo/positivo, controlo do solvente se utilizado);
 
-— explicação do tratamento das amostras de solo e de vermes, incluindo elementos sobre a preparação, a armazenagem, os procedimentos de enriquecimento do solo com o produto químico em estudo, a extração, os procedimentos de análise (e sua precisão) do produto químico nos vermes e no solo, o teor de lípidos (se for medido) e as recuperações do produto químico em estudo.
+— duração do ensaio.
 
-— mortalidade dos vermes de controlo e dos vermes de cada recipiente de ensaio e eventuais comportamentos anormais observados (por exemplo, os vermes evitam o solo, não se verifica a reprodução de vermes da família *Enchytraeidae* num ensaio de bioacumulação, etc.),
+— tabela de todos os extremos para cada replicado, concentração/dose experimentada e espécies;
 
-— quociente entre massa seca e massa húmida, quer do solo quer dos organismos sujeitos ao ensaio (útil para a normalização),
+— número e percentagem de plantas germinadas comparados com o controlo;
 
-— massa húmida dos vermes em cada tempo de colheita de amostras; no caso das minhocas, a massa húmida no início do ensaio e em cada tempo de colheita de amostras antes e depois da purga do trato digestivo,
+— medições de biomassa (peso seco ou fresco dos rebentos) das plantas, expressa em percentagem relativa ao controlo;
 
-— teor de lípidos dos organismos sujeitos ao ensaio (se for medido),
+— comprimento dos rebentos das plantas, expressa em percentagem relativa ao controlo, se aplicável;
 
-— curvas indicando a cinética de absorção e de eliminação do produto químico nos vermes e o intervalo de tempo até ao estado estacionário,
+— percentagem das alterações morfológicas observáveis e uma descrição quantitativa e qualitativa das alterações morfológicas (clorose, necrose, murchidão, deformações das folhas e dos pecíolos, assim como, a ausência de efeitos) provocadas pelo produto químico, em comparação com o controlo;
 
-— Ca e Cs (com desvio-padrão e intervalo, se for caso disso) para cada tempo de colheita de amostras (Ca expressa em g por kg de massa húmida e de massa seca do corpo inteiro; Cs expressa em g por kg de massa húmida e por kg de massa seca do solo). Se for necessário um fator de acumulação biota-solo (BSAF) (por exemplo, para comparação dos resultados de dois ou mais ensaios realizados em animais com diferentes teores de lípidos), Ca pode também ser expressa em g por kg de lípidos do organismo e Cs pode ser expressa em g por kg de carbono orgânico do solo,
+— descrição dos critérios e dos seus intervalos utilizados para qualificar os danos observados, se isso for possível;
 
-— BAF (expresso em kg de solo por kg de vermes), constante de velocidade de absorção do solo (ks, expressa em g de solo por kg de vermes por dia) e constante de velocidade de eliminação (ke, expressa em dia^–1^); adicionalmente, pode indicar-se o BSAF (expresso em kg de carbono orgânico do solo por kg de lípidos dos vermes),
+— no caso dos ensaios com uma única concentração, deve apresentar-se a percentagem de dados observados;
 
-— se tiverem sido medidas: percentagens do produto químico parental, dos metabolitos deste e dos resíduos ligados (ou seja, percentagem do produto químico em estudo que não pode ser extraído por métodos de extração comuns) detetadas no solo e nos animais sujeitos ao ensaio,
+— valores de ECx ou EDx (por exemplo, EC25, ED25, EC50, ED50) e seus limites de confiança. Quando se realiza uma análise de regressão, apresentar o erro-padrão da equação de regressão e o erro-padrão de cada parâmetro individual (por exemplo, declive, ordenada na origem);
 
-— métodos utilizados para as análises estatísticas dos dados.
+— valores de NOEC (e LOEC), se calculados;
 
-— coerência dos resultados com os critérios de validade referidos no ponto 17,
+— descrição dos métodos estatísticos e pressupostos utilizados;
 
-— resultados inesperados ou inabituais — por exemplo, eliminação incompleta do produto químico pelos animais sujeitos ao ensaio.
+— gráficos de dados e relação dose/resposta para as espécies testadas.

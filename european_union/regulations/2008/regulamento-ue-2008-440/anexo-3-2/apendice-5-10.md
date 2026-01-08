@@ -10,7 +10,7 @@ Este apêndice visa descrever os procedimentos que precedem a determinação qua
 
 4. Após pesagem, colocam-se ambas as partes em tubos adequados (por exemplo tubos de Eppendorf de 1,5 ml) e congela-se a – 80 °C até à homogeneização ou procede-se a homogeneização imediata sobre gelo com dois pilões de plástico. (Podem ser utilizados outros métodos, se forem realizados sobre gelo e deles resultar uma massa homogénea). **Importante:** *É necessário numerar corretamente os tubos, a fim de que a cabeça e a cauda de cada peixe possam ser relacionadas com o resto do corpo correspondente, utilizado na histologia das gónadas.*
 
-5. Uma vez homogeneizada a massa, adiciona-se uma quantidade de **tampão de homogenização** ([^*5^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0242)) gelado correspondente a quatro a dez vezes o peso dos tecidos. A mistura deve continuar a ser homogeneizada com os pilões até o estar completamente. **Nota importante:** *É necessário utilizar pilões novos para cada peixe.*
+5. Uma vez homogeneizada a massa, adiciona-se uma quantidade de **tampão de homogenização** ([^*5^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0205)) gelado correspondente a quatro a dez vezes o peso dos tecidos. A mistura deve continuar a ser homogeneizada com os pilões até o estar completamente. **Nota importante:** *É necessário utilizar pilões novos para cada peixe.*
 
 6. Colocam-se as amostras em gelo até à centrifugação a **4 °C**, durante 30 minutos, a 50 000 g.
 

@@ -1,35 +1,9 @@
 #### Apêndice 1
 
-Unidade de Husmann
+1) Gobas F.A.P.C., de Wolf W., Burkhard L.P., Verbruggen E. e Plotzke K. (2009), Revisiting bioaccumulation criteria for POPs and PBT assessments. Integr. Environ. Assess. Manag. 5: 624-637.
 
-A. Tanque de armazenagem
+2) Capítulo A.8 do presente anexo, *Coeficiente de partição (n-octanol/água): Método de agitação do recipiente*
 
-B. Bomba doseadora
+3) Capítulo A.24 do presente anexo, *Coeficiente de partição (n-octanol/água), Método de HPLC*.
 
-C. Câmara de arejamento (capacidade 3 l)
-
-D. Tanque de decantação
-
-E. Bomba de ar comprimido
-
-F. Tanque de recolha
-
-G. Arejador
-
-H. Medidor do caudal de ar
-
-Vaso poroso
-
-A. Tanque de armazenagem
-
-B. Bomba de dosagem
-
-C. Tanque poroso de arejamento
-
-D. Recipiente exterior impermeável
-
-E. Tanque de recolha
-
-F. Difusor
-
-G. Caudalímetro de ar
+4) Capítulo A.23 do presente anexo, *Coeficiente de partição (1-octanol/água): Método de agitação lenta*.

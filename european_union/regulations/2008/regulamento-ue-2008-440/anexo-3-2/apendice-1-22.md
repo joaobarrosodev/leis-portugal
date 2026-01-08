@@ -1,51 +1,27 @@
 #### Apêndice 1
 
-Para efeitos do presente método de ensaio, utilizam-se as seguintes definições e abreviaturas:
+**Ingrediente ativo (ou substância ativa)**: material destinado a produzir um efeito biológico específico (p. ex., combate aos insetos e às doenças das plantas, controlo das sementes na zona de tratamento); também designado por ingrediente tecnicamente ativo ou substância tecnicamente ativa.
 
-**Biomassa**: peso seco da matéria viva presente numa população. No presente ensaio, utilizam-se algumas formas alternativas de medição da biomassa, como o número ou a área das frondes, sendo o termo «biomassa» utilizado também para essas medições alternativas.
+**Produto químico**: uma substância ou mistura.
 
-**Produto químico**: substância ou mistura.
+**Produtos para proteção de plantas, ou produtos fitofarmacêuticos, ou pesticidas**: produtos com uma actividade biológica específica, utilizados intencionalmente para proteger as culturas alimentares das pestes (p. ex., doenças provocadas por fungos, insectos e plantas competidoras).
 
-**Clorose**: amarelecimento do tecido das frondes.
+**ECx (concentração com x % de efeitos) ou ERx (dose com x % de efeitos)**: concentração ou dose que produz uma alteração indesejável de x % no parâmetro-alvo do ensaio, relativamente ao controlo (p. ex., uma redução de 25 % ou de 50 % na germinação, no peso dos rebentos, no número de plantas presentes no final, ou um aumento dos danos observados, constituem, respetivamente, uma EC25/ER25 ou EC50/ER50).
 
-**Clone**: organismo ou célula obtido a partir de um único indivíduo por reprodução assexuada. Os indivíduos de um mesmo clone são, portanto, geneticamente idênticos.
+**Germinação**: aparecimento dos cotilédones acima da superfície do solo.
 
-**Colónia**: agregado de frondes (geralmente 2 a 4) progenitoras e descendentes, ligadas entre si. As colónias são por vezes designadas por «planta».
+**Formulação**: produto de formulação comercial que contém a substância ativa (ingrediente ativo); também designado por preparação final ([^89^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0185)) ou produto para utilização final.
 
-**ECx**: concentração do produto químico em estudo que, dissolvida no meio de ensaio, resulta numa redução de x % (por exemplo, 50 %) do crescimento da *Lemna*, após um determinado período de exposição (que deve ser explicitamente mencionado nos casos em que se afaste da duração total ou normal do ensaio). A fim de indicar de forma inequívoca se o valor de EC se refere à taxa de crescimento ou ao rendimento, utiliza-se o símbolo «ErC» no primeiro caso e o símbolo «EyC» no segundo, seguidos da designação da variável de medição utilizada: por exemplo, ErC (número de frondes).
+**LOEC (menor concentração comnefeitos observados)**: concentração mais baixa do produto químico em estudo à qual se observa um efeito. No presente ensaio, a concentração correspondente à LOEC tem um efeito estatisticamente significativo (p < 0,05) num dado período de exposição, comparativamente com o controlo, e é mais elevada que a NOEC.
 
-**Ensaio em contínuo**: ensaio em que a solução em estudo é continuamente substituída.
+**Plantas não-alvo**: plantas exteriores à zona-alvo. No caso dos produtos para proteção de plantas cultivadas destinadas à alimentação, refere-se às plantas situadas fora da zona de tratamento.
 
-**Fronde**: estrutura individual/única, em forma de «folha», de um espécime de lentilha-d'água. Trata-se da menor unidade, ou seja, indivíduo, capaz de reprodução.
+**NOEC (concentração sem efeitos observados)**: concentração mais elevada do produto químico em estudo à qual não se observam efeitos. No presente ensaio, a concentraçao correspondente à NOEC não produz efeitos estatisticamante significativos (p < 0,05), num dado período de exposição, comparativamente com o controlo.
 
-**Giba**: fronde que apresenta um aspeto irregular ou inchado.
+**Fitotoxicidade**: Desvios prejudiciais (medidos e por constatação visual) à morfologia e ao crescimento normais da planta em resposta a um determinado produto químico.
 
-**Crescimento**: aumento da variável de medição, que pode ser o número, o peso seco, o peso húmido ou a área das frondes, ao longo do período de ensaio.
+**Replicado**: unidade experimental que representa o controlo e/ou os tratamentos. Nestes estudos, o vaso é definido como o replicado.
 
-**Taxa de crescimento** (taxa média de crescimento específico): aumento logarítmico da biomassa durante o período de exposição.
+**Avaliação visual**: classificação das alterações visuais com base em observações da planta, vigor, malformações, clorose, necrose e sua aparência geral, quando comparada com o controlo.
 
-**Menor concentração com efeito observável (LOEC)**: concentração mais baixa à qual se observa que o produto químico em estudo tem um efeito estatisticamente significativo (p < 0,05) de redução do crescimento, quando comparada com o controlo, para um determinado período de exposição. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior ao verificado com a LOEC. Se estas duas condições não puderem ser satisfeitas, deve fornecer-se uma explicação circunstanciada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
-
-**Variável de medição**: qualquer tipo de variável que seja medida para permitir a determinação do ponto final do ensaio, utilizando uma ou mais variáveis de resposta. No presente método, o número, a área, o peso fresco e o peso seco das frondes são variáveis de medição.
-
-**Monocultura**: cultura com uma única espécie de planta.
-
-**Necrose**: tecido de fronde morto (ou seja, branco ou empapado em água).
-
-**Concentração sem efeitos observáveis (NOEC)**: concentração de ensaio imediatamente inferior à LOEC.
-
-**Fenótipo**: características observáveis de um organismo, determinadas pela interação dos seus genes com o ambiente em que vive.
-
-**Variáveis de resposta**: variáveis de estimação da toxicidade, derivadas de qualquer dos parâmetros medidos que descrevem a biomassa nos diferentes métodos de cálculo. No presente método, as taxas de crescimento e o rendimento são variáveis de resposta derivadas de variáveis de medição como o número, a área, o peso fresco ou o peso seco das frondes.
-
-**Ensaio semiestático (com renovação)**: ensaio em que a solução de ensaio é periodicamente substituída, em momentos específicos do ensaio.
-
-**Ensaio estático**: método de ensaio durante o qual não há renovação da solução de ensaio.
-
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
-
-**Ponto final do ensaio**: descreve, em termos gerais, o fator que será alterado pelo produto químico em estudo, por comparação com o controlo, e cuja identificação é o objetivo do ensaio. No presente método, o ponto final é a inibição do crescimento, que pode ser expressa por diferentes variáveis de resposta, baseadas em uma ou mais variáveis de medição.
-
-**Meio de ensaio**: meio sintético completo de crescimento em que as plantas de ensaio são cultivadas quando expostas ao produto químico em estudo. Em geral, o produto químico em estudo é dissolvido no meio de ensaio.
-
-**Rendimento**: valor de uma variável de medição que exprime a diferença entre a biomassa no final do período de exposição e o valor dessa variável de medição no início do período de exposição.
+**Produto químico em estudo**: Qualquer substância ou mistura testada pelo presente protocolo.

@@ -1,77 +1,55 @@
 ### REFERÊNCIAS
 
-1. OCDE (1998). Report of the First Meeting of the OECD Endocrine Disrupter Testing and Assessment (EDTA) Task Force, 10 e 11 de março de 1998. ENV/MC/CHEM/RA(98)5.
+1. OCDE (1998). Report of the First Meeting of the OECD Endocrine Disrupter Testing and Assessment (EDTA) Task Force. 10 e 11 de março de 1998. ENV/MC/CHEM/RA(98)5.
 
-2. OCDE (2003). Detailed Background Review of the Uterotrophic Bioassay: Summary of the Available Literature in Support of the Project of the OECD Task Force on Endocrine Disrupters Testing and Assessment (EDTA) to Standardise and Validate the Uterotrophic Bioassay. OECD Environment, Health and Safety Publications Series on Testing and Assessment No. 38. ENV/JM/MONO(2003)1.
+2. Dorfman R.I. (1962). Standard methods adopted by official organization. Academic Press, NY.
 
-3. Owens J.W., Ashby J. (2002). Critical Review and Evaluation of the Uterotrophic Bioassay for the Identification of Possible Estrogen Agonists and Antagonists: In Support of the Validation of the OECD Uterotrophic Protocols for the Laboratory Rodent. *Crit. Rev. Toxicol.* 32:445-520.
+3. Gray L.E. Jr., Furr J., Ostby J.S. (2005). Hershberger assay to investigate the effects of endocrine disrupting compounds with androgenic and antiandrogenic activity in castrate-immature male rats. Em: *Current Protocols in Toxicology* 16.9.1-16.9.15. J Wiley and Sons Inc.
 
-4. OCDE (2006). OECD Report of the Initial Work Towards the Validation of the Rodent Uterotrophic Assay — Phase 1. OECD Environmental Health and Safety Publication Series on Testing and Assessment No. 65. ENV/JM/MONO(2006)33.
+4. OCDE (2006). Final OECD report of the initial work towards the validation of the rat Hershberger assay. Phase 1. Androgenic response to testosterone propionate and anti-androgenic effects of flutamide. Environmental Health and Safety, Monograph Series on Testing and Assessment N.º 62. ENV/JM/MONO(2006)30.
 
-5. Kanno, J., Onyon L., Haseman J., Fenner-Crisp P., Ashby J., Owens W. (2001). The OECD program to validate the rat uterotrophic bioassay to screen compounds for in vivo estrogenic responses: Phase 1. *Environ Health Perspect.* 109:785-94.
+5. OCDE (2008). Report of the OECD Validation of the Rat Hershberger Bioassay: Phase 2: Testing of Androgen Agonists, Androgen Antagonists and a 5a-Reductase Inhibitor in Dose Response Studies by Multiple Laboratories. Environmental Health and Safety, Monograph Series on Testing and Assessment N.º 86. ENV/JM/MONO(2008)3.
 
-6. OCDE (2006). OECD Report of the Validation of the Rodent Uterotrophic Bioassay: Phase 2 — Testing of Potent and Weak Oestrogen Agonists by Multiple Laboratories. OECD Environmental Health and Safety Publication Series on Testing and Assessment No. 66. ENV/JM/MONO(2006)34.
+6. OCDE (2007). Report of the Validation of the Rat Hershberger Assay: Phase 3: Coded Testing of Androgen Agonists, Androgen Antagonists and Negative Reference Chemicals by Multiple Laboratories. Surgical Castrate Model Protocol. Environmental Health and Safety, Monograph Series on Testing and Assessment N.º 73. ENV/JM/MONO(2007)20.
 
-7. Kanno J., Onyon L., Peddada S., Ashby J., Jacob E., Owens W. (2003). The OECD program to validate the rat uterotrophic bioassay: Phase Two — Dose Response Studies. *Environ. Health Persp.* 111:1530-1549.
+7. Owens, W., Zeiger E., Walker M., Ashby J., Onyon L., Gray, Jr., L.E. (2006). The OECD programme to validate the rat Hershberger bioassay to screen compounds for in vivo androgen and antiandrogen responses. Phase 1: Use of a potent agonist and a potent antagonist to test the standardized protocol. *Env. Health Persp.* 114:1265-1269.
 
-8. Kanno J., Onyon L., Peddada S., Ashby J., Jacob E., Owens W. (2003). The OECD program to validate the rat uterotrophic bioassay: Phase Two — Coded Single Dose Studies. *Environ. Health Persp.* 111:1550-1558.
+8. Owens W., Gray L.E., Zeiger E., Walker M., Yamasaki K., Ashby J., Jacob E. (2007). The OECD program to validate the rat Hershberger bioassay to screen compounds for in vivo androgen and antiandrogen responses: phase 2 dose-response studies. *Environ Health Perspect.* 115(5):671-8.
 
-9. Owens W., Ashby J., Odum J., Onyon L. (2003). The OECD program to validate the rat uterotrophic bioassay: Phase Two — Dietary phytoestrogen analyses. *Environ. Health Persp.* 111:1559-1567.
+9. Korenchevsky V. (1932). The assay of testicular hormone preparations. *Biochem J.* 26:413-422.
 
-10. Ogasawara Y., Okamoto S., Kitamura Y., Matsumoto K. (1983). Proliferative pattern of uterine cells from birth to adulthood in intact, neonatally castrated, and/or adrenalectomized mice assayed by incorporation of [I^125^]iododeoxyuridine. *Endocrinology* 113:582-587.
+10. Korenchevsky V., Dennison M., Schalit R. (1932). The response of castrated male rats to the injection of the testicular hormone. *Biochem J.* 26:1306-1314.
 
-11. Branham W.S., Sheehan D.M., Zehr D.R., Ridlon E., Nelson C.J. (1985). The postnatal ontogeny of rat uterine glands and age-related effects of 17b-estradiol. *Endocrinology* 117:2229-2237.
+11. Eisenberg E., Gordan G.S. (1950). The levator ani muscle of the rat as an index of myotrophic activity of steroidal hormones. *J. Pharmacol. Exp. Therap.* 99:38-44.
 
-12. Schlumpf M., Berger L., Cotton B., Conscience-Egli M., Durrer S., Fleischmann I., Haller V., Maerkel K., Lichtensteiger W. (2001). Estrogen active UV screens. *SÖFW-J.* 127:10-15.
+12. Eisenberg E., Gordan G.S., Elliott H.W. (1949). Testosterone and tissue respiration of the castrate male rat with a possible test for mytrophic activity. *Endocrinology* 45:113-119.
 
-13. Zarrow M.X., Lazo-Wasem E.A., Shoger R.L. (1953). Estrogenic activity in a commercial animal ration. *Science* 118:650-651.
+13. Hershberger L., Shipley E., Meyer R. (1953). Myotrophic activity of 19-nortestosterone and other steroids determined by modified levator ani muscle method. *Proc. Soc. Exp. Biol. Med.* 83:175-180.
 
-14. Drane H.M., Patterson D.S.P., Roberts B.A., Saba N. (1975). The chance discovery of oestrogenic activity in laboratory rat cake. *Fd. Cosmet. Toxicol.* 13:425-427.
+14. Hilgar A.G., Vollmer E.P. (1964). Endocrine bioassay data: Androgenic and myogenic. United States Public Health Service, Washington DC.
 
-15. Boettger-Tong H., Murphy L., Chiappetta C., Kirkland J.L., Goodwin B., Adlercreutz H., Stancel G.M., Makela S. (1998). A case of a laboratory animal feed with high estrogenic activity and its impact on *in vivo* responses to exogenously administered estrogens. *Environ. Health Perspec.* 106:369-373.
+15. Dorfman R.I. (1969). Androgens and anabolic agents. Em: Methods in Hormone Research, volume IIA. (Dorfman R.I., editores). New York:Academic Press, 151-220.
 
-16. OCDE (2007). Additional data supporting the Test Guideline on the Uterotrophic Bioassay in rodents. OECD Environmental Health and Safety Publication Series on Testing and Assessment No. 67.
+16. Massaro E.J. (2002). Handbook of Neurotoxicology, volume I. New York:Humana Press, p. 38.
 
-17. Degen G.H., Janning P., Diel P., Bolt H.M. (2002). Estrogenic isoflavones in rodent diets. *Toxicol. Lett.* 128:145-157.
+17. OCDE (2000). Guidance document on the recognition, assessment and use of clinical signs as humane endpoints for experimental animals used in safety evaluation. Environmental Health and Safety Monograph Series on Testing and Assessment No 19. ENV/JM/MONO(2000)7.
 
-18. Wade M.G., Lee A., McMahon A., Cooke G., Curran I. (2003). The influence of dietary isoflavone on the uterotrophic response in juvenile rats. *Food Chem. Toxicol.* 41:1517-1525.
+18. OCDE (1982). Organization for Economic Co-operation and Development — Principles of Good Laboratory Practice. ISBN 92-64-12367-9. Paris.
 
-19. Yamasaki K., Sawaki M., Noda S., Wada T., Hara T., Takatsuki M. (2002). Immature uterotrophic assay of estrogenic compounds in rats given different phytoestrogen content diets and the ovarian changes in the immature rat uterotrophic of estrogenic compounds with ICI 182,780 or antide. *Arch. Toxicol.* 76:613-620.
+19. OCDE (2008). Acute oral toxicity — up-and-down procedure. OECD Guideline for the testing of chemicals No 425.
 
-20. Thigpen J.E., Haseman J.K., Saunders H.E., Setchell K.D.R., Grant M.F., Forsythe D. (2003). Dietary phytoestrogens accelerate the time of vaginal opening in immature CD-1 mice. *Comp. Med.* 53:477-485.
+20. OCDE (2001). Guidance document on acute oral toxicity. Environmental Health and Safety Monograph Series on Testing and Assessment No 24. ENV/JM/MONO(2001)4.
 
-21. Ashby J., Tinwell H., Odum J., Kimber I., Brooks A.N., Pate I., Boyle C.C. (2000). Diet and the aetiology of temporal advances in human and rodent sexual development. *J. Appl. Toxicol.* 20:343-347.
+21. Supplemental materials for Owens et al. (2006). The OECD programme to validate the rat Hershberger bioassay to screen compounds for in vivo androgen and antiandrogen responses. Phase 1: Use of a potent agonist and a potent antagonist to test the standardized protocol. *Env. Health Persp.* 114:1265-1269. Ver a secção II: The dissection guidance provided to the laboratories: http://www.ehponline.org/docs/2006/8751/suppl.pdf
 
-22. Thigpen J.E., Lockear J., Haseman J., Saunders H.E., Caviness G., Grant M.F., Forsythe D.B. (2002). Dietary factors affecting uterine weights of immature CD-1 mice used in uterotrophic bioassays. *Cancer Detect. Prev.* 26:381-393.
+22. Korea Food and Drug Administration. Visual reference guide on Hershberger assay procedure, including a dissection video: http://rndmoa.kfda.go.kr/endocrine/reference/education_fr.html
 
-23. Thigpen J.E., Li L.-A., Richter C.B., Lebetkin E.H., Jameson C.W. (1987). The mouse bioassay for the detection of estrogenic activity in rodent diets: I. A standardized method for conducting the mouse bioassay. *Lab. Anim. Sci.* 37:596-601.
+23. OCDE (2008). Background Review Document on the Rodent Hershberger Bioassay. Environmental Health and Safety Monograph Series on Testing and Assessment No 90. ENV/JM/MONO(2008)17.
 
-24. OCDE (2008). Acute oral toxicity — up-and-down procedure. OECD Guideline for the Testing of Chemicals No 425. Paris.
+24. OCDE (2008). Draft Validation report of the Intact, Stimulated, Weanling Male Rat Version of the Hershberger Bioassay.
 
-25. OCDE (2000). Guidance document on the recognition, assessment and use of clinical signs as humane endpoints for experimental animals used in safety evaluation. Environmental Health and Safety Monograph Series on Testing and Assessment No 19. ENV/JM/MONO(2000)7.
+25. OCDE (2009). Guidance Document on the Weanling Hershberger Bioassay in rats: A shortterm screening assay for (anti)androgenic properties. Series on Testing and Assessment, Number 115.
 
-26. OCDE (2001). Guidance document on acute oral toxicity. Environmental Health and Safety Monograph Series on Testing and Assessment No 24. ENV/JM/MONO(2001)4.
+26. Diretiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos (JO L 276 de 20.10.2010, p. 33).
 
-27. Bulbring, E., Burn, J.H. (1935). The estimation of oestrin and of male hormone in oily solution. *J. Physiol.* 85:320-333.
-
-28. Dorfman, R.I., Gallagher, T.F. Koch, F.C. (1936). The nature of the estrogenic substance in human male urine and bull testis. *Endocrinology* 19:33-41.
-
-29. Reel, J.R., Lamb IV, J.C., Neal, B.H. (1996). Survey and assessment of mammalian estrogen biological assays for hazard characterization. *Fundam. Appl. Toxicol.* 34:288-305.
-
-30. Jones, R.C., Edgren, R.A. (1973). The effects of various steroid on the vaginal histology in the rat. *Fertil. Steril.* 24:284-291.
-
-31. OCDE (1982). Organization for Economic Co-operation and Development — Principles of Good Laboratory Practice. ISBN 92-64-12367-9. Paris.
-
-32. Dorfman R.I. (1962). Methods in Hormone Research, volume II, parte IV: Standard Methods Adopted by Official Organization. Academic Press, Nova Iorque.
-
-33. Thigpen J. E. *et al.*, (2004). Selecting the appropriate rodent diet for endocrine disruptor research and testing studies. *ILAR J.* 45(4):401-416.
-
-34. Gray L.E., Ostby J. (1998). Effects of pesticides and toxic substances on behavioral and morphological reproductive development: endocrine versus non-endocrine mechanism. *Toxicol. Ind. Health* 14(1-2):159-184.
-
-35. Booth A.N., Bickoff E.M., Kohler G.O. (1960). Estrogen-like activity in vegetable oils and mill by-products. *Science* 131:1807-1808.
-
-36. Kato H., Iwata T., Katsu Y., Watanabe H., Ohta Y., Iguchi T. (2004). Evaluation of estrogenic activity in diets for experimental animals using in vitro assay. *J. Agric. Food Chem.* 52, 1410-1414.
-
-37. OCDE (2007). Guidance Document on the Uterotrophic Bioassay Procedure to Test for Antioestrogenicity. Series on Testing and Assessment, No. 71.
-
-38. Diretiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos (JO L 276 de 20.10.2010, p. 33).
+27. Os seguintes capítulos do presente anexo:

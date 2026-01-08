@@ -1,41 +1,53 @@
-#### PROTOCOLO DE ENSAIO
+#### Protocolo de ensaio
 
-26. Nas etapas iniciais a seguir descritas, é importante utilizar técnicas que reduzam ao mínimo praticável o contacto entre as lamas digeridas e oxigénio; por exemplo, pode ser necessário trabalhar em atmosfera de azoto numa câmara com luvas e/ou purgar as garrafas com azoto (4).
+Elaboração de um método analítico adequado
 
-27. Preparam-se, pelo menos, recipientes em triplicado [ver o ponto 13, alínea b)] para a substância em estudo, o branco, a substância de referência e a experiência de verificação do poder inibidor (se for caso disso), assim como das câmaras de controlo da pressão (facultativo) (ver os pontos 7 e 19 a 21). Podem igualmente ser preparados recipientes adicionais para avaliação da biodegradação primária por meio de análises específicas da substância em estudo. Desde que os volumes livres acima da superfície do líquido sejam homogéneos, pode utilizar-se a mesma série de brancos para estudar várias substâncias no mesmo ensaio.
+Estudo preliminar
 
-28. Prepara-se o inóculo diluído antes de o transferir para os recipientes (recorrendo, por exemplo, a uma pipeta de boca larga). Transferem-se alíquotas de inóculo bem misturado (ponto 25), para que a concentração total de sólidos seja a mesma em todos os recipientes (entre 1 g/l e 3 g/l). Ajusta-se, se necessário, o pH a 7 ± 0,2 e adicionam-se em seguida as soluções de reserva da substância em estudo e da substância de referência, pela via mais adequada (ponto 19).
+Cinética de adsorção
 
-29. A concentração experimental de carbono orgânico situa-se normalmente entre 20 mg/l e 100 mg/l (ponto 4). Se a substância em estudo for tóxica, reduz-se a concentração experimental a 20 mg de C/l — ou mesmo mais, caso se pretenda medir apenas a biodegradação primária, por meio de análises específicas. Importa ter presente que a variabilidade dos resultados do ensaio aumenta a baixas concentrações experimentais.
+isotérmicas de adsorção
 
-30. Nos recipientes do branco, em vez de solução, suspensão ou emulsão de reserva, adiciona-se uma quantidade equivalente do veículo utilizado para a substância em estudo. Se a substância em estudo tiver sido adicionada por meio de filtros de fibra de vidro ou de solventes orgânicos, adiciona-se aos brancos um filtro ou um volume de solvente equivalente ao evaporado. Prepara-se um replicado adicional com a substância em estudo para determinação do valor do pH. Se necessário, ajusta-se o pH a 7 ± 0,2 com pequenas quantidades de um ácido ou de uma base minerais diluídos. Adicionam-se as mesmas quantidades de agentes neutralizantes a todos os recipientes de ensaio. Estas adições não devem ser necessárias porque o pH das soluções de reserva da substância em estudo e da substância de referência foi previamente ajustado (ver os pontos 19 e 20). Caso se pretenda medir a biodegradação primária, colhe-se uma amostra adequada no recipiente destinado à verificação do pH, ou num recipiente de ensaio adicional, e determina-se a concentração da substância em estudo por meio de análises específicas. Se as misturas reacionais forem agitadas (facultativo), colocam-se barras magnéticas revestidas em todos os recipientes.
+Cinética de adsorção
 
-31. É necessário que o volume total de líquido, V1, e o volume do espaço livre acima da superfície do líquido, Vh, sejam idênticos em todos os recipientes (anotar e registar os valores de V1 e Vh). Fecha-se hermeticamente cada recipiente com um septo estanque a gases e transferem-se os recipientes da câmara de luvas (ver o ponto 26) para o incubador [ver o ponto 13, alínea a)].
+Isotérmicas de adsorção
 
-32. No caso das substâncias pouco hidrossolúveis, pesam-se quantidades adequadas das substâncias em causa e adicionam-se diretamente aos recipientes já preparados. Se for necessário utilizar um solvente (ver o ponto 19), transfere-se a solução ou suspensão da substância em estudo para recipientes vazios. Se possível, evapora-se o solvente passando uma corrente de azoto através dos recipientes e adicionam-se em seguida os outros ingredientes, nomeadamente as lamas diluídas (ponto 25) e a água desoxigenada necessárias. Prepara-se igualmente uma experiência adicional de controlo do solvente (ver o ponto 19). A norma ISO 10634 (13) apresenta outros métodos de adição de substâncias insolúveis. Se for de prever que o pH inicial não exceda 7 ± 1, as quantidades necessárias de substâncias em estudo líquidas podem ser introduzidas com uma seringa em recipientes já completamente preparados e hermeticamente fechados; caso contrário, procede-se como foi descrito (ponto 19).
+Disponível?
 
-33. Incubam-se os recipientes preparados, a 35 °C ± 2 °C, durante cerca de uma hora, para que atinjam o equilíbrio, e liberta-se o excesso de gases para a atmosfera, por exemplo agitando os recipientes um a um, introduzindo a seringa do manómetro [ponto 13, alínea c)] através do septo e abrindo a válvula, até o manómetro indicar o valor zero. Se, nesta fase, ou quando das medições intermédias, a pressão no espaço livre acima da superfície do líquido for inferior à pressão atmosférica, é necessário injetar azoto para restabelecer a pressão atmosférica. Em seguida, fecha-se a válvula [ponto 13, alínea c)] e continua a incubar-se na obscuridade, procedendo de modo que todas as partes dos recipientes sejam mantidas à temperatura de digestão. Após 24-48 horas de incubação, examinam-se os recipientes. Rejeitam-se os que apresentem uma coloração rosa distinta no líquido sobrenadante, reveladora da mudança de cor da resazurina (ponto 16), indicativa da presença de oxigénio (ver o ponto 50). Embora o sistema possa tolerar pequenas quantidades de oxigénio, concentrações mais elevadas podem inibir fortemente a biodegradação anaeróbia. É aceitável a rejeição esporádica de um dos recipientes de um triplicado, mas a necessidade de rejeições mais frequentes exige uma verificação dos protocolos experimentais e a repetição do ensaio.
+Fim do processo
 
-34. Mistura-se cuidadosamente o conteúdo de cada recipiente por meio do agitador magnético ou agitando o próprio recipiente, durante alguns minutos, pelo menos duas ou três vezes por semana e pouco antes de cada medição de pressão. A agitação volta a dispersar o inóculo na suspensão e promove o equilíbrio gasoso. É necessário que as medições de pressão sejam efetuadas com rapidez, para evitar que a temperatura dos recipientes de ensaio baixe e origine leituras erradas. Ao medir a pressão, há que manter a totalidade do recipiente de ensaio, incluindo o espaço livre acima da superfície do líquido, à temperatura de digestão. Para medir a pressão gasosa, pode, por exemplo, introduzir-se através do septo a agulha de uma seringa [ponto 13, alínea c] ligada ao manómetro. Há que tomar as precauções necessárias para evitar a entrada de água na agulha. Se isso acontecer, secam-se as partes húmidas e utiliza-se outra agulha. Mede-se a pressão em milibares (ponto 42). Pode medir-se periodicamente a pressão gasosa nos recipientes (por exemplo semanalmente) e, facultativamente, libertar-se o excesso de gases para a atmosfera. Em alternativa, mede-se a pressão apenas no final do ensaio, para determinar a quantidade de biogás produzida.
+2 solos
 
-35. Recomenda-se a realização de leituras intermédias da pressão gasosa, pois o aumento da pressão dá indicações quanto ao momento de pôr termo ao ensaio e permite seguir a cinética do processo (ver o ponto 6).
+Selecção das razões solo/solução adequadas
 
-36. Normalmente, põe-se termo ao ensaio após 60 dias de incubação, a menos que a curva de biodegradação obtida a partir das medições de pressão atinja antes um patamar (fase na qual a degradação máxima já foi atingida e a curva de biodegradação estabilizou). Se o valor correspondente ao patamar for inferior a 60 %, a interpretação é problemática, pois um resultado deste tipo é indicativo de mineralização parcial da molécula ou da ocorrência de um erro. Se, no final do período normal de incubação, persistir a produção de gases mas não se tiver manifestamente atingido um patamar, é de ponderar a continuação do ensaio, para verificar se a curva de biodegradação atinge um patamar (>60 %).
+Determinação do tempo necessário para atingir o equilíbrio
 
-37. No final do ensaio, após a última medição de pressão gasosa, deixam-se as lamas decantar. Abrem-se os recipientes um a um e colhe-se de imediato em cada um deles uma amostra para determinação da concentração (mg/l) de carbono inorgânico no líquido sobrenadante. Não se centrifuga nem filtra o líquido sobrenadante, pois haveria uma perda inaceitável de dióxido de carbono dissolvido. Caso não seja possível analisar o líquido sobrenadante logo após a colheita das amostras, guarda-se o mesmo durante um máximo de dois dias em frascos hermeticamente fechados totalmente cheios, refrigerados a cerca de 4 °C. Depois de medido o carbono inorgânico, mede-se e regista-se o valor do pH.
+Verificação da ocorrência de adsorção nas paredes do recipiente
 
-38. Em alternativa, pode determinar-se indiretamente o carbono inorgânico no líquido sobrenadante através da medição, no espaço livre acima da superfície do líquido, do dióxido de carbono libertado pelo carbono inorgânico dissolvido. Para isso, após a última medição de pressão gasosa, ajusta-se a pressão em cada recipiente de ensaio à pressão atmosférica. Em seguida, adicionando através do septo dos recipientes hermeticamente fechados um ácido mineral concentrado (por exemplo H2SO4), acidifica-se o conteúdo de cada recipiente a pH aproximadamente 1. Agitam-se os recipientes e incubam-se a 35 °C ± 2 °C durante aproximadamente 24 horas, medindo-se em seguida com o manómetro a pressão gasosa resultante do dióxido de carbono libertado.
+Verificação da estabilidade através do cálculo do balanço de massas
 
-39. Efetuam-se leituras análogas nos recipientes dos brancos e da substância de referência e, se for o caso, nos recipientes de verificação do poder inibidor (ver o ponto 21).
+O patamar de equilíbrio foi atingido?
 
-40. Em alguns casos, em especial se forem utilizados os mesmos recipientes de controlo para várias substâncias em estudo, é de ponderar a realização de medições intermédias das concentrações de carbono inorgânico nos recipientes de ensaio e de controlo. Nessa eventualidade, é necessário preparar um número de recipientes suficiente para as medições intermédias. É preferível proceder assim, em vez de colher todas as amostras no mesmo recipiente. Esta última possibilidade só é admissível se o volume necessário para a análise do carbono inorgânico dissolvido não for demasiado elevado. Para medir o carbono inorgânico dissolvido, não se liberta o excesso de gases após medição da pressão gasosa e procede-se do seguinte modo:
+Sim
 
-— sem abrir os recipientes e introduzindo uma seringa através do septo, colhe-se o menor volume possível de amostra do líquido sobrenadante e determina-se o carbono inorgânico de cada amostra;
+Sim
 
-— depois de colhida a amostra, pode ou não evacuar-se o excesso de gases;
+Não
 
-— há que ter em conta que mesmo um pequeno decréscimo do volume do líquido sobrenadante (por exemplo 1 %) pode aumentar significativamente o volume (Vh) dos gases existentes no espaço livre acima da superfície desse líquido;
+5 solos
 
-— se necessário, corrigem-se as equações (ver o ponto 44) aumentando Vh na equação 3.
+Kd*(msolo/V0) > 0.3 (método indirecto: determinação da perda)
 
-41. Caso se pretenda determinar a degradação anaeróbia primária (ver o ponto 30), colhe-se no início e no final do ensaio, para a realização de análises específicas, um volume adequado de amostra nos recipientes que contêm a substância em estudo. Ao proceder-se deste modo, os volumes do espaço livre acima da superfície do líquido (Vh) e o volume de líquido (Vl) modificar-se-ão e é necessário tê-lo em conta no cálculo dos resultados da produção de gases. Em alternativa, as amostras para realização de análises específicas podem ser colhidas em misturas adicionais previamente preparadas para este efeito (ponto 30).
+Kd*(msolo/V0) > 0.1 (método directo: determinação de ambas as fases)
+
+Sc o balanço de massas for inferior a 90 %, a substância em estudo é instável no período de duração do ensaio. O ensaio pode prosseguir mediante a análise de ambas as fases (edáfica e aquosa)
+
+consoante o caso
+
+Etapa 2
+
+Etapa 1
+
+Etapa 3
+
+Estudo prévio

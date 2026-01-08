@@ -1,43 +1,29 @@
 #### Apêndice 3
 
-1. Espécie de ensaio *Xenopus laevis*
+No presente apêndice 3, descreve-se a cultura de reserva de *Myriophyllum spicatum* L ([^108^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0255)), uma dicotiledónea subaquática da família da pinheirinha-de-água. Entre junho e agosto, flores rosa-esbranquiçadas impercetíveis assomam acima da superfície da água. As plantas estão enraizadas no solo por um sistema sólido de rizomas e podem ser encontradas em águas eutróficas não poluídas e em águas minerais mais calcificadas com substrato enlameado, em todo o hemisfério norte. A espécie *Myriophyllum spicatum* prefere água doce, mas também é encontrada em águas salobras.
 
-2. Tipo de ensaio Fluxo contínuo
+São necessárias plantas estéreis para uma cultura de reserva sem sedimentos em condições laboratoriais. As plantas estéreis encontram-se disponíveis no laboratório de ecotoxicologia do *Umweltbundesamt* (Agência Federal do Ambiente) da Alemanha.
 
-3. Temperatura da água A temperatura nominal é de 21 °C. A temperatura média durante o ensaio é de 21 ± 1 °C (os diferenciais entre replicados e entre tratamentos não devem exceder 1 °C).
+Em alternativa, é possível preparar organismos de ensaio a partir de plantas não estéreis em conformidade com a norma ASTM E 1913-04. Ver abaixo — extraído do guia da ASTM — o procedimento de cultura de *Myriophyllum sibiricum* recolhida no campo:
 
-4. Qualidade da iluminação Lâmpadas fluorescentes (largo espetro) 600-2000 lux (lúmenes/m^2^) à superfície da água
+«Caso se utilizem plantas não estéreis recolhidas no campo, recolher turiões de *M. sibiricum* no outono. Colocar os turiões num aquário de 20 l com 5 cm de sedimentos estéreis cobertos por areia silicosa ou, por exemplo, Turface® e 18 l de água com baixo teor de carbono. Arejar o aquário e mantê-lo a uma temperatura de 15 °C e um caudal de 200 a 300 μmol m^– 2^ s^– 1^ durante 16 h por dia. A cultura de plantas no aquário pode ser conservada como fonte de reserva de plantas, caso as culturas de plantas estéreis sejam destruídas por uma anomalia mecânica na estufa de crescimento, por contaminação ou por outro motivo. As plantas cultivadas no aquário não são estéreis e as culturas estéreis não podem ser conservadas num sistema de cultura descontínua. Para esterilizar a cultura, as plantas são removidas do aquário e enxaguadas com um fluxo de água desionizada durante cerca de 0,5 h. Em condições asséticas numa câmara de fluxo de ar laminar, as plantas são desinfetadas durante menos de 20 minutos — até que a maior parte do tecido vegetal se encontre branqueada e apenas o ápice em crescimento permaneça verde — numa solução de hipoclorito de sódio a 3 % (m/v) com 0,01 % de um tensioativo adequado. Agitar o desinfetante e o material vegetal. Os segmentos com vários nós são transferidos para tubos de cultura estéreis com 45 ml de meio de cultura de Andrews modificado e esterilizado tapados com tampas simples. Coloca-se apenas um segmento da planta em cada câmara de ensaio. Utiliza-se película vedante de laboratório para assegurar que o recipiente se mantém fechado. Após o estabelecimento de uma cultura estéril, os segmentos de planta que contêm vários nós devem ser transferidos para novas câmaras de ensaio com novos meios de nutrientes líquidos a cada dez a doze dias. Tal como demonstrado pela cultura em placas de ágar, as plantas devem ser esterilizadas e permanecer estéreis durante oito semanas antes de ser possível dar início ao ensaio.»
 
-5. Fotoperíodo 12 h de luz/12 h de escuridão
+Uma vez que o meio de cultura de Andrews modificado contém sacarose (que estimula o crescimento de fungos e bactérias), todos os materiais, soluções e culturas devem ser preparados em condições estéreis. Todos os líquidos, bem como o equipamento, são esterilizados antes da utilização. A esterilização é efetuada por tratamento com ar aquecido (210 °C), durante 4 horas, ou em autoclave, durante 20 minutos a 121 °C. Além disso, todos os frascos, pratos, vasos, etc., e outros equipamentos, são submetidos a tratamento à chama na bancada de trabalho estéril imediatamente antes da utilização.
 
-6. Volume da solução de ensaio e recipiente de ensaio (cuba) 4-10 l (profundidade mínima da água de 10–15 cm) Cuba de vidro ou de aço inoxidável
+As culturas de reserva podem ser conservadas a iluminação reduzida e baixa temperatura (50 μE m^– 2^ s^– 1^, 20 ± 2 °C) por longos períodos, sem que seja necessário proceder à sua transferência periódica. O meio de crescimento de *Myriophyllum* deve ser o mesmo que é utilizado para os ensaios, mas as culturas de reserva também podem ser conservadas noutros meios ricos em nutrientes.
 
-7. Renovação da solução de ensaio, em volume Constante, a fim de garantir a estabilidade das condições biológicas e da exposição química (por exemplo, cinco renovações do volume do viveiro por dia)
+Os segmentos de plantas são distribuídos em culturas puras em vários balões de Erlenmeyer de 500 ml ou/e balões de Fernbach de 2 000 ml, cada um com aproximadamente 450 ml ou/e 1 000 ml, respetivamente, de meio de cultura de Andrews modificado. Em seguida, os balões são fechados em cultura pura com um tampão de celulose.
 
-8. Idade dos organismos de ensaio no início Fase 8-10 segundo Nieuwkoop e Faber (NF)
+Além disso, é absolutamente necessário submeter o equipamento a tratamento à chama na bancada de trabalho estéril, imediatamente antes da utilização. Consoante o número e a dimensão, as plantas devem ser transferidas para novas soluções de nutrientes aproximadamente de três em três semanas.
 
-9. Número de organismos por replicado 20 animais (embriões)/cuba (replicado) no início da exposição e 10 animais (juvenis)/cuba (replicado) após a fase NF66 e até ao fim da exposição
+É possível utilizar os ápices, bem como segmentos da parte central do caule, para esta renovação da cultura. O número e a dimensão das plantas transferidas (ou dos segmentos das plantas) dependem do número de plantas necessárias. Por exemplo, é possível transferir cinco segmentos de rebentos para um balão de Fernbach e três segmentos de rebentos para um balão de Erlenmeyer, cada um dos quais com um comprimento de 5 cm. Devem rejeitar-se todas as partes enraizadas, em fase de floração, mortas ou com outras características visíveis deste tipo.
 
-10. Número de tratamentos No mínimo, 4 tratamentos com o produto químico em estudo e controlo(s) adequado(s).
+desperdício
 
-11. Número de replicados por tratamento 4 replicados por tratamento com o produto químico em estudo e 8 replicados para o(s) controlo(s)
+pré-cultura
 
-12. Número de organismos por concentração de ensaio No mínimo 80 animais por tratamento com o produto químico em estudo e, no mínimo, 160 animais para o(s) controlo(s)
+cultura de reserva
 
-13. Água de diluição Qualquer água que permita o crescimento e desenvolvimento normais de *X. laevis* (por exemplo, água de nascente ou água da torneira filtrada com carvão)
+A cultura das plantas deve ser efetuada em balões de Erlenmeyer de 500 ml e balões de Fernbach de 2 000 ml numa incubadora refrigerada a 20 ± 2 °C com luz contínua a aproximadamente 100-150 μE m^– 2^ s^– 1^ ou 6 000 -9 000 Lux (emitida por iluminação da câmara com a temperatura cromática «luz branca quente»).
 
-14. Arejamento Não é necessária, mas o arejamento das cubas pode ser necessário se os níveis de oxigénio dissolvido descerem abaixo dos limites recomendados e se o fluxo da solução de ensaio for maximizado.
-
-15. Oxigénio dissolvido da solução de ensaio ≥ 40 % do valor da saturação no ar ou ≥ 3,5 mg/l
-
-16. pH da solução de ensaio 6,5-8,5 (os diferenciais entre replicados e entre tratamentos não devem exceder 0,5)
-
-17. Dureza e alcalinidade da solução de ensaio 10-250 mg CaCO3/l
-
-18. Regime alimentar (Ver apêndice 4)
-
-19. Período de exposição Da fase NF8-10 a dez semanas após o tempo mediado até à fase NF62 no grupo de controlo com água de diluição e/ou solvente (máximo 17 semanas)
-
-20. Parâmetros biológicos Mortalidade (e anomalias observadas), tempo até à fase NF62 (amostra de larvas), avaliação da histologia da tiroide (amostra de larvas), crescimento (peso e comprimento), índice hepatossomático (amostra de juvenis), rácios sexuais genéticos/fenotípicos (amostra de juvenis), histopatologia das gónadas, ductos reprodutores, rins e fígado (amostra de juvenis) e vitelogenina plasmática (amostra de juvenis, facultativa).
-
-21. Critérios de validade do ensaio O oxigénio dissolvido deve ser > 40 % do valor da saturação no ar; A temperatura média da água deve ser de 21 ± 1 °C e os diferenciais entre replicados e entre tratamentos devem ser < 1,0 °C; O pH da solução de ensaio deve variar entre 6,5 e 8,5; A mortalidade no controlo deve ser ≤ 20 % em cada replicado e o tempo médio até à fase NF62 no controlo deve ser ≤ 45 dias; o peso médio dos organismos de ensaio na fase NF62 e no fim do ensaio no âmbito dos controlos e dos controlos com solvente (se utilizado) deve atingir, respetivamente, 1,0 ± 0,2 e 11,5 ± 3 g; os dados disponíveis devem demonstrar que as concentrações do produto químico em estudo em solução foram corretamente mantidas num intervalo de ± 20 % em relação à média dos valores medidos.
+Devem utilizar-se frascos de cultura quimicamente limpos (lavados com ácido) e estéreis e técnicas de manuseamento em condições de assepsia. Em caso de contaminação da cultura de reserva, por exemplo, por algas, fungos e/ou bactérias, deve preparar-se uma nova cultura ou deve utilizar-se uma cultura de reserva de outro laboratório para a renovação dessa cultura.

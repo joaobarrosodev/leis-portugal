@@ -1,61 +1,65 @@
 #### DADOS E RELATÓRIOS
 
-70. Obtém-se a curva de absorção da substância em estudo exprimindo em função do tempo, numa escala aritmética, a concentração da substância nos vermes durante a fase de absorção. Se a curva tiver atingido um patamar, calcula-se do seguinte modo o fator de bioacumulação em estado estacionário (FBAEE):
+32. Se for necessário determinar a NOEC, recomenda-se que a capacidade do protocolo experimental e do teste estatístico escolhido para detetar alterações de importância biológica nos parâmetros se situe, pelo menos, ao nível de 80 %. Os parâmetros e concentrações associados a efeitos a mencionar nos relatórios podem ser condicionados pelo quadro regulamentar aplicável. Se for necessário determinar uma CEx, o protocolo experimental e o modelo de regressão escolhido devem permitir que essa concentração seja estimada nas seguintes condições: i) o intervalo de confiança a 95 % da CEx não compreende o valor zero e não é demasiado amplo; ii) o intervalo de confiança a 95 % da média prevista à concentração CEx não compreende a média do grupo de controlo; iii) o modelo de regressão não está significativamente desajustado dos dados. Em ambos os casos, é necessário precisar a variação percentual de cada parâmetro que importa detetar ou estimar. O protocolo experimental deve possibilitá-lo. Se as condições enunciadas para a determinação da CEx não forem satisfeitas, deve optar-se pela NOEC. É improvável que a mesma variação percentual ocorra em todos os parâmetros e que seja possível conceber uma experiência realizável que satisfaça os referidos critérios para todos os parâmetros. Por conseguinte, a experiência deve ser concebida de modo a concentrar-se adequadamente nos parâmetros que nela sejam importantes. Os apêndices 5 e 6 contêm orientações e fluxogramas estatísticos para ambos os casos, úteis para orientar o tratamento dos dados e a escolha do modelo ou teste estatístico mais adequado a utilizar. Admitem-se outras abordagens estatísticas, desde que cientificamente justificadas.
 
-71. Determina-se o fator de bioacumulação cinético (FBAk) como o quociente ks/ke. Normalmente, determina-se a constante de velocidade de eliminação (ke) a partir da curva de eliminação (ou seja, da linha que representa a concentração da substância em estudo nos vermes durante a fase de eliminação). Em seguida, calcula-se a constante de velocidade de absorção, ks, a partir da cinética da curva de absorção. Para obter o fator FBAk e as constantes de velocidade ks e ke, é preferível recorrer a métodos informáticos de estimativa de parâmetros não-linear (ver o apêndice 2). Se, manifestamente, a curva de eliminação não obedecer a uma cinética de primeira ordem, devem ser utilizados modelos mais complexos (25)(27)(52).
+33. É necessário analisar as variações em cada série de replicados, efetuando uma análise de variância ou recorrendo a tabelas de contingência, e utilizar os métodos de análise estatística que aquela aconselhe. Para efeitos de comparações múltiplas entre os resultados obtidos para cada concentração e os resultados obtidos para o grupo de controlo, recomendam-se os testes regressivos de Jonckheere-Terpstra ou de Williams, no caso das respostas contínuas, e o teste regressivo de Cochran-Armitage, no caso das respostas quantais compatíveis com uma relação concentração-resposta monótona e sem indícios de variância extrabinomial (14). Se houver indícios de variância extrabinomial, recomendam-se a modificação de Rao-Scott do teste de Cochran-Armitage (15) (16) ou os testes de Williams ou de Dunnett (após transformação arcosseno da raiz quadrada) ou de Jonckheere-Terpstra, aplicados às proporções associadas a cada replicado. Se os dados não forem compatíveis com uma relação monótona concentração-resposta, os métodos de Dunnett, de Dunn ou de Mann-Whitney poderão ser úteis no caso das respostas contínuas e o teste exato de Fisher no caso das respostas quantais (14) (17) (18). Ao aplicar um método ou modelo estatístico, há que verificar se todos os requisitos do modelo ou método são satisfeitos (por exemplo, a variabilidade de cuba para cuba é estimada e tida em conta no protocolo experimental e no modelo ou teste estatístico utilizado). O grau de normalidade dos dados deve ser avaliado; o apêndice 5 indica o tratamento a dar aos resíduos de uma ANOVA. O apêndice 6 contém elementos adicionais relativos à regressão. Deve ponderar-se a necessidade de transformações para satisfazer os requisitos do teste estatístico. No entanto, as transformações com vista ao ajustamento de um modelo de regressão exigem grande cuidado, uma vez que, por exemplo, uma variação de 25 % na resposta não-transformada não corresponde a uma variação de 25 % na resposta transformada. Em todas as análises, é a cuba de ensaio, e não o peixe, que constitui a unidade de análise e a unidade experimental, facto que tanto os testes de hipóteses como as regressões têm de espelhar (3) (14) (19) (20).
 
-72. Determina-se o fator de acumulação biota-sedimentos (FABS) por normalização do FBAk em função do teor de lípidos dos vermes e do teor de carbono orgânico total dos sedimentos.
+34. Elementos a constar do relatório do ensaio:
 
-73. Sempre que os valores determinados para as concentrações de ensaio sejam próximos do limite de deteção do método analítico utilizado, os resultados devem ser interpretados com precaução.
+— aspeto físico, hidrossolubilidade e outras propriedades físico-químicas relevantes;
 
-74. A obtenção de curvas de absorção e de eliminação bem definidas constitui um indicador de boa qualidade dos dados de bioacumulação. Em geral, em estudos bem concebidos, os limites de confiança dos valores do FBA não excedem 25 % (5).
+— dados de identificação química, como denominações IUPAC ou CAS, número CAS, código SMILES ou código InChI, fórmula estrutural, grau de pureza, identidade química das impurezas, caso se justifique e seja exequível, etc. (incluindo teor de carbono orgânico, se for caso disso).
 
-75. Elementos a constar do relatório do ensaio:
+— caracterização, tanto quanto possível, por exemplo: pela identidade química (ver acima), pela ocorrência quantitativa e pelas propriedades físico-químicas relevantes dos componentes.
 
-— estado físico e propriedades físico-químicas, por exemplo log Kow e hidrossolubilidade;
+— nome científico, estirpe, origem e método de recolha e de manipulação dos ovos fertilizados.
 
-— dados de identificação química; proveniência da substância em estudo, identidade e concentração dos solventes eventualmente utilizados;
+— protocolo de ensaio utilizado (por exemplo: semiestático ou de fluxo contínuo, carga);
 
-— em caso de marcação radioativa, localização exata dos átomos marcadores, radioatividade específica e percentagem de radioatividade associada a impurezas.
+— fotoperíodo(s);
 
-— denominação científica, estirpe, origem, pré-tratamentos eventuais, aclimatação, idade, gama de dimensões etc.
+— planeamento do ensaio — por exemplo: número de cubas de ensaio e de replicados, número de ovos por replicado, material e dimensão das cubas de ensaio (altura, largura, volume), volume de água por cuba;
 
-— tipo de ensaio (estático, semiestático ou de fluxo contínuo);
+— método de preparação das soluções de reserva e frequência de renovação (indicar o agente de solubilização e a sua concentração, quando utilizado);
 
-— tipo e características da iluminação utilizada e fotoperíodo(s);
+— método de dosagem do produto químico em estudo (por exemplo: bombas, sistemas de diluição);
 
-— protocolo do ensaio [por exemplo número, matéria e dimensão das câmaras de ensaio, volume de água, massa e volume de sedimentos, taxa de renovação da água (ensaios de fluxo contínuo ou semiestático), eventual arejamento antes do ensaio e durante o ensaio, número de replicados, número de vermes por replicado, número de concentrações ensaiadas, duração da fase de absorção e da fase de eliminação, frequência de colheita de amostras];
+— eficiência de recuperação do método e valores nominais das concentrações de ensaio, limite de quantificação, médias dos valores medidos e respetivos desvios-padrão nas cubas de ensaio e o método de obtenção desses desvios e médias, bem como elementos comprovativos de que as medições correspondem às concentrações do produto químico em estudo na verdadeira solução;
 
-— método de preparação e de aplicação da substância em estudo e razões da escolha desse método;
+— características da água de diluição: pH, dureza, temperatura, concentração do oxigénio dissolvido, níveis de cloro residual (caso tenham sido medidos), carbono orgânico total (idem), sólidos em suspensão (idem), salinidade do meio de ensaio (idem) e quaisquer outras medições efetuadas;
 
-— concentrações nominais ensaiadas;
+— qualidade da água nas cubas de ensaio (pH, dureza, temperatura e concentração do oxigénio dissolvido);
 
-— origem dos componentes da água e dos sedimentos artificiais ou — caso se utilizem meios naturais — origem da água e dos sedimentos, descrição dos eventuais tratamentos prévios, resultados de eventuais demonstrações da capacidade dos animais sujeitos ao ensaio de viverem e/ou de se reproduzirem nos meios utilizados, características dos sedimentos [pH e teor de amoníaco da água dos poros (no caso dos sedimentos naturais), teor de carbono orgânico total, distribuição granulométrica (percentagem de areias, de limos e de argilas), percentagem de humidade e outras medições efetuadas] e características da água [pH, dureza, condutividade, temperatura, concentração de oxigénio dissolvido, teores de cloro residual (se for medido) e outras medições efetuadas];
+— informações pormenorizadas sobre a alimentação (por exemplo: tipo de alimento(s), proveniência, quantidade fornecida e frequência).
 
-— peso seco nominal e medido, em percentagem do peso húmido (ou razão peso seco/peso húmido), dos sedimentos artificiais; peso seco medido, em percentagem do peso húmido (ou razão peso seco/peso húmido), dos sedimentos naturais;
+— prova de que o grupo de controlo satisfez o critério de aceitação estabelecido para a sobrevivência global da espécie estudada (apêndice 2);
 
-— qualidade da água nas câmaras de ensaio, caracterizada pela temperatura, pelo pH, pelo teor de amónio, pela dureza total e pela concentração de oxigénio dissolvido;
+— dados de mortalidade referentes a cada estádio (embrionário, larvar e juvenil) e mortalidade acumulada;
 
-— informações pormenorizadas sobre o tratamento das amostras de água, de sedimentos e de vermes, nomeadamente elementos sobre a preparação, a conservação, o enriquecimento com a substância em estudo, a extração e as análises (incluindo a precisão destas) da substância em estudo e do teor de lípidos, bem como as recuperações da substância em estudo.
+— dias decorridos até à eclosão, número de ovos eclodidos por dia e final da eclosão;
 
-— mortalidade dos vermes de controlo e dos vermes de cada câmara de ensaio e eventuais efeitos subletais observados, incluindo comportamentos anormais (por exemplo afastamento dos vermes relativamente aos sedimentos, presença ou ausência de excrementos, ausência de reprodução);
+— número de peixes saudáveis no final do ensaio;
 
-— peso seco medido, em percentagem do peso húmido (ou razão peso seco/peso húmido), dos sedimentos e dos organismos sujeitos ao ensaio (útil para a normalização);
+— dados de comprimento (indicar se normalizado ou total) e de peso dos animais sobreviventes;
 
-— teor de lípidos dos vermes;
+— incidência, descrição e número das anomalias morfológicas eventualmente observadas;
 
-— curvas que evidenciem a cinética da absorção e da eliminação da substância em estudo nos vermes e tempo decorrido até ao estado estacionário;
+— incidência, descrição e número dos efeitos comportamentais eventualmente observados;
 
-— Ca, Cs e Cw (com o desvio-padrão e o intervalo de variação, se for caso disso) para todos os momentos de colheita de amostras (Ca expressa em g/kg de peso húmido e peso seco de todo o corpo, Cs expressa em g/kg de peso húmido e peso seco de sedimentos e Cw em mg/l). Se (por exemplo para comparação dos resultados de dois ou mais ensaios realizados em animais com teores de lípidos diferentes) for necessário um fator de acumulação biota-sedimentos (FABS, ver a definição no apêndice 1), Ca deve igualmente ser expressa em g/kg de lípidos do organismo e Cs em g/kg de carbono orgânico dos sedimentos;
+— abordagem seguida na análise estatística (análise de regressão ou análise da variância) e no tratamento dos dados (modelo ou teste estatístico utilizado);
 
-— FBA (expresso em kg de sedimentos húmidos/kg de vermes húmidos), constante de velocidade de absorção a partir dos sedimentos, ks (expressa em g de sedimentos húmidos/kg de vermes húmidos/dia) e constante de velocidade de eliminação, ke (expressa em dia^-1^); adicionalmente, pode indicar-se no relatório o fator de acumulação biota-sedimentos (FABS, expresso em kg de carbono orgânico dos sedimentos/kg de lípidos dos vermes);
+— concentração sem efeitos observáveis (NOEC) correspondente a cada resposta avaliada;
 
-— resíduos não-eliminados no final da fase de eliminação;
+— menor concentração com efeitos observáveis (a p=0,05) (LOEC) correspondente a cada resposta avaliada;
 
-— caso tenham sido medidas: percentagens da substância parental, dos produtos de degradação desta e dos resíduos ligados (ou seja, percentagem da substância em estudo que não pode ser extraída por métodos de extração correntes) detetadas nos animais sujeitos ao ensaio;
+— CEx correspondente a cada resposta avaliada, se for o caso, e intervalos de confiança (90 % ou 95 %, por exemplo), gráfico do modelo ajustado utilizado para a calcular, declive da curva concentração-resposta, fórmula do modelo de regressão, estimativa dos parâmetros do modelo e erros-padrão correspondentes.
 
-— métodos utilizados na análise estatística dos dados.
+DE ÁGUA DOCE ESTUARINAS OU MARINHAS
 
-— coerência dos resultados com os critérios de validade enumerados no ponto 21;
+*Oncorhynchus mykiss* Truta arco-íris *Cyprinodon variegatus* Sargo-choupa
 
-— resultados inesperados ou inabituais, por exemplo eliminação incompleta da substância em estudo pelos animais sujeitos ao ensaio; nesses casos, os resultados de estudos preliminares podem fornecer informações úteis.
+*Pimephales promelas* Vairão-de-cabeça-grande *Menidia* sp. Peixe-rei
+
+*Danio rerio* Peixe-zebra
+
+*Oryzias latipes* Peixe-do-arroz-japonês

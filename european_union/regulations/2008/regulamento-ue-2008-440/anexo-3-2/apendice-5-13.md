@@ -31,6 +31,66 @@ Deve avaliar-se a compatibilidade dos dados com uma distribuição normal e com 
 
 Os testes estatísticos assentes nas características do protocolo experimental e nas expectativas biológicas são testes de tendência regressivos, como o de Williams ou o de Jonckheere-Terpstra. Estes testes pressupõem uma relação concentração-resposta monótona, pelo que há que avaliar a compatibilidade dos dados com este pressuposto. A avaliação pode ser por exame visual do diagrama de dispersão das médias por replicado, em função da concentração ensaiada. Será útil sobrepor a esse diagrama um diagrama linear por segmentos que ligue as médias de concentração, ponderadas em função da dimensão da amostra colhida do replicado. Se esse diagrama por segmentos se desviar muito de um traçado monótono, poderá ser necessário recorrer a testes que não sejam de tendência. Em alternativa, pode recorrer-se a testes formais. Um teste formal simples passa por calcular os contrastes lineares e quadráticos das médias de concentração. Se o contraste quadrático tiver significância e o contraste linear não a tiver, poderá haver um problema de monotonia, a reavaliar com base nos ditos diagramas. Caso haja dúvidas quanto à normalidade ou à homogeneidade da variância, os referidos contrastes podem ser construídos a partir de dados resultantes de uma transformação de ordenamento. Podem ser utilizados outros métodos, como o teste de monotonia de Bartholomew, mas com aumento de complexidade.
 
+Variâncias homonogéna?
+
+Transformação normalizadora e homonogéna
+
+?
+
+Médias dos replicados normais e homogéneas?
+
+Se a percentage sem efeitos correspondente à NOEC for elevada ou a percentage com correspondente à LOEC for baixa, tentar a CEx.
+
+Teste regressivo de Jonckheere
+
+Transformação normalizadora?
+
+Não
+
+Os contornos a tracejado o correspondem a etapas para o primeiro e o último dias da eclosão ou sa ascensão (*) ou para larvas anormais
+
+Transformação estabilizadora das variâncias?
+
+Teste de Tamhane-Dunnett
+
+Teste de Dunnett
+
+Teste regressivo Jonckheere de ou de Williams
+
+Sim
+
+Dados compatíveis com relação concentração-resposta monõtona?
+
+Médias dos replicados normais?
+
+Não
+
+Teste de Dunn ou de Mann-Whitney
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+(*) Estas respostas nunca satisfazem os pressupostos de modelos ou análises paramétricos.
+
 A menos que os dados não sejam compatíveis com os requisitos desses testes, determina-se a NOEC por aplicação regressiva do teste de Williams ou do teste de Jonckheere-Terpstra. A referência «OCDE (2006)» fornece mais elementos sobre a aplicação destes métodos. Se os dados não forem compatíveis com os requisitos de um teste de tendência regressivo, pode utilizar-se o teste de Dunnett ou o teste de Tamhane-Dunnett (T3), ambos com possibilidade de comparações múltiplas. Estes testes pressupõem uma distribuição normal e, no caso do teste de Dunnett, homogeneidade da variância. Se estas condições não forem satisfeitas, pode recorrer-se ao teste não-paramétrico de Dunn. A referência «OCDE (2006)» fornece mais elementos sobre todos estes testes. A figura 2 explica, em linhas gerais, como se pode escolher o teste adequado.
 
 Os dados a analisar são as proporções de ovos que eclodem ou de larvas que sobrevivem em cada replicado. Estas proporções devem ser avaliadas em termos de variância extrabinomial, que é frequente, mas não universal, nestes dois casos. O fluxograma da figura 3 constitui uma orientação para a escolha do teste adequado; completa-o o texto explicativo.
@@ -38,6 +98,38 @@ Os dados a analisar são as proporções de ovos que eclodem ou de larvas que so
 São dois os testes normalmente utilizados: o teste C(α) de Tarone (Tarone, 1979) e os testes de chi-quadrado, cada um deles aplicado separadamente a cada concentração de ensaio. Caso se observe variância extrabinomial, ainda que apenas numa concentração de ensaio, devem utilizar-se métodos que a contemplem.
 
 em que ̂p é a proporção média correspondente a uma determinada concentração, **m** é o número de cubas replicadas, **nj** é o número de sujeitos presentes no replicado **j** e **xj** é o número de sujeitos respondentes nesse replicado, isto é, os casos de não-eclosão ou de morte no replicado. Aplica-se este teste separadamente a cada concentração. Pode considerar-se um teste de chi-quadrado corrigido, mas um certo número de simulações de representatividade estatística efetuadas por Tarone mostraram ser um teste mais poderoso que um teste de chi-quadrado.
+
+Dados com distribuição normal e homogénea após aplicação da transformada arcosseno da raiz quadrada?
+
+Teste regressivo de Jonckheere ou de Cochran-Armitage com modificação de Rao-Scott ou, após aplicação da transformada arcosseno da raiz quadrada, teste de Williams
+
+Teste de Dunn ou teste de Mann-Whitney
+
+Teste regressivo de Jonckheere ou de Cochran- Armitage ou, após aplicação da transformada arcosseno da raiz quadrada, teste de Williams
+
+Teste C(α) ou de chi-quadrado de variância extrabinomial com significância?
+
+Datos (*) compatíveis com relação concentraçã
+
+o-resposta monótona?
+
+?
+
+Sim
+
+Sim
+
+Sim
+
+Não
+
+Teste de Dunnett
+
+Não
+
+Sim
+
+(*) Os dados a analisar são as proporções por replicado.
 
 Caso não haja indícios significativos de variância extrabinomial, pode utilizar-se o teste regressivo de Cochran-Armitage. Uma vez que este ignora os replicados, recomenda-se que, caso haja indícios significativos de variância extrabinomial, lhe seja aplicada a correção de Rao-Scott, que tem em conta os replicados, a dimensão destes e a variância extrabinomial. Outras possibilidades são os testes regressivos de Williams e de Jonckheere-Terpstra, bem como o teste de Dunnett, conforme referido no item «Medições relacionadas com o tamanho». Estes testes podem ser utilizados caso exista variância extrabinomial ou não, mas a sua representatividade estatística é menor (Agresti, 2002; Morgan, 1992; Rao e Scott, 1992, 1999; Fung *et al.*, 1994, 1996).
 

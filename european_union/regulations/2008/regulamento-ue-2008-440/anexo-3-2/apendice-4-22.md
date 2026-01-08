@@ -14,7 +14,7 @@ B. Artémias
 
 O quadro 1 ilustra o tipo e a quantidade de alimentos administrados às larvas durante toda a exposição. Os animais devem ser alimentados três vezes por dia, de segunda a sexta-feira, e uma vez por dia aos fins de semana.
 
-| Tempo [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0295) (pós-fecundação) | Alimento inicial para trutas: algas/TetraFin^®^ (ou equivalente) | Artémias |  |  |
+| Tempo [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0258) (pós-fecundação) | Alimento inicial para trutas: algas/TetraFin^®^ (ou equivalente) | Artémias |  |  |
 | --- | --- | --- | --- | --- |
 | Semana (3 vezes por dia) | Fim de semana (uma vez por dia) | Semana (duas vezes por dia) | Fim de semana (uma vez por dia) |  |
 | Dias 4-14 (semanas 0-1) | 0,33 ml | 1,2 ml | 0,5 ml (do dia 8 ao 15) 1 ml (a partir do dia 16) | 0,5 ml (do dia 8 ao 15) 1 ml (a partir do dia 16) |
@@ -37,7 +37,7 @@ O **quadro 2** ilustra o tipo e a quantidade de alimentos administrados aos juve
 
 Os animais não devem ser alimentados no dia da conclusão do ensaio, para que a alimentação não interfira na pesagem.
 
-| Tempo [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0296) (semanas após a data mediana de metamorfose) | Grânulos esmagados (mg por jovem rã) | Grânulos (mg por jovem rã) |
+| Tempo [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0259) (semanas após a data mediana de metamorfose) | Grânulos esmagados (mg por jovem rã) | Grânulos (mg por jovem rã) |
 | --- | --- | --- |
 | Aquando da metamorfose dos animais | 25 | 0 |
 | Semanas 0-1 | 25 | 28 |

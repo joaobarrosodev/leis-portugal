@@ -1,29 +1,163 @@
 #### DADOS E RELATÓRIOS
 
-56. É importante recorrer ao teste estatístico válido mais poderoso para determinar o valor do parâmetro em causa. A unidade experimental é o replicado, mas é necessário ter em conta no teste estatístico a variabilidade interna dos replicados. O fluxograma de decisão do apêndice 8 visa facilitar a escolha do teste estatístico mais adequado a utilizar, com base nas características dos dados obtidos no ensaio. O nível de significância estatística é de 0,05 para todos os parâmetros contemplados.
+42. Por razões práticas, mede-se a pressão gasosa em milibares (1 mbar = 1 hPa = 10^2^ Pa; 1 Pa = 1 N/m^2^), o volume em litros e a temperatura em graus Celsius.
 
-57. Se a resposta à dosagem for uma função monótona, recorre-se ao teste de Jonckheere-Terpstra (teste de tendência) para ajuizar da existência de efeitos com significância (abordagem NOEC/LOEC) da exposição na proporção dos sexos. Se a relação não for monótona, utiliza-se um teste de comparações par a par: em caso de normalidade e de variância homogénea, utiliza-se o teste de Dunnett; em caso de variância heterogénea, utiliza-se o teste de Tamhane-Dunnett; nos outros casos, utiliza-se um teste exato de Mann-Whitney com ajustamento de Bonferroni-Holm. O apêndice 8 contém um fluxograma para a análise estatística das proporções dos sexos. Estas apresentam-se em quadros de proporção de concentração ± desvio-padrão de machos, fêmeas, peixes intersexuais e peixes de sexo indiferenciado. Deve destacar-se a significância estatística. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42). O sexo genético é referido no relatório em percentagem de inversão do sexo fenotípico em machos, fêmeas, peixes intersexuais e peixes indiferenciados.
+43. Dado que uma mole de metano e uma mole de dióxido de carbono contêm, cada uma, 12 g de carbono, pode exprimir-se do seguinte modo a massa de carbono num determinado volume de gases libertado:
 
-58. Analisam-se as concentrações de vitelogenina para ajuizar da existência de efeitos com significância (abordagem NOEC/LOEC) da exposição. É preferível o teste de Dunnett ao teste t com correção de Bonferroni. Caso se utilize uma correção de Bonferroni, é preferível a correção de Bonferroni-Holm. Tendo em vista a normalidade e uma variância homogénea, admite-se uma transformação logarítmica da concentração de vitelogenina. Se a resposta à concentração for coerente com uma função monótona, é preferível o teste de Jonckheere-Terpstra a qualquer dos já referidos. Caso se utilize um teste t ou o teste de Dunnett, é desnecessário um teste F de significância (análise de variância) para prosseguir. Ver mais pormenores no fluxograma do apêndice 8. Os resultados apresentam-se em quadros de média de concentração ± desvio-padrão de machos, fêmeas, peixes intersexuais e peixes de sexo indiferenciado, separadamente. Deve destacar-se a significância estatística associada às fêmeas fenotípicas e aos machos fenotípicos. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42).
+*m* = 12 × 10^3^ × *n* Equação [1]
 
-59. As frequências de análise da concentração real, nas cubas, do produto químico em estudo são indicadas no ponto 34. Os resultados apresentam-se em quadros de concentração média ± desvio-padrão por replicado e por concentração, destacando o número de amostras e os resultados aberrantes relativamente à concentração média de exposição ± 20 %. Apresentam-se exemplos no relatório de validação da fase 2 do Ensaio de Desenvolvimento Sexual em Peixes (42).
+| m | = | massa de carbono (mg) num dado volume de gases libertado; |
+| --- | --- | --- |
 
-60. Os resultados do ensaio devem ser interpretados com prudência quando as concentrações do produto químico em estudo medidas nas soluções de ensaio são próximas do limite de deteção do método analítico.
+| 12 | = | massa atómica relativa do carbono; |
+| --- | --- | --- |
 
-61. Elementos a constar do relatório do ensaio:
+| n | = | número de moles de gases no volume em causa. |
+| --- | --- | --- |
 
-— propriedades físico-químicas pertinentes, dados de identificação química, incluindo o grau de pureza e o método analítico de determinação quantitativa do produto químico em estudo.
+44. De acordo com a lei dos gases perfeitos, pode exprimir-se *n* do seguinte modo:
 
-— protocolo experimental utilizado (fluxo contínuo, semiestático/com renovação); planeamento do ensaio, incluindo as concentrações ensaiadas, o método de preparação das soluções de reserva (em anexo) e a frequência de renovação (indicar o agente de solubilização e a concentração deste, quando utilizado);
+Equação [2]
 
-— concentrações nominais ensaiadas, médias dos valores medidos nas cubas de ensaio e desvios-padrão correspondentes, bem como o método utilizado para os obter (o método analítico utilizado deve ser descrito em anexo); elementos comprovativos de que as medições dizem respeito às concentrações reais em solução do produto químico em estudo;
+| p | = | pressão gasosa (em pascal); |
+| --- | --- | --- |
 
-— qualidade da água nas cubas de ensaio: pH, dureza, temperatura e concentração de oxigénio dissolvido;
+| V | = | volume dos gases (m^3^); |
+| --- | --- | --- |
 
-— informações pormenorizadas sobre a alimentação dos peixes — por exemplo, tipo(s) de alimento, proveniência do(s) mesmo(s), quantidade e frequência do fornecimento de alimento e, se for caso disso, resultados das análises de contaminantes (por exemplo bifenilos policlorados, hidrocarbonetos aromáticos policíclicos e pesticidas organoclorados).
+| R | = | constante universal dos gases perfeitos [8,314 J/(molK)]; |
+| --- | --- | --- |
 
-— elementos comprovativos de que os grupos de controlo satisfizeram os critérios de validade do ensaio: os dados relativos à eclosão são apresentados em quadros de percentagem por replicado e por concentração, destacando os resultados aberrantes relativamente aos critérios de aceitação (nos grupos de controlo); os dados relativos à sobrevivência são apresentados em percentagem por replicado e por concentração, destacando os resultados aberrantes relativamente aos critérios de validação (nos grupos de controlo);
+| T | = | temperatura de incubação (kelvin). |
+| --- | --- | --- |
 
-— indicação clara dos resultados obtidos para os diversos parâmetros examinados: sobrevivência dos embriões e êxito da eclosão; anomalias externas; comprimento e peso; medições da vitelogenina (ng/g de homogeneizado, ng/ml de plasma ou ng/mg de fígado); dados relativos à histologia das gónadas, ao rácio sexual e ao sexo genético; incidência de quaisquer reações inabituais dos peixes e de quaisquer efeitos visíveis gerados pelo produto químico em estudo.
+Equação [3]
 
-62. Apresentam-se os resultados sob a forma de valor médio ± desvio-padrão ou valor médio ± erro-padrão. Os resultados estatísticos mínimos são o NOEC (concentração sem efeitos observáveis), o LOEC (menor concentração com efeitos observáveis) e os intervalos de confiança. Deve utilizar-se o fluxograma estatístico do apêndice 8.
+| mh | = | massa líquida de carbono gasoso no espaço livre acima da superfície do líquido (mg); |
+| --- | --- | --- |
+
+| D*p* | = | resultado da subtração, à média da diferença entre as pressões inicial e final nos recipientes de ensaio, da média correspondente nos recipientes do branco (milibar); |
+| --- | --- | --- |
+
+| Vh | = | volume do espaço livre acima da superfície do líquido (l); |
+| --- | --- | --- |
+
+| 0,1 | = | fator de conversão de newton/m^2^ em milibar e de m^3^ em litro. |
+| --- | --- | --- |
+
+*mh*=0,468(Δ*p*·*Vh*) Equação [4]
+
+*Nota:* Cálculo alternativo do volume — Conversão das leituras manométricas em mililitros de gases produzidos utilizando a curva de referência obtida por representação das leituras manométricas em função do volume injetado (ml) (apêndice 2). Calcula-se o número de moles (n) de gases presentes no espaço livre acima da superfície do líquido de cada recipiente dividindo a produção gasosa acumulada (ml) por 25 286 ml/mole, que representa o volume ocupado por uma mole de gases à pressão atmosférica normal e 35 °C. Dado que uma mole de CH4 e uma mole de CO2 contêm, cada uma, 12 g de carbono, pode exprimir-se pela equação [5] a quantidade de carbono (*mh*, em miligrama) presente no espaço livre acima da superfície do líquido:
+
+*mh*=12×10^3^×*n* Equação [5]
+
+Equação [6]
+
+| mh | = | massa líquida de carbono gasoso no espaço livre acima da superfície do líquido (mg); |
+| --- | --- | --- |
+
+| D*V* | = | média da diferença entre o volume de gases no espaço livre acima da superfície do líquido nos recipientes de ensaio e nos recipientes do branco; |
+| --- | --- | --- |
+
+| 25 286 | = | volume ocupado por uma mole de gases a 35 °C e a uma atmosfera. |
+| --- | --- | --- |
+
+45. Pode acompanhar-se a biodegradação representando o aumento de pressão acumulado, Dp (milibar), em função do tempo. A partir desta curva, identifica-se e regista-se a fase de latência (dias). A fase de latência é a que decorre desde o início do ensaio até começar uma degradação significativa (ver exemplo no apêndice 3). Caso tenham sido colhidas e analisadas amostras intermédias do líquido sobrenadante (ver os pontos 40, 46 e 47), pode representar-se graficamente a função do carbono total produzido (acumulado na fase gasosa e na fase líquida), em vez da pressão acumulada unicamente.
+
+46. Despreza-se a quantidade de metano no líquido, pois sabe-se que a hidrossolubilidade deste gás é muito baixa. Calcula-se a massa de carbono inorgânico no líquido dos recipientes de ensaio por meio da seguinte equação:
+
+*ml*=*Cnet*×*Vl* Equação [7]
+
+| ml | = | massa de carbono inorgânico no líquido (mg); |
+| --- | --- | --- |
+
+| Cnet | = | diferença entre a concentração de carbono inorgânico nos recipientes de ensaio e a concentração de carbono inorgânico nos recipientes de controlo, no final do ensaio (mg/l); |
+| --- | --- | --- |
+
+| Vl | = | volume de líquido no recipiente (l). |
+| --- | --- | --- |
+
+47. Calcula-se a massa total de carbono gaseificado em cada recipiente por meio da seguinte equação:
+
+*mt*=*mh*+*ml* Equação [8]
+
+48. Calcula-se a massa de carbono em cada recipiente de ensaio, proveniente da substância em estudo adicionada, por meio da seguinte equação:
+
+*mv*=*Cc*×*Vl* Equação [9]
+
+| mv | = | massa de carbono proveniente da substância em estudo (mg); |
+| --- | --- | --- |
+
+| Cc | = | concentração de carbono proveniente da substância em estudo no recipiente de ensaio (mg/l); |
+| --- | --- | --- |
+
+| Vl | = | volume de líquido no recipiente de ensaio (l). |
+| --- | --- | --- |
+
+49. Por meio da equação [10], calcula-se a percentagem de biodegradação a partir dos gases presentes no espaço livre acima da superfície do líquido; por meio da equação [11], calcula-se a percentagem total de biodegradação:
+
+*Dh*= (*mh*/*mv*) × 100 Equação [10]
+
+*Dt*= (*mt*/*mv*) × 100 Equação [11]
+
+*Dp*= (1 –*Se*/*Si*) × 100 Equação [12]
+
+| Dp | = | degradação primária da substância em estudo ( %); |
+| --- | --- | --- |
+
+| Si | = | concentração inicial da substância em estudo (mg/l); |
+| --- | --- | --- |
+
+| Sf | = | concentração final da substância em estudo (mg/l). |
+| --- | --- | --- |
+
+*Dp ^1^*= [1 – (*Se*–*Seb*)/(*Si*–*Sib*)] × 100 Equação [13]
+
+| *Dp* ^1^ | = | degradação primária corrigida da substância em estudo ( %); |
+| --- | --- | --- |
+
+| Sib | = | concentração inicial «aparente» da substância em estudo nos brancos (mg/l); |
+| --- | --- | --- |
+
+| Sfb | = | concentração final «aparente» da substância em estudo nos brancos (mg/l). |
+| --- | --- | --- |
+
+50. Apenas se podem utilizar leituras de pressão relativas a recipientes que não evidenciem coloração rosa (ver o ponto 33). Minimiza-se a contaminação por oxigénio recorrendo a técnicas adequadas de manipulação anaeróbia.
+
+51. Pode considerar-se o ensaio válido se a substância de referência atingir um patamar que represente mais de 60 % de biodegradação ([^101^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0217)).
+
+52. Se, no final do ensaio, o pH não estiver compreendido no intervalo 7 ± 1 e a percentagem de biodegradação verificada for insuficiente, repete-se o ensaio aumentando o poder de tamponamento do meio.
+
+53. A produção de gases nos recipientes que contêm a substância em estudo e a substância de referência tem de ser, pelo menos, igual à produção de gases nos recipientes que contêm apenas a substância de referência. A situação contrária indicia inibição da produção gasosa. Em alguns casos, a produção de gases nos recipientes que contêm a substância em estudo, mas não a substância de referência, pode ser inferior à produção de gases dos brancos, constituindo isso indício de poder inibidor da substância em estudo.
+
+54. Elementos a constar do relatório do ensaio:
+
+— denominação comum, denominação química, número CAS, fórmula estrutural e propriedades físico-químicas pertinentes;
+
+— grau de pureza da substância (presença de impurezas);
+
+— volume do líquido diluído do digestor (*Vl*) e volume do espaço livre acima da superfície do líquido (*Vh*) em cada recipiente;
+
+— descrição dos recipientes de ensaio, das principais características da medição do biogás (por exemplo o tipo de manómetro) e do analisador de carbono inorgânico;
+
+— aplicação da substância em estudo e da substância de referência ao sistema de ensaio: concentrações utilizadas no ensaio e eventual utilização de solventes;
+
+— caracterização do inóculo utilizado: nome da estação de tratamento de águas residuais, descrição da fonte de águas residuais tratada (por exemplo temperatura de funcionamento, tempo de retenção das lamas, origem predominantemente doméstica ou não etc.), concentração, informações necessárias para fundamentar o que precede e informações sobre eventuais tratamentos prévios do inóculo (por exemplo digestão ou exposição prévias);
+
+— temperatura de incubação;
+
+— número de replicados.
+
+— valores de pH e do carbono inorgânico no final do ensaio;
+
+— caso tenham sido efetuadas medições específicas, concentração da substância em estudo no início e no final do ensaio;
+
+— quadros com todos os dados medidos nos recipientes de ensaio, dos brancos e da substância de referência e, se for caso disso, nos recipientes de verificação do poder inibidor (por exemplo pressão em milibar e concentração de carbono inorgânico em mg/l); os dados relativos ao espaço livre acima da superfície do líquido indicam-se separadamente dos dados relativos ao líquido;
+
+— tratamento estatístico dos dados, duração do ensaio e diagrama da biodegradação da substância em estudo, da substância de referência e na experiência de verificação do poder inibidor;
+
+— percentagem de biodegradação da substância em estudo e da substância de referência;
+
+— motivos das eventuais rejeições de resultados do ensaio;
+
+— discussão dos resultados.

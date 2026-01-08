@@ -1,45 +1,51 @@
-#### REFERÊNCIAS
+#### REFERÊNCIAS:
 
-(1) ASTM International. (2003). Standard Guide for Conducting Static Toxicity Test With *Lemna gibba* G3. E 1415-91 (Reapproved 1998). pp. 733-742. In, Annual Book of ASTM Standards, Vol. 11.05 Biological Effects and Environmental Fate; Biotechnology; Pesticides, ASTM, West Conshohocken, PA.
+(1) Capítulo C.4 deste anexo: "Determinação da biodegradabilidade 'fácil' — Ensaio da libertação de CO2" (método C.4-C).
 
-(2) US EPA — United States Environmental Protection Agency. (1996). OPPTS 850.4400 Aquatic Plant Toxicity Test Using *Lemna* spp., «Public draft». EPA 712-C-96-156. 8pp.
+(2) Sturm R.N. (1973): Biodegradability of Nonionic surfactants: screening test for predicting rate and ultimate biodegradation. *J. A. Oil Chem. Soc*. 50: 159-167.
 
-(3) AFNOR — Association Française de Normalisation. (1996). XP T 90-337: Détermination de l'inhibition de la croissance de *Lemna minor*. 10pp.
+(3) Larson R.J. (1979): Estimation of biodegradation potential of xenobiotic organic chemicals. *Appl. Env. Microbiol*. 38: 1153-1161.
 
-(4) SSI — Swedish Standards Institute. (1995). Water quality — Determination of growth inhibition (7-d) *Lemna minor*, duckweed. SS 02 82 13. 15pp. (in Swedish).
+(4) Larson R.J., Hansmann M.A., Bookland E.A. (1996): Carbon dioxide recovery in ready biodegradability tests: mass transfer and kinetic constants. *Chemosphere* 33: 1195-1210.
 
-(5) Environment Canada. (1999). Biological Test Method: Test for Measuring the Inhibition of Growth Using the Freshwater Macrophyte, *Lemna minor*. EPS 1/RM/37 — 120 pp.
+(5) ISO 9439 (1990; revista em 1999). Water Quality — Evaluation of ultimate aerobic biodegradability of organic compounds in aqueous medium — Carbon dioxide evolution Test (Sturm).
 
-(6) Environment Canada. (1993) Proposed Guidelines for Registration of Chemical Pesticides: Non-Target Plant Testing and Evaluation. Canadian Wildlife Service, Technical Report Series No. 145.
+(6) US EPA (1996). Fate, Transport and Transformation Test Guideline. 835. 3110 Carbon dioxide evolution test. Office Prevention Pesticides and Toxic Substances. Washington, DC.
 
-(7) Sims I., Whitehouse P. & Lacey R. (1999) The OECD *Lemna* Growth Inhibition Test. Development and Ring-testing of draft OECD Test Guideline. R&D Technical Report EMA 003. WRc plc — Environment Agency.
+(7) US EPA (1996). Fate, Transport and Transformation Test Guideline. 835. 3100. Aerobic aquatic biodegradation. Office Prevention Pesticides and Toxic Substances. Washington, DC.
 
-(8) OCDE (2000). Guidance Document on Aquatic Toxicity Testing of Difficult Substances and Mixtures. OECD Environmental Health and Safety Publications, Series on Testing and Assessment No.23. Organisation for Economic Co-operation and Development, Paris.
+(8) Gledhill W.E. (1975). Screening test for assessment of biodegradability: Linear alkyl benzene sulfonate. *Appl. Microbiol*. 30: 922-929.
 
-(9) Organização Internacional de Normalização. ISO DIS 20079. Water Quality — Determination of the Toxic Effect of Water Constituents and Waste Water to Duckweed (*Lemna minor*) — Duckweed Growth Inhibition Test.
+(9) Weytjens D., Van Ginneken I., Painter H.A. (1994): The recovery of carbon dioxide in the Sturm test for ready biodegradability. *Chemosphere* 28: 801-812.
 
-(10) Walbridge C. T. (1977). A flow-through testing procedure with duckweed (*Lemna minor* L.). Environmental Research Laboratory — Duluth, Minnesota 55804. US EPA Report No. EPA-600/3-77 108. September 1977.
+(10) Ennis D.M., Kramer A. (1975): A rapid microtechnique for testing biodegradability of nylons and polyamides. *J. Food Sci*. 40: 181-185.
 
-(11) Lockhart W. L., Billeck B. N. & Baron C. L. (1989). Bioassays with a floating plant (*Lemna minor*) for effects of sprayed and dissolved glyphosate. *Hydrobiologia*, 118/119, 353-359.
+(11) Ennis D.M., Kramer A., Jameson C.W., Mazzoccki P.H., Bailey P. (1978). *Appl. Env. Microbiol*. 35: 51-53.
 
-(12) Huebert, D. B. & Shay J.M. (1993) Considerations in the assessment of toxicity using duckweeds. *Environmental Toxicology and Chemistry*, 12, 481-483.
+(12) Boatman R., Cunningham S.L., Ziegler D.A. (1986). A method for measuring the biodegradation of organic chemicals. *Env. Toxicol. Chem.* 5: 233-243.
 
-(13) Christensen, E.R.,, Nyholm, N. (1984): Ecotoxicological Assays with Algae: Weibull Dose-Response Curves. *Env. Sci. Technol*. 19, 713-718.
+(13) Struijs J., Stoltenkamp J. (1990): Head space determination of evolved carbon dioxide in a biodegradability screening test. *Ecotox. Env. Safety* 19: 204-211.
 
-(14) Nyholm, N. Sørensen, P.S., Kusk, K.O. & Christensen, E.R. (1992): Statistical treatment of data from microbial toxicity tests. *Environ. Toxicol. Chem*. 11, 157-167.
+(14) Birch R.R., Fletcher R.J. (1991): The application of dissolved inorganic carbon measurements to the study of aerobic biodegradability. *Chemosphere* 23: 507-524.
 
-(15) Bruce R.D. & Versteeg D.J. (1992) A statistical procedure for modelling continuous toxicity data. *Environmental Toxicology and Chemistry*, 11, 1485-1494.
+(15) Birch R.R., Biver C., Campagna R., Gledhill W.E., Pagga U., Steber J., Reust H., Bontinck W.J. (1989): Screening of chemicals for anaerobic biodegradation. *Chemosphere* 19: 1527-1550.
 
-(16) OCDE (2006). Current Approaches in the Statistical Analysis of Ecotoxicity Data: *A guidance to application*. Organisation for Economic Co-operation and Development, Paris.
+(16) ISO 14593 (1999) Water Quality — Evaluation of ultimate aerobic biodegradability of organic compounds in an aerobic medium-method by analysis of inorganic carbon in sealed vessels (C02 headspace test).
 
-(17) Norberg-King T.J. (1988) An interpolation estimate for chronic toxicity: The ICp approach. National Effluent Toxicity Assessment Center Technical Report 05-88. US EPA, Duluth, MN.
+(17) Battersby N.S. (1997): The ISO headspace C02 biodegradation test. *Chemosphere* 34: 1813-1822.
 
-(18) Dunnett, C.W. (1955) A multiple comparisons procedure for comparing several treatments with a control. J. Amer. Statist. Assoc., 50, 1096-1121.
+(18) US EPA (1996). Fate, Transport and Transportation. 835.3120. Sealed vessel carbon dioxide production test. Office, Prevention Pesticides and Toxic Substance. Washington, DC.
 
-(19) Dunnett, C.W. (1964) New tables for multiple comparisons with a control. Biometrics, 20, 482-491.
+(19) Battersby N.S., Ciccognani D., Evans M.R., King D., Painter H.A., Peterson D.R., Starkey M. (1999): An "inherent" biodegradability test for oil products: description and results of an international ring test. *Chemosphere* 38: 3219-3235.
 
-(20) Williams, D.A. (1971) A test for differences between treatment means when several dose levels are compared with a zero dose control. Biometrics, 27: 103-117.
+(20) Capítulo C.4 deste anexo: "Determinação da biodegradabilidade 'fácil'".
 
-(21) Williams, D.A. (1972) The comparison of several dose levels with a zero dose control. Biometrics, 28: 519-531.
+(21) OCDE (1988). OECD Ring-test of methods for determining ready biodegradability: Chairman’s report (M. Hashimoto; MITI) and final report (Kitano, M., Takatsuki, M.; CITI). Paris.
 
-(22) Brain P. & Cousens R. (1989). An equation to describe dose-responses where there is stimulation of growth at low doses. *Weed Research*, 29, 93-96.
+(22) Capítulo C.11 deste anexo: "Biodegradação — Lamas Ativadas: Ensaios de Inibição da Respiração".
+
+(23) Struijs J., Stoltenkamp-Wouterse M.J., Dekkers A.L.M. (1995): A rationale for the appropriate amount of inoculum in ready biodegradability tests. *Biodegradation* 6: 319-327.
+
+(24) UE (1999). Ring-test of the ISO Headspace CO2 method: application to surfactants: Surfactant Ring Test-1, Report EU4697. Water Research Centre, Maio de 1999. Medmenham, SL7 2HD, Reino Unido.
+
+(25) ISO 10634 (1996). Water Quality — Guidance for the preparation and treatment of poorly water-soluble organic compounds for the subsequent evaluation of their biodegradability in an aqueous medium.

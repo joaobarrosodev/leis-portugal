@@ -1,92 +1,61 @@
 #### DADOS E RELATÓRIOS
 
-58. Pressupondo que a mineralização do produto químico em estudo em CO2 é de 100 %, o teor de carbono inorgânico teórico (CITe) superior ao produzido nos frascos de ensaio em branco é igual ao COT adicionado a cada frasco no início dos ensaios, isto é:
+54. A curva de absorção do produto químico em estudo é obtida exprimindo em função do tempo a concentração do produto no interior ou à superfície dos vermes durante a fase de absorção, em escalas aritméticas. Quando a curva atinge um patamar ou estado estacionário (ver definições no apêndice 1), calcula-se o fator de bioacumulação em estado estacionário BAFss pela seguinte fração:
 
-Equação 1
+55. Se não for atingido estado estacionário (ou seja, se a curva não atingir um patamar), deve ser determinado o BAFK, baseado nas constantes de velocidade, em vez do BAFss, como se segue:
 
-| VL | = | volume de líquido no frasco (litros); |
-| --- | --- | --- |
+— determina-se o fator de acumulação (BAFK) como quociente ks/ke,
 
-| CL | = | concentração de carbono inorgânico no líquido (mg/l, expressa em carbono); |
-| --- | --- | --- |
+— de preferência, as velocidades de absorção e de eliminação calculam-se simultaneamente (cf. equação 11 no apêndice 2),
 
-| VH | = | volume do espaço livre (litros); |
-| --- | --- | --- |
+— a constante de velocidade de eliminação (ke) é normalmente determinada a partir da curva de eliminação (ou seja, da linha que representa a concentração do produto químico nos vermes durante a fase de eliminação). A constante de velocidade de absorção (ks) é então calculada em função de ke e de um valor de Ca derivado da curva de absorção — ver no apêndice 2 uma descrição destes métodos. Para obter o fator BAFK e as constantes de velocidade ks e ke, é preferível recorrer a métodos informáticos de estimativa de parâmetros não lineares. Se, manifestamente, a curva de eliminação não obedecer a uma cinética de primeira ordem, devem ser utilizados modelos mais complexos.
 
-| CH | = | concentração de carbono inorgânico no espaço livre (mg/l, expressa em carbono). |
-| --- | --- | --- |
+56. Elementos a constar do relatório dos ensaios:
 
-Equação 2
+— todas as informações disponíveis sobre toxicidade aguda e a longo prazo (p. ex., CEx, CLx, NOEC) para oligoquetas que vivem no solo,
 
-| CITt | = | mg de CIT no frasco de ensaio, no instante *t*; |
-| --- | --- | --- |
+— grau de pureza, estado físico e propriedades físico-químicas — p. ex., log Kow, hidrossolubilidade,
 
-| CITb | = | mg de CIT (em média) nos frascos de ensaio em branco, no instante *t*; |
-| --- | --- | --- |
+— dados de identificação química: proveniência do produto químico em estudo, identidade e concentração dos solventes eventualmente utilizados,
 
-| COT | = | mg de COT almente no recipiente de ensaio. |
-| --- | --- | --- |
+— se o produto químico tiver marcação radioativa, a posição precisa dos átomos marcados, a radioatividade específica e a pureza radioquímica.
 
-59. Caso se observe um aumento significativo do teor de CIT nos frascos de controlo estéreis (FS) no período de ensaio, pode concluir-se ter ocorrido degradação abiótica do produto químico em estudo, devendo este facto ser tido em conta no cálculo do parâmetro D na equação 2.
+— denominação científica, estirpe, origem, pré-tratamentos eventuais, aclimatação, idade, gama de dimensões, etc.
 
-60. Uma vez que a acidificação para pH < 3 e o posterior equilíbrio resultam na uniformização da concentração de carbono inorgânico total nas fases gasosa e líquida, apenas é necessário determinar a concentração de carbono inorgânico na fase gasosa. Aplica-se a equação 1, em que VB é o volume do frasco de soro.
+— procedimento de ensaio utilizado,
 
-61. No presente método, os cálculos são realizados como na equação 1, sem ter em conta a quantidade insignificante de carbono inorgânico na fase gasosa, ou seja, e.
+— tipo e características da iluminação utilizada e fotoperíodo(s),
 
-62. A curva de biodegradação é obtida através da representação gráfica da percentagem de biodegradação (D) em função do tempo de incubação, indicando-se, se possível, a fase de latência, a fase de degradação, o período de 10 dias e a fase de patamar, que é a fase na qual já se atingiu a degradação máxima e a curva de biodegradação estabilizou. Se forem obtidos resultados comparáveis (diferença inferior a 20 %) para os recipientes de ensaio em paralelo, FT, representa-se graficamente uma curva média (ver o apêndice 2, figura 1); se tal não for o caso, representam-se as curvas relativas a cada recipiente. Determina-se o valor médio da percentagem de biodegradação na fase de patamar ou identifica-se o valor mais elevado da mesma (por exemplo, quando a curva começa a infletir, na fase de patamar), mas, neste último caso, é importante verificar se o valor em causa não é anómalo. No relatório dos ensaios, este nível máximo de biodegradação deve ser expresso como "grau de biodegradação do produto químico em estudo". Se o número de recipientes de ensaio se tiver revelado insuficiente para definir uma fase de patamar, utilizam-se os dados determinados no último dia do ensaio para calcular um valor médio. Este valor (média de cinco replicados), serve de indicador da precisão de determinação da percentagem de biodegradação. Indicar também o valor obtido no final do período de 10 dias.
+— protocolo do ensaio (por exemplo, número e tamanho dos recipientes, massa de solo e espessura da camada de solo, número de replicados, número de vermes por replicado, número de concentrações de ensaio, duração da fase de absorção e da fase de eliminação, frequência da colheita de amostras),
 
-63. Representar, do mesmo modo, a curva correspondente ao produto químico de referência (FC), bem como, se for caso disso, a curva relativa ao controlo da eliminação abiótica (FS) e a curva relativa ao controlo da inibição (FI).
+— justificação da escolha do material dos recipientes de ensaio,
 
-64. Registar os teores de carbono inorgânico total presentes nos ensaios em branco (FB), bem como, se for caso disso, os teores de CIT presentes nos frascos FS (controlo da eliminação abiótica).
+— método de preparação e aplicação do produto químico em estudo e razões da escolha desse método,
 
-65. Calcular a degradação (D) para os recipientes FI a partir do rendimento teórico de carbono inorgânico previsto apenas com base no componente de referência da mistura. Se, no dia 28, [(DFC ([^92^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0220)) – DFI ([^93^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0221)))/DFC] x 100 > 25 %, pode presumir-se que o produto químico em estudo inibe a atividade do inóculo, facto que permite justificar os valores reduzidos de DFT obtidos nas condições de ensaio. Neste caso, pode repetir-se o ensaio com uma concentração mais baixa, reduzindo, de preferência, o CID no inóculo e o CIT formado nos ensaios em branco, dado que, se assim não for, a redução da concentração reduzirá a precisão do método. Em alternativa, pode utilizar-se outro inóculo. Se, no frasco FS (controlo da eliminação abiótica), se observar um aumento significativo (> 10 %) da quantidade de CIT, é possível que tenham ocorrido processos de degradação abiótica.
+— concentrações de ensaio nominais, bem como as médias e os desvios-padrão dos valores medidos nos recipientes de ensaio e o método de obtenção desses valores,
 
-66. Um ensaio é considerado válido se:
+— origem dos componentes do solo artificial ou — se se utilizar um meio natural — origem do solo, descrição de eventuais pré-tratamentos, resultados dos controlos (sobrevivência, evolução da biomassa, reprodução), características do solo — pH, teor de carbono orgânico total, distribuição granulométrica (percentagem de areia, de limo e de argila), capacidade máxima de retenção de água, teor percentual de água no início e no final do ensaio e quaisquer outras medições efetuadas,
 
-a) a percentagem média de degradação nos recipientes FC que contêm o produto químico de referência (FC) for superior a 60 % até ao 14.º dia de incubação; e
+— explicação do tratamento das amostras de solo e de vermes, incluindo elementos sobre a preparação, a armazenagem, os procedimentos de enriquecimento do solo com o produto químico em estudo, a extração, os procedimentos de análise (e sua precisão) do produto químico nos vermes e no solo, o teor de lípidos (se for medido) e as recuperações do produto químico em estudo.
 
-b) a quantidade média de CIT presente nos ensaios em branco (FB) no final do ensaio for inferior a 3 mg C/l.
+— mortalidade dos vermes de controlo e dos vermes de cada recipiente de ensaio e eventuais comportamentos anormais observados (por exemplo, os vermes evitam o solo, não se verifica a reprodução de vermes da família *Enchytraeidae* num ensaio de bioacumulação, etc.),
 
-67. Se o produto químico em estudo não gerar 60 % do teor de carbono inorgânico teórico e tiver sido demonstrado que não tem efeitos inibidores (ponto 65), pode repetir-se o ensaio com uma concentração mais elevada de inóculo (até 30 mg de lamas ativadas por litro e 100 ml de efluente por litro) ou com inóculos provenientes de outras fontes, nomeadamente nos casos em que a degradação se tenha situado na gama de 20 a 60 %.
+— quociente entre massa seca e massa húmida, quer do solo quer dos organismos sujeitos ao ensaio (útil para a normalização),
 
-68. A obtenção de uma biodegradação superior a 60 % do carbono inorgânico teórico no período de 10 dias do presente ensaio demonstra que o produto químico em estudo é facilmente biodegradável em condições aeróbias.
+— massa húmida dos vermes em cada tempo de colheita de amostras; no caso das minhocas, a massa húmida no início do ensaio e em cada tempo de colheita de amostras antes e depois da purga do trato digestivo,
 
-69. Se o referido valor de 60 % não for atingido, determinar o pH no meio presente nos frascos que não tenham sido acidificados nem alcalinizados; um valor inferior a 6,5 pode indicar a ocorrência de nitrificação. Nesse caso, repetir o ensaio com uma solução-tampão de concentração mais elevada.
+— teor de lípidos dos organismos sujeitos ao ensaio (se for medido),
 
-70. Elaborar um quadro com a percentagem de degradação para cada frasco de ensaio (FT), de referência (FC) e, se for caso disso, de controlo da inibição (FI), para cada dia de colheita de amostras. Se forem obtidos resultados comparáveis para os frascos replicados, traçar a curva da percentagem média de degradação (% D) em função do tempo. Registar o CIT nos frascos correspondentes aos ensaios em branco (FB) e aos controlos estéreis (FS), bem como o COD e/ou outros parâmetros, além da percentagem de remoção.
+— curvas indicando a cinética de absorção e de eliminação do produto químico nos vermes e o intervalo de tempo até ao estado estacionário,
 
-71. Determinar o valor médio da percentagem de degradação na fase de patamar, ou utilizar o valor mais elevado, se a curva de biodegradação começar a infletir na fase de patamar, e apresentar um deles como "grau de biodegradação do produto químico em estudo". Neste último caso, importa garantir que o valor mais elevado não é um resultado anómalo.
+— Ca e Cs (com desvio-padrão e intervalo, se for caso disso) para cada tempo de colheita de amostras (Ca expressa em g por kg de massa húmida e de massa seca do corpo inteiro; Cs expressa em g por kg de massa húmida e por kg de massa seca do solo). Se for necessário um fator de acumulação biota-solo (BSAF) (por exemplo, para comparação dos resultados de dois ou mais ensaios realizados em animais com diferentes teores de lípidos), Ca pode também ser expressa em g por kg de lípidos do organismo e Cs pode ser expressa em g por kg de carbono orgânico do solo,
 
-72. O relatório do ensaio deve incluir as seguintes informações:
+— BAF (expresso em kg de solo por kg de vermes), constante de velocidade de absorção do solo (ks, expressa em g de solo por kg de vermes por dia) e constante de velocidade de eliminação (ke, expressa em dia^–1^); adicionalmente, pode indicar-se o BSAF (expresso em kg de carbono orgânico do solo por kg de lípidos dos vermes),
 
-— denominação comum, denominação química, número CAS, fórmula estrutural e propriedades físico-químicas pertinentes,
+— se tiverem sido medidas: percentagens do produto químico parental, dos metabolitos deste e dos resíduos ligados (ou seja, percentagem do produto químico em estudo que não pode ser extraído por métodos de extração comuns) detetadas no solo e nos animais sujeitos ao ensaio,
 
-— grau de pureza do produto químico (presença de impurezas).
+— métodos utilizados para as análises estatísticas dos dados.
 
-— referência ao presente método,
+— coerência dos resultados com os critérios de validade referidos no ponto 17,
 
-— descrição do sistema de ensaio utilizado (por exemplo, volume dos recipientes, proporção espaço livre/volume de líquido, método de agitação, etc.),
-
-— introdução do produto químico em estudo e do produto químico de referência no sistema de ensaio: concentração de ensaio utilizada, e quantidade de carbono introduzida, em cada frasco de ensaio, bem como os solventes eventualmente utilizados,
-
-— pormenores relativos ao inóculo utilizado, bem como a qualquer pré-tratamento e pré-acondicionamento,
-
-— temperatura de incubação,
-
-— validação do princípio de análise do carbono inorgânico,
-
-— principais características do analisador de carbono inorgânico (e de quaisquer outros métodos analíticos utilizados),
-
-— número de replicados.
-
-— dados não tratados e valores de biodegradabilidade calculados, na forma de quadros,
-
-— gráfico da percentagem de degradação em função do tempo, para o produto químico em estudo e o produto químico de referência, fase de latência, fase de degradação, período de 10 dias e declive,
-
-— percentagem de remoção na fase de patamar, no final do ensaio e após o período de 10 dias,
-
-— motivos de uma eventual rejeição de resultados dos ensaios,
-
-— quaisquer outros factos relevantes ligados ao procedimento seguido,
-
-— discussão dos resultados.
+— resultados inesperados ou inabituais — por exemplo, eliminação incompleta do produto químico pelos animais sujeitos ao ensaio.

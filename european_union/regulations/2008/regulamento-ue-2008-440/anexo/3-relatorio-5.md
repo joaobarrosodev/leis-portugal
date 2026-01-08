@@ -1,21 +1,37 @@
 #### 3. RELATÓRIO
 
-O relatório do ensaio deverá conter, se possível, a informação seguinte:
+O relatório do ensaio deverá incluir as seguintes informações:
 
-— identidade, composição, pureza, teor em humidade, etc., da substância ensaiada,
+— natureza física, pureza e propriedades físico-químicas relevantes (incluindo isomerização);
 
-— a forma física da amostra e o facto eventual de ter sido triturada, quebrada e/ou peneirada,
+— dados relativos à identificação química, incluindo número CAS.
 
-— as observações durante os ensaios de sensibilidade térmica (por exemplo, a massa da amostra, o número de fragmentos, etc.),
+— caso o excipiente não seja água, uma justificação para a sua escolha.
 
-— as observações efectuadas durante os ensaios de sensibilidade mecânica (por exemplo, a formação de quantidades consideráveis de fumos ou a decomposição completa sem repercussão, chamas, faíscas, crepitação, etc.),
+— espécie/estirpe usada;
 
-— os resultados de cada tipo de ensaio,
+— estado microbiológico do animal, caso seja conhecido;
 
-— no caso de se ter utilizado um aparelho alternativo, o relatório deverá conter a justificação científica e também a evidência de correlação entre os resultados obtidos com o aparelho especificado e os resultados obtidos com o aparelho equivalente,
+— número, idade e sexo dos animais (incluindo, quando necessário, uma justificação para o uso de machos em vez de fêmeas);
 
-— quaisquer comentários úteis tais como as referências em ensaios com produtos idênticos e que possam ser relevantes para uma interpretação adequada dos resultados,
+— proveniência, condições de alojamento, dieta, etc.
 
-— todas as observações adicionais relevantes para a interpretação dos resultados.
+— informação pormenorizada sobre a formulação da substância de ensaio, incluindo informação detalhada sobre a forma física do material administrado;
 
-O relatório do ensaio deverá mencionar quaisquer resultados que sejam considerados falsos, anómalos ou não representativos. Se for necessário deduzir quaisquer dos resultados deverá descrever-se uma explicação e os resultados de ensaios alternativos ou complementares. Salvo nos casos em que possa ser explicado um resultado anómalo, deve aceitar-se o valor nominal e utilizar-se esse valor para classificar a substância em conformidade.
+— informação pormenorizada sobre a administração da substância de ensaio, incluindo volume das doses e momento de aplicação;
+
+— informação pormenorizada sobre a qualidade dos alimentos e da água (incluindo tipo e origem da dieta e origem da água);
+
+— —justificação para a escolha da dose inicial.
+
+— tabela dos dados de resposta e da dose para cada animal (ou seja, animais que apresentaram sinais de toxicidade, incluindo mortalidade, natureza, gravidade e duração dos efeitos);
+
+— tabela com indicação do peso corporal e suas variações;
+
+— pesos individuais de animais no dia em que é aplicada a dose, uma vez por semana no restante período e na altura da sua morte ou sacrifício;
+
+— data e momento da morte, no caso de ocorrência de morte antes do sacrifício previsto;
+
+— evolução temporal do aparecimento de sintomas de toxicidade e sua reversibilidade, para cada animal;
+
+— resultados da autópsia e resultados histopatológicos para cada animal, caso se encontrem disponíveis.

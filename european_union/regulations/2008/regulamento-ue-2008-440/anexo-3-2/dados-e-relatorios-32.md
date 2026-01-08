@@ -1,55 +1,35 @@
 #### DADOS E RELATÓRIOS
 
-44. As quantidades de produto químico em estudo, produtos de transformação, produtos não-extraíveis e, se for caso disso, produto químico de referência são indicadas em percentagem da dose inicial aplicada, por segmento de solo e por fração de lixiviado. Traça-se uma representação gráfica por coluna com indicação das percentagens determinadas em função da profundidade no solo.
+40. Analisam-se quimicamente as amostras de água colhidas e exprimem-se os resultados dessas análises em unidades adequadas, por exemplo μg/l.
 
-45. Caso o estudo de lixiviação em coluna compreenda um produto químico de referência, pode avaliar-se a lixiviação de produtos químicos numa escala relativa por recurso a fatores de mobilidade relativa (FMR; ver a definição no apêndice 3) (1)(11), que permitem comparar dados de lixiviação de vários produtos químicos obtidos com diferentes tipos de solo. Constam do apêndice 3 vários exemplos de valores de FMR para diversos produtos fitofarmacêuticos.
+41. Registam-se todos os resultados. Sugerem-se em apêndice um modelo de registo para o ensaio de uma série de provetes tratados e um quadro de síntese para cálculo dos valores médios de emissão correspondentes a cada período transcorrido até à colheita das amostras.
 
-46. É igualmente possível obter estimativas de Kco (coeficiente normalizado de adsorção de carbono orgânico) e de Kmo (coeficiente normalizado de repartição de matéria orgânica) a partir de resultados de lixiviação em coluna, com base na distância média de lixiviação ou em correlações estabelecidas entre o FMR e Kco ou Kmo (4) ou por aplicação de teoria cromatográfica simples (24). Este último método deve, porém, ser utilizado com prudência, sobretudo tendo em atenção que o processo de lixiviação não decorre unicamente em condições de saturação, caracterizando-se os sistemas mais por condições de insaturação.
+42. Calcula-se o fluxo emissivo diário em mg/m^2^/dia determinando a média das três medições correspondentes aos três replicados e dividindo pelo número de dias de imersão.
 
-47. Os estudos de lixiviação em coluna descritos neste método permitem determinar o potencial de lixiviação ou de mobilidade no solo do produto químico em estudo (no estudo de lixiviação da substância parental) e/ou dos produtos de transformação deste (no estudo de lixiviação de resíduos envelhecidos). Estes ensaios não permitem prever quantitativamente comportamentos de lixiviação no terreno, mas podem ser utilizados para comparar a lixiviabilidade de um produto químico com a de outros, dos quais se conheça o comportamento de lixiviação (24). Analogamente, também não permitem quantificar a percentagem do produto químico aplicado que é suscetível de atingir as águas subterrâneas (11). Todavia, no caso dos produtos químicos que revelem elevado potencial de mobilidade nos ensaios laboratoriais, os resultados dos estudos de lixiviação em coluna podem orientar a decisão de realizar ou não ensaios adicionais no terreno ou parcialmente no terreno.
+43. Elementos mínimos a constar do relatório do ensaio:
 
-48. Elementos a constar do relatório do ensaio:
+— nome do fornecedor do produto de preservação em estudo;
 
-— denominação comum, denominação química (nomenclaturas IUPAC e CAS), número CAS, estrutura química (indicando a localização do marcador, caso se utilize marcação radioativa) e propriedades físico-químicas pertinentes;
+— nome ou código específico e único do produto de preservação em estudo;
 
-— grau de pureza do produto químico em estudo (presença de impurezas);
+— nome comercial ou comum do(s) ingrediente(s) ativo(s), descrição genérica dos coformulantes (por exemplo cossolvente ou resina) e percentagem mássica dos ingredientes na composição do produto;
 
-— pureza radioquímica do produto químico marcado e atividade específica (se for caso disso).
+— valor pertinente de retenção ou de aplicação (em kg/m^3^ ou l/m^2^, respetivamente) especificado para madeiras utilizadas em contacto com água;
 
-— elementos relativos ao local de colheita das amostras de solo;
+— espécie de madeira utilizada, com indicação da sua densidade e da velocidade de crescimento em anéis por 10 mm;
 
-— propriedades do solo tais como o pH, o teor de carbono orgânico, o teor de argila, a textura e a densidade aparente (no caso dos solos revolvidos);
+— valor da taxa de aplicação ou de retenção do produto de preservação ensaiado, expressa em l/m^2^ ou kg/m^3^, e fórmula de cálculo dessa taxa;
 
-— atividade microbiana do solo (apenas no caso do solo utilizado para envelhecer o produto químico em estudo);
+— método de aplicação do produto de preservação, especificando o programa de tratamento utilizado, no caso de um processo de penetração, ou o método de tratamento à superfície, se tiver sido este o tipo de aplicação;
 
-— duração e condições da conservação de amostras de solo.
+— data de aplicação do produto de preservação e estimativa do teor de humidade dos provetes ensaiados, expresso em percentagem;
 
-— datas da realização dos estudos;
+— protocolo de condicionamento seguido, especificando o tipo, as condições e a duração;
 
-— comprimento e diâmetro das colunas de lixiviação;
+— agente selante utilizado nas extremidades e número de aplicações deste;
 
-— peso total do solo das colunas;
+— indicação de qualquer tratamento subsequente da madeira, por exemplo precisando o fornecedor, o tipo, as características e a taxa de aplicação de uma tinta;
 
-— quantidade de produto químico em estudo aplicada e, se for caso disso, do produto químico de referência aplicado.
+— data e hora de cada imersão, quantidade de água utilizada em cada imersão de provetes ensaiados e quantidade de água absorvida pela madeira durante a imersão;
 
-— quantidade, frequência e duração da aplicação de chuva artificial;
-
-— temperatura do dispositivo experimental;
-
-— número de replicados (pelo menos dois);
-
-— métodos de análise do produto químico em estudo, dos produtos de transformação e, se for caso disso, do produto químico de referência nos vários lixiviados e segmentos de solo;
-
-— métodos de caracterização e de identificação dos produtos de transformação nos lixiviados e nos segmentos de solo.
-
-— quadros dos resultados correspondentes aos lixiviados e aos segmentos de solo, expressos em concentração e em percentagem da dose aplicada;
-
-— balanço de massa, se for caso disso;
-
-— volume dos lixiviados;
-
-— distâncias de lixiviação e, se for caso disso, fatores de mobilidade relativa;
-
-— representação gráfica da percentagem detetada nos segmentos de solo em função da profundidade do segmento de solo;
-
-— discussão e interpretação dos resultados.
+— qualquer alteração do método descrito e quaisquer fatores suscetíveis de terem influenciado os resultados.

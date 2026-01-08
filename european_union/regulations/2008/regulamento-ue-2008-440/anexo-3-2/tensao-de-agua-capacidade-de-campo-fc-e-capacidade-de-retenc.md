@@ -1,14 +1,14 @@
-#### TENSÃO DE ÁGUA, CAPACIDADE DE CAMPO (FC) E CAPACIDADE DE RETENÇÃO DE ÁGUA (WHC) ([^82^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0201)) 1)
+#### TENSÃO DE ÁGUA, CAPACIDADE DE CAMPO (FC) E CAPACIDADE DE RETENÇÃO DE ÁGUA (WHC) ([^77^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0164)) 1)
 
-| Altura da Coluna de Água [cm] | pF [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0202) | bar [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0203) | Observações |
+| Altura da Coluna de Água [cm] | pF [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0165) | bar [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0166) | Observações |
 | --- | --- | --- | --- |
 | 10^7^ | 7 | 10^4^ | Solo seco |
 | 1,6. 10^4^ | 4,2 | 16 | Ponto de emurchecimento |
 | 10^4^ | 4 | 10 |  |
 | 10^3^. | 3 | 1 |  |
 | 6. 10^2^ | 2,8 | 0,6 |  |
-| 3,3. 10^2^ | 2,5 | 0,33 [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0204) | Gama de Capacidade de campo [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0205) |
-|  | Gama de Capacidade de campo [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0205) |  |  |
+| 3,3. 10^2^ | 2,5 | 0,33 [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0167) | Gama de Capacidade de campo [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0168) |
+|  | Gama de Capacidade de campo [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0168) |  |  |
 | 10^2^ | 2 | 0,1 |  |
 | 60 | 1,8 | 0,06 |  |
 | 33 | 1,5 | 0,033 |  |

@@ -1,6 +1,6 @@
 #### Séries logarítmicas de concentrações apropriadas para ensaio de toxicidade (9)
 
-| Coluna (número de concentrações entre 100 e 10 ou entre 10 e 1) [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0175) |  |  |  |  |  |  |
+| Coluna (número de concentrações entre 100 e 10 ou entre 10 e 1) [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0138) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |

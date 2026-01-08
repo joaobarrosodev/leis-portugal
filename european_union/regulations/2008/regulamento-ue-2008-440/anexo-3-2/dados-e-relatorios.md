@@ -1,99 +1,61 @@
 #### DADOS E RELATÓRIOS
 
-46. Devem ser indicados o peso corporal e os resultados da autópsia de cada animal. Devem ser resumidos os resultados dos exames clínicos num quadro, indicando, para cada grupo estudado, o número de animais utilizados, o número de animais que apresentaram sinais específicos de toxicidade, o número de animais que morreram durante o ensaio ou que foram eutanasiados e o momento da morte de cada animal, complementados por uma descrição dos efeitos tóxicos e da evolução e reversibilidade destes, bem como pelos resultados das autópsias.
+21. Os resultados do estudo devem ser resumidos sob a forma de tabela no relatório final de ensaio e devem abranger todos os aspetos descritos no ponto 24.
 
-47. Elementos a constar, quando pertinente, do relatório dos ensaios:
+22. Os resultados de irritação dérmica devem ser avaliados conjuntamente com a natureza e a gravidade das lesões e a sua reversibilidade ou ausência de reversibilidade. As respostas individuais não representam um padrão absoluto das propriedades irritantes de um material, já que são também avaliados outros efeitos do material de ensaio. Pelo contrário, os resultados individuais devem ser encarados como valores de referência, que necessitam de ser avaliados conjuntamente com todas as outras observações efetuadas durante o estudo.
 
-— descrição das condições de engaiolamento, nomeadamente: número (ou alteração do número) de animais por gaiola, camas, temperatura e humidade relativa ambientes, fotoperíodo e dieta,
+23. Deve-se ter em conta a reversibilidade das lesões dérmicas na avaliação da resposta irritante. Nos casos em que ocorram respostas como alopecia (área limitada), hiperqueratose, hiperplasia e descamação persistentes no final do período de 14 dias de observação, o produto químico em estudo deve ser considerada irritante.
 
-— espécie e estirpe utilizadas e, caso não sejam utilizados ratos, justificação da utilização de outra espécie,
+24. O relatório do ensaio deve incluir as seguintes informações:
 
-— número, idade e sexo,
+— análise de ponderação da suficiência da prova relativa aos dados de ensaio preexistentes, incluindo os resultados da estratégia de ensaio sequencial;
 
-— método de aleatorização,
+— descrição dos dados relevantes disponíveis de ensaios anteriores;
 
-— elementos sobre a qualidade dos alimentos e da água (incluindo o tipo de dieta e a origem desta, bem como a origem da água),
+— dados obtidos em cada etapa da estratégia de ensaio;
 
-— descrição de eventuais condicionamentos anteriores ao ensaio, nomeadamente ao nível da dieta, de quarentenas e do tratamento de doenças.
+— descrição dos ensaios *in vitro* efetuados, incluindo informações sobre o protocolo, resultados obtidos com substâncias de ensaio/referência;
 
-— natureza física, grau de pureza e propriedades físico-químicas pertinentes (incluindo a isomerização),
+— análise de ponderação da suficiência da prova para a realização do estudo *in vivo*.
 
-— dados de identificação e, se for conhecido, número de registo CAS (*Chemical Abstract Service*).
+— substância monocomponente: dados de identificação química, como as denominações IUPAC ou CAS, número CAS, código SMILES ou InChI, fórmula estrutural, pureza, identidade química das impurezas, caso se justifique e seja exequível, etc.;
 
-— justificação da utilização e da escolha do veículo (se não for água),
+— substância multicomponentes, mistura e substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos (UVCB): caracterização, tanto quanto possível, por identidade química (ver *supra*), ocorrência quantitativa e principais propriedades físico-químicas dos componentes;
 
-— dados históricos ou paralelos demonstrativos de que o veículo não interfere nos resultados do estudo.
+— aspeto físico, solubilidade em água e ouras propriedades físico-químicas pertinentes;
 
-— descrição – incluindo dimensões e volume – das câmaras de inalação,
+— proveniência, número do lote, se disponíveis;
 
-— origem e descrição do equipamento utilizado na exposição dos animais e na geração da atmosfera,
+— tratamento do produto químico em estudo/substância de controlo antes do ensaio, se for o caso;
 
-— equipamento de medição da temperatura, humidade, granulometria e concentração real,
+— estabilidade do produto químico em estudo, data-limite de utilização ou data de reanálise, se conhecidas;
 
-— fonte de ar, tratamento do ar fornecido/evacuado e sistema de climatização utilizado,
+— condições de armazenagem.
 
-— métodos utilizados para calibrar o equipamento a fim de garantir a homogeneidade da ensaiada,
+— identificação, concentração (se pertinente), volume utilizado;
 
-— subpressão ou sobrepressão,
+— justificação do excipiente escolhido.
 
-— pontos de exposição por câmara (de exposição unicamente nasal); localização dos animais no sistema (câmara de exposição de corpo inteiro),
+— espécie/estirpe utilizada, justificação da eventual utilização de outros animais que não coelhos albinos;
 
-— homogeneidade/estabilidade no tempo da atmosfera ensaiada,
+— número de animais de cada sexo;
 
-— localização nas câmaras dos sensores térmicos e higrométricos e dos pontos de colheita de amostras da atmosfera ensaiada,
+— peso de cada animal no início e no final do ensaio;
 
-— caudais de ar, caudal de ar em cada ponto de exposição (exposição unicamente nasal) ou relação entre o volume ocupado pelos animais e o volume da câmara (câmaras de exposição de corpo inteiro),
+— idade no início do estudo;
 
-— informações sobre o equipamento eventualmente utilizado para medir o oxigénio e o dióxido de carbono,
+— origem dos animais, condições de alojamento, dieta, etc.
 
-— tempo necessário para as câmaras de inalação atingirem o equilíbrio (t95),
+— pormenores relativos à preparação da zona de ensaio;
 
-— número horário de substituições de volume,
+— pormenores relativos aos materiais e técnicas de apósito utilizadas;
 
-— medidores (se existirem).
+— descrição pormenorizada da preparação, aplicação e remoção do produto químico em estudo.
 
-— fundamentação da escolha da concentração visada no estudo principal,
+— tabelas com a classificação das respostas de irritação/corrosão para cada animal em cada observação;
 
-— concentrações nominais (dadas pela divisão da massa do produto químico em estudo introduzido na câmara de inalação pelo volume de ar total que nela circulou),
+— descrição de todas as lesões observadas;
 
-— concentrações reais do produto químico em estudo obtidas na zona de respiração dos animais; no caso das misturas que geram formas físicas heterogéneas (gases, vapores, aerossóis), pode analisar-se separadamente cada uma delas,
+— descrição pormenorizada da natureza e grau da irritação ou corrosão observada e de quaisquer observações histopatológicas;
 
-— as concentrações no ar devem ser indicadas em unidades de massa (mg/l, mg/m^3^, etc.), podem igualmente indicar-se unidades de volume (ppm, ppb, etc.) entre parêntesis,
-
-— distribuição granulométrica, diâmetro aerodinâmico mediano da massa (MMAD) e desvio-padrão geométrico (σg), incluindo os métodos de cálculo correspondentes; indicar também o resultado de cada análise granulométrica efetuada.
-
-— elementos sobre a preparação do produto químico estudado, nomeadamente sobre eventuais métodos de redução da granulometria de sólidos ou de preparação de soluções do produto químico. Se o recurso a processos mecânicos for passível de ter alterado a composição do produto químico em estudo, incluir os resultados das análises efetuadas para verificar a composição deste,
-
-— descrição (de preferência complementada por um esquema) do equipamento utilizado para gerar a atmosfera ensaiada e para expor os animais a essa atmosfera,
-
-— elementos sobre o método de análise química utilizado e sobre a validação desse método (incluindo o rendimento da recuperação do produto químico em estudo do meio amostrado),
-
-— fundamentação da escolha das concentrações utilizadas nos ensaios.
-
-— quadro com a temperatura, a humidade e o caudal de ar nas câmaras,
-
-— quadro com as concentrações nominais e reais nas câmaras,
-
-— quadro com os dados granulométricos, nomeadamente dados analíticos sobre a colheita de amostras, a distribuição granulométrica e os cálculos de MMAD e σg,
-
-— quadro com os dados de resposta e as concentrações correspondentes a cada animal (animais que apresentaram sinais de toxicidade, incluindo mortalidade, com indicação da natureza, da intensidade, do momento do aparecimento e da duração dos efeitos),
-
-— pesos corporais de cada animal registados durante o estudo; data e momento da morte, se anterior à eutanásia programada; aparecimento, evolução e eventual reversibilidade de sinais de toxicidade em cada animal,
-
-— resultados da autópsia e resultados histopatológicos correspondentes a cada animal, se disponíveis,
-
-— estimativas de letalidade (por exemplo, CL50 e DL01), incluindo os intervalos de confiança a 95 % e o declive (se o método de avaliação o previr),
-
-— relação estatística, incluindo uma estimativa do expoente "n" (protocolo C × t). Indicar também o nome do *software* estatístico utilizado.
-
-— deve ser dada especial atenção à descrição dos métodos utilizados para satisfazer os critérios deste método de ensaio, nomeadamente no que respeita à concentração-limite e à granulometria,
-
-— examinar em que medida, com base nos resultados globais, as partículas são respiráveis, em especial se os critérios granulométricos não forem satisfeitos,
-
-— explicar por que razão terá sido necessário eutanasiar animais que apresentavam sinais de dor ou de grande sofrimento continuado, com base nos critérios do documento de orientações n.º 19 da OCDE, relativo aos parâmetros eticamente mensuráveis (8),
-
-— explicar por que razão foram interrompidos ensaios segundo o capítulo B.52 (4) deste anexo para realizar ensaios segundo o método B.2, se assim tiver sucedido,
-
-— a apreciação global do estudo deve incidir igualmente na coerência dos métodos utilizados para determinar as concentrações nominal e real e deve dar conta da relação entre estas concentrações,
-
-— referir a causa provável da morte e o modo de ação predominante (sistémico ou local).
+— descrição de quaisquer outros efeitos nocivos locais (por exemplo, perda de gordura cutânea) e efeitos sistémicos, além da irritação ou corrosão dérmica.

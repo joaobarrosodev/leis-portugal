@@ -8,7 +8,7 @@
 
 5. Os restantes 20 animais de cada sexo por grupo ficam de reserva para outros testes eventualmente a realizar.
 
-| N.º da cria [()](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0046) | N.º de crias integradas no ensaio | Exame/teste |  |
+| N.º da cria [()](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0041) | N.º de crias integradas no ensaio | Exame/teste |  |
 | --- | --- | --- | --- |
 | m | F |  |  |
 | 1 | 5 | 20 m + 20 f | Ontogenia comportamental |

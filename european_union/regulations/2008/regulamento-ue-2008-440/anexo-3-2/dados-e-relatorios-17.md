@@ -1,75 +1,101 @@
 #### DADOS E RELATÓRIOS
 
-43. A biomassa dos frascos de ensaio pode ser expressa nas unidades do parâmetro alternativo utilizado para as medições (por exemplo: número de células, fluorescência).
+46. As taxas de consumo de oxigénio são calculadas a partir da média dos valores medidos: por exemplo, a partir da porção linear dos gráficos da concentração de oxigénio em função do tempo; os cálculos devem restringir-se às concentrações de oxigénio compreendidas entre 2,0 mg/l e 7,0 mg/l, uma vez que as concentrações mais elevadas e mais baixas podem, por si próprias, influenciar as taxas de consumo. Por vezes, é inevitável e necessário passar para gamas de concentração inferiores ou superiores a estes valores: por exemplo, se a respiração for fortemente inibida e, por conseguinte, se revelar muito lenta, ou se, com uma determinada lama ativada, se observar uma respiração muito rápida. Tal é aceitável se os respetivos troços do gráfico de absorção forem retilíneos e os gradientes não se alterarem para além dos limites de 2,0 mg/l ou 7,0 mg/l de O2. A ocorrência de secções curvas no gráfico indica uma estabilização do sistema de medição ou uma alteração da taxa de absorção, não devendo essas secções ser utilizadas para o cálculo das taxas de respiração. A taxa de absorção de oxigénio deve ser expressa em miligramas por litro e hora (mg/lh) ou miligramas por grama de lama seca e hora (mg/gh). A taxa de consumo de oxigénio, R, em mg/lh, pode ser calculada ou estimada por interpolação a partir da parte linear do gráfico de redução do oxigénio, de acordo com a equação 1:
 
-44. Criar tabelas com a concentração estimada da biomassa das culturas de ensaio e dos controlos, em função das concentrações do material em estudo e do momento da amostragem, arredondado às horas, de modo a produzir graficamente as curvas de crescimento. Numa primeira fase poderá ser útil utilizar tanto a escala geométrica como a logarítmica, mas a segunda é obrigatória e resulta geralmente numa melhor representação das variações do padrão de crescimento durante o período de ensaio. De notar que o crescimento exponencial, quando apresentado em escala logarítmica, resulta numa reta cuja inclinação (declive) indica a taxa de crescimento específico.
+R = (Q1 — Q2)/Δt x 60 (1)
 
-45. Utilizando os gráficos, verificar se as culturas de controlo cresceram exponencialmente à taxa prevista ao longo de todo o ensaio. Fazer uma análise crítica de todos os pontos e do aspeto global dos gráficos e verificar os dados brutos e os procedimentos aplicados, a fim de detetar eventuais erros. Verificar, em particular, qualquer ponto que pareça afetado por erros sistemáticos. Se a identificação dos erros de procedimento for óbvia e/ou a probabilidade de ocorrência desses erros for elevada, os dados específicos em causa são considerados aberrantes e não se incluem na análise estatística subsequente (uma concentração de algas igual a zero num em cada dois ou três replicados pode indicar que o recipiente não foi corretamente inoculado ou devidamente limpo). Os motivos para a rejeição de um ponto considerado aberrante devem ser claramente indicados no relatório de ensaio. Os motivos aceites são exclusivamente os (raros) erros de procedimento e não a simples falta de precisão. Os procedimentos estatísticos para a identificação dos pontos aberrantes apresentam uma utilidade limitada para este tipo de problemas, não substituindo a opinião avalizada de um perito. Os pontos aberrantes (assinalados como tal) devem, de preferência, ser conservados para eventual apresentação posterior em gráfico ou tabela.
+Q1 representa a concentração de oxigénio no início da secção selecionada da fase linear (mg/l);
 
-46. O objetivo do ensaio consiste em determinar os efeitos do produto químico em estudo no crescimento das algas. O presente método de ensaio descreve duas variáveis de resposta, já que as várias jurisdições têm diferentes preferências e necessidades regulamentares. Para que os resultados dos ensaios possam ser aceitáveis em todas as jurisdições, os efeitos têm de ser avaliados por recurso a ambas as variáveis de resposta, a) e b), a seguir descritas:
+Q2 representa a concentração de oxigénio no final da secção selecionada da fase linear (mg/l);
 
-a) Taxa média de crescimento específico: esta variável é calculada com base no aumento logarítmico diário da biomassa durante o período de ensaio.
+Δt representa o intervalo de tempo, em minutos, entre as duas medições.
 
-b) Rendimento: esta variável de resposta é a diferença entre a biomassa no final e no início do ensaio.
+47. A taxa de respiração específica (Rs) é expressa como a quantidade de oxigénio consumido por grama de peso seco de lamas por hora (mg/gh), de acordo com a equação 2:
 
-47. Cabe aqui notar que os valores de toxicidade calculados através destas duas variáveis de resposta não são comparáveis e que essa diferença tem de ser reconhecida para efeitos da utilização dos resultados do ensaio. Os valores de ECx baseados na taxa média de crescimento específico (ErCx) são geralmente mais elevados do que os resultados baseados no rendimento (EyCx), se forem seguidas as condições de ensaio apresentadas no presente método de ensaio, devido à base matemática das respetivas abordagens. Este facto não deve ser interpretado como uma diferença de sensibilidade entre as duas variáveis de resposta, mas simplesmente como uma diferença matemática entre os valores. O conceito de taxa média de crescimento específico baseia-se no padrão geral de crescimento exponencial das algas em culturas não sujeitas a limitações, sendo a toxicidade estimada com base nos efeitos sobre a taxa de crescimento, e não depende do valor absoluto da taxa de crescimento específico dos controlos, do declive da curva de concentração-resposta ou da duração do ensaio. Em contrapartida, os resultados baseados no rendimento enquanto variável de resposta dependem de todas essas variáveis. O valor de EyCx depende da taxa de crescimento específico da espécie de algas utilizada em cada ensaio e da taxa máxima de crescimento específico, que pode ser diferente para as diferentes espécies ou mesmo para as diferentes estirpes de algas. Esta variável de resposta não deve ser utilizada para comparar a sensibilidade das diferentes espécies ou mesmo das diferentes estirpes de algas aos produtos tóxicos. Embora, do ponto de vista científico, seja preferível utilizar a taxa média de crescimento específico para a estimação da toxicidade, as estimativas da toxicidade com base no rendimento foram também incluídas no presente método de ensaio para satisfazer as atuais exigências regulamentares de alguns países.
+Rs = R/SS (2)
 
-48. A taxa média de crescimento específico num determinado período é calculada como o aumento logarítmico da biomassa em cada um dos frascos de controlo e de ensaio, a partir da seguinte equação [1]:
+48. Os diversos índices de R que podem ser combinados são os seguintes:
 
-[1],
+S taxa específica
 
-μi-j representa a taxa média de crescimento específico entre o momento *i* e o momento *j*;
+T taxa de respiração total
 
-Xi representa a biomassa no momento *i*;
+N taxa devida à respiração por nitrificação
 
-Xj representa a biomassa no momento *j*.
+H taxa devida à respiração heterotrófica
 
-49. Calcular a taxa média de crescimento específico ao longo de todo o ensaio (normalmente nos dias 0-3), utilizando o valor nominal da biomassa inoculada como valor inicial, de preferência à utilização de um valor medido nesse momento, já que assim se consegue geralmente uma precisão mais elevada. Se o equipamento utilizado para a medição da biomassa permitir uma determinação suficientemente precisa dos níveis reduzidos de biomassa presentes após a inoculação (por exemplo: citómetro de fluxo), pode utilizar-se o valor medido de concentração inicial da biomassa. Verificar igualmente as taxas de crescimento em cada secção do ensaio, calculadas como as taxas de crescimento específico em cada dia do ensaio (dias 0-1, 1-2 e 2-3), averiguando se a taxa de crescimento dos controlos se mantém constante (ver critérios de validade, ponto 11). Uma taxa de crescimento específico que, no primeiro dia, seja significativamente inferior à taxa média de crescimento específico da totalidade do ensaio pode indicar uma fase de latência. Embora a fase de latência possa ser minimizada ou mesmo praticamente eliminada nas culturas de controlo através de uma propagação adequada da cultura de arranque, essa fase de latência nas culturas expostas ao produto químico em estudo pode indicar uma recuperação após a fase inicial de *stress* por toxicidade ou uma menor exposição ao produto químico em estudo devido ao seu desaparecimento (incluindo a eventual adsorção à biomassa das algas) após a exposição inicial. Assim, pode avaliar-se a taxa de crescimento em cada secção do ensaio para verificar os efeitos do produto químico em estudo durante o período de exposição. A existência de diferenças substanciais entre as taxas de crescimento de cada secção do ensaio e a taxa média de crescimento indica um desvio relativamente à situação de crescimento exponencial constante, exigindo portanto uma análise mais pormenorizada das curvas de crescimento.
+A taxa devida a processos abióticos
 
-50. Calcula-se a inibição percentual da taxa de crescimento para cada um dos replicados expostos utilizando a seguinte equação [2]:
+B taxa (média) baseada nos ensaios em branco
 
-[2],
+49. A relação entre a respiração total (RT), a respiração por nitrificação (RN) e a respiração heterotrófica (RH) é expressa pela equação 3:
 
-| %Ir | = | inibição percentual da taxa média de crescimento específico; |
-| --- | --- | --- |
+RN = RT — RH (3)
 
-| μC | = | valor médio das taxas médias de crescimento específico (μ) no grupo de controlo; |
-| --- | --- | --- |
+RN representa a taxa de consumo de oxigénio por nitrificação (mg/lh);
 
-| μT | = | taxa média de crescimento específico dos replicados do grupo exposto. |
-| --- | --- | --- |
+RT representa a taxa medida de consumo de oxigénio no ensaio em branco (sem ATU; FB) (mg/lh);
 
-51. Se forem utilizados solventes na preparação das soluções de ensaio, devem utilizar-se para o cálculo da inibição percentual os controlos com adição de solvente, em vez dos controlos apenas do meio de cultura.
+RH representa a taxa medida de consumo de oxigénio no ensaio em branco com adição de ATU (FN) (mg/lh).
 
-52. O rendimento é calculado como a diferença entre a biomassa no final do ensaio e a biomassa inicial, em cada um dos frascos de controlo e de exposição. Para cada concentração de ensaio e cada controlo, calcular um valor médio de rendimento, associado às respetivas estimativas da variância. Para cada replicado exposto, a inibição percentual do rendimento ( %Iy) pode ser calculada do seguinte modo:
+50. Esta relação é válida para os ensaios em branco (RNB, RTB, RHB), os controlos abióticos (RNA, RTA, RHA) e os ensaios com produtos químicos (RNS, RTS, RHS) (mg/gh). As taxas de respiração específicas são calculadas do seguinte modo:
 
-[3]
+RNS = RN/SS (4)
 
-| % Iy | = | inibição percentual do rendimento; |
-| --- | --- | --- |
+RTS = RT/SS (5)
 
-| YC | = | valor médio do rendimento no grupo de controlo; |
-| --- | --- | --- |
+RHS = RH/SS (6)
 
-| YT | = | valor do rendimento para os replicados expostos. |
-| --- | --- | --- |
+51. Se, num ensaio preliminar, o valor RN não for significativo (por exemplo, < 5 % do RT no caso de um ensaio em branco), pode presumir-se que o consumo de oxigénio heterotrófico é igual ao consumo total e que não ocorre nitrificação. Se os ensaios abrangerem os efeitos nos microrganismos heterotróficos e nitrificantes, é necessária uma fonte alternativa de lamas ativadas. Realiza-se um ensaio definitivo se existirem provas da supressão do consumo de oxigénio com diferentes concentrações do produto químico em estudo.
 
-53. Traçar o gráfico da inibição percentual em função do logaritmo da concentração do produto químico em estudo e analisar o gráfico cuidadosamente, não tomando em conta os pontos identificados como aberrantes na primeira fase. Ajustar uma curva aproximada aos pontos experimentais, à vista ou por interpolação computorizada, de modo a obter uma primeira impressão da relação de resposta à concentração, após o que se deverá proceder ao traçado de uma curva mais exata, de preferência utilizando métodos estatísticos computorizados. Consoante a utilização que se pretenda dar aos dados, a qualidade (precisão) e a quantidade de dados, bem como a disponibilidade de ferramentas de análise dos mesmos, poderá decidir-se (por vezes, justificadamente) não prosseguir a análise dos dados nesta fase e limitar as leituras à determinação dos valores-chave EC50 e EC10 (e/ou EC20) a partir da curva ajustada à vista (ver também o ponto seguinte, no respeitante aos efeitos de estimulação). Entre as razões válidas para não utilizar um método estatístico podem referir-se as seguintes:
+52. A inibição percentual, IT, do consumo de oxigénio total para cada concentração do produto químico em estudo é dada pela equação 7:
 
-— Os dados não permitem obter, por um método computorizado, resultados mais fiáveis do que por opinião avalizada — nessas situações, alguns programas informáticos podem mesmo ser incapazes de apresentar qualquer solução fiável (iterações divergentes, etc.);
+IT = [1 – (RT – RTA)/RTB] × 100 % (7)
 
-— As respostas à estimulação do crescimento não são bem descritas pelos programas informáticos disponíveis (ver abaixo).
+53. Do mesmo modo, a inibição percentual, IH, do consumo de oxigénio heterotrófico para cada concentração do produto químico em estudo é dada pela equação 8:
 
-54. O objetivo consiste em descrever de forma quantitativa, por análise de regressão, a relação concentração-resposta. Pode utilizar-se uma regressão linear ponderada, antecedida de uma transformação de linearização dos dados de resposta — por exemplo, para unidades probit, logit ou de Weibull (8) — mas a técnica preferida é o recurso a procedimentos de regressão não linear, que permitem lidar melhor com as inevitáveis irregularidades dos dados e com os desvios relativamente a uma boa distribuição. Nas zonas próximas da inibição nula ou total, essas irregularidades podem mesmo ser reforçadas pela transformação, o que irá interferir com a análise (8). Cabe aqui notar que os métodos-padrão de análise que utilizam os transformados probit, logit ou Weibull se destinam à análise de dados quantais (por exemplo: mortalidade e sobrevivência), pelo que têm de ser alterados para adaptação a dados de crescimento ou de biomassa. Podem consultar-se em (9) (10) (11) alguns métodos para a determinação dos valores de ECx a partir de dados contínuos. A utilização da análise de regressão não linear é apresentada com mais pormenor no apêndice 5.
+IH = [1 – (RH – RHA)/RHB] × 100 % (8)
 
-55. Para cada uma das variáveis de resposta em análise, utilizar a relação concentração-resposta para estimar os valores pontuais de ECx. Sempre que possível, devem determinar-se os limites de confiança a 95 % para cada estimativa. A adequação do ajustamento da curva estimada pelo modelo de regressão aos dados de resposta deve ser avaliada, graficamente ou por métodos estatísticos. A análise de regressão deve utilizar os valores de cada replicado e não o valor médio para cada grupo exposto. No entanto, se o ajustamento de um gráfico não linear se revelar difícil ou não for possível devido à grande dispersão dos dados, o problema poderá ser contornado pela aplicação da regressão aos valores médios de cada grupo, como forma prática de reduzir a influência dos pontos que sejam, provavelmente, aberrantes. A utilização desse método deve ser referida no relatório de ensaio como desvio em relação ao procedimento normal, por não ter sido possível ajustar uma curva aos valores individuais de todos os replicados com bons resultados.
+54. Por último, a inibição do consumo de oxigénio devida à nitrificação, IN, para cada concentração do produto químico em estudo é dada pela equação 9:
 
-56. Se os modelos/métodos de regressão disponíveis não forem aplicáveis aos dados existentes, as estimativas da EC50 e os respetivos intervalos de confiança podem também ser obtidos utilizando uma interpolação linear com *bootstrapping* (13).
+IN = [1 – (RT – RH)/(RTB – RHB)] × 100 % (9)
 
-57. Para a estimativa da LOEC e, consequentemente, da NOEC, bem como dos efeitos do produto químico em estudo na taxa de crescimento, é necessário analisar as médias dos frascos expostos utilizando técnicas de análise da variância (ANOVA). A média para cada concentração deve então ser comparada com a média observada nos controlos, utilizando um método adequado de comparação múltipla ou de análise de tendências. Os testes de Dunnett ou de Williams (12) (14) (15) (16) (17) podem ser úteis para este efeito. É necessário verificar se se cumpre o pressuposto de homogeneidade da variância das análises ANOVA. Essa verificação pode ser realizada graficamente ou por um teste formal (17). Os testes de Levene ou de Bartlett são adequados neste contexto. O problema colocado pelo incumprimento do pressuposto de homogeneidade das variâncias pode, por vezes, ser corrigido através da transformação logarítmica dos dados. Caso a heterogeneidade das variâncias seja extrema e não possa ser corrigida por transformação, deve ponderar-se a possibilidade de utilizar métodos de análise das tendências como, por exemplo, o método degressivo de Jonkheere. Para mais orientações sobre a determinação da NOEC, consultar a referência (11).
+55. Representa-se graficamente a inibição percentual do consumo de oxigénio em função do logaritmo da concentração do produto químico em estudo (curva de inibição, ver figura 3, no apêndice 4). São traçadas curvas de inibição para cada período de arejamento de 3 h, eventualmente com 30 minutos adicionais. A concentração de produto químico em estudo que inibe em 50 % a absorção de oxigénio (EC50) é calculada ou estimada por interpolação, a partir do gráfico. Se existirem dados adequados, podem calcular-se ou estimar-se por interpolação os limites de confiança a 95 % do valor de EC50, o declive da curva e os parâmetros adequados que assinalam o início da inibição (por exemplo, EC10 ou EC20) e o termo da gama de inibição (por exemplo, EC80 ou EC90).
 
-58. Os dados científicos mais recentes recomendam o abandono do conceito de NOEC, que deve ser substituído pela estimativa dos valores de ECx por regressão. No caso do presente ensaio com algas, não foi definido nenhum valor x ideal. A gama de 10 % a 20 % afigura-se adequada (em função da variável de resposta escolhida), devendo ser comunicados, de preferência, tanto os valores de EC10 como de EC20.
+56. Importa salientar que, dada a frequente variabilidade dos resultados, em muitos casos pode bastar exprimi-los por ordem de grandeza. Por exemplo:
 
-59. Por vezes, pode observar-se uma estimulação do crescimento (inibição negativa) a baixas concentrações. Este fenómeno pode resultar tanto de hormese («estimulação por substâncias tóxicas») como da adição de fatores estimulantes do crescimento associados ao material em estudo adicionado ao meio de reserva. Cabe aqui notar que a adição de nutrientes inorgânicos não deverá, em princípio, ter qualquer efeito direto no ensaio, uma vez que o respetivo meio deve proporcionar um excedente de nutrientes ao longo de todo o ensaio. A estimulação a baixas concentrações pode geralmente ser ignorada para efeitos do cálculo de EC50, exceto nos casos em que é extrema. Nesses casos de estimulação extrema, ou quando o valor de x em ECx é muito baixo, pode ser necessário utilizar procedimentos especiais. A eliminação pura e simples das respostas de estimulação para efeitos da análise dos dados deve ser evitada sempre que possível e, nos casos em que os programas de ajustamento de curvas aos dados não consigam lidar com as consequências da estimulação a baixas concentrações, pode recorrer-se à interpolação linear com *bootstrapping*. Se a estimulação for extrema, pode considerar-se a possibilidade de utilizar um modelo de hormese (18).
+EC50 < 1 mg/l
 
-60. Os materiais em estudo que absorvam a luz podem ocasionar uma diminuição da taxa de crescimento por efeito da redução da quantidade de luz disponível. Esses efeitos de tipo físico devem ser ponderados de forma independente dos efeitos tóxicos, se necessário alterando as condições do ensaio, e apresentados separadamente. Para orientações sobre esta questão, ver as referências (2) (3).
+EC50 1 mg/l a 10 mg/l
+
+EC50 10 mg/l to 100 mg/l
+
+EC50 > 100 mg/l
+
+57. Os valores de ECx, assim como os correspondentes limites de confiança a 95 % deste parâmetro, são calculados por recurso a métodos estatísticos adequados [análise da função probit, função logística ou de Weibull, método abreviado de Spearman-Karber ou simples interpolação (11)]. Determina-se a ECx inserindo o valor correspondente a x % da média do grupo de controlo na equação obtida. Para calcular a EC50 ou qualquer outra ECx, procede-se a uma análise de regressão da média das séries (x).
+
+58. Caso se pretenda determinar a NOEC por análise estatística, é necessário dispor de dados estatísticos por recipiente (sendo cada recipiente considerado um replicado). Devem utilizar-se métodos estatísticos adequados, de acordo com o documento da OCDE intitulado *Current approaches in the statistical analysis of ecotoxicity data: a guidance to application* (11). Em geral, investigam-se os efeitos nocivos do produto químico em estudo, comparativamente ao grupo de controlo, testando a hipótese unilateral (mais reduzida) para p ≤ 0,05.
+
+59. Elementos a constar do relatório do ensaio:
+
+— Nome comum, denominação química, número CAS, grau de pureza;
+
+— Propriedades físico-químicas (por exemplo, log Kow, hidrossolubilidade, pressão de vapor, constante de Henry (H) e eventuais informações sobre o destino do produto químico em estudo (por exemplo, absorção pelas lamas ativadas);
+
+— Origem, condições de funcionamento da estação de tratamento de águas residuais e afluentes que recebe, concentração, pré-tratamento e conservação das lamas ativadas;
+
+— Temperatura de ensaio, pH durante o ensaio e duração da fase ou das fases de exposição;
+
+— Consumo de oxigénio dos controlos específicos (mg O2/(g lamas × h);
+
+— Todos os dados determinados, curva(s) de inibição e método de cálculo da EC50;
+
+— EC50 e, se possível, limites de confiança a 95 %; eventualmente, EC20, EC80; eventualmente, NOEC e métodos estatísticos utilizados, caso a EC50 não possa ser determinada;
+
+— Resultados para a inibição total e, se for caso disso, para a inibição devida à respiração heterotrófica e à nitrificação;
+
+— Consumo de oxigénio abiótico no controlo físico-químico (se utilizado);
+
+— Nome do produto químico de referência e resultados obtidos com o mesmo;
+
+— Quaisquer observações e desvios ao presente método de ensaio que possam influenciar os resultados.

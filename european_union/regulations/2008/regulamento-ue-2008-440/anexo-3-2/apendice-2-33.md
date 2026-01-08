@@ -1,39 +1,19 @@
 #### Apêndice 2
 
-**Biomassa**: peso fresco e/ou seco da matéria viva presente numa população. No presente ensaio, a biomassa é constituída pela soma do rebento principal, de todos os ramos laterais e de todas as raízes.
-
-**Produto químico**: uma substância ou mistura.
-
-**Clorose**: a alteração de cor de verde para o amarelecimento do organismo de ensaio, em especial dos verticilos.
-
-**Ecx**: concentração do produto químico em estudo dissolvido no meio de ensaio que resulta numa redução de x % (por exemplo, 50 %) no crescimento de *Myriophyllum spicatum* num determinado período de exposição (que deverá ser explicitamente mencionado nos casos em que se afaste da duração total ou normal do ensaio). A fim de indicar de forma inequívoca se o valor de EC se refere à taxa de crescimento ou ao rendimento, o símbolo «ErC» é utilizado no primeiro caso e o símbolo «EyC» no segundo, sendo seguidos da designação da variável de medição utilizada, por exemplo, ErC (comprimento do rebento principal).
-
-**Crescimento**: aumento da variável de medição, por exemplo, comprimento do rebento principal, comprimento total dos ramos laterais, comprimento total do rebento, comprimento total da raiz, peso fresco, peso seco ou número de verticilos, no período de ensaio.
-
-**Taxa de crescimento** (taxa média de crescimento específico): aumento logarítmico da variável de medição durante o período de exposição. *Nota*: As variáveis de resposta relacionadas com a taxa de crescimento são independentes da duração do ensaio desde que o padrão de crescimento dos organismos de controlo não expostos seja exponencial.
-
-**Menor concentração com efeito observável** (LOEC): concentração mais baixa à qual se observa que o produto químico em estudo tem um efeito estatisticamente significativo (p < 0,05) de redução do crescimento, quando comparada com o controlo, para um determinado período de exposição. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior ao verificado com a LOEC. Quando estas duas condições não puderem ser satisfeitas, deverá ser fornecida uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
-
-**Variáveis de medição**: qualquer tipo de variável que seja medida para permitir a determinação do ponto final do ensaio, utilizando uma ou mais variáveis de resposta. No presente método de ensaio, o comprimento do rebento principal, o comprimento total dos ramos laterais; o comprimento total do rebento, o comprimento total da raiz, o peso fresco, o peso seco e o número de verticilos são variáveis de medição.
-
-**Monocultura**: cultura com uma única espécie de planta.
-
-**Necrose**: tecido morto (ou seja, branco ou castanho escuro) do organismo de ensaio.
-
-**Concentração sem efeitos observáveis** (NOEC): a concentração de ensaio imediatamente inferior à LOEC.
-
-**Variável de resposta**: uma variável de estimativa da toxicidade, derivada de qualquer das variáveis medidas que descrevem a biomassa nos diferentes métodos de cálculo. No presente método de ensaio, a taxa de crescimento e o rendimento são variáveis de resposta derivadas de variáveis de medição como o comprimento do rebento principal, o comprimento total do rebento, o peso fresco, o peso seco ou o número de verticilos.
-
-**Ensaio semiestático (com renovação)**: ensaio em que a solução de ensaio é periodicamente substituída, em momentos específicos do ensaio.
-
-**Ensaio estático**: ensaio durante o qual não há renovação da solução de ensaio.
-
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
-
-**Ponto final do ensaio**: descreve, em termos gerais, o fator que será alterado pelo produto químico em estudo, por comparação com o controlo, e cuja identificação é o objetivo do ensaio. No presente método, o ponto final é a inibição do crescimento, que pode ser expressa por diferentes variáveis de resposta, baseadas em uma ou mais variáveis de medição.
-
-**Meio de ensaio**: meio sintético completo de crescimento em que as plantas de ensaio são cultivadas quando expostas ao produto químico em estudo. Em geral, o produto químico em estudo é dissolvido no meio de ensaio.
-
-**UVCB**: uma substância de composição desconhecida ou variável, produto de reação complexo ou material biológico.
-
-**Rendimento**: valor de uma variável de medição que exprime a diferença entre a biomassa no final do período de exposição e o valor dessa variável de medição no início do período de exposição. Nota: Quando o padrão de crescimento dos organismos não expostos é exponencial, as variáveis de resposta com base no rendimento diminuirão ao longo do ensaio.
+| **Peixe-zebra (*Danio rerio*)** |  |  |
+| --- | --- | --- |
+| Origem da espécie | Índia, Birmânia, Malaca, Samatra |  |
+| Dimorfismo sexual | Fêmeas: ventre proeminente, quando transportam ovos Machos: mais fino, e coloração alaranjada entre listras longitudinais azuis (especialmente patente na barbatana anal) |  |
+| Alimentação | Alimento seco em flocos (máx. 3 % do peso dos peixes por dia) 3-5 vezes por dia; além disso, náuplios de artémia (*Artemia* sp.) e/ou pequenos dafnídeos de dimensão adequada proveniente de uma fonte não contaminada. O alimento vivo constitui uma fonte de enriquecimento ambiental e, por conseguinte, deve ser dado, sempre que possível. Para garantir a máxima qualidade da água, alimento em excesso e os excrementos devem ser retirados cerca de uma hora após a alimentação. |  |
+| Peso aproximado do peixe adulto | Fêmeas:0,65 ±0,13 g Machos: 0,5 ±0,1 g |  |
+| Manutenção dos peixes progenitores | Iluminação | Lâmpadas fluorescentes (espetro largo); 10-20 μE/m^2^/s, 540-1 080 lux ou 50-100 ft-c (níveis ambientes no laboratório) 12-16 horas de fotoperíodo |
+| Temperatura da água | 26 ±1 °C |  |
+| Qualidade da água | O2 ≥ 80 % de saturação, dureza: por exemplo, ~ 30-300 mg/l CaCO3, NO3 ^–^: ≤ 48mg/l, NH4 ^+^ e NO2 ^-^: <0,001 mg/l, cloro residual < 10 μg/l, ccloro orgânico total < 25 ng/l, cpH = 6,5 – 8,5 |  |
+| Outros critérios de qualidade da água | Partículas em suspensão < 20 mg/l, carbono orgânico total < 2 mg/l, pesticidas organofosforados totais < 50 ng/l, soma dos pesticidas organoclorados totais e bifenilos policlorados < 50 ng/l |  |
+| Dimensão dos reservatórios para manutenção | por exemplo, 180 l, 1 peixe/l |  |
+| Purificação de água | Permanente (carvão vegetal filtrado); outras possibilidades incluem combinações com sistemas de manutenção de renovação semiestática ou com sistemas de fluxo contínuo com renovação contínua da água |  |
+| Recomendado o rácio de reprodutores macho/fêmea | 2: 1 (ou desova massiva) |  |
+| Tanques de desova | por exemplo, tanques de 4 l equipados com grelhas de aço no fundo e plantas artificiais como estimulantes de reprodução; mantas de aquecimento externo ou desova massiva nos tanques de manutenção |  |
+| Estrutura e aspeto do ovo | Córion estável (ou seja, altamente transparentes, não pegajoso, diâmetro ~ 0,8–1,5 mm) |  |
+| Taxa de desova | Uma única fêmea madura deposita, pelo menos, 50-80 ovos por dia. Em função da estirpe, as taxas de desova podem ser consideravelmente mais elevadas. A taxa de fertilização deve ser ≥ 70 %. Para os peixes a desovarem pela primeira vez, as taxas de fertilização dos ovos podem ser mais baixas nas primeiras desovas. |  |
+| Tipo de ensaio | Estático, de renovação semiestática, por fluxo contínuo, 26 ± 1 °C, câmaras de ensaio condicionadas 24 horas (por exemplo, placas de 24 poços 2,5-5 ml por cavidade) |  |

@@ -116,7 +116,7 @@ Concentração das substâncias sólidas em suspensão na mistura reaccional:...
 | CBO por mg de substância de ensaio |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | % degradação | D1 (a1) |  |  |  |  |  |  |  |  |  |  |  |  |
 | D2 (a2) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Média [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0104) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Média [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0067) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | (^*1^) D1 e D2 não devem ser ponderados, se há uma diferença considerável. V = volume de meío no frasco de ensaio. |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 *N.B*: Podem ser utilizados esquemas idênticos para a substância química de referência e para os controlos de toxicidade.
@@ -134,7 +134,7 @@ Analisador de carbono:
 | Tempo (dia) | Branco mg/l | Substância química de ensaio mg/l |
 | --- | --- | --- |
 | 0 | Cb(o) | Co |
-| 28 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0105) | Cb(t) | Ct |
+| 28 [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0068) | Cb(t) | Ct |
 | (^*1^) ou no final da incubação. |  |  |
 
 | Sb | = | concentração no controlo físico-químico (estéril) decorridos 28 dias, |

@@ -1,8 +1,8 @@
 #### EXEMPLOS DE ÁGUA RECONSTITUÍDA ADEQUADA PARA O ENSAIO
 
-| Soluções-padrão (uma só substância) | Para preparar a água reconstituída, juntar a 1 litro de água os seguintes volumes de soluções-padrão [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0097) |  |
+| Soluções-padrão (uma só substância) | Para preparar a água reconstituída, juntar a 1 litro de água os seguintes volumes de soluções-padrão [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0060) |  |
 | --- | --- | --- |
-| Substância | Quantidade adicionada a 1 litro de água [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0097) |  |
+| Substância | Quantidade adicionada a 1 litro de água [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0060) |  |
 | Cloreto de cálcio CaCl2 2H2O | 11,76 g | 25 ml |
 | Sulfato de magnésio MgSO4 7H2O | 4,93 g | 25 ml |
 | Bicarbonato de sódio NaHCO3 | 2,59 g | 25 ml |

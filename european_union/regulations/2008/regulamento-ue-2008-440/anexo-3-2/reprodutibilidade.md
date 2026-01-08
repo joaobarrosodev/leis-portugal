@@ -13,7 +13,7 @@
 | --- | --- | --- | --- |
 | Benzenossulfonato de tetrapropileno | 17 | 45 | 10 |
 | Di-iso-octilssulfosuccinato (aniónico) | 72 | 22 | 9 |
-| Cloreto de hexadeciltrimetil-amónio [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0219) (catiónico) | 75 | 13 | 10 |
+| Cloreto de hexadeciltrimetil-amónio [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0182) (catiónico) | 75 | 13 | 10 |
 | (Etoxilato)9 de isononilfenol (não iónico) | 41 | 32 | 10 |
 | Amidopropil de coco-dimetil-hidroxissulfobetaína (anfotérico) | 60 | 23 | 11 |
 | (^*1^) Adicionou-se SiO2 para neutralizar a toxicidade. |  |  |  |

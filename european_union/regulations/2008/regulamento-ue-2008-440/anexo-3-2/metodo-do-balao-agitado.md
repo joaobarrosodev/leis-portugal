@@ -77,7 +77,7 @@ f) Equipamento para a análise específica (facultativo).
 
 19. Transferem-se volumes adequados das soluções em estudo para balões de Erlenmeyer (são aceitáveis volumes até metade do volume do balão) e tapa-se cada balão de modo não-hermético (por exemplo com folha de alumínio), a fim de possibilitar permutas gasosas entre os balões e o ar circundante. (Caso se recorra à análise do carbono orgânico dissolvido, é inadequado utilizar tampões de algodão). Colocam-se os recipientes no agitador e agita-se continuamente a baixa velocidade (por exemplo a 100 rpm) ao longo de todo o ensaio. É necessário manter a temperatura constante (15-20 °C, com variação contida a ± 2 °C) e proteger os recipientes da luz, a fim de evitar o crescimento de algas. É igualmente necessário que o ar esteja isento de matérias tóxicas.
 
-20. Se houver suspeitas de degradação abiótica ou de mecanismos de perdas, como hidrólise (problemático apenas no caso de uma análise específica), volatilização ou adsorção, é aconselhável realizar uma experiência de controlo físico-químico. Para o efeito, a fim de suspender a atividade microbiana, pode adicionar-se cloreto de mercúrio (II) (HgCl2) ([^100^](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0245)) (50-100 mg/l) a recipientes que contenham a substância em estudo. Uma diminuição significativa, neste ensaio de controlo físico-químico, do carbono orgânico dissolvido ou da concentração da substância específica indicia mecanismos de remoção abióticos. (Caso se utilize cloreto de mercúrio, é necessário ter presente a possibilidade de interferências ou de envenenamento catalítico na análise do carbono orgânico dissolvido.)
+20. Se houver suspeitas de degradação abiótica ou de mecanismos de perdas, como hidrólise (problemático apenas no caso de uma análise específica), volatilização ou adsorção, é aconselhável realizar uma experiência de controlo físico-químico. Para o efeito, a fim de suspender a atividade microbiana, pode adicionar-se cloreto de mercúrio (II) (HgCl2) ([^95^](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0208)) (50-100 mg/l) a recipientes que contenham a substância em estudo. Uma diminuição significativa, neste ensaio de controlo físico-químico, do carbono orgânico dissolvido ou da concentração da substância específica indicia mecanismos de remoção abióticos. (Caso se utilize cloreto de mercúrio, é necessário ter presente a possibilidade de interferências ou de envenenamento catalítico na análise do carbono orgânico dissolvido.)
 
 21. Utilizam-se normalmente num ensaio os seguintes balões:
 
@@ -161,3 +161,73 @@ Balão 7 contém a substância em estudo e o agente esterilizante (experiência 
 34. Os resultados obtidos com as substâncias de referência (por exemplo benzoato de sódio, acetato de sódio ou anilina) devem ser comparáveis aos obtidos no estudo interlaboratorial comparativo (3) (ver o ponto 7 do item «Substâncias de referência»). Se os resultados obtidos com as substâncias de referência forem atípicos, deve repetir-se o ensaio com outra amostra de água do mar. Embora nem sempre seja fácil interpretar os resultados dos ensaios de inibição, devido ao carbono orgânico dissolvido proveniente da substância em estudo, uma diminuição significativa da taxa de remoção do carbono orgânico dissolvido total, comparativamente à experiência de controlo, constitui uma indicação de efeitos tóxicos.
 
 35. Dadas as concentrações relativamente elevadas utilizadas neste ensaio comparativamente à maior parte dos sistemas naturais (e à consequente relação desfavorável entre as concentrações da substância em estudo e das outras fontes de carbono), deve encarar-se este método como um ensaio preliminar destinado a avaliar se uma substância é ou não facilmente biodegradável. Nessa perspetiva, um resultado baixo não significa necessariamente que a substância em estudo não é biodegradável em ambientes marinhos, mas antes que é necessário mais trabalho para tirar conclusões acerca disso.
+
+Mínimo de quatro replicados por exposição?
+
+Teste U de Bonferroni
+
+Teste de Jonckheere-Terpstra
+
+Teste de Shirley
+
+Teste de Dunn
+
+Sim
+
+Excluir controlo sem solvente
+
+Ambos os controlos idênticos? Teste t
+
+Ambos os controlos idênticos? Teste t
+
+Controlos podem ser combinados
+
+Controlo adicional com solvente?
+
+Controlo adicional com solventel?
+
+Análise estatística não recomendada
+
+Sem êxito
+
+Transformação de dados
+
+Dados:
+
+Variação homogénea? Distribuição normal?
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Sim
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Não
+
+Teste de Dunnett Teste de Williams
+
+Excluir controlo sem solvente
+
+Controlos podem ser combinados
+
+Início
+
+Testes não-paramétricos
+
+Testes paramétricos

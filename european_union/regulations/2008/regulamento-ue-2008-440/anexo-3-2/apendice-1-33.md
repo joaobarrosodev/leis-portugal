@@ -1,33 +1,29 @@
 #### Apêndice 1
 
-**Resíduo no solo envelhecido**: Produto químico em estudo e produtos de transformação deste presentes no solo após a aplicação, decorrido um período suficientemente longo para que os processos de transporte, adsorção, metabolismo e dissipação possam alterar a distribuição e a natureza química de parte do produto químico aplicado (1).
+**Comprimento à forquilha**: comprimento entre a extremidade do focinho e a extremidade dos raios centrais da barbatana caudal; é utilizado nos peixes nos quais é difícil indicar onde termina a coluna vertebral (www.fishbase.org).
 
-**Chuva artificial**: Solução 0,01 M de CaCl2 em água destilada ou desionizada.
+**Comprimento normalizado**: comprimento do peixe medido entre a extremidade do focinho e a extremidade posterior da última vértebra ou a extremidade posterior da parte lateral média da placa hipural. Ou seja, esta medida exclui o comprimento da barbatana caudal (www.fishbase.org).
 
-**Distância média de lixiviação**: Fundo da secção do solo na qual a recuperação acumulada do produto químico corresponde a 50 % do produto químico em estudo recuperado total [experiência de lixiviação normal] ou (fundo da secção do solo na qual a recuperação acumulada do produto químico corresponde a 50 % do produto químico em estudo recuperado total) — (espessura da camada de resíduos envelhecidos)/2 [estudo de lixiviação de resíduos envelhecidos].
+comprimento entre a extremidade do focinho e a extremidade do lobo mais longo da barbatana caudal, normalmente medido com os lobos espalmados no prolongamento da linha média; mede-se um segmento de reta, não a curva de contorno do corpo (www.fishbase.org).
+
+Comprimento normalizado
+
+Comprimento à forquilha
+
+Comprimento total
 
 **Produto químico**: Substância ou mistura.
 
-**Lixiviado**: Fase aquosa após percolação através de um perfil de solo ou de uma coluna de solo (1).
+**CEx** (concentração com efeitos em x %): concentração que causa efeitos em x % dos organismos sujeitos a ensaio num determinado período de exposição, comparativamente ao grupo de controlo. Por exemplo, a CE50 é a concentração que causa efeitos, num parâmetro ensaiado, em 50 % da população exposta durante o período definido.
 
-**Lixiviação**: Processo de migração de um produto químico para baixo num perfil de solo ou numa coluna de solo (1).
+**Menor concentração com efeitos observáveis (LOEC)**: menor concentração de ensaio do produto químico em estudo à qual este tem algum efeito com significância estatística (p < 0,05), comparativamente ao grupo de controlo. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter efeitos nocivos iguais ou superiores aos verificados à LOEC. Se não estiverem preenchidas estas duas condições, deve explicar-se como se escolheu a LOEC (e a NOEC). Os apêndices 5 e 6 contêm orientações neste domínio.
 
-**Distância de lixiviação**: Segmento mais profundo do solo no qual, após o processo de lixiviação, se encontra ≥ 0,5 % do produto químico em estudo aplicado ou do resíduo envelhecido (equivale à profundidade de penetração).
-
-**Limite de deteção (LD)** e **limite de quantificação (LQ)**: o limite de deteção (LOD) é a concentração de um produto químico abaixo da qual a identidade do mesmo não pode ser distinguida dos artefactos analíticos. O limite de quantificação (LQ) é a concentração de um produto químico abaixo da qual a concentração do mesmo não pode ser determinada com exatidão aceitável.
-
-**Fator de mobilidade relativa (FMR)**: [distância de lixiviação do produto químico em estudo (cm)] / [distância de lixiviação do produto químico de referência (cm)].
+**Concentração sem efeitos observáveis (NOEC)**: das concentrações ensaiadas, é a mais elevada imediatamente abaixo do LOEC que, comparativamente ao grupo de controlo, não tem nenhum efeito com significância estatística (p < 0,05), durante o período de exposição indicado.
 
 **Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.
 
-**Produto de transformação**: Todos os produtos químicos resultantes de reações de transformação bióticas ou abióticas do produto químico em estudo, incluindo CO2 e produtos ligados aos resíduos.
+**UVCB**: substâncias de composição desconhecida ou variável, produtos de reação complexos ou matérias biológicas.
 
-Mistura de componentes químicos minerais e orgânicos (compreendo estes últimos compostos com teor elevado de carbono e de azoto e peso molecular elevado) povoada de pequenos organismos, maioritariamente microrganismos. O solo pode apresentar-se em dois estados distintos:
+**IUPAC**: União Internacional de Química Pura e Aplicada.
 
-— não-revolvido, tal como se desenvolveu ao longo do tempo, com as camadas características dos vários tipos de solo;
-
-— revolvido, tal como é normalmente encontrado nas terras aráveis ou como se apresenta quando a recolha de amostras para utilização no presente método de ensaio é feita por escavação (2).
-
-1) Holland, P.T. (1996). Glossary of Terms Relating to Pesticides. IUPAC Reports on Pesticide (36). *Pure & Appl. Chem.*, 68, 1167-1193.
-
-2) OECD Test Guideline 304 A: Inherent Biodegradability in Soil (adotado a 12 de maio de 1981).
+**SMILES** *(Simplified Molecular Input Line Entry Specification)*: Especificação de escrita molecular linear simplificada.

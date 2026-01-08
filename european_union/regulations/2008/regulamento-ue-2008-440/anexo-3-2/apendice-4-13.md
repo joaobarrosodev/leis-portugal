@@ -1,23 +1,5 @@
 #### Apêndice 4
 
-| Componente | Características | % do sedimento peso seco |
-| --- | --- | --- |
-| Turfa | Turfa de esfagno, grau de decomposição: «médio», seca ao ar, sem resíduos vegetais visíveis, finamente moída (granulometria ≤ 0,5 mm) | 5 ± 0.5 |
-| Areia de quartzo | Granulometria: ≤ 2 mm, mas > 50 % das partículas de granulometria na gama 50-200 μm | 75 - 76 |
-| Argila caulínica | Teor de caulinite ≥ 30 % | 20 ± 1 |
-| Fonte de alimentação | Por exemplo, ortiga pulverizada (Folia urticae), folhas de Urtica dioica finamente trituradas (partículas ≤ 0,5 mm); para consumo humano, conforme com as normas farmacêuticas; em adição ao sedimento seco | 0,4 - 0,5 % |
-| Carbono orgânico | Ajustado por adição de turfa e areia | 2 ± 0,5 |
-| Carbonato de cálcio | CaCO3 pulverizado, quimicamente puro, em adição ao sedimento seco | 0,05 - 1 |
-| Água desionizada | Condutividade ≤ 10 μS/cm, em adição ao sedimento seco | 30 - 50 |
+**Produto químico**: Substância ou mistura.
 
-*Nota:* Caso se prevejam concentrações elevadas de amoníaco (por exemplo, se o produto químico em estudo for um inibidor de nitrificação conhecido), pode ser útil substituir 50 % do pó de urticáceas, rico em azoto, por α-celulose em pó, quimicamente pura, com granulometria ≤ 0,5 mm; (1) (2).
-
-A turfa é seca ao ar e moída até se obter um pó fino. Prepara-se uma suspensão da quantidade necessária de turfa pulverizada em água desionizada, por recurso a um dispositivo de homogeneização de alta eficiência. O pH desta suspensão é ajustado para 5,5 ± 0,5 com CaCO3. A suspensão é acondicionada durante, pelo menos, dois dias, com agitação ligeira a 20 ± 2 °C, para estabilizar o pH e estabelecer um perfil microbiano estável. Findo este período, determina-se novamente o pH, que deve ser de 6,0 ± 0,5. A suspensão de turfa é então misturada com os outros componentes (areia e argila caulínica) e água desionizada, de forma a obter sedimentos homogéneos com teor de água na ordem de 30 %–50 % da massa seca dos sedimentos. O pH da mistura final é determinado uma vez mais e, se necessário, ajustado para 6,5-7,5 com CaCO3. No entanto, se for de prever a libertação de amoníaco, pode ser útil manter o pH do sedimento a um valor inferior a 7,0 (por exemplo, entre 6,0 e 6,5). Colhem-se amostras do sedimento para determinar o peso seco e o teor de carbono orgânico. Se for de prever a libertação de amoníaco, o sedimento formulado pode ser acondicionado durante sete dias em condições semelhantes às do ensaio subsequente (por exemplo, 1:4 para o rácio sedimentos-água; altura da camada de sedimento tal como nos recipientes de ensaio) antes do enriquecimento com o produto químico em estudo, ou seja, deve ser complementado com água que, por sua vez, deve ser arejada. No final do período de acondicionamento, remove-se e rejeita-se a água sobrenadante. Posteriormente, a areia de quartzo enriquecida é misturada com o sedimento para cada concentração de produto, sendo o sedimento distribuído pelos recipientes dos replicados e coberto com a água de ensaio. Os recipientes são, em seguida, incubados em condições idênticas às do ensaio subsequente. Inicia-se aqui o período de equilibração. A água sobrenadante deve ser arejada.
-
-O alimento escolhido deve ser adicionado antes ou durante o enriquecimento do sedimento com o produto químico em estudo. Pode começar por ser misturado com a suspensão de turfa (ver *supra*). É possível, contudo, evitar uma degradação excessiva da fonte alimentar antes da introdução dos organismos de ensaio (por exemplo, em caso de um longo período de equilíbrio), reduzindo ao mínimo possível o período entre o fornecimento do alimento e o início da exposição. Para assegurar que o alimento é impregnado com o produto químico em estudo, a fonte alimentar deve ser misturada com o sedimento, o mais tardar no dia em que o produto químico em estudo é aplicado no sedimento.
-
-Os componentes secos dos sedimentos artificiais podem ser armazenados num local seco e fresco ou à temperatura ambiente. Os sedimentos impregnados com o produto químico em estudo devem ser imediatamente utilizados no ensaio. Podem então ser armazenadas amostras de sedimento enriquecido, respeitando as condições recomendadas para o produto químico em estudo, até à realização das análises.
-
-(1) Egeler, Ph., Meller, M., Schallnaß, H.J. & Gilberg, D. (2005). Validation of a sediment toxicity test with the endobenthic aquatic oligochaete *Lumbriculus variegatus* by an international ring test. In co-operation with R. Nagel & B. Karaoglan. Report to the Federal Environmental Agency (Umweltbundesamt Berlin), R&D No.: 20267429
-
-(2) Liebig M., Meller M. & Egeler P. (2004). Sedimenttoxizitätstests mit aquatischen Oligochaeten — Einfluss verschiedener Futterquellen im künstlichen Sediment auf Reproduktion und Biomasse von *Lumbriculus variegatus*. Proceedings 5/2004: Statusseminar Sedimentkontakttests. March 24-25, 2004. BfG (Bundesanstalt für Gewässerkunde), Koblenz, Germany. pp. 107-119.
+**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.

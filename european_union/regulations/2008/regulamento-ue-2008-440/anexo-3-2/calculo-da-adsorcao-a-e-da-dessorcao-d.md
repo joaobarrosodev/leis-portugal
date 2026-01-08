@@ -2,6 +2,8 @@
 
 O esquema cronológico do ensaio é o seguinte:
 
+Tempo t
+
 Em todos os cálculos, presume-se que a substância de ensaio é estável e não exibe uma adsorção significativa nas paredes do recipiente.
 
 Para cada tubo de ensaio (i), a percentagem de adsorção em cada instante (tj) é calculada de acordo com a equação:
@@ -34,9 +36,17 @@ em que:
 | V0 | = | volume inicial de solução em contacto com o solo (cm^3^). |
 | --- | --- | --- |
 
+Percentagem de adsorção Ati (%)
+
+Tempo de equilíbrio ti (h)
+
 **Figura 1**.
 
 Representação gráfica do equilíbrio de adsorção
+
+Percentagem de adsorção At i (%)
+
+Tempo de equilíbrio ti (h)
 
 **Fig. 2**.
 
@@ -158,7 +168,7 @@ em que:
 |  | = | volume de soluçào recolhido do tubo (i) para a determinaçào da substância em estudo, no ensaio de cinética de dessorçào (cm^3^) |
 | --- | --- | --- |
 
-As equações que se seguem têm em consideração o facto de o ensaio de adsorção precedente se basear em determinações da substância em estudo em pequenas alíquotas ( ) da fase aquosa (método sequencial descrito na secção 1.9. «Realização do ensaio»). Presume-se que: a) o volume de sobrenadante removido do tubo na sequência do ensaio de cinética de adsorção foi substituído pelo mesmo volume de solução de CaCl20,01 M (VR); e b) o volume total da fase aquosa em contacto com o solo (VT) durante o ensaio de cinética de dessorção permanece constante, sendo dado pela equação:
+As equações que se seguem têm em consideração o facto de o ensaio de adsorção precedente se basear em determinações da substância em estudo em pequenas alíquotas ( ) da fase aquosa (método sequencial descrito na secção 1.9. «Realização do ensaio»). Presume-se que: a) o volume de sobrenadante removido do tubo na sequência do ensaio de cinética de adsorção foi substituído pelo mesmo volume de solução de CaCl2 0,01 M (VR); e b) o volume total da fase aquosa em contacto com o solo (VT) durante o ensaio de cinética de dessorção permanece constante, sendo dado pela equação:
 
 (18)
 

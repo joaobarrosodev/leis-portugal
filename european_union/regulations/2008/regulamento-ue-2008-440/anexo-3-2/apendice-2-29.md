@@ -1,14 +1,5 @@
 #### Apêndice 2
 
-| ESPÉCIE | CONDIÇÕES DE REALIZAÇÃO DO ENSAIO | DURAÇÃO RECOMENDADA DO ENSAIO | Valor médio mínimo normal do comprimento total dos peixes de controlo no final do estudo (mm) [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0281) | TAXA DE SOBREVIVÊNCIA DOS PEIXES DE CONTROLO (% mínima) |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Temperatura (°C) | Salinidade (^0^/00) | Fotoperíodo (horas) | Na eclosão | Após a eclosão |  |  |
-| **De água doce:** |  |  |  |  |  |  |  |
-| ***Oncorhynchus mykiss*** Truta arco-íris | 10 ± 1,5 [(^2^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0282) |  | 12-16 [(^3^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0283) | duas semanas após o início da alimentação livre dos peixes de controlo (ou 60 dias, a contar da eclosão) | 40 | 75 % | 75 % |
-| ***Pimephales promelas*** Vairão-de-cabeça-grande | 25 ± 1,5 |  | 16 | 32 dias, a contar do início do ensaio (ou 28 dias, a contar da eclosão) | 18 | 70 % | 75 % |
-| ***Danio rerio*** Peixe-zebra | 26 ± 1,5 |  | 12-16 [(^4^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0284) | 30 dias, a contar da eclosão | 11 | 70 % | 75 % |
-| ***Oryzias latipes*** Peixe-do-arroz-japonês | 25 ± 2 |  | 12-16 [(^4^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0284) | 30 dias, a contar da eclosão | 17 | 80 % | 80 % |
-| **Estuarina ou marinha:** |  |  |  |  |  |  |  |
-| ***Cyprinodon variegatus*** Sargo-choupa | 25 ± 1,5 | 15-35 [(^5^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0285) | 12-16 [(^4^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0284) | 32 dias, a contar do início do ensaio (ou 28 dias, a contar da eclosão) | 17 | 75 % | 80 % |
-| **Menidia sp.** Peixe-rei | 22-25 | 15-35 [(^5^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0285) | 13 | 28 dias | 20 | 80 % | 60 % |
-| (^1^) O valor médio mínimo normal do comprimento total não constitui critério de validade, mas médias inferiores ao valor indicado devem ser cuidadosamente examinadas em termos de sensibilidade do ensaio. Determinaram-se os valores médios mínimos de comprimento total a partir de uma seleção de dados disponíveis. (^2^) A estirpe de truta arco-íris utilizada no ensaio pode exigir outras temperaturas. Os peixes reprodutores devem estar à mesma temperatura que os ovos. Se os ovos provierem de um criador comercial, é necessária uma curta adaptação (1-2 h) à temperatura do ensaio. (^3^) Durante a semana seguinte à eclosão, as larvas devem ser mantidas na obscuridade, exceto quando estiverem a ser examinadas; em seguida, mantêm-se sob iluminação coada durante o resto do ensaio (fotoperíodo de 12 a 16 horas) (^4^). (^4^) O programa de iluminação deve ser constante, independentemente das condições de realização do ensaio. (^5^) O desvio admissível em qualquer ensaio é de ± 2^0^/00. |  |  |  |  |  |  |  |
+**Produto químico**: Substância ou mistura.
+
+**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado este método de ensaio.

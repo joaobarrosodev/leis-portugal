@@ -157,5 +157,5 @@ Analisador de carbono:
 | Tempo (dia) | Branco mg/l | Substância química de ensaio mg/l |
 | --- | --- | --- |
 | 0 | Cb(o) | Co |
-| 28 [(^*1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0103) | ^c^ b(t) | Ct |
+| 28 [(^*1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0066) | ^c^ b(t) | Ct |
 | (^*1^) ou no final da incubação. |  |  |

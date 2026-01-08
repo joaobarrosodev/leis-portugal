@@ -1,39 +1,31 @@
 #### Apêndice 1
 
-**Biomassa**: peso fresco e/ou seco da matéria viva presente numa população. No presente ensaio, a biomassa é constituída pela soma do rebento principal, de todos os ramos laterais e de todas as raízes.
+**CEx**: (Concentração efetiva com x % de efeito) concentração que causa efeitos em x % dos organismos sujeitos a ensaio num determinado período de exposição, comparativamente a um grupo de controlo. Por exemplo, a CE50 é a concentração estimada que produz efeitos num parâmetro do ensaio em 50 % de uma população exposta durante um determinado período de exposição.
 
-**Produto químico**: uma substância ou mistura.
+**Concentração mínima com efeito observável (LOEC)**: A menor concentração de ensaio de um produto químico em estudo para a qual se observa um efeito significativo (a p < 0,05), comparativamente com o controlo. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior aos observados com a LOEC. Quando estas duas condições não puderem ser satisfeitas, deverá ser fornecida uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC). O apêndice 7 fornece orientações nesta matéria.
 
-**Clorose**: alteração de cor — de verde para amarelada — do organismo de ensaio, em especial dos verticilos.
+**Concentração letal média (CL50)**: Concentração de um produto químico em estudo que se estima ser letal para 50 % dos organismos sujeitos ao ensaio durante o ensaio.
 
-**EC** x: concentração do produto químico em estudo dissolvido no meio de ensaio que resulta numa redução de x % (por exemplo, 50 %) no crescimento de *Myriophyllum spicatum* num determinado período de exposição (que deverá ser explicitamente mencionado nos casos em que se afaste da duração total ou normal do ensaio). A fim de indicar de forma inequívoca se o valor de EC se refere à taxa de crescimento ou ao rendimento, o símbolo «ErC» é utilizado no primeiro caso e o símbolo «EyC» no segundo, sendo seguidos da designação da variável de medição utilizada, por exemplo, ErC (comprimento do rebento principal).
+**Concentração sem efeito observável (NOEC)**: Concentração de ensaio imediatamente abaixo da LOEC que, comparativamente ao grupo de controlo, não tem qualquer efeito estatisticamente significativo (p < 0,05), durante um determinado período de exposição.
 
-**Crescimento**: aumento da variável de medição, por exemplo, comprimento do rebento principal, comprimento total dos ramos laterais, comprimento total do rebento, comprimento total da raiz, peso fresco, peso seco ou número de verticilos, no período de ensaio.
+**dpf**: Dias pós-fecundação.
 
-**Taxa de crescimento** (taxa média de crescimento específico): aumento logarítmico da variável de medição durante o período de exposição. *Nota*: As variáveis de resposta relacionadas com a taxa de crescimento são independentes da duração do ensaio desde que o padrão de crescimento dos organismos de controlo não expostos seja exponencial.
+**Eixo HHG**: Eixo hipotálamo-hipófise-gonadal.
 
-**Menor concentração com efeito observável (LOEC)**: concentração mais baixa à qual se observa que o produto químico em estudo tem um efeito estatisticamente significativo (p < 0,05) de redução do crescimento, quando comparada com o controlo, para um determinado período de exposição. No entanto, todas as concentrações de ensaio superiores à LOEC devem ter um efeito prejudicial igual ou superior ao verificado com a LOEC. Quando estas duas condições não puderem ser satisfeitas, deverá ser fornecida uma explicação pormenorizada sobre a forma como se determinou a LOEC (e, consequentemente, a NOEC).
+**ELISA**: Ensaio de imunoabsorção enzimática.
 
-**Variáveis de medição**: qualquer tipo de variável que seja medida para permitir a determinação do ponto final do ensaio, utilizando uma ou mais variáveis de resposta. No presente método de ensaio, o comprimento do rebento principal, o comprimento total dos ramos laterais; o comprimento total do rebento, o comprimento total da raiz, o peso fresco, o peso seco e o número de verticilos são variáveis de medição.
+**Ensaio de fluxo contínuo**: Um ensaio com fluxo contínuo de soluções de ensaio através do sistema de ensaio durante o período de exposição.
 
-**Monocultura**: cultura com uma única espécie de planta.
+**IUPAC**: União Internacional de Química Pura e Aplicada.
 
-**Necrose**: tecido morto (ou seja, branco ou castanho escuro) do organismo de ensaio.
+**Parâmetro apical**: Provoca efeitos ao nível da população.
 
-**Concentração sem efeitos observáveis (NOEC)**: concentração de ensaio imediatamente inferior à LOEC.
+**Produto químico**: Substância ou mistura.
 
-**Variável de resposta**: uma variável de estimativa da toxicidade, derivada de qualquer das variáveis medidas que descrevem a biomassa nos diferentes métodos de cálculo. No presente método de ensaio, a taxa de crescimento e o rendimento são variáveis de resposta derivadas de variáveis de medição como o comprimento do rebento principal, o comprimento total do rebento, o peso fresco, o peso seco ou o número de verticilos.
+**Produto químico em estudo**: Qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
 
-**Ensaio semiestático (com renovação)**: ensaio em que a solução de ensaio é periodicamente substituída, em momentos específicos do ensaio.
+**SMILES**: Simplified Molecular Input Line Entry Specification.
 
-**Ensaio estático**: ensaio durante o qual não há renovação da solução de ensaio.
+**UVCB**: Substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos.
 
-**Produto químico em estudo**: qualquer substância ou mistura à qual seja aplicado o presente método de ensaio.
-
-**Ponto final do ensaio**: descreve, em termos gerais, o fator que será alterado pelo produto químico em estudo, por comparação com o controlo, e cuja identificação é o objetivo do ensaio. No presente método, o ponto final é a inibição do crescimento, que pode ser expressa por diferentes variáveis de resposta, baseadas em uma ou mais variáveis de medição.
-
-**Meio de ensaio**: meio sintético completo de crescimento em que as plantas de ensaio são cultivadas quando expostas ao produto químico em estudo. Em geral, o produto químico em estudo é dissolvido no meio de ensaio.
-
-**UVCB**: uma substância de composição desconhecida ou variável, produto de reação complexo ou material biológico.
-
-**Rendimento**: valor de uma variável de medição que exprime a diferença entre a biomassa no final do período de exposição e o valor dessa variável de medição no início do período de exposição. Nota: quando o padrão de crescimento dos organismos não expostos é exponencial, as variáveis de resposta com base no rendimento diminuirão ao longo do ensaio.
+**VTG**: Vitelogenina. É uma fosfolipoglicoproteína precursora das proteínas do vitelo, que ocorre normalmente nas fêmeas sexualmente ativas de todas as espécies ovíparas.

@@ -1,55 +1,83 @@
 #### DADOS E RELATÓRIOS
 
-37. Calcular a soma e a média das pressões registadas em cada intervalo de tempo em cada conjunto de replicados, bem como a sua média cumulativa para cada pressão de gás. Traçar os gráficos da produção de gás (Pa) (média cumulativa) em função do tempo, para o controlo, as garrafas de referência e de ensaio. Selecionar um tempo na zona linear da curva, geralmente nas 48 h, e calcular a inibição percentual (I) para cada concentração, a partir da seguinte equação [1]:
+60. As principais variáveis de resposta a que devem obrigatoriamente ser objeto de avaliação estatística são a biomassa e o número total de vermes por replicado. A título facultativo, podem também avaliar-se a reprodução (aumento do número de vermes) e o crescimento (aumento de biomassa seca). Neste caso, importa obter uma estimativa do peso seco dos vermes no início da exposição, nomeadamente por medição do peso seco de uma subamostra representativa do lote de vermes sincronizados utilizado no ensaio.
 
-I = (1 – Pt/PC) × 100 [1],
+61. Embora a mortalidade não constitua um ponto final do ensaio, deve ser estimada sempre que possível. Para tal, consideram-se mortos os vermes que não reagirem a um ligeiro estímulo mecânico ou revelem sinais de decomposição, bem como os vermes ausentes. A mortalidade deve, no mínimo, ser registada e tida em conta na interpretação dos resultados dos ensaios.
 
-I inibição, expressa em percentagem;
+62. As concentrações com efeitos são expressas em mg/kg de massa seca de sedimento. Se a recuperação do produto químico determinada nos sedimentos, ou nos sedimentos e da água sobrenadante, no início da exposição se situar entre 80 e 120 % da concentração nominal, as concentrações com efeitos (ECx, LOEC, NOEC) podem ser expressas em concentrações nominais. Se a recuperação se desviar da concentração nominal em mais de ± 20 %, as concentrações sem efeitos (ECx, NOEC, LOEC) devem basear-se nas as concentrações medidas no início da exposição, tendo em conta, nomeadamente, o balanço de massas do produto químico em estudo no sistema de ensaio (ver ponto 30). Nestes casos, podem obter-se informações complementares a partir da análise da solução de reserva e/ou das soluções aplicadas, para confirmar que os sedimentos de ensaio foram preparados de forma correta.
 
-Pt pressão do gás produzido com o material em estudo para um determinado tempo, em Pascal (Pa);
+63. Os valores dos parâmetros ECx, descritos no ponto 60 são calculados por recurso a métodos estatísticos adequados (análise da função probit, função logística ou de Weibull, método abreviado de Spearman-Karber ou simples interpolação). Para mais orientações a avaliação estatística, consultar as referências bibliográficas (15) (50). Determina-se a ECx inserindo o valor correspondente a x % da média do grupo de controlo na equação obtida. Para calcular a EC50 ou qualquer outra ECx, procede-se a uma análise de regressão da média das séries ( ).
 
-Pc pressão do gás produzido no controlo para um determinado tempo em Pascal (Pa).
+64. Caso se pretenda determinar a NOEC ou LOEC por análise estatística, é necessário dispor de dados estatísticos por recipiente (sendo cada recipiente considerado um replicado). Devem utilizar-se métodos estatísticos adequados. Em geral, investigam-se os efeitos nocivos do produto químico em estudo, comparativamente ao grupo de controlo, testando a hipótese unilateral (mais reduzida) para p ≤ 0,05. Os pontos que se seguem apresentam vários exemplos. As referências bibliográficas (15) (50) fornecem orientações para a seleção dos métodos estatísticos adequados.
 
-38. Calcular a inibição percentual para cada concentração do produto químico de referência utilizado, ou a EC50, se tiver sido estudado um número significativo de concentrações.
+65. A distribuição normal dos dados pode ser sujeita, por exemplo, ao teste de ajustamento de Kolmogorov-Smirnov, ao teste de rácio gama-desvio padrão (teste R/s) ou ao teste dual de Shapiro-Wilk (p ≤ 0,05). Para avaliar a homogeneidade da variância, pode recorrer-se aos testes de Cochran, de Levene ou de Bartlett (dual, p ≤ 0,05). Se forem cumpridos as requisitos dos testes paramétricos (normalidade homogeneidade da variância), podem realizar-se uma análise ANOVA e os testes multicomparativos subsequentes. Para averiguar se existem diferenças significativas (p < 0,05) entre os controlos e a várias concentrações de ensaio do produto, podem utilizar-se, comparações par-a-par (por exemplo, teste de Dunnett) ou testes de tendência regressiva (epor exemplo, teste de Williams). Alternativamente, pode recorrer-se a métodos não paramétricos (por exemplo, teste U de Bonferroni na versão de Holm ou teste de tendências de Jonckheere-Terpstra) para determinar a NOEC ou a LOEC.
 
-39. Converter em volume a pressão média do gás produzido no controlo Pc (Pa), com base na curva de calibração do medidor de pressão (apêndice 2); a partir desse valor, calcular o rendimento de gás, expresso em volume produzido em 48 h a partir de 100 ml de lamas não diluídas, numa concentração de 2 g/l (20 g/l) a 4 % (40 g/l).
+66. Se for realizado um ensaio do limite (comparação de apenas uma amostra de controlo e uma amostra tratada com o produto) e forem cumpridos os requisitos dos testes paramétricos (normalidade homogeneidade), as respostas métricas (número total de vermes e biomassa, expressa na massa seca de vermes) podem ser avaliadas por um teste t de Student. Se estes requisitos não forem preenchidos, pode recorrer-se a um teste t de variância desigual (teste de Welch) ou a um teste não paramétrico, como o teste U de Mann-Whitney. O apêndice 6 apresenta algumas informações sobre a representatividade estatística observada nos testes de hipóteses no contexto do estudo interlaboratorial comparativo do método de ensaio.
 
-40. Os resultados obtidos o estudo interlaboratorial da ISO (5) mostraram que o produto químico de referência (3,5-diclorofenol) causa 50 % de inibição na produção de gás num intervalo de concentrações entre 32 mg/l e 510 mg/l, com a média nos 153 mg/l (parágrafo 10). Este intervalo de concentrações é tão vasto que é impossível de estabelecer com razoabilidade os limites de inibição; tal só será possível quando os inóculos se tornarem mais reprodutíveis. Os volumes de gás produzido nos controlos em 48 h variam entre 21 ml/g de peso seco de lamas e 149 ml/g (média 72 ml/g). Não há uma relação consistente entre o volume de gás produzido e o valor de EC50 correspondente. O pH final varia entre 6,1 e 7,5.
+67. Para detetar diferenças significativas entre os controlos (ensaio de controlo e controlo do solvente), os replicados de cada controlo podem ser testados da forma descrita para o ensaio do limite. Se esses testes não detetarem diferenças significativas, podem agrupar-se todos replicados. Caso contrário, todas as amostras tratadas com o produto devem ser comparadas com o controlo com solvente.
 
-41. O ensaio é considerado válido quando se obtém uma inibição superior a 20 % no controlo de referência (150 mg/l de 3,5-diclorofenol), o branco produz mais de 50 ml de gás por g de peso seco e o pH, no final, se situa entre 6,2 e 7,5.
+68. Os resultados devem ser interpretados com precaução caso se tenham registado desvios ao presente método de ensaio e sempre que as concentrações determinadas das soluções de ensaio sejam próximas do limite de deteção do método analítico utilizado. Devem indicar-se quaisquer desvios em relação ao presente método de ensaio.
 
-42. O relatório deve obrigatoriamente incluir as seguintes informações:
+69. O relatório de ensaio deve incluir pelo menos as seguintes informações:
 
-— nome vulgar, denominação química, número CAS, fórmula estrutural e principais propriedades fisico-químicas;
+— *Produto químico em estudo:*
 
-— pureza (teor de impurezas).
+— dados de identificação química (denominação comum, denominação química, fórmula estrutural, número CAS, etc.), incluindo o grau de pureza e o método analítico de quantificação do produto químico em estudo; proveniência do produto químico em estudo, identidade e concentração dos solventes eventualmente utilizados;
 
-— volume do líquido e do espaço vazio dos recipientes utilizados;
+— quaisquer informações disponíveis sobre a natureza física e as propriedades físico-químicas, obtidas antes do início do ensaio — por exemplo, hidrossolubilidade, pressão de vapor, coeficiente de partição no solo (ou nos sedimentos, se disponível), log Kow, estabilidade na água, etc.;
 
-— descrição dos recipientes utilizados e da forma de medição do gás (por exemplo, tipo de medidor de gás);
+— *Espécies sujeitas a ensaio:*
 
-— forma de aplicação do produto químico em estudo e do produto químico de referência, concentrações utilizadas e quais os solventes;
+— denominação científica, origem, pré-tratamentos eventuais, aclimatação, condições de cultura, etc.
 
-— descrição detalhada do inóculo utilizado; nome da estação de tratamento de esgoto, descrição da origem das águas residuais tratadas (por exemplo, temperatura, tempo de retenção das lamas, predominantemente, de origem doméstica ou industrial, etc.), concentração de sólidos, atividade de produção de gás no digestor anaeróbio, possível exposição ou pré-tratamento com produtos químicos tóxicos ou local de colheita do lodo, sedimento, etc.;
+— *Condições de ensaio:*
 
-— temperatura de incubação e sua variação etc.;
+— procedimento de ensaio utilizado (estático, semiestático ou contínuo);
 
-— temperatura de incubação, com o respetivo intervalo de variação;
+— conceção do ensaio (número, material constituinte e dimensões das células de ensaio, volume de água por recipiente, massa e volume de sedimento por recipiente; no caso dos ensaios dinâmicos ou semiestáticos, taxa de renovação do volume de água), eventual arejamento utilizado antes e durante o ensaio, número de replicados, número de vermes por replicado no início da exposição, número de concentrações de ensaio, duração do condicionamento, períodos de equilibração e de exposição, frequência da colheita de amostras);
 
-— número de replicados.
+— espessura dos sedimentos e da água sobrenadante;
 
-— valores de pH no final do ensaio;
+— método de pré-tratamento e de enriquecimento ou aplicação do produto químico em estudo;
 
-— todas as medições realizadas nos recipientes de teste, de controlo, do branco e do produto químico de referência, em forma de quadro (por exemplo, pressão em Pa ou milibares;
+— concentrações de ensaio nominais, pormenores sobre a colheita de amostras para análise química, métodos analíticos através dos quais foram obtidas as concentrações do produto químico em estudo;
 
-— inibição, em percentagem, determinada nas garrafas de ensaio e de referência; curvas concentração *versus* inibição;
+— características dos sedimentos, como descrito nos ponto 24-25, e quaisquer outras medições efetuadas; preparação dos sedimentos formulados;
 
-— cálculo dos valores de EC50, expressos em mg/l e mg/g;
+— preparação da água para o ensaio — caso seja utilizada água reconstituída — e respetivas características (concentração de oxigénio, pH, condutividade, dureza e quaisquer outros parâmetros medidos) antes do início do ensaio;
 
-— produção de gás por grama de lamas, em 48 horas;
+— informações pormenorizadas sobre a alimentação dos organismos, incluindo o tipo de alimentos, a preparação, a quantidade e o regime alimentar;
 
-— motivos para a rejeição de algum dos resultados obtidos;
+— intensidade luminosa e período(s) de iluminação;
 
-— discussão dos resultados, incluindo alguma alteração efetuada ao método descrito, nomeadamente com base em interferências e erros ocorridos que se desviem do esperado;
+— métodos utilizados para a determinação de todos os parâmetros biológicos (por exemplo, para a amostragem, inspeção e pesagem dos organismos de ensaio) e de todos os parâmetros abióticos (por exemplo, os parâmetros de qualidade da água e dos sedimentos);
 
-— referir se a finalidade do teste consistiu, também, em medir a toxicidade para microrganismos nunca expostos ou pré-expostos ao produto químico em estudo.
+— volume e/ou peso de todas as amostras para análise química;
+
+— explicação detalhada do tratamento de todas as amostras para análise química, incluindo pormenores sobre a preparação, a armazenagem, os procedimentos de enriquecimento do solo com o produto químico em estudo, a extração, os procedimentos de análise do produto químico (com a respetiva precisão) e a recuperação do mesmo.
+
+— *Resultados:*
+
+— qualidade da água nos recipientes de ensaio (pH, temperatura, concentração de oxigénio dissolvido, dureza, concentração de amoníaco e quaisquer outros parâmetros medidos);
+
+— teor de carbono orgânico total (COT), rácio massa seca/massa húmida, pH dos sedimentos e quaisquer outros parâmetros medidos;
+
+— número total e, se determinado, número de vermes completos e incompletos em cada câmara de ensaio, no final do mesmo;
+
+— peso seco dos vermes em cada câmara de ensaio no final do ensaio, e caso tenha sido medido, o peso seco de uma subamostra dos vermes no início do ensaio;
+
+— qualquer comportamento anómalo em comparação com os controlos (por exemplo, fuga dos sedimentos, presença ou ausência de péletes fecais);
+
+— mortalidade observada;
+
+— estimativas de parâmetros de toxicidade, (por exemplo ECx, NOEC e/ou LOEC) e métodos estatísticos utilizados para a sua determinação;
+
+— concentrações de ensaio nominais, concentrações de ensaio medidas e resultados de todas as análises efetuadas para determinar a concentração do produto químico em estudo nos recipientes de ensaio;
+
+— quaisquer desvios aos critérios de validade.
+
+— *Avaliação dos resultados:*
+
+— coerência dos resultados com os critérios de validade referidos no ponto 13;
+
+— discussão dos resultados, incluindo qualquer influência sobre os resultado do ensaio que decorra das alterações em relação ao presente método de ensaio.

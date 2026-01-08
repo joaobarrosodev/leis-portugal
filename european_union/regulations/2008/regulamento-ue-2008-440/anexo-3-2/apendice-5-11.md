@@ -50,5 +50,5 @@ Concentração de O2 após o arejamento e antes do início do ensaio: mg O2/l
 |  | Diminuição do oxigénio dissolvido após n dias |  |  |
 | --- | --- | --- | --- |
 | 5 | 15 | 28 |  |
-| (*mb* – *mt*) [(^1^)](http://publications.europa.eu/resource/cellar/a053a1ef-8b29-11ef-a67d-01aa75ed71a1.0023.02/DOC_1#E0248) |  |  |  |
+| (*mb* – *mt*) [(^1^)](http://publications.europa.eu/resource/cellar/a8ec786a-0110-11f1-825d-01aa75ed71a1.0017.02/DOC_1#E0211) |  |  |  |
 | (^1^) Presume-se neste caso que mb(o) = ms(o), sendo: mb(o) = valor do branco no dia 0, ms(o) = valor da substância em estudo no dia 0. Se mb(o) não for igual a ms(o), utiliza-se (ms(o) – ms(x)) – (mb(o) – mb(x)), sendo: mb(x) = valor do branco no dia x, ms(x) = valor da substância em estudo no dia x. |  |  |  |

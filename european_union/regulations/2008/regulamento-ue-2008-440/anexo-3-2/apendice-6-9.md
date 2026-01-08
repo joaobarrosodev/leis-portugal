@@ -8,6 +8,38 @@ Qualquer transformação das respostas antes da análise estatística deve mante
 
 O fluxograma da figura 4 resume como proceder a estimativas de CEx. Completam-no as explicações dadas no texto.
 
+Indicar o modelo, a CEx e o corres-pondente intervalo de confiança
+
+Se não for possível encontrar um modelo nem um valor x aceitáveis, indicar a NOEC
+
+Calcular o interval de confiança a 95 % para as respostas previstas para o grupo de control e a CEx. Calcular o intervalo de confiança a 95 % para a CEx.
+
+Avaliação da qualidade do ajustamento do modelo: (a) visualmente, (b) comparação entre o efeito observado, em percentage, (c) comparação de resposta média do grupo de control com a resposta media prevista, (d) comparação, por meiode um teste F, da soma dos resíduos quadráticos de regressão com a som a dos erros quadráticos puros. Rejeição dos modelos que se ajustem mal.
+
+Ajustar igualmente o modelo hormético de Brain-Cousens
+
+Modelo de Bruce-Versteeg, modelo exponencial simples (OCDE2), modelo exponencial com parâmetro de forma (OCDE3) ou outro modelo a 2-3 parâmetros
+
+8 ou mais concentrações e o grupo de control
+
+6 ou 7 concentrações e o grupo de control
+
+5 concentrações e o grupo de controlo
+
+Escolher um x maior ou outro modelo
+
+a) A resposta prevista para a CEx está dentro do intervalo de confiança da CEx, b) a resposta prevista para o grupo de controlo está dentro do intervalo de confiança da resposta prevista para a CEx ou c) o intervalo de confiança da CEx é demasiado largo?
+
+Comparação dos modelos pelo critério AICc ou com base na apreciação de especialistas e seleção do que se ajuste melhor
+
+Não
+
+Sim
+
+Não havendo indicações de variância extrabinominal, pode ajustar-se o modelo probit a dados proporcionais
+
+Ajustar igualmente os modelos OCDE 4 e 5, de Hill, de Michaelis-Menton ou outro a 3-5 parâmetros
+
 Para a eclosão dos ovos e a mortalidade larvar, é geralmente preferível ajustar um modelo decrescente, a menos que se pretenda ajustar um modelo *probit* como se descreve a seguir. Ou seja, deve ajustar-se o modelo à proporção de ovos não-eclodidos ou de larvas mortas. A razão disto é que a CEx se refere à concentração à qual se verifica uma variação de x % em relação à resposta média do grupo de controlo. Se 5 % dos ovos do grupo de controlo não eclodirem e o modelo traduzir a não-eclosão, a CE20 corresponderá à concentração à qual ocorrerá uma variação de 20 % da proporção de 5 % de ovos não-eclodidos no grupo de controlo, ou seja, uma variação de 0,2 × 0,05 = 0,01, o que representa um aumento de um ponto percentual, para 6 % de não-eclosões. Uma variação tão pequena não pode ser estimada de modo significativo a partir dos dados disponíveis e não tem relevância biológica. Em contrapartida, se o modelo traduzir a proporção de ovos eclodidos, a proporção correspondente ao grupo de controlo será, neste exemplo, de 95 %, e uma redução de 20 % em relação à média do grupo de controlo equivaleria a uma variação de 0,95 × 0,2 = 0,18, ou seja, uma variação do êxito da eclosão de 95 % para 77 % (= 95 – 18), podendo estimar-se a concentração que gera este efeito, previsivelmente de maior interesse. O problema não se coloca com as medições relacionadas com o tamanho; efeitos adversos no tamanho traduzem-se geralmente numa diminuição deste.
 
 Com exceção do modelo hormético de Brain-Cousens, todos estes modelos são descritos e recomendados na referência «OCDE (2006)». Discutem-se igualmente os modelos OCDE 2 a 5 para experiências de ecotoxicidade em Slob (2002). Há, evidentemente, muitos outros modelos que poderão ser úteis. Bunke *et al.* (1999) enumeram uma vasta série de modelos que não são aqui referidos, e há numerosas referências a outros modelos. Os modelos a seguir referidos são considerados especialmente adequados para experiências de ecotoxicidade e amplamente utilizados.
