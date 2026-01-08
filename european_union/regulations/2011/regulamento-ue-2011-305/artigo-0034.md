@@ -1,5 +1,0 @@
-###### Artigo 34.º — Gestão e controlo
-
-1. As dotações autorizadas pela autoridade orçamental para o financiamento das funções previstas no n.º 4 do artigo 31.º podem abranger igualmente as despesas administrativas relativas às acções de preparação, controlo, inspecção, auditoria e avaliação directamente necessárias à consecução dos objectivos do presente regulamento, nomeadamente estudos, reuniões, actividades de informação e de publicação, despesas ligadas às redes informáticas de troca de informações e quaisquer outras despesas de assistência administrativa e técnica a que a Comissão possa recorrer para actividades ligadas à elaboração e aprovação dos Documentos de Avaliação Europeus e à emissão de Avaliações Técnicas Europeias.
-
-2. A Comissão deve avaliar a relevância das funções previstas no n.º 4 do artigo 31.º que recebem financiamento da União em função das exigências da legislação e das políticas da União, e informar o Parlamento Europeu e o Conselho do resultado dessa avaliação até 1 de Janeiro de 2017 e, em seguida, de quatro em quatro anos.

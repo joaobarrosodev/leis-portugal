@@ -1,3 +1,0 @@
-### 1. Pedido de Avaliação Técnica Europeia
-
-Quando um fabricante apresenta um [**►C1**](http://publications.europa.eu/resource/celex/32011R0305R%2805%29) pedido de Avaliação Técnica Europeia a um OAT para um produto de construção**◄**, e após o fabricante e o OAT (a seguir designado por «OAT responsável») terem assinado um acordo de sigilo e confidencialidade comercial, salvo decisão em contrário do fabricante, este apresenta ao OAT responsável um dossiê técnico com a descrição do produto, a sua utilização prevista pelo fabricante e informações pormenorizadas sobre o controlo de produção em fábrica que tenciona aplicar.

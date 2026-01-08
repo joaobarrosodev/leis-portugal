@@ -54,6 +54,6 @@ Para efeitos do presente regulamento, entende-se por:
 
 26. «Controlo de produção em fábrica», o controlo interno documentado e permanente da produção realizada em fábrica, de acordo com as especificações técnicas harmonizadas aplicáveis;
 
-27. «Microempresa», uma microempresa na acepção da Recomendação da Comissão de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^1^](http://publications.europa.eu/resource/cellar/6a27f5b9-a69b-11ef-85f0-01aa75ed71a1.0020.02/DOC_1#E0001));
+27. «Microempresa», uma microempresa na acepção da Recomendação da Comissão de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^1^](http://publications.europa.eu/resource/cellar/e412ab05-2d78-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 28. «Ciclo de vida», as fases consecutivas e interligadas da vida de um produto de construção, desde a aquisição das matérias-primas ou desde a sua geração a partir de recursos naturais até à eliminação final.

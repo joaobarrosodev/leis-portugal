@@ -1,3 +1,0 @@
-### 8. Versão final do Documento de Avaliação Europeu a publicar
-
-Logo que a primeira Avaliação Técnica Europeia tenha sido emitida pelo OAT responsável com base no Documento de Avaliação Europeu aprovado, esse Documento de Avaliação Europeu é ajustado, se necessário, com base na experiência adquirida. A organização dos OAT aprova o Documento de Avaliação Europeu final e envia uma cópia à Comissão, juntamente com uma tradução do seu título em todas as línguas oficiais da União, para publicação da respectiva referência. A organização dos OAT deve tornar o Documento de Avaliação Europeu disponível por via electrónica assim que a marcação CE tiver sido aposta no produto.
