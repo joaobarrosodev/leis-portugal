@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-07-26 | Resolução do Conselho de Ministros n.º 101/2018 |
+| 2026-01-09 | Resolução do Conselho de Ministros n.º 1/2026 |

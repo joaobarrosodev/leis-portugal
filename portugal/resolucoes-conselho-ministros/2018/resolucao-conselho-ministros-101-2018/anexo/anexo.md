@@ -129,3 +129,5 @@ Os objetivos atrás referidos são prosseguidos através das seguintes medidas p
 17) Criar medidas agroambientais de mitigação e de adaptação às alterações climáticas, no quadro da futura PAC, nomeadamente em áreas abrangidas pelo sistema nacional de áreas classificadas
 
 111531413
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 1/2026 - Diário da República n.º 5/2026, Série I de 2026-01-08](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2026-1000882015), em vigor a partir de 2026-01-09
