@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-10-27 | Regulamento (CE) n. o 1010/2009 da Comissão, de 22 de Outubro de 2009 |
+| 2026-01-10 | M1 e mais 7 atos |

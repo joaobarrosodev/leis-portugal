@@ -1,33 +1,45 @@
-###### Artigo 31.º — Critérios de verificação comunitários
+###### Artigo 31.º — Critérios de verificação da União
 
-As verificações destinadas a assegurar a correcta aplicação do Regulamento (CE) n.º 1005/2008, referidas no artigo 17.º desse regulamento, centram-se no risco identificado com base nos seguintes critérios comunitários:
+Em conformidade com o artigo 17.º, n.º 3, do Regulamento (CE) n.º 1005/2008, os Estados-Membros centram as verificações nos riscos identificados com base nos seguintes critérios da União:
 
-a) Importação, exportação ou comércio de produtos da pesca obtidos de espécies de elevado valor comercial;
+a) Alertas desencadeados no sistema CATCH;
 
-b) Introdução de novos tipos de produtos da pesca ou descoberta de novos padrões comerciais;
+b) Informações partilhadas por mensagens de assistência mútua em conformidade com o artigo 51.º do Regulamento (CE) n.º 1005/2008 e com o título IV do presente regulamento;
 
-c) Incoerências entre os padrões comerciais e as actividades de pesca conhecidas de um Estado de pavilhão, nomeadamente no que respeita às espécies, aos volumes ou às características da sua frota de pesca;
+c) Produtos obtidos de espécies sujeitas a quota no âmbito de uma organização regional de gestão das pescas;
 
-d) Incoerências entre os padrões comerciais e as actividades conhecidas de um país terceiro no sector das pescas, nomeadamente no que respeita às características da sua indústria transformadora ou da sua comercialização de produtos da pesca;
+d) País notificado da possibilidade de ser identificado como país terceiro não cooperante em conformidade com o artigo 32.º do Regulamento (CE) n.º 1005/2008;
 
-e) Padrões comerciais não justificados à luz de critérios económicos;
+e) Suspeita de que o navio, o seu proprietário ou o seu operador está ou esteve implicado em atividades de pesca INN;
 
-f) Envolvimento de um operador recentemente estabelecido;
+f) Implicação do navio, do seu proprietário ou do seu operador em atividades ilegais que não a pesca INN, mas que constituam um risco potencial de pesca INN;
 
-g) Aumento significativo e súbito do volume de comércio de uma determinada espécie;
+g) O navio mudou recentemente de nome, pavilhão ou número de registo;
 
-h) Apresentação de cópias dos certificados de captura em acompanhamento de declarações de transformação em conformidade com o anexo IV do Regulamento (CE) n.º 1005/2008, por exemplo em caso de fraccionamento das capturas;
+h) Produtos da pesca obtidos de espécies de elevado valor comercial;
 
-i) Notificação prévia, exigida ao abrigo do artigo 6.º do Regulamento (CE) n.º 1005/2008, não enviada no momento devido ou informações incompletas;
+i) Introdução de novos tipos de produtos da pesca, novas apresentações de produto ou novos padrões comerciais;
 
-j) Incoerências entre os dados de captura declarados pelo operador e outras informações de que disponha a autoridade competente;
+j) Incoerências entre os padrões comerciais e as atividades de pesca conhecidas de um Estado de pavilhão, nomeadamente no que respeita às espécies, aos volumes ou às características da sua frota de pesca;
 
-k) Navio ou seu proprietário suspeitos de implicação actual ou passada em actividades de pesca INN;
+k) Incoerências entre os padrões comerciais e as atividades conhecidas de um país terceiro no setor das pescas, nomeadamente no que respeita às características da sua indústria transformadora ou da sua comercialização de produtos da pesca;
 
-l) Navio objecto de mudança recente de nome, pavilhão ou número de registo;
+l) Padrões comerciais não justificados em termos de racionalidade ou lógica económica;
 
-m) Estado de pavilhão não notificado em conformidade com o artigo 20.º do Regulamento (CE) n.º 1005/2008 ou existência de informações sobre eventuais irregularidades na validação dos certificados de captura por um determinado Estado de pavilhão (por exemplo, carimbos ou selos de validação de uma autoridade competente perdidos, roubados ou forjados);
+m) Aumento significativo e súbito do volume de comércio de uma determinada espécie;
 
-n) Presumíveis deficiências no sistema de controlo de um Estado de pavilhão;
+n) Certificado de captura apresentado para várias remessas;
 
-o) Operadores em causa já anteriormente implicados em actividades ilegais que constituem um potencial risco de pesca INN.
+o) Geração, validação e apresentação de certificados de captura em papel ou aprovação de declarações de transformação em papel;
+
+p) Incoerências entre os dados apresentados pelo operador no sistema CATCH e os dados contidos nos certificados de captura em papel, ou em quaisquer outros documentos conexos em papel, ou quaisquer outras informações pertinentes de que a autoridade competente disponha;
+
+q) Utilização da casa 6 do certificado de captura constante do anexo II do Regulamento (CE) n.º 1005/2008;
+
+r) Utilização da casa 7 do certificado de captura constante do anexo II do Regulamento (CE) n.º 1005/2008 em caso de transbordo;
+
+s) Apresentação de certificados de captura acompanhados de várias informações relativas ao transporte, como previsto no apêndice do anexo II do Regulamento (CE) n.º 1005/2008 e/ou de documentos previstos no artigo 14.º, n.º 1, do mesmo regulamento;
+
+t) Produto de um novo Estado de pavilhão ou de um novo Estado exportador;
+
+u) Operador recentemente estabelecido.

@@ -20,7 +20,7 @@
 
 ### Inspecções portuárias
 
-[Artigo 4.º — Indicadores para as inspecções portuárias](artigo-0004.md)
+[Artigo 4.º — Indicadores para as inspeções portuárias](artigo-0004.md)
 
 [Artigo 5.º — Comunicação sobre a aplicação dos indicadores](artigo-0005.md)
 
@@ -33,6 +33,8 @@
 ### Certificados de captura
 
 [Artigo 6.º — Certificado de captura simplificado](artigo-0006.md)
+
+[Artigo 6.º-A — CAPTURAS](artigo-0006-a.md)
 
 [Artigo 7.º — Reconhecimento dos regimes de documentação das capturas das ORGP](artigo-0007.md)
 
@@ -112,17 +114,15 @@
 
 ## CAPÍTULO III
 
-### Verificações relacionadas com os certificados de captura
+### Controlos e verificações
 
-[Artigo 31.º — Critérios de verificação comunitários](artigo-0031.md)
+[Artigo 31.º — Critérios de verificação da União](artigo-0031.md)
 
 [Artigo 32.º — Obrigações de comunicação e de avaliação](artigo-0032.md)
 
 ## CAPÍTULO IV
 
 ### Cooperação com países terceiros
-
-[Artigo 33.º — Cooperação administrativa com países terceiros em relação aos certificados de captura](artigo-0033.md)
 
 ## TÍTULO III
 
@@ -140,9 +140,9 @@
 
 [Artigo 35.º — Âmbito de aplicação](artigo-0035.md)
 
-[Artigo 36.º — Protecção dos dados pessoais](artigo-0036.md)
+[Artigo 36.º — Proteção e tratamento dos dados pessoais](artigo-0036.md)
 
-[Artigo 37.º — Utilização das informações e protecção do sigilo profissional e comercial](artigo-0037.md)
+[Artigo 37.º — Utilização das informações e proteção do sigilo profissional e comercial](artigo-0037.md)
 
 [Artigo 38.º — Custos](artigo-0038.md)
 
@@ -206,16 +206,90 @@
 
 [Artigo 54.º — Entrada em vigor](artigo-0054.md)
 
+## ANEXO I
+
+### Período de notificação prévia para certos tipos de produtos da pesca, referidos no artigo 1.º
+
+[Período de notificação prévia de 4 horas](anexo-i/periodo-de-notificacao-previa-de-4-horas.md)
+
+## ANEXO II
+
+[Formulário para a notificação prévia pelos navios de pesca de países terceiros, referido no artigo 2.º](anexo-ii/formulario-para-a-notificacao-previa-pelos-navios-de-pesca-d.md)
+
+[Identificação do navio:](anexo-ii/identificacao-do-navio.md)
+
+[Porto de escala previsto:](anexo-ii/porto-de-escala-previsto.md)
+
+[Autorização de pesca:](anexo-ii/autorizacao-de-pesca.md)
+
+[Datas:](anexo-ii/datas.md)
+
+[Quantidades de cada espécie mantidas a bordo (ou, na ausência de capturas, comunicação “zero”)](anexo-ii/quantidades-de-cada-especie-mantidas-a-bordo-ou-na-ausencia.md)
+
+## ANEXO III-A
+
+[Formulário para a declaração a apresentar antes do desembarque, referido no artigo 3.º, n.º 1](anexo-iii-a/formulario-para-a-declaracao-a-apresentar-antes-do-desembarq.md)
+
+## ANEXO III-B
+
+### Formulário para a declaração a apresentar antes do transbordo, referido no artigo 3.º, n.º 2
+
+[(exigido ao navio que transborda e ao navio que recebe o pescado)](anexo-iii-b/exigido-ao-navio-que-transborda-e-ao-navio-que-recebe-o-pesc.md)
+
+## ANEXO IV
+
+### CERTIFICADO DE CAPTURA DA COMUNIDADE EUROPEIA
+
+[Formulário simplificado para os produtos da pesca que satisfazem as exigências do artigo 6.º do presente regulamento](anexo-iv/formulario-simplificado-para-os-produtos-da-pesca-que-satisf.md)
+
+## Apêndice
+
+[Informações relativas ao transporte](anexo-iv/informacoes-relativas-ao-transporte.md)
+
+## ANEXO V
+
+[Regimes de documentação das capturas adotados por organizações regionais de gestão das pescas e reconhecidos como cumprindo as exigências do Regulamento (CE) n.º 1005/2008](anexo-v/regimes-de-documentacao-das-capturas-adotados-por-organizaco.md)
+
+## ANEXO VI
+
+### Prazos de apresentação dos certificados de captura de remessas referidas no artigo 8.º
+
+[Prazo de 4 horas antes da entrada na Comunidade para apresentação do certificado de captura](anexo-vi/prazo-de-4-horas-antes-da-entrada-na-comunidade-para-apresen.md)
+
+[Prazo de 2 horas antes da entrada na Comunidade para apresentação do certificado de captura](anexo-vi/prazo-de-2-horas-antes-da-entrada-na-comunidade-para-apresen.md)
+
+[Prazo de 4 horas antes da entrada na Comunidade para apresentação do certificado de captura](anexo-vi/prazo-de-4-horas-antes-da-entrada-na-comunidade-para-apresen-2.md)
+
+[ANEXO VII](anexo-vii/anexo.md)
+
+[ANEXO VIII](anexo-viii/anexo.md)
+
+## ANEXO X-A
+
+[Formulário para a transmissão de informações relativas a navios de pesca avistados](anexo-x-a/formulario-para-a-transmissao-de-informacoes-relativas-a-nav.md)
+
+## ANEXO X-B
+
+### Instruções de preenchimento do formulário previsto no anexo X-A
+
+[PREENCHER TANTAS INFORMAÇÕES QUANTO POSSÍVEL](anexo-x-b/preencher-tantas-informacoes-quanto-possivel.md)
+
+## ANEXO XI
+
+[Formulário-tipo para o intercâmbio de informações a pedido, em conformidade com o artigo 45.º](anexo-xi/formulario-tipo-para-o-intercambio-de-informacoes-a-pedido-e.md)
+
+## ANEXO XII
+
+[Formulário-tipo para um pedido de notificação administrativa em conformidade com o artigo 48.º](anexo-xii/formulario-tipo-para-um-pedido-de-notificacao-administrativa.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d8563a9b-abcc-4b32-9856-4cfed444749c.0018.03/DOC_1#ntc1-L_2009280PT.01000501-E0001) [JO L 286 de 29.10.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_286_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5cd5a3d4-0c5e-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2019/473 do Parlamento Europeu e do Conselho, de 19 de março de 2019, sobre a Agência Europeia de Controlo das Pescas (JO L 83 de 25.3.2019, p. 18, ELI: [http://data.europa.eu/eli/reg/2019/473/oj](http://data.europa.eu/eli/reg/2019/473/oj)).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d8563a9b-abcc-4b32-9856-4cfed444749c.0018.03/DOC_1#ntc2-L_2009280PT.01000501-E0002) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/5cd5a3d4-0c5e-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 253 de 11.10.1993, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/d8563a9b-abcc-4b32-9856-4cfed444749c.0018.03/DOC_1#ntc3-L_2009280PT.01000501-E0003) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/5cd5a3d4-0c5e-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva (UE) 2016/680 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas autoridades competentes para efeitos de prevenção, investigação, deteção ou repressão de infrações penais ou execução de sanções penais, e à livre circulação desses dados, e que revoga a Decisão-Quadro 2008/977/JAI do Conselho (JO L 119 de 4.5.2016, p. 89, ELI: [http://data.europa.eu/eli/dir/2016/680/oj](http://data.europa.eu/eli/dir/2016/680/oj)).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/d8563a9b-abcc-4b32-9856-4cfed444749c.0018.03/DOC_1#ntc4-L_2009280PT.01000501-E0004) [JO L 333 de 20.12.2003, p. 17](http://publications.europa.eu/resource/oj/JOL_2003_333_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/5cd5a3d4-0c5e-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (CE) n.º 1035/2001 do Conselho, de 22 de maio de 2001, que estabelece um esquema de documentação das capturas de *Dissostichus* spp. (JO L 145 de 31.5.2001, p. 1, ELI: [http://data.europa.eu/eli/reg/2001/1035/oj](http://data.europa.eu/eli/reg/2001/1035/oj)).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/d8563a9b-abcc-4b32-9856-4cfed444749c.0018.03/DOC_1#ntc5-L_2009280PT.01000501-E0005) [JO L 226 de 25.6.2004, p. 83](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/d8563a9b-abcc-4b32-9856-4cfed444749c.0018.03/DOC_1#ntc6-L_2009280PT.01000501-E0006) [JO L 253 de 11.10.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_253_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/5cd5a3d4-0c5e-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) 2023/2833 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2023, que estabelece um programa de documentação das capturas de atum-rabilho (*Thunnus thynnus*) e que revoga o Regulamento (UE) n.º 640/2010 (JO L, 2023/2833, 20.12.2023, p. 1, ELI: [http://data.europa.eu/eli/reg/2023/2833/oj](http://data.europa.eu/eli/reg/2023/2833/oj)).

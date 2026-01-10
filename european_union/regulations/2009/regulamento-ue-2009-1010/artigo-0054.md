@@ -5,13 +5,3 @@ O presente regulamento entra em vigor no sétimo dia seguinte ao da sua publica�
 O presente regulamento é aplicável a partir de 1 de Janeiro de 2010.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 22 de Outubro de 2009.
-
-***Pela Comissão***
-
-**Joe BORG**
-
-***Membro da Comissão***
-
----
