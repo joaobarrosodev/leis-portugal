@@ -1,25 +1,29 @@
-###### Artigo 22.º — Preenchimento e transmissão electrónicos dos dados da declaração de transbordo
+###### Artigo 22.º — Transmissão eletrónica dos dados da declaração de transbordo
 
-1. Os capitães de navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da **◄** de comprimento de fora a fora igual ou superior a 12 metros registam por meios electrónicos as informações referidas no artigo 21.º e enviam-nas por via electrónica à autoridade competente do Estado-Membro de pavilhão no prazo de 24 horas a contar da conclusão da operação de transbordo.
+1. Os capitães dos navios de pesca da União apresentam, por meios eletrónicos, à autoridade competente do Estado-Membro de pavilhão, no prazo de 24 horas a contar da conclusão da operação de transbordo, as informações a que se refere o artigo 21.º.
 
-2. O n.º 1 é aplicável:
+2. Sempre que um navio de pesca da União transborde as suas capturas num Estado-Membro que não o Estado-Membro de pavilhão, as autoridades competentes deste enviam, por meios eletrónicos, logo que os recebam, os dados da declaração de transbordo às autoridades competentes do Estado-Membro no qual as capturas foram transbordadas e do Estado-Membro ao qual se destinam.
 
-a) A partir de 1 de Janeiro de 2012, aos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 12 metros e inferior a 15 metros;
+3.
 
-b) A partir de 1 de Julho de 2011, aos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 15 metros e inferior a 24 metros; e
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 119.º-A, completando o presente regulamento mediante:
 
-c) A partir de 1 de Janeiro de 2010, aos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 24 metros.
+a) O estabelecimento de regras a aplicar em caso de falha técnica ou de comunicação, ou de avaria dos sistemas eletrónicos de registo e comunicação de dados referentes ao transbordo;
 
-3. Os Estados-Membros podem isentar os capitães de navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora inferior a 15 metros que arvorem o seu pavilhão das disposições referidas no n.º 1 se:
+b) A adoção de medidas a tomar em caso de não-receção dos dados referentes ao transbordo;
 
-a) Operarem exclusivamente em águas territoriais do Estado-Membro de pavilhão; ou
+c) A adoção de regras relativas ao acesso aos dados referentes ao transbordo e de medidas a tomar em caso de impossibilidade de aceder aos dados.
 
-b) Nunca passarem mais de 24 horas no mar, contadas desde o momento da partida até ao regresso ao porto.
+4.
 
-4. As autoridades competentes de um Estado-Membro costeiro aceitam os relatórios electrónicos recebidos do Estado-Membro de pavilhão com os dados provenientes dos navios de pesca referidos nos n.^os^ 1 e 2.
+A Comissão pode, através de atos de execução, estabelecer regras pormenorizadas relativas:
 
-5. Sempre que um navio de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** transborde as suas capturas num Estado-Membro diferente do Estado-Membro de pavilhão, as autoridades competentes do Estado-Membro de pavilhão transmitem por via electrónica, logo que os recebam, os dados da declaração de transbordo às autoridades competentes do Estado-Membro no qual as capturas foram transbordadas e ao qual se destinam.
+a) Ao formato e ao procedimento para a apresentação da declaração de transbordo;
 
-6. A partir de 1 de Janeiro de 2010, os Estados-Membros podem obrigar ou autorizar os capitães de navios de pesca que arvorem o seu pavilhão a registar e a transmitir electronicamente os dados referidos no artigo 21.º
+b) Ao preenchimento e ao registo eletrónico dos dados da declaração de transbordo;
 
-7. As regras de execução do presente artigo são aprovadas nos termos do artigo 119.º
+c) Ao funcionamento do sistema eletrónico de registo e comunicação de dados dos dados do transbordo;
+
+d) Aos requisitos aplicáveis à transmissão de dados do transbordo de um navio de pesca da União às autoridades competentes do seu Estado-Membro de pavilhão e de mensagens de resposta dessas autoridades.
+
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 119.º, n.º 2.

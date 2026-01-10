@@ -1,46 +1,52 @@
 ###### Artigo 109.º — Princípios gerais relativos à análise dos dados
 
-1. Os Estados-Membros criam uma base de dados informatizada para efeitos de validação dos dados registados em conformidade com o presente regulamento e um sistema de validação o mais tardar até 31 de Dezembro de 2013.
+1. Os Estados-Membros criam uma base de dados eletrónica para efeitos de validação dos dados registados nos termos do presente regulamento. A validação dos dados registados inclui controlos cruzados, análise e verificação dos dados.
 
-2. Os Estados-Membros garantem que todos os dados registados em conformidade com o presente regulamento sejam exactos, completos e cumpram os prazos fixados para a apresentação dos mesmos, previstos no âmbito da Política Comum das Pescas. Em especial:
+2. Os Estados-Membros garantem que todos os dados registados nos termos do presente regulamento sejam exatos e completos e que os operadores, os capitães ou outras pessoas autorizadas de acordo com o presente regulamento os apresentem nos prazos fixados pelas regras da Política Comum das Pescas.
 
-a) Os Estados-Membros procedem a controlos cruzados, análises e verificações dos seguintes dados através de algoritmos e mecanismos informáticos automatizados:
+2-A.
 
-i) dados do sistema de monitorização dos navios;
+Para efeitos dos n.^os^ 1 e 2:
 
-ii) dados relativos às actividades de pesca, nomeadamente diários de bordo, declarações de desembarque, declarações de transbordo e notificações prévias;
+a) Os Estados-Membros validam os seguintes dados, incluindo os dados registados no contexto dos acordos de pesca a que se refere o artigo 3.º, n.º 1, por meio de algoritmos e mecanismos informáticos automatizados:
 
-iii) dados das declarações de tomada a cargo, de documentos de transporte e de notas de venda;
+i) dados de posição do navio,
 
-iv) dados das licenças de pesca e das autorizações de pesca;
+ii) dados relativos às atividades de pesca, nomeadamente dados sobre as entradas e saídas de zonas de pesca, os diários de pesca, as declarações de desembarque, as declarações de transbordo e as notificações prévias,
 
-v) dados dos relatórios de inspecção;
+iii) dados sobre o esforço de pesca,
 
-vi) dados sobre a potência do motor;
+iv) dados das declarações de tomada a cargo, de documentos de transporte e de notas de venda,
 
-b) Caso aplicável, os seguintes dados serão também submetidos a controlos cruzados, análise e verificação:
+v) dados das licenças de pesca e das autorizações de pesca,
 
-i) dados do sistema de detecção dos navios;
+vi) dados sobre o controlo da potência do motor;
 
-ii) dados sobre avistamentos;
+b) Os Estados-Membros validam os dados referidos na alínea a) utilizando, em particular, os seguintes elementos, se disponíveis:
 
-iii) dados relativos a acordos internacionais de pesca;
+i) dados do sistema de deteção dos navios,
 
-iv) dados sobre entradas e saídas de zonas de pesca, de zonas marítimas em que são aplicáveis regras específicas de acesso às águas e aos recursos, de áreas de regulamentação das organizações regionais de gestão das pescas e de organizações similares e de águas de um país terceiro;
+ii) dados sobre avistamentos,
 
-v) dados do sistema de identificação automática.
+iii) dados AIS,
+
+iv) dados dos relatórios de inspeção,
+
+v) dados dos relatórios do observador de controlo,
+
+vi) dados dos sistemas REM.
 
 3. O sistema de validação permite a identificação imediata de incoerências, erros e informação em falta nos dados.
 
 4. Os Estados-Membros garantem que a base de dados exiba claramente quaisquer incoerências nos dados detectadas pelo sistema de validação dos mesmos. A base de dados deve igualmente assinalar todos os dados que foram corrigidos e a razão dessa correcção.
 
-5. Se se identificar uma incoerência nos dados, o Estado-Membro em causa efectua as investigações necessárias e, havendo razões para considerar que foi cometida uma infracção, toma as medidas necessárias.
+5. Se se detetar uma incoerência nos dados, o Estado-Membro em causa efetua e documenta os inquéritos, análises e controlos cruzados necessários. Os resultados dos inquéritos e a documentação correspondente são transmitidos à Comissão, mediante pedido. Havendo razões para considerar que foi cometida uma infração, o Estado-Membro também efetua inquéritos e toma as medidas imediatas necessárias nos termos dos artigos 85.º e 91.º.
 
 6. Os Estados-Membros garantem que as datas de recepção, introdução e validação dos dados e as datas para o seguimento das incoerências detectadas estejam claramente visíveis na base de dados.
 
 7. Se os dados referidos no n.º 2 não forem transmitidos por via electrónica, os Estados-Membros garantem que sejam introduzidos manualmente e sem demora na base de dados.
 
-8. Os Estados-Membros estabelecem um plano nacional para a implementação do sistema de validação, que abrange os dados enumerados no n.º 2, alíneas a) e b), e o seguimento a dar às incoerências. O plano permite aos Estados-Membros definir prioridades para a validação e os controlos cruzados e para o seguimento a dar subsequentemente às incoerências, com base na gestão do risco. O plano é submetido à Comissão, para aprovação, até 31 de Dezembro de 2011. A Comissão aprova os planos antes de 1 de Julho de 2012, depois de ter dado aos Estados-Membros a possibilidade de introduzirem correcções. As alterações ao plano serão submetidas à Comissão anualmente para aprovação.
+8. Os Estados-Membros estabelecem e mantêm atualizado um plano nacional para a aplicação do sistema de validação, que deve abranger os dados enumerados no n.º 2-A, alíneas a) e b), e o seguimento a dar à deteção das incoerências. O plano deve definir as prioridades do Estado-Membro para a validação dos dados e o seguimento a dar subsequentemente às incoerências, seguindo uma abordagem baseada no risco. Os Estados-Membros apresentam esse plano nacional à Comissão no prazo de dois meses a contar da sua adoção ou atualização.
 
 9. Se, na sequência das suas próprias investigações e após ter apresentado documentação e ter consultado o Estado-Membro, a Comissão identificar incoerências nos dados introduzidos na base de dados do Estado-Membro, pode solicitar ao Estado-Membro que investigue os motivos dessas incoerências e corrija os dados quando necessário.
 

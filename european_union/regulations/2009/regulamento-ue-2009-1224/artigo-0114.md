@@ -1,5 +1,3 @@
-###### Artigo 114.º — Sítios internet oficiais
+###### Artigo 114.º — Sítios Web oficiais
 
-1. Para efeitos do presente regulamento, cada Estado-Membro cria, até 1 de Janeiro de 2012, o mais tardar, um sítio internet oficial acessível por internet que contenha as informações enumeradas nos artigos 115.º e 116.º. Os Estados-Membros comunicam à Comissão o endereço electrónico do seu sítio internet oficial. A Comissão pode decidir elaborar normas e procedimentos comuns para assegurar a transparência da comunicação entre Estados-Membros, bem como entre os Estados-Membros, a Agência Comunitária de Controlo das Pescas e a Comissão, incluindo a transmissão de instantâneos regulares que relacionem os registos das actividades de pesca com as possibilidades de pesca.
-
-2. O sítio internet oficial de cada Estado-Membro é constituído por uma parte acessível ao público e por uma parte securizada. Nesse sítio internet, cada Estado-Membro estabelece, mantém e actualiza os dados necessários para efeitos de controlo, em conformidade com o presente regulamento.
+Para efeitos do presente regulamento, os Estados-Membros criam e mantém atualizados sítios Web oficiais para os operadores e o público em geral, que contenham, no mínimo, as informações a que se refere o artigo 115.º.

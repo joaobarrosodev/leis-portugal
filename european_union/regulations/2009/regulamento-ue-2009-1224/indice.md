@@ -28,11 +28,15 @@
 
 [Artigo 6.º — Licença de pesca](artigo-0006.md)
 
-[Artigo 7.º — Autorização de pesca](artigo-0007.md)
+[Artigo 7.º — Autorização de pesca para os navios de captura da União](artigo-0007.md)
 
-[Artigo 8.º — Marcação das artes de pesca](artigo-0008.md)
+[Artigo 7.º-A — Autorização de pesca para os navios de pesca da União, com exceção dos navios de captura](artigo-0007-a.md)
 
-[Artigo 9.º — Sistema de monitorização dos navios](artigo-0009.md)
+[Artigo 8.º](artigo-0008.md)
+
+[Marcação e identificação dos navios de pesca da União e das respetivas artes](marcacao-e-identificacao-dos-navios-de-pesca-da-uniao-e-das.md)
+
+[Artigo 9.º — Sistemas de monitorização dos navios](artigo-0009.md)
 
 [Artigo 9.º-A — Centros de monitorização da pesca](artigo-0009-a.md)
 
@@ -56,29 +60,31 @@
 
 ### Disposições gerais
 
-[Artigo 14.º — Preenchimento e apresentação do diário de pesca](artigo-0014.md)
+[Artigo 14.º — Preenchimento do diário de pesca](artigo-0014.md)
 
-[Artigo 15.º — Preenchimento e transmissão electrónicos dos dados do diário de pesca](artigo-0015.md)
+[Artigo 15.º — Apresentação eletrónica do diário de pesca](artigo-0015.md)
 
 [Artigo 15.º-A — Diário de pesca eletrónico e outros sistemas para os navios de comprimento de fora a fora inferior a 12 metros](artigo-0015-a.md)
+
+[Artigo 15.º-B — Atos delegados e de execução relativos aos requisitos aplicáveis ao diário de pesca](artigo-0015-b.md)
 
 [Artigo 16.º — Navios de pesca não sujeitos às obrigações relativas aos diários de pesca](artigo-0016.md)
 
 [Artigo 17.º — Notificação prévia](artigo-0017.md)
 
-[Artigo 18.º — Notificação prévia do desembarque noutro Estado-Membro](artigo-0018.md)
-
 [Artigo 19.º — Autorização de acesso ao porto](artigo-0019.md)
+
+[Artigo 19.º-A — Notificação prévia do desembarque em portos de países terceiros](artigo-0019-a.md)
 
 [Artigo 20.º — Operações de transbordo](artigo-0020.md)
 
-[Artigo 21.º — Preenchimento e apresentação da declaração de transbordo](artigo-0021.md)
+[Artigo 21.º — Preenchimento da declaração de transbordo](artigo-0021.md)
 
-[Artigo 22.º — Preenchimento e transmissão electrónicos dos dados da declaração de transbordo](artigo-0022.md)
+[Artigo 22.º — Transmissão eletrónica dos dados da declaração de transbordo](artigo-0022.md)
 
-[Artigo 23.º — Preenchimento e apresentação da declaração de desembarque](artigo-0023.md)
+[Artigo 23.º — Preenchimento da declaração de desembarque](artigo-0023.md)
 
-[Artigo 24.º — Preenchimento e transmissão electrónicos dos dados da declaração de desembarque](artigo-0024.md)
+[Artigo 24.º — Transmissão eletrónica dos dados da declaração de desembarque](artigo-0024.md)
 
 [Artigo 25.º — Navios não sujeitos às obrigações relativas à declaração de desembarque](artigo-0025.md)
 
@@ -90,15 +96,11 @@
 
 [Artigo 27.º — Notificação da arte de pesca](artigo-0027.md)
 
-[Artigo 28.º — Declaração de esforço de pesca](artigo-0028.md)
-
 [Artigo 29.º — Isenções](artigo-0029.md)
 
 [Artigo 30.º — Esgotamento do esforço de pesca](artigo-0030.md)
 
-[Artigo 31.º — Navios de pesca excluídos da aplicação de regimes de gestão do esforço de pesca](artigo-0031.md)
-
-[Artigo 32.º — Regras de execução](artigo-0032.md)
+[Artigo 31.º — Navios de captura isentos da aplicação de regimes de gestão do esforço de pesca](artigo-0031.md)
 
 ## Secção 3
 
@@ -120,7 +122,7 @@
 
 ## CAPÍTULO II
 
-### Controlo da gestão da frota
+### Controlo da capacidade de pesca
 
 ## Secção 1
 
@@ -147,10 +149,6 @@
 [Artigo 43.º — Portos designados](artigo-0043.md)
 
 [Artigo 44.º — Estiva separada das capturas de espécies demersais sujeitas a planos plurianuais](artigo-0044.md)
-
-[Artigo 45.º — Utilização de quotas em tempo real](artigo-0045.md)
-
-[Artigo 46.º — Programas de controlo nacionais](artigo-0046.md)
 
 ## CAPÍTULO IV
 
@@ -192,13 +190,15 @@
 
 ## TÍTULO V
 
-### CONTROLO DA COMERCIALIZAÇÃO
+### CONTROLO DA CADEIA DE ABASTECIMENTO
 
 ## CAPÍTULO I
 
 ### Disposições gerais
 
 [Artigo 56.º — Princípios que regem o controlo da comercialização](artigo-0056.md)
+
+[Artigo 56.º-A — Composição dos lotes de determinados produtos da pesca e da aquicultura](artigo-0056-a.md)
 
 [Artigo 57.º — Normas comuns de comercialização](artigo-0057.md)
 
@@ -212,21 +212,17 @@
 
 [Artigo 60.º — Pesagem de produtos da pesca](artigo-0060.md)
 
-[Artigo 61.º — Pesagem de produtos da pesca após o transporte desde o local de desembarque](artigo-0061.md)
+[Artigo 60.º-A — Regras pormenorizadas relativas à pesagem](artigo-0060-a.md)
 
 [Artigo 62.º — Preenchimento e apresentação das notas de venda](artigo-0062.md)
-
-[Artigo 63.º — Preenchimento e transmissão electrónicos dos dados da nota de venda](artigo-0063.md)
 
 [Artigo 64.º — Conteúdo das notas de venda](artigo-0064.md)
 
 [Artigo 65.º — Isenções das obrigações relativas às notas de venda](artigo-0065.md)
 
-[Artigo 66.º — Declaração de tomada a cargo](artigo-0066.md)
+[Artigo 66.º — Preenchimento e apresentação da declaração de tomada a cargo](artigo-0066.md)
 
-[Artigo 67.º — Preenchimento e transmissão electrónicos dos dados da declaração de tomada a cargo](artigo-0067.md)
-
-[Artigo 68.º — Preenchimento e apresentação do documento de transporte](artigo-0068.md)
+[Artigo 68.º — Transporte de produtos da pesca e preenchimento e apresentação do documento de transporte](artigo-0068.md)
 
 ## TÍTULO VI
 
@@ -248,17 +244,17 @@
 
 ### Disposições gerais
 
-[Artigo 74.º — Condução das inspecções](artigo-0074.md)
+[Artigo 74.º — Condução das inspeções](artigo-0074.md)
 
-[Artigo 75.º — Obrigações do operador](artigo-0075.md)
+[Artigo 75.º — Deveres do operador e do capitão](artigo-0075.md)
 
-[Artigo 76.º — Relatório de inspecção](artigo-0076.md)
+[Artigo 76.º — Relatório de inspeção](artigo-0076.md)
 
-[Artigo 77.º — Admissibilidade dos relatórios de inspecção e de vigilância](artigo-0077.md)
+[Artigo 77.º — Admissibilidade dos relatórios de inspeção e de vigilância](artigo-0077.md)
 
-[Artigo 78.º — Base de dados electrónica](artigo-0078.md)
+[Artigo 78.º — Base de dados eletrónica](artigo-0078.md)
 
-[Artigo 79.º — Inspectores ►M5 da União◄](artigo-0079.md)
+[Artigo 79.º — Inspetores da União](artigo-0079.md)
 
 ## CAPÍTULO II
 
@@ -270,43 +266,49 @@
 
 ## CAPÍTULO III
 
-### Infracções detectadas durante as inspecções
+### Procedimentos em caso de infração
 
-[Artigo 82.º — Procedimento em caso de infracção](artigo-0082.md)
+[Artigo 82.º — Deveres dos agentes em caso de infração](artigo-0082.md)
 
 [Artigo 83.º — Infracções detectadas fora das águas do Estado-Membro de inspecção](artigo-0083.md)
-
-[Artigo 84.º — Reforço do seguimento a dar a determinadas infracções graves](artigo-0084.md)
-
-## CAPÍTULO IV
-
-### Procedimento em caso de infracções detectadas durante as inspecções
 
 [Artigo 85.º — Procedimento](artigo-0085.md)
 
 [Artigo 86.º — Transferência dos processos](artigo-0086.md)
 
-[Artigo 87.º — Infracção detectada por inspectores ►M5 da União◄](artigo-0087.md)
-
-[Artigo 88.º — Medidas correctivas na ausência de medidas processuais pelo Estado-Membro de desembarque ou transbordo](artigo-0088.md)
+[Artigo 88.º — Medidas corretivas na ausência de medidas processuais pelo Estado-Membro de desembarque ou transbordo](artigo-0088.md)
 
 ## TÍTULO VIII
 
 ### EXECUÇÃO
 
-[Artigo 89.º — Medidas destinadas a garantir o cumprimento](artigo-0089.md)
+[Artigo 89.º — Medidas e sanções destinadas a garantir o cumprimento](artigo-0089.md)
 
-[Artigo 90.º — Sanções por infracções graves](artigo-0090.md)
+[Artigo 89.º-A — Sanções](artigo-0089-a.md)
 
-[Artigo 91.º — Medidas de execução imediatas](artigo-0091.md)
+[Artigo 90.º — Infrações graves](artigo-0090.md)
 
-[Artigo 92.º — Sistema de pontos para infracções graves](artigo-0092.md)
+[Artigo 91.º — Medidas de execução imediatas em caso de infração grave](artigo-0091.md)
 
-[Artigo 93.º — Registo nacional de infracções](artigo-0093.md)
+[Artigo 91.º-A — Sanções por infrações graves](artigo-0091-a.md)
+
+[Artigo 91.º-B — Sanções acessórias](artigo-0091-b.md)
+
+[Artigo 92.º — Sistema de pontos para infrações graves](artigo-0092.md)
+
+[Artigo 92.º-A — Responsabilidade das pessoas coletivas](artigo-0092-a.md)
+
+[Artigo 92.º-B — Obrigação de notificar uma decisão definitiva](artigo-0092-b.md)
+
+[Artigo 93.º — Registo nacional de infrações](artigo-0093.md)
 
 ## TÍTULO IX
 
 ### PROGRAMAS DE CONTROLO
+
+[Artigo 93.º-A — Programas de controlo nacionais](artigo-0093-a.md)
+
+[Artigo 93.º-B — Relatório anual dos Estados-Membros sobre o controlo e as inspeções](artigo-0093-b.md)
 
 [Artigo 94.º — Programas de controlo comuns](artigo-0094.md)
 
@@ -346,13 +348,15 @@
 
 ## CAPÍTULO III
 
-### Dedução e transferência de quotas e de esforço de pesca
+### Deduções e ajustamentos de quotas e de esforço de pesca
 
 [Artigo 105.º — Dedução de quotas](artigo-0105.md)
 
 [Artigo 106.º — Dedução do esforço de pesca](artigo-0106.md)
 
 [Artigo 107.º — Dedução de quotas por incumprimento das regras da Política Comum das Pescas](artigo-0107.md)
+
+[Artigo 107.º-A — Ajustamento das possibilidades de pesca em caso de redução da parte da União ao abrigo de acordos internacionais.](artigo-0107-a.md)
 
 ## CAPÍTULO IV
 
@@ -370,15 +374,17 @@
 
 [Artigo 109.º — Princípios gerais relativos à análise dos dados](artigo-0109.md)
 
-[Artigo 110.º — Acesso aos dados](artigo-0110.md)
+[Artigo 110.º — Acesso, armazenamento e tratamento de dados](artigo-0110.md)
 
 [Artigo 111.º — Intercâmbio de dados](artigo-0111.md)
+
+[Artigo 111.º-A — Condições uniformes de aplicação das disposições sobre dados](artigo-0111-a.md)
 
 ## CAPÍTULO II
 
 ### Confidencialidade dos dados
 
-[Artigo 112.º — Protecção dos dados pessoais](artigo-0112.md)
+[Artigo 112.º — Proteção dos dados pessoais](artigo-0112.md)
 
 [Artigo 113.º — Confidencialidade do sigilo profissional e comercial](artigo-0113.md)
 
@@ -386,11 +392,9 @@
 
 ### Sítios internet oficiais
 
-[Artigo 114.º — Sítios internet oficiais](artigo-0114.md)
+[Artigo 114.º — Sítios Web oficiais](artigo-0114.md)
 
-[Artigo 115.º — Parte acessível ao público do sítio internet](artigo-0115.md)
-
-[Artigo 116.º — Parte securizada do sítio internet](artigo-0116.md)
+[Artigo 115.º — Conteúdo dos sítios Web oficiais](artigo-0115.md)
 
 ## TÍTULO XIII
 
@@ -401,6 +405,8 @@
 [Artigo 118.º — Obrigações de relato](artigo-0118.md)
 
 [Artigo 119.º — Procedimento de comité](artigo-0119.md)
+
+[Artigo 119.º-A — Exercício da delegação](artigo-0119-a.md)
 
 ## TÍTULO XIV
 
@@ -418,46 +424,78 @@
 
 [Artigo 124.º — Entrada em vigor](artigo-0124.md)
 
-## ANEXO I
-
-### MARCOS DE REFERÊNCIA ESPECÍFICOS DE INSPECÇÃO PARA OS PLANOS PLURIANUAIS
-
-[Objectivo](anexo-i/objectivo.md)
-
-[Estratégia](anexo-i/estrategia.md)
-
-[Prioridades](anexo-i/prioridades.md)
-
-[Marcos de referência-alvo](anexo-i/marcos-de-referencia-alvo.md)
-
 ## ANEXO II
 
 [TABELA DE CORRESPONDÊNCIA](anexo-ii/tabela-de-correspondencia.md)
 
+## ANEXO III
+
+[Pontos a atribuir aos titulares de uma licença de pesca da União ou aos capitães da União, por infrações graves](anexo-iii/pontos-a-atribuir-aos-titulares-de-uma-licenca-de-pesca-da-u.md)
+
+## ANEXO IV ([^31^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0033))
+
+[Critérios para qualificar uma atividade como infração grave, nos termos do artigo 90.º, n.º 3](anexo-iv-31/criterios-para-qualificar-uma-atividade-como-infracao-grave.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 128 de 21.5.2005, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à política comum das pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 22).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 199/2008 do Conselho, de 25 de fevereiro de 2008, relativo ao estabelecimento de um quadro comunitário para a recolha, gestão e utilização de dados no sector das pescas e para o apoio ao aconselhamento científico relacionado com a política comum das pescas (JO L 60 de 5.3.2008, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que estabelece a organização comum dos mercados dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho (JO L 354 de 28.12.2013, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de Dezembro de 2013, que estabelece a organização comum dos mercados dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho (JO L 354 de 28.12.2013, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) 2019/473 do Parlamento Europeu e do Conselho, de 19 de março de 2019, sobre a Agência Europeia de Controlo das Pescas (JO L 83 de 25.3.2019, p. 18).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 347 de 11.12.2006, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (UE) 2017/352 do Parlamento Europeu e do Conselho, de 15 de fevereiro de 2017, que estabelece o regime da prestação de serviços portuários e regras comuns relativas à transparência financeira dos portos (JO L 57 de 3.3.2017, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 150 de 30.4.2004, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Regulamento (UE) 2019/1241 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à conservação dos recursos haliêuticos e à proteção dos ecossistemas marinhos através de medidas técnicas, que altera os Regulamentos (CE) n.º 1967/2006, (CE) n.º 1224/2009 do Conselho e os Regulamentos (UE) n.º 1380/2013, (UE) 2016/1139, (UE) 2018/973, (UE) 2019/472 e (UE) 2019/1022 do Parlamento Europeu e do Conselho e que revoga os Regulamentos (CE) n.º 894/97, (CE) n.º 850/98, (CE) n.º 2549/2000, (CE) n.º 254/2002, (CE) n.º 812/2004 e (CE) n.º 2187/2005 do Conselho (JO L 198 de 25.7.2019, p. 105).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 340 de 23.12.2005, p. 3.
+> ([^6^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 128 de 21.5.2005, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO L 345 de 28.12.2005, p. 5.
+> ([^7^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (UE) 2017/2403 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, relativo à gestão sustentável das frotas de pesca externas, e que revoga o Regulamento (CE) n.º 1006/2008 do Conselho (JO L 347 de 28.12.2017, p. 81).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0010)) JO L 65 de 7.3.2006, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (CE) n.º 1005/2008 do Conselho, de 29 de setembro de 2008, que estabelece um regime da União para prevenir, impedir e eliminar a pesca ilegal, não declarada e não regulamentada, que altera os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1936/2001 e (CE) n.º 601/2004, e que revoga os Regulamentos (CE) n.º 1093/94 e (CE) n.º 1447/1999 (JO L 286 de 29.10.2008, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 122 de 11.5.2007, p. 7.
+> ([^9^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Regulamento (CE) 2017/1004 do Parlamento Europeu e do Conselho, de 17 de maio de 2017, relativo ao estabelecimento de um quadro da União para a recolha, gestão e utilização de dados no setor das pescas e para o apoio ao aconselhamento científico relacionado com a política comum das pescas, e que revoga o Regulamento (CE) n.º 199/2008 do Conselho (JO L 157 de 20.6.2017, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0012)) JO L 157 de 19.6.2007, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0013)) JO L 248 de 22.9.2007, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0014)) JO L 344 de 20.12.2008, p. 6.
+> ([^12^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Diretiva 2006/112/CE do Conselho, de 28 de novembro de 2006, relativa ao sistema comum do imposto sobre o valor acrescentado (JO L 347 de 11.12.2006, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#src.E0015)) JO L 348 de 24.12.2008, p. 20.
+> ([^13^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0013)) Regulamento (UE) 2023/2053 do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, que estabelece um plano de gestão plurianual do atum-rabilho no Atlântico Este e no Mediterrâneo, que altera os Regulamentos (CE) n.º 1936/2001, (UE) 2017/2107 e (UE) 2019/833 e que revoga o Regulamento (UE) 2016/1627 (JO L 238 de 27.9.2023, p. 1).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0014)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0015)) Regulamento (UE) 2016/1139 do Parlamento Europeu e do Conselho, de 6 de julho de 2016, que estabelece um plano plurianual para as unidades populacionais de bacalhau, arenque e espadilha do mar Báltico e para as pescarias que exploram essas unidades populacionais, que altera o Regulamento (CE) n.º 2187/2005 do Conselho e que revoga o Regulamento (CE) n.º 1098/2007 do Conselho (JO L 191 de 15.7.2016, p. 1).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0017)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0018)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0019)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0020)) Diretiva (UE) 2016/680 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas autoridades competentes para efeitos de prevenção, investigação, deteção ou repressão de infrações penais ou execução de sanções penais, e à livre circulação desses dados, e que revoga a Decisão-Quadro 2008/977/JAI do Conselho (JO L 119 de 4.5.2016, p. 89).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0021)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+
+> ([^21^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0022)) JO L 123 de 12.5.2016, p. 1.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0024)) JO L 150 de 30.4.2004, p. 1.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0025)) JO L 340 de 23.12.2005, p. 3.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0026)) JO L 345 de 28.12.2005, p. 5.
+
+> ([^25^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0027)) JO L 65 de 7.3.2006, p. 1.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0028)) JO L 122 de 11.5.2007, p. 7.
+
+> ([^27^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0029)) JO L 157 de 19.6.2007, p. 1.
+
+> ([^28^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0030)) JO L 248 de 22.9.2007, p. 1.
+
+> ([^29^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0031)) JO L 344 de 20.12.2008, p. 6.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0032)) JO L 348 de 24.12.2008, p. 20.
+
+> ([^31^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#src.E0033)) No cálculo do valor dos produtos da pesca ou de aquicultura obtidos como resultado da prática de uma infração referida no presente anexo, os Estados-Membros têm em conta os preços nacionais em primeira venda, os preços verificados nos principais mercados internacionais pertinentes para a espécie e zona de pesca em causa ou os preços da plataforma do Observatório do Mercado Europeu de Produtos da Pesca e da Aquicultura (EUMOFA) à data da prática da infração.

@@ -1,27 +1,33 @@
-###### Artigo 24.º — Preenchimento e transmissão electrónicos dos dados da declaração de desembarque
+###### Artigo 24.º — Transmissão eletrónica dos dados da declaração de desembarque
 
-1. Os capitães de navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 12 metros, ou os seus representantes, registam por meios electrónicos as informações referidas no artigo 23.º e enviam-nas por via electrónica à autoridade competente do Estado-Membro de pavilhão no prazo de 24 horas após a conclusão da operação de desembarque.
+1. O capitão de um navio de pesca da União, ou um representante do capitão, apresenta, por meios eletrónicos, à autoridade competente do Estado-Membro de pavilhão, no prazo de 24 horas a contar da conclusão da operação de desembarque, as informações a que se refere o artigo 23.º, n.º 2.
 
-2. O n.º 1 é aplicável:
+2. Em derrogação do n.º 1 do presente artigo, no caso dos produtos da pesca pesados nos termos do artigo 60.º, n.º 3, alíneas c) e d), o capitão ou um representante do capitão apresenta, por via eletrónica, as informações referidas no artigo 23.º à autoridade competente do Estado-Membro de pavilhão no prazo de 24 horas após a conclusão da pesagem.
 
-a) A partir de 1 de Janeiro de 2012, aos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 12 metros e inferior a 15 metros;
+3. Sempre que um navio de pesca da União desembarque as capturas num Estado-Membro diferente do Estado-Membro de pavilhão, as autoridades competentes do Estado-Membro de pavilhão transmitem, por meios eletrónicos, logo que os recebam, os dados da declaração de desembarque às autoridades competentes do Estado-Membro em cujo território as capturas foram desembarcadas.
 
-b) A partir de 1 de Julho de 2011, aos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 15 metros e inferior a 24 metros; e
+4.
 
-c) A partir de 1 de Janeiro de 2010, aos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 24 metros.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 119.º-A, completando o presente regulamento mediante:
 
-3. Os Estados-Membros podem isentar os capitães de navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora inferior a 15 metros que arvorem o seu pavilhão das disposições referidas no n.º 1 se:
+a) O estabelecimento de regras pormenorizadas para as derrogações relativas à apresentação da declaração de desembarque;
 
-a) Operarem exclusivamente em águas territoriais do Estado-Membro de pavilhão; ou
+b) O estabelecimento de regras a aplicar em caso de falha técnica ou de comunicação, ou de avaria dos sistemas eletrónicos de registo e comunicação de dados da declaração de desembarque;
 
-b) Nunca passarem mais de 24 horas no mar, contadas desde o momento da partida até ao regresso ao porto.
+c) A adoção de medidas a tomar em caso de não-receção dos dados da declaração de desembarque;
 
-4. Sempre que um navio de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** desembarque as suas capturas num Estado-Membro diferente do Estado-Membro de pavilhão, as autoridades competentes do Estado-Membro de pavilhão transmitem por via electrónica, logo que os recebam, os dados da declaração de desembarque às autoridades competentes do Estado-Membro de desembarque das capturas.
+d) A adoção de regras relativas ao acesso aos dados da declaração de desembarque e de medidas a tomar em caso de impossibilidade de aceder aos dados.
 
-5. Os capitães de navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**, ou os seus representantes, que registam por via electrónica as informações referidas no artigo 23.º e que desembarcam as suas capturas num Estado-Membro diferente do Estado-Membro de pavilhão ficam isentos da obrigação de apresentar uma declaração de desembarque ao Estado-Membro costeiro.
+5.
 
-6. A partir de 1 de Janeiro de 2010, os Estados-Membros podem obrigar ou autorizar os capitães de navios de pesca que arvorem o seu pavilhão a registar e a transmitir electronicamente os dados referidos no artigo 23.º
+A Comissão pode, através de atos de execução, estabelecer regras pormenorizadas relativas:
 
-7. As autoridades competentes de um Estado-Membro costeiro aceitam os relatórios electrónicos recebidos do Estado-Membro de pavilhão com os dados provenientes dos navios de pesca referidos nos n.^os^ 1 e 2.
+a) Ao formato e ao procedimento para a apresentação da declaração de desembarque;
 
-8. Os procedimentos e formulários relativos à declaração de desembarque são estabelecidos nos termos do artigo 119.º
+b) Ao preenchimento e registo digital dos dados da declaração de desembarque;
+
+c) Ao funcionamento dos sistemas eletrónicos de registo e comunicação dos dados da declaração de desembarque;
+
+d) Aos requisitos aplicáveis à transmissão de dados da declaração de desembarque de um navio de pesca da União às autoridades competentes do Estado de pavilhão e de mensagens de resposta dessas autoridades.
+
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 119.º, n.º 2.

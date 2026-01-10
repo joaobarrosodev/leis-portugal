@@ -1,12 +1,14 @@
 ###### Artigo 113.º — Confidencialidade do sigilo profissional e comercial
 
-1. Os Estados-Membros e a Comissão tomam todas as medidas necessárias para assegurar que os dados recolhidos e recebidos no âmbito do presente regulamento sejam tratados em conformidade com as regras aplicáveis em matéria de sigilo profissional e comercial dos dados.
+1. Os Estados-Membros e a Comissão tomam todas as medidas necessárias para assegurar que os dados abrangidos pelo sigilo profissional e comercial recolhidos, recebidos e transmitidos no âmbito do presente regulamento sejam tratados em conformidade com as regras aplicáveis em matéria de sigilo profissional e comercial dos dados.
 
-2. Os dados intercambiados entre os Estados-Membros e a Comissão não podem ser transmitidos a pessoas que não as que nos Estados-Membros ou nas instituições da [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) União**◄** exerçam funções que impliquem o acesso aos mesmos, salvo se os Estados-Membros que transmitiram os dados derem o seu consentimento expresso.
+2. Os dados referidos no n.º 1, trocados entre os Estados-Membros e a Comissão, só podem ser transmitidos a pessoas que não sejam as dos Estados-Membros, da Comissão ou do organismo por ela designado, cujas funções exijam o acesso a esses dados, com o consentimento do Estado-Membro ou da Comissão ou do organismo por ela designado que forneceu esses dados. Em caso de recusa, o Estado-Membro, a Comissão ou o organismo por ela designado apresentam os motivos da recusa de transmissão dos dados. A ausência de resposta a um pedido de consentimento no prazo de um mês é considerada consentimento.
 
-3. Os dados referidos no n.º 1 não podem ser utilizados para fins que não os previstos no presente regulamento, excepto se as autoridades que forneceram os dados tiverem dado o seu expresso consentimento à utilização dos dados para outros efeitos e desde que as disposições em vigor no Estado-Membro da autoridade que recebe os dados não proíbam tal utilização.
+3. Os dados referidos no n.º 1 não podem ser utilizados para fins que não os previstos no presente regulamento, exceto com o consentimento do Estado-Membro, da Comissão ou do organismo por ela designado que forneceu esses dados e desde que as disposições em vigor no Estado-Membro da autoridade que recebe os dados não proíbam tal utilização. Em caso de recusa, o Estado-Membro, a Comissão ou o organismo por ela designado apresentam os motivos da recusa.
 
-4. Os dados comunicados no âmbito do presente regulamento às pessoas que trabalham para as autoridades competentes, tribunais, outras autoridades públicas e a Comissão ou o organismo por ela designado, cuja divulgação prejudique:
+4.
+
+Os dados comunicados no âmbito do presente regulamento às pessoas que trabalham para as autoridades competentes, tribunais, outras autoridades públicas e a Comissão ou o organismo por ela designado, cuja divulgação prejudique:
 
 a) A protecção da privacidade e integridade do indivíduo, em conformidade com a legislação [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** respeitante à protecção dos dados pessoais;
 

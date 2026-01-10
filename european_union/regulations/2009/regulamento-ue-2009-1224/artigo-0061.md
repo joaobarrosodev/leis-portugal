@@ -1,5 +1,0 @@
-###### Artigo 61.º — Pesagem de produtos da pesca após o transporte desde o local de desembarque
-
-1. Em derrogação do artigo 60.º, n.º 2, os Estados-Membros podem permitir que os produtos da pesca sejam pesados depois de transportados desde o local de desembarque, desde que sejam transportados para um destino situado no território do Estado-Membro em causa, e desde que esse Estado-Membro tenha adoptado um plano de controlo aprovado pela Comissão e baseado na metodologia baseada no risco por ela adoptada nos termos do artigo 119.º
-
-2. Em derrogação do n.º 1, as autoridades competentes do Estado-Membro em que os produtos da pesca são desembarcados podem permitir que estes produtos sejam transportados antes da pesagem para junto de compradores registados, lotas registadas ou outros organismos ou pessoas responsáveis pela primeira comercialização dos produtos da pesca noutro Estado-Membro, desde que os Estados-Membros em causa tenham estabelecido um programa de controlo comum, nos termos do artigo 94.º, aprovado pela Comissão e baseado na metodologia baseada no risco por ela adoptada nos termos do artigo 119.º

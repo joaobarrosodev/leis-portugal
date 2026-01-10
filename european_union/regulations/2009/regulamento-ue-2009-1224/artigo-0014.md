@@ -1,24 +1,30 @@
-###### Artigo 14.º — Preenchimento e apresentação do diário de pesca
+###### Artigo 14.º — Preenchimento do diário de pesca
 
-1. Sem prejuízo das disposições específicas contidas nos planos plurianuais, os capitães dos navios de pesca da União com comprimento de fora a fora igual ou superior a 10 metros mantêm um diário de pesca das suas operações, em que indicam, para cada saída de pesca, todas as quantidades de cada espécie capturadas e mantidas a bordo acima de 50 kg de equivalente peso vivo. O limiar de 50 kg aplica-se logo que as capturas de uma espécie excedam 50 kg.
+1. Os capitães dos navios de captura da União mantêm um diário de pesca eletrónico para efeitos do registo das atividades de pesca.
 
 2.
 
-O diário de pesca referido no n.º 1 deve conter, nomeadamente, as seguintes informações:
+O diário de pesca a que se refere o n.º 1 contém, pelo menos, as seguintes informações:
 
-a) Número de identificação externa e nome do navio de pesca;
+a) O número único de identificação da viagem de pesca;
 
-b) Código alfa-3 da FAO de cada espécie e zona geográfica pertinente em que as capturas foram efectuadas;
+b) O número no ficheiro da frota comum (CFR) ou, caso esse número não esteja disponível, outro número de identificação do navio e o nome do navio de captura;
 
-c) Data das capturas;
+c) O código alfa-3 da FAO de cada espécie e a zona geográfica pertinente em que as capturas foram efetuadas;
 
-d) Datas de partida e chegada ao porto e a duração da viagem de pesca;
+d) A data e, no caso dos navios de comprimento de fora a fora igual ou superior a 12 metros, a hora das capturas;
 
-e) Tipo de arte de pesca, malhagem e dimensões;
+e) A data e hora de partida e de chegada ao porto;
 
-f) Quantidades estimadas de cada espécie expressas em quilogramas de peso vivo ou, se apropriado, em número de indivíduos, incluindo, em rubrica separada, as quantidades ou indivíduos de tamanho inferior ao tamanho mínimo de referência de conservação aplicável;
+f) O tipo de arte de pesca, as suas especificações técnicas e dimensões;
 
-g) Número de operações de pesca.
+g) As quantidades estimadas, expressas em quilogramas de peso vivo ou, se for caso disso, em número de indivíduos, de cada espécie mantidas a bordo, incluindo, em rubrica separada, as quantidades ou indivíduos de tamanho inferior ao tamanho mínimo de referência de conservação aplicável. Relativamente aos navios de captura da União de comprimento de fora a fora igual ou superior a 12 metros, esta informação é fornecida por operação de pesca;
+
+h) As quantidades estimadas de cada espécie devolvida expressas em quilogramas de peso vivo ou, se for caso disso, em número de indivíduos;
+
+i) Quando aplicável, o(s) fator(es) de conversão aplicado(s);
+
+j) Os dados exigidos em aplicação dos acordos de pesca a que se refere o artigo 3.º, n.º 1.
 
 3. Comparativamente às quantidades desembarcadas ou ao resultado de uma inspeção, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas no diário de pesca, expressas em quilogramas, é de 10 % para cada espécie.
 
@@ -40,42 +46,60 @@ i) para as espécies que representem um valor igual ou superior a 2 % em quilogr
 
 ii) para as espécies que representem um valor igual ou inferior a 2 % em quilogramas de peso vivo de todas as espécies desembarcadas, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas no diário de pesca, expressas em quilogramas, é de 200 kg ou 20 % para cada espécie inscrita no diário de pesca, consoante o que for maior.
 
-5.
+5. Para os navios de captura da União que efetuem as pescarias referidas no n.º 4, a Comissão pode, a pedido de um ou mais Estados-Membros, solicitar à AECP que elabore orientações técnicas harmonizadas sobre boas práticas para a estimativa das capturas a bordo.
 
-Nas pescarias sujeitas a um regime [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de gestão do esforço de pesca, os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** registam e contabilizam nos seus diários de pesca o tempo passado numa zona indicando:
+6. A Comissão, através de atos de execução, estabelece até 10 de julho de 2024 regras relativas às condições relativas, nomeadamente, ao desembarque e à pesagem das capturas das pescarias referidas no n.º 4 do presente artigo, a fim de assegurar a exatidão da declaração das capturas. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 119.º, n.º 2.
 
-a) Em relação às artes de arrasto:
+A Comissão, através de atos de execução, aprova os portos que cumprem as condições estabelecidas nos termos do presente artigo e com base em apresentações dos Estados-Membros. A lista inicial dos portos é adotada no prazo de 10 de julho de 2024. A Comissão pode alterar a lista e revogar a sua aprovação de um porto constante da lista caso as condições deixem de estar preenchidas.
 
-i) a entrada e saída do porto situado na zona;
+7.
 
-ii) cada entrada e saída de qualquer zona marítima em que são aplicáveis regras específicas de acesso às águas e aos recursos;
+No caso de perda no mar de uma arte de pesca, o diário de pesca indica igualmente as seguintes informações:
 
-iii) as capturas mantidas a bordo por espécie, expressas em quilogramas de peso vivo, no momento da saída da zona ou antes da entrada num porto situado na zona;
+a) O tipo e dimensões aproximadas de arte perdida;
+
+b) A data e a hora aproximada em que a arte foi perdida;
+
+c) A posição no momento da perda da arte;
+
+d) As medidas tomadas para recuperar a arte perdida.
+
+8. No caso das capturas de espécies sensíveis referidas no artigo 10.º, n.^os^ 1 e 2, e no artigo 11.º, n.º 1, do Regulamento (UE) 2019/1241, as informações referidas no n.º 2, alínea h), do presente artigo incluem igualmente as quantidades, expressas em quilogramas de peso vivo ou, se for caso disso, o número de indivíduos, das capturas feridas, mortas ou libertadas vivas.
+
+9.
+
+Nas pescarias sujeitas a um regime de gestão do esforço de pesca da União, os capitães dos navios de captura da União registam e contabilizam nos seus diários de pesca o tempo passado numa zona indicando:
+
+a) Em relação às artes rebocadas:
+
+i) a entrada e a saída do porto situado nessa zona,
+
+ii) cada entrada e cada saída de zonas marítimas em que são aplicáveis regras específicas de acesso às águas e aos recursos,
+
+iii) as capturas mantidas a bordo por espécie, expressas em quilogramas de peso vivo, no momento da saída dessa zona ou antes da entrada num porto situado nessa zona;
 
 b) Em relação às artes fixas:
 
-i) a entrada e saída do porto situado na zona;
+i) a entrada e a saída do porto situado nessa zona,
 
-ii) cada entrada e saída de qualquer zona marítima em que são aplicáveis regras específicas de acesso às águas e aos recursos;
+ii) cada entrada e cada saída de zonas marítimas em que são aplicáveis regras específicas de acesso às águas e aos recursos,
 
-iii) a data e hora da calagem ou da nova calagem das artes fixas nas zonas em questão;
+iii) a data e hora da calagem ou da nova calagem das artes fixas nas zonas em questão,
 
-iv) a data e hora da conclusão das operações de pesca com utilização de artes fixas;
+iv) a data e hora da conclusão das operações de pesca com utilização de artes fixas,
 
-v) as capturas mantidas a bordo por espécie, expressas em quilogramas de peso vivo, no momento da saída da zona ou antes da entrada num porto situado na zona.
+v) as capturas mantidas a bordo por espécie, expressas em quilogramas de peso vivo, no momento da saída dessa zona ou antes da entrada num porto situado nessa zona.
 
-6.
+10. Para converter o peso do pescado armazenado ou transformado em peso de peixe vivo, para efeitos do diário de pesca, os capitães dos navios de captura da União aplicam um fator de conversão fixado nos termos do n.º 12.
 
-Os capitães de navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** apresentam as informações dos diários de pesca o mais rapidamente possível, e o mais tardar 48 horas após o desembarque:
+11. O capitão do navio é responsável pela exatidão dos dados registados no diário de pesca.
 
-a) Ao respectivo Estado-Membro de pavilhão; e
+12.
 
-b) Se o desembarque tiver lugar num porto de outro Estado-Membro, às autoridades competentes do Estado-Membro de porto em causa.
+A Comissão pode, através de atos de execução, estabelecer fatores de conversão e regras pormenorizadas relativas:
 
-7. Para converter o peso do peixe armazenado ou transformado em peso de peixe vivo, os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** aplicam o factor de conversão estabelecido nos termos do artigo 119.º
+a) À aplicação da margem de tolerância definida nos n.ºs 3 e 4;
 
-8. Os capitães dos navios de pesca dos países terceiros que operam em águas [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** registam as informações referidas no presente artigo da mesma forma que os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**.
+b) À utilização de fatores de conversão.
 
-9. O capitão do navio é responsável pela exactidão dos dados registados no diário de pesca.
-
-10. As regras de execução do presente artigo são aprovadas nos termos do artigo 119.º
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 119.º, n.º 2.

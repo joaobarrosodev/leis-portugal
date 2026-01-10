@@ -1,23 +1,29 @@
-###### Artigo 23.º — Preenchimento e apresentação da declaração de desembarque
+###### Artigo 23.º — Preenchimento da declaração de desembarque
 
-1. Sem prejuízo das disposições específicas contidas nos planos plurianuais, os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 10 metros, ou os seus representantes, preenchem uma declaração de desembarque, indicando especificamente todas as quantidades de cada espécie desembarcadas.
+1. O capitão de um navio de pesca da União, ou um representante do capitão, preenche uma declaração de desembarque eletrónica.
 
-2. A declaração de desembarque referida no n.º 1 deve conter, pelo menos, as seguintes informações:
+2.
 
-a) Número de identificação externa e nome do navio de pesca;
+A declaração de desembarque a que se refere o n.º 1 contém, pelo menos, as seguintes informações:
 
-b) Código alfa-3 da FAO de cada espécie e zona geográfica pertinente em que as capturas foram efectuadas;
+a) O número único de identificação da viagem de pesca;
 
-c) As quantidades de cada espécie expressas em quilogramas de peso do produto, repartidas por tipo de apresentação do produto ou, se apropriado, o número de indivíduos, incluindo, em rubrica separada, as quantidades ou o número de indivíduos de tamanho inferior ao tamanho mínimo de referência de conservação aplicável;
+b) O número CFR ou, caso esse número não esteja disponível, outro número de identificação do navio e o nome do navio de pesca;
 
-d) Porto de desembarque.
+c) O código alfa-3 da FAO de cada espécie desembarcada e zona geográfica em que as capturas foram efetuadas;
 
-3. Os capitães de navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**, ou os seus representantes, apresentam a declaração de desembarque o mais rapidamente possível, e o mais tardar 48 horas após a conclusão do desembarque:
+d) As quantidades de cada espécie desembarcada, expressas em quilogramas do produto, pesado nos termos do artigo 60.º, e de peso vivo, repartidas por tipo de apresentação do produto e fase de transformação ou, se for caso disso, o número de indivíduos, incluindo, em rubrica separada, as quantidades ou indivíduos de tamanho inferior ao tamanho mínimo de referência de conservação aplicável;
 
-a) Ao respectivo Estado-Membro de pavilhão; e
+e) O porto de desembarque ou local de desembarque;
 
-b) Se o desembarque tiver lugar num porto de outro Estado-Membro, às autoridades competentes do Estado-Membro de porto em causa.
+f) A data e hora de conclusão do desembarque ou, no caso de o desembarque demorar mais de 24 horas, a data e a hora do início e da conclusão do desembarque;
 
-4. O capitão do navio é responsável pela exactidão dos dados registados na declaração de desembarque.
+g) A data e hora de conclusão da pesagem ou, no caso de a pesagem demorar mais de 24 horas, a data e a hora do início e da conclusão da pesagem;
 
-5. As regras de execução do presente artigo são aprovadas nos termos do artigo 119.º
+h) O nome ou número de identificação do operador a que se refere o artigo 60.º, n.º 5;
+
+i) Os fatores de conversão utilizados.
+
+3. O capitão do navio é responsável pela exatidão dos dados registados na declaração de desembarque.
+
+4. A fim de converter o peso do peixe armazenado ou transformado em peso de peixe vivo, para efeitos de preenchimento da declaração de desembarque, o capitão de um navio de pesca, ou um representante do capitão, aplica um fator de conversão fixado nos termos do artigo 14.º, n.º 12.

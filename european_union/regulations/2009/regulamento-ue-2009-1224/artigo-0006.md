@@ -1,11 +1,9 @@
 ###### Artigo 6.º — Licença de pesca
 
-1. Os navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** só podem ser utilizados para a exploração comercial de recursos aquáticos vivos se tiverem uma licença de pesca válida.
+1. Um navio de captura da União só pode ser utilizado para a exploração comercial de recursos biológicos marinhos se tiver uma licença de pesca válida.
 
-2. O Estado-Membro de pavilhão assegura a exactidão das informações constantes da licença de pesca e a sua conformidade com as informações contidas no ficheiro da frota de pesca comunitária a que se refere o artigo 15.º do Regulamento (CE) n.º 2371/2002.
+2. O Estado-Membro de pavilhão assegura que a licença de pesca cumpre os requisitos mínimos de informação no que respeita à identificação, às características técnicas e ao armamento de um navio de captura, bem como a exatidão das informações constantes da licença de pesca e a sua conformidade com as informações contidas no ficheiro da frota de pesca da União referido no artigo 24.º, n.º 3, do Regulamento (UE) n.º 1380/2013.
 
-3. O Estado-Membro de pavilhão suspende temporariamente a licença de pesca de um navio que seja objecto de imobilização temporária decidida por esse Estado-Membro ou cuja autorização de pesca tenha sido suspensa em conformidade com o artigo 45.º, n.º 4 do Regulamento (CE) n.º 1005/2008.
+3. O Estado-Membro de pavilhão retira definitivamente a licença de pesca de um navio de captura que seja objeto de uma medida de ajustamento da capacidade de pesca referida no artigo 22.º do Regulamento (UE) n.º 1380/2013.
 
-4. O Estado-Membro de pavilhão retira definitivamente a licença de pesca de um navio que seja objecto de uma medida de ajustamento da capacidade referida no artigo 11.º, n.º 3 do Regulamento (CE) n.º 2371/2002 ou cuja autorização de pesca tenha sido anulada em conformidade com o artigo 45.º, n.º 4 do Regulamento (CE) n.º 1005/2008.
-
-5. O Estado-Membro de pavilhão emite, gere e retira a licença de pesca de acordo com as regras de execução aprovadas nos termos do artigo 119.º
+4. A Comissão pode, através de atos de execução, estabelecer regras pormenorizadas sobre a validade das licenças de pesca emitidas pelos Estados-Membros de pavilhão, bem como sobre os requisitos mínimos de informação no que respeita à identificação, às características técnicas e ao armamento de um navio de captura nelas contidos. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 119.º, n.º 2.

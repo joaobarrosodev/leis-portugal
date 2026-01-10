@@ -8,4 +8,6 @@
 
 4. Os Estados-Membros transmitem à Comissão um relatório explicitando as regras que utilizaram para elaborar os seus relatórios sobre os dados de base.
 
-5. As regras de execução relativas ao conteúdo e formato dos relatórios a apresentar pelos Estados-Membros em aplicação do presente artigo são aprovadas nos termos do artigo 119.º
+5. A Comissão pode, através de atos de execução, estabelecer regras sobre o conteúdo e o formato dos relatórios dos Estados-Membros.
+
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 119.º, n.º 2.

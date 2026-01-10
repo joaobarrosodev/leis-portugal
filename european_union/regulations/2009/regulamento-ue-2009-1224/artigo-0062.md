@@ -1,13 +1,23 @@
 ###### Artigo 62.º — Preenchimento e apresentação das notas de venda
 
-1. Os compradores registados, as lotas registadas ou outros organismos ou pessoas autorizadas pelos Estados-Membros com um volume financeiro anual de primeiras vendas de produtos da pesca inferior a200 000 EUR responsáveis pela primeira comercialização dos produtos da pesca desembarcados num Estado-Membro apresentam, se possível por via electrónica, no prazo de 48 horas após a primeira venda, uma nota de venda às autoridades competentes do Estado-Membro em cujo território é efectuada a primeira venda. A exactidão da nota de venda é da responsabilidade dos compradores, lotas, organismos ou pessoas em causa.
+1. Os compradores registados, as lotas registadas, ou as organizações de produtores autorizadas pelos Estados-Membros registam, por meios eletrónicos, as informações a que se refere o artigo 64.º, n.º 1, e apresentam, por meios eletrónicos, uma nota de venda com essas informações no prazo de 48 horas após a primeira venda às autoridades competentes do Estado-Membro em cujo território é efetuada a primeira venda. A exatidão da nota de venda é da responsabilidade desses compradores, lotas ou organizações de produtores.
 
-2. Os Estados-Membros podem obrigar ou autorizar os compradores registados, as lotas registadas ou outros organismos ou pessoas autorizadas pelos Estados-Membros com um volume financeiro anual de primeiras vendas de produtos da pesca inferior a200 000 EUR a registar e transmitir por via electrónica as informações referidas no artigo 64.º, n.º 1.
+2. Sempre que o Estado-Membro em cujo território é efetuada a primeira venda não for o Estado-Membro de pavilhão do navio de captura em causa, esse Estado-Membro assegura a apresentação, por meios eletrónicos, às autoridades competentes do Estado-Membro de pavilhão de uma cópia da nota de venda logo após a sua receção.
 
-3. O Estado-Membro em cujo território é efectuada a primeira venda, se não for o Estado-Membro de pavilhão do navio de pesca que desembarcou o pescado, assegura que seja apresentada às autoridades competentes do Estado-Membro de pavilhão, se possível por via electrónica, uma cópia da nota de venda aquando da recepção das informações pertinentes.
+3. Sempre que a primeira venda dos produtos da pesca não seja efetuada no Estado-Membro em que tenham sido desembarcados, o Estado-Membro em cujo território é efetuada a primeira venda assegura o envio de uma cópia da nota de venda logo após a sua receção, por meios eletrónicos, às autoridades competentes dos Estados-Membros em que os produtos em causa foram desembarcados.
 
-4. Sempre que a primeira comercialização dos produtos da pesca não seja efectuada no Estado-Membro em que tenham sido desembarcados, o Estado-Membro responsável pelo controlo da primeira comercialização assegura o envio de uma cópia da nota de venda, se possível por via electrónica, às autoridades competentes responsáveis pelo controlo do desembarque dos produtos em causa e às autoridades competentes do Estado-Membro de pavilhão do navio, aquando da recepção da nota de venda.
+4. Sempre que a primeira venda seja efetuada fora da União, o capitão do navio de captura da União ou um representante do capitão envia, por meios eletrónicos, uma cópia da nota de venda ou qualquer outro documento equivalente que contenha o mesmo nível de informação, à autoridade competente do Estado-Membro de pavilhão no prazo de 48 horas após a primeira venda.
 
-5. Caso o desembarque tenha lugar fora da [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) União**◄** e a primeira venda seja efectuada num país terceiro, o capitão do navio de pesca ou o seu representante envia, se possível por via electrónica, uma cópia da nota de venda ou qualquer outro documento equivalente que contenha o mesmo nível de informação, à autoridade competente do Estado-Membro de pavilhão no prazo de 48 horas após a primeira venda.
+5. Sempre que a nota de venda não corresponda à fatura ou a um documento que a substitua, a que se referem os artigos 218.º e 219.º da Diretiva 2006/112/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0012)), o Estado-Membro em causa adota as disposições necessárias para que as informações relativas às quantidades e ao preço, líquido de imposto, das entregas de bens ao comprador sejam idênticas às constantes da fatura.
 
-6. Sempre que a nota de venda não corresponda à factura ou a um documento que a substitua, como referido no artigo 218.º e 219.º da Directiva 2006/112/CE do Conselho, de 28 de Novembro de 2006, relativa ao sistema comum do imposto sobre o valor acrescentado ([^4^](http://publications.europa.eu/resource/cellar/fe5ea87e-ac67-11ef-acb1-01aa75ed71a1.0020.02/DOC_1#E0004)), o Estado-Membro em causa adopta as disposições necessárias para que as informações relativas ao preço, líquido de imposto, das entregas de bens ao comprador sejam idênticas às constantes da factura. Os Estados-Membros adoptam as disposições necessárias para que as informações relativas ao preço, líquido de imposto, das entregas de bens ao comprador sejam idênticas às constantes da factura.
+6.
+
+A Comissão pode, através de atos de execução, estabelecer regras pormenorizadas relativas:
+
+a) Ao registo de compradores;
+
+b) Ao formato das notas de venda;
+
+c) Ao registo e à apresentação, por meios eletrónicos, das notas de venda.
+
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 119.º, n.º 2.

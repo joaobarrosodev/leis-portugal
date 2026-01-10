@@ -1,33 +1,31 @@
-###### Artigo 21.º — Preenchimento e apresentação da declaração de transbordo
+###### Artigo 21.º — Preenchimento da declaração de transbordo
 
-1. Sem prejuízo das disposições específicas contidas nos planos plurianuais, os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de comprimento de fora a fora igual ou superior a 10 metros envolvidos numa operação de transbordo preenchem uma declaração de transbordo, indicando especificamente todas as quantidades de cada espécie transbordadas ou recebidas superiores a 50 kg de equivalente peso vivo.
+1. Os capitães dos navios de pesca da União que participem numa operação de transbordo preenchem uma declaração de transbordo eletrónica.
 
 2.
 
-A declaração de transbordo referida no n.º 1 deve conter, pelo menos, as seguintes informações:
+A declaração de transbordo a que se refere o n.º 1 contém, pelo menos, as seguintes informações:
 
-a) Número de identificação externa e nome dos navios de pesca transbordador e receptor;
+a) O(s) número(s) único(s) de identificação da viagem de pesca e, no caso de outros navios que não os navios de captura, o(s) número(s) único(s) de identificação da viagem de pesca relacionado(s) com as capturas;
 
-b) Código alfa-3 da FAO de cada espécie e zona geográfica pertinente em que as capturas foram efectuadas;
+b) O número CFR ou, caso esse número não esteja disponível, outro(s) número(s) de identificação e os nomes dos navios de pesca dador e recetor;
 
-c) As quantidades de cada espécie expressas em quilogramas de peso do produto, repartidas por tipo de apresentação do produto ou, se apropriado, o número de indivíduos, incluindo, em rubrica separada, as quantidades ou o número de indivíduos de tamanho inferior ao tamanho mínimo de referência de conservação aplicável;
+c) O código alfa-3 da FAO de cada espécie transbordada e a(s) zona(s) geográfica(s) pertinente(s) em que as capturas foram efetuadas;
 
-d) Porto de destino do navio receptor;
+d) As quantidades estimadas de cada espécie transbordada, expressas em quilogramas de peso do produto e de peso vivo, repartidas por tipo de apresentação do produto e fase de transformação ou, se for caso disso, em número de indivíduos, incluindo, em rubrica separada, as quantidades ou os indivíduos de tamanho inferior ao tamanho mínimo de referência de conservação aplicável;
 
-e) Porto de transbordo designado.
+e) O porto ou local de desembarque de destino do navio de pesca recetor, e a data e a hora previstas de chegada;
+
+f) A data e a hora do transbordo;
+
+g) A zona geográfica ou o porto de transbordo designado;
+
+h) O(s) fator(es) de conversão utilizado(s).
 
 3. Comparativamente às quantidades desembarcadas ou ao resultado de uma inspeção, a margem de tolerância autorizada nas estimativas das quantidades de peixe mantidas a bordo inscritas na declaração de transbordo, expressas em quilogramas, é a estabelecida no artigo 14.º, n.^os^ 3 e 4.
 
-4.
+4. Os capitães dos navios de pesca dador e recetor são responsáveis pela exatidão dos dados registados nas respetivas declarações de transbordo.
 
-Os capitães dos navios transbordador e receptor apresentam a declaração de transbordo o mais rapidamente possível e o mais tardar 48 horas após o transbordo:
+5. Para converter o peso do pescado armazenado ou transformado em peso de peixe vivo, para efeitos da declaração de transbordo, os capitães dos navios de pesca da União aplicam um fator de conversão fixado nos termos do artigo 14.º, n.º 12.
 
-a) Ao(s) respectivo(s) Estado(s)-Membro(s) de pavilhão; e
-
-b) Se o transbordo tiver lugar num porto de outro Estado-Membro, às autoridades competentes do Estado-Membro de porto em causa.
-
-5. Os capitães dos navios transbordador e receptor são responsáveis pela exactidão dos dados registados nas respectivas declarações de transbordo.
-
-6. A Comissão pode, nos termos do artigo 119.º, isentar certas categorias de navios de pesca da obrigação prevista no n.º 1, por um período limitado e renovável, ou prever outro período de notificação, tendo nomeadamente em conta o tipo de produtos da pesca, a distância entre os pesqueiros, os locais de transbordo e os portos onde esses navios estão registados.
-
-7. Os procedimentos e formulários relativos à declaração de transbordo são estabelecidos nos termos do artigo 119.º
+6. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 119.º-A, que completem o presente regulamento mediante a isenção de certas categorias de navios de pesca da União da obrigação estabelecida no n.º 1 do presente artigo, tendo em conta as quantidades e/ou o tipo de produtos da pesca, a distância entre os pesqueiros, os locais de transbordo e os portos onde os navios em causa estão registados.

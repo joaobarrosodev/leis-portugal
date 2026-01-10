@@ -1,9 +1,43 @@
-###### Artigo 110.º — Acesso aos dados
+###### Artigo 110.º — Acesso, armazenamento e tratamento de dados
 
-1. Os Estados-Membros asseguram o acesso remoto da Comissão ou do organismo por ela designado a todos os dados referidos no artigo 115.º em qualquer momento e sem aviso prévio. Além disso, à Comissão é dada a possibilidade de carregar manual ou automaticamente os dados referentes a qualquer período e a qualquer número de navios de pesca.
+1.
 
-2. Os Estados-Membros autorizam o acesso aos agentes da Comissão com base em certificados electrónicos emitidos pela Comissão ou pelo organismo por ela designado.
+Os Estados-Membros asseguram e concedem acesso remoto, em qualquer momento e sem aviso prévio, pela Comissão ou pelo organismo por esta designados, aos seguintes dados, num formato não agregado:
 
-O acesso é disponibilizado na parte securizada dos sítios internet dos Estados-Membros a que se refere o artigo 115.º
+a) Dados relativos à atividade de pesca, incluindo dados relativos à atividade de pesca no contexto dos acordos de pesca a que se refere o artigo 3.º, n.º 1:
 
-3. Sem prejuízo do disposto nos n.^os^ 1 e 2, os Estados-Membros podem, até 30 de Junho de 2012, realizar projectos-piloto com a Comissão ou o organismo por ela designado a fim de proporcionar acesso remoto em tempo real aos dados dos Estados-Membros sobre possibilidades de pesca registados e validados em conformidade com o presente regulamento. Quando os resultados do projecto-piloto satisfizerem tanto a Comissão como o Estado-Membro em causa, e desde que o acesso remoto esteja a funcionar como acordado, o Estado-Membro em causa deixará de estar obrigado a comunicar as possibilidades de pesca nos termos descritos no artigo 33.º, n.^os^ 2 e 8. O formato e os procedimentos de acesso aos dados devem ser estudados e testados. Os Estados-Membros que tencionem desenvolver projectos-piloto informam do facto a Comissão antes de 1 de Janeiro de 2012. Após 1 de Janeiro de 2013, o Conselho pode decidir da forma e frequência da transmissão dos dados pelos Estados-Membros à Comissão.
+i) dados de posição do navio,
+
+ii) dados relativos às atividades de pesca, nomeadamente dados sobre as entradas e saídas de zonas de pesca, os diários de pesca, as declarações de desembarque, as declarações de transbordo e as notificações prévias,
+
+iii) dados sobre o esforço de pesca,
+
+iv) dados das declarações de tomada a cargo, de documentos de transporte e de notas de venda;
+
+b) Outros dados de controlo:
+
+i) dados sobre avistamentos,
+
+ii) dados das licenças de pesca e das autorizações de pesca,
+
+iii) dados dos relatórios de inspeção,
+
+iv) dados sobre o controlo da potência do motor,
+
+v) dados dos relatórios do observador de controlo,
+
+vi) programas de controlo nacionais,
+
+vii) lista dos agentes nacionais;
+
+c) Base de dados eletrónica para verificar a exaustividade e a qualidade dos dados recolhidos, a que se refere o artigo 109.º.
+
+2. A Comissão ou o organismo por esta designado pode tratar os dados a que se refere o n.º 1, a fim de dar cumprimento às suas obrigações decorrentes das regras da Política Comum das Pescas, nomeadamente para realizar inspeções, verificações, auditorias e inquéritos, ou das regras constantes de acordos celebrados com países terceiros ou organizações internacionais. Além disso, a Comissão pode utilizar os dados referidos no n.º 1 para o desenvolvimento, a produção e a divulgação de estatísticas europeias, em especial pelo Eurostat, nos termos do Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/1e46807f-0dbe-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0017)) e de acordo com a sua missão.
+
+3. Para efeitos de realização de investigação científica ou de emissão de pareceres científicos, os dados enumerados no n.º 1, alínea a), subalíneas i) a iv), e os dados relativos às capturas, devoluções e desembarques enumerados no n.º 1, alínea b), subalíneas iii) e v), podem, se necessário, ser fornecidos a organismos científicos independentes reconhecidos a nível nacional, internacional ou da União. Antes de transferirem esses dados, os Estados-Membros ponderam se a investigação científica pode ser realizada com base em dados pseudonimizados ou anonimizados.
+
+Em qualquer parecer ou publicação com base nesses dados, estes devem ser anonimizados.
+
+4. Os Estados-Membros estabelecem, aplicam e alojam as bases de dados sobre a pesca que contêm os dados a que se refere o n.º 1.
+
+5. Mediante pedido fundamentado da Comissão, os Estados-Membros transmitem os dados sobre as infrações à Comissão ou ao organismo por ela designado. Esses dados incluem, nomeadamente, a data da infração, a data da decisão definitiva e as sanções e medidas aplicadas, incluindo os pontos atribuídos.
