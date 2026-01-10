@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-12-28 | Regulamento (UE) 2017/2403 do Parlamento Europeu e do Conselho de 12 de dezembro de 2017 |
+| 2026-01-10 | REGULAMENTO (UE) 2019/498 e mais 1 ato |

@@ -2,11 +2,13 @@
 
 1. Para efeitos do presente regulamento, são aplicáveis as definições estabelecidas no artigo 4.º do Regulamento de Base e no artigo 2.º, pontos 1 a 4, 15, 16 e 22, do Regulamento INN, salvo disposição em contrário do presente regulamento.
 
-2. Para efeitos do presente regulamento, são igualmente aplicáveis as seguintes definições:
+2.
+
+Para efeitos do presente regulamento, são igualmente aplicáveis as seguintes definições:
 
 a) "Navio de apoio", um navio, com exceção das embarcações transportadas a bordo, não equipado com artes de pesca operacionais concebidas para capturar ou para atrair peixe que facilita, assiste ou prepara operações de pesca;
 
-b) "Autorização de pesca", relativamente a um navio de pesca da União, uma autorização: — na aceção do artigo 4.º, ponto 10, do Regulamento Controlo, — emitida por um país terceiro que confere a um navio de pesca da União o direito de realizar operações de pesca específicas em águas sob a soberania ou a jurisdição desse país terceiro durante um período especificado, numa determinada zona ou para uma determinada pescaria, sob determinadas condições, e, relativamente a um navio de pesca de um país terceiro, uma autorização que lhe confere o direito de realizar, nas águas da União, operações de pesca específicas durante um período especificado, numa determinada zona ou para uma determinada pescaria, sob determinadas condições;
+b) "Autorização de pesca", relativamente a um navio de pesca da União, uma autorização:
 
 — na aceção do artigo 4.º, ponto 10, do Regulamento Controlo,
 
