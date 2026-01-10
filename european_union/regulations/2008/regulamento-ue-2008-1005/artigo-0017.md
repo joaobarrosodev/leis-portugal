@@ -1,12 +1,10 @@
-###### Artigo 17.º
-
-Verificações
+###### Artigo 17.º — Verificações
 
 1. As autoridades competentes dos Estados-Membros podem realizar todas as verificações que considerem necessárias para assegurar a correcta aplicação do disposto no presente regulamento.
 
 2. As verificações podem, designadamente, consistir no exame dos produtos, na verificação dos dados da declaração e da existência e autenticidade dos documentos, no exame das contas dos operadores e outros registos, na inspecção dos meios de transporte, incluindo contentores, e dos locais de armazenagem dos produtos e na realização de inquéritos oficiais e outros actos similares, em complemento da inspecção portuária dos navios de pesca, realizada ao abrigo do capítulo II.
 
-3. As verificações devem centrar-se no risco identificado com base nos critérios desenvolvidos a nível nacional ou comunitário no âmbito da gestão do risco. Os Estados-Membros comunicam à Comissão os seus critérios nacionais no prazo de 30 dias úteis após 29 de Outubro de 2008 e actualizam essa informação. Os critérios comunitários são determinados nos termos do procedimento referido no n.º 2 do artigo 54.º.
+3. As verificações incidem nos riscos identificados com base em critérios de gestão dos riscos definidos a nível da União. Além disso, os Estados-Membros podem desenvolver critérios nacionais adicionais para o mesmo efeito. Os Estados-Membros notificam a Comissão dos seus critérios nacionais e de quaisquer atualizações dos mesmos. A Comissão, através de atos de execução, determina os critérios da União. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 54.º, n.º 2.
 
 4.
 

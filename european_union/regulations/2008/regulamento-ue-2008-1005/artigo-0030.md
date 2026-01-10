@@ -1,8 +1,6 @@
-###### Artigo 30.º
+###### Artigo 30.º — Listas dos navios INN adoptadas pelas organizações regionais de gestão das pescas
 
-Listas dos navios INN adoptadas pelas organizações regionais de gestão das pescas
-
-1. Para além dos navios de pesca a que se refere o artigo 27.º, os navios de pesca constantes das listas dos navios INN adoptadas pelas organizações regionais de gestão das pescas são incluídos na lista comunitária dos navios INN nos termos do n.º 2 do artigo 54.º. A retirada desses navios da lista comunitária dos navios INN rege-se pelas decisões adoptadas a seu respeito pela organização regional de gestão das pescas competente.
+1. Para além dos navios de pesca a que se refere o artigo 27.º, os navios de pesca constantes das listas dos navios INN adoptadas pelas organizações regionais de gestão das pescas são incluídos na lista [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) da União**◄** dos navios INN nos termos do n.º 2 do artigo 54.º. A retirada desses navios da lista [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) da União**◄** dos navios INN rege-se pelas decisões adoptadas a seu respeito pela organização regional de gestão das pescas competente.
 
 2. Logo que sejam transmitidas pelas organizações regionais de gestão das pescas, a Comissão notifica os Estados-Membros das listas anuais dos navios de pesca em relação aos quais existe uma presunção e confirmação de participação em pesca INN.
 

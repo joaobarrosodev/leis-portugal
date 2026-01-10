@@ -1,6 +1,4 @@
-###### Artigo 20.º
-
-Notificações do Estado de pavilhão e cooperação com países terceiros
+###### Artigo 20.º — Notificações do Estado de pavilhão e cooperação com países terceiros
 
 1.
 
@@ -20,7 +18,7 @@ Se necessário, a Comissão coopera administrativamente com países terceiros em
 
 Essa cooperação visa:
 
-a) Assegurar que os produtos da pesca importados para a Comunidade provenham de capturas efectuadas em conformidade com as leis, regulamentações ou medidas de conservação e de gestão aplicáveis;
+a) Assegurar que os produtos da pesca importados para a [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) União**◄** provenham de capturas efectuadas em conformidade com as leis, regulamentações ou medidas de conservação e de gestão aplicáveis;
 
 b) Facilitar o cumprimento pelos Estados de pavilhão das formalidades ligadas ao acesso dos navios de pesca aos portos, à importação de produtos da pesca e às exigências de verificação dos certificados de captura previstas no capítulo II e no presente capítulo;
 

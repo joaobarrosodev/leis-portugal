@@ -1,6 +1,4 @@
-###### Artigo 25.º
-
-Suspeita de pesca INN
+###### Artigo 25.º — Suspeita de pesca INN
 
 1.
 
@@ -24,6 +22,6 @@ vi) relatórios nos termos do Regulamento (CEE) n.º 2847/93 sobre os navios de 
 
 vii) quaisquer outras informações pertinentes obtidas, nomeadamente, nos portos e nos pesqueiros.
 
-2. A qualquer momento, os Estados-Membros podem transmitir à Comissão quaisquer informações suplementares que possam ser pertinentes para o estabelecimento da lista comunitária dos navios INN. A Comissão, ou um organismo por ela designado, transmite as informações, acompanhadas de todos os elementos de prova fornecidos, aos Estados-Membros e aos Estados de pavilhão em causa.
+2. A qualquer momento, os Estados-Membros podem transmitir à Comissão quaisquer informações suplementares que possam ser pertinentes para o estabelecimento da lista [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) da União**◄** dos navios INN. A Comissão, ou um organismo por ela designado, transmite as informações, acompanhadas de todos os elementos de prova fornecidos, aos Estados-Membros e aos Estados de pavilhão em causa.
 
 3. A Comissão, ou um organismo por ela designado, manterá um dossiê relativamente a cada navio de pesca sobre o qual recaiam suspeitas de ter participado em pesca INN, que será actualizado à medida que forem obtidas novas informações.

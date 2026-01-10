@@ -1,10 +1,8 @@
-###### Artigo 18.º
-
-Recusa de importação
+###### Artigo 18.º — Recusa de importação
 
 1.
 
-As autoridades competentes dos Estados-Membros recusam, se for caso disso, a importação de produtos da pesca para a Comunidade, sem terem de solicitar quaisquer provas suplementares ou transmitir um pedido de assistência ao Estado de pavilhão, sempre que tenham conhecimento de que:
+As autoridades competentes dos Estados-Membros recusam, se for caso disso, a importação de produtos da pesca para a [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) União**◄**, sem terem de solicitar quaisquer provas suplementares ou transmitir um pedido de assistência ao Estado de pavilhão, sempre que tenham conhecimento de que:
 
 a) O importador não apresentou um certificado de captura para os produtos em causa ou não cumpriu as suas obrigações nos termos do n.º 1 ou do n.º 2 do artigo 16.º;
 
@@ -16,13 +14,13 @@ d) O certificado de captura não contém todas as informações exigidas;
 
 e) O operador não consegue provar que os produtos da pesca observam as condições enunciadas nos n.^os^ 1 ou 2 do artigo 14.º;
 
-f) Um navio de pesca, mencionado no certificado de captura como sendo o navio de origem das capturas, consta da lista comunitária de navios INN ou das listas de navios INN a que se refere o artigo 30.º;
+f) Um navio de pesca, mencionado no certificado de captura como sendo o navio de origem das capturas, consta da lista [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) da União**◄** de navios INN ou das listas de navios INN a que se refere o artigo 30.º;
 
 g) O certificado de captura foi validado pelas autoridades de um Estado de pavilhão identificado como Estado não cooperante, nos termos do artigo 31.º.
 
 2.
 
-As autoridades competentes dos Estados-Membros recusam, se for caso disso, a importação de quaisquer produtos da pesca para a Comunidade, após um pedido de assistência nos termos do n.º 6 do artigo 17.º, sempre que:
+As autoridades competentes dos Estados-Membros recusam, se for caso disso, a importação de quaisquer produtos da pesca para a [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) União**◄**, após um pedido de assistência nos termos do n.º 6 do artigo 17.º, sempre que:
 
 a) Tenham recebido uma resposta segundo a qual o exportador não estava habilitado a solicitar a validação do certificado de captura; ou
 

@@ -1,6 +1,4 @@
-###### Artigo 31.º
-
-Identificação dos países terceiros não cooperantes
+###### Artigo 31.º — Identificação dos países terceiros não cooperantes
 
 1. A Comissão, nos termos do n.º 2 do artigo 54.º, identifica os países terceiros que considera não cooperantes no âmbito da luta contra a pesca INN.
 
@@ -20,7 +18,7 @@ b) Ao acesso, ao seu mercado, de produtos da pesca provenientes de pesca INN.
 
 Para efeitos do disposto no n.º 3, a Comissão toma em consideração:
 
-a) A eficácia com que o país terceiro em causa coopera com a Comunidade, respondendo aos pedidos formulados pela Comissão no sentido de investigar as actividades de pesca INN e actividades associadas, fornecer informações complementares ou assegurar o acompanhamento dessas actividades;
+a) A eficácia com que o país terceiro em causa coopera com a [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) União**◄**, respondendo aos pedidos formulados pela Comissão no sentido de investigar as actividades de pesca INN e actividades associadas, fornecer informações complementares ou assegurar o acompanhamento dessas actividades;
 
 b) A eficácia das medidas de execução adoptadas pelo país terceiro em causa relativamente aos operadores responsáveis pelo exercício de pesca INN e, nomeadamente, a aplicação de sanções suficientemente severas para privar os infractores dos benefícios decorrentes da pesca INN;
 

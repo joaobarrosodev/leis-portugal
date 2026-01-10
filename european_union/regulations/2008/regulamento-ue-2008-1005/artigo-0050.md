@@ -1,6 +1,4 @@
-###### Artigo 50.º
-
-Investigações sobre os navios de pesca avistados
+###### Artigo 50.º — Investigações sobre os navios de pesca avistados
 
 1. Logo que possível, os Estados-Membros encetam uma investigação sobre as actividades dos navios de pesca que arvoram o seu pavilhão avistados em conformidade com o artigo 49.º.
 
@@ -10,4 +8,4 @@ Investigações sobre os navios de pesca avistados
 
 4. A Comissão ou o organismo por ela designado comunica a todos os Estados-Membros as informações recebidas em conformidade com os n.^os^ 2 e 3.
 
-5. O presente artigo é aplicável sem prejuízo do disposto no capítulo V do Regulamento (CE) n.º 2371/2002 e das disposições adoptadas pelas organizações regionais de gestão das pescas em que a Comunidade é Parte Contratante.
+5. O presente artigo é aplicável sem prejuízo do disposto no capítulo V do Regulamento (CE) n.º 2371/2002 e das disposições adoptadas pelas organizações regionais de gestão das pescas em que a [**►M5**](http://publications.europa.eu/resource/celex/32023R2842) União**◄** é Parte Contratante.

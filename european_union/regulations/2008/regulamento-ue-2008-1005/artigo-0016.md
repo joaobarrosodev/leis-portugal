@@ -1,14 +1,12 @@
-###### Artigo 16.º
+###### Artigo 16.º — Apresentação e controlo dos certificados de captura
 
-Apresentação e controlo dos certificados de captura
-
-1. O certificado de captura validado é apresentado pelo importador às autoridades competentes do Estado-Membro para o qual o produto deve ser importado pelo menos três dias úteis antes da hora prevista de chegada ao local de entrada no território da Comunidade. O prazo de três dias úteis pode ser adaptado de acordo com o tipo de produto da pesca, a distância ao local de entrada no território da Comunidade ou o meio de transporte utilizado. As referidas autoridades controlam, com base na gestão dos riscos, o certificado de captura à luz das informações dadas na notificação recebida do Estado de pavilhão de acordo com os artigos 20.º e 22.º.
+1. O importador de produtos da pesca para a União apresenta às autoridades competentes do Estado-Membro para o qual os produtos da pesca devem ser importados o certificado de captura, conforme estabelecido no artigo 12.º, n.º 4, juntamente com as informações relativas ao transporte, conforme especificado no apêndice do anexo II, a declaração da unidade de transformação, conforme estabelecido no artigo 14.º, n.º 2, e outras informações, conforme disposto nos artigos 12.º, 14.º e 17.º, por via eletrónica através do sistema CATCH. O certificado de captura, juntamente com todos os documentos pertinentes que o acompanham, é apresentado pelo menos três dias úteis antes da hora prevista de chegada ao local de entrada no território da União. O prazo de três dias úteis pode ser adaptado de acordo com o tipo de produto da pesca, a distância ao local de entrada no território da União ou o meio de transporte utilizado. As autoridades competentes controlam, com base na gestão do risco, todos os documentos apresentados, em especial o certificado de captura, à luz das informações constantes da notificação recebida do Estado de pavilhão de acordo com os artigos 20.º e 22.º.
 
 2. Em derrogação do n.º 1, os importadores a quem tenha sido concedido o estatuto de [**►C1**](http://publications.europa.eu/resource/celex/32008R1005R%2802%29) operador económico aprovado**◄** podem avisar as autoridades competentes do Estado-Membro sobre a chegada dos produtos no prazo a que se refere o n.º 1 e facultar-lhes o certificado de captura validado e documentos afins como referido no artigo 14.º para efeitos do controlo previsto no n.º 1 do presente artigo ou das verificações previstas no artigo 17.º.
 
 3.
 
-Os critérios para as autoridades competentes de um Estado-Membro concederem o estatuto de [**►C1**](http://publications.europa.eu/resource/celex/32008R1005R%2802%29) «operador económico aprovado»**◄** a um importador incluem:
+Os critérios para as autoridades competentes de um Estado-Membro concederem o estatuto de [**►C1**](http://publications.europa.eu/resource/celex/32008R1005R%2802%29) «operador económico aprovado» **◄** a um importador incluem:
 
 a) O estabelecimento do importador no território desse Estado-Membro;
 
