@@ -1,5 +1,0 @@
-###### Artigo 130.º — Seguimento a dar à suspensão e à retirada definitiva da licença de pesca
-
-1. Caso uma licença de pesca seja suspensa ou definitivamente retirada em conformidade com o artigo 129.º do presente regulamento, a autoridade competente do Estado-Membro de pavilhão informa imediatamente o titular da licença de pesca dessa suspensão ou retirada definitiva.
-
-2. Após recepção da informação referida no n.º 1, o titular da licença de pesca garante a interrupção imediata das actividades de pesca desenvolvidas pelo navio de pesca em causa. O titular garante que o navio se dirige de imediato para o seu porto de armamento ou para um porto indicado pelas autoridades competentes do Estado-Membro de pavilhão. Durante a viagem, as artes de pesca devem estar amarradas e arrumadas em conformidade com o artigo 47.º do Regulamento Controlo. O titular da licença de pesca garante que as capturas existentes a bordo do navio de pesca sejam tratadas de acordo com as instruções das autoridades competentes do Estado-Membro de pavilhão.

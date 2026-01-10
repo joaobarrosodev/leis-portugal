@@ -1,7 +1,0 @@
-###### Artigo 139.º — Regras gerais para a dedução de possibilidades de pesca devido ao excesso de utilização
-
-1. A dimensão do excesso de utilização das possibilidades de pesca relativamente às quotas disponíveis e ao esforço de pesca fixados para um período determinado, nos termos dos artigos 105.º, n.º 1, e 106.º, n.º 1, do Regulamento Controlo, é determinada com base nos valores disponíveis no décimo quinto dia do segundo mês seguinte ao termo do período regulamentado.
-
-2. A dimensão do excesso de utilização das possibilidades de pesca é determinada em relação às possibilidades de pesca disponíveis para o Estado-Membro em causa no final de cada período determinado, tendo em conta as trocas de possibilidades de pesca em conformidade com o artigo 20.º, n.º 5, do Regulamento (CE) n.º 2371/2002, as transferências de quota em conformidade com o artigo 4.º, n.º 2, do Regulamento (CE) n.º 847/96 do Conselho [([^35])](http://publications.europa.eu/resource/cellar/03a384b9-83f3-438b-b34b-4a6ca52797f9.0016.03/DOC_1#ntr35-L_2011112PT.01000101-E0035), a reatribuição das possibilidades de pesca disponíveis em conformidade com o artigo 37.º do Regulamento Controlo e a dedução das possibilidades de pesca em conformidade com os artigos 105.º, 106.º e 107.º do Regulamento Controlo.
-
-3. A troca de possibilidades de pesca em conformidade com o artigo 20.º, n.º 5, do Regulamento (CE) n.º 2371/2002 em relação a um determinado período não é permitida depois do último dia do primeiro mês seguinte ao termo desse período.

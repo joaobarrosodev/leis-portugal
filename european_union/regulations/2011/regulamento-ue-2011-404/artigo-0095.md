@@ -1,7 +1,0 @@
-###### Artigo 95.º — Funções dos observadores de controlo
-
-1. Os observadores de controlo verificam os documentos pertinentes e registam as actividades de pesca do navio de pesca da UE em que estão embarcados, em conformidade com a lista apresentada no anexo XXV.
-
-2. Se for caso disso, os observadores de controlo a bordo de um navio de pesca da UE prestam informações aos agentes que vão proceder a uma inspecção do navio de pesca, quando estes chegarem a bordo. Se as instalações a bordo do navio de pesca da UE o permitirem, e se for caso disso, a reunião é efectuada à porta fechada.
-
-3. Os observadores de controlo elaboram o relatório referido no artigo 73.º, n.º 5, do Regulamento Controlo, utilizando o formado definido no anexo XXVI. Enviam esse relatório sem demora e, em qualquer caso, no prazo de 30 dias a contar da conclusão de uma missão, às suas autoridades e às autoridades competentes do Estado-Membro de pavilhão. As suas autoridades competentes disponibilizam o relatório, mediante pedido, ao Estado-Membro costeiro, à Comissão ou ao organismo por ela designado. As cópias dos relatórios disponibilizadas a outros Estados-Membros não podem incluir os locais onde as capturas foram realizadas em termos das posições de início e fim de cada operação de pesca, mas podem incluir os totais diários de captura, em quilogramas de equivalente peso vivo, por espécie e por divisão CIEM ou outra zona, consoante o caso.

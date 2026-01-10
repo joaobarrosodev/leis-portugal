@@ -1,9 +1,0 @@
-###### Artigo 123.º — Relatórios
-
-1. Os inspectores da União Europeia apresentam um resumo diário sobre as suas actividades de inspecção, incluindo o nome e o número de identificação de cada navio de pesca ou embarcação inspeccionados e o tipo de inspecção realizada, às autoridades competentes do Estado-Membro em cujas águas a inspecção foi realizada ou, se a inspecção foi realizada fora das águas da União Europeia, ao Estado-Membro de pavilhão do navio de pesca inspeccionado, e à Agência Comunitária de Controlo das Pescas.
-
-2. Se os inspectores da União Europeia detectarem uma infracção no decurso de uma inspecção, devem apresentar sem demora um relatório de inspecção sucinto às autoridades competentes do Estado-Membro costeiro ou, se a referida inspecção tiver sido realizada fora das águas da União Europeia, às autoridades competentes do Estado-Membro de pavilhão do navio de pesca inspeccionado e à Agência Comunitária de Controlo das Pescas. O referido relatório de inspecção especifica, pelo menos, a data e o local da inspecção, a identificação da plataforma de inspecção, a identificação do alvo inspeccionado e o tipo de infracção detectada.
-
-3. Os inspectores da União Europeia apresentam uma cópia do relatório de inspecção completo, registando os elementos pertinentes no módulo de inspecção adequado do relatório de inspecção do anexo XXVII, às autoridades competentes do Estado de pavilhão do navio de pesca ou embarcação inspeccionado e do Estado-Membro em cujas águas a inspecção foi realizada, no prazo de sete dias a contar da data da inspecção. Se os inspectores da União Europeia detectarem uma infracção, uma cópia do relatório de inspecção completo é igualmente enviada à Agência Comunitária de Controlo das Pescas.
-
-4. Mediante pedido, os relatórios diários e relatórios de inspecção referidos no presente artigo devem ser transmitidos à Comissão.

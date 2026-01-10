@@ -1,3 +1,0 @@
-###### Artigo 112.º — Controlo dos produtos da pesca retirados do mercado
-
-Os agentes devem verificar se os produtos da pesca retirados da venda em conformidade com o artigo 17.º do Regulamento (CE) n.º 104/2000 do Conselho [([^32])](http://publications.europa.eu/resource/cellar/03a384b9-83f3-438b-b34b-4a6ca52797f9.0016.03/DOC_1#ntr32-L_2011112PT.01000101-E0032) são eliminados em conformidade com as disposições do Regulamento (CE) n.º 2493/2001 da Comissão [([^33])](http://publications.europa.eu/resource/cellar/03a384b9-83f3-438b-b34b-4a6ca52797f9.0016.03/DOC_1#ntr33-L_2011112PT.01000101-E0033).

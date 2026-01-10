@@ -1,5 +1,0 @@
-###### Artigo 29.º — Navios da pesca da UE obrigados a preencher e a apresentar um diário de pesca e uma declaração de transbordo/desembarque em papel
-
-1. Sem prejuízo das disposições específicas dos planos plurianuais, o capitão de um navio de pesca da UE com um comprimento de fora-a-fora igual ou superior a 10 metros que não está sujeito ao preenchimento e à transmissão electrónicos dos dados do diário de pesca, declarações de transbordo e de desembarque deve preencher e apresentar os dados do diário de pesca, das declarações de transbordo e das declarações de desembarque referidos nos artigos 14.º, 21.º e 23.º do Regulamento Controlo em papel. As referidas declarações de transbordo e de desembarque podem também ser preenchidas e apresentadas pelo representante do capitão em nome deste.
-
-2. Este requisito também se aplica aos navios de pesca da UE com um comprimento de fora-a-fora inferior a 10 metros, quando o Estado-Membro do pavilhão lhes exige que mantenham um diário de pesca e enviem as declarações de transbordo e/ou desembarque em conformidade com os artigos 16.º, n.º 3, e 25.º, n.º 3, do Regulamento Controlo.

@@ -1,9 +1,0 @@
-###### Artigo 41.º — Impossibilidade de aceder aos dados
-
-1. Se observarem um navio de pesca da UE que arvora o pavilhão de outro Estado-Membro nas suas águas e não puderem aceder aos dados do diário de pesca ou do transbordo em conformidade com o artigo 44.º do presente regulamento, as autoridades competentes de um Estado-Membro costeiro solicitam às autoridades competentes do Estado-Membro de pavilhão o acesso aos dados.
-
-2. Se o acesso a que se refere o n.º 1 não for assegurado no prazo de quatro horas após a apresentação do pedido, o Estado-Membro costeiro deve notificar o Estado-Membro de pavilhão. Logo que receba a notificação, o Estado-Membro de pavilhão deve enviar imediatamente os dados ao Estado-Membro costeiro por qualquer meio electrónico disponível.
-
-3. Se o Estado-Membro costeiro não receber os dados referidos no n.º 2, o capitão ou o operador do navio de pesca da UE, ou o seu representante, devem enviar os dados e uma cópia da mensagem de resposta referida no artigo 38.º do presente regulamento às autoridades competentes do Estado-Membro costeiro, a pedido das mesmas, por qualquer meio disponível, se possível por via electrónica. Os Estados-Membros decidem os meios a utilizar e indicam-nos no sítio Web a que se refere o artigo 115.º do Regulamento Controlo.
-
-4. Se o capitão ou o operador do navio de pesca da UE, ou o seu representante, não puder fornecer às autoridades competentes do Estado-Membro costeiro uma cópia da mensagem de resposta referida no artigo 38.º do presente regulamento, o navio de pesca em causa fica proibido de exercer actividades de pesca nas águas do Estado-Membro costeiro até que o seu capitão ou operador, ou o seu representante, envie uma cópia da mensagem de resposta ou as informações referidas no artigo 14.º, n.º 1, do Regulamento Controlo às referidas autoridades.

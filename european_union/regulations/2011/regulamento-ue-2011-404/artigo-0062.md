@@ -1,12 +1,14 @@
 ###### Artigo 62.º — Verificação e plano de amostragem
 
-1. Para efeitos da verificação da potência do motor, nos termos do artigo 41.º do Regulamento Controlo, os Estados-Membros estabelecem um plano de amostragem para a identificação dos navios de pesca ou grupos de navios de pesca da sua frota com um risco de declaração incorrecta da potência propulsora do motor. O plano de amostragem tem por base, no mínimo, os seguintes critérios de risco elevado:
+1.
+
+Para efeitos da verificação da potência do motor, nos termos do artigo 41.º do Regulamento Controlo, os Estados-Membros estabelecem um plano de amostragem para a identificação dos navios de pesca ou grupos de navios de pesca da sua frota com um risco de declaração incorrecta da potência propulsora do motor. O plano de amostragem tem por base, no mínimo, os seguintes critérios de risco elevado:
 
 a) Navios de pesca que operam em pescarias sujeitas a regimes de esforço de pesca, em especial os navios de pesca que receberam uma alocação de esforço individual em kW*dias;
 
 b) Navios de pesca sujeitos a limitações de potência em resultado de legislação nacional ou de legislação da União Europeia;
 
-c) Navios de pesca em que o rácio da potência do navio (kW) face à sua arqueação (GT) é 50 % inferior ao rácio médio para o mesmo tipo de navio de pesca, tipo de artes de pesca e espécies-alvo. Para efeitos dessa análise, os Estados-Membros podem dividir a frota de acordo com um ou mais dos seguintes critérios: i) segmentação da frota ou unidades de gestão definidas na legislação nacional; ii) categorias de comprimento; iii) categorias de arqueação; iv) artes de pesca utilizadas; v) espécies-alvo.
+c) Navios de pesca em que o rácio da potência do navio (kW) face à sua arqueação (GT) é 50 % inferior ao rácio médio para o mesmo tipo de navio de pesca, tipo de artes de pesca e espécies-alvo. Para efeitos dessa análise, os Estados-Membros podem dividir a frota de acordo com um ou mais dos seguintes critérios:
 
 i) segmentação da frota ou unidades de gestão definidas na legislação nacional;
 

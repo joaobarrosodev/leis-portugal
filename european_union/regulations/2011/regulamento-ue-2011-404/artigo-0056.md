@@ -1,3 +1,0 @@
-###### Artigo 56.º — Estabelecimento de planos de amostragem
-
-Os planos de amostragem referidos nos artigos 16.º, n.º 2, e 25.º, n.º 2, do Regulamento Controlo, para a monitorização dos navios de pesca da UE não sujeitos às obrigações relativas aos diários de pesca e declarações de desembarque, são estabelecidos pelos Estados-Membros em conformidade com o presente capítulo, a fim de determinar os desembarques de uma unidade populacional ou grupo de unidades populacionais capturados por esses navios de pesca e, se for caso disso, o seu esforço de pesca. Esses dados são utilizados para o registo das capturas e, se for caso disso, do esforço de pesca nos termos do artigo 33.º do Regulamento Controlo.

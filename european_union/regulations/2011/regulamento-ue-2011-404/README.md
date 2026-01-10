@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-04-30 | Regulamento de Execução (UE) n. ° 404/2011 da Comissão, de 8 de Abril de 2011 |
+| 2026-01-10 | REGULAMENTO DE EXECUÇÃO (UE) 2015/1962 e mais 4 atos |

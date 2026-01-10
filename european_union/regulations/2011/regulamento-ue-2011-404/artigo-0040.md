@@ -1,7 +1,0 @@
-###### Artigo 40.º — Não recepção dos dados
-
-1. Sempre que não recebam as transmissões de dados em conformidade com os artigos 15.º, 22.º e 24.º do Regulamento Controlo, as autoridades competentes do Estado-Membro de pavilhão comunicam este facto ao capitão ou ao operador do navio de pesca da UE, ou aos respectivos representantes, o mais rapidamente possível. Se, durante o período de um ano, essa situação se repetir mais do que três vezes em relação a um determinado navio de pesca da UE, o Estado-Membro de pavilhão deve assegurar-se de que o sistema electrónico de registo e transmissão de dados do navio de pesca seja submetido a uma revisão completa. O Estado-Membro de pavilhão deve investigar o caso a fim de estabelecer a razão da não recepção dos dados e deve tomar as medidas apropriadas.
-
-2. Sempre que não recebam as transmissões de dados em conformidade com os artigos 15.º, 22.º e 24.º do Regulamento Controlo e que a última posição recebida através do VMS tenha sido nas águas de um Estado-Membro costeiro, as autoridades competentes do Estado-Membro de pavilhão devem comunicar este facto às autoridades competentes desse Estado-Membro costeiro, o mais rapidamente possível.
-
-3. O capitão ou o operador do navio de pesca da UE, ou o seu representante, deve enviar às autoridades competentes do Estado-Membro de pavilhão todos os dados que ainda não tenham sido transmitidos e relativamente aos quais tenha recebido uma notificação em conformidade com o n.º 1, imediatamente após a recepção da referida notificação.
