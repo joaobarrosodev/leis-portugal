@@ -1,8 +1,8 @@
-###### Artigo 18.º
+###### Artigo 18.º — Planos de gestão ao nível [►M2](http://publications.europa.eu/resource/celex/32015R0812) da União◄
 
-Planos de gestão ao nível [**►M2**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄**
+1.
 
-1. O Conselho pode adoptar planos de gestão para pescarias específicas exercidas no Mediterrâneo, nomeadamente em zonas que se situam total ou parcialmente fora das águas territoriais dos Estados-Membros. Os planos podem, nomeadamente, incluir:
+O Conselho pode adoptar planos de gestão para pescarias específicas exercidas no Mediterrâneo, nomeadamente em zonas que se situam total ou parcialmente fora das águas territoriais dos Estados-Membros. Os planos podem, nomeadamente, incluir:
 
 a) Medidas de gestão do esforço de pesca;
 
@@ -12,7 +12,7 @@ c) A extensão da utilização obrigatória de sistemas de localização dos nav
 
 d) Restrições temporárias ou permanentes relativas a zonas reservadas a determinadas artes de pesca ou a navios que tenham assumido obrigações no âmbito do plano de gestão.
 
-Os planos de gestão devem prever a emissão de autorizações de pesca especiais em conformidade com o Regulamento (CE) n.º 1627/94 ([^3^](http://publications.europa.eu/resource/cellar/b63832b1-01c6-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0005)).
+Os planos de gestão devem prever a emissão de autorizações de pesca especiais em conformidade com o Regulamento (CE) n.º 1627/94 ([^3^](http://publications.europa.eu/resource/cellar/29e99612-0c5a-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 Em derrogação do disposto no n.º 2 do artigo 1.º do Regulamento (CE) n.º 1627/94, pode ser exigida uma autorização de pesca especial aos navios de comprimento de fora a fora inferior a 10 metros.
 

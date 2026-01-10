@@ -6,31 +6,31 @@
 
 ### ÂMBITO DE APLICAÇÃO E DEFINIÇÕES
 
-[Artigo 1.º](artigo-0001.md)
+[Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
-[Artigo 2.º](artigo-0002.md)
+[Artigo 2.º — Definições](artigo-0002.md)
 
 ## CAPÍTULO II
 
 ### ESPÉCIES E HABITATS PROTEGIDOS
 
-[Artigo 4.º](artigo-0004.md)
+[Artigo 4.º — Habitats protegidos](artigo-0004.md)
 
 ## CAPÍTULO III
 
 ### ZONAS DE PESCA PROTEGIDAS
 
-[Artigo 5.º](artigo-0005.md)
+[Artigo 5.º — Procedimento de informação para criação de zonas de pesca protegidas](artigo-0005.md)
 
-[Artigo 6.º](artigo-0006.md)
+[Artigo 6.º — Zonas de pesca ►M2 da União◄ protegidas](artigo-0006.md)
 
-[Artigo 7.º](artigo-0007.md)
+[Artigo 7.º — Zonas de pesca nacionais protegidas](artigo-0007.md)
 
 ## CAPÍTULO IV
 
 ### RESTRIÇÕES APLICÁVEIS ÀS ARTES DE PESCA
 
-[Artigo 13.º](artigo-0013.md)
+[Artigo 13.º — Distâncias e profundidades mínimas para a utilização de artes de pesca](artigo-0013.md)
 
 [Artigo 14.º-A — Procedimento para a adoção de medidas técnicas no contexto dos planos de devolução](artigo-0014-a.md)
 
@@ -44,27 +44,25 @@
 
 ### PESCA NÃO COMERCIAL
 
-[Artigo 17.º](artigo-0017.md)
+[Artigo 17.º — Pesca de lazer](artigo-0017.md)
 
 ## CAPÍTULO VII
 
 ### PLANOS DE GESTÃO
 
-[Artigo 18.º](artigo-0018.md)
+[Artigo 18.º — Planos de gestão ao nível ►M2 da União◄](artigo-0018.md)
 
-[Artigo 19.º](artigo-0019.md)
+[Artigo 19.º — Planos de gestão para determinadas pescarias exercidas nas águas territoriais](artigo-0019.md)
 
 ## CAPÍTULO VIII
 
 ### MEDIDAS DE CONTROLO
 
-[Artigo 20.º](artigo-0020.md)
+[Artigo 20.º — Captura de espécies-alvo](artigo-0020.md)
 
-[Artigo 21.º](artigo-0021.md)
+[Artigo 22.º — Portos designados](artigo-0022.md)
 
-[Artigo 22.º](artigo-0022.md)
-
-[Artigo 23.º](artigo-0023.md)
+[Artigo 23.º — Controlo das capturas](artigo-0023.md)
 
 ## CAPÍTULO IX
 
@@ -74,25 +72,25 @@
 
 ### MEDIDAS RELATIVAS ÀS ÁGUAS EM TORNO DE MALTA
 
-[Artigo 26.º](artigo-0026.md)
+[Artigo 26.º — Zona de gestão de 25 milhas marítimas em torno de Malta](artigo-0026.md)
 
-[Artigo 27.º](artigo-0027.md)
+[Artigo 27.º — Pesca de doirados](artigo-0027.md)
 
 ## CAPÍTULO XI
 
 ### DISPOSIÇÕES FINAIS
 
-[Artigo 28.º](artigo-0028.md)
+[Artigo 28.º — Processo de tomada de decisão](artigo-0028.md)
 
-[Artigo 29.º](artigo-0029.md)
+[Artigo 29.º — Regras de execução](artigo-0029.md)
 
 [Artigo 29.º-A — Exercício da delegação](artigo-0029-a.md)
 
-[Artigo 30.º](artigo-0030.md)
+[Artigo 30.º — Alterações](artigo-0030.md)
 
-[Artigo 31.º](artigo-0031.md)
+[Artigo 31.º — Revogação](artigo-0031.md)
 
-[Artigo 32.º](artigo-0032.md)
+[Artigo 32.º — Entrada em vigor](artigo-0032.md)
 
 ## ANEXO I
 
@@ -112,8 +110,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b63832b1-01c6-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à política comum das pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 22).
+> ([^1^](http://publications.europa.eu/resource/cellar/29e99612-0c5a-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à política comum das pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 22).
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b63832b1-01c6-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 137 de 19.5.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 831/2004 (JO L 127 de 29.4.2004, p. 33).
+> ([^1^](http://publications.europa.eu/resource/cellar/29e99612-0c5a-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 137 de 19.5.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 831/2004 (JO L 127 de 29.4.2004, p. 33).
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b63832b1-01c6-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 171 de 6.7.1994, p. 7.
+> ([^1^](http://publications.europa.eu/resource/cellar/29e99612-0c5a-11f1-8870-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 171 de 6.7.1994, p. 7.

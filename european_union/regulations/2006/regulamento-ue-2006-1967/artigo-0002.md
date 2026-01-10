@@ -1,6 +1,4 @@
-###### Artigo 2.º
-
-Definições
+###### Artigo 2.º — Definições
 
 Para efeitos do presente regulamento, entende-se por:
 
@@ -56,4 +54,4 @@ a) «Redes de cerco com retenida»: qualquer rede de cerco cuja parte inferior �
 
 17. «Introdução»: o processo pelo qual uma espécie não indígena é mudada intencionalmente e libertada pelo homem em qualquer zona fora do seu *habitat* natural historicamente conhecido.
 
-18. «Capturas involuntárias»: capturas ocasionais de organismos marinhos que, nos termos do artigo 15.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b63832b1-01c6-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0001)), têm de ser desembarcadas por os organismos marinhos capturados serem de tamanho inferior ao tamanho mínimo de referência de conservação.
+18. «Capturas involuntárias»: capturas ocasionais de organismos marinhos que, nos termos do artigo 15.º do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/29e99612-0c5a-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0001)), têm de ser desembarcadas por os organismos marinhos capturados serem de tamanho inferior ao tamanho mínimo de referência de conservação.
