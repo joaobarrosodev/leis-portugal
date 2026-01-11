@@ -8,4 +8,6 @@ b) As instituições disponham de metodologias internas que lhes permitam avalia
 
 c) Sejam instituídos sistemas eficazes para a gestão e o controlo contínuos das diversas carteiras com risco de crédito e posições em risco das instituições, nomeadamente para efeitos de identificação e gestão de problemas de crédito, de realização das correções de valor necessárias e de constituição de provisões adequadas;
 
-d) A diversificação das carteiras de créditos seja adequada, tendo em conta os mercados visados pela instituição e a sua estratégia de crédito global.
+d) A diversificação das carteiras de créditos seja adequada, tendo em conta os mercados visados pela instituição e a sua estratégia de crédito global;
+
+e) As instituições realizem uma avaliação *ex ante* de qualquer posição em risco sobre criptoativos que tencionem assumir e da adequação dos processos e procedimentos existentes para gerir o risco de contraparte, e comuniquem essa avaliação à autoridade competente.

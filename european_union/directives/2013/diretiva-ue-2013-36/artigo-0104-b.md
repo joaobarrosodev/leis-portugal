@@ -12,6 +12,8 @@ As orientações sobre fundos próprios adicionais são os fundos próprios que 
 
 4. As orientações das autoridades competentes sobre fundos próprios adicionais nos termos do n.º 3 do presente artigo são específicas para cada instituição. As orientações só podem cobrir os riscos contemplados pelos requisitos de fundos próprios adicionais impostos nos termos do artigo 104.º, n.º 1, alínea a), na medida em que cubram aspetos desses riscos que não estejam já cobertos por esses requisitos.
 
+4-A. Caso uma instituição fique vinculada pelo limite mínimo do montante total das posições em risco, a respetiva autoridade competente pode rever as suas orientações sobre fundos próprios adicionais comunicadas a essa instituição a fim de assegurar que a sua calibração continua a ser adequada.
+
 5.
 
 Os fundos próprios utilizados para seguir as orientações sobre fundos próprios adicionais comunicadas nos termos do n.º 3 do presente artigo para fazer face a riscos que não o risco de alavancagem excessiva não podem ser utilizados para cumprir nenhum dos seguintes requisitos:

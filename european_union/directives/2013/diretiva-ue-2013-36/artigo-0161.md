@@ -16,11 +16,9 @@ ii) ao pessoal que trabalha efetiva e fisicamente em filiais estabelecidas fora 
 
 A referida revisão deve incidir, em especial, na questão de saber se o princípio estabelecido no artigo 94.º, n.º 1, alínea g) deverá continuar a aplicar-se ao pessoal abrangido pela alínea b), subalínea ii), do primeiro parágrafo.
 
-3. A partir de 2014, a EBA, em cooperação com a EIOPA e a ESMA, publica um relatório bianual analisando a medida em que o direito dos Estados-Membros remete para notações de crédito externas para fins regulamentares e as medidas tomadas pelos Estados-Membros para reduzir essas remissões. Tais relatórios devem indicar igualmente de que forma as autoridades competentes cumprem as obrigações previstas no artigo 77.º, n.^os^ 1 e 3, e no artigo 79.º, alínea b). Esses relatórios devem indicar também o grau de convergência em matéria de supervisão a esse respeito.
-
 4. Até 31 de dezembro de 2014, a Comissão revê a aplicação dos artigos 108.º e 109.º e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre essa matéria, acompanhado, se for caso disso, de uma proposta legislativa.
 
-5. Até 31 de dezembro de 2016, a Comissão analisa os resultados alcançados ao abrigo do artigo 91.º, n.º 11, nomeadamente a adequação da diversidade de práticas de análise comparativa, tendo em conta toda a evolução relevante a nível da União e internacional, e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre essa matéria, acompanhado, se for caso disso, de uma proposta legislativa.
+5. Até 31 de dezembro de 2016, a Comissão analisa os resultados alcançados ao abrigo do artigo 91.º, n.º 9, nomeadamente a adequação da análise comparativa das práticas em matéria de diversidade, tendo em conta toda a evolução relevante a nível da União e internacional, e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre essa matéria, acompanhado, se for caso disso, de uma proposta legislativa.
 
 6. Até 31 de dezembro de 2015, a Comissão consulta o ESRB, a EBA, a EIOPA, a ESMA e outras partes interessadas sobre a eficácia dos acordos de partilha de informações celebrados ao abrigo da presente diretiva, tanto em tempo normal como em períodos de crise.
 

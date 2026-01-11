@@ -26,4 +26,4 @@ e) As pessoas que têm acesso às informações estão sujeitas a requisitos de 
 
 3. Se o pedido for feito por um dos organismos referidos no n.º 1, as autoridades competentes só podem transmitir informações agregadas ou anonimizadas e só podem partilhar outras informações nas instalações da autoridade competente.
 
-4. Na medida em que a divulgação das informações implique o tratamento de dados pessoais, o tratamento de dados pessoais pelo organismo requerente cumpre os requisitos estabelecidos no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0013)).
+4. Na medida em que a divulgação das informações implique o tratamento de dados pessoais, o tratamento de dados pessoais pelo organismo requerente cumpre os requisitos estabelecidos no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0024)).

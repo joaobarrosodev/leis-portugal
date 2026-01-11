@@ -6,7 +6,7 @@
 
 3. Os Estados-Membros asseguram a adoção das medidas adequadas para permitir às autoridades competentes obter as informações necessárias para verificar o cumprimento, por parte das instituições e, se for o caso, das companhias financeiras e das companhias financeiras mistas, dos requisitos referidos no n.º 2, e investigar eventuais infrações a esses requisitos.
 
-4. Os Estados-Membros asseguram que as autoridades competentes disponham das competências, dos recursos, das capacidades operacionais, dos poderes e da independência necessários para o exercício das funções de supervisão prudencial, de investigação e sancionatória previstas na presente diretiva e no Regulamento (UE) n.º 575/2013
+4. Os Estados-Membros asseguram que as autoridades competentes disponham das competências, dos recursos, das capacidades operacionais, dos poderes e da independência necessários para o exercício das funções de supervisão prudencial, de investigação e dos poderes necessários para impor sanções pecuniárias compulsórias e as sanções previstas na presente diretiva e no Regulamento (UE) n.º 575/2013.
 
 5. Os Estados-Membros exigem que as instituições prestem às autoridades competentes do Estado-Membro de origem todas as informações necessárias para a avaliação do cumprimento das regras adotadas nos termos da presente diretiva e do Regulamento (UE) n.º 575/2013. Os Estados-Membros asseguram ainda que os mecanismos de controlo interno e os procedimentos administrativos e contabilísticos das instituições permitam, em qualquer momento, a verificação do cumprimento das referidas regras.
 

@@ -14,10 +14,12 @@ e) Organismos intervenientes em processos de liquidação ou insolvência de ins
 
 f) Pessoas encarregadas da revisão oficial das contas de instituições, empresas de seguros e instituições financeiras;
 
-g) Autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0011)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1 e 2, daquela diretiva, e unidades de informação financeira;
+g) Autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0022)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1 e 2, daquela diretiva, e unidades de informação financeira;
 
 h) Autoridades competentes ou organismos responsáveis pela aplicação das regras relativas à separação estrutural dentro de um grupo bancário.
 
 O artigo 53.º, n.º 1, e o artigo 54.º não obstam à divulgação, aos organismos que têm a seu cargo a gestão de sistemas de garantia de depósitos e de regimes de indemnização de investidores, das informações necessárias ao exercício das suas funções.
 
 Em todos os casos, as informações recebidas ficam sujeitas a regras de sigilo profissional no mínimo equivalentes às previstas no artigo 53.º, n.º 1.
+
+O artigo 53.º, n.º 1, e o artigo 54.º não obstam à troca de informações entre as autoridades competentes e as autoridades fiscais do mesmo Estado-Membro, nos termos do direito nacional. Caso as informações tenham origem noutro Estado-Membro, só podem ser trocadas conforme referido no primeiro período do presente número com o acordo expresso das autoridades competentes que as divulgaram.

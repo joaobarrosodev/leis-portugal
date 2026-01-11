@@ -12,7 +12,7 @@ c) O órgão de administração deve supervisionar o processo de divulgação e 
 
 d) O órgão de administração deve ser responsável pela supervisão efetiva da direção de topo;
 
-e) O presidente do órgão de administração na sua função de fiscalização de uma instituição não pode exercer simultaneamente funções de administrador executivo na mesma instituição, salvo justificação pela instituição e autorização pelas autoridades competentes.
+e) O presidente do órgão de administração na sua função de fiscalização de uma instituição não pode exercer simultaneamente funções de administrador executivo na mesma instituição.
 
 Os Estados-Membros asseguram que o órgão de administração acompanhe e avalie periodicamente a eficácia dos sistemas de governo da instituição e tome medidas adequadas para corrigir quaisquer deficiências.
 
@@ -41,3 +41,7 @@ No exercício das suas funções, o comité de nomeação deve ter sempre em con
 O comité de nomeação pode utilizar todos os meios que considere necessários, incluindo o recurso a consultores externos, e obter o financiamento adequado para esse efeito.
 
 Caso, nos termos do direito nacional, o órgão de administração não seja competente para o processo de seleção e nomeação de qualquer dos seus membros, não se aplica o presente número.
+
+3. Sem prejuízo da responsabilidade global do órgão de administração, os Estados-Membros asseguram que as instituições elaborem, mantenham e atualizem declarações individuais que definam as funções e obrigações de todos os membros do órgão de administração na sua função de gestão, da direção de topo e dos titulares de funções essenciais, bem como um inventário das obrigações, incluindo pormenores sobre as linhas de transmissão da informação, as linhas de responsabilidade e as pessoas que fazem parte dos sistemas de governo a que se refere o artigo 74.º, n.º 1, e as respetivas obrigações.
+
+Os Estados-Membros asseguram que as declarações individuais de obrigações e o inventário das mesmas são disponibilizados em qualquer momento e comunicados, inclusive para obter a autorização prevista no artigo 8.º, em tempo útil, mediante pedido, às autoridades competentes.

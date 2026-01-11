@@ -12,11 +12,11 @@ a) Estimativas de receitas e despesas e um balanço previsional;
 
 b) Medidas para aumentar os rácios de fundos próprios da instituição;
 
-c) Um plano e um calendário para o aumento dos fundos próprios com o objetivo de cumprir integralmente o requisito combinado de fundos próprios;
+c) Um plano e um calendário para o aumento dos fundos próprios com o objetivo de cumprir integralmente o requisito combinado de reservas de fundos próprios ou, se aplicável, o requisito de reserva para rácio de alavancagem;
 
 d) Outras informações que a autoridade competente considere necessárias para efetuar a avaliação exigida pelo n.º 3.
 
-3. A autoridade competente avalia o plano de conservação de fundos próprios e só o aprova se considerar que, a ser executado, o plano permitirá, com uma probabilidade razoável, manter ou obter capital suficiente para a instituição poder satisfazer o seu requisito combinado de reserva de fundos próprios num prazo que a autoridade competente considere adequado.
+3. A autoridade competente avalia o plano de conservação de fundos próprios e só o aprova se considerar que, a ser executado, o plano permitirá, com uma probabilidade razoável, manter ou obter capital suficiente para a instituição poder satisfazer o seu requisito combinado de reserva de fundos próprios ou, se for caso disso, o seu requisito de reserva para rácio de alavancagem, num prazo que a autoridade competente considere adequado.
 
 4.
 
@@ -24,4 +24,4 @@ Se a autoridade competente não aprovar o plano de conservação de fundos próp
 
 a) Exigir que a instituição aumente os fundos próprios para níveis determinados, segundo um calendário determinado;
 
-b) Exercer os seus poderes previstos no artigo 102.º para impor restrições mais estritas à distribuição do que as impostas pelo artigo 141.º.
+b) Exercer os seus poderes previstos no artigo 102.º para impor restrições mais estritas às distribuições do que as impostas pelos artigos 141.º e 141.º-B, consoante aplicável.

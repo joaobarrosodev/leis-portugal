@@ -4,7 +4,7 @@
 
 As autoridades competentes devem impor o requisito de fundos próprios adicionais a que se refere o artigo 104.º, n.º 1, alínea a), se, com base nas revisões efetuadas nos termos dos artigos 97.º e 101.º, determinarem que uma dada instituição se encontra numa das seguintes situações:
 
-a) A instituição está exposta a riscos ou elementos do risco não cobertos ou insuficientemente cobertos, tal como especificado no n.º 2 do presente artigo, pelos requisitos de fundos próprios estabelecidos nas partes III, IV e VII do Regulamento (UE) n.º 575/2013 e no capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0021));
+a) A instituição está exposta a riscos ou elementos do risco não cobertos ou insuficientemente cobertos, tal como especificado no n.º 2 do presente artigo, pelos requisitos de fundos próprios estabelecidos nas partes III, IV e VII do Regulamento (UE) n.º 575/2013 e no capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^34^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0036));
 
 b) A instituição não cumpre os requisitos estabelecidos nos artigos 73.º e 74.º da presente diretiva ou no artigo 393.º do Regulamento (UE) n.º 575/2013 e não se afigura provável que outras medidas de supervisão sejam suficientes para assegurar que esses requisitos possam ser cumpridos num prazo adequado;
 
@@ -34,7 +34,7 @@ O risco de taxa de juro resultante de posições não incluídas na carteira de 
 
 3. Caso sejam exigidos fundos próprios adicionais para fazer face a riscos que não o risco de alavancagem excessiva insuficientemente cobertos pelo artigo 92.º, n.º 1, alínea d), do Regulamento (UE) n.º 575/2013, as autoridades competentes determinam o nível dos fundos próprios adicionais exigidos nos termos do n.º 1, alínea a), do presente artigo como a diferença entre o capital considerado adequado nos termos do n.º 2 do presente artigo e os requisitos de fundos próprios aplicáveis estabelecidos nas partes III e IV do Regulamento (UE) n.º 575/2013 e no capítulo 2 do Regulamento (UE) 2017/2402.
 
-Caso sejam exigidos fundos próprios adicionais para fazer face ao risco de alavancagem excessiva insuficientemente coberto pelo artigo 92.º, n.º 1, alínea d), do Regulamento (UE) n.º 575/2013, as autoridades competentes determinam o nível dos fundos próprios adicionais exigidos nos termos do n.º 1, alínea a), do presente artigo como a diferença entre o capital considerado adequado nos termos do n.º 2 do presente artigo e os requisitos de fundos próprios aplicáveis estabelecidos nas partes III e VII do Regulamento (UE) n.º 575/2013.
+Caso sejam exigidos fundos próprios adicionais para fazer face ao risco de alavancagem excessiva insuficientemente coberto pelo artigo 92.º, n.º 1, alínea d), do Regulamento (UE) n.º 575/2013, as autoridades competentes determinam o nível dos fundos próprios adicionais exigido nos termos do n.º 1, alínea a), do presente artigo como a diferença entre o capital considerado adequado nos termos do n.º 2 do presente artigo, à exceção do quinto parágrafo, e os requisitos de fundos próprios aplicáveis estabelecidos nas partes III e VII do Regulamento (UE) n.º 575/2013.
 
 4.
 
@@ -65,3 +65,25 @@ b) Requisito de reserva para rácio de alavancagem a que se refere o artigo 92.�
 c) Orientações sobre fundos próprios adicionais a que se refere o artigo 104.º-B, n.º 3, da presente diretiva, quando essas orientações se referem a riscos de alavancagem excessiva.
 
 5. A autoridade competente justifica devidamente por escrito a cada instituição a decisão de impor um requisito de fundos próprios adicionais nos termos do artigo 104.º, n.º 1, alínea a), pelo menos explicando de forma clara a avaliação global dos elementos referidos nos n.^os^ 1 a 4 do presente artigo. Tal justificação inclui, no caso previsto no n.º 1, alínea e), do presente artigo uma exposição específica dos motivos pelos quais a imposição de orientações sobre fundos próprios adicionais deixou de ser considerada suficiente.
+
+6.
+
+Caso uma instituição fique vinculada pelo limite mínimo do montante total das posições em risco (*output floor*) previsto no artigo 92.º, n.º 3, do Regulamento (UE) n.º 575/2013, aplica-se o seguinte:
+
+a) O montante nominal dos fundos próprios adicionais exigido pela autoridade competente da instituição nos termos do artigo 104.º, n.º 1, alínea a), para fazer face a outros riscos que não o risco de alavancagem excessiva não pode aumentar em resultado do facto de a instituição ficar vinculada pelo limite mínimo do montante total das posições em risco;
+
+b) A autoridade competente da instituição revê, sem demora e impreterivelmente até à data final do processo de revisão e avaliação seguinte, os fundos próprios adicionais exigidos à instituição nos termos do artigo 104.º, n.º 1, alínea a), e elimina quaisquer partes dos mesmos que resultariam numa dupla contabilização dos riscos já totalmente cobertos pelo facto de a instituição estar vinculada pelo limite mínimo do montante total das posições em risco;
+
+c) Logo que a autoridade competente tenha concluído a revisão a que se refere a alínea b) do presente parágrafo, a alínea a) do presente parágrafo deixa de ser aplicável.
+
+Para efeitos do presente artigo e dos artigos 131.º e 133.º da presente diretiva, considera-se que uma instituição está vinculada pelo limite mínimo do montante total das posições em risco quando o montante total das posições em risco da instituição, calculado nos termos do artigo 92.º, n.º 3, primeiro parágrafo, do Regulamento (UE) n.º 575/2013, exceder o montante total das posições em risco sem a aplicação do limite mínimo calculado nos termos do artigo 92.º, n.º 4, do referido regulamento.
+
+7.
+
+Até 10 de abril de 2025, a EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, para especificar mais pormenorizadamente a forma de operacionalizar os requisitos previstos no n.º 6 do presente artigo e, em especial:
+
+a) A forma como as autoridades competentes devem refletir no seu processo de revisão e avaliação pelo supervisor o facto de uma instituição ter ficado vinculada pelo limite mínimo do montante total das posições em risco;
+
+b) A forma como as autoridades competentes e as instituições devem comunicar e divulgar o impacto que o facto de uma instituição ficar vinculada pelo limite mínimo do montante total das posições em risco tem sobre os requisitos de supervisão.
+
+8. Para efeitos do n.º 2, enquanto uma instituição estiver vinculada pelo limite mínimo do montante total das posições em risco, a autoridade competente da instituição não pode impor um requisito de fundos próprios adicionais que resulte numa dupla contabilização dos riscos já totalmente cobertos pelo facto de a instituição estar vinculada pelo limite mínimo do montante total das posições em risco.

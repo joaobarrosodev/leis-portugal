@@ -4,7 +4,7 @@
 
 Em relação aos elementos variáveis da remuneração são aplicáveis os seguintes princípios, para além dos estabelecidos no artigo 92.º, n.º 2, e nas mesmas condições:
 
-a) Caso a remuneração dependa do desempenho, o montante total da remuneração deve basear-se numa combinação da avaliação do desempenho do indivíduo e da unidade de negócio em causa com os resultados globais da instituição, tendo-se em conta, na avaliação do desempenho individual, critérios de natureza financeira e não financeira;
+a) Caso a remuneração dependa do desempenho, o montante total da remuneração deve basear-se numa combinação da avaliação do desempenho do indivíduo e da unidade de negócio em causa com os resultados globais da instituição, tendo-se em conta, na avaliação do desempenho individual, critérios de natureza financeira e não financeira, incluindo o tratamento dos riscos a que se refere o artigo 76.º, n.º 2;
 
 b) A avaliação do desempenho deve processar-se num quadro plurianual, a fim de assegurar que o processo de avaliação se baseie num desempenho a longo prazo e que o pagamento efetivo das componentes da remuneração dependentes do desempenho seja repartido ao longo de um período que tenha em conta o ciclo económico subjacente da instituição de crédito e os seus riscos de negócio;
 
@@ -70,7 +70,7 @@ A EBA apresenta os referidos projetos de normas técnicas de regulamentação à
 
 A fim de identificar o pessoal cujas atividades profissionais têm um impacto significativo no perfil de risco da instituição, nos termos do artigo 92.º, n.º 3, salvo no que respeita ao pessoal das empresas de investimento, a EBA elabora projetos de normas técnicas de regulamentação que estabelecem os critérios para definir os seguintes elementos:
 
-a) A responsabilidade de gestão e funções de controlo;
+a) A responsabilidade de gestão e funções de controlo interno;
 
 b) A unidade de negócio significativa e o impacto significativo no perfil de risco da unidade de negócio em causa; e ainda
 
@@ -78,13 +78,13 @@ c) Outras categorias de pessoal não referidas expressamente no artigo 92.º, n.
 
 A EBA apresenta os referidos projetos de normas técnicas de regulamentação à Comissão até 28 de dezembro de 2019.
 
-É delegado na Comissão o poder de completar a presente diretiva mediante a adoção das normas técnicas de regulamentação a que se refere o presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010. No que respeita às normas técnicas de regulamentação aplicáveis às empresas de investimento, os poderes conferidos pelo artigo 94.º, n.º 2, da presente diretiva, com a redação que lhe foi dada pela Diretiva (UE) 2018/843 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0020)), continuarão a ser aplicáveis até 26 de junho de 2021.
+É delegado na Comissão o poder de completar a presente diretiva mediante a adoção das normas técnicas de regulamentação a que se refere o presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010. No que respeita às normas técnicas de regulamentação aplicáveis às empresas de investimento, os poderes conferidos pelo artigo 94.º, n.º 2, da presente diretiva, com a redação que lhe foi dada pela Diretiva (UE) 2018/843 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0035)), continuarão a ser aplicáveis até 26 de junho de 2021.
 
 3.
 
 Em derrogação do n.º 1, os requisitos estabelecidos no n.º 1, alíneas l) e m), e na alínea o), segundo parágrafo, desse número não se aplicam a:
 
-a) Instituições que não sejam instituições de grande dimensão, na aceção do artigo 4.º, n.º 1, ponto 146, do Regulamento (UE) n.º 575/2013, e cujos ativos atinjam um valor em média e em base individual, nos termos da presente diretiva e do Regulamento (UE) n.º 575/2013, igual ou inferior a 5 mil milhões de euros ao longo do período de quatro anos imediatamente anterior ao exercício em curso;
+a) Instituições que não sejam de grande dimensão e cujos ativos atinjam um valor que seja, em média e em base individual, nos termos da presente diretiva e do Regulamento (UE) n.º 575/2013, igual ou inferior a 5 mil milhões de EUR ao longo do período de quatro anos imediatamente anterior ao exercício em curso;
 
 b) Membros do pessoal cuja remuneração variável anual não exceda os 50 mil euros e não represente mais do que um terço da remuneração total anual dos membros do pessoal.
 

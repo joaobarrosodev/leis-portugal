@@ -1,0 +1,3 @@
+###### Artigo 27.º-E — Obrigações de informação e sanções
+
+Caso o proposto adquirente não notifique antecipadamente o projeto de aquisição nos termos do artigo 27.º-A, n.º 1, ou tenha adquirido uma participação significativa a que se refere esse artigo apesar da oposição da autoridade competente, os Estados-Membros exigem que a autoridade competente tome as medidas adequadas. Caso seja adquirida uma participação significativa apesar da oposição da autoridade competente, os Estados-Membros determinam, sem prejuízo de eventuais sanções, quer a suspensão do exercício dos direitos de voto correspondentes, quer a nulidade dos votos expressos.

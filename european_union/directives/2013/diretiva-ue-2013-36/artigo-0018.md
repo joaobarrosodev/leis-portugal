@@ -14,4 +14,12 @@ d) Deixe de cumprir os requisitos prudenciais enunciados nas partes III, IV ou V
 
 e) Se encontre em qualquer outra situação em que o direito nacional preveja a revogação; ou
 
-f) Cometa uma das infrações a que se refere o artigo 67.º, n.º 1.
+f) Cometa uma das infrações a que se refere o artigo 67.º, n.º 1; ou
+
+g) Satisfaça todas as condições a seguir descritas:
+
+i) ter sido determinado que se encontra em situação ou em risco de insolvência em conformidade com o artigo 32.º, n.º 1, alínea a), da Diretiva 2014/59/UE ou com o artigo 18.º, n.º 1, alínea a), do Regulamento (UE) n.º 806/2014,
+
+ii) a autoridade de resolução considera que está preenchida a condição prevista no artigo 32.º, n.º 1, alínea b), da Diretiva 2014/59/UE ou no artigo 18.º, n.º 1, alínea b), do Regulamento (UE) n.º 806/2014 no que diz respeito a essa instituição de crédito,
+
+iii) a autoridade de resolução considera que não está preenchida a condição prevista no artigo 32.º, n.º 1, alínea c), da Diretiva 2014/59/UE ou no artigo 18.º, n.º 1, alínea c), do Regulamento (UE) n.º 806/2014 no que diz respeito a essa instituição de crédito.

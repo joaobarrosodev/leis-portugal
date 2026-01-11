@@ -34,7 +34,7 @@ Uma metodologia de identificação adicional para as G-SII baseia-se nas seguint
 
 a) As categorias referidas no n.º 2, alíneas a) a d), do presente artigo;
 
-b) A atividade transfronteiriça do grupo, excluindo as atividades do grupo nos Estados-Membros participantes, conforme referidas no artigo 4.º do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0024)).
+b) A atividade transfronteiriça do grupo, excluindo as atividades do grupo nos Estados-Membros participantes, conforme referidas no artigo 4.º do Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho ([^36^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0039)).
 
 Cada categoria recebe uma ponderação igual e consiste em indicadores quantificáveis. Para as categorias a que se refere o primeiro parágrafo, alínea a), do presente número, os indicadores são os mesmos que os indicadores correspondentes determinados nos termos do n.º 2.
 
@@ -62,7 +62,7 @@ Após consulta do ESRB, a EBA apresenta um relatório à Comissão, até 31 de d
 
 5-A. Sob reserva da autorização da Comissão a que se refere o terceiro parágrafo do presente número, a autoridade competente ou a autoridade designada pode exigir às O-SII que mantenham, em base consolidada, subconsolidada ou individual, consoante aplicável, uma reserva de O-SII superior a 3 % do montante total das posições em risco, calculado nos termos do artigo 92.º, n.º 3, do Regulamento (UE) n.º 575/2013. Essa reserva é constituída por fundos próprios principais de nível 1.
 
-No prazo de seis semanas a contar da data de receção da notificação a que se refere o n.º 7 do presente artigo, o ESRB apresenta à Comissão um parecer indicando se a reserva de O-SII é considerada adequada. A EBA pode igualmente dar o seu parecer à Comissão sobre a reserva, nos termos do artigo 34.º, n.º 1, do Regulamento (UE) n.º 1093/2010.
+No prazo de seis semanas a contar da data de receção da notificação a que se refere o n.º 7 do presente artigo, o ESRB apresenta à Comissão um parecer indicando se a reserva de O-SII é considerada adequada. A EBA pode igualmente dar o seu parecer à Comissão sobre a reserva, nos termos do artigo 16.º-A, n.º 1, do Regulamento (UE) n.º 1093/2010.
 
 No prazo de três meses a contar da data da transmissão, pelo ERSB, da notificação a que se refere o n.º 7 à Comissão, esta, tendo em conta a avaliação do ESRB e, se for o caso, da EBA, se considerar que a reserva de O-SII não implica efeitos adversos desproporcionados para a totalidade ou parte do sistema financeiro de outros Estados-Membros ou da União no seu todo que constituam ou criem um obstáculo ao bom funcionamento do mercado interno, adota um ato que autoriza a autoridade competente ou a autoridade designada a tomar a medida proposta.
 
@@ -72,7 +72,9 @@ Ao exigir a manutenção de uma reserva de O-SII, a autoridade competente ou a a
 
 a) A reserva de O-SII não pode implicar efeitos adversos desproporcionados para a totalidade ou parte do sistema financeiro de outros Estados-Membros ou da União no seu todo que constituam ou criem um obstáculo ao funcionamento do mercado interno;
 
-b) A reserva de O-SII deve ser revista pela autoridade competente ou pela autoridade designada pelo menos uma vez por ano.
+b) A reserva de O-SII deve ser revista pela autoridade competente ou pela autoridade designada pelo menos uma vez por ano;
+
+c) Caso uma O-SII fique vinculada ao limite mínimo do montante total das posições em risco, a respetiva autoridade competente ou autoridade designada revê, o mais tardar até à data da revisão anual a que se refere a alínea b), o requisito de reserva de O-SII da instituição a fim de assegurar que a sua calibração continua a ser adequada.
 
 7.
 

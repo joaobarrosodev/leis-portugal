@@ -20,7 +20,9 @@ g) Os resultados dos testes de esforço realizados pelas instituições que util
 
 h) A localização geográfica das posições em risco das instituições;
 
-i) O modelo de negócio da instituição.
+i) O modelo de negócio da instituição;
+
+k) A medida em que as instituições implementaram políticas e ações operacionais adequadas relacionadas com as metas e marcos quantificáveis estabelecidos nos planos a elaborar nos termos do artigo 76.º, n.º 2.
 
 2. Para efeitos do n.º 1, alínea e), as autoridades competentes efetuam regularmente uma avaliação abrangente da gestão global dos riscos de liquidez das instituições e promovem o desenvolvimento de metodologias internas sólidas. Ao realizar estas revisões, as autoridades competentes têm em conta o papel desempenhado pelas instituições nos mercados financeiros. As autoridades competentes de cada Estado-Membro devem ter devidamente em conta o impacto potencial das suas decisões na estabilidade do sistema financeiro de todos os outros Estados-Membros interessados.
 
@@ -87,3 +89,11 @@ d) Os métodos e os instrumentos de análise que permitem avaliar o impacto dos 
 A EBA apresenta um relatório sobre as suas conclusões à Comissão, ao Parlamento Europeu e ao Conselho até 28 de junho de 2021.
 
 Com base nas conclusões do seu relatório, a EBA pode, se for caso disso, emitir orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, no que respeita à inclusão uniforme dos riscos ASG no processo de revisão e avaliação para fins de supervisão realizado pelas autoridades competentes.
+
+9. A revisão e avaliação realizadas pelas autoridades competentes incluem a avaliação dos processos de governo e gestão de riscos das instituições para lidar com os riscos ASG, bem como das exposições das instituições a riscos ASG. Ao determinarem a adequação dos processos e das posições em risco das instituições, as autoridades competentes têm em consideração os modelos de negócio dessas instituições.
+
+As exposições das instituições a riscos ASG são avaliadas também com base nos planos das instituições a elaborar nos termos do artigo 76.º, n.º 2. Os processos de governo e gestão de riscos das instituições para lidar com os riscos ASG são alinhados com os objetivos estabelecidos nesses planos.
+
+A revisão e avaliação realizadas pelas autoridades competentes incluem a avaliação dos planos das instituições a elaborar nos termos do artigo 76.º, n.º 2, bem como dos progressos realizados para fazer face aos riscos ASG decorrentes do processo de ajustamento rumo à neutralidade climática e a outros objetivos regulamentares pertinentes da União relacionados com os fatores ASG.
+
+10. A revisão e a avaliação realizadas pelas autoridades competentes incluem a avaliação dos processos de governo e gestão de riscos das instituições para as posições em risco sobre criptoativos e a prestação de serviços de criptoativos, nomeadamente tendo em conta as políticas e os procedimentos das instituições para identificar os riscos, bem como a adequação dos resultados das avaliações a que se referem o artigo 79.º, alínea e), e o artigo 83.º, n.º 4.

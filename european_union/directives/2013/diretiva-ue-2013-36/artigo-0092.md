@@ -14,9 +14,9 @@ c) O órgão de administração, na sua função de fiscalização, deve adotar 
 
 d) A aplicação da política de remuneração deve ser, pelo menos uma vez por ano, objeto de uma análise interna centralizada e independente para fins de cumprimento das políticas e procedimentos de remuneração adotados pelo órgão de administração na sua função de fiscalização;
 
-e) Os trabalhadores que exercem funções de controlo devem ser independentes das unidades de negócio que supervisionam, dispor da autoridade adequada e ser remunerados em função da realização dos objetivos associados às suas funções, independentemente do desempenho das áreas de negócio sob o seu controlo;
+e) Os trabalhadores que exercem funções de controlo interno devem ser independentes das unidades de negócio que supervisionam, dispor da autoridade adequada e ser remunerados em função da realização dos objetivos associados às suas funções, independentemente do desempenho das áreas de negócio sob o seu controlo;
 
-f) A remuneração dos quadros superiores que desempenham funções de gestão de riscos e de conformidade deve ser diretamente supervisionada pelo comité de remunerações a que se refere o artigo 95.º ou, na falta de tal comité, pelo órgão de administração na sua função de fiscalização;
+f) A remuneração dos responsáveis pelas funções de controlo interno deve ser diretamente supervisionada pelo comité de remuneração a que se refere o artigo 95.º ou, na ausência de tal comité, pelo órgão de administração na sua função de fiscalização;
 
 g) A política de remuneração, tendo em conta os critérios nacionais de fixação de salários, deve estabelecer uma clara distinção entre critérios para a fixação:
 
@@ -30,7 +30,7 @@ Para efeitos do n.º 2, as categorias de pessoal cujas atividades profissionais 
 
 a) Todos os membros do órgão de administração e da direção de topo;
 
-b) Os membros do pessoal com responsabilidades de gestão das funções de controlo ou das unidades de negócio significativas da instituição;
+b) Os membros do pessoal com responsabilidades de gestão das funções de controlo interno ou das unidades de negócio significativas da instituição;
 
 c) Os membros do pessoal a quem foram atribuídas remunerações significativas no exercício anterior, desde que estejam preenchidas as seguintes condições:
 

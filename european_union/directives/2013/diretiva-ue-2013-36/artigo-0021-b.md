@@ -24,7 +24,7 @@ a) O valor total de ativos na União do grupo de um país terceiro corresponde �
 
 i) o valor total de ativos de cada instituição na União do grupo de um país terceiro, tal como consta do respetivo balanço consolidado ou dos respetivos balanços individuais, caso o balanço de uma instituição não esteja consolidado; e
 
-ii) o valor total de ativos de cada sucursal do grupo de um país terceiro autorizada na União nos termos da presente diretiva, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8981aa68-fe80-11ef-b7db-01aa75ed71a1.0020.02/DOC_1#E0005)) ou da Diretiva 2014/65/UE;
+ii) o valor total de ativos de cada sucursal do grupo de um país terceiro autorizada na União nos termos da presente diretiva, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0011)) ou da Diretiva 2014/65/UE;
 
 b) O termo «instituição» inclui igualmente as empresas de investimento.
 
@@ -37,6 +37,12 @@ a) A designação e o valor total dos ativos das instituições supervisionadas 
 b) A designação e o valor total dos ativos correspondentes a sucursais autorizadas nesse Estado-Membro nos termos da presente diretiva, da Diretiva 2014/65/UE ou do Regulamento (UE) n.º 600/2014, e os tipos de atividades que estão autorizadas a realizar;
 
 c) A designação e o tipo, conforme referido no n.º 3, das empresas-mãe intermédias na UE constituídas nesse Estado-Membro e a designação do grupo de um país terceiro do qual faz parte.
+
+6-A. A EBA elabora projetos de normas técnicas de execução para especificar os formatos uniformes e as definições e desenvolve as soluções informáticas a aplicar na União para a comunicação das informações a que se refere o n.º 6.
+
+A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 10 de janeiro de 2026.
+
+São conferidas competências à Comissão para adotar as normas técnicas de execução a que se refere o segundo parágrafo do presente número, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
 
 7. A EBA publica no seu sítio Web uma lista de todos os grupos de países terceiros que operam na União e da respetiva ou respetivas empresas-mãe intermédias na UE, conforme aplicável.
 
