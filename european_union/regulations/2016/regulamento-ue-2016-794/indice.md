@@ -32,6 +32,8 @@
 
 [Artigo 9.º — Estrutura administrativa e de gestão da Europol](artigo-0009.md)
 
+[Artigo 9.º-A — Funções e composição do Centro Europeu contra a Introdução Clandestina de Migrantes](artigo-0009-a.md)
+
 ## SECÇÃO 1
 
 ### Conselho de Administração
@@ -70,7 +72,9 @@
 
 [Artigo 20.º-A — Relações com a Procuradoria Europeia](artigo-0020-a.md)
 
-[Artigo 21.º — Acesso da Eurojust e do OLAF às informações conservadas pela Europol](artigo-0021.md)
+[Artigo 21.º](artigo-0021.md)
+
+[Acesso pela Eurojust, pelo OLAF e, unicamente para efeitos do ETIAS, pela Agência Europeia da Guarda de Fronteiras e Costeira e, unicamente para efeitos do VIS, pelas autoridades designadas para o VIS às informações conservadas pela Europol](acesso-pela-eurojust-pelo-olaf-e-unicamente-para-efeitos-do.md)
 
 [Artigo 22.º — Obrigação de notificar os Estados-Membros](artigo-0022.md)
 
@@ -256,44 +260,48 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2017/1939 do Conselho, de 12 de outubro de 2017, que dá execução a uma cooperação reforçada para a instituição da Procuradoria Europeia («Procuradoria Europeia») (JO L 283 de 31.10.2017, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2017/1939 do Conselho, de 12 de outubro de 2017, que dá execução a uma cooperação reforçada para a instituição da Procuradoria Europeia («Procuradoria Europeia») (JO L 283 de 31.10.2017, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2021/784 do Parlamento Europeu e do Conselho, de 29 de abril de 2021, relativo ao combate à difusão de conteúdos terroristas em linha (JO L 172 de 17.5.2021, p. 79).
+> ([^2^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2021/784 do Parlamento Europeu e do Conselho, de 29 de abril de 2021, relativo ao combate à difusão de conteúdos terroristas em linha (JO L 172 de 17.5.2021, p. 79).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2011/93/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à luta contra o abuso e a exploração sexual de crianças e a pornografia infantil e que substitui a Decisão-Quadro 2004/68/JAI do Conselho (JO L 335 de 17.12.2011, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2011/93/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à luta contra o abuso e a exploração sexual de crianças e a pornografia infantil e que substitui a Decisão-Quadro 2004/68/JAI do Conselho (JO L 335 de 17.12.2011, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Decisão 2008/617/JAI do Conselho, de 23 de junho de 2008, relativa à melhoria da cooperação entre as unidades especiais de intervenção dos Estados-Membros da União Europeia em situações de crise (JO L 210 de 6.8.2008, p. 73);
+> ([^4^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2019/1240 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à criação de uma rede europeia de agentes de ligação da imigração (JO L 198 de 25.7.2019, p. 88, ELI: [http://data.europa.eu/eli/reg/2019/1240/oj](http://data.europa.eu/eli/reg/2019/1240/oj)).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2019/881 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativo à ENISA (Agência da União Europeia para a Cibersegurança) e à certificação da cibersegurança das tecnologias da informação e comunicação e que revoga o Regulamento (UE) n.º 526/2013 (Regulamento Cibersegurança) (JO L 151 de 7.6.2019, p. 15).
+> ([^5^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Decisão 2008/617/JAI do Conselho, de 23 de junho de 2008, relativa à melhoria da cooperação entre as unidades especiais de intervenção dos Estados-Membros da União Europeia em situações de crise (JO L 210 de 6.8.2008, p. 73);
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho, de 28 de novembro de 2018, relativo ao estabelecimento, ao funcionamento e à utilização do Sistema de Informação Schengen (SIS) no domínio da cooperação policial e da cooperação judiciária em matéria penal, e que altera e revoga a Decisão 2007/533/JAI do Conselho e revoga o Regulamento (CE) n.º 1986/2006 do Parlamento Europeu e do Conselho e a Decisão 2010/261/UE da Comissão (JO L 312 de 7.12.2018, p. 56).
+> ([^6^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2019/881 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativo à ENISA (Agência da União Europeia para a Cibersegurança) e à certificação da cibersegurança das tecnologias da informação e comunicação e que revoga o Regulamento (UE) n.º 526/2013 (Regulamento Cibersegurança) (JO L 151 de 7.6.2019, p. 15).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva (UE) 2019/1153 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece normas destinadas a facilitar a utilização de informações financeiras e de outro tipo para efeitos de prevenção, deteção, investigação ou repressão de determinadas infrações penais e que revoga a Decisão 2000/642/JAI do Conselho (JO L 186 de 11.7.2019, p. 122).
+> ([^7^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 767/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativo ao Sistema de Informação sobre Vistos (VIS) e ao intercâmbio de dados entre os Estados-Membros sobre os vistos de curta duração, os vistos de longa duração e os títulos de residência (Regulamento VIS) (JO L 218 de 13.8.2008, p. 60).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+> ([^8^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho, de 28 de novembro de 2018, relativo ao estabelecimento, ao funcionamento e à utilização do Sistema de Informação Schengen (SIS) no domínio da cooperação policial e da cooperação judiciária em matéria penal, e que altera e revoga a Decisão 2007/533/JAI do Conselho e revoga o Regulamento (CE) n.º 1986/2006 do Parlamento Europeu e do Conselho e a Decisão 2010/261/UE da Comissão (JO L 312 de 7.12.2018, p. 56).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Decisão 2005/511/JAI do Conselho, de 12 de julho de 2005, relativa à proteção do euro contra a contrafação, através da designação da Europol como repartição central de combate à contrafação do euro (JO L 185 de 16.7.2005, p. 35).
+> ([^9^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva (UE) 2019/1153 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece normas destinadas a facilitar a utilização de informações financeiras e de outro tipo para efeitos de prevenção, deteção, investigação ou repressão de determinadas infrações penais e que revoga a Decisão 2000/642/JAI do Conselho (JO L 186 de 11.7.2019, p. 122).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) 2019/452 do Parlamento Europeu e do Conselho, de 19 de março de 2019, que estabelece um regime de análise dos investimentos diretos estrangeiros na União (JO L 79 I de 21.3.2019, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento Delegado (UE) 2019/715 da Comissão, de 18 de dezembro de 2018, que institui o regulamento financeiro-quadro dos organismos criados ao abrigo do TFUE e do Tratado Euratom e referidos no artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho (JO L 122 de 10.5.2019, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Decisão 2005/511/JAI do Conselho, de 12 de julho de 2005, relativa à proteção do euro contra a contrafação, através da designação da Europol como repartição central de combate à contrafação do euro (JO L 185 de 16.7.2005, p. 35).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
+> ([^12^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) 2019/452 do Parlamento Europeu e do Conselho, de 19 de março de 2019, que estabelece um regime de análise dos investimentos diretos estrangeiros na União (JO L 79 I de 21.3.2019, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Decisão-Quadro 2002/584/JAI do Conselho, de 13 de junho de 2002, relativa ao mandado de detenção europeu e aos processos de entrega entre os Estados-Membros (JO L 190 de 18.7.2002, p.1).
+> ([^13^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento Delegado (UE) 2019/715 da Comissão, de 18 de dezembro de 2018, que institui o regulamento financeiro-quadro dos organismos criados ao abrigo do TFUE e do Tratado Euratom e referidos no artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho (JO L 122 de 10.5.2019, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (CE) n.º 168/2007 do Conselho, de 15 de fevereiro de 2007, que cria a Agência dos Direitos Fundamentais da União Europeia (JO L 53 de 22.2.2007, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (UE) 2015/2219 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, sobre a Agência da União Europeia para a Formação Policial (CEPOL) e que substitui e revoga a Decisão 2005/681/JAI do Conselho (JO L 319 de 4.12.2015, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Decisão-Quadro 2002/584/JAI do Conselho, de 13 de junho de 2002, relativa ao mandado de detenção europeu e aos processos de entrega entre os Estados-Membros (JO L 190 de 18.7.2002, p.1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
+> ([^*1^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Regulamento (CE) n.º 168/2007 do Conselho, de 15 de fevereiro de 2007, que cria a Agência dos Direitos Fundamentais da União Europeia (JO L 53 de 22.2.2007, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0017)) JO C 95 de 1.4.2014, p. 1.
+> ([^*2^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Regulamento (UE) 2015/2219 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, sobre a Agência da União Europeia para a Formação Policial (CEPOL) e que substitui e revoga a Decisão 2005/681/JAI do Conselho (JO L 319 de 4.12.2015, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
+> ([^16^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Regulamento n.º 1 que fixa o regime linguístico da Comunidade Económica Europeia (JO 17 de 6.10.1958, p. 385/58).
+> ([^17^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0019)) JO C 95 de 1.4.2014, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0020)) JO L 136 de 31.5.1999, p. 15.
+> ([^18^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0020)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0021)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
+> ([^19^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0021)) Regulamento n.º 1 que fixa o regime linguístico da Comunidade Económica Europeia (JO 17 de 6.10.1958, p. 385/58).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0022)) JO L 136 de 31.5.1999, p. 15.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#src.E0023)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).

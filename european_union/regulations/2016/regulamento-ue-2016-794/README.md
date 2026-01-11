@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-06-28 | leis-portugal (ato por identificar) |
+| 2026-01-11 | REGULAMENTO (UE) 2021/1133 e mais 1 ato |

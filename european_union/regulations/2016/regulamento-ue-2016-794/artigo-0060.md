@@ -6,7 +6,7 @@
 
 3. O contabilista da Comissão envia ao Tribunal de Contas as contas provisórias do ano N da Europol consolidadas com as contas da Comissão até 31 de março do ano N + 1.
 
-4. Após receção das observações do Tribunal de Contas sobre as contas provisórias da Europol, do ano N nos termos do artigo 246.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0018)), o contabilista da Europol elabora as contas definitivas da Europol desse ano. O diretor executivo apresenta essas contas definitivas ao Conselho de Administração para parecer.
+4. Após receção das observações do Tribunal de Contas sobre as contas provisórias da Europol, do ano N nos termos do artigo 246.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0020)), o contabilista da Europol elabora as contas definitivas da Europol desse ano. O diretor executivo apresenta essas contas definitivas ao Conselho de Administração para parecer.
 
 5. O Conselho de Administração emite um parecer sobre as contas definitivas do ano N da Europol.
 

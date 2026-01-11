@@ -10,7 +10,7 @@
 
 — crimes associados a material nuclear e radioativo;
 
-— introdução clandestina de imigrantes;
+— introdução clandestina de migrantes;
 
 — tráfico de seres humanos;
 
@@ -58,4 +58,6 @@
 
 — abuso e exploração sexual, incluindo material relacionado com o abuso sexual de crianças e aliciamento de crianças para fins sexuais;
 
-— genocídio, crimes contra a humanidade e crimes de guerra.
+— genocídio, crimes contra a humanidade e crimes de guerra;
+
+— violação de medidas restritivas da União.

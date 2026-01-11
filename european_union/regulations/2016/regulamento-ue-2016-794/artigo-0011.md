@@ -4,7 +4,7 @@
 
 Compete ao Conselho de Administração:
 
-a) Adotar anualmente, por maioria de dois terços dos seus membros e em conformidade com o artigo 12.º do presente regulamento, um documento único de programação, como referido no artigo 32.º do Regulamento Delegado (UE) 2019/715 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0011));
+a) Adotar anualmente, por maioria de dois terços dos seus membros e em conformidade com o artigo 12.º do presente regulamento, um documento único de programação, como referido no artigo 32.º do Regulamento Delegado (UE) 2019/715 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 b) Adotar, por maioria de dois terços dos seus membros, o orçamento anual da Europol e exercer outras funções relacionadas com o orçamento da Europol nos termos do capítulo X;
 

@@ -14,6 +14,6 @@ Em conformidade com a legislação nacional, os Estados-Membros só podem ter ac
 
 a) Formas de criminalidade para que a Europol tem competência; e
 
-b) Outras formas de criminalidade grave, conforme previsto na Decisão-Quadro 2002/584/JAI do Conselho ([^13^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0013)).
+b) Outras formas de criminalidade grave, conforme previsto na Decisão-Quadro 2002/584/JAI do Conselho ([^15^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0015)).
 
 4. O pessoal da Europol devidamente habilitado pelo diretor-executivo tem acesso às informações tratadas pela Europol na medida do necessário ao desempenho das suas funções, sem prejuízo do disposto no artigo 67.º.

@@ -44,6 +44,6 @@ Os exemplos referidos nas alíneas f) e i) são anonimizados no que diz respeito
 
 Os exemplos referidos na alínea g) são anonimizados no que diz respeito aos dados pessoais, sem divulgar quaisquer pormenores operacionais e sem prejuízo de quaisquer investigações em curso.
 
-4. O GCPC pode solicitar outros documentos pertinentes necessárias para as suas funções de controlo político das atividades da Europol, sob reserva do disposto no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0016)) e sem prejuízo dos artigos 52.º e 67.º do presente regulamento.
+4. O GCPC pode solicitar outros documentos pertinentes necessárias para as suas funções de controlo político das atividades da Europol, sob reserva do disposto no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0018)) e sem prejuízo dos artigos 52.º e 67.º do presente regulamento.
 
 5. O GCPC pode elaborar conclusões sumárias sobre o controlo político das atividades da Europol, incluindo recomendações específicas não vinculativas dirigidas à Europol, e apresentá-las ao Parlamento Europeu e aos parlamentos nacionais. O Parlamento Europeu envia as referidas conclusões ao Conselho, à Comissão e à Europol, para informação.

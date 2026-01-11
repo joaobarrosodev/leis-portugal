@@ -2,7 +2,7 @@
 
 1.
 
-1. Sob reserva de qualquer limitação imposta nos termos do artigo 19.º, n.^os^ 2 ou 3, e sem prejuízo do artigo 67.º, a Europol pode transferir dados pessoais para autoridades competentes de países terceiros ou organizações internacionais, desde que essa transferência seja necessária ao exercício das suas atribuições, com base no seguinte:
+Sob reserva de qualquer limitação imposta nos termos do artigo 19.º, n.^os^ 2 ou 3, e sem prejuízo do artigo 67.º, a Europol pode transferir dados pessoais para autoridades competentes de países terceiros ou organizações internacionais, desde que essa transferência seja necessária ao exercício das suas atribuições, com base no seguinte:
 
 a) Uma decisão da Comissão, adotada nos termos do artigo 36.º da Diretiva (UE) 2016/680, que estabeleça que o país terceiro, um território ou um ou mais sectores específicos desse país terceiro, ou a organização internacional em causa, assegura um nível de proteção adequado («decisão de adequação»);
 
@@ -26,7 +26,7 @@ b) A Europol tiver avaliado todas as circunstâncias que rodeiem a transferênci
 
 5.
 
-[**►M1**](http://publications.europa.eu/resource/celex/32022R0991) Em derrogação do disposto no n.º 1, o diretor executivo pode, em casos devidamente justificados, autorizar a transferência ou uma categoria de transferências de dados pessoais para uma autoridade competente de um país terceiro ou para uma organização internacional caso a caso, desde que a transferência ou a categoria de transferências seja:**◄**
+[**►M2**](http://publications.europa.eu/resource/celex/32022R0991) Em derrogação do disposto no n.º 1, o diretor executivo pode, em casos devidamente justificados, autorizar a transferência ou uma categoria de transferências de dados pessoais para uma autoridade competente de um país terceiro ou para uma organização internacional caso a caso, desde que a transferência ou a categoria de transferências seja:**◄**
 
 a) Necessária para defender os interesses vitais do titular dos dados ou de outra pessoa;
 

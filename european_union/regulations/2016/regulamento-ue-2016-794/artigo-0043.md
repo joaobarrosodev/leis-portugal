@@ -1,6 +1,6 @@
 ###### Artigo 43.º — Supervisão pela Autoridade Europeia para a Proteção de Dados (AEPD)
 
-1. [**►M1**](http://publications.europa.eu/resource/celex/32022R0991) A AEPD é competente para supervisionar e assegurar a aplicação das disposições do presente regulamento e do Regulamento (UE) 2018/1725 relacionadas com a proteção dos direitos e liberdades fundamentais das pessoas singulares no que diz respeito ao tratamento dos dados pessoais pela Europol, bem como para prestar aconselhamento à Europol e aos titulares de dados sobre questões relativas ao tratamento de dados pessoais.;**◄**. Para esse efeito, cumpre as obrigações previstas no n.º 2, e exerce os poderes previstos no n.º 3, em estreita cooperação com as autoridades nacionais de controlo, nos termos do artigo 44.º
+1. [**►M2**](http://publications.europa.eu/resource/celex/32022R0991) A AEPD é competente para supervisionar e assegurar a aplicação das disposições do presente regulamento e do Regulamento (UE) 2018/1725 relacionadas com a proteção dos direitos e liberdades fundamentais das pessoas singulares no que diz respeito ao tratamento dos dados pessoais pela Europol, bem como para prestar aconselhamento à Europol e aos titulares de dados sobre questões relativas ao tratamento de dados pessoais.;**◄**. Para esse efeito, cumpre as obrigações previstas no n.º 2, e exerce os poderes previstos no n.º 3, em estreita cooperação com as autoridades nacionais de controlo, nos termos do artigo 44.º
 
 2.
 

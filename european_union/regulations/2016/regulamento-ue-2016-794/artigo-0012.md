@@ -8,7 +8,7 @@ Se o Conselho de Administração decidir não tomar em consideração nenhuns el
 
 Logo que o documento único de programação seja adotado, o Conselho de Administração envia-o ao Conselho, à Comissão e ao GCPC.
 
-2. [**►M1**](http://publications.europa.eu/resource/celex/32022R0991) O programa de trabalho plurianual estabelece a programação estratégica global, incluindo os objetivos, resultados esperados e indicadores de desempenho. Estabelece ainda a programação dos recursos, incluindo o orçamento plurianual e o plano de implementação. Inclui a estratégia para as relações com países terceiros e organizações internacionais e as atividades de investigação e inovação da Europol que se encontram previstas.**◄**
+2. [**►M2**](http://publications.europa.eu/resource/celex/32022R0991) O programa de trabalho plurianual estabelece a programação estratégica global, incluindo os objetivos, resultados esperados e indicadores de desempenho. Estabelece ainda a programação dos recursos, incluindo o orçamento plurianual e o plano de implementação. Inclui a estratégia para as relações com países terceiros e organizações internacionais e as atividades de investigação e inovação da Europol que se encontram previstas.**◄**
 
 O programa de trabalho plurianual é executado através de programas de trabalho anuais e, se for caso disso, é atualizado de acordo com os resultados das avaliações externas e internas. A conclusão dessas avaliações é também refletida, sempre que oportuno, no programa de trabalho anual para o ano seguinte.
 

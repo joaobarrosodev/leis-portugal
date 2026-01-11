@@ -16,7 +16,7 @@ b) Análises de natureza estratégica ou temática;
 
 c) Análises operacionais;
 
-d) Facilitar o intercâmbio de informações entre Estados-Membros, a Europol, outros organismos da União, países terceiros, organizações internacionais e organismos privados;
+d) Facilitar o intercâmbio de informações, incluindo através da SIENA, entre Estados-Membros, a Europol, outros organismos da União, países terceiros, organizações internacionais e organismos privados;
 
 e) Projetos de investigação e inovação;
 
@@ -38,7 +38,7 @@ c) Os dados dos projetos em causa só podem ser consultados e tratados por pesso
 
 5. Sem prejuízo do disposto no artigo 8.º, n.º 4, no artigo 18.º, n.º 2, alínea e), no artigo 18.º-A, e do tratamento de dados nos termos do artigo 26.º, n.º 6-C, nos casos em que as infraestruturas da Europol sejam utilizadas para intercâmbios bilaterais de dados pessoais e a Europol não tenha acesso ao conteúdo dos dados, são listadas no anexo II as categorias de dados pessoais e as categorias de titulares cujos dados podem ser recolhidos e tratados para as finalidades do n.º 2 do presente artigo.
 
-5-A. Em conformidade com o artigo 73.º do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/5062e8dd-22f3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0012)), a Europol estabelece, se aplicável e na medida do possível, uma distinção clara entre os dados pessoais que se relacionam com as diferentes categorias de titulares de dados listadas no anexo II.
+5-A. Em conformidade com o artigo 73.º do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/6ee46ceb-1cb8-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0014)), a Europol estabelece, se aplicável e na medida do possível, uma distinção clara entre os dados pessoais que se relacionam com as diferentes categorias de titulares de dados listadas no anexo II.
 
 6. A Europol pode tratar dados temporariamente com a finalidade de determinar se os mesmos são relevantes para as suas funções e, nesse caso, para qual das finalidades referidas no n.º 2. O prazo para o tratamento desses dados para tal efeito não pode ser superior a seis meses a contar da receção desses dados.
 
