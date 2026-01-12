@@ -42,6 +42,8 @@
 
 #### Secção IV — Outras atividades relativas a dispositivos
 
+[Artigo 15.º — Regime de empréstimo ou consignação](artigo-0015.md)
+
 ##### Subsecção I — Reprocessamento de uso único
 
 [Artigo 16.º — Responsabilidades](artigo-0016.md)
@@ -57,6 +59,8 @@
 [Artigo 21.º — Subcontratação](artigo-0021.md)
 
 [Artigo 22.º — Proibição de reprocessamento](artigo-0022.md)
+
+[Artigo 22.º-A — Dispositivos de uso único](artigo-0022-a.md)
 
 [Artigo 23.º — Proibição de disponibilização ou reutilização](artigo-0023.md)
 
@@ -139,3 +143,5 @@
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
 
 [Artigo 54.º — Entrada em vigor e produção de efeitos](artigo-0054.md)
+
+[Assinatura](assinatura.md)

@@ -24,7 +24,7 @@ f) Recusar a distribuição de dispositivos cuja retirada do mercado tenha sido 
 
 g) Devolver ao fabricante ou fornecedor ou destruir todos os dispositivos que não se encontrem em condições de serem distribuídos, salvo se puderem ser utilizados para outros fins legítimos e desde que a não conformidade conste, de modo legível e indelével, do acondicionamento ou da rotulagem do produto em causa;
 
-h) Cumprir as obrigações de vigilância previstas na secção ix do capítulo ii.
+h) Cumprir as obrigações de vigilância previstas na secção viii do capítulo ii.
 
 2 - As entidades que procedem à primeira alienação a título oneroso em território nacional de dispositivos destinados ao fornecimento direto ao público ficam sujeitas ao disposto no número anterior.
 
@@ -37,3 +37,5 @@ b) Designação do produto, número de série ou código de lote e demais identi
 c) Quantidade recebida ou fornecida;
 
 d) Denominação social ou nome e identificação da sede social ou residência do fornecedor e do destinatário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2025 - Diário da República n.º 220/2025, Série I de 2025-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2025-945966852), em vigor a partir de 2026-01-12

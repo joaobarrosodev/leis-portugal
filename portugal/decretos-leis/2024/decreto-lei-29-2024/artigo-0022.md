@@ -33,3 +33,5 @@ a) Produtos enumerados no anexo xvi do Regulamento (UE) 2017/745;
 b) Dispositivos de uso único usados em doente com patologia neurológico de origem desconhecida, que inclua pelo menos dois dos seguintes sintomas: demência progressiva, mioclonias ou ataxia.
 
 3 - Sem prejuízo da aplicação de legislação especial, o disposto nos números anteriores pode ser atualizado sempre que tal se mostre necessário, tendo em conta a evolução dos conhecimentos técnicos, científicos e clínicos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 118/2025 - Diário da República n.º 220/2025, Série I de 2025-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2025-945966852), em vigor a partir de 2026-01-12
