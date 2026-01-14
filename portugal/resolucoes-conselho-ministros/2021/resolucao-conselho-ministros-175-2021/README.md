@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-12-15 | Resolução do Conselho de Ministros n.º 175/2021 |
 | 2024-11-19 | Resolução do Conselho de Ministros n.º 167/2024 |
+| 2026-01-14 | Resolução do Conselho de Ministros n.º 4/2026 |

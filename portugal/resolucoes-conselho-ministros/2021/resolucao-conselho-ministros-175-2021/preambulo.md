@@ -12,7 +12,7 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 20.º e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar as entidades adjudicantes mencionadas no anexo à presente resolução e da qual faz parte integrante a realizar a despesa relativa à aquisição de serviços de vigilância e segurança e a assumir os encargos plurianuais respetivos, no valor total de € 43 737 319,14, a que acresce o imposto sobre o valor acrescentado (IVA), à taxa legal em vigor, por recurso a concurso público com publicação de anúncio no Jornal Oficial da União Europeia.
+1 - Autorizar as entidades adjudicantes mencionadas no anexo à presente resolução e da qual faz parte integrante a realizar a despesa relativa à aquisição de serviços de vigilância e segurança e a assumir os encargos plurianuais respetivos, no valor total de € 62 153 186,36, a que acresce o imposto sobre o valor acrescentado (IVA), à taxa legal em vigor, por recurso a concurso público com publicação de anúncio no Jornal Oficial da União Europeia.
 
 2 - Determinar que os encargos resultantes da despesa referida no número anterior não podem exceder, em cada ano económico, os montantes constantes do anexo à presente resolução, aos quais acresce o IVA à taxa legal em vigor.
 
@@ -23,5 +23,3 @@ Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º d
 5 - Delegar, com a faculdade de subdelegação, no membro do Governo responsável pela área do trabalho, solidariedade e segurança social a competência para a prática de todos os atos subsequentes a realizar no âmbito da presente resolução.
 
 6 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 167/2024 - Diário da República n.º 223/2024, Série I de 2024-11-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/167-2024-896834903), em vigor a partir de 2024-11-19
