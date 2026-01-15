@@ -4,7 +4,7 @@
 
 a) Aplicação do presente quadro regulamentar;
 
-b) Direitos, obrigações, procedimentos, taxas e decisões referentes aos regimes de licença individual e de autorização geral;
+b) Direitos, obrigações, procedimentos, taxas, contribuições financeiras e decisões referentes aos regimes de licença individual e de autorização geral;
 
 c) Registo dos prestadores de serviços postais;
 
@@ -23,3 +23,7 @@ h) Dados estatísticos sobre tráfego, recursos humanos ou outros sobre o mercad
 3 - O relatório previsto no número anterior deve, no mínimo, referir o volume de reclamações apresentadas, identificar os prestadores e os serviços em causa e, dentro de cada serviço, o assunto que é objeto de reclamação.
 
 4 - As informações referidas nos números anteriores podem ser disponibilizadas, nomeadamente, em formato digital na Internet, na sede da ANACOM e em todas as suas delegações, bem como na sua publicação oficial, conforme a natureza da matéria o aconselhe.
+
+> Nota: [Artigo 7.º, Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118) A alteração à presente secção aplica-se às contribuições financeiras relativas aos anos de 2025 e seguintes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118), em vigor a partir de 2026-01-15

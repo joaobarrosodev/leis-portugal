@@ -122,13 +122,21 @@
 
 [Artigo 43.º — Direito à audição](artigo-0043.md)
 
-### Capítulo VII — Taxas, supervisão, fiscalização
-
-#### Secção I — Taxas
+### Capítulo VII — Taxas, contribuição financeira, supervisão e fiscalização
 
 > Nota: [Artigo 7.º, Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118) A alteração ao presente capítulo aplica-se às contribuições financeiras relativas aos anos de 2025 e seguintes.
 
-[Artigo 44.º — Taxas](artigo-0044.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118), em vigor a partir de 2026-01-15
+
+#### Secção I — Taxas e contribuição financeira
+
+> Nota: [Artigo 7.º, Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118) A alteração ao presente capítulo aplica-se às contribuições financeiras relativas aos anos de 2025 e seguintes.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118), em vigor a partir de 2026-01-15
+
+[Artigo 44.º — Taxas e contribuição financeira](artigo-0044.md)
+
+[Artigo 44.º-A — Pagamento da contribuição financeira](artigo-0044-a.md)
 
 #### Secção II — Supervisão e fiscalização
 

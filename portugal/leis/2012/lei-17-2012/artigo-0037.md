@@ -22,7 +22,7 @@ i) Prestar à ANACOM todas as informações que lhes sejam solicitadas, nos term
 
 j) Facultar o acesso à ANACOM às respetivas instalações, equipamentos e documentação para verificação e fiscalização das obrigações a que estão sujeitos, no quadro das competências desta entidade, tal como estabelecidas nos respetivos Estatutos, e nos termos da legislação aplicável ao tipo de procedimento ou processo em causa;
 
-k) Proceder ao pagamento das taxas aplicáveis, nos termos do artigo 44.º;
+k) Proceder ao pagamento das taxas e da contribuição financeira, nos termos dos artigos 44.º e 44.º-A;
 
 l) Exercer a atividade em conformidade com a respetiva licença ou com a comunicação enviada à ANACOM nos termos do artigo 34.º, conforme aplicável;
 
@@ -39,5 +39,9 @@ c) Proceder, sem prejuízo do disposto na alínea c) do número anterior, à med
 3 - As obrigações impostas nos termos da alínea c) do número anterior deverão ser transparentes, acessíveis, não discriminatórias, proporcionais, precisas e claras, publicitadas com a devida antecedência, baseadas em critérios objetivos e devidamente justificadas pela ANACOM, para assegurar a proteção dos utilizadores.
 
 4 - Os prestadores de serviços postais são responsáveis pelo cumprimento integral e pontual das obrigações previstas na presente lei, ainda que, para o exercício da sua atividade, recorram a serviços de outras entidades.
+
+> Nota: [Artigo 7.º, Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118) A alteração ao presente artigo aplica-se às contribuições financeiras relativas aos anos de 2025 e seguintes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 4/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2026-1006464118), em vigor a partir de 2026-01-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2014 - Diário da República n.º 67/2014, Série I de 2014-04-04](https://diariodarepublica.pt/dr/detalhe/lei/16-2014-25344738), em vigor a partir de 2014-04-09
