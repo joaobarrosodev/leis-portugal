@@ -2,7 +2,7 @@
 
 1 - Aplicam-se à avaliação do biénio de 2023/2024 as seguintes disposições do SIADAP, na redação conferida pelo presente decreto-lei:
 
-a) As menções previstas no n.º 4 do artigo 50.º;
+a) As menções previstas no n.º 6 do artigo 50.º;
 
 b) O reconhecimento de mérito previsto no n.º 1 do artigo 51.º; e
 
@@ -26,4 +26,8 @@ e) Zero pontos por cada menção correspondente ao mais baixo nível de avaliaç
 
 5 - O disposto nos números anteriores aplica-se, com as necessárias adaptações, aos sistemas de avaliação adaptados nos termos do n.º 6 do artigo 3.º do SIADAP.
 
-6 - Mantêm-se em vigor os sistemas de avaliação adaptados até à sua revisão para adaptação ao presente decreto-lei, a qual ocorre até 31 de dezembro de 2025, sob pena de caducidade.
+6 - Mantêm-se em vigor os sistemas de avaliação adaptados até à sua revisão para adaptação ao presente decreto-lei, a qual ocorre até 30 de junho de 2026, sob pena de caducidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2026-1006464123), em vigor a partir de 2026-01-15
+
+> Retificado pelo/a [Declaração de Retificação n.º 15/2024/1 - Diário da República n.º 46/2024, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2024-854130979), produz efeitos a partir de 2025-01-01

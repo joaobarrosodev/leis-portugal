@@ -488,7 +488,7 @@ c) [...]
 
 2 - A classificação final do parâmetro competências resulta da média aritmética simples das pontuações atribuídas nas diferentes competências avaliadas.
 
-3 - A classificação da competência a que se refere o n.º 4 do artigo anterior é majorada em 1 nível, até à pontuação máxima de 5, quando a avaliação obtida na formação correspondente é positiva.
+3 - A classificação da competência a que se refere o n.º 5 do artigo anterior é majorada em 1 nível, até à pontuação máxima de 5, quando a avaliação obtida na formação correspondente é positiva.
 
 Artigo 50.º
 
@@ -626,7 +626,7 @@ g) Definir os critérios de desempate necessários ao processo de avaliação, b
 
 h) Garantir, no início de cada ciclo de avaliação, o cumprimento da contratualização dos parâmetros de avaliação e das orientações a que se refere a alínea b);
 
-i) Atribuir, nos casos de não validação das avaliações de desempenho de muito bom, bom ou inadequado, classificação final quantitativa com a correspondente menção qualitativa, nos termos previstos no n.º 4 do artigo 50.º
+i) Atribuir, nos casos de não validação das avaliações de desempenho de Muito bom, Bom ou Inadequado, classificação final quantitativa com a correspondente menção qualitativa, nos termos previstos no n.º 6 do artigo 50.º
 
 2 - O conselho coordenador da avaliação é presidido pelo dirigente máximo do serviço e integra, para além dos dirigentes superiores de 2.º grau, o responsável pela gestão de recursos humanos e um dirigente de cada unidade orgânica, até ao limite de 10, sem prejuízo do disposto no número seguinte, quando superior.
 
@@ -728,7 +728,7 @@ c) À validação das propostas de avaliação de desempenho inadequado;
 
 d) À análise do impacto do desempenho, designadamente para efeitos de reconhecimento do desempenho excelente.
 
-2 - Em caso de não validação da proposta de avaliação, o conselho coordenador da avaliação estabelece a classificação final quantitativa com a correspondente menção qualitativa, nos termos do disposto do n.º 4 do artigo 50.º
+2 - Em caso de não validação da proposta de avaliação, o conselho coordenador da avaliação estabelece a classificação final quantitativa com a correspondente menção qualitativa, nos termos do disposto do n.º 6 do artigo 50.
 
 3 - Nos casos previstos no número anterior o conselho coordenador da avaliação transmite a classificação final ao avaliador para que este dê conhecimento ao avaliado na reunião de avaliação e a remeta para homologação.
 
@@ -829,3 +829,5 @@ Artigo 78.º
 [...]
 
 A realização de auditorias à aplicação dos subsistemas de avaliação do desempenho compete às entidades de controlo das diferentes áreas governativas e, cumulativamente, à IGF, enquanto entidade responsável pelo controlo estratégico da administração financeira do Estado.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 15/2024/1 - Diário da República n.º 46/2024, Série I de 2024-03-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2024-854130979), produz efeitos a partir de 2025-01-01
