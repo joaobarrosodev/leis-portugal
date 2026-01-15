@@ -20,6 +20,12 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
+
+[Anexo II — Republicação do Decreto-Lei n.º 79/2014, de 14 de maio](anexo-ii/anexo.md)
+
 ### Capítulo I — OBJETO E ÂMBITO
 
 [Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
@@ -109,3 +115,5 @@
 [Artigo 32.º-A — Reconhecimento de habilitações ao abrigo de convenções internacionais](anexo-ii/artigo-0032-a.md)
 
 [Artigo 33.º — Norma revogatória](anexo-ii/artigo-0033.md)
+
+[Anexo — Especialidades do grau de mestre, requisitos mínimos de formação para ingresso e grupos de recrutamento](anexo/anexo.md)
