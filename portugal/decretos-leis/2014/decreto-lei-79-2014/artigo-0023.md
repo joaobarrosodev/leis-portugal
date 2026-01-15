@@ -18,7 +18,7 @@ b) Prática docente nos respetivos nível e ciclo de educação e ensino e disci
 
 7 - Aos orientadores cooperantes é atribuído um suplemento remuneratório nas condições e no montante a definir por despacho dos membros do Governo responsáveis pelas áreas das finanças e da educação.
 
-8 - Em alternativa ao suplemento a que se refere o número anterior, os orientadores cooperantes podem optar pela redução da componente letiva do trabalho semanal, desde que não exista inconveniente para o serviço, nos seguintes termos:
+8 - Nos estabelecimentos de educação e ensino públicos, em alternativa ao suplemento a que se refere o número anterior, os orientadores cooperantes podem optar pela redução da componente letiva do trabalho semanal, desde que não exista inconveniente para o serviço, nos seguintes termos:
 
 a) De três horas, para o acompanhamento de um estudante;
 
@@ -35,6 +35,8 @@ b) 150 horas letivas anuais.
 11 - Os orientadores cooperantes são abonados pelo estabelecimento de ensino superior das despesas de deslocação e das ajudas de custo, nos termos legalmente fixados, sempre que se desloquem para participar em ações de formação e em reuniões promovidas por aquele no quadro da parceria estabelecida, não auferindo qualquer outra retribuição pelo exercício das funções de colaboração na formação.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 112/2023 - Diário da República n.º 231/2023, Série I de 2023-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2023-224870952) O presente artigo, na redação conferida pelo decreto-lei n.º 112/2023, de 29 de novembro, é aplicável aos ciclos de estudos conducentes ao grau de mestre iniciados no ano letivo de 2023-2024 quando a prática supervisionada se inicie no segundo ano letivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2026 - Diário da República n.º 9/2026, Série I de 2026-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2026-1006464121), em vigor a partir de 2026-01-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9-A/2025 - Diário da República n.º 32/2025, Suplemento, Série I de 2025-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-a-2025-907406911), em vigor a partir de 2025-02-15
 
