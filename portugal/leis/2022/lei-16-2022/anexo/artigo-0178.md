@@ -132,21 +132,21 @@ k) A utilização de recursos de numeração sem obtenção do respetivo direito
 
 l) A falta de cooperação com a ARN, em violação do disposto no n.º 3 do artigo 58.º;
 
-m) O incumprimento de qualquer das obrigações previstas no artigo 59.º;
+m) [Revogada.]
 
-n) O incumprimento das obrigações previstas nos n.os 1 e 2 do artigo 60.º;
+n) [Revogada.]
 
-o) O incumprimento das medidas previstas nos n.os 1 e 2 do artigo 61.º;
+o) [Revogada.]
 
-p) O incumprimento dos requisitos adicionais previstos nos n.os 1 e 2 do artigo 62.º;
+p) [Revogada.]
 
-q) O incumprimento das determinações impostas pela Comissão ou a oposição ou criação de obstáculos à realização da avaliação de segurança previstas, respetivamente, nos n.os 5 e 7 do artigo 62.º;
+q) [Revogada.]
 
-r) O incumprimento de qualquer das obrigações previstas nos n.os 1, 2 e 4 do artigo 63.º;
+r) [Revogada.]
 
-s) A oposição ou a criação de obstáculos à auditoria prevista no n.º 3 do artigo 63.º;
+s) [Revogada.]
 
-t) O incumprimento das instruções vinculativas previstas no n.º 1 do artigo 64.º;
+t) [Revogada.]
 
 u) O incumprimento das obrigações previstas nos n.os 1 e 2 do artigo 66.º;
 
@@ -301,3 +301,7 @@ e) Se praticadas por grande empresa, de 20 000 (euro) a 5 000 000 (euro).
 15 - Nos casos referidos no número anterior o infrator pode ser sujeito pela ARN à injunção de cumprir o dever ou a ordem em causa, cujo incumprimento no prazo fixado pode determinar a aplicação de uma sanção pecuniária compulsória, nos termos do artigo 181.º
 
 16 - As contraordenações previstas na presente lei são puníveis por negligência.
+
+> Nota: [Artigo 10.º, Decreto-Lei n.º 125/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401) A revogação das alíneas m) a t) do n.º 3 do presente artigo produz efeitos após a substituição ou revogação, pelas entidades competentes, dos regulamentos e atos adotados pela ANACOM, em matéria de segurança e de integridade das redes e serviços, ao abrigo da presente lei, da Lei n.º 5/2004, de 10 de fevereiro e do Decreto-Lei n.º 65/2021, de 30 de julho, e que não sejam incompatíveis com o disposto no Decreto-Lei n.º 125/2025, de 4 de dezembro.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 125/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401), em vigor a partir de 2026-04-03

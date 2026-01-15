@@ -49,3 +49,7 @@ h) Um representante da Direção-Geral da Política de Defesa.
 7 - A Comissão pode solicitar às entidades envolvidas a prestação de qualquer informação necessária ao desenvolvimento da atividade prevista nos n.os 3 a 5, bem como realizar inspeções sempre que a avaliação de segurança seja realizada a propósito da instalação de uma determinada rede comunicações eletrónicas.
 
 8 - A Comissão deve aprovar um regulamento interno que estabeleça as regras de organização e funcionamento.
+
+> Nota: [Artigo 10.º, Decreto-Lei n.º 125/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401) A revogação do presente artigo produz efeitos após a substituição ou revogação, pelas entidades competentes, dos regulamentos e atos adotados pela ANACOM, em matéria de segurança e de integridade das redes e serviços, ao abrigo da presente lei, da Lei n.º 5/2004, de 10 de fevereiro e do Decreto-Lei n.º 65/2021, de 30 de julho, e que não sejam incompatíveis com o disposto no Decreto-Lei n.º 125/2025, de 4 de dezembro.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 125/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401), em vigor a partir de 2026-04-03

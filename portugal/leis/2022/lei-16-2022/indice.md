@@ -186,6 +186,8 @@
 
 #### Secção II — Segurança das redes e serviços
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 125/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401), em vigor a partir de 2026-04-03
+
 [Artigo 59.º — Segurança das redes e serviços](anexo/artigo-0059.md)
 
 [Artigo 60.º — Incidentes de segurança](anexo/artigo-0060.md)
@@ -528,4 +530,4 @@
 
 [Anexo IV — Escalões de rendimentos relevantes](anexo-iv/anexo.md)
 
-[Anexo V](anexo-v/anexo.md)
+[Anexo V — Fórmula de cálculo para o escalão 2](anexo-v/anexo.md)
