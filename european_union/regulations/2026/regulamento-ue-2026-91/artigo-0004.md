@@ -1,0 +1,5 @@
+###### Artigo 4.º — Medidas transitórias
+
+1. O aditivo para a alimentação animal 6-fitase produzida com *Trichoderma reesei* CBS 126897, autorizado pelo Regulamento de Execução (UE) n.º 292/2014, e as pré-misturas que o contenham, que se destinem a aves de capoeira, leitões desmamados, porcos de engorda e porcas, e que sejam produzidos e rotulados antes de 4 de agosto de 2026 em conformidade com as regras aplicáveis antes de 4 de fevereiro de 2026, podem continuar a ser colocados no mercado e utilizados até que se esgotem as suas existências.
+
+2. Os alimentos compostos para animais e as matérias-primas para a alimentação animal que contenham o aditivo para a alimentação animal referido no n.º 1, que se destinem a aves de capoeira, leitões desmamados, porcos de engorda e porcas, e que sejam produzidos e rotulados antes de 4 de fevereiro de 2027 em conformidade com as regras aplicáveis antes de 4 de fevereiro de 2026, podem continuar a ser colocados no mercado e utilizados até que se esgotem as suas existências.
