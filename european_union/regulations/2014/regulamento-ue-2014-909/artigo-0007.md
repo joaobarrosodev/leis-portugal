@@ -12,6 +12,10 @@ O regime sancionatório a que se refere o primeiro parágrafo inclui sanções p
 
 O regime sancionatório referido no n.º 2 não se aplica a:
 
+a) Falhas de liquidação cuja causa subjacente não seja imputável aos participantes na transação;
+
+b) Operações que não sejam consideradas negociação;
+
 c) Transações em que o participante incumpridor seja uma CCP, com exceção das transações realizadas por uma CCP em que esta não se interpõe entre as contrapartes; ou
 
 d) Transações em que seja aberto um processo de insolvência contra o participante incumpridor.
@@ -38,7 +42,7 @@ A Comissão revê periodicamente, e pelo menos de quatro em quatro anos os parâ
 
 7. As CSDs, as CCPs e as plataformas de negociação estabelecem procedimentos que lhes permitam suspender, em consulta com as autoridades competentes respetivas, um participante que, de forma constante e sistemática, não entregue, na data de liquidação prevista, os instrumentos financeiros a que se refere o artigo 5.º, n.º 1, e divulgar publicamente a identidade desse participante, desde que lhe tenham dado oportunidade de apresentar observações e desde que tenham sido devidamente informadas as autoridades competentes das CSDs, das CCPs e das plataformas de negociação, bem como as desse participante. Além de serem consultadas antes de qualquer suspensão, as CSDs, as CCPs e as plataformas de negociação notificam sem demora as respetivas autoridades competentes da suspensão de um participante. As autoridades competentes informam de imediato as autoridades relevantes da suspensão do participante.
 
-A divulgação pública das suspensões não pode conter dados pessoais na aceção do artigo 4.º, ponto 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/5b2ba70c-e880-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0003)).
+A divulgação pública das suspensões não pode conter dados pessoais na aceção do artigo 4.º, ponto 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/480766c0-0ce3-11f1-8870-01aa75ed71a1.0001.02/DOC_1#E0003)).
 
 O presente número não se aplica aos participantes incumpridores que sejam CCPs nem nos casos em que seja aberto um processo de insolvência contra o participante incumpridor.
 

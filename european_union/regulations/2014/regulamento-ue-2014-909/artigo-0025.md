@@ -4,6 +4,8 @@
 
 2. Não obstante o n.º 1, as CSDs de países terceiros que tencionem prestar os serviços principais referidos no Anexo, Secção A, pontos 1 e 2, em relação a instrumentos financeiros constituídos nos termos do direito de um Estado-Membro a que se refere o artigo 49.º, n.º 1, segundo parágrafo, ou constituir uma sucursal num Estado-Membro, ficam sujeitas ao procedimento a que se referem os n.^os^ 4 a 11 do presente artigo.
 
+2-A. As CSDs de um país terceiro que tencionem prestar o serviço principal a que se refere a secção A, ponto 3, do anexo, em relação a instrumentos financeiros constituídos nos termos do direito de um Estado-Membro a que se refere o artigo 49.º, n.º 1, segundo parágrafo, notificam a ESMA do mesmo. A ESMA informa da notificação recebida a autoridade competente do Estado-Membro ao abrigo de cujo direito são constituídos os instrumentos financeiros.
+
 3. As CSDs estabelecidas e autorizadas na União podem manter ou estabelecer uma ligação com as CSDs de países terceiros nos termos do artigo 48.º.
 
 4.
@@ -18,7 +20,7 @@ c) Foram estabelecidos acordos de cooperação entre a ESMA e as autoridades res
 
 d) Sempre que relevante, a CSD do país terceiro toma as medidas necessárias para que os seus utilizadores possam dar cumprimento ao direito nacional aplicável do Estado-Membro em que a CSD do país terceiro tenciona prestar serviços de CSD, incluindo o direito a que se refere o artigo 49.º, n.º 1, segundo parágrafo, e a adequação dessas medidas foi confirmada pelas autoridades competentes do Estado-Membro em que a CSD do país terceiro tenciona prestar serviços de CSD;
 
-e) A CSD do país terceiro está estabelecida ou autorizada num país terceiro não identificado como país terceiro de risco elevado nos atos delegados adotados nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/5b2ba70c-e880-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0005)).
+e) A CSD do país terceiro está estabelecida ou autorizada num país terceiro não identificado como país terceiro de risco elevado nos atos delegados adotados nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/480766c0-0ce3-11f1-8870-01aa75ed71a1.0001.02/DOC_1#E0005)).
 
 5.
 
