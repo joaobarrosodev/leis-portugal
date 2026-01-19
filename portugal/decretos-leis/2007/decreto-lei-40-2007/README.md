@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-02-20 | Decreto-Lei n.º 40/2007 |
 | 2023-08-01 | Decreto-Lei n.º 64-A/2023 |
+| 2026-01-19 | Decreto-Lei n.º 3/2026 |
