@@ -250,15 +250,17 @@ o) […]
 
 p) […]
 
-q) Identificação dos proprietários dos sistemas identificados na alínea anterior, acordos de nível de serviço associados e programas, sistemas ou licenças informáticas, incluindo uma discriminação das respetivas entidades jurídicas, das funções críticas e linhas de negócio estratégicas, bem como uma identificação dos terceiros prestadores de serviços de TIC críticos, tal como definido no artigo 3.º, ponto 23, do [Regulamento (UE) 2022/2554](https://data.europa.eu/eli/reg/2022/2554/oj?locale=pt) do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022;
+q) […]
 
-r) […]
+r) Identificação dos proprietários dos sistemas identificados na alínea anterior, acordos de nível de serviço associados e programas, sistemas ou licenças informáticas, incluindo uma discriminação das respetivas entidades jurídicas, das funções críticas e linhas de negócio estratégicas, bem como uma identificação dos terceiros prestadores de serviços de TIC críticos, tal como definido no artigo 3.º, ponto 23, do [Regulamento (UE) 2022/2554](https://data.europa.eu/eli/reg/2022/2554/oj?locale=pt) do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022;
 
 s) […]
 
 t) […]
 
-u) Resultados dos testes de resiliência operacional digital das instituições realizados ao abrigo do [Regulamento (UE) 2022/2554](https://data.europa.eu/eli/reg/2022/2554/oj?locale=pt) do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
+u) […]
+
+v) Resultados dos testes de resiliência operacional digital das instituições realizados ao abrigo do [Regulamento (UE) 2022/2554](https://data.europa.eu/eli/reg/2022/2554/oj?locale=pt) do Parlamento Europeu e do Conselho, de 14 de dezembro de 2022.
 
 2 - […]
 
@@ -339,3 +341,5 @@ dd) A resiliência operacional digital dos sistemas de rede e informação que a
 3 - […]
 
 4 - […]»
+
+> Alterado pelo/a [Declaração de Retificação n.º 3/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2026-1017369015), publicado em 2026-01-21.
