@@ -1,5 +1,7 @@
-###### Artigo 8.º — Duração
+###### Artigo 8.º — Duração da permanência em unidades intermédias ou camas intermédias
 
-1 - O acolhimento regulado pela presente portaria e respetivo financiamento pelo valor convencionado nos n.os 1 e 2 do artigo 6.º é efetuado por um período de seis meses, podendo ser renovado por igual período, quando devidamente justificado e fundamentado, nos termos do acompanhamento previsto no artigo 3.º
+1 - O acolhimento em unidade intermédia ou cama intermédia tem a duração máxima de seis meses, podendo ser renovável, em casos excecionais, por mais seis meses.
 
-2 - No mês anterior ao término do prazo estipulado no n.º 1, os intervenientes avaliam a melhor solução para a pessoa, acautelando a sua vontade, no âmbito da cooperação e nos termos previstos no n.º 5 do artigo 3.º
+2 - Durante o período de acolhimento em unidade intermédia ou cama intermédia e, no limite, no mês imediatamente anterior ao termo do prazo máximo de permanência, os serviços do ISS, I. P., em articulação com o beneficiário da vaga ou o respetivo representante legal, determinam a solução mais adequada com vista ao encaminhamento da pessoa para uma resposta social de carácter permanente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 20/2026/1 - Diário da República n.º 13/2026, Série I de 2026-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/20-2026-1016097567), em vigor a partir de 2026-01-21

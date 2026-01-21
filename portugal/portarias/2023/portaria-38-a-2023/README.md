@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2023-02-02 | Portaria n.º 38-A/2023 |
 | 2023-08-11 | Portaria n.º 256/2023 |
+| 2026-01-21 | Portaria n.º 20/2026/1 |
