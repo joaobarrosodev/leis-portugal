@@ -1,10 +1,10 @@
-###### Artigo 11.º — Comparticipação financeira em ERPI, LR e SAD
+###### Artigo 11.º — Comparticipação financeira em resposta social para descanso do Cuidador
 
-1 - Na medida do descanso do cuidador informal, para a frequência das pessoas cuidadas em ERPI, há lugar a uma comparticipação financeira da segurança social correspondente ao valor mensal convencionado de (euro) 1554 por utente.
+1 - Na medida do descanso do cuidador informal, para a frequência das pessoas cuidadas em ERPI, há lugar a uma comparticipação financeira da segurança social correspondente ao valor mensal convencionado para as vagas reservadas para a segurança social definido em sede de compromisso de cooperação para o setor social e solidário.
 
-2 - Na medida do descanso do cuidador informal, para a frequência das pessoas cuidadas em LR, há lugar a uma comparticipação financeira da segurança social correspondente ao valor mensal convencionado de (euro) 1965,27 por utente.
+2 - Na medida do descanso do cuidador informal, para a frequência das pessoas cuidadas em LR, há lugar a uma comparticipação financeira da segurança social correspondente ao valor mensal convencionado para as vagas reservadas para a segurança social definido em sede de compromisso de cooperação para o setor social e solidário.
 
-3 - Para a prestação de cuidados e serviços às pessoas cuidadas em SAD, na medida de descanso do cuidador, há lugar a uma comparticipação financeira da segurança social correspondente a 140 % do valor mensal inscrito no acordo de cooperação respetivo.
+3 - Para a prestação de cuidados e serviços às pessoas cuidadas em SAD e outras respostas sociais de natureza não residencial, na medida de descanso do cuidador, há lugar a uma comparticipação financeira da segurança social correspondente a 140 % do valor mensal inscrito no compromisso de cooperação respetivo.
 
 4 - O valor referido nos n.os 1 a 3 é objeto de atualização anual no âmbito do Compromisso de Cooperação para o Setor Social e Solidário.
 
@@ -13,3 +13,5 @@
 6 - O valor da comparticipação financeira referido nos n.os 1 a 3 inclui as despesas com fraldas e todas as atividades e serviços previstos na Portaria n.º 67/2012, de 21 de março, na Portaria n.º 59/2015, de 2 de março, na sua redação atual, e na Portaria n.º 38/2013, de 30 de janeiro.
 
 7 - A reserva de vagas para descanso do cuidador é efetuada mediante celebração de adenda ao acordo de cooperação, ou de novo acordo de cooperação a celebrar entre as IPSS ou legalmente equiparadas e o ISS, I. P., respeitando a capacidade autorizada do equipamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 21/2026/1 - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/21-2026-1017369025), em vigor a partir de 2026-01-22

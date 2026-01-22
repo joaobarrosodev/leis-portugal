@@ -22,10 +22,12 @@
 
 [Artigo 10.º — Gestão de vagas](artigo-0010.md)
 
-[Artigo 11.º — Comparticipação financeira em ERPI, LR e SAD](artigo-0011.md)
+[Artigo 11.º — Comparticipação financeira em resposta social para descanso do Cuidador](artigo-0011.md)
 
 [Artigo 12.º — Alteração ao anexo à Portaria n.º 196-A/2015, de 1 de julho](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 4 do artigo 7.º)](anexo/anexo.md)
