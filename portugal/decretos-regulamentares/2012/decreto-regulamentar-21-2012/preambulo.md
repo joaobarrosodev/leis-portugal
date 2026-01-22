@@ -13,3 +13,5 @@ Assim, no cumprimento destas orientações, procede-se à reorganização da Sec
 Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 24.º da Lei n.º 4/2004, de 15 de Janeiro, e nos termos da alínea c) do artigo 199.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 43-B/2024 - Diário da República n.º 126/2024, Suplemento, Série I de 2024-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938) O presente decreto regulamentar encontra-se revogado pelo Decreto-Lei n.º 43-B/2024, de 2 de julho. Contudo, a revogação apenas produz efeitos em 1 de junho de 2025, nos termos do faseamento operacional definido no Anexo IV deste.

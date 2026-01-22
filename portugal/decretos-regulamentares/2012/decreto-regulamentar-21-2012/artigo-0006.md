@@ -13,3 +13,5 @@ c) Os subsídios, subvenções e comparticipações de entidades públicas e pri
 d) Quaisquer outras receitas que por lei, contrato ou outro título lhe sejam atribuídas.
 
 3 - As quantias cobradas pela SG são fixadas e periodicamente actualizadas por despacho dos membros do Governo responsáveis pelas áreas da segurança social e das finanças, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indirectos de funcionamento.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 10/2026 - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2026-1017369016), em vigor a partir de 2026-01-22
