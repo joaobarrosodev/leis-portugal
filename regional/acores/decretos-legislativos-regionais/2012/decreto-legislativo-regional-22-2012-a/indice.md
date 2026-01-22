@@ -52,11 +52,11 @@
 
 [Artigo 14.º — Listas de ordenação](anexo/artigo-0014.md)
 
-[Artigo 15.º — Das colocações](anexo/artigo-0015.md)
+[Artigo 15.º — Colocações](anexo/artigo-0015.md)
 
 [Artigo 16.º — Contrato de trabalho por tempo indeterminado](anexo/artigo-0016.md)
 
-[Artigo 17.º — Formalização dos contratos de trabalho](anexo/artigo-0017.md)
+[Artigo 17.º — Formalização e cumprimento dos contratos de trabalho](anexo/artigo-0017.md)
 
 [Artigo 18.º — Obrigações dos docentes](anexo/artigo-0018.md)
 
@@ -69,6 +69,8 @@
 [Artigo 21.º — Procedimento concursal interno de afetação](anexo/artigo-0021.md)
 
 [Artigo 22.º — Contratação a termo resolutivo](anexo/artigo-0022.md)
+
+[Artigo 22.º-A — Período experimental e denúncia de contrato](anexo/artigo-0022-a.md)
 
 [Artigo 23.º — Celebração de contrato a termo resolutivo](anexo/artigo-0023.md)
 

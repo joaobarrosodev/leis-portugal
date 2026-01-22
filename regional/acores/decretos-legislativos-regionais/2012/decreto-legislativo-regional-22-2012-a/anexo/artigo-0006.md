@@ -1,10 +1,10 @@
 ###### Artigo 6.º — Abertura
 
-1 - Os procedimentos concursais interno e externo de provimento são abertos anualmente, no decorrer do mês de fevereiro, pela direção regional competente em matéria de educação, por aviso a publicar na Bolsa de Emprego Público - Açores, adiante designada por BEP-Açores, pelo prazo de dez dias úteis.
+1 - Os procedimentos concursais interno e externo de provimento são abertos anualmente, no decorrer do mês de março, pela direção regional competente em matéria de administração educativa, por aviso a publicar na Bolsa de Emprego Público dos Açores, adiante designada por BEP-Açores, pelo prazo de oito dias úteis.
 
-2 - O procedimento concursal interno de afetação para preenchimento de lugares resultantes da variação das necessidades transitórias é aberto anualmente, no decorrer dos meses de maio ou junho, pela direção regional competente em matéria de educação, pelo prazo de cinco dias úteis.
+2 - O procedimento concursal interno de afetação para preenchimento de lugares resultantes da variação das necessidades transitórias é aberto anualmente, no decorrer dos meses de maio ou junho, pela direção regional competente em matéria de administração educativa, pelo prazo de cinco dias úteis.
 
-3 - O procedimento concursal para contratação a termo resolutivo é aberto anualmente, até ao fim da primeira semana de julho, pela direção regional competente em matéria de educação, pelo prazo de cinco dias úteis, podendo ser aberto, ainda, em simultâneo com o concurso externo de provimento.
+3 - O procedimento concursal para contratação a termo resolutivo é aberto anualmente, até ao fim da primeira semana de julho, pela direção regional competente em matéria de administração educativa, pelo prazo de cinco dias úteis, podendo ser aberto, ainda, em simultâneo com o concurso externo de provimento.
 
 4 - Do aviso de abertura do procedimento concursal deve constar, designadamente:
 
@@ -20,6 +20,8 @@ e) Local de publicitação dos projetos de listas, listas ordenadas de graduaç�
 
 f) Endereço para impugnação administrativa.
 
-5 - Do aviso de abertura deve constar a obrigatoriedade de utilização de formulário eletrónico em todas as fases do procedimento, em modelos aprovados e disponibilizados pela direção regional competente em matéria de educação.
+5 - Do aviso de abertura deve constar a obrigatoriedade de utilização de formulário eletrónico em todas as fases do procedimento, em modelos aprovados e disponibilizados pela direção regional competente em matéria de administração educativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2026-1017369037), em vigor a partir de 2026-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12

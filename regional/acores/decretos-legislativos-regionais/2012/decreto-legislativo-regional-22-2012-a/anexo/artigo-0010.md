@@ -22,7 +22,7 @@ c) Candidatos com mais idade.
 
 6 - O tempo de serviço referido no Decreto-Lei n.º 169/85, de 20 de maio, alterado pelo Decreto-Lei n.º 17/88, de 21 de janeiro, é considerado como serviço docente oficial, para efeitos de concurso previsto neste Regulamento.
 
-7 - Para efeitos de contagem do tempo de serviço a que se refere a alínea f) do n.º 2 do artigo 7.º, são consideradas como tempo de serviço as ausências elencadas no n.º 2 do artigo 247.º do Estatuto da Carreira Docente.
+7 - Para efeitos de contagem do tempo de serviço a que se refere a alínea f) do n.º 2 do artigo 7.º, são consideradas como tempo de serviço as ausências elencadas no n.º 2 do artigo 218.º do Estatuto da Carreira Docente.
 
 8 - Sem prejuízo do disposto no n.º 1, para os candidatos aos grupos de recrutamento de Educação Especial releva, para efeitos do cálculo da graduação profissional, consoante opção dos mesmos, o curso de formação inicial para a docência ou o curso de qualificação especializada.
 
@@ -31,6 +31,8 @@ c) Candidatos com mais idade.
 10 - Para efeitos de contagem do tempo de serviço docente a que se referem as alíneas a) e b) do n.º 1, os anos escolares integrados no decurso do período avaliativo a decorrer consideram-se avaliados com a menção obtida no processo de avaliação imediatamente anterior.
 
 11 - Aos docentes que se mantiverem em exercício de funções no mesmo quadro de escola por mais de um ano escolar, na primeira candidatura ao concurso interno de provimento para transição de lugar de quadro, acresce, à graduação profissional calculada de acordo com o n.º 1, 0,5 valores por cada ano escolar de serviço docente efetivamente prestado, até ao máximo de três valores, nas unidades orgânicas e nos termos que, para o efeito, vierem a ser fixados por portaria do membro do Governo Regional competente em matéria de educação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2026-1017369037), em vigor a partir de 2026-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2021/A - Diário da República n.º 75/2021, Série I de 2021-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2021-161587773), em vigor a partir de 2021-04-20
 

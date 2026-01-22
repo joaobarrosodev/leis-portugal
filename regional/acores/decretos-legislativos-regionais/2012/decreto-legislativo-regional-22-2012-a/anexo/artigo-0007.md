@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Candidatura
 
-1 - A candidatura ao procedimento concursal é formalizada através do preenchimento de formulário eletrónico, aprovado e disponibilizado pela direção regional competente em matéria de educação.
+1 - A candidatura ao procedimento concursal é formalizada através do preenchimento de formulário eletrónico, aprovado e disponibilizado pela direção regional competente em matéria de administração educativa.
 
 2 - Do formulário devem constar obrigatoriamente:
 
@@ -14,7 +14,7 @@ d) Nível de educação ou de ensino a que o candidato concorre e respetivos gru
 
 e) Elementos necessários à ordenação do candidato, de acordo com os critérios legais estabelecidos e opções do candidato;
 
-f) Tempo de serviço docente prestado em estabelecimento do ensino oficial e prestado no ensino particular, contado nos termos do artigo 247.º do Estatuto da Carreira Docente;
+f) Tempo de serviço docente prestado em estabelecimentos de ensino oficial e prestado no ensino particular, contado nos termos do artigo 219.º do Estatuto da Carreira Docente;
 
 g) Formulação das preferências por unidade orgânica e de outras opções de candidatura.
 
@@ -25,5 +25,7 @@ g) Formulação das preferências por unidade orgânica e de outras opções de 
 5 - O tempo de serviço declarado no formulário de candidatura é contado de acordo com o registo biográfico do docente, devendo ser confirmado pelo órgão executivo da unidade orgânica onde o candidato exerce funções ou, no caso de não se encontrar a exercer funções, nos termos do n.º 3.
 
 6 - As falsas declarações e as falsas confirmações de elementos são passíveis de procedimento disciplinar e criminal, nos termos da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2026-1017369037), em vigor a partir de 2026-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12

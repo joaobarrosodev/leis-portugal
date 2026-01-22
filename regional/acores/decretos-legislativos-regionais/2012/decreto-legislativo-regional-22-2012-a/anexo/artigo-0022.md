@@ -10,4 +10,8 @@
 
 5 - Consideram-se nulos os contratos que não obedecerem ao estabelecido no presente Regulamento.
 
+6 - Sem prejuízo do disposto no n.º 3 do artigo 19.º, os trabalhadores em funções públicas, em situação de licença sem remuneração de longa duração, que tenham requerido o regresso ao serviço de origem e cujo posto de trabalho se encontre ocupado ou cujo posto de trabalho não seja ocupado durante o período de gozo da licença, podem ser opositores aos procedimentos concursais centralizados e de escola para contratação a termo resolutivo de pessoal docente, nos termos previstos no presente Regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2026-1017369037), em vigor a partir de 2026-01-22
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12

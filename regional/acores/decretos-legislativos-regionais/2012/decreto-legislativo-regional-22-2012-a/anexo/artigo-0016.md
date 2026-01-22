@@ -2,7 +2,7 @@
 
 1 - A celebração de contrato por tempo indeterminado com pessoal docente colocado nos quadros de escola, nos quadros de ilha ou no quadro regional de Educação Moral e Religiosa Católica deve ser sempre feita por conveniência urgente de serviço, sendo devidos os respetivos abonos a partir da sua celebração.
 
-2 - Os docentes colocados sem habilitação profissional cumprem um período experimental, com a duração da realização da profissionalização em serviço.
+2 - Os docentes colocados sem habilitação profissional cumprem um período experimental, com a duração da realização da profissionalização em serviço, a concluir no prazo máximo de quatro anos após a abertura dos primeiros cursos correspondentes às condições de profissionalização, nos termos da legislação em vigor, sob pena de anulação da colocação obtida, salvo se por motivo não imputável ao docente, caso em que o prazo máximo previsto no número anterior pode ser prorrogado por um período de até mais dois anos.
 
 3 - Obtida a profissionalização, cessa o período experimental dos docentes, com efeitos ao dia 1 do mês seguinte àquele em que a mesma é concluída.
 
@@ -16,13 +16,15 @@ a) Anulação da colocação;
 
 b) Impossibilidade de celebração do respetivo contrato;
 
-c) Impossibilidade de, no respetivo ano escolar e nos dois anos escolares subsequentes, serem colocados em exercício de funções docentes em estabelecimentos de educação da rede pública regional, ficando, ainda, impedidos de se candidatarem aos procedimentos concursais que para esses anos forem abertos.
+c) Impossibilidade de, no respetivo ano escolar e no ano escolar subsequente, serem colocados em exercício de funções docentes em estabelecimentos de educação da rede pública regional, ficando, ainda, impedidos de se candidatarem aos procedimentos concursais que para esses anos forem abertos.
 
-7 - O disposto no número anterior pode não ser aplicado em virtude de motivos devidamente fundamentados, reconhecidos como tal por despacho do diretor regional competente em matéria de educação.
+7 - O disposto no número anterior pode não ser aplicado em virtude de motivos devidamente fundamentados, reconhecidos como tal por despacho do diretor regional competente em matéria de administração educativa.
 
 8 - A celebração do contrato por tempo indeterminado dos docentes dos quadros de escola, de ilha e regional de Educação Moral e Religiosa Católica está sujeita à forma escrita e do contrato devem constar a assinatura do docente e do presidente ou diretor do órgão executivo da unidade orgânica onde obtiver colocação.
 
 9 - Consideram-se nulos os contratos que não obedeçam ao estabelecido no presente Regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2026-1017369037), em vigor a partir de 2026-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2021/A - Diário da República n.º 75/2021, Série I de 2021-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2021-161587773), em vigor a partir de 2021-04-20
 
