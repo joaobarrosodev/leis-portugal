@@ -13,3 +13,5 @@ ii) Na qualidade de supranumerário, de duração não inferior a 1 mês a bordo
 c) Tenha obtido aprovação no curso de formação avançada apropriado.
 
 2 - O curso de formação avançada para navios-tanque de gases liquefeitos referido na alínea c) do número anterior deve abranger as matérias indicadas no parágrafo 2 da secção A-V/1-2 do Código STCW, tendo em conta as orientações da secção B-V/1-2 do referido código.
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23

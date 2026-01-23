@@ -37,3 +37,5 @@ iv) Qualificação para ministrar os primeiros socorros a bordo das embarcaçõe
 7 - O exame referido no n.º 5 deve abranger um conjunto das matérias indicadas na tabela A-III/2 do Código STCW, segundo os métodos e critérios nela previstos.
 
 8 - O exame a que se reporta o n.º 5 pode restringir-se apenas a um dos tipos de máquinas de propulsão, facto que deve ser registado no respetivo certificado, enquanto o oficial não fizer prova de que possui os requisitos que permitem a emissão do certificado previsto no n.º 5.
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23

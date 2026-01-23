@@ -31,3 +31,5 @@ c) Terem obtido aprovação num exame aprovado; ou
 d) Terem concluído um curso ou cursos aprovados.
 
 8 - Os pedidos de renovação que se refere o presente artigo devem ser efetuados pelo seu titular, até três meses, antes da data de caducidade dos respetivos certificados.
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23

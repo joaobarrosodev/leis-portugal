@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Classificação dos certificados profissionais](artigo-0002.md)
@@ -16,13 +18,21 @@
 
 ### Capítulo II — Certificados de competência
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 #### Secção I — Tipologia
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 6.º — Tipos de certificados de competência](artigo-0006.md)
 
 #### Secção II — Condições para a emissão dos certificados de competência
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 ##### Subsecção I — Secção de convés
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 7.º — Certificado de competência como oficial chefe de quarto de navegação em navios de mar de arqueação bruta igual ou superior a 500](artigo-0007.md)
 
@@ -40,6 +50,8 @@
 
 ##### Subsecção II — Secção de máquinas
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 [Artigo 14.º — Certificado de competência como oficial de máquinas chefe de quarto numa casa das máquinas de condução atendida ou como oficial de máquinas de serviço numa casa das máquinas de condução desatendida em navios de mar com potência propulsora igual ou superior a 750 kW](artigo-0014.md)
 
 [Artigo 15.º — Certificado de competência como segundo-oficial de máquinas em navios de mar com potência propulsora igual ou superior a 3000 kW](artigo-0015.md)
@@ -54,9 +66,13 @@
 
 ##### Subsecção III — Radiocomunicações
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 [Artigo 20.º — Certificado de competência como operador de rádio no GMDSS](artigo-0020.md)
 
 #### Secção III — Validade e substituição dos certificados de competência
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 21.º — Validade dos certificados de competência](artigo-0021.md)
 
@@ -64,13 +80,21 @@
 
 ### Capítulo III — Certificados de qualificação
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 #### Secção I — Tipologia
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 23.º — Tipos de certificados de qualificação](artigo-0023.md)
 
 #### Secção II — Condições para a emissão dos certificados de qualificação
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 ##### Subsecção I — Para o exercício de funções de quartos e nas secções do convés e da máquina
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 24.º — Certificado de qualificação para o serviço de quartos de navegação](artigo-0024.md)
 
@@ -83,6 +107,8 @@
 [Artigo 28.º — Certificado de eletrotécnico](artigo-0028.md)
 
 ##### Subsecção II — Certificados de qualificação para o exercício de tarefas e responsabilidades específicas em determinados tipos de navios
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 29.º — Certificado de formação básica para operações de carga em petroleiros e navios-tanque químicos](artigo-0029.md)
 
@@ -112,11 +138,15 @@
 
 ##### Subsecção III — Validade e substituição dos certificados de qualificação
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 [Artigo 42.º — Validade dos certificados de qualificação para o exercício de tarefas e responsabilidades específicas em determinados tipos de navios](artigo-0042.md)
 
 [Artigo 43.º — Substituição dos certificados de qualificação para o exercício de tarefas e responsabilidades específicas em determinados tipos de navios](artigo-0043.md)
 
 ##### Subsecção IV — Certificados de qualificação para o exercício de tarefas de emergência, prevenção de acidentes, proteção, cuidados médicos e sobrevivência a bordo dos navios
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 44.º — Certificado de segurança básica](artigo-0044.md)
 
@@ -140,6 +170,8 @@
 
 ### Capítulo IV — Modelos dos certificados profissionais dos marítimos
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 [Artigo 54.º — Modelo do certificado de competência](artigo-0054.md)
 
 [Artigo 55.º — Modelo do certificado de dispensa](artigo-0055.md)
@@ -149,6 +181,8 @@
 [Artigo 57.º — Modelo de autenticação](artigo-0057.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
 
 [Artigo 58.º — Desmaterialização dos procedimentos](artigo-0058.md)
 

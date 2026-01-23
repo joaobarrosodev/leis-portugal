@@ -46,4 +46,6 @@ p) Espaço para a assinatura do titular;
 
 q) Contactos da Autoridade emissora.
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2018 - Diário da República n.º 209/2018, Série I de 2018-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/292-2018-116826826), em vigor a partir de 2018-10-31

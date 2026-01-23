@@ -9,3 +9,5 @@ a) Possui o certificado de competência indicado no artigo 7.º , efetuou servi�
 b) Possui o certificado de competência indicado no artigo 8.º ou no artigo 10.º e efetuou, devidamente certificado, serviços de mar de duração não inferior a 24 meses, 12 dos quais, pelo menos, em data posterior à obtenção do certificado, desempenhando funções a que o mesmo habilita.
 
 3 - O exame referido no n.º 1 deve abranger as matérias indicadas na tabela A-II/2 do Código STCW, segundo os métodos e critérios nela previstos.
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23

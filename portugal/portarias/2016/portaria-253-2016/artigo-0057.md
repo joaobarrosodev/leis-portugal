@@ -38,4 +38,6 @@ v) A assinatura do titular.
 
 c) A identificação dos campos da autenticação é redigida em língua portuguesa e em língua inglesa.
 
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
+
 > Revogado pelo/a Artigo 3.º do/a [Portaria n.º 230/2020 - Diário da República n.º 191/2020, Série I de 2020-09-30](https://diariodarepublica.pt/dr/detalhe/portaria/230-2020-144153130), em vigor a partir de 2020-10-30

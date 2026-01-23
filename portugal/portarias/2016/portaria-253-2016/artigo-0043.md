@@ -33,3 +33,5 @@ a) Satisfazem as normas de aptidão médica;
 b) Efetuaram, pelo menos, três meses de serviços de mar em navios de passageiros, no período de validade do certificado, exercendo funções a que o mesmo habilita; ou
 
 c) Obtiverem aprovação num curso de atualização aprovado.
+
+> Revogado pelo/a Artigo 79.º do/a [Portaria n.º 468/2025/1 - Diário da República n.º 247/2025, Série I de 2025-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/468-2025-992627260), em vigor a partir de 2026-01-23
