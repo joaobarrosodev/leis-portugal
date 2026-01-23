@@ -33,3 +33,5 @@ o) Emitir e enviar o vale-cirurgia para os utentes que a este tenham direito de 
 p) Preparar e divulgar junto do público em geral toda a informação relevante relacionada com a actividade dos diferentes hospitais no âmbito da gestão da lista de inscritos para cirurgia;
 
 q) Dar seguimento às eventuais queixas e reclamações dos utentes junto da Entidade Reguladora para a Saúde.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 12/2026 - Diário da República n.º 15/2026, Série I de 2026-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2026-1019913911), em vigor a partir de 2026-01-23

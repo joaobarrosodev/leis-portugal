@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-06-24 | Resolução do Conselho de Ministros n.º 79/2004 |
 | 2005-01-25 | leis-portugal (ato por identificar) |
+| 2026-01-23 | Decreto-Lei n.º 12/2026 |
