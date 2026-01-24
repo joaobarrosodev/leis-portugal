@@ -14,4 +14,6 @@ d) O Departamento de Gestão Financeira.
 
 3 - A gestão de recursos humanos integra uma das unidades orgânicas flexíveis previstas no número anterior e a gestão de projetos e de financiamento europeu uma ou duas dessas unidades orgânicas flexíveis.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 31-A/2026/1 - Diário da República n.º 16/2026, Suplemento, Série I de 2026-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/31-a-2026-1023994567), em vigor a partir de 2026-01-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2024/1 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/portaria/142-2024-859517106), em vigor a partir de 2024-04-06

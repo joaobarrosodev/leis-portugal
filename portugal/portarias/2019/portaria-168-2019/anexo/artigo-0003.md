@@ -29,3 +29,5 @@ l) Participar no desenvolvimento de referenciais de formação inicial e contín
 m) Garantir o desenvolvimento e a articulação dos sistemas de informação de suporte à atividade da ANQEP, I. P., no âmbito da regulação, gestão e acompanhamento das ofertas de jovens;
 
 n) Fomentar o estabelecimento de relações de cooperação e a concertação local das ofertas entre os diferentes agentes e entidades com responsabilidades no âmbito da qualificação de jovens.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 31-A/2026/1 - Diário da República n.º 16/2026, Suplemento, Série I de 2026-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/31-a-2026-1023994567), em vigor a partir de 2026-01-24

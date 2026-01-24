@@ -27,3 +27,5 @@ k) Participar no desenvolvimento de referenciais de formação inicial e contín
 l) Garantir o desenvolvimento e a articulação dos sistemas de informação de suporte à atividade da ANQEP, I. P., e das estruturas especializadas em qualificação de adultos;
 
 m) Contribuir para a criação e dinamização de parcerias e redes de âmbito local, regional e nacional, a par de outras relações de cooperação ou associação com os diferentes atores que integram o SNQ, tendo em vista a promoção da qualificação da população adulta.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 31-A/2026/1 - Diário da República n.º 16/2026, Suplemento, Série I de 2026-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/31-a-2026-1023994567), em vigor a partir de 2026-01-24
