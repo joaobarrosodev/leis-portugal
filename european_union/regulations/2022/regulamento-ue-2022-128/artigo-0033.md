@@ -2,11 +2,11 @@
 
 1.
 
-Para efeitos do apuramento das contas nos termos dos artigos 53.º e 54.º do Regulamento (UE) 2021/2116, os Estados-Membros devem enviar à Comissão:
+[**►M4**](http://publications.europa.eu/resource/celex/32026R0165) Para efeitos do apuramento das contas nos termos do artigo 53.º do Regulamento (UE) 2021/2116, os Estados-Membros devem enviar à Comissão:**◄**
 
 (a) Os elementos incluídos nas contas anuais, a que se refere o artigo 32.º do presente regulamento;
 
-(b) O relatório anual de desempenho, a que se refere o artigo 54.º, n.º 1, do Regulamento (UE) 2021/2116 e no artigo 134.º do Regulamento (UE) 2021/2115;
+b) O relatório anual de desempenho a que se refere o artigo 134.º do Regulamento (UE) 2021/2115;
 
 (c) O parecer e os relatórios elaborados pelos organismos de certificação, em conformidade com o artigo 5.º, n.^os^ 3 e 4, do presente regulamento;
 

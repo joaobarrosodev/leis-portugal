@@ -108,8 +108,6 @@
 
 [Artigo 35.º — Apuramento financeiro](artigo-0035.md)
 
-[Artigo 36.º — Apuramento do desempenho](artigo-0036.md)
-
 [Artigo 37.º — Procedimento de conformidade](artigo-0037.md)
 
 [Artigo 38.º — Decisão de não encetar ou de não prosseguir um inquérito de conformidade](artigo-0038.md)
@@ -218,7 +216,7 @@
 
 ## ANEXO II
 
-[Declaração de gestão – organismo de coordenação a que se refere o artigo 4.º](anexo-ii/declaracao-de-gestao-organismo-de-coordenacao-a-que-se-refer.md)
+[Declaração de gestão — organismo de coordenação a que se refere o artigo 4.º](anexo-ii/declaracao-de-gestao.md)
 
 ## ANEXO III
 
@@ -258,28 +256,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0001)) Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativo à execução de ações de informação e de promoção dos produtos agrícolas no mercado interno e em países terceiros, e que revoga o Regulamento (CE) n.º 3/2008 do Conselho (JO L 317 de 4.11.2014, p. 56).
+> ([^1^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativo à execução de ações de informação e de promoção dos produtos agrícolas no mercado interno e em países terceiros, e que revoga o Regulamento (CE) n.º 3/2008 do Conselho (JO L 317 de 4.11.2014, p. 56).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0002)) Regulamento Delegado (UE) n.º 906/2014 da Comissão, de 11 de março de 2014, que complementa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito às despesas de intervenção pública (JO L 255 de 28.8.2014, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento Delegado (UE) n.º 906/2014 da Comissão, de 11 de março de 2014, que complementa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito às despesas de intervenção pública (JO L 255 de 28.8.2014, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0003)) Regulamento de Execução (UE) 2016/1240 da Comissão, de 18 de maio de 2016, que estabelece normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à intervenção pública e à ajuda ao armazenamento privado (JO L 206 de 30.7.2016, p. 71).
+> ([^3^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2016/1240 da Comissão, de 18 de maio de 2016, que estabelece normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à intervenção pública e à ajuda ao armazenamento privado (JO L 206 de 30.7.2016, p. 71).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0004)) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e ao acompanhamento da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho (JO L 347 de 20.12.2013, p. 549).
+> ([^4^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento de Execução (UE) 2021/2289 da Comissão, de 21 de dezembro de 2021, que estabelece as regras de execução do Regulamento (UE) 2021/2115 do Parlamento Europeu e do Conselho no que se refere à apresentação do conteúdo dos planos estratégicos da PAC e ao sistema eletrónico para o intercâmbio seguro de informações (JO L 458 de 22.12.2021, p. 463, ELI: [http://data.europa.eu/eli/reg_impl/2021/2289/2024-07-26](http://data.europa.eu/eli/reg_impl/2021/2289/2024-07-26)).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0005)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (JO L 347 de 20.12.2013, p. 608).
+> ([^5^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao financiamento, à gestão e ao acompanhamento da Política Agrícola Comum e que revoga os Regulamentos (CEE) n.º 352/78, (CE) n.º 165/94, (CE) n.º 2799/98, (CE) n.º 814/2000, (CE) n.º 1290/2005 e (CE) n.º 485/2008 do Conselho (JO L 347 de 20.12.2013, p. 549).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0006)) Regulamento (UE) 2021/2117 do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021, que altera os Regulamentos (UE) n.º 1308/2013, que estabelece uma organização comum dos mercados dos produtos agrícolas, (UE) n.º 1151/2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios, (UE) n.º 251/2014, relativo à definição, descrição, apresentação, rotulagem e proteção das indicações geográficas dos produtos vitivinícolas aromatizados e (UE) n.º 228/2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União (JO L 435 de 6.12.2021, p. 262).
+> ([^6^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (JO L 347 de 20.12.2013, p. 608).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0007)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) (JO L 277 de 21.10.2005, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2021/2117 do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021, que altera os Regulamentos (UE) n.º 1308/2013, que estabelece uma organização comum dos mercados dos produtos agrícolas, (UE) n.º 1151/2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios, (UE) n.º 251/2014, relativo à definição, descrição, apresentação, rotulagem e proteção das indicações geográficas dos produtos vitivinícolas aromatizados e (UE) n.º 228/2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União (JO L 435 de 6.12.2021, p. 262).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0008)) Regulamento (CE) n.º 27/2004 da Comissão, de 5 de janeiro de 2004, que estabelece normas transitórias de execução do Regulamento (CE) n.º 1257/1999 do Conselho no que diz respeito ao financiamento pelo FEOGA, secção Garantia, das medidas de desenvolvimento rural para a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia (JO L 5 de 9.1.2004, p. 36).
+> ([^8^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) (JO L 277 de 21.10.2005, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0009)) Regulamento (CE, Euratom) n.º 2988/95 do Conselho, de 18 de dezembro de 1995, relativo à proteção dos interesses financeiros das Comunidades Europeias (JO L 312 de 23.12.1995, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 27/2004 da Comissão, de 5 de janeiro de 2004, que estabelece normas transitórias de execução do Regulamento (CE) n.º 1257/1999 do Conselho no que diz respeito ao financiamento pelo FEOGA, secção Garantia, das medidas de desenvolvimento rural para a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia (JO L 5 de 9.1.2004, p. 36).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0010)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (CE, Euratom) n.º 2988/95 do Conselho, de 18 de dezembro de 1995, relativo à proteção dos interesses financeiros das Comunidades Europeias (JO L 312 de 23.12.1995, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0011)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0012)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^12^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#src.E0013)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).

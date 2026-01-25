@@ -2,7 +2,7 @@
 
 1.
 
-Os Estados-Membros devem assegurar que os beneficiários indicam, nos pedidos de ajuda e de pagamento, as informações necessárias para a sua identificação, incluindo, se aplicável, a identificação do grupo, nos termos do artigo 2.º, n.º 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/021cef97-7d6a-11ee-99ba-01aa75ed71a1.0022.02/DOC_3#E0012)), em que participem a partir de uma determinada data a fixar pelo Estado-Membro. Essas informações devem incluir, pelo menos, o seguinte:
+Os Estados-Membros devem assegurar que os beneficiários indicam, nos pedidos de ajuda e de pagamento, as informações necessárias para a sua identificação, incluindo, se aplicável, a identificação do grupo, nos termos do artigo 2.º, n.º 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0013)), em que participem a partir de uma determinada data a fixar pelo Estado-Membro. Essas informações devem incluir, pelo menos, o seguinte:
 
 (a) Nome da entidade;
 
