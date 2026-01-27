@@ -16,7 +16,7 @@ Os operadores das empresas do sector alimentar têm de garantir o cumprimento do
 
 7. Deve assegurar-se que os contentores utilizados para a distribuição ou a armazenagem em gelo dos produtos da pesca frescos preparados e não embalados permitem que a água de fusão do gelo seja escoada e não fique em contacto com qualquer produto da pesca.
 
-Os estabelecimentos em terra que procedam à congelação ou armazenagem de produtos da pesca congelados têm de dispor de equipamento, adaptado à atividade exercida, que satisfaça os requisitos aplicáveis aos navios congeladores estabelecidos na secção VIII, capítulo I, parte I. C, pontos 1 e 2.
+Os estabelecimentos em terra que procedam à congelação ou armazenagem de produtos da pesca congelados têm de dispor de equipamento, adaptado à atividade exercida, que satisfaça os requisitos aplicáveis aos navios congeladores estabelecidos na secção VIII, capítulo I, parte I.C, ponto 1, alíneas a) e b).
 
 Os operadores das empresas do sector alimentar que produzam produtos da pesca mecanicamente separados devem garantir o cumprimento dos requisitos seguintes.
 

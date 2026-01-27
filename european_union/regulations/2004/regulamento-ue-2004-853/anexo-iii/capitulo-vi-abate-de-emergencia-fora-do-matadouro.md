@@ -12,7 +12,7 @@ Os operadores das empresas do sector alimentar devem garantir que a carne de ung
 
 5. As informações relativas à cadeia alimentar exigidas em conformidade com o anexo II, secção III, têm de acompanhar o animal abatido durante o transporte até ao matadouro.
 
-6. [**►M23**](http://publications.europa.eu/resource/celex/32021R1374) O certificado oficial estabelecido no anexo IV, capítulo 5, do Regulamento de Execução (UE) 2020/2235 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/d12c067b-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0012)) deve acompanhar o animal abatido até ao matadouro ou ser enviado antecipadamente em qualquer formato.**◄**
+6. [**►M23**](http://publications.europa.eu/resource/celex/32021R1374) O certificado oficial estabelecido no anexo IV, capítulo 5, do Regulamento de Execução (UE) 2020/2235 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0012)) deve acompanhar o animal abatido até ao matadouro ou ser enviado antecipadamente em qualquer formato.**◄**
 
 7. O animal abatido deve ter sido declarado próprio para consumo humano na sequência de uma inspecção *post mortem* levada a cabo no matadouro em conformidade com o Regulamento (CE) n.º 854/2004, incluindo quaisquer análises adicionais exigidas em caso de abate de emergência.
 

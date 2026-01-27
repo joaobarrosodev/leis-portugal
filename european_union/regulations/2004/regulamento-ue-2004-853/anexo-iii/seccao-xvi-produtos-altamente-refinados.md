@@ -16,9 +16,9 @@ f) Coalho;
 
 g) Ictiocola;
 
-h) Aditivos alimentares de origem animal autorizados em conformidade com o artigo 4.º do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/d12c067b-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0039));
+h) Aditivos alimentares de origem animal autorizados em conformidade com o artigo 4.º do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0039));
 
-i) Aromas alimentares autorizados em conformidade com o Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/d12c067b-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0040));
+i) Aromas alimentares autorizados em conformidade com o Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0040));
 
 j) Derivados de gorduras.
 

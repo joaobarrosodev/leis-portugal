@@ -22,7 +22,7 @@ d) Operações de comércio retalhista diferentes daquelas a que se aplica o pre
 
 3.
 
-Um estabelecimento sujeito a aprovação nos termos do n.º 2 só pode funcionar se, nos termos do Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece as regras de execução dos controlos oficiais de produtos de origem animal destinados ao consumo humano ([^1^](http://publications.europa.eu/resource/cellar/d12c067b-d518-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0001)), a autoridade competente tiver concedido ao estabelecimento:
+Um estabelecimento sujeito a aprovação nos termos do n.º 2 só pode funcionar se, nos termos do Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece as regras de execução dos controlos oficiais de produtos de origem animal destinados ao consumo humano ([^1^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0001)), a autoridade competente tiver concedido ao estabelecimento:
 
 a) Autorização de funcionamento, após uma visita ao local;
 

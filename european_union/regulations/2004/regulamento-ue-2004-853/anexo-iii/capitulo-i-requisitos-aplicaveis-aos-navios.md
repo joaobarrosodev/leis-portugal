@@ -22,13 +22,29 @@ Os operadores das empresas do sector alimentar devem garantir que:
 
 3. Nos navios equipados para a refrigeração dos produtos da pesca em água do mar limpa refrigerada, as cisternas devem dispor de um sistema que assegure uma temperatura homogénea no seu interior. Tais sistemas devem assegurar uma taxa de arrefecimento que garanta que a mistura de peixes e água do mar limpa atinja 3 °C, no máximo, seis horas após o enchimento e 0 °C, no máximo, após 16 horas e permitir o controlo e, sempre que necessário, o registo das temperaturas.
 
-Os navios congeladores devem:
+1. Os navios congeladores têm de:
 
-1. Dispor de equipamento de congelação com capacidade suficiente para congelar o mais rapidamente possível num processo contínuo e com um período de paragem térmica tão curto quanto possível, de modo a atingir uma temperatura interna não superior a -18 °C.;
+a) Dispor de equipamento de congelação com capacidade suficiente para congelar o mais rapidamente possível num processo contínuo e com um período de paragem térmica tão curto quanto possível, de modo a atingir uma temperatura interna não superior a –18 °C;
 
-2. Dispor de equipamento de refrigeração com capacidade suficiente para manter nos porões de armazenagem os produtos da pesca a uma temperatura não superior a -18 °C. Os porões de armazenagem não podem ser utilizados para congelação, a menos que satisfaçam as condições estabelecidas no ponto 1, e têm de estar equipados com um dispositivo registador da temperatura colocado de forma a permitir uma leitura fácil. O sensor de temperatura do leitor tem de estar situado na zona do porão onde a temperatura é mais elevada;
+b) Dispor de equipamento de refrigeração com capacidade suficiente para manter nos porões de armazenagem os produtos da pesca a uma temperatura não superior a –18 °C. Os porões de armazenagem não podem ser utilizados para congelação, a menos que satisfaçam as condições estabelecidas na alínea a) do presente ponto, e têm de estar equipados com um dispositivo registador da temperatura colocado de forma a permitir uma leitura fácil. O sensor de temperatura do leitor tem de estar situado na zona do porão onde a temperatura é mais elevada;
 
-3. Cumprir os requisitos para os navios concebidos e equipados para conservar os produtos da pesca frescos durante mais de 24 horas estabelecidos no ponto 2 da parte B.
+c) Cumprir os requisitos estabelecidos no ponto 2 da parte I.B para os navios concebidos e equipados para conservar os produtos da pesca durante mais de 24 horas.
+
+2. Para além dos requisitos estabelecidos no ponto 1 da presente parte, os navios congeladores que congelem o atum em salmoura, tal como referido na parte II, ponto 8, têm de estar equipados com um sistema que:
+
+a) Monitorize continuamente, em tempo real, e registe a temperatura da salmoura a bordo utilizando meios eletrónicos de medição da temperatura;
+
+b) Permita a monitorização em terra, em tempo real, da temperatura da salmoura pelo operador da empresa do setor alimentar.
+
+3. Os operadores das empresas do setor alimentar dos navios congeladores que congelem o atum em salmoura, tal como referido na parte II, ponto 8, têm de facultar às autoridades competentes, mediante pedido, o acesso aos dados sobre a temperatura da salmoura recolhidos através do sistema referido no ponto 2, alíneas a) e b), da presente parte.
+
+4. Os operadores das empresas do setor alimentar dos navios congeladores que congelem o atum em salmoura, tal como referido na parte II, ponto 8, têm de estabelecer um plano de validação relativo à capacidade de congelação dos navios congeladores que congelam atum em salmoura, que tem de incluir o seguinte:
+
+a) Estudos cinéticos coerentes e uma curva de correlação entre a salmoura e a temperatura interna, por um lado, e o tempo e os períodos de arrefecimento referidos na parte II, ponto 8, alíneas a) e b), por outro; estes estudos e a curva de correlação têm de basear-se na temperatura do atum registada pelos instrumentos colocados nos atuns amostrados, bem como noutros critérios que as autoridades competentes possam estabelecer;
+
+b) Provas de que as sondas ou sensores de temperatura estão certificados em conformidade com as normas internacionais pertinentes em matéria de medição da temperatura.
+
+5. A autoridade competente tem de verificar o plano de validação e identificar a capacidade de congelação dos navios congeladores que congelem o atum em salmoura, tal como referido na parte II, ponto 8, durante o processo de aprovação desses navios congeladores em conformidade com o artigo 4.º, n.º 3, do presente regulamento ou, no caso dos navios congeladores que arvoram pavilhão de um país terceiro, ao colocar os navios congeladores na lista elaborada em conformidade com o artigo 127.º, n.º 3, alínea e), subalíneas ii) e iii), do Regulamento (UE) 2017/625.
 
 1. Os navios-fábrica devem possuir, pelo menos:
 
@@ -50,7 +66,7 @@ h) Equipamento de lavagem das mãos para uso do pessoal que procede ao manuseame
 
 2. No entanto, os navios-fábrica a bordo dos quais os crustáceos e moluscos são cozinhados, refrigerados e embalados não têm de cumprir os requisitos do ponto 1 se nenhuma outra operação de manuseamento e transformação tiver lugar a bordo desses navios.
 
-3. Os navios-fábrica que congelem produtos da pesca devem dispor de equipamento que satisfaça os requisitos para os navios congeladores estabelecidos nos pontos 1 e 2 da parte C.
+3. [**►M28**](http://publications.europa.eu/resource/celex/32025R1449) Os navios-fábrica que congelem produtos da pesca têm de dispor de equipamento que satisfaça os requisitos para os navios congeladores, estabelecidos na parte I.C, ponto 1, alíneas a) e b).**◄**
 
 1. Aquando da sua utilização, as partes dos navios ou os contentores reservados à armazenagem dos produtos da pesca devem ser conservados limpos e mantidos em bom estado de conservação, não podendo em especial ser contaminados pelo carburante ou pelas águas residuais do fundo do porão.
 
@@ -63,3 +79,13 @@ h) Equipamento de lavagem das mãos para uso do pessoal que procede ao manuseame
 6. Quando os peixes forem descabeçados e/ou eviscerados a bordo, essas operações têm de ser efetuadas de modo higiénico, assim que possível após a captura, e os produtos da pesca têm de ser imediatamente lavados. As vísceras e as partes que possam representar um perigo para a saúde pública têm de ser separadas assim que possível e afastadas dos produtos da pesca destinados ao consumo humano. Os fígados e as ovas destinados ao consumo humano têm de ser refrigerados ou conservados sob gelo, a uma temperatura que se aproxime da do gelo fundente, ou ser congelados.
 
 7. Sempre que o peixe inteiro para conserva seja congelado em salmoura, o produto da pesca não pode atingir uma temperatura superior a -9 °C. Mesmo que seja posteriormente congelado a uma temperatura de -18 °C, o peixe inteiro inicialmente congelado em salmoura a uma temperatura não superior a -9 °C tem de ser destinado a conserva. A salmoura não pode constituir uma fonte de contaminação do peixe.
+
+8. O atum inteiro (dos géneros *Thunnus* e *Katsuwonus*) pode ser congelado em salmoura, a uma temperatura interna de –18 °C, nos navios congeladores referidos na secção VIII, capítulo I, parte I.C, ponto 2, desde que a diminuição da temperatura seja efetuada num processo contínuo e sob reserva do cumprimento dos seguintes requisitos:
+
+a) No caso de um processo de congelação direta em salmoura, a sua duração total até atingir uma temperatura interna de –18 °C não pode exceder 96 horas após a primeira captura de atum ter sido colocada em salmoura e o atum tem de atingir uma temperatura interna inferior a 0 °C em menos de 24 horas;
+
+b) No caso de um processo de arrefecimento em água do mar limpa arrefecida antes de colocar o atum em salmoura, a temperatura da mistura de atum e água do mar limpa arrefecida tem de atingir 3 °C em menos de 6 horas e 0 °C em menos de 16 horas; o processo de arrefecimento total em água do mar limpa arrefecida não pode exceder 72 horas após a primeira captura de atum ter sido colocada no tanque de água do mar limpa arrefecida; uma vez o atum colocado em salmoura, a duração total do processo de congelação, de uma temperatura interna de 0 °C até uma temperatura interna de –18 °C, não pode exceder 72 horas;
+
+c) Os operadores das empresas do setor alimentar têm de monitorizar a concentração de sal na salmoura e tomar as medidas adequadas para manter a concentração de sal estabelecida no seu plano de validação;
+
+d) Para efeitos de verificação, os operadores das empresas do setor alimentar têm de registar continuamente a temperatura de uma amostra de atum através de um instrumento de medição da temperatura inserido na parte sensível à temperatura do peixe que será congelada em último lugar.
