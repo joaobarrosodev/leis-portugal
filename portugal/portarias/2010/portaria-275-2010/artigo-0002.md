@@ -1,37 +1,35 @@
-###### Artigo 2.º — Taxas de actos relativos à autorização de serviços de segurança e de saúde no trabalho
+###### Artigo 2.º — Taxas de atos relativos à autorização de serviços de segurança e de saúde no trabalho
 
-Os actos relativos ao processo de autorização de serviços de segurança e de saúde no trabalho estão sujeitos às seguintes taxas:
+Os atos relativos ao processo de autorização de serviços de segurança e de saúde no trabalho estão sujeitos às seguintes taxas:
 
 a) Apreciação do requerimento de autorização de serviço externo:
 
-i) De segurança no trabalho - (euro) 350;
+i) De segurança no trabalho - € 450,00;
 
-ii) De saúde no trabalho - (euro) 350;
+ii) De saúde no trabalho - € 450,00;
 
 b) Apreciação do requerimento de autorização de dispensa de serviço interno:
 
-i) De segurança no trabalho - (euro) 450;
+i) De segurança no trabalho - € 580,00;
 
-ii) De saúde no trabalho - (euro) 450;
+ii) De saúde no trabalho - € 580,00;
 
-c) Apreciação do requerimento de autorização de serviço comum:
-
-i) De segurança no trabalho - (euro) 350;
-
-ii) De saúde no trabalho - (euro) 350;
+c) [Revogada.]
 
 d) Vistoria por estabelecimento e por unidade móvel, de acordo com os artigos 80.º e 88.º:
 
-i) De segurança no trabalho - (euro) 1500;
+i) De segurança no trabalho - € 1935,00;
 
-ii) De saúde no trabalho - (euro) 1500;
+ii) De saúde no trabalho - € 1935,00;
 
 e) Vistoria urgente, por estabelecimento e por unidade móvel, de acordo com o artigo 89.º:
 
-i) De segurança no trabalho - (euro) 2500;
+i) De segurança no trabalho - € 3225,00;
 
-ii) De saúde no trabalho - (euro) 2500;
+ii) De saúde no trabalho - € 3225,00;
 
-f) Autorização para funcionamento em actividades e trabalhos de risco elevado, por cada uma das áreas acresce o montante de (euro) 250.
+f) Autorização para funcionamento em atividades e trabalhos de risco elevado, por cada uma das áreas acresce o montante de € 325,00.
 
 > Nota: [Artigo 3.º, Portaria n.º 44/2026/1 - Diário da República n.º 19/2026, Série I de 2026-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/44-2026-1027770662) As novas taxas são aplicáveis apenas aos requerimentos apresentados a partir do dia 29 de janeiro de 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 44/2026/1 - Diário da República n.º 19/2026, Série I de 2026-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/44-2026-1027770662), em vigor a partir de 2026-01-29, produz efeitos a partir de 2025-01-01
