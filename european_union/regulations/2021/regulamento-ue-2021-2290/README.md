@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-22 | Regulamento de Execução (UE) 2021/2290 da Comissão de 21 de dezembro de 2021 |
 | 2023-10-23 | REGULAMENTO DE EXECUÇÃO (UE) 2023/2141 |
 | 2024-02-16 | leis-portugal (ato por identificar) |
+| 2026-01-29 | REGULAMENTO DE EXECUÇÃO (UE) 2026/166 |

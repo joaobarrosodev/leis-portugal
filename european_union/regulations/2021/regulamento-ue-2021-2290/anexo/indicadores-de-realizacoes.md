@@ -1,6 +1,6 @@
 #### INDICADORES DE REALIZAÇÕES
 
-1. No cálculo dos indicadores para efeitos do apuramento do desempenho, os Estados-Membros devem ter em conta o seguinte:
+1. [**►M2**](http://publications.europa.eu/resource/celex/32026R0166) No cálculo dos indicadores para efeitos de comunicação, acompanhamento e avaliação, os Estados-Membros devem ter em conta o seguinte:**◄**
 
 a) O planeamento das realizações é efetuado por exercício financeiro agrícola, do seguinte modo:
 
@@ -18,13 +18,21 @@ c) As realizações geradas por uma intervenção são planeadas e comunicadas u
 
 d) Sempre que uma intervenção inclua apoio sob a forma de subvenções e de instrumentos financeiros, o indicador de realizações é calculado para cada forma de apoio;
 
-e) O valor da realização comunicado corresponde à proporção das despesas efetivamente pagas para essa realização no exercício financeiro agrícola em causa. No caso das intervenções parcialmente concluídas no exercício financeiro agrícola em causa, são comunicadas as realizações parciais.
+e) Se uma unidade de realização não for totalmente paga no mesmo exercício financeiro agrícola, os Estados-Membros podem aplicar métodos diferentes para calcular a realização parcial para esse exercício, desde que se cumpram as seguintes regras:
 
-2. As intervenções para as quais tenham sido efetuados pagamentos sob a forma de adiantamentos, como referido no artigo 32.º, n.º 4, alínea a), e n.º 5, e no artigo 44.º, n.^os^ 3 e 3-A, do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3ce0b2c4-c4fe-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0001)), antes da consecução da realização completa correspondente, não são incluídas no relatório anual de desempenho, em conformidade com o artigo 128.º do Regulamento (UE) 2021/2115, do exercício financeiro agrícola em que o adiantamento foi pago. Esses adiantamentos devem ser comunicados relativamente ao exercício financeiro agrícola em que a realização é integralmente paga.
+i) a soma das realizações parciais pagas por uma unidade de realização não atinge 1 antes do pagamento do saldo;
+
+ii) a soma das realizações parciais pagas por uma unidade de realização é de 1 aquando do pagamento do saldo;
+
+iii) os resultados parciais são valores positivos ou zero, em casos devidamente justificados;
+
+f) Em derrogação da alínea c), para as intervenções em determinados setores, salvo os setores vitivinícola e dos produtos apícolas, o número de programas operacionais no âmbito do indicador de realizações O.35 deve ser comunicado na íntegra para cada ano de execução de um programa operacional.
+
+2. As intervenções para as quais tenham sido efetuados pagamentos sob a forma de adiantamentos, como referido no artigo 32.º, n.º 4, alínea a), e n.º 5, e no artigo 44.º, n.^os^ 3 e 3-A, do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/33acf80b-1ce8-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0001)), antes da consecução da realização completa correspondente, não são incluídas no relatório anual de desempenho, em conformidade com o artigo 128.º do Regulamento (UE) 2021/2115, do exercício financeiro agrícola em que o adiantamento foi pago. Esses adiantamentos devem ser comunicados relativamente ao exercício financeiro agrícola em que a realização é integralmente paga.
 
 3. Na comunicação dos valores agregados dos indicadores de realizações e de outros valores de realizações, aplica-se o seguinte:
 
-a) Na comunicação dos indicadores de realizações utilizados para o apuramento do desempenho, os Estados-Membros devem também incluir os seguintes valores agregados:
+a) [**►M2**](http://publications.europa.eu/resource/celex/32026R0166) Na comunicação dos indicadores de realizações utilizados para efeitos de comunicação, acompanhamento e avaliação, os Estados-Membros devem também incluir os seguintes valores agregados:**◄**
 
 i) a realização total por intervenção,
 
@@ -50,19 +58,17 @@ vii) a realização total por unidade de medida e, se for caso disso, a realiza�
 
 viii) o número de beneficiários finais do apoio sob a forma de instrumentos financeiros, por intervenção e indicadores de realizações em causa;
 
-b) Os Estados-Membros devem fornecer anualmente valores para os seguintes indicadores de realizações não utilizados para o apuramento do desempenho:
+b) [**►M2**](http://publications.europa.eu/resource/celex/32026R0166) Os Estados-Membros devem fornecer anualmente valores para os seguintes indicadores de realizações para efeitos de comunicação, acompanhamento e avaliação:
 
 i) indicador de realizações O.3:
 
-— o valor deste indicador é fornecido por intervenção, por indicador de realizações utilizado para apuramento do desempenho e por tipo de intervenção,
+— o valor deste indicador é fornecido por intervenção, por categoria, se aplicável, e por tipo de intervenção,
 
-— o valor deste indicador deve ser fornecido por cada categoria referida no ponto 3, alínea a), subalínea iii), por intervenção e por indicador de realizações utilizado para o apuramento do desempenho, caso as intervenções ou os indicadores de realizações incluam as categorias referidas no ponto 3, alínea a), subalínea iii),
+— o número total de beneficiários de apoio da PAC que são agricultores e o número total de agricultores que recebem pagamentos diretos,
 
-— é apresentado o número total de beneficiários de apoio da PAC que sejam agricultores e o número total de agricultores que recebem pagamentos diretos,
+— o número total de beneficiários de apoio da PAC que são agricultores, discriminado por género,
 
-— o número total de beneficiários de apoio da PAC que são agricultores é discriminado por género,
-
-— os beneficiários são contabilizados na íntegra,
+— os beneficiários são contabilizados na íntegra;**◄**
 
 ii) indicador de realizações O.34:
 
@@ -80,11 +86,9 @@ b) Para os valores agregados dos indicadores de realizações relativos a interv
 
 5. Quando o apoio é concedido sob a forma de financiamento nacional adicional a que se refere o artigo 115.º, n.º 5, do Regulamento (UE) 2021/2115 («financiamento nacional adicional»), aplica-se o seguinte:
 
-a) As realizações planeadas incluem as realizações geradas pelo financiamento nacional adicional;
+a) As realizações planeadas incluem as realizações exclusivamente geradas pelo financiamento nacional adicional e devem ser planeadas a nível de intervenção e por exercício financeiro agrícola, tendo início no exercício financeiro agrícola em que o financiamento nacional adicional é pago pela primeira vez;
 
 b) As realizações geradas por financiamento nacional adicional são comunicadas separadamente das realizações geradas pelas despesas públicas que não o financiamento nacional adicional;
-
-c) As realizações geradas pelo financiamento nacional adicional não são tidas em conta para efeitos do apuramento do desempenho;
 
 d) As realizações geradas pelo financiamento nacional adicional são tidas em conta no cálculo dos valores agregados dos indicadores de realizações para efeitos de acompanhamento, comunicação e avaliação.
 
@@ -94,4 +98,6 @@ a) Se uma unidade de realização for abrangida por múltiplas intervenções re
 
 b) Os valores agregados dos indicadores de realizações relativos às intervenções abrangidas pelo sistema integrado e comunicados no relatório anual de desempenho para o exercício financeiro agrícola N-1 incluem o número de unidades que receberam pagamentos parciais ou totais no exercício financeiro agrícola N-1 em relação às intervenções objeto de pedido no ano N-2;
 
-c) Sempre que sejam aplicados direitos ao pagamento ou limiares máximos, os Estados-Membros comunicam a superfície considerada elegível para pagamento após controlos administrativos e antes de aplicar esses limites no âmbito dos indicadores de realizações pertinentes.
+c) Sempre que sejam aplicados direitos ao pagamento ou limiares máximos, os Estados-Membros comunicam a superfície considerada elegível para pagamento após controlos administrativos e antes de aplicar esses limites no âmbito dos indicadores de realizações pertinentes;
+
+d) Se uma realização medida em hectares ou cabeças normais declarada no ano N-2 não tiver sido paga até 16 de outubro do exercício financeiro agrícola N-1, essa realização não deve ser comunicada no relatório anual de desempenho como parte dos valores agregados dos indicadores de realizações relativos ao exercício financeiro N-1.
