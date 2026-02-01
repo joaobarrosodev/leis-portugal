@@ -38,9 +38,9 @@ e) Declaração emitida e autenticada pela unidade orgânica em que o candidato 
 
 f) Fotocópia legível do bilhete de identidade ou do cartão de cidadão.
 
-3 - No caso de entrega da candidatura por via eletrónica, os documentos solicitados deverão ser entregues pessoalmente ou enviados ao júri através de correio registado, juntamente com fotocópia do comprovativo da entrega da candidatura, ou enviados por correio eletrónico caso essa possibilidade seja consagrada no aviso de abertura do procedimento concursal.
+3 - No caso dos candidatos que exerçam funções na DGRSP, os documentos exigidos nas alíneas d) e e) do número anterior são solicitados pelo júri à respetiva unidade orgânica e àquele entregues oficiosamente.
 
-4 - Os órgãos ou serviços emitem a documentação solicitada, exigível para a candidatura, no prazo de 3 dias úteis contados da data do pedido.
+4 - Os órgãos ou serviços emitem a documentação solicitada, exigível para a candidatura, no prazo de 5 dias úteis contados da data do pedido.
 
 5 - A não apresentação dos documentos exigidos, nos termos da presente portaria, determina a exclusão do candidato do procedimento, quando, nos termos da publicitação, a falta desses documentos impossibilite a sua admissão ou avaliação.
 
@@ -49,3 +49,5 @@ f) Fotocópia legível do bilhete de identidade ou do cartão de cidadão.
 7 - A apresentação de documento falso ou falsificado determina a exclusão do candidato do concurso ou de qualquer uma das fases subsequentes, bem como a participação à entidade competente para efeitos de procedimento disciplinar e, ou, penal.
 
 > Nota: [Artigo 3.º, Portaria n.º 17/2026/1 - Diário da República n.º 11/2026, Série I de 2026-01-16](https://diariodarepublica.pt/dr/detalhe/portaria/17-2026-1011550853) As alterações introduzidas ao presente artigo pela Portaria n.º 17/2026/1, de 16 de janeiro aplicam-se aos procedimentos concursais que sejam publicitados após 1 de fevereiro de 2026.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 17/2026/1 - Diário da República n.º 11/2026, Série I de 2026-01-16](https://diariodarepublica.pt/dr/detalhe/portaria/17-2026-1011550853), em vigor a partir de 2026-02-01
