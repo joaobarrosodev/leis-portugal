@@ -8,11 +8,11 @@
 
 [Artigo 3.º — Natureza dos postos de atendimento](artigo-0003.md)
 
-[Artigo 4.º — Direcção-Geral dos Impostos](artigo-0004.md)
+[Artigo 4.º — Autoridade Tributária e Aduaneira](artigo-0004.md)
 
-[Artigo 5.º — Direcção-Geral dos Registos e do Notariado](artigo-0005.md)
+[Artigo 5.º — Instituto dos Registos e do Notariado, I. P.](artigo-0005.md)
 
-[Artigo 6.º — Instituto Português da Juventude](artigo-0006.md)
+[Artigo 6.º — Instituto Português do Desporto e da Juventude, I. P.](artigo-0006.md)
 
 [Artigo 7.º — Meios electrónicos](artigo-0007.md)
 

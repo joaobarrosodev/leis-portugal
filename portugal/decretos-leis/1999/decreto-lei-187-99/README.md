@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-06-02 | Decreto-Lei n.º 187/99 |
 | 2004-12-23 | Decreto-Lei n.º 237/2004 |
 | 2008-12-27 | Decreto-Lei n.º 247-A/2008 |
+| 2026-02-01 | Decreto-Lei n.º 121/2025 |
