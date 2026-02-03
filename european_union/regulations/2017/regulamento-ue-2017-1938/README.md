@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-07-01 | REGULAMENTO (UE) 2022/1032 |
 | 2025-01-01 | REGULAMENTO (UE) 2024/1789 |
 | 2025-09-11 | REGULAMENTO (UE) 2025/1733 |
+| 2026-02-03 | REGULAMENTO (UE) 2026/261 |
