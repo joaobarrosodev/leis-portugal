@@ -33,3 +33,5 @@ m) Representar a DRE junto de outros serviços e entidades.
 3 - O diretor regional pode, nos termos da lei, delegar competências, com possibilidade de subdelegação.
 
 4 - O diretor regional é substituído, nas suas ausências e impedimentos, pelo diretor de serviços para o efeito designado.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 3/2026/M - Diário da República n.º 22/2026, Série I de 2026-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2026-1031110263), em vigor a partir de 2026-02-03
