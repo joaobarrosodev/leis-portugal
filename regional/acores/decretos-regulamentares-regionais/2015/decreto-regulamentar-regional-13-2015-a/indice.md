@@ -18,7 +18,7 @@
 
 #### Secção I — Da prescrição
 
-[Artigo 6.º — Entidades prescritoras e níveis de prescrição](artigo-0006.md)
+[Artigo 6.º — Entidades prescritoras](artigo-0006.md)
 
 [Artigo 7.º — Ato de prescrição](artigo-0007.md)
 
@@ -28,9 +28,9 @@
 
 #### Secção II — Do financiamento
 
-[Artigo 10.º — Responsabilidade pelo custo](artigo-0010.md)
+[Artigo 10.º — Aquisição e fornecimento de produtos de apoio](artigo-0010.md)
 
-[Artigo 11.º — Fornecimento de produtos de apoio](artigo-0011.md)
+[Artigo 11.º — Responsabilidade pelo custo](artigo-0011.md)
 
 [Artigo 12.º — Reutilização](artigo-0012.md)
 

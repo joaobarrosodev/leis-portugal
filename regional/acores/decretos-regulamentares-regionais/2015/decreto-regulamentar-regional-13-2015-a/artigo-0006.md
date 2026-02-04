@@ -1,17 +1,13 @@
-###### Artigo 6.º — Entidades prescritoras e níveis de prescrição
+###### Artigo 6.º — Entidades prescritoras
 
-Para efeitos do disposto no presente diploma, as entidades prescritoras e os respetivos níveis de prescrição de produtos de apoio são as seguintes:
+Para efeitos do disposto no presente diploma, as entidades prescritoras são as seguintes:
 
-a) No âmbito da saúde:
+a) Unidades de saúde de ilha do SRS;
 
-i) Nível 1 - Unidades de saúde de ilha do SRS;
+b) Hospitais, EPER, do SRS.
 
-ii) Nível 2 - Hospitais, EPER, do SRS, através de médico especialista em função do tipo de deficiência em causa;
+c) [Revogada.]
 
-iii) Nível 3 - Centros de referência dotados de equipa técnica multidisciplinar;
+d) [Revogada.]
 
-b) No âmbito da formação profissional e do emprego, as agências de emprego e qualificação profissional da Direção Regional do Emprego e Qualificação Profissional;
-
-c) No âmbito da educação, as definidas por despacho do membro do Governo Regional com competência em matéria de educação;
-
-d) No âmbito da solidariedade social, as definidas por despacho do membro do Governo Regional com competência em matéria de solidariedade social.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 1/2026/A - Diário da República n.º 23/2026, Série I de 2026-02-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2026-1033291314), em vigor a partir de 2026-02-04
