@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-01-16 | eu:celex:32026R0103:por |
+| 2026-02-05 | REGULAMENTO DE EXECUÇÃO (UE) 2026/1471 |
