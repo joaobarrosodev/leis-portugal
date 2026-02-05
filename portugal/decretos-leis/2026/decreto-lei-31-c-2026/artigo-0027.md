@@ -1,0 +1,7 @@
+###### Artigo 27.º — Entidades elegíveis
+
+1 - Podem candidatar-se ao incentivo extraordinário os empregadores de natureza jurídica privada, que sejam pessoas singulares ou coletivas, com fins lucrativos, e as cooperativas.
+
+2 - São elegíveis as entidades previstas no número anterior que tenham aderido a processo especial de revitalização, nos termos previstos no Código da Insolvência e da Recuperação de Empresas (CIRE), aprovado pelo [Decreto-Lei n.º 53/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), de 18 de março, na sua redação atual, ao Regime Extrajudicial de Recuperação de Empresas (RERE), aprovado pela [Lei n.º 8/2018](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179), de 2 de março, ou ao Sistema de Recuperação de Empresas por Via Extrajudicial, criado pelo [Decreto-Lei n.º 178/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2012-179028), de 3 de agosto, alterado pelo [Decreto-Lei n.º 26/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115), de 6 de fevereiro, em curso antes da entrada em vigor do RERE.
+
+3 - Podem ainda candidatar-se ao incentivo extraordinário os trabalhadores independentes afetados em virtude da declaração da situação de calamidade prevista na [Resolução do Conselho de Ministros n.º 15-B/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-b-2026-1031784677), de 30 de janeiro, que demonstrem a necessidade do apoio para assegurar a manutenção da sua atividade profissional.
