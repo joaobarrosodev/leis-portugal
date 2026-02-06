@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Objecto](artigo-0002.md)
 
+[Artigo 2.º-A — Prestação de garantias no âmbito das «Linhas de Apoio à Reconstrução»](artigo-0002-a.md)
+
 [Artigo 3.º — Participantes](artigo-0003.md)
 
 [Artigo 4.º — Administração do Fundo](artigo-0004.md)
