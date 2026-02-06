@@ -8,4 +8,12 @@ b) O incumprimento total ou parcial da obrigação de registo dos certificados d
 
 c) O incumprimento, por parte das entidades sujeitas aos deveres de informação, das obrigações previstas no n.º 5 do artigo 16.º, no n.º 3 do artigo 25.º, no n.º 3 do artigo 26.º e no n.º 1 do artigo 30.º
 
+d) O exercício de funções sob influência de álcool, estupefacientes ou substâncias psicotrópicas em incumprimento do disposto no n.º 1 do artigo 7.º-A;
+
+e) A não submissão às provas estabelecidas para a deteção de condução sob influência de álcool, estupefacientes ou substâncias psicotrópicas quando solicitado pelas entidades fiscalizadoras ou de supervisão nos termos do n.º 3 do artigo 7.º-A.
+
 2 - As contra-ordenações referidas nas alíneas a) e b) do número anterior são imputáveis às empresas a que se refere o n.º 1 do artigo 2.º, consoante o caso.
+
+3 - As contraordenações referidas nas alíneas d) e e) do n.º 1 são imputáveis ao maquinista.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2026 - Diário da República n.º 4/2026, Série I de 2026-01-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160), em vigor a partir de 2026-02-06

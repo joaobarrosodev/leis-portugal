@@ -5,3 +5,7 @@
 2 - O IMTT, I. P., pode proceder, junto das pessoas singulares ou colectivas, a investigações, inquéritos e verificações necessárias para o exercício da sua competência fiscalizadora.
 
 3 - Os funcionários do IMTT, I. P., com competência na área da fiscalização e no exercício de funções, desde que devidamente credenciados, têm livre acesso aos locais destinados ao exercício da actividade das empresas.
+
+4 - Cabe à Guarda Nacional Republicana e à Polícia de Segurança Pública a fiscalização da condução sob influência de álcool, estupefacientes ou substâncias psicotrópicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2026 - Diário da República n.º 4/2026, Série I de 2026-01-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160)

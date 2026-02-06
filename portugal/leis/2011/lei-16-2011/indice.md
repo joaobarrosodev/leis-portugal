@@ -18,6 +18,12 @@
 
 [Artigo 7.º — Validade, suspensão e revogação da carta de maquinista](artigo-0007.md)
 
+[Artigo 7.º-A — Exercício de funções sob influência de álcool, estupefacientes ou substâncias psicotrópicas](artigo-0007-a.md)
+
+[Artigo 7.º-B — Fiscalização do exercício de funções sob a influência de álcool](artigo-0007-b.md)
+
+[Artigo 7.º-C — Fiscalização do exercício de funções sob a influência de estupefacientes ou substâncias psicotrópicas](artigo-0007-c.md)
+
 [Artigo 8.º — Procedimento para a obtenção de carta de maquinista](artigo-0008.md)
 
 [Artigo 9.º — Renovação da carta de maquinista](artigo-0009.md)
@@ -105,6 +111,10 @@
 [Artigo 43.º — Desmaterialização de actos e procedimentos](artigo-0043.md)
 
 [Artigo 44.º — Direito transitório](artigo-0044.md)
+
+[Artigo 44.º-A — Direito subsidiário](artigo-0044-a.md)
+
+[Artigo 44.º-B — Regulamentação](artigo-0044-b.md)
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
 
