@@ -4,7 +4,7 @@ Para efeitos do disposto no presente decreto-lei, entende-se por:
 
 a) «Acidente», um acontecimento súbito indesejado ou involuntário, ou uma cadeia de acontecimentos dessa natureza, com consequências danosas, podendo dividir-se em diversas categorias, como colisões, descarrilamentos, acidentes em passagens de nível, acidentes com pessoas e material circulante em movimento, incêndios e outros;
 
-b) «Acidente grave», uma colisão ou um descarrilamento de comboios que tenha por consequência pelo menos um morto ou cinco ou mais feridos graves, ou danos graves no material circulante, na infraestrutura ou no ambiente, bem como qualquer outro acidente com as mesmas consequências que tenha um impacto manifesto na regulamentação de segurança ferroviária ou na gestão da segurança;
+b) «Acidente grave», qualquer colisão ou descarrilamento de veículo ferroviário que tenha por consequência, no mínimo, um morto ou cinco ou mais feridos graves, ou danos graves no material circulante, na infraestrutura ou no ambiente, bem como qualquer outro acidente com as mesmas consequências que tenha um impacto manifesto na regulamentação de segurança ferroviária ou na gestão da segurança;
 
 c) «Amplitude da operação», a amplitude caracterizada pelo número de passageiros e/ou pelo volume de mercadorias e pela dimensão estimada de uma empresa ferroviária em termos do número de trabalhadores no setor ferroviário;
 
@@ -34,7 +34,7 @@ o) «Entidade adjudicante», uma entidade, pública ou privada, que encomenda o 
 
 p) «Entidade responsável pela manutenção» ou «ERM», uma entidade responsável pela manutenção de um veículo, de acordo com o disposto na regulamentação relativa à interoperabilidade do sistema ferroviário;
 
-q) «Especificação técnica de interoperabilidade» ou «ETI», uma especificação, adotada nos termos do presente decreto-lei, que abrange cada subsistema ou parte de um subsistema a fim de satisfazer os requisitos essenciais e de assegurar a interoperabilidade do sistema ferroviário;
+q) «Especificação técnica de interoperabilidade» ou «ETI», uma especificação, aprovada nos termos da Diretiva (UE) 2016/797 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que abrange cada subsistema ou parte de um subsistema a fim de satisfazer os requisitos essenciais e de assegurar a interoperabilidade do sistema ferroviário;
 
 r) «Esvaziador», uma empresa que retira mercadorias de cisternas, incluindo vagões-cisterna, vagões com cisternas amovíveis, cisternas móveis ou contentores-cisterna, de vagões, de contentores de granel grandes ou pequenos, de vagões-bateria, ou de contentores de gás de elementos múltiplos;
 
@@ -46,7 +46,7 @@ u) «Gestor de infraestrutura», um gestor de infraestrutura, na aceção da al�
 
 v) «Incidente», uma ocorrência, distinta de um acidente ou de um acidente grave, que afete a segurança das operações ferroviárias;
 
-w) «Inquérito», um processo conduzido com vista à prevenção de acidentes e incidentes, que inclui a recolha e análise de informações, a extração de conclusões, incluindo a determinação das causas e, se for caso disso, a formulação de recomendações de segurança;
+w) «Investigação de segurança», o processo levado a cabo exclusivamente com vista à prevenção de acidentes e incidentes, que inclui a recolha e análise de informações, a extração de conclusões, incluindo a determinação das causas e, se for caso disso, a formulação de recomendações em matéria de segurança;
 
 x) «Métodos comuns de segurança» ou «MCS», os métodos que descrevem a avaliação dos níveis de segurança, a realização dos objetivos comuns de segurança e o cumprimento dos outros requisitos de segurança;
 
@@ -58,7 +58,7 @@ aa) «Organismo de avaliação da conformidade», um organismo notificado ou des
 
 bb) «Regras nacionais», todas as regras de aplicação obrigatória adotadas na rede ferroviária nacional, independentemente do organismo que as emita, que incluam requisitos de segurança ou técnicos no domínio ferroviário diferentes dos definidos pela União Europeia ou pelas regras internacionais, e que sejam aplicáveis no território nacional às empresas ferroviárias, ao gestor de infraestrutura ou a terceiros;
 
-cc) «Responsável pelo inquérito», uma pessoa responsável pela organização, pela realização e pelo controlo de um inquérito;
+cc) «Investigador responsável», uma pessoa responsável pela organização, pela realização e pelo controlo de uma investigação de segurança;
 
 dd) «Sistema de gestão da segurança», a organização, as disposições e os procedimentos adotados por um gestor de infraestrutura ou por uma empresa ferroviária para garantir a segurança da gestão das suas operações;
 
@@ -69,3 +69,5 @@ ff) «Tipo de operação», o tipo caracterizado pelo transporte de passageiros,
 gg) «Transportador», uma empresa que efetua operações de transporte nos termos de um contrato de transporte;
 
 hh) «Veículo», um veículo ferroviário apto a circular sobre rodas em linhas férreas, com ou sem tração, composto por um ou mais subsistemas estruturais e funcionais.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2026 - Diário da República n.º 4/2026, Série I de 2026-01-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160), em vigor a partir de 2026-02-06

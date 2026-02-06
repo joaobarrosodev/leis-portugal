@@ -18,7 +18,7 @@ b) Se aplicável, satisfaz os requisitos previstos nas regras nacionais pertinen
 
 7 - A instrução do processo, as informações relativas ao pedido de certificado de segurança único, bem como a informação sobre os meios de impugnação devem estar disponíveis no balcão único referido no artigo 12.º do Regulamento (UE) n.º 2016/796.
 
-8 - Sem prejuízo das competências da Agência, nos casos previstos no n.º 23, o IMT, I. P., emite o certificado de segurança único ou informa o requerente da sua decisão de indeferimento, em prazo nunca superior a quatro meses a contar da data em que sejam recebidas todas as informações exigidas e as eventuais informações adicionais solicitadas ao requerente.
+8 - Sem prejuízo das competências da Agência, nos casos previstos no n.º 18, o IMT, I. P., emite o certificado de segurança único ou informa o requerente da sua decisão de indeferimento, em prazo nunca superior a quatro meses a contar da data em que sejam recebidas todas as informações exigidas e as eventuais informações adicionais solicitadas ao requerente.
 
 9 - Sem prejuízo das competências da Agência, o IMT, I. P., aplica as disposições práticas sobre o procedimento de certificação estabelecidas no Regulamento de Execução (UE) 2018/763 da Comissão, de 9 de abril de 2018 (Regulamento de Execução (UE) 2018/763).
 
@@ -26,17 +26,21 @@ b) Se aplicável, satisfaz os requisitos previstos nas regras nacionais pertinen
 
 11 - No âmbito da avaliação dos elementos referidos no n.º 6, e sem prejuízo das competências da Agência, o IMT, I. P., e as demais autoridades nacionais de segurança competentes, estão autorizados a efetuar visitas, inspeções e auditorias nos locais da empresa ferroviária, solicitando todas as informações complementares pertinentes, bem como a coordenar a organização dessas visitas, inspeções e auditorias.
 
-12 - No prazo de um mês a contar da receção do pedido de certificado de segurança único, a empresa ferroviária é informada pela entidade responsável pelo procedimento de que o processo está completo ou pede as informações complementares necessárias, estabelecendo um prazo razoável para a sua apresentação.
+12 - No prazo de um mês a contar da receção do pedido de certificado de segurança único, a entidade responsável pelo procedimento informa a empresa ferroviária de que o processo está completo ou pede as informações complementares necessárias, estabelecendo um prazo razoável para a sua apresentação.
 
 13 - No que se refere à exaustividade, relevância e coerência do processo, podem ser avaliados também os elementos a que se refere a alínea b) do n.º 6, devendo também ser tido em conta as avaliações a que se refere o n.º 11, antes de se tomar a decisão sobre a emissão do certificado de segurança único.
 
 14 - A responsabilidade pelos certificados de segurança únicos emitidos é da entidade emitente.
 
-15 - A instância de recurso decide confirmar, ou não, o projeto de decisão da Agência no prazo de um mês a contar do pedido do IMT, I. P.
+15 - No caso de a Agência discordar de uma avaliação negativa realizada, pelo IMT, I. P., no âmbito do procedimento previsto no n.º 10:
 
-16 - O IMT, I. P., deve cooperar com a Agência, de modo a acordar uma avaliação mutuamente aceitável, podendo envolver também o requerente.
+a) A Agência informa o IMT, I. P., fundamentando o seu desacordo;
 
-17 - Se não for possível chegar a uma avaliação mutuamente aceitável no prazo de um mês após a Agência ter informado o IMT, I. P., do seu desacordo, este deixa de ser competente para a decisão final.
+b) O IMT, I. P., deve cooperar com a Agência, de modo a acordar uma avaliação mutuamente aceitável, podendo envolver também o requerente.
+
+16 - Se, no decurso da cooperação referida no número anterior, não for possível chegar a uma avaliação mutuamente aceitável no prazo de um mês após a Agência ter informado o IMT, I. P., do seu desacordo, a Agência adota a sua decisão final, a não ser que o IMT, I. P., tenha enviado o processo para arbitragem pela instância de recurso estabelecida nos termos do artigo 55.º do Regulamento (UE) 2016/796.
+
+17 - A instância de recurso decide confirmar, ou não, o projeto de decisão da Agência, no prazo de um mês a contar da interposição de recurso pelo IMT, I. P.
 
 18 - Se a área operacional pretendida apenas se limitar ao território nacional, o IMT, I. P., pode, sob a sua própria responsabilidade e a solicitação do requerente, emitir um certificado de segurança único.
 
@@ -48,7 +52,7 @@ b) Se aplicável, satisfaz os requisitos previstos nas regras nacionais pertinen
 
 22 - Após consulta ao IMT, I. P., e à sua congénere espanhola, o certificado de segurança único também é válido, sem alargamento da área de utilização, para as empresas ferroviárias que utilizem veículos em trânsito com destino a estações da fronteira.
 
-23 - Se a área operacional pretendida apenas se limitar ao território nacional, o IMT, I. P., pode, por sua própria responsabilidade e sob solicitação do requerente, emitir um certificado de segurança único.
+23 - (Revogado.)
 
 24 - O certificado de segurança único especifica o tipo e a amplitude das operações ferroviárias abrangidas e a área operacional, que pode abranger também as vias de manobra que sejam propriedade da empresa ferroviária se essas vias de manobra estiverem incluídas no seu sistema de gestão da segurança.
 
@@ -58,17 +62,17 @@ b) Se aplicável, satisfaz os requisitos previstos nas regras nacionais pertinen
 
 27 - Se a decisão de indeferimento da Agência for confirmada, o requerente pode interpor recurso para a instância de recurso nos termos do artigo 55.º do Regulamento (UE) n.º 2016/796.
 
-28 - Se a decisão de indeferimento do IMT, I. P., for confirmada, o requerente pode impugnar administrativa e/ou judicialmente.
+28 - Se a decisão de indeferimento do IMT, I. P., for confirmada, o requerente pode reagir, pela via administrativa e ou pela via judicial, nos termos do Código do Procedimento Administrativo e do Código do Processo nos Tribunais Administrativos.
 
 29 - Um certificado de segurança único emitido, quer pela Agência, quer pelo IMT, I. P., nos termos do presente artigo, é válido pelo período máximo de cinco anos e renovado mediante requerimento da empresa ferroviária.
 
-30 - O certificado é atualizado, total ou parcialmente, sempre que o tipo ou a amplitude da exploração sejam substancialmente alterados.
+30 - O certificado é atualizado, total ou parcialmente, sempre que o tipo ou a amplitude das operações sejam substancialmente alterados.
 
-31 - Se o requerente já for titular de um certificado de segurança único emitido nos termos do presente artigo e desejar alargar a área operacional a outro Estado-Membro, complementa o processo com os documentos pertinentes a que se refere o n.º 6 relativamente à área operacional adicional.
+31 - Se o requerente já for titular de um certificado de segurança único emitido nos termos do presente artigo e desejar alargar a área operacional a outro Estado-Membro, complementa o processo com os documentos pertinentes a que se refere o n.º 6 relativamente à área operacional adicional e submete-o à Agência.
 
 32 - Para efeitos do número anterior só é consultado o IMT, I. P., no alargamento da área operacional para efeitos de avaliar o processo, conforme previsto na alínea b) do n.º 6.
 
-33 - Se a empresa ferroviária detiver um certificado de segurança único nos termos do n.º 23 e desejar alargar a área operacional dentro do território nacional, complementa o processo com os documentos pertinentes a que se refere o n.º 6 relativamente à área operacional adicional.
+33 - Se a empresa ferroviária detiver um certificado de segurança único nos termos do n.º 18 e desejar alargar a área operacional dentro do território nacional, complementa o processo com os documentos pertinentes a que se refere o n.º 6 relativamente à área operacional adicional e submete-o à Agência.
 
 34 - Para efeitos do número anterior, o requerente envia o processo, através do balcão único a que se refere o artigo 12.º do Regulamento (UE) n.º 2016/796, ao IMT, I. P., que, após seguir os procedimentos previstos no presente artigo, emite um certificado de segurança único atualizado que abranja a área operacional alargada.
 
@@ -79,3 +83,7 @@ b) Se aplicável, satisfaz os requisitos previstos nas regras nacionais pertinen
 37 - No caso de alteração, renovação ou revogação de um certificado de segurança único, a entidade responsável deve informar imediatamente as restantes entidades competentes.
 
 38 - Para os efeitos do disposto nos n.os 36 e 37, a informação deve especificar a denominação e o endereço da empresa ferroviária, a data de emissão, o tipo, a amplitude, a validade e a área operacional do certificado de segurança único e, em caso de revogação, as razões da decisão.
+
+39 - O pedido de renovação do certificado de segurança único é submetido com uma antecedência de, pelo menos, seis meses em relação à data de validade do certificado anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2026 - Diário da República n.º 4/2026, Série I de 2026-01-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160), em vigor a partir de 2026-02-06

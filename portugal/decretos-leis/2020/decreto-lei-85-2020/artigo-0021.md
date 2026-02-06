@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Contraordenações
 
-1 - Constituem contraordenação, punível com coima de (euro) 10 000,00 a (euro) 44 891,81 as seguintes infrações:
+1 - Constituem contraordenações muito graves:
 
 a) O incumprimento de alguma das obrigações a cargo do gestor de infraestrutura ou das empresas ferroviárias, conforme previstas no artigo 9.º;
 
@@ -12,9 +12,9 @@ d) A violação do dever de informar o IMT, I. P., nos termos do disposto no n.�
 
 e) A violação pelas entidades formadoras do disposto nos n.os 2 e 6 do artigo 13.º;
 
-f) A violação pela entidade responsável pela manutenção do disposto nos n.os 5 e 6 do artigo 14.º;
+f) A violação, pela entidade responsável pela manutenção, do disposto nos n.os 2, 4, 5 e 6 do artigo 14.º;
 
-g) A falta de certificação pela entidade de manutenção de acordo com o previsto no n.º 7 do artigo 14.º;
+g) A falta de certificação pela entidade responsável pela manutenção de acordo com o previsto nos n.os 7 e 9 do artigo 14.º;
 
 h) O incumprimento do quadro regulamentar de segurança, incluindo o sistema de regras nacionais, pelo gestor de infraestrutura, pelas empresas ferroviárias e pelas entidades responsáveis pela manutenção;
 
@@ -22,6 +22,18 @@ i) O incumprimento de instruções vinculativas emitidas pelo IMT, I. P., previs
 
 j) O incumprimento, por parte de entidades sujeitas aos poderes de auditoria, inspeção ou fiscalização, da obrigação de apresentação de toda a documentação exigível, sempre que solicitada, ou a oposição, direta ou indireta, ao exercício da fiscalização, auditoria ou inspeção, conforme estabelecido no n.º 2 do artigo anterior.
 
-2 - Se a infração prevista na alínea b) do número anterior for praticada por pessoa singular é punível com coima de (euro) 1 250,00 a (euro) 3 740,98.
+2 - As contraordenações referidas no número anterior são punidas com coima de 100 000 € a 500 000 €.
 
-3 - Constitui contraordenação, punível com coima de (euro) 1 000,00 a (euro) 5 000,00, o incumprimento por parte das empresas ferroviárias do dever de informar previsto no n.º 3 do artigo 17.º
+3 - Constituem contraordenações graves:
+
+a) O incumprimento do prazo estabelecido no n.º 39 do artigo 10.º;
+
+b) O incumprimento do prazo estabelecido no n.º 16 do artigo 12.º
+
+4 - As contraordenações referidas no número anterior são punidas com coima de 50 000 € a 250 000 €.
+
+5 - Constitui contraordenação leve, punível com coima de 1000 € a 5000 €, o incumprimento por parte das empresas ferroviárias do dever de informar previsto no n.º 3 do artigo 17.º
+
+6 - A tentativa e a negligência são puníveis, sendo os limites máximo e mínimo da coima reduzidos para metade.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2026 - Diário da República n.º 4/2026, Série I de 2026-01-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160), em vigor a partir de 2026-02-06

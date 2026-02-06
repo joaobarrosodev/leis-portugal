@@ -68,8 +68,12 @@
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 2 do artigo 5.º)](anexo-i/anexo.md)
 
 [Anexo II — [a que se referem a alínea a) do n.º 1 do artigo 8.º e a alínea c) do n.º 5 do artigo 9.º]](anexo-ii/anexo.md)
 
 [Anexo III — [a que se referem os n.os 5, 6 e as alíneas c) e d) do n.º 7 do artigo 14.º]](anexo-iii/anexo.md)
+
+[Anexo IV — Tabela de taxas](anexo-iv/anexo.md)

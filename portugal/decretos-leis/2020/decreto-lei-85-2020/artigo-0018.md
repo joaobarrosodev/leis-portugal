@@ -8,8 +8,10 @@
 
 4 - No processo de elaboração do quadro regulamentar nacional, o IMT, I. P., consulta todos os operadores e todas as partes interessadas, incluindo os gestores de infraestruturas, as empresas ferroviárias, os fabricantes e os prestadores de serviços de manutenção, os utilizadores e os representantes dos trabalhadores.
 
-5 - Sem prejuízo da competência da Agência em relação às empresas ferroviárias quando exerce as funções de certificação de segurança previstas no n.º 8 do artigo 10.º, o IMT, I. P., pode efetuar todas as inspeções, auditorias e inquéritos necessários ao desempenho das suas funções, sendo-lhe concedido acesso a todos os documentos pertinentes e às instalações e equipamentos dos gestores de infraestrutura e das empresas ferroviárias, bem como, se necessário, de qualquer dos operadores a que se refere o artigo 4.º
+5 - Sem prejuízo da competência da Agência, em relação às empresas ferroviárias, quando exerce as funções de certificação de segurança previstas nos n.os 4 e 5 do artigo 10.º, o IMT, I. P., pode efetuar todas as inspeções, auditorias e inquéritos necessários ao desempenho das suas funções, sendo-lhe concedido acesso a todos os documentos pertinentes e às instalações e equipamentos do gestor de infraestrutura e das empresas ferroviárias, bem como, se necessário, de qualquer dos operadores a que se refere o artigo 4.º
 
-6 - Todas as decisões do IMT, I. P., sobre matéria de segurança ferroviária podem ser impugnadas administrativa e/ou judicialmente.
+6 - Relativamente a todas as decisões do IMT, I. P., sobre matéria de segurança ferroviária, o interessado pode reagir, pela via administrativa e ou pela via judicial, nos termos do Código do Procedimento Administrativo e do Código do Processo nos Tribunais Administrativos.
 
 7 - O IMT, I. P., procede a um intercâmbio ativo de opiniões e experiências, nomeadamente no âmbito da rede estabelecida pela Agência, com vista à harmonização dos critérios de tomada de decisões em toda a União Europeia.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2026 - Diário da República n.º 4/2026, Série I de 2026-01-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160), em vigor a partir de 2026-02-06

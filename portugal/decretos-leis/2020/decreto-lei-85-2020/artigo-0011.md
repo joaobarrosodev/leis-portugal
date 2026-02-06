@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Cooperação entre a Agência Ferroviária da União Europeia e a autoridade nacional de segurança para a emissão de certificados de segurança únicos
 
-1 - Para efeitos do disposto nos n.os 5 e 7 do artigo anterior, o IMT, I. P., celebra acordos de cooperação com a Agência nos termos do artigo 76.º do Regulamento (UE) n.º 2016/796.
+1 - Para efeitos do disposto no artigo anterior, o IMT, I. P., celebra acordos de cooperação com a Agência nos termos do artigo 76.º do Regulamento (UE) 2016/796.
 
 2 - Os acordos de cooperação podem ser específicos ou ser acordos-quadro envolvendo o IMT, I. P., e outras entidades congéneres.
 
@@ -10,4 +10,6 @@
 
 5 - No caso das redes separadas do sistema ferroviário da União Europeia, esses acordos específicos de cooperação podem prever a possibilidade de delegação de tarefas nas autoridades nacionais de segurança, se tal for necessário para assegurar a atribuição eficiente e proporcionada de recursos para a certificação.
 
-6 - Sendo a bitola da rede ferroviária nacional diferente da bitola da rede ferroviária principal da União Europeia e sendo a rede partilhada por requisitos técnicos e operacionais idênticos com o país vizinho, além dos acordos de cooperação referidos no n.º 2, o IMT, I. P., e a sua congénere celebram com a Agência um acordo multilateral que preveja as condições necessárias para facilitar o alargamento da área operacional dos certificados de segurança nos dois países afetados, se isso for pertinente.
+6 - Sendo a bitola da rede ferroviária nacional diferente da bitola da rede ferroviária principal da União Europeia e partilhando requisitos técnicos e operacionais idênticos com o país vizinho, além dos acordos de cooperação referidos no n.º 2, o IMT, I. P., e a sua congénere espanhola celebram com a Agência um acordo multilateral que preveja as condições necessárias para facilitar o alargamento da área operacional dos certificados de segurança nos dois países afetados, se isso for pertinente.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4/2026 - Diário da República n.º 4/2026, Série I de 2026-01-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160), em vigor a partir de 2026-02-06
