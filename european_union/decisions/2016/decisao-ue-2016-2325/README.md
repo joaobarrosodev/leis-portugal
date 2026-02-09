@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-12-20 | Decisão de Execução (UE) 2016/2325 da Comissão, de 19 de dezembro de 2016 |
+| 2026-02-09 | DECISÃO DE EXECUÇÃO (UE) 2026/121 |

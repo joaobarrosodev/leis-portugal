@@ -1,0 +1,13 @@
+### CONFIRMAÇÃO DA CONCLUSÃO DA VISTORIA DE RENOVAÇÃO, EM APLICAÇÃO DA REGRA 11, N.º 7, DO ANEXO DA CONVENÇÃO DE HONG KONG E DO ARTIGO 9.º, N.º 4, DO REGULAMENTO (UE) N.º 1257/2013
+
+O navio cumpre as disposições pertinentes da Convenção de Hong Kong, aplicáveis aos Estados-Membros que são partes nessa convenção, e do Regulamento (UE) n.º 1257/2013, pelo que o presente certificado, em conformidade com a regra 11, n.º 7, do anexo da Convenção de Hong Kong e com o artigo 9.º, n.º 4, do Regulamento (UE) n.º 1257/2013, é aceite como válido até (dd.mm.aaaa): …
+
+Assinatura: …
+
+*(assinatura do funcionário autorizado)*
+
+Local: …
+
+Data: (dd.mm.aaaa) …
+
+*(selo ou carimbo da autoridade, conforme apropriado)*

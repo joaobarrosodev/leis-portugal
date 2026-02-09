@@ -1,0 +1,13 @@
+### CONFIRMAÇÃO DA PRORROGAÇÃO DA VALIDADE DO CERTIFICADO ATÉ À CHEGADA AO PORTO DE VISTORIA OU POR UM PERÍODO DE GRAÇA, EM APLICAÇÃO DA REGRA 11, N.º 8, OU DA REGRA 11, N.º 9, DO ANEXO DA CONVENÇÃO DE HONG KONG E DO ARTIGO 9.º, N.º 7, OU DO ARTIGO 9.º, N.º 8, DO REGULAMENTO (UE) N.º 1257/2013 ^^
+
+O presente certificado, em conformidade com a regra 11, n.º 8 / n.º 9 ([^*2^](http://publications.europa.eu/resource/cellar/c4ed643d-173a-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0002)), do anexo da Convenção de Hong Kong, aplicável aos Estados-Membros que são partes nessa convenção, e com o artigo 9.º, n.º 7 / n.º 8^**^, do Regulamento (UE) n.º 1257/2013, é aceite como válido até (dd.mm.aaaa): …
+
+Assinatura: …
+
+*(assinatura do funcionário autorizado)*
+
+Local: …
+
+Data: (dd.mm.aaaa) …
+
+*(selo ou carimbo da autoridade, conforme apropriado)*

@@ -1,0 +1,13 @@
+### CONFIRMAÇÃO DA PRORROGAÇÃO DE UM CERTIFICADO VÁLIDO POR UM PRAZO INFERIOR A CINCO ANOS, EM APLICAÇÃO DA REGRA 11, N.º 6, DO ANEXO DA CONVENÇÃO DE HONG KONG E DO ARTIGO 9.º, N.º 5, DO REGULAMENTO (UE) N.º 1257/2013 ([^1^](http://publications.europa.eu/resource/cellar/c4ed643d-173a-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0001))
+
+O navio cumpre as disposições pertinentes da Convenção de Hong Kong, aplicáveis aos Estados-Membros que são partes nessa convenção, e do Regulamento (UE) n.º 1257/2013, pelo que o presente certificado, em conformidade com a regra 11, n.º 6, do anexo da Convenção de Hong Kong e com o artigo 9.º, n.º 5, do Regulamento (UE) n.º 1257/2013, é aceite como válido até (dd.mm.aaaa): …
+
+Assinatura: …
+
+*(assinatura do funcionário autorizado)*
+
+Local: …
+
+Data: (dd.mm.aaaa) …
+
+*(selo ou carimbo da autoridade, conforme apropriado)*
