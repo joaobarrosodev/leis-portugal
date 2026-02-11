@@ -44,10 +44,24 @@ s) Prestar serviços a departamentos da área da justiça, a outros departamento
 
 t) Assegurar a representação internacional na área das tecnologias de informação e comunicação, em articulação com os demais serviços e organismos competentes do MJ, salvo se essa representação for assegurada por outro serviço ou pessoa singular, em função da matéria, por despacho do membro do Governo responsável pela área da justiça;
 
-u) Exercer funções de certificação no âmbito do MJ.
+u) Exercer funções de certificação no âmbito do MJ;
+
+v) Assegurar, em articulação com a Direção-Geral da Administração da Justiça e em consonância com as atribuições previstas nas alíneas i), j), m), n), o), p), q) e r), o apoio ao funcionamento da Procuradoria Europeia em território nacional, nomeadamente através de:
+
+i) Disponibilização de instalações adequadas, incluindo para armazenamento e custódia de provas;
+
+ii) Fornecimento e instalação de equipamentos e telecomunicações;
+
+iii) Assistência informática;
+
+iv) Armazenamento e tratamento de documentos classificados nos termos da Decisão do Conselho n.º 2013/488/UE, de 23 de setembro de 2013;
+
+v) Garantia de acesso remoto aos sistemas nacionais de tratamento de dados sob gestão do IGFEJ, I. P.
 
 3 - Junto do IGFEJ, I. P., funciona o Fundo para a Modernização da Justiça que assegura a sustentabilidade de reformas essenciais, com o fim de dotar o sistema de novas fontes de financiamento e de promover a modernização dos sistemas de informação da justiça.
 
 4 - Junto do IGFEJ, I. P., funciona o Gabinete de Administração de Bens que assegura a administração dos bens apreendidos, recuperados ou declarados perdidos a favor do Estado, no âmbito de processos nacionais ou de atos de cooperação judiciária internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2026 - Diário da República n.º 28/2026, Série I de 2026-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2026-1043405186), em vigor a partir de 2026-02-11
 
 > Alterado pelo/a Artigo 19.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
