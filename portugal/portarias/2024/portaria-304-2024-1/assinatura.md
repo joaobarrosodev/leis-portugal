@@ -1,0 +1,1 @@
+O Ministro Adjunto e da Coesão Territorial, Manuel Castro Almeida, em 31 de outubro de 2024. - A Ministra do Trabalho, Solidariedade e Segurança Social, Rosário Palma Ramalho, em 4 de novembro de 2024. - A Ministra do Ambiente e Energia, Maria da Graça Carvalho, em 21 de novembro de 2024. - O Ministro da Agricultura e Pescas, José Manuel Fernandes, em 21 de novembro de 2024.
