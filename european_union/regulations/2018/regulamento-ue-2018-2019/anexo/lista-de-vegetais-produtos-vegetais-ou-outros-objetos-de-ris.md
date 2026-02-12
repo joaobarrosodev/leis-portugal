@@ -1,6 +1,6 @@
 ### Lista de vegetais, produtos vegetais ou outros objetos de risco elevado, na aceção do artigo 42.º, n.º 1, do Regulamento (UE) 2016/2031
 
-1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros ([^1^](http://publications.europa.eu/resource/cellar/5b0b9955-e044-11f0-8439-01aa75ed71a1.0019.03/DOC_1#E0001)) e pertencentes aos seguintes géneros ou espécies:
+1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros ([^1^](http://publications.europa.eu/resource/cellar/c4bb2c83-1741-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0001)) e pertencentes aos seguintes géneros ou espécies:
 
 Código NC Descrição
 
@@ -16,7 +16,7 @@ ex 0602 *Annona* L.
 
 ex 0602 *Bauhinia* L.
 
-ex 0602 [**►M23**](http://publications.europa.eu/resource/celex/32024R1162) *Berberis* L., com exceção de vegetais para plantação em meio de cultura com um máximo de três anos, com uma altura máxima de 40 cm, de *Berberis thunbergii* originários da Turquia.**◄**
+ex 0602 [**►M35**](http://publications.europa.eu/resource/celex/32026R0152) *Berberis* L., com exceção de: — vegetais para plantação, em meio de cultura, com um máximo de três anos, com uma altura máxima de 40 cm, de *Berberis thunbergii*, originários da Turquia, — vegetais para plantação, com a raiz nua, com um máximo de três anos, com um diâmetro máximo de 40 mm na base do caule de *Berberis thunbergii*, originários do Reino Unido, — vegetais para plantação, em meio de cultura, com um máximo de quatro anos, com um diâmetro máximo de 40 mm na base do caule de *Berberis thunbergii*, originários do Reino Unido. **◄**
 
 ex 0602 [**►M29**](http://publications.europa.eu/resource/celex/32025R0312) *Betula* L., com exceção dos vegetais para plantação de *Betula pendula* e *Betula pubescens*, originários do Reino Unido**◄**
 
