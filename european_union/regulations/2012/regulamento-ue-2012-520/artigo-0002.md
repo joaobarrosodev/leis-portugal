@@ -14,7 +14,7 @@ d) Informações pormenorizadas sobre o procedimento a seguir em caso de ausênc
 
 e) As responsabilidades da pessoa de contacto a nível nacional para as questões de farmacovigilância, caso tenha sido nomeada em conformidade com o artigo 104.º, n.º 4, da Diretiva 2001/83/CE, bem como as suas informações de contacto.
 
-2. Uma descrição da estrutura organizacional do titular da autorização de introdução no mercado, incluindo a lista dos locais onde são realizadas as seguintes atividades de farmacovigilância: recolha e avaliação de relatórios de segurança de casos individuais, registo de casos na base de dados de segurança, elaboração dos relatórios periódicos de segurança, deteção e análise de sinais, gestão do plano de gestão do risco, gestão de estudos pré e pós-autorização e gestão das alterações por motivos de segurança aos termos da autorização de introdução no mercado.
+2. Uma descrição da estrutura organizacional do titular da autorização de introdução no mercado, incluindo a lista do(s) local(is) onde são realizadas as seguintes atividades de farmacovigilância: recolha e avaliação de relatórios de segurança de casos individuais, registo de casos na base de dados de segurança, elaboração dos relatórios periódicos de segurança, deteção e análise de sinais, elaboração, aplicação e manutenção de um plano de gestão do risco, gestão de estudos pré e pós-autorização e gestão das alterações por motivos de segurança aos termos de uma autorização de introdução no mercado.
 
 3. Uma descrição da localização, funcionalidade e responsabilidade operacional dos sistemas informáticos e bases de dados utilizados para receber, coligir, registar e notificar informações de segurança, assim como uma avaliação da sua adequação aos fins previstos.
 

@@ -154,10 +154,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 334 de 24.11.2008, p. 7.
+> ([^1^](http://publications.europa.eu/resource/cellar/9fd6195f-1cdb-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 334 de 24.11.2008, p. 7.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 255 de 30.9.2005, p. 22.
+> ([^2^](http://publications.europa.eu/resource/cellar/9fd6195f-1cdb-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 255 de 30.9.2005, p. 22.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) *International Committee of Medical Journal Editors.* «Uniform requirements for manuscripts submitted to biomedical journals.» N Engl J Med 1997; 336:309-15.
+> ([^3^](http://publications.europa.eu/resource/cellar/9fd6195f-1cdb-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) International Committee of Medical Journal Editors, «Uniform requirements for manuscripts submitted to biomedical journals», *N Engl J Med*, vol. 336, n.º 4, 1997, p. 309-15.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 121 de 1.5.2001, p. 34.
+> ([^4^](http://publications.europa.eu/resource/cellar/9fd6195f-1cdb-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 121 de 1.5.2001, p. 34.

@@ -6,7 +6,7 @@ Para efeitos do presente artigo, entende-se por «validação dos sinais» o pro
 
 3.
 
-Se se considerar que um sinal validado requer uma análise mais aprofundada, esse sinal deve ser confirmado o mais depressa possível e o mais tardar 30 dias a contar da receção, do seguinte modo:
+Se se considerar que um sinal validado por uma autoridade nacional competente ou pela Agência requer uma análise mais aprofundada, esse sinal deve ser confirmado o mais depressa possível e, o mais tardar, 30 dias a contar da sua receção, do seguinte modo:
 
 a) Se o sinal estiver relacionado com um medicamento autorizado em conformidade com a Diretiva 2001/83/CE, deve ser confirmado pela autoridade competente de um Estado-Membro em que esse medicamento tenha sido introduzido no mercado ou de qualquer Estado-Membro responsável ou corresponsável designado em conformidade com o artigo 22.º, n.º 1;
 
@@ -16,7 +16,7 @@ Ao analisarem o sinal validado, as autoridades nacionais competentes e a Agênci
 
 Se a validade do sinal não for confirmada, deve prestar-se especial atenção aos sinais não confirmados relativos a um medicamento caso surjam posteriormente novos sinais relativos ao mesmo medicamento.
 
-4. Sem prejuízo do disposto nos n.^os^ 2 e 3, as autoridades nacionais competentes e a Agência devem validar e confirmar qualquer sinal que tenham detetado no decurso da monitorização contínua da base de dados Eudravigilance.
+4. Sem prejuízo do disposto no n.º 3, as autoridades nacionais competentes e a Agência devem validar e confirmar qualquer sinal que tenham detetado no decurso da sua monitorização contínua da base de dados Eudravigilance.
 
 5. Todos os sinais confirmados devem ser introduzidos no sistema de seguimento administrado pela Agência e transmitidos ao Comité de Avaliação do Risco de Farmacovigilância tendo em vista a análise inicial e o estabelecimento do nível de prioridade dos sinais, em conformidade com o artigo 107.º-H, n.º 2, da Diretiva 2001/83/CE e com o artigo 28.º-A, n.º 2, do Regulamento (CE) n.º 726/2004.
 

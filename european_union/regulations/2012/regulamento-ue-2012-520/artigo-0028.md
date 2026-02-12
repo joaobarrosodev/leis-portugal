@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros e os titulares de autorização de introdução no mercado devem assegurar que os relatórios de segurança de casos individuais estão tão completos quanto possível e devem comunicar as atualizações desses relatórios à base de dados Eudravigilance de forma exata e fiável.
 
-Em caso de notificação expedita, o relatório de segurança de casos individuais deve indicar pelo menos um relator identificável, um doente identificável, uma suspeita de reação adversa e os medicamentos em questão.
+Aquando da notificação, o relatório de segurança de casos individuais deve indicar pelo menos um relator identificável, um doente identificável, uma suspeita de reação adversa e o(s) medicamento(s) em questão.
 
 2. Os Estados-Membros e os titulares de autorização de introdução no mercado devem registar os pormenores necessários para a obtenção de informações de acompanhamento dos relatórios de segurança de casos individuais. O acompanhamento dos relatórios deve ser documentado adequadamente.
 
@@ -12,9 +12,9 @@ Ao notificarem suspeitas de reações adversas, os Estados-Membros e os titulare
 
 a) Informações administrativas: tipo de relatório, data e um número de identificação do caso, único a nível mundial, bem como um identificador único do remetente e o tipo de remetente; data em que o relatório foi inicialmente recebido da fonte e data de receção das informações mais recentes, devendo essas datas ser indicadas de forma precisa; outros identificadores do caso e respetivas fontes, bem como referências a documentos adicionais de que o remetente do relatório de segurança do caso individual disponha, se aplicável;
 
-b) Referências bibliográficas em conformidade com o «estilo de Vancôver» estabelecido pelo *International Committee of Medical Journal Editors* ([^3^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0003)) para as reações adversas provenientes da literatura mundial, incluindo um resumo abrangente do artigo em inglês;
+b) Referências bibliográficas em conformidade com o «estilo de Vancouver» estabelecido pelo *International Committee of Medical Journal Editors* ([^3^](http://publications.europa.eu/resource/cellar/9fd6195f-1cdb-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0003)) para as reações adversas provenientes da literatura mundial, incluindo um resumo abrangente do artigo em inglês e, se disponível, o identificador digital de objetos (DOI);
 
-c) O tipo e a designação do estudo, assim como o número do estudo dado pelo promotor ou o número de registo do estudo, no caso de relatórios procedentes de estudos não abrangidos pela Diretiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano ([^4^](http://publications.europa.eu/resource/cellar/80eed727-8256-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0004));
+c) O tipo e a designação do estudo, assim como o número do estudo dado pelo promotor ou o número de registo do estudo, no caso de relatórios procedentes de estudos não abrangidos pela Diretiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano ([^4^](http://publications.europa.eu/resource/cellar/9fd6195f-1cdb-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 d) Informações sobre as fontes primárias: informações que identifiquem o notificador, incluindo o Estado-Membro de residência e as qualificações profissionais;
 
@@ -26,7 +26,7 @@ g) O nome, na aceção do artigo 1.º, n.º 20, da Diretiva 2001/83/CE, dos medi
 
 h) No caso dos medicamentos biológicos, os números dos lotes;
 
-i) Medicamentos concomitantes, identificados em conformidade com a alínea g), em relação aos quais não há suspeitas de ligação com a ocorrência da reação adversa e terapêutica medicamentosa anterior do doente (e do progenitor), se aplicável;
+i) Medicamentos concomitantes, identificados em conformidade com a alínea g), em relação aos quais não há suspeitas de ligação com a ocorrência da reação adversa e tratamento médico anterior do doente (e do progenitor) com medicamentos, se aplicável;
 
 j) Informações sobre a suspeita de reações adversas: data do início e do termo das reações adversas ou duração, gravidade e efeitos das reações adversas quando da última observação, intervalos de tempo entre a administração do medicamento suspeito e o início da reação adversa, termos ou frases breves utilizadas pelo relator inicial para descrever as reações, bem como o Estado-Membro ou país terceiro no qual a reação adversa ocorreu;
 

@@ -10,4 +10,4 @@ c) Agrupamento e estratificação adaptados dos dados a fim de permitir identifi
 
 d) Métodos estatísticos de deteção de sinais.
 
-A Agência deve assegurar igualmente um apoio adequado à monitorização da base de dados Eudravigilance pelos titulares de autorização de introdução no mercado.
+A Agência deve assegurar igualmente um apoio adequado à utilização da base de dados Eudravigilance pelos titulares de autorização de introdução no mercado.

@@ -4,7 +4,7 @@
 
 2. O relatório periódico de segurança deve fornecer uma estimativa rigorosa da população exposta ao medicamento, incluindo todos os dados relativos ao volume de vendas e ao volume das prescrições. A estimativa da exposição deve ser acompanhada de uma análise qualitativa e quantitativa da utilização real, que deve indicar, quando adequado, de que modo esta difere da indicação aprovada, com base em todos os dados de que o titular da autorização de mercado disponha, incluindo os resultados de estudos observacionais ou de estudos de utilização dos medicamentos.
 
-3. O relatório periódico de segurança deve conter os resultados da avaliação da eficácia das atividades de minimização do risco que sejam relevantes para a avaliação da relação benefício-risco.
+3. O relatório periódico de segurança deve conter atualizações relativas à aplicação das medidas de minimização do risco e os resultados das avaliações da eficácia das atividades de minimização do risco que sejam relevantes para a avaliação da relação benefício-risco.
 
 4. Os titulares de autorização de introdução no mercado não são obrigados a inserir sistematicamente listagens pormenorizadas de casos individuais, incluindo as narrativas dos casos, no relatório periódico de segurança. No entanto, devem fornecer narrativas de casos na secção de avaliação de riscos relevante do relatório periódico de segurança se foram essenciais para a análise científica de um sinal ou de um problema de segurança na secção de avaliação de riscos relevante.
 

@@ -8,7 +8,7 @@
 
 4. Investigadores: nome, título, grau académico, endereço e organização do investigador principal e de todos os coinvestigadores; lista de todas as instituições primárias que colaboram no estudo e de outros locais de estudo relevantes.
 
-5. Principais etapas: datas das etapas seguintes: a) Início da recolha de dados (data prevista e data real); b) Fim da recolha de dados (data prevista e data real); c) Relatórios intercalares; d) Relatórios provisórios dos resultados do estudo, se aplicável; e) Relatório final dos resultados do estudo (data prevista e data real); f) Qualquer outra etapa importante do estudo, incluindo a data do registo do estudo no registo eletrónico de estudos.
+5. Principais etapas: datas das etapas seguintes: a) Início da recolha de dados (data prevista e data real); b) Fim da recolha de dados (data prevista e data real); c) Relatórios intercalares; d) Relatórios provisórios dos resultados do estudo, se aplicável; e) Relatório final dos resultados do estudo (data prevista e data real); [▼M1](http://publications.europa.eu/resource/celex/32025R1466) f) Qualquer outra etapa importante do estudo, incluindo a data de registo do estudo no registo eletrónico de estudos pós-autorização mantido pela Agência. [▼B](http://publications.europa.eu/resource/celex/32012R0520)
 
 6. Fundamentação e contexto: descrição dos problemas de segurança que conduziram à realização do estudo e análise crítica dos dados relevantes, publicados ou não publicados, que avalie as informações pertinentes e as lacunas de conhecimentos a colmatar através do estudo.
 
