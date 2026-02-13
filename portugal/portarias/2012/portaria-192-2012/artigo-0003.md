@@ -18,7 +18,7 @@ g) Acompanhar o comércio e exportação de património arquivístico protegido;
 
 h) Prestar serviços de consultadoria e apoio técnico no âmbito da gestão de arquivos, independentemente do formato, suporte ou idade dos documentos;
 
-i) Promover, em articulação com a Secretaria-Geral da Presidência do Conselho de Ministros, a oferta de formação nas áreas da arquivística, da preservação, da conservação e do restauro de documentos gráficos e da transferência de suportes, tendo em vista a generalização de boas práticas e gestão de arquivos;
+i) Promover, em articulação com a Secretaria-Geral do Governo, a oferta de formação nas áreas arquivísticas, da preservação, da conservação e do restauro de documentos gráficos e da transferência de suportes, tendo em vista a generalização de boas práticas e gestão de arquivos;
 
 j) Emitir parecer sobre qualidade de serviços e sistemas de arquivo;
 
@@ -29,3 +29,5 @@ l) Assegurar a aplicação do programa de auditorias e fiscalização sobre arqu
 m) Realizar diagnósticos destinados a garantir um conhecimento sobre o património arquivístico nacional e manter atualizado um sistema de referenciação de entidades detentoras do património arquivístico;
 
 n) Emitir parecer sobre a criação de serviços de arquivo públicos, de âmbito nacional, regional e local.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 68/2026/1 - Diário da República n.º 30/2026, Série I de 2026-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/68-2026-1047287416), em vigor a partir de 2026-02-13

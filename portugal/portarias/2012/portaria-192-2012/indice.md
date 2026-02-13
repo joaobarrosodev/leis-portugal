@@ -20,6 +20,10 @@
 
 [Artigo 9.º — Direção de Serviços de Bibliotecas](artigo-0009.md)
 
+[Artigo 9.º-A — Arquivo Nacional do Som](artigo-0009-a.md)
+
+[Artigo 9.º-B — Arquivo Geral da Administração Central](artigo-0009-b.md)
+
 [Artigo 10.º — Estrutura flexível](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatória](artigo-0011.md)

@@ -20,4 +20,8 @@ h) Incentivar e apoiar a criação de novos serviços, com recurso às tecnologi
 
 i) Cooperar com outras entidades, no plano nacional e internacional, na conceção e execução de projetos e programas específicos da área, incluindo os relativos à formação e qualificação dos técnicos de bibliotecas;
 
-j) Participar em iniciativas, a nível local, regional, nacional e internacional que contribuam para a inovação no sector.
+j) Participar em iniciativas, a nível local, regional, nacional e internacional que contribuam para a inovação no sector;
+
+k) Efetuar a gestão da biblioteca e centro de documentação da Secretaria-Geral do Governo e das entidades públicas localizadas no Campus XXI.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 68/2026/1 - Diário da República n.º 30/2026, Série I de 2026-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/68-2026-1047287416), em vigor a partir de 2026-02-13
