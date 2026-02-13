@@ -4,8 +4,9 @@
 | --- | --- |
 | [▼M5](http://publications.europa.eu/resource/celex/32023R0150) |  |
 | Hungria | Szabolcs-Szatmár-Bereg megye |
+| [▼M15](http://publications.europa.eu/resource/celex/32026R0293) |  |
+| Polónia | Voivodato Lubelskie, os seguintes powiaty: włodawski, łęczyński, świdnicki, krasnostawski, zamojski, m. Zamość, biłgorajski, chełmski, m. Chełm, hrubieszowski, tomaszowski Voivodato Podkarpackie: os seguintes powiaty: lubaczowski, przeworski, jarosławski, rzeszowski, m. Rzeszów, strzyżowski, krośnieński, m. Krosno, sanocki, leski, bieszczadzki, przemyski, m. Przemyśl, Brzozowski, ropczycko-sędziszowski, jasielski, dębicki, mielecki, kolbuszowski |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R0214) |  |
-| Polónia | Voivodato Lubelskie, os seguintes powiaty: Bialski, m. Biała Podlaska, Biłgorajski, Chełmski, m. Chełm, Hrubieszowski, Janowski, Krasnostawski, Kraśnicki, Lubartowski, Lubelski, Łukowski, Opolski, Puławski, Rycki, Tomaszowski, Włodawski, Zamojski, m. Zamość Voivodato Łódzkie, os seguintes powiaty Opoczyński Voivodato Mazowieckie, os seguintes powiaty: Białobrzeski, Garwoliński, Grodziski, Grójecki, Kozienicki, Legionowski, Lipski, Łosicki, Miński, Nowodworski, Ostrowski, Otwocki, Piaseczyński, Płoński, Pruszkowski, Przysuski, Pułtuski, Radomski, m. Radom, Siedlecki, m. Siedlce, Sochaczewski, Sokołowski, Szydłowiecki, m.st. Warszawa, Warszawski Zachodni, Węgrowski, Wołomiński, Wyszkowski, Zwoleński, Żyrardowski Voivodato Podkarpackie Voivodato Świętokrzyskie, os seguintes powiaty: Jędrzejowski, Kielecki, m. Kielce, Konecki, Opatowski, Ostrowiecki, Sandomierski, Skarżyski, Starachowicki, Staszowski |
 | Roménia | Todo o território |
 | [▼M6](http://publications.europa.eu/resource/celex/32023R1071) |  |
 | Eslováquia | Region Humenné, Medzilaborce, Snina, Stropkov, Svidnik, Vranov nad Topl’ou in kraj Prešovský Region Michalovce, Sobrance, Trebišov in kraj Košický |

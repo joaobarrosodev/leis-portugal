@@ -1,6 +1,6 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VRAI
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/dccc71da-8812-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0005) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/ed5f05aa-32ab-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0005) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Bulgária | Todo o território |
@@ -26,8 +26,8 @@
 | Malta | Todo o território |
 | Países Baixos | Todo o território |
 | Áustria | Todo o território |
-| [▼M3](http://publications.europa.eu/resource/celex/32022R0214) |  |
-| Polónia | Voivodato Dolnośląskie: todos os powiaty Voivodato Kujawsko-pomorskie: todos os powiaty Voivodato Lubelskie, os seguintes powiaty: m. Lublin, Łęczyński, Parczewski, Radzyński, Świdnicki Voivodato Lubuskie: todos os powiaty Voivodato Łódzkie, os seguintes powiaty Bełchatowski, Brzeziński, Kutnowski, Łaski, Łęczycki, Łowicki, Łódzki Wschodni, m. Łódź, Pabianicki, Pajęczański, Piotrkowski, m. Piotrków Trybunalski, Poddębicki, Radomszczański, Rawski, Sieradzki, Skierniewicki, m. Skierniewice, Tomaszowski, Wieluński, Wieruszowski, Zduńskowolski, Zgierski Voivodato Małopolskie: todos os powiaty Voivodato Mazowieckie, os seguintes powiaty: Ciechanowski, Gostyniński, Makowski, Mławski, Ostrołęcki, m. Ostrołęka, Płocki, m. Płock, Przasnyski, Sierpecki, Żuromiński Voivodato Opolskie: todos os powiaty Voivodato Podlaskie: todos os powiaty Voivodato Pomorskie: todos os powiaty Voivodato Śląskie: todos os powiaty Voivodato Świętokrzyskie, os seguintes powiaty: Buski, Kazimierski, Pińczowski, Włoszczowski Voivodato Warmińsko-mazurskie: todos os powiaty Voivodato Wielkopolskie: todos os powiaty Voivodato Zachodniopomorskie: todos os powiaty |
+| [▼M15](http://publications.europa.eu/resource/celex/32026R0293) |  |
+| Polónia | Voivodato Dolnośląskie: todos os powiaty Voivodato Kujawsko-pomorskie: todos os powiaty Voivodato Lubelskie, os seguintes powiaty: łukowski, rycki, puławski, opolski, kraśnicki, janowski, lubelski, m. Lublin, lubartowski, radzyński, parczewski, bialski, m. Biała Podlaska Voivodato Lubuskie: todos os powiaty Voivodato Łódzkie: todos os powiaty Voivodato Małopolskie: todos os powiaty Voivodato Mazowieckie: todos os powiaty Voivodato Opolskie: todos os powiaty Voivodeship Podkarpackie, os seguintes powiaty: stalowowolski, tarnobrzeski, m. Tarnobrzeg, niżański, leżajski, łańcucki Voivodato Podlaskie: todos os powiaty Voivodato Pomorskie: todos os powiaty Voivodato Śląskie: todos os powiaty Voivodato Świętokrzyskie: todos os powiaty Voivodato Warmińsko-mazurskie: todos os powiaty Voivodato Wielkopolskie: todos os powiaty Voivodato Zachodniopomorskie: todos os powiaty |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Portugal | Todo o território |
 | Eslovénia | Todo o território |

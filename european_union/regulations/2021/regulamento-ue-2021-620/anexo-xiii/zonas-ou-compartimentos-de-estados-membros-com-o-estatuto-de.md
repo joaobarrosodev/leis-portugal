@@ -1,6 +1,6 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de NHI em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/dccc71da-8812-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0010) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/ed5f05aa-32ab-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0010) | Território |
 | --- | --- |
 | [▼M3](http://publications.europa.eu/resource/celex/32022R0214) ————— |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
@@ -8,8 +8,8 @@
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Irlanda | Todo o território |
 | Chipre | Todo o território continental |
-| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
-| Finlândia | Todo o território exceto o compartimento costeiro constituído pelas partes dos municípios de Eckerö e Hammarland, situadas num círculo com um raio de 10 quilómetros, centrado nas coordenadas WGS84 lat. 60,207175390°, long. 19,507907780° |
+| [▼M15](http://publications.europa.eu/resource/celex/32026R0293) |  |
+| Finlândia | Todo o território |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Suécia | Todo o território |
 | Reino Unido (Irlanda do Norte) | Irlanda do Norte |

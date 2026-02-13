@@ -1,6 +1,6 @@
 #### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção por Brucella abortus, B. melitensis e B. suis em populações de bovinos
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/dccc71da-8812-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0002) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/ed5f05aa-32ab-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0002) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Chéquia | Todo o território |
@@ -14,13 +14,16 @@
 | França | Todo o território |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
 | Croácia | Todo o território |
-| [▼M10](http://publications.europa.eu/resource/celex/32024R1332) |  |
-| Itália | Regione Abruzzo: Provincia di Pescara, Teramo Regione Abruzzo: Provincia di Matera Regione Calabria: Provincia di Vibo Valentia Regione Campania: Provincia di Avellino, Benevento, Napoli Regione Emilia-Romagna Regione Friuli Venezia Giulia Regione Lazio Regione Liguria Regione Lombardia Regione Marche Regione Molise: Provincia di Campobasso Regione Piemonte Regione Puglia: Provincia di Bari, Barletta-Andria-Trani, Brindisi, Lecce Regione Sicilia: Provincia de Agrigento Regione Sardegna Regione Toscana Regione Trentino — Alto Adige Regione Umbria Regione Valle d’Aosta Regione Veneto |
+| [▼M15](http://publications.europa.eu/resource/celex/32026R0293) |  |
+| Itália | Regione Abruzzo: Provincia di Pescara, Teramo, Chieti Regione Basilicata: Provincia di Matera Regione Calabria: Provincia di Vibo Valentia Regione Campania: Provincia di Avellino, Benevento, Napoli Regione Emilia-Romagna Regione Friuli Venezia Giulia Regione Lazio Regione Liguria Regione Lombardia Regione Marche Regione Molise Regione Piemonte Regione Puglia: Provincia di Bari, Barletta-Andria-Trani, Brindisi, Lecce Regione Sicilia: Provincia de Agrigento, Trapani, Caltanissetta Regione Sardegna Regione Toscana Regione Trentino – Alto Adige Regione Umbria Regione Valle d’Aosta Regione Veneto |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Chipre | Todo o território |
 | Letónia | Todo o território |
 | Lituânia | Todo o território |
 | Luxemburgo | Todo o território |
+| [▼M15](http://publications.europa.eu/resource/celex/32026R0293) |  |
+| Hungria | Todo o território |
+| [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Malta | Todo o território |
 | Países Baixos | Todo o território |
 | Áustria | Todo o território |

@@ -5,7 +5,7 @@
 | Áustria | Todo o território |
 | Dinamarca | Todo o território |
 | Finlândia | Todo o território |
-| [▼M11](http://publications.europa.eu/resource/celex/32024R2032) |  |
-| Alemanha | Bundesland Baden-Württemberg Bundesland Bayern Bundesland Brandenburg Bundesland Bremen Bundesland Hamburg Bundesland Hessen Bundesland Mecklenburg-Vorpommern Bundesland Niedersachsen, exceto Landkreis Cuxhaven Bundesland Nordrhein-Westfalen, exceto Kreis Borken, Gütersloh, Höxter, Paderborn Bundesland Schleswig-Holstein Bundesland Rheinland-Pfalz Bundesland Saarland Bundesland Sachsen Bundesland Sachsen-Anhalt Bundesland Thüringen |
+| [▼M15](http://publications.europa.eu/resource/celex/32026R0293) |  |
+| Alemanha | Bundesland Baden-Württemberg Bundesland Bayern Bundesland Brandenburg Bundesland Bremen Bundesland Hamburg Bundesland Hessen Bundesland Mecklenburg-Vorpommern Bundesland Niedersachsen, exceto Landkreis Cuxhaven Bundesland Nordrhein-Westfalen, exceto Kreis Höxter Bundesland Schleswig-Holstein Bundesland Rheinland-Pfalz Bundesland Saarland Bundesland Sachsen Bundesland Sachsen-Anhalt Bundesland Thüringen |
 | [▼M4](http://publications.europa.eu/resource/celex/32022R1218) |  |
 | Suécia | Todo o território |

@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-10-21 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2692 |
 | 2025-02-23 | REGULAMENTO DE EXECUÇÃO (UE) 2025/330 |
 | 2025-07-18 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1401 |
+| 2026-02-13 | REGULAMENTO DE EXECUÇÃO (UE) 2026/293 |
