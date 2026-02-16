@@ -20,7 +20,9 @@ b) As competências relativas às comissões especializadas da Comissão Intermi
 
 3 - A delegação de competências referida nos n.os 1 e 2 do presente despacho abrange, ainda, com faculdade de subdelegação:
 
-a) As competências relativas à contratação da aquisição de serviços ao setor privado que tenham por objeto estudos, pareceres, projetos e serviços de consultoria ou outros trabalhos especializados, incluindo a renovação de eventuais contratos em vigor, nos termos previstos na lei que aprova o Orçamento do Estado e no decreto-lei de execução do Orçamento do Estado, mediante parecer prévio da entidade coordenadora do programa orçamental;
+a) As competências relativas à contratação da aquisição de serviços ao setor privado que tenham por objeto estudos, pareceres, projetos e serviços de consultoria ou outros trabalhos especializados, incluindo a renovação de eventuais contratos em vigor, nos termos previstos na lei que aprova o Orçamento do Estado e no decreto-lei de execução do Orçamento do Estado;
+
+> Alterado pelo/a [Despacho n.º 1927/2026](https://diariodarepublica.pt/dr/detalhe/despacho/1927-2026-1049507226), publicado em 2026-02-16.
 
 b) A competência para decidir reclamações e recursos apresentados por trabalhadores com vínculo de emprego público, nomeadamente em procedimentos concursais e de avaliação de desempenho;
 
