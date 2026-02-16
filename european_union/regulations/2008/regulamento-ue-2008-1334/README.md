@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-12-03 | REGULAMENTO (UE) 2024/2856 |
 | 2025-02-19 | REGULAMENTO (UE) 2025/140 e mais 1 ato |
 | 2025-06-25 | REGULAMENTO (UE) 2025/1112 DA COMISSÃO de 4 de junho de 2025 |
+| 2026-02-16 | REGULAMENTO (UE) 2026/172 e mais 1 ato |
