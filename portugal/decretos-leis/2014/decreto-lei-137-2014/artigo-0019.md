@@ -12,7 +12,7 @@
 
 6 - O disposto no número anterior não prejudica a abertura de candidaturas quando se verifiquem situações de catástrofe, calamidade, ocorrências climatéricas ou ambientais extremas e adversas, ou ainda factos de natureza excecional e imprevisível, não imputáveis às entidades com responsabilidade na gestão dos fundos, atendíveis face às exigências de boa gestão do programa em causa.
 
-7 - Sem prejuízo do disposto no n.º 4 do artigo 30.º, no n.º 3 do artigo 32.º e no n.º 12 do presente artigo, dos atos praticados pela autoridade de gestão cabe recurso administrativo facultativo para o membro do Governo coordenador da CIC Portugal 2020, que, para efeitos de decisão, pode solicitar parecer ao membro do Governo responsável pela respetiva área governativa setorial.
+7 - Dos atos praticados pela autoridade de gestão não cabe recurso administrativo.
 
 8 - As autoridades de gestão têm a natureza de estrutura de missão e são criadas por resolução do Conselho de Ministros, nos termos do disposto no artigo 28.º da Lei n.º 4/2004, de 15 de janeiro.
 
@@ -34,7 +34,9 @@ b) Declarar que se considera haver concordância com a pretensão formulada pelo
 
 c) Interpelar, na ausência de emissão de parecer obrigatório vinculativo dentro do prazo previsto na lei, o órgão competente para emitir aquele parecer, nos 10 dias úteis seguinte ao termo deste prazo, fixando novo prazo, que não pode exceder 20 dias úteis.
 
-12 - No caso dos PO e dos PDR das regiões autónomas, a competência para decidir o recurso administrativo previsto no n.º 7 é do membro do governo regional responsável pela respetiva área setorial.
+12 - [Revogado.]
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30
 
