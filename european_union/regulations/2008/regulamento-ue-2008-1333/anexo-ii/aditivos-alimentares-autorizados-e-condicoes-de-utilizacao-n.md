@@ -455,7 +455,7 @@
 | E 527 | Hidróxido de amónio | *quantum satis* |  |  |  |
 | E 528 | Hidróxido de magnésio | *quantum satis* |  |  |  |
 | [▼M122](http://publications.europa.eu/resource/celex/32025R2058) |  |  |  |  |  |
-| **01.10** | **Bebidas lácteas e produtos semelhantes destinados a crianças pequenas** [(^3^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0043) |  |  |  |  |
+| **01.10** | **Bebidas lácteas e produtos semelhantes destinados a crianças pequenas** [(^3^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0043) |  |  |  |  |
 |  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
 |  | *Nota*: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
 |  | E 270 | Ácido láctico | *quantum satis* |  | Unicamente a forma L(+) |
@@ -569,7 +569,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0041), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0041), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -3399,7 +3399,7 @@
 | **13.1** | **Alimentos para lactentes e crianças pequenas** |  |  |  |  |
 | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |  |
 |  | Os teores máximos de utilização que são indicados dizem respeito a géneros alimentícios prontos a consumir preparados de acordo com as instruções do fabricante |  |  |  |  |
-|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013, nos anexos do Regulamento Delegado (UE) 2016/127 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0044), nos anexos do Regulamento Delegado (UE) 2016/128 da Comissão [(^5^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0045) e nos anexos da Diretiva 2006/125/CE da Comissão [(^6^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0046) |  |  |  |  |
+|  | Os aditivos E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E 472c e E 1450 devem ser usados em conformidade com os limites estabelecidos no anexo do Regulamento (UE) n.º 609/2013, nos anexos do Regulamento Delegado (UE) 2016/127 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0044), nos anexos do Regulamento Delegado (UE) 2016/128 da Comissão [(^5^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0045) e nos anexos da Diretiva 2006/125/CE da Comissão [(^6^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0046) |  |  |  |  |
 | **13.1.1** | **Fórmulas para lactentes, tal como definidas no Regulamento (UE) n.º 609/2013** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 |  | Nota: No fabrico de leites acidificados podem ser utilizadas culturas não patogénicas produtoras de ácido L(+)-láctico |  |  |  |  |
@@ -3642,6 +3642,9 @@
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 1 000 |  |  |  |
 | E 481-482 | Estearoíl-2-lactilatos | 2 000 | (1) |  |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) |  |  |
+| [▼M125](http://publications.europa.eu/resource/celex/32026R0189) |  |  |  |  |  |
+| E 904 | Goma-laca | 46 000 |  | Unicamente em comprimidos e drageias |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 450 |  |  |  |
 | E 951 | Aspartame | 1 000 |  |  |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 400 | (51) |  |  |
@@ -3984,7 +3987,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M112](http://publications.europa.eu/resource/celex/32024R0374) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no anexo VII, parte II, do Regulamento (UE) n.º 1308/2013** |  |  |  |  |
-| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/490894a0-11c3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0042) e das respetivas medidas de execução |  |  |  |  |  |
+| A utilização de aditivos é autorizada nos termos do Regulamento (UE) n.º 1308/2013, das decisões do Conselho relativas à celebração de acordos entre a União Europeia e determinados países terceiros sobre o comércio de vinho e do Regulamento Delegado (UE) 2019/934 da Comissão [(^2^)](http://publications.europa.eu/resource/cellar/773646fa-2d52-11f1-906d-01aa75ed71a1.0020.02/DOC_1#E0042) e das respetivas medidas de execução |  |  |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
