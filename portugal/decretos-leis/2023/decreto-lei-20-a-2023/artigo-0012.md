@@ -70,8 +70,10 @@ p) Os pontos de contacto, para além da Linha dos Fundos, onde podem ser obtidas
 
 a) Prorrogação do período de submissão de candidaturas, efetuada até cinco dias úteis antes da data prevista para o seu encerramento, e pelo prazo máximo igual ao inicialmente fixado; ou
 
-b) Em situações excecionais ou imprevisíveis, devidamente justificadas, sendo as alterações ao aviso objeto de prévia autorização pelos membros do Governo responsáveis pela coordenação política específica sempre que as alterações respeitem a aspetos dos avisos que tenham sido aprovados pela CIC Portugal 2030.
+b) Em situações excecionais ou imprevisíveis, devidamente justificadas, sendo que as alterações que respeitem a algum objetivo estratégico ou específico em causa, ou ao tipo de beneficiários elegíveis, carecem de prévia autorização pelos membros do Governo responsáveis pela coordenação política específica.
 
 9 - Os avisos alterados nos termos do número anterior são objeto de republicação pela mesma forma e meios dos avisos que alteram e incluem a fundamentação da respetiva alteração.
 
 10 - Sempre que as alterações referidas na alínea b) do n.º 8 tenham implicações nas condições de admissibilidade e seleção das candidaturas, o aviso para apresentação de candidaturas deve ser prorrogado, pelo prazo mínimo de 10 dias, para que os beneficiários possam ajustar ou rever os respetivos processos de candidatura, incluindo as candidaturas já submetidas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18

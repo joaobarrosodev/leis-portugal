@@ -12,7 +12,7 @@ c) Na assinatura de documentação com certificados eletrónicos qualificados, i
 
 d) Na disponibilização, no Balcão dos Fundos, de uma área reservada do beneficiário, onde constem as informações relativas aos respetivos processos.
 
-3 - As informações necessárias e os dados pessoais que se revelem imprescindíveis à instrução dos processos de candidatura e das operações, bem como ao apuramento dos indicadores de realização e de resultado e à realização de exercícios de avaliação, que existam nas bases de dados da Administração Pública, são obtidos de forma oficiosa, com consentimento do respetivo titular no caso do candidato ou beneficiário, nos termos da lei, com recurso, sempre que possível, a interoperabilidade concretizada através da Plataforma de Interoperabilidade da Administração Pública (iAP), ou recorrendo, quando este exista, ao mecanismo previsto no n.º 2 do artigo 4.º-A da Lei n.º 37/2014, de 26 de junho, na sua redação atual, com conhecimento do beneficiário, designadamente os referentes:
+3 - As informações necessárias e os dados pessoais que se revelem imprescindíveis à instrução dos processos de candidatura e das operações, bem como ao apuramento dos indicadores de realização e de resultado e à realização de exercícios de avaliação, que existam nas bases de dados da Administração Pública, são obrigatoriamente obtidos de forma oficiosa nos termos da lei, com recurso, sempre que possível, à interoperabilidade concretizada através da Plataforma de Interoperabilidade da Administração Pública (iAP), ou recorrendo, quando este exista, ao mecanismo previsto no n.º 2 do artigo 4.º-A da Lei n.º 37/2014, de 26 de junho, na sua redação atual, com conhecimento do beneficiário, designadamente os referentes:
 
 a) À identificação e caraterização dos candidatos, dos beneficiários, respetivos beneficiários efetivos e representantes legais e, sempre que necessário, dos destinatários dos apoios e seus representantes legais;
 
@@ -21,3 +21,5 @@ b) À situação regularizada perante a administração fiscal e a segurança so
 4 - As candidaturas e as operações apoiadas pelos fundos europeus são identificadas por um código universal, atribuído no momento da candidatura, que inclui a identificação do programa, o fundo europeu, assim como o número sequencial da operação no âmbito do período de programação.
 
 5 - Sempre que se verifique a alteração de algum dos elementos referidos no número anterior deve ser garantida a sua rastreabilidade.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18

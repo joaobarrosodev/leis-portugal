@@ -4,6 +4,8 @@
 
 2 - Às notificações enviadas para o SPNE é aplicável, designadamente no que se refere à presunção da regular notificação, o disposto nos n.os 3 a 5 do artigo 8.º do Decreto-Lei n.º 93/2017, de 1 de agosto.
 
-3 - Em casos excecionais, nomeadamente nos casos de indisponibilidade do SPNE, as notificações previstas no n.º 1 são realizadas, nos termos do Código do Procedimento Administrativo, por carta registada para o domicílio ou sede social do notificando, presumindo-se a notificação efetuada no terceiro dia útil posterior ao registo ou no primeiro dia útil seguinte a esse, quando esse dia não seja útil.
+3 - Em casos excecionais, nomeadamente nos casos de indisponibilidade do SPNE, as notificações previstas no n.º 1 são realizadas por carta registada para o domicílio ou sede social do notificando ou por meios eletrónicos, sendo-lhes aplicável, designadamente no que se refere à presunção da regular notificação, o disposto nos n.os 1, 5 e 6 do artigo 113.º do Código do Procedimento Administrativo (CPA).
 
 4 - Para efeitos de notificações e de comunicações pelos meios previstos no número anterior, as entidades candidatas, os beneficiários e as autoridades de gestão disponibilizam as informações de contacto, respetivamente, dos seus representantes e dos gestores de procedimento, designadamente o endereço eletrónico e o endereço postal.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18

@@ -27,3 +27,7 @@ j) Superveniência de factos passíveis de poderem potenciar o risco de incumpri
 3 - Nas situações mencionadas nas alíneas h) a j) do n.º 1, mantêm-se a suspensão de pagamentos até à apresentação de garantia idónea, nos termos previstos no artigo 16.º, a efetuar no prazo máximo de 90 dias, findo o qual e na ausência de apresentação da referida garantia, é revogado o financiamento.
 
 4 - Os créditos dos beneficiários relativos a operações com pagamentos suspensos, nas situações previstas nas alíneas a) e f) revertem a favor da Agência, I. P., ou do IFAP, I. P., quando estejam em causa apoios do FEAMPA se, no prazo de um ano contado a partir da notificação da entidade, se mantiverem os factos que determinaram a respetiva suspensão, podendo os mesmos ser utilizados na implementação dos fundos europeus.
+
+5 - Nas situações em que a suspensão de pagamentos resulte da superveniência de situação não regularizada no âmbito dos financiamentos dos fundos europeus independentemente do período de programação, e sem prejuízo do disposto no n.º 19 do artigo 34.º, a referida suspensão corresponderá ao montante que se encontre por regularizar em cada momento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18

@@ -4,13 +4,13 @@
 
 2 - A recuperação dos apoios indevidamente recebidos ou não justificados é promovida pelas autoridades de gestão, através de compensação com créditos já apurados no âmbito do respetivo programa.
 
-3 - Na impossibilidade da compensação de créditos a que se refere o número anterior, as autoridades de gestão devem comunicar à Agência, I. P., e ao IFAP, I. P., quando estejam em causa apoios do FEAMPA, os montantes a restituir, devendo esta promover a recuperação dos mesmos, através da compensação, sempre que possível, com créditos devidos ao beneficiário no mesmo programa ou, não sendo concretizável esta compensação, no âmbito de outro programa, com base em montantes devidos ao beneficiário objeto de pedidos de pagamento que tenham já sido submetidos, independentemente da natureza do fundo e, se for o caso, do período de programação.
+3 - Na impossibilidade da compensação de créditos a que se refere o número anterior, as autoridades de gestão devem comunicar à Agência, I. P., e ao IFAP, I. P., quando estejam em causa apoios do FEAMPA, os montantes a restituir, devendo esta promover a recuperação dos mesmos, através da compensação, sempre que possível, com créditos devidos ao beneficiário no mesmo programa ou, não sendo concretizável esta compensação, no âmbito de outro programa, com base em montantes devidos ao beneficiário objeto de pedidos de pagamento que tenham já sido submetidos, independentemente da natureza do fundo ou da fonte de financiamento cujo pagamento seja da sua responsabilidade e, se for o caso, do período de programação.
 
 4 - Os beneficiários devem restituir os montantes em causa no prazo de 30 dias a contar da respetiva notificação efetuada pela Agência, I. P., ou pelo IFAP, I. P., quando estejam em causa apoios do FEAMPA, em execução da decisão da autoridade de gestão, após o que os mesmos são acrescidos de juros de mora à taxa em vigor para as dívidas fiscais ao Estado e aplicados da mesma forma.
 
 5 - Em situações devidamente fundamentadas, a Agência, I. P., ou o IFAP, I. P., quando estejam em causa apoios do FEAMPA, podem autorizar a prorrogação do prazo referido no número anterior, por um período igual ou inferior a 45 dias, caso em que os juros de mora são devidos a partir do termo do prazo concedido ao beneficiário para proceder à restituição.
 
-6 - No decurso do prazo referido no n.º 4, pode ser requerida e autorizada pela Agência, I. P., ou pelo IFAP, I. P., quando estejam em causa apoios do FEAMPA, a restituição dos montantes em dívida, de modo faseado, até ao limite de 36 prestações mensais sucessivas, desde que o valor de cada prestação seja igual ou superior a (euro) 200, mediante prestação de garantia idónea, sendo devidos juros à taxa legal em vigor à data do deferimento do pedido, a qual se mantém até integral pagamento da dívida.
+6 - No decurso do prazo referido no n.º 4, pode ser requerida e autorizada pela Agência, I. P., ou pelo IFAP, I. P., quando estejam em causa apoios do FEAMPA, a restituição dos montantes em dívida, de modo faseado, até ao limite de 36 prestações mensais iguais e sucessivas, desde que o valor de cada prestação seja igual ou superior a € 200,00, sendo devidos juros à taxa legal em vigor à data do deferimento do pedido, mediante prestação de garantia idónea, sob a forma de garantia bancária, caução e seguro-caução, a qual se mantém até integral pagamento da dívida.
 
 7 - A apresentação de garantia idónea, nos termos do número anterior, pode ser dispensada nos casos em que o valor para cada prestação mensal devida, para o período autorizado, seja igual ou inferior à Retribuição Mínima Mensal Garantida que esteja em vigor à data da aprovação do plano de prestações.
 
@@ -41,3 +41,9 @@ c) Hipoteca legal, graduando-se logo após os créditos referidos na alínea a) 
 17 - Os casos de interrupção e de suspensão da prescrição das dívidas referidas no número anterior, são regidos pelas regras gerais do direito.
 
 18 - Nas operações em cooperação, o coordenador da parceria e cada um dos beneficiários nas restantes modalidades, ficam responsáveis pela restituição dos montantes dos apoios que tenha recebido indevidamente.
+
+19 - Nos casos previstos no n.º 7 em que seja dispensada a prestação de garantia, ou sempre que se verifique a restituição dos montantes em dívida correspondentes a períodos de programação anteriores com ausência de garantia idónea, há lugar à reformulação do plano prestacional aprovado, quando na sua pendência sejam realizados pagamentos ao beneficiário que permitam a compensação, total ou parcial, do valor em dívida.
+
+20 - Os valores resultantes da recuperação de apoios, bem como os valores cobrados a título de juros no âmbito da recuperação dos apoios, independentemente do período de programação a que se refiram, podem ser utilizados, designadamente para efeitos do encerramento de operações financiadas por fundos europeus.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18
