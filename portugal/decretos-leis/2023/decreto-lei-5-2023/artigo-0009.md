@@ -24,7 +24,7 @@ i) Aprovar, sob proposta do órgão de coordenação técnica e ouvida a rede de
 
 j) Homologar, após parecer do órgão de coordenação técnica, as propostas de reprogramação aprovadas pelo comité de acompanhamento, sob proposta das autoridades de gestão;
 
-k) Aprovar o plano anual de avisos para apresentação de candidaturas (plano anual de avisos), sob proposta das autoridades de gestão, ouvidas, exceto no que se refere ao Programa Mar, quando aplicável, as redes de articulação funcional previstas nas alíneas e) a g) do n.º 2 do artigo 30.º e após parecer e consolidação pelo órgão de coordenação técnica;
+k) Aprovar o plano anual de avisos para apresentação de candidaturas (plano anual de avisos), sob proposta das autoridades de gestão, exceto no que se refere ao Programa Mar, quando aplicável, após parecer e consolidação pelo órgão de coordenação técnica;
 
 l) Tomar conhecimento do acompanhamento técnico das condições habilitadoras, zelando pelo respetivo cumprimento ao longo do período de programação;
 
@@ -42,7 +42,7 @@ b) Homologar a lista de organismos intermédios e os termos em que devem ser exe
 
 c) Aprovar, designadamente sob proposta das autoridades de gestão e após parecer do órgão de coordenação técnica, mecanismos que permitam ultrapassar, em termos de aprovações de apoios, a dotação orçamental afeta aos programas, com o objetivo de compensar quebras dos valores aprovados;
 
-d) Homologar as metodologias de opções de custos simplificados, definidas ao abrigo das alíneas a), c) e d) do n.º 3 do artigo 53.º do Regulamento (UE) 2021/1060, do Parlamento Europeu e do Conselho, de 24 de junho de 2021, propostas pelas autoridades de gestão, após parecer do órgão de coordenação técnica e avaliação ex ante da autoridade de auditoria;
+d) [Revogada.]
 
 e) Aprovar sistemas de financiamento específicos, designadamente associados a opções de custos simplificados ou a percentagens de adiantamento, nos termos previstos na regulamentação geral de aplicação dos programas, propostos pelas autoridades de gestão, após parecer do órgão de coordenação técnica;
 
@@ -57,3 +57,5 @@ f) Conhecer o conteúdo dos avisos para apresentação de candidaturas que não 
 7 - Sem prejuízo do disposto no número anterior, a regulamentação específica prevista na alínea c) do n.º 2 é aprovada, após deliberação da CIC Portugal 2030, através de portaria do membro do Governo responsável pela gestão global dos fundos europeus.
 
 8 - Compete ao coordenador da CIC Portugal 2030 homologar as decisões de aprovação da autoridade de gestão do programa de assistência técnica relativas às operações de que seja beneficiária a Agência, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18

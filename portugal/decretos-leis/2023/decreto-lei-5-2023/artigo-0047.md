@@ -6,6 +6,8 @@
 
 3 - A coordenação política específica do Programa FAMI é assegurada pelo membro do Governo responsável pela área das migrações.
 
-4 - Compete à subcomissão específica do Programa FAMI assegurar as competências previstas nos n.os 2 e 3 do artigo 9.º, com exceção das previstas nas alíneas a), b), h), i) e m) do n.º 2 do artigo 9.º que competem à CIC Portugal 2030 plenária.
+4 - Compete à subcomissão específica do Programa FAMI assegurar as competências previstas no n.º 2 e nas alíneas a), b), c), e) e f) do n.º 3 do artigo 9.º, com exceção das previstas nas alíneas a), b), h), i) e m) do n.º 2 do artigo 9.º que competem à CIC Portugal 2030 plenária.
 
 5 - O disposto no n.º 4 do artigo 9.º é aplicável à subcomissão específica do Programa FAMI, cabendo ao membro do Governo coordenador da subcomissão específica do Programa FAMI o exercício das competências aí atribuídas aos membros do Governo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2026-1049254412), em vigor a partir de 2026-02-18
