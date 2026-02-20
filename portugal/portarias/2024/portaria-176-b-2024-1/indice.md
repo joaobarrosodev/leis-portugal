@@ -48,6 +48,10 @@
 
 [Artigo 19.º — Redução, revogação e resolução](anexo/artigo-0019.md)
 
+[Artigo 20.º — Reporte para efeitos de emissão de obrigações verdes](anexo/artigo-0020.md)
+
+[Artigo 21.º — Acordo de Implementação](anexo/artigo-0021.md)
+
 [Anexo I — Situação económico-financeira equilibrada](anexo-i/anexo.md)
 
 [Anexo II — Critérios de seleção e classificação das candidaturas](anexo-ii/anexo.md)

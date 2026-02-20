@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Despesas elegíveis
 
-1 - As despesas elegíveis são as que vierem a ser aprovadas no aviso de abertura de concurso a lançar pelo FA, e compreendem os custos de investimento totais que comprovadamente visarem e forem estritamente indispensáveis ao sistema de armazenamento de eletricidade produzida a partir de fontes de energia renováveis, incluindo:
+1 - As despesas elegíveis são as que vierem a ser aprovadas no aviso de abertura de concurso a lançar pela ApC, I. P., e compreendem os custos de investimento totais que comprovadamente visarem e forem estritamente indispensáveis ao sistema de armazenamento de eletricidade produzida a partir de fontes de energia renováveis, incluindo:
 
 a) Sistemas de armazenamento de eletricidade;
 
@@ -15,3 +15,5 @@ c) Ações relacionadas com a assistência técnica específica para o projeto, 
 4 - As despesas elegíveis apresentadas nos pedidos de pagamento pelo beneficiário assentam numa base de custos reais e têm de ser justificadas através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente.
 
 5 - Apenas é elegível a despesa declarada pelo beneficiário que seja considerada adequada, tendo em conta a sua necessidade e razoabilidade, incluindo face às condições de mercado, e que resulte de aquisições de bens e serviços a terceiros não relacionados com o adquirente.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 83-A/2026/1 - Diário da República n.º 35/2026, Suplemento, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2026-1054966771), em vigor a partir de 2026-02-20
