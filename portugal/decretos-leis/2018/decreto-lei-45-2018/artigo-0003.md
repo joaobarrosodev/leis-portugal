@@ -19,3 +19,5 @@ iii) Financiamento de empresas e investidores em fase de seed, start-up e early 
 iv) Constituição ou reforço de linhas de crédito especiais, incluindo aquelas criadas em parceria com o sistema financeiro.
 
 2 - Para efeitos do disposto na alínea b) do número anterior, o Fundo fica autorizado a tomar partes de capital ou a participar, sob qualquer outra forma, em entidades públicas ou privadas, bem como a converter apoios reembolsáveis em apoios não reembolsáveis em função do cumprimento de metas contratualmente definidas, na componente financiada por reembolsos de beneficiários de fundos europeus.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 57/2026 - Diário da República n.º 35/2026, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2026-1053378382), em vigor a partir de 2026-02-20

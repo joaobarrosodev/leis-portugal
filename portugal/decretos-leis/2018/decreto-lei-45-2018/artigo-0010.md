@@ -21,3 +21,5 @@ d) Emitir parecer sobre quaisquer outras matérias relativas à atividade do Fun
 3 - O Conselho Consultivo reúne ordinariamente duas vezes por ano e sempre que para tanto for convocado pelo respetivo presidente, por iniciativa própria ou a pedido de qualquer dos seus membros.
 
 4 - Os membros do Conselho Consultivo não auferem quaisquer remunerações pelo exercício das suas funções.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 57/2026 - Diário da República n.º 35/2026, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2026-1053378382), em vigor a partir de 2026-02-20
