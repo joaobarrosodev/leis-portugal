@@ -22,7 +22,7 @@ Despesas elegíveis:
 
 9 - Consultadoria técnica, estudos e trabalhos indispensáveis à boa execução do PEPAC Portugal, bem como à preparação das atividades do próximo período de programação, incluindo avaliação ex ante;
 
-10 - Formação e capacitação dos recursos;
+10 - Formação e capacitação dos recursos humanos afetos à operação indispensáveis e diretamente relacionados com as atividades até um limite do investimento elegível a determinar no aviso de abertura.
 
 11 - Organização de reuniões, nomeadamente das comissões de acompanhamento e unidades de gestão;
 
@@ -34,7 +34,11 @@ Despesas elegíveis:
 
 15 - Outras despesas que se revelem necessárias à preparação das atividades do próximo período de programação, incluindo a avaliação ex ante;
 
-16 - Despesas com atividades relativas ao encerramento do PDR 2020.
+16 - Despesas com atividades relativas ao encerramento do PDR 2020, do PRORURAL+ e do Proderam2020.
+
+17 - Despesas com deslocações em território nacional e estrangeiro, alojamento e ajudas de custo, nos termos e até aos limites legais fixados para os trabalhadores em funções públicas, no caso de tipologias de intervenção no âmbito do PARNPAC e do PAAKIS em coerência com as temáticas definidas pela RNPAC.
+
+18 - Outras despesas relacionadas com a organização de reuniões, workshops, focus grupo, visitas técnicas, sessões de trabalho prático e demonstrações, seminários, colóquios, conferências e outros eventos, no caso de tipologias de intervenção no âmbito do PARNPAC e do PAAKIS em coerência com as temáticas definidas pela RNPAC.
 
 Despesas não elegíveis:
 
@@ -62,4 +66,14 @@ Despesas não elegíveis:
 
 12 - Todas as rubricas que não apresentem suficiente justificação ou relevante importância para o desenvolvimento da atividade ou ação;
 
-13 - As despesas pagas em numerário e contribuições em espécie.
+13 - Substituição de equipamentos;
+
+14 - Despesas resultantes de transações entre as entidades parceiras;
+
+15 - No caso de operações que visem a informação e divulgação, despesas com os destinatários ou público-alvo, designadamente deslocações, alojamento e alimentação, incluindo ajudas de custo;
+
+16 - As despesas pagas em numerário e contribuições em espécie.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 83/2026/1 - Diário da República n.º 35/2026, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/83-2026-1053378384), em vigor a partir de 2026-02-20, produz efeitos a partir de 2025-04-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 23/2025/1 - Diário da República n.º 80/2025, Série I de 2025-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2025-915862335), produz efeitos a partir de 2025-04-01

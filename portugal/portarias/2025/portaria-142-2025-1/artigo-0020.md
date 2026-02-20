@@ -10,4 +10,6 @@
 
 5 - A soma das reduções referidas nos números anteriores não pode ser superior à recuperação total do apoio.
 
-6 - O incumprimento de qualquer obrigação por parte dos beneficiários previstos no n.º 2 do artigo 4.º da presente portaria determina o não pagamento do apoio correspondente à respetiva intervenção, sem prejuízo da aplicação do disposto no Regulamento (UE) 2021/2116, do Parlamento Europeu e do Conselho.
+6 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 83/2026/1 - Diário da República n.º 35/2026, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/83-2026-1053378384), em vigor a partir de 2026-02-20, produz efeitos a partir de 2025-04-01

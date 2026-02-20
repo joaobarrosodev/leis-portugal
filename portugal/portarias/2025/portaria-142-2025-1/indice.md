@@ -48,9 +48,13 @@
 
 [Artigo 21.º — Recuperação de pagamentos](artigo-0021.md)
 
+[Artigo 21.º-A — Contributo para o desempenho do PEPAC Portugal](artigo-0021-a.md)
+
 ### Capítulo III — DISPOSIÇÕES FINAIS
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Despesas elegíveis e não elegíveis](anexo-i/anexo.md)
 
