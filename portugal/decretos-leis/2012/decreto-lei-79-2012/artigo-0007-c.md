@@ -1,4 +1,4 @@
-###### Artigo 7.º-C — Conselho consultivo
+###### Artigo 7.º-C — Conselho consultivo da Portugal Film Commission
 
 1 - O conselho consultivo é um órgão de consulta, apoio e participação na definição das linhas gerais de atuação do ICA, I. P., no âmbito das atribuições do ICA, I. P., prosseguidas pela PFC.
 
@@ -8,16 +8,34 @@ a) Emitir parecer sobre o plano estratégico, sobre o plano de atividades anual 
 
 b) Emitir parecer sobre qualquer assunto relativo às atribuições do ICA, I. P., prosseguidas pela PFC, sempre que tal lhe for solicitado.
 
-3 - O conselho consultivo é composto pelo presidente do conselho diretivo do Turismo de Portugal, I. P., que preside, pelo Film Commissioner e por representantes das seguintes entidades:
+3 - O conselho consultivo é composto pelos seguintes membros:
 
-a) Agência para o Investimento e Comércio Externo de Portugal, E. P. E.;
+a) Um representante do membro do Governo responsável pela área da cultura, que preside;
 
-b) Associações representativas das empresas da área da produção cinematográfica e audiovisual;
+b) O Film Commissioner;
 
-c) Entidades de qualquer natureza jurídica, locais e regionais, com competências na área do turismo e da produção cinematográfica e audiovisual;
+c) Um representante do membro do Governo responsável pela área da economia e da coesão territorial;
 
-d) Individualidades e entidades de reconhecido mérito na área do turismo e da produção cinematográfica e audiovisual, a designar pelo membro do Governo responsável pela área da cultura.
+d) Um representante do membro do Governo responsável pela área da comunicação social e audiovisual;
+
+e) O presidente do Turismo de Portugal, I. P., ou um seu representante;
+
+f) Um representante da Agência para o Investimento e Comércio Externo de Portugal, E. P. E.;
+
+g) Um representante dos Produtores de Cinema e Audiovisual;
+
+h) Um representante dos Produtores Independentes de Televisão;
+
+i) Um representante das organizações sindicais de técnicos do setor;
+
+j) Um representante dos operadores de televisão e de serviços audiovisuais a pedido estabelecidos em Portugal;
+
+k) Um representante dos operadores de televisão e de serviços audiovisuais a pedido estabelecidos em outro Estado-Membro da UE sujeitos a contribuições financeiras nos termos do artigo 10.º da Lei n.º 55/2012, de 6 de setembro, na sua redação atual, ou a obrigações de investimento em obras cinematográficas e audiovisuais nos termos dos artigos 14.º-A a 16.º da mesma lei;
+
+l) Outras entidades ou pessoas com competências e relevância para as atribuições e objetivos da PFC, a designar pelo membro do Governo responsável pela área da cultura.
 
 4 - Os membros do conselho consultivo não são remunerados, nem auferem qualquer compensação pelo exercício das suas funções.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 57/2026 - Diário da República n.º 35/2026, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2026-1053378382), em vigor a partir de 2026-02-20
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 13/2023 - Diário da República n.º 40/2023, Série I de 2023-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2023-207760042), em vigor a partir de 2023-02-25, produz efeitos a partir de 2023-01-01

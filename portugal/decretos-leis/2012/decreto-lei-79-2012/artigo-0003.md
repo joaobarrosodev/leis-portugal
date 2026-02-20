@@ -18,20 +18,22 @@ f) Colaborar com as entidades competentes na elaboração de acordos internacion
 
 g) Contribuir para um melhor conhecimento dos setores do cinema e do audiovisual, recolhendo, tratando e divulgando informação estatística ou outra relevante, por si próprio ou em colaboração com outras entidades vocacionadas para o efeito;
 
-h) Acompanhar a gestão e colaborar com o Instituto do Turismo de Portugal, I. P. (Turismo de Portugal, I. P.), na prossecução dos objetivos do Fundo de Apoio ao Turismo e ao Cinema (FATC), criado pelo Decreto-Lei n.º 45/2018, de 19 de junho, na sua redação atual;
+h) [Revogada.]
 
-i) Promover sinergias entre as indústrias criativas e o turismo, proporcionando visibilidade ao destino Portugal e garantindo a melhoria da experiência turística, em articulação com o Turismo de Portugal, I. P.;
+i) Promover sinergias entre o cinema e o audiovisual enquanto indústrias criativas e o desenvolvimento económico, o desenvolvimento local e a valorização do território e do património cultural e natural;
 
-j) Afirmar Portugal como destino internacional de produção de filmagens;
+j) Promover a competitividade de Portugal como destino internacional de produção de filmagens, inclusivamente através da articulação com as film commissions regionais, a rede diplomática e as associações e empresas do setor;
 
-k) Promover Portugal enquanto destino preferencial de filmagem, em articulação com as film commissions regionais, a rede diplomática e as associações e empresas do setor;
+k) [Revogada.]
 
-l) Definir e implementar estratégias que potenciem o aproveitamento das vantagens resultantes da legislação de incentivos para a captação de filmagens e dos acordos de coprodução cinematográfica assinados;
+l) [Revogada.]
 
-m) Agilizar o acesso aos incentivos e coordenar a atuação das entidades públicas e privadas no processo de realização de filmagens em território nacional;
+m) Agilizar o acesso a apoios e incentivos e coordenar a atuação das entidades públicas e privadas no processo de realização de filmagens em território nacional;
 
-n) Propor aos membros do Governo responsáveis pelas áreas do turismo e da cultura, em articulação com o Turismo de Portugal, I. P., quaisquer iniciativas legislativas ou regulamentares, estudos, atuações administrativas, formas públicas e privadas de cooperação, bem como ações de financiamento e investimento que se revelem necessárias ou úteis à prossecução dos seus objetivos.
+n) [Revogada.]
 
 3 - As atribuições do ICA, I. P., em matéria de promoção da captação de filmagens e produções audiovisuais internacionais para Portugal, de simplificação e agilização dos procedimentos para esse efeito e de acompanhamento e colaboração na gestão dos respetivos instrumentos e incentivos financeiros são prosseguidas pela Portugal Film Commission (PFC).
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 57/2026 - Diário da República n.º 35/2026, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2026-1053378382), em vigor a partir de 2026-02-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2023 - Diário da República n.º 40/2023, Série I de 2023-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2023-207760042), em vigor a partir de 2023-02-25, produz efeitos a partir de 2023-01-01

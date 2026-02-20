@@ -20,7 +20,7 @@
 
 [Artigo 7.º-B — Rede de pontos focais](artigo-0007-b.md)
 
-[Artigo 7.º-C — Conselho consultivo](artigo-0007-c.md)
+[Artigo 7.º-C — Conselho consultivo da Portugal Film Commission](artigo-0007-c.md)
 
 [Artigo 8.º — Organização interna](artigo-0008.md)
 

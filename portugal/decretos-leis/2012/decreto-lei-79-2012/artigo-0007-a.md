@@ -1,6 +1,6 @@
 ###### Artigo 7.º-A — Portugal Film Commission
 
-1 - A PFC é o órgão responsável por prosseguir as atribuições do ICA, I. P., em matéria de promoção da captação de filmagens e produções audiovisuais internacionais para Portugal, de simplificação e agilização dos procedimentos para esse efeito e de acompanhamento e colaboração na gestão dos respetivos instrumentos e incentivos financeiros, em articulação com o Turismo de Portugal, I. P.
+1 - A PFC é o órgão responsável por prosseguir as atribuições do ICA, I. P., em matéria de promoção da captação de filmagens e produções audiovisuais internacionais para Portugal e de simplificação e agilização dos procedimentos para esse efeito.
 
 2 - A PFC é composta:
 
@@ -12,11 +12,11 @@ c) Pela rede de pontos focais, nos termos do disposto no artigo seguinte.
 
 3 - Sem prejuízo das competências conferidas por lei ou que nela sejam delegadas ou subdelegadas, compete à PFC:
 
-a) Criar condições para a afirmação e promoção de Portugal no mundo como destino de excelência para a produção e realização de filmagens internacionais, em articulação com o Turismo de Portugal, I. P.;
+a) Promover o território e os recursos criativos, técnicos jurídicos e financeiros de Portugal e a sua competitividade à escala mundial como destino de excelência para a produção e realização de filmagens internacionais, em harmonia com a estratégia e atuação dos departamentos competentes do ICA, I. P., e em articulação com o Turismo de Portugal, I. P., e demais entidades relevantes neste domínio;
 
-b) Garantir a projeção internacional de Portugal como destino privilegiado de filmagens, em articulação com o Turismo de Portugal, I. P.;
+b) [Revogada.]
 
-c) Fazer, em articulação com o Turismo de Portugal, I. P., a promoção nacional e internacional do FATC e/ou das linhas de apoio subsequentes que lhe venham a suceder, enquanto instrumento competitivo desenhado para captar a produção cinematográfica e audiovisual para Portugal;
+c) [Revogada.]
 
 d) Definir as melhores práticas e métodos para apoiar os produtores nacionais e internacionais no domínio das filmagens;
 
@@ -35,5 +35,7 @@ j) Submeter a parecer do conselho consultivo:
 i) Um plano estratégico da PFC para cada triénio;
 
 ii) Os planos e relatórios anuais de atividades na parte respeitante à PFC.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 57/2026 - Diário da República n.º 35/2026, Série I de 2026-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2026-1053378382), em vigor a partir de 2026-02-20
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 13/2023 - Diário da República n.º 40/2023, Série I de 2023-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2023-207760042), em vigor a partir de 2023-02-25, produz efeitos a partir de 2023-01-01
