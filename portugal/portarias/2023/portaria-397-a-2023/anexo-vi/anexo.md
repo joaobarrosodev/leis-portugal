@@ -87,6 +87,10 @@
 | Zimbabwe (ZW)... | 137,09 (euro) |
 | Vaticano (VA)... | 107,26 (euro) |
 
+> Nota: [Artigo 3.º, Portaria n.º 84/2026/1 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/84-2026-1055043920) Os valores correspondentes ao abono para falhas dos trabalhadores recrutados para exercer funções nos SPE do MNE, na Argentina, constantes do presente anexo, são atualizados nos termos do anexo iii da Portaria n.º 84/2026/1, de 20 de fevereiro, Diário da República n.º 36/2026, Série I
+
 > Nota: [Artigo 3.º, Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438) Os valores correspondentes ao abono para falhas e subsídio de refeição dos trabalhadores recrutados para exercer funções nos SPE do MNE, no Brasil, constantes respetivamente, dos anexos vi e vii à presente portaria, são fixados em euros, nos termos dos anexos iii e iv da Portaria n.º 221/2025/1, de 15 de maio, Diário da República n.º 93/2025, Série I
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 84/2026/1 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/84-2026-1055043920), em vigor a partir de 2026-02-21, produz efeitos a partir de 2025-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 221/2025/1 - Diário da República n.º 93/2025, Série I de 2025-05-15](https://diariodarepublica.pt/dr/detalhe/portaria/221-2025-918125438), em vigor a partir de 2025-05-16, produz efeitos a partir de 2025-01-01
