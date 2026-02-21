@@ -19,3 +19,5 @@ f) Equipamentos turísticos que contribuam para o enriquecimento da oferta turí
 3 - A cedência pode revestir natureza onerosa ou gratuita.
 
 4 - A cedência onerosa tem como referência a avaliação do imóvel, a promover pela Direcção Regional do Orçamento e Tesouro, ou o respectivo valor patrimonial, quando tal se revele adequado.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 5/2026/A - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2026-1055043923), em vigor a partir de 2026-02-21

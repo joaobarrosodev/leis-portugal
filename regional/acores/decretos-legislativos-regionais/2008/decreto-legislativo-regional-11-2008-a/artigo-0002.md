@@ -9,3 +9,5 @@
 4 - O disposto no número anterior não prejudica o exercício das competências de representação atribuídas nas orgânicas dos departamentos do Governo Regional aos titulares de cargos dirigentes e de cargos de direcção específica.
 
 5 - Os institutos públicos regionais são representados nos termos dos respectivos estatutos.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 5/2026/A - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2026-1055043923), em vigor a partir de 2026-02-21

@@ -7,3 +7,5 @@ a) Autorização do cedente para afectação do imóvel a fins diferentes dos qu
 b) Autorização do cedente para a realização de actos de transmissão entre vivos e de prestação de garantia real;
 
 c) Reversão do imóvel para o património do cedente, caso não sejam observados os fins que motivaram a cessão ou, culposamente, não sejam cumpridas as condições ou encargos a que a cedência ficou sujeita.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 5/2026/A - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2026-1055043923), em vigor a partir de 2026-02-21

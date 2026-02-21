@@ -23,3 +23,5 @@ Em matéria de permuta, prevê-se a possibilidade de a entidade pública alienan
 Para que não restem dúvidas, o presente diploma exclui do seu âmbito de aplicação a cedência de lotes e solos para construção de habitação social e o arrendamento do património habitacional social da Região, em virtude de estes se regerem por legislação própria.
 
 Assim, a Assembleia Legislativa da Região Autónoma dos Açores decreta, nos termos da alínea a) do n.º 1 do artigo 227.º da Constituição da República e da alínea c) do n.º 1 do artigo 31.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 5/2026/A - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2026-1055043923), em vigor a partir de 2026-02-21

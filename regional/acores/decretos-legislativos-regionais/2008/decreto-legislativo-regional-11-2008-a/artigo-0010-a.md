@@ -22,4 +22,6 @@ g) Valor dos contratos de locação financeira de imóveis celebrados pela Regi�
 
 4 - Os relatórios referidos nos números anteriores devem ser apresentados nos noventa dias seguintes ao fim de cada ano civil
 
+> Revogado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 5/2026/A - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2026-1055043923), em vigor a partir de 2026-02-21
+
 > Aditado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2017/A - Diário da República n.º 195/2017, Série I de 2017-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2017-108280432), em vigor a partir de 2017-10-11

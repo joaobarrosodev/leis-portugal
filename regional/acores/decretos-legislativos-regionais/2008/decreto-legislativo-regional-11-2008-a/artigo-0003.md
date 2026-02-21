@@ -9,3 +9,5 @@
 4 - Nos casos referidos nos n.os 2 e 3 a instrução e a organização do processo relativo à expropriação ou à aquisição compete ao departamento do Governo Regional ou ao instituto público regional que o promove.
 
 5 - Quando não sejam integrados no domínio público, os imóveis expropriados e adquiridos pelos departamentos do Governo Regional e pelos institutos públicos regionais devem ser participados à Direcção Regional do Orçamento e Tesouro.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 5/2026/A - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2026-1055043923), em vigor a partir de 2026-02-21

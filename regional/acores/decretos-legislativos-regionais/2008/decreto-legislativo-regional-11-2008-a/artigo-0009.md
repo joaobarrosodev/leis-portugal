@@ -9,3 +9,5 @@
 4 - Poderá haver lugar a indemnização quando as benfeitorias interessem ao cedente, devendo, nos restantes casos, ser levantadas pelo cessionário, desde que o possa fazer sem detrimento da coisa.
 
 5 - O direito de reversão caduca se não for exercido no prazo de dois anos a contar do conhecimento do facto que lhe deu origem.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto Legislativo Regional n.º 5/2026/A - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2026-1055043923), em vigor a partir de 2026-02-21
