@@ -12,20 +12,22 @@ b) Subdelegado regional - 83 %;
 
 c) Diretor de departamento - 83 %;
 
-d) Diretor de serviços dos serviços centrais - 61 %;
+d) Diretor de unidade - 61 %;
 
-e) Diretor de serviços dos serviços regionais - 61 %;
+e) Diretor de centro - 61 %;
 
-f) Diretor de centro de nível 1 - 64 %;
+f) Subdiretor de centro - 58 %;
 
-g) Diretor de centro de nível 2 - 61 %;
+g) Coordenador de núcleo - 47 %;
 
-h) Diretor de centro de nível 3 - 58 %;
+h) [Revogada.]
 
-i) Diretor-adjunto de centro - 49 %;
+i) [Revogada.]
 
-j) Coordenador de núcleo de nível 1 - 47 %;
+j) [Revogada.]
 
-k) Coordenador de núcleo de nível 2 - 37 %.
+k) [Revogada.]
 
 4 - As despesas de representação dos cargos de direção intermédia do IEFP, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo, nos termos do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2026-1051282280), em vigor a partir de 2026-02-21

@@ -4,6 +4,8 @@
 
 2 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho diretivo dirigir e orientar a ação dos órgãos e serviços do IEFP, I. P.
 
-3 - O conselho diretivo pode delegar, com faculdade de subdelegação, em um ou mais dos seus membros e nos dirigentes dos seus serviços, as competências que lhe estejam atribuídas, devendo fixar expressamente os respetivos limites.
+3 - O conselho diretivo pode delegar, com faculdade de subdelegação, em um ou mais dos seus membros e nos dirigentes dos seus serviços, as competências que lhe estejam atribuídas, devendo fixar expressamente os respetivos limites, à exceção, designadamente, da competência prevista na alínea m) do n.º 1 do artigo 7.º da Lei n.º 2/2004, de 15 de junho, na sua redação atual.
 
 4 - O conselho diretivo é designado nos termos do n.º 4 do artigo 19.º da Lei n.º 3/2004, de 15 de janeiro, ouvida a Comissão Permanente de Concertação Social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2026-1051282280), em vigor a partir de 2026-02-21

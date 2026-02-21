@@ -6,7 +6,9 @@
 
 [Artigo 2.º — Jurisdição territorial e sede](artigo-0002.md)
 
-[Artigo 3.º — Missão e atribuições](artigo-0003.md)
+[Artigo 3.º — Missão](artigo-0003.md)
+
+[Artigo 3.º-A — Atribuições](artigo-0003-a.md)
 
 [Artigo 4.º — Órgãos](artigo-0004.md)
 

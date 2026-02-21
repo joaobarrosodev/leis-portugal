@@ -2,6 +2,8 @@
 
 1 - O Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., é um instituto público de regime especial, nos termos da lei, integrado na administração indireta do Estado, dotado de autonomia administrativa, financeira e património próprio.
 
-2 - O IEFP, I. P., prossegue atribuições do Ministério da Economia e do Emprego, sob superintendência e tutela do respetivo ministro.
+2 - O IEFP, I. P., prossegue atribuições do Ministério do Trabalho, Solidariedade e Segurança Social, sob superintendência e tutela do respetivo membro do Governo.
 
-3 - A definição das orientações estratégicas e a fixação de objetivos para o IEFP, I. P., bem como o acompanhamento da sua execução são articulados entre os membros do Governo responsáveis pelas áreas do emprego e da segurança social.
+3 - A definição das orientações estratégicas e a fixação de objetivos para o IEFP, I. P., bem como o acompanhamento da sua execução são articulados entre os membros do Governo responsáveis pelas áreas do trabalho, solidariedade e segurança social e da economia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2026-1051282280), em vigor a partir de 2026-02-21
