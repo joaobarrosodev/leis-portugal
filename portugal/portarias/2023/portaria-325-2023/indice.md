@@ -152,7 +152,9 @@
 
 [Artigo 57.º — Modalidade de apresentação de candidaturas](anexo/artigo-0057.md)
 
-#### Secção V — Estruturas locais de apoio ao emprego
+#### Secção V — Reforço do Sistema de Ajustamento do Mercado de Trabalho
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 86/2026/1 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/86-2026-1055043922), em vigor a partir de 2026-02-21
 
 > Aditado pelo/a [Portaria n.º 152/2024/1 - Diário da República n.º 76/2024, Série I de 2024-04-17](https://diariodarepublica.pt/dr/detalhe/portaria/152-2024-860806291), em vigor a partir de 2024-04-18
 
@@ -842,7 +844,9 @@
 
 [Artigo 230.º-XX — Modalidades de apresentação de candidaturas](anexo/artigo-0230-xx.md)
 
-#### Secção XXXIII — Ações no âmbito do Plano de Ação para o Envelhecimento Ativo e Saudável
+#### Secção XXXIII — Ações no Âmbito do Envelhecimento Ativo, Saudável e da Longevidade
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 86/2026/1 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/86-2026-1055043922), em vigor a partir de 2026-02-21
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
 
@@ -888,7 +892,9 @@
 
 [Artigo 230.º-OOO — Receitas](anexo/artigo-0230-ooo.md)
 
-#### Secção XXXVI — Qualificação e especialização do sistema nacional de intervenção precoce na infância
+#### Secção XXXVI — Reforço e Qualificação do Sistema Nacional de Intervenção Precoce na Infância
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 86/2026/1 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/86-2026-1055043922), em vigor a partir de 2026-02-21
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 268/2025/1 - Diário da República n.º 134/2025, Série I de 2025-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617), em vigor a partir de 2025-07-16
 
@@ -929,6 +935,20 @@
 [Artigo 230.º-CCCC — Beneficiários](anexo/artigo-0230-cccc.md)
 
 [Artigo 230.º-DDDD — Modalidades de apresentação de candidaturas](anexo/artigo-0230-dddd.md)
+
+#### Secção XXXIX — Aprender Mais Agora
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 86/2026/1 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/86-2026-1055043922), em vigor a partir de 2026-02-21
+
+[Artigo 230.º-EEEE — Âmbito e objetivos](anexo/artigo-0230-eeee.md)
+
+[Artigo 230.º-FFFF — Ações](anexo/artigo-0230-ffff.md)
+
+[Artigo 230.º-GGGG — Destinatários](anexo/artigo-0230-gggg.md)
+
+[Artigo 230.º-HHHH — Beneficiários](anexo/artigo-0230-hhhh.md)
+
+[Artigo 230.º-IIII — Modalidade de apresentação de candidaturas](anexo/artigo-0230-iiii.md)
 
 ### Capítulo V — Privação material
 
