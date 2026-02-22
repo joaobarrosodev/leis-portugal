@@ -14,7 +14,7 @@ b) A Agência tenha concluído que o sistema desse Estado pratica o mesmo nível
 
 4. Em derrogação ao n.º 1, a entidade de produção pode solicitar à autoridade competente isenções dos requisitos ambientais referidos no artigo 9.º, n.º 2, primeiro parágrafo, do Regulamento (UE) 2018/1139.
 
-5. Em derrogação ao disposto no ponto 21.B.225, alínea d), pontos 1 e 2, do anexo I (parte 21), uma entidade de produção titular de um certificado de aprovação válido, emitido em conformidade com o anexo I (parte 21), poderá retificar, até 7 de março de 2025, quaisquer constatações de incumprimento relacionadas com os requisitos do anexo I introduzidos pelo Regulamento Delegado (UE) 2022/201 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/645b46d5-c495-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0004)).
+5. Em derrogação ao disposto no ponto 21.B.225, alínea d), pontos 1 e 2, do anexo I (parte 21), uma entidade de produção titular de um certificado de aprovação válido, emitido em conformidade com o anexo I (parte 21), poderá retificar, até 7 de março de 2025, quaisquer constatações de incumprimento relacionadas com os requisitos do anexo I introduzidos pelo Regulamento Delegado (UE) 2022/201 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/2918f62b-22b6-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
 Se, até 7 de março de 2025, a entidade não tiver encerrado essas constatações, o certificado de aprovação deverá ser revogado, limitado ou suspenso, total ou parcialmente.
 
