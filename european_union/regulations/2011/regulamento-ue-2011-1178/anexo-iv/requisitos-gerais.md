@@ -140,7 +140,7 @@ c) Quando exerce os privilégios de:
 
 1. Uma licença de piloto de aeronaves ligeiras (LAPL), de uma licença de piloto de balão (BPL) emitida em conformidade com o anexo III (Parte BFCL) do Regulamento (UE) 2018/395 da Comissão, ou de uma licença de piloto de planador (SPL) emitida em conformidade com o anexo III (Parte SFCL) do Regulamento de Execução (UE) 2018/1976 da Comissão, o piloto deve possuir, pelo menos, um certificado médico para LAPL válido;
 
-2. Uma licença de piloto particular (PPL), o piloto deve possuir, pelo menos, um certificado médico de classe 2 válido;
+2. Uma licença de piloto particular (PPL) ou uma licença de piloto de giroplanos (GPL), o piloto deve possuir, pelo menos, um certificado médico de classe 2 válido;
 
 3. Uma BPL para efeitos de:
 

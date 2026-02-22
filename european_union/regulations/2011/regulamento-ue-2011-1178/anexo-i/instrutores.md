@@ -76,7 +76,7 @@ b) Além dos elementos específicos estabelecidos no presente anexo (parte FCL) 
 
 a) Exceto para instrutor de cooperação em tripulação múltipla (MCCI), instrutor de treino artificial (STI), instrutor de voo de montanha (MI) e instrutor de prova de voo (FTI), um requerente de um certificado de instrutor terá de passar uma avaliação de competência na categoria de aeronave adequada, na classe ou no tipo pertinentes ou no FSTD adequado, para demonstrar a um examinador qualificado, em conformidade com a subparte K do presente anexo, a capacidade para instruir um aluno piloto ao nível exigido para a emissão da licença, qualificação ou certificado pertinente;
 
-b) Esta avaliação incluirá: 1. A demonstração de competências descrita em FCL.920, durante a instrução sobre procedimentos pré-voo, pós-voo e teórica; 2. Exames teóricos orais em terra,«briefings»/balanços antes e depois do voo e demonstrações em voo na classe ou no tipo de aeronave, ou FSTD da aeronave, adequada; 3. Exercícios adequados para avaliar as competências do instrutor;
+b) Esta avaliação incluirá: 1. A demonstração de competências descrita em FCL.920, durante a instrução sobre procedimentos pré-voo, pós-voo e teórica; 2. Exames teóricos orais em terra, «briefings»/balanços antes e depois do voo e demonstrações em voo na classe ou no tipo de aeronave, ou FSTD da aeronave, adequada; 3. Exercícios adequados para avaliar as competências do instrutor;
 
 c) A avaliação será efectuada na mesma classe ou no mesmo tipo de aeronave ou FSTD utilizado para a instrução de voo;
 
@@ -88,7 +88,7 @@ Após conclusão do voo de treino para revalidação de uma qualificação de cl
 
 Os privilégios dos FI habilitam-nos a ministrar instrução de voo para a emissão, revalidação ou renovação de:
 
-a) Uma PPL e uma LAPL na categoria de aeronave adequada;
+a) Uma PPL, uma LAPL e uma GPL na categoria de aeronave adequada;
 
 b) Qualificações de classe e de tipo para aeronaves monopiloto, exceto para aviões complexos monopiloto e de alta performance;
 
@@ -166,11 +166,13 @@ a) [▼M7](http://publications.europa.eu/resource/celex/32018R1119) Um FI terá 
 
 b) Enquanto ministrar formação sob supervisão, em conformidade com a alínea (a), o FI não terá o privilégio de autorizar os alunos pilotos a efectuarem os primeiros voos a solo e os primeiros voos de navegação a solo;
 
-c) As restrições das alíneas a) e b) serão eliminadas do certificado FI quando o FI tiver realizado pelo menos: 1. Para o certificado FI(A), 100 horas de instrução de voo em aviões ou TMG e, além disso, tiver supervisionado pelo menos 25 voos de alunos a solo; 2. Para o certificado FI(H), 100 horas de instrução de voo em helicópteros e, além disso, tiver supervisionado pelo menos 25 exercícios aéreos de alunos em voos a solo; [▼M12](http://publications.europa.eu/resource/celex/32020R0359) 3. Para FI(As), 15 horas ou 50 descolagens em instrução de voo que cubram a totalidade do programa de treino de voo para a emissão de uma PPL(As). [▼B](http://publications.europa.eu/resource/celex/32011R1178)
+c) As restrições das alíneas a) e b) serão eliminadas do certificado FI quando o FI tiver realizado pelo menos: 1. Para o certificado FI(A), 100 horas de instrução de voo em aviões ou TMG e, além disso, tiver supervisionado pelo menos 25 voos de alunos a solo; 2. Para o certificado FI(H), 100 horas de instrução de voo em helicópteros e, além disso, tiver supervisionado pelo menos 25 exercícios aéreos de alunos em voos a solo; [▼M12](http://publications.europa.eu/resource/celex/32020R0359) 3. Para FI(As), 15 horas ou 50 descolagens em instrução de voo que cubram a totalidade do programa de treino de voo para a emissão de uma PPL(As); [▼M22](http://publications.europa.eu/resource/celex/32025R0134) 4. Para FI(G): i) 100 horas de instrução de voo em giroplanos e, além disso, tiver supervisionado pelo menos 25 voos a solo; ii) no caso de um FI(G) que também seja titular de um certificado de FI(A) ou FI(H) e cumpra o disposto nos pontos 1 ou 2, conforme aplicável, 25 horas de instrução de voo em giroplanos e, além disso, tenha supervisionado pelo menos 10 voos de alunos a solo. [▼B](http://publications.europa.eu/resource/celex/32011R1178)
 
 Um requerente de um certificado FI deve:
 
-a) No caso de um certificado FI(A) e de um FI(H):
+a) [▼M22](http://publications.europa.eu/resource/celex/32025R0134)
+
+No caso de um certificado FI(A), FI(H) e FI(G):
 
 1. Ter recebido pelo menos 10 horas de instrução de voo por instrumentos na categoria de aeronave adequada, das quais não mais do que cinco horas podem ser tempo de instrumentos em terra num FSTD;
 
@@ -180,7 +182,7 @@ b) Adicionalmente, para um certificado FI(A):
 
 1. Ser titular de pelo menos uma CPL(A); ou
 
-2. [**►M19**](http://publications.europa.eu/resource/celex/32024R2076) Ser titular de, pelo menos, uma PPL (A) ou uma MPL com privilégios PPL adicionais em conformidade com a secção FCL.405.A, alínea b), ponto 1), e ter cumprido as seguintes condições:**◄**
+2. [**►M20**](http://publications.europa.eu/resource/celex/32024R2076) Ser titular de, pelo menos, uma PPL (A) ou uma MPL com privilégios PPL adicionais em conformidade com a secção FCL.405.A, alínea b), ponto 1), e ter cumprido as seguintes condições:**◄**
 
 i) exceto no caso de um FI(A) que apenas ministre formação para LAPL(A), ter passado o exame de conhecimentos teóricos para CPL, que pode ser realizado sem frequência de um curso de formação de conhecimentos teóricos para CPL, e que nesse caso não é válido para nenhum dos seguintes:
 
@@ -200,13 +202,19 @@ c) Adicionalmente, para um FI(H), ter cumprido um total de 250 horas de voo como
 
 2. Pelo menos 200 horas como PIC, no caso de o requerente ser titular de pelo menos uma PPL(H) e de ter passado o exame de conhecimentos teóricos para CPL, que pode ser realizado sem frequência de um curso de formação de conhecimentos teóricos para CPL e que não é válido para a emissão de uma CPL;
 
-d) Para um certificado FI(As), ter realizado 500 horas de voo em aeróstatos como PIC, das quais 400 horas como PIC titular de uma CPL(As);
+c)-a além disso, para o FI(G), ter completado pelo menos 150 horas de voo em giroplanos, das quais pelo menos 100 horas como PIC;
+
+d) Para um certificado FI(As), ter realizado 500 horas de voo em aeróstatos como PIC, das quais 400 horas como PIC titular de uma CPL(As).
 
 a) Os requerentes de um certificado de FI devem ter concluído com aproveitamento, numa ATO, uma avaliação de voo de entrada específica com um FI certificado em conformidade com a secção FCL.905.FI, alínea j), nos seis meses anteriores ao início do curso, a fim de avaliar a sua aptidão para seguirem o curso. Essa avaliação de voo de entrada terá como base a verificação da proficiência para as qualificações de classe e de tipo conforme estipulado no Apêndice 9.
 
-b) O curso de formação FI incluirá: 1. 25 horas de ensino e aprendizagem; [▼M12](http://publications.europa.eu/resource/celex/32020R0359) 2. Pelo menos, 100 horas de instrução de conhecimentos teóricos, incluindo testes de progresso; [▼B](http://publications.europa.eu/resource/celex/32011R1178) 3. i) no caso de um certificado FI(A) e (H), pelo menos 30 horas de instrução de voo, das quais 25 horas devem ser em duplo comando, cinco das quais podem ser levadas a cabo num FFS, num FNPT I ou II ou num FTD 2/3, [▼M12](http://publications.europa.eu/resource/celex/32020R0359) ii) no caso de um certificado FI(As), pelo menos 20 horas de instrução de voo, das quais 15 horas devem ser de instrução de voo em duplo comando, [▼M12](http://publications.europa.eu/resource/celex/32020R0359) ————— [▼M12](http://publications.europa.eu/resource/celex/32020R0359) 4. Aos requerentes de um certificado FI noutra categoria de aeronave que sejam ou tenham sido titulares de um FI(A), (H) ou (As) serão creditadas 55 horas correspondentes ao requisito da alínea b), ponto 2.
+b) O curso de formação FI incluirá: 1. 25 horas de ensino e aprendizagem; [▼M12](http://publications.europa.eu/resource/celex/32020R0359) 2. Pelo menos, 100 horas de instrução de conhecimentos teóricos, incluindo testes de progresso; [▼B](http://publications.europa.eu/resource/celex/32011R1178) 3. [▼M22](http://publications.europa.eu/resource/celex/32025R0134) i) no caso de um FI(A), (H) e (G), pelo menos 30 horas de instrução de voo, das quais 25 horas devem ser em duplo comando, cinco das quais podem ser levadas a cabo num FFS, num FNPT I ou II ou num FTD 2/3; [▼M12](http://publications.europa.eu/resource/celex/32020R0359) ii) no caso de um certificado FI(As), pelo menos 20 horas de instrução de voo, das quais 15 horas devem ser de instrução de voo em duplo comando, [▼M12](http://publications.europa.eu/resource/celex/32020R0359) ————— [▼M22](http://publications.europa.eu/resource/celex/32025R0134) —————
 
-c) Os requerentes de um certificado FI que sejam titulares ou tenham sido titulares de qualquer outro certificado de instrutor emitido em conformidade com o presente anexo devem cumprir os requisitos da alínea b), ponto 1.
+c) Aos requerentes de um certificado FI noutra categoria de aeronave que sejam ou tenham sido titulares de um FI(A), (H), (As) ou (G) serão creditadas 55 horas tendo em vista o requisito da alínea b), ponto 2.
+
+d) Aos requerentes de um certificado FI(G) que sejam ou tenham sido titulares de um certificado FI(A), (H) ou (As) serão creditadas 15 horas tendo em vista o requisito da alínea b), ponto 3, subalínea i), das quais será creditado um máximo de 10 horas para o tempo de instrução em duplo comando;
+
+e) Os requerentes de um certificado FI que sejam titulares ou tenham sido titulares de qualquer outro certificado de instrutor emitido em conformidade com o presente anexo devem cumprir os requisitos da alínea b), ponto 1.
 
 a) Revalidação
 
@@ -218,11 +226,13 @@ A) No caso de um FI(A) e de um FI(H), pelo menos 50 horas de instrução de voo 
 
 B) No caso de um FI(As), pelos menos 20 horas de instrução de voo em aeróstatos como FI, IRI ou como examinadores. Caso se trate de revalidar os privilégios de instrução para a IR, 10 das referidas horas devem ser de instrução de voo para uma IR e devem ter sido realizadas nos 12 meses imediatamente anteriores à data de expiração do certificado FI;
 
+C) No caso de um FI(G), pelos menos 50 horas de instrução de voo em giroplanos como FI ou como examinador;
+
 ii) tenham completado formação de refrescamento de conhecimentos de instrutor como FI numa ATO ou na autoridade competente;
 
 iii) tenham passado uma avaliação de competência em conformidade com a secção FCL.935 nos 12 meses imediatamente anteriores à data de expiração do certificado de FI.
 
-2. Pelo menos a cada duas revalidações no caso de um FI(A) ou FI(H), ou a cada terceira revalidação, no caso de um FI(As), o titular do certificado pertinente terá de superar uma avaliação de competência em conformidade com a secção FCL.935.
+2. Pelo menos a cada duas revalidações no caso de um FI(A), FI(H) ou FI(G), ou a cada terceira revalidação no caso de um FI(As), o titular do certificado pertinente terá de superar uma avaliação de competência em conformidade com a secção FCL.935.
 
 b) Renovação
 
@@ -408,7 +418,7 @@ ii) formação de refrescamento de conhecimentos de instrutor como TRI numa ATO,
 
 3. Se os requerentes forem titulares de um certificado em mais do que um tipo de aeronave da mesma categoria, a avaliação de competência levada a cabo num desses tipos permitirá revalidar o certificado TRI para os outros tipos de que são titulares na mesma categoria de aeronave, salvo especificação em contrário nos OSD.
 
-a) Os privilégios de um CRI habilitam-no a dar instrução para: [▼M3](http://publications.europa.eu/resource/celex/32014R0245) 1. A emissão, revalidação ou renovação de qualificações de classe ou de tipo para aviões monopiloto, à exceção dos aviões monopiloto complexos e de alta *performance*, quando o requerente procurar obter privilégios para realizar operações monopiloto; [▼M19](http://publications.europa.eu/resource/celex/32024R2076) 2. Uma qualificação de reboque ou de voo acrobático para a categoria de avião, desde que o CRI seja titular da qualificação pertinente e tenha demonstrado capacidade para dar instrução para essa qualificação a um FI certificado em conformidade com o preceituado em FCL.905.FI, alínea j); [▼M4](http://publications.europa.eu/resource/celex/32015R0445) 3. A extensão dos privilégios da LAPL(A) a outra classe ou variante de avião. [▼B](http://publications.europa.eu/resource/celex/32011R1178)
+a) Os privilégios de um CRI habilitam-no a dar instrução para: [▼M3](http://publications.europa.eu/resource/celex/32014R0245) 1. A emissão, revalidação ou renovação de qualificações de classe ou de tipo para aviões monopiloto, à exceção dos aviões monopiloto complexos e de alta *performance*, quando o requerente procurar obter privilégios para realizar operações monopiloto; [▼M20](http://publications.europa.eu/resource/celex/32024R2076) 2. Uma qualificação de reboque ou de voo acrobático para a categoria de avião, desde que o CRI seja titular da qualificação pertinente e tenha demonstrado capacidade para dar instrução para essa qualificação a um FI certificado em conformidade com o preceituado em FCL.905.FI, alínea j); [▼M4](http://publications.europa.eu/resource/celex/32015R0445) 3. A extensão dos privilégios da LAPL(A) a outra classe ou variante de avião. [▼B](http://publications.europa.eu/resource/celex/32011R1178)
 
 b) Os privilégios de um CRI estão limitados à classe ou ao tipo de avião em que a avaliação de competência de instrutor foi realizada. Os privilégios de um CRI serão alargados a outras classes e tipos quando o CRI tiver realizado, nos últimos 12 meses: 1. 15 horas de voo como PIC em aviões da classe ou do tipo de avião aplicável; 2. um voo de treino efectuado no lugar de piloto do lado direito sob a supervisão de outro CRI ou FI qualificado para essa classe ou esse tipo que ocupa o outro lugar de piloto.
 
@@ -452,7 +462,7 @@ c) Renovação
 
 a) Os privilégios dos IRI habilitam-nos a ministrar instrução para a emissão, revalidação e renovação de uma BIR e de uma IR na categoria de aeronave adequada.
 
-b) Requisitos específicos para o curso MPL. Para ministrar instrução sobre a fase básica da formação num curso MPL, o IRI(A) deve: 1. Possuir uma IR para aviões multipiloto; e 2. Ter realizado pelo menos 1 500 horas de voo em operações de tripulação múltipla. [▼M19](http://publications.europa.eu/resource/celex/32024R2076) 3. No caso de um IRI já certificado para dar instrução em cursos integrados ATP(A) ou CPL(A)/IR, o requisito da secção FCL.905.IRI, alínea b), ponto 2), pode ser substituído pela realização do curso previsto em FCL.905.FI, alínea k), ponto 3).
+b) Requisitos específicos para o curso MPL. Para ministrar instrução sobre a fase básica da formação num curso MPL, o IRI(A) deve: 1. Possuir uma IR para aviões multipiloto; e 2. Ter realizado pelo menos 1 500 horas de voo em operações de tripulação múltipla. [▼M20](http://publications.europa.eu/resource/celex/32024R2076) 3. No caso de um IRI já certificado para dar instrução em cursos integrados ATP(A) ou CPL(A)/IR, o requisito da secção FCL.905.IRI, alínea b), ponto 2), pode ser substituído pela realização do curso previsto em FCL.905.FI, alínea k), ponto 3).
 
 Os requerentes de um certificado IRI devem:
 

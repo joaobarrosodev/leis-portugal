@@ -58,7 +58,7 @@ a) A base de qualificação para a emissão de um certificado de qualificação 
 
 b) A base de qualificação será aplicável às futuras qualificações recorrentes de FSTD, salvo no caso de este ser reclassificado.
 
-a) [**►M19**](http://publications.europa.eu/resource/celex/32024R2076) O certificado de qualificação de FSTD permanece válido nas seguintes condições:**◄**
+a) [**►M20**](http://publications.europa.eu/resource/celex/32024R2076) O certificado de qualificação de FSTD permanece válido nas seguintes condições:**◄**
 
 1. O FSTD e a organização que o opera continuarem a cumprir os requisitos aplicáveis;
 

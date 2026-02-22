@@ -56,6 +56,16 @@ g) Formação para certificado de instrutor de voo para balões (FI(B));
 
 h) Curso de refrescamento para FI(B);
 
+5. Para giroplanos:
+
+a) Instrução de conhecimentos teóricos para GPL;
+
+b) Instrução de voo para GPL;
+
+c) Formação para a obtenção de privilégios para classes e tipos de giroplanos monopiloto;
+
+d) Formação para qualificação de voo noturno.
+
 b) A DTO fica autorizada igualmente a prestar os cursos de formação de examinadores referidos nas secções BFCL.430 e BFCL.460, alínea b), ponto 1, do anexo III (Parte BFCL) do Regulamento (UE) 2018/395 da Comissão para FE(B), assim como nas secções SFCL.430 e SFCL.460, alínea b), ponto 1, do anexo III (Parte SFCL) do Regulamento de Execução (UE) 2018/1976 da Comissão para FE(S), desde que tenha apresentado uma declaração em conformidade com a secção DTO.GEN.115 e a autoridade competente tenha autorizado o programa de formação em conformidade com a secção DTO.GEN.230, alínea c).
 
 a) Antes de prestar qualquer formação especificada na secção DTO.GEN.110, uma organização que pretenda prestar essa formação deve apresentar uma declaração à autoridade competente. Essa declaração deve conter, pelo menos, as seguintes informações:

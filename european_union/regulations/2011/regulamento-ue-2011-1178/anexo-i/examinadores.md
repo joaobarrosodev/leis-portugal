@@ -88,6 +88,8 @@ b) FE(H). Os privilégios de um FE para helicópteros habilitam-no a conduzir: 1
 
 c) FE(As). Os privilégios de um FE para aeróstatos habilitam-no a conduzir provas de perícia para a emissão de PPL(As) e de CPL(As), assim como provas de perícia e verificações de proficiência para as qualificações associadas de tipo de aeróstatos, desde que o examinador tenha efectuado pelo menos 500 horas de voo como piloto em aeróstatos, das quais pelo menos 100 de instrução de voo;
 
+d) FE(G). Os privilégios de um FE para giroplanos habilitam-no a conduzir provas de perícia e verificações de proficiência para a GPL, bem como para privilégios associados para classes e tipos de giroplanos, desde que o FE tenha completado pelo menos 500 horas de voo como piloto em giroplanos, incluindo pelo menos 100 horas de instrução de voo, das quais até 40 horas podem ser instrução de voo realizada como FI(A) ou FI(H).
+
 Um requerente de um certificado FE deve:
 
 ser titular de um certificado FI na categoria de aeronave adequada.
@@ -206,7 +208,9 @@ a) FIE(A). Os privilégios de um FIE para aviões habilitam-no a conduzir avalia
 
 b) FIE(H). Os privilégios de um FIE para helicópteros habilitam-no a conduzir avaliações de competências para a emissão, revalidação ou renovação de certificados FI(H), IRI(H) e TRI(H) em helicópteros monopiloto, desde que seja titular do certificado de instrutor pertinente;
 
-c) FIE(As). Os privilégios de um FIE em aeróstatos habilitam-no a conduzir avaliações de competências para a emissão, revalidação ou renovação de certificados de instrutor de aeróstatos, desde que seja titular do certificado de instrutor pertinente.
+c) FIE(As) e FIE(G). Os privilégios de um FIE em aeróstatos e giroplanos habilitam-no a conduzir avaliações de competências para a emissão, revalidação ou renovação de certificados de instrutor na categoria de aeronave aplicável, desde que seja titular do certificado de instrutor pertinente.
+
+d) FIE(G). Os requerentes de um certificado FIE para giroplanos devem: 1. Ser titulares de um certificado de instrutor FI(G); 2. Ter completado 1 000 horas de voo como pilotos em giroplanos; bem como 3. Ter completado pelo menos 100 horas de voo na instrução de requerentes de um certificado FI(G). No caso de requerentes titulares de um certificado FIE(A) ou FIE(H), este requisito é reduzido para 50 horas.
 
 a) FIE(A). Os requerentes de um certificado FIE para aviões devem: no caso de requerentes que pretendam conduzir avaliações de competência: 1. Ser titulares do certificado de instrutor pertinente, conforme o caso; 2. Ter completado 2 000 horas de voo como pilotos em aviões ou TMG; e 3. Ter no activo pelo menos 100 horas de voo na instrução de requerentes de um certificado de instrutor.
 

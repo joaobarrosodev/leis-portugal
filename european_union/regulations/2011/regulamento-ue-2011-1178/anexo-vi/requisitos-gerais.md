@@ -24,7 +24,9 @@ e) Se ela própria utilizar meios de conformidade alternativos para cumprir o di
 
 a) A autoridade competente notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos atos delegados e de execução adotados com base no regulamento, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/7037b629-06c1-11f1-825d-01aa75ed71a1.0020.02/DOC_1#E0022)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/77d98bdb-2d52-11f1-906d-01aa75ed71a1.0003.02/DOC_1#E0022)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
+
+c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
 
 a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e dos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
@@ -33,6 +35,14 @@ b) A Agência deve implementar um sistema para analisar adequadamente todas as i
 c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para resolver o problema de segurança.
 
 d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou entidades visadas, nos termos do Regulamento (UE) 2018/1139 e dos atos delegados e de execução com base nele adotados. A autoridade competente notifica também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, os outros Estados-Membros aos quais essas medidas digam respeito.
+
+a) A autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas de informações relacionadas com incidentes e vulnerabilidades de segurança da informação com potencial impacto na segurança da aviação que sejam comunicadas pelas organizações. Tal deve ser feito em coordenação com quaisquer outras autoridades pertinentes responsáveis pela segurança da informação ou pela cibersegurança no Estado-Membro, a fim de aumentar a coordenação e a compatibilidade dos sistemas de comunicação de informações.
+
+b) A Agência deve implementar um sistema para analisar adequadamente quaisquer informações relevantes em matéria de segurança recebidas em conformidade com a secção ARA.GEN.125, alínea c), e, sem demora injustificada, fornecer aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a tomar, necessárias para reagir atempadamente a um incidente ou vulnerabilidade de segurança da informação com potencial impacto na segurança da aviação que envolva produtos, peças, equipamentos não instalados, pessoas ou organizações abrangidas pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução.
+
+c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para fazer face ao potencial impacto na segurança da aviação do incidente ou da vulnerabilidade de segurança da informação.
+
+d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou organizações visadas, nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente do Estado-Membro deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, as autoridades competentes dos outros Estados-Membros em causa.
 
 a) A autoridade competente estabelece e mantém um sistema de gestão, que deve, no mínimo, incluir:
 
@@ -56,6 +66,8 @@ c) A autoridade competente deve estabelecer procedimentos para a participação 
 
 d) Para efeitos de normalização, é disponibilizada à Agência uma cópia dos procedimentos inerentes ao sistema de gestão e das respetivas alterações.
 
+e) Além dos requisitos constantes da alínea a), o sistema de gestão estabelecido e mantido pela autoridade competente deve cumprir o disposto no anexo I (parte IS.AR) do Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) Os Estados-Membros apenas devem atribuir as funções relacionadas com a certificação inicial ou a supervisão contínua das pessoas ou organizações abrangidas pelo disposto no Regulamento (CE) n.º 216/2008 e pelas suas regras de execução a entidades qualificadas. Aquando da atribuição de funções, a autoridade competente deve certificar-se de que:
 
 1. Dispõe de um sistema de avaliação inicial e contínua do cumprimento do disposto no anexo V do Regulamento (CE) n.º 216/2008 por parte da entidade qualificada.
@@ -73,6 +85,14 @@ iv) a correspondente cobertura das responsabilidades, e
 v) a proteção das informações recolhidas no desempenho dessas funções.
 
 b) A autoridade competente assegura que o processo de auditoria interna e a gestão dos riscos em matéria de segurança requeridos pela ARA.GEN.200 (a)(4) abrangem todas as funções de certificação e de supervisão contínua desempenhadas em seu nome.
+
+c) No que diz respeito à certificação e supervisão da conformidade da organização com a secção ORA.GEN.200A, a autoridade competente pode atribuir tarefas a entidades qualificadas em conformidade com a alínea a) ou a qualquer autoridade pertinente responsável pela segurança da informação ou pela cibersegurança no Estado-Membro. Aquando da atribuição de tarefas, a autoridade competente deve certificar-se de que:
+
+(1) todos os aspetos relacionados com a segurança da aviação são coordenados e tidos em conta pela entidade qualificada ou pela autoridade pertinente;
+
+(2) os resultados das atividades de certificação e supervisão realizadas pela entidade qualificada ou pela autoridade pertinente estão integrados nos processos globais de certificação e supervisão da organização;
+
+(3) o seu próprio sistema de gestão da segurança da informação, estabelecido em conformidade com a secção ARA.GEN.200, alínea e), abrange todas as tarefas de certificação e supervisão contínua realizadas em seu nome.
 
 a) A autoridade competente deve instituir um sistema que lhe permita identificar as alterações que afetem a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem, conforme definidas no Regulamento (UE) 2018/1139 e nos atos delegados e de execução com base nele adotados. Esse sistema deve permitir-lhe tomar todas as medidas adequadas para garantir a adequação e a eficácia do seu sistema de gestão;
 
@@ -138,6 +158,8 @@ e) Se a atividade de uma pessoa ou organização envolver mais do que um Estado-
 
 f) A autoridade competente recolhe e trata qualquer informação que considere útil para a atividade de supervisão, nomeadamente para fins de inspeção na placa de estacionamento e de inspeções não anunciadas.
 
+g) No que respeita à certificação e supervisão da conformidade da organização com o disposto na secção ORA.GEN.200A do presente anexo, para além de cumprir o disposto nas alíneas a) a f) da presente secção, a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do anexo II do Regulamento de Execução (UE) 2023/203 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/77d98bdb-2d52-11f1-906d-01aa75ed71a1.0003.02/DOC_1#E0023)), na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+
 a) A autoridade competente estabelece e mantém um programa de supervisão que inclui as atividades de supervisão exigidas pelas secções ARA.GEN.300 e ARO.RAMP.
 
 b) Para as organizações certificadas pela autoridade competente e os titulares de certificados de qualificação de FSTD, o programa de supervisão deve ser elaborado tendo em conta a natureza específica da organização, a complexidade das suas atividades e os resultados de atividades de certificação e/ou de supervisão anteriores, e basear-se na avaliação dos riscos conexos. Tal programa deve incluir, dentro de cada ciclo de planeamento da supervisão:
@@ -193,6 +215,16 @@ c) No que respeita às alterações que não exigem aprovação prévia, a autor
 2. Em caso de constatações de nível 1 ou 2, toma medidas nos termos da Secção ARA.GEN.350.
 
 d) Sem prejuízo do disposto nas alíneas a), b) e c), em caso de alterações às informações constantes das declarações recebidas de uma DTO ou ao programa de formação utilizado pela DTO, devidamente notificado em conformidade com o anexo VIII (parte DTO), secção DTO.GEN.116, a autoridade competente deve agir em conformidade com o disposto nas secções ARA.DTO.105 e ARA.DTO.110, conforme o aplicável.
+
+a) No que diz respeito às alterações geridas e notificadas à autoridade competente em conformidade com o procedimento estabelecido na secção IS.I.OR.255, alínea a), do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos na secção ARA.GEN.300. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com a secção ARA.GEN.350.
+
+b) No que diz respeito a outras alterações que requeiram um pedido de aprovação em conformidade com a secção IS.I.OR.255, alínea b), do anexo II (parte IS.I.OR), do Regulamento de Execução (UE) 2023/203:
+
+(1) ao receber o pedido de alteração, a autoridade competente deve verificar a conformidade da organização com os requisitos aplicáveis antes de emitir a aprovação;
+
+(2) a autoridade competente deve estabelecer as condições em que a organização pode operar durante a aplicação da alteração;
+
+(3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
 
 a) A autoridade responsável pela supervisão, nos termos da Secção ARA.GEN.300 a), institui um sistema para analisar as constatações do ponto de vista da segurança.
 
