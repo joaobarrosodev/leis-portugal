@@ -60,6 +60,8 @@ a) A autoridade competente notifica a Agência em caso de problemas importantes 
 
 b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e nos respetivos atos delegados e de execução, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional em conformidade com o artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
+c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
+
 a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e nos seus atos delegados e de execução, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
 b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução.
@@ -67,3 +69,11 @@ b) A Agência deve implementar um sistema para analisar adequadamente todas as i
 c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente deve tomar as medidas adequadas para resolver o problema de segurança.
 
 d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou organizações visadas, nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, os outros Estados Membros aos quais estas digam respeito.
+
+a) A autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas de informações relacionadas com incidentes e vulnerabilidades de segurança da informação com potencial impacto na segurança da aviação que sejam comunicadas pelas organizações. Tal deve ser feito em coordenação com quaisquer outras autoridades pertinentes responsáveis pela segurança da informação ou pela cibersegurança no Estado-Membro, a fim de aumentar a coordenação e a compatibilidade dos sistemas de comunicação de informações.
+
+b) A Agência deve implementar um sistema para analisar adequadamente quaisquer informações relevantes em matéria de segurança recebidas em conformidade com a secção ATCO.AR.A.020 e, sem demora injustificada, fornecer aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a tomar, necessárias para reagir atempadamente a um incidente ou vulnerabilidade de segurança da informação com potencial impacto na segurança da aviação que envolva produtos, peças, equipamentos não instalados, pessoas ou organizações abrangidas pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução.
+
+c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para fazer face ao potencial impacto na segurança da aviação do incidente ou da vulnerabilidade de segurança da informação.
+
+d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou organizações visadas, nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente do Estado-Membro deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, as autoridades competentes dos outros Estados-Membros em causa.

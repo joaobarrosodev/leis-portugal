@@ -22,6 +22,8 @@ c) A autoridade competente deve estabelecer procedimentos para a participação 
 
 d) Para efeitos de normalização, é disponibilizada à Agência uma cópia dos procedimentos inerentes ao sistema de gestão e das respetivas alterações.
 
+e) Além dos requisitos constantes da alínea a), o sistema de gestão estabelecido e mantido pela autoridade competente deve cumprir o disposto no anexo I (parte IS.AR) do Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) As autoridades competentes apenas devem atribuir as funções relacionadas com a certificação inicial ou com a supervisão contínua das pessoas ou organizações abrangidas pelo disposto no Regulamento (UE) 2018/1139 e respetivos atos delegados e de execução a entidades qualificadas. Aquando da atribuição de funções, a autoridade competente deve certificar-se de que:
 
 1) dispõe de um sistema de avaliação inicial e contínua do cumprimento do disposto no anexo VI do Regulamento (UE) 2018/1139 pela entidade qualificada.
@@ -39,6 +41,14 @@ iv) a correspondente cobertura das responsabilidades, e
 v) a proteção das informações recolhidas no desempenho dessas funções.
 
 b) A autoridade competente deve assegurar que os processos de auditoria interna e de gestão dos riscos em matéria de segurança exigidos pela secção ATCO.AR.B.001, alínea a), ponto 4, abrangem todas as funções de certificação e de supervisão desempenhadas em seu nome.
+
+c) No que diz respeito à certificação e supervisão da conformidade da organização com a secção ATCO.OR.C.001A, a autoridade competente pode atribuir tarefas a entidades qualificadas em conformidade com a alínea a) ou a qualquer autoridade pertinente responsável pela segurança da informação ou pela cibersegurança no Estado-Membro. Aquando da atribuição de tarefas, a autoridade competente deve certificar-se de que:
+
+(1) todos os aspetos relacionados com a segurança da aviação são coordenados e tidos em conta pela entidade qualificada ou pela autoridade pertinente;
+
+(2) os resultados das atividades de certificação e supervisão realizadas pela entidade qualificada ou pela autoridade pertinente estão integrados nos processos globais de certificação e supervisão da organização;
+
+(3) o seu próprio sistema de gestão da segurança da informação, estabelecido em conformidade com a secção ATCO.AR.B.001, alínea e), abrange todas as tarefas de certificação e supervisão contínua realizadas em seu nome.
 
 a) A autoridade competente deve instituir um sistema que lhe permita identificar as alterações que afetem a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem, conforme definidas no Regulamento (UE) 2018/1139 e respetivos atos delegados e de execução. Esse sistema deve permitir-lhe tomar todas as medidas adequadas para garantir a adequação e eficácia do seu sistema de gestão.
 

@@ -22,6 +22,16 @@ b) Sem prejuízo da adoção de medidas executórias adicionais, em conformidade
 
 c) No que respeita às alterações que não exigem aprovação prévia, a autoridade competente deve aprovar um procedimento elaborado pela organização de formação em conformidade com a secção ATCO.OR.B.015, que define o âmbito dessas alterações e o seu mecanismo de gestão e notificação. No processo de supervisão contínua, a autoridade competente deve analisar as informações fornecidas na notificação, a fim de verificar se as medidas adotadas respeitam os procedimentos aprovados e os requisitos aplicáveis.
 
+a) No que diz respeito às alterações geridas e notificadas à autoridade competente em conformidade com o procedimento estabelecido na secção IS.I.OR.255, alínea a), do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos na secção ATCO.AR.C.001. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com a secção ATCO.AR.C.010.
+
+b) No que diz respeito a outras alterações que requeiram um pedido de aprovação em conformidade com a secção IS.I.OR.255, alínea b), do anexo II (parte IS.I.OR), do Regulamento de Execução (UE) 2023/203:
+
+(1) ao receber o pedido de alteração, a autoridade competente deve verificar a conformidade da organização com os requisitos aplicáveis antes de emitir a aprovação;
+
+(2) a autoridade competente deve estabelecer as condições em que a organização pode operar durante a aplicação da alteração;
+
+(3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
+
 a) A autoridade competente deve dispor de um sistema para analisar as constatações do ponto de vista da sua importância para a segurança e decidir da aplicação de medidas de repressão com base no risco colocado pela não conformidade da organização de formação.
 
 b) A autoridade competente deve emitir uma constatação de nível 1 sempre que seja detetada uma não conformidade significativa com os requisitos aplicáveis do Regulamento (UE) 2018/1139 e do presente regulamento, assim como com o certificado e/ou com os seus termos de certificação e prerrogativas, que constitua um risco significativo para a segurança do voo e/ou ponha em causa a capacidade da organização de formação para continuar a ministrar formação.

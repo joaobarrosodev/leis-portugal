@@ -16,6 +16,8 @@ f) uma função de controlo do cumprimento dos requisitos pertinentes por parte 
 
 g) o sistema de gestão deve ser proporcional à dimensão da organização e das suas atividades, tendo em conta os perigos e riscos associados inerentes a tais atividades.
 
+Para além do sistema de gestão referido na secção ATCO.OR.C.001, a organização de formação deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) As organizações de formação devem assegurar o cumprimento dos requisitos aplicáveis aquando da contratação ou aquisição das suas atividades ou parte destas.
 
 b) Sempre que uma organização de formação contrata parte da sua atividade a uma organização não certificada nos termos do presente regulamento para realizar essa atividade, a organização contratada deve exercer a atividade ao abrigo dos termos de certificação contidos no certificado emitido para a organização de formação contratante. A organização de formação contratante deve garantir o acesso da autoridade competente à organização contratada para verificar a conformidade permanente com os requisitos aplicáveis.

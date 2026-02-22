@@ -24,6 +24,8 @@ d) Sem prejuízo das competências dos Estados-Membros, o âmbito e os resultado
 
 e) Se a atividade de uma pessoa ou organização envolver mais de um Estado—Membro, a autoridade competente responsável pela supervisão prevista nas alíneas a) a c) pode celebrar acordos de supervisão alternativos específicos com a(s) outra(s) autoridade(s) competente(s). Qualquer pessoa ou organização abrangida por tais acordos deve ser informada da sua existência e do seu âmbito de aplicação.
 
+f) No que respeita à certificação e supervisão da conformidade da organização com o disposto na secção ATCO.OR.C.001A, para além de cumprir o disposto nas alíneas a) a e) da presente secção, a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do anexo II do Regulamento de Execução (UE) 2023/203, na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+
 a) A autoridade competente deve estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas na secção ATCO.AR.C.001.
 
 b) No caso das organizações certificadas pela autoridade competente, o programa de supervisão deve ser elaborado tendo em conta a natureza específica da organização, a complexidade das suas atividades e as suas atividades de certificação e/ou de supervisão anteriores. O programa deve incluir, no quadro de cada ciclo de planeamento da supervisão:

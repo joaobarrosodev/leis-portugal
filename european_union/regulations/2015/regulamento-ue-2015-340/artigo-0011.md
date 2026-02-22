@@ -150,6 +150,7 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | ATCO.AR.A.015 | Meios de conformidade |
 | ATCO.AR.A.020 | Informação a comunicar à Agência |
 | ATCO.AR.A.025 | Resposta imediata a um problema de segurança |
+| ATCO.AR.A.025A | Resposta imediata a um incidente ou vulnerabilidade de segurança da informação com impacto na segurança da aviação |
 | SUBPARTE B — | GESTÃO |
 | ATCO.AR.B.001 | Sistema de gestão |
 | ATCO.AR.B.005 | Atribuição de funções às entidades qualificadas |
@@ -167,6 +168,7 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | ATCO.AR.E.001 | Procedimento de certificação das organizações de formação e emissão do certificado |
 | ATCO.AR.E.005 | Homologação de cursos de formação e planos de formação |
 | ATCO.AR.E.010 | Alterações das organizações de formação |
+| ATCO.AR.E.010A | Alterações ao sistema de gestão da segurança da informação |
 | ATCO.AR.E.015 | Constatações, medidas corretivas e medidas de repressão |
 | SUBPARTE F — | REQUISITOS ESPECÍFICOS RELACIONADOS COM A CERTIFICAÇÃO DE MEDICINA AERONÁUTICA |
 | Secção 1 — | REQUISITOS GERAIS |
@@ -195,6 +197,7 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | ATCO.OR.B.040 | Comunicação de ocorrências |
 | SUBPARTE C — | GESTÃO DAS ORGANIZAÇÕES DE FORMAÇÃO DE CONTROLADORES DE TRÁFEGO AÉREO |
 | ATCO.OR.C.001 | Sistema de gestão das organizações de formação |
+| ATCO.OR.C.001A | Sistema de gestão da segurança da informação |
 | ATCO.OR.C.005 | Atividades contratadas |
 | ATCO.OR.C.010 | Requisitos aplicáveis ao pessoal |
 | ATCO.OR.C.015 | Instalações e equipamentos |
