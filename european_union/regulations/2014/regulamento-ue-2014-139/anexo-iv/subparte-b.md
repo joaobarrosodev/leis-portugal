@@ -294,7 +294,7 @@ a) estabelecer procedimentos de manobra das aeronaves e designar as rotas a util
 
 b) assegurar o fornecimento de orientações adequadas e apropriadas durante as operações de reboque;
 
-c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/59e4e08c-9876-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0007));
+c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/ba2a8ce5-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0007));
 
 d) estabelecer e aplicar procedimentos para assegurar uma comunicação e coordenação adequadas entre a organização que executa a operação de reboque, o órgão de serviços de gestão da placa de estacionamento e o órgão dos serviços de tráfego aéreo, conforme adequado à operação de reboque;
 

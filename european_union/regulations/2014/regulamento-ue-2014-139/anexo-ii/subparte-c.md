@@ -24,6 +24,8 @@ d) A autoridade competente deve recolher e tratar todas as informações que con
 
 e) No âmbito dos seus poderes de supervisão, a autoridade competente pode decidir exigir a aprovação prévia de quaisquer obstáculos, desenvolvimentos e outras atividades no interior das áreas monitorizadas pelo operador do aeródromo nos termos do disposto na secção ADR.OPS.B.075, que possam pôr em perigo a segurança operacional e interferir nas operações de um aeródromo.
 
+f) No que respeita à certificação e supervisão da conformidade da organização com o disposto na secção ADR.OR.D.005A, para além de cumprir o disposto nas alíneas a) a e) da presente secção, a autoridade competente deve rever qualquer aprovação concedida nos termos do ponto IS.D.OR.200, alínea e), do anexo do Regulamento Delegado (UE) 2022/1645, na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+
 a) A autoridade competente deve, para cada operador de aeródromo e cada organização responsável pela prestação de AMS
 
 1) estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas na secção ADR.AR.C.005;
@@ -111,6 +113,16 @@ f) No que respeita às alterações que não exigem aprovação prévia, a autor
 1) notificar o operador do aeródromo da não-conformidade e solicitar alterações adicionais; e
 
 2) em caso de constatações de nível 1 ou 2, adotar medidas nos termos da secção ADR.AR.C.055.
+
+a) Relativamente às alterações geridas e notificadas à autoridade competente em conformidade com o procedimento estabelecido na secção IS.D.OR.255, alínea a), do anexo (parte IS.D.OR) do Regulamento Delegado (UE) 2022/1645, a autoridade competente deve incluir a análise dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos no ponto ADR.AR.C.005. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com o ponto ADR.AR.C.055.
+
+b) No que diz respeito a outras alterações que requeiram um pedido de aprovação em conformidade com a secção IS.D.OR.255, alínea b), do anexo (parte IS.D.OR), do Regulamento Delegado (UE) 2022/1645:
+
+(1) ao receber o pedido de alteração, a autoridade competente deve verificar a conformidade da organização com os requisitos aplicáveis antes de emitir a aprovação;
+
+(2) a autoridade competente deve estabelecer as condições em que a organização pode operar durante a aplicação da alteração;
+
+(3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
 
 a) Ao receber uma declaração de uma organização responsável pela prestação de AMS que pretenda prestar esses serviços num aeródromo ou ao receber uma notificação de uma alteração das informações contidas na declaração, a autoridade competente deve acusar a receção da declaração ou da notificação de uma alteração e verificar se a declaração ou a notificação contém todas as informações exigidas no anexo III (parte ADR.OR).
 

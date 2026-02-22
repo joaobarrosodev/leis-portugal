@@ -38,7 +38,7 @@ d) O sistema de gestão deve corresponder à dimensão da organização e das su
 
 e) Caso o operador do aeródromo possua também um certificado de prestação de serviços de navegação aérea, deve certificar-se de que o sistema de gestão abrange todas as atividades incluídas no âmbito dos seus certificados.
 
-O operador do aeródromo deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento Delegado (UE) 2022/1645 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/59e4e08c-9876-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0005)) a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+O operador do aeródromo deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento Delegado (UE) 2022/1645 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/ba2a8ce5-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0005)) a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
 
 a) Como parte do seu sistema de gestão, o operador do aeródromo deve aplicar e manter um sistema de gestão da qualidade que abranja as atividades seguintes;
 

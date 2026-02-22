@@ -38,9 +38,11 @@ e) Se ela própria utilizar meios de conformidade alternativos para cumprir o di
 
 2) notificar imediatamente a Agência.
 
-a) Se a autoridade competente tiver conhecimento de quaisquer problemas significativos com a aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/59e4e08c-9876-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0002)) e dos seus atos delegados e de execução, deve notificar a Agência sem demora injustificada e, em qualquer caso, no prazo de 30 dias a contar do momento em que tomou conhecimento desses problemas significativos.
+a) Se a autoridade competente tiver conhecimento de quaisquer problemas significativos com a aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ba2a8ce5-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0002)) e dos seus atos delegados e de execução, deve notificar a Agência sem demora injustificada e, em qualquer caso, no prazo de 30 dias a contar do momento em que tomou conhecimento desses problemas significativos.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/59e4e08c-9876-11f0-97c8-01aa75ed71a1.0019.02/DOC_1#E0003)) e nos atos delegados e de execução adotados com base nesses atos, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes de relatórios de ocorrências carregados na base de dados nacional por força do artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ba2a8ce5-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0003)) e nos atos delegados e de execução adotados com base nesses atos, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes de relatórios de ocorrências carregados na base de dados nacional por força do artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
+
+c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.D.OR.230 do anexo (parte IS.D.OR) do Regulamento Delegado (UE) 2022/1645.
 
 a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e dos seus atos delegados e de execução, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
@@ -51,6 +53,14 @@ c) Ao receber as informações referidas nas alíneas a) e b), a autoridade comp
 d) As medidas tomadas ao abrigo da alínea c) são imediatamente notificadas aos operadores de aeródromos ou às organizações responsáveis pela prestação de AMS, que as devem respeitar nos termos do Regulamento (UE) 2018/1139 e dos atos delegados e de execução adotados com base no mesmo. A autoridade competente notifica também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, os outros Estados-Membros aos quais essas medidas digam respeito.
 
 e) As medidas notificadas a uma organização responsável pela prestação de AMS também devem ser notificadas ao operador do aeródromo no qual o serviço é prestado.
+
+a) A autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas de informações relacionadas com incidentes e vulnerabilidades de segurança da informação com potencial impacto na segurança da aviação que sejam comunicadas pelas organizações. Tal deve ser feito em coordenação com quaisquer outras autoridades pertinentes responsáveis pela segurança da informação ou pela cibersegurança no Estado-Membro, a fim de aumentar a coordenação e a compatibilidade dos sistemas de comunicação de informações.
+
+b) A Agência deve implementar um sistema para analisar adequadamente quaisquer informações relevantes em matéria de segurança recebidas em conformidade com a secção ADR.AR.A.025, alínea c), e, sem demora injustificada, fornecer aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a tomar, necessárias para reagir atempadamente a um incidente ou vulnerabilidade de segurança da informação com potencial impacto na segurança da aviação que envolva produtos, peças, equipamentos não instalados, pessoas ou organizações abrangidas pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução.
+
+c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para fazer face ao potencial impacto na segurança da aviação do incidente ou da vulnerabilidade de segurança da informação.
+
+d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou organizações visadas, nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente do Estado-Membro deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, as autoridades competentes dos outros Estados-Membros em causa.
 
 a) A autoridade competente deve emitir uma diretiva de segurança operacional quando tiver determinado a existência de uma condição de insegurança que exige atuação imediata, incluindo a demonstração do cumprimento de qualquer especificação de certificação alterada ou suplementar estabelecida pela Agência, que a autoridade competente considere necessário.
 
