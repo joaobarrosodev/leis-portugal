@@ -30,7 +30,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 8) «Operação comercial especializada de alto risco», qualquer operação comercial especializada de uma aeronave conduzida numa área em que a segurança de terceiros em terra possa ficar comprometida em caso de emergência ou, conforme determinado pela autoridade competente do local em que é realizada a operação, qualquer operação comercial especializada de uma aeronave que, devido à sua natureza específica e ao contexto local em que é realizada, representa um risco elevado, nomeadamente para terceiros em terra;
 
-9) «Voo de iniciação», qualquer operação realizada contra remuneração ou outro tipo de retribuição, que consista numa viagem aérea de curta duração, tendo em vista atrair novos formandos ou novos membros, proposta por uma organização de formação referida no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0001)) ou por uma organização criada com o objetivo de promover os desportos aeronáuticos ou a aviação de recreio;
+9) «Voo de iniciação», qualquer operação realizada contra remuneração ou outro tipo de retribuição, que consista numa viagem aérea de curta duração, tendo em vista atrair novos formandos ou novos membros, proposta por uma organização de formação referida no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0001)) ou por uma organização criada com o objetivo de promover os desportos aeronáuticos ou a aviação de recreio;
 
 10) «Voo de competição», qualquer atividade aérea em que a aeronave é utilizada em corridas ou competições aéreas, incluindo os casos em que aeronave é utilizada nos treinos de corridas ou competições aéreas e nas deslocações para e desde o local de realização dessas corridas ou competições;
 
@@ -54,6 +54,8 @@ b) Realizar qualquer operação em que uma pessoa se encontre em risco de saúde
 
 i) necessite de ser socorrida ou abastecida; ou
 
-ii) as pessoas, os animais ou o equipamento têm de ser transportados de/para um local de operações VEMS.
+ii) as pessoas, os animais ou o equipamento têm de ser transportados de/para um local de operações VEMS;
+
+15) «Giroplano», um tipo de aeronave de asas rotativas, cuja sustentação em voo se obtém devido a reações aerodinâmicas sobre até dois rotores que giram livremente em torno de eixos aproximadamente verticais.
 
 O anexo I inclui outras definições para efeitos dos anexos II a [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) VIII**◄**.

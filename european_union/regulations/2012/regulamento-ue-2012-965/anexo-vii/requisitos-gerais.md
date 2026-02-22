@@ -90,19 +90,19 @@ a) O piloto-comandante deve cumprir o disposto na legislação, na regulamentaç
 
 b) O piloto-comandante deve conhecer a legislação, a regulamentação e os procedimentos pertinentes para o desempenho das suas funções, prescritos para as zonas a sobrevoar, os aeródromos ou locais de operação a utilizar e os sistemas de ajuda à navegação aérea associados, conforme previsto no anexo IV, ponto 1.a, do Regulamento (CE) n.º 216/2008.
 
-Só é permitido efetuar operações de rolagem de aviões na área de movimento de um aeródromo se a pessoa aos comandos:
+Só é permitido efetuar operações de rolagem de aviões ou giroplanos na área de movimento de um aeródromo se a pessoa aos comandos:
 
 a) For um piloto devidamente qualificado; ou
 
-b) Tiver sido designada pelo operador; e
+b) Tiver sido designada pelo operador; e:
 
-1) Tiver formação em matéria de operações de rolagem de aviões;
+1) Tiver formação em matéria de operações de rolagem de aviões ou de giroplanos;
 
 2) Tiver formação para utilizar o radiotelefone, caso seja necessário utilizar radiocomunicações;
 
-3) Tiver recebido formação no que respeita à configuração do aeródromo, caminhos de circulação, sinalização, balizas, luzes, sinais e instruções do controlo do tráfego aéreo, fraseologia e procedimentos; e
+3) Tiver recebido formação no que respeita à configuração do aeródromo, caminhos de circulação, sinalização, balizas, luzes, sinais e instruções de controlo do tráfego aéreo, fraseologia e procedimentos; e
 
-4) Estiver apta a cumprir as normas operacionais requeridas para a segurança da circulação do avião no aeródromo.
+4) Estiver apta a cumprir as normas operacionais requeridas para a segurança da circulação do avião ou do giroplano no aeródromo.
 
 O rotor de um helicóptero só deve ser ativado para realizar voos com um piloto qualificado aos comandos.
 
@@ -178,6 +178,6 @@ a) Pode ser estabelecida uma lista de equipamento mínimo (MEL), tendo em conta 
 
 2) Deve ser elaborado um documento para cada aeronave, tendo em conta as condições operacionais e de manutenção pertinentes estabelecidas pelo operador; e
 
-3) A MEL deve basear-se na lista de equipamento mínimo de referência (MMEL), conforme definido nos dados estabelecidos em conformidade com o Regulamento (CE) n.º 748/2012 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0104)), e não deve ser menos restritiva do que a MMEL;
+3) A MEL deve basear-se na lista de equipamento mínimo de referência (MMEL), conforme definido nos dados estabelecidos em conformidade com o Regulamento (CE) n.º 748/2012 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0104)), e não deve ser menos restritiva do que a MMEL;
 
 b) A MEL e as suas alterações devem ser notificadas à autoridade competente.

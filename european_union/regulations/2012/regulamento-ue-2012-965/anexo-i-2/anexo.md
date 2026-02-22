@@ -92,7 +92,7 @@ b) Para as operações de aproximação em circuito, até se atingir a altitude/
 
 ►M1 29. ◄ «Tripulante», uma pessoa designada por um operador para desempenhar funções a bordo de uma aeronave;
 
-►M1 30. ◄ «Fases críticas de voo», no caso dos aviões, a corrida de descolagem, a trajetória de descolagem do voo, a aproximação final, a aproximação falhada, a aterragem, incluindo a corrida de aterragem, e quaisquer outras fases de um voo conforme determinado pelo piloto-comandante ou comandante;
+►M1 30. ◄ «Fases críticas de voo», no caso dos [**►M32**](http://publications.europa.eu/resource/celex/32025R0133) aviões**◄**, a corrida de descolagem, a trajetória de descolagem do voo, a aproximação final, a aproximação falhada, a aterragem, incluindo a corrida de aterragem, e quaisquer outras fases de um voo conforme determinado pelo piloto-comandante ou comandante;
 
 31. «Fases críticas de voo»:
 
@@ -274,7 +274,7 @@ a) Uma área em que:
 
 i) não é possível efetuar com segurança uma aterragem forçada dado o terreno ser inadequado, ou
 
-ii) os ocupantes do helicóptero ou da VCA não podem ser adequadamente protegidos dos elementos naturais; ou
+ii) os ocupantes [**►M32**](http://publications.europa.eu/resource/celex/32025R0133) da aeronave de asas rotativas**◄** ou da VCA não podem ser adequadamente protegidos dos elementos naturais; ou
 
 iii) a intervenção/capacidade de busca e salvamento não é consistente com o tipo de exposição esperada, ou
 
@@ -386,7 +386,7 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 a) É possível efetuar uma aterragem forçada em segurança;
 
-b) Os ocupantes do helicóptero ou da VCA podem ser protegidos dos elementos naturais; e
+b) Os ocupantes [**►M32**](http://publications.europa.eu/resource/celex/32025R0133) da aeronave de asas rotativas**◄** ou da VCA podem ser protegidos dos elementos naturais; e
 
 c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de exposição previsto;
 
@@ -426,7 +426,7 @@ c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de 
 
 95-B. «Sistema de dispositivo simples de transporte de pessoal (“PCDS” simples)», um PCDS que cumpre as seguintes condições:
 
-a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0005));
+a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 b) Foi concebido para alojar uma única pessoa (por exemplo, um operador de guincho ou gancho, um técnico especializado ou um fotógrafo) no interior da cabina, ou duas pessoas, no máximo, no exterior da cabina;
 
@@ -466,7 +466,7 @@ b) de VCA (RTODRV), a distância horizontal necessária desde o início da desco
 
 103-A. «Especificação RNP (desempenho de navegação exigido)», especificação de navegação para operações PBN que inclui um requisito de vigilância e alerta a bordo do desempenho de navegação;
 
-103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0006));
+103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 103-C. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
 

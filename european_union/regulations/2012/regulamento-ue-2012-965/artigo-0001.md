@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1. O presente regulamento estabelece regras pormenorizadas para as operações de transporte aéreo com aviões e helicópteros, incluindo inspeções na plataforma de estacionamento às aeronaves de operadores sob a supervisão de segurança de outro Estado, quando da aterragem em aeródromos localizados no território abrangido pelas disposições dos Tratados.
+1. O presente regulamento estabelece regras pormenorizadas para as operações de transporte aéreo com aviões e [**►M32**](http://publications.europa.eu/resource/celex/32025R0133) aeronaves de asas rotativas**◄**, incluindo inspeções na plataforma de estacionamento às aeronaves de operadores sob a supervisão de segurança de outro Estado, quando da aterragem em aeródromos localizados no território abrangido pelas disposições dos Tratados.
 
 1-A. O presente regulamento estabelece regras detalhadas relativas a operações de mobilidade aérea inovadora em conformidade com regras de voo visual diurnas realizadas com a superfície à vista numa aeronave tripulada de piloto único com capacidade de descolagem e aterragem vertical nos termos do artigo 2.º, n.º 1, alínea b), subalíneas i) e ii), do Regulamento (UE) 2018/1139.
 
@@ -15,3 +15,11 @@
 6. O presente regulamento não se aplica às operações aéreas com dirigíveis.
 
 7. O presente regulamento não se aplica às operações aéreas com balões e planadores. Não obstante, em relação a essas operações aéreas com balões, com exceção dos balões a gás cativos, e aos planadores, aplicam-se os requisitos do artigo 3.º em matéria de supervisão.
+
+8.
+
+O presente regulamento não se aplica às seguintes operações realizadas com giroplanos:
+
+a) Operações comerciais, à exceção das operações especificadas no artigo 6.º, n.º 4-A;
+
+b) Operações realizadas de acordo com as regras de voo por instrumentos.

@@ -94,6 +94,12 @@ a) estabelecido procedimentos operacionais para minimizar as consequências de u
 
 b) informado todos os tripulantes e técnicos especializados a bordo sobre os procedimentos a aplicar em caso de aterragem forçada.
 
+No caso dos voos realizados a uma altura inferior a 150 m (500 pés) sobre zonas pouco povoadas, com giroplanos que não tenham capacidade para manter o nível do voo em caso de falha de um motor crítico, o piloto-comandante deve ter:
+
+a) Estabelecido procedimentos operacionais que minimizem as consequências de uma falha de motor; e
+
+b) Informado todos os tripulantes e técnicos especializados a bordo sobre os procedimentos a aplicar em caso de aterragem forçada.
+
 a) O piloto-comandante pode operar uma aeronave sobre zonas densamente povoadas se:
 
 1) O helicóptero estiver certificado na categoria A ou B; e

@@ -42,13 +42,15 @@ ii) VEMS.
 
 4. Os operadores de aviões e helicópteros diferentes dos aviões e helicópteros a motor complexos, que efetuam operações de transporte não comercial, incluindo operações não comerciais especializadas, devem operar as aeronaves em conformidade com o disposto no anexo VII.
 
+4-A. Os operadores de giroplanos envolvidos em operações não comerciais realizadas segundo regras de voo visual devem operar a aeronave em conformidade com o disposto no anexo VII.
+
 5.
 
 Em caso de realização de formação de voo dentro ou fora do território da União, as organizações de formação que têm o seu estabelecimento principal num Estado-Membro e mencionadas no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 devem utilizar:
 
 a) Aviões e helicópteros a motor complexos, em conformidade com as disposições do anexo VI;
 
-b) Outros aviões e helicópteros, em conformidade com o disposto no anexo VII;
+b) Outros aviões e [**►M32**](http://publications.europa.eu/resource/celex/32025R0133) aeronave de asas rotativas**◄**, em conformidade com o disposto no anexo VII;
 
 c) VCA em conformidade com os requisitos nos termos do anexo IX.
 

@@ -12,9 +12,9 @@ d) A autoridade competente avalia todos os meios de conformidade alternativos pr
 
 1) Da secção ORO.GEN.120, alínea b, do anexo III (Parte-ORO) do presente regulamento;
 
-2) No que respeita aos balões, da secção BOP.ADD.010 do anexo II (Parte-BOP) do Regulamento (UE) 2018/395 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0007)); ou
+2) No que respeita aos balões, da secção BOP.ADD.010 do anexo II (Parte-BOP) do Regulamento (UE) 2018/395 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0007)); ou
 
-3) No que respeita aos planadores, da secção SAO.DEC.100, alínea c), do anexo II (Parte-SAO) do Regulamento de Execução (UE) 2018/1976 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0008));
+3) No que respeita aos planadores, da secção SAO.DEC.100, alínea c), do anexo II (Parte-SAO) do Regulamento de Execução (UE) 2018/1976 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0008));
 
 1) Notificar o requerente de que os meios de conformidade alternativos podem ser aplicados e, se for caso disso, alterar a aprovação, a autorização ou o certificado de operação especializada do requerente em conformidade; bem como
 
@@ -30,13 +30,23 @@ a) Em caso de problemas graves com a aplicação do Regulamento (CE) n.º 216/20
 
 b) A autoridade competente fornece à Agência as informações pertinentes do ponto de vista da segurança que constem de anteriores relatórios de ocorrência.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0009)), a autoridade competente deve implantar um sistema de recolha, análise e divulgação adequadas das informações de segurança;
+c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
+
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0009)), a autoridade competente deve implantar um sistema de recolha, análise e divulgação adequadas das informações de segurança;
 
 b) A Agência implanta um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornece sem demora aos Estados-Membros e à Comissão todas as informações, incluindo as recomendações formuladas ou medidas corretivas a adotar que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com os produtos, peças, dispositivos, pessoas ou organizações abrangidos pelo Regulamento (CE) n.º 216/2008 e pelas suas regras de execução;
 
 c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para resolver o problema de segurança;
 
 d) As medidas tomadas ao abrigo da alínea c) são imediatamente notificadas a todas as pessoas ou organizações abrangidas pelo disposto no Regulamento (CE) n.º 216/2008 e nas suas regras de execução. A autoridade competente notifica também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, os outros Estados-Membros aos quais essas medidas digam respeito.
+
+a) A autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas de informações relacionadas com incidentes e vulnerabilidades de segurança da informação com potencial impacto na segurança da aviação que sejam comunicadas pelas organizações. Tal deve ser feito em coordenação com quaisquer outras autoridades pertinentes responsáveis pela segurança da informação ou pela cibersegurança no Estado-Membro, a fim de aumentar a coordenação e a compatibilidade dos sistemas de comunicação de informações.
+
+b) A Agência deve implementar um sistema para analisar adequadamente quaisquer informações relevantes em matéria de segurança recebidas em conformidade com a secção ARO.GEN.125, alínea c), e, sem demora injustificada, fornecer aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a tomar, necessárias para reagir atempadamente a um incidente ou vulnerabilidade de segurança da informação com potencial impacto na segurança da aviação que envolva produtos, peças, equipamentos não instalados, pessoas ou organizações abrangidas pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução.
+
+c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para fazer face ao potencial impacto na segurança da aviação do incidente ou da vulnerabilidade de segurança da informação.
+
+d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou organizações visadas, nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente do Estado-Membro deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, as autoridades competentes dos outros Estados-Membros em causa.
 
 a) A autoridade competente estabelece e mantém um sistema de gestão que deve, no mínimo, incluir:
 
@@ -56,6 +66,8 @@ c) A autoridade competente deve estabelecer procedimentos para participação nu
 
 d) Para efeitos de normalização, é disponibilizada à Agência uma cópia dos procedimentos inerentes ao sistema de gestão e das respetivas alterações.
 
+e) Além dos requisitos constantes da alínea a), o sistema de gestão estabelecido e mantido pela autoridade competente deve cumprir o disposto no anexo I (parte IS.AR) do Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) Os Estados-Membros apenas devem atribuir as funções relacionadas com a certificação inicial, [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) a autorização de operação especializada**◄** ou a supervisão contínua das pessoas ou organizações abrangidas pelo disposto no Regulamento (CE) n.º 216/2008 e pelas suas regras de execução a entidades qualificadas. Aquando da atribuição de funções, a autoridade competente deve certificar-se de que:
 
 1) Dispõe de um sistema de avaliação inicial e contínua do cumprimento do disposto no anexo V do Regulamento (CE) n.º 216/2008 pela entidade qualificada.
@@ -73,6 +85,14 @@ iv) a correspondente cobertura das responsabilidades, e
 v) a proteção das informações recolhidas no desempenho dessas funções;
 
 b) A autoridade competente assegura que o processo de auditoria interna e de gestão dos riscos em matéria de segurança requerido pela secção ARO.GEN.200, alínea a), subalínea 4, abrange todas as funções de certificação, [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) de autorização**◄** e de supervisão contínua desempenhadas em seu nome.
+
+c) No que diz respeito à certificação e supervisão da conformidade da organização com a secção ORO.GEN.200A, a autoridade competente pode atribuir tarefas a entidades qualificadas em conformidade com a alínea a) ou a qualquer autoridade pertinente responsável pela segurança da informação ou pela cibersegurança no Estado-Membro. Aquando da atribuição de tarefas, a autoridade competente deve certificar-se de que:
+
+(1) todos os aspetos relacionados com a segurança da aviação são coordenados e tidos em conta pela entidade qualificada ou pela autoridade pertinente;
+
+(2) os resultados das atividades de certificação e supervisão realizadas pela entidade qualificada ou pela autoridade pertinente estão integrados nos processos globais de certificação e supervisão da organização;
+
+(3) o seu próprio sistema de gestão da segurança da informação, estabelecido em conformidade com a secção ARO.GEN.200, alínea e), abrange todas as tarefas de certificação e supervisão contínua realizadas em seu nome.
 
 a) A autoridade competente institui um sistema que lhe permita identificar as alterações que afetam a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem, conforme definidas no Regulamento (CE) n.º 216/2008 e nas suas regras de execução. Esse sistema deve permitir-lhe tomar todas as medidas adequadas para garantir a adequação e a eficácia do seu sistema de gestão;
 
@@ -142,6 +162,8 @@ e) Se a atividade de uma pessoa ou organização envolver mais do que um Estado-
 
 f) A autoridade competente recolhe e trata todas as informações que considerar úteis para a atividade de supervisão, nomeadamente para efeitos de inspeções na plataforma de estacionamento e de inspeções sem aviso prévio.
 
+g) No que respeita à certificação e supervisão da conformidade da organização com o disposto na secção ORO.GEN.200A, para além de cumprir o disposto nas alíneas a) a f) da presente secção, a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do anexo II do Regulamento de Execução (UE) 2023/203, na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+
 a) A autoridade competente estabelece e mantém um programa de supervisão, que inclui as atividades de supervisão previstas nas secções ARO.GEN.300 e ARO.RAMP;
 
 b) No caso das organizações certificadas pela autoridade competente, o programa de supervisão deve ser elaborado tendo em conta a natureza específica da organização, a complexidade das suas atividades e os resultados obtidos no quadro de atividades de certificação e/ou de supervisão previstos nas secções ARO.GEN e ARO.RAMP, e basear-se na avaliação dos riscos associados. O programa deve incluir, no quadro de cada ciclo de planeamento da supervisão:
@@ -184,6 +206,16 @@ c) No que respeita às alterações que não requerem a aprovação prévia, a a
 
 2) Em caso de constatações de nível 1 ou 2, toma medidas nos termos da secção ARO.GEN.350.
 
+a) No que diz respeito às alterações geridas e notificadas à autoridade competente em conformidade com o procedimento estabelecido na secção IS.I.OR.255, alínea a), do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos na secção ARO.GEN.300. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com a secção ARO.GEN.350.
+
+b) No que diz respeito a outras alterações que requeiram um pedido de aprovação em conformidade com a secção IS.I.OR.255, alínea b), do anexo II (parte IS.I.OR), do Regulamento de Execução (UE) 2023/203:
+
+(1) ao receber o pedido de alteração, a autoridade competente deve verificar a conformidade da organização com os requisitos aplicáveis antes de emitir a aprovação;
+
+(2) a autoridade competente deve estabelecer as condições em que a organização pode operar durante a aplicação da alteração;
+
+(3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
+
 a) Após receber uma declaração de uma organização que realiza ou pretenda realizar atividades para as quais seja prescrita uma declaração, a autoridade competente deve verificar se essa declaração contém todas as informações exigidas:
 
 1) Nos termos da secção ORO.DEC.100 do anexo III (Parte-ORO) do presente regulamento;
@@ -224,7 +256,7 @@ ii) avalia e aprova as medidas corretivas e o plano de execução proposto pela 
 
 e) Sem prejuízo da adoção de medidas de fiscalização adicionais, se, em cumprimento do disposto na secção ARO.GEN.300, alínea d), se a autoridade de um Estado-Membro identificar casos de não conformidade com os requisitos aplicáveis do Regulamento (CE) n.º 216/2008 e as suas regras de execução, por parte de uma organização certificada [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) ou autorizada**◄** [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) ou que declara a sua atividade à**◄**pela autoridade competente de outro Estado-Membro ou pela Agência, deve informar essa autoridade competente e indicar o nível da constatação.
 
-a) Se, no âmbito da supervisão ou por quaisquer outros meios, a autoridade competente responsável pela supervisão nos termos da secção ARO.GEN.300, alínea a), encontrar provas do incumprimento dos requisitos aplicáveis por parte de um titular de uma licença, certificado, qualificação ou atestado emitido nos termos do Regulamento (CE) n.º 216/2008 e das suas regras de execução, a autoridade competente aplica o disposto no anexo VI (Parte-ARA), secção ARA.GEN.355, alíneas a) a d), do [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) Regulamento (UE) n.º 1178/2011**◄** da Comissão ([^10^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0010));
+a) Se, no âmbito da supervisão ou por quaisquer outros meios, a autoridade competente responsável pela supervisão nos termos da secção ARO.GEN.300, alínea a), encontrar provas do incumprimento dos requisitos aplicáveis por parte de um titular de uma licença, certificado, qualificação ou atestado emitido nos termos do Regulamento (CE) n.º 216/2008 e das suas regras de execução, a autoridade competente aplica o disposto no anexo VI (Parte-ARA), secção ARA.GEN.355, alíneas a) a d), do [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) Regulamento (UE) n.º 1178/2011**◄** da Comissão ([^10^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0010));
 
 b) Se, no âmbito da supervisão ou por quaisquer outros meios, forem encontradas provas da não conformidade com os requisitos aplicáveis por parte de uma pessoa abrangida pelas disposições do Regulamento (CE) n.º 216/2008 e pelas suas regras de execução e que não seja titular de uma licença, certificado, qualificação ou atestado emitido de acordo com o disposto no mesmo regulamento e nas suas regras de execução, a autoridade competente que tiver detetado a não conformidade toma todas as medidas de fiscalização necessárias para evitar a manutenção da não conformidade.
 

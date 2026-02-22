@@ -324,6 +324,8 @@ b) Os mínimos de operação do aeródromo selecionados são coerentes com todos
 
 4) A qualificação da tripulação de voo.
 
+Antes de iniciar uma aproximação para aterragem, o piloto-comandante deve certificar-se de que, em face das informações de que dispõe, tanto as condições meteorológicas do aeródromo ou local de operação como as condições da pista que pretende utilizar permitem realizar uma aproximação, uma aterragem ou uma aproximação falhada em segurança.
+
 a) Se o RVR de controlo da pista a utilizar para aterragem for inferior a 550 m (ou qualquer valor inferior estabelecido de acordo com uma aprovação ao abrigo da SPA.LVO), não será prosseguida uma operação de aproximação por instrumentos:
 
 1) Uma vez ultrapassado o ponto em que o avião esteja a 1 000 pés acima da elevação do aeródromo; ou

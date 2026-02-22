@@ -1,6 +1,6 @@
 #### CERTIFICAÇÃO COMO OPERADOR AÉREO
 
-a) Sem prejuízo do Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0080)), antes de iniciar operações CAT com aviões ou helicópteros ou operações IAM com VCA, o operador deve solicitar e obter um COA emitido pela autoridade competente.
+a) Sem prejuízo do Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0080)), antes de iniciar operações CAT com aviões ou helicópteros ou operações IAM com VCA, o operador deve solicitar e obter um COA emitido pela autoridade competente.
 
 b) Para tal, o operador deve fornecer à autoridade competente as seguintes informações:
 
@@ -20,7 +20,7 @@ b) Para tal, o operador deve fornecer à autoridade competente as seguintes info
 
 c) Os requerentes devem demonstrar à autoridade competente que:
 
-1) as operações CAT com aviões e helicópteros cumprem os requisitos essenciais do anexo V do Regulamento (UE) 2018/1139, do presente anexo (parte ORO), do anexo IV (parte CAT) e do anexo V (parte SPA) do presente regulamento, bem como do anexo I (parte 26) do Regulamento (UE) 2015/640 ([^17^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0081));
+1) as operações CAT com aviões e helicópteros cumprem os requisitos essenciais do anexo V do Regulamento (UE) 2018/1139, do presente anexo (parte ORO), do anexo IV (parte CAT) e do anexo V (parte SPA) do presente regulamento, bem como do anexo I (parte 26) do Regulamento (UE) 2015/640 ([^17^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0081));
 
 1-A) para as operações IAM com VCA, cumprem os requisitos essenciais do anexo V do Regulamento (UE) 2018/1139, do presente anexo III (parte ORO), do anexo V (parte SPA) e do anexo IX (parte IAM) do presente regulamento, bem como do anexo I (parte 26) do Regulamento (UE) 2015/640;
 

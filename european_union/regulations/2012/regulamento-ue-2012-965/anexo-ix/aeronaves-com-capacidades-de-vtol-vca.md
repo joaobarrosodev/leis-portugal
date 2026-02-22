@@ -140,7 +140,7 @@ d) O operador IAM deve conservar e manter atualizada a documentação de que con
 
 e) Mediante decisão da autoridade competente, o operador IAM deve disponibilizar todos os registos do equipamento de registo que tenham sido conservados.
 
-f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 ([^23^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0105)) e no Regulamento (UE) 2016/679 ([^24^](http://publications.europa.eu/resource/cellar/7f931dde-5140-11f0-a9d0-01aa75ed71a1.0020.02/DOC_2#E0106)):
+f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 ([^23^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0105)) e no Regulamento (UE) 2016/679 ([^24^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0106)):
 
 1) exceto para assegurar a operacionalidade do equipamento de registo, os registos sonoros não devem ser divulgados ou utilizados, a menos que estejam preenchidas todas as seguintes condições:
 
