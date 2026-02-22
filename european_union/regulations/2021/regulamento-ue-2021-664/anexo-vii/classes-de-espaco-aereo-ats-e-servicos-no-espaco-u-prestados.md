@@ -5,16 +5,16 @@ O presente apêndice tem por objetivo apresentar de forma concisa os serviços r
 | Classe | Tipo de voo | Permitido no espaço aéreo «U» | Serviços no espaço aéreo «U» por PSE-U |
 | --- | --- | --- | --- |
 | A | Apenas IFR | Não sem reconfiguração dinâmica do espaço aéreo |  |
-| UAS [(^1^)](http://publications.europa.eu/resource/cellar/ec898acf-260d-11ec-bd8e-01aa75ed71a1.0002.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS |  |
+| UAS [(^1^)](http://publications.europa.eu/resource/cellar/0e5baec7-27b1-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS |  |
 | B, C e D | IFR e VFR | Não sem reconfiguração dinâmica do espaço aéreo |  |
-| UAS [(^1^)](http://publications.europa.eu/resource/cellar/ec898acf-260d-11ec-bd8e-01aa75ed71a1.0002.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS |  |
+| UAS [(^1^)](http://publications.europa.eu/resource/cellar/0e5baec7-27b1-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS |  |
 | E | IFR | Não sem reconfiguração dinâmica do espaço aéreo |  |
 | VFR | Sim, sob reserva de partilha de posição com PSE-U | Nulo |  |
-| UAS [(^1^)](http://publications.europa.eu/resource/cellar/ec898acf-260d-11ec-bd8e-01aa75ed71a1.0002.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS e VFR |  |
+| UAS [(^1^)](http://publications.europa.eu/resource/cellar/0e5baec7-27b1-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS e VFR |  |
 | F | IFR | Sim, sob reserva de partilha de posição com PSE-U | Nulo |
 | VFR | Sim, sob reserva de partilha de posição com PSE-U | Nulo |  |
-| UAS [(^1^)](http://publications.europa.eu/resource/cellar/ec898acf-260d-11ec-bd8e-01aa75ed71a1.0002.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS, IFR e VFR |  |
+| UAS [(^1^)](http://publications.europa.eu/resource/cellar/0e5baec7-27b1-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS, IFR e VFR |  |
 | G | IFR | Sim, sob reserva de partilha de posição com PSE-U | Nulo |
 | VFR | Sim, sob reserva de partilha de posição com PSE-U | Nulo |  |
-| UAS [(^1^)](http://publications.europa.eu/resource/cellar/ec898acf-260d-11ec-bd8e-01aa75ed71a1.0002.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS, IFR e VFR |  |
+| UAS [(^1^)](http://publications.europa.eu/resource/cellar/0e5baec7-27b1-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0001) | Sim | Autorização de voo de UAS Informação de tráfego sobre UAS, IFR e VFR |  |
 | (^1^) Exceto UAS a voar de acordo com as regras de voo por instrumentos. |  |  |  |

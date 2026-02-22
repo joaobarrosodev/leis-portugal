@@ -14,7 +14,7 @@ d) São capazes de comunicar ocorrências em conformidade com a secção ATM/ANS
 
 e) Aplicam e mantêm um sistema de gestão em conformidade com a subparte B do anexo III do Regulamento de Execução (UE) 2017/373;
 
-f) Aplicam e mantêm um sistema de gestão da segurança contra atos ilícitos em conformidade com a secção ATM/ANS.OR.D.010 da subparte D do anexo III do Regulamento de Execução (UE) 2017/373;
+f) Implementar e manter um sistema de gestão da segurança em conformidade com a secção ATM/ANS.OR.D.010 do anexo III, subparte D, do Regulamento de Execução (UE) 2017/373, e um sistema de gestão da segurança da informação em conformidade com o anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203;
 
 g) Conservam, por um período de, pelo menos, 30 dias, informações e dados operacionais registados, pertinentes para a investigação de acidentes e incidentes, até que seja evidente que deixarão de ser necessários;
 

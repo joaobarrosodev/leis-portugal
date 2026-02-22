@@ -22,4 +22,6 @@ i) Efetuar auditorias, avaliações, investigações e inspeções aos prestador
 
 j) Ter em conta os devidos níveis de desempenho de segurança na definição dos requisitos para cada espaço aéreo «U» que tenha sido objeto de uma avaliação do risco para o espaço aéreo na aceção do artigo 3.º, n.º 1;
 
-k) Monitorizar e avaliar regularmente os níveis de desempenho em matéria de segurança e utilizar os resultados, nomeadamente na sua supervisão baseada no risco.
+k) Monitorizar e avaliar regularmente os níveis de desempenho em matéria de segurança e utilizar os resultados, nomeadamente na sua supervisão baseada no risco;
+
+l) Estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o anexo I (parte IS.AR) do Regulamento de Execução (UE) 2023/203.
