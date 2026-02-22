@@ -488,7 +488,7 @@ A torre de controlo do aeródromo deve selecionar a pista em uso para a descolag
 
 (b) Os procedimentos aplicáveis no início e na continuação das operações de baixa visibilidade devem ser estabelecidos em conformidade com a secção ATS.OR.110 e aprovados pela autoridade competente.
 
-(a) [**►M8**](http://publications.europa.eu/resource/celex/32024R0403) A operação de voos VFR especiais no interior de uma zona de controlo está sujeita a autorização ATC. Salvo autorização em contrário da autoridade competente para os helicópteros em casos especiais, tais como, mas não exclusivamente, as operações policiais, médicas, de busca e salvamento e os voos de combate a incêndios, aplicam-se as seguintes condições adicionais:**◄**
+(a) [**►M9**](http://publications.europa.eu/resource/celex/32024R0403) A operação de voos VFR especiais no interior de uma zona de controlo está sujeita a autorização ATC. Salvo autorização em contrário da autoridade competente para os helicópteros em casos especiais, tais como, mas não exclusivamente, as operações policiais, médicas, de busca e salvamento e os voos de combate a incêndios, aplicam-se as seguintes condições adicionais:**◄**
 
 (1) Esses voos VFR especiais só podem ser efetuados durante o dia, salvo autorização em contrário da autoridade competente;
 

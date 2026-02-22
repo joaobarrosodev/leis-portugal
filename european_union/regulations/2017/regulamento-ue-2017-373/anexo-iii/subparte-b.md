@@ -36,6 +36,8 @@ f) No seu sistema de gestão, o prestador de serviços deve estabelecer interfac
 
 g) Caso o prestador de serviços seja também titular de um certificado de operador de aeródromo, deve certificar-se de que o sistema de gestão abrange todas as atividades incluídas no âmbito dos seus certificados.
 
+Para além do sistema de gestão referido no ponto ATM/ANS.OR.B.005, o prestador de serviços deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) O prestador de serviços deve utilizar procedimentos que permitam gerir, avaliar e, se necessário, atenuar o impacto das alterações nos seus sistemas funcionais em conformidade com os pontos ATM/ANS.OR.A.045, ATM/ANS.OR.C.005, ATS.OR.205 e ATS.OR.210, conforme aplicável.
 
 b) Os procedimentos a que se refere a alínea a) ou as eventuais alterações materiais a esses procedimentos:

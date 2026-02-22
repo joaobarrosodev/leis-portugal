@@ -6,7 +6,7 @@ A presente subparte estabelece os requisitos a cumprir pelos prestadores de serv
 
 i) estabelecer os objetivos e metas globais dos serviços de navegação aérea e de gestão do fluxo de tráfego aéreo, bem como a sua estratégia para os atingir de forma coerente com qualquer eventual plano geral a mais longo prazo do prestador de serviços de navegação aérea ou de gestão do fluxo de tráfego aéreo e com as disposições aplicáveis do direito da União relativas ao desenvolvimento da infraestrutura ou de outra tecnologia;
 
-ii) incluir objetivos de desempenho em termos de segurança, capacidade, ambiente e custo-eficiência, conforme aplicável nos termos do Regulamento de Execução (UE) n.º 390/2013 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/7aec839c-569d-11f0-a9d0-01aa75ed71a1.0020.02/DOC_1#E0011)).
+ii) incluir objetivos de desempenho em termos de segurança, capacidade, ambiente e custo-eficiência, conforme aplicável nos termos do Regulamento de Execução (UE) n.º 390/2013 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/fefc0a58-1cfd-11f1-8c3a-01aa75ed71a1.0002.02/DOC_1#E0011)).
 
 2) As informações enumeradas no ponto 1), subalíneas i) e ii), devem ser coerentes com o plano de desempenho a que se refere o artigo 11.º do Regulamento (CE) n.º 549/2004 e, no que diz respeito aos dados de segurança, deve ser coerente com o Programa de Segurança do Estado a que se refere a norma 3.1.1 do anexo 19 da Convenção de Chicago, na sua primeira edição de julho de 2013.
 
@@ -28,21 +28,21 @@ Os prestadores de serviços de navegação aérea e de gestão do fluxo de tráf
 
 a) Os prestadores de serviços de navegação aérea e de gestão do fluxo de tráfego aéreo e o gestor da rede devem, como parte integrante do seu sistema de gestão, tal como previsto no ponto ATM/ANS.OR.B.005, estabelecer um sistema de gestão da segurança da aviação a fim de garantir:
 
-1) A proteção das suas instalações e pessoal por forma a prevenir interferências ilícitas na prestação de serviços;
+(1) A proteção das suas instalações e pessoal por forma a prevenir interferências ilícitas na prestação de serviços;
 
-2) A proteção dos dados operacionais que recebem, produzem ou, de outro modo, utilizam por forma a que o acesso esteja limitado unicamente às pessoas autorizadas.
+(2) A proteção dos dados operacionais que recebem, produzem ou, de outro modo, utilizam por forma a que o acesso esteja limitado unicamente às pessoas autorizadas.
 
-b) O sistema de gestão da segurança da aviação deve estabelecer:
+b) O sistema de gestão da segurança deve estabelecer:
 
-1) Os procedimentos relacionados com a avaliação e a atenuação dos riscos para a segurança, o controlo e o reforço da segurança, as avaliações da segurança e a difusão de ensinamentos;
+(1) O processo e os procedimentos relacionados com a avaliação e a mitigação dos riscos para a segurança, o controlo e o reforço da segurança, as avaliações da segurança e a difusão de ensinamentos;
 
-2) Os meios para detetar falhas da segurança e alertar o pessoal através de avisos adequados;
+(2) Os meios para identificar, monitorizar e detetar falhas da segurança e alertar o pessoal através de avisos adequados;
 
-3) Os meios para circunscrever os efeitos de falhas na segurança e identificar ações de recuperação e procedimentos de atenuação dos riscos a fim de prevenir a repetição de ocorrências.
+(3) Os meios para controlar os efeitos de falhas na segurança e identificar ações de recuperação e procedimentos de mitigação dos riscos a fim de prevenir a repetição de ocorrências.
 
 c) Os prestadores de serviços de navegação aérea e de gestão do fluxo de tráfego aéreo e o gestor da rede devem assegurar a credenciação de segurança do seu pessoal, se adequado, bem como coordenar-se com as autoridades civis e militares relevantes para assegurar a proteção das suas instalações, pessoal e dados.
 
-d) Os prestadores de serviços de navegação aérea e de gestão do fluxo de tráfego aéreo e o gestor da rede devem tomar as medidas necessárias para proteger os respetivos sistemas, componentes em utilização e dados e evitar pôr em perigo a rede defendendo-a das ameaças à segurança das informações e aos ciberataques, que podem intervir ilicitamente na prestação dos seus serviços.
+d) Os aspetos relacionados com a segurança da informação devem ser geridos em conformidade com o ponto ATM/ANS.OR.B.005A.
 
 Os prestadores de serviços de navegação aérea e de serviços de gestão do fluxo de tráfego aéreo devem estar em condições de satisfazer as suas obrigações financeiras, nomeadamente suportar os custos de exploração, fixos e variáveis, e os custos de investimento de capitais. Devem utilizar um sistema de contabilidade de custos adequado. Devem demonstrar a sua capacidade através do plano anual a que se refere o ponto ATM/ANS.OR.D.005, alínea b), bem como através dos balanços e contas, tal como aplicável nos termos do seu estatuto jurídico, e submeter-se regularmente a uma auditoria financeira independente.
 

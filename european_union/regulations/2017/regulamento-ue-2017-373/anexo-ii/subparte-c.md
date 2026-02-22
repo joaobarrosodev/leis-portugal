@@ -50,6 +50,8 @@ iii) os resultados das medidas adotadas correspondem aos resultados esperados da
 
 c) As autoridades competentes devem, com base nos elementos de prova à sua disposição, monitorizar a conformidade permanente com os requisitos aplicáveis do presente regulamento dos prestadores de serviços sob a sua supervisão.
 
+d) No que respeita à certificação e supervisão da conformidade da organização com o disposto no ponto ATM/ANS.OR.B.005A, para além de cumprir o disposto nas alíneas a) a c) do presente ponto, a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do anexo II do Regulamento de Execução (UE) 2023/203, na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+
 a) A autoridade competente deve estabelecer e atualizar anualmente um programa de supervisão, tendo em conta a natureza específica dos prestadores de serviços, a complexidade das suas atividades e os resultados obtidos no quadro de atividades de certificação e/ou de supervisão anteriores e basear-se na avaliação dos riscos associados. Este programa deve incluir a realização de auditorias, que devem:
 
 1) Abranger todos os domínios que possam suscitar preocupações de segurança, com especial incidência naqueles em que foram identificados problemas;
@@ -105,6 +107,16 @@ c) Para que um prestador de serviços possa implementar alterações ao seu sist
 1) Notificar o prestador de serviços da não conformidade e solicitar alterações adicionais;
 
 2) No caso de constatações de nível 1 e de nível 2, agir em conformidade com o ponto ATM/ANS.AR.C.050.
+
+a) No que diz respeito às alterações geridas e notificadas à autoridade competente em conformidade com o procedimento estabelecido na secção IS.I.OR.255, alínea a), do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos no ponto ATM/ANS.AR.C.010. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com o ponto ATM/ANS.AR.C.050.
+
+b) No que diz respeito a outras alterações que requeiram um pedido de aprovação em conformidade com a secção IS.I.OR.255, alínea b), do anexo II (parte IS.I.OR), do Regulamento de Execução (UE) 2023/203:
+
+(1) ao receber o pedido de alteração, a autoridade competente deve verificar a conformidade da organização com os requisitos aplicáveis antes de emitir a aprovação;
+
+(2) a autoridade competente deve estabelecer as condições em que a organização pode operar durante a aplicação da alteração;
+
+(3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
 
 a) A autoridade competente deve analisar:
 
