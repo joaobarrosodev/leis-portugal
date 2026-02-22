@@ -2,9 +2,11 @@
 
 A presente secção define a licença de manutenção aeronáutica e estabelece os requisitos para o requerimento, a emissão e a validade da licença.
 
-As licenças de manutenção aeronáutica incluem as seguintes categorias e, se for caso disso, as subcategorias e qualificações de sistemas:
+a) As licenças de manutenção aeronáutica incluem as seguintes categorias e, se for caso disso, as subcategorias e qualificações de sistemas:
 
-a) Categoria A, dividida nas seguintes subcategorias:
+1) Categoria A:
+
+i) a categoria A está dividida nas seguintes subcategorias:
 
 — A1 Aviões de turbina;
 
@@ -12,79 +14,87 @@ a) Categoria A, dividida nas seguintes subcategorias:
 
 — A3 Helicópteros de turbina;
 
-— A4 Helicópteros de pistão.
+— A4 Helicópteros de pistão;
 
-b) Categoria B1, dividida nas seguintes subcategorias:
+ii) as subcategorias A1 e A3 podem também ser utilizadas para aeronaves não abrangidas por nenhuma das subcategorias A.
+
+2) Categoria B1, dividida nas seguintes subcategorias:
 
 — B1.1 Aviões de turbina;
 
 — B1.2 Aviões de pistão;
 
+— B1.E Aviões com grupo motopropulsor elétrico e MTOM inferior a 5 700 kg;
+
 — B1.3 Helicópteros de turbina;
 
 — B1.4 Helicópteros de pistão.
 
-c) Categoria B2
+3) Categoria B2
 
-d) Categoria B2L
+4) Categoria B2L
 
-— Sistemas de comunicação/navegação (com/nav),
+— sistemas de comunicação/navegação (com/nav),
 
-— Instrumentos,
+— instrumentos,
 
-— Piloto automático,
+— piloto automático,
 
-— Vigilância,
+— vigilância,
 
-— Sistemas da estrutura.
+— sistemas da estrutura.
 
-e) Categoria B3
+5) Categoria B3
 
-f) Categoria L, dividida nas seguintes subcategorias:
+6) Categoria L, dividida nas seguintes subcategorias:
 
-— L1C: Planadores compostos,
+— L1C: planadores compostos,
 
-— L1: Planadores,
+— L1: planadores,
 
-— L2C: Planadores compostos com motor e aviões ELA1 compostos,
+— L2C: planadores compostos com motor e aviões ELA1 compostos,
 
-— L2: Planadores com motor e aviões ELA1,
+— L2: planadores com motor e aviões ELA1,
 
-— L3H: Balões a ar quente,
+— L3H: balões a ar quente,
 
-— L3G: Balões a gás,
+— L3G: balões a gás,
 
-— L4H: Dirigíveis a ar quente,
+— L4H: dirigíveis a ar quente,
 
-— L4G: Dirigíveis a gás ELA2,
+— L4G: dirigíveis a gás ELA2,
 
-— L5: Dirigíveis a gás, exceto ELA2.
+— L5: dirigíveis a gás, exceto ELA2.
 
-g) Categoria C
+7) Categoria C
+
+8) Quando uma aeronave puder ser considerada incluída em mais do que uma das (sub)categorias anteriormente referidas, a Agência, com base nas características da aeronave, deve estabelecer a(s) (sub)categoria(s) da licença aplicável à aeronave na sua ficha técnica do certificado-tipo.
+
+b) Além disso, para aeronaves e combinações de aeronaves e de grupos motopropulsores não referidos na alínea a), a(s) (sub)categoria(s) da licença aplicável deve(m) ser a(s) identificada(s) pela Agência.
 
 Para efeitos das qualificações a averbar nas licenças de manutenção aeronáutica, as aeronaves classificam-se nos grupos seguintes:
 
-1) [**►M15**](http://publications.europa.eu/resource/celex/32023R0989) Grupo 1: Aeronaves a motor complexas; helicópteros multimotor; aviões diferentes dos aviões certificados para uma altura máxima superior a FL290 com motor de pistão; aeronaves equipadas com sistemas *fly-by-wire*; dirigíveis distintos dos ELA2.**◄**
+1) O grupo 1 é composto por:
 
-2) Grupo 2: Aeronaves não incluídas no grupo 1 pertencentes aos subgrupos seguintes:
+i) aviões certificados para uma MTOM superior a 5 700 kg; aviões certificados para uma configuração máxima de lugares de passageiros superior a 19 lugares; aviões certificados para realizar operações com uma tripulação mínima de dois pilotos; aviões equipados com (um) motor(es) turbo-jato(s) ou com mais do que um motor turbohélice; aviões certificados para uma altitude operacional máxima superior a FL290, equipados com um grupo motopropulsor, mas não de pistão; aviões equipados com um grupo motopropulsor, mas não de pistão, turbina ou elétrico;
 
-i) subgrupo 2a:
+ii) helicópteros certificados para uma MTOM superior a 3 175 kg; helicópteros certificados para uma configuração máxima de lugares de passageiros superior a nove lugares; helicópteros certificados para realizar operações com uma tripulação mínima de dois pilotos; helicópteros equipados com múltiplos motores; helicópteros equipados com um grupo motopropulsor, mas não de pistão, turbina ou elétrico;
 
-— Aviões monomotor turbopropulsores,
+iii) dirigíveis a gás, exceto ELA2;
 
-— As aeronaves de turbina classificadas pela Agência neste subgrupo devido à sua menor complexidade.
+iv) aeronaves não convencionais; e
 
-ii) subgrupo 2b:
+v) aeronaves equipadas com sistemas *fly-by-wire*.
 
-— Helicópteros monomotor de turbina,
+2) Grupo 2: aeronaves não incluídas no grupo 1 pertencentes aos subgrupos seguintes:
 
-— Helicópteros multimotor de turbina classificados pela Agência neste subgrupo devido à sua menor complexidade.
+i) subgrupo 2a: Aviões monomotor turbopropulsores,
 
-iii) subgrupo 2c:
+ii) subgrupo 2b: Helicópteros monomotor de turbina,
 
-— Helicópteros monomotor de pistão,
+iii) subgrupo 2c: Helicópteros monomotor de pistão,
 
-— Helicópteros multimotor de pistão classificados pela Agência neste subgrupo devido à sua menor complexidade.
+iv) subgrupo 2e: aviões com grupo motopropulsor elétrico.
 
 3) Grupo 3: Aviões com motor de pistão não incluídos no grupo 1.
 
@@ -148,6 +158,8 @@ ii) a emitir certificados de aptidão para serviço na sequência de pequenas op
 
 7. As licenças de manutenção aeronáutica de categoria C autorizam os seus titulares a emitir certificados de aptidão para serviço na sequência de operações de manutenção de base das aeronaves. As prerrogativas aplicam-se a toda a aeronave.
 
+8. Além disso, as prerrogativas previstas nos pontos 1 a 7 são igualmente alargadas às aeronaves referidas no ponto 66.A.3, alínea b), para a(s) correspondente(s) (sub)categoria(s) identificada(s) da licença conforme aplicável nos dados sobre a aptidão operacional dessas aeronaves estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012.
+
 b) Os titulares de licenças de manutenção aeronáutica só podem exercer as suas prerrogativas caso:
 
 1. Em conformidade com os requisitos aplicáveis do anexo I (parte M), do anexo II (parte 145), do anexo V-B (parte ML) e do anexo V-D (parte CAO); e
@@ -182,7 +194,9 @@ f) Os titulares de licenças de manutenção aeronáutica que requeiram o averba
 
 a) Os requerentes de licenças de manutenção aeronáutica devem possuir:
 
-1. Para a categoria A, as subcategorias B1.2 e B1.4 e a categoria B3:
+1. [▼M18](http://publications.europa.eu/resource/celex/32025R0111)
+
+Para a categoria A, as subcategorias B1.2, B1.E e B1.4 e a categoria B3:
 
 i) três anos de experiência prática em manutenção de aeronaves operacionais, caso não tenham formação técnica anterior relevante, ou
 
@@ -216,13 +230,13 @@ ii) Em derrogação do disposto na subalínea i), 1 ano de experiência prática
 
 i) três anos de experiência a exercer as prerrogativas das categorias B1.1, B1.3 ou B2 como pessoal de apoio ou como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção a trabalhar em AMC, incluindo 12 meses de experiência como pessoal de apoio à manutenção de base, ou
 
-ii) cinco anos de experiência a exercer as prerrogativas das categorias B1.2, B1.4 ou L5 como pessoal de apoio ou como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção a trabalhar em AMC, incluindo 12 meses de experiência como pessoal de apoio à manutenção de base, ou
+ii) cinco anos de experiência a exercer as prerrogativas das categorias B1.2, B1.E, B1.4 ou L5 como pessoal de apoio, ou tanto como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção a trabalhar em AMC, incluindo 12 meses de experiência como pessoal de apoio à manutenção de base; ou
 
 iii) para os requerentes titulares de um diploma académico, três anos de experiência a trabalhar num ambiente de manutenção de aeronaves, em operações representativas diretamente relacionadas com a manutenção de aeronaves, incluindo seis meses de participação nos trabalhos de manutenção de base em AMC operacionais,
 
 iv) para alargar às AMC o âmbito da categoria C averbada no que respeita a aeronaves diferentes das AMC:
 
-a) Dois anos de experiência a exercer as prerrogativas das categorias B1.1, B1.2, B1.3, B1.4, B2 ou L5 como pessoal de apoio ou como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção em AMC operacionais, incluindo seis meses de experiência como pessoal de apoio à manutenção de base; ou
+a) Dois anos de experiência a exercer as prerrogativas das categorias B1.1, B1.2, B1.E, B1.3, B1.4, B2 ou L5 como pessoal de apoio, ou tanto como pessoal de apoio e pessoal de certificação, em conformidade com o ponto 145.A.35 do anexo II (parte 145), numa entidade de manutenção a trabalhar em AMC, incluindo seis meses de experiência como pessoal de apoio à manutenção de base; ou
 
 b) Para os requerentes titulares de uma licença de categoria C com base num diploma académico, dois anos de experiência a trabalhar num ambiente de manutenção de aeronaves, em operações representativas diretamente relacionadas com a manutenção de aeronaves, incluindo três meses de participação nos trabalhos de manutenção de base em AMC operacionais;
 
@@ -239,6 +253,8 @@ b) Os requerentes que solicitam o alargamento do âmbito de licenças de manuten
 c) A experiência deve ser prática e incluir um conjunto representativo de trabalhos de manutenção de aeronaves;
 
 d) Um ano, pelo menos, da experiência exigida deve ser recente e respeitar à manutenção de aeronaves da categoria/subcategoria para que é requerida a licença de manutenção aeronáutica inicial. Para o alargamento do âmbito de uma licença de manutenção aeronáutica existente a outras categorias/subcategorias, a experiência recente adicional pode ser inferior a um ano, mas nunca inferior a três meses. A experiência exigida depende da diferença entre a categoria/subcategoria da licença existente e a categoria/subcategoria solicitada. A experiência adicional deve corresponder à nova categoria/subcategoria;
+
+d-A) Sem prejuízo do disposto nas alíneas a), b) e d), a experiência prática em manutenção e a experiência recente em manutenção adquiridas nas aeronaves a que se refere o ponto 66.A.3, alínea b), devem representar, no máximo, 50 % da experiência prática em manutenção e da experiência recente em manutenção exigidas nas alíneas a), b) ou d) no que diz respeito à(s) (sub)categoria(s) da licença em que essas aeronaves podem ser homologadas.
 
 e) Sem prejuízo do disposto na alínea a), a experiência em manutenção aeronáutica adquirida em entidades não certificadas em conformidade com o anexo II (parte 145) ou V-D (parte CAO) pode ser reconhecida se essa manutenção for equivalente à exigida pelo presente anexo, conforme estabelecido pela autoridade competente.
 
@@ -309,6 +325,8 @@ d) Em derrogação das alíneas b) e c), podem também ser averbadas na licença
 — realização com aproveitamento da avaliação de tipo correspondente à categoria B1, B2 ou C, estabelecida no apêndice III do presente anexo (parte 66);
 
 — no caso das categorias B1 e B2, demonstração de experiência prática na manutenção das aeronaves do tipo visado. Em tal caso, a experiência prática deve incluir um conjunto representativo de atividades de manutenção relevantes para a categoria de licença.
+
+d-A) Em derrogação do disposto nas alíneas b) e d), e apenas durante os primeiros 30 meses após a receção do certificado de tipo de uma nova aeronave, pode ser averbada uma AML com a qualificação de tipo correspondente para uma determinada (sub)categoria, com base na formação completa ministrada pelo fabricante, incluindo o elemento de formação prática no local, desde que a qualificação de tipo de aeronave não seja a primeira aeronave averbada para essa (sub)categoria.
 
 e) Para as aeronaves do grupo 2:
 

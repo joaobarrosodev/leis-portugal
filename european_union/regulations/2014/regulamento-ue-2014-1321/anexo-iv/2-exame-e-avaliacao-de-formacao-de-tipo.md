@@ -2,7 +2,7 @@
 
 O modelo de certificado de formação de tipo deve ser utilizado para o reconhecimento da conclusão do exame da componente teórica (incluindo a formação) ou da componente prática (incluindo a formação), ou ambas, do curso de formação de tipo [anexo III (parte 66), apêndice III, ponto 1, alíneas a) e b)].
 
-O certificado deve indicar a combinação célula/motor para que foi ministrada a formação.
+O certificado deve indicar a combinação célula/motor (ou grupo motopropulsor) para que foi ministrada a formação.
 
 As referências desnecessárias devem ser apagadas e a caixa relativa ao tipo de curso deve especificar se este apenas abrangeu a componente teórica ou a componente prática, ou se considerou ambas.
 

@@ -78,7 +78,7 @@ iii) O pessoal de certificação da categoria C deve garantir que os requisitos 
 
 i) Pessoal de certificação devidamente qualificado para as categorias B1, B2, B2L, B3 e L, consoante o caso, em conformidade com o disposto no anexo III (parte 66) e no ponto 145.A.35;
 
-ii) Pessoal de certificação devidamente qualificado para a categoria C, assistido por pessoal de apoio que corresponda à definição constante do ponto 145.A.35, alínea a), subalínea i).
+ii) pessoal de certificação de aeronaves devidamente qualificado para a categoria C ou L5, conforme aplicável, assistido por pessoal de apoio que corresponda à definição constante do ponto 145.A.35, alínea a), ponto 1.
 
 i) O pessoal de certificação de componente deve ser certificado em conformidade com o artigo 5.º, n.º 6, e o ponto 145.A.35.
 
@@ -459,6 +459,8 @@ a) A entidade institui, implanta e mantém um sistema de gestão, que inclua:
 b) O sistema de gestão deve ser adequado à dimensão da entidade e à natureza e complexidade das suas atividades, tendo em conta os perigos e riscos associados a essas atividades.
 
 c) Sempre que a entidade seja titular de um ou vários certificados de entidade adicionais no âmbito do Regulamento (UE) 2018/1139, o sistema de gestão pode ser integrado no sistema exigido por esse(s) certificado(s).
+
+Para além do sistema de gestão referido no ponto 145.A.200, a organização de manutenção deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
 
 a) No âmbito do seu sistema de gestão, a entidade deve estabelecer um sistema interno de informação em matéria de segurança que permita a recolha e a avaliação de dados sobre ocorrências nesta matéria nos termos do ponto 145.A.60.
 

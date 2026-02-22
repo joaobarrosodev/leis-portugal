@@ -14,6 +14,8 @@ a) A autoridade competente do Estado-Membro em causa notifica a Agência em caso
 
 b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e nos seus atos delegados e de execução, a autoridade competente fornece à Agência, o mais rapidamente possível, todas as informações relevantes para a segurança decorrentes dos relatórios de ocorrências armazenados na base de dados nacional, nos termos do artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
+c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
+
 a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e dos seus atos delegados e de execução, a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
 b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora à autoridade competente dos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
@@ -21,6 +23,14 @@ b) A Agência deve implementar um sistema para analisar adequadamente todas as i
 c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente tomará as medidas adequadas para resolver o problema de segurança.
 
 d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas pela autoridade competente a todas as pessoas ou entidades visadas, nos termos do Regulamento (UE) 2018/1139 e seus atos delegados e de execução. A autoridade competente deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, os outros Estados Membros aos quais estas digam respeito.
+
+a) A autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas de informações relacionadas com incidentes e vulnerabilidades de segurança da informação com potencial impacto na segurança da aviação que sejam comunicadas pelas organizações. Tal deve ser feito em coordenação com quaisquer outras autoridades pertinentes responsáveis pela segurança da informação ou pela cibersegurança no Estado-Membro, a fim de aumentar a coordenação e a compatibilidade dos sistemas de comunicação de informações.
+
+b) A Agência deve implementar um sistema para analisar adequadamente quaisquer informações relevantes em matéria de segurança recebidas em conformidade com o ponto 145.B.125, alínea c), e, sem demora injustificada, fornecer aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a tomar, necessárias para reagir atempadamente a um incidente ou vulnerabilidade de segurança da informação com potencial impacto na segurança da aviação que envolva produtos, peças, equipamentos não instalados, pessoas ou organizações abrangidas pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução.
+
+c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para fazer face ao potencial impacto na segurança da aviação do incidente ou da vulnerabilidade de segurança da informação.
+
+d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou organizações visadas, nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente do Estado-Membro deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, as autoridades competentes dos outros Estados-Membros em causa.
 
 a) A autoridade competente estabelece e mantém um sistema de gestão que deve, no mínimo, incluir:
 
@@ -46,6 +56,8 @@ c) A autoridade competente deve estabelecer procedimentos para a participação 
 
 d) Para efeitos de normalização, é disponibilizada à Agência uma cópia dos procedimentos inerentes ao sistema de gestão e das respetivas alterações.
 
+e) Além dos requisitos constantes da alínea a), o sistema de gestão estabelecido e mantido pela autoridade competente deve cumprir o disposto no anexo I (parte IS.AR) do Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) A autoridade competente pode atribuir tarefas relacionadas com a certificação inicial ou com a supervisão contínua das organizações abrangidas pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução a entidades qualificadas. Aquando da atribuição de funções, a autoridade competente deve certificar-se de que:
 
 (1) Dispõe de um sistema de avaliação inicial e contínua do cumprimento do disposto no anexo VI do Regulamento (UE) 2018/1139 pela entidade qualificada. Esse sistema e os resultados das avaliações devem ser documentados.
@@ -63,6 +75,14 @@ iv) a correspondente cobertura da responsabilidade;
 v) a proteção das informações recolhidas no desempenho dessas funções.
 
 b) A autoridade competente deve assegurar que o processo de auditoria interna e o processo de gestão dos riscos para a segurança estabelecidos nos termos do ponto 145.B.200, alínea a), ponto 5, abrangem todas as atividades de certificação e supervisão contínua realizadas pela entidade qualificada em seu nome.
+
+c) No que diz respeito à certificação e supervisão da conformidade da organização com o ponto 145.A.200A, a autoridade competente pode atribuir tarefas a entidades qualificadas em conformidade com a alínea a) ou a qualquer autoridade pertinente responsável pela segurança da informação ou pela cibersegurança no Estado-Membro. Aquando da atribuição de tarefas, a autoridade competente deve certificar-se de que:
+
+(1) todos os aspetos relacionados com a segurança da aviação são coordenados e tidos em conta pela entidade qualificada ou pela autoridade pertinente;
+
+(2) os resultados das atividades de certificação e supervisão realizadas pela entidade qualificada ou pela autoridade pertinente estão integrados nos processos globais de certificação e supervisão da organização;
+
+(3) o seu próprio sistema de gestão da segurança da informação, estabelecido em conformidade com o ponto 145.B.200, alínea e), abrange todas as tarefas de certificação e supervisão contínua realizadas em seu nome.
 
 a) A autoridade competente deve instituir um sistema que lhe permita identificar as alterações que afetem a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem, conforme definidas no Regulamento (UE) 2018/1139 e seus atos delegados e de execução. Esse sistema deve permitir à autoridade competente tomar as medidas adequadas para manter a adequação e a eficácia do seu sistema de gestão.
 
@@ -136,6 +156,8 @@ e) No caso de quaisquer atividades de supervisão realizadas em instalações si
 
 f) A autoridade competente deve recolher e processar todas as informações que considerar úteis para a atividade de supervisão.
 
+g) No que respeita à certificação e supervisão da conformidade da organização com o disposto no ponto 145.A.200A, para além de cumprir o disposto nas alíneas a) a f) do presente ponto, a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do anexo II do Regulamento de Execução (UE) 2023/203, na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+
 a) A autoridade competente deve estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas no ponto 145.B.300.
 
 b) O programa de supervisão deve ter em conta a natureza específica da entidade, a complexidade das suas atividades e os resultados de atividades de certificação e/ou de supervisão anteriores, e basear-se na avaliação dos riscos conexos. O programa deve incluir, no quadro de cada ciclo de planeamento da supervisão:
@@ -199,6 +221,16 @@ c) Caso considere que a entidade cumpre os requisitos aplicáveis, a autoridade 
 d) Sem prejuízo de quaisquer medidas de execução adicionais, sempre que a entidade introduzir alterações sujeitas a aprovação prévia, sem certificação da autoridade competente nos termos da alínea c), a autoridade competente deve suspender, restringir ou revogar o certificado da entidade.
 
 e) No caso de alterações que não exijam aprovação prévia, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos no ponto 145.B.300. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com o ponto 145.B.350.
+
+a) No que diz respeito às alterações geridas e notificadas à autoridade competente em conformidade com o procedimento estabelecido na secção IS.I.OR.255, alínea a), do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos no ponto 145.B.300. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com o ponto 145.B.350.
+
+b) No que diz respeito a outras alterações que requeiram um pedido de aprovação em conformidade com a secção IS.I.OR.255, alínea b), do anexo II (parte IS.I.OR), do Regulamento de Execução (UE) 2023/203.».
+
+(1) ao receber o pedido de alteração, a autoridade competente deve verificar a conformidade da organização com os requisitos aplicáveis antes de emitir a aprovação;
+
+(2) a autoridade competente deve estabelecer as condições em que a organização pode operar durante a aplicação da alteração;
+
+(3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
 
 a) A autoridade competente deve estabelecer um sistema para analisar as constatações em função da sua relevância para a segurança.
 

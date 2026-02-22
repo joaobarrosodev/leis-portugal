@@ -104,7 +104,7 @@ a) Qualquer medida de segurança exigida pela autoridade competente em conformid
 
 b) Qualquer informação de segurança obrigatória pertinente emitida pela Agência.
 
-a) No âmbito do seu sistema de gestão, a entidade deve implementar um sistema de comunicação de ocorrências que satisfaça os requisitos definidos no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018 ([^16^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0025)).
+a) No âmbito do seu sistema de gestão, a entidade deve implementar um sistema de comunicação de ocorrências que satisfaça os requisitos definidos no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018 ([^16^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0026)).
 
 b) Sem prejuízo do disposto na alínea a), a entidade deve assegurar que qualquer incidente, avaria, defeito técnico, ultrapassagem dos limites técnicos ou ocorrência que possa sugerir uma informação imprecisa, incompleta ou ambígua contida nos dados estabelecidos de acordo com o anexo I (parte 21) ou, se aplicável, com o anexo I-B (parte 21 - *Light*) do Regulamento (UE) n.º 748/2012, ou outra situação irregular que tenha colocado em risco, ou que possa ter colocado em risco, a operação segura da aeronave e que não tenha dado origem a um acidente ou incidente grave, é comunicado à autoridade competente e à entidade responsável pelo projeto da aeronave.
 
@@ -137,6 +137,8 @@ c) Sempre que a entidade seja titular de um ou vários certificados de entidade 
 d) Sem prejuízo do disposto na alínea c), no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, o sistema de gestão previsto no presente anexo faz parte integrante do sistema de gestão do operador.
 
 e) Quando, em conformidade com o ponto M.A.201, alínea e-A), do anexo I (parte M), for celebrado um contrato entre uma CAMO e operadores que façam parte de um único grupo empresarial de transportadoras aéreas, a CAMO deve assegurar a harmonização do seu sistema de gestão com os sistemas de gestão dos operadores que fazem parte desse grupo empresarial.
+
+Para além do sistema de gestão referido no ponto CAMO.A.200, a organização deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
 
 a) No âmbito do seu sistema de gestão, a entidade deve estabelecer um sistema interno de informação em matéria de segurança que permita a recolha e a avaliação de dados sobre ocorrências nesta matéria nos termos do ponto CAMO.A.160.
 

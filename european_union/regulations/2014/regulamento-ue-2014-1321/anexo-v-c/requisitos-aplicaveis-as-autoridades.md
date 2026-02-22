@@ -26,13 +26,23 @@ a) Em caso de deficiências graves na aplicação do Regulamento (UE) 2018/1139 
 
 b) A autoridade competente deve fornecer à Agência as informações de segurança pertinentes que constem dos relatórios de ocorrências que tenha recebido em conformidade com o ponto CAMO.A.160.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^17^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0026)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
+c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
+
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^17^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0027)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
 b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
 
 c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente tomará as medidas adequadas para resolver o problema de segurança.
 
 d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou entidades visadas, nos termos do Regulamento (UE) 2018/1139 e seus atos delegados e de execução. A autoridade competente deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, informar os outros Estados-Membros visados pelas medidas.
+
+a) A autoridade competente deve implementar um sistema de recolha, análise e divulgação adequadas de informações relacionadas com incidentes e vulnerabilidades de segurança da informação com potencial impacto na segurança da aviação que sejam comunicadas pelas organizações. Tal deve ser feito em coordenação com quaisquer outras autoridades pertinentes responsáveis pela segurança da informação ou pela cibersegurança no Estado-Membro, a fim de aumentar a coordenação e a compatibilidade dos sistemas de comunicação de informações.
+
+b) A Agência deve implementar um sistema para analisar adequadamente quaisquer informações relevantes em matéria de segurança recebidas em conformidade com o ponto CAMO.B.125, alínea c), e, sem demora injustificada, fornecer aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a tomar, necessárias para reagir atempadamente a um incidente ou vulnerabilidade de segurança da informação com potencial impacto na segurança da aviação que envolva produtos, peças, equipamentos não instalados, pessoas ou organizações abrangidas pelo Regulamento (UE) 2018/1139 e pelos seus atos delegados e de execução.
+
+c) Ao receber as informações referidas nas alíneas a) e b), a autoridade competente toma as medidas adequadas para fazer face ao potencial impacto na segurança da aviação do incidente ou da vulnerabilidade de segurança da informação.
+
+d) As medidas tomadas ao abrigo da alínea c) serão imediatamente notificadas a todas as pessoas ou organizações visadas, nos termos do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução. A autoridade competente do Estado-Membro deve notificar também a Agência dessas medidas e, caso seja necessário adotar medidas concertadas, as autoridades competentes dos outros Estados-Membros em causa.
 
 a) A autoridade competente deve estabelecer e manter um sistema de gestão que, no mínimo, inclua:
 
@@ -54,6 +64,8 @@ c) A autoridade competente deve estabelecer os procedimentos para participar no 
 
 d) Para efeitos de normalização, uma cópia dos procedimentos relativos ao sistema de gestão e respetivas alterações será disponibilizada à Agência e às entidades abrangidas pelo presente regulamento, se tal for solicitado.
 
+e) Além dos requisitos constantes da alínea a), o sistema de gestão estabelecido e mantido pela autoridade competente deve cumprir o disposto no anexo I (parte IS.AR) do Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) Os Estados-Membros apenas podem atribuir funções relacionadas com a certificação inicial ou a supervisão contínua de pessoas ou entidades sujeitas ao Regulamento (UE) 2018/1139 e seus atos delegados e de execução a entidades qualificadas. Aquando da atribuição de funções, a autoridade competente deve certificar-se de que:
 
 1. Foi estabelecido um sistema de avaliação inicial e contínua do cumprimento do anexo VI «Requisitos essenciais relativos às entidades qualificadas» do Regulamento (UE) 2018/1139 por parte da entidade qualificada. Esse sistema e os resultados das avaliações devem ser documentados;
@@ -71,6 +83,14 @@ iv) a correspondente cobertura da responsabilidade,
 v) a proteção das informações obtidas no desempenho dessas funções.
 
 b) A autoridade competente deve assegurar que o processo de auditoria interna e o processo de gestão dos riscos em matéria de segurança requeridos pelo ponto CAMO.B.200, alínea a), número (5), abrange todas as funções de certificação e de supervisão contínua desempenhadas em seu nome.
+
+c) No que diz respeito à certificação e supervisão da conformidade da organização com o ponto CAMO.A.200A, a autoridade competente pode atribuir tarefas a entidades qualificadas em conformidade com a alínea a) ou a qualquer autoridade pertinente responsável pela segurança da informação ou pela cibersegurança no Estado-Membro. Aquando da atribuição de tarefas, a autoridade competente deve certificar-se de que:
+
+(1) todos os aspetos relacionados com a segurança da aviação são coordenados e tidos em conta pela entidade qualificada ou pela autoridade pertinente;
+
+(2) os resultados das atividades de certificação e supervisão realizadas pela entidade qualificada ou pela autoridade pertinente estão integrados nos processos globais de certificação e supervisão da organização;
+
+(3) o seu próprio sistema de gestão da segurança da informação, estabelecido em conformidade com o ponto CAMO.B.200, alínea e), abrange todas as tarefas de certificação e supervisão contínua realizadas em seu nome.
 
 a) A autoridade competente deve instituir um sistema que lhe permita identificar as alterações que afetem a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem, conforme definidas no Regulamento (UE) 2018/1139 e seus atos delegados e de execução. Esse sistema deve permitir-lhe tomar todas as medidas adequadas para manter a adequação e a eficácia do seu sistema de gestão;
 
@@ -144,7 +164,9 @@ e) Para a supervisão realizada em instalações localizadas noutro Estado, a au
 
 f) A autoridade competente deve recolher e processar todas as informações que considerar úteis para a atividade de supervisão, incluindo para inspeções sem aviso prévio.
 
-g) Quando for celebrado um contrato em conformidade com o ponto M.A.201, alínea e-A), do anexo I (parte M), a autoridade competente responsável pela supervisão da CAMO e as autoridades competentes responsáveis pela supervisão dos operadores em causa devem cooperar para assegurar o intercâmbio de informações relevantes para o desempenho das suas funções. Esta cooperação inclui o intercâmbio de informações sobre os resultados das atividades de supervisão realizadas por essas autoridades competentes e pode incluir o exercício de atividades de supervisão da CAMO pelas autoridades competentes responsáveis pelos operadores.
+g) Quando for celebrado um contrato em conformidade com o ponto M.A.201, alínea e-A), do anexo I (parte M), a autoridade competente responsável pela supervisão da CAMO e as autoridades competentes responsáveis pela supervisão dos operadores em causa devem cooperar para assegurar o intercâmbio de informações relevantes para o desempenho das suas funções. Esta cooperação inclui o intercâmbio de informações sobre os resultados das atividades de supervisão realizadas por essas autoridades competentes e pode incluir o exercício de atividades de supervisão da CAMO pelas autoridades competentes responsáveis pelos operadores;
+
+h) No que respeita à certificação e supervisão da conformidade da organização com o disposto na secção CAMO.A.200A, para além de cumprir o disposto nas alíneas a) a f), a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do presente regulamento ou da secção IS.D.OR.200, alínea e), do Regulamento Delegado (UE) 2022/1645, na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
 
 a) A autoridade competente deve estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas no ponto CAMO.B.300.
 
@@ -213,6 +235,16 @@ e) No que respeita às alterações que não requerem certificação prévia, a 
 1. Notificar a entidade da não conformidade e solicitar alterações adicionais;
 
 2. Em caso de constatações de nível 1 ou 2, adotar medidas nos termos do ponto CAMO.B.350.
+
+a) No que diz respeito às alterações geridas e notificadas à autoridade competente em conformidade com o procedimento estabelecido na secção IS.I.OR.255, alínea a), do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203, a autoridade competente deve incluir a revisão dessas alterações na sua supervisão contínua, em conformidade com os princípios estabelecidos no ponto CAMO.B.300. Se for detetado qualquer incumprimento, a autoridade competente deve notificar a organização, solicitar novas alterações e agir em conformidade com o ponto CAMO.B.350.
+
+b) No que diz respeito a outras alterações que requeiram um pedido de aprovação em conformidade com a secção IS.I.OR.255, alínea b), do anexo II (parte IS.I.OR), do Regulamento de Execução (UE) 2023/203:
+
+(1) ao receber o pedido de alteração, a autoridade competente deve verificar a conformidade da organização com os requisitos aplicáveis antes de emitir a aprovação;
+
+(2) a autoridade competente deve estabelecer as condições em que a organização pode operar durante a aplicação da alteração;
+
+(3) caso considere que a organização cumpre os requisitos aplicáveis, a autoridade competente aprova as alterações.
 
 a) A autoridade competente deve instituir um sistema para analisar a pertinência das constatações do ponto de vista da segurança.
 

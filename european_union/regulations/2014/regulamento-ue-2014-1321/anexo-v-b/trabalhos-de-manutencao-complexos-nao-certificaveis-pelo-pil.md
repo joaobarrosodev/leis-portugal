@@ -70,6 +70,10 @@ ii) retirar a tampa de acessórios traseira para inspecionar e/ou substituir con
 
 4. Alteração de peças específicas de unidades fornecidas como unidades ensaiadas, exceto para a substituição ou ajuste de artigos que normalmente são substituídos ou ajustados em serviço;
 
+c-A) A realização de operações de manutenção no grupo motopropulsor que exigiriam a desmontagem do(s) motor(es), das baterias principais ou da(s) célula(s) de combustível, com exceção da sua remoção e reinstalação na aeronave (incluindo remoção/instalação de rolamentos de motores);
+
+c-B) A execução de operações de manutenção em reservatórios de alta pressão e componentes pertencentes a condutas/sistemas de alta pressão relacionados com o grupo motopropulsor;
+
 d) A equilibragem de uma hélice, exceto:
 
 1. Para a certificação da equilibragem estática, sempre que for exigido pelo manual de manutenção; e

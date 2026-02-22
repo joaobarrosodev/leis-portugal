@@ -112,7 +112,9 @@ L5: Dirigíveis a gás, exceto ELA2
 
 Averbamento de tipo/averbamento de qualificação/levantamento de limitações (se aplicável):
 
-[**►(^1^) M15**](http://publications.europa.eu/resource/celex/32023R0989)
+[**►(^1^) M16**](http://publications.europa.eu/resource/celex/32023R0989)
+
+[**►(^2^)(^3^) M18**](http://publications.europa.eu/resource/celex/32025R0111)
 
 Solicito a emissão inicial/alteração/revalidação da AML prevista na parte 66, como acima indicado, e confirmo que as informações contidas no presente formulário eram corretas à data do requerimento.
 
@@ -146,4 +148,6 @@ Cargo: Data:
 
 Formulário 19 da AESA – Versão 5
 
-[**►(^1^) M15**](http://publications.europa.eu/resource/celex/32023R0989)
+[**►(^1^) M16**](http://publications.europa.eu/resource/celex/32023R0989)
+
+[**►(^2^) M18**](http://publications.europa.eu/resource/celex/32025R0111)

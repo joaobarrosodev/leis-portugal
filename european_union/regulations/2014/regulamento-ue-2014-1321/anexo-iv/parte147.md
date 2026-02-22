@@ -28,7 +28,7 @@
 | 147.A.210 | Avaliação prática de base |
 | SUBPARTE D — | FORMAÇÃO EM TIPOS DE AERONAVES/OPERAÇÕES |
 | 147.A.300 | Formação em tipos de aeronaves/operações |
-| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |
 | 147.A.305 | Avaliação sobre tipos de aeronaves e avaliação de tarefas |
 | [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |
 | SECÇÃO B — | PROCEDIMENTOS A APLICAR PELAS AUTORIDADES COMPETENTES |

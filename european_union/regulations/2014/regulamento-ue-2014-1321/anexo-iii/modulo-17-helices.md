@@ -1,8 +1,10 @@
 #### MÓDULO 17. HÉLICES
 
-| MÓDULO 17. HÉLICES | NÍVEL |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R0111) |  |  |
 | --- | --- | --- |
-| A1 A2 | B1.1 B1.2 B3 |  |
+| MÓDULO 17. HÉLICES | NÍVEL |  |
+| A1 A2 | B1.1 B1.2 B1.E B3 |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |  |
 | 17.1 *Princípios* | 1 | 2 |
 | 17.2 *Construção das hélices* | 1 | 2 |
 | 17.3 *Controlo do passo da hélice* | 1 | 2 |

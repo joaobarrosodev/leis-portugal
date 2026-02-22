@@ -14,27 +14,30 @@ c) Duração:
 
 | Categoria | Horas |
 | --- | --- |
-| *Aviões com massa máxima à descolagem superior a 30 000 kg* |  |
+| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) com massa máxima à descolagem superior a 30 000 kg |  |
 | B1.1 | 150 |
 | B1.2 | 120 |
 | B2 | 100 |
 | C | 30 |
-| *Aviões com massa máxima à descolagem igual ou inferior a 30 000 kg e superior a 5 700 kg* |  |
+| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) com massa máxima à descolagem igual ou inferior a 30 000 kg e superior a 5 700 kg |  |
 | B1.1 | 120 |
 | B1.2 | 100 |
 | B2 | 100 |
 | C | 25 |
-| *Aviões com massa máxima à descolagem igual ou inferior a 5 700 kg* [(^1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0015) |  |
+| Aviões [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) com massa máxima à descolagem igual ou inferior a 5 700 kg [(^*2^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0016) |  |
 | B1.1 | 80 |
 | B1.2 | 60 |
+| B1.E | 60 |
 | B2 | 60 |
 | C | 15 |
-| *Helicópteros* [(^2^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0016) |  |
+| Helicópteros [(^*1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0015) [(^*3^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0017) |  |
 | B1.3 | 120 |
 | B1.4 | 100 |
 | B2 | 100 |
 | C | 25 |
-| (^1^) Para os aviões não pressurizados, com MTOM inferior a 2 000 kg e equipados com motor de pistão, a duração mínima pode ser reduzida 50 %. (^2^) Para os helicópteros do grupo 2 (definido no ponto 66.A.5), a duração mínima pode ser reduzida 30 %. [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |
+| Aviões e helicópteros não mencionados *supra* e aeronaves não convencionais |  |
+| B1, B2 e C | OSD |
+| (^*1^) Avião com motor de pistão ou de turbina ou com grupo motopropulsor elétrico ou helicóptero com motor de pistão ou de turbina. (^*2^) Para os aviões não pressurizados com MTOM inferior a 2 000 kg com motor de pistão ou grupo motopropulsor elétrico, a duração mínima pode ser reduzida em 50 %. (^*3^) Para os helicópteros do grupo 2 (definido no ponto 66.A.5), a duração mínima pode ser reduzida em 30 %. |  |
 
 d) Justificação da duração dos cursos:
 
@@ -50,130 +53,131 @@ d) Justificação da duração dos cursos:
 
 e) Conteúdo:
 
-| Nível Capítulo | Aviões, turbina | Aviões, pistão | Helicópteros, turbina | Helicópteros, pistão | Sistemas aviónicos |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Categoria de licença | B1 | C | B1 | C | B1 | C | B1 | C | B2 |
-| Módulo de introdução: |  |  |  |  |  |  |  |  |  |
-| 05 Periodicidade máxima das verificações de manutenção | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 06 Dimensões/áreas (massa máxima à descolagem, etc.) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 07 Elevação e fixação | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 08 Centragem e pesagem | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 09 Reboque e rolagem no solo | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 10 Estacionamento/amarração, recolha e retorno ao serviço | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 11 Letreiros e marcações | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 12 Assistência | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| 20 Práticas normalizadas — apenas em tipo específico | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| Helicópteros: |  |  |  |  |  |  |  |  |  |
-| 18 Análise da vibração e do ruído (percurso das pás) | — | — | — | — | 3 | 1 | 3 | 1 | — |
-| 60 Práticas normalizadas — rotor | — | — | — | — | 3 | 1 | 3 | 1 | — |
-| 62 Rotores | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
-| 62A Rotores — monitorização e indicação | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
-| 63 Rotores de propulsão | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
-| 63A Rotores de propulsão — monitorização e indicação | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
-| 64 Rotor de cauda | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
-| 64A Rotor de cauda — monitorização e indicação | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
-| 65 Transmissão do rotor de cauda | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
-| 65A Transmissão do rotor de cauda — monitorização e indicação | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
-| 66 Pás dobradiças/pilão | — | — | — | — | 3 | 1 | 3 | 1 | — |
-| 67 Sistema de controlo de voo dos rotores | — | — | — | — | 3 | 1 | 3 | 1 | — |
-| 53 Estrutura (helicóptero) | — | — | — | — | 3 | 1 | 3 | 1 | — |
-| 25 Equipamento de flutuação de emergência | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
-| Estruturas: |  |  |  |  |  |  |  |  |  |
-| 51 Estruturas e práticas normalizadas (classificação, avaliação e reparação de danos) | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 53 Fuselagem | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 54 Coberturas de motor/pilões | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 55 Estabilizadores | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 56 Janelas | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 57 Asas | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) ————— |  |  |  |  |  |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |
-| 52 Portas | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| Sistemas de identificação de zona e estação | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| Sistemas: |  |  |  |  |  |  |  |  |  |
-| 21 Ar condicionado | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 21A Fornecimento de ar | 3 | 1 | 3 | 1 | [**►M5**](http://publications.europa.eu/resource/celex/32018R1142) 3**◄** | [**►M5**](http://publications.europa.eu/resource/celex/32018R1142) 1**◄** | 3 | 1 | 2 |
-| 21B Pressurização | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 21C Dispositivos de segurança e aviso | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 22 Piloto automático | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
-| 23 Comunicações | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
-| 24 Sistema elétrico | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 25 Equipamento e interiores | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 |
-| 25A Equipamento eletrónico, incluindo equipamento de emergência | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 3 |
-| 26 Proteção contra incêndios | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 27 Comandos de voo | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 27A Funcionamento de sistemas elétrico e «fly-by-wire» | 3 | 1 | — | — | — | — | — | — | 3 |
-| 28 Sistemas de combustível | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 28A Sistemas de combustível — monitorização e indicação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 29 Sistemas hidráulicos | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 29A Sistemas hidráulicos — monitorização e indicação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 30 Proteção contra o gelo e a chuva | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 31 Sistemas de indicação/registo | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 31A Sistemas de instrumentação | 3 | 1 | 3 | 1 | 3 | 1 | [**►M5**](http://publications.europa.eu/resource/celex/32018R1142) 3**◄** | [**►M5**](http://publications.europa.eu/resource/celex/32018R1142) 1**◄** | 3 |
-| 32 Trem de aterragem | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 32A Trem de aterragem — monitorização e indicação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 33 Luzes | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 34 Sistema de navegação | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
-| 35 Oxigénio | 3 | 1 | 3 | 1 | — | — | — | — | 2 |
-| 36 Sistemas pneumáticos | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 36A Sistemas pneumáticos — monitorização e indicação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 37 Sistemas de vácuo | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 38 Água/resíduos | 3 | 1 | 3 | 1 | — | — | — | — | 2 |
-| 41 Água de lastro | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 42 Sistemas aviónicos modulares integrados (IMA) | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
-| 44 Sistemas de cabina | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
-| 45 Sistema de manutenção a bordo (ou incluído no item 31) | 3 | 1 | 3 | 1 | 3 | 1 | — | — | 3 |
-| 46 Sistemas de informação | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
-| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |
-| 47 Sistema de geração de azoto | 3 | 1 | 3 | 1 | — | — | — | — | 2 |
-| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |
-| 50 Compartimentos de carga e acessórios | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 |
-| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |
-| 55/57 Superfícies de controlo de voo (todas) | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |
-| Motores de turbina |  |  |  |  |  |  |  |  |  |
-| 70 Práticas normalizadas — motores | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 70A Configuração, construção e funcionamento (instalação, sistema de admissão, compressores, secção de combustão, secção da turbina, rolamentos e vedantes, sistemas de lubrificação) | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 70B Desempenho do motor | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 71 Grupo motopropulsor | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 72 Motor — turbina/turbo-hélice/de fluxo duplo/turbopropulsor | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 73 Sistema de combustível e controlo do motor | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 75 Ar | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 76 Comandos do motor | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 78 Sistema de escape | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 79 Óleo | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 80 Sistema de arranque | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 82 Sistema de injeção de água | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 83 Caixas de transmissão acessórias | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 84 Aumento da propulsão | 3 | 1 | — | — | 3 | 1 | — | — | 1 |
-| 73A FADEC | 3 | 1 | — | — | 3 | 1 | — | — | 3 |
-| 74 Sistema de ignição | 3 | 1 | — | — | 3 | 1 | — | — | 3 |
-| 77 Sistemas de indicação de dados do motor | 3 | 1 | — | — | 3 | 1 | — | — | 3 |
-| 49 Unidades auxiliares de potência (APU) | 3 | 1 | — | — | — | — | — | — | 2 |
-| Motores de pistão |  |  |  |  |  |  |  |  |  |
-| 70 Práticas normalizadas — motores | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 70A Configuração, construção e funcionamento (instalação, carburadores, sistema de injeção de combustível, sistemas de admissão, escape e refrigeração, sobrealimentação/turbocompressão, sistemas de lubrificação). | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 70B Desempenho do motor | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 71 Grupo motopropulsor | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 73 Sistema de combustível e controlo do motor | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 76 Comandos do motor | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 79 Óleo | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 80 Sistema de arranque | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 81 Turbinas | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 82 Sistema de injeção de água | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 83 Caixas de transmissão acessórias | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 84 Aumento da propulsão | — | — | 3 | 1 | — | — | 3 | 1 | 1 |
-| 73A FADEC | — | — | 3 | 1 | — | — | 3 | 1 | 3 |
-| 74 Sistema de ignição | — | — | 3 | 1 | — | — | 3 | 1 | 3 |
-| 77 Sistemas de indicação de dados do motor | — | — | 3 | 1 | — | — | 3 | 1 | 3 |
-| Hélices |  |  |  |  |  |  |  |  |  |
-| 60A Práticas normalizadas — hélices | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 61 Hélices/propulsão | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 61A Construção das hélices | 3 | 1 | 3 | 1 | — | — | — | — | — |
-| 61B Controlo do passo da hélice | 3 | 1 | 3 | 1 | — | — | — | — | — |
-| 61C Sincronização da hélice | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
-| 61D Comando eletrónico da hélice | 2 | 1 | 2 | 1 | — | — | — | — | 3 |
-| 61E Proteção da hélice contra o gelo | 3 | 1 | 3 | 1 | — | — | — | — | — |
-| 61F Manutenção da hélice | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| Nível Capítulos | Aviões, turbina | Aviões, pistão | Aviões, com grupo motopropulsor elétrico | Helicópteros, turbina | Helicópteros, pistão | Sistemas aviónicos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Categoria de licença | B1.1 | C | B1.2 | C | B1.E | C | B1.3 | C | B1.4 | C | B2 |
+| **Módulo de introdução** |  |  |  |  |  |  |  |  |  |  |  |
+| 05 Periodicidade máxima das verificações de manutenção | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 06 Dimensões/áreas (massa máxima à descolagem, etc.) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 07 Elevação e fixação | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 08 Centragem e pesagem | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 09 Reboque e rolagem no solo | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 10 Estacionamento/amarração, recolha e retorno ao serviço | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 11 Letreiros e marcações | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 12 Assistência | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 20 Práticas normalizadas — apenas em tipo específico | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| *Helicópteros* |  |  |  |  |  |  |  |  |  |  |  |
+| 18 Análise da vibração e do ruído (percurso das pás) | — | — | — | — | — | — | 3 | 1 | 3 | 1 | — |
+| 60 Práticas normalizadas — rotor | — | — | — | — | — | — | 3 | 1 | 3 | 1 | — |
+| 62 Rotores | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
+| Rotores — monitorização e indicação | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
+| 63 Rotores de propulsão | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
+| 63A Rotores de propulsão — monitorização e indicação | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
+| 64 Rotor de cauda | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
+| 64A Rotor de cauda — monitorização e indicação | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
+| 65 Transmissão do rotor de cauda | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
+| 65A Transmissão do rotor de cauda — monitorização e indicação | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 3 |
+| 66 Pás dobradiças/pilão | — | — | — | — | — | — | 3 | 1 | 3 | 1 | — |
+| 67 Sistema de controlo de voo dos rotores | — | — | — | — | — | — | 3 | 1 | 3 | 1 | — |
+| 53 Estrutura (helicóptero) | — | — | — | — | — | — | 3 | 1 | 3 | 1 | — |
+| 25 Equipamento de flutuação de emergência | — | — | — | — | — | — | 3 | 1 | 3 | 1 | 1 |
+| **Estruturas** |  |  |  |  |  |  |  |  |  |  |  |
+| 51 Estruturas e práticas normalizadas (classificação, avaliação e reparação de danos) | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 53 Fuselagem | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 54 Coberturas de motor/pilões | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 55 Estabilizadores | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 56 Janelas | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 57 Asas | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 52 Portas | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| Sistemas de identificação de zona e estação | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| **Sistemas** |  |  |  |  |  |  |  |  |  |  |  |
+| 21 Ar condicionado | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 21A Fornecimento de ar | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
+| 21B Pressurização | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 21C Dispositivos de segurança e aviso | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 22 Piloto automático | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
+| 23 Comunicações | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
+| 24 Sistema elétrico | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 25 Equipamento e interiores | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 |
+| 25A Equipamento eletrónico, incluindo equipamento de emergência | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 3 |
+| 26 Proteção contra incêndios | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 27 Comandos de voo | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
+| 27A Funcionamento de sistemas: elétrico e fly-by-wire | 3 | 1 | — | — | 3 | 1 | 3 | 1 | — | — | 3 |
+| 28 Sistemas de combustível | 3 | 1 | 3 | 1 | — | — | 3 | 1 | 3 | 1 | 2 |
+| 28A Sistemas de combustível — monitorização e indicação | 3 | 1 | 3 | 1 | — | — | 3 | 1 | 3 | 1 | 3 |
+| 29 Sistemas hidráulicos | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
+| 29A Sistemas hidráulicos — monitorização e indicação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 30 Proteção contra o gelo e a chuva | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 31 Sistemas de indicação/registo | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 31A Sistemas de instrumentação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 32 Trem de aterragem | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
+| 32A Trem de aterragem — monitorização e indicação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 33 Luzes | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 34 Sistema de navegação | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
+| 35 Oxigénio | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 2 |
+| 36 Sistemas pneumáticos | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
+| 36A Sistemas pneumáticos — monitorização e indicação | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 37 Sistemas de vácuo | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
+| 38 Água/resíduos | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 2 |
+| 41 Água de lastro | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 42 Sistemas aviónicos modulares integrados (IMA) | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
+| 44 Sistemas de cabina | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
+| 45 Sistema de manutenção a bordo (ou incluído no item 31) | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | — | — | 3 |
+| 46 Sistemas de informação | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
+| 47 Sistema de geração de azoto | 3 | 1 | 3 | 1 | — | — | — | — | — | — | 2 |
+| 50 Compartimentos de carga e acessórios | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 |
+| 55/57 Superfícies de controlo de voo (todas) | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| **Motores de turbina** |  |  |  |  |  |  |  |  |  |  |  |
+| 70 Práticas normalizadas — motores | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 70A Configuração, construção e funcionamento (instalação, sistema de admissão, compressores, secção de combustão, secção da turbina, rolamentos e vedantes, sistemas de lubrificação) | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 70B Desempenho do motor | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 71 Grupo motopropulsor | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 72 Motor — turbina/turbo-hélice/de fluxo duplo/turbopropulsor | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 73 Sistema de combustível e controlo do motor | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 75 Ar | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 76 Comandos do motor | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 78 Sistema de escape | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 79 Óleo | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 80 Sistema de arranque | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 82 Sistema de injeção de água | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 83 Caixas de transmissão acessórias | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 84 Aumento da propulsão | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 1 |
+| 73A FADEC | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 3 |
+| 74 Sistema de ignição | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 3 |
+| 77 Sistemas de indicação de dados do motor | 3 | 1 | — | — | — | — | 3 | 1 | — | — | 3 |
+| 49 Unidades auxiliares de potência (APU) | 3 | 1 | — | — | — | — | — | — | — | — | 2 |
+| **Motores de pistão** |  |  |  |  |  |  |  |  |  |  |  |
+| 70 Práticas normalizadas — motores | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 70A Configuração, construção e funcionamento (instalação, carburadores, sistema de injeção de combustível, sistemas de admissão, escape e refrigeração, sobrealimentação/turbocompressão, sistemas de lubrificação) | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 70B Desempenho do motor | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 71 Grupo motopropulsor | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 73 Sistema de combustível e controlo do motor | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 76 Comandos do motor | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 79 Óleo | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 80 Sistema de arranque | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 81 Turbinas | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 82 Sistema de injeção de água | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 83 Caixas de transmissão acessórias | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 84 Aumento da propulsão | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 1 |
+| 73A FADEC | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 3 |
+| 74 Sistema de ignição | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 3 |
+| 77 Sistemas de indicação de dados do motor | — | — | 3 | 1 | — | — | — | — | 3 | 1 | 3 |
+| **Grupo motopropulsor elétrico** |  |  |  |  |  |  |  |  |  |  |  |
+| Motores elétricos | — | — | — | — | 3 | 1 | — | — | — | — | 3 |
+| Células de combustível e sistemas conexos | — | — | — | — | 3 | 1 | — | — | — | — | 3 |
+| Baterias | — | — | — | — | 3 | 1 | — | — | — | — | 3 |
+| Sistemas auxiliares do grupo motopropulsor elétrico | — | — | — | — | 3 | 1 | — | — | — | — | 3 |
+| **Hélices** |  |  |  |  |  |  |  |  |  |  |  |
+| 60A Práticas normalizadas — hélices | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 61 Hélices/propulsão | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 61A Construção das hélices | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | — |
+| 61B Controlo do passo da hélice | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | — |
+| 61C Sincronização da hélice | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| 61D Comando eletrónico da hélice | 2 | 1 | 2 | 1 | 2 | 1 | — | — | — | — | 3 |
+| 61E Proteção da hélice contra o gelo | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | — |
+| 61F Manutenção da hélice | 3 | 1 | 3 | 1 | 3 | 1 | — | — | — | — | 1 |
+| **Capítulos especiais para aviões com grupo motopropulsor mas não de pistão/turbina/elétrico e à exceção de helicópteros de pistão/turbina** | A definição de capítulos especiais do elemento teórico da formação de tipo de aeronave está disponível nos OSD da aeronave, estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012. Para estas aeronaves, a AESA pode também considerar como «não necessários» alguns dos capítulos constantes do quadro *supra*. |  |  |  |  |  |  |  |  |  |  |
+| **Capítulos especiais para aeronaves não convencionais** | A definição de capítulos especiais do elemento teórico da formação de tipo de aeronave está disponível nos OSD da aeronave, estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012. Para estas aeronaves, a AESA pode também considerar como «não necessários» alguns dos capítulos constantes do quadro *supra*. |  |  |  |  |  |  |  |  |  |  |
 
 a) Objetivo:
 
@@ -214,7 +218,7 @@ b) Conteúdo:
 | 55 Estabilizadores | X/— | — | — | — | — | — | — | — | — | — | — |
 | 56 Janelas | X/— | — | — | — | — | X | — | — | — | — | — |
 | 57 Asas | X/— | — | — | — | — | — | — | — | — | — | — |
-| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) ————— |  |  |  |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) ————— |  |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |
 | 52 Portas | X/X | X | X | — | — | — | — | X | — | — | — |
 | Sistemas: |  |  |  |  |  |  |  |  |  |  |  |
@@ -251,11 +255,11 @@ b) Conteúdo:
 | 44 Sistemas de cabina | X/X | — | — | — | — | — | X | X | X | X | X |
 | 45 Sistema de manutenção a bordo (ou incluído no item 31) | X/X | X | X | X | X | X | X | X | X | X | X |
 | 46 Sistemas de informação | X/X | — | — | — | — | — | X | — | X | X | X |
-| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |  |  |
 | 47 Sistema de geração de azoto | X/X | X | X | X | X | X | X | — | — | — | X |
 | [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |
 | 50 Compartimentos de carga e acessórios | X/X | — | X | — | — | — | — | — | — | — | — |
-| [▼M15](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |  |  |  |  |  |  |
 | 55/57 Superfícies de controlo de voo | X/— | — | — | — | — | X | — | — | — | — | — |
 | [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |
 | Módulo de motor de turbina/pistão: |  |  |  |  |  |  |  |  |  |  |  |
@@ -296,6 +300,13 @@ b) Conteúdo:
 | 82 Sistema de injeção de água | X/— | X | — | — | — | — | — | — | — | — | — |
 | 83 Caixas de transmissão acessórias | X/— | — | X | X | — | — | — | — | — | — | — |
 | 84 Aumento da propulsão | X/— | X | — | — | — | — | — | — | — | — | — |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R0111) |  |  |  |  |  |  |  |  |  |  |  |
+| **Grupo motopropulsor elétrico** |  |  |  |  |  |  |  |  |  |  |  |
+| Motores elétricos | X/X | X | X | X | X | X | X | — | — | X | — |
+| Células de combustível e sistemas conexos | X/X | X | X | X | X | X | X | — | — | X | — |
+| Baterias | X/X | X | X | X | X | X | X | — | — | X | — |
+| Sistemas auxiliares do grupo motopropulsor elétrico | X/X | X | X | X | X | X | X | — | X | X | X |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |
 | Hélices: |  |  |  |  |  |  |  |  |  |  |  |
 | 60A Práticas normalizadas — hélices | — | — | — | X | — | — | — | — | — | — | — |
 | 61 Hélices/propulsão | X/X | X | X | — | X | X | — | — | — | — | — |
@@ -305,3 +316,7 @@ b) Conteúdo:
 | 61D Comando eletrónico da hélice | X/X | X | X | X | X | X | X | X | X | X | X |
 | 61E Proteção da hélice contra o gelo | X/— | X | — | X | X | X | — | — | — | — | — |
 | 61F Manutenção da hélice | X/X | X | X | X | X | X | X | X | X | X | X |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R0111) |  |  |  |  |  |  |  |  |  |  |  |
+| **Capítulos especiais para aviões com grupo motopropulsor mas não de pistão/turbina/elétrico e à exceção de helicópteros de pistão/turbina** | Para o devido tipo de aeronave, a definição de capítulos especiais do elemento teórico da formação de tipo de aeronave está disponível nos OSD da aeronave, estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012. |  |  |  |  |  |  |  |  |  |  |
+| **Capítulos especiais para aeronaves não convencionais** | Para o devido tipo de aeronave, a definição de capítulos especiais do elemento teórico da formação de tipo de aeronave está disponível nos OSD da aeronave, estabelecidos em conformidade com o Regulamento (UE) n.º 748/2012. |  |  |  |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32014R1321) |  |  |  |  |  |  |  |  |  |  |  |

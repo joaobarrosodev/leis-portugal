@@ -14,7 +14,7 @@ a) Em relação à manutenção de aviões não pressurizados, com massa máxima
 
 c) No caso das aeronaves matriculadas num país terceiro e contratadas em regime de locação sem tripulação por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 até 25 de agosto de 2017, os requisitos do anexo V-A.
 
-2-A. Em derrogação do disposto no n.º 1, os requisitos aplicáveis às aeronaves utilizadas para operações comerciais especializadas e operações CAT diferentes das das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, previstos no Regulamento (UE) n.º 965/2012, com a redação que lhe foi dada pelo Regulamento (UE) n.º 379/2014 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0007)), aplicam-se a partir de 21 de abril de 2017.
+2-A. Em derrogação do disposto no n.º 1, os requisitos aplicáveis às aeronaves utilizadas para operações comerciais especializadas e operações CAT diferentes das das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, previstos no Regulamento (UE) n.º 965/2012, com a redação que lhe foi dada pelo Regulamento (UE) n.º 379/2014 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0007)), aplicam-se a partir de 21 de abril de 2017.
 
 Até essa data:
 

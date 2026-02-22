@@ -6,7 +6,9 @@
 | 7.1 *Precauções de segurança — aeronaves e oficinas* | 3 | 3 | 3 |
 | 7.2 *Práticas oficinais* | 3 | 3 | 3 |
 | 7.3 *Ferramentas* | 3 | 3 | 3 |
-| 7.4 *(Reservado)* | — | — | — |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R0111) |  |  |  |
+| 7.4 Riscos potenciais para a segurança ao trabalhar com sistemas elétricos e equipamento de proteção | 3 | 3 | 3 |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |
 | 7.5 *Desenhos, diagramas e normas de engenharia* | 1 | 2 | 2 |
 | 7.6 *Folgas e tolerâncias* | 1 | 2 | 1 |
 | 7.7 *Sistema de interconexão de instalações elétricas (EWIS)* | 1 | 3 | 3 |

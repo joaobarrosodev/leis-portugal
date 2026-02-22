@@ -1,8 +1,10 @@
 #### MÓDULO 11. AERODINÂMICA, ESTRUTURAS E SISTEMAS DE AERONAVES
 
-| MÓDULO 11. AERODINÂMICA, ESTRUTURAS E SISTEMAS DE AERONAVES | NÍVEL |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R0111) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| A1 | A2 | B1.1 | B1.2 | B3 |  |
+| MÓDULO 11. AERODINÂMICA, ESTRUTURAS E SISTEMAS DE AERONAVES | NÍVEL |  |  |  |  |
+| A1 | A2 | B1.1 | B1.2 / B1.E | B3 |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |
 | 11.1 *Teoria do voo* |  |  |  |  |  |
 | a) Aerodinâmica e comandos de voo de aviões; | 1 | 1 | 2 | 2 | 1 |
 | b) Aviões, outros dispositivos aerodinâmicos. | 1 | 1 | 2 | 2 | 1 |
@@ -33,20 +35,24 @@
 | 11.7 Equipamento e interiores (ATA 25) |  |  |  |  |  |
 | a) Equipamento de emergência; | 2 | 2 | 2 | 2 | 2 |
 | b) Configuração da cabina e disposição da carga. | 1 | 1 | 1 | 1 | — |
-| 11.8 *Proteção contra incêndios (* **ATA 26**) |  |  |  |  |  |
-| a) Sistema de deteção de fumo e incêndio e sistemas de extinção de incêndios; | 1 | 1 | 1 | 1 | — |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R0111) |  |  |  |  |  |
+| 11.8 *Proteção contra incêndios* ***(ATA 26)*** |  |  |  |  |  |
+| a) Sistema de deteção de fumo e incêndio e sistemas de extinção de incêndios; | 1 | 1 | 3 | 3 | — |
 | b) Extintores portáteis. | 1 | 1 | 1 | 1 | 1 |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |
 | 11.9 Comandos de voo (ATA 27) | 1 | 1 | 3 | 3 | 2 |
 | a) Comandos de voo primários e secundários; |  |  |  |  |  |
 | b) Atuação e proteção; | 1 | — | 3 | — | — |
 | c) Funcionamento dos sistemas; | 1 | — | 3 | — | — |
 | d) Equilibragem e ajuste. | 1 | 1 | 3 | 3 | 2 |
-| 11.10 *Sistemas de combustível (* **ATA 28, ATA 47**) | 1 | 1 | 3 | 3 | 1 |
-| a) Configuração dos sistemas; |  |  |  |  |  |
-| b) Manuseamento de combustível; | 1 | 1 | 3 | 3 | 1 |
-| c) Indicações e avisos; | 1 | 1 | 3 | 3 | 1 |
+| [▼M18](http://publications.europa.eu/resource/celex/32025R0111) |  |  |  |  |  |
+| 11.10 *Sistemas de combustível* ***(ATA 28, ATA 47)*** |  |  |  |  |  |
+| a) Configuração dos sistemas; | 1 | 1 | 3 | 3/- | 1 |
+| b) Manuseamento de combustível; | 1 | 1 | 3 | 3/- | 1 |
+| c) Indicações e avisos; | 1 | 1 | 3 | 3/- | 1 |
 | d) Sistemas especiais; | 1 | — | 3 | — | — |
 | e) Equilibragem. | 1 | — | 3 | — | — |
+| [▼M16](http://publications.europa.eu/resource/celex/32023R0989) |  |  |  |  |  |
 | 11.11 *Sistemas hidráulicos (* **ATA 29**) | 1 | 1 | 3 | 3 | 2 |
 | a) Descrição do sistema; |  |  |  |  |  |
 | b) Funcionamento do sistema (1); | 1 | 1 | 3 | 3 | 2 |

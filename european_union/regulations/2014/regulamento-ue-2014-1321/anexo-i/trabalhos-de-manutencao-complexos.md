@@ -66,11 +66,15 @@ c) Soldadura de juntas, sem ser pequenas reparações de soldadura nas unidades 
 
 d) Alteração de peças específicas de unidades fornecidas como unidades ensaiadas, exceto para a substituição ou ajuste de artigos que normalmente são substituídos ou ajustados em serviço.
 
+3-A. A realização de operações de manutenção no grupo motopropulsor que exigiriam a desmontagem do(s) motor(es), das baterias principais ou da(s) célula(s) de combustível, com exceção da sua remoção e reinstalação na aeronave (incluindo remoção/instalação de rolamentos de motores).
+
+3-B. A execução de operações de manutenção em reservatórios de alta pressão e componentes pertencentes a condutas/sistemas de alta pressão relacionados com o grupo motopropulsor.
+
 4. A equilibragem de uma hélice, exceto
 
 a) para a certificação da equilibragem estática, sempre que for exigido pelo manual de manutenção;
 
-b) equilibragem dinâmica nas hélices instaladas utilizando equipamento eletrónico de equilibragem, nos casos em que seja permitido pelo manual de manutenção ou outros dados aprovados de aeronavegabilidade;
+b) equilibragem dinâmica nas hélices instaladas utilizando equipamento eletrónico de equilibragem, nos casos em que seja permitido pelo manual de manutenção ou outros dados aprovados de aeronavegabilidade.
 
 5. Qualquer tarefa adicional que exija:
 

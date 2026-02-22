@@ -32,13 +32,14 @@ l) Quadro
 
 | CLASSE | CATEGORIA | LIMITAÇÃO | BASE | LINHA |
 | --- | --- | --- | --- | --- |
-| AERONAVE | A1 Aviões com massa máxima à descolagem (MTOM) superior a 5 700 kg | [Indicar o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou os trabalhos de manutenção] *Exemplo: Série Airbus A320* | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) |
-| A2 Aviões com MTOM igual ou inferior a 5 700 kg | [Indicar o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou os trabalhos de manutenção] *Exemplo: Série DHC-6 Twin Otter* Indicar se a emissão de certificados de avaliação da aeronavegabilidade é autorizada (apenas possível para as aeronaves abrangidas pelo anexo V-B (parte ML)) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) |  |
-| A3 Helicópteros | [Indicar o fabricante ou o grupo ou a série ou o tipo de helicóptero e/ou o(s) trabalho(s) de manutenção] *Exemplo: Robinson R44* Indicar se a emissão de certificados de avaliação da aeronavegabilidade é autorizada (apenas possível para as aeronaves abrangidas pelo anexo V-B (parte ML)) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) |  |
-| A4 Aeronave diferente de A1, A2 e A3 | [Indicar a categoria (planador, balão, dirigível, etc.), o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou o(s) trabalho(s) de manutenção] Indicar se a emissão de certificados de avaliação da aeronavegabilidade é autorizada (apenas possível para as aeronaves abrangidas pelo anexo V-B (parte ML)) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) | [SIM/NÃO] [(^*1^)](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0014) |  |
+| AERONAVE | A1 Aviões com massa máxima à descolagem (MTOM) superior a 5 700 kg | [Indicar o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou os trabalhos de manutenção] *Exemplo: Série Airbus A320* | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) |
+| A2 Aviões com MTOM igual ou inferior a 5 700 kg | [Indicar o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou os trabalhos de manutenção] *Exemplo: Série DHC-6 Twin Otter* Indicar se a emissão de certificados de avaliação da aeronavegabilidade é autorizada [apenas possível para as aeronaves abrangidas pelo anexo V-B (parte ML)] | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) |  |
+| A3 Helicópteros | [Indicar o fabricante ou o grupo ou a série ou o tipo de helicóptero e/ou o(s) trabalho(s) de manutenção] *Exemplo: Robinson R44* Indicar se a emissão de certificados de avaliação da aeronavegabilidade é autorizada [apenas possível para as aeronaves abrangidas pelo anexo V-B (parte ML)] | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) |  |
+| A4 Aeronave diferente de A1, A2 e A3 | [Indicar a categoria (planador, balão, dirigível, etc.) quando aplicável, o fabricante ou o grupo ou a série ou o tipo de aeronave e/ou o(s) trabalho(s) de manutenção] Indicar se a emissão de certificados de avaliação da aeronavegabilidade é autorizada [apenas possível para as aeronaves abrangidas pelo anexo V-B (parte ML)] | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) | [SIM/NÃO] [(^1^)](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0014) |  |
 | MOTORES | B1 Turbina | [Indicar a série ou o tipo do motor e/ou os trabalhos de manutenção] *Exemplo: Série PT6A* |  |  |
 | B2 Pistão | [Indicar o fabricante ou o grupo ou a série ou o tipo do motor e/ou os trabalhos de manutenção] |  |  |  |
 | B3 APU | [Indicar o fabricante ou a série ou o tipo do motor e/ou os trabalhos de manutenção] |  |  |  |
+| B4 Motores, à exceção de B1, B2 e B3 | [Indicar o fabricante ou o grupo ou a série ou o tipo do motor e/ou os trabalhos de manutenção] |  |  |  |
 | COMPONENTES QUE NÃO MOTORES COMPLETOS OU APU | C1 Ar condicionado e pressurização | [Indicar o tipo de aeronave ou o fabricante da aeronave ou o fabricante do componente ou o componente específico e/ou fazer a correlação com uma lista de competências no manual e/ou os trabalhos de manutenção] *Exemplo: PT6A Controlo do combustível* |  |  |
 | C2 Piloto automático |  |  |  |  |
 | C3 Comunicações e navegação |  |  |  |  |
@@ -48,8 +49,8 @@ l) Quadro
 | C7 Motor — APU |  |  |  |  |
 | C8 Comandos de voo |  |  |  |  |
 | C9 Combustível |  |  |  |  |
-| C10 Helicóptero — Rotores |  |  |  |  |
-| C11 Helicóptero — Transmissão |  |  |  |  |
+| C10 Aeronaves de asas rotativas — Rotores |  |  |  |  |
+| C11 Aeronaves de asas rotativas — Transmissão |  |  |  |  |
 | C12 Sistemas hidráulicos |  |  |  |  |
 | C13 Instrumentos indicadores — registo |  |  |  |  |
 | C14 Trem de aterragem |  |  |  |  |
@@ -61,18 +62,20 @@ l) Quadro
 | C20 Elementos estruturais |  |  |  |  |
 | C21 Água de lastro |  |  |  |  |
 | C22 Aumento da propulsão |  |  |  |  |
+| C23 Outros |  |  |  |  |
 | SERVIÇOS ESPECIALIZADOS | D1 Ensaios não destrutivos | [Indicar método(s) de END] |  |  |
-| (^*1^) Riscar o que não interessa |  |  |  |  |
+| (^1^) Riscar o que não interessa |  |  |  |  |
 
-m) Uma entidade de manutenção que recorra a apenas uma pessoa para planear e realizar todas as atividades de manutenção apenas pode ser titular de um termos de certificação de âmbito limitado. Os limites máximos admissíveis são os seguintes:
+m) Uma entidade de manutenção que recorra a apenas uma pessoa para planear e realizar todas as atividades de manutenção apenas pode ser titular de termos de certificação de âmbito limitado. Os limites máximos admissíveis são os seguintes:
 
 | CLASSE | CATEGORIA | LIMITAÇÃO |
 | --- | --- | --- |
-| AERONAVE | A2 | AVIÃO COM MOTOR DE PISTÃO COM MTOM IGUAL OU INFERIOR A 5 700 KG |
-| AERONAVE | A3 | HELICÓPTERO MONOMOTOR DE PISTÃO COM MTOM IGUAL OU INFERIOR A 3 175 KG |
-| AERONAVE | A4 | SEM LIMITAÇÕES |
+| AERONAVE | A2 | AVIÕES COM UMA MTOM DE 5 700 KG OU MENOS, COM UM MOTOR DE PISTÃO OU COM UM GRUPO MOTOPROPULSOR ELÉTRICO SEM CÉLULA DE COMBUSTÍVEL |
+| AERONAVE | A3 | HELICÓPTEROS COM UMA MTOM DE 3 175 KG OU MENOS, COM UM MONOMOTOR DE PISTÃO OU COM UM GRUPO MOTOPROPULSOR ELÉTRICO SEM CÉLULA DE COMBUSTÍVEL |
+| AERONAVE | A4 | PLANADORES, BALÕES, DIRIGÍVEIS E QUALQUER AERONAVE COM UMA MTOM DE 3 175 KG OU MENOS, COM UM MONOMOTOR DE PISTÃO OU COM UM GRUPO MOTOPROPULSOR ELÉTRICO SEM CÉLULA DE COMBUSTÍVEL |
 | MOTORES | B2 | INFERIOR A 450 HP |
-| COMPONENTES QUE NÃO MOTORES COMPLETOS OU APU | C1 A C22 | CONSOANTE A LISTA DE COMPETÊNCIAS |
+| MOTORES | B4 | MOTOR ELÉTRICO |
+| COMPONENTES QUE NÃO MOTORES COMPLETOS OU APU | C1 A C23 | CONSOANTE A LISTA DE COMPETÊNCIAS |
 | SERVIÇOS ESPECIALIZADOS | D1 END | MÉTODO(S) DE END A ESPECIFICAR |
 
 Note-se que a autoridade competente pode limitar o âmbito da certificação da entidade de manutenção em função das competências da entidade em questão.

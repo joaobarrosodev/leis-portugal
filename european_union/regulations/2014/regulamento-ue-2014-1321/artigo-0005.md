@@ -13,3 +13,13 @@
 6. Enquanto os requisitos específicos aplicáveis ao pessoal de certificação de componentes não forem aditados ao presente regulamento, continuam a aplicar-se os requisitos estabelecidos na legislação nacional em vigor no Estado-Membro em causa, exceto os respeitantes às entidades de manutenção situadas fora da União, cujos requisitos devem ser aprovados pela Agência.
 
 7. As autorizações limitadas de pessoal de certificação emitidas aos titulares de licenças de técnico de voo nos termos do ponto 145.A.30, alínea j), pontos 3 ou 4, do anexo II (parte 145), até 2 de dezembro de 2022 permanecerão válidas até caducarem ou serem revogadas pela entidade de manutenção.
+
+8.
+
+Em derrogação do disposto nos pontos 66.A.3, alínea a), subalínea 2, e 66.A.45, alínea a), do anexo III (parte 66), até 13 de fevereiro de 2028, um avião com um grupo motopropulsor elétrico e uma MTOM inferior a 5 700 kg pode ser averbado numa licença com a subcategoria B1.1 ou B1.2 sempre que estejam satisfeitas as seguintes condições:
+
+a) O titular da licença possuir, pelo menos, seis meses de experiência em manutenção de aeronaves abrangidas pela (sub)categoria da licença nos últimos 24 meses;
+
+b) O avião a ser averbado não for o primeiro avião averbado na (sub)categoria pertinente;
+
+c) O titular da licença tiver seguido uma formação de tipo de aeronave em conformidade com o apêndice III do anexo III (parte 66), tiver seguido o procedimento de aprovação direta da formação de tipo de aeronave previsto no ponto 66.B.130 ou tiver seguido o procedimento descrito no ponto 66.A.45, alínea d-A), do anexo III (parte 66).

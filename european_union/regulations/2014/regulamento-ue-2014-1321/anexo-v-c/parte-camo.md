@@ -15,6 +15,9 @@
 | CAMO.A.155 | Resposta imediata a um problema de segurança |
 | CAMO.A.160 | Comunicação de ocorrências |
 | CAMO.A.200 | Sistema de gestão |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| CAMO.A.200A | Sistema de gestão da segurança da informação |
+| [▼C2](http://publications.europa.eu/resource/celex/32019R1383R%2801%29) |  |
 | CAMO.A.202 | Sistema de informação sobre a segurança operacional |
 | CAMO.A.205 | Contratação e subcontratação |
 | CAMO.A.215 | Instalações |
@@ -31,14 +34,22 @@
 | CAMO.B.120 | Meios de conformidade |
 | CAMO.B.125 | Informação a comunicar à Agência |
 | CAMO.B.135 | Resposta imediata a um problema de segurança |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| CAMO.B.135A | Resposta imediata a um incidente ou vulnerabilidade de segurança da informação com impacto na segurança da aviação |
+| [▼C2](http://publications.europa.eu/resource/celex/32019R1383R%2801%29) |  |
 | CAMO.B.200 | Sistema de gestão |
-| CAMO.B.205 | Atribuição de funções a entidades qualificadas |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| CAMO.B.205 | Atribuição de tarefas |
+| [▼C2](http://publications.europa.eu/resource/celex/32019R1383R%2801%29) |  |
 | CAMO.B.210 | Alterações do sistema de gestão |
 | CAMO.B.220 | Arquivamento de registos |
 | CAMO.B.300 | Princípios de supervisão |
 | CAMO.B.305 | Programa de supervisão |
 | CAMO.B.310 | Processo de certificação inicial |
 | CAMO.B.330 | Alterações |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| CAMO.B.330A | Alterações ao sistema de gestão da segurança da informação |
+| [▼C2](http://publications.europa.eu/resource/celex/32019R1383R%2801%29) |  |
 | CAMO.B.350 | Constatações e medidas corretivas |
 | CAMO.B.355 | Suspensão, limitação e revogação |
 | [▼M8](http://publications.europa.eu/resource/celex/32020R0270) |  |

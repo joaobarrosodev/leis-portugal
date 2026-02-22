@@ -10,19 +10,17 @@ b) Se pretender utilizar um meio alternativo de conformidade, a entidade deve, a
 
 a) A CAO deve especificar o âmbito dos trabalhos no seu manual de aeronavegabilidade combinada (CAE), tal como previsto no ponto CAO.A.025.
 
-(1) Para aviões de massa máxima à descolagem (MTOM) de 2 730 kg e helicópteros de MTOM superior a 1 200 kg ou certificados para mais de 4 ocupantes, o âmbito dos trabalhos deverá indicar os tipos específicos de aeronaves. As alterações ao âmbito dos trabalhos devem ser aprovadas pela autoridade competente em conformidade com a alínea a) do ponto CAO.A.105 e com a alínea a) do ponto CAO.B.065.
+(1) Para aviões de massa máxima à descolagem (MTOM) superior a 2 730 kg e helicópteros de MTOM superior a 1 200 kg ou certificados para mais de quatro ocupantes, assim como para outras aeronaves diferentes das ELA2, o âmbito dos trabalhos deverá indicar os tipos específicos de aeronaves. As alterações ao âmbito dos trabalhos devem ser aprovadas pela autoridade competente em conformidade com a alínea a) do ponto CAO.A.105 e com a alínea a) do ponto CAO.B.065.
 
-(2) Para motores completos de turbina, o âmbito dos trabalhos deve indicar o fabricante do motor, o grupo, a série ou o tipo de tarefas de manutenção. As alterações ao âmbito dos trabalhos devem ser aprovadas pela autoridade competente em conformidade com a alínea a) do ponto CAO.A.105 e com a alínea a) do ponto CAO.B.065.
+(2) Para motores diferentes dos de pistão ou elétricos, o âmbito dos trabalhos deve indicar o fabricante do motor, o grupo, a série ou o tipo de tarefas de manutenção. As alterações ao âmbito dos trabalhos devem ser aprovadas pela autoridade competente em conformidade com a alínea a) do ponto CAO.A.105 e com a alínea a) do ponto CAO.B.065.
 
 (3) Uma CAO que empregue apenas uma pessoa para o planeamento e a execução das tarefas de manutenção não pode deter prerrogativas de manutenção para:
 
-a) aviões equipados com um motor de turbina (no caso de entidades certificadas para aeronaves);
+a) aviões, helicópteros e outras aeronaves diferentes das ELA2, se o seu grupo motopropulsor não for elétrico ou de pistão (no caso de entidades de certificação de aeronaves);
 
-b) helicópteros equipados com motores de turbina ou com mais de um motor de pistão (no caso de entidades certificadas para aeronaves);
+b) helicópteros equipados com mais de um motor de pistão (no caso de entidades de certificação de aeronaves);
 
-c) motores de pistão de ignição com 450 HP ou mais (no caso de entidades certificadas para motores); e
-
-d) motores de turbina completos (no caso de entidades certificadas para motores).
+c) motores completos diferentes dos motores de pistão com potência de saída inferior a 450 HP ou motores elétricos (no caso de entidades de certificação de aeronaves).
 
 (4) No que se refere às aeronaves não mencionadas no ponto (1), para componentes diferentes de motores de turbina completos e para serviços não destrutivos (NDT) - serviços especializados, o âmbito dos trabalhos deve ser controlado pela CAO, em conformidade com o procedimento previsto no ponto (a)(11) do ponto CAO.A.025. Para a manutenção de componentes diferentes dos motores completos, o âmbito dos trabalhos será classificado de acordo com as seguintes qualificações de sistemas:
 
@@ -66,9 +64,11 @@ d) motores de turbina completos (no caso de entidades certificadas para motores)
 
 (xx) C20: Estrutural;
 
-(xxi) C21: Água de lastro; e
+(xxi) C21: Água de lastro;
 
-(xxii) C22: Aumento da propulsão.
+(xxii) C22: Aumento da propulsão;
+
+(xxiii) C23: Outros.
 
 b) A aprovação da CAO é emitida com base no formulário que consta do apêndice I do presente anexo.
 
@@ -324,15 +324,15 @@ f) No caso de uma pequena CAO, o sistema de qualidade pode ser substituído por 
 
 a) Para que a autoridade competente possa determinar o cumprimento sistemático do presente anexo, a CAO deve notificar a autoridade competente de qualquer proposta de alteração aos elementos seguidamente indicados, antes de as alterações ser introduzidas:
 
-(1) alterações que afetem as informações contidas no título de certificação estabelecido no apêndice I e nos termos de aprovação do presente anexo;
+1) alterações que afetem as informações contidas no título de certificação estabelecido no apêndice I e nas condições de certificação do presente anexo;
 
-(2) mudança das pessoas a que se referem as alíneas a) e b) do ponto CAO.A.035;
+2) mudança das pessoas a que se referem as alíneas a) e b) do ponto CAO.A.035;
 
-(3) alterações nos tipos de aeronaves abrangidos pelo âmbito de atividade referido no ponto 1 da alínea a) do ponto CAO.A.020 no caso de aviões com uma massa máxima à descolagem superior a 2 730 kg (MTOM) e no caso de helicópteros com uma MTOM superior a 1 200 kg, ou certificados para mais de 4 ocupantes;
+3) alterações nos tipos de aeronaves abrangidos pelo âmbito de atividade referido no ponto 1 da alínea a) do ponto CAO.A.020 no caso de aviões com uma massa máxima à descolagem (MTOM) superior a 2 730 kg e no caso de helicópteros com uma MTOM superior a 1 200 kg, ou certificados para mais de quatro ocupantes e para qualquer outra aeronave diferentes de uma ELA2;
 
-(4) alterações no âmbito dos trabalhos a que se refere o ponto 2 da alínea a) do ponto CAO.A.020 no caso de motores de turbina completos;
+4) alterações no âmbito dos trabalhos a que se refere o ponto 2 da alínea a) do ponto CAO.A.020 no caso de motores diferentes dos de pistão ou elétricos;
 
-(5) alterações no procedimento de controlo estabelecido na alínea b) deste ponto.
+5) alterações no procedimento de controlo estabelecido na alínea b) deste ponto.
 
 b) Quaisquer outras alterações referentes a locais, instalações, equipamentos, ferramentas, materiais, procedimentos, âmbito de trabalho e pessoal serão controladas pela CAO, aplicando um procedimento de controlo previsto no CAE. A CAO deve apresentar à autoridade competente uma descrição dessas alterações e das correspondentes alterações do CAE no prazo de 15 dias a contar do dia em que tiver ocorrido a alteração.
 

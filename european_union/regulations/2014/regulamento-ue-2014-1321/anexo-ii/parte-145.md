@@ -29,6 +29,9 @@
 | 145.A.140 | Acesso |
 | 145.A.155 | Resposta imediata a um problema de segurança |
 | 145.A.200 | Sistema de gestão |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| 145.A.200A | Sistema de gestão da segurança da informação |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R1963) |  |
 | 145.A.202 | Sistema interno de informação sobre segurança |
 | 145.A.205 | Contratação e subcontratação |
 |  | SECÇÃO B — REQUISITOS DA AUTORIDADE |
@@ -37,14 +40,22 @@
 | 145.B.120 | Meios de conformidade |
 | 145.B.125 | Informação a comunicar à Agência |
 | 145.B.135 | Resposta imediata a um problema de segurança |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| 145.B.135A | Resposta imediata a um incidente ou vulnerabilidade de segurança da informação com impacto na segurança da aviação |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R1963) |  |
 | 145.B.200 | Sistema de gestão |
-| 145.B.205 | Atribuição de funções a entidades qualificadas |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| 145.B.205 | Atribuição de tarefas |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R1963) |  |
 | 145.B.210 | Alterações do sistema de gestão |
 | 145.B.220 | Arquivamento de registos |
 | 145.B.300 | Princípios de supervisão |
 | 145.B.305 | Programa de supervisão |
 | 145.B.310 | Processo de certificação inicial |
 | 145.B.330 | Alterações – organizações |
+| [▼M15](http://publications.europa.eu/resource/celex/32023R0203) |  |
+| 145.B.330A | Alterações ao sistema de gestão da segurança da informação |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R1963) |  |
 | 145.B.350 | Constatações e medidas corretivas; observações |
 | 145.B.355 | Suspensão, limitação e revogação |
 | Apêndice I | — Certificado Autorizado de Aptidão para Serviço — Formulário 1 da AESA |

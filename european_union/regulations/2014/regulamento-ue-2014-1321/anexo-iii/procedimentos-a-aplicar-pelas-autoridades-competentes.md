@@ -16,6 +16,8 @@ A autoridade competente deve dispor do pessoal necessário para assegurar o cump
 
 A autoridade competente deve estabelecer procedimentos documentados que especifiquem a forma como as disposições do presente anexo (parte 66) devem ser cumpridas. Esses procedimentos devem ser revistos e alterados por forma a assegurar a sua contínua conformidade.
 
+A autoridade competente deve estabelecer, implementar e manter um sistema de gestão da segurança da informação em conformidade com o anexo I (parte IS.AR) do Regulamento de Execução (UE) 2023/203, a fim de assegurar a gestão adequada dos riscos para a segurança da informação que possam ter impacto na segurança da aviação.
+
 a) A autoridade competente deve criar um sistema de arquivamento de registos, que permita efetuar o rastreio adequado de cada processo de emissão, revalidação, alteração, suspensão ou revogação de licenças de manutenção aeronáutica;
 
 b) Os registos devem conter, para cada licença de manutenção aeronáutica:

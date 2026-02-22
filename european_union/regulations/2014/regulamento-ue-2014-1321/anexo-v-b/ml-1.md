@@ -2,11 +2,17 @@
 
 a) Em conformidade com o artigo 3.º, n.º 2, o presente anexo (parte ML) é aplicável às aeronaves diferentes das aeronaves a motor complexas a seguir indicadas, não enumeradas no certificado de operador aéreo de uma transportadora aérea licenciada nos termos do Regulamento (CE) n.º 1008/2008:
 
-1. Aviões com uma massa máxima à descolagem (MTOM) de 2 730 kg, ou inferior;
+1) Aviões com uma massa máxima à descolagem (MTOM) de 2 730 kg, ou inferior;
 
-2. Autogiros com uma MTOM de 1 200 kg ou inferior, certificadas para um máximo de 4 ocupantes;
+2) Helicópteros com uma MTOM de 1 200 kg ou inferior, certificados para um máximo de quatro ocupantes;
 
-3. Outras aeronaves ELA2.
+3) Outras aeronaves ELA2;
+
+4) Aeronaves não convencionais com uma MTOM:
+
+i) igual ou inferior a 1 200 kg, se conseguirem manter uma velocidade horizontal em voo igual a zero, ou
+
+ii) igual ou inferior a 2 730 kg para as aeronaves diferentes das referidas na subalínea i).
 
 b) Para efeitos do presente anexo, a autoridade competente é a autoridade designada pelo Estado-Membro de matrícula da aeronave.
 
@@ -36,7 +42,7 @@ c) Todas as pessoas ou entidades que executam trabalhos de manutenção da aeron
 
 d) O piloto-comandante da aeronave é responsável pela realização satisfatória da inspeção pré-voo. Essa inspeção deve ser realizada pelo piloto ou por outra pessoa qualificada, mas não necessariamente por uma entidade de manutenção certificada ou pelo pessoal de certificação.
 
-e) Para aeronaves operadas por organizações de formação certificadas comerciais («ATO») e organizações de formação declarada comerciais (DTO) a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ou que não sejam operadas em conformidade com o anexo VII do Regulamento (UE) n.º 965/2012 (parte NCO) ou operadas em conformidade com a subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ou subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^12^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0021)), o operador deve:
+e) Para aeronaves operadas por organizações de formação certificadas comerciais («ATO») e organizações de formação declarada comerciais (DTO) a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ou que não sejam operadas em conformidade com o anexo VII do Regulamento (UE) n.º 965/2012 (parte NCO) ou operadas em conformidade com a subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ou subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^12^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0022)), o operador deve:
 
 1. Ser aprovado como CAMO ou como CAO, para a gestão da aeronavegabilidade permanente da sua aeronave, em conformidade com o anexo V-C (parte CAMO), a subparte G do anexo I (parte M) ou o anexo V-D (parte CAO), ou contratar uma das referidas entidades, utilizando o contrato que consta do apêndice I do presente anexo;
 
@@ -48,7 +54,7 @@ f) [**►M8**](http://publications.europa.eu/resource/celex/32020R0270) Para as 
 
 g) O proprietário deve conceder à autoridade competente o acesso à aeronave e aos registos da aeronave, para que a mesma possa determinar se a aeronave cumpre os requisitos do presente anexo.
 
-h) Caso uma aeronave que figura num certificado de operador aéreo seja utilizada para operações não comerciais ou operações especializadas nos termos da subsecção ORO.GEN.310 do anexo III ou da subsecção NCO.GEN.104 do anexo VII do Regulamento (UE) n.º 965/2012 ([^13^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0022)), o operador deve assegurar que as tarefas associadas à aeronavegabilidade permanente sejam executadas pela CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou com a subparte G do anexo I (parte M) pela entidade de aeronavegabilidade combinada («CAO»), certificada em conformidade com o anexo V-D (parte CAO), consoante o caso, do titular do certificado de operador aéreo.
+h) Caso uma aeronave que figura num certificado de operador aéreo seja utilizada para operações não comerciais ou operações especializadas nos termos da subsecção ORO.GEN.310 do anexo III ou da subsecção NCO.GEN.104 do anexo VII do Regulamento (UE) n.º 965/2012 ([^13^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0023)), o operador deve assegurar que as tarefas associadas à aeronavegabilidade permanente sejam executadas pela CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou com a subparte G do anexo I (parte M) pela entidade de aeronavegabilidade combinada («CAO»), certificada em conformidade com o anexo V-D (parte CAO), consoante o caso, do titular do certificado de operador aéreo.
 
 a) Sem prejuízo dos requisitos de comunicação estabelecidos no anexo II (parte 145) e no anexo V-C (parte CAMO), qualquer pessoa ou entidade responsável em conformidade com o ponto ML.A.201 deve comunicar todas as condições identificadas de uma aeronave ou componente de aeronave que ponham em risco a segurança do voo:
 
@@ -124,13 +130,15 @@ d) Teste de funcionamento do transponder (caso exista);
 
 e) Teste de funcionamento do sistema pitot-estático;
 
-f) No caso dos aviões:
+f) No caso dos aviões, conforme aplicável ao grupo motopropulsor do avião:
 
 i) verificações do funcionamento da potência e rpm, magnetos, pressão do combustível e do óleo e temperaturas do motor;
 
-ii) para motores equipados com controlo automático de motor, o procedimento de aceleração publicado;
+ii) para motores equipados com controlo automático de motor, o procedimento de verificações publicado;
 
 iii) para motores de cárter seco, motores com turboalimentadores e motores com refrigeração por líquido, uma verificação do funcionamento para deteção de problemas na circulação dos fluidos;
+
+iv) relativamente a um grupo motopropulsor diferente do motor de pistão, as tarefas de manutenção definidas nas ICA emitidas pelo DAH do avião;
 
 g) Inspeção do estado e do acoplamento dos elementos, sistemas e componentes estruturais correspondentes às áreas seguintes:
 
@@ -448,7 +456,7 @@ b) A avaliação da aeronavegabilidade e a emissão do CAA devem ser efetuadas e
 
 3. Pela entidade de manutenção certificada que executa a inspeção 100 horas/ano prevista no PMA;
 
-4. Para aeronaves operadas ao abrigo do anexo VII (parte NCO) do Regulamento (UE) n.º 965/2012, ou no caso de balões não operados ao abrigo da subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ([^14^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0023)), ou ainda, no caso de planadores não abrangidos pela subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^15^](http://publications.europa.eu/resource/cellar/c9f004e2-b9b3-11f0-b37f-01aa75ed71a1.0019.02/DOC_1#E0024)), pelo pessoal de certificação independente que executa a inspeção 100 horas/ano prevista no PMA, quando seja:
+4. Para aeronaves operadas ao abrigo do anexo VII (parte NCO) do Regulamento (UE) n.º 965/2012, ou no caso de balões não operados ao abrigo da subparte ADD do anexo II (parte BOP) do Regulamento (UE) 2018/395 ([^14^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0024)), ou ainda, no caso de planadores não abrangidos pela subparte DEC do anexo II (parte SAO) do Regulamento (UE) 2018/1976 ([^15^](http://publications.europa.eu/resource/cellar/fffac14a-27a0-11f1-a7dd-01aa75ed71a1.0019.02/DOC_2#E0025)), pelo pessoal de certificação independente que executa a inspeção 100 horas/ano prevista no PMA, quando seja:
 
 i) titular de uma licença emitida em conformidade com o anexo III (parte 66) para a aeronave correspondente ou, se o anexo III (parte 66) não for aplicável à aeronave em causa, de um qualificação nacional de profissional de certificação válida para essa aeronave,
 
