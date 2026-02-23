@@ -10,7 +10,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 4) «Transportadora aérea», uma empresa de transporte aéreo titular de uma licença de exploração válida ou equivalente;
 
-5) «Transportadora aérea comunitária», uma transportadora aérea titular de uma licença de exploração válida concedida por um Estado-Membro em conformidade com o Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas [([^6])](http://publications.europa.eu/resource/cellar/da45f838-cc98-4788-be3b-2ac0a9768ae1.0019.02/DOC_1#ntr6-L_2008097PT.01007201-E0006);
+5) «Transportadora aérea comunitária», uma transportadora aérea titular de uma licença de exploração válida concedida por um Estado-Membro em conformidade com o Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^1^](http://publications.europa.eu/resource/cellar/5e1aac9d-3298-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 6) «Entidade», qualquer pessoa, organização ou empresa que não seja um operador;
 

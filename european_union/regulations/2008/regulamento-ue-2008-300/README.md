@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-04-09 | Regulamento (CE) n.° 300/2008 do Parlamento Europeu e do Conselho, de 11 de Março de 2008 |
+| 2026-02-23 | REGULAMENTO (UE) N. o 18/2010 e mais 1 ato |
