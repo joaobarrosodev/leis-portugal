@@ -2,7 +2,7 @@
 
 1. Num material ou objecto multimateriais multicamadas, a composição de cada camada de matéria plástica deve estar em conformidade com o disposto no presente regulamento.
 
-2. Em derrogação ao disposto no n.º 1, num material ou objecto multimateriais multicamadas, uma camada de plástico que não se encontre em contacto directo com os alimentos e esteja separada dos mesmos por uma barreira funcional pode ser fabricada com substâncias que não constem da lista da União [**►M19**](http://publications.europa.eu/resource/celex/32025R0351) —————**◄**.
+2. Em derrogação ao disposto no n.º 1, num material ou objecto multimateriais multicamadas, uma camada de plástico que não se encontre em contacto directo com os alimentos e esteja separada dos mesmos por uma barreira funcional pode ser fabricada com substâncias que não constem da lista da União nem da lista provisória.
 
 3.
 

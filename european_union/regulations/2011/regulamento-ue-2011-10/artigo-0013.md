@@ -16,7 +16,7 @@ b) Ser fabricada com substâncias que não constem da lista da União [**►M19*
 
 As substâncias que não constam da lista da União [**►M19**](http://publications.europa.eu/resource/celex/32025R0351) —————**◄** referidas na alínea b) do n.º 2 não devem pertencer a nenhuma das seguintes categorias:
 
-a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0007));
+a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0007));
 
 b) Substâncias em nanoformas.
 

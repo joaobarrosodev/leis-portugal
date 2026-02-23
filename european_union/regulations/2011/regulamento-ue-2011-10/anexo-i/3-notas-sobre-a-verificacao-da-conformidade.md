@@ -50,4 +50,6 @@ Coluna 2 (Nota sobre a verificação da conformidade): regras a respeitar ao ver
 | (29) | Em polímeros polares que incham em contacto com os alimentos para os quais o simulador B é atribuído no anexo III, existe o risco de, em condições de contacto severas, serem excedidos os limites de migração do alumínio e do fluoreto. Em condições de contacto superiores a 4 horas a 100 °C, esta excedência pode ser elevada. |
 | [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |
 | (30) | Há o risco de os limites de migração poderem ser ultrapassados; a migração aumenta com o aumento da espessura do plástico em que a substância está contida, com a diminuição da polaridade do polímero e a diminuição do grau de esterificação da própria substância. |
+| [▼M20](http://publications.europa.eu/resource/celex/32026R0245) |  |
+| (31) | Para verificar a conformidade, utilizar água em vez dos simuladores alimentares enumerados quadro 1 do anexo III. |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |

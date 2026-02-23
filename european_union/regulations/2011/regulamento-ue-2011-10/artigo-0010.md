@@ -6,7 +6,7 @@
 
 Os materiais e objetos de matéria plástica podem conter plástico reprocessado se esse plástico reprocessado satisfizer as seguintes condições:
 
-a) É um subproduto autorizado nos termos do artigo 5.º da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d627625b-2a9e-11f0-8a44-01aa75ed71a1.0019.02/DOC_1#E0004));
+a) É um subproduto autorizado nos termos do artigo 5.º da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 b) É recolhido e utilizado em conformidade com a secção C do anexo do Regulamento (CE) n.º 2023/2006;
 
