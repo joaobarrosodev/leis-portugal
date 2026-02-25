@@ -8,4 +8,8 @@
 
 4 - Sem prejuízo do disposto na Portaria n.º 55/2014, de 6 de março, a decisão da Força de Segurança é comunicada ao requerente, no prazo de cinco dias úteis a contar da data de entrada do pedido, com indicação, em caso de deferimento, do custo estimado do serviço a prestar.
 
-5 - A decisão sobre a requisição de policiamento cabe ao comandante da Força de Segurança territorialmente competente, constituindo fundamento para o indeferimento do pedido, entre outros, a falta de apresentação, em tempo, de prova documental que ateste o cumprimento das normas legais exigidas, nomeadamente licenças, autorizações ou seguros de responsabilidade civil.
+5 - A decisão sobre a requisição de policiamento cabe ao comandante da força de segurança territorialmente competente, que atende à adequação e necessidade de policiamento do evento, em observância do princípio da proporcionalidade, bem como à gestão equilibrada do efetivo.
+
+6 - A falta de apresentação, em tempo, de prova documental que ateste o cumprimento das normas legais exigidas, nomeadamente licenças, autorizações ou seguros de responsabilidade civil, constitui fundamento para o indeferimento do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 64/2026/1 - Diário da República n.º 28/2026, Série I de 2026-02-10](https://diariodarepublica.pt/dr/detalhe/portaria/64-2026-1043405190), em vigor a partir de 2026-02-25

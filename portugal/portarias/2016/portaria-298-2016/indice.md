@@ -30,6 +30,10 @@
 
 ## Anexo II — Tabelas de valores devidos pela prestação de serviços remunerados pela GNR e PSP
 
+[TABELA A — (artigo 6.º, n.º 1)](anexo-ii/tabela-a.md)
+
+[TABELA B — (artigo 6.º, n.º 2)](anexo-ii/tabela-b.md)
+
 [Anexo III — Tabela de valores devidos pela utilização de canídeos e equídeos em serviços remunerados prestados pela GNR e PSP](anexo-iii/anexo.md)
 
 [Anexo IV — Tabela de valores devidos pela utilização de veículos e equipamentos em serviços remunerados prestados pela GNR e PSP](anexo-iv/anexo.md)
