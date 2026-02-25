@@ -23,3 +23,5 @@ c) A abertura superior do canalete deve ser protegida contra a acção dos agent
 d) As saídas do canalete para as derivações de piso devem ser convenientemente vedadas.
 
 6 - As derivações de piso devem ser mecanicamente protegidas e executadas com materiais não combustíveis (M.0).
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25

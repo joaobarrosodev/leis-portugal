@@ -10,7 +10,11 @@
 
 ## Anexo — REGULAMENTO TÉCNICO RELATIVO AO PROJECTO, CONSTRUÇÃO, EXPLORAÇÃO E MANUTENÇÃO DAS INSTALAÇÕES DE GÁS COMBUSTÍVEL CANALIZADO EM EDIFÍCIOS.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
@@ -23,6 +27,8 @@
 [Artigo 5.º — Limitação das pressões de serviço](anexo/artigo-0005.md)
 
 ### Capítulo II — Tubagens e acessórios
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
 
 [Artigo 6.º — Materiais](anexo/artigo-0006.md)
 
@@ -44,7 +50,11 @@
 
 ### Capítulo III — Concepção das instalações
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
 
 [Artigo 15.º — Entrada das tubagens em edifícios](anexo/artigo-0015.md)
 
@@ -78,6 +88,8 @@
 
 #### Secção II — Edifícios com coluna montante interior
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
+
 [Artigo 30.º — Princípio geral](anexo/artigo-0030.md)
 
 [Artigo 31.º — Colunas montantes nos edifícios novos](anexo/artigo-0031.md)
@@ -92,6 +104,8 @@
 
 #### Secção III — Edifícios com coluna montante exterior
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
+
 [Artigo 36.º — Princípio geral](anexo/artigo-0036.md)
 
 [Artigo 37.º — Colunas montantes e derivações de piso](anexo/artigo-0037.md)
@@ -102,6 +116,8 @@
 
 #### Secção IV — Edifícios de grande altura
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
+
 [Artigo 40.º — Princípio geral](anexo/artigo-0040.md)
 
 [Artigo 41.º — Coluna montante](anexo/artigo-0041.md)
@@ -111,6 +127,8 @@
 [Artigo 43.º — Instalação de contadores de gás](anexo/artigo-0043.md)
 
 ### Capítulo IV — Colocação em obra
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
 
 [Artigo 44.º — Disposições gerais](anexo/artigo-0044.md)
 
@@ -142,6 +160,8 @@
 
 ### Capítulo V — Instalações alimentadas com gases mais densos que o ar
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
+
 [Artigo 58.º — Disposição geral](anexo/artigo-0058.md)
 
 [Artigo 59.º — Localização dos postos de garrafas de gás](anexo/artigo-0059.md)
@@ -154,6 +174,8 @@
 
 ### Capítulo VI — Entrada em funcionamento
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
+
 [Artigo 63.º — Disposições gerais](anexo/artigo-0063.md)
 
 [Artigo 64.º — Ensaios de resistência mecânica](anexo/artigo-0064.md)
@@ -163,6 +185,8 @@
 [Artigo 66.º — Pesquisa de fugas](anexo/artigo-0066.md)
 
 ### Capítulo VII — Normalização e certificação
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
 
 [Artigo 67.º — Normas técnicas aplicáveis](anexo/artigo-0067.md)
 

@@ -17,3 +17,5 @@ b) Hidraulicamente, se a pressão de ensaio exceder 6 bar.
 a) A pressão de ensaio ser de 6 bar, medida com um manómetro aferido, do tipo Bourdon ou equivalente, com divisões de 0,1 bar;
 
 b) A pressão ser mantida durante o tempo necessário à inspecção e detecção de eventuais fugas.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25

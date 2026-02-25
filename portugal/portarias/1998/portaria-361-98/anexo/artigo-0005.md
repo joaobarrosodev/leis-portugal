@@ -19,3 +19,5 @@ d) Nas tubagens inseridas nos espaços comuns dos edifícios, entre os tectos fa
 5 - Nas instalações de gás funcionando a baixa pressão deve ser considerado o efeito da altura do edifício na pressão de alimentação aos aparelhos a gás.
 
 6 - Nos casos de reconversão em edifícios ocupados ou que recebem público, as instalações executadas com tubo de chumbo poderão funcionar com pressões nominais até 50 mbar.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25

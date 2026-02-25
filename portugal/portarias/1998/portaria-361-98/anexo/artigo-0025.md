@@ -5,3 +5,5 @@
 2 - Os dispositivos de recolha dos condensados devem ser implantados de modo a evitar que os condensados atinjam os contadores.
 
 3 - Cada ponto baixo das instalações alimentadas com gases húmidos deve ser equipado com um dispositivo de evacuação dos condensados, tendo-se em conta o estipulado no n.º 10 do artigo 13.º
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25

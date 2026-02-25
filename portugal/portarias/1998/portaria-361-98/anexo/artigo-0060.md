@@ -13,3 +13,5 @@ c) A tubagem ficar contida numa manga de aço, aberta em ambos os extremos, send
 d) Os extremos da manga ficarem a uma distância igual ou superior a 3 m de qualquer abertura que comunique com a cave;
 
 e) Não existirem fogos nus.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25

@@ -7,3 +7,5 @@
 3 - Se existir um by-pass do contador, este só deve ser executado com o expresso consentimento da entidade exploradora ou por esta mesma.
 
 4 - O dispositivo de corte existente no braço do by-pass deve ser selado na posição de fechado.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 424/2025/1 - Diário da República n.º 230/2025, Série I de 2025-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/424-2025-955747732), em vigor a partir de 2026-02-25
