@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, Joaquim Miranda Sarmento, em 31 de março de 2025. - A Ministra da Saúde, Ana Paula Martins, em 1 de abril de 2025. - A Ministra do Trabalho, Solidariedade e Segurança Social, Rosário Palma Ramalho, em 1 de abril de 2025.
