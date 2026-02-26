@@ -20,4 +20,6 @@ c) Persistindo a igualdade, pela ordenação final obtida no procedimento concur
 
 7 - A Lista homologada é publicitada na intranet e notificada aos trabalhadores envolvidos.
 
-8 - É aplicável, com as devidas adaptações, o disposto no artigo 46.º, da Lei n.º 35/2014, de 20 de junho, e na Portaria n.º 83-A/2009, de 22 de janeiro, alterada e republicada pela Portaria n.º 145-A/2011, de 6 de abril.
+8 - É aplicável, com as devidas adaptações, o disposto no artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, e na Portaria n.º 233/2022, de 9 de setembro, que regulamenta a tramitação do procedimento concursal de recrutamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 91/2026/1 - Diário da República n.º 39/2026, Série I de 2026-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/91-2026-1060523847), em vigor a partir de 2026-02-26.

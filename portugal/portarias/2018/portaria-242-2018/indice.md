@@ -27,3 +27,5 @@
 [Artigo 8.º — Júri e orientador do curso](anexo/artigo-0008.md)
 
 [Artigo 9.º — Produção de efeitos](anexo/artigo-0009.md)
+
+[QUADRO ANEXO — Parte I - Formação teórica comum às Entidades](quadro-anexo/anexo.md)
