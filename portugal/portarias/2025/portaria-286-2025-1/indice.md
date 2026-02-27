@@ -36,7 +36,7 @@
 
 #### Secção II — «REINDUSTRIALIZAR», «IA NAS PME» E «ECONOMIA DE DEFESA E SEGURANÇA»
 
-[Artigo 12.º — Âmbito territorial](anexo/artigo-0012.md)
+[Artigo 12 — Âmbito territorial](anexo/artigo-0012.md)
 
 [Artigo 13.º — Âmbito setorial](anexo/artigo-0013.md)
 
