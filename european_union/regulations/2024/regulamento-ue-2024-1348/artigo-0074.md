@@ -8,7 +8,7 @@ Exercício da delegação
 
 3. A delegação de poderes referida nos artigos 60.º, 62.º, e 63.º pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou em data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 
-4. Antes de adotar um ato delegado, a Comissão consulta os peritos designados por cada Estado-Membro de acordo com os princípios estabelecidos no Acordo Interinstitucional, de 13 de abril de 2016, sobre legislar melhor ([^2^](http://publications.europa.eu/resource/cellar/df8dffa1-0cf2-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0002)).
+4. Antes de adotar um ato delegado, a Comissão consulta os peritos designados por cada Estado-Membro de acordo com os princípios estabelecidos no Acordo Interinstitucional, de 13 de abril de 2016, sobre legislar melhor ([^2^](http://publications.europa.eu/resource/cellar/0867b1a9-3f21-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0002)).
 
 5. Assim que adotar um ato delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
 

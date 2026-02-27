@@ -6,7 +6,7 @@ Direito de permanência durante o procedimento administrativo
 
 2. O direito de permanência não habilita o requerente à autorização de residência nem lhe confere o direito de viajar no território de outros Estados-Membros sem um documento de viagem, como previsto no artigo 6.º, n.º 3, da Diretiva (UE) 2024/1346.
 
-3. O requerente não tem o direito de permanecer no território do Estado-Membro em causa durante o procedimento administrativo caso esteja sujeito a uma obrigação de entrega a outro Estado-Membro por força de um mandado de detenção europeu emitido em conformidade com a Decisão-Quadro 2002/584/JAI do Conselho ([^1^](http://publications.europa.eu/resource/cellar/df8dffa1-0cf2-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0001)).
+3. O requerente não tem o direito de permanecer no território do Estado-Membro em causa durante o procedimento administrativo caso esteja sujeito a uma obrigação de entrega a outro Estado-Membro por força de um mandado de detenção europeu emitido em conformidade com a Decisão-Quadro 2002/584/JAI do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0867b1a9-3f21-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 4.
 

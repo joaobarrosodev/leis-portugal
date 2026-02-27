@@ -16,7 +16,7 @@ i) o requerente for objeto de um procedimento de apreciação acelerado nos term
 
 ii) o requerente estiver sujeito ao procedimento de fronteira, exceto se for menor não acompanhado;
 
-b) Uma decisão de indeferimento de um pedido de proteção internacional considerado inadmissível nos termos do artigo 38.º, n.º 1, alíneas a), d) ou e), ou do artigo 38.º, n.º 2, exceto se o requerente for menor não acompanhado sujeito ao procedimento de fronteira;
+b) Uma decisão de indeferimento de um pedido de proteção internacional considerado inadmissível nos termos do artigo 38.º, n.º 1, alíneas a), b), c), d) ou e), ou do artigo 38.º, n.º 2, exceto se o requerente for menor não acompanhado sujeito ao procedimento de fronteira;
 
 c) Uma decisão de indeferimento de um pedido de proteção internacional considerado tacitamente retirado;
 

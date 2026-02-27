@@ -2,7 +2,7 @@
 
 Conceito de país de origem seguro
 
-1. Um país terceiro só pode ser designado país de origem seguro nos termos do presente regulamento, se, com base na situação jurídica, na aplicação da lei no âmbito de um regime democrático e na situação política em geral, puder ser demonstrado que não existe perseguição na aceção do artigo 9.º do Regulamento (UE) 2024/1347, nem risco efetivo de sofrer ofensas graves na aceção do artigo 15.º desse regulamento.
+1. Os países terceiros só podem ser designados países de origem seguros nos termos do presente regulamento, se, com base na situação jurídica, na aplicação da lei no âmbito de um regime democrático e na situação política em geral, puder ser demonstrado que não existe perseguição na aceção do artigo 9.º do Regulamento (UE) 2024/1347, nem risco real de ofensa grave na aceção do artigo 15.º desse regulamento.
 
 2. A designação de um país terceiro como país de origem seguro a nível nacional e da União pode ser feita de modo a incluir exceções aplicáveis a determinadas partes do seu território ou a categorias de pessoas claramente identificáveis.
 

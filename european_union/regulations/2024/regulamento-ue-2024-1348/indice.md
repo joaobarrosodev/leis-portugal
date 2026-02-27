@@ -178,7 +178,7 @@
 
 [Artigo 62.º](artigo-0062.md)
 
-[Artigo 63.º](artigo-0063.md)
+[Artigo 63.º — Suspensão e retirada da designação de um país terceiro como país terceiro seguro ou como país de origem seguro a nível da União](artigo-0063.md)
 
 [Artigo 64.º](artigo-0064.md)
 
@@ -224,9 +224,11 @@
 
 [Artigo 79.º](artigo-0079.md)
 
-## ANEXO
+## ANEXO I
 
-[Tabela de correspondência](anexo/tabela-de-correspondencia.md)
+[Tabela de correspondência](anexo-i/tabela-de-correspondencia.md)
+
+[ANEXO II](anexo-ii/anexo.md)
 
 ## Notas
 
@@ -235,3 +237,5 @@
 > () JO L 123 de 12.5.2016, p. 1.
 
 > () Diretiva 2005/85/CE do Conselho, de 1 de dezembro de 2005, relativa a normas mínimas aplicáveis ao procedimento de concessão e retirada do estatuto de refugiado nos Estados-Membros (JO L 326 de 13.12.2005, p. 13).
+
+> ([^1^](http://publications.europa.eu/resource/cellar/0867b1a9-3f21-11f1-814f-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Esta designação não prejudica as posições relativas ao estatuto e está conforme com a Resolução 1244/1999 do CSNU e com o parecer do TIJ sobre a declaração de independência do Kosovo.
