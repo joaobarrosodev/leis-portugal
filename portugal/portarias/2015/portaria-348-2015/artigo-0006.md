@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Submissão de candidaturas para novas plantações de vinhas
 
-1 - A abertura das candidaturas ocorre anualmente a partir de 1 de março até, no máximo, 1 de maio, por um prazo que não pode ser inferior a um mês, através de aviso publicado no sítio da Internet do IVV, I. P., podendo ser aberto novo período de submissão de candidaturas, nos termos e para os efeitos a que se refere o n.º 4 do artigo 4.º, no caso de os pedidos elegíveis apresentados não esgotarem a superfície disponibilizada.
+1 - A abertura das candidaturas ocorre anualmente até, no máximo, 1 de maio, por um prazo que não pode ser inferior a um mês, através de aviso publicado no sítio da Internet do IVV, I. P., podendo ser aberto novo período de submissão de candidaturas, nos termos e para os efeitos a que se refere o n.º 4 do artigo 4.º, no caso de os pedidos elegíveis apresentados não esgotarem a superfície disponibilizada.
 
 2 - A decisão sobre cada candidatura deve ser conhecida até 1 de agosto do mesmo ano e comunicada aos candidatos, através dos respetivos endereços eletrónicos indicados na candidatura.
 
@@ -19,6 +19,8 @@ ii) Vinhos com indicação geográfica protegida;
 iii) Vinhos sem indicação geográfica;
 
 d) Outros, a definir no despacho referido no n.º 4 do artigo 4.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 94/2026/1 - Diário da República n.º 41/2026, Série I de 2026-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/94-2026-1062753818), em vigor a partir de 2026-02-28.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 87/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/87-2022-178660788), em vigor a partir de 2022-02-05
 

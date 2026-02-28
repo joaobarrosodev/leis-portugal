@@ -1,12 +1,12 @@
 ###### Artigo 4.º — Autorizações para novas plantações
 
-1 - A área a distribuir anualmente para novas plantações será aquela que apresentar a maior superfície de uma das seguintes alternativas:
+1 - A área a distribuir anualmente para novas plantações corresponderá a uma das seguintes alternativas:
 
-a) 1 % da superfície total efetivamente plantada com vinha nos respetivos territórios, nas dimensões medidas à data de 31 de julho do ano anterior; ou,
+a) Até 1 % da superfície total efetivamente plantada com vinha nos respetivos territórios, nas dimensões medidas à data de 31 de julho do ano anterior; ou,
 
-b) 1 % da superfície que compreenda a superfície efetivamente plantada com vinha nos respetivos territórios, nas dimensões medidas à data de 31 de julho de 2015, e a superfície abrangida por direitos de plantação concedidos aos produtores no seu território nos termos dos artigos 85.º-H, 85.º-I ou 85.º-K, do Regulamento (CE) n.º 1234/2007, de 22 de outubro de 2007, e que estivessem disponíveis para conversão em autorizações em 1 de janeiro de 2016, ao abrigo do artigo 68.º do Regulamento (UE) n.º 1308/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013.
+b) Até 1 % da superfície que compreenda a superfície efetivamente plantada com vinha nos respetivos territórios, nas dimensões medidas à data de 31 de julho de 2015.
 
-2 - A superfície disponível para autorizações em zonas geográficas delimitadas de denominação de origem protegida (DOP) ou indicação geográfica protegida (IGP) pode ser limitada, tendo em conta as recomendações apresentadas pelo Instituto dos Vinhos do Douro e Porto, I. P. (IVDP, I. P.), o Instituto do Vinho, do Bordado e do Artesanato da Madeira, I. P. (IVBAM, I. P.) e as organizações interprofissionais regionais reconhecidas do setor vitivinícola, nos seguintes termos:
+2 - A superfície disponível para autorizações em zonas geográficas delimitadas de denominação de origem protegida (DOP) ou indicação geográfica protegida (IGP) pode ser limitada, tendo em conta as recomendações apresentadas pelo Instituto dos Vinhos do Douro e Porto, I. P. (IVDP, I. P.), o Instituto do Vinho, do Bordado e do Artesanato da Madeira, I. P. (IVBAM, I. P.), o Instituto da Vinha e do Vinho dos Açores, IPRA (IVV Açores, IPRA) e as organizações interprofissionais regionais reconhecidas do setor vitivinícola, nos seguintes termos:
 
 a) As recomendações, a emitir para um período máximo de três anos, devem ser devidamente justificadas por um ou vários dos seguintes fundamentos específicos:
 
@@ -21,5 +21,7 @@ b) Só são aceites as recomendações que forem rececionadas no IVV, I. P. até
 3 - As recomendações referidas no número anterior podem, ainda, contemplar as condições de aplicação do ponto v) da alínea b) do n.º 2 do artigo 5.º, relativas aos n.os 2 e 3 do ponto G do anexo ii do Regulamento Delegado (UE) 2018/273 da Comissão, de 11 de dezembro de 2017.
 
 4 - Anualmente, até 1 de março, sob proposta fundamentada do IVV, I. P., e por despacho do membro do Governo responsável pela área da agricultura, é publicitada a área total a distribuir, conforme determinação prevista no n.º 1, e a decisão sobre as eventuais limitações ao crescimento anual de superfície de vinha a nível regional, devendo o crescimento, em todas as regiões, ser superior a 0 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 94/2026/1 - Diário da República n.º 41/2026, Série I de 2026-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/94-2026-1062753818), em vigor a partir de 2026-02-28.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 87/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/87-2022-178660788), em vigor a partir de 2022-02-05

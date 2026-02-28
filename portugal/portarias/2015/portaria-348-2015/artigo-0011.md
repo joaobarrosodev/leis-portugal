@@ -14,4 +14,6 @@ b) O IVV, I. P. concede as autorizações num prazo de três meses, sendo que, p
 
 5 - Uma superfície equivalente à superfície abrangida por direitos de plantação que eram elegíveis para conversão em autorizações de plantação até 31 de dezembro de 2022, nos termos da alínea a) do n.º 1, mas que não tenham sido convertidas até essa data, pode ser utilizada para conceder autorizações para novas plantações, o mais tardar até 31 de dezembro de 2025.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 94/2026/1 - Diário da República n.º 41/2026, Série I de 2026-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/94-2026-1062753818), em vigor a partir de 2026-02-28.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 87/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/87-2022-178660788), em vigor a partir de 2022-02-05

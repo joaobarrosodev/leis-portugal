@@ -10,7 +10,7 @@ c) A vinha a arrancar não seja uma superfície vitivinícola abandonada.
 
 2 - O IVV, I. P. concede as autorizações de replantação referidas no número anterior no prazo de três meses após a submissão do pedido válido.
 
-3 - A autorização a que se refere o n.º 1 é utilizada na mesma exploração em que foi efetuado o arranque e é válida por um período de três anos a contar da data de concessão, não sendo prorrogável.
+3 - A autorização a que se refere o n.º 1 é utilizada na mesma exploração em que foi efetuado o arranque e é válida pelo período previsto no n.º 3 do artigo 62.º do Regulamento (UE) n.º 1308/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro.
 
 4 - Em derrogação do número anterior, quando a replantação tenha lugar na mesma parcela ou parcelas em que foi efetuado o arranque, a autorização é válida por um período de seis anos a contar da data da sua concessão, não sendo prorrogável.
 
@@ -23,5 +23,7 @@ c) A vinha a arrancar não seja uma superfície vitivinícola abandonada.
 8 - A garantia a que se refere o número anterior é liberada, ao produtor, no prazo de 45 dias após a comunicação do arranque da vinha velha à Direção Regional de Agricultura e Pescas (DRAP) territorialmente competente.
 
 9 - Se o arranque não for realizado no prazo previsto no n.º 6, os produtores serão notificados pelo IVV, I. P., desse incumprimento e ficam sujeitos às sanções previstas no Regulamento Delegado (UE) 2018/273 da Comissão, de 11 de dezembro de 2017.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 94/2026/1 - Diário da República n.º 41/2026, Série I de 2026-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/94-2026-1062753818), em vigor a partir de 2026-02-28.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 87/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/87-2022-178660788), em vigor a partir de 2022-02-05
