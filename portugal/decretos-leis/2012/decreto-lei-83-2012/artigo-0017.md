@@ -15,3 +15,5 @@ e) Requisitar para exame, consulta e junção aos autos livros, documentos, regi
 2 - Ao pessoal referido no número anterior é aplicável o regime jurídico da atividade inspetiva dos serviços de inspeção, auditoria e fiscalização da administração central do Estado, no que se refere ao regime de incompatibilidades e impedimentos, bem como ao direito a apoio em processos judiciais.
 
 3 - O pessoal do ISS, I. P., no exercício das prerrogativas previstas no presente artigo, é portador de um documento de identificação próprio, de modelo a fixar por portaria do membro do Governo responsável pela área da segurança social, devendo exibi-lo no exercício das suas funções.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 63/2026 - Diário da República n.º 40/2026, Série I de 2026-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2026-1060895758), em vigor a partir de 2026-03-01.

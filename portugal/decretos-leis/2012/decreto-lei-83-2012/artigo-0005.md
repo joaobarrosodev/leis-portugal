@@ -15,3 +15,5 @@ d) Assegurar a aplicação dos instrumentos internacionais em matéria de segura
 e) Promover medidas de modernização administrativa, colaborar na definição do sistema de informação da segurança social e avaliar a respetiva eficácia e assegurar, em articulação com o Instituto de Informática, I. P., o funcionamento do sistema de informática e comunicações do ISS, I. P.;
 
 f) Aplicar coimas e sanções acessórias às contraordenações praticadas por beneficiários, contribuintes e estabelecimentos de apoio social.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 63/2026 - Diário da República n.º 40/2026, Série I de 2026-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2026-1060895758), em vigor a partir de 2026-03-01.

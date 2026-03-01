@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1 — Natureza](artigo-0001.md)
+[Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Jurisdição territorial e sede](artigo-0002.md)
 
