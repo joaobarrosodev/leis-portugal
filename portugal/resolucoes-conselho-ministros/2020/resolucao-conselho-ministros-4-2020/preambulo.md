@@ -133,5 +133,3 @@ b) Validar os relatórios anuais e o relatório final a apresentar pelo coordena
 20 - Estabelecer que o mandato da Estrutura de Missão cessa a 31 de dezembro de 2026.
 
 21 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 12-A/2023 - Diário da República n.º 25/2023, 1º Suplemento, Série I de 2023-02-03](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-a-2023-207062800), em vigor a partir de 2023-02-04
