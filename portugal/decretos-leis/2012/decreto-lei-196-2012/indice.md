@@ -6,7 +6,9 @@
 
 [Artigo 2.º — Jurisdição territorial e sede](artigo-0002.md)
 
-[Artigo 3.º — Missão e atribuições](artigo-0003.md)
+[Artigo 3.º — Missão](artigo-0003.md)
+
+[Artigo 3.º-A — Atribuições](artigo-0003-a.md)
 
 [Artigo 4.º — Órgãos](artigo-0004.md)
 
@@ -29,6 +31,8 @@
 [Artigo 13.º — Cargos dirigentes intermédios](artigo-0013.md)
 
 [Artigo 14.º — Área de recrutamento de cargos dirigentes intermédios](artigo-0014.md)
+
+[Artigo 14.º-A — Trabalhadores em cedência de interesse público no Instituto de Informática, I. P.](artigo-0014-a.md)
 
 [Artigo 15.º — Norma transitória](artigo-0015.md)
 
