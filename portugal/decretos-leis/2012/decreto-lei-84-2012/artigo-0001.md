@@ -2,6 +2,10 @@
 
 1 - O Instituto de Gestão Financeira da Segurança Social, I. P., abreviadamente designado por IGFSS, I. P., é um instituto público de regime especial, nos termos da lei, integrado na administração indireta do Estado, dotado de autonomia administrativa e financeira e património próprio.
 
-2 - O IGFSS, I. P., prossegue atribuições do Ministério da Solidariedade e da Segurança Social, sob superintendência e tutela do respetivo ministro.
+2 - O IGFSS, I. P., prossegue atribuições do Ministério do Trabalho, Solidariedade e Segurança Social, sob superintendência e tutela do respetivo ministro.
 
 3 - Junto do IGFSS, I. P., funcionam o Fundo de Socorro Social e o Fundo de Garantia Salarial, regendo-se, com as necessárias adaptações, por todos os princípios de gestão financeira patrimonial aplicáveis ao IGFSS, I. P., e constituindo o seu orçamento e conta parte integrante do orçamento e conta da segurança social.
+
+4 - Podem ainda funcionar junto do IGFSS, I. P., outros fundos cuja gestão e ou administração lhe seja conferida por diploma legal.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 41/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2026-1051282279), em vigor a partir de 2026-03-01

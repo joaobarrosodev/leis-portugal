@@ -10,7 +10,7 @@ b) Um membro do conselho diretivo do IGFSS, I. P.;
 
 c) Um representante do Ministério das Finanças;
 
-d) Um representante do Ministério da Solidariedade e da Segurança Social;
+d) Um representante do Ministério do Trabalho, Solidariedade e Segurança Social;
 
 e) Um representante de cada uma das instituições de âmbito nacional da segurança social;
 
@@ -27,5 +27,9 @@ h) Um representante de cada uma das confederações patronais.
 a) Emitir parecer sobre o orçamento da segurança social;
 
 b) Emitir parecer sobre a conta da segurança social.
+
+5 - A participação no Conselho Consultivo não confere o direito a remuneração.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 41/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2026-1051282279), em vigor a partir de 2026-03-01
 
 > Alterado pelo/a Artigo 162.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16

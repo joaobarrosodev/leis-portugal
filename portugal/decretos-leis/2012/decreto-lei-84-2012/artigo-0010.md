@@ -24,6 +24,12 @@ i) Empréstimos contraídos;
 
 j) Resultados líquidos da exploração dos jogos sociais atribuídos ao Ministério da Solidariedade e da Segurança Social;
 
-k) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
+k) Taxa de justiça relativamente a todos os processos de execução de dívidas instaurados e instruídos pelo IGFSS, I. P., nos termos legalmente fixados;
+
+l) Uma percentagem do valor cobrado de dívidas de entidades não enquadradas no orçamento da segurança social ou não equiparadas a instituição da segurança social, aí se incluindo capital e juros, a definir por despacho dos membros do Governo da área das finanças e da área do trabalho, solidariedade e segurança social;
+
+m) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outro título.
 
 3 - Os saldos das receitas referidas no número anterior, verificados no final de cada ano, transitam para o ano seguinte nos termos do decreto-lei de execução orçamental anual.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 41/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2026-1051282279), em vigor a partir de 2026-03-01
