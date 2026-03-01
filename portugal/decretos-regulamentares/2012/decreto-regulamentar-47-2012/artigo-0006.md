@@ -1,7 +1,19 @@
 ###### Artigo 6.º — Serviços desconcentrados
 
-1 - A ACT dispõe de unidades orgânicas desconcentradas, designadas por delegações.
+1 - A ACT dispõe de unidades orgânicas desconcentradas, designadas por centros locais.
 
-2 - As áreas de competência territorial das delegações da ACT abrangem as áreas das unidades de nível iii das nomenclaturas de unidades territoriais para fins estatísticos (NUTS).
+2 - Os centros locais da ACT são dirigidos por diretores de serviços, cargo de direção intermédia de 1.º grau, sem prejuízo do disposto nos números seguintes.
 
-3 - As delegações da ACT são dirigidas por delegados, cargos de direção intermédia de 1.º grau.
+3 - Os centros locais dispõem de unidades de apoio a seguir mencionadas, as quais são orientadas por chefes de equipa, cargo de direção intermédia de 3.º grau, que ficam na dependência do respetivo diretor:
+
+a) Unidade de Apoio ao Centro Local do Douro, situada em Lamego;
+
+b) Unidade de Apoio ao Centro Local do Mondego, situada na Figueira da Foz;
+
+c) Unidade de Apoio ao Centro Local de Lezíria e Médio Tejo, situada em Tomar;
+
+d) Unidade de Apoio ao Centro Local do Oeste, situada nas Caldas da Rainha.
+
+4 - É criada a Unidade de Apoio ao Centro Local do Ave, situada em Vila Nova de Famalicão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2026-1049254413), em vigor a partir de 2026-03-01

@@ -8,7 +8,7 @@ a) O inspetor-geral, que preside, cabendo-lhe indicar o membro do conselho consu
 
 b) Os dois subinspetores-gerais;
 
-c) Um delegado da ACT, designado pelo inspetor-geral;
+c) Um diretor da ACT, designado pelo inspetor-geral;
 
 d) Dois representantes de cada confederação sindical e um representante de cada confederação patronal, membros da Comissão Permanente de Concertação Social.
 
@@ -41,3 +41,5 @@ b) Formular propostas, sugestões ou recomendações relativas à atividade da A
 7 - O regulamento de funcionamento do conselho é aprovado por maioria dos elementos que o integram, tendo o inspetor-geral voto de qualidade.
 
 8 - A participação no conselho não é remunerada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2026-1049254413), em vigor a partir de 2026-03-01

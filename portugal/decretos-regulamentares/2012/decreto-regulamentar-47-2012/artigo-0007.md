@@ -1,7 +1,5 @@
 ###### Artigo 7.º — Tipo de organização interna
 
-A organização interna da ACT obedece ao seguinte modelo estrutural misto:
+A organização interna da ACT obedece ao modelo estrutural hierárquico.
 
-a) Nas áreas de gestão, conceção, apoio técnico, de promoção da segurança e saúde no trabalho e de inspeção, o modelo de estrutura hierarquizada;
-
-b) Na área operativa para a eliminação da exploração do trabalho infantil, do desenvolvimento de campanhas de sensibilização e promoção da saúde e segurança no trabalho, o modelo de estrutura matricial.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2026 - Diário da República n.º 31/2026, Série I de 2026-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2026-1049254413), em vigor a partir de 2026-03-01
