@@ -2,9 +2,11 @@
 
 1 - Sem prejuízo das causas de suspensão previstas na lei aplicável, o processo de execução por dívidas à segurança social suspende-se nas situações em que a dívida esteja a ser regularizada através de compensação nos termos previstos no artigo 220.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
 
-2 - Sem prejuízo da subsistência das garantias que tenham sido prestadas, o processo de execução por dívidas à segurança social suspende-se ainda nas situações em que, por força do plano prestacional, o rendimento disponível do executado, quando seja pessoa singular, seja inferior à retribuição mensal mínima garantida.
+2 - (Revogado.)
 
-3 - A suspensão do processo nos termos do número anterior determina a suspensão do prazo de prescrição.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 41/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2026-1051282279), em vigor a partir de 2026-03-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 3/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2024-836117865), em vigor a partir de 2024-02-01
 

@@ -1,9 +1,11 @@
 ###### Artigo 7.º — Títulos executivos
 
-1 - São títulos executivos as certidões de dívida emitidas, nos termos legais, pelas instituições de segurança social e pelos fundos geridos pelas mesmas.
+1 - São títulos executivos as certidões de dívida emitidas, nos termos legais, pelas instituições de segurança social, bem como pelas entidades cujas dívidas estejam sujeitas ao processo de execução de dívidas à segurança social.
 
-2 - As certidões referidas no número anterior devem indicar o órgão de execução ou a instituição que as tiverem extraído, com a assinatura devidamente autenticada, data em que foram passadas, nome e domicílio do devedor, proveniência da dívida e indicação, por extenso, do seu montante, da data a partir da qual são devidos juros de mora e da importância sobre que incidem, com discriminação dos valores retidos na fonte, se for o caso.
+2 - [Revogado.]
 
-3 - Carece de força executiva, devendo ser devolvido à entidade que o tiver extraído ou remetido, o título a que falte algum dos requisitos obrigatórios.
+3 - [Revogado.]
 
-4 - Ao título executivo deve ser junto o extracto da conta corrente, quando for caso disso.
+4 - [Revogado.]
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 41/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2026-1051282279), em vigor a partir de 2026-03-01
