@@ -54,32 +54,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0001)) JO n.º C 54 de 3.3.1989, p. 4 e
+> ([^1^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0001)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> JO n.º C 51 de 2.3.1990, p. 12.
+> ([^2^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0002)) A presente directiva foi notificada aos Estados-membros em 19 de Dezembro de 1991.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0002)) JO n.º C 158 de 26.6.1989, p. 487.
+> ([^3^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0003)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7, ELI: [http://data.europa.eu/eli/dir/1992/43/oj](http://data.europa.eu/eli/dir/1992/43/oj)).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0003)) JO n.º C 159 de 26.6.1989, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0004)) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água (JO L 327 de 22.12.2000, p. 1, ELI: [http://data.europa.eu/eli/dir/2000/60/oj](http://data.europa.eu/eli/dir/2000/60/oj)).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0004)) JO n.º L 194 de 25.7.1975, p. 26.
+> ([^5^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0005)) Diretiva (UE) 2016/2284 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa à redução das emissões nacionais de certos poluentes atmosféricos, que altera a Diretiva 2003/35/CE e revoga a Diretiva 2001/81/CE (JO L 344 de 17.12.2016, p. 1, ELI: [http://data.europa.eu/eli/dir/2016/2284/oj](http://data.europa.eu/eli/dir/2016/2284/oj)).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0005)) JO n.º L 271 de 29.10.1979, p. 44.
+> ([^6^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0006)) Diretiva (UE) 2020/2184 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2020, relativa à qualidade da água destinada ao consumo humano (JO L 435 de 23.12.2020, p. 1, ELI: [http://data.europa.eu/eli/dir/2020/2184/oj](http://data.europa.eu/eli/dir/2020/2184/oj)).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0006)) JO n.º L 229 de 30.8.1980, p. 11.
+> ([^7^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0007)) Diretiva 2008/50/CE do Parlamento Europeu e do Conselho, de 21 de maio de 2008, relativa à qualidade do ar ambiente e a um ar mais limpo na Europa (JO L 152 de 11.6.2008, p. 1, ELI: [http://data.europa.eu/eli/dir/2008/50/oj](http://data.europa.eu/eli/dir/2008/50/oj)). Diretiva Qualidade do Ar Ambiente da UE, com a redação que lhe foi dada em 2024.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0007)) JO n.º C 328 de 7.12.1987, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) (JO L 154 de 21.6.2003, p. 1, ELI: [http://data.europa.eu/eli/reg/2003/1059/oj](http://data.europa.eu/eli/reg/2003/1059/oj)).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0008)) JO n.º C 209 de 9.8.1988, p. 3.
+> ([^9^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0009)) JO n.º L 213 de 22. 8. 1977, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0009)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^10^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0010)) JO n.º L 265 de 12. 9. 1989, p. 30.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0010)) A presente directiva foi notificada aos Estados-membros em 19 de Dezembro de 1991.
+> ([^11^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0011)) JO n.º L 334 de 24. 12. 1977, p. 29.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0011)) JO n.º L 213 de 22.8.1977, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0012)) JO n.º L 265 de 12.9.1989, p. 30.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0013)) JO n.º L 334 de 24.12.1977, p. 29.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/c9b201fa-9b93-431c-9312-0e473984eadb.0018.03/DOC_1#src.E0014)) JO n.º L 335 de 28.11.1986, p. 44.
+> ([^12^](http://publications.europa.eu/resource/cellar/620ba97e-172b-11f1-8870-01aa75ed71a1.0023.02/DOC_1#src.E0012)) JO n.º L 335 de 28. 11. 1986, p. 44.

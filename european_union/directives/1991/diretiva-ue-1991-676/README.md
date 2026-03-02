@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-11 | leis-portugal (ato por identificar) |
+| 2026-03-02 | DIRETIVA (UE) 2026/288 DA COMISSÃO de 9 de fevereiro de 2026 |
