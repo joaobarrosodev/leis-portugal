@@ -16,7 +16,7 @@ f) Apresentem coerência técnica;
 
 g) Em caso de rearborização, esta deve conduzir a uma melhoria do valor económico da floresta.
 
-2 - O critério de elegibilidade previsto na subalínea vi) da alínea a) e na subalínea vi) da alínea b) do número anterior pode ser cumprido por apresentação do comprovativo da entrega do PGF no ICNF, I. P., ou com análise da consonância das ações com os instrumentos de planeamento e gestão para espaços florestais, requerida nos termos de formulário próprio, disponível no sítio na Internet do ICNF, I. P.
+2 - O critério de elegibilidade previsto na alínea e) do número anterior pode ser cumprido por apresentação do comprovativo da entrega do PGF no ICNF, I. P., ou com análise da consonância das ações com os instrumentos de planeamento e gestão para espaços florestais, requerida nos termos de formulário próprio, disponível no sítio na Internet do ICNF, I. P.
 
 3 - Na situação prevista no número anterior, observa-se o seguinte:
 
@@ -29,6 +29,8 @@ b) O PGF integra todos os elementos técnicos resultantes da análise realizada,
 5 - A rearborização após corte apenas é elegível no caso de se introduzirem alterações na estrutura ou composição dos povoamentos que conduzam a um aumento do seu valor económico e, no caso de povoamentos monoespecíficos, se ocorrer uma diversificação da composição com introdução de folhosas autóctones, em pelo menos 20 ou 40 % da área a reconverter, consoante o povoamento se localize fora ou dentro da Rede Nacional de Áreas Protegidas e Rede Natura 2000, respetivamente.
 
 6 - Não são elegíveis os investimentos que sejam incompatíveis com os compromissos existentes, anuais ou plurianuais, no âmbito das MAA, MZD, RPB, RPA ou outros a definir em OTE.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 103/2026/1 - Diário da República n.º 42/2026, Série I de 2026-03-02](https://diariodarepublica.pt/dr/detalhe/portaria/103-2026-1063831100), em vigor a partir de 2026-03-03, com efeitos a partir de 2023-05-31.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 277/2023 - Diário da República n.º 173/2023, Série I de 2023-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/277-2023-221327587), em vigor a partir de 2023-09-07, produz efeitos a partir de 2023-05-31
 
