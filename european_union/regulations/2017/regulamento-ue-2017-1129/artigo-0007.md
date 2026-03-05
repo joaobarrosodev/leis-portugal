@@ -148,25 +148,31 @@ iii) a indicação dos conflitos de interesses mais relevantes relacionados com 
 
 12. Caso deva ser elaborado um documento de informação fundamental para a oferta de valores mobiliários ao público nos termos do Regulamento (UE) n.º 1286/2014 e o Estado-Membro de origem exija que o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado substitua o conteúdo do documento de informação fundamental nos termos do n.º 7, segundo parágrafo, segundo período, do presente artigo, considera-se que as pessoas que prestam consultoria sobre os valores mobiliários ou que os vendem em nome do emitente, do oferente ou da pessoa que solicita a admissão à negociação num mercado regulamentado cumpriram, durante o prazo da oferta, a obrigação de fornecer o documento de informação fundamental nos termos do artigo 13.º do Regulamento (UE) n.º 1286/2014, desde que forneçam aos investidores em causa, em vez desse documento, o sumário do prospeto dentro do prazo e das condições fixadas nos artigos 13.º e 14.º do referido regulamento e nas condições neles previstas.
 
-12-A. Em derrogação dos n.^os^ 3 a 12 do presente artigo, um prospeto UE Recuperação elaborado em conformidade com o artigo 14.º-A deve incluir um sumário preparado nos termos do presente número.
+12-A. Em derrogação dos n.^os^ 3 a 12 do presente artigo, um prospeto UE Complementar elaborado em conformidade com o artigo 14.º-A ou um prospeto de emissão UE Crescimento elaborado em conformidade com o artigo 15.º-A deve incluir um sumário elaborado nos termos do presente número.
 
-O sumário de um prospeto UE Recuperação deve ser elaborado sob a forma de um documento curto, escrito de forma concisa e com um número máximo de duas páginas de formato A4, quando impresso.
+O sumário de um prospeto UE Complementar ou de um prospeto de emissão UE Crescimento deve ser elaborado sob a forma de um documento curto, escrito de forma concisa e com um número máximo de sete páginas de formato A4, quando impresso.
 
-Do sumário de um prospeto UE Recuperação não podem constar referências cruzadas para outras partes do prospeto nem informações por remissão, devendo o mesmo:
+O sumário de um prospeto UE Complementar ou de um prospeto de emissão UE Crescimento não deve conter referências cruzadas a outras partes do prospeto nem inserir informações por remissão e deve preencher os seguintes requisitos:
 
-a) Ter uma apresentação e disposição que facilitem a sua leitura, com carateres de tamanho legível;
+a) Ser apresentado e estruturado de molde a facilitar a sua leitura, com carateres de tamanho legível;
 
-b) Ser redigido em linguagem e estilo que facilitem a compreensão da informação, nomeadamente em linguagem clara, não técnica, concisa e compreensível para os investidores;
+b) Ser redigido numa linguagem clara, não técnica, concisa e compreensível para os investidores e num estilo que facilite a compreensão das informações;
 
-c) Ser constituído pelas seguintes quatro secções:
+c) Ser constituído pelas seguintes secções segundo a ordem a seguir indicada:
 
-i) introdução com todas as informações a que se refere o n.º 5 do presente artigo, incluindo as advertências e a data de aprovação do prospeto UE Recuperação,
+i) uma introdução com todas as informações a que se refere o n.º 5 do presente artigo, incluindo as advertências e a data de aprovação do prospeto UE Complementar ou do prospeto de emissão UE Crescimento,
 
-ii) informação fundamental sobre o emitente, incluindo, se aplicável, uma referência específica de, pelo menos, 200 palavras ao impacto empresarial e financeiro da pandemia de COVID-19 sobre o emitente,
+ii) informação fundamental sobre o emitente,
 
-iii) informação fundamental sobre as ações, incluindo os direitos inerentes a tais ações e eventuais restrições a esses direitos,
+iii) informação fundamental sobre os valores mobiliários, incluindo os direitos inerentes a esses valores mobiliários e eventuais restrições aos mesmos,
 
-iv) informação fundamental sobre a oferta de ações ao público e/ou a admissão à negociação num mercado regulamentado.
+iv) informação fundamental sobre a oferta pública de valores mobiliários e/ou a admissão à negociação num mercado regulamentado,
+
+v) se existir uma garantia associada aos valores mobiliários, informações fundamentais sobre o garante, bem como sobre a natureza e o âmbito da garantia.
+
+Sem prejuízo do disposto no terceiro parágrafo, alíneas a) e b), o sumário de um prospeto UE Complementar ou de um prospeto de emissão UE Crescimento pode apresentar ou resumir informações sob a forma de diagramas, gráficos ou quadros.
+
+Caso o sumário de um prospeto UE Complementar ou de um prospeto de emissão UE Crescimento contenha as informações a que se refere o terceiro parágrafo, alínea c), subalínea v), o número máximo de páginas referido no segundo parágrafo é aumentado em mais uma página de formato A4 por garante, desde que as páginas de formato A4 adicionais se destinem a descrever os garantes.
 
 13.
 

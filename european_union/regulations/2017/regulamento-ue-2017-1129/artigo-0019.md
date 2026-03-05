@@ -20,9 +20,9 @@ g) Declarações sobre o governo a que se refere o artigo 20.º da Diretiva 2013
 
 h) Relatórios sobre a determinação do valor de um ativo ou de uma sociedade;
 
-i) Relatórios de remunerações a que se refere o artigo 9.º-B da Diretiva 2007/36/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/d740e1a1-d7e9-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0014));
+i) Relatórios de remunerações a que se refere o artigo 9.º-B da Diretiva 2007/36/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/af1975a2-222d-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0014));
 
-j) Relatórios anuais ou qualquer divulgação de informações exigida nos termos dos artigos 22.º e 23.º da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/d740e1a1-d7e9-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0015));
+j) Relatórios anuais ou qualquer divulgação de informações exigida nos termos dos artigos 22.º e 23.º da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/af1975a2-222d-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0015));
 
 k) Contrato de sociedade e estatutos.
 
