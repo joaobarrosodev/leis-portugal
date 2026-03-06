@@ -28,6 +28,8 @@ b) Caso o armador da embarcação que apresenta excesso de capturas explore outr
 
 12 - A atribuição de quotas ao abrigo do presente artigo é efetuada mediante despacho do diretor-geral da DGRM, a publicitar no sítio da Internet desta Direção-Geral, em www.dgrm.mm.gov.pt.
 
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 106/2026/1 - Diário da República n.º 45/2026, Série I de 2026-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/106-2026-1066993469), em vigor a partir de 2026-03-06.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/portaria/62-2019-119556797), em vigor a partir de 2019-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 322/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/322-2016-105371774), em vigor a partir de 2016-12-17

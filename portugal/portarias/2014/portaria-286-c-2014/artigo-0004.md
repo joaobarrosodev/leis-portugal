@@ -12,4 +12,6 @@ c) Quando for atingido o limite da quota portuguesa.
 
 3 - (Revogado.)
 
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 106/2026/1 - Diário da República n.º 45/2026, Série I de 2026-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/106-2026-1066993469), em vigor a partir de 2026-03-06.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 322/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/322-2016-105371774), em vigor a partir de 2016-12-17
