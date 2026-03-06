@@ -56,7 +56,7 @@
 
 [Artigo 22.º — Critérios de elegibilidade](artigo-0022.md)
 
-[Artigo 23.º — Despesas elegíveis](artigo-0023.md)
+[Artigo 23.º — Despesas elegíveis e não elegíveis](artigo-0023.md)
 
 [Artigo 24.º — Obrigações específicas dos beneficiários](artigo-0024.md)
 
@@ -146,7 +146,7 @@
 
 [Artigo 60.º — Gestão orçamental](artigo-0060.md)
 
-[Artigo 61.º — Alteração das candidaturas](artigo-0061.md)
+[Artigo 61 — Alteração das candidaturas](artigo-0061.md)
 
 [Artigo 62.º — Execução](artigo-0062.md)
 
