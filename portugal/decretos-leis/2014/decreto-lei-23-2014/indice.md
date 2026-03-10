@@ -26,6 +26,10 @@
 
 [Artigo 8.º — Acesso aos espetáculos de natureza artística](artigo-0008.md)
 
+[Artigo 8.º-A — Bilhete gratuito para acompanhante de pessoa com deficiência](artigo-0008-a.md)
+
+[Artigo 8.º-B — Critérios de comprovação da deficiência](artigo-0008-b.md)
+
 [Artigo 9.º — Restituição do preço dos bilhetes](artigo-0009.md)
 
 [Artigo 10.º — Espectadores](artigo-0010.md)

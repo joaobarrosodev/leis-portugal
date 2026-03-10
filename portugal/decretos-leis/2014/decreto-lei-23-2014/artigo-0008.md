@@ -36,6 +36,12 @@ e) Meio não titulado através de bilhete.
 
 8 - O promotor do espetáculo ou divertimento público deve assegurar que os portadores de bilhetes com necessidades especiais são, sempre que o solicitem, acompanhados no acesso ao seu lugar.
 
+9 - Os promotores de espetáculos de natureza artística que se realizem em território continental nos recintos fixos de espetáculos de natureza artística, geridos pelos serviços e entidades da Administração Pública, com a delimitação do n.º 4 do artigo 2.º do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, independentemente do modelo de gestão adotado, pelas entidades do setor público empresarial e pelas fundações instituídas pelas entidades anteriormente referidas, devem assegurar, para cada sessão, a disponibilização de um bilhete gratuito a um acompanhante de pessoa com deficiência, desde que devidamente comprovada, nos termos definidos no artigo 8.º-B.
+
+10 - Para efeitos do número anterior, o bilhete de acompanhante é intransmissível e apenas válido quando emitido em simultâneo com o bilhete da pessoa com deficiência, para a mesma sessão, data e horário.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 65/2026 - Diário da República n.º 45/2026, Série I de 2026-03-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2026-1066993459), em vigor a partir de 2026-03-10.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393), em vigor a partir de 2019-07-10
 
 > Retificado pelo/a [Declaração de Retificação n.º 26/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2014-25344038), produz efeitos a partir de 2014-04-15
