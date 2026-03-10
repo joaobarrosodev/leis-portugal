@@ -1,7 +1,7 @@
-###### Artigo 12.º — Direção Regional do Orçamento e Tesouro
+###### Artigo 12.º — Entidade Orçamental, do Tesouro e Finanças da Região Autónoma da Madeira
 
-1 - A Direção Regional do Orçamento e Tesouro, abreviadamente designada por DROT, tem por missão exercer a atividade no âmbito da gestão financeira e orçamental dos serviços e organismos integrados no âmbito da administração pública regional, para efeitos de contas nacionais, verificar a regularidade, legalidade e economia na realização das despesas públicas, administrar a tesouraria do Governo Regional, executar a política regional no setor das finanças e controlar as ações necessárias ao domínio da atividade financeira da Região Autónoma da Madeira.
+1 - A EOTF tem por missão superintender na elaboração e execução do Orçamento da Região Autónoma da Madeira, na contabilidade financeira e na prestação de contas públicas, no controlo da legalidade, regularidade e economia da administração financeira regional, na administração da tesouraria do Governo Regional, na gestão da dívida pública regional e no acompanhamento setorial especializado das áreas governativas com maior expressão orçamental, bem como assegurar a participação da Secretaria Regional das Finanças no quadro da negociação do orçamento e da programação financeira plurianual da União Europeia.
 
-2 - A DROT é dirigida por um diretor regional, cargo de direção superior de 1.º grau, coadjuvado por um subdiretor regional, cargo de direção superior de 2.º grau.
+2 - A EOTF é dirigida por um Diretor Regional, cargo de direção superior de 1.º grau.
 
-3 - Na direta dependência da DROT, e para a prossecução das suas atribuições na área da contabilidade financeira, funciona o Departamento de Coordenação da Implementação da Entidade Contabilística Região e Análise de Riscos, dirigido por um diretor equiparado a cargo de direção superior de 2.º grau.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2026/M - Diário da República n.º 47/2026, Série I de 2026-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2026-1068974016), em vigor a partir de 2026-03-10.

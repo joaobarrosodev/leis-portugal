@@ -36,7 +36,7 @@
 
 [Artigo 11.º — Autoridade Tributária e Assuntos Fiscais da Região Autónoma da Madeira](artigo-0011.md)
 
-[Artigo 12.º — Direção Regional do Orçamento e Tesouro](artigo-0012.md)
+[Artigo 12.º — Entidade Orçamental, do Tesouro e Finanças da Região Autónoma da Madeira](artigo-0012.md)
 
 [Artigo 13.º — Direção Regional de Estatística da Madeira](artigo-0013.md)
 
