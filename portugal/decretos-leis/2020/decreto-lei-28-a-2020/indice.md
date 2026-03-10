@@ -64,6 +64,8 @@
 
 [Artigo 25.º — Vigência da operação integrada de gestão da paisagem](artigo-0025.md)
 
+[Artigo 25.º-A — Norma transitória](artigo-0025-a.md)
+
 ### Capítulo IV — Disposição final
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)

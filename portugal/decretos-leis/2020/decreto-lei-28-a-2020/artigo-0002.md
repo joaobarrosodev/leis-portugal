@@ -14,6 +14,8 @@ b) As freguesias do continente que sejam totalmente circundadas por freguesias q
 
 5 - As AIGP devem ser constituídas, preferencialmente, no âmbito dos PRPG, atento o disposto nos números anteriores.
 
-6 - Podem, ainda, ser constituídas AIGP em áreas percorridas por incêndios de grandes dimensões, com área igual ou superior a 500 hectares, às quais não é aplicável o disposto nos números anteriores.
+6 - Podem, ainda, ser constituídas AIGP por iniciativa do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), em qualquer área do território continental, às quais não é aplicável o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2026 - Diário da República n.º 47/2026, Série I de 2026-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2026-1068974009), em vigor a partir de 2026-03-10.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2022-177634017), em vigor a partir de 2022-01-15
