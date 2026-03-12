@@ -1,0 +1,3 @@
+###### Artigo 7.º — Detentor da autorização
+
+O detentor da autorização é a empresa BASF Agricultural Solutions US LLC, Estados Unidos, representada na União pela empresa BASF SE, Alemanha.
