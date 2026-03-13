@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Condicionalidade](artigo-0006.md)
 
-[Artigo 6.º-A — Derrogação temporária por condições meteorológicas](artigo-0006-a.md)
+[Artigo 6.º-A — Derrogação temporária por condições meteorológicas, doenças das plantas ou pragas](artigo-0006-a.md)
 
 [Artigo 7.º — Disposições transitórias](artigo-0007.md)
 
