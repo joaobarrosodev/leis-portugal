@@ -12,11 +12,13 @@
 
 6 - O estágio tem a duração de um ano, findo o qual os recrutas são ordenados em função da classificação obtida.
 
-7 - Os recrutas aprovados com classificação mínima de Bom são nomeados definitivamente nos lugares, respectivamente, de bombeiro sapador e de bombeiro de 3.ª classe.
+7 - Os recrutas aprovados com a classificação mínima de Bom são reposicionados na segunda posição remuneratória da categoria de bombeiro sapador da tabela remuneratória de bombeiro profissional.
 
 8 - O regulamento geral do estágio, contendo, designadamente, o sistema de funcionamento e a avaliação, é aprovado por despacho dos membros do Governo responsáveis pelas áreas da administração interna, da administração local, da Administração Pública e das florestas, ouvidas a Associação Nacional de Municípios Portugueses e as organizações sindicais.
 
 9 - Através de regulamento interno, a aprovar pela câmara municipal, pode cada município concretizar as normas previstas no regulamento geral previsto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2026 - Diário da República n.º 47/2026, Série I de 2026-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2026-1068974008), em vigor a partir de 2026-03-14, com efeitos a partir de 2025-01-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2025-912653928), em vigor a partir de 2025-03-28, produz efeitos a partir de 2025-01-01
 

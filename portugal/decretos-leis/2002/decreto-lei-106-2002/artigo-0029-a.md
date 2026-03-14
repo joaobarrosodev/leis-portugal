@@ -1,8 +1,8 @@
 ###### Artigo 29.º-A — Suplemento de condição de bombeiro sapador
 
-1 - Os bombeiros profissionais têm direito ao suplemento de condição de bombeiro sapador, pago em 12 meses, que visa cobrir o risco, a insalubridade, a penosidade e a prontidão de comparência inerentes ao exercício de funções.
+1 - Os bombeiros profissionais têm direito ao suplemento de condição de bombeiro sapador, independentemente do tipo de funções que exercem, pago em 12 meses, que visa cobrir o risco, a insalubridade, a penosidade e a prontidão de comparência inerentes ao exercício de funções.
 
-2 - Nas categorias de bombeiro sapador, de subchefe de 2.ª classe, de subchefe de 1.ª classe e de subchefe principal, o suplemento será atribuído com o seguinte faseamento:
+2 - Nas categorias de bombeiro sapador, incluindo na fase da recruta, durante o período experimental, no período de formação prática, subchefe de 2.ª classe, subchefe de 1.ª classe e de subchefe principal, o suplemento é atribuído com o seguinte faseamento:
 
 a) A partir de 1 de janeiro de 2025 corresponde a 10 % da remuneração base da respetiva categoria;
 
@@ -34,7 +34,7 @@ d) Prontidão de comparência para prestação de trabalho de carácter obrigat�
 
 5 - A prontidão de comparência não pode ser utilizada para colmatar faltas de efetivos, devendo reportar-se apenas às seguintes funções:
 
-a) O combate a incêndios e ações de vigilância;
+a) O combate a incêndios;
 
 b) O socorro às populações em caso de incêndios, inundações, desabamentos, abalroamentos e em todos os acidentes, catástrofes ou calamidades;
 
@@ -43,5 +43,7 @@ c) O socorro a náufragos e buscas subaquáticas;
 d) O socorro e transporte de sinistrados incluindo a urgência pré-hospitalar, no âmbito do sistema integrado de emergência médica.
 
 6 - O bombeiro sapador, quando convocado pelo empregador para assegurar a prestação de serviço, é considerado, para todos os efeitos legais, em prestação de trabalho suplementar, sendo-lhe pago todo o acréscimo de custos de transporte e alimentação relativamente aos custos da prestação em período normal de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 75/2026 - Diário da República n.º 47/2026, Série I de 2026-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2026-1068974008), em vigor a partir de 2026-03-14, com efeitos a partir de 2025-01-01.
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 51/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2025-912653928), em vigor a partir de 2025-03-28, produz efeitos a partir de 2025-01-01
