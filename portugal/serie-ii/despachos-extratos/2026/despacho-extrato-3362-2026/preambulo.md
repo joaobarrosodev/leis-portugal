@@ -1,0 +1,46 @@
+Por despacho do Secretário de Estado Adjunto da Presidência e Imigração, de 25 de fevereiro de 2026, no uso das competências delegadas pelo Ministro da Presidência, através do Despacho n.º 10322/2025, publicado no Diário da República, 2.ª série, n.º 167, de 01 de setembro, nos termos e ao abrigo das disposições conjugadas dos artigos 12.º e 15.º do Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, assinado em Porto Seguro, a 22 de abril de 2000, aprovado para ratificação pela Resolução da Assembleia da República n.º 83/2000, de 14 de dezembro, e ratificado pelo Decreto do Presidente da República n.º 79/2000, da mesma data, e do artigo 4.º e do n.º 1 do artigo 5.º do Decreto-Lei n.º 154/2003, de 15 de julho, foi concedido, sob proposta fundamentada da Agência para a Integração, Migrações e Asilo, I. P., o Estatuto de Igualdade de Direitos e Deveres, aos seguintes cidadãos de nacionalidade brasileira:
+
+Lista 38/2026
+
+| Nome | Data de nascimento |
+| --- | --- |
+| Pedro Henrique Santana de Sousa Pires | 17/09/1993 |
+| Eclailson Souza da Silva | 14/01/1980 |
+| Adriana da Silva Rufino | 18/02/1976 |
+| Maria Alice das Neves | 22/04/1959 |
+| Eduardo Carneiro da Silva | 31/05/1982 |
+| Scarlat Suelen Guimarâes do Vale | 03/06/1995 |
+| Michel Braga Gomes | 12/11/1991 |
+| Mylena de Oliveira Genuino | 31/08/1994 |
+| Emerson Willer da Silva Queiroz | 15/10/1999 |
+| Joanny de Castro Souza | 25/03/1986 |
+| Lucas Souza Nogueira | 31/01/1975 |
+| Selma Regina da Cruz | 30/01/1978 |
+| Jhonatan Diego Ferreira | 14/04/1998 |
+| Lucas França de Oliveira | 27/10/1997 |
+| Tiago Jesus de Sousa | 17/09/1994 |
+| Silvana Macedo de Vasconcelos | 15/12/1980 |
+| Jesuéllen Gomes Pereira Beu | 02/09/1999 |
+| Weverton de Souza Rocha | 16/04/1995 |
+| Thais Cortellini Abrahao | 29/07/1979 |
+| Hebert Luiz da Costa | 11/06/1980 |
+| Uilhian Castro Pereira Silva | 06/12/1985 |
+| Maria Rosinete dos Santos Silva Castro | 01/05/1984 |
+| Edmar Santana Oliveira | 03/07/1989 |
+| Daniel Braga da Silva | 29/04/1986 |
+| Juliano Lopes do Rosario | 14/03/1986 |
+| Aryadne Taina Pedrosa Da Silva | 31/05/2000 |
+| Lizaine Onofre de Almeida | 29/05/1994 |
+| Jane de Oliveira Achy | 30/03/1981 |
+| Rayza Melo dos Santos Neves | 25/10/1996 |
+| Francisco de Assis Abreu De Sousa | 12/09/1989 |
+| Aline Pacheco da Silva | 27/07/1999 |
+| Tassio Cesar Seixas Aurich | 17/11/1992 |
+| Leandro Augusto da Costa | 21/11/1971 |
+| Cassio Idelfonso Rodrigues | 09/07/1989 |
+| Kamilla Hipolito Alencar Hanzava | 14/12/1994 |
+| Geovani Alves de Araujo Lopes | 28/05/1997 |
+| Bruno Antonio Duarte | 10/04/1983 |
+| Carla Rezende | 25/04/2003 |
+| Yuri Stefano Santos Miranda | 24/11/1997 |
+| Sandy Moreira Ferreira | 25/06/2001 |
