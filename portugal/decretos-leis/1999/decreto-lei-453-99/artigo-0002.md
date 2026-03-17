@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Intervenientes na titularização
 
-1 - Nos termos do disposto no artigo 2.º, no n.º 1 do artigo 26.º e no artigo 28.º do Regulamento (UE) 2017/2402, apenas podem ser intervenientes na titularização:
+1 - Podem ser intervenientes na titularização, designadamente:
 
 a) Entidades com objeto específico de titularização (EOET): os fundos de titularização de créditos e as sociedades de titularização de créditos;
 
@@ -23,6 +23,8 @@ f) Entidades independentes: as entidades referidas no n.º 2 do artigo 22.º e n
 g) Terceiros para efeitos do n.º 2 do artigo 27.º do Regulamento (UE) 2017/2402: os terceiros autorizados pela CMVM nos termos do n.º 1 do artigo 28.º do Regulamento (UE) 2017/2402.
 
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 77/2026 - Diário da República n.º 50/2026, Série I de 2026-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2026-1071208828), em vigor a partir de 2026-03-17.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232), em vigor a partir de 2025-12-10
 
