@@ -22,6 +22,8 @@
 
 [Artigo 9.º — Disposição transitória](artigo-0009.md)
 
+[Artigo 9.º-A — Regime especial](artigo-0009-a.md)
+
 [Artigo 10.º — Norma revogatória](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
