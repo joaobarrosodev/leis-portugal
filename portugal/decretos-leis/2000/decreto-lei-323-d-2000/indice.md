@@ -12,6 +12,8 @@
 
 [Assinatura](assinatura.md)
 
+## Anexo — REGULAMENTO GERAL E DISCIPLINAR DOS CENTROS EDUCATIVOS
+
 ### Capítulo I — Princípios gerais
 
 [Artigo 1.º — Finalidades da intervenção](anexo/artigo-0001.md)
@@ -105,6 +107,8 @@
 [Artigo 36.º — Transferências](anexo/artigo-0036.md)
 
 [Artigo 37.º — Cessação do internamento](anexo/artigo-0037.md)
+
+[Artigo 37.º-A — Trasladação para as regiões autónomas](anexo/artigo-0037-a.md)
 
 #### Secção V — Relações com a comunidade exterior
 

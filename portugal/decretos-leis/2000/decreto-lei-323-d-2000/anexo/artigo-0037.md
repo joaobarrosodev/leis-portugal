@@ -12,4 +12,8 @@
 
 6 - Quando razões prementes de reinserção social o justificarem, pode a cessação da medida de internamento ser antecipada dois dias, mediante autorização do tribunal.
 
+7 - No caso de internamento do educando em centro educativo localizado fora da ilha de residência, compete à Direção-Geral de Reinserção e Serviços Prisionais suportar as despesas de transporte relativas ao regresso à sua ilha de residência, no momento da cessação do internamento.
+
 > Nota: [Artigo 6.º, Lei n.º 11/2026 - Diário da República n.º 52/2026, Série I de 2026-03-16](https://diariodarepublica.pt/dr/detalhe/lei/11-2026-1072545706) As alterações introduzidas no presente artigo, produzem efeitos com a entrada em vigor do Orçamento do Estado para o ano de 2027.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 11/2026 - Diário da República n.º 52/2026, Série I de 2026-03-16](https://diariodarepublica.pt/dr/detalhe/lei/11-2026-1072545706), em vigor a partir de 2026-03-17.
