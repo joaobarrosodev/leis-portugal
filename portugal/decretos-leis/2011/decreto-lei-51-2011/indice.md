@@ -172,6 +172,8 @@
 
 [Artigo 64.º — Morte violenta ou de causa desconhecida](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0064.md)
 
+[Artigo 64.º-A — Trasladação para as regiões autónomas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0064-a.md)
+
 [Artigo 65.º — Greve de fome](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0065.md)
 
 [Artigo 66.º — Acompanhamento de greve de fome](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0066.md)

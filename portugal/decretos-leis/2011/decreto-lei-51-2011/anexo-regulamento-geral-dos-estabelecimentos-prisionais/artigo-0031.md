@@ -14,6 +14,10 @@
 
 7 - Sempre que possível, o recluso é examinado pelo médico em momento anterior à libertação e observam-se os procedimentos previstos no n.º 9 do artigo 56.º
 
-8 - Os procedimentos de libertação têm natureza urgente, preferindo sobre todos os outros.
+8 - No caso de um recluso estar detido em estabelecimento prisional localizado fora da ilha de residência, compete à Direção-Geral de Reinserção e Serviços Prisionais suportar as despesas de transporte relativas ao regresso à sua ilha de residência, no momento da sua libertação.
+
+9 - Os procedimentos de libertação têm natureza urgente, preferindo sobre todos os outros.
 
 > Nota: [Artigo 6.º, Lei n.º 11/2026 - Diário da República n.º 52/2026, Série I de 2026-03-16](https://diariodarepublica.pt/dr/detalhe/lei/11-2026-1072545706) As alterações introduzidas pela Lei n.º 11/2026, de 16 de março, produzem efeitos com a entrada em vigor do Orçamento do Estado para o ano de 2027.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2026 - Diário da República n.º 52/2026, Série I de 2026-03-16](https://diariodarepublica.pt/dr/detalhe/lei/11-2026-1072545706), em vigor a partir de 2026-03-17.
