@@ -4,13 +4,13 @@ A Diretiva 2004/109/CE é alterada do seguinte modo:
 
 1) No artigo 2.º, n.º 1, é aditada a seguinte alínea:
 
-«r) “Relato de sustentabilidade”: o relato de sustentabilidade na aceção do artigo 2.º, ponto 18), da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^*23^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0023)).
+«r) “Relato de sustentabilidade”: o relato de sustentabilidade na aceção do artigo 2.º, ponto 18), da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^*23^](http://publications.europa.eu/resource/cellar/37c35a2b-2255-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0023)).
 
 2) O artigo 4.º é alterado do seguinte modo:
 
 a) No n.º 2, a alínea c) passa a ter a seguinte redação:
 
-«c) Declarações de cada uma das pessoas responsáveis do emitente, cujos nomes e funções devem ser claramente indicados, onde afirmem que, tanto quanto têm conhecimento, as demonstrações financeiras elaboradas em conformidade com o conjunto de normas contabilísticas aplicáveis dão uma imagem verdadeira e apropriada do ativo e do passivo, da posição financeira e dos resultados do emitente e das empresas incluídas no perímetro da consolidação, consideradas no seu conjunto, e que o relatório de gestão contém uma exposição fiel da evolução e do desempenho dos negócios e da posição do emitente e das empresas incluídas no perímetro da consolidação, consideradas no seu conjunto, bem como uma descrição dos principais riscos e incertezas com que se defrontam, e, se for caso disso, que é elaborado em conformidade com as normas de relato de sustentabilidade referidas no artigo 29.º-B da Diretiva 2013/34/UE e com as especificações adotadas nos termos do artigo 8.º, n.º 4, do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^*24^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0024)).
+«c) Declarações de cada uma das pessoas responsáveis do emitente, cujos nomes e funções devem ser claramente indicados, onde afirmem que, tanto quanto têm conhecimento, as demonstrações financeiras elaboradas em conformidade com o conjunto de normas contabilísticas aplicáveis dão uma imagem verdadeira e apropriada do ativo e do passivo, da posição financeira e dos resultados do emitente e das empresas incluídas no perímetro da consolidação, consideradas no seu conjunto, e que o relatório de gestão contém uma exposição fiel da evolução e do desempenho dos negócios e da posição do emitente e das empresas incluídas no perímetro da consolidação, consideradas no seu conjunto, bem como uma descrição dos principais riscos e incertezas com que se defrontam, e, se for caso disso, que é elaborado em conformidade com as normas de relato de sustentabilidade referidas no artigo 29.º-B da Diretiva 2013/34/UE e com as especificações adotadas nos termos do artigo 8.º, n.º 4, do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^*24^](http://publications.europa.eu/resource/cellar/37c35a2b-2255-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0024)).
 
 b) Os n.^os^ 4 e 5 passam a ter a seguinte redação:
 
@@ -18,7 +18,7 @@ b) Os n.^os^ 4 e 5 passam a ter a seguinte redação:
 
 O revisor oficial de contas emite o parecer e a declaração sobre o relatório de gestão a que se refere o artigo 34.º, n.º 1, segundo parágrafo, alíneas a) e b), e o artigo 34.º, n.º 2, da Diretiva 2013/34/UE.
 
-O relatório de auditoria ou certificação legal das contas a que se refere o artigo 28.º da Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^*25^](http://publications.europa.eu/resource/cellar/8726b910-40dc-11f0-b9f2-01aa75ed71a1.0020.02/DOC_2#E0025)), assinado pela pessoa ou pessoas responsáveis pelos trabalhos descritos no artigo 34.º, n.^os^ 1 e 2, da Diretiva 2013/34/UE deve ser divulgado ao público na íntegra, em conjunto com o relatório financeiro anual.
+O relatório de auditoria ou certificação legal das contas a que se refere o artigo 28.º da Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^*25^](http://publications.europa.eu/resource/cellar/37c35a2b-2255-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0025)), assinado pela pessoa ou pessoas responsáveis pelos trabalhos descritos no artigo 34.º, n.^os^ 1 e 2, da Diretiva 2013/34/UE deve ser divulgado ao público na íntegra, em conjunto com o relatório financeiro anual.
 
 Se for caso disso, é emitido um parecer sobre a garantia de fiabilidade do relato de sustentabilidade em conformidade com o artigo 34.º, n.º 1, segundo parágrafo, alínea a-A), e com o artigo 34.º, n.^os^ 2 a 5, da Diretiva 2013/34/UE.
 
