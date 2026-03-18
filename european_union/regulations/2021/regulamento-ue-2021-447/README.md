@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-03-15 | Regulamento de Execução (UE) 2021/447 da Comissão de 12 de março de 2021 |
+| 2026-03-18 | REGULAMENTO DE EXECUÇÃO (UE) 2026/389 |
