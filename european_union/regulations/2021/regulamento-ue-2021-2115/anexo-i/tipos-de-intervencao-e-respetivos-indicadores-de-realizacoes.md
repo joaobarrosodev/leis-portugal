@@ -1,4 +1,4 @@
-### Tipos de intervenção e respetivos indicadores de realizações ([^24^](http://publications.europa.eu/resource/cellar/7a147fa4-1767-11f1-8870-01aa75ed71a1.0021.02/DOC_1#E0027))
+### Tipos de intervenção e respetivos indicadores de realizações ([^26^](http://publications.europa.eu/resource/cellar/ff5a3ccc-27ba-11f1-a7dd-01aa75ed71a1.0020.02/DOC_2#E0029))
 
 | Tipos de intervenção | Indicadores de realizações |
 | --- | --- |

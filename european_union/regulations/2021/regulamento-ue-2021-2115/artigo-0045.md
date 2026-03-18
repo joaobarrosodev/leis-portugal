@@ -8,7 +8,7 @@ b) Tipo de despesa coberta pelas intervenções incluídas no presente capítulo
 
 c) Base de cálculo da assistência financeira da União prevista no presente capítulo, incluindo os períodos de referência e o cálculo do valor da produção comercializada, bem como base de cálculo do grau de organização dos produtores para efeitos da assistência financeira nacional a que se refere o artigo 53.º;
 
-d) Limite máximo da assistência financeira concedida pela União para os tipos de intervenção a que se refere o artigo 47.º, n.º 2, alíneas a), c), f), g), h) e i), e para os tipos de intervenção previstos no artigo 58.º, n.º 1, primeiro parágrafo, alíneas c), d) e l), incluindo as taxas de embalagem e transporte dos produtos retirados para distribuição gratuita e os custos de transformação dos mesmos antes da entrega para esse efeito;
+d) Limite máximo da assistência financeira concedida pela União para os tipos de intervenção a que se refere o artigo 47.º, n.º 2, alíneas a), c), f), g), h) e i), e para os tipos de intervenção referidos no artigo 58.º, n.º 1, primeiro parágrafo, alíneas c), d), l), n) e o), incluindo as taxas de embalagem e transporte dos produtos retirados para distribuição gratuita e os custos de transformação dos mesmos antes da entrega para esse efeito;
 
 e) Regras para a fixação de um limite máximo de despesas e para a medição da superfície elegível para efeitos dos tipos de intervenção a que se refere o artigo 47.º, n.º 2, alínea d), e o artigo 58.º, n.º 1, primeiro parágrafo, alínea a);
 
