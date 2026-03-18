@@ -42,16 +42,20 @@ Sempre que sejam obtidas garantias contratuais junto de uma PME ou seja celebrad
 
 7.
 
-No que diz respeito aos efeitos negativos reais referidos no n.º 1 que não tenha sido possível fazer cessar ou cuja extensão não possa ter sido minimizada pelas medidas previstas nos n.^os^ 3, 5 e 6, a empresa é obrigada, em último recurso, a abster-se de estabelecer novas relações ou de alargar as relações existentes com um parceiro comercial com o qual ou em cuja cadeia de atividades ocorreu o efeito e, caso a legislação que rege as relações entre ambos o permita, toma as seguintes medidas, em último recurso:
+No que diz respeito aos efeitos negativos reais a que se refere o n.º 1 que não tenha sido possível fazer cessar ou cuja extensão não possa ter sido minimizada pelas medidas previstas nos n.^os^ 3, 5 e 6, a empresa deve, em último recurso e até o efeito ser corrigido:
 
-a) Adotar e aplicar, sem demora injustificada, um plano de ação corretivo reforçado para o efeito negativo em causa, nomeadamente utilizando ou aumentando o poder de alavancagem da empresa através da suspensão temporária da relação comercial no que respeita às atividades em causa, desde que haja uma expectativa razoável de que esses esforços venham a ser bem-sucedidos; o plano de ação deve conter um prazo específico e adequado para a adoção e aplicação de todas as ações nele previstas, durante o qual a empresa pode também procurar parceiros comerciais alternativos;
+a) Abster-se de estabelecer novas relações ou de alargar as relações existentes com um parceiro comercial em relação ao qual, ou em cuja cadeia de atividades, tenha ocorrido o efeito;
 
-b) Se não houver uma expectativa razoável de que os esforços referidos na alínea a) venham a ser bem-sucedidos, ou se a aplicação do plano de ação corretivo reforçado não fizer cessar o efeito negativo nem minimizar a sua extensão, pôr termo à relação comercial no que diz respeito às atividades em causa se o efeito negativo real for grave.
+b) Se o direito que rege a sua relação com o parceiro comercial em causa o autorizar, suspender a relação comercial no que respeita às atividades em questão, nomeadamente com vista a utilizar ou aumentar o seu poder de alavancagem; e
 
-Antes de suspender temporariamente ou pôr termo a uma relação comercial, a empresa avalia se há uma expectativa razoável de os efeitos negativos dessa decisão poderem ser manifestamente mais graves do que o efeito negativo que não foi possível fazer cessar ou cuja extensão não foi possível minimizar adequadamente. Nesse caso, a empresa não é obrigada a suspender nem a pôr termo à relação comercial, e deve estar em condições de comunicar à autoridade de supervisão competente os motivos devidamente justificados dessa decisão.
+c) Adotar e aplicar, sem demora injustificada, um plano de ação corretivo reforçado para o efeito negativo em causa, desde que exista uma expectativa razoável de que esses esforços venham a ser bem-sucedidos.
 
-Os Estados-Membros asseguram que os contratos regidos pela sua legislação, com exceção dos contratos que as partes estejam obrigadas por lei a celebrar, prevejam a possibilidade de suspender temporariamente ou pôr termo à relação comercial nos termos do primeiro parágrafo.
+Enquanto existir uma expectativa razoável de que o plano de ação corretivo reforçado venha a ser bem-sucedido, o simples facto de continuar a colaborar com o parceiro comercial não pode expor a empresa à aplicação de sanções nos termos do artigo 27.º nem fazê-la incorrer em responsabilidade nos termos do artigo 29.º.
 
-Se decidir suspender temporariamente ou pôr termo à relação comercial, a empresa toma medidas para prevenir, atenuar ou fazer cessar os efeitos da suspensão ou cessação da relação, notifica o parceiro comercial com antecedência razoável e reexamina regularmente essa decisão.
+Antes de suspender uma relação comercial, a empresa avalia se há uma expectativa razoável de os efeitos negativos dessa decisão poderem ser manifestamente mais graves do que o efeito negativo que não foi possível fazer cessar ou cuja extensão não foi possível minimizar adequadamente. Nesse caso, a empresa não é obrigada a suspender a relação comercial e deve estar em condições de comunicar à autoridade de supervisão competente os motivos devidamente justificados de tal decisão.
 
-Se decidir não suspender temporariamente nem pôr termo à relação comercial nos termos do presente artigo, a empresa monitoriza o efeito negativo real e avalia periodicamente a sua decisão, bem como a disponibilidade de novas medidas adequadas.
+Os Estados-Membros asseguram que os contratos regidos pela sua legislação, com exceção dos contratos que as partes estejam obrigadas por lei a celebrar, prevejam a possibilidade de suspender a relação comercial nos termos do primeiro parágrafo.
+
+Se decidir suspender a relação comercial, a empresa toma medidas para prevenir, atenuar ou fazer cessar os efeitos da suspensão da relação, notifica o parceiro comercial em causa com antecedência razoável e reexamina regularmente essa decisão.
+
+Se decidir não suspender a relação comercial nos termos do presente artigo, a empresa monitoriza o efeito negativo real e avalia periodicamente a sua decisão, bem como a disponibilidade de novas medidas adequadas.

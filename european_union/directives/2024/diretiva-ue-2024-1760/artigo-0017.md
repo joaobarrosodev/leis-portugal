@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 1 de janeiro de 2029, os Estados-Membros asseguram que, sempre que tornem pública a declaração anual referida no artigo 16.º, n.º 1, da presente diretiva, as empresas apresentem simultaneamente essa declaração ao organismo de recolha a que se refere o n.º 3 do presente artigo, a fim de a tornar acessível no ponto de acesso único europeu (ESAP, do inglês «European single access point») criado pelo Regulamento (UE) 2023/2859.
+1. [**►M2**](http://publications.europa.eu/resource/celex/32026L0470) A partir de 1 de janeiro de 2031, os Estados-Membros asseguram que, sempre que tornem pública a declaração anual referida no artigo 16.º, n.º 1, da presente diretiva, as empresas apresentem simultaneamente essa declaração ao organismo de recolha a que se refere o n.º 3 do presente artigo, a fim de a tornar acessível no ponto de acesso único europeu (ESAP, do inglês «European single access point») criado pelo Regulamento (UE) 2023/2859.**◄**
 
 Os Estados-Membros asseguram que as informações contidas na declaração anual a que se refere o primeiro parágrafo cumpram os seguintes requisitos:
 
@@ -22,7 +22,7 @@ vi) uma menção que indique se as informações incluem dados pessoais.
 
 2. Para efeitos do n.º 1, alínea b), subalínea ii), os Estados-Membros garantem que as empresas obtenham um identificador de entidade jurídica.
 
-3. Até 31 de dezembro de 2028, para efeitos de tornar acessíveis no ESAP as informações referidas no n.º 1 do presente artigo, os Estados-Membros designam pelo menos um organismo de recolha, na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2023/2859, e notificam a Autoridade Europeia dos Valores Mobiliários e dos Mercados desse facto.
+3. Até 31 de dezembro de 2030, para efeitos de tornar acessíveis no ESAP as informações referidas no n.º 1 do presente artigo, os Estados-Membros designam pelo menos um organismo de recolha, na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2023/2859, e notificam a Autoridade Europeia dos Valores Mobiliários e dos Mercados desse facto.
 
 4.
 

@@ -8,8 +8,6 @@ As orientações a emitir nos termos do n.º 1 incluem:
 
 a) Orientações e boas práticas sobre a forma de exercer o dever de diligência em conformidade com as obrigações estabelecidas nos artigos 5.º a 16.º, em particular sobre o processo de identificação nos termos do artigo 8.º, a priorização dos efeitos nos termos do artigo 9.º, as medidas adequadas com vista à adaptação das práticas de aquisição nos termos do artigo 10.º, n.º 2, e do artigo 11.º, n.º 3, a desvinculação responsável nos termos do artigo 10.º, n.º 6, e do artigo 11.º, n.º 7, as medidas adequadas de reparação nos termos do artigo 12.º, bem como sobre a forma de identificar as partes interessadas e de com elas colaborar nos termos do artigo 13.º, inclusive através do mecanismo de notificação e do procedimento de reclamação estabelecidos no artigo 14.º;
 
-b) Orientações práticas sobre o plano de transição referido no artigo 22.º;
-
 c) Orientações setoriais;
 
 d) Orientações sobre a avaliação dos fatores de risco a nível da empresa, a nível das operações comerciais, a nível geográfico e contextual, a nível dos produtos e serviços e a nível setorial, incluindo os associados a zonas afetadas por conflitos e de alto risco;
@@ -20,6 +18,6 @@ f) Informações sobre a forma de partilhar recursos e informações entre empre
 
 g) Informações destinadas às partes interessadas e aos seus representantes sobre a forma de colaborar ao longo do processo de dever de diligência.
 
-3. As orientações referidas no n.º 2, alíneas a), d) e e), são disponibilizadas até 26 de janeiro de 2027. As orientações previstas no n.º 2, alíneas b), f) e g), são disponibilizadas até 26 de julho de 2027.
+3. As orientações a que se refere o n.º 2, alíneas a), d) e e), devem ser adotadas até 26 de julho de 2027. As orientações a que se refere o n.º 2, alíneas f) e g), devem ser adotadas até 26 de julho de 2028.
 
 4. As orientações referidas no presente artigo são disponibilizadas em todas as línguas oficiais da União. A Comissão reexamina periodicamente as orientações e adapta-as, se for caso disso.

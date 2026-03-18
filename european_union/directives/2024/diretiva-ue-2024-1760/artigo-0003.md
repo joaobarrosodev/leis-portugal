@@ -12,37 +12,37 @@ ii) uma pessoa coletiva constituída nos termos do direito de um país terceiro 
 
 iii) uma empresa financeira regulada, independentemente da sua forma jurídica, que seja:
 
-— uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0003)),
+— uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0003)),
 
-— uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0004)),
+— uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0004)),
 
-— um gestor de fundos de investimento alternativos (GFIA) na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE, incluindo um gestor de fundos de capital de risco europeus (EuVECA) nos termos do Regulamento (UE) n.º 345/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0005)), um gestor de fundos europeus de empreendedorismo social (EuSEF) nos termos do Regulamento (UE) n.º 346/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0006)) e um gestor de fundos europeus de investimento a longo prazo (ELTIF) nos termos do Regulamento (UE) 2015/760 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0007)),
+— um gestor de fundos de investimento alternativos (GFIA) na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE, incluindo um gestor de fundos de capital de risco europeus (EuVECA) nos termos do Regulamento (UE) n.º 345/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0005)), um gestor de fundos europeus de empreendedorismo social (EuSEF) nos termos do Regulamento (UE) n.º 346/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0006)) e um gestor de fundos europeus de investimento a longo prazo (ELTIF) nos termos do Regulamento (UE) 2015/760 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0007)),
 
 — uma sociedade gestora na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE,
 
-— uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0008)),
+— uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0008)),
 
 — uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE,
 
 — uma instituição de realização de planos de pensões profissionais abrangida pelo âmbito de aplicação da Diretiva (UE) 2016/2341 nos termos do artigo 2.º dessa diretiva, a menos que um Estado-Membro tenha optado pela não aplicação, total ou parcial, da referida diretiva a essas instituições de realização de planos de pensões profissionais, nos termos do artigo 5.º da mesma diretiva,
 
-— uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0009)),
+— uma contraparte central na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0009)),
 
-— uma central de valores mobiliários na aceção do artigo 2.º, n.º 1, ponto 1, do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0010)),
+— uma central de valores mobiliários na aceção do artigo 2.º, n.º 1, ponto 1, do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0010)),
 
 — uma entidade instrumental de seguros ou de resseguros autorizada nos termos do artigo 211.º da Diretiva 2009/138/CE,
 
-— uma entidade com objeto específico de titularização na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0011)),
+— uma entidade com objeto específico de titularização na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0011)),
 
 — uma companhia financeira na aceção do artigo 4.º, n.º 1, ponto 20, do Regulamento (UE) n.º 575/2013, uma sociedade gestora de participações no setor dos seguros na aceção do artigo 212.º, n.º 1, alínea f), da Diretiva 2009/138/CE, ou uma companhia financeira mista na aceção do artigo 212.º, n.º 1, alínea h), da Diretiva 2009/138/CE, que faça parte de um grupo segurador sujeito a supervisão ao nível do grupo nos termos do artigo 213.º dessa diretiva e que não esteja isenta da supervisão de grupo nos termos do artigo 214.º, n.º 2, da Diretiva 2009/138/CE,
 
-— uma instituição de pagamento referida no artigo 1.º, n.º 1, alínea d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0012)),
+— uma instituição de pagamento referida no artigo 1.º, n.º 1, alínea d), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0012)),
 
-— uma instituição de moeda eletrónica, na aceção do artigo 2.º, ponto 1, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0013)),
+— uma instituição de moeda eletrónica, na aceção do artigo 2.º, ponto 1, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0013)),
 
-— um prestador de serviços de financiamento colaborativo na aceção do artigo 2.º, n.º 1, alínea e), do Regulamento (UE) 2020/1503 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0014)),
+— um prestador de serviços de financiamento colaborativo na aceção do artigo 2.º, n.º 1, alínea e), do Regulamento (UE) 2020/1503 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0014)),
 
-— um prestador de serviços de criptoativos na aceção do artigo 3.º, n.º 1, ponto 15, do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0015)), quando presta um ou mais serviços de criptoativos na aceção do artigo 3.º, n.º 1, ponto 16, do referido regulamento;
+— um prestador de serviços de criptoativos na aceção do artigo 3.º, n.º 1, ponto 15, do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0015)), quando presta um ou mais serviços de criptoativos na aceção do artigo 3.º, n.º 1, ponto 16, do referido regulamento;
 
 b) «Efeito negativo no ambiente», um efeito negativo no ambiente resultante da violação das proibições e obrigações enumeradas na parte I, secção 1, pontos 15 e 16, e parte II do anexo da presente diretiva, tendo em conta a legislação nacional relacionada com as disposições dos instrumentos aí enumerados;
 
@@ -60,7 +60,7 @@ ii) da violação de um direito humano não enumerado no anexo da presente diret
 
 d) «Efeito negativo», um efeito negativo no ambiente ou um efeito negativo nos direitos humanos;
 
-e) «Filial», uma pessoa coletiva na aceção do artigo 2.º, ponto 10, da Diretiva 2013/34/UE, e uma pessoa coletiva através da qual é exercida a atividade de uma «empresa controlada» na aceção do artigo 2.º, n.º 1, alínea f), da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0016));
+e) «Filial», uma pessoa coletiva na aceção do artigo 2.º, ponto 10, da Diretiva 2013/34/UE, e uma pessoa coletiva através da qual é exercida a atividade de uma «empresa controlada» na aceção do artigo 2.º, n.º 1, alínea f), da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0016));
 
 f) «Parceiro comercial», uma entidade:
 
@@ -88,9 +88,9 @@ m) «Volume de negócios líquido»:
 
 i) o «volume de negócios líquido» na aceção do artigo 2.º, ponto 5, da Diretiva 2013/34/UE, ou
 
-ii) caso a empresa aplique as normas internacionais de contabilidade adotadas com base no Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0017)) ou seja uma empresa na aceção da alínea a), subalínea ii), as receitas na aceção do regime de relato financeiro com base no qual são elaboradas as demonstrações financeiras da empresa;
+ii) caso a empresa aplique as normas internacionais de contabilidade adotadas com base no Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0017)) ou seja uma empresa na aceção da alínea a), subalínea ii), as receitas na aceção do regime de relato financeiro com base no qual são elaboradas as demonstrações financeiras da empresa;
 
-n) «Partes interessadas», os trabalhadores da empresa, os trabalhadores das suas filiais, os sindicatos e os representantes dos trabalhadores, os consumidores e outros indivíduos, agrupamentos, comunidades ou entidades cujos direitos ou interesses sejam ou possam ser afetados pelos produtos, serviços e operações da empresa, das suas filiais e dos seus parceiros comerciais, incluindo os trabalhadores dos parceiros comerciais da empresa e os seus sindicatos e representantes dos trabalhadores, as instituições nacionais de direitos humanos e de ambiente, as organizações da sociedade civil cujos objetivos incluam a proteção do ambiente, e os representantes legítimos desses indivíduos, agrupamentos, comunidades ou entidades;
+n) «Partes interessadas», os trabalhadores da empresa, os trabalhadores das suas filiais e dos seus parceiros comerciais, e os seus sindicatos e representantes dos trabalhadores, bem como os indivíduos ou comunidades cujos direitos ou interesses sejam ou possam ser diretamente afetados pelos produtos, serviços e operações da empresa, das suas filiais e dos seus parceiros comerciais, bem como os representantes legítimos desses indivíduos ou comunidades;
 
 o) «Medidas adequadas», medidas que permitam alcançar os objetivos do dever de diligência, corrigindo eficazmente os efeitos negativos de forma proporcionada face ao grau de gravidade e à probabilidade do efeito negativo, e de que a empresa possa razoavelmente dispor, tendo em conta as circunstâncias do caso específico, incluindo a natureza e a extensão do efeito negativo e os fatores de risco pertinentes;
 
@@ -104,7 +104,7 @@ s) «Grupo de empresas» ou «grupo», uma empresa-mãe e todas as suas filiais;
 
 t) «Reparação», a reposição da pessoa ou pessoas, das comunidades ou do ambiente afetados numa situação equivalente ou tão próxima quanto possível da situação em que se encontrariam se um efeito negativo real não tivesse ocorrido, de forma proporcionada face à implicação da empresa nesse efeito negativo, incluindo mediante uma compensação financeira ou não financeira concedida pela empresa à pessoa ou pessoas afetadas pelo efeito negativo real e, se for caso disso, o reembolso dos custos incorridos pelas autoridades públicas por quaisquer medidas corretivas necessárias;
 
-u) «Fatores de risco», os factos, situações ou circunstâncias relacionados com a gravidade e a probabilidade de um efeito negativo, incluindo factos, situações ou circunstâncias a nível da empresa, a nível das operações comerciais, a nível geográfico e contextual, a nível dos produtos e serviços e a nível setorial;
+u) «Fatores de risco», os factos, situações ou circunstâncias relacionados com a gravidade e a probabilidade de um efeito negativo, incluindo factos, situações ou circunstâncias a nível do parceiro comercial, tais como o facto de o parceiro comercial ser ou não uma empresa abrangida pela presente diretiva ou por outros atos jurídicos obrigatórios comparáveis no domínio do dever de diligência das empresas em matéria de sustentabilidade; a nível geográfico e contextual, tais como o nível de aplicação da lei no que diz respeito ao tipo de efeito negativo; e a nível dos setores, das operações comerciais e dos produtos e serviços;
 
 v) «Gravidade de um efeito negativo», a dimensão, o alcance ou o caráter irremediável de um efeito negativo, tendo em conta a magnitude do efeito negativo, incluindo o número de pessoas que são ou podem ser afetadas e a medida em que o ambiente é ou pode ser danificado ou afetado de outra forma, a sua irreversibilidade e os limites à capacidade de repor, num prazo razoável, as pessoas afetadas ou o ambiente numa situação equivalente àquela em que se encontravam antes do efeito.
 

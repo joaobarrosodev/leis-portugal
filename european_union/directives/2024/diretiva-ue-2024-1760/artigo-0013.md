@@ -6,17 +6,13 @@
 
 3.
 
-A consulta das partes interessadas deve desenrolar-se nas seguintes fases do processo de dever de diligência:
+[**►M2**](http://publications.europa.eu/resource/celex/32026L0470) A consulta das partes interessadas pertinentes deve desenrolar-se nas seguintes fases do processo de dever de diligência:**◄**
 
 a) Recolha das informações necessárias sobre os efeitos negativos reais ou potenciais, a fim de identificar, avaliar e priorizar os efeitos negativos nos termos dos artigos 8.º e 9.º;
 
 b) Elaboração dos planos de ação preventivo e corretivo nos termos do artigo 10.º, n.º 2, e do artigo 11.º, n.º 3, e elaboração dos planos de ação preventivo e corretivo reforçados nos termos do artigo 10.º, n.º 6, e do artigo 11.º, n.º 7;
 
-c) Decisão de pôr termo ou suspender uma relação comercial nos termos do artigo 10.º, n.º 6, e do artigo 11.º, n.º 7;
-
-d) Adoção de medidas adequadas para reparar os efeitos negativos nos termos do artigo 12.º;
-
-e) Se for caso disso, desenvolvimento de indicadores qualitativos e quantitativos para efeitos da monitorização exigida nos termos do artigo 15.º.
+d) Adoção de medidas adequadas para reparar os efeitos negativos nos termos do artigo 12.º.
 
 4. Caso não seja razoavelmente possível desenvolver uma colaboração eficaz com as partes interessadas na medida do necessário para cumprir os requisitos da presente diretiva, as empresas consultam, adicionalmente, peritos que possam facultar informações credíveis sobre os efeitos negativos reais ou potenciais.
 

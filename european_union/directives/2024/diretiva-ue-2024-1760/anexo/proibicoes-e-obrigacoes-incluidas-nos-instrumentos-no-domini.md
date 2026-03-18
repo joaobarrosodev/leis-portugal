@@ -8,9 +8,9 @@
 
 4. A proibição da utilização de mercúrio ou de compostos de mercúrio nos processos de fabrico enumerados no anexo B, parte I, da Convenção de Minamata após a data de eliminação especificada na Convenção para os processos individuais, interpretada em consonância com o artigo 5.º, n.º 2, da Convenção;
 
-5. A proibição do tratamento ilegal de resíduos de mercúrio, interpretada em consonância com o artigo 11.º, n.º 3, da Convenção de Minamata e com o artigo 13.º do Regulamento (UE) 2017/852 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0019));
+5. A proibição do tratamento ilegal de resíduos de mercúrio, interpretada em consonância com o artigo 11.º, n.º 3, da Convenção de Minamata e com o artigo 13.º do Regulamento (UE) 2017/852 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0019));
 
-6. A proibição da produção e utilização das substâncias químicas enumeradas no anexo A da Convenção de Estocolmo, de 22 de maio de 2001, sobre Poluentes Orgânicos Persistentes (Convenção POP), interpretada em consonância com o artigo 3.º, n.º 1, alínea a), subalínea i), da Convenção e com o Regulamento (UE) 2019/1021 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0020));
+6. A proibição da produção e utilização das substâncias químicas enumeradas no anexo A da Convenção de Estocolmo, de 22 de maio de 2001, sobre Poluentes Orgânicos Persistentes (Convenção POP), interpretada em consonância com o artigo 3.º, n.º 1, alínea a), subalínea i), da Convenção e com o Regulamento (UE) 2019/1021 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0020));
 
 7. A proibição da manipulação, recolha, armazenamento e eliminação ilegais de resíduos, interpretada em consonância com o artigo 6.º, n.º 1, alínea d), subalíneas i) e ii), da Convenção POP e com o artigo 7.º do Regulamento (UE) 2019/1021;
 
@@ -18,7 +18,7 @@
 
 9. A proibição de produção, consumo, importação e exportação ilegais de substâncias regulamentadas constantes dos anexos A, B, C e E do Protocolo de Montreal sobre as Substâncias que Deterioram a Camada de Ozono à Convenção de Viena para a Proteção da Camada de Ozono, interpretada em consonância com o artigo 4.º-B do Protocolo de Montreal e as disposições em matéria de licenciamento ao abrigo do direito aplicável na jurisdição pertinente;
 
-10. A proibição de exportação de resíduos perigosos ou outros resíduos, interpretada em consonância com o artigo 1, n.^os^ 1 e 2, da Convenção de Basileia sobre o Controlo de Movimentos Transfronteiriços de Resíduos Perigosos e sua Eliminação, de 22 de março de 1989 (Convenção de Basileia), e com o Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/ac29368d-35ff-11f0-8a44-01aa75ed71a1.0020.02/DOC_2#E0021)):
+10. A proibição de exportação de resíduos perigosos ou outros resíduos, interpretada em consonância com o artigo 1, n.^os^ 1 e 2, da Convenção de Basileia sobre o Controlo de Movimentos Transfronteiriços de Resíduos Perigosos e sua Eliminação, de 22 de março de 1989 (Convenção de Basileia), e com o Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/9fe96cac-227c-11f1-8c3a-01aa75ed71a1.0021.02/DOC_1#E0021)):
 
 a) Para uma Parte na Convenção que tenha proibido a importação de tais resíduos perigosos e outros resíduos, interpretada em consonância com o artigo 4.º, n.º 1, alínea b), da Convenção de Basileia;
 

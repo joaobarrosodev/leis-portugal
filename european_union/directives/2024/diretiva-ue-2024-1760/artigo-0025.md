@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Poderes das autoridades de supervisão
 
-1. Os Estados-Membros asseguram que as autoridades de supervisão disponham dos poderes e recursos adequados para desempenhar as atribuições que lhes são conferidas pela presente diretiva, incluindo o poder de exigir das empresas a prestação de informações e de realizar investigações relacionadas com o cumprimento das obrigações estabelecidas nos artigos 7.º a 16.º. Os Estados-Membros exigem que as autoridades de supervisão supervisionem a adoção e a conceção do plano de transição para a atenuação das alterações climáticas, em conformidade com os requisitos previstos no artigo 22.º, n.º 1.
+1. Os Estados-Membros asseguram que as autoridades de supervisão disponham dos poderes e recursos adequados para desempenhar as atribuições que lhes são conferidas pela presente diretiva, incluindo o poder de exigir das empresas a prestação de informações e de realizar investigações relacionadas com o cumprimento das obrigações estabelecidas nos artigos 7.º a 16.º.
 
 2. Uma autoridade de supervisão pode dar início a uma investigação por sua própria iniciativa ou na sequência de denúncias fundamentadas que lhe tenham sido comunicadas nos termos do artigo 26.º, se considerar que dispõe de informações suficientes que indiciem um eventual incumprimento, por parte de uma empresa, das obrigações previstas nas disposições de direito nacional adotadas em conformidade com a presente diretiva.
 

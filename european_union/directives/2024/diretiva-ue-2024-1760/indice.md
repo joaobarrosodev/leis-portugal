@@ -44,8 +44,6 @@
 
 [Artigo 21.º — Serviço de assistência único](artigo-0021.md)
 
-[Artigo 22.º — Combate às alterações climáticas](artigo-0022.md)
-
 [Artigo 23.º — Representante autorizado](artigo-0023.md)
 
 [Artigo 24.º — Autoridades de supervisão](artigo-0024.md)

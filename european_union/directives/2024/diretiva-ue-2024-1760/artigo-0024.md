@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Autoridades de supervisão
 
-1. Cada Estado-Membro designa uma ou mais autoridades de supervisão para supervisionar o cumprimento das obrigações estabelecidas nas disposições de direito nacional adotadas nos termos dos artigos 7.º a 16.º e do artigo 22.º.
+1. Cada Estado-Membro designa uma ou mais autoridades de supervisão para supervisionar o cumprimento das obrigações estabelecidas nas disposições de direito nacional adotadas nos termos dos artigos 7.º a 16.º.
 
 2. No que respeita a uma empresa a que se refere o artigo 2.º, n.º 1, a autoridade de supervisão competente é a autoridade de supervisão do Estado-Membro em que a empresa tem a sua sede social.
 
@@ -14,7 +14,7 @@ Uma empresa a que se refere o artigo 2.º, n.º 2, pode, com base numa alteraç�
 
 6. Os Estados-Membros podem designar as autoridades encarregadas da supervisão das empresas financeiras reguladas também como autoridades de supervisão para efeitos da presente diretiva.
 
-7. Até 26 de julho de 2026, os Estados-Membros comunicam à Comissão os nomes e os dados de contacto das autoridades de supervisão designadas nos termos do presente artigo, bem como as respetivas competências, caso existam várias autoridades de supervisão designadas. Os Estados-Membros comunicam à Comissão quaisquer alterações dessas informações.
+7. Até 26 de julho de 2028, os Estados-Membros comunicam à Comissão os nomes e os dados de contacto das autoridades de supervisão designadas nos termos do presente artigo, bem como as respetivas competências, caso existam várias autoridades de supervisão designadas. Os Estados-Membros comunicam à Comissão quaisquer alterações dessas informações.
 
 8. A Comissão disponibiliza ao público, inclusive no seu sítio Web, a lista das autoridades de supervisão e, caso um Estado-Membro tenha várias autoridades de supervisão, as respetivas competências dessas autoridades no respeitante à presente diretiva. A Comissão atualiza regularmente a lista com base nas informações recebidas dos Estados-Membros.
 
