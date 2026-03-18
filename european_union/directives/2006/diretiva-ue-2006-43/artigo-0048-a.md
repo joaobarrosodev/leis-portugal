@@ -4,7 +4,7 @@
 
 2. O poder de adotar atos delegados referido no artigo 26.º, n.º 3, no artigo 45.º, n.º 6, no artigo 46.º, n.º 2 e no artigo 47.º, n.º 3 é conferido à Comissão por um prazo de cinco anos a contar de 16 de junho de 2014. A Comissão elabora um relatório relativo à delegação de poderes pelo menos nove meses antes do final do prazo de cinco anos. A delegação de poderes é tacitamente prorrogada por prazos de igual duração, salvo se o Parlamento Europeu ou o Conselho a tal se opuserem pelo menos três meses antes do final de cada prazo.
 
-O poder de adotar atos delegados referido no artigo 26.º-A, n.º 2, é conferido à Comissão por um período indeterminado.
+O poder de adotar atos delegados referido no artigo 26.º-A, n.º 3, é conferido à Comissão por tempo indeterminado.
 
 3. A delegação de poderes referida no artigo 26.º, n.º 3, no artigo 26.º-A, n.º 3, no artigo 45.º, n.º 6, no artigo 46.º, n.º 2, e no artigo 47.º, n.º 3, pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 

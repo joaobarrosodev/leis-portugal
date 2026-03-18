@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Aprovação dos revisores oficiais de contas de outros Estados-Membros
 
-1. As autoridades competentes estabelecem procedimentos de aprovação dos revisores oficiais de contas que tenham sido aprovados noutros Estados-Membros. Esses procedimentos não podem ir além da obrigação de realizar um estágio de adaptação, definido no artigo 3.º, n.º 1, alínea g), da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/c055036f-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0005)) ou obter aprovação numa prova de aptidão, definida na alínea h) da mesma disposição.
+1. As autoridades competentes estabelecem procedimentos de aprovação dos revisores oficiais de contas que tenham sido aprovados noutros Estados-Membros. Esses procedimentos não podem ir além da obrigação de realizar um estágio de adaptação, definido no artigo 3.º, n.º 1, alínea g), da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/2e7cc5b4-22b5-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0005)) ou obter aprovação numa prova de aptidão, definida na alínea h) da mesma disposição.
 
 2. Compete ao Estado-Membro de acolhimento decidir se o candidato à aprovação deve realizar um estágio de adaptação, na aceção do artigo 3.º, n.º 1, alínea g), da Diretiva 2005/36/CE, ou uma prova de aptidão, na aceção da alínea h) da mesma disposição.
 

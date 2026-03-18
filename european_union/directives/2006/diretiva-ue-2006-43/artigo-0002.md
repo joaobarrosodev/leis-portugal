@@ -38,13 +38,13 @@ c) Efetuada a título voluntário a pedido de pequenas empresas, a qual cumpra o
 
 a) Entidades regidas pelo direito de um Estado-Membro, cujos valores mobiliários são admitidos à negociação num mercado regulamentado de qualquer Estado-Membro na aceção do artigo 4.º, n.º 1, ponto 14, da Diretiva 2004/39/CE;
 
-b) Instituições de crédito, tal como definidas no artigo 3.º, n.º 1, ponto 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c055036f-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0001)), que não as referidas no artigo 2.º dessa diretiva;
+b) Instituições de crédito, tal como definidas no artigo 3.º, n.º 1, ponto 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2e7cc5b4-22b5-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0001)), que não as referidas no artigo 2.º dessa diretiva;
 
 c) Empresas de seguros, na aceção do artigo 2.º, n.º 1, da Diretiva 91/674/CEE do Conselho; ou
 
 d) Entidades designadas pelos Estados-Membros como entidades de interesse público, por exemplo, entidades de relevância pública significativa em razão da natureza das suas atividades, da sua dimensão ou do seu número de trabalhadores;
 
-14. «Cooperativa», qualquer sociedade cooperativa europeia, tal como definida no artigo 1.º do Regulamento (CE) n.º 1435/2003 do Conselho, de 22 de Julho de 2003, relativo ao Estatuto da Sociedade Cooperativa Europeia (SCE) ([^2^](http://publications.europa.eu/resource/cellar/c055036f-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0002)), ou qualquer outra cooperativa que careça de uma revisão legal das contas nos termos do direito comunitário, tais como as instituições de crédito, definidas no ponto 1 do artigo 1.º da Directiva 2000/12/CE, e as empresas de seguros, na acepção do n.º 1 do artigo 2.º da Directiva 91/674/CEE;
+14. «Cooperativa», qualquer sociedade cooperativa europeia, tal como definida no artigo 1.º do Regulamento (CE) n.º 1435/2003 do Conselho, de 22 de Julho de 2003, relativo ao Estatuto da Sociedade Cooperativa Europeia (SCE) ([^2^](http://publications.europa.eu/resource/cellar/2e7cc5b4-22b5-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0002)), ou qualquer outra cooperativa que careça de uma revisão legal das contas nos termos do direito comunitário, tais como as instituições de crédito, definidas no ponto 1 do artigo 1.º da Directiva 2000/12/CE, e as empresas de seguros, na acepção do n.º 1 do artigo 2.º da Directiva 91/674/CEE;
 
 15. «Pessoa que não exerça a profissão de revisor oficial de contas», qualquer pessoa singular que, durante a sua participação na governação do sistema de supervisão pública e nos três anos imediatamente anteriores a essa participação, não tenha executado revisão legal de contas, não tenha sido titular de direitos de voto numa sociedade de revisores oficiais de contas, não tenha sido membro dos órgãos de administração, de direção ou de fiscalização de uma sociedade de revisores oficiais de contas, nem empregado ou associado a qualquer outro título de uma sociedade de revisores oficiais de contas;
 
@@ -64,7 +64,7 @@ b) No caso da garantia de fiabilidade do relato de sustentabilidade a nível con
 
 c) O revisor ou revisores oficiais de contas que assinam o relatório de garantia de fiabilidade do relato de sustentabilidade a que se refere o artigo 28.º-A;
 
-17. «Médias empresas», as empresas a que se referem o artigo 1.º, n.º 1, e o artigo 3.º, n.º 3, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c055036f-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0003));
+17. «Médias empresas», as empresas a que se referem o artigo 1.º, n.º 1, e o artigo 3.º, n.º 3, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2e7cc5b4-22b5-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 18. «Pequenas empresas», as empresas a que se referem o artigo 1.º, n.º 1, e o artigo 3.º, n.º 2, da Diretiva 2013/34/UE;
 
@@ -76,4 +76,4 @@ c) O revisor ou revisores oficiais de contas que assinam o relatório de garanti
 
 22. «Garantia de fiabilidade do relato de sustentabilidade», a execução de procedimentos que tem por resultado o parecer emitido pelo revisor oficial de contas ou pela sociedade de revisores oficiais de contas em conformidade com o artigo 34.º, n.º 1, segundo parágrafo, alínea a-A), e o artigo 34.º, n.º 2, da Diretiva 2013/34/UE;
 
-23. «Prestador de serviços de garantia de fiabilidade independente», um organismo de avaliação da conformidade acreditado nos termos do Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c055036f-c57b-11ee-95d9-01aa75ed71a1.0019.02/DOC_1#E0004)) para a atividade específica de avaliação da conformidade referida no artigo 34.º, n.º 1, segundo parágrafo, alínea a-A), da Diretiva 2013/34/UE.
+23. «Prestador de serviços de garantia de fiabilidade independente», um organismo de avaliação da conformidade acreditado nos termos do Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/2e7cc5b4-22b5-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0004)) para a atividade específica de avaliação da conformidade referida no artigo 34.º, n.º 1, segundo parágrafo, alínea a-A), da Diretiva 2013/34/UE.
