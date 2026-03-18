@@ -12,7 +12,9 @@ c) O pedido não deve envolver um risco significativo de apropriação indevida 
 
 c-A) O requerente não tem vinhas plantadas sem autorização, como referido no artigo 71.º do presente regulamento, ou sem um direito de plantação, como referido nos artigos 85.º-A e 85.º-B do Regulamento (CE) n.º 1234/2007;
 
-d) Se devidamente fundamentados, um ou vários dos critérios referidos no n.º 2, desde que sejam aplicados de forma objetiva e não discriminatória.
+d) Se devidamente fundamentados, um ou vários dos critérios referidos no n.º 2, desde que sejam aplicados de forma objetiva e não discriminatória;
+
+e) Nas regiões em que o Estado-Membro tenha decidido limitar a concessão de novas autorizações de plantação ao abrigo do artigo 63.º, n.º 2, alínea c), o requerente deve cumprir os critérios de elegibilidade estabelecidos para evitar rendimentos excessivos nas novas vinhas a plantar.
 
 2.
 
@@ -28,9 +30,9 @@ d) Superfícies com condicionalismos específicos de origem natural ou outra;
 
 e) Sustentabilidade dos projetos de desenvolvimento ou replantação com base numa avaliação económica;
 
-f) Superfícies a plantar de novo que contribuam para aumentar a produção das explorações do sector vitivinícola que revelem um aumento da sua eficiência em termos de custos, da sua competitividade ou da sua presença nos mercados;,
+f) Superfícies a plantar de novo que contribuam para aumentar a produção das explorações do sector vitivinícola que revelem um aumento da sua eficiência em termos de custos, da sua competitividade ou da sua presença nos mercados;
 
-g) Projetos com potencial para melhorar a qualidade dos produtos com indicações geográficas;
+g) Projetos com potencial para melhorar os produtos com indicações geográficas ou a sua qualidade;
 
 h) Superfícies a plantar de novo no âmbito do aumento da dimensão das pequenas e médias explorações vitícolas;
 

@@ -16,15 +16,15 @@ iv) às disposições que permitem outras derrogações, para além das referida
 
 v) às disposições relativas à utilização das línguas;
 
-vi) Regras relativas à indicação e designação dos ingredientes para efeitos da aplicação do artigo 119.º, n.º 1, alínea i).
+vi) Regras relativas à indicação e designação dos ingredientes para efeitos da aplicação do artigo 119.º, n.º 1, alínea i);
 
 c) Às indicações facultativas, relativamente:
 
 i) às menções a utilizar para formular as indicações facultativas e às respetivas condições de utilização,
 
-ii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas a indicações facultativas;
+ii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas a indicações facultativas,
 
-iii) às menções a uma exploração e às respetivas condições de utilização.
+iii) às menções a uma exploração, às suas condições de utilização e à sua relação com as marcas e denominações comerciais,
 
 d) À apresentação, relativamente:
 
@@ -34,7 +34,11 @@ ii) às condições de utilização de garrafas e dispositivos de fecho de tipo 
 
 iii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas à apresentação,
 
-iv) às disposições relativas à utilização das línguas.
+iv) às disposições relativas à utilização das línguas,
+
+v) à identificação na embalagem ou no rótulo nela aposto dos meios eletrónicos referidos no artigo 119.º, n.^os^ 4 e 5, nomeadamente através de um pictograma comum ou de um símbolo em vez de palavras,
+
+vi) à forma e à disposição das informações prestadas por via eletrónica, a fim de simplificar a sua apresentação, de adaptá-las à evolução tecnológica futura e aos novos requisitos relativos à informação obrigatória pertinente para os consumidores previstos na legislação da União ou nacional, ou de melhorar a acessibilidade dos consumidores.
 
 2. A fim de salvaguardar a proteção dos interesses legítimos dos operadores, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, relativos às regras aplicáveis à rotulagem e apresentação temporárias de vinhos com denominação de origem ou indicação geográfica, caso a denominação de origem ou indicação geográfica em causa satisfaça as exigências necessárias.
 

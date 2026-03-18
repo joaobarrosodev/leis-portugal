@@ -2,6 +2,10 @@
 
 As categorias de produtos vitivinícolas são as fixadas nos pontos 1 a 17. As categorias de produtos vitivinícolas fixadas no ponto 1 e nos pontos 4 a 9 podem ser submetidas a um tratamento de desalcoolização, total ou parcial, em conformidade com o anexo VIII, parte I, secção E, depois de atingirem plenamente as respetivas características descritas nesses pontos.,
 
+Os produtos vitivinícolas das categorias definidas nos pontos 4 e 8 podem ser obtidos por segunda fermentação dos vinhos desalcoolizados ou parcialmente desalcoolizados referidos no ponto 1.
+
+Os produtos vitivinícolas das categorias definidas nos pontos 7 e 9 podem ser obtidos por adição de dióxido de carbono aos vinhos desalcoolizados ou parcialmente desalcoolizados referidos no ponto 1.
+
 Por «vinho» entende-se o produto obtido exclusivamente por fermentação alcoólica, total ou parcial, de uvas frescas, esmagadas ou não, ou de mostos de uvas.
 
 O vinho tem:

@@ -14,17 +14,19 @@ Os Estados-Membros podem:
 
 a) Aplicar a nível nacional uma percentagem inferior à que é indicada no n.º 1;
 
-b) Limitar a emissão de autorizações a nível regional, para determinadas zonas elegíveis para a produção de vinhos com denominação de origem protegida, para zonas elegíveis para a produção de vinhos com indicação geográfica protegida ou para zonas sem indicação geográfica.
+b) Limitar a emissão de autorizações, ou não emitir autorizações, de novas plantações a nível regional para determinadas zonas elegíveis para a produção de vinhos com denominação de origem protegida, para zonas elegíveis para a produção de vinhos com indicação geográfica protegida ou para zonas sem indicação geográfica;
 
-Os Estados-Membros que limitem a emissão de autorizações a nível regional, para determinadas zonas elegíveis para a produção de vinhos com denominação de origem protegida ou para zonas elegíveis para a produção de vinhos com indicação geográfica protegida, em conformidade com o primeiro parágrafo, alínea b), podem exigir que tais autorizações sejam utilizadas nessas regiões.
+c) Limitar a emissão de autorizações, ou não emitir autorizações, de novas plantações a nível regional para determinadas zonas ou para vinhas que produzam tipos específicos de vinho, em que tenham sido aplicadas medidas nacionais ou da União relativas à destilação do vinho, à colheita em verde ou ao arranque em casos justificados de crise.
+
+Os Estados-Membros que limitem a emissão de autorizações de novas plantações a nível regional nos termos do primeiro parágrafo, alíneas b) e c), podem exigir que essas autorizações sejam utilizadas nas regiões em causa.
 
 3.
 
-As limitações a que se refere o n.º 2 devem contribuir para um aumento ordenado das plantações de vinha, devem ser estabelecidas acima de 0 % e devem ser justificadas por um ou vários dos seguintes fundamentos específicos:
+As limitações a que se refere o n.º 2 que sejam aplicadas devem contribuir para a gestão do potencial de produção. As mesmas devem ser justificadas por um ou vários dos seguintes motivos específicos:
 
-a) A necessidade de evitar um risco comprovado de excedente na oferta de produtos vitivinícolas em relação às perspetivas de mercado para os referidos produtos, não excedendo o que é necessário para suprir essa necessidade;
+a) A necessidade de evitar um risco demonstrado de excedente na oferta de produtos vitivinícolas em relação às perspetivas de mercado para os referidos produtos, sempre que as limitações não excedam o necessário para suprir essa necessidade;
 
-b) A necessidade de evitar um risco comprovado de desvalorização de determinada denominação de origem protegida ou indicação geográfica protegida;,
+b) A necessidade de evitar um risco demonstrado de desvalorização considerável ou de utilização indevida por terceiros que pretendam lucrar com a reputação de uma determinada denominação de origem protegida ou de uma indicação geográfica protegida;
 
 c) A disponibilidade para contribuir para o desenvolvimento dos produtos em causa, salvaguardando simultaneamente a qualidade desses produtos.
 

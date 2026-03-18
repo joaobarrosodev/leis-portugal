@@ -8,7 +8,7 @@ A) Categoria V: bovinos de idade inferior a oito meses
 
 B) Categoria Z: bovinos de idade igual ou superior a oito meses, mas inferior a doze meses
 
-Esta classificação é realizada com base nas informações constantes do passaporte que acompanha os bovinos ou, na sua falta, nos dados constantes da base de dados informatizada prevista no artigo 5.º do Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/baf11c56-907d-11ef-a130-01aa75ed71a1.0020.02/DOC_2#E0046)).
+Esta classificação é realizada com base nas informações constantes do passaporte que acompanha os bovinos ou, na sua falta, nos dados constantes da base de dados informatizada prevista no artigo 5.º do Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/a3859396-3dd3-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0047)).
 
 A pedido de um agrupamento referido no artigo 3.º, n.º 2, do Regulamento (UE) n.º 1151/2012, o Estado-Membro em causa pode decidir que as condições referidas no presente ponto não se aplicam à carne de bovinos com denominação de origem protegida ou indicação geográfica protegida em conformidade com o Regulamento (UE) n.º 1151 /2012 registada antes de 29 de junho de 2007.,
 
@@ -110,7 +110,7 @@ c) Data de chegada e partida dos animais e da carne no estabelecimento.
 
 1. Os Estados-Membros designam a ou as autoridades competentes responsáveis pelos controlos oficiais realizados para verificar a aplicação do presente anexo e informam desse facto a Comissão.
 
-2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/baf11c56-907d-11ef-a130-01aa75ed71a1.0020.02/DOC_2#E0047)).
+2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/a3859396-3dd3-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0048)).
 
 3. Os peritos da Comissão efetuam, sempre que necessário, conjuntamente com as autoridades competentes em causa e, se for caso disso, peritos dos Estados-Membros, controlos *in loco* a fim de se assegurarem da execução das disposições do presente anexo.
 
