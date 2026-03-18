@@ -42,7 +42,7 @@ b) À definição do formato e da apresentação em linha do documento único pr
 
 c) À exclusão ou à anonimização de dados pessoais.
 
-2. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 88.º, n.º 2, do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/e7dbc464-5449-11ef-acbc-01aa75ed71a1.0010.02/DOC_1#E0014)).
+2. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 88.º, n.º 2, do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/3fa89264-74c4-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0014)).
 
 9) O anexo I é alterado do seguinte modo:
 

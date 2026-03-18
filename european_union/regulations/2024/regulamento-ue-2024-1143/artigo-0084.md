@@ -50,7 +50,7 @@ ii) no que diz respeito à indicação geográfica protegida, a relação entre 
 
 j) Outros requisitos aplicáveis, se previstos pelos Estados-Membros ou, se pertinente, por um agrupamento de produtores reconhecido desde que esses requisitos sejam objetivos, não discriminatórios e compatíveis com o direito nacional e da União.
 
-2. O caderno de especificações pode incluir práticas sustentáveis nos termos do artigo 7.º do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/e7dbc464-5449-11ef-acbc-01aa75ed71a1.0010.02/DOC_1#E0011)).
+2. O caderno de especificações pode incluir práticas sustentáveis nos termos do artigo 7.º do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/3fa89264-74c4-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0011)).
 
 3. Se o vinho ou vinhos puderem ser parcialmente desalcoolizados, o caderno de especificações deve incluir igualmente uma descrição do vinho ou vinhos parcialmente desalcoolizados em conformidade, com as devidas adaptações, com o n.º 1, alínea d), e, quando aplicável, as práticas enológicas específicas utilizadas para os produzir, bem como as restrições aplicáveis à sua produção.
 
@@ -114,7 +114,7 @@ c) À exclusão ou à anonimização de dados pessoais.
 
 1. O registo de uma menção tradicional cuja utilização viole o disposto no artigo 26.º do Regulamento (UE) 2024/1143 é indeferido se o pedido de registo da menção tradicional for apresentado após a data de apresentação à Comissão do pedido de registo de uma denominação de origem ou de uma indicação geográfica.
 
-2. A Comissão, por meio de atos de execução, declara a nulidade de quaisquer menções tradicionais registadas em violação do n.º 1 do presente artigo e retira-as do registo a que se refere o artigo 25.º do Regulamento de Execução (UE) 2019/34 da Comissão ([^*2^](http://publications.europa.eu/resource/cellar/e7dbc464-5449-11ef-acbc-01aa75ed71a1.0010.02/DOC_1#E0012)).
+2. A Comissão, por meio de atos de execução, declara a nulidade de quaisquer menções tradicionais registadas em violação do n.º 1 do presente artigo e retira-as do registo a que se refere o artigo 25.º do Regulamento de Execução (UE) 2019/34 da Comissão ([^*2^](http://publications.europa.eu/resource/cellar/3fa89264-74c4-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 3. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 229.º, n.º 2.
 

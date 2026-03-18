@@ -14,4 +14,4 @@ Para efeitos do presente título, a expressão «produtos agrícolas» abrange o
 
 2. O registo e a proteção das indicações geográficas não prejudicam a obrigação que incumbe aos produtores de cumprir outras regras da União, nomeadamente as regras relativas à colocação de produtos no mercado, as regras sanitárias e fitossanitárias, as regras que regem a organização comum dos mercados, as regras da concorrência e as regras relativas à prestação aos consumidores de informações sobre os géneros alimentícios.
 
-3. A Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e7dbc464-5449-11ef-acbc-01aa75ed71a1.0010.02/DOC_1#E0007)) não se aplica ao sistema de indicações geográficas estabelecido no presente regulamento.
+3. A Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/3fa89264-74c4-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0007)) não se aplica ao sistema de indicações geográficas estabelecido no presente regulamento.

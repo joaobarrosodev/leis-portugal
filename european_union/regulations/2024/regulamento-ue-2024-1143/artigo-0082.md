@@ -8,7 +8,7 @@ a) Tanto as matérias-primas como os alimentos para animais de criação provenh
 
 b) No caso dos produtos transformados, a transformação também tenha lugar em zonas de montanha.
 
-2. Para efeitos do presente artigo, entende-se por «zonas de montanha» dentro do território da União as zonas delimitadas nos termos do artigo 32.º, n.º 2, do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e7dbc464-5449-11ef-acbc-01aa75ed71a1.0010.02/DOC_1#E0010)).
+2. Para efeitos do presente artigo, entende-se por «zonas de montanha» dentro do território da União as zonas delimitadas nos termos do artigo 32.º, n.º 2, do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/3fa89264-74c4-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0010)).
 
 Para os produtos de países terceiros, as zonas de montanha incluem as zonas oficialmente designadas como zonas de montanha pelo país terceiro em causa ou que satisfazem critérios equivalentes aos definidos no artigo 32.º, n.º 2, do Regulamento (UE) n.º 1305/2013.
 

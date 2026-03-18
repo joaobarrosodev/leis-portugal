@@ -18,11 +18,9 @@ Os requisitos para a rotulagem estabelecidos no artigo 13.º, n.º 1, do Regulam
 
 5. Os produtos agrícolas que sejam designados por uma indicação geográfica devem incluir a indicação do nome do produtor ou do operador no rótulo, no mesmo campo visual que a indicação geográfica. Nesse caso, entende-se por nome do operador o nome do operador responsável pela fase da produção em que é obtido o produto a abranger pela indicação geográfica, ou responsável pela transformação substancial desse produto.
 
-As bebidas espirituosas designadas por uma indicação geográfica devem incluir a indicação do nome do produtor no rótulo, no mesmo campo visual que a indicação geográfica.
-
 No caso de embalagens ou recipientes cuja face maior seja a descrita no artigo 16.º, n.º 2, do Regulamento (UE) n.º 1169/2011, a indicação do nome do produtor ou do operador é facultativa.
 
-Os produtos agrícolas e as bebidas espirituosas comercializados ao abrigo de uma indicação geográfica e que tenham sido rotulados antes de 14 de maio de 2026 podem continuar a ser colocados no mercado sem cumprir a obrigação de indicar o nome do produtor ou do operador no mesmo campo visual que a indicação geográfica, até ao esgotamento das existências.
+Os produtos agrícolas comercializados ao abrigo de uma indicação geográfica e que tenham sido rotulados antes de 14 de maio de 2026, podem continuar a ser colocados no mercado sem cumprirem a obrigação de indicar o nome do produtor ou do operador no mesmo campo visual que a indicação geográfica, até ao esgotamento das existências.
 
 6. A rotulagem e os materiais publicitários dos produtos agrícolas ou bebidas espirituosas que sejam designados por uma indicação geográfica podem incluir as indicações «denominação de origem protegida» ou «indicação geográfica protegida» no caso dos produtos agrícolas e a indicação «indicação geográfica» no caso das bebidas espirituosas.
 

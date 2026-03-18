@@ -26,7 +26,7 @@ b) As mercadorias vendidas através dos modos de venda à distância, como o com
 
 c) As mercadorias destinadas à exportação para países terceiros.
 
-5. As entidades enumeradas no artigo 3.º, n.º 1, alínea d), do Regulamento (UE) n.º 608/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e7dbc464-5449-11ef-acbc-01aa75ed71a1.0010.02/DOC_1#E0009)) têm o direito de apresentar um pedido às autoridades aduaneiras para impedir que terceiros, no quadro de operações comerciais, coloquem na União mercadorias que aí não tenham sido introduzidas em livre prática, sempre que essas mercadorias, incluindo o seu acondicionamento, sejam originárias de países terceiros e violem o disposto no n.º 1 do presente artigo.
+5. As entidades enumeradas no artigo 3.º, n.º 1, alínea d), do Regulamento (UE) n.º 608/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/3fa89264-74c4-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0009)) têm o direito de apresentar um pedido às autoridades aduaneiras para impedir que terceiros, no quadro de operações comerciais, coloquem na União mercadorias que aí não tenham sido introduzidas em livre prática, sempre que essas mercadorias, incluindo o seu acondicionamento, sejam originárias de países terceiros e violem o disposto no n.º 1 do presente artigo.
 
 6. As indicações geográficas registadas ao abrigo do presente regulamento não podem tornar-se menções genéricas na União.
 

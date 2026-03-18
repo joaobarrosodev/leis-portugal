@@ -4,7 +4,7 @@ O Regulamento (UE) 2019/1753 é alterado do seguinte modo:
 
 1) No artigo 2.º é inserido o seguinte número:
 
-«2-A. Em derrogação do n.º 2, se o pedido dirigido ao Estado-Membro a que se refere o n.º 2, alínea a), for apresentado por um agrupamento de produtores reconhecido a que se refere o artigo 33.º do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/e7dbc464-5449-11ef-acbc-01aa75ed71a1.0010.02/DOC_1#E0015)), esse pedido deve incluir informações verificáveis sobre o interesse económico da proteção internacional da indicação geográfica em causa.
+«2-A. Em derrogação do n.º 2, se o pedido dirigido ao Estado-Membro a que se refere o n.º 2, alínea a), for apresentado por um agrupamento de produtores reconhecido a que se refere o artigo 33.º do Regulamento (UE) 2024/1143 do Parlamento Europeu e do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/3fa89264-74c4-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0015)), esse pedido deve incluir informações verificáveis sobre o interesse económico da proteção internacional da indicação geográfica em causa.
 
 Com base no pedido referido no primeiro parágrafo, o Estado-Membro em causa avalia o interesse económico da proteção internacional dessa indicação geográfica. Se a avaliação estabelecer a existência desse interesse económico, o Estado-Membro solicita à Comissão que registe essa indicação geográfica.
 
