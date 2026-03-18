@@ -2,6 +2,8 @@
 
 1. As denominações de venda previstas no Anexo II são utilizadas para quaisquer produtos vitivinícolas aromatizados colocados no mercado da União, desde que cumpram os requisitos para a denominação de venda correspondente estabelecidos no mesmo anexo. As denominações de venda podem ser complementadas com a denominação corrente do produto na aceção do Regulamento (UE) n.º 1169/2011.
 
+1-A. Caso os produtos vitivinícolas aromatizados tenham sido obtidos a partir de produtos vitivinícolas submetidos, na totalidade ou em parte, a um tratamento de desalcoolização em conformidade com a parte I, secção E, do anexo VIII do Regulamento (UE) n.º 1308/2013, as suas denominações de venda devem ser completadas com as menções estabelecidas no artigo 119.º, n.º 1, alínea a), subalíneas i) e ii), e alínea k), do Regulamento (UE) n.º 1308/2013, nas condições nele previstas.
+
 2. Caso um produto vitivinícola aromatizado satisfaça os requisitos de mais do que uma denominação de venda, apenas é autorizada a utilização de uma delas, salvo disposição em contrário constante do Anexo II.
 
 3. As bebidas alcoólicas aromatizadas que não cumpram os requisitos previstos no presente regulamento não podem ser designadas, apresentadas ou rotuladas mediante a associação de termos como «género», «tipo», «estilo», «elaboração» ou «gosto», ou de qualquer outro termo semelhante, a qualquer denominação de venda.

@@ -23,3 +23,11 @@ c) A indicação das menções a que se refere o artigo 9.º, n.º 1, alínea c)
 A indicação referida no primeiro parágrafo, alínea c), do presente número, inclui o termo "contém" seguido do nome da substância ou produto enumerado no anexo II do Regulamento (UE) n.º 1169/2011.
 
 4. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 33.º, complementando o presente regulamento por regras relativas à indicação e designação dos ingredientes para efeitos da aplicação do n.º 1, alínea b), do presente artigo.
+
+5.
+
+A fim de ter em conta as características específicas do setor dos vinhos aromatizados, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 33.º para completar o presente regulamento, estabelecendo regras relativas:
+
+a) À identificação na embalagem ou no rótulo nela aposto dos meios eletrónicos referidos nos n. ^os^ 2 e 3 do presente artigo, nomeadamente através de um pictograma ou de um símbolo comum em vez de palavras;
+
+b) À forma e à disposição das informações prestadas por via eletrónica, a fim de simplificar a sua apresentação, de adaptá-las à evolução tecnológica futura e aos novos requisitos relativos à informação obrigatória pertinente para os consumidores previstos no direito da União ou nacional, ou de melhorar a acessibilidade dos consumidores.

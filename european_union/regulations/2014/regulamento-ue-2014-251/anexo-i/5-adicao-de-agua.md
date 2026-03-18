@@ -8,7 +8,7 @@
 
 — o ajuste da composição final do produto.
 
-A qualidade da água adicionada deve respeitar os requisitos da Diretiva 2009/54/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/5bf3a202-8926-11ee-99ba-01aa75ed71a1.0004.02/DOC_1#E0006)) e da Diretiva 98/83/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/5bf3a202-8926-11ee-99ba-01aa75ed71a1.0004.02/DOC_1#E0007)) e não poderá modificar a natureza do produto.
+A qualidade da água adicionada deve respeitar os requisitos da Diretiva 2009/54/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9ee79c1b-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0006)) e da Diretiva 98/83/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/9ee79c1b-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0007)) e não poderá modificar a natureza do produto.
 
 Pode ser utilizada água destilada, desmineralizada, resultante de processos de permuta iónica ou amaciada.
 
