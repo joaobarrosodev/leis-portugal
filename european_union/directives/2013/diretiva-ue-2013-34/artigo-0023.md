@@ -76,7 +76,7 @@ ii) nos termos das normas internacionais de contabilidade adotadas por força do
 
 iii) em moldes equivalentes às demonstrações financeiras consolidadas e relatórios de gestão consolidados elaborados nos termos da presente diretiva, salvo no que respeita aos requisitos previstos no artigo 29.º-A, ou
 
-iv) em moldes equivalentes às normas internacionais de contabilidade tal como determinado nos termos do Regulamento (CE) n.º 1596/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das Diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0018));
+iv) em moldes equivalentes às normas internacionais de contabilidade tal como determinado nos termos do Regulamento (CE) n.º 1596/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das Diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/cd97a7c2-2267-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0020));
 
 c) As demonstrações financeiras consolidadas a que se refere a alínea a) foram auditadas por um ou mais revisores oficiais de contas ou sociedades de revisores oficiais de contas autorizados a auditar as demonstrações financeiras nos termos do direito nacional que rege a empresa que elaborou essas demonstrações.
 

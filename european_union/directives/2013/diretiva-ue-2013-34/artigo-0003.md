@@ -86,4 +86,12 @@ Para fins de conversão para as moedas nacionais dos Estados-Membros que não ad
 
 12. Ao calcularem os limiares referidos nos n.^os^ 1 a 7, os Estados-Membros podem exigir a inclusão de rendimentos provenientes de outras fontes no caso de empresas para as quais o volume de negócios líquido não seja relevante. Os Estados-Membros podem exigir que as empresas-mãe calculem os seus limiares em base consolidada e não em base individual. Os Estados-Membros podem também exigir que as empresas coligadas calculem os seus limiares em base consolidada ou agregada se essas empresas tiverem sido estabelecidas com o único propósito de evitar a divulgação de determinadas informações.
 
-13. A fim de os adaptar aos efeitos da inflação, a Comissão avalia pelo menos de cinco em cinco anos e, se adequado, altera, por meio de atos delegados nos termos do artigo 49.º, os limiares referidos nos n.^os^ 1 a 7 do presente artigo, tendo em conta as medidas da inflação conforme publicadas no *Jornal Oficial da União Europeia*.
+13.
+
+A fim de os adaptar aos efeitos da inflação, a Comissão avalia pelo menos de cinco em cinco anos e, se adequado, altera, por meio de atos delegados nos termos do artigo 49.º, os limiares referidos nas seguintes disposições, tendo em conta as medidas da inflação conforme publicadas no Jornal Oficial da União Europeia:
+
+a) Os n.^os^ 1 a 7 do presente artigo;
+
+b) O artigo 19.º, n.º 1, quarto parágrafo, o artigo 19.º-A, n.º 1, primeiro parágrafo, o artigo 29.º-A, n.º 1, primeiro parágrafo; e
+
+c) O artigo 40.º-A, n.º 1, segundo, quarto e quinto parágrafos.

@@ -34,7 +34,7 @@ Para efeitos da alínea g), os impostos pagos incluem as retenções na fonte pa
 
 Para efeitos da alínea h), por ganhos acumulados entende-se a soma dos lucros dos exercícios anteriores e do exercício em causa cuja distribuição não tenha sido decidida. No que respeita às sucursais, os ganhos acumulados são os da empresa que abriu a sucursal.
 
-3. Os Estados-Membros permitem que as informações enumeradas no n.º 2 do presente artigo sejam comunicadas com base nas instruções de declaração a que se refere o anexo III, secção III, partes B e C, da Diretiva 2011/16/UE do Conselho ([^32^](http://publications.europa.eu/resource/cellar/d4642632-2807-11ef-a195-01aa75ed71a1.0019.02/DOC_1#E0034)).
+3. Os Estados-Membros permitem que as informações enumeradas no n.º 2 do presente artigo sejam comunicadas com base nas instruções de declaração a que se refere o anexo III, secção III, partes B e C, da Diretiva 2011/16/UE do Conselho ([^33^](http://publications.europa.eu/resource/cellar/cd97a7c2-2267-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0037)).
 
 4. As informações a que se referem os n.^os^ 2 e 3 do presente artigo são apresentadas num modelo comum e em formatos eletrónicos de comunicação de informações legíveis por máquina. A Comissão estabelece, através de atos de execução, o modelo comum e os formatos eletrónicos de comunicação. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 50.º, n.º 2.
 
