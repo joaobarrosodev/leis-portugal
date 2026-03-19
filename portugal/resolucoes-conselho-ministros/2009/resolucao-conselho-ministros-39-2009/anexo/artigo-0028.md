@@ -17,3 +17,5 @@
 8 - O abastecimento de água para consumo humano deve, preferencialmente, ser garantido por uma rede de abastecimento público, sendo interditos sistemas alternativos, nomeadamente a partir de furos ou captação directa da albufeira.
 
 9 - A entidade responsável pela captação de água para abastecimento público deve propor e executar planos de gestão da quantidade e qualidade de água que prevejam mecanismos de fiscalização, incentivo a práticas positivas de consumo de água e monitorização dos principais parâmetros.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

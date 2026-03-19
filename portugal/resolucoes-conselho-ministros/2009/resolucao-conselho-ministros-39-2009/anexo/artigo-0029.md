@@ -7,3 +7,5 @@
 3 - Tendo em atenção o número estimado de utentes e os locais de concentração dos mesmos, a área de ocupação turística e a área de utilização recreativa devem dispor de contentores de recolha de resíduos sólidos em número e localização adequada.
 
 4 - Os projectos de remoção e de destino final dos resíduos sólidos a desenvolver para a área de ocupação turística e para a área de utilização recreativa, bem como para todas as outras edificações, devem, obrigatoriamente, ser submetidos e aprovados pelas entidades territorialmente competentes.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

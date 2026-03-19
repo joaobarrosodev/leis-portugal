@@ -51,3 +51,5 @@ z) A movimentação de terras e outras actividades que obriguem ao arranque ou d
 aa) A instalação de depósitos de ferro-velho, de entulhos, de resíduos ou cinzas de combustíveis sólidos e de veículos, bem como de resíduos industriais, tóxicos, perigosos, radioactivos, hospitalares e urbanos, ou de qualquer outra actividade susceptível de colocar em perigo a saúde e segurança públicas;
 
 ab) A prática de actividades passíveis de conduzir ao aumento da erosão, ao transporte de material sólido para o meio hídrico ou que induzam alterações ao relevo existente, nomeadamente as mobilizações de solo não realizadas segundo as curvas de nível, a constituição de depósitos de terras soltas em áreas declivosas e sem dispositivos que evitem o seu arraste.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

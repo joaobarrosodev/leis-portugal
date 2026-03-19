@@ -45,3 +45,5 @@ c) A ampliação se desenvolva em sentido oposto ao da albufeira e se destine a 
 8 - As práticas florestais enquadradas nas orientações silvícolas estabelecidas no PROF-Oeste, designadamente as que visam atingir as metas de política florestal contida nas sub-regiões homogéneas abrangidas por este Plano e pelas respectivas funcionalidades florestais e, ainda, as relativas à função de protecção do solo e da água e à função de conservação.
 
 9 - Nos solos classificados ao abrigo do regime da REN, bem como do regime da RAN, incluídos na zona terrestre de protecção devem ser adoptadas medidas de articulação com os objectivos de conservação da natureza, nomeadamente pela aplicação de medidas agro-ambientais e de apoio à actividade cinegética.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

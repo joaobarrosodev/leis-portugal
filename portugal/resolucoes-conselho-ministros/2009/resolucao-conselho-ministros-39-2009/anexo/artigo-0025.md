@@ -11,3 +11,5 @@ b) A instalação de pontões ou embarcadouros ou qualquer tipo de infra-estrutu
 3 - As novas captações de água que venham a ser licenciadas devem ser sujeitas à constituição das respectivas zonas de protecção, abrangendo um perímetro de protecção e a bacia hidrográfica adjacente.
 
 4 - Quando se verificar a cessação da licença da captação de água com a respectiva desactivação, cessa igualmente a correspondente zona de protecção e os condicionantes indicados nos números anteriores.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

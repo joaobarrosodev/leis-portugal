@@ -27,3 +27,5 @@ e) Sejam constituídos em pavimento permeável.
 4 - Os percursos a que se refere o número anterior devem ser reconhecidos pelo município, em articulação com a respectiva entidade territorialmente competente e com a colaboração das associações desportivas apoiantes dessas modalidades.
 
 5 - No presente plano, encontra-se definida a faixa a ser afecta ao alargamento do itinerário principal n.º 6.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

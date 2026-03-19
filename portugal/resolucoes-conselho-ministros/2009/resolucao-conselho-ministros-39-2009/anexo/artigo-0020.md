@@ -11,3 +11,5 @@ c) Lotes construídos ou em construção, de acordo com os seguintes aspectos:
 c1) Lotes cujas construções extravasam o perímetro urbano mas que se encontram abrangidos por planos de urbanização em desenvolvimento, como seja o caso de Atouguia da Baleia;
 
 c2) Lotes cujas construções extravasam o perímetro urbano mas cuja operação de loteamento se encontra devidamente autorizada e licenciada nos termos da legislação em vigor.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

@@ -19,3 +19,5 @@ c) O abastecimento de água para consumo humano, a drenagem e o tratamento de es
 3 - Nas áreas agrícolas e florestais e, em particular, nas que se encontrem abrangidas pelo regime da RAN, devem ser adoptadas medidas de articulação com os objectivos de conservação da natureza, nomeadamente através da aplicação de «medidas agro-ambientais» e de apoio à actividade cinegética, assim como deve ser implementado o Código de Boas Práticas Agrícolas, com vista à gestão e racionalização do uso de fertilizantes e fitofármacos, e incentivada a mudança para a prática de agricultura biológica.
 
 4 - Nas áreas agrícolas e florestais é permitida a realização de obras de alteração, ampliação e de conservação em edifícios existentes desde que estes sejam destinados a unidades de TER.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

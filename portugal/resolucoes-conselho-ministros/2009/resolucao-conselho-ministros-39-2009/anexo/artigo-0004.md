@@ -29,3 +29,5 @@ m) «Zona de respeito da barragem e dos órgãos de segurança e de utilização
 n) «Zona reservada» - faixa, medida na horizontal, com a largura de 50 m contados a partir da linha do nível de pleno armazenamento;
 
 o) «Zona terrestre de protecção» - faixa, medida na horizontal, com a largura de 500 m contados a partir da linha do nível de pleno armazenamento.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

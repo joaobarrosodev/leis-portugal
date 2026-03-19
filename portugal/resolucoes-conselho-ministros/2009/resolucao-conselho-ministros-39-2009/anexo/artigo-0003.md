@@ -23,3 +23,5 @@ f) Estudos de base contendo caracterização física, social, económica e urban
 g) Relatório ambiental no qual se identificam, descrevem e avaliam os eventuais efeitos significativos no ambiente associados à implementação do POASD;
 
 h) Participações recebidas em sede de discussão pública e respectivo relatório de ponderação.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

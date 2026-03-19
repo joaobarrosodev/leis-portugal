@@ -21,3 +21,5 @@ c) O adequado enquadramento paisagístico com recurso a espécies adaptadas à r
 7 - Os projectos de conservação, de ampliação, de reconstrução ou de construção de novas edificações devem conter todos os elementos técnicos e projectos de engenharias de especialidade de acordo com a legislação em vigor, assim como assegurar a sua conformidade com o POASD.
 
 8 - No decurso dos trabalhos de construção devem ser tomadas as medidas necessárias para minimizar os impactes ambientais, nomeadamente aqueles que possam interferir com o escoamento da água e que conduzam à erosão, bem como os que resultem da implantação dos estaleiros.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

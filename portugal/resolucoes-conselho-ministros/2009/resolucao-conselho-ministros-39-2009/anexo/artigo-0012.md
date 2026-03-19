@@ -13,3 +13,5 @@ b) A instalação de infra-estruturas de apoio ao recreio náutico, em particula
 4 - É permitido o estacionamento das embarcações de recreio desde que realizado no pontão ou embarcadouro integrado no apoio ao recreio náutico.
 
 5 - Sempre que a qualidade da água ou a variação do nível da água o justifique, as entidades territorialmente competentes podem determinar a redução ou suspensão das actividades secundárias até que estejam reunidas as devidas condições de utilização, de acordo com o presente Regulamento e legislação aplicáveis.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

@@ -45,3 +45,5 @@ p) Azenha do Pimpolho - n.º 27.
 5 - Quaisquer projectos que impliquem o revolvimento ao nível do subsolo, bem como a modificação do leito da albufeira e que possam interferir com os sítios arqueológicos listados no número anterior, ficam condicionados à realização prévia de trabalhos arqueológicos ao abrigo da legislação em vigor.
 
 6 - Salvaguardadas as situações de património classificado ou abrangido por servidão administrativa instituída nos termos da Lei n.º 107/2001, de 8 de Setembro, as alterações ao património edificado mencionado no n.º 4 ficam condicionadas à realização da respectiva memória descritiva, a qual deve incluir um levantamento fotográfico.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

@@ -9,3 +9,5 @@
 4 - Nesta área é permitido o atravessamento pontual por embarcações de fiscalização e de emergência em acções de segurança, vigilância ou socorro.
 
 5 - A área de protecção a elementos do património cultural deve ser devidamente sinalizada pela entidade competente.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

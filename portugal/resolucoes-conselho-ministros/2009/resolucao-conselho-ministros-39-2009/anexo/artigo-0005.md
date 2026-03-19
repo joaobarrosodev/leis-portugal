@@ -21,3 +21,5 @@ h) Infra-estruturas destinadas ao fornecimento de energia eléctrica de alta e m
 i) Infra-estrutura de telecomunicações.
 
 2 - As áreas sujeitas às servidões administrativas e restrições de utilidade pública mencionadas no número anterior encontram-se assinaladas na planta de condicionantes.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

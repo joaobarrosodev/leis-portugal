@@ -71,3 +71,5 @@ c) Não ultrapassar a altura máxima de um piso.
 4 - Qualquer intervenção a realizar na zona reservada carece de autorização das entidades competentes.
 
 5 - Na zona reservada devem ser preservadas todas as orlas de vegetação ribeirinha existentes, assim como protegidas as linhas de água.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

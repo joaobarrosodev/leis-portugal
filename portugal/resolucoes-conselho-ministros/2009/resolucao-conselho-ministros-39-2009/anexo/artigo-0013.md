@@ -31,3 +31,5 @@ n) A extracção de inertes no leito da albufeira, excepto quando tal se justifi
 o) A execução, nas áreas interníveis, de obras de estabilização e consolidação, bem como a realização de actividades agrícolas;
 
 p) A prática de outras actividades susceptíveis de degradar a qualidade da água, designadamente a rejeição de efluentes de qualquer natureza, mesmo tratados, e a deposição ou abandono de qualquer tipo de resíduos.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.

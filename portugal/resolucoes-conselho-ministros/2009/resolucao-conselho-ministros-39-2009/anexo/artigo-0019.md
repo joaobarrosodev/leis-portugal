@@ -55,3 +55,5 @@ d) Acesso de viaturas com características e dimensão adequadas às manobras de
 e) Um lugar de estacionamento para viaturas em serviço de emergência.
 
 8 - O responsável pela gestão e exploração do centro polivalente referido nos n.os 6 e 7 deve, obrigatoriamente, manter em boas condições todas as infra-estruturas e equipamentos instalados quer no plano de água quer na zona terrestre de protecção, bem como o canal de navegação de acesso à zona de navegação livre.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55/2026 - Diário da República n.º 54/2026, Série I de 2026-03-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-2026-1073606541), em vigor a partir de 2026-03-19.
