@@ -4,6 +4,9 @@
 | --- | --- |
 | 1. Pilhas ou acumuladores que contenham um teor ponderal de mercúrio superior a 0,0005 %. | 31.12.2020 |
 | 2. Comutadores e relés, com exceção das pontes de medição de alta precisão de capacidades e perdas e dos comutadores e relés RF de alta frequência em instrumentos de monitorização e controlo, com teor máximo de mercúrio de 20 mg por ponte, comutador ou relé. | 31.12.2020 |
+| [▼M4](http://publications.europa.eu/resource/celex/32026R0055) |  |
+| 2-A. Pontes de medição de alta precisão de capacidades e perdas e comutadores e relés RF de alta frequência em instrumentos de monitorização e controlo, com teor máximo de mercúrio de 20 mg por ponte, comutador ou relé, exceto se utilizados em investigação e desenvolvimento. | 31.12.2025 |
+| [▼B](http://publications.europa.eu/resource/celex/32017R0852) |  |
 | 3. Lâmpadas fluorescentes compactas (CFL) para iluminação geral: a) CFL-i, com potência ≤ 30 watts e teor de mercúrio superior a 2,5 mg por lâmpada; b) CFL-i, com potência ≤ 30 watts e teor de mercúrio superior a 3,5 mg por lâmpada. | 31.12.2018 |
 | [▼M2](http://publications.europa.eu/resource/celex/32023R2049) |  |
 | 3-A. Lâmpadas fluorescentes compactas com balastro integrado (CFL.i) para iluminação geral com potência ≤ 30 watts e teor de mercúrio não superior a 2,5 mg por lâmpada. | 31.12.2025 |
@@ -25,7 +28,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32023R2049) |  |
 | 6-A. Lâmpadas fluorescentes de cátodo frio (CCFL) e lâmpadas fluorescentes de elétrodo externo (EEFL) de todos os comprimentos para ecrãs eletrónicos não incluídas na entrada 6. | 31.12.2025 |
 | [▼B](http://publications.europa.eu/resource/celex/32017R0852) |  |
-| 7. Produtos cosméticos com mercúrio e com compostos de mercúrio, com exceção dos casos especiais incluídos no anexo V, pontos 16 e 17, do Regulamento (CE) n.º 1223/2009 do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0005). | 31.12.2020 |
+| 7. Produtos cosméticos com mercúrio e com compostos de mercúrio, com exceção dos casos especiais incluídos no anexo V, pontos 16 e 17, do Regulamento (CE) n.º 1223/2009 do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#E0005). | 31.12.2020 |
 | 8. Pesticidas, biocidas e antisséticos tópicos. | 31.12.2020 |
 | 9. Dispositivos de medição não eletrónicos abaixo mencionados: a) Barómetros; b) Higrómetros; c) Manómetros; d) Termómetros e outras aplicações termométricas não elétricas; e) Esfigmomanómetros; f) Extensómetros a utilizar com pletismógrafos; g) Picnómetros de mercúrio; h) Dispositivos de medição com mercúrio para determinação do ponto de amolecimento. A presente rubrica não abrange os seguintes aparelhos de medição: — Instrumentos de medição não eletrónicos instalados em equipamentos de grandes dimensões ou utilizados para medições de alta precisão, se não existirem alternativas sem mercúrio; — Instrumentos de medição com mais de 50 anos em 3 de outubro de 2007; — Instrumentos de medição destinados a serem mostrados em exposições públicas para fins culturais e históricos. | 31.12.2020 |
 | [▼M2](http://publications.europa.eu/resource/celex/32023R2049) |  |

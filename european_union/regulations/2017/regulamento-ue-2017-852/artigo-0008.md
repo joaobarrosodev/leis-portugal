@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Novos produtos com mercúrio adicionado e novos processos de fabrico
 
-1. Os operadores económicos não podem produzir ou colocar no mercado produtos com mercúrio adicionado que não eram fabricados antes de 1 de janeiro de 2018 (a seguir designados «novos produtos com mercúrio adicionado»), exceto se forem autorizados a fazê-lo através de uma decisão adotada ao abrigo do n.º 6 do presente artigo ou ao abrigo da Diretiva 2011/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0002)).
+1. Os operadores económicos não podem produzir ou colocar no mercado produtos com mercúrio adicionado que não eram fabricados antes de 1 de janeiro de 2018 (a seguir designados «novos produtos com mercúrio adicionado»), exceto se forem autorizados a fazê-lo através de uma decisão adotada ao abrigo do n.º 6 do presente artigo ou ao abrigo da Diretiva 2011/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#E0002)).
 
 O primeiro parágrafo não é aplicável a:
 

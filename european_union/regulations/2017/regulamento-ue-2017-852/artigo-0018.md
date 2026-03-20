@@ -22,7 +22,7 @@ f) Um resumo das informações recolhidas nos termos do n.º 1-A do presente art
 
 g) Informações sobre as medidas aplicadas com base nas orientações da Comissão sobre a tecnologia de redução das emissões de mercúrio e de compostos de mercúrio provenientes de crematórios a que se refere o artigo 19.º, n.º 2-A, alínea a).
 
-Os Estados-Membros podem decidir não disponibilizar ao público qualquer das informações a que se refere o primeiro parágrafo por qualquer dos motivos referidos no artigo 4.º, n.^os^ 1 e 2, da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0004)), sem prejuízo do artigo 4.º, n.º 2, segundo parágrafo, dessa diretiva.
+Os Estados-Membros podem decidir não disponibilizar ao público qualquer das informações a que se refere o primeiro parágrafo por qualquer dos motivos referidos no artigo 4.º, n.^os^ 1 e 2, da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#E0004)), sem prejuízo do artigo 4.º, n.º 2, segundo parágrafo, dessa diretiva.
 
 1-A. Até 31 de maio de um determinado ano civil, os importadores e fabricantes de amálgama dentária comunicam à respetiva autoridade competente, relativamente ao ano civil anterior, a quantidade de amálgama dentária que eles importaram ou fabricaram nos termos do artigo 10.º, n.º 7, terceiro parágrafo.
 

@@ -108,12 +108,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2012/18/UE do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa ao controlo dos perigos associados a acidentes graves que envolvem substâncias perigosas, que altera e subsequentemente revoga a Diretiva 96/82/CE do Conselho (JO L 197 de 24.7.2012, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#src.E0001)) Diretiva 2012/18/UE do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa ao controlo dos perigos associados a acidentes graves que envolvem substâncias perigosas, que altera e subsequentemente revoga a Diretiva 96/82/CE do Conselho (JO L 197 de 24.7.2012, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos (JO L 174 de 1.7.2011, p. 88).
+> ([^2^](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#src.E0002)) Diretiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos elétricos e eletrónicos (JO L 174 de 1.7.2011, p. 88).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 2150/2002 do Parlamento Europeu e do Conselho, de 25 de novembro de 2002, relativo às estatísticas de resíduos (JO L 332 de 9.12.2002, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#src.E0003)) Regulamento (CE) n.º 2150/2002 do Parlamento Europeu e do Conselho, de 25 de novembro de 2002, relativo às estatísticas de resíduos (JO L 332 de 9.12.2002, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
+> ([^4^](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#src.E0004)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6eb21f7b-501f-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2000/53/CE do Parlamento Europeu e do Conselho, de 18 de setembro de 2000, relativa aos veículos em fim de vida (JO L 269 de 21.10.2000, p. 34).
+> ([^5^](http://publications.europa.eu/resource/cellar/986d3c49-3dd5-11f1-814f-01aa75ed71a1.0001.02/DOC_1#src.E0006)) Diretiva 2000/53/CE do Parlamento Europeu e do Conselho, de 18 de setembro de 2000, relativa aos veículos em fim de vida (JO L 269 de 21.10.2000, p. 34).
