@@ -9,3 +9,5 @@ b) Uma ou várias organizações de produtores reconhecidas ao abrigo do Regulam
 c) Uma ou várias organizações de produtores reconhecidas em conformidade com o artigo 11.º do Regulamento (CE) n.º 2200/96.
 
 2 - Para o cálculo do montante da ajuda referida no número anterior, o agrupamento de produtores resultante da fusão substitui-se aos seus constituintes.
+
+> Revogado pelo/a [Portaria n.º 215/2001 - Diário da República n.º 64/2001, Série I-B de 2001-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/215-2001-387653), em vigor a partir de 2026-03-21.

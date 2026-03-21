@@ -6,6 +6,8 @@
 
 ## Anexo — Regulamento de Aplicação do Regime de Ajudas a Conceder aos Agrupamentos de Produtores Pré-Reconhecidos
 
+> Revogado pelo/a [Portaria n.º 215/2001 - Diário da República n.º 64/2001, Série I-B de 2001-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/215-2001-387653), em vigor a partir de 2026-03-21.
+
 [Artigo 1.º](anexo/artigo-0001.md)
 
 [Artigo 2.º](anexo/artigo-0002.md)

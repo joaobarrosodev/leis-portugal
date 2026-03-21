@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-03-09 | leis-portugal (ato por identificar) |
+| 2026-03-21 | Portaria n.º 215/2001 |

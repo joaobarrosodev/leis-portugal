@@ -20,4 +20,6 @@ c) Limitado a um máximo, por agrupamento de produtores, de:
 
 d) Pago em fracções anuais durante, no máximo, um período de sete anos consecutivos à data do pré-reconhecimento, sendo os anos contados a partir de 1 de Janeiro do ano seguinte ao da concessão do pré-reconhecimento.
 
+> Revogado pelo/a [Portaria n.º 215/2001 - Diário da República n.º 64/2001, Série I-B de 2001-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/215-2001-387653), em vigor a partir de 2026-03-21.
+
 > Alterado pelo/a [Portaria n.º 151/99 - Diário da República n.º 53/1999, Série I-B de 1999-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/151-1999-151293), em vigor a partir de 1999-03-09.

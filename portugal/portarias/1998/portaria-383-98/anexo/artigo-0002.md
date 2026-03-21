@@ -17,3 +17,5 @@ Vendida directamente pelos seus membros nas condições previstas no n.º 1, 1.�
 A produção comercializada não inclui a produção dos membros de outras organizações ou agrupamentos de produtores comercializada por intermédio do agrupamento de produtores em causa em conformidade com o n.º 1, 2.º e 3.º travessões do ponto 3) da alínea c), do artigo 11.º do Regulamento (CE) n.º 2200/96;
 
 d) Valor da produção comercializada - o valor da produção considerada no estádio «saída do agrupamento de produtores» e, se for caso disso, «produto embalado ou preparado não transformado».
+
+> Revogado pelo/a [Portaria n.º 215/2001 - Diário da República n.º 64/2001, Série I-B de 2001-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/215-2001-387653), em vigor a partir de 2026-03-21.

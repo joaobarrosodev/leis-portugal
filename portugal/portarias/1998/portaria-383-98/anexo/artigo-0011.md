@@ -10,4 +10,6 @@
 
 5 - O pagamento dos últimos 20% do montante da ajuda só será processado após comprovação da realização da totalidade das despesas e contabilizado o valor da produção do período da ajuda a que diz respeito.
 
+> Revogado pelo/a [Portaria n.º 215/2001 - Diário da República n.º 64/2001, Série I-B de 2001-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/215-2001-387653), em vigor a partir de 2026-03-21.
+
 > Alterado pelo/a [Portaria n.º 151/99 - Diário da República n.º 53/1999, Série I-B de 1999-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/151-1999-151293), em vigor a partir de 1999-03-09.
