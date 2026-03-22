@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-09-01 | REGULAMENTO DE EXECUÇÃO (UE) 2024/2108 |
 | 2025-05-21 | REGULAMENTO DE EXECUÇÃO (UE) 2025/920 |
 | 2026-01-01 | leis-portugal (ato por identificar) |
+| 2026-03-22 | REGULAMENTO DE EXECUÇÃO (UE) 2026/449 |

@@ -100,7 +100,7 @@ g) A data de emissão do estatuto do equipamento.
 
 12.0.5.3. O equipamento de segurança aprovado a nível nacional com base nos pontos 12.0.5.1 ou 12.0.5.2 não recebe automaticamente o «Selo UE».
 
-12.0.5.4. A Comissão pode conceder o estatuto de «Selo UE» aos equipamentos de segurança referidos no ponto 12.0.5.3 sob reserva de ter recebido os elementos comprovativos apresentados pelo Estado-Membro de que esses equipamentos de segurança cumprem as normas estabelecidas no presente capítulo.
+12.0.5.4. A Comissão pode conceder o estatuto de «Selo UE» ao equipamento de segurança referido no ponto 12.0.5.3 sob condição de ter recebido e validado os elementos comprovativos apresentados pelo Estado-Membro de que esse equipamento de segurança cumpre as normas estabelecidas no presente capítulo.
 
 12.1.1.1. Os pórticos de deteção de metais (PDM) devem ser capazes de detetar e assinalar, por meio de um alarme, a presença, no mínimo, de objetos metálicos específicos, tanto isolados como combinados.
 
@@ -162,15 +162,11 @@ b) equipamentos de raios-X de visão única instalados a partir de 1 de janeiro 
 
 12.4.2.1. Todos os equipamentos SDE devem satisfazer os seguintes requisitos:
 
-a) Os equipamentos instalados antes de 1 de setembro de 2014 devem cumprir, no mínimo, a norma 2;
+a) Os equipamentos instalados antes de 1 de setembro de 2022 devem cumprir, no mínimo, a norma 3;
 
-b) Os equipamentos instalados entre 1 de setembro de 2014 e 31 de agosto de 2022 devem cumprir, no mínimo, a norma 3;
+b) Os equipamentos instalados entre 1 de setembro de 2022 e 31 de agosto de 2027 devem cumprir, no mínimo, a norma 3.1;
 
-c) Os equipamentos instalados entre 1 de setembro de 2022 e 31 de agosto de 2026 devem cumprir, no mínimo, a norma 3.1;
-
-d) Os equipamentos instalados a partir de 1 de setembro de 2026 devem cumprir, no mínimo, a norma 3.2.
-
-12.4.2.2. A norma 2 deixa de ser aplicável em 1 de setembro de 2021.
+c) Os equipamentos instalados a partir de 1 de setembro de 2027 devem cumprir, no mínimo, a norma 3.2.
 
 12.4.2.6. Todos os equipamentos SDE concebidos para rastreio da bagagem de cabina devem cumprir, no mínimo, a norma C1.
 
@@ -206,7 +202,7 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.6.1. [**►M16**](http://publications.europa.eu/resource/celex/32023R0566) O equipamento DVE deve ser capaz de recolher e analisar vestígios de partículas em superfícies contaminadas, ou o conteúdo de bagagens ou remessas, e indicar, por meio de alarme, a presença de explosivos ou químicos.**◄** Para efeitos de rastreio, deve cumprir os seguintes requisitos: a) Os consumíveis não devem ser utilizados para além do previsto nas recomendações do fabricante ou caso o seu desempenho pareça ter-se deteriorado com o uso; b) O equipamento DVE só deve ser utilizado num ambiente para o qual tenha sido aprovado. [▼M16](http://publications.europa.eu/resource/celex/32023R0566) Devem ser estabelecidas normas para o equipamento DVE que utiliza amostras de partículas. Os requisitos específicos destas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.6.2. A norma respeitante ao equipamento DVE para deteção de explosivos que utiliza amostras de partículas é aplicável ao equipamento DVE instalado a partir de 1 de setembro de 2014. [▼M17](http://publications.europa.eu/resource/celex/32024R1255) A norma respeitante ao equipamento DVE para deteção de químicos que utiliza amostras de partículas é aplicável a partir de 1 de outubro de 2025 ao equipamento DVE instalado a partir de 1 de setembro de 2014.
+12.6.2. A norma respeitante ao equipamento DVE para deteção de explosivos que utiliza amostras de partículas é aplicável ao equipamento DVE instalado a partir de 1 de setembro de 2014. [▼M17](http://publications.europa.eu/resource/celex/32024R1255) A norma respeitante ao equipamento DVE para deteção de químicos que utiliza amostras de partículas é aplicável a partir de [**►M20**](http://publications.europa.eu/resource/celex/32026R0449) 31 de dezembro de 2026 **◄** ao equipamento DVE instalado a partir de 1 de setembro de 2014.
 
 12.7.1.1. O equipamento SDEL deve ser capaz de detetar e assinalar, por meio de um alarme, a presença nos LAG de quantidades individuais especificadas e maiores de materiais que representam uma ameaça.
 
@@ -232,13 +228,13 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.8.7. O período de avaliação não pode ser superior a trinta meses.
 
-12.9.1.1. Um cão detetor de explosivos (CDE) deve ser capaz de detetar e assinalar quantidades individuais especificadas e maiores de materiais explosivos.
+12.9.1.1. Um cão detetor de explosivos (CDE) deve poder detetar e indicar os materiais específicos referidos no apêndice 12-D do anexo da Decisão de Execução C(2015) 8005.
 
 12.9.1.2. A deteção não deve ser dependente do formato, da posição ou da orientação dos materiais explosivos.
 
 12.9.1.3. Um CDE deve dar um alarme, na forma de resposta passiva, quando deteta materiais explosivos constantes do apêndice 12-D da Decisão de Execução C(2015) 8005 da Comissão.
 
-12.9.1.4. Um CDE e o seu tratador podem ser utilizados no rastreio, se ambos tiverem sido certificados individualmente e enquanto equipa.
+12.9.1.4. Um CDE e o seu tratador podem ser utilizados para o rastreio se o tratador tiver concluído com êxito o exame teórico, se o CDE tiver concluído com êxito o teste de reconhecimento de cheiros e se tiverem sido certificados em conjunto enquanto equipa.
 
 12.9.1.5. Um CDE e o seu tratador devem seguir uma formação inicial e uma formação contínua para garantir a aquisição e a manutenção das competências exigidas e, se adequado, a aquisição de novas competências.
 
@@ -246,7 +242,7 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.9.1.7. Uma equipa cinotécnica para deteção de explosivos deve ser certificada pela autoridade competente, ou em nome desta, de acordo com os apêndices 12-E e 12-F da Decisão de Execução C(2015) 8005. A autoridade competente pode autorizar o destacamento e a utilização de equipas cinotécnicas para deteção de explosivos formadas e/ou certificadas pela autoridade competente de outro Estado-Membro, desde que tenham sido acordadas formalmente com a autoridade de certificação as respetivas funções e responsabilidades para garantir o cumprimento de todos os requisitos estabelecidos no capítulo 12.9 do presente anexo, em conformidade com o apêndice 12-P do presente anexo. Na ausência de tal acordo, a plena responsabilidade pelo cumprimento de todos os requisitos estabelecidos no capítulo 12.9 do presente anexo continua a incumbir à autoridade competente do Estado-Membro em que a equipa cinotécnica para deteção de explosivos é destacada e utilizada.
 
-12.9.1.8. Após a certificação pela autoridade competente, uma equipa cinotécnica para deteção de explosivos pode ser utilizada em rastreios de segurança, recorrendo aos métodos de deteção com cães sem trela ou de deteção remota de cheiro a explosivos.
+12.9.1.8. Após a certificação pela autoridade competente, uma equipa cinotécnica para deteção de explosivos só pode ser utilizada em rastreios de segurança recorrendo à metodologia e na(s) zona(s) para a(s) qual(is) foi certificada.
 
 12.9.2.1. Os requisitos de desempenho para CDE estão estabelecidos no apêndice 12-D da Decisão de Execução C(2015) 8005 da Comissão.
 
@@ -256,7 +252,7 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.9.2.4. Uma equipa cinotécnica para deteção de explosivos certificada para detetar materiais explosivos utilizando o método de deteção remota de cheiro a explosivos apenas pode ser utilizada no rastreio de carga e em mais nenhum outro domínio incluído na norma 2.
 
-12.9.2.5. Um CDE utilizado na deteção de materiais explosivos deve estar munido dos meios adequados que permitam a sua identificação única.
+12.9.2.5. Um CDE utilizado na deteção de materiais explosivos será marcado mediante a implantação de um *transponder* ([^29^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0032)) que permita a sua identificação única.
 
 12.9.2.6. No exercício da sua função de deteção de explosivos, um CDE deve sempre ser acompanhado pelo tratador que tenha sido certificado para com ele trabalhar.
 
@@ -268,13 +264,13 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.9.3.2 O conteúdo dos cursos de formação deve ser especificado ou aprovado pela autoridade competente. A formação teórica do tratador deve incluir as disposições estabelecidas no capítulo 11.2 para o rastreio da área ou áreas específicas em que a equipa cinotécnica para deteção de explosivos está certificada.
 
-12.9.3.3. A formação deve ser ministrada pela autoridade competente, ou em nome desta, utilizando instrutores qualificados em conformidade com o ponto 11.5.
+12.9.3.3. A formação será ministrada por instrutores qualificados em conformidade com o disposto no ponto 11.5.
 
-12.9.3.4. Os cães treinados para a deteção de explosivos devem ter apenas essa especialidade.
+12.9.3.4. Os cães treinados para deteção de explosivos só podem ser utilizados para esse fim.
 
-12.9.3.5. A formação deve ser ministrada com recurso a instrumentos pedagógicos que representem materiais explosivos.
+12.9.3.5. A formação deve ser ministrada com recurso a explosivos reais ou instrumentos pedagógicos que representem materiais explosivos.
 
-12.9.3.6. Deve ser ministrada formação às pessoas que manipulam os instrumentos pedagógicos, de modo a evitar a contaminação.
+12.9.3.6. As pessoas que manuseiam explosivos reais ou instrumentos pedagógicos devem receber formação adequada para evitar as contaminações.
 
 12.9.3.7. Uma equipa cinotécnica para deteção de explosivos deve seguir uma formação inicial, de acordo com os requisitos estabelecidos no ponto 12.9.3 da Decisão de Execução C(2015) 8005 da Comissão.
 
@@ -284,15 +280,17 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.9.3.10. A formação contínua deve garantir a manutenção das competências adquiridas obrigatoriamente na formação inicial e das adquiridas em função da evolução no domínio da segurança.
 
-12.9.3.11. A formação contínua de uma equipa cinotécnica deve ter lugar, pelo menos, de 6 em 6 semanas. A duração mínima da formação contínua não deve ser inferior a 4 horas para cada período de 6 semanas.
+12.9.3.11. A formação contínua de uma equipa cinotécnica deve ter lugar, pelo menos, de seis em seis semanas. A duração mínima da formação contínua não deve ser inferior a quatro horas para cada período de seis semanas. Esse requisito não se aplica a um CDE ao qual seja ministrada, pelo menos uma vez por semana, uma formação de reconhecimento de todos os materiais enumerados no apêndice 12-D do anexo da Decisão de Execução C(2015) 8005.
 
-12.9.3.12. O ponto 11 não se aplica a um CDE ao qual seja ministrada, pelo menos uma vez por semana, uma formação de reconhecimento de todos os materiais enumerados no apêndice 12-D da Decisão de Execução C(2015) 8005 da Comissão.
+12.9.3.12. A formação contínua deve ser ministrada com recurso a explosivos reais ou instrumentos pedagógicos que representem materiais explosivos.
 
 12.9.3.13. Os registos da formação inicial e contínua quer do CDE quer do seu tratador devem ser conservados durante, pelo menos, o período de validade do contrato de trabalho e disponibilizados à autoridade competente, caso esta os solicite.
 
-12.9.3.14. Quando for destacado para operações de rastreio, o CDE deve participar numa formação operacional a fim de garantir o nível de desempenho previsto no apêndice 12-D da Decisão de Execução C(2015) 8005 da Comissão.
+12.9.3.14. Caso seja utilizado para tarefas de rastreio, o CDE deve frequentar formação em cada uma das zonas operacionais, indicadas no apêndice 12-F do anexo da Decisão de Execução C(2015) 8005, nas quais a equipa é utilizada, a fim de garantir o nível de desempenho previsto no apêndice 12-D do anexo da Decisão de Execução C(2015) 8005.
 
-12.9.3.15. A formação operacional deve ser feita de maneira aleatória e contínua durante o período de destacamento e medir as capacidades de deteção do CDE através de instrumentos pedagógicos certificados.
+12.9.3.15. A formação na zona operacional indicada no apêndice 12-F do anexo da Decisão de Execução C(2015) 8005 deve ser realizada de forma aleatória e contínua durante o período de utilização e medir as capacidades de deteção do CDE recorrendo a instrumentos pedagógicos certificados em cada uma das zonas nas quais o CDE é utilizado.
+
+12.9.3.16. A formação será ministrada em objetos já rastreados e securizados.
 
 12.9.4.1. O processo de certificação deve garantir a avaliação das seguintes competências: a) Capacidade do CDE para atingir o nível de desempenho previsto no apêndice 12-D da Decisão de Execução C(2015) 8005 da Comissão; b) Capacidade do CDE para dar uma indicação passiva na presença de materiais explosivos; c) Capacidade do CDE e do(s) seu(s) tratador(es) para trabalhar(em) eficazmente como equipa; d) Capacidade do tratador para conduzir corretamente o CDE e para interpretar e responder adequadamente à reação do CDE na presença de material explosivo.
 
@@ -330,7 +328,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^28^](http://publications.europa.eu/resource/cellar/5b87cac4-0750-11f1-825d-01aa75ed71a1.0019.02/DOC_1#E0031)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^29^](http://publications.europa.eu/resource/cellar/5b87cac4-0750-11f1-825d-01aa75ed71a1.0019.02/DOC_1#E0032)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^30^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0033)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0034)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
@@ -434,7 +432,7 @@ A autoridade ou autoridades competentes que prestam apoio ao destacamento de equ
 
 …
 
-Para a identificação das seguintes funções ([^30^](http://publications.europa.eu/resource/cellar/5b87cac4-0750-11f1-825d-01aa75ed71a1.0019.02/DOC_1#E0033)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
+Para a identificação das seguintes funções ([^32^](http://publications.europa.eu/resource/cellar/4e232fe7-5ebb-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#E0035)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
 
 Autoridade competente responsável pela especificação ou aprovação do conteúdo dos cursos de formação:
 
