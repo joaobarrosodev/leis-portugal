@@ -1,0 +1,7 @@
+### 12. Disposições relativas às inspeções técnicas periódicas
+
+12.1. Para efeitos da inspeção técnica periódica, deve ser possível verificar as seguintes características do ADS:
+
+a) O seu bom estado de funcionamento, através de uma observação visual do estado do sinal de aviso de avaria na sequência da ativação do comutador principal de controlo do veículo e de uma verificação do funcionamento das lâmpadas. Se o sinal de aviso de avaria for apresentado num espaço comum (área onde se podem apresentar duas ou mais funções ou símbolos de informação, mas não em simultâneo), é necessário verificar primeiro se o espaço comum é funcional antes da verificação do estado do sinal de alerta de avaria;
+
+b) O seu bom funcionamento e a integridade do *software*, através da utilização de uma interface eletrónica do veículo, como a estabelecida no anexo III, secção I, ponto 14, da Diretiva 2014/45/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a583895e-53d0-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0010)), sempre que as características técnicas do veículo o permitam e os dados necessários estejam disponíveis. Os fabricantes devem assegurar a disponibilização das informações técnicas para a utilização da interface eletrónica do veículo, em conformidade com o artigo 6.º do Regulamento de Execução (UE) 2019/621 ([^11^](http://publications.europa.eu/resource/cellar/a583895e-53d0-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0011)).

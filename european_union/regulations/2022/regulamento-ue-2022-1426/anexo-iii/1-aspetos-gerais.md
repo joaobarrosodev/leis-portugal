@@ -1,0 +1,5 @@
+#### 1. Aspetos gerais
+
+1.1. A entidade homologadora que concede a homologação, ou o serviço técnico que atua em seu nome, deve verificar, através de controlos por amostragem e ensaios específicos, em especial, e tal como especificado no ponto 4 do presente anexo, que os argumentos de segurança fornecidos na documentação estão em conformidade com os requisitos do anexo II e que a conceção e os processos descritos na documentação foram efetivamente aplicados pelo fabricante.
+
+1.2. Embora, com base na documentação fornecida, nas provas apresentadas para a auditoria do sistema de gestão de segurança e nas avaliações do conceito de segurança do ADS realizadas a contento da entidade homologadora, em conformidade com o presente regulamento, o nível de risco de segurança residual do ADS homologado seja considerado aceitável para a entrada em circulação do modelo de veículo, a segurança geral do ADS durante o seu ciclo de vida em conformidade com os requisitos do presente regulamento continua a ser da responsabilidade do fabricante que solicita a homologação.

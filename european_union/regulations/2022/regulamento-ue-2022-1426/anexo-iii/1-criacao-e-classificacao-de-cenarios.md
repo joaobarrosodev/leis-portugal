@@ -1,0 +1,3 @@
+#### 1. Criação e classificação de cenários
+
+Do ponto de vista qualitativo, os cenários podem ser classificados como Nominal/Crítico/Avaria e corresponder a funcionamento normal ou de emergência. Para cada uma destas categorias, podem ser utilizadas uma abordagem baseada em dados e uma abordagem baseada no conhecimento para criar cenários de tráfego correspondentes. Uma abordagem baseada no conhecimento utiliza conhecimentos especializados para identificar sistematicamente eventos perigosos e criar cenários. Uma abordagem baseada em dados utiliza os dados disponíveis para identificar e classificar os cenários que ocorrem. Os cenários devem ser determinados a partir do ODD do veículo totalmente automatizado.

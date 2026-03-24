@@ -1,0 +1,3 @@
+#### 6. Ferramentas de ensaio
+
+Para além de veículos reais, podem ser utilizadas as ferramentas de ensaio mais avançadas para realizar os ensaios, substituindo veículos reais e outros utentes da estrada (por exemplo, alvos não rígidos, plataformas móveis, etc.). As ferramentas de ensaio de substituição devem ser compatíveis com as características relevantes da avaliação do desempenho sensorial, dos veículos reais e dos outros utentes da estrada. Os ensaios não devem ser efetuados de forma a pôr em perigo o pessoal envolvido, devendo evitar-se provocar danos significativos ao veículo a ensaiar, sempre que existam outros meios de validação.

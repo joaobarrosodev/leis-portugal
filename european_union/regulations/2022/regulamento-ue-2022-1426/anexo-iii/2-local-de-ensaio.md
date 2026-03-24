@@ -1,0 +1,3 @@
+#### 2 Local de ensaio
+
+As características presentes no local de ensaio (por exemplo: coeficiente de atrito) devem corresponder ao ODD especificado do ADS. Conforme necessário para aplicar as condições específicas do ODD do ADS, os ensaios físicos serão realizados no ODD real (em estrada) ou em qualquer instalação de ensaio que reproduza as condições do ODD e serão determinados pelo fabricante e pela entidade homologadora. O ADS deve ser ensaiado em estrada em conformidade com a legislação aplicável dos Estados-Membros e sob a condição de que os ensaios possam ser realizados com segurança e sem qualquer risco para os outros utentes da estrada.
