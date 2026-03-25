@@ -113,3 +113,5 @@ Já vários Estados-Membros desencadearam a formulação de estratégias, roteir
 Um acordo circular é um acordo voluntário entre Governo e grupos de interesse [p. ex. empresas, organizações não governamentais (ONG), municípios] para identificar e atuar sobre barreiras não financeiras, como por exemplo regulamentos, que limitam ou dificultam a expansão no mercado de produtos e/ou serviços que geram impactes ambientais e económicos positivos.
 
 O acordo é: i) promovido pelo Governo, através de avisos para manifestações de interesse de empresas, associações empresariais/industriais, ou ONG; ii) limitado no tempo; e iii) não envolve financiamento. No âmbito do acordo, os intervenientes colaboram entre si na atuação sobre as barreiras identificadas, no apoio à inovação, na facilitação de acesso a redes de contacto e de conhecimento, e na criação de incentivos ao mercado.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 58/2026 - Diário da República n.º 58/2026, Série I de 2026-03-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/58-2026-1075988790), em vigor a partir de 2026-03-25.

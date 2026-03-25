@@ -69,3 +69,5 @@ Tabela 8 - Proposta de âncoras para agendas regionais de transição
 Tabela 9 - Proposta de agenda de transição para as ZER
 
 (ver documento original)
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 58/2026 - Diário da República n.º 58/2026, Série I de 2026-03-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/58-2026-1075988790), em vigor a partir de 2026-03-25.
