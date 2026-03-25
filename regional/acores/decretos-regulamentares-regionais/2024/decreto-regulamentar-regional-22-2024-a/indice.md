@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Beneficiários](artigo-0004.md)
 
-[Artigo 5.º — Condições de elegibilidade dos beneficiários](artigo-0005.md)
+[Artigo 5 — Condições de elegibilidade dos beneficiários](artigo-0005.md)
 
 ### Capítulo III — PEDIDOS DE APOIO
 
