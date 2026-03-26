@@ -10,7 +10,7 @@
 
 5 - A mobilização das aprendizagens essenciais de uma disciplina da matriz curricular-base em mais do que uma disciplina da matriz curricular do plano de inovação apenas é admitida quando uma destas constitua uma disciplina autónoma, sendo apenas esta que é objeto de classificação e que releva para efeitos de transição e aprovação.
 
-6 - Para efeitos do disposto nos artigos 30.º e 32.º da Portaria n.º 226-A/2018, de 7 de agosto, relevam as disciplinas autonomizadas referidas nos n.os 2, 3 e 5.
+6 - Para efeitos do disposto nos artigos 30.º, 32.º e 33.º da Portaria n.º 226-A/2018, de 7 de agosto, na sua redação atual, relevam as disciplinas autonomizadas referidas nos n.ºs 2, 3 e 5.
 
 7 - A anulação ou exclusão por excesso de faltas injustificadas de disciplinas agregadoras, referidas nos n.os 2 e 3, determina a anulação ou exclusão das disciplinas que as integram.
 
@@ -19,5 +19,7 @@
 9 - O plano de inovação identifica ainda, para as disciplinas criadas ao abrigo da alínea c) do n.º 4 do artigo 4.º, as respetivas provas de equivalência à frequência, bem como as componentes que as constituem.
 
 10 - O disposto no número anterior não é aplicável às disciplinas agregadoras que integrem disciplinas sujeitas a exame final nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 127/2026/1 - Diário da República n.º 59/2026, Série I de 2026-03-25](https://diariodarepublica.pt/dr/detalhe/portaria/127-2026-1076925541), em vigor a partir de 2026-03-26.
 
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 306/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/306-2021-176075692), em vigor a partir de 2021-12-18
