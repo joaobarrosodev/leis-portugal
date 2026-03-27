@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem estabelecer um sistema de verificação na determinação do teor de THC das variedades de cânhamo, que lhes permita aplicar o método de verificação das variedades de cânhamo e determinação quantitativa do teor de THC nas variedades de cânhamo definidas no anexo I.
 
-2. A autoridade competente do Estado-Membro conserva o registo dos elementos relativos à determinação do teor de THC. Os registos devem incluir para cada variedade, no mínimo, os resultados da determinação do teor de THC de cada amostra, expresso em percentagem, com arredondamento a duas casas decimais, o procedimento utilizado, o número de ensaios efetuado, o local de colheita da amostra e as medidas adotadas ao nível nacional.
+2. A autoridade competente do Estado-Membro conserva o registo dos elementos relativos à determinação do teor de THC. Os registos devem incluir para cada variedade, no mínimo, os resultados da determinação do teor de THC de cada amostra, expresso em percentagem, com arredondamento a duas casas decimais, o procedimento utilizado, o número de ensaios efetuado, a percentagem da superfície verificada em relação à superfície declarada, o local de colheita da amostra e as medidas adotadas ao nível nacional.
 
 3. Se a média de todas as amostras de uma determinada variedade exceder o teor de THC estabelecido no artigo 4.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/2115, os Estados-Membros aplicam o procedimento B descrito no anexo I do presente regulamento à variedade em causa no exercício seguinte. Esse procedimento é utilizado nos exercícios seguintes, salvo se todos os resultados analíticos da variedade em causa forem inferiores ao teor de THC estabelecido no artigo 4.º, n.º 4, segundo parágrafo, do Regulamento (UE) 2021/2115.
 

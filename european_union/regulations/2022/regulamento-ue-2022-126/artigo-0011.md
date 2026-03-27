@@ -28,7 +28,7 @@ Pode ser concedido apoio a investimentos na melhoria de instalações de irriga�
 
 a) Uma avaliação *ex ante* realizada pelo beneficiário demonstra que os investimentos oferecem uma poupança de água potencial de acordo com os parâmetros técnicos das instalações ou infraestruturas existentes;
 
-b) Os investimentos afetam massas de águas subterrâneas ou de superfície cujo estado foi classificado como inferior a bom no plano de gestão de bacia hidrográfica correspondente, previsto na Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/f2b75967-671d-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0005)), por motivos ligados à quantidade de água, permitem uma redução efetiva da utilização da água e contribuem para o bom estado dessas massas de água, conforme estabelecido no artigo 4.º, n.º 1, da mesma diretiva.
+b) Os investimentos afetam massas de águas subterrâneas ou de superfície cujo estado foi classificado como inferior a bom no plano de gestão de bacia hidrográfica correspondente, previsto na Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e540f2e1-5ee0-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0006)), por motivos ligados à quantidade de água, permitem uma redução efetiva da utilização da água e contribuem para o bom estado dessas massas de água, conforme estabelecido no artigo 4.º, n.º 1, da mesma diretiva.
 
 Os Estados-Membros devem, nos seus planos estratégicos da PAC, fixar percentagens para a poupança de água potencial e para a redução efetiva da utilização de água como condição de elegibilidade, em conformidade com o artigo 111.º, primeiro parágrafo, alínea d), do Regulamento (UE) 2021/2115. Esses objetivos de poupança de água são definidos tendo em conta as necessidades estabelecidas nos planos de gestão de bacia hidrográfica previstos na Diretiva 2000/60/CE.
 
@@ -42,7 +42,7 @@ a) O estado da massa de água não foi classificado como inferior a bom no plano
 
 b) Uma análise de impacto ambiental realizada ou aprovada pela autoridade competente revela que o investimento não terá um impacto ambiental negativo significativo.
 
-7. Pode ser concedido apoio a investimentos no consumo de águas residuais tratadas como abastecimento de água alternativo, na condição de o fornecimento e o consumo dessa água cumprir o disposto no Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/f2b75967-671d-11f0-bf4e-01aa75ed71a1.0020.02/DOC_1#E0006)).
+7. Pode ser concedido apoio a investimentos no consumo de águas residuais tratadas como abastecimento de água alternativo, na condição de o fornecimento e o consumo dessa água cumprir o disposto no Regulamento (UE) 2020/741 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e540f2e1-5ee0-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0007)).
 
 8. Pode ser concedido apoio a investimentos na criação ou ampliação de uma barragem para fins de irrigação, desde que a mesma não produza um impacto ambiental negativo significativo.
 
