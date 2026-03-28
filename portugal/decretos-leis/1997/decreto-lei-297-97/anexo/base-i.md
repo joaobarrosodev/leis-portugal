@@ -34,4 +34,10 @@ p) Programa de investimentos - o planeamento, identificação, calendarização 
 
 q) Renda - a prestação anual paga pela operadora à concessionária como contrapartida da subconcessão de exploração do estaleiro da Mitrena;
 
-r) Termo da concessão - a extinção do contrato de concessão, independentemente do motivo pelo qual a mesma ocorra.
+r) Termo da concessão - a extinção do contrato de concessão, independentemente do motivo pelo qual a mesma ocorra;
+
+s) Concedente - o Estado português e, a partir da entrada em vigor do aditamento ao contrato de concessão que a preveja como novo concedente, a Administração dos Portos de Setúbal e Sesimbra, S. A. (APSS, S. A.);
+
+t) Partes originárias - as partes que outorgaram originariamente o contrato de concessão, isto é, o Estado português e a SETENAVE - Estaleiros Navais de Setúbal, S. A., atualmente designada LISNAVE - Infraestruturas Navais, S. A.
+
+> Alterado pelo/a Artigo 2.º do/a , em vigor a partir de 2026-03-28.

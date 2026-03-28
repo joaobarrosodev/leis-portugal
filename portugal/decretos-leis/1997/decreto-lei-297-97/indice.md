@@ -10,6 +10,8 @@
 
 [Assinatura](assinatura.md)
 
+## Anexo — BASES DA CONCESSÃO
+
 ### Capítulo I — Objecto, âmbito e prazo da concessão
 
 [Base I — Definições](anexo/base-i.md)
@@ -107,3 +109,5 @@
 [Base XXXVII — Fase pré-contenciosa](anexo/base-xxxvii.md)
 
 [Base XXXVIII — Processo de arbitragem](anexo/base-xxxviii.md)
+
+[Base XXXIX — Disposições adicionais](anexo/base-xxxix.md)
