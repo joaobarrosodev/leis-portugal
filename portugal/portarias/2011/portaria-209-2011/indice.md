@@ -36,7 +36,7 @@
 
 [Artigo 14.º — Sujeitos](artigo-0014.md)
 
-[Artigo 15.º — Equipa de avaliação](artigo-0015.md)
+[Artigo 15.º — Avaliador ou equipa de avaliação](artigo-0015.md)
 
 [Artigo 15.º-A — Situações excecionais](artigo-0015-a.md)
 
@@ -67,3 +67,7 @@
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — Critérios e procedimentos a aplicar na realização da avaliação por ponderação curricular](anexo-i/anexo.md)
+
+[Anexo II — Lista de competências](anexo-ii/anexo.md)
