@@ -38,6 +38,10 @@ g) Diretor-Geral da Autoridade Tributária e Aduaneira;
 
 h) Coordenador do Centro Nacional de Cibersegurança.
 
+i) Autoridade Nacional de Comunicações.
+
 3 - Por iniciativa própria, sempre que o entenda, ou a convite do Secretário-Geral do Sistema de Segurança Interna, pode participar nas reuniões da UCAT um representante do Procurador-Geral da República, indicado para o efeito.
 
 4 - A qualidade de representante na UCAT, ao abrigo do disposto nos números anteriores, não confere direito a qualquer remuneração ou abono adicionais.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 25/2026 - Diário da República n.º 19/2026, Série I de 2026-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2026-1027770661), em vigor a partir de 2026-03-29
