@@ -46,4 +46,4 @@ Todavia, o disposto no primeiro parágrafo não se aplica às despesas que exced
 
 O eventual incumprimento do prazo de pagamento será tido em conta na decisão de apuramento das contas a que se refere o artigo 53.º do Regulamento (UE) 2021/2116.
 
-6. As reduções previstas no presente artigo aplicam-se sem prejuízo da decisão subsequente relativa ao apuramento anual do desempenho, a que se refere o artigo 54.º do Regulamento (UE) 2021/2116, e do procedimento de conformidade, a que se refere o artigo 55.º do mesmo regulamento.
+6. As reduções previstas no presente artigo aplicam-se sem prejuízo da decisão subsequente relativa ao apuramento da conformidade, a que se refere o artigo 55.º do Regulamento (UE) 2021/2116.
