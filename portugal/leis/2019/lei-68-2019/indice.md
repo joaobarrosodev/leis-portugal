@@ -624,6 +624,8 @@
 
 #### Secção IV — Procedimento disciplinar
 
+[Artigo 245.º — Formas do procedimento disciplinar](artigo-0245.md)
+
 ##### Subsecção I — Procedimento comum
 
 [Artigo 246.º — Procedimento disciplinar](artigo-0246.md)
