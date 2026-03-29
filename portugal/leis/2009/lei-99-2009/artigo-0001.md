@@ -24,7 +24,7 @@ h) (Revogada.)
 
 i) Decreto -Lei n.º 11/2003, de 18 de Janeiro;
 
-j) Lei n.º 5/2004, de 10 de Fevereiro;
+j) Lei n.º 16/2022, de 16 de agosto;
 
 l) Decreto -Lei n.º 53/2009, de 2 de Março;
 
@@ -38,6 +38,8 @@ p) Lei n.º 17/2012, de 26 de abril;
 
 q) Decreto-Lei n.º 57/2017, de 9 de junho, com exceção das normas alteradas pelo Decreto-Lei n.º 9/2021, de 29 de janeiro.
 
-4 - As normas constantes da presente lei não são aplicáveis aos ilícitos previstos na Lei n.º 41/2004, de 18 de agosto, nos Decretos-Leis n.os 7/2004, de 7 de janeiro, 156/2005, de 15 de setembro, 134/2009, de 2 de junho, e 57/2008, de 26 de março, na Lei n.º 144/2015, de 8 de setembro, e no Decreto-Lei n.º 58/2016, de 29 de agosto, sem prejuízo da competência neles atribuída à ANACOM.
+r) Decreto-Lei n.º 25/2026, de 28 de janeiro;
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 25/2026 - Diário da República n.º 19/2026, Série I de 2026-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2026-1027770661), em vigor a partir de 2026-03-29
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2022 - Diário da República n.º 157/2022, Série I de 2022-08-16](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), em vigor a partir de 2022-11-14
