@@ -23,3 +23,5 @@ h) Coordenar as reuniões mensais previstas no artigo 9.º;
 i) Assegurar a representação do Estado Português nas instâncias internacionais e europeias, no âmbito das respetivas atribuições.
 
 3 - O vice-presidente exerce as competências que lhe sejam delegadas ou subdelegadas pelo presidente, substituindo-o nas suas faltas e impedimentos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 78/2026 - Diário da República n.º 52/2026, Série I de 2026-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2026-1072545707), em vigor a partir de 2026-04-01.

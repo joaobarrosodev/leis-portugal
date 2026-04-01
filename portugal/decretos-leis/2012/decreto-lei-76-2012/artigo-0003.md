@@ -34,4 +34,6 @@ p) Recomendar aos membros do Governo responsáveis pelas áreas do emprego e da 
 
 q) Desenvolver as demais ações decorrentes da lei que aprova medidas de promoção da igualdade remuneratória entre mulheres e homens por trabalho igual ou de igual valor.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 78/2026 - Diário da República n.º 52/2026, Série I de 2026-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2026-1072545707), em vigor a partir de 2026-04-01.
+
 > Alterado pelo/a Artigo 16.º do/a [Lei n.º 60/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/60-2018-116130014), em vigor a partir de 2019-02-17

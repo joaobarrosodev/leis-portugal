@@ -17,3 +17,5 @@ f) Instituir um sistema de recolha de dados, acompanhamento e monitorização, e
 g) Divulgar anualmente indicadores sobre o progresso da igualdade e não discriminação entre mulheres e homens no trabalho, no emprego e na formação profissional, da proteção da parentalidade e da conciliação da atividade profissional com a vida familiar e pessoal;
 
 h) Criar e manter em funcionamento um centro de documentação, físico e eletrónico, acessível ao público.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 78/2026 - Diário da República n.º 52/2026, Série I de 2026-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2026-1072545707), em vigor a partir de 2026-04-01.
