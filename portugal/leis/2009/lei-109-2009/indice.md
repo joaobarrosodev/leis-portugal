@@ -36,6 +36,8 @@
 
 [Artigo 8.º — Reprodução ilegítima de programa protegido](artigo-0008.md)
 
+[Artigo 8.º-A — Atos não puníveis por interesse público de cibersegurança](artigo-0008-a.md)
+
 [Artigo 9.º — Responsabilidade penal das pessoas colectivas e entidades equiparadas](artigo-0009.md)
 
 [Artigo 10.º — Perda de bens](artigo-0010.md)
