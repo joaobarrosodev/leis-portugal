@@ -1,0 +1,9 @@
+### HUNGRIA
+
+| N.º de identificação CRCO | Nome do operador | Estado do operador |
+| --- | --- | --- |
+| 51998 | HUNGARY AIRLINES LTD | HUNGRIA |
+| 48828 | JET STREAM CHARTER KFT. | HUNGRIA |
+| 27768 | SMARTWINGS HUNGARY KFT. | HUNGRIA |
+| 30078 | WIZZ AIR HUNGARY LTD | HUNGRIA |
+| 51718 | YTO CARGO AIRLINES | CHINA |

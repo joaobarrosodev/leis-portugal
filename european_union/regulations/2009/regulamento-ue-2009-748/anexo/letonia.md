@@ -1,0 +1,9 @@
+### LETÓNIA
+
+| N.º de identificação CRCO | Nome do operador | Estado do operador |
+| --- | --- | --- |
+| 23085 | AIR BALTIC CORPORATION | LETÓNIA |
+| 52051 | MANGROVE JET | EMIRADOS ÁRABES UNIDOS |
+| 21470 | SMARTLYNX AIRLINES | LETÓNIA |
+| 52217 | TAMGA JET LLP | CAZAQUISTÃO, QUIRGUISTÃO |
+| 48076 | UNION AVIATION A/S | LETÓNIA |

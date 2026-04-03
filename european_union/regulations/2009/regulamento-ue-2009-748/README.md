@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-03-25 | REGULAMENTO (UE) 2022/455 DA COMISSÃO de 14 de março de 2022 |
 | 2023-04-24 | REGULAMENTO (UE) 2023/838 DA COMISSÃO de 23 de março de 2023 |
 | 2024-04-08 | REGULAMENTO (UE) 2024/1030 |
+| 2026-04-03 | REGULAMENTO (UE) 2026/784 DA COMISSÃO de 26 de março de 2026 |

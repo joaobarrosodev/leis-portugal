@@ -1,0 +1,9 @@
+### FINLÂNDIA
+
+| N.º de identificação CRCO | Nome do operador | Estado do operador |
+| --- | --- | --- |
+| 380 | ALTICOR INC. | ESTADOS UNIDOS |
+| 1167 | FINNAIR OY | FINLÂNDIA |
+| 37664 | HANGAR AVIATION MGMT | ESTADOS UNIDOS |
+| 8849 | HONEYWELL INTERNATIONAL INC. | ESTADOS UNIDOS |
+| 35884 | SKYLINE EXPRESS AIRLINES | UCRÂNIA |
