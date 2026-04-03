@@ -30,4 +30,8 @@ g) Estabelecer ligação com estruturas privadas, incluindo designadamente as em
 
 h) Coordenar os trabalhos preparatórios no âmbito do mecanismo de avaliação da aplicação do acervo de Schengen e acompanhar, em estreita articulação com as diversas entidades competentes, o seguimento das ações decorrentes das avaliações realizadas naquele âmbito.
 
+4 - Ao Secretário-Geral do Sistema de Segurança Interna compete convocar, nos termos do artigo 25.º-A, um gabinete de crise na sequência da atribuição de um grau de ameaça elevado pelo Serviço de Informações de Segurança, ou equivalente nível de alerta nacional para Cibersegurança, ou quando for informado pelo Centro Nacional de Cibersegurança ou por qualquer entidade competente, designadamente forças e serviços de segurança, sobre a ocorrência de uma ciberameaça significativa ou de crise ou incidente suscetível de ser considerado em grande escala.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 125/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401), em vigor a partir de 2026-04-03
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2022 - Diário da República n.º 241/2022, Série I de 2022-12-16](https://diariodarepublica.pt/dr/detalhe/lei/24-2022-204841032), em vigor a partir de 2022-12-17

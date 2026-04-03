@@ -64,6 +64,8 @@
 
 [Artigo 25.º — Forças e serviços de segurança](artigo-0025.md)
 
+[Artigo 25.º-A — Gabinete de crise](artigo-0025-a.md)
+
 [Artigo 26.º — Autoridades de polícia](artigo-0026.md)
 
 [Artigo 27.º — Controlo das comunicações](artigo-0027.md)
