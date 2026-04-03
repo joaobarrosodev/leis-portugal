@@ -26,6 +26,8 @@ j) Exercer as demais competências que lhe sejam atribuídas por lei.
 
 3 - O CNCSeg atua ainda em articulação e estreita cooperação com as estruturas nacionais responsáveis pela ciberespionagem, ciberdefesa, cibercrime e ciberterrorismo, devendo comunicar à Polícia Judiciária, no mais curto prazo, os factos de que tenha conhecimento relativos à preparação e execução de crimes.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 125/2025 - Diário da República n.º 234/2025, Série I de 2025-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401), em vigor a partir de 2026-04-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2017 - Diário da República n.º 213/2017, Série I de 2017-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2017-114152775), em vigor a partir de 2017-11-07
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 69/2014 - Diário da República n.º 89/2014, Série I de 2014-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2014-25343754), em vigor a partir de 2014-05-10
