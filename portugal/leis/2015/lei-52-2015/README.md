@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-02-01 | Decreto-Lei n.º 86-D/2016 |
 | 2019-05-01 | Decreto-Lei n.º 58/2019 |
 | 2019-11-30 | Decreto-Lei n.º 169-A/2019 |
+| 2026-04-08 | Decreto-Lei n.º 82/2026 |

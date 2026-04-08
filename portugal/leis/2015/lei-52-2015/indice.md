@@ -66,7 +66,7 @@
 
 [Artigo 11.º — Financiamento](anexo/artigo-0011.md)
 
-[Artigo 12.º — Fundo para o Serviço Público de Transportes](anexo/artigo-0012.md)
+[Artigo 12.º — Fundo para a Mobilidade e Transportes](anexo/artigo-0012.md)
 
 ### Capítulo III — Planeamento e níveis de serviço
 
