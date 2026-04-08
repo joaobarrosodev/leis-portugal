@@ -38,4 +38,6 @@ ii) 60 % do valor anual disponível é repartido de forma ponderada, com base na
 
 11 - (Revogado.)
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/41-2019-118748851), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

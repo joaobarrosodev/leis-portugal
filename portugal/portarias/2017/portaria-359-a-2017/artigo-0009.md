@@ -17,3 +17,5 @@ d) Pronunciar-se sobre qualquer outra matéria no domínio da gestão económica
 4 - Sem prejuízo das competências do fiscal único e das competências atribuídas por lei a outros organismos, a fiscalização do Fundo é assegurada pela Inspeção-Geral de Finanças.
 
 5 - Para efeito do disposto no número anterior, o conselho diretivo do IMT deve remeter à Inspeção-Geral de Finanças, após a sua aprovação, os documentos previsionais de gestão e de prestação de contas, acompanhados da certificação legal das contas.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

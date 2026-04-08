@@ -29,3 +29,5 @@ b) 60 % do valor anual disponível é repartido de forma ponderada, com base na 
 10 - A verificação das condições referidas no n.º 9 é efetuada no prazo de 40 dias após a entrada em vigor da presente portaria, e no dia 28 de fevereiro de cada ano.
 
 11 - Independentemente da extensão das competências delegadas, caso os municípios declarem a autorização prevista no n.º 9, o valor atribuível a cada município é majorado e integralmente transferido para a CIM.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

@@ -1,1 +1,3 @@
 O Secretário de Estado do Tesouro, Álvaro António da Costa Novo, em 17 de novembro de 2017. - O Secretário de Estado das Autarquias Locais, Carlos Manuel Soares Miguel, em 20 de novembro de 2017. - O Secretário de Estado das Infraestruturas, Guilherme Waldemar Goulão dos Reis d'Oliveira Martins, em 17 de novembro de 2017. - O Secretário de Estado Adjunto e do Ambiente, José Fernando Gomes Mendes, em 20 de novembro de 2017.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

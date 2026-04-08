@@ -21,3 +21,5 @@ b) Estabelecer relações institucionais em nome do Fundo com as entidades relev
 c) Decidir em todas as matérias que envolvam encargos e assunção de responsabilidades do Fundo, sem prejuízo do disposto no artigo 11.º do presente regulamento.
 
 4 - O conselho diretivo do IMT, I. P., pode delegar poderes de gestão do Fundo em dirigentes de unidades orgânicas daquele Instituto sem que essa delegação implique aumento de despesa.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

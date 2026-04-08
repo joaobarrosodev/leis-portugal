@@ -9,3 +9,5 @@ b) O Fundo procede aos cálculos dos montantes do financiamento regular nos term
 c) O Fundo disponibiliza à DGAL semestralmente, em suporte digital, os montantes relativos ao financiamento regular e por ações das autoridades de transportes metropolitanas, intermunicipais e municipais, desagregados por entidade beneficiária, bem como os relatórios de atividades e contas.
 
 2 - Para efeitos de monitorização e coordenação do cumprimento do presente artigo devem os responsáveis do Fundo e da DGAL realizar reuniões periódicas de avaliação dos mecanismos de partilha de informação previstos, para que possam tempestivamente ser reportadas às tutelas eventuais necessidades de alterações ao procedimento.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

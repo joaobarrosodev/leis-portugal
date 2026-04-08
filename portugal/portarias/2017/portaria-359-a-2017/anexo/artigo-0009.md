@@ -7,3 +7,5 @@
 3 - O relatório de atividades e contas do Fundo deverá ser aprovado pelos membros do Governo responsáveis pelas finanças, autarquias locais e pelos transportes urbanos, suburbanos e rodoviários de passageiros.
 
 4 - Os relatórios de atividades e contas dos últimos 5 anos deverão ser publicitados no sítio online referido no n.º 2 do artigo 8.º
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

@@ -27,3 +27,5 @@ c) Pelo montante de 3 000 000 (euro) com origem no Fundo Ambiental, para o desen
 5 - De modo a permitir a elaboração dos documentos previsionais referidos no artigo 7.º, o membro do Governo responsável pela área das finanças propõe, até ao mês de julho de cada ano civil, o montante a transferir das receitas gerais do Estado para o Fundo, por via da Lei do Orçamento de Estado do ano seguinte.
 
 6 - Caso não tenha sido apresentado qualquer montante nos termos do número anterior, o gestor do Fundo, deve considerar como valor a transferir das receitas gerais do Estado, o montante transferido no ano anterior.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

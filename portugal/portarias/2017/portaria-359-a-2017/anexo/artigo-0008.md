@@ -15,3 +15,5 @@
 7 - O financiamento referido no número anterior é necessariamente atribuído por procedimentos de candidatura abertos e avaliados pelo seu mérito.
 
 8 - O financiamento de ações só poderá ocorrer em municípios onde por via direta ou de forma delegada, os mesmos assumam expressamente a totalidade das competências de autoridade de transporte que lhe são atribuídas pelo RJSPTP.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.

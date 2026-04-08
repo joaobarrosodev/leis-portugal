@@ -13,3 +13,5 @@ c) As regras e os procedimentos relativos ao financiamento e à afetação dos r
 d) O mecanismo de partilha de informação entre o Fundo e a Direção-Geral das Autarquias Locais sobre os fluxos financeiros com as autoridades de transportes a nível metropolitano, intermunicipal e municipal;
 
 e) As competências do gestor do fundo.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 82/2026 - Diário da República n.º 67/2026, Série I de 2026-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2026-1082345416), em vigor a partir de 2026-04-08.
