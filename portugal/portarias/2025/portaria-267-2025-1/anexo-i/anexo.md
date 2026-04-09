@@ -72,7 +72,7 @@ t) Plantações e movimentações de solo visando a conservação do solo e da �
 
 Limites às elegibilidades
 
-1 - Excetuando as operações cujo anúncio vise candidaturas para objetivos específicos, o somatório das despesas consideradas elegíveis em trabalhos complementares deve ser inferior ao somatório das despesas consideradas elegíveis em obras de infraestruturas de hidráulica agrícola;
+1 - (Revogado.)
 
 2 - O somatório das despesas consideradas elegíveis nas alíneas h), i) e j) do ponto 4 das despesas elegíveis, estão limitadas até 5 % da despesa elegível considerada na execução das obras em infraestruturas de hidráulica agrícola;
 
@@ -91,6 +91,8 @@ Despesas não elegíveis
 4 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública;
 
 5 - Despesas relativas a custos administrativos ligados a registos ou outros atos similares resultantes da aplicação da legislação nacional, nomeadamente os custos com a publicação de anúncios de procedimento no Diário da República.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 154/2026/1 - Diário da República n.º 68/2026, Série I de 2026-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/154-2026-1082861150), em vigor a partir de 2026-04-09.
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 356/2025/1 - Diário da República n.º 196/2025, Série I de 2025-10-10](https://diariodarepublica.pt/dr/detalhe/portaria/356-2025-939048260), em vigor a partir de 2025-10-11, produz efeitos a partir de 2025-07-15
 
