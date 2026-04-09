@@ -14,7 +14,7 @@ e) Aquisição de bens em estado de uso;
 
 f) Imposto sobre o valor acrescentado (IVA), recuperável ou não pelo beneficiário;
 
-g) Aquisição de veículos automóveis, aeronaves e outro material de transporte;
+g) Aquisição de veículos automóveis, aeronaves e outro material de transporte, exceto os diretamente relacionados com a atividade agrícola, no caso da Linha «Modernização da Agricultura»;
 
 h) Juros e encargos financeiros;
 
@@ -25,3 +25,5 @@ j) Trespasse e direitos de utilização de espaços;
 k) Publicidade corrente;
 
 l) Fundo de maneio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 154-A/2026/1 - Diário da República n.º 68/2026, Suplemento, Série I de 2026-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/154-a-2026-1082907023), em vigor a partir de 2026-04-09 00:00:00.

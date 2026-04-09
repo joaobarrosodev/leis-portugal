@@ -34,9 +34,11 @@
 
 [Artigo 11.º — Redução, revogação e resolução](anexo/artigo-0011.md)
 
-#### Secção II — «REINDUSTRIALIZAR», «IA NAS PME» E «ECONOMIA DE DEFESA E SEGURANÇA»
+#### Secção II — «REINDUSTRIALIZAR», «IA NAS PME», «ECONOMIA DE DEFESA E SEGURANÇA» E «MODERNIZAÇÃO DA AGRICULTURA»
 
-[Artigo 12 — Âmbito territorial](anexo/artigo-0012.md)
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 154-A/2026/1 - Diário da República n.º 68/2026, Suplemento, Série I de 2026-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/154-a-2026-1082907023), em vigor a partir de 2026-04-09 00:00:00.
+
+[Artigo 12.º — Âmbito territorial](anexo/artigo-0012.md)
 
 [Artigo 13.º — Âmbito setorial](anexo/artigo-0013.md)
 
@@ -92,6 +94,6 @@
 
 [Anexo I — Do no significant harm (DNSH) - Lista de atividades excluídas](anexo-i/anexo.md)
 
-[Anexo II — Categorias de auxílios de Estado potencialmente aplicáveis às tipologias de operações inseridas nas linhas «Reindustrializar», «IA nas PME» e «Economia de Defesa e Segurança»](anexo-ii/anexo.md)
+[Anexo II — Categorias de auxílios de Estado potencialmente aplicáveis às tipologias de operações inseridas nas Linhas «Reindustrializar», «IA nas PME», «Economia de Defesa e Segurança» e «Modernização da Agricultura»](anexo-ii/anexo.md)
 
 [Anexo III — Categorias de auxílios de Estado potencialmente aplicáveis a tipologias de operações inseridas na linha Ecossistema «Deep Tech»](anexo-iii/anexo.md)

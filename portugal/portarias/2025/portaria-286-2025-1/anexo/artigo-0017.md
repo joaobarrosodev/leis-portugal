@@ -30,8 +30,12 @@ a) Regulamento (UE) n.º 651/2014, da Comissão, de 167 de junho, o «Regulament
 
 b) Regulamento (UE) n.º 2023/2831 (auxílios de minimis), de 13 dezembro, a ser usado quando o investimento for relevante para o projeto e não possuir enquadramento em nenhuma das categorias de auxílios previstas no RGIC, na sua atual redação;
 
+c) Regulamento (UE) 2022/2472, da Comissão, de 14 de dezembro de 2022 (RGICA), na sua atual redação, para a Linha «Modernização da Agricultura», e em conformidade com o enquadramento europeu de auxílios de Estado identificado no artigo 24.º
+
 6 - No caso em que os beneficiários exerçam ou venham a exercer simultaneamente atividades económicas e não económicas, o financiamento, custos e receitas de cada tipo de atividade devem ser contabilizados separadamente, com base nos princípios de contabilização dos custos aplicados.
 
 7 - Os custos elegíveis, apresentados nos pedidos de pagamento pelo beneficiário, assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto quando prevista em AAC a utilização de modalidades de custos simplificados e em cumprimento das regras previstas para esta modalidade estabelecidas no respetivo enquadramento em matéria de auxílios estatais.
 
 8 - Os AAC podem definir procedimentos específicos de verificação ajustados a modalidades simplificadas de execução das operações.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 154-A/2026/1 - Diário da República n.º 68/2026, Suplemento, Série I de 2026-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/154-a-2026-1082907023), em vigor a partir de 2026-04-09 00:00:00.

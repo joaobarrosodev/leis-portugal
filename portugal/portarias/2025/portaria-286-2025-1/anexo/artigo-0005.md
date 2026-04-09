@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Critérios de elegibilidade dos beneficiários
 
-No âmbito do presente Regulamento são exigíveis os seguintes critérios quanto aos beneficiários:
+1 - No âmbito do presente Regulamento são exigíveis os seguintes critérios quanto aos beneficiários:
 
 a) Estar legalmente constituído e devidamente registado, incluindo no Registo Central de Beneficiário Efetivo (RCBE), relativamente às pessoas que exerçam o controlo da entidade, quando aplicável;
 
@@ -26,8 +26,10 @@ k) Declarar que não se trata de uma empresa sujeita a uma injunção de recuper
 
 l) Cumprir as regras aplicáveis aos auxílios de Estado;
 
-m) Não deter nem ter detido capital numa percentagem superior a 50 %, por si ou pelo seu cônjuge, não separado de pessoas e bens, ou pelos seus ascendentes e descendentes até ao 1.º grau, bem como por aquele que consigo viva em condições análogas às dos cônjuges, em empresa que não tenha cumprido notificação para devolução de apoios no âmbito de uma operação apoiada por fundos europeus;
+m) Não deter nem ter detido capital numa percentagem superior a 50 %, por si ou pelo seu cônjuge, não separado de pessoas e bens, ou pelos seus ascendentes e descendentes até ao 1.º grau, bem como por aquele que consigo viva em condições análogas às dos cônjuges, em empresa que não tenha cumprido notificação para devolução de apoios no âmbito de uma operação apoiada por fundos europeus.
 
-n) Não ter apresentado os mesmos investimentos em candidatura, no âmbito da qual ainda esteja a decorrer o processo de decisão ou em que a decisão sobre o pedido de financiamento tenha sido favorável, exceto nas situações em que tenha sido apresentada desistência.
+2 - Sem prejuízo do número anterior, podem ser definidos critérios adicionais, quanto aos beneficiários, nos AAC.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 154-A/2026/1 - Diário da República n.º 68/2026, Suplemento, Série I de 2026-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/154-a-2026-1082907023), em vigor a partir de 2026-04-09 00:00:00.
 
 > Alterado pelo/a Anexo 2.º do/a [Portaria n.º 437-A/2025/1 - Diário da República n.º 238/2025, Suplemento, Série I de 2025-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/437-a-2025-979302884), em vigor a partir de 2025-12-12
