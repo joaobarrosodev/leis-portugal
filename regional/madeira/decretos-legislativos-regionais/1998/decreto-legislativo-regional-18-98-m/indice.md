@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Fogueiras e queimadas](artigo-0005.md)
 
-[Artigo 6.º — Excepções](artigo-0006.md)
+[Artigo 6 — Exceções](artigo-0006.md)
 
 [Artigo 7.º — Garantias](artigo-0007.md)
 
@@ -26,7 +26,7 @@
 
 ### Capítulo III — Penalidades
 
-[Artigo 10.º — Contra-ordenações](artigo-0010.md)
+[Artigo 10 — Contraordenações](artigo-0010.md)
 
 [Artigo 11.º — Competência para processar e aplicar as coimas](artigo-0011.md)
 

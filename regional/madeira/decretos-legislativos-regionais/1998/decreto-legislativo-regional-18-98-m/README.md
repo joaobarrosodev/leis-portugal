@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-08-18 | Decreto Legislativo Regional n.º 18/98/M |
+| 2026-04-09 | Decreto Legislativo Regional n.º 4/2026/M |
