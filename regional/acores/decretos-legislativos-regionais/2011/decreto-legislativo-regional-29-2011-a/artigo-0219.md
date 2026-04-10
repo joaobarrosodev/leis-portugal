@@ -1,11 +1,5 @@
 ###### Artigo 219.º — Dever de informação e registos
 
-1 - As entidades gestoras das plataformas de negociação devem manter, durante cinco anos, em formato electrónico, os seguintes registos:
+(Revogado.)
 
-a) Registo de todas as transacções efectuadas nas suas plataformas de negociação, nomeadamente os intervenientes, o tipo de resíduo e respectiva quantidade, as comissões praticadas, o valor e a data das transacções;
-
-b) Registo das reclamações recebidas e formas de resolução de conflitos adoptadas;
-
-c) Registo de todos os acessos, submissões e anomalias no funcionamento da sua plataforma informática.
-
-2 - Para fins de supervisão, os registos referidos no número anterior devem ser disponibilizados à ERSARA em formato electrónico, sempre que tal seja solicitado, no prazo de cinco dias.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

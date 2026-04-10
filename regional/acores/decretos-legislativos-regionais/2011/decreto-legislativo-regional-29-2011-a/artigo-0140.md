@@ -1,5 +1,5 @@
 ###### Artigo 140.º — Suspensão do serviço
 
-1 - Em caso de mora nos pagamentos pelos utilizadores que se prolongue para além de 120 dias, a concessionária poderá suspender o serviço prestado ao utilizador inadimplente até que se encontre pago o débito correspondente.
+(Revogado.)
 
-2 - A decisão de suspender o fornecimento por falta de pagamento está dependente da aprovação da concedente.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

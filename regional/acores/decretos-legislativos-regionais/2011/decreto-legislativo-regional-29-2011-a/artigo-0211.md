@@ -1,3 +1,5 @@
 ###### Artigo 211.º — Constituição do mercado
 
-O mercado regional organizado de resíduos compreende todas as plataformas de negociação objecto de reconhecimento por parte da ERSARA, verificados os pressupostos previstos no presente diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

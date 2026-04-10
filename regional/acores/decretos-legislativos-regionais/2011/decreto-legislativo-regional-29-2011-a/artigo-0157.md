@@ -1,3 +1,5 @@
 ###### Artigo 157.º — Carta compromisso
 
-Os operadores concessionados para a gestão de resíduos devem adoptar perante os seus utilizadores uma carta compromisso nos termos e modelo fixados pela ERSARA, onde formalizem o seu comprometimento quanto à qualidade dos serviços prestados, bem como as contrapartidas devidas pelo respectivo incumprimento.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

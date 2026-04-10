@@ -1,3 +1,5 @@
 ###### Artigo 118.º — Relação com as entidades públicas
 
-A concessionária deve prestar toda a informação e colaboração sempre que necessário e no quadro da lei, perante as entidades públicas com competências no âmbito das actividades prosseguidas, nomeadamente nos domínios do ambiente, em geral, e dos resíduos, em especial.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

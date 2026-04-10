@@ -1,5 +1,5 @@
 ###### Artigo 215.º — Informação
 
-1 - As plataformas de negociação devem assegurar a transparência, a universalidade, a actualidade e o rigor da informação que nelas circula.
+(Revogado.)
 
-2 - As entidades gestoras das plataformas de negociação estão sujeitas ao dever de sigilo relativamente às operações realizadas nas respectivas plataformas de negociação.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

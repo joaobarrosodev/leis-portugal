@@ -1,5 +1,5 @@
 ###### Artigo 145.º — Infra-estruturas e equipamentos
 
-1 - Constitui encargo da responsabilidade da concessionária a concepção, o projecto e a construção das instalações e a aquisição e instalação dos equipamentos necessários, em cada momento, à exploração da concessão.
+(Revogado.)
 
-2 - A concessionária responde perante a concedente por eventuais defeitos de concepção, de projecto, de construção ou outros relativos às instalações ou aos equipamentos.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

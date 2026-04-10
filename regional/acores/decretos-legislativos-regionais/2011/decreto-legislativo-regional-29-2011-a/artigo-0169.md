@@ -1,3 +1,5 @@
 ###### Artigo 169.º — Outras obrigações de registo
 
-O cumprimento das obrigações em matéria de registo constantes do presente diploma não prejudica o cumprimento das obrigações de registo aplicáveis por força de legislação especial, nomeadamente as relativas ao movimento transfronteiriço de resíduos e à recolha de estatísticas de resíduos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

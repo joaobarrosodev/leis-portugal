@@ -1,5 +1,5 @@
 ###### Artigo 150.º — Cessão de posição contratual
 
-1 - A concessionária não poderá ceder a sua posição contratual, no todo ou em parte, sem prévia autorização da concedente.
+(Revogado.)
 
-2 - No caso de cessão de posição contratual autorizada, considerar-se-ão transmitidos para a cessionária os direitos e obrigações da cedente, assumindo ainda a cessionária as obrigações e os encargos que eventualmente lhe venham a ser impostos como condição de autorização da cessão de posição contratual.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

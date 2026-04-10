@@ -1,7 +1,5 @@
 ###### Artigo 175.º — Controlo oficial
 
-1 - Compete ao departamento da administração regional autónoma competente em matéria de sanidade animal o controlo e supervisão de todas as operações respeitantes à recolha, triagem e armazenagem dos subprodutos animais nas instalações onde os mesmos se geram até à sua expedição.
+(Revogado.)
 
-2 - Por portaria do membro do Governo Regional competente em matéria de sanidade animal são fixados os procedimentos do controlo sanitário da execução dos planos a que se refere o n.º 4 do artigo 177.º
-
-3 - Cabe aos departamentos da administração regional autónoma competentes em matéria de sanidade animal e de ambiente verificar o cumprimento, pelos operadores económicos, das normas do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, do presente título e do respectivo contrato de prestação de serviços, respeitantes à recolha, transporte, armazenagem e destruição dos subprodutos, no âmbito do sistema de recolha de cadáveres animais.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

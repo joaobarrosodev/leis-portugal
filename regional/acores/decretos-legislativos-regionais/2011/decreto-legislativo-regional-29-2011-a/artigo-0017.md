@@ -1,3 +1,5 @@
 ###### Artigo 17.º — Princípio da equivalência
 
-O regime económico e financeiro das actividades de gestão de resíduos visa a compensação tendencial dos custos sociais e ambientais que o produtor gera à comunidade ou dos benefícios que a comunidade lhe faculta.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

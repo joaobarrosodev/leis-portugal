@@ -1,3 +1,5 @@
 ###### Artigo 152.º — Modificação da concessão
 
-Sem prejuízo do disposto no presente diploma, nomeadamente no artigo 122.º, na demais legislação aplicável e no respectivo contrato, a concessão apenas pode ser alterada por acordo entre concedente e concessionária.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

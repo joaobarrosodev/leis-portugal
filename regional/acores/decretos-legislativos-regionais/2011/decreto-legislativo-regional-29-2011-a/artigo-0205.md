@@ -1,11 +1,5 @@
 ###### Artigo 205.º — Taxas de autorização de acesso ao mercado regional organizado de resíduos
 
-1 - O processo de autorização está sujeito ao pagamento de taxas destinadas a custear os inerentes encargos administrativos.
+(Revogado.)
 
-2 - São devidas taxas pelos seguintes actos:
-
-a) Autorização de entidades gestoras de plataformas de negociação;
-
-b) Avaliação de pedidos de alteração das condições da autorização;
-
-c) Taxa anual de supervisão.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

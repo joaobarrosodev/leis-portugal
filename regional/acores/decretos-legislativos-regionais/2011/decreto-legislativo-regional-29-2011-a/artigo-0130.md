@@ -1,5 +1,5 @@
 ###### Artigo 130.º — Tarifários aplicados pela concessionária
 
-1 - A concessionária deve aplicar um tarifário comum a todos os utilizadores a quem preste serviços, de acordo com o tipo de resíduos, sem prejuízo do disposto no número seguinte.
+(Revogado.)
 
-2 - A concessionária poderá aplicar tarifários distintos aos respectivos utilizadores, atentas as razões ponderosas de ordem técnica ou económica e após aprovação pela ERSARA.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

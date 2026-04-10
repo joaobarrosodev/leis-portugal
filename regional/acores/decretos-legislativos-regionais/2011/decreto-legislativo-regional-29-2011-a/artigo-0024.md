@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Avaliação e revisão dos planos e programas
 
-O Plano Estratégico de Prevenção e Gestão de Resíduos dos Açores e os planos multimunicipais, intermunicipais e municipais de acção são avaliados pelo menos de seis em seis anos e, se necessário, revistos em conformidade com as metas que venham a ser fixadas para prevenção, reutilização e reciclagem.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

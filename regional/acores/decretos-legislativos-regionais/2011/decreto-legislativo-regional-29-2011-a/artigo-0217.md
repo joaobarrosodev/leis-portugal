@@ -1,5 +1,5 @@
 ###### Artigo 217.º — Sustentabilidade
 
-1 - As plataformas de negociação devem ser financeiramente auto-sustentáveis.
+(Revogado.)
 
-2 - As entidades gestoras das plataformas de negociação podem cobrar comissões de transacção, quotas anuais de adesão ou arrecadar outras receitas, nomeadamente as provenientes da prestação de serviços acessórios e complementares.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

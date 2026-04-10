@@ -1,9 +1,5 @@
 ###### Artigo 166.º — Cancelamento da inscrição
 
-Sem prejuízo do regime contra-ordenacional previsto no presente diploma, a autoridade ambiental determina o cancelamento da inscrição sempre que:
+(Revogado.)
 
-a) O utilizador cesse a sua actividade;
-
-b) Sejam, de forma reiterada, incumpridos os prazos de preenchimento dos mapas de registo;
-
-c) Haja, de forma reiterada, um incorrecto ou incompleto preenchimento dos mapas de registo.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

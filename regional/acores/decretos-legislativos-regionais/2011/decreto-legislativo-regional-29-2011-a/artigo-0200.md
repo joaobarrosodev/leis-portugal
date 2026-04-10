@@ -1,11 +1,5 @@
 ###### Artigo 200.º — Taxas de licenciamento de instalações de incineração e co-incineração
 
-1 - O licenciamento das instalações de incineração e co-incineração de resíduos abrangidas pelo respectivo regime legal está sujeito ao pagamento de taxas destinadas a custear os encargos administrativos que lhe são inerentes.
+(Revogado.)
 
-2 - São devidas taxas pelos seguintes actos:
-
-a) Emissão de licenças de instalação e de exploração;
-
-b) Auto de vistoria;
-
-c) Averbamento resultante da alteração das condições da licença.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

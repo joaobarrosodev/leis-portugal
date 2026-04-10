@@ -1,5 +1,5 @@
 ###### Artigo 137.º — Acordos sociais ou parassociais e localização da sede e instalações
 
-1 - Os acordos sociais ou parassociais ou outros relevantes para a actividade sujeita a regulação que sejam celebrados pela concessionária ou respectivos accionistas, bem como as posteriores alterações, são sujeitos a parecer prévio vinculativo da ERSARA.
+(Revogado.)
 
-2 - A sede social e os serviços administrativos, técnicos e de atendimento da concessionária devem estar localizados no território da Região Autónoma dos Açores.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

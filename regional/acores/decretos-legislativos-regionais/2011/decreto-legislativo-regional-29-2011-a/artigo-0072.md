@@ -1,5 +1,5 @@
 ###### Artigo 72.º — Direcção da exploração do aterro
 
-1 - O operador deve atribuir a direcção da exploração do aterro a um técnico com formação superior na área da Engenharia do Ambiente e experiência adequadas, cuja identificação e currículo são comunicados à entidade licenciadora sempre que esta o solicite.
+(Revogado.)
 
-2 - O operador deve assegurar a formação e a actualização profissional do técnico responsável pela direcção de exploração do aterro, bem como do restante pessoal afecto à exploração do aterro.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

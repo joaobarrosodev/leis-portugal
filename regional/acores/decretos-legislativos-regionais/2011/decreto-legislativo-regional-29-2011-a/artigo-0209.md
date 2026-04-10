@@ -1,3 +1,5 @@
 ###### Artigo 209.º — Liberdade de comércio
 
-Sem prejuízo de outras normas destinadas a assegurar a protecção do ambiente e da saúde pública, nomeadamente as que se referem aos resíduos perigosos, os resíduos constituem bens de comercialização livre, devendo o mercado dos resíduos ser organizado, promovido e regulamentado de modo a estimular o encontro da oferta e procura destes bens, assim como fomentar a sua reutilização, reciclagem e valorização em consonância com princípios ambientais e sócio-económicos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

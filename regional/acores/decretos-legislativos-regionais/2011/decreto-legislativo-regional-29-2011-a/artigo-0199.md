@@ -1,15 +1,5 @@
 ###### Artigo 199.º — Taxas de licenciamento de instalações para resíduos perigosos
 
-1 - O licenciamento dos centros integrados de recuperação, valorização e eliminação de resíduos perigosos está sujeito ao pagamento de taxas destinadas a custear os encargos administrativos que lhe são inerentes.
+(Revogado.)
 
-2 - São devidas taxas pelos seguintes actos:
-
-a) Fase de pré-qualificação;
-
-b) Fase de apreciação e selecção de projectos;
-
-c) Licenciamento de instalação, licenciamento de exploração ou autorização provisória de funcionamento;
-
-d) Auto de vistoria;
-
-e) Averbamento resultante da alteração das condições da licença.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

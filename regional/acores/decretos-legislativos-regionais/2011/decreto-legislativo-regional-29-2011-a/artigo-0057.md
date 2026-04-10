@@ -1,5 +1,5 @@
 ###### Artigo 57.º — Transferência e eliminação no mar
 
-1 - É proibida a transferência de resíduos para eliminação no alto mar a partir de portos sitos no território da Região Autónoma dos Açores.
+(Revogado.)
 
-2 - É proibida a eliminação de resíduos, qualquer que seja a sua tipologia, nas águas interiores, no mar territorial e na zona económica exclusiva contíguos ao arquipélago dos Açores.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

@@ -268,8 +268,6 @@
 
 ### Capítulo IV — Concessão das operações de gestão de resíduos
 
-#### Secção I — Disposições gerais
-
 [Artigo 107.º — Sujeição](artigo-0107.md)
 
 [Artigo 108.º — Concessão](artigo-0108.md)
@@ -398,8 +396,6 @@
 
 ### Capítulo V — Sistema Regional de Informação sobre Resíduos
 
-#### Secção I — Disposições gerais
-
 [Artigo 160.º — Modelo operativo do Sistema Regional de Informação sobre Resíduos](artigo-0160.md)
 
 [Artigo 161.º — Obrigatoriedade de inscrição e registo](artigo-0161.md)
@@ -454,8 +450,6 @@
 
 ## Título IV — Embalagens e resíduos de embalagens
 
-### Capítulo I — Disposições gerais
-
 [Artigo 180.º — Prevenção](artigo-0180.md)
 
 [Artigo 181.º — Responsabilidade pela gestão das embalagens e resíduos de embalagens](artigo-0181.md)
@@ -487,8 +481,6 @@
 [Artigo 191.º — Colocação no mercado](artigo-0191.md)
 
 ## Título V — Regime económico e financeiro da gestão de resíduos
-
-### Capítulo I — Disposições gerais
 
 [Artigo 192.º — Princípios](artigo-0192.md)
 
@@ -529,8 +521,6 @@
 [Artigo 208.º — Funcionamento do sistema de apoio à gestão de resíduos](artigo-0208.md)
 
 ### Capítulo IV — Mercado regional organizado de resíduos
-
-#### Secção I — Disposições gerais
 
 [Artigo 209.º — Liberdade de comércio](artigo-0209.md)
 
@@ -617,8 +607,6 @@
 [Artigo 245.º — Aplicação subsidiária](artigo-0245.md)
 
 [Artigo 246.º — Entrada em vigor](artigo-0246.md)
-
-[Assinatura](assinatura.md)
 
 [Anexo I — Lista harmonizada de operações de eliminação de resíduos (código D)](anexo-i/anexo.md)
 

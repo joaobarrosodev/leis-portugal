@@ -1,5 +1,5 @@
 ###### Artigo 42.º — Rotulagem de resíduos perigosos
 
-1 - Durante a recolha, transporte e armazenamento temporário, os resíduos perigosos devem ser embalados e rotulados de acordo com as normas nacionais, comunitárias e internacionais em vigor aplicáveis às substâncias em presença.
+(Revogado.)
 
-2 - O transporte rodoviário dos resíduos perigosos deve ser efectuado de acordo com as condições estabelecidas nos artigos 59.º e 60.º
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

@@ -1,3 +1,5 @@
 ###### Artigo 214.º — Universalidade e igualdade
 
-As plataformas de negociação e as operações nelas realizadas são de acesso transparente, universal e igualitário por parte de todos os potenciais utilizadores.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

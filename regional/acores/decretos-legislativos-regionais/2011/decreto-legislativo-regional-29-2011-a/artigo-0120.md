@@ -1,5 +1,5 @@
 ###### Artigo 120.º — Início da concessão
 
-1 - O contrato de concessão pode definir um período de transição, que se inicia na data da sua celebração e termina com o início do período de funcionamento, o qual não poderá ser superior a 12 meses.
+(Revogado.)
 
-2 - Sem prejuízo do disposto no número anterior, a data a considerar, nomeadamente para efeitos de determinação de responsabilidades das partes contraentes, é a data da celebração do contrato.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

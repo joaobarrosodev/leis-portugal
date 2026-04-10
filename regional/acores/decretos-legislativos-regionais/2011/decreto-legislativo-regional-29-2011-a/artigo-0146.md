@@ -1,7 +1,5 @@
 ###### Artigo 146.º — Prazos de construção, aquisição e instalação
 
-1 - Os planos integrados de actividades e financeiros plurianuais, a que se refere o artigo 129.º, devem fixar os prazos, devidamente calendarizados, em cujo termo todas as obras e equipamentos previstos deverão estar, respectivamente, concluídas, adquiridos ou instalados.
+(Revogado.)
 
-2 - Durante toda a fase de construção das infra-estruturas e aquisição e instalação dos equipamentos, a concessionária enviará à concedente e à ERSARA, durante o mês de Janeiro de cada ano, um relatório sobre o respectivo estado de avanço.
-
-3 - A concessionária é responsável pelo incumprimento dos prazos a que se referem os números anteriores, salvo nas situações previstas no n.º 3 do artigo 119.º
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

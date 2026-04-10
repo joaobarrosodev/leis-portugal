@@ -1,5 +1,5 @@
 ###### Artigo 70.º — Admissão excepcional de resíduos
 
-1 - A admissão em aterro de resíduo não abrangido pelo respectivo alvará de licença para a operação de deposição de resíduos em aterro pode ser excepcionalmente autorizada pela entidade licenciadora, na sequência de pedido fundamentado apresentado pelo operador.
+(Revogado.)
 
-2 - A decisão de autorização excepcional referida no número anterior estabelece o procedimento de admissão a observar pelo operador.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.

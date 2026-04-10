@@ -1,7 +1,5 @@
 ###### Artigo 51.º — Operações de triagem e fragmentação de resíduos de construção e demolição
 
-1 - Os materiais que não seja possível reutilizar e que constituam resíduos de construção e demolição são obrigatoriamente objecto de triagem em obra com vista ao seu encaminhamento, por fluxos e fileiras de materiais, para reciclagem ou outras formas de valorização ou eliminação.
+(Revogado.)
 
-2 - Nos casos em que não possa ser efectuada a triagem dos resíduos de construção e demolição na obra, ou em local afecto à mesma, o respectivo produtor é responsável pelo seu encaminhamento para operador de gestão licenciado ou concessionado para esse efeito.
-
-3 - Nas instalações destinadas à fragmentação de resíduos de construção e demolição inertes devem ser adoptadas medidas para minimização da produção e dispersão de poeiras.
+> Revogado pelo/a [Decreto Legislativo Regional n.º 7/2026/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), publicado em 2026-03-11.
