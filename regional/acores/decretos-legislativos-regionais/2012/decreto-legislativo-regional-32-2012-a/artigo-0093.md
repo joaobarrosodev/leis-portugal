@@ -2,7 +2,7 @@
 
 1 - Constitui contraordenação ambiental leve, nos termos do disposto na Lei Quadro das Contraordenações Ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, a prática dos seguintes atos:
 
-a) A queima de resíduos a céu aberto em violação do disposto no artigo 47.º;
+a) [Revogada.];
 
 b) O incumprimento das obrigações de autocontrolo previstas nos artigos 52.º a 56.º;
 
@@ -10,7 +10,7 @@ c) A violação das obrigações de comunicação dos resultados de monitorizaç
 
 d) A violação das normas de controlo da libertação de vapores de gasolina para a atmosfera durante o abastecimento previstas nos artigos 71.º a 73.º;
 
-e) O incumprimento do dever de monitorização e de informação previstos nos artigos 80.º e 81.º
+e) O incumprimento do dever de monitorização e de informação previstos nos artigos 80.º e 81.
 
 2 - Constitui contraordenação ambiental grave, nos termos do disposto na Lei Quadro das Contraordenações Ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, a prática dos seguintes atos:
 
@@ -53,3 +53,5 @@ e) A violação das obrigações de redução ou suspensão da laboração deter
 f) A violação das medidas cautelares previstas no artigo 97.º
 
 4 - A tentativa e a negligência são puníveis, sendo, nesse caso, os limites mínimos e máximos das coimas referidos no presente artigo reduzidos para metade.
+
+> Alterado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10 00:00:00.

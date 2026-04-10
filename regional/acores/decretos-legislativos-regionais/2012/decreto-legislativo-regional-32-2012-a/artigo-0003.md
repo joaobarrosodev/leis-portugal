@@ -230,7 +230,7 @@ iiiii) «Protocolo de Montreal», ou «Protocolo de Montreal sobre as Substânci
 
 jjjjj) «Protocolo de Quioto» o Protocolo à Convenção Quadro das Nações Unidas sobre Alterações Climáticas, assinado em Nova Iorque em 29 de abril de 1998, aprovado pelo Decreto n.º 7/2002, de 25 de março;
 
-kkkkk) «Queima a céu aberto» qualquer processo de combustão que decorra ao ar livre;
+kkkkk) [Revogada.]
 
 lllll) «Razão vapor/gasolina» a razão entre o volume de vapores de gasolina, à pressão atmosférica, que passa pelo sistema de fase ii de recuperação de vapores de gasolina e o volume de gasolina fornecido;
 
@@ -273,3 +273,5 @@ dddddd) «Valor limite» o nível de poluentes na atmosfera, fixado com base em 
 eeeeee) «Vapores de gasolina» qualquer composto gasoso que se evapore das gasolinas;
 
 ffffff) «Zona» uma área geográfica de características homogéneas, em termos de qualidade do ar, ocupação do solo e densidade populacional, delimitada para fins de avaliação e gestão da qualidade do ar.
+
+> Alterado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.
