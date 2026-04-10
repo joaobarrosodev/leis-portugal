@@ -13,3 +13,5 @@
 6 - O transporte de óleos alimentares usados referidos no n.º 1 para um ponto de recolha da rede de recolha seletiva municipal não carece da guia de acompanhamento de resíduos prevista no Decreto Legislativo Regional n.º 29/2011/A, de 16 de novembro.
 
 7 - Em alternativa à constituição da rede de recolha seletiva municipal, podem os municípios constituir redes de recolha seletiva intermunicipais, entendendo-se como tal as que sejam geridas através de associações de municípios.
+
+> Revogado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.

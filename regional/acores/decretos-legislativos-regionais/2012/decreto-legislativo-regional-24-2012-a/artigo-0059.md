@@ -13,3 +13,5 @@ b) Ações na área da investigação e desenvolvimento no domínio da prevenç�
 4 - Os produtores dos óleos alimentares estão obrigados a reportar à autoridade ambiental a informação relativa às quantidades anualmente colocadas no mercado.
 
 5 - Os produtores de óleos alimentares, individualmente ou através da estrutura de gestão a que se refere o artigo 52.º, estão obrigados a remeter à autoridade ambiental o programa trianual de ações, até 30 de setembro do ano anterior ao triénio a que se reporta.
+
+> Revogado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.

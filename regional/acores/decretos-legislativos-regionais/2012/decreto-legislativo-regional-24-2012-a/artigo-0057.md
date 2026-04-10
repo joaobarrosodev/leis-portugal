@@ -19,3 +19,5 @@ c) Data de emissão e validade do certificado;
 d) Assinatura do operador de recolha de óleos alimentares usados ou do responsável do município.
 
 4 - O certificado de óleos alimentares usados referido no número anterior é emitido pelo município ou pelo operador de gestão de resíduos que assegura o encaminhamento dos respetivos óleos e tem a validade máxima de três anos.
+
+> Revogado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.

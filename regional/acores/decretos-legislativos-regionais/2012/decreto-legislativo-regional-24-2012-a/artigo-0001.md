@@ -12,7 +12,7 @@ d) Equipamentos elétricos e eletrónicos e resíduos de equipamentos elétricos
 
 e) Pilhas, acumuladores e baterias, e respetivos resíduos;
 
-f) Óleos alimentares, novos e usados, produzidos pelos sectores industrial, da hotelaria e restauração e doméstico.
+f) [Revogada.]
 
 2 - O presente diploma transpõe para a ordem jurídica regional os seguintes normativos:
 
@@ -27,3 +27,5 @@ d) Diretiva n.º 2002/96/CE, do Parlamento Europeu e do Conselho, de 27 de janei
 e) Diretiva n.º 2008/103/CE, do Parlamento Europeu e do Conselho, de 19 de novembro, que altera a Diretiva n.º 2006/66/CE, do Parlamento Europeu e do Conselho, de 6 de setembro, relativa a pilhas e acumuladores e respetivos resíduos, no que respeita à colocação de pilhas e acumuladores no mercado;
 
 f) Diretiva n.º 2008/112/CE, do Parlamento Europeu e do Conselho, de 16 de dezembro, na parte em que esta altera as Diretivas n.os 2002/96/CE, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003, e 2000/53/CE, do Parlamento Europeu e do Conselho, de 18 de setembro, a fim de a adaptar ao Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas.
+
+> Alterado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.

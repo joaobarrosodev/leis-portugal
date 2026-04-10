@@ -36,21 +36,21 @@ p) O não cumprimento, por parte dos produtores de equipamentos elétricos e ele
 
 q) O não cumprimento, por parte dos produtores de pilhas e acumuladores portáteis e de baterias e acumuladores para veículos automóveis, da obrigação de rotulagem, prevista no artigo 50.º;
 
-r) A violação do disposto nas alíneas b) e c) do artigo 53.º;
+r) [Revogada.]
 
-s) A não disponibilização, pelo sector da distribuição responsável por estabelecimentos de comércio a retalho e de comércio por grosso, de locais adequados para a colocação de pontos de recolha seletiva de óleos alimentares usados, em violação do disposto no n.º 4 do artigo 54.º;
+s) [Revogada.]
 
-t) A violação do disposto no n.º 2 do artigo 55.º;
+t) [Revogada.]
 
-u) O não encaminhamento dos óleos alimentares usados para os destinos adequados previstos nos n.os 1 e 2 do artigo 56.º, no n.º 1 do artigo 57.º e no n.º 1 do artigo 58.º;
+u) [Revogada.]
 
-v) A não divulgação ao público do certificado de óleos alimentares usados, nos termos previstos no n.º 3 do artigo 57.º;
+v) [Revogada.]
 
-w) O não cumprimento da obrigação de executar um programa trianual de ações, prevista no n.º 2 do artigo 59.º;
+w) [Revogada.]
 
-x) O não cumprimento da obrigação de reportar à autoridade ambiental a informação relativa às quantidades anualmente colocadas no mercado, prevista no n.º 4 do artigo 59.º;
+x) [Revogada.]
 
-y) O não cumprimento da obrigação de remeter à autoridade ambiental o programa trianual de ações, prevista no n.º 5 do artigo 59.º;
+y) [Revogada.]
 
 z) O não cumprimento do disposto nos n.os 4 e 5 do artigo 68.º
 
@@ -94,7 +94,7 @@ r) O não cumprimento, pelos fabricantes de aparelhos que contenham pilhas ou ac
 
 s) A violação das disposições constantes dos n.os 1 e 2 do artigo 51.º;
 
-t) A violação do disposto nas alíneas a), d) e e) do artigo 53.º;
+t) [Revogada.]
 
 u) A violação do disposto no n.º 6 do artigo 68.º
 
@@ -109,3 +109,5 @@ c) A eliminação em aterro ou por incineração de resíduos de baterias e acum
 d) A eliminação em aterro ou o armazenamento subterrâneo de resíduos de pilhas e acumuladores portáteis que contenham mercúrio, cádmio ou chumbo, sem que se verifique qualquer uma das condições de admissibilidade fixadas no n.º 4 do artigo 51.º
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.

@@ -34,7 +34,7 @@ o) «Informações de desmantelamento» todas as informações necessárias ao t
 
 p) «Melhores técnicas disponíveis» ou «MTDs» a fase de desenvolvimento mais avançada e eficaz das atividades e dos respetivos modos de exploração, que demonstre a aptidão prática de técnicas específicas para constituir, em princípio, a base dos valores limite de emissão com vista a evitar e, quando tal não seja possível, a reduzir de um modo geral as emissões e o impacte no ambiente no seu todo, entendendo-se por: (i) «melhores» as técnicas mais eficazes para alcançar um nível geral elevado de proteção do ambiente no seu todo; (ii) «técnicas» o modo como a instalação é projetada, construída, conservada, explorada e desativada, bem como as técnicas utilizadas no processo de produção, e (iii) «disponíveis» as técnicas desenvolvidas a uma escala que possibilite a sua aplicação no contexto do sector económico em causa em condições económica e tecnicamente viáveis, tendo em conta os custos e os benefícios, quer sejam ou não utilizadas ou produzidas a nível nacional ou comunitário e desde que acessíveis ao operador em condições razoáveis;
 
-q) «Óleo alimentar» o óleo, ou mistura de dois ou mais óleos, destinado à alimentação humana que cumpra o disposto no Decreto-Lei n.º 32/94, de 5 de fevereiro, e no Decreto-Lei n.º 106/2005, de 29 de junho, alterado pelo Decreto-Lei n.º 13/2006, de 20 de janeiro;
+q)  [Revogada.]
 
 r) «Óleos usados» quaisquer lubrificantes minerais ou sintéticos ou óleos industriais que se tenham tornado impróprios para o uso a que estavam inicialmente destinados, tais como os óleos usados dos motores de combustão e dos sistemas de transmissão, os óleos lubrificantes usados e os óleos usados de turbinas e sistemas hidráulicos;
 
@@ -82,13 +82,13 @@ mm) «Reutilização» a utilização de produtos ou componentes mais de uma vez
 
 nn) «Salvado» o veículo que, em consequência de acidente, tenha sofrido danos que impossibilitem definitivamente a sua circulação ou afetem gravemente as suas condições de segurança e que integre a esfera jurídica patrimonial de uma companhia de seguros por força de um contrato de seguro automóvel, nos termos da legislação aplicável, e que constitui um resíduo nos termos da alínea jj);
 
-oo) «Sector da distribuição» o sector de atividade que procede à comercialização do produto;
+oo)  [Revogada.]
 
 pp) «Sector doméstico» o sector relativo às habitações;
 
-qq) «Sector da hotelaria, restauração e comércio alimentar» ou «sector HORECA» o sector de atividade relativo aos empreendimentos turísticos, ao alojamento local e aos estabelecimentos de restauração e bebidas;
+qq)  [Revogada.]
 
-rr) «Sector industrial» o sector de atividade relativo à indústria transformadora, designadamente às indústrias alimentares;
+rr)  [Revogada.]
 
 ss) «Sistemas intermunicipais» os sistemas municipais de abastecimento público de água, de disposição de águas residuais urbanas e de gestão de resíduos urbanos, geridos através de associações de municípios;
 
@@ -107,3 +107,5 @@ yy) «Veículo em fim de vida» ou «VFV» um veículo que constitui um resíduo
 zz) «Veículo» qualquer veículo classificado nas categorias M1 (veículos a motor destinados ao transporte de passageiros com oito lugares sentados, no máximo, além do lugar do condutor) ou N1 (veículos concebidos e construídos para o transporte de mercadorias com massa máxima não superior a 3,5 t) definidas no anexo ii do Decreto-Lei n.º 16/2010, de 12 de março, bem como os veículos a motor de três rodas definidos no Decreto-Lei n.º 30/2002, de 16 de fevereiro, na sua atual redação, com exclusão dos triciclos a motor.
 
 2 - Sem prejuízo do estipulado no Decreto Legislativo Regional n.º 29/2011/A, de 16 de novembro, que aprova o regime geral de prevenção e gestão de resíduos, aos veículos abrangidos pelo disposto na alínea t) do número anterior é aplicável o disposto nos n.os 7 e 8 do artigo 37.º e nos artigos 38.º a 42.º
+
+> Alterado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.

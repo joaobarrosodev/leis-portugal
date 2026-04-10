@@ -11,3 +11,5 @@ c) A deposição em aterro de óleos alimentares usados, nos termos do disposto 
 d) A mistura de óleos alimentares usados com substâncias ou resíduos perigosos;
 
 e) A utilização, como combustível em veículos, de óleos alimentares usados que não cumpram os requisitos técnicos aplicáveis aos biocombustíveis nos termos do disposto na legislação em vigor.
+
+> Revogado pelo/a Artigo 157.º do/a [Decreto Legislativo Regional n.º 7/2026/A - Diário da República n.º 49/2026, Série I de 2026-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089), em vigor a partir de 2026-04-10.
