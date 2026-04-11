@@ -2,7 +2,7 @@
 
 A verificação deve ser efetuada por controlos administrativos e no local.
 
-Os controlos administrativos devem ser exaustivos e incluir o cruzamento de informações, nomeadamente com os dados do sistema integrado de gestão e de controlo previsto no Título V, Capítulo II, Título VI, Capítulo II e nos artigos 47.º, 61.º e 102.º, n.º 3, do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0008)).
+Os controlos administrativos devem ser exaustivos e incluir o cruzamento de informações, nomeadamente com os dados do sistema integrado de gestão e de controlo previsto no Título V, Capítulo II, Título VI, Capítulo II e nos artigos 47.º, 61.º e 102.º, n.º 3, do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0008)).
 
 Com base numa análise de riscos em conformidade com o artigo 24.º, n.º 1, do presente regulamento, as autoridades competentes devem efetuar controlos no local por amostragem, para cada ação, em relação a, pelo menos, 5 % dos pedidos de ajuda. A amostra deve representar também, no mínimo, 5 % dos montantes das ajudas para cada ação.
 

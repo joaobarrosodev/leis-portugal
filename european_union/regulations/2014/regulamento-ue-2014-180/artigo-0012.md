@@ -4,4 +4,4 @@ Na medida do estritamente necessário para evitar perturbações no mercado da r
 
 As autoridades competentes devem informar sem demora a Comissão dos casos de aplicação do presente artigo.
 
-A notificação mencionada no presente artigo deve ser efetuada nos termos do Regulamento Delegado (UE) 2017/1183 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0005)) e do Regulamento de Execução (UE) 2017/1185 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0006)).
+A notificação mencionada no presente artigo deve ser efetuada nos termos do Regulamento Delegado (UE) 2017/1183 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0005)) e do Regulamento de Execução (UE) 2017/1185 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0006)).

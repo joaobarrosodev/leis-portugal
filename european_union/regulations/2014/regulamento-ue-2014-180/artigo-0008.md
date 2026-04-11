@@ -12,9 +12,9 @@ ii) certificado de origem de produtos originários de países terceiros;
 
 b) Relativamente ao certificado de ajuda:
 
-i) meios de prova do estatuto aduaneiro de mercadorias UE a que se refere o artigo 199.º, n.º 1, alínea b), do Regulamento de Execução (UE) 2015/2447 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0003)); ou
+i) meios de prova do estatuto aduaneiro de mercadorias UE a que se refere o artigo 199.º, n.º 1, alínea b), do Regulamento de Execução (UE) 2015/2447 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0003)); ou
 
-ii) declaração do tipo CO, nos termos do título VIII, capítulos 2 e 3, do Regulamento Delegado (UE) 2015/2446 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0004)), em conformidade com os elementos de dados n.º 1/1, 1/2 e 1/3 referidos no quadro dos requisitos em matéria de dados do anexo B, título I, capítulo 3, secção 1, desse regulamento.
+ii) declaração do tipo CO, nos termos do título VIII, capítulos 2 e 3, do Regulamento Delegado (UE) 2015/2446 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0004)), em conformidade com os elementos de dados n.º 1/1, 1/2 e 1/3 referidos no quadro dos requisitos em matéria de dados do anexo B, título I, capítulo 3, secção 1, desse regulamento.
 
 Os documentos de acompanhamento podem revestir a forma de mensagem eletrónica. Caso as autoridades que procedem à verificação não disponham de acesso ao sistema de TI que gere e produz o documento eletrónico, o mesmo deve ser substituído por cópia devidamente autenticada ou por cópia impressa do seu equivalente eletrónico autenticado.
 

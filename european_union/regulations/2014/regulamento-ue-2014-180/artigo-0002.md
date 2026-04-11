@@ -2,9 +2,9 @@
 
 1. Para efeitos do artigo 12.º, n.º 1, do Regulamento (UE) n.º 228/2013, os produtos sujeitos à apresentação de certificado de importação estão isentos de direitos de importação mediante apresentação do mesmo.
 
-2. O certificado de importação deve ser elaborado em conformidade com o modelo constante do anexo I do Regulamento de Execução (UE) 2016/1239 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0001)).
+2. O certificado de importação deve ser elaborado em conformidade com o modelo constante do anexo I do Regulamento de Execução (UE) 2016/1239 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
-São aplicáveis, *mutatis mutandis*, sem prejuízo do disposto no presente regulamento, o artigo 4.º do Regulamento Delegado (UE) 2016/1237 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0002)), bem como os artigos 2.º e 3.º, o artigo 4.º, n.º 1, os artigos 5.º e 7.º, e os artigos 13.º a 16.º do Regulamento de Execução (UE) 2016/1239.
+São aplicáveis, *mutatis mutandis*, sem prejuízo do disposto no presente regulamento, o artigo 4.º do Regulamento Delegado (UE) 2016/1237 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0002)), bem como os artigos 2.º e 3.º, o artigo 4.º, n.º 1, os artigos 5.º e 7.º, e os artigos 13.º a 16.º do Regulamento de Execução (UE) 2016/1239.
 
 A tolerância negativa especificada no artigo 5.º, n.º 4, do Regulamento Delegado (UE) 2016/1237 e no artigo 8.º, n.º 1, do Regulamento de Execução (UE) 2016/1239 é aplicável *mutatis mutandis*.
 

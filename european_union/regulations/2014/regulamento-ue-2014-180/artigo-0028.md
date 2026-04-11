@@ -1,5 +1,5 @@
 ###### Artigo 28.º — Recuperação de pagamentos indevidos e penalização
 
-1. Em caso de pagamento indevido, aplica-se, *mutatis mutandis*, o artigo 7.º do Regulamento de Execução (UE) n.º 809/2014 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/8ff3244d-7d61-11ee-99ba-01aa75ed71a1.0008.02/DOC_1#E0009)).
+1. Em caso de pagamento indevido, aplica-se, *mutatis mutandis*, o artigo 7.º do Regulamento de Execução (UE) n.º 809/2014 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/d5208230-641e-11f1-9b18-01aa75ed71a1.0020.02/DOC_1#E0009)).
 
 2. Se o pagamento indevido resultar de falsas declarações, de documentos falsos ou de negligência grave do requerente da ajuda, deve ser aplicada uma penalização igual ao montante indevidamente pago, acrescido de juros calculados em conformidade com o artigo 7.º, n.º 2, do Regulamento de Execução (UE) n.º 809/2014.
