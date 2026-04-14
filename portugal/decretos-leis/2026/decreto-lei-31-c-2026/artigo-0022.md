@@ -13,3 +13,7 @@ b) Quadro de pessoal, discriminado por secções;
 c) Critérios para seleção dos trabalhadores a abranger;
 
 d) Número e categorias profissionais dos trabalhadores a abranger.
+
+4 - Nos termos do presente artigo, a compensação retributiva a que trabalhador tem direito corresponde a 100 % da sua retribuição normal ilíquida, sendo paga pelo empregador, até ao limite de três vezes a remuneração mínima mensal garantida.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2026](https://diariodarepublica.pt/dr/detalhe/lei/12-2026-1084346068), publicado em 2026-04-14.

@@ -58,6 +58,8 @@
 
 [Artigo 22.º — Regime simplificado de redução ou suspensão de atividade em situação de crise empresarial](artigo-0022.md)
 
+[Artigo 22.º-A — Pagamento da compensação retributiva](artigo-0022-a.md)
+
 ### CAPÍTULO IV — Apoios no domínio do emprego e formação profissional aos trabalhadores dependentes e independentes
 
 [Artigo 23.º — Âmbito de aplicação](artigo-0023.md)
@@ -87,6 +89,8 @@
 [Artigo 35.º — Cumulação de apoios](artigo-0035.md)
 
 [Artigo 36.º — Execução e avaliação](artigo-0036.md)
+
+[Artigo 36.º-A — Transparência e acompanhamento](artigo-0036-a.md)
 
 [Artigo 37.º — Prioridade nas medidas ativas de emprego](artigo-0037.md)
 
