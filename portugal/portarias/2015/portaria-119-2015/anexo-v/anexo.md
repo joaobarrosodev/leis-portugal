@@ -46,4 +46,6 @@ AdSA02 Judia (505/68), AdSA03 Moinho Novo (505/69), AdSA04 Várzea (505/171), Ad
 | 35... | - 58668,60 | - 173907,43 |
 | 36... | - 58450,62 | - 173171,46 |
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 158/2026/1 - Diário da República n.º 71/2026, Série I de 2026-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/158-2026-1084345990), em vigor a partir de 2026-04-14.
+
 > Alterado pelo/a ANEXO V do/a [Portaria n.º 137/2023 - Diário da República n.º 100/2023, Série I de 2023-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/137-2023-213435108), em vigor a partir de 2023-05-25

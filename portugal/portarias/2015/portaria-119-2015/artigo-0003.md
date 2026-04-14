@@ -81,3 +81,5 @@ h) Instalação de coletores de águas residuais e estações de tratamento de �
 i) Fossas sépticas deverão ser do tipo estanque, respeitando rigorosos critérios de estanquicidade;
 
 j) Fossas sépticas existentes de outro tipo, com órgão de infiltração no solo, ou descarga na linha de água, deverão tendencialmente ser substituídas por outras do tipo estanque, ou mediante ligação obrigatória à rede de saneamento pública, desde que disponível.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 158/2026/1 - Diário da República n.º 71/2026, Série I de 2026-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/158-2026-1084345990), em vigor a partir de 2026-04-14.

@@ -31,3 +31,5 @@ iii) AdSA09 - Porto Peixe - JK4 (505/175).
 3 - A zona de proteção alargada às captações de abastecimento público, inclui a zona de proteção e recarga do Sistema Aquífero.
 
 4 - Face às características hidrogeológicas da massa de água e à pressão antropogénica associada à atividade industrial da região envolvente, é considerado impacte significativo na massa de água a diminuição da qualidade da água e a alteração das condições de pressão do aquífero profundo, que lhe conferem as condições de artesianismo repuxante, que são essenciais para a manutenção do equilíbrio da interface água doce-água salgada, que garante as condições de proteção natural e que salvaguardam o avanço da cunha salina.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 158/2026/1 - Diário da República n.º 71/2026, Série I de 2026-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/158-2026-1084345990), em vigor a partir de 2026-04-14.

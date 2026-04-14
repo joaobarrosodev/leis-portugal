@@ -7,3 +7,5 @@
 3 - Na zona de proteção especial, nos termos do n.º 7 do artigo 3.º do Decreto-Lei n.º 382/99, de 22 de setembro, são interditas novas captações de água no aquífero profundo para uso distinto de abastecimento público.
 
 4 - Na zona de proteção especial são condicionadas, nos termos do n.º 7 do artigo 6.º do Decreto-Lei n.º 382/99, de 22 de setembro, ficando sujeitas a emissão de título de utilização dos recursos hídricos as captações de água subterrânea independentemente da potência de extração.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 158/2026/1 - Diário da República n.º 71/2026, Série I de 2026-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/158-2026-1084345990), em vigor a partir de 2026-04-14.

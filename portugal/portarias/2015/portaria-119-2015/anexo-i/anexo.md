@@ -17,4 +17,6 @@ Coordenadas das captações
 |  | AdSA09 (505/175)... | - 56771,14 | - 174722,26 |
 | Nota. - As coordenadas das captações e dos vértices encontram-se no sistema de coordenadas EPSG 3763 (PT - TM06/ETRS89, origem no ponto central). |  |  |  |
 
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 158/2026/1 - Diário da República n.º 71/2026, Série I de 2026-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/158-2026-1084345990), em vigor a partir de 2026-04-14.
+
 > Alterado pelo/a ANEXO I do/a [Portaria n.º 137/2023 - Diário da República n.º 100/2023, Série I de 2023-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/137-2023-213435108), em vigor a partir de 2023-05-25

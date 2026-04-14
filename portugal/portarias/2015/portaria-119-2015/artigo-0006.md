@@ -19,3 +19,5 @@ c) Valor de alerta igual a 75 % dos valores indicativos de qualidade da água;
 d) Posição da interface água doce e água salgada;
 
 4 - Os dados do Relatório previsto no número anterior devem ser disponibilizados em formato (.xls), correspondendo à série de dados, com indicação do método analítico, limite de quantificação, incerteza de medição, e limite de deteção, conformes ao disposto no Decreto-Lei n.º 83/2011, de 20 de junho.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 158/2026/1 - Diário da República n.º 71/2026, Série I de 2026-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/158-2026-1084345990), em vigor a partir de 2026-04-14.

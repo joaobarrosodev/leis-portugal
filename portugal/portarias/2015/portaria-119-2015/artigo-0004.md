@@ -31,3 +31,5 @@ b) As oficinas, estações de serviço de automóveis, postos de abastecimento, 
 i) Impermeabilização do solo sob as zonas afetas à manutenção, reparação e circulação de automóveis e aeronaves, bem como as zonas de armazenamento de óleos e lubrificantes, devendo, em qualquer caso, ser garantida a recolha e ou tratamento de efluentes;
 
 ii) Implementação de sistemas de controlo e deteção de fugas no caso de depósitos enterrados de combustível.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 158/2026/1 - Diário da República n.º 71/2026, Série I de 2026-04-13](https://diariodarepublica.pt/dr/detalhe/portaria/158-2026-1084345990), em vigor a partir de 2026-04-14.
