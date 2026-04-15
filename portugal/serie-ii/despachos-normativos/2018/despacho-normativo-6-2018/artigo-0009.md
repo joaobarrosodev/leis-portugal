@@ -28,11 +28,13 @@ c) O número de cartão de utente de saúde ou beneficiário, a identificação 
 
 d) O NISS das crianças e alunos beneficiários da prestação social de abono de família que seja pago pela Segurança Social;
 
-e) Os dados relativos à composição do agregado familiar por último validados pela Autoridade Tributária e Aduaneira, nos casos em que a matrícula se processa ao abrigo do previsto na subalínea iv) da alínea a) do n.º 1 do artigo 2.º ou que se pretendam mobilizar como critérios de seriação as prioridades previstas nas alíneas c) do n.º 2 do artigo 10.º, c) do n.º 1 do artigo 11.º e b) do n.º 1 do artigo 12.º
+e) Os dados relativos à composição do agregado familiar por último validados pela Autoridade Tributária e Aduaneira, nos casos em que a matrícula se processa ao abrigo do previsto na subalínea iv) da alínea a) do n.º 1 do artigo 2.º ou que se pretendam mobilizar como critérios de seriação as prioridades previstas nas alíneas c) do n.º 2 do artigo 10.º, c) do n.º 1 do artigo 11.º e c) do n.º 1 do artigo 12.º
 
-9 - Quando a renovação de matrícula não tiver lugar nos prazos fixados no despacho referido no n.º 1 do artigo 6.º, nos casos de transição de ciclo e de transferência de estabelecimento de educação e de ensino, o estabelecimento frequentado no ano anterior pelo aluno comunica esse facto aos serviços competentes do Ministério da Educação, Ciência e Inovação.
+9 - Quando a renovação de matrícula não tiver lugar nos prazos fixados no despacho referido no n.º 1 do artigo 6.º, nos casos de transição de ciclo e de transferência de estabelecimento de educação e de ensino, o estabelecimento frequentado no ano anterior pelo aluno comunica esse facto aos serviços competentes da AGSE, I. P.
 
 10 - Mediante a comunicação prevista no número anterior, os referidos serviços decidem a colocação administrativa do aluno, sem prejuízo do cumprimento do disposto na alínea a) do n.º 2 e no n.º 3 do artigo 44.º da Lei n.º 51/2012, de 5 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 7/2026 - Diário da República n.º 72/2026, Série II de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-2026-1084805719), em vigor a partir de 2026-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 

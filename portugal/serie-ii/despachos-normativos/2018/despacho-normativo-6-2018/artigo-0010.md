@@ -14,7 +14,7 @@ a) 1.ª prioridade - crianças com necessidades educativas específicas, de acor
 
 b) 2.ª prioridade - filhos de mães e pais estudantes menores, nos termos previstos no artigo 4.º da Lei n.º 90/2001, de 20 de agosto, na sua redação atual;
 
-c) 3.ª prioridade - crianças com irmãos ou outras crianças e jovens que, comprovadamente, pertençam ao mesmo agregado familiar e estejam a frequentar o estabelecimento de educação e de ensino pretendido no ano letivo a que respeita a matrícula, nos termos previstos no n.º 4 do artigo 2.º;
+c) 3.ª prioridade - crianças com irmãos ou outras crianças e jovens que, comprovadamente, pertençam ao mesmo agregado familiar e estejam a frequentar o agrupamento de escolas pretendido no ano letivo a que respeita a matrícula, nos termos previstos no n.º 4 do artigo 2.º;
 
 d) 4.ª prioridade - crianças beneficiárias de ASE cujos encarregados de educação residam, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
 
@@ -27,6 +27,10 @@ g) 7.ª prioridade - crianças cujos encarregados de educação desenvolvam a su
 h) 8.ª prioridade - crianças mais velhas, contando-se a idade, para o efeito, sucessivamente em anos, meses e dias.
 
 3 - Na renovação de matrícula na educação pré-escolar é dada prioridade às crianças que no ano anterior frequentaram o estabelecimento de educação e de ensino que pretendem frequentar, aplicando-se sucessivamente as prioridades definidas nos números anteriores.
+
+4 ― Durante a prestação de serviço efetivo, os menores a cargo de militares em regime de contrato, de contrato especial ou de voluntariado têm direito a um contingente de 5 % das vagas existentes nos estabelecimentos das redes pública e privada protocolada da educação pré-escolar, nos termos do artigo 30.º do anexo ao Decreto-Lei n.º 76/2018, de 11 de outubro, devendo o encarregado de educação comprovar, no ato de matrícula, a sua situação profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 7/2026 - Diário da República n.º 72/2026, Série II de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-2026-1084805719), em vigor a partir de 2026-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 

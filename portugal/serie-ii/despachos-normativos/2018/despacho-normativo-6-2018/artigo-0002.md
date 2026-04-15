@@ -34,9 +34,11 @@ h) ‘Crianças/alunos beneficiários de ação social escolar (ASE)’ - todos 
 
 2 - O encarregado de educação não pode ser alterado no decurso do ano letivo, salvo casos excecionais devidamente justificados e comprovados.
 
-3 - No caso do disposto na subalínea iv) da alínea a) do n.º 1, as prioridades estabelecidas nas alíneas d), e), f) e g) do n.º 2 do artigo 10.º, d), e), f) e h) do n.º 1 do artigo 11.º e c), d), f) e h) do n.º 1 do artigo 12.º só são operativas na condição de o aluno efetivamente residir com o encarregado de educação, o que deverá ser comprovado mediante os últimos dados relativos à composição do agregado familiar validados pela Autoridade Tributária e Aduaneira, a apresentar no ato de matrícula e nas renovações de matrícula que envolvam transição de ciclo ou transferência de estabelecimento.
+3 - No caso do disposto na subalínea iv) da alínea a) do n.º 1, as prioridades estabelecidas nas alíneas d), e), f) e g) do n.º 2 do artigo 10.º, d), e), f) e h) do n.º 1 do artigo 11.º e d), e), f) e g) do n.º 1 do artigo 12.º só são operativas na condição de o aluno efetivamente residir com o encarregado de educação, o que deverá ser comprovado mediante os últimos dados relativos à composição do agregado familiar validados pela Autoridade Tributária e Aduaneira, a apresentar no ato de matrícula e nas renovações de matrícula que envolvam transição de ciclo ou transferência de estabelecimento.
 
-4 - As prioridades estabelecidas nas alíneas c) do n.º 2 do artigo 10.º, c) do n.º 1 do artigo 11.º e b) do n.º 1 do artigo 12.º só são operativas se se demonstrar, nos termos do número anterior, que os irmãos e as outras crianças ou jovens pertencem ao mesmo agregado familiar.
+4 - As prioridades estabelecidas nas alíneas c) do n.º 2 do artigo 10.º, c) do n.º 1 do artigo 11.º e c) do n.º 1 do artigo 12.º só são operativas se se demonstrar, nos termos do número anterior, que os irmãos e as outras crianças ou jovens pertencem ao mesmo agregado familiar.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 7/2026 - Diário da República n.º 72/2026, Série II de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-2026-1084805719), em vigor a partir de 2026-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 

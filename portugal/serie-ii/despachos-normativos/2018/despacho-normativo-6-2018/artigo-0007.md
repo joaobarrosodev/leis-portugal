@@ -1,10 +1,16 @@
 ###### Artigo 7.º — Apresentação do pedido
 
-1 - O pedido de matrícula é apresentado, preferencialmente, via Internet na aplicação Portal das Matrículas (portaldasmatriculas.edu.gov.pt), com o recurso a uma das seguintes formas de autenticação: cartão de cidadão, chave móvel digital ou credenciais de acesso ao Portal das Finanças.
+1 ― O pedido de matrícula junto dos estabelecimentos de educação e de ensino públicos é apresentado, preferencialmente, via Internet na aplicação Portal das Matrículas (portaldasmatriculas.edu.gov.pt), com o recurso a uma das seguintes formas de autenticação:
+
+a) Cartão de Cidadão;
+
+b) Chave Móvel Digital;
+
+c) Credenciais de acesso ao portal eletrónico da Autoridade Tributária e Aduaneira.
 
 2 - Não sendo possível cumprir o disposto no número anterior, o pedido de matrícula pode ser apresentado de modo presencial nos serviços competentes do estabelecimento de educação e de ensino da área da residência do aluno, independentemente das preferências manifestadas para a frequência, procedendo esses serviços ao registo eletrónico da matrícula na aplicação informática referida no número anterior ou noutra indicada pelo Ministério da Educação, Ciência e Inovação.
 
-3 - No ato de matrícula, o encarregado de educação ou o aluno, quando maior, indica, por ordem de preferência, cinco estabelecimentos de educação e de ensino cuja escolha de frequência é a pretendida ou todos os estabelecimentos existentes, no caso de municípios com uma menor oferta de estabelecimentos de educação e de ensino, sem prejuízo do disposto nos n.os 11 e 12.
+3 ― No ato de matrícula, o encarregado de educação ou o aluno, quando maior, indica, obrigatoriamente, por ordem de preferência, cinco estabelecimentos de educação e de ensino cuja escolha de frequência é a pretendida ou todos os estabelecimentos existentes, no caso de municípios com uma menor oferta de estabelecimentos de educação e de ensino, sem prejuízo do disposto nos n.os 11 e 12.
 
 4 - Para os efeitos previstos no número anterior, devem os estabelecimentos de educação e de ensino informar previamente os alunos ou os encarregados de educação da rede e oferta educativa existente.
 
@@ -24,7 +30,11 @@
 
 12 - A matrícula considera-se condicional, só se tornando definitiva quando estiver concluído o processo de distribuição das crianças e dos alunos pelos estabelecimentos de educação e de ensino.
 
-13 - A matrícula efetuada no ensino secundário nos termos do n.º 6 só se torna definitiva quando estiver concluído o processo de concessão de equivalência de habilitações estrangeiras, cujo pedido é efetuado nos termos do artigo 7.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2005-469001"><u>Decreto-Lei n.º 227/2005</u></a>, de 28 de dezembro.
+13 - A matrícula efetuada no ensino secundário nos termos do n.º 6 só se torna definitiva quando estiver concluído o processo de concessão de equivalência de habilitações estrangeiras, cujo pedido é efetuado nos termos do artigo 7.º do
+
+Decreto-Lei n.º 227/2005
+
+, de 28 de dezembro.
 
 14 - Quando o estabelecimento de educação e de ensino pretendido não for aquele que serve a respetiva área de residência e neste também for disponibilizada vaga na oferta educativa pretendida, o encarregado de educação ou o aluno suportam a expensas próprias os encargos ou o acréscimo de encargos que daí possam resultar, designadamente com a deslocação do aluno, salvo se for diferente a prática das autarquias locais envolvidas.
 
@@ -50,7 +60,13 @@ g) O número de identificação da Segurança Social (NISS).
 
 18 - O disposto no número anterior está sujeito aos limites constitucionais e legais, designadamente ao previsto na legislação sobre proteção de dados pessoais, no que diz respeito ao acesso e tratamento desses dados.
 
-19 - A prestação de falsas declarações no ato de matrícula ou da sua renovação implica a revisão do processo de seriação e nova aplicação das regras de prioridade, para efeitos da ocupação das vagas existentes nos estabelecimentos de educação e de ensino, sem prejuízo do disposto no artigo 13.º do <a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2012-179057"><u>Decreto-Lei n.º 176/2012</u></a>, de 2 de agosto, na sua redação atual.
+19 - A prestação de falsas declarações no ato de matrícula ou da sua renovação implica a revisão do processo de seriação e nova aplicação das regras de prioridade, para efeitos da ocupação das vagas existentes nos estabelecimentos de educação e de ensino, sem prejuízo do disposto no artigo 13.º do
+
+Decreto-Lei n.º 176/2012
+
+, de 2 de agosto, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 7/2026 - Diário da República n.º 72/2026, Série II de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-2026-1084805719), em vigor a partir de 2026-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 

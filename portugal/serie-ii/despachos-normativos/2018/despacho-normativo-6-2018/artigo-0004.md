@@ -22,7 +22,7 @@ b) Renovação de matrícula.
 
 9 - A frequência de estabelecimentos de ensino particular e cooperativo com contrato de associação, na parte do apoio financeiro outorgado pelo Estado, é a correspondente à área geográfica de implantação da oferta abrangida pelo respetivo contrato, sem prejuízo da possibilidade de frequência por alunos de área geográfica diferente, quando não sejam preenchidas todas as vagas das turmas financiadas.
 
-10 - A frequência de estabelecimentos de ensino particular e cooperativo com contrato de associação por alunos de área geográfica diferente da abrangida pelo respetivo contrato é comunicada à DGEstE, nos termos da alínea h) do n.º 1 do artigo 14.º da Portaria n.º 172-A/2015, de 5 de junho, na sua redação atual.
+10 ― A frequência de estabelecimentos de ensino particular e cooperativo com contrato de associação por alunos de área geográfica diferente da abrangida pelo respetivo contrato é comunicada à AGSE, I. P., nos termos da alínea h) do n.º 1 do artigo 14.º da Portaria n.º 172-A/2015, de 5 de junho, na sua redação atual.
 
 11 - Da aplicação da parte final do n.º 9 não pode resultar a recusa de matrícula a aluno da área geográfica de implantação da oferta abrangida pelo contrato de associação.
 
@@ -33,6 +33,8 @@ b) Renovação de matrícula.
 14 - A matrícula das crianças que completem os seis anos de idade entre 16 de setembro e 31 de dezembro torna-se definitiva quando é disponibilizada vaga no 1.º ciclo num estabelecimento de educação e de ensino pretendido para a frequência pelo encarregado de educação, não sendo possível a sua anulação após o ingresso do candidato na escolaridade obrigatória.
 
 15 - O membro do Governo responsável pela área da educação, ciência e inovação pode autorizar a revogação do ato de matrícula ou da sua renovação em situações excecionais, com a devida fundamentação, nos termos do disposto no Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual, designadamente no caso de alunos a frequentar a escolaridade obrigatória que passem a residir no estrangeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 7/2026 - Diário da República n.º 72/2026, Série II de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-2026-1084805719), em vigor a partir de 2026-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 

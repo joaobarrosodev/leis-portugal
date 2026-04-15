@@ -6,7 +6,7 @@ a) 1.ª prioridade - alunos com necessidades educativas específicas, de acordo 
 
 b) 2.ª prioridade - alunos que, no ano letivo anterior, tenham frequentado a educação pré-escolar ou o ensino básico no mesmo agrupamento de escolas;
 
-c) 3.ª prioridade - alunos com irmãos ou outras crianças e jovens que, comprovadamente, pertençam ao mesmo agregado familiar e estejam a frequentar o estabelecimento de educação e de ensino pretendido no ano letivo a que respeita a matrícula, nos termos previstos no n.º 4 do artigo 2.º;
+c) 3.ª prioridade - alunos com irmãos ou outras crianças e jovens que, comprovadamente, pertençam ao mesmo agregado familiar e estejam a frequentar o agrupamento de escolas pretendido no ano letivo a que respeita a matrícula, nos termos previstos no n.º 4 do artigo 2.º;
 
 d) 4.ª prioridade - alunos beneficiários de ASE cujos encarregados de educação residam, comprovadamente, na área de influência do estabelecimento de educação e de ensino pretendido;
 
@@ -21,6 +21,8 @@ h) 8.ª prioridade - alunos cujos encarregados de educação desenvolvam a sua a
 i) 9.ª prioridade - alunos mais velhos, no caso de matrícula, e mais novos, quando se trate da sua renovação, à exceção de alunos em situação de retenção que já iniciaram o ciclo de estudos no estabelecimento de educação e de ensino.
 
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 7/2026 - Diário da República n.º 72/2026, Série II de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-2026-1084805719), em vigor a partir de 2026-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 

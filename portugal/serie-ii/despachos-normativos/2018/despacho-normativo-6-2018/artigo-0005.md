@@ -52,6 +52,12 @@ b) Ao ensino presencial para a itinerância.
 
 14 - A matrícula noutras ofertas educativas ou formativas obedece ao disposto no presente despacho normativo, sem prejuízo do previsto em disposições legais que lhes sejam especificamente aplicáveis.
 
+15 ― A garantia de transferência escolar dos filhos de qualquer dos cônjuges ou de pessoa com quem viva em união de facto de trabalhadores médicos que sejam colocados em zonas carenciadas, nos termos da alínea a) do n.º 3 do artigo 2.º do Decreto-Lei n.º 101/2015, de 4 de junho, na sua redação atual, aplica-se aos estabelecimentos de educação e de ensino em cuja área de influência os encarregados de educação residam ou desenvolvam a sua atividade profissional.
+
+16 - A garantia de transferência escolar dos filhos de qualquer dos cônjuges, ou de pessoa com quem viva em união de facto de educadores de infância e de professores dos ensinos básico e secundário deslocados que se encontrem colocados em agrupamentos de escolas ou em escolas não agrupadas inseridos no âmbito geográfico dos quadros de zona pedagógica que sejam considerados carenciados, aplica-se aos estabelecimentos de educação e de ensino em cuja área de influência os encarregados de educação residam ou desenvolvam a sua atividade profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 7/2026 - Diário da República n.º 72/2026, Série II de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/7-2026-1084805719), em vigor a partir de 2026-04-15.
+
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 2-B/2025 - Diário da República n.º 57/2025, Suplemento, Série II de 2025-03-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-b-2025-912066255), em vigor a partir de 2025-03-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 10-B/2021 - Diário da República n.º 72/2021, 2º Suplemento, Série II de 2021-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-b-2021-161433525), em vigor a partir de 2021-04-15.
