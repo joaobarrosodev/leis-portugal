@@ -82,7 +82,7 @@
 
 32 - Pelo acesso em linha por parte das entidades responsáveis pelas bases de dados do dispositivo electrónico de matrícula às bases de dados do registo automóvel, o montante decorrente do n.º 5.3.2.5 do artigo 25.º terá um limite mensal fixado por despacho do membro do Governo responsável pela área da Justiça.
 
-33 - Os emolumentos previstos nos n.os 2.1, 2.12, 2.16.2, 2.17, 3, 4, 5 e 12 do artigo 21.º, bem como o emolumento previsto nos n.os 7.7, 7.7.1, 7.7.2 e 7.7.3 do artigo 27.º, são reduzidos em 65 % quando o facto respeite apenas a prédios rústicos de valor inferior a (euro) 10 000.
+33 - Os emolumentos previstos nos n.os 2.1, 2.12, 2.16.2, 2.17, 3, 4, 5, 12, 22 e 23 do artigo 21.º, bem como o emolumento previsto nos n.os 7.7, 7.7.1, 7.7.2 e 7.7.3 do artigo 27.º, são reduzidos em 65 % quando o facto respeite apenas a prédios rústicos de valor inferior a 10 000 €.
 
 33.1 - Os emolumentos devidos pelo procedimento especial de transmissão, oneração e registo previstos no artigo 27.º-A, n.os 1 e 2, são reduzidos em 50 % quando respeitem apenas a prédios rústicos de valor inferior a (euro) 10 000.
 
@@ -119,6 +119,8 @@ a) € 112,50, se apenas for registado um facto;
 b) € 225, se for registado mais do que um facto.
 
 > Nota: [Artigo 25.º, Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527) O disposto nos n.os 21 e 25 do artigo 28.º do Regulamento Emolumentar dos Registos e do Notariado, entra em vigor, respectivamente, no dia 31 de outubro e no dia 1 de outubro de 2007.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48-D/2024 - Diário da República n.º 147/2024, Suplemento, Série I de 2024-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-d-2024-874170160), em vigor a partir de 2024-08-01, produz efeitos a partir de 2024-08-01
 

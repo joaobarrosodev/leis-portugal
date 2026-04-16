@@ -152,6 +152,28 @@ b) Por cada prédio a mais, além do primeiro, adjudicado a cada partilhante - (
 
 21 - Pelo procedimento extraordinário de regularização da situação jurídico-registral dos bens do Estado, dos institutos públicos, das regiões autónomas e das autarquias locais - (euro) 550,00.
 
+22 - Procedimento especial de justificação, incluindo todos os atos de registo realizados em consequência do mesmo:
+
+22.1 - Pelo processo - 200 €;
+
+22.2 - Pela dedução de oposição - 100 €.
+
+22.3 - Se o processo abranger mais do que um prédio, acresce 50 € por cada prédio a mais, até ao limite previsto no n.º 1.2.
+
+22.4 - No caso de indeferimento liminar do pedido é devolvida a quantia cobrada, com exceção de valor igual ao da recusa.
+
+23 - Procedimento especial de registo, incluindo todos os atos de registo realizados em consequência do mesmo:
+
+23.1 - Pelo processo - 250 €.
+
+23.2 - Se o processo abranger mais do que um prédio, acresce 50 € por cada prédio a mais, até ao limite previsto no n.º 1.2.
+
+23.3 - Pelo suprimento oficioso de deficiências que ocorra no âmbito do procedimento especial de registo - 30 €.
+
+23.4 - No caso de o procedimento ser declarado findo é devolvida a quantia cobrada, com exceção de valor igual ao da recusa.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
+
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 51/2017 - Diário da República n.º 101/2017, Série I de 2017-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2017-107078023), em vigor a partir de 2017-05-30
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
