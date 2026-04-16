@@ -8,4 +8,10 @@ b) «Pessoas que tenham superado situação de deficiência», pessoas que compr
 
 c) «Pessoas que tenham mitigado situações de risco agravado de saúde ou de deficiência», pessoas que se encontrem a realizar tratamentos comprovadamente capazes de limitar significativa e duradouramente os efeitos da sua situação de risco agravado de saúde ou de deficiência;
 
-d) «Consumidor», pessoas na aceção da alínea d) do n.º 1 do artigo 4.º do Decreto-Lei n.º 74-A/2017, de 23 de junho, que transpõe parcialmente a Diretiva 2014/17/UE, relativa a contratos de crédito aos consumidores para imóveis destinados a habitação, e da alínea a) do n.º 1 do artigo 4.º do Decreto-Lei n.º 133/2009, de 2 de junho, que transpõe para a ordem jurídica interna a Diretiva 2008/48/CE do Parlamento e do Conselho, de 23 de abril, relativa a contratos de crédito aos consumidores.
+d) «Consumidor», pessoas na aceção da alínea d) do n.º 1 do artigo 4.º do Decreto-Lei n.º 74-A/2017, de 23 de junho, que transpõe parcialmente a Diretiva 2014/17/UE, relativa a contratos de crédito aos consumidores para imóveis destinados a habitação, e da alínea a) do n.º 1 do artigo 4.º do Decreto-Lei n.º 133/2009, de 2 de junho, que transpõe para a ordem jurídica interna a Diretiva 2008/48/CE do Parlamento e do Conselho, de 23 de abril, relativa a contratos de crédito aos consumidores;
+
+e) ‘Protocolo terapêutico’, orientações sistemáticas utilizadas por profissionais de saúde para planear e implementar tratamentos eficazes para diversas condições clínicas, tendo em consideração o tipo de patologia em causa, o seu estádio, o grau de diferenciação celular e a genética, assim como as caraterísticas da pessoa envolvida;
+
+f) ‘Tratamento coadjuvante’, o tratamento administrado que atua como potenciador do tratamento base, quer seja neoadjuvante ou adjuvante, com carácter farmacológico ou não farmacológico.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2026 - Diário da República n.º 53/2026, Série I de 2026-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2026-1073088591), em vigor a partir de 2026-04-16.

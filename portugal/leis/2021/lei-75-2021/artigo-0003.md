@@ -6,10 +6,12 @@ a) Não podem ser sujeitas a um aumento de prémio de seguro ou exclusão de gar
 
 b) Nenhuma informação de saúde relativa à situação médica que originou o risco agravado de saúde ou a deficiência pode ser recolhida ou objeto de tratamento pelas instituições de crédito ou seguradores em contexto pré-contratual.
 
-2 - Nenhuma informação de saúde relativa à situação de risco agravado de saúde ou de deficiência pode ser recolhida pelas instituições de crédito ou seguradores em contexto pré-contratual desde que tenham decorrido, de forma ininterrupta:
+2 - Nenhuma informação de saúde relativa à situação de risco agravado de saúde ou de deficiência pode ser recolhida pelas instituições de crédito, sociedades financeiras, sociedades mútuas, instituições de previdência, instituições de pagamento, instituições de moeda eletrónica, empresas de seguros e distribuidores de seguros em contexto pré-contratual desde que tenham decorrido, de forma ininterrupta:
 
 a) 10 anos desde o término do protocolo terapêutico, no caso de risco agravado de saúde ou deficiência superada;
 
 b) Cinco anos desde o término do protocolo terapêutico, no caso de a patologia superada ter ocorrido antes dos 21 anos de idade;
 
 c) Dois anos de protocolo terapêutico continuado e eficaz, no caso de risco agravado de saúde ou deficiência mitigada.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2026 - Diário da República n.º 53/2026, Série I de 2026-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2026-1073088591), em vigor a partir de 2026-04-16.
