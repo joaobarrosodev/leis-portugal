@@ -1,6 +1,8 @@
 ###### Artigo 69.º
 
-1. O prospecto deve conter as informações necessárias para que os investidores possam formular um juízo fundamentado sobre o investimento que lhes é proposto e, nomeadamente, sobre os riscos a ele inerentes.
+1.
+
+O prospecto deve conter as informações necessárias para que os investidores possam formular um juízo fundamentado sobre o investimento que lhes é proposto e, nomeadamente, sobre os riscos a ele inerentes.
 
 O prospecto deve incluir, independentemente dos instrumentos em que se efectuem investimentos, uma explicação clara e facilmente compreensível do perfil de risco do fundo.
 
@@ -28,6 +30,10 @@ e) As alterações significativas da política de remuneração adotada.
 
 4. O relatório semestral deve conter, pelo menos, as informações previstas nas secções I a IV do esquema B do anexo I. Caso o OICVM tenha pago ou se proponha pagar adiantamentos sobre dividendos, os números devem indicar o resultado deduzido de impostos para o semestre respectivo e os adiantamentos sobre dividendos pagos ou propostos.
 
-5. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as disposições relativas ao conteúdo do prospecto, do relatório anual e do relatório semestral referidos no anexo I, bem como o formato desses documentos.
+5.
+
+A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as disposições relativas ao conteúdo do prospecto, do relatório anual e do relatório semestral referidos no anexo I, bem como o formato desses documentos.
 
 É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+6. A fim de assegurar a aplicação uniforme das normas relativas à denominação do OICVM, a ESMA deve, até 16 de abril de 2026, elaborar orientações para especificar as circunstâncias em que a denominação de um OICVM é incorreta, pouco clara ou suscetível de induzir em erro. Essas orientações devem ter em conta a legislação setorial pertinente. A legislação setorial que estabelece normas para as denominações dos fundos ou a comercialização de fundos prevalece sobre essas orientações.

@@ -16,13 +16,47 @@ ii) para efeitos do presente número, são consideradas carteiras da sociedade g
 
 — outros organismos de investimento colectivo geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação,
 
-iii) independentemente do montante desses requisitos, os fundos próprios da sociedade gestora nunca podem ser inferiores ao montante prescrito no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0006));
+iii) independentemente do montante desses requisitos, os fundos próprios da sociedade gestora nunca podem ser inferiores ao montante prescrito no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0007));
 
-b) A direcção efectiva da sociedade gestora for assegurada por pessoas com idoneidade e experiência comprovadas, nomeadamente tendo em conta o tipo de OICVM gerido pela sociedade gestora; para o efeito, as autoridades competentes devem ser imediatamente informadas da identidade destas pessoas e de todas as que lhes vierem a suceder nas suas funções; a orientação da actividade da sociedade gestora deve ser definida por pelo menos duas pessoas que reúnam as condições acima referidas;
+b) A direção efetiva da sociedade gestora for assegurada por pessoas com idoneidade e experiência suficiente, nomeadamente em relação ao tipo de OICVM geridos pela sociedade gestora, as autoridades competentes forem imediatamente informadas da identidade destas pessoas e de todas as que vierem a suceder-lhes nas suas funções, e a orientação da atividade da sociedade gestora for definida por pelo menos duas pessoas singulares que preencham essas condições, sejam elas empregados a tempo inteiro dessa sociedade gestora ou membros ou membros executivos do órgão de administração da sociedade gestora que se dediquem a tempo inteiro a exercer as atividades dessa sociedade gestora e que estejam domiciliadas na União;
 
-c) O pedido de autorização for acompanhado de um programa de actividades que descreva, pelo menos, a estrutura organizativa da sociedade gestora;
+c) O pedido de autorização for acompanhado de um programa de atividades que descreva, pelo menos, a estrutura organizativa da sociedade gestora e especifique os recursos humanos e técnicos que serão utilizados para a condução da atividade da sociedade gestora e informações sobre as pessoas que dirigem efetivamente as atividades da sociedade gestora, incluindo:
 
-d) A sociedade gestora tiver a sua administração central e a sua sede estatutária no mesmo Estado-Membro.
+i) uma descrição da função, cargo e nível de antiguidade dessas pessoas,
+
+ii) uma descrição dos canais de comunicação de informações e das responsabilidades dessas pessoas dentro e fora da sociedade gestora,
+
+iii) um panorama geral da quantidade de tempo que cada uma dessas pessoas dedica a cada responsabilidade,
+
+iv) informação sobre a forma como sociedade gestora tenciona cumprir as obrigações que sobre ela impendem por força da presente diretiva, bem como nos termos do artigo 3.º, n.º 1, no artigo 6.º, n.º 1, alínea a), e no artigo 13.º, n.º 1, do Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0008)), e uma descrição pormenorizada dos recursos humanos e técnicos adequados a utilizar pela sociedade gestora para esse fim.
+
+d) A sociedade gestora tiver a sua administração central e a sua sede estatutária no mesmo Estado-Membro;
+
+e) Forem prestadas informações pela sociedade gestora sobre os acordos realizados para a delegação e subdelegação de funções em terceiros nos termos do artigo 13.º, incluindo pelo menos o seguinte:
+
+i) a denominação legal e o identificador relevante da sociedade gestora;
+
+ii) para cada delegado:
+
+— a sua denominação legal e o respetivo identificador,
+
+— a sua jurisdição de estabelecimento, e
+
+— se for caso disso, a sua autoridade de supervisão,
+
+iii) uma descrição pormenorizada dos recursos humanos e técnicos empregados pela sociedade gestora para:
+
+— desempenhar as suas funções diárias de gestão de carteiras ou de gestão de riscos, e
+
+— acompanhar a atividade delegada,
+
+iv) relativamente a cada um dos OICVM que gere ou tenciona gerir:
+
+— uma descrição breve da função de gestão de carteiras delegada, nomeadamente se essa delegação constitui uma delegação parcial ou total, e
+
+— uma descrição breve da função de gestão dos riscos delegada, nomeadamente se essa delegação constitui uma delegação parcial ou total,
+
+v) uma descrição das medidas periódicas de diligência devida a aplicar pela sociedade gestora para acompanhar a atividade delegada.
 
 Para os efeitos da alínea a) do primeiro parágrafo, os Estados-Membros podem autorizar as sociedades gestoras a não constituírem até 50 % do montante suplementar de fundos próprios a que se refere a subalínea i) da alínea a) se beneficiarem de uma garantia do mesmo montante prestada por uma instituição de crédito ou uma empresa de seguros com sede estatutária num Estado-Membro, ou num país terceiro desde que esteja sujeita a normas prudenciais que as autoridades competentes considerem equivalentes às previstas na legislação comunitária.
 
@@ -69,3 +103,5 @@ c) Os requisitos aplicáveis aos accionistas e sócios que detenham participaç�
 A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para a notificação e a transmissão das informações a que se referem as alíneas a) e b) do primeiro parágrafo.
 
 É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o terceiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
+
+7. Os Estados-Membros devem exigir que as sociedades gestoras notifiquem as autoridades competentes do respetivo Estado-Membro de origem, antes da respetiva aplicação, de quaisquer alterações substanciais das condições iniciais de autorização, nomeadamente alterações substanciais das informações prestadas nos termos do presente artigo.

@@ -24,7 +24,7 @@ i) «Relações estreitas», uma situação em que duas ou mais pessoas singular
 
 i) uma participação, ou seja, o facto de deter, directamente ou através de uma relação de controlo, 20 % ou mais dos direitos de voto ou do capital de uma empresa, ou
 
-ii) uma relação de controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0001)) e em todos os casos referidos nos n.^os^ 1 e 2 do artigo 1.º da mesma directiva, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
+ii) uma relação de controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 3, alínea g), do artigo 54.º do Tratado e relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0001)) e em todos os casos referidos nos n.^os^ 1 e 2 do artigo 1.º da mesma directiva, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
 j) «Participação qualificada», qualquer participação directa ou indirecta numa sociedade gestora que represente pelo menos 10 % do capital ou dos direitos de voto ou que permita exercer uma influência significativa na gestão da sociedade gestora em que é detida essa participação;
 
@@ -62,9 +62,11 @@ r) «Fusão nacional», uma fusão entre OICVM estabelecidos no mesmo Estado-Mem
 
 s) «Órgão de administração», o órgão com poderes decisórios finais numa sociedade gestora, numa sociedade de investimento ou num depositário, incluindo as funções de supervisão e de gestão, ou exclusivamente a função de gestão, se as duas funções estiverem separadas. Se, de acordo com o direito nacional, a sociedade gestora, a sociedade de investimento ou o depositário dispuserem de diferentes órgãos com funções específicas, os requisitos estabelecidos na presente diretiva aplicáveis ao órgão de administração ou ao órgão de administração na sua função de supervisão aplicam-se também, ou em alternativa, aos membros dos outros órgãos da sociedade gestora, da sociedade de investimento ou do depositário, aos quais o direito nacional aplicável atribua as responsabilidades respetivas;
 
-t) «Instrumento financeiro», um instrumento financeiro na aceção do anexo I, secção C, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0002));
+t) «Instrumento financeiro», um instrumento financeiro na aceção do anexo I, secção C, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0002));
 
-v) «Contraparte central» ou «CCP», uma CCP na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0003)).
+v) «Contraparte central» ou «CCP», uma CCP na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0003));
+
+u) «Central de valores mobiliários», uma central de valores mobiliários na aceção do artigo 2.º, n.º 1, ponto 1, do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0004));
 
 2. Para efeitos da alínea b) do n.º 1, a actividade habitual de uma sociedade gestora inclui as funções referidas no anexo II.
 
@@ -78,7 +80,7 @@ a) Qualquer filial de uma empresa filial é igualmente considerada filial da emp
 
 b) Uma situação em que duas ou mais pessoas singulares ou colectivas se encontram permanentemente ligadas a uma mesma pessoa através de uma relação de controlo é também considerada como constituindo uma relação estreita entre essas pessoas.
 
-5. Para efeitos da alínea j) do n.º 1, são tomados em consideração os direitos de voto a que se referem os artigos 9.º e 10.º da Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado ([^4^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0004)).
+5. Para efeitos da alínea j) do n.º 1, são tomados em consideração os direitos de voto a que se referem os artigos 9.º e 10.º da Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado ([^5^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0005)).
 
 6. Para efeitos da alínea l) do n.º 1, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE.
 

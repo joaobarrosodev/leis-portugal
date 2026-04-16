@@ -16,7 +16,7 @@ b) 5 % dos seus activos, nos outros casos.
 
 2.
 
-[**►M12**](http://publications.europa.eu/resource/celex/32024L2994) Os Estados-Membros podem elevar o limite de 5 % a que se refere o n.º 1, primeiro parágrafo, até um máximo de 10 %. Nesse caso, contudo, o valor total dos valores mobiliários e dos instrumentos do mercado monetário detidos pelo OICVM em entidades emitentes em que invista mais de 5 % dos seus ativos não poderá ultrapassar 40 % do valor dos ativos do OICVM. Este limite não é aplicável a depósitos ou a transações de derivados com instituições financeiras sujeitas a supervisão prudencial.**◄**
+[**►M13**](http://publications.europa.eu/resource/celex/32024L2994) Os Estados-Membros podem elevar o limite de 5 % a que se refere o n.º 1, primeiro parágrafo, até um máximo de 10 %. Nesse caso, contudo, o valor total dos valores mobiliários e dos instrumentos do mercado monetário detidos pelo OICVM em entidades emitentes em que invista mais de 5 % dos seus ativos não poderá ultrapassar 40 % do valor dos ativos do OICVM. Este limite não é aplicável a depósitos ou a transações de derivados com instituições financeiras sujeitas a supervisão prudencial.**◄**
 
 Não obstante os limites fixados no n.º 1, os OICVM não podem acumular, caso daí resulte um investimento superior a 20 % dos seus activos numa única entidade, nenhum dos seguintes elementos:
 
@@ -30,7 +30,7 @@ c) Exposições resultantes de transações de instrumentos derivados realizadas
 
 4.
 
-Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0021)).
+Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0024)).
 
 Caso um OICVM invista mais de 5 % dos seus activos em obrigações a que se refere o primeiro parágrafo emitidas por um único emitente, o valor total destes investimentos não pode ser superior a 80 % do valor dos activos do OICVM.
 

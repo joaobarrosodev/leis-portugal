@@ -10,7 +10,7 @@ a) Essas funções não forem delegadas no intuito de evitar os requisitos da pr
 
 b) O depositário puder demonstrar que existem razões objetivas para a delegação;
 
-c) O depositário tiver atuado com toda a competência, zelo e diligência na seleção e nomeação dos terceiros nos quais pretende delegar parte das suas funções e continuar a atuar com toda a competência, zelo e diligência na avaliação periódica e no controlo contínuo dos terceiros nos quais tenha delegado parte das suas funções e das disposições por estes tomadas em relação às funções delegadas.
+c) O depositário tiver atuado com toda a competência, zelo e diligência na seleção e nomeação dos terceiros nos quais pretende delegar parte das suas funções, exceto se esse terceiro for uma central de valores mobiliários que atue na qualidade de central de valores mobiliários investidora, na aceção do ato delegado adotado nos termos do artigo 29.º, n.º 3, e do artigo 48.º, n.º 10, do Regulamento (UE) n.º 909/2014, e continuar a atuar com toda a competência, zelo e diligência na avaliação periódica e no controlo contínuo dos terceiros nos quais tenha delegado parte das suas funções e das disposições por estes tomadas em relação às funções delegadas.
 
 3.
 
@@ -38,4 +38,4 @@ b) A sociedade de investimento, ou a sociedade gestora que atua por conta do OIC
 
 O terceiro pode, por sua vez, subdelegar essas funções, respeitando os mesmos requisitos. Nesse caso aplica-se às partes relevantes, com as necessárias adaptações, o artigo 24.º, n.º 2.
 
-4. Para efeitos do presente artigo, a prestação de serviços especificada na Diretiva 98/26/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0014)) pelos sistemas de liquidação de valores mobiliários designados para efeitos da mesma diretiva, ou a prestação de serviços similares pelos sistemas de liquidação de valores mobiliários de países terceiros, não é considerada uma delegação das suas funções de custódia.
+4. Para efeitos do presente artigo, a prestação de serviços por uma central de valores mobiliários que atue na qualidade de central de valores mobiliários emitente, na aceção do ato delegado adotado nos termos do artigo 29.º, n.º 3, e do artigo 48.º, n.º 10, do Regulamento (UE) n.º 909/2014, não é considerada uma delegação das funções de custódia do depositário. Para efeitos do presente artigo, a prestação de serviços por uma central de valores mobiliários que atue na qualidade de central de valores mobiliários investidora, na aceção do referido ato delegado, é considerada uma delegação das funções de custódia do depositário.

@@ -32,6 +32,6 @@ Entende-se por «dirigente» qualquer pessoa que, por força da lei ou dos docum
 
 8.
 
-A fim de assegurar uma harmonização coerente do presente artigo, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada «ESMA») criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/923c8507-fa97-11ef-b7db-01aa75ed71a1.0001.02/DOC_1#E0005)) pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as informações a prestar às autoridades competentes no pedido de autorização de um OICVM.
+A fim de assegurar uma harmonização coerente do presente artigo, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada «ESMA») criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a259068c-0db9-11f1-8870-01aa75ed71a1.0020.03/DOC_1#E0006)) pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as informações a prestar às autoridades competentes no pedido de autorização de um OICVM.
 
 É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

@@ -1,6 +1,8 @@
 ###### Artigo 98.º
 
-1. As autoridades competentes devem ser dotadas de todos os poderes de supervisão e investigação necessários ao exercício das respectivas funções. Esses poderes podem ser exercidos de qualquer dos modos a seguir indicados:
+1.
+
+As autoridades competentes devem ser dotadas de todos os poderes de supervisão e investigação necessários ao exercício das respectivas funções. Esses poderes podem ser exercidos de qualquer dos modos a seguir indicados:
 
 a) Directamente;
 
@@ -10,7 +12,9 @@ c) Sob sua responsabilidade, por delegação em entidades nas quais tenham sido 
 
 d) Mediante pedido às autoridades judiciais competentes.
 
-2. Nos termos do n.º 1, as autoridades competentes têm, pelo menos, poderes para:
+2.
+
+Nos termos do n.º 1, as autoridades competentes têm, pelo menos, poderes para:
 
 a) Aceder a qualquer documento, independentemente da forma que assuma, e receber cópia do mesmo;
 
@@ -41,3 +45,9 @@ k) Revogar a autorização concedida a um OICVM, uma sociedade gestora ou um dep
 l) Efectuar queixas tendo em vista a instauração de acção penal;
 
 m) Permitir a auditores ou peritos a realização de verificações e investigações.
+
+3. As autoridades competentes do Estado-Membro de origem do OICVM podem, se tiverem motivos razoáveis para o fazer, solicitar às autoridades competentes do Estado-Membro de origem do OICVM que exerçam sem demora os seus poderes previstos no n.º 2, não se limitando à alínea j) do referido número, especificando as razões do pedido de forma tão detalhada quanto possível e informando do facto a ESMA e, caso existam potenciais riscos para a estabilidade e a integridade do sistema financeiro, o ESRB.
+
+As autoridades competentes do Estado-Membro de origem do OICVM informam sem demora indevida as autoridades competentes do Estado-Membro de origem do OICVM, a ESMA e, caso existam riscos potenciais para a estabilidade e a integridade do sistema financeiro, o ESRB dos poderes exercidos e das suas conclusões.
+
+4. A ESMA pode solicitar às autoridades competentes que lhe apresentem, sem demora indevida, explicações relativamente a casos específicos que constituam uma ameaça grave para a proteção dos investidores, o funcionamento ordenado e a integridade dos mercados financeiros ou a estabilidade da totalidade ou de parte do sistema financeiro da União.
