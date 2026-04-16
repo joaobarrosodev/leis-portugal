@@ -12,7 +12,7 @@ b) Aos GFIAs que colaboram com um ou mais GFIAs com base num acordo por força d
 
 A presente secção não se aplica caso as empresas não cotadas em questão sejam:
 
-a) Pequenas e médias empresas na acepção do n.º 1 do artigo 2.º do anexo à Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^10^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0010));
+a) Pequenas e médias empresas na acepção do n.º 1 do artigo 2.º do anexo à Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^25^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0025));
 
 b) Entidades com fins específicos que tenham por objectivo comprar, deter ou administrar bens imobiliários.
 

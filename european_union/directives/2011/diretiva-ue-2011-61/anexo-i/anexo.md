@@ -30,4 +30,8 @@ ix) registo e conservação de documentos;
 
 b) Comercialização;
 
-c) Actividades relacionadas com os activos dos FIAs, nomeadamente os serviços necessários para cumprir as obrigações fiduciárias do GFIA, a gestão de instalações, actividades de administração imobiliária, o aconselhamento de empresas sobre a sua estrutura de capital, estratégia comercial e assuntos conexos, aconselhamento e serviços na área das fusões e aquisições de empresas e outros serviços relacionados com a gestão do FIA e das empresas e outros activos em que o mesmo tenha investido.
+c) Actividades relacionadas com os activos dos FIAs, nomeadamente os serviços necessários para cumprir as obrigações fiduciárias do GFIA, a gestão de instalações, actividades de administração imobiliária, o aconselhamento de empresas sobre a sua estrutura de capital, estratégia comercial e assuntos conexos, aconselhamento e serviços na área das fusões e aquisições de empresas e outros serviços relacionados com a gestão do FIA e das empresas e outros activos em que o mesmo tenha investido;
+
+d) Concessão de empréstimos em nome de um FIA;
+
+e) Serviços a entidades com fins específicos de titularização.

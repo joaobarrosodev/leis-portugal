@@ -4,9 +4,19 @@
 
 A ESMA deve igualmente dispor da competência necessária, incluindo a enumeradas no n.º 3 do artigo 48.º, para prosseguir as atribuições que lhe são conferidas pela presente directiva.
 
-2. Todas as pessoas que trabalhem ou tenham trabalhado por conta da ESMA, das autoridades competentes ou de qualquer pessoa na qual a ESMA tenha delegado competência, incluindo auditores ou peritos contratados pela ESMA, ficam sujeitas à obrigação de sigilo profissional. As informações abrangidas pelo sigilo profissional não podem ser divulgadas a qualquer outra pessoa ou autoridade, salvo se tal divulgação for necessária para fins de processo judicial.
+2. Todas as pessoas que trabalhem ou tenham trabalhado para a ESMA, para as autoridades competentes ou para qualquer pessoa na qual a ESMA tenha delegado competência, incluindo auditores ou peritos contratados pela ESMA, ficam sujeitas à obrigação de sigilo profissional. As informações abrangidas pelo sigilo profissional não podem ser divulgadas a qualquer outra pessoa ou autoridade, salvo se tal divulgação for necessária para efeitos de processos judiciais ou em casos abrangidos pelo direito fiscal.
 
-3. Todas as informações trocadas nos termos da presente directiva entre a ESMA, as autoridades competentes, a EBA, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0016)) e o ESRB devem ser consideradas confidenciais, salvo se a ESMA ou a autoridade competente ou outra autoridade ou organismo interessados declararem, no momento da comunicação, que essas informações podem ser divulgadas, ou se essa divulgação for necessária para fins de processo judicial.
+3.
+
+Todas as informações trocadas ao abrigo do presente regulamento entre as autoridades competentes, as Autoridades Europeias de Supervisão e o ESRB são consideradas confidenciais, salvo se:
+
+a) A ESMA ou a autoridade competente ou outra autoridade ou organismo interessados declararem, no momento da comunicação, que essas informações podem ser divulgadas;
+
+b) A divulgação for necessária para efeitos de processos judiciais; ou
+
+c) As informações divulgadas forem utilizadas de forma sumária ou agregada de modo a que não possam ser identificados intervenientes individuais nos mercados financeiros.
+
+O n.º 2 e o primeiro parágrafo do presente número não devem obstar à troca de informações entre as autoridades competentes e as autoridades fiscais situadas no mesmo Estado-Membro. Caso as informações tenham origem noutro Estado-Membro, só podem ser divulgadas nos termos do primeiro período do presente parágrafo com o acordo expresso das autoridades competentes que as divulgaram.
 
 4.
 
@@ -16,7 +26,9 @@ a) Proibir a comercialização na União de unidades de participação ou acçõ
 
 b) Impor aos GFIAs extra-UE restrições relativas à gestão de FIAs, caso se verifique uma excessiva concentração de risco num mercado específico, a nível transfronteiriço;
 
-c) Impor aos GFIAs extra-UE restrições relativas à gestão de FIAs, caso a sua actividade constitua, potencialmente, uma importante fonte de riscos de contraparte para uma instituição de crédito ou outras instituições sistemicamente relevantes.
+c) Impor aos GFIAs extra-UE restrições relativas à gestão de FIAs, caso a sua actividade constitua, potencialmente, uma importante fonte de riscos de contraparte para uma instituição de crédito ou outras instituições sistemicamente relevantes;
+
+d) No interesse dos investidores, em circunstâncias excecionais e após consulta do GFIA, exigir que os GFIAs extra-UE que comercializam na União FIAs por si geridos ou os GFIAs da UE que gerem FIAs extra-UE ativem ou desativem o instrumento de gestão da liquidez referido no anexo V, ponto 1, caso existam riscos para a proteção dos investidores ou para a estabilidade financeira que, numa perspetiva razoável e equilibrada, exijam a referida ativação ou desativação.
 
 5.
 

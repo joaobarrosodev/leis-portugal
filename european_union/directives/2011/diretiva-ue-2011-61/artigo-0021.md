@@ -4,7 +4,9 @@
 
 2. A nomeação do depositário deve ser comprovada por contrato escrito. O contrato deve regular, nomeadamente, o fluxo de informações considerado necessário para permitir ao depositário desempenhar as suas funções no FIA para o qual foi nomeado depositário, nos termos da presente directiva e das demais disposições legais, regulamentares ou administrativas aplicáveis.
 
-3. O depositário deve ter uma das seguintes formas:
+3.
+
+O depositário deve ter uma das seguintes formas:
 
 a) Uma instituição de crédito com sede social na União e autorizada nos termos da Directiva 2006/48/CE;
 
@@ -16,29 +18,53 @@ Apenas no caso dos FIA extra-UE, e sem prejuízo do disposto na alínea b) do n.
 
 Além disso, os Estados-Membros podem permitir que, no caso dos FIAs sem direitos de reembolso que possam ser exercidos durante um período de cinco anos a contar da data do investimento inicial e que, de acordo com a sua política de investimento fundamental, não investem geralmente em activos que tenham de ser mantidos em custódia nos termos da alínea a) do n.º 8, ou investem geralmente em emitentes ou empresas não cotadas, a fim de adquirirem potencialmente o controlo dessas empresas ao abrigo do artigo 26.º, o depositário possa ser uma entidade que desempenha funções de depositário como parte das suas actividades profissionais ou empresariais em relação às quais esteja sujeita a registo profissional obrigatório reconhecido por lei, ou a disposições legais ou regulamentares ou regras de conduta profissional, e que possa dar garantias financeiras e profissionais suficientes de poder desempenhar eficazmente as funções relevantes de depositário e cumprir os compromissos inerentes a essas funções.
 
-4. Para evitar conflitos de interesses entre o depositário, o GFIA e o FIA ou os respectivos investidores:
+4.
+
+Para evitar conflitos de interesses entre o depositário, o GFIA e o FIA ou os respectivos investidores:
 
 a) Os GFIAs não podem ser depositários;
 
 b) Um corretor principal que aja como contraparte dum FIA não pode ser depositário do mesmo FIA, a menos que tenha funcional e hierarquicamente separado o desempenho das suas funções de depositário das suas funções de corretor principal e que os potenciais conflitos de interesses tenham sido devidamente identificados, geridos, acompanhados e divulgados aos investidores do FIA. É permitida a delegação pelo depositário das funções de custódia nesse corretor principal, ao abrigo do n.º 11, se forem cumpridas as condições aplicáveis.
 
-5. O depositário deve estar estabelecido:
+5.
+
+O depositário deve estar estabelecido:
 
 a) No caso dos FIAs da UE, no Estado-Membro de origem do FIA;
 
 b) No caso dos FIAs extra-UE, no país terceiro onde está estabelecido o FIA ou no Estado-Membro de origem do GFIA que gere o FIA ou no Estado-Membro de referência do GFIA que gere o FIA.
 
-6. Sem prejuízo dos requisitos estabelecidos no n.º 3, a nomeação dum depositário estabelecido num país terceiro deve ser sempre sujeita às seguintes condições:
+5-A.
+
+Em derrogação do n.º 5, alínea a), o Estado-Membro de origem de um FIA da UE pode autorizar as suas autoridades competentes a permitir que uma instituição referida no n.º 3, primeiro parágrafo, alínea a), e estabelecida noutro Estado-Membro, seja nomeada depositária, desde que estejam preenchidas as seguintes condições:
+
+a) As autoridades competentes receberam um pedido fundamentado do GFIA para permitir a nomeação de um depositário estabelecido noutro Estado-Membro e esse pedido demonstra a inexistência de serviços de depositário no Estado-Membro de origem do FIA capazes de satisfazer eficazmente as necessidades do FIA tendo em conta a sua estratégia de investimento; e
+
+b) O montante agregado no mercado nacional do depositário do Estado-Membro de origem do FIA para ativos confiados para guarda, tal como referido no n.º 8 do presente artigo, em nome de FIAs da UE autorizados ou registados ao abrigo do direito nacional aplicável nos termos do artigo 4.º, n.º 1, alínea k), subalínea i), e geridos por um GFIA da UE, não excede 50 mil milhões de EUR ou o seu equivalente em qualquer outra moeda.
+
+Os ativos confiados para guarda pelos depositários que atuam ao abrigo do artigo 36.º, n.º 1, alínea a), e os ativos próprios dos depositários não são tidos em conta para determinar se está preenchida a condição prevista no primeiro parágrafo, alínea b), do presente número.
+
+Não obstante o cumprimento das condições previstas nos primeiro e segundo parágrafos, as autoridades competentes só devem autorizar a nomeação de um depositário estabelecido noutro Estado-Membro após terem procedido a uma avaliação caso a caso da falta de serviços relevantes de depositário no Estado-Membro de origem do FIA, tendo em conta a estratégia de investimento do FIA.
+
+Caso as autoridades competentes autorizem a nomeação de um depositário estabelecido noutro Estado-Membro, devem informar a ESMA desse facto.
+
+O presente número não prejudica a aplicação dos outros números do presente artigo, com exceção do n.º 5, alínea a).
+
+6.
+
+Sem prejuízo dos requisitos estabelecidos no n.º 3, a nomeação dum depositário estabelecido num país terceiro deve ser sempre sujeita às seguintes condições:
 
 a) As autoridades competentes dos Estados-Membros onde se pretende comercializar as unidades de participação ou acções do FIA extra-UE em causa e, caso sejam diferentes, do Estado-Membro de origem do GFIA, terem assinado acordos de cooperação e de intercâmbio de informações com as autoridades competentes do depositário;
 
 b) Os depositários estarem sujeitos a regulamentação prudencial, incluindo requisitos mínimos de fundos próprios, e supervisão que tenham o mesmo efeito que a legislação da União e sejam efectivamente aplicadas;
 
-c) O país terceiro em que o depositário está estabelecido não fazer parte da lista de Países e Territórios Não Cooperantes do Grupo de Acção Financeira contra o branqueamento de capitais e o financiamento do terrorismo;
+c) O país terceiro em que o depositário está estabelecido não estar identificado como país terceiro de risco elevado, nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0022));
 
-d) Os Estados-Membros onde se pretende comercializar as unidades de participação ou acções do FIA extra-UE em causa e, caso sejam diferentes, o Estado-Membro de origem do GFIA terem assinado com o país terceiro em que o depositário está estabelecido um acordo inteiramente conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais;
+d) Os Estados-Membros em que se pretende comercializar as unidades de participação ou ações do FIA extra-UE em causa e, caso sejam diferentes, o Estado-Membro de origem do GFIA terem assinado com o país terceiro em que o depositário está estabelecido um acordo inteiramente conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais, e esse país terceiro não estar mencionado no anexo I das Conclusões do Conselho sobre a lista revista da UE de jurisdições não cooperantes para efeitos fiscais.
 
 e) O depositário ser contratualmente responsável perante o FIA ou os investidores do FIA, de acordo com os n.^os^ 12 e 13, e concordar expressamente em cumprir o disposto no n.º 11.
+
+Em derrogação do proémio do primeiro parágrafo, as condições previstas nas alíneas c) e d) do referido parágrafo devem ser aplicadas no momento da nomeação do depositário. Caso um país terceiro onde esteja estabelecido um depositário seja identificado como país terceiro de risco elevado nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849, tal como referido no primeiro parágrafo, alínea c), ou seja aditado ao anexo I das Conclusões do Conselho sobre a lista revista da UE de jurisdições não cooperantes para efeitos fiscais a que se refere o primeiro parágrafo, alínea d), após a nomeação do depositário, deve ser nomeado um novo depositário num prazo adequado, tendo devidamente em conta os interesses dos investidores. Esse prazo não pode ser superior a dois anos.
 
 Caso uma autoridade competente de outro Estado-Membro discorde da avaliação feita sobre a aplicação das alíneas a), c) ou e) do primeiro parágrafo pelas autoridades competentes do Estado-Membro de origem do GFIA, as autoridades competentes interessadas podem submeter a questão à ESMA, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 
@@ -48,7 +74,9 @@ Com base nos critérios definidos na alínea b) do n.º 17, a Comissão adopta a
 
 Se as contas em numerário forem abertas em nome do depositário agindo em nome do FIA, não pode ser registado nessas contas numerário da entidade referida no primeiro parágrafo ou do depositário.
 
-8. Os activos do FIA ou do GFIA agindo em nome do FIA devem ser confiados ao depositário para guarda, nos seguintes termos:
+8.
+
+Os activos do FIA ou do GFIA agindo em nome do FIA devem ser confiados ao depositário para guarda, nos seguintes termos:
 
 a) Instrumentos financeiros que podem ser guardados sob custódia:
 
@@ -64,7 +92,9 @@ ii) para avaliar se o FIA ou o GFIA agindo em nome do FIA detêm a propriedade d
 
 iii) o depositário deve manter o seu registo actualizado.
 
-9. Além das funções referidas nos n.^os^ 7 e 8, o depositário deve:
+9.
+
+Além das funções referidas nos n.^os^ 7 e 8, o depositário deve:
 
 a) Assegurar que a venda, a emissão, o resgate, o reembolso e a anulação de unidades de participação ou acções do FIA se efectuem nos termos da legislação nacional aplicável e do regulamento ou dos instrumentos constitutivos do FIA;
 
@@ -90,7 +120,7 @@ a) As funções não serem delegadas com o intuito de evitar o cumprimento dos r
 
 b) O depositário poder provar que existem razões objectivas para a delegação;
 
-c) O depositário ter usado toda a competência, zelo e diligência na selecção e nomeação dos terceiros em quem queira delegar parte das suas funções e continuar a usar toda a competência, zelo e diligência na revisão periódica e no acompanhamento contínuo dos terceiros em quem tenha delegado parte das suas funções e das disposições por estes tomadas em relação às funções delegadas; e
+c) O depositário ter usado toda a competência, zelo e diligência na seleção e nomeação dos terceiros em quem pretenda delegar parte das suas funções, exceto se esse terceiro for uma central de valores mobiliários que atue na qualidade de central de valores mobiliários investidora, na aceção do ato delegado adotado com base no artigo 29.º, n.º 3, e no artigo 48.º, n.º 10, do Regulamento (UE) n.º 909/2014, e continuar a usar toda a competência, zelo e diligência na revisão periódica e no acompanhamento contínuo dos terceiros em quem tenha delegado parte das suas funções e das disposições por estes tomadas em relação às funções delegadas;
 
 d) O depositário ter assegurado que o terceiro preenche a todo o tempo as condições seguintes no desempenho das funções delegadas:
 
@@ -112,7 +142,7 @@ b) O FIA ou o GFIA agindo em nome do FIA encarregar o depositário de delegar a 
 
 O terceiro pode, por sua vez, subdelegar estas funções, nas mesmas condições. Nesse caso, aplica-se às partes relevantes, com as necessárias adaptações, o disposto no n.º 13.
 
-Para efeitos do presente número, a prestação de serviços definida na Directiva 98/26/CE por sistemas de liquidação de valores mobiliários designados para efeitos da na mesma directiva ou a prestação de serviços similares por sistemas de liquidação de valores mobiliários de países terceiros não será considerada uma delegação das funções de custódia.
+Para efeitos do presente artigo, a prestação de serviços por uma central de valores mobiliários que atue na qualidade de central de valores mobiliários emitente, na aceção do ato delegado adotado com base no artigo 29.º, n.º 3, e do artigo 48.º, n.º 10, do Regulamento (UE) n.º 909/2014, não é considerada uma delegação das funções de custódia do depositário. Para efeitos do presente artigo, a prestação de serviços por uma central de valores mobiliários que atue na qualidade de central de valores mobiliários investidora, na aceção do referido ato delegado, é considerada uma delegação das funções de custódia do depositário.
 
 12. O depositário é responsável perante o FIA ou os investidores do FIA pela perda pelo depositário ou por terceiro em quem a custódia de instrumentos financeiros mantidos sob custódia por força da alínea a) do n.º 8 tenha sido delegada.
 
@@ -130,7 +160,9 @@ b) Foi celebrado um contrato escrito entre o depositário e o terceiro que trans
 
 c) Foi celebrado um contrato escrito entre o depositário e o FIA ou o GFIA agindo em nome do FIA que permite expressamente que o depositário se exonere da sua responsabilidade e estipula a razão objectiva da contratação de tal exoneração.
 
-14. Além disso, caso a legislação dum país terceiro exija que certos instrumentos financeiros sejam mantidos em custódia por uma entidade local e não haja entidades locais que cumpram os requisitos de delegação estabelecidos na subalínea ii) da alínea d) do n.º 11, o depositário pode exonerar-se da sua responsabilidade nas seguintes condições:
+14.
+
+Além disso, caso a legislação dum país terceiro exija que certos instrumentos financeiros sejam mantidos em custódia por uma entidade local e não haja entidades locais que cumpram os requisitos de delegação estabelecidos na subalínea ii) da alínea d) do n.º 11, o depositário pode exonerar-se da sua responsabilidade nas seguintes condições:
 
 a) O regulamento ou os instrumentos constitutivos do FIA em causa permitirem expressamente essa exoneração nas condições estabelecidas no presente número;
 
@@ -144,9 +176,17 @@ e) Ter sido celebrado um contrato escrito entre o depositário e o terceiro que 
 
 15. A responsabilidade perante os investidores do FIA pode ser invocada de forma directa ou indirecta, através do GFIA, consoante a natureza jurídica da relação entre o depositário, o GFIA e os investidores.
 
-16. O depositário deve colocar à disposição das suas autoridades competentes, mediante pedido, todas as informações que obtenha no desempenho das suas funções e de que possam necessitar as autoridades competentes do FIA ou do GFIA. Se estas últimas forem diferentes das do depositário, estas devem partilhar sem demora as informações recebidas com as autoridades competentes do FIA ou do GFIA.
+16. O depositário deve colocar à disposição das suas autoridades competentes, das autoridades competentes do FIA e das autoridades competentes do GFIA, mediante pedido, quaisquer informações que obtenha no desempenho das suas funções.
 
-17. A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar:
+Caso as autoridades competentes do FIA ou do GFIA sejam diferentes das do depositário:
+
+a) As autoridades competentes do depositário devem partilhar, sem demora, com as autoridades competentes do FIA e do GFIA todas as informações relevantes para o exercício dos poderes de supervisão das referidas autoridades; e
+
+b) As autoridades competentes do FIA ou do GFIA devem partilhar, sem demora, com as autoridades competentes do depositário todas as informações relevantes para o exercício dos poderes de supervisão das referidas autoridades.
+
+17.
+
+A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar:
 
 a) Os elementos que devem ser incluídos no contrato escrito a que se refere o n.º 2;
 
@@ -156,7 +196,7 @@ c) As condições para desempenhar as funções de depositário nos termos dos n
 
 i) o tipo de instrumentos financeiros a incluir no âmbito das obrigações de custódia do depositário nos termos da alínea a) do n.º 8,
 
-ii) as condições em que o depositário pode desempenhar as suas funções de custódia dos instrumentos financeiros registados num depositário central, e
+ii) as condições em que o depositário pode desempenhar as suas funções de custódia dos instrumentos financeiros registados numa central de valores mobiliários, e
 
 iii) as condições em que o depositário pode exercer, nos termos da alínea b) do n.º 8, a guarda dos instrumentos financeiros emitidos sob forma nominal e registados num emissor ou central de depósito;
 

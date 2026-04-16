@@ -1,6 +1,8 @@
 ###### Artigo 46.º — Competência das autoridades competentes
 
-1. As autoridades competentes devem dispor da competência de supervisão e investigação necessária para a prossecução das respectivas atribuições. Essa competência pode ser exercida de qualquer dos modos a seguir indicados:
+1.
+
+As autoridades competentes devem dispor da competência de supervisão e investigação necessária para a prossecução das respectivas atribuições. Essa competência pode ser exercida de qualquer dos modos a seguir indicados:
 
 a) Directamente;
 
@@ -10,7 +12,9 @@ c) Sob sua responsabilidade, por delegação de competências noutras entidades;
 
 d) Mediante pedido às autoridades judiciais competentes.
 
-2. As autoridades competentes devem ter os seguintes poderes:
+2.
+
+As autoridades competentes devem ter os seguintes poderes:
 
 a) Ter acesso a qualquer documento, independentemente da forma que assuma, e direito a receber uma cópia do mesmo;
 
@@ -30,7 +34,7 @@ h) Exigir a prestação de informações a GFIAs, depositários ou auditores aut
 
 i) Tomar qualquer tipo de medida destinada a assegurar que GFIAs e depositários continuem a cumprir os requisitos da presente directiva que lhes são aplicáveis;
 
-j) Exigir, no interesse dos detentores de unidades de participação ou do público, a suspensão da emissão, resgate e reembolso de unidades de participação;
+j) No interesse dos investidores, em circunstâncias excecionais e após consulta do GFIA, exigir que os GFIAs ativem ou desativem o instrumento de gestão da liquidez referido no anexo V, ponto 1, caso existam riscos para a proteção dos investidores ou para a estabilidade financeira que, numa perspetiva razoável e equilibrada, exijam a referida ativação ou desativação.
 
 k) Revogar a autorização concedida a um GFIA ou um depositário.
 

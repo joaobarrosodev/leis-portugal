@@ -8,7 +8,7 @@
 
 4. Para os efeitos do n.º 3, os FIAs geridos pelo GFIA, incluindo os FIAs em relação aos quais o GFIA tenha delegado funções ao abrigo do artigo 20.º, à excepção das carteiras de FIA geridas pelo GFIA por delegação, são consideradas carteiras do GFIA;
 
-5. Não obstante o disposto no n.º 3, os fundos próprios do GFIA nunca podem ser inferiores ao montante exigido no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0004)).
+5. Não obstante o disposto no n.º 3, os fundos próprios do GFIA nunca podem ser inferiores ao montante exigido no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0008)).
 
 6. Os Estados-Membros podem autorizar os GFIAs a não constituírem até 50 % do montante suplementar de fundos próprios a que se refere o n.º 3 se beneficiarem de uma garantia do mesmo montante prestada por uma instituição de crédito ou uma empresa de seguros com sede estatutária num Estado-Membro ou num país terceiro onde esteja sujeita a normas prudenciais que as autoridades competentes considerem equivalentes às previstas na legislação da União.
 

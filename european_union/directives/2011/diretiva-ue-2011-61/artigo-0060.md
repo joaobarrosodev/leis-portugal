@@ -1,3 +1,3 @@
-###### Artigo 60.º — Divulgação das derrogações
+###### Artigo 60.º — Divulgação de derrogações
 
-Se um Estado-Membro fizer uso de uma das derrogações ou opções previstas nos artigos 6.º, 9.º, 21.º, 22.º, 28.º ou 43.º ou no n.º 5 do artigo 61.º, deve informar a Comissão desse facto, bem como de quaisquer alterações posteriores. A Comissão deve tornar públicas estas informações através de um sítio *Internet* ou de outra forma facilmente acessível.
+Se um Estado-Membro fizer uso de uma das derrogações ou opções previstas nos artigos 6.º ou 9.°, no artigo 15.º, n.º 4-G, ou nos artigos 21.º, 22.°, 28.° ou 43.°, deve informar a Comissão desse facto, bem como de quaisquer alterações posteriores. A Comissão deve tornar públicas as informações num sítio Web ou por outro meio facilmente acessível.

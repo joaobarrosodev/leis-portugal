@@ -2,13 +2,15 @@
 
 1. Os Estados-Membros devem assegurar que os GFIAs extra-UE devidamente autorizados possam comercializar unidades de participação ou acções de FIAs extra-UE por si geridos junto de investidores profissionais na União, com passaporte, logo que estejam satisfeitas as condições previstas no presente artigo.
 
-2. Além dos requisitos estabelecidos na presente directiva relativamente aos GFIAs da UE, os GFIAs extra-UE devem satisfazer as seguintes condições:
+2.
+
+Além dos requisitos estabelecidos na presente directiva relativamente aos GFIAs da UE, os GFIAs extra-UE devem satisfazer as seguintes condições:
 
 a) Terem sido acordados mecanismos de cooperação adequados entre as autoridades competentes do Estado-Membro de referência e a autoridade de supervisão do país terceiro onde está estabelecido o FIA extra-UE, a fim de assegurar, pelo menos, uma troca de informações eficiente, que permita às autoridades competentes prosseguir as suas atribuições de acordo com o disposto na presente directiva;
 
-b) O país terceiro onde o FIA extra-UE está estabelecido não fazer parte da lista de Países e Territórios Não Cooperantes do Grupo de Acção Financeira contra o branqueamento de capitais e o financiamento do terrorismo;
+b) O país terceiro em que o FIA extra-UE está estabelecido não estar identificado como país terceiro de risco elevado, nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849;
 
-c) O país terceiro onde o FIA extra-UE está estabelecido ter assinado com o Estado-Membro de referência e com cada um dos outros Estados-Membros nos quais se pretende comercializar as unidades de participação ou acções do FIA extra-UE um acordo inteiramente conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais.
+c) O país terceiro em que o FIA extra-UE está estabelecido ter assinado com o Estado-Membro de referência e com cada um dos outros Estados-Membros nos quais se propõe comercializar as unidades de participação ou ações do FIA extra-UE um acordo inteiramente conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais, e o referido país terceiro não seja mencionado no anexo I das conclusões do Conselho sobre a lista revista da UE de jurisdições não cooperantes para efeitos fiscais.
 
 Caso uma autoridade competente de outro Estado-Membro discorde da avaliação feita sobre a aplicação das alíneas a) e b) do primeiro parágrafo pelas autoridades competentes do Estado-Membro de referência do GFIA, as autoridades competentes interessadas podem submeter a questão à ESMA, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 
@@ -60,7 +62,9 @@ Se as alterações forem aceitáveis por não influenciarem a gestão do FIA pel
 
 15. Caso uma autoridade competente de um Estado-Membro recuse um pedido de troca de informações nos termos das normas técnicas de regulamentação referidas no n.º 14, as autoridades competentes interessadas podem submeter a questão à ESMA, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 
-16. Para assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar:
+16.
+
+Para assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar:
 
 a) A forma e o teor da minuta da notificação a que se referem os n.^os^ 3 e 5;
 

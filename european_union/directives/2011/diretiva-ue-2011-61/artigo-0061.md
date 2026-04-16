@@ -8,4 +8,12 @@
 
 4. OS GFIAs que giram FIAs do tipo fechado cujo período de subscrição tenha expirado antes da entrada em vigor da presente directiva e que tenham sido constituídos por um período de tempo com termo pelo menos três anos após 22 de Julho de 2013 podem continuar a gerir esses FIAs sem necessidade de cumprir a presente directiva, com excepção do artigo 22.º e, se for o caso, dos artigos 26.º a 30.º, ou apresentar um pedido de autorização ao abrigo da presente directiva.
 
-5. As autoridades competentes do Estado-Membro de origem de um FIA ou, caso o FIA não seja regulamentado, as autoridades competentes do Estado-Membro de origem do GFIA podem permitir que as instituições referidas na alínea a) do n.º 3 do artigo 21.º estabelecidas noutro Estado-Membro sejam nomeadas como depositário até 22 de Julho de 2017. A presente disposição não prejudica a plena aplicação do artigo 21.º, com excepção da alínea a) do n.º 5, relativa ao local de estabelecimento do depositário.
+6. Os GFIAs que gerem FIAs para empréstimos constituídos antes de 15 de abril de 2024 devem ser considerados como satisfazendo o disposto no artigo 15.º, n.^os^ 4-A a 4-D, e no artigo 16.º, n.º 2-A, até 16 de abril de 2029.
+
+Até 16 de abril de 2029, se o valor nocional dos empréstimos concedidos por um FIA a um único mutuário, ou o efeito de alavanca de um FIA, for superior aos limites referidos no artigo 15.º, n.^os^ 4-A e 4-B, respetivamente, os GFIAs que gerem esses FIAs não podem aumentar esse valor nem esse efeito de alavanca. Se o valor nocional dos empréstimos concedidos por um FIA a um único mutuário, ou o efeito de alavanca de um FIA, for inferior aos limites referidos no artigo 15.º, n.^os^ 4-A e 4-B, respetivamente, os GFIAs que gerem esses FIAs não podem aumentar esse valor ou esse efeito de alavanca acima desses limites.
+
+Os GFIAs que gerem FIAs para empréstimos constituídos antes de 15 de abril de 2024 e que não mobilizem capital adicional após 15 de abril de 2024 devem ser considerados como satisfazendo o disposto no artigo 15.º, n.^os^ 4-A a 4-D, e no artigo 16.º, n.º 2-A, no que respeita a esses FIAs.
+
+Não obstante o disposto nos primeiro, segundo e terceiro parágrafos do presente número, os GFIAs que gerem FIAs para empréstimos constituídos antes de 15 de abril de 2024 podem optar por ficar sujeitos ao disposto no artigo 15.º, n.^os^ 4-A a 4-D, e no artigo 16.º, n.º 2-A, desde que as autoridades competentes do Estado-Membro de origem do GFIA sejam notificadas desse facto.
+
+Se os FIAs concederem empréstimos antes de 15 de abril de 2024, os GFIAs podem continuar a gerir esses FIAs sem cumprirem o disposto no artigo 15.º, n.º 3, alínea d), e no artigo 15.º, n.^os^ 4-E, 4-F, 4-G, 4-H e 4-I no que respeita a esses empréstimos.

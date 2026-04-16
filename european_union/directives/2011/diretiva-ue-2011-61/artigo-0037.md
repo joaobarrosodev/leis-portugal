@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros devem exigir que os GFIAs extra-UE que pretendam gerir FIAs da UE ou comercializar FIAs por eles geridos na União nos termos dos artigos 39.º ou 40.º obtenham previamente a autorização das autoridades competentes dos seus Estados-Membros de referência, nos termos do presente artigo.
 
-2. Um GFIA extra-UE que pretenda obter a autorização prévia a que se refere o n.º 1 deve cumprir todas as disposições da presente directiva, com excepção do capítulo VI. Caso esse cumprimento seja incompatível com o cumprimento da legislação a que estão sujeitos o GFIA extra-UE ou o FIA extra-UE comercializado na União, o GFIA não é obrigado a cumprir o disposto na presente directiva se puder provar que:
+2.
+
+Um GFIA extra-UE que pretenda obter a autorização prévia a que se refere o n.º 1 deve cumprir todas as disposições da presente directiva, com excepção do capítulo VI. Caso esse cumprimento seja incompatível com o cumprimento da legislação a que estão sujeitos o GFIA extra-UE ou o FIA extra-UE comercializado na União, o GFIA não é obrigado a cumprir o disposto na presente directiva se puder provar que:
 
 a) É impossível combinar o cumprimento da presente directiva com o cumprimento de uma disposição imperativa da legislação a que estão sujeitos o GFIA extra-UE e/ou o FIA extra-UE comercializado na União;
 
@@ -12,7 +14,9 @@ c) O GFIA e/ou o FIA extra-UE cumprem a norma equivalente referida na alínea b)
 
 3. Os GFIAs extra-UE que pretendam obter a autorização prévia a que se refere o n.º 1 devem ter um representante legal estabelecido no seu Estado-Membro de referência. O representante legal deve constituir o ponto de contacto do GFIA na União, e toda a correspondência oficial entre as autoridades competentes e o GFIA e entre os investidores da UE do FIA em causa e o GFIA nos termos da presente directiva deve ter lugar através deste representante legal. O representante legal deve, em conjunto com o GFIA, desempenhar a função de verificação do cumprimento no que se refere às actividades de gestão e comercialização exercidas pelo GFIA ao abrigo da presente directiva.
 
-4. O Estado-Membro de referência de um GFIA extra-UE é determinado do seguinte modo:
+4.
+
+O Estado-Membro de referência de um GFIA extra-UE é determinado do seguinte modo:
 
 a) Se um GFIA extra-UE pretender gerir um único FIA da UE ou vários FIAs da UE estabelecidos no mesmo Estado-Membro e não pretender comercializar qualquer FIA ao abrigo do artigo 39.º ou do artigo 40.º na União, o Estado-Membro de origem desse ou desses FIAs é considerado o Estado-Membro de referência, e as autoridades competentes desse Estado-Membro são competentes para o procedimento de autorização e para a supervisão do GFIA;
 
@@ -64,7 +68,9 @@ Se as autoridades competentes se propuserem conceder autorização contrariament
 
 6. Caso uma autoridade competente de um Estado-Membro discorde da escolha do Estado-Membro de referência feita pelo GFIA, podem submeter a questão à ESMA, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 
-7. Sem prejuízo do disposto no n.º 8, a autorização só deve ser concedida se estiverem satisfeitas as seguintes condições suplementares:
+7.
+
+Sem prejuízo do disposto no n.º 8, a autorização só deve ser concedida se estiverem satisfeitas as seguintes condições suplementares:
 
 a) O Estado-Membro de referência ser indicado pelo GFIA de acordo com os critérios estabelecidos no n.º 4 e sustentado pela comunicação da estratégia de comercialização, e o procedimento estabelecido no n.º 5 ter sido seguido pelas autoridades competentes;
 
@@ -74,9 +80,9 @@ c) O representante legal ser, em conjunto com o GFIA, a pessoa de contacto do GF
 
 d) Estarem previstos mecanismos de cooperação adequados entre as autoridades competentes do Estado-Membro de referência, as autoridades competentes dos Estados-Membros de origem dos FIAs da UE interessados e as autoridades de supervisão do país terceiro onde está estabelecido o GFIA extra-UE, a fim de assegurar, pelo menos, uma troca de informações eficiente, que permita às autoridades competentes prosseguir as suas atribuições nos termos da presente directiva;
 
-e) O país terceiro onde o GFIA extra-UE está estabelecido não fazer parte da lista dos Países e Territórios Não Cooperantes do Grupo de Acção Financeira contra o branqueamento de capitais e o financiamento do terrorismo;
+e) O país terceiro em que o GFIA extra-UE está estabelecido não estar identificado como país terceiro de risco elevado, nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849;
 
-f) O país terceiro onde o GFIA extra-UE está estabelecido ter assinado um acordo com o Estado-Membro de referência inteiramente conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais;
+f) O país terceiro em que o GFIA extra-UE está estabelecido ter assinado um acordo com o Estado-Membro de referência inteiramente conforme com as normas do artigo 26.º do Modelo de Convenção Fiscal sobre o Rendimento e o Património da OCDE e que garanta um intercâmbio de informações eficaz em matéria fiscal, incluindo eventuais acordos fiscais multilaterais, e o referido país terceiro não é mencionado no anexo I das conclusões do Conselho sobre a lista revista da UE relativa às jurisdições não cooperantes para efeitos fiscais.
 
 g) O exercício efectivo, por parte das autoridades competentes, da competência de supervisão que lhes incumbe por força da presente directiva não ser impedido pelas disposições legais, regulamentares ou administrativas de um país terceiro às quais o GFIA esteja sujeito nem por limitações da competência de supervisão e de investigação das autoridades de supervisão de tal país terceiro;
 
@@ -84,7 +90,11 @@ Caso uma autoridade competente de outro Estado-Membro discorde da avaliação so
 
 Caso a autoridade competente de um FIA da UE não cumpra o disposto na alínea d) do primeiro parágrafo sobre mecanismos de cooperação num prazo razoável, as autoridades competentes do Estado-Membro de referência podem submeter a questão à ESMA, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 
-8. A autorização é concedida nos termos do capítulo IV, aplicável, com as necessárias adaptações, de acordo com os seguintes critérios:
+Caso o país terceiro em que o GFIA extra-UE está estabelecido seja identificado como país terceiro de risco elevado nos termos do artigo 9.º, n.º 2, da Diretiva (UE) 2015/849, tal como referido no primeiro parágrafo, alínea e), ou seja aditado ao anexo I das Conclusões do Conselho sobre a lista revista da UE de jurisdições não cooperantes para efeitos fiscais, a que se refere o primeiro parágrafo, alínea f), após o momento da autorização do GFIA extra-UE, o GFIA extra-UE deve tomar, num prazo adequado, as medidas necessárias para corrigir a situação em relação aos FIAs por si geridos, tendo devidamente em conta os interesses dos investidores. Esse prazo não pode ser superior a dois anos.
+
+8.
+
+A autorização é concedida nos termos do capítulo IV, aplicável, com as necessárias adaptações, de acordo com os seguintes critérios:
 
 a) As informações a que se refere o n.º 2 do artigo 7.º devem ser complementadas por:
 
@@ -166,7 +176,9 @@ Os litígios entre o GFIA ou o FIA e os investidores da UE no FIA em causa ficam
 
 20. Nos termos do artigo 29.º do Regulamento (UE) n.º 1095/2010, a ESMA deve promover uma troca de informações eficaz, aos níveis bilateral e multilateral, entre as autoridades competentes do Estado-Membro de referência dos GFIAs extra-UE e as autoridades competentes dos Estados-Membros de acolhimento dos mesmos GFIAs, sem prejuízo da confidencialidade e das disposições aplicáveis à protecção de dados previstas na legislação da União.
 
-21. Nos termos do artigo 31.º do Regulamento (UE) n.º 1095/2010, a ESMA deve desempenhar um papel de coordenação geral entre as autoridades competentes dos Estados-Membros de referência dos GFIAs extra-UE e as autoridades competentes dos Estados-Membros de acolhimento dos mesmos GFIAs. Em especial, a ESMA pode:
+21.
+
+Nos termos do artigo 31.º do Regulamento (UE) n.º 1095/2010, a ESMA deve desempenhar um papel de coordenação geral entre as autoridades competentes dos Estados-Membros de referência dos GFIAs extra-UE e as autoridades competentes dos Estados-Membros de acolhimento dos mesmos GFIAs. Em especial, a ESMA pode:
 
 a) Facilitar a troca de informações entre as autoridades competentes interessadas;
 
@@ -178,7 +190,9 @@ c) Tomar todas as medidas adequadas no caso de uma evolução que possa comprome
 
 É conferido à Comissão o poder de adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
 
-23. Para assegurar uma aplicação uniforme do presente artigo, a ESMA deve elaborar projectos de normas técnicas de regulamentação sobre:
+23.
+
+Para assegurar uma aplicação uniforme do presente artigo, a ESMA deve elaborar projectos de normas técnicas de regulamentação sobre:
 
 a) A forma como os GFIAs devem cumprir os requisitos estabelecidos na presente directiva, tendo em conta que os GFIAs estão domiciliados num país terceiro, e, em particular, a forma de prestação das informações previstas nos artigos 22.º a 24.º;
 

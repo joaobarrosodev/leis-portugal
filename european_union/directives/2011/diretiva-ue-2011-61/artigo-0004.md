@@ -20,7 +20,7 @@ e) «Relações estreitas», uma situação em que duas ou mais pessoas singular
 
 i) uma participação, nomeadamente o facto de uma delas deter, directamente ou através de uma relação de controlo, 20 % ou mais dos direitos de voto ou do capital de uma empresa,
 
-ii) uma relação de controlo, ou seja, a relação entre uma empresa-mãe e uma filial, nos casos referidos no artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0001)), ou uma relação da mesma natureza entre uma pessoa singular ou colectiva e uma empresa; para efeitos da presente alínea, uma filial de uma empresa filial deve também ser considerada filial da empresa-mãe a que pertençam ambas as filiais;
+ii) uma relação de controlo, ou seja, a relação entre uma empresa-mãe e uma filial, nos casos referidos no artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0001)), ou uma relação da mesma natureza entre uma pessoa singular ou colectiva e uma empresa; para efeitos da presente alínea, uma filial de uma empresa filial deve também ser considerada filial da empresa-mãe a que pertençam ambas as filiais;
 
 f) «Autoridades competentes», as autoridades nacionais dos Estados-Membros que exercem, por força de lei ou regulamento, a supervisão dos GFIAs;
 
@@ -130,7 +130,7 @@ ae-A) «Pré-comercialização», a prestação de informações ou a comunicaç
 
 a-F) «Corretor de primeira linha», uma instituição de crédito, uma empresa de investimento regulamentada ou qualquer entidade sujeita a regulação prudencial e supervisão contínua, que preste serviços a investidores profissionais, nomeadamente financiando ou executando transacções de instrumentos financeiros na qualidade de contraparte, e que também possa prestar outros serviços, como compensação e liquidação de negócios, serviços de custódia, empréstimo de títulos, tecnologia personalizada ou instalações de apoio operacional;
 
-a-G) «Investidor profissional», um investidor considerado como cliente profissional ou que, a seu pedido, possa ser tratado como cliente profissional na acepção do anexo II da Directiva 2004/39/CE;
+a-G) «Investidor profissional», um investidor considerado como cliente profissional ou que, a seu pedido, possa ser tratado como cliente profissional, na aceção do anexo II da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 a-H) «Participação qualificada», uma participação directa ou indirecta num GFIA que represente pelo menos 10 % do capital ou dos direitos de voto nos termos dos artigos 9.º e 10.º da Directiva 2004/109/CE, tendo em conta as condições relativas à agregação da participação estabelecidas nos n.^os^ 4 e 5 do artigo 12.º daquela Directiva, ou que permita exercer uma influência significativa na gestão do GFIA em que é detida essa participação;
 
@@ -144,11 +144,31 @@ a-L) «Autoridades de supervisão», em relação a FIAs extra-UE, as autoridade
 
 a-M) «Autoridades de supervisão», em relação a GFIAs extra-UE, as autoridades nacionais de um país terceiro habilitadas por lei ou regulamento a supervisionar GFIAs;
 
-a-N) «Entidade com fins específicos de titularização», uma entidade cujo único objectivo consiste em realizar uma ou mais titularizações, na acepção do n.º 2 do artigo 1.º do Regulamento (CE) n.º 24/2009 do Banco Central Europeu, de 19 de Dezembro de 2008, relativo às estatísticas dos activos e passivos das sociedades de titularização envolvidas em operações de titularização ([^2^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0002)) e outras actividades destinadas à consecução do mesmo objectivo;
+a-N) «Entidade com fins específicos de titularização», uma entidade cujo único objectivo consiste em realizar uma ou mais titularizações, na acepção do n.º 2 do artigo 1.º do Regulamento (CE) n.º 24/2009 do Banco Central Europeu, de 19 de Dezembro de 2008, relativo às estatísticas dos activos e passivos das sociedades de titularização envolvidas em operações de titularização ([^3^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0003)) e outras actividades destinadas à consecução do mesmo objectivo;
 
-a-O) «OICVM», um organismo de investimento colectivo em valores mobiliários autorizado ao abrigo do artigo 5.º da Directiva 2009/65/CE.
+a-O) «OICVM», um organismo de investimento colectivo em valores mobiliários autorizado ao abrigo do artigo 5.º da Directiva 2009/65/CE;
 
-2. Para efeitos do disposto na alínea a-D) do n.º 1 do presente artigo, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das sociedades de investimento e das instituições de crédito ([^3^](http://publications.europa.eu/resource/cellar/b39d84b1-e2fe-11ef-be2a-01aa75ed71a1.0019.02/DOC_1#E0003)).
+a-P) «Central de valores mobiliários», uma central de valores mobiliários na aceção do artigo 2.º, n.º 1, ponto 1, do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0004));
+
+a-Q) **«**Capital do FIA», a soma das contribuições de capital e do capital não realizado afetadas a um FIA, calculadas com base nos montantes passíveis de ser investidos após dedução de todas as taxas, encargos e despesas direta ou indiretamente suportados pelos investidores;
+
+a-R) «Concessão do empréstimo» ou «conceder um empréstimo», a concessão de um empréstimo:
+
+i) diretamente, por um FIA, na qualidade de mutuante inicial, ou
+
+ii) indiretamente, através de um terceiro ou de uma entidade com fins específicos, dando origem a um empréstimo por conta ou em nome do FIA, ou por conta de um GFIA relativamente ao FIA, caso o GFIA ou FIA participe na estruturação do empréstimo ou na definição ou predefinição das suas características, antes de ficar exposto ao empréstimo;
+
+a-S) «Empréstimo acionista», um empréstimo concedido por um FIA a uma empresa na qual detém, direta ou indiretamente, pelo menos 5 % do capital ou dos direitos de voto e que não pode ser vendido a terceiros independentemente dos instrumentos de capital de que o FIA é titular na mesma empresa;
+
+a-T) «FIA para empréstimos», um FIA:
+
+i) cuja estratégia de investimento consiste principalmente na concessão de empréstimos, ou
+
+ii) cujos empréstimos por si originados tenham um valor nocional que represente pelo menos 50 % do seu valor líquido de ativos;
+
+a-U) «FIA com recurso ao efeito de alavanca», um FIA cujas exposições são aumentadas pelo GFIA gestor, seja através da contração de empréstimos em numerário ou em valores mobiliários, seja através do recurso ao efeito de alavanca de posições sobre derivados, seja por qualquer outro meio.
+
+2. Para efeitos do disposto na alínea a-D) do n.º 1 do presente artigo, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das sociedades de investimento e das instituições de crédito ([^5^](http://publications.europa.eu/resource/cellar/03458b81-0dbf-11f1-8870-01aa75ed71a1.0019.03/DOC_1#E0005)).
 
 3.
 
