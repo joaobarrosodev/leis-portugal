@@ -12,7 +12,11 @@
 
 6 - [Revogado].
 
-7 - Os factos sujeitos a registo titulados em serviço de registo competente são imediatamente apresentados.
+7 - Os factos sujeitos a registo titulados em serviço de registo competente são imediatamente apresentados;
+
+8 - O registo de alteração de área, do artigo da matriz e da freguesia ou concelho de prédios com número de identificação de prédio, deve ser pedido no prazo dois meses a contar da data da realização da representação gráfica georreferenciada.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 

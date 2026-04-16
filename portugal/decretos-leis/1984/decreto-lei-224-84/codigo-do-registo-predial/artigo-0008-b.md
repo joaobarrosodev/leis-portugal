@@ -14,7 +14,9 @@ c) Os agentes de execução, ou o oficial de justiça que realize diligências p
 
 d) O conselho diretivo do universo de compartes, no que respeita aos terrenos baldios;
 
-e) A ESTAMO, Participações Imobiliárias, S. A., e os órgãos competentes das Regiões Autónomas e das autarquias locais, no que respeita aos respetivos bens imóveis do domínio público.
+e) A ESTAMO, Participações Imobiliárias, S. A., e os órgãos competentes das Regiões Autónomas e das autarquias locais, no que respeita aos respetivos bens imóveis do domínio público;
+
+f) O proprietário definitivamente inscrito, quanto ao registo de alteração de área, do artigo da matriz e da freguesia ou concelho de prédios com número de identificação de prédio.
 
 4 - [Revogado].
 
@@ -25,6 +27,8 @@ e) A ESTAMO, Participações Imobiliárias, S. A., e os órgãos competentes das
 7 - [Revogado].
 
 > Nota: [Artigo 13.º, Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050) As entidades referidas nas alíneas d) e e) do n.º 3 do presente artigo, promovem o registo dos terrenos baldios e dos bens imóveis do domínio público existentes 1.11.2023, no prazo de um ano.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-01
 
