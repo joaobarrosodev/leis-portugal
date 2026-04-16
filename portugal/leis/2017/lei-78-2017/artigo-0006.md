@@ -36,14 +36,20 @@ o) Do Instituto de Gestão Financeira da Segurança Social, I. P.;
 
 p) Nas Regiões Autónomas dos Açores e da Madeira, das entidades das respetivas administrações regionais com atribuições e competências em matéria de cadastro predial.
 
-3 - As competências próprias dos municípios referidas na alínea a) do número anterior podem ser executadas em conjunto através das respetivas entidades intermunicipais.
+q) Das entidades intermunicipais.
+
+3 - [Revogado.]
 
 4 - Os promotores previstos no n.º 1, aquando da submissão da representação gráfica georreferenciada no BUPi, assumem responsabilidade pela informação prestada, nos termos a estabelecer por decreto regulamentar.
 
-5 - Nas áreas sob gestão de entidades com competências para a gestão territorial agrupada, designadamente as entidades de gestão florestal, as entidades gestoras nas áreas delimitadas como zonas de intervenção florestal, as organizações de agricultores e produtores florestais, respetivas associações e as entidades promotoras e gestoras de áreas integradas de gestão da paisagem (AIGP), as operações de representação gráfica georreferenciada de prédios podem ser promovidas e realizadas por estas entidades e, no âmbito dos procedimentos de expropriação por utilidade pública, pelas entidades expropriantes.
+5 - As operações de RGG de prédios podem, ainda, ser promovidas e realizadas pelas entidades com competências para a gestão territorial agrupada, designadamente, as entidades de gestão florestal, as entidades gestoras nas áreas delimitadas como zonas de intervenção florestal, as entidades promotoras e gestoras de áreas integradas de gestão da paisagem (AIGP), bem como pelas organizações de agricultores e de produtores florestais e respetivas associações, e, no âmbito dos procedimentos de expropriação por utilidade pública, pelas entidades expropriantes.
 
 6 - Nas operações de representação gráfica georreferenciada promovidas pelas autarquias compete-lhes definir as áreas prioritárias de intervenção.
 
 7 - Nos procedimentos tributários de inscrição, atualização ou correção das matrizes prediais, a atuação da Autoridade Tributária e Aduaneira (AT) depende da prévia realização da representação gráfica georreferenciada pelos interessados ou pelos promotores.
+
+8 - As operações de RGG promovidas por iniciativa das entidades referidas no n.º 2 podem ser submetidas por interoperabilidade entre os seus sistemas de informação e o BUPI.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

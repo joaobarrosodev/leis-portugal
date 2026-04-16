@@ -30,6 +30,8 @@
 
 [Artigo 8.º-A — Conferência de documentos](artigo-0008-a.md)
 
+[Artigo 8.º-B — Comunicações proativas](artigo-0008-b.md)
+
 [Artigo 9.º — Promoção oficiosa](artigo-0009.md)
 
 [Artigo 10.º — Dispensa de apresentação por técnico](artigo-0010.md)
@@ -50,7 +52,7 @@
 
 #### Secção III — Disposições comuns
 
-[Artigo 16.º — Conjugação do registo com a representação gráfica georreferenciada](artigo-0016.md)
+[Artigo 16.º — Área do prédio](artigo-0016.md)
 
 [Artigo 17.º — Prédios descritos](artigo-0017.md)
 

@@ -4,7 +4,7 @@
 
 2 - A informação resultante da representação gráfica georreferenciada do prédio rústico ou misto que seja validada nos termos da presente lei, no que se refere à área e à localização geográfica do mesmo, releva para efeitos de natureza cadastral, registal e matricial, sem prejuízo do n.º 5.
 
-3 - A informação resultante da representação gráfica georreferenciada do prédio rústico ou misto que seja validada por todos os proprietários dos prédios confinantes assume a natureza de cadastro predial para todos os efeitos legais a partir da sua comunicação, por interoperabilidade de dados, à Direção-Geral do Território (DGT) para efeitos de integração da informação geométrica dos prédios na carta cadastral, com referência ao NIP.
+3 - A informação resultante da RGG do prédio rústico ou misto que seja validada por todos os proprietários dos prédios confinantes, assume a natureza de cadastro predial, para todos os efeitos legais, a partir da sua comunicação, por interoperabilidade de dados, à Direção-Geral do Território (DGT) para efeitos de integração da informação geométrica dos prédios, na carta cadastral.
 
 4 - Em caso de litígio emergente de sobreposição de polígonos, a representação gráfica georreferenciada dos prédios em causa é apresentada no BUPi pelos respetivos polígonos com evidência das estremas em sobreposição, sendo o prédio identificado pelo centroide até à resolução do conflito.
 
@@ -13,5 +13,9 @@
 6 - Para efeitos tributários, a informação resultante da representação gráfica georreferenciada do prédio produz os efeitos previstos nos n.os 4 e 5 do artigo 14.º da Lei n.º 65/2019, de 23 de agosto.
 
 7 - A informação que nos termos do n.º 3 integre a carta cadastral deve obedecer às normas e procedimentos previstos no Regime Jurídico de Cadastro Predial, aprovado pelo Decreto-Lei n.º 72/2023, de 23 de agosto.
+
+8 - Aquando da integração da informação geométrica dos prédios na carta cadastral, a DGT informa, preferencialmente por via eletrónica, os proprietários dessa integração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02
