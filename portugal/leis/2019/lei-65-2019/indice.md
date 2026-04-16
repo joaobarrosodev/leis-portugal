@@ -30,6 +30,8 @@
 
 [Artigo 7.º-E — Procedimento de alteração de área de prédio rústico inscrito na matriz](artigo-0007-e.md)
 
+[Artigo 7.º-F — Procedimento especial de anexação de prédio rústico](artigo-0007-f.md)
+
 ### Capítulo II — Sistema de informação cadastral simplificada
 
 #### Secção I — Procedimento especial de registo de prédio rústico e misto
@@ -72,4 +74,4 @@
 
 [Anexo I — Listagem dos 153 municípios do território continental que não dispõem de cadastro geométrico da propriedade rústica ou cadastro predial em vigor](anexo-i/anexo.md)
 
-[Anexo II — Listagem dos 19 municípios das Regiões Autónomas dos Açores e da Madeira que não dispõem de cadastro geométrico da propriedade rústica ou cadastro predial em vigor](anexo-ii/anexo.md)
+[Anexo II — Listagem dos 20 municípios das Regiões Autónomas dos Açores e da Madeira que não dispõem de cadastro geométrico da propriedade rústica ou cadastro predial em vigor](anexo-ii/anexo.md)

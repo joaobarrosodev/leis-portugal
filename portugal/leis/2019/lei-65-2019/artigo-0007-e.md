@@ -6,4 +6,10 @@
 
 3 - Para os efeitos previstos no número anterior, as RGG elaboradas são comunicadas pelo BUPi à AT, informando-se, simultaneamente o IRN, I. P., da realização daquela comunicação que, assim, equivale ao pedido de alteração ou retificação de área na matriz a que se refere o n.º 1 do artigo 31.º do Código do Registo Predial, sempre que o interessado pretenda que a descrição predial seja aberta ou atualizada com a área constante da RGG, nos termos previstos no artigo 16.º da Lei n.º 78/2017, de 17 de agosto.
 
+4 - A comunicação das RGG respeitantes a prédios com mais do que uma matriz, rústica ou urbana, compreende a informação da área total do prédio.
+
+5 - Quando as condições técnicas o permitirem, as comunicações previstas no n.º 3 efetuam-se de forma automática, por interoperabilidade de dados.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
+
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

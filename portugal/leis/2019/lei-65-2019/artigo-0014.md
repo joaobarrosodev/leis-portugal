@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Regime emolumentar e tributário
 
-1 - São gratuitos os atos e procedimentos previstos na presente lei que abranjam prédios rústicos ou mistos, com área igual ou inferior a 50 hectares, bem como:
+1 - São gratuitos, até 30 de setembro de 2026, os atos e procedimentos previstos na presente lei que abranjam prédios rústicos ou mistos com área igual ou inferior a 50 hectares, bem como:
 
 a) Os documentos emitidos pelas entidades ou serviços da Administração Pública destinados a instruir o procedimento de RGG e a instruir e suprir as deficiências no âmbito dos procedimentos especialmente previstos na presente lei;
 
@@ -36,8 +36,18 @@ l) Os atos praticados no âmbito de procedimento de alteração de áreas de pr�
 
 6 - Na alteração de área de prédio rústico previamente inscrito na matriz, nos termos do artigo 130.º do Código do Imposto Municipal sobre Imóveis, a informação da RGG resultante do procedimento previsto no artigo 5.º da Lei n.º 78/2017, de 17 de agosto, sobre prédios previamente inscritos na matriz não releva para efeitos de liquidação de impostos sobre o respetivo prédio, mantendo-se, para esse efeito, o recurso à informação previamente existente na matriz.
 
+7 - A partir de 1 de outubro de 2026, por cada RGG, realizada por técnicos habilitados que sejam trabalhadores dos municípios e das entidades intermunicipais ou lhes prestem serviços e se encontrem inscritos no BUPi para prestarem apoio ao cidadão, é devido pelo interessado o valor de:
+
+a) 15 € por cada RGG, até à 9.ª RGG;
+
+b) 10 € por cada RGG, a partir da 10.ª RGG.
+
+8 - Os técnicos habilitados que sejam trabalhadores dos municípios e das entidades intermunicipais asseguram a validação das RGG eletrónicas
+
 > Nota: [Artigo 11.º, Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050) mantém a gratuidade prevista no presente artigo, na redação original, durante o período compreendido entre 25 de agosto de 2023 e 2 de novembro de 2023.
 
 > Nota: [Artigo 16.º, Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050) O presente artigo vigora até 31 de dezembro de 2025.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

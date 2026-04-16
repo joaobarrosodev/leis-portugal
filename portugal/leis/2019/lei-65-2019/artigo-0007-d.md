@@ -8,10 +8,14 @@ a) RGG, pendente de finalização, elaborada por técnico habilitado;
 
 b) Declaração de participação de inscrição de prédio rústico omisso.
 
-3 - Quando a RGG não se encontre validada nos termos previstos no n.º 1 do artigo 7.º, é necessário apresentar declaração de aceitação dos limites do prédio efetuada por, pelo menos, um confinante, devidamente identificado com o NIF e a indicação do artigo matricial do seu prédio.
+3 - Quando a RGG não se encontre validada nos termos previstos no n.º 1 do artigo 7.º, deve ser apresentada declaração de aceitação dos limites do prédio efetuada por, pelo menos, dois confinantes, desde que os respetivos prédios não integrem o domínio público, devidamente identificados com o número de identificação fiscal e a indicação do número da respetiva RGG submetida no BUPi e do artigo matricial do seu prédio.
 
-4 - Após a entrega da declaração para inscrição de prédio rústico omisso, acompanhada dos elementos instrutórios, há lugar à inscrição matricial do prédio, com a atribuição do correspondente artigo matricial, ainda que condicionada à fixação do valor patrimonial tributário, nos termos do Código do Imposto Municipal sobre Imóveis, aplicando-se para o efeito o previsto no n.º 4 do artigo 14.º
+4 - Após a entrega da declaração para inscrição de prédio rústico omisso, acompanhada dos elementos instrutórios, há lugar à inscrição matricial do prédio, com a atribuição do correspondente artigo matricial provisório, ainda que condicionada à fixação do valor patrimonial tributário, nos termos do Código do Imposto Municipal sobre Imóveis, aplicando-se para o efeito o previsto no n.º 4 do artigo 14.º
 
-5 - Após a inscrição matricial do prédio rústico, o promotor deve concluir o procedimento de RGG, retomando o processo que está pendente de finalização no BUPi, com associação do artigo matricial que tenha sido atribuído ao prédio em causa.
+5 - Após a inscrição matricial do prédio rústico, o promotor deve concluir o procedimento de RGG no prazo de 30 dias úteis, retomando o processo que está pendente de finalização no BUPi, com associação do artigo matricial provisório que tenha sido atribuído ao prédio em causa, sob pena de cancelamento da RGG provisória elaborada nos termos previstos na alínea a) do n.º 2 e da eliminação do artigo matricial provisório.
+
+6 - Após a conclusão do procedimento de RGG, o interessado dispõe do prazo de um ano para apresentar o correspondente pedido de registo, sob pena de cancelamento da RGG e da eliminação da inscrição matricial correspondente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02

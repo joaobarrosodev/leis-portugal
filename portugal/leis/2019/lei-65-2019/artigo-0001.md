@@ -14,13 +14,15 @@ ii) Aos prédios rústicos ou mistos descritos no registo, desde que situados em
 
 a) O procedimento especial de justificação de prédio rústico e misto;
 
-b) O procedimento de consulta pública destinado à resolução das situações de validação de RGG com reserva de geometria; e
+b) O procedimento de consulta pública destinado à resolução das situações de validação de RGG com reserva de geometria;
 
-c) Os procedimentos de inscrição de prédio rústico omisso na matriz predial não cadastral e de alteração de área de prédio rústico inscrito na matriz predial não cadastral.
+c) Os procedimentos de inscrição de prédio rústico omisso na matriz predial não cadastral e de alteração de área de prédio rústico inscrito na matriz predial não cadastral; e
+
+d) O procedimento especial de anexação de prédio rústico.
 
 3 - O procedimento a que se refere a alínea a) do número anterior aplica-se aos prédios rústicos ou mistos não descritos no registo, em todo o território nacional, e ainda aos prédios rústicos ou mistos descritos no registo cuja inscrição de aquisição se encontre desatualizada e constitua a primeira atualização após a realização da RGG, situados em concelhos que não dispõem de CGPR ou cadastro predial em vigor.
 
-4 - Os procedimentos a que se referem as alíneas b) e c) do n.º 2 aplicam-se na área dos municípios que não dispõem de CGPR ou cadastro predial em vigor identificados no anexo i e no anexo ii à presente lei e da qual fazem parte integrante.
+4 - Os procedimentos a que se referem as alíneas b), c) e d) do n.º 2 aplicam-se na área dos municípios que não dispõem de cadastro predial identificados no anexo i e no anexo ii à presente lei e da qual fazem parte integrante.
 
 5 - A operacionalização do regime previsto na alínea a) do n.º 1 depende da celebração de um acordo de colaboração interinstitucional entre o Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), o Centro de Coordenação Técnica e cada município, que regula:
 
@@ -34,8 +36,12 @@ b) O modo de partilha de informação de caracterização e identificação dos 
 
 8 - O Centro de Coordenação Técnica, os municípios e as entidades intermunicipais colaboram entre si na expansão do sistema de informação cadastral simplificado e do BUPi.
 
-9 - O novo sistema de informação cadastral simplificado concorre para a elaboração do cadastro predial rústico no plano nacional.
+9 - O Centro de Coordenação Técnica pode emitir orientações técnicas no âmbito dos procedimentos do sistema de informação cadastral simplificado e quanto à implementação e operacionalização do BUPi.
 
-10 - A presente lei promove igualmente a universalização do BUPi, criado pela Lei n.º 78/2017, de 17 de agosto, enquanto plataforma nacional de registo e cadastro do território (PNRCT), abrangendo os prédios urbanos, rústicos e mistos de todo o território nacional.
+10 - O novo sistema de informação cadastral simplificado concorre para a elaboração do cadastro predial rústico no plano nacional.
+
+11 - A presente lei promove igualmente a universalização do BUPi, criado pela Lei n.º 78/2017, de 17 de agosto, enquanto plataforma nacional de registo e cadastro do território (PNRCT), abrangendo os prédios urbanos, rústicos e mistos de todo o território nacional.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2026-1085738183), em vigor a partir de 2026-04-16.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2023 - Diário da República n.º 197/2023, Série I de 2023-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2023-222645050), em vigor a partir de 2023-11-02
