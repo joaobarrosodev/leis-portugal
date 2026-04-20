@@ -34,6 +34,8 @@
 
 [Artigo 13.º — Deveres comuns dos prestadores intermediários dos serviços](artigo-0013.md)
 
+[Artigo 13.º-A — Atuação sobre prestadores de serviços intermediários](artigo-0013-a.md)
+
 [Artigo 14.º — Simples transporte](artigo-0014.md)
 
 [Artigo 15.º — Armazenagem intermediária](artigo-0015.md)
@@ -90,7 +92,7 @@
 
 [Artigo 36.º — Atribuições e competência](artigo-0036.md)
 
-[Artigo 37.º — Contra-ordenação](artigo-0037.md)
+[Artigo 37.º — Contraordenação](artigo-0037.md)
 
 [Artigo 38.º — Sanções acessórias](artigo-0038.md)
 

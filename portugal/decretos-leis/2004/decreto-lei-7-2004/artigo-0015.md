@@ -9,3 +9,5 @@ a) Na actualização da informação;
 b) No uso da tecnologia, aproveitando-a para obter dados sobre a utilização da informação.
 
 3 - As regras comuns passam também a ser aplicáveis se chegar ao conhecimento do prestador que a informação foi retirada da fonte originária ou o acesso tornado impossível ou ainda que um tribunal ou entidade administrativa com competência sobre o prestador que está na origem da informação ordenou essa remoção ou impossibilidade de acesso com exequibilidade imediata e o prestador não a retirar ou impossibilitar imediatamente o acesso.
+
+> Revogado pelo/a Artigo 35.º do/a [Lei n.º 12-A/2026 - Diário da República n.º 73/2026, Suplemento, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2026-1086140524), em vigor a partir de 2026-04-20.

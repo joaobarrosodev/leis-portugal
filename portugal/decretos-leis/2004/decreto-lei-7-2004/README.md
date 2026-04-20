@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-08-30 | Lei n.º 46/2012 |
 | 2020-09-01 | Lei n.º 40/2020 |
 | 2023-06-01 | Lei n.º 26/2023 |
+| 2026-04-20 | Lei n.º 12-A/2026 |

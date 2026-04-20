@@ -11,3 +11,5 @@ a) A confusão eventual dos conteúdos do sítio de origem com os de destino;
 b) O carácter automatizado ou intencional da remissão;
 
 c) A área do sítio de destino para onde a remissão é efectuada.
+
+> Revogado pelo/a Artigo 35.º do/a [Lei n.º 12-A/2026 - Diário da República n.º 73/2026, Suplemento, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2026-1086140524), em vigor a partir de 2026-04-20.
