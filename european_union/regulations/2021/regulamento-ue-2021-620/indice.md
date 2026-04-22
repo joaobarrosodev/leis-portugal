@@ -40,6 +40,8 @@
 
 [Artigo 19.º — Infeção pelo vírus da síndrome da mancha branca (VSMB)](artigo-0019.md)
 
+[Artigo 19.º-A — Infestação por Echinococcus multilocularis](artigo-0019-a.md)
+
 [Artigo 20.º — Revogação](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor e aplicação](artigo-0021.md)
@@ -314,6 +316,18 @@
 
 [zonas e compartimentos de Estados-Membros com um programa de erradicação aprovado para a infeção pelo VSMB em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro](anexo-xviii/zonas-e-compartimentos-de-estados-membros-com-um-programa-de.md)
 
+## ANEXO XIX
+
+### INFESTAÇÃO POR ECHINOCOCCUS MULTILOCULARIS
+
+### PARTE I
+
+[Estados-Membros ou respetivas zonas com o estatuto de indemnidade de doença relativamente à infestação por Echinococcus multilocularis em conformidade com as condições estabelecidas no anexo V, parte V, secção 2, ponto 1, do Regulamento Delegado (UE) 2020/689](anexo-xix/estados-membros-ou-respetivas-zonas-com-o-estatuto-de-indemn.md)
+
+### PARTE II
+
+[Estados-Membros ou respetivas zonas com o estatuto de indemnidade de doença relativamente à infestação por Echinococcus multilocularis em conformidade com as condições estabelecidas no anexo V, parte V, secção 2, ponto 2, do Regulamento Delegado (UE) 2020/689](anexo-xix/estados-membros-ou-respetivas-zonas-com-o-estatuto-de-indemn-2.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ed5f05aa-32ab-11f1-be39-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^1^](http://publications.europa.eu/resource/cellar/39e16316-48a2-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
