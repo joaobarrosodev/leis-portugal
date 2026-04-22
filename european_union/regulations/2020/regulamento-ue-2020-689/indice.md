@@ -308,6 +308,10 @@
 
 [Diarreia viral bovina (DVB)](anexo-iii/diarreia-viral-bovina-dvb.md)
 
+#### Secção 7
+
+[Infestação por Echinococcus multilocularis](anexo-iii/infestacao-por-echinococcus-multilocularis.md)
+
 ## ANEXO IV
 
 ### REQUISITOS ESPECÍFICOS POR DOENÇA PARA A CONCESSÃO, MANUTENÇÃO, SUSPENSÃO E RETIRADA DO ESTATUTO DE INDEMNIDADE DE DOENÇA AO NÍVEL DOS ESTABELECIMENTOS E REQUISITOS ESPECÍFICOS POR DOENÇA PARA A CONCESSÃO E MANUTENÇÃO DO ESTATUTO DE INDEMNIDADE DE DOENÇA A NÍVEL DOS ESTADOS-MEMBROS OU ZONAS
@@ -356,6 +360,10 @@
 
 [ESTATUTO DE INDEMNE DE INFEÇÃO PELO VÍRUS DA DOENÇA DE NEWCASTLE — SEM VACINAÇÃO](anexo-v/estatuto-de-indemne-de-infecao-pelo-virus-da-doenca-de-newca.md)
 
+#### PARTE V
+
+[INFESTAÇÃO POR ECHINOCOCCUS MULTILOCULARIS](anexo-v/infestacao-por-echinococcus-multilocularis.md)
+
 ## ANEXO VI
 
 ### REQUISITOS ESPECÍFICOS RESPEITANTES ÀS DOENÇAS DOS ANIMAIS AQUÁTICOS
@@ -374,18 +382,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0001)) http://www.oie.int/en/standard-setting/terrestrial-manual/access-online/
+> ([^1^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) http://www.oie.int/en/standard-setting/terrestrial-manual/access-online/
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0002)) http://www.oie.int/en/standard-setting/aquatic-manual/access-online/
+> ([^2^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) http://www.oie.int/en/standard-setting/aquatic-manual/access-online/
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0003)) Diretiva 2003/99/CE do Parlamento Europeu e do Conselho, de 17 de novembro de 2003, relativa à vigilância das zoonoses e dos agentes zoonóticos, que altera a Decisão 90/424/CEE do Conselho e revoga a Diretiva 92/117/CEE do Conselho (JO L 325 de 12.12.2003, p. 31).
+> ([^3^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2003/99/CE do Parlamento Europeu e do Conselho, de 17 de novembro de 2003, relativa à vigilância das zoonoses e dos agentes zoonóticos, que altera a Decisão 90/424/CEE do Conselho e revoga a Diretiva 92/117/CEE do Conselho (JO L 325 de 12.12.2003, p. 31).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0004)) Diretiva 92/65/CEE do Conselho, de 13 de julho de 1992, que define as condições de polícia sanitária que regem o comércio e as importações na Comunidade de animais, sémenes, óvulos e embriões não sujeitos, no que se refere às condições de polícia sanitária, às regulamentações comunitárias específicas referidas na secção I do anexo A da Diretiva 90/425/CEE (JO L 268 de 14.9.1992, p. 54).
+> ([^4^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 92/65/CEE do Conselho, de 13 de julho de 1992, que define as condições de polícia sanitária que regem o comércio e as importações na Comunidade de animais, sémenes, óvulos e embriões não sujeitos, no que se refere às condições de polícia sanitária, às regulamentações comunitárias específicas referidas na secção I do anexo A da Diretiva 90/425/CEE (JO L 268 de 14.9.1992, p. 54).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0005)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
+> ([^5^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0006)) Regulamento (CE) n.º 616/2009 da Comissão, de 13 de julho de 2009, relativo à aplicação da Diretiva 2005/94/CE do Conselho no que se refere à aprovação de setores de criação de aves de capoeira e de setores de criação de outras aves em cativeiro no que diz respeito à gripe aviária e a medidas de biossegurança preventiva adicionais nesses setores (JO L 181 de 14.7.2009, p. 16).
+> ([^6^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo à circulação sem caráter comercial de animais de companhia e que revoga o Regulamento (CE) n.º 998/2003 (JO L 178 de 28.6.2013, p. 1, ELI: [http://data.europa.eu/eli/reg/2013/576/oj](http://data.europa.eu/eli/reg/2013/576/oj)).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0013)) Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo à circulação sem caráter comercial de animais de companhia e que revoga o Regulamento (CE) n.º 998/2003 (JO L 178 de 28.6.2013, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CE) n.º 616/2009 da Comissão, de 13 de julho de 2009, relativo à aplicação da Diretiva 2005/94/CE do Conselho no que se refere à aprovação de setores de criação de aves de capoeira e de setores de criação de outras aves em cativeiro no que diz respeito à gripe aviária e a medidas de biossegurança preventiva adicionais nesses setores (JO L 181 de 14.7.2009, p. 16).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#src.E0014)) Regulamento Delegado (UE) 2020/686 da Comissão, de 17 de dezembro de 2019, que complementa o Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho no que se refere à aprovação de estabelecimentos de produtos germinais e aos requisitos de rastreabilidade e de saúde animal aplicáveis à circulação na União de produtos germinais de determinados animais terrestres detidos (ver página 1 do presente Jornal Oficial).
+> ([^8^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo à circulação sem caráter comercial de animais de companhia e que revoga o Regulamento (CE) n.º 998/2003 (JO L 178 de 28.6.2013, p. 1).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento Delegado (UE) 2020/686 da Comissão, de 17 de dezembro de 2019, que complementa o Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho no que se refere à aprovação de estabelecimentos de produtos germinais e aos requisitos de rastreabilidade e de saúde animal aplicáveis à circulação na União de produtos germinais de determinados animais terrestres detidos (ver página 1 do presente Jornal Oficial).

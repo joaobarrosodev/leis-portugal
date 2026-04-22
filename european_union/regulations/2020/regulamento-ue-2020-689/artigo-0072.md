@@ -22,6 +22,8 @@ i) No anexo V, parte III, secção 1, no que respeita ao estatuto de indemne de 
 
 j) No anexo V, parte IV, secção 1, no que respeita ao estatuto de indemne de infeção pelo vírus da doença de Newcastle sem vacinação;
 
+j-A) No anexo V, parte V, secção 2, no que respeita ao estatuto de indemne de infestação por *Echinococcus multilocularis*;
+
 k) No anexo VI, parte II, capítulo 1, secção 2, no que respeita ao estatuto de indemne de SHV;
 
 l) No anexo VI, parte II, capítulo 1, secção 2, no que respeita ao estatuto de indemne de NHI;

@@ -48,18 +48,18 @@ i) ser submetidos às medidas mínimas de controlo de doenças previstas nos art
 
 ii) ser repovoados com peixes provenientes de um estabelecimento situado num Estado-Membro, numa zona ou num compartimento com o estatuto de indemne de SHV ou o estatuto de indemne de NHI ou de um estabelecimento situado num Estado-Membro, numa zona ou num compartimento abrangidos por um programa de erradicação para a SHV ou a NHI.
 
-| Tipo de estabelecimento | Número de visitas sanitárias por ano a cada estabelecimento | Número de amostragens por ano em cada estabelecimento | Número de peixes na amostra [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0015) |  |
+| Tipo de estabelecimento | Número de visitas sanitárias por ano a cada estabelecimento | Número de amostragens por ano em cada estabelecimento | Número de peixes na amostra [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0016) |  |
 | --- | --- | --- | --- | --- |
-| Número de peixes em crescimento | Número de peixes reprodutores [(^2^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0016) |  |  |  |
+| Número de peixes em crescimento | Número de peixes reprodutores [(^2^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0017) |  |  |  |
 | a) Estabelecimentos com peixes reprodutores | 2 | 2 | 50 (primeira visita) 75 (segunda visita) | 30 (primeira ou segunda visita) |
 | b) Estabelecimentos unicamente com peixes reprodutores | 2 | 1 | 0 | 75 (primeira ou segunda visita) |
 | c) Estabelecimentos sem peixes reprodutores | 2 | 2 | 75 (primeira E segunda visita) | 0 |
 | Número máximo de peixes por agregado: 10 |  |  |  |  |
 | (^1^) No caso das zonas costeiras ou dos compartimentos costeiros, as amostras devem ser colhidas não antes de decorridas três semanas após a transferência dos peixes da água doce para a água salgada. (^2^) O fluido seminal ou ovariano dos peixes reprodutores deve ser colhido na altura da maturação, ao fazer-se a extração (*stripping*). |  |  |  |  |
 
-| Tipo de estabelecimento | Número de visitas sanitárias por ano a cada estabelecimento | Número de amostragens por ano em cada estabelecimento | Número de peixes na amostra [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0017) |  |
+| Tipo de estabelecimento | Número de visitas sanitárias por ano a cada estabelecimento | Número de amostragens por ano em cada estabelecimento | Número de peixes na amostra [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0018) |  |
 | --- | --- | --- | --- | --- |
-| Número de peixes em crescimento | Número de peixes reprodutores [(^2^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0018) |  |  |  |
+| Número de peixes em crescimento | Número de peixes reprodutores [(^2^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0019) |  |  |  |
 | **Primeiros dois anos** |  |  |  |  |
 | a) Estabelecimentos com peixes reprodutores | 2 | 1 | 30 (segunda visita) | 0 |
 | b) Estabelecimentos unicamente com peixes reprodutores | 2 | 1 | 0 | 30 (primeira ou segunda visita) |
@@ -125,7 +125,7 @@ c) A delimitação geográfica nas zonas interiores deve incluir a totalidade da
 
 3. O estatuto de indemnidade só pode ser mantido se todas as amostras testadas, utilizando os métodos de diagnóstico estabelecidos na secção 5, ponto 2, tiverem produzido resultados negativos para a SHV ou a NHI e qualquer suspeita de SHV ou NHI tiver sido excluída em conformidade com os métodos de diagnóstico estabelecidos na secção 5, ponto 3.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0019) | Número de visitas sanitárias por ano a cada estabelecimento | Número de peixes na amostra [(^2^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0020), [(^3^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0021) |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0020) | Número de visitas sanitárias por ano a cada estabelecimento | Número de peixes na amostra [(^2^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0021), [(^3^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0022) |
 | --- | --- | --- |
 | Alto | Uma por ano | 30 |
 | Médio | Uma de dois em dois anos | 30 |
@@ -179,7 +179,7 @@ i) ser submetidos às medidas mínimas de controlo de doenças previstas nos art
 
 ii) ser repovoados com peixes provenientes de um estabelecimento situado num Estado-Membro, numa zona ou num compartimento indemnes de infeção pelo VAIS com supressão da HPR ou de um estabelecimento situado num Estado-Membro, numa zona ou num compartimento abrangidos por um programa de erradicação dessa doença.
 
-| Ano da vigilância | Número de visitas sanitárias por ano a cada estabelecimento | Número de exames laboratoriais por ano [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0022) | Número de peixes na amostra |
+| Ano da vigilância | Número de visitas sanitárias por ano a cada estabelecimento | Número de exames laboratoriais por ano [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0023) | Número de peixes na amostra |
 | --- | --- | --- | --- |
 | Ano 1 | Seis | Dois | 75 |
 | Ano 2 | Seis | Dois | 75 |
@@ -239,7 +239,7 @@ c) A delimitação geográfica nas zonas interiores deve incluir a totalidade da
 
 3. O estatuto de indemnidade só pode ser mantido se todas as amostras testadas, utilizando os métodos de diagnóstico estabelecidos na secção 5, ponto 2, tiverem produzido resultados negativos para o VAIS com supressão da HPR e qualquer suspeita de infeção pelo VAIS com supressão da HPR tiver sido excluída em conformidade com os métodos de diagnóstico estabelecidos na secção 5, ponto 3.
 
-| Nível de risco [(^2^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0024) | Número de visitas sanitárias por ano | Número de exames laboratoriais por ano [(^3^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0025), [(^4^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0026) | Número de peixes na amostra |
+| Nível de risco [(^2^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0025) | Número de visitas sanitárias por ano | Número de exames laboratoriais por ano [(^3^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0026), [(^4^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0027) | Número de peixes na amostra |
 | --- | --- | --- | --- |
 | Alto | Duas | Dois | 30 |
 | Médio | Uma | Um | 30 |
@@ -364,7 +364,7 @@ iii) se não forem estabelecidas zonas de proteção e de vigilância separadas,
 
 3. O estatuto de indemne de infeção por *Marteilia refringens* só pode ser mantido se todas as amostras testadas, utilizando os métodos de diagnóstico estabelecidos na secção 5, ponto 2, tiverem produzido resultados negativos para *Marteilia refringens* e qualquer suspeita de infeção por *Marteilia refringens* tiver sido excluída em conformidade com os métodos de diagnóstico estabelecidos na secção 5, ponto 3.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0027) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0028) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |
@@ -465,7 +465,7 @@ iii) se não forem estabelecidas zonas de proteção e de vigilância separadas,
 
 3. O estatuto de indemne de infeção por *Bonamia exitiosa* só pode ser mantido se todas as amostras testadas, utilizando os métodos de diagnóstico estabelecidos na secção 5, ponto 2, tiverem produzido resultados negativos para *Bonamia exitiosa* e qualquer suspeita de infeção por *Bonamia exitiosa* tiver sido excluída em conformidade com os métodos de diagnóstico estabelecidos na secção 5, ponto 3.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0028) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0029) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |
@@ -566,7 +566,7 @@ iii) se não forem estabelecidas zonas de proteção e de vigilância separadas,
 
 3. O estatuto de indemne de infeção por *Bonamia ostreae* só pode ser mantido se todas as amostras testadas, utilizando os métodos de diagnóstico estabelecidos na secção 5, ponto 2, tiverem produzido resultados negativos para *Bonamia ostreae* e qualquer suspeita de infeção por *Bonamia ostreae* tiver sido excluída em conformidade com os métodos de diagnóstico estabelecidos na secção 5, ponto 3.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0029) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0030) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de moluscos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |
@@ -664,7 +664,7 @@ vii) outros fatores de importância epidemiológica identificados.
 
 4. O estatuto de indemne de infeção pelo VSMB só pode ser mantido se todas as amostras testadas, utilizando os métodos de diagnóstico estabelecidos na secção 5, ponto 2, tiverem produzido resultados negativos para o VSMB e qualquer suspeita de infeção pelo VSMB tiver sido excluída em conformidade com os métodos de diagnóstico estabelecidos na secção 5, ponto 3.
 
-| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0030) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de crustáceos na amostra |
+| Nível de risco [(^1^)](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0031) | Número de visitas sanitárias a cada estabelecimento/grupo de estabelecimentos | Número de exames laboratoriais | Número de crustáceos na amostra |
 | --- | --- | --- | --- |
 | Alto | Uma por ano | Um de dois em dois anos | 150 |
 | Médio | Uma de dois em dois anos | Um de dois em dois anos | 150 |

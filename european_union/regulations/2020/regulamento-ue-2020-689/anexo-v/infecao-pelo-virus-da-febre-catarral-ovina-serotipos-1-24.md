@@ -186,7 +186,7 @@ iv) foram submetidos, com resultados negativos, a um método de diagnóstico dir
 
 — durante o período de colheita de sémen: pelo menos de sete em sete dias, no caso de um teste de isolamento do vírus, ou pelo menos de 28 em 28 dias, no caso de um teste PCR;
 
-b) Os embriões de bovinos obtidos *in vivo* foram obtidos de dadores que não apresentam quaisquer sinais clínicos de infeção pelo VFCO no dia da colheita e são colhidos, tratados e armazenados em conformidade com o anexo III, parte 2, do Regulamento Delegado (UE) 2020/686 ([^8^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0014));
+b) Os embriões de bovinos obtidos *in vivo* foram obtidos de dadores que não apresentam quaisquer sinais clínicos de infeção pelo VFCO no dia da colheita e são colhidos, tratados e armazenados em conformidade com o anexo III, parte 2, do Regulamento Delegado (UE) 2020/686 ([^9^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0015));
 
 c) Os embriões de bovinos, que não os embriões obtidos *in vivo*, e os oócitos foram obtidos de dadores que cumprem pelo menos um dos seguintes requisitos:
 

@@ -6,7 +6,7 @@ A autoridade competente deve assegurar que a recolha de amostras, as técnicas, 
 
 a) Com a legislação específica adotada em conformidade com o Regulamento (UE) 2016/429 e as informações e orientações pertinentes disponibilizadas nos sítios Web dos laboratórios de referência da União Europeia (LRUE) e da Comissão;
 
-b) Quando não sejam abrangidas pela legislação, pelas informações e pelas orientações referidas na alínea a), com as orientações em matéria de recolha de amostras, técnicas, validação e interpretação dos métodos de diagnóstico estabelecidas no Manual de Testes de Diagnóstico e Vacinas para Animais Terrestres da Organização Mundial da Saúde Animal (OIE) («Manual para os Animais Terrestres») ([^1^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0001)), conforme alterado, ou no Manual de Testes de Diagnóstico para Animais Aquáticos da OIE («Manual para os Animais Aquáticos») ([^2^](http://publications.europa.eu/resource/cellar/a63b9cab-6d5b-11ee-9220-01aa75ed71a1.0007.02/DOC_1#E0002)), conforme alterado;
+b) Quando não sejam abrangidas pela legislação, pelas informações e pelas orientações referidas na alínea a), com as orientações em matéria de recolha de amostras, técnicas, validação e interpretação dos métodos de diagnóstico estabelecidas no Manual de Testes de Diagnóstico e Vacinas para Animais Terrestres da Organização Mundial da Saúde Animal (OIE) («Manual para os Animais Terrestres») ([^1^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0001)), conforme alterado, ou no Manual de Testes de Diagnóstico para Animais Aquáticos da OIE («Manual para os Animais Aquáticos») ([^2^](http://publications.europa.eu/resource/cellar/a4ddfd6a-3de6-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0002)), conforme alterado;
 
 c) Quando não sejam abrangidas pelas alíneas a) e b) do presente número, com os métodos estabelecidos no artigo 34.º, n.º 2, alínea b), e n.º 3, do Regulamento (UE) 2017/625.
 
@@ -25,6 +25,8 @@ d) No anexo III, secção 4, no que diz respeito à rinotraqueíte infeciosa bov
 e) No anexo III, secção 5, no que diz respeito à infeção pelo vírus da doença de Aujeszky (VDA);
 
 f) No anexo III, secção 6, no que diz respeito à diarreia viral bovina (DVB);
+
+f-A) No anexo III, secção 7, no que diz respeito à infestação por *Echinococcus multilocularis*;
 
 g) No anexo VI, parte II, capítulo 1, secção 5, ponto 2, no que diz respeito à septicemia hemorrágica viral (SHV);
 
