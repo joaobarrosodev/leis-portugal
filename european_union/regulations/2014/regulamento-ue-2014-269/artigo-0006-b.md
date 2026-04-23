@@ -62,9 +62,9 @@ b) Assegure que a pessoa singular ou coletiva, entidade ou organismo constante d
 
 5-E.
 
-Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes [**►M111**](http://publications.europa.eu/resource/celex/32025R2037) às entidades constantes das entradas 56, 270 e 579**◄** na rubrica “Entidades” do anexo I, nas condições que considerem adequadas e após terem determinado que:
+Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes [**►M116**](http://publications.europa.eu/resource/celex/32026R0511) às entidades constantes das entradas 56, 270, 579 e 726**◄** na rubrica “Entidades” do anexo I, nas condições que considerem adequadas e após terem determinado que:
 
-a) Tal é necessário para permitir o pagamento devido pela [**►M111**](http://publications.europa.eu/resource/celex/32025R2037) às entidades constantes das entradas 56, 270 e 579**◄** na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/1767e3a4-27c9-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
+a) Tal é necessário para permitir o pagamento devido pela [**►M116**](http://publications.europa.eu/resource/celex/32026R0511) às entidades constantes das entradas 56, 270, 579 e 726**◄** na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/430b44dc-44b4-11f1-8095-01aa75ed71a1.0015.02/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
 
 b) Esse pagamento constitui a indemnização ou prestação concedida na sequência da ocorrência de um risco e não viola o artigo 2.º, n.º 2, do presente regulamento.
 
@@ -119,5 +119,7 @@ Em derrogação do artigo 2.º do presente regulamento, as autoridades competent
 (d) O saldo de caixa desbloqueado é utilizado pela central de valores mobiliários em questão para cumprir as suas obrigações legais para com os seus participantes e não excede o montante debitado a que se refere a alínea c) do presente número; e
 
 (e) O saldo de caixa desbloqueado não é disponibilizado em violação do disposto no artigo 2.º, n.º 2.
+
+5-K. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos congelados pertencentes à entidade constante da entrada 639 na rubrica “Entidades” do anexo I do presente regulamento, ou a disponibilização de determinados recursos económicos a essa entidade, nas condições que considerem adequadas após terem determinado que esses fundos e recursos económicos são estritamente necessários para facilitar uma redução significativa da aceitação ou da dependência da importação de petróleo bruto russo e desde que o desbloqueamento de fundos ou a disponibilização de recursos económicos estejam concluídos antes de 24 de outubro de 2026.
 
 6. O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente artigo no prazo de duas semanas a contar da mesma.

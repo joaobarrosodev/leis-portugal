@@ -12,6 +12,10 @@ c) Se destinam exclusivamente ao pagamento de encargos ou taxas de serviço corr
 
 d) São necessários para cobrir despesas extraordinárias, desde que a autoridade competente relevante tenha comunicado às autoridades competentes dos outros Estados-Membros e à Comissão, pelo menos duas semanas antes da autorização, os motivos por que considera que deve ser concedida uma autorização específica;
 
-e) Vão ser creditados ou debitados numa conta pertencente ou detida por uma missão diplomática, posto consular ou organização internacional que goze de imunidades nos termos do direito internacional, desde que esses pagamentos se destinem a ser utilizados para efeitos oficiais da missão diplomática, do posto consular ou da organização internacional.
+e) Vão ser creditados ou debitados numa conta pertencente ou detida por uma missão diplomática, posto consular ou organização internacional que goze de imunidades nos termos do direito internacional, desde que esses pagamentos se destinem a ser utilizados para efeitos oficiais da missão diplomática, do posto consular ou da organização internacional;
+
+f) necessárias para as necessidades das organizações intermediárias financiadas pelo Estado para a política cultural externa dos Estados-Membros na Rússia; ou
+
+g) São necessários para os programas de responsabilidade histórica dos Estados-Membros ou para o apoio às minorias étnicas dos Estados-Membros na Rússia.
 
 2. O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida nos termos do n.º 1.
