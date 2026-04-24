@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1984-11-10 | Regimento |
 | 2001-04-26 | Declaração de Rectificação n.º 13/2001 e mais 1 ato |
+| 2026-04-24 | Regimento do Conselho de Estado n.º 1-A/2026 |

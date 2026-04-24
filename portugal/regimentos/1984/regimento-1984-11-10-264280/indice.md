@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## REGIMENTO DO CONSELHO DE ESTADO
+
 ### Capítulo I — Natureza e composição
 
 [Artigo 1.º — (Definição)](artigo-0001.md)
@@ -10,7 +12,7 @@
 
 ### Capítulo II — Competência
 
-[Artigo 3.º — (Competência)](artigo-0003.md)
+[Artigo 3 — (Competência)](artigo-0003.md)
 
 ### Capítulo III — Funcionamento
 
@@ -28,11 +30,11 @@
 
 [Artigo 10.º — (Votação)](artigo-0010.md)
 
-[Artigo 11.º — (Pareceres)](artigo-0011.md)
+[Artigo 11 — (Pareceres)](artigo-0011.md)
 
 [Artigo 12.º — (Deliberações respeitantes a membros do Conselho de Estado)](artigo-0012.md)
 
-[Artigo 13.º — (Actas)](artigo-0013.md)
+[Artigo 13 — (Atas)](artigo-0013.md)
 
 [Artigo 14.º — (Serviços de expediente e apoio)](artigo-0014.md)
 
@@ -42,7 +44,7 @@
 
 [Artigo 16.º — (Divulgação do conteúdo das reuniões)](artigo-0016.md)
 
-[Artigo 17.º — (Publicação dos pareceres)](artigo-0017.md)
+[Artigo 17 — (Publicação dos pareceres)](artigo-0017.md)
 
 [Artigo 18.º — (Publicação da entrada em vigor)](artigo-0018.md)
 
