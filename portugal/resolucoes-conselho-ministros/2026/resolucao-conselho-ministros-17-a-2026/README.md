@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-02-03 | Resolução do Conselho de Ministros n.º 17-A/2026 |
+| 2026-04-25 | Resolução do Conselho de Ministros n.º 74/2026 |
