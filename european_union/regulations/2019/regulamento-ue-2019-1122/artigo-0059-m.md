@@ -6,4 +6,6 @@ a) O pedido do Estado-Membro for apresentado antes de realizado o cálculo do sa
 
 b) A quantidade solicitada exceder o saldo positivo da conta calculado nos termos do artigo 59.º-E ou a quantidade restante;
 
-c) O estado da conta de conformidade RPE que inicia a transferência não permitir a transferência.
+c) O estado da conta de conformidade RPE que inicia a transferência não permitir a transferência;
+
+d) O Estado-Membro não tiver informado o Comité das Alterações Climáticas criado pelo Regulamento (UE) 2018/1999 da sua intenção de transferir uma parte da sua dotação anual de emissões de um determinado ano, tal como exigido pelo artigo 5.º, n.º 5-A, do Regulamento (UE) 2018/842.

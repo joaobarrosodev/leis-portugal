@@ -4,4 +4,4 @@ O administrador central assegura que, a pedido de um Estado-Membro, o Registo da
 
 a) O pedido do Estado-Membro for apresentado antes do cálculo do saldo da conta de conformidade RPE ou após a determinação do valor do estado de conformidade para o ano em causa;
 
-b) A quantidade solicitada for superior a 10 % da dotação anual de emissões para o ano seguinte do período 2021-2025, ou superior a 5 % dessa dotação anual para o ano seguinte do período 2026-2029, determinadas nos termos do artigo 4.º, n.º 3, e do artigo 10.º do Regulamento (UE) 2018/842.
+b) A quantidade solicitada for superior a [**►M6**](http://publications.europa.eu/resource/celex/32026R0109) 7,5 %**◄** da dotação anual de emissões para o ano seguinte do período 2021-2025, ou superior a 5 % dessa dotação anual para o ano seguinte do período 2026-2029, determinadas nos termos do artigo 4.º, n.º 3, e do artigo 10.º do Regulamento (UE) 2018/842.

@@ -6,7 +6,7 @@
 
 em que:
 
-O valor médio das licenças de emissão no ano da devolução é determinado com base no preço final médio de leilão registado nesse ano na plataforma comum de leilões designada nos termos do artigo 26.º, n.º 1, do Regulamento Delegado (UE) 2023/2830 ([^11^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0011)).
+O valor médio das licenças de emissão no ano da devolução é determinado com base no preço final médio de leilão registado nesse ano na plataforma comum de leilões designada nos termos do artigo 26.º, n.º 1, do Regulamento Delegado (UE) 2023/2830 ([^12^](http://publications.europa.eu/resource/cellar/e6446817-7606-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0012)).
 
 O valor médio das licenças de emissão no ano da restituição é determinado com base no preço final médio de leilão registado nesse ano na plataforma comum de leilões designada nos termos do artigo 26.º, n.º 1, do Regulamento Delegado (UE) 2023/2830.
 

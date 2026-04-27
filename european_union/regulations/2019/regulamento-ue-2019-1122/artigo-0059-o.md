@@ -26,7 +26,7 @@ iii) a quantidade total de DAE acumuladas de anos anteriores para o ano em curso
 
 iv) a quantidade total de DAE que podem ser antecipadas para esse ano nos termos do artigo 59.º-I,
 
-v) a quantidade de LMU elegíveis para transferência para contas de conformidade RPE nos termos do artigo 59.º-X ou a quantidade restante disponível nos termos do artigo 59.º-M;
+v) a quantidade de [**►M6**](http://publications.europa.eu/resource/celex/32026R0109) URS**◄** elegíveis para transferência para contas de conformidade RPE nos termos do artigo 59.º-X ou a quantidade restante disponível nos termos do artigo 59.º-M;
 
 2. Seis semanas antes da determinação do valor do estado de conformidade para 2026, o administrador central assegura que o Registo da União calcula e apresenta a soma das DAE solicitadas por todos os Estados-Membros ao abrigo do n.º 1.
 

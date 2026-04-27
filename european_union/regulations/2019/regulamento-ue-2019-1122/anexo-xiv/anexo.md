@@ -1,6 +1,6 @@
 ## ANEXO XIV
 
-Modelo de pedido de dados armazenados no Registo da União, nos termos do artigo 80.º, n.º 3, do Regulamento Delegado (UE) 2019/1122 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/3b9326c1-779f-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#E0031))
+Modelo de pedido de dados armazenados no Registo da União, nos termos do artigo 80.º, n.º 3, do Regulamento Delegado (UE) 2019/1122 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/e6446817-7606-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0037))
 
 | Pedido apresentado ao *[especificar se o pedido é apresentado ao administrador central ou nacional]* do Registo da União nos termos do artigo 80.º, n.º 3, do Regulamento Delegado (UE) 2019/1122 |  |  |
 | --- | --- | --- |

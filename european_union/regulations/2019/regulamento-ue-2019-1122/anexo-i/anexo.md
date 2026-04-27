@@ -28,10 +28,17 @@
 | **III.** ***Contas de negociação do CELE no Registo da União*** |  |  |  |  |  |  |  |
 | Conta de negociação | Pessoa | Administrador nacional ou administrador central que abriu a conta | Conforme aprovado | **Sim** | **Sim** | **Sim** | **Sim** |
 
-| **Nome do tipo de conta** | **Titular da conta** | **Administrador da conta** | **Número de contas deste tipo** | **Dotações anuais de emissões** | **Emissões/remoções contabilizadas** | **Unidades de atenuação das emissões** | **Dotações de flexibilidade para os solos florestais geridos** |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Conta de quantidade total de DAE do RPE da UE | UE | Administrador central | 1 | Sim | Não | Não | Não |
-| Conta de supressão RPE | UE | Administrador central | 1 | Sim | Não | Sim | Não |
-| Conta de quantidade total de DAE da UE ao abrigo do anexo II | UE | Administrador central | 1 | Sim | Não | Não | Não |
-| Conta de reserva de segurança RPE da UE | UE | Administrador central | 1 | Sim | Não | Não | Não |
-| Conta de conformidade RPE | Estado-Membro | Administrador central | 1 por cada um dos 10 anos de conformidade para cada Estado-Membro | Sim | Não | Sim | Não» |
+| Nome do tipo de conta | Titular da conta | Administrador da conta | Número de contas deste tipo | DAE | Emissões/ remoções contabilizadas [(^1^)](http://publications.europa.eu/resource/cellar/e6446817-7606-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0018) | URS | DFSFG [(^2^)](http://publications.europa.eu/resource/cellar/e6446817-7606-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0019) | DFUS [(^3^)](http://publications.europa.eu/resource/cellar/e6446817-7606-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0020) | DFAF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conta de quantidade total de DAE do RPE da UE | UE | Administrador central | 1 | Sim | Não | Não | Não | Não | Não |
+| Conta de supressão RPE | UE | Administrador central | 1 | Sim | Não | Sim | Não | Não | Não |
+| Conta de quantidade total de DAE da UE ao abrigo do anexo II | UE | Administrador central | 1 | Sim | Não | Não | Não | Não | Não |
+| Conta de reserva de segurança RPE da UE | UE | Administrador central | 1 | Sim | Não | Não | Não | Não | Não |
+| Conta de conformidade RPE | Estado-Membro | Administrador central | 1 por cada um dos 10 anos de conformidade para cada Estado-Membro | Sim | Não | Sim | Não | Não | Não |
+| Conta de conformidade LULUCF da UE | UE | Administrador central | 1 por cada um dos 2 períodos de conformidade | Não | Sim | Sim | Não | Não | Não |
+| Conta de supressão LULUCF da UE | UE | Administrador central | 1 abrangendo os 2 períodos de conformidade | Não | Sim | Sim | Sim | Sim | Sim |
+| Conta de conformidade LULUCF do Estado-Membro | Estado-Membro | Administrador central | 1 por cada um dos 2 períodos de conformidade para cada Estado-Membro | Sim | Sim | Sim | Sim | Sim | Sim |
+| Conta central de DFSFG da UE | UE | Administrador central | 1 para o primeiro período de conformidade | Não | Não | Não | Sim | Não | Não |
+| Conta central de DFUS da UE | UE | Administrador central | 1 para o segundo período de conformidade | Não | Não | Não | Não | Sim | Não |
+| Conta central de compensação adicional para a Finlândia [(^4^)](http://publications.europa.eu/resource/cellar/e6446817-7606-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0021) | FI | Administrador central | 1 para o primeiro período de conformidade | Não | Não | Não | Não | Não | Sim |
+| (^1^) As emissões e remoções contabilizadas são pertinentes apenas no primeiro período de conformidade LULUCF. No segundo período de conformidade LULUCF, consideram-se as emissões e remoções comunicadas. (^2^) As DFSFG são emitidas para o primeiro período de conformidade. (^3^) As DFUS são emitidas para o segundo período de conformidade. (^4^) O administrador central cria uma conta central de compensação adicional para a Finlândia com uma dotação adicional de 5 milhões de toneladas de equivalente de dióxido de carbono para o primeiro período de conformidade LULUCF. |  |  |  |  |  |  |  |  |  |
