@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Despesas elegíveis e não elegíveis](artigo-0011.md)
 
-[Artigo 12.º — Abertura de concursos e submissão de candidaturas](artigo-0012.md)
+[Artigo 12 — Abertura de concursos e submissão de candidaturas](artigo-0012.md)
 
 [Artigo 13.º — Processo de análise, seleção e decisão](artigo-0013.md)
 

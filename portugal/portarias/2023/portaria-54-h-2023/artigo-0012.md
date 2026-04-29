@@ -1,4 +1,4 @@
-###### Artigo 12.º — Abertura de concursos e submissão de candidaturas
+###### Artigo 12 — Abertura de concursos e submissão de candidaturas
 
 1 - O aviso de abertura é publicado anualmente e deve conter:
 
@@ -18,7 +18,9 @@ g) O prazo para a decisão das candidaturas;
 
 h) A dotação orçamental disponível e as taxas de apoio;
 
-i) O prazo para a submissão do pedido de alteração.
+i) O prazo para a submissão do pedido de alteração;
+
+j) Os níveis máximos do apoio da União Europeia e da comparticipação de fundos nacionais.
 
 2 - No aviso de abertura podem, ainda, ser fixados montantes mínimos e máximos para o investimento elegível por candidatura e rubrica de despesa.
 
@@ -27,3 +29,5 @@ i) O prazo para a submissão do pedido de alteração.
 4 - As candidaturas, bem como todos os documentos necessários à sua formalização, são submetidas eletronicamente através do preenchimento de um formulário online constante da aplicação disponibilizada no sítio da internet do IVV, I. P.
 
 > Nota: [Artigo 4.º, Portaria n.º 203/2026/1 - Diário da República n.º 82/2026, Série I de 2026-04-28](https://diariodarepublica.pt/dr/detalhe/portaria/203-2026-1095232810) As alterações realizadas pela Portaria n.º 203/2026/1, de 28 de abril, aplicam-se às candidaturas no âmbito do Concurso n.º 1/2026 e seguintes.
+
+> Alterado pelo/a Artigo 2.º do/a , em vigor a partir de 2026-04-29.
