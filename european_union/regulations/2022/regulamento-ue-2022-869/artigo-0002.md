@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do presente regulamento, para além das definições previstas nos Regulamentos (CE) n.º 715/2009, (UE) 2018/1999, (UE) 2019/942 e (UE) 2019/943 e nas Diretivas 2009/73/CE, (UE) 2018/2001 ([^1^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#E0001)) e (UE) 2019/944, entende-se por:
+Para efeitos do presente regulamento, para além das definições previstas nos Regulamentos (CE) n.º 715/2009, (UE) 2018/1999, (UE) 2019/942 e (UE) 2019/943 e nas Diretivas 2009/73/CE, (UE) 2018/2001 ([^1^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0001)) e (UE) 2019/944, entende-se por:
 
 1) «Infraestrutura energética», um equipamento físico ou instalação pertencente às categorias de infraestruturas energéticas que esteja localizado na União ou que ligue a União a um ou mais países terceiros;
 

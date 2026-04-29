@@ -1,3 +1,0 @@
-#### (4) Projetos de interesse comum cujo número mudou em relação à anterior lista da União
-
-O número de projeto de interesse comum dos projetos que fazem parte anterior da lista da União ao abrigo do Regulamento (UE) n.º 347/2013 revogado é alterado devido à reordenação dos projetos ou à inclusão de novos corredores prioritários no Regulamento (UE) 2022/869. Esta alteração diz respeito a alguns projetos que fazem parte das seguintes categorias: eletricidade, redes elétricas inteligentes e redes de CO2. Neste caso, o número de projeto de interesse comum anterior é mencionado, a título meramente informativo, abaixo do nome do projeto.

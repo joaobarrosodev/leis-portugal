@@ -140,72 +140,34 @@
 
 ## ANEXO VII
 
-### LISTA DE PROJETOS DE INTERESSE COMUM E DE PROJETOS DE INTERESSE MÚTUO DA UNIÃO («LISTA DA UNIÃO»)
+[LISTA DE PROJETOS DE INTERESSE COMUM E DE PROJETOS DE INTERESSE MÚTUO DA UNIÃO («LISTA DA UNIÃO»)](anexo-vii/lista-de-projetos-de-interesse-comum-e-de-projetos-de-intere.md)
 
-### referida no artigo 3.º, n.º 4
+[A. PRINCÍPIOS APLICADOS NA ELABORAÇÃO DA LISTA DA UNIÃO](anexo-vii/a-principios-aplicados-na-elaboracao-da-lista-da-uniao.md)
 
-### A. PRINCÍPIOS APLICADOS NA ELABORAÇÃO DA LISTA DA UNIÃO
+[B. LISTA DE PROJETOS DE INTERESSE COMUM E DE PROJETOS DE INTERESSE MÚTUO DA UNIÃO](anexo-vii/b-lista-de-projetos-de-interesse-comum-e-de-projetos-de-inte.md)
 
-[(1) Agregados de projetos de interesse comum e de projetos de interesse mútuo](anexo-vii/1-agregados-de-projetos-de-interesse-comum-e-de-projetos-de.md)
-
-[(2) Tratamento das subestações e das estações de compressão](anexo-vii/2-tratamento-das-subestacoes-e-das-estacoes-de-compressao.md)
-
-[(3) Partes não elegíveis dos projetos de interesse comum ou dos projetos de interesse mútuo](anexo-vii/3-partes-nao-elegiveis-dos-projetos-de-interesse-comum-ou-do.md)
-
-[(4) Projetos de interesse comum cujo número mudou em relação à anterior lista da União](anexo-vii/4-projetos-de-interesse-comum-cujo-numero-mudou-em-relacao-a.md)
-
-### B. LISTA DE PROJETOS DE INTERESSE COMUM E DE PROJETOS DE INTERESSE MÚTUO DA UNIÃO
-
-[(1) Interligações Norte-Sul de eletricidade na Europa Ocidental («NSI West Electricity»)](anexo-vii/1-interligacoes-norte-sul-de-eletricidade-na-europa-ocidenta.md)
-
-[(2) Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e do Sudeste («NSI East Electricity»)](anexo-vii/2-interligacoes-norte-sul-de-eletricidade-na-europa-centro-o.md)
-
-[(3) Plano de Interligação do Mercado Báltico da Energia no setor da eletricidade («BEMIP Electricity»)](anexo-vii/3-plano-de-interligacao-do-mercado-baltico-da-energia-no-set.md)
-
-[(4) Redes ao largo nos mares do Norte («NSOG»)](anexo-vii/4-redes-ao-largo-nos-mares-do-norte-nsog.md)
-
-[(5) Plano de Interligação do Mercado Báltico da Energia para as redes ao largo («BEMIP offshore»)](anexo-vii/5-plano-de-interligacao-do-mercado-baltico-da-energia-para-a.md)
-
-[(6) Redes ao largo meridional e ocidental («SW offshore»)](anexo-vii/6-redes-ao-largo-meridional-e-ocidental-sw-offshore.md)
-
-[(7) Redes ao largo meridional e oriental («SE offshore»)](anexo-vii/7-redes-ao-largo-meridional-e-oriental-se-offshore.md)
-
-[(8) Redes ao largo atlânticas](anexo-vii/8-redes-ao-largo-atlanticas.md)
-
-[(9) Interligações para o hidrogénio na Europa Ocidental («HI West»)](anexo-vii/9-interligacoes-para-o-hidrogenio-na-europa-ocidental-hi-wes.md)
-
-[(10) Interligações de hidrogénio na Europa Centro-Oriental e do Sudeste («HI East»)](anexo-vii/10-interligacoes-de-hidrogenio-na-europa-centro-oriental-e-d.md)
-
-[(11) Plano de Interligação do Mercado Báltico da Energia no setor do hidrogénio («BEMIP Hydrogen»)](anexo-vii/11-plano-de-interligacao-do-mercado-baltico-da-energia-no-se.md)
-
-[(12) Domínio temático prioritário «Implantação de Redes Elétricas Inteligentes»](anexo-vii/12-dominio-tematico-prioritario-implantacao-de-redes-eletric.md)
-
-[(13) Domínio temático prioritário «Redes transfronteiras de dióxido de carbono»](anexo-vii/13-dominio-tematico-prioritario-redes-transfronteiras-de-dio.md)
-
-[(14) Domínio temático prioritário «Redes de Gás Inteligentes»](anexo-vii/14-dominio-tematico-prioritario-redes-de-gas-inteligentes.md)
-
-[(15) Projetos que mantêm o seu estatuto de projeto de interesse comum (derrogação prevista no artigo 24.º)](anexo-vii/15-projetos-que-mantem-o-seu-estatuto-de-projeto-de-interess.md)
+[C. LISTAS DE «PROJETOS QUE DEIXARAM DE SER CONSIDERADOS DE INTERESSE COMUM OU DE INTERESSE MÚTUO» E DE «PROJETOS QUE PASSARAM A FAZER PARTE DE OUTROS PROJETOS DE INTERESSE COMUM OU PROJETOS DE INTERESSE MÚTUO»](anexo-vii/c-listas-de-projetos-que-deixaram-de-ser-considerados-de-int.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
+> ([^1^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2024/1991 do Parlamento Europeu e do Conselho, de 24 de junho de 2024, relativo ao restauro da natureza e que altera o Regulamento (UE) 2022/869 (JO L, 2024/1991, 29.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1991/oj).**◄**
+> ([^2^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2024/1991 do Parlamento Europeu e do Conselho, de 24 de junho de 2024, relativo ao restauro da natureza e que altera o Regulamento (UE) 2022/869 (JO L, 2024/1991, 29.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1991/oj).**◄**
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2024/1789 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, relativo aos mercados internos do gás renovável, do gás natural e do hidrogénio, que altera os Regulamentos (UE) n.º 1227/2011, (UE) 2017/1938, (UE) 2019/942 e (UE) 2022/869 e a Decisão (UE) 2017/684 e que revoga o Regulamento (CE) n.º 715/2009 (JO L, 2024/1789, 15.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1789/oj).
+> ([^3^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2024/1789 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, relativo aos mercados internos do gás renovável, do gás natural e do hidrogénio, que altera os Regulamentos (UE) n.º 1227/2011, (UE) 2017/1938, (UE) 2019/942 e (UE) 2022/869 e a Decisão (UE) 2017/684 e que revoga o Regulamento (CE) n.º 715/2009 (JO L, 2024/1789, 15.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1789/oj).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (CE) n.º 401/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo à Agência Europeia do Ambiente e à Rede Europeia de Informação e de Observação do Ambiente (JO L 126 de 21.5.2009, p. 13).
+> ([^4^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (CE) n.º 401/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo à Agência Europeia do Ambiente e à Rede Europeia de Informação e de Observação do Ambiente (JO L 126 de 21.5.2009, p. 13).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 714/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade e que revoga o Regulamento (CE) n.º 1228/2003 (JO L 211 de 14.8.2009, p. 15).
+> ([^5^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 714/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade e que revoga o Regulamento (CE) n.º 1228/2003 (JO L 211 de 14.8.2009, p. 15).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022, p. 45).».
+> ([^6^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022, p. 45).».
 
-> ([^7^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022, p. 45).».
+> ([^7^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022, p. 45).».
 
-> ([^8^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022 p. 45).».
+> ([^8^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022 p. 45).».
 
-> ([^9^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que cria o Mecanismo Interligar a Europa, altera o Regulamento (UE) n.º 913/2010 e revoga os Regulamentos (CE) n.º 680/2007 e (CE) n.º 67/2010 (JO L 348 de 20.12.2013, p. 129).
+> ([^9^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1316/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que cria o Mecanismo Interligar a Europa, altera o Regulamento (UE) n.º 913/2010 e revoga os Regulamentos (CE) n.º 680/2007 e (CE) n.º 67/2010 (JO L 348 de 20.12.2013, p. 129).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento Delegado (UE) 2022/564 da Comissão, de 19 de novembro de 2021, que altera o Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho no respeitante à lista de projetos de interesse comum da União (JO L 109 de 8.4.2022, p. 14).
+> ([^10^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento Delegado (UE) 2022/564 da Comissão, de 19 de novembro de 2021, que altera o Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho no respeitante à lista de projetos de interesse comum da União (JO L 109 de 8.4.2022, p. 14).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/1398f63c-e313-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo às orientações da União para o desenvolvimento da rede transeuropeia de transportes e que revoga a Decisão n.º 661/2010/UE (JO L 348 de 20.12.2013, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/8a7c3782-7a43-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1315/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo às orientações da União para o desenvolvimento da rede transeuropeia de transportes e que revoga a Decisão n.º 661/2010/UE (JO L 348 de 20.12.2013, p. 1).
