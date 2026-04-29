@@ -19,3 +19,5 @@ g) Definir e propor para decisão superior, tudo o que se torne necessário ao a
 2 - O diretor regional pode, nos termos da lei, delegar ou subdelegar competências, em titulares de cargos de direção.
 
 3 - O diretor regional designa aquele que o substitui nas suas ausências, ou impedimentos.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Regulamentar Regional n.º 10/2026/M - Diário da República n.º 82/2026, Série I de 2026-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2026-1095232812), em vigor a partir de 2026-04-29.

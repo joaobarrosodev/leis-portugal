@@ -28,4 +28,6 @@ a) Coordenar a gestão dos recursos humanos, orçamentais, e patrimoniais móvei
 
 b) Coordenar e executar o procedimento relativo à cabimentação e processamento de despesas da Direção Regional do Equipamento Social e Conservação e da Direção Regional de Planeamento, Recursos e Gestão de Obras Públicas e todas aquelas que se encontram no centro financeiro desta última, relativas a contratos da extinta Secretaria Regional do Equipamento Social, que não transitaram para outros departamentos.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Regulamentar Regional n.º 10/2026/M - Diário da República n.º 82/2026, Série I de 2026-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2026-1095232812), em vigor a partir de 2026-04-29.
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto Regulamentar Regional n.º 22/2025/M - Diário da República n.º 227/2025, Série I de 2025-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2025-950872047), em vigor a partir de 2025-11-25

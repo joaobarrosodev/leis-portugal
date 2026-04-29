@@ -5,3 +5,5 @@
 2 - O disposto no número anterior não prejudica a integração na tabela remuneratória única, feita ao abrigo do artigo 5.º da Lei n.º 75/2014, de 12 de setembro.
 
 3 - Os postos de trabalho relativos às carreiras de coordenador e chefe de departamento são extintos à medida que vagarem.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Regulamentar Regional n.º 10/2026/M - Diário da República n.º 82/2026, Série I de 2026-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2026-1095232812), em vigor a partir de 2026-04-29.
