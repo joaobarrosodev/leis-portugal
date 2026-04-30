@@ -8,6 +8,8 @@
 
 4 - Das listas definitivas de colocação, de ordenação e de exclusão pode ser interposto recurso hierárquico, elaborado em formulário eletrónico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis.
 
-5 - Em casos excecionais e devidamente fundamentados, podem ser admitidas desistências totais do concurso até à publicação das listas de colocação.
+5 - São admitidas desistências totais do concurso, por correio eletrónico, até à publicação das listas de colocação, sendo os candidatos automaticamente retirados das listas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2026/M - Diário da República n.º 83/2026, Série I de 2026-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2026-1095309156), em vigor a partir de 2026-04-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2021/M - Diário da República n.º 94/2021, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2021-163332294), em vigor a partir de 2021-05-15

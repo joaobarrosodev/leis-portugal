@@ -20,6 +20,10 @@
 
 10 - Da colocação pode ser interposto recurso hierárquico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis ao membro do Governo Regional competente.
 
-11 - Em matéria de aceitação de colocação e de apresentação é aplicável o disposto no n.º 6 do artigo 9.º e nos n.os 10 a 14 do artigo 43.º
+11 - Em matéria de aceitação e de apresentação é aplicável o disposto nos n.os 10 a 12 do artigo 43.º
+
+12 - Apenas há lugar à constituição de júri nos casos previstos no n.º 6 ou quando não seja possível aplicar os critérios de graduação profissional e de desempate previstos no presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2026/M - Diário da República n.º 83/2026, Série I de 2026-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2026-1095309156), em vigor a partir de 2026-04-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2018/M - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2018-115609040), em vigor a partir de 2018-06-30

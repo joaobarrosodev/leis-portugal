@@ -1,6 +1,6 @@
 ###### Artigo 43.º — Reserva de recrutamento
 
-1 - Os docentes de carreira de zona pedagógica a quem não é possível atribuir pelo menos 6 horas de componente letiva e os candidatos à contratação inicial, integram a reserva de recrutamento, com vista à satisfação de necessidades transitórias, em horários temporários surgidos após a contratação inicial.
+1 - Os docentes de carreira de zona pedagógica a quem não é possível atribuir pelo menos oito horas de componente letiva no respetivo grupo de recrutamento e os candidatos à contratação inicial integram a reserva de recrutamento, com vista à satisfação de necessidades transitórias, em horários temporários surgidos após a contratação inicial.
 
 2 - Os candidatos são colocados respeitando as alíneas b), d) e e) do artigo 30.º e a ordenação das suas preferências manifestadas nos termos do presente diploma, procedendo-se à atualização da lista de candidatos não colocados.
 
@@ -27,5 +27,7 @@
 13 - Da colocação pode ser interposto recurso hierárquico, cujo formulário eletrónico se encontra disponibilizado na página eletrónica da direção regional responsável pela área da administração e gestão das organizações escolares, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis ao membro do Governo Regional competente.
 
 14 - Os contratos a termo resolutivo consideram-se celebrados na data da apresentação efetiva ao serviço.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2026/M - Diário da República n.º 83/2026, Série I de 2026-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2026-1095309156), em vigor a partir de 2026-04-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2018/M - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2018-115609040), em vigor a partir de 2018-06-30

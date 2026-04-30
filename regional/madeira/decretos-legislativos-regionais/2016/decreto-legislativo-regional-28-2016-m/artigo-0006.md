@@ -4,7 +4,7 @@
 
 a) Anual para o concurso externo, salvo na ausência de docentes que reúnam as condições referidas no n.º 2 do artigo 46.º;
 
-b) Quadrienal para o concurso interno, exceto se houver a necessidade de se proceder a um reajustamento na vinculação de docentes às escolas e aos quadros de zona pedagógica, caso em que, por despacho do membro do Governo Regional responsável pela área da educação, poderá ser aberto um concurso interno extraordinário;
+b) Quadrienal para o concurso interno, podendo assumir diferente periodicidade sempre que seja necessário proceder a um reajustamento na vinculação de docentes às escolas e aos quadros de zona pedagógica, caso em que, por despacho do membro do Governo Regional responsável pela área da educação, poderá ser aberto um concurso interno extraordinário;
 
 c) Com vista ao reajustamento dos grupos de recrutamento de vínculo, poderá ser desencadeado um procedimento especial de transição de grupo de recrutamento, a definir por portaria do membro do Governo Regional responsável pela área da educação, mediada a participação das organizações sindicais, devendo-se, para esse efeito, salvaguardar o princípio da graduação profissional.
 
@@ -41,5 +41,7 @@ g) Menção da regra para apuramento da quota de emprego a preencher por pessoas
 h) Motivos de exclusão da candidatura.
 
 i) Calendário indicativo das várias fases dos concursos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2026/M - Diário da República n.º 83/2026, Série I de 2026-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2026-1095309156), em vigor a partir de 2026-04-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2018/M - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2018-115609040), em vigor a partir de 2018-06-30
