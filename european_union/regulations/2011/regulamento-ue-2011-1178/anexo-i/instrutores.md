@@ -364,7 +364,7 @@ a-A) Em derrogação da alínea a), o curso de formação de TRI: 1) No caso de 
 
 a-B) O curso de formação de TRI incluirá: 1) 25 horas de ensino e aprendizagem; 2) 10 horas de formação técnica, incluindo revisão dos conhecimentos técnicos, preparação de planos de lição e desenvolvimento de aptidões pedagógicas em sala de aula/simulador; 3) Cinco horas de instrução de voo na aeronave adequada, ou num FSTD que represente a mesma aeronave, para aeronaves monopiloto, e 10 horas para as aeronaves multipiloto, ou num FSTD que represente a dita aeronave; 4) Se forem solicitados privilégios para a realização de LIFUS ou de formação de descolagem e aterragem, a seguinte formação, conforme aplicável: i) num FSTD e relacionada com os privilégios relevantes, formação específica adicional que, no caso de privilégios para a realização de formação de descolagem e aterragem, deve incluir formação para procedimentos de emergência relacionados com a aeronave; ii) consolidação da formação específica em conformidade com o ponto 4), subalínea i), em que o requerente deve, na aeronave, prestar formação relacionada com LIFUS ou com a descolagem e aterragem, conforme aplicável, sob a supervisão de um TRI nomeado para o efeito pela ATO.
 
-b) Os requerentes que sejam ou tenham sido titulares de um certificado de instrutor obterão a totalidade de créditos correspondente ao requisito da alínea a), ponto 1;
+b) Os requerentes que sejam ou tenham sido titulares de um certificado de instrutor receberão os créditos correspondentes ao requisito da alínea a-B), ponto 1.
 
 c) Um requerente de um certificado TRI que seja titular de um certificado SFI para o tipo pertinente obterá a totalidade de créditos correspondente aos requisitos do presente número para a emissão de um certificado TRI limitado à instrução de voo em simuladores.
 
@@ -377,6 +377,12 @@ b) A avaliação de competência de um TRI para aviões e helicópteros monopilo
 2. Se nenhum FFS estiver disponível ou acessível, numa combinação de FSTD e numa aeronave;
 
 3. Se nenhum FSTD estiver disponível ou acessível, numa aeronave.
+
+c) Em derrogação da alínea b), a avaliação de competência:
+
+1) no caso de TRI para helicópteros não complexos, pode ser realizado numa combinação de FSTD e numa aeronave, mesmo que esteja disponível e acessível um FFS;
+
+2) no caso de TRI para os helicópteros referidos no apêndice 9, secção A, ponto 1-E, alínea c), pode ser realizado em conformidade com a secção FCL.935.TRI, alínea b), pontos 1, 2 ou 3, independentemente da disponibilidade e acessibilidade do FFS ou do FSTD.
 
 a) Revalidação
 

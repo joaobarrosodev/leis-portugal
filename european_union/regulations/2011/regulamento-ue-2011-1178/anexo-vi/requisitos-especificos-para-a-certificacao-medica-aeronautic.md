@@ -146,7 +146,7 @@ c) Para os efeitos especificados na alínea b), as seguintes pessoas devem ter a
 
 d) As autoridades de licenciamento, os EMA e os CMA referidos na alínea c) devem, de cada vez e imediatamente após terem examinado um requerente ou um titular de um certificado médico de classe 1, introduzir os dados referidos na alínea b) no EAMR, ou atualizá-los, se necessário.
 
-e) Se os dados forem dados pessoais, tal como definido na alínea a) do artigo 2.o do Regulamento (CE) n.o 45/2001 ([^9^](http://publications.europa.eu/resource/cellar/77d98bdb-2d52-11f1-906d-01aa75ed71a1.0003.02/DOC_1#E0024)), as autoridades de licenciamento, os EMA e os CMA devem, sempre que introduzem ou atualizam os dados, informar previamente o requerente ou o titular do certificado de classe 1.
+e) Se os dados forem dados pessoais, tal como definido na alínea a) do artigo 2.o do Regulamento (CE) n.o 45/2001 ([^9^](http://publications.europa.eu/resource/cellar/1ec3ec96-7a68-11f1-bf5e-01aa75ed71a1.0019.02/DOC_2#E0024)), as autoridades de licenciamento, os EMA e os CMA devem, sempre que introduzem ou atualizam os dados, informar previamente o requerente ou o titular do certificado de classe 1.
 
 f) A agência deve garantir a integridade e a segurança do EAMR e das informações aí contidas mediante infraestruturas informáticas adequadas. Deve estabelecer e aplicar, em consulta com as autoridades nacionais competentes, os protocolos e as medidas tecnológicas necessárias para assegurar que qualquer acesso ao EAMR e às informações aí contidas é legítimo e seguro.
 

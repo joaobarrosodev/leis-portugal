@@ -2,7 +2,7 @@
 
 | **DECLARAÇÃO** nos termos do Regulamento (UE) n.º 1178/2011 da Comissão |  |
 | --- | --- |
-| □Declaração inicial □Notificação de alterações [(^1^)](http://publications.europa.eu/resource/cellar/77d98bdb-2d52-11f1-906d-01aa75ed71a1.0003.02/DOC_1#E0036) — número de referência da DTO: |  |
+| □Declaração inicial □Notificação de alterações [(^1^)](http://publications.europa.eu/resource/cellar/1ec3ec96-7a68-11f1-bf5e-01aa75ed71a1.0019.02/DOC_2#E0036) — número de referência da DTO: |  |
 | 1. | **Organização de formação declarada (DTO)** Designação: |
 | 2. | **Local de atividade** Elementos de contacto (endereço, telefone, correio eletrónico) do local de atividade principal da DTO: |
 | 3. | **Pessoal** Elementos de contacto (endereço, telefone, correio eletrónico) do representante da DTO: Elementos de contacto (endereço, telefone, correio eletrónico) do chefe do departamento de formação da DTO e, se for aplicável, do subchefe: |

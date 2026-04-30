@@ -8,7 +8,7 @@ Anexo ao certificado ATO número:
 
 obteve o privilégio de fornecer e ministrar os seguintes cursos de formação em conformidade com a Parte FCL/Parte BFCL/Parte SFCL [AJUSTAR CONFORME O NECESSÁRIO] e utilizar os seguintes FSTD:
 
-| Curso de formação | FSTD utilizado(s), incluindo o código alfabético [(^1^)](http://publications.europa.eu/resource/cellar/77d98bdb-2d52-11f1-906d-01aa75ed71a1.0003.02/DOC_1#E0025) |
+| Curso de formação | FSTD utilizado(s), incluindo o código alfabético [(^1^)](http://publications.europa.eu/resource/cellar/1ec3ec96-7a68-11f1-bf5e-01aa75ed71a1.0019.02/DOC_2#E0025) |
 | --- | --- |
 | (^1^) conforme indicado no certificado de qualificação |  |
 

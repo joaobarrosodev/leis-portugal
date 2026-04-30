@@ -24,7 +24,7 @@ e) Se ela própria utilizar meios de conformidade alternativos para cumprir o di
 
 a) A autoridade competente notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos atos delegados e de execução adotados com base no regulamento, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/77d98bdb-2d52-11f1-906d-01aa75ed71a1.0003.02/DOC_1#E0022)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/1ec3ec96-7a68-11f1-bf5e-01aa75ed71a1.0019.02/DOC_2#E0022)) e nos atos delegados e de execução adotados com base no regulamento, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional.
 
 c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
 
@@ -158,7 +158,7 @@ e) Se a atividade de uma pessoa ou organização envolver mais do que um Estado-
 
 f) A autoridade competente recolhe e trata qualquer informação que considere útil para a atividade de supervisão, nomeadamente para fins de inspeção na placa de estacionamento e de inspeções não anunciadas.
 
-g) No que respeita à certificação e supervisão da conformidade da organização com o disposto na secção ORA.GEN.200A do presente anexo, para além de cumprir o disposto nas alíneas a) a f) da presente secção, a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do anexo II do Regulamento de Execução (UE) 2023/203 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/77d98bdb-2d52-11f1-906d-01aa75ed71a1.0003.02/DOC_1#E0023)), na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
+g) No que respeita à certificação e supervisão da conformidade da organização com o disposto na secção ORA.GEN.200A do presente anexo, para além de cumprir o disposto nas alíneas a) a f) da presente secção, a autoridade competente deve rever qualquer aprovação concedida nos termos da secção IS.I.OR.200, alínea e), do anexo II do Regulamento de Execução (UE) 2023/203 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/1ec3ec96-7a68-11f1-bf5e-01aa75ed71a1.0019.02/DOC_2#E0023)), na sequência do ciclo de auditoria de supervisão aplicável e sempre que sejam introduzidas alterações no âmbito do trabalho da organização.
 
 a) A autoridade competente estabelece e mantém um programa de supervisão que inclui as atividades de supervisão exigidas pelas secções ARA.GEN.300 e ARO.RAMP.
 
