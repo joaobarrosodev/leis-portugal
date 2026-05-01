@@ -1,8 +1,8 @@
 ###### Artigo 6.º — Emissão do parecer
 
-1 - O parecer prévio é vinculativo e pode conter condicionantes a observar obrigatoriamente pelo órgão competente para a decisão de contratar.
+1 - O parecer prévio, quando legalmente devido, é obrigatório e vinculativo, e pode ser condicionado, se necessário, ao cumprimento de requisitos técnicos críticos pelo órgão competente para a decisão de contratar, devendo o respetivo cumprimento ser assegurado antes do início do procedimento de contratação.
 
-2 - O parecer é emitido no prazo de 30 dias a contar, respetivamente, da informação enviada pelo órgão competente para a decisão de contratar ou da comunicação prevista nos n.os 4 e 5 do artigo 3.º
+2 - O parecer é emitido no prazo de 15 dias a contar, respetivamente, da informação enviada pelo órgão competente para a decisão de contratar ou da comunicação prevista no n.º 4 do artigo 3.º, consoante o caso.
 
 3 - A falta de emissão do parecer no prazo previsto no número anterior equivale à emissão de parecer positivo.
 
@@ -10,4 +10,8 @@
 
 5 - Quando o parecer é emitido com condicionantes, o órgão competente para a decisão de contratar reformula a informação, a apreciar, pela AMA, I. P., no prazo de 10 dias contados desde a data da receção dos elementos.
 
-6 - Após o decurso do prazo referido no número anterior, considera-se deferida a solicitação.
+6 - Quando o parecer referido no n.º 1 for emitido com condicionantes, o órgão competente para a decisão de contratar deve demonstrar o seu cumprimento à ARTE, I. P., através da comunicação do lançamento do procedimento pré-contratual.
+
+7 - A violação das condicionantes determinadas no parecer é comunicada pela ARTE, I. P., às entidades competentes para fiscalização para efeitos do disposto no artigo 8.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2026 - Diário da República n.º 29/2026, Série I de 2026-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2026-1045423484), em vigor a partir de 2026-05-01

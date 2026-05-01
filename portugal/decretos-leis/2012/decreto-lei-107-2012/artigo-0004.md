@@ -6,12 +6,16 @@
 
 a) Desalinhamento possível entre os objetivos do projeto e os objetivos estratégicos;
 
-b) Desalinhamento possível do projeto com a arquitetura das tecnologias de informação e comunicação, as normas e as orientações de referência do organismo, do ministério e da Administração Pública;
+b) Desalinhamento possível do projeto com a arquitetura das tecnologias de informação e comunicação, bem como com as normas e as orientações de referência do organismo, do ministério e da Administração Pública, incluindo aquelas que decorram das atribuições da ARTE, I. P., na estratégia de transformação tecnológica e de digitalização do Estado, decorrentes do artigo 3.º do Decreto-Lei n.º 96/2025, de 21 de agosto;
 
-c) Desadequação possível dos custos em relação aos objetivos do projeto.
+c) Desalinhamento possível com as regras de disponibilização de serviços digitais pela Administração Pública previstas no n.º 1 do artigo 3.º do Decreto-Lei n.º 49/2024, de 8 de agosto, tendo em conta a missão da ARTE, I. P., de concretizar um sistema de atendimento omnicanal que garanta uma experiência centrada nas necessidades dos cidadãos e das empresas transversalmente a todos os serviços do Estado;
 
-d) Inexistência de soluções alternativas em «software livre ou de código aberto» ou de soluções em «software livre ou de código aberto» cujo custo total de utilização da solução seja inferior à solução em software proprietário ou sujeito a licenciamento específico, sempre que a decisão de contratar seja relativa à aquisição de licenças de software previstas nas rubricas «Software informático» dos orçamentos dos serviços integrados e dos serviços e fundos autónomos.
+d) Desadequação possível dos custos em relação aos objetivos do projeto.
 
-3 - O disposto no presente artigo não é aplicável às situações previstas nos n.os 3, 4 e 5 do artigo 1.º
+e) Inexistência de soluções alternativas em «software livre ou de código aberto» ou de soluções em «software livre ou de código aberto» cujo custo total de utilização da solução seja inferior à solução em software proprietário ou sujeito a licenciamento específico, sempre que a decisão de contratar seja relativa à aquisição de licenças de software previstas nas rubricas «Software informático» dos orçamentos dos serviços integrados e dos serviços e fundos autónomos.
+
+3 - O disposto no presente artigo não é aplicável às situações previstas nos n.os 3 e 4 do artigo 1.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2026 - Diário da República n.º 29/2026, Série I de 2026-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2026-1045423484), em vigor a partir de 2026-05-01
 
 > Alterado pelo/a Artigo 164.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01

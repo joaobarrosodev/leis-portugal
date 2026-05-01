@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | Lei n.º 83-C/2013 |
 | 2016-04-14 | Declaração de Retificação n.º 5/2016 e mais 1 ato |
 | 2023-02-09 | Decreto-Lei n.º 10/2023 |
+| 2026-05-01 | Decreto-Lei n.º 33/2026 |

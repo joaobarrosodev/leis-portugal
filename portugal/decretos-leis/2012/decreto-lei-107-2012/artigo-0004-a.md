@@ -1,6 +1,6 @@
 ###### Artigo 4.º-A — Aquisição de licenças de software informático
 
-1 - Para efeitos do disposto na alínea d) do n.º 2 do artigo anterior, considera-se 'software livre ou de código aberto' o programa informático que permita, sem o pagamento de licenças de utilização, exercer as seguintes práticas:
+1 - Para efeitos do disposto na alínea e) do n.º 2 do artigo anterior, considera-se ‘software livre ou de código aberto’ o programa informático que permita, sem o pagamento de licenças de utilização, exercer as seguintes práticas:
 
 a) Executar o software para qualquer uso;
 
@@ -26,10 +26,12 @@ f) Custo da formação de utilização do software a adquirir.
 
 3 - As aquisições de software previstas no presente artigo incluem todas as renovações de licenças de software.
 
-4 - Em aquisições iguais ou inferiores a (euro) 10 000, e nos casos previstos no n.º 3 do artigo 1.º, a confirmação prevista na alínea d) do n.º 2 do artigo 4.º é realizada pelo dirigente máximo do serviço.
+4 - Nas aquisições cujo valor do contrato a celebrar seja igual ou inferior ao limite máximo estabelecido para a adoção do procedimento de ajuste direto, nos termos previstos no CCP, e nos casos previstos no n.º 4 do artigo 1.º, a confirmação prevista na alínea e) do n.º 2 do artigo 4.º é realizada pelo dirigente máximo do serviço.
 
 5 - Nos casos em que a entidade adquirente opte pela compra separada de software, manutenção, serviços e outras tipologias, deve submeter a fundamentação da aquisição à Agência para a Modernização Administrativa, I. P., para efeitos de avaliação da despesa a realizar.
 
-6 - O disposto no presente artigo não é aplicável às aquisições cujo contrato seja declarado secreto ou a respetiva execução deva ser acompanhada de medidas especiais de segurança, bem como quando a defesa de interesses essenciais do Estado o exigir, nos termos da alínea f) do n.º 1 do artigo 24.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, bem como aos contratos de aquisição, de manutenção ou de evolução de sistemas operacionais críticos, cuja lista foi aprovada pela Resolução do Conselho de Ministros n.º 48/2012, de 21 de maio.
+6 - O disposto no presente artigo não é aplicável às aquisições cujos contratos sejam declarados secretos ou cuja execução deva ser acompanhada de medidas especiais de segurança, bem como quando os interesses essenciais de defesa e segurança do Estado o exigir.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2026 - Diário da República n.º 29/2026, Série I de 2026-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2026-1045423484), em vigor a partir de 2026-05-01
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
