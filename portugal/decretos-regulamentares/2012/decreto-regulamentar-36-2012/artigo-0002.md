@@ -45,3 +45,5 @@ s) Desenvolver medidas no domínio da informação especializada no âmbito do s
 t) Realizar estudos em matéria de riscos profissionais relacionados com as eventualidades protegidas.
 
 3 - No âmbito das questões legislativas e regulamentares relacionadas com a Sociedade Cooperativa Europeia, cabe à DGSS estudar, propor e acompanhar os processos normativos, procedendo a consulta prévia da Cooperativa António Sérgio para a Economia Social - Cooperativa de Interesse Público de Responsabilidade Limitada (CASES).
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 81/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2026-1081202643).
