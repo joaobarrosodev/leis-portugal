@@ -298,7 +298,7 @@
 | 290 | Coniína | 458-88-8 | 207-282-6 |
 | 291 | *Prunus laurocerasus* L. (água destilada de louro-cereja) | 89997-54-6 | 289-689-9 |
 | 292 | Metirapona (DCI) | 54-36-4 | 200-206-2 |
-| 293 | Substâncias radioactivas, definidas na Directiva 96/29/Euratom que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes [(^1^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0006) |  |  |
+| 293 | Substâncias radioactivas, definidas na Directiva 96/29/Euratom que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes [(^1^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0006) |  |  |
 | 294 | *Juniperus sabina* L. (folhas, óleo essencial e preparações galénicas) | 90046-04-1 | 289-971-1 |
 | 295 | Hioscina (escopolamina), seus sais e seus derivados | 51-34-3 | 200-090-3 |
 | 296 | Sais de ouro |  |  |
@@ -374,7 +374,7 @@
 | 366 | Clorofórmio | 67-66-3 | 200-663-8 |
 | 367 | 2,3,7,8-Tetraclorodibenzo-*p*-dioxina (TCDD) | 1746-01-6 | 217-122-7 |
 | 368 | 6-Acetoxi-2,4-dimetil-1,3-dioxano (dimetoxano) | 828-00-2 | 212-579-9 |
-| 369 | *N*-Óxido de 2-mercaptopiridina: sal de sódio (piritiona sódica) (DCIM) [(^2^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0007) | 3811-73-2 | 223-296-5 |
+| 369 | *N*-Óxido de 2-mercaptopiridina: sal de sódio (piritiona sódica) (DCIM) [(^2^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0007) | 3811-73-2 | 223-296-5 |
 | 370 | *N*-(Triclorometiltio)-4-ciclo-hexano-1,2-dicarboximida (captana – ISO) | 133-06-2 | 205-087-0 |
 | 371 | 2,2′-Di-hidroxi-3,3′,5,5′,6,6′-hexaclorodifenilmetano (hexaclorofeno (DCI)) | 70-30-4 | 200-733-8 |
 | 372 | 3-Óxido de 6-(piperidinil)-2,4-pirimidinodiamina (minoxidil (DCI)) e seus sais | 38304-91-5 | 253-874-2 |
@@ -425,7 +425,7 @@
 | 416 | Células, tecidos ou produtos de origem humana |  |  |
 | 417 | 3,3-Bis(4-hidroxifenil)ftalida [fenolftaleína (DCI)] | 77-09-8 | 201-004-7 |
 | 418 | Ácido 3-imidazol-4-il-acrílico (ácido urocânico) e respectivo éster etílico | 104-98-3/27538-35-8 | 203-258-4/248-515-1 |
-| 419 | Matérias das categorias 1 e 2, tal como definidas, respectivamente, nos artigos 4.º e 5.º do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0008), e os ingredientes delas derivados |  |  |
+| 419 | Matérias das categorias 1 e 2, tal como definidas, respectivamente, nos artigos 4.º e 5.º do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0008), e os ingredientes delas derivados |  |  |
 | 420 | Alcatrões de hulha brutos e refinados | 8007-45-2 | 232-361-7 |
 | 421 | 1,1,3,3,5-Pentametil-4,6-dinitroindano (*moskene*) | 116-66-5 | 204-149-4 |
 | 422 | 5-*terc*-Butil-1,2,3-trimetil-4,6-dinitrobenzeno (*musk tibetene*) | 145-39-1 | 205-651-6 |
@@ -1156,7 +1156,7 @@
 | 1141 | 1,2,3-Tricloropropano | 96-18-4 | 202-486-1 |
 | 1142 | Éter dimetílico de etilenoglicol (EGDME) | 110-71-4 | 203-794-9 |
 | 1143 | Dinocape (ISO) | 39300-45-3 | 254-408-0 |
-| 1144 | Diaminotolueno, produto técnico — mistura de [4-metil-*m*-fenilenodiamina] [(^4^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0009) e [2-metil-*m*-fenilenodiamina] [(^5^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0010) Metilfenilenodiamina | 25376-45-8 | 246-910-3 |
+| 1144 | Diaminotolueno, produto técnico — mistura de [4-metil-*m*-fenilenodiamina] [(^4^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0009) e [2-metil-*m*-fenilenodiamina] [(^5^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0010) Metilfenilenodiamina | 25376-45-8 | 246-910-3 |
 | 1145 | Tricloreto de *p*-clorobenzilo | 5216-25-1 | 226-009-1 |
 | 1146 | Éter difenílico, derivado octabromado | 32536-52-0 | 251-087-9 |
 | 1147 | 1,2-Bis(2-metoxietoxi)etano, éter dimetílico de trietilenoglicol (TEGDME) | 112-49-2 | 203-977-3 |
@@ -1405,14 +1405,14 @@
 | [▼M10](http://publications.europa.eu/resource/celex/32015R1298) |  |  |  |
 | 1379 | 3-Benzilideno cânfora | 15087-24-8 | 239-139-9 |
 | [▼M23](http://publications.europa.eu/resource/celex/32017R1410) |  |  |  |
-| 1380 | 3- e 4-(4-Hidroxi-4-metilpentil)ciclo-hex-3-eno-1-carbaldeído (HICC) [(^6^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0011) | 51414-25-6/ 31906-04-4/ | 257-187-9/ 250-863-4/ |
-| 1381 | 2,6-Di-hidroxi-4-metil-benzaldeído (atranol) [(^6^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0011) | 526-37-4 | — |
-| 1382 | 3-Cloro-2,6-di-hidroxi-4-metil-benzaldeído (cloroatranol) [(^6^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0011) | 57074-21-2 | — |
+| 1380 | 3- e 4-(4-Hidroxi-4-metilpentil)ciclo-hex-3-eno-1-carbaldeído (HICC) [(^6^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0011) | 51414-25-6/ 31906-04-4/ | 257-187-9/ 250-863-4/ |
+| 1381 | 2,6-Di-hidroxi-4-metil-benzaldeído (atranol) [(^6^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0011) | 526-37-4 | — |
+| 1382 | 3-Cloro-2,6-di-hidroxi-4-metil-benzaldeído (cloroatranol) [(^6^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0011) | 57074-21-2 | — |
 | [▼C5](http://publications.europa.eu/resource/celex/32018R0978R%2801%29) |  |  |  |
-| 1383 | Extrato da flor de *Tagetes erecta* [(^7^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0012) | 90131-43-4 | 290-353-9 |
-| Óleo da flor de *Tagetes erecta* [(^8^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0013) | 90131-43-4 | 290-353-9/- |  |
+| 1383 | Extrato da flor de *Tagetes erecta* [(^7^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0012) | 90131-43-4 | 290-353-9 |
+| Óleo da flor de *Tagetes erecta* [(^8^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0013) | 90131-43-4 | 290-353-9/- |  |
 | [▼M30](http://publications.europa.eu/resource/celex/32019R0681) |  |  |  |
-| 1384 | 2-Clorobenzeno-1,4-diamina (2-Chloro-p-Phenylenediamine), seu sulfato e seus sais de dicloridrato [(^9^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0014) quando usado como substância que entra na composição de corantes capilares, incluindo produtos para a coloração de sobrancelhas e produtos para a coloração de pestanas | 615-66-7 61702-44-1 (sulfato) 615-46-3 (dicloridrato) | 210-441-2 262-915-3 210-427-6 |
+| 1384 | 2-Clorobenzeno-1,4-diamina (2-Chloro-p-Phenylenediamine), seu sulfato e seus sais de dicloridrato [(^9^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0014) quando usado como substância que entra na composição de corantes capilares, incluindo produtos para a coloração de sobrancelhas e produtos para a coloração de pestanas | 615-66-7 61702-44-1 (sulfato) 615-46-3 (dicloridrato) | 210-441-2 262-915-3 210-427-6 |
 | [▼M32](http://publications.europa.eu/resource/celex/32019R0831) |  |  |  |
 | 1385 | Cloreto de *cis*-1-(3-cloroalil)-3,5,7-triaza-1-azoniaadamantano (*cis*-CTAC) | 51229-78-8 | 426-020-3 |
 | 1386 | Cloreto de *cis*-1-(3-cloralil)-3,5,7-triaza-1-azoniaadamantano (*cis*-CTAC), quaternium-15 | 51229-78-8 | 426-020-3 |
@@ -1439,15 +1439,19 @@
 | Ácido ortobórico, sal de sódio [10] | 13840-56-7 [10] | 237-560-2 [10] |  |
 | Tetraborato de dissódio deca-hidratado; bórax deca-hidratado [11] | 1303-96-4 [11] | 215-540-4 [11] |  |
 | Tetraborato de dissódio penta-hidratado; bórax penta-hidratado [12] | 12179-04-3 [12] | 215-540-4 [12] |  |
-| [▼M32](http://publications.europa.eu/resource/celex/32019R0831) |  |  |  |
-| 1397 | Perborato de sódio [1] Peroxometaborato de sódio; peroxoborato de sódio [2] | 15120-21-5 [1] | 239-172-9 [1] |
-| 7632-04-4 [2] 10332-33-9 [2] 10486-00-7[2] | 231-556-4 [2] |  |  |
-| 1398 | Ácido perbórico (H3BO2(O2)), sal monossódico, tri-hidratado [1] | 13517-20-9 [1] | 239-172-9 [1] |
+| [▼M53](http://publications.europa.eu/resource/celex/32026R0078) |  |  |  |
+| 1397 | Ácido perbórico (H3BO2(O2)), sal monossódico, tri-hidratado [1] | 13517-20-9 [1] | 239-172-9 [1] |
 | Ácido perbórico, sal de sódio, tetra-hidratado [2] | 37244-98-7 [2] | 234-390-0 [2] |  |
-| Ácido perbórico (HBO(O2)), sal de sódio, tetra-hidratado; peroxoborato de sódio, hexa-hidratado [3] | 10486-00-7 [3] | 231-556-4 [3] |  |
-| 1399 | Ácido perbórico, sal de sódio [1] | 11138-47-9 [1] | 234-390-0 [1] |
-| Ácido perbórico, sal de sódio, mono-hidratado [2] | 12040-72-1 [2] | 234-390-0 [2] |  |
-| Ácido perbórico (HBO(O2)), sal de sódio, mono-hidratado [3] | 10332-33-9 [3] | 231-556-4 [3] |  |
+| Ácido perbórico (HBO(O2)), sal de sódio, tetra-hidratado [3] | 10486-00-7 [3] | — [3] |  |
+| Peroxoborato de sódio hexa-hidratado [4] | — [4] | — [4] |  |
+| Perborato de sódio [5] | 15120-21-5 [5] | 239-172-9 [5] |  |
+| Peroxometaborato de sódio; peroxoborato de sódio [6] | 7632-04-4/ 10332-33-9/ 10486-00-7 [6] | 231-556-4 [6] |  |
+| Ácido perbórico, sal de sódio [7] | 11138-47-9 [7] | 234-390-0 [7] |  |
+| Ácido perbórico, sal de sódio, mono-hidratado [8] | 12040-72-1 [8] | 234-390-0 [8] |  |
+| Ácido perbórico (HBO(O2)), sal de sódio, mono-hidratado [9] | 10332-33-9 [9] | — [9] |  |
+| Borato de trimetilo | 121-43-7 [10] | 204-468-9 [10] |  |
+| [▼M53](http://publications.europa.eu/resource/celex/32026R0078) ————— |  |  |  |
+| [▼M32](http://publications.europa.eu/resource/celex/32019R0831) |  |  |  |
 | 1400 | Hidrogenoborato de dibutilestanho | 75113-37-0 | 401-040-5 |
 | 1401 | Bis(tetrafluoroborato) de níquel | 14708-14-6 | 238-753-4 |
 | 1402 | Mancozebe (ISO); complexo de etilenobis(ditiocarbamato) de manganês (polimérico) com sal de zinco | 8018-01-7 | 616-995-5 |
@@ -1799,9 +1803,9 @@
 | 1640 | Triflumizol (ISO); (1*E*)-*N*-[4-cloro-2-(trifluorometil)fenil]-1-(1*H*-imidazol-1-il)-2-propoxietanimina | 68694-11-1 | 604-708-8 |
 | 1641 | Hidroperóxido de *terc*-butilo | 75-91-2 | 200-915-7 |
 | [▼M38](http://publications.europa.eu/resource/celex/32020R1683) |  |  |  |
-| 1642 | 1,2,4-Tri-hidroxibenzeno [(^10^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 533-73-3 | 208-575-1 |
-| 1643 | 4-Amino-3-hidroxitolueno [(^10^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 2835 -98-5 | 220-620-7 |
-| 1644 | Ácido 2-[(4-Amino-2-nitrofenil)-amino] benzóico [(^10^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 117907-43-4 | 411-260-3 |
+| 1642 | 1,2,4-Tri-hidroxibenzeno [(^10^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 533-73-3 | 208-575-1 |
+| 1643 | 4-Amino-3-hidroxitolueno [(^10^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 2835 -98-5 | 220-620-7 |
+| 1644 | Ácido 2-[(4-Amino-2-nitrofenil)-amino] benzóico [(^10^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0015), quando usado como substância que entra na composição de produtos de coloração capilar e de pestanas | 117907-43-4 | 411-260-3 |
 | [▼C10](http://publications.europa.eu/resource/celex/32021R0850R%2801%29) |  |  |  |
 | 1645 | Cobalto | 7440-48-4 | 231-158-0 |
 | 1646 | Metaldeído (ISO); 2,4,6,8-tetrametil-1,3,5,7-tetraoxaciclo-octano | 108-62-3 | 203-600-2 |
@@ -1889,13 +1893,15 @@
 | 1723 | Pendimetalina (ISO); N-(1-etilpropil)-2,6-dinitro-3,4-xilideno | 40487-42-1 | 254-938-2 |
 | 1724 | Bentazona (ISO); 2,2-dióxido de 3-isopropil-2,1,3-benzotiadiazin-4-ona | 25057-89-0 | 246-585-8 |
 | [▼M50](http://publications.europa.eu/resource/celex/32024R0858) |  |  |  |
-| 1725 | Styrene/Acrylates copolymer (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) Sodium Styrene/Acrylates copolymer (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) | 9010-92-8 | 927-710-1 |
-| 1726 | Copper (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016), Colloidal Copper (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) | 7440-50-8 | 231-159-6 |
-| 1727 | Colloidal silver (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) | 7440-22-4 | 231-131-3 |
-| 1728 | Gold (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016), Colloidal Gold (nano) [INCI] [1] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) Gold Thioethylamino Hyaluronic Acid (nano) [INCI] [2] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) Acetyl heptapeptide-9 Colloidal gold (nano) [INCI] [3] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) | 7440-57-5 [1] 1360157-34-1 [2] — [3] | 231-165-9 [1] — [2] — [3] |
-| 1729 | Platinum (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016), Colloidal Platinum (nano) [INCI] [1] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) Acetyl tetrapeptide-17 Colloidal Platinum (nano) [INCI] [2] [(^11^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0016) | 7440-06-4 [1] — [2] | 231-116-1 [1] — [2] |
+| 1725 | Styrene/Acrylates copolymer (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) Sodium Styrene/Acrylates copolymer (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) | 9010-92-8 | 927-710-1 |
+| 1726 | Copper (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016), Colloidal Copper (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) | 7440-50-8 | 231-159-6 |
+| [▼M53](http://publications.europa.eu/resource/celex/32026R0078) |  |  |  |
+| 1727 | Prata (nano) [1 nm < diâmetro das partículas ≤ 100 nm]; Prata (maciça) [diâmetro das partículas ≥ 1 mm] | 7440-22-4 | 231-131-3 |
+| [▼M50](http://publications.europa.eu/resource/celex/32024R0858) |  |  |  |
+| 1728 | Gold (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016), Colloidal Gold (nano) [INCI] [1] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) Gold Thioethylamino Hyaluronic Acid (nano) [INCI] [2] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) Acetyl heptapeptide-9 Colloidal gold (nano) [INCI] [3] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) | 7440-57-5 [1] 1360157-34-1 [2] — [3] | 231-165-9 [1] — [2] — [3] |
+| 1729 | Platinum (nano) [INCI] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016), Colloidal Platinum (nano) [INCI] [1] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) Acetyl tetrapeptide-17 Colloidal Platinum (nano) [INCI] [2] [(^11^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0016) | 7440-06-4 [1] — [2] | 231-116-1 [1] — [2] |
 | [▼M51](http://publications.europa.eu/resource/celex/32024R0996) |  |  |  |
-| 1730 | 3-(4’-metilbenzilideno) cânfora [(^12^)](http://publications.europa.eu/resource/cellar/ae5a2381-9368-11f0-97c8-01aa75ed71a1.0020.02/DOC_3#E0017); [INCI: 4-Methylbenzylidene Camphor] | 36861-47-9/38102-62-4 | 253-242-6/- |
+| 1730 | 3-(4’-metilbenzilideno) cânfora [(^12^)](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0017); [INCI: 4-Methylbenzylidene Camphor] | 36861-47-9/38102-62-4 | 253-242-6/- |
 | [▼M52](http://publications.europa.eu/resource/celex/32025R0877) |  |  |  |
 | 1731 | Óxido de difenil(2,4,6-trimetilbenzoil)fosfina; INCI: Trimethylbenzoyl Diphenylphosphine Oxide | 75980-60-8 | 278-355-8 |
 | 1732 | 2,2’,6,6’-Tetrabromo-4,4’-isopropilidenodifenol; tetrabromobisfenol-A | 79-94-7 | 201-236-9 |
@@ -1918,5 +1924,21 @@
 | 1749 | 4-Metilimidazole | 822-36-6 | 212-497-3 |
 | 1750 | Di-isocianato de 3,3’-dimetilbifenil-4,4’-di-ilo | 91-97-4 | 202-112-7 |
 | 1751 | Foramsulfuron (ISO); 2-{[(4,6-dimetoxipirimidin-2-il)carbamoil]sulfamoil}-4-formamido-*N*,*N*-dimetilbenzamida; 1-(4,6-dimetoxipirimidin-2-il)-3-(2-dimetilcarbamoil-5-formamidofenilsulfonil)ureia | 173159-57-4 | — |
+| [▼M53](http://publications.europa.eu/resource/celex/32026R0078) |  |  |  |
+| 1752 | Tubos de carbono de paredes múltiplas (grafite sintética em forma tubular) de diâmetro ≥ 30 nm e < 3 μm, comprimento ≥ 5 μm e fator de forma > 3:1, incluindo nanotubos de carbono de paredes múltiplas, MWC(N)T | — | — |
+| 1753 | Massa de reação de 1,3-dioxan-5-ol e 1,3-dioxolan-4-ilmetanol | — | — |
+| 1754 | Oxima de acetona | 127-06-0 | 204-820-1 |
+| 1755 | 2-(Dimetilamino)-2-[(4-metilfenil)metil]-1-[4-(morfolin-4-il)fenil]butan-1-ona | 119344-86-4 | 438-340-0 |
+| 1756 | Neodecanoato de 2,3-epoxipropilo | 26761-45-5 | 247-979-2 |
+| 1757 | Bentiavalicarbe-isopropilo (ISO); [(*S*)-1-{[(*R*)-1-(6-fluoro-1,3-benzotiazol-2-il)etil]carbamoíl}-2-metilpropil]carbamato de isopropilo | 177406-68-7 | — |
+| 1758 | 7-Oxabiciclo[4.1.0]heptano-3-carboxilato de 7-oxabiciclo[4.1.0]hept-3-ilmetilo | 2386-87-0 | 219-207-4 |
+| 1759 | 3-(Aliloxi)-2-hidroxipropanossulfonato de sódio | 52556-42-0 | 258-004-5 |
+| 1760 | 1,4-Dicloro-2-nitrobenzeno | 89-61-2 | 201-923-3 |
+| 1761 | Fenepropidina (ISO); (*R*,*S*)-1-[3-(4-terc-butilfenil)-2-metilpropil]piperidina | 67306-00-7 | — |
+| 1762 | *N,N’*-Metilenodiacrilamida | 110-26-9 | 203-750-9 |
+| 1763 | 2-Etilperoxi-hexanoato de *terc*-butilo | 3006-82-4 | 221-110-7 |
+| 1764 | Borato de trimetilo | 121-43-7 | 204-468-9 |
+| 1765 | *S*-Metolacloro (ISO); 2-cloro-*N*-(2-etil-6-metilfenil)-*N*-[(2*S*)-1-metoxipropan-2-il]acetamida; (*R* a *S* a)-2-cloro-*N*-(6-etil-*o*-tolil)-*N*-[(1*S*)-2-metoxi-1-metiletil]acetamida [com 80-100 % de 2-cloro-*N*-(2-etil-6-metilfenil)-*N*-[(2*S*)-1-metoxipropan-2-il]acetamida e 0-20 % de 2-cloro-*N*-(2-etil-6-metilfenil)-*N*-[(2*R*)-1-metoxipropan-2-il]acetamida] | 87392-12-9 | — |
+| 1766 | Piraclostrobina (ISO); *N*-(2-{[1-(4-clorofenil)-1*H*-pirazol-3-il]oximetil}fenil)-*N*-metoxicarbamato de metilo | 175013-18-0 | — |
 | [▼B](http://publications.europa.eu/resource/celex/32009R1223) |  |  |  |
 | (^1^) JO L 159 de 29.6.1996, p. 1. (^2^) Designação DCIM alterada. (^3^) JO L 273 de 10.10.2002, p. 1. (^4^) Para o ingrediente específico, ver o número de ordem 364 no anexo II. (^5^) Para o ingrediente específico, ver o número de ordem 413 no anexo II. [**►M23**](http://publications.europa.eu/resource/celex/32017R1410) (^6^) A partir de 23 de agosto de 2019, não podem ser colocados no mercado da União os produtos cosméticos que contenham essa substância. A partir de 23 de agosto de 2021, não podem ser disponibilizados no mercado da União os produtos cosméticos que contenham essa substância. **◄** [**►C5**](http://publications.europa.eu/resource/celex/32018R0978R%2801%29) (^7^) A partir de 1 de maio de 2019, não podem ser colocados no mercado da União os produtos cosméticos que contenham esta substância. A partir de 1 de agosto de 2019, não podem ser disponibilizados no mercado da União os produtos cosméticos que contenham esta substância. (^8^) A partir de 1 de maio de 2019, não podem ser colocados no mercado da União os produtos cosméticos que contenham esta substância. A partir de 1 de agosto de 2019, não podem ser disponibilizados no mercado da União os produtos cosméticos que contenham esta substância. **◄** [**►M30**](http://publications.europa.eu/resource/celex/32019R0681) (^9^) A partir de 22 de novembro de 2019, não podem ser colocados no mercado da União produtos de coloração capilar, incluindo os produtos para a coloração de sobrancelhas e os produtos para a coloração de pestanas que contenham estas substâncias. A partir de 22 de fevereiro de 2020, não podem ser disponibilizados no mercado da União produtos de coloração capilar, incluindo os produtos para a coloração de sobrancelhas e os produtos para a coloração de pestanas que contenham estas substâncias. **◄** [**►M38**](http://publications.europa.eu/resource/celex/32020R1683) (^10^) A partir de 3 de setembro de 2021, não podem ser colocados no mercado da União produtos de coloração capilar e de pestanas que contenham estas substâncias. A partir de 3 de junho de 2022, não podem ser disponibilizados no mercado da União produtos de coloração capilar e de pestanas que contenham estas substâncias. **◄** (^11^) A partir de 1 de fevereiro de 2025 não podem ser colocados no mercado da União produtos cosméticos que contenham essa substância. A partir de 1 de novembro de 2025 não podem ser disponibilizados no mercado da União produtos cosméticos que contenham essa substância. (^12^) A partir de 1 de maio de 2025 não podem ser colocados no mercado da União produtos cosméticos que contenham essa substância. A partir de 1 de maio de 2026 não podem ser disponibilizados no mercado da União produtos cosméticos que contenham essa substância. |  |  |  |
