@@ -14,7 +14,7 @@ c) Seja um peróxido orgânico, segundo os critérios enunciados em 2.15;
 
 d) Tenha um calor de decomposição inferior a 300 J/g; ou
 
-e) A sua temperatura de decomposição auto-acelerada (TDAA) seja superior a 75 ºC para um pacote de 50 kg ([^11^](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0022)).
+e) A sua temperatura de decomposição auto-acelerada (TDAA) seja superior a 75 ºC para um pacote de 50 kg ([^11^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0022)).
 
 2.8.2.2. As misturas de substâncias comburentes que preencham os critérios de classificação como substâncias comburentes e contenham 5 % ou mais de substâncias combustíveis orgânicas e não preencham os critérios enunciados nas alíneas a), c), d) ou e) do ponto 2.8.2.1 estarão sujeitas ao procedimento de classificação das substâncias auto-reactivas.
 
@@ -44,13 +44,13 @@ g) Qualquer substância ou mistura auto-reactiva que, nos ensaios em laboratóri
 
 Os elementos do rótulo devem ser utilizados para substâncias ou misturas que preencham os critérios de classificação nesta classe de perigo de acordo com o Quadro 2.8.1.
 
-| Classificação | Tipo A | Tipo B | Tipos C e D | Tipos E e F | Tipo G [(^1^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0023) |
+| Classificação | Tipo A | Tipo B | Tipos C e D | Tipos E e F | Tipo G [(^1^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0023) |
 | --- | --- | --- | --- | --- | --- |
 | Pictogramas GHS |  |  |  |  | Não existem elementos do rótulo atribuídos a esta categoria de perigo |
 | Palavra-sinal | Perigo | Perigo | Perigo | Atenção |  |
 | Advertência de perigo | H240: Risco de explosão sob a ação do calor | H241: Risco de explosão ou de incêndio sob a ação do calor | H242: Risco de incêndio sob a ação do calor | H242: Risco de incêndio sob a ação do calor |  |
 | Recomendação de prudência — Prevenção | P210 P234 P235 P240 P280 | P210 P234 P235 P240 P280 | P210 P234 P235 P240 P280 | P210 P234 P235 P240 P280 |  |
-| Recomendação de prudência — Resposta | P370 + P372 + P380 + P373 | P370 + P380 + P375 [+ P378] [(^2^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0024) | P370 + P378 | P370 + P378 |  |
+| Recomendação de prudência — Resposta | P370 + P372 + P380 + P373 | P370 + P380 + P375 [+ P378] [(^2^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0024) | P370 + P378 | P370 + P378 |  |
 | Recomendação de prudência — Armazenamento | P403 P411 P420 | P403 P411 P420 | P403 P411 P420 | P403 P411 P420 |  |
 | Recomendação de prudência — Eliminação | P501 | P501 | P501 | P501 |  |
 | (^1^) Não são atribuídos elementos de comunicação dos perigos às substâncias do Tipo G, mas as suas propriedades respeitantes a outras classes de perigo serão tidas em conta. (^2^) Consultar a introdução do anexo IV para detalhes sobre a utilização de parênteses retos. |  |  |  |  |  |

@@ -20,7 +20,7 @@ b) Categoria 2 (irritação cutânea) (ver o quadro 3.2.2).
 
 | Categoria | Critérios |
 | --- | --- |
-| Categoria 1 [(^1^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0031) | Danos no tecido cutâneo, nomeadamente necrose visível em toda a epiderme e atingindo a derme, em pelo menos um animal submetido a ensaio após exposição ≤ 4 h |
+| Categoria 1 [(^1^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0031) | Danos no tecido cutâneo, nomeadamente necrose visível em toda a epiderme e atingindo a derme, em pelo menos um animal submetido a ensaio após exposição ≤ 4 h |
 | Subcategoria 1A | Reações de corrosão em pelo menos um animal após exposição ≤ 3 min. durante um período de observação ≤ 1 h |
 | Subcategoria 1B | Reações de corrosão em pelo menos um animal após exposição > 3 min. e ≤ 1 h, e observações ≤ 14 dias |
 | Subcategoria 1C | Reações de corrosão em pelo menos um animal após exposições > 1 h e ≤ 4 h, e observações ≤ 14 dias |

@@ -45,13 +45,13 @@ ii) Para as substâncias para as quais não tenha sido fixado um factor-M para a
 | Toxicidade aguda: |  |
 | — Categorias 1-3 | 0,1 % |
 | — Categoria 4 | 1 % |
-| Corrosão/irritação cutânea | 1 % [(^1^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0013) |
-| Lesões oculares graves/irritação ocular | 1 % [(^2^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0014) |
-| Toxicidade para órgãos-alvo específicos, exposição única, categoria 3 | 1 % [(^3^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0015) |
+| Corrosão/irritação cutânea | 1 % [(^1^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0013) |
+| Lesões oculares graves/irritação ocular | 1 % [(^2^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0014) |
+| Toxicidade para órgãos-alvo específicos, exposição única, categoria 3 | 1 % [(^3^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0015) |
 | Tóxico por aspiração | 1 % |
 | Perigoso para o ambiente aquático |  |
-| — Toxicidade aguda da categoria 1 | 0,1 % [(^4^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0016) |
-| — Toxicidade crónica da categoria 1 | 0,1 % [(^4^)](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0016) |
+| — Toxicidade aguda da categoria 1 | 0,1 % [(^4^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0016) |
+| — Toxicidade crónica da categoria 1 | 0,1 % [(^4^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0016) |
 | — Toxicidade crónica das categorias 2-4 | 1 % |
 | (^1^) Ou < 1 % quando necessário, ver ponto 3.2.3.3.1. (^2^) Ou < 1 % quando necessário, ver ponto 3.3.3.3.1. (^3^) Ou < 1 % quando necessário, ver ponto 3.8.3.4.6. (^4^) Ou < 0,1 % quando necessário, ver ponto 4.1.3.1. |  |
 

@@ -22,7 +22,7 @@ Essa advertência deve ser redigida em conformidade com a parte 4 do anexo II e 
 
 6.
 
-[**►M36**](http://publications.europa.eu/resource/celex/32024R2865) As regras especiais de rotulagem previstas na parte 2 do anexo II são aplicáveis às misturas que contenham substâncias referidas na parte 2 desse anexo.**◄**
+[**►M37**](http://publications.europa.eu/resource/celex/32024R2865) As regras especiais de rotulagem previstas na parte 2 do anexo II são aplicáveis às misturas que contenham substâncias referidas na parte 2 desse anexo.**◄**
 
 As advertências e recomendações devem ser redigidas em conformidade com a parte 3 do anexo III e colocadas na secção do rótulo dedicada às informações suplementares.
 

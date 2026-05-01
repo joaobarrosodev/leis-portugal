@@ -22,6 +22,6 @@ As embalagens que contenham substâncias ou misturas que preencham os requisitos
 
 As embalagens que contenham substâncias ou misturas que preencham os requisitos fixados no ponto 3.2.1 do anexo II devem dispor de um aviso táctil de perigo, em conformidade com o disposto no ponto 3.2.2 do anexo II.
 
-Quando um detergente líquido para a roupa destinado aos consumidores, como definido no artigo 2.º, n.º 1, alínea a), do Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/85bc2a08-7db1-11f0-9af8-01aa75ed71a1.0011.02/DOC_2#E0005)), é apresentado em embalagens solúveis de utilização única, deve estar em conformidade com os requisitos adicionais do ponto 3.3 do anexo II.
+Quando um detergente líquido para a roupa destinado aos consumidores, como definido no artigo 2.º, n.º 1, alínea a), do Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0005)), é apresentado em embalagens solúveis de utilização única, deve estar em conformidade com os requisitos adicionais do ponto 3.3 do anexo II.
 
 3. Considera-se que as embalagens de substâncias e misturas satisfazem os requisitos enunciados nas alíneas a), b) e c) do n.º 1 se obedecerem aos requisitos previstos nas regras aplicáveis ao transporte aéreo, marítimo, rodoviário, ferroviário ou fluvial de mercadorias perigosas.
