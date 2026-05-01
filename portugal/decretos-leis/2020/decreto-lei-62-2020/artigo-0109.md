@@ -16,7 +16,7 @@ f) Proteção dos clientes face à evolução das tarifas, assegurando, simultan
 
 g) Criação de incentivos ao desempenho eficiente das atividades reguladas das empresas;
 
-h) Contribuição para a promoção da eficiência energética e da qualidade ambiental.
+h) Aplicação do princípio da prioridade à eficiência energética, salvaguardando os objetivos climáticos e de sustentabilidade, e promovendo a qualidade ambiental.
 
 2 - O cálculo e a fixação das tarifas e preços regulados são da competência da ERSE, entrando em vigor após a sua publicação nos termos previstos no Regulamento Tarifário.
 
@@ -29,3 +29,5 @@ h) Contribuição para a promoção da eficiência energética e da qualidade am
 6 - Sem prejuízo do disposto na alínea a) do n.º 1, o membro do Governo responsável pela área da energia pode determinar o tratamento tarifário diferenciado dos estabelecimentos de produção de gases de origem renovável e de produção de gases de baixo teor de carbono.
 
 7 - A implementação do número anterior depende de avaliação do impacto da evolução da injeção de outros gases na RPG no equilíbrio económico-financeiro do SNG, a elaborar pela ERSE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 94/2026 - Diário da República n.º 84/2026, Série I de 2026-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2026-1102472596), em vigor a partir de 2026-05-01.
