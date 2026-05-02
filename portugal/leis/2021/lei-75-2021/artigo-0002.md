@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos da presente lei, entende-se por:
+1 - Para efeitos da presente lei, entende-se por:
 
 a) «Pessoas que tenham superado situações de risco agravado de saúde», pessoas que comprovadamente tenham estado em situação de risco agravado de saúde, como definido pela alínea c) do artigo 3.º da Lei n.º 46/2006, de 28 de agosto, e que já não se encontram nesta situação, após a realização de protocolo terapêutico que seja comprovadamente capaz de limitar significativa e duradouramente os seus efeitos;
 
@@ -13,5 +13,9 @@ d) «Consumidor», pessoas na aceção da alínea d) do n.º 1 do artigo 4.º do
 e) ‘Protocolo terapêutico’, orientações sistemáticas utilizadas por profissionais de saúde para planear e implementar tratamentos eficazes para diversas condições clínicas, tendo em consideração o tipo de patologia em causa, o seu estádio, o grau de diferenciação celular e a genética, assim como as caraterísticas da pessoa envolvida;
 
 f) ‘Tratamento coadjuvante’, o tratamento administrado que atua como potenciador do tratamento base, quer seja neoadjuvante ou adjuvante, com carácter farmacológico ou não farmacológico.
+
+2 - Sem prejuízo da definição de outras situações de saúde em sede do acordo ou do decreto-lei previstos, respetivamente, nos n.os 2 e 12 do artigo 15.º-A do regime jurídico do contrato de seguro, aprovado em anexo ao Decreto-Lei n.º 72/2008, de 16 de abril, incluem-se nas situações de saúde abrangidas pelas definições das alíneas a) a c) do n.º 1, e respetivos prazos, a doença oncológica, a VIH, a diabetes e a hepatite C.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 14/2026 - Diário da República n.º 81/2026, Série I de 2026-04-27](https://diariodarepublica.pt/dr/detalhe/lei/14-2026-1092323202), em vigor a partir de 2026-05-02.
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 79/2026 - Diário da República n.º 53/2026, Série I de 2026-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2026-1073088591), em vigor a partir de 2026-04-16.
