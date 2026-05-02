@@ -12,9 +12,17 @@ b) Constitua um ou mais contratos de seguro adequado, relacionado com o contrato
 
 4 - Para efeitos do disposto no número anterior, deve ser apresentada ao consumidor informação sobre a simulação da prestação para cada item de desconto entre o spread base e o spread contratado, tanto no momento inicial de contratação do crédito como futuramente a pedido do consumidor.
 
-5 - Os mutuantes não podem exigir o cumprimento de condição relativa à contratação de outros produtos ou serviços financeiros, acordada nos termos do número anterior, depois de decorrido um ano da decisão de não-contratação dessa taxa reduzida.
+5 - Os mutuantes não podem exigir o cumprimento de condição relativa à contratação de outros produtos ou serviços financeiros, acordada nos termos do n.º 3, depois de decorrido um ano da decisão de não-contratação dessa taxa reduzida.
 
 6 - O membro do Governo responsável pela área das finanças estabelece, através de portaria, os requisitos para a aplicação da alínea b) do n.º 2, nomeadamente a fixação de um prazo máximo para a apreciação da equivalência pelo mutante, o conteúdo aceitável para a recusa, e a possibilidade de uma entidade terceira independente reexaminar a recusa, pelo mutante, de um contrato de seguro distinto que lhe haja sido apresentado pelo mutuário.
+
+7 - Nos seguros de vida que venham a ser exigidos pelo mutuante ao consumidor, nos termos do n.º 2, apenas pode ser exigível cobertura de risco de morte, sem prejuízo de poderem ser propostas ao consumidor outras coberturas, nomeadamente por invalidez ou incapacidade, como forma de reduzir as comissões ou outros custos do contrato de crédito.
+
+8 - A constituição de seguro de vida para garantia de empréstimo, para aquisição ou construção de habitação, pode ser substituída, por opção do mutuário, por hipoteca sobre qualquer outro imóvel, fiança, ou por qualquer outra garantia prevista na lei.
+
+9 - No caso de mutuários casados ou que vivam em união de facto, nos termos da Lei n.º 7/2001, de 11 de maio, em que um dos membros do casal tenha um grau de incapacidade superior a 60 %, nos termos da Lei n.º 38/2004, de 18 de agosto, a constituição de seguro de vida para garantia de empréstimo, para aquisição ou construção de habitação, pode ser, por opção do mutuário, exigida apenas ao membro do casal não-portador de deficiência.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 14/2026 - Diário da República n.º 81/2026, Série I de 2026-04-27](https://diariodarepublica.pt/dr/detalhe/lei/14-2026-1092323202), em vigor a partir de 2026-05-02.
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 24/2023 - Diário da República n.º 103/2023, Série I de 2023-05-29](https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800), em vigor a partir de 2023-06-28
 
