@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Dever de informação ao tomador do seguro, ao segurado e ao subscritor](artigo-0004.md)
 
-[Artigo 5.º — Dever de informação ao beneficiário](artigo-0005.md)
+[Artigo 5 — Dever de informação ao beneficiário](artigo-0005.md)
 
 [Capítulo III](capitulo-iii.md)
 

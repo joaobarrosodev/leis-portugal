@@ -1,4 +1,4 @@
-###### Artigo 5.º — Dever de informação ao beneficiário
+###### Artigo 5 — Dever de informação ao beneficiário
 
 1 - O segurador tem o dever de informar o beneficiário, por escrito, da existência do contrato de seguro ou da operação de capitalização, da sua qualidade de beneficiário e do seu direito às importâncias devidas pelo contrato de seguro ou pela operação de capitalização, sempre que tenha conhecimento da morte do segurado ou do subscritor, no prazo de 30 dias após a data do conhecimento.
 
@@ -11,3 +11,11 @@
 5 - A comunicação a que o segurador está obrigado nos termos do n.os 1, 2 e 3 destina-se a alertar o beneficiário para os factos aí referidos, bem como para solicitar a fundamentação dos pressupostos da ocorrência do risco coberto pelo seguro.
 
 6 - Após o beneficiário ter comprovado a respectiva qualidade e a ocorrência do risco coberto pelo seguro, o segurador deve diligenciar de imediato todos os procedimentos necessários para o pagamento das importâncias devidas.
+
+7 - Para efeitos do disposto no presente artigo, e atento o prazo estabelecido no n.º 1, o Instituto dos Registos e do Notariado, IP, comunica oficiosamente à Autoridade de Supervisão de Seguros e Fundos de Pensões ou às associações setoriais representativas dos seguradores, mediante protocolo para interconexão de dados, a emissão de certificado de óbito dos seus potenciais segurados ou subscritores.
+
+8 - O protocolo de interconexão de dados previsto no número anterior deve ser definido pelos organismos públicos competentes sob orientação da Agência para a Reforma Tecnológica do Estado, IP, tendo em conta o registo central de contratos de seguros de vida, previsto na Norma Regulamentar do Instituto de Seguros de Portugal n.º 14/2010-R, de 27 de outubro, e com recurso à Plataforma de Interoperabilidade na Administração Pública (iAP), ao abrigo do n.º 13 da Resolução do Conselho de Ministros n.º 42/2015, de 19 de junho.
+
+9 - O protocolo previsto no número anterior é sujeito a parecer prévio da Comissão Nacional de Proteção de Dados.
+
+> Alterado pelo/a Artigo 4.º do/a , em vigor a partir de 2026-05-02.
