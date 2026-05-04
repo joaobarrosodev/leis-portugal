@@ -31,3 +31,5 @@
 [Artigo 7.º — Disposições finais](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor e produção de efeitos](artigo-0008.md)
+
+[Assinatura](assinatura.md)
