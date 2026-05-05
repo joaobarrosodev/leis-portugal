@@ -42,9 +42,9 @@ Código NC Designação das mercadorias
 
 4401 21 00 Madeira em estilhas ou em partículas, de coníferas
 
-4401 22 00 Madeira em estilhas ou em partículas, de não coníferas
+[**►M27**](http://publications.europa.eu/resource/celex/32026R0826) ex 4401 22 90 **◄** Madeira em estilhas ou em partículas, de não coníferas
 
-4401 40 90 Desperdícios e resíduos de madeira (exceto serradura), não aglomerados
+[**►M27**](http://publications.europa.eu/resource/celex/32026R0826) ex 4401 49 10 ex 4401 49 90 **◄** Desperdícios e resíduos de madeira (exceto serradura), não aglomerados
 
 ex 4403 11 00 Madeira de coníferas em bruto, não descascada, desalburnada ou esquadriada, tratada com tinta, creosoto ou outros agentes de conservação
 
@@ -64,11 +64,11 @@ ex 4403 26 00 Madeira de coníferas, exceto de pinheiro (*Pinus* spp.), abeto (*
 
 ex 4403 99 00 Madeira de não coníferas [com exceção de madeiras tropicais, de carvalho (*Quercus* spp.), faia (*Fagus* spp.), bétula (vidoeiro) (*Betula* L.), choupo (álamo) (*Populus* spp.) ou eucalipto (*Eucalyptus* spp.)], em bruto, mesmo descascada, desalburnada ou esquadriada, não tratada com tinta, creosoto ou outros agentes de conservação
 
-ex 44 04 Estacas fendidas; estacas aguçadas, não serradas longitudinalmente
+ex 4404 Estacas fendidas; estacas aguçadas, não serradas longitudinalmente
 
 4406 Dormentes de madeira para vias-férreas ou semelhantes
 
-ex 44 07 Madeira de coníferas, serrada ou fendida longitudinalmente, cortada transversalmente ou desenrolada, mesmo aplainada, lixada ou unida pelas extremidades, de espessura superior a 6 mm
+ex 4407 Madeira de coníferas, serrada ou fendida longitudinalmente, cortada transversalmente ou desenrolada, mesmo aplainada, lixada ou unida pelas extremidades, de espessura superior a 6 mm
 
 ex 4407 99 Madeira de não coníferas [com exceção de madeiras tropicais, de carvalho (*Quercus* spp.), faia (*Fagus* spp.), bordo (ácer) (*Acer* spp.), prunóidea (*Prunus* spp.), freixo (*Fraxinus* spp.), bétula (vidoeiro) (*Betula* spp.) ou choupo (álamo) (*Populus* spp.)], serrada ou fendida longitudinalmente, cortada transversalmente ou desenrolada, mesmo aplainada, lixada ou unida pelas extremidades, de espessura superior a 6 mm
 
