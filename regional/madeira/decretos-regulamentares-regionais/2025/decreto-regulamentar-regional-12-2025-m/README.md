@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-09-01 | Decreto Regulamentar Regional n.º 12/2025/M |
 | 2025-11-22 | Decreto Regulamentar Regional n.º 21/2025/M |
 | 2026-03-10 | Decreto Regulamentar Regional n.º 5/2026/M |
+| 2026-05-07 | Decreto Regulamentar Regional n.º 11/2026/M |
