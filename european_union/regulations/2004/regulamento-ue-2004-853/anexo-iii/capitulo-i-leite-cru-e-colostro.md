@@ -16,9 +16,9 @@ e) Em relação aos quais, em caso de administração de substâncias ou produto
 
 a) Em especial, no tocante à brucelose, o leite cru e o colostro devem provir de:
 
-i) vacas ou búfalas pertencentes a um efectivo que, na acepção da Directiva 64/432/CEE ([^19^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0028)), esteja indemne ou oficialmente indemne de brucelose,
+i) vacas ou búfalas pertencentes a um efectivo que, na acepção da Directiva 64/432/CEE ([^20^](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0029)), esteja indemne ou oficialmente indemne de brucelose,
 
-ii) ovelhas ou cabras pertencentes a uma exploração oficialmente indemne ou indemne de brucelose, na acepção da Directiva 91/68/CEE ([^20^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0029)), ou
+ii) ovelhas ou cabras pertencentes a uma exploração oficialmente indemne ou indemne de brucelose, na acepção da Directiva 91/68/CEE ([^21^](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0030)), ou
 
 iii) fêmeas de outras espécies pertencentes, no caso de espécies sensíveis à brucelose, a efectivos examinados regularmente para detecção dessa doença ao abrigo de um plano de controlo aprovado pela autoridade competente.
 
@@ -58,7 +58,7 @@ c) O leite e o colostro de animais que apresentem sinais clínicos de doença do
 
 d) Sejam identificados os animais submetidos a tratamento médico susceptíveis de provocar a transferência de resíduos para o leite e para o colostro, e que o leite e o colostro obtidos desses animais antes do final do intervalo de segurança prescrito não sejam utilizados para consumo humano;
 
-e) Os líquidos ou aerossóis para as tetas só sejam utilizados após autorização ou registo em conformidade com os procedimentos estabelecidos na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^21^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0030)); e
+e) Os líquidos ou aerossóis para as tetas só sejam utilizados após autorização ou registo em conformidade com os procedimentos estabelecidos na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^22^](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0031)); e
 
 f) O colostro seja ordenhado separadamente e não seja misturado com o leite cru.
 
@@ -98,26 +98,26 @@ a) Os operadores de empresas do sector alimentar devem dar início aos procedime
 
 i) no tocante ao leite cru de vaca:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 100 000 [(^*1^)](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0031) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 100 000 [(^*1^)](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0032) |
 | --- | --- |
-| Contagem de células somáticas (por ml) | ≤ 400 000 [(^*2^)](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0032) |
+| Contagem de células somáticas (por ml) | ≤ 400 000 [(^*2^)](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0033) |
 | (^*1^) Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. (^*2^) Média geométrica constatada ao longo de um período de três meses, com, pelo menos, uma colheita mensal, a não ser que a autoridade competente especifique outra metodologia para atender às variações sazonais nos níveis de produção. |  |
 
 ii) no tocante ao leite cru de outras espécies:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 1 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0033) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 1 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0034) |
 | --- | --- |
 | (^*1^) Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. |  |
 
 b) Todavia, se se pretender utilizar leite cru de espécies diferentes da vaca no fabrico de produtos feitos com leite cru por um processo que não inclua nenhum tratamento térmico, os operadores de empresas do sector alimentar devem tomar as medidas necessárias para assegurar que o leite cru utilizado obedece ao seguinte critério:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0034) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 500 000 [(^*1^)](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0035) |
 | --- | --- |
 | (^*1^) Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. |  |
 
 4. Sem prejuízo da Directiva 96/23/CE, os operadores de empresas do sector alimentar devem dar início aos procedimentos destinados a garantir que não é colocado leite cru no mercado:
 
-a) Cujo teor de resíduos de antibióticos ultrapasse os níveis autorizados para qualquer uma das substâncias referidas nos anexos I e III do Regulamento (CEE) n.º 2377/90 ([^22^](http://publications.europa.eu/resource/cellar/c1d863bf-175c-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0035)); ou
+a) Cujo teor de resíduos de antibióticos ultrapasse os níveis autorizados para qualquer uma das substâncias referidas nos anexos I e III do Regulamento (CEE) n.º 2377/90 ([^23^](http://publications.europa.eu/resource/cellar/7f00c98f-74b0-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0036)); ou
 
 b) Quando o total combinado dos resíduos de todas as substâncias antibióticas ultrapasse qualquer valor máximo permitido.
 

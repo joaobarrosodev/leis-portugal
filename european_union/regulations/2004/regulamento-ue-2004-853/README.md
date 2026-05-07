@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-11-09 | leis-portugal (ato por identificar) |
 | 2025-11-18 | REGULAMENTO DELEGADO (UE) 2025/1449 |
 | 2026-01-27 | leis-portugal (ato por identificar) |
+| 2026-05-07 | REGULAMENTO DELEGADO (UE) 2026/252 |
