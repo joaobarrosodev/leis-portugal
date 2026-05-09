@@ -1,16 +1,20 @@
-## TABELA V
+## TABELA V — 1-boc-4-piperidona
 
 3,4-metilenodioxifenil-2-propanona.
 
-(alfa)-fenilacetoacetamida (APAA).
+4-piperidona
 
-(alfa)-fenilacetoacetato de metilo (MAPA).
+α-fenilacetoacetamida (APAA)
 
-(alfa)-fenilacetoacetonitrilo.
+α -fenilacetoacetato de metilo (MAPA)
+
+α -fenilacetoacetonitrilo.
 
 Ácido lisérgico.
 
-Ácido PMK glicídico (ácido 3,4-MDP-2-P-metilglicídico).
+Ácido P-2-P metilglicídico («ácido BMK glicídico») (todos os estereoisómeros).
+
+Ácido 3,4-MDP-2-P metilglicídico («ácido PMK glicídico») (todos os estereoisómeros).
 
 Efedrina.
 
@@ -40,7 +44,13 @@ Safrole.
 
 tert-Butil 4-(fenilamino)piperidina-1-carboxilato (1-boc-4-AP).
 
+Esteres metílico, etílico, propílico, isopropílico, butílico, isobutílico, sec-butílico e tert-butílico do ácido P-2-P metilglicídico.
+
+Esteres etílico, propílico, isopropílico, butílico, isobutílico, sec-butílico e tert-butílico do ácido 3,4-MDP-2-P metilglicídico.
+
 Os sais, os esterioisómeros e os isómeros óticos das substâncias inscritas na presente tabela em todos os casos em que a existência desses sais seja possível.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 19-F/2026 - Diário da República n.º 89/2026, Suplemento, Série I de 2026-05-08](https://diariodarepublica.pt/dr/detalhe/lei/19-f-2026-1114077553), em vigor a partir de 2026-05-09.
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 9/2023 - Diário da República n.º 45/2023, Série I de 2023-03-03](https://diariodarepublica.pt/dr/detalhe/lei/9-2023-208124551), em vigor a partir de 2023-03-04
 

@@ -1,6 +1,10 @@
-## TABELA I-A
+## Anexo TABELA I-A
 
-2-metil-AP-237 (1-{2metil-4-[(2E)-3-fenilprop-2-en-1-il]piperazina-1-il}butan-1ona)
+2-Metil-AP-237 (1-{2-metil-4-[(2E)-3-fenilprop-2-en-1-il]piperazina-1-il}butan-1-ona).
+
+3-metilfentanil (N-(3-metil-1-fenetil-4-piperidil) propionanilida e os seus dois isómeros cis e trans).
+
+4-fluoroisobutirilfentanilo ou 4F-iBF ou 4-FIBF ou pFIBF (N-(4-fluorofenil)-N-(1-fenetilpiperidin-4-il)isobutiramida).
 
 Acetil-alfa-metilfentanil (N-[1-(alfa) metilfenetil-4-piperidil] acetanilida).
 
@@ -50,13 +54,15 @@ Betametadol (beta-6-dimetilamino-4,4-difenil-3-heptanol).
 
 Betaprodina (beta-1,3-dimetil-4-fenil-4-propionoxipiperidina).
 
-Bezitramida (1-(3-ciano-3,3-difenilpropil)-4-(2-oxo-3-propionil-1-benzimidazolinil)-piperidina).
+Bezitramida (1-(3-ciano-3,3-difenilpropil)-4-(2-oxo-3-propionil-1-benzimidazolinil)-piperid ina).
 
 Brorfina (1-{1-[1-(4-bromofenil)etil]piperidina-4-il}-1,3-di-hidro-2H-benzimidazole-2-ona).
 
 Butirato de dioxafetilo (etil-4-morfolino-2,2-difenilbutirato).
 
 Butirfentanilo (N-fenil-N-[1-(2-feniletil)-4-iperidinil]butanamida).
+
+Butonitazeno (2-[(4-butoxifenil)metil]-N,N-dietil-5-nitro-1H-benzimidazole-1-etanamina).
 
 Carfentanilo (1-(2-feniletil)-4-[fenil(propanoil)amino]piperidina-4-carboxilato de metilo).
 
@@ -84,7 +90,7 @@ Dextropropoxifeno ((+)-4-dimetilamino-3-metil-1,2-difenil-2-butanol propionato).
 
 Diampromida (N-[(2-metilfenetilamino)-propil]-propionanilida).
 
-Dietiltiambuteno (3 dietilamino-1,1-di-'2'-tienil)-1-buteno).
+Dietiltiambuteno (3 dietilamino-1,1-di-’2’-tienil)-1-buteno).
 
 Difenoxilato (éster etílico do ácido 1-(3-ciano-3,3-difenilpropil)-4-fenilpiperidino-4-carboxílico).
 
@@ -92,7 +98,7 @@ Difenoxina (- ácido-1-(3-ciano-3,3-difenilpropil)-4-fenilisonipecótico).
 
 Diidrocodeína (- 6-hidroxi-3-metoxi-17-metil-4,5-epoximorfinano).
 
-Diidroetorfina (7,8-diidro-7-(alfa)-[1-(R)-hidroxi-1-metilbutil]-6,14-enab-etanotetraidrooripavina).
+Diidroetorfina (7,8-diidro-7-(alfa)-[1-(R)-hidroxi-1-metilbutil]-6,14-enab-etanotetraidrooripa vina).
 
 Di-hidromorfina (3,6-di-hidroxi-4,5-epoxi-17-metilmorfinano).
 
@@ -100,21 +106,21 @@ Dimefeptano (6-dimetilamino-4,4-difenil-3-heptanol).
 
 Dimenoxadol (2-dimetilaminoetilo-1-etoxi-1,1-difenilacetato).
 
-Dimetiltiambuteno (3-dimetilamino-1,1-di-'2'-tienil)-1-buteno).
+Dimetiltiambuteno (3-dimetilamino-1,1-di-’2’-tienil)-1-buteno).
 
 Dipipanona (4,4-difenil-6-piperidina-3-heptanona).
 
 Drotebanol (3,4-dimetoxi-17-metilmorfinano-6-beta, 14-diol).
 
-etazeno (2-[(4-etoxifenil)metil]-N,N-dietil-1H-benzimidazol-1-etanamina).
+Etazeno (2-[(4-etoxifenil)metil]-N,N-dietil-1H-benzimidazol-1-etanamina).
 
-Etilmetiltiambuteno (3-etilmetilamino-1,1-di-'2'-tienil)-1-buteno).
+Etilmetiltiambuteno (3-etilmetilamino-1,1-di-’2’-tienil)-1-buteno).
 
 Etilmorfina (3-etoxi-4,5-epoxi-6-hidroxi-17-metil-7-morfineno; 3-etilmorfina).
 
 Etonitazeno (1-dietilaminoetil-2-para-etoxibenzil-5-nitrobenzimidazol).
 
-etonitazepino (2-[(4-etoxifenil)metil]-5-nitro-1-(2-pirrolidin-1-iletil)-1H-benzoimidazol).
+Etonitazepino (2-[(4-etoxifenil)metil]-5-nitro-1-(2-pirrolidin-1-iletil)-1H-benzoimidazol).
 
 Etorfina (tetra-hidro-7-(1-hidroxi-1-metilbutil)-6,14-endoetenooripavina).
 
@@ -124,15 +130,13 @@ Fenadoxona (6-morfolino-4,4-difenil-3-heptanona).
 
 Fenanpromida (N-(1-metil-2-piperidinoetil)-propionalida).
 
-Fenazocina ('2'-hidroxi-5,9-dimetil-2-fenetil-6,7-benzomorfano).
+Fenazocina (’2’-hidroxi-5,9-dimetil-2-fenetil-6,7-benzomorfano).
 
 Fenomorfano (3-hidroxi-N-fenetilmorfinano).
 
 Fenopiridina (éster etílico de ácido 1-(3-hidroxi-3-fenilpropil)-fenil-piperidino-4-carboxílico).
 
 Fentanil (1-fenetil-4-N-propionilanilinopiperidina).
-
-4-fluoroisobutirilfentanilo ou 4F-iBF ou 4-FIBF ou pFIBF (N-(4-fluorofenil)-N-(1-fenetilpiperidin-4-il)isobutiramida).
 
 Folcodina (3-(2-morfolino-etoxi)-6-hidroxi-4,5-epoxi-17-metil-7-morfineno ou morfoliniletilmorfina).
 
@@ -166,13 +170,11 @@ Metadona (6-dimetilamino-4,4-difenil-3-heptanona).
 
 Metadona, intermediário de (4-ciano-2-dimetilamino-4,4-difenilbutano).
 
-Metazocina ('2'-hidroxi-2,5,9-trimetil-6,7-benzomorfano).
+Metazocina (’2’-hidroxi-2,5,9-trimetil-6,7-benzomorfano).
 
 Metildesorfina (6-metil-delta-6-desoximorfina ou 3-hidroxi-4,5-epoxi-6,17-dimetil-6-morfineno).
 
 Metildiidromorfina (6-metil-diidromorfina ou 3,6-diidroxi-4,5-epoxi-6,17-dimetilmorfinano).
-
-3-metilfentanil (N-(3-metil-1-fenetil-4-piperidil) propionanilida e os seus dois isómeros cis e trans).
 
 Metonitazeno (N,N-dietilo-2-[(4-metoxifenilo)metilo]-5-nitro-1H-benzimidazole-1-etanamina).
 
@@ -194,6 +196,14 @@ Morfina (N-óxido-3,6-diidroxi-4,5-epoxi-17-metil-7-morfineno-N-óxido).
 
 MPPP (propionato de 1-metil-4-fenil-4-piperidinol).
 
+N-desetilisotonitazeno (N-etil-2-{2-[(4-isopropoxifenil)metil]-5-nitro-benzimidazole-1-il}etanamina).
+
+N-piperidin etonitazeno (etonitazepipno) (2-[(4-etoxifenil)metil]-5-nitro-1-(2-piperidin-1-iletil)-1H-benzimidazole).
+
+N-pirrolidin metonitazeno (metonitazepina) (2-[(4-metoxifenil)metil]-5-nitro-1-(2-pirrolidin-1-iletil)-1H-benzimidazole).
+
+N-pirrolidin protonitazeno (protonitazepina) (5-nitro-2-[(4-propoxifenil)metil]-1-(2-pirrolidin-1-iletil)benzimidazole).
+
 Nicocodina (éster codeínico do ácido 3-piridinocarboxílico ou 6-nicotinilcodeína).
 
 Nicodicodina (éster diidrocodeínico do ácido 3-piridinocarboxílico ou 6-nicotinildiidrocodeína).
@@ -202,7 +212,7 @@ Nicomorfina (3,6-dinicotilmorfina).
 
 NPP (N-fenetil-4-piperidona).
 
-Noracimetadol ((mais ou menos)-alfa-3-acetoxi-6-metilamino-4,4-difenil-heptano).
+Noracimetadol ((±)-alfa-3-acetoxi-6-metilamino-4,4-difenil-heptano).
 
 Norcodeína (3-metoxi-4,5-epoxi-6-hidroxi-7-morfineno ou N-desmetilcodeína).
 
@@ -230,7 +240,7 @@ Oximorfona (3,14-diidroxi-4,5-epoxi-6-oxo-17-metilmorfinano ou 14-hidroxidiidrom
 
 Parafluorobutirilfentanilo (N-(4-fluorofenil)-N-[1-(2-feniletil)piperidin-4-il]butanamida).
 
-Para-fluorofentanil ('4'-fluoro-N-(1-fenetil-4-piperidil)] propionanilida).
+Para-fluorofentanil (’4’-fluoro-N-(1-fenetil-4-piperidil)] propionanilida).
 
 PEPAP (acetato de 1-fenetil-4-fenil-4-piperidinol).
 
@@ -252,13 +262,13 @@ Properidina (éster isopropílico do ácido 1-metil-4-fenilpiperidino-4-carboxí
 
 Propirano (N-(1-metil-2-piperidinoetil)-N-2-piridilpropionamida).
 
-Protonitazeno (N,N-dietil-5nitro-2-[(4-propoxifenil)metil]-1-H-benzimidazol-1-etanamina).
+Protonitazeno (N,N-dietil-5-nitro-2-[(4-propoxifenil)metil]-1-H-benzimidazol-1-etanamina).
 
-Racemétorfano ((mais ou menos)-3-metoxi-N-metilmorfinano).
+Racemétorfano ((±)-3-metoxi-N-metilmorfinano).
 
-Racemoramida ((mais ou menos)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil]-morfolina).
+Racemoramida ((±)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil]-morfolina).
 
-Racemorfano ((mais ou menos)-3-hidroxi-N-metilmorfinano).
+Racemorfano ((±)-3-hidroxi-N-metilmorfinano).
 
 Remifentanilo (1-(2-metoxicarboniletil)-4-(fenilpropionilamino)-piperidina-4-carboxilato de metilo).
 
@@ -272,7 +282,7 @@ Tebaína (3,6-dimetoxi-4,5-epoxi-17-metil-6,8-morfinadieno).
 
 Tetra-hidrofuranilfentanilo ou THF-F (N-fenil-N-[1-(2-feniletil)piperidin-4-il] tetra-hidrofurano-2-carboxamida).
 
-Tilidina ((mais ou menos)-etil-trans-2-(dimetilamino)-1-fenil-3-ciclo-hexeno-1-carboxilato).
+Tilidina ((±)-etil-trans-2-(dimetilamino)-1-fenil-3-ciclo-hexeno-1-carboxilato).
 
 Tiofentanil (N-{1-[2-(2-tienil) etil]-4-piperidil} propionanilida).
 
@@ -289,6 +299,8 @@ Os ésteres e os éteres das substâncias inscritas na presente tabela em todas 
 Os sais das substâncias inscritas na presente tabela, incluindo os sais dos ésteres e éteres e isómeros mencionados anteriormente sempre que as formas desses sais sejam possíveis.
 
 (*) O dextrometorfano (+)-3-metoxi-N-metilmorfinano e o dextrorfano (+)-3-hidroxi-N-metilmorfineno estão especificamente excluídos desta tabela.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19-F/2026 - Diário da República n.º 89/2026, Suplemento, Série I de 2026-05-08](https://diariodarepublica.pt/dr/detalhe/lei/19-f-2026-1114077553), em vigor a partir de 2026-05-09.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2025 - Diário da República n.º 47/2025, Série I de 2025-03-07](https://diariodarepublica.pt/dr/detalhe/lei/23-2025-909953480), em vigor a partir de 2025-03-08
 

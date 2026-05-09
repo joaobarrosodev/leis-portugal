@@ -184,7 +184,7 @@
 
 ## Anexo — Tabelas das plantas, substâncias e preparações sujeitas a controlo (artigos 2.º, 3.º e 4.º do Decreto-Lei n.º 15/93)
 
-[TABELA I-A](anexo-tabela-i-a/anexo.md)
+[Anexo TABELA I-A](anexo-tabela-i-a/anexo.md)
 
 [TABELA I-B](tabela-i-b/anexo.md)
 
@@ -200,6 +200,6 @@
 
 [TABELA IV](tabela-iv/anexo.md)
 
-[TABELA V](tabela-v/anexo.md)
+[TABELA V — 1-boc-4-piperidona](tabela-v/anexo.md)
 
 [TABELA VI](tabela-vi/anexo.md)
