@@ -14,4 +14,8 @@ b) No caso da mulher grávida, é garantido o acompanhamento até três pessoas 
 
 5 - É reconhecido o direito de acompanhamento familiar a crianças internadas em estabelecimento de saúde, bem como a pessoas com deficiência, a pessoas em situação de dependência e a pessoas com doença incurável em estado avançado e em estado final de vida.
 
+6 - É reconhecido o direito de acompanhamento familiar a jovens internados em estabelecimento de saúde que perfaçam 18 anos de idade durante o internamento, pelo período adequado às necessidades médicas, psicossociais e educacionais do doente, definido em articulação entre o serviço pediátrico e o serviço para adultos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 19/2026 - Diário da República n.º 89/2026, Série I de 2026-05-08](https://diariodarepublica.pt/dr/detalhe/lei/19-2026-1114077532), em vigor a partir de 2026-05-09.
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 110/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/110-2019-124539905), em vigor a partir de 2019-10-01
