@@ -21,3 +21,7 @@ g) Receber informação objetiva e rigorosa sobre condições de internamento.
 3 - Os menores e maiores sem capacidade de decisão não podem tomar, sozinhos, decisões relativas aos cuidados paliativos.
 
 4 - As crianças, os adolescentes e as pessoas incapacitadas sob tutela têm o direito de expressar a sua vontade e essa vontade deve ser considerada pelo médico.
+
+5 - Quando o doente atinge a maioridade, a transição do serviço pediátrico para o serviço para adultos tem obrigatoriamente carácter gradual e é adaptada às necessidades médicas, psicossociais e educacionais do doente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2026 - Diário da República n.º 89/2026, Série I de 2026-05-08](https://diariodarepublica.pt/dr/detalhe/lei/19-2026-1114077532), em vigor a partir de 2026-05-09.
