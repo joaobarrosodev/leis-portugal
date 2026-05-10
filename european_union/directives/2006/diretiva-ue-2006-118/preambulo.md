@@ -1,3 +1,3 @@
 de 12 de Dezembro de 2006
 
-relativa à protecção das águas subterrâneas contra a poluição e a deterioração
+relativa à prevenção e controlo da poluição das águas subterrâneas

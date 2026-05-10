@@ -10,7 +10,7 @@ Uma massa ou grupo de massas de águas subterrâneas são considerados em bom es
 
 a) Os resultados da monitorização relevantes tenham demonstrado que as condições definidas no ponto 2.3.2 do Anexo V da Directiva 2000/60/CE estão a ser cumpridas; ou
 
-b) Os valores das normas de qualidade das águas subterrâneas referidos no Anexo I e os limiares pertinentes estabelecidos em conformidade com o artigo 3.º e o Anexo II não sejam excedidos em nenhum ponto de monitorização nessa massa ou grupo de massas de águas subterrâneas; ou
+b) Os valores das normas de qualidade das águas subterrâneas enumerados no anexo I e os limiares a que se refere o artigo 3.º, n.º 1, alíneas b) e c), não sejam excedidos em nenhum ponto de monitorização nessa massa ou grupo de massas de águas subterrâneas; ou
 
 c) O valor de uma norma de qualidade das águas subterrâneas ou o limiar sejam excedidos em um ou mais pontos de monitorização, mas uma investigação apropriada em conformidade com o Anexo II confirmar que:
 
@@ -21,6 +21,8 @@ ii) As outras condições do bom estado químico das águas subterrâneas fixado
 iii) No caso das massas de águas subterrâneas identificadas em conformidade com o n.º 1 do artigo 7.º da Directiva 2000/60/CE, os requisitos do n.º 3 do artigo 7.º dessa directiva estão a ser satisfeitos, nos termos do ponto 4 do Anexo III da presente directiva;
 
 iv) A capacidade da massa de águas subterrâneas, ou de uma das massas do grupo de massas de águas subterrâneas, de sustentar as utilizações humanas não foi diminuída de modo significativo pela poluição.
+
+2-A. A Comissão fica habilitada a adotar um ato de execução para estabelecer uma lista de metabolitos de pesticidas que podem estar presentes nas águas subterrâneas e para os quais tenha sido efetuada uma avaliação da sua relevância na União, indicando se são ou não relevantes, até 11 de maio de 2028. A lista não inclui metabolitos cuja avaliação demonstrou que não suscitam preocupação. A lista deve basear-se em dados gerados durante o processo de aprovação de substâncias ativas ao abrigo do Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/27217fd9-69c0-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0001)) e do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/27217fd9-69c0-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0002)) e nas contribuições científicas associadas da Autoridade Europeia para a Segurança dos Alimentos (EFSA) e da Agência Europeia dos Produtos Químicos (ECHA) e, se disponíveis, em novos dados científicos sobre metabolitos existentes ou metabolitos recentemente descobertos anteriormente não identificados. A Comissão adota um ato de execução para atualizar a lista pelo menos de seis em seis anos. Os atos de execução referidos no presente número são adotados em conformidade com o procedimento de exame referido no artigo n.º 9, n.º 2, da presente diretiva.
 
 3. A escolha dos pontos de monitorização das águas subterrâneas deve satisfazer os requisitos do ponto 2.4 do Anexo V da Directiva 2000/60/CE, devendo ser feita de modo a proporcionar uma panorâmica coerente e completa do estado químico das águas subterrâneas e permitir a recolha de dados de monitorização significativos.
 

@@ -2,6 +2,6 @@
 
 1. Substâncias ou iões, ou indicadores, que podem ocorrer naturalmente ou como resultado de actividades humanas
 
-2. Substâncias sintéticas artificiais
+2. Substâncias sintéticas antropogénicas ([^13^](http://publications.europa.eu/resource/cellar/27217fd9-69c0-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0026))
 
-3. Parâmetros indicativos de intrusões salinas ou outras ([^14^](http://publications.europa.eu/resource/cellar/420a3eff-0cd6-48d6-9bcb-3d7a37c0bf56.0014.02/DOC_1#E0016))
+3. Parâmetros indicativos de intrusões salinas ou outras ([^14^](http://publications.europa.eu/resource/cellar/27217fd9-69c0-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0027))

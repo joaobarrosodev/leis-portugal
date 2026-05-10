@@ -2,6 +2,8 @@
 
 Os Estados-Membros estabelecerão limiares para todos os poluentes e indicadores de poluição que, em conformidade com a caracterização efectuada nos termos do artigo 5.º da Directiva 2000/60/CE, contribuem para a caracterização de massas ou de grupos de massas de águas subterrâneas como encontrando-se em risco de não conseguirem alcançar um bom estado químico de águas subterrâneas.
 
+Nos termos do artigo 15.º da Diretiva 2000/60/CE, os Estados-Membros certificam-se de que as autoridades competentes informam a Comissão dos limiares para os poluentes e dos indicadores de poluição.
+
 Os limiares serão estabelecidos de modo a que, caso sejam excedidos pelos resultados da monitorização num ponto de monitorização representativo, tal indique o risco de que uma ou mais condições do bom estado químico das águas subterrâneas referidas no artigo 4.º, n.º 2, alínea c), subalíneas ii), iii) e iv), não estejam a ser preenchidas.
 
 No estabelecimento dos referidos limiares, os Estados-Membros terão em conta as seguintes orientações:

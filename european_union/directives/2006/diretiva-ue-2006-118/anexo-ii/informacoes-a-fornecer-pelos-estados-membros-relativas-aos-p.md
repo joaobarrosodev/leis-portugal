@@ -1,4 +1,4 @@
-### Informações a fornecer pelos Estados-Membros relativas aos poluentes e aos respetivos indicadores para os quais foram estabelecidos limiares
+### Informações a fornecer pelos Estados-Membros relativas aos poluentes e aos indicadores de poluição para os quais foram estabelecidos limiares pelos Estados-Membros
 
 Os Estados-Membros devem incluir, nos planos de gestão de bacia hidrográfica apresentados nos termos do artigo 13.º da Diretiva 2000/60/CE, informações sobre a forma como foi seguido o procedimento previsto no presente anexo, parte A.
 

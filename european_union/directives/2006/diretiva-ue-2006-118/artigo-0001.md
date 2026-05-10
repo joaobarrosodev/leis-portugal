@@ -1,6 +1,10 @@
-###### Artigo 1.º — Objectivo
+###### Artigo 1.º
 
-1. A presente directiva estabelece medidas específicas, previstas nos n.ºs 1 e 2 do artigo 17.º da Directiva 2000/60/CE, para impedir e controlar a poluição das águas subterrâneas. Essas medidas incluem, designadamente:
+Objectivo
+
+1.
+
+A presente diretiva estabelece medidas específicas, conforme previstas no artigo 17.º da Diretiva 2000/60/CE, para prevenir e controlar a poluição das águas subterrâneas com vista à consecução dos objetivos ambientais estabelecidos no artigo 4.º, n.º 1, alínea b), da referida diretiva. Essas medidas incluem:
 
 a) Critérios para a avaliação do bom estado químico das águas subterrâneas; e
 
