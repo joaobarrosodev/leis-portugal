@@ -1,0 +1,3 @@
+#### 2.5. Apresentação do estado das águas subterrâneas
+
+Os Estados-Membros incluirão no plano de gestão de bacia hidrográfica um mapa que indique, para cada massa ou grupo de massas de águas subterrâneas, o estado quantitativo e o estado químico dessa massa ou grupo de massas de água, colorido de acordo com o esquema previsto nos pontos 2.2.4 e 2.4.5. Os Estados-Membros poderão optar por não apresentar em separado os mapas previstos nos pontos 2.2.4 e 2.4.5, mas caso optem por essa solução assinalarão igualmente no mapa previsto no ponto 2.4.5, de acordo com os requisitos fixados no mesmo ponto, as massas de água sujeitas a uma tendência significativa e constante para o aumento da concentração de qualquer poluente ou a eventual inversão dessa tendência.
