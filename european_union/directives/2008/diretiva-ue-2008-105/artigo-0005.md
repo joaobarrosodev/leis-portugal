@@ -1,17 +1,17 @@
-###### Artigo 5.º — Inventário de emissões, descargas e perdas
+###### Artigo 5.º
 
-1. Com base na informação recolhida nos termos dos artigos 5.º e 8.º da Directiva 2000/60/CE, ao abrigo do Regulamento (CE) n.º 166/2006 e tendo em conta outros dados disponíveis, os Estados-Membros estabelecem um inventário, incluindo mapas, se existirem, de emissões, descargas e perdas de todas as substâncias prioritárias e de todos os poluentes enumerados na parte A do Anexo I da presente directiva para cada região hidrográfica ou parte de região hidrográfica que se encontre dentro do seu território, incluindo, eventualmente, as respectivas concentrações nos sedimentos e no biota.
+Inventário de emissões, descargas e perdas
 
-2. O período de referência para a estimativa das concentrações de poluentes a registar nos inventários referidos no n.º 1 é de um ano entre 2008 e 2010.
+1. Com base na informação recolhida nos termos dos artigos 5.º e 8.º da Diretiva 2000/60/CE e tendo em conta outros dados disponíveis, cada Estado-Membro estabelece um inventário de emissões, descargas e perdas de todas as substâncias prioritárias enumeradas na parte A, do anexo I da presente diretiva e de todas as substâncias identificadas pelo Estado-Membro como poluentes específicos das bacias hidrográficas para cada região hidrográfica ou parte de região hidrográfica que se encontre no seu território.
 
-No entanto, para as substâncias prioritárias ou para os poluentes abrangidos pela Directiva 91/414/CEE, os dados podem ser calculados como a média dos anos de 2008, 2009 e 2010.
+O primeiro parágrafo não é aplicável às emissões, descargas e perdas comunicadas anualmente por via eletrónica ao Portal das Emissões Industriais criado ao abrigo do Regulamento (UE) 2024/1244 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/1764589c-69c2-11f1-ae88-01aa75ed71a1.0018.02/DOC_1#E0003)), em conformidade com o artigo 7.º do mesmo regulamento.
 
-3. Os Estados-Membros comunicam à Comissão os inventários realizados nos termos do n.º 1 do presente artigo, incluindo os respectivos períodos de referência, de acordo com os requisitos de informação previstos no n.º 1 do artigo 15.º da Directiva 2000/60/CE.
+2. Os Estados-Membros atualizam os seus inventários no âmbito das revisões especificadas no artigo 5.º, n.º 2, da Diretiva 2000/60/CE.
 
-4. Os Estados-Membros actualizam os seus inventários no âmbito das revisões das análises especificadas no n.º 2 do artigo 5.º da Directiva 2000/60/CE.
+O período de referência para o estabelecimento dos valores inscritos nos inventários atualizados é o ano anterior ao da conclusão das revisões especificadas no artigo 5.º, n.º 2, da Diretiva 2000/60/CE.
 
-O período de referência para o estabelecimento dos valores inscritos nos inventários actualizados é o ano anterior ao da conclusão da análise. Para as substâncias prioritárias ou para os poluentes abrangidos pela Directiva 91/414/CEE, os dados podem ser calculados como a média dos três anos anteriores à conclusão dessa análise.
+No âmbito dessas atualizações, os Estados-Membros asseguram que as emissões de fontes tópicas para a água que não são abrangidas pelo âmbito de aplicação do Regulamento (UE) 2024/1244 ou que são inferiores aos limiares de comunicação anual estabelecidos nesse regulamento, bem como as emissões de poluentes de fontes difusas, na aceção do artigo 3.º, ponto 12, desse regulamento, para a água, são igualmente comunicadas por via eletrónica à Comissão, a fim de serem disponibilizadas no Portal das Emissões Industriais criado ao abrigo desse regulamento, pelo menos de seis em seis anos, e agregadas a nível de cada região hidrográfica ou parte de região hidrográfica do território de um Estado-Membro.
 
-Os Estados-Membros publicam os inventários actualizados nos seus planos de gestão de bacias hidrográficas actualizados, nos termos do n.º 7 do artigo 13.º da Directiva 2000/60/CE.
+A Comissão adota um ato de execução que estabelece o formato da comunicação de dados a que se refere o terceiro parágrafo do presente número. O referido ato de execução é adotado em conformidade com o procedimento de exame a que se refere o artigo 9.º, n.º 2, da presente diretiva. Ao estabelecer esse ato de execução, a Comissão é assistida, se necessário, pela EEA.
 
-5. Até 2018, a Comissão verifica se as emissões, descargas e perdas inscritas no inventário progridem no sentido do cumprimento dos objectivos de redução ou cessação estabelecidos na subalínea iv) da alínea a) do n.º 1 do artigo 4.º da Directiva 2000/60/CE, sem prejuízo dos n.^os^ 4 e 5 do artigo 4.º dessa directiva.
+3. Os Estados-Membros asseguram que os planos de gestão de bacia hidrográfica estabelecidos em conformidade com o artigo 13.º da Diretiva 2000/60/CE incluem uma referência clara a todas as informações sobre as emissões para a água ou uma hiperligação para dados sobre essas emissões, disponibilizadas no Portal das Emissões Industriais em conformidade com os n.^os^ 1 e 4 do presente artigo.
