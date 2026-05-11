@@ -12,7 +12,7 @@ b) A retirada da cotação ou exclusão da negociação de ações ou outros ins
 
 c) A cotação ou admissão à negociação de novas ações ou outros instrumentos de propriedade;
 
-d) A nova admissão à cotação ou readmissão de qualquer instrumento de dívida que tenha sido reduzido, sem a exigência de que se publique um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/68f5ccc0-c20c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0012)).
+d) A nova admissão à cotação ou readmissão de qualquer instrumento de dívida que tenha sido reduzido, sem a exigência de que se publique um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/7d004fc0-4e3d-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 3. Quando uma autoridade de resolução reduz até zero o montante de capital ou o montante em dívida correspondente a um passivo exercendo os poderes referidos no artigo 63.º, n.º 1, alínea e), esse passivo e quaisquer obrigações ou créditos dele decorrentes não vencidos no momento em que os poderes são exercidos são tratados como exonerados para todos os efeitos, não sendo invocáveis em qualquer processo subsequente contra a instituição objeto de resolução ou contra qualquer entidade sucessora numa posterior liquidação.
 

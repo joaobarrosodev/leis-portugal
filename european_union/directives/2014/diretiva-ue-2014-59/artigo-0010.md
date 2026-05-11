@@ -68,7 +68,7 @@ o) Os requisitos a que se referem os artigos 45.º-E e 45.º-F e o prazo para at
 
 p) Caso uma autoridade de resolução aplique o artigo 45.º-B, n.º 4, n.º 5 ou n.º 7, o calendário para a entidade de resolução assegurar o cumprimento em conformidade com o artigo 45.º-M;
 
-q) Uma descrição das operações e dos sistemas essenciais para manter os processos operacionais da instituição em funcionamento contínuo, incluindo os sistemas de rede e informação a que se refere o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/68f5ccc0-c20c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0009));
+q) Uma descrição das operações e dos sistemas essenciais para manter os processos operacionais da instituição em funcionamento contínuo, incluindo os sistemas de rede e informação a que se refere o Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/7d004fc0-4e3d-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0009));
 
 r) Se aplicável, as opiniões expressas pela instituição quanto ao plano de resolução.
 

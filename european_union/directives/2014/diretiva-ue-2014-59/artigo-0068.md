@@ -28,4 +28,4 @@ c) Afete os direitos contratuais da instituição ou da entidade a que se refere
 
 5. Uma suspensão ou restrição nos termos do artigo 33.º-A, do artigo 69.º ou do artigo 70.º não constitui incumprimento de uma obrigação contratual para efeitos dos n.^os^ 1 e 3 do presente artigo e do artigo 71.º, n.º 1.
 
-6. As disposições do presente artigo são consideradas normas de aplicação imediata na aceção do artigo 9.º do Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/68f5ccc0-c20c-11ef-91ed-01aa75ed71a1.0020.02/DOC_1#E0014)).
+6. As disposições do presente artigo são consideradas normas de aplicação imediata na aceção do artigo 9.º do Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/7d004fc0-4e3d-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0014)).
