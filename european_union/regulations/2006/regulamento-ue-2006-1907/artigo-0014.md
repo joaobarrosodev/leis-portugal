@@ -48,7 +48,7 @@ Os cenários de exposição (se for caso disso, as categorias de exposição e u
 
 Não é necessário que o relatório de segurança química tenha em conta os riscos para a saúde humana decorrentes das seguintes utilizações finais:
 
-a) Em materiais destinados a entrar em contacto com géneros alimentícios, abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de Outubro de 2004, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos ([^14^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#E0014));
+a) Em materiais destinados a entrar em contacto com géneros alimentícios, abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de Outubro de 2004, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos ([^14^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0014));
 
 b) Em produtos cosméticos, abrangidos pelo âmbito de aplicação da Directiva 76/768/CEE.
 

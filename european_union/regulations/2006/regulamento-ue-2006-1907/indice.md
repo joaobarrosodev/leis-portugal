@@ -770,140 +770,140 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 159 de 29.6.1996, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 159 de 29.6.1996, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0002)) JO L 114 de 27.4.2006, p. 9.
+> ([^2^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 114 de 27.4.2006, p. 9.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0003)) JO L 183 de 29.6.1989, p. 1. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^3^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 183 de 29.6.1989, p. 1. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 257 de 10.10.1996, p. 26. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho (JO L 33 de 4.2.2006, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 257 de 10.10.1996, p. 26. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho (JO L 33 de 4.2.2006, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0005)) JO L 327 de 22.12.2000, p. 1. Directiva com a redacção que lhe foi dada pela Decisão n.º 2455/2001/CE (JO L 331 de 15.12.2001, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 327 de 22.12.2000, p. 1. Directiva com a redacção que lhe foi dada pela Decisão n.º 2455/2001/CE (JO L 331 de 15.12.2001, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0006)) JO L 311 de 28.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/28/CE (JO L 136 de 30.4.2004, p. 58).
+> ([^6^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 311 de 28.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/28/CE (JO L 136 de 30.4.2004, p. 58).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0007)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1901/2006.
+> ([^7^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1901/2006.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0008)) JO L 40 de 11.2.1989, p. 27. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^8^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 40 de 11.2.1989, p. 27. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0009)) JO L 184 de 15.7.1988, p. 61. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^9^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 184 de 15.7.1988, p. 61. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0010)) JO L 84 de 27.3.1999, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão 2006/253/CE (JO L 91 de 29.3.2006, p. 48).
+> ([^10^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 84 de 27.3.1999, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão 2006/253/CE (JO L 91 de 29.3.2006, p. 48).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0011)) JO L 268 de 18.10.2003, p. 29. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 378/2005 da Comissão (JO L 59 de 5.3.2005, p. 8).
+> ([^11^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 268 de 18.10.2003, p. 29. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 378/2005 da Comissão (JO L 59 de 5.3.2005, p. 8).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0012)) JO L 213 de 21.7.1982, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 2004/116/CE da Comissão (JO L 379 de 24.12.2004, p. 81).
+> ([^12^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 213 de 21.7.1982, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 2004/116/CE da Comissão (JO L 379 de 24.12.2004, p. 81).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0013)) JO L 124 de 20.5.2003, p. 36.
+> ([^13^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0013)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0014)) JO L 338 de 13.11.2004, p. 4.
+> ([^14^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 338 de 13.11.2004, p. 4.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0015)) Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado (JO L 230 de 19.8.1991, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2006/136/CE da Comissão (JO L 349 de 12.12.2006, p. 42).
+> ([^15^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado (JO L 230 de 19.8.1991, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2006/136/CE da Comissão (JO L 349 de 12.12.2006, p. 42).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0016)) Regulamento (CEE) n.º 3600/92 da Comissão, de 11 de Dezembro de 1992, que estabelece normas de execução para a primeira fase do programa de trabalho referido no n.º 2 do artigo 8.º da Directiva 91/414/CEE do Conselho relativa à colocação dos produtos fitofarmacêuticos no mercado (JO L 366 de 15.12.1992, p. 10). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2266/2000 (JO L 259 de 13.10.2000, p. 27).
+> ([^16^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CEE) n.º 3600/92 da Comissão, de 11 de Dezembro de 1992, que estabelece normas de execução para a primeira fase do programa de trabalho referido no n.º 2 do artigo 8.º da Directiva 91/414/CEE do Conselho relativa à colocação dos produtos fitofarmacêuticos no mercado (JO L 366 de 15.12.1992, p. 10). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2266/2000 (JO L 259 de 13.10.2000, p. 27).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0017)) Regulamento (CE) n.º 703/2001 da Comissão, de 6 de Abril de 2001, que estabelece as substâncias activas dos produtos fitofarmacêuticos a avaliar na segunda fase do programa de trabalho referido no n.º 2 do artigo 8.º da Directiva 91/414/CEE do Conselho e altera a lista dos Estados-Membros designados relatores para as substâncias em causa (JO L 98 de 7.4.2001, p. 6).
+> ([^17^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Regulamento (CE) n.º 703/2001 da Comissão, de 6 de Abril de 2001, que estabelece as substâncias activas dos produtos fitofarmacêuticos a avaliar na segunda fase do programa de trabalho referido no n.º 2 do artigo 8.º da Directiva 91/414/CEE do Conselho e altera a lista dos Estados-Membros designados relatores para as substâncias em causa (JO L 98 de 7.4.2001, p. 6).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0018)) Regulamento (CE) n.º 1490/2002 da Comissão, de 14 de Agosto de 2002, que estabelece normas de execução suplementares para a terceira fase do programa de trabalho referido no n.º 2 do artigo 8.º da Directiva 91/414/CEE (JO L 224 de 21.8.2002, p. 23). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1744/2004 (JO L 311 de 8.10.2004, p. 23).
+> ([^18^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Regulamento (CE) n.º 1490/2002 da Comissão, de 14 de Agosto de 2002, que estabelece normas de execução suplementares para a terceira fase do programa de trabalho referido no n.º 2 do artigo 8.º da Directiva 91/414/CEE (JO L 224 de 21.8.2002, p. 23). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1744/2004 (JO L 311 de 8.10.2004, p. 23).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0019)) Decisão 2003/565/CE da Comissão, de 25 de Julho de 2003, que prorroga o prazo previsto no n.º 2 do artigo 8.º da Directiva 91/414/CEE do Conselho (JO L 192 de 31.7.2003, p. 40).
+> ([^19^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Decisão 2003/565/CE da Comissão, de 25 de Julho de 2003, que prorroga o prazo previsto no n.º 2 do artigo 8.º da Directiva 91/414/CEE do Conselho (JO L 192 de 31.7.2003, p. 40).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0020)) JO L 123 de 24.4.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/140/CE da Comissão (JO L 414 de 30.12.2006, p. 78).
+> ([^20^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0020)) JO L 123 de 24.4.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/140/CE da Comissão (JO L 414 de 30.12.2006, p. 78).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0021)) JO L 307 de 24.11.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
+> ([^21^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0021)) JO L 307 de 24.11.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0022)) JO L 350 de 28.12.1998, p. 58. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^22^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 350 de 28.12.1998, p. 58. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0023)) JO L 189 de 20.7.1990, p. 17. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^23^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0023)) JO L 189 de 20.7.1990, p. 17. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0024)) JO L 169 de 12.7.1993, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^24^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0024)) JO L 169 de 12.7.1993, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0025)) JO L 331 de 7.12.1998, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^25^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0025)) JO L 331 de 7.12.1998, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0026)) JO L 158 de 30.4.2004, p. 7. Rectificação no JO L 229 de 29.6.2004, p. 5. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1195/2006 do Conselho (JO L 217 de 8.8.2006, p. 1).
+> ([^26^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0026)) JO L 158 de 30.4.2004, p. 7. Rectificação no JO L 229 de 29.6.2004, p. 5. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1195/2006 do Conselho (JO L 217 de 8.8.2006, p. 1).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0027)) JO L 248 de 16.9.2002, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1995/2006 (JO L 390 de 30.12.2006, p. 1).
+> ([^27^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0027)) JO L 248 de 16.9.2002, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1995/2006 (JO L 390 de 30.12.2006, p. 1).
 
-> ([^28^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0028)) JO L 136 de 31.5.1999, p. 1.
+> ([^28^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0028)) JO L 136 de 31.5.1999, p. 1.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0029)) JO L 136 de 31.5.1999, p. 15.
+> ([^29^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0029)) JO L 136 de 31.5.1999, p. 15.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0030)) JO 17 de 6.10.1958, p. 385/58. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 920/2005 (JO L 156 de 18.6.2005, p. 3).
+> ([^30^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0030)) JO 17 de 6.10.1958, p. 385/58. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 920/2005 (JO L 156 de 18.6.2005, p. 3).
 
-> ([^31^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0031)) JO L 63 de 6.3.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 777/2006 da Comissão (JO L 136 de 24.5.2004, p. 9).
+> ([^31^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0031)) JO L 63 de 6.3.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 777/2006 da Comissão (JO L 136 de 24.5.2004, p. 9).
 
-> ([^32^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0032)) Em geral, quanto mais dados existirem e maior tiver sido a duração dos ensaios, menor é o grau de incerteza e o valor do factor de avaliação. Normalmente, aplica-se um factor de 1 000 ao menor de três valores L(E)C50 a curto prazo determinados para espécies representativas de níveis tróficos diferentes e um factor de 10 ao menor de três valores NOEC a longo prazo determinados para espécies representativas de níveis tróficos diferentes.
+> ([^32^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0032)) Em geral, quanto mais dados existirem e maior tiver sido a duração dos ensaios, menor é o grau de incerteza e o valor do factor de avaliação. Normalmente, aplica-se um factor de 1 000 ao menor de três valores L(E)C50 a curto prazo determinados para espécies representativas de níveis tróficos diferentes e um factor de 10 ao menor de três valores NOEC a longo prazo determinados para espécies representativas de níveis tróficos diferentes.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0033)) MARPOL– Versão consolidada, 2006, Londres, IMO 2007, ISBN 978-92-801-4216-7.
+> ([^33^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0033)) MARPOL– Versão consolidada, 2006, Londres, IMO 2007, ISBN 978-92-801-4216-7.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0034)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Directiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
+> ([^34^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0034)) Diretiva 80/181/CEE do Conselho, de 20 de dezembro de 1979, relativa à aproximação das legislações dos Estados-Membros respeitantes às unidades de medida e que revoga a Directiva 71/354/CEE (JO L 39 de 15.2.1980, p. 40).
 
-> ([^35^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0035)) Regulamento Delegado (UE) 2017/2100 da Comissão, de 4 de setembro de 2017, que estabelece critérios científicos para a determinação das propriedades desreguladoras do sistema endócrino nos termos do Regulamento (UE) n.o 528/2012 do Parlamento Europeu e do Conselho (JO L 301 de 17.11.2017, p. 1).
+> ([^35^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0035)) Regulamento Delegado (UE) 2017/2100 da Comissão, de 4 de setembro de 2017, que estabelece critérios científicos para a determinação das propriedades desreguladoras do sistema endócrino nos termos do Regulamento (UE) n.o 528/2012 do Parlamento Europeu e do Conselho (JO L 301 de 17.11.2017, p. 1).
 
-> ([^36^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0036)) Regulamento (UE) 2018/605 da Comissão, de 19 de abril de 2018, que altera o anexo II do Regulamento (CE) n.o 1107/2009, estabelecendo critérios científicos para a determinação das propriedades desreguladoras do sistema endócrino (JO L 101 de 20.4.2018, p. 33).
+> ([^36^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0036)) Regulamento (UE) 2018/605 da Comissão, de 19 de abril de 2018, que altera o anexo II do Regulamento (CE) n.o 1107/2009, estabelecendo critérios científicos para a determinação das propriedades desreguladoras do sistema endócrino (JO L 101 de 20.4.2018, p. 33).
 
-> ([^37^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0037)) Decisão 2014/113/UE da Comissão, de 3 de março de 2014, relativa à criação de um Comité Científico em matéria de limites de exposição ocupacional a agentes químicos e que revoga a Decisão 95/320/CE da Comissão (JO L 62 de 4.3.2014, p. 18).
+> ([^37^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0037)) Decisão 2014/113/UE da Comissão, de 3 de março de 2014, relativa à criação de um Comité Científico em matéria de limites de exposição ocupacional a agentes químicos e que revoga a Decisão 95/320/CE da Comissão (JO L 62 de 4.3.2014, p. 18).
 
-> ([^38^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0038)) Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho, de 9 de março de 2016, relativo aos equipamentos de proteção individual e que revoga a Diretiva 89/686/CEE do Conselho (JO L 81 de 31.3.2016, p. 51).
+> ([^38^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0038)) Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho, de 9 de março de 2016, relativo aos equipamentos de proteção individual e que revoga a Diretiva 89/686/CEE do Conselho (JO L 81 de 31.3.2016, p. 51).
 
-> ([^39^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0039)) Nota: O termo «limite de explosão» é sinónimo do termo «limite de inflamabilidade» utilizado fora da União.
+> ([^39^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0039)) Nota: O termo «limite de explosão» é sinónimo do termo «limite de inflamabilidade» utilizado fora da União.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0040)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
+> ([^40^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0040)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
 
-> ([^41^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0041)) Diretiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13).
+> ([^41^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0041)) Diretiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13).
 
-> ([^42^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0042)) O cumprimento do código IMDG é obrigatório para o transporte marítimo de mercadorias perigosas embaladas, tal como previsto no capítulo VII/Reg. 3 da Convenção SOLAS e no anexo III da MARPOL, relativo à prevenção da poluição por substâncias prejudiciais transportadas por via marítima em embalagens.
+> ([^42^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0042)) O cumprimento do código IMDG é obrigatório para o transporte marítimo de mercadorias perigosas embaladas, tal como previsto no capítulo VII/Reg. 3 da Convenção SOLAS e no anexo III da MARPOL, relativo à prevenção da poluição por substâncias prejudiciais transportadas por via marítima em embalagens.
 
-> ([^43^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0043)) A OMI criou vários instrumentos jurídicos relacionados com mercadorias perigosas e poluentes, distinguindo a forma como as mercadorias são transportadas (embaladas e a granel) e por tipo de carga (sólidos, líquidos e gases liquefeitos). A Convenção Internacional para a Salvaguarda da Vida Humana no Mar (SOLAS, 1974), na sua versão alterada, e a Convenção Internacional para a Prevenção da Poluição por Navios (MARPOL, 73/78), na sua versão alterada, contêm regras para o transporte de cargas perigosas e para os navios que transportam tais cargas. Estas convenções são completadas pelos seguintes códigos: IMDG, IMSBC, IBC e IGC.
+> ([^43^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0043)) A OMI criou vários instrumentos jurídicos relacionados com mercadorias perigosas e poluentes, distinguindo a forma como as mercadorias são transportadas (embaladas e a granel) e por tipo de carga (sólidos, líquidos e gases liquefeitos). A Convenção Internacional para a Salvaguarda da Vida Humana no Mar (SOLAS, 1974), na sua versão alterada, e a Convenção Internacional para a Prevenção da Poluição por Navios (MARPOL, 73/78), na sua versão alterada, contêm regras para o transporte de cargas perigosas e para os navios que transportam tais cargas. Estas convenções são completadas pelos seguintes códigos: IMDG, IMSBC, IBC e IGC.
 
-> ([^44^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0044)) IATA, edição 2007-2008.
+> ([^44^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0044)) IATA, edição 2007-2008.
 
-> ([^45^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0045)) SOLAS: Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974, na sua versão alterada.
+> ([^45^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0045)) SOLAS: Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974, na sua versão alterada.
 
-> ([^46^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0046)) Código IBC: Código Internacional para a Construção e o Equipamento dos Navios de Transporte de Produtos Químicos Perigosos a Granel, na sua versão alterada.
+> ([^46^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0046)) Código IBC: Código Internacional para a Construção e o Equipamento dos Navios de Transporte de Produtos Químicos Perigosos a Granel, na sua versão alterada.
 
-> ([^47^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0047)) Código IMSBC: Código Marítimo Internacional relativo a Cargas Sólidas a Granel, na sua versão alterada.
+> ([^47^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0047)) Código IMSBC: Código Marítimo Internacional relativo a Cargas Sólidas a Granel, na sua versão alterada.
 
-> ([^48^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0048)) Código IGC: Código Internacional para a Construção e Equipamento de Navios que Transportam Gases Liquefeitos a Granel, incluindo as alterações aplicáveis de acordo com as quais o navio foi certificado.
+> ([^48^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0048)) Código IGC: Código Internacional para a Construção e Equipamento de Navios que Transportam Gases Liquefeitos a Granel, incluindo as alterações aplicáveis de acordo com as quais o navio foi certificado.
 
-> ([^49^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0049)) Código EGC: Código para os Navios Existentes que Transportam Gases Liquefeitos a Granel, na sua versão alterada.
+> ([^49^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0049)) Código EGC: Código para os Navios Existentes que Transportam Gases Liquefeitos a Granel, na sua versão alterada.
 
-> ([^50^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0050)) Código GC: Código para a Construção e Equipamento de Navios que Transportam Gases Liquefeitos a Granel (Código para os Transportadores de Gás), na sua versão alterada.
+> ([^50^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0050)) Código GC: Código para a Construção e Equipamento de Navios que Transportam Gases Liquefeitos a Granel (Código para os Transportadores de Gás), na sua versão alterada.
 
-> ([^51^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0051)) MEPC.2/Circular, Categorização provisória das substâncias líquidas, 19.a versão, em vigor em 17 de dezembro de 2013.
+> ([^51^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0051)) MEPC.2/Circular, Categorização provisória das substâncias líquidas, 19.a versão, em vigor em 17 de dezembro de 2013.
 
-> ([^52^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0052)) Diretiva 2002/59/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2002, relativa à instituição de um sistema comunitário de acompanhamento e de informação do tráfego de navios e que revoga a Diretiva 93/75/CEE do Conselho (JO L 208 de 5.8.2002, p. 10).
+> ([^52^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0052)) Diretiva 2002/59/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2002, relativa à instituição de um sistema comunitário de acompanhamento e de informação do tráfego de navios e que revoga a Diretiva 93/75/CEE do Conselho (JO L 208 de 5.8.2002, p. 10).
 
-> ([^53^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0053)) Materiais perigosos apenas a granel (MHB): materiais que podem ter riscos químicos quando transportados a granel, com exceção dos materiais classificados como mercadorias perigosas no código IMDG.
+> ([^53^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0053)) Materiais perigosos apenas a granel (MHB): materiais que podem ter riscos químicos quando transportados a granel, com exceção dos materiais classificados como mercadorias perigosas no código IMDG.
 
-> ([^54^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0054)) JO L 286 de 31.10.2009, p. 1.
+> ([^54^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0054)) JO L 286 de 31.10.2009, p. 1.
 
-> ([^55^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0055)) JO L 158 de 30.4.2004, p. 7.
+> ([^55^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0055)) JO L 158 de 30.4.2004, p. 7.
 
-> ([^56^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0056)) JO L 201 de 27.7.2012, p. 60.
+> ([^56^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0056)) JO L 201 de 27.7.2012, p. 60.
 
-> ([^57^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0057)) JO L 10 de 14.1.1997, p. 13.
+> ([^57^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0057)) JO L 10 de 14.1.1997, p. 13.
 
-> ([^58^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0058)) JO L 275 de 20.10.2011, p. 38.
+> ([^58^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0058)) JO L 275 de 20.10.2011, p. 38.
 
-> ([^59^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0059)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
+> ([^59^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0059)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
 
-> ([^60^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0060)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos num regulamento da Comissão, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
+> ([^60^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0060)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos num regulamento da Comissão, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
 
-> ([^61^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0061)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
+> ([^61^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0061)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
 
-> ([^62^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0062)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos no regulamento da Comissão relativo aos métodos de ensaio, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
+> ([^62^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0062)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos no regulamento da Comissão relativo aos métodos de ensaio, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
 
-> ([^63^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0063)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
+> ([^63^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0063)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
 
-> ([^64^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0064)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos no regulamento da Comissão relativo aos métodos de ensaio, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
+> ([^64^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0064)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos no regulamento da Comissão relativo aos métodos de ensaio, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
 
-> ([^65^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0065)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
+> ([^65^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0065)) O presente anexo aplica-se aos produtores de artigos obrigados a apresentar um registo, em conformidade com o artigo 7.º, e a outros utilizadores a jusante obrigados a realizar ensaios por força do presente regulamento, com as adaptações necessárias.
 
-> ([^66^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0066)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos no regulamento da Comissão relativo aos métodos de ensaio, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
+> ([^66^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0066)) Nota: aplicam-se igualmente as condições relativas à não-exigência de determinados ensaios realizados de acordo com os métodos previstos no regulamento da Comissão relativo aos métodos de ensaio, tal como estabelecido no n.º 3 do artigo 13.º, que não se encontrem repetidas na coluna 2.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0107)) EN 16516: Produtos de construção — Avaliação da libertação de substâncias perigosas — Determinação das emissões para o ar em espaços interiores.
+> ([^*1^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0109)) EN 16516: Produtos de construção — Avaliação da libertação de substâncias perigosas — Determinação das emissões para o ar em espaços interiores.
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0108)) ISO 12219-1: *Interior air of road vehicles — Part 1: Whole vehicle test chamber — Specification and method for the determination of volatile organic compounds in cabin interiors* (não traduzida para português).
+> ([^*2^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0110)) ISO 12219-1: *Interior air of road vehicles — Part 1: Whole vehicle test chamber — Specification and method for the determination of volatile organic compounds in cabin interiors* (não traduzida para português).
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/9dc6f4af-f60b-11f0-b9bc-01aa75ed71a1.0019.02/DOC_2#src.E0109)) ISO 12219-10: *Interior air of road vehicles — Part 10: Whole vehicle test chamber — Specification and methods for the determination of volatile organic compounds in cabin interiors — Trucks and buses* (não traduzida para português).
+> ([^*3^](http://publications.europa.eu/resource/cellar/2164b807-6f33-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0111)) ISO 12219-10: *Interior air of road vehicles — Part 10: Whole vehicle test chamber — Specification and methods for the determination of volatile organic compounds in cabin interiors — Trucks and buses* (não traduzida para português).
