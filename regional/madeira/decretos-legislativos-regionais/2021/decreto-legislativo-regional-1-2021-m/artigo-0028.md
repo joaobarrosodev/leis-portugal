@@ -19,3 +19,5 @@ e) A infração ao disposto nos n.os 1 a 4 do artigo 16.º
 4 - Os processos de contraordenação previstos no presente decreto legislativo regional são instruídos e decididos pela entidade fiscalizadora.
 
 5 - O produto da aplicação das coimas no âmbito do presente decreto legislativo regional, constitui receita própria da Região Autónoma da Madeira.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

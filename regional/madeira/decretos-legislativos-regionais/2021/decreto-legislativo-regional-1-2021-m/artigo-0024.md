@@ -31,3 +31,5 @@ c) Caso o respetivo titular renuncie ao registo.
 6 - O registo pode ser revogado pela DRETT, após audiência prévia do interessado, nos casos em que se verifique que a atividade está a ser exercida em desconformidade com as normas legais e regulamentares em vigor e o produtor não tenha adotado as recomendações daquela entidade para reposição da legalidade no prazo que lhe tiver sido fixado.
 
 7 - As regras de funcionamento do Portal e de operacionalização do procedimento de registo prévio, bem como as normas técnicas aplicáveis e os documentos instrutórios necessários são aprovadas por despacho do diretor regional da economia e transportes terrestres, no prazo de 180 dias após a publicação do presente decreto legislativo regional e após a entrada em funcionamento pleno do Portal referido no artigo 9.º
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

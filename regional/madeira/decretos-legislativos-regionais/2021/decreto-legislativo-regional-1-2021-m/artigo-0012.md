@@ -21,3 +21,5 @@ ii) Nos casos de UPAC com potência instalada superior a 1 MW, desde que a alter
 4 - O averbamento das alterações previstas nas alíneas c) e d) do n.º 1 depende de nova inspeção da UPAC e da consequente emissão de novo certificado de exploração ou licença de exploração, consoante o regime que se aplique, nos termos do artigo 3.º
 
 5 - O averbamento das alterações previstas nas alíneas c) e d) do n.º 1 pode ser recusado, nomeadamente por razões de desconformidade com as normas constantes do Regulamento Técnico e de Qualidade previsto no artigo seguinte.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

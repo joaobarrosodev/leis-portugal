@@ -29,3 +29,5 @@ e) A participação nas CER seja acessível a todos os consumidores, inclusivame
 f) Estejam disponíveis instrumentos que facilitem o acesso a financiamento e a informações;
 
 g) Sejam estabelecidas regras para assegurar o tratamento equitativo e não discriminatório dos consumidores que participem na CER.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

@@ -25,3 +25,5 @@ g) Manter os seus direitos e obrigações enquanto consumidor final de eletricid
 h) Aceder à informação disponibilizada na área do Portal reservada ao autoconsumidor de energia renovável para controlo do seu perfil de produção e consumo de energia;
 
 i) Cessar a atividade de autoconsumidor, nos termos previstos na lei em acordos eventualmente celebrados com terceiros ou demais autoconsumidores, no caso do autoconsumo coletivo.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

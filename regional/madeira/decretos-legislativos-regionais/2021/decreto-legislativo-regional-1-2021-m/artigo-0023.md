@@ -17,3 +17,5 @@ b) No decurso das inspeções periódicas sejam identificadas desconformidades e
 4 - As regras e orientações metodológicas associadas às inspeções periódicas são definidas por despacho do diretor regional com competências na área da energia e objeto de publicação no Portal.
 
 5 - Para efeitos dos números anteriores, o autoconsumidor de energia renovável deve permitir e facilitar o acesso às respetivas UPAC por parte da entidade fiscalizadora, bem como fornecer-lhe as informações e dados técnicos respeitantes às mesmas.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

@@ -11,3 +11,5 @@
 5 - Os autoconsumidores coletivos devem obrigatoriamente designar um técnico responsável, devidamente qualificado, e a entidade gestora do autoconsumo coletivo, a qual é encarregue da prática de atos de gestão operacional da atividade corrente, incluindo a gestão da rede interna, quando exista, a articulação com o Portal, a ligação com a RESPM e articulação com operador da rede pública, nomeadamente em matéria de partilha da produção e respetivos coeficientes, o relacionamento comercial a adotar para os excedentes, podendo ainda ser definidos os respetivos poderes, incluindo representativos.
 
 6 - Os autoconsumidores coletivos respondem conjuntamente pelo cumprimento dos deveres e obrigações estabelecidos no presente diploma.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

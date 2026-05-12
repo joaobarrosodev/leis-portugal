@@ -15,3 +15,5 @@ c) A realização de inspeções periódicas da UPAC.
 4 - A taxa é paga no prazo de 10 dias após notificação para pagamento, sempre que não esteja prevista a autoliquidação.
 
 5 - A falta de pagamento da taxa no prazo referido no número anterior dá lugar à sua cobrança coerciva, em processo de execução fiscal.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

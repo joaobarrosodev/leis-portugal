@@ -9,3 +9,5 @@
 4 - Até à entrada em funcionamento pleno do Portal referido no artigo 9.º e até à publicação da portaria que fixará as metodologias de realização de inspeção, mantém-se o disposto no Despacho n.º 240/2020 de 30 de junho, da DRETT, que definiu os procedimentos a adotar necessários à implementação da Unidade de Produção para Autoconsumo (UPAC).
 
 5 - Os pedidos cuja tramitação estiver em curso à data da entrada em vigor do presente decreto legislativo regional são decididos nos termos do mesmo, aproveitando-se os atos e formalidades úteis já praticados.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

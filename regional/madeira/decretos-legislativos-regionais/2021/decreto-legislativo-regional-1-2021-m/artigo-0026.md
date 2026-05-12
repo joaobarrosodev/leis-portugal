@@ -15,3 +15,5 @@
 7 - O capital seguro pode ser revisto em função de alterações que ocorram na natureza, na dimensão e no grau de risco.
 
 8 - A Autoridade de Supervisão de Seguros e Fundos de Pensões define, em norma regulamentar, o regime aplicável ao seguro de responsabilidade civil referido no n.º 1.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

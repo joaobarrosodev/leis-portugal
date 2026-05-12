@@ -23,3 +23,5 @@ i) Para as UPAC sujeitas a registo ou licença, nos termos previstos no artigo 3
 j) Assegurar que os equipamentos de produção instalados se encontram certificados, nos termos previstos no artigo 14.º;
 
 k) Cessada a atividade, adotar os procedimentos necessários para a desativação e remoção da UPAC e demais instalações auxiliares, quando existam.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.

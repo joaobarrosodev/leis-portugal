@@ -65,3 +65,5 @@ aa) «Rede de Distribuição (RD)», a rede de distribuição de eletricidade em
 bb) «Rede de Transporte (RT)», a rede de transporte de energia elétrica, na RAM;
 
 cc) «UPAC», uma ou mais unidades de produção para autoconsumo que tem como fonte primária a energia renovável associada(s) a uma ou várias IU, destinada primordialmente à satisfação de necessidades próprias de abastecimento de energia elétrica, podendo ser propriedade ou gerida por terceiros para a colocação, exploração, incluindo a contagem e manutenção, desde que a instalação continue sujeita às instruções do autoconsumidor de energia renovável, não sendo os terceiros considerados em si mesmos autoconsumidores de energia renovável.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 9/2026/M - Diário da República n.º 90/2026, Série I de 2026-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2026-1118713684), em vigor a partir de 2026-05-12.
