@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2024-05-14 | leis-portugal (ato por identificar) |
 | 2024-09-01 | leis-portugal (ato por identificar) |
+| 2026-05-12 | DECISÃO (PESC) 2026/1084 DO CONSELHO de 12 de maio de 2026 |
