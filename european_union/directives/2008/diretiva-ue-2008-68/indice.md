@@ -42,10 +42,6 @@
 
 [I.3. Derrogações nacionais](anexo-i/i-3-derrogacoes-nacionais.md)
 
-[Ao abrigo do artigo 6.º, n.º 2, alínea a), da Diretiva 2008/68/CE](anexo-i/ao-abrigo-do-artigo-6-o-n-o-2-alinea-a-da-diretiva-2008-68-c.md)
-
-[Ao abrigo do artigo 6.º, n.º 2, alínea b), subalínea i), da Diretiva 2008/68/CE](anexo-i/ao-abrigo-do-artigo-6-o-n-o-2-alinea-b-subalinea-i-da-direti.md)
-
 ## ANEXO II
 
 ### TRANSPORTE FERROVIÁRIO
@@ -68,4 +64,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1f6ee9bb-f910-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/3654014d-5e9c-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
