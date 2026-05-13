@@ -40,7 +40,9 @@ b) A fim de garantir o cumprimento dos requisitos aplicáveis previstos no anexo
 
 2) tenham celebrado um acordo específico com o prestador do serviço de controlo de tráfego aéreo.
 
-a) As alterações seguintes requerem aprovação prévia antes da sua aplicação, salvo se tais alterações forem notificadas e geridas em conformidade com um procedimento aprovado pela autoridade competente nos termos previstos na secção ATCO.AR.E.010, alínea c):
+a) [▼M4](http://publications.europa.eu/resource/celex/32025R2143)
+
+As alterações seguintes requerem aprovação prévia antes da sua aplicação, salvo se forem notificadas e geridas em conformidade com um procedimento aprovado pela autoridade competente nos termos previstos na secção ATCO.AR.E.010, alínea c):
 
 1) Uma alteração que afete o âmbito do certificado ou os termos de certificação da organização de formação; ou
 

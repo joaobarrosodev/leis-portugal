@@ -8,7 +8,17 @@ b) Um instrutor de formação teórica está devidamente qualificado se:
 
 2) tiver demonstrado aptidões pedagógicas à organização de formação.
 
-A formação prática só deve ser ministrada por titulares de uma licença de controlador de tráfego aéreo com um averbamento de instrutor responsável pela formação no posto de trabalho (OJTI) ou um averbamento de instrutor de dispositivos de treino artificial (STDI).
+a) A formação prática só deve ser ministrada por titulares de uma licença de controlador de tráfego aéreo com um averbamento de instrutor responsável pela formação no posto de trabalho (OJTI) ou um averbamento de instrutor de dispositivos de treino artificial (STDI);
+
+b) Sem prejuízo do disposto na alínea a), uma pessoa pode ser autorizada a ministrar instrução sobre dispositivos de treino artificial se estiverem preenchidos todos os seguintes requisitos:
+
+1) essa pessoa é ou foi titular de uma licença nacional de controlador de tráfego aéreo militar emitida por um Estado-Membro, com uma qualificação e, se aplicável, um averbamento de qualificação correspondente àquela para a qual essa pessoa está autorizada a instruir ou avaliar;
+
+2) essa pessoa demonstrou à autoridade competente a que se refere o artigo 6.º que exerceu as prerrogativas da licença militar nacional a que se refere a alínea b), ponto 1, e recebeu formação e obteve aprovação em avaliações, tal como exigido na secção ATCO.C.035;
+
+3) essa pessoa demonstrou cumprir os requisitos pertinentes do anexo I (parte ATCO) de acordo com o relatório nacional de conversão elaborado pela autoridade competente referida no artigo 8.º-A.
+
+c) As prerrogativas referidas na alínea b) devem limitar-se à prestação de instrução e avaliação das matérias referidas na secção ATCO.C.030, alínea a), ponto 1, e exercidas em conformidade com a secção ATCO.C.040 para as organizações de formação de controladores de tráfego aéreo certificadas para ministrar formação inicial em conformidade com o presente regulamento.
 
 a) Os titulares de um averbamento de instrutor para a formação com tráfego real (averbamento OJTI) estão autorizados a supervisionar e ministrar formação prática nas posições de trabalho operacionais para as quais disponham de um averbamento de órgão de controlo válido, bem como nos dispositivos de treino artificial para os quais disponham de qualificações.
 
@@ -34,7 +44,9 @@ a) O averbamento OJTI é válido por um prazo de três anos.
 
 b) Pode ser revalidado através da conclusão com aproveitamento de uma formação de reciclagem em práticas pedagógicas durante o seu prazo de validade, desde que seja satisfeito o requisito da secção ATCO.C.015, alínea a).
 
-c) Caso tenha expirado, desde que sejam satisfeitos os requisitos da secção ATCO.C.015, alínea a), o averbamento OJTI pode ser renovado se, nos 12 meses que antecedem a apresentação do pedido de renovação, o titular do averbamento OJTI tiver recebido:
+c) [▼M6](http://publications.europa.eu/resource/celex/32026R1508)
+
+Caso tenha expirado, o averbamento OJTI pode ser renovado através da conclusão de uma formação de reciclagem de práticas de instrução durante os 12 meses antecedentes ao requerimento de renovação, e da obtenção de aprovação na avaliação adequada, desde que seja satisfeito o requisito da secção ATCO.C.015, alínea a):
 
 (1) formação de reciclagem em práticas pedagógicas; e
 

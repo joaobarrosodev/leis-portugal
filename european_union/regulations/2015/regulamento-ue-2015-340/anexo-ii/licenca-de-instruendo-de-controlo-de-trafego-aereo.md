@@ -44,7 +44,7 @@ c) Material. Deve ser utilizado papel de primeira qualidade e/ou outro material 
 
 d) Língua. As licenças devem ser redigidas em inglês e, se os Estados-Membros o exigirem, na(s) língua(s) nacional(is) e noutras línguas, se tal for considerado adequado.
 
-| Designação e logótipo da autoridade competente (na língua inglesa e em quaisquer outras línguas determinadas pela autoridade competente) | Requisitos [(^1^)](http://publications.europa.eu/resource/cellar/ce546813-2267-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0002) |
+| Designação e logótipo da autoridade competente (na língua inglesa e em quaisquer outras línguas determinadas pela autoridade competente) | Requisitos [(^1^)](http://publications.europa.eu/resource/cellar/62fcd22e-489c-11f1-8095-01aa75ed71a1.0020.02/DOC_2#E0002) |
 | --- | --- |
 | UNIÃO EUROPEIA (apenas em inglês) | No caso dos Estados não membros da UE, eliminar a designação «União Europeia». |
 | LICENÇA DE INSTRUENDO DE CONTROLO DE TRÁFEGO AÉREO (na língua inglesa e em quaisquer outras línguas determinadas pela autoridade competente) Emitida em conformidade com o Regulamento (UE) 2015/340 da Comissão. A presente licença cumpre as normas da ICAO (na língua inglesa e em quaisquer outras línguas determinadas pela autoridade competente) Formulário 152 da AESA – Versão 2. | As páginas devem ter uma dimensão equivalente a um oitavo do formato A4. |

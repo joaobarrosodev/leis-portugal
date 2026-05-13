@@ -866,6 +866,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ce546813-2267-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1178/2011 da Comissão, de 3 de novembro de 2011, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 311 de 25.11.2011, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/62fcd22e-489c-11f1-8095-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento (UE) n.º 1178/2011 da Comissão, de 3 de novembro de 2011, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 311 de 25.11.2011, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ce546813-2267-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1178/2011 da Comissão, de 3 de novembro de 2011, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 311 de 25.11.2011, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/62fcd22e-489c-11f1-8095-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Regulamento (UE) n.º 1178/2011 da Comissão, de 3 de novembro de 2011, que estabelece os requisitos técnicos e os procedimentos administrativos para as tripulações da aviação civil, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 311 de 25.11.2011, p. 1).

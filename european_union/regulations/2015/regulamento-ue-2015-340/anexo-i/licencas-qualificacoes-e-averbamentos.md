@@ -104,11 +104,11 @@ l) Se a validade de um averbamento de órgão de controlo expirar, o titular da 
 
 a) Os planos de competências do órgão de controlo devem ser estabelecidos pelo prestador de serviços de navegação aérea e aprovados pela autoridade competente. Os planos de competências do órgão de controlo compreendem, no mínimo, os seguintes elementos:
 
-1) a validade do averbamento de órgão de controlo em conformidade com a secção ATCO.B.020, alínea g);
+1) uma lista do(s) averbamento(s) do órgão de controlo e respetiva validade, em conformidade com a secção ATCO.B.020, alínea g);
 
 2) o período contínuo máximo em que as prerrogativas de um averbamento de órgão de controlo não são exercidas durante a sua validade. Este período não deve ser superior a 90 dias de calendário;
 
-3) o número mínimo de horas, ou, no caso dos averbamentos de qualificação SRA e PAR, o número mínimo de aproximações, de exercício das prerrogativas do averbamento de órgão de controlo num período de tempo definido, que não deve ser superior a 12 meses, para efeitos do disposto na secção ATCO.B.020, alínea i), ponto 1. No que respeita aos instrutores responsáveis pela formação no posto de trabalho que exercem as prerrogativas do averbamento OJTI, o tempo dedicado à instrução deve representar, no máximo, 50 % do número de horas necessário para a revalidação do averbamento de órgão de controlo;
+3) para efeitos de manutenção da competência, o número mínimo de horas de exercício das prerrogativas do averbamento de órgão de controlo ou, no caso de SRA e PAR, o número mínimo de aproximações, durante um período anterior, que não pode exceder 12 meses; no que respeita aos instrutores responsáveis pela formação no posto de trabalho que exercem as prerrogativas do averbamento OJTI, o tempo dedicado à instrução deve representar, no máximo, 50 % do número de horas necessário para a revalidação do averbamento de órgão de controlo;
 
 4) os procedimentos aplicáveis nos casos em que o titular da licença não satisfaz os requisitos estabelecidos na alínea a), pontos 2 e 3;
 

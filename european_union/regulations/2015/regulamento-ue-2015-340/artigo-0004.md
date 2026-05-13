@@ -18,7 +18,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 7-A) «Crédito»: o reconhecimento da formação realizada por um controlador de tráfego aéreo durante o serviço militar para efeitos de apresentação do pedido de uma licença de instruendo de controlo de tráfego aéreo a emitir em conformidade com o presente regulamento;
 
-7-B) «Relatório nacional de conversão»: um relatório com base no qual a autoridade competente à qual é apresentado o pedido de emissão de uma licença de instruendo de controlo de tráfego aéreo pode atribuir crédito à formação prévia de controlador de tráfego aéreo;
+7-B) «Relatório nacional de conversão»: um relatório com base no qual a autoridade competente à qual é apresentado o pedido de emissão de uma licença de instruendo de controlo de tráfego aéreo pode atribuir crédito à formação prévia de controlador de tráfego aéreo militar;
 
 8) «Stresse provocado por incidentes críticos»: a manifestação de reações emocionais, físicas e/ou comportamentais fora do comum e/ou extremas por parte de um indivíduo na sequência de um acontecimento inesperado, acidente, incidente ou incidente grave;
 
@@ -52,6 +52,8 @@ Para efeitos do presente regulamento, entende-se por:
 
 21) «Averbamento de qualificação»: a autorização inscrita numa licença e que dela faz parte integrante, que indica as condições, prerrogativas ou limitações específicas relacionadas com a qualificação em causa;
 
+21-A) «Aprendizagem à distância»: situações de formação em que os instrutores e instruendos estão fisicamente separados e interagem de forma síncrona ou assíncrona e em que a informação é normalmente transmitida por meios tecnológicos;
+
 22) «Renovação»: a medida administrativa adotada após a expiração de uma qualificação, averbamento ou certificado, que renova as prerrogativas da qualificação, do averbamento ou do certificado por um novo período especificado, sob reserva do cumprimento de requisitos específicos;
 
 23) «Revalidação»: a medida administrativa adotada durante o período de validade de uma qualificação, averbamento ou certificado, que permite ao titular continuar a exercer as prerrogativas de uma qualificação, averbamento ou certificado por um novo período especificado, sob reserva do cumprimento de requisitos específicos;
@@ -70,4 +72,6 @@ Para efeitos do presente regulamento, entende-se por:
 
 30) «Averbamento de órgão de controlo»: a autorização inscrita numa licença e que dela faz parte integrante, que designa o indicador de local ICAO e o setor, grupo de setores ou posições de trabalho em que o titular da licença tem competência para trabalhar;
 
-31) «Validação»: um processo pelo qual, através da conclusão com aproveitamento de um curso de averbamento de órgão de controlo, associado a uma qualificação ou averbamento de qualificação, o titular pode começar a exercer as prerrogativas dessa qualificação ou averbamento de qualificação.
+31) «Validação»: um processo pelo qual, através da conclusão com aproveitamento de um curso de averbamento de órgão de controlo, associado a uma qualificação ou averbamento de qualificação, o titular pode começar a exercer as prerrogativas dessa qualificação ou averbamento de qualificação;
+
+32) «Sala de aula virtual»: um ambiente virtual adaptado ao processo de aprendizagem à distância e que não exige um local físico, onde tem lugar a aprendizagem síncrona.
