@@ -628,9 +628,10 @@
 | Levamisol | Levamisol | Bovinos, ovinos, suínos, aves de capoeira | 10 μg/kg 10 μg/kg 100 μg/kg 10 μg/kg | Músculo Tecido adiposo Fígado Rim | Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes antiparasitários/Agentes activos contra os endoparasitas |
 | Levometadona | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente por via endovenosa | NENHUMA ENTRADA |
 | Levotiroxina | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| [▼M84](http://publications.europa.eu/resource/celex/32020R1712) |  |  |  |  |  |  |
+| [▼M96](http://publications.europa.eu/resource/celex/32026R0892) |  |  |  |  |  |  |
 | Lidocaína | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para anestesia local/regional. | Anestésico local |
-| Suínos | Exclusivamente para utilização em leitões até aos 7 dias de idade. Exclusivamente para uso cutâneo e epilesional. |  |  |  |  |  |
+| Suínos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso cutâneo e epilesional em leitões até aos 7 dias de idade. |  |  |  |
+| Exclusivamente para injeção no escroto, nos testículos e no cordão espermático em leitões até aos 7 dias de idade. |  |  |  |  |  |  |
 | Lidocaína | Bovinos | 150 μg/kg 200 μg/kg 1 μg/kg 200 μg/kg 30 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NÃO SE APLICA |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Lincomicina | Lincomicina | Todas as espécies destinadas à produção de alimentos | 100 μg/kg 50 μg/kg 500 μg/kg 1 500 μg/kg 150 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim Leite Ovos | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». | Agentes anti-infecciosos/antibióticos |
