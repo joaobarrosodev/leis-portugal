@@ -13,3 +13,5 @@ Tendo, ainda, em conta que as embarcações de concepção especial, capazes de 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 43/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2026-1051282281), em vigor a partir de 2026-05-17

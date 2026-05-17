@@ -18,4 +18,6 @@ b) Potência efectiva - a potência máxima que os fabricantes de motores a util
 
 2 - São igualmente consideradas EAV aquelas embarcações que, pela sua estrutura, característica do seu sistema de propulsão ou relação peso-potência efectiva, se diferenciem claramente das restantes embarcações e sejam susceptíveis de representar um perigo para a navegação.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 43/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2026-1051282281), em vigor a partir de 2026-05-17
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 274/93 - Diário da República n.º 181/1993, Série I-A de 1993-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-1993-369445), em vigor a partir de 1993-08-09
