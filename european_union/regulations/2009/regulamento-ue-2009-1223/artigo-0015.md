@@ -8,7 +8,7 @@
 
 Todavia, as referidas substâncias podem ser usadas excepcionalmente em produtos cosméticos se, após a sua classificação como substâncias CMR das categorias 1A ou 1B nos termos da Parte 3 do Anexo VI do Regulamento (CE) n.º 1272/2008, forem respeitadas as seguintes condições:
 
-a) Essas substâncias cumprem os requisitos de segurança dos géneros alimentícios definidos no Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^2^](http://publications.europa.eu/resource/cellar/c27f93f3-279f-11f1-a7dd-01aa75ed71a1.0020.02/DOC_1#E0002));
+a) Essas substâncias cumprem os requisitos de segurança dos géneros alimentícios definidos no Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^2^](http://publications.europa.eu/resource/cellar/9382f98e-9b27-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 b) Não existem substâncias alternativas adequadas, tal como comprovado numa análise de alternativas;
 
