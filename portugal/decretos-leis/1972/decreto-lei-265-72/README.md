@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-04-26 | Decreto-Lei n.º 73/2007 |
 | 2007-11-11 | Decreto-Lei n.º 370/2007 |
 | 2019-01-01 | Decreto-Lei n.º 92/2018 |
+| 2026-05-18 | Decreto-Lei n.º 43/2026 |
