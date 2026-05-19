@@ -18,11 +18,11 @@
 
 [Artigo 4.º — (Declaração após aquisição de capacidade)](artigo-0004.md)
 
-#### Secção II — Aquisição da nacionalidade pela adopção
-
 [Artigo 5.º — Aquisição por adoção](artigo-0005.md)
 
-#### Secção III — Aquisição da nacionalidade por naturalização
+#### Secção II — Aquisição da nacionalidade por naturalização
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2026 - Diário da República n.º 95/2026, Série I de 2026-05-18](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996), em vigor a partir de 2026-05-19.
 
 [Artigo 6.º — (Requisitos)](artigo-0006.md)
 
