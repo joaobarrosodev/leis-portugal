@@ -12,10 +12,6 @@ b) Documento emitido por entidade idónea no país de residência, onde devem co
 
 4 - Os documentos referidos no n.º 1 só são válidos se deles constar o reconhecimento presencial da assinatura do pensionista por entidade idónea.
 
-5 - A prova documental é remetida à segurança social por um dos seguintes meios:
+5 - A prova de vida documental é remetida através da área reservada da segurança social direta.
 
-a) Através da área reservada da segurança social direta;
-
-b) Por correio eletrónico;
-
-c) Por correio postal.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2026/1 - Diário da República n.º 96/2026, Série I de 2026-05-19](https://diariodarepublica.pt/dr/detalhe/portaria/225-2026-1123936475), em vigor a partir de 2026-05-20, com efeitos a partir de 2026-05-01.
