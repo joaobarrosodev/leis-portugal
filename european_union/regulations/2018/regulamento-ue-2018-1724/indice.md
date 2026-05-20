@@ -142,11 +142,11 @@
 
 ## Notas
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/af447190-e303-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39)»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/059a5e4e-2d8c-11f1-906d-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39)»;
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/af447190-e303-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 119 de 4.5.2016, p. 1.
+> ([^*2^](http://publications.europa.eu/resource/cellar/059a5e4e-2d8c-11f1-906d-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 119 de 4.5.2016, p. 1.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/af447190-e303-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 295 de 21.11.2018, p. 39.».
+> ([^*3^](http://publications.europa.eu/resource/cellar/059a5e4e-2d8c-11f1-906d-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 295 de 21.11.2018, p. 39.».
 
 > () Diretiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno (JO L 376 de 27.12.2006, p. 36).
 
@@ -160,6 +160,6 @@
 
 > () Regulamento (UE) 2016/589 do Parlamento Europeu e do Conselho, de 13 de abril de 2016, relativo a uma rede europeia de serviços de emprego (EURES), ao acesso dos trabalhadores a serviços de mobilidade e ao desenvolvimento da integração dos mercados de trabalho, e que altera os Regulamentos (UE) n.º 492/2011 e (UE) n.º 1296/2013 (JO L 107 de 22.4.2016, p. 1).
 
-> ([^1^](http://publications.europa.eu/resource/cellar/af447190-e303-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução alternativa de litígios de consumo, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (Diretiva RAL) (JO L 165 de 18.6.2013, p. 63).
+> ([^1^](http://publications.europa.eu/resource/cellar/059a5e4e-2d8c-11f1-906d-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Diretiva 2013/11/UE do Parlamento Europeu e do Conselho, de 21 de maio de 2013, sobre a resolução alternativa de litígios de consumo, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2009/22/CE (Diretiva RAL) (JO L 165 de 18.6.2013, p. 63).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/af447190-e303-11ef-be2a-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (UE) 2024/1735 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, que cria um regime de medidas para o reforço do ecossistema europeu de fabrico de produtos de tecnologias neutras em carbono e que altera o Regulamento (UE) 2018/1724 (JO L, 2024/1735, 28.6.2024, ELI: http://data.europa.eu/eli/reg/2024/1735/oj).
+> ([^2^](http://publications.europa.eu/resource/cellar/059a5e4e-2d8c-11f1-906d-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (UE) 2024/1735 do Parlamento Europeu e do Conselho, de 13 de junho de 2024, que cria um regime de medidas para o reforço do ecossistema europeu de fabrico de produtos de tecnologias neutras em carbono e que altera o Regulamento (UE) 2018/1724 (JO L, 2024/1735, 28.6.2024, ELI: http://data.europa.eu/eli/reg/2024/1735/oj).
