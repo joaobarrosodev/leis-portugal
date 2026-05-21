@@ -21,3 +21,5 @@
 | Morango | 108,22 |
 | Pepino | 28,55 |
 | Pimento | 33,88 |
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 228/2026/1 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/portaria/228-2026-1124493238), em vigor a partir de 2026-05-21.
