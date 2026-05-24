@@ -1,0 +1,15 @@
+###### Artigo 6.º — Cálculo dos níveis ótimos de rentabilidade dos requisitos mínimos de desempenho energético
+
+1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 32.º para completar a presente diretiva no que respeita à criação e revisão de um quadro para uma metodologia comparativa para o cálculo dos níveis ótimos de rentabilidade dos requisitos mínimos de desempenho energético dos edifícios e dos componentes de edifícios.
+
+Até 30 de junho de 2025, a Comissão revê o quadro para a metodologia comparativa para o cálculo dos níveis ótimos de rentabilidade dos requisitos mínimos de desempenho energético no que respeita a edifícios novos e a edifícios existentes sujeitos a grandes renovações e a componentes individuais de edifícios. Esses níveis devem estar em consonância com os percursos nacionais estabelecidos nos planos nacionais em matéria de energia e de clima submetidos à Comissão nos termos do artigo 14.º do Regulamento (UE) 2018/1999.
+
+O quadro para a metodologia comparativa é estabelecido de acordo com o anexo VII e deve distinguir entre edifícios novos e edifícios existentes e entre diferentes categorias de edifícios.
+
+2. Os Estados-Membros calculam os níveis ótimos de rentabilidade dos requisitos mínimos de desempenho energético utilizando o quadro para a metodologia comparativa estabelecido em conformidade com o n.º 1 e parâmetros relevantes, como as condições climáticas e a acessibilidade prática da infraestrutura energética, e comparam os resultados desse cálculo com os requisitos mínimos de desempenho energético em vigor. Ao calcular os níveis ótimos de rentabilidade dos requisitos mínimos de desempenho energético, os Estados-Membros podem ter em conta o PAG do ciclo de vida.
+
+Os Estados-Membros apresentam à Comissão um relatório com todos os dados e hipóteses utilizados para os cálculos dos níveis ótimos de rentabilidade dos requisitos mínimos de desempenho energético, e os resultados desses cálculos. Para esse fim os Estados-Membros utilizam o modelo constante do anexo III do Regulamento Delegado (UE) n.º 244/2012 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/fdad316f-53e8-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0003)). Os Estados-Membros atualizam e apresentam estes relatórios à Comissão a intervalos regulares não superiores a cinco anos. O primeiro relatório relativo aos cálculos com base no quadro para a metodologia revisto nos termos do n.º 1 do presente artigo é apresentado até 30 de junho de 2028.
+
+3. Caso o resultado da comparação efetuada nos termos do n.º 2 mostre que os requisitos mínimos de desempenho energético em vigor num Estado-Membro são menos eficientes do ponto de vista energético do que os níveis ótimos de rentabilidade dos requisitos mínimos de desempenho, em mais de 15 %, o Estado-Membro em causa deve ajustar os requisitos mínimos de desempenho energético em vigor no prazo de 24 meses a partir da data em que os resultados dessa comparação ficaram disponíveis.
+
+4. A Comissão publica um relatório sobre os progressos dos Estados-Membros para atingirem os níveis ótimos de rentabilidade dos requisitos mínimos de desempenho energético.
