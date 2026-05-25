@@ -44,7 +44,13 @@ b) Para contribuintes que tenham um rendimento coletável superior ao valor do p
 
 9 - No caso do direito real de habitação duradoura, a importância suportada a título de caução inicial deve ser indicada pelo morador na declaração a que se refere o n.º 1 do artigo 57.º relativa ao ano em que seja tributável como rendimento do proprietário nos termos da alínea b) do n.º 5 do artigo 8.º
 
+10 - O limite a que se refere a alínea a) do n.º 1 é elevado para 1000,00 €, sem prejuízo da aplicação do n.º 4, quando o limite de dedução daí resultante seja superior.
+
+> Nota: [Artigo 15.º, Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227) O limite previsto no n.º 10 do presente artigo, na redação conferida pelo Decreto-Lei n.º 97/2026, de 20 de maio, aplica-se a partir do ano de 2027, inclusive, aplicando-se no ano de 2026 o limite de 900,00 €.
+
 > Nota: [Artigo 3.º, Lei n.º 36/2024 - Diário da República n.º 152/2024, Série I de 2024-08-07](https://diariodarepublica.pt/dr/detalhe/lei/36-2024-875716580) O aumento da dedução prevista na alínea a) do n.º 1 e nas alíneas a) e b) do n.º 4 do presente artigo, na redação introduzida pela presente alteração, é concretizado progressivamente, nos seguintes termos: a) 50 % em 2025; b) 75 % em 2026; c) 100 % em 2027.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 36/2024 - Diário da República n.º 152/2024, Série I de 2024-08-07](https://diariodarepublica.pt/dr/detalhe/lei/36-2024-875716580), em vigor a partir de 2025-01-01
 

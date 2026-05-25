@@ -46,7 +46,9 @@ g) Tratando-se de criptoativos, os alienados são os adquiridos há mais tempo.
 
 11 - Para o apuramento das mais-valias ou menos-valias realizadas em operações entre um sujeito passivo e uma entidade com a qual esteja numa situação de relações especiais, nos termos do n.º 4 do artigo 63.º do Código do IRC, devem ser contratados, aceites e praticados termos ou condições substancialmente idênticos aos que normalmente seriam contratados, aceites e praticados entre entidades independentes em operações comparáveis, aplicando-se o regime previsto no artigo 63.º do Código do IRC, com as necessárias adaptações.
 
-12 - Nas situações previstas no n.º 22 do artigo 10.º, o rendimento é determinado pela diferença positiva entre o valor de mercado à data da perda da qualidade de residente e o valor de aquisição, acrescido das importâncias necessárias e efetivamente suportadas inerentes à aquisição.
+12 - Nas situações previstas no n.º 25 do artigo 10.º, o rendimento é determinado pela diferença positiva entre o valor de mercado à data da perda da qualidade de residente e o valor de aquisição, acrescido das importâncias necessárias e efetivamente suportadas inerentes à aquisição.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2024 - Diário da República n.º 124/2024, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813), em vigor a partir de 2024-06-29
 
