@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Prazos para pagamento
 
-1 - O IMT deve ser pago no próprio dia da liquidação ou no 1.º dia útil seguinte, sob pena de esta ficar sem efeito, sem prejuízo do disposto nos números seguintes.
+1 - O IMT deve ser pago no próprio dia da liquidação ou nos 30 dias seguintes, sob pena de esta ficar sem efeito, sem prejuízo do disposto nos números seguintes.
 
 2 - Se a transmissão se operar por acto ou contrato celebrado no estrangeiro, o pagamento do imposto deve efectuar-se durante o mês seguinte.
 
@@ -29,5 +29,7 @@ a) Tratando-se de prédios a construir, antes da celebração do contrato;
 b) Nas demais situações, no prazo de 30 dias a contar da data da aquisição pelo alienante.
 
 11 - Nos casos em que houver prazo de pagamento fixado em legislação especial, o IMT deve ser pago nesse prazo.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25.
 
 > Alterado pelo/a Artigo 116.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

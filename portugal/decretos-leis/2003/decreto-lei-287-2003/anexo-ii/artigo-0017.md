@@ -15,10 +15,9 @@ a) Aquisição de prédio urbano ou de fração autónoma de prédio urbano dest
 | Superior a 1 150 853 | 7,5 (taxa única) |  |
 
 (*) No limite superior do escalão.
-
 b) Aquisição de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente abrangida pelos n.os 2 a 5 do artigo 9.º, cujo valor exceda o valor máximo do 1.º escalão da tabela seguinte:
 
-| Valor sobre que incide o IMT<br>(em euros) | Taxas percentuais |  |
+| Valor sobre que incide o IMT (em euros) | Taxas percentuais |  |
 | --- | --- | --- |
 | Marginal | Média (*) |  |
 | Até 330 539 | 0 | 0 |
@@ -34,15 +33,14 @@ c) Aquisição de prédio urbano ou de fração autónoma de prédio urbano dest
 | Marginal | Média (*) |  |
 |  |  |  |
 | Até 106 346 | 1 | 1 |
-| De mais de106 346e até 145 470 | 2 | 1,268 9 |
-| De mais de 145 470e até198 347 | 5 | 2,263 6 |
+| De mais de 106 346 e até 145 470 | 2 | 1,268 9 |
+| De mais de 145 470 e até 198 347 | 5 | 2,263 6 |
 | De mais de 198 347 e até 330 539 | 7 | 4, 157 8 |
 | De mais de 330 539 e até 633 931 | 8 | - |
 | De mais de 633 931 e até 1 150 853 | 6 (taxa única) |  |
 | Superior a 1 150 853 | 7,5 (taxa única) |  |
 
 (*) No limite superior do escalão.
-
 d) Aquisição de prédios rústicos - 5%;
 e) Aquisição de outros prédios urbanos e outras aquisições onerosas - 6,5%.
 2 - À aquisição onerosa de figuras parcelares do direito de propriedade aplica-se a taxa referida no número anterior correspondente à natureza dos bens sobre que incide o direito adquirido, sendo aplicável a taxa referida na alínea a) ou b) do número anterior apenas quando estejam em causa a transmissão do usufruto, uso e habitação, direito de superfície ou direito real de habitação duradoura, que incidam sobre prédio urbano ou fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente.
@@ -57,8 +55,21 @@ b) Se no ato não se transmitir a totalidade do prédio ou se se transmitirem fi
 7 - O disposto no n.º 4 não se aplica quando o adquirente seja pessoa singular.
 8 - Para efeitos da alínea b) do n.º 4, considera-se haver uma situação de domínio ou controlo quando se verifique uma relação de domínio nos termos estabelecidos no artigo 486.º do Código das Sociedades Comerciais, aprovado pelo Decreto-Lei n.º 262/86, de 2 de setembro.
 9 - Para efeitos do disposto nas alíneas a), b) e c) do n.º 1, nas permutas de imóveis é aplicável, com as devidas adaptações, o disposto na alínea b) do n.º 6.
+10 - Sem prejuízo do disposto no n.º 4, a taxa é sempre de 7,5 % na aquisição de prédio urbano ou de fração autónoma de prédio urbano destinado exclusivamente a habitação, não se aplicando qualquer isenção ou redução, sempre que o adquirente seja não residente, salvo quando se verifique uma das seguintes situações:
+
+a) Tenha sido considerado residente para efeitos fiscais em território nacional nos termos do artigo 16.º do Código do IRS;
+
+b) Se torne residente para efeitos fiscais em território nacional, nos termos do artigo 16.º do Código do IRS, no prazo de dois anos contados da data de aquisição;
+
+c) O imóvel seja destinado ao arrendamento para habitação com renda mensal que não exceda os limites a que se referem os n.os 2 e 3 do artigo 2.º do Decreto-Lei n.º 97/2026, de 20 de maio, no prazo de seis meses contados da data de aquisição e seja arrendado em, pelo menos, 36 meses, seguidos ou interpolados, durante os primeiros cinco anos após a aquisição.
+
+11 - Quando se verifiquem as situações previstas nas alíneas b) ou c) do número anterior, a Autoridade Tributária e Aduaneira anula, a requerimento do interessado, o montante correspondente à diferença entre o imposto pago e o montante que resultaria da aplicação das taxas previstas no n.º 1.
+
+12 - O requerimento previsto no número anterior, dirigido aos serviços competentes da Autoridade Tributária e Aduaneira, é apresentado pelo interessado no prazo de seis meses a contar da data em que se torne residente ou em que seja celebrado contrato de arrendamento nos termos das alíneas b) e c) do n.º 10, respetivamente.
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 48-A/2024 - Diário da República n.º 143/2024, Suplemento, Série I de 2024-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2024-873616105) Os municípios são objeto de compensação pelas receitas cessantes apuradas pela diferença entre a aplicação das taxas previstas na alínea a) do n.º 1 do presente artigo e a aplicação da isenção e da redução de taxas previstas no n.º 2 do artigo 9.º e na alínea b) do n.º 1 do presente artigo, todos do presente diploma, na redação dada pelo Decreto-Lei n.º 48-A/2024. A compensação será feita nos termos dos n.ºs 2 e 3 do artigo 4.º do Decreto-Lei n.º 48-A/2024.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25.
 
 > Alterado pelo/a Artigo 83.º do/a [Lei n.º 73-A/2025 - Diário da República n.º 250/2025, Suplemento, Série I de 2025-12-30](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096), em vigor a partir de 2026-01-01
 
