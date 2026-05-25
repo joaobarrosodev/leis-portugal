@@ -11,3 +11,5 @@ b) O conhecimento da proposta-base pelo tomador e, no caso de seguro de grupo co
 c) A ausência da obrigação de adesão à proposta alternativa ou de qualquer penalidade direta ou indiretamente resultantes da opção pela proposta-base para o tomador ou, no caso de seguro de grupo contributivo, também para qualquer dos segurados que participem no pagamento prémio do seguro.
 
 3 - O funcionamento das garantias complementares não prejudica o funcionamento das garantias-base nem altera a natureza destas.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.

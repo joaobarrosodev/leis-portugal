@@ -13,3 +13,5 @@ a) Cessação dos contratos de seguro previstos no artigo 3.º, indicando a mora
 b) A cessação de oferta de seguros objeto de verificação nos termos do artigo 7.º;
 
 c) Informações e esclarecimentos solicitados pela entidade gestora, relativamente a contratos de seguro determinados, identificados pela morada do locado ou pelo código de identificação do contrato de arrendamento a que reportam, previsto no n.º 4 do artigo 19.º do Decreto-Lei n.º 68/2019, de 22 de maio.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.

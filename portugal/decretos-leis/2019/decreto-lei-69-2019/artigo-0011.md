@@ -9,3 +9,5 @@
 4 - Os comprovativos da celebração dos contratos de seguro previstos na alínea c) do n.º 2 do artigo 19.º e na alínea d) do n.º 1 do artigo 24.º do Decreto-Lei n.º 68/2019, de 22 de maio, devem integrar as declarações previstas no número anterior, quando exigíveis.
 
 5 - Os contratos de seguro podem incluir a entidade gestora como parte interessada na execução dos contratos de seguro abrangidos pelo presente decreto-lei.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.

@@ -9,3 +9,5 @@
 a) No caso da garantia prevista na alínea b) do artigo 3.º, a indicação por cada um dos arrendatários dos respetivos rendimentos, idade, situação profissional, e doença ou incapacidade existentes à data da celebração do contrato de seguro;
 
 b) No caso da garantia prevista na alínea c) do artigo 3.º, a indicação, pelo tomador do seguro, das características e estado de conservação do locado, bem como a disponibilização do acesso da empresa de seguros ao locado para verificação das informações prestadas.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.

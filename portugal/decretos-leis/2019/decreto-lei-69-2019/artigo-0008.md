@@ -23,3 +23,5 @@ b) Sobre o arrendatário, no caso das garantias previstas nas alíneas b) e c) d
 a) No que respeita à garantia a que se refere a alínea a) do artigo 3.º, os contratos de arrendamento em que todos os arrendatários se encontrem na situação prevista no artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio;
 
 b) No que respeita à garantia a que se refere a alínea b) do artigo 3.º, os arrendatários que se encontrem na situação prevista no artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio, na proporção respetiva.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.

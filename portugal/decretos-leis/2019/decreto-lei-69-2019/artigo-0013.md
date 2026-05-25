@@ -11,3 +11,5 @@ a) O senhorio receber indemnização ao abrigo da alínea a) do artigo 3.º rela
 b) Por facto não imputável à empresa de seguros, apenas for possível verificar a ausência de dever de pagamento do seguro após o decurso do prazo previsto no n.º 1.
 
 4 - As situações previstas nos n.os 2 e 3 que resultem de ato doloso do tomador ou do segurado, verificado por sentença transitada em julgado, constituem fraude no acionamento do seguro para os efeitos previstos na alínea d) do n.º 1 do artigo 22.º do Decreto-Lei n.º 68/2019, de 22 de maio.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.

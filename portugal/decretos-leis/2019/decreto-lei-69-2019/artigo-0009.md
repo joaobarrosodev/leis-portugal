@@ -17,3 +17,5 @@ b) O contrato de seguro cesse por facto não imputável ao tomador, e não exist
 a) O obrigado nos termos do n.º 2 do artigo anterior comunica esse facto à entidade gestora no prazo de 30 dias, sem prejuízo do disposto na alínea seguinte;
 
 b) Caso venham a ser disponibilizadas as condições gerais de seguro em falta nos termos do n.º 2 do artigo 7.º, a entidade gestora informa o obrigado, tendo o mesmo 30 dias para comprovar junto desta o cumprimento do dever de contratação.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.

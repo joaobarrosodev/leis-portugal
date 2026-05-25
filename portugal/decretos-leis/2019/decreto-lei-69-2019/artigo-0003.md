@@ -13,3 +13,5 @@ ii) Incapacidade temporária ou definitiva para o trabalho, por período igual o
 iii) Desemprego involuntário de algum dos arrendatários;
 
 c) Indemnização por danos no locado, garantindo o pagamento ao senhorio das despesas de reparação de danos no locado atribuíveis ao arrendatário que sejam verificados no momento da entrega do locado após a cessação do contrato de arrendamento.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-09-01.
