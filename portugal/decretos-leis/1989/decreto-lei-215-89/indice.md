@@ -218,6 +218,10 @@
 
 [Artigo 45.º-A — Prédios urbanos destinados ao Programa de Apoio ao Arrendamento](anexo/artigo-0045-a.md)
 
+[Artigo 45.º-B — Aquisição de habitações de custos controlados](anexo/artigo-0045-b.md)
+
+[Artigo 45.º-C — Rendimentos prediais no âmbito do arrendamento para habitação](anexo/artigo-0045-c.md)
+
 [Artigo 46.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso, destinados a habitação](anexo/artigo-0046.md)
 
 [Artigo 46.º-A — Arrendamentos para habitação celebrados antes do Regime do Arrendamento Urbano](anexo/artigo-0046-a.md)

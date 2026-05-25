@@ -1,19 +1,23 @@
 ###### Artigo 24.º-A — Organismos de investimento coletivo de apoio ao arrendamento
 
 1 - São tributados em IRS ou IRC, nos termos previstos nos números seguintes, os rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais em entidades a que se aplique o regime previsto no artigo 22.º, desde que:
-a) Os organismos de investimento coletivo sejam constituídos, ou sejam alterados os seus documentos constitutivos, até 31 de dezembro de 2025;
-b) Os respetivos documentos constitutivos prevejam que o seu ativo deva ser constituído em 5 % ou mais, em conformidade com o previsto no n.º 2, por direitos de propriedade ou outros direitos de conteúdo equivalente sobre imóveis destinados ao arrendamento ou subarrendamento habitacional ao abrigo de contratos enquadrados no Decreto-Lei n.º 68/2019, de 22 de maio, alterado pelos Decretos-Leis n.os 81/2020, de 2 de outubro, 48-A/2020, de 30 de novembro, 90-C/2022, de 30 de dezembro, e 28/2023, de 29 de maio, ou noutros diplomas que promovam o arrendamento ou subarrendamento habitacional a preços acessíveis, desde que legalmente qualificados como similares; e
-c) Os ativos do organismo de investimento coletivo, na proporção da percentagem definida nos termos da alínea anterior e atendendo ao valor de balanço relativo ao último dia do período de tributação imediatamente anterior ao dos rendimentos auferidos, e a todo o tempo a partir de um ano após a constituição do organismo de investimento coletivo ou alteração dos respetivos documentos constitutivos, sejam objeto de contratos de arrendamento ou subarrendamento habitacional enquadrados no Decreto-Lei n.º 68/2019, de 22 de maio, alterado pelos Decretos-Leis n.os 81/2020, de 2 de outubro, 48-A/2020, de 30 de novembro, 90-C/2022, de 30 de dezembro, e 28/2023, de 29 de maio, ou noutros diplomas que promovam o arrendamento ou subarrendamento habitacional a preços acessíveis, desde que legalmente qualificados como similares.
-2 - Verificados os requisitos previstos no número anterior, o montante dos rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais, por distribuição ou mediante operação de resgate ou liquidação, é, para efeitos de IRS ou de IRC, igual à diferença entre o montante obtido e o montante correspondente à percentagem de exclusão a considerar de acordo com a tabela seguinte:
+a) Os organismos de investimento alternativo, previstos na alínea b) do n.º 1 do artigo 5.º do Regime da Gestão de Ativos, aprovado em anexo ao Decreto-Lei n.º 27/2023, de 28 de abril, sejam constituídos, ou sejam alterados os seus documentos constitutivos, até 31 de dezembro de 2029;
+b) Os respetivos documentos constitutivos prevejam que o seu ativo deva ser constituído em 5 % ou mais, em conformidade com o previsto no n.º 2, por direitos de propriedade ou outros direitos de conteúdo equivalente sobre imóveis que sejam objeto de contratos celebrados ao abrigo do regime simplificado de arrendamento acessível (RSAA) ou de outros diplomas que promovam o arrendamento ou subarrendamento habitacional a preços acessíveis, desde que legalmente qualificados como similares; e
+c) Os ativos do organismo de investimento alternativo, na proporção da percentagem definida nos termos da alínea anterior e atendendo ao valor de balanço relativo ao último dia do período de tributação imediatamente anterior ao dos rendimentos auferidos, e a todo o tempo a partir de um ano após a constituição do organismo de investimento alternativo ou alteração dos respetivos documentos constitutivos, sejam objeto de contratos celebrados ao abrigo do RSAA, ou de outros diplomas que promovam o arrendamento ou subarrendamento habitacional a preços acessíveis, desde que legalmente qualificados como similares.
+2 - Verificados os requisitos previstos no número anterior:
+a) Os rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais, por distribuição, que respeitem a resultados do período de tributação imediatamente anterior, são tributados à taxa de 5 % na proporção correspondente aos rendimentos resultantes de contratos de arrendamento ou subarrendamento habitacional previstos na alínea b) do número anterior;
+b) O montante dos restantes rendimentos auferidos por participantes ou acionistas decorrentes de unidades de participação ou participações sociais, por distribuição ou mediante operação de resgate ou liquidação, é, para efeitos de IRS ou de IRC, igual à diferença entre o montante obtido e o montante correspondente à percentagem de exclusão a considerar de acordo com a tabela seguinte:
 
 | Ativo elegível | Exclusão de tributação |
 | --- | --- |
 | Mais de 5 % até 10 % | 2,5 % |
 | Mais de 10 % até 15 % | 5 % |
 | Mais de 15 % até 25 % | 7,5 % |
-| Mais de 25 % | 10 % |
+| Mais de 25 % a 50 % | 15 % |
+| Mais de 50 % | 30 % |
 
-3 - A tudo o que não esteja previsto no número anterior é aplicável o artigo 22.º-A do EBF, com as necessárias adaptações.
-4 - Aos organismos de investimento coletivo que se enquadrem no último escalão da tabela prevista no n.º 2 é aplicável uma redução em 25 % da taxa prevista na verba 29.2 da Tabela Geral do Imposto do Selo.
+3 - A tudo o que não esteja previsto no número anterior é aplicável o artigo 22.º-A do EBF, com as necessárias adaptações.4 - Aos organismos de investimento alternativo que se enquadrem nos dois últimos escalões da tabela prevista na alínea b) do n.º 2 é aplicável uma redução em 25 % da taxa prevista na verba 29.2 da TGIS.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 97/2026 - Diário da República n.º 97/2026, Série I de 2026-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227), em vigor a partir de 2026-05-25, com efeitos a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 31/2024 - Diário da República n.º 124/2024, Série I de 2024-06-28](https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813), em vigor a partir de 2024-06-29
