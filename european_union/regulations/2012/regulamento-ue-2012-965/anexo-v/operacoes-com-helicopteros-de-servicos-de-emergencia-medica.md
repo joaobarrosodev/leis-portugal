@@ -6,7 +6,9 @@ b) Para obter a aprovação da autoridade competente, o operador deve:
 
 1) Efetuar operações CAT e ser titular de um COA para CAT em conformidade com o anexo III (Parte-ORO);
 
-2) Demonstrar à autoridade competente o cumprimento dos requisitos constantes da presente subparte.
+2) Demonstrar à autoridade competente o cumprimento dos requisitos constantes da presente subparte;
+
+c) As operações noturnas para locais de operação HEMS não pré-vigiados fora de áreas densamente povoadas que forneçam luz ambiente artificial suficiente devem ser realizadas ao abrigo de uma homologação emitida em conformidade com o ponto SPA.NVIS.100.
 
 a) As operações HEMS HEC podem ser realizadas com:
 
@@ -46,23 +48,55 @@ a) As operações da classe de desempenho 3 não podem ser realizadas num ambien
 
 b) Descolagem e aterragem: 1) Os helicópteros que realizam operações de/para uma área de aproximação final e de descolagem (FATO) num hospital situado num ambiente hostil congestionado e usado como base de operações HEMS devem ser operados de acordo com a classe de desempenho 1. 2) Os helicópteros que realizam operações de/para uma FATO num hospital situado num ambiente hostil congestionado e não usado como base de operações HEMS devem ser operados de acordo com a classe de desempenho 1, salvo se o operador for titular de uma aprovação de acordo com a secção CAT.POL.H.225. 3) Os helicópteros que realizam operações de/para um local de operações HEMS situado num ambiente hostil devem ser operados de acordo com a classe de desempenho 2 e ser isentos da aprovação requerida na secção CAT.POL.H.305, alínea a), desde que cumpram o disposto na secção CAT.POL.H.305, alínea b), pontos 2 e 3. 4) O local de operações HEMS deve dispor de espaço suficiente para permitir uma distância adequada de todos os obstáculos. No caso das operações noturnas, deve ser iluminado de modo a permitir a identificação do local e de eventuais obstáculos.
 
-a) *Seleção*. O operador deve estabelecer critérios de seleção para os tripulantes de voo afetos a tarefas HEMS, tendo em conta a experiência prévia;
+a) *Seleção*. O operador deve estabelecer critérios de seleção para os tripulantes de voo afetos a tarefas HEMS, tendo em conta a sua experiência prévia.
 
-b) *Experiência*. O nível mínimo de experiência do comandante nos voos HEMS não deve ser inferior a: 1) Conforme os casos: i) 1 000 horas como piloto-comandante/comandante de aeronaves, das quais 500 horas como piloto-comandante/comandante de helicópteros, ou ii) 1 000 horas como copiloto em operações HEMS, das quais 500 horas como piloto-comandante sob supervisão e 100 horas como piloto-omandante/comandante de helicópteros; 2) 500 horas de experiência em operação de helicópteros adquirida num ambiente operacional semelhante ao da operação pretendida; e 3) Para os pilotos que realizam operações noturnas, 20 horas de voo noturno VMC como piloto-comandante/comandante;
+b) INTENCIONALMENTE DEIXADO EM BRANCO
 
-c) *Formação operacional*. Ter concluído a formação operacional com aproveitamento, conforme previsto nos procedimentos HEMS constantes do manual de operações;
+c) *Formação operacional*. Os tripulantes devem concluir com êxito a formação operacional em conformidade com os procedimentos HEMS constantes do manual de operações.
 
-d) *Experiência recente*. Os pilotos que realizam operações HEMS devem ter completado pelo menos 30 minutos de voo por referência unicamente a instrumentos num helicóptero ou num dispositivo de treino de simulação de voo (FSTD) nos últimos seis meses;
+d) *Treino de voo por referência exclusiva a instrumentos*. Os tripulantes de voo que realizem operações HEMS sem qualificação de voo válida devem completar a formação de voo em proficiência exclusivamente por referência a instrumentos num helicóptero ou num FSTD, a fim de ter as competências necessárias para obviar as condições de IMC não intencionais. O período de validade do treino de voo é de 6 meses de calendário.
 
-e) *Composição da tripulação.* 1) *Voos diurnos*. A composição mínima da tripulação nos voos diurnos deve ser um piloto e um tripulante técnico HEMS. i) a tripulação só pode ser reduzida a um piloto nas seguintes circunstâncias: A) quando, num local de operação HEMS, o comandante tiver de ir recolher material médico adicional. Nesse caso, o tripulante técnico HEMS pode ficar a prestar assistência às pessoas doentes ou feridas enquanto o comandante efectua o voo; B) quando, à chegada ao local de operação HEMS, a instalação da maca impedir que o tripulante técnico HEMS ocupe o lugar da frente na cabina; ou C) quando o passageiro médico necessitar da assistência do tripulante técnico HEMS durante o voo, ii) nos casos descritos na subalínea i), os mínimos operacionais são os definidos nos requisitos para o espaço aéreo aplicáveis. Não devem ser usados os mínimos operacionais HEMS indicados no quadro 1 da secção SPA.HEMS.120, iii) o comandante só pode aterrar num local de operação HEMS sem o tripulante técnico a assisti-lo no lugar da frente no caso descrito na subalínea i), ponto A), 2) *Voos nocturnos*. A composição mínima da tripulação em caso de voo noturno deve ser: i) dois pilotos, ou ii) um piloto e um tripulante técnico HEMS no caso das áreas geográficas específicas definidas pelo operador no manual de operações, tendo em conta: A) a referência adequada ao terreno, B) o sistema de acompanhamento de voo ao longo de toda a missão HEMS, C) a fiabilidade dos meios de informação meteorológica, D) a lista de equipamento mínimo HEMS, E) a continuidade de um conceito de tripulação, F) a qualificação mínima da tripulação e a sua formação inicial e periódica, G) os procedimentos de operação, incluindo coordenação da tripulação, H) os mínimos meteorológicos, e I) as considerações adicionais decorrentes das condições locais específicas;
+e) *Composição da tripulação*
 
-f) *Formação e controlo da tripulação* 1) A formação e os controlos devem ser efetuados em conformidade com o programa detalhado aprovado pela autoridade competente e constante do manual de operações. 2) Tripulação: i) os programas de formação da tripulação devem: aumentar o conhecimento do ambiente de trabalho e dos equipamentos HEMS, melhorar a coordenação dos tripulantes e incluir medidas de atenuação dos riscos associados ao tráfego em rota em condições de baixa visibilidade, a seleção dos locais de operação HEMS e os perfis de aproximação e de partida, ii) as medidas referidas na alínea f), subalínea 2, ponto i), devem ser avaliadas durante: A) os controlos de proficiência diurnos em VMC ou os controlos de proficiência noturnos em VMC, caso o operador realize operações HEMS noturnas, e B) os controlos de voos de linha.
+1) *Voos diurnos*. A composição mínima da tripulação deve satisfazer, pelo menos, os seguintes requisitos:
 
-1) A formação e os controlos devem ser efetuados em conformidade com o programa detalhado aprovado pela autoridade competente e constante do manual de operações.
+i) Incluir dois pilotos ou um piloto e um membro da tripulação técnica HEMS;
 
-2) Tripulação: i) os programas de formação da tripulação devem: aumentar o conhecimento do ambiente de trabalho e dos equipamentos HEMS, melhorar a coordenação dos tripulantes e incluir medidas de atenuação dos riscos associados ao tráfego em rota em condições de baixa visibilidade, a seleção dos locais de operação HEMS e os perfis de aproximação e de partida, ii) as medidas referidas na alínea f), subalínea 2, ponto i), devem ser avaliadas durante: A) os controlos de proficiência diurnos em VMC ou os controlos de proficiência noturnos em VMC, caso o operador realize operações HEMS noturnas, e B) os controlos de voos de linha.
+ii) A composição da tripulação só pode ser reduzida a um único piloto numa das seguintes situações; Uma vez reduzida a composição da tripulação a um piloto, o comandante só deverá operar a partir de ou com destino a locais de operação HEMS se tiver previamente realizado um reconhecimento em voo com dois membros da tripulação durante a mesma missão HEMS:
 
-g) *Membros da tripulação de voo que tenham completado 60 anos de idade e que efetuem operações HEMS monopiloto em conformidade com a secção FCL.065, alínea a), do anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011* 1) Para os tripulantes de voo que tenham completado 60 anos de idade e que efetuem operações HEMS monopiloto em conformidade com a secção FCL.065, alínea a), do anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011, o operador deve ter em conta, na sua avaliação dos riscos realizada em conformidade com a secção ORO.GEN.200, o aumento do risco de incapacidade devido a fatores cardiovasculares e cerebrovasculares associados a circunstâncias operacionais. 2) A formação e os controlos dos tripulantes de voo a que se refere o ponto 1) devem ser realizados por pessoal que tenha recebido formação adequada para os ajudar a detetar um ligeiro declínio cognitivo e a solicitar uma avaliação médica do membro da tripulação, se necessário.
+A) O comandante é obrigado a recolher material médico adicional, reabastecer ou reposicionar-se enquanto o tripulante técnico HEMS presta assistência médica em terra;
+
+B) Quando o passageiro médico necessitar da assistência do tripulante técnico HEMS durante o voo;
+
+C) O membro da tripulação técnica HEMS desembarca para supervisionar uma operação de carga HEMS HEC fora do helicóptero;
+
+2) *Voos noturnos*. A composição mínima da tripulação deverá ser a seguinte:
+
+i) Dois pilotos ou um piloto e um membro da tripulação técnica HEMS;
+
+ii) Um piloto se se verificar uma das seguintes condições:
+
+A) Quando o passageiro médico necessitar da assistência do tripulante técnico HEMS durante o voo;
+
+B) Nem a partida nem o destino são um local de funcionamento HEMS.
+
+3) O operador deverá assegurar-se de que o conceito de continuidade da tripulação de voo é mantido ao longo da missão HEMS.
+
+f) Formação e controlos da tripulação de voo e da tripulação técnica
+
+1) A formação e os controlos devem ser efetuados por pessoal devidamente qualificado, em conformidade com um programa minucioso incluído no manual de operações e aprovado pela autoridade competente.
+
+2) Tripulação
+
+i) Todos os elementos pertinentes dos programas de formação da tripulação definidos nas subpartes FC e TC do anexo III (parte ORO), incluindo a formação de helicópteros/FSTD, devem melhorar os conhecimentos da tripulação sobre o ambiente de trabalho e o equipamento HEMS, melhorar a coordenação da tripulação e incluir medidas para minimizar os riscos associados ao trânsito em rota em condições de baixa visibilidade, à seleção dos locais de operação HEMS e aos perfis de aproximação e partida.
+
+ii) As medidas referidas na subalínea i) devem ser avaliadas durante:
+
+A) Os controlos de proficiência diurnos em VMC ou os controlos de proficiência noturnos em VMC, caso o operador realize operações HEMS noturnas;
+
+B) Os controlos de voos de linha.
+
+iii) Os componentes HEMS dos testes de proficiência e dos controlos de voos de linha referidos na subalínea ii) devem ter um período de validade de 12 meses de calendário.
 
 a) *Passageiros médicos*. Antes de se iniciar um voo ou série de voos HEMS, os passageiros médicos devem receber as informações necessárias para se familiarizarem com o ambiente de trabalho e o equipamento HEMS e serem capazes de utilizar o equipamento médico e de emergência de bordo, bem como participar nos procedimentos de embarque e desembarque em circunstâncias normais e de emergência;
 

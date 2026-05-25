@@ -66,7 +66,7 @@ ii) em caso de «largada de serviço tardia»: um período de serviço que termi
 
 22) «Rotação»: um serviço ou série de serviços, incluindo pelo menos um serviço de voo e períodos de repouso fora da base, que começa na base e termina com o regresso à base para um período de repouso, em que o operador deixa de ser responsável pelo alojamento do tripulante;
 
-23) «Dia de folga único»: para efeitos do cumprimento do disposto na Diretiva 2000/79/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0084)), um período em que o tripulante é libertado de todas as tarefas, incluindo o serviço de assistência, composto por um dia ou duas noites locais, e que é comunicado com antecedência. Pode incluir um período de repouso;
+23) «Dia de folga único»: para efeitos do cumprimento do disposto na Diretiva 2000/79/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0084)), um período em que o tripulante é libertado de todas as tarefas, incluindo o serviço de assistência, composto por um dia ou duas noites locais, e que é comunicado com antecedência. Pode incluir um período de repouso;
 
 24) «Setor»: o segmento de um período de serviço de voo compreendido entre o primeiro movimento de uma aeronave para efeitos de descolagem e a sua imobilização após a aterragem na posição de estacionamento designada;
 

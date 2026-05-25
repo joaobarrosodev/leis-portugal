@@ -12,9 +12,9 @@ d) A autoridade competente avalia todos os meios de conformidade alternativos pr
 
 1) Da secção ORO.GEN.120, alínea b, do anexo III (Parte-ORO) do presente regulamento;
 
-2) No que respeita aos balões, da secção BOP.ADD.010 do anexo II (Parte-BOP) do Regulamento (UE) 2018/395 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0007)); ou
+2) No que respeita aos balões, da secção BOP.ADD.010 do anexo II (Parte-BOP) do Regulamento (UE) 2018/395 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0007)); ou
 
-3) No que respeita aos planadores, da secção SAO.DEC.100, alínea c), do anexo II (Parte-SAO) do Regulamento de Execução (UE) 2018/1976 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0008));
+3) No que respeita aos planadores, da secção SAO.DEC.100, alínea c), do anexo II (Parte-SAO) do Regulamento de Execução (UE) 2018/1976 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0008));
 
 1) Notificar o requerente de que os meios de conformidade alternativos podem ser aplicados e, se for caso disso, alterar a aprovação, a autorização ou o certificado de operação especializada do requerente em conformidade; bem como
 
@@ -32,7 +32,7 @@ b) A autoridade competente fornece à Agência as informações pertinentes do p
 
 c) A autoridade competente do Estado-Membro deve fornecer à Agência, o mais rapidamente possível, informações significativas para a segurança decorrentes dos relatórios de segurança da informação por ela recebidos nos termos da secção IS.I.OR.230 do anexo II (parte IS.I.OR) do Regulamento de Execução (UE) 2023/203.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0009)), a autoridade competente deve implantar um sistema de recolha, análise e divulgação adequadas das informações de segurança;
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0009)), a autoridade competente deve implantar um sistema de recolha, análise e divulgação adequadas das informações de segurança;
 
 b) A Agência implanta um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornece sem demora aos Estados-Membros e à Comissão todas as informações, incluindo as recomendações formuladas ou medidas corretivas a adotar que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com os produtos, peças, dispositivos, pessoas ou organizações abrangidos pelo Regulamento (CE) n.º 216/2008 e pelas suas regras de execução;
 
@@ -256,7 +256,7 @@ ii) avalia e aprova as medidas corretivas e o plano de execução proposto pela 
 
 e) Sem prejuízo da adoção de medidas de fiscalização adicionais, se, em cumprimento do disposto na secção ARO.GEN.300, alínea d), se a autoridade de um Estado-Membro identificar casos de não conformidade com os requisitos aplicáveis do Regulamento (CE) n.º 216/2008 e as suas regras de execução, por parte de uma organização certificada [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) ou autorizada**◄** [**►M1**](http://publications.europa.eu/resource/celex/32013R0800) ou que declara a sua atividade à**◄**pela autoridade competente de outro Estado-Membro ou pela Agência, deve informar essa autoridade competente e indicar o nível da constatação.
 
-a) Se, no âmbito da supervisão ou por quaisquer outros meios, a autoridade competente responsável pela supervisão nos termos da secção ARO.GEN.300, alínea a), encontrar provas do incumprimento dos requisitos aplicáveis por parte de um titular de uma licença, certificado, qualificação ou atestado emitido nos termos do Regulamento (CE) n.º 216/2008 e das suas regras de execução, a autoridade competente aplica o disposto no anexo VI (Parte-ARA), secção ARA.GEN.355, alíneas a) a d), do [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) Regulamento (UE) n.º 1178/2011**◄** da Comissão ([^10^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0010));
+a) Se, no âmbito da supervisão ou por quaisquer outros meios, a autoridade competente responsável pela supervisão nos termos da secção ARO.GEN.300, alínea a), encontrar provas do incumprimento dos requisitos aplicáveis por parte de um titular de uma licença, certificado, qualificação ou atestado emitido nos termos do Regulamento (CE) n.º 216/2008 e das suas regras de execução, a autoridade competente aplica o disposto no anexo VI (Parte-ARA), secção ARA.GEN.355, alíneas a) a d), do [**►M4**](http://publications.europa.eu/resource/celex/32014R0379) Regulamento (UE) n.º 1178/2011**◄** da Comissão ([^10^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0010));
 
 b) Se, no âmbito da supervisão ou por quaisquer outros meios, forem encontradas provas da não conformidade com os requisitos aplicáveis por parte de uma pessoa abrangida pelas disposições do Regulamento (CE) n.º 216/2008 e pelas suas regras de execução e que não seja titular de uma licença, certificado, qualificação ou atestado emitido de acordo com o disposto no mesmo regulamento e nas suas regras de execução, a autoridade competente que tiver detetado a não conformidade toma todas as medidas de fiscalização necessárias para evitar a manutenção da não conformidade.
 

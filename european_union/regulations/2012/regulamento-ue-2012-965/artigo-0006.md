@@ -6,7 +6,7 @@ Um Estado-Membro, que não seja destinatário da Decisão C(2009) 7633, que pret
 
 3.
 
-Em derrogação ao disposto no artigo 5.º do presente regulamento, e sem prejuízo do disposto no artigo 18.º, n.º 2, alínea b), do Regulamento (UE) 2018/1139, e na subparte P do anexo I do Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0002)), relativamente à licença de voo, os voos a seguir indicados devem continuar a ser explorados de acordo com os requisitos especificados no direito nacional do Estado-Membro em que o operador tem o seu estabelecimento principal ou, se o operador não tiver estabelecimento principal, do lugar onde o operador está estabelecido ou reside:
+Em derrogação ao disposto no artigo 5.º do presente regulamento, e sem prejuízo do disposto no artigo 18.º, n.º 2, alínea b), do Regulamento (UE) 2018/1139, e na subparte P do anexo I do Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0002)), relativamente à licença de voo, os voos a seguir indicados devem continuar a ser explorados de acordo com os requisitos especificados no direito nacional do Estado-Membro em que o operador tem o seu estabelecimento principal ou, se o operador não tiver estabelecimento principal, do lugar onde o operador está estabelecido ou reside:
 
 a) Voos relacionados com a introdução ou a modificação dos tipos de aviões ou [**►M32**](http://publications.europa.eu/resource/celex/32025R0133) aeronaves de asas rotativas**◄** por entidades de projeto ou de produção no quadro das suas prerrogativas;
 

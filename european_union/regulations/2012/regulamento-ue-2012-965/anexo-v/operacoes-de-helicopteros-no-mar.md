@@ -96,9 +96,9 @@ Não obstante o disposto nas subsecções CAT.OP.MPA.247, NCC.OP.180 e SPO.OP.17
 
 |  | Dia | Noite |  |  |
 | --- | --- | --- | --- | --- |
-|  | Altura [(^1^)](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0101) | Visibilidade | Altura [(^1^)](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0101) | Visibilidade |
+|  | Altura [(^1^)](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0101) | Visibilidade | Altura [(^1^)](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0101) | Visibilidade |
 | Operações monopiloto | 300 pés | 3 km | 500 pés | 5 km |
-| Operações bipiloto | 300 pés | 2 km [(^2^)](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0102) | 500 pés | 5 km [(^3^)](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0103) |
+| Operações bipiloto | 300 pés | 2 km [(^2^)](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0102) | 500 pés | 5 km [(^3^)](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0103) |
 | (^1^) O voo deve poder ser realizado à altura especificada, abaixo do teto de nuvens e com céu limpo. (^2^) Os helicópteros podem ser operados com uma visibilidade de voo até 800 m, desde que o local de destino ou uma estrutura intermédia estejam permanentemente visíveis. (^3^) Os helicópteros podem ser operados com uma visibilidade de voo até 1 500 m, desde que o local de destino ou uma estrutura intermédia estejam permanentemente visíveis. |  |  |  |  |
 
 Só devem efetuar-se operações com destino a locais no mar quando a velocidade do vento na heliplataforma não for superior a 60 nós, rajadas inclusive.

@@ -426,7 +426,7 @@ c) A resposta/capacidade dos meios de busca e salvamento é adequada ao grau de 
 
 95-B. «Sistema de dispositivo simples de transporte de pessoal (“PCDS” simples)», um PCDS que cumpre as seguintes condições:
 
-a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0005));
+a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 b) Foi concebido para alojar uma única pessoa (por exemplo, um operador de guincho ou gancho, um técnico especializado ou um fotógrafo) no interior da cabina, ou duas pessoas, no máximo, no exterior da cabina;
 
@@ -466,7 +466,7 @@ b) de VCA (RTODRV), a distância horizontal necessária desde o início da desco
 
 103-A. «Especificação RNP (desempenho de navegação exigido)», especificação de navegação para operações PBN que inclui um requisito de vigilância e alerta a bordo do desempenho de navegação;
 
-103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0006));
+103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 103-C. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
 

@@ -88,7 +88,7 @@ a) Todas as medidas de segurança prescritas pela autoridade competente, nos ter
 
 b) Todas as instruções de segurança obrigatórias pertinentes emitidas pela Agência, incluindo as diretrizes sobre aeronavegabilidade.
 
-a) O operador comunica à autoridade competente e a qualquer outra organização que o Estado do operador considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0078)) e no Regulamento (UE) n.º 376/2014.
+a) O operador comunica à autoridade competente e a qualquer outra organização que o Estado do operador considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0078)) e no Regulamento (UE) n.º 376/2014.
 
 b) Sem prejuízo do disposto na alínea a), o operador comunica à autoridade competente e à organização responsável pela conceção da aeronave todos os incidentes, avarias, defeitos técnicos, ultrapassagens de limites técnicos ou ocorrências que assinalem a presença de informações imprecisas, incompletas ou ambíguas nos dados de adequação operacional estabelecidos de acordo com o Regulamento (UE) n.º 748/2012, ou outras situações irregulares que tenham ou possam ter colocado em risco a segurança das operações da aeronave e que não tenham dado origem a acidentes ou incidentes graves.
 
@@ -176,4 +176,4 @@ f) Para as operações realizadas nos termos do anexo VI (parte NCC) e do anexo 
 
 3) qualquer anomalia ou avaria técnica que ocorra enquanto o avião ou o helicóptero estiver sob o seu controlo operacional seja notificada à organização referida na alínea d);
 
-4) o titular do COA recebe uma cópia de qualquer notificação de ocorrências relacionada com os voos efetuados pelo avião ou helicóptero, redigida em conformidade com o Regulamento (UE) n.º 376/2014 e com o Regulamento de Execução (UE) 2015/1018 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0079)).
+4) o titular do COA recebe uma cópia de qualquer notificação de ocorrências relacionada com os voos efetuados pelo avião ou helicóptero, redigida em conformidade com o Regulamento (UE) n.º 376/2014 e com o Regulamento de Execução (UE) 2015/1018 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0079)).

@@ -105,8 +105,8 @@ As VCA não pressurizadas que realizam operações acima de 10 000 pés devem di
 | Fornecimento para: | Duração do voo e altitude de pressão de cabina |
 | --- | --- |
 | pessoa(s) a pilotar a aeronave | Para a duração completa do voo a altitudes de pressão superiores a 13 000 pés e durante qualquer período superior a 30 minutos, a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés. |
-| 100 % dos passageiros [(^1^)](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0107) | Para a duração completa do voo a altitudes de pressão superiores a 13 000 pés. |
-| 10 % dos passageiros [(^1^)](http://publications.europa.eu/resource/cellar/742ee6a3-277a-11f1-a7dd-01aa75ed71a1.0019.02/DOC_1#E0107) | Para a duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés. |
+| 100 % dos passageiros [(^1^)](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0107) | Para a duração completa do voo a altitudes de pressão superiores a 13 000 pés. |
+| 10 % dos passageiros [(^1^)](http://publications.europa.eu/resource/cellar/6240f88e-39cd-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0107) | Para a duração completa do voo após 30 minutos a altitudes de pressão acima de 10 000 pés, mas não superiores a 13 000 pés. |
 | (^1^) As percentagens relativas aos passageiros que constam do presente quadro referem-se aos passageiros efetivamente transportados a bordo, incluindo as crianças com menos de dois anos de idade. |  |
 
 a) As VCA devem estar equipadas com, pelo menos, um extintor de incêndios portátil na cabina de pilotagem, que deve ser de utilização facilmente acessível.
