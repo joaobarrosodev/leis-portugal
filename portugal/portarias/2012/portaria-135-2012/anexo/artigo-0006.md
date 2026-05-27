@@ -29,3 +29,5 @@ k) Gerir os meios audiovisuais do ISS, I. P.;
 l) Proceder a estudos de conceção, normalização e compatibilidade de suportes de informação no âmbito dos processos de trabalho, numa perspetiva de modernização administrativa;
 
 m) Gerir o envio de comunicações do ISS, I. P., incluindo os processos de conceção, produção, expedição e avaliação.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.

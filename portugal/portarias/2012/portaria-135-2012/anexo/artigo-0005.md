@@ -42,4 +42,6 @@ r) (Revogada);
 
 s) Articular com o Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), no que respeita às matérias da sua competência.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

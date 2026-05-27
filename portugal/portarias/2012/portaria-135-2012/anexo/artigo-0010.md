@@ -17,3 +17,5 @@ e) Promover o bem-estar e o desenvolvimento sociocultural dos trabalhadores;
 f) Elaborar pareceres e informações de natureza técnico-jurídica nas matérias de recursos humanos e assegurar o exercício do mandato de representação judicial do ISS, I. P., nos processos de contencioso laboral e administrativo em que o Instituto seja parte interessada, através de técnicos devidamente habilitados e nos termos de procuração conferida pelo conselho diretivo;
 
 g) Colaborar na definição e implementação de indicadores de gestão e performance na sua área de intervenção.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.

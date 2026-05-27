@@ -27,3 +27,5 @@ j) Avaliar e redefinir os processos de trabalho com vista à racionalização de
 k) Definir indicadores da qualidade dos dados existentes no Sistema Integrado de Segurança Social (SISS) e propor medidas para a sua melhoria;
 
 l) Apoiar os utilizadores do ISS, I. P., na obtenção de dados disponíveis no SISS e nos respetivos repositórios de dados.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.

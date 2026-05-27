@@ -12,7 +12,11 @@
 
 ## Anexo — ESTATUTOS DO INSTITUTO DA SEGURANÇA SOCIAL, I. P.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
 
 [Artigo 1.º — Estrutura](anexo/artigo-0001.md)
 
@@ -24,7 +28,11 @@
 
 ### Capítulo II — Serviços centrais
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 #### Secção I — Áreas operacionais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
 
 [Artigo 5.º — Departamento de Prestações e Contribuições](anexo/artigo-0005.md)
 
@@ -38,6 +46,8 @@
 
 #### Secção II — Áreas de administração geral
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 [Artigo 10.º — Departamento de Recursos Humanos](anexo/artigo-0010.md)
 
 [Artigo 11.º — Departamento de Gestão e Controlo Financeiro](anexo/artigo-0011.md)
@@ -45,6 +55,8 @@
 [Artigo 12.º — Departamento de Administração e Património](anexo/artigo-0012.md)
 
 #### Secção III — Áreas de apoio especializado
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
 
 [Artigo 13.º — Gabinete de Planeamento e Estratégia](anexo/artigo-0013.md)
 
@@ -55,6 +67,8 @@
 [Artigo 16.º — Gabinete de Assuntos Jurídicos e Contencioso](anexo/artigo-0016.md)
 
 #### Secção IV — Unidades
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
 
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01
 
@@ -70,6 +84,8 @@
 
 ### Capítulo III — Serviços desconcentrados
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 [Artigo 17.º — Centros distritais do ISS, I. P.](anexo/artigo-0017.md)
 
 [Artigo 18.º — Serviços locais](anexo/artigo-0018.md)
@@ -78,9 +94,13 @@
 
 ### Capítulo IV — Centro Nacional de Pensões
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 [Artigo 20.º — Competências](anexo/artigo-0020.md)
 
 ### Capítulo V — Disposições comuns
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
 
 [Artigo 21.º — Sectores e equipas](anexo/artigo-0021.md)
 

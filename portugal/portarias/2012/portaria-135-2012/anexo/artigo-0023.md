@@ -21,3 +21,5 @@ e) Tipo E, quando se trate de estabelecimentos de infância com lotação efetiv
 5 - Os estabelecimentos integrados do ISS, I. P., sob a gestão de outras entidades são identificados no anexo ii aos presentes Estatutos, dos quais faz parte integrante, observando-se o disposto no número anterior quando, por qualquer motivo, regressem à gestão direta do ISS, I. P.
 
 6 - Por motivos devidamente fundamentados, os estabelecimentos integrados podem ser temporariamente encerrados por deliberação do conselho diretivo, a publicar no Diário da República.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.

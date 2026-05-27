@@ -22,4 +22,6 @@ h) Manter atualizados os planos de investimento de cada projeto nas diversas com
 
 i) Colaborar na definição e implementação de indicadores de gestão e performance na sua área de intervenção.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

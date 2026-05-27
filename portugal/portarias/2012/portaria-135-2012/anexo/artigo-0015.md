@@ -27,3 +27,5 @@ j) Apoiar a implementação e a gestão do Sistema de Qualidade do ISS, I. P., e
 l) Conceber modelos para a avaliação da qualidade dos equipamentos e respostas sociais e respetivos manuais de processos chave, que constituam referências conhecidas no âmbito do Sistema Português de Qualidade;
 
 m) Desenvolver e implementar, em articulação com as diferentes áreas, os Sistemas de Controlo Interno.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.

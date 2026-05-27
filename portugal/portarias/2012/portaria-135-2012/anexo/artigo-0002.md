@@ -48,4 +48,6 @@ c) Coordenador de Serviço Local de Pequena Dimensão - 17 %.
 
 14 - As despesas de representação dos cargos de direção intermédia de 6.º grau do ISS, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo do ISS, I. P., nos termos do número anterior.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/46-2019-119236550), em vigor a partir de 2019-02-08

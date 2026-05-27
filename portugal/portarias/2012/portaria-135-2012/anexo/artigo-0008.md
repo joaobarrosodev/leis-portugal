@@ -27,3 +27,5 @@ j) Elaborar autos de notícia respeitantes às atuações ilegais das IPSS e de 
 k) Desenvolver as ações necessárias à instrução dos processos de investigação no âmbito de condutas ilícitas dos beneficiários e contribuintes em relação à segurança social, legalmente definidas;
 
 l) Promover e realizar ações de prevenção criminal.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 231/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), em vigor a partir de 2026-05-27.
