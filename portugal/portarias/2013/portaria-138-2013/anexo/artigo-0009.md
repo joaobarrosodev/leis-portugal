@@ -24,4 +24,6 @@ i) Promover a definição e monitorização dos acordos de níveis de prestaçã
 
 j) Promover, acompanhar e avaliar, no domínio das respetivas competências, a execução das relações contratuais de aquisição de bens ou serviços, bem como a qualidade exigível e os planos de atividade.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 232/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), em vigor a partir de 2026-05-27.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 17/2024 - Diário da República n.º 18/2024, Série I de 2024-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/17-2024-838972840), em vigor a partir de 2024-01-26
