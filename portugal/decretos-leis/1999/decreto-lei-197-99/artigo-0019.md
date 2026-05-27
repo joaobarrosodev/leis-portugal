@@ -12,7 +12,11 @@ c) De bens culturais e outros casos previstos em norma especial.
 
 d) Respeitantes a outras coberturas legalmente obrigatórias.
 
-3 - O regime previsto no presente artigo não é aplicável às entidades referidas nas alíneas d) e e) do artigo 2.º
+3 - Sem prejuízo do disposto nos números anteriores os ministros setoriais podem, em casos excecionais, autorizar a contratação de seguros, com exceção dos seguros de saúde, desde que os encargos não excedam 50 000,00 € nem o prazo de vigência de um ano.
+
+4 - O regime previsto no presente artigo não é aplicável às entidades referidas nas alíneas d) e e) do artigo 2.º.
+
+> Alterado pelo/a Artigo 151.º do/a [Decreto-Lei n.º 105/2026 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2026-1126594009), em vigor a partir de 2026-05-27.
 
 > Alterado pelo/a Artigo 153.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
 

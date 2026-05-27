@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-04-16 | Resolução da Assembleia da República n.º 86/2011 |
 | 2018-05-16 | Decreto-Lei n.º 33/2018 |
 | 2025-03-11 | Decreto-Lei n.º 13-A/2025 |
+| 2026-05-27 | Decreto-Lei n.º 105/2026 |
