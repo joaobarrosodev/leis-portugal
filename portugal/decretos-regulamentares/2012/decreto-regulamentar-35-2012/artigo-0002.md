@@ -24,4 +24,8 @@ c) Promover a realização de projetos e ações que contribuam para a valoriza�
 
 d) Assegurar a concessão de apoios, nos termos da lei, ou que decorram de acordos institucionais celebrados com entidades públicas ou privadas, bem como desenvolver metodologias de fiscalização e de avaliação de resultados.
 
+e) Assegurar a realização e divulgação do Programa Nacional Saber Fazer, no âmbito da preservação e reconhecimento da produção artesanal tradicional em Portugal, sem prejuízo das atribuições específicas do Património Cultural, I. P., no domínio do património imaterial.
+
 4 - A DGARTES possui capacidade editorial própria, em suportes distintos, bem como capacidade para promover a produção de réplicas e demais material de apoio a criadores e agentes culturais e ao público em geral, podendo proceder à venda, assegurando os direitos editoriais ou autorais.
+
+> Alterado pelo/a Artigo 164.º do/a [Decreto-Lei n.º 105/2026 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2026-1126594009), em vigor a partir de 2026-05-27, com efeitos a partir de 2026-01-01.
