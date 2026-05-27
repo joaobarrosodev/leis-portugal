@@ -1,4 +1,4 @@
-###### Artigo 17.º — Norma revogatória
+###### Artigo 17 — Norma revogatória
 
 1 - São revogados os seguintes diplomas legais e regulamentares:
 
@@ -20,4 +20,6 @@ h) Decreto Regulamentar n.º 23/2012, de 9 de fevereiro, na sua redação atual;
 
 i) Decreto Regulamentar n.º 37/2012, de 10 de abril.
 
-2 - O disposto no número anterior opera nos termos do faseamento operacional definido no anexo iv ao presente decreto-lei.
+2 - O disposto no número anterior produz efeitos na data de extinção de cada uma das entidades.
+
+> Alterado pelo/a Artigo 155.º do/a [Decreto-Lei n.º 105/2026 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2026-1126594009), em vigor a partir de 2026-05-27.

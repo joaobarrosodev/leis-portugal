@@ -42,7 +42,9 @@
 
 [Artigo 16.º — Edifício "Campus XXI"](artigo-0016.md)
 
-[Artigo 17.º — Norma revogatória](artigo-0017.md)
+[Artigo 16.º-A — Norma de salvaguarda](artigo-0016-a.md)
+
+[Artigo 17 — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
