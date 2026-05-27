@@ -2,7 +2,7 @@
 
 1.1.1. Para os veículos pesados da categoria N, o subgrupo de veículos *sg* é definido do seguinte modo:
 
-| Grupo de veículos segundo o anexo I do Regulamento (UE) 2017/2400 | Tipo de cabina | Potência do motor | Autonomia (OR) | Subgrupo de veículos (*sg*) atribuído para efeitos do presente regulamento [(^1^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0015) |  |
+| Grupo de veículos segundo o anexo I do Regulamento (UE) 2017/2400 | Tipo de cabina | Potência do motor | Autonomia (OR) | Subgrupo de veículos (*sg*) atribuído para efeitos do presente regulamento [(^1^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0015) |  |
 | --- | --- | --- | --- | --- | --- |
 | Outros veículos que não os veículos de serviço | Veículos de serviço |  |  |  |  |
 | 53 e veículos pesados com nível nulo de emissões do 51 | Todos | 53 | 53v |  |  |

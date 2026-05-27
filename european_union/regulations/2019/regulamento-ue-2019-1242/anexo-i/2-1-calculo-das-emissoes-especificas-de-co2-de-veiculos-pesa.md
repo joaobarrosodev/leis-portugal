@@ -16,7 +16,7 @@ Em que:
 
 No caso dos veículos pesados a motor com nível nulo de emissões, os valores de *CO2v.mp* e *CO2pv.mp* são fixados em 0.
 
-| Subgrupo de veículos (*sg*) [(^1^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0016) | Perfil de exploração (*mp*) [(^2^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0017) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Subgrupo de veículos (*sg*) [(^1^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0016) | Perfil de exploração (*mp*) [(^2^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0017) |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RDL | RDR | LHL | LHR | UDL | UDR | REL, RER | LEL | LER | MUL | MUR | COL | COR |  |
 | 53, 53v | 0,25 | 0,25 | 0 | 0 | 0,25 | 0,25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -48,7 +48,7 @@ No caso dos veículos pesados a motor com nível nulo de emissões, os valores d
 | 16-EHC | 0,03 | 0,07 | 0 | 0 | 0 | 0 | 0 | 0,27 | 0,63 | 0 | 0 | 0 | 0 |
 | (^1^) Ver as definições no ponto 1.1. (^2^) Ver as definições no ponto 1.4. |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-| Subgrupo de veículos (s*g*) [(^*1^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0018) | Perfil de exploração (*mp*) [(^*2^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0019) |  |  |  |  |  |  |  |  |  |
+| Subgrupo de veículos (s*g*) [(^*1^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0018) | Perfil de exploração (*mp*) [(^*2^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0019) |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | HPL | HPR | UPL | UPR | SPL | SPR | IPL | IPR | CPL | CPR |  |
 | 31-LF | 0,27 | 0,23 | 0,15 | 0,13 | 0,11 | 0,11 | 0 | 0 | 0 | 0 |
@@ -69,7 +69,7 @@ No caso dos veículos pesados a motor com nível nulo de emissões, os valores d
 | 39-FE | 0,27 | 0,23 | 0,15 | 0,13 | 0,11 | 0,11 | 0 | 0 | 0 | 0 |
 | (^*1^) Ver as definições no ponto 1.1. (^*2^) Ver as definições no ponto 1.4. |  |  |  |  |  |  |  |  |  |  |
 
-| Subgrupo de veículos (*sg*) [(^*1^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0020) | Perfil de exploração (*mp*) [(^*2^)](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0021) |  |  |  |  |  |  |
+| Subgrupo de veículos (*sg*) [(^*1^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0020) | Perfil de exploração (*mp*) [(^*2^)](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0021) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | RDL | RDR | LHL | LHR | UDL | UDR | REL, RER, LEL, LER |  |
 | 111, 111V,112, 112V, 113 | 0,27 | 0,63 | 0,03 | 0,07 | 0 | 0 | 0 |

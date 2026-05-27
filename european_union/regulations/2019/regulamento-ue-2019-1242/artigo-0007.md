@@ -4,7 +4,7 @@
 
 [**►M1**](http://publications.europa.eu/resource/celex/32024R1610) Para determinar o cumprimento, por determinado fabricante, dos objetivos específicos de emissões de CO2 do mesmo nos períodos de referência dos anos 2025 a 2039, devem ser tidos em conta os créditos de emissões ou débitos de emissões do fabricante em causa, determinados nos termos do anexo I, ponto 5, que correspondem ao número de veículos pesados novos do fabricante no período de referência em causa, multiplicado:**◄**
 
-a) Pela diferença entre a trajetória de redução das emissões de CO2 referida no n.º 2 e as emissões específicas médias de CO2 do fabricante, se essa diferença for positiva («créditos de emissões»); ou
+a) Pela diferença entre a trajetória de redução das emissões de CO2 referida no n.º 2 relativa ao período de referência do ano de 2025 e as emissões específicas médias de CO2 desse fabricante para os períodos de referência dos anos de 2025 a 2029, e pela diferença entre a trajetória de redução das emissões de CO2 relativa aos períodos de referência de anos não compreendidos no período de 2025 a 2029 e as emissões específicas médias de CO2 desse fabricante relativas ao mesmo período de referência, se essa diferença for positiva («créditos de emissões»); ou
 
 b) Pela diferença entre as emissões específicas médias de CO2 e o objetivo específico de emissões de CO2 do fabricante, se essa diferença for positiva («débitos de emissões»).
 

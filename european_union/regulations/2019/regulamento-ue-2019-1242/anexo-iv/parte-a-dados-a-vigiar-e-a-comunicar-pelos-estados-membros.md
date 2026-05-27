@@ -12,7 +12,7 @@ e) No caso dos veículos pesados a que se refere o artigo 2.º, n.º 1, primeiro
 
 f) A velocidade máxima do veículo pesado especificada na entrada 29 do certificado de conformidade;
 
-g) A fase de acabamento indicada no modelo de certificado de conformidade escolhido nos termos do anexo VIII, ponto 2, do Regulamento de Execução (UE) 2020/683 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0029));
+g) A fase de acabamento indicada no modelo de certificado de conformidade escolhido nos termos do anexo VIII, ponto 2, do Regulamento de Execução (UE) 2020/683 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0029));
 
 h) A categoria do veículo especificada na entrada 0.4 do certificado de conformidade;
 

@@ -6,7 +6,7 @@ A Diretiva 96/53/CE é alterada do seguinte modo:
 
 —
 
-«— “Veículo com nível nulo de emissões”, um veículo pesado com nível nulo de emissões, na aceção do artigo 3.º, ponto 11, do Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0014)).
+«— “Veículo com nível nulo de emissões”, um veículo pesado com nível nulo de emissões, na aceção do artigo 3.º, ponto 11, do Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0014)).
 
 2) O artigo 10.º-B passa a ter a seguinte redação:
 

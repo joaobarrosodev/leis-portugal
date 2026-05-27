@@ -4,7 +4,7 @@ O Regulamento (UE) 2018/956 é alterado do seguinte modo:
 
 1) O artigo 3.º passa a ter a seguinte redação:
 
-Para efeitos do disposto no presente regulamento, aplicam-se as definições estabelecidas na Diretiva 2007/46/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0012)), no Regulamento (CE) n.º 595/2009 e no Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/5b120a30-b469-11f0-b37f-01aa75ed71a1.0020.02/DOC_2#E0013)).
+Para efeitos do disposto no presente regulamento, aplicam-se as definições estabelecidas na Diretiva 2007/46/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0012)), no Regulamento (CE) n.º 595/2009 e no Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/c4a6d813-7a8a-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0013)).
 
 2) No artigo 4.º, o n.º 1 passa a ter a seguinte redação:
 
