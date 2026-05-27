@@ -39,3 +39,5 @@ q) Participar em estudos comunitários e internacionais no âmbito do emprego, f
 2 - Os centros de emprego exercem, no seu âmbito de intervenção, as competências constantes do número anterior, atentas as necessidades do mercado de emprego e de qualificação dos recursos humanos da sua área de influência.
 
 3 - O centro de formação e reabilitação profissional exerce, no seu âmbito de intervenção, as competências constantes do n.º 1, atentas as particulares necessidades dos públicos mais desfavorecidos, com deficiência ou incapacidade, designadamente ao nível da avaliação, orientação, formação, readaptação e inserção no mercado de emprego.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

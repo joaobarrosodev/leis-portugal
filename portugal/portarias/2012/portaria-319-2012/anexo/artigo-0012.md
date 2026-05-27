@@ -23,3 +23,5 @@ i) Analisar e avaliar a atividade das unidades orgânicas, na perspetiva do cump
 j) Realizar ações de acompanhamento, de verificação e de auditoria aos apoios técnicos e financeiros concedidos no âmbito das medidas de emprego, formação e reabilitação profissional;
 
 k) Acompanhar a concretização das medidas decorrentes de recomendações formuladas na sequência de processos de auditoria internos e externos, avaliando as melhorias introduzidas e sinalizando eventuais fatores críticos ou condicionantes.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

@@ -61,3 +61,5 @@ i) Colaborar, com os demais unidades orgânicas do IEFP, I. P., na criação de 
 j) Prestar apoio técnico à exploração, gestão e manutenção de sistemas, nomeadamente aos utilizadores de equipamentos informáticos e de redes de comunicações e aplicações, com eventual recurso a contratualização de serviços externos (outsourcing);
 
 k) Colaborar na formação dos utilizadores das aplicações em exploração.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

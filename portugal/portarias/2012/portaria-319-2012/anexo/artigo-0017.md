@@ -11,3 +11,5 @@
 5 - De todas as reuniões é lavrada ata, que é assinada por todos os presentes.
 
 6 - Os membros do conselho de administração previstos nas alíneas b) e c) do n.º 1 do artigo 5.º do Decreto-Lei n.º 143/2012, de 11 de julho, auferem um montante mensal nos termos a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e da economia e do emprego.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

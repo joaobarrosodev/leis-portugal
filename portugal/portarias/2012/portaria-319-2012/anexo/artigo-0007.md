@@ -61,3 +61,5 @@ i) Coordenar a colocação de trabalhadores residentes em Portugal em países te
 j) Assegurar e desenvolver as atividades de âmbito nacional conducentes a facilitar a mobilidade geográfica e profissional dos trabalhadores e o apoio às entidades empregadoras, em particular no espaço económico europeu;
 
 k) Exercer as funções legais que cabem ao IEFP, I. P., no âmbito das empresas de trabalho temporário e das atividades de colocação realizadas por entidades privadas, tendo em vista a prossecução dos objetivos da política de emprego.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

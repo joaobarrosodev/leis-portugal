@@ -11,3 +11,5 @@
 5 - Os diretores de centro podem ser coadjuvados por diretores-adjuntos, cargos de direção intermédia de 1.º grau, nos termos a determinar por deliberação do conselho diretivo, até ao limite máximo de 63, podendo o seu número variar em função da dimensão da atividade do centro, da abrangência territorial, do número de unidades de atendimento e das valências disponibilizadas.
 
 6 - Os núcleos são dirigidos por coordenadores de núcleo, cargos de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

@@ -59,3 +59,5 @@ a) Núcleos de nível 1 e 2, até ao limite máximo de 25, devendo a sua designa
 b) Equipas de projeto, até ao limite máximo de 5, devendo o seu objeto, duração e recursos humanos a afetar, bem como a designação do chefe de projeto, equiparado, para efeitos remuneratórios, a diretor de serviços, constar naquela deliberação.
 
 6 - As equipas de projeto têm uma duração delimitada no tempo e destinam-se a apoiar as intervenções decorrentes de novas prioridades políticas, a promover a inovação e a transferência de conhecimentos em áreas específicas ou a potenciar o financiamento associado aos fundos estruturais da União Europeia.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

@@ -23,3 +23,5 @@ i) Promover e coordenar o relacionamento com os órgãos de comunicação social
 j) Fomentar e coordenar o relacionamento externo do IEFP, I. P., a nível nacional, comunitário e internacional, designadamente através da promoção, acompanhamento e análise de programas, iniciativas, projetos, missões e estágios, no quadro de uma política de intercâmbio de experiências e informação técnica;
 
 k) Planear e dinamizar a representação promocional do IEFP, I. P., através da organização de eventos, da presença publicitária e do apoio a iniciativas relevantes, no plano nacional e internacional.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

@@ -37,3 +37,5 @@ e) Acompanhamento e análise da integração dos ex-formandos no mercado de empr
 6 - O conselho pode reunir desde que esteja presente a maioria dos seus membros, sendo os respetivos pareceres ou propostas aprovados por maioria simples.
 
 7 - Mediante proposta de qualquer membro, ou por sua iniciativa, o presidente pode, ouvido o conselho, convidar a participar nas reuniões, sem direito de voto, entidades relacionadas com os domínios do emprego, formação e reabilitação profissional.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

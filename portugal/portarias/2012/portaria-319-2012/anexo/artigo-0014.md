@@ -29,3 +29,5 @@ l) Gerir os recursos humanos e promover o desenvolvimento de competências, bem 
 m) Assegurar o relacionamento permanente com a comunicação social, ao nível regional e local, em articulação com o Gabinete de Comunicação e Relações Externas dos serviços centrais do IEFP, I. P.;
 
 n) Promover e divulgar as atividades do IEFP, I. P., contribuindo para a dignificação da sua imagem, na sua área territorial de atuação.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

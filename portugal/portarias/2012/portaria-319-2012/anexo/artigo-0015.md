@@ -39,3 +39,5 @@ g) Assegurar a gestão e o desenvolvimento de competências dos recursos humanos
 h) Elaborar pareceres técnico-jurídicos e instruir processos de averiguação;
 
 i) Promover a cobrança coerciva de créditos.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

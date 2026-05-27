@@ -61,3 +61,5 @@ i) Recolher, tratar e divulgar a informação sobre a atividade formativa desenv
 j) Acompanhar e avaliar as ações de formação e consultoria para micro, pequenas e médias empresas, bem como para a criação do próprio emprego, em articulação com o Departamento de Emprego, aferindo da sua eficácia ao nível do reforço da gestão, competitividade, produtividade e internacionalização;
 
 k) Promover a inovação e o desenvolvimento coerente e articulado da rede de centros de gestão direta e de centros de gestão participada, garantindo padrões de qualidade e controlo de gestão adequados, em articulação com o Departamento de Emprego e com as delegações regionais do IEFP, I. P., bem assim com as associações e sindicatos outorgantes de acordos ou protocolos de cooperação.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

@@ -29,3 +29,5 @@ c) O centro de formação e reabilitação profissional.
 9 - Por deliberação do conselho diretivo, a publicar no Diário da República, podem funcionar, no âmbito das unidades orgânicas locais, serviços de emprego dispersos e ou polos de formação profissional, permanentes ou temporários, com vista a assegurar uma maior qualidade e proximidade nos serviços a prestar aos utentes.
 
 10 - Por deliberação do conselho diretivo, a publicar no Diário da República, e mediante audição prévia do conselho de administração, podem ser criados núcleos de nível 1 ou 2 nas unidades orgânicas locais, até ao limite máximo de 122, devendo a sua designação, classificação e competências constar naquela deliberação.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.

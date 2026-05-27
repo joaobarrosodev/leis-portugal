@@ -61,3 +61,5 @@ i) Elaborar os relatórios de atividades, com base no acompanhamento e na avalia
 j) Colaborar com os gestores dos programas comunitários na análise de candidaturas de investigação e estudos;
 
 k) Assegurar a gestão integrada dos acordos de cooperação celebrados pelo IEFP, I. P., em articulação com os departamentos técnicos.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.
