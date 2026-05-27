@@ -124,7 +124,7 @@ f) No âmbito do apoio à família e comunidade: serviço de atendimento e acomp
 
 g) No âmbito do apoio social: estabelecimentos em que sejam desenvolvidas atividades similares às referidas nas alíneas anteriores ainda que sob designação diferente.
 
-13 - Instituições de crédito, sociedades financeiras, instituições de pagamento, instituições de moeda eletrónica, prestadores de serviços postais no que se refere à prestação de serviços de pagamento, intermediários de crédito, emitentes de criptofichas referenciadas a ativos e emitentes de criptofichas de moeda eletrónica.
+13 - Instituições de crédito, sociedades financeiras, instituições de pagamento, instituições de moeda eletrónica, prestadores de serviços postais no que se refere à prestação de serviços de pagamento, intermediários de crédito, gestores de créditos, emitentes de criptofichas referenciadas a ativos e emitentes de criptofichas de moeda eletrónica.
 
 14 - Estabelecimentos das empresas de seguros, bem como os estabelecimentos de mediadores de seguros e de sociedades gestoras de fundos de pensões.
 
@@ -145,6 +145,8 @@ c) Outros operadores sujeitos à atividade reguladora da Entidade Reguladora da 
 d) Unidades privadas de prestação de cuidados de saúde na área da toxicodependência.
 
 19 - Farmácias.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2026-1125313601), em vigor a partir de 2026-05-27.
 
 > Alterado pelo/a Artigo 28.º do/a [Lei n.º 69/2025 - Diário da República n.º 245/2025, Série I de 2025-12-22](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), em vigor a partir de 2025-12-27
 
