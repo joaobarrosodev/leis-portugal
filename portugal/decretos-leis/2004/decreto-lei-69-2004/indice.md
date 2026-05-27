@@ -32,13 +32,13 @@
 
 ## Título III — Ofertas e admissão
 
-[Artigo 12.º — Modalidades e aprovação de nota informativa](artigo-0012.md)
+[Artigo 12.º — Comunicação prévia de nota informativa e de publicidade](artigo-0012.md)
 
 [Artigo 13.º — Instrução do pedido](artigo-0013.md)
 
 [Artigo 14.º — Suspensão e retirada da oferta](artigo-0014.md)
 
-[Artigo 15.º — Assistência e colocação](artigo-0015.md)
+[Artigo 15.º — Patrocínio da emissão](artigo-0015.md)
 
 [Artigo 16.º — Admissão à negociação](artigo-0016.md)
 

@@ -14,18 +14,20 @@ e) Apresentar, com exceção das instituições de crédito, das sociedades fina
 
 f) Existir um patrocinador da emissão que detenha em carteira pelo menos 5% da emissão até à maturidade.
 
-2 - A exigência dos requisitos previstos no número anterior não se aplica à emissão de papel comercial:
+2 - A exigência dos requisitos previstos no número anterior não se aplica à emissão de papel comercial relativamente à qual se verifique uma das seguintes condições:
 
-a) Cujo valor nominal unitário seja igual ou superior a (euro) 50 000,00, ou o seu contravalor em euros, ou cuja subscrição seja efetuada exclusivamente em lotes mínimos de valor igual ou superior a (euro) 50 000,00, ou o seu contravalor em euros;
+a) Tenha um valor nominal unitário igual ou superior a 50 000,00 €, ou o seu contravalor em euros, ou cuja subscrição seja efetuada exclusivamente em lotes mínimos de valor igual ou superior a 50 000,00 €, ou o seu contravalor em euros;
 
-b) Que seja integralmente subscrita por investidores qualificados.
+b) Seja integralmente subscrita por investidores profissionais.
 
-3 - A garantia prevista na alínea c) do n.º 1 pode ser prestada:
+3 - A garantia prevista na alínea c) do n.º 1 pode ser prestada com recurso a sistemas, regimes ou linhas de garantia, apoios ou incentivos, públicos ou privados, incluindo regimes de garantia mútua, desde que esteja preenchida uma das seguintes condições:
 
-a) Por instituição de crédito para tal autorizada;
+a) A entidade garante ser instituição de crédito ou outra entidade legalmente habilitada à concessão de garantias;
 
-b) Por entidade cujos capitais próprios, em euros ou o seu contravalor em euros se expressos numa outra moeda, não sejam inferiores ao dobro do valor da emissão garantida;
+b) A entidade garante possuir capitais próprios, em euros ou o seu contravalor em euros se expressos numa outra moeda, não inferiores ao dobro do valor da emissão garantida, devendo tal garantia ter em consideração a totalidade do programa de emissão, caso tal seja aplicável;
 
-c) Com recurso a sistemas, regimes ou linhas de garantia, apoios ou incentivos, públicos ou privados, incluindo regimes de garantia mútua.
+c) [Revogada.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2026-1125313601), em vigor a partir de 2026-05-27.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2014 - Diário da República n.º 39/2014, Série I de 2014-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2014-572638), em vigor a partir de 2014-03-27

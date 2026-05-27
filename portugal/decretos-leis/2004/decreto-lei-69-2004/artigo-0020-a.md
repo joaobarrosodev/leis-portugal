@@ -8,8 +8,10 @@
 
 4 - Quando a emissão em causa não se destine a ser admitida à negociação em mercado, a informação a que se referem os números anteriores apenas tem que ser dada aos respetivos titulares.
 
-5 - As entidades emitentes de papel comercial admitido à negociação em mercado regulamentado não são consideradas, por efeito dessa admissão, entidades de interesse público nos termos e para os efeitos previstos no Decreto-Lei n.º 225/2008, de 20 de novembro, alterado pelo Decreto-Lei n.º 71/2010, de 18 de junho, e na Lei n.º 28/2009, de 19 de junho.
+5 - Os emitentes de papel comercial admitido à negociação em mercado regulamentado não são considerados, por efeito dessa admissão, entidades de interesse público nos termos e para os efeitos previstos na Lei n.º 148/2015, de 9 de setembro, na sua redação atual.
 
 6 - Salvo disposição legal em contrário, não são aplicáveis às entidades emitentes que tenham exclusivamente papel comercial admitido à negociação em mercado regulamentado quaisquer disposições sobre a estrutura e governo societário das sociedades com valores mobiliários admitidos à negociação em mercado regulamentado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2026-1125313601), em vigor a partir de 2026-05-27.
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 29/2014 - Diário da República n.º 39/2014, Série I de 2014-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2014-572638), em vigor a partir de 2014-03-27
