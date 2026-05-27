@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Valor da compensação](artigo-0004.md)
 
-[Artigo 5.º — Atribuição da compensação](artigo-0005.md)
+[Artigo 5 — Atribuição da compensação](artigo-0005.md)
 
 [Artigo 6.º — Encargos](artigo-0006.md)
 
