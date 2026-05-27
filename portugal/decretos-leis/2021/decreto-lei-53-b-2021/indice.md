@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
-[Artigo 3.º — Inscrição, alteração e reprogramação orçamental](artigo-0003.md)
+[Artigo 3 — Inscrição, alteração e reprogramação orçamental](artigo-0003.md)
 
 [Artigo 4.º — Fluxos financeiros e antecipação de fundos](artigo-0004.md)
 
