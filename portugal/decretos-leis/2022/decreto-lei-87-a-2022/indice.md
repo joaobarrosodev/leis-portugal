@@ -21,3 +21,5 @@
 [Artigo 9.º — Aplicação subsidiária](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor e produção de efeitos](artigo-0010.md)
+
+[Assinatura](assinatura.md)
