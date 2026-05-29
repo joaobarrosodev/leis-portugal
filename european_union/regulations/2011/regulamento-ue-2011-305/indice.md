@@ -66,6 +66,18 @@
 
 [Artigo 38.º — Outros procedimentos simplificados](artigo-0038.md)
 
+## CAPÍTULO VI-A
+
+### PROCEDIMENTOS DE EMERGÊNCIA
+
+[Artigo 38.º-A — Aplicação de procedimentos de emergência](artigo-0038-a.md)
+
+[Artigo 38.º-B — Prioridade da avaliação e verificação da regularidade do desempenho de produtos de construção designados como bens relevantes em situação de crise](artigo-0038-b.md)
+
+[Artigo 38.º-C — Avaliação e declaração de desempenho com base em normas e especificações comuns](artigo-0038-c.md)
+
+[Artigo 38.º-D — Prioridade das atividades de fiscalização do mercado e assistência mútua entre autoridades](artigo-0038-d.md)
+
 ## CAPÍTULO VII
 
 ### AUTORIDADES NOTIFICADORAS E ORGANISMOS NOTIFICADOS
@@ -144,4 +156,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e412ab05-2d78-11f1-906d-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 36.
+> ([^1^](http://publications.europa.eu/resource/cellar/879b753e-4321-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 36.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/879b753e-4321-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho, de 9 de outubro de 2024, que estabelece um regime relativo a emergências no mercado interno e à resiliência do mercado interno e que altera o Regulamento (CE) n.º 2679/98 do Conselho (Regulamento relativo a Emergências e à Resiliência do Mercado Interno) (JO L, 2024/2747, 8.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2747/oj).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/879b753e-4321-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) n.º 1025/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à normalização europeia, que altera as Diretivas 89/686/CEE e 93/15/CEE do Conselho e as Diretivas 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE do Parlamento Europeu e do Conselho e revoga a Decisão 87/95/CEE do Conselho e a Decisão n.º 1673/2006/CE do Parlamento Europeu e do Conselho (JO L 316 de 14.11.2012, p. 12).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/879b753e-4321-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) 2019/1020 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à fiscalização do mercado e à conformidade dos produtos e que altera a Diretiva 2004/42/CE e os Regulamentos (CE) n.º 765/2008 e (UE) n.º 305/2011 (JO L 169 de 25.6.2019, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/879b753e-4321-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

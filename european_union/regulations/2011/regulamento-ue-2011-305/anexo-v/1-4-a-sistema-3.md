@@ -6,7 +6,7 @@ i) a avaliação do desempenho do produto com base na recolha de dados de valore
 
 ii) o controlo da produção em fábrica;
 
-b) O organismo de validação da avaliação notificado decidirá da emissão, restrição, suspensão ou retirada do certificado de regularidade do desempenho do produto de construção, com base nos resultados das seguintes avaliações e verificações realizadas por esse organismo:
+b) [**►C2**](http://publications.europa.eu/resource/celex/32024R2769R%2801%29) O organismo de validação da avaliação notificado decidirá da emissão, restrição, suspensão ou retirada do relatório de validação da regularidade do desempenho do produto de construção, com base nos resultados das seguintes avaliações e verificações realizadas por esse organismo:**◄**
 
 i) validação dos valores introduzidos, pressupostos e conformidade com as regras genéricas ou específicas aplicáveis à categoria de produtos;
 
