@@ -2,13 +2,15 @@
 
 1. Os Estados-Membros não podem impedir, por razões de compatibilidade eletromagnética, a disponibilização no mercado e/ou a entrada em serviço, no seu território, de equipamento conforme com a presente diretiva.
 
-2. Os requisitos da presente diretiva não podem impedir a aplicação, por qualquer Estado-Membro, das seguintes medidas especiais referentes à entrada em serviço ou à utilização de equipamento:
+2.
+
+Os requisitos da presente diretiva não podem impedir a aplicação, por qualquer Estado-Membro, das seguintes medidas especiais referentes à entrada em serviço ou à utilização de equipamento:
 
 a) Medidas para superar um problema de compatibilidade eletromagnética existente ou previsto num local específico;
 
 b) Medidas tomadas por questões de segurança para proteger redes públicas de telecomunicações ou estações de receção ou transmissão quando utilizadas por razões de segurança em situações espetrais bem definidas.
 
-Sem prejuízo da Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas ([^3^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#E0003)), os Estados-Membros devem notificar a Comissão e os demais Estados-Membros dessas medidas especiais.
+Sem prejuízo da Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas ([^4^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0004)), os Estados-Membros devem notificar a Comissão e os demais Estados-Membros dessas medidas especiais.
 
 As medidas especiais que tenham sido aceites devem ser publicadas pela Comissão no *Jornal Oficial da União Europeia*.
 

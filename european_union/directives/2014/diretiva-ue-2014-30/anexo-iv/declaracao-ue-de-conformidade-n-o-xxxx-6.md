@@ -1,4 +1,4 @@
-### Declaração UE de conformidade (N.º XXXX) ([^4^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#E0004))
+### Declaração UE de conformidade (N.º XXXX) ([^6^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0006))
 
 1. Modelo do aparelho/produto (número do produto, do tipo, do lote ou de série):
 

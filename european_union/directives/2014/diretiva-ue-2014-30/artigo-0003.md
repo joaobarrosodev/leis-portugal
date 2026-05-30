@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Definições
 
-1. Para efeitos da presente diretiva, entende-se por:
+1.
+
+Para efeitos da presente diretiva, entende-se por:
 
 1) «Equipamento», um aparelho ou uma instalação fixa;
 
@@ -50,9 +52,15 @@
 
 24) «Legislação de harmonização da União», legislação da União destinada a harmonizar as condições de comercialização dos produtos;
 
-25) «Marcação CE», a marcação através da qual o fabricante indica que um aparelho cumpre os requisitos aplicáveis estabelecidos na legislação de harmonização da União que prevê a sua aposição.
+25) «Marcação CE», a marcação através da qual o fabricante indica que um aparelho cumpre os requisitos aplicáveis estabelecidos na legislação de harmonização da União que prevê a sua aposição;
 
-2. Para efeitos da presente diretiva, são considerados aparelhos:
+26) «Bens relevantes em situação de crise», bens relevantes em situação de crise na aceção do artigo 3.º, ponto 6, do Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0003));
+
+27) «Modo de emergência do mercado interno», modo de emergência do mercado interno na aceção do artigo 3.º, ponto 3, do Regulamento (UE) 2024/2747.
+
+2.
+
+Para efeitos da presente diretiva, são considerados aparelhos:
 
 1) Os «componentes» ou «subconjuntos» destinados a ser incorporados num aparelho pelo utilizador final, suscetíveis de gerar perturbações eletromagnéticas ou cujo desempenho pode ser afetado por tais perturbações;
 

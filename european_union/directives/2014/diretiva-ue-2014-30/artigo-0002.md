@@ -2,17 +2,19 @@
 
 1. A presente diretiva é aplicável ao equipamento definido no artigo 3.º
 
-2. A presente diretiva não se aplica a:
+2.
+
+A presente diretiva não se aplica a:
 
 a) Equipamentos abrangidos pela Diretiva 1999/5/CE;
 
-b) Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#E0001)) e se destine exclusivamente a uma utilização aeronáutica:
+b) Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0001)) e se destine exclusivamente a uma utilização aeronáutica:
 
 i) aeronaves que não sejam aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado;
 
 ii) aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado cujos projetos tenham sido certificados nos termos do artigo 56.º, n.º 1 do referido regulamento e se destinem a operar apenas em frequências atribuídas de acordo com o Regulamento das Radiocomunicações da União Internacional das Telecomunicações para uso aeronáutico protegido;
 
-c) Equipamentos de rádio utilizados por radioamadores, na aceção que lhe é dada pelos regulamentos de rádio adotados no âmbito da Constituição da União Internacional das Telecomunicações e da Convenção da União Internacional das Telecomunicações ([^2^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#E0002)), exceto se estiverem disponíveis no mercado;
+c) Equipamentos de rádio utilizados por radioamadores, na aceção que lhe é dada pelos regulamentos de rádio adotados no âmbito da Constituição da União Internacional das Telecomunicações e da Convenção da União Internacional das Telecomunicações ([^2^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0002)), exceto se estiverem disponíveis no mercado;
 
 d) Equipamentos cujas características físicas tenham uma natureza intrínseca tal que:
 

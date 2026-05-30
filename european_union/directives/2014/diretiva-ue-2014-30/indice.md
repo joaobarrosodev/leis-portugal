@@ -102,6 +102,16 @@
 
 [Artigo 40.º — Não conformidade formal](artigo-0040.md)
 
+## CAPÍTULO 5-A
+
+### PROCEDIMENTOS DE EMERGÊNCIA
+
+[Artigo 40.º-A](artigo-0040-a.md)
+
+[Artigo 40.º-B](artigo-0040-b.md)
+
+[Artigo 40.º-C](artigo-0040-c.md)
+
 ## CAPÍTULO 6
 
 ### COMITÉ, DISPOSIÇÕES TRANSITÓRIAS E FINAIS
@@ -144,7 +154,7 @@
 
 ## ANEXO IV
 
-[Declaração UE de conformidade (N.º XXXX) (^4^)](anexo-iv/declaracao-ue-de-conformidade-n-o-xxxx-4.md)
+[Declaração UE de conformidade (N.º XXXX) (^6^)](anexo-iv/declaracao-ue-de-conformidade-n-o-xxxx-6.md)
 
 [ANEXO V](anexo-v/anexo.md)
 
@@ -154,10 +164,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0001)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0002)) Constituição e Convenção da União Internacional das Telecomunicações, adotada pela Conferência Plenipotenciária Adicional (Genebra, 1992), com a redação que lhe foi dada pela Conferência Plenipotenciária (Quioto, 1994).
+> ([^2^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Constituição e Convenção da União Internacional das Telecomunicações, adotada pela Conferência Plenipotenciária Adicional (Genebra, 1992), com a redação que lhe foi dada pela Conferência Plenipotenciária (Quioto, 1994).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0003)) JO L 204 de 21.7.1998, p. 37.
+> ([^3^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho, de 9 de outubro de 2024, que estabelece um regime relativo a emergências no mercado interno e à resiliência do mercado interno e que altera o Regulamento (CE) n.º 2679/98 do Conselho (Regulamento relativo a Emergências e à Resiliência do Mercado Interno) (JO L, 2024/2747, 8.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2747/oj).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0004)) É facultativo para o fabricante atribuir um número à declaração de conformidade.
+> ([^4^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 204 de 21.7.1998, p. 37.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) 2019/1020 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à fiscalização do mercado e à conformidade dos produtos e que altera a Diretiva 2004/42/CE e os Regulamentos (CE) n.º 765/2008 e (UE) n.º 305/2011 (JO L 169 de 25.6.2019, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/671d8a5c-5389-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0006)) É facultativo para o fabricante atribuir um número à declaração de conformidade.
