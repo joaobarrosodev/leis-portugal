@@ -18,7 +18,9 @@ Nos termos da alínea e) do artigo 17.º do [Decreto-Lei n.º 197/99](https://di
 
 3 - Determinar que o procedimento de alienação do imóvel referido no n.º 1 é iniciado após a autorização prevista no artigo 33.º do [Decreto-Lei n.º 87-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2025-926483751), de 25 de julho.
 
-4 - Estabelecer que os encargos são suportados por verba inscrita no orçamento da SGMAI, integralmente no ano de 2025.
+4 - Estabelecer que os encargos são suportados por verba inscrita no orçamento da SGMAI, integralmente no ano de 2026.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 100/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/100-2026-1125716290), publicado em 2026-05-25.
 
 5 - Determinar que a SGMAI, em nome e por conta do Estado, celebre o contrato de aquisição do imóvel referido no n.º 1.
 
