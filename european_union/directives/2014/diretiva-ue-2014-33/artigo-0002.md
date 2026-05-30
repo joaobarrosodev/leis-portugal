@@ -10,7 +10,7 @@ Para os efeitos da presente diretiva, entende-se por:
 
 4) «Disponibilização no mercado», qualquer oferta de componentes de segurança para ascensores para distribuição ou utilização no mercado da União no âmbito de uma atividade comercial, a título oneroso ou gratuito;
 
-5) «Colocação no mercado», — a primeira disponibilização no mercado de um componente de segurança para ascensores, ou — a oferta de ascensores para utilização no mercado da União no âmbito de uma atividade comercial, a título oneroso ou gratuito;
+5) «Colocação no mercado»,
 
 — a primeira disponibilização no mercado de um componente de segurança para ascensores, ou
 
@@ -46,4 +46,8 @@ Para os efeitos da presente diretiva, entende-se por:
 
 20) «Legislação de harmonização da União», legislação da União destinada a harmonizar as condições de comercialização dos produtos;
 
-21) «Marcação CE», a marcação através da qual o instalador ou o fabricante evidencia que o ascensor ou o componente de segurança para ascensores cumpre todos os requisitos aplicáveis, previstos na legislação de harmonização da União que prevê a sua aposição.
+21) «Marcação CE», a marcação através da qual o instalador ou o fabricante evidencia que o ascensor ou o componente de segurança para ascensores cumpre todos os requisitos aplicáveis, previstos na legislação de harmonização da União que prevê a sua aposição;
+
+22) «Bens relevantes em situação de crise», bens relevantes em situação de crise na aceção do artigo 3.º, ponto 6, do Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/fba8c175-53db-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0001));
+
+23) «Modo de emergência do mercado interno», modo de emergência do mercado interno na aceção do artigo 3.º, ponto 3, do Regulamento (UE) 2024/2747.

@@ -104,6 +104,20 @@
 
 [Artigo 41.º — Não conformidade formal](artigo-0041.md)
 
+## CAPÍTULO V-A
+
+### PROCEDIMENTOS DE EMERGÊNCIA
+
+[Artigo 41.º-A](artigo-0041-a.md)
+
+[Artigo 41.º-B](artigo-0041-b.md)
+
+[Artigo 41.º-C](artigo-0041-c.md)
+
+[Artigo 41.º-D](artigo-0041-d.md)
+
+[Artigo 41.º-E](artigo-0041-e.md)
+
 ## CAPÍTULO VI
 
 ### PROCEDIMENTO DE COMITÉ, DISPOSIÇÕES TRANSITÓRIAS E FINAIS
@@ -124,24 +138,90 @@
 
 [Artigo 49.º — Destinatários](artigo-0049.md)
 
+## ANEXO I
+
+### REQUISITOS ESSENCIAIS DE SEGURANÇA E DE SAÚDE
+
+[OBSERVAÇÕES PRELIMINARES](anexo-i/observacoes-preliminares.md)
+
+## ANEXO II
+
+[A. CONTEÚDO DA DECLARAÇÃO UE DE CONFORMIDADE PARA OS COMPONENTES DE SEGURANÇA PARA ASCENSORES](anexo-ii/a-conteudo-da-declaracao-ue-de-conformidade-para-os-componen.md)
+
+[B. CONTEÚDO DA DECLARAÇÃO UE DE CONFORMIDADE PARA OS ASCENSORES](anexo-ii/b-conteudo-da-declaracao-ue-de-conformidade-para-os-ascensor.md)
+
+## ANEXO III
+
+[LISTA DOS COMPONENTES DE SEGURANÇA PARA ASCENSORES](anexo-iii/lista-dos-componentes-de-seguranca-para-ascensores.md)
+
+## ANEXO IV
+
+### EXAME UE DE TIPO DOS ASCENSORES E COMPONENTES DE SEGURANÇA PARA ASCENSORES
+
+### (Módulo B)
+
+[A. Exame ue de tipo dos componentes de segurança para ascensores](anexo-iv/a-exame-ue-de-tipo-dos-componentes-de-seguranca-para-ascenso.md)
+
+[B. Exame ue de tipo dos ascensores](anexo-iv/b-exame-ue-de-tipo-dos-ascensores.md)
+
+## ANEXO V
+
+[CONTROLO FINAL DOS ASCENSORES](anexo-v/controlo-final-dos-ascensores.md)
+
+## ANEXO VI
+
+### CONFORMIDADE COM O TIPO BASEADA NA GARANTIA DA QUALIDADE DO PRODUTO PARA COMPONENTES DE SEGURANÇA PARA ASCENSORES
+
+[(Módulo E)](anexo-vi/modulo-e.md)
+
+## ANEXO VII
+
+### CONFORMIDADE BASEADA NA GARANTIA DE QUALIDADE TOTAL PARA COMPONENTES DE SEGURANÇA PARA ASCENSORES
+
+[(Módulo H)](anexo-vii/modulo-h.md)
+
+## ANEXO VIII
+
+### CONFORMIDADE BASEADA NA VERIFICAÇÃO POR UNIDADE PARA ASCENSORES
+
+[(Módulo G)](anexo-viii/modulo-g.md)
+
+## ANEXO IX
+
+### CONFORMIDADE COM O TIPO COM CONTROLO POR AMOSTRAGEM CONTROLO FINAL DOS COMPONENTES DE SEGURANÇA PARA ASCENSORES
+
+[(Módulo C 2)](anexo-ix/modulo-c-2.md)
+
+## ANEXO X
+
+### CONFORMIDADE COM O TIPO BASEADA NA GARANTIA DA QUALIDADE DO PRODUTO PARA ASCENSORES
+
+[(Módulo E)](anexo-x/modulo-e.md)
+
+## ANEXO XI
+
+### CONFORMIDADE BASEADA NA GARANTIA DA QUALIDADE TOTAL E EXAME DO PROJETO PARA ASCENSORES
+
+[(Módulo H 1)](anexo-xi/modulo-h-1.md)
+
+## ANEXO XII
+
+### CONFORMIDADE COM O TIPO BASEADA NA GARANTIA DA QUALIDADE DA PRODUÇÃO PARA ASCENSORES
+
+[(Módulo D)](anexo-xii/modulo-d.md)
+
+## ANEXO XIII
+
+[PARTE A](anexo-xiii/parte-a.md)
+
+[PARTE B](anexo-xiii/parte-b.md)
+
+[ANEXO XIV](anexo-xiv/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2014096PT.01025101-E0001) [JO C 181 de 21.6.2012, p. 105](http://publications.europa.eu/resource/oj/JOC_2012_181_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/fba8c175-53db-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho, de 9 de outubro de 2024, que estabelece um regime relativo a emergências no mercado interno e à resiliência do mercado interno e que altera o Regulamento (CE) n.º 2679/98 do Conselho (Regulamento relativo a Emergências e à Resiliência do Mercado Interno) (JO L, 2024/2747, 8.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2747/oj).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2014096PT.01025101-E0002) Posição do Parlamento Europeu de 5 de fevereiro de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 20 de fevereiro de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/fba8c175-53db-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2019/1020 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à fiscalização do mercado e à conformidade dos produtos e que altera a Diretiva 2004/42/CE e os Regulamentos (CE) n.º 765/2008 e (UE) n.º 305/2011 (JO L 169 de 25.6.2019, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2014096PT.01025101-E0003) [JO L 213 de 7.9.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_213_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2014096PT.01025101-E0004) Ver Anexo XIII, parte A.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2014096PT.01025101-E0005) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2014096PT.01025101-E0006) [JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2014096PT.01025101-E0007) [JO L 134 de 20.6.1995, p. 37](http://publications.europa.eu/resource/oj/JOL_1995_134_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2014096PT.01025101-E0008) [JO L 316 de 14.11.2012, p. 12](http://publications.europa.eu/resource/oj/JOL_2012_316_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2014096PT.01025101-E0009) Aprovada pela Decisão 2010/48/CE do Conselho, de 26 de novembro de 2009, relativa à celebração, pela Comunidade Europeia, da Convenção das Nações Unidas sobre os Direitos das Pessoas com Deficiência ([JO L 23 de 27.1.2010, p. 35](http://publications.europa.eu/resource/oj/JOL_2010_023_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/d50803ea-b722-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc10-L_2014096PT.01025101-E0010) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/fba8c175-53db-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.

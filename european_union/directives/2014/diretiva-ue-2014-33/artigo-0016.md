@@ -1,8 +1,10 @@
 ###### Artigo 16.º — Procedimento de avaliação da conformidade de ascensores
 
-1. Os ascensores devem ser submetidos a um dos seguintes procedimentos de avaliação da conformidade:
+1.
 
-a) Se os ascensores tiverem sido concebidos e fabricados em conformidade com um ascensor-modelo submetido ao exame UE de tipo, previsto no anexo IV, parte B: i) controlo final dos ascensores, previsto no anexo V, ii) conformidade com o tipo baseada na garantia da qualidade do produto para ascensores, prevista no anexo X, iii) conformidade com o tipo baseada na garantia da qualidade da produção para ascensores, prevista no anexo XII;
+Os ascensores devem ser submetidos a um dos seguintes procedimentos de avaliação da conformidade:
+
+a) Se os ascensores tiverem sido concebidos e fabricados em conformidade com um ascensor-modelo submetido ao exame UE de tipo, previsto no anexo IV, parte B:
 
 i) controlo final dos ascensores, previsto no anexo V,
 
@@ -10,7 +12,7 @@ ii) conformidade com o tipo baseada na garantia da qualidade do produto para asc
 
 iii) conformidade com o tipo baseada na garantia da qualidade da produção para ascensores, prevista no anexo XII;
 
-b) Se os ascensores tiverem sido concebidos e fabricados ao abrigo de um sistema de qualidade aprovado nos termos do anexo XI: i) controlo final dos ascensores, previsto no anexo V, ii) conformidade com o tipo baseada na garantia da qualidade do produto para ascensores, prevista no anexo X, iii) conformidade com o tipo baseada na garantia da qualidade da produção para ascensores, prevista no anexo XII;
+b) Se os ascensores tiverem sido concebidos e fabricados ao abrigo de um sistema de qualidade aprovado nos termos do anexo XI:
 
 i) controlo final dos ascensores, previsto no anexo V,
 
