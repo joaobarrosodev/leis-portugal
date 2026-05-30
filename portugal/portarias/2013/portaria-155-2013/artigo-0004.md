@@ -1,14 +1,16 @@
 ###### Artigo 4.º — Apresentação de candidatura
 
-1 - A candidatura ao IDA é apresentada junto dos serviços desconcentrados do IPDJ, I. P., em requerimento constante do anexo I à presente portaria, que dela faz parte integrante.
+1 - A candidatura ao IDA é apresentada junto dos serviços do IPDJ, I. P., por requerimento submetido exclusivamente por via eletrónica, através da plataforma online disponibilizada para o efeito.
 
-2 - O requerimento deve ser remetido, num prazo máximo de cinco dias úteis após apresentação da candidatura à medida Estágios Profissionais e ou medida Emprego Jovem Ativo, junto dos serviços do IEFP, I. P.
+2 - O requerimento deve ser submetido, sob pena de indeferimento da candidatura, num prazo máximo de cinco dias úteis após submissão de candidatura à medida Estágios Profissionais junto dos serviços do IEFP, I. P.
 
-3 - O incumprimento do disposto no número anterior implica o indeferimento da candidatura ao IDA.
+3 - [Revogado.]
 
-4 - O requerimento referido no n.º 1 deve ser acompanhado de comprovativo(s) de candidatura à medida Estágios Profissionais e ou medida Emprego Ativo junto do IEFP, I. P.
+4 - O requerimento referido no n.º 1 deve ser acompanhado do comprovativo de candidatura à medida Estágios Profissionais junto do IEFP, I. P., sob pena de indeferimento da candidatura ao IDA.
 
-5 - A falta de entrega do(s) documento(s) mencionado(s) no número anterior determina o indeferimento da candidatura ao IDA.
+5 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 242/2026/1 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/242-2026-1128002429), em vigor a partir de 2026-05-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 160/2019 - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/160-2019-122393534), em vigor a partir de 2019-05-27
 
