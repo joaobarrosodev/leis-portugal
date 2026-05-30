@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-06-30 | Directiva 2010/35/UE do Parlamento Europeu e do Conselho, de 16 de Junho de 2010 |
+| 2026-05-30 | DIRETIVA (UE) 2024/2749 |

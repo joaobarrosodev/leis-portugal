@@ -88,6 +88,18 @@
 
 [Artigo 33.º — Não conformidade formal](artigo-0033.md)
 
+## CAPÍTULO 5-A
+
+### PROCEDIMENTOS DE EMERGÊNCIA
+
+[Artigo 33.º-A — Aplicação de procedimentos de emergência](artigo-0033-a.md)
+
+[Artigo 33.º-B — Prioridade da avaliação da conformidade de equipamentos sob pressão transportáveis designados como bens relevantes em situação de crise](artigo-0033-b.md)
+
+[Artigo 33.º-C — Derrogação dos procedimentos de avaliação da conformidade que exigem o envolvimento obrigatório de um organismo notificado](artigo-0033-c.md)
+
+[Artigo 33.º-D — Prioridade das atividades de fiscalização do mercado e assistência mútua entre autoridades](artigo-0033-d.md)
+
 ## CAPÍTULO 6
 
 ### DISPOSIÇÕES FINAIS
@@ -102,6 +114,8 @@
 
 [Artigo 38.º — Objecções aos actos delegados](artigo-0038.md)
 
+[Artigo 38.º-A — Procedimento de comité](artigo-0038-a.md)
+
 [Artigo 39.º — Revogação](artigo-0039.md)
 
 [Artigo 40.º — Reconhecimento de equivalências](artigo-0040.md)
@@ -114,30 +128,28 @@
 
 [Artigo 44.º — Destinatários](artigo-0044.md)
 
+## ANEXO I
+
+[Lista de mercadorias perigosas não incluídas na classe 2](anexo-i/lista-de-mercadorias-perigosas-nao-incluidas-na-classe-2.md)
+
+## ANEXO II
+
+[DISPOSIÇÕES TRANSITÓRIAS](anexo-ii/disposicoes-transitorias.md)
+
+## ANEXO III
+
+[PROCEDIMENTO DE REAVALIAÇÃO DA CONFORMIDADE](anexo-iii/procedimento-de-reavaliacao-da-conformidade.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc1-L_2010165PT.01000101-E0001) Parecer de 17 de Fevereiro de 2010 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/176145a1-2d6a-11f1-906d-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho, de 9 de outubro de 2024, que estabelece um regime relativo a emergências no mercado interno e à resiliência do mercado interno e que altera o Regulamento (CE) n.º 2679/98 do Conselho (Regulamento relativo a Emergências e à Resiliência do Mercado Interno) (JO L, 2024/2747, 8.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2747/oj).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc2-L_2010165PT.01000101-E0002) Posição do Parlamento Europeu de 5 de Maio de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 31 de Maio de 2010.
+> ([^2^](http://publications.europa.eu/resource/cellar/176145a1-2d6a-11f1-906d-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos (JO L 218 de 13.8.2008, p. 30).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc3-L_2010165PT.01000101-E0003) [JO L 138 de 1.6.1999, p. 20](http://publications.europa.eu/resource/oj/JOL_1999_138_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/176145a1-2d6a-11f1-906d-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas edas regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc4-L_2010165PT.01000101-E0004) [JO L 260 de 30.9.2008, p. 13](http://publications.europa.eu/resource/oj/JOL_2008_260_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/176145a1-2d6a-11f1-906d-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2019/1020 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à fiscalização do mercado e à conformidade dos produtos e que altera a Diretiva 2004/42/CE e os Regulamentos (CE) n.º 765/2008 e (UE) n.º 305/2011 (JO L 169 de 25.6.2019, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc5-L_2010165PT.01000101-E0005) [JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/176145a1-2d6a-11f1-906d-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc6-L_2010165PT.01000101-E0006) [JO L 262 de 27.9.1976, p. 153](http://publications.europa.eu/resource/oj/JOL_1976_262_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc7-L_2010165PT.01000101-E0007) [JO L 300 de 19.11.1984, p. 1](http://publications.europa.eu/resource/oj/JOL_1984_300_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc8-L_2010165PT.01000101-E0008) [JO L 300 de 19.11.1984, p. 20](http://publications.europa.eu/resource/oj/JOL_1984_300_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc9-L_2010165PT.01000101-E0009) [JO L 300 de 19.11.1984, p. 48](http://publications.europa.eu/resource/oj/JOL_1984_300_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc10-L_2010165PT.01000101-E0010) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc11-L_2010165PT.01000101-E0011) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc12-L_2010165PT.01000101-E0012) Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas edas regras relativas aos serviços da sociedade da informação ([JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/e2a940ba-4b38-4e50-8ea5-526166f61b9a.0018.03/DOC_1#ntc13-L_2010165PT.01000101-E0013) Directiva 97/23/CE do Parlamento Europeu e do Conselho, de 29 de Maio de 1997, relativa à aproximação das legislações dos Estados-Membros sobre equipamentos sob pressão ([JO L 181 de 9.7.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_181_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/176145a1-2d6a-11f1-906d-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Directiva 97/23/CE do Parlamento Europeu e do Conselho, de 29 de Maio de 1997, relativa à aproximação das legislações dos Estados-Membros sobre equipamentos sob pressão (JO L 181 de 9.7.1997, p. 1).

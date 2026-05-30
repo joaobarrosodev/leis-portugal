@@ -1,0 +1,5 @@
+### DISPOSIÇÕES TRANSITÓRIAS
+
+1. Os Estados-Membros podem manter em vigor as disposições nacionais respeitantes aos dispositivos de ligação a outros equipamentos e aos códigos de cor dos equipamentos sob pressão transportáveis até serem incorporadas nos anexos da Directiva 2008/68/CE as correspondentes normas de utilização.
+
+2. Os Estados-Membros em que a temperatura ambiente é frequentemente inferior a 20 °C podem impor normas mais estritas no que diz respeito à temperatura de serviço que devem suportar os materiais destinados a equipamentos sob pressão transportáveis utilizados no transporte de mercadorias perigosas no seu território até serem incorporadas nos anexos da Directiva 2008/68/CE disposições relativas às temperaturas de referência para zonas climáticas específicas. Nesse caso, na marcação «pi» dos equipamentos sob pressão transportáveis, incluindo as peças desmontáveis com funções directas de segurança, o número de identificação do organismo notificado deve ser seguido da menção « 40 °C» ou de outra marcação apropriada aprovada pela autoridade competente.

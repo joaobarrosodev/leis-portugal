@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-1. «Equipamentos sob pressão transportáveis»: a) Os recipientes sob pressão, incluindo, se for o caso, as válvulas e outros acessórios, constantes do capítulo 6.2 dos anexos da Directiva 2008/68/CE; b) As cisternas, veículos-bateria, vagões-bateria e contentores de gás de elementos múltiplos (CGEM), incluindo, se for o caso, as válvulas e outros acessórios, constantes do capítulo 6.8 dos anexos da Directiva 2008/68/CE, caso os equipamentos referidos na alínea a) ou na alínea b) sejam utilizados nos termos dos referidos anexos para o transporte de gases da classe 2, excluindo gases e objectos em cujo código de classificação figure o número 6 ou 7, e para o transporte de matérias perigosas de outras classes especificadas no anexo I da presente directiva. A definição de equipamentos sob pressão transportáveis inclui os cartuchos de gás (n.º ONU 2037) e exclui os aerossóis (n.º ONU 1950), os recipientes criogénicos abertos, as garrafas de gás para aparelhos respiratórios, os extintores de incêndio (n.º ONU 1044) e os equipamentos sob pressão transportáveis isentos nos termos do ponto 1.1.3.2 dos anexos da Directiva 2008/68/CE ou isentos das prescrições de construção e ensaio das embalagens de acordo com as disposições especiais do capítulo 3.3 dos anexos da Directiva 2008/68/CE;
+1. «Equipamentos sob pressão transportáveis»:
 
 a) Os recipientes sob pressão, incluindo, se for o caso, as válvulas e outros acessórios, constantes do capítulo 6.2 dos anexos da Directiva 2008/68/CE;
 
@@ -56,4 +56,8 @@ b) As cisternas, veículos-bateria, vagões-bateria e contentores de gás de ele
 
 25. «Notificação», o processo de atribuição do estatuto de organismo notificado a um organismo de inspecção e de comunicação dessa informação à Comissão e aos Estados-Membros;
 
-26. «Fiscalização do mercado», as actividades executadas e as medidas tomadas pelas autoridades públicas para assegurar que os equipamentos sob pressão transportáveis satisfazem o disposto na Directiva 2008/68/CE e na presente directiva e não representam perigo para a saúde, a segurança ou outros aspectos da protecção do interesse público durante todo o seu ciclo de vida.
+26. «Fiscalização do mercado», as actividades executadas e as medidas tomadas pelas autoridades públicas para assegurar que os equipamentos sob pressão transportáveis satisfazem o disposto na Directiva 2008/68/CE e na presente directiva e não representam perigo para a saúde, a segurança ou outros aspectos da protecção do interesse público durante todo o seu ciclo de vida;
+
+27. «Bens relevantes em situação de crise», os bens relevantes em situação de crise na aceção do artigo 3.º, ponto 6, do Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/176145a1-2d6a-11f1-906d-01aa75ed71a1.0019.02/DOC_1#E0001));
+
+28. «Modo de emergência do mercado interno», o modo de emergência do mercado interno na aceção do artigo 3.º, ponto 3, do Regulamento (UE) 2024/2747.
