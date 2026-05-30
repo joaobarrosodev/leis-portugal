@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-07-25 | leis-portugal (ato por identificar) |
+| 2026-05-30 | Portaria n.º 241/2026/1 |
