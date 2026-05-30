@@ -1,1 +1,7 @@
 ###### Artigo 3.º — Disponibilização no mercado e colocação em serviço
+
+1. Os Estados-Membros adotam todas as disposições necessárias para que os equipamentos sob pressão e os conjuntos só possam ser disponibilizados no mercado e colocados em serviço se satisfizerem os requisitos da presente diretiva, quando devidamente instalados, objeto de uma manutenção conveniente e utilizados em conformidade com o fim a que se destinam.
+
+2. A presente diretiva não prejudica a faculdade de os Estados-Membros determinarem os requisitos que considerem necessários para garantir a proteção das pessoas e, em especial, dos trabalhadores, quando da utilização dos equipamentos sob pressão ou dos conjuntos em questão, desde que tal não implique modificações desses equipamentos ou conjuntos em relação à presente diretiva.
+
+3. Em feiras, exposições e outros eventos semelhantes, os Estados-Membros não levantarão obstáculos à apresentação de equipamentos sob pressão ou de conjuntos que não obedeçam aos requisitos da presente diretiva, desde que um aviso visível indique claramente que esses equipamentos sob pressão ou conjuntos não podem ser disponibilizados no mercado e/ou colocados em serviço enquanto não estiverem conformes. Por ocasião dessas demonstrações, são tomadas medidas de segurança adequadas, segundo quaisquer requisitos estabelecidos pelas autoridades competentes do Estado-Membro em questão, a fim de garantir a segurança das pessoas.
