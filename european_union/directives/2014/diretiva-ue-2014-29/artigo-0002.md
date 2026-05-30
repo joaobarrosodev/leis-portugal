@@ -34,4 +34,8 @@ Para os efeitos da presente diretiva, entende-se por:
 
 16) «Legislação de harmonização da União», legislação da União destinada a harmonizar as condições de comercialização dos produtos;
 
-17) «Marcação CE», a marcação através da qual o fabricante indica que um recipiente cumpre os requisitos aplicáveis estabelecidos na legislação de harmonização da União que prevê a sua aposição.
+17) «Marcação CE», a marcação através da qual o fabricante indica que um recipiente cumpre os requisitos aplicáveis estabelecidos na legislação de harmonização da União que prevê a sua aposição;
+
+18) «Bens relevantes em situação de crise», os bens relevantes em situação de crise na aceção do artigo 3.º, ponto 6, do Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ab6beef3-2396-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#E0001));
+
+19) «Modo de emergência do mercado interno», o modo de emergência do mercado interno na aceção do artigo 3.º, ponto 3, do Regulamento (UE) 2024/2747.

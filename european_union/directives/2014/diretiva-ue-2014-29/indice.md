@@ -98,6 +98,20 @@
 
 [Artigo 38.º — Não conformidade formal](artigo-0038.md)
 
+## CAPÍTULO 5-A
+
+### PROCEDIMENTOS DE EMERGÊNCIA
+
+[Artigo 38.º-A — Aplicação de procedimentos de emergência](artigo-0038-a.md)
+
+[Artigo 38.º-B — Prioridade da avaliação da conformidade de recipientes designados como bens relevantes em situação de crise](artigo-0038-b.md)
+
+[Artigo 38.º-C — Derrogação dos procedimentos de avaliação da conformidade que exigem o envolvimento obrigatório de um organismo notificado](artigo-0038-c.md)
+
+[Artigo 38.º-D — Presunção de conformidade baseada em normas e especificações comuns](artigo-0038-d.md)
+
+[Artigo 38.º-E — Prioridade das atividades de fiscalização do mercado e assistência mútua entre autoridades](artigo-0038-e.md)
+
 ## CAPÍTULO 6
 
 ### COMITÉ, DISPOSIÇÕES TRANSITÓRIAS E FINAIS
@@ -116,20 +130,58 @@
 
 [Artigo 45.º — Destinatários](artigo-0045.md)
 
+## ANEXO I
+
+### REQUISITOS ESSENCIAIS DE SEGURANÇA
+
+[1. Materiais](anexo-i/1-materiais.md)
+
+[2. Conceção dos recipientes](anexo-i/2-concecao-dos-recipientes.md)
+
+[3. Processos de fabrico](anexo-i/3-processos-de-fabrico.md)
+
+[4. Colocação dos recipientes em serviço](anexo-i/4-colocacao-dos-recipientes-em-servico.md)
+
+## ANEXO II
+
+### PROCEDIMENTOS DE AVALIAÇÃO DA CONFORMIDADE
+
+[1. Exame ue de tipo (Módulo B)](anexo-ii/1-exame-ue-de-tipo-modulo-b.md)
+
+[2. Conformidade com o tipo baseada no controlo interno da produção e ensaio supervisionado do recipiente (Módulo C1)](anexo-ii/2-conformidade-com-o-tipo-baseada-no-controlo-interno-da-pro.md)
+
+[3. Conformidade com o tipo baseada no controlo interno da produção e controlos supervisionados do recipiente a intervalos aleatórios (Módulo C2)](anexo-ii/3-conformidade-com-o-tipo-baseada-no-controlo-interno-da-pro.md)
+
+[4. Conformidade com o tipo baseada no controlo interno da produção (Módulo C)](anexo-ii/4-conformidade-com-o-tipo-baseada-no-controlo-interno-da-pro.md)
+
+## ANEXO III
+
+### INSCRIÇÕES, INSTRUÇÕES, DEFINIÇÕES E SÍMBOLOS
+
+[1. Marcação CE e inscrições](anexo-iii/1-marcacao-ce-e-inscricoes.md)
+
+[2. Instruções e informações de segurança](anexo-iii/2-instrucoes-e-informacoes-de-seguranca.md)
+
+[3. Definições e símbolos](anexo-iii/3-definicoes-e-simbolos.md)
+
+## ANEXO IV
+
+[DECLARAÇÃO UE DE CONFORMIDADE (N.º XXXX) (^3^)](anexo-iv/declaracao-ue-de-conformidade-n-o-xxxx-3.md)
+
+## ANEXO V
+
+[PARTE A](anexo-v/parte-a.md)
+
+[PARTE B](anexo-v/parte-b.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
+[DECLARAÇÃO DO PARLAMENTO EUROPEU](anexo-vi/declaracao-do-parlamento-europeu.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2014096PT.01004501-E0001) [JO C 27 de 3.2.2009, p. 41](http://publications.europa.eu/resource/oj/JOC_2009_027_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/ab6beef3-2396-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho, de 9 de outubro de 2024, que estabelece um regime relativo a emergências no mercado interno e à resiliência do mercado interno e que altera o Regulamento (CE) n.º 2679/98 do Conselho (Regulamento relativo a Emergências e à Resiliência do Mercado Interno) (JO L, 2024/2747, 8.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2747/oj).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2014096PT.01004501-E0002) Posição do Parlamento Europeu de 5 de fevereiro de 2014 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 20 de fevereiro de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/ab6beef3-2396-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2019/1020 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à fiscalização do mercado e à conformidade dos produtos e que altera a Diretiva 2004/42/CE e os Regulamentos (CE) n.º 765/2008 e (UE) n.º 305/2011 (JO L 169 de 25.6.2019, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2014096PT.01004501-E0003) [JO L 264 de 8.10.2009, p. 12](http://publications.europa.eu/resource/oj/JOL_2009_264_R_TOC). A Diretiva 2009/105/CE é a codificação da Diretiva 87/404/CEE do Conselho, de 25 de junho de 1987, relativa à aproximação das legislações dos Estados-Membros respeitantes aos recipientes sob pressão simples ([OJ L 220 de 8.8.1987, p. 48](http://publications.europa.eu/resource/oj/JOL_1987_220_R_TOC)).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2014096PT.01004501-E0004) Ver anexo V, parte A.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2014096PT.01004501-E0005) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2014096PT.01004501-E0006) [JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2014096PT.01004501-E0007) [JO L 316 de 14.11.2012, p. 12](http://publications.europa.eu/resource/oj/JOL_2012_316_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/9da840f8-b721-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2014096PT.01004501-E0008) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/ab6beef3-2396-11f1-8c3a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) É facultativo para o fabricante atribuir um número à declaração de conformidade.
