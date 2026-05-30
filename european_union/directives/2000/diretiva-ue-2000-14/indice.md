@@ -34,7 +34,15 @@
 
 [Artigo 17.º — Regulamentação da utilização](artigo-0017.md)
 
-[Artigo 18.º — Comité](artigo-0018.md)
+[Artigo 17.º-A](artigo-0017-a.md)
+
+[Artigo 17.º-B](artigo-0017-b.md)
+
+[Artigo 17.º-C](artigo-0017-c.md)
+
+[Artigo 17.º-D](artigo-0017-d.md)
+
+[Artigo 18.º](artigo-0018.md)
 
 [Artigo 18.º-A — Alteração do anexo III](artigo-0018-a.md)
 
@@ -340,10 +348,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 207 de 23.7.1998, p. 1. Directiva alterada pela Directiva 98/79/CE (JO L 331 de 7.12.1998, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/93c860da-538e-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 207 de 23.7.1998, p. 1. Directiva alterada pela Directiva 98/79/CE (JO L 331 de 7.12.1998, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 123 de 12.5.2016, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/93c860da-538e-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho, de 9 de outubro de 2024, que estabelece um regime relativo a emergências no mercado interno e à resiliência do mercado interno e que altera o Regulamento (CE) n.º 2679/98 do Conselho (Regulamento relativo a Emergências e à Resiliência do Mercado Interno) (JO L, 2024/2747, 8.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2747/oj).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Um motor a trabalhar em vazio pode correr à velocidade mais baixa do motor (sem pressionar o acelerador) ou à velocidade mais baixa do motor necessária para desempenhar as funções básicas, incluindo dar a pressão hidráulica suficiente para mover a máquina ou qualquer das suas ferramentas, conforme aplicável à categoria de equipamento específica.
+> ([^3^](http://publications.europa.eu/resource/cellar/93c860da-538e-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) 2019/1020 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à fiscalização do mercado e à conformidade dos produtos e que altera a Diretiva 2004/42/CE e os Regulamentos (CE) n.º 765/2008 e (UE) n.º 305/2011 (JO L 169 de 25.6.2019, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7ccd8dd8-c4a1-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Potência líquida ou potência efetiva é a potência do motor em kW obtida no banco de ensaios na extremidade da cambota ou seu equivalente, medida de acordo com o método de medição da potência dos motores de combustão interna especificado no Regulamento n.º 120, revisão 2, da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de motores de combustão interna a instalar em tratores agrícolas e florestais e em máquinas móveis não rodoviárias no que diz respeito à medição da potência útil, do binário útil e do consumo específico de combustível (JO L 166 de 30.6.2015, p. 170).
+> ([^4^](http://publications.europa.eu/resource/cellar/93c860da-538e-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/93c860da-538e-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 123 de 12.5.2016, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/93c860da-538e-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Um motor a trabalhar em vazio pode correr à velocidade mais baixa do motor (sem pressionar o acelerador) ou à velocidade mais baixa do motor necessária para desempenhar as funções básicas, incluindo dar a pressão hidráulica suficiente para mover a máquina ou qualquer das suas ferramentas, conforme aplicável à categoria de equipamento específica.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/93c860da-538e-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Potência líquida ou potência efetiva é a potência do motor em kW obtida no banco de ensaios na extremidade da cambota ou seu equivalente, medida de acordo com o método de medição da potência dos motores de combustão interna especificado no Regulamento n.º 120, revisão 2, da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de motores de combustão interna a instalar em tratores agrícolas e florestais e em máquinas móveis não rodoviárias no que diz respeito à medição da potência útil, do binário útil e do consumo específico de combustível (JO L 166 de 30.6.2015, p. 170).
