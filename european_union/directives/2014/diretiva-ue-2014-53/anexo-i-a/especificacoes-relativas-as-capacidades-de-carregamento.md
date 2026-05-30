@@ -24,7 +24,9 @@
 
 1.11. sistemas de navegação portáteis,
 
-1.12. auriculares.
+1.12. auriculares,
+
+1.13. computadores portáteis.
 
 2. No caso de poderem ser recarregadas por cabo, as categorias ou classes de equipamentos de rádio referidas no ponto 1 da presente parte devem:
 

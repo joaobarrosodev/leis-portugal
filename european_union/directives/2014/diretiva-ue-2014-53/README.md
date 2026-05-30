@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-12-27 | DIRETIVA (UE) 2022/2380 |
 | 2023-10-01 | REGULAMENTO DELEGADO (UE) 2023/1717 |
 | 2024-12-28 | DIRETIVA (UE) 2024/2839 |
+| 2026-05-30 | DIRETIVA (UE) 2024/2749 |

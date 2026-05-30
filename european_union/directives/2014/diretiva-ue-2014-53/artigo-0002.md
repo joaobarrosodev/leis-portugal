@@ -16,7 +16,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 6) «Classe de equipamento de rádio», uma classe que identifica categorias especiais de equipamentos de rádio consideradas equivalentes ao abrigo da presente diretiva e as interfaces de rádio para as quais o equipamento de rádio foi concebido;
 
-7) «Interferência prejudicial», uma interferência prejudicial na aceção artigo 2.º, alínea r), da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9c5f4d65-c223-11ef-91ed-01aa75ed71a1.0020.02/DOC_2#E0001));
+7) «Interferência prejudicial», uma interferência prejudicial na aceção artigo 2.º, alínea r), da Diretiva 2002/21/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cec7c085-48af-11f1-8095-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 8) «Interferências eletromagnéticas», interferências eletromagnéticas na aceção do artigo 3.º, n.º 1, ponto 5), da Diretiva 2014/30/UE;
 
@@ -54,6 +54,10 @@ Para efeitos da presente diretiva, entende-se por:
 
 25) «Legislação de harmonização da União», legislação da União destinada a harmonizar as condições de comercialização dos produtos;
 
-26) «Marcação CE», a marcação através da qual o fabricante indica que um equipamento de rádio cumpre todos os requisitos aplicáveis estabelecidos na legislação de harmonização da União que prevê a sua aposição.
+26) «Marcação CE», a marcação através da qual o fabricante indica que um equipamento de rádio cumpre todos os requisitos aplicáveis estabelecidos na legislação de harmonização da União que prevê a sua aposição;
+
+27) «Bens relevantes em situação de crise», bens relevantes em situação de crise na aceção do artigo 3.º, ponto 6, do Regulamento (UE) 2024/2747 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/cec7c085-48af-11f1-8095-01aa75ed71a1.0020.02/DOC_1#E0002));
+
+28) «Modo de emergência do mercado interno», o modo de emergência do mercado interno na aceção do artigo 3.º, ponto 3, do Regulamento (UE) 2024/2747.
 
 2. A Comissão pode adotar atos de execução para determinar se certas categorias de produtos elétricos ou eletrónicos correspondem à definição constante do n.º 1, ponto 1, do presente artigo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 45.º, n.º 3.
