@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-06-09 | Directiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006 |
+| 2026-05-30 | REGULAMENTO (CE) N. o 596/2009 e mais 5 atos |

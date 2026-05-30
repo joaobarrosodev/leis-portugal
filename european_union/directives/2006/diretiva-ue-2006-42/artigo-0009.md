@@ -6,6 +6,6 @@ Sempre que, nos termos do artigo 11.º, a Comissão considere justificada uma me
 
 2. Qualquer Estado-Membro pode requerer à Comissão que analise a necessidade de adopção das medidas referidas no n.º 1.
 
-3. Nos casos referidos no n.º 1, a Comissão consulta os Estados-Membros e outras partes interessadas, indicando as medidas que tenciona tomar a fim de assegurar, a nível comunitário, um elevado nível de protecção da saúde e da segurança das pessoas.
+Nos casos referidos no n.º 1, a Comissão consulta os Estados-Membros e outros interessados, indicando as medidas que tenciona tomar a fim de assegurar, a nível comunitário, um elevado nível de protecção da saúde e da segurança das pessoas e se for o caso, dos animais domésticos e dos bens e, caso seja relevante, do ambiente.
 
-Tendo em devida conta os resultados desta consulta, a Comissão adopta as medidas necessárias, nos termos do n.º 3 do artigo 22.º
+Tendo em devida em conta os resultados da consulta, a Comissão adota as medidas necessárias por meio de atos de execução. Os referidos atos de execução são adotados pelo procedimento a que se refere o artigo 22.º, n.º 3.

@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Vigilância do mercado
 
-1. Os Estados-Membros tomam todas as medidas adequadas para que as máquinas só possam ser colocadas no mercado e/ou entrar em serviço se cumprirem as disposições pertinentes da presente directiva e não comprometerem a saúde e a segurança das pessoas e, se for o caso, dos animais domésticos ou dos bens, quando convenientemente instaladas e mantidas, e utilizadas de acordo com o fim a que se destinam ou em condições razoavelmente previsíveis.
+1. Os Estados-Membros tomam todas as medidas adequadas para que as máquinas só possam ser colocadas no mercado e/ou entrar em serviço se cumprirem as disposições aplicáveis da presente directiva e não comprometerem a saúde e a segurança das pessoas e, se for o caso, dos animais domésticos e dos bens e, caso seja relevante, do ambiente, quando convenientemente instaladas e mantidas, e utilizadas de acordo com o fim a que se destinam ou em condições razoavelmente previsíveis.
 
 2. Os Estados-Membros tomam todas as medidas adequadas para que as quase-máquinas só possam ser colocadas no mercado se estiverem conformes com as disposições pertinentes da presente directiva.
 

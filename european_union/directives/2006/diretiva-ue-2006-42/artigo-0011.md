@@ -1,8 +1,10 @@
 ###### Artigo 11.º — Cláusula de salvaguarda
 
-1. Sempre que um Estado-Membro verifique que uma máquina abrangida pela presente directiva, que ostenta a marcação «CE», acompanhada da declaração CE de conformidade e utilizada de acordo com o fim a que se destina ou em condições razoavelmente previsíveis, pode comprometer a saúde e a segurança das pessoas e eventualmente dos animais domésticos ou dos bens, toma todas as medidas adequadas para retirar essa máquina do mercado, proibir a sua colocação no mercado e/ou a sua entrada em serviço ou restringir a sua livre circulação.
+1. Sempre que um Estado-Membro verifique que uma máquina abrangida pela presente directiva, que ostenta a marcação «CE», acompanhada da declaração CE de conformidade e utilizada de acordo com o fim a que se destina ou em condições razoavelmente previsíveis, pode pôr em perigo a saúde ou a segurança das pessoas ou, se for o caso, dos animais domésticos ou dos bens ou, caso seja relevante, do ambiente, toma todas as medidas adequadas para retirar essa máquina do mercado, proibir a sua colocação no mercado e/ou a sua entrada em serviço ou restringir a sua livre circulação.
 
-2. O Estado-Membro informa imediatamente a Comissão e os restantes Estados-Membros de tais medidas, indicando os fundamentos da sua decisão, em especial se a não conformidade resultar de:
+2.
+
+O Estado-Membro informa imediatamente a Comissão e os restantes Estados-Membros de tais medidas, indicando os fundamentos da sua decisão, em especial se a não conformidade resultar de:
 
 a) Incumprimento dos requisitos essenciais referidos na alínea a) do n.º 1 do artigo 5.º;
 

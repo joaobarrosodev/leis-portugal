@@ -1,6 +1,8 @@
 ###### Artigo 1.º — Âmbito de aplicação
 
-1. A presente directiva é aplicável aos seguintes produtos:
+1.
+
+A presente directiva é aplicável aos seguintes produtos:
 
 a) Máquinas;
 
@@ -16,7 +18,9 @@ f) Dispositivos amovíveis de transmissão mecânica;
 
 g) Quase-máquinas.
 
-2. Estão excluídos do âmbito de aplicação da presente directiva:
+2.
+
+Estão excluídos do âmbito de aplicação da presente directiva:
 
 a) Os componentes de segurança destinados a substituir componentes idênticos, fornecidos pelo fabricante da máquina de origem;
 
@@ -26,13 +30,13 @@ c) As máquinas especialmente concebidas ou colocadas em serviço para utilizaç
 
 d) As armas, incluindo as armas de fogo;
 
-e) Os seguintes meios de transporte: — tractores agrícolas e florestais para os riscos cobertos pela Directiva 2003/37/CE, excepto as máquinas montadas nesses veículos, — veículos a motor e seus reboques abrangidos pela Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação dos veículos a motor e seus reboques [([^13])](http://publications.europa.eu/resource/cellar/efc893e7-5d24-4d7f-9fbc-53669620eeff.0017.03/DOC_1#ntr13-L_2006157PT.01002401-E0013), excepto as máquinas montadas nesses veículos, — veículos abrangidos pela Directiva 2002/24/CE do Parlamento Europeu e do Conselho, de 18 de Março de 2002, relativa à homologação dos veículos a motor de duas ou três rodas [([^14])](http://publications.europa.eu/resource/cellar/efc893e7-5d24-4d7f-9fbc-53669620eeff.0017.03/DOC_1#ntr14-L_2006157PT.01002401-E0014), excepto as máquinas montadas nesses veículos, — veículos a motor exclusivamente destinados à competição, e — meios de transporte aéreo, aquático e ferroviário, excepto as máquinas montadas nesses meios de transporte;
+e) Os seguintes meios de transporte:
 
-— tractores agrícolas e florestais para os riscos cobertos pela Directiva 2003/37/CE, excepto as máquinas montadas nesses veículos,
+— tratores agrícolas e florestais, exceto as máquinas montadas nesses veículos,
 
-— veículos a motor e seus reboques abrangidos pela Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação dos veículos a motor e seus reboques [([^13])](http://publications.europa.eu/resource/cellar/efc893e7-5d24-4d7f-9fbc-53669620eeff.0017.03/DOC_1#ntr13-L_2006157PT.01002401-E0013), excepto as máquinas montadas nesses veículos,
+— veículos a motor e seus reboques abrangidos pela Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação dos veículos a motor e seus reboques ([^1^](http://publications.europa.eu/resource/cellar/7f7273f4-2d65-11f1-906d-01aa75ed71a1.0019.02/DOC_1#E0001)), excepto as máquinas montadas nesses veículos,
 
-— veículos abrangidos pela Directiva 2002/24/CE do Parlamento Europeu e do Conselho, de 18 de Março de 2002, relativa à homologação dos veículos a motor de duas ou três rodas [([^14])](http://publications.europa.eu/resource/cellar/efc893e7-5d24-4d7f-9fbc-53669620eeff.0017.03/DOC_1#ntr14-L_2006157PT.01002401-E0014), excepto as máquinas montadas nesses veículos,
+— veículos abrangidos pela Directiva 2002/24/CE do Parlamento Europeu e do Conselho, de 18 de Março de 2002, relativa à homologação dos veículos a motor de duas ou três rodas ([^2^](http://publications.europa.eu/resource/cellar/7f7273f4-2d65-11f1-906d-01aa75ed71a1.0019.02/DOC_1#E0002)), excepto as máquinas montadas nesses veículos,
 
 — veículos a motor exclusivamente destinados à competição, e
 
@@ -48,7 +52,7 @@ i) Os ascensores para poços de minas;
 
 j) As máquinas destinadas a mover artistas durante representações artísticas;
 
-k) Na medida em que se encontrem abrangidos pela Directiva 73/23/CEE do Conselho, de 19 de Fevereiro de 1973, relativa à harmonização das legislações dos Estados-Membros no domínio do material eléctrico destinado a ser utilizado dentro de certos limites de tensão [([^15])](http://publications.europa.eu/resource/cellar/efc893e7-5d24-4d7f-9fbc-53669620eeff.0017.03/DOC_1#ntr15-L_2006157PT.01002401-E0015), os produtos eléctricos e electrónicos a seguir indicados: — aparelhos domésticos destinados a utilização doméstica, — equipamentos áudio e vídeo, — equipamentos da tecnologia da informação, — máquinas de escritório comuns, — aparelhos de conexão e de controlo de baixa tensão, — motores eléctricos;
+k) Na medida em que se encontrem abrangidos pela Directiva 73/23/CEE do Conselho, de 19 de Fevereiro de 1973, relativa à harmonização das legislações dos Estados-Membros no domínio do material eléctrico destinado a ser utilizado dentro de certos limites de tensão ([^3^](http://publications.europa.eu/resource/cellar/7f7273f4-2d65-11f1-906d-01aa75ed71a1.0019.02/DOC_1#E0003)), os produtos eléctricos e electrónicos a seguir indicados:
 
 — aparelhos domésticos destinados a utilização doméstica,
 
@@ -62,7 +66,7 @@ k) Na medida em que se encontrem abrangidos pela Directiva 73/23/CEE do Conselho
 
 — motores eléctricos;
 
-l) Os seguintes equipamentos eléctricos de alta tensão: — dispositivos de conexão e de comando; — transformadores.
+l) Os seguintes equipamentos eléctricos de alta tensão:
 
 — dispositivos de conexão e de comando;
 
