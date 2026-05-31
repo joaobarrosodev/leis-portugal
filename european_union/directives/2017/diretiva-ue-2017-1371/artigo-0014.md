@@ -1,0 +1,3 @@
+###### Artigo 14.º — Interação com outros atos jurídicos aplicáveis da União
+
+A aplicação de medidas, sanções e multas administrativas previstas pelo direito da União, em especial na aceção dos artigos 4.º e 5.º do Regulamento (CE, Euratom) n.º 2988/95, ou pelo direito nacional adotado em cumprimento de uma obrigação específica decorrente do direito da União, não prejudica o disposto na presente diretiva. Os Estados-Membros asseguram que os processos penais iniciados com base nas disposições nacionais de transposição da presente diretiva não afetem indevidamente a aplicação correta e efetiva das medidas, sanções e multas administrativas não equiparáveis a uma ação penal, previstas pelo direito da União ou pelas disposições nacionais de transposição.
