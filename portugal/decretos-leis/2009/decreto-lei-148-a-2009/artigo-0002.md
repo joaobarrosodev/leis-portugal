@@ -2,4 +2,6 @@
 
 1 - O ML, E. P. E., é uma entidade pública empresarial com personalidade jurídica, dotada de autonomia administrativa e financeira e de património próprio.
 
-2 - O ML, E. P. E., rege-se pelo disposto no presente decreto-lei e nos seus Estatutos, pelos regulamentos internos, pelo disposto no regime jurídico do sector empresarial do Estado, constante do Decreto-Lei n.º 558/99, de 17 de Dezembro, alterado pelo Decreto-Lei n.º 300/2007, de 23 de Agosto, e pelo Decreto-Lei n.º 64-A/2008, de 31 de Dezembro, bem como pelas normas legais que lhe sejam especialmente aplicáveis.
+2 - O ML, E. P. E., rege-se pelo disposto no presente decreto-lei e nos seus Estatutos, pelos regulamentos internos, pelo disposto no regime jurídico do setor público empresarial, aprovado pelo Decreto-Lei n.º 133/2013, de 3 de outubro, alterado pelas Leis n.os 75-A/2014, de 30 de setembro, 42/2016, de 28 de dezembro, e pelo Decreto-Lei n.º 124/2025, de 25 de novembro, bem como pelas normas legais que lhe sejam especialmente aplicáveis.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 106/2026 - Diário da República n.º 102/2026, Série I de 2026-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2026-1126675657), em vigor a partir de 2026-06-01.

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-26 | Decreto-Lei n.º 148-A/2009 |
 | 2014-12-06 | Decreto-Lei n.º 175/2014 |
 | 2025-11-26 | Decreto-Lei n.º 124/2025 |
+| 2026-06-01 | Decreto-Lei n.º 106/2026 |
