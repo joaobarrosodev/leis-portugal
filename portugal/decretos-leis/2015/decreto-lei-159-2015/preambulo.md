@@ -1,7 +1,3 @@
-Decreto-Lei n.º 159/2015
-
-de 10 de agosto
-
 A sociedade e o Estado têm o dever especial de proteção das crianças, jovens e famílias, nos termos previstos na Constituição, bem como da promoção efetiva dos direitos da criança consagrados na Convenção sobre os Direitos da Criança.
 
 Em conformidade, o XIX Governo Constitucional consagrou no seu Programa, como prioridade, a promoção e proteção da família e das crianças e jovens em situação de maior vulnerabilidade, com particular atenção para as crianças em risco ou perigo.
@@ -33,3 +29,5 @@ Foi promovida a audição da Associação Nacional de Freguesias e da União das
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 101/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2026-1125313600), em vigor a partir de 2026-06-01.

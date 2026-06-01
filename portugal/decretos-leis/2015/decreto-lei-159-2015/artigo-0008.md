@@ -45,3 +45,5 @@ s) Personalidades de mérito reconhecido cooptadas para colaborar na representa�
 3 - As entidades com assento no Conselho Nacional podem, a todo o tempo, proceder à substituição dos seus representantes, a título temporário ou definitivo, mas asseguram, em qualquer caso, a respetiva representação de forma continuada.
 
 4 - Os representantes das entidades com assento no Conselho Nacional não têm, pelo exercício dessas funções, direito a receber qualquer tipo de remuneração ou abono.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 101/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2026-1125313600), em vigor a partir de 2026-06-01.

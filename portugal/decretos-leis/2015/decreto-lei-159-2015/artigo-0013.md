@@ -14,4 +14,6 @@
 
 7 - A avaliação de desempenho dos membros que compõem a equipa técnica operativa deve ser efetuada com respeito pela Lei n.º 66-B/2007 de 28 de dezembro, alterada pelas Leis n.os 64-A/2008, de 31 de dezembro, 55-A/2010, de 31 de dezembro, e 66-B/2012, de 31 de dezembro, que aprovou o sistema integrado de gestão e avaliação do desempenho da Administração Pública, sempre que a mesma lhes seja aplicável.
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 101/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2026-1125313600), em vigor a partir de 2026-06-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2017-114177786), em vigor a partir de 2017-11-11

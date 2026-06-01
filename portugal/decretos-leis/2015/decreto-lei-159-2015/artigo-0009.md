@@ -13,3 +13,5 @@
 6 - As reuniões do Conselho Nacional são registadas em ata, da qual constam as deliberações tomadas e a menção de o terem sido por unanimidade ou maioria.
 
 7 - O mandato dos comissários tem a duração de dois anos, renovável até um máximo de duas vezes.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 101/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2026-1125313600), em vigor a partir de 2026-06-01.
