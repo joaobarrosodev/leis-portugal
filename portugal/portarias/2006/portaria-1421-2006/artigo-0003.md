@@ -13,3 +13,5 @@
 6 - A autoridade marítima, designadamente as capitanias dos portos, procede à afixação do edital, dando notícia do início ou fim da interdição, podendo o INIAP proceder à comunicação directa de tal facto aos operadores por meio expedito adequado, designadamente por telecópia.
 
 7 - Os operadores devem dispor de meio de comunicação sempre disponível para recepção das comunicações do INIAP ou de qualquer outra autoridade competente.
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 208/2026/1 - Diário da República n.º 86/2026, Série I de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/208-2026-1103945171), em vigor a partir de 2026-06-01.

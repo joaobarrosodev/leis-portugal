@@ -9,3 +9,5 @@
 4 - A DGPA mantém um registo com indicação dos números dos documentos de registo, bem como dos operadores aos quais foram vendidos.
 
 5 - A DGPA pode autorizar o preenchimento em suporte informático do documento de registo, em sistema por si criado para o efeito.
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 208/2026/1 - Diário da República n.º 86/2026, Série I de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/208-2026-1103945171), em vigor a partir de 2026-06-01.

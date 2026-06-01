@@ -7,3 +7,5 @@ A presente portaria visa, ao abrigo daquele diploma legal, adoptar regras de hig
 Assim:
 
 Manda o Governo, pelos Ministros da Economia e da Inovação e da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do artigo 11.º do Decreto-Lei n.º 113/2006, de 12 de Junho, o seguinte:
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 208/2026/1 - Diário da República n.º 86/2026, Série I de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/208-2026-1103945171), em vigor a partir de 2026-06-01.

@@ -11,3 +11,5 @@
 5 - Os centros de depuração e expedição, as zonas de afinação e estabelecimentos de transformação, bem como os produtores, devem conservar o original e o triplicado, respectivamente, do documento de registo durante 12 meses.
 
 6 - O documento de registo substitui a guia de transporte de moluscos bivalves, equinodermes, tunicados ou gastrópodes marinhos vivos que não estão legalmente obrigados à primeira venda em lota, de acordo com o previsto na Portaria n.º 197/2006, de 23 de Fevereiro.
+
+> Revogado pelo/a Artigo 12.º do/a [Portaria n.º 208/2026/1 - Diário da República n.º 86/2026, Série I de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/208-2026-1103945171), em vigor a partir de 2026-06-01.
