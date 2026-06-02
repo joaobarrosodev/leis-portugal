@@ -10,4 +10,6 @@ a) Os custos com a elaboração, reprodução e distribuição do cartaz, podend
 
 b) Os custos associados à criação de uma página eletrónica do regime escolar, podendo a atribuição da respetiva ajuda ser requerida pelo GPP, conforme previsto no n.º 4 do artigo 17.º
 
-4 - A ajuda respeitante aos custos previstos com a publicidade, constante do artigo 17.º, fica sujeita ao limite de 1 % da dotação global para cada ano.
+4 - A ajuda respeitante aos custos previstos com a publicidade, constante do artigo 17.º, fica sujeita aos limites previstos no artigo 12.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 246/2026/1 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/246-2026-1128264733), em vigor a partir de 2026-06-02, com efeitos a partir de 2025-08-01.

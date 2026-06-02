@@ -38,6 +38,8 @@
 
 [Artigo 14.º — Comissão de Acompanhamento](artigo-0014.md)
 
+[Artigo 14.º-A — Acompanhamento financeiro](artigo-0014-a.md)
+
 [Artigo 15.º — Comunicações](artigo-0015.md)
 
 ### Capítulo V — Avaliação e publicidade

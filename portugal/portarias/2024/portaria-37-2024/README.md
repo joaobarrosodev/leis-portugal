@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2024-02-01 | Portaria n.º 37/2024 |
 | 2025-11-07 | Portaria n.º 378/2025/1 |
+| 2026-06-02 | Portaria n.º 246/2026/1 |
