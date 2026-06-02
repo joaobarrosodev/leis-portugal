@@ -18,22 +18,24 @@ iv) Outra operação da lei;
 
 d) «Contas a pagar» o subconjunto dos passivos certos, líquidos e exigíveis;
 
-e) «Pagamentos em atraso» as contas a pagar que permaneçam nessa situação mais de 90 dias posteriormente à data de vencimento acordada ou especificada na fatura, contrato, ou documentos equivalentes;
+e) «Pagamentos em atraso» as contas a pagar que permaneçam nessa situação para além dos prazos de 30 ou 60 dias estabelecidos nos termos do disposto nos n.ºs 1 a 3 do artigo 5.º do Decreto-Lei n.º 62/2013, de 10 de maio, que estabelece medidas contra os atrasos no pagamento de transações comerciais, e transpõe a Diretiva 2011/7/UE do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011;
 
 f) «Fundos disponíveis» as verbas disponíveis a muito curto prazo, que incluem, quando aplicável e desde que não tenham sido comprometidos ou gastos:
 
-i) A dotação corrigida líquida de cativos, relativa aos três meses seguintes;
+i) A dotação corrigida líquida de cativos ou reservas, relativa aos três meses seguintes, tendo em consideração a arrecadação de receita disponível e o cumprimento das metas orçamentais, nos termos a estabelecer pelo decreto-lei de execução orçamental;
 
-ii) As transferências ou subsídios com origem no Orçamento do Estado, relativos aos três meses seguintes;
+ii) As transferências ou subsídios com origem no Orçamento do Estado, relativos aos três meses seguintes, tendo em consideração a arrecadação de receita disponível e o cumprimento das metas orçamentais, nos termos a estabelecer pelo decreto-lei de execução orçamental;
 
 iii) A receita efetiva própria que tenha sido cobrada, incluindo a receita de ativos e passivos financeiros, ou recebida como adiantamento;
 
-iv) A previsão da receita efetiva própria cobrada nos três meses seguintes, incluindo a previsão de receita de ativos e passivos;
+iv) A previsão da receita efetiva própria cobrada nos três meses seguintes, incluindo a previsão de receita de ativos e passivos, corrigida do desvio negativo apurado entre as previsões de receitas efetuadas nos meses anteriores da correspondente execução orçamental e as receitas efetivamente cobradas no mesmo período;
 
 v) O produto de empréstimos contraídos nos termos da lei;
 
 vi) As transferências ainda não efetuadas decorrentes de programas e projetos do Quadro de Referência Estratégico Nacional (QREN) cujas faturas se encontrem liquidadas, e devidamente certificadas ou validadas;
 
 vii) Outros montantes autorizados nos termos do artigo 4.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2026 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/lei/24-2026-1128264721), em vigor a partir de 2026-06-02.
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2015 - Diário da República n.º 53/2015, Série I de 2015-03-17](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), em vigor a partir de 2015-03-18
