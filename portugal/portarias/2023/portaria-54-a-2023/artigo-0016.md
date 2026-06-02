@@ -39,3 +39,7 @@ d) Nas culturas anuais, se o IQFP for igual a três e a dimensão da subparcela 
 e) Partilhar com a administração, os dados não pessoais relativos à atividade e à exploração agrícola, nos termos do artigo 7.º
 
 4 - Os registos referidos na alínea b) do n. os 1 e 3 são efetuados de acordo com conteúdo normalizado em formato eletrónico, disponível no portal da PEPAContinente.
+
+5 - Em derrogação do disposto na alínea a) do n.º 3, quando se verifiquem situações de seca extrema ou severa, ou outro fenómeno meteorológico grave que afete de modo significativo a exploração, reconhecidos pelas autoridades nacionais competentes, não é obrigatório cumprir a representatividade mínima dos cereais praganosos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 246-A/2026/1 - Diário da República n.º 105/2026, Suplemento, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/246-a-2026-1128770882), em vigor a partir de 2026-06-02, com efeitos a partir de 2026-01-01.
