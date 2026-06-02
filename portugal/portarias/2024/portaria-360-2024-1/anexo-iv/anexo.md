@@ -14,31 +14,14 @@
 | Culturas temporárias de regadio (2) | 184 | 147 | 92 | 37 | ≤ 50 | ≤ 100 | ≤ 200 | >200 |  |
 | Culturas temporárias de sequeiro | 42 | 34 | 21 | 8 | ≤ 70 | ≤ 140 | ≤ 320 | >320 |  |
 | Horticultura (3) | 536 | 428 | 268 | 107 | ≤ 5 | ≤ 10 | ≤ 25 | >25 |  |
-| Regeneração produtiva dos arrozais | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
+| Arroz - Regeneração produtiva dos arrozais (4) | 575 | 460 | 287 | 115 | ≤ 30 | ≤ 60 | ≤ 120 | >120 |  |
 
-Notas
-(
-
-1
-
-) As superfícies declaradas com cabeceiras e áreas envolventes de culturas permanentes serão consideradas nos grupos de pagamentos das culturas permanentes, na proporção da cultura permanente elegível por parcela, calculada de acordo com a seguinte fórmula:
+Notas(1) As superfícies declaradas com cabeceiras e áreas envolventes de culturas permanentes serão consideradas nos grupos de pagamentos das culturas permanentes, na proporção da cultura permanente elegível por parcela, calculada de acordo com a seguinte fórmula:
 Proporção de cabeceiras e áreas envolventes da parcela = área da cabeceira e áreas envolventes × (área do grupo de pagamento da parcela / somatório das áreas dos grupos de pagamento culturas permanentes da parcela)
-(
+(2) Culturas de regadio, com exceção do arroz e das culturas que se inserem na classificação «horticultura».
+(3) Para além das culturas hortícolas e hortoindustriais realizadas ao ar livre e em estufa, inclui ainda as culturas aromáticas, condimentares e medicinais.(4) Inclui superfícies adjacentes a terra arável, declaradas como elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura.
 
-2
-
-) Culturas de regadio, com exceção do arroz e das culturas que se inserem na classificação «horticultura».
-(
-
-3
-
-) Para além das culturas hortícolas e hortoindustriais realizadas ao ar livre e em estufa, inclui ainda as culturas aromáticas, condimentares e medicinais.
-
-(
-
-4
-
-) Inclui superfícies adjacentes a terra arável, declaradas como elementos lineares característicos das parcelas sistematizadas e exploradas para a orizicultura.
+> Alterado pelo/a Anexo III do/a [Portaria n.º 246-A/2026/1 - Diário da República n.º 105/2026, Suplemento, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/246-a-2026-1128770882), em vigor a partir de 2026-06-02, com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 9.º do/a [Portaria n.º 482-B/2025/1 - Diário da República n.º 251/2025, Suplemento, Série I de 2025-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591), em vigor a partir de 2026-01-01
 
