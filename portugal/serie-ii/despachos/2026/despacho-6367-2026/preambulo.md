@@ -38,6 +38,14 @@ g) Serviços e estabelecimentos prestadores de cuidados de saúde hospitalares, 
 
 h) Acompanhamento de convenções celebradas ou a celebrar com quaisquer pessoas singulares ou coletivas, com ou sem fins lucrativos, e de acordos celebrados com instituições particulares de solidariedade social, nos termos dos Decretos-Leis n.os138/2013 e 139/2013, ambos de 9 de outubro, sob proposta da Direção Executiva dos Serviço Nacional de Saúde, I. P.
 
+i) Autorização para a instalação de equipamento médico pesado nos estabelecimentos de saúde públicos e privados, sujeito a estudo de viabilidade económico-financeiro efetuado pelas entidades proponentes;
+
+j) Acordo de Parceria Portugal 2020, Estratégia Portugal 2030 e Acordo de Parceria 2021-2027;
+
+k) Licenciamento dos estabelecimentos prestadores de cuidados de saúde, nos termos do [Decreto-Lei n.º 127/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2014-56304801), de 22 de agosto, na sua redação atual.
+
+> Aditado pelo/a [Despacho n.º 7024/2026](https://diariodarepublica.pt/dr/detalhe/despacho/7024-2026-1128773237), publicado em 2026-06-02.
+
 3 - Delego ainda na Secretária de Estado da Saúde, Ana Povo, e no Secretário de Estado da Gestão da Saúde, Francisco Pinheiro Catalão, as minhas competências para, no âmbito da delegação de poderes especificamente realizada nos números anteriores, e relativamente aos serviços e organismos aí enunciados:
 
 a) Praticar, sem prejuízo do disposto em matéria de assunção de compromissos plurianuais e pagamentos em atraso das entidades, nos termos previstos na parte final da alínea g) do n.º 2, todos os atos decisórios relacionados com a realização e autorização de despesas com empreitadas de obras públicas, locação ou aquisição de bens móveis e aquisição de serviços que me são conferidos, até aos montantes previstos na alínea c) do n.º 1 e da alínea c) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, bem como a competência para a decisão de contratar e as demais competências atribuídas, nos termos do disposto nos n.os1 e 3 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual;
