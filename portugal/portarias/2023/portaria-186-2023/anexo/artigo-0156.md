@@ -10,6 +10,8 @@
 
 5 - Antes de ser emitida a decisão final, os candidatos são ouvidos, nos termos do Código do Procedimento Administrativo, designadamente quanto à eventual intenção de indeferimento total ou parcial e respetivos fundamentos.
 
-6 - A produção de efeitos das decisões proferidas Órgão de Gestão do GAL depende da sua homologação pelo gestor.
+6 - A produção de efeitos das decisões proferidas pelo órgão de gestão do GAL depende da sua homologação pelo gestor ou, no caso dos GAL das Regiões Autónomas, pelo respetivo coordenador regional do Programa Mar dos Açores e da Madeira.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 245/2026/1 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/245-2026-1128264732), em vigor a partir de 2026-06-02.
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31

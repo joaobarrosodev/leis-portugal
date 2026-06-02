@@ -20,8 +20,10 @@ h) Investimentos que visem melhorar as condições operacionais, de segurança e
 
 i) Construção ou modernização de locais de desembarque;
 
-j) Investimentos tendentes à adaptação dos portos de pesca, para instalação de infraestruturas de apoio à aquicultura, em particular a aquicultura offshore, ou para a promoção do empreendedorismo;
+j) Investimentos de adaptação dos portos de pesca, designadamente intervenções nas infraestruturas de base, acessos e/ou edificado, tendentes à instalação de operadores económicos com atividades da economia azul, designadamente aquicultura, em particular de apoio à aquicultura offshore, ou transformação dos produtos da pesca ou promoção do empreendedorismo;
 
 k) Investimentos na digitalização das operações e gestão dos portos de pesca.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 245/2026/1 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/245-2026-1128264732), em vigor a partir de 2026-06-02.
 
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 328-A/2023 - Diário da República n.º 210/2023, 1º Suplemento, Série I de 2023-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-a-2023-223573620), em vigor a partir de 2023-10-31
