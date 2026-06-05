@@ -68,14 +68,12 @@
 
 [Artigo 20.º — Destinatários](artigo-0020.md)
 
-## ANEXO
-
-[Lista de produtos relacionados com a defesa](anexo/lista-de-produtos-relacionados-com-a-defesa.md)
+[ANEXO](anexo/anexo.md)
 
 [DEFINIÇÕES DOS TERMOS EMPREGUES NA PRESENTE LISTA](anexo/definicoes-dos-termos-empregues-na-presente-lista.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c0462d36-4bba-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/dc126382-5eb5-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c0462d36-4bba-11f0-85ba-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 123 de 12.5.2016, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/dc126382-5eb5-11f1-aa6d-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 123 de 12.5.2016, p. 1.
