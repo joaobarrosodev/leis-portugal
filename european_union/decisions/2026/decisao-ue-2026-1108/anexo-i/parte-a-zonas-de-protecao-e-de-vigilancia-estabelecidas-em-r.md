@@ -1,0 +1,7 @@
+### Parte A: Zonas de proteção e de vigilância estabelecidas em redor do foco confirmado
+
+| Região e número de referência ADIS do foco | Áreas definidas como zonas de proteção e de vigilância, parte da zona submetida a restrições na Roménia, a que se refere o artigo 1.º | Data de fim de aplicação |
+| --- | --- | --- |
+| **Distrito de Murés** RO-CAPRIPOX-2026-00001 RO-CAPRIPOX-2026-00002 RO-CAPRIPOX-2026-00003 RO-CAPRIPOX-2026-00004 | Zona de proteção: Those parts of Mureș County, contained within a circle of a radius of 5 kilometres, centred on UTM 30, ETRS89 coordinates Lat. 46.712977, Long. 24.563362 (2026/1); Lat.46.958548, Long. 24.828615 (2026/2); Lat. 24.19311, Long. 46.582799 (2026/3); Lat. 24.704173, Long. 46.842038 (2026/4). | 16.6.2026 |
+| Zona de vigilância: Those parts of Mureș, Bistrița-Năsăud and Cluj Counties, contained within a circle of a radius of 20 kilometres, centred on UTM 30 ETRS89 coordinates Lat. 46.712977, Long. 24.563362 (2026/1); Lat. 46.958548, Long. 24.828615 (2026/2); Lat. 24.19311, Long. 46.582799 (2026/3); Lat. 24.704173, Long. 46.842038 (2026/4), excluding the areas contained in the protection zone. | 26.6.2026 |  |
+| Zona de vigilância: Those parts of Mureș County, contained within a circle of a radius of 5 kilometres, centred on UTM 30, ETRS89 coordinates Lat. 46.712977, Long. 24.563362 (2026/1); Lat.46.958548, Long. 24.828615 (2026/2); Lat. 24.19311, Long. 46.582799 (2026/3); Lat. 24.704173, Long. 46.842038 (2026/4). | 17.6.2026-26.6.2026 |  |
