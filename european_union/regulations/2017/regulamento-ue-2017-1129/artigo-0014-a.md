@@ -26,7 +26,7 @@ b) Informação fundamental sobre os valores mobiliários, incluindo os direitos
 
 c) As razões da emissão e o seu impacto no emitente, nomeadamente na sua estrutura de capital global, e a utilização das receitas.
 
-3. A informação constante do prospeto UE Complementar é apresentada por escrito, de forma concisa e compreensível, para facilitar a sua análise e deve permitir aos investidores tomar decisões de investimento informadas, tendo em conta a informação regulamentar já divulgada ao público nos termos da Diretiva 2004/109/CE, se for caso disso, e do Regulamento (UE) n.º 596/2014 e ainda, caso necessário, a informação a que se refere o Regulamento Delegado (UE) 2017/565 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/af1975a2-222d-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0013)).
+3. A informação constante do prospeto UE Complementar é apresentada por escrito, de forma concisa e compreensível, para facilitar a sua análise e deve permitir aos investidores tomar decisões de investimento informadas, tendo em conta a informação regulamentar já divulgada ao público nos termos da Diretiva 2004/109/CE, se for caso disso, e do Regulamento (UE) n.º 596/2014 e ainda, caso necessário, a informação a que se refere o Regulamento Delegado (UE) 2017/565 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/c8d6cfb5-5ed2-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0017)).
 
 4. O prospeto UE Complementar deve conter as informações mínimas previstas no anexo IV ou V, consoante os tipos de valores mobiliários.
 

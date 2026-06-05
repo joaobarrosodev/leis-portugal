@@ -1,6 +1,12 @@
 ###### Artigo 27.º — Regime linguístico
 
-1. Caso seja efetuada uma oferta de valores mobiliários ao público ou apresentado um pedido de admissão à negociação num mercado regulamentado apenas no Estado-Membro de origem, o prospeto é elaborado numa língua aceite pela autoridade competente do Estado-Membro de origem.
+1. Caso seja efetuada uma oferta pública de valores mobiliários ou apresentado um pedido de admissão à negociação num mercado regulamentado apenas no Estado-Membro de origem, o prospeto é elaborado numa língua aceite pela autoridade competente do Estado-Membro de origem ou numa língua de uso corrente na esfera financeira internacional, à escolha do emitente, do oferente ou da pessoa que solicita a admissão à negociação num mercado regulamentado.
+
+Em derrogação do primeiro parágrafo, um Estado-Membro pode optar por não aplicar esta disposição e exigir que o prospeto relativo a uma oferta pública de valores mobiliários ou a uma admissão à negociação num mercado regulamentado que é solicitada apenas nesse Estado-Membro seja redigido numa língua aceite pela autoridade competente desse Estado-Membro. Nesse caso, o Estado-Membro em causa notifica a Comissão e a ESMA dessa decisão.
+
+A ESMA publica no seu sítio Web uma lista das línguas aceites pelas autoridades competentes de cada Estado-Membro para uma oferta pública de valores mobiliários ou para uma admissão à negociação num mercado regulamentado que é solicitada apenas no Estado-Membro de origem.
+
+O sumário referido no artigo 7.º deve estar disponível na língua oficial do Estado-Membro de origem ou, pelo menos, numa das suas línguas oficiais, ou noutra língua aceite pela autoridade competente desse Estado-Membro. Essa autoridade competente não deve exigir a tradução de qualquer outra parte do prospeto.
 
 2. Caso seja efetuada uma oferta pública de valores mobiliários ou apresentado um pedido de admissão à negociação num mercado regulamentado em mais do que um Estado-Membro, incluindo o Estado-Membro de origem, ou em um ou mais Estados-Membros, excluindo o Estado-Membro de origem, o prospeto é elaborado numa língua aceite pelas autoridades competentes do Estado-Membro de origem, se for caso disso, e de cada um dos Estados-Membros de acolhimento ou numa língua de uso corrente na esfera financeira internacional, à escolha do emitente, do oferente ou da pessoa que solicita a admissão à negociação num mercado regulamentado.
 

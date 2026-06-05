@@ -20,9 +20,11 @@ a) Ter uma apresentação e disposição que facilitem a leitura, com carateres 
 
 b) Ser redigido em linguagem e estilo que facilitem a compreensão da informação, nomeadamente em linguagem clara, não técnica, concisa e compreensível para os investidores.
 
+Sem prejuízo do disposto no primeiro parágrafo do presente número, o sumário pode apresentar ou resumir informações sob a forma de diagramas, gráficos ou quadros.
+
 4.
 
-O sumário deve ser constituído pelas seguintes quatro secções:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) O sumário deve ser constituído pelas seguintes quatro secções, segundo a ordem a seguir indicada:**◄**
 
 a) Uma introdução que contenha as advertências;
 
@@ -34,7 +36,7 @@ d) Informação fundamental sobre a oferta de valores mobiliários ao público e
 
 5.
 
-Da secção a que se refere o n.º 4, alínea a), devem constar:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) A secção a que se refere o n.º 4, alínea a), deve conter as seguintes informações na ordem a seguir indicada:**◄**
 
 a) O nome e o número de identificação internacional de títulos (ISIN) dos valores mobiliários;
 
@@ -46,7 +48,7 @@ d) A identidade e dados de contacto da autoridade competente que aprova o prospe
 
 e) A data de aprovação do prospeto.
 
-Da referida secção devem constar as seguintes advertências:
+Deve conter as seguintes advertências na ordem a seguir indicada:
 
 a) O sumário deverá ser entendido como uma introdução ao prospeto;
 
@@ -58,11 +60,13 @@ d) Caso seja apresentada em tribunal uma queixa relativa à informação contida
 
 e) Só pode ser assacada responsabilidade civil às pessoas que tenham elaborado o sumário, incluindo qualquer tradução deste, mas apenas caso o mesmo, quando lido em conjunto com as outras partes do prospeto, contenha menções enganosas, inexatas ou incoerentes ou não preste a informação fundamental para ajudar os investidores a decidirem se devem investir nesses valores mobiliários;
 
-f) Se aplicável, a advertência relativa à compreensão exigida nos termos do artigo 8.º, n.º 3, alínea b), do Regulamento (UE) n.º 1286/2014.
+f) Se aplicável, a advertência relativa à compreensão exigida nos termos do artigo 8.º, n.º 3, alínea b), do Regulamento (UE) n.º 1286/2014;
+
+g) Se aplicável, uma declaração de que a empresa identificou aspetos ambientais como um fator de risco relevante nos termos do artigo 16.º.
 
 6.
 
-Da secção a que se refere o n.º 4, alínea b), devem constar as seguintes informações:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) A secção a que se refere o n.º 4, alínea b), deve conter as seguintes informações na ordem a seguir indicada:**◄**
 
 a) Numa subsecção intitulada «Quem é o emitente dos valores mobiliários?», uma breve descrição do emitente dos valores mobiliários, incluindo pelo menos:
 
@@ -76,6 +80,8 @@ iv) a identidade dos seus principais administradores,
 
 v) a identidade dos seus revisores oficiais de contas;
 
+vi) caso o emitente de valores mobiliários representativos de capital esteja sujeito ao artigo 8.º do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c8d6cfb5-5ed2-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0011)), uma declaração que indique se as atividades do emitente estão associadas a atividades económicas consideradas sustentáveis do ponto de vista ambiental nos termos dos artigos 3.º e 9.º do referido regulamento.
+
 b) Numa subsecção intitulada «Quais são as informações financeiras fundamentais sobre o emitente?», uma seleção da informação financeira histórica fundamental apresentada para cada exercício do período coberto pela informação financeira histórica, e qualquer período financeiro intercalar subsequente, acompanhada de dados comparativos relativos ao mesmo período do exercício anterior. O requisito de apresentação de dados comparativos do balanço fica preenchido através da apresentação da informação relativa ao balanço no final do exercício. A informação financeira fundamental inclui, se aplicável:
 
 i) informação financeira pro forma,
@@ -86,7 +92,7 @@ c) Numa subsecção intitulada «Quais são os principais riscos específicos do
 
 7.
 
-Da secção a que se refere o n.º 4, alínea c), devem constar as seguintes informações:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) A secção a que se refere o n.º 4, alínea c), deve conter as seguintes informações na ordem a seguir indicada:**◄**
 
 a) Numa subsecção intitulada «Quais são as principais características dos valores mobiliários?», uma breve descrição dos valores mobiliários que estão a ser oferecidos ao público e/ou admitidos à negociação num mercado regulamentado, incluindo pelo menos:
 
@@ -122,11 +128,11 @@ Caso haja uma substituição nos termos do segundo parágrafo, o número máximo
 
 Caso, de acordo com o artigo 8.º, n.º 9, terceiro parágrafo, um único sumário abranja vários valores mobiliários que difiram apenas em alguns pormenores muito limitados, tais como o preço de emissão ou o prazo de vencimento, o número máximo de páginas estabelecido no n.º 3 é aumentado em mais duas páginas de formato A4. Todavia, caso deva ser elaborado um documento de informação fundamental para esses valores mobiliários nos termos do Regulamento (UE) n.º 1286/2014 e o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado proceda à substituição do conteúdo a que se refere o segundo parágrafo do presente número, o número máximo de páginas é aumentado em mais três páginas de formato A4 para cada valor mobiliário adicional.
 
-Caso o sumário contenha as informações a que se refere o primeiro parágrafo, alínea c), o número máximo de páginas estabelecido no n.º 3 é aumentado em mais uma página de formato A4.
+Caso o sumário contenha as informações a que se refere o primeiro parágrafo, alínea c), o número máximo de páginas indicado no n.º 3 é aumentado em mais uma página de formato A4 por garante, desde que as páginas de formato A4 adicionais se destinem à descrição dos garantes.
 
 8.
 
-Da secção a que se refere o n.º 4, alínea d), devem constar as seguintes informações:
+[**►M5**](http://publications.europa.eu/resource/celex/32024R2809) A secção a que se refere o n.º 4, alínea d), deve conter as seguintes informações na ordem a seguir indicada:**◄**
 
 a) Numa subsecção intitulada «Em que condições e calendário posso investir neste valor mobiliário?», se aplicável, os termos gerais, as condições e o calendário previsto da oferta, os dados relativos à admissão à negociação num mercado regulamentado, o plano de distribuição, o montante e a percentagem da diluição imediata resultante da oferta e uma estimativa dos custos totais da emissão e/ou oferta, incluindo os custos estimados que poderão ser cobrados ao investidor pelo emitente ou pelo oferente;
 

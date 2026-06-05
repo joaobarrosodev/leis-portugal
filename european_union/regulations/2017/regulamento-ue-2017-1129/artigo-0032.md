@@ -22,7 +22,7 @@ h) Proibir a negociação num mercado regulamentado, num MTF ou num OTF caso se 
 
 i) Tornar público o facto de o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado não cumprir as suas obrigações;
 
-j) Suspender a verificação de um prospeto submetido para aprovação ou suspender ou restringir uma oferta de valores mobiliários ao público ou uma admissão à negociação num mercado regulamentado, caso a autoridade competente faça uso do poder de impor uma proibição ou restrição nos termos do artigo 42.º do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/af1975a2-222d-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0018)), até que tenha cessado a proibição ou restrição;
+j) Suspender a verificação de um prospeto submetido para aprovação ou suspender ou restringir uma oferta de valores mobiliários ao público ou uma admissão à negociação num mercado regulamentado, caso a autoridade competente faça uso do poder de impor uma proibição ou restrição nos termos do artigo 42.º do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/c8d6cfb5-5ed2-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0022)), até que tenha cessado a proibição ou restrição;
 
 k) Indeferir o pedido de aprovação de prospetos elaborados por determinado emitente, oferente ou pessoa que solicita a admissão à negociação num mercado regulamentado por um máximo de cinco anos, caso esse emitente, oferente ou pessoa que solicita a admissão à negociação num mercado regulamentado tenha infringido de forma grave e reiterada o presente regulamento;
 

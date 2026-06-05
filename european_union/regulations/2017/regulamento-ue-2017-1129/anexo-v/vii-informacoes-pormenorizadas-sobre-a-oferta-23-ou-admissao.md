@@ -1,4 +1,4 @@
-### VII. Informações pormenorizadas sobre a oferta ([^19^](http://publications.europa.eu/resource/cellar/af1975a2-222d-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0023)) ou admissão à negociação (nota sobre os valores mobiliários)
+### VII. Informações pormenorizadas sobre a oferta ([^23^](http://publications.europa.eu/resource/cellar/c8d6cfb5-5ed2-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0027)) ou admissão à negociação (nota sobre os valores mobiliários)
 
 Indicação do preço da oferta, número de valores mobiliários oferecidos, volume da emissão ou oferta e condições a que a oferta está sujeita. Se o volume não estiver fixado, indicar o volume máximo dos valores mobiliários da oferta (caso disponível) e uma descrição das modalidades e do prazo para anunciar ao público o montante definitivo da oferta.
 

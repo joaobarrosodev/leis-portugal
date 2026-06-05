@@ -10,9 +10,9 @@ c) «Valores mobiliários não representativos de capital»: todos os valores mo
 
 d) «Oferta de valores mobiliários ao público»: uma comunicação ao público, independentemente da sua forma e dos meios utilizados, que apresente informações suficientes sobre os termos da oferta e os valores mobiliários em questão, de modo a que um investidor possa decidir da aquisição ou subscrição desses valores mobiliários. Esta definição é igualmente aplicável à colocação de valores mobiliários através de intermediários financeiros;
 
-d-A) «Reestruturação»: a reestruturação na aceção do artigo 2.º, n.º 1, ponto 1, da Diretiva (UE) 2019/1023 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/af1975a2-222d-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0008));
+d-A) «Reestruturação»: a reestruturação na aceção do artigo 2.º, n.º 1, ponto 1, da Diretiva (UE) 2019/1023 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/c8d6cfb5-5ed2-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0008));
 
-d-B) «Processo de insolvência»: o processo de insolvência na aceção do artigo 2.º, ponto 4, do Regulamento (UE) 2015/848 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/af1975a2-222d-11f1-8c3a-01aa75ed71a1.0020.02/DOC_1#E0009));
+d-B) «Processo de insolvência»: o processo de insolvência na aceção do artigo 2.º, ponto 4, do Regulamento (UE) 2015/848 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/c8d6cfb5-5ed2-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0009));
 
 e) «Investidores qualificados»: as pessoas ou entidades elencadas no anexo II, secção I, pontos 1 a 4, da Diretiva 2014/65/UE, e as pessoas e entidades que, mediante pedido, sejam tratadas como clientes profissionais nos termos desse anexo II, secção II, ou reconhecidas como contrapartes elegíveis nos termos do artigo 30.º da Diretiva 2014/65/UE, salvo se celebraram um acordo para terem um tratamento como clientes não profissionais nos termos desse anexo II, secção I, quarto ponto. Para efeitos da aplicação do primeiro período da presente alínea, as empresas de investimento e as instituições de crédito comunicam, mediante pedido do emitente, a classificação dos seus clientes ao emitente, sem prejuízo do cumprimento da legislação aplicável em matéria de proteção de dados;
 
