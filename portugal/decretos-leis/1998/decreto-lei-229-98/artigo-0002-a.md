@@ -8,4 +8,6 @@ b) Das obrigações assumidas por pessoas coletivas, públicas ou privadas, medi
 
 2 - Os montantes garantidos nos termos do número anterior não são considerados para efeitos dos limites previstos nos n.os 4 e 5 do artigo 2.º do presente decreto-lei.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 111/2026 - Diário da República n.º 108/2026, Série I de 2026-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2026-1129514951), em vigor a partir de 2026-06-06.
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31-A/2026 - Diário da República n.º 25/2026, Suplemento, Série I de 2026-02-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2026-1039064234), em vigor a partir de 2026-02-06, produz efeitos a partir de 2026-02-04

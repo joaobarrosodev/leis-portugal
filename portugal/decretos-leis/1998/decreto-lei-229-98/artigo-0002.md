@@ -10,6 +10,8 @@ c) De linhas de crédito especiais, destinadas a micro, pequenas e médias empre
 
 d) De linhas de crédito destinadas a Small Mid Cap e Mid Cap, mediante a emissão de garantias individuais, sob proposta da sociedade gestora que ateste o seu relevante interesse para o desenvolvimento económico e científico ou para o fomento da inovação.
 
+e) De linhas de crédito, mediante emissão de garantias individuais ou de carteira, ao abrigo de apoios criados por resolução do conselho de ministros, destinadas a apoiar empresas, incluindo grandes empresas, e outras pessoas coletivas ou entidades públicas, no contexto de situações excecionais, designadamente, catástrofes naturais, incêndios, crises de saúde pública e crises energéticas.
+
 2 - Com vista à defesa do sistema nacional de caucionamento mútuo, compete ao Fundo e promover e realizar as acções necessárias para assegurar a solvabilidade das sociedades de garantia mútua, nomeadamente fixar, em função dos capitais próprios destas, o montante máximo, em cada momento, do saldo vivo da carteira de garantias concedidas.
 
 3 - (Revogado.)
@@ -29,6 +31,10 @@ d) De linhas de crédito destinadas a Small Mid Cap e Mid Cap, mediante a emiss�
 10 - Sem prejuízo do disposto na alínea a) do n.º 1 do artigo 2.º, as operações a realizar pelo Fundo não podem garantir o cumprimento de obrigações de empresas que façam parte do setor financeiro, designadamente, instituições de crédito, sociedades financeiras, instituições de pagamento, instituições de moeda eletrónica, empresas de investimento, organismos de investimento coletivo, capital de risco, fundos de pensões, fundos de titularização, respetivas sociedades gestoras, sociedades de titularização, organismos de investimento alternativo especializado de créditos, sociedades de capital de risco, fundos de capital de risco e empresas de seguros e resseguros, nem de fundos autónomos.
 
 11 - As operações a realizar pelo Fundo são precedidas de uma análise de risco, a realizar pela sociedade gestora, dos elementos essenciais da operação, designadamente o respetivo montante, prazo, definição das entidades beneficiárias da operação a garantir, condições da garantia a conceder e respetiva sinistralidade estimada numa base plurianual.
+
+12 - Os montantes garantidos nos termos da alínea e) do n.º 1 não são considerados para efeitos dos limites previstos nos n.os 4 e 5.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111/2026 - Diário da República n.º 108/2026, Série I de 2026-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2026-1129514951), em vigor a partir de 2026-06-06.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2022 - Diário da República n.º 8/2022, Série I de 2022-01-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2022-177528433), em vigor a partir de 2022-01-13
 
