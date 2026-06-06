@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Desmaterialização
 
-1 - A atribuição do SSM, nas suas diferentes fases de validação, é efetuada através do Portal Único de Serviços Digitais - o gov.pt.
+1 - A atribuição do SSM, nas suas diferentes fases de validação, é efetuada através do Portal Único de Serviços Digitais - gov.pt, pelo beneficiário ou por intermediário autorizado que atue em nome e por conta daquele, nos termos do artigo 5.º
 
 2 - O estabelecido no número anterior concretiza-se, nomeadamente através da:
 
@@ -21,3 +21,5 @@ g) Verificação e tratamento de situações de não conformidade na atribuiçã
 h) Recurso a informação e dados pessoais, tais como a residência fiscal, número de identificação fiscal, que existam nas bases de dados da Administração Pública, mediante consentimento do respetivo titular, o qual é dado através de um mecanismo de interoperabilidade a definir na portaria a que se refere o n.º 1 do artigo seguinte.
 
 3 - Para os procedimentos previstos no presente diploma, devem ser utilizados mecanismos de autenticação segura, incluindo o Cartão de Cidadão e a Chave Móvel Digital.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2026 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/lei/23-2026-1128264720), em vigor a partir de 2026-06-06.

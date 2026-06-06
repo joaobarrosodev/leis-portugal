@@ -14,4 +14,10 @@ d) Gerir, na sua totalidade, os pedidos coletivos, definidos na portaria que cri
 
 3 - O período de transição vigora até 30 de junho de 2026, podendo ser prorrogado por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças, da reforma do Estado e das infraestruturas.
 
+4 - Enquanto não estiverem integralmente disponibilizadas na plataforma eletrónica todas as funcionalidades previstas no presente decreto-lei, a entidade gestora garante mecanismos alternativos de tramitação e processamento dos pedidos de SSM relativamente às funcionalidades ainda não implementadas.
+
+5 - Findo o período de transição previsto nos números anteriores, e por um período adicional de um ano, a tramitação dos pedidos de SSM é assegurada, em paralelo e mediante opção do beneficiário, pela plataforma eletrónica e pela entidade prestadora do serviço de pagamento definida na alínea d) do artigo 2.º, ou por outra entidade designada para o efeito que assegure capacidade técnica, logística e de atendimento equivalente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2026 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/lei/23-2026-1128264720), em vigor a partir de 2026-06-06.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1-A/2026 - Diário da República n.º 3/2026, Suplemento, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-a-2026-998824792), em vigor a partir de 2026-01-07

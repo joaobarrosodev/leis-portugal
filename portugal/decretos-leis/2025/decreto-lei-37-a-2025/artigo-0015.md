@@ -14,4 +14,10 @@ c) Não realização da viagem.
 
 4 - Após o decurso do prazo previsto no número anterior, o incumprimento torna-se definitivo, competindo à Administração Tributária e Aduaneira (AT), nos termos do Código de Procedimento e de Processo Tributário, a promoção da cobrança coerciva da dívida, servindo de título executivo a certidão de dívida emitida para o efeito pela entidade gestora, submetida através da plataforma eletrónica da AT, disponível no Portal das Finanças, ou por via eletrónica, da qual constam os elementos referidos no artigo 163.º do referido Código.
 
+5 - A regularidade da situação tributária e contributiva do beneficiário perante a Autoridade Tributária e Aduaneira e a Segurança Social não constitui condição de atribuição e pagamento do SSM, não podendo a respetiva falta fundamentar a devolução, reposição ou cobrança coerciva de montantes pagos a esse título, nem ser qualificada como incumprimento ou violação do disposto no presente decreto-lei.
+
+6 - Quando o pedido tenha sido apresentado por intermediário autorizado em representação do beneficiário e o montante do SSM tenha sido pago a essa entidade, a obrigação de devolução recai sobre a entidade que recebeu o pagamento, sem prejuízo da responsabilidade civil, contraordenacional ou penal a que haja lugar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2026 - Diário da República n.º 105/2026, Série I de 2026-06-01](https://diariodarepublica.pt/dr/detalhe/lei/23-2026-1128264720), em vigor a partir de 2026-06-06.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1-A/2026 - Diário da República n.º 3/2026, Suplemento, Série I de 2026-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-a-2026-998824792), em vigor a partir de 2026-01-07
