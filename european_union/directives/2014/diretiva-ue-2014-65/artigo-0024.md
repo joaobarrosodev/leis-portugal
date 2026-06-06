@@ -8,6 +8,30 @@ Uma empresa de investimento compreende os instrumentos financeiros que oferece o
 
 3. Todas as informações, incluindo as comunicações comerciais, enviadas pelas empresas de investimento aos seus clientes ou clientes potenciais devem ser corretas e claras e não induzir em erro. As comunicações comerciais devem ser claramente identificadas como tal.
 
+3-A. Os estudos produzidos por empresas de investimento ou por terceiros e utilizados por empresas de investimento, pelos seus clientes ou potenciais clientes, ou a estes distribuídos, devem ser corretos, claros e não induzir em erro. Os estudos devem ser claramente identificados como tal ou em termos análogos, desde que sejam respeitadas todas as condições aplicáveis aos estudos previstas no Regulamento Delegado (UE) 2017/565 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0013)).
+
+3-B. As empresas de investimento que prestam serviços de gestão de carteiras ou outros serviços de investimento ou serviços auxiliares devem garantir que os estudos que distribuem aos clientes ou aos potenciais clientes e que foram pagos, total ou parcialmente, por um emitente apenas serão designados como «estudos patrocinados por emitentes» se forem produzidos em conformidade com o código de conduta da UE para os estudos patrocinados por emitentes referidos no n.º 3-C.
+
+3-C. A ESMA elabora projetos de normas técnicas de regulamentação destinadas a criar um código de conduta da UE para os estudos patrocinados por emitentes. Esse código de conduta deve prever normas de independência e objetividade e especificar procedimentos e medidas que garantam a identificação, prevenção e divulgação de conflitos de interesses.
+
+Ao elaborar as normas técnicas de regulamentação relativas ao código de conduta da UE para os estudos patrocinados por emitentes, a ESMA deve ter em conta o conteúdo e os parâmetros dos códigos de conduta para os estudos patrocinados por emitentes que tenham sido previstos a nível nacional antes da data de aplicação das normas técnicas de regulamentação, especialmente quando esses códigos tenham sido amplamente subscritos e respeitados. A ESMA deve ter igualmente em conta, se for caso disso, as obrigações e normas pertinentes em matéria de recomendações de investimento previstas no artigo 20.º do Regulamento (UE) n.º 596/2014.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 5 de dezembro de 2025.
+
+É delegado na Comissão o poder de complementar a presente diretiva através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, em conformidade com os artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+O código de conduta da UE para os estudos patrocinados por emitentes deve ser disponibilizado ao público no sítio Web da ESMA.
+
+A ESMA deve avaliar pelo menos de cinco em cinco anos após a adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, se é necessário alterar o código de conduta da UE para os estudos patrocinados por emitentes, devendo, nesse caso, apresentar à Comissão projetos de normas técnicas de regulamentação.
+
+Os Estados-Membros devem garantir que as empresas de investimento que produzem ou distribuem estudos patrocinados por emitentes dispõem de mecanismos organizativos para assegurar que esses estudos são produzidos em conformidade com o código de conduta da UE para os estudos patrocinados por emitentes e que cumprem o disposto nos n.^os^ 3-A, 3-B e 3-E.
+
+3-D. Os Estados-Membros devem assegurar que qualquer emitente pode apresentar os seus estudos patrocinados por emitentes, conforme referido no n.º 3-B do presente artigo, ao organismo de recolha competente, na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0014)).
+
+Ao apresentar tais estudos ao organismo de recolha, o emitente deve assegurar que são acompanhados de metadados que atestem a conformidade das informações com o código de conduta da UE para os estudos patrocinados por emitentes. Esses estudos não devem ser considerados informações regulamentares na aceção da Diretiva 2004/109/CE nem estudos de investimento na aceção desta diretiva, e não devem estar sujeitos ao mesmo nível de controlo regulamentar que as informações regulamentares ou estudos de investimento.
+
+3-E. Os estudos designados como «estudos patrocinados por emitentes» devem indicar, na primeira página, de forma clara e visível, que foram elaborados em conformidade com o código de conduta da UE para os estudos patrocinados por emitentes. Quaisquer outros materiais de estudos pagos total ou parcialmente pelo emitente, mas que não tenham sido elaborados em conformidade com esse código de conduta da UE para os estudos patrocinados por emitentes, são qualificados de comunicação comercial.
+
 4.
 
 Devem ser prestadas atempadamente informações adequadas aos clientes ou clientes potenciais relativas à empresa de investimento e aos seus serviços, aos instrumentos financeiros e às estratégias de investimento propostas, aos locais de execução e a todos os custos e despesas relacionadas. Essas informações devem incluir os seguintes elementos:
@@ -72,17 +96,33 @@ O pagamento ou a prestação que possibilite ou seja necessário para a prestaç
 
 9-A)
 
-Os Estados-Membros asseguram que a prestação de serviços de estudos por terceiros a empresas de investimento que prestam serviços de gestão de carteiras ou outros serviços de investimento ou auxiliares a clientes seja considerada como cumprindo as obrigações previstas no n.º 1, se:
+A prestação de serviços de estudos por terceiros a uma empresa de investimento que presta serviços de gestão de carteiras ou outros serviços de investimento ou auxiliares a clientes deve ser considerada como cumprindo as obrigações previstas no n.º 1, se:
 
-a) Antes da prestação de serviços de execução ou de estudos, tiver sido celebrado um acordo entre a empresa de investimento e o prestador de serviços de estudos, identificando a parte de eventuais custos combinados ou pagamentos conjuntos que diz respeito a serviços de execução e de estudo que pode ser atribuída à investigação;
+a) Tiver sido celebrado um acordo entre a empresa de investimento e o terceiro prestador de serviços de execução e de estudos a fim de definir uma metodologia de remuneração, incluindo a forma como o custo total dos estudos é geralmente tido em conta na determinação dos encargos totais dos serviços de investimento;
 
-b) A empresa de investimento informar os seus clientes sobre os pagamentos conjuntos a terceiros prestadores de serviços de estudos relativos a serviços de execução e estudos efetuados; e
+b) A empresa de investimento informar os seus clientes se opta por pagar os serviços de execução e estudos conjunta ou separadamente, e lhes disponibilizar a sua política em matéria de pagamentos para serviços de execução e de estudos, incluindo o tipo de informações que podem ser disponibilizadas em função do método de pagamento escolhido pela empresa e, se for caso disso, a forma como a empresa de investimento previne ou gere conflitos de interesses nos termos do artigo 23.º quando aplica um método de pagamento conjunto para serviços de execução e estudos;
 
-c) O estudo para o qual existem custos combinados ou o pagamento conjunto é efetuado disserem respeito a emitentes cuja capitalização bolsista nos 36 meses anteriores à realização do estudo não tenha excedido mil milhões de EUR, com base em cotações de fim de exercício no que respeita aos anos em que estão ou estiveram cotadas, ou nos capitais próprios para os exercícios em que não estão ou não estiveram cotadas.
+c) A empresa de investimento avaliar anualmente a qualidade, a facilidade de utilização e o valor dos estudos utilizados, bem como a capacidade dos estudos utilizados para contribuir para melhores decisões de investimento; A ESMA pode elaborar orientações para as empresas de investimento com vista à realização dessas avaliações;
+
+d) Caso a empresa de investimento opte por pagar separadamente os serviços de execução e de estudos por terceiros, a prestação de estudos por terceiros a empresas de investimento é recebida em troca de:
+
+i) pagamentos diretos pela empresa de investimento a partir dos seus recursos próprios, ou
+
+ii) pagamentos a partir de uma conta de pagamento separada destinada aos estudos controlada pela empresa de investimento.
 
 Para efeitos do presente artigo, entende-se que o estudo abrange os materiais ou os serviços de estudos relativos a um ou vários instrumentos financeiros ou a outros ativos, ou os emitentes ou potenciais emitentes de instrumentos financeiros, ou que abrange conteúdos ou serviços que estão estreitamente relacionados com um determinado setor ou mercado, de tal modo que contribuam para formar opiniões sobre instrumentos financeiros, ativos ou emitentes nesse setor ou mercado.
 
 O estudo compreende igualmente conteúdos ou serviços que recomendam ou sugerem, explícita ou implicitamente, uma estratégia de investimento e oferecem um parecer fundamentado sobre o valor ou preço presente ou futuro dos instrumentos financeiros ou ativos, ou de outro modo contêm uma análise e pontos de vista originais e elaboram conclusões com base em informações novas ou existentes, que podem ser utilizadas para formular uma estratégia de investimento e ser pertinentes e capazes de acrescentar valor às decisões tomadas pela empresa de investimento em nome dos clientes que pagam os estudos em causa.
+
+Para efeitos do presente artigo, os comentários sobre as atividades de negociação e outros serviços de consultoria comercial personalizados intrinsecamente ligados à execução de uma transação de instrumentos financeiros não são considerados estudos.
+
+Caso uma empresa de investimento receba estudos de um prestador de serviços de estudos que não esteja envolvido em serviços de execução e não faça parte de um grupo de serviços financeiros que inclua uma empresa de investimento que preste serviços de execução ou corretagem, considera-se que a prestação desses estudos à empresa de investimento cumpre as obrigações previstas no n.º 1. Nesses casos, a empresa de investimento deve cumprir o requisito previsto no primeiro parágrafo, alínea c) do presente número.
+
+Sempre que tenham conhecimento dos custos totais imputáveis aos estudos efetuados por terceiros que lhes tenham sido prestados, as empresas de investimento devem manter um registo para o efeito. Mediante pedido, essas informações devem ser disponibilizadas anualmente aos clientes da empresa de investimento.
+
+Até 5 de dezembro de 2028, a ESMA elabora um relatório com uma avaliação exaustiva da evolução do mercado no que diz respeito aos estudos na aceção do presente artigo. Essa avaliação incluirá, pelo menos, a cobertura, pelos estudos, das empresas cotadas, a evolução dos custos e a qualidade desses estudos, o impacto dos pagamentos conjuntos na qualidade de execução, a percentagem de pagamentos separados e conjuntos efetuados pelas empresas de investimento a terceiros prestadores de serviços de execução e de estudos e o nível de satisfação da procura de estudos por parte dos investidores e outros compradores.
+
+Com base nesse relatório, a Comissão pode, se for caso disso, apresentar ao Parlamento Europeu e ao Conselho uma proposta legislativa relativa a alterações das regras em matéria de estudos previstas na presente diretiva.
 
 10. Uma empresa de investimento que preste serviços de investimento a clientes deve assegurar que o seu pessoal não é remunerado nem o seu desempenho avaliado de forma a entrar em conflito com a sua obrigação de atuar no interesse dos seus clientes. Em particular, não deve tomar medidas relativas a remuneração, objetivos de vendas ou de outro tipo suscetíveis de criar um incentivo ao seu pessoal a recomendar um determinado instrumento financeiro a um cliente não profissional, quando a empresa de investimento poderia propor um instrumento financeiro diferente que melhor correspondesse às necessidades desse cliente.
 

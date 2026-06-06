@@ -46,7 +46,7 @@ c) Os contratos de derivados referidos no Anexo I, secção C, ponto 10, que tê
 
 11) «Cliente não profissional»: um cliente que não é um cliente profissional;
 
-12) «Mercado de PME em crescimento»: um MTF registado como um mercado de PME em crescimento, nos termos do artigo 33.º;
+12) «Mercado de PME em crescimento» — um MTF, ou um segmento de um MTF, registado como mercado de PME em crescimento, nos termos do artigo 33.º;
 
 13) «Pequenas e médias empresas»: para efeitos de aplicação da presente diretiva, as empresas que tenham uma capitalização bolsista média inferior a 200 000 000 EUR com base nas cotações finais dos três anos civis anteriores;
 
@@ -84,15 +84,15 @@ c) Valor médio dos diferenciais, quando disponível;
 
 27) «Instituição de crédito»: uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013;
 
-28) «Sociedade gestora de OICVM»: uma sociedade gestora, tal como definida no artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c1fd976a-e87e-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0004));
+28) «Sociedade gestora de OICVM»: uma sociedade gestora, tal como definida no artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0004));
 
 29) «Agente vinculado»: uma pessoa singular ou coletiva que, sob a responsabilidade total e incondicional de uma única empresa de investimento em cujo nome atua, promove serviços de investimento e/ou serviços auxiliares junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros ou presta um aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos ou serviços financeiros;
 
 30) «Sucursal»: um local de atividade distinto da sede que faz parte de uma empresa de investimento, desprovido de personalidade jurídica e que presta serviços e/ou exerce atividades de investimento e que pode também executar serviços auxiliares relativamente aos quais a empresa de investimento obteve uma autorização; todos os locais de atividade instalados no mesmo Estado-Membro por uma empresa de investimento com sede noutro Estado-Membro serão considerados como uma única sucursal;
 
-31) «Participação qualificada»: a detenção, numa empresa de investimento, de uma participação direta ou indireta que represente pelo menos 10 % do capital ou dos direitos de voto previstos nos artigos 9.º e 10.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/c1fd976a-e87e-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0005)), tendo em conta as condições relativas à sua agregação estabelecidas no artigo 12.º, n.^os^ 4 e 5, dessa diretiva, ou que permita exercer uma influência significativa na gestão da empresa de investimento objeto da participação;
+31) «Participação qualificada»: a detenção, numa empresa de investimento, de uma participação direta ou indireta que represente pelo menos 10 % do capital ou dos direitos de voto previstos nos artigos 9.º e 10.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0005)), tendo em conta as condições relativas à sua agregação estabelecidas no artigo 12.º, n.^os^ 4 e 5, dessa diretiva, ou que permita exercer uma influência significativa na gestão da empresa de investimento objeto da participação;
 
-32) «Empresa-mãe»: uma empresa-mãe na aceção do artigo 2.º, ponto 9, e do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/c1fd976a-e87e-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0006));
+32) «Empresa-mãe»: uma empresa-mãe na aceção do artigo 2.º, ponto 9, e do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0006));
 
 33) «Filial»: uma empresa filial na aceção do artigo 2.º, ponto 10, e do artigo 22.º da Diretiva 2013/34/UE, incluindo qualquer empresa filial de uma empresa filial da empresa-mãe de que essa empresa depende em última instância;
 
@@ -126,7 +126,7 @@ c) Elevadas taxas de mensagens intradiárias constituídas por ordens, ofertas d
 
 42) «Venda cruzada»: a oferta de um serviço de investimento juntamente com um outro serviço ou produto como parte de um pacote ou como condição para a obtenção do mesmo acordo ou pacote;
 
-►C1 43) «Depósito estruturado»: um depósito tal como definido no artigo 2.º, n.º 1, ponto 3), da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho**◄** ([^7^](http://publications.europa.eu/resource/cellar/c1fd976a-e87e-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0007)), que é totalmente reembolsável no vencimento, em condições tais que os juros ou prémios serão pagos, ou estão em risco, de acordo com uma fórmula que envolve fatores tais como:
+►C1 43) «Depósito estruturado»: um depósito tal como definido no artigo 2.º, n.º 1, ponto 3), da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho**◄** ([^7^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0007)), que é totalmente reembolsável no vencimento, em condições tais que os juros ou prémios serão pagos, ou estão em risco, de acordo com uma fórmula que envolve fatores tais como:
 
 a) Um índice ou uma combinação de índices, com exclusão de depósitos com taxa variável cujo retorno está diretamente ligado a um índice de taxa de juro tal como a Euribor ou a Libor;
 
@@ -178,7 +178,7 @@ b) No caso dos mercados regulamentados: o Estado-Membro onde se situa a sede est
 
 58) «Produto energético grossista»: produtos energéticos grossistas tal como definidos no artigo 2.º, ponto 4, do Regulamento (UE) n.º 1227/2011;
 
-59) «Derivados de mercadorias agrícolas»: contratos de derivados relacionados com produtos enumerados no artigo 1.º e no anexo I, partes I a XX e XXIV/1, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c1fd976a-e87e-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0008)), bem como com produtos enumerados no anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c1fd976a-e87e-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0009));
+59) «Derivados de mercadorias agrícolas»: contratos de derivados relacionados com produtos enumerados no artigo 1.º e no anexo I, partes I a XX e XXIV/1, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0008)), bem como com produtos enumerados no anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0009));
 
 60) «Emitente soberano», qualquer uma das seguintes entidades que emita instrumentos de dívida:
 

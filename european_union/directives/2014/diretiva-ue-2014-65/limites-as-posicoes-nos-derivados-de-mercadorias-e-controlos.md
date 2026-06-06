@@ -30,7 +30,7 @@ A ESMA apresenta à Comissão os projetos de normas técnicas de regulamentaçã
 
 3.
 
-A ESMA elabora uma lista dos derivados de mercadorias críticos ou significativos a que se refere o n.º 1 e um projeto de normas técnicas de regulamentação para determinar a metodologia de cálculo que as autoridades competentes devem aplicar ao estabelecer os limites mensais às posições à vista e outros limites mensais às posições de derivados de mercadorias objeto de liquidação física ou monetária, com base nas características do instrumento derivado pertinente.
+[**►C6**](http://publications.europa.eu/resource/celex/32021L0338R%2802%29) A ESMA elabora uma lista dos derivados de mercadorias críticos ou significativos a que se refere o n.º 1 e um projeto de normas técnicas de regulamentação para determinar a metodologia de cálculo que as autoridades competentes devem aplicar ao estabelecer os limites mensais às posições do mês à vista e outros limites mensais às posições de derivados de mercadorias objeto de liquidação física ou monetária, com base nas características do instrumento derivado pertinente.**◄**
 
 Ao elaborar a lista de derivados de mercadorias agrícolas e os derivados de mercadorias críticos ou significativos a que se refere o n.º 1, a ESMA deve ter em conta os seguintes fatores:
 

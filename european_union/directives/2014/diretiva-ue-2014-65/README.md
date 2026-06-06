@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-01-09 | DIRETIVA (UE) 2023/2864 |
 | 2024-03-28 | DIRETIVA (UE) 2024/790 |
 | 2025-01-17 | DIRETIVA (UE) 2022/2556 |
+| 2026-06-06 | DIRETIVA (UE) 2024/2811 |

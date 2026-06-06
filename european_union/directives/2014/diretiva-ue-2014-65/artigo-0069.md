@@ -2,7 +2,9 @@
 
 1. As autoridades competentes são dotadas de todos os poderes de supervisão, incluindo poderes de investigação e de imposição de medidas corretivas, necessários para o cumprimento das respetivas funções nos termos da presente diretiva e do Regulamento (UE) n.º 600/2014.
 
-2. Os poderes referidos no n.º 1 incluem, pelo menos, poderes para:
+2.
+
+Os poderes referidos no n.º 1 incluem, pelo menos, poderes para:
 
 a) Ter acesso a qualquer documento ou outros dados, independentemente da forma, que a autoridade competente considere que pode ser relevante para o exercício das suas funções e a receber ou obter uma cópia do mesmo;
 
@@ -44,7 +46,13 @@ s) Suspender a comercialização ou venda de instrumentos financeiros ou depósi
 
 t) Suspender a comercialização ou venda de instrumentos financeiros ou depósitos estruturados sempre que a empresa de investimento não tenha desenvolvido ou aplicado um processo de aprovação efetiva do produto ou não tenha, de outra forma, logrado cumprir o disposto no artigo 16.º, n.º 3, da presente diretiva;
 
-u) Exigir a saída de uma pessoa singular do conselho de administração de uma empresa de investimento ou de um operador de mercado.
+u) Exigir a saída de uma pessoa singular do conselho de administração de uma empresa de investimento ou de um operador de mercado;
+
+v) Tomar todas as medidas necessárias para verificar se as empresas de investimento dispõem de disposições organizativas para assegurar que os estudos patrocinados por emitentes que produzem ou distribuem cumprem o código de conduta da UE para os estudos patrocinados por emitentes;
+
+w) Suspender a distribuição pelas empresas de investimento de quaisquer estudos patrocinados por emitentes que não sejam realizados em conformidade com o código de conduta da UE para os estudos patrocinados por emitentes;
+
+x) Caso um estudo designado como «estudo patrocinado por emitentes» e distribuído por empresas de investimento não seja produzido em conformidade com o código de conduta da UE para os estudos patrocinados por emitentes, emitir alertas para informar o público de que esse estudo não foi realizado em conformidade com o código de conduta da UE para os estudos patrocinados por emitentes.
 
 Até [**►M3**](http://publications.europa.eu/resource/celex/32016L1034) 3 de julho de 2017**◄**, os Estados-Membros comunicam à Comissão e à ESMA as disposições legislativas, regulamentares e administrativas que transpõem os n.^os^ 1 e 2. Os Estados-Membros comunicam à Comissão e à ESMA, sem demora injustificada, qualquer alteração subsequente dessas regras.
 

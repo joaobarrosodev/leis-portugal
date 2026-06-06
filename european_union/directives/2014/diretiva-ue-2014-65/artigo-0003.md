@@ -18,7 +18,7 @@ iii) sucursais de empresas de investimento ou de instituições de crédito auto
 
 iv) organismos de investimento coletivo autorizados ao abrigo da lei de um Estado-Membro a comercializar unidades de participação junto do público e dos gestores desses organismos, ou
 
-v) sociedades de investimento de capital fixo, na aceção do artigo 17.º, n.º 7, da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c1fd976a-e87e-11ef-b5e9-01aa75ed71a1.0019.02/DOC_1#E0003)), cujos títulos estejam cotados ou sejam negociados num mercado regulamentado num Estado-Membro; ou
+v) sociedades de investimento de capital fixo, na aceção do artigo 17.º, n.º 7, da Diretiva 2012/30/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0020.03/DOC_2#E0003)), cujos títulos estejam cotados ou sejam negociados num mercado regulamentado num Estado-Membro; ou
 
 d) Prestem serviços de investimento exclusivamente em mercadorias, licenças de emissão e/ou derivados destas últimas exclusivamente para efeitos de cobertura de riscos comerciais dos seus clientes, quando esses clientes forem exclusivamente empresas de eletricidade locais definidas no artigo 2.º, ponto 35, da Diretiva 2009/72/CE e/ou empresas de gás natural definidas no artigo 2.º, ponto 1, da Diretiva 2009/73/CE, e desde que esses clientes detenham conjuntamente 100 % do capital ou dos direitos de voto dessas pessoas, exerçam conjuntamente o controlo e estejam isentos ao abrigo do artigo 2.º, n.º 1, alínea j), da presente diretiva, caso prestem eles próprios esses serviços de investimento; ou
 
