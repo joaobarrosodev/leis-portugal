@@ -40,6 +40,6 @@ b) Sempre que uma empresa de investimento não possa determinar, numa base *ex a
 
 c) Pelo menos uma vez por ano, desde que receba incentivos (contínuos) em relação aos serviços de investimento prestados aos clientes em causa, a empresa de investimento deve informar os seus clientes, numa base individual, sobre o montante efetivo dos pagamentos ou benefícios recebidos ou pagos. Os benefícios não monetários não significativos podem ser descritos de forma genérica.
 
-Ao aplicarem estas exigências, as empresas de investimento devem ter em conta as regras em matéria de custos e encargos estabelecidas no artigo 24.º, n.º 4, alínea c), da Diretiva 2014/65/UE e no artigo 50.º do Regulamento Delegado (UE) 2017/565 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/23de679b-5f6f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0008)).
+Ao aplicarem estas exigências, as empresas de investimento devem ter em conta as regras em matéria de custos e encargos estabelecidas no artigo 24.º, n.º 4, alínea c), da Diretiva 2014/65/UE e no artigo 50.º do Regulamento Delegado (UE) 2017/565 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/b9f2e5d4-9076-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0008)).
 
 Quando mais empresas estão envolvidas num canal de distribuição, cada empresa de investimento que preste um serviço de investimento ou auxiliar deve cumprir as suas obrigações de divulgação de informações aos seus clientes.

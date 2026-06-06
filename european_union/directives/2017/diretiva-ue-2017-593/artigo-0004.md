@@ -6,7 +6,7 @@ Os Estados-Membros devem requerer às empresas de investimento que, aquando da r
 
 a) Um banco central;
 
-b) Uma instituição de crédito autorizada nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/23de679b-5f6f-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0005));
+b) Uma instituição de crédito autorizada nos termos da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b9f2e5d4-9076-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 c) Um banco autorizado num país terceiro;
 
