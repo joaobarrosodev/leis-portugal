@@ -58,47 +58,29 @@ aa) A utilização de máquinas motorizadas nos trabalhos e outras atividades qu
 
 bb) [Revogada.]
 
-cc) A realização, nos territórios rurais, quando se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», de trabalhos com recurso a motorroçadoras, corta-matos e destroçadores, ou todos os equipamentos com escape sem dispositivo tapa-chamas, equipamentos de corte, como motosserras ou rebarbadoras, ou a operação de métodos mecânicos que, na sua ação com os elementos minerais ou artificiais, gerem faíscas ou calor, em violação do disposto no n.º 2 do artigo 69.º, ou em incumprimento das condições estabelecidas para as exceções previstas nos n.ºs 3 e 4 do mesmo artigo.
+cc) A realização, nos territórios rurais, quando se verifique um nível de perigo de incêndio rural 'muito elevado' ou 'máximo', de trabalhos com recurso a motorroçadoras, corta-matos e destroçadores, ou todos os equipamentos com escape sem dispositivo tapa-chamas, equipamentos de corte, como motosserras ou rebarbadoras, ou a operação de métodos mecânicos que, na sua ação com os elementos minerais ou artificiais, gerem faíscas ou calor, em violação do disposto no n.º 2 do artigo 69.º, ou em incumprimento das condições estabelecidas para as exceções previstas nos n.ºs 3 e 4 do mesmo artigo.
 
-2 - As contraordenações previstas no número anterior são puníveis com as seguintes coimas:
+2 - As contraordenações previstas no número anterior são puníveis nos termos da Lei-Quadro das Contraordenações Ambientais, aprovada pela Lei n.º 50/2006, de 29 de agosto, com a seguinte classificação:
 
-a) No caso das contraordenações previstas nas alíneas f), s) e u) do número anterior, qualificadas como leves, coima de valor entre:
+a) No caso das contraordenações previstas nas alíneas f), s) e u) do número anterior, qualificadas como leves;
 
-i) (euro) 150 e (euro) 1500, no caso de pessoas singulares; e
+b) No caso das contraordenações previstas nas alíneas a) a e), g), j) a l), n), o), r), w), y) a aa) e cc) do número anterior, qualificadas como graves;
 
-ii) (euro) 500 e (euro) 5000, no caso de pessoas coletivas;
-
-b) No caso das contraordenações previstas nas alíneas a) a e), g), j) a l), n), o), r), w) e y) a aa) e cc) do número anterior, qualificadas como graves, coima de valor entre:
-
-i) (euro) 500 (euro) e (euro) 5000, no caso de pessoas singulares; e
-
-ii) (euro) 2500 (euro) e (euro) 25 000, no caso de pessoas coletivas;
-
-c) No caso das contraordenações previstas nas alíneas h), i), m), p), q), t), v) e x) do número anterior, qualificadas como muito graves, coima de valor entre:
-
-i) (euro) 2500 e (euro) 25 000, no caso de pessoas singulares; e
-
-ii) (euro) 12 500 (euro) e (euro) 125 000, no caso de pessoas coletivas.
+c) No caso das contraordenações previstas nas alíneas h), i), m), p), q), t), v) e x) do número anterior, qualificadas como muito graves;
 
 3 - A tentativa é punível nas contraordenações qualificadas como «muito graves» e «graves», nos termos das alíneas b) e c) do número anterior.
 
-4 - A negligência é sempre punível, sendo os limites mínimos e máximos da respetiva coima reduzidos a metade.
+4 - [Revogado.]
 
-5 - No caso das contraordenações qualificadas como muito graves ou graves, nos termos das alíneas b) e c) do n.º 2, podem ser estabelecidas as seguintes sanções acessórias:
+5 - No caso das contraordenações qualificadas como muito graves ou graves, nos termos das alíneas b) e c) do n.º 2, podem ser estabelecidas as sanções acessórias previstas na Lei-Quadro das Contraordenações Ambientais.
 
-a) Perda a favor do Estado dos objetos pertencentes ao agente e que se encontrem na causa ou origem da infração ou estavam destinados a servir para a prática de uma contraordenação, ou que por esta foram produzidos;
+6 - [Revogado.]
 
-b) Interdição de exercer a profissão ou atividades relacionadas com a contraordenação, cujo exercício dependa de título público ou de autorização ou homologação de autoridade pública;
+7 - [Revogado.]
 
-c) Privação do direito a subsídio ou benefício outorgado por entidades ou serviços públicos;
+8 - O incumprimento das restrições e condicionamentos determinados pelo CCON e difundidos nos termos dos n.ºs 5 e 7 do artigo 43.º é punido como contraordenação ambiental leve, nos termos da Lei-Quadro das Contraordenações Ambientais, se contraordenação mais grave não couber por força de outra disposição legal.
 
-d) Suspensão de autorizações, licenças ou alvarás.
-
-6 - As sanções referidas no número anterior têm a duração máxima de dois anos contados a partir da decisão condenatória definitiva.
-
-7 - Para efeitos do disposto na alínea c) do n.º 5, a entidade decisora comunica a decisão, no prazo de 10 dias, à comissão de coordenação e desenvolvimento regional competente, para efeitos de notificação das entidades públicas responsáveis pela concessão de subsídios ou benefícios, tendo em vista a aplicação da sanção.
-
-8 - O incumprimento das restrições e condicionamentos determinados pelo CCON e difundidos nos termos dos n.ºs 5 e 7 do artigo 43.º é punido como contraordenação leve, nos termos da alínea a) do n.º 2, se contraordenação mais grave não couber por força de outra disposição legal.
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 18/2026 - Diário da República n.º 86/2026, Série I de 2026-05-05](https://diariodarepublica.pt/dr/detalhe/lei/18-2026-1103945165), em vigor a partir de 2026-06-06, com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15.
 

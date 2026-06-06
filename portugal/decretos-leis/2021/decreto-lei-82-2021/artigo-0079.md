@@ -1,8 +1,8 @@
 ###### Artigo 79.º — Norma transitória
 
-1 - Os planos municipais de defesa da floresta contra incêndios em vigor produzem efeitos até 31 de dezembro de 2024, sendo substituídos pelos programas sub-regionais de ação e programas municipais de execução previstos no presente decreto-lei.
+1 - Os planos municipais de defesa da floresta contra incêndios em vigor produzem efeitos até 31 de dezembro de 2026, sendo substituídos pelos programas sub-regionais de ação e programas municipais de execução previstos no presente decreto-lei.
 
-2 - Os planos municipais de defesa da floresta contra incêndios cujo período de vigência tenha terminado até 31 de dezembro de 2021, mantêm-se em vigor até 31 de dezembro de 2024, sem prejuízo da sua atualização ou da sua revogação pelos programas sub-regionais de ação e por programas municipais de execução de gestão integrada de fogos rurais.
+2 - Os planos municipais de defesa da floresta contra incêndios cujo período de vigência tenha terminado até 2021 mantêm-se em vigor até 31 de dezembro de 2026, sem prejuízo da sua atualização ou da sua revogação pelos programas sub-regionais de ação e por programas municipais de execução de gestão integrada de fogos rurais.
 
 3 - Os programas sub-regionais de ação a aprovar ao abrigo do presente decreto-lei integram as disposições dos planos municipais de defesa da floresta contra incêndios em vigor ou com proposta de atualização submetida a parecer vinculativo do ICNF, I. P., à data do início da sua elaboração, salvo as que se mostrem incompatíveis com as orientações do programa regional de ação aplicável.
 
@@ -27,6 +27,12 @@ b) No caso de solo rústico, todos os terrenos não incluídos na alínea anteri
 11 - A partir da data estabelecida no n.º 1, a vigência do programa municipal de execução previsto no presente decreto-lei constitui condição de acesso do município respetivo a benefícios ou subsídios outorgados por entidades ou serviços públicos nacionais ou europeus, bem como da celebração de contratos-programa, salvo se o município tiver procedido ao envio do projeto de programa municipal à comissão sub-regional respetiva, nos termos do n.º 3 do artigo 35.º, até ao primeiro dia do segundo mês anterior à referida data, sem que o projeto tenha sido devolvido para aperfeiçoamento, ou se o programa sub-regional tiver sido aprovado há menos de 60 dias.
 
 > Nota: [Diploma, Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056) 1. A retificação do disposto no n.º 1 do presente artigo produz efeitos a partir de 1 de janeiro de 2022. 2. A retificação do disposto nos n.ºs 5 e 6 do presente artigo produz efeitos a partir de 14 de outubro de 2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2026 - Diário da República n.º 73/2026, Série I de 2026-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2026-1085738182), com efeitos a partir de 2026-01-01 00:00:00.
+
+> Retificado pelo/a [Declaração de Retificação n.º 18/2025/1 - Diário da República n.º 56/2025, Série I de 2025-03-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2025-911693281), produz efeitos a partir de 2025-02-16
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 6/2025 - Diário da República n.º 29/2025, Série I de 2025-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2025-906913017), produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2023 - Diário da República n.º 136/2023, Série I de 2023-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2023-215647907), em vigor a partir de 2023-07-15, produz efeitos a partir de 2022-12-31
 
