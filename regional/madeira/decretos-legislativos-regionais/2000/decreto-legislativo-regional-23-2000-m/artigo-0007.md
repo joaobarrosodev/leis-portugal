@@ -5,3 +5,5 @@
 2 - Verificando-se, em iniciativa apresentada por grupos de cidadãos eleitores, a situação referida no número anterior, o Presidente da Assembleia Legislativa Regional notifica o representante desse grupo para que diga se mantém a iniciativa para vigorar somente a partir do ano económico seguinte, caso em que a iniciativa será admitida.
 
 3 - Os projectos de decreto legislativo regional e propostas de alteração definitivamente rejeitados não podem ser renovados na mesma sessão legislativa.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 10/2026/M - Diário da República n.º 108/2026, Série I de 2026-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2026-1129514958), em vigor a partir de 2026-06-06.
