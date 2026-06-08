@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-05-15 | Resolução do Conselho de Ministros n.º 81-A/2026 |
+| 2026-06-08 | Declaração de Retificação n.º 18/2026/1 |

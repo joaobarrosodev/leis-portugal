@@ -190,7 +190,9 @@ A área de transformação nas linhas de água corresponde a cerca de 157ha, sem
 
 i) Faixas de Gestão de Combustível - Rede Primária.
 
-A Rede Primária de Faixas de Gestão de Combustível abrange cerca de 829ha. Desta área, cerca de 35 % está ocupada por florestas de pinheiro bravo, cerca de 33 % é revestida por matos e cerca de 8 % por florestas de outros carvalhos. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+A Rede Primária de Faixas de Gestão de Combustível abrange cerca de 829ha. Desta área, cerca de 35 % está ocupada por florestas de pinheiro bravo, cerca de 33 % é revestida por matos e cerca de 8 % por florestas de outros carvalhos. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 ii) Faixas de Gestão de Combustível - Rede Secundária - Interface áreas edificadas.
 
@@ -200,7 +202,9 @@ Na área do PRGPTFT existem cerca de 116 áreas edificadas com enquadramento no 
 
 iii) Faixas de Gestão de Combustível - Rede Secundária - proteção a infraestruturas.
 
-As faixas de proteção à rede viária com cerca de 330ha, e as faixas de proteção à rede elétrica, com cerca de 175 ha, deverão ser reconvertidas nos termos do [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede secundária.
+As faixas de proteção à rede viária com cerca de 330ha, e as faixas de proteção à rede elétrica, com cerca de 175 ha, deverão ser reconvertidas nos termos do [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede secundária.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 iv) Outras Áreas Estratégicas de Gestão de Combustível.
 
@@ -235,7 +239,9 @@ iii) Intervenções na Rede Primária de Faixas de Gestão de Combustíveis, atr
 
 iv) Intervenções na interface de áreas edificadas, através de ações de gestão de combustíveis ou alteração do uso do solo, preferencialmente para agricultura. Na implementação de ações na interface de áreas edificadas, deve ser atendida a existência de financiamentos no âmbito da Medida programática do Programa de Transformação da Paisagem “Condomínios de Aldeia”;
 
-v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica), em cumprimento do [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril;
+v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica), em cumprimento do [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro;
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 vi) Intervenções em Outras Áreas Estratégicas de Gestão de Combustíveis (OAEGC) definidas no âmbito do PRGPTFT, que incluem áreas de silvicultura preventiva do pinheiro bravo, os mosaicos de gestão silvopastoril, áreas fundamentais de recuperação de galerias ripícolas e/ou instalação de carvalhais, bem como as áreas de gestão de matos.
 

@@ -234,7 +234,9 @@ iii) Intervenções na Rede primária de faixas de gestão de combustíveis, atr
 
 iv) Intervenções na interface de áreas edificadas através de ações para a reconversão do uso do solo. Esta ação prioritária corresponde a ações que estão programadas no PNA-SGIFR e à medida programática do PTP “Condomínios de Aldeia” através da implementação de usos agrícolas, florestais, silvopastoril, pastagens, para criação de orlas;
 
-v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica) em cerca de abrangendo 3.834 ha, em cumprimento do [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril.
+v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica) em cerca de abrangendo 3.834 ha, em cumprimento do [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 4.3.2 - Ações prioritárias nos Macrossistemas da Paisagem.
 

@@ -201,7 +201,9 @@ Nas áreas que coincidem com fundos de vale, numa extensão que totaliza cerca d
 
 i) Faixas de Gestão de Combustível - Rede Primária.
 
-A Rede Primária de Faixas de Gestão de Combustível engloba uma área que pode ser alvo de intervenções de transformação em cerca de 2.506 ha. Desta área, cerca de 24 % está ocupada por eucalipto, cerca de 35 % é revestida por matos e cerca de 32 % por pinheiro-bravo. A transformação nestas áreas segue o estabelecido no [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+A Rede Primária de Faixas de Gestão de Combustível engloba uma área que pode ser alvo de intervenções de transformação em cerca de 2.506 ha. Desta área, cerca de 24 % está ocupada por eucalipto, cerca de 35 % é revestida por matos e cerca de 32 % por pinheiro-bravo. A transformação nestas áreas segue o estabelecido no [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 ii) Faixas de Gestão de Combustível - Rede Secundária- Interface áreas edificadas e proteção de infraestruturas.
 
@@ -211,11 +213,15 @@ Pretende-se garantir o fecho da área tampão dos aglomerados contra a propagaç
 
 Na área do PRGPSLA existem cerca de 187 áreas edificadas com enquadramento no estabelecido na alínea b) do n.º 1 do artigo 3.º do [Decreto-Lei n.º 82/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163) de 13 de outubro, na sua redação atual. Algumas destas áreas, pela sua proximidade, podem ser agrupadas e ser alvo de uma única faixa envolvente contínua, garantindo coerência e consistência à intervenção. A área total da faixa envolvente destas áreas edificadas, com largura padrão de 100 m, perfaz cerca de 2 395 hectares.
 
-A Rede Secundária de Faixas de Gestão de Combustível integra as faixas de proteção à rede viária (cerca de 1.012 ha), e as faixas de proteção à rede elétrica (cerca de 520 ha), as quais deverão ser reconvertidas nos termos do [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede secundária.
+A Rede Secundária de Faixas de Gestão de Combustível integra as faixas de proteção à rede viária (cerca de 1.012 ha), e as faixas de proteção à rede elétrica (cerca de 520 ha), as quais deverão ser reconvertidas nos termos do [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede secundária.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 iii) Áreas Estratégicas de Mosaicos de Gestão de Combustível.
 
-As áreas estratégicas de mosaicos de gestão de combustível, abrangem cerca de 4.507 ha, e são atualmente ocupadas maioritariamente por matos (46 %), florestas de pinheiro-bravo (35 %) e florestas de eucalipto (8 %). Prevê-se a reconversão de usos em cerca de 47 % da área, sendo 33 % para sistemas florestais de proteção (dos quais 20 % serão a reconverter progressivamente), 5 % para mosaicos agro silvo pastoris, 4 % para pastagens, 4 % para galerias ripícolas e 1 % para sistemas agrícolas. Nestas áreas mantêm-se 22 % como floresta de produção (pinheiro-bravo e outras resinosas), que terá que ser gerida, 26 % de matos e 5 % de florestas de conservação. A transformação destas áreas deverá ter em consideração o disposto no [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas áreas estratégicas de mosaicos de gestão de combustível.
+As áreas estratégicas de mosaicos de gestão de combustível, abrangem cerca de 4.507 ha, e são atualmente ocupadas maioritariamente por matos (46 %), florestas de pinheiro-bravo (35 %) e florestas de eucalipto (8 %). Prevê-se a reconversão de usos em cerca de 47 % da área, sendo 33 % para sistemas florestais de proteção (dos quais 20 % serão a reconverter progressivamente), 5 % para mosaicos agro silvo pastoris, 4 % para pastagens, 4 % para galerias ripícolas e 1 % para sistemas agrícolas. Nestas áreas mantêm-se 22 % como floresta de produção (pinheiro-bravo e outras resinosas), que terá que ser gerida, 26 % de matos e 5 % de florestas de conservação. A transformação destas áreas deverá ter em consideração o disposto no [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas áreas estratégicas de mosaicos de gestão de combustível.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 4.2 - Áreas prioritárias nos Macrossistemas da Paisagem.
 
@@ -244,7 +250,9 @@ iii) Intervenções na Rede Primária de Faixas de Gestão de Combustíveis, atr
 
 iv) Intervenções na interface de áreas edificadas, através de ações de gestão de combustíveis ou alteração do uso do solo, preferencialmente para agricultura. Na implementação de ações na interface de áreas edificadas, deve ser atendida a existência de financiamentos no âmbito da Medida programática do Programa de Transformação da Paisagem “Condomínios de Aldeia”;
 
-v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica), em cumprimento do [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril.
+v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica), em cumprimento do [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 4.3.2 - Ações prioritárias nos Macrossistemas da Paisagem.
 

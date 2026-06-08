@@ -199,7 +199,9 @@ Identificam-se como áreas exclusivas de Conservação/Proteção com cerca de 6
 
 i) Faixas de Gestão de Combustível - Rede Primária.
 
-A Rede Primária de Faixas de Gestão de Combustível, onde a área de transformação abrange cerca de 6.800ha. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária:
+A Rede Primária de Faixas de Gestão de Combustível, onde a área de transformação abrange cerca de 6.800ha. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária:
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 a) Áreas de proteção em torno dos aglomerados populacionais - estimou-se uma área de intervenção de aproximadamente 11.419ha.
 

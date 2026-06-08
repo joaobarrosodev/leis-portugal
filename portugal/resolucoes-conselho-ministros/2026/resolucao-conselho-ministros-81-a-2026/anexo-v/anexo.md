@@ -180,7 +180,9 @@ A área de transformação nas linhas de água corresponde a cerca de 341 ha, em
 
 i) Faixas de Gestão de Combustível - Rede Primária.
 
-Na Rede Primária de Faixas de Gestão de Combustível, a área de transformação abrange cerca de 2.034 ha. Desta área, 48,85 % está com ocupação de matos, cerca de 26,06 % é revestida por pinheiro bravo, cerca de 11,07 % está ocupada por eucalipto, 5,43 % por áreas de espécies invasoras, 3,91 % com florestas de outras folhosas, cerca de 2,89 % ocupação com florestas de outros carvalhos e cerca de 1,79 % por floresta de outras resinosas. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+Na Rede Primária de Faixas de Gestão de Combustível, a área de transformação abrange cerca de 2.034 ha. Desta área, 48,85 % está com ocupação de matos, cerca de 26,06 % é revestida por pinheiro bravo, cerca de 11,07 % está ocupada por eucalipto, 5,43 % por áreas de espécies invasoras, 3,91 % com florestas de outras folhosas, cerca de 2,89 % ocupação com florestas de outros carvalhos e cerca de 1,79 % por floresta de outras resinosas. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 ii) Faixas de Gestão de Combustível - Rede Secundária - Interface áreas edificadas.
 
@@ -200,7 +202,9 @@ A rede de faixas de proteção a infraestruturas abrange ainda a envolvente dos 
 
 v) Áreas Estratégicas de Mosaicos de Gestão de Combustível.
 
-As áreas estratégicas de mosaicos de gestão de combustível (AEMGC) identificadas em sede de elaboração do Programa Sub-Regional de Ação (PSA) do Alto Minho abrangem cerca de 513 ha, e são atualmente ocupadas maioritariamente por florestas de eucalipto e áreas de espécies invasoras lenhosas. Prevê-se a reconversão de usos para Sistemas agroflorestais de folhosas, em que a transformação deverá ter em consideração o disposto no [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas áreas estratégicas de mosaicos de gestão de combustível.
+As áreas estratégicas de mosaicos de gestão de combustível (AEMGC) identificadas em sede de elaboração do Programa Sub-Regional de Ação (PSA) do Alto Minho abrangem cerca de 513 ha, e são atualmente ocupadas maioritariamente por florestas de eucalipto e áreas de espécies invasoras lenhosas. Prevê-se a reconversão de usos para Sistemas agroflorestais de folhosas, em que a transformação deverá ter em consideração o disposto no [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas áreas estratégicas de mosaicos de gestão de combustível.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 Outras áreas de gestão de combustíveis correspondem à gestão de matos em cerca de 486 ha e gestão de florestas de produção em cerca de 20 ha, bem como a instalação e manutenção de outras estruturas de resiliência aos fogos rurais em cerca de 63 ha, nos pontos de abertura de incêndio, dos quais cerca de 26 ha são de valorização e cerca de 38 ha são de reconversão.
 
@@ -225,7 +229,9 @@ iii) Intervenções na Rede Primária de Faixas de Gestão de Combustíveis, em 
 
 iv) Intervenções na interface de áreas edificadas, em ações de gestão de combustíveis ou alteração do uso do solo de florestas de eucalipto, pinheiro-bravo, outras resinosas e matos, a reconverter em SAF de carvalhos, redução de densidades e incorporação de pastagens, dando origem a superfícies agroflorestais. Na implementação de ações na interface de áreas edificadas, deve ser atendida a existência de financiamentos no âmbito da Medida programática do Programa de Transformação da Paisagem “Condomínios de Aldeia”;
 
-v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica), em cumprimento do [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril.
+v) Intervenções na Rede Secundária de Faixas de Gestão de Combustível (Faixas de proteção à rede viária e à rede elétrica), em cumprimento do [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 4.3.2 - Ações prioritárias nos Macrossistemas da Paisagem.
 

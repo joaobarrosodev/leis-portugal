@@ -192,7 +192,9 @@ A área de transformação nas linhas de água corresponde a cerca de 310ha, em 
 
 i) Faixas de Gestão de Combustível - Rede Primária.
 
-A Rede Primária de Faixas de Gestão de Combustível, onde a área de transformação abrange cerca de 661 ha, da qual cerca de 22 % está ocupada por pinheiro-bravo, cerca de 56 % é revestida por matos e cerca de 6 % por pomares. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 4223/2025](https://diariodarepublica.pt/dr/detalhe/despacho/4223-2025-913567157), de 3 de abril, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+A Rede Primária de Faixas de Gestão de Combustível, onde a área de transformação abrange cerca de 661 ha, da qual cerca de 22 % está ocupada por pinheiro-bravo, cerca de 56 % é revestida por matos e cerca de 6 % por pomares. A transformação a operar nestas áreas segue o estabelecido no [Despacho n.º 675/2026](https://diariodarepublica.pt/dr/detalhe/despacho/675-2026-1016754080), de 21 de janeiro, que aprova as normas técnicas relativas à gestão de combustível nas faixas da rede primária.
+
+> Alterado pelo/a [Declaração de Retificação n.º 18/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2026-1130121312), publicado em 2026-06-08.
 
 ii) Faixas de Gestão de Combustível - Rede Secundária - Interface áreas edificadas.
 
