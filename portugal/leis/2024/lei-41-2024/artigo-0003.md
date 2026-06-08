@@ -1,0 +1,3 @@
+###### Artigo 3.º — Disposição transitória relativa à UTPR dos grupos de empresas multinacionais
+
+Em conformidade com a regra de salvaguarda (safe harbour) inerente às regras-modelo da OCDE, o imposto complementar pela UTPR, conforme previsto na alínea b) do artigo 1.º do RIMG, calculado relativamente à jurisdição da entidade-mãe final, é reduzido a zero, em cada exercício fiscal do grupo de empresas multinacionais ou do grande grupo nacional, não superior a 12 meses, que comece em 1 de janeiro de 2026, ou antes, e que termine em 31 de dezembro de 2026, ou antes, caso, nesse exercício fiscal, essa jurisdição aplique um imposto sobre o rendimento das sociedades que tribute esse rendimento a uma taxa nominal de, pelo menos, 20 %.
