@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-12-31 | Lei n.º 159-E/2015 |
 | 2016-03-31 | Lei n.º 7-A/2016 |
 | 2017-08-25 | Lei n.º 98/2017 |
+| 2026-06-08 | Lei n.º 26/2026 |
