@@ -20,7 +20,7 @@ h) Controlar, nos termos da lei, os bens em circulação;
 
 i) Solicitar informações às administrações tributárias estrangeiras, no âmbito dos instrumentos de assistência mútua e cooperação administrativa europeia ou internacional.
 
-j) Verificar o cumprimento das obrigações de comunicação de informações financeiras e de diligência devida por parte das instituições financeiras reportantes no âmbito da troca automática de informações para fins fiscais ou do regime de comunicação obrigatória previsto no artigo 10.º-A do Decreto-Lei n.º 64/2016, de 11 de outubro, e
+j) Verificar o cumprimento das obrigações de comunicação de informações e de diligência devida por parte das instituições financeiras reportantes, dos operadores de plataformas reportantes e dos prestadores de serviços de criptoativos reportantes, no âmbito da troca automática de informações para fins fiscais, ou dos regimes de comunicação obrigatória previstos, respetivamente, no artigo 10.º-A do Decreto-Lei n.º 64/2016, de 11 de outubro, e no artigo 124.º-A do Código do Imposto sobre o Rendimento das Pessoas Singulares;
 
 k) Verificar o cumprimento das obrigações de conservação e comunicação de registos por parte dos prestadores de serviços de pagamento previstas na Lei n.º 81/2023, de 28 de dezembro.
 
@@ -47,6 +47,8 @@ a) Enviar aos contribuintes, bem como a quaisquer outras entidades públicas ou 
 b) Solicitar às entidades referidas na alínea anterior o envio de cópia de documentos e informações relevantes para o apuramento e controlo da sua situação ou de terceiro, designadamente facturas, documentos de transporte, registos contabilísticos e cópias ou extractos de actos e documentos de cartórios notariais, conservatórias e outros serviços oficiais.
 
 4 - Os pedidos e as requisições referidos no número anterior serão efectuados por carta registada com aviso de recepção, fixando-se para o seu cumprimento um prazo não inferior a 10 dias.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 81/2023 - Diário da República n.º 249/2023, Série I de 2023-12-28](https://diariodarepublica.pt/dr/detalhe/lei/81-2023-835809048), em vigor a partir de 2024-01-01
 
