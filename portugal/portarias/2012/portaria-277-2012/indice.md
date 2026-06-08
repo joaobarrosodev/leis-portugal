@@ -2,19 +2,19 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Objeto](artigo-0001.md)
+[Artigo 1 — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Períodos de funcionamento](artigo-0002.md)
+[Artigo 2 — Períodos de funcionamento](artigo-0002.md)
 
-[Artigo 3.º — Aprovação](artigo-0003.md)
+[Artigo 3 — Elaboração das escalas de assistência farmacêutica](artigo-0003.md)
 
-[Artigo 4.º — Duração](artigo-0004.md)
+[Artigo 4 — Duração e revisão](artigo-0004.md)
 
-[Artigo 5.º — Execução](artigo-0005.md)
+[Artigo 5 — Execução](artigo-0005.md)
 
-[Artigo 6.º — Divulgação](artigo-0006.md)
+[Artigo 6 — Divulgação](artigo-0006.md)
 
-[Artigo 7.º — Fiscalização](artigo-0007.md)
+[Artigo 7 — Fiscalização](artigo-0007.md)
 
 [Artigo 8.º — Revogação](artigo-0008.md)
 
