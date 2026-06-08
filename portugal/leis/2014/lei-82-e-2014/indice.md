@@ -428,7 +428,7 @@
 
 [Artigo 124.º — Operações com instrumentos financeiros](anexo/artigo-0124.md)
 
-[Artigo 124.º-A — Declaração de comunicação de operações com criptoativos](anexo/artigo-0124-a.md)
+[Artigo 124.º-A — Regime de comunicação obrigatória de informações relativas a residentes em território nacional por prestadores de serviços de criptoativos](anexo/artigo-0124-a.md)
 
 [Artigo 125.º — Registo ou depósito de valores mobiliários](anexo/artigo-0125.md)
 
