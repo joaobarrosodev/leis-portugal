@@ -48,7 +48,15 @@ e) As ações e as obrigações titularizadas emitidas pelas sociedades de titul
 
 f) As carteiras de gestão discricionária mantidas por instituições de investimento autorizadas a exercer a atividade de gestão de carteiras, numa base discricionária e individualizada, no âmbito de mandato conferido pelos clientes.
 
-3 - Entende-se por 'Conta de depósito' qualquer conta comercial, conta à ordem, conta poupança, conta a prazo ou plano de poupança com tributação diferida, ou uma conta comprovada por um certificado de depósito, certificado de poupança com tributação diferida, certificado de investimento, certificado de endividamento ou outros instrumentos similares mantidos por uma instituição financeira no decurso regular da atividade bancária ou similar, bem como os montantes detidos por uma empresa de seguros ao abrigo de um contrato de investimento garantido ou contrato similar que tenha por objeto o pagamento de juros ou o respetivo crédito em conta.
+3 - A expressão ‘Conta de depósito’ abrange:
+
+a) Uma conta comercial, conta à ordem, conta poupança, conta a prazo ou plano de poupança com tributação diferida, ou uma conta comprovada por um certificado de depósito, certificado de poupança com tributação diferida, certificado de investimento, certificado de endividamento ou outros instrumentos similares mantidos por uma instituição de depósito;
+
+b) Um montante detido por uma empresa de seguros ao abrigo de um contrato de investimento garantido ou contrato similar que tenha por objeto o pagamento de juros ou o respetivo crédito em conta;
+
+c) Uma conta ou conta nocional que represente todas as moedas eletrónicas detidas em benefício de um cliente;
+
+d) Uma conta que detenha uma ou mais moedas digitais de banco central em benefício de um cliente;
 
 4 - Entende-se por 'Conta de custódia' qualquer conta, que não constitua um contrato de seguro ou um contrato de renda, na qual sejam conservados um ou vários ativos financeiros em benefício de outra pessoa, nomeadamente ações, quotas, títulos de crédito, obrigações, títulos de dívida ou quaisquer outros documentos de dívida, operações cambiais ou sobre mercadorias, swaps de risco de incumprimento de crédito, swaps baseados em índices não financeiros, contratos de capital nocional, contratos de seguro, contratos de renda, ou quaisquer opções ou outros instrumentos derivados.
 
@@ -83,5 +91,7 @@ c) A título de reembolso de um prémio pago anteriormente, deduzido o custo dos
 d) A título de dividendos do tomador do seguro, com exceção dos dividendos pagos no momento da resolução do contrato, desde que os dividendos digam respeito a um contrato de seguro nos termos do qual as únicas prestações a pagar sejam as mencionadas na alínea b);
 
 e) A título de devolução de um prémio provisional ou de um depósito de prémio para um contrato de seguro cujo prémio seja pago com uma periodicidade mínima anual, se o montante do prémio provisional ou do depósito de prémio não exceder o montante do prémio contratual devido no ano seguinte.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01

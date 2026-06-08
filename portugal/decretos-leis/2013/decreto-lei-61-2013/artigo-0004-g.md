@@ -4,9 +4,9 @@
 
 2 - Para efeitos do número anterior, entende-se por 'Pessoa sujeita a comunicação' uma pessoa de um Estado-Membro que não seja:
 
-a) Uma sociedade de capitais cujos títulos são regularmente negociados num ou em vários mercados regulamentados de valores mobiliários;
+a) Uma entidade cujos títulos sejam regularmente negociados num ou em vários mercados regulamentados de valores mobiliários;
 
-b) Qualquer sociedade que seja uma entidade relacionada de uma sociedade descrita na subalínea anterior;
+b) Qualquer entidade que seja uma entidade relacionada de uma sociedade mencionada na alínea anterior;
 
 c) Uma entidade pública;
 
@@ -89,5 +89,7 @@ h) O excedente de ganhos cambiais em relação às perdas cambiais;
 i) Rendimento líquido de swaps; ou
 
 j) Montantes recebidos ao abrigo de contratos de seguro monetizáveis.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01

@@ -4,11 +4,11 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objeto](artigo-0001.md)
+[Artigo 1 — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
-[Artigo 3.º — Definições](artigo-0003.md)
+[Artigo 3 — Definições](artigo-0003.md)
 
 [Artigo 4.º — Organização](artigo-0004.md)
 
@@ -38,6 +38,20 @@
 
 [Artigo 4.º-L — Outras definições relativas ao regime dos operadores de plataformas](artigo-0004-l.md)
 
+[Artigo 4.º-M — Criptoativo sujeito a comunicação](artigo-0004-m.md)
+
+[Artigo 4.º-N — Prestador de serviços de criptoativos reportante](artigo-0004-n.md)
+
+[Artigo 4.º-O — Transação sujeita a comunicação](artigo-0004-o.md)
+
+[Artigo 4.º-P — Utilizador sujeito a comunicação](artigo-0004-p.md)
+
+[Artigo 4.º-Q — Pessoa excluída](artigo-0004-q.md)
+
+[Artigo 4.º-R — Outras definições relativas ao regime de comunicação de informações sobre criptoativos](artigo-0004-r.md)
+
+[Artigo 4.º-S — Definições relativas a declarações de informação sobre o imposto complementar](artigo-0004-s.md)
+
 ### Capítulo III — Troca de informações
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
@@ -46,13 +60,19 @@
 
 [Artigo 5.º-A — Relevância previsível](artigo-0005-a.md)
 
-[Artigo 6.º — Troca obrigatória e automática de informações](artigo-0006.md)
+[Artigo 6 — Troca obrigatória e automática de informações](artigo-0006.md)
 
 [Artigo 6.º-A — Condições para a troca obrigatória e automática de informações relativas a decisões e acordos transfronteiriços](artigo-0006-a.md)
 
 [Artigo 6.º-B — Informação estatística sobre troca obrigatória e automática de informações](artigo-0006-b.md)
 
 [Artigo 6.º-C — Âmbito e condições para a troca obrigatória e automática de informações comunicadas pelos operadores de plataformas](artigo-0006-c.md)
+
+[Artigo 6.º-D — Troca obrigatória e automática de informações comunicadas pelos prestadores de serviços de criptoativos reportantes](artigo-0006-d.md)
+
+[Artigo 6.º- E — Comunicação do número de identificação fiscal](artigo-0006-e.md)
+
+[Artigo 6.º-F — Colaboração em matéria de correções, conformidade e execução de declarações de informação sobre o imposto complementar](artigo-0006-f.md)
 
 [Artigo 7.º — Troca espontânea de informações](artigo-0007.md)
 
@@ -82,11 +102,11 @@
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
 
-[Artigo 12.º — Divulgação de informações e de documentos](artigo-0012.md)
+[Artigo 12 — Divulgação de informações e de documentos](artigo-0012.md)
 
 [Artigo 13.º — Limites](artigo-0013.md)
 
-[Artigo 14.º — Obrigações da Autoridade Tributária e Aduaneira](artigo-0014.md)
+[Artigo 14 — Obrigações da Autoridade Tributária e Aduaneira](artigo-0014.md)
 
 ### Capítulo VII — Relações com países terceiros
 
@@ -96,17 +116,17 @@
 
 ### Capítulo VIII — Disposições gerais e finais
 
-[Artigo 16.º — Proteção de dados](artigo-0016.md)
+[Artigo 16 — Proteção de dados](artigo-0016.md)
 
 [Artigo 16.º-A — Segurança e confidencialidade do tratamento dos dados](artigo-0016-a.md)
 
 [Artigo 17.º — Extensão da cooperação mais ampla concedida a um país terceiro](artigo-0017.md)
 
-[Artigo 18.º — Formulários normalizados e informatizados](artigo-0018.md)
+[Artigo 18 — Formulários normalizados e informatizados](artigo-0018.md)
 
 [Artigo 19.º — Disposições diversas](artigo-0019.md)
 
-[Artigo 20.º — Prazos para a troca obrigatória e automática de informações](artigo-0020.md)
+[Artigo 20 — Prazos para a troca obrigatória e automática de informações](artigo-0020.md)
 
 [Artigo 21.º — Extensão do âmbito de aplicação](artigo-0021.md)
 
@@ -116,7 +136,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo Anexo — I](anexo-i/anexo.md)
+[Anexo I — Regras de comunicação e diligência devida a aplicar pelas instituições financeiras](anexo-i/anexo.md)
 
 ### Capítulo I — Requisitos gerais
 
@@ -202,7 +222,7 @@
 
 [Artigo 22.º — Regras adicionais](anexo-i/artigo-0022.md)
 
-[Artigo 23.º — Utilização de autocertificações e documentos comprovativos](anexo-i/artigo-0023.md)
+[Artigo 23.º — Obtenção, validação e utilização de autocertificações e documentos comprovativos](anexo-i/artigo-0023.md)
 
 [Artigo 24.º — Procedimentos alternativos](anexo-i/artigo-0024.md)
 
@@ -241,3 +261,5 @@
 [Artigo 37.º — Aplicação alargada a outros não residentes em território português](anexo-i/artigo-0037.md)
 
 [Anexo II — Procedimentos de diligência devida, obrigações de comunicação e outras regras aplicáveis aos operadores de plataformas reportantes](anexo-ii/anexo.md)
+
+[Anexo III — Obrigações de comunicação, procedimentos de diligência devida e outras regras aplicáveis aos prestadores de serviços de criptoativos reportantes](anexo-iii/anexo.md)

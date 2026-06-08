@@ -2,7 +2,11 @@
 
 1 - Para efeitos do disposto na alínea a) do n.º 1 do artigo anterior, entende-se por 'Instituição financeira não reportante' qualquer instituição financeira que seja:
 
-a) Uma entidade pública, uma organização internacional ou um banco central, salvo no que diz respeito ao pagamento resultante de uma obrigação detida em ligação com uma atividade financeira comercial exercida por uma empresa de seguros especificada, uma instituição de custódia ou uma instituição de depósito;
+a) Uma entidade pública, uma organização internacional ou um banco central, salvo no que diz respeito:
+
+i) Ao pagamento resultante de uma obrigação detida em ligação com uma atividade financeira comercial exercida por uma empresa de seguros especificada, uma instituição de custódia ou uma instituição de depósito; ou
+
+ii) À atividade de manutenção de moedas digitais de banco central para titulares de contas que não sejam instituições financeiras, entidades públicas, organizações internacionais ou bancos centrais;
 
 b) Um fundo de pensões de participação alargada, um fundo de pensões de participação limitada, um fundo de pensões de uma entidade pública, de uma organização internacional ou de um banco central, ou um emitente qualificado de cartões de crédito;
 
@@ -89,6 +93,8 @@ b) Retire todas essas ações no momento do respetivo resgate;
 c) Ponha em prática todos os procedimentos de diligência devida estabelecidos nos artigos 3.º a 27.º do anexo ao presente decreto-lei e transmita todas as informações que tenham de ser comunicadas no que diz respeito a essas ações quando estas forem apresentadas para resgate ou outro pagamento; e
 
 d) Aplique políticas e procedimentos para garantir que essas ações são resgatadas ou imobilizadas o mais rapidamente possível e em todo o caso antes de 1 de janeiro de 2018.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
 

@@ -2,7 +2,7 @@
 
 1 - Entende-se por 'Conta preexistente':
 
-a) Uma conta financeira mantida por uma instituição financeira reportante em 31 de dezembro de 2015;
+a) Uma conta financeira mantida por uma instituição financeira reportante em 31 de dezembro de 2015 ou, quando a conta seja considerada conta financeira unicamente por força das alterações introduzidas pela Lei n.º 26/2026, que transpõe a Diretiva (UE) 2023/2226 do Conselho da União Europeia, em 31 de dezembro de 2025;
 
 b) Qualquer conta financeira do titular da conta, independentemente da data de abertura dessa conta financeira, desde que estejam verificados os seguintes requisitos cumulativos:
 
@@ -14,7 +14,7 @@ iii) Relativamente a uma conta financeira que esteja sujeita aos procedimentos a
 
 iv) A abertura da conta financeira não exigir a prestação de informações novas, adicionais ou alteradas sobre o cliente por parte do titular da conta, exceto para efeitos do presente decreto-lei.
 
-2 - Entende-se por 'Conta nova' uma conta financeira mantida por uma instituição financeira reportante aberta em 1 de janeiro de 2016 ou após essa data, a não ser que seja equiparada a conta preexistente nos termos da alínea b) do número anterior.
+2 - Entende-se por ‘Conta nova’ uma conta financeira mantida por uma instituição financeira reportante aberta em 1 de janeiro de 2016 ou após essa data ou quando a conta seja considerada conta financeira unicamente por força das alterações introduzidas pela Lei n.º 26/2026, em 1 de janeiro de 2026 ou após essa data.
 
 3 - Entende-se por 'Conta preexistente de pessoa singular' uma conta preexistente detida por uma ou várias pessoas singulares.
 
@@ -27,5 +27,7 @@ iv) A abertura da conta financeira não exigir a prestação de informações no
 7 - Entende-se por 'Conta de elevado valor' uma conta preexistente de pessoa singular cujo saldo ou valor agregado exceda USD 1 000 000 em 31 de dezembro de 2015 ou em 31 de dezembro de qualquer ano subsequente.
 
 8 - Entende-se por 'Conta nova de entidade' uma conta nova detida por uma ou várias entidades.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01

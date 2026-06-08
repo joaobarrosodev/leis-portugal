@@ -1,8 +1,6 @@
-## Anexo Anexo — I
+## Anexo I — Regras de comunicação e diligência devida a aplicar pelas instituições financeiras
 
 (a que se refere o artigo 6.º)
-
-Regras de comunicação e diligência devida a aplicar pelas instituições financeiras
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 36/2023 - Diário da República n.º 144/2023, Série I de 2023-07-26](https://diariodarepublica.pt/dr/detalhe/lei/36-2023-216188321), em vigor a partir de 2023-07-27, produz efeitos a partir de 2023-01-01
 

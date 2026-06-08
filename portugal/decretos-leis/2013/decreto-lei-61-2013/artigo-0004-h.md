@@ -44,4 +44,8 @@ c) Implementada pela instituição financeira reportante antes da data utilizada
 
 12 - A instituição financeira reportante só pode utilizar a classificação a que se refere o número anterior caso não tenha conhecimento nem motivos para presumir que essa classificação está incorreta ou não é fiável.
 
+13 - Entende-se por ‘serviço de identificação’ um processo eletrónico disponibilizado gratuitamente por um Estado-Membro ou pela União Europeia a uma instituição financeira reportante para efeitos de determinação da identidade e da residência fiscal de um titular de conta ou de uma pessoa que exerce o controlo.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01

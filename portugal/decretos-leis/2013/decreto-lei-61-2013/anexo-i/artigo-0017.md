@@ -14,7 +14,7 @@ b) Verificando-se que as informações indicam que o titular da conta é residen
 
 a) Para determinar se o titular da conta é uma ENF passiva deve obter uma autocertificação do titular da conta para estabelecer o seu estatuto, a menos que razoavelmente determine, com base em informações que possua ou que estejam publicamente disponíveis, que o titular da conta é uma ENF ativa ou uma instituição financeira distinta de uma entidade de investimento, a que se refere o n.º 3 do artigo 4.º-A, que não seja uma instituição financeira de uma jurisdição participante;
 
-b) Para determinar as pessoas que exercem o controlo de um titular de conta, pode basear-se nas informações recolhidas e mantidas a título dos procedimentos AML/KYC;
+b) Para determinar as pessoas que exercem o controlo de um titular de conta, pode basear-se nas informações recolhidas e mantidas a título dos procedimentos AML/KYC, desde que esses procedimentos sejam coerentes com a Diretiva (UE) 2015/849;
 
 c) Para determinar se uma pessoa que exerce o controlo de uma ENF passiva é uma pessoa sujeita a comunicação pode basear-se:
 
@@ -29,5 +29,9 @@ iii) Inexistindo autocertificação, nas informações resultantes dos procedime
 6 - Caso uma instituição financeira reportante não consiga determinar o estatuto do titular da conta como uma ENF ativa ou como uma instituição financeira distinta de uma entidade de investimento a que se refere o n.º 3 do artigo 4.º-A deve considerar que se trata de uma ENF passiva.
 
 7 - Quando a instituição financeira reportante não possuir nenhum dos indícios previstos no n.º 7 do artigo 6.º nos seus registos, fica dispensada de adotar qualquer outra medida até que ocorra uma alteração de circunstâncias que resulte na associação de um ou mais indícios à conta relativamente à pessoa que exerce o controlo.
+
+8 - Para efeitos do disposto na alínea b) do n.º 4, caso a instituição financeira reportante não esteja legalmente obrigada a aplicar procedimentos AML/KYC que sejam coerentes com a Diretiva (UE) 2015/849, deve aplicar procedimentos substancialmente similares para efeitos de determinação das pessoas que exercem o controlo.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 64/2016 - Diário da República n.º 195/2016, Série I de 2016-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609), em vigor a partir de 2016-10-16, produz efeitos a partir de 2016-01-01
