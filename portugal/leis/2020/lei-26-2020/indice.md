@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Definições](artigo-o.md)
+[Artigo .º](artigo-o.md)
 
 ### Capítulo II — Âmbito da obrigação de comunicação de mecanismos
 
