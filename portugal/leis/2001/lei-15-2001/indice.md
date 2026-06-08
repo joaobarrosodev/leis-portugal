@@ -328,7 +328,7 @@
 
 [Artigo 116.º — Falta ou atraso de declarações](anexo/artigo-0116.md)
 
-[Artigo 117.º — Falta ou atraso na apresentação ou exibição de documentos ou de declarações e de comunicações](anexo/artigo-0117.md)
+[Artigo 117 — Falta ou atraso na apresentação ou exibição de documentos ou de declarações e de comunicações](anexo/artigo-0117.md)
 
 [Artigo 118.º — Falsificação, viciação e alteração de documentos fiscalmente relevantes](anexo/artigo-0118.md)
 
@@ -336,7 +336,7 @@
 
 [Artigo 119.º-A — Omissões ou inexactidões nos pedidos de informação vinculativa](anexo/artigo-0119-a.md)
 
-[Artigo 119.º-B — Incumprimento das regras de comunicação e diligência devida a aplicar pelas instituições financeiras reportantes, pelos operadores de plataformas reportantes e pelos utilizadores de plataformas](anexo/artigo-0119-b.md)
+[Artigo 119.º-B — Incumprimento das regras de comunicação e de diligência](anexo/artigo-0119-b.md)
 
 [Artigo 120.º — Inexistência de contabilidade ou de livros fiscalmente relevantes](anexo/artigo-0120.md)
 

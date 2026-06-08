@@ -1,4 +1,4 @@
-###### Artigo 117.º — Falta ou atraso na apresentação ou exibição de documentos ou de declarações e de comunicações
+###### Artigo 117 — Falta ou atraso na apresentação ou exibição de documentos ou de declarações e de comunicações
 
 1 - A falta ou atraso na apresentação ou a não exibição, imediata ou no prazo que a lei ou a administração tributária fixarem, de declarações ou documentos comprovativos dos factos, valores ou situações constantes das declarações, documentos de transporte ou outros que legalmente os possam substituir, comunicações, guias, registos, ainda que em formato digital, ou outros documentos e a não prestação de informações ou esclarecimentos que autonomamente devam ser legal ou administrativamente exigidos são puníveis com coima de (euro) 150 a (euro) 3 750.
 
@@ -18,9 +18,13 @@
 
 9 - Quando a infração prevista no n.º 1 diga respeito às comunicações exigidas nos artigos 3.º e 3.º-A do Decreto-Lei n.º 198/2012, de 24 de agosto, alterado pela Lei n.º 66-B/2012, de 31 de dezembro, e pelo Decreto-Lei n.º 71/2013, de 30 de maio, a mesma constitui contraordenação grave, punível com coima de (euro) 200 a (euro) 10 000.
 
-10 - A falta de apresentação ou apresentação fora do prazo legal da declaração de registo e da comunicação à administração tributária das informações a que as instituições financeiras reportantes e os operadores de plataformas reportantes se encontram obrigados a prestar, por força do disposto no Decreto-Lei n.º 61/2013, de 10 de maio, ou no regime de comunicação obrigatória previsto no artigo 10.º-A do Decreto-Lei n.º 64/2016, de 11 de outubro, no prazo que legalmente seja fixado, é punível com coima de 500 (euro) a 22 500 (euro).
+10 - A falta de apresentação da declaração de registo e da comunicação à administração tributária das informações a que as instituições financeiras reportantes, os operadores de plataformas reportantes e os prestadores de serviços de criptoativos reportantes se encontram obrigados a prestar, por força do disposto no Decreto-Lei n.º 61/2013, de 10 de maio, no regime de comunicação obrigatória previsto no artigo 10.º-A do Decreto-Lei n.º 64/2016, de 11 de outubro, no regime de comunicação de informações financeiras, aprovado pelo artigo 239.º da Lei n.º 82-B/2014, de 31 de dezembro, ou no regime de comunicação obrigatória previsto no artigo 124.º-A do Código do IRS, no prazo que legalmente seja fixado, é punível com coima de 2 000 € a 22 500 €, sendo a sua apresentação fora do prazo punível com coima de 1 000 € a 22 500 €.
 
-11 - A falta de apresentação ou apresentação fora do prazo legal das informações a que os prestadores de serviços de pagamento se encontram obrigados a comunicar por força do disposto na Lei n.º 81/2023, de 28 de dezembro, é punível com coima de 500 (euro) a 22 500 (euro).
+11 - Às infrações tipificadas no número anterior apenas se aplica o regime previsto nos n.os 1 e 2 do artigo 29.º quando as faltas ou atrasos na apresentação ou exibição de documentos ou de declarações e de comunicações sejam regularizadas antes de decorridos 90 dias a contar do termo do prazo estabelecido para o cumprimento da correspondente obrigação.
+
+12 - A falta de apresentação ou apresentação fora do prazo legal das informações a que os prestadores de serviços de pagamento se encontram obrigados a comunicar por força do disposto na Lei n.º 81/2023, de 28 de dezembro, é punível com coima de 500 (euro) a 22 500 (euro).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 26/2026 - Diário da República n.º 107/2026, Série I de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702), em vigor a partir de 2026-06-08, com efeitos a partir de 2026-01-01.
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 81/2023 - Diário da República n.º 249/2023, Série I de 2023-12-28](https://diariodarepublica.pt/dr/detalhe/lei/81-2023-835809048), em vigor a partir de 2024-01-01
 
