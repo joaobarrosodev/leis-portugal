@@ -20,4 +20,10 @@ a) Procede à sua inutilização, se for um título nacional; ou
 
 b) Remete o título à entidade emissora, se for título estrangeiro, com indicação dos motivos determinantes da apreensão.
 
+7 - No momento da apresentação do pedido de emissão da carta de condução, o titular deve declarar se pretende aderir ao Serviço Público de Notificações Eletrónicas, previsto no Decreto-Lei n.º 93/2017, de 1 de agosto, para efeitos do estabelecido nos n.os 1 e 4, ambos do artigo 176.º do Código da Estrada.
+
+8 - O IMT, I. P., faculta à Autoridade Nacional de Segurança Rodoviária (ANSR), através da comunicação eletrónica de dados, preferencialmente pela Plataforma de Interoperabilidade da Administração Pública, a morada única digital associada à carta de condução emitida, para os efeitos previstos n.os 1 e 4 do artigo 176.º do Código da Estrada, bem como de outros dados necessários para o cumprimento da sua missão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2026 - Diário da República n.º 109/2026, Série I de 2026-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2026-1130121307), em vigor a partir de 2026-06-09.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

@@ -6,7 +6,7 @@
 
 a) A junta médica, constituída nos termos fixados no n.º 4 do artigo 25.º, quando a inaptidão se deva a reprovação no exame médico;
 
-b) O IMT, I. P., quando a inaptidão se deva a reprovação no exame psicológico.
+b) O IMT, I. P., ou os psicólogos referidos no n.º 3 do artigo 25.º, quando a inaptidão se deva a reprovação no exame psicológico.
 
 3 - A junta médica ou o IMT, I. P., notificam o recorrente para comparecer na data e no local designados.
 
@@ -21,3 +21,5 @@ b) O IMT, I. P., quando a inaptidão se deva a reprovação no exame psicológic
 8 - O examinando considerado Inapto em junta médica ou pelo IMT, I. P., pode, passados seis meses, ou no prazo que lhe for fixado, requerer nova avaliação junto daquelas entidades.
 
 9 - O condutor considerado Inapto em junta médica ou pelo IMT, I. P., fica impedido de conduzir até ser considerado Apto, ainda que a sua carta de condução esteja válida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2026 - Diário da República n.º 109/2026, Série I de 2026-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2026-1130121307), em vigor a partir de 2026-06-09.

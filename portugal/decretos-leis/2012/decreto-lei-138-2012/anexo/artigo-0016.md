@@ -26,6 +26,12 @@ b) 2 anos, após o condutor perfazer 70 anos de idade.
 
 8 - As licenças especiais de condução têm validade correspondente à do título estrangeiro que lhe serviu de origem, até ao limite máximo de três anos.
 
+9 - Nas situações em que o condutor é cidadão extracomunitário e titular de um visto ou autorização de residência válida que lhe permita residir em Portugal, os prazos previstos nas alíneas a) e b) do n.º 2 e na alínea a) do n.º 4 são reduzidos para a data de validade constante no documento de residência.
+
+10 - As cartas de condução com validade emitida nos termos do número anterior devem conter o código de restrição 794 e só são válidas enquanto o título de residência se mantiver válido ou se encontrar em processo de renovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2026 - Diário da República n.º 109/2026, Série I de 2026-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2026-1130121307), em vigor a partir de 2026-06-09.
+
 > Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30

@@ -86,7 +86,7 @@
 
 ### Capítulo III — Deveres do condutor e validade dos títulos de condução
 
-[Artigo 15.º — Deveres do titular](anexo/artigo-0015.md)
+[Artigo 15.º — Deveres e dados de identificação do condutor](anexo/artigo-0015.md)
 
 [Artigo 16.º — Validade dos títulos de condução](anexo/artigo-0016.md)
 

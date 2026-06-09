@@ -30,6 +30,10 @@ d) Os titulares de certificado de condução emitido pelas forças militares e d
 
 e) Os titulares de carta de condução da categoria B que pretendam habilitar-se à condução dos conjuntos de veículos referidos no n.º 3 do artigo 21.º
 
+f) Os trabalhadores do IMT. I. P., que realizem provas práticas do exame de condução, para efeitos de habilitação a novas categorias, desde que frequentem ação de formação especifica, nos termos a fixar por deliberação do conselho diretivo do IMT, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2026 - Diário da República n.º 109/2026, Série I de 2026-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2026-1130121307), em vigor a partir de 2026-06-09.
+
 > Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19
