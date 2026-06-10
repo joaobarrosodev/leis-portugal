@@ -14,6 +14,8 @@
 
 ## ANEXO
 
+### Zonas de proteção, zonas de vigilância, outras zonas submetidas a restrições e zonas de vacinação
+
 [Zonas de proteção e de vigilância estabelecidas em redor dos focos confirmados](anexo/zonas-de-protecao-e-de-vigilancia-estabelecidas-em-redor-dos.md)
 
 [Outra zona submetida a restrições](anexo/outra-zona-submetida-a-restricoes.md)

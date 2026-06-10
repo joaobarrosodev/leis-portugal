@@ -2,4 +2,4 @@
 
 | Estado-Membro | Área definida como outra zona submetida a restrições, parte da zona submetida a restrições, a que se refere o artigo 1.º | Data de fim de aplicação |
 | --- | --- | --- |
-| **Chipre** | The remaining territory of Cyprus | 15.6.2026 |
+| **Chipre** | The remaining territory of Cyprus | 1.8.2026 |
