@@ -1,6 +1,6 @@
 ###### Artigo 53.º — Participação nas sessões executivas
 
-1. O CUR em sessão executiva é composto pelo presidente e pelos quatro membros referidos no artigo 43.º, n.º 1, alínea b). O CUR em sessão executiva reúne-se tão frequentemente quanto necessário.
+1. [**►M6**](http://publications.europa.eu/resource/celex/32026R0808) O CUR em sessão executiva é composto pelo presidente, pelo vice-presidente e pelos quatro membros referidos no artigo 43.º, n.º 1, alínea b). O CUR em sessão executiva reúne-se tão frequentemente quanto necessário.**◄**
 
 As reuniões do CUR em sessão executiva são convocadas pelo presidente, por sua própria iniciativa ou a pedido de qualquer dos membros, e presididas pelo presidente.
 
@@ -12,4 +12,4 @@ Se for caso disso, o CUR em sessão executiva pode convidar observadores, para a
 
 4. Em caso de deliberações sobre um grupo transfronteiriço, o membro nomeado pelo Estado-Membro em que está estabelecida a autoridade de resolução a nível do grupo, bem como os membros nomeados pelos Estados-Membros nos quais esteja estabelecida uma filial ou entidade abrangida pela supervisão em base consolidada, participam nas deliberações e no processo de decisão, sendo aplicáveis as regras estabelecidas no artigo 55.º, n.º 2.
 
-5. Os membros do CUR a que se refere o artigo 43.º, n.º 1, alíneas a) e b), asseguram que as decisões e ações de resolução, nomeadamente as relativas à utilização do Fundo, tomadas pelas diferentes formações das sessões executivas do CUR sejam coerentes, adequadas e proporcionadas.
+5. Os membros do CUR a que se refere o artigo 43.º, n.º 1, alíneas a), a-A) e b), asseguram que as decisões e ações de resolução, nomeadamente as relativas à utilização do Fundo, tomadas pelas diferentes formações das sessões executivas do CUR sejam coerentes, adequadas e proporcionadas.

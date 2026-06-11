@@ -4,6 +4,8 @@
 
 2. O CUR elabora os planos de resolução após consulta das autoridades nacionais competentes relevantes, e das autoridades nacionais de resolução, incluindo a autoridade de resolução a nível de grupo, dos Estados-Membros participantes em que as entidades estão estabelecidas, e das autoridades de resolução dos Estados-Membros não participantes em que estejam situadas sucursais significativas, na medida em que tal seja relevante para essas sucursais. Para esse efeito, o CUR pode exigir que as autoridades nacionais de resolução elaborem e apresentem um projeto de plano de resolução e que a autoridade de resolução a nível do grupo elabore e apresente um projeto de plano de resolução a nível de grupo.
 
+O CUR pode dar instruções às autoridades nacionais de resolução no sentido de exercerem os poderes a que se refere o artigo 10.º, n.º 8, da Diretiva 2014/59/UE. As autoridades nacionais de resolução executam as instruções do CUR nos termos do artigo 29.º do presente regulamento.
+
 3. A fim de garantir a aplicação eficaz e coerente do presente artigo, o CUR emite orientações e transmite instruções às autoridades nacionais de resolução com vista à elaboração de projetos de planos de resolução e de projetos de planos de resolução a nível de grupo relativos a determinadas entidades individuais ou grupos.
 
 4. Para efeitos do n.º 1 do presente artigo, as autoridades nacionais de resolução transmitem ao CUR todas as informações necessárias para elaborar e executar os planos de resolução, tal como foram por elas obtidas nos termos dos artigos 11.º e 13.º, n.º 1, da Diretiva 2014/59/UE, sem prejuízo do capítulo 5 do presente título.

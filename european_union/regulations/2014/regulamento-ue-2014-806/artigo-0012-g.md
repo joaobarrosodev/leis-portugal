@@ -2,7 +2,7 @@
 
 1. As instituições filiais de uma entidade de resolução ou de uma entidade de um país terceiro, mas que não sejam, elas próprias, entidades de resolução, cumprem os requisitos estabelecidos no artigo 12.º-D em base individual.
 
-O CUR, após consultar as autoridades competentes, incluindo o BCE, pode decidir aplicar o requisito estabelecido no presente artigo a uma entidade referida no artigo 2.º, alínea b), que seja uma filial de uma entidade de resolução, mas não seja, ela própria, uma entidade de resolução.
+O CUR, após ter consultado as autoridades competentes, incluindo o BCE, pode decidir aplicar o requisito fixado no presente artigo a uma entidade a que se refere o artigo 2.º, alínea b), ou a uma instituição financeira a que se refere o artigo 2.º, alínea c), que seja uma filial de uma entidade de resolução, mas não seja, ela própria, uma entidade de resolução.
 
 Em derrogação do primeiro parágrafo do presente número, as empresas-mãe na União que não sejam, elas próprias, entidades de resolução, mas que sejam filiais de entidades de países terceiros, cumprem os requisitos estabelecidos nos artigos 12.º-D e 12.º-E em base consolidada.
 
@@ -94,7 +94,7 @@ c) A garantia é prestada pelo menos por um montante equivalente ao montante do 
 
 d) A garantia é acionada quando a filial não estiver em condições de pagar as suas dívidas ou outras obrigações na data de vencimento ou quando tiver sido efetuada uma determinação, nos termos do artigo 21.º, n.º 3, em relação à filial, consoante o que ocorrer primeiro;
 
-e) A garantia é coberta por um acordo de garantia financeira, na aceção do artigo 2.º, n.º 1, alínea a), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/872c9600-bf45-11f0-a612-01aa75ed71a1.0021.02/DOC_1#E0006)), de, pelo menos, 50 % do seu montante;
+e) A garantia é coberta por um acordo de garantia financeira, na aceção do artigo 2.º, n.º 1, alínea a), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/677da6b7-5936-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0007)), de, pelo menos, 50 % do seu montante;
 
 f) A garantia financeira que cobre a garantia preenche os requisitos estabelecidos no artigo 197.º do Regulamento (UE) n.º 575/2013, o que, na sequência de margens de avaliação suficientemente prudentes, é suficiente para cobrir o montante coberto por garantia financeira a que se refere a alínea e);
 
@@ -103,3 +103,13 @@ g) A garantia financeira que cobre a garantia não está onerada e, em particula
 h) A garantia financeira tem um prazo de vencimento efetivo que preenche uma condição de vencimento idêntica à prevista no artigo 72.º-C, n.º 1, do Regulamento (UE) n.º 575/2013; e
 
 i) Não existem obstáculos jurídicos, regulamentares ou operacionais à transferência da garantia financeira da entidade de resolução para a filial em causa, nomeadamente quando tenha sido tomada uma medida de resolução em relação à entidade de resolução.
+
+4.
+
+Se, em conformidade com a estratégia de resolução global, as filiais estabelecidas na União ou uma empresa-mãe na União e as suas instituições filiais não forem entidades de resolução e os membros do colégio de resolução europeu, criado nos termos do artigo 89.º da Diretiva 2014/59/UE, concordarem com essa estratégia, as filiais estabelecidas na União ou, em base consolidada, a empresa-mãe na União cumprem o requisito previsto no artigo 12.º-A, n.º 1, do presente regulamento, através da emissão dos instrumentos a que se refere o n.º 2, alíneas a) e b), do presente artigo, a qualquer das seguintes entidades:
+
+a) A sua empresa-mãe em última instância estabelecida num país terceiro;
+
+b) As filiais dessa empresa-mãe em última instância estabelecidas no mesmo país terceiro;
+
+c) Outras entidades nas condições previstas no n.º 2, alínea a), subalínea i), e alínea b), subalínea ii), do presente artigo.

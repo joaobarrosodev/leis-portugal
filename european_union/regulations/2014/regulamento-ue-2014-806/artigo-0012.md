@@ -15,3 +15,5 @@ A autoridade nacional de resolução comunica, sem demora indevida, as informaç
 6. O CUR informa o BCE e a EBA dos requisitos de fundos próprios e passivos elegíveis determinados para cada entidade e grupo nos termos do n.º 1.
 
 7. A fim de garantir a aplicação eficaz e coerente do presente artigo, o CUR emite orientações e transmite instruções às autoridades nacionais de resolução relativas a determinadas entidades ou grupos.
+
+8. O CUR é responsável por conceder as autorizações a que se refere o artigo 77.º, n.º 2, e o artigo 78.º-A do Regulamento (UE) n.º 575/2013 às entidades a que se refere o n.º 1 do presente artigo. O CUR endereça uma decisão à entidade em causa.

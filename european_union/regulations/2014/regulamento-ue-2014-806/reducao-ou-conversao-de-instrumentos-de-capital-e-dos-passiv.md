@@ -14,9 +14,7 @@ d) No caso dos instrumentos de capital relevantes emitidos ao nível da empresa-
 
 e) É exigido um apoio financeiro público extraordinário para a entidade ou grupo, exceto nas circunstâncias previstas no artigo 18.º, n.º 4, alínea d), subalínea iii).
 
-A avaliação das condições a que se referem as alíneas a), c) e d) do primeiro parágrafo são efetuadas pelo BCE, após consulta do CUR. O CUR, em sessão executiva, pode igualmente efetuar essa avaliação.
-
-2. No que diz respeito à apreciação da viabilidade da entidade ou grupo, o CUR, na sua sessão executiva, pode proceder a essa avaliação apenas depois de ter informado o BCE da sua intenção e apenas se o BCE, no prazo de três dias após a receção dessas informações, não proceder a essa avaliação. O BCE transmite ao CUR, sem demora, toda a informação relevante que este último solicite para fundamentar a sua avaliação.
+A avaliação das condições a que se refere o primeiro parágrafo, alíneas a) a d), do presente número, é efetuada pelo BCE relativamente às entidades a que se refere o artigo 7.º, n.º 2, alínea a), ou pela autoridade nacional competente relevante para as entidades a que se refere o artigo 7.º, n.º 2, alínea b), o artigo 7.º, n.º 4, alínea b), e o artigo 7.º, n.º 5, e pelo CUR, em sessão executiva, em conformidade com a repartição de tarefas ao abrigo do procedimento estabelecido no artigo 18.º, n.^os^ 1 e 2.
 
 3.
 
@@ -48,7 +46,7 @@ Quando esse poder for exercido, a redução ou conversão é realizada em confor
 
 O CUR assegura que, antes de as autoridades nacionais de resolução exercerem o poder de redução ou de conversão [**►M1**](http://publications.europa.eu/resource/celex/32019R0877) dos instrumentos de capital relevantes, e dos passivos elegíveis referidos no n.º 7-A**◄**, é efetuada uma avaliação dos ativos e passivos da entidade a que se refere o artigo 2.º ou de um grupo, nos termos do artigo 20.º, n.^os^ 1 a 15. Essa avaliação deve servir de base ao cálculo da redução a aplicar aos [**►M1**](http://publications.europa.eu/resource/celex/32019R0877) dos instrumentos de capital relevantes, e dos passivos elegíveis referidos no n.º 7-A**◄** a fim de absorver as perdas e do nível de conversão a aplicar aos [**►M1**](http://publications.europa.eu/resource/celex/32019R0877) dos instrumentos de capital relevantes, e dos passivos elegíveis referidos no n.º 7-A**◄** a fim de recapitalizar a entidade a que se refere o artigo 2.º ou o grupo.
 
-9. Caso estejam preenchidas uma ou mais das condições referidas no n.º 1 e estejam também reunidas as condições a que se refere o artigo 18.º, n.º 1, é aplicável o procedimento previsto no artigo 18.º, n.^os^ 6, 7 e 8.
+9. Caso estejam preenchidas uma ou mais das condições referidas no n.º 1 do presente artigo relativamente a uma entidade a que se refere esse número, e estejam também reunidas as condições a que se refere o artigo 18.º, n.º 1, relativamente a essa entidade ou a uma entidade pertencente ao mesmo grupo, é aplicável o procedimento previsto no artigo 18.º, n.^os^ 6, 7 e 8. O CUR adota um programa de resolução único que abranja a entidade para a qual estejam reunidas as condições a que se refere o artigo 18.º, n.º 1, bem como qualquer entidade a que se refere o n.º 1 do presente artigo.
 
 10.
 

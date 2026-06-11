@@ -2,7 +2,9 @@
 
 1. O CUR é presidido por um presidente que exerce funções a tempo inteiro.
 
-2. O presidente é responsável por:
+2.
+
+O presidente é responsável por:
 
 a) Preparar os trabalhos do CUR, em sessões plenárias e executivas, e convocar e dirigir as suas reuniões;
 
@@ -10,7 +12,7 @@ b) Todas as questões relativas ao pessoal;
 
 c) Gerir os assuntos correntes;
 
-d) Estabelecer um projeto de orçamento do CUR nos termos do artigo 61.º, n.º 1, e executar o orçamento do CUR nos termos do artigo 63.º;
+d) Estabelecer um anteprojeto de orçamento e um projeto de orçamento do CUR nos termos do artigo 61.º, e executar o orçamento do CUR nos termos do artigo 63.º;
 
 e) Gerir o CUR;
 
@@ -26,7 +28,7 @@ O vice-presidente exerce as funções do presidente na sua ausência ou impedime
 
 4. O presidente, o vice-presidente e os membros a que se refere o artigo 43.º, n.º 1, alínea b), são nomeados com base no seu mérito, competências, conhecimento dos domínios bancário e financeiro e na sua experiência em matéria de supervisão e regulação financeiras, bem como em resolução bancária. O presidente, o vice-presidente e os membros referidos no artigo 43.º, n.º 1, alínea b), são escolhidos em função de um processo de seleção aberto, que deve respeitar os princípios que promovem a paridade entre homens e mulheres, e de acordo com a sua experiência e qualificações. O Parlamento Europeu e o Conselho deverão ser mantidos devidamente informados em todas as fases desse processo em tempo útil.
 
-5. A duração do mandato do presidente, do vice-presidente e dos membros referidos no artigo 43.º, n.º 1, alínea b), é de cinco anos. Sob reserva do disposto no n.º 7 do presente artigo, este mandato não é renovável.
+5. [**►M6**](http://publications.europa.eu/resource/celex/32026R0808) A duração do mandato do presidente, do vice-presidente e dos membros referidos no artigo 43.º, n.º 1, alínea b), é de cinco anos. Este mandato não é renovável.**◄**
 
 O presidente, o vice-presidente e os membros referidos no artigo 43.º, n.º 1, alínea b), não podem exercer mandatos a nível nacional, a nível da União ou a nível internacional.
 
@@ -36,9 +38,7 @@ Em derrogação do primeiro parágrafo, para a nomeação dos primeiros membros 
 
 A Comissão submete à aprovação do Parlamento Europeu uma proposta para a nomeação do presidente, do vice-presidente e dos membros referidos no artigo 43.º, n.º 1, alínea b),. Após aprovação dessa proposta, o Conselho adota uma decisão de execução a fim de nomear o presidente, o vice-presidente e os membros referidos no artigo 43.º, n.º 1, alínea b). O Conselho delibera por maioria qualificada.
 
-7. Em derrogação do n.º 5, o mandato do primeiro presidente nomeado após a entrada em vigor do presente regulamento tem uma duração de três anos. Esse mandato é renovável uma vez por um período de cinco anos. O presidente, o vice-presidente e os membros referidos no artigo 43.º, n.º 1, alínea b), permanecem em funções até serem nomeados os seus sucessores.
-
-8. Um presidente cujo mandato tenha sido prorrogado não pode participar noutro processo de seleção para o mesmo posto uma vez terminado o período total do seu mandato.
+7. O presidente, o vice-presidente e os membros referidos no artigo 43.º, n.º 1, alínea b), permanecem em funções até que os seus sucessores tenham sido nomeados e tenham assumido funções em conformidade com a decisão do Conselho a que se refere o n.º 6 do presente artigo.
 
 9. Se o presidente ou o vice-presidente ou um membro referido no artigo 43.º, n.º 1, alínea b), tiver deixado de preencher os requisitos necessários para o exercício das suas funções ou tiver cometido falta grave, o Conselho pode, sob proposta da Comissão aprovada pelo Parlamento Europeu, adotar uma decisão de execução para destituí-lo das suas funções. O Conselho delibera por maioria qualificada.
 

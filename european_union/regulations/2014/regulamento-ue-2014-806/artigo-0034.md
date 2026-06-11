@@ -1,6 +1,8 @@
 ###### Artigo 34.º — Pedidos de informação
 
-1. Para efeitos do exercício das suas competências nos termos do presente regulamento, o CUR, por intermédio das autoridades nacionais de resolução ou diretamente, após informar as autoridades nacionais de resolução, utilizando plenamente todas as informações disponíveis ao BCE ou às autoridades nacionais competentes, pode exigir que as seguintes pessoas coletivas ou singulares lhe forneçam todas as informações necessárias ao exercício das competências conferidas pelo presente regulamento:
+1.
+
+[**►M6**](http://publications.europa.eu/resource/celex/32026R0808) Fazendo pleno uso de todas as informações já disponíveis para o BCE, incluindo as informações recolhidas pelos membros do SEBC nos termos dos estatutos do Sistema Europeu de Bancos Centrais e do Banco Central Europeu, ou de todas as informações de que dispõem as autoridades nacionais competentes, o ESRB, a EBA, a ESMA ou a EIOPA, o CUR pode exigir, por intermédio das autoridades nacionais de resolução ou diretamente, após ter informado essas autoridades nacionais de resolução, que as seguintes pessoas singulares ou coletivas lhe prestem todas as informações necessárias, de acordo com o procedimento e na forma solicitada pelo CUR, para o desempenho das suas funções:**◄**
 
 a) As entidades a que se refere o artigo 2.º;
 
@@ -14,6 +16,6 @@ c) Terceiros em quem as entidades a que se refere o artigo 2.º externalizaram f
 
 4. O CUR deve poder obter, incluindo numa base contínua, quaisquer informações necessárias ao exercício das suas funções por força do presente regulamento, em particular respeitantes a capital, liquidez, ativos e passivos relativos a qualquer instituição sujeita aos seus poderes de resolução.
 
-5. O CUR, o BCE, as autoridades nacionais competentes e as autoridades nacionais de resolução podem elaborar memorandos de entendimento que incluam um procedimento respeitante ao intercâmbio de informações. O intercâmbio de informações entre o CUR, o BCE, as autoridades nacionais competentes e as autoridades nacionais de resolução não é considerado uma violação dos requisitos em matéria de segredo profissional.
+5. O CUR, o BCE, os membros do SEBC, as autoridades nacionais competentes, o ESRB, a EBA, a ESMA, a EIOPA e as autoridades nacionais de resolução podem elaborar memorandos de entendimento que estabeleçam um procedimento respeitante ao intercâmbio de informações. O intercâmbio de informações entre o CUR, o BCE e outros membros do SEBC, as autoridades nacionais competentes, o ESRB, a EBA, a ESMA, a EIOPA e as autoridades nacionais de resolução não é considerado uma violação dos requisitos em matéria de segredo profissional.
 
-6. As autoridades nacionais competentes, o BCE, se for caso disso, e as autoridades nacionais de resolução cooperam com o CUR a fim de verificar se algumas ou todas as informações solicitadas estão disponíveis. Sempre que essas informações estejam disponíveis, as autoridades nacionais competentes, o BCE, se for caso disso, ou as autoridades nacionais de resolução transmitem essas informações ao CUR.
+6. As autoridades nacionais competentes, o BCE, os membros do SEBC, o ESRB, a EBA, a ESMA, a EIOPA e as autoridades nacionais de resolução cooperam com o CUR a fim de verificar se algumas ou todas as informações solicitadas estão disponíveis no momento em que é efetuado o pedido. Sempre que essas informações estejam disponíveis, as autoridades nacionais competentes, o BCE e outros membros do SEBC, o ESRB, a EBA, a ESMA, a EIOPA ou as ou as autoridades nacionais de resolução transmitem essas informações ao CUR.

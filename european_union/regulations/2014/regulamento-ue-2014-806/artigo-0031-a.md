@@ -18,7 +18,7 @@ Em derrogação do n.º 4, o CUR não é obrigado a informar a autoridade ou a i
 
 a) As informações foram anonimizadas de modo a terem deixado de estar relacionadas com qualquer pessoa singular identificada ou identificável e de modo a que a instituição financeira ou outras entidades jurídicas já não sejam identificáveis; ou
 
-b) As informações foram alteradas, agregadas ou tratadas por qualquer outro método de controlo da divulgação para proteger as informações confidenciais, incluindo os segredos comerciais, e para proteger os dados pessoais através de medidas técnicas e organizativas adequadas, em conformidade com os Regulamentos (UE) 2016/679 ([^10^](http://publications.europa.eu/resource/cellar/872c9600-bf45-11f0-a612-01aa75ed71a1.0021.02/DOC_1#E0010)) e (UE) 2018/1725 ([^11^](http://publications.europa.eu/resource/cellar/872c9600-bf45-11f0-a612-01aa75ed71a1.0021.02/DOC_1#E0011)) do Parlamento Europeu e do Conselho.
+b) As informações foram alteradas, agregadas ou tratadas por qualquer outro método de controlo da divulgação para proteger as informações confidenciais, incluindo os segredos comerciais, e para proteger os dados pessoais através de medidas técnicas e organizativas adequadas, em conformidade com os Regulamentos (UE) 2016/679 ([^11^](http://publications.europa.eu/resource/cellar/677da6b7-5936-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0011)) e (UE) 2018/1725 ([^12^](http://publications.europa.eu/resource/cellar/677da6b7-5936-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0012)) do Parlamento Europeu e do Conselho.
 
 6. Em derrogação do n.º 4, o CUR não informa a instituição financeira do intercâmbio de informações se determinar – ou se a autoridade requerente lhe comunicar – que tal poderia comprometer os processos, medidas ou investigações em curso em matéria de supervisão ou resolução.
 
@@ -64,8 +64,8 @@ g) As autoridades competentes na aceção do artigo 4.º, ponto 3, do Regulament
 
 h) As autoridades que compõem o Mecanismo Único de Supervisão, na aceção do artigo 2.º, ponto 9, do Regulamento (UE) n.º 1024/2013;
 
-i) A Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo criada pelo Regulamento (UE) 2024/1620 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/872c9600-bf45-11f0-a612-01aa75ed71a1.0021.02/DOC_1#E0012));
+i) A Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo criada pelo Regulamento (UE) 2024/1620 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/677da6b7-5936-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0013));
 
-j) Os supervisores financeiros na aceção do artigo 2.º, segundo parágrafo, ponto 1, da Diretiva (UE) 2024/1640 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/872c9600-bf45-11f0-a612-01aa75ed71a1.0021.02/DOC_1#E0013)).
+j) Os supervisores financeiros na aceção do artigo 2.º, segundo parágrafo, ponto 1, da Diretiva (UE) 2024/1640 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/677da6b7-5936-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0014)).
 
 Para efeitos do presente artigo, entende-se por «instituição financeira» uma «instituição financeira» na aceção do artigo 2.º, alínea a), do Regulamento (UE) n.º 1092/2010.

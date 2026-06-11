@@ -2,6 +2,10 @@
 
 1. Os Estados-Membros participantes na aceção do artigo 2.º do Regulamento (UE) n.º 1024/2013 são igualmente considerados Estados-Membros participantes para efeitos do presente regulamento.
 
+1-A. Os Estados-Membros informam o CUR, o mais rapidamente possível, sempre que solicitem o estabelecimento de uma cooperação estreita com o BCE nos termos do artigo 7.º do Regulamento (UE) n.º 1024/2013.
+
+Na sequência da notificação efetuada nos termos do artigo 7.º do Regulamento (UE) n.º 1024/2013 e antes de instituir uma cooperação estreita, os Estados-Membros disponibilizam todas as informações sobre as entidades e grupos estabelecidos no seu território que o CUR possa solicitar para se preparar para as funções que lhe são conferidas pelo presente regulamento e pelo Acordo.
+
 2. Caso seja suspensa ou cesse a cooperação estreita entre um Estado-Membro e o BCE nos termos do artigo 7.º do Regulamento (UE) n.º 1024/2013, as entidades estabelecidas nesse Estado-Membro deixam de ser abrangidas pelo presente regulamento a partir da data de aplicação da decisão de suspensão ou cessação da cooperação estreita.
 
 3. Caso cesse a cooperação estreita de um Estado-Membro cuja moeda não seja o euro com o BCE, nos termos do artigo 7.º do Regulamento (UE) n.º 1024/2013, o CUR decide, no prazo de três meses a contar da adoção da decisão relativa à cessação da cooperação estreita, por acordo com esse Estado-Membro, das modalidades de recuperação das contribuições que o Estado-Membro em causa tenha transferido para o Fundo e das condições a elas aplicáveis.

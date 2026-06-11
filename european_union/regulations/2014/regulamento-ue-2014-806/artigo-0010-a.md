@@ -2,7 +2,7 @@
 
 1.
 
-Caso uma entidade esteja numa situação em que cumpre o requisito combinado de reservas de fundos próprios quando considerado adicionalmente a cada um dos requisitos referidos no artigo 141.º-A, n.º 1, alíneas a), b) e c), da Diretiva 2013/36/UE, mas não cumpre o requisito combinado de reservas de fundos próprios quando considerado adicionalmente aos requisitos referidos nos artigos 12.º-D e 12.º-E do presente regulamento, quando calculados nos termos do artigo 12.º-A, n.º 2, alínea a), do presente regulamento, o CUR dispõe do poder para, nos termos dos n.^os^ 2 e 3 do presente artigo, proibir uma entidade de proceder a distribuições superiores ao montante máximo distribuível relacionado com o requisito mínimo de fundos próprios e passivos elegíveis (M-MMD), calculado nos termos do n.º 4 do presente artigo através de um dos seguintes atos:
+[**►M6**](http://publications.europa.eu/resource/celex/32026R0808) Caso uma entidade esteja numa situação em que cumpre o requisito combinado de reservas de fundos próprios quando considerado adicionalmente a cada um dos requisitos referidos no artigo 141.º-A, n.º 1, alíneas a), b) e c), da Diretiva 2013/36/UE, mas não cumpre o requisito combinado de reservas de fundos próprios quando considerado adicionalmente aos requisitos referidos nos artigos 12.º-D e 12.º-E do presente regulamento, quando calculados nos termos do artigo 12.º-A, n.º 2, alínea a), do presente regulamento, o CUR dispõe do poder para, nos termos dos n.^os^ 2 e 3 do presente artigo, dar instruções à autoridade nacional de resolução para proibir uma entidade de proceder a distribuições superiores ao montante máximo distribuível relacionado com o requisito mínimo de fundos próprios e passivos elegíveis («M-MMD»), calculado nos termos do n.º 4 do presente artigo através de um dos seguintes atos:**◄**
 
 a) Proceder a distribuições relacionadas com fundos próprios principais de nível 1;
 
@@ -72,4 +72,4 @@ d) Se os fundos próprios principais de nível 1 mantidos pela entidade e não u
 
 Os limites inferior e superior de cada quartil do requisito combinado de reservas de fundos próprios são calculados do seguinte modo:
 
-em que «Qn» = ordinal do quartil em causa.
+em que «Qn » = ordinal do quartil em causa.

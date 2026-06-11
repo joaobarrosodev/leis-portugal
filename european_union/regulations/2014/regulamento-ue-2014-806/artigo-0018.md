@@ -60,7 +60,7 @@ c) Determina a utilização do Fundo com vista a apoiar a medida de resolução 
 
 7. Imediatamente após a adoção do programa de resolução, o CUR transmite-o à Comissão.
 
-No prazo de 24 horas a contar da transmissão do programa de resolução pelo CUR, a Comissão aprova o programa de resolução ou, nos casos não abrangidos pelo terceiro parágrafo do presente número, apresenta objeções sobre os aspetos discricionários do programa de resolução.
+No prazo de 24 horas a contar da transmissão do programa de resolução pelo CUR, a Comissão aprova o programa de resolução ou apresenta objeções, quer sobre os aspetos discricionários do programa de resolução, nos casos não abrangidos pelo terceiro parágrafo do presente número, quer sobre a utilização proposta de auxílios estatais ou de auxílios do Fundo que não considere compatível com o mercado interno.
 
 No prazo de 12 horas a contar da transmissão do programa de resolução pelo CUR, a Comissão pode propor ao Conselho que:
 
@@ -83,3 +83,7 @@ Se o programa de resolução adotado pelo CUR previr a exclusão de determinados
 9. O CUR assegura que a medida de resolução necessária seja adotada para a execução do programa de resolução por parte das autoridades nacionais de resolução competentes. O programa de resolução é dirigido às autoridades nacionais de resolução competentes, instruindo essas autoridades, que devem adotar todas as medidas necessárias para a sua execução, nos termos do artigo 29.º, no exercício dos poderes de resolução. Se se tratar de um auxílio estatal ou de um auxílio do Fundo, o CUR age em conformidade com uma decisão adotada pela Comissão sobre esse auxílio.
 
 10. A Comissão tem poderes para obter do CUR quaisquer informações que considere relevantes para o exercício das suas competências ao abrigo do presente regulamento. O CUR tem poderes para obter de qualquer pessoa, em conformidade com o capítulo 5 do presente título, todas as informações necessárias para que possa elaborar e decidir a medida de resolução, nomeadamente atualizando e completando as informações prestadas nos planos de resolução.
+
+11. Caso sejam cumpridas as condições a que se refere o n.º 1, primeiro parágrafo, alíneas a) e b), do presente artigo, o CUR pode emitir instruções para as autoridades nacionais de resolução no sentido de exercerem os poderes que lhes são conferidos pela legislação nacional que transpõe o artigo 33.º-A da Diretiva 2014/59/UE, em conformidade com as condições previstas no direito nacional. As autoridades nacionais de resolução executam as instruções do CUR nos termos do artigo 29.º do presente regulamento.
+
+12. O CUR pode dar instruções às autoridades nacionais de resolução no sentido de exercerem os poderes a que se refere o artigo 84.º-B, n.º 2, da Diretiva 2014/59/UE. As autoridades nacionais de resolução executam as instruções do CUR nos termos do artigo 29.º do presente regulamento.

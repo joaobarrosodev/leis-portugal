@@ -18,15 +18,15 @@ c) A questão de saber se a entidade é capaz de substituir os passivos que já 
 
 Os níveis mínimos dos requisitos a que se refere o artigo 12.º-D, n.^os^ 4 e 5, não se aplicam durante o período de dois anos após a data:
 
-a) Em que o CUR ou a autoridade nacional de resolução aplicou o instrumento de recapitalização interna; ou
+a) Em que o CUR aplicou o instrumento de recapitalização interna; ou
 
 b) Em que a entidade de resolução deu execução a uma ação alternativa do setor privado a que se refere o artigo 18.º, n.º 1, alínea b), ao abrigo da qual os instrumentos de capital e outros passivos foram reduzidos ou convertidos em fundos próprios principais de nível 1 ou em que foram exercidos poderes de redução ou de conversão, nos termos do artigo 21.º, em relação à entidade de resolução, a fim de recapitalizar a entidade de resolução sem a aplicação de instrumentos de resolução.
 
 4. Os requisitos referidos no artigo 12.º-C, n.^os^ 4 e 7, bem como no artigo 12.º-D, n.^os^ 4 e 5, consoante o caso, não se aplicam durante o período de três anos a contar da data em que a entidade de resolução ou o grupo do qual faz parte tiver sido identificado como uma G-SII, ou em que a entidade de resolução começar a estar na situação a que se refere o artigo 12.º-D, n.º 4 ou n.º 5.
 
-5. Em derrogação do artigo 12.º-A, n.º 1, o CUR e as autoridades nacionais de resolução determinam um período de transição adequado para que as entidades a que foram aplicados os instrumentos de resolução ou o poder de redução ou de conversão a que se refere o artigo 21.º, cumpram os requisitos previstos nos artigos 12.º-F ou no artigo 12.º-G, ou os requisitos decorrentes da aplicação do artigo 12.º-C, n.º 4, n.º 5 ou n.º 7, consoante o caso.
+5. Em derrogação do artigo 12.º-A, n.º 1, o CUR determina um período de transição adequado para que as entidades a que foram aplicados os instrumentos de resolução ou o poder de redução ou de conversão a que se refere o artigo 21.º, cumpram os requisitos previstos no artigo 12.º-F ou no artigo 12.º-G, ou os requisitos decorrentes da aplicação do artigo 12.º-C, n.º 4, n.º 5 ou n.º 7, consoante o caso.
 
-6. Para efeitos dos n.^os^ 1 a 5, o CUR e as autoridades nacionais de resolução comunicam à entidade um requisito mínimo previsto de fundos próprios e passivos elegíveis previsto para cada período de 12 meses durante o período de transição, tendo em vista facilitar o aumento gradual da sua capacidade de absorção de perdas e de recapitalização. Findo o período de transição, o requisito mínimo previsto de fundos próprios e passivos elegíveis é igual ao montante determinado nos termos do artigo 12.º-C, n.º 4, n.º 5 ou n.º 7, do artigo 12.º-D, n.º 4 ou n.º 5, do artigo 12.º-F ou do artigo 12.º-G, consoante o caso.
+6. Para efeitos dos n.^os^ 1 a 5 do presente artigo, o CUR comunica à entidade um requisito mínimo de fundos próprios e passivos elegíveis previsto para cada período de 12 meses durante o período de transição, tendo em vista facilitar o aumento gradual da sua capacidade de absorção de perdas e de recapitalização. Findo o período de transição, o requisito mínimo de fundos próprios e passivos elegíveis é igual ao montante determinado nos termos do artigo 12.º-C, n.º 4, n.º 5 ou n.º 7, do artigo 12.º-D, n.º 4 ou n.º 5, do artigo 12.º-F ou do artigo 12.º-G, consoante o caso.
 
 7.
 

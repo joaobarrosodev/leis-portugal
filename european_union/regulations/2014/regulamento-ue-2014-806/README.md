@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-05-13 | DIRETIVA (UE) 2024/1174 |
 | 2024-11-14 | leis-portugal (ato por identificar) |
 | 2025-11-10 | REGULAMENTO (UE) 2025/2088 |
+| 2026-06-11 | REGULAMENTO (UE) 2026/808 |

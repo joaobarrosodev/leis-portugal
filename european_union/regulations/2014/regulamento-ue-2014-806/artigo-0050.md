@@ -1,6 +1,8 @@
 ###### Artigo 50.º — Competências
 
-1. Em sessão plenária, o CUR:
+1.
+
+Em sessão plenária, o CUR:
 
 a) Adota, até 30 de novembro de cada ano, o seu programa de trabalho anual para o ano seguinte, com base num projeto apresentado pelo presidente, e transmite-o para informação ao Parlamento Europeu, ao Conselho, à Comissão e ao BCE;
 
@@ -28,7 +30,7 @@ l) Nos termos do n.º 3 do presente artigo, exerce, em relação ao seu pessoal,
 
 m) Adota regras adequadas para dar execução ao Estatuto dos Funcionários e ao Regime aplicável aos outros agentes, nos termos do artigo 110.º do Estatuto dos Funcionários;
 
-n) Nomeia, sem prejuízo das disposições do Estatuto dos Funcionários e do Regime aplicável aos outros agentes, um contabilista que é funcionalmente independente no exercício das suas funções;
+n) Nomeia, sem prejuízo das disposições do Estatuto dos Funcionários e do Regime aplicável aos outros agentes, um contabilista e um auditor interno que são funcionalmente independentes no exercício das suas funções;
 
 o) Assegura um acompanhamento adequado das conclusões e recomendações decorrentes de relatórios de auditoria e de avaliações, internos ou externos, bem como de inquéritos do Organismo Europeu de Luta Antifraude (OLAF);
 
