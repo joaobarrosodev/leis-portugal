@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2019-05-22 | Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho, de 17 de abril de 2019 |
 | 2021-08-03 | REGULAMENTO (UE) 2019/818 e mais 1 ato |
+| 2026-06-12 | REGULAMENTO (UE) 2021/1133 e mais 1 ato |

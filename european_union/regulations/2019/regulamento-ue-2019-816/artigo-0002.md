@@ -8,4 +8,6 @@ a) apoia o objetivo do VIS de avaliar se o requerente de um visto, de um visto d
 
 b) apoia o objetivo de contribuir para um elevado nível de segurança, em conformidade com o Regulamento (UE) 2018/1240;
 
-c) facilita e presta apoio na identificação correta das pessoas, nos termos do presente regulamento e do Regulamento (UE) 2019/818.
+c) facilita e presta apoio na identificação correta das pessoas, nos termos do presente regulamento e do Regulamento (UE) 2019/818;
+
+d) Permite aceder ao ECRIS-TCN para efeitos de apoiar a realização de um controlo de segurança previsto pelo Regulamento (UE) 2024/1356.

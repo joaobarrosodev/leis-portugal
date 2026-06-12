@@ -12,7 +12,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 5) «Autoridade central», uma autoridade designada em conformidade com o artigo 3.º, n.º 1, da Decisão-Quadro 2009/315/JAI;
 
-6) «Autoridades competentes», as autoridades centrais, a Eurojust, a Europol, a Procuradoria Europeia, as autoridades designadas VIS referidas no artigo 9.º-D e no artigo 22.º-B, n.º 13, do Regulamento (CE) n.º 767/2008, e a unidade central ETIAS, com competência para aceder ao ECRIS-TCN, e proceder à respetiva consulta, em conformidade com o presente regulamento;
+6) «Autoridades competentes», as autoridades centrais, a Eurojust, a Europol, a Procuradoria Europeia, as autoridades designadas para o VIS a que se referem o artigo 9.º-D e o artigo 22.º-B, n.º 13, do Regulamento (CE) n.º 767/2008, a unidade central ETIAS e as autoridades de triagem na aceção do artigo 2.º, ponto 10 do Regulamento (UE) 2024/1356, com competência para aceder ao ECRIS TCN ou proceder à respetiva consulta em conformidade com o presente regulamento;
 
 7) «Nacional de um país terceiro», qualquer pessoa que não seja cidadão da União, na aceção do artigo 20.º, n.º 1, do TFUE, ou que seja um apátrida ou pessoa cuja nacionalidade seja desconhecida;
 

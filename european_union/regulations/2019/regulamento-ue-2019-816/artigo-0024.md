@@ -8,7 +8,9 @@ a) identificação dos Estados-Membros que possuem informações sobre o registo
 
 b) apoio ao objetivo do VIS de avaliar se o requerente de um visto, de um visto de longa duração ou de uma autorização de residência constituirá uma ameaça para a ordem pública ou a segurança interna, em conformidade com o Regulamento (CE) n.º 767/2008; ou
 
-c) apoio ao objetivo do ETIAS de contribuir para garantir um elevado nível de segurança, em conformidade com o Regulamento (UE) 2018/1240;
+c) apoio ao objetivo do ETIAS de contribuir para garantir um elevado nível de segurança, em conformidade com o Regulamento (UE) 2018/1240; ou
+
+d) Apoio ao objetivo de avaliar se um nacional de país terceiro sujeito a um controlo de segurança pode constituir uma ameaça para a segurança interna, nos termos do Regulamento (UE) 2024/1356.
 
 Os dados inseridos no CIR devem também ser tratados em conformidade com o Regulamento (UE) 2019/818 para facilitar e apoiar a identificação correta das pessoas inscritas no ECRIS-TCN, em conformidade com o presente regulamento.
 

@@ -40,6 +40,8 @@ b) apresentar um pedido, tal como referido no artigo 17.º, n.º 3, do presente 
 
 c) apoiar o objetivo do VIS de avaliar se o requerente de um visto, de um visto de longa duração ou de uma autorização de residência constituiria uma ameaça à ordem pública ou à segurança interna, em conformidade com o Regulamento (CE) n.º 767/2008; ou
 
-d) apoiar o objetivo do ETIAS de contribuir para garantir um elevado nível de segurança, em conformidade com o Regulamento (UE) 2018/1240.
+d) apoiar o objetivo do ETIAS de contribuir para garantir um elevado nível de segurança, em conformidade com o Regulamento (UE) 2018/1240; ou
+
+e) Apoiar o objetivo de avaliar se um nacional de país terceiro sujeito a um controlo de segurança pode constituir uma ameaça para a segurança interna, nos termos do Regulamento (UE) 2024/1356.
 
 8. Em caso de resposta negativa, o sistema central informa automaticamente deste facto a autoridade competente.

@@ -10,7 +10,7 @@ O Regulamento (UE) 2018/1726 é alterado do seguinte modo:
 
 No que respeita ao ECRIS-TCN e à aplicação de referência do ECRIS, a Agência desempenha:
 
-a) As funções que lhe são conferidas pelo Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#E0004));
+a) As funções que lhe são conferidas pelo Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 b) As funções relacionadas com a formação para a utilização técnica do ECRIS-TCN e da aplicação de referência do ECRIS.»
 

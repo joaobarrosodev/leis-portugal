@@ -24,7 +24,11 @@
 
 [Artigo 7.º — Utilização do ECRIS-TCN para determinar o Estado-Membro ou Estados-Membros que possuem informações sobre registos criminais](artigo-0007.md)
 
+[Artigo 7.º-A — Utilização do ECRIS-TCN para verificações VIS](artigo-0007-a.md)
+
 [Artigo 7.º-B — Utilização do ECRIS-TCN para verificações ETIAS](artigo-0007-b.md)
+
+[Artigo 7.º-C — Utilização do ECRIS-TCN para efeitos de triagem](artigo-0007-c.md)
 
 ## CAPÍTULO III
 
@@ -86,6 +90,8 @@
 
 [Artigo 31.º — Conservação de registos](artigo-0031.md)
 
+[Artigo 31.º-A — Conservação de registos para efeitos de interoperabilidade com o VIS](artigo-0031-a.md)
+
 [Artigo 31.º-B — Conservação de registos para efeitos de interoperabilidade com o ETIAS](artigo-0031-b.md)
 
 ## CAPÍTULO VI
@@ -116,7 +122,7 @@
 
 ## ANEXO
 
-### FORMULÁRIO NORMALIZADO DE PEDIDO DE INFORMAÇÕES, NOS TERMOS DO ARTIGO 17.º, N.º 1, DO REGULAMENTO (UE) 2019/816, A FIM DE OBTER INFORMAÇÕES SOBRE QUAL O ESTADO-MEMBRO DA UE, SE ALGUM HOUVER, QUE POSSUI INFORMAÇÕES SOBRE OS REGISTOS CRIMINAIS DE UM NACIONAL DE UM PAÍS TERCEIRO
+[FORMULÁRIO NORMALIZADO DE PEDIDO DE INFORMAÇÕES, NOS TERMOS DO ARTIGO 17.º, N.º 1, DO REGULAMENTO (UE) 2019/816, A FIM DE OBTER INFORMAÇÕES SOBRE QUAL O ESTADO-MEMBRO DA UE, SE ALGUM HOUVER, QUE POSSUI INFORMAÇÕES SOBRE OS REGISTOS CRIMINAIS DE UM NACIONAL DE UM PAÍS TERCEIRO](anexo/formulario-normalizado-de-pedido-de-informacoes-nos-termos-d.md)
 
 ## ANEXO II
 
@@ -124,10 +130,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, relativo à criação de um regime de interoperabilidade entre os sistemas de informação da UE no domínio da cooperação policial e judiciária, asilo e migração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816 (JO L 135 de 22.5.2019, p. 85).
+> ([^1^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, relativo à criação de um regime de interoperabilidade entre os sistemas de informação da UE no domínio da cooperação policial e judiciária, asilo e migração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816 (JO L 135 de 22.5.2019, p. 85).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho, de 12 de setembro de 2018, que cria um Sistema Europeu de Informação e Autorização de Viagem (ETIAS) e altera os Regulamentos (UE) n.º 1077/2011, (UE) n.º 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226 (JO L 236 de 19.9.2018, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 767/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativo ao Sistema de Informação sobre Vistos (VIS) e ao intercâmbio de dados entre os Estados-Membros sobre os vistos de curta duração, os vistos de longa duração e os títulos de residência (Regulamento VIS) (JO L 218 de 13.8.2008, p. 60).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 56 de 4.3.1968, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho, de 12 de setembro de 2018, que cria um Sistema Europeu de Informação e Autorização de Viagem (ETIAS) e altera os Regulamentos (UE) n.º 1077/2011, (UE) n.º 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226 (JO L 236 de 19.9.2018, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, que cria um sistema centralizado para a determinação dos Estados-Membros que possuem informações sobre condenação de nacionais de países terceiros e de apátridas (ECRIS-TCN) tendo em vista completar o Sistema Europeu de Informação sobre Registos Criminais e que altera o Regulamento (UE) 2018/1726 (HL L 135., 2019.5.22., 1. o.).»;
+> ([^4^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2024/1356 do Parlamento Europeu e do Conselho, de 14 de maio de 2024, que introduz a triagem de nacionais de países terceiros nas fronteiras externas e que altera os Regulamentos (CE) n.º 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817 (JO L, 2024/1356, 22.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1356/oj).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2021/1134 do Parlamento Europeu e do Conselho, de 7 de julho de 2021, que altera os Regulamentos (CE) n.º 767/2008, (CE) n.º 810/2009, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1860, (UE) 2018/1861, (UE) 2019/817 e (UE) 2019/1896 do Parlamento Europeu e do Conselho e que revoga as Decisões 2004/512/CE e 2008/633/JAI do Conselho, para efeitos de reforma do Sistema de Informação sobre Vistos (JO L 248 de 13.7.2021, p. 11).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 56 de 4.3.1968, p. 1.
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/666f3f74-43be-11f1-8095-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, que cria um sistema centralizado para a determinação dos Estados-Membros que possuem informações sobre condenação de nacionais de países terceiros e de apátridas (ECRIS-TCN) tendo em vista completar o Sistema Europeu de Informação sobre Registos Criminais e que altera o Regulamento (UE) 2018/1726 (HL L 135., 2019.5.22., 1. o.).»;
