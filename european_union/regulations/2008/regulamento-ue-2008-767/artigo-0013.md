@@ -18,4 +18,4 @@ a) Um ou vários dos motivos enumerados no n.º 2 do artigo 12.º;
 
 b) O pedido do titular de revogar o visto.
 
-3. Caso tenha sido tomada a decisão de anular ou revogar um visto, a autoridade responsável pelos vistos que tomou tal decisão extrai e exporta de imediato do VIS para o Sistema de Entrada/Saída criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c3c19ad5-aea4-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0008)) (SES) os dados enumerados no artigo 19.º, n.º 1, desse Regulamento.
+3. Caso tenha sido tomada a decisão de anular ou revogar um visto, a autoridade responsável pelos vistos que tomou tal decisão extrai e exporta de imediato do VIS para o Sistema de Entrada/Saída criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/bfb6dab1-6f29-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0009)) (SES) os dados enumerados no artigo 19.º, n.º 1, desse Regulamento.

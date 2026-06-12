@@ -6,13 +6,21 @@
 
 O acesso ao VIS para consulta dos dados é exclusivamente reservado ao pessoal devidamente autorizado:
 
-a) das autoridades nacionais de cada Estado-Membro e dos organismos da União competentes para efeitos do disposto nos artigos 15.º a 22.º, nos artigos 22.º-G a 22.°-M e no artigo 45.º-E do presente regulamento;
+a) Das autoridades nacionais de cada Estado-Membro e dos organismos da União competentes para os efeitos previstos nos artigos 15.º a 22.º, nos artigos 22.º-G a 22.º-M e no artigo 45.º-E do presente regulamento;
 
-b) da unidade central ETIAS e das unidades nacionais ETIAS, designadas nos termos dos artigos 7.º e 8.º do Regulamento (UE) 2018/1240, para os efeitos previstos nos artigos 18.º-C e 18.º-D do presente regulamento e para os efeitos previstos no Regulamento (UE) 2018/1240; e
+b) Da unidade central ETIAS e das unidades nacionais ETIAS, designadas nos termos dos artigos 7.º e 8.º do Regulamento (UE) 2018/1240, para os efeitos previstos nos artigos 18.º-C e 18.º-D do presente regulamento e para os efeitos do Regulamento (UE) 2018/1240;
 
-c) das autoridades nacionais de cada Estado-Membro e dos organismos da União competentes para efeitos do disposto nos artigos 20.º e 21.º do Regulamento (UE) 2019/817.
+c) Das autoridades de triagem na aceção do artigo 2.º, ponto 10, do Regulamento (UE) 2024/1356 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/bfb6dab1-6f29-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0006)), para os efeitos previstos nos artigos 15.º e 16.º do referido regulamento;
 
-Esse acesso será limitado na medida em que estes dados sejam necessários ao exercício das tarefas dessas autoridades e desses organismos da União conformes com tais finalidades e proporcionado aos objetivos prosseguidos.
+d) Das autoridades nacionais de cada Estado-Membro e dos organismos da União competentes para os efeitos previstos nos artigos 20.º, 20.º-A e 21.º, do Regulamento (UE) 2019/817.
+
+Tal acesso é limitado na medida em que os dados sejam necessários ao exercício das suas tarefas para os efeitos referidos e é proporcionado aos objetivos visados.
+
+2-A. As autoridades de triagem na aceção do artigo 2.º, ponto 10, do Regulamento (UE) 2024/1356 do Parlamento Europeu e do Conselho têm igualmente acesso ao VIS para consulta dos dados, a fim de efetuar um controlo de segurança em conformidade com o artigo 15.º, n.º 2, do referido regulamento.
+
+As pesquisas em conformidade com o presente número são efetuadas utilizando os dados a que se refere o artigo 14.º, n.º 1, do Regulamento (UE) 2024/1356 e o VIS devolve uma resposta positiva nos casos em que uma decisão de recusa, de anulação ou de revogação de um visto, de um visto de longa duração ou de um título de residência com base nos motivos previstos no artigo 12.º, n.º 2, alínea a), subalíneas i), v) e vi), do presente regulamento, seja registada num processo correspondente.
+
+Em caso de resposta positiva, as autoridades de triagem têm acesso a todos os dados pertinentes do processo.
 
 3.
 

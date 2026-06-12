@@ -18,7 +18,7 @@ a) Extrair os dados relativos a vistos diretamente do VIS e importá-los para o 
 
 b) Extrair os dados relativos a vistos diretamente do VIS e importá-los para o SES no caso de um visto ser anulado, revogado ou prorrogado em conformidade com o artigo 19.º do Regulamento (UE) 2017/2226 e com os artigos 13.º e 14.º do presente regulamento;
 
-c) Verificar a autenticidade e a validade do visto, verificar se as condições de entrada no território dos Estados-Membros, em conformidade com o artigo 6.º do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c3c19ad5-aea4-11f0-89c6-01aa75ed71a1.0020.03/DOC_1#E0009)), estão preenchidas, ou ambas, como referido no artigo 18.º, n.º 2, do presente regulamento;
+c) Verificar a autenticidade e a validade do visto, verificar se as condições de entrada no território dos Estados-Membros, em conformidade com o artigo 6.º do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/bfb6dab1-6f29-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0010)), estão preenchidas, ou ambas, como referido no artigo 18.º, n.º 2, do presente regulamento;
 
 d) Controlar se os nacionais de países terceiros isentos da obrigação de visto que não têm um processo individual registado no SES foram previamente registados no VIS em conformidade com o artigo 23.º do Regulamento (UE) 2017/2226 e com o artigo 19.º-A do presente regulamento;
 

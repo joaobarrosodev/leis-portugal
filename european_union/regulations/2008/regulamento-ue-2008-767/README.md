@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-08-03 | leis-portugal (ato por identificar) |
 | 2023-12-27 | REGULAMENTO (UE) 2023/2667 |
 | 2025-10-12 | M4 |
+| 2026-06-12 | REGULAMENTO (UE) 2024/1356 |
