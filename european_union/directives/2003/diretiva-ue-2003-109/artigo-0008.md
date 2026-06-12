@@ -4,7 +4,7 @@
 
 2. Os Estados-Membros concedem aos residentes de longa duração um título CE de residência de longa duração. Esse título tem uma validade mínima de cinco anos, sendo automaticamente renovável, mediante pedido se exigido, no termo do período de validade.
 
-3. O título CE de residência de longa duração pode ser emitido sob a forma de vinheta autocolante ou de documento separado. Deve ser emitido segundo as regras e o modelo constantes do Regulamento (CE) n.º 1030/2002 do Conselho, de 13 de Junho de 2002, que estabelece um modelo uniforme de título de residência para os nacionais de países terceiros ([^7^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#E0007)). Na rubrica «tipo de título», os Estados-Membros devem inscrever «residente CE de longa duração».
+3. O título CE de residência de longa duração pode ser emitido sob a forma de vinheta autocolante ou de documento separado. Deve ser emitido segundo as regras e o modelo constantes do Regulamento (CE) n.º 1030/2002 do Conselho, de 13 de Junho de 2002, que estabelece um modelo uniforme de título de residência para os nacionais de países terceiros ([^4^](http://publications.europa.eu/resource/cellar/9d5fe9f4-69bd-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#E0004)). Na rubrica «tipo de título», os Estados-Membros devem inscrever «residente CE de longa duração».
 
 4. Caso um Estado-Membro emita um título UE de residência de longa duração a favor de um nacional de um país terceiro ao qual tenha concedido protecção internacional, esse Estado-Membro deve inscrever a observação seguinte na rubrica “observações” do título UE de residência de longa duração do interessado: “Protecção internacional concedida por [nome do Estado-Membro], em [data]”.
 

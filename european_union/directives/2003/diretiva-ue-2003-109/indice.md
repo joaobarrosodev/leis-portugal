@@ -78,16 +78,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#src.E0001)) JO C 240 E de 28.8.2001, p. 79.
+> ([^1^](http://publications.europa.eu/resource/cellar/9d5fe9f4-69bd-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 251 de 3.10.2003, p. 12.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#src.E0002)) JO C 284 E de 21.11.2002, p. 102.
+> ([^2^](http://publications.europa.eu/resource/cellar/9d5fe9f4-69bd-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 304 de 30.9.2004, p. 12.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#src.E0003)) JO C 36 de 8.2.2002, p. 59.
+> ([^3^](http://publications.europa.eu/resource/cellar/9d5fe9f4-69bd-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2024/1347 do Parlamento Europeu e do Conselho, de 14 de maio de 2024, que estabelece normas relativas às condições a preencher pelos nacionais de países terceiros ou por apátridas para poderem beneficiar de proteção internacional, a um estatuto uniforme para refugiados ou para pessoas elegíveis para proteção subsidiária e para o conteúdo da proteção concedida, que altera a Diretiva 2003/109/CE do Conselho e que revoga a Diretiva 2011/95/UE do Parlamento Europeu e do Conselho (JO L, 2024/1347, 22.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1347/oj).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#src.E0004)) JO C 19 de 22.1.2002, p. 18.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#src.E0005)) JO L 251 de 3.10.2003, p. 12.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#src.E0006)) JO L 304 de 30.9.2004, p. 12.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/c30df567-25da-48f4-862c-12f9a9e4699c.0018.03/DOC_1#src.E0007)) JO L 157 de 15.6.2002, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/9d5fe9f4-69bd-11f1-ae88-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 157 de 15.6.2002, p. 1.
