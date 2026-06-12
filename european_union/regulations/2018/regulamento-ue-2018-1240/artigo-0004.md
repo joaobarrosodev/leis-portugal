@@ -14,6 +14,8 @@ e) apoia os objetivos do SIS no que respeita a indicações sobre nacionais de p
 
 e-A) Apoia os objetivos do SES;
 
+e-B) Apoia os objetivos do Regulamento (UE) 2024/1356 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0014));
+
 f) Contribui para prevenir, detetar e investigar infrações terroristas ou outras infrações penais graves;
 
 g) Contribuir para a identificação correta das pessoas.

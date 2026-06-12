@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Interoperabilidade com outros sistemas de informação da UE e dados da Europol
 
-1. É estabelecida a interoperabilidade entre o sistema de informação ETIAS, por um lado, e outros sistemas de informação da UE e os dados da Europol, por outro lado, para permitir as verificações automatizadas nos termos do artigo 20.º, do artigo 23.º, do artigo 24.º, n.º 6, alínea c), subalínea ii), do artigo 41.º e do artigo 54.º, n.º 1, alínea b), do presente regulamento. A interoperabilidade deve basear-se no Portal de Pesquisa Europeu (ESP), instituído pelo artigo 6.º do Regulamento (UE) 2019/817 e pelo artigo 6.º do Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0014)), a partir da data prevista no artigo 72.º, n.º 1-B, do Regulamento (UE) 2019/817 e no artigo 68.º, n.º 1-B, do Regulamento (UE) 2019/818.
+1. É estabelecida a interoperabilidade entre o sistema de informação ETIAS, por um lado, e outros sistemas de informação da UE e os dados da Europol, por outro lado, para permitir as verificações automatizadas nos termos do artigo 20.º, do artigo 23.º, do artigo 24.º, n.º 6, alínea c), subalínea ii), do artigo 41.º e do artigo 54.º, n.º 1, alínea b), do presente regulamento. A interoperabilidade deve basear-se no Portal de Pesquisa Europeu (ESP), instituído pelo artigo 6.º do Regulamento (UE) 2019/817 e pelo artigo 6.º do Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0015)), a partir da data prevista no artigo 72.º, n.º 1-B, do Regulamento (UE) 2019/817 e no artigo 68.º, n.º 1-B, do Regulamento (UE) 2019/818.
 
 2.
 
@@ -141,6 +141,18 @@ j) nome(s) habitual(ais);
 k) outras nacionalidades (se for o caso);
 
 l) tipo, número, país de emissão do documento de viagem.
+
+6-A.
+
+Para efeitos das verificações referidas no artigo 20.º, n.º 2, segundo parágrafo, alínea k), o tratamento automatizado nos termos do n.º 1 do presente artigo permite ao sistema central ETIAS consultar o Eurodac, instituído pelo Regulamento (UE) 2024/1358 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0016)), com base nos seguintes dados apresentados pelos requerentes nos termos do artigo 17.º, n.º 2, alíneas a) a d), do presente regulamento:
+
+a) Apelido, nomes próprios, apelidos de solteiro, apelido de nascimento, data de nascimento, local de nascimento, sexo, nacionalidade atual;
+
+b) Outros nomes (pseudónimos, nomes artísticos, nomes habituais), se for o caso;
+
+c) Outras nacionalidades, se for o caso;
+
+d) Tipo, número, país de emissão do documento de viagem.
 
 7. Para efeitos da realização das verificações referidas no artigo 20.º, n.º 2, alínea j), as verificações automatizadas nos termos do artigo 20.º, do artigo 24.º, n.º 6, alínea c), subalínea ii), e do artigo 54.º, n.º 1, alínea b), permitem ao Sistema Central ETIAS consultar os dados da Europol, com os dados a que se refere o artigo 17.º, n.º 2, alíneas a), a-A), b), c), d), f), g), j), k) e m), e o artigo 17.º, n.º 8.
 

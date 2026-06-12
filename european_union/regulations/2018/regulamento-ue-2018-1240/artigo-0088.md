@@ -26,6 +26,6 @@ g) Os Estados-Membros e a unidade central ETIAS comunicaram à Comissão os dado
 
 5. Os Estados-Membros e a unidade central ETIAS começam a utilizar o ETIAS a partir da data determinada pela Comissão em conformidade com o n.º 1.
 
-6. A interoperabilidade, a que se refere o artigo 11.º, com o ECRIS-TCN tem início quando o CIR entrar em funcionamento. O ETIAS entra em funcionamento independentemente de estar estabelecida a interoperabilidade com o ECRIS-TCN.
+6. O ETIAS começa a funcionar independentemente de estar viabilizada a interoperabilidade com o Eurodac ou o sistema ECRIS-TCN.
 
 7. O ETIAS começa a funcionar independentemente de ser possível consultar as bases de dados da Interpol, conforme referido no artigo 12.º.

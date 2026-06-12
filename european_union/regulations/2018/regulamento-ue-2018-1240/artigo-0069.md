@@ -1,6 +1,8 @@
 ###### Artigo 69.º — Conservação de registos
 
-1. A eu-LISA conserva os registos de todas as operações de tratamento de dados realizadas no âmbito do Sistema de Informação ETIAS. Esses registos indicam:
+1.
+
+A eu-LISA conserva os registos de todas as operações de tratamento de dados realizadas no âmbito do Sistema de Informação ETIAS. Esses registos indicam:
 
 a) A finalidade do acesso;
 
@@ -13,6 +15,8 @@ c-A) Sempre que adequado, uma referência à utilização do ESP para consultar 
 d) As respostas positivas desencadeadas durante o tratamento automatizado previsto no artigo 20.º;
 
 e) Os dados utilizados para a verificação da identidade armazenados no sistema central ETIAS ou outros sistemas de informação e bases de dados;
+
+e-A) Sempre que pertinente, uma referência às consultas efetuadas no sistema central ETIAS para efeitos dos artigos 14.º e 15.º do Regulamento (UE) 2024/1356, às respostas positivas desencadeadas e aos resultados dessas consultas.
 
 f) Os resultados do processo de verificação referido no artigo 22.º; e
 

@@ -4,7 +4,7 @@
 
 O presente regulamento aplica-se às seguintes categorias de nacionais de países terceiros:
 
-a) Nacionais de países terceiros constantes da lista do anexo II do Regulamento (CE) n.º 539/2001 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0002)) que estão isentos da obrigação de serem detentores de um visto para estadas previstas no território dos Estados-Membros de duração total não superior a 90 dias num período de 180 dias;
+a) Nacionais de países terceiros constantes da lista do anexo II do Regulamento (CE) n.º 539/2001 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0002)) que estão isentos da obrigação de serem detentores de um visto para estadas previstas no território dos Estados-Membros de duração total não superior a 90 dias num período de 180 dias;
 
 b) Pessoas que, nos termos do artigo 4.º, n.º 2, do Regulamento (CE) n.º 539/2001, estão dispensadas da obrigação de visto para estadas previstas no território dos Estados-Membros de duração total não superior a 90 dias num período de 180 dias;
 
@@ -32,7 +32,7 @@ f) Aos titulares de um visto nacional de longa duração;
 
 g) Aos nacionais de Andorra, Mónaco e São Marinho e aos titulares de um passaporte emitido pelo Estado da Cidade do Vaticano ou pela Santa Sé;
 
-h) Aos nacionais de países terceiros que sejam titulares de uma autorização de pequeno tráfego fronteiriço emitida pelos Estados-Membros nos termos do Regulamento (CE) n.º 1931/2006 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0003)), caso esses titulares exerçam o seu direito no âmbito do regime do pequeno tráfego fronteiriço;
+h) Aos nacionais de países terceiros que sejam titulares de uma autorização de pequeno tráfego fronteiriço emitida pelos Estados-Membros nos termos do Regulamento (CE) n.º 1931/2006 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0003)), caso esses titulares exerçam o seu direito no âmbito do regime do pequeno tráfego fronteiriço;
 
 i) Às pessoas ou categorias de pessoas a que se refere o artigo 4.º, n.º 1, alíneas a) a f), do Regulamento (CE) n.º 539/2001;
 
@@ -40,4 +40,4 @@ j) Aos nacionais de países terceiros, titulares de passaportes diplomáticos ou
 
 k) Às pessoas sujeitas à obrigação de visto nos termos do artigo 4.º, n.º 3, do Regulamento (CE) n.º 539/2001;
 
-l) Aos nacionais de países terceiros que exerçam o seu direito à mobilidade nos termos da Diretiva 2014/66/UE ([^4^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0004)) ou da Diretiva (UE) 2016/801 ([^5^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0005)) do Parlamento Europeu e do Conselho.
+l) Aos nacionais de países terceiros que exerçam o seu direito à mobilidade nos termos da Diretiva 2014/66/UE ([^4^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0004)) ou da Diretiva (UE) 2016/801 ([^5^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0005)) do Parlamento Europeu e do Conselho.

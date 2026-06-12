@@ -30,7 +30,7 @@ a) A transferência dos dados é efetuada em conformidade com as disposições a
 
 b) O país terceiro aceitou tratar os dados exclusivamente para a finalidade para a qual foram transmitidos; e
 
-c) Relativamente ao nacional de país terceiro em causa, foi emitida uma decisão de regresso, adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0017)), desde que a execução dessa decisão de regresso não esteja suspensa e desde que não tenha sido interposto recurso que possa levar à suspensão da sua execução.
+c) Relativamente ao nacional de país terceiro em causa, foi emitida uma decisão de regresso, adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0019)), desde que a execução dessa decisão de regresso não esteja suspensa e desde que não tenha sido interposto recurso que possa levar à suspensão da sua execução.
 
 4. As transferências de dados pessoais para países terceiros ao abrigo do n.º 3 não afetam os direitos dos requerentes ou dos beneficiários de proteção internacional, em especial em matéria de não repulsão.
 

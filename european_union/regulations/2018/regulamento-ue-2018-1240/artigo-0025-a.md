@@ -14,4 +14,6 @@ d) os dados a que se refere o artigo 20.º do Regulamento (UE) 2018/1862 tratado
 
 e) os dados a que se refere o artigo 4.º do Regulamento (UE) 2018/1860 tratados para os fins previstos no artigo 3.º desse regulamento;
 
+f) Os dados referidos nos artigos 17.º, 19.º, 21.º, 22.º, 23.º, 24.º e 26.º do Regulamento (UE) 2024/1358.
+
 2. Na medida em que a resposta positiva resulte de uma verificação realizada nos termos do artigo 20.º, n.º 2, alínea n), o pessoal devidamente autorizado das unidades nacionais ETIAS também tem acesso direto ou indireto aos dados pertinentes dos registos criminais nacionais dos respetivos Estados-Membros, em conformidade com a legislação nacional, a fim de obter as informações sobre nacionais de países terceiros, como definidos no Regulamento (UE) 2019/816, e apátridas condenados por infrações terroristas ou qualquer outra infração penal enumerada no anexo ao presente regulamento para os efeitos referidos no n.º 1 do presente artigo.

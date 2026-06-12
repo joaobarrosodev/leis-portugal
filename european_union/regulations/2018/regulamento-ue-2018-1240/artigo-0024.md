@@ -22,7 +22,7 @@ Não se aplicam os indicadores de risco específicos baseados nos riscos de imig
 
 4. Um pedido de autorização de viagem não é recusado com base num risco de imigração ilegal na aceção do artigo 37.º, n.º 1, alínea c).
 
-5. Sempre que o tratamento automatizado nos termos do artigo 20.º mostrar uma resposta positiva correspondente a uma indicação de não admissão ou de interdição de permanência, tal como referido no artigo 24.º do Regulamento (CE) n.º 1987/2006 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0015)), a unidade nacional ETIAS verifica o fundamento da decisão que motivou a inserção da indicação no SIS. Se este fundamento estiver relacionado com um risco de imigração ilegal, a indicação não é tida em conta para a avaliação do pedido. A unidade nacional ETIAS procede em conformidade com o artigo 25.º, n.º 2, do Regulamento (CE) n.º 1987/2006.
+5. Sempre que o tratamento automatizado nos termos do artigo 20.º mostrar uma resposta positiva correspondente a uma indicação de não admissão ou de interdição de permanência, tal como referido no artigo 24.º do Regulamento (CE) n.º 1987/2006 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0017)), a unidade nacional ETIAS verifica o fundamento da decisão que motivou a inserção da indicação no SIS. Se este fundamento estiver relacionado com um risco de imigração ilegal, a indicação não é tida em conta para a avaliação do pedido. A unidade nacional ETIAS procede em conformidade com o artigo 25.º, n.º 2, do Regulamento (CE) n.º 1987/2006.
 
 6.
 

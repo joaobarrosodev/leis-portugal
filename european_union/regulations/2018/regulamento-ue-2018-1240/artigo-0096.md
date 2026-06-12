@@ -6,6 +6,6 @@ O presente regulamento é aplicável a contar da data estabelecida pela Comissã
 
 O artigo 11.º-B é aplicável a partir de 3 de agosto de 2021.
 
-As disposições relativas à consulta do Eurodac são aplicáveis a partir da data em que a reformulação do Regulamento (UE) n.º 603/2013 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0027)) se tornar aplicável.
+As disposições relativas à consulta do Eurodac são aplicáveis a partir da data em que a reformulação do Regulamento (UE) n.º 603/2013 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0029)) se tornar aplicável.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável nos Estados-Membros nos termos dos Tratados.

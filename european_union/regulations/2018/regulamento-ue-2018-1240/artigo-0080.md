@@ -6,7 +6,7 @@ O Regulamento (UE) 2016/399 é alterado do seguinte modo:
 
 a) A alínea b) passa a ter a seguinte redação:
 
-«b) Estar na posse de um visto válido, se tal for exigido nos termos do Regulamento (CE) n.º 539/2001 ([^*3^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0022)) do Conselho, ou de uma autorização de viagem válida, se tal for exigido nos termos do Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/dbda27a5-e02e-11f0-8439-01aa75ed71a1.0020.02/DOC_1#E0023)), exceto se for detentor de um título de residência válido ou de um visto de longa duração válido;
+«b) Estar na posse de um visto válido, se tal for exigido nos termos do Regulamento (CE) n.º 539/2001 ([^*3^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0024)) do Conselho, ou de uma autorização de viagem válida, se tal for exigido nos termos do Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/cd778cad-7b20-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0025)), exceto se for detentor de um título de residência válido ou de um visto de longa duração válido;
 
 b) São aditados os seguintes parágrafos:
 
