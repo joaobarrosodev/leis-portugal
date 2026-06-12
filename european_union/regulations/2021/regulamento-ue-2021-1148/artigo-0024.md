@@ -1,0 +1,9 @@
+###### Artigo 24.º — Informação, comunicação e publicidade
+
+1. Os destinatários do financiamento da União evidenciam a origem dos fundos e asseguram a notoriedade do financiamento da União, em especial ao promoverem as ações e os respetivos resultados, mediante a prestação de informação coerente, eficaz, relevante e proporcionada, dirigida a diversos públicos, incluindo meios de comunicação social e público em geral. A notoriedade do financiamento da União deve ser assegurada e essa informação ser prestada, exceto em casos devidamente justificados em que a divulgação pública dessa informação não seja possível ou adequada ou em que a difusão da informação seja limitada por lei, nomeadamente por razões de segurança, ordem pública, investigações criminais ou proteção de dados pessoais. A fim de assegurar a notoriedade da União, os seus destinatários fazem referência à origem do financiamento quando comunicarem publicamente sobre a ação em questão e ostentam o emblema da União.
+
+2. Para alcançar um público tão vasto quanto possível, a Comissão realiza ações de informação e de comunicação sobre o Instrumento, sobre as ações levadas a cabo ao abrigo do Instrumento e sobre os resultados obtidos.
+
+Os recursos financeiros afetados ao Instrumento contribuem igualmente para a comunicação institucional das prioridades políticas da União, na medida em que estas estejam relacionadas com os objetivos do Instrumento.
+
+3. A Comissão publica os programas de trabalho do instrumento temático a que se refere o artigo 8.º. No que respeita ao apoio prestado em regime de gestão direta ou indireta, a Comissão publica as informações referidas no artigo 38.º, n.º 2, do Regulamento Financeiro num sítio Web acessível ao público e atualiza periodicamente essas informações. Essas informações são publicadas utilizando um formato aberto e legível por máquina, que permita que os dados sejam classificados, pesquisados, extraídos e comparados.

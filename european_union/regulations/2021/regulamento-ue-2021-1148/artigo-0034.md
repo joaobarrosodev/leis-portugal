@@ -1,0 +1,7 @@
+###### Artigo 34.º — Entrada em vigor e aplicação
+
+O presente regulamento entra em vigor no dia da sua publicação no *Jornal Oficial da União Europeia*.
+
+O presente regulamento é aplicável desde 1 de janeiro de 2021.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável nos Estados-Membros em conformidade com os Tratados.
