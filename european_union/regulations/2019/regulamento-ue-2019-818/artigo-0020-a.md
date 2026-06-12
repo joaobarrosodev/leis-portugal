@@ -1,0 +1,5 @@
+###### Artigo 20.º-A — Acesso ao repositório comum de dados de identificação para fins de identificação ou verificação da identidade nos termos do Regulamento (UE) 2024/1356
+
+1. As consultas do CIR devem ser realizadas pelas autoridades de triagem, na aceção do artigo 2.º, ponto 10, do Regulamento (UE) 2024/1356 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/2b976f77-853d-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0011)), apenas para efeitos de identificação ou verificação da identidade de uma pessoa nos termos do artigo 14.º desse regulamento, desde que o processo tenha sido iniciado na presença dessa pessoa.
+
+2. Sempre que a consulta indicar que os dados relativos a essa pessoa estão armazenados no CIR, as autoridades de triagem, na aceção do artigo 2.º, ponto 10, do Regulamento (UE) 2024/1356 têm acesso para consultar os dados referidos no artigo 18.º, n.º 1, do presente regulamento e os dados referidos no artigo 18.º, n.º 1, do Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho.

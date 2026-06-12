@@ -1,6 +1,8 @@
 ###### Artigo 16.º — Manutenção de registos
 
-1. Sem prejuízo do disposto nos artigos 12.º e 18.º do Regulamento (UE) 2018/1862 e no artigo 29.º do Regulamento (UE) 2019/816, a eu-LISA deve conservar registos de todas as operações de tratamento de dados realizadas no serviço partilhado BMS. Esses registos devem incluir o seguinte:
+1.
+
+[**►M6**](http://publications.europa.eu/resource/celex/32024R1358) Sem prejuízo do disposto no artigo 51.º do Regulamento (UE) 2024/1358, nos artigos 12.º e 18.º do Regulamento (UE) 2018/1862 e no artigo 31.º do Regulamento (UE) 2019/816, a eu-LISA deve conservar registos de todas as operações de tratamento de dados realizadas no serviço partilhado BMS.**◄** Esses registos devem incluir o seguinte:
 
 a) O Estado-Membro ou a agência da União que inicia a consulta;
 

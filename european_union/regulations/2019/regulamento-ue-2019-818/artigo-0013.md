@@ -6,7 +6,9 @@ O serviço partilhado BMS armazena os modelos biométricos, que obtém dos segui
 
 a) Os dados referidos no artigo 20.º, n.º 3, alíneas w) e y), à exceção dos dados relativos a impressões palmares, do Regulamento (UE) 2018/1862;
 
-b) Os dados referidos no artigo 5.º, n.º 1, alínea b) e no n.º 3 do Regulamento (UE) 2019/816.
+b) Os dados referidos no artigo 5.º, n.º 1, alínea b), e n.º 3, do Regulamento (UE) 2019/816;
+
+c) Os dados referidos no artigo 17.º, n.º 1, alíneas a) e b), no artigo 19.º, n.º 1, alíneas a) e b), no artigo 21.º, n.º 1, alíneas a) e b), no artigo 22.º, n.º 2, alíneas a) e b), no artigo 23.º, n.º 2, alíneas a) e b), no artigo 24.º, n.º 2, alíneas a) e b), e no artigo 26.º, n.º 2, alíneas a) e b), do Regulamento (UE) 2024/1358.
 
 Os modelos biométricos são armazenados no serviço partilhado BMS, separados de forma lógica de acordo com o sistema de informação de onde provêm os dados.
 

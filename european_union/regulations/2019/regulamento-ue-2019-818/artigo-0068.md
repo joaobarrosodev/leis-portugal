@@ -16,7 +16,7 @@ A Comissão fixa a data a que se refere o primeiro parágrafo, que não pode ser
 
 1-A.
 
-Sem prejuízo do disposto no n.º 1 do presente artigo, o portal europeu de pesquisa entra em funcionamento, apenas para fins do tratamento automatizado nos termos dos artigos 9.º-A e 22.º-B do Regulamento (CE) n.º 767/2008, a partir da data de entrada em funcionamento do VIS nos termos do artigo 11.º do Regulamento (UE) 2021/1134 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/b0504e20-ee4d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0018)).
+Sem prejuízo do disposto no n.º 1 do presente artigo, o portal europeu de pesquisa entra em funcionamento, apenas para fins do tratamento automatizado nos termos dos artigos 9.º-A e 22.º-B do Regulamento (CE) n.º 767/2008, a partir da data de entrada em funcionamento do VIS nos termos do artigo 11.º do Regulamento (UE) 2021/1134 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/2b976f77-853d-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0022)).
 
 1-B. Sem prejuízo do disposto no n.º 1 do presente artigo, o ESP apenas entra em funcionamento, para efeitos das verificações automatizadas nos termos do artigo 20.º, do artigo 23.º, do artigo 24.º, n.º 6, alínea c), subalínea ii), do artigo 41.º e do artigo 54.º, n.º 1, alínea b), do Regulamento (UE) 2018/1240, depois de se encontrarem preenchidas as condições estabelecidas no artigo 88.º desse regulamento.
 

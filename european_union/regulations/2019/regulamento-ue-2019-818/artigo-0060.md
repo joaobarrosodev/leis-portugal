@@ -4,7 +4,7 @@ O Regulamento (UE) 2018/1862 é alterado do seguinte modo:
 
 1) Ao artigo 3.º, são aditados os seguintes pontos:
 
-«18) “ESP”, o portal europeu de pesquisa criado pelo artigo 6.º, n.º 1.º, Regulamento (UE) 2019/818 ([^*6^](http://publications.europa.eu/resource/cellar/b0504e20-ee4d-11ef-b5e9-01aa75ed71a1.0020.02/DOC_1#E0015));
+«18) “ESP”, o portal europeu de pesquisa criado pelo artigo 6.º, n.º 1.º, Regulamento (UE) 2019/818 ([^*6^](http://publications.europa.eu/resource/cellar/2b976f77-853d-11f1-bf5e-01aa75ed71a1.0021.02/DOC_1#E0019));
 
 19) “serviço partilhado BMS”, o serviço partilhado de correspondências biométricas criado pelo artigo 12.º, n.º 1, do Regulamento (UE) 2019/818;
 
