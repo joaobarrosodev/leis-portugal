@@ -10,11 +10,11 @@ a) É aditada a seguinte alínea:
 
 b) É aditada a seguinte alínea:
 
-«l) Caso seja aplicável, estatuto da pessoa, indicando que o nacional de país terceiro é um [**►C1**](http://publications.europa.eu/resource/celex/32017R2226R%2801%29) membro da família de um cidadão da União, a quem se aplica a Diretiva 2004/38/CE**◄** do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0016)), ou de um nacional de país terceiro que beneficia do direito de livre circulação equivalente ao dos cidadãos da União nos termos de acordo entre a União e os seus Estados-Membros, por uma lado, e um país terceiro, por outro.
+«l) Caso seja aplicável, estatuto da pessoa, indicando que o nacional de país terceiro é um [**►C1**](http://publications.europa.eu/resource/celex/32017R2226R%2801%29) membro da família de um cidadão da União, a quem se aplica a Diretiva 2004/38/CE**◄** do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0018)), ou de um nacional de país terceiro que beneficia do direito de livre circulação equivalente ao dos cidadãos da União nos termos de acordo entre a União e os seus Estados-Membros, por uma lado, e um país terceiro, por outro.
 
 2) Ao artigo 13.º é aditado o seguinte número:
 
-«3. Caso tenha sido tomada a decisão de anular ou revogar um visto, a autoridade responsável pelos vistos que tomou tal decisão extrai e exporta de imediato do VIS para o Sistema de Entrada/Saída criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0017)) (SES) os dados enumerados no artigo 19.º, n.º 1, desse Regulamento.
+«3. Caso tenha sido tomada a decisão de anular ou revogar um visto, a autoridade responsável pelos vistos que tomou tal decisão extrai e exporta de imediato do VIS para o Sistema de Entrada/Saída criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0019)) (SES) os dados enumerados no artigo 19.º, n.º 1, desse Regulamento.
 
 3) Ao artigo 14.º é aditado o seguinte número:
 
@@ -54,7 +54,7 @@ a) Extrair os dados relativos a vistos diretamente do VIS e importá-los para o 
 
 b) Extrair os dados relativos a vistos diretamente do VIS e importá-los para o SES no caso de um visto ser anulado, revogado ou prorrogado em conformidade com o artigo 19.º do Regulamento (UE) 2017/2226 e com os artigos 13.º e 14.º do presente regulamento;
 
-c) Verificar a autenticidade e a validade do visto, verificar se as condições de entrada no território dos Estados-Membros, em conformidade com o artigo 6.º do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0018)), estão preenchidas, ou ambas, como referido no artigo 18.º, n.º 2, do presente regulamento;
+c) Verificar a autenticidade e a validade do visto, verificar se as condições de entrada no território dos Estados-Membros, em conformidade com o artigo 6.º do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0020)), estão preenchidas, ou ambas, como referido no artigo 18.º, n.º 2, do presente regulamento;
 
 d) Controlar se os nacionais de países terceiros isentos da obrigação de visto que não têm um processo individual registado no SES foram previamente registados no VIS em conformidade com o artigo 23.º do Regulamento (UE) 2017/2226 e com o artigo 19.º-A do presente regulamento;
 

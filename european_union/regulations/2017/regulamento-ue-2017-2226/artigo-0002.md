@@ -10,7 +10,7 @@ b) Aos nacionais de países terceiros que, aquando da entrada e da saída do ter
 
 i) sejam [**►C1**](http://publications.europa.eu/resource/celex/32017R2226R%2801%29) membros da família de um cidadão da União, a quem se aplica a Diretiva 2004/38/CE**◄**, ou de um nacional de país terceiro que beneficie de um direito de livre circulação equivalente ao dos cidadãos da União, ao abrigo de um acordo entre a União e os seus Estados-Membros, por um lado, e um país terceiro, por outro; e
 
-ii) não sejam titulares de um cartão de residência nos termos da Diretiva 2004/38/CE nem de um título de residência nos termos do Regulamento (CE) n.º 1030/2002 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0002)).
+ii) não sejam titulares de um cartão de residência nos termos da Diretiva 2004/38/CE nem de um título de residência nos termos do Regulamento (CE) n.º 1030/2002 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0002)).
 
 2. O presente regulamento é igualmente aplicável aos nacionais de países terceiros aos quais foi recusada a entrada para uma estada de curta duração no território dos Estados-Membros, em conformidade com o artigo 14.º do Regulamento (UE) 2016/399.
 
@@ -28,7 +28,7 @@ ii) esses nacionais de países terceiros sejam titulares de um cartão de resid�
 
 c) Titulares de títulos de residência na aceção do artigo 2.º, ponto 16, do Regulamento (UE) 2016/399, que não os abrangidos pelas alíneas a) e b) do presente número;
 
-d) Nacionais de países terceiros que exerçam o seu direito à mobilidade nos termos da Diretiva 2014/66/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0003)) ou da Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0004));
+d) Nacionais de países terceiros que exerçam o seu direito à mobilidade nos termos da Diretiva 2014/66/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0003)) ou da Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0004));
 
 e) Titulares de vistos de longa duração;
 

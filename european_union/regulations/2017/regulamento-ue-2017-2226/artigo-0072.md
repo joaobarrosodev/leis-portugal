@@ -26,7 +26,7 @@ f) Uma apreciação da segurança do SES;
 
 g) Uma apreciação de quaisquer implicações, incluindo um impacto desproporcionado no fluxo de tráfego nos pontos de passagem de fronteira e implicações com impacto no orçamento da União.
 
-As avaliações incluem as recomendações eventualmente necessárias. A Comissão transmite o relatório de avaliação ao Parlamento Europeu, ao Conselho, à Autoridade Europeia para a Proteção de Dados e à Agência dos Direitos Fundamentais da União Europeia criada pelo Regulamento (CE) n.º 168/2007 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0022)).
+As avaliações incluem as recomendações eventualmente necessárias. A Comissão transmite o relatório de avaliação ao Parlamento Europeu, ao Conselho, à Autoridade Europeia para a Proteção de Dados e à Agência dos Direitos Fundamentais da União Europeia criada pelo Regulamento (CE) n.º 168/2007 do Conselho ([^20^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0024)).
 
 Essas avaliações incluem também uma apreciação da utilização das disposições referidas no artigo 60.º, quer em termos de frequência – número de nacionais de países terceiros que utilizam estas disposições por Estado-Membro, nacionalidade dos mesmos e duração média da sua estada – quer quanto às implicações práticas, e têm em conta quaisquer desenvolvimentos conexos na política de vistos da União. O primeiro relatório de avaliação pode incluir opções tendo em vista a supressão gradual das disposições a que se refere o artigo 60.º e a sua substituição por um instrumento da União. É acompanhado, sendo o caso, de uma proposta legislativa de alteração das disposições referidas no artigo 60.º.
 

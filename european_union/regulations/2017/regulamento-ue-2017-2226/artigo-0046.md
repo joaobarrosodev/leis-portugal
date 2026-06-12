@@ -4,7 +4,7 @@
 
 A eu-LISA conserva registos de todas as operações de tratamento de dados realizadas no SES. Esses registos indicam:
 
-a) A finalidade do acesso referido no artigo 9.º, n.º 2;
+a) A finalidade do acesso a que se refere o artigo 9.º, n.^os^ 2, 2-A e 2-B;
 
 b) A data e a hora;
 

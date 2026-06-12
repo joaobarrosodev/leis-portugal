@@ -22,7 +22,7 @@ b) No caso de pesquisas com impressões digitais, foi lançada uma pesquisa pré
 
 Contudo, as condições adicionais referidas nas alíneas a) e b) do primeiro parágrafo não se aplicam se existirem motivos razoáveis para considerar que a comparação com os sistemas dos outros Estados-Membros não levaria à verificação da identidade do titular dos dados ou em caso de urgência se for necessário impedir um perigo iminente para a vida de uma pessoa associado a uma infração terrorista ou a outra infração penal grave. Esses motivos razoáveis são incluídos no pedido eletrónico ou escrito enviado pela unidade operacional da autoridade designada para o ou o ponto central de acesso.
 
-Um pedido de consulta do VIS sobre o mesmo titular dos dados pode ser apresentado paralelamente a um pedido de consulta do SES, em conformidade com as condições estabelecidas na Decisão 2008/633/JAI do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0012)).
+Um pedido de consulta do VIS sobre o mesmo titular dos dados pode ser apresentado paralelamente a um pedido de consulta do SES, em conformidade com as condições estabelecidas na Decisão 2008/633/JAI do Conselho ([^14^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0014)).
 
 3. O acesso ao SES enquanto ferramenta para consultar o historial das viagens ou dos períodos de estada autorizada no território dos Estados-Membros de um suspeito conhecido, de um autor conhecido, ou de uma vítima presumível conhecida, de uma infração terrorista ou outra infração penal grave, é autorizado quando as condições previstas no n.º 1 estiverem preenchidas.
 

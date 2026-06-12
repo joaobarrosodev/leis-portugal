@@ -24,7 +24,9 @@ i) Lutar contra a fraude de identidade e a utilização fraudulenta de documento
 
 j) Garantir a identificação correta das pessoas;
 
-k) Apoiar os objetivos do Sistema Europeu de Informação e Autorização de Viagem (ETIAS) estabelecidos pelo Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0008)).
+k) Apoiar os objetivos do Sistema Europeu de Informação e Autorização de Viagem (ETIAS) estabelecidos pelo Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0008));
+
+l) Apoiar os objetivos da triagem criada pelo Regulamento (UE) 2024/1356 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0009)), em particular no que diz respeito aos controlos previstos nos artigos 14.º a 16.º do referido regulamento.
 
 2.
 

@@ -4,7 +4,7 @@ O Regulamento (UE) n.º 1077/2011 é alterado do seguinte modo:
 
 1) No artigo 1.º, o n.º 2 passa a ter a seguinte redação:
 
-«2. A Agência é responsável pela gestão operacional do Sistema de Informação Schengen de segunda geração (SIS II), do Sistema de Informação sobre Vistos, do Eurodac e do Sistema de Entrada/Saída (SES) criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0019)) (SES).
+«2. A Agência é responsável pela gestão operacional do Sistema de Informação Schengen de segunda geração (SIS II), do Sistema de Informação sobre Vistos, do Eurodac e do Sistema de Entrada/Saída (SES) criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0021)) (SES).
 
 2) É inserido o seguinte artigo:
 
@@ -16,7 +16,7 @@ b) As funções relacionadas com a formação para a utilização técnica do SE
 
 3) No artigo 7.º, os n.^os^ 5 e 6 passam a ter a seguinte redação:
 
-«5. As funções relacionadas com a gestão operacional da infraestrutura de comunicação podem ser confiadas a entidades ou organismos externos de direito privado de acordo com o Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0020)). Nesse caso, o fornecedor da rede fica vinculado pelas medidas de segurança referidas no n.º 4 do presente artigo e não tem de forma alguma acesso aos dados operacionais do SIS II, do VIS, do Eurodac e do SES, nem aos intercâmbios SIRENE relativos ao SIS II.
+«5. As funções relacionadas com a gestão operacional da infraestrutura de comunicação podem ser confiadas a entidades ou organismos externos de direito privado de acordo com o Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^*4^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0022)). Nesse caso, o fornecedor da rede fica vinculado pelas medidas de segurança referidas no n.º 4 do presente artigo e não tem de forma alguma acesso aos dados operacionais do SIS II, do VIS, do Eurodac e do SES, nem aos intercâmbios SIRENE relativos ao SIS II.
 
 6. Sem prejuízo dos contratos existentes no que respeita à rede SIS II, VIS, Eurodac e SES, a gestão das chaves criptográficas continua a ser da competência da Agência e não pode ser confiada a nenhuma entidade externa de direito privado.
 

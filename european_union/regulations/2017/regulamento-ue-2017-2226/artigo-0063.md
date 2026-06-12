@@ -22,7 +22,7 @@ h) Número de pessoas dispensadas da recolha de impressões digitais, ao abrigo 
 
 i) Número de nacionais de países terceiros a quem foi recusada a entrada, nacionalidades dos nacionais de países terceiros a quem foi recusada a entrada, tipo de fronteira (terrestre, aérea ou marítima) do ponto de passagem de fronteira no qual a entrada foi recusada e motivos pelos quais a entrada foi recusada tal como referido no artigo 18.º, n.º 6, alínea d).
 
-O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, criada pelo Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0021)), deve ter acesso à consulta dos dados referidos no primeiro parágrafo do presente número para efeitos de efetuar as análises de risco e as avaliações da vulnerabilidade a que se referem os artigos 11.º e 13.º desse regulamento.
+O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, criada pelo Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0023)), deve ter acesso à consulta dos dados referidos no primeiro parágrafo do presente número para efeitos de efetuar as análises de risco e as avaliações da vulnerabilidade a que se referem os artigos 11.º e 13.º desse regulamento.
 
 2. Para os efeitos do n.º 1 do presente artigo, a eu-LISA armazena os dados referidos nesse número no repositório central para a elaboração de relatórios e estatísticas referido no artigo 39.º do Regulamento (UE) 2019/817.
 

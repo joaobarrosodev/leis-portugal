@@ -24,7 +24,7 @@ f) Se for caso disso, a nova data de termo de validade da estada ou do visto aut
 
 O registo de entrada/saída deve indicar o ou os motivos da revogação ou anulação da estada de curta duração, a saber:
 
-a) Uma decisão de regresso adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0011));
+a) Uma decisão de regresso adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/5e4ee0df-7ab6-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0013));
 
 b) Qualquer outra decisão tomada pelas autoridades competentes do Estado-Membro, em conformidade com o direito nacional, que implique o regresso, o afastamento ou a partida voluntária do nacional de país terceiro que não preenche ou que deixou de preencher as condições de entrada ou de estada no território dos Estados-Membros.
 
