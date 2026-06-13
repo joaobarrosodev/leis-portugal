@@ -66,7 +66,7 @@ g) Alfândega do Freixieiro;
 
 h) Alfândega do Funchal;
 
-i) Alfândega do Jardim do Tabaco;
+i) [Revogada.]
 
 j) Alfândega de Leixões;
 
@@ -78,10 +78,14 @@ m) Alfândega de Ponta Delgada;
 
 n) Alfândega de Setúbal;
 
-o) Alfândega de Viana do Castelo.
+o) Alfândega de Sines;
+
+p) Alfândega de Viana do Castelo.
 
 4 - A área de jurisdição das direções de finanças e das alfândegas é definida por despacho do diretor-geral da Autoridade Tributária e Aduaneira, publicado na 2.ª série do Diário da República.
 
 5 - Sem prejuízo do disposto no número anterior, pode o diretor-geral, com fundamento, designadamente, em critérios de economia de custos, proximidade geográfica, conveniência processual ou eficiência e eficácia dos serviços, ouvidos os diretores das alfândegas envolvidas, autorizar que o exercício da ação tributária e aduaneira sobre determinados operadores económicos, suas mercadorias e locais de armazenamento, se faça por estância aduaneira diferente da que, por força do número anterior, lhes competiria.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 256/2026/1 - Diário da República n.º 112/2026, Série I de 2026-06-12](https://diariodarepublica.pt/dr/detalhe/portaria/256-2026-1131612576), em vigor a partir de 2026-06-13, com efeitos a partir de 2027-01-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2025/1 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/portaria/155-2025-913947259), em vigor a partir de 2025-04-08, produz efeitos a partir de 2025-10-01
