@@ -18,7 +18,7 @@ Para efeitos do disposto na presente directiva, entende-se por:
 
 5. Açúcares:
 
-1. Os açúcares definidos na Directiva 2001/111/CE ([^10^](http://publications.europa.eu/resource/cellar/15f12ef3-c1d0-4170-88ad-a07778424252.0018.04/DOC_1#E0010));
+1. Os açúcares definidos na Directiva 2001/111/CE ([^5^](http://publications.europa.eu/resource/cellar/7f3a0f42-431d-11f1-8095-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 2. O xarope de frutose;
 

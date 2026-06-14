@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-07-12 | M1 |
 | 2008-01-01 | REGULAMENTO (CE) n. o 1182/2007 |
 | 2013-11-18 | REGULAMENTO (UE) N. o 1021/2013 |
+| 2026-06-14 | DIRETIVA (UE) 2024/1438 |
