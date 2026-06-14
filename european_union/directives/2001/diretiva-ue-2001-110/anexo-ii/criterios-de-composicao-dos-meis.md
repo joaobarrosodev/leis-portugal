@@ -4,7 +4,7 @@ O mel é constituído essencialmente por diversos açúcares, predominando a glu
 
 Quando comercializado como tal ou quando utilizado em qualquer produto destinado ao consumo humano, não pode ter sido ser adicionado ao mel nenhum ingrediente alimentar, nem sequer nenhum aditivo alimentar. O mel deve estar isento, na medida do possível, de matérias orgânicas ou inorgânicas estranhas à sua composição. Com excepção da categoria referida no ponto 3 do anexo I, não deve apresentar sabores ou cheiros anormais, nem ter começado a fermentar, nem apresentar uma acidez que tenha sido alterada artificialmente, nem ter sido aquecido de modo a que as suas enzimas naturais tenham sido destruídas ou consideravelmente inactivadas.
 
-Sem prejuízo do disposto no Anexo I, ponto 2, alínea b), subalínea viii), não pode ser retirado do mel o pólen nem nenhum dos seus componentes, exceto se tal for inevitável aquando da eliminação de matérias orgânicas ou inorgânicas estranhas à sua composição.
+Sem prejuízo do disposto no [**►M2**](http://publications.europa.eu/resource/celex/32024L1438) [**►C1**](http://publications.europa.eu/resource/celex/32024L1438R%2801%29) ponto 3, quarto travessão, do anexo I**◄** **◄**, não pode ser retirado do mel o pólen nem nenhum dos seus componentes, exceto se tal for inevitável aquando da eliminação de matérias orgânicas ou inorgânicas estranhas à sua composição.
 
 Quando comercializado como tal ou quando utilizado em qualquer produto destinado ao consumo humano, o mel deve obedecer aos seguintes critérios de composição:
 
