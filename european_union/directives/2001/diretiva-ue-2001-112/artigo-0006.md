@@ -1,3 +1,3 @@
 ###### Artigo 6.º
 
-Sem prejuízo do disposto na Directiva 89/107/CEE do Conselho, de 21 de Dezembro de 1988, relativa à aproximação das legislações dos Estados-Membros respeitantes aos aditivos que podem ser utilizados nos géneros destinados à alimentação humana ([^11^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#E0011)), só poderão ser utilizados no fabrico dos produtos definidos na parte I do anexo I os tratamentos e substâncias previstos na parte II do anexo I e as matérias-primas que obedeçam ao disposto no anexo II. Além disso, os néctares de frutos deverão obedecer ao disposto no anexo IV.
+Só poderão ser utilizados no fabrico dos produtos definidos na parte I do anexo I os tratamentos e substâncias previstos na parte II do anexo I e as matérias-primas que obedeçam ao disposto no anexo II. Além disso, os néctares de frutos deverão obedecer ao disposto no anexo IV.

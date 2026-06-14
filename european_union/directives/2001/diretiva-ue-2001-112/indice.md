@@ -16,6 +16,10 @@
 
 [Artigo 7.º-A](artigo-0007-a.md)
 
+[Artigo 7.º-B](artigo-0007-b.md)
+
+[Artigo 7.º-C](artigo-0007-c.md)
+
 [Artigo 9.º](artigo-0009.md)
 
 [Artigo 10.º](artigo-0010.md)
@@ -60,40 +64,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0001)) JO C 231 de 9.8.1996, p. 14.
+> ([^1^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0002)) JO C 279 de 1.10.1999, p. 92.
+> ([^2^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios, que altera os Regulamentos (CE) n.º 1924/2006 e (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho e revoga as Diretivas 87/250/CEE da Comissão, 90/496/CEE do Conselho, 1999/10/CE da Comissão, 2000/13/CE do Parlamento Europeu e do Conselho, 2002/67/CE e 2008/5/CE da Comissão e o Regulamento (CE) n.º 608/2004 da Comissão (JO L 304 de 22.11.2011, p. 18).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0003)) JO C 56 de 24.2.1997, p. 20.
+> ([^3^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 16.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0004)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^4^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0005)) JO L 311 de 1.12.1975, p. 40.
+> ([^5^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva (UE) 2020/2184 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2020, relativa à qualidade da água destinada ao consumo humano (JO L 435 de 23.12.2020, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0006)) JO L 109 de 6.5.2000, p. 29.
+> ([^6^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 404 de 30.12.2006, p. 9.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0007)) JO L 276 de 6.10.1990, p. 40.
+> ([^7^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 404 de 30.12.2006, p. 26.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0008)) JO L 184 de 7.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 354 de 31.12.2008, p. 7.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0009)) JO L 31 de 1.2.2002, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 338 de 13.11.2004, p. 4.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0010)) JO L 354 de 31.12.2008, p. 16.
+> ([^10^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 354 de 31.12.2008, p. 34.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0011)) JO L 40 de 11.2.1989, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 94/34/CE (JO L 237 de 10.9.1994, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 10 de 12.1.2002, p. 53.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0013)) JO L 330 de 5.12.1998, p. 32.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0014)) JO L 404 de 30.12.2006, p. 9.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0015)) JO L 404 de 30.12.2006, p. 26.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0016)) JO L 354 de 31.12.2008, p. 7.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0017)) JO L 338 de 13.11.2004, p. 4.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0018)) JO L 354 de 31.12.2008, p. 34.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0019)) JO L 10 de 12.1.2002, p. 53.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/53d8dabc-bd85-4b9a-91c5-811e7c3ae247.0014.02/DOC_1#src.E0020)) JO L 10 de 12.1.2002, p. 47.
+> ([^12^](http://publications.europa.eu/resource/cellar/71ad1016-435e-11f1-8095-01aa75ed71a1.0019.02/DOC_1#src.E0013)) JO L 10 de 12.1.2002, p. 47.

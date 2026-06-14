@@ -6,6 +6,9 @@
 | Damasco (**) | *Prunus armeniaca* L. | 11,2 |
 | Banana (**) | *Musa x paradisiacal* L. (excluindo os plátanos) | 21,0 |
 | Groselha negra (*) | *Ribes nigrum* L. | 11,0 |
+| [▼M6](http://publications.europa.eu/resource/celex/32024L1438) |  |  |
+| Coco (*) | *Cocos nucifera* L. | 4,5 |
+| [▼M4](http://publications.europa.eu/resource/celex/32012L0012) |  |  |
 | Uva (*) | *Vitis vinifera* L. ou híbridos desta espécie *Vitis labrusca* L. ou híbridos desta espécie | 15,9 |
 | Toranja (*) | *Citrus x paradisi* Macfad. | 10,0 |
 | Goiaba (**) | *Psidium guajava* L. | 8,5 |

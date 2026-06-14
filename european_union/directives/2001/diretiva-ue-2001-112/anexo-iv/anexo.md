@@ -24,7 +24,9 @@
 | Morangos | 40 |
 | Amoras | 40 |
 | Airelas vermelhas | 30 |
-| Marmelos | 50 |
+| [▼M6](http://publications.europa.eu/resource/celex/32024L1438) |  |
+| Marmelos (*Cydonia oblonga* L.) | 50 |
+| [▼M4](http://publications.europa.eu/resource/celex/32012L0012) |  |
 | Limões e limas | 25 |
 | Outros frutos pertencentes a esta categoria | 25 |
 | II. **Frutos de fraca acidez, com muita polpa ou muito aromáticos, de sumo de paladar pouco agradável no estado natural** |  |
