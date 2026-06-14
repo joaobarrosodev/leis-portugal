@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-01-17 | Directiva 2001/114/CE do Conselho, de 20 de Dezembro de 2001 |
 | 2007-10-07 | DIRECTIVA 2007/61/CE DO CONSELHO de 26 de Setembro de 2007 e mais 1 ato |
+| 2026-06-14 | REGULAMENTO (UE) N. o 1021/2013 e mais 2 atos |

@@ -1,6 +1,8 @@
 ###### Artigo 3.º
 
-A Directiva 2000/13/CE é aplicável aos produtos definidos no anexo I da presente directiva, nas condições seguintes:
+O Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d747b754-431d-11f1-8095-01aa75ed71a1.0020.02/DOC_1#E0001)) é aplicável aos produtos definidos no anexo I da presente diretiva, sob as seguintes condições:
+
+1.
 
 a) As denominações constantes do anexo I são reservadas aos produtos aí referidos e devem, sem prejuízo do disposto na alínea b), ser utilizadas no comércio para designar esses produtos;
 
