@@ -64,7 +64,7 @@ b) Assegure que a pessoa singular ou coletiva, entidade ou organismo constante d
 
 Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes [**►M116**](http://publications.europa.eu/resource/celex/32026R0511) às entidades constantes das entradas 56, 270, 579 e 726**◄** na rubrica “Entidades” do anexo I, nas condições que considerem adequadas e após terem determinado que:
 
-a) Tal é necessário para permitir o pagamento devido pela [**►M116**](http://publications.europa.eu/resource/celex/32026R0511) às entidades constantes das entradas 56, 270, 579 e 726**◄** na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/1bd1b27e-5e53-11f1-aa6d-01aa75ed71a1.0020.03/DOC_2#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
+a) Tal é necessário para permitir o pagamento devido pela [**►M116**](http://publications.europa.eu/resource/celex/32026R0511) às entidades constantes das entradas 56, 270, 579 e 726**◄** na rubrica “Entidades” do anexo I a uma entidade estabelecida na União, num país membro do Espaço Económico Europeu, na Suíça ou num país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0ea8f024-6f08-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0009)), ou a um nacional ou residente de um Estado-Membro, de um país membro do Espaço Económico Europeu, da Suíça ou de um país parceiro enumerado no anexo VIII do Regulamento (UE) n.º 833/2014; e
 
 b) Esse pagamento constitui a indemnização ou prestação concedida na sequência da ocorrência de um risco e não viola o artigo 2.º, n.º 2, do presente regulamento.
 
@@ -121,5 +121,13 @@ Em derrogação do artigo 2.º do presente regulamento, as autoridades competent
 (e) O saldo de caixa desbloqueado não é disponibilizado em violação do disposto no artigo 2.º, n.º 2.
 
 5-K. Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos congelados pertencentes à entidade constante da entrada 639 na rubrica “Entidades” do anexo I do presente regulamento, ou a disponibilização de determinados recursos económicos a essa entidade, nas condições que considerem adequadas após terem determinado que esses fundos e recursos económicos são estritamente necessários para facilitar uma redução significativa da aceitação ou da dependência da importação de petróleo bruto russo e desde que o desbloqueamento de fundos ou a disponibilização de recursos económicos estejam concluídos antes de 24 de outubro de 2026.
+
+5-L.
+
+Em derrogação do artigo 2.º, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes à entidade constante da entrada 692 constantes da rubrica «Entidades» do anexo I do presente regulamento, ou a disponibilização de determinados fundos ou recursos económicos àquela entidade, nas condições que as autoridades competentes considerem adequadas e após terem determinado que esses fundos ou recursos económicos são necessários para:
+
+a) A cessação, até 31 de dezembro de 2026, das operações, contratos ou outros acordos celebrados com a entidade constante da entrada n.º 692 antes de 23 de abril de 2026 e desde que o desbloqueamento ou a disponibilização de fundos ou recursos económicos estejam concluídos até 31 de dezembro de 2026; ou
+
+b) Aquisições industriais de componentes críticos fabricados por essa entidade e para os pagamentos correspondentes para a mesma entidade com vista a permitir a transição para fontes de abastecimento alternativas, desde que o desbloqueamento ou a disponibilização de fundos ou recursos económicos estejam concluídos até 16 de março de 2027.
 
 6. O Estado-Membro em causa informa os outros Estados-Membros e a Comissão de qualquer autorização concedida ao abrigo do presente artigo no prazo de duas semanas a contar da mesma.
