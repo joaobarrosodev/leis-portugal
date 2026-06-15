@@ -2,7 +2,7 @@
 
 1. Os dados apresentados para efeitos da Diretiva 98/8/CE ou do presente regulamento beneficiam de proteção de dados nas condições estabelecidas no presente artigo. O período de proteção de dados tem início no momento em que são apresentados pela primeira vez.
 
-Os dados protegidos ao abrigo do presente artigo, ou cujo período de proteção ao abrigo do presente artigo tenha caducado, não devem ser novamente objeto de proteção.
+Sem prejuízo do artigo 95.º, n.º 5, segundo parágrafo, os períodos de proteção ao abrigo do presente artigo que tenham caducado não podem recomeçar a correr.
 
 2. O período de proteção dos dados, apresentados com vista à aprovação de uma substância ativa existente, caduca 10 anos a contar do primeiro dia do mês seguinte à data da adoção de uma decisão, nos termos do artigo 9.º relativa à aprovação dessa substância ativa para o tipo de produto em causa.
 

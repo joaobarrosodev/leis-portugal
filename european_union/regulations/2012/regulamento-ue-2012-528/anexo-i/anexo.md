@@ -20,19 +20,19 @@
 | Óleo natural | Óleo de lavanda |  | CAS 8000-28-0 |
 | Óleo natural | Óleo de hortelã-pimenta |  | CAS 8006-90-4 |
 | [▼M4](http://publications.europa.eu/resource/celex/32019R1819) |  |  |  |
-| Não disponível | Vinagre [(^1^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0039) | Excluindo o vinagre que não constitua um género alimentício e o vinagre que contenha mais de 10% de ácido acético (quer constitua, quer não um género alimentício). | CAS 8028-52-2 |
+| Não disponível | Vinagre [(^1^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0039) | Excluindo o vinagre que não constitua um género alimentício e o vinagre que contenha mais de 10% de ácido acético (quer constitua, quer não um género alimentício). | CAS 8028-52-2 |
 | [▼M5](http://publications.europa.eu/resource/celex/32019R1820) |  |  |  |
-| Não disponível | *Saccharomyces cerevisiae* (levedura) [(^2^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0040) | Excluindo a *Saccharomyces cerevisiae* que não constitua um género alimentício nem alimento para animais. | CAS 68876-77-7 |
+| Não disponível | *Saccharomyces cerevisiae* (levedura) [(^2^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0040) | Excluindo a *Saccharomyces cerevisiae* que não constitua um género alimentício nem alimento para animais. | CAS 68876-77-7 |
 | [▼M6](http://publications.europa.eu/resource/celex/32019R1821) |  |  |  |
-| Não disponível | Ovo em pó [(^3^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0041) | Excluindo o ovo em pó que não constitua um género alimentício nem alimento para animais. |  |
+| Não disponível | Ovo em pó [(^3^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0041) | Excluindo o ovo em pó que não constitua um género alimentício nem alimento para animais. |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32019R1822) |  |  |  |
-| Não disponível | Mel [(^4^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0042) | Excluindo o mel que não constitua um género alimentício nem alimento para animais. | CAS 8028-66-8 |
+| Não disponível | Mel [(^4^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0042) | Excluindo o mel que não constitua um género alimentício nem alimento para animais. | CAS 8028-66-8 |
 | [▼M8](http://publications.europa.eu/resource/celex/32019R1823) |  |  |  |
-| 200-333-3 | D-Frutose [(^5^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0043) | Excluindo a D-frutose que não constitua um género alimentício nem alimento para animais. | CAS 57-48-7 |
+| 200-333-3 | D-Frutose [(^5^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0043) | Excluindo a D-frutose que não constitua um género alimentício nem alimento para animais. | CAS 57-48-7 |
 | [▼M9](http://publications.europa.eu/resource/celex/32019R1824) |  |  |  |
-| Não disponível | Queijo [(^6^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0044) | Excluindo o queijo que não constitua um género alimentício nem alimento para animais. |  |
+| Não disponível | Queijo [(^6^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0044) | Excluindo o queijo que não constitua um género alimentício nem alimento para animais. |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32019R1825) |  |  |  |
-| Não disponível | Sumo de maçã concentrado [(^7^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0045) | Excluindo o sumo de maçã concentrado que não é abrangido pela definição constante do anexo I, parte I, ponto 2, da Diretiva 2001/112/CE do Conselho [(^8^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0046). |  |
+| Não disponível | Sumo de maçã concentrado [(^7^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0045) | Excluindo o sumo de maçã concentrado que não é abrangido pela definição constante do anexo I, parte I, ponto 2, da Diretiva 2001/112/CE do Conselho [(^8^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0046). |  |
 | [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |  |
 | Categoria 5 – Feromonas |  |  |  |
 | 222-226-0 | Oct-1-en3-ol |  |  |
@@ -42,13 +42,13 @@
 | [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |  |
 | 204-696-9 | Dióxido de carbono | Apenas para utilização em garrafas de gás prontas a usar, que funcionem conjuntamente com um dispositivo de armadilhagem |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32021R0806) |  |  |  |
-| 204-696-9 | Dióxido de carbono gerado a partir de propano, butano ou uma mistura de ambos por combustão [(^10^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0048) |  | CAS: 124-38-9 |
+| 204-696-9 | Dióxido de carbono gerado a partir de propano, butano ou uma mistura de ambos por combustão [(^10^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0048) |  | CAS: 124-38-9 |
 | [▼M11](http://publications.europa.eu/resource/celex/32021R0407) |  |  |  |
-| 201-069-1 | Ácido cítrico | Grau mínimo de pureza da substância ativa [(^9^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0047): 995 g/kg | N.º CAS 77-92-9 |
+| 201-069-1 | Ácido cítrico | Grau mínimo de pureza da substância ativa [(^9^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0047): 995 g/kg | N.º CAS 77-92-9 |
 | [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |  |
 | 231-783-9 | Azoto (nitrogénio) | Apenas para utilização em quantidades limitadas em garrafas prontas a utilizar |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32021R0807) |  |  |  |
-| 246-376-1 | (E,E)-hexa-2,4-dienoato de potássio (sorbato de potássio) [(^11^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0049) | Grau mínimo de pureza da substância ativa [(^12^)](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0050): 990 g/kg | N.º CAS: 24634-61-5 |
+| 246-376-1 | (E,E)-hexa-2,4-dienoato de potássio (sorbato de potássio) [(^11^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0049) | Grau mínimo de pureza da substância ativa [(^12^)](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0050): 990 g/kg | N.º CAS: 24634-61-5 |
 | [▼C2](http://publications.europa.eu/resource/celex/32012R0528R%2808%29) |  |  |  |
 | Não disponível | Acetato de (9*Z*,12*E*)-tetradeca-9,12-dien-1-ilo |  | CAS: 30507-70-1 |
 | [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |  |

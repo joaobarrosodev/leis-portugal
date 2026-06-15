@@ -12,7 +12,7 @@ Não obstante o disposto nos artigos 17.º, n.º 1, 19.º, n.º 1, e 20.º, n.º
 
 a) substâncias ativas existentes que:
 
-i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
+i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
 
 ii) estão a ser avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007, mas que ainda não foram aprovadas para o tipo de produto em causa;
 

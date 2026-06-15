@@ -16,6 +16,10 @@ Ao receber as taxas devidas por força do artigo 80.º, n.º 1, a Agência verif
 
 5. Não obstante o disposto no artigo 60.º, todos os prazos de proteção de dados para as combinações de substância ativa/tipo de produto enumeradas no anexo II do Regulamento (CE) n.º 1451/2007, mas em relação às quais não tenha sido tomada uma decisão sobre a sua inclusão no anexo I da Diretiva 98/8/CE antes de 1 de setembro de 2013, caducam em 31 de dezembro de 2025.
 
+Em derrogação do primeiro parágrafo do presente número, todos os períodos de proteção de dados relativos às combinações de substância ativa/tipo de produto para as quais não tenha sido adotada, até 7 de junho de 2018, uma decisão de aprovação em conformidade com o artigo 89.º, n.º 1, terceiro parágrafo, terminam em 31 de dezembro de 2030.
+
+Os proprietários de dados podem solicitar uma compensação em relação ao acesso aos seus dados para o período que se inicia em 1 de janeiro de 2026 até 15 de junho de 2026 por um fornecedor de substâncias ou um fornecedor de produtos que tenha beneficiado da ausência de proteção e tenha sido incluído na lista referida no n.º 1 do presente artigo durante esse período.
+
 6. Os n.^os^ 1 a 5 não são aplicáveis às substâncias constantes do anexo I nas categorias 1 a 5 e 7 nem aos produtos biocidas que contenham apenas essas substâncias.
 
 7. A Agência atualiza regularmente a lista a que se refere o n.º 1 do presente artigo. Na sequência da renovação da aprovação de uma substância ativa, a Agência elimina da lista qualquer fornecedor de substâncias ou fornecedor de produtos que, no prazo de 12 meses a contar da renovação, não tenha apresentado todos os dados relevantes ou uma carta de acesso a todos os dados relevantes, quer nos termos do n.º 1, segundo parágrafo, do presente artigo, quer num pedido nos termos do artigo 13.º.

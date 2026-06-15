@@ -86,7 +86,7 @@ a-C) «Alteração importante» uma alteração de uma autorização existente q
 
 a-D) «Grupos vulneráveis» pessoas para as quais é necessária especial atenção no contexto da avaliação dos efeitos agudos e crónicos dos produtos biocidas na saúde. Incluem-se neste grupo as grávidas e lactantes, os fetos, os lactentes e as crianças, os idosos e, quando sujeitos a elevada exposição aos produtos biocidas a longo prazo, os trabalhadores e os residentes;
 
-a-E) «Pequenas e médias empresas» ou «PME» pequenas e médias empresas, conforme definidas na Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^27^](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0027)).
+a-E) «Pequenas e médias empresas» ou «PME» pequenas e médias empresas, conforme definidas na Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^27^](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0027)).
 
 2.
 
@@ -102,6 +102,6 @@ d) Investigação e desenvolvimento orientados para produtos e processos;
 
 e) Investigação e desenvolvimento científicos.
 
-3. A pedido de um Estado-Membro, a Comissão pode decidir, por meio de atos de execução, se uma substância é um nano material, tendo em conta, em particular, a Recomendação 2011/696/UE da Comissão, de 18 de outubro de 2011 sobre a definição de nano material ([^28^](http://publications.europa.eu/resource/cellar/dd11e503-2d6c-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0028)), e se um determinado produto ou grupo de produtos é um produto biocida ou um artigo tratado, ou nenhum deles. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 82.º, n.º 3.
+3. A pedido de um Estado-Membro, a Comissão pode decidir, por meio de atos de execução, se uma substância é um nano material, tendo em conta, em particular, a Recomendação 2011/696/UE da Comissão, de 18 de outubro de 2011 sobre a definição de nano material ([^28^](http://publications.europa.eu/resource/cellar/4a3e6814-7a67-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0028)), e se um determinado produto ou grupo de produtos é um produto biocida ou um artigo tratado, ou nenhum deles. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 82.º, n.º 3.
 
 4. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º, a fim de adaptar a definição de nano material que figura no n.º 1, alínea z), do presente artigo ao progresso técnico e científico e tendo em conta a Recomendação 2011/696/UE.
