@@ -1,0 +1,7 @@
+###### Artigo 12.º — Calendário dos leilões individuais de licenças de emissão a que se referem os artigos 10.º e 11.º realizados pela plataforma comum de leilões
+
+1. Cabe à plataforma comum de leilões, após consulta da Comissão, determinar os calendários de leilões, incluindo os períodos de licitação, os volumes de cada leilão, as datas dos leilões, o produto leiloado e as datas de pagamento e de entrega das licenças de emissão a que se referem os artigos 10.º e 11.º a vender em leilões individuais em cada ano civil.
+
+2. A plataforma comum de leilões deve publicar o calendário de leilões para um determinado ano civil até 31 de julho do ano civil anterior, no que diz respeito às licenças de emissão a que se referem os artigos 10.º e 11.º do presente regulamento, ou o mais cedo possível após essa data, desde que a Comissão tenha dado instruções ao administrador central do Registo da União para inserir a tabela de leilões correspondente ao calendário de leilões no Registo da União, em conformidade com o Regulamento Delegado (UE) 2019/1122.
+
+3. Os calendários de leilões das licenças de emissão a que se referem os artigos 10.º e 11.º devem ser determinados e publicados separadamente. A partir de 1 de janeiro de 2025, a plataforma comum de leilões deve determinar e publicar calendários de leilões conjuntos para as licenças de emissão a que se referem os artigos 10.º e 11.º, em conformidade com o Regulamento Delegado (UE) 2019/1122.

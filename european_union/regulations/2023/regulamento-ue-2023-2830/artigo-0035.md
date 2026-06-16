@@ -1,0 +1,9 @@
+###### Artigo 35.º — Pagamentos efetuados pelos licitantes vencedores e transferência das receitas para os Estados-Membros
+
+1. Cada licitante vencedor ou os seus legítimos sucessores, incluindo quaisquer intermediários que atuem em seu nome, deve pagar o montante devido, notificado nos termos do artigo 52.º, n.º 3, alínea c), pelas licenças de emissão obtidas, notificadas nos termos do artigo 52.º, n.º 3, alínea a), mediante a transferência desse montante, ou ordem de transferência do mesmo através do sistema de compensação ou de liquidação, para a conta bancária designada do leiloeiro em fundos disponíveis, o mais tardar quando da entrega das licenças de emissão transferidas para a conta designada do licitante no Registo da União ou para a conta de detenção designada do seu legítimo sucessor no Registo da União.
+
+2. Uma plataforma de leilões, incluindo os sistemas de compensação ou de liquidação a ela ligados, deve proceder à transferência dos pagamentos efetuados pelos licitantes ou pelos seus legítimos sucessores na sequência da venda em leilão das licenças de emissão a que se referem os artigos 10.º, 11.º e 13.º para os leiloeiros que procederam à venda em leilão das licenças de emissão em causa.
+
+3. Os pagamentos aos leiloeiros são efetuados em euros ou na divisa do Estado-Membro de designação, se esse Estado-Membro não participar na área do euro, ao critério do Estado-Membro em causa, independentemente da divisa em que são efetuados os pagamentos pelos licitantes, desde que o sistema de compensação ou de liquidação em causa seja capaz de operar com a divisa em causa.
+
+4. A taxa de câmbio é a publicada numa agência de notícias financeiras reconhecida disponível em linha, especificada no contrato de designação da plataforma de leilões em questão, imediatamente após o encerramento do período de licitação.
