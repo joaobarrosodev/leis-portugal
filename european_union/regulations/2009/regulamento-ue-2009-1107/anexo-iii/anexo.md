@@ -21,7 +21,7 @@
 | 17. | Amianto crocidolite; Amianto, crocidolite | 12001-28-4 |  | Cancerígeno, cat.1A |  |
 | 18. | Amianto tremolite; Amianto, tremolite | 77536-68-6 |  | Cancerígeno, cat.1A |  |
 | 19. | Benzeno | Benzeno | 71-43-2 | 200-753-7 | Cancerígeno, cat.1A/ Mutagénico, cat. 1B |
-| 20. | Benzo[def]criseno [(^2^)](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0010); Benzo[*pqr*]tetrafeno | Benzo[*def*]criseno; Benzo[*a*]pireno | 50-32-8 | 200-028-5 | Cancerígeno, cat.1B/Mutagénico, cat.1B/ Tóxico para a reprodução, cat.1B |
+| 20. | Benzo[def]criseno [(^2^)](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0010); Benzo[*pqr*]tetrafeno | Benzo[*def*]criseno; Benzo[*a*]pireno | 50-32-8 | 200-028-5 | Cancerígeno, cat.1B/Mutagénico, cat.1B/ Tóxico para a reprodução, cat.1B |
 | 21. | Benzeno-1,2-dicarboxilato de bis(2-metilpropilo) | Ftalato de di-isobutilo | 84-69-5 | 201-553-2 | Propriedades perturbadoras do sistema endócrino (REACH, artigo 57.º, alínea f), – Saúde humana), Tóxico para a reprodução, cat. 1B |
 | 22. | Ácido bórico | Ácido bórico | 10043-35-3 11113-50-1 | 233-139-2 234-343-4 | Tóxico para a reprodução, cat.1B |
 | 23. | Octaborato dissódico | Octaborato dissódico; Octaborato dissódico anidro | 12008-41-2 | 234-541-0 | Tóxico para a reprodução, cat.1B |
@@ -146,4 +146,17 @@
 | 142. | Piridina, derivados alquilados, com teor ≥ 0,1 % de benzeno (n.º CE 200-753-7) |  | 68391-11-7 | 269-929-9 | Cancerígeno, cat.1A/ Mutagénico, cat. 1B |
 | 143. | Quinolina | Quinolina | 91-22-5 | 202-051-6 | Cancerígeno, cat.1B |
 | 144. | Álcool tetra-hidrofurfurílico | Álcool tetra-hidrofurfurílico; 2-Furanometanol, tetra-hidro- | 97-99-4 | 202-625-6 | Tóxico para a reprodução, cat.1B |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R1120) |  |  |  |  |  |
+| 145. | Acetaldeído | Etanal | 75-07-0 | 200-836-8 | Cancerígeno, cat. 1B |
+| 146. | Óxido de propileno | 1,2-Epoxipropano; metiloxirano | 75-56-9 | 200-879-2 | Cancerígeno, cat. 1B/ Mutagénico, cat. 1B |
+| 147. | Cumeno | (1-Metiletil)benzeno | 98-82-8 | 202-704-5 | Cancerígeno, cat. 1B |
+| 148. | Dodecametilciclo-hexassiloxano; (D6) |  | 540-97-6 | 208-762-8 | Persistente, bioacumulável e tóxico [REACH, artigo 57.º, alínea d)]; Muito persistente e muito bioacumulável [REACH, artigo 57.º, alínea e)] |
+| 149. | Decametilciclopentassiloxano; (D5) |  | 541-02-6 | 208-764-9 | Persistente, bioacumulável e tóxico [REACH, artigo 57.º, alínea d)]; Muito persistente e muito bioacumulável [REACH, artigo 57.º, alínea e)] |
+| 150. | Octametilciclotetrassiloxano; (D4) |  | 556-67-2 | 209-136-7 | Persistente, bioacumulável e tóxico [REACH, artigo 57.º, alínea d)]; Muito persistente e muito bioacumulável [REACH, artigo 57.º, alínea e)] |
+| 151. | 2-(2′-Hidroxi-3′-*terc*-butil-5′-metilfenil)-5-clorobenzotriazole | Bumetrizole | 3896-11-5 | 223-445-4 | Muito persistente e muito bioacumulável [REACH, artigo 57.º, alínea e)] |
+| 152. | Destilados (petróleo), parafínicos leves, desparafinados com solventes, com um teor ≥ 3,0 % de matérias extratáveis em DMSO (medidas através do método IP 346) |  | 64742-56-9 | 265-159-2 | Cancerígeno, cat. 1B |
+| 153. | 3,5,7-Triaza-1-azoniatriciclo[3.3.1.1 3,7]decano, 1-(3-cloro-2-propen-1-il)-, cloreto | Metenamina 3-Cloroalilocloreto (CTAC) | 4080-31-3 | 223-805-0 | Não aprovado para utilização em produtos biocidas do tipo 6 (conservantes para produtos durante o armazenamento). |
+| 154. | Ácido fosfínico, derivados bis(perfluoro-C6-12-alquil) |  | 68412-69-1 | 270-206-5 | Poluente orgânico persistente (POP) |
+| 155. | 1,4-Dioxano |  | 123-91-1 | 204-661-8 | Cancerígeno, cat. 1B |
+| 156. | 2-(4-*terc*-butilbenzil)propionaldeído |  | 80-54-6 | 201-289-8 | Tóxico para a reprodução, cat.1B |
 | (^1^) O limite para a presença aceitável das substâncias enumeradas no quadro como impureza não intencional no produto acabado é 0,1 % [peso por peso (p/p)], salvo disposição em contrário no presente anexo. (^2^) O limite para a presença aceitável desta substância como impureza não intencional no produto acabado é 0,01 % [peso por peso (p/p)], correspondente ao limite de concentração específico estabelecido no anexo VI do Regulamento (CE) n.º 1272/2008. |  |  |  |  |  |

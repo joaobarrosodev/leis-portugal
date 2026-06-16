@@ -6,9 +6,9 @@ A Directiva 91/414/CEE continua a ser aplicável, no que respeita ao procediment
 
 a) Às substâncias activas para as quais tenha sido adoptada uma decisão nos termos do n.º 3 do artigo 6.º da Directiva 91/414/CEE, antes de 14 de Junho de 2011;
 
-b) Às substâncias activas enumeradas no anexo I do Regulamento (CE) n.º 737/2007 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0007));
+b) Às substâncias activas enumeradas no anexo I do Regulamento (CE) n.º 737/2007 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0007));
 
-c) Às substâncias activas cuja completude tenha sido confirmada nos termos do artigo 16.º do Regulamento (CE) n.º 33/2008 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0008));
+c) Às substâncias activas cuja completude tenha sido confirmada nos termos do artigo 16.º do Regulamento (CE) n.º 33/2008 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 d) Às substâncias activas cuja completude tenha sido confirmada nos termos do artigo 6.º do Regulamento (CE) n.º 33/2008 antes de 14 de Junho de 2011.
 

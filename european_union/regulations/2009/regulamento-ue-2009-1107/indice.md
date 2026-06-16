@@ -312,18 +312,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 353 de 31.12.2008, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 106 de 17.4.2001, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 106 de 17.4.2001, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 50 de 20.2.2004, p. 44.
+> ([^3^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 50 de 20.2.2004, p. 44.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
+> ([^4^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
+> ([^5^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, a participação do público no processo de tomada de decisão e o acesso à justiça em matéria de ambiente aos interesses comunitários instituições e órgãos sociais (JO L 264 de 25.9.2006, p. 13).
+> ([^6^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, a participação do público no processo de tomada de decisão e o acesso à justiça em matéria de ambiente aos interesses comunitários instituições e órgãos sociais (JO L 264 de 25.9.2006, p. 13).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 169 de 29.6.2007, p. 10.
+> ([^7^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 169 de 29.6.2007, p. 10.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/fc2164f3-54a4-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 15 de 18.1.2008, p. 5.
+> ([^8^](http://publications.europa.eu/resource/cellar/fec7cc33-9031-11f1-9262-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 15 de 18.1.2008, p. 5.
