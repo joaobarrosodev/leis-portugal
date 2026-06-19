@@ -1,0 +1,3 @@
+###### Artigo 4.º — Requisitos genuínos e determinantes para o exercício de profissão
+
+Sem prejuízo do disposto nos n.^os^ 1 e 2 do artigo 2.º, os Estados-Membros podem prever que uma diferença de tratamento baseada numa característica relacionada com a origem racial ou étnica não constitui discriminação sempre que, em virtude da natureza das actividades profissionais específicas em causa ou do contexto da sua execução, essa característica constitua um requisito genuíno e determinante para o exercício da actividade profissional, na condição de o objectivo ser legítimo e o requisito proporcional.
