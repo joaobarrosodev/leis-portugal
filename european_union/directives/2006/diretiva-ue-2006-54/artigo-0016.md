@@ -1,0 +1,3 @@
+###### Artigo 16.º — Licença de paternidade e por adopção
+
+A presente directiva não prejudica o direito de os Estados-Membros reconhecerem direitos de licença de paternidade e/ou por adopção distintos. Os Estados-Membros que reconheçam esses direitos tomam as medidas necessárias para proteger os trabalhadores do sexo masculino e feminino contra o despedimento durante o exercício desse direito e para garantir que, no fim dessa licença, tenham o direito de retomar o seu posto de trabalho ou um posto de trabalho equivalente em condições que não lhes sejam menos favoráveis e de beneficiar de quaisquer melhorias nas condições de trabalho a que teriam tido direito durante a sua ausência.

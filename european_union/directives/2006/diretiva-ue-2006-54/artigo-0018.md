@@ -1,0 +1,3 @@
+###### Artigo 18.º — Indemnização ou reparação
+
+Os Estados-Membros introduzem na respectiva ordem jurídica interna as medidas necessárias para garantir a existência de uma real e efectiva indemnização ou reparação, conforme os Estados-Membros o determinem, pelos prejuízos e danos sofridos por uma pessoa lesada em virtude de um acto discriminatório em razão do sexo, de uma forma que seja dissuasiva e proporcional aos prejuízos sofridos. Tal indemnização ou reparação não estará sujeita à fixação prévia de um limite máximo, salvo nos casos em que o empregador possa provar que o único prejuízo sofrido por um candidato na sequência de uma discriminação na acepção da presente directiva seja a recusa em tomar em consideração a respectiva candidatura.
