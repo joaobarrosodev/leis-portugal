@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-08-05 | Decreto Legislativo Regional n.º 18/2022/M |
+| 2026-06-19 | Decreto Legislativo Regional n.º 11/2026/M |
