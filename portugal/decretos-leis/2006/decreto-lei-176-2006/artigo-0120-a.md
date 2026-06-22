@@ -8,11 +8,13 @@
 
 4 - O doente tem direito a optar por qualquer medicamento que contenha a mesma denominação comum internacional da substância ativa, forma farmacêutica e dosagem do medicamento constante da prescrição médica, salvo nos casos de:
 
-a) O medicamento prescrito conter uma substância ativa para a qual não exista medicamento genérico ou para a qual só exista original de marca e licenças;
+a) O medicamento prescrito conter uma substância ativa para a qual não exista medicamento genérico ou biossimilar ou para a qual só exista original de marca e licenças;
 
 b) O médico prescritor ter justificado tecnicamente a insuscetibilidade de substituição do medicamento prescrito, nos termos das alíneas a) e b) do n.º 3 do artigo 120.º
 
-5 - No caso previsto na alínea c) do n.º 3 do artigo 120.º, o doente pode exercer o direito de opção, mediante assinatura da receita médica, quando pretender medicamento de preço inferior ao do medicamento prescrito, sendo vedado, na farmácia, proceder-se a qualquer substituição por medicamento de preço superior ao medicamento prescrito
+5 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2026-1133485779), em vigor a partir de 2026-06-22, com efeitos a partir de 2026-07-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2019-123962150), em vigor a partir de 2019-08-17
 
