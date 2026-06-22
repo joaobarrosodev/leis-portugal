@@ -82,7 +82,7 @@ b) Despachado apenas caso tal seja necessário para manter a rede em funcionamen
 
 31) «Instalação de armazenamento subterrâneo de gás», uma instalação de armazenamento, na aceção do artigo 2.º, ponto 9, da Diretiva 2009/73/CE, que é utilizada para o armazenamento de gás natural e incluindo de reservas de compensação e que está ligada a uma rede de transporte ou de distribuição, excluindo as instalações de armazenamento esféricas ou de armazenamento na rede (linepack) à superfície;
 
-32) «Gás» significa gás natural na aceção do artigo 2.º, ponto 1), da Diretiva (UE) 2024/1788 ([^1^](http://publications.europa.eu/resource/cellar/a5da84c9-0ca3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0001));
+32) «Gás» significa gás natural na aceção do artigo 2.º, ponto 1), da Diretiva (UE) 2024/1788 ([^1^](http://publications.europa.eu/resource/cellar/b38ebe5c-69a6-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 33) «Disposição de obrigação de aquisição», uma disposição contratual que obriga o comprador a receber ou, alternativamente, a pagar uma determinada quantidade mínima de gás num determinado período, independentemente de o gás ser efetivamente recebido;
 

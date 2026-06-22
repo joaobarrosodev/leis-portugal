@@ -6,7 +6,7 @@ a) Medidas do lado da oferta:
 
 — Utilização da reserva estratégica de gás,
 
-— Utilização obrigatória de reservas de combustíveis alternativos (por exemplo, nos termos da Diretiva 2009/119/CE do Conselho ([^25^](http://publications.europa.eu/resource/cellar/a5da84c9-0ca3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0027))),
+— Utilização obrigatória de reservas de combustíveis alternativos (por exemplo, nos termos da Diretiva 2009/119/CE do Conselho ([^25^](http://publications.europa.eu/resource/cellar/b38ebe5c-69a6-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0027))),
 
 — Utilização obrigatória de eletricidade produzida a partir de outras fontes que não o gás,
 

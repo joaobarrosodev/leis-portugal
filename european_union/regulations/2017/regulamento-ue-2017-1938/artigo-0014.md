@@ -54,7 +54,7 @@ b) À autoridade competente do Estado-Membro mais afetado imediatamente após a 
 
 c) À Comissão e às autoridades competentes em causa, as seguintes informações relativas aos contratos de fornecimento de gás para gás que seja originário ou exportado, direta ou indiretamente, da Federação da Rússia:
 
-i) as informações a que se refere o artigo 5.º, n.º 1, do Regulamento (UE) 2026/261 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a5da84c9-0ca3-11f1-8870-01aa75ed71a1.0020.02/DOC_1#E0008)),
+i) as informações a que se refere o artigo 5.º, n.º 1, do Regulamento (UE) 2026/261 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/b38ebe5c-69a6-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0008)),
 
 ii) informações sobre as quantidades a fornecer e a receber, incluindo eventuais flexibilidades ao abrigo das disposições de obrigação de aquisição ou de obrigação de entrega,
 
