@@ -10,7 +10,7 @@ c) Dispor de, pelo menos, um estabelecimento fixo para atendimento ao público, 
 
 d) Comprovar a regularização da situação contributiva perante a administração fiscal e a segurança social se a pessoa coletiva estiver registada no Registo Nacional de Pessoas Coletivas ou na Autoridade Tributária e Aduaneira há mais de 3 meses.
 
-2 - Para efeitos do disposto na alínea b) do número anterior, o número mínimo de veículos é de:
+2 - Para efeitos do disposto na alínea b) do número anterior, o número mínimo de veículos, detidos em regime de propriedade ou locação financeira, é de:
 
 a) Sete, para o aluguer de automóveis ligeiros de passageiros;
 
@@ -28,11 +28,15 @@ d) Disponibilizar antecipadamente aos utilizadores, na plataforma eletrónica, a
 
 4 - No caso de veículos de caraterísticas especiais, como tal definidos pela deliberação do conselho diretivo do IMT, I. P., referida no n.º 5 do artigo 2.º, pode este órgão estabelecer, por deliberação, limites mínimos diversos dos referidos na alínea b) do n.º 2.
 
-5 - Os requisitos de acesso à atividade são de verificação permanente, devendo as entidades autorizadas comprovar o seu cumprimento sempre que lhes seja solicitado, podendo o conselho diretivo do IMT, I. P., determinar a revogação da permissão administrativa em caso de incumprimento reiterado.
+5 - Os requisitos de acesso à atividade são de verificação permanente, devendo as entidades autorizadas comprovar o seu cumprimento para acederem à atividade, e sempre que lhes seja solicitado, podendo o conselho diretivo do IMT, I. P., determinar a cessação da atividade, em caso de incumprimento do presente artigo.
 
-6 - Caso se verifique que o interessado preenche todos os requisitos à exceção do número mínimo de veículos, deve o IMT, I. P., conceder a permissão administrativa a título provisório pelo período de nove meses, convertendo-se esta automaticamente em definitiva na data em que o requerente notifique ao IMT, I. P., os veículos a utilizar na atividade, em conformidade com o disposto nos n.os 2 e 4.
+6 - Caso se verifique que o interessado preenche todos os requisitos, à exceção do número mínimo de veículos, deve o IMT, I. P., conceder a permissão administrativa, a título provisório, pelo período de nove meses, sendo esta permissão emitida, a título efetivo, após a demonstração do número mínimo de veículos, em conformidade com o disposto nos n.os 2 e 4 do presente artigo e no artigo 6.º
 
 7 - O IMT, I. P., deve notificar o requerente da concessão da permissão administrativa a título provisório, no prazo definido no n.º 2 do artigo anterior, com a menção de que a falta de notificação por parte do requerente dos veículos a utilizar no prazo de nove meses determina a revogação imediata da permissão administrativa.
+
+8 - As entidades autorizadas devem comunicar ao IMT, I. P., toda e qualquer alteração relativa à manutenção dos requisitos de verificação permanente, no prazo máximo de 30 dias úteis após a verificação da alteração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2026-1125313598), em vigor a partir de 2026-06-23.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2018-115552673), em vigor a partir de 2018-07-01
 

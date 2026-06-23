@@ -26,7 +26,7 @@ a) A inexistência do número mínimo de veículos previsto no artigo 4.º por p
 
 b) (Revogada);
 
-c) A falta de dístico que identifique o veículo em sharing, a que se refere o n.º 5 do artigo 6.º;
+c) A falta de dístico que identifique o veículo em sharing, a que se refere o n.º 6 do artigo 6.º;
 
 d) A não disponibilização ao público dos veículos de aluguer nos locais destinados para o efeito, em infração ao disposto nos n.os 1 e 2 do artigo 7.º;
 
@@ -46,7 +46,9 @@ k) O incumprimento do dever de registo de contratos a que se referem os artigos 
 
 l) A inobservância do disposto nos n.os 1 e 5 do artigo 15.º
 
-4 - É sancionado com coima de (euro) 60 a (euro) 150, no caso de pessoas singulares ou coletivas, o estacionamento na via pública, fora dos locais especialmente fixados para o efeito, de veículos afetos à atividade de rent-a-car, quando não alugados, em infração ao disposto no n.º 4 do artigo 6.º.
+4 - É sancionado com coima de 60 € a 150 €, no caso de pessoas singulares ou coletivas, o estacionamento na via pública, fora dos locais especialmente fixados para o efeito, de veículos afetos à atividade de rent-a-car, quando não alugados, em infração ao disposto no n.º 5 do artigo 6.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2026-1125313598), em vigor a partir de 2026-06-23.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2018-115552673), em vigor a partir de 2018-07-01
 

@@ -1,12 +1,12 @@
 ###### Artigo 9.º — Forma e conteúdo do contrato de rent-a-car
 
-1 - O contrato de aluguer de veículos de passageiros sem condutor é reduzido a escrito e assinado pelas partes contratantes, devendo existir sempre um exemplar em português.
+1 - Sem prejuízo do disposto no n.º 10, o contrato de aluguer de veículos de passageiros sem condutor é reduzido a escrito e assinado pelas partes contratantes, devendo existir sempre um exemplar em língua portuguesa.
 
 2 - O contrato é numerado sequencialmente e feito em duplicado, sendo o original conservado pelo locador e o duplicado entregue ao locatário.
 
 3 - Do contrato constam, de forma clara, precisa e com carateres legíveis:
 
-a) A identificação das partes;
+a) A identificação das partes, bem como o número da carta de condução;
 
 b) A identificação do veículo alugado;
 
@@ -36,7 +36,7 @@ b) A renúncia ao direito de oposição pelo locatário de valores relativos a d
 
 c) (Revogada).
 
-d) Obrigações de pagamento de despesas pelo locatário que não se encontrem devidamente discriminadas e previstas no contrato, com exceção do valor das taxas de portagem, nos termos do disposto no artigo 18.º-A da Portaria n.º 314-B/2010, de 14 de junho, alterada pelas Portarias n.os 1033-C/2010, de 6 de outubro, 1296-A/2010, de 20 de dezembro, e 135-A/2011, de 4 de abril;
+d) Obrigações de pagamento de despesas pelo locatário que não se encontrem devidamente discriminadas e previstas no contrato, com exceção do valor das taxas de portagem;
 
 e) Que a celebração do contrato fica dependente da autorização do locatário para a utilização, por qualquer forma, em bases de dados de clientes incumpridores e da sua comunicação às empresas do setor, dos dados pessoais fornecidos por este no âmbito do contrato;
 
@@ -46,9 +46,17 @@ g) O acionamento da caução por danos no veículo, provocados ou não pelo loca
 
 8 - Em caso de alteração das condições inicialmente acordadas, nomeadamente pela contratação de serviços adicionais, a mesma deve constar de documento autónomo, assinado pelo locatário.
 
-9 - Nos casos em que o locatário devolva o veículo com o nível de combustível inferior àquele que tinha à data do seu levantamento, o locador pode cobrar ao locatário um valor proporcional face aos custos incorridos para o abastecimento, não devendo cobrar qualquer valor adicional quando o veículo seja devolvido com o mesmo nível de combustível registado no início do aluguer.
+9 - Nos casos em que o locatário devolva o veículo com o nível de combustível ou de carga da bateria inferior ao existente no momento do levantamento, o locador pode cobrar um valor proporcional, fixado de acordo com os custos incorridos para o abastecimento, nos termos dos números seguintes.
 
-10 - Em alternativa ao disposto no n.º 1, e desde que respeitadas as condições previstas no presente artigo, o contrato pode igualmente ser celebrado em suporte eletrónico, sem prejuízo da disponibilidade dos elementos do contrato durante a utilização do veículo na atividade.
+10 - O valor referido no número anterior é calculado com base nos custos de afetação de recursos humanos e de deslocação do veículo para efeitos de reabastecimento ou carregamento, devendo ser indicado no contrato o respetivo valor máximo.
+
+11 - O montante referido no número anterior não pode, em caso algum, ultrapassar a média dos custos efetivamente incorridos pelo locador com o reabastecimento ou carregamento elétrico dos veículos.
+
+12 - Com exceção do disposto no n.º 1, e desde que respeitadas as condições previstas no presente artigo, o contrato pode, igualmente, ser celebrado em suporte eletrónico, sem prejuízo da disponibilidade dos elementos do contrato durante a utilização do veículo na atividade.
+
+13 - Na situação prevista no número anterior, deve ser disponibilizado ao locatário, no momento da celebração, o contrato em suporte duradouro, que possa ser guardado e consultado mais tarde, em papel ou em formato digital com assinatura digital certificada, devendo existir sempre um exemplar em língua portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2026 - Diário da República n.º 99/2026, Série I de 2026-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2026-1125313598), em vigor a partir de 2026-06-23.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2018-115552673), em vigor a partir de 2018-07-01
 
