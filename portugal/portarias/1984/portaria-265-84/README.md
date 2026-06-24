@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1984-04-26 | Portaria n.º 265/84 |
 | 2022-09-27 | leis-portugal (ato por identificar) |
+| 2026-06-24 | Portaria n.º 272/2026/1 |

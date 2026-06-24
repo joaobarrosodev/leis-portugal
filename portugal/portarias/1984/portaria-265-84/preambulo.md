@@ -15,3 +15,5 @@ Reforça-se a obrigatoriedade de apresentação da declaração de colheita, reg
 Assim, ao abrigo do disposto no artigo 22.º do Decreto-Lei n.º 35846, de 2 de Setembro de 1946, com a nova redacção que lhe foi dada pelo artigo 1.º do Decreto-Lei n.º 284/75, de 7 de Junho, e do artigo 29.º do Decreto-Lei n.º 513-D/79, de 24 de Dezembro:
 
 Manda o Governo da República Portuguesa, pelos Secretários de Estado da Alimentação e do Comércio Interno, o seguinte:
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 272/2026/1 - Diário da República n.º 119/2026, Série I de 2026-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/272-2026-1135578397), em vigor a partir de 2026-06-24.
