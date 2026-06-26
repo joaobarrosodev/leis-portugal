@@ -122,7 +122,7 @@ A EBA apresenta esses projetos de normas técnicas de regulamentação à Comiss
 
 É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
-10. A EBA elabora projetos de normas técnicas de execução para especificar os elementos do indicador de atividade, afetando esses elementos às células de relato correspondentes estabelecidas no Regulamento de Execução (UE) 2021/451 da Comissão ([^33^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0034)), se for caso disso.
+10. A EBA elabora projetos de normas técnicas de execução para especificar os elementos do indicador de atividade, afetando esses elementos às células de relato correspondentes estabelecidas no Regulamento de Execução (UE) 2021/451 da Comissão ([^33^](http://publications.europa.eu/resource/cellar/5e2e0133-2d76-11f1-906d-01aa75ed71a1.0021.03/DOC_1#E0034)), se for caso disso.
 
 A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 10 de janeiro de 2026.
 

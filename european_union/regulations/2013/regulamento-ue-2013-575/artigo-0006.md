@@ -26,7 +26,7 @@ As seguintes instituições podem não cumprir o disposto no artigo 413.º, n.º
 
 a) As instituições que estejam também autorizadas nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012;
 
-b) As instituições que estejam também autorizadas nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0026)), desde que não efetuem alterações significativas dos prazos de vencimento; e
+b) As instituições que estejam também autorizadas nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/5e2e0133-2d76-11f1-906d-01aa75ed71a1.0021.03/DOC_1#E0026)), desde que não efetuem alterações significativas dos prazos de vencimento; e
 
 c) As instituições que sejam designadas nos termos do artigo 54.º, n.º 2, alínea b), do Regulamento (UE) n.º 909/2014, desde que:
 

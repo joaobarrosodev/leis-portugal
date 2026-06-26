@@ -72,7 +72,7 @@ A Comissão fica habilitada a adotar as normas técnicas de execução a que se 
 
 8.
 
-A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^36^](http://publications.europa.eu/resource/cellar/8b0c183b-cbda-11f0-8da2-01aa75ed71a1.0020.03/DOC_1#E0037)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
+A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^36^](http://publications.europa.eu/resource/cellar/5e2e0133-2d76-11f1-906d-01aa75ed71a1.0021.03/DOC_1#E0037)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
 
 a) Classificar as instituições em categorias, com base na sua dimensão, complexidade e natureza e nível de risco das suas atividades;
 
