@@ -1,0 +1,1 @@
+O Ministro da Presidência, António Leitão Amaro. - A Ministra da Cultura, Juventude e Desporto, Margarida Balseiro Lopes. - O Secretário de Estado do Turismo, Comércio e Serviços, Pedro Manuel Monteiro Machado.
