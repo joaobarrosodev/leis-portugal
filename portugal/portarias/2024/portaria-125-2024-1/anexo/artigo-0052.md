@@ -16,7 +16,13 @@ f) Assegurar que o financiamento a obter reverte a favor da tarifa dos serviços
 
 g) Demonstrar que a operação configura um conjunto de obras, equipamentos e serviços relacionados exclusivamente entre si e que são física e financeiramente autónomos face a outros investimentos a realizar;
 
-h) Nas operações de renovação ou reabilitação de redes, ter por base um relatório técnico que identifique o mau funcionamento do sistema.
+h) Nas operações de renovação ou reabilitação de redes, ter por base um relatório técnico que identifique o mau funcionamento do sistema;
+
+i) No caso das operações enquadradas nas tipologias previstas na subalínea i) da alínea d) do artigo 50.º, as candidaturas devem demonstrar orientação para a execução dos objetivos operacionais específicos dos PGRH, através de parecer favorável da APA, I. P.;
+
+j) No caso das operações enquadradas nas tipologias previstas na subalínea ii) da alínea d) do artigo 50.º, as candidaturas devem demonstrar orientação para a execução dos objetivos operacionais específicos dos PGRI, através de parecer favorável da APA, I. P.;
+
+k) Sempre que aplicável, para as operações enquadradas nas tipologias previstas nas subalíneas i) e ii) da alínea d) do artigo 50.º, apresentar, aquando da instrução da candidatura, o parecer favorável de outras entidades setoriais com competências de planeamento, coordenação ou execução em matéria de riscos específicos, nos termos a definir no aviso para apresentação de candidaturas.
 
 2 - Não são elegíveis:
 
@@ -31,6 +37,8 @@ a) Intervenções que contribuam para o aumento de capacidade de reserva ou que 
 b) Investimentos na produção própria de energia renovável e no aumento da eficiência energética com vista à descarbonização, quando correspondam a projetos integrados, não sendo elegíveis os que resultem de ações avulsas.
 
 4 - Face à obrigatoriedade regulamentar de cumprimento de dotação mínima de contributo dos programas para as metas climáticas e ambientais, referida no artigo 11.º, pode ser privilegiado, enquanto condição de elegibilidade, relativamente às tipologias de intervenção aplicáveis, o cumprimento obrigatório, por parte das operações, dos requisitos previstos no Anexo I do Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho, de 24 de junho de 2021, associados à mobilização dos domínios de intervenção.
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.
 
 > Alterado pelo/a Artigo único do/a [Portaria n.º 208/2025/1 - Diário da República n.º 88/2025, Série I de 2025-05-08](https://diariodarepublica.pt/dr/detalhe/portaria/208-2025-917272307), em vigor a partir de 2025-05-09
 

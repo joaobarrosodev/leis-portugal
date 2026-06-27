@@ -6,7 +6,7 @@ a) Melhoria das componentes passivas da envolvente de edifícios, através, por 
 
 b) Melhoria das componentes ativas de edifícios, através, por exemplo, de sistemas de climatização para aquecimento e/ou arrefecimento e de aquecimento de águas sanitárias, tais como bombas de calor, sistemas solares térmicos, caldeiras e recuperadores a biomassa;
 
-c) Substituição de janelas e portas ineficientes por outras mais eficientes e de sistemas de ventilação e iluminação natural;
+c) Substituição de janelas, portas ineficientes e sistemas de iluminação por outros mais eficientes e de sistemas de ventilação e iluminação interior e natural;
 
 d) Instalação de sistemas de climatização, de aquecimento, arrefecimento ou ventilação, e de sistemas de gestão inteligente da energia;
 
@@ -37,3 +37,5 @@ iv) Outras pequenas reparações, obras de manutenção e conservação;
 v) Auditorias e certificados energéticos obrigatórios por lei;
 
 vi) Outros investimentos que não relevem para a concretização das intervenções ao nível da eficiência energética, excetuando-se as orientadas para a microprodução de energias renováveis.
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.

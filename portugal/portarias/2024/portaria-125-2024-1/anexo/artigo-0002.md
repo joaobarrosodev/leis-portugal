@@ -2,7 +2,7 @@
 
 1 - O presente Regulamento abrange os objetivos estratégicos identificados no artigo anterior sendo regulamentadas, no capítulo iii, as disposições específicas aplicáveis às seguintes áreas, associadas a objetivos específicos dos programas do Portugal 2030:
 
-a) Apoio à eficiência energética e descarbonização da Administração Pública regional e local;
+a) Apoio à eficiência energética e descarbonização da administração pública central, regional e local;
 
 b) Promoção do autoconsumo e comunidades de energia renovável;
 
@@ -41,3 +41,5 @@ f) Programa Regional do Algarve (PR Algarve 2030).
 4 - O disposto no presente Regulamento, no que se refere às disposições comuns, tem aplicação em todo o território de Portugal.
 
 5 - O disposto no presente Regulamento, no que se refere às disposições específicas, tem aplicação nos territórios em razão das tipologias apoiadas por cada um dos Programas, detalhadamente identificadas nos avisos para apresentação de candidaturas e divulgadas nas respetivas páginas de Internet, aplicando-se também às Regiões Autónomas dos Açores e da Madeira no que respeita às tipologias de operação financiadas pelo programa temático Ação Climática e Sustentabilidade naqueles territórios.
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.

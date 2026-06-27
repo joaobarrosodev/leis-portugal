@@ -2,18 +2,24 @@
 
 Para os efeitos previstos na presente secção, podem ser beneficiários:
 
-a) Comissões de Coordenação e Desenvolvimento Regional (CCDR, I. P.);
+a) Administração pública central;
 
-b) Autarquias locais;
+b) Setor empresarial do Estado;
 
-c) Associações de municípios;
+c) Comissões de coordenação e desenvolvimento regional (CCDR, I. P.);
 
-d) Empresas do setor empresarial local detidas a 100 % por entidades públicas;
+d) Autarquias locais;
 
-e) Agências regionais de energia;
+e) Associações de municípios (incluindo comunidades intermunicipais e áreas metropolitanas);
 
-f) Instituições particulares de solidariedade social e entidades, públicas ou equiparadas, proprietárias de equipamentos sociais;
+f) Setor empresarial local;
 
-g) Outras entidades, mediante protocolo ou outras formas de cooperação, com entidades beneficiárias identificadas nas alíneas a) a c).
+g) Agências regionais de energia;
+
+h) Instituições particulares de solidariedade social e entidades, públicas ou equiparadas, proprietárias de equipamentos sociais;
+
+i) Outras entidades, mediante protocolo ou outras formas de cooperação, com entidades beneficiárias identificadas nas alíneas c) a e).
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.
 
 > Alterado pelo/a Artigo único do/a [Portaria n.º 208/2025/1 - Diário da República n.º 88/2025, Série I de 2025-05-08](https://diariodarepublica.pt/dr/detalhe/portaria/208-2025-917272307), em vigor a partir de 2025-05-09

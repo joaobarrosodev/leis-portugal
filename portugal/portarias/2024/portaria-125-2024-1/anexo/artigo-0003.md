@@ -8,7 +8,7 @@ b) "Autoconsumidor", o consumidor final que produz energia renovável para consu
 
 c) "Auditoria energética", o procedimento sistemático através do qual se obtêm conhecimentos adequados sobre o perfil atual de consumo de energia de um edifício ou de um conjunto de edifícios, de uma atividade e/ou instalação industrial ou de serviços públicos ou privados, se identificam e quantificam as oportunidades de economias de energia com boa relação custo-eficácia e se dão a conhecer os resultados;
 
-d) "Certificado de desempenho energético", o documento que contem informação sobre a classe energética do edifício, identificação das medidas orientadas para a melhoria do desempenho energético, para a redução das necessidades de energia e otimização dos níveis de saúde, conforto e qualidade do ar interior, bem como indicadores do consumo energético do edifício e emissões de CO<sub>2</sub> estimadas devido ao consumo de energia, nos termos do Decreto-Lei n.º 101-D/2020, de 7 de dezembro, na sua redação atual;
+d) "Certificado de desempenho energético", o documento que contem informação sobre a classe energética do edifício, identificação das medidas orientadas para a melhoria do desempenho energético, para a redução das necessidades de energia e otimização dos níveis de saúde, conforto e qualidade do ar interior, bem como indicadores do consumo energético do edifício e emissões de CO2 estimadas devido ao consumo de energia, nos termos do Decreto-Lei n.º 101-D/2020, de 7 de dezembro, na sua redação atual;
 
 e) "Comunidade de Energia Renovável", a entidade constituída nos termos do previsto no artigo 189.º do Decreto-Lei n.º 15/2022, de 14 de janeiro, na sua redação atual;
 
@@ -55,3 +55,9 @@ y) "Sistemas de abastecimento de água em baixa", os sistemas de abastecimento d
 z) "Sistemas de saneamento de águas residuais em alta", os sistemas de saneamento de águas residuais que permitem o transporte e interceção incluindo elevação, o tratamento e a rejeição de águas residuais, após tratamento, nas linhas de água;
 
 aa) "Sistemas de saneamento de águas residuais em baixa", os sistemas de saneamento de águas residuais que permitem, desde os domicílios das populações servidas, a recolha e o transporte incluindo elevação das águas residuais.
+
+bb) “Sistemas de águas pluviais”, os sistemas de águas que permitem recolher, transportar ou armazenar para utilização em fins não potáveis, as águas das chuvas, em conformidade com as disposições do Regulamento Geral dos Sistemas Públicos e Prediais de Distribuição de Água e Drenagem de Águas Residuais em vigor;
+
+cc) “Água para reutilização (ApR)”, a água residual destinada à reutilização e que foi sujeita ao tratamento necessário para alcançar uma qualidade compatível com o uso final pretendido sem deteriorar a qualidade dos recetores.
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.

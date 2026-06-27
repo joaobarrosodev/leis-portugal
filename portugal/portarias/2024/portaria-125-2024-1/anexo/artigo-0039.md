@@ -2,7 +2,7 @@
 
 Sem prejuízo dos critérios gerais de elegibilidade definidos no artigo 8.º, para serem elegíveis, as operações devem ainda satisfazer os seguintes critérios:
 
-a) Para as tipologias de operação previstas na alínea a) do n.º 1 do artigo 37.º, demonstrar orientação para a adaptação às alterações climáticas quando aplicável, no respeitante às prioridades de financiamento de projetos que contribuem para a adaptação às alterações climáticas no continente, através de parecer favorável da Agência Portuguesa do Ambiente (APA, I. P.) no âmbito da coordenação da Estratégia Nacional de Adaptação às Alterações Climáticas (ENAAC), dos Planos de Gestão de Região Hidrográfica (PGRH) e dos Planos de Gestão de Riscos de Inundação (PGRI), o qual deve integrar a candidatura;
+a) Para as tipologias de operação previstas na alínea a) do n.º 1 do artigo 37.º, demonstrar orientação para a adaptação às alterações climáticas quando aplicável, no respeitante às prioridades de financiamento de projetos que contribuem para a adaptação às alterações climáticas no continente, através de parecer favorável da Agência para o Clima (ApC, I. P.) no âmbito da coordenação da Estratégia Nacional de Adaptação às Alterações Climáticas (ENAAC), ou da Agência Portuguesa do Ambiente (APA, I. P.) no âmbito dos planos de gestão de região hidrográfica (PGRH) e dos planos de gestão de riscos de inundação (PGRI), o qual deve integrar a candidatura;
 
 b) Para as operações enquadradas nas tipologias previstas na alínea c) do n.º 1 do artigo 37.º, as candidaturas devem:
 
@@ -33,6 +33,8 @@ h) Para as operações enquadradas na tipologia prevista na alínea c) do n.º 1
 i) Para as operações enquadradas nas tipologias previstas na subalínea ii) da alínea c) do n.º 1 do artigo 37.º, as obrigações definidas na alínea anterior são enquadradas nos planos setoriais regionais, quando localizadas no continente;
 
 j) As operações das tipologias previstas na alínea i) da alínea c) do n.º 1 do artigo 37.º, quando respeitem ao reforço de medidas ativas de prevenção e combate a incêndios florestais, designadamente intervenções na rede de infraestruturas e intervenções para gestão de combustíveis florestais nos respetivos perímetros, bem como reforço dos acessos e pontos de água, localizadas na RAM, são enquadradas nos instrumentos de gestão territorial da RAM, a identificar no aviso para apresentação de candidaturas.
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.
 
 > Alterado pelo/a Artigo único do/a [Portaria n.º 208/2025/1 - Diário da República n.º 88/2025, Série I de 2025-05-08](https://diariodarepublica.pt/dr/detalhe/portaria/208-2025-917272307), em vigor a partir de 2025-05-09
 

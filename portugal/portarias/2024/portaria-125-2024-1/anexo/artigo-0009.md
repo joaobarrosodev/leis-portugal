@@ -4,7 +4,7 @@
 
 a) Realização de estudos, planos, projetos e outras atividades preparatórias e assessorias diretamente ligados à operação, incluindo a elaboração da análise custo-benefício, quando aplicável;
 
-b) Aquisição de terrenos e constituição de servidões indispensáveis à realização da operação, por expropriação ou negociação direta, bem como eventuais indemnizações a arrendatários, de acordo com os limites e condições fixados nos n.<sup>os </sup>2 a 4;
+b) Aquisição de terrenos e constituição de servidões indispensáveis à realização da operação, por expropriação ou negociação direta, bem como eventuais indemnizações a arrendatários, de acordo com os limites e condições fixados nos n.os 2 a 4;
 
 c) Trabalhos de construção civil e outros trabalhos de engenharia;
 
@@ -52,7 +52,7 @@ b) O valor atribuído às contribuições em espécie não pode exceder os custo
 
 c) O valor e a execução das contribuições podem ser avaliados e verificados de forma independente;
 
-d) No caso do contributo em terrenos ou em imóveis, ser avaliado por um perito independente qualificado ou por um organismo oficial devidamente autorizado, não excedendo os limites estabelecidos nos n.<sup>os </sup>2 e 3;
+d) No caso do contributo em terrenos ou em imóveis, ser avaliado por um perito independente qualificado ou por um organismo oficial devidamente autorizado, não excedendo os limites estabelecidos nos n.os 2 e 3;
 
 e) No caso de contribuições em espécie sob a forma de trabalho não remunerado, o valor desse trabalho ser determinado em função do tempo efetivamente despendido e da taxa de remuneração aplicável a um trabalho equivalente.
 
@@ -62,7 +62,7 @@ a) Pagamentos em numerário;
 
 b) Encargos de operações financeiras, comissões e perdas cambiais e outras despesas meramente financeiras, com exceção da sua utilização nas tipologias de ações relativas a instrumentos financeiros;
 
-c) Despesas de funcionamento, manutenção ou reparação ligadas à exploração das infraestruturas;
+c) Despesas de funcionamento, manutenção ou reparação ligadas à exploração das infraestruturas, equipamentos ou outros investimentos;
 
 d) Intervenções de reconversão que alterem o uso de infraestruturas cofinanciadas há menos de 10 anos, salvo disposições mais restritivas previstas nas secções específicas do presente Regulamento.
 
@@ -73,3 +73,5 @@ a) Não terem sido objeto de subvenções nacionais ou europeias para a compra d
 b) A amortização estar em conformidade com as regras de contabilidade aplicáveis;
 
 c) A amortização referir-se exclusivamente ao período de cofinanciamento da operação em questão.
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.

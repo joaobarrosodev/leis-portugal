@@ -2,7 +2,7 @@
 
 1 - As operações enquadráveis nas alíneas a) e b) do artigo 57.º deverão observar os seguintes requisitos:
 
-a) Evidenciar o enquadramento da operação na estratégia e objetivos definidos no Plano Estratégico para os Resíduos Urbanos 2030 (PERSU 2030) e nos planos multimunicipais, intermunicipais e municipais de ação aplicáveis, através de parecer favorável da APA, I. P., o qual deve integrar a candidatura;
+a) Evidenciar o enquadramento da operação na estratégia e objetivos definidos no Plano Estratégico para os Resíduos Urbanos 2030 (PERSU 2030) e nos planos multimunicipais, intermunicipais e municipais de ação aplicáveis, através de parecer favorável da APA, I. P., e no caso das operações localizadas na RAM, na Estratégia de Resíduos da Madeira (ERRAM 2020-2030) e nos instrumentos para o setor de resíduos aplicáveis, através de parecer da entidade responsável competente nesta matéria, os quais devem integrar a candidatura;
 
 b) Cumprir as normas técnicas que se aplicam às operações;
 
@@ -27,3 +27,5 @@ f) Demonstrar que foi internalizado, no respetivo modelo económico-financeiro, 
 a) Fundamentar os benefícios em termos económicos, sociais, ambientais relativamente ao objetivo ambiental da economia circular;
 
 b) Fundamentar e pormenorizar o destino a dar ao material sobrante e não enviado para valorização e se este tem as caraterísticas necessárias para ser valorizado, nomeadamente se é encaminhado para valorização energética.
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.

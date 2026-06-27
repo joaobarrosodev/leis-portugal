@@ -46,7 +46,9 @@
 
 ### Capítulo III — Disposições específicas
 
-#### Secção I — Apoio à eficiência energética e descarbonização da Administração Pública regional e local
+#### Secção I — Apoio à Eficiência Energética e Descarbonização da Administração Pública Central, Regional e Local
+
+> Alterado pelo/a Artigo Único do/a [Portaria n.º 275/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/275-2026-1139191714), em vigor a partir de 2026-06-27.
 
 [Artigo 18.º — Objetivos específicos](anexo/artigo-0018.md)
 
