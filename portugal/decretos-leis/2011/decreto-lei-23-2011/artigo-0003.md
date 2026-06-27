@@ -1,5 +1,9 @@
-###### Artigo 3.º — Competência para a adopção de medidas restritivas
+###### Artigo 3.º — Adoção e comunicação de medidas restritivas
 
-1 - A adopção de uma medida de proibição, de restrição de disponibilização, de retirada ou de recolha de um produto, ao abrigo do disposto no artigo 20.º do Regulamento, ou nos termos da legislação comunitária aplicável destinada a harmonizar as condições de comercialização dos produtos, a que se refere o artigo 21.º do Regulamento, compete à Autoridade de Segurança Alimentar e Económica (ASAE), sem prejuízo do disposto no número seguinte.
+1 - As autoridades de fiscalização do mercado designadas ao abrigo do artigo 2.º-B devem, nos seus respetivos âmbitos de competência, adotar medidas corretivas, no âmbito da fiscalização do mercado, adequadas e proporcionadas para pôr termos à não conformidade ou para eliminar o risco para a saúde e segurança dos utilizadores nos termos do artigo 16.º do Regulamento (UE) 2019/1020 ou da legislação de harmonização da União aplicável.
 
-2 - As medidas adoptadas ao abrigo dos artigos 20.º e 21.º do Regulamento podem ainda ser tomadas pelas autoridades que, nos termos da lei, detenham competência de fiscalização relativamente ao tipo de produto em causa.
+2 - [Revogado.]
+
+3 - No caso de se tratar de produtos que apresentem um risco grave nos termos do artigo 19.º do Regulamento (UE) 2019/1020, as autoridades de fiscalização do mercado devem informar imediatamente a Comissão Europeia de tais medidas, nos termos do artigo 20.º do mesmo regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2026-1139191704), em vigor a partir de 2026-06-27.

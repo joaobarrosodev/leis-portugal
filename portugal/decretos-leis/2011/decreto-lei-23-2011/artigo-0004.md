@@ -1,5 +1,9 @@
-###### Artigo 4.º — Comunicação de medidas restritivas
+###### Artigo 4.º — Disponibilização de informação
 
-1 - A comunicação à Comissão Europeia e aos Estados membros das medidas restritivas a que se refere o artigo anterior compete à autoridade de fiscalização responsável pela sua adopção, sem prejuízo das competências neste domínio atribuídas a outras entidades no quadro do sistema comunitário de troca de informação a que se refere o artigo 22.º do Regulamento.
+1 - As autoridades designadas ao abrigo do artigo 2.º-B devem disponibilizar e introduzir no sistema de informação e comunicação previsto no Regulamento (UE) 2019/1020 as informações referidas no artigo 34.º do mesmo regulamento.
 
-2 - A adopção de medidas restritivas é igualmente comunicada pela autoridade de fiscalização, anualmente, à Direcção-Geral das Actividades Económicas (DGAE).
+2 - [Revogado.]
+
+3 - Para efeitos de elaboração da estratégia nacional geral de fiscalização do mercado, as autoridades designadas ao abrigo do artigo 2.º-B devem disponibilizar ao serviço de ligação único as informações referidas no n.º 2 do artigo 13.º do Regulamento (UE) 2019/1020.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2026-1139191704), em vigor a partir de 2026-06-27.

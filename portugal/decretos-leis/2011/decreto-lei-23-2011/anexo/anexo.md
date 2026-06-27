@@ -37,3 +37,5 @@ r) Decreto-Lei n.º 103/2008, de 24 de Junho.
 s) Decreto-Lei n.º 26/2009, de 27 de Janeiro.
 
 t) Decreto-Lei n.º 34/2010, de 15 de Abril.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 125/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2026-1139191704), em vigor a partir de 2026-06-27.
