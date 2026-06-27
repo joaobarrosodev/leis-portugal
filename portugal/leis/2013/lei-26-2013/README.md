@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-06-22 | Decreto-Lei n.º 35/2017 |
 | 2019-11-30 | Decreto-Lei n.º 169/2019 |
 | 2021-07-28 | Decreto-Lei n.º 9/2021 |
+| 2026-06-27 | Decreto-Lei n.º 127/2026 |
