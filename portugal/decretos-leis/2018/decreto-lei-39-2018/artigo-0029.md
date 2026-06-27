@@ -34,7 +34,7 @@ a) O funcionamento das instalações ou atividades referidas no artigo 2.º sem 
 
 b) O incumprimento da obrigação de proceder à alteração do TEAR nos termos do n.º 3 do artigo 5.º;
 
-c) O não cumprimento do prazo estabelecido no n.º 2 do artigo 6.º;
+c) [Revogada.]
 
 d) A violação da obrigação de cumprimento dos VLE, estabelecidos nos artigos 18.º e 21.º;
 
@@ -42,14 +42,20 @@ e) A violação do dever de realização da monitorização e de comunicação d
 
 f) O incumprimento da obrigação de comunicação à entidade competente nos termos do artigo 22.º;
 
-g) O incumprimento das medidas previstas nos n.os 1 e 2 do artigo 23.º, nas situações de incumprimento de VLE;
+g) O incumprimento das medidas previstas nos n.ºs 1 e 2 do artigo 23.º, nas situações de incumprimento de VLE;
 
 h) A violação da obrigação de descarga de poluentes para a atmosfera através de uma chaminé, nos termos do n.º 1 do artigo 26.º;
 
-i) O incumprimento da altura mínima da chaminé nos termos dos n.os 4, 5, 6, 7 e 8 do artigo 26.º;
+i) O incumprimento da altura mínima da chaminé nas condições dos n.ºs 3, 4, 5, 6, 7, 8 e 9 do artigo 26.º;
 
-j) A violação da proibição de diluição dos efluentes gasosos, nos termos do n.º 9 do artigo 26.º;
+j) O incumprimento da proibição de diluição dos efluentes gasosos, prevista no n.º 10 do artigo 26.º;
 
-k) O incumprimento dos requisitos relativos à construção de chaminés, previstas no artigo 27.º
+k) O incumprimento dos requisitos relativos à construção de chaminés, previstas no artigo 27.º;
+
+l) O incumprimento da obrigação de apresentar pedido de emissão ou de alteração do TEAR previsto no n.º 1 do artigo 6.º;
+
+m) O incumprimento da obrigação de comunicação à entidade competente prevista na alínea m) do artigo 8.º
 
 3 - A condenação pela prática das infrações graves previstas no número anterior pode ser objeto de publicidade, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstratamente aplicável, nos termos do disposto na Lei-Quadro das Contraordenações Ambientais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

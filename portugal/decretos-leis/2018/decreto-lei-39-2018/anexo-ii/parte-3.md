@@ -16,10 +16,12 @@ C. Dados relativos às emissões de poluentes atmosféricos:
 
 a) Relatórios, nos termos a aprovar por portaria do membro do Governo responsável pela área do ambiente ouvidos os responsáveis pelas áreas de tutela das instalações, complexos de instalações e atividades abrangidas pelo presente decreto-lei, de monitorização pontual efetuada nas chaminés que constituem as fontes múltiplas em causa, no último ano de atividade;
 
-b) Plano de monitorização para as fontes pontuais múltiplas em causa, incluindo o número de chaminés a monitorizar, de acordo com o Quadro 1, e respetiva identificação, a periodicidade e os poluentes a medir.
+b) Plano de monitorização para as fontes pontuais múltiplas em causa, incluindo o número de chaminés a monitorizar, de acordo com o quadro 4, a respetiva identificação, a periodicidade e os poluentes a medir.
 
 Número de chaminés a monitorizar no caso de fontes múltiplas:
 
 Quadro 4
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

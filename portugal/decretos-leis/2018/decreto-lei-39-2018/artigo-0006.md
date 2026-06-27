@@ -1,8 +1,8 @@
 ###### Artigo 6.º — Tramitação do procedimento do título de emissões para o ar
 
-1 - O pedido de TEAR é apresentado pelo operador junto da entidade coordenadora do processo de licenciamento da atividade.
+1 - O pedido de emissão ou de alteração do TEAR é apresentado pelo operador junto da entidade coordenadora do processo de licenciamento da atividade.
 
-2 - O pedido de emissão do TEAR deve ser efetuado até 60 dias antes do termo dos prazos estabelecidos nos n.os 1 a 4 do artigo 42.º
+2 - O pedido de emissão do TEAR deve ser efetuado até 60 dias antes do termo dos prazos estabelecidos nos n.ºs 1 a 4 do artigo 42.º
 
 3 - A entidade coordenadora prevista no n.º 1 remete o pedido de TEAR à entidade competente, no prazo de 5 dias, nos termos do artigo 4.º
 
@@ -22,4 +22,6 @@ c) Dar prosseguimento ao procedimento, nos termos dos números seguintes.
 
 8 - O prazo para emissão do TEAR suspende-se com o pedido de informações ou elementos complementares até à receção pela entidade competente de todos os elementos adicionais solicitados.
 
-9 - A tramitação de procedimento para emissão ou alteração do TEAR é efetuada nos termos do presente artigo, em conjugação com as portarias de regulamentação do regime do LUA.
+9 - A tramitação do procedimento para emissão ou alteração do TEAR é efetuada nos termos do presente artigo, conjugada com a regulamentação aplicável ao regime do LUA, devendo ainda o pedido formulado pelo operador conter, no caso das MIC, as informações referidas na parte 1 do anexo i do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

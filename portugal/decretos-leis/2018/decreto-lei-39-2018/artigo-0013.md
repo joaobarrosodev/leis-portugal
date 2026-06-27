@@ -17,3 +17,9 @@
 8 - Em caso de inexistência de normas CEN, aplicam-se normas da ISO, ou normas nacionais ou internacionais que garantam dados de qualidade científica equivalente.
 
 9 - O autocontrolo das emissões é efetuado de acordo com o presente artigo, o disposto nos artigos 14.º e 15.º e as condições fixadas no TEAR.
+
+10 - No que respeita a MIC que utilizem vários combustíveis, a monitorização de emissões é efetuada aquando da queima de um combustível ou de uma mistura de combustíveis suscetível de resultar no nível mais elevado de emissões e durante um período que represente as condições normais de funcionamento.
+
+11 - Sem prejuízo do disposto no n.º 4, aplica-se igualmente, às MIC, o disposto nos n.ºs 10 a 13 do artigo 15.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

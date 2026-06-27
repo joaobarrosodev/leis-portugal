@@ -84,7 +84,7 @@ aa) «Horas de funcionamento», o período de tempo, expresso em horas, durante 
 
 bb) «Instalação», uma unidade técnica onde são desenvolvidas uma ou mais atividades, bem como quaisquer outras atividades diretamente associadas que tenham uma relação técnica com as atividades exercidas no local e que possam ter efeitos sobre as emissões e a poluição;
 
-cc) «Instalação de combustão», um equipamento técnico em que sejam oxidados produtos combustíveis;
+cc) «Instalação de combustão», um equipamento técnico em que sejam oxidados produtos combustíveis a fim de utilizar o calor assim produzido;
 
 dd) «Instalação existente», qualquer:
 
@@ -145,3 +145,5 @@ aaa) «Turbina a gás», máquina rotativa que converta energia térmica em trab
 bbb) «Valor limite de emissão» (VLE), a massa expressa em função de determinados parâmetros específicos, a concentração ou o nível de uma emissão, que não deve ser excedido durante um ou mais períodos determinados;
 
 ccc) «Zona», a área geográfica de características homogéneas, em termos de qualidade do ar, ocupação de solo e densidade populacional delimitada para fins de avaliação e gestão da qualidade do ar, nos termos do disposto no Decreto-Lei n.º 102/2010, de 23 de setembro, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

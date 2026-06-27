@@ -16,4 +16,22 @@
 
 8 - Para efeitos do disposto no número anterior, o operador apresenta à entidade coordenadora do licenciamento ou da autorização um plano de monitorização para as fontes múltiplas, que inclui os elementos fixados na parte 3 do anexo II ao presente decreto-lei, que dele faz parte integrante, que o remete à entidade competente para efeitos de aprovação.
 
-9 - O previsto nos n.os 4 e 5 não se aplica às fontes múltiplas.
+9 - O previsto nos n.ºs 4 e 5 não se aplica às fontes múltiplas.
+
+10 - No caso das MIC deve ser aplicado, pelo menos, uma frequência de monitorização:
+
+a) De três em três anos para MIC com uma potência térmica nominal igual ou superior a 1 MW e inferior ou igual a 20 MW;
+
+b) Anual para MIC com uma potência térmica nominal superior a 20 MW.
+
+11 - Em alternativa à periodicidade referida no número anterior, no que diz respeito a MIC sujeitas ao disposto nos n.ºs 2 e 5 do artigo 20.º, podem ser exigidas medições periódicas, pelo menos sempre que o seguinte número de horas seja ultrapassado:
+
+a) Três vezes a média do número máximo de horas de funcionamento anual, aplicável por força dos n.ºs 2 e 5 do artigo 20.º, para as MIC com uma potência térmica nominal igual ou superior a 1 MW e inferior ou igual a 20 MW;
+
+b) A média do número máximo de horas de funcionamento anual, aplicável por força dos n.ºs 2 e 5 do artigo 20.º, para as MIC com uma potência térmica nominal superior a 20 MW.
+
+12 - A frequência das medições periódicas não pode ser inferior a uma vez de cinco em cinco anos.
+
+13 - O previsto nos n.ºs 7 e 8 não se aplica às MIC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

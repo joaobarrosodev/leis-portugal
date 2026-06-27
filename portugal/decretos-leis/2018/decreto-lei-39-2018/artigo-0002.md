@@ -12,6 +12,8 @@ d) (Revogada.)
 
 e) (Revogada.)
 
+f) Atividades de recolha, tratamento e eliminação de resíduos e valorização de materiais, com exceção das instalações de combustão com potência térmica nominal inferior a 1 MW.
+
 2 - Excluem-se do âmbito de aplicação do presente decreto-lei:
 
 a) Os geradores de emergência, na aceção da alínea z) do artigo seguinte, sem prejuízo do disposto na alínea h) do artigo 8.º;
@@ -26,12 +28,14 @@ e) As instalações de combustão abrangidas pelo Decreto-Lei n.º 236/2005, de 
 
 f) As instalações de combustão inseridas em explorações pecuárias com uma potência térmica nominal total não superior a 5 MW, que utilizem exclusivamente como combustível o chorume, constituído por cama de aves de capoeira, na aceção da alínea a) do artigo 9.º do Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que define regras sanitárias relativas a subprodutos animais e produtos derivados não destinados ao consumo humano;
 
-g) As instalações de combustão em que os produtos gasosos resultantes da combustão sejam utilizados em equipamentos de aquecimento a gás destinados a aquecer espaços interiores;
+g) As instalações de combustão em que os produtos gasosos da combustão sejam utilizados para aquecimento direto a gás utilizado para aquecer espaços interiores com vista à melhoria das condições no local de trabalho;
 
 h) Os equipamentos técnicos utilizados para a propulsão de veículos, embarcações ou aeronaves;
 
 i) As turbinas a gás, motores a gás e motores diesel utilizados em plataformas off-shore.
 
 3 - O presente regime jurídico aplica-se subsidiariamente às instalações abrangidas pelo Decreto-Lei n.º 127/2013, de 30 de agosto, nas matérias por este não reguladas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 11/2023 - Diário da República n.º 30/2023, Série I de 2023-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), em vigor a partir de 2023-02-11, produz efeitos a partir de 2023-03-01

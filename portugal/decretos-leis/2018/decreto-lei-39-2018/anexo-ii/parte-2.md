@@ -22,14 +22,16 @@ Valores máximos do intervalo de confiança de 95 % a garantir pelo equipamento 
 
 Os valores médios diários devem ser determinados a partir desses valores médios horários validados.
 
-g) Para efeitos do número anterior, o procedimento de determinação, deverá seguir os seguintes passos:
+g) Para efeitos da alínea anterior, o procedimento de determinação deve observar o seguinte:
 
-a) Cálculo da incerteza da medição, atendendo o valor do intervalo de confiança de 95 % e a concentração do valor médio horário para o poluente em causa;
+i) Cálculo da incerteza da medição, atendendo o valor do intervalo de confiança de 95 % e a concentração do valor médio horário para o poluente em causa;
 
-b) Subtração da incerteza da medição ao valor médio horário para o poluente em causa;
+ii) Subtração da incerteza da medição ao valor médio horário para o poluente em causa;
 
-h) Para as MIC e para efeitos do cálculo dos valores médios de emissão, não são tomados em consideração os valores medidos durante os períodos referidos nas alíneas a) e b) do n.º 19 do artigo 19.º, bem como durante os períodos de arranque e de paragem.
+h) Para efeitos do cálculo dos valores médios de emissão das MIC, não são tomados em consideração os valores medidos durante os períodos referidos nas alíneas a) e b) do n.º 1 do artigo 19.º, bem como os valores medidos durante os períodos de arranque e de paragem.
 
 2 - Monitorização pontual das emissões atmosféricas
 
-No caso da amostragem de partículas, dos metais pesados, e dos compostos inorgânicos fluorados e clorados, deve ser realizada em condições isocinéticas, e verificar-se num intervalo entre 5 % a +15 %.
+No caso da amostragem de partículas, dos metais pesados e dos compostos inorgânicos fluorados e clorados, deve ser realizada em condições isocinéticas e verificar-se num intervalo entre - 5 % e + 15 %.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

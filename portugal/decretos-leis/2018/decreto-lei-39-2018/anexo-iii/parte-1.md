@@ -55,3 +55,7 @@ Quadro 9
 (ver documento original)
 
 Se os efluentes gasosos contiverem poluentes dos grupos de metais indicados (metais I, metais II e metais III), descritos respetivamente em (14), (15) e (16), o valor limite de emissão aplica-se ao somatório dos poluentes presentes para cada um dos referidos grupos.
+
+3.3 - Todos os valores limite de emissão estabelecidos no presente anexo são definidos a uma temperatura de 273,15 K, à pressão de 101,3 kPa e após correção do teor de vapor de água nos efluentes gasosos, utilizando um teor normalizado de 6 % de O2 para as MIC que utilizam combustíveis sólidos, de 3 % para as MIC, com exceção dos motores e turbinas a gás, que utilizam combustíveis líquidos e gasosos, e de 15 % para os motores e turbinas a gás.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

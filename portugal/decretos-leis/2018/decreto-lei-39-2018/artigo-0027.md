@@ -10,4 +10,6 @@
 
 5 - Nos casos em que não se justifique a construção de plataformas fixas, o operador deve adotar as medidas de construção de apoios que facilitem a intervenção por parte de entidades externas, nomeadamente das autoridades de fiscalização e de inspeção.
 
-6 - A localização das secções da chaminé onde se proceda às amostragens, bem como as respetivas plataformas, devem satisfazer os requisitos estabelecidos nas normas NP 2167:2007 e EN 15259.
+6 - A localização das secções da chaminé onde se proceda às amostragens bem como as respetivas plataformas devem satisfazer os requisitos estabelecidos na norma EN 15259.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

@@ -114,13 +114,17 @@
 
 [Assinatura](assinatura.md)
 
-## Anexo I — [a que se refere a alínea c) do artigo 2.º]
+## Anexo I — [a que se referem a alínea c) do n.º 1 do artigo 2.º, o n.º 9 do artigo 6.º e o n.º 4 do artigo 40.º]
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.
 
 [Parte 1 — Informação a fornecer pelo operador à entidade competente no âmbito do título de emissões para o ar da instalação](anexo-i/parte-1.md)
 
 [Parte 2 — Atividades industriais](anexo-i/parte-2.md)
 
 ## Anexo II — (a que se referem os n.os 4 e 6 do artigo 13.º, o n.º 2 do artigo 14.º, os n.os 1, 4, 5 e 8 do artigo 15.º, o n.º 2 do artigo 17.º e o n.º 1 do artigo 24.º)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703).
 
 [Parte 1](anexo-ii/parte-1.md)
 
@@ -129,6 +133,8 @@
 [Parte 3 — Elementos constituintes do plano de monitorização para o autocontrolo no caso de fontes múltiplas](anexo-ii/parte-3.md)
 
 ## Anexo III — [a que se referem a alínea b) do n.º 1 do artigo 2.º os n.os 1, 2 e 4 do artigo 18.º, o n.º 1 do artigos 19.º, os n.os 1, 2 e 5 do artigo 20.º, a alínea d) do n.º 2 do artigo 21.º, o n.º 2 do artigo 40.º e os n.os 5 e 6 do artigo 42.º]
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703).
 
 [Parte 1 — Disposições técnicas relacionadas com as médias instalações de combustão](anexo-iii/parte-1.md)
 

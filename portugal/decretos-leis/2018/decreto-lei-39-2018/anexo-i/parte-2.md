@@ -50,4 +50,8 @@ w) Outras indústrias transformadoras
 
 x) Reparação, manutenção e instalação de máquinas e equipamentos
 
-y) Recolha, tratamento e eliminação de resíduos; valorização de materiais
+y) [Revogada.]
+
+z) Fabricação de equipamento elétrico
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703), em vigor a partir de 2026-06-27, com efeitos a partir de 2026-07-26.

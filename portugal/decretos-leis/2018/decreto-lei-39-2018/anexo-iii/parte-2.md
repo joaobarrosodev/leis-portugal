@@ -37,3 +37,5 @@ Quadro 13
 Se os efluentes gasosos contiverem poluentes dos grupos de metais indicados (metais I, metais II e metais III), descritos respetivamente em (1) (2) e (3), o valor limite de emissão aplica-se ao somatório dos poluentes presentes para cada um dos referidos grupos.
 
 111412521
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 124/2026 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703).
