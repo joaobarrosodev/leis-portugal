@@ -1,6 +1,6 @@
-## Anexo III — (a que se refere o n.º 2 do artigo 3.º)
+## Anexo III — Documentos a apresentar no âmbito da candidatura
 
-Documentos a apresentar no âmbito da candidatura
+(a que se refere o n.º 2 do artigo 3.º)
 
 1 - Para efeitos de avaliação de habilitação, o candidato a beneficiário deve submeter no âmbito da candidatura os seguintes documentos:
 
@@ -10,7 +10,7 @@ b) Declaração de consentimento para consulta da situação tributária e contr
 
 c) Declaração de compromisso de honra constante de acordo com o disposto no n.º 3.
 
-2 - Para efeitos dos artigos 4.º e 7.º o candidato a beneficiário deve submeter os seguintes elementos relativos ao ano t em modelo próprio, disponibilizado no portal do Fundo na Internet:
+2 - Para efeitos dos artigos 4.º e 7.º o candidato a beneficiário deve submeter os seguintes elementos relativos ao ano t em modelo próprio, disponibilizado na plataforma disponibilizada na página eletrónica do Fundo:
 
 a) Identificação do beneficiário e das instalações de sua propriedade que são objeto de auxílio;
 
@@ -101,3 +101,5 @@ d) Declara ainda que renuncia a foro especial e se submete, em tudo o que respei
 (16) Indicar se, entretanto, ocorreu a respetiva reabilitação.
 
 (17) Declarar consoante o concorrente seja pessoa singular ou pessoa coletiva.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 276/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/276-2026-1139191715), em vigor a partir de 2026-06-27.

@@ -6,8 +6,10 @@
 
 3 - Para efeitos do número anterior, define-se como fator corretivo único, a razão entre a soma dos montantes máximos de auxílio a atribuir ao conjunto de beneficiários e o valor orçamental disponível, expresso em percentagem.
 
-4 - O fator corretivo único é determinado pelo Fundo, relativamente a cada um dos anos abrangidos e publicado no portal do Fundo.
+4 - O fator corretivo único é determinado pelo Fundo, relativamente a cada um dos anos abrangidos e publicado na página eletrónica do Fundo.
 
 5 - Os montantes de auxílio a atribuir a cada instalação, relativamente a cada um dos anos abrangidos, são pagos no ano seguinte aquele em que incorreram os custos, mediante disponibilidades orçamentais do Fundo.
 
 6 - Cabe ao Fundo proceder à transferência do montante de auxílio a atribuir ao beneficiário, até ao final do ano civil da aprovação da candidatura (ano t+1).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 276/2026/1 - Diário da República n.º 122/2026, Série I de 2026-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/276-2026-1139191715), em vigor a partir de 2026-06-27.
