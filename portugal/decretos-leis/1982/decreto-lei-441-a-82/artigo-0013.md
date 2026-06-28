@@ -7,3 +7,5 @@
 3 - Às restantes categorias de alunos que existam ou venham a ser criadas aplica-se o estatuto do membro honorário.
 
 4 - A perda da qualidade de aluno ou de prestador de serviços nos termos do artigo 10.º implica a perda da qualidade de membro da cooperativa.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 122/2026 - Diário da República n.º 119/2026, Série I de 2026-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2026-1135578394), em vigor a partir de 2026-06-28.

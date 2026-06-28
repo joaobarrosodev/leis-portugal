@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1982-11-06 | Decreto-Lei n.º 441-A/82 |
 | 1985-04-13 | Decreto-Lei n.º 100-B/85 |
 | 2006-06-30 | Decreto-Lei n.º 76-A/2006 |
+| 2026-06-28 | Decreto-Lei n.º 122/2026 |
