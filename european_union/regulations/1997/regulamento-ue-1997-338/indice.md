@@ -52,14 +52,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO n.º L 358 de 18.12.1986, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO n.º L 358 de 18.12.1986, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO n.º L 158 de 23.6.1990, p. 56.
+> ([^2^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO n.º L 158 de 23.6.1990, p. 56.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^3^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO n.º L 344 de 7.12.1983, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO n.º L 344 de 7.12.1983, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
+> ([^5^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7, ELI: [http://data.europa.eu/eli/dir/2009/147/oj](http://data.europa.eu/eli/dir/2009/147/oj)).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
+> ([^6^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7, ELI: ELI: [http://data.europa.eu/eli/dir/1992/43/oj](http://data.europa.eu/eli/dir/1992/43/oj)).

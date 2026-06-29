@@ -10,7 +10,7 @@ b) pelo conjunto das espécies pertencentes a um táxon superior ou a uma parte 
 
 3. As outras referências a táxones superiores à espécie são dadas unicamente a título de informação ou para fins de classificação.
 
-4. As espécies cujo nome se encontra impresso a negrito no anexo A constam desse anexo em virtude do estatuto de espécies protegidas previsto pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0005)) ou pela Diretiva 92/43/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0006)).
+4. As espécies cujo nome se encontra impresso a negrito no anexo A constam desse anexo em virtude do estatuto de espécies protegidas previsto pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0005)) ou pela Diretiva 92/43/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
 5. As seguintes abreviaturas são utilizadas para os táxones vegetais inferiores à espécie:
 
@@ -64,7 +64,7 @@ d) frutos, suas partes e produtos derivados, de plantas naturalizadas ou reprodu
 
 e) caules, flores, suas partes e produtos derivados, de plantas naturalizadas ou reproduzidas artificialmente dos géneros *Opuntia*, subgénero *Opuntia*, e *Selenicereus* (*Cactaceae*);
 
-f) produtos acabados de *Aloe ferox* e *Euphorbia antisyphilitica*, embalados e prontos para comercialização a retalho;
+f) produtos acabados, embalados e prontos para comercialização a retalho, de *Aloe ferox* e *Euphorbia antisyphilitica*;
 
 g) produtos acabados derivados da reprodução artificial, embalados e prontos para comercialização a retalho, de cosméticos que contenham partes e derivados de *Bletilla striata*, *Cycnoches cooperi*, *Gastrodia elata*, *Phalaenopsis amabilis* ou *Phalaenopsis lobbii*.
 
@@ -76,9 +76,9 @@ g) produtos acabados derivados da reprodução artificial, embalados e prontos p
 
 #8 Designa partes subterrâneas (ou seja, raízes e rizomas): inteiras, partes e em pó.
 
-#9 Designa todas as partes e produtos derivados, com exceção dos que ostentam uma etiqueta com o texto «Produced from *Hoodia* spp. material obtained through controlled harvesting and production under the terms of an agreement with the relevant *CITES Management Authority of [Botsuana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]*».
+#9 Designa todas as partes e produtos derivados, com exceção dos que ostentam uma etiqueta com o texto «Produced from *Hoodia* spp. material obtained through controlled harvesting and production under the terms of an agreement with the relevant CITES Management Authority of *[Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]*».
 
-#10 Designa todas as partes, produtos derivados e acabados, exceto a reexportação de instrumentos musicais acabados, acessórios acabados de instrumentos musicais e partes acabadas de instrumentos musicais.
+#10 Designa todas as partes e produtos derivados, exceto instrumentos musicais acabados, acessórios acabados de instrumentos musicais e partes acabadas de instrumentos musicais para transações não comerciais apenas para efeitos de execução remunerada ou não remunerada, uso pessoal, exposição, empréstimo, concurso, ensino, avaliação ou reparação, desde que tal não altere a propriedade e que esse transporte não se destine à venda, transferência ou alienação do espécime fora do Estado de residência habitual do proprietário. Quota zero para os espécimes capturados no seu meio natural (código de origem W) e transacionados para fins comerciais. Para efeitos desta anotação, o termo «comércio» é utilizado na aceção do artigo I, alínea c), da convenção.
 
 #11 Designa toros, madeira serrada, folheados de madeira, contraplacado, serradura e extratos. Os produtos acabados que contenham esses extratos na forma de ingredientes, incluindo os perfumes, não se consideram abrangidos por esta anotação.
 
@@ -96,7 +96,7 @@ c) frutos;
 
 d) folhas;
 
-e) serradura de agar, incluindo conglomerados em todas as formas; e
+e) serradura de ágar, incluindo conglomerados em todas as formas; e
 
 f) produtos acabados, embalados e prontos para comercialização a retalho; esta derrogação não se aplica a aparas de madeira, esferas, rosários e materiais esculpidos.
 
@@ -118,7 +118,11 @@ e) partes e produtos derivados de *Dalbergia* spp., originários e exportados do
 
 #18 Excluindo partes e derivados, exceto ovos.
 
+#19 Designa extratos (incluindo resinas, gomas e óleos essenciais) e pós, exceto os seguintes produtos acabados, embalados e prontos para comercialização a retalho: comprimidos, cápsulas, pílulas, perfumes, cosméticos, soluções, emulsões ou suspensões acabados (tais como macerados oleosos, hidrolatos, tinturas) e produtos de incenso fabricados (tais como varetas de incenso e cones de incenso).
+
 13. Os termos e expressões que se seguem, utilizados nas anotações dos presentes anexos, são definidos do seguinte modo:
+
+*Nota*: as referências aos códigos do Sistema Harmonizado no presente ponto remetem para a linguagem da definição introduzida no presente regulamento e não ao código do Sistema Harmonizado aplicável.
 
 14. Dado que nenhuma das espécies nem dos táxones superiores da FLORA incluídos no anexo A contém a anotação de que os seus híbridos devem ser tratados em conformidade com o artigo 4.º, n.º 1, os híbridos reproduzidos artificialmente a partir de uma ou mais dessas espécies ou táxones podem ser comercializados com um certificado de reprodução artificial e, além disso, as sementes e o pólen (incluindo as polínias), as flores cortadas, as plântulas ou as culturas de tecidos obtidas *in vitro*, transportadas em recipientes esterilizados, desses híbridos não são abrangidas pelo presente regulamento.
 
@@ -138,16 +142,16 @@ a) sementes e pólen;
 
 b) produtos acabados, embalados e prontos para comercialização a retalho.
 
-§5 Designa toros, madeira serrada, folheados de madeira, contraplacado e madeira transformada.
+§5 Designa toros, madeira serrada, folheados de madeira, contraplacado e madeira transformada (*).
 
-(*) De acordo com a definição do código 44.09 do Sistema Harmonizado. Madeira (incluindo os tacos e frisos para soalhos, não montados) perfilada (com espigas, ranhuras, filetes, entalhes, chanfrada, com juntas em V, com cercadura, boleada ou semelhantes) ao longo de uma ou mais bordas, faces ou extremidades, mesmo aplainada, lixada ou unida pelas extremidades.
+(*) De acordo com a definição do código 44.09 do Sistema Harmonizado. Madeira (incluindo os tacos e frisos para soalhos, não montados) perfilada (com espigas, ranhuras, filetes, entalhes, chanfrada, com juntas em V, com cercadura, boleada ou semelhantes) ao longo de uma ou mais bordas, faces ou extremidades, mesmo aplainada, lixada ou unida pelas extremidades. Nota: as referências aos códigos do Sistema Harmonizado dizem respeito à linguagem das definições adotadas no presente regulamento e não ao código do Sistema Harmonizado aplicável.
 
-|  | ***Anexo A*** | ***Anexo B*** | ***Anexo C*** | ***Nomes vulgares*** |
+|  | Anexo A | Anexo B | Anexo C | Nomes vulgares |
 | --- | --- | --- | --- | --- |
 | **FAUNA** |  |  |  |  |
 | CHORDATA (CORDADOS) |  |  |  |  |
 | **MAMMALIA** |  |  |  | **Mamíferos** |
-| ARTIODACTYLA |  |  |  |  |
+| ARTIODACTYLA ARTIODACTYLA |  |  |  |  |
 | **Antilocapridae** |  |  |  | **Antilocapra** |
 |  | *Antilocapra americana* (I) (Apenas a população do México; nenhuma outra população se inclui nos anexos do presente regulamento) |  |  | Antilocapra-mexicana |
 | **Bovidae** |  |  |  | **Antílopes, bois, cabritos, gazelas, cabras, carneiros e afins** |
@@ -162,7 +166,8 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Bubalus depressicornis* (I) |  |  | Búfalo-das-planícies |
 |  | *Bubalus mindorensis* (I) |  |  | Tamarau |
 |  | *Bubalus quarlesi* (I) |  |  | Búfalo-das-montanhas |
-|  |  | *Budorcas taxicolor* (II) |  | Taquim |
+|  |  | *Budorcas taxicolor* (II) |  | Taquim-do-himalaia |
+|  |  | *Budorcas tibetana* (II) |  | Taquim-da-china |
 |  | *Capra falconeri* (I) |  |  | Cabra-selvagem-da-índia/Markhor |
 |  |  | *Capra caucasica* (II) |  | Tur-do-cáucaso |
 |  |  |  | *Capra hircus aegagrus* (III Paquistão) (Os espécimes da forma domesticada não são abrangidos pelo presente regulamento) | Cabra-selvagem |
@@ -177,10 +182,9 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Cephalophus ogilbyi* (II) |  | Cabrito-de-ogilby |
 |  |  | *Cephalophus silvicultor* (II) |  | Cabrito-de-dorso-amarelo |
 |  |  | *Cephalophus zebra* (II) |  | Cabrito-zebra |
-|  |  | *Damaliscus pygargus pygargus* (II) |  | Bonteboque |
 |  |  |  | *Gazella bennettii* (III Paquistão) | Gazela-indiana/Chinkara |
 |  | *Gazella cuvieri* (I) |  |  | Gazela-de-cuvier/Gazela-do-atlas/Edmi |
-|  |  |  | *Gazella dorcas* (III Argélia/Tunísia) | Gazela-dorcas |
+|  |  | *Gazella dorcas* (II) |  | Gazela-dorcas |
 |  | *Gazella leptoceros* (I) |  |  | Gazela-de-cornos-finos |
 |  | *Hippotragus niger variani* (I) |  |  | Palanca-negra |
 |  |  | *Kobus leche* (II) |  | Songue/Cobo-leche |
@@ -214,11 +218,11 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Pseudoryx nghetinhensis* (I) |  |  | Siola |
 |  | ***Rupicapra pyrenaica ornata* (II)** |  |  | Camurça-de-abruzo |
 |  |  | *Saiga borealis* (II) (Quota de exportação zero para os espécimes selvagens transacionados para fins comerciais) |  | Saiga-da-mongólia |
-|  |  | *Saiga tatarica* (II) (Quota de exportação zero para os espécimes selvagens transacionados para fins comerciais) |  | Saiga-das-estepes |
+|  |  | *Saiga tatarica* (II) (Quota de exportação zero para os espécimes selvagens transacionados para fins comerciais, exceto para os espécimes da população de *Saiga tatarica* do Cazaquistão, nas seguintes condições: a) comércio apenas de cornos inteiros detidos pelo Estado, originários do Cazaquistão, armazenados e marcados em conformidade com os requisitos de marcação e rastreabilidade elaborados pelo Cazaquistão; b) verificação prévia pelo Secretariado e pelo Cazaquistão, em consulta com o Comité Permanente através do seu presidente, de que já existem mecanismos de controlo e sistemas de rastreabilidade suficientes no Cazaquistão e nos parceiros comerciais; c) o Cazaquistão supervisiona a primeira expedição para cada novo parceiro comercial, a fim de assegurar que os sistemas de marcação e rastreabilidade estão estabelecidos e funcionam adequadamente; d) o comércio está limitado a um total de 30 toneladas até à CoP21. Mediante proposta do Secretariado, o Comité Permanente pode decidir a interrupção parcial ou completa desse comércio em caso de incumprimento por parte dos países exportadores ou importadores ou caso sejam comprovados efeitos deletérios do comércio sobre a população de saiga. |  | Saiga-das-estepes |
 |  |  |  | *Tetracerus quadricornis* (III Nepal) | Antílope-de-quatro-cornos |
 | **Camelidae** |  |  |  | **Camelos, guanaco, vicunha** |
 |  |  | *Lama guanicoe* (II) |  | Guanaco |
-|  | *Vicugna vicugna* (I) [Exceto para as populações: da Argentina (as populações das províncias de Jujuy, Catamarca e Salta e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan), da Bolívia (toda a população), do Chile (populações da região de Tarapacá e da região de Arica e Parinacota), do Equador (toda a população) e do Peru (toda a população); essas populações são incluídas no anexo B] | *Vicugna vicugna* (II) [Apenas as populações da Argentina (as populações das províncias de Jujuy, Catamarca e Salta e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan), da Bolívia (toda a população), do Chile (populações da região de Tarapacá e da região de Arica e Parinacota), do Equador (toda a população) e do Peru (toda a população); as restantes populações são incluídas no anexo A [(^1^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0007) |  | Vicunha |
+|  | *Vicugna vicugna* (I) [Exceto para as populações da Argentina (as populações das províncias de Jujuy, Catamarca e Salta e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan), da Bolívia (toda a população), do Chile (populações da região de Tarapacá e da região de Arica e Parinacota), do Equador (toda a população) e do Peru (toda a população), que constam do anexo B] | *Vicugna vicugna* (II) [Apenas as populações da Argentina (as populações das províncias de Jujuy, Catamarca e Salta e as populações em semicativeiro das províncias de Jujuy, Salta, Catamarca, La Rioja e San Juan), da Bolívia (toda a população), do Chile (populações da região de Tarapacá e da região de Arica e Parinacota), do Equador (toda a população) e do Peru (toda a população); as restantes populações são incluídas no anexo A [(^1^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0007) |  | Vicunha |
 | **Cervidae** |  |  |  | **Veados, veados-dos-andes, muntíacos, pudus** |
 |  | *Axis calamianensis* (I) |  |  | Veado-das-ilhas-calamianes |
 |  | *Axis kuhlii* (I) |  |  | Veado-de-kuhl |
@@ -239,7 +243,8 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Pudu puda* (I) |  |  | Pudu-do-sul |
 |  | *Rucervus duvaucelii* (I) |  |  | Barazinga |
 |  | *Rucervus eldii* (I) |  |  | Veado-de-eld |
-| **Giraffidae** |  | *Giraffa camelopardalis* (II) |  | **Girafas** Girafa |
+| **Giraffidae** |  | *Giraffa camelopardalis* (II) |  | **Girafas, Ocapi** Girafa |
+|  | *Okapia johnstoni* (I) |  |  | Ocapi |
 | **Hippopotamidae** |  |  |  | **Hipopótamos** |
 |  |  | *Hexaprotodon liberiensis* (II) |  | Hipopótamo-pigmeu |
 |  |  | *Hippopotamus amphibius* (II) |  | Hipopótamo-comum |
@@ -256,10 +261,11 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Catagonus wagneri* (I) |  |  | Pecari-do-chaco |
 | CARNIVORA |  |  |  |  |
 | **Ailuridae** |  |  |  |  |
-|  | *Ailurus fulgens* (I) |  |  | Panda-vermelho |
+|  | *Ailurus fulgens* (I) |  |  | Panda-vermelho-do-himalaia |
+|  | *Ailurus styani* (I) |  |  | Panda-vermelho-da-china |
 | **Canidae** |  |  |  | **Cães, raposas, lobos** |
 |  |  |  | *Canis aureus* (III Índia) | Chacal-dourado |
-|  | ***Canis lupus* (I/II)** (Todas as populações, exceto as de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39°, que constam do anexo B. As populações do Butão, da Índia, do Nepal e do Paquistão constam do apêndice I; as restantes populações constam do apêndice II. Exclui a forma domesticada e o dingo, que são referidos como *Canis lupus familiaris* e *Canis lupus dingo*) | *Canis lupus* (II) (Inclui apenas as populações de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39°. Todas as restantes populações são incluídas no anexo A. Exclui a forma domesticada e o dingo, que são referidos como *Canis lupus familiaris* e *Canis lupus dingo*) |  | Lobo |
+|  | ***Canis lupus* (I/II)** (Todas as populações, exceto as de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39°, que constam do anexo B. As populações do Butão, da Índia, do Nepal e do Paquistão constam do apêndice I; as restantes populações constam do apêndice II. Exclui a forma domesticada e o dingo, que são referidos como *Canis lupus familiaris* e *Canis lupus dingo*) | *Canis lupus* (II) (Inclui apenas as populações de Espanha, a norte do Douro, e da Grécia, a norte do paralelo 39º. Todas as restantes populações são incluídas no anexo A. Exclui a forma domesticada e o dingo, que são referidos como *Canis lupus familiaris* e *Canis lupus dingo*) |  | Lobo |
 |  | *Canis simensis* |  |  | Lobo-da-etiópia/Chacal-de-simen |
 |  |  | *Cerdocyon thous* (II) |  | Raposa-do-mato/Raposa-caranguejeira |
 |  |  | *Chrysocyon brachyurus* (II) |  | Lobo-de-crina/Lobo-guará |
@@ -277,7 +283,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Eupleres goudotii* (II) |  | Mangusto-de-goudot/Falanuc |
 |  |  | *Fossa fossana* (II) |  | Fossa-almiscarada/Fossana |
 | **Felidae** |  |  |  | **Gatos, chitas, leopardos, leões, tigres e afins** |
-|  |  | Felidae spp. (II) (Exceto para as espécies incluídas no anexo A. Os espécimes da forma doméstica não são abrangidos pelo presente regulamento). No caso do leão, **Panthera leo** (populações africanas): é estabelecida uma quota anual de exportação zero para os espécimes de ossos, fragmentos de ossos, produtos de osso, garras, esqueletos, crânios e dentes obtidos do meio natural e transacionados para fins comerciais. As quotas anuais de exportação, para fins comerciais, de ossos, fragmentos de ossos, produtos de osso, garras, esqueletos, crânios e dentes, provenientes da criação em cativeiro na África do Sul, são estabelecidas anualmente e comunicadas, também anualmente, ao Secretariado da CITES.) |  | Gatos |
+|  |  | Felidae spp. (II) (Exceto para as espécies incluídas no anexo A) Os espécimes da forma domesticada não são abrangidos pelo presente regulamento. No caso do leão, ***Panthera leo*** (populações africanas): é estabelecida uma quota anual de exportação zero para os espécimes de ossos, fragmentos de ossos, produtos de osso, garras, esqueletos, crânios e dentes obtidos do meio natural e transacionados para fins comerciais. As quotas anuais de exportação, para fins comerciais, de ossos, fragmentos de ossos, produtos de osso, garras, esqueletos, crânios e dentes, provenientes da criação em cativeiro na África do Sul, são estabelecidas anualmente e comunicadas, também anualmente, ao Secretariado da CITES.) |  | Gatos |
 |  | *Acinonyx jubatus* (I) (As quotas anuais de exportação para os espécimes vivos e troféus de caça são as seguintes: Botsuana: 5; Namíbia: 150; Zimbabué: 50. O comércio desses espécimes é abrangido pelo artigo 4.º, n.º 1, do presente regulamento) |  |  | Chita |
 |  | *Caracal caracal* (I) (Apenas a população da Ásia; as restantes populações são incluídas no anexo B) |  |  | Caracal |
 |  | *Catopuma temminckii* (I) |  |  | Gato-bravo-dourado-da-ásia |
@@ -314,7 +320,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Herpestes urva* (III Índia) | Mangusto-caranguejeiro |
 |  |  |  | *Herpestes vitticollis* (III Índia) | Mangusto-de-pescoço-estriado |
 | **Hyaenidae** |  |  |  | **Protelo, hienas** |
-|  |  |  | *Hyaena hyaena* (III Paquistão) | Hiena-riscada |
+|  |  | *Hyaena hyaena* (II) |  | Hiena-riscada |
 |  |  |  | *Proteles cristata* (III Botsuana) | Protelo |
 | **Mephitidae** |  |  |  | **Doninhas-fedorentas** |
 |  |  | *Conepatus humboldtii* (II) |  | Gambá-da-patagónia |
@@ -331,7 +337,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Lutra nippon* (I) |  |  | Lontra-japonesa |
 |  | *Lutrogale perspicillata* (I) |  |  | Lontra-de-pelo liso |
 |  | *Pteronura brasiliensis* (I) |  |  | Lontra-gigante |
-| **Mustelinae** |  |  |  | **Furões, martas, taira, doninhas** |
+| **Mustelinae** |  |  |  | **Furões, ratéis, martas, tairas, doninhas** |
 |  |  |  | *Eira barbara* (III Honduras) | Taira |
 |  |  |  | *Martes flavigula* (III Índia) | Marta-de-garganta-amarela |
 |  |  |  | *Martes foina intermedia* (III Índia) | Fuinha |
@@ -343,10 +349,10 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Otariidae** |  |  |  | **Lobos-marinhos, leões-marinhos** |
 |  |  | *Arctocephalus* spp (II) (Exceto para as espécies incluídas no anexo A) |  | Lobos-marinhos |
 |  | *Arctocephalus philippii* (II) |  |  | Otária-das-ilhas-juan-fernández |
-|  | *Arctocephalus townsendi* (I) |  |  | Otária-da-guadalupe |
 | **Phocidae** |  |  |  | **Focas** |
 |  |  | *Mirounga leonina* (II) |  | Elefante-marinho-meridional |
 |  | *Monachus* spp. (I) |  |  | Focas-monge |
+|  | *Neomonachus* spp. (I) (Exceto a espécie *N. tropicalis,* que não consta dos anexos) |  |  |  |
 | **Procyonidae** |  |  |  | **Quatis, olingos** |
 |  |  |  | *Nasua narica* (III Honduras) | Quati-pardo |
 |  |  |  | *Nasua nasua solitaria* (III Uruguai) | Quati-de-cauda-anelada-do-sul-do-brasil |
@@ -373,7 +379,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Viverra zibetha* (III Índia) | Civeta-grande-indiana |
 |  |  |  | *Viverricula indica* (III Índia) | Civeta-pequena-indiana |
 | CETACEA |  |  |  | **Cetáceos (golfinhos, toninhas, baleias)** |
-|  | **CETACEA spp. (I/II)** [(^2^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0008) |  |  | Cetáceos |
+|  | **CETACEA spp. (I/II)** [(^2^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0008) |  |  | Cetáceos |
 | CHIROPTERA |  |  |  |  |
 | **Phyllostomidae** |  |  |  | **Morcegos-de-folha-nasal** |
 |  |  |  | *Platyrrhinus lineatus* (III Uruguai) | Morcego-de-linhas-brancas |
@@ -463,6 +469,9 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Bradypodidae** |  |  |  | **Preguiças-de-três-dedos** |
 |  |  | *Bradypus pygmaeus* (II) |  | Preguiça-anã |
 |  |  | *Bradypus variegatus* (II) |  | Preguiça-de-garganta-castanha |
+| **Megalonychidae** |  |  |  | **Preguiças-de-dois-dedos** |
+|  |  | *Choloepus didactylus* (II) |  | Preguiça-real |
+|  |  | *Choloepus hoffmanni* (II) |  | Preguiça-de-hoffmann |
 | **Myrmecophagidae** |  |  |  | **Tamanduás** |
 |  |  | *Myrmecophaga tridactyla* (II) |  | Urso-formigueiro-gigante |
 |  |  |  | *Tamandua mexicana* (III Guatemala) | Tamanduá-nortenho |
@@ -489,6 +498,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Saimiri oerstedii* (I) |  |  | Macaco-esquilo-da-américa-central |
 | **Cercopithecidae** |  |  |  | **Macacos do Velho Mundo** |
 |  | *Allochrocebus solatus* (II) |  |  | Macaco-de-cauda-dourada |
+|  | *Cercocebus chrysogaster* (I) |  |  | Mangabei-de-ventre-dourado |
 |  | *Cercocebus galeritus* (I) |  |  | Macaco-do-rio-tana/Cercocebo-de-cara-preta |
 |  | *Cercopithecus diana* (I) |  |  | Macaco-diana |
 |  | *Cercopithecus roloway* (I) |  |  | Macaco-de-roloway |
@@ -561,7 +571,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | PROBOSCIDEA |  |  |  |  |
 | **Elephantidae** |  |  |  | **Elefantes** |
 |  | *Elephas maximus* (I) |  |  | Elefante-asiático |
-|  | *Loxodonta africana* (I) (Exceto para as populações do Botsuana, da Namíbia, da África do Sul e do Zimbabué, que constam do anexo B) | *Loxodonta africana* (II) (Apenas as populações da África do Sul, do Botsuana, da Namíbia e do Zimbabué [(^3^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0009); as restantes populações são incluídas no anexo A) |  | Elefante-africano |
+|  | *Loxodonta* spp. (I) (Exceto para as populações de *Loxodonta africana* da África do Sul, do Botsuana, da Namíbia e do Zimbabué, que constam do anexo B sujeitas a uma anotação) | *Loxodonta africana* (II) (Apenas as populações da África do Sul, do Botsuana, da Namíbia e do Zimbabué [(^3^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0009); as restantes populações são incluídas no anexo A) |  | Elefantes-africanos |
 | RODENTIA |  |  |  |  |
 | **Chinchillidae** |  |  |  | **Chinchilas** |
 |  | *Chinchilla* spp. (I) (Os espécimes da forma doméstica não são abrangidos pelo presente regulamento) |  |  | Chinchilas |
@@ -582,7 +592,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Sciuridae** |  |  |  | **Esquilos-terrestres, esquilos-florestais** |
 |  |  | *Cynomys mexicanus* (II) |  | Cão-da-pradaria-mexicano |
 |  |  |  | *Marmota caudata* (III Índia) | Marmota-de-cauda-comprida |
-|  |  |  | *Marmota himalayana* (III Índia) | Marmota-dos-himalaias |
+|  |  |  | *Marmota himalayana* (III Índia) | Marmota-do-himalaia |
 |  |  | *Ratufa* spp. (II) |  | Esquilos-gigantes |
 | SCANDENTIA |  |  |  |  |
 |  |  | SCANDENTIA spp. (II) |  | **Tupaias** |
@@ -607,7 +617,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Aythya innotata* |  |  | Zarro-de-madagáscar |
 |  | ***Aythya nyroca*** |  |  | Pêrra |
 |  |  | *Branta canadensis leucopareia* (II) |  | Ganso-das-ilhas-aleutas |
-|  | **Branta ruficollis (II)** |  |  | Ganso-de-peito-ruivo |
+|  | ***Branta ruficollis* (II)** |  |  | Ganso-de-peito-ruivo |
 |  | *Branta sandvicensis* (I) |  |  | Ganso-havaiano |
 |  |  | *Coscoroba coscoroba* (II) |  | Capororoca/Cisne-coscoroba |
 |  |  | *Cygnus melancoryphus* (II) |  | Cisne-de-pescoço-preto |
@@ -677,6 +687,8 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Berenicornis* spp. (II) |  | Calaus |
 |  |  | *Buceros* spp. (II) (Exceto para as espécies incluídas no anexo A) |  | Calaus |
 |  | *Buceros bicornis* (I) |  |  | Calau-bicorne |
+|  |  | *Bycanistes* spp. (II) |  | Calaus |
+|  |  | *Ceratogymna* spp. (II) |  | Calaus |
 |  |  | *Penelopides* spp. (II) |  | Calaus |
 |  | *Rhinoplax vigil* (I) |  |  | Calau-de-capacete |
 |  |  | *Rhyticeros* spp. (II) (Exceto para as espécies incluídas no anexo A) |  | Calaus |
@@ -686,7 +698,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Tauraco* spp. (II) (Exceto para as espécies incluídas no anexo A) |  | Turacos |
 |  | *Tauraco bannermani* (II) |  |  | Turaco-de-bannerman |
 | FALCONIFORMES |  |  |  | **Aves de rapina diurnas (águias, falcões, gaviões, abutres)** |
-|  |  | FALCONIFORMES spp. (II) (Exceto para as espécies incluídas no anexo A; exceto para uma espécie da família Cathartidae incluída no anexo C; as outras espécies dessa família não constam dos anexos do presente regulamento; e exceto para *Caracara lutosa*, que não é abrangida pelo presente regulamento) |  | Aves de rapina diurnas |
+|  |  | FALCONIFORMES spp. (II) (Exceto para as espécies incluídas nos anexos A e C e para as espécies *Caracara lutosa*, *Cathartes aura*, *Cathartes burrovianus*, *Cathartes melambrotus* e *Coragyps atratus*, que não são abrangidas pelo presente regulamento) |  | Aves de rapina diurnas |
 | **Accipitridae** |  |  |  | **Gaviões, águias** |
 |  | ***Accipiter brevipes* (II)** |  |  | Gavião-do-levante |
 |  | ***Accipiter gentilis* (II)** |  |  | Açor |
@@ -710,17 +722,19 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | ***Elanus caeruleus* (II)** |  |  | Peneireiro-cinzento |
 |  | *Eutriorchis astur* (II) |  |  | Águia-cobreira-de-madagáscar |
 |  | ***Gypaetus barbatus* (II)** |  |  | Brita-ossos |
-|  | ***Gyps fulvus* (II)** |  |  | Grifo |
+|  | *Gyps africanus* (I) |  |  | Grifo-de-dorso-branco |
+|  | ***Gyps fulvus* (II)** |  |  | Grifo-eurasiático |
+|  | *Gyps rueppelli* (I) |  |  | Grifo-pedrês |
 |  | *Haliaeetus* spp. (I/II) (a espécie *Haliaeetus albicilla* consta do apêndice I; as restantes espécies constam do apêndice II) |  |  | Pigargos |
 |  | *Harpia harpyja* (I) |  |  | Gavião-real/Harpia |
 |  | ***Hieraaetus fasciatus* (II)** |  |  | Águia-perdigueira |
 |  | ***Hieraaetus pennatus* (II)** |  |  | Águia-calçada |
-|  | *Leucopternis occidentalis* (II) |  |  | Açor-de-dorso-cinzento |
 |  | ***Milvus migrans* (II)** (Exceto *Milvus migrans lineatus*, que consta do anexo B) |  |  | Milhafre-preto |
 |  | ***Milvus milvus* (II)** |  |  | Milhafre-real |
 |  | ***Neophron percnopterus* (II)** |  |  | Britango |
 |  | ***Pernis apivorus* (II)** |  |  | Bútio-vespeiro |
 |  | *Pithecophaga jefferyi* (I) |  |  | Águia-das-filipinas |
+|  | *Pseudastur occidentalis* (II) |  |  | Açor-de-dorso-cinzento |
 | **Cathartidae** |  |  |  | **Abutres do Novo Mundo** |
 |  | *Gymnogyps californianus* (I) |  |  | Condor-da-califórnia |
 |  |  |  | *Sarcoramphus papa* (III Honduras) | Urubu-rei |
@@ -769,7 +783,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Crossoptilon mantchuricum* (I) |  |  | Faisão-da-manchúria |
 |  |  | *Gallus sonneratii* (II) |  | Galo-de-sonnerat |
 |  |  | *Ithaginis cruentus* (II) |  | Faisão-sanguíneo |
-|  | *Lophophorus impejanus* (I) |  |  | Faisão-monal-dos-himalaias |
+|  | *Lophophorus impejanus* (I) |  |  | Faisão-monal-do-himalaia |
 |  | *Lophophorus lhuysii* (I) |  |  | Faisão-monal-da-china |
 |  | *Lophophorus sclateri* (I) |  |  | Faisão-monal-de-sclater |
 |  | *Lophura edwardsi* (I) |  |  | Faisão-de-edward |
@@ -844,6 +858,12 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Melopyrrha nigra* (III Cuba) | Bicudo-cubano |
 |  |  | *Paroaria capitata* (II) |  | Cavalaria |
 |  |  | *Paroaria coronata* (II) |  | Cardeal |
+|  |  | *Sporophila angolensis* (II) |  | Curió |
+|  |  | *Sporophila atrirostris* (II) |  | Bicudo-preto |
+|  |  | *Sporophila crassirostris* (II) |  | Bicudo-do-norte |
+|  |  | *Sporophila funerea* (II) |  | Papa-capim-de-bico-grosso |
+|  | *Sporophila maximiliani* (I) |  |  | Bicudo-verdadeiro |
+|  |  | *Sporophila nuttingi* (II) |  | Papa-capim-da-nicarágua |
 |  |  | *Tangara fastuosa* (II) |  | Pintor-verdadeiro |
 |  |  |  | *Tiaris canorus* (III Cuba) | Papa-capim-cubano |
 | **Estrildidae** |  |  |  | **Capuchinhos, bicos-de-lacre** |
@@ -908,7 +928,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Pitta kochi* (I) |  |  | Pita-de-koch |
 |  |  | *Pitta nympha* (II) |  | Pita-de-asa-azul |
 | **Pycnonotidae** |  |  |  | **Tutas** |
-|  | *Pycnonotus zeylanicus* (I) (esta inclusão tornar-se-á efetiva a 25 de novembro de 2023) | *Pycnonotus zeylanicus* (II) (até 24 de novembro de 2023) |  | Tuta-de-cabeça-amarela |
+|  | *Pycnonotus zeylanicus* (I) |  |  | Tuta-de-cabeça-amarela |
 | **Sturnidae** |  |  |  | **Mainatos** |
 |  |  | *Gracula religiosa* (II) |  | Mainá-de-java |
 |  | *Leucopsar rothschildi* (I) |  |  | Mainá-de-rothschild |
@@ -1013,7 +1033,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Spheniscus demersus* (II) |  | Pinguim-do-cabo |
 |  | *Spheniscus humboldti* (I) |  |  | Pinguim-de-humboldt |
 | STRIGIFORMES |  |  |  | **Corujas** |
-|  |  | STRIGIFORMES spp. (II) (Exceto para as espécies incluídas no anexo A e exceto para *Sceloglaux albifacies*) |  | Corujas |
+|  |  | STRIGIFORMES spp. (II) (Exceto para as espécies incluídas no anexo A e exceto para a espécie *Sceloglaux albifacies*, que não é abrangida pelo presente regulamento) |  | Corujas |
 | **Strigidae** |  |  |  | **Corujas** |
 |  | ***Aegolius funereus* (II)** |  |  | Mocho-funéreo |
 |  | **Asio flammeus (II)** |  |  | Coruja-do-nabal |
@@ -1049,17 +1069,17 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Alligatoridae** |  |  |  | **Caimões, aligátores** |
 |  | *Alligator sinensis* (I) |  |  | Aligátor-da-china |
 |  | *Caiman crocodilus apaporiensis* (I) |  |  | Aligátor-do-rio-apaporis |
-|  | *Caiman latirostris* (I) (Exceto para a população da Argentina, que consta do anexo B, e a população do Brasil, que consta do anexo B e está sujeita a uma quota anual de exportação zero para os espécimes selvagens comercializados para fins comerciais) |  |  | Jacaré-de-papo-amarelo |
+|  | *Caiman latirostris* (I) (Exceto para a população da Argentina, que consta do anexo B, e a população do Brasil, que consta do anexo B e está sujeita a uma quota anual de exportação zero para os espécimes selvagens transacionados para fins comerciais) |  |  | Jacaré-de-papo-amarelo |
 |  | *Melanosuchus niger* (I) (Exceto para a população do Brasil, que consta do anexo B, e para a população do Equador, que consta do anexo B e está sujeita a uma quota anual de exportação zero até à aprovação de uma quota anual de exportação pelo Secretariado CITES e pelo grupo de especialistas dos crocodilos da UICN/CSE) |  |  | Jacaré-açu |
 | **Crocodylidae** |  |  |  | **Crocodilos** |
-|  | *Crocodylus acutus* (I) (Exceto para a população do distrito de gestão integrada dos mangues da baía de Cispatá, Tinajones, La Balsa e zonas circundantes, no departamento de Córdoba, na Colômbia, e a população de Cuba, que constam do anexo B, e a população do México, que consta do anexo B e está sujeita a uma quota anual de exportação zero para espécimes selvagens para fins comerciais) |  |  | Crocodilo-americano |
+|  | *Crocodylus acutus* (I) (Exceto para a população do distrito de gestão integrada dos mangues da baía de Cispatá, Tinajones, La Balsa e zonas circundantes, no departamento de Córdoba, na Colômbia, e a população de Cuba, que constam do anexo B, e a população do México, que consta do anexo B e está sujeita a uma quota anual de exportação zero para os espécimes selvagens transacionados para fins comerciais) |  |  | Crocodilo-americano |
 |  | *Crocodylus cataphractus* (I) |  |  | Falso-gavial-africano |
-|  | *Crocodylus intermedius* (I) |  |  | Crocodilo-de-orenoco |
+|  | *Crocodylus intermedius* (I) |  |  | Crocodilo-do-orenoco |
 |  | *Crocodylus mindorensis* (I) |  |  | Crocodilo-das-filipinas |
 |  | *Crocodylus moreletii* (I) (Exceto para a população do Belize, que consta do anexo B, com uma quota zero para os espécimes selvagens transacionados para fins comerciais, e para a população do México, que consta do anexo B) |  |  | Crocodilo-de-morelet |
 |  | *Crocodylus niloticus* (I) [Exceto para as populações do Botsuana, do Egito (sujeita a uma quota zero para os espécimes selvagens transacionados para fins comerciais), da Etiópia, do Quénia, de Madagáscar, do Maláui, de Moçambique, da Namíbia, da África do Sul, do Uganda, da República Unida da Tanzânia (sujeita a uma quota anual de exportação não superior a 1 600 espécimes selvagens, incluindo troféus de caça, além de espécimes criados em cativeiro), da Zâmbia e do Zimbabué; essas populações são incluídas no anexo B] |  |  | Crocodilo-do-nilo |
 |  | *Crocodylus palustris* (I) |  |  | Crocodilo-dos-pântanos/Crocodilo-persa |
-|  | *Crocodylus porosus* (I) [Exceto para as populações da Austrália, da Indonésia, da Malásia (captura no estado selvagem restrita ao estado de Sarawak e quota zero para os espécimes selvagens dos outros estados da Malásia — Sabá e Malásia Peninsular —, não podendo a quota zero ser alterada sem aprovação das partes na CITES), da Papua-Nova Guiné e das Filipinas (apenas a população das ilhas Palauã, sujeita a uma quota anual de exportação zero para os espécimes selvagens transacionados para fins comerciais), que constam do anexo B] |  |  | Crocodilo-poroso/Crocodilo-marinho |
+|  | *Crocodylus porosus* (I) [Exceto para as populações da Austrália, da Indonésia, da Malásia (captura no seu meio natural restrita ao estado de Sarawak e quota zero para os espécimes selvagens dos outros estados da Malásia — Sabá e Malásia Peninsular —, não podendo a quota zero ser alterada sem aprovação das partes na CITES), da Papua-Nova Guiné e das Filipinas (apenas a população das ilhas Palauã, sujeita a uma quota anual de exportação zero para os espécimes selvagens transacionados para fins comerciais), que constam do anexo B] |  |  | Crocodilo-poroso/Crocodilo-marinho |
 |  | *Crocodylus rhombifer* (I) |  |  | Crocodilo-de-cuba |
 |  | *Crocodylus siamensis* (I) |  |  | Crocodilo-da-tailândia |
 |  | *Osteolaemus tetraspis* (I) |  |  | Crocodilo-anão |
@@ -1078,27 +1098,28 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Calotes manamendrai* (III Seri Lanca) | Lagarto-silvador-de-manamendra-arachchi |
 |  |  |  | *Calotes nigrilabris* (III Seri Lanca) | Lagarto-de-faces-negras |
 |  |  |  | *Calotes pethiyagodai* (III Seri Lanca) | Lagarto-de-pethiyagoda |
-|  |  | *Ceratophora aspera* (II) (Quota de exportação zero para espécimes selvagens para fins comerciais) |  | Lagarto-cornudo de-focinho-áspero |
+|  |  | *Ceratophora aspera* (II) (Quota de exportação zero para os espécimes selvagens transacionados para fins comerciais) |  | Lagarto-cornudo de-focinho-áspero |
 |  | *Ceratophora erdeleni* (I) |  |  | Lagarto-cornudo-de-erdelen |
 |  | *Ceratophora karu* (I) |  |  | Lagarto-cornudo-de-karu |
-|  |  | *Ceratophora stoddartii* (II) (Quota de exportação zero para espécimes selvagens para fins comerciais) |  | Lagarto-corno-de-rinoceronte |
+|  |  | *Ceratophora stoddartii* (II) (Quota de exportação zero para os espécimes selvagens transacionados para fins comerciais) |  | Lagarto-corno-de-rinoceronte |
 |  | *Ceratophora tennentii* (I) |  |  | Lagarto-de-focinho-folhoso-de-tennent |
 |  | *Cophotis ceylanica* (I) |  |  | Lagartos-pigmeus |
 |  | *Cophotis dumbara* (I) |  |  | lagarto-pigmeu-dos-knuckles |
 |  |  |  | *Ctenophorus* spp. (III Austrália) |  |
 |  |  |  | *Intellagama* spp. (III Austrália) | Dragões-de-água-australianos |
-|  |  | *Lyriocephalus scutatus* (II) (Quota de exportação zero para espécimes selvagens para fins comerciais) |  | Lagarto-de-focinho-empinado |
+|  |  | *Lyriocephalus scutatus* (II) (Quota de exportação zero para os espécimes selvagens transacionados para fins comerciais) |  | Lagarto-de-focinho-empinado |
 |  |  | *Physignathus cocincinus* (II) |  | Dragão-de-água-chinês |
 |  |  | *Saara* spp. (II) |  |  |
 |  |  |  | *Tympanocryptis* spp. (III Australia) | Dragões-de-tímpano-oculto |
 |  |  | *Uromastyx* spp. (II) |  | Lagartos-de-cauda-espinhosa |
-| **Anguidae** |  |  |  | **Lagartos-de-cauda-de-chicote** |
+| **Anguidae** |  |  |  | **Lagartos-de-cauda-de-chicote e diploglossos** |
 |  |  | *Abronia* spp. (II) (Exceto para as espécies incluídas no anexo A. Foi estabelecida uma quota de exportação zero para os espécimes selvagens de *Abronia aurita*, *A. gaiophantasma*, *A. montecristoi*, *A. salvadorensis* e *A. vasconcelosii*) |  | Lagartos-de-cauda-de-chicote |
 |  | *Abronia anzuetoi* (I) |  |  |  |
 |  | *Abronia campbelli* (I) |  |  |  |
 |  | *Abronia fimbriata* (I) |  |  |  |
 |  | *Abronia frosti* (I) |  |  |  |
 |  | *Abronia meledona* (I) |  |  |  |
+|  | *Caribicus warreni* (I) |  |  | Diploglosso-gigante-do-haiti |
 | **Chamaeleonidae** |  |  |  | **Camaleões** |
 |  |  | *Archaius* spp. (II) |  |  |
 |  |  | *Bradypodion* spp. (II) |  | Camaleões-pequenos-de-montanha |
@@ -1131,6 +1152,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Goniurosaurus toyamai* #18 (III Japão) | Osga-de-iheyajima |
 |  |  |  | *Goniurosaurus yamashinae* #18 (III Japão) | Osga-de-yamashina |
 | **Gekkonidae** |  |  |  | **Osgas** |
+|  |  |  | *Ailuronyx* spp. (III Seicheles) |  |
 |  |  |  | *Carphodactylus* spp. (III Austrália) | Osgas-camaleão |
 |  | *Cnemaspis psychedelica* (I) |  |  | Osga-roque-psicadélico |
 |  |  | *Cyrtodactylus jeyporensis* (II) |  | Osga-dos-montes de-jeipor |
@@ -1148,7 +1170,9 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Paroedura masobe* (II) |  | Osga-masobe |
 |  |  | *Phelsuma* spp. (II) (Exceto para as espécies incluídas no anexo A) |  | Osgas-diurnas |
 |  | *Phelsuma guentheri* (II) |  |  | Osga-diurna-da-ilha-round |
-|  |  |  | *Phyllurus* spp. (III Austrália) | Osgas-de-cauda-foliada |
+|  |  |  | *Phyllurus* spp. (III Austrália) (Exceto para as espécies incluídas no anexo B) | Osgas-de-cauda-foliada |
+|  |  | *Phyllurus amnicola* (II) |  | Osga-de-cauda-foliada-do-monte-elliot |
+|  |  | *Phyllurus caudiannulatus* (II) |  | Osga-de-cauda-foliada-anelada |
 |  |  | *Rhoptropella* spp. (II) |  |  |
 |  |  |  | *Saltuarius* spp. (III Austrália) | Osgas-de-cauda-foliada |
 |  |  |  | *Sphaerodactylus armasi* (III Cuba) | Osga-pequena-de-guantánamo |
@@ -1178,14 +1202,16 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Heloderma* spp. (II) (Exceto para as subespécies incluídas no anexo A) |  | Monstro-de-gila e lagartos-de-contas |
 |  | *Heloderma horridum charlesbogerti* (I) |  |  | Lagarto-de-contas-da-guatemala |
 | **Iguanidae** |  |  |  | **Iguanas** |
-|  |  | *Amblyrhynchus cristatus* (II) |  | Iguana-marinha-das-galápagos |
+|  | *Amblyrhynchus cristatus* (I) |  |  | Iguana-marinha-das-galápagos |
 |  | *Brachylophus* spp. (I) |  |  | Iguana-das-ilhas-fiji |
-|  |  | *Conolophus* spp. (II) |  | Iguanas-terrestres-das-galápagos |
+|  |  | *Cachryx* spp. (II) |  | Iguanas-de-cauda-espinhosa |
+|  | *Conolophus* spp. (I) |  |  | Iguanas-terrestres-das-galápagos |
 |  |  | *Ctenosaura* spp. (II) |  | Iguanas-de-cauda-espinhosa |
 |  | *Cyclura* spp. (I) |  |  | Iguanas-terrestres |
 |  |  | *Iguana* spp. (II) |  | Iguanas |
 |  | *Sauromalus varius* (I) |  |  | Chuckwalla-da-ilha-san-esteban |
 | **Lacertidae** |  |  |  | **Lagartos** |
+|  |  |  | *Gallotia* spp. (III União Europeia) (Exceto para as espécies incluídas no anexo A) | Lagartixas |
 |  | *Gallotia simonyi* (I) |  |  | Lagarto-gigante-de-ferro |
 |  | ***Podarcis lilfordi* (II)** |  |  | Lagartixa-das-baleares |
 |  | ***Podarcis pityusensis* (II)** |  |  | Lagartixa-das-paredes-de-ibiza |
@@ -1243,10 +1269,10 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Casarea dussumieri* (I) |  |  | Jiboia-de-quilha-de-escamas-da-ilha-round |
 | **Colubridae** |  |  |  | **Cobras, cobras-de-água, cobras-de-chicote** |
 |  |  |  | *Atretium schistosum* (III Índia) | Cobra-de-quilha-verde |
+|  |  | *Boiga westermanni* (II) |  | Serpente-indiana-devoradora-de-ovos |
 |  |  |  | *Cerberus rynchops* (III Índia) | Cobra-aquática-de-cabeça-de-cão |
 |  |  | *Clelia clelia* (II) |  | Muçurana |
 |  |  | *Cyclagras gigas* (II) |  | Falsa-cobra |
-|  |  | *Elachistodon westermanni* (II) |  | Serpente-indiana-devoradora-de-ovos |
 |  |  | *Ptyas mucosus* (II) |  | Serpente-rateira-comum |
 |  |  |  | *Xenochrophis piscator* (III Índia) | Cobra-de-quilha-manchada |
 |  |  |  | *Xenochrophis schnurrenbergeri* (III Índia) |  |
@@ -1277,10 +1303,12 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | Tropidophiidae spp. (II) |  | Boas-dos-bosques |
 | **Viperidae** |  |  |  | **Víboras** |
 |  |  | *Atheris desaixi* (II) |  | Víbora-das-árvores-do-monte-quénia |
+|  | *Bitis harenna* (I) |  |  | Víbora-das-montanhas-bale |
+|  | *Bitis parviocula* (I) |  |  | Víbora-da-etiópia |
 |  |  | *Bitis worthingtoni* (II) |  | Víbora-sopradora-do-quénia |
 |  |  |  | *Crotalus durissus* (III Honduras) (Exceto para as subespécies incluídas no anexo B) | Cascavel-neotropical |
 |  |  | *Crotalus durissus unicolor* |  | Cascavel-de-aruba |
-|  |  |  | *Daboia palaestinae* (III Israel) (esta inclusão tornar-se-á efetiva a 4 de maio de 2023) | Víbora-da-palestina |
+|  |  |  | *Daboia palaestinae* (III Israel) | Víbora-da-palestina |
 |  |  |  | *Daboia russelii* (III Índia) | Víbora-russa |
 |  |  | *Montivipera wagneri* (II) |  | Víbora-de-wagner |
 |  |  | *Protobothrops mangshanensis* (II) |  | Víbora-de-mangshan |
@@ -1292,7 +1320,8 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Carettochelys insculpta* (II) |  | Cágado-de-nariz-de-porco |
 | **Chelidae** |  |  |  | **Cágados-de-pescoço-lateral australo-americanos** |
 |  |  | *Chelodina mccordi* (II) (Foi estabelecida uma quota anual de exportação zero para os espécimes retirados do seu meio natural) |  | Cágado-pescoço-de-cobra-de-roti |
-|  |  | *Chelus fimbriatus* (II) (inclui *Chelus orinocensis*) |  | Matamatá |
+|  |  | *Chelus fimbriata* (II) |  | Matamatá-amazónica |
+|  |  | *Chelus orinocensis* (II) |  | Matamatá-do-orenoco |
 |  | *Pseudemydura umbrina* (I) |  |  | Cágado-palustre-ocidental |
 | **Cheloniidae** |  |  |  | **Tartarugas marinhas** |
 |  | Cheloniidae spp. (I) |  |  | Tartarugas marinhas |
@@ -1344,12 +1373,9 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Malayemys macrocephala* (II) |  | Cágado-caracoleiro-malaio |
 |  |  | *Malayemys subtrijuga* (II) |  | Cágado-caracoleiro-do-mecom |
 |  | *Mauremys annamensis* (I) |  |  | Cágado-de-aname |
-|  |  |  | *Mauremys iversoni* (III China) | Cágado-de-fuquiém |
 |  |  | *Mauremys japonica* (II) |  | Cágado-lacustre-japonês |
-|  |  |  | *Mauremys megalocephala* (III China) | Cágado-de cabeça-grande |
 |  |  | *Mauremys mutica* (II) |  | Cágado-lacustre-amarelo |
 |  |  | *Mauremys nigricans* (II) |  | Cágado-lacustre-de-pescoço-vermelho |
-|  |  |  | *Mauremys pritchardi* (III China) | Cágado-de-pritchard |
 |  |  |  | *Mauremys reevesii* (III China) | Cágado-de-reeves |
 |  |  |  | *Mauremys sinensis* (III China) | Cágado-de-pescoço-estriado-da-china |
 |  | *Melanochelys tricarinata* (I) |  |  | Cágado-da-terra-de-três-quilhas |
@@ -1357,14 +1383,11 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Morenia ocellata* (I) |  |  | Cágado-ocelado-da-birmânia |
 |  |  | *Morenia petersi* (II) |  | Cágado-ocelado-da-índia |
 |  |  | *Notochelys platynota* (II) |  | Cágado-de-carapaça-plana-da-malásia |
-|  |  |  | *Ocadia glyphistoma* (III China) | Cágado-de-pescoço-estriado-de-boca-cortada |
-|  |  |  | *Ocadia philippeni* (III China) | Cágado-de-pescoço-estriado-das-filipinas |
 |  |  | *Orlitia borneensis* (II) (Foi estabelecida uma quota anual de exportação zero para os espécimes retirados do seu meio natural e transacionados para fins comerciais) |  | Cágado-gigante-malaio |
 |  |  | *Pangshura* spp. (II) (Exceto para as espécies incluídas no anexo A) |  | Cágados-de-cumeeira |
 |  | *Pangshura tecta* (I) |  |  | Cágado-de-cumeeira-indiano |
 |  |  | *Rhinoclemmys* spp. (II) |  | Cágados-da-mata neotropicais/Perema e afins |
 |  |  | *Sacalia bealei* (II) |  | Cágado-de-quatro-olhos-de-beal |
-|  |  |  | *Sacalia pseudocellata* (III China) | Cágado-chinês-de-olho-falso |
 |  |  | *Sacalia quadriocellata* (II) |  | Cágado-de-quatro-olhos-verdadeiro |
 |  |  | *Siebenrockiella crassicollis* (II) |  | Cágado-negro-dos-pântanos |
 |  |  | *Siebenrockiella leytensis* (II) |  | Cágado-das-florestas-das-filipinas |
@@ -1391,6 +1414,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Geochelone elegans* (I) |  |  | Tartaruga-estrelada-indiana |
 |  | *Geochelone platynota* (I) |  |  | Tartaruga-estrelada-da-birmânia |
 |  | *Gopherus flavomarginatus* (I) |  |  | Tartaruga-de-bolson |
+|  | *Kinixys homeana* (I) |  |  | Tartaruga-de-charneira-dorsal-de-home |
 |  | *Malacochersus tornieri* (I) |  |  | Tartaruga-panqueca |
 |  | *Psammobates geometricus* (I) |  |  | Tartaruga-geométrica |
 |  | *Pyxis arachnoides* (I) |  |  | Tartaruga-aranha-de-madagáscar |
@@ -1469,7 +1493,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Hylidae** |  |  |  | **Rãs-arborícolas** |
 |  |  | *Agalychnis annae* (II) |  | Rela-de-flancos-azuis |
 |  |  | *Agalychnis callidryas* (II) |  | Rela-de-olhos-vermelhos |
-|  |  | *Agalychnis lemur* (II) (quota anual de exportação zero para os espécimes capturados no meio natural e transacionados para fins comerciais) |  | Rela-lémure |
+|  |  | *Agalychnis lemur* (II) (Quota anual de exportação zero para os espécimes retirados do seu meio natural e transacionados para fins comerciais) |  | Rela-lémure |
 |  |  | *Agalychnis moreletii* (II) |  | Rela-de-morelet |
 |  |  | *Agalychnis saltator* (II) |  | Rela-paraquedista |
 |  |  | *Agalychnis spurrelli* (II) |  | Rela-planadora |
@@ -1486,6 +1510,11 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Scaphiophryne spinosa* (II) |  | Rã-marmorizada-verde |
 | **Myobatrachidae** |  |  |  | **Rãs-de-incubação-gástrica** |
 |  |  | *Rheobatrachus* spp. (II) (Exceto para as espécies *Rheobatrachus silus* e *Rheobatrachus vitellinus*, que não constam dos anexos) |  | Rã-de-incubação-gástrica |
+| **Ranidae** |  |  |  | **Rãs-de-água** |
+|  |  | *Pelophylax epeiroticus* (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | Rã-do-epiro |
+|  |  | *Pelophylax lessonae* (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | Rã-de-lessona |
+|  |  | *Pelophylax ridibundus* (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | Rã-verde-europeia |
+|  |  | *Pelophylax shqipericus* (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | Rã-dos-charcos-dos-balcãs |
 | **Telmatobiidae** |  |  |  | **Rãs-de-água** |
 |  | *Telmatobius culeus* (I) |  |  | Rã-de-água-do-titicaca |
 | CAUDATA |  |  |  |  |
@@ -1501,7 +1530,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Echinotriton andersoni* #18 (III Japão) | Tritão-crocodilo-de-anderson |
 |  |  | *Echinotriton chinhaiensis* (II) |  | Tritão-espinhoso-de-chinhai |
 |  |  | *Echinotriton maxiquadratus* (II) |  | Tritão-espinhoso de montanha |
-|  |  | *Laotriton laoensis* (II) (quota anual de exportação zero para os espécimes capturados no meio natural e transacionados para fins comerciais |  | Tritão-de-verrugas-do-laos |
+|  |  | *Laotriton laoensis* (II) (Quota anual de exportação zero para os espécimes retirados do seu meio natural e transacionados para fins comerciais) |  | Tritão-de-verrugas-do-laos |
 |  | *Neurergus kaiseri* (I) |  |  | Tritão-malhado-de-kaiser |
 |  |  | *Paramesotriton* spp. (II) |  | Tritões-de-verrugas-asiáticos |
 |  |  |  | *Salamandra algira* (III Argélia) |  |
@@ -1509,11 +1538,13 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **ELASMOBRANCHII** |  |  |  | **Tubarões e raias** |
 | CARCHARHINIFORMES |  |  |  |  |
 | **Carcharhinidae** |  |  |  | **Tubarões, cações e afins** |
-|  |  | Carcharhinidae spp. (II) (esta inclusão tornar-se-á efetiva a 25 de novembro de 2023) |  |  |
-|  |  | *Carcharhinus falciformis* (II) (até 24 de novembro de 2023) |  | Tubarão-luzidio |
-|  |  | *Carcharhinus longimanus* (II) (até 24 de novembro de 2023) |  | Galha-branca-oceânico |
+|  |  | *Carcharhinidae* spp. (II) (Exceto para as espécies incluídas no anexo A) |  |  |
+|  | *Carcharhinus longimanus* (I) |  |  | Galha-branca-oceânico |
 | **Sphyrnidae** |  |  |  | **Tubarões-martelo** |
 |  |  | Sphyrnidae spp. (II) |  |  |
+| **Triakidae** |  |  |  | **Cações e pernas-de-moça** |
+|  |  | *Galeorhinus galeus* (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | Perna-de-moça |
+|  |  | *Mustelus* spp. (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | Cações |
 | LAMNIFORMES |  |  |  |  |
 | **Alopiidae** |  |  |  | **Tubarões-zorros** |
 |  |  | *Alopias* spp. (II) |  | Tubarões-zorros |
@@ -1525,8 +1556,8 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Isurus paucus* (II) |  | Tubarão-anequim-de-gadanha |
 |  |  | *Lamna nasus* (II) |  | Marracho/Tubarão-sardo |
 | MYLIOBATIFORMES |  |  |  |  |
-| **Myliobatidae** |  |  |  |  |
-|  |  | *Mobula* spp. (II) |  | Raias-diabo |
+| **Mobulidae** |  |  |  | Mantas e raias-diabo |
+|  | Mobulidae spp. (I) |  |  |  |
 | **Potamotrygonidae** |  |  |  | **Arraias de água doce** |
 |  |  |  | *Paratrygon aiereba* (III Colômbia) | Rodeirão |
 |  |  | *Potamotrygon albimaculata* (II) |  |  |
@@ -1546,16 +1577,18 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Potamotrygon yepezi* (III Colômbia) | Arraia-de-maracaibo |
 | ORECTOLOBIFORMES |  |  |  |  |
 | **Rhincodontidae** |  |  |  | **Tubarões-baleia** |
-|  |  | *Rhincodon typus* (II) |  | Tubarão-baleia |
+|  | *Rhincodon typus* (I) |  |  | Tubarão-baleia |
 | RHINOPRISTIFORMES |  |  |  |  |
 | **Pristidae** |  |  |  | **Peixes-serra** |
 |  | Pristidae spp. (I) |  |  | Peixes-serra |
 | **Glaucostegidae** |  |  |  | **Violas-gigantes** |
-|  |  | *Glaucostegus* spp. (II) |  | Violas-gigantes |
+|  |  | *Glaucostegus* spp. (II) (Quota anual de exportação zero para os espécimes retirados do seu meio natural e transacionados para fins comerciais) |  | Violas-gigantes |
 | **Rhinidae** |  |  |  | **Violas-de-cunha** |
-|  |  | Rhinidae spp. (II) |  | Violas-de-cunha |
+|  |  | Rhinidae spp. (II) (Quota anual de exportação zero para os espécimes retirados do seu meio natural e transacionados para fins comerciais) |  | Violas-de-cunha |
 | **Rhinobatidae** |  |  |  |  |
 |  |  | Rhinobatidae spp. (II) |  | Violas |
+| SQUALIFORMES |  |  |  |  |
+| **Centrophoridae** |  | Centrophoridae spp. (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | **Lixas** |
 | **ACTINOPTERI** |  |  |  | **Peixes** |
 | ACIPENSERIFORMES |  |  |  |  |
 |  |  | ACIPENSERIFORMES spp. (II) (Exceto para as espécies incluídas no anexo A) |  | Esturjões e peixes-espátula |
@@ -1589,7 +1622,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Pangasiidae** |  |  |  | **Peixes-gato-gigantes** |
 |  | *Pangasianodon gigas* (I) |  |  | Peixe-gato-gigante |
 | **Loricariidae** |  |  |  | **Cascudos** |
-|  |  | *Hypancistrus zebra* (II) (com uma quota de exportação zero para espécimes selvagens para fins comerciais) |  | Cascudo-zebra |
+|  |  | *Hypancistrus zebra* (II) (com uma quota de exportação zero para espécimes selvagens transacionados para fins comerciais) |  | Cascudo-zebra |
 | SYNGNATHIFORMES |  |  |  |  |
 | **Syngnathidae** |  |  |  | **Peixes-cachimbo, cavalos-marinhos** |
 |  |  | *Hippocampus* spp. (II) |  | Cavalos-marinhos |
@@ -1606,11 +1639,12 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | ASPIDOCHIROTIDA |  |  |  |  |
 | **Stichopodidae** |  |  |  | **Pepinos-do-mar** |
 |  |  |  | *Isostichopus fuscus* (III Equador) | Pepino-do-mar-castanho |
-|  |  | *Thelenota* spp. (II) (esta inclusão tornar-se-á efetiva a 25 de maio de 2024) |  |  |
+|  |  | *Thelenota* spp. (II) |  |  |
 | HOLOTHURIIDA |  |  |  |  |
 | **Holothuriidae** |  |  |  | **Pepinos-do-mar e afins** |
 |  |  | *Holothuria fuscogilva* (II) |  | Pepinos-do-mar |
-|  |  | *Holothuria nobilis* (II) ( |  |  |
+|  |  | *Holothuria lessoni* (II) (Esta inscrição produz efeitos a 5 de junho de 2027) |  | Pepino-do-mar-da-areia-dourado |
+|  |  | *Holothuria nobilis* (II) |  |  |
 |  |  | *Holothuria whitmaei* (II) |  |  |
 | ARTHROPODA (ARTRÓPODES) |  |  |  |  |
 | **ARACHNIDA** |  |  |  | **Aranhas e escorpiões** |
@@ -1619,6 +1653,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Aphonopelma pallidum* (II) |  | Tarântula-rosa-acinzentada-de-chihuahua |
 |  |  | *Brachypelma* spp. (II) |  | Tarântulas-da-américa-central |
 |  |  |  | *Caribena versicolor* (III União Europeia) | Tarântula-de-patas-rosadas-das-antilhas |
+|  |  | *Grammostola rosea* (II) |  | Tarântula-rosa-chilena |
 |  |  | *Poecilotheria* spp. (II) |  | Tarântulas-ornamentais |
 |  |  | *Sericopelma angustum* (II) |  |  |
 |  |  | *Sericopelma embrithes* (II) |  |  |
@@ -1658,7 +1693,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | ***Papilio hospiton* (II)** |  |  | Cauda-de-andorinha-da-córsega |
 |  |  | *Papilio morondavana* |  | Cauda-de-andorinha-imperador-de-madagáscar |
 |  |  | *Papilio neumoegeni* |  |  |
-|  |  |  | *Papilio phorbanta* (III União Europeia) (esta inclusão tornar-se-á efetiva a 21 de maio de 2023) | Cauda-de-andorinha-pequena-da-reunião |
+|  |  |  | *Papilio phorbanta* (III União Europeia) | Cauda-de-andorinha-pequena-da-reunião |
 |  |  | *Parides ascanius* |  | Borboleta-da-restinga |
 |  |  | *Parides hahneli* |  | Cauda-de-andorinha-de-hahnel |
 |  | *Parides burchellanus* (I) |  |  | Borboleta-ribeirinha |
@@ -1732,25 +1767,25 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | ANTIPATHARIA spp. (II) |  | Corais-negros |
 | GORGONACEAE |  |  |  |  |
 | **Coralliidae** |  |  |  | **Corais-vermelhos e róseos** |
-|  |  |  | *Corallium elatius* (III China) |  |
 |  |  |  | *Corallium japonicum* (III China) |  |
-|  |  |  | *Corallium konjoi* (III China) |  |
-|  |  |  | *Corallium secundum* (III China) |  |
+|  |  |  | *Pleurocorallium elatius* (III China) |  |
+|  |  |  | *Pleurocorallium konojoi* (III China) |  |
+|  |  |  | *Pleurocorallium secundum* (III China) |  |
 | HELIOPORACEA |  |  |  |  |
 | **Helioporidae** |  |  |  | **Corais-azuis** |
-|  |  | Helioporidae spp. (II) (Inclui apenas a espécie *Heliopora coerulea*) [(^4^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-azuis |
+|  |  | Helioporidae spp. (II) (Inclui apenas a espécie *Heliopora coerulea*) [(^4^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-azuis |
 | SCLERACTINIA |  |  |  |  |
-|  |  | SCLERACTINIA spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-rocha |
+|  |  | SCLERACTINIA spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-rocha |
 | STOLONIFERA |  |  |  |  |
 | **Tubiporidae** |  |  |  | **Corais-tuboríferos** |
-|  |  | Tubiporidae spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-tuboríferos |
+|  |  | Tubiporidae spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-tuboríferos |
 | **HYDROZOA** |  |  |  | **Corais-de-fogo, medusas** |
 | MILLEPORINA |  |  |  |  |
 | **Milleporidae** |  |  |  | **Corais-de-fogo-wello** |
-|  |  | Milleporidae spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-de-fogo-wello |
+|  |  | Milleporidae spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-de-fogo-wello |
 | STYLASTERINA |  |  |  |  |
 | **Stylasteridae** |  |  |  | **Corais-renda** |
-|  |  | Stylasteridae spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-renda |
+|  |  | Stylasteridae spp. (II) [(^4^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0010) |  | Corais-renda |
 | **FLORA** |  |  |  |  |
 | AGAVACEAE |  |  |  | **Agaves** |
 |  | *Agave parviflora* (I) |  |  | Agave-de-santa-cruz |
@@ -1763,6 +1798,9 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | AMARYLLIDACEAE |  |  |  | **Amarílis** |
 |  |  | *Galanthus* spp. (II) #4 |  | Flocos-de-neve |
 |  |  | *Sternbergia* spp. (II) #4 |  | Esternebérgias |
+| ANACAMPSEROTACEAE |  |  |  | **Areias-róseas suculentas** |
+|  |  | *Anacampseros* spp. (inclui *Avonia* spp.) (II) (Exceto para as espécies incluídas no anexo A) #4 |  |  |
+|  | *Anacampseros quinaria* (I) |  |  |  |
 | ANACARDIACEAE |  |  |  |  |
 |  |  | *Operculicarya decaryi* (II) |  | Jabihy |
 |  |  | *Operculicarya hyphaenoides* (II) |  | Jabihy |
@@ -1778,7 +1816,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Rauvolfia serpentina* (II) #2 |  | Pimenta-do-diabo |
 | ARALIACEAE |  |  |  | **Arálias** |
 |  |  | *Panax ginseng* (II) (Apenas a população da Federação da Rússia; nenhuma outra população se inclui nos anexos do presente regulamento) #3 |  | Jinsém |
-|  |  | *Panax quinquefolius* (II) #3 |  | Ginseng-americano |
+|  |  | *Panax quinquefolius* (II) #3 |  | Jinsém-americano |
 | ARAUCARIACEAE |  |  |  | **Araucárias** |
 |  | *Araucaria araucana* (I) |  |  | Araucária-do-chile |
 | ASPARAGACEAE |  |  |  |  |
@@ -1786,15 +1824,17 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | BERBERIDACEAE |  |  |  | **Berberis** |
 |  |  | *Podophyllum hexandrum* (II) #2 |  | Podófilo-do-himalaia |
 | BIGNONIACEAE |  |  |  | **Bignónias, ipês** |
-|  |  | *Handroanthus* spp. (II) #17 (esta inclusão tornar-se-á efetiva a 25 de novembro de 2024) |  |  |
-|  |  | *Roseodendron* spp. (II) #17 (esta inclusão tornar-se-á efetiva a 25 de novembro de 2024) |  |  |
-|  |  | *Tabebuia* spp. (II) #17 (esta inclusão tornar-se-á efetiva a 25 de novembro de 2024) |  |  |
+|  |  | *Handroanthus* spp. (II) #17 |  |  |
+|  |  | *Roseodendron* spp. (II) #17 |  |  |
+|  |  | *Tabebuia* spp. (II) #17 |  |  |
 | BROMELIACEAE |  |  |  | **Bromélias** |
 |  |  | *Tillandsia harrisii* (II) #4 |  | Tilândsia-de-harris |
 |  |  | *Tillandsia kammii* (II) #4 |  | Tilândsia-de-kamm |
-|  |  | *Tillandsia xerographica* (II) [(^5^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0011) #4 |  | Tilândsia-xerográfica |
+|  |  | *Tillandsia xerographica* (II) #4 |  | Tilândsia-xerográfica |
+| BURSERACEAE |  |  |  | **Burseras** |
+|  |  | *Commiphora wightii* (II) #19 |  | Árvore-do-bdélio-indiana |
 | CACTACEAE |  |  |  | **Catos** |
-|  |  | CACTACEAE spp. (II) (Exceto para as espécies incluídas no anexo A e *Pereskia* spp., *Pereskiopsis* spp. e *Quiabentia* spp.) [(^6^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0012) #4 |  | Catos |
+|  |  | CACTACEAE spp. (II) (Exceto para as espécies incluídas no anexo A e para as espécies *Pereskia* spp., *Pereskiopsis* spp. e *Quiabentia* spp.) [(^5^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0011) #4 |  | Catos |
 |  | *Ariocarpus* spp. (I) |  |  | Catos-pinha |
 |  | *Astrophytum asterias* (I) |  |  | Cato-ouriço-do-mar |
 |  | *Aztekium ritteri* (I) |  |  | Cato-asteca |
@@ -1872,6 +1912,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | EUPHORBIACEAE |  |  |  | **Eufórbias** |
 |  |  | *Euphorbia* spp. (II) #4 (Espécies suculentas apenas, exceto: 1) *Euphorbia misera*; 2) Espécimes de cultivares de *Euphorbia trigona* reproduzidos artificialmente; 3) Espécimes de *Euphorbia lactea* reproduzidos artificialmente enxertados em porta-enxertos de *Euphorbia neriifolia* reproduzidos artificialmente: — cristados, ou — em forma de leque, ou — mutantes cromáticos; 4) Espécimes de cultivares de *Euphorbia*«Milii» reproduzidos artificialmente: — facilmente identificáveis como espécimes reproduzidos artificialmente, e — introduzidos ou (re)exportados na União em remessas de 100 ou mais plantas; que não são abrangidos pelo presente regulamento 5) Espécies incluídas no anexo A) |  | Eufórbias |
 |  | *Euphorbia ambovombensis* (I) |  |  |  |
+|  | *Euphorbia bupleurifolia* (I) |  |  |  |
 |  | *Euphorbia capsaintemariensis* (I) |  |  |  |
 |  | *Euphorbia cremersii* (I) (Inclui a forma *viridifolia* e a var. *rakotozafyi*) |  |  |  |
 |  | *Euphorbia cylindrifolia* (I) (Inclui a ssp. *tuberifera*) |  |  |  |
@@ -1906,11 +1947,11 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Afzelia* spp. (II) (populações africanas) #17 |  |  |
 |  |  | *Dalbergia* spp. (II) (Exceto para as espécies incluídas no anexo A) #15 |  |  |
 |  | *Dalbergia nigra* (I) |  |  | Jacarandá-da-baía/Cabiúna |
-|  |  | *Dipteryx* spp. (II) #17 (esta inclusão tornar-se-á efetiva a 25 de novembro de 2024) | *Dipteryx panamensis* (III Costa Rica/Nicarágua) (até 24 de novembro de 2024) | Cumaru, Choibá/Cumaru-do-panamá, Fava-de-tonca/Fava-da-índia |
+|  |  | *Dipteryx* spp. (II) #17 |  | Cumaru, Choibá/Cumaru-do-panamá, Fava-de-tonca/Fava-da-índia |
 |  |  | *Guibourtia demeusei* (II) #15 |  | Bubinga-vermelha |
 |  |  | *Guibourtia pellegriniana* (II) #15 |  | Bubinga-rosa, quevazingo |
 |  |  | *Guibourtia tessmannii* (II) #15 |  | Bubinga-rosa, quevazingo |
-|  |  | *Paubrasilia echinata* (II) #10 |  | Pau-brasil |
+|  |  | *Paubrasilia echinata* (II) #10 [Quota zero para os espécimes capturados no seu meio natural (código de origem W) e transacionados para fins comerciais] |  | Pau-brasil |
 |  |  | *Pericopsis elata* (II) #17 |  | Afrormósia, teca-africana |
 |  |  | *Platymiscium parviflorum* (II) #4 |  | Quira |
 |  |  | *Pterocarpus santalinus* (II) #7 |  | Sândalo-vermelho |
@@ -1924,7 +1965,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Aloe bakeri* (I) |  |  |  |
 |  | *Aloe bellatula* (I) |  |  |  |
 |  | *Aloe calcairophila* (I) |  |  |  |
-|  | *Aloe compressa* (I) (Inclui as vars. *paucituberculata*, *rugosquamosa* e *schistophila*) |  |  |  |
+|  | *Aloe compressa* (I) (Inclui as variedades *paucituberculata* e *schistophila*) |  |  |  |
 |  | *Aloe delphinensis* (I) |  |  |  |
 |  | *Aloe descoingsii* (I) |  |  |  |
 |  | *Aloe fragilis* (I) |  |  |  |
@@ -1933,12 +1974,18 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Aloe laeta* (I) (Inclui a var. *maniaensis*) |  |  |  |
 |  | *Aloe parallelifolia* (I) |  |  |  |
 |  | *Aloe parvula* (I) |  |  |  |
-|  | *Aloe pillansii* (I) |  |  |  |
 |  | *Aloe polyphylla* (I) |  |  |  |
 |  | *Aloe rauhii* (I) |  |  |  |
-|  | *Aloe suzannae* (I) |  |  |  |
+|  | *Aloe rugosquamosa* (I) |  |  |  |
 |  | *Aloe versicolor* (I) |  |  |  |
 |  | *Aloe vossii* (I) |  |  |  |
+|  | *Aloestrela suzannae* (I) |  |  | Aloé-antigo |
+|  |  | *Aloiampelos* spp. (II) #4 |  | Aloés-arbustivos |
+|  |  | *Aloidendron* spp. (II) (Exceto para as espécies incluídas no anexo A) #4 |  | Aloés-arbóreos |
+|  | *Aloidendron pillansii* (I) |  |  |  |
+|  |  | *Aristaloe* spp. (II) #4 |  | Aloés-de-aristo |
+|  |  | *Gonialoe* spp. (II) #4 |  | Aloés-tigre |
+|  |  | *Kumara* spp. (II) #4 |  | Aloés-leque |
 | MAGNOLIACEAE |  |  |  | **Magnólias** |
 |  |  |  | *Magnolia liliifera* var. *obovata* (III Nepal) #1 | Magnólia-ovo |
 | MALVACEAE |  |  |  |  |
@@ -1956,8 +2003,8 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | OLEACEAE |  |  |  | **Oliveiras, freixos** |
 |  |  |  | *Fraxinus mandshurica* (III Federação da Rússia) #5 | Freixo-da-manchúria |
 | ORCHIDACEAE |  |  |  | **Orquídeas** |
-|  |  | ORCHIDACEAE spp. (II) (Exceto para as espécies incluídas no anexo A) [(^7^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0013) #4 |  | Orquídeas |
-|  | Para todas as espécies de orquídeas a seguir enumeradas incluídas no anexo A, não são abrangidos pelo presente regulamento as plântulas ou culturas de tecidos: — obtidos *in vitro*, — que correspondam à definição de «reproduzidos artificialmente» em conformidade com o artigo 56.º do Regulamento (CE) n.º 865/2006 da Comissão [(^8^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0014) e — que, quando introduzidos ou (re)exportados na União, forem transportados em recipientes esterilizados |  |  |  |
+|  |  | ORCHIDACEAE spp. (II) (Exceto para as espécies incluídas no anexo A) [(^6^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0012) #4 |  | Orquídeas |
+|  | Para todas as espécies de orquídeas a seguir enumeradas incluídas no anexo A, não são abrangidos pelo presente regulamento as plântulas ou culturas de tecidos: — obtidos *in vitro*, — que correspondam à definição de «reproduzidos artificialmente» em conformidade com o artigo 56.º do Regulamento (CE) n.º 865/2006 da Comissão [(^7^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0013) e — que, quando introduzidos ou (re)exportados na União, forem transportados em recipientes esterilizados |  |  |  |
 |  | *Aerangis ellisii* (I) |  |  |  |
 |  | *Cattleya jongheana* (I) |  |  |  |
 |  | *Cattleya lobata* (I) |  |  |  |
@@ -1981,6 +2028,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Beccariophoenix madagascariensis* (II) #4 |  | Manarano |
 |  |  | *Dypsis decaryi* (II) #4 |  | Palmeira-três-quinas |
 |  | *Dypsis decipiens* (I) |  |  | Palmeira-de-manambe |
+|  | *Jubaea chilensis* (I) |  |  | Palmeira-do-chile |
 |  |  | *Lemurophoenix halleuxii* (II) |  | Palmeira-dos-lémures |
 |  |  |  | *Lodoicea maldivica* (III Seicheles) #13 | Coco-do-mar |
 |  |  | *Marojejya darianii* (II) |  | Marojejia-de-darian |
@@ -2003,14 +2051,12 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  |  | *Pinus koraiensis* (III Federação da Rússia) #5 |  |
 | PODOCARPACEAE |  |  |  | **Podocarpos** |
 |  |  |  | *Podocarpus neriifolius* (III Nepal) #1 | Pinho-bravo |
-|  | *Podocarpus parlatorei* (I) |  |  | Pinho-do-monte |
-| PORTULACACEAE |  |  |  | **Portulacas, beldroegas** |
-|  |  | *Anacampseros* spp. (II) #4 |  | Anacampseros |
-|  |  | *Avonia* spp. (II) #4 |  |  |
+|  |  | *Podocarpus parlatorei* (II) (Quota de exportação zero para os espécimes retirados do seu meio natural e transacionados para fins comerciais) |  | Pinho-do-monte |
+| PORTULACACEAE |  |  |  | **Beldroegas** |
 |  |  | *Lewisia serrata* (II) #4 |  | Luísia-denteada |
 |  |  |  | *Portulacaria pygmaea* (III África do Sul) | Portulacária-miúda |
 | PRIMULACEAE |  |  |  | **Prímulas, cíclames** |
-|  |  | *Cyclamen* spp. (II) [(^9^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0015) #4 |  | Cíclames |
+|  |  | *Cyclamen* spp. (II) [(^8^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0014) #4 |  | Cíclames |
 | RANUNCULACEAE |  |  |  | **Ranúnculos** |
 |  |  | *Adonis vernalis* (II) #2 |  | Adónis-amarela |
 |  |  | *Hydrastis canadensis* (II) #8 |  | Hidrástis-do-canadá |
@@ -2032,18 +2078,18 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Stangeria eriopus* (I) |  |  | Estangéria |
 | TAXACEAE |  |  |  | **Teixos** |
 |  |  | *Taxus chinensis* e táxones infraespecíficos desta espécie (II) #2 |  | Teixo-da-china |
-|  |  | *Taxus cuspidata* e táxones infraespecíficos desta espécie (II) [(^10^)](http://publications.europa.eu/resource/cellar/702aac6f-0081-11ee-87ec-01aa75ed71a1.0019.02/DOC_1#E0016) #2 |  | Teixo-do-japão |
+|  |  | *Taxus cuspidata* e táxones infraespecíficos desta espécie (II) [(^9^)](http://publications.europa.eu/resource/cellar/bd647665-7fb2-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0015) #2 |  | Teixo-do-japão |
 |  |  | *Taxus fuana* e táxones infraespecíficos desta espécie (II) #2 |  | Teixo-do-tibete |
 |  |  | *Taxus sumatrana* e táxones infraespecíficos desta espécie (II) #2 |  | Teixo-de-sumatra |
 |  |  | *Taxus wallichiana* (II) #2 |  | Teixo-do-himalaia |
 | THYMELAEACEAE (AQUILARIACEAE) |  |  |  | **Aquilárias** |
-|  |  | *Aquilaria* spp. (II) #14 |  | Madeira-de-agar/Aquilária |
+|  |  | *Aquilaria* spp. (II) #14 |  | Madeira-de-ágar/Aquilária |
 |  |  | *Gonystylus* spp. (II) #4 |  | Ramim |
-|  |  | *Gyrinops* spp. (II) #14 |  | Madeira-de-agar |
+|  |  | *Gyrinops* spp. (II) #14 |  | Madeira-de-ágar |
 | TROCHODENDRACEAE (TETRACENTRACEAE) |  |  |  | **Tetracentrões** |
 |  |  |  | *Tetracentron sinense* (III Nepal) #1 |  |
 | VALERIANACEAE |  |  |  | **Valerianas** |
-|  |  | *Nardostachys grandiflora* (II) #2 |  |  |
+|  |  | *Nardostachys jatamansi* (II) #2 |  | Nardo-indiano |
 | VITACEAE |  |  |  |  |
 |  |  | *Cyphostemma elephantopus* (II) |  | Lazampasika |
 |  |  | *Cyphostemma laza* (II) |  | Laza |
@@ -2060,11 +2106,11 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  |  | *Hedychium philippinense* (II) #4 |  | Lírio-das-filipinas |
 |  |  | *Siphonochilus aethiopicus* (II) (Populações de Moçambique, de Essuatíni, da África do Sul e do Zimbabué) |  | Gengibre-do-natal |
 | ZYGOPHYLLACEAE |  |  |  | **Paus-santos** |
-|  |  | *Bulnesia sarmientoi* (II) #11 |  | Pau-santo |
+|  |  | *Bulnesia sarmientoi* (II) #11 |  | Pau-santo-do-chaco |
 |  |  | *Guaiacum* spp. (II) #2 |  | Pau-da-vida, Pau-santo |
-| (^1^) Com a finalidade exclusiva de permitir o comércio internacional de fibras de vicunha (*Vicugna vicugna*) e seus derivados, apenas se a fibra provier da tosquia de vicunhas vivas. O comércio de produtos derivados das fibras pode apenas efetuar-se em conformidade com as seguintes disposições: a) Qualquer pessoa ou entidade que processe fibras de vicunha para a produção de tecidos e vestuário deve solicitar uma autorização às autoridades competentes do país de origem (países de origem: países em que a espécie está presente, designadamente Argentina, Bolívia, Chile, Equador e Peru) para utilizar a alegação, a marca ou o logótipo «vicunha país de origem» adotado pelos Estados da área de distribuição da espécie, signatários da Convenção para a Conservação e Gestão da Vicunha. b) Os tecidos e o vestuário comercializados devem ser marcados ou identificados em conformidade com as seguintes disposições: i) No caso do comércio internacional de tecidos fabricados com fibras provenientes da tosquia de vicunhas vivas, quer o tecido seja ou não produzido nos Estados da área de distribuição da espécie, a alegação, a marca ou o logótipo devem ser utilizados de forma a poder identificar-se o país de origem. Todos devem ter os termos VICUÑA [PAÍS DE ORIGEM] na forma a seguir descrita: Essa alegação, marca ou logótipo devem figurar no reverso do tecido. Além disso, a ourela deve ostentar os termos VICUÑA [PAÍS DE ORIGEM]. ii) No caso do comércio internacional de vestuário fabricado com fibras provenientes da tosquia de vicunhas vivas, quer as peças de vestuário tenham sido produzidas dentro ou fora dos Estados da área de distribuição da espécie, devem utilizar-se a alegação, a marca ou o logótipo indicados na alínea b), subalínea i). Essa alegação, marca ou logótipo devem figurar num rótulo afixado na peça de vestuário em causa. Se o vestuário for produzido fora do país de origem, é necessário indicar também o nome do país onde foi produzido, juntamente com a alegação, a marca ou o logótipo referidos na alínea b), subalínea i). c) No caso do comércio internacional de artesanato feito com fibras provenientes da tosquia de vicunhas vivas nos Estados da área de distribuição da espécie, devem utilizar-se a alegação, a marca ou o logótipo VICUÑA [PAÍS DE ORIGEM] – ARTESANÍA, conforme a seguir se exemplifica: d) Se, na produção de vestuário, forem utilizadas fibras provenientes da tosquia de vicunhas vivas de vários países de origem, devem indicar-se a alegação, a marca ou o logótipo de cada um dos países de origem das fibras, conforme se indica na alínea b), subalíneas i) e ii). e) Todos os restantes espécimes serão considerados espécimes de espécies constantes do apêndice I e o seu comércio deverá ser regulado em conformidade. (^2^) Todas as espécies constam do apêndice II da convenção, exceto Balaena mysticetus, Eubalaena spp., Balaenoptera acutorostrata (exceto a população da Gronelândia Ocidental), Balaenoptera bonaerensis, Balaenoptera borealis, Balaenoptera edeni, Balaenoptera musculus, Balaenoptera omurai, Balaenoptera physalus, Megaptera novaeangliae, Orcaella brevirostris, Orcaella heinsohni, Sotalia spp., Sousa spp., Eschrichtius robustus, Lipotes vexillifer, Caperea marginata, Neophocaena asiaorientalis, Neophocaena phocaenoides, Phocoena sinus, Physeter macrocephalus, Platanista spp., Berardius spp. e Hyperoodon spp., que constam do apêndice I. Os espécimes das espécies constantes do apêndice II da convenção, incluindo produtos e derivados diversos dos produtos derivados da carne para fins comerciais, capturados pela população da Gronelândia sob licença concedida pela autoridade competente em causa, serão tratados como pertencendo ao anexo B. É estabelecida uma quota anual de exportação zero para espécimes vivos de Tursiops truncatus da população do Mar Negro retirados do seu meio natural e transacionados para fins principalmente comerciais. (^3^) Populações da África do Sul, do Botsuana, da Namíbia e do Zimbabué (incluídas no anexo B): Exclusivamente para efeitos de autorizar: a) as transações não comerciais de troféus de caça; b) o comércio de animais vivos para destinos adequados e aceitáveis conforme definidos pela Resolução Conf. 11.20 (Rev. CoP18) para o Botsuana e o Zimbabué e para programas de conservação in situ na Namíbia e na África do Sul; c) o comércio de peles; d) o comércio de pelo; e) as transações comerciais ou não comerciais de produtos de cabedal para o Botsuana, a Namíbia e a África do Sul e não comerciais para o Zimbabué; f) as transações comerciais ou não comerciais de ekipas certificadas e marcadas individualmente incorporadas em joalharia acabada para a Namíbia e não comerciais de esculturas em marfim para o Zimbabué; g) o comércio de existências registadas de marfim em bruto (para o Botsuana, a Namíbia, a África do Sul e o Zimbabué, defesas inteiras e partes), nas seguintes condições: i) tratar-se exclusivamente de existências registadas, da propriedade do Estado e originárias do país (excluindo o marfim apreendido e de origem desconhecida); ii) apenas para parceiros comerciais que o Secretariado, em consulta com o Comité Permanente, tenha verificado disporem de legislação nacional e controlos comerciais internos suficientes para garantir que o marfim importado não será reexportado e será gerido em conformidade com todos os requisitos constantes da Resolução Conf. 10.10 (Rev. CoP18) relativa à produção e comércio interno; iii) não antes de o Secretariado ter analisado os países importadores previstos e as existências registadas, da propriedade do Estado; iv) marfim em bruto abrangido pela venda condicionada das existências registadas, da propriedade do Estado, objeto de acordo no CoP12 e que ascendem a 20 000 kg (Botsuana), 10 000 kg (Namíbia) e 30 000 kg (África do Sul); v) para além das quantidades objeto de acordo na CoP12, o marfim em bruto da propriedade do Estado do Botsuana, da Namíbia, da África do Sul e do Zimbabué registado até 31 de janeiro de 2007 e verificado pelo Secretariado pode ser comercializado e enviado juntamente com o marfim referido na alínea g), subalínea iv), numa venda única para cada destinatário, sob estrita supervisão do Secretariado; vi) os proventos da venda serão exclusivamente utilizados para a conservação dos elefantes e das comunidades e para programas de desenvolvimento dentro da área de distribuição dos elefantes ou na sua proximidade; vii) as quantidades adicionais especificadas na alínea g), subalínea v), supra só serão tratadas depois de o Comité Permanente ter chegado a acordo em relação ao cumprimento das condições acima; h) não serão apresentadas à Conferência das Partes, em relação ao período abrangido pela CoP14 e que termina nove anos após a data da venda única de marfim que irá ter lugar nos termos da alínea g), subalíneas i), ii), iii), vi) e vii), novas propostas que permitam o comércio de marfim proveniente de elefantes de populações já abrangidas pelo anexo B. Por outro lado, essas novas propostas serão tratadas em conformidade com as decisões 14.77 e 14.78 (Rev. CoP15). Mediante proposta do Secretariado, o Comité Permanente pode decidir a interrupção parcial ou completa desse comércio em caso de incumprimento por parte dos países exportadores ou importadores ou caso sejam comprovados efeitos deletérios do comércio sobre outras populações de elefantes. Todos os restantes espécimes serão considerados espécimes de espécies incluídas no anexo A e o seu comércio deverá ser regulado em conformidade. (^4^) As disposições do presente regulamento não se aplicam a: Fósseis; Areia coralífera, isto é, material que consiste inteira ou parcialmente em fragmentos de coral morto de granulometria fina, com diâmetro não superior a 2 mm, não identificável ao nível do género, e que pode igualmente conter, entre outros elementos, restos de conchas de foraminíferos e moluscos, esqueletos de crustáceos e algas coralinas; Fragmentos de coral (incluindo seixo fino a grosso), isto é, fragmentos não consolidados de coral morto digitiforme e outro material com dimensão entre 2 e 30 mm, medidos em qualquer direção, não identificáveis ao nível do género. (^5^) O comércio de espécies com o código de origem A é apenas permitido se os espécimes em causa tiverem catáfilos. (^6^) Os espécimes reproduzidos artificialmente dos seguintes híbridos e/ou cultivares não são abrangidos pelo presente regulamento: Hatiora x graeseri Schlumbergera x buckleyi Schlumbergera russelliana x Schlumbergera truncata Schlumbergera orssichiana x Schlumbergera truncata Schlumbergera opuntioides x Schlumbergera truncata Schlumbergera truncata (cultivares) Mutantes cromáticos de Cactaceae spp., enxertados em: Harrisia «Jusbertii», Hylocereus trigonus ou Hylocereus undatus Opuntia microdasys (cultivares) (^7^) Os híbridos reproduzidos artificialmente dos géneros Cymbidium, Dendrobium, Phalaenopsis e Vanda não são abrangidos pelo presente regulamento se os espécimes forem facilmente identificáveis como espécimes reproduzidos artificialmente e não mostrarem sinais de terem sido colhidos no meio natural, como por exemplo danos mecânicos ou desidratação pronunciada resultantes da colheita, crescimento irregular e forma ou tamanho heterogéneos num mesmo táxon ou remessa, algas ou outros organismos epifílicos nas folhas ou danos causados por insetos ou outras pragas; e a) quando a remessa é feita sem ser em estado de floração, os espécimes devem ser comercializados em remessas compostas por contentores individuais (como pacotes, caixas, caixotes ou prateleiras individuais de recipientes CC), cada uma das quais com 20 ou mais plantas do mesmo híbrido; as plantas embaladas num mesmo contentor devem apresentar um elevado grau de uniformidade e de estado de saúde; e as remessas devem ser acompanhadas por documentação, por exemplo faturas, que indique claramente o número de plantas de cada híbrido; ou b) quando a remessa é feita em estado de floração, com pelo menos uma flor totalmente aberta por espécime, não é exigido nenhum número mínimo de espécimes por remessa, mas os espécimes devem apresentar-se profissionalmente processados para venda a retalho, ou seja, etiquetados com etiquetas impressas ou embalados em embalagens etiquetadas, indicando a denominação do híbrido e o país de processamento final. Esses elementos devem estar claramente visíveis, de modo a permitir a sua fácil verificação. As plantas que não reúnem claramente as condições necessárias para beneficiar da isenção devem ser acompanhadas de documentos CITES adequados. (^8^) Regulamento (CE) n.o 865/2006 da Comissão, de 4 de maio de 2006, que estabelece normas de execução do Regulamento (CE) n.o 338/97 do Conselho relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio (JO L 166 de 19.6.2006, p. 1). (^9^) Os espécimes reproduzidos artificialmente de cultivares de Cyclamen persicum não são abrangidos pelo presente regulamento. Esta derrogação não é, no entanto, aplicável aos espécimes comercializados sob a forma de tubérculos em período latente. (^10^) Os híbridos e cultivares de Taxus cuspidata reproduzidos artificialmente, vivos, em vasos ou outros contentores pequenos, sendo cada remessa acompanhada por uma etiqueta ou um documento indicando o nome do táxon ou táxones e incluindo o texto «reprodução artificial», não são abrangidos pelo presente regulamento. |  |  |  |  |
+| (^1^) Com a finalidade exclusiva de permitir o comércio internacional de fibras de vicunha (*Vicugna vicugna*) e seus derivados, apenas se a fibra provier da tosquia de vicunhas vivas. O comércio de produtos derivados das fibras pode apenas efetuar-se em conformidade com as seguintes disposições: a) Qualquer pessoa ou entidade que processe fibras de vicunha para a produção de tecidos e vestuário deve solicitar uma autorização às autoridades competentes do país de origem (países de origem: países em que a espécie está presente, designadamente Argentina, Bolívia, Chile, Equador e Peru) para utilizar a alegação, a marca ou o logótipo «vicunha país de origem» adotado pelos Estados da área de distribuição da espécie, signatários da Convenção para a Conservação e Gestão da Vicunha. b) Os tecidos e o vestuário comercializados devem ser marcados ou identificados em conformidade com as seguintes disposições: i) No caso do comércio internacional de tecidos fabricados com fibras provenientes da tosquia de vicunhas vivas, quer o tecido seja ou não produzido nos Estados da área de distribuição da espécie, a alegação, a marca ou o logótipo devem ser utilizados de forma a poder identificar-se o país de origem. Todos devem ter os termos VICUÑA [PAÍS DE ORIGEM] na forma a seguir descrita: Essa alegação, marca ou logótipo devem figurar no reverso do tecido. Além disso, a ourela deve ostentar os termos VICUÑA [PAÍS DE ORIGEM]. ii) No caso do comércio internacional de vestuário fabricado com fibras provenientes da tosquia de vicunhas vivas, quer as peças de vestuário tenham sido produzidas dentro ou fora dos Estados da área de distribuição da espécie, devem utilizar-se a alegação, a marca ou o logótipo indicados na alínea b), subalínea i). Essa alegação, marca ou logótipo devem figurar num rótulo afixado na peça de vestuário em causa. Se o vestuário for produzido fora do país de origem, é necessário indicar também o nome do país onde foi produzido, juntamente com a alegação, a marca ou o logótipo referidos na alínea b), subalínea i). c) No caso do comércio internacional de artesanato feito com fibras provenientes da tosquia de vicunhas vivas nos Estados da área de distribuição da espécie, devem utilizar-se a alegação, a marca ou o logótipo VICUÑA [PAÍS DE ORIGEM] – ARTESANÍA, conforme a seguir se exemplifica: d) Se, na produção de vestuário, forem utilizadas fibras provenientes da tosquia de vicunhas vivas de vários países de origem, devem indicar-se a alegação, a marca ou o logótipo de cada um dos países de origem das fibras, conforme se indica na alínea b), subalíneas i) e ii). e) Todos os restantes espécimes serão considerados espécimes de espécies constantes do apêndice I e o seu comércio deverá ser regulado em conformidade. (^2^) Todas as espécies constam do apêndice II da convenção, exceto *Balaena mysticetus, Eubalaena* spp., *Balaenoptera acutorostrata* (exceto a população da Gronelândia Ocidental), *Balaenoptera bonaerensis, Balaenoptera borealis, Balaenoptera edeni, Balaenoptera musculus, Balaenoptera omurai, Balaenoptera physalus, Balaenoptera ricei, Megaptera novaeangliae, Orcaella brevirostris, Orcaella heinsohni, Sotalia* spp., *Sousa* spp., *Eschrichtius robustus, Lipotes vexillifer, Caperea marginata, Neophocaena asiaorientalis, Neophocaena phocaenoides, Phocoena sinus, Physeter macrocephalus, Platanista* spp., *Berardius* spp. e *Hyperoodon* spp., que constam do apêndice I. Os espécimes das espécies constantes do apêndice II da convenção, incluindo produtos e derivados diversos dos produtos derivados da carne para fins comerciais, capturados pela população da Gronelândia sob licença concedida pela autoridade competente em causa, serão tratados como pertencendo ao anexo B. É estabelecida uma quota anual de exportação zero para os espécimes vivos de *Tursiops truncatus* da população do mar Negro retirados do seu meio natural e transacionados para fins principalmente comerciais. (^3^) Populações da África do Sul, do Botsuana, da Namíbia e do Zimbabué (incluídas no anexo B): Exclusivamente para efeitos de autorizar: a) as transações não comerciais de troféus de caça; b) o comércio de animais vivos para destinos adequados e aceitáveis; c) o comércio de peles; d) o comércio de pelo; e) o comércio de artigos de couro; f) as transações não comerciais de *ekipas* certificadas e marcadas individualmente incorporadas em joalharia acabada para a Namíbia e as transações não comerciais de esculturas em marfim para o Zimbabué. O Comité Permanente pode decidir a interrupção parcial ou completa dessas transações em caso de incumprimento por parte dos países exportadores ou importadores ou caso sejam comprovados efeitos deletérios das transações sobre outras populações de elefantes. Todos os restantes espécimes serão considerados espécimes de espécies incluídas no anexo A e o seu comércio deverá ser regulado em conformidade. (^4^) As disposições do presente regulamento não se aplicam a: Fósseis; Areia coralífera, isto é, material que consiste inteira ou parcialmente em fragmentos de coral morto de granulometria fina, com diâmetro não superior a 2 mm, não identificável ao nível do género, e que pode igualmente conter, entre outros elementos, restos de conchas de foraminíferos e moluscos, esqueletos de crustáceos e algas coralinas; Fragmentos de coral (incluindo seixo fino a grosso), isto é, fragmentos não consolidados de coral morto digitiforme e outro material com dimensão entre 2 e 30 mm, medidos em qualquer direção, não identificáveis ao nível do género. (^5^) Os espécimes reproduzidos artificialmente dos seguintes híbridos e/ou cultivares não são abrangidos pelo presente regulamento: *Hatiora* x *graeseri* *Schlumbergera* x *buckleyi* *Schlumbergera russelliana* x *Schlumbergera truncata* *Schlumbergera orssichiana* x *Schlumbergera truncata* *Schlumbergera opuntioides* x *Schlumbergera truncata* *Schlumbergera truncata* (cultivares) Mutantes cromáticos de *Cactaceae* spp., enxertados em: *Harrisia*«Jusbertii», *Hylocereus trigonus* ou *Hylocereus undatus* *Opuntia microdasys* (cultivares) (^6^) Os híbridos reproduzidos artificialmente dos géneros Cymbidium, Dendrobium, Phalaenopsis e Vanda não são abrangidos pelo presente regulamento se os espécimes forem facilmente identificáveis como espécimes reproduzidos artificialmente e não mostrarem sinais de terem sido colhidos no meio natural, como por exemplo danos mecânicos ou desidratação pronunciada resultantes da colheita, crescimento irregular e forma ou tamanho heterogéneos num mesmo táxon ou remessa, algas ou outros organismos epifílicos nas folhas ou danos causados por insetos ou outras pragas; e a) quando a remessa é feita sem ser em estado de floração, os espécimes devem ser comercializados em remessas compostas por contentores individuais (como pacotes, caixas, caixotes ou prateleiras individuais de recipientes CC), cada uma das quais com 20 ou mais plantas do mesmo híbrido; as plantas embaladas num mesmo contentor devem apresentar um elevado grau de uniformidade e de estado de saúde; e as remessas devem ser acompanhadas por documentação, por exemplo faturas, que indique claramente o número de plantas de cada híbrido; ou b) quando a remessa é feita em estado de floração, com pelo menos uma flor totalmente aberta por espécime, não é exigido nenhum número mínimo de espécimes por remessa, mas os espécimes devem apresentar-se profissionalmente processados para venda a retalho, ou seja, etiquetados com etiquetas impressas ou embalados em embalagens etiquetadas, indicando a denominação do híbrido e o país de processamento final. Esses elementos devem estar claramente visíveis, de modo a permitir a sua fácil verificação. As plantas que não reúnem claramente as condições necessárias para beneficiar da isenção devem ser acompanhadas de documentos CITES adequados. (^7^) Regulamento (CE) n.º 865/2006 da Comissão, de 4 de maio de 2006, que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio (JO L 166 de 19.6.2006, p. 1, ELI: http://data.europa.eu/eli/reg/2006/865/oj). (^8^) Os espécimes reproduzidos artificialmente de cultivares de Cyclamen persicum não são abrangidos pelo presente regulamento. Esta derrogação não é, no entanto, aplicável aos espécimes comercializados sob a forma de tubérculos em período latente. (^9^) Os híbridos e cultivares de *Taxus cuspidata* reproduzidos artificialmente, vivos, em vasos ou outros contentores pequenos, sendo cada remessa acompanhada por uma etiqueta ou um documento indicando o nome do táxon ou táxones e incluindo o texto «reprodução artificial», não são abrangidos pelo presente regulamento. |  |  |  |  |
 
-|  | *Anexo D* | *Nomes vulgares* |
+|  | Anexo D | Nomes vulgares |
 | --- | --- | --- |
 | **FAUNA** |  |  |
 | CHORDATA (CORDADOS) |  |  |
@@ -2090,6 +2136,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Cordylidae** |  | **Lagartos-de-cauda-espinhosa** |
 |  | *Platysaurus imperator* | Lagarto-plano-imperial |
 | **Gekkonidae** |  | **Osgas** |
+|  | *Gekko badenii* | Osga-dourada-de-ba-den |
 |  | *Rhacodactylus auriculatus* | Osga-de-gargoyle |
 |  | *Rhacodactylus ciliatus* | Osga-de-crista-da-nova-caledónia |
 |  | *Rhacodactylus leachianus* | Osga-gigante-da-nova-caledónia |
@@ -2115,7 +2162,9 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Hydrophiidae** |  | **Cobras marinhas** |
 |  | *Lapemis curtus* (Inclui *Lapemis hardwickii*) §1 | Serpente-marinha-dourada |
 | **Viperidae** |  | **Víboras** |
+|  | *Crotalus* spp. | Cascavéis |
 |  | *Pseudocerastes* spp., exceto para as espécies incluídas no anexo B | Víboras-de-chifres-falsos |
+|  | *Sistrurus* spp. | Cascavéis-pigmeias |
 | **AMPHIBIA** |  |  |
 | ANURA |  | Rãs e sapos |
 | **Bufonidae** |  |  |
@@ -2127,7 +2176,7 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | **Leptodactylidae** |  | **Rãs neotropicais** |
 |  | *Leptodactylus laticeps* | Rã-coral/Rã-da-chuva |
 | **Ranidae** |  | **Rãs** |
-|  | *Pelophylax shqipericus* | Rã-dos-charcos-dos-balcãs |
+|  | *Pelophylax shqipericus* (até 4 de junho de 2027) | Rã-dos-charcos-dos-balcãs |
 | CAUDATA |  |  |
 | **Hynobiidae** |  | **Salamandras asiáticas** |
 |  | *Ranodon sibiricus* | Salamandra-da-sibéria |
@@ -2139,10 +2188,17 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | PERCIFORMES |  |  |
 | **Apogonidae** |  |  |
 |  | *Pterapogon kauderni* | Peixe-cardinal-de-bangai |
+| ARTHROPODA (ARTRÓPODES) |  |  |
+| **XIPHOSURA** |  |  |
+| **Limulidae** |  | Límulos |
+|  | *Carcinoscorpius rotundicauda* |  |
+|  | *Limulus polythemus* |  |
+|  | *Tachypleus gigas* |  |
+|  | *Tachypleus tridentatus* |  |
 | MOLLUSCA (MOLUSCOS) |  |  |
 | **GASTROPODA** |  |  |
 | **Haliotidae** |  |  |
-|  | *Haliotis midae* | Orelha-do-mar-de-midas |
+|  | *Haliotis midae* | Orelha-pérola |
 | **FLORA** |  |  |
 | AGAVACEAE |  | **Agaves** |
 |  | *Dasylirion longissimum* | Junquilho |
@@ -2154,20 +2210,24 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 |  | *Arisaema sikokianum* |  |
 |  | *Arisaema thunbergii* var*. urashima* |  |
 |  | *Arisaema tortuosum* |  |
-| BIGNONIACEAE |  |  |
-|  | *Handroanthus* spp. §5 (até 24 de novembro de 2024) *Tabebuia* spp. §5 (até 24 de novembro de 2024) *Roseodendron* spp. §5 (até 24 de novembro de 2024) | Ipês |
 | BURSERACEAE |  | **Burseras** |
 |  | *Aucoumea klaineana* §5 *Boswellia* spp. §4 | Mogno-do-gabão |
 | COMPOSITAE (ASTERACEAE) |  | **Malmequeres, margaridas** |
 |  | *Arnica montana* §2 | Arnica-da-montanha |
-|  | *Othonna clavifolia* |  |
 |  | *Othonna herrei* |  |
+| DIPTEROCARPACEAE |  |  |
+|  | *Anthoshorea* spp. §5 |  |
+|  | *Doona* spp. §5 |  |
+|  | *Neohopea* spp. §5 |  |
+|  | *Pentacme* spp. §5 |  |
+|  | *Richetia* spp. §5 |  |
+|  | *Rubroshorea* spp. §5 |  |
+|  | *Shorea* spp. §5 |  |
 | ERICACEAE |  | **Urzes, rododendros** |
 |  | *Arctostaphylos uva-ursi* §2 | Uva-de-urso |
 | GENTIANACEAE |  | **Gencianas** |
 |  | *Gentiana lutea* §2 | Genciana-amarela-grande |
 | LEGUMINOSAE |  | **Leguminosas** |
-|  | *Dipteryx* spp. §5 (exceto *D. panamensis*) (até 24 de novembro de 2024) | Cumaru |
 |  | *Millettia stuhlmannii* §5 | Jambire |
 |  | *Pterocarpus macrocarpus* §4 | Paduque-da-birmânia |
 | LILIACEAE |  | **Trílios** |
@@ -2177,18 +2237,19 @@ b) produtos acabados, embalados e prontos para comercialização a retalho.
 | LYCOPODIACEAE |  | **Licopódios** |
 |  | *Lycopodium clavatum* §2 | Licopódio-chifre-de-veado |
 | MELIACEAE |  | **Mognos, cedros** |
-|  | *Entandrophragma cylindricum* §5 | Mogno-de-sapele |
+|  | *Entandrophragma* spp. §5 | Mogno-de-sapele |
 | MENYANTHACEAE |  | **Trevos-de-água** |
 |  | *Menyanthes trifoliata* §2 | Trevo-de-água |
 | PARMELIACEAE |  | **Líquenes paramelióides** |
 |  | *Cetraria islandica* §2 | Musgo-da-islândia |
 | PASSIFLORACEAE |  | **Rosas-do-deserto** |
 |  | *Adenia glauca* | Rosa-do-deserto |
-|  | *Adenia pechuelli* | Rosa-do-deserto |
+|  | *Adenia pechuelii* | Rosa-do-deserto |
 | PEDALIACEAE |  | **Sésamo, unha-do-diabo e afins** |
 |  | *Harpagophytum* spp. §2 | Unha-do-diabo |
 | SANTALACEAE |  | **Sândalos** |
 |  | *Okoubaka aubrevillei* §2 | Ocubaca |
+|  | *Santalum album* §4 | Sândalo-branco |
 | SAPOTACEAE |  | **Sapotas** |
 |  | *Baillonella toxisperma* §5 | Moabi |
 | SELAGINELLACEAE |  | **Selaginelas** |
