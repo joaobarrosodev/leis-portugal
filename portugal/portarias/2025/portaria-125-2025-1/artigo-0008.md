@@ -24,8 +24,10 @@ c) Possuírem registo e declaração do beneficiário efetivo devidamente atuali
 
 5 - A condição prevista na alínea b) do n.º 1 do presente artigo pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento.
 
-6 - A condição de os beneficiários serem detentores de espaços florestais e efetuarem o respetivo registo no Sistema de Identificação Parcelar (SIP) prevista na primeira parte da alínea a) do n.º 2 do presente artigo deve encontrar-se cumprida até à data de assinatura do termo de aceitação.
+6 - A condição de os beneficiários serem detentores de espaços florestais e efetuarem o respetivo registo no Sistema de Identificação Parcelar (SIP) prevista na primeira parte da alínea a) do n.º 2 do presente artigo deve encontrar-se cumprida até à data de submissão autenticada do termo de aceitação.
 
 7 - O disposto na primeira parte do n.º 3 não é aplicável às entidades que se tenham tornado uma empresa em dificuldade devido às perdas e danos causados por agentes bióticos ou abióticos, calamidades naturais ou acontecimentos catastróficos.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 281-B/2026/1 - Diário da República n.º 123/2026, Suplemento, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-2026-1140260281), em vigor a partir de 2026-06-30, com efeitos a partir de 2025-03-22.
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 313/2025/1 - Diário da República n.º 177/2025, Série I de 2025-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/313-2025-935257201), em vigor a partir de 2025-09-16, produz efeitos a partir de 2025-03-22

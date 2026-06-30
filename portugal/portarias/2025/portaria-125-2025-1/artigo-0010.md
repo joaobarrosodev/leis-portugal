@@ -4,9 +4,9 @@
 
 a) Incidam em áreas ardidas, no caso de incêndios florestais, ou afetadas, nos restantes casos, iguais ou superiores a 500 hectares identificadas pelo ICNF, I. P., para efeitos de estabilização da emergência;
 
-b) Incidam em espaços florestais contíguos com dimensão mínima de 0,50 hectares;
+b) Constituam operações com escala territorial relevante, nos termos do disposto no artigo 3.º-A;
 
-c) Tenham um investimento igual ou superior a 3 000 euros;
+c) [Revogada.]
 
 d) Correspondam a operações que estejam identificadas em relatório de estabilização de emergência, no caso dos incêndios florestais, ou em relatórios de avaliação elaborados pelo ICNF, I. P., nos restantes casos;
 
@@ -14,4 +14,6 @@ e) Apresentem coerência técnica;
 
 f) Não contemplem investimentos cuja decisão ainda se encontre pendente, ou que já tenham sido aprovados ou financiados ao abrigo do FEADER, bem como ao abrigo de outros fundos europeus, exceto nas situações em que tenha sido apresentada desistência.
 
-2 - As áreas correspondentes aos investimentos que respeitem exclusivamente a infraestruturas não são considerados no âmbito do apuramento do critério de elegibilidade da alínea b) do número anterior.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 281-B/2026/1 - Diário da República n.º 123/2026, Suplemento, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-2026-1140260281), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-06-30.

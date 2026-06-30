@@ -10,6 +10,8 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
+[Artigo 3.º-A — Operações com escala territorial relevante](artigo-0003-a.md)
+
 [Artigo 4.º — Auxílios de Estado](artigo-0004.md)
 
 ### Capítulo II — TIPOLOGIA C.3.2.4, «RESTABELECIMENTO DO POTENCIAL SILVÍCOLA NA SEQUÊNCIA DE CATÁSTROFES NATURAIS, DE FENÓMENOS CLIMATÉRICOS ADVERSOS OU DE ACONTECIMENTOS CATASTRÓFICOS»
