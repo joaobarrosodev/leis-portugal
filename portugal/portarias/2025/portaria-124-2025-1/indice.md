@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Objetivos específicos](artigo-0002.md)
 
-[Artigo 3.º — Definições](artigo-0003.md)
+[Artigo 3 — Definições](artigo-0003.md)
 
 [Artigo 4.º — Auxílios de Estado](artigo-0004.md)
 
@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Tipos de investimento](artigo-0006.md)
 
-[Artigo 7.º — Critérios de elegibilidade dos beneficiários](artigo-0007.md)
+[Artigo 7 — Critérios de elegibilidade dos beneficiários](artigo-0007.md)
 
 [Artigo 8.º — Critérios de elegibilidade das operações](artigo-0008.md)
 
@@ -50,7 +50,7 @@
 
 [Artigo 21.º — Análise e decisão dos pedidos de pagamento](artigo-0021.md)
 
-[Artigo 22.º — Pagamentos](artigo-0022.md)
+[Artigo 22 — Pagamentos](artigo-0022.md)
 
 [Artigo 23.º — Controlo](artigo-0023.md)
 

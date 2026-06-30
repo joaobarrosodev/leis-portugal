@@ -9,4 +9,6 @@
 | Entidade gestora de ZIF, entidade gestora de baldios, EGF, UGF e organismos da administração local | 90 % | 85 % | 80 % |
 | Restantes beneficiários | 85 % | 80 % | 75 % |
 
-No caso de a candidatura incluir investimentos com níveis de apoio diferentes, o nível de apoio aplicável às despesas 8 e 9, constantes no anexo I da presente portaria, corresponde à média ponderada dos níveis de apoio dos restantes investimentos.
+O nível de apoio aplicável às despesas 8 e 9, constantes no anexo i da presente portaria, corresponde ao nível de apoio dos investimentos aplicável às ‘Restantes regiões’, variando com o tipo de beneficiário. No caso de a candidatura incluir tipos de investimento com diferentes níveis de apoio, aplica-se a média ponderada dos níveis de apoio base de todas as tipologias com investimentos elegíveis.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 281-B/2026/1 - Diário da República n.º 123/2026, Suplemento, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-2026-1140260281), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-06-30.
