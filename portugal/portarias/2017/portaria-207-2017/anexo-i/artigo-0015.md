@@ -17,3 +17,5 @@ c) Sem a presença do utente - 25 (euro).
 3 - As consultas de enfermagem e de outros profissionais de saúde são faturadas pelo seguinte valor - 16 (euro).
 
 4 - Aos preços previstos nos números anteriores acrescem os valores dos meios complementares de diagnóstico e terapêutica, discriminados no Anexo IV à presente portaria, da qual faz parte integrante.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.

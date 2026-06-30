@@ -32,6 +32,8 @@ c) A aprovação, sob proposta do diretor de serviço, das regras de distribuiç
 
 13 - O disposto no número anterior não se aplica aos institutos portugueses de oncologia.
 
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 44/2025/1 - Diário da República n.º 34/2025, Série I de 2025-02-18](https://diariodarepublica.pt/dr/detalhe/portaria/44-2025-907763813), em vigor a partir de 2025-02-19, produz efeitos a partir de 2024-09-19
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 355/2024/1 - Diário da República n.º 251/2024, Série I de 2024-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/355-2024-901400372), em vigor a partir de 2025-01-01

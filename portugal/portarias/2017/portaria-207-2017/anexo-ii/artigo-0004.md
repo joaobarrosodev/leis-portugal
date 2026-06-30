@@ -58,11 +58,7 @@ i) (Revogada.)
 
 ii) (Revogada.)
 
-8 - As instituições do SNS que não cumpram os requisitos estabelecidos nas alíneas a), b) ou c) do n.º 6 podem efetuar o pagamento às equipas por produção adicional de primeiras consultas e subsequentes que delas resultem, até, consoante o caso:
-
-a) 55 %, desde que o tempo de espera para essas consultas esteja ultrapassado em 270 dias;
-
-b) 45 %, nas restantes situações.
+8 - Podem efetuar o pagamento às equipas por produção adicional de primeiras consultas e subsequentes que delas resultem até 45 %, as instituições do SNS que não cumpram os requisitos estabelecidos nas alíneas a), b) ou c) do n.º 6.
 
 9 - O valor a pagar às equipas por produção adicional interna pode variar entre 55 % e 75 %, conforme estabelecido, para cada grupo de procedimentos cirúrgicos, no regulamento aprovado pelo Conselho de Administração, do valor definido para:
 
@@ -102,11 +98,7 @@ iii) O serviço cirúrgico, quando aplicável, apresente um resultado igual ou s
 
 iv) [Revogada.]
 
-d) Sem prejuízo da aplicação das percentagens máximas referidas nas alíneas anteriores, os conselhos de administração podem autorizar o pagamento às equipas por produção adicional interna, dos serviços hospitalares que não cumpram os requisitos estabelecidos nas alíneas a), b) e c), até, consoante o caso:
-
-i) 55 % do GDH, desde que o tempo de espera para cirurgia esteja ultrapassado em 270 dias;
-
-ii) 45 % do valor do GDH, nas restantes situações;
+d) Sem prejuízo da aplicação das percentagens máximas referidas nas alíneas anteriores, os conselhos de administração podem autorizar o pagamento até 45 % do valor do GDH às equipas por produção adicional interna, dos serviços que não cumpram os requisitos estabelecidos nas alíneas a), b) e c);
 
 e) Podem ainda os conselhos de administração autorizar quaisquer outras percentagens que venham a ser propostas pelos diretores de serviço para procedimentos que, pela sua natureza ou número a realizar, sejam consideradas adequadas, desde que não ultrapassem o limite máximo referido na alínea anterior.
 
@@ -122,7 +114,7 @@ c) MCDT sem preço na coluna «Preço (euros)» que geram GDH de ambulatório: a
 
 13 - Nas situações que venham a ser autorizadas ao abrigo do número anterior, o valor a pagar às equipas por produção adicional interna pode variar entre 35 % e 55 %, conforme estabelecido no regulamento aprovado pelo Conselho de Administração.
 
-14 - Para os serviços organizados em CRI ou CRe, as percentagens máximas referidas nos n.os 6, 8, 9, 10, 11 e 13 do presente artigo, podem ser majoradas, pelo órgão máximo de gestão, em 5 pontos percentuais.
+14 - Para os serviços organizados em CRI ou CRe, as percentagens máximas referidas nos números 7, 10, 11 e 13 do presente artigo podem ser majoradas, pelo órgão máximo de gestão da instituição, até 5 %.
 
 15 - Cabe ao Conselho de Administração estabelecer em regulamento as regras de distribuição das verbas apuradas de acordo com os n.os 6 e 7, respeitantes à produção adicional interna realizada pelas equipas, considerando as funções exercidas por cada elemento e a sua participação na produção realizada.
 
@@ -136,9 +128,9 @@ c) MCDT sem preço na coluna «Preço (euros)» que geram GDH de ambulatório: a
 
 20 - Nas situações em que os cuidados de saúde a prestar, nos termos da parte final do n.º 2 do artigo 2.º do presente anexo, envolvam técnicas cirúrgicas invasivas percutâneas endovasculares guiadas por imagem, o valor a atribuir a cada profissional, sem prejuízo do regime de prevenção, quando aplicável, é determinado em função do procedimento praticado, conforme previsto no anexo v da presente portaria e da qual faz parte integrante.
 
-21 - Para efeitos de cirurgia oncológica realizada nos institutos portugueses de oncologia (IPO), as percentagens máximas referidas nos n.os 6, 8, 9, 10, 11 e 13 do presente artigo podem ser majoradas, pelo órgão máximo, de gestão em 10 pontos percentuais.
+21 - Para efeitos de cirurgia oncológica realizada nos institutos portugueses de oncologia (IPO), as percentagens máximas referidas nos n.os 6, 7, 8, 10, 11 e 13 do presente artigo podem ser majoradas, pelo órgão máximo de gestão da instituição, até 10 %.
 
-> Nota: [Artigo 3.º, Portaria n.º 202/2025/1 - Diário da República n.º 79/2025, Série I de 2025-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/202-2025-915820787) As alterações introduzidas ao presente artigo através da Portaria n.º 44/2025/1, de 18 de fevereiro, produzem efeitos a partir de 19 de fevereiro de 2025.
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 202/2025/1 - Diário da República n.º 79/2025, Série I de 2025-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/202-2025-915820787), em vigor a partir de 2025-04-24
 

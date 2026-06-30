@@ -15,3 +15,5 @@ d) Nos episódios de internamento em que a admissão tenha ocorrido através do 
 e) Nas situações em que o doente tenha alta do Serviço de Observação (SO) do Serviço de Urgência, só há lugar a pagamento do episódio de urgência.
 
 3 - O preço a faturar, nos episódios normais de internamento classificados em GDH, é o constante na coluna F da tabela I do Anexo III à presente portaria, da qual faz parte integrante.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.

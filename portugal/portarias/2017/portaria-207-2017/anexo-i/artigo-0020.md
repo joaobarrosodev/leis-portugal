@@ -17,3 +17,5 @@
 a) A produção realizada, pela entidade externa, para o hospital, deve ser registada como aquisição de exames ao exterior;
 
 b) A produção realizada, pela entidade externa, para outras instituições, não deve ser registada pelo hospital.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.

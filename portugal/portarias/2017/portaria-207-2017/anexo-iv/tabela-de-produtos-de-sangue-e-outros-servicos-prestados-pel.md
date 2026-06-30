@@ -120,4 +120,6 @@
 | Tabela de produtos de sangue e outros serviços prestados pelo IPST, I. P. | Transplantação | Histocompatibilidade | Serviço | 28917 | Reconstituição imuno-hematológica (painel de 10 fenótipos) | 190,77 € | 38,15 | Código a cobrar pelo IPST, I. P., às instituições de saúde públicas e privadas no contexto da atividade da transplantação |
 | Tabela de produtos de sangue e outros serviços prestados pelo IPST, I. P. | Transplantação | Histocompatibilidade | Serviço | 28500 | Reconstituição imuno-hematológica: quantificação de TRECs e KRECs | 199,53 € | 39,91 | Código a cobrar pelo IPST, I. P., às instituições de saúde públicas e privadas no contexto da atividade da transplantação |
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
+
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 173/2024/1 - Diário da República n.º 130/2024, Série I de 2024-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/173-2024-871219704), em vigor a partir de 2024-07-09

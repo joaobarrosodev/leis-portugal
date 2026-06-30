@@ -50,4 +50,6 @@ Técnicos superiores das áreas de diagnóstico e terapêutica: 350 EUR.
 
 Nota. - O valor total do procedimento pago à equipa não pode exceder 4150 EUR.
 
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.
+
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 355/2024/1 - Diário da República n.º 251/2024, Série I de 2024-12-27](https://diariodarepublica.pt/dr/detalhe/portaria/355-2024-901400372), em vigor a partir de 2025-01-01

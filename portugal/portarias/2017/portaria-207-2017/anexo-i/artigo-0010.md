@@ -13,3 +13,5 @@
 6 - Quando se registarem alterações ao estado de saúde dos doentes internados, que obriguem à transferência para hospital ou serviço de internamento de doentes agudos, há lugar à codificação do episódio agudo em GDH, de acordo com o diagnóstico e procedimentos realizados, e à respetiva faturação de acordo com as regras definidas nos artigos 5.º e 6.º do presente Regulamento.
 
 7 - No caso de doentes crónicos ventilados permanentemente, a faturação da assistência prestada é efetuada por diária, desde a admissão do doente, ao valor de 244,01 (euro), sendo apenas considerados os episódios de internamento de doentes crónicos que apresentem um tempo de internamento superior a 126 dias.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.

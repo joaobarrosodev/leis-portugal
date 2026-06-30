@@ -1,7 +1,3 @@
-Portaria n.º 207/2017
-
-de 11 de julho
-
 A Portaria n.º 234/2015, de 7 de agosto, aprovou as tabelas de preços a praticar pelo Serviço Nacional de Saúde (SNS), bem como o respetivo Regulamento.
 
 No âmbito da caracterização da morbilidade hospitalar, a referida tabela de preços tem por base a International Classification of Diseases - 9th revision - Clinical Modification (ICD-9-CM, em português Classificação Internacional de Doenças - 9.ª revisão - Modificação Clínica, CID-9-CM).
@@ -27,3 +23,5 @@ Considera-se que a sede mais adequada para o efeito é a da aprovação das tabe
 Assim:
 
 Ao abrigo do disposto no artigo 23.º e no n.º 1 do artigo 25.º do Estatuto do SNS, aprovado pelo Decreto-Lei n.º 11/93, de 15 de janeiro, e no n.º 5 do artigo 27.º-A da Lei n.º 15/2014, de 21 de março, na sua redação resultante do Decreto-Lei n.º 44/2017, de 20 de abril, manda o Governo, pelo Secretário de Estado da Saúde, o seguinte:
+
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.

@@ -11,3 +11,5 @@
 5 - No caso de suspensão do tratamento, determinada por transferência temporária para outra unidade, nomeadamente por deslocação em gozo de férias, os valores correspondentes às semanas completas ou dias de calendário de duração desta ocorrência não entrarão no cálculo de faturação do mês ou meses da ocorrência.
 
 6 - O início do tratamento de cada doente, para efeitos de faturação, conta-se a partir do dia da sua admissão e o termo ocorre no dia em que, por qualquer razão, o doente abandonar a terapêutica de substituição da função renal ou for transferido, com carácter definitivo, para outra unidade.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.

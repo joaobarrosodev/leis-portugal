@@ -13,3 +13,5 @@ b) Produção adicional transferida, quando se trate de atividade de cirurgias r
 4 - O presente regulamento consagra ainda as regras relativas aos encargos com transportes no âmbito de transferências ao abrigo do SIGIC, integrado no SIGA SNS.
 
 5 - A faturação da prestação de serviços fica dependente da existência do correspondente registo nos sistemas informáticos relativos ao SIGA SNS.
+
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.

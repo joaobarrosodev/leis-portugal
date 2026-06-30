@@ -15,3 +15,5 @@ b) Episódios de evolução prolongada, cujo tempo de internamento é igual ou s
 5 - Os episódios de evolução prolongada devem ser faturados de acordo com o preço do GDH e ainda, por cada dia de internamento a contar do limiar máximo, pelo valor da diária prevista para as unidades de média duração e reabilitação da rede nacional de cuidados continuados integrados.
 
 6 - Na coluna L da tabela I do Anexo III à presente portaria, da qual faz parte integrante, encontram-se definidos, para fins estatísticos, os limiares superiores.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.

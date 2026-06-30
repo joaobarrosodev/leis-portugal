@@ -11,3 +11,5 @@
 5 - Os terceiros legal ou contratualmente responsáveis pelo pagamento dos cuidados prestados podem pedir a transferência do doente para unidade de saúde fora do SNS, mediante o pagamento do preço do GDH em que o doente foi classificado, nos termos previstos no presente artigo.
 
 6 - O disposto nos números anteriores é regulamentado por Circular Normativa da Administração Central do Sistema de Saúde, I. P.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.

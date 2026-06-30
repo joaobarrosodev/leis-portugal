@@ -20,4 +20,6 @@ h) No GDH 161, implante de desfibrilhador cardíaco ou de sistema de assistênci
 
 i) Os serviços, departamentos ou Hospitais de Psiquiatria e Saúde Mental que ainda não classificam os episódios de internamento de doentes em fase aguda em GDH devem faturá-los por diária ao valor de 136 (euro).
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01

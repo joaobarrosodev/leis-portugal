@@ -32,6 +32,8 @@ b) As situações previstas no n.º 1.
 
 14 - Relativamente ao número anterior, não há lugar à acumulação de acréscimos, prevalecendo o valor referido no n.º 12, quando se verifique que o procedimento realizado se refere a patologia neoplásica maligna e que está previsto na referida Circular Normativa.
 
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 212/2024/1 - Diário da República n.º 181/2024, Série I de 2024-09-18](https://diariodarepublica.pt/dr/detalhe/portaria/212-2024-888109592), em vigor a partir de 2024-09-19
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01

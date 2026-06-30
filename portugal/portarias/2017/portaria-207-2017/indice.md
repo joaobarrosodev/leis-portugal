@@ -14,7 +14,11 @@
 
 ## Anexo I — Regulamento das Tabelas de Preços das Instituições e Serviços Integrados no SNS
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
+
 #### Secção I — Disposições Gerais
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
 
 [Artigo 1.º — Âmbito de aplicação objetivo](anexo-i/artigo-0001.md)
 
@@ -23,6 +27,8 @@
 [Artigo 3.º — Definições](anexo-i/artigo-0003.md)
 
 #### Secção II — Internamento
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
 
 [Artigo 4.º — Preço no internamento](anexo-i/artigo-0004.md)
 
@@ -44,6 +50,8 @@
 
 #### Secção III — Ambulatório
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
+
 [Artigo 13.º — Cirurgia de ambulatório e outros episódios de ambulatório](anexo-i/artigo-0013.md)
 
 [Artigo 14.º — Hospital de dia](anexo-i/artigo-0014.md)
@@ -62,13 +70,19 @@
 
 #### Secção IV — Disposições finais
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
+
 [Artigo 21.º — Periodicidade da faturação](anexo-i/artigo-0021.md)
 
 ## Anexo II — Regulamento das Tabelas de Preços das Instituições e Serviços no âmbito de prestações realizadas em produção adicional para o SNS
 
 > Nota: [Artigo 3.º, Portaria n.º 245/2018 - Diário da República n.º 169/2018, Série I de 2018-09-03](https://diariodarepublica.pt/dr/detalhe/portaria/245-2018-116307676) derroga o previsto no presente anexo, exclusivamente no que respeita aos preços a praticar no âmbito da produção adicional interna e transferida.
 
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.
 
 [Artigo 1.º — Âmbito de aplicação objetivo](anexo-ii/artigo-0001.md)
 
@@ -77,6 +91,8 @@
 [Artigo 3.º — Definições](anexo-ii/artigo-0003.md)
 
 #### Secção II — Valor da produção
+
+> Revogado pelo/a Artigo 16.º do/a [Portaria n.º 281/2026/1 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/281-2026-1139897695), em vigor a partir de 2026-07-01.
 
 [Artigo 4.º — Preço](anexo-ii/artigo-0004.md)
 
@@ -95,6 +111,8 @@
 [Artigo 11.º — Não conformidades](anexo-ii/artigo-0011.md)
 
 ## Anexo III — Tabelas de Preços
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
 
 > Republicado pelo/a Anexo III do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01
 
@@ -119,6 +137,8 @@
 [Tabela X — Tabela Procedimentos e diagnósticos da mama exceto mastectomia, decorrentes e neoplasia maligna](anexo-iii/tabela-x.md)
 
 ## Anexo IV — Tabelas de Meios Complementares de Diagnóstico e Terapêutica
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 274/2026/1 - Diário da República n.º 121/2026, Série I de 2026-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124), em vigor a partir de 2026-06-30, com efeitos a partir de 2026-07-01.
 
 > Republicado pelo/a Anexo IV do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01
 
