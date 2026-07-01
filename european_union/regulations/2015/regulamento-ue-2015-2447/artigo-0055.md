@@ -28,7 +28,7 @@ As autoridades aduaneiras introduzem imediatamente essas informações no sistem
 
 Em derrogação do n.º 1, a Comissão pode exigir as seguintes listas de dados para efeitos de vigilância aquando da introdução em livre prática:
 
-a) A lista dos dados estabelecida no anexo 21-02 do presente regulamento, até à data de implementação da atualização dos sistemas nacionais de importação referidos no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0010));,
+a) A lista dos dados estabelecida no anexo 21-02 do presente regulamento, até à data de implementação da atualização dos sistemas nacionais de importação referidos no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0010));,
 
 b) A lista dos dados estabelecida no anexo 21-01 do presente regulamento, até à última data da janela de implementação da fase 1 do Desalfandegamento Centralizado na Importação no âmbito do CAU, a que se refere o anexo da Decisão de Execução (UE) 2019/2151.
 

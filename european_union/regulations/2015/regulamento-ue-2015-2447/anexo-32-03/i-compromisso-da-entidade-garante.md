@@ -1,12 +1,12 @@
 #### I. Compromisso da entidade garante
 
-1. O(a) abaixo assinado(a) ([^65^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0093)) …
+1. O(a) abaixo assinado(a) ([^69^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0097)) …
 
-a) que representa 100/50/30 % ([^72^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0100)) da parte do montante de referência correspondente a um montante de dívidas aduaneiras e de outras imposições que possam vir a ser constituídas, equivalente à soma dos montantes indicados no ponto 1a,
+a) que representa 100/50/30 % ([^76^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0104)) da parte do montante de referência correspondente a um montante de dívidas aduaneiras e de outras imposições que possam vir a ser constituídas, equivalente à soma dos montantes indicados no ponto 1a,
 
-b) que representa 100/30 % ([^73^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0101)) da parte do montante de referência correspondente a um montante de dívidas aduaneiras e de outras imposições que tenham sido constituídas, equivalente à soma dos montantes indicados no ponto 1b,
+b) que representa 100/30 % ([^77^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0105)) da parte do montante de referência correspondente a um montante de dívidas aduaneiras e de outras imposições que tenham sido constituídas, equivalente à soma dos montantes indicados no ponto 1b,
 
-1a. Os montantes que constituem a parte do montante de referência correspondente a um montante de dívidas aduaneiras e, se for caso disso, de outras imposições que possam vir a ser constituídas, são os seguintes para cada um dos fins enumerados a seguir ([^74^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0102)):
+1a. Os montantes que constituem a parte do montante de referência correspondente a um montante de dívidas aduaneiras e, se for caso disso, de outras imposições que possam vir a ser constituídas, são os seguintes para cada um dos fins enumerados a seguir ([^78^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0106)):
 
 a) depósito temporário — …;
 
@@ -22,7 +22,7 @@ f) regime de destino especial — …;
 
 g) outra — indicar o outro tipo de operação — ….
 
-1b. Os montantes que constituem a parte do montante de referência correspondente a um montante de dívidas aduaneiras e, se for caso disso, de outras imposições que tenham sido constituídas, são os seguintes para cada um dos fins enumerados a seguir ([^75^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0103)):
+1b. Os montantes que constituem a parte do montante de referência correspondente a um montante de dívidas aduaneiras e, se for caso disso, de outras imposições que tenham sido constituídas, são os seguintes para cada um dos fins enumerados a seguir ([^79^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0107)):
 
 a) introdução em livre prática através de uma declaração aduaneira normalizada sem diferimento de pagamento — …;
 
@@ -34,7 +34,7 @@ d) introdução em livre prática ao abrigo de uma declaração aduaneira aprese
 
 e) regime de importação temporária com franquia parcial de direitos de importação — …;
 
-f) regime de destino especial — … ([^76^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0104));
+f) regime de destino especial — … ([^80^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0108));
 
 g) outra — indicar o outro tipo de operação — …;
 
@@ -42,7 +42,7 @@ g) outra — indicar o outro tipo de operação — …;
 
 3. O presente compromisso é válido a contar do dia em que for aprovado pela estância de garantia. O(a) abaixo assinado(a) continua responsável pelo pagamento de qualquer dívida que se constitua no decurso da operação aduaneira cobertas pelo presente compromisso e que se tenha iniciado antes da data em que produz efeitos a revogação ou o cancelamento do compromisso, mesmo que o pagamento seja exigido ulteriormente.
 
-4. Para efeitos do presente compromisso, o(a) abaixo assinado(a) elege o seu domicílio ([^77^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0105)) em cada um dos países mencionados no ponto 1, em:
+4. Para efeitos do presente compromisso, o(a) abaixo assinado(a) elege o seu domicílio ([^81^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0109)) em cada um dos países mencionados no ponto 1, em:
 
 País Apelido e nome próprio, ou firma, e endereço completo
 
@@ -58,4 +58,4 @@ em …
 
 …
 
-(Assinatura) ([^78^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0106))
+(Assinatura) ([^82^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0110))

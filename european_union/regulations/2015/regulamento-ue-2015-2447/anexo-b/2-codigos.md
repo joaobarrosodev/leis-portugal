@@ -5,7 +5,7 @@
 | C | Mercadorias UE não sujeitas a um regime de trânsito. | D3 |
 | ﻿CGM﻿ | Manifesto aduaneiro das mercadorias que institui o estatuto aduaneiro de mercadorias UE. | E2 |
 | CGMF | Manifesto aduaneiro das mercadorias que institui o estatuto aduaneiro de mercadorias UE expedidas para, de ou entre territórios fiscais especiais. | E2 |
-| CO | Para mercadorias UE sujeitas a medidas especiais durante o período transitório que se segue à adesão de novos Estados-Membros. Sujeição de mercadorias UE ao regime de entreposto aduaneiro referido na coluna B3 do quadro relativo aos requisitos de dados do título I do anexo B do Regulamento Delegado (UE) 2015/2446 a fim de obter o pagamento antecipado das restituições especiais à exportação ou transformação sob controlo aduaneiro e sob fiscalização aduaneira antes da exportação e do pagamento das restituições à exportação. As mercadorias UE no âmbito do comércio entre partes do território aduaneiro da União a que se aplicam as disposições da Diretiva 2006/112/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0031) ou da Diretiva (UE) 2020/262 [(^2^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0032) do Conselho e partes desse território às quais essas disposições não se aplicam, ou no âmbito do comércio entre partes desse território onde estas disposições não se aplicam, tal como referido nas colunas B4 e H5 do quadro relativo aos requisitos de dados do título I do anexo B do Regulamento Delegado (UE) 2015/2446. | B3, B4, H1, H5, I1 |
+| CO | Para mercadorias UE sujeitas a medidas especiais durante o período transitório que se segue à adesão de novos Estados-Membros. Sujeição de mercadorias UE ao regime de entreposto aduaneiro referido na coluna B3 do quadro relativo aos requisitos de dados do título I do anexo B do Regulamento Delegado (UE) 2015/2446 a fim de obter o pagamento antecipado das restituições especiais à exportação ou transformação sob controlo aduaneiro e sob fiscalização aduaneira antes da exportação e do pagamento das restituições à exportação. As mercadorias UE no âmbito do comércio entre partes do território aduaneiro da União a que se aplicam as disposições da Diretiva 2006/112/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0035) ou da Diretiva (UE) 2020/262 [(^2^)](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0036) do Conselho e partes desse território às quais essas disposições não se aplicam, ou no âmbito do comércio entre partes desse território onde estas disposições não se aplicam, tal como referido nas colunas B4 e H5 do quadro relativo aos requisitos de dados do título I do anexo B do Regulamento Delegado (UE) 2015/2446. | B3, B4, H1, H5, I1 |
 | EX | Para o comércio com os países e territórios situados fora do território aduaneiro da União. Para a sujeição de mercadorias a um dos regimes aduaneiros referidos nas colunas B1, B2 e C1 e para a reexportação referida na coluna B1 do quadro relativo aos requisitos de dados do título I do anexo B do Regulamento Delegado (UE) 2015/2446. Para as declarações aduaneiras de exportação em conformidade com o artigo 269.º, n.º 3, do Código. | B1, B2, C1 |
 | IM | Para o comércio com os países e territórios situados fora do território aduaneiro da União. Para a sujeição de mercadorias a um dos regimes aduaneiros referidos nas colunas H1 a H4, H6, H7 e I1 do quadro relativo aos requisitos de dados do título I do anexo B do Regulamento Delegado (UE) 2015/2446. Para a sujeição de mercadorias não-UE a um regime aduaneiro no âmbito do comércio entre Estados-Membros. | H1, H2, H3, H4, H6, H7, I1 |
 | T | Remessas mistas incluindo simultaneamente mercadorias que devam ser sujeitas ao regime de trânsito externo da União e mercadorias que devam ser sujeitas ao regime de trânsito interno da União, abrangidas pelo artigo 294.º do presente regulamento. | D1, D2 |
@@ -49,73 +49,43 @@ V para uma declaração complementar de caráter recapitulativo no âmbito do pr
 
 Devem ser utilizados os seguintes códigos:
 
-Código Descrição
-
-A20 Declaração sumária de saída — Remessas expresso
-
-F10 Via marítima e vias navegáveis interiores — Conjunto de dados completo — Conhecimento de embarque direto (*straight bill of lading*) que contenha as informações necessárias por parte do destinatário
-
-F11 Via marítima e vias navegáveis interiores — Conjunto de dados completo — Conhecimento de embarque *master* (*master bill of lading*) com conhecimento(s) de embarque *house* que contenham as informações necessárias por parte do destinatário ao nível do Conhecimento de embarque *house* de nível mais baixo (*house bill of lading*)
-
-F12 Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Apenas Conhecimento de embarque *master* (*master bill of lading*)
-
-F13 Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Apenas Conhecimento de embarque direto (*straight bill of lading*)
-
-F14 Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Apenas Conhecimento de embarque *house* (*house bill of lading*)
-
-F15 Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Conhecimento de embarque *house* (*house bill of lading*) com a informação necessária por parte do destinatário
-
-F16 Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Informações necessárias a fornecer pelo destinatário ao nível mais baixo de contrato de transporte [Conhecimento de embarque *house* de nível mais baixo (*house bill of lading*) em que o conhecimento de embarque *master* não é o Conhecimento de embarque direto (*straight bill of lading*)]
-
-F20 Carga aérea (geral) — Conjunto de dados completo apresentado antes do carregamento
-
-F21 Carga aérea (geral) — Conjunto de dados parcial — Carta de porte aéreo *master* (*master air waybill*) apresentada antes da chegada
-
-F22 Carga aérea (geral) — Conjunto de dados parcial — Carta de porte aéreo *house* (*house air waybill*) apresentada antes da chegada — Conjunto de dados parcial apresentado por uma pessoa nos termos do artigo 127.º, n.º 6, do Código e em conformidade com o artigo 113.º, n.º 1, do Regulamento Delegado (UE) 2015/2446
-
-F23 Carga aérea (geral) — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446 sem número de referência da Carta de porte aéreo *master* (*master air waybill*)
-
-F24 Carga aérea (geral) — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446 com número de referência da Carta de porte aéreo *master* (*master air waybill*)
-
-F25 Carga aérea (geral) — Conjunto de dados parcial — Número de referência da Carta de porte aéreo *master* (*master air waybill*) apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446
-
-F26 Carga aérea (geral) — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446 e que contém informação adicional sobre a Carta de porte aéreo *house* (*house air waybill*)
-
-F27 Carga aérea (geral) — Conjunto de dados completo apresentado antes da chegada
-
-F28 Carga aérea (geral) — Conjunto de dados completo apresentado antes do carregamento — Carta de porte aéreo direto (*Direct air waybill*)
-
-F29 Carga aérea (geral) — Conjunto de dados completo apresentado antes da chegada — Carta de porte aéreo direto (*Direct air waybill*)
-
-F30 Remessas expresso — Conjunto de dados completo apresentado antes da chegada
-
-F31 Remessas expresso em carga aérea geral — Conjunto de dados completo apresentado antes da chegada pelo operador expresso
-
-F32 Declaração sumária de entrada — Remessas expresso — Conjunto mínimo de dados a apresentar antes do carregamento, para as situações definidas no artigo 106.º, n.º 1, segundo parágrafo
-
-F33 Remessas expresso em carga aérea geral — Conjunto de dados parcial — Carta de porte aéreo *house* (*house air waybill*) apresentada antes da chegada — Conjunto de dados parcial apresentado por uma pessoa, nos termos do artigo 127.º, n.º 6, do Código, e em conformidade com o artigo 113.º, n.º 1, do Regulamento Delegado (UE) 2015/2446
-
-F34 Declaração sumária de entrada — Remessas expresso por estrada — Conjunto de dados completo apresentado antes da chegada
-
-F40 Remessas postais — Conjunto de dados parcial — Informações sobre o documento de transporte rodoviário *master*
-
-F41 Remessas postais — Conjunto de dados parcial — Informações sobre o documento de transporte ferroviário *master*
-
-F42 Remessas postais — Conjunto parcial de dados — Carta de porte aéreo *master* (*master air waybill*) com informações necessárias relativas à carta de porte aéreo postal apresentada em conformidade com os prazos aplicáveis para o modo de transporte em causa
-
-F43 Remessas postais — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446
-
-F44 Remessa postal — Conjunto de dados parcial — Número de identificação do recetáculo apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446
-
-F45 Remessa postal — Conjunto de dados parcial — Apenas Conhecimento de embarque *master* (*master bill of lading*)
-
-F50 Modo de transporte rodoviário
-
-F51 Modo de transporte ferroviário
-
-G4 Declaração de depósito temporário
-
-G5 Notificação de chegada em caso de circulação de mercadorias em depósito temporário
+| Código | Descrição |
+| --- | --- |
+| A20 | Declaração sumária de saída — Remessas expresso |
+| F10 | Via marítima e vias navegáveis interiores — Conjunto de dados completo — Conhecimento de embarque direto (*straight bill of lading*) que contenha as informações necessárias por parte do destinatário |
+| F11 | Via marítima e vias navegáveis interiores — Conjunto de dados completo — Conhecimento de embarque *master* (*master bill of lading*) com conhecimento(s) de embarque *house* que contenham as informações necessárias por parte do destinatário ao nível do Conhecimento de embarque *house* de nível mais baixo (*house bill of lading*) |
+| F12 | Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Apenas Conhecimento de embarque *master* (*master bill of lading*) |
+| F13 | Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Apenas Conhecimento de embarque direto (*straight bill of lading*) |
+| F14 | Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Apenas Conhecimento de embarque *house* (*house bill of lading*) |
+| F15 | Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Conhecimento de embarque *house* (*house bill of lading*) com a informação necessária por parte do destinatário |
+| F16 | Via marítima e vias navegáveis interiores — Conjunto de dados parcial — Informações necessárias a fornecer pelo destinatário ao nível mais baixo de contrato de transporte [Conhecimento de embarque *house* de nível mais baixo (*house bill of lading*) em que o conhecimento de embarque *master* não é o Conhecimento de embarque direto (*straight bill of lading*)] |
+| F20 | Carga aérea (geral) — Conjunto de dados completo apresentado antes do carregamento |
+| F21 | Carga aérea (geral) — Conjunto de dados parcial — Carta de porte aéreo *master* (*master air waybill*) apresentada antes da chegada |
+| F22 | Carga aérea (geral) — Conjunto de dados parcial — Carta de porte aéreo *house* (*house air waybill*) apresentada antes da chegada — Conjunto de dados parcial apresentado por uma pessoa nos termos do artigo 127.º, n.º 6, do Código e em conformidade com o artigo 113.º, n.º 1, do Regulamento Delegado (UE) 2015/2446 |
+| F23 | Carga aérea (geral) — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446 sem número de referência da Carta de porte aéreo *master* (*master air waybill*) |
+| F24 | Carga aérea (geral) — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446 com número de referência da Carta de porte aéreo *master* (*master air waybill*) |
+| F25 | Carga aérea (geral) — Conjunto de dados parcial — Número de referência da Carta de porte aéreo *master* (*master air waybill*) apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446 |
+| F26 | Carga aérea (geral) — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, do Regulamento Delegado (UE) 2015/2446 e que contém informação adicional sobre a Carta de porte aéreo *house* (*house air waybill*) |
+| F27 | Carga aérea (geral) — Conjunto de dados completo apresentado antes da chegada |
+| F28 | Carga aérea (geral) — Conjunto de dados completo apresentado antes do carregamento — Carta de porte aéreo direto (*Direct air waybill*) |
+| F29 | Carga aérea (geral) — Conjunto de dados completo apresentado antes da chegada — Carta de porte aéreo direto (*Direct air waybill*) |
+| F30 | Remessas expresso — Conjunto de dados completo apresentado antes da chegada |
+| F31 | Remessas expresso em carga aérea geral — Conjunto de dados completo apresentado antes da chegada pelo operador expresso |
+| F32 | Declaração sumária de entrada — Remessas expresso — Conjunto mínimo de dados a apresentar antes do carregamento, para as situações definidas no artigo 106.º, n.º 1, segundo parágrafo |
+| F33 | Remessas expresso em carga aérea geral — Conjunto de dados parcial — Carta de porte aéreo *house* (*house air waybill*) apresentada antes da chegada — Conjunto de dados parcial apresentado por uma pessoa, nos termos do artigo 127.º, n.º 6, do Código, e em conformidade com o artigo 113.º, n.º 1, do Regulamento Delegado (UE) 2015/2446 |
+| F34 | Declaração sumária de entrada — Remessas expresso por estrada — Conjunto de dados completo apresentado antes da chegada |
+| [▼M16](http://publications.europa.eu/resource/celex/32026R1200) |  |
+| F40 | Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Informações sobre o documento de transporte rodoviário *master* |
+| F41 | Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Informações sobre o documento de transporte ferroviário *master* |
+| F42 | Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Carta de porte aéreo *master* (*master air waybill*) com informações necessárias relativas à carta de porte aéreo postal apresentada em conformidade com os prazos aplicáveis para o modo de transporte em causa |
+| F43 | Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, e o artigo 113.º, n.º 2, do Regulamento Delegado (UE) 2015/2446 |
+| F44 | Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Número de identificação do recetáculo apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, e o artigo 113.º, n.º 2, do Regulamento Delegado (UE) 2015/2446 |
+| F45 | Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Apenas Conhecimento de embarque *master* (*master bill of lading*) |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R0250) |  |
+| F50 | Modo de transporte rodoviário |
+| F51 | Modo de transporte ferroviário |
+| G4 | Declaração de depósito temporário |
+| G5 | Notificação de chegada em caso de circulação de mercadorias em depósito temporário |
 
 Os códigos pertinentes são os seguintes:
 
@@ -184,7 +154,7 @@ Estes elementos de base devem ser combinados dois a dois para formar um código 
 
 22 Exportação temporária que não a referida nos códigos 21 e 23.
 
-— A aplicação simultânea do regime de aperfeiçoamento passivo e do regime de aperfeiçoamento passivo económico aos produtos têxteis [Regulamento (CE) n.º 3036/94 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0033))].
+— A aplicação simultânea do regime de aperfeiçoamento passivo e do regime de aperfeiçoamento passivo económico aos produtos têxteis [Regulamento (CE) n.º 3036/94 do Conselho ([^30^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0037))].
 
 — Exportação temporária de mercadorias a partir da União para reparação, transformação, adaptação, confeção ou reformulação nos casos em que não são cobrados direitos aduaneiros na reimportação.
 
@@ -243,13 +213,17 @@ Estes elementos de base devem ser combinados dois a dois para formar um código 
 | B3 | Declaração para entreposto aduaneiro de mercadorias UE | 76, 77 |
 | B4 | Declaração para expedição de mercadorias no âmbito do comércio com territórios fiscais especiais | 10 |
 | C1 | Declaração simplificada de exportação | 10, 11, 21***, 22***, 23, 31, 76*** e 77*** |
-| H1 | Declaração de introdução em livre prática e regime especial — utilização específica — declaração para destino especial | 01, 07, 40, 42, 43, 44, 45, 46, 48, 61, 63, 68 |
+| [▼M16](http://publications.europa.eu/resource/celex/32026R1200) |  |  |
+| H1 | Declaração de introdução em livre prática e regime especial — Utilização específica — Declaração de regime de destino especial | 01, 07, 40, 42, 43, 44, 45, 46, 48, 61, 63, 68 |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R0250) |  |  |
 | H2 | Regime especial — armazenamento — declaração para entreposto aduaneiro | 71 |
 | H3 | Regime especial — utilização específica — declaração para importação temporária | 53 |
 | H4 | Regime especial — aperfeiçoamento — declaração para aperfeiçoamento ativo | 51 |
 | H5 | Declaração para introdução de mercadorias no âmbito do comércio com territórios fiscais especiais | 40, 42, 61, 63, 95, 96 |
-| H6 | Declaração aduaneira no tráfego postal para introdução em livre prática | 01, 07, 40 |
-| H7 | Declaração aduaneira para introdução em livre prática, no que respeita a uma remessa que beneficia de uma franquia de direitos de importação em conformidade com o artigo 23.º, n.º 1, ou com o artigo 25.º, n.º 1, do Regulamento (CE) n.º 1186/2009 [(^1^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0034) | 4000 |
+| [▼M16](http://publications.europa.eu/resource/celex/32026R1200) |  |  |
+| H6 | Declaração aduaneira de introdução em livre prática de mercadorias transportadas sob a responsabilidade de um operador postal | 01, 07, 40 |
+| H7 | Declaração aduaneira de introdução em livre prática de mercadorias numa remessa de valor intrínseco não superior a 150 EUR | 4000. |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R0250) |  |  |
 | I1 | Declaração simplificada de importação | 01, 07, 40, 42, 43, 44, 45, 46, 48, 51, 53, 61, 63, 68, 71, 95 e 96 |
 | (^1^) Regulamento (CE) n.º 1186/2009 do Conselho, de 16 de novembro de 2009, relativo ao estabelecimento do regime comunitário das franquias aduaneiras (JO L 324 de 10.12.2009, p. 23) |  |  |
 
@@ -306,7 +280,8 @@ B54 Aperfeiçoamento passivo só IVA.
 | C03 | Presentes habitualmente oferecidos por ocasião de um casamento | 12.º, n.º 2 |
 | C04 | Bens pessoais adquiridos por herança por uma pessoa singular que tenha a sua residência habitual no território aduaneiro da União | 17.º |
 | C06 | Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | 21.º |
-| C07 | Remessas de valor insignificante | 23.º |
+| [▼M16](http://publications.europa.eu/resource/celex/32026R1200) ————— |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R0250) |  |  |
 | C08 | Remessas enviadas de particular a particular | 25.º |
 | C09 | Bens de investimento e outros bens de equipamento importados por ocasião de uma transferência de atividades de um país terceiro para a União | 28.º |
 | C10 | Bens de investimento e outros bens de equipamento pertencentes a pessoas que exerçam uma profissão liberal, bem como às pessoas coletivas que exerçam uma atividade sem fins lucrativos | 34.º |
@@ -406,7 +381,7 @@ B54 Aperfeiçoamento passivo só IVA.
 | --- | --- |
 |  | **Importação** |
 | E01 | Aplicação do preço unitário para a determinação do valor aduaneiro para determinadas mercadorias perecíveis [artigo 74.º, n.º 2, alínea c), do Código e artigo 142.º, n.º 6] |
-| E02 | Valores forfetários de importação [por exemplo: Regulamento (UE) n.º 543/2011 [(^1^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0035)] |
+| E02 | Valores forfetários de importação [por exemplo: Regulamento (UE) n.º 543/2011 [(^1^)](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0039)] |
 |  | **Exportação** |
 | E51 | Produtos agrícolas enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia para os quais é solicitada uma restituição subordinada a um certificado de exportação |
 | E52 | Produtos agrícolas enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia para os quais é solicitada uma restituição que não está subordinada a um certificado de exportação |
@@ -414,7 +389,7 @@ B54 Aperfeiçoamento passivo só IVA.
 | E61 | Produtos agrícolas transformados não enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia, para os quais é solicitada uma restituição, subordinada a um certificado de restituição |
 | E62 | Produtos agrícolas transformados não enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia, para os quais é solicitada uma restituição, que não está subordinada a um certificado de restituição |
 | E63 | Produtos agrícolas transformados não enumerados no anexo I do Tratado sobre o Funcionamento da União Europeia, para os quais é solicitada uma restituição, exportados em pequenas quantidades, sem certificado de restituição |
-| E64 | Abastecimento de mercadorias suscetíveis de beneficiar de restituições [artigo 33.º do Regulamento (CE) n.º 612/2009 [(^2^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0036)] |
+| E64 | Abastecimento de mercadorias suscetíveis de beneficiar de restituições [artigo 33.º do Regulamento (CE) n.º 612/2009 [(^2^)](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0040)] |
 | E65 | Colocação em entreposto de abastecimento [artigo 37.º do Regulamento (CE) n.º 612/2009] |
 | E71 | Produtos agrícolas para os quais é solicitada uma restituição, exportados em pequenas quantidades, e em relação aos quais não se tem em conta as taxas mínimas de controlo para o cálculo |
 | (^1^) Regulamento de Execução (UE) n.º 543/2011 da Comissão, de 7 de junho de 2011, que estabelece regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho nos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados (JO L 157 de 15.6.2011, p. 1). (^2^) Regulamento (CE) n.º 612/2009 da Comissão, de 7 de julho de 2009, que estabelece regras comuns de execução do regime das restituições à exportação para os produtos agrícolas (JO L 186 de 17.7.2009, p. 1). |  |
@@ -434,7 +409,7 @@ B54 Aperfeiçoamento passivo só IVA.
 | F21 | Isenção de direitos de importação dos produtos da pesca marítima e de outros produtos extraídos do mar territorial de um país ou território situado fora do território aduaneiro da União por navios exclusivamente matriculados ou registados num Estado-Membro e que arvorem pavilhão desse Estado |
 | F22 | Isenção de direitos de importação dos produtos obtidos a partir de produtos da pesca marítima e de outros produtos extraídos do mar territorial de um país ou território situado fora do território aduaneiro da União a bordo de navios-fábrica matriculados ou registados num Estado-Membro e que arvorem pavilhão desse Estado |
 | F44 | Introdução em livre prática de produtos transformados, quando é aplicável o artigo 86.º, n.º 3, do Código |
-| F45 | Isenção do imposto sobre o valor acrescentado na importação definitiva de determinadas mercadorias [Diretiva 2009/132/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0037)] |
+| F45 | Isenção do imposto sobre o valor acrescentado na importação definitiva de determinadas mercadorias [Diretiva 2009/132/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0041)] |
 | F46 | Utilização da classificação pautal inicial das mercadorias nas situações previstas no artigo 86.º, n.º 2, do Código |
 | F47 | Simplificação do preenchimento das declarações aduaneiras para as mercadorias classificadas em diferentes subposições pautais prevista no artigo 177.º do Código |
 | F48 | Importação ao abrigo do regime especial de vendas à distância de bens importados de países terceiros ou territórios terceiros previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE |
@@ -442,6 +417,9 @@ B54 Aperfeiçoamento passivo só IVA.
 | F50 | Importação de mercadorias contidas em remessas para as quais é aplicável o direito aduaneiro forfetário *ad valorem* de 2,5 % estabelecido na primeira parte, secção II, letra D, pontos 1 e 2, do Regulamento (CEE) n.º 2658/87 do Conselho relativo à nomenclatura pautal e estatística e à pauta aduaneira comum |
 | F51 | Importação de mercadorias contidas em remessas para as quais o interessado solicita a aplicação dos direitos aduaneiros adequados a mercadorias específicas em vez do direito aduaneiro forfetário *ad valorem* de 2,5 % estabelecido na primeira parte, secção II, letra D, ponto 3, do Regulamento (CEE) n.º 2658/87 do Conselho relativo à nomenclatura pautal e estatística e à pauta aduaneira comum |
 | F52 | Franquia de direitos de importação para as mercadorias de retorno exportadas da Turquia (artigo 30.º da Decisão n.º 1/2006 do Comité de Cooperação Aduaneira CE-Turquia, de 26 de setembro de 2006, que fixa as normas de execução da Decisão n.º 1/95 do Conselho de Associação CE-Turquia, JO L 265 de 26.9.2006, p. 18). |
+| [▼M16](http://publications.europa.eu/resource/celex/32026R1200) |  |
+| F53 | Mercadorias cujo valor intrínseco não exceda um total de 150 EUR por remessa, vendidas no âmbito de vendas à distância de bens importados, na aceção do artigo 14.º, n.º 4, ponto 2), da Diretiva 2006/112/CE, com exceção dos bens cuja importação esteja isenta de IVA nos termos do artigo 143.º, n.º 1, alínea c-A), da Diretiva 2006/112/CE e dos bens em que o IVA seja declarado ao abrigo do regime especial previsto no título XII, capítulo 7, da Diretiva 2006/112/CE |
+| [▼M10](http://publications.europa.eu/resource/celex/32024R0250) |  |
 |  | **Exportação** |
 | F61 | Abastecimento e abastecimento de combustível |
 | F65 | Simplificação do preenchimento das declarações aduaneiras para as mercadorias classificadas em diferentes subposições pautais prevista no artigo 177.º do Código |
@@ -535,7 +513,7 @@ Código 9xxxx — Outras
 | 00900 | Artigo 238.º do Regulamento Delegado (UE) 2015/2446 | Apuramento de importação temporária | «IT» e o número de autorização correspondente |
 | 01000 | Artigo 36.º, n.º 2, da Convenção de Viena sobre Relações Diplomáticas de 1961 | A bagagem pessoal dos agentes diplomáticos não está sujeita a inspeção | «Mercadorias diplomáticas — Isentas de inspeção» |
 | 10600 | Título II do anexo B do Regulamento Delegado (UE) 2015/2446 | Situações referentes a conhecimentos de embarque negociáveis «com endosso em, branco»no caso de declarações sumárias de entrada, em que os dados do destinatário são desconhecidos. | «Destinatário desconhecido» |
-| 20100 | Artigo 18.º do «regime de trânsito comum» [(^1^)](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0038) | Exportação de um país de trânsito comum sujeita a restrições ou exportação da União sujeita a restrições |  |
+| 20100 | Artigo 18.º do «regime de trânsito comum» [(^1^)](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0042) | Exportação de um país de trânsito comum sujeita a restrições ou exportação da União sujeita a restrições |  |
 | 20200 | Artigo 18.º do «regime de trânsito comum» | Exportação de um país de trânsito comum sujeita a direitos ou exportação da União sujeita a direitos |  |
 | 20300 | Artigo 18.º do «regime de trânsito comum» | Exportação | «Exportação» |
 | 30300 | Artigo 254.º, n.º 4, alínea b), do Código | Exportação de mercadorias sujeitas ao regime de destino especial | «E-U» |
@@ -893,7 +871,7 @@ Esta informação inclui códigos de três dígitos, compostos por um elemento d
 
 Os códigos pertinentes são os seguintes:
 
-(1) Primeiro dígito do código:
+1) Primeiro dígito do código:
 
 Código Descrição
 
@@ -905,6 +883,8 @@ Código Descrição
 
 4 Direitos aduaneiros em aplicação de acordos de união aduaneira celebrados pela União Europeia
 
+5 Mercadorias sujeitas ao direito aduaneiro de 3 EUR em conformidade com o Regulamento (UE) 2026/382.
+
 (2) Dois dígitos seguintes do código
 
 | Código | Descrição |
@@ -912,7 +892,7 @@ Código Descrição
 | 00 | Nenhum dos casos seguintes |
 | 10 | Suspensão pautal |
 | 19 | Suspensão temporária para produtos importados com um certificado autorizado de aptidão para serviço (Formulário 1 da AESA) ou um certificado equivalente |
-| 20 | Contingente pautal [()](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0039) |
+| 20 | Contingente pautal [()](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0043) |
 | (^1^) Nos casos em que o contingente pautal solicitado se esgotar, os Estados-Membros podem prever que o pedido seja válido para a aplicação de qualquer outra preferência existente |  |
 
 Utilizar o código GEONOM referido na nota introdutória 13, número 3.

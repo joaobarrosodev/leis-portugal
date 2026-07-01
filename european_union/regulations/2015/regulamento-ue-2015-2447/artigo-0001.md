@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Definições
 
-1. Para efeitos do presente regulamento, é aplicável o artigo 1.º do Regulamento Delegado (UE) 2015/2446 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d7a4f938-3da4-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0001)).
+1. Para efeitos do presente regulamento, é aplicável o artigo 1.º do Regulamento Delegado (UE) 2015/2446 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/29ee0635-8532-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0001)).
 
 2.
 

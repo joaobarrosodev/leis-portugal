@@ -208,6 +208,8 @@
 
 [Artigo 59.º](artigo-0059.md)
 
+[Artigo 59.º-A — Prova de origem para efeitos da aplicação do Regulamento (UE) 2026/1455](artigo-0059-a.md)
+
 ## Secção 2
 
 ### Origem preferencial
@@ -688,15 +690,13 @@
 
 [Artigo 219.º](artigo-0219.md)
 
-[Artigo 220.º](artigo-0220.md)
-
 [Artigo 220.º-A](artigo-0220-a.md)
 
 [Artigo 220.º-B](artigo-0220-b.md)
 
 [Artigo 221.º](artigo-0221.md)
 
-[Artigo 222.º](artigo-0222.md)
+[Artigo 222.º — Adições de mercadorias](artigo-0222.md)
 
 ## Secção 2
 
@@ -942,11 +942,11 @@
 
 ### Trânsito de mercadorias transportadas ao abrigo do sistema postal
 
-[Artigo 288.º](artigo-0288.md)
+[Artigo 288.º — Circulação de mercadorias não-UE transportadas sob a responsabilidade de um operador postal ao abrigo do regime de trânsito externo](artigo-0288.md)
 
-[Artigo 289.º](artigo-0289.md)
+[Artigo 289.º — Circulação de mercadorias transportadas sob a responsabilidade de um operador postal que contenham mercadorias UE e mercadorias não-UE](artigo-0289.md)
 
-[Artigo 290.º](artigo-0290.md)
+[Artigo 290.º — Circulação de mercadorias transportadas sob a responsabilidade de um operador postal ao abrigo do regime de trânsito interno em situações especiais](artigo-0290.md)
 
 ## Secção 2
 
@@ -1254,7 +1254,7 @@
 
 ### PEDIDO DE OBTENÇÃO DO ESTATUTO DE EXPORTADOR REGISTADO
 
-[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^29^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
+[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^33^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
 
 #### Aviso
 

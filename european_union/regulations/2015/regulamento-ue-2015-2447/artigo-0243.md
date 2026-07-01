@@ -23,3 +23,5 @@ b) Cálculo de quaisquer restituições ou outros montantes ou vantagens finance
 c) Aplicação de quaisquer outras disposições que rejam o regime aduaneiro ao qual as mercadorias estão sujeitas.
 
 4. Quando se constatar que a origem não preferencial declarada é inexata, a origem a ter em conta para efeitos do n.º 3, alínea a), é determinada com base nos elementos de prova apresentados pelo declarante ou, quando tal não for suficiente ou satisfatório, com base em todas as informações disponíveis.
+
+5. Quando as autoridades aduaneiras determinem, com base nos resultados da conferência, que a declaração aduaneira abrange mercadorias que foram vendidas numa série de vendas sucessivas concluídas antes de essas mercadorias serem introduzidas no território aduaneiro da União e que uma dessas vendas pode ser considerada uma venda à distância na aceção do artigo 14.º, n.º 4, ponto 2), da Diretiva 2006/112/CE, devem considerar apenas a venda à distância para efeitos da aplicação das disposições que regem o regime aduaneiro a que as mercadorias estão sujeitas.

@@ -4,7 +4,7 @@
 
 2. Os certificados de origem só podem ser constituídos por um único exemplar identificado pela menção «original», colocada ao lado do título do documento. Se se afigurarem necessários exemplares suplementares, nesses exemplares deve ser aposta a menção «cópia» ao lado do título do documento. As autoridades competentes na União só devem aceitar como válido o original do certificado de origem.
 
-3. O formato dos certificados de origem deve ser 210 × 297 mm; sendo autorizada uma tolerância máxima de 8 mm para mais e de 5 mm para menos no que respeita ao comprimento. O papel a utilizar deve ser de cor branca, sem pastas mecânicas, colado para escrita, e pesando, no mínimo, 40 g/m^2^. O rosto do original está revestido de uma impressão de fundo guilhochado de cor amarela, tornando visíveis quaisquer falsificações por processos mecânicos ou químicos.
+3. Quando os certificados de origem forem emitidos em papel, o seu formato deve ser 210 × 297 mm; é autorizada uma tolerância máxima de 8 mm para mais e de 5 mm para menos no que respeita ao comprimento. O papel a utilizar deve ser de cor branca, sem pastas mecânicas, colado para escrita, e pesando, no mínimo, 40 g/m^2^. O rosto do original está revestido de uma impressão de fundo guilhochado de cor amarela, tornando visíveis quaisquer falsificações por processos mecânicos ou químicos.
 
 4. Os certificados de origem são impressos e preenchidos numa das línguas oficiais da União. O certificado não pode conter rasuras nem emendas. As alterações nele introduzidas devem ser efetuadas riscando as indicações erradas e acrescentando, se for caso disso, as indicações pretendidas. Qualquer alteração assim efetuada deve ser rubricada pelo seu autor e visada pelas autoridades emissoras.
 
