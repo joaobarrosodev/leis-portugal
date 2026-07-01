@@ -11,3 +11,5 @@ b) Insistências realizadas para o envio da resposta;
 c) Ter a infração concorrido para impedir ou atrasar atividades ou resultados relevantes do SIATS;
 
 d) Volume e periodicidade da informação solicitada.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

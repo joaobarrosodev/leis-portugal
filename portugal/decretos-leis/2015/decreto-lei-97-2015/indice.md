@@ -4,6 +4,8 @@
 
 ### Capítulo I — Sistema Nacional de Avaliação de Tecnologias de Saúde
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Criação e âmbito](artigo-0002.md)
@@ -20,7 +22,11 @@
 
 ### Capítulo II — Dos preços das tecnologias de saúde
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 #### Secção I — Medicamentos de uso humano
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
 
 [Artigo 8.º — Regime de preços, descontos e deduções](artigo-0008.md)
 
@@ -32,11 +38,17 @@
 
 #### Secção II — Dispositivos médicos
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 [Artigo 12.º — Regimes de preços máximos de dispositivos médicos e outras tecnologias de saúde](artigo-0012.md)
 
 ### Capítulo III — Comparticipação das tecnologias de saúde
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 #### Secção I — Comparticipação no preço dos medicamentos
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
 
 [Artigo 13.º — Comparticipação](artigo-0013.md)
 
@@ -60,11 +72,15 @@
 
 #### Secção II — Comparticipação de outras tecnologias de saúde
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 [Artigo 23.º — Comparticipação dos dispositivos médicos](artigo-0023.md)
 
 [Artigo 24.º — Comparticipação de outras tecnologias de saúde](artigo-0024.md)
 
 ### Capítulo IV — Aquisição de medicamentos mediante avaliação prévia
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
 
 [Artigo 25.º — Avaliação prévia de medicamentos](artigo-0025.md)
 
@@ -76,6 +92,8 @@
 
 ### Capítulo V — Avaliação de dispositivos médicos
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 [Artigo 28.º — Avaliação prévia de dispositivos médicos](artigo-0028.md)
 
 [Artigo 29.º — Contrato de avaliação prévia de dispositivos médicos](artigo-0029.md)
@@ -83,6 +101,8 @@
 [Artigo 30.º — Avaliação de outras tecnologias de saúde](artigo-0030.md)
 
 ### Capítulo VI — Regime contraordenacional
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
 
 [Artigo 31.º — Responsabilidade pela prática de contraordenações](artigo-0031.md)
 

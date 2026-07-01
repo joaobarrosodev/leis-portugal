@@ -17,3 +17,5 @@ b) Se após o início da comercialização, o medicamento não estiver disponív
 6 - A declaração de caducidade da comparticipação é um procedimento de natureza urgente.
 
 7 - A declaração da caducidade não impede o titular da AIM de formular novo pedido de comparticipação relativamente ao mesmo medicamento, nos termos do presente capítulo.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

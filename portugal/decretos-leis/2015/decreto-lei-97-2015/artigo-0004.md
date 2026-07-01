@@ -13,3 +13,5 @@
 6 - A informação constante do SIATS e os estudos que suportam as decisões de avaliação de tecnologias de saúde são publicitadas em termos a definir pelo conselho diretivo do INFARMED, I. P.
 
 7 - Os regulamentos emitidos pelo conselho diretivo ao abrigo do disposto no n.º 5 asseguram o disposto na Lei n.º 36/2011, de 21 de junho, bem como o cumprimento das regras de interoperabilidade definidas na Resolução do Conselho de Ministros n.º 12/2012, de 8 de novembro.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

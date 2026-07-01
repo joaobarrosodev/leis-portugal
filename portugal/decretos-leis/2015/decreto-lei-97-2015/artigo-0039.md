@@ -13,3 +13,5 @@
 6 - O disposto nos artigos 5.º a 7.º e 15.º a 18.º é aplicável a todos os medicamentos atualmente comparticipados, podendo os mesmos ser objeto de reavaliação para efeitos de manutenção da comparticipação ou de celebração de contrato.
 
 7 - Até à nomeação dos órgãos do SiNATS, as respetivas competências são exercidas pelos serviços do INFARMED, I. P., podendo o conselho diretivo deste organismo, aprovar o plano anual do SiNATS.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

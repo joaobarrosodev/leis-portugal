@@ -15,3 +15,5 @@
 7 - O produto das coimas obtido nos processos de contraordenação reverte em 60 % para o Estado e em 40 % para o INFARMED, I. P.
 
 8 - Os autos de notícia levantados por infrações previstas no presente decreto-lei fazem fé em juízo.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

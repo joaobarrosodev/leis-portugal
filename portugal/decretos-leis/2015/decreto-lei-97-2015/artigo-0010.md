@@ -19,3 +19,5 @@ d) A determinação do PVP dos medicamentos objeto de importação paralela.
 5 - Os países de referência referidos no n.º 1 são anualmente definidos por despacho do membro do Governo responsável pela área da saúde, publicado até 15 de novembro do ano precedente, selecionando os países da União Europeia, face a Portugal, que apresentem ou um produto interno bruto per capita comparável em paridade de poder de compra ou um nível de preços mais baixo.
 
 6 - O despacho referido no número anterior pode, a título excecional e devidamente fundamentado, fixar países de referência diferentes, tendo em conta a prevalência de determinadas patologias.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

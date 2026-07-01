@@ -7,3 +7,5 @@
 3 - Os preços máximos de aquisição dos medicamentos objeto de avaliação prévia ou dispensados da mesma podem ser revistos nos termos a definir por portaria do membro do Governo responsável pela área da saúde.
 
 4 - O disposto nos números anteriores não prejudica a observância dos procedimentos pré-contratuais aplicáveis à aquisição de medicamentos, nos termos da lei.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

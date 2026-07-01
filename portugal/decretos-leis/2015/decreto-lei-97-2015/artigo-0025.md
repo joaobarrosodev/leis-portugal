@@ -38,4 +38,6 @@ b) Redução de preço em relação à alternativa, nos casos de nova forma farm
 
 15 - A cedência de medicamentos efetuada nos termos previstos nos números anteriores não é considerada para efeitos do disposto no n.º 5 do artigo 113.º do Código dos Contratos Públicos.
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08

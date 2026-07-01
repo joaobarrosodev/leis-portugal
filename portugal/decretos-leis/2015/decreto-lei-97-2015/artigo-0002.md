@@ -16,4 +16,6 @@
 
 8 - A CATS exerce as suas competências através de uma comissão executiva constituída por um número mínimo de três elementos designados de entre os seus membros, pelo conselho diretivo do INFARMED, I. P., nos termos previsto no seu regulamento de funcionamento.
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08

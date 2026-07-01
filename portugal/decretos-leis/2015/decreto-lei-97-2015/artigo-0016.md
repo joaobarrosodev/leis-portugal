@@ -11,3 +11,5 @@
 5 - O pedido de comparticipação de medicamentos não pode ser indeferido com fundamento na existência de eventuais direitos de propriedade industrial.
 
 6 - A decisão sobre a inclusão, ou exclusão, de um medicamento na comparticipação não pode ser alterada, suspensa ou revogada com fundamento na existência de eventuais direitos de propriedade industrial.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.

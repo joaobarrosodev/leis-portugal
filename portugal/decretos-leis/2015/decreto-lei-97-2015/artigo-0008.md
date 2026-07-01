@@ -20,4 +20,6 @@
 
 10 - Por razões de interesse público ou de regularização do mercado, o membro do Governo responsável pela área da saúde pode determinar a prática de deduções sobre os preços máximos autorizados, em condições a regulamentar por portaria.
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 118/2026 - Diário da República n.º 115/2026, Série I de 2026-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), em vigor a partir de 2026-07-01.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2017 - Diário da República n.º 173/2017, Série I de 2017-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700), em vigor a partir de 2017-09-08
