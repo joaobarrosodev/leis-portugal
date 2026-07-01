@@ -40,6 +40,9 @@
 | 004 | Admissão por motivos humanitários (artigo 19.º) |
 | 005 | Apoio a outro Estado-Membro em matéria infraestruturas de acolhimento |
 | 006 | Apoio operacional |
+| [▼M3](http://publications.europa.eu/resource/celex/32024R1351) |  |
+| 007 | Ações de solidariedade |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1147) |  |
 | V. Assistência técnica |  |
 | 001 | Informação e comunicação |
 | 002 | Preparação, execução, acompanhamento e controlo |
@@ -72,15 +75,18 @@
 
 013 Equipamentos
 
-001 Ações abrangidas pelo artigo 15.º, n.º 1
-
-002 Ações específicas
-
-003 Ações indicadas no anexo IV
-
-004 Apoio operacional
-
-005 Ajuda de emergência
+| 001 | Ações abrangidas pelo artigo 15.º, n.º 1 |
+| --- | --- |
+| 002 | Ações específicas |
+| 003 | Ações indicadas no anexo IV |
+| 004 | Apoio operacional |
+| 005 | Ajuda de emergência |
+| [▼M3](http://publications.europa.eu/resource/celex/32024R1351) |  |
+| 006 | Reinstalação e admissão por motivos humanitários |
+| 007 | Proteção internacional (transferências para) |
+| 008 | Proteção internacional (transferências de) |
+| 009 | Ações de solidariedade |
+| [▼B](http://publications.europa.eu/resource/celex/32021R1147) |  |
 
 001 Cooperação com países terceiros
 

@@ -12,6 +12,8 @@
 
 6. Por iniciativa dos Estados-Membros, a contribuição do orçamento da União pode ser aumentada até 100% do total das despesas elegíveis para a assistência técnica no respeito dos limites estabelecidos no artigo 36.º, n.º 5, alínea b), subalínea vi), do Regulamento (UE) 2021/1060.
 
+6-A. A contribuição do orçamento da União pode ser aumentada até 100 % do total das despesas elegíveis para as ações de solidariedade.
+
 7. A decisão da Comissão que aprova um programa de um Estado-Membro fixa a taxa de cofinanciamento e o montante máximo de apoio a partir do Fundo aos tipos de ações abrangidas pelas contribuições a que se referem os n.^os^ 1 a 6.
 
 8.

@@ -4,7 +4,7 @@
 
 1.1. o número de participantes que receberam assistência jurídica;
 
-1.2. o número de participantes que beneficiaram de tipos de apoio diferentes da assistência jurídica, nomeadamente a prestação de informações e assistência ao longo dos procedimentos de asilo ([^14^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0014));
+1.2. o número de participantes que beneficiaram de tipos de apoio diferentes da assistência jurídica, nomeadamente a prestação de informações e assistência ao longo dos procedimentos de asilo ([^13^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 1.3. o número de participantes vulneráveis assistidos.
 

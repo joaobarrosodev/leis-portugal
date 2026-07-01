@@ -24,6 +24,8 @@ g) O número de pessoas admitidas ao abrigo de programas de reinstalação ou de
 
 h) O número de requerentes de proteção internacional ou beneficiários de proteção internacional transferidos de um Estado-Membro para outro a que se refere o artigo 20.º;
 
+h-A) A execução das ações de solidariedade, incluindo uma repartição das contribuições financeiras por ação e uma descrição dos principais resultados alcançados em resultado do financiamento;
+
 i) A execução de projetos num país terceiro ou relacionados com um país terceiro.
 
 O relatório anual de desempenho inclui um resumo que abrange todos os elementos indicados no primeiro parágrafo do presente número. A Comissão assegura que os resumos apresentados pelos Estados-Membros sejam traduzidos em todas as línguas oficiais da União e disponibilizados ao público.

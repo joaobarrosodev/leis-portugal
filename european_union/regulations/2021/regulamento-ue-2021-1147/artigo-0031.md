@@ -6,7 +6,9 @@ O Fundo presta assistência financeira para responder a necessidades urgentes e 
 
 a) Situação migratória excecional, caracterizada por um afluxo importante ou desproporcionado de nacionais de países terceiros em um ou mais Estados-Membros, que sujeite as infraestruturas de acolhimento e de detenção, bem como os sistemas e procedimentos de asilo e de gestão migratória desses Estados-Membros, a solicitações significativas e urgentes;
 
-b) Afluxo maciço de pessoas deslocadas na aceção da Diretiva 2001/55/CE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0007));
+b) Afluxo maciço de pessoas deslocadas na aceção da Diretiva 2001/55/CE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0005));
+
+b-A) Situação de crise na aceção do artigo 1.º, n.º 4, alínea a), do Regulamento (UE) 2024/1359 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 c) Situação migratória excecional num país terceiro, inclusive nos países onde pessoas que necessitam de proteção possam estar bloqueadas devido a acontecimentos políticos ou conflitos, nomeadamente quando tal possa ter impacto sobre os fluxos migratórios em direção à União.
 

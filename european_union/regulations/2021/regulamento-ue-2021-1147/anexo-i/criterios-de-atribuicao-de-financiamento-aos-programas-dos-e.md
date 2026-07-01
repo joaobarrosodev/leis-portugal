@@ -20,7 +20,7 @@ a) Numa percentagem de 30%, proporcionalmente ao número de pessoas que se enqua
 
 — Qualquer nacional de país terceiro ou apátrida que beneficie de alguma forma de proteção subsidiária na aceção da Diretiva 2011/95/UE,
 
-— Qualquer nacional de país terceiro ou apátrida que beneficie de proteção subsidiária na aceção da Diretiva 2001/55/CE ([^9^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0009));
+— Qualquer nacional de país terceiro ou apátrida que beneficie de proteção subsidiária na aceção da Diretiva 2001/55/CE ([^8^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 b) Numa percentagem de 60%, proporcionalmente ao número de nacionais de países terceiros ou apátridas que solicitaram proteção internacional;
 
@@ -34,9 +34,9 @@ b) Numa percentagem de 50%, proporcionalmente ao número de nacionais de países
 
 — nacionais de países terceiros a quem seja emitida uma primeira autorização de residência por motivos laborais com validade inferior a 12 meses,
 
-— nacionais de países terceiros admitidos para efeitos de estudos, de intercâmbio de estudantes, de formação não remunerada ou de voluntariado, em conformidade com a Diretiva 2004/114/CE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0010)) ou, quando aplicável, com a Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0011)),
+— nacionais de países terceiros admitidos para efeitos de estudos, de intercâmbio de estudantes, de formação não remunerada ou de voluntariado, em conformidade com a Diretiva 2004/114/CE do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0009)) ou, quando aplicável, com a Diretiva (UE) 2016/801 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0010)),
 
-— nacionais de países terceiros admitidos para efeitos de investigação científica, em conformidade com a Diretiva 2005/71/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0012)) ou, quando aplicável, com a Diretiva (UE) 2016/801.
+— nacionais de países terceiros admitidos para efeitos de investigação científica, em conformidade com a Diretiva 2005/71/CE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0011)) ou, quando aplicável, com a Diretiva (UE) 2016/801.
 
 4. Em matéria de luta contra a migração irregular, incluindo os regressos, são tidos em conta os seguintes critérios, ponderados da seguinte forma:
 

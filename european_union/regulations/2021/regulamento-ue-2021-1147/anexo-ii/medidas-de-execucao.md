@@ -34,4 +34,6 @@ d) Reforçar a cooperação com países terceiros e as suas capacidades em maté
 
 a) Reforçar a solidariedade e a cooperação com os países terceiros afetados pelos fluxos migratórios, designadamente através da reinstalação na União e de outras vias legais para obtenção de proteção na União;
 
-b) Apoiar a transferência de um Estado-Membro para outro de requerentes ou beneficiários de proteção internacional de um Estado-Membro para outro.
+b) Apoiar a transferência de um Estado-Membro para outro de requerentes ou beneficiários de proteção internacional de um Estado-Membro para outro;
+
+c) Apoiar ações de solidariedade, em conformidade com o âmbito do apoio previsto no anexo III.

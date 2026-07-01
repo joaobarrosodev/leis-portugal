@@ -8,4 +8,4 @@
 
 4. A comissão de avaliação das propostas a que se refere o artigo 150.º do Regulamento Financeiro pode ser composta por peritos externos.
 
-5. As contribuições para um mecanismo de seguro mútuo podem cobrir os riscos associados à recuperação de fundos devidos pelos destinatários e são consideradas garantia suficiente nos termos do Regulamento Financeiro. Aplica-se o disposto no artigo 37.º, n.º 7, do Regulamento (UE) 2021/695 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0006)).
+5. As contribuições para um mecanismo de seguro mútuo podem cobrir os riscos associados à recuperação de fundos devidos pelos destinatários e são consideradas garantia suficiente nos termos do Regulamento Financeiro. Aplica-se o disposto no artigo 37.º, n.º 7, do Regulamento (UE) 2021/695 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e65d382f-53de-11f1-b3e2-01aa75ed71a1.0020.02/DOC_1#E0004)).

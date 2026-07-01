@@ -1,19 +1,23 @@
 ###### Artigo 20.º — Recursos para a transferência de requerentes ou beneficiários de proteção internacional
 
-1. Os Estados-Membros recebem, para além da sua dotação nos termos do artigo 13.º, n.º 1, do presente regulamento, um montante adicional de 10 000 euros por cada requerente de proteção internacional transferido de outro Estado-Membro nos termos do artigo 17.º do Regulamento (UE) n.º 604/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b098b0dd-2d8d-11ef-a61b-01aa75ed71a1.0020.02/DOC_1#E0005)) ou em resultado de formas semelhantes de recolocação.
+1.
 
-2. Se for caso disso, os Estados-Membros podem também ser elegíveis para receber os montantes a que se refere o n.º 1 do presente artigo por cada membro da família das pessoas referidas nesse número, desde que esses membros da família tenham sido transferidos para preservar a unidade da família, nos termos do artigo 17.º do Regulamento (UE) n.º 604/2013, ou em resultado de formas semelhantes de recolocação.
+Para além das suas dotações calculadas em conformidade com o artigo 13.º, n.º 1, alínea a), do presente regulamento, um Estado-Membro recebe um montante de:
 
-3. Para além da sua dotação calculada nos termos do artigo 13.º, n.º 1, os Estados-Membros recebem um montante adicional de 10 000 euros por cada beneficiário de proteção internacional transferido de outro Estado-Membro.
+a) 10 000 EUR por cada requerente de proteção internacional pelo qual esse Estado-Membro se torne responsável em resultado da recolocação nos termos dos artigos 67.º e 68.º do Regulamento (UE) 2024/1351;
 
-4. Se for caso disso, os Estados-Membros podem também ser elegíveis para receber os montantes relativos a membros da família das pessoas referidas no n.º 3, se essas pessoas forem transferidas para preservar a unidade da família.
+b) 10 000 EUR por cada beneficiário de proteção internacional recolocado para esse Estado-Membro nos termos dos artigos 67.º e 68.º do Regulamento (UE) 2024/1351.
 
-5. Os Estados-Membros que cobrem os custos das transferências a que se referem os n.^os^ 1 a 4 recebem uma contribuição de 500 euros por cada requerente ou beneficiário de proteção internacional transferido para outro Estado-Membro.
+Os montantes referidos no primeiro parágrafo, alíneas a) e b), são aumentados para 12 000 EUR por cada requerente de proteção internacional ou beneficiário de proteção internacional, respetivamente, que seja um menor não acompanhado recolocado para esse Estado-Membro nos termos dos artigos 67.º e 68.º do Regulamento (UE) 2024/1351.
 
-6. Os montantes indicados no presente artigo revestem a forma de financiamento não associado aos custos, nos termos do artigo 125.º do Regulamento Financeiro.
+2. Os Estados-Membros que cobrem os custos das transferências a que se refere o n.º 1 recebem uma contribuição de 500 EUR por cada requerente de proteção internacional ou beneficiário de proteção internacional transferido para outro Estado-Membro.
 
-7. Os montantes indicados nos n.^os^ 1 a 5 do presente artigo são atribuídos ao programa do Estado-Membro, desde que a pessoa em relação à qual o montante é atribuído tenha sido efetivamente transferida para um Estado-Membro ou registada como requerente no Estado-Membro responsável nos termos do Regulamento (UE) n.º 604/2013, consoante aplicável. Esses montantes não podem ser utilizados para outras ações do programa do Estado-Membro, exceto em circunstâncias devidamente justificadas e conforme aprovado pela Comissão mediante alteração desse programa.
+3. O Estado-Membro que cobre os custos das transferências a que se refere o artigo 36.º, n.º 1, alíneas a), b) ou c), do Regulamento (UE) 2024/1351, efetuadas em conformidade com o artigo 46.º do mesmo regulamento, recebe uma contribuição de 500 EUR por cada requerente de proteção internacional transferido para outro Estado-Membro.
 
-8. Para efeitos de controlo e auditoria, os Estados-Membros conservam as informações necessárias à identificação correta das pessoas transferidas, bem como a data da sua transferência.
+4. Os montantes indicados nos n.^os^ 1 a 3 do presente artigo são atribuídos ao programa do Estado-Membro, desde que a pessoa em relação à qual o montante é atribuído tenha sido efetivamente transferida para esse Estado-Membro ou registada como requerente no Estado-Membro responsável nos termos do Regulamento (UE) 2024/1351, conforme aplicável. Esses montantes não podem ser utilizados para outras ações do programa do Estado-Membro, exceto em circunstâncias devidamente justificadas e conforme aprovado pela Comissão, mediante alteração desse programa.
 
-9. A fim de ter em conta as taxas de inflação atuais, desenvolvimentos pertinentes no domínio da recolocação e outros fatores que possam otimizar a utilização do incentivo financeiro constituído pelos montantes referidos nos n.^os^ 1, 3 e 5 do presente artigo, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 37.º, para ajustar, se necessário, e dentro dos limites dos recursos disponíveis, esses montantes.
+5. Os montantes indicados no presente artigo devem revestir a forma de financiamento não associado aos custos, em conformidade com o artigo 125.º do Regulamento Financeiro.
+
+6. Para efeitos de controlo e auditoria, os Estados-Membros devem manter as informações necessárias à identificação correta das pessoas transferidas, bem como da data da sua transferência.
+
+7. Para ter em conta as taxas de inflação correntes, a evolução no domínio da recolocação, bem como outros fatores que possam otimizar a utilização do incentivo financeiro constituído pelos montantes referidos nos n.^os^ 1, 2 e 3 do presente artigo, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 37.º, para ajustar, se necessário, e dentro dos limites dos recursos disponíveis, esses montantes.
