@@ -16,4 +16,6 @@ e) A remuneração da atividade de gestão de garantias no âmbito do SEN;
 
 f) Os mecanismos de auditoria a realizar ao gestor de garantias.
 
-3 - A regulamentação prevista no presente artigo pode ainda conter disposições cautelares complementares visando evitar ou mitigar os riscos para o SEN, bem como mecanismos de regulação assimétrica que assegurem a promoção da concorrência.
+3 - A regulamentação prevista no presente artigo pode, ainda, conter disposições cautelares complementares visando evitar ou mitigar os riscos para o SEN, bem como mecanismos de regulação assimétrica que assegurem a promoção da concorrência e condições propícias para garantir a acessibilidade dos produtos de cobertura às comunidades de cidadãos para a energia e às CER.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

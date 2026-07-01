@@ -8,6 +8,10 @@ b) Aos produtores de eletricidade que beneficiem de regimes de remuneração gar
 
 c) Aos autoconsumidores que injetem a energia excedentária na RESP.
 
-2 - Nos casos referidos nas alíneas a) e c) do número anterior, a aquisição de eletricidade pelo agregador de último recurso ocorre quando não exista oferta de agregadores de eletricidade em regime de mercado ou quando o agregador tenha ficado impedido de exercer a atividade de agregador de eletricidade, aplicando-se as tarifas de referência definidas pela ERSE.
+2 - Nos casos referidos nas alíneas a) e c) do número anterior, a aquisição de eletricidade pelo agregador de último recurso ocorre a produtores de eletricidade ou autoconsumidores que não tenham contratualizado com um agregador registado a aquisição de eletricidade.
 
-3 - Nos casos previstos no número anterior, os produtores de eletricidade a partir de fontes de energia renováveis e os autoconsumidores devem, no prazo máximo de quatro meses, contratualizar com um agregador registado a aquisição de eletricidade, de acordo com regras definidas na regulamentação da ERSE.
+3 - Nos casos previstos no número anterior, os produtores de eletricidade a partir de fontes de energia renováveis e os autoconsumidores devem, no prazo máximo de seis meses, contratualizar com um agregador registado a aquisição de eletricidade, de acordo com regras definidas na regulamentação da ERSE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 29/2026 - Diário da República n.º 119/2026, Série I de 2026-06-23](https://diariodarepublica.pt/dr/detalhe/lei/29-2026-1135578391), em vigor a partir de 2026-07-01.

@@ -1,12 +1,14 @@
 ###### Artigo 189.º — Comunidades de energia renovável
 
-1 - A CER é uma pessoa coletiva constituída nos termos do presente decreto-lei, mediante adesão aberta e voluntária dos seus membros, sócios ou acionistas, os quais podem ser pessoas singulares ou coletivas, de natureza pública ou privada, incluindo, nomeadamente, pequenas e médias empresas ou autarquias locais, por estes controlada e que, cumulativamente:
+1 - A CER é uma pessoa coletiva autónoma, constituída nos termos do presente decreto-lei, mediante adesão aberta e voluntária dos seus membros, sócios ou acionistas, os quais podem ser pessoas singulares ou coletivas, de natureza pública ou privada, incluindo, nomeadamente, autarquias locais ou pequenas e médias empresas, por estes controlada e que, cumulativamente:
 
-a) Os membros ou participantes estejam localizados na proximidade dos projetos de energia renovável ou desenvolvam atividades relacionadas com os projetos de energia renovável da respetiva comunidade de energia, incluindo necessariamente UPAC;
+a) Os membros ou participantes estejam localizados na proximidade dos projetos de energia renovável;
 
-b) Os referidos projetos sejam detidos e desenvolvidos pela CER ou por terceiros, desde que em benefício e ao serviço daquela;
+b) Os referidos projetos sejam detidos e desenvolvidos pela CER;
 
-c) A CER tenha por objetivo principal propiciar aos membros ou às localidades onde opera a comunidade benefícios ambientais, económicos e sociais em vez de lucros financeiros.
+c) A CER tenha por objetivo principal propiciar aos membros ou às localidades onde opera a comunidade benefícios ambientais, económicos e sociais em vez de lucros financeiros;
+
+d) A participação na CER não constitua a principal atividade comercial ou profissional dos seus membros ou participantes.
 
 2 - As CER têm a faculdade de:
 
@@ -25,3 +27,5 @@ c) Aceder a todos os mercados de energia, incluindo de serviços de sistema, tan
 6 - A CER deve admitir a saída de qualquer dos seus participantes, sob condição do cumprimento das obrigações a que esteja vinculado.
 
 7 - As CER podem, para além dos modos de partilha previstos no n.º 2 do artigo 87.º, proceder à partilha de energia através de recurso a sistemas específicos de gestão dinâmica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

@@ -66,4 +66,8 @@ c) Os padrões de segurança para planeamento da RNT e demais exigências técni
 
 d) O planeamento das redes com que se interliga, nomeadamente com a rede de distribuição em MT e AT e com as redes de sistemas vizinhos;
 
-e) As solicitações de reforço de capacidade de entrega e de painéis de ligação formuladas pelo operador da RND, o planeamento da rede de distribuição em AT e MT e a capacidade de injeção atribuída, bem como outros pedidos de ligação à rede de centros eletroprodutores.
+e) As solicitações de reforço de capacidade de entrega e de painéis de ligação formuladas pelo operador da RND, o planeamento da rede de distribuição em AT e MT e a capacidade de injeção atribuída, bem como outros pedidos de ligação à rede de centros eletroprodutores;
+
+f) Uma análise da RNT no quadro da sua segurança operacional, com a definição de medidas preventivas e corretivas destinadas a assegurar a sua estabilidade operacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

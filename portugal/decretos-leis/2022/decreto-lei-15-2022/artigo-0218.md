@@ -6,4 +6,8 @@
 
 3 - É criada uma ZLT, a localizar no Perímetro de Rega do Mira, destinada ao estabelecimento de projetos de inovação e desenvolvimento no âmbito da compatibilização do uso do solo para ambas as atividades, agrícola e de produção de eletricidade, que permita gerar sinergias entre ambas as atividades
 
-4 - A delimitação da ZLT referida no número anterior é efetuada por portaria dos membros do Governo responsáveis pelas áreas da energia e da agricultura, mediante proposta apresentada conjuntamente pela DGEG e pela Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR) e elaborada em colaboração com os operadores da RNT e da RND.
+4 - Nos termos do número anterior, admite-se a extensão da referida ZLT e a criação de outras ZLT em outras áreas com aptidão para as atividades agrícolas.
+
+5 - A delimitação da ZLT referida nos n.ºs 3 e 4 é efetuada por portaria dos membros do Governo responsáveis pelas áreas da energia e da agricultura, mediante proposta apresentada conjuntamente pela DGEG e pela Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR) e elaborada em colaboração com os operadores da RNT e da RND.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

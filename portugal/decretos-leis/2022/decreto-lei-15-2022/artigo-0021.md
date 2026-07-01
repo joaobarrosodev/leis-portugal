@@ -16,8 +16,10 @@ c) Os encargos, plano de pagamentos e plano de apresentação e liberação de g
 
 5 - O valor definitivo a suportar pelo interessado corresponde ao valor final a apurar após a conclusão de todos os trabalhos, devendo, com a celebração do acordo, efetuar-se o pagamento do valor correspondente a 5 % do orçamento apresentado pelo operador de rede, sendo caucionado o remanescente do valor que é posteriormente liberado em função do cumprimento do plano de pagamentos acordado.
 
-6 - Compete à DGEG, a pedido do interessado e após parecer da Entidade Reguladora dos Serviços Energéticos (ERSE), arbitrar os valores da comparticipação devida pelos interessados quando sobre aqueles não haja acordo entre as partes.
+6 - Compete à ERSE, a pedido do interessado, arbitrar os valores da comparticipação devida pelos interessados quando sobre aqueles não haja acordo entre as partes.
 
 7 - Os centros eletroprodutores, as UPAC e as instalações de armazenamento que tenham obtido título de reserva de capacidade de injeção na RESP na modalidade de acordo entre o interessado e o operador de rede estão isentos de pagamento do encargo para comparticipação dos reforços de rede, nos termos definidos regulamentarmente pela ERSE.
 
 8 - As infraestruturas construídas ou reforçadas ao abrigo de acordo integram-se, através da entrega em espécie e sem necessidade de qualquer formalidade, no domínio público do concedente e no objeto da concessão não podendo ser consideradas como ativo a remunerar na parte correspondente ao custo suportado pelo requerente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

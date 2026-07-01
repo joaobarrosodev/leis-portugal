@@ -1,6 +1,6 @@
 ###### Artigo 84.º — Entidades instaladoras de unidade de produção para autoconsumo
 
-1 - A instalação de UPAC com potência instalada superior a 700 W é obrigatoriamente executada por entidade instaladora de instalações elétricas de serviço particular ou técnicos responsáveis pela execução de instalações elétricas, nos termos da Lei n.º 14/2015, de 16 de fevereiro, e do Decreto-Lei n.º 96/2017, de 10 de agosto, ambos na sua redação atual.
+1 - A instalação de UPAC com potência instalada superior a 800 W é obrigatoriamente executada por entidade instaladora de instalações elétricas de serviço particular ou técnicos responsáveis pela execução de instalações elétricas, nos termos da Lei n.º 14/2015, de 16 de fevereiro, e do Decreto-Lei n.º 96/2017, de 10 de agosto.
 
 2 - Excetua-se do disposto no número anterior a UPAC composta por equipamentos que não careçam de instalação, desde que se encontrem certificados nos termos do disposto nos n.os 2 e seguintes do artigo 96.º e disponham de capacidade instalada inferior a 1,5 kW.
 
@@ -11,3 +11,5 @@
 5 - A instalação pode ser efetuada previamente à realização de contrato de fornecimento definitivo de energia elétrica da IU.
 
 6 - A entidade instaladora deve declarar na plataforma eletrónica prevista no artigo 15.º as UPAC instaladas, indicando a potência instalada, a tecnologia utilizada e a freguesia e concelho de localização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

@@ -1,6 +1,6 @@
 ###### Artigo 275.º — Taxas administrativas
 
-1 - Pelos atos previstos no presente decreto-lei relativos aos procedimentos de controlo prévio, respetivas alterações ou averbamentos, a autorizações e a licenças, registos e concessões são devidas taxas, a estabelecer por portaria do membro do Governo responsável pela área da energia.
+1 - Pelos atos previstos no presente decreto-lei relativos aos procedimentos de controlo prévio, respetivas alterações ou averbamentos, a autorizações e a licenças, registos e concessões são devidas taxas, a estabelecer por portaria dos membros do Governo responsáveis pelas áreas das finanças e da energia, com base nos princípios da transparência e da proporcionalidade.
 
 2 - Pelo procedimento de controlo prévio de registo e respetivos averbamentos, bem como pelo registo de comercializadores, são devidas taxas, que constituem receita própria da DGEG.
 
@@ -13,3 +13,5 @@
 6 - A entrega da certidão de dívida é efetuada através da plataforma eletrónica da AT, no Portal das Finanças, ou por via eletrónica.
 
 7 - O processo de execução fiscal tem por base certidão emitida pela entidade competente, com valor de título executivo, da qual constam os elementos referidos no artigo 163.º do CPPT.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

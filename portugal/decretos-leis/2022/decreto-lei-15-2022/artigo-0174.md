@@ -6,4 +6,6 @@
 
 3 - A atividade de emissão de garantias de origem abrange o território nacional continental.
 
-4 - O modo de exercício das funções da EEGO e o procedimento aplicável ao registo dos produtores consta de um manual de procedimentos elaborado pela EEGO e aprovado pela ERSE no prazo de 90 dias após a atribuição da licença prevista no artigo seguinte.
+4 - O modo de exercício das funções da EEGO e o procedimento aplicável ao registo dos produtores consta de um manual de procedimentos por esta elaborado, cumprindo com os requisitos da norma CEN-EN 16325, e aprovado pela ERSE no prazo de 90 dias após a atribuição da licença prevista no artigo seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

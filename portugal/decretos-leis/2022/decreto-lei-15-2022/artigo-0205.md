@@ -12,7 +12,7 @@ d) Salvaguardar o equilíbrio económico-financeiro das atividades reguladas e a
 
 e) Garantir que os operadores das redes do SEN recebem incentivos adequados para aumentar a eficiência das redes, promover a integração do mercado e contribuir para a descarbonização e inovação do setor;
 
-f) Garantir que os clientes beneficiam do funcionamento eficiente do mercado, através da promoção de uma concorrência efetiva e da garantia de proteção dos consumidores;
+f) Garantir que os clientes beneficiam do funcionamento eficiente do mercado, através da promoção de uma concorrência efetiva e da garantia de proteção dos consumidores, incluindo a monitorização da eliminação de obstáculos e restrições injustificados ao fomento do autoconsumo, da partilha de energia, das CER e das comunidades de cidadãos para a energia;
 
 g) Contribuir para alcançar padrões elevados de serviço universal do abastecimento de eletricidade, para a proteção dos clientes finais economicamente vulneráveis e para a mudança de comercializador;
 
@@ -23,3 +23,5 @@ i) Garantir o acesso dos utilizadores das redes elétricas;
 j) Estabelecer quadros específicos para o desenvolvimento de regimes piloto de inovação e desenvolvimento no âmbito das atividades previstas no presente decreto-lei;
 
 k) Promover uma progressiva integração do SEN e do SNG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

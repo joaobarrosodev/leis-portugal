@@ -34,13 +34,19 @@
 
 [Artigo 13.º — Caução](artigo-0013.md)
 
-[Artigo 14.º — Prazos para pedido e para emissão da licença de produção e da licença de exploração](artigo-0014.md)
+[Artigo 14 — Prazos para pedido e para emissão da licença de produção e da licença de exploração](artigo-0014.md)
+
+[Artigo 14.º-A — Comunicação da receção e reconhecimento da completude do pedido de controlo prévio](artigo-0014-a.md)
+
+[Artigo 14.º-B — Deferimento tácito em procedimentos de controlo prévio de energias renováveis](artigo-0014-b.md)
 
 [Artigo 15.º — Plataforma eletrónica](artigo-0015.md)
 
 [Artigo 16.º — Gestor do procedimento](artigo-0016.md)
 
-[Artigo 17.º — Regime remuneratório](artigo-0017.md)
+[Artigo 17 — Regime remuneratório](artigo-0017.md)
+
+[Artigo 17.º-A — Participação e envolvimento do público nos projetos de energias renováveis](artigo-0017-a.md)
 
 #### Secção II — Títulos de reserva de capacidade de injeção na Rede Elétrica de Serviço Público
 
@@ -92,17 +98,33 @@
 
 [Artigo 37.º — Cessação dos efeitos da licença de produção](artigo-0037.md)
 
-[Artigo 38.º — Caducidade da licença de produção](artigo-0038.md)
+[Artigo 38 — Caducidade da licença de produção](artigo-0038.md)
 
 [Artigo 39.º — Revogação da licença de produção](artigo-0039.md)
 
 [Artigo 40.º — Plano de encerramento](artigo-0040.md)
 
-#### Secção VII — Articulação com regimes específicos
+#### Secção VII — Zonas de aceleração da implantação de energia renovável
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
+
+[Artigo 40.º-A — Zonas de aceleração da implantação de energia renovável](artigo-0040-a.md)
+
+[Artigo 40.º-B — Critérios de definição das zonas de aceleração da implantação de energia renovável](artigo-0040-b.md)
+
+[Artigo 40.º-C — Elaboração do programa setorial](artigo-0040-c.md)
+
+[Artigo 40.º-D — Comissão consultiva](artigo-0040-d.md)
+
+#### Secção VIII — Articulação com regimes específicos
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 41.º — Salvaguarda de regimes jurídicos setoriais](artigo-0041.md)
 
 [Artigo 42.º — Apreciação prévia e decisão de sujeição a avaliação de impacte ambiental no âmbito do procedimento de atribuição de licença de produção](artigo-0042.md)
+
+[Artigo 42.º-A — Apreciação da conformidade ambiental dos projetos localizados em zonas de aceleração da implantação de energia renovável](artigo-0042-a.md)
 
 [Artigo 43.º — Procedimento de avaliação de impacte ambiental no âmbito de alteração da licença de produção](artigo-0043.md)
 
@@ -120,17 +142,23 @@
 
 [Artigo 50.º — Regime jurídico da reserva agrícola nacional](artigo-0050.md)
 
-#### Secção VIII — Acesso e ligação à rede elétrica de serviço público
+#### Secção IX — Acesso e ligação à rede elétrica de serviço público
 
-[Artigo 51.º — Princípios aplicáveis à receção de eletricidade pela rede elétrica de serviço público](artigo-0051.md)
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
+
+[Artigo 51 — Princípios aplicáveis à receção de eletricidade pela rede elétrica de serviço público](artigo-0051.md)
 
 [Artigo 52.º — Acesso e funcionamento das redes](artigo-0052.md)
+
+[Artigo 52.º-A — Acesso com restrições](artigo-0052-a.md)
 
 [Artigo 53.º — Encargos com os investimentos](artigo-0053.md)
 
 [Artigo 54.º — Ligação às redes](artigo-0054.md)
 
-#### Secção IX — Registo prévio
+#### Secção X — Registo prévio
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 55.º — Procedimento de registo prévio](artigo-0055.md)
 
@@ -140,7 +168,9 @@
 
 [Artigo 58.º — Cessação do registo](artigo-0058.md)
 
-#### Secção X — Comunicação prévia
+#### Secção XI — Comunicação prévia
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 59.º — Procedimento de comunicação prévia](artigo-0059.md)
 
@@ -148,7 +178,9 @@
 
 [Artigo 61.º — Cessação dos efeitos da comunicação prévia](artigo-0061.md)
 
-#### Secção XI — Sobre-equipamento, reequipamento, híbridos e hibridização
+#### Secção XII — Sobre-equipamento, reequipamento, híbridos e hibridização
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 62.º — Procedimento de controlo prévio](artigo-0062.md)
 
@@ -186,17 +218,21 @@
 
 [Artigo 76.º — Cessação dos títulos de controlo prévio na hibridização](artigo-0076.md)
 
-[Artigo 77.º — Obrigação de injeção prioritária na rede elétrica de serviço público](artigo-0077.md)
+[Artigo 77 — Obrigação de injeção prioritária na rede elétrica de serviço público](artigo-0077.md)
 
 [Artigo 78.º — Transmissão do título de controlo prévio emitido no âmbito da hibridização](artigo-0078.md)
 
-#### Secção XII — Armazenamento
+#### Secção XIII — Armazenamento
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 79.º — Procedimento de controlo prévio](artigo-0079.md)
 
 [Artigo 80.º — Serviços de sistema](artigo-0080.md)
 
-#### Secção XIII — Produção para autoconsumo
+#### Secção XIV — Produção para autoconsumo
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 81.º — Procedimento de controlo prévio da produção para autoconsumo](artigo-0081.md)
 
@@ -212,15 +248,25 @@
 
 [Artigo 86.º — Autoconsumo coletivo](artigo-0086.md)
 
+[Artigo 86.º-A — Princípios orientadores do autoconsumo coletivo](artigo-0086-a.md)
+
 [Artigo 87.º — Partilha de energia](artigo-0087.md)
 
 [Artigo 88.º — Direitos e deveres do autoconsumidor](artigo-0088.md)
+
+[Artigo 88.º-A — Direitos e deveres do operador de rede](artigo-0088-a.md)
+
+[Artigo 88.º-B — Direitos e deveres da entidade gestora do autoconsumo coletivo](artigo-0088-b.md)
+
+[Artigo 88.º-C — Competências da Direção-Geral de Energia e Geologia](artigo-0088-c.md)
 
 [Artigo 89.º — Autofaturação e comunicação](artigo-0089.md)
 
 [Artigo 90.º — Divulgação de informação e apoio](artigo-0090.md)
 
-#### Secção XIV — Equipamentos e contagem
+#### Secção XV — Equipamentos e contagem
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 91.º — Equipamentos e regras técnicas de medição](artigo-0091.md)
 
@@ -234,7 +280,9 @@
 
 [Artigo 96.º — Controlo de certificação de equipamentos a instalar em unidade de produção para autoconsumo](artigo-0096.md)
 
-#### Secção XV — Responsabilidade pelo exercício de atividades de produção, armazenamento e autoconsumo
+#### Secção XVI — Responsabilidade pelo exercício de atividades de produção, armazenamento e autoconsumo
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 97.º — Responsabilidade civil e criminal](artigo-0097.md)
 
@@ -242,11 +290,15 @@
 
 [Artigo 99.º — Participação de desastres e acidentes](artigo-0099.md)
 
-#### Secção XVI — Garantia do abastecimento e situações de emergência
+#### Secção XVII — Garantia do abastecimento e situações de emergência
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
 
 [Artigo 100.º — Mecanismos de capacidade](artigo-0100.md)
 
 [Artigo 101.º — Crise energética e medidas de emergência](artigo-0101.md)
+
+[Artigo 101.º-A — Crise de preços na eletricidade](artigo-0101-a.md)
 
 [Artigo 102.º — Verificação da disponibilidade](artigo-0102.md)
 
@@ -349,6 +401,8 @@
 [Artigo 135.º — Procedimento para o registo de comercialização](artigo-0135.md)
 
 [Artigo 136.º — Direitos e deveres dos comercializadores de eletricidade](artigo-0136.md)
+
+[Artigo 136.º-A — Gestão de riscos dos comercializadores de eletricidade](artigo-0136-a.md)
 
 [Artigo 137.º — Suspensão, extinção e transmissão do registo de comercialização](artigo-0137.md)
 
@@ -491,6 +545,8 @@
 [Artigo 184.º — Direito à informação sobre tarifas e preços](artigo-0184.md)
 
 [Artigo 185.º — Reclamações e resolução extrajudicial de conflitos](artigo-0185.md)
+
+[Artigo 185.º-A — Planos de pagamento](artigo-0185-a.md)
 
 [Artigo 186.º — Clientes finais economicamente vulneráveis](artigo-0186.md)
 
@@ -788,7 +844,7 @@
 
 [Assinatura](assinatura.md)
 
-[ANEXO I — [a que se referem os n.os 1 e 2 do artigo 24.º, a alínea b) do n.º 5 do artigo 25.º, a alínea e) do n.º 3 do artigo 33.º, o n.º 2 do artigo 35.º, o n.º 1 do artigo 43.º e o artigo 222.º]](anexo-i/anexo.md)
+[Anexo I — [a que se referem os n.ºs 1 e 2 do artigo 24.º, a alínea b) do n.º 5 do artigo 25.º, a alínea e) do n.º 3 do artigo 33.º, o n.º 2 do artigo 35.º, o n.º 1 do artigo 43.º e o artigo 222.º]](anexo-i/anexo.md)
 
 [ANEXO II — Bases da concessão da rede nacional de transporte de eletricidade](anexo-ii/anexo.md)
 

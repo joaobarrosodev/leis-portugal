@@ -43,3 +43,9 @@ g) Permitir e facilitar o acesso às UPAC ao pessoal técnico das entidades refe
 h) Assegurar que os equipamentos de produção instalados se encontram certificados;
 
 i) Cessada a atividade de autoconsumo, adotar os procedimentos necessários para a remoção da UPAC, demais sistemas de gestão, equipamentos e instalações auxiliares, quando existam.
+
+3 - A UPAC pode ser propriedade de terceiros ou gerida por terceiros, desde que os terceiros se encontrem, mediante acordo, sujeitos às instruções do autoconsumidor, sendo este último o responsável pelos processos associados ao setor elétrico, enquanto utilizador da rede.
+
+4 - A propriedade ou a gestão da instalação nos termos do número anterior não implica a qualificação dos terceiros como autoconsumidores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

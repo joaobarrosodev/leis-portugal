@@ -9,3 +9,7 @@
 4 - No prazo de cinco dias a contar da data da apresentação do pedido e até à entrada em funcionamento da plataforma eletrónica referida no artigo anterior, a DGEG informa o interessado sobre o gestor do respetivo procedimento.
 
 5 - A substituição do gestor de procedimento é notificada ao interessado.
+
+6 - Nos procedimentos de controlo prévio de projetos de energias renováveis, o gestor de procedimento acompanha todos os procedimentos aplicáveis ao projeto, servindo como ponto único de contacto do requerente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.

@@ -10,7 +10,7 @@ b) A rejeição liminar quando, da análise dos elementos instrutórios, resulta
 
 3 - A falta de apresentação dos elementos solicitados ou a sua apresentação deficiente implica o indeferimento do pedido, a proferir no prazo de 10 dias contados do final do prazo para apresentação dos elementos adicionais.
 
-4 - Previamente à rejeição liminar e ao indeferimento da pretensão, a DGEG promove a audição do requerente, nos termos previstos no CPA.
+4 - Previamente ao indeferimento da pretensão, a DGEG promove a audição do requerente, nos termos previstos no CPA.
 
 5 - Não ocorrendo rejeição liminar nem indeferimento nos termos e prazos previstos nos números anteriores, presume-se que o requerimento se encontra corretamente instruído, incumbindo à entidade licenciadora, no prazo de cinco dias após a decisão, expressa ou tácita, das questões de ordem formal ou processual:
 
@@ -25,3 +25,5 @@ c) Promover a consulta do operador da RESP e, quando se justifique, do gestor gl
 7 - A entidade consultada dispõe de cinco dias após a receção do pedido para pedir, por uma única vez, elementos adicionais, que lhe devem ser fornecidos no prazo máximo de 15 dias, durante o qual o prazo referido no número anterior se suspende.
 
 8 - A falta de emissão do parecer no prazo estabelecido no n.º 6 equivale a não oposição ao provimento do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2026 - Diário da República n.º 123/2026, Série I de 2026-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687), em vigor a partir de 2026-08-28.
