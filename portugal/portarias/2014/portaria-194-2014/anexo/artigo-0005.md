@@ -6,4 +6,6 @@
 
 3 - A Comissão Nacional para os Centros de Referência apresenta ao membro do Governo responsável pela área da saúde, com base na apreciação do relatório referido no número anterior e nas situações em que se justifique, proposta fundamentada de cessação do reconhecimento de um Centro de Referência, para efeitos do disposto no n.º 3 do artigo 7.º da Portaria n.º 194/2014, de 30 de setembro.
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 282/2026/1 - Diário da República n.º 124/2026, Série I de 2026-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/282-2026-1140260277), em vigor a partir de 2026-07-01.
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 195/2016 - Diário da República n.º 137/2016, Série I de 2016-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/195-2016-74967223), em vigor a partir de 2016-07-20

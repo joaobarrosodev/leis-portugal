@@ -28,6 +28,8 @@
 
 [Artigo 13.º — Modelo de Referenciação Hospitalar do Serviço Nacional de Saúde](artigo-0013.md)
 
+[Artigo 13.º-A — Modelo de financiamento e governança dos Centros de Referência](artigo-0013-a.md)
+
 [Artigo 14.º — Norma transitória](artigo-0014.md)
 
 [Assinatura](assinatura.md)

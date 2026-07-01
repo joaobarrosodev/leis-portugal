@@ -2,7 +2,7 @@
 
 1 - O processo de reconhecimento dos Centros de Referência obedece às seguintes etapas:
 
-a) Elaboração, com periocidade anual, de diagnóstico de situação e das necessidades das áreas de intervenção, patologias, técnicas ou procedimentos de elevada especialização em que devem ser reconhecidos Centros de Referência;
+a) Elaboração, com periodicidade definida pela Comissão Nacional para os Centros de Referência em articulação com o membro do Governo responsável pela área da saúde, de diagnóstico de situação e das necessidades das áreas de intervenção, patologias, técnicas ou procedimentos de elevada especialização em que devem ser reconhecidos Centros de Referência;
 
 b) Aprovação, pelo membro do Governo responsável pela área da Saúde, das áreas prioritárias, patologias, técnicas ou procedimentos de elevada especialização em que devem ser reconhecidos Centros de Referência;
 
@@ -13,3 +13,5 @@ d) Processo público, objetivo e transparente de candidatura de serviços, unida
 e) Reconhecimento de Centro de Referência.
 
 2 - O processo de candidatura à obtenção de reconhecimento como Centro de Referência é definido no regulamento em anexo à presente Portaria e que dela faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 282/2026/1 - Diário da República n.º 124/2026, Série I de 2026-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/282-2026-1140260277), em vigor a partir de 2026-07-01.
