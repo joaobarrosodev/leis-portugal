@@ -1,5 +1,5 @@
-###### Artigo 55.º — Decisões susceptíveis de recurso
+###### Artigo 55.º — Decisões suscetíveis de recurso
 
-1. As decisões dos examinadores, da Administração de Marcas, Desenhos e Modelos e Divisão Jurídica e da Divisão de Anulação são susceptíveis de recurso. O recurso tem efeito suspensivo.
+1. São suscetíveis de recurso as decisões do Instituto referidas no artigo 102.º, alíneas a), b), e c).
 
-2. Uma decisão que não ponha termo ao processo em relação a uma das partes só pode ser objecto de recurso juntamente com a decisão final, salvo se a referida decisão previr a possibilidade de recurso independente.
+2. Os artigos 66.º a 72.º do Regulamento (UE) 2017/1001 são aplicáveis aos recursos tratados pelas Câmaras de Recurso ao abrigo do presente regulamento, salvo disposição em contrário do presente regulamento.

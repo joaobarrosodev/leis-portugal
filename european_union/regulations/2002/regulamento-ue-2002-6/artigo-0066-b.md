@@ -1,0 +1,3 @@
+###### Artigo 66.º-B — Notificação da perda de direitos
+
+Se o Instituto considerar que do presente regulamento, ou dos atos adotados nos termos do presente regulamento, resulta uma perda de direitos sem que tenha sido tomada qualquer decisão, comunica essa constatação aos interessados nos termos do artigo 66.º. Os interessados podem solicitar que seja tomada uma decisão sobre a questão no prazo de dois meses a contar da notificação, se considerarem que a conclusão do Instituto é incorreta. O Instituto só adota uma tal decisão em caso de desacordo com os requerentes. Se não for esse o caso, o Instituto modifica a sua constatação e informa os requerentes da sua decisão.

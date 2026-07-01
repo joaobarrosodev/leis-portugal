@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Efeitos da declaração de nulidade
 
-1. Considera-se que um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** declarado nulo não produziu, desde o início, os efeitos previstos no presente regulamento.
+1. Considera-se que um desenho ou modelo da UE declarado inválido não produziu, desde o início, os efeitos previstos no presente regulamento.
 
 2.
 

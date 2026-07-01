@@ -1,11 +1,19 @@
-###### Artigo 32.º — Licenças
+###### Artigo 32.º — Licença
 
-1. Um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** pode ser objecto de licenças para a totalidade ou parte da Comunidade. As licenças podem ser exclusivas ou não exclusivas.
+1. Um desenho ou modelo da UE pode ser objeto de licença para a totalidade ou parte da União. As licenças podem ser exclusivas ou não exclusivas.
 
-2. Sem prejuízo de eventuais acções baseadas no direito do contrato, o titular pode invocar os direitos conferidos pelo [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** em oposição a um licenciado que infrinja qualquer cláusula do contrato de licença relativamente ao respectivo prazo de validade, à forma como o desenho ou modelo pode ser utilizado, ao leque de produtos para os quais a licença é concedida e à qualidade dos produtos fabricados pelo licenciado.
+2.
 
-3. Sem prejuízo do disposto no contrato de licença, o licenciado só pode instaurar um processo por infracção de um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** se o respectivo titular para tal der o seu consentimento. No entanto, o titular de uma licença exclusiva pode instaurar um processo deste tipo, se o titular do [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄**, após ter sido notificado nesse sentido, não instaurar ele próprio um processo por infracção dentro de um prazo razoável.
+O titular pode invocar os direitos conferidos pelo desenho ou modelo da UE perante um titular da licença que infrinja uma das cláusulas do contrato de licença no que respeite:
 
-4. O licenciado pode, para efeitos de obtenção de uma indemnização pelos danos por si sofridos, intervir num processo por infracção intentado pelo titular do [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄**.
+a) Ao prazo de validade da licença;
 
-5. A pedido de uma das partes, no caso de um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado, a concessão ou a transmissão de uma licença relativa a esse desenho ou modelo será inscrita no registo e publicada.
+b) À forma como o desenho ou modelo pode ser utilizado;
+
+c) A gama de produtos para os quais a licença é concedida;
+
+d) À qualidade dos produtos fabricados pelo titular da licença ao abrigo da licença.
+
+3. Salvo indicação em contrário no contrato de licença, o titular da licença só pode instaurar um processo de infração de um desenho ou modelo da UE com o consentimento do titular do mesmo. Todavia, o titular de uma licença exclusiva pode instaurar esse processo se, após notificação, o titular do desenho ou modelo da UE não instaurar um processo de infração dentro de um prazo adequado.
+
+4. Qualquer titular de uma licença pode intervir no processo de infração instaurado pelo titular do desenho ou modelo da UE a fim de obter reparação do seu prejuízo.

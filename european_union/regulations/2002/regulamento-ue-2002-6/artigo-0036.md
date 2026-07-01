@@ -28,6 +28,6 @@ e) A menção do criador ou da equipa de criadores, ou uma declaração da respo
 
 4. O pedido dá lugar ao pagamento de uma taxa de depósito. Sempre que seja depositado um pedido de adiamento nos termos do n.º 3, alínea b), fica sujeito ao pagamento de uma taxa adicional de adiamento da publicação.
 
-5. O pedido deve satisfazer as condições definidas no regulamento de execução.
+5. Para além das condições referidas nos n.^os^ 1 a 4, os pedidos de registo de desenhos ou modelos da UE devem cumprir os requisitos formais previstos no presente regulamento e nos atos de execução adotados em conformidade com o mesmo. Na medida em que esses requisitos digam respeito à representação de desenhos ou modelos a que se refere o n.º 1, alínea c), e aos meios de representação, o diretor executivo determina a forma de numerar as diferentes vistas em caso de representação através de vistas estáticas, os formatos e a dimensão de um ficheiro eletrónico, bem como quaisquer outras especificações técnicas pertinentes. Se esses requisitos previrem a identificação de elementos para os quais não é solicitada proteção através de determinados tipos de renúncias ou para o depósito de determinados tipos específicos de vistas, o diretor executivo pode determinar que outros tipos de renúncias visuais e tipos específicos de vistas sejam permitidos.
 
 6. As informações referidas no n.º 2 e nas alíneas a) e d) do n.º 3 não afectam o âmbito da protecção do desenho ou de modelo enquanto tal.

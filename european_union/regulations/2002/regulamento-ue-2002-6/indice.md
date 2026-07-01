@@ -84,7 +84,7 @@
 
 [Artigo 24.º — Declaração de nulidade](artigo-0024.md)
 
-[Artigo 25.º — Causas de nulidade](artigo-0025.md)
+[Artigo 25.º — Causas de invalidade](artigo-0025.md)
 
 [Artigo 26.º — Efeitos da declaração de nulidade](artigo-0026.md)
 
@@ -100,7 +100,7 @@
 
 [Artigo 27.º — Equiparação dos ►M2 desenho ou modelos da UE◄ a desenhos ou modelos nacionais](artigo-0027.md)
 
-[Artigo 28.º — Transmissão do ►M2 desenho ou modelo da UE◄ registado](artigo-0028.md)
+[Artigo 28.º — Transmissão do desenho ou modelo da UE registado](artigo-0028.md)
 
 [Artigo 28.º-A — Atribuição de poderes de execução no que respeita à transmissão](artigo-0028-a.md)
 
@@ -108,13 +108,17 @@
 
 [Artigo 30.º — Execução forçada](artigo-0030.md)
 
-[Artigo 31.º — Processos de insolvência](artigo-0031.md)
+[Artigo 31.º — Processo de insolvência](artigo-0031.md)
 
-[Artigo 32.º — Licenças](artigo-0032.md)
+[Artigo 32.º — Licença](artigo-0032.md)
+
+[Artigo 32.º-A — Procedimento de inscrição de licenças e outros direitos no registo](artigo-0032-a.md)
 
 [Artigo 33.º — Oponibilidade a terceiros](artigo-0033.md)
 
-[Artigo 34.º — O pedido de registo de um ►M2 desenho ou modelo da UE◄ enquanto objecto de propriedade](artigo-0034.md)
+[Artigo 33.º-A — Procedimento de cancelamento ou de alteração dos registos de licenças e de outros direitos](artigo-0033-a.md)
+
+[Artigo 34.º — Pedido de registo de desenho ou modelo da UE como objeto de propriedade](artigo-0034.md)
 
 ## TÍTULO IV
 
@@ -138,7 +142,7 @@
 
 [Artigo 39.º — Equivalência entre o depósito nacional e o depósito na União](artigo-0039.md)
 
-[Artigo 40.º — Classificação](artigo-0040.md)
+[Artigo 40.º — Classificação e indicações do produto](artigo-0040.md)
 
 ## Secção 2
 
@@ -146,7 +150,7 @@
 
 [Artigo 41.º — Direito de prioridade](artigo-0041.md)
 
-[Artigo 42.º — Reivindicação de prioridade](artigo-0042.md)
+[Artigo 42.º — Reivindicação da prioridade](artigo-0042.md)
 
 [Artigo 42.º-A — Atribuição de poderes de execução no que respeita à reivindicação de prioridade](artigo-0042-a.md)
 
@@ -158,11 +162,13 @@
 
 ## TÍTULO V
 
-### PROCESSO DE REGISTO
+### PROCESSO DE REGISTO, RENOVAÇÃO E ALTERAÇÃO
 
 [Artigo 45.º — Verificação dos requisitos formais de depósito de um pedido](artigo-0045.md)
 
-[Artigo 47.º — Fundamentos para a recusa do pedido de registo](artigo-0047.md)
+[Artigo 47.º — Motivos de recusa de registo](artigo-0047.md)
+
+[Artigo 47.º-A — Desistência e alteração do pedido](artigo-0047-a.md)
 
 [Artigo 47.º-B — Delegação de poderes no que respeita à alteração do pedido](artigo-0047-b.md)
 
@@ -174,11 +180,19 @@
 
 [Artigo 50.º — Adiamento da publicação](artigo-0050.md)
 
+[Artigo 50.º-A — Publicação após o período de adiamento](artigo-0050-a.md)
+
+[Artigo 50.º-B — Certificados de registo](artigo-0050-b.md)
+
 [Artigo 50.º-C — Atribuição de poderes de execução](artigo-0050-c.md)
 
 [Artigo 50.º-D — Renovação](artigo-0050-d.md)
 
+[Artigo 50.º-E — Alteração](artigo-0050-e.md)
+
 [Artigo 50.º-F — Atribuição de poderes de execução no que respeita à alteração](artigo-0050-f.md)
+
+[Artigo 50.º-G — Alteração do nome ou do endereço](artigo-0050-g.md)
 
 [Artigo 50.º-H — Atribuição de poderes de execução no que respeita à alteração do nome ou do endereço](artigo-0050-h.md)
 
@@ -192,7 +206,7 @@
 
 [Artigo 52.º — Pedido de declaração de nulidade](artigo-0052.md)
 
-[Artigo 53.º — Exame do pedido](artigo-0053.md)
+[Artigo 53.º — Análise do pedido](artigo-0053.md)
 
 [Artigo 53.º-A — Delegação de poderes no que respeita à declaração de invalidade](artigo-0053-a.md)
 
@@ -202,21 +216,9 @@
 
 ### RECURSOS
 
-[Artigo 55.º — Decisões susceptíveis de recurso](artigo-0055.md)
+[Artigo 55.º — Decisões suscetíveis de recurso](artigo-0055.md)
 
 [Artigo 55.º-A — Delegação de poderes no que respeita ao processo de recurso](artigo-0055-a.md)
-
-[Artigo 56.º — Pessoas admitidas a interpor recurso e a serem partes no processo](artigo-0056.md)
-
-[Artigo 57.º — Prazo e forma de recurso](artigo-0057.md)
-
-[Artigo 58.º — Revisão preliminar](artigo-0058.md)
-
-[Artigo 59.º — Exame do recurso](artigo-0059.md)
-
-[Artigo 60.º — Decisão sobre o recurso](artigo-0060.md)
-
-[Artigo 61.º — Recurso para o Tribunal de Justiça](artigo-0061.md)
 
 ## TÍTULO VIII
 
@@ -226,7 +228,7 @@
 
 ### Disposições Gerais
 
-[Artigo 62.º — Fundamentação das decisões](artigo-0062.md)
+[Artigo 62.º — Decisões e comunicações do Instituto](artigo-0062.md)
 
 [Artigo 63.º — Exame oficioso dos factos pelo Instituto](artigo-0063.md)
 
@@ -242,13 +244,27 @@
 
 [Artigo 66.º-A — Delegação de poderes no que respeita à notificação](artigo-0066-a.md)
 
+[Artigo 66.º-B — Notificação da perda de direitos](artigo-0066-b.md)
+
+[Artigo 66.º-C — Comunicações ao Instituto](artigo-0066-c.md)
+
 [Artigo 66.º-D — Delegação de poderes no que respeita às comunicações ao Instituto](artigo-0066-d.md)
 
+[Artigo 66.º-E — Prazos](artigo-0066-e.md)
+
 [Artigo 66.º-F — Delegação de poderes no que respeita ao cálculo e à duração dos prazos](artigo-0066-f.md)
+
+[Artigo 66.º-G — Correção de erros e de lapsos manifestos](artigo-0066-g.md)
+
+[Artigo 66.º-H — Cancelamento de inscrições no registo e revogação de decisões](artigo-0066-h.md)
 
 [Artigo 66.º-I — Delegação de poderes no que respeita ao cancelamento de inscrições e à revogação de decisões](artigo-0066-i.md)
 
 [Artigo 67.º — Restituição integral](artigo-0067.md)
+
+[Artigo 67.º-A — Continuação do processo](artigo-0067-a.md)
+
+[Artigo 67.º-B — Interrupção do processo](artigo-0067-b.md)
 
 [Artigo 67.º-C — Delegação de poderes no que respeita ao reatamento do processo](artigo-0067-c.md)
 
@@ -374,7 +390,7 @@
 
 [Artigo 98.º-A — Atribuição de poderes de execução no que respeita à necessidade e à qualidade das traduções](artigo-0098-a.md)
 
-[Artigo 99.º — Publicação e registo](artigo-0099.md)
+[Artigo 99.º — Publicação e inscrição no registo](artigo-0099.md)
 
 [Artigo 100.º — Competências adicionais do diretor executivo](artigo-0100.md)
 
@@ -428,7 +444,7 @@
 
 [Artigo 106.º-D — Efeitos dos registos internacionais que designem a ►M2 União◄](artigo-0106-d.md)
 
-[Artigo 106.º-E — Recusa](artigo-0106-e.md)
+[Artigo 106.º-E — Exame dos motivos de recusa](artigo-0106-e.md)
 
 [Artigo 106.º-F — Anulação dos efeitos dos registos internacionais](artigo-0106-f.md)
 
@@ -454,10 +470,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/abccb71b-4655-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, sobre a marca da União Europeia (JO L 154 de 16.6.2017, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/55fb0d72-3d8f-11f1-814f-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, sobre a marca da União Europeia (JO L 154 de 16.6.2017, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/abccb71b-4655-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 608/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo à intervenção das autoridades aduaneiras para assegurar o cumprimento da legislação sobre os direitos de propriedade intelectual e que revoga o Regulamento (CE) n.º 1383/2003 do Conselho (JO L 181 de 29.6.2013, p. 15).
+> ([^2^](http://publications.europa.eu/resource/cellar/55fb0d72-3d8f-11f1-814f-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 608/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo à intervenção das autoridades aduaneiras para assegurar o cumprimento da legislação sobre os direitos de propriedade intelectual e que revoga o Regulamento (CE) n.º 1383/2003 do Conselho (JO L 181 de 29.6.2013, p. 15).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/abccb71b-4655-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 56 de 4.3.1968, p. 1, ELI: http://data.europa.eu/eli/reg/1968/259(1)/oj.
+> ([^3^](http://publications.europa.eu/resource/cellar/55fb0d72-3d8f-11f1-814f-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/abccb71b-4655-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2012, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial (JO L 351 de 20.12.2012, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/55fb0d72-3d8f-11f1-814f-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/55fb0d72-3d8f-11f1-814f-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 56 de 4.3.1968, p. 1, ELI: http://data.europa.eu/eli/reg/1968/259(1)/oj.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/55fb0d72-3d8f-11f1-814f-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2012, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial (JO L 351 de 20.12.2012, p. 1).

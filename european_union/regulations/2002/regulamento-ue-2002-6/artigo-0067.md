@@ -8,7 +8,7 @@
 
 4. A instância competente para decidir sobre o acto omitido decidirá do requerimento.
 
-5. O disposto no presente artigo não é aplicável aos prazos referidos no n.º 2 e no n.º 1 do artigo 41.º
+5. O incumprimento dos prazos previstos no n.º 2 do presente artigo e no artigo 67.º-A não implica o restabelecimento dos direitos a que se refere o n.º 1 do presente artigo.
 
 6. Sempre que o requerente ou o titular de um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado seja reinvestido nos seus direitos, não poderá invocá-los contra um terceiro que, de boa fé, durante o período compreendido entre a perda dos direitos conferidos pelo pedido ou pelo [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado e a publicação da menção de restituição desses direitos, tenha comercializado produtos em que tenha sido incorporado ou aplicado um desenho ou modelo abrangido pela protecção conferida pelo [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado.
 

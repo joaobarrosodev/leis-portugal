@@ -1,11 +1,11 @@
 ###### Artigo 51.º — Renúncia
 
-1. A renúncia a um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado será declarada por escrito pelo titular ao Instituto. Só produzirá efeitos depois de ter dado entrada no registo.
+1. A renúncia a um desenho ou modelo da UE registado é declarada por escrito pelo titular do direito ao Instituto. Só produz efeitos após a respetiva inscrição no registo.
 
-2. Se um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** sujeito a adiamento da publicação for objecto de renúncia será considerado como não tendo produzido, desde o início, os efeitos previstos no presente regulamento.
+2. Se um desenho ou modelo da UE sujeito a adiamento da publicação for objeto de renúncia é considerado como não tendo produzido, desde o início, os efeitos previstos no presente regulamento.
 
-3. Um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado pode ser objecto de renúncia parcial, desde que a sua forma alterada respeite os requisitos de protecção e se mantenha a identidade do desenho ou modelo.
+3. A renúncia só é registada com o acordo do titular do direito inscrito no registo. Se tiver sido registada uma licença, a renúncia só é inscrita no registo se o titular do desenho ou modelo da UE registado provar que o licenciado foi informado da intenção do titular de renunciar. A inscrição é efetuada no termo de um prazo de três meses, após a data em que o titular tenha apresentado provas suficientes ao Instituto de que informou o licenciado da sua intenção de renunciar, ou antes do termo desse prazo, logo que o titular prove que o licenciado deu consentimento.
 
-4. A renúncia só será registada com o acordo do titular do direito inscrito no registo. Se tiver sido registada uma licença, a renúncia só será inscrita no registo se o titular do [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado provar ter informado o titular da licença da sua intenção de renunciar. A inscrição será feita no termo do prazo prescrito no regulamento de execução.
+4. Se for iniciado um processo perante um tribunal ou uma autoridade competente que vise a reivindicação do direito a um desenho ou modelo da UE registado, nos termos do artigo 15.º, o Instituto não inscreve a renúncia no registo sem o acordo do requerente.
 
-5. Se for interposta num [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) tribunal de desenhos e modelos da UE**◄** uma acção de reivindicação do direito a um [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) desenho ou modelo da UE**◄** registado, nos termos do artigo 14.º, o Instituto não inscreverá a renúncia no registo sem o acordo do requerente.
+5. Se não estiverem preenchidos os requisitos de renúncia estabelecidos no presente artigo e nos atos de execução adotados nos termos do artigo 51.º-A, o Instituto comunica essas irregularidades ao titular do direito que declara a renúncia. Se as irregularidades não forem corrigidas dentro do prazo fixado pelo Instituto, este não inscreve a renúncia no registo.

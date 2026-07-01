@@ -1,11 +1,13 @@
-###### Artigo 106.º-E — Recusa
+###### Artigo 106.º-E — Exame dos motivos de recusa
 
-1.
+1. Quando o Instituto verificar, no exame efetuado a um registo internacional, que o desenho ou modelo para o qual é solicitada a proteção não corresponde à definição constante do artigo 3.º, ponto 1, do presente regulamento ou é contrário à ordem pública ou à moralidade pública, ou que o desenho ou modelo constitui um uso indevido de qualquer dos elementos enumerados no artigo 6.º-ter da Convenção de Paris, ou de outros distintivos, emblemas, marcas e sinetes não abrangidos pelo referido artigo 6.º-ter e que se revistam de particular interesse público num Estado-Membro, envia à Secretaria Internacional uma notificação de recusa, o mais tardar, seis meses a contar da data de publicação do registo internacional, especificando os motivos de recusa, em conformidade com artigo 12.º, n.º 2, do Ato de Genebra.
 
-O Instituto deve enviar as notificações de recusa à Secretaria Internacional no prazo de seis meses a partir da data de publicação do registo internacional, caso verifique, no exame efectuado a este registo, que o desenho ou modelo para o qual é solicitada protecção não corresponde à definição do [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) artigo 3.º, ponto 1**◄**, ou é contrário à ordem pública ou aos bons costumes.
+2. Se o titular do registo internacional estiver obrigado a fazer-se representar perante o Instituto nos termos do artigo 77.º, n.º 2, a notificação a que se refere o n.º 1 do presente artigo deve indicar a obrigação de o titular nomear um mandatário em conformidade com o artigo 78.º, n.º 1.
 
-A notificação deve indicar os fundamentos em que assenta a recusa.
+3. O Instituto especifica o prazo de que o titular do registo internacional dispõe para renunciar ao registo internacional no que se refere à União, limitar o registo internacional, no que se refere à União, a um ou alguns dos desenhos ou modelos industriais, ou apresentar observações e, se for o caso, nomear um mandatário. O prazo começa a correr no dia em que o Instituto emite a notificação de recusa.
 
-2. Os efeitos de um registo internacional na Comunidade não serão recusados antes de ser dada ao titular oportunidade para renunciar ao registo internacional no que se refere à Comunidade ou para apresentar observações.
+4. Se o titular não designar um mandatário no prazo indicado no n.º 3, o Instituto recusa os efeitos do registo internacional.
 
-3. As condições para o exame dos fundamentos de recusa devem ser fixadas no regulamento de execução.
+5. Se, no prazo fixado, o titular apresentar observações consideradas suficientes pelo Instituto, este anula a recusa e notifica a Secretaria Internacional, em conformidade com o artigo 12.º, n.º 4, do Ato de Genebra. Quando, em conformidade com o artigo 12.º, n.º 2, do Ato da Genebra, o titular não apresentar, no prazo fixado, observações consideradas suficientes pelo Instituto, este confirma a decisão de recusa da proteção do registo internacional. Essa decisão é passível de recurso nos termos dos artigos 66.º a 72.º do Regulamento (UE) 2017/1001, em conjugação com o artigo 55.º, n.º 2, do presente regulamento.
+
+6. Se renunciar ao registo internacional, ou limitar o registo internacional, no que se refere à União, a um ou alguns dos desenhos ou modelos industriais, o titular deve informar a Secretaria Internacional pelo procedimento de inscrição, em conformidade com o artigo 16.º, n.º 1, alíneas iv) e v), do Ato de Genebra.

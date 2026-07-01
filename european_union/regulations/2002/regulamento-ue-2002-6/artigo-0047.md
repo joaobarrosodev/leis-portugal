@@ -1,13 +1,7 @@
-###### Artigo 47.º — Fundamentos para a recusa do pedido de registo
+###### Artigo 47.º — Motivos de recusa de registo
 
-1.
+1. Se, ao examinar o pedido nos termos do artigo 45.º do presente regulamento, o Instituto verificar que o desenho ou modelo para o qual se requer proteção não corresponde à definição dada no artigo 3.º, ponto 1, do presente regulamento, é contrário à ordem pública ou à moralidade pública, ou, se as autoridades competentes em matéria de registo não tiverem dado o seu consentimento, constitui um uso indevido de qualquer dos elementos enumerados no artigo 6.º-ter da Convenção de Paris para a Proteção da Propriedade Industrial, ou de outros distintivos, emblemas, marcas e sinetes não abrangidos pelo artigo 6.º-ter da mesma Convenção e que se revistam de particular interesse público num Estado-Membro, notifica o requerente de que o desenho ou modelo não pode ser registado, especificando o motivo de recusa de registo.
 
-Se, ao examinar o pedido nos termos do artigo 45.º, o Instituto verificar que o desenho ou modelo para o qual se requer protecção:
+2. Na notificação a que se refere o n.º 1, o Instituto fixa um prazo para o requerente apresentar observações, retirar o pedido ou as vistas contestadas ou apresentar uma representação alterada do desenho ou modelo que difira apenas em pormenores insignificantes da representação inicialmente depositada.
 
-a) Não corresponde à definição dada no [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) artigo 3.º, ponto 1**◄**, ou
-
-b) É contrário à ordem pública ou aos bons costumes,
-
-recusará o pedido.
-
-2. O pedido não poderá ser recusado sem que antes se conceda ao requerente a possibilidade de o retirar, de sanar as respectivas irregularidades ou de apresentar as suas observações.
+3. Se o requerente não eliminar os impedimentos que obstam ao registo dentro do prazo, o Instituto recusa o pedido. Se o fundamento para a recusa do registo disser respeito apenas a alguns dos desenhos ou modelos de um pedido múltiplo, o Instituto recusa o pedido apenas no que se refere a esses desenhos ou modelos.

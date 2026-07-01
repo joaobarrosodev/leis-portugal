@@ -1,3 +1,7 @@
-###### Artigo 62.º — Fundamentação das decisões
+###### Artigo 62.º — Decisões e comunicações do Instituto
 
-As decisões do Instituto serão fundamentadas. Essas decisões só podem ser baseadas em motivos ou provas a respeito dos quais as partes envolvidas tenham podido pronunciar-se.
+1. As decisões do Instituto devem ser fundamentadas. Essas decisões devem basear-se apenas em motivos ou provas sobre os quais as partes envolvidas tenham tido oportunidade de se pronunciar. Em caso de processo oral perante o Instituto, a decisão pode ser proferida oralmente. Posteriormente, a decisão deve ser notificada às partes por escrito.
+
+2. As decisões, comunicações e avisos emanados do Instituto devem indicar o departamento ou divisão do Instituto, bem como o nome do funcionário ou dos funcionários responsáveis. Devem ser assinados por esse funcionário ou funcionários ou, em vez da assinatura, ser validados com o selo do Instituto. O diretor executivo pode determinar que possam ser utilizados outros meios de identificação do departamento ou divisão do Instituto e do nome do funcionário ou dos funcionários responsáveis, ou uma outra validação que não seja um selo, no caso de as decisões, comunicações ou avisos serem transmitidos por qualquer meio técnico de comunicação.
+
+3. As decisões do Instituto que sejam suscetíveis de recurso são acompanhadas de uma comunicação por escrito que indique que o recurso deve ser interposto por escrito no Instituto no prazo de dois meses a contar da data de notificação da decisão em causa. Essas comunicações devem chamar igualmente a atenção das partes para o disposto nos artigos 66.º, 67.º, 68.º, 71.º e 72.º do Regulamento (UE) 2017/1001, que também se aplicam aos recursos apresentados ao abrigo do presente regulamento nos termos do respetivo artigo 55.º, n.º 2. As partes não podem invocar qualquer omissão do Instituto de comunicar a possibilidade de recurso.

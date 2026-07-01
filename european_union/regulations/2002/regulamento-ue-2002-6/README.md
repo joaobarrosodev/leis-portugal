@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE) n. o 1891/2006 e mais 2 atos |
 | 2013-07-01 | ►A3 |
 | 2025-05-01 | REGULAMENTO (UE) 2024/2822 e mais 2 atos |
+| 2026-07-01 | leis-portugal (ato por identificar) |

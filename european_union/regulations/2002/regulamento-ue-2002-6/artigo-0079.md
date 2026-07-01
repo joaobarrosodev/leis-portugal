@@ -6,7 +6,7 @@
 
 No que respeita aos processos resultantes das ações e pedidos referidos no artigo 81.º do presente regulamento:
 
-a) Não são aplicáveis os artigos 4.º e 6.º, o artigo 7.º, pontos 1, 2, 3 e 5, e o artigo 35.º do Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/abccb71b-4655-11f0-b9f2-01aa75ed71a1.0020.02/DOC_1#E0004));
+a) Não são aplicáveis os artigos 4.º e 6.º, o artigo 7.º, pontos 1, 2, 3 e 5, e o artigo 35.º do Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/55fb0d72-3d8f-11f1-814f-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 b) Os artigos 25.º e 26.º do Regulamento (UE) n.º 1215/2012 são aplicáveis dentro dos limites previstos no artigo 82.º, n.º 4, do presente regulamento;
 

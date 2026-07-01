@@ -38,6 +38,6 @@ a) No n.º 4, primeiro parágrafo, alínea a), no caso de profissionais altament
 
 b) No n.º 4, segundo parágrafo, se a pessoa que requer a inscrição na lista fornecer prova de que adquiriu de outro modo a qualificação requerida.
 
-7. As condições em que uma pessoa pode ser retirada da lista serão definidas no regulamento de execução.
+7. Uma pessoa pode ser retirada da lista de mandatários autorizados para desenhos ou modelos a seu pedido ou quando deixe de ter capacidade para agir como mandatário autorizado. As alterações da lista de mandatários autorizados em matéria de desenhos ou modelos são publicadas no Jornal Oficial do Instituto.
 
 8. Os mandatários junto do Instituto são inscritos na base de dados a que se refere o artigo 72.º-A e é-lhes atribuído um número de identificação. O Instituto pode exigir que o mandatário prove a natureza real e efetiva do seu estabelecimento ou emprego em qualquer dos endereços indicados. O diretor executivo pode determinar os requisitos formais para a obtenção de um número de identificação, nomeadamente para as associações de mandatários e para as inscrições dos mandatários na base de dados.

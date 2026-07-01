@@ -1,5 +1,15 @@
 ###### Artigo 73.º — Publicações periódicas
 
-1. O Instituto publicará periodicamente um *Boletim dos [**►M2**](http://publications.europa.eu/resource/celex/32024R2822) Desenho ou Modelo da UE**◄*** contendo as inscrições feitas no registo e abertas à inspecção pública, bem como com outras indicações cuja publicação seja determinada pelo presente regulamento ou pelo regulamento de execução.
+1.
 
-2. As comunicações e informações de carácter geral emanadas do Presidente do Instituto, bem como quaisquer outras informações relativas ao presente regulamento ou à sua execução serão publicadas no Jornal Oficial do Instituto.
+O Instituto publica periodicamente:
+
+a) Um Boletim dos Desenhos ou Modelos da União Europeia que contenha as publicações das inscrições feitas no registo, bem como outros elementos relativos a registos de desenhos ou modelos da UE cuja publicação seja exigida pelo presente regulamento ou pelos atos adotados nos termos do mesmo;
+
+b) Um Jornal Oficial do Instituto que contenha comunicações e informações de ordem geral emanadas do diretor executivo, bem como outras informações relativas ao presente regulamento e à sua execução.
+
+As publicações referidas no primeiro parágrafo, alíneas a) e b), podem ser feitas por via eletrónica.
+
+2. A forma e a periodicidade da publicação do Boletim dos Desenhos ou Modelos da União Europeia são determinadas pelo diretor executivo.
+
+3. O Jornal Oficial do Instituto é publicado nas línguas do Instituto. No entanto, o diretor executivo pode determinar que certos elementos sejam publicados no Jornal Oficial do Instituto nas línguas oficiais da União.

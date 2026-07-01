@@ -38,11 +38,17 @@ n) A indicação de que foi depositada uma descrição nos termos do artigo 36.�
 
 O registo inclui igualmente as seguintes inscrições, cada uma acompanhada da respetiva data de registo:
 
+a) Alterações do nome, da cidade e do país do titular, nos termos do artigo 50.º-G;
+
 b) Alterações do nome ou do endereço profissional do mandatário, desde que não se trate de um mandatário a que se refere o artigo 77.º, n.º 3, primeiro parágrafo;
 
 c) Caso seja designado um novo mandatário, o seu nome e endereço profissional;
 
 d) Alterações do nome do criador ou da equipa de criadores, nos termos do artigo 18.º;
+
+e) Correções de erros e de lapsos manifestos, nos termos do artigo 66.º-G;
+
+f) Alterações do desenho ou modelo nos termos do artigo 50.º-E;
 
 g) A indicação de que foram instauradas ações visando a reivindicação perante o tribunal ou a autoridade competente, nos termos do artigo 15.º, n.º 5, alínea a);
 
@@ -55,6 +61,8 @@ j) A transmissão nos termos do artigo 28.º;
 k) A constituição ou cessão de um direito real, nos termos do artigo 29.º, e a natureza desse direito;
 
 l) A execução forçada nos termos do artigo 30.º e os processos de insolvência nos termos do artigo 31.º;
+
+m) A concessão ou transmissão de uma licença, nos termos do artigo 16.º, n.º 2, ou do artigo 32.º e, se aplicável, o tipo de licença a que se refere o artigo 32.º-A, n.º 3;
 
 n) A renovação do registo, nos termos do artigo 50.º-D, e a data a partir da qual essa renovação produz efeitos;
 
