@@ -2,7 +2,7 @@
 
 Os limites indicados referem-se a cada unidade de amostra testada.
 
-Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^9^](http://publications.europa.eu/resource/cellar/8264401a-68a2-11ea-b735-01aa75ed71a1.0018.02/DOC_1#E0033)).
+Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^9^](http://publications.europa.eu/resource/cellar/98103e97-69be-11f1-ae88-01aa75ed71a1.0018.02/DOC_1#E0033)).
 
 *L. monocytogenes* em alimentos prontos para consumo destinados a lactentes e a fins medicinais específicos:
 
@@ -10,11 +10,11 @@ Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^
 
 — insatisfatória, se for detectada a presença da bactéria em qualquer uma das unidades da amostra.
 
-*L. monocytogenes* em alimentos prontos para consumo susceptíveis de permitir o crescimento de *L. monocytogenes* antes de o alimento deixar de estar sob o controlo imediato do operador da empresa do sector alimentar que o produz, se este não puder demonstrar que o produto não excederá o limite de 100 ufc/g até ao termo do período de vida útil:
+*L. monocytogenes* em alimentos prontos para consumo suscetíveis de permitir o crescimento de *L. monocytogenes* se o operador da empresa do setor alimentar que os produz não tiver podido demonstrar, a contento da autoridade competente, que o nível de *L. monocytogenes* não excederá o limite de 100 ufc/g até ao termo do período de vida útil dos alimentos:
 
-— satisfatória, se todos os valores observados indicarem a ausência da bactéria,
+— satisfatória, se todos os valores observados indicarem que a bactéria não é detetada em qualquer uma das unidades da amostra,
 
-— insatisfatória, se for detectada a presença da bactéria em qualquer uma das unidades da amostra.
+— insatisfatória, se for detetada a presença da bactéria em qualquer uma das unidades da amostra.
 
 *L. monocytogenes* noutros alimentos prontos para consumo:
 
