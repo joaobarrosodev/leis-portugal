@@ -18,7 +18,9 @@
 
 [Artigo 8.º](artigo-0008.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
+
+[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos técnicos do ICVV (^1^)](anexo-i/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-a-que.md)
 
 [ANEXO II](anexo-ii/anexo.md)
 
@@ -35,3 +37,7 @@
 [1. Regra geral](anexo-iii/1-regra-geral.md)
 
 [2. Derrogação dos protocolos técnicos](anexo-iii/2-derrogacao-dos-protocolos-tecnicos.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/23f37c98-4e3c-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) O texto destes protocolos encontra-se no sítio Web do ICVV ([www.cpvo.europa.eu](http://www.cpvo.europa.eu)).
