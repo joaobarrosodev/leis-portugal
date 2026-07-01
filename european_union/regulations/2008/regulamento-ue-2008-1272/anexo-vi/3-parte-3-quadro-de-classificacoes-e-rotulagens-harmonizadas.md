@@ -1,6 +1,6 @@
 ### 3. PARTE 3: QUADRO DE CLASSIFICAÇÕES E ROTULAGENS HARMONIZADAS
 
-| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0052) **◄** | Notas |  |  |  |
+| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#E0051) **◄** | Notas |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Código(s) das classes e categorias de perigo | Código(s) das advertências de perigo | Código(s) dos pictogramas, palavras-sinal | Código(s) das advertências de perigo | Código(s) das advertências de perigo adicionais |  |  |  |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |

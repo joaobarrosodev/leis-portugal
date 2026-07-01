@@ -31,3 +31,5 @@ No entanto, se a substância estiver também abrangida por uma ou mais classes d
 9. Os fornecedores da cadeia de abastecimento cooperam para dar cumprimento aos requisitos relativos à classificação, rotulagem e embalagem previstos no presente regulamento.
 
 10. Só podem ser colocadas no mercado substâncias e misturas que cumpram o disposto no presente regulamento.
+
+11. Uma substância ou mistura só pode ser colocada no mercado se um fornecedor, estabelecido na União, que deve ser identificado no rótulo, no âmbito de uma atividade industrial ou profissional, preencher os requisitos previstos no presente regulamento no que respeita à substância ou mistura em causa

@@ -26,7 +26,7 @@ e) O estabelecimento de um inventário da classificação e rotulagem das subst�
 
 O presente regulamento não se aplica:
 
-a) Às substâncias e misturas radioactivas abrangidas pelo âmbito de aplicação da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes ([^1^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0001));
+a) Às substâncias e misturas radioactivas abrangidas pelo âmbito de aplicação da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes ([^1^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#E0001));
 
 b) Às substâncias e misturas que sejam objecto de controlo aduaneiro, desde que não sejam objecto de qualquer tratamento ou transformação, e que se encontrem em armazenagem temporária, numa zona franca ou num entreposto franco tendo em vista a sua reexportação, ou em trânsito;
 
@@ -34,7 +34,7 @@ c) Às substâncias intermédias não isoladas;
 
 d) Às substâncias e misturas destinadas a actividades de investigação e desenvolvimento não colocadas no mercado, desde que sejam utilizadas em condições controladas de acordo com a legislação comunitária relativa ao ambiente e ao local de trabalho.
 
-3. Os resíduos, tal como definidos na Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos ([^2^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0002)), não constituem substâncias, misturas nem artigos na acepção do artigo 2.º do presente regulamento.
+3. Os resíduos, tal como definidos na Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos ([^2^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#E0002)), não constituem substâncias, misturas nem artigos na acepção do artigo 2.º do presente regulamento.
 
 4. Os Estados-Membros podem prever derrogações do presente regulamento em casos específicos, no que se refere a determinadas substâncias ou misturas, quando necessário para os seus interesses em matéria de defesa.
 

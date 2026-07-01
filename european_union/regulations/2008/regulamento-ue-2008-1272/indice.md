@@ -98,6 +98,14 @@
 
 [Artigo 34.º](artigo-0034.md)
 
+## CAPITULO 3
+
+### Formatos da rotulagem
+
+[Artigo 34.º-A](artigo-0034-a.md)
+
+[Artigo 34.º-B](artigo-0034-b.md)
+
 ## TÍTULO IV
 
 ### EMBALAGEM
@@ -149,6 +157,8 @@
 ### DISPOSIÇÕES COMUNS E FINAIS
 
 [Artigo 48.º](artigo-0048.md)
+
+[Artigo 48.º-A](artigo-0048-a.md)
 
 [Artigo 49.º](artigo-0049.md)
 
@@ -213,6 +223,8 @@
 [1.4. Pedido de utilização de um nome químico alternativo](anexo-i/1-4-pedido-de-utilizacao-de-um-nome-quimico-alternativo.md)
 
 [1.5. Derrogações aos requisitos de rotulagem e de embalagem](anexo-i/1-5-derrogacoes-aos-requisitos-de-rotulagem-e-de-embalagem.md)
+
+[1.6. Elementos do rótulo que podem ser facultados apenas num rótulo digital](anexo-i/1-6-elementos-do-rotulo-que-podem-ser-facultados-apenas-num.md)
 
 ### 2. PARTE 2: PERIGOS FÍSICOS
 
@@ -332,9 +344,11 @@
 
 [3.3 Detergentes líquidos para a roupa em embalagens solúveis de utilização única destinados aos consumidores](anexo-ii/3-3-detergentes-liquidos-para-a-roupa-em-embalagens-soluveis.md)
 
+[3.4. Fornecimento por meio de estações de recarga](anexo-ii/3-4-fornecimento-por-meio-de-estacoes-de-recarga.md)
+
 [4. PARTE 4: REGRA ESPECIAL PARA A ROTULAGEM DOS PRODUTOS FITOFARMACÊUTICOS](anexo-ii/4-parte-4-regra-especial-para-a-rotulagem-dos-produtos-fitof.md)
 
-[5. PARTE 5: LISTA DE SUBSTÂNCIAS E MISTURAS PERIGOSAS ÀS QUAIS SE APLICA O N.º 3 DO ARTIGO 29.º](anexo-ii/5-parte-5-lista-de-substancias-e-misturas-perigosas-as-quais.md)
+[PARTE 5: SUBSTÂNCIAS E MISTURAS PERIGOSAS ÀS QUAIS SE APLICA O Artigo 29.º, N.º 3](anexo-ii/parte-5-substancias-e-misturas-perigosas-as-quais-se-aplica.md)
 
 ## ANEXO III
 
@@ -442,48 +456,46 @@
 
 > () JO L 114 de 27.4.2006, p. 9.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0004)) Diretiva (UE) 2021/555 do Parlamento Europeu e do Conselho, de 24 de março de 2021, relativa ao controlo da aquisição e da detenção de armas (JO L 115 de 6.4.2021, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0004)) Diretiva (UE) 2021/555 do Parlamento Europeu e do Conselho, de 24 de março de 2021, relativa ao controlo da aquisição e da detenção de armas (JO L 115 de 6.4.2021, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0005)) Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativo aos detergentes (JO L 104 de 8.4.2004, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0005)) Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativo aos detergentes (JO L 104 de 8.4.2004, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0006)) JO L 144 de 4.6.1997, p. 19.
+> ([^3^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0006)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0007)) JO L 123 de 12.5.2016, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0007)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0008)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^*1^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0008)) JO L 353 de 31.12.2008, p. 1 »;
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0009)) JO L 353 de 31.12.2008, p. 1 »;
+> ([^*2^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0009)) JO L 353 de 31.12.2008, p. 1 ».
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0010)) JO L 353 de 31.12.2008, p. 1 ».
+> ([^*3^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0010)) JO L 353 de 31.12.2008, p. 1 »
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0011)) JO L 353 de 31.12.2008, p. 1 »
+> ([^5^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0011)) Regulamento (UE) 2024/2865 do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, que retifica o Regulamento (CE) n.º 1272/2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas (JO L, 2024/2865, 20.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2865/oj.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0012)) Regulamento (UE) 2024/2865 do Parlamento Europeu e do Conselho, de 23 de outubro de 2024, que retifica o Regulamento (CE) n.º 1272/2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas (JO L, 2024/2865, 20.11.2024, ELI: http://data.europa.eu/eli/reg/2024/2865/oj.
+> ([^6^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0018)) *Até à data, o método de cálculo encontra-se validado para as misturas que contenham até seis componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, álcoois, ésteres (com exceção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos halogenados, sulfurosos e/ou fosfóricos, bem como acrilatos reativos.*
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0019)) *Até à data, o método de cálculo encontra-se validado para as misturas que contenham até seis componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, álcoois, ésteres (com exceção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos halogenados, sulfurosos e/ou fosfóricos, bem como acrilatos reativos.*
+> ([^7^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0019)) *Se o ponto de inflamação calculado exceder em menos de 5 °C o critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.*
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0020)) *Se o ponto de inflamação calculado exceder em menos de 5 °C o critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.*
+> ([^7^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0021)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0022)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
+> ([^7^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0024)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0025)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
+> ([^7^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0025)) [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) Conforme determinado pelos ensaios da série E prescritos na Parte II das RTMP da ONU, Manual de Ensaios e Critérios**◄**
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0026)) [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) Conforme determinado pelos ensaios da série E prescritos na Parte II das RTMP da ONU, Manual de Ensaios e Critérios**◄**
+> ([^8^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0027)) *Os explosivos instáveis, tal como definidos no ponto 2.1, também podem ser estabilizados por dessensibilização e, por conseguinte, podem ser classificados como explosivos dessensibilizados, desde que satisfaçam todos os critérios do ponto 2.17. Neste caso, o explosivo dessensibilizado deve ser ensaiado em conformidade com a série de ensaios 3 (parte I das RTMP da ONU, Manual de Ensaios e Critérios), uma vez que é provável que a informação respeitante à sua sensibilidade a estímulos mecânicos seja importante para determinar as condições de manuseamento e uso seguros. Os resultados devem ser comunicados na ficha de dados de segurança.*
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0028)) *Os explosivos instáveis, tal como definidos no ponto 2.1, também podem ser estabilizados por dessensibilização e, por conseguinte, podem ser classificados como explosivos dessensibilizados, desde que satisfaçam todos os critérios do ponto 2.17. Neste caso, o explosivo dessensibilizado deve ser ensaiado em conformidade com a série de ensaios 3 (parte I das RTMP da ONU, Manual de Ensaios e Critérios), uma vez que é provável que a informação respeitante à sua sensibilidade a estímulos mecânicos seja importante para determinar as condições de manuseamento e uso seguros. Os resultados devem ser comunicados na ficha de dados de segurança.*
+> ([^8^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0029)) [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Quando as misturas contêm componentes para os quais não se dispõe de dados de toxicidade aguda em relação a todas as vias de exposição, podem extrapolar-se estimativas de toxicidade aguda a partir dos dados disponíveis, aplicados às vias pertinentes (ver ponto 3.1.3.2). Todavia, legislação específica pode exigir que uma determinada via de exposição seja submetida a ensaio. Nestes casos, a classificação é efectuada para essa via, com base nas exigências legais.**◄**
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0030)) [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Quando as misturas contêm componentes para os quais não se dispõe de dados de toxicidade aguda em relação a todas as vias de exposição, podem extrapolar-se estimativas de toxicidade aguda a partir dos dados disponíveis, aplicados às vias pertinentes (ver ponto 3.1.3.2). Todavia, legislação específica pode exigir que uma determinada via de exposição seja submetida a ensaio. Nestes casos, a classificação é efectuada para essa via, com base nas exigências legais.**◄**
+> ([^9^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0037)) *Atualmente não existem modelos animais reconhecidos e validados para testar a hipersensibilidade respiratória. Em determinadas circunstâncias, os dados obtidos em estudos com animais podem proporcionar informações úteis para uma avaliação da suficiência da prova.*
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0038)) *Atualmente não existem modelos animais reconhecidos e validados para testar a hipersensibilidade respiratória. Em determinadas circunstâncias, os dados obtidos em estudos com animais podem proporcionar informações úteis para uma avaliação da suficiência da prova.*
+> ([^10^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0038)) *Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não devem ser consideradas sensibilizantes respiratórios.*
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0039)) *Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não devem ser consideradas sensibilizantes respiratórios.*
+> ([^10^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0040)) Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0041)) Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
+> ([^11^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0041)) A Agência Europeia dos Produtos Químicos emitiu orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0042)) A Agência Europeia dos Produtos Químicos emitiu orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
+> ([^12^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0046)) JO L 286 de 31.10.2009, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0047)) JO L 286 de 31.10.2009, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0048)) JO C 146 A de 15.6.1990.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0049)) JO C 146 A de 15.6.1990.
-
-> ([^*4^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#src.E0051)) Regulamento (CE) n.º 440/2008 da Comissão, de 30 de maio de 2008, que estabelece métodos de ensaio nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) (JO L 142 de 31.5.2008, p. 1).»
+> ([^*4^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#src.E0050)) Regulamento (CE) n.º 440/2008 da Comissão, de 30 de maio de 2008, que estabelece métodos de ensaio nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) (JO L 142 de 31.5.2008, p. 1).»

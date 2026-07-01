@@ -16,4 +16,4 @@ e) Explosivos, referidos no ponto 2.1 do anexo I, colocados no mercado com o obj
 
 f) Substâncias ou misturas classificadas como corrosivas para os metais, mas não classificadas como corrosão cutânea ou lesões oculares graves (Categoria 1);
 
-g) Munições, na aceção do artigo 1.º, n.º 1, ponto 3, da Diretiva (UE) 2021/555 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/6152194b-4379-11f1-8095-01aa75ed71a1.0013.02/DOC_1#E0004)), a menos que sejam consideradas um artigo abrangido pelo âmbito de aplicação do artigo 4.º, n.º 8, do presente regulamento.
+g) Munições, na aceção do artigo 1.º, n.º 1, ponto 3, da Diretiva (UE) 2021/555 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e5781283-7bbe-11f1-bf5e-01aa75ed71a1.0012.03/DOC_1#E0004)), a menos que sejam consideradas um artigo abrangido pelo âmbito de aplicação do artigo 4.º, n.º 8, do presente regulamento.
