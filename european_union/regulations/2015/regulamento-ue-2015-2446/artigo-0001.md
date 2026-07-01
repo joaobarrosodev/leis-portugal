@@ -18,7 +18,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 8) «Porto da União», qualquer porto marítimo situado no território aduaneiro da União;
 
-9) «Convenção relativa a um regime de trânsito comum», a Convenção relativa a um regime de trânsito comum ([^1^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0001));
+9) «Convenção relativa a um regime de trânsito comum», a Convenção relativa a um regime de trânsito comum ([^1^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 10) « [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) País de trânsito comum**◄**», qualquer país que não seja um Estado-Membro da União que seja parte contratante na Convenção relativa a um regime de trânsito comum;
 
@@ -70,9 +70,9 @@ ii) respeitem exclusivamente a mercadorias reservadas ao uso pessoal dos viajant
 
 23) «Prazo de apuramento», o prazo no qual as mercadorias sujeitas a um regime especial, com exceção do trânsito, ou os produtos transformados devem ser sujeitos a um regime aduaneiro subsequente, ser inutilizados, retirados do território aduaneiro da União ou afetados ao destino especial prescrito. No caso de aperfeiçoamento passivo, o prazo de apuramento significa o período durante o qual as mercadorias exportadas temporariamente podem ser reimportadas para o território aduaneiro da União sob a forma de produtos transformados e introduzidas em livre prática para poderem beneficiar da franquia total ou parcial de direitos de importação;
 
-24) «Mercadorias em remessa postal», mercadorias diferentes de envios de correspondência, contidas numa encomenda ou embalagem postal, transportadas por um operador postal ou sob a sua responsabilidade, em conformidade com as disposições da [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) Convenção da União Postal Universal,**◄** adotada em 10 de julho de 1984, sob a égide da Organização das Nações Unidas;
+24) «Mercadorias em remessa postal», as mercadorias contidas numa remessa de valor intrínseco não superior a 150 EUR, vendidas no âmbito de vendas à distância de bens importados, na aceção do artigo 14.º, n.º 4, ponto 2, da Diretiva 2006/112/CE, excluindo os bens cuja importação esteja isenta de IVA nos termos do artigo 143.º, n.º 1, alínea c-A), dessa diretiva, e os bens que beneficiem de medidas preferenciais, incluindo as previstas em acordos de união aduaneira;
 
-25) «Operador postal», um operador estabelecido num Estado-Membro e designado por este para prestar serviços internacionais regidos pela Convenção Postal Universal;
+25) «Operador postal», um operador estabelecido num Estado-Membro e designado por este para prestar serviços internacionais regidos pela Convenção Postal Universal, adotada em 10 de julho de 1984, sob a égide da Organização das Nações Unidas, responsável pelo transporte de envios de correspondência e mercadorias contidas numa encomenda ou embalagem postal;
 
 26) «Envios de correspondência», as cartas, os bilhetes postais, os cecogramas e impressos não sujeitos a direitos de importação ou de exportação;
 
@@ -154,12 +154,22 @@ b) No contexto de quaisquer atividades militares realizadas:
 
 51) «Formulário 302 da UE», um documento para fins aduaneiros estabelecido no anexo 52-01 e emitido por ou em nome das autoridades militares nacionais competentes de um Estado-Membro para que as mercadorias sejam transportadas ou utilizadas no contexto de atividades militares;
 
-52) «Resíduos provenientes de navios», resíduos provenientes de navios na aceção do artigo 2.º, ponto 3, da Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0002));
+52) «Resíduos provenientes de navios», resíduos provenientes de navios na aceção do artigo 2.º, ponto 3, da Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0002));
 
-53) «Plataforma nacional única para o setor marítimo», uma plataforma nacional única para o setor marítimo, na aceção do artigo 2.º, ponto 3), do Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0003));
+53) «Plataforma nacional única para o setor marítimo», uma plataforma nacional única para o setor marítimo, na aceção do artigo 2.º, ponto 3), do Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 54) «Operador postal de um país terceiro», um operador estabelecido num país terceiro e por este designado para prestar os serviços internacionais regidos pela Convenção Postal Universal;
 
-55) «operador de confiança», um operador económico autorizado em conformidade com os artigos 9.º a 11.º da Decisão n.º 1/2023 ([^4^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0004)) do Comité Misto criado pelo Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica ([^5^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0005)) («Decisão n.º 1/2023»);
+55) «operador de confiança», um operador económico autorizado em conformidade com os artigos 9.º a 11.º da Decisão n.º 1/2023 ([^4^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0004)) do Comité Misto criado pelo Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica ([^5^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0005)) («Decisão n.º 1/2023»);
 
-56) «transportador autorizado», um operador económico que movimenta encomendas, incluindo o operador de serviços postais designado pelo Reino Unido, autorizado, em conformidade com o artigo 12.º da Decisão n.º 1/2023, a introduzir mercadorias em encomendas na Irlanda do Norte a partir de outra parte do Reino Unido por transporte direto.
+56) «transportador autorizado», um operador económico que movimenta encomendas, incluindo o operador de serviços postais designado pelo Reino Unido, autorizado, em conformidade com o artigo 12.º da Decisão n.º 1/2023, a introduzir mercadorias em encomendas na Irlanda do Norte a partir de outra parte do Reino Unido por transporte direto;
+
+57) «Identificador do produto», um código alfanumérico único atribuído a um modelo, lote ou artigo específico, a qualquer nível dem embalagem, que assegura a sua identificação e rastreabilidade precisas e inequívocas em todas as fases da cadeia de abastecimento, desde a colocação à venda, incluindo a venda em linha ou à distância, até à venda e ao fornecimento, be como às atividades pós-comercialização;
+
+58) «Identificador do produto do comerciante», um identificador do produto atribuído por um vendedor, mercado ou plataforma em linha;
+
+59) «Identificador do produto do fabricante não normalizado», um identificador do produto atribuído por um fabricante, produtor ou fornecedor de produtos e que não se baseia em normas internacionalmente reconhecidas;
+
+60) «Identificador do produto do fabricante normalizado», um identificador do produto atribuído por um fabricante, produtor ou fornecedor de produtos e que se baseia em normas internacionalmente reconhecidas;
+
+61) «Adição», uma ou mais mercadorias de uma remessa que partilham a mesma classificação pautal, designação e origem, se forem fornecidas em conformidade com os requisitos em matéria de dados aplicáveis à declaração aduaneira pertinente ou aos dados a fornecer ou a disponibilizar às autoridades aduaneiras.

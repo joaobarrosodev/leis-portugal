@@ -3400,7 +3400,7 @@
 | GS SI | GS SI | GS SI | GS SI | GS SI | GS SI | GS SI |  |  |  |  |  |  |
 | 12 09 000 000 | 2/5 | NRL |  |  | A | A | A | A | A | A | A | A |
 | D | D | D | D | D | D | D | D |  |  |  |  |  |
-| 12 10 000 000 | 2/6 | Diferimento de pagamento |  |  | B |  | B | B |  | B | B [54] |  |
+| 12 10 000 000 | 2/6 | Diferimento de pagamento |  |  | B |  | B | B |  | B | B [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) **◄** |  |
 | D |  | D | D |  | D | D |  |  |  |  |  |  |
 | 12 11 000 000 | 2/7 | Entreposto |  |  | B [5] | A | B [5] | B [5] | B [5] |  |  |  |
 | GS | GS | GS | GS | GS |  |  |  |  |  |  |  |  |
@@ -3568,27 +3568,27 @@
 | GS | GS | GS | GS | GS |  |  |  |  |  |  |  |  |
 | 14 03 000 000 | NOVO | Direitos e imposições |  |  | A [12] [13]°°°° | B [12] [13]°°°° | A [12] [13]°°°° | A [12] [13]°°°° | A [12] [13]°°°° | B [12] | B [54] |  |
 |  | SI | SI | SI | SI | SI | SI | SI |  |  |  |  |  |
-| 14 03 039 000 | 4/3 |  | Tipo de imposição |  | A [12] [13] [58] | B [12] [13] [58] | A [12] [13] [58] | A [12] [13] [58] | A [12] [13] [58] |  |  |  |
+| 14 03 039 000 | 4/3 |  | Tipo de imposição |  | A [12] [13] [58] | B [12] [13] [58] | A [12] [13] [58] | A [12] [13] [58] | A [12] [13] [58] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) B**◄** |  |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
-| 14 03 038 000 | 4/8 |  | Método de pagamento |  | B [12] [79] | B [11] [79] | B [11] [79] | B [11] [79] | B [11] [12] [79] | B [12] | B [54] |  |
+| 14 03 038 000 | 4/8 |  | Método de pagamento |  | B [12] [79] | B [11] [79] | B [11] [79] | B [11] [79] | B [11] [12] [79] | B [12] | B [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) **◄** |  |
 | SI | SI | SI | SI | SI | SI | SI |  |  |  |  |  |  |
 | 14 03 042 000 | 4/6 |  | Montante da imposição devido |  | B [11] [12] | B [11] | B [11] | B [11] | B [11] [12] |  |  |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
-| 14 03 040 000 | 4/4 |  | Base tributável |  | A [12] [13] | B [12] [13] | A [12] [13] | A [12] [13] | A [12] [13] |  |  |  |
+| 14 03 040 000 | 4/4 |  | Base tributável |  | A [12] [13] | B [12] [13] | A [12] [13] | A [12] [13] | A [12] [13] |  | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) B**◄** |  |
 |  | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |
-| 14 03 040 041 | 4/5 |  |  | Taxa da imposição | B [11] [12] | B [11] | B [11] | B [11] | B [11] [12] |  |  |  |
+| 14 03 040 041 | 4/5 |  |  | Taxa da imposição | B [11] [12] | B [11] | B [11] | B [11] | B [11] [12] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) B**◄** |  |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
 | 14 03 040 005 |  |  |  | Unidade de medida e qualificador | A [58] [89]*** | B [58] [89]*** | A [58] [89]*** | A [58] [89]*** | A [58] [89]*** |  |  |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
-| 14 03 040 006 |  |  |  | Quantidade | A [89]*** | B [89]*** | A [89]*** | A [89]*** | A [89]*** |  |  |  |
+| 14 03 040 006 |  |  |  | Quantidade | A [89]*** | B [89]*** | A [89]*** | A [89]*** | A [89]*** |  | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) B**◄** |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
-| 14 03 040 012**** |  |  |  | Moeda**** | A**** [89]**** | B**** [89]**** | A**** [89]**** | A**** [89]**** | A**** [89]**** |  |  |  |
+| 14 03 040 012**** |  |  |  | Moeda**** | A**** [89]**** | B**** [89]**** | A**** [89]**** | A**** [89]**** | A**** [89]**** |  | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) B**◄** |  |
 |  |  |  |  | SI**** | SI**** | SI**** | SI**** | SI**** |  |  |  |  |
 | 14 03 040 014 |  |  |  | Montante | A [89]*** | B [89]*** | A [89]*** | A [89]*** | A [89]*** |  |  |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
-| 14 03 040 043 |  |  |  | Montante da imposição | A [11] | B [11] | A [11] | A [11] | A [11] |  |  |  |
+| 14 03 040 043 |  |  |  | Montante da imposição | A [11] | B [11] | A [11] | A [11] | A [11] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) B**◄** |  |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
-| 14 16 000 000 | 4/7 | Montante total dos direitos e imposições |  |  | B [11] [12] | B [11] | B [11] | B [11] | B [11] [12] |  |  |  |
+| 14 16 000 000 | 4/7 | Montante total dos direitos e imposições |  |  | B [11] [12] | B [11] | B [11] | B [11] | B [11] [12] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) B**◄** |  |  |
 | SI | SI | SI | SI | SI |  |  |  |  |  |  |  |  |
 | 14 17 000 000 | 4/12 | Unidade monetária interna |  |  | A | B | A | A |  |  |  |  |
 | D | D | D | D |  |  |  |  |  |  |  |  |  |
@@ -4087,10 +4087,10 @@
 | [31] | Estas informações não têm de ser fornecidas se as formalidades de exportação forem cumpridas no ponto de saída do território aduaneiro da União. |
 | [32] | Este elemento de dados não tem de ser fornecido se as formalidades de importação forem cumpridas no ponto de entrada no território aduaneiro da União. |
 | [33] | Não utilizado |
-| [34] | A não utilizar em caso de remessa postal ou transporte por instalações fixas. |
+| [34] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) A não utilizar em caso de mercadorias transportadas sob a responsabilidade de um operador postal ou transporte por instalações fixas.**◄** |
 | [35] | Quando as mercadorias são transportadas em unidades de transporte intermodal, como, mas não exclusivamente, contentores, caixas móveis e semirreboques, o titular do regime de trânsito não tem de fornecer estas informações sempre que a situação logística no ponto de partida possa impedir que a identificação e a nacionalidade do meio de transporte sejam fornecidas no momento da autorização de saída das mercadorias para o regime de trânsito. As unidades de transporte intermodal devem ostentar números de identificação únicos e esses números são indicados no E.D. 19 07 063 000 Número de identificação do contentor. |
 | [36] | Nos casos seguintes, os Estados-Membros devem dispensar os operadores da obrigação de facultar esta informação numa declaração de trânsito apresentada na estância de partida relativamente ao meio de transporte em que as mercadorias são diretamente carregadas: — quando a situação logística não permitir fornecer este elemento de dados e o titular do regime de trânsito detiver o estatuto de AEOC e — se as informações pertinentes puderem ser rastreadas, quando necessário, pelas autoridades aduaneiras, através dos registos contabilísticos do titular do regime de trânsito. |
-| [37] | Não utilizar em caso de remessa postal, transporte por instalações fixas ou transporte ferroviário. |
+| [37] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) A não utilizar em caso de mercadorias transportadas sob a responsabilidade de um operador postal ou transporte por instalações fixas ou ferroviário.**◄** |
 | [38] | Não utilizado |
 | [39] | Esta informação só é exigida se a autorização de saída das mercadorias estiver sujeita à prestação de uma garantia. |
 | [40] | O Estado-Membro de aceitação da declaração pode dispensar da obrigação de fornecer esta informação se estiver em posição de a avaliar corretamente e dispuser de métodos de cálculo capazes de fornecer resultados compatíveis com os requisitos estatísticos. |
@@ -4107,10 +4107,10 @@
 | [51] | Estas informações só devem ser fornecidas quando a declaração for alterada. |
 | [52] | Estas informações podem ser fornecidas no nível da remessa *master* e/ou da remessa *house* mediante pedido de remissão. |
 | [53] | Estas informações podem ser fornecidas em alternativa no nível de adição da remessa *master* ou no nível de adição da remessa *house*. |
-| [54] | Estas informações não são exigidas: a) quando as mercadorias são declaradas para introdução em livre prática ao abrigo do regime especial de vendas à distância de bens importados de países terceiros e territórios previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE; ou b) quando as mercadorias são de caráter não comercial, expedidas de um país terceiro por particulares para outros particulares num Estado-Membro e isentas de IVA nos termos do artigo 1.º da Diretiva 2006/79/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0026). |
+| [54] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) Não utilizado **◄** a) quando as mercadorias são declaradas para introdução em livre prática ao abrigo do regime especial de vendas à distância de bens importados de países terceiros e territórios previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE; ou b) quando as mercadorias são de caráter não comercial, expedidas de um país terceiro por particulares para outros particulares num Estado-Membro e isentas de IVA nos termos do artigo 1.º da Diretiva 2006/79/CE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0026). |
 | [55] | Estas informações só são exigidas quando as mercadorias são declaradas para introdução em livre prática ao abrigo do regime especial de vendas à distância de bens importados de países terceiros e territórios previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE. |
-| [56] | Estas informações só são exigidas se a declaração disser respeito a mercadorias referidas no artigo 27.º do Regulamento (CE) n.º 1186/2009 do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0027). |
-| [57] | Estas informações não são exigidas nos casos de mercadorias múltiplas embaladas em conjunto e de remessas postais. |
+| [56] | Estas informações só são exigidas se a declaração disser respeito a mercadorias referidas no artigo 27.º do Regulamento (CE) n.º 1186/2009 do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0027). |
+| [57] | [**►M17**](http://publications.europa.eu/resource/celex/32026R1022) Estas informações não são exigidas nos casos de mercadorias múltiplas embaladas em conjunto e de mercadorias transportadas sob a responsabilidade de um operador postal.**◄** |
 | [58] | Para o desalfandegamento centralizado na importação em que esteja envolvido mais do que um Estado-Membro, devem ser fornecidas as informações relativas aos códigos nacionais para os Estados-Membros de autorização e de apresentação. |
 | [59] | Quando este elemento de dados for utilizado, deve ser fornecido, pelo menos, o código ou o texto. |
 | [60] | Este elemento de dados deve ser fornecido quando existe uma autorização nos termos da secção pertinente do anexo A deste Regulamento, título I, capítulo 1. |

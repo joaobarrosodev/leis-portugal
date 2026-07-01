@@ -376,7 +376,7 @@ A descrição comercial e/ou técnica deve ser suficientemente clara e precisa p
 
 Indicar a descrição comercial e/ou técnica das mercadorias. A descrição comercial e/ou técnica deve ser suficientemente clara e precisa para permitir tomar uma decisão sobre o pedido.
 
-Se o pedido disser respeito a mercadorias abrangidas pelas disposições especiais (parte A e parte B) incluídas na parte I, Disposições preliminares, Secção II, da Nomenclatura Combinada ([^22^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0023)) (produtos destinados a certas categorias de embarcações e de plataformas de perfuração ou de exploração/aeronaves civis e produtos destinados a aeronaves civis), o requerente deve indicar, por exemplo: «Aeronaves civis e respetivas peças/disposições especiais, parte B da Nomenclatura Combinada».
+Se o pedido disser respeito a mercadorias abrangidas pelas disposições especiais (parte A e parte B) incluídas na parte I, Disposições preliminares, Secção II, da Nomenclatura Combinada ([^21^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0023)) (produtos destinados a certas categorias de embarcações e de plataformas de perfuração ou de exploração/aeronaves civis e produtos destinados a aeronaves civis), o requerente deve indicar, por exemplo: «Aeronaves civis e respetivas peças/disposições especiais, parte B da Nomenclatura Combinada».
 
 Indicar, pelo menos, se se trata de mercadorias agrícolas e/ou industriais. Se o código das mercadorias não for indicado, descrever a natureza das mercadorias que deverão ser armazenadas na instalação de armazenagem.
 

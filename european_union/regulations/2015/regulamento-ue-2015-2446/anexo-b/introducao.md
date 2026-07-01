@@ -404,6 +404,18 @@ Indicar o nome da localidade do endereço da parte.
 
 Este elemento de dados é utilizado para fornecer informações pertinentes sobre o declarante.
 
+Este elemento de dados é utilizado para fornecer informações pertinentes sobre o declarante, no caso de mercadorias em remessas cujo valor intrínseco não exceda um total de 150 EUR, em vendas à distância de bens importados, na aceção do artigo 14.º, n.º 4, ponto 2, da Diretiva 2006/112/CE.
+
+O declarante deve ser um dos seguintes:
+
+a) A pessoa que utiliza o regime especial previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE ou o seu representante indireto;
+
+b) A pessoa que utiliza o regime especial previsto no título XII, capítulo 7, da Diretiva 2006/112/CE ou o seu representante indireto;
+
+c) O representante indireto do importador, caso não se aplique a alínea a) ou b);
+
+d) Caso não se aplique a alínea a), b) ou c), qualquer outra pessoa que possa fornecer todas as informações necessárias à aplicação das disposições que regem o regime aduaneiro para o qual as mercadorias são declaradas e que possa apresentar ou mandar apresentar as mercadorias à alfândega.
+
 Indicar o nome completo e, se for caso disso, a forma jurídica da parte.
 
 Indicar o número EORI a que se refere o artigo 1.º, ponto 18.
@@ -678,7 +690,7 @@ Quando as mercadorias são declaradas para introdução em livre prática ao abr
 
 Para efeitos de impostos especiais de consumo:****
 
-Se os produtos sujeitos a impostos especiais de consumo forem expedidos em regime de suspensão do imposto após a importação, o declarante tem de indicar o número SEED (número único de imposto especial de consumo nos termos do artigo 19.º, n.º 2, alínea a), do Regulamento (UE) n.º 389/2012 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0028))) que identifica o expedidor registado para a circulação e o número SEED que identifica o destinatário para o qual os produtos são expedidos.****
+Se os produtos sujeitos a impostos especiais de consumo forem expedidos em regime de suspensão do imposto após a importação, o declarante tem de indicar o número SEED (número único de imposto especial de consumo nos termos do artigo 19.º, n.º 2, alínea a), do Regulamento (UE) n.º 389/2012 do Conselho ([^23^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0028))) que identifica o expedidor registado para a circulação e o número SEED que identifica o destinatário para o qual os produtos são expedidos.****
 
 Utilizando o código pertinente, indicar a função da parte.
 
@@ -1156,7 +1168,7 @@ Indicar o ou os códigos adicionais TARIC correspondentes à adição em causa.
 
 Indicar o ou os códigos adicionais nacionais correspondentes à adição em causa.
 
-Utilizando o código pertinente da União, indicar o tipo de mercadorias na remessa postal.
+Utilizando o código pertinente da União, indicar o tipo de mercadorias transportadas sob a responsabilidade de um operador postal.
 
 **Grupo 19 — Informações relativas ao transporte (modos, meios e equipamentos)**
 

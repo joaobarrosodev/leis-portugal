@@ -1,13 +1,13 @@
-### Matérias excluídas da [►C2](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) acumulação◄ regional [()](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0046) [()](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0047)
+### Matérias excluídas da [►C2](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) acumulação◄ regional [()](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0046) [()](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0047)
 
-|  |  | Grupo I: Brunei, Camboja, Indonésia, Laos, Malásia, Mianmar (Birmânia), Filipinas, Tailândia e Vietname | Grupo III: Bangladeche, Butão, Índia, Nepal, Paquistão e Sri Lanca | Grupo IV [(^3^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0048) Argentina, Brasil, Paraguai e Uruguai |
+|  |  | Grupo I: Brunei, Camboja, Indonésia, Laos, Malásia, Mianmar (Birmânia), Filipinas, Tailândia e Vietname | Grupo III: Bangladeche, Butão, Índia, Nepal, Paquistão e Sri Lanca | Grupo IV [(^3^)](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0048) Argentina, Brasil, Paraguai e Uruguai |
 | --- | --- | --- | --- | --- |
 | [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022 ou da Nomenclatura Combinada**◄** | Designação das matérias |  |  |  |
 | 0207 | Carnes e miudezas comestíveis, frescas, refrigeradas ou congeladas, das aves da posição 0105 | X |  |  |
-| ex 02 10 | Carnes e miudezas comestíveis de aves, salgadas ou em salmoura, secas ou fumadas | X |  |  |
+| ex 0210 | Carnes e miudezas comestíveis de aves, salgadas ou em salmoura, secas ou fumadas | X |  |  |
 | Capítulo 03 | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |  | X |
-| ex 04 07 | Ovos de aves, com casca, exceto para incubação |  | X |  |
-| ex 04 08 | Ovos, sem casca, e gemas de ovos, exceto as impróprias para usos alimentares |  | X |  |
+| ex 0407 | Ovos de aves, com casca, exceto para incubação |  | X |  |
+| ex 0408 | Ovos, sem casca, e gemas de ovos, exceto as impróprias para usos alimentares |  | X |  |
 | 0709 51 ex 0710 80 0710 40 00 0711 51 0712 31 | Cogumelos, frescos ou refrigerados, congelados, conservados provisoriamente, secos milho doce, não cozido ou cozido em água ou vapor, congelado | X | X | X |
 | 0714 20 | Batatas-doces |  |  | X |
 | 0811 10 0811 20 | Framboesas, amoras, incluindo as silvestres, amoras-framboesas e groselhas, não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes |  |  | X |

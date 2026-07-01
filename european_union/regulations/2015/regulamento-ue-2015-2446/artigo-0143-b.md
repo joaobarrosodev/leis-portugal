@@ -1,4 +1,4 @@
-###### Artigo 143.º-B — Declaração de introdução em livre prática de mercadorias consideradas como não estando em risco de transitarem posteriormente para a União, na aceção do artigo 5.º, n.^os^ 1 e 2 do Protocolo relativo à Irlanda/Irlanda do Norte ([^15^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0016)) (“Protocolo”)
+###### Artigo 143.º-B — Declaração de introdução em livre prática de mercadorias consideradas como não estando em risco de transitarem posteriormente para a União, na aceção do artigo 5.º, n.^os^ 1 e 2 do Protocolo relativo à Irlanda/Irlanda do Norte ([^14^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0016)) (“Protocolo”)
 
 (Artigo 6.º, n.º 2, do Código)
 

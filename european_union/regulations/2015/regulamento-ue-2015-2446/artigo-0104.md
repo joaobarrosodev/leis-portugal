@@ -14,7 +14,7 @@ b) Mercadorias que entrem por canalização (conduta);
 
 c) Envios de correspondência;
 
-d) O recheio da casa, na aceção do artigo 2.º, n.º 1, alínea d), do Regulamento (CE) n.º 1186/2009 do Conselho, de 16 de novembro de 2009, relativo ao estabelecimento do regime comunitário das franquias aduaneiras ([^11^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0012)), desde que não seja transportado ao abrigo de um contrato de transporte;
+d) O recheio da casa, na aceção do artigo 2.º, n.º 1, alínea d), do Regulamento (CE) n.º 1186/2009 do Conselho, de 16 de novembro de 2009, relativo ao estabelecimento do regime comunitário das franquias aduaneiras ([^11^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0012)), desde que não seja transportado ao abrigo de um contrato de transporte;
 
 e) Mercadorias para as quais é permitida uma declaração aduaneira verbal, em conformidade com o artigo 135.º e com o artigo 136.º, n.º 1, desde que não sejam transportadas ao abrigo de um contrato de transporte;
 
@@ -61,16 +61,6 @@ r) Mercadorias desprovidas de caráter comercial, exceto «mercadorias da catego
 s) Mercadorias que não sejam «mercadorias da categoria 1», definidas no anexo IV da Decisão n.º 1/2023, enviadas, exclusivamente para uso pessoal, numa encomenda, tal como definida no artigo 7.º, n.º 3, dessa decisão, para a Irlanda do Norte a partir de outra parte do Reino Unido, por transporte direto, por um operador económico estabelecido no Reino Unido através de um transportador autorizado a um particular residente na Irlanda do Norte.
 
 t) Mercadorias que não sejam «mercadorias da categoria 1», definidas no anexo IV da Decisão n.º 1/2023, anteriormente enviadas por um operador económico estabelecido no Reino Unido a partir da Irlanda do Norte a um particular residente noutra parte do Reino Unido que são devolvidas por esse particular ao operador económico ou a outro endereço na Irlanda do Norte indicado por esse operador económico, caso as mercadorias sejam consideradas mercadorias de retorno, em conformidade com o artigo 203.º do Código, e desde que as mercadorias sejam enviadas numa encomenda, tal como definida no artigo 7.º, n.º 3, para a Irlanda do Norte, por transporte direto, através de um transportador autorizado.
-
-2.
-
-É dispensada a apresentação de uma declaração sumária de entrada no que respeita às mercadorias incluídas em remessas postais:
-
-a) Se as remessas postais forem transportadas por via aérea e tiverem um Estado-Membro como destino final, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0013)) para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
-
-b) Se as remessas postais forem transportadas por via aérea e tiverem como destino final um país ou território terceiro, até à data estabelecida em conformidade com o anexo da Decisão de Execução (EU) 2019/2151 para a implementação da versão 2 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
-
-c) Se as remessas postais forem transportadas por via marítima, rodoviária ou ferroviária, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 para a implementação da versão 3 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447.
 
 4.
 

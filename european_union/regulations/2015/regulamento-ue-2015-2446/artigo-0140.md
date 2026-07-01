@@ -14,7 +14,7 @@ b) Instrumentos musicais portáteis, bem como os seus instrumentos, aparelhos ou
 
 c) Envios de correspondência;
 
-d) Mercadorias incluídas em remessas postais ou expresso cujo valor não exceda 1 000 euros e que não sejam passíveis de direitos de exportação;
+d) Mercadorias transportadas sob a responsabilidade de um operador postal ou mercadorias incluídas em remessas expresso cujo valor não exceda 1 000 EUR e que não sejam passíveis de direitos de exportação;
 
 e) Órgãos e outros tecidos humanos ou animais ou sangue humano adequados para enxertos permanentes, implantes ou transfusões, em caso de emergência;
 

@@ -16,8 +16,6 @@ d) Instrumentos musicais portáteis, bem como os seus instrumentos, aparelhos ou
 
 e) Envios de correspondência;
 
-f) Até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447, mercadorias incluídas numa remessa postal e que beneficiem da franquia de direitos de importação em conformidade com o artigo 23.º, n.º 1, ou com o artigo 25.º, n.º 1, do Regulamento (CE) n.º 1186/2009:
-
 g) Até à data que precede a data estabelecida no artigo 4.º, n.º 1, quarto parágrafo, da Diretiva (UE) 2017/2455, mercadorias cujo valor intrínseco não exceda 22 euros;
 
 h) Órgãos e outros tecidos humanos ou animais ou sangue humano adequados para enxertos permanentes, implantes ou transfusões, em caso de emergência;

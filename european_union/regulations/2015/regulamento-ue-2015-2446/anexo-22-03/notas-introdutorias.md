@@ -68,11 +68,11 @@ Se uma regra da lista prevê que para um determinado artigo têxtil, como um par
 
 7.3. Quando se aplica a regra percentual, o valor das matérias que não estão classificadas nos capítulos 50 a 63 deve ser tido em conta no cálculo do valor das matérias não originárias incorporadas.
 
-8.1. Para efeitos das posições ex 27 07 e 2713, consideram-se «tratamentos definidos» as seguintes operações:
+8.1. Para efeitos das posições ex 2707 e 2713, consideram-se «tratamentos definidos» as seguintes operações:
 
 a) Destilação no vácuo;
 
-b) Redestilação por um processo de fracionamento muito «apertado» ([^25^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0032));
+b) Redestilação por um processo de fracionamento muito «apertado» ([^24^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0032));
 
 c) Cracking;
 
@@ -92,7 +92,7 @@ i) Isomerização.
 
 a) Destilação no vácuo;
 
-b) Redestilação por um processo de fracionamento muito «apertado» ([^26^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0033));
+b) Redestilação por um processo de fracionamento muito «apertado» ([^25^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0033));
 
 c) Cracking;
 
@@ -108,16 +108,16 @@ h) Alquilação;
 
 ij) Isomerização;
 
-k) Apenas no que respeita aos óleos pesados da posição ex 27 10, dessulfuração, pela ação do hidrogénio, de que resulte uma redução de, pelo menos, 85 % do teor de enxofre dos produtos tratados (método ASTM D 1266-59 T);
+k) Apenas no que respeita aos óleos pesados da posição ex 2710, dessulfuração, pela ação do hidrogénio, de que resulte uma redução de, pelo menos, 85 % do teor de enxofre dos produtos tratados (método ASTM D 1266-59 T);
 
 l) Apenas no que respeita aos produtos da posição 2710, desparafinagem por um processo diferente da simples filtração;
 
-m) Apenas no que respeita aos óleos pesados da posição ex 27 10, tratamento pelo hidrogénio, diferente da dessulfuração, no qual o hidrogénio participa ativamente numa reação química realizada a uma pressão superior a 20 bar e a uma temperatura superior a 250 ºC, com a intervenção de um catalisador. Os tratamentos de acabamento, pelo hidrogénio, dos óleos lubrificantes da posição ex 27 10 que se destinem, designadamente, a melhorar a sua cor ou a sua estabilidade (por exemplo: *hydrofinishing* ou descoloração) não são, pelo contrário, considerados tratamentos definidos;
+m) Apenas no que respeita aos óleos pesados da posição ex 2710, tratamento pelo hidrogénio, diferente da dessulfuração, no qual o hidrogénio participa ativamente numa reação química realizada a uma pressão superior a 20 bar e a uma temperatura superior a 250 ºC, com a intervenção de um catalisador. Os tratamentos de acabamento, pelo hidrogénio, dos óleos lubrificantes da posição ex 2710 que se destinem, designadamente, a melhorar a sua cor ou a sua estabilidade (por exemplo: *hydrofinishing* ou descoloração) não são, pelo contrário, considerados tratamentos definidos;
 
-n) Apenas no que respeita aos fuelóleos da posição ex 27 10, destilação atmosférica, desde que estes produtos destilem, em volume, compreendendo as perdas, menos de 30 % à temperatura de 300 ºC, segundo o método ASTM D 86;
+n) Apenas no que respeita aos fuelóleos da posição ex 2710, destilação atmosférica, desde que estes produtos destilem, em volume, compreendendo as perdas, menos de 30 % à temperatura de 300 ºC, segundo o método ASTM D 86;
 
-o) Apenas no que respeita aos óleos pesados da posição ex 27 10, excluindo o gasóleo e os fuelóleos, tratamento por descargas elétricas de alta frequência;
+o) Apenas no que respeita aos óleos pesados da posição ex 2710, excluindo o gasóleo e os fuelóleos, tratamento por descargas elétricas de alta frequência;
 
-p) Apenas no que respeita aos produtos derivados do petróleo bruto da posição ex 27 12 (excluindo vaselina, ozocerite, cera de linhite, cera de turfa ou parafina que contenha, em peso, menos de 0,75 % de petróleo), desolificação por cristalização fracionada.
+p) Apenas no que respeita aos produtos derivados do petróleo bruto da posição ex 2712 (excluindo vaselina, ozocerite, cera de linhite, cera de turfa ou parafina que contenha, em peso, menos de 0,75 % de petróleo), desolificação por cristalização fracionada.
 
-8.3. Para efeitos das posições ex 27 07 e 2713, as operações simples, tais como a limpeza, decantação, dessalinização, separação da água, filtragem, coloração, marcação, obtenção de um teor de enxofre através da mistura de produtos com teores de enxofre diferentes, bem como qualquer realização conjunta destas operações ou operações semelhantes, não conferem a origem.
+8.3. Para efeitos das posições ex 2707 e 2713, as operações simples, tais como a limpeza, decantação, dessalinização, separação da água, filtragem, coloração, marcação, obtenção de um teor de enxofre através da mistura de produtos com teores de enxofre diferentes, bem como qualquer realização conjunta destas operações ou operações semelhantes, não conferem a origem.

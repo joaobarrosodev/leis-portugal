@@ -3,7 +3,7 @@
 | Colunas | Declarações/notificações/prova do estatuto aduaneiro de mercadorias UE | Base jurídica |
 | --- | --- | --- |
 | E.D. n.º | Número de ordem atribuído ao elemento de dados em causa |  |
-| Antigo E.D. n.º | Número do elemento de dados no anexo B, com a redação que lhe foi dada pelo Regulamento Delegado (UE) 2019/1143 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0024) |  |
+| Antigo E.D. n.º | Número do elemento de dados no anexo B, com a redação que lhe foi dada pelo Regulamento Delegado (UE) 2019/1143 da Comissão [(^1^)](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0024) |  |
 | Dados elemento de classe Nome | Nome do elemento de dados/classe em causa |  |
 | Nome do subelemento/subclasse de dados | Nome do subelemento de dados/subclasse em causa |  |
 | Nome do subelemento de dados | Nome do subelemento de dados em causa |  |
@@ -44,25 +44,31 @@
 | F32 | Declaração sumária de entrada — Remessas expresso — Conjunto mínimo de dados a apresentar antes do carregamento, para as situações definidas no artigo 106.º, n.º 1, segundo parágrafo | Artigo 5.º, ponto 9, e artigo 127.º do Código |
 | F33 | Declaração sumária de entrada — Remessas expresso em carga aérea geral — Conjunto de dados parcial — Carta de porte aéreo *house* apresentada antes da chegada por uma pessoa nos termos do artigo 127.º, n.º 6, do Código e em conformidade com o artigo 113.º, n.º 1 | Artigo 5.º, ponto 9, e artigo 127.º do Código |
 | F34 | Declaração sumária de entrada — Remessas expresso por estrada — Conjunto de dados completo apresentado antes da chegada | Artigo 5.º, ponto 9, e artigo 127.º do Código |
-| F40 | Declaração sumária de entrada — Remessas postais — Conjunto de dados parcial — Informações sobre o documento de transporte rodoviário *master* | Artigo 5.º, ponto 9, e artigo 127.º do Código |
-| F41 | Declaração sumária de entrada — Remessas postais — Conjunto de dados parcial — Informações sobre o documento de transporte ferroviário *master* | Artigo 5.º, ponto 9, e artigo 127.º do Código |
-| F42 | Declaração sumária de entrada — Remessas postais — Conjunto parcial de dados — Carta de porte aéreo *master* com informações necessárias relativas à carta de porte aéreo postal apresentada em conformidade com os prazos aplicáveis para o modo de transporte em causa | Artigo 5.º, ponto 9, e artigo 127.º do Código |
-| F43 | Declaração sumária de entrada — Remessas postais — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, e em conformidade com o artigo 113.º, n.º 2 | Artigo 5.º, ponto 9, e artigo 127.º do Código |
-| F44 | Declaração sumária de entrada — Remessas postais — Conjunto de dados parcial — Número de identificação do recipiente apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, e em conformidade com o artigo 113.º, n.º 2 | Artigo 5.º, ponto 9, e artigo 127.º do Código |
-| F45 | Declaração sumária de entrada — Remessas postais — Conjunto de dados parcial — Apenas Conhecimento de embarque *master* | Artigo 5.º, ponto 9, e artigo 127.º do Código |
+| [▼M17](http://publications.europa.eu/resource/celex/32026R1022) |  |  |
+| F40 | Declaração sumária de entrada — Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Informações sobre o documento de transporte rodoviário *master* | Artigo 5.º, ponto 9, e artigo 127.º do Código |
+| F41 | Declaração sumária de entrada — Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Informações sobre o documento de transporte ferroviário *master* | Artigo 5.º, ponto 9, e artigo 127.º do Código |
+| F42 | Declaração sumária de entrada — Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto parcial de dados — Carta de porte aéreo *master* com informações necessárias relativas à carta de porte aéreo postal apresentada em conformidade com os prazos aplicáveis para o modo de transporte em causa | Artigo 5.º, ponto 9, e artigo 127.º do Códig |
+| F43 | Declaração sumária de entrada — Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Conjunto mínimo de dados apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, e em conformidade com o artigo 113.º, n.º 2 | Artigo 5.º, ponto 9, e artigo 127.º do Código |
+| F44 | Declaração sumária de entrada — Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Número de identificação do recipiente apresentado antes do carregamento em conformidade com o artigo 106.º, n.º 1, segundo parágrafo, e em conformidade com o artigo 113.º, n.º 2 | Artigo 5.º, ponto 9, e artigo 127.º do Códig |
+| F45 | Declaração sumária de entrada — Mercadorias transportadas sob a responsabilidade de um operador postal — Conjunto de dados parcial — Apenas Conhecimento de embarque *master* | Artigo 5.º, ponto 9, e artigo 127.º do Código |
+| [▼M13](http://publications.europa.eu/resource/celex/32024R0249) |  |  |
 | F50 | Declaração sumária de entrada — Modo de transporte rodoviário | Artigo 5.º, ponto 9, e artigo 127.º do Código |
 | F51 | Declaração sumária de entrada — Modo de transporte ferroviário | Artigo 5.º, ponto 9, e artigo 127.º do Código |
 | G2 | Notificação de chegada | Artigo 133.º do Código |
 | G3 | Apresentação das mercadorias à alfândega | Artigo 5.º, ponto 33, e artigo 139.º do Código |
 | G4 | Declaração de depósito temporário | Artigo 5.º, ponto 17, e artigo 145.º do Código |
 | G5 | Notificação de chegada em caso de circulação de mercadorias em depósito temporário | Artigo 148.º, n.º 5, alíneas b) e c), do Código |
-| H1 | Declaração de introdução em livre prática e regime especial — Utilização específica — Declaração de regime de destino especial | Declaração de introdução em livre prática Artigo 5.º, ponto 12, artigos 162.º e 201.º do Código Declaração de regime de destino especial: Artigo 5.º, ponto 12, artigos 162.º, 210.º e 254.º do Código |
+| [▼M17](http://publications.europa.eu/resource/celex/32026R1022) |  |  |
+| H1 | Declaração de introdução em livre prática e regime especial — Utilização específica — Declaração de regime de destino especial | Declaração de introdução em livre prática Artigo 5.º, ponto 12, artigos 162.º e 201.° do Código Declaração de regime de destino especial: Artigo 5.º, ponto 12, artigos 162.º, 210.° e 254.° do Código |
+| [▼M13](http://publications.europa.eu/resource/celex/32024R0249) |  |  |
 | H2 | Regime especial — Armazenamento — Declaração de regime de entreposto aduaneiro | Artigo 5.º, ponto 12, artigos 162.º, 210.º e 240.º do Código |
 | H3 | Regime especial — Utilização específica — Declaração de importação temporária | Artigo 5.º, ponto 12, artigos 162.º, 210.º e 250.º do Código |
 | H4 | Regime especial — Aperfeiçoamento — Declaração para aperfeiçoamento ativo | Artigo 5.º, ponto 12, artigos 162.º, 210.º e 256.º do Código |
 | H5 | Declaração para introdução de mercadorias no âmbito do comércio com territórios fiscais especiais | Artigo 1.º, n.º 3, do Código |
-| H6 | Declaração aduaneira no tráfego postal para introdução em livre prática | Artigo 5.º, ponto 12, artigos 162.º e 201.º do Código |
-| H7 | Declaração aduaneira de introdução em livre prática, no que respeita a uma remessa que beneficia de uma franquia de direitos de importação em conformidade com o artigo 23.º, n.º 1, ou com o artigo 25.º, n.º 1, do Regulamento (CE) n.º 1186/2009 | Artigo 5.º, ponto 12, artigos 162.º e 201.º do Código |
+| [▼M17](http://publications.europa.eu/resource/celex/32026R1022) |  |  |
+| H6 | Declaração aduaneira para introdução em livre prática de mercadorias transportadas sob a responsabilidade de um operador postal | Artigo 5.º, ponto 12, artigos 162.º e 201.° do Código |
+| H7 | Declaração aduaneira de introdução em livre prática de mercadorias em remessas de valor intrínseco não superior a 150 EUR | Artigo 5.º, ponto 12, artigos 162.º e 201.° do Código |
+| [▼M13](http://publications.europa.eu/resource/celex/32024R0249) |  |  |
 | H8 | Declaração aduaneira de introdução em livre prática relativa a mercadorias introduzidas na Irlanda do Norte por um operador de confiança a partir de outra parte do Reino Unido por transporte direto que sejam consideradas como não estando em risco de transitarem posteriormente para a União, na aceção do artigo 5.º, n.º 1 e n.º 2, do Protocolo | Artigo 5.º, ponto 12, e artigos 162.º e 201.º do Código |
 | I1 | Declaração simplificada de importação | Artigo 5.º, ponto 12, e artigo 166.º do Código |
 | I2 | Apresentação das mercadorias à alfândega em caso de inscrição nos registos do declarante ou no contexto de declarações aduaneiras apresentadas antes da apresentação das mercadorias na importação | Artigo 5.º, ponto 33, artigos 171.º e 182.º do Código |
@@ -128,4 +134,4 @@ Símbolo Descrição do símbolo
 
 °°°° É suprimido a partir de 1 de março de 2028
 
-Quando uma disposição do presente anexo for assinalada com *, ***, ****, o anexo B do Regulamento Delegado (UE) 2015/2446 da Comissão, alterado pelo Regulamento Delegado (UE) 2021/234 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/c61d4cc6-f90b-11ef-b7db-01aa75ed71a1.0019.02/DOC_1#E0025)) é aplicável até à data fixada no presente quadro.
+Quando uma disposição do presente anexo for assinalada com *, ***, ****, o anexo B do Regulamento Delegado (UE) 2015/2446 da Comissão, alterado pelo Regulamento Delegado (UE) 2021/234 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/2e297d47-8125-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0025)) é aplicável até à data fixada no presente quadro.
