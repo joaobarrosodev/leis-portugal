@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2024-11-17 | REGULAMENTO DELEGADO (UE) 2024/2770 |
 | 2024-11-20 | REGULAMENTO DELEGADO (UE) 2024/2786 e mais 1 ato |
 | 2025-12-30 | REGULAMENTO DELEGADO (UE) 2025/1421 |
+| 2026-07-01 | leis-portugal (ato por identificar) |
