@@ -1,6 +1,6 @@
 ### COMISSÃO EUROPEIA
 
-| Fundo em causa [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0224): | <type="S" input="S" > [(^2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0225) |
+| Fundo em causa [(^1^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0224): | <type="S" input="S" > [(^2^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0225) |
 | --- | --- |
 | Referência da Comissão (CCI): | <type="S" input="S"> |
 | Designação do programa: | <type="S" input="G"> |
@@ -13,7 +13,7 @@
 
 Em conformidade com o artigo 91.º, o presente pedido de pagamento refere-se ao exercício contabilístico:
 
-| De [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0226) | <type="D" input="G"> | até: | <type="D" input="G"> |
+| De [(^1^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0226) | <type="D" input="G"> | até: | <type="D" input="G"> |
 | --- | --- | --- | --- |
 | (^1^) Primeiro dia do exercício contabilístico, codificado automaticamente pelo sistema eletrónico. |  |  |  |
 
@@ -23,7 +23,7 @@ Despesas discriminadas por prioridade e, se for o caso, por categoria de regiõe
 
 Este quadro não deve incluir as despesas ligadas a objetivos específicos relativamente aos quais as condições habilitadoras não estão cumpridas, com exceção das operações que contribuem para o cumprimento das condições habilitadoras.
 
-| Prioridade | Base de cálculo (pública ou total) [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0227) | Montante total da despesa elegível incorrida pelos beneficiários e paga no âmbito da execução das operações, nos termos do artigo 91.º, n.º 3, alínea a), e do artigo 91.º, n.º 4, alínea c) | Montante total da contribuição da União, nos termos do artigo 91.º, n.º 4, alíneas a) e b) | Montante da assistência técnica, nos termos do artigo 91.º, n.º 3, alínea b) | Montante total da contribuição pública feita ou a fazer, nos termos do artigo 91.º, n.º 3, alínea c) |
+| Prioridade | Base de cálculo (pública ou total) [(^1^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0227) | Montante total da despesa elegível incorrida pelos beneficiários e paga no âmbito da execução das operações, nos termos do artigo 91.º, n.º 3, alínea a), e do artigo 91.º, n.º 4, alínea c) | Montante total da contribuição da União, nos termos do artigo 91.º, n.º 4, alíneas a) e b) | Montante da assistência técnica, nos termos do artigo 91.º, n.º 3, alínea b) | Montante total da contribuição pública feita ou a fazer, nos termos do artigo 91.º, n.º 3, alínea c) |
 | --- | --- | --- | --- | --- | --- |
 | (A) | (B) | (C) | (D) | (E) |  |
 | Prioridade 1 |  |  |  |  |  |

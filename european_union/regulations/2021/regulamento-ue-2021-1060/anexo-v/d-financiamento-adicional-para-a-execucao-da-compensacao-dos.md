@@ -2,7 +2,7 @@
 
 Informação a facultar para cada regime/auxílio ad hoc previsto
 
-| Região | Nome da(s) região/ões (NUTS) [(^1^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0144) | ...... … |
+| Região | Nome da(s) região/ões (NUTS) [(^1^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0144) | ...... … |
 | --- | --- | --- |
 | Autoridade que concede o auxílio | Nome | ... |
 | Endereço postal Endereço Web | ...... |  |
@@ -10,22 +10,22 @@ Informação a facultar para cada regime/auxílio ad hoc previsto
 | Base jurídica nacional (referência à publicação oficial nacional relevante) | ......... |  |
 | Ligação Web ao texto integral da medida de auxílio | ... |  |
 | Tipo de medida | □ Regime |  |
-| □ Auxílio ad hoc | Nome do beneficiário e do grupo [(^2^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0145) a que pertence...... |  |
+| □ Auxílio ad hoc | Nome do beneficiário e do grupo [(^2^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0145) a que pertence...... |  |
 | Alteração de um regime de auxílio ou de um auxílio ad hoc existentes |  | Referência da Comissão relativa ao auxílio |
 | □ Prorrogação | ...... |  |
 | □ Alteração | ...... |  |
-| Duração [(^3^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0146) | □ Regime | dd/mm/aaaa a dd/mm/aaaa |
-| Data de concessão [(^4^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0147) | □ Auxílio ad hoc | dd/mm/aaaa |
+| Duração [(^3^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0146) | □ Regime | dd/mm/aaaa a dd/mm/aaaa |
+| Data de concessão [(^4^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0147) | □ Auxílio ad hoc | dd/mm/aaaa |
 | Setor(es) económico(s) abrangido(s) | □ Todos os setores económicos elegíveis para receber auxílios |  |
-| □ Auxílio limitado a determinados setores: especificar a nível do grupo NACE [(^5^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0148) | ............ |  |
+| □ Auxílio limitado a determinados setores: especificar a nível do grupo NACE [(^5^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0148) | ............ |  |
 | Tipo de beneficiário | □ PME |  |
 | □ Grandes empresas |  |  |
-| Orçamento | Montante total anual do orçamento previsto ao abrigo do regime [(^6^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0149) | Moeda nacional... (em números inteiros)... |
-| Montante global do auxílio ad hoc concedido à empresa [(^7^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0150) | Moeda nacional... (em números inteiros)... |  |
-| □ Para garantias [(^8^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0151) | Moeda nacional... (em números inteiros)... |  |
+| Orçamento | Montante total anual do orçamento previsto ao abrigo do regime [(^6^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0149) | Moeda nacional... (em números inteiros)... |
+| Montante global do auxílio ad hoc concedido à empresa [(^7^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0150) | Moeda nacional... (em números inteiros)... |  |
+| □ Para garantias [(^8^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0151) | Moeda nacional... (em números inteiros)... |  |
 | Instrumento de auxílio | □ Subvenção/Bonificação de juros |  |
 | □ Empréstimo/Adiantamentos reembolsáveis |  |  |
-| □ Garantia (se adequado, com referência à decisão da Comissão [(^9^)](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0152) |  |  |
+| □ Garantia (se adequado, com referência à decisão da Comissão [(^9^)](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0152) |  |  |
 | □ Benefício fiscal ou isenção fiscal |  |  |
 | □ Disponibilização de financiamento de risco |  |  |
 | □ Outro (especificar)... |  |  |

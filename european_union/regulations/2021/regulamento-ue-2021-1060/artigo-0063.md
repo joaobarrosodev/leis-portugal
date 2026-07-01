@@ -18,11 +18,15 @@ No que se refere ao FTJ, as despesas relativas a operações contribuem para a e
 
 6. As operações que tenham sido materialmente concluídas ou totalmente executadas antes da apresentação do pedido de financiamento ao abrigo do programa, quer todos os pagamentos correspondentes tenham ou não sido efetuados, não podem ser selecionadas para apoio dos Fundos. O presente número não se aplica à compensação de custos adicionais nas regiões ultraperiféricas no âmbito do FEAMPA nos termos do artigo 24.º do Regulamento FEAMPA, nem ao apoio no âmbito do financiamento adicional para as regiões ultraperiféricas nos termos do artigo 110.º, n.º 1, alínea e), do presente regulamento.
 
+O primeiro parágrafo do presente número não se aplica ao apoio a ações de solidariedade, conforme definida no artigo 2.º, ponto 15, do Regulamento FAMI e do artigo 2.º, ponto 11, do Regulamento IGFV.
+
 7. Qualquer despesa que se torne elegível em virtude de uma alteração ao programa é elegível a partir da data de apresentação do pedido correspondente à Comissão.
 
 A despesa torna-se elegível em virtude de uma alteração ao programa quando for acrescentado ao programa um novo tipo de intervenção referido no quadro 1 do anexo I, no caso do FEDER, do Fundo de Coesão e do FTJ, ou nos regulamentos específicos de cada Fundo, no caso do FEAMPA, do FAMI, do FSI e do IGFV.
 
 Caso um programa seja alterado para dar resposta a catástrofes naturais, pode prever que a elegibilidade das despesas relacionadas com essa alteração tenha início na data da ocorrência da catástrofe natural.
+
+Se um programa for alterado para introduzir apoio financeiro a ações de solidariedade, conforme definida no artigo 2.º, ponto 15, do Regulamento FAMI e no artigo 2.º, ponto 11, do Regulamento IGFV, o programa pode prever que a elegibilidade das despesas relativas a essa alteração tenha início em 11 de junho de 2024.
 
 8. Sempre que seja aprovado um novo programa, as despesas são elegíveis a partir da data de apresentação do pedido correspondente à Comissão.
 

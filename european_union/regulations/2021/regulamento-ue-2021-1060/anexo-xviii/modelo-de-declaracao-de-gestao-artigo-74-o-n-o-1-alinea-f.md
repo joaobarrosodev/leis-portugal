@@ -2,7 +2,7 @@
 
 Eu/Nós, abaixo assinado/a(s) (apelido(s), nome(s) próprio(s), título(s) ou função/ões), responsável/eis pela autoridade de gestão do programa (designação do programa, n.º CCI),
 
-com base na execução do (designação do programa) durante o exercício contabilístico encerrado em 30 de junho de (ano), com base no meu/nosso julgamento e em todas as informações de que disponho/dispomos na data de apresentação das contas à Comissão, incluindo os resultados das verificações de gestão realizadas em conformidade com o artigo 74.º do Regulamento (UE) n.º 2021/1060 do Parlamento Europeu e do Conselho ([^50^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0205)) e das auditorias relativas às despesas incluídas nos pedidos de pagamento apresentados à Comissão para o exercício contabilístico encerrado em 30 de junho de … (ano),
+com base na execução do (designação do programa) durante o exercício contabilístico encerrado em 30 de junho de (ano), com base no meu/nosso julgamento e em todas as informações de que disponho/dispomos na data de apresentação das contas à Comissão, incluindo os resultados das verificações de gestão realizadas em conformidade com o artigo 74.º do Regulamento (UE) n.º 2021/1060 do Parlamento Europeu e do Conselho ([^50^](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0205)) e das auditorias relativas às despesas incluídas nos pedidos de pagamento apresentados à Comissão para o exercício contabilístico encerrado em 30 de junho de … (ano),
 
 e tendo em conta as minhas/nossas obrigações nos termos do Regulamento (UE) n.º.2021./1060,
 

@@ -26,10 +26,10 @@ f) Todos os dados e documentos anteriormente disponíveis, tratados pelo sistema
 
 2. Responsabilidades das autoridades do programa no que respeita às modalidades de transmissão dos documentos e dados em todos os intercâmbios
 
-2.1. Garantir a utilização de uma assinatura eletrónica compatível com um dos três tipos de assinatura eletrónica definidos no Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^47^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0194)).
+2.1. Garantir a utilização de uma assinatura eletrónica compatível com um dos três tipos de assinatura eletrónica definidos no Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^47^](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0194)).
 
 2.2. Assegurar o armazenamento da data de transmissão dos documentos e dados pelo beneficiário às autoridades do programa e vice-versa.
 
 2.3. Garantir a acessibilidade, quer diretamente através de uma interface de utilizador interativa (uma aplicação Web), quer através de uma interface técnica que permita a sincronização e a transmissão de dados automáticas entre os sistemas dos beneficiários e dos Estados-Membros.
 
-2.4. Assegurar a proteção da privacidade e dos dados pessoais para as pessoas singulares e do sigilo comercial para as entidades jurídicas, nos termos da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^48^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0195)) e do Regulamento (UE) 2016/679.
+2.4. Assegurar a proteção da privacidade e dos dados pessoais para as pessoas singulares e do sigilo comercial para as entidades jurídicas, nos termos da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^48^](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0195)) e do Regulamento (UE) 2016/679.

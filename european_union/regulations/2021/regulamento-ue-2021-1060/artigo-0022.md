@@ -70,7 +70,7 @@ f) A utilização planeada da assistência técnica prevista nos termos do artig
 
 g) Um plano de financiamento que inclua:
 
-i) um quadro que indique o total das dotações financeiras para cada Fundo e, sempre que aplicável, para cada categoria de região, para todo o período de programação e por ano, incluindo quaisquer montantes transferidos nos termos do artigo 26.º ou do artigo 27.º, e o pedido, pelo Estado-Membro, de medidas de apoio que contribuam para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/b2003f68-c4c4-11f0-8da2-01aa75ed71a1.0022.02/DOC_1#E0016)),
+i) um quadro que indique o total das dotações financeiras para cada Fundo e, sempre que aplicável, para cada categoria de região, para todo o período de programação e por ano, incluindo quaisquer montantes transferidos nos termos do artigo 26.º ou do artigo 27.º, e o pedido, pelo Estado-Membro, de medidas de apoio que contribuam para os objetivos estabelecidos no artigo 21.º-C, n.º 3, do Regulamento (UE) 2021/241 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/c7c93f2c-4e49-11f1-b3e2-01aa75ed71a1.0022.02/DOC_1#E0016)),
 
 ii) para os programas apoiados pelo FEDER, pelo FSE+, pelo Fundo de Coesão e pelo FJT, um quadro que especifique o total das dotações financeiras para cada prioridade, por Fundo e por categoria de região, caso aplicável, e a contribuição nacional, indicando se esta é composta por contribuições públicas e privadas, ou ambas,
 

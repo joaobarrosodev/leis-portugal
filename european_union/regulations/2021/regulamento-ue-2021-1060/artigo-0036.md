@@ -12,6 +12,8 @@ O Estado-Membro indica a sua escolha no que respeita à forma de contribuição 
 
 No que se refere aos programas apoiados pelo FAMI, pelo FSI e pelo IGFV e para os programas Interreg, a contribuição da União para a assistência técnica é efetuada apenas nos termos do artigo 51.º, alínea e).
 
+3-A. Em derrogação do n.º 3 do presente artigo, não é concedida qualquer contribuição da União a assistência técnica para apoiar ações de solidariedade, conforme definida no artigo 2.º, ponto 15, do Regulamento FAMI e no artigo 2.º, ponto 11, do Regulamento IGFV.
+
 4.
 
 Sempre que a contribuição da União para a assistência técnica num Estado-Membro seja reembolsada nos termos do artigo 51.º, alínea b), aplicam-se os seguintes elementos:
