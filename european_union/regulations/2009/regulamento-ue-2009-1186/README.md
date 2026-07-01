@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-10 | Regulamento (CE) n. o 1186/2009 do Conselho, de 16 de Novembro de 2009 |
+| 2026-07-01 | REGULAMENTO (UE) 2026/382 |

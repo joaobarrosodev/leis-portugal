@@ -70,14 +70,6 @@
 
 [Artigo 22.º](artigo-0022.md)
 
-## CAPÍTULO V
-
-### Remessas de valor insignificante
-
-[Artigo 23.º](artigo-0023.md)
-
-[Artigo 24.º](artigo-0024.md)
-
 ## CAPÍTULO VI
 
 ### Remessas enviadas de particular a particular
@@ -198,6 +190,10 @@
 
 ### Mercadorias enviadas a organismos com fins caritativos e filantrópicos; objectos destinados a cegos e a outras pessoas deficientes
 
+## A.
+
+### Para a realização de objectivos gerais
+
 [Artigo 61.º](artigo-0061.md)
 
 [Artigo 62.º](artigo-0062.md)
@@ -208,13 +204,29 @@
 
 [Artigo 65.º](artigo-0065.md)
 
+## B.
+
+### Para pessoas deficientes
+
+## 1.
+
+### Objectos destinados a cegos
+
 [Artigo 66.º](artigo-0066.md)
 
 [Artigo 67.º](artigo-0067.md)
 
+## 2.
+
+### Objectos destinados a outros deficientes
+
 [Artigo 68.º](artigo-0068.md)
 
 [Artigo 69.º](artigo-0069.md)
+
+## 3.
+
+### Disposições comuns
 
 [Artigo 70.º](artigo-0070.md)
 
@@ -223,6 +235,10 @@
 [Artigo 72.º](artigo-0072.md)
 
 [Artigo 73.º](artigo-0073.md)
+
+## C.
+
+### Para as vítimas de catástrofes
 
 [Artigo 74.º](artigo-0074.md)
 
@@ -264,13 +280,25 @@
 
 ### Mercadorias importadas para fins de prospecção comercial
 
+## A.
+
+### Amostras de mercadorias de valor insignificante
+
 [Artigo 86.º](artigo-0086.md)
+
+## B.
+
+### Impressos e objectos de carácter publicitário
 
 [Artigo 87.º](artigo-0087.md)
 
 [Artigo 88.º](artigo-0088.md)
 
 [Artigo 89.º](artigo-0089.md)
+
+## C.
+
+### Produtos utilizados ou consumidos por ocasião de uma exposição ou manifestação semelhante
 
 [Artigo 90.º](artigo-0090.md)
 
@@ -426,16 +454,32 @@
 
 [Artigo 134.º](artigo-0134.md)
 
+## ANEXO I
+
+[A. Livros, publicações e documentos](anexo-i/a-livros-publicacoes-e-documentos.md)
+
+[B. Material visual e auditivo de carácter educativo, científico ou cultural](anexo-i/b-material-visual-e-auditivo-de-caracter-educativo-cientific.md)
+
+## ANEXO II
+
+[A. Material visual e auditivo de carácter educativo, científico ou cultural](anexo-ii/a-material-visual-e-auditivo-de-caracter-educativo-cientific.md)
+
+[B. Objectos de colecção e objectos de arte de carácter educativo, científico ou cultural](anexo-ii/b-objectos-de-coleccao-e-objectos-de-arte-de-caracter-educat.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
+## ANEXO V
+
+[REGULAMENTO REVOGADO COM A LISTA DAS SUCESSIVAS ALTERAÇÕES](anexo-v/regulamento-revogado-com-a-lista-das-sucessivas-alteracoes.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/20b34435-21a5-4ed5-a430-bf7afb3404ab.0018.02/DOC_1#ntc1-L_2009324PT.01002301-E0001) Parecer de 24 de Março de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/20b34435-21a5-4ed5-a430-bf7afb3404ab.0018.02/DOC_1#ntc2-L_2009324PT.01002301-E0002) [JO L 105 de 23.4.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_105_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 346 de 29.12.2007, p. 6.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/20b34435-21a5-4ed5-a430-bf7afb3404ab.0018.02/DOC_1#ntc3-L_2009324PT.01002301-E0003) Ver anexo V.
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/20b34435-21a5-4ed5-a430-bf7afb3404ab.0018.02/DOC_1#ntc4-L_2009324PT.01002301-E0004) [JO L 302 de 19.10.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_302_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/20b34435-21a5-4ed5-a430-bf7afb3404ab.0018.02/DOC_1#ntc5-L_2009324PT.01002301-E0005) [JO L 346 de 29.12.2007, p. 6](http://publications.europa.eu/resource/oj/JOL_2007_346_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/20b34435-21a5-4ed5-a430-bf7afb3404ab.0018.02/DOC_1#ntc6-L_2009324PT.01002301-E0006) [JO L 347 de 11.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_347_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 347 de 11.12.2006, p. 1.

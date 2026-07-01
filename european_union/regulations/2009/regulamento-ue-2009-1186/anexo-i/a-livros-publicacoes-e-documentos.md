@@ -1,0 +1,19 @@
+### A. Livros, publicações e documentos
+
+| Código NC | Designação das mercadorias |
+| --- | --- |
+| 3705 | Chapas e filmes fotográficos, impressionados e revelados, excepto filmes cinematográficos: |
+| ex 3705 90 10 | – Microfilmes de livros, de álbuns ou de livros de imagens e de álbuns para desenhar ou colorir para crianças, de livros-cadernos, de colecções de problemas, de palavras cruzadas, de jornais e periódicos e de documentos ou relatórios de carácter não comercial e ilustrações isoladas, páginas impressas e provas destinadas à produção de livros |
+| ex 3705 10 00 | – Filmes de reprodução destinados à produção de livros |
+| ex 3705 90 90 |  |
+| 4903 00 00 | Álbuns ou livros de ilustrações e álbuns para desenhar ou colorir, para crianças |
+| 4905 | Obras cartográficas de qualquer espécie, incluídas as cartas murais, as plantas topográficas e os globos, impressos: – Outros: |
+| ex 4905 99 00 | – – Outros: – Mapas relativos a domínios tais como geologia, zoologia, botânica, mineralogia, paleontologia, arqueologia, etnologia, meteorologia, climatologia e geofísica |
+| ex 4906 00 00 | Planos e desenhos de arquitectura ou de carácter industrial ou técnico e suas reproduções |
+| 4911 | Outros impressos, incluídas as estampas, gravuras e fotografias: |
+| 4911 10 | – Impressos publicitários, catálogos comerciais e semelhantes: |
+| ex 4911 10 90 | – – Outros: – Catálogos de livros e de publicações, postos à venda por uma casa editora ou por uma livraria estabelecidas fora do território das Comunidades Europeias – Catálogos de filmes, de registos ou de qualquer outro material visual e auditivo de carácter educativo, científico ou cultural – Cartazes de propaganda turística e publicações turísticas (brochuras, guias, horários, prospectos desdobráveis e publicações semelhantes), ilustrados ou não, incluindo os que foram editados por empresas privadas, para promoção junto do público de viagens a efectuar fora do território das Comunidades Europeias, incluindo as suas microreproduções [(^1^)](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0004) – Material publicitário de informação bibliográfica destinado à distribuição gratuita [(^1^)](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0004) – Outros: |
+| 4911 99 00 | – – Outros: – Ilustrações isoladas, páginas impressas e provas em papel destinadas à produção de livros, incluindo as suas microreproduções [(^1^)](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0004) – Micro-reproduções de livros, de álbuns ou de livros de imagens e de álbuns para desenhar ou colorir para crianças, livros-cadernos, de colecções de problemas, de palavras cruzadas, de jornais e periódicos e de documentos ou relatórios de carácter não comercial [(^1^)](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0004) – Publicações convidando para promoção da realização de estudos fora do território das Comunidades Europeias, incluindo as suas microreproduções [(^1^)](http://publications.europa.eu/resource/cellar/42f72519-53c2-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#E0004) – Diagramas meteorológicos e geofísicos |
+| 9023 00 | Instrumentos, aparelhos e modelos, concebidos para demonstração (por exemplo: no ensino e nas exposições), não susceptíveis de outros usos: |
+| ex 9023 00 80 | – Outros: – Mapas em relevo relativos aos domínios científicos tais como geologia, zoologia, botânica, mineralogia, paleontologia, arqueologia, etnologia, meteorologia, climatologia e geofísica |
+| (^1^) São excluídos da franquia os artigos em que a publicidade exceda 25 % da superfície. No caso de publicações e de cartazes de propaganda turística, esta percentagem apenas diz respeito à publicidade comercial privada. |  |

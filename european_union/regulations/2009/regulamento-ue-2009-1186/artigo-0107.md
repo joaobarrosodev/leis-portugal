@@ -1,8 +1,10 @@
 ###### Artigo 107.º
 
-1. Sem prejuízo dos artigos 108.º, 109.º e 110.º:
+1.
 
-a) O carburante contido nos reservatórios normais: — dos veículos automóveis de turismo, — dos veículos automóveis comerciais e dos motociclos, dos recipientes destinados a usos especiais, que entrem no território aduaneiro da Comunidade;
+Sem prejuízo dos artigos 108.º, 109.º e 110.º:
+
+a) O carburante contido nos reservatórios normais:
 
 — dos veículos automóveis de turismo,
 
@@ -12,9 +14,11 @@ b) O carburante contido em reservatórios portáteis transportados em veículos 
 
 são admitidos com franquia de direitos de importação.
 
-2. Para efeitos do n.º 1, entende-se por:
+2.
 
-a) «Veículo automóvel comercial» qualquer veículo rodoviário a motor (incluindo os tractores com ou sem reboque) que, pelo seu tipo de construção e equipamento, esteja apto e se destine a transportar com ou sem remuneração: — mais de nove pessoas, incluindo o condutor, — mercadorias, assim como qualquer veículo rodoviário para uso especial que não seja o transporte propriamente dito;
+Para efeitos do n.º 1, entende-se por:
+
+a) «Veículo automóvel comercial» qualquer veículo rodoviário a motor (incluindo os tractores com ou sem reboque) que, pelo seu tipo de construção e equipamento, esteja apto e se destine a transportar com ou sem remuneração:
 
 — mais de nove pessoas, incluindo o condutor,
 
@@ -22,7 +26,7 @@ a) «Veículo automóvel comercial» qualquer veículo rodoviário a motor (incl
 
 b) «Veículo automóvel de turismo» qualquer veículo automóvel não abrangido pela definição da alínea a);
 
-c) «Reservatórios normais»: — os reservatórios fixados com carácter permanente pelo construtor em todos os veículos automóveis do mesmo tipo que o veículo em causa e cuja instalação permanente permita a utilização directa do carburante, tanto para a tracção dos veículos como, se for caso disso, para o funcionamento, durante o transporte, dos sistemas de refrigeração e de outros sistemas, — os reservatórios a gás adaptados a veículos a motor que permitam a utilização directa do gás como carburante, assim como os reservatórios adaptados aos outros sistemas com que o veículo pode estar equipado, — os reservatórios fixados com carácter permanente pelo construtor em todos os recipientes do mesmo tipo do recipiente em causa e cuja instalação permanente permita a utilização directa do carburante para o funcionamento, durante o transporte, dos sistemas de refrigeração e de outros sistemas com o quais são equipados os recipientes destinados a usos especiais;
+c) «Reservatórios normais»:
 
 — os reservatórios fixados com carácter permanente pelo construtor em todos os veículos automóveis do mesmo tipo que o veículo em causa e cuja instalação permanente permita a utilização directa do carburante, tanto para a tracção dos veículos como, se for caso disso, para o funcionamento, durante o transporte, dos sistemas de refrigeração e de outros sistemas,
 
