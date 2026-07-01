@@ -1,6 +1,6 @@
-## ANEXO I
+### Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos técnicos do ICVV ([^1^](http://publications.europa.eu/resource/cellar/1a0ed534-4e3c-11f1-b3e2-01aa75ed71a1.0001.02/DOC_1#E0001))
 
-| **Nome científico** | **Nome comum** | **Protocolo ICVV** |
+| Nome científico | Nome comum | Protocolo ICVV |
 | --- | --- | --- |
 | *Dactylis glomerata* L. | Panasco | TP 31/1 de 25.3.2021. |
 | *Festuca arundinacea* Schreb. | Festuca-alta | TP 39/1 de 1.10.2015. |
@@ -21,9 +21,11 @@
 | *Trifolium pratense* L. | Trevo-violeta | TP 5/1 rev. de 13.2.2025. |
 | *Vicia faba* L. | Favarola | TP 8/1 de 19.3.2019. |
 | *Vicia sativa* L. | Ervilhaca-vulgar | TP 32/1 de 19.4.2016. |
-| *Brassica napus* L. var*. napobrassica* (L.) Rchb. | Rutabaga | TP 89/1 de 11.3.2015. |
+| *Brassica napus* L. var*. napobrassica* (L.) Rchb. | Rutabaga | TP 89/1 rev. de 23.4.2025. |
+| *Brassica oleracea* L. convar*. acephala* (DC.) Alef. var. *medullosa* Thell. | Couve forrageira (couve-repolho-branca) | TP 90/2 de 23.4.2025 |
+| *Brassica oleracea* L. convar. *acephala* (DC.) Alef. var. *viridis* L. | Couve forrageira (couve-galega) | TP 90/2 de 23.4.2025 |
 | *Raphanus sativus* L. var. *oleiformis* Pers. | Rabanete-oleaginoso | TP 178/1 de 15.3.2017. |
-| *Brassica napus L.* (partim) | Colza | TP 36/4 de 31.3.2025. |
+| *Brassica napus* L. (partim) | Colza | TP 36/4 de 31.3.2025. |
 | *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabita | TP 185/1 de 31.3.2025. |
 | *Cannabis sativa* L. | Cânhamo | TP 276/2 rev. de 30.12.2022. |
 | *Glycine max* (L.) Merr. | Soja | TP 80/1 de 15.3.2017. |
@@ -34,7 +36,7 @@
 | *Avena nuda* L. | Aveia-nua | TP 20/3 de 6.3.2020. |
 | *Avena sativa* L. (inclui *A. byzantina* K. Koch) | Aveia | TP 20/3 de 6.3.2020. |
 | *Hordeum vulgare* L. | Cevada | TP 19/5 de 19.3.2019. |
-| *Oryza sativa* L. | Arroz | TP 16/3 de 1.10.2015. |
+| *Oryza sativa* L. | Arroz | TP 16/4 de 23.5.2025. |
 | *Secale cereale* L. | Centeio | TP 58/1 rev. corr. de 27.4.2022. |
 | *Sorghum bicolor* (L.) Moench subsp. *bicolor* | Sorgo | TP 122/1 de 19.3.2019. |
 | *Sorghum bicolor* (L.) Moench subsp. *drummondii* (Steud.) de Wet ex Davidse | Erva-do-sudão | TP 122/1 de 19.3.2019. |
@@ -44,4 +46,3 @@
 | *Triticum turgidum* L. subsp. *durum* (Desf.) van Slageren | Trigo-duro | TP 120/3 de 19.3.2014. |
 | *Zea mays* L. (partim) | Milho | TP 2/3 de 11.3.2010. |
 | *Solanum tuberosum* L. | Batata | TP 23/4 de 28.11.2023. |
-| (^*1^) O texto destes protocolos encontra-se no sítio Web do ICVV (www.cpvo.europa.eu). |  |  |

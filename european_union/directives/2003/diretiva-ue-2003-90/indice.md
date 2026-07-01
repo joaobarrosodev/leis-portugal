@@ -18,9 +18,13 @@
 
 [Artigo 8.º](artigo-0008.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II](anexo-ii/anexo.md)
+[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos técnicos do ICVV (^1^)](anexo-i/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-a-que.md)
+
+## ANEXO II
+
+[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV para a realização de ensaios (^2^)](anexo-ii/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-b-que.md)
 
 ## ANEXO III
 
@@ -49,3 +53,9 @@
 ### PARTE B
 
 [Condições a preencher — Valor agronómico e de utilização para as variedades biológicas adequadas à produção biológica](anexo-v/condicoes-a-preencher.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/1a0ed534-4e3c-11f1-b3e2-01aa75ed71a1.0001.02/DOC_1#src.E0001)) O texto destes protocolos encontra-se no sítio Web do ICVV ([www.cpvo.europa.eu](http://www.cpvo.europa.eu)).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/1a0ed534-4e3c-11f1-b3e2-01aa75ed71a1.0001.02/DOC_1#src.E0002)) O texto destes princípios diretores encontra-se no sítio Web da UPOV ([www.upov.int](http://www.upov.int)).
