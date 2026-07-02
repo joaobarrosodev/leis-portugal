@@ -1,6 +1,6 @@
 ###### Artigo 18.º-A — Acessibilidade da informação no ponto de acesso único europeu
 
-1. A partir de 10 de janeiro de 2028, sempre que tornem públicas quaisquer informações nos termos do artigo 3.º, n.^os^ 1 e 2, do artigo 4.º, n.^os^ 1, 3, 4 e 5, do artigo 5.º, n.º 1, e do artigo 10.º, n.º 1, do presente regulamento, os intervenientes no mercado financeiro e os consultores financeiros transmitem simultaneamente essas informações ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/f17a3a6b-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0004)).
+1. A partir de 10 de janeiro de 2028, sempre que tornem públicas quaisquer informações nos termos do artigo 3.º, n.^os^ 1 e 2, do artigo 4.º, n.^os^ 1, 3, 4 e 5, do artigo 5.º, n.º 1, e do artigo 10.º, n.º 1, do presente regulamento, os intervenientes no mercado financeiro e os consultores financeiros transmitem simultaneamente essas informações ao organismo de recolha competente a que se refere o n.º 3 do presente artigo, para efeitos de tornar essas informações acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/1bc0fbfd-69c2-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 Essas informações devem cumprir os seguintes requisitos:
 

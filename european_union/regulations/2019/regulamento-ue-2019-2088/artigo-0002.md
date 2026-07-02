@@ -28,7 +28,7 @@ j) uma instituição de crédito que presta serviços de gestão de carteiras;
 
 3) «Produto de investimento com base em seguros» ou «IBIP»:
 
-a) um produto de investimento com base em seguros, na aceção do artigo 4.º, ponto 2, do Regulamento (UE) n.º 1286/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f17a3a6b-c57c-11ee-95d9-01aa75ed71a1.0020.02/DOC_1#E0001)); ou
+a) um produto de investimento com base em seguros, na aceção do artigo 4.º, ponto 2, do Regulamento (UE) n.º 1286/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1bc0fbfd-69c2-11f1-ae88-01aa75ed71a1.0020.02/DOC_1#E0001)); ou
 
 b) um produto de seguros, que é proposto a um investidor profissional e prevê um prazo de vencimento ou um valor de resgate que está total ou parcialmente exposto, de forma direta ou indireta, a flutuações de mercado;
 
