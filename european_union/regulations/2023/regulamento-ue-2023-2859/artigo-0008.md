@@ -14,11 +14,11 @@ a) Qualquer instituição, órgão ou organismo da União;
 
 b) Qualquer autoridade competente designada por um Estado-Membro nos termos de um ato legislativo da União;
 
-c) Qualquer membro do Sistema Estatístico Europeu, tal como definido no artigo 4.º do Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/76ea2395-5444-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0002));
+c) Qualquer membro do Sistema Estatístico Europeu, tal como definido no artigo 4.º do Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/9693fde7-69c9-11f1-ae88-01aa75ed71a1.0021.02/DOC_1#E0002));
 
 d) Qualquer membro do Sistema Europeu de Bancos Centrais;
 
-e) As autoridades de resolução designadas nos termos do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/76ea2395-5444-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0003));
+e) As autoridades de resolução designadas nos termos do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9693fde7-69c9-11f1-ae88-01aa75ed71a1.0021.02/DOC_1#E0003));
 
 f) Qualquer instituição, órgão ou organismo de um Estado-Membro;
 

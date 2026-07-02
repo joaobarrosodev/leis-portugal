@@ -37,3 +37,5 @@
 18. Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho, de 31 de maio de 2023, relativo aos mercados de criptoativos e que altera os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 1095/2010 e as Diretivas 2013/36/UE e (UE) 2019/1937 (JO L 150 de 9.6.2023, p. 40).
 
 19. Regulamento (UE) 2023/2631 do Parlamento Europeu e do Conselho, de 22 de novembro de 2023, relativo às Obrigações Verdes Europeias e à divulgação opcional de informação relativamente a obrigações comercializadas como sustentáveis do ponto de vista ambiental e a obrigações ligadas à sustentabilidade (JO L, 2023/2631, 30.11.2023, ELI: http://data.europa.eu/eli/reg/2023/2631/oj).
+
+20. Regulamento (UE) 2024/3005 do Parlamento Europeu e do Conselho, de 27 de novembro de 2024, relativo à transparência e integridade das atividades de notação ambiental, social e de governação (ASG), e que altera os Regulamentos (UE) 2019/2088 e (UE) 2023/2859 (JO L, 2024/3005, 12.12.2024, ELI: http://data.europa.eu/eli/reg/2024/3005/oj).
