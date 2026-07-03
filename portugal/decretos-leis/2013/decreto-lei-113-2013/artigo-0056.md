@@ -24,7 +24,7 @@ j) A libertação ou o realojamento de animais, em violação do disposto no art
 
 k) A violação do disposto no n.º 1 do artigo 21.º, no que se refere à falta de autorização e de registo de criadores, fornecedores e utilizadores de animais;
 
-l) A falta de autorização das pessoas que executam as funções referidas nas alíneas a), b) e c) do n.º 2 do artigo 31.º, em violação do disposto no n.º 5 do mesmo artigo;
+l) A falta de autorização das pessoas que executam as funções referidas no n.º 2 do artigo 31.º, em violação do disposto no n.º 5 do mesmo artigo;
 
 m) A violação do disposto no artigo 32.º, relativamente aos requisitos específicos em matéria de pessoal;
 
@@ -34,18 +34,24 @@ o) A violação do disposto no n.º 1 do artigo 34.º, respeitante à obrigatori
 
 p) A não manutenção dos registos sobre os animais previstos nos artigos 38.º e 39.º ou a sua manutenção em violação do disposto nos referidos artigos;
 
-q) A não marcação dos animais mencionados no artigo 40.º;
+q) A violação do disposto no n.º 2 do artigo 38.º-A;
 
-r) A violação do disposto nos n.os 1 e 2 do artigo 41.º, relativamente aos cuidados a prestar aos animais e ao seu alojamento;
+r) A não marcação dos animais mencionados no artigo 40.º;
 
-s) A falta de autorização de projeto a que se refere o n.º 1 do artigo 42.º;
+s) A violação do disposto nos n.os 1 e 2 do artigo 41.º, relativamente aos cuidados a prestar aos animais e ao seu alojamento;
 
-t) A violação do disposto nos n.os 2 e 3 do artigo 42.º, relativamente à autorização de projetos;
+t) A falta de autorização de projeto a que se refere o n.º 1 do artigo 42.º;
 
-u) A não comunicação às autoridades competentes de qualquer modificação no projeto que implique a alteração ou a renovação da autorização e que possa ter repercussões negativas no bem-estar dos animais, em violação do disposto no artigo 50.º
+u) A violação do disposto nos n.os 2 e 3 do artigo 42.º, relativamente à autorização de projetos;
+
+v) A violação do disposto no n.º 5 do artigo 49.º;
+
+w) A não comunicação às autoridades competentes de qualquer modificação no projeto que implique a alteração ou a renovação da autorização e que possa ter repercussões negativas no bem-estar dos animais, em violação do disposto no artigo 50.º
 
 2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
 
 3 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2026 - Diário da República n.º 85/2026, Série I de 2026-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2026-1103934892), em vigor a partir de 2026-07-03.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2019 - Diário da República n.º 7/2019, Série I de 2019-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2019-117663336), em vigor a partir de 2019-01-11

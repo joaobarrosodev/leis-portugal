@@ -8,7 +8,7 @@ Podem ser utilizados outros métodos que não sejam os enumerados no quadro cons
 
 a) Em animais inconscientes, desde que o animal não recupere a consciência antes da morte;
 
-b) Em animais utilizados em investigação agrícola, quando o objetivo do projeto exige que os animais sejam mantidos em condições semelhantes àquelas em que os animais de criação são mantidos para fins comerciais; estes animais podem ser abatidos de acordo com os requisitos estabelecidos no anexo I ao Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1099" title="Link para Regulamento da Comunidade Europeia">1099/2009</a>, do Conselho, de 24 de setembro de 2009, relativo à proteção dos animais no momento da occisão.
+b) Em animais utilizados em investigação agrícola, quando o objetivo do projeto exige que os animais sejam mantidos em condições semelhantes àquelas em que os animais de criação são mantidos para fins comerciais; estes animais podem ser abatidos de acordo com os requisitos estabelecidos no anexo I ao Regulamento (CE) n.º 1099/2009, do Conselho, de 24 de setembro de 2009, relativo à proteção dos animais no momento da occisão.
 
 2. A occisão de animais é completada por um dos seguintes métodos:
 
@@ -22,9 +22,11 @@ d) Sangria; ou
 
 e) Confirmação do início do rigor mortis.
 
+Os métodos de confirmação da morte do animal devem ser adequados à espécie a occisar.
+
 3. Quadro:
 
-(ver documento original)
+<img src="https://dre.pt/application/file/1103940879" alt="A imagem não se encontra disponível.">
 
 4. Requisitos:
 
@@ -59,3 +61,7 @@ e) Confirmação do início do rigor mortis.
 15) A utilizar unicamente em condições de campo por um atirador experiente.
 
 16) A utilizar unicamente em condições de terreno, por atiradores experientes, quando não forem possíveis outros métodos.
+
+17) A utilizar unicamente para peixes-zebra (Danio rerio) ≥ 16 dias após a fertilização (dpf) e com um comprimento máximo do corpo de 5 cm. A temperatura do choque hipotérmico deve ser ≤ 4ºC e a diferença de temperatura em relação à temperatura de conservação deve ser ≥ 20ºC. Os peixes não devem ter contacto direto com gelo. O tempo mínimo de exposição deve ser de 5 minutos.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 96/2026 - Diário da República n.º 85/2026, Série I de 2026-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2026-1103934892), em vigor a partir de 2026-07-03, com efeitos a partir de 2026-10-04.

@@ -8,6 +8,12 @@ b) Uma demonstração do cumprimento do requisito de substituição, redução e
 
 2 - O resumo não técnico do projeto é anónimo e não inclui o nome nem o endereço do utilizador, nem dos membros do seu pessoal.
 
-3 - O resumo não técnico do projeto deve especificar se o projeto é objeto de uma avaliação retrospetiva, e em que prazo, devendo, para o efeito, ser atualizado em função dos resultados da referida avaliação.
+3 - O resumo não técnico do projeto deve especificar se o projeto é objeto de uma avaliação retrospetiva, em prazo a determinar pela DGAV.
 
-4 - Os resumos não técnicos dos projetos autorizados, assim como as respetivas atualizações são publicitados no sítio na Internet da DGAV.
+4 - [Revogado.]
+
+5 - A atualização do resumo não técnico deve ocorrer no prazo de seis meses a contar da conclusão da avaliação retrospetiva prevista no n.º 3.
+
+6 - Os utilizadores de animais devem enviar à DGAV as informações necessárias à avaliação retrospetiva até ao final do prazo previsto no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2026 - Diário da República n.º 85/2026, Série I de 2026-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2026-1103934892), em vigor a partir de 2026-07-03.

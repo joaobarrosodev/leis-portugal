@@ -9,3 +9,7 @@ b) Um resumo não técnico do projeto; e
 c) Um formulário que contenha a informação sobre os elementos previstos no anexo VII ao presente decreto-lei, do qual faz parte integrante.
 
 2 - O pedido de autorização dos projetos previsto no número anterior deve ser acompanhado de um parecer não vinculativo, emitido pelo órgão responsável pelo bem-estar dos animais a que se refere o artigo 34.º
+
+3 - O pedido de autorização dos projetos deve ser efetuado, preferencialmente, por via eletrónica, através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2026 - Diário da República n.º 85/2026, Série I de 2026-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2026-1103934892), em vigor a partir de 2026-07-03.

@@ -88,6 +88,8 @@
 
 [Artigo 38.º — Registos sobre os animais](artigo-0038.md)
 
+[Artigo 38.º-A — Informações sobre a apresentação de dados estatísticos](artigo-0038-a.md)
+
 [Artigo 39.º — Informações sobre cães, gatos e primatas não humanos](artigo-0039.md)
 
 [Artigo 40.º — Marcação e identificação de cães, gatos e primatas não humanos](artigo-0040.md)
