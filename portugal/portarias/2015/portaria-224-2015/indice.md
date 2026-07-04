@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Regras de prescrição](artigo-0005.md)
 
-[Artigo 6.º — Prescrição de medicamentos comparticipados](artigo-0006.md)
+[Artigo 6.º — Prescrição de medicamentos](artigo-0006.md)
 
 [Artigo 7.º — Prescrição de medicamentos não comparticipados](artigo-0007.md)
 

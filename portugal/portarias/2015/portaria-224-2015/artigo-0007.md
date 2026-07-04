@@ -17,3 +17,5 @@ c) Prescrição de medicamento destinado a assegurar a continuidade de um tratam
 a) «Reação adversa prévia» em relação à alínea b) do número anterior;
 
 b) «Continuidade de tratamento superior a 28 dias» em relação à alínea c) do número anterior.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 286-B/2026/1 - Diário da República n.º 127/2026, Suplemento, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-b-2026-1144096118), em vigor a partir de 2026-07-04.

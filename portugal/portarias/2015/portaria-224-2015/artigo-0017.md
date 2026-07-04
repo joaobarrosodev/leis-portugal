@@ -6,7 +6,7 @@
 
 3 - As farmácias devem dispensar o medicamento de menor preço de entre os referidos no número anterior, salvo se for outra a opção do utente.
 
-4 - Nas situações previstas pela alínea c) do n.º 3 do artigo 6.º e pela alínea c) do n.º 3 do artigo 7.º é vedada às farmácias a dispensa de medicamento com preço superior ao do medicamento prescrito.
+4 - [Revogado.]
 
 5 - As farmácias apenas podem dispensar, no máximo, a quantidade para garantir o tratamento durante dois meses.
 
@@ -19,6 +19,8 @@ a) Extravio, perda ou roubo de medicamentos;
 b) Ausência prolongada do país.
 
 8 - Em situações de rutura com impacto elevado na saúde pública identificadas pelo INFARMED, I. P., a farmácia pode dispensar outras embalagens do medicamento prescrito com uma forma farmacêutica e/ou dosagens equivalentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 286-B/2026/1 - Diário da República n.º 127/2026, Suplemento, Série I de 2026-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/286-b-2026-1144096118), em vigor a partir de 2026-07-04.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 263/2023 - Diário da República n.º 159/2023, Série I de 2023-08-17](https://diariodarepublica.pt/dr/detalhe/portaria/263-2023-219991258), em vigor a partir de 2023-08-18
 
