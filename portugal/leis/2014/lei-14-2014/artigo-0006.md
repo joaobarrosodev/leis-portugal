@@ -20,12 +20,20 @@ d) Módulos complementares teórico-práticos, de frequência presencial obrigat
 
 4 - Nos casos referidos no número anterior, a escola de condução onde o candidato a condutor se encontra inscrito é responsável por assegurar que este frequentou as horas obrigatórias na plataforma de ensino a distância e obteve avaliação positiva.
 
-5 - No ensino prático de condução, o candidato a condutor deve cumprir, cumulativamente, o número mínimo de horas de condução e quilómetros percorridos, a registar em equipamento próprio, nos termos a definir pela portaria referida no n.º 1 do artigo 69.º.
+5 - O ensino prático da condução pode ser ministrado por:
 
-6 - Podem ser utilizados no ensino prático, como suporte e complemento à formação, simuladores de condução, nos termos a definir pela portaria referida no n.º 1 do artigo 69.º.
+a) Instrutor de condução;
 
-7 - A ministração do ensino das categorias C1E, CE, D1E e DE é restrita à modalidade de prática de condução.
+b) Tutor.
 
-8 - Os conteúdos programáticos para a ministração do ensino teórico e prático são os previstos para o exame de condução, constantes nas partes I e II do Anexo VII do RHLC.
+6 - No ensino prático de condução, o candidato a condutor deve cumprir, cumulativamente, o número mínimo de horas de condução e quilómetros percorridos, a registar em equipamento próprio, nos termos a definir pela portaria referida no n.º 1 do artigo 69.º.
 
-9 - Sem prejuízo do disposto nos n.os 2 e 3 do artigo 33.º do RHLC, o candidato a condutor só pode ser admitido à prova teórica e à prova prática do exame de condução após ter concluído, respetivamente o ensino teórico e o ensino prático, nos termos a definir pela portaria referida no n.º 1 do artigo 69.º.
+7 - Podem ser utilizados no ensino prático, como suporte e complemento à formação, simuladores de condução, nos termos a definir pela portaria referida no n.º 1 do artigo 69.º.
+
+8 - A ministração do ensino das categorias C1E, CE, D1E e DE é restrita à modalidade de prática de condução.
+
+9 - Os conteúdos programáticos para a ministração do ensino teórico e prático são os previstos para o exame de condução, constantes nas partes I e II do Anexo VII do RHLC.
+
+10 - Sem prejuízo do disposto nos n.ºs 2 e 3 do artigo 33.º do RHLC, o candidato a condutor só pode ser admitido à prova teórica e à prova prática do exame de condução após ter concluído, respetivamente o ensino teórico e o ensino prático, nos termos a definir pela portaria referida no n.º 1 do artigo 69.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2026 - Diário da República n.º 108/2026, Série I de 2026-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2026-1129514952), em vigor a partir de 2026-07-05.

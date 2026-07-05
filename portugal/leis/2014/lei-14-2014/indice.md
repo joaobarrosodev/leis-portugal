@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Modalidades de ensino](artigo-0006.md)
 
-[Artigo 7.º — Condução acompanhada por tutor](artigo-0007.md)
+[Artigo 7.º — Aprendizagem acompanhada por tutor para habilitação da categoria B](artigo-0007.md)
 
 [Artigo 8.º — Inscrição em escola de condução](artigo-0008.md)
 
@@ -72,7 +72,7 @@
 
 #### Secção III — Associação de escolas de condução
 
-[Artigo 30.º — Partilha de veículos pesados](artigo-0030.md)
+[Artigo 30.º — Partilha e locação de veículos](artigo-0030.md)
 
 [Artigo 31.º — Ensino teórico partilhado de veículos pesados](artigo-0031.md)
 
