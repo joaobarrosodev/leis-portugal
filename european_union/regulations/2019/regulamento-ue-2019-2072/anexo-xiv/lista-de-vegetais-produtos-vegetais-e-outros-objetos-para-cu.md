@@ -42,9 +42,9 @@ Código NC Designação das mercadorias
 
 4401 21 00 Madeira em estilhas ou em partículas, de coníferas
 
-[**►M27**](http://publications.europa.eu/resource/celex/32026R0826) ex 4401 22 90 **◄** Madeira em estilhas ou em partículas, de não coníferas
+[**►M28**](http://publications.europa.eu/resource/celex/32026R0826) ex 4401 22 90 **◄** Madeira em estilhas ou em partículas, de não coníferas
 
-[**►M27**](http://publications.europa.eu/resource/celex/32026R0826) ex 4401 49 10 ex 4401 49 90 **◄** Desperdícios e resíduos de madeira (exceto serradura), não aglomerados
+[**►M28**](http://publications.europa.eu/resource/celex/32026R0826) ex 4401 49 10 ex 4401 49 90 **◄** Desperdícios e resíduos de madeira (exceto serradura), não aglomerados
 
 ex 4403 11 00 Madeira de coníferas em bruto, não descascada, desalburnada ou esquadriada, tratada com tinta, creosoto ou outros agentes de conservação
 

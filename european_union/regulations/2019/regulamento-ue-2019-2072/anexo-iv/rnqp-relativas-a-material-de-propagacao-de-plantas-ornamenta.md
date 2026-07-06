@@ -10,9 +10,9 @@
 | *Pseudomonas syringae* pv. *persicae* (Prunier, Luisetti &. Gardan) Young, Dye & Wilkie [PSDMPE] | Vegetais para plantação, com exceção de sementes *Prunus persica* (L.) Batsch, *Prunus salicina* Lindl. | 0 % |
 | *Spiroplasma citri* Saglio *et al.* [SPIRCI] | Vegetais para plantação, com exceção de sementes *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. e seus híbridos | 0 % |
 | *Xanthomonas arboricola* pv. *pruni* (Smith) Vauterin *et al*. [XANTPR] | Vegetais para plantação, com exceção de sementes *Prunus* L. | 0 % |
-| *Xanthomonas euvesicatoria* Jones *et al*. [XANTEU] | *Capsicum annuum* L. | 0 % |
-| *Xanthomonas gardneri (ex Šutič) Jones et al.* [XANTGA] | *Capsicum annuum* L. | 0 % |
-| *Xanthomonas perforans* Jones *et al*. [XANTPF] | *Capsicum annuum* L. | 0 % |
+| [**►M23**](http://publications.europa.eu/resource/celex/32025R2249) *Xanthomonas euvesicatoria* pv. *euvesicatoria* (Jones *et al*.) Constantin *et al*. [XANTEU]**◄** | *Capsicum annuum* L. | 0 % |
+| [**►M23**](http://publications.europa.eu/resource/celex/32025R2249) *Xanthomonas hortorum* pv*. gardneri* (Jones *et al.*) Morinière *et al.* [XANTGA]**◄** | *Capsicum annuum* L. | 0 % |
+| [**►M23**](http://publications.europa.eu/resource/celex/32025R2249) *Xanthomonas euvesicatoria* pv. *perforans* (Jones *et al*.) Constantin *et al*. [XANTPF]**◄** | *Capsicum annuum* L. | 0 % |
 | *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al*. [XANTVE] | *Capsicum annuum* L. | 0 % |
 | **Fungos e oomicetas** |  |  |
 | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiares relativos a material de propagação de plantas ornamentais e a outros vegetais para plantação destinados a fins ornamentais |

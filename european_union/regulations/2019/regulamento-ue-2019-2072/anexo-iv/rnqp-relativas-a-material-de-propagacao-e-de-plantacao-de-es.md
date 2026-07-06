@@ -4,9 +4,9 @@
 | --- | --- | --- |
 | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiares relativos a material de propagação e de plantação de espécies hortícolas |
 | *Clavibacter michiganensis* ssp. *michiganensis* (Smith) Davis *et al*. [CORBMI] | *Solanum lycopersicum* L. | 0 % |
-| *Xanthomonas euvesicatoria* Jones *et al*. [XANTEU] | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
-| *Xanthomonas gardneri* (ex Šutič 1957) Jones *et al*. [XANTGA] | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
-| *Xanthomonas perforans* Jones *et al*. [XANTPF] | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
+| [**►M23**](http://publications.europa.eu/resource/celex/32025R2249) *Xanthomonas euvesicatoria* pv. *euvesicatoria* (Jones *et al*.) Constantin *et al*. [XANTEU]**◄** | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
+| [**►M23**](http://publications.europa.eu/resource/celex/32025R2249) *Xanthomonas hortorum* pv*. gardneri* (Jones *et al.*) Morinière *et al.* [XANTGA]**◄** | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
+| [**►M23**](http://publications.europa.eu/resource/celex/32025R2249) *Xanthomonas euvesicatoria* pv. *perforans* (Jones *et al*.) Constantin *et al*. [XANTPF]**◄** | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
 | *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al*. [XANTVE] | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
 | **Fungos e oomicetas** |  |  |
 | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiares relativos a material de propagação e de plantação de espécies hortícolas |

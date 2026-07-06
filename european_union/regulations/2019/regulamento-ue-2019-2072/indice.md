@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Medidas para impedir a presença de RNQP em vegetais específicos para plantação](artigo-0006.md)
 
+[Artigo 6.º-A — Isenções dos requisitos aplicáveis às RNQP para sementes específicas](artigo-0006-a.md)
+
 [Artigo 7.º — Lista de vegetais, produtos vegetais e outros objetos cuja introdução na União a partir de determinados países terceiros é proibida](artigo-0007.md)
 
 [Artigo 8.º — Lista de vegetais, produtos vegetais e outros objetos originários de países terceiros ou do território da União e requisitos especiais correspondentes para a sua introdução ou circulação no território da União](artigo-0008.md)
@@ -122,49 +124,71 @@
 
 [Medidas para impedir a presença de RNQP em vegetais específicos para plantação](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-vegetais-especifi.md)
 
-#### PARTE A
+### PARTE A
 
-[Medidas para impedir a presença de RNQP em sementes de espécies forrageiras](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec.md)
+### Medidas para impedir a presença de RNQP em sementes de espécies forrageiras
 
-#### PARTE B
+[Secção 1. Inspeção à cultura](anexo-v/seccao-1-inspecao-a-cultura.md)
 
-[Medidas relativas a sementes de cereais](anexo-v/medidas-relativas-a-sementes-de-cereais.md)
+[Secção 2. Amostragem e testagem de sementes de espécies forrageiras](anexo-v/seccao-2-amostragem-e-testagem-de-sementes-de-especies-forra.md)
 
-#### PARTE C
+[Secção 3. Medidas adicionais para determinadas espécies](anexo-v/seccao-3-medidas-adicionais-para-determinadas-especies.md)
+
+### PARTE B
+
+### Medidas para impedir a presença de RNQP em sementes de cereais
+
+[Secção 1. Inspeção à cultura](anexo-v/seccao-1-inspecao-a-cultura-2.md)
+
+[Secção 2. Amostragem e testagem de sementes de cereais](anexo-v/seccao-2-amostragem-e-testagem-de-sementes-de-cereais.md)
+
+[Secção 3. Medidas adicionais para sementes de Oryza sativa L.](anexo-v/seccao-3-medidas-adicionais-para-sementes-de-oryza-sativa-l.md)
+
+### PARTE C
 
 [Medidas para impedir a presença de RNQP em material de propagação de plantas ornamentais e outros vegetais para plantação destinados a fins ornamentais](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-de-propa.md)
 
-#### PARTE D
+### PARTE D
 
 [Medidas para impedir a presença de RNQP em material florestal de reprodução, com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-floresta.md)
 
-#### PARTE E
+### PARTE E
 
-[Medidas para impedir a presença de RNQP em sementes de espécies hortícolas](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec-2.md)
+[Medidas para impedir a presença de RNQP em sementes de espécies hortícolas](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec.md)
 
-#### PARTE F
+### PARTE F
 
 [Medidas para impedir a presença de RNQP em batata-semente](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-batata-semente.md)
 
-#### PARTE G
+### PARTE G
 
-[Medidas para impedir a presença de RNQP em sementes de espécies oleaginosas e fibrosas](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec-3.md)
+### Medidas para impedir a presença de RNQP em sementes de espécies oleaginosas e fibrosas
 
-#### PARTE H
+[Secção 1. Inspeção à cultura](anexo-v/seccao-1-inspecao-a-cultura-3.md)
 
-[Medidas para impedir a presença de RNQP em material de propagação e de plantação de espécies hortícolas, com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-de-propa-2.md)
+[Secção 2. Amostragem e testagem de sementes de espécies oleaginosas e fibrosas](anexo-v/seccao-2-amostragem-e-testagem-de-sementes-de-especies-oleag.md)
 
-#### PARTE I
+[Secção 3. Medidas adicionais para as sementes de espécies oleaginosas e fibrosas](anexo-v/seccao-3-medidas-adicionais-para-as-sementes-de-especies-ole.md)
+
+### PARTE H
+
+### Medidas para impedir a presença de RNQP em material de propagação e de plantação de espécies hortícolas, com exceção de sementes
+
+[Secção 1. Inspeção](anexo-v/seccao-1-inspecao.md)
+
+[Secção 2. Medidas adicionais para determinadas espécies](anexo-v/seccao-2-medidas-adicionais-para-determinadas-especies.md)
+
+### PARTE I
 
 [Medidas para impedir a presença de RNQP em sementes de Solanum tuberosum L.](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-solan.md)
 
-#### PARTE J
+### PARTE J
 
 [Medidas para impedir a presença de RNQP em vegetais para plantação de Humulus lupulus L., com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-vegetais-para-pla.md)
 
-#### PARTE K
+### PARTE K
 
-[Medidas para impedir a presença de RNQP em material de propagação de fruteiras e em fruteiras destinadas à produção de frutos de Actinidia Lindl., com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-de-propa-3.md)
+[Medidas para impedir a presença de RNQP em material de propagação de fruteiras e em fruteiras destinadas à produção de frutos de Actinidia Lindl., com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-de-propa-2.md)
 
 ## ANEXO VI
 
@@ -216,6 +240,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/acc9471a-53c9-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^1^](http://publications.europa.eu/resource/cellar/788afc39-640e-11f1-9b18-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/acc9471a-53c9-11f1-b3e2-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Estado-Membro incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^2^](http://publications.europa.eu/resource/cellar/788afc39-640e-11f1-9b18-01aa75ed71a1.0019.02/DOC_2#src.E0015)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Estado-Membro incluem o Reino Unido no que diz respeito à Irlanda do Norte.
