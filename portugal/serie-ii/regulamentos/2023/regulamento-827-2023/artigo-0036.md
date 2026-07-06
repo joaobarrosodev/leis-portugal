@@ -26,7 +26,7 @@ e) Periodicidade diária nas instalações de clientes ligadas à rede de distri
 
 f) Para os clientes em Baixa Pressão com consumo anual inferior ou igual a 10 000 m3 (n), o operador de rede deve cumprir o padrão para o indicador previsto no RQS para o desempenho na frequência da leitura local de equipamentos de medição.
 
-8 - Para os restantes clientes de gás, quando as instalações não disponham de equipamento de telecontagem, a periodicidade de leitura deve ser mensal.
+g) Para os restantes clientes de gás, quando as instalações não disponham de equipamento de telecontagem, a periodicidade de leitura deve ser mensal;
 
 9 - No caso dos clientes em Baixa Tensão Normal e dos clientes em Baixa Pressão com consumo anual igual ou inferior a 10 000 m3 (n), os operadores das redes de distribuição devem efetuar, pelo menos, uma das seguintes diligências, utilizando os meios que considerem adequados:
 
@@ -41,3 +41,5 @@ b) Avisar os clientes de que foi tentada, sem êxito, uma leitura direta do equi
 12 - No caso dos clientes em Baixa Tensão Normal e dos clientes em Baixa Pressão com consumo anual igual ou inferior a 10 000 m3 (n), considera-se facto imputável ao operador da rede de distribuição caso este não cumpra nenhuma das diligências mencionadas no n.º 9.
 
 13 - O operador da rede deve atualizar e transmitir aos respetivos comercializadores, no prazo máximo de 48 horas após comunicação recebida, todas as leituras por si recolhidas ou que lhe tenham sido comunicadas por clientes relativamente a cada instalação de consumo.
+
+> Retificado pelo/a [Declaração de Retificação n.º 830/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/830-2023-223596742), publicado em 2023-10-31.
