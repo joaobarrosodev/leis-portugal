@@ -30,7 +30,7 @@ e) Dia a partir do qual pode ocorrer a redução de potência e a interrupção.
 
 10 - Nos casos previstos na alínea h) do n.º 1 do artigo anterior, a antecedência mínima deve ter em conta as perturbações causadas e as ações necessárias para as eliminar.
 
-11 - No caso dos clientes em Baixa Tensão Normal ou com consumo anual de gás inferior ou igual a 10 000 m3 (n), a interrupção do fornecimento por facto imputável ao cliente não pode ter lugar no último dia útil da semana ou na véspera de um feriado, salvo nos casos previstos nas alíneas f) e h) do n.º 1 do artigo anterior.
+11 - No caso dos clientes em Baixa Tensão Normal ou com consumo anual de gás inferior ou igual a 10 000 m3 (n), a interrupção do fornecimento por facto imputável ao cliente não pode ter lugar no último dia útil da semana ou na véspera de um feriado, salvo nos casos previstos nas alíneas f) e g) do n.º 1 do artigo anterior.
 
 12 - O pré-aviso deve ser enviado pelo comercializador, salvo nos casos das alíneas c), d), e), h) e k) do n.º 1 do artigo anterior, em que o dever de envio é do operador da rede.
 

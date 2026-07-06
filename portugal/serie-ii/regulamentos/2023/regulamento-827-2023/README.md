@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2023-07-28 | Regulamento n.º 827/2023 |
+| 2026-07-06 | Regulamento n.º 8/2026 e mais 1 ato |

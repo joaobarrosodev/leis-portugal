@@ -4,7 +4,7 @@
 
 2 - A opção tarifária é da escolha do cliente.
 
-3 - Sem prejuízo do número anterior e dos n.os 4 e 5, no caso dos fornecimentos de energia elétrica e no caso dos clientes finais de gás com leitura diária e em que é utilizada uma das variáveis de faturação de capacidade, a opção tarifária tem a duração mínima de um ano, salvo se ocorrer uma mudança de comercializador com pedido de alteração tarifária.
+3 - Sem prejuízo do número anterior e dos n.os 4 e 5, no caso dos fornecimentos de energia elétrica e no caso dos clientes finais de gás com leitura diária e em que é utilizada uma das variáveis de faturação de capacidade, a opção tarifária tem a duração mínima de um ano.
 
 4 - As opções tarifárias de acesso às redes aplicáveis às entregas a clientes finais de gás com leitura diária e em que é utilizada uma das variáveis de faturação de capacidade com duração inferior a um ano, têm a duração conforme a opção tarifária contratada.
 
