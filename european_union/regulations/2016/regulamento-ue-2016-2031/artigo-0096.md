@@ -12,7 +12,7 @@ c) Materiais de embalagem de madeira, madeira ou outros objetos que circulam no 
 
 d) Qualquer outro material de embalagem de madeira, madeira ou outro objeto marcado no território da União.
 
-A marca só é aplicada nos casos em que o material de embalagem de madeira, a madeira ou os outros objetos tiverem sido sujeitos a um ou mais tratamentos aprovados referidos no anexo 1 da NIMF 15, sem prejuízo dos Regulamentos (CE) n.º 1005/2009 ([^6^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0006)), (CE) n.º 1107/2009 ([^7^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0007)) e do Regulamento (UE) n.º 528/2012 ([^8^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0008)) do Parlamento Europeu e do Conselho.
+A marca só é aplicada nos casos em que o material de embalagem de madeira, a madeira ou os outros objetos tiverem sido sujeitos a um ou mais tratamentos aprovados referidos no anexo 1 da NIMF 15, sem prejuízo dos Regulamentos (CE) n.º 1005/2009 ([^6^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0006)), (CE) n.º 1107/2009 ([^7^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0007)) e do Regulamento (UE) n.º 528/2012 ([^8^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0008)) do Parlamento Europeu e do Conselho.
 
 Para materiais de embalagem de madeira, madeira ou outros objetos marcados no território da União, a marca só pode ser aplicada por um operador registado que esteja autorizado nos termos do artigo 98.º.
 

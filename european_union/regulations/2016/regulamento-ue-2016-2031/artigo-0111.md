@@ -12,7 +12,7 @@ O Regulamento (UE) n.º 652/2014 é alterado do seguinte modo:
 
 3) No artigo 16.º, n.º 1, as alíneas a), b) e c) passam a ter a seguinte redação:
 
-«a) Medidas para erradicar uma praga de uma zona infestada, tomadas pelas autoridades competentes nos termos do artigo 17.º, n.º 1, do artigo 28.º, n.º 1, do artigo 29.º, n.º 1, ou do artigo 30.º, n.º 1, do Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0011));
+«a) Medidas para erradicar uma praga de uma zona infestada, tomadas pelas autoridades competentes nos termos do artigo 17.º, n.º 1, do artigo 28.º, n.º 1, do artigo 29.º, n.º 1, ou do artigo 30.º, n.º 1, do Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0011));
 
 b) Medidas destinadas a conter uma praga prioritária, enumerada nos termos do artigo 6.º, n.º 2, do Regulamento (UE) 2016/2031, contra a qual a União adotou medidas de confinamento, nos termos do artigo 28.º, n.º 2, do referido regulamento, numa zona infestada da qual a praga prioritária não pode ser erradicada, quando essas medidas forem essenciais para proteger o território da União contra uma maior propagação dessa praga prioritária. Essas medidas dizem respeito à erradicação dessa praga da zona-tampão em redor da zona infestada, caso a sua presença seja detetada na referida zona-tampão; e
 

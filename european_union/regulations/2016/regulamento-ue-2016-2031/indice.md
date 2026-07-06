@@ -350,11 +350,11 @@
 
 #### PARTE A
 
-#### Certificados fitossanitários de exportação, a que se refere o artigo 76.º, n.º 1
+[Certificados fitossanitários de exportação, a que se refere o artigo 76.º, n.º 1](anexo-v/certificados-fitossanitarios-de-exportacao-a-que-se-refere-o.md)
 
 #### PARTE B
 
-#### Certificados fitossanitários de reexportação, a que se refere o artigo 76.º, n.º 1
+[Certificados fitossanitários de reexportação, a que se refere o artigo 76.º, n.º 1](anexo-v/certificados-fitossanitarios-de-reexportacao-a-que-se-refere.md)
 
 ## ANEXO VI
 
@@ -394,7 +394,7 @@
 
 #### PARTE C
 
-#### Certificados de pré-exportação, a que se refere o artigo 102.º, n.º 6
+[Certificados de pré-exportação, a que se refere o artigo 102.º, n.º 6](anexo-viii/certificados-de-pre-exportacao-a-que-se-refere-o-artigo-102.md)
 
 ## ANEXO IX
 
@@ -402,30 +402,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0001)) Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ( [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) JO L 95 de 7.4.2017, p. 1.**◄**).
+> ([^1^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ( [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) JO L 95 de 7.4.2017, p. 1.**◄**).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0002)) Diretiva 98/56/CE do Conselho, de 20 de julho de 1998, relativa à comercialização de materiais de propagação de plantas ornamentais (JO L 226 de 13.8.1998, p. 16).
+> ([^2^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 98/56/CE do Conselho, de 20 de julho de 1998, relativa à comercialização de materiais de propagação de plantas ornamentais (JO L 226 de 13.8.1998, p. 16).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0003)) Diretiva 1999/105/CE do Conselho, de 22 de dezembro de 1999, relativa à comercialização de materiais florestais de reprodução (JO L 11 de 15.1.2000, p. 17).
+> ([^3^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 1999/105/CE do Conselho, de 22 de dezembro de 1999, relativa à comercialização de materiais florestais de reprodução (JO L 11 de 15.1.2000, p. 17).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0004)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0005)) ISO 3166-1:2006, Códigos para a representação dos nomes dos países e suas subdivisões — Parte 1: Códigos dos países. Organização Internacional de Normalização, Genebra.
+> ([^5^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0005)) ISO 3166-1:2006, Códigos para a representação dos nomes dos países e suas subdivisões — Parte 1: Códigos dos países. Organização Internacional de Normalização, Genebra.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1005/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às substâncias que empobrecem a camada de ozono (JO L 286 de 31.10.2009, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1005/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às substâncias que empobrecem a camada de ozono (JO L 286 de 31.10.2009, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado e que revoga as Diretivas 79/117/CEE e 91/414/CEE do Conselho (JO L 309 de 24.11.2009, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado e que revoga as Diretivas 79/117/CEE e 91/414/CEE do Conselho (JO L 309 de 24.11.2009, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0008)) Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativo à disponibilização no mercado e à utilização de produtos biocidas (JO L 167 de 27.6.2012, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativo à disponibilização no mercado e à utilização de produtos biocidas (JO L 167 de 27.6.2012, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0009)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0010)) Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece disposições para a gestão das despesas relacionadas com a cadeia alimentar, a saúde e o bem-estar animal, a fitossanidade e o material de reprodução vegetal, que altera as Diretivas 98/56/CE, 2000/29/CE e 2008/90/CE do Conselho, os Regulamentos (CE) n.º 178/2002, (CE) n.º 882/2004 e (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, a Diretiva 2009/128/CE do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho e que revoga as Decisões 66/399/CEE, 76/894/CEE e 2009/470/CE do Conselho (JO L 189 de 27.6.2014, p. 1)».
+> ([^*1^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece disposições para a gestão das despesas relacionadas com a cadeia alimentar, a saúde e o bem-estar animal, a fitossanidade e o material de reprodução vegetal, que altera as Diretivas 98/56/CE, 2000/29/CE e 2008/90/CE do Conselho, os Regulamentos (CE) n.º 178/2002, (CE) n.º 882/2004 e (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, a Diretiva 2009/128/CE do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho e que revoga as Decisões 66/399/CEE, 76/894/CEE e 2009/470/CE do Conselho (JO L 189 de 27.6.2014, p. 1)».
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0011)) Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e que altera os Regulamentos (UE) n.º 228/2013, (UE) n.º 652/2014 e (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho e revoga as Diretivas 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE do Conselho (JO L 317 de 23.11.2016, p. 4).»;
+> ([^*2^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e que altera os Regulamentos (UE) n.º 228/2013, (UE) n.º 652/2014 e (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho e revoga as Diretivas 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE do Conselho (JO L 317 de 23.11.2016, p. 4).»;
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0012)) Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e que altera os Regulamentos (UE) n.º 228/2013, (UE) n.º 652/2014 e (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho e revoga as Diretivas 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE do Conselho (JO L 317 de 23.11.2016, p. 4).».
+> ([^*3^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e que altera os Regulamentos (UE) n.º 228/2013, (UE) n.º 652/2014 e (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho e revoga as Diretivas 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE do Conselho (JO L 317 de 23.11.2016, p. 4).».
 
-> ([^10^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0013)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
+> ([^10^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#src.E0014)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).
+> ([^11^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Diretiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à conservação das aves selvagens (JO L 20 de 26.1.2010, p. 7).

@@ -44,7 +44,7 @@ d) É ou destina-se a ser usada como material de embalagem, mesmo que não estej
 
 5) «Outro objeto», qualquer material ou objeto, com exceção dos vegetais e produtos vegetais, capaz de conter ou de propagar pragas, incluindo solo e meio de cultura;
 
-6) «Autoridades competentes» as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (EU) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0001));
+6) «Autoridades competentes» as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (EU) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 7) «Lote», um conjunto de unidades de uma única mercadoria, identificável pela homogeneidade da sua composição, pela sua origem e por outros elementos pertinentes, e que constitui parte de uma remessa;
 

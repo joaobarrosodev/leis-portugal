@@ -20,7 +20,7 @@ b) Anexo I, pontos 3 e 6, e anexo II, ponto 3, da Diretiva 66/402/CEE;
 
 c) Anexo I da Diretiva 68/193/CEE;
 
-d) Atos adotados nos termos do artigo 5.º, n.º 5, da Diretiva 98/56/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0002));
+d) Atos adotados nos termos do artigo 5.º, n.º 5, da Diretiva 98/56/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 e) Anexo II da Diretiva 2002/55/CE;
 
@@ -34,7 +34,7 @@ i) Atos adotados nos termos do artigo 4.º da Diretiva 2008/90/CE.
 
 As pragas listadas no anexo I e no anexo II, parte A, secção I, e parte B da Diretiva 2000/29/CE e listadas como praga de quarentena da União nos termos do artigo 5.º, n.º 2, do presente regulamento, e as pragas sujeitas a medidas adotadas nos termos do artigo 30.º, n.º 1, do presente regulamento, não podem ser incluídas nessa lista.
 
-4. A Comissão estabelece, por meio de um ato de execução, sempre que adequado, medidas para prevenir a presença de praga regulamentada não sujeita a quarentena da União nos respetivos vegetais para plantação, como referido no artigo 36.º, alínea f), do presente regulamento. Tais medidas dizem respeito, sempre que adequado, à introdução e à circulação na União desses vegetais. As referidas medidas são adotadas em conformidade com os princípios estabelecidos no anexo II, secção 2, do presente regulamento. Essas medidas são aplicáveis sem prejuízo das medidas adotadas nos termos das Diretivas 66/401/CEE, 66/402/CEE, 68/193/CEE e 98/56/CE, da Diretiva 1999/105/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0003)) e das Diretivas 2002/54/CE, 2002/55/CE, 2002/56/CE, 2002/57/CE, 2008/72/CE e 2008/90/CE.
+4. A Comissão estabelece, por meio de um ato de execução, sempre que adequado, medidas para prevenir a presença de praga regulamentada não sujeita a quarentena da União nos respetivos vegetais para plantação, como referido no artigo 36.º, alínea f), do presente regulamento. Tais medidas dizem respeito, sempre que adequado, à introdução e à circulação na União desses vegetais. As referidas medidas são adotadas em conformidade com os princípios estabelecidos no anexo II, secção 2, do presente regulamento. Essas medidas são aplicáveis sem prejuízo das medidas adotadas nos termos das Diretivas 66/401/CEE, 66/402/CEE, 68/193/CEE e 98/56/CE, da Diretiva 1999/105/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0003)) e das Diretivas 2002/54/CE, 2002/55/CE, 2002/56/CE, 2002/57/CE, 2008/72/CE e 2008/90/CE.
 
 5.
 

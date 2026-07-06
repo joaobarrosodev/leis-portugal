@@ -14,7 +14,7 @@ iii) o desaparecimento ou a danificação a longo prazo e em grande escala de es
 
 c) Impacto ambiental: a praga apresenta potencial para causar um ou mais dos seguintes efeitos:
 
-i) efeitos significativos na biodiversidade e nos serviços ecossistémicos, incluindo efeitos em espécies e habitats enumerados na Diretiva 92/43/CEE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0013)), e na Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/50fdabb9-e308-11ef-be2a-01aa75ed71a1.0001.02/DOC_1#E0014)),
+i) efeitos significativos na biodiversidade e nos serviços ecossistémicos, incluindo efeitos em espécies e habitats enumerados na Diretiva 92/43/CEE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0013)), e na Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/03a65353-7602-11f1-bf5e-01aa75ed71a1.0020.02/DOC_1#E0014)),
 
 ii) um aumento significativo e a longo prazo da utilização de produtos fitofarmacêuticos nos vegetais em causa,
 

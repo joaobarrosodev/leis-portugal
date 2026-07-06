@@ -69,3 +69,93 @@ w) Os termos «Carimbo da organização», seguidos do carimbo oficial da autori
 x) A título facultativo, pode ser acrescentada, por baixo do quadro do certificado, a frase «O presente certificado não acarreta qualquer responsabilidade financeira para (nome da organização de proteção fitossanitária) nem para os seus funcionários ou representantes.».
 
 2. Caso o certificado fitossanitário não seja emitido por via eletrónica, o papel usado deve ostentar uma marca de água, um selo branco ou um logótipo estampado em relevo determinado pela autoridade competente que assina o certificado. A cor do texto pré-impresso é o castanho, à exceção do número do certificado original a que se refere o ponto 1, alínea a), subalínea iv), que pode ser de outra cor.
+
+Modelo de Certificado Fitossanitário de Reexportação
+
+1. Nome e endereço do exportador:
+
+2.
+
+CERTIFICADO FITOSSANITÁRIO DE REEXPORTAÇÃO
+
+N.o UE XX/00000000
+
+3. Nome e endereço declarados do destinatário:
+
+4. Organização de Proteção Fitossanitária de
+
+para: Organização(ões) de Proteção Fitossanitária de
+
+5. Local de origem
+
+6. Meios de transporte declarados:
+
+7. Ponto de entrada declarado:
+
+8. Marcas distintivas: número e descrição dos volumes; nome do produto; nome botânico dos vegetais
+
+9. Quantidade declarada
+
+10. Certifica-se
+
+— que os vegetais, produtos vegetais ou outros artigos regulamentados acima descritos foram importados para (país/parte contratante de reexportação)
+
+em proveniência de (país/ parte contratante de origem) e que foram objeto do certificado fitossanitário n.o, cujo(a)
+
+(*)
+
+original
+
+cópia autenticada é anexado(a) ao presente certificado;
+
+— que foram
+
+(*)
+
+embalados
+
+reembalados dentro
+
+das embalagens originais
+
+de embalagens novas
+
+— que, com base
+
+(*)
+
+no certificado fitossanitário original
+
+e numa inspeção suplementar,
+
+foram considerados conformes com os requisitos fitossanitários em vigor no país/parte contratante de importação, e
+
+— que, durante o armazenamento em
+
+(país/parte contratante de reexportação), a remessa não foi exposta ao risco de infestação ou de infeção.
+
+(*) Assinalar as casas adequadas
+
+11. Declaração adicional
+
+TRATAMENTO DE DESINFESTAÇÃO E/OU DESINFEÇÃO
+
+18. Local de emissão
+
+12. Tratamento
+
+Data
+
+13. Produto químico (substância ativa)
+
+14. Duração e temperatura
+
+Nome e assinatura do funcionário autorizado
+
+15. Concentração
+
+16. Data
+
+Carimbo da organização
+
+17. Informação adicional
