@@ -1,9 +1,9 @@
-## Quadro II — Prazos de inscrição para provas e exames do ensino secundário
+## Parte Quadro II — Prazos de inscrição para provas e exames do ensino secundário
 
 | Condições de admissão a exames finais nacionais, exames a nível de escola de línguas estrangeiras equivalentes a exames finais nacionais, provas de equivalência à frequência e provas a nível de escola | 2026 | 2027 | 2028 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prazos de inscrição para a 1.ª fase (com caráter obrigatório para todos os alunos) (a) | Prazos de inscrição para a 2.ª fase | Prazos de inscrição para a 1.ª fase (com caráter obrigatório para todos os alunos) (a) | Prazos de inscrição para a 2.ª fase | Prazos de inscrição para a 1.ª fase (com caráter obrigatório para todos os alunos) (a) | Prazos de inscrição para a 2.ª fase |  |  |
-| Alunos internos | 1 - Alunos dos cursos científico-humanísticos (CCH) e dos planos próprios da via científica que pretendam obter aprovação em disciplinas cuja classificação final da disciplina (CFD) depende da realização de exame final nacional dos CCH. | De 6 a 19 de março | De 14 a 15 de julho | De 5 a 18 de março | De 16 a 19 de julho | De 3 a 16 de março | De 17 a 18 de julho |
+| Alunos internos | 1 - Alunos dos cursos científico-humanísticos (CCH) e dos planos próprios da via científica que pretendam obter aprovação em disciplinas cuja classificação final da disciplina (CFD) depende da realização de exame final nacional dos CCH. | De 6 a 19 de março | De 17 a 20 de julho | De 5 a 18 de março | De 16 a 19 de julho | De 3 a 16 de março | De 17 a 18 de julho |
 | 2 - Alunos dos CCH e dos planos próprios da via científica que pretendam alterar a opção das disciplinas sujeitas a exame final nacional obrigatório para efeitos de classificação final da disciplina (CFD) realizada na inscrição. | Último dia do 3.º período para os alunos do 11.º e 12.º anos. | Último dia do 3.º período para os alunos do 11.º e 12.º anos. | Último dia do 3.º período para os alunos do 11.º e 12.º anos. |  |  |  |  |
 |  | 3 - Alunos dos CCH e dos planos próprios da via científica que pretendam melhorar a classificação de disciplinas que dependem da realização de exame final nacional para o cálculo da CFD, concluídas no presente ano letivo. | Não aplicável |  | Não aplicável |  | Não aplicável |  |
 | Alunos Autopropostos | 4 - Pretendam obter aprovação em disciplinas que frequentaram até ao final do ano letivo, realizam PEF, as quais são substituídas por exames finais nacionais quando existe essa oferta. | Nos dois dias úteis seguintes ao da afixação das pautas de avaliação sumativa final do 3.º período letivo | Nos dois dias úteis seguintes ao da afixação das pautas de avaliação sumativa final do 3.º período letivo | Nos dois dias úteis seguintes ao da afixação das pautas de avaliação sumativa final do 3.º período letivo |  |  |  |
@@ -22,3 +22,5 @@
 | 17 - Pretendam realizar melhoria de classificação final de disciplina cuja aprovação foi obtida no presente ano letivo | Não aplicável | Não aplicável | Não aplicável |  |  |  |  |
 
 a) A inscrição na 1.ª fase é obrigatória para todos os alunos, à exceção das situações previstas nas b) e d) do n.º 2 do artigo 55.º
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho n.º 8548-B/2026 - Diário da República n.º 128/2026, Suplemento, Série II de 2026-07-06](https://diariodarepublica.pt/dr/detalhe/despacho/8548-b-2026-1144685820), em vigor a partir de 2026-07-07.
