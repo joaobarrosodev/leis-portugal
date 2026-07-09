@@ -4,7 +4,7 @@
 
 Os Estados-Membros devem notificar a Comissão, até às 12:00 horas (hora de Bruxelas) de todas as quartas-feiras, dos preços no produtor registados durante a semana anterior em mercados representativos das zonas de produção das frutas e produtos hortícolas em causa, sempre que estes dados estiverem disponíveis, do seguinte modo:
 
-a) Para as frutas e produtos hortícolas abrangidos pela norma de comercialização geral estabelecida no anexo I, parte A, do Regulamento Delegado (UE) 2023/2429 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/b6130546-0c9b-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0010)), o preço dos produtos conformes com essa norma;
+a) Para as frutas e produtos hortícolas abrangidos pela norma de comercialização geral estabelecida no anexo I, parte A, do Regulamento Delegado (UE) 2023/2429 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/7ebfe641-8ac2-11f1-910d-01aa75ed71a1.0005.02/DOC_1#E0010)), o preço dos produtos conformes com essa norma;
 
 b) Para os produtos abrangidos por uma norma de comercialização específica estabelecida no anexo I, parte B, do Regulamento Delegado (UE) 2023/2429, o preço dos produtos da categoria I.
 

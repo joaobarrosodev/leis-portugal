@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-01-01 | M5 e mais 2 atos |
 | 2025-01-01 | REGULAMENTO DELEGADO (UE) 2024/2508 |
 | 2025-12-24 | REGULAMENTO DELEGADO (UE) 2025/2184 |
+| 2026-07-09 | REGULAMENTO DELEGADO (UE) 2026/912 |

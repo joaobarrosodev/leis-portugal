@@ -12,4 +12,4 @@ b) as vendas diretas referidas na alínea a);
 
 c) os produtos entregues para transformação no âmbito de contratos assinados antes do início da colheita, a não ser que as regras objeto de extensão cubram expressamente esses produtos;
 
-d) os produtores ou a produção de produtos biológicos abrangidos pelo Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/b6130546-0c9b-11f1-8870-01aa75ed71a1.0019.02/DOC_1#E0013)), a menos que a extensão das regras em conformidade com o artigo 164.º do Regulamento (UE) n.º 1308/2013 abranja expressa e especificamente esses produtores ou produtos.
+d) os produtores ou a produção de produtos biológicos abrangidos pelo Regulamento (UE) 2018/848 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/7ebfe641-8ac2-11f1-910d-01aa75ed71a1.0005.02/DOC_1#E0013)), a menos que a extensão das regras em conformidade com o artigo 164.º do Regulamento (UE) n.º 1308/2013 abranja expressa e especificamente esses produtores ou produtos.

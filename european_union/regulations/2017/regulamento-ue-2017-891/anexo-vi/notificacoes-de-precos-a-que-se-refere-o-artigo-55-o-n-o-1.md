@@ -27,3 +27,5 @@
 | Melancias | Média ponderada nacional dos tipos e variedades mais representativos, abrangendo pelo menos 70 % do mercado representativo | Normas habituais no mercado representativo | Bulgária Grécia Espanha Itália Hungria Roménia |
 | Melões | Média ponderada nacional dos tipos e variedades mais representativos, abrangendo pelo menos 70 % do mercado representativo | Normas habituais no mercado representativo | Grécia Espanha França Itália Portugal Roménia |
 | Pepinos | Tipo liso | 350 a 500 g, arrumados na embalagem | Bulgária Alemanha Grécia Espanha França Itália Hungria Países Baixos Polónia Roménia Finlândia |
+| [▼M10](http://publications.europa.eu/resource/celex/32026R0912) |  |  |  |
+| Alho | Todas as variedades | Calibre 45-60 mm, embalagens de cerca de 2-5 kg | Espanha França Itália Roménia Portugal Polónia |
