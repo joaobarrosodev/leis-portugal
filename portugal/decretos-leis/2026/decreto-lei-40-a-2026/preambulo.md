@@ -2,7 +2,7 @@ No dia 28 de janeiro de 2026, registou-se em Portugal continental um fenómeno m
 
 Os efeitos deste fenómeno fizeram-se sentir com particular severidade em diversos territórios, especialmente na região centro do país, causando danos extensos em habitações, infraestruturas e equipamentos públicas e privadas, no património natural e cultural, bem como perturbações significativas na normalidade da vida e nas atividades económicas das populações afetadas.
 
-Atendendo à gravidade da situação verificada, foi declarada a situação de calamidade, através da Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro, prorrogada pelas Resoluções do Conselho de Ministros n.<sup>os </sup>15-C/2026, de 1 de fevereiro, e 24-A/2026, de 5 de fevereiro, em virtude do agravamento das condições meteorológicas e da subsequente ocorrência ou do risco elevado de cheias graves.
+Atendendo à gravidade da situação verificada, foi declarada a situação de calamidade, através da Resolução do Conselho de Ministros n.º 15-B/2026, de 30 de janeiro, prorrogada pelas Resoluções do Conselho de Ministros n.os 15-C/2026, de 1 de fevereiro, e 24-A/2026, de 5 de fevereiro, em virtude do agravamento das condições meteorológicas e da subsequente ocorrência ou do risco elevado de cheias graves.
 
 Os prejuízos causados, não apenas pela tempestade «Kristin», mas também pelos fenómenos hidrológicos que se lhe seguiram, impõem a criação de um regime jurídico de carácter excecional e temporário, que permita apoiar, de forma célere e eficaz, os diversos setores da sociedade afetados, designadamente as famílias, as empresas e as instituições da economia social, assegurando a recuperação e a revitalização das áreas atingidas.
 
@@ -14,7 +14,7 @@ As referidas medidas espraiam-se por diversos regimes legais, os quais, atenta a
 
 Assim, procede-se à criação de um regime excecional de contratação pública, permitindo, designadamente, para efeitos de celebração de contratos de empreitada de obras públicas, de locação ou aquisição de bens móveis e de aquisição de serviços, destinados à realização das intervenções necessárias à reconstrução e reabilitação das áreas afetadas e à prestação de apoio às populações, que as entidades adjudicantes possam adotar procedimentos de ajuste direto, independentemente do seu valor, e ainda, em caso de urgência absolutamente inadiável, procedimentos de ajuste direto simplificado, até ao limite de € 500 000,00, para a formação de contratos de empreitada e até ao limite de € 100 000,00, para os demais contratos.
 
-Em paralelo, o XXV Governo Constitucional procurou eliminar quaisquer entraves à célere tramitação dos procedimentos pré-contratuais acima referidos, estabelecendo um regime excecional de autorização de despesa, assente, designadamente, na previsão do deferimento de tácito dos pedidos de autorização da tutela financeira e setorial, quando exigíveis por lei.
+Em paralelo, o XXV Governo Constitucional procurou eliminar quaisquer entraves à célere tramitação dos procedimentos pré-contratuais acima referidos, estabelecendo um regime excecional de autorização de despesa, assente, designadamente, na previsão do deferimento tácito dos pedidos de autorização da tutela financeira e setorial, quando exigíveis por lei.
 
 Simultaneamente, com vista à agilização do processo de reconstrução dos bens imóveis afetados, prevê-se a isenção de licença ou de comunicação prévia, bem como a não sujeição a avaliação de impacte ambiental dos respetivos projetos, sem prejuízo da obrigatoriedade de cumprimento das normas aplicáveis constantes dos regimes urbanísticos e de ordenamento do território em vigor, cujo cumprimento não deixará de ser aferido a posteriori.
 
@@ -35,3 +35,5 @@ As medidas ora previstas não prejudicam, contudo, o exercício de controlo suce
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Retificação n.º 13-A/2026/1 - Diário da República n.º 72/2026, Suplemento, Série I de 2026-04-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-a-2026-1085638495), em vigor a partir de 2026-02-14.
