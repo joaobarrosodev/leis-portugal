@@ -60,7 +60,7 @@ As sanções pecuniárias compulsórias podem ser impostas numa determinada data
 
 3.
 
-O total do volume de negócios anual líquido a que se refere o n.º 2, alínea a), subalínea i), do presente artigo é a soma dos seguintes elementos, determinados em conformidade com os anexos III e IV do Regulamento de Execução (UE) 2021/451 da Comissão ([^27^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0029)):
+O total do volume de negócios anual líquido a que se refere o n.º 2, alínea a), subalínea i), do presente artigo é a soma dos seguintes elementos, determinados em conformidade com os anexos III e IV do Regulamento de Execução (UE) 2021/451 da Comissão ([^27^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0029)):
 
 a) Receitas de juros;
 

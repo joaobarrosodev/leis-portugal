@@ -1,6 +1,6 @@
 ###### Artigo 27.º-H — Âmbito de aplicação e definições
 
-O presente capítulo não prejudica a aplicação do Regulamento (CE) n.º 139/2004 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0015)) nem da Diretiva (UE) 2017/1132.
+O presente capítulo não prejudica a aplicação do Regulamento (CE) n.º 139/2004 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0015)) nem da Diretiva (UE) 2017/1132.
 
 As fusões e cisões resultantes da aplicação da Diretiva 2014/59/UE não estão sujeitas às obrigações previstas no presente capítulo.
 

@@ -134,7 +134,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 59) "Métodos internos", o método das notações internas a que se refere o artigo 143.º, n.º 1, o método do modelo interno a que se refere o artigo 221.º, o método do modelo interno a que se refere o artigo 283.º, o método alternativo dos modelos internos a que se refere o artigo 325.º-AZ e o método de avaliação interna a que se refere o artigo 265.º, n.º 2, do Regulamento (UE) n.º 575/2013;
 
-60) "Autoridade de resolução": uma autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0002));
+60) "Autoridade de resolução": uma autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 61) "Instituição de importância sistémica global" ou "G-SII": uma G-SII na aceção do artigo 4.º, n.º 1, ponto 133, do Regulamento (UE) n.º 575/2013;
 
@@ -152,9 +152,9 @@ Para efeitos da presente diretiva, entende-se por:
 
 68) "Risco ambiental, social e de governação" ou "risco ASG": o risco ambiental, social e de governação na aceção do artigo 4.º, n.º 1, ponto 52-D), do Regulamento (UE) n.º 575/2013;
 
-69) "Neutralidade climática": o objetivo geral de alcançar a neutralidade climática até 2050, tal como estabelecido no artigo 2.º, n.º 1, do Regulamento (UE) 2021/1119 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0003));
+69) "Neutralidade climática": o objetivo geral de alcançar a neutralidade climática até 2050, tal como estabelecido no artigo 2.º, n.º 1, do Regulamento (UE) 2021/1119 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0003));
 
-70) "Criptoativo": um criptoativo na aceção do artigo 3.º, n.º 1, ponto (5), do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0004)) que não seja uma moeda digital de banco central.
+70) "Criptoativo": um criptoativo na aceção do artigo 3.º, n.º 1, ponto (5), do Regulamento (UE) 2023/1114 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0004)) que não seja uma moeda digital de banco central.
 
 2. Nos casos em que na presente diretiva se faz referência ao órgão de administração e, nos termos do direito nacional, a função de gestão e a função de fiscalização do órgão de administração são atribuídas a órgãos diferentes ou a membros diferentes do mesmo órgão, o Estado-Membro deve identificar o órgão ou o membro responsáveis nos termos da legislação nacional, salvo disposição em contrário da presente diretiva.
 

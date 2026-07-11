@@ -78,7 +78,7 @@ c) Outras categorias de pessoal não referidas expressamente no artigo 92.º, n.
 
 A EBA apresenta os referidos projetos de normas técnicas de regulamentação à Comissão até 28 de dezembro de 2019.
 
-É delegado na Comissão o poder de completar a presente diretiva mediante a adoção das normas técnicas de regulamentação a que se refere o presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010. No que respeita às normas técnicas de regulamentação aplicáveis às empresas de investimento, os poderes conferidos pelo artigo 94.º, n.º 2, da presente diretiva, com a redação que lhe foi dada pela Diretiva (UE) 2018/843 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0035)), continuarão a ser aplicáveis até 26 de junho de 2021.
+É delegado na Comissão o poder de completar a presente diretiva mediante a adoção das normas técnicas de regulamentação a que se refere o presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010. No que respeita às normas técnicas de regulamentação aplicáveis às empresas de investimento, os poderes conferidos pelo artigo 94.º, n.º 2, da presente diretiva, com a redação que lhe foi dada pela Diretiva (UE) 2018/843 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0035)), continuarão a ser aplicáveis até 26 de junho de 2021.
 
 3.
 

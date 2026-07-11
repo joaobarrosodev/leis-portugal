@@ -14,11 +14,11 @@ iii) as operações internas significativas com a empresa principal e com os mem
 
 b) O cumprimento, por parte das sucursais de países terceiros, dos requisitos que lhes são aplicáveis nos termos da presente diretiva;
 
-c) Numa base *ad hoc*, os mecanismos de proteção de depósitos à disposição dos depositantes da sucursal de país terceiro, em conformidade com o artigo 15.º, n.º 2 e n.º 3, da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0017));
+c) Numa base *ad hoc*, os mecanismos de proteção de depósitos à disposição dos depositantes da sucursal de país terceiro, em conformidade com o artigo 15.º, n.º 2 e n.º 3, da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0017));
 
 d) Requisitos regulamentares adicionais impostos às sucursais de países terceiros pelos Estados-Membros ao abrigo do direito nacional.
 
-Para efeitos da comunicação das informações sobre os ativos e passivos detidos nos seus registos em conformidade com o primeiro parágrafo, alínea a), as sucursais de países terceiros devem aplicar as normas internacionais de contabilidade aplicadas nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0018)) ou os princípios contabilísticos geralmente aceites aplicáveis no Estado-Membro.
+Para efeitos da comunicação das informações sobre os ativos e passivos detidos nos seus registos em conformidade com o primeiro parágrafo, alínea a), as sucursais de países terceiros devem aplicar as normas internacionais de contabilidade aplicadas nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0018)) ou os princípios contabilísticos geralmente aceites aplicáveis no Estado-Membro.
 
 2.
 

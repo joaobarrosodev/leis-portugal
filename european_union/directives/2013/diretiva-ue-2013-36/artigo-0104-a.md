@@ -4,7 +4,7 @@
 
 As autoridades competentes devem impor o requisito de fundos próprios adicionais a que se refere o artigo 104.º, n.º 1, alínea a), se, com base nas revisões efetuadas nos termos dos artigos 97.º e 101.º, determinarem que uma dada instituição se encontra numa das seguintes situações:
 
-a) A instituição está exposta a riscos ou elementos do risco não cobertos ou insuficientemente cobertos, tal como especificado no n.º 2 do presente artigo, pelos requisitos de fundos próprios estabelecidos nas partes III, IV e VII do Regulamento (UE) n.º 575/2013 e no capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^34^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0036));
+a) A instituição está exposta a riscos ou elementos do risco não cobertos ou insuficientemente cobertos, tal como especificado no n.º 2 do presente artigo, pelos requisitos de fundos próprios estabelecidos nas partes III, IV e VII do Regulamento (UE) n.º 575/2013 e no capítulo 2 do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^34^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0036));
 
 b) A instituição não cumpre os requisitos estabelecidos nos artigos 73.º e 74.º da presente diretiva ou no artigo 393.º do Regulamento (UE) n.º 575/2013 e não se afigura provável que outras medidas de supervisão sejam suficientes para assegurar que esses requisitos possam ser cumpridos num prazo adequado;
 

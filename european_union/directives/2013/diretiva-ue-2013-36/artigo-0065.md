@@ -22,7 +22,7 @@ iv) companhias mistas estabelecidas no Estado-Membro em causa,
 
 v) pessoas que pertençam às entidades a que se referem as subalíneas i) a iv),
 
-vi) terceiros aos quais as entidades a que se referem as subalíneas i) a iv) da presente alínea tenham subcontratado funções ou atividades, incluindo terceiros prestadores de serviços de TIC referidos no capítulo V do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0028));
+vi) terceiros aos quais as entidades a que se referem as subalíneas i) a iv) da presente alínea tenham subcontratado funções ou atividades, incluindo terceiros prestadores de serviços de TIC referidos no capítulo V do Regulamento (UE) 2022/2554 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0028));
 
 b) O poder de proceder a todas as investigações necessárias junto de qualquer pessoa a que se refere a alínea a), subalíneas i) a vi), estabelecida ou situada no Estado-Membro em causa, caso tal seja necessário para o desempenho das funções das autoridades competentes, nomeadamente o poder de:
 

@@ -14,7 +14,7 @@ Não são tidas em conta para o cálculo das percentagens referidas no primeiro 
 
 a) Transferências de ativos não produtivos;
 
-b) Transferências de ativos para efeitos de inclusão numa garantia global na aceção do artigo 3.º, ponto 3), da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0014));
+b) Transferências de ativos para efeitos de inclusão numa garantia global na aceção do artigo 3.º, ponto 3), da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0014));
 
 c) Transferências de ativos a titularizar;
 

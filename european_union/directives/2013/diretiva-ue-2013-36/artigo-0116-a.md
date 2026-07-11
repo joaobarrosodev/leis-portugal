@@ -1,6 +1,6 @@
 ###### Artigo 116.º-A — Acessibilidade da informação no ponto de acesso único europeu
 
-A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que as informações referidas no artigo 68.º, n.^os^ 1 e 2, e no artigo 131.º, n.º 12, da presente diretiva sejam tornadas acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0037)). Para esse efeito, o organismo de recolha, na aceção do artigo 2.º, ponto 2, desse regulamento, é a autoridade competente ou a autoridade designada.
+A partir de 10 de janeiro de 2030, os Estados-Membros devem garantir que as informações referidas no artigo 68.º, n.^os^ 1 e 2, e no artigo 131.º, n.º 12, da presente diretiva sejam tornadas acessíveis no ponto de acesso único europeu (ESAP) criado ao abrigo do Regulamento (UE) 2023/2859 do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0037)). Para esse efeito, o organismo de recolha, na aceção do artigo 2.º, ponto 2, desse regulamento, é a autoridade competente ou a autoridade designada.
 
 Os Estados-Membros devem garantir que as informações cumpram os seguintes requisitos:
 

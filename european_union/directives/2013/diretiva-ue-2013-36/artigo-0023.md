@@ -12,7 +12,7 @@ c) Solidez financeira do proposto adquirente, designadamente em função do tipo
 
 d) Capacidade da instituição de crédito para cumprir de forma continuada os requisitos prudenciais baseados na presente diretiva e no Regulamento (UE) n.º 575/2013 e, se for caso disso, noutra legislação da União, nomeadamente as Diretivas 2002/87/CE e 2009/110/CE, incluindo a existência, no grupo que a instituição vai integrar, de uma estrutura que lhes permita exercer uma supervisão efetiva, proceder eficazmente ao intercâmbio de informações entre as autoridades competentes e determinar a repartição de responsabilidades entre as autoridades competentes;
 
-e) Existência de motivos razoáveis para suspeitar que, em ligação com o projeto de aquisição, estão a ser ou foram cometidos ou tentados atos de branqueamento de capitais ou de financiamento do terrorismo, na aceção do artigo 1.º da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0012)), ou que o projeto de aquisição poderá aumentar esse risco.
+e) Existência de motivos razoáveis para suspeitar que, em ligação com o projeto de aquisição, estão a ser ou foram cometidos ou tentados atos de branqueamento de capitais ou de financiamento do terrorismo, na aceção do artigo 1.º da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0012)), ou que o projeto de aquisição poderá aumentar esse risco.
 
 Para efeitos da apreciação do critério estabelecido no primeiro parágrafo, alínea e), do presente número, as autoridades competentes consultam, no contexto das suas verificações, as autoridades responsáveis pela supervisão das instituições de crédito, nos termos da Diretiva (UE) 2015/849.
 
@@ -30,7 +30,7 @@ Para efeitos do presente número e no que diz respeito ao critério estabelecido
 
 6. A EBA elabora projetos de normas técnicas de regulamentação que especifiquem a lista de informações mínimas a fornecer à autoridade competente pelo proposto adquirente aquando da notificação a que se refere o artigo 22.º, n.º 1.
 
-Para efeitos do primeiro parágrafo, a EBA tem em conta o título II da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/27662034-ecb7-11f0-8d3c-01aa75ed71a1.0020.03/DOC_1#E0013)).
+Para efeitos do primeiro parágrafo, a EBA tem em conta o título II da Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/dd9f9333-5eb5-11f1-aa6d-01aa75ed71a1.0020.02/DOC_1#E0013)).
 
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de janeiro de 2026.
 
