@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Requerimento
 
-1 - O processo de registo de unidade de produção primária inicia-se com a apresentação de um requerimento nos serviços da DGV, dirigido ao director-geral de Veterinária, do qual conste:
+1 - O processo de registo de unidade de produção primária inicia-se com a apresentação de requerimento nos serviços da DGAV, dirigido ao diretor-geral de Alimentação e Veterinária, cujo modelo se encontra disponível no portal da DGAV, do qual conste:
 
 a) O nome ou a denominação social e demais elementos identificativos do requerente;
 
@@ -8,10 +8,18 @@ b) A indicação da residência ou sede social;
 
 c) O número de identificação fiscal ou de pessoa colectiva;
 
-d) A localização da unidade.
+d) A localização da unidade de produção primária;
+
+e) O número de colmeias ou de cortiços que detém e respetiva localização;
+
+f) Declaração relativa à conformidade com o disposto no Regulamento (CE) n.º 852/2004;
+
+g) Declaração de intenção de fornecimento de pequenas quantidades ao consumidor final, nos termos da alínea c) do n.º 2 do artigo 2.º
 
 2 - O requerimento é acompanhado dos seguintes documentos:
 
-a) Cópia do bilhete de identidade e do cartão de identificação fiscal, no caso de o requerente ser pessoa singular;
+a) Cópia do documento de identificação civil e identificação fiscal, no caso de o requerente ser pessoa singular;
 
-b) No caso de pessoa colectiva, certidão actualizada do registo comercial e cópia do cartão de identificação de pessoa colectiva, no caso em que não seja possível a consulta por meios electrónicos.
+b) No caso de pessoa coletiva, certidão permanente atualizada e cópia do cartão de identificação de pessoa coletiva, sempre que não seja possível a consulta por meios eletrónicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2026 - Diário da República n.º 132/2026, Série I de 2026-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2026-1145969704), em vigor a partir de 2026-07-11.

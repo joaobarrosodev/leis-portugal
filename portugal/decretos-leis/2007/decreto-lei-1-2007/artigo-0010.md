@@ -1,17 +1,19 @@
-###### Artigo 10.º — Contra-ordenações
+###### Artigo 10.º — Contraordenações
 
 1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A comercialização de mel ou outros produtos apícolas destinados ao consumo humano provenientes de estabelecimentos não aprovados;
 
-b) O funcionamento de unidades de produção primária não registados ou de estabelecimentos de extracção ou processamento de mel ou produtos apícolas não aprovados;
+b) O funcionamento de unidades de produção primária não registadas ou de estabelecimentos não aprovados ao abrigo do presente decreto-lei;
 
-c) A extracção e processamento de mel ou produtos apícolas em unidades de produção quando este não seja proveniente da sua exploração ou em operações não previstas na alínea a) do artigo 2.º;
+c) A extração, manuseamento ou processamento de mel e outros produtos apícolas em unidades de produção primária, sempre que estes não sejam provenientes da sua exploração, ou a realização de operações em unidades de produção primária não previstas na alínea a) do n.º 1 do artigo 2.º;
 
-d) A colocação de mel ou produtos apícolas extraídos ou processados em unidade de produção primária noutro destino que não o previsto na alínea a) do artigo 2.º;
+d) O incumprimento do disposto no n.º 2 do artigo 2.º relativamente aos destinos e quantidades autorizadas de mel e outros produtos apícolas;
 
 e) A comercialização de produtos finais que não ostentem na rotulagem as menções estabelecidas no artigo 8.º
 
 2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2026 - Diário da República n.º 132/2026, Série I de 2026-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2026-1145969704), em vigor a partir de 2026-07-11.
 
 > Alterado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
