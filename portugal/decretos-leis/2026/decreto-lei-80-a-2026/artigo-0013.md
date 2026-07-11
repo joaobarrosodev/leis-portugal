@@ -2,7 +2,7 @@
 
 1 - O apoio extraordinário é aplicável ao gasóleo rodoviário e à gasolina utilizados, nos meses de abril a junho de 2026, como carburantes em veículos:
 
-a) De socorro e de combate a incêndio dos corpos de bombeiros, no caso de associações humanitárias de bombeiros;
+a) De socorro e de combate a incêndio dos corpos de bombeiros e de transporte de doentes, no caso de associações humanitárias de bombeiros;
 
 b) Automóveis ligeiros de passageiros utilizados no transporte de passageiros em táxi com licença emitida pelo Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), que tenham inspeção periódica obrigatória válida.
 
@@ -13,3 +13,5 @@ a) 360 € por veículo, no caso dos «Veículos classe S (Super)» abrangidos p
 b) 120 € por veículo, nos restantes casos.
 
 3 - O apoio a conferir às entidades do setor social, nos meses de abril a junho de 2026, é efetivado de uma só vez e corresponde ao valor 600 €.
+
+> Retificado pelo/a [Declaração de Retificação n.º 14/2026/1 - Diário da República n.º 79/2026, Série I de 2026-04-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2026-1088732652), com efeitos a partir de 2026-04-01.
