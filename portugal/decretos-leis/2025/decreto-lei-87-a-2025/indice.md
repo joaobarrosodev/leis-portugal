@@ -76,7 +76,7 @@
 
 ### Capítulo II — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-[Artigo 33.º — Procedimento de alienação](artigo-0033.md)
+[Artigo 33.º — Património imobiliário](artigo-0033.md)
 
 [Artigo 34.º — Coordenação regional](artigo-0034.md)
 

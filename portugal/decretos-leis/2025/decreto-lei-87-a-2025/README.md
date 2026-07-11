@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2025-12-29 | leis-portugal (ato por identificar) |
+| 2026-07-11 | Decreto-Lei n.º 139/2026 |
