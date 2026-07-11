@@ -1,3 +1,5 @@
 ###### Artigo 14.º — Regime aplicável
 
-Às contra-ordenações previstas no presente decreto-lei é aplicável, em tudo o que não se encontrar aqui regulado, o regime geral do ilícito de mera ordenação social, aprovado pelo Decreto-Lei n.º 433/82, de 27 de Outubro.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 136/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2026-1145969703), publicado em 2026-07-10.
