@@ -78,7 +78,7 @@
 
 [Artigo 21.º — Elegibilidade](anexo/artigo-0021.md)
 
-[Artigo 21.º-A — Não elegibilidade](anexo/artigo-0021-a.md)
+[Artigo 21.º-A — Não elegibilidade e respetiva comprovação](anexo/artigo-0021-a.md)
 
 [Artigo 21.º-B — Impedimentos](anexo/artigo-0021-b.md)
 

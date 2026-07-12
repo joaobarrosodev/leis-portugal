@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-08-02 | Lei n.º 76/2015 |
 | 2021-07-01 | Lei n.º 36/2021 |
 | 2021-12-24 | Lei n.º 79/2021 |
+| 2026-07-12 | Decreto-Lei n.º 133/2026 |
