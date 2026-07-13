@@ -8,4 +8,4 @@
 
 4. Antes de tomar posse, o pessoal da missão deve obrigatoriamente seguir formação em matéria de segurança, de acordo com o OPLAN. Deve ser-lhe também ministrada periodicamente, no teatro de operações, formação de reciclagem organizada pelo funcionário encarregado da segurança da missão.
 
-5. O chefe de missão assegura a proteção das informações classificadas da UE, de acordo com a Decisão 2013/488/UE do Conselho [([^1])](http://publications.europa.eu/resource/cellar/274def84-3de5-11f1-814f-01aa75ed71a1.0019.03/DOC_1#ntr1-L_202600894PT.000101-E0001).
+5. O chefe de missão assegura a proteção das informações classificadas da UE, de acordo com a Decisão 2013/488/UE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/58169850-90a7-11f1-9262-01aa75ed71a1.0022.02/DOC_1#E0001)).

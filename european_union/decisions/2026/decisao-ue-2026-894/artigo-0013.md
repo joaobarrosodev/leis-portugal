@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Disposições financeiras
 
-1. O montante de referência financeira destinado a cobrir as despesas relativas à EUPM Arménia durante os quatro meses subsequentes à entrada em vigor da presente decisão é de 2 678 230,39 EUR. O montante de referência financeira para os períodos subsequentes é determinado pelo Conselho.
+1. O montante de referência financeira destinado a cobrir as despesas relativas à EUPM Arménia para o período compreendido entre 21 de abril de 2026 e 12 de julho de 2028 é de 14 947 077,57 EUR. O montante de referência financeira para os períodos subsequentes é determinado pelo Conselho.
 
 2. Todas as despesas são geridas de acordo com os procedimentos e as regras aplicáveis ao orçamento geral da União. A participação de pessoas singulares e coletivas na adjudicação de contratos pela EUPM Arménia está aberta sem limitações. Além disso, não é aplicável qualquer regra de origem aos produtos adquiridos pela EUPM Arménia. Sob reserva de aprovação da Comissão, a EUPM Arménia pode celebrar com os Estados-Membros, o Estado anfitrião, os Estados terceiros participantes e outros intervenientes internacionais acordos técnicos de fornecimento de equipamento, serviços e instalações à EUPM Arménia.
 

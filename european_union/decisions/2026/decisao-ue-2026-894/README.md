@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-04-22 | Decisão (PESC) 2026/894 do Conselho, de 21 de abril de 2026 |
+| 2026-07-13 | DECISÃO (PESC) 2026/1711 DO CONSELHO de 13 de julho de 2026 |

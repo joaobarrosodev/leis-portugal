@@ -4,12 +4,4 @@
 
 2. A presente decisão é aplicável por um período de dois anos a contar da data de lançamento da EUPM Arménia.
 
-Feito no Luxemburgo, em 21 de abril de 2026.
-
-***Pelo Conselho***
-
-***A Presidente***
-
-**K. KALLAS**
-
 ---
