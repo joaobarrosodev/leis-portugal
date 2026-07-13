@@ -28,7 +28,7 @@ d) Declaração da empresa de seguros, com identificação dos sistemas a testar
 
 e) Declaração de autocertificação;
 
-f) Relatório referido no n.º 2 do artigo 22.º, incluindo, para cada sistema a testar, a identificação das suas capacidades e limitações, objetivos e resultados esperados;
+f) Relatório descritivo, para cada sistema a testar, incluindo a respetiva identificação, capacidades e limitações operacionais, bem como os objetivos dos ensaios e os resultados esperados relativamente a cada veículo;
 
 g) Plano de segurança referido no artigo 12.º;
 
@@ -39,3 +39,5 @@ h) Certificado de registo individual do condutor relativo aos condutores e opera
 5 - Nos casos previstos no número anterior e tendo sido emitida a licença para a realização de testes de SAC, compete ao presidente do conselho diretivo do IMT, I. P., decidir sobre a substituição dos condutores ou dos operadores.
 
 6 - O requerimento referido no n.º 4 é deferido caso o condutor ou operador substituto observe os requisitos previstos no presente decreto-lei.
+
+> Alterado pelo/a [Declaração de Retificação n.º 27/2026/1](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2026-1146287135), publicado em 2026-07-13.
