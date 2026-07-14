@@ -2,7 +2,7 @@
 
 1 - Constitui contraordenação muito grave, punível com coima de (euro) 4 000 a (euro) 1 000 000 ou de (euro) 10 000 a (euro) 5 000 000, consoante seja aplicada a pessoa singular ou coletiva, a violação de qualquer dos seguintes deveres, consagrados no Regulamento (UE) n.º 1286/2014, no presente regime e respetivas normas regulamentares:
 
-a) Obtenção da aprovação prévia pela autoridade competente das mensagens publicitárias relativas a PRIIPs;
+a) Realização da comunicação prévia à autoridade competente das mensagens publicitárias relativas a PRIIPs;
 
 b) Cessação imediata da difusão da mensagem publicitária relativa a PRIIP nas circunstâncias em que está obrigado a fazê-lo;
 
@@ -39,3 +39,5 @@ a) O dobro do benefício económico obtido, mesmo que total ou parcialmente sob 
 b) No caso de contraordenações praticadas por pessoa coletiva, 3 % do total do volume de negócios anual, de acordo com as últimas contas individuais, ou consolidadas caso esteja sujeita à sua elaboração, que tenham sido aprovadas pelo órgão de administração.
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2026 - Diário da República n.º 131/2026, Série I de 2026-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2026-1145603610), em vigor a partir de 2026-07-14.
