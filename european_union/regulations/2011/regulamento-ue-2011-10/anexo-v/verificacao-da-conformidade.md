@@ -1,6 +1,6 @@
 ### VERIFICAÇÃO DA CONFORMIDADE
 
-Na verificação da conformidade da migração a partir de materiais e objetos de matéria plástica em contacto com os alimentos, deve ser selecionado um método analítico em conformidade com os requisitos do artigo 34.º do Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0022)), aplicando os seguintes critérios de desempenho específicos:
+Na verificação da conformidade da migração a partir de materiais e objetos de matéria plástica em contacto com os alimentos, deve ser selecionado um método analítico em conformidade com os requisitos do artigo 34.º do Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0022)), aplicando os seguintes critérios de desempenho específicos:
 
 i) a gama de trabalho do método analítico deve situar-se, pelo menos, entre RL × LME e RU × LME, tal como descrito nos documentos de orientação pertinentes, em que
 

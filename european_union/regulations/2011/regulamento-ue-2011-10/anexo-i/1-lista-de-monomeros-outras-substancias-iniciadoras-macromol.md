@@ -556,7 +556,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 423 | 22937 | 0001623-05-8 | Éter perfluoropropilperfluorovinílico | não | sim | não | 0,05 |  |  |  |
 | 424 | 15070 | 0001647-16-1 | 1,9-Decadieno | não | sim | não | 0,05 |  |  |  |
 | 425 | 10840 | 0001663-39-4 | Acrilato de terc-butilo | não | sim | não |  | (22) |  |  |
-| 426 | 13510 | 0001675-54-3 | Éter bis(2,3-epoxipropílico) de 2,2-bis(4-hidroxifenil)propano | não | sim | não |  |  | Em conformidade com o Regulamento (CE) n.º 1895/2005 [(^1^)](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0010) |  |
+| 426 | 13510 | 0001675-54-3 | Éter bis(2,3-epoxipropílico) de 2,2-bis(4-hidroxifenil)propano | não | sim | não |  |  | Em conformidade com o Regulamento (CE) n.º 1895/2005 [(^1^)](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0010) |  |
 | 13610 |  |  |  |  |  |  |  |  |  |  |
 | 427 | 18896 | 0001679-51-2 | 4-(Hidroximetil)-1-ciclo-hexeno | não | sim | não | 0,05 |  |  |  |
 | 428 | 95200 | 0001709-70-2 | 1,3,5-Trimetil-2,4,6-tris(3,5-di-terc-butil-4-hidroxibenzil)benzeno | sim | não | não |  |  |  |  |
@@ -659,7 +659,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 512 | 81680 | 0007681-11-0 | Iodeto de potássio | sim | não | não |  | (6) |  |  |
 | 513 | 86800 | 0007681-82-5 | Iodeto de sódio | sim | não | não |  | (6) |  |  |
 | 514 | 91840 | 0007704-34-9 | Enxofre | sim | não | não |  |  |  |  |
-| 515 | 26360 | 0007732-18-5 | Água | sim | sim | não |  |  | Em conformidade com a Directiva 98/83/CE [(^2^)](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0011) |  |
+| 515 | 26360 | 0007732-18-5 | Água | sim | sim | não |  |  | Em conformidade com a Directiva 98/83/CE [(^2^)](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0011) |  |
 | 95855 |  |  |  |  |  |  |  |  |  |  |
 | 516 | 86960 | 0007757-83-7 | Sulfito de sódio | sim | não | não |  | (19) |  |  |
 | 517 | 81520 | 0007758-02-3 | Brometo de potássio | sim | não | não |  |  |  |  |
@@ -701,7 +701,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 549 | 80000 | 0009002-88-4 | Cera de polietileno | sim | não | não |  |  |  |  |
 | 550 | 81060 | 0009003-07-0 | Cera de polipropileno | sim | não | não |  |  |  |  |
 | 551 | 79920 | 0009003-11-6 0106392-12-5 | Poli(etileno propileno) glicol | sim | não | não |  |  |  |  |
-| 552 | 81500 | 0009003-39-8 | Polivinilpirrolidona | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza previstos na Directiva 2008/84/CE [(^3^)](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0012) |  |
+| 552 | 81500 | 0009003-39-8 | Polivinilpirrolidona | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza previstos na Directiva 2008/84/CE [(^3^)](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0012) |  |
 | 553 | 14500 | 0009004-34-6 | Celulose | sim | sim | não |  |  |  |  |
 | 43280 |  |  |  |  |  |  |  |  |  |  |
 | 554 | 43300 | 0009004-36-8 | Acetobutirato de celulose | sim | não | não |  |  |  |  |
@@ -873,7 +873,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 711 | 42000 | 0063438-80-2 | Tris(iso-octilo mercaptoacetato) de (2-carbobutoxietil)estanho | sim | não | sim | 30 |  |  |  |
 | 712 | 42960 | 0064147-40-6 | Óleo de rícino desidratado | sim | não | não |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) |  |  |  |  |  |  |  |  |  |  |
-| 713 | 43480 | 0064365-11-3 | Carvão ativado | sim | não | não |  |  | A utilizar apenas em PET num máximo de 10 mg/kg de polímero. Mesmos requisitos de pureza que para o carvão vegetal (E 153) estabelecidos pelo Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0013), à exceção do teor de cinzas que pode ir até 10 % (p/p). |  |
+| 713 | 43480 | 0064365-11-3 | Carvão ativado | sim | não | não |  |  | A utilizar apenas em PET num máximo de 10 mg/kg de polímero. Mesmos requisitos de pureza que para o carvão vegetal (E 153) estabelecidos pelo Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0013), à exceção do teor de cinzas que pode ir até 10 % (p/p). |  |
 | 0007440-44-0 |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 714 | 84400 | 0064365-17-9 | Éster de colofónia hidrogenada com pentaeritritol | sim | não | não |  |  |  |  |
@@ -886,7 +886,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 721 | 46800 | 0067845-93-6 | 3,5-Di-terc-butil-4-hidroxibenzoato de hexadecilo | sim | não | não |  |  |  |  |
 | 722 | 17200 | 0068308-53-2 | Ácidos gordos de óleo de soja | não | sim | não |  |  |  |  |
 | 723 | 88880 | 0068412-29-3 | Amido hidrolisado | sim | não | não |  |  |  |  |
-| 724 | 24903 | 0068425-17-2 | Xaropes, amido hidrolisado, hidrogenados | não | sim | não |  |  | Em conformidade com os critérios de pureza relativos ao xarope de maltitol E 965 ii) previstos na Directiva 2008/60/CE [(^5^)](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0014) |  |
+| 724 | 24903 | 0068425-17-2 | Xaropes, amido hidrolisado, hidrogenados | não | sim | não |  |  | Em conformidade com os critérios de pureza relativos ao xarope de maltitol E 965 ii) previstos na Directiva 2008/60/CE [(^5^)](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0014) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) ————— |  |  |  |  |  |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32011R0010) |  |  |  |  |  |  |  |  |  |  |
 | 726 | 83599 | 0068442-12-6 | Produtos da reacção de oleato de 2-mercaptoetilo com diclorodimetilestanho, sulfureto de sódio e triclorometilestanho | sim | não | sim |  | (9) |  |  |
@@ -1069,7 +1069,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | 895 | 47060 | 0171090-93-0 | Ácido propanóico, 3-(3,5-di-terc-butil-4-hidroxifenil), ésteres de álcoois de cadeia linear e ramificada C13-C15 | sim | não | não | 0,05 |  | A utilizar apenas em poliolefinas em contacto com alimentos que não sejam gordos, nem de teor de álcool elevado nem produtos lácteos. |  |
 | 896 | 71958 | 0958445-44-8 | Sal de amónio de 3H-perfluoro-3-[(3-metoxi-propoxi)ácido propanóico] | sim | não | não |  |  | A utilizar apenas na polimerização de fluoropolímeros quando: — processados a temperaturas superiores a 280 °C durante, pelo menos, 10 minutos, — processados a temperaturas superiores a 190 °C até 30 % p/p para serem utilizados nas misturas com polímeros de polioximetileno e destinados a objectos reutilizáveis. |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32012R1183) |  |  |  |  |  |  |  |  |  |  |
-| 902 |  | 0000128-44-9 | 1,1-Dióxido de 1,2-benzisotiazol-3(2H)-ona, sal de sódio | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza específicos previstos no Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0013) |  |
+| 902 |  | 0000128-44-9 | 1,1-Dióxido de 1,2-benzisotiazol-3(2H)-ona, sal de sódio | sim | não | não |  |  | A substância deve obedecer aos critérios de pureza específicos previstos no Regulamento (UE) n.º 231/2012 da Comissão [(^4^)](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0013) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32015R0174) |  |  |  |  |  |  |  |  |  |  |
 | 903 |  | 37486-69-4 | 2H-perfluoro-[(5,8,11,14-tetrametil)-tetraetilenoglicol, éter etílico e propílico] | sim | não | não |  |  | A utilizar apenas como adjuvante de polimerização na produção de fluoropolímeros destinados a: a) materiais e objetos reutilizáveis ou de uso único quando sinterizados ou transformados (não sinterizados) a temperatura igual ou superior a 360°C durante, pelo menos, 10 minutos ou a temperaturas superiores por períodos proporcionalmente mais reduzidos; b) materiais e objetos reutilizáveis quando transformados (não sinterizados) a temperaturas entre 300°C e 360°C durante, pelo menos, 10 minutos. |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1282) |  |  |  |  |  |  |  |  |  |  |
@@ -1140,7 +1140,7 @@ Se uma substância referida na lista como composto individual for igualmente abr
 | [▼M15](http://publications.europa.eu/resource/celex/32020R1245) |  |  |  |  |  |  |  |  |  |  |
 | 1077 |  |  | Dióxido de titânio tratado à superfície com alumina modificada com fluoretos | sim | não | não |  |  | A utilizar apenas até 25,0 % p/p, incluindo em nanoforma. | 29 |
 | [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
-| 1078 |  | 3319-31-1 | Benzeno-1,2,4-tricarboxilato de tris(2-etil-hexilo) | sim | não | não | 1 | (32) | A utilizar apenas como plastificante no fabrico de poli(cloreto de vinilo) flexível. Não utilizar em contacto com alimentos para lactentes [(^7^)](http://publications.europa.eu/resource/cellar/1b89f03d-39b3-11f1-814f-01aa75ed71a1.0019.02/DOC_1#E0020). |  |
+| 1078 |  | 3319-31-1 | Benzeno-1,2,4-tricarboxilato de tris(2-etil-hexilo) | sim | não | não | 1 | (32) | A utilizar apenas como plastificante no fabrico de poli(cloreto de vinilo) flexível. Não utilizar em contacto com alimentos para lactentes [(^7^)](http://publications.europa.eu/resource/cellar/edfb24c5-906d-11f1-9262-01aa75ed71a1.0019.02/DOC_1#E0020). |  |
 | [▼M17](http://publications.europa.eu/resource/celex/32023R1627) |  |  |  |  |  |  |  |  |  |  |
 | 1079 |  | 84731-70-4 | ciclo-hexano-1,4-dicarboxilato de bis(2-etil-hexilo) (DEHCH) | sim | não | não | 0,05 |  | A utilizar apenas como aditivo em poli(cloreto de vinilo) (PVC) até 25 % m/m em contacto, à temperatura ambiente ou inferior, com alimentos aos quais são atribuídos os simuladores alimentares A ou B constantes do quadro 2 do anexo III. |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32023R1442) |  |  |  |  |  |  |  |  |  |  |
