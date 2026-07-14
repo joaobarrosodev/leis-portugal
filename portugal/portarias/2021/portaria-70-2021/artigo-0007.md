@@ -4,9 +4,9 @@
 
 a) Desenvolvimento de competências relacionais, pessoais e sociais;
 
-b) Promoção do bem-estar, da qualidade de vida, da ocupação e da interação com o meio;
+b) Promoção do bem-estar, da qualidade de vida, da ocupação e da interação em diferentes contextos;
 
-c) Capacitação para a inclusão social e profissional;
+c) Promoção das condições para a inclusão social e profissional.
 
 2 - O CACI presta, designadamente, os seguintes serviços:
 
@@ -16,8 +16,12 @@ b) Apoio terapêutico;
 
 c) Promoção e desenvolvimento do bem-estar físico, emocional, psíquico e social;
 
-d) Transporte;
+d) Transporte, sempre que as atividades a desenvolver o exigirem;
 
 e) Apoio na capacitação dos cuidadores informais.
 
-3 - O CACI deve cooperar e articular com outras entidades e serviços da comunidade, designadamente da área da educação, saúde, segurança social, emprego e formação profissional, promovendo igualmente iniciativas de trabalho em rede para identificação e sensibilização das estruturas existentes na comunidade, adiante designadas por entidades externas.
+f) Apoio ao descanso do cuidador informal, mediante acolhimento temporário em resposta de natureza não residencial.
+
+3 - O CACI privilegia o trabalho em colaboração com entidades e serviços externos, designadamente da área da educação, saúde, segurança social, emprego e formação profissional, empresas, espaços culturais e de lazer, entre outros, promovendo iniciativas em rede, que potenciam os recursos existentes e desempenham um papel fundamental na consciencialização e na inclusão das pessoas com deficiência na comunidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/296-2026-1146287137), em vigor a partir de 2026-07-14.

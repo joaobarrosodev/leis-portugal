@@ -1,14 +1,16 @@
-## Anexo I — [a que se refere a alínea a) do n.º 3 do artigo 2.º e o n.º 3 do artigo 30.º]
+## Anexo I — (a que se refere o n.º 5 do artigo 32.º)
 
 Condições gerais do edificado
 
 O edifício ou parte de edifício onde será desenvolvida a atividade do CACI deve obedecer aos seguintes requisitos:
 
-1 - O pé-direito livre mínimo é de 3,00 m, devendo cumprir os termos do artigo 65.º do Regulamento Geral das Edificações Urbanas (REGEU), com as devidas adaptações.
+1 - O pé-direito livre mínimo é de 3,00 m, podendo em edifícios ou partes de edifícios existentes ser de 2,70 m, sem prejuízo do cumprimento das normas técnicas aplicáveis à edificação, à segurança, à salubridade, à ventilação, à acessibilidade e à saúde e segurança no trabalho.
 
-2 - Garantir o cumprimento integral, em condições de segurança, das normas técnicas para melhoria da acessibilidade das pessoas com mobilidade condicionada, quer se trate de edifícios de construção de raiz ou da remodelação de edifícios existentes, não sendo de admitir qualquer possibilidade de exceção.
+2 - Excecionalmente, em vestíbulos, corredores, instalações sanitárias, despensas e arrecadações será admissível que o pé-direito se reduza ao mínimo de 2,20 m.
 
-3 - A dimensão e a iluminação e ventilação natural dos compartimentos que integram o CACI obedecem, no mínimo, às exigências constantes nos artigos 69.º, 71.º, n.º 1, 73.º, 75.º e 77.º do REGEU, com as devidas adaptações, ou outras especificamente exigidas neste diploma.
+3 - Garantir o cumprimento integral, em condições de segurança, das normas técnicas para melhoria da acessibilidade das pessoas com mobilidade condicionada, quer se trate de edifícios de construção de raiz ou da remodelação de edifícios existentes, não sendo de admitir qualquer possibilidade de exceção.
+
+4 - A dimensão e a iluminação e ventilação natural dos compartimentos que integram o CACI obedecem, no mínimo, às exigências constantes nos artigos 69.º, 71.º, n.º 1, 73.º, 75.º e 77.º do REGEU, com as devidas adaptações, ou outras especificamente exigidas neste diploma.
 
 Áreas funcionais
 
@@ -28,7 +30,7 @@ Ficha 2 - Área de direção e serviços técnicos e administrativos
 
 2.2 - Deve localizar-se, preferencialmente, na proximidade da receção e incluir os seguintes espaços com as áreas úteis mínimas de:
 
-a) Área da direção e dos técnicos: 10,00 m2;
+a) Gabinete da direção e gabinete dos técnicos: 10,00 m2;
 
 b) Área administrativa: 2 m2/posto de trabalho; área mínima: 9,00 m2;
 
@@ -36,9 +38,9 @@ c) Sala de reuniões, quando a capacidade for igual ou superior a 30 utentes;
 
 d) Instalação sanitária equipada com sanita e lavatório. Esta instalação sanitária pode ser dispensada se houver outra na proximidade desta área funcional e que se destine à utilização por profissionais ou por pessoas externas ao CACI.
 
-2.3 - O gabinete da direção, gabinetes técnicos e sala de reuniões deverão possuir iluminação e ventilação natural.
+2.3 - O gabinete da direção e os gabinetes técnicos deverão possuir iluminação e ventilação natural.
 
-2.4 - A área dos serviços técnicos e administrativos, bem como a sala de reuniões, pode ser dispensada quando o CACI funcione acoplado a outras respostas sociais que possuam área funcional idêntica e essas funções sejam exercidas em conjunto.
+2.4 - A área da direção, serviços técnicos e administrativos, bem como a sala de reuniões, podem ser dispensadas quando o CACI funcione acoplado a outras respostas sociais que possuam área funcional idêntica e essas funções sejam exercidas em conjunto.
 
 Ficha 3 - Área de instalações para pessoal
 
@@ -50,21 +52,21 @@ a) Sala dos funcionários com uma área mínima útil 10,00 m2, devendo este com
 
 b) Instalações sanitárias, constituídas por base de duche, sanita e lavatório, com uma área mínima de 3,50 m2, sempre que não existam as instalações sanitárias previstas no número seguinte.
 
-3.3 - Devem ser incluídas instalações para os recursos humanos em funções na cozinha sempre que o CACI tenha uma capacidade superior a 15 utentes, com os seguintes espaços e com a área mínima de:
+3.3 - Junto da cozinha devem ser incluídas instalações para os recursos humanos sempre que o CACI tenha uma capacidade superior a 15 pessoas, e não recorra à confeção de alimentos no exterior, com os seguintes espaços e com a área mínima de:
 
 a) Vestiário: 6,00 m2;
 
-b) Os vestiários devem ser bem iluminados e ventilados, comunicar diretamente com a instalação sanitária, ter armários individuais possíveis de fechar à chave e assentos em número suficiente para os seus utilizadores;
+b) Os vestiários devem ser bem iluminados e ventilados, conforme previsto em legislação específica de segurança e saúde nos locais de trabalho, comunicar diretamente com a instalação sanitária, ter armários individuais passíveis de fechar à chave e assentos em número suficiente para os seus utilizadores;
 
 c) Instalações sanitárias, constituídas por base de duche, sanita e lavatório: 3,50 m2.
 
-3.4 - Pelo menos uma das instalações sanitárias destinadas aos profissionais deve possuir equipamentos sanitários acessíveis a pessoas com mobilidade condicionada.
+3.4 - Pelo menos uma das instalações sanitárias destinadas aos profissionais deve possuir equipamentos sanitários acessíveis a pessoas com mobilidade condicionada podendo, em edifícios ou partes de edifícios existentes, considerar-se a instalação sanitária prevista no ponto 1.4, desde que a mesma possua zona de duche nivelada com o pavimento.
 
-3.5 - O acesso à sala dos profissionais, aos vestiários e instalações sanitárias a partir de outras áreas com relação funcional deve ficar garantido pelo interior do edifício ou, no caso de se localizarem em diferentes edifícios, através de passagem fechada e não pode implicar o atravessamento de circulações com outras áreas funcionais distintas.
+3.5 - [Revogado.]
 
 Ficha 4 - Área de atividades
 
-4.1 - Destina-se a atividades a desenvolver pelos utentes e o acesso a esta área, desde a área da receção, não deve implicar o atravessamento de outras áreas funcionais distintas.
+4.1 - Destina-se ao desenvolvimento de atividades e deve, preferencialmente, localizar-se na proximidade da receção ou ter um acesso fácil com esta área.
 
 4.2 - No caso de atividades específicas, esta área deve estar apta ao uso de utensílios de trabalho bem como ter as condições ambientais, de iluminação e de conforto necessárias.
 
@@ -72,17 +74,17 @@ Ficha 4 - Área de atividades
 
 a) A sala de atividades deverá ter uma área mínima de 20,00 m2, assegurando uma área mínima de 2,00 m2/por utente;
 
-b) A sala de atividades será sempre iluminada e ventilada por um ou mais vãos praticados nas paredes, em comunicação direta com o exterior e cuja área total não será inferior a 20 % da área do pavimento;
+b) As salas de atividades devem garantir o desenvolvimento das atividades previstas no n.º 2 do artigo 8.º em compartimentos autónomos, com a área mínima referida na alínea anterior, e são sempre iluminadas e ventiladas por um ou mais vãos praticados nas paredes, em comunicação direta com o exterior, com área total não inferior a 20 % da área do pavimento, com exceção da sala destinada a fisioterapia ou a relaxamento sensorial que deve apresentar uma área mínima de 10 m2 e vãos praticados nas paredes, em comunicação direta com o exterior, com área total não inferior a 10 % da área do pavimento;
 
 c) As instalações sanitárias, separadas por género, em que o equipamento a instalar será em número adequado, considerando no mínimo uma cabine com sanita, um lavatório e uma base de duche por cada 10 utentes;
 
 d) Pelo menos uma das instalações sanitárias para cada género deve possuir equipamentos sanitários acessíveis a pessoas com mobilidade condicionada e integrar uma bancada de mudas ou espaço livre para a instalação de uma marquesa (2,00 m x 0,70 m).
 
-4.4 - Em casos excecionais, devidamente fundamentados, em que a população utente não se encontre apta para a utilização das sanitas e lavatórios tradicionais de forma autónoma, poderá optar-se, em substituição das instalações sanitárias referidas no número anterior, por outro tipo de solução devidamente adaptada a essa população, a aprovar oportunamente e mediante proposta justificada do projetista.
+4.4 - Em casos excecionais, devidamente fundamentados, em que as pessoas que frequentam o CACI não se encontrem aptas para a utilização das sanitas e lavatórios tradicionais de forma autónoma, poderá optar-se, em substituição das instalações sanitárias referidas no número anterior, por outro tipo de solução devidamente adaptada, a aprovar mediante proposta justificada do projetista.
 
 Ficha 5 - Área de convívio
 
-5.1 - Destina-se a momentos de convívio, por parte dos utentes e o acesso a esta área não deve implicar o atravessamento de outras áreas funcionais distintas.
+5.1 - Destina-se a momentos de convívio.
 
 5.2 - Deve existir uma sala multiúso com uma área mínima de 2,00 m2/utente, para uma utilização, em simultâneo, no mínimo de 80 % dos utentes e uma área mínima de 20,00 m2.
 
@@ -100,11 +102,11 @@ Ficha 6 - Área de refeições
 
 6.1 - Os espaços desta área devem incluir as seguintes características:
 
-a) A sala de refeições deverá ter uma área útil mínima de 20,00 m2, assegurando uma área útil mínima de 2,00 m2/utente, para uma utilização, em simultâneo, no mínimo de 80 % dos utentes;
+a) A sala de refeições deverá ter uma área útil mínima de 20,00 m2, assegurando uma área útil mínima de 2,00 m2/pessoa, para uma utilização, em simultâneo, no mínimo de 80 % das pessoas e, quando a sala de refeições não possuir ligação direta com a cozinha, deve ser previsto um espaço para receção e manuseamento dos alimentos;
 
 b) A sala de refeições será sempre iluminada e ventilada por um ou mais vãos praticados nas paredes, em comunicação direta com o exterior e cuja área total não será inferior a 20 % da área do pavimento;
 
-c) Instalações sanitárias, separadas por género, em que o equipamento a instalar será em número adequado, considerando uma cabine com sanita e um lavatório por cada 10 utentes. Pelo menos uma das instalações sanitárias para cada género deve possuir equipamentos sanitários acessíveis a pessoas com mobilidade condicionada;
+c) Instalações sanitárias, separadas por género, em que o equipamento a instalar será em número adequado, considerando uma cabine com sanita e um lavatório por cada dez pessoas, e pelo menos uma das instalações sanitárias para cada género deve possuir equipamentos sanitários acessíveis a pessoas com mobilidade condicionada;
 
 d) As instalações sanitárias podem ser dispensadas desde que haja proximidade entre a sala de refeições e as instalações sanitárias previstas para a área de atividades ou convívio.
 
@@ -160,4 +162,6 @@ c) Depósito, armários e prateleiras para guardar a roupa lavada;
 
 d) Bancada para passar a ferro.
 
-8.8 - Os serviços de lavandaria podem utilizar a lavandaria existente noutras respostas sociais, desde que a mesma se encontre licenciada e esteja dimensionada para o acréscimo de serviços.
+8.8 - Não é necessária a existência de espaço físico especialmente dedicado à área de lavandaria quando os serviços sejam assegurados através de contratação externa, devendo ficar assegurados os espaços necessários para proceder, em condições de higiene e de bom funcionamento, ao depósito para receção da roupa suja, armários e prateleiras para guardar a roupa lavada.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 296/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/296-2026-1146287137), em vigor a partir de 2026-07-14.

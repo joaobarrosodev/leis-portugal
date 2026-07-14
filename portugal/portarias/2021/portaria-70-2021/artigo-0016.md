@@ -1,6 +1,6 @@
-###### Artigo 16.º — Obrigações da instituição gestora do CACI
+###### Artigo 16.º — Obrigações da entidade gestora do CACI
 
-1 - A instituição gestora do CACI obriga-se, designadamente, a:
+1 - A entidade gestora do CACI obriga-se, designadamente, a:
 
 a) Celebrar, executar e acompanhar o PII da pessoa com deficiência;
 
@@ -8,18 +8,26 @@ b) Obter a prévia autorização, por escrito, da pessoa com deficiência, da su
 
 c) Assegurar o direito de participação e de autodeterminação da pessoa com deficiência, bem como da sua família e/ou representante legal, na definição do seu projeto de vida, que se consubstancia na celebração do PII;
 
-d) Encaminhar, com base nos resultados da avaliação técnica, as pessoas com deficiência que reúnam condições para desenvolver as diferentes atividades;
+d) Designar um profissional de referência para cada pessoa;
 
-e) Zelar para que o desenvolvimento das atividades não prejudique a saúde e segurança, nem coloque em risco a integridade física das pessoas com deficiência;
+e) Encaminhar a pessoa para as atividades mais adequadas;
 
-f) Acompanhar, monitorizar e avaliar a execução e o desenvolvimento das atividades previstas no PII, designando para esse efeito um técnico de referência;
+f) Acompanhar, monitorizar e avaliar a execução e o desenvolvimento das atividades previstas no PII, designando para esse efeito um profissional de referência;
 
-g) Elaborar relatório sobre o acompanhamento e avaliação do impacto das atividades no desenvolvimento pessoal, social e profissional da pessoa com deficiência, o qual fará parte integrante do respetivo PII, com a periodicidade máxima de 6 meses.
+g) Elaborar relatório sobre o acompanhamento e avaliação do impacto das atividades no desenvolvimento pessoal, social e profissional da pessoa com deficiência, o qual fundamenta a revisão e atualização do PII, que deve ocorrer preferencialmente uma vez por semestre;
 
-2 - A instituição gestora do CACI obriga-se, no âmbito do desenvolvimento das atividades previstas nas alíneas d) e e) do n.º 2, do artigo 8.º, ainda a:
+h) Definir os termos em que disponibiliza acolhimento temporário em resposta de natureza não residencial para descanso do cuidador informal, visando responder a necessidades pontuais das famílias;
 
-a) Celebrar um seguro de acidentes pessoais;
+i) Desenvolver mecanismos de apoio à tomada de decisão e à garantia de consentimento livre e informado por parte das pessoas com deficiência;
 
-b) Assegurar o transporte para os locais onde é exercida a atividade e respetivo regresso, bem como de outras deslocações imprescindíveis relacionadas com as atividades, sempre que a utilização da rede pública de transportes seja incompatível com a autonomia da pessoa com deficiência ou por indisponibilidade de oferta da rede de transportes;
+j) Promover a formação de profissionais relativamente aos procedimentos facilitadores do apoio à tomada de decisão e à garantia de consentimento livre e informado por parte das pessoas com deficiência;
 
-c) Assegurar mensalmente que a compensação monetária, calculada de acordo com o previsto no artigo 19.º da presente portaria, é entregue à pessoa com deficiência.
+k) Celebrar seguros de acidentes pessoais;
+
+l) Assegurar o transporte para os locais onde são exercidas as atividades e respetivo regresso, bem como de outras deslocações imprescindíveis relacionadas com as atividades, sempre que a utilização da rede pública de transportes seja incompatível com a autonomia da pessoa com deficiência ou por indisponibilidade de oferta da rede de transportes;
+
+m) Assegurar mensalmente que a compensação monetária, calculada de acordo com o previsto no artigo 19.º, é entregue à pessoa com deficiência.
+
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/296-2026-1146287137), em vigor a partir de 2026-07-14.

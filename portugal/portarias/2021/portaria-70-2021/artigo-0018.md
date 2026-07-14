@@ -12,7 +12,7 @@ d) Ver respeitados os seus interesses individuais, as suas necessidades e expeta
 
 e) Auferir uma compensação monetária, sempre que sejam desenvolvidas as atividades previstas nas alíneas d) e e) do n.º 2 do artigo 8.º, paga nos termos previstos no artigo 19.º;
 
-f) Dispor de seguro de acidentes pessoais, sempre que sejam exercidas atividades socialmente úteis e/ou atividades de qualificação para a inclusão social e profissional;
+f) Dispor de seguro de acidentes pessoais;
 
 g) Aceder a transporte para os locais onde é exercida a atividade e respetivo regresso, bem como de outras deslocações imprescindíveis relacionadas com as atividades, sempre que a utilização da rede pública de transportes seja incompatível com a autonomia da pessoa com deficiência ou por indisponibilidade de oferta da rede de transportes;
 
@@ -31,3 +31,5 @@ b) Respeitar o sigilo profissional relativo às entidades externas onde se encon
 c) Zelar pela boa conservação dos equipamentos e outros bens que lhe estejam confiados;
 
 d) Ser assíduo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/296-2026-1146287137), em vigor a partir de 2026-07-14.

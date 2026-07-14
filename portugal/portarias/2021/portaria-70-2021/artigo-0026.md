@@ -1,8 +1,8 @@
 ###### Artigo 26.º — Plano individual de inclusão
 
-1 - O plano individual de inclusão (PII) é um instrumento de planeamento, monitorização e avaliação do percurso de vida da pessoa com deficiência, que deve integrar, de entre outra informação relevante, os objetivos que se propõe atingir, as ações e atividades que se perspetivam como adequadas aos objetivos em causa, bem como a inventariação dos meios necessários à sua efetiva concretização.
+1 - É obrigatória a elaboração do PII, instrumento de planeamento, monitorização e avaliação do percurso de vida da pessoa com deficiência, que deve integrar os objetivos que se propõe atingir, as ações e atividades que se perspetivam como adequadas, bem como a inventariação dos meios necessários à sua efetiva concretização.
 
-2 - O PII é de elaboração e implementação obrigatórias.
+2 - [Revogado.]
 
 3 - A elaboração, implementação e avaliação do PII deve obedecer aos seguintes princípios:
 
@@ -16,8 +16,10 @@ d) A concretização de experiências e aprendizagens em contextos diversificado
 
 e) Promover oportunidades de escolha e o desenvolvimento de comportamentos autodeterminados, apoiados nos direitos humanos das pessoas com deficiência e na sua inclusão plena na sociedade.
 
-4 - O desenvolvimento do PII deve ser acompanhado e avaliado de forma contínua, pelo técnico ou técnica de referência designado/a, abrangendo a coordenação das atividades nele inscritas, a avaliação e a eventual necessidade de introdução de alterações, em colaboração e articulação com todas as partes intervenientes.
+4 - O desenvolvimento do PII deve ser acompanhado e avaliado de forma contínua pelo profissional de referência designado, analisando a necessidade de serem introduzidos ajustamentos, em articulação com todas as partes intervenientes.
 
-5 - O PII deve ser datado e assinado por todos/as os ou as profissionais que participam na sua definição, pelos familiares e/ou representante legal e, sempre que possível, pela pessoa com deficiência.
+5 - O PII deve ser datado e assinado por todos os profissionais que participam na sua definição, pelos familiares ou representante legal e, sempre que possível, pela pessoa com deficiência.
 
 6 - O original do PII é integrado no processo individual, sendo fornecida, quando solicitada, uma cópia à pessoa com deficiência, aos seus familiares e/ou representante legal.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/296-2026-1146287137), em vigor a partir de 2026-07-14.

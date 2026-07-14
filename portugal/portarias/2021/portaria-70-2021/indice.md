@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Objetivos](artigo-0004.md)
 
-[Artigo 5.º — Destinatários/as](artigo-0005.md)
+[Artigo 5.º — Destinatários](artigo-0005.md)
 
 [Artigo 6.º — Capacidade](artigo-0006.md)
 
@@ -18,21 +18,21 @@
 
 [Artigo 8.º — Tipologia de atividades](artigo-0008.md)
 
-[Artigo 9.º — Atividades ocupacionais](artigo-0009.md)
+[Artigo 9.º — Atividades ocupacionais de promoção do bem-estar e qualidade de vida](artigo-0009.md)
 
 [Artigo 10.º — Atividades terapêuticas](artigo-0010.md)
 
-[Artigo 11.º — Atividades de interação com o meio](artigo-0011.md)
+[Artigo 11.º — Atividades de interação em diferentes contextos](artigo-0011.md)
 
-[Artigo 12.º — Atividades socialmente úteis](artigo-0012.md)
+[Artigo 12.º — Atividades de participação comunitária](artigo-0012.md)
 
 [Artigo 13.º — Atividades de qualificação para a inclusão social e profissional](artigo-0013.md)
 
-[Artigo 14.º — Condições para o exercício das atividades](artigo-0014.md)
+[Artigo 14.º — Condições para o exercício das atividades em entidades externas](artigo-0014.md)
 
 [Artigo 15.º — Protocolo de Parceria](artigo-0015.md)
 
-[Artigo 16.º — Obrigações da instituição gestora do CACI](artigo-0016.md)
+[Artigo 16.º — Obrigações da entidade gestora do CACI](artigo-0016.md)
 
 [Artigo 17.º — Obrigações das entidades externas](artigo-0017.md)
 
@@ -46,7 +46,7 @@
 
 [Artigo 22.º — Recursos humanos](artigo-0022.md)
 
-[Artigo 23.º — Condições de admissão](artigo-0023.md)
+[Artigo 23 — Condições de admissão](artigo-0023.md)
 
 [Artigo 24.º — Contrato de prestação de serviços](artigo-0024.md)
 
@@ -60,11 +60,11 @@
 
 [Artigo 29.º — Condições de implantação](artigo-0029.md)
 
-[Artigo 30.º — Edifício](artigo-0030.md)
+[Artigo 30.º — Instalações](artigo-0030.md)
 
 [Artigo 31.º — Acessos ao edifício](artigo-0031.md)
 
-[Artigo 32.º — Áreas funcionais](artigo-0032.md)
+[Artigo 32.º — Áreas funcionais e edificado](artigo-0032.md)
 
 [Artigo 33.º — Acompanhamento, avaliação e fiscalização](artigo-0033.md)
 
@@ -74,6 +74,8 @@
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
-[Anexo I — [a que se refere a alínea a) do n.º 3 do artigo 2.º e o n.º 3 do artigo 30.º]](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o n.º 5 do artigo 32.º)](anexo-i/anexo.md)
 
 [Anexo II — [a que se refere a alínea b) do n.º 3 do artigo 2.º]](anexo-ii/anexo.md)

@@ -1,17 +1,9 @@
 ###### Artigo 2.º — Âmbito
 
-1 - As disposições constantes da presente portaria aplicam-se ao CACI:
+1 - As disposições constantes da presente portaria aplicam-se a todos os CACI, sem prejuízo do disposto nos números seguintes.
 
-a) A implementar em edifícios a construir de raiz ou em edifícios já existentes a adaptar para o efeito;
+2 - O disposto nos artigos 29.º a 32.º não é aplicável aos CACI que, à data da entrada em vigor da presente portaria, disponham de título de funcionamento, tenham processo de autorização de funcionamento em curso ou disponham de acordo de cooperação celebrado com o Instituto da Segurança Social, I. P. (ISS, I. P.).
 
-b) Com processo em curso, de licenciamento da construção ou da atividade ou de acordo de cooperação a celebrar com o Instituto da Segurança Social, I. P. (ISS, I. P.), à data da entrada em vigor do presente diploma;
+3 - Aos CACI referidos no número anterior aplica-se o disposto no artigo 34.º
 
-c) Com licença de funcionamento ou autorização provisória de funcionamento ou, quando aplicável, acordo de cooperação celebrado com o ISS, I. P.
-
-2 - O disposto nos artigos 29.º a 32.º do presente diploma, não é aplicável aos CACI referidos nas alíneas b) e c) do número anterior.
-
-3 - Na requalificação de CACI existentes, a que se refere a alínea c) do n.º 1, quando implique aumento de capacidade:
-
-a) Igual ou superior a 30 % ou que exceda a capacidade de 30 pessoas com deficiência, é aplicável o disposto no anexo i da presente portaria, da qual faz parte integrante;
-
-b) Inferior a 30 %, é aplicável o disposto no anexo ii da presente portaria, da qual faz parte integrante.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/296-2026-1146287137), em vigor a partir de 2026-07-14.

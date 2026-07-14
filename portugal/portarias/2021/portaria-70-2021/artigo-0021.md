@@ -1,15 +1,15 @@
 ###### Artigo 21.º — Direção técnica do CACI
 
-1 - Ao diretor técnico do CACI compete dirigir o estabelecimento, programar as atividades e coordenar e supervisionar os profissionais, com vista ao seu normal funcionamento.
+1 - A direção técnica do CACI é assegurada por um técnico superior, com formação em ciências sociais e humanas ou da saúde, preferencialmente com experiência profissional ou formação específica na área da deficiência.
 
-2 - Compete ainda ao diretor técnico:
+2 - O diretor técnico do CACI dirige a resposta social, programa as atividades, coordena e supervisiona os profissionais, dinamizando os contextos de intervenção com recurso a estratégias adequadas às características de cada unidade funcional.
 
-a) Promover reuniões com os profissionais;
+3 - O diretor técnico promove reuniões com os profissionais, com as pessoas com deficiência e com os seus familiares ou representantes legais, no âmbito do processo de elaboração e avaliação do PII, e sempre que se justifique.
 
-b) Promover reuniões com as pessoas com deficiência, os seus familiares e/ou representante legal, no âmbito do processo de avaliação do PII, ou para além deste, sempre que se justifique.
+4 - Compete ainda ao diretor técnico promover a formação contínua da equipa do CACI assim como promover ações de formação para outros públicos, designadamente para cuidadores informais, entidades externas que colaborem com a instituição, entre outros.
 
-3 - A direção técnica do CACI é assegurada por um técnico superior da equipa, com formação superior em ciências sociais e humanas, do comportamento, saúde ou serviço social, preferencialmente com experiência profissional ou formação específica na área da deficiência.
+5 - Quando o CACI disponha apenas de uma unidade funcional, a direção técnica pode ser assegurada a tempo parcial, em função do número de pessoas com deficiência.
 
-4 - Quando o CACI disponha de duas unidades funcionais, a direção técnica é assegurada a tempo inteiro, podendo ser assegurada a meio tempo, quando disponha de apenas uma unidade funcional.
+6 - Quando o CACI disponha de uma ou mais unidades funcionais e funcione acoplado a outra resposta social da área da deficiência, a direção técnica pode ser assegurada pelo mesmo diretor técnico.
 
-5 - Quando o CACI funcione acoplado a outra resposta social da área da deficiência, a direção técnica pode ser assegurada pelo diretor técnico da mesma.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2026/1 - Diário da República n.º 133/2026, Série I de 2026-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/296-2026-1146287137), em vigor a partir de 2026-07-14.
