@@ -11,3 +11,7 @@ a) Atestar por declaração oficial ou compromisso de honra de que não são uma
 b) Estar inscritos na Base de Dados do IB - Identificação do beneficiário, Instituto de Financiamento da Agricultura e Pescas (IFAP, IP);
 
 c) Ser titulares de exploração agrícola e efetuar o respetivo registo no Sistema de Identificação Parcelar (iSIP).
+
+4 - Para os beneficiários com atividade no setor apícola, o requisito definido na alínea c) do número anterior pode ser substituído pelo registo de atividade apícola atualizado, pela última declaração anual de existências, no Sistema Nacional de Informação e Registo Animal (SNIRA).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296-B/2026/1 - Diário da República n.º 135/2026, Suplemento, Série I de 2026-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/296-b-2026-1148213690), em vigor a partir de 2026-07-16.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-04-22 | leis-portugal (ato por identificar) |
+| 2026-07-16 | Portaria n.º 296-B/2026/1 |
