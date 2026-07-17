@@ -74,3 +74,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2026-04-23 | REGULAMENTO DE EXECUÇÃO (UE) 2026/509 e mais 1 ato |
 | 2026-05-11 | REGULAMENTO DE EXECUÇÃO (UE) 2026/1055 |
 | 2026-06-15 | REGULAMENTO (UE) 2026/1336 e mais 1 ato |
+| 2026-07-17 | REGULAMENTO DE EXECUÇÃO (UE) 2026/1779 |
