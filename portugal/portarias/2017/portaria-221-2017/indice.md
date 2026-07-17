@@ -10,4 +10,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — Modelos da declaração periódica, do anexo R e respetivas instruções de preenchimento](anexo/anexo.md)
+[Anexo — Modelos da declaração periódica do IVA, do anexo R, dos anexos das regularizações do campo 40 e do campo 41, bem como as respetivas instruções de preenchimento](anexo/anexo.md)

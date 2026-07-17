@@ -1,42 +1,104 @@
-## Anexo — Modelos da declaração periódica, do anexo R e respetivas instruções de preenchimento
+## Anexo — Modelos da declaração periódica do IVA, do anexo R, dos anexos das regularizações do campo 40 e do campo 41, bem como as respetivas instruções de preenchimento
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906376)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339232) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906377)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339233) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906378)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339234) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906379)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339235) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906380)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339236) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906381)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339237) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906382)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339238) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906383)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339239) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906384)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339240) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906385)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339241) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906386)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339242) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906387)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339243) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906388)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339244) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906389)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339245) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906390)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339246) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906391)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339247) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906392)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339248) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906393)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339249) |
+| --- |
 
-![A imagem não se encontra disponível.](https://dre.pt/application/file/223906394)
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339250) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339251) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339252) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339253) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339254) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339255) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339256) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339257) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339258) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339259) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339260) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339261) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339262) |
+| --- |
+
+| ![A imagem não se encontra disponível.](https://dre.pt/application/file/1148339263) |
+| --- |
+
+> Nota: [Artigo 4.º, Portaria n.º 298/2026/1 - Diário da República n.º 136/2026, Série I de 2026-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/298-2026-1148213729) 1. As alterações introduzidas no presente anexo só se aplicam às declarações relativas a períodos de imposto com início a partir do dia 1 de julho de 2027. 2. Sem prejuízo do disposto no n.º 1, as seguintes alterações a este anexo aplicam-se às declarações relativas a períodos de imposto com início a partir do dia 1 de julho de 2026: a) No quadro 01 do modelo referente à declaração periódica do IVA : O novo campo selecionável «Regime Grupos IVA - Lei n.º 62/2025, de 27 de outubro»; b) No quadro 03 do anexo referente às regularizações do campo 40: O novo campo «Regularizações abrangidas pela verba 2.42 da lista I»; c) No quadro 02 do anexo referente às regularizações do campo 41: O novo campo «Regularizações abrangidas pela verba 2.42 da lista I».
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 298/2026/1 - Diário da República n.º 136/2026, Série I de 2026-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/298-2026-1148213729), em vigor a partir de 2026-07-17.
 
 > Alterado pelo/a Anexo do/a [Portaria n.º 339/2023 - Diário da República n.º 215/2023, Série I de 2023-11-07](https://diariodarepublica.pt/dr/detalhe/portaria/339-2023-223906283), em vigor a partir de 2023-11-08.
 
