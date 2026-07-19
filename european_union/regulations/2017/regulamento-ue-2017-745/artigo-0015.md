@@ -10,7 +10,7 @@ b) Quatro anos de experiência profissional no domínio dos assuntos regulamenta
 
 Sem prejuízo das disposições nacionais em matéria de qualificações profissionais, os fabricantes de dispositivos feitos por medida podem demonstrar as competências específicas necessárias referidas no primeiro parágrafo mediante, pelo menos, dois anos de experiência profissional num domínio de fabrico relevante.
 
-2. As micro e pequenas empresas na aceção da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/fddb3266-f0ab-11f0-8d3c-01aa75ed71a1.0020.02/DOC_1#E0003)) não têm obrigação de ter no seio da sua organização a pessoa responsável pela observância da regulamentação, mas dispõem em permanência e continuamente de tal pessoa.
+2. As micro e pequenas empresas na aceção da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/e56fc708-95ab-11f1-9262-01aa75ed71a1.0021.02/DOC_1#E0003)) não têm obrigação de ter no seio da sua organização a pessoa responsável pela observância da regulamentação, mas dispõem em permanência e continuamente de tal pessoa.
 
 3.
 

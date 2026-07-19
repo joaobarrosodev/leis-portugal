@@ -8,7 +8,11 @@
 
 4. Os fabricantes de dispositivos da classe IIb, com exceção dos dispositivos feitos por medida ou experimentais, são sujeitos a uma avaliação da conformidade como especificado no anexo IX, capítulos I e III, a qual inclui uma avaliação da documentação técnica, como especificado na secção 4 desse anexo, de pelo menos um dispositivo representativo por grupo genérico de dispositivos.
 
-Todavia, no caso dos dispositivos implantáveis da classe IIb, exceto suturas, agrafos, obturações dentárias, aparelhos ortodônticos, coroas dentárias, parafusos, cunhas, placas, fios retos, pinos, clipes e conectores, a avaliação da documentação técnica como especificado no anexo IX, secção 4, aplica-se a cada dispositivo.
+No entanto, no caso dos dispositivos implantáveis da classe IIb, a avaliação da documentação técnica como especificado no anexo IX, secção 4, é aplicável a todos os dispositivos, com exceção dos seguintes dispositivos implantáveis da classe IIb:
+
+a) Suturas, agrafos, obturações dentárias, aparelhos ortodônticos, coroas dentárias, parafusos, cunhas, placas, fios retos, pinos, clipes, conectores;
+
+b) Cânulas, cateteres, tubos de alimentação, compressas de reforço de suturas, mangas de sutura, botões de sutura, botões de gastrostomia, cera óssea, materiais de enchimento ósseo, substitutos ósseos, centralizadores de haste, obturadores diafisários, marcadores radiográficos, materiais de fibras para laqueação, expansores transpalatais, pregos, âncoras, sistemas de fixação posterior da coluna vertebral, entrançados, implantes dentários, dispositivos ortodônticos, membranas de barreira dentárias, alças e dispositivos de fixação por suspensão.
 
 Em alternativa, o fabricante pode optar por aplicar uma avaliação da conformidade como especificado no anexo X, conjugada com uma avaliação da conformidade como especificado no anexo XI.
 
