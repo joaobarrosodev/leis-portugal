@@ -40,4 +40,6 @@ Efetivos militares em regime de voluntariado e em regime de contrato a desempenh
 
 114869782
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 142/2026 - Diário da República n.º 134/2026, Série I de 2026-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2026-1147043701), em vigor a partir de 2026-07-19, com efeitos a partir de 2026-01-01.
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 9/2024 - Diário da República n.º 4/2024, Série I de 2024-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2024-836117871), em vigor a partir de 2024-01-06

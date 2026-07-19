@@ -1,6 +1,6 @@
 # Decreto-Lei n.º 6/2022
 
-[Diploma](preambulo.md)
+[Ato](preambulo.md)
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 

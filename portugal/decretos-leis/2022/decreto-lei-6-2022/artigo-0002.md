@@ -33,3 +33,5 @@ b) Para o ano de 2023: nas tabelas 1.b e 2.b do anexo vi;
 c) Para o ano de 2024: nas tabelas 1.c e 2.c do anexo vi.
 
 5 - A afetação dos efetivos previstos nas tabelas 1 e 2 do anexo i ao presente decreto-lei, e nas tabelas 1 e 2 do anexo vi ao presente decreto-lei, para as estruturas orgânicas dos ramos e do EMGFA, é efetuada de forma proporcional, em função dos efetivos existentes.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 142/2026 - Diário da República n.º 134/2026, Série I de 2026-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2026-1147043701), em vigor a partir de 2026-07-19, com efeitos a partir de 2026-01-01.
