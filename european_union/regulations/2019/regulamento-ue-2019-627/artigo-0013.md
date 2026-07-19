@@ -26,6 +26,6 @@ c) De todas as aves de capoeira; ou
 
 d) De todas as aves e lagomorfos conjuntamente.
 
-Nesse caso, as autoridades competentes devem notificar essa derrogação e os elementos de prova que a justificam em conformidade com o procedimento estabelecido na Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0010)).
+Nesse caso, as autoridades competentes devem notificar essa derrogação e os elementos de prova que a justificam em conformidade com o procedimento estabelecido na Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/cf0eb4d1-8588-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0010)).
 
 3. Para efeitos do n.º 1, alínea a), subalínea i), devem ser utilizadas as taxas de conversão estabelecidas no artigo 17.º, n.º 6, do Regulamento (CE) n.º 1099/2009. No entanto, no caso de ovinos e caprinos e de cervídeos pequenos (< 100 kg de peso vivo) deve utilizar-se uma taxa de conversão de 0,05 cabeças normais, e no caso de outra caça grossa uma taxa de conversão de 0,2 cabeças normais.

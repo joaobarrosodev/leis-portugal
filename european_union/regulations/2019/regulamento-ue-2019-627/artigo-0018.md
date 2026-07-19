@@ -6,7 +6,7 @@ As carcaças e miudezas dos bovinos seguintes devem ser submetidas aos procedime
 
 a) Bovinos com menos de oito meses de idade; e
 
-b) Bovinos com menos de 20 meses de idade, se tiverem sido mantidos sem acesso a pastagens durante toda a sua vida num Estado-Membro, ou respetiva zona, oficialmente indemne de tuberculose enumerado no anexo II, parte I, do Regulamento de Execução (UE) 2021/620 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/2a0b6613-d508-11f0-8da2-01aa75ed71a1.0019.02/DOC_1#E0011)).
+b) Bovinos com menos de 20 meses de idade, se tiverem sido mantidos sem acesso a pastagens durante toda a sua vida num Estado-Membro, ou respetiva zona, oficialmente indemne de tuberculose enumerado no anexo II, parte I, do Regulamento de Execução (UE) 2021/620 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/cf0eb4d1-8588-11f1-bf5e-01aa75ed71a1.0019.02/DOC_1#E0011)).
 
 2.
 
