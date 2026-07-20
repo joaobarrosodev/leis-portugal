@@ -13,3 +13,5 @@ d) Abandonar as instalações afectas à produção de energia eléctrica ou int
 2 - A licença é ainda revogada a pedido do respectivo titular.
 
 3 - A autoridade de regulação e planificação do sector energético e a direcção regional com competência na área da energia podem propor ao membro do Governo Regional competente na área da energia a revogação da licença.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20

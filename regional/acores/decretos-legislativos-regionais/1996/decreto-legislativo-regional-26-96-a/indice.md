@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -18,7 +20,11 @@
 
 ### Capítulo II — Contrato de fornecimento de energia
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
 
 [Artigo 7.º — Noção](artigo-0007.md)
 
@@ -29,6 +35,8 @@
 [Artigo 10.º — Modificações](artigo-0010.md)
 
 #### Secção II — Regimes de preços e facturação
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
 
 [Artigo 11.º — Regime de preços máximos](artigo-0011.md)
 
@@ -42,7 +50,11 @@
 
 ### Capítulo III — Requisitos técnicos e de segurança
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 #### Secção I — Condições técnicas gerais
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
 
 [Artigo 16.º — Princípio geral](artigo-0016.md)
 
@@ -66,11 +78,15 @@
 
 #### Secção II — Condições técnicas especiais
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 [Artigo 26.º — Ligação de geradores assíncronos](artigo-0026.md)
 
 [Artigo 27.º — Ligação de geradores síncronos](artigo-0027.md)
 
 #### Secção III — Cogeração
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
 
 [Artigo 28.º — Condições de cogeração](artigo-0028.md)
 
@@ -78,11 +94,17 @@
 
 #### Secção IV — Medida da energia fornecida pelo produtor
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 [Artigo 30.º — Equipamentos e regras técnicas de medida](artigo-0030.md)
 
 ### Capítulo IV — Licenciamento
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 #### Secção I — Procedimento de atribuição da licença de produção de energia eléctrica não vinculada ao serviço público
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
 
 [Artigo 31.º — Procedimentos prévios](artigo-0031.md)
 
@@ -106,6 +128,8 @@
 
 #### Secção II — Licenciamento técnico
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 [Artigo 41.º — Elaboração do projecto](artigo-0041.md)
 
 [Artigo 42.º — Licença de estabelecimento](artigo-0042.md)
@@ -116,6 +140,8 @@
 
 ### Capítulo V — Informação, auditorias e fiscalização
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 [Artigo 45.º — Prestação de informação](artigo-0045.md)
 
 [Artigo 46.º — Auditorias](artigo-0046.md)
@@ -124,11 +150,15 @@
 
 ### Capítulo VI — Regime sancionatório
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 [Artigo 48.º — Contra-ordenações](artigo-0048.md)
 
 [Artigo 49.º — Processos de contra-ordenação e aplicação de coimas](artigo-0049.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
 
 [Artigo 50.º — Taxas](artigo-0050.md)
 

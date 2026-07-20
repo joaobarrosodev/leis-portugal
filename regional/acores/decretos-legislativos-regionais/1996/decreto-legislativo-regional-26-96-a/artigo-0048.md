@@ -43,3 +43,5 @@ e) De 250000$00 a 4000000$00, no caso das alíneas j), l) e m).
 3 - A tentativa e a negligência são puníveis, nos termos do Decreto-Lei n.º 433/82, de 27 de Outubro, com as alterações introduzidas pelo Decreto-Lei n.º 244/95, de 14 de Setembro.
 
 4 - No caso de a contra-ordenação ter sido praticada por pessoa singular, o montante mínimo da coima a aplicar é de 250000$00 e o máximo é de 500000$00.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20

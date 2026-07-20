@@ -13,3 +13,5 @@ a) Três minutos depois da reposição do serviço;
 b) Depois de a tensão da rede ter atingido, pelo menos, 80% do seu valor normal;
 
 c) Com intervalos de quinze segundos entre as religações dos diferentes geradores.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20

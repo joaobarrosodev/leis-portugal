@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-09-24 | Decreto Legislativo Regional n.º 26/96/A |
 | 1996-10-31 | Declaração de Rectificação n.º 15-C/96 |
+| 2026-07-20 | Decreto Legislativo Regional n.º 2/2026/A |

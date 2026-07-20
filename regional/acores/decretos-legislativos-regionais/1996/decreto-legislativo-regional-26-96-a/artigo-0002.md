@@ -25,3 +25,5 @@ a) Baixa tensão (BT) - tensão igual ou inferior a 1 kV;
 b) Média tensão (MT) - tensão superior a 1 kV e igual ou inferior a 45 kV;
 
 c) Alta tensão (AT) - tensão superior a 45 kV e igual ou inferior a 110 kV.
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20

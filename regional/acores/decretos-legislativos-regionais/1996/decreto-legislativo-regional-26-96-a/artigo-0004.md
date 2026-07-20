@@ -14,4 +14,6 @@ b) Pelo preço resultante na aplicação do critério dos custos evitados totais
 
 5 - O preço da venda de energia eléctrica a terceiros pelo produtor não vinculado ao serviço público, nos termos do regime jurídico do transporte e distribuição de energia eléctrica, é acordado entre as partes, em condições não discriminatórias.
 
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
+
 > Retificado pelo/a [Declaração de Rectificação n.º 15-C/96 - Diário da República n.º 253/1996, 1º Suplemento, Série I-A de 1996-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-c-1996-321499), em vigor a partir de 1996-10-31

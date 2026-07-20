@@ -15,3 +15,5 @@ b) Ter uma potência eléctrica instalada mínima de 250 kVA, quando T/E é igua
 2 - Sem prejuízo dos restantes limites previstos no presente diploma, a quantidade máxima de energia que pode ser fornecida à rede do concessionário do transporte e distribuição (E(índice er)) é dada pela seguinte expressão:
 
 E(índice er) = [4,5 x(E + T)/(E - 0,5 x T)- 4,5] x E
+
+> Revogado pelo/a Artigo 119.º do/a [Decreto Legislativo Regional n.º 2/2026/A - Diário da República n.º 14/2026, Série I de 2026-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036), em vigor a partir de 2026-07-20
