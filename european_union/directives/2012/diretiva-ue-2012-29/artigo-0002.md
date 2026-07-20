@@ -1,8 +1,10 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos da presente diretiva, entende-se por:
+1.
 
-a) «Vítima»: i) uma pessoa singular que tenha sofrido um dano, nomeadamente um dano físico, moral ou emocional, ou um prejuízo material diretamente causados por um crime, ii) os familiares de uma pessoa cuja morte tenha sido diretamente causada por um crime e que tenham sofrido um dano em consequência da morte dessa pessoa;
+Para efeitos da presente diretiva, entende-se por:
+
+a) «Vítima»:
 
 i) uma pessoa singular que tenha sofrido um dano, nomeadamente um dano físico, moral ou emocional, ou um prejuízo material diretamente causados por um crime,
 
@@ -14,7 +16,9 @@ c) «Criança», uma pessoa singular com idade inferior a 18 anos;
 
 d) «Justiça restaurativa», um processo que permite que a vítima e o autor do crime participem ativamente, se o fizerem com o seu livre consentimento, na resolução de questões decorrentes do crime mediante a ajuda de terceiros imparciais.
 
-2. Os Estados-Membros podem estabelecer procedimentos:
+2.
+
+Os Estados-Membros podem estabelecer procedimentos:
 
 a) Para limitar o número de familiares que podem beneficiar do disposto na presente diretiva, tendo em conta as circunstâncias concretas de cada caso; e
 

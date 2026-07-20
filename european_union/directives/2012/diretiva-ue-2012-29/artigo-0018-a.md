@@ -1,0 +1,3 @@
+###### Artigo 18.º-A — Direito adicional à proteção
+
+Os Estados-Membros devem assegurar que poderá ser concedido acesso a medidas de apoio e proteção ao abrigo da presente diretiva a vítimas que tenham sofrido danos adicionais, como a privação de dignidade, resultantes da glorificação de crimes graves, conforme definidos no direito nacional, como o incitamento público à prática de infrações terroristas tal como definido no artigo 5.º da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#E0006)), ou da prestação de homenagem aos autores dos crimes.

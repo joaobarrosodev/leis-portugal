@@ -10,8 +10,8 @@
 
 5. As vítimas podem apresentar um pedido fundamentado para que um documento seja considerado essencial. A tradução dos passos de documentos essenciais que não sejam relevantes para que as vítimas possam participar ativamente no processo penal não é obrigatória.
 
-6. Não obstante o disposto nos n.^os^ 1 e 3, pode ser facultada uma tradução oral ou um resumo oral dos documentos essenciais, em vez de uma tradução escrita, desde que essa tradução oral ou esse resumo oral não prejudiquem a equidade do processo.
+6. Não obstante o disposto nos n.^os^ 1 e 3, pode ser facultada uma tradução oral ou um resumo oral dos documentos essenciais, em vez de uma tradução escrita, desde que essa tradução oral ou esse resumo oral não prejudiquem a equidade do processo nem a capacidade da vítima de exercer os seus direitos, designadamente a capacidade de participar no processo penal de acordo com o papel que a vítima nele desempenha.
 
-7. Os Estados-Membros devem assegurar que as autoridades competentes verifiquem se as vítimas precisam de interpretação ou de tradução nos termos dos n.^os^ 1 e 4. As vítimas podem contestar a decisão de não facultar interpretação ou tradução. As regras processuais relativas a essa contestação são determinadas pela legislação nacional.
+7. Os Estados-Membros devem assegurar que as autoridades competentes verifiquem se as vítimas têm necessidade de interpretação ou tradução nos termos dos n.^os^ 1 e 3 do presente artigo. As vítimas podem contestar a decisão de não facultar interpretação ou tradução. As regras processuais relativas a essa contestação são determinadas pelo direito nacional. O disposto no artigo 10.º-B, n.º 2, é aplicável às decisões de não facultar interpretação ou tradução tomadas durante as audiências em tribunal.
 
 8. A interpretação, a tradução e a possibilidade de contestar a decisão de não facultar interpretação ou tradução ao abrigo do presente artigo não devem prolongar injustificadamente o processo penal.

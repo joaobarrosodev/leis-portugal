@@ -16,9 +16,13 @@
 
 [Artigo 3.º — Direito de compreender e de ser compreendido](artigo-0003.md)
 
+[Artigo 3.º-A — Linhas de apoio para vítimas](artigo-0003-a.md)
+
 [Artigo 4.º — Direito de receber informações a partir do primeiro contacto com as autoridades competentes](artigo-0004.md)
 
 [Artigo 5.º — Direito das vítimas quando apresentam uma denúncia](artigo-0005.md)
+
+[Artigo 5.º-A — Denúncias de crimes](artigo-0005-a.md)
 
 [Artigo 6.º — Direito de receber informações sobre o processo](artigo-0006.md)
 
@@ -28,11 +32,17 @@
 
 [Artigo 9.º — Apoio dos serviços de apoio às vítimas](artigo-0009.md)
 
+[Artigo 9.º-A — Serviços de apoio personalizados e integrados para crianças vítimas](artigo-0009-a.md)
+
 ## CAPÍTULO 3
 
 ### PARTICIPAÇÃO NO PROCESSO PENAL
 
 [Artigo 10.º — Direito a ser ouvido](artigo-0010.md)
+
+[Artigo 10.º-A — Direito a assistência nas instalações dos tribunais](artigo-0010-a.md)
+
+[Artigo 10.º-B — Direito à informação relativamente a decisões tomadas durante os processos judiciais e direito ao reexame](artigo-0010-b.md)
 
 [Artigo 11.º — Direitos no caso de uma decisão de não deduzir acusação](artigo-0011.md)
 
@@ -54,13 +64,19 @@
 
 [Artigo 18.º — Direito a proteção](artigo-0018.md)
 
-[Artigo 19.º — Direito à inexistência de contactos entre a vítima e o autor do crime](artigo-0019.md)
+[Artigo 18.º-A — Direito adicional à proteção](artigo-0018-a.md)
+
+[Artigo 19.º — Direito à inexistência de contactos com o autor do crime](artigo-0019.md)
 
 [Artigo 20.º — Direito a proteção durante as investigações penais](artigo-0020.md)
 
-[Artigo 21.º — Direito à proteção da vida privada](artigo-0021.md)
+[Artigo 21.º](artigo-0021.md)
 
-[Artigo 22.º — Avaliação individual das vítimas para identificar as suas necessidades específicas de proteção](artigo-0022.md)
+[Direito à proteção da vida privada e à não divulgação de dados pessoais](direito-a-protecao-da-vida-privada-e-a-nao-divulgacao-de-dad.md)
+
+[Artigo 22.º](artigo-0022.md)
+
+[Avaliação individual das vítimas para identificação de necessidades específicas de apoio e proteção](avaliacao-individual-das-vitimas-para-identificacao-de-neces.md)
 
 [Artigo 23.º — Direito a proteção das vítimas com necessidades específicas de proteção durante o processo penal](artigo-0023.md)
 
@@ -72,7 +88,15 @@
 
 [Artigo 25.º — Formação dos profissionais](artigo-0025.md)
 
+[Artigo 25.º-A — Sensibilização e comunicação no que respeita aos direitos das vítimas](artigo-0025-a.md)
+
 [Artigo 26.º — Cooperação e coordenação dos serviços](artigo-0026.md)
+
+[Artigo 26.º-A — Protocolos ou orientações para coordenação e cooperação nos Estados-Membros](artigo-0026-a.md)
+
+[Artigo 26.º-B — Utilização de tecnologias da informação e comunicação](artigo-0026-b.md)
+
+[Artigo 26.º-C — Direitos das vítimas com deficiência](artigo-0026-c.md)
 
 ## CAPÍTULO 6
 
@@ -82,7 +106,9 @@
 
 [Artigo 28.º — Comunicação de dados e estatísticas](artigo-0028.md)
 
-[Artigo 29.º — Relatório](artigo-0029.md)
+[Artigo 28.º-B — Recursos](artigo-0028-b.md)
+
+[Artigo 29.º — Relatório da Comissão e revisão](artigo-0029.md)
 
 [Artigo 30.º — Substituição da Decisão-Quadro 2001/220/JAI](artigo-0030.md)
 
@@ -92,36 +118,24 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc1-L_2012315PT.01005701-E0001) [JO C 43 de 15.2.2012, p. 39](http://publications.europa.eu/resource/oj/JOC_2012_043_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0001)) Diretiva (UE) 2024/1385 do Parlamento Europeu e do Conselho, de 14 de maio de 2024, relativa ao combate à violência contra as mulheres e à violência doméstica (JO L, 2024/1385, 24.5.2024, ELI: http://data.europa.eu/eli/dir/2024/1385/oj).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc2-L_2012315PT.01005701-E0002) [JO C 113 de 18.4.2012, p. 56](http://publications.europa.eu/resource/oj/JOC_2012_113_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0002)) JO C 197 de 12.7.2000, p. 3.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc3-L_2012315PT.01005701-E0003) Posição do Parlamento Europeu de 12 de setembro de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 4 de outubro de 2012.
+> ([^3^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0003)) Diretiva 2014/41/UE do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativa à decisão europeia de investigação em matéria penal (JO L 130 de 1.5.2014, p. 1, ELI: [http://data.europa.eu/eli/dir/2014/41/oj](http://data.europa.eu/eli/dir/2014/41/oj)).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc4-L_2012315PT.01005701-E0004) [JO L 82 de 22.3.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_082_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0004)) Regulamento (UE) 2018/1727 do Parlamento Europeu e do Conselho, de 14 de novembro de 2018, que cria a Agência da União Europeia para a Cooperação Judiciária Penal (Eurojust), e que substitui e revoga a Decisão 2002/187/JAI do Conselho (JO L 295 de 21.11.2018, p. 138, ELI: [http://data.europa.eu/eli/reg/2018/1727/oj](http://data.europa.eu/eli/reg/2018/1727/oj)).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc5-L_2012315PT.01005701-E0005) [JO C 115 de 4.5.2010, p. 1](http://publications.europa.eu/resource/oj/JOC_2010_115_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0005)) Decisão 2008/976/JAI do Conselho, de 16 de dezembro de 2008, sobre a Rede Judiciária Europeia (JO L 348 de 24.12.2008, p. 130, ELI: [http://data.europa.eu/eli/dec/2008/976/oj](http://data.europa.eu/eli/dec/2008/976/oj)).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc6-L_2012315PT.01005701-E0006) [JO C 187 de 28.6.2011, p. 1](http://publications.europa.eu/resource/oj/JOC_2011_187_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0006)) Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativa à luta contra o terrorismo e que substitui a Decisão-Quadro 2002/475/JAI do Conselho e altera a Decisão 2005/671/JAI do Conselho (JO L 88 de 31.3.2017, p. 6, ELI: [http://data.europa.eu/eli/dir/2017/541/oj](http://data.europa.eu/eli/dir/2017/541/oj)).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc7-L_2012315PT.01005701-E0007) [JO C 285E de 21.10.2010, p. 53](http://publications.europa.eu/resource/oj/JOC_2010_285_E_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0007)) Diretiva 2012/13/UE do Parlamento Europeu e do Conselho, de 22 de maio de 2012, relativa ao direito à informação em processo penal (JO L 142 de 1.6.2012, p. 1, ELI: [http://data.europa.eu/eli/dir/2012/13/oj](http://data.europa.eu/eli/dir/2012/13/oj)).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc8-L_2012315PT.01005701-E0008) [JO C 296 E de 2.10.2012, p. 26](http://publications.europa.eu/resource/oj/JOC_2012_296_E_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0008)) Diretiva 2011/99/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à decisão europeia de proteção (JO L 338 de 21.12.2011, p. 2, ELI: [http://data.europa.eu/eli/dir/2011/99/oj](http://data.europa.eu/eli/dir/2011/99/oj)).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc9-L_2012315PT.01005701-E0009) [JO L 338 de 21.12.2011, p. 2](http://publications.europa.eu/resource/oj/JOL_2011_338_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0009)) Regulamento (UE) n.º 606/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo ao reconhecimento mútuo de medidas de proteção em matéria civil (JO L 181 de 29.6.2013, p. 4, ELI: [http://data.europa.eu/eli/reg/2013/606/oj](http://data.europa.eu/eli/reg/2013/606/oj)).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc10-L_2012315PT.01005701-E0010) [JO L 101 de 15.4.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_101_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0010)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73, ELI: [http://data.europa.eu/eli/reg/2014/910/oj](http://data.europa.eu/eli/reg/2014/910/oj)).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc11-L_2012315PT.01005701-E0011) [JO L 335 de 17.12.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_335_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc12-L_2012315PT.01005701-E0012) [JO L 164 de 22.6.2002, p. 3](http://publications.europa.eu/resource/oj/JOL_2002_164_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc13-L_2012315PT.01005701-E0013) [JO L 328 de 15.12.2009, p. 42](http://publications.europa.eu/resource/oj/JOL_2009_328_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc14-L_2012315PT.01005701-E0014) [JO L 350 de 30.12.2008, p. 60](http://publications.europa.eu/resource/oj/JOL_2008_350_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc15-L_2012315PT.01005701-E0015) [JO C 35 de 9.2.2012, p. 10](http://publications.europa.eu/resource/oj/JOC_2012_035_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc16-L_2012315PT.01005701-E0016) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/9d67fc14-2d99-11e2-ad46-01aa75ed71a1.0018.04/DOC_1#ntc17-L_2012315PT.01005701-E0017) [JO C 197 de 12.7.2000, p. 3](http://publications.europa.eu/resource/oj/JOC_2000_197_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/5ee58fad-8ac1-11f1-910d-01aa75ed71a1.0018.02/DOC_1#src.E0011)) Diretiva (UE) 2019/882 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativa aos requisitos de acessibilidade dos produtos e serviços (JO L 151 de 7.6.2019, p. 70, ELI: [http://data.europa.eu/eli/dir/2019/882/oj](http://data.europa.eu/eli/dir/2019/882/oj)).

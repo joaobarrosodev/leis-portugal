@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-11-14 | Diretiva 2012/29/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2012 |
+| 2026-07-20 | DIRETIVA (UE) 2026/1472 |
