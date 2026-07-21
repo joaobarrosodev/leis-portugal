@@ -69,3 +69,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2025-11-16 | REGULAMENTO DE EXECUÇÃO (UE) 2025/1879 e mais 2 atos |
 | 2026-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2025/2272 e mais 2 atos |
 | 2026-04-01 | REGULAMENTO DE EXECUÇÃO (UE) 2026/312 e mais 4 atos |
+| 2026-07-21 | REGULAMENTO DE EXECUÇÃO (UE) 2026/747 e mais 4 atos |
