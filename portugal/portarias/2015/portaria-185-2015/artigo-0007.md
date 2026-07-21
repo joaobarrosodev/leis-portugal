@@ -6,7 +6,7 @@
 
 3 - Sempre que o candidato a condutor esteja dispensado da frequência do módulo comum de segurança rodoviária, o ensino prático pode ser iniciado em simultâneo com o ensino teórico.
 
-4 - No ensino prático de condução, o candidato a condutor deve cumprir, cumulativamente, o número mínimo de horas de condução e quilómetros percorridos, nos termos seguintes:
+4 - Com exceção do ensino prático da condução acompanhado por tutor, no ensino prático de condução, o candidato a condutor deve cumprir, cumulativamente, o número mínimo de horas de condução e quilómetros percorridos, nos termos seguintes:
 
 a) Categoria A1: 12 horas de condução e 120 quilómetros;
 
@@ -60,6 +60,10 @@ b) Dia, hora, duração da lição e quilómetros percorridos.
 
 11 - Com exceção do ensino prático ministrado ao candidato a condutor no dia da realização da prova prática, o ensino prático inicia-se junto às instalações da escola de condução na qual o candidato a condutor se encontra inscrito.
 
+12 - O ensino prático de condução acompanhado por tutor não está sujeito ao número mínimo de horas de formação e quilómetros percorridos obrigatórios.
+
 > Nota: [Artigo 3.º, Portaria n.º 116/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/portaria/116-2020-133879988) A revogação da subalínea ii) da alínea a) do n.º 5 do artigo 7.º da Portaria n.º 185/2015, de 23 de junho, produz efeitos até 31 de dezembro de 2020, data em que fica repristinada a norma revogada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 302/2026/1 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/portaria/302-2026-1149265698), em vigor a partir de 2026-07-21.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 116/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/portaria/116-2020-133879988), em vigor a partir de 2020-05-17

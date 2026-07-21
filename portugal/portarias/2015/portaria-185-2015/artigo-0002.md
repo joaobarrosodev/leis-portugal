@@ -20,4 +20,8 @@ h) Menção expressa de que a escolha do centro de exames cabe ao candidato a co
 
 i) Condições de transferência do candidato a condutor;
 
-j) Número de apólice do seguro de responsabilidade civil específico para a condução de veículos em situação de instrução.
+j) Número de apólice do seguro de responsabilidade civil específico para a condução de veículos em situação de instrução;
+
+k) Identificação do tutor, se aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 302/2026/1 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/portaria/302-2026-1149265698), em vigor a partir de 2026-07-21.

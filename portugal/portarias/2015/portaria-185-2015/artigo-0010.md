@@ -6,8 +6,10 @@
 
 3 - A avaliação da formação é efetuada pelo diretor da escola de condução e registada na aplicação informática da escola de condução, com acesso pelo IMT, I. P., por via eletrónica.
 
-4 - O candidato a condutor só pode realizar as provas do exame de condução após ter concluído, com aproveitamento, a formação legalmente prevista.
+4 - O candidato a condutor só pode realizar as provas do exame de condução após ter concluído, com aproveitamento, a formação legalmente prevista, exceto nas situações de condução acompanhada por tutor.
 
 5 - Em caso de reprovação na prova teórica ou na prova prática, o candidato a condutor deve frequentar mais cinco horas do módulo de teoria da condução ou 25 % das horas e quilómetros percorridos, previstos no n.º 4 do artigo 7.º, respetivamente.
 
 6 - A formação prática tem um limite máximo de quatro horas diárias.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 302/2026/1 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/portaria/302-2026-1149265698), em vigor a partir de 2026-07-21.

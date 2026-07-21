@@ -58,7 +58,7 @@
 
 [Artigo 25.º — Veículos de instrução](artigo-0025.md)
 
-[Artigo 26.º — Partilha de veículos pesados](artigo-0026.md)
+[Artigo 26.º — Partilha de veículos](artigo-0026.md)
 
 [Artigo 27.º — Alteração de de instalações ou mudança de localização de escola de condução e funcionamento temporário de escola de condução em instalações provisórias](artigo-0027.md)
 
