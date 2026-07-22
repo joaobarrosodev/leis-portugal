@@ -25,3 +25,5 @@ Se dos pagamentos devidos a título do FEAGA tiverem de ser deduzidas dívidas a
 (a) Na data do pagamento do montante restante devido ao beneficiário, se o crédito for inferior à despesa liquidada;
 
 (b) Na data da compensação, se a despesa for inferior ou igual ao crédito.
+
+5. Em derrogação do n.º 1, primeiro parágrafo, no que respeita ao exercício de 2026, as despesas com adiantamentos pagos pelo organismo pagador antes de 16 de outubro de 2026 relativos a intervenções sob a forma de pagamentos diretos e a ajudas que constituam pagamentos diretos ao abrigo das medidas referidas no capítulo IV do Regulamento (UE) n.º 228/2013 e no capítulo IV do Regulamento (UE) n.º 229/2013 devem ser, para efeitos das declarações mensais, imputadas ao mês de novembro.

@@ -12,7 +12,7 @@ Contudo, nos casos *infra* aplicar-se-ão as seguintes datas:
 
 Contudo, nos casos *infra* aplicar-se-ão as seguintes datas:
 
-(a) Data de tomada a cargo dos produtos pelo organismo pagador, em conformidade com o artigo 22.º, n.º 2, do Regulamento de Execução (UE) 2016/1240 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0003)), no caso das quantidades entradas em armazenamento público sem alteração do local de armazenagem;
+(a) Data de tomada a cargo dos produtos pelo organismo pagador, em conformidade com o artigo 22.º, n.º 2, do Regulamento de Execução (UE) 2016/1240 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/b6c48676-a63b-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0003)), no caso das quantidades entradas em armazenamento público sem alteração do local de armazenagem;
 
 (b) Data da constatação dos factos, em relação às quantidades em falta ou deterioradas e às quantidades excedentárias;
 

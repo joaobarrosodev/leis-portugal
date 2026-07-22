@@ -21,3 +21,5 @@ iii) as estimativas de despesas e de receitas afetadas abrangendo separadamente 
 (b) As contas comprovativas das despesas e das receitas relativas à intervenção pública.
 
 3. As informações financeiras exigidas em aplicação do presente artigo são comunicadas em euros.
+
+4. Em derrogação do n.º 1, segundo parágrafo, e do n.º 2, alínea a), subalínea i), no que respeita ao exercício de 2026, os adiantamentos pagos antes de 16 de outubro de 2026 relativos a intervenções sob a forma de pagamentos diretos e a ajudas que constituam pagamentos diretos ao abrigo das medidas referidas no capítulo IV do Regulamento (UE) n.º 228/2013 e no capítulo IV do Regulamento (UE) n.º 229/2013 contam como tendo sido efetuados no mês de novembro e devem ser comunicados e declarados pelos Estados-Membros na declaração relativa a esse mês.

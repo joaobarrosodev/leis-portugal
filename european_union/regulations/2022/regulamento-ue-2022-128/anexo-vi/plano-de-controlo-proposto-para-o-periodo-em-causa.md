@@ -38,7 +38,7 @@ Apresentar as razões para a seleção de empresas cujos recebimentos ou pagamen
 | F) Número de empresas cujos recebimentos ou pagamentos, ou a soma destes, foram inferiores a 40 000 EUR |  |
 | Empresas propostas para controlo: |  |
 | G) Total |  |
-| H) Total baseado na análise de risco [(^*1^)](http://publications.europa.eu/resource/cellar/643bbba0-32bd-11f1-be39-01aa75ed71a1.0020.02/DOC_1#E0015) |  |
+| H) Total baseado na análise de risco [(^*1^)](http://publications.europa.eu/resource/cellar/b6c48676-a63b-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0015) |  |
 | I) Número de empresas cujos recebimentos ou pagamentos, ou a soma destes, excederam 350 000 EUR |  |
 | J) Número de empresas cujos recebimentos ou pagamentos, ou a soma destes, não excederam 350 000 EUR, mas não foram inferiores a 40 000 EUR |  |
 | K) Número de empresas cujos recebimentos ou pagamentos, ou a soma destes, foram inferiores a 40 000 EUR |  |
