@@ -12,7 +12,15 @@ d) «Áreas sensíveis» os espaços situados em:
 
 i) Áreas protegidas classificadas ao abrigo do regime jurídico da conservação da natureza e da biodiversidade, aprovado pelo Decreto-Lei n.º 142/2008, de 24 de julho;
 
-ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de proteção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de abril, alterado pelo Decreto-Lei n.º 49/2005, de 24 de fevereiro, no âmbito das Diretivas n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de abril, relativa à conservação das aves selvagens, e n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de maio, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
+ii) Sítios da Rede Natura 2000, zonas especiais de conservação e zonas de proteção especial, classificadas nos termos do Decreto-Lei n.º 140/99, de 24 de abril, alterado pelo Decreto-Lei n.º 49/2005, de 24 de fevereiro, no âmbito das Diretivas n.º
+
+79/409/CEE
+
+, do Conselho, de 2 de abril, relativa à conservação das aves selvagens, e n.º
+
+92/43/CEE
+
+, do Conselho, de 21 de maio, relativa à preservação dos habitats naturais e da fauna e da flora selvagens;
 
 iii) Áreas de proteção dos monumentos nacionais e dos imóveis de interesse público definidas nos termos da Lei n.º 107/2001, de 8 de setembro;
 
@@ -20,7 +28,7 @@ e) «Cabeça normal (CN)» a unidade padrão de equivalência usada para compara
 
 f) «Cabeça natural» as unidades animais presentes na exploração, num determinado momento ou período de tempo;
 
-g) «Capacidade» o limite de animais, de uma ou mais espécies, expresso em cabeças naturais ou o equivalente em cabeças normais, que a exploração, o núcleo de produção, o centro de agrupamento ou o entreposto está autorizado a deter, num dado momento, em função das condições expressas no processo de autorização da atividade;
+g) «Capacidade instalada» o efetivo máximo expresso em CN e constante na licença ou título de exploração, para o qual a exploração pecuária, centro de agrupamento ou o entreposto está autorizado, determinado no Plano de Produção validado pela Direção-Geral de Alimentação e Veterinária (DGAV), no respeito pelas áreas úteis de produção e demais condicionantes estabelecidas nas normas sanitárias e de bem-estar animal, incluindo as normas que regulamentam os diferentes tipos e modos de produção e determinam o número de lugares e espaço para produção da exploração pecuária;
 
 h) «Centro de Agrupamento» os locais tais como centros de recolha, feiras e mercados com exceção dos mercados locais de produtores, exposições, concursos pecuários, onde são agrupados animais provenientes de diferentes explorações com vista ao comércio, exposição ou outras atividades não produtivas;
 
@@ -42,7 +50,11 @@ p) «Exploração pecuária» a atividade ou conjunto de atividades desenvolvida
 
 q) «Gestor do procedimento» o técnico designado pela entidade coordenadora para efeitos de verificação da instrução do pedido de licença da exploração ou alteração e de acompanhamento das várias etapas do processo de controlo da atividade, constituindo-se como interlocutor privilegiado do requerente ou titular da atividade pecuária;
 
-r) «Instalação pecuária» qualquer instalação, edifício ou grupo de edifícios, unidades técnicas, unidades de compostagem e de produção de biogás, de efluentes pecuários na aceção do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de outubro, estruturas anexas da exploração e locais não completamente fechados ou cobertos, bem como instalações móveis, estruturas ou parques que alterem ou inutilizem o uso do solo, onde os animais ou os efluentes pecuários podem ser mantidos ou manipulados, nomeadamente os pavilhões destinados a alojar os animais, os parques de recria ou de maneio, com exceção das superfícies de pastoreio;
+r) «Instalação pecuária» qualquer instalação, edifício ou grupo de edifícios, unidades técnicas, unidades de compostagem e de produção de biogás, de efluentes pecuários na aceção do Regulamento (CE) n.º
+
+1069/2009
+
+, do Parlamento Europeu e do Conselho, de 21 de outubro, estruturas anexas da exploração e locais não completamente fechados ou cobertos, bem como instalações móveis, estruturas ou parques que alterem ou inutilizem o uso do solo, onde os animais ou os efluentes pecuários podem ser mantidos ou manipulados, nomeadamente os pavilhões destinados a alojar os animais, os parques de recria ou de maneio, com exceção das superfícies de pastoreio;
 
 s) «Licença de exploração» o documento que habilita ao exercício da atividade pecuária, uma exploração pecuária, entreposto, centro de agrupamento ou uma unidade autónoma de gestão de efluentes pecuários, sujeita ao regime de autorização prévia previsto no presente decreto-lei;
 
@@ -54,25 +66,29 @@ v) «Outros efluentes das atividades pecuárias» outros fluxos de poluentes emi
 
 w) «Pessoa responsável» a pessoa singular que na exploração pecuária, entreposto ou centro de agrupamento detido por pessoa coletiva é o responsável direto pela gestão da exploração, entreposto ou centro de agrupamento pela implementação das normas de licenciamento, sanitárias, de bem-estar animal e de proteção do ambiente;
 
-x) «Produção extensiva» a que utiliza o pastoreio no seu processo produtivo e cujo encabeçamento não ultrapasse 1,4 CN/hectare, podendo este valor ser estendido até 2,8 CN/hectare desde que sejam assegurados dois terços das necessidades alimentares do efetivo em pastoreio, bem como a que desenvolve a atividade pecuária com baixa intensidade produtiva ou com baixa densidade animal, no caso das espécies pecuárias não herbívoras;
+x) «Plano de Produção» o documento técnico elaborado pelo médico veterinário responsável sanitário, que caracteriza a organização produtiva da exploração pecuária, designadamente a estrutura do efetivo e o sistema de produção em cumprimento das normas sanitárias e de bem-estar animal, e que determina a capacidade instalada;
 
-y) «Produção intensiva» o sistema de produção que não seja enquadrável na produção extensiva;
+y) «Produção extensiva» a que utiliza o pastoreio no seu processo produtivo e cujo encabeçamento não ultrapasse 1,4 CN/hectare, podendo este valor ser estendido até 2,8 CN/hectare desde que sejam assegurados dois terços das necessidades alimentares do efetivo em pastoreio, bem como a que desenvolve a atividade pecuária com baixa intensidade produtiva ou com baixa densidade animal, no caso das espécies pecuárias não herbívoras;
 
-z) «Produtor» qualquer pessoa singular ou coletiva que exerce uma atividade pecuária e se responsabiliza pela mesma;
+z) «Produção intensiva» o sistema de produção que não seja enquadrável na produção extensiva;
 
-aa) «Responsável sanitário» o médico veterinário acreditado junto da Direção-Geral de Alimentação e Veterinária (DGAV) e que, sob a responsabilidade desta, providencia a aplicação das normas higiossanitárias e de bem-estar animal na exploração pecuária, no entreposto ou no centro de agrupamento;
+aa) «Produtor» qualquer pessoa singular ou coletiva que exerce uma atividade pecuária e se responsabiliza pela mesma;
 
-bb) «Responsável técnico do projeto» a pessoa ou entidade designada pelo titular para efeitos de demonstração de que o projeto se encontra em conformidade com a legislação aplicável e para o relacionamento com a entidade coordenadora e as demais entidades intervenientes no processo de autorização da atividade;
+bb) «Responsável sanitário» o médico veterinário acreditado junto da DGAV e que, sob a responsabilidade desta, providencia a aplicação das normas higiossanitárias e de bem-estar animal na exploração pecuária, no entreposto ou no centro de agrupamento;
 
-cc) «Sistema de gestão ambiental» a componente do sistema global de gestão, que inclui a estrutura organizacional, atividades de planeamento, responsabilidades, práticas, processos, procedimentos e recursos destinados a definir, aplicar, consolidar, rever e manter a política ambiental;
+cc) «Responsável técnico do projeto» a pessoa ou entidade designada pelo titular para efeitos de demonstração de que o projeto se encontra em conformidade com a legislação aplicável e para o relacionamento com a entidade coordenadora e as demais entidades intervenientes no processo de autorização da atividade;
 
-dd) «Sistema de gestão das condições higiossanitárias e de bem-estar animal» o sistema que inclui as condições de estrutura e de gestão das atividades pecuárias, destinados a prevenir e a promover a defesa sanitária dos efetivos pecuários e de terceiros, bem como as normas de bem-estar animal no âmbito das atividades a que estes são sujeitos;
+dd) «Sistema de gestão ambiental» a componente do sistema global de gestão, que inclui a estrutura organizacional, atividades de planeamento, responsabilidades, práticas, processos, procedimentos e recursos destinados a definir, aplicar, consolidar, rever e manter a política ambiental;
 
-ee) «Sistema de gestão de segurança e saúde do trabalho» o sistema que possibilita a gestão dos riscos para a segurança e saúde do trabalho relacionados com as atividades da organização e compreendendo a estrutura operacional, as atividades de planeamento, as responsabilidades, as práticas, os procedimentos, os processos e os recursos para desenvolver e implementar as condições de segurança e saúde no trabalho;
+ee) «Sistema de gestão das condições higiossanitárias e de bem-estar animal» o sistema que inclui as condições de estrutura e de gestão das atividades pecuárias, destinados a prevenir e a promover a defesa sanitária dos efetivos pecuários e de terceiros, bem como as normas de bem-estar animal no âmbito das atividades a que estes são sujeitos;
 
-ff) «Titular» a pessoa singular ou coletiva habilitada ao exercício de uma atividade pecuária, ou atividade complementar às atividades pecuárias, por um título bastante;
+ff) «Sistema de gestão de segurança e saúde do trabalho» o sistema que possibilita a gestão dos riscos para a segurança e saúde do trabalho relacionados com as atividades da organização e compreendendo a estrutura operacional, as atividades de planeamento, as responsabilidades, as práticas, os procedimentos, os processos e os recursos para desenvolver e implementar as condições de segurança e saúde no trabalho;
 
-gg) «Título de exploração» o documento que habilita ao exercício de atividade pecuária uma exploração, entreposto, centro de agrupamento ou uma unidade autónoma de gestão de efluentes pecuários, sujeita ao regime de declaração prévia ou de registo, previstos no NREAP.
+gg) «Titular» a pessoa singular ou coletiva habilitada ao exercício de uma atividade pecuária, ou atividade complementar às atividades pecuárias, por um título bastante;
+
+hh) «Título de exploração» o documento que habilita ao exercício de atividade pecuária uma exploração, entreposto, centro de agrupamento ou uma unidade autónoma de gestão de efluentes pecuários, sujeita ao regime de declaração prévia ou de registo, previstos no NREAP.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 144/2026 - Diário da República n.º 137/2026, Série I de 2026-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2026-1148792656), em vigor a partir de 2026-07-22.
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
 

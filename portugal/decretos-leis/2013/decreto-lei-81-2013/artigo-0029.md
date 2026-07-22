@@ -12,10 +12,12 @@ d) A entidade coordenadora considerar, em decisão fundamentada, que da execuç�
 
 2 - Fica sujeita a declaração prévia a alteração da atividade pecuária que não é abrangida pelo disposto no número anterior e apenas se:
 
-a) A alteração implicar um aumento de 30 % da capacidade ou 30 % da área das instalações da atividade pecuária, aferidos à capacidade produtiva e à área inicialmente licenciada; ou
+a) A alteração implicar um aumento de 30 % da capacidade instalada;
 
 b) A entidade coordenadora considerar, em decisão fundamentada, que da alteração resulta uma instalação pecuária substancialmente diferente daquela que foi inicialmente permitida, implicando maior grau de risco ou de perigosidade para a saúde pública e dos trabalhadores, segurança das pessoas e bens, higiene e segurança dos locais de trabalho, qualidade do ambiente ou para o correto ordenamento do território; ou ainda
 
 c) Da alteração da atividade pecuária da classe 3 que implique a sua classificação como atividade pecuária da classe 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 144/2026 - Diário da República n.º 137/2026, Série I de 2026-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2026-1148792656), em vigor a partir de 2026-07-22.
 
 > Retificado pelo/a [Declaração de Retificação n.º 31/2013 - Diário da República n.º 141/2013, Série I de 2013-07-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2013-498766), produz efeitos a partir de 2013-06-15
