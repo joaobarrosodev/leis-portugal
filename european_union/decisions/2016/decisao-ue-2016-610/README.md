@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2023-08-03 | DECISÃO (PESC) 2023/1600 DO CONSELHO de 3 de agosto de 2023 |
 | 2024-09-06 | DECISÃO (PESC) 2024/2396 |
 | 2025-07-08 | DECISÃO (PESC) 2025/1341 DO CONSELHO de 8 de julho de 2025 |
+| 2026-07-24 | DECISÃO (PESC) 2026/1856 DO CONSELHO de 24 de julho de 2026 |

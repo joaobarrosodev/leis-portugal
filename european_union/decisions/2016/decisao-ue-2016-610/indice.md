@@ -30,8 +30,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2a043eed-779c-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Decisão (PESC) 2021/509 do Conselho, de 22 de março de 2021, que cria um Mecanismo Europeu de Apoio à Paz, e revoga a Decisão (PESC) 2015/528 (JO L 102 de 24.3.2021, p. 14).
+> ([^1^](http://publications.europa.eu/resource/cellar/2605e124-a0da-11f1-b25c-01aa75ed71a1.0002.02/DOC_1#src.E0001)) Decisão (PESC) 2021/509 do Conselho, de 22 de março de 2021, que cria um Mecanismo Europeu de Apoio à Paz, e revoga a Decisão (PESC) 2015/528 (JO L 102 de 24.3.2021, p. 14).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2a043eed-779c-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/2605e124-a0da-11f1-b25c-01aa75ed71a1.0002.02/DOC_1#src.E0002)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2a043eed-779c-11f0-9af8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).
+> ([^3^](http://publications.europa.eu/resource/cellar/2605e124-a0da-11f1-b25c-01aa75ed71a1.0002.02/DOC_1#src.E0003)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).
