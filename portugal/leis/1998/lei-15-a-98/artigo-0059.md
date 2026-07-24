@@ -5,3 +5,5 @@
 2 - Os tempos de antena são de quinze minutos diários entre as 7 e as 8 horas e entre as 19 e as 21 horas.
 
 3 - As estações que não façam a comunicação prevista no n.º 1 não são obrigadas a inserir matéria respeitante à campanha para referendo, salvo a que lhes seja enviada pela Comissão Nacional de Eleições, e neste caso não têm direito à indemnização prevista no artigo 187.º
+
+> Revogado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 2/2026 - Diário da República n.º 141/2026, Série I de 2026-07-23](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2026-1151256045), em vigor a partir de 2026-07-24.

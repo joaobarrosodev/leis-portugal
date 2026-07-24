@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-10-01 | Lei Orgânica n.º 1/2016 |
 | 2017-07-19 | Lei Orgânica n.º 3/2017 |
 | 2020-11-12 | Lei Orgânica n.º 4/2020 |
+| 2026-07-24 | Lei Orgânica n.º 2/2026 |
