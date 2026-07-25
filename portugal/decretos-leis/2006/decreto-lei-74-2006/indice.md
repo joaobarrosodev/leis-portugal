@@ -154,6 +154,8 @@
 
 [Artigo 40.º-Q — Classificação final do diploma de técnico superior profissional](artigo-0040-q.md)
 
+[Artigo 40.º-R — Classificação final do diploma de técnico superior profissional](artigo-0040-r.md)
+
 #### Secção VI — Entrada em funcionamento e registo
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14

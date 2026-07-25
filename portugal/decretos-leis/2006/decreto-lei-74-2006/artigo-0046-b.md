@@ -10,8 +10,10 @@
 
 a) À emissão de cartão de identificação da instituição de ensino superior;
 
-b) Ao acesso à acção social escolar nos termos dos alunos da instituição, incluindo a eventual atribuição de bolsa de estudos;
+b) (Revogada.)
 
 c) Ao acesso aos recursos da instituição, como bibliotecas e recursos informáticos, nos mesmos termos em que acedem os alunos.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 148/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2026-1149265697), em vigor a partir de 2026-07-25.
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26
