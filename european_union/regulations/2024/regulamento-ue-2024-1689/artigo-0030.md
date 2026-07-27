@@ -1,0 +1,13 @@
+###### Artigo 30.º — Procedimento de notificação
+
+1. As autoridades notificadoras apenas podem notificar os organismos de avaliação da conformidade que cumpram os requisitos previstos no artigo 31.º.
+
+2. As autoridades notificadoras devem notificar a Comissão e os restantes Estados-Membros sobre cada organismo de avaliação da conformidade a que se refere o n.º 1 com base na lista de códigos, categorias e tipos de sistemas de IA correspondentes referidos no anexo XIV e utilizando o instrumento de notificação eletrónica criado e gerido pela Comissão.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 97.º para alterar o anexo XIV, à luz da evolução técnica, da evolução dos conhecimentos ou de novas provas científicas, aditando à lista de códigos, categorias e tipos de sistemas de IA correspondentes um novo código, uma categoria ou um tipo de sistema de IA, retirando dessa lista um código, uma categoria ou um tipo de sistema de IA existente ou transferindo um código ou um tipo de sistema de IA de uma categoria para outra.
+
+3. A notificação a que se refere o n.º 2 do presente artigo deve incluir informações pormenorizadas sobre as atividades de avaliação da conformidade, o módulo ou módulos de avaliação da conformidade, os tipos de sistemas de IA em causa, e a declaração de competência pertinente. Caso a notificação não se baseie no certificado de acreditação a que se refere o artigo 29.º, n.º 2, a autoridade notificadora deve apresentar à Comissão e aos outros Estados-Membros provas documentais que atestem a competência do organismo de avaliação da conformidade e as disposições introduzidas para assegurar que o organismo seja acompanhado periodicamente e continue a cumprir os requisitos estabelecidos no artigo 31.º.
+
+4. O organismo de avaliação da conformidade em causa apenas pode executar as atividades reservadas a organismos notificados se nem a Comissão nem os outros Estados-Membros tiverem formulado objeções nas duas semanas seguintes a uma notificação por uma autoridade notificadora, se esta incluir um certificado de acreditação a que se refere o artigo 29.º, n.º 2, ou nos dois meses seguintes a uma notificação por uma autoridade notificadora, se esta incluir as provas documentais a que se refere o artigo 29.º, n.º 3.
+
+5. Caso sejam formuladas objeções, a Comissão deve proceder, sem demora, a consultas com os Estados-Membros pertinentes e o organismo de avaliação da conformidade. Tendo em conta essas consultas, a Comissão decide se a autorização se justifica. A Comissão designa o Estado-Membro em causa e o organismo de avaliação da conformidade pertinente como destinatários da decisão.
