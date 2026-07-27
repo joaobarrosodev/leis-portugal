@@ -4,17 +4,70 @@ Tabela de retribuições mínimas mensais
 
 | Níveis | Profissões e categorias profissionais | Retribuições mínimas mensais |
 | --- | --- | --- |
-| I | Diretor de serviçosSecretário-geral | 1376,00 € |
-| II | Analista de informáticaChefe de serviçosContabilista certificadoInspetor administrativo | 1335,00 € |
-| III | Programador de informáticaTesoureiroTécnico de apoio jurídico IIITécnico de computador IIITécnico de contabilidade IIITécnico de estatística IIITécnico de recursos humanos III | 1249,00 € |
-| IV | Técnico de apoio jurídico IITécnico de computador IITécnico de contabilidade IITécnico de estatística IITécnico de recursos humanos II | 1150,00 € |
-| V | Chefe de secçãoTécnico de apoio jurídico ITécnico de computador ITécnico de contabilidade ITécnico de estatística ITécnico de recursos humanos IVigilante de 1.ª | 1064,00 € |
-| VI | Analista de funçõesCorrespondente em línguas estrangeirasDocumentalistaPlaneador de Informática de 1.ªTécnico administrativoTécnico de secretariadoTradutorVigilante de 2.ª | 1002,00 € |
-| VII | Assistente administrativo de 1.ªCaixaOperador de computador de 1.ªOperador de máquinas auxiliares de 1.ªPlaneador de informática de 2.ª | 903,00 € |
-| VIII | Assistente administrativo de 2.ªAssistente de consultório de 1.ªCobrador de 1.ªControlador de informática de 1.ªOperador de computador de 2.ªOperador de máquinas auxiliares de 2.ªRececionista de 1.ª | 891,00 € |
-| IX | Assistente administrativo de 3.ªAssistente de consultório de 2.ªCobrador de 2.ªChefe de trabalhadores auxiliaresControlador de informática de 2.ªOperador de tratamento de texto de 1.ªRececionista de 2.ªTelefonista de 1.ª | 885,00 € |
-| X | Assistente administrativo de 3.ª (até um ano)Contínuo de 1.ªOperador de tratamento de texto de 2.ªPorteiro de 1.ªRececionista de 2.ª (até 4 meses)Telefonista de 2.ª | 879,00 € |
-| XI | Contínuo de 2.ªPorteiro de 2.ªTrabalhador de limpeza | 870,00 € |
+| I | Diretor de serviços | 1 463,00 € |
+|  | Secretário-geral |  |
+| II | Analista de informática | 1 419,00 € |
+|  | Chefe de serviços |  |
+|  | Contabilista certificado |  |
+|  | Inspetor Administrativo |  |
+| III | Programador de informática | 1 328,00 € |
+|  | Tesoureiro |  |
+|  | Técnico de apoio jurídico III |  |
+|  | Técnico de computador III |  |
+|  | Técnico de contabilidade III |  |
+|  | Técnico de estatística III |  |
+|  | Técnico de recursos humanos III |  |
+| IV | Técnico de apoio jurídico II | 1 222,00 € |
+|  | Técnico de computador II |  |
+|  | Técnico de contabilidade II |  |
+|  | Técnico de estatística II |  |
+|  | Técnico de recursos humanos II |  |
+| V | Chefe de secção | 1 131,00 € |
+|  | Técnico de apoio jurídico I |  |
+|  | Técnico de computador I |  |
+|  | Técnico de contabilidade I |  |
+|  | Técnico de estatística I |  |
+|  | Técnico de recursos humanos I |  |
+|  | Vigilante de 1.ª |  |
+| VI | Analista de funções | 1 065,00 € |
+|  | Correspondente em línguas estrangeiras |  |
+|  | Documentalista |  |
+|  | Planeador de Informática de 1.ª |  |
+|  | Técnico administrativo |  |
+|  | Técnico de secretariado |  |
+|  | Tradutor |  |
+|  | Vigilante de 2.ª |  |
+| VII | Assistente administrativo de 1.ª | 960,00 € |
+|  | Caixa |  |
+|  | Operador de computador de 1.ª |  |
+|  | Operador de máquinas auxiliares de 1.ª |  |
+|  | Planeador de informática de 2.ª |  |
+| VIII | Assistente administrativo de 2.ª | 947,00 € |
+|  | Assistente de consultório de 1.ª |  |
+|  | Cobrador de 1.ª |  |
+|  | Controlador de informática de 1.ª |  |
+|  | Operador de computador de 2.ª |  |
+|  | Operador de máquinas auxiliares de 2.ª |  |
+|  | Rececionista de 1.ª |  |
+| IX | Assistente administrativo de 3.ª | 941,00 € |
+|  | Assistente de consultório de 2.ª |  |
+|  | Cobrador de 2.ª |  |
+|  | Chefe de trabalhadores auxiliares |  |
+|  | Controlador de informática de 2.ª |  |
+|  | Operador de tratamento de texto de 1.ª |  |
+|  | Rececionista de 2.ª |  |
+|  | Telefonista de 1.ª |  |
+| X | Assistente administrativo de 3.ª (até um ano) | 934,00 € |
+|  | Contínuo de 1.ª |  |
+|  | Operador de tratamento de texto de 2.ª |  |
+|  | Porteiro de 1.ª |  |
+|  | Rececionista de 2.ª (até 4 meses) |  |
+|  | Telefonista de 2.ª |  |
+| XI | Contínuo de 2.ª | 920,00 € |
+|  | Porteiro de 2.ª |  |
+|  | Trabalhador de limpeza |  |
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 306/2026/1 - Diário da República n.º 140/2026, Série I de 2026-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/306-2026-1150651416), em vigor a partir de 2026-07-27.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 321/2025/1 - Diário da República n.º 187/2025, Série I de 2025-09-29](https://diariodarepublica.pt/dr/detalhe/portaria/321-2025-936963773), em vigor a partir de 2025-10-04, produz efeitos a partir de 2025-03-01
 
