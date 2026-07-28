@@ -28,7 +28,7 @@ h) Categoria das palavras-chave: palavras-chave aplicáveis ao projeto seleciona
 
 i) Situação do projeto: em curso, concluído, cancelado;
 
-j) Fonte(s) de financiamento adicional: fontes de financiamento adicional para além do apoio da PEI à PAC, como o Horizonte 2020, criado pelo Regulamento (UE) n.º 1291/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0010)), se for caso disso;
+j) Fonte(s) de financiamento adicional: fontes de financiamento adicional para além do apoio da PEI à PAC, como o Horizonte 2020, criado pelo Regulamento (UE) n.º 1291/2013 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0011)), se for caso disso;
 
 k) Período do projeto: data de início e de termo do projeto;
 
@@ -50,7 +50,7 @@ o) Relatório final: descrição exaustiva dos resultados do projeto após a sua
 
 p) Orçamento total: contribuições totais do projeto (FEADER, cofinanciamento nacional, financiamento nacional adicional e outro financiamento, se for caso disso);
 
-q) Contribuição do projeto para estratégias da União: o(s) objetivo(s) do Pacto Ecológico Europeu, da Estratégia do Prado ao Prato ([^10^](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0011)), da Estratégia de Biodiversidade da UE ([^11^](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0012)), da Estratégia para as Florestas ([^12^](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0013)) e da estratégia da UE para as remoções de carbono ([^13^](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0014)) para o(s) qual(is) é provável que o projeto contribua, a selecionar da seguinte lista:
+q) Contribuição do projeto para estratégias da União: o(s) objetivo(s) do Pacto Ecológico Europeu, da Estratégia do Prado ao Prato ([^11^](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0012)), da Estratégia de Biodiversidade da UE ([^12^](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0013)), da Estratégia para as Florestas ([^13^](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0014)) e da estratégia da UE para as remoções de carbono ([^14^](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0015)) para o(s) qual(is) é provável que o projeto contribua, a selecionar da seguinte lista:
 
 i) alcançar a neutralidade climática,
 

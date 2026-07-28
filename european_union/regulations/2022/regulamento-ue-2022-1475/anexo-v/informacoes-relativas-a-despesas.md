@@ -108,7 +108,7 @@ vi) quantidade de bagaços destilados,
 
 vii) milhões de hectolitros de álcool obtidos;
 
-f) Para ações empreendidas por organizações interprofissionais do setor vitivinícola reconhecidas pelos Estados-Membros, em conformidade com o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0009)), destinadas a reforçar a reputação das vinhas da União através da promoção do turismo vitivinícola nas regiões de produção:
+f) Para ações empreendidas por organizações interprofissionais do setor vitivinícola reconhecidas pelos Estados-Membros, em conformidade com o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0009)), destinadas a reforçar a reputação das vinhas da União através da promoção do turismo vitivinícola nas regiões de produção:
 
 i) assistência financeira da União (em euros ou moeda nacional),
 
@@ -154,4 +154,26 @@ iii) por ação de informação ou de promoção:
 
 — auxílios estatais,
 
-— despesas dos beneficiários.
+— despesas dos beneficiários;
+
+i) Para o arranque permanente de vinhas produtivas:
+
+i) assistência financeira da União (em euros ou moeda nacional),
+
+ii) total de despesas (em euros ou moeda nacional) dos beneficiários,
+
+iii) número de beneficiários,
+
+iv) número de hectares objeto de arranque,
+
+v) número de operações;
+
+j) Para atividades de monitorização, diagnóstico, formação, comunicação e investigação destinadas a prevenir a propagação de pragas pertinentes referidas na parte B do anexo II e na parte C do anexo IV do Regulamento de Execução (UE) 2019/2072 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0010)):
+
+i) assistência financeira da União (em euros ou moeda nacional),
+
+ii) total de despesas (em euros ou moeda nacional) dos beneficiários,
+
+iii) número de beneficiários,
+
+iv) número de operações.

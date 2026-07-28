@@ -1,6 +1,6 @@
 ### INDICADORES DE IMPACTO REFERIDOS NO ARTIGO 6.º, N.º 5
 
-| Código do indicador [(^1^)](http://publications.europa.eu/resource/cellar/15b1686e-5436-11ef-acbc-01aa75ed71a1.0020.02/DOC_1#E0006) | Nome do indicador |
+| Código do indicador [(^1^)](http://publications.europa.eu/resource/cellar/d4bb25d4-95c0-11f1-9262-01aa75ed71a1.0020.02/DOC_1#E0006) | Nome do indicador |
 | --- | --- |
 | *I.2* | Reduzir as disparidades ao nível do rendimento: Evolução do rendimento agrícola em comparação com a economia geral |
 | *I.3* | Reduzir a variabilidade do rendimento das explorações agrícolas: Evolução do rendimento agrícola |
