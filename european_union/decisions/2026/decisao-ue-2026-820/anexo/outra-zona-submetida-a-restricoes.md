@@ -2,4 +2,4 @@
 
 | Estado-Membro | Área definida como outra zona submetida a restrições, parte da zona submetida a restrições, a que se refere o artigo 1.º | Data de fim de aplicação |
 | --- | --- | --- |
-| **Grécia** | The remaining area of the Lesvos regional unit not included as part of the protection and surveillance zones listed in this Annex. | 1.8.2026 |
+| **Grécia** | The remaining area of the Lesvos regional unit not included as part of the protection and surveillance zones listed in this Annex. | 1.10.2026 |
