@@ -58,4 +58,6 @@
 
 [Artigo 23.º — Entrada em vigor e produção de efeitos](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 9.º)](anexo/anexo.md)

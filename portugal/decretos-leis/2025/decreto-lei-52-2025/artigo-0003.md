@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - A DGE tem por missão apoiar na conceção, execução, divulgação e avaliação das políticas públicas para o desenvolvimento de um ambiente institucional mais favorável à competitividade e inovação empresarial, assegurar o apoio e a coordenação das relações bilaterais, europeias e internacionais, no âmbito do Ministério da Economia, e prestar apoio técnico no planeamento estratégico e operacional, no acompanhamento e avaliação das políticas públicas aos membros do Governo do Ministério da Economia (ME) e aos demais serviços e entidades do ME.
+1 - A DGE tem por missão apoiar na conceção, execução, divulgação e avaliação das políticas públicas para o desenvolvimento de um ambiente institucional mais favorável à competitividade, inovação empresarial e da economia social, assegurar o apoio e a coordenação das relações bilaterais, europeias e internacionais, no âmbito do Ministério da Economia, e prestar apoio técnico no planeamento estratégico e operacional, no acompanhamento e avaliação das políticas públicas aos membros do Governo do Ministério da Economia (ME) e aos demais serviços e entidades do ME.
 
 2 - A DGE prossegue as seguintes atribuições:
 
@@ -18,7 +18,7 @@ f) Assegurar a coordenação nacional para o acompanhamento da aplicação, enqu
 
 g) Acompanhar a conceção e a execução das políticas setoriais para a indústria e participar na preparação da posição nacional sobre os dossiês com relevância para a indústria a assumir nas instâncias europeias e internacionais, sem prejuízo das competências atribuídas ao IAPMEI, I. P.;
 
-h) Potenciar a criação de condições favoráveis ao desenvolvimento do empreendedorismo, da competitividade, da inovação, da sustentabilidade e da internacionalização das empresas, sem prejuízo das competências próprias de outros serviços e organismos;
+h) Potenciar a criação de condições favoráveis ao desenvolvimento do empreendedorismo, da economia social, da competitividade, da inovação, da sustentabilidade e da internacionalização das empresas, sem prejuízo das competências próprias de outros serviços e organismos;
 
 i) Promover a articulação da política de empresa com outras políticas públicas, visando o crescimento económico sustentável;
 
@@ -62,4 +62,8 @@ bb) Prestar apoio logístico nas áreas da comunicação e das relações-públi
 
 cc) Promover, em estreita articulação com organismos e serviços da Administração Pública vocacionados para o efeito, ações de capacitação e desenvolvimento de competências nas áreas da prospetiva, do planeamento e do desenho, acompanhamento e avaliação de políticas, dirigidas aos organismos e serviços do ministério.
 
+dd) Para efeitos do n.º 1 do artigo 6.º da Lei n.º 30/2013, de 8 de maio, que aprova as bases da economia social, a DGE elabora, gere, mantém atualizada e publica no respetivo sítio institucional da Internet, a Base de Dados Permanente das Entidades da Economia Social.
+
 3 - Sem prejuízo do poder de direção do respetivo membro do Governo, a DGE exerce as competências previstas nas alíneas o) a r) e cc) do número anterior em articulação com o Centro de Planeamento e Avaliação de Políticas Públicas, que tem a missão de coordenação das atividades de estudos, planeamento e avaliação de políticas públicas da Administração Pública.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29.
