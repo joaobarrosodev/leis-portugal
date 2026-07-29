@@ -20,20 +20,26 @@
 
 [Artigo 9.º — Destinatário](artigo-0009.md)
 
+## ANEXO
+
+[a) Requerente e detentor da autorização:](anexo/a-requerente-e-detentor-da-autorizacao.md)
+
+[b) Designação e especificação dos produtos:](anexo/b-designacao-e-especificacao-dos-produtos.md)
+
+[c) Rotulagem:](anexo/c-rotulagem.md)
+
+[d) Método de deteção:](anexo/d-metodo-de-detecao.md)
+
+[e) Identificador único:](anexo/e-identificador-unico.md)
+
+[f) Informações requeridas nos termos do anexo II do Protocolo de Cartagena sobre Segurança Biológica à Convenção sobre a Diversidade Biológica:](anexo/f-informacoes-requeridas-nos-termos-do-anexo-ii-do-protocolo.md)
+
+[g) Condições ou restrições aplicáveis à colocação no mercado, utilização ou manuseamento dos produtos:](anexo/g-condicoes-ou-restricoes-aplicaveis-a-colocacao-no-mercado.md)
+
+[h) Plano de monitorização dos efeitos ambientais:](anexo/h-plano-de-monitorizacao-dos-efeitos-ambientais.md)
+
+[i) Requisitos de monitorização da utilização dos géneros alimentícios para consumo humano após colocação no mercado:](anexo/i-requisitos-de-monitorizacao-da-utilizacao-dos-generos-alim.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc1-L_202600521PT.000101-E0001) [JO L 268 de 18.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC), ELI: [http://data.europa.eu/eli/reg/2003/1829/oj](http://data.europa.eu/eli/reg/2003/1829/oj).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc2-L_202600521PT.000101-E0002) Decisão de Execução (UE) 2015/690 da Comissão, de 24 de abril de 2015, que autoriza a colocação no mercado de produtos que contenham, sejam constituídos por, ou produzidos a partir de algodão geneticamente modificado GHB614xLLCotton25 (BCS-GHØØ2-5xACS-GHØØ1-3) nos termos do Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho ([JO L 112 de 30.4.2015, p. 35](http://publications.europa.eu/resource/oj/JOL_2015_112_R_TOC), ELI: [http://data.europa.eu/eli/dec_impl/2015/690/oj](http://data.europa.eu/eli/dec_impl/2015/690/oj)).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc3-L_202600521PT.000101-E0003) Painel OGM da EFSA (Painel dos Organismos Geneticamente Modificados), «Scientific Opinion on the assessment of genetically modified cotton GHB614 × LLCotton25 for renewal authorisation under regulation (EC) No 1829/2003 (dossier GMFF-2024-21890)», *EFSA Journal*, vol. 23, artigo e9572, 2025, [https://doi.org/10.2903/j.efsa.2025.9572](https://doi.org/10.2903/j.efsa.2025.9572).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc4-L_202600521PT.000101-E0004) Painel OGM da EFSA (Painel dos Organismos Geneticamente Modificados), «Scientific Opinion on application (EFSA-GMO-NL-2010-77) for the placing on the market of herbicide-tolerant genetically modified cotton GHB614 × LLCotton25 for food and feed uses, import and processing under Regulation (EC) No 1829/2003 from Bayer CropScience», *EFSA Journal*, vol. 12, n.º 5, artigo 3680, 2014, [https://doi.org/10.2903/j.efsa.2014.3680](https://doi.org/10.2903/j.efsa.2014.3680).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc5-L_202600521PT.000101-E0005) Regulamento (CE) n.º 65/2004 da Comissão, de 14 de janeiro de 2004, que estabelece um sistema para criação e atribuição de identificadores únicos aos organismos geneticamente modificados ([JO L 10 de 16.1.2004, p. 5](http://publications.europa.eu/resource/oj/JOL_2004_010_R_TOC), ELI: [http://data.europa.eu/eli/reg/2004/65/oj](http://data.europa.eu/eli/reg/2004/65/oj)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc6-L_202600521PT.000101-E0006) Regulamento (CE) n.º 1830/2003 do Parlamento Europeu e do Conselho, de 22 de setembro de 2003, relativo à rastreabilidade e rotulagem de organismos geneticamente modificados e à rastreabilidade dos géneros alimentícios e alimentos para animais produzidos a partir de organismos geneticamente modificados e que altera a Diretiva 2001/18/CE ([JO L 268 de 18.10.2003, p. 24](http://publications.europa.eu/resource/oj/JOL_2003_268_R_TOC), ELI: [http://data.europa.eu/eli/reg/2003/1830/oj](http://data.europa.eu/eli/reg/2003/1830/oj)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc7-L_202600521PT.000101-E0007) Decisão 2009/770/CE da Comissão, de 13 de outubro de 2009, que em conformidade com a Diretiva 2001/18/CE do Parlamento Europeu e do Conselho, estabelece os modelos de relatórios normalizados para a apresentação dos resultados da monitorização das libertações deliberadas no ambiente de organismos geneticamente modificados, como produtos ou contidos em produtos destinados a ser colocados no mercado ([JO L 275 de 21.10.2009, p. 9](http://publications.europa.eu/resource/oj/JOL_2009_275_R_TOC), ELI: [http://data.europa.eu/eli/dec/2009/770/oj](http://data.europa.eu/eli/dec/2009/770/oj)).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/efc3c78f-1db4-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntc8-L_202600521PT.000101-E0008) Regulamento (CE) n.º 1946/2003 do Parlamento Europeu e do Conselho, de 15 de julho de 2003, relativo ao movimento transfronteiriço de organismos geneticamente modificados ([JO L 287 de 5.11.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_287_R_TOC), ELI: [http://data.europa.eu/eli/reg/2003/1946/oj](http://data.europa.eu/eli/reg/2003/1946/oj)).
+> ([^1^](http://publications.europa.eu/resource/cellar/5836d043-a6b3-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados e que revoga a Diretiva 90/220/CEE do Conselho (JO L 106 de 17.4.2001, p. 1, ELI: [http://data.europa.eu/eli/dir/2001/18/oj](http://data.europa.eu/eli/dir/2001/18/oj)).
