@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-08-23 | Decreto-Lei n.º 196/2012 |
 | 2022-06-01 | Decreto-Lei n.º 38/2022 |
 | 2026-03-01 | Decreto-Lei n.º 39/2026 |
+| 2026-07-29 | Decreto-Lei n.º 150/2026 |
