@@ -42,6 +42,14 @@ s) Garantir a produção e disponibilização de dados, assegurando que sejam pu
 
 t) Planear, gerir, acompanhar e avaliar os centros de gestão direta e participada que integram o Sistema Nacional de Qualificações (SNQ);
 
-u) Gerir, acompanhar, monitorizar e avaliar a rede de Centros Qualifica (CQ) promovidos por centros de gestão direta e participada bem como por outras entidades.
+u) Gerir, acompanhar, monitorizar e avaliar a rede de Centros Qualifica (CQ) promovidos por centros de gestão direta e participada bem como por outras entidades;
+
+v) Promover a formação no âmbito do voluntariado;
+
+w) Validar, gerir, acompanhar e executar os programas e projetos de promoção do empreendedorismo social, do microcrédito e outros projetos de apoio ao desenvolvimento da economia social, incluindo o Programa de Apoio ao Desenvolvimento da Economia Social (PADES), aprovado pela Resolução do Conselho de Ministros n.º 16/2010, de 4 de março;
+
+x) Assegurar o financiamento e a gestão financeira do Fundo de Microcrédito.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29.
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 42/2026 - Diário da República n.º 32/2026, Série I de 2026-02-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2026-1051282280), em vigor a partir de 2026-02-21
