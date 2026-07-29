@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-03-12 | Decisão de Execução (UE) 2026/522 da Comissão, de 10 de março de 2026 |
+| 2026-07-29 | DECISÃO DE EXECUÇÃO (UE) 2026/1819 |
