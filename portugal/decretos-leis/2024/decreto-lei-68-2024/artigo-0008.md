@@ -18,16 +18,20 @@ e) Assistentes técnicos.
 
 a) Determina a sujeição ao regime de incompatibilidades, impedimentos e inibições previstos nas disposições reguladoras de conflitos de interesses resultantes do exercício de funções públicas e no Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual;
 
-b) Implica a sujeição ao dever de segredo profissional.
+b) Implica a sujeição ao dever de segredo profissional quanto a todos os factos cujo conhecimento lhe advenha do exercício das suas funções, abrangendo documentos ou outras coisas que se relacionem, direta ou indiretamente, com os factos sujeitos a sigilo.
 
 4 - Os coordenadores, consultores e associados são designados e exonerados pelo membro do Governo que exerce o poder de direção sobre o CEJURE, sob proposta do respetivo diretor, com faculdade de delegação no diretor do CEJURE.
 
-5 - Os técnicos superiores exercem funções em regime de contrato de trabalho em funções públicas, recrutados de acordo com a Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual (LTFP), de entre doutores, mestres ou licenciados de reconhecido mérito, na área da ciência jurídica ou, excecionalmente, noutras áreas científicas adequadas à condução de atividades ou projetos no âmbito das atribuições do CEJURE, designadamente nas áreas da administração pública, das ciências sociais, da comunicação, da economia, da gestão, das finanças, da informática ou das tecnologias de informação.
+5 - Os técnicos superiores exercem funções em regime de contrato de trabalho em funções públicas, recrutados de acordo com a Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual (LTFP), de entre doutores, mestres ou licenciados de reconhecido mérito, na área da ciência jurídica ou, excecionalmente, noutras áreas científicas adequadas à condução de atividades ou projetos no âmbito das atribuições do CEJURE, designadamente nas áreas da administração pública, das ciências sociais, da comunicação, da economia, da gestão, das finanças, da informática ou das tecnologias de informação, sendo-lhes aplicável o disposto na alínea b) do n.º 3.
 
 6 - Todos os estudos, pareceres, projetos e serviços de consultoria, bem como quaisquer outros trabalhos especializados e decorrentes da representação judiciária e mandato forense que sejam realizados pelos trabalhadores do CEJURE são considerados propriedade do Estado, sem qualquer direito a remuneração acrescida ou outro direito, incluindo direitos de propriedade intelectual.
 
 7 - O exercício de funções no CEJURE em regime de comissão de serviço releva, para todos os efeitos, na carreira de origem e não implica a perda de quaisquer direitos, desde que estes não sejam devidos especificamente pelo exercício efetivo da categoria de origem.
 
 8 - O exercício de funções no CEJURE pode ocorrer em regime de mobilidade, observado o regime legal aplicável.
+
+9 - Atendendo às necessidades do serviço, podem ser designados coordenadores, consultores e associados habilitados para a prática de atos próprios dos advogados, com inscrição em vigor na Ordem dos Advogados, caso em que disso se fará menção expressa no respetivo despacho de designação, devendo o designado manter essa habilitação durante todo o período da comissão de serviço.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29.
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 54/2025 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2025-912820662)

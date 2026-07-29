@@ -44,6 +44,8 @@
 
 [Artigo 18.º — Harmonização de entendimentos e procedimentos](artigo-0018.md)
 
+[Artigo 18.º-A — Cooperação com outras entidades](artigo-0018-a.md)
+
 ### Capítulo IV — RECURSOS
 
 [Artigo 19.º — Receitas](artigo-0019.md)

@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Missão e atribuições
 
-1 - O CEJURE tem por missão prestar apoio jurídico, consultoria, assessoria e aconselhamento jurídicos ao Conselho de Ministros, aos membros do Governo, e aos serviços e entidades da administração pública central, bem como proceder à sua representação em juízo, perante qualquer tribunal nas jurisdições nacional, incluindo nas jurisdições constitucional, de contas e arbitral, sem prejuízo das competências do Ministério Público.
+1 - O CEJURE tem por missão prestar apoio jurídico, consultoria, assessoria e aconselhamento jurídicos ao Conselho de Ministros, aos membros do Governo, e aos serviços e entidades da Administração Pública central, bem como proceder à sua representação em juízo, perante qualquer tribunal, incluindo nas jurisdições constitucional, de contas e arbitral, sem prejuízo das atribuições da Direção-Geral de Direito Europeu e Internacional e do Ministério Público.
 
 2 - O CEJURE prossegue as seguintes atribuições:
 
@@ -36,28 +36,46 @@ g) Preparar requerimentos de apreciação preventiva da constitucionalidade ou d
 
 h) Preparar projetos de resposta nos processos de fiscalização da constitucionalidade e da legalidade de normas constantes de diplomas assinados por qualquer membro do Governo;
 
-i) Promover a harmonização de entendimentos e procedimentos jurídicos, com vista a garantir uma aplicação uniforme da lei, tanto ao nível dos gabinetes de membros do Governo, como ao nível dos serviços e entidades da Administração Pública, sem prejuízo das atribuições da Direção-Geral da Administração e do Emprego Público;
+i) Promover a harmonização de entendimentos e procedimentos jurídicos, com vista a garantir uma aplicação uniforme da lei, tanto ao nível dos gabinetes de membros do Governo, como ao nível dos serviços e entidades da Administração Pública, sem prejuízo da coordenação com a Direção-Geral da Administração e do Emprego Público, em matéria de emprego público;
 
 j) Promover a realização e participar em ações de formação, encontros temáticos e seminários para os juristas da administração pública, em articulação com o Instituto Nacional de Administração, I. P., e/ou instituições de ensino superior;
 
-k) Assegurar a interligação com outros serviços e entidades da administração pública, no âmbito das suas atribuições;
+k) Promover a investigação e a organização de atividades que tenham por finalidade o desenvolvimento e a difusão do conhecimento na área da ciência jurídica, designadamente através da cooperação com instituições de ensino superior e de investigação que desenvolvam a sua atividade nessa área;
 
-l) Assegurar, em articulação com a área governativa dos negócios estrangeiros, a interligação com as organizações internacionais relevantes no âmbito das suas atribuições;
+l) Assegurar a interligação com outros serviços e entidades da administração pública, no âmbito das suas atribuições;
 
-m) Promover o funcionamento da estrutura de cooperação e de partilha interministerial de conhecimentos e de recursos jurídicos, denominada Rede de Serviços Jurídicos da Administração Pública (REJURIS), com vista a dinamizar o recurso a esta Rede pelos órgãos e serviços integrados na administração direta do Estado, no âmbito do Fórum da Administração Pública;
+m) Assegurar, em articulação com a área governativa dos negócios estrangeiros, a interligação com as organizações internacionais relevantes no âmbito das suas atribuições;
 
-n) Colaborar com a INCM - Imprensa Nacional-Casa da Moeda, S. A. (INCM), na definição de boas práticas na divulgação e consolidação da informação legislativa, incluindo com recurso a ferramentas informáticas inovadoras, com vista à simplificação do acesso dos cidadãos aos normativos em vigor;
+n) Promover o funcionamento da estrutura de cooperação e de partilha interministerial de conhecimentos e de recursos jurídicos, denominada Rede de Serviços Jurídicos da Administração Pública (REJURIS), com vista a dinamizar o recurso a esta Rede pelos órgãos e serviços integrados na administração direta do Estado, no âmbito do Fórum da Administração Pública;
 
-o) Acompanhar, no plano instrutório e informativo, os processos de reconhecimento de fundações e concessão e cancelamento do estatuto de utilidade pública, bem como outros processos na área das fundações e do estatuto de utilidade pública que estejam previstos na lei, exercendo ainda funções de controlo sobre o cumprimento regular das respetivas obrigações legais;
+o) Colaborar com a INCM - Imprensa Nacional-Casa da Moeda, S. A. (INCM), na definição de boas práticas na divulgação e consolidação da informação legislativa, incluindo com recurso a ferramentas informáticas inovadoras, com vista à simplificação do acesso dos cidadãos aos normativos em vigor;
 
-p) Realizar inquéritos, sindicâncias, inspeções e auditorias às fundações, no sentido de verificar a existência de causas de extinção, nos termos do disposto no n.º 2 do artigo 35.º da Lei n.º 24/2012, de 9 de julho, na sua redação atual;
+p) Acompanhar, no plano instrutório e informativo, os processos de reconhecimento de fundações e concessão e cancelamento do estatuto de utilidade pública, bem como outros processos na área das fundações e do estatuto de utilidade pública que estejam previstos na lei, exercendo ainda funções de controlo sobre o cumprimento regular das respetivas obrigações legais;
 
-q) Exercer as demais atribuições que lhe sejam cometidas por lei ou por regulamento.
+q) Realizar inquéritos, sindicâncias, inspeções e auditorias às fundações, no sentido de verificar a existência de causas de extinção, nos termos do disposto no n.º 2 do artigo 35.º da Lei n.º 24/2012, de 9 de julho, na sua redação atual;
+
+r) Fiscalizar a utilização da forma cooperativa, com respeito pelos princípios e normas relativos à sua constituição e funcionamento;
+
+s) Emitir, anualmente, credencial comprovativa da legal constituição e regular funcionamento das cooperativas;
+
+t) Requerer, através do Ministério Público, junto do tribunal competente, a dissolução das cooperativas que não respeitem, na sua constituição ou no seu funcionamento, os princípios cooperativos, que utilizem sistematicamente meios ilícitos para a prossecução do seu objeto e que recorram à forma de cooperativa para alcançar indevidamente benefícios fiscais ou outros atribuídos por entidades públicas;
+
+u) Requerer, junto do serviço do registo competente, o procedimento administrativo de dissolução das cooperativas cuja atividade não coincida com o objeto expresso nos estatutos;
+
+v) Recolher os elementos referentes às cooperativas ou organizações do setor cooperativo que permitam manter atualizados todos os elementos que se lhes referem, designadamente, os relativos à sua constituição, à alteração de estatutos, às atividades desenvolvidas, aos relatórios anuais de gestão e de prestação de contas;
+
+w) Assegurar, nos termos do Código Cooperativo, aprovado pela Lei n.º 119/2015, de 31 de agosto, o procedimento de contraordenação e a aplicação de coimas;
+
+x) Exercer as demais atribuições que lhe sejam cometidas por lei ou por regulamento.
 
 3 - Para efeitos do exercício das atribuições previstas na alínea f) do número anterior, com exceção das forças armadas, dos serviços periféricos externos e de matéria tributária e contributiva, nas alíneas e) e h) do mesmo número, as citações ou notificações recebidas pelos membros do Governo ou serviços e entidades a representar devem ser remetidas, de imediato, ao CEJURE.
 
 4 - Para efeitos do exercício das atribuições previstas nas subalíneas ii) e iii) da alínea a) e nas subalíneas iv) e v) da alínea f) do n.º 2, a intervenção do CEJURE não substitui a regular apreciação de questões jurídicas por esses órgãos e serviços no âmbito da sua atividade em matérias específicas e setoriais dos respetivos ministérios, restringindo-se a questões de especial complexidade, do ponto de vista jurídico, político ou social, nomeadamente no âmbito do direito constitucional, administrativo ou financeiro, ou em que estejam em causa direitos fundamentais, conflitos normativos ou questões de responsabilidade do Estado.
 
 5 - A avaliação do grau de complexidade e posterior remessa dos processos judiciais e de consulta jurídica entre o CEJURE e os serviços jurídicos setoriais cabe à direção do CEJURE.
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596) A alteração às alíneas r) a w) do n.º 2 do presente artigo produz efeitos à data em que opere a exoneração da participação do Estado na CASES, nos termos no n.º 3 da Resolução do Conselho de Ministros n.º 16/2026, de 3 de fevereiro.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 150/2026 - Diário da República n.º 144/2026, Série I de 2026-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2026-1152696596), em vigor a partir de 2026-07-29.
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 96/2024 - Diário da República n.º 231/2024, Série I de 2024-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2024-898201693), em vigor a partir de 2024-11-29, produz efeitos a partir de 2024-11-01
