@@ -1,6 +1,6 @@
 ###### Artigo 4.º
 
-As autoridades húngaras devem realizar os controlos administrativos e no local previstos nos artigos 59.º e 60.° do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/aacfc018-1ceb-11f1-8c3a-01aa75ed71a1.0020.03/DOC_1#ntr14-L_202600530PT.000101-E0014).
+As autoridades húngaras devem realizar os controlos administrativos e no local previstos nos artigos 59.º e 60.° do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e261130a-a6b5-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 Em especial, as autoridades húngaras devem verificar:
 

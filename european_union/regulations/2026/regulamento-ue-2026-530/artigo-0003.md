@@ -1,8 +1,10 @@
 ###### Artigo 3.º
 
-1. O montante máximo do cofinanciamento da União é de 434 970 EUR, repartidos da seguinte forma:
+1.
 
-a) No que respeita aos prejuízos que decorrem dos períodos mais longos de criação e engorda de suínos devido às restrições à circulação nas zonas regulamentadas, aplica-se o montante fixo de 1,18 EUR por suíno e por dia, até um máximo de 28 441 animais;
+O montante máximo do cofinanciamento da União é de 434 970 EUR, repartidos da seguinte forma:
+
+a) No que respeita aos prejuízos que decorrem dos períodos mais longos de criação e engorda de suínos devido às restrições à circulação nas zonas regulamentadas, aplica-se o montante fixo de 0,708 EUR por suíno e por dia, até um máximo de 28 441 animais;
 
 b) No que respeita à perda de valor dos animais nas zonas regulamentadas, um montante máximo de 57 553 EUR para os ovinos até um máximo de 1 071 animais.
 

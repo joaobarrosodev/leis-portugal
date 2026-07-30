@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2026-03-11 | Regulamento de Execução (UE) 2026/530 da Comissão, de 10 de março de 2026 |
+| 2026-07-30 | REGULAMENTO DE EXECUÇÃO (UE) 2026/1803 |
