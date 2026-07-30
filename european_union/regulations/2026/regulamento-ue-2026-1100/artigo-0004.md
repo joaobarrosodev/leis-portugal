@@ -1,6 +1,6 @@
 ###### Artigo 4.º
 
-1. As autoridades eslovacas devem realizar os controlos preliminares, administrativos e no local previstos nos artigos 59.º e 60.º do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho [([^15])](http://publications.europa.eu/resource/cellar/2c33fe69-5577-11f1-b3e2-01aa75ed71a1.0020.03/DOC_1#ntr15-L_202601100PT.000101-E0015).
+1. As autoridades eslovacas devem realizar os controlos preliminares, administrativos e no local previstos nos artigos 59.º e 60.º do Regulamento (UE) 2021/2116 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cf7f8c38-a6b5-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 Em especial, as autoridades eslovacas devem verificar:
 
