@@ -10,7 +10,9 @@
 
 5. A utilização de secções nacionais e de plataformas nacionais em linha na plataforma europeia em linha é gratuita para os consumidores. O registo é voluntário para os reparadores e, se for caso disso, os vendedores de bens que tenham sido objeto de recondicionamento e os compradores de bens defeituosos para fins de recondicionamento ou as iniciativas de reparação de base comunitária.
 
-6. As secções nacionais que utilizam a interface comum em linha e as plataformas nacionais em linha devem:
+6.
+
+As secções nacionais que utilizam a interface comum em linha e as plataformas nacionais em linha devem:
 
 a) Incluir funções de pesquisa de bens, a localização dos serviços de reparação, incluindo uma função baseada em mapas, a prestação de serviços transfronteiras, as condições de reparação, incluindo o tempo necessário para concluir a reparação, a disponibilidade de bens de substituição temporária e o local onde o consumidor deve entregar os bens para reparação, a disponibilidade e as condições dos serviços complementares, incluindo a recolha, a instalação e o transporte, disponibilizados pelos reparadores, e as normas de qualidade europeias ou nacionais aplicáveis em matéria de reparação;
 
@@ -22,7 +24,7 @@ d) Permitir que os reparadores atualizem regularmente os seus dados de contacto 
 
 e) Permitir que os reparadores indiquem que cumprem as normas de qualidade da União ou nacionais aplicáveis;
 
-f) Permitir a acessibilidade através de sítios Web nacionais ligados à plataforma digital única criada pelo Regulamento (UE) 2018/1724 do Parlamento Europeu e do Conselho [([^26])](http://publications.europa.eu/resource/cellar/c106003f-3e56-11ef-ab8f-01aa75ed71a1.0019.03/DOC_1#ntr26-L_202401799PT.000101-E0026);
+f) Permitir a acessibilidade através de sítios Web nacionais ligados à plataforma digital única criada pelo Regulamento (UE) 2018/1724 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e306ac78-a66c-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 g) Assegurar a acessibilidade das pessoas com deficiência; e
 

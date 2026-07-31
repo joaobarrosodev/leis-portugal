@@ -8,7 +8,9 @@
 
 Sem prejuízo da Diretiva 2011/83/UE, o reparador informa o consumidor dos custos do serviço de diagnóstico.
 
-4. O formulário europeu de informações sobre as reparações deve especificar, de forma clara e compreensível, as seguintes condições de reparação:
+4.
+
+O formulário europeu de informações sobre as reparações deve especificar, de forma clara e compreensível, as seguintes condições de reparação:
 
 a) A identidade do reparador;
 
@@ -34,11 +36,13 @@ k) Se for caso disso, informações adicionais.
 
 5. O reparador não pode alterar as condições de reparação especificadas no formulário europeu de informações sobre as reparações durante um período de 30 dias de calendário a contar da data em que o formulário foi disponibilizado ao consumidor. O reparador e o consumidor podem acordar um prazo de validade mais longo para o formulário europeu de informações sobre as reparações. Se o consumidor aceitar, dentro do prazo de validade, as condições previstas no formulário europeu de informações sobre as reparações, o reparador é obrigado a executar o serviço de reparação nessas condições.
 
-6. Se o reparador tiver disponibilizado ao consumidor um formulário europeu de informações sobre as reparações completo e exato, considera-se que cumpriu os seguintes requisitos:
+6.
 
-a) Requisitos de informação relativos às principais características do serviço de reparação previstos no artigo 5.º, n.º 1, alínea a), e no artigo 6.º, n.º 1, alínea a), da Diretiva 2011/83/UE e no artigo 22.º, n.º 1, alínea j), da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho [([^24])](http://publications.europa.eu/resource/cellar/c106003f-3e56-11ef-ab8f-01aa75ed71a1.0019.03/DOC_1#ntr24-L_202401799PT.000101-E0024);
+Se o reparador tiver disponibilizado ao consumidor um formulário europeu de informações sobre as reparações completo e exato, considera-se que cumpriu os seguintes requisitos:
 
-b) Requisitos de informação relativos à identidade e aos dados de contacto do reparador previstos no artigo 5.º, n.º 1, alínea b), e no artigo 6.º, n.º 1, alíneas b) e c), da Diretiva 2011/83/UE, no artigo 22.º, n.º 1, alínea a), da Diretiva 2006/123/CE e no artigo 5.º, n.º 1, alíneas a), b) e c), da Diretiva 2000/31/CE do Parlamento Europeu e do Conselho [([^25])](http://publications.europa.eu/resource/cellar/c106003f-3e56-11ef-ab8f-01aa75ed71a1.0019.03/DOC_1#ntr25-L_202401799PT.000101-E0025);
+a) Requisitos de informação relativos às principais características do serviço de reparação previstos no artigo 5.º, n.º 1, alínea a), e no artigo 6.º, n.º 1, alínea a), da Diretiva 2011/83/UE e no artigo 22.º, n.º 1, alínea j), da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e306ac78-a66c-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0001));
+
+b) Requisitos de informação relativos à identidade e aos dados de contacto do reparador previstos no artigo 5.º, n.º 1, alínea b), e no artigo 6.º, n.º 1, alíneas b) e c), da Diretiva 2011/83/UE, no artigo 22.º, n.º 1, alínea a), da Diretiva 2006/123/CE e no artigo 5.º, n.º 1, alíneas a), b) e c), da Diretiva 2000/31/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e306ac78-a66c-11f1-b25c-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 c) Requisitos de informação relativos ao preço previstos no artigo 5.º, n.º 1, alínea c), e no artigo 6.º, n.º 1, alínea e), da Diretiva 2011/83/UE e no artigo 22.º, n.º 1, alínea i), e n.º 3, alínea a), da Diretiva 2006/123/CE;
 

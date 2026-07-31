@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2024-07-10 | Diretiva (UE) 2024/1799 do Parlamento Europeu e do Conselho, de 13 de junho de 2024 |
+| 2026-07-31 | DIRETIVA DELEGADA (UE) 2026/74 |
