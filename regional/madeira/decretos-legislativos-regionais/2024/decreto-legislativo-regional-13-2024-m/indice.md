@@ -48,7 +48,7 @@
 
 [Artigo 18.º — Carreira inspetiva](artigo-0018.md)
 
-[Artigo 19.º — Suplemento remuneratório de contraordenações](artigo-0019.md)
+[Artigo 19.º — Suplementos remuneratórios](artigo-0019.md)
 
 ### Capítulo VI — PODERES, PRORROGATIVAS E DEVERES
 

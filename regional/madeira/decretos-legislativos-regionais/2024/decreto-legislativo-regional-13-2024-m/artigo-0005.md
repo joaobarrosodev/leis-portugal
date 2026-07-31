@@ -90,8 +90,12 @@ qq) [Revogada.]
 
 rr) [Revogada.]
 
-ss) Promover e atribuir incentivos e compensações financeiras na sua área de atuação.
+ss) Promover e atribuir incentivos e compensações financeiras na sua área de atuação;
+
+tt) Assegurar o cumprimento da gestão dos registos nacionais dos veículos, na RAM.
 
 2 - Incumbe especialmente ao IMT, IP-RAM exercer, na RAM, as atribuições e competências legais conferidas ao Instituto da Mobilidade e dos Transportes (IMT, IP), à Autoridade Nacional de Segurança Rodoviária (ANSR) e à Autoridade da Mobilidade e dos Transportes (AMT), cujo exercício esteja limitado ao território continental, assim como as demais atribuições e competências que lhe venham a ser atribuídas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 13/2026/M - Diário da República n.º 146/2026, Série I de 2026-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2026-1153221704), em vigor a partir de 2026-07-31.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2025/M - Diário da República n.º 147/2025, Série I de 2025-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2025-927416002), em vigor a partir de 2025-08-02.
