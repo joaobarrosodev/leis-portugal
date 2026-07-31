@@ -120,4 +120,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/24245fe8-8820-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2009/22/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa às ações inibitórias em matéria de proteção dos interesses dos consumidores (JO L 110 de 1.5.2009, p. 30).
+> ([^1^](http://publications.europa.eu/resource/cellar/8361e943-7fa1-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#src.E0001)) Diretiva 2009/22/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa às ações inibitórias em matéria de proteção dos interesses dos consumidores (JO L 110 de 1.5.2009, p. 30).

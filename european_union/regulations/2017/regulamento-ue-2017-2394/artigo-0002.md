@@ -8,7 +8,7 @@
 
 4. O presente regulamento aplica-se sem prejuízo de eventuais obrigações suplementares de assistência mútua no âmbito da proteção dos interesses económicos coletivos dos consumidores, designadamente em matéria penal, resultantes de outros atos jurídicos, incluindo acordos bilaterais ou multilaterais, cujo cumprimento incumba aos Estados-Membros.
 
-5. O presente regulamento aplica-se sem prejuízo da Diretiva 2009/22/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/24245fe8-8820-11f0-9af8-01aa75ed71a1.0020.02/DOC_1#E0001)).
+5. O presente regulamento aplica-se sem prejuízo da Diretiva 2009/22/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8361e943-7fa1-11f1-bf5e-01aa75ed71a1.0022.02/DOC_1#E0001)).
 
 6. O presente regulamento aplica-se sem prejuízo da possibilidade de empreender outras ações de aplicação públicas ou privadas no âmbito do direito nacional.
 
