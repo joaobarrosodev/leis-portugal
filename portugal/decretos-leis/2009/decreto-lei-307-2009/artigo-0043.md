@@ -4,7 +4,7 @@
 
 2 - O contrato de reabilitação urbana pode prever a transferência para a entidade contratada dos direitos de comercialização dos imóveis reabilitados e de obtenção dos respectivos proventos, bem como, nomeadamente, a aquisição do direito de propriedade ou a constituição do direito de superfície sobre os bens a reabilitar por esta, ou a atribuição de um mandato para a venda destes bens por conta da entidade gestora.
 
-3 - O contrato de reabilitação urbana está sujeito a registo, dependendo o seu cancelamento da apresentação de declaração, emitida pela entidade gestora, que autorize esse cancelamento.
+3 - O contrato de reabilitação urbana está sujeito a registo predial, dependendo o seu cancelamento da apresentação de declaração, emitida pela entidade gestora, que autorize esse cancelamento.
 
 4 - O contrato de reabilitação urbana deve regular, designadamente:
 
@@ -31,6 +31,8 @@ i) As garantias de boa execução do contrato a prestar pela entidade contratada
 6 - (Revogado.)
 
 7 - O recurso ao contrato de reabilitação urbana deve ser precedido de negociação prévia, na medida do possível, com todos os interessados envolvidos de modo que estes possam assumir um compromisso com a entidade gestora no sentido da reabilitação dos seus imóveis.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 108/2026 - Diário da República n.º 104/2026, Série I de 2026-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421), em vigor a partir de 2026-08-01.
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/2024 - Diário da República n.º 5/2024, Série I de 2024-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484), em vigor a partir de 2024-03-04
 
