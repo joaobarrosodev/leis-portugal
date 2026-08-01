@@ -13,3 +13,7 @@ c) Conter recomendações sobre aspectos concretos, tendo em vista a melhoria da
 a) Fundamentam, obrigatoriamente, as decisões sobre a acreditação dos estabelecimentos de ensino superior e seus ciclos de estudos;
 
 b) Informam, obrigatoriamente, os processos de contratualização entre o Estado e os estabelecimentos de ensino superior que visem o financiamento destes.
+
+3 - Os resultados da avaliação externa podem ainda fundamentar a atribuição às instituições de ensino superior de competências de autoacreditação de cursos, nos termos a definir por decreto-lei.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
