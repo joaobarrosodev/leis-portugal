@@ -1,0 +1,45 @@
+###### Artigo 15.º — Obrigações dos beneficiários
+
+1 - Nos termos do disposto no artigo 13.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, os beneficiários dos apoios previstos na presente portaria são obrigados a:
+
+a) Executar as operações nos termos, condições e resultados aprovados;
+
+b) Evidenciar o apoio financeiro recebido, inclusive mediante a utilização do emblema da União Europeia, em conformidade com as regras estabelecidas pela Comissão nos respetivos regulamentos de execução;
+
+c) Permitir o acesso aos locais de realização das operações e àqueles onde se encontrem os elementos e documentos necessários ao acompanhamento e controlo do projeto aprovado;
+
+d) Conservar os documentos relativos à realização da operação, em suporte digital ou papel, durante o prazo de três anos, a contar da data do encerramento ou da aceitação da Comissão Europeia sobre a declaração de encerramento do PEPAC Portugal, consoante a fase em que o encerramento da operação tenha ocorrido, ou pelo prazo estabelecido na legislação nacional aplicável ou na legislação específica em matéria de auxílios de Estado, se estas estabelecerem prazo superior;
+
+e) Manter as condições legais necessárias ao exercício da atividade;
+
+f) Ter um sistema de contabilidade organizada ou simplificada, de acordo com o legalmente exigido;
+
+g) Dispor de um processo relativo à operação, preferencialmente em suporte digital, com toda a documentação relacionada com a mesma devidamente organizada, incluindo o suporte de um sistema de contabilidade para todas as transações referentes à operação;
+
+h) Fornecer à autoridade de gestão do PEPAC no continente, ou às entidades com competências delegadas para o efeito, todas as informações necessárias para efeitos de acompanhamento e de avaliação do PEPAC Portugal;
+
+i) Respeitar os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente, nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços;
+
+j) Repor os montantes indevidamente recebidos e cumprir as sanções administrativas aplicadas.
+
+2 - Além do disposto no artigo 13.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, referido no número anterior do presente artigo, os beneficiários dos apoios constantes na presente portaria são, ainda, obrigados a:
+
+a) Comprovar o início da execução física da operação no prazo definido para o efeito, através da apresentação, no mesmo prazo, de pedido de pagamento, não incluindo o pedido de pagamento a título de adiantamento;
+
+b) Cumprir os normativos legais em matéria de contratação pública relativamente à execução das operações, quando aplicável;
+
+c) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário, exceto em situações devidamente justificadas em sede de pedido de pagamento;
+
+d) Possuir uma situação económica e financeira equilibrada, com uma AF pós-projeto igual ou superior a 20 %, aferida no momento do último pagamento;
+
+e) Manter a situação tributária e contributiva regularizada perante a administração fiscal e a segurança social, a qual é aferida em cada pedido de pagamento;
+
+f) Não locar ou alienar os equipamentos e as instalações cofinanciadas, durante o período de cinco anos a contar da liquidação do último pagamento, sem a prévia autorização da autoridade de gestão do PEPAC no continente;
+
+g) Não interromper a execução da operação por período superior a 90 dias seguidos.
+
+3 - Para além do disposto nos números anteriores, os beneficiários devem manter os critérios de seleção que tenham contribuído para a pontuação da Valia Global da Operação (VGO), previstos no correspondente aviso para apresentação de candidaturas, nos termos e condições aprovados.
+
+4 - Em casos excecionais e devidamente justificados, o presidente da Comissão Diretiva da autoridade de gestão do PEPAC no continente pode autorizar a prorrogação das obrigações previstas nas alíneas a) e g) do n.º 2 do presente artigo.
+
+5 - O incumprimento da obrigação prevista na alínea g) do n.º 2 constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
