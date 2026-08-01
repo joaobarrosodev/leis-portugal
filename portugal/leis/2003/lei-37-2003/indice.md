@@ -42,6 +42,8 @@
 
 [Artigo 16.º — Propinas](artigo-0016.md)
 
+[Artigo 16.º-A — Bolsas de estudo de mérito](artigo-0016-a.md)
+
 [Artigo 17.º — Fixação das propinas](artigo-0017.md)
 
 #### Secção III — Da relação entre o Estado e o estudante

@@ -12,10 +12,12 @@ d) Incentivos ao investimento;
 
 e) Apoios à investigação;
 
-f) Bolsas de mérito aos estudantes com aproveitamento escolar excepcional;
+f) [Revogada.]
 
 g) Outros apoios inseridos em regimes contratuais.
 
 2 - O Governo regulará os termos e condições de concessão dos apoios e da celebração dos contratos referidos no número anterior.
 
 3 - Não podem ser celebrados contratos com os estabelecimentos de ensino superior não público que não cumpram os critérios objectivos de qualidade e excelência, valores padrão e indicadores de desempenho equitativamente definidos para todas as instituições de ensino superior.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 32/2026 - Diário da República n.º 138/2026, Série I de 2026-07-20](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), em vigor a partir de 2026-08-01.
