@@ -18,9 +18,11 @@ VT - é o valor do terreno;
 
 CT - é o coeficiente relativo à titularidade do terreno, sendo 1 no caso de terreno em propriedade plena, ou, no caso de terreno em direito de superfície, variável entre 0 e 0,8, conforme definido nas alíneas f), g) e h) do artigo 13.º do Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis, aprovado pelo Decreto-Lei n.º 287/2003, de 12 de novembro, na sua redação atual;
 
-CL - é o coeficiente de localização definido no artigo 42.º do Código do Imposto Municipal sobre Imóveis, aprovado pelo Decreto-Lei n.º 287/2003, de 12 de novembro, na redação atual, com o valor mínimo de 1;
+CL - é o coeficiente de localização definido no artigo 42.º do Código do Imposto Municipal sobre Imóveis, aprovado pelo Decreto-Lei n.º 287/2003, de 12 de novembro, na redação atual, com o valor mínimo de 1,1;
 
 CA - é o coeficiente de atualização do valor do terreno, sendo igual ao Índice de Preços da Habitação para Portugal, divulgado pelo Instituto Nacional de Estatística.
+
+> Alterado pelo/a [Declaração de Retificação n.º 33/2025/1 - Diário da República n.º 136/2025, Série I de 2025-07-17](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2025-925086641), produz efeitos a partir de 2025-07-12
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 265/2025/1 - Diário da República n.º 132/2025, Série I de 2025-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/265-2025-924485242), em vigor a partir de 2025-07-12
 

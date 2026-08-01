@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-04 | leis-portugal (ato por identificar) |
 | 2024-02-24 | Portaria n.º 69-B/2024 |
 | 2025-07-12 | Portaria n.º 265/2025/1 |
+| 2026-08-01 | Portaria n.º 320-A/2026/1 |
